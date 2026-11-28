@@ -677,6 +677,8 @@ export async function POST(request) {
         duration: svcDuration,
         isReturningClient,
         underCancelPolicy: !!policy,
+        // Booked by the bot in the WhatsApp conversation (lib/waBooking): her alert says so instead of "from the public page".
+        ...(cleanSource(rawSrc) === "whatsapp_chat" ? { source: "wa_chat" } : {}),
       }).catch((notifyErr) => {
         console.error("[book-appointment] notifications failed:", notifyErr?.message || String(notifyErr));
       })

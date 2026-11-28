@@ -18,6 +18,7 @@ export const SOURCE_LABEL_HE: Record<string, string> = {
   instagram: 'אינסטגרם',
   facebook: 'פייסבוק',
   whatsapp: 'וואטסאפ',
+  whatsapp_chat: 'שיחה עם הבוט בוואטסאפ', // booked in the conversation by the bot (lib/waBooking), not from a link
   tiktok: 'טיקטוק',
   google: 'גוגל',
   post: 'פוסט',

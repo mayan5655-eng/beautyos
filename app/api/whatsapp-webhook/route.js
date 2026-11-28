@@ -29,6 +29,8 @@ import { isAuthorizedWebhook, webhookUnauthorized } from "../../../lib/webhookAu
 import { optOutFields, isOptOutReply } from "../../../lib/marketingConsent";
 import { phoneVariants } from "../../../lib/clientData";
 import { mapGreenApiDeliveryStatus } from "../../../lib/greenApi/deliveryStatus.ts";
+import { chatBookingOn } from "../../../lib/waBooking/gate";
+import { chatBookingReply } from "./chatBooking";
 
 const supabase = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_URL,
@@ -134,7 +136,7 @@ async function shouldBotReply(tenantId) {
   return true;
 }
 // Generate the AI reply directly (no network hop) - faster and more reliable
-async function generateReply({ message, clientName, tenantId, history = [] }) {
+async function generateReply({ message, clientName, tenantId, history = [], senderPhone = "" }) {
   const [settingsRes, servicesRes] = await Promise.all([
     supabase.from("settings").select("*").eq("tenant_id", tenantId).limit(1),
     supabase.from("service_prices").select("*").eq("tenant_id", tenantId).or(ACTIVE_OR_NULL),
@@ -143,6 +145,17 @@ async function generateReply({ message, clientName, tenantId, history = [] }) {
   const settings =
     settingsRes.data && settingsRes.data.length > 0 ? settingsRes.data[0] : {};
   const services = servicesRes.data || [];
+
+  // The bot that books in the conversation (lib/waBooking): only for a business switched on for it, and only with the
+  // platform's switch on. If anything in it fails before a booking, she still gets the answer every business gets below.
+  if (chatBookingOn(settings)) {
+    try {
+      const out = await chatBookingReply({ anthropic, supabase, settings, services, tenantId, senderPhone, senderName: clientName, message, history, appUrl: APP_URL });
+      if (out) return out.text; // '' after a booking: the booking route's own confirmation is the message
+    } catch (e) {
+      console.error(`[whatsapp-webhook] chat booking failed for tenant ${tenantId}, answering without it:`, e?.message);
+    }
+  }
 
   const systemPrompt = buildSystemPrompt({ settings, services, tenantId, appUrl: APP_URL });
 
@@ -356,7 +369,7 @@ export async function POST(request) {
     await recordInbound(supabase, { tenantId, phone: senderPhone, body: text, source: "greenapi" });
 
     // Generate the reply directly
-    const reply = await generateReply({ message: text, clientName: senderName, tenantId, history });
+    const reply = await generateReply({ message: text, clientName: senderName, tenantId, history, senderPhone });
 
     if (!reply) {
       return Response.json({ ok: true, noReply: true });
