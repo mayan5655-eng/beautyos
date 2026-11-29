@@ -815,3 +815,17 @@ body:has(.sheet-backdrop) [role="dialog"][aria-label="פתיחה בדפדפן ש
   .lp-block-shot { width: 210px; height: 290px; }
 }
 @media (prefers-reduced-motion: reduce) { .lp-panel, .lp-shot-wrap { animation: none; } }
+
+/* Landing strip (2026-11-29): the two strongest live differentiators and one framed real screen, between the hero and the three blocks. */
+.lp-strip { background: var(--k-petal); border-block: 1px solid var(--k-pink); padding: 24px 8px; }
+.lp-strip-in { max-width: 980px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 18px; }
+.lp-strip-lines { display: flex; flex-direction: column; gap: 10px; text-align: center; }
+/* The size follows the phone width so each sentence stays on one line from 360px up. */
+.lp-strip-line { margin: 0; font-size: clamp(12.5px, 3.5vw, 21px); line-height: 1.5; font-weight: 700; color: var(--k-green); text-wrap: balance; }
+.lp-strip-frame { width: 100%; max-width: 360px; overflow: hidden; border: 5px solid #1B1F1D; border-radius: 20px; background: var(--k-cream); box-shadow: 0 16px 30px -16px rgba(31, 58, 48, .55); }
+@media (min-width: 860px) {
+  .lp-strip { padding: 36px 20px; }
+  .lp-strip-in { flex-direction: row; justify-content: space-between; gap: 40px; }
+  .lp-strip-lines { text-align: right; gap: 16px; }
+  .lp-strip-frame { flex-shrink: 0; }
+}

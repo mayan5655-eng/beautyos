@@ -4,7 +4,7 @@
 // Server component: everything below is static HTML on first paint except DemoVideo (a poster until she presses play).
 //
 // Less-text pass (2026-11-25): a visitor must get what Kalmea is in five seconds, from pictures, not paragraphs.
-// Structure: the original hero (kept exactly as it was, owner 2026-11-25) -> three blocks (secretary, marketing, sales)
+// Structure: the original hero (kept exactly as it was, owner 2026-11-25) -> the two-line strip with one real screen -> three blocks (secretary, marketing, sales)
 // -> founder strip -> price -> FAQ (closed). No block below the hero and outside the FAQ is longer than 12 words. The long explanations of the
 // old page (cost table, comparison list, before/after rows, "a real day", price details, founder story) now live in the FAQ,
 // word for word where they were already documented; nothing that is not live today is promised anywhere.
@@ -45,6 +45,16 @@ const BLOCKS = [
     shot: "/landing/app-leads.jpg", alt: "צילום מסך של מסך הפניות ב-Kalmea",
   },
 ];
+
+// The highlighted strip under the hero (differentiators audit, 2026-11-29): at most two lines, each at most 12 words, and only
+// what is live for every business: the home screen shows who has not been back for her win-back period (90 days by default,
+// app/MarketingToday.jsx), and after a cancellation it asks whether to offer the slot (the "one question" card). The picture is a
+// real home-screen card of the demo business: the offer-to-the-waiting-list question, which she switches on herself.
+const STRIP_LINES = [
+  "לקוחה לא הגיעה 3 חודשים? Kalmea מזכירה לך להחזיר אותה.",
+  "תור התפנה? Kalmea מציעה לך את מי להזמין.",
+];
+const STRIP_SHOT = { src: "/landing/strip-freed-slot.jpg", alt: "צילום מסך מ-Kalmea: שאלה אם להכין הצעה לרשימת ההמתנה כשתור מתבטל" };
 
 // The comparison list of the old page (only what every business has today), now an FAQ answer.
 const COMPARE_EXTRAS = [
@@ -223,6 +233,20 @@ export default function LandingPage({ signedIn = false }) {
           </div>
         </div>
         )}
+      </section>
+
+      {/* ── 2b. STRIP: the two strongest live differentiators. "Reminds" and "suggests" only, nothing here says anything is sent. ── */}
+      <section className="lp-strip" data-testid="landing-strip">
+        <div className="lp-strip-in">
+          <div className="lp-strip-lines">
+            {STRIP_LINES.map((line) => (
+              <p key={line} className="lp-strip-line">{line}</p>
+            ))}
+          </div>
+          <div className="lp-strip-frame">
+            <Image src={STRIP_SHOT.src} alt={STRIP_SHOT.alt} width={760} height={480} loading="lazy" sizes="(max-width: 860px) 90vw, 360px" className="lp-shot-img" />
+          </div>
+        </div>
       </section>
 
       {/* ── 3. THREE BLOCKS: secretary, marketing, sales ──────────────────── */}

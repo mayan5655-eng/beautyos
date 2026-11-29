@@ -171,6 +171,7 @@ import IntakeBadge, { IntakeQueueSync } from "./IntakeBadge";
 import { intakeColumnReady } from "@/lib/intakeGate";
 import ApptDepositToggle from "./ApptDepositToggle";
 import MyDayCard from "./MyDayCard";
+import HomeShortcuts from "./HomeShortcuts";
 import { toastDurationMs, UNDO_SETTLE_MS } from "@/lib/toastDuration";
 import { apptStatus, APPT_STATUS_TONE_COLOR } from "@/lib/apptStatus";
 import { buildMyDay, myDayEnabled } from "@/lib/myDay";
@@ -9498,6 +9499,13 @@ ${MARKETING_FOOTER}`))}`;
  </div>}
  <FeeQuestions variant="home" pc={pc} pcTint={pcTint} toast={toast} onCharged={feeCharged}/>
  <IntakeQueueSync onQueued={refreshWaQueue}/>
+ {/* One tap to leads and to her booking page (app/HomeShortcuts.jsx), under the same switches as the navigation. While the 3-step
+     card is on, that card already has the booking link. */}
+ <HomeShortcuts style={{order:3}}
+   showLeads={viewAllowsTab(settings,"leads")&&isTabVisible(settings,"leads")} newLeads={newLeadsCount} onOpenLeads={()=>setActiveTab("leads")}
+   showBooking={!!settings?.tenant_id&&fbView!=="active"}
+   pageUrl={mySlug?`/${encodeURIComponent(mySlug)}`:`/book?t=${encodeURIComponent(settings?.tenant_id||"")}`}
+   onCopyBooking={()=>copyPublicLink("book")}/>
  <button type="button" onClick={()=>{if(guardWrite())return;setPhotoPost({clientName:""});}} data-testid="photo-to-post-open" className="glass-card card-boxed" style={{order:3,display:"flex",alignItems:"center",gap:12,width:"100%",maxWidth:1180,marginInline:"auto",marginBottom:12,padding:"14px 17px",textAlign:"right",cursor:"pointer",fontFamily:"inherit",border:"1px solid var(--line)"}}>
  <span aria-hidden style={{width:40,height:40,borderRadius:"50%",background:"var(--ink)",color:"var(--surface)",display:"flex",alignItems:"center",justifyContent:"center",flex:"none"}}><Icon name="camera" size={18}/></span>
  <span style={{flex:1}}>

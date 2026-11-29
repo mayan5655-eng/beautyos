@@ -199,5 +199,35 @@ ok('mobile first: the original hero is a single column, and the three blocks sta
   assert.doesNotMatch(css, /lp-hero2/, 'the replaced hero left no CSS behind');
 });
 
+ok('strip: right below the hero and above the three blocks, two lines of at most 12 words, one framed real screen', () => {
+  const at = (s: string) => page.indexOf(s);
+  assert.ok(at('2. HERO') < at('data-testid="landing-strip"') && at('data-testid="landing-strip"') < at('data-testid="landing-blocks"'));
+  const lines = [...page.slice(at('const STRIP_LINES = ['), at('const STRIP_SHOT')).matchAll(/^\s*"([^"]+)",$/gm)].map((m) => m[1]);
+  assert.deepEqual(lines, [
+    'לקוחה לא הגיעה 3 חודשים? Kalmea מזכירה לך להחזיר אותה.',
+    'תור התפנה? Kalmea מציעה לך את מי להזמין.',
+  ]);
+  for (const line of lines) {
+    assert.ok(words(line) <= 12, line);
+    // "Reminds" and "suggests" only: nothing here says a message goes out.
+    assert.doesNotMatch(line, /שולחת|נשלח|שליחה|אוטומט|לבד/, line);
+  }
+  const strip = page.slice(at('2b. STRIP'), at('3. THREE BLOCKS'));
+  assert.equal((strip.match(/<Image /g) || []).length, 1, 'one screenshot');
+  assert.match(strip, /className="lp-strip-frame"/);
+  assert.match(page, /src: "\/landing\/strip-freed-slot\.jpg"/);
+  assert.ok(existsSync('public/landing/strip-freed-slot.jpg'));
+  assert.doesNotMatch(strip, /pillBtn|href=/, 'no extra button or link');
+  assert.match(css, /\.lp-strip-frame \{[^}]*border: 5px solid/);
+});
+
+ok('strip: each line is backed by the product (the 90-day win-back row at home, the freed-slot question that only prepares)', () => {
+  assert.match(rd('lib/clientActivity.ts'), /return n >= 30 && n <= 365 \? n : 90;/, '90 days, the "3 months" of the first line');
+  assert.match(rd('app/MarketingToday.jsx'), /const showWinback = historyReady && coldCount > 0;/);
+  const app = rd('app/beautyos.jsx');
+  assert.match(app, /onOpenWinback=\{\(\)=>setShowLapsed\(true\)\}/);
+  assert.match(app, /להציע אותו בוואטסאפ ללקוחות מתאימות\?/);
+  assert.match(app, /explicitConfirm: true, mode: "prepare"/, 'a yes prepares messages, she sends them');
+});
 
 console.log(`${n} passed`);
