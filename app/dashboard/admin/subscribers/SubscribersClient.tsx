@@ -24,6 +24,8 @@ import { daysHe } from '@/lib/planCopy'
 import { FOUNDER_LABEL_HE } from '@/lib/founder'
 import { FEEDBACK_QUESTIONS, NOT_YET, faceFor } from '@/lib/feedbackBanner'
 import type { FeedbackRow } from '@/lib/feedbackBanner'
+import { pilotFunnel, sentShare, PILOT_DAYS, PILOT_TARGETS } from '@/lib/pilotTest'
+import type { BotDrafts } from '@/lib/pilotTest'
 
 // ── tokens (all from app/globals.css) ──────────────────────────────────────
 const ink = 'var(--ink)'
@@ -125,8 +127,9 @@ function FeedbackBlock({ answer }: { answer: FeedbackRow }) {
   )
 }
 
-export default function SubscribersClient({ rows: initialRows, notesAvailable, metricsAvailable, feedback, feedbackAvailable, nowIso }: {
+export default function SubscribersClient({ rows: initialRows, notesAvailable, metricsAvailable, feedback, feedbackAvailable, nowIso, botDrafts = null }: {
   rows: SubscriberRow[]
+  botDrafts?: BotDrafts | null
   notesAvailable: boolean
   metricsAvailable: boolean
   feedback: Record<string, FeedbackRow>
@@ -193,6 +196,8 @@ export default function SubscribersClient({ rows: initialRows, notesAvailable, m
           </div>
         ))}
       </div>
+
+      <PilotCard rows={rows} now={now} botDrafts={botDrafts} />
 
       {waiting > 0 && (
         <button type="button" onClick={() => { setOnlyWaiting(true); setFilter('all') }}
@@ -282,6 +287,40 @@ export default function SubscribersClient({ rows: initialRows, notesAvailable, m
         <SubscriberCard key={r.id} row={r} now={now} notesAvailable={notesAvailable} answer={feedback[r.id]} onSaved={onSaved} />
       ))}
     </div>
+  )
+}
+
+// The two-week test from Idan Waller's stress test (lib/pilotTest.ts): his success line, and the bot in draft-for-approval mode.
+function PilotCard({ rows, now, botDrafts }: { rows: SubscriberRow[]; now: Date; botDrafts: BotDrafts | null }) {
+  const f = pilotFunnel(rows, now)
+  const steps = [
+    { n: f.signups, target: PILOT_TARGETS.signups, label: 'נרשמו' },
+    { n: f.whatsapp, target: PILOT_TARGETS.whatsapp, label: 'הגדירו וואטסאפ' },
+    { n: f.messaging, target: PILOT_TARGETS.messaging, label: 'שלחו הודעה ללקוחה' },
+  ]
+  const share = botDrafts ? sentShare(botDrafts) : null
+  return (
+    <section aria-label="מבחן השבועיים" data-testid="pilot-card" style={{ ...card, background: cream, boxShadow: 'none' }}>
+      <div style={{ fontFamily: display, fontSize: 18, fontWeight: 800, color: green }}>מבחן השבועיים</div>
+      <p style={{ ...muted, fontSize: 12, marginBottom: 10 }}>מי שנרשמה ב-{PILOT_DAYS} הימים האחרונים, מול היעד של וולר.</p>
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 8 }}>
+        {steps.map((st) => (
+          <div key={st.label} style={{ background: 'var(--surface)', borderRadius: 'var(--r-md)', padding: '10px 12px' }}>
+            <div style={{ fontFamily: display, fontSize: 24, fontWeight: 800, color: st.n >= st.target ? green : rose }}>
+              {st.n}<span style={{ fontSize: 14, fontWeight: 700, color: ink3 }}> / {st.target}</span>
+            </div>
+            <div style={{ ...muted, fontSize: 12 }}>{st.label}</div>
+          </div>
+        ))}
+      </div>
+      <div style={{ marginTop: 12, fontSize: 14, color: ink, lineHeight: 1.6 }}>
+        <strong>תשובות הבוט ב-{PILOT_DAYS} יום: </strong>
+        {botDrafts === null ? <span style={{ color: ink3 }}>לא הצלחנו לספור כרגע.</span>
+          : botDrafts.total === 0 ? <span style={{ color: ink3 }}>עוד אין.</span>
+          : <span data-testid="pilot-bot">{botDrafts.sent} נשלחו, {botDrafts.skipped} נדחו, {botDrafts.waiting} מחכות{botDrafts.failed ? `, ${botDrafts.failed} נכשלו` : ''}{share !== null ? ` · ${share}% נשלחו בלי שנדחו` : ''}</span>}
+      </div>
+      <p style={{ ...muted, fontSize: 12, marginTop: 4 }}>&quot;נשלחו&quot; כולל תשובות שתיקנת בוואטסאפ לפני השליחה, את זה המערכת לא רואה. אם תיקנת, כדאי לרשום לעצמך כמה.</p>
+    </section>
   )
 }
 

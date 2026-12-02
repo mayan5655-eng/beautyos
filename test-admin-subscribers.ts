@@ -130,7 +130,10 @@ ok('the loader never reads a cosmetician\'s clients; the route writes only the n
   // Since 2026-10-20 the reads live in lib/subscribersData.ts (shared with the morning digest); the loader only gates and sorts.
   const loader = strip(rd('app/dashboard/admin/subscribers/loader.ts')) + '\n' + strip(rd('lib/subscribersData.ts'));
   const from = [...loader.matchAll(/\.from\('([^']+)'\)/g)].map((m) => m[1]).sort();
-  assert.deepEqual([...new Set(from)], ['admin_tenant_contacts', 'billing_subscriptions', 'platform_admins', 'product_feedback', 'settings', 'tenants', 'wa_cloud_messages']);
+  assert.deepEqual([...new Set(from)], ['admin_tenant_contacts', 'billing_subscriptions', 'platform_admins', 'product_feedback', 'settings', 'tenants', 'wa_cloud_messages', 'whatsapp_messages']);
+  // The two-week test counts the bot's replies (lib/pilotTest.ts): which business and what happened, never the text, phone or name.
+  assert.match(loader, /\.from\('whatsapp_messages'\)\.select\('tenant_id, status'\)\.eq\('type', 'ai_agent_reply'\)/);
+  assert.doesNotMatch(loader, /message_body|recipient_phone|recipient_name/);
   assert.doesNotMatch(loader, /select\('\*'\)|\.insert\(|\.update\(|\.upsert\(|\.delete\(/);
   for (const line of loader.split('\n').filter((l) => /console\./.test(l))) assert.doesNotMatch(line, /phone|email|\$\{/, line);
   const route = strip(rd('app/api/admin/tenant-contact/route.ts'));
