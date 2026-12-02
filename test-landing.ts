@@ -57,7 +57,8 @@ ok('no claim about an answering bot, and the win-back day count is the app defau
 });
 
 ok('who is behind Kalmea has no invented numbers, names or quotes', () => {
-  const section = page.slice(page.indexOf('8b. WHO IS BEHIND'), page.indexOf('9. DEMO'));
+  // Since 2026-12-02 (workshop design): the founder copy runs up to the article link, which is its own line.
+  const section = page.slice(page.indexOf('WHO IS BEHIND KALMEA'), page.indexOf('END FOUNDER COPY'));
   assert.match(section, /קוסמטיקאית מוסמכת/);
   const text = [...section.matchAll(/>([^<>{}]+)</g)].map((m) => m[1]).join(' ');
   assert.ok(text.length > 40);
@@ -85,53 +86,41 @@ ok('the share card title matches the Hebrew page title', () => {
 
 ok('the page carries no long dashes or arrows, and says who it is for in the hero', () => {
   const copy = (s: string) => s.replace(/^\s*(\/\/|\{?\/\*).*$/gm, '');
-  for (const src of [page, cost, rd('app/landing/PhoneMock.jsx'), meta]) assert.doesNotMatch(copy(src), /[—–←]| -- /);
-  const hero = page.slice(page.indexOf('2. HERO'), page.indexOf('3. BEFORE AND AFTER'));
-  assert.match(hero, /<h1[^>]*>קוסמטיקאית או מניקוריסטית שעובדת לבד\?<\/h1>/, 'who it is for IS the headline');
+  for (const src of [page, cost, meta]) assert.doesNotMatch(copy(src), /[—–←]| -- /);
+  const hero = page.slice(page.indexOf('HERO: who it is for'), page.indexOf('01 THE PROBLEM'));
+  // Workshop design (owner, 2026-12-02): who it is for is the line right above the headline; the headline is no longer a
+  // direct question to the reader (Meta's personal-attributes policy, from the workshop's stress test).
+  const kicker = hero.indexOf('נבנתה על ידי קוסמטיקאית, בשביל קוסמטיקאיות ומניקוריסטיות שעובדות לבד');
+  assert.ok(kicker > 0 && kicker < hero.indexOf('<h1'));
   assert.match(page, /photo-cosmetician\.jpg/);
-  assert.match(page, /photo-manicure\.jpg/);
 });
 
-ok('owner, 2026-11-17: the hero shows her own explainer reel, with sound, and the file is there', () => {
-  const hero = page.slice(page.indexOf('2. HERO'), page.indexOf('3. BEFORE AND AFTER'));
-  assert.match(page, /const HERO_VIDEO = true;/);
-  assert.match(hero, /<DemoVideo mp4="\/media\/landing-founder\.mp4" poster="\/media\/landing-founder\.jpg"[^>]*\bsound\b/);
+ok('owner, 2026-11-17: her own explainer reel is on the page, with sound, and the file is there', () => {
+  assert.match(page, /<DemoVideo mp4="\/media\/landing-founder\.mp4" poster="\/media\/landing-founder\.jpg"[^>]*\bsound\b/);
   assert.ok(existsSync('public/media/landing-founder.mp4') && existsSync('public/media/landing-founder.jpg'));
 });
 
-ok('owner, 2026-10-30: nothing AI-made on the page, every screen is a real one, nothing claims more than the product does', () => {
+ok('owner, 2026-10-30: nothing AI-made on the page, nothing claims more than the product does', () => {
   assert.doesNotMatch(page, /\/defaults\//, 'the /defaults/ pictures are AI-generated');
   assert.doesNotMatch(page, /presenter|PRESENTER|דמות AI/);
   for (const m of page.matchAll(/"\/landing\/([\w-]+\.jpg)"/g)) assert.ok(existsSync(`public/landing/${m[1]}`), m[1]);
-  assert.equal((page.match(/shot: "\/landing\/app-/g) || []).length, 6, 'five areas and the booking moment');
   // Automatic WhatsApp is off (platform_settings), so reminders are "ready to send" until it is switched on.
   assert.doesNotMatch(page, /תזכורות אוטומטיות/);
   assert.match(page, /תזכורות מוכנות לשליחה/);
   assert.doesNotMatch(page, /[״"]\s*[א-ת ]+\s*[״"]\s*-\s*[א-ת]+/, 'no quoted testimonial');
+  // The workshop draft's samples never reach the page.
+  const visible = page.replace(/^\s*(\/\/|\{?\/\*).*$/gm, '');
+  assert.doesNotMatch(visible, /4\.9|120\+|\$\d|joined this week|Sapir|Lina Haddad/);
+  // Answering messages is announced, not claimed, until the central number sends.
+  assert.match(page, /מענה להודעות וואטסאפ בזמן טיפול[^<]*<span className="tag">בקרוב<\/span>/);
 });
 
 ok('the in-action clips exist and nothing loads before play', () => {
   const ids = [...page.matchAll(/\{ id: "(\w+)", title:/g)].map((m) => m[1]);
-  assert.deepEqual(ids, ['leads', 'booking', 'messages', 'content', 'data']);
+  assert.deepEqual(ids, ['booking', 'messages', 'leads']);
   for (const id of ids) for (const ext of ['mp4', 'jpg']) assert.ok(existsSync(`public/media/landing-${id}.${ext}`));
   assert.match(rd('app/landing/DemoVideo.jsx'), /preload="none"/);
-});
-
-ok('before and after: soft red and green in pairs, finished picture without JS, no sound', () => {
-  const ba = rd('app/landing/BeforeAfter.jsx');
-  assert.match(page, /<BeforeAfter rows=\{beforeAfterRows\(claims\)\} \/>/);
-  // 8 written inline plus the no-show row and the reschedule row: ten pairs, the most the section should carry.
-  const list = page.slice(page.indexOf('const BEFORE_AFTER = ['), page.indexOf('function beforeAfterRows'));
-  assert.equal((list.match(/before: "/g) || []).length + (list.match(/^\s+(NO_SHOW_READY|RESCHEDULE),$/gm) || []).length, 10);
-  // Avatar pass (2026-11-22): six rows on the page, the other four kept behind BEFORE_AFTER_SHORT.
-  assert.match(page, /const BEFORE_AFTER_SHORT = true;/);
-  assert.equal((list.match(/extra: true/g) || []).length, 4);
-  assert.match(page, /BEFORE_AFTER_SHORT \? BEFORE_AFTER\.filter\(\(r\) => !r\.extra\) : BEFORE_AFTER/);
-  for (const icon of [...page.matchAll(/icon: "(\w+)"/g)].map((m) => m[1])) assert.match(ba, new RegExp(`\\b${icon}: "M`), `icon ${icon} has a path`);
-  assert.doesNotMatch(ba, /use client|autoplay|<audio|AudioContext/i);
-  const css = rd('app/globals.css');
-  assert.match(css, /\.lp-ba-cell\.is-before \{ background: #FBF0EE/);
-  assert.match(css, /\.lp-ba-cell\.is-after \{ background: #EEF4EE/);
+  assert.match(page, /השמות בהקלטות בדויים, ושום הודעה לא נשלחה באמת/);
 });
 
 ok('the landing page leaves out the business line, terms and privacy keep it', () => {
@@ -139,22 +128,15 @@ ok('the landing page leaves out the business line, terms and privacy keep it', (
   for (const f of ['app/terms/page.tsx', 'app/privacy/page.tsx']) assert.doesNotMatch(rd(f), /showBusinessLine/);
 });
 
-ok('a real day: three moments, and the "with" side never says a message went out by itself', () => {
-  const m = page.slice(page.indexOf('const MOMENTS'), page.indexOf('const AREAS'));
-  assert.equal((m.match(/\bid: "/g) || []).length, 3);
-  assert.doesNotMatch(m, /נשלח/);
-  assert.match(rd('app/landing/ClinicDay.jsx'), /שום דבר לא יוצא בלי שאת שולחת/);
-});
-
 ok('the free month without a credit card is said at every call to action', () => {
   const links = page.split('href="/signup"').length - 1;
-  assert.equal(links, 3);
+  assert.equal(links, 4); // header, hero, price card, final
   assert.ok((page.match(/בלי כרטיס אשראי/g) || []).length >= 4);
   assert.match(page, /בלי כרטיס אשראי ובלי התחייבות/);
 });
 
 ok('avatar pass: both businesses named up top, a demo for each in the hero, and the existing-clients question answered', () => {
-  const hero = page.slice(page.indexOf('2. HERO'), page.indexOf('3. BEFORE AND AFTER'));
+  const hero = page.slice(page.indexOf('HERO: who it is for'), page.indexOf('01 THE PROBLEM'));
   assert.match(hero, /data-testid="hero-demos"/);
   assert.match(hero, /DEMOS\.map/);
   assert.doesNotMatch(hero, /<Link href=\{d\.href\}/, 'demo links are plain <a>, no prefetch');
@@ -166,40 +148,20 @@ ok('avatar pass: both businesses named up top, a demo for each in the hero, and 
 
 console.log(`${n} passed`);
 
-// Landing focus (2026-10-13): one prominent action, everything else quiet.
+// Landing sharpen (2026-11-10), kept through the workshop design (2026-12-02): founder line up top, a concrete hero line,
+// and only claims that are live for every business.
 {
-  const hero = page.slice(page.indexOf('2. HERO'), page.indexOf('3. BEFORE AND AFTER'));
-  assert.equal((hero.match(/style=\{pillBtn\}/g) || []).length, 1, 'one prominent button in the hero');
-  assert.match(hero, /href="\/signup"[^>]*style=\{pillBtn\}>התחילי חודש בחינם/);
-  assert.match(hero, /href="#how"/); // the second action is a quiet link down to the real day
-  const demo = page.slice(page.indexOf('9. DEMO'), page.indexOf('9b. FAQ'));
-  assert.doesNotMatch(demo, /boxShadow: "var\(--shadow-sm\)"/); // the two big cards are gone
-  assert.match(demo, /DEMOS\.map/);
-  assert.match(demo, /מניקוריסטיות/);
-  const finalCta = page.slice(page.indexOf('10. FINAL CTA'));
-  assert.equal((finalCta.match(/style=\{pillBtn\}/g) || []).length, 1);
-  console.log('ok - landing focus: one prominent action in the hero and at the end, demo as quiet links');
-}
-
-// Landing sharpen (2026-11-10): founder line up top, a concrete hero line, and only claims that are live for every business.
-{
-  const hero = page.slice(page.indexOf('2. HERO'), page.indexOf('3. BEFORE AND AFTER'));
-  const kicker = hero.indexOf('<p className="lp-kicker">נבנתה על ידי קוסמטיקאית, בשביל קוסמטיקאיות ומניקוריסטיות</p>');
-  assert.ok(kicker > 0 && kicker < hero.indexOf('<h1'), 'the founder line sits right above the headline');
-  assert.match(hero, /<p className="lp-h1-sub">את מטפלת בלקוחות\. Kalmea עוזרת לך לטפל בעסק\.<\/p>/);
-  assert.match(page, /נולדה מתוך הקליניקה/, 'the founder section at the bottom stays');
+  const hero = page.slice(page.indexOf('HERO: who it is for'), page.indexOf('01 THE PROBLEM'));
+  assert.match(page, /נולדה מתוך הקליניקה/, 'the founder section stays');
   // The hero line names the deposit only while deposits are on for everyone; otherwise the same line without it.
   assert.match(hero, /claims\.deposits \? "יומן, קופה ושיווק במערכת אחת\. הלקוחות קובעות, משלמות מקדמה ומזיזות תור לבד\." : "יומן, קופה ושיווק במערכת אחת\. הלקוחות קובעות ומזיזות תור לבד\."/);
   assert.equal((page.match(/משלמות מקדמה/g) || []).length, 1);
-  // Deposit rows exist only as the deposit-on swap, and the Grow requirement is said next to them.
-  assert.match(page, /if \(!claims\.deposits\) return rows;/);
-  assert.match(page, /claims\.depositBit \? NO_SHOW_DEPOSIT_BIT : NO_SHOW_DEPOSIT/);
-  assert.match(page, /\{claims\.deposits && <p className="lp-fine" data-testid="deposit-note">[^<]*Grow[^<]*<\/p>\}/);
-  assert.match(page, /after: "מזיזה לבד, לפי מדיניות הביטול שלך"/);
+  // The Grow requirement is said next to any deposit claim.
+  assert.match(page, /\{claims\.deposits && <p className="note" data-testid="deposit-note"[^>]*>[^<]*Grow[^<]*<\/p>\}/);
   // Not claimed: automatic reminders (off).
   assert.doesNotMatch(page, /תזכורות אוטומטיות|נשלחות אוטומטית/);
-  // The intake gate is live (its migration ran 2026-11-10). The form is digital; the patch test is never called digital.
-  assert.match(page, /before: "ניירת והצהרות בריאות", after: "הצהרת בריאות דיגיטלית לפני הטיפול, ותזכורת לבדיקת רגישות ללקוחה חדשה"/);
+  // The patch test is never called digital.
+  assert.match(page, /הצהרת בריאות דיגיטלית ותזכורת לבדיקת רגישות/);
   assert.doesNotMatch(page, /בדיקת רגישות דיגיטלית/);
   // The terms say the launch price may change with notice, so the page promises no lock-in.
   assert.doesNotMatch(page, /נשארת על המחיר/);
@@ -207,6 +169,5 @@ console.log(`${n} passed`);
   // Testimonials: a slot that renders nothing while the list is empty.
   assert.match(page, /<Testimonials \/>/);
   assert.match(rd('app/landing/Testimonials.jsx'), /if \(list\.length === 0\) return null;/);
-  console.log('ok - landing sharpen: founder kicker, concrete hero line, deposit claims behind the live switch, no lock-in promise');
+  console.log('ok - landing sharpen: founder line, concrete hero line, deposit claims behind the live switch, no lock-in promise');
 }
-

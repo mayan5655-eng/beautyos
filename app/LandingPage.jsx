@@ -1,33 +1,58 @@
 // app/LandingPage.jsx
 //
-// The real / for a logged-out visitor - what an ad click actually hits.
-// Server component by default: everything below is static HTML on first
-// paint except the small client islands (Reveal, CostTable, ClinicDay).
+// The real / for every visitor - what an ad click actually hits.
+// Since 2026-12-02 (owner: "כן, להעביר") it is the design from Idan Waller's workshop, in Hebrew and Kalmea's colours
+// (app/landing/waller.css, scoped under .wl). Server component: static HTML on first paint except the small client
+// islands (Motion, DemoVideo).
 //
-// Owner, 2026-10-30: says who it is for in the headline, sells what changes in her day, and looks like a real company. So: no AI images
-// or AI faces (the photos are real, from Pexels, free for commercial use: 10600175 and 4677852), no invented testimonials or numbers,
-// and every screen in public/landing/app-*.jpg is a real screenshot of the demo tenant (marketing/landing-shots.mjs).
-// Reminders and messages are "ready to send", never "sent for her": platform_settings.whatsapp_auto_utility_enabled is off.
+// The owner's rules that still hold (2026-10-30, 2026-11-16, 2026-12-02):
+//   - Says who it is for at the top, sells what changes in her day.
+//   - No AI images or AI faces (the hero photo is real, Pexels 10600175), no invented testimonials, ratings or numbers.
+//     The workshop draft's 4.9 rating, "120+ users", customer quotes and dollar plans were samples and are NOT here.
+//   - Answering WhatsApp messages is "בקרוב" until the central number sends (platform_settings.whatsapp_auto_utility_enabled
+//     is off); reminders and messages are "ready to send", never "sent for her".
+//   - The launch price only, no struck price; "זה המחיר הסופי"; Kalmea takes no cut of her sales.
+//   - No direct question to the reader about who she is in the headline (Meta's personal-attributes ad policy).
 
 import Image from "next/image";
 import Link from "next/link";
-import Reveal from "./landing/Reveal";
-import CostTable from "./landing/CostTable";
-import BeforeAfter from "./landing/BeforeAfter";
-import ClinicDay from "./landing/ClinicDay";
 import DemoVideo from "./landing/DemoVideo";
+import Motion from "./landing/Motion";
+import Testimonials from "./landing/Testimonials";
+import CostTable from "./landing/CostTable";
 import PublicFooterLinks from "./PublicFooterLinks";
 import KalmeaLegalFooter from "./KalmeaLegalFooter";
+import PublicAnalytics from "./PublicAnalytics";
+import MetaPixel from "./MetaPixel";
 import { supportWhatsAppUrl } from "@/lib/support";
 import { PLAN_PRICES, priceHe, annualPlanEnabled } from "@/lib/pricing";
 import { annualOfferHe, daysHe } from "@/lib/planCopy";
 import { publicGraceDays } from "@/lib/planState";
-import PublicAnalytics from "./PublicAnalytics";
-import MetaPixel from "./MetaPixel";
-import Testimonials from "./landing/Testimonials";
 import { landingClaims } from "@/lib/landingClaims";
+import "./landing/waller.css";
 
-// No receptionist row (2026-11-16 audit, owner decision): most cosmeticians work alone, so it inflated the "saving".
+const PAINS = [
+  { h: "הודעות שלא הספקת לענות עליהן.", p: "את באמצע טיפול, הטלפון מצפצף, ועד שאת מתפנה היא כבר קבעה אצל מישהי אחרת." },
+  { h: "חמישה כלים, חמישה חשבונות.", p: "יומן, קופה, חשבוניות, עיצוב ושיווק. ואף אחד מהם לא מדבר עם השני." },
+  { h: "אין זמן לשיווק.", p: "את המטפלת, המזכירה ומנהלת הרשתות. השיווק נדחה לסוף היום, ושוב לא קורה." },
+];
+
+// Real recordings of the demo tenant (marketing/landing-clips.mjs). Nothing in them is sent or saved.
+const CLIPS = [
+  { id: "booking", title: "לקוחה קובעת תור", text: "לבד, מהקישור שלך, גם באמצע הלילה." },
+  { id: "messages", title: "הודעות מוכנות", text: "תזכורות והודעות חזרה. את עוברת ושולחת." },
+  { id: "leads", title: "נכנסה מתעניינת", text: "והיא לא הולכת לאיבוד בין ההודעות." },
+];
+
+// Each step is live for every business: email signup, contacts / pasted-list import, the personal booking link.
+const STEPS = [
+  { b: "נרשמות בחינם", p: "אימייל וסיסמה. בלי כרטיס אשראי." },
+  { b: "מעבירות את הלקוחות", p: "מאנשי הקשר בטלפון או מרשימה, בלי להקליד מחדש." },
+  { b: "משתפות את הקישור", p: "בביו באינסטגרם ובוואטסאפ, והלקוחות קובעות לבד." },
+];
+
+// "Five tools, five bills" in numbers. No receptionist row (2026-11-16 audit, owner decision): most cosmeticians work alone,
+// so it inflated the "saving". The 40 Under 40 profile quotes these sums.
 const COST_ROWS = [
   { label: "מערכת לניהול תורים", low: 99, high: 379 },
   { label: "הנהלת חשבונות / חשבוניות", low: 32, high: 89 },
@@ -38,69 +63,8 @@ const COST_ROWS = [
 const TOTAL_LOW = COST_ROWS.reduce((s, r) => s + r.low, 0);
 const TOTAL_HIGH = COST_ROWS.reduce((s, r) => s + r.high, 0);
 
-// Every "with" side is live for every business. The no-show row depends on a deployment switch and is decided per request by
-// beforeAfterRows() below (lib/landingClaims.ts): the deposit claim only while Grow deposits are really on for everyone.
-const NO_SHOW_READY = { icon: "clock", before: "לקוחות שלא מגיעות לתורים", after: "תזכורות מוכנות לשליחה, יום לפני כל טיפול" };
-const NO_SHOW_DEPOSIT = { icon: "card", before: "לקוחות שלא מגיעות לתורים", after: "מקדמה כבר בקביעת התור, ומדיניות ביטול שהלקוחה מאשרת מראש" };
-const NO_SHOW_DEPOSIT_BIT = { icon: "card", before: "לקוחות שלא מגיעות לתורים", after: "מקדמה בכרטיס או בביט כבר בקביעת התור, ומדיניות ביטול שהלקוחה מאשרת מראש" };
-// Self-reschedule (lib/reschedule.ts, app/confirm/RescheduleFlow.jsx) works for every business, from the link in her reminder.
-const RESCHEDULE = { icon: "move", before: "לקוחה רוצה להזיז תור", after: "מזיזה לבד, לפי מדיניות הביטול שלך" };
-
-const BEFORE_AFTER = [
-  { icon: "chat", before: "הודעות וואטסאפ שלא נגמרות", after: "לקוחות קובעות תורים בעצמן, 24/7" },
-  NO_SHOW_READY,
-  RESCHEDULE,
-  { icon: "calendar", before: "חורים ריקים ביומן", after: "תור שהתפנה? Kalmea שואלת אם להציע אותו" },
-  { icon: "heart", before: "לקוחות קבועות שנעלמות בלי ששמת לב", after: "הודעת חזרה מוכנה ללקוחה שלא הגיעה מזמן" },
-  { icon: "spark", before: "שעות על יצירת פוסטים ושיווק", after: "פוסטים וקמפיינים בעזרת AI, בצבעים שלך" },
-  { icon: "wallet", before: "שכחת לגבות או לתעד תשלום", after: "קופה ומעקב אחר תשלומים וחבילות", extra: true },
-  { icon: "layers", before: "מעבר בין כמה מערכות ואפליקציות", after: "יומן, לקוחות ושיווק במקום אחד", extra: true },
-  { icon: "chart", before: "אין לך מושג ברור כמה הרווחת", after: "דוחות שמראים לך מה קורה בעסק", extra: true },
-  // The intake gate (lib/intakeGate.ts), live since add_reschedule_intake_2026-11-09.sql ran (verified 2026-11-10). She turns it on
-  // per service. The form is a digital link; the patch test is a flag and a line to the client, not a digital test, so the copy says so.
-  { icon: "doc", before: "ניירת והצהרות בריאות", after: "הצהרת בריאות דיגיטלית לפני הטיפול, ותזכורת לבדיקת רגישות ללקוחה חדשה", extra: true },
-];
-
-// Avatar pass (2026-11-22): the section shows her six strongest pains; the four "extra" rows stay in the code behind this flag.
-// Each one is still said further down: payments and reports in the five areas, one place in the cost table, the health
-// declaration in the comparison list.
-const BEFORE_AFTER_SHORT = true;
-
-function beforeAfterRows(claims) {
-  const rows = BEFORE_AFTER_SHORT ? BEFORE_AFTER.filter((r) => !r.extra) : BEFORE_AFTER;
-  if (!claims.deposits) return rows;
-  // With deposits on, the no-show row speaks about the deposit; the ready reminders keep their place in "a real day" below.
-  const deposit = claims.depositBit ? NO_SHOW_DEPOSIT_BIT : NO_SHOW_DEPOSIT;
-  return rows.map((r) => (r === NO_SHOW_READY ? deposit : r));
-}
-
-// The moments of the day. Made-up names; each "with" side is what the product really does, and what needs her OK waits for it.
-const MOMENTS = [
-  {
-    id: "night", tab: "22:43 בלילה", title: "22:43. לקוחה רוצה תור, ואת כבר לא עובדת.",
-    before: { screen: "whatsapp", props: { time: "22:43", text: "היי, יש לך תור לטיפול פנים השבוע?", status: "מחכה לך לבוקר" }, text: "ההודעה מחכה לבוקר, ועד אז היא אולי כבר קבעה אצל מישהי אחרת." },
-    after: { shot: "/landing/app-booking.jpg", alt: "צילום מסך של דף ההזמנות של Kalmea בטלפון", text: "הלקוחה נכנסת לקישור ההזמנות האישי שלך ובוחרת תור בעצמה. בבוקר הוא כבר ביומן." },
-  },
-  {
-    id: "gone", tab: "לקוחה נעלמה", title: "לקוחה לא חזרה כבר שלושה חודשים. שמת לב?",
-    before: { screen: "client", props: { name: "נועה לוי", line: "לקוחה קבועה", last: "לפני 4 חודשים", note: "אף אחת לא שמה לב שהיא הפסיקה להגיע." }, text: "לקוחה שהגיעה במשך שנים מפסיקה להגיע, ואף אחת לא שמה לב." },
-    after: { screen: "draft", props: { to: "נועה", text: "היי נועה, מזמן לא התראינו ואני חושבת עלייך. רוצה שנקבע לך טיפול?" }, text: "Kalmea מזהה לקוחה שלא חזרה אחרי 90 יום ומכינה לך הודעה אישית. את קובעת כמה ימים, ואת שולחת." },
-  },
-  {
-    id: "gap", tab: "תור שהתפנה", title: "יש לך שעה פנויה מחר. מי דואגת למלא אותה?",
-    before: { screen: "day", props: { rows: [{ time: "12:30", text: "מניקור ג'ל, דנה" }, { time: "14:00", text: "התפנה", empty: true }, { time: "15:30", text: "טיפול פנים, רונית" }], note: "ביטול ברגע האחרון." }, text: "ביטול ברגע האחרון משאיר שעה ריקה ביומן." },
-    after: { screen: "offer", props: { text: "התפנה תור מחר ב-14:00. להציע אותו בוואטסאפ ללקוחות מתאימות?" }, text: "Kalmea מזהה את התור שהתפנה ושואלת אותך אם להציע אותו ללקוחות מתאימות." },
-  },
-];
-
-// The five areas. Each one: a real screen, a short title, and what it changes in her day.
-const AREAS = [
-  { shot: "/landing/app-client.jpg", alt: "צילום מסך של כרטיס לקוחה ב-Kalmea", title: "ניהול תורים ולקוחות", text: "כל מה שחשוב לדעת על הלקוחה שלך, במקום אחד." },
-  { shot: "/landing/app-content.jpg", alt: "צילום מסך של מסך התוכן והתבניות ב-Kalmea", title: "שיווק והחזרת לקוחות", text: "פוסטים בצבעים שלך, והודעה מוכנה ללקוחה שלא חזרה." },
-  { shot: "/landing/app-cashier.jpg", alt: "צילום מסך של מסך התשלומים ב-Kalmea", title: "מכירות, קופה וחבילות", text: "כל תשלום במקום אחד, ואף מתעניינת לא נשכחת בין ההודעות." },
-  { shot: "/landing/app-messages.jpg", alt: "צילום מסך של מרכז ההודעות ב-Kalmea", title: "הודעות ואוטומציות", text: "פחות הודעות שאת צריכה לזכור לשלוח בעצמך." },
-  { shot: "/landing/app-advisor.jpg", alt: "צילום מסך של היועץ העסקי ב-Kalmea", title: "כלי AI וייעוץ עסקי", text: "תביני מה קורה בעסק שלך ומה כדאי לשפר." },
-];
+// An independent profile of Kalmea (2026-11-29); its figures match this page.
+const ARTICLE_URL = "https://40under40globe.com/kalmea";
 
 // Every answer below is a fact that is also stated in /terms, /privacy or the app itself. A question whose answer is
 // not documented there does not belong here.
@@ -134,7 +98,7 @@ export const FAQ = [
   },
 ];
 
-// The comparison list (section 5d): only what every business has today.
+// The price card's list: only what every business has today.
 const COMPARE_EXTRAS = [
   "פוסטים ורילס בעזרת AI, בצבעים ובסגנון של העסק שלך",
   "הודעת חזרה מוכנה ללקוחה שלא הגיעה מזמן",
@@ -163,272 +127,192 @@ export const DEMOS = [
 const WORDMARK_W = 600;
 const WORDMARK_H = 176;
 
-// Real recordings of the demo tenant (marketing/landing-clips.mjs). Nothing in them is sent or saved.
-const IN_ACTION = [
-  { id: "leads", title: "נכנסה מתעניינת", text: "היא לא נשכחת בין ההודעות." },
-  { id: "booking", title: "לקוחה קובעת תור", text: "לבד, מהקישור שלך." },
-  { id: "messages", title: "הודעות מוכנות", text: "את עוברת עליהן ושולחת." },
-  { id: "content", title: "תוכן בצבעים שלך", text: "תבניות מוכנות לעסק שלך." },
-  { id: "data", title: "מה קורה בעסק", text: "הכנסות ודוחות, בלי חישובים." },
-];
-
-// Owner, 2026-11-17: the stock photos looked off; the hero shows her own explainer reel (reel 7, "עובדת לבד? זה בשבילך").
-// The photo hero stays in the code behind this flag.
-const HERO_VIDEO = true;
-
-const HERO_PHOTOS = [
-  { src: "/landing/photo-cosmetician.jpg", alt: "קוסמטיקאית מבצעת טיפול פנים ללקוחה", position: "center 58%" },
-  { src: "/landing/photo-manicure.jpg", alt: "מניקוריסטית מורחת לק על ציפורני לקוחה", position: "center 40%" },
-];
-
-const pillBtn = {
-  display: "inline-flex", alignItems: "center", justifyContent: "center", gap: 8,
-  background: "var(--brand-accent)", color: "var(--brand-cream)",
-  border: "1.5px solid var(--brand-gold-hairline)", borderRadius: "var(--r-full)",
-  padding: "14px 28px", fontSize: "var(--t-lg)", fontWeight: 700,
-  textDecoration: "none", fontFamily: "inherit", cursor: "pointer",
-};
-const quietBtn = {
-  display: "inline-flex", alignItems: "center", gap: 6,
-  background: "none", border: "none", color: "var(--brand-accent)",
-  fontSize: "var(--t-md)", fontWeight: 600, textDecoration: "underline",
-  textUnderlineOffset: 3, padding: "10px 6px", cursor: "pointer", fontFamily: "inherit",
-};
-
-function SectionEyebrow({ children }) {
-  return <p style={{ textAlign: "center", fontSize: "var(--t-sm)", color: "var(--brand-sage-text)", fontWeight: 600, letterSpacing: "0.04em", marginBottom: 8 }}>{children}</p>;
-}
-
 export default function LandingPage({ signedIn = false }) {
   const claims = landingClaims();
+  const wa = supportWhatsAppUrl("היי, יש לי שאלה על Kalmea");
   return (
-    <div dir="rtl" className="lp-page">
+    <div dir="rtl" lang="he" className="wl">
       <PublicAnalytics />
       {/* Kalmea's own Meta Pixel: renders nothing while NEXT_PUBLIC_META_PIXEL_ID is empty (lib/metaPixel.ts). */}
       <MetaPixel />
-      {/* ── 1. HEADER ─────────────────────────────────────────────────────── */}
-      <header className="lp-top">
-        <Image src="/kalmea-wordmark.png" alt="Kalmea" width={WORDMARK_W} height={WORDMARK_H} priority style={{ width: "auto", height: 32 }} />
-        <Link href={signedIn ? "/dashboard" : "/login"} className="kl-press" style={{ fontSize: "var(--t-sm)", color: "var(--ink-2)", textDecoration: "none" }}>
-          {signedIn ? "כניסה למערכת" : "להתחבר"}
-        </Link>
+      <Motion />
+
+      {/* ── HEADER ─────────────────────────────────────────────────────── */}
+      <nav className="nav" aria-label="ניווט">
+        <span className="b"><Image src="/kalmea-wordmark.png" alt="Kalmea" width={WORDMARK_W} height={WORDMARK_H} priority /></span>
+        <span className="l"><a href="#why">למה</a><a href="#see">במערכת</a><a href="#how">איך מתחילים</a><a href="#pricing">מחיר</a><a href="#faq">שאלות</a></span>
+        <span className="r">
+          <Link href={signedIn ? "/dashboard" : "/login"} className="login">{signedIn ? "כניסה למערכת" : "להתחבר"}</Link>
+          <Link href="/signup" className="pill a">התחילי בחינם</Link>
+        </span>
+      </nav>
+
+      {/* ── HERO: who it is for, before any scroll. ───────────────────────── */}
+      <header className="hero">
+        <div className="bg">
+          <Image src="/landing/photo-cosmetician.jpg" alt="" fill priority fetchPriority="high" sizes="100vw" style={{ objectFit: "cover", objectPosition: "center 55%" }} />
+        </div>
+        <div className="in">
+          <span className="kick rise">נבנתה על ידי קוסמטיקאית, בשביל קוסמטיקאיות ומניקוריסטיות שעובדות לבד</span>
+          <h1 className="rise">הצוות שלא היה לך <em>עד היום.</em></h1>
+          <p className="sub rise d2">
+            {claims.deposits ? "יומן, קופה ושיווק במערכת אחת. הלקוחות קובעות, משלמות מקדמה ומזיזות תור לבד." : "יומן, קופה ושיווק במערכת אחת. הלקוחות קובעות ומזיזות תור לבד."}
+            {" "}תזכורות מוכנות לשליחה, ואת זו ששולחת.
+          </p>
+          <div className="acts rise d3">
+            <Link href="/signup" className="pill a">התחילי חודש בחינם</Link>
+            <a href="#see" className="pill g">איך זה נראה</a>
+          </div>
+          <div className="trust">
+            <span>חודש ראשון חינם</span><span>בלי כרטיס אשראי</span><span>{priceHe(PLAN_PRICES.launch)} לחודש, מחיר סופי</span><span>בלי אחוזים מהמכירות</span>
+          </div>
+          {/* Plain <a>: /demo/<field> signs into the demo account, and <Link> would prefetch it (a GET) while scrolling. */}
+          <p className="demos" data-testid="hero-demos">
+            רוצה לראות קודם?{" "}
+            {DEMOS.map((d, i) => <span key={d.field}>{i > 0 && " · "}<a href={d.href}>דמו {d.title}</a></span>)}
+          </p>
+        </div>
       </header>
 
-      {/* ── 2. HERO: who it is for, in the headline, before any scroll. ───── */}
-      <section className="lp-hero">
-        <div className="lp-hero-text">
-          <p className="lp-kicker">נבנתה על ידי קוסמטיקאית, בשביל קוסמטיקאיות ומניקוריסטיות</p>
-          <h1 className="serif lp-h1">קוסמטיקאית או מניקוריסטית שעובדת לבד?</h1>
-          <p className="lp-h1-sub">את מטפלת בלקוחות. Kalmea עוזרת לך לטפל בעסק.</p>
-          <p className="lp-hero-desc">{claims.deposits ? "יומן, קופה ושיווק במערכת אחת. הלקוחות קובעות, משלמות מקדמה ומזיזות תור לבד." : "יומן, קופה ושיווק במערכת אחת. הלקוחות קובעות ומזיזות תור לבד."}</p>
-          <div className="lp-hero-cta">
-            <Link href="/signup" className="kl-press" style={pillBtn}>התחילי חודש בחינם</Link>
-            <p className="lp-cta-note">בלי כרטיס אשראי ובלי התחייבות</p>
-            <a href="#how" className="kl-press lp-quiet">תראי איך זה עובד</a>
-            {/* Avatar pass (2026-11-22): each of the two businesses finds her own demo before any scroll. Plain <a>, as in section 9:
-                /demo/<field> signs into the demo account, and <Link> would prefetch it. */}
-            <p className="lp-cta-note" data-testid="hero-demos">
-              רוצה לראות קודם?{" "}
-              {DEMOS.map((d, i) => (
-                <span key={d.field}>
-                  {i > 0 && " · "}
-                  <a href={d.href} className="kl-press" style={{ color: "var(--brand-accent)", textDecoration: "underline", textUnderlineOffset: 3 }}>דמו {d.title}</a>
-                </span>
-              ))}
-            </p>
-          </div>
-        </div>
-        {HERO_VIDEO ? (
-          <div className="lp-hero-visual is-video" data-testid="hero-video">
-            <DemoVideo mp4="/media/landing-founder.mp4" poster="/media/landing-founder.jpg" label="מעיין, המייסדת, מסבירה למי Kalmea מתאימה" width={250} sound />
-          </div>
-        ) : (
-        <div className="lp-hero-visual">
-          {HERO_PHOTOS.map((photo) => (
-            <div key={photo.src} className="lp-hero-photo">
-              <Image src={photo.src} alt={photo.alt} fill priority fetchPriority="high" sizes="(max-width: 860px) 50vw, 280px" style={{ objectFit: "cover", objectPosition: photo.position }} />
-            </div>
+      {/* ── 01 THE PROBLEM ─────────────────────────────────────────────── */}
+      <section className="lines dk" id="why">
+        <div className="in">
+          <span className="eb">01 / הבעיה</span>
+          <h2 className="hd">נשמע מוכר? <span>כל שבוע זה עולה לך כסף.</span></h2>
+          {PAINS.map((x, i) => (
+            <div className="pn" key={x.h}><span className="n" aria-hidden="true">0{i + 1}</span><div><h3>{x.h}</h3><p>{x.p}</p></div></div>
           ))}
-          <div className="lp-hero-phone">
-            <Image src="/landing/app-home.jpg" alt="צילום מסך אמיתי של מסך הבית של Kalmea" width={560} height={1212} priority sizes="180px" className="lp-shot-img" />
-          </div>
         </div>
-        )}
+        <div className="turn"><h2 className="rv">יש דרך אחרת.</h2></div>
+        <span className="thread" aria-hidden="true"><i /><b /></span>
       </section>
 
-      {/* ── 3. BEFORE AND AFTER ───────────────────────────────────────────── */}
-      <section className="lp-sec is-white">
-        <div className="lp-wrap">
-          <Reveal as="h2" className="serif lp-h2">אותו עסק. יום עבודה אחר לגמרי.</Reveal>
-          <Reveal delay={60} className="lp-lead"><p>את לא צריכה לעבוד יותר קשה. את צריכה מערכת שתעזור לך לעבוד חכם יותר.</p></Reveal>
-          <BeforeAfter rows={beforeAfterRows(claims)} />
-          {claims.deposits && <p className="lp-fine" data-testid="deposit-note">מקדמה ומדיניות ביטול פועלות אחרי חיבור לסליקה של Grow.</p>}
-          <div className="lp-cta-block">
-            <Link href="/signup" className="kl-press" style={pillBtn}>התחילי חודש בחינם</Link>
-            <p className="lp-cta-note">בלי כרטיס אשראי</p>
-          </div>
+      {/* ── 02 THE FIX ─────────────────────────────────────────────────── */}
+      <section className="flood">
+        <div className="aur" aria-hidden="true"><i /><i /><i /><i /></div>
+        <div className="fade" />
+        <div className="in">
+          <span className="eb" style={{ color: "#fff" }}>02 / הפתרון</span>
+          <h2>הלקוחות קובעות לבד. גם ב-22:43.</h2>
+          <p>קישור הזמנות אישי שעובד מסביב לשעון: הלקוחה בוחרת טיפול ושעה, ובבוקר התור כבר ביומן. ולקוחה קבועה שלא חזרה? Kalmea מזהה אותה אחרי 90 יום ומכינה לך הודעה אישית, ואת שולחת.</p>
+          {claims.deposits && <p className="note" data-testid="deposit-note" style={{ color: "rgba(255,255,255,.8)" }}>מקדמה ומדיניות ביטול פועלות אחרי חיבור לסליקה של Grow.</p>}
         </div>
       </section>
 
-      {/* ── 4. A REAL DAY ─────────────────────────────────────────────────── */}
-      <section id="how" className="lp-sec">
-        <div className="lp-wrap is-narrow">
-          <Reveal as="h2" className="serif lp-h2">סיימת טיפול? מחכות לך עוד 12 הודעות?</Reveal>
-          <Reveal delay={60} className="lp-lead"><p>ככה זה נראה ביום רגיל בקליניקה. בחרי רגע, ותראי מה משתנה.</p></Reveal>
-          <ClinicDay moments={MOMENTS} />
-          <p className="lp-fine">השמות בדוגמאות בדויים. ההודעות מוכנות בשבילך, ואת זו ששולחת.</p>
-        </div>
-      </section>
-
-      {/* ── 5. FIVE AREAS: more than a calendar ───────────────────────────── */}
-      <section className="lp-sec is-white">
-        <div className="lp-wrap">
-          <Reveal as="h2" className="serif lp-h2">הרבה מעבר ליומן</Reveal>
-          <Reveal delay={60} className="lp-lead"><p>את טובה במה שאת עושה. עכשיו תני למערכת לעזור לך לנהל את כל השאר.</p></Reveal>
-          <div className="lp-areas">
-            {AREAS.map((a, i) => (
-              <Reveal key={a.title} delay={Math.min(i, 3) * 50} className="lp-area">
-                <div className="lp-area-shot"><Image src={a.shot} alt={a.alt} width={560} height={1212} loading="lazy" sizes="(max-width: 640px) 70vw, 240px" className="lp-shot-img" /></div>
-                <h3 className="lp-area-title">{a.title}</h3>
-                <p className="lp-area-text">{a.text}</p>
-              </Reveal>
-            ))}
-          </div>
-          <p className="lp-fine">צילומי מסך אמיתיים מתוך Kalmea, על עסק לדוגמה.</p>
-        </div>
-      </section>
-
-      {/* ── 5c. IN ACTION ─────────────────────────────────────────────────── */}
-      <section className="lp-sec">
-        <div className="lp-wrap">
-          <Reveal as="h2" className="serif lp-h2">ככה זה נראה במערכת</Reveal>
-          <Reveal delay={60} className="lp-lead"><p>הקלטות קצרות מתוך Kalmea, על עסק לדוגמה.</p></Reveal>
-          <div className="lp-areas" data-testid="landing-videos">
-            {IN_ACTION.map((v) => (
-              <div key={v.id} className="lp-area">
-                <DemoVideo mp4={`/media/landing-${v.id}.mp4`} poster={`/media/landing-${v.id}.jpg`} label={v.title} width={178} />
-                <h3 className="lp-area-title">{v.title}</h3>
-                <p className="lp-area-text">{v.text}</p>
+      {/* ── 03 IN THE SYSTEM: real recordings ──────────────────────────── */}
+      <section className="uc" id="see">
+        <div className="in">
+          <span className="eb">03 / במערכת</span>
+          <h2>ככה זה נראה באמת</h2>
+          <p className="see">הקלטות קצרות מתוך Kalmea, על עסק לדוגמה.</p>
+          <div className="stage" data-testid="landing-videos">
+            {CLIPS.map((c) => (
+              <div className="clip" key={c.id}>
+                <DemoVideo mp4={`/media/landing-${c.id}.mp4`} poster={`/media/landing-${c.id}.jpg`} label={c.title} width={200} />
+                <h3>{c.title}</h3><p>{c.text}</p>
               </div>
             ))}
           </div>
+          <p className="note">השמות בהקלטות בדויים, ושום הודעה לא נשלחה באמת.</p>
         </div>
       </section>
 
-      {/* ── 5b. PRICE ─────────────────────────────────────────────────────── */}
-      <section className="lp-sec is-white">
-        <div className="lp-wrap is-narrow">
-          <SectionEyebrow>כמה עולה לנהל עסק בלי Kalmea</SectionEyebrow>
-          <CostTable rows={COST_ROWS} totalLow={TOTAL_LOW} totalHigh={TOTAL_HIGH} closingLine="Kalmea מרכזת את הכלים האלה במקום אחד." />
-          <p style={{ fontSize: "var(--t-sm)", color: "var(--ink-2)", textAlign: "center", marginTop: 10 }}>הסכומים הם הערכה לפי מחירי שוק.</p>
-          <div style={{ textAlign: "center", marginTop: 34 }}>
-            <p style={{ fontSize: "var(--t-sm)", color: "var(--ink-2)", fontWeight: 600, marginBottom: 6 }}>ו-Kalmea</p>
-            <p className="serif" style={{ fontSize: "var(--t-hero)", fontWeight: 700, color: "var(--brand-accent)", marginBottom: 6 }}>
-              {priceHe(PLAN_PRICES.launch)} <span style={{ fontSize: "var(--t-lg)", fontWeight: 600 }}>לחודש</span>
-            </p>
-            {/* Owner's decision 2026-11-16: the launch price only, no struck "regular" price beside it and no end date. */}
-            <p style={{ fontSize: "var(--t-lg)", fontWeight: 700, color: "var(--ink)", marginBottom: 4 }}>מחיר השקה</p>
-            {/* True in both of Kalmea's tax modes (lib/kalmeaBusiness.ts): exempt adds no VAT, licensed would include it in the price. */}
-            <p data-testid="price-final" style={{ fontSize: "var(--t-md)", fontWeight: 600, color: "var(--ink)", marginBottom: 4 }}>זה המחיר הסופי. אין תוספת מע״מ ואין עלויות נסתרות.</p>
-            {/* True: Kalmea charges only the subscription. Card clearing fees, once she connects Grow, go to Grow (lib/growPricing.ts). */}
-            <p data-testid="price-no-cut" style={{ fontSize: "var(--t-md)", fontWeight: 600, color: "var(--ink)", marginBottom: 4 }}>Kalmea לא לוקחת אחוזים מהמכירות שלך</p>
-            {/* The yearly plan, only with NEXT_PUBLIC_ANNUAL_PLAN=1 (its price is pending the owner's confirmation, lib/pricing.ts). */}
-            {annualPlanEnabled() && <p data-testid="price-annual" style={{ fontSize: "var(--t-md)", fontWeight: 600, color: "var(--ink)", marginBottom: 4 }}>{annualOfferHe(PLAN_PRICES.launch)}</p>}
-            <p style={{ fontSize: "var(--t-lg)", fontWeight: 700, color: "var(--brand-accent)" }}>החודש הראשון עלינו, בלי כרטיס אשראי.</p>
-            <p data-testid="price-payback" style={{ fontSize: "var(--t-md)", color: "var(--ink)", lineHeight: 1.6, margin: "14px auto 0", maxWidth: 380, padding: "10px 14px", borderRadius: "var(--r-md)", background: "var(--brand-cream)", border: "1px solid var(--line)" }}>
-              שניים או שלושה תורים בחודש שלא התפספסו בזכות תזכורת או קישור הזמנה, והמחיר כבר חוזר.
-            </p>
+      {/* ── 04 HOW TO START ────────────────────────────────────────────── */}
+      <section className="flow dk" id="how">
+        <div className="glow" aria-hidden="true" />
+        <div className="in">
+          <span className="eb">04 / איך מתחילים</span>
+          <h2>שלושה צעדים. <em>וזו כל ההתקנה.</em></h2>
+          <div className="track">
+            <div className="rail" aria-hidden="true"><i /></div>
+            {STEPS.map((s, i) => (
+              <div className="sp" key={s.b}><span className="n" aria-hidden="true">0{i + 1}</span><b>{s.b}</b><p>{s.p}</p></div>
+            ))}
           </div>
         </div>
       </section>
 
-      {/* ── 5d. HONEST COMPARISON (2026-11-16) ───────────────────────────────
-          No competitor is named. The range is what booking-only systems publish for their plans (checked 2026-11-16:
-          roughly 99-170 ILS a month before VAT); every item on the Kalmea side is live for every business. Nothing here
-          says the reminders send themselves: they are ready for her to send (the hero and "a real day" say so). */}
-      <section className="lp-sec" data-testid="landing-compare">
-        <div className="lp-wrap is-narrow">
-          <Reveal as="h2" className="serif lp-h2">למה לא סתם מערכת תורים?</Reveal>
-          <Reveal delay={60} className="lp-lead"><p>מערכת תורים רגילה עולה בדרך כלל 100 עד 170 ₪ לחודש, לפני מע״מ, ונותנת יומן ותזכורות. Kalmea נותנת גם את זה, ועוד:</p></Reveal>
-          <ul className="lp-compare" style={{ listStyle: "none", padding: 0, margin: "18px auto 0", maxWidth: 460, display: "grid", gap: 10 }}>
-            {compareExtras(claims).map((t) => (
-              <li key={t} style={{ display: "flex", gap: 10, alignItems: "flex-start", fontSize: "var(--t-md)", color: "var(--ink)", lineHeight: 1.6 }}>
-                <span aria-hidden="true" style={{ color: "var(--brand-accent)", fontWeight: 700 }}>✓</span><span>{t}</span>
-              </li>
-            ))}
-          </ul>
-          <p className="lp-fine" style={{ marginTop: 14 }}>בלי אחוזים מהמכירות שלך, והמחיר סופי. הטווח לפי מחירונים פומביים של מערכות תורים בישראל, נובמבר 2026.</p>
+      {/* ── WHO IS BEHIND KALMEA ───────────────────────────────────────── */}
+      <section className="founder">
+        <div className="in fg">
+          <div>
+            <span className="eb">נולדה מתוך הקליניקה</span>
+            <h2>נבנתה על ידי קוסמטיקאית, שעובדת איתה כל יום.</h2>
+            <p>Kalmea נבנתה על ידי קוסמטיקאית מוסמכת, שעובדת בעצמה בעסק שלה, כל יום. היא מכירה מקרוב את ההודעות בין טיפול לטיפול, את היומן שצריך למלא ואת השיווק שנדחה לסוף היום. מזה נולדה המערכת.</p>
+            {/* END FOUNDER COPY */}
+            <p data-testid="article-link"><a href={ARTICLE_URL} target="_blank" rel="noopener noreferrer" style={{ color: "var(--acc-ink)", fontWeight: 700, textDecoration: "underline", textUnderlineOffset: 3 }}>הכתבה על Kalmea ב-40 Under 40 International</a></p>
+          </div>
+          <div data-testid="hero-video">
+            <DemoVideo mp4="/media/landing-founder.mp4" poster="/media/landing-founder.jpg" label="מעיין, המייסדת, מסבירה למי Kalmea מתאימה" width={240} sound />
+          </div>
         </div>
       </section>
 
-      {/* ── 8a. TESTIMONIALS: renders nothing at all while lib/testimonials.ts is empty. */}
+      {/* ── TESTIMONIALS: renders nothing at all while lib/testimonials.ts is empty. */}
       <Testimonials />
 
-      {/* ── 8b. WHO IS BEHIND KALMEA ─────────────────────────────────────── */}
-      <section className="lp-sec">
-        <div className="lp-wrap is-narrow" style={{ textAlign: "center" }}>
-          <Reveal as="h2" className="serif lp-h2">נולדה מתוך הקליניקה. נבנתה בשביל העסק שלך.</Reveal>
-          <Reveal delay={60} className="lp-lead">
-            <p>Kalmea נבנתה על ידי קוסמטיקאית מוסמכת, שעובדת בעצמה בעסק שלה, כל יום. היא מכירה מקרוב את ההודעות בין טיפול לטיפול, את היומן שצריך למלא ואת השיווק שנדחה לסוף היום. מזה נולדה המערכת.</p>
-          </Reveal>
+      {/* ── 05 PRICE + HONEST COMPARISON ───────────────────────────────────
+          No competitor is named. The range is what booking-only systems publish for their plans (checked 2026-11-16:
+          roughly 99-170 ILS a month before VAT); every item on the Kalmea side is live for every business. */}
+      <section className="pricing" id="pricing" data-testid="landing-compare">
+        <div className="in">
+          <span className="eb">05 / מחיר</span>
+          <h2>כל הצוות, במחיר אחד.</h2>
+          <div className="costs">
+            <p className="see">כמה עולה לנהל עסק בלי Kalmea</p>
+            <CostTable rows={COST_ROWS} totalLow={TOTAL_LOW} totalHigh={TOTAL_HIGH} closingLine="Kalmea מרכזת את הכלים האלה במקום אחד." />
+            <p className="note">הסכומים הם הערכה לפי מחירי שוק.</p>
+          </div>
+          <div className="plans">
+            <div className="pl">
+              <div className="nm">מערכת תורים רגילה</div>
+              <div className="pr">100-170 <small>₪ לחודש + מע״מ</small></div>
+              <div className="sb">יומן ותזכורות. השאר בתשלום נפרד.</div>
+              <ul><li>יומן תורים</li><li>תזכורות</li></ul>
+              <p className="note" style={{ marginTop: "auto" }}>הטווח לפי מחירונים פומביים של מערכות תורים בישראל, נובמבר 2026.</p>
+            </div>
+            <div className="pl hot">
+              {/* Owner's decision 2026-11-16: the launch price only, no struck "regular" price beside it and no end date. */}
+              <div className="nm">Kalmea<p className="bd2">מחיר השקה</p></div>
+              <div className="pr">{priceHe(PLAN_PRICES.launch)} <span className="per">לחודש</span></div>
+              {/* True in both of Kalmea's tax modes (lib/kalmeaBusiness.ts): exempt adds no VAT, licensed would include it in the price. */}
+              <p className="sb" data-testid="price-final">זה המחיר הסופי. אין תוספת מע״מ ואין עלויות נסתרות.</p>
+              {/* True: Kalmea charges only the subscription. Card clearing fees, once she connects Grow, go to Grow (lib/growPricing.ts). */}
+              <p className="sb" data-testid="price-no-cut">Kalmea לא לוקחת אחוזים מהמכירות שלך</p>
+              {/* The yearly plan, only with NEXT_PUBLIC_ANNUAL_PLAN=1 (its price is pending the owner's confirmation, lib/pricing.ts). */}
+              {annualPlanEnabled() && <p className="sb" data-testid="price-annual">{annualOfferHe(PLAN_PRICES.launch)}</p>}
+              <ul>
+                <li>יומן שהלקוחות קובעות ומזיזות בו לבד, ותזכורות</li>
+                {compareExtras(claims).map((t) => <li key={t}>{t}</li>)}
+                <li className="soon">מענה להודעות וואטסאפ בזמן טיפול, עם הצעת תור פנוי<span className="tag">בקרוב</span></li>
+              </ul>
+              <Link href="/signup" className="pill a">התחילי חודש בחינם</Link>
+              <p className="sb" style={{ textAlign: "center", marginTop: 8 }}>בלי כרטיס אשראי</p>
+              <p className="payback" data-testid="price-payback">שניים או שלושה תורים בחודש שלא התפספסו בזכות תזכורת או קישור הזמנה, והמחיר כבר חוזר.</p>
+            </div>
+          </div>
+          <p className="note">החודש הראשון עלינו, בלי כרטיס אשראי. בסוף החודש המערכת נסגרת עד שמצטרפים, ושום דבר לא נמחק.</p>
         </div>
       </section>
 
-      {/* ── 9. DEMO ───────────────────────────────────────────────────────── */}
-      <section style={{ maxWidth: 760, margin: "0 auto", padding: "56px 20px 10px" }}>
-        <SectionEyebrow>נסי לפני שנרשמים</SectionEyebrow>
-        <p style={{ textAlign: "center", fontSize: "var(--t-md)", color: "var(--ink-2)", lineHeight: 1.6, marginBottom: 4 }}>
-          יש דמו נפרד לקוסמטיקאיות ודמו נפרד למניקוריסטיות.
-        </p>
-        <p style={{ textAlign: "center", fontSize: "var(--t-md)", color: "var(--ink-2)", lineHeight: 1.7, marginTop: 6 }}>
-          אפשר להיכנס לדמו של{" "}
-          {DEMOS.map((d, i) => (
-            <span key={d.field}>
-              {/* A plain <a>: /demo/<field> is a route that signs into the demo account, and <Link> would prefetch it (a GET) while scrolling. */}
-              {i > 0 && " או של "}
-              <a href={d.href} className="kl-press" style={{ color: "var(--brand-accent)", fontWeight: 700, textDecoration: "underline", textUnderlineOffset: 3 }}>{d.title}</a>
-            </span>
-          ))}
-          . עסק לדוגמה, ולא נשלח שום דבר באמת.
-        </p>
-      </section>
-
-      {/* ── 9b. FAQ ───────────────────────────────────────────────────────── */}
-      <section style={{ maxWidth: 620, margin: "0 auto", padding: "56px 20px 10px" }}>
-        <SectionEyebrow>שאלות נפוצות</SectionEyebrow>
-        <div style={{ display: "flex", flexDirection: "column", gap: 10, marginTop: 14 }}>
-          {FAQ.map((f) => (
-            <details key={f.q} style={{ background: "var(--surface)", border: "1px solid var(--line)", borderRadius: "var(--r-md)", padding: "14px 18px" }}>
-              <summary style={{ cursor: "pointer", fontSize: "var(--t-md)", fontWeight: 700, color: "var(--ink)" }}>{f.q}</summary>
-              <p style={{ fontSize: "var(--t-sm)", color: "var(--ink-2)", lineHeight: 1.7, marginTop: 10 }}>{f.a}</p>
-            </details>
-          ))}
+      {/* ── 06 FAQ ─────────────────────────────────────────────────────── */}
+      <section className="faq" id="faq">
+        <div className="in">
+          <span className="eb">06 / שאלות</span>
+          <h2>שאלות ותשובות</h2>
+          {FAQ.map((f) => <details key={f.q}><summary>{f.q}</summary><p>{f.a}</p></details>)}
+          {wa && <p className="wa"><a href={wa} target="_blank" rel="noopener noreferrer" className="pill d">יש שאלה? כתבי לנו בוואטסאפ</a></p>}
         </div>
-        {supportWhatsAppUrl("היי, יש לי שאלה על Kalmea") && (
-          <p style={{ textAlign: "center", marginTop: 18 }}>
-            <a href={supportWhatsAppUrl("היי, יש לי שאלה על Kalmea")} target="_blank" rel="noopener noreferrer" className="kl-press" style={pillBtn}>
-              יש שאלה? כתבי לנו בוואטסאפ
-            </a>
-          </p>
-        )}
       </section>
 
-      {/* ── 10. FINAL CTA ─────────────────────────────────────────────────── */}
-      <section style={{ textAlign: "center", padding: "60px 20px 70px" }}>
-        <Reveal as="h2" className="serif" style={{ fontSize: "var(--t-2xl)", fontWeight: 700, color: "var(--brand-accent)", marginBottom: 18 }}>
-          החודש הראשון עלינו, כל מה שנשאר זה להתחיל
-        </Reveal>
-        <Reveal delay={120}>
-          <Link href="/signup" className="kl-press" style={pillBtn}>
-            התחילי חודש בחינם
-          </Link>
-        </Reveal>
-        <Reveal delay={180} style={{ fontSize: "var(--t-md)", fontWeight: 700, color: "var(--ink)", marginTop: 12 }}>
-          <p>בלי כרטיס אשראי ובלי התחייבות</p>
-        </Reveal>
+      {/* ── FINAL CTA ──────────────────────────────────────────────────── */}
+      <section className="last">
+        <h2>מוכנה <em>כשאת מוכנה.</em></h2>
+        <Link href="/signup" className="pill d">התחילי חודש בחינם</Link>
+        <p className="fine">בלי כרטיס אשראי ובלי התחייבות</p>
       </section>
 
-      <footer style={{ textAlign: "center", padding: "0 20px 30px", fontSize: "var(--t-xs)", color: "var(--ink-2)" }}>
+      <footer className="foot">
         <PublicFooterLinks style={{ padding: "0 0 8px" }} />
         <p>© {new Date().getFullYear()} Kalmea</p>
         <KalmeaLegalFooter showBusinessLine={false} style={{ marginTop: 6 }} />
