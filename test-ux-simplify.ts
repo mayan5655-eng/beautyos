@@ -12,9 +12,9 @@ ok('calendar card: payment is the main action; the timer is in "עוד" unless i
   const i = app.indexOf('const running=canTime&&!!appt.actual_start_at;');
   assert.ok(i > 0);
   const card = app.slice(i, i + 4000);
-  assert.match(card, /\{running&&!paidRcpt\?\(\s*<button onClick=\{stop\(\(\)=>handleFinishTreatment\(appt\)\)\} style=\{main\}>⏹ סיימתי<\/button>/);
+  assert.match(card, /\{running&&!paidRcpt\?\(\s*<button onClick=\{stop\(\(\)=>handleFinishTreatment\(appt\)\)\} style=\{main\}>סיימתי<\/button>/);
   assert.match(card, /<button onClick=\{stop\(\(\)=>handleOpenCashier\(appt\)\)\} style=\{main\}>₪ לתשלום<\/button>/);
-  assert.match(card, /\{canTime&&!running&&<button onClick=\{stop\(\(\)=>handleStartTreatment\(appt\)\)\} style=\{ghost\}>▶ התחלתי<\/button>\}/);
+  assert.match(card, /\{canTime&&!running&&<button onClick=\{stop\(\(\)=>handleStartTreatment\(appt\)\)\} style=\{ghost\}>התחלתי<\/button>\}/);
 });
 
 ok('edit sheet: a running timer is the main button; "▶ התחלתי" is quiet at the bottom', () => {

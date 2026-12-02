@@ -3,7 +3,7 @@
 // app/HelpChat.jsx
 //
 // "שאלי את העוזרת": the top of the "תקועה?" sheet. She asks how to do something in Kalmea and gets a short answer
-// from the in-app help text (app/api/help-chat, lib/ai/helpChat.ts), with "▶ סרטון" chips that open the matching
+// from the in-app help text (app/api/help-chat, lib/ai/helpChat.ts), with "סרטון" chips that open the matching
 // tutorial in a new tab. When it does not help, "לא עזר?" copies her question into the human form underneath, which
 // is unchanged and still the way to reach a person.
 //
@@ -114,7 +114,7 @@ export default function HelpChat({ messages, setMessages, activeTab, onAskHuman,
                   {m.videos.map((v) => (
                     <a key={v} href={tutorialHref(v)} target="_blank" rel="noreferrer" className="hc-chip" data-testid="help-chat-video"
                       style={{ ...tap, display: 'inline-flex', alignItems: 'center', padding: '0 14px', borderRadius: 'var(--r-full)', border: '1px solid var(--line-2)', background: 'var(--surface-2)', color: pcDeep || 'var(--ink)', fontSize: 'var(--t-sm)', fontWeight: 700, textDecoration: 'none' }}>
-                      {tr("▶ סרטון:")} {trv(TUTORIAL_TITLES[v])}
+                      {tr("סרטון:")} {trv(TUTORIAL_TITLES[v])}
                     </a>
                   ))}
                 </div>

@@ -26,7 +26,7 @@ export default function ClientPageView({ page, children }: { page: PublicClientP
       <BusinessHeader logoUrl={page.logoUrl} name={page.businessName} lang={lang} />
       <div className={s.wrap}>
         <div className={s.hello}>
-          <h1 className={s.hi}>{first ? tr("היי {0} 🌸", [first]) : tr("היי 🌸")}</h1>
+          <h1 className={s.hi}>{first ? tr("היי {0}", [first]) : tr("היי")}</h1>
           <p className={s.sub}>{tr("הדף האישי שלך: התוצאות, מה עשינו, ואיך שומרות על זה יפה.")}</p>
         </div>
 

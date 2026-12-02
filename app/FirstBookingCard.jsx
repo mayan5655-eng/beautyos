@@ -33,7 +33,7 @@ export default function FirstBookingCard({
         style={{ maxWidth: 1180, marginInline: "auto", marginBottom: 12, padding: "16px 17px", display: "flex", alignItems: "center", gap: 12, ...style }}>
         <span aria-hidden style={{ width: 40, height: 40, borderRadius: "50%", background: "var(--k-sage)", color: "var(--k-green)", display: "flex", alignItems: "center", justifyContent: "center", flex: "none" }}><Icon name="check" size={20} /></span>
         <div style={{ flex: 1, minWidth: 0 }}>
-          <p className="serif" style={{ fontSize: "var(--t-lg)", fontWeight: 600, color: "var(--ink)", margin: 0 }}>{tr("הכל מוכן לתור הראשון 🌸")}</p>
+          <p className="serif" style={{ fontSize: "var(--t-lg)", fontWeight: 600, color: "var(--ink)", margin: 0 }}>{tr("הכל מוכן לתור הראשון")}</p>
           <p style={{ fontSize: "var(--t-sm)", color: "var(--ink-2)", lineHeight: 1.6, margin: "2px 0 0" }}>{tr("הטיפולים, הלקוחות והקישור במקום. כל לקוחה שתקבל ממך את הקישור יכולה לקבוע תור לבד.")}</p>
         </div>
         <button type="button" onClick={onClose} aria-label={tr("סגירה")} style={{ background: "none", border: "none", color: "var(--ink-2)", fontSize: "var(--t-md)", cursor: "pointer", minWidth: 44, minHeight: 44, flex: "none" }}>✕</button>
@@ -61,7 +61,7 @@ export default function FirstBookingCard({
         <>
           <button type="button" onClick={onImportClients} style={main} data-testid="fb-import"><Icon name="upload" size={14} /> {tr("ייבוא לקוחות")}</button>
           <button type="button" onClick={onNewClient} style={btnQuiet} data-testid="fb-new-client">{tr("לקוחה חדשה")}</button>
-          <a href={tutorialHref("clients")} data-testid="fb-video" style={{ display: "inline-flex", alignItems: "center", minHeight: 44, fontSize: "var(--t-sm)", fontWeight: 600, color: "var(--ink)", textDecoration: "underline", textUnderlineOffset: 3 }}>{tr("▶ סרטון: הוספת לקוחות")}</a>
+          <a href={tutorialHref("clients")} data-testid="fb-video" style={{ display: "inline-flex", alignItems: "center", minHeight: 44, fontSize: "var(--t-sm)", fontWeight: 600, color: "var(--ink)", textDecoration: "underline", textUnderlineOffset: 3 }}>{tr("סרטון: הוספת לקוחות")}</a>
         </>
       ),
     },

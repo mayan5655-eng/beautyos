@@ -255,7 +255,7 @@ export default function PayClient({ token }) {
                   </>
                 )}
                 <button type="button" data-testid="pay-copy-link" onClick={copyLink} style={{ width: '100%', minHeight: 48, marginTop: 10, borderRadius: 'var(--r-sm)', border: `1.5px solid ${accent}`, background: os === 'android' || os === 'ios' ? '#fff' : accent, color: os === 'android' || os === 'ios' ? accentText : onAccent, fontSize: 'var(--t-lg)', fontWeight: 700, fontFamily: 'inherit', cursor: 'pointer' }}>
-                  {copied ? tr("הקישור הועתק. מדביקים אותו בדפדפן 🌸") : tr("העתקת הקישור לדפדפן")}
+                  {copied ? tr("הקישור הועתק. מדביקים אותו בדפדפן") : tr("העתקת הקישור לדפדפן")}
                 </button>
                 <button type="button" data-testid="pay-retry-here" onClick={() => { setPhase('ready'); setCopied(false); }} style={{ display: 'block', margin: '12px auto 0', background: 'none', border: 'none', color: '#656A56', fontSize: 'var(--t-lg)', textDecoration: 'underline', fontFamily: 'inherit', cursor: 'pointer' }}>{tr("לנסות שוב כאן")}</button>
               </div>
@@ -269,7 +269,7 @@ export default function PayClient({ token }) {
                 {ctx?.kind === 'deposit' && <p style={{ fontSize: 15, marginTop: 6 }}>{tr("התור שלך מאושר. נתראה")}{ctx.when ? tr(" ב{0}", [ctx.when]) : ''}!</p>}
               </div>
             )}
-            {phase === 'late' && <p data-testid="pay-late" style={{ fontSize: 16, lineHeight: 1.7 }}>{tr("התשלום עבר ב-Grow, והאישור בדרך אל העסק. אין צורך לשלם שוב. 🌸")}</p>}
+            {phase === 'late' && <p data-testid="pay-late" style={{ fontSize: 16, lineHeight: 1.7 }}>{tr("התשלום עבר ב-Grow, והאישור בדרך אל העסק. אין צורך לשלם שוב.")}</p>}
             {(phase === 'paid' || phase === 'late') && ctx && <a data-testid="pay-back" href={ctx.returnUrl} style={{ ...backLink, display: 'block', marginTop: 16, padding: '13px 0', borderRadius: 14, background: accent, color: onAccent, textDecoration: 'none', fontWeight: 700 }}>{ctx.returnLabel}</a>}
             {msg && phase === 'ready' && <p role="alert" style={{ color: '#B3261E', fontSize: 14, marginTop: 12 }}>{msg}</p>}
           </>

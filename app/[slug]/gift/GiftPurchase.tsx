@@ -54,7 +54,7 @@ export default function GiftPurchase({ tenantId, slug, brand, options, validityM
         }} />
       </div>
       <div className="pub-card" data-testid="gift-shop" style={{ textAlign: 'right' }}>
-        <h1 className="pub-h1" style={{ textAlign: 'center' }}>{tr("🎁 שובר מתנה")}</h1>
+        <h1 className="pub-h1" style={{ textAlign: 'center' }}>{tr("שובר מתנה")}</h1>
         <p className="pub-p" style={{ textAlign: 'center', fontSize: 'var(--t-md)' }}>{tr("מתנה מפנקת למישהי שאת אוהבת. היא תקבל דף אישי עם קוד, ותממש אותו אצלנו.")}</p>
 
         <p style={label}>{tr("במה תבחרי?")}</p>
@@ -91,7 +91,7 @@ export default function GiftPurchase({ tenantId, slug, brand, options, validityM
           <div data-testid="gift-offline" style={{ marginTop: 16, textAlign: 'center' }}>
             <p className="pub-p" style={{ fontSize: 'var(--t-md)' }}>{tr("כרגע אפשר לקנות שובר מתנה ישירות בעסק. כתבי לי ונסגור את זה יחד.")}</p>
             {/* What she picked goes into the message (round-2 audit 2026-11-16): the business should not have to ask again. */}
-            {contact && <a className="pub-pill" data-testid="gift-offline-wa" href={`${contact}?text=${encodeURIComponent(chosen ? `היי, אשמח לקנות שובר מתנה: ${chosen.kind === 'service' ? `${chosen.label} (${money(chosen.amount)})` : money(chosen.amount)} 🎁` : 'היי, אשמח לקנות שובר מתנה 🎁')}`} target="_blank" rel="noreferrer" style={{ marginTop: 14 }}>{tr("כתבי לי בוואטסאפ")}</a>}
+            {contact && <a className="pub-pill" data-testid="gift-offline-wa" href={`${contact}?text=${encodeURIComponent(chosen ? `היי, אשמח לקנות שובר מתנה: ${chosen.kind === 'service' ? `${chosen.label} (${money(chosen.amount)})` : money(chosen.amount)}` : 'היי, אשמח לקנות שובר מתנה')}`} target="_blank" rel="noreferrer" style={{ marginTop: 14 }}>{tr("כתבי לי בוואטסאפ")}</a>}
           </div>
         )}
         {note && <p style={{ margin: '16px 0 0', fontSize: 'var(--t-md)', lineHeight: 1.6, color: 'var(--ink-2)', textAlign: 'center' }}>{note}</p>}

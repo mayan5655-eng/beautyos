@@ -54,7 +54,7 @@ export default function DigestScreen() {
       {state.status === 'error' && <p role="alert" style={{ marginTop: 16, color: 'var(--danger)', fontSize: 'var(--t-sm)', fontWeight: 600 }}>{trv(state.message)}</p>}
       {state.status === 'ok' && !state.digest && (
         <div style={{ ...card, marginTop: 16, textAlign: 'center' }}>
-          <p style={{ fontSize: 'var(--t-md)', fontWeight: 700 }}>{tr("השבוע אין מה לסכם 🌸")}</p>
+          <p style={{ fontSize: 'var(--t-md)', fontWeight: 700 }}>{tr("השבוע אין מה לסכם")}</p>
           <p style={{ fontSize: 'var(--t-sm)', color: 'var(--ink-2)', marginTop: 6, lineHeight: 1.6 }}>{tr("בשבועיים האחרונים לא נרשמו ביקורים או תשלומים, אז אין מספרים להשוות. הסיכום מתעדכן כאן כל יום ראשון.")}</p>
         </div>
       )}
@@ -88,7 +88,7 @@ export default function DigestScreen() {
             <section aria-label={tr("מה כדאי לעשות השבוע")} style={{ ...card, marginTop: 14 }}>
               <h2 style={{ fontFamily: 'var(--display-heavy)', fontSize: 'var(--t-lg)', fontWeight: 700, margin: 0 }}>{tr("מה כדאי לעשות השבוע")}</h2>
               {d.actions.length === 0 ? (
-                <p style={{ fontSize: 'var(--t-sm)', color: 'var(--ink-2)', marginTop: 8 }}>{tr("הכל מסודר. אין משהו שמחכה לך השבוע 🌸")}</p>
+                <p style={{ fontSize: 'var(--t-sm)', color: 'var(--ink-2)', marginTop: 8 }}>{tr("הכל מסודר. אין משהו שמחכה לך השבוע")}</p>
               ) : (
                 <ul style={{ listStyle: 'none', padding: 0, margin: '10px 0 0', display: 'flex', flexDirection: 'column', gap: 10 }}>
                   {d.actions.map((a) => (

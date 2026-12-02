@@ -199,7 +199,7 @@ export default function ReviewPage() {
           <p className="pub-p" style={{ marginBottom: 22 }}>{info?.service ? `${info.service} · ${heDate(info.date)}` : heDate(info?.date)}</p>
           {/* Two big answers, nothing else competing for the tap. */}
           <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
-            <button type="button" onClick={chooseHappy} className="pub-pill" data-testid="review-happy" style={{ width: "100%", minHeight: 56 }}>{tr("היה מעולה 😍")}</button>
+            <button type="button" onClick={chooseHappy} className="pub-pill" data-testid="review-happy" style={{ width: "100%", minHeight: 56 }}>{tr("היה מעולה")}</button>
             <button type="button" onClick={chooseUnhappy} className="pub-pill pub-pill-quiet" data-testid="review-unhappy" style={{ width: "100%", minHeight: 56 }}>{tr("משהו היה פחות טוב")}</button>
           </div>
         </div>
@@ -212,7 +212,7 @@ export default function ReviewPage() {
       <PublicPage primary={info?.primaryColor || null} lang={lang}>
         <div className="pub-card" style={{ textAlign: "center" }} data-testid="review-happy-screen">
           <BusinessHeader logoUrl={info?.logoUrl} name={info?.businessName} lang={lang} />
-          <h1 className="pub-h1">{tr("איזה כיף לשמוע! 🌸")}</h1>
+          <h1 className="pub-h1">{tr("איזה כיף לשמוע!")}</h1>
           <p className="pub-p" style={{ marginBottom: 20 }}>{GOOGLE_REVIEW_NOTE} {tr("זה לוקח פחות מדקה.")}</p>
           <a href={goGoogleHref} className="pub-pill" data-testid="review-google" style={{ width: "100%", minHeight: 56, boxSizing: "border-box" }}>{tr("כתיבת ביקורת בגוגל")}</a>
           <button type="button" onClick={() => setState("form")} style={{ display: "block", margin: "16px auto 0", background: "none", border: "none", color: "var(--ink-2)", fontSize: "var(--t-md)", fontWeight: 600, textDecoration: "underline", cursor: "pointer", fontFamily: "inherit", minHeight: 44 }}>

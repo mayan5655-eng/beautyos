@@ -240,7 +240,7 @@ export async function POST(request: NextRequest) {
 
     return NextResponse.json({
       success: true, moved: true, ...brand, ...contact,
-      message: tr('נתראה {0} 🌸', [whenIn(lang, date, newStart)]),
+      message: tr('נתראה {0}', [whenIn(lang, date, newStart)]),
       appointment: { service: summary.service, date: dateLabel(date, lang), time: fmtTime(newStart) },
       invite: { date, startMinute: newStart, duration, title: `${summary.service || tr('תור')} · ${brand.businessName || tr('תור')}` },
       movesLeft: Math.max(0, maxMoves - used - 1),

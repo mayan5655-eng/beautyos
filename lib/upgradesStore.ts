@@ -85,7 +85,7 @@ export function pageChipHe(k: AddonPackKey, level: UsageLevel): string {
   const n = NOUN[k];
   if (level === 'full') return `נגמרו ${n.def} של החודש. ${addonButtonHe(ADDON_PACKS[k])}`;
   if (level === 'near') return `כמעט נגמרו ${n.def} של החודש. ${addonButtonHe(ADDON_PACKS[k])}`;
-  return `רוצה עוד ${n.plain}? לחצי כאן ✨`;
+  return `רוצה עוד ${n.plain}? לחצי כאן`;
 }
 
 /** The price line Kalmea's own prices carry. Kalmea is an exempt dealer today: the price is final, nothing is added on top. */
@@ -99,7 +99,7 @@ export function confirmChargeHe(price: number, last4: string): string {
 }
 
 export function successHe(k: AddonPackKey, cap: number | null | undefined): string {
-  return cap != null ? `החבילה נוספה 🌸 עכשיו יש לך ${cap} ${NOUN[k].plain} החודש` : 'החבילה נוספה 🌸 אפשר להמשיך ליצור';
+  return cap != null ? `החבילה נוספה. עכשיו יש לך ${cap} ${NOUN[k].plain} החודש` : 'החבילה נוספה. אפשר להמשיך ליצור';
 }
 
 /** What switching to yearly saves her: the months she does not pay. */
@@ -200,7 +200,7 @@ export const LOST_ANSWER_HE = 'לא קיבלנו תשובה. בודקות אם �
 /** Her words for an answer. Only 'failed' says she was not charged. */
 export function requestStateHe(a: RequestAnswer | null | undefined): string {
   const st = a?.state;
-  if (st === 'succeeded') return 'החבילה נוספה 🌸';
+  if (st === 'succeeded') return 'החבילה נוספה';
   if (st === 'failed') return 'חברת האשראי לא אישרה את החיוב, ולא חויבת. אפשר לנסות שוב.';
   if (st === 'pending') return 'החיוב עוד בבדיקה מול חברת האשראי. אם הוא עבר, החבילה תתווסף לבד. אין צורך ללחוץ שוב.';
   if (st === 'none') return 'בודקות… עוד לא רואות את החיוב. אפשר ללחוץ שוב בבטחה: אותה בקשה לא תחויב פעמיים.';

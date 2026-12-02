@@ -28,7 +28,7 @@ export default function ClientReferral({ client, clients, publicUrl, businessNam
     <div data-testid="client-referral" style={{ background: pcTint, borderRadius: 'var(--r-md)', padding: '10px 12px', margin: '10px 0' }}>
       {(came || brought > 0) && (
         <p style={{ fontSize: 'var(--t-sm)', color: 'var(--ink)', marginBottom: link ? 8 : 0, lineHeight: 1.6 }}>
-          {came}{came && brought > 0 ? ' · ' : ''}{brought > 0 ? <b>{brought === 1 ? tr("הביאה חברה אחת 💛") : tr("הביאה {0} חברות 💛", [brought])}</b> : null}
+          {came}{came && brought > 0 ? ' · ' : ''}{brought > 0 ? <b>{brought === 1 ? tr("הביאה חברה אחת") : tr("הביאה {0} חברות", [brought])}</b> : null}
         </p>
       )}
       {link && (

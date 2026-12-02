@@ -156,7 +156,7 @@ export default function MonthlyScreen() {
                 <h2 style={h2}>{tr("לקוחות שלא חזרו")}</h2>
                 <p style={{ fontSize: 'var(--t-xs)', color: 'var(--ink-3)', margin: '2px 0 0', lineHeight: 1.6 }}>{tr("נכון להיום: הביקור האחרון לפני יותר מ-")}{r.lapsed.minDays ?? 90} {tr("ימים ועד שנה, ואין להן תור עתידי.")}</p>
                 {r.lapsed.count === 0 ? (
-                  <p style={{ fontSize: 'var(--t-sm)', color: 'var(--ink-2)', margin: '8px 0 0' }}>{tr("אין כרגע לקוחות כאלה 🌸")}</p>
+                  <p style={{ fontSize: 'var(--t-sm)', color: 'var(--ink-2)', margin: '8px 0 0' }}>{tr("אין כרגע לקוחות כאלה")}</p>
                 ) : (
                   <>
                     <ul style={{ listStyle: 'none', padding: 0, margin: '10px 0 0', display: 'flex', flexDirection: 'column', gap: 6 }}>

@@ -1551,7 +1551,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
 
                 {cardPay && Number(selectedService?.price) > 0 && !needsPolicy && (
                   <p data-testid="booking-card-pay" style={{ fontSize: "var(--t-md)", color: ink, lineHeight: 1.6, padding: "10px 12px", borderRadius: "var(--r-md)", border: `1px solid ${hair}`, background: "var(--brand-surface, #FDFBF9)", marginBottom: 12 }}>
-                    {tr("💳 אפשר לשלם אצלנו בכרטיס אשראי. אחרי קביעת התור יופיע כאן כפתור לתשלום בדף מאובטח.")}
+                    {tr("אפשר לשלם אצלנו בכרטיס אשראי. אחרי קביעת התור יופיע כאן כפתור לתשלום בדף מאובטח.")}
                   </p>
                 )}
 
@@ -1656,7 +1656,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
                 {cardPay && bookedId && !policyStep && Number(selectedService?.price) > 0 && (
                   <div data-testid="booking-pay-now" style={{ background: cream, borderRadius: "var(--r-card)", padding: "16px 18px", border: `1px solid ${pc}`, textAlign: "start", marginBottom: 18, lineHeight: 1.7 }}>
                     <p style={{ fontSize: "var(--t-md)", color: "var(--ink, #1F3A30)", marginBottom: 10 }}>{tr("אפשר לשלם על הטיפול כבר עכשיו בכרטיס אשראי, בדף תשלום מאובטח. פרטי הכרטיס נמסרים רק לחברת הסליקה. אחרי התשלום יופיע כאן אישור.")}</p>
-                    <button type="button" className="bk-btn" disabled={payBusy} onClick={payNow} style={{ display: "block", width: "100%", textAlign: "center", padding: "13px 0", minHeight: 48, background: pc, color: "var(--pc-contrast, #1F3A30)", border: "none", borderRadius: "var(--r-md)", fontWeight: 700, fontFamily: "inherit", fontSize: "var(--t-md)", cursor: "pointer" }}>{payBusy ? tr("פותחת את דף התשלום…") : tr("💳 לתשלום ₪{0} בכרטיס אשראי", [Number(selectedService.price)])}</button>
+                    <button type="button" className="bk-btn" disabled={payBusy} onClick={payNow} style={{ display: "block", width: "100%", textAlign: "center", padding: "13px 0", minHeight: 48, background: pc, color: "var(--pc-contrast, #1F3A30)", border: "none", borderRadius: "var(--r-md)", fontWeight: 700, fontFamily: "inherit", fontSize: "var(--t-md)", cursor: "pointer" }}>{payBusy ? tr("פותחת את דף התשלום…") : tr("לתשלום ₪{0} בכרטיס אשראי", [Number(selectedService.price)])}</button>
                     {payErr && <p role="alert" style={{ fontSize: "var(--t-sm)", color: ink, marginTop: 8 }}>{payErr}</p>}
                   </div>
                 )}
@@ -1704,7 +1704,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
                 {/* Where to come: her address, and Waze straight to it (2026-11-03 UX review). Only when she has an address. */}
                 {addr && (
                   <div data-testid="booking-address" style={{ marginBottom: 18 }}>
-                    <p style={{ fontSize: "var(--t-md)", color: ink, lineHeight: 1.6, marginBottom: 8 }}>📍 {addr}</p>
+                    <p style={{ fontSize: "var(--t-md)", color: ink, lineHeight: 1.6, marginBottom: 8 }}>{addr}</p>
                     <a href={`https://waze.com/ul?q=${encodeURIComponent(addr)}&navigate=yes`} target="_blank" rel="noreferrer" data-testid="booking-waze"
                       style={{ display: "inline-flex", alignItems: "center", gap: 6, background: "transparent", color: ink, border: "1px solid rgba(31,58,48,0.22)", textDecoration: "none", padding: "10px 16px", minHeight: 44, borderRadius: "var(--r-full)", fontSize: "var(--t-sm)", fontWeight: 600, fontFamily: "inherit" }}>{tr("ניווט ב-Waze")}</a>
                   </div>

@@ -122,7 +122,7 @@ export default function ClaimPage() {
 
         {state === "won" && (
           <Result icon={ICON_SPARKLE} title={tr("התור שלך! נתראה")}
-            body={[tr("שמרנו לך את {0}", [details.service || tr("התור")]), when, hour ? tr("בשעה {0}", [hour]) : ""].filter(Boolean).join(" · ") + ". " + tr("נתראה! 🌸")} />
+            body={[tr("שמרנו לך את {0}", [details.service || tr("התור")]), when, hour ? tr("בשעה {0}", [hour]) : ""].filter(Boolean).join(" · ") + ". " + tr("נתראה!")} />
         )}
 
         {state === "taken" && (

@@ -104,7 +104,7 @@ ok('the video link points at a real tutorial', () => {
   assert.match(c, /href=\{tutorialHref\("clients"\)\}/);
   assert.equal(tutorialHref('clients'), '/tutorials#t-clients');
   assert.equal(TUTORIAL_TITLES.clients, 'הוספת לקוחות');
-  assert.ok(c.includes('▶ סרטון: הוספת לקוחות'));
+  assert.ok(c.includes('סרטון: הוספת לקוחות'));
 });
 
 ok('copy: the three step titles, feminine, no em or en dashes', () => {

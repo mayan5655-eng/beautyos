@@ -19,7 +19,7 @@ export default function LoyaltyClientCard({ state, client, businessName, pc, pcT
   if (!state || !state.enabled) return null;
   const moment = messageMoment(state);
   const wa = moment && client?.phone ? waLink(client.phone, loyaltyMessage(state, { clientName: client.name, businessName })) : null;
-  const line = state.ready ? `🎁 מגיעה לה מתנה: ${state.reward}` : state.remaining === 1 ? 'עוד ביקור אחד למתנה' : `עוד ${state.remaining} ביקורים למתנה`;
+  const line = state.ready ? `מגיעה לה מתנה: ${state.reward}` : state.remaining === 1 ? 'עוד ביקור אחד למתנה' : `עוד ${state.remaining} ביקורים למתנה`;
   const adjust = async (delta) => {
     if (!reason.trim()) return;
     const ok = await onAdjust(delta, reason.trim());
@@ -60,7 +60,7 @@ export default function LoyaltyClientCard({ state, client, businessName, pc, pcT
             <ul style={{ listStyle: 'none', margin: 0, padding: 0 }}>
               {state.history.map((h, i) => (
                 <li key={i} style={{ display: 'flex', justifyContent: 'space-between', gap: 8, padding: '6px 0', borderBottom: '1px solid var(--line)', fontSize: 'var(--t-xs)' }}>
-                  <span style={{ color: 'var(--ink)' }}>{h.kind === 'redeem' ? tr("🎁 קיבלה: {0}", [h.reward]) : `${h.delta > 0 ? 'נוסף ביקור' : 'הורד ביקור'}: ${h.reason}`}</span>
+                  <span style={{ color: 'var(--ink)' }}>{h.kind === 'redeem' ? tr("קיבלה: {0}", [h.reward]) : `${h.delta > 0 ? 'נוסף ביקור' : 'הורד ביקור'}: ${h.reason}`}</span>
                   <span style={{ color: 'var(--ink-3)', whiteSpace: 'nowrap' }}>{dateHe(h.at)}</span>
                 </li>
               ))}

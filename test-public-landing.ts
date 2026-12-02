@@ -85,8 +85,8 @@ assert.equal(facebookHref('https://www.facebook.com/'), null);
 assert.equal(facebookHref(''), null);
 
 // WhatsApp message
-assert.equal(planMessage('סטודיו דנה', []), 'היי סטודיו דנה! 🌸\nאשמח לקבוע תור.\nמתי יש לך מקום?');
-assert.equal(planMessage('סטודיו דנה', ['מניקור ג\'ל'], 'נוד'), 'היי סטודיו דנה! 🌸\nאשמח לקבוע תור למניקור ג\'ל.\nצבע לק שאהבתי: נוד\nמתי יש לך מקום?');
+assert.equal(planMessage('סטודיו דנה', []), 'היי סטודיו דנה!\nאשמח לקבוע תור.\nמתי יש לך מקום?');
+assert.equal(planMessage('סטודיו דנה', ['מניקור ג\'ל'], 'נוד'), 'היי סטודיו דנה!\nאשמח לקבוע תור למניקור ג\'ל.\nצבע לק שאהבתי: נוד\nמתי יש לך מקום?');
 assert.ok(planMessage('', ['א', 'ב']).includes('• א\n• ב'));
 
 assert.equal(wazeHref('הרצל 1, תל אביב'), 'https://waze.com/ul?q=' + encodeURIComponent('הרצל 1, תל אביב') + '&navigate=yes');

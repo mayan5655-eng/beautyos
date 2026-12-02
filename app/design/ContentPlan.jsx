@@ -539,7 +539,7 @@ function PublishPanel({ publish, readOnly, toast, onPages }) {
     <div data-testid="publish-panel" style={{ ...card, margin: '6px 0 12px', background: 'var(--surface-2)' }}>
       <p style={{ fontSize: 'var(--t-sm)', fontWeight: 700, color: 'var(--ink)', margin: '0 0 4px' }}>פרסום אוטומטי</p>
       {publish.available === false ? (
-        <p style={{ fontSize: 'var(--t-xs)', color: 'var(--ink-3)', margin: 0 }}>עוד לא הופעל בחשבון (חסרה הרצת SQL: kalmea-sql-content-publish).</p>
+        <p style={{ fontSize: 'var(--t-xs)', color: 'var(--ink-3)', margin: 0 }}>פרסום אוטומטי עוד לא זמין בחשבון שלך.</p>
       ) : (
         <>
           <p style={{ fontSize: 'var(--t-xs)', color: 'var(--ink-2)', lineHeight: 1.6, margin: '0 0 8px' }}>

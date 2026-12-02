@@ -83,7 +83,7 @@ export default function VoucherView({ token, initial, buyer, growResult }: { tok
 
       {buyer && (
         <div className="pub-card" data-testid="voucher-buyer-share" style={{ marginBottom: 14, padding: '18px 18px' }}>
-          <p style={{ margin: '0 0 6px', fontWeight: 700, fontSize: 'var(--t-lg)', color: 'var(--ink)' }}>{tr("השובר מוכן! 🌸")}</p>
+          <p style={{ margin: '0 0 6px', fontWeight: 700, fontSize: 'var(--t-lg)', color: 'var(--ink)' }}>{tr("השובר מוכן!")}</p>
           <p style={{ margin: '0 0 12px', fontSize: 'var(--t-md)', lineHeight: 1.6, color: 'var(--ink-2)' }}>
             {tr("עכשיו שלחי אותו")}{v.recipientName ? tr(" ל{0}", [v.recipientName]) : ''} {tr("מהוואטסאפ שלך. היא תראה את הדף הזה עם הקוד.")}
           </p>

@@ -45,10 +45,10 @@ await ok('meters: the line, the level and the bar', () => {
 });
 
 await ok('the chip: quiet below 80%, the stronger nudge from 80% and at the cap', () => {
-  assert.equal(pageChipHe('reels', 'quiet'), 'רוצה עוד רילסים? לחצי כאן ✨');
-  assert.equal(pageChipHe('posts', 'quiet'), 'רוצה עוד פוסטים? לחצי כאן ✨');
-  assert.equal(pageChipHe('advisor', 'quiet'), 'רוצה עוד שאלות ליועצת? לחצי כאן ✨');
-  assert.equal(pageChipHe('skinscan', 'quiet'), 'רוצה עוד סריקות עור? לחצי כאן ✨');
+  assert.equal(pageChipHe('reels', 'quiet'), 'רוצה עוד רילסים? לחצי כאן');
+  assert.equal(pageChipHe('posts', 'quiet'), 'רוצה עוד פוסטים? לחצי כאן');
+  assert.equal(pageChipHe('advisor', 'quiet'), 'רוצה עוד שאלות ליועצת? לחצי כאן');
+  assert.equal(pageChipHe('skinscan', 'quiet'), 'רוצה עוד סריקות עור? לחצי כאן');
   assert.equal(pageChipHe('reels', 'near'), `כמעט נגמרו הרילסים של החודש. ${addonButtonHe(ADDON_PACKS.reels)}`);
   assert.equal(pageChipHe('reels', 'full'), `נגמרו הרילסים של החודש. ${addonButtonHe(ADDON_PACKS.reels)}`);
 });
@@ -71,7 +71,7 @@ await ok('the confirm line names the price and the card; the price note follows 
   assert.equal(priceNoteHe('licensed'), 'כולל מע״מ');
   assert.equal(annualSavingHe(349), 'חוסכת 698 ₪ בשנה', 'two months free');
   assert.equal(annualSavingHe(499), 'חוסכת 998 ₪ בשנה');
-  assert.equal(successHe('reels', 20), 'החבילה נוספה 🌸 עכשיו יש לך 20 רילסים החודש');
+  assert.equal(successHe('reels', 20), 'החבילה נוספה. עכשיו יש לך 20 רילסים החודש');
 });
 
 // ── flags ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
@@ -299,7 +299,7 @@ await ok('success: the new amount shows at once; yearly needs the consent tick',
 await ok('entry points: Settings when the store has a card; home only when something runs out; nothing with every flag off', async () => {
   await withFlags(ON, () => {
     primeUpgrades(data());
-    assert.ok(textOf(renderApp(UpgradesEntry, { variant: 'settings' })).includes('שדרוגים ✨'));
+    assert.ok(textOf(renderApp(UpgradesEntry, { variant: 'settings' })).includes('שדרוגים'));
     assert.equal(renderApp(UpgradesEntry, { variant: 'home' }), '', 'a quiet month');
     primeUpgrades(data({ packs: [usage('reels', 9)] }));
     assert.match(renderApp(UpgradesEntry, { variant: 'home' }), /data-pack="reels"/);

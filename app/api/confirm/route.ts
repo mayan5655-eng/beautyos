@@ -68,9 +68,9 @@ const okResponse = (action: string, alreadyDone = false, brand: Brand = {}, when
     language: brand.language || DEFAULT_LANG,
     ...contact,
     message: alreadyDone
-      ? action === 'confirm' ? (when ? tr('התור כבר אושר בעבר. נתראה {0} 🌸', [when]) : tr('התור כבר אושר בעבר')) : tr('התור כבר בוטל בעבר')
+      ? action === 'confirm' ? (when ? tr('התור כבר אושר בעבר. נתראה {0}', [when]) : tr('התור כבר אושר בעבר')) : tr('התור כבר בוטל בעבר')
       : action === 'confirm'
-        ? (when ? tr('נתראה {0} 🌸', [when]) : tr('נתראה בתור 🌸'))
+        ? (when ? tr('נתראה {0}', [when]) : tr('נתראה בתור'))
         : (when ? tr('התור {0} בוטל, והשעה התפנתה.', [when]) : tr('התור בוטל, והשעה התפנתה.')),
   });
 };

@@ -168,7 +168,7 @@ export default function FeedbackBanner({ plan, tenantId, counts, isDemo, suppres
         ) : (
           <>
             <p className="serif" style={{ fontSize: "var(--t-md)", fontWeight: 600, color: "var(--ink)", padding: "0 32px", marginBottom: 2 }}>{tr("איך קלמיה אצלך עד עכשיו?")}</p>
-            <p style={{ fontSize: "var(--t-sm)", color: "var(--ink-2)", marginBottom: 6 }}>{tr("נשמח לשמוע, זה לוקח דקה ועוזר לנו מאוד 🌸")}</p>
+            <p style={{ fontSize: "var(--t-sm)", color: "var(--ink-2)", marginBottom: 6 }}>{tr("נשמח לשמוע, זה לוקח דקה ועוזר לנו מאוד")}</p>
             <Stars value={rating} onPick={pickStars} size={32} />
             <button type="button" onClick={snooze} style={{ background: "none", border: "none", color: "var(--ink-2)", fontFamily: "inherit", fontSize: "var(--t-sm)", textDecoration: "underline", cursor: "pointer", minHeight: 44, padding: "0 12px" }}>
               {tr("לא עכשיו")}
@@ -193,7 +193,7 @@ export default function FeedbackBanner({ plan, tenantId, counts, isDemo, suppres
         }}
       >
         {closeButton}
-        <p className="serif" style={{ fontSize: "var(--t-lg)", fontWeight: 600, color: "var(--ink)", textAlign: "center", padding: "0 40px", marginBottom: 6 }}>{tr("תודה שאת משתפת 🌸")}</p>
+        <p className="serif" style={{ fontSize: "var(--t-lg)", fontWeight: 600, color: "var(--ink)", textAlign: "center", padding: "0 40px", marginBottom: 6 }}>{tr("תודה שאת משתפת")}</p>
         <Stars value={rating} onPick={pickStars} size={28} />
         {FEEDBACK_QUESTIONS.map((q) => (
           <div key={q.id} style={{ marginTop: 14 }}>

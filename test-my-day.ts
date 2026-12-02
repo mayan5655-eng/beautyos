@@ -46,7 +46,7 @@ t = buildTimeline({ entries: [A({ id: 'c', confirmation_status: 'cancelled' }), 
 assert.deepEqual(t.rows.map((r: any) => r.id), ['p']);
 assert.equal(t.rows[0].title, 'רואה חשבון');
 assert.equal(t.count, 0);
-assert.equal(t.headline, 'אין תורים היום. יום רגוע ☕');
+assert.equal(t.headline, 'אין תורים היום. יום רגוע');
 
 // One visit.
 t = buildTimeline({ entries: [A()], now: morning, startMinute, endMinute, isPersonal });

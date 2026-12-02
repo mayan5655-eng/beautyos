@@ -1,7 +1,7 @@
 'use client';
 // app/GiftVoucherMarketingCard.jsx
 //
-// Content tab (תוכן / שיווק): "🎁 שוברי מתנה". Gift cards are a revenue driver at Fresha and Vagaro because they are PROMOTED,
+// Content tab (תוכן / שיווק): "שוברי מתנה". Gift cards are a revenue driver at Fresha and Vagaro because they are PROMOTED,
 // before holidays and birthdays. This card gives her what she needs to do that in one minute:
 //   * her voucher shop link (/<slug>/gift), to copy, or to send from her own WhatsApp (wa.me with no number: she picks who);
 //   * a ready Instagram story image in her voucher design (/api/vouchers/image?shop=..&f=story, 1080x1920);
@@ -65,7 +65,7 @@ export function GiftVoucherMarketingBody({ settings, pc, pcTint, toast, onSellAt
     <div className="glass-card" data-testid="gift-voucher-marketing" style={{ padding: 18, marginBottom: 16 }}>
       <div style={{ display: 'flex', gap: 14, alignItems: 'center' }}>
         <div style={{ flex: 1, minWidth: 0 }}>
-          <h3 className="serif" style={{ fontSize: 'var(--t-xl)', fontWeight: 600, color: 'var(--ink)', margin: 0 }}>{tr("🎁 שוברי מתנה")}</h3>
+          <h3 className="serif" style={{ fontSize: 'var(--t-xl)', fontWeight: 600, color: 'var(--ink)', margin: 0 }}>{tr("שוברי מתנה")}</h3>
           <p style={{ fontSize: 'var(--t-sm)', color: 'var(--ink-2)', lineHeight: 1.6, margin: '4px 0 0' }}>
             {tr("לפני חג או יום הולדת, שובר מתנה הוא המכירה הכי קלה.")} {online === false ? tr("שתפי את הקישור, והקונה תכתוב לך כדי לקנות.") : tr("שתפי את הקישור, והקונה משלמת ושולחת את השובר בעצמה.")}
           </p>

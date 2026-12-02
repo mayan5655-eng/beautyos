@@ -80,7 +80,7 @@ export default function GiftVoucherSettings({ automations, services, pc, pcTint,
     <div className="glass-card" data-testid="gift-voucher-settings" style={{ padding: '14px 16px', marginBottom: 14 }}>
       {/* HER switch (automations.gift_vouchers.enabled, a key the settings save lets her write; the platform flag is separate). */}
       <label style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 10, minHeight: 44, cursor: 'pointer' }}>
-        <span style={{ fontSize: 'var(--t-md)', fontWeight: 700, color: 'var(--ink)' }}>{tr("🎁 שוברי מתנה")}</span>
+        <span style={{ fontSize: 'var(--t-md)', fontWeight: 700, color: 'var(--ink)' }}>{tr("שוברי מתנה")}</span>
         <input type="checkbox" role="switch" data-testid="gv-enabled" aria-label={tr("שוברי מתנה")} checked={cfg.enabled} onChange={() => set({ enabled: !cfg.enabled })} style={{ width: 22, height: 22, accentColor: pc }} />
       </label>
       <p style={{ fontSize: 'var(--t-sm)', color: 'var(--ink-2)', lineHeight: 1.65, margin: 0 }}>

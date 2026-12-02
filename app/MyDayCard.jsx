@@ -52,7 +52,7 @@ export default function MyDayCard({ model, loading = false, brandNew = false, no
                 <span style={{ width: 44, flex: "none", fontSize: 14, fontWeight: 700, color: r.state === "now" || r.state === "next" ? GREEN : MUTED, fontVariantNumeric: "tabular-nums" }}>{r.time}</span>
                 <span aria-hidden style={{ width: 7, height: 7, borderRadius: "50%", flex: "none", background: r.state === "now" ? pc : r.confirmed || r.personal ? "#DCE4D5" : "transparent", border: r.state === "now" || r.confirmed || r.personal ? "none" : "1px solid #C07A72" }} />
                 <span style={{ flex: 1, minWidth: 0, display: "block" }}>
-                  <span style={{ display: "block", fontSize: 15, color: GREEN, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>{r.personal ? "🔒 " : ""}{trv(r.title)}</span>
+                  <span style={{ display: "block", fontSize: 15, color: GREEN, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>{r.personal ? "" : ""}{trv(r.title)}</span>
                   <span style={{ display: "block", fontSize: 12.5, color: MUTED, marginTop: 1, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>
                     {[r.sub, !r.personal && r.state !== "done" ? apptStatusWord(r.appt) : ""].filter(Boolean).join(" · ")}
                   </span>
@@ -63,7 +63,7 @@ export default function MyDayCard({ model, loading = false, brandNew = false, no
               </button>
               {r.gapAfter && (
                 <p data-testid="my-day-gap" style={{ fontSize: 12.5, color: MUTED, margin: "0 0 0 0", paddingInlineStart: 61, paddingBlock: "1px 3px" }}>
-                  {tr("☕ פנויה")} {durationHe(r.gapAfter.minutes)}{r.gapAfter.until ? tr(" עד {0}", [r.gapAfter.until]) : ""}
+                  {tr("פנויה")} {durationHe(r.gapAfter.minutes)}{r.gapAfter.until ? tr(" עד {0}", [r.gapAfter.until]) : ""}
                 </p>
               )}
             </li>
@@ -110,7 +110,7 @@ export default function MyDayCard({ model, loading = false, brandNew = false, no
       )}
 
       {model.needs.length === 0 && model.rows.length > 0 && !loading && (
-        <p data-testid="my-day-clear" style={{ fontSize: 13.5, color: MUTED, margin: "10px 0 0" }}>{tr("אין כלום שמחכה לך עכשיו 🌸")}</p>
+        <p data-testid="my-day-clear" style={{ fontSize: 13.5, color: MUTED, margin: "10px 0 0" }}>{tr("אין כלום שמחכה לך עכשיו")}</p>
       )}
     </section>
   );

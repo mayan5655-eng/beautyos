@@ -40,7 +40,7 @@ export const OPT_OUT_BUTTON_ACK = (business: string) =>
 /** The text she gets back after a confirm or cancel tap: the confirm handler's own words. */
 export function answerText(action: 'confirm' | 'cancel', a: ActionAnswer): string {
   if (a.success) {
-    const base = String(a.message || (action === 'confirm' ? 'נתראה בתור 🌸' : 'התור בוטל.'));
+    const base = String(a.message || (action === 'confirm' ? 'נתראה בתור' : 'התור בוטל.'));
     return action === 'cancel' && a.bookUrl ? `${base}\nלקביעת תור חדש: ${a.bookUrl}` : base;
   }
   return String(a.error || 'לא הצלחנו לעדכן את התור. אפשר לפנות לעסק ישירות.');

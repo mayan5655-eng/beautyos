@@ -108,7 +108,7 @@ const good = (o: Record<string, unknown> = {}) => ({
   assert.equal(pageStatus({ revoked_at: null, expires_at: '2027-01-01T00:00:00Z' }, NOW), 'active');
 
   const m = clientPageMessage({ name: 'רונית כהן', businessName: 'סטודיו', url: 'https://kalmea.app/c/abc', hasPhotos: true });
-  assert.ok(m.startsWith('היי רונית! 🌸') && m.includes('https://kalmea.app/c/abc') && m.trim().endsWith('סטודיו'));
+  assert.ok(m.startsWith('היי רונית!') && m.includes('https://kalmea.app/c/abc') && m.trim().endsWith('סטודיו'));
   assert.ok(!clientPageMessage({ url: 'u' }).includes('undefined'));
 }
 

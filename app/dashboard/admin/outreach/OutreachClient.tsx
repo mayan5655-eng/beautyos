@@ -476,7 +476,7 @@ export default function OutreachClient({ rows: initialRows, available, enriched,
         <section data-testid="today" aria-label="לפנות היום" style={{ ...card, background: cream }}>
           <h2 style={{ fontFamily: display, fontSize: 20, fontWeight: 800, color: green, margin: '0 0 2px' }}>לפנות היום</h2>
           {todays.length === 0 ? (
-            <p style={muted}>{today >= DAILY_SOFT_LIMIT ? 'הגעת היום למספר ההודעות המומלץ. מחר ממשיכות 🌸' : 'אין היום חזרות או חדשות שמחכות לך.'}</p>
+            <p style={muted}>{today >= DAILY_SOFT_LIMIT ? 'הגעת היום למספר ההודעות המומלץ. מחר ממשיכות' : 'אין היום חזרות או חדשות שמחכות לך.'}</p>
           ) : (
             <>
               <p style={{ ...muted, fontSize: 12, marginBottom: 4 }}>קודם מי שקבעת לחזור אליה, אחר כך החדשות עם העדיפות הגבוהה. עד {Math.max(0, DAILY_SOFT_LIMIT - today)} היום.</p>

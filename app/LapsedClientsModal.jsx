@@ -218,7 +218,7 @@ export default function LapsedClientsModal({ open, onClose, pc, pcGrad, pcShadow
             )}
             {data.noConsent > 0 && (
               <p style={{ fontSize: 'var(--t-xs)', color: 'var(--ink-3)', lineHeight: 1.6, margin: '0 0 10px' }}>
-                {data.noConsent} {tr("לקוחות נוספים לא ברשימה: הם לא הסכימו לקבל עדכונים ומבצעים, או ביקשו הסרה.")}
+                {data.noConsent} {tr("לקוחות נוספות לא ברשימה: הן לא הסכימו לקבל עדכונים ומבצעים, או ביקשו הסרה.")}
                 {' '}{tr("כדי שיופיעו כאן, אפשר לבקש מהן הסכמה בביקור הבא ולסמן אותה בכרטיס הלקוחה.")}
               </p>
             )}

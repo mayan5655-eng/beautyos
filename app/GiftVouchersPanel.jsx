@@ -144,7 +144,7 @@ export default function GiftVouchersPanel({ settings, services, pc, pcTint, toas
   return (
     <div data-testid="gift-vouchers" style={box}>
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8 }}>
-        <p style={{ fontSize: 'var(--t-md)', fontWeight: 700, color: 'var(--ink)', margin: 0 }}>{tr("🎁 שוברי מתנה")}</p>
+        <p style={{ fontSize: 'var(--t-md)', fontWeight: 700, color: 'var(--ink)', margin: 0 }}>{tr("שוברי מתנה")}</p>
         {data?.ready && sellingOn && !selling && <button type="button" data-testid="voucher-sell-open" style={btn} onClick={() => { setSelling(true); setSold(null); }}>{tr("מכירת שובר")}</button>}
       </div>
 
