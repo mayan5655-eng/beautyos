@@ -104,7 +104,7 @@ const AREAS = [
 
 // Every answer below is a fact that is also stated in /terms, /privacy or the app itself. A question whose answer is
 // not documented there does not belong here.
-const FAQ = [
+export const FAQ = [
   {
     q: "צריך כרטיס אשראי כדי להתחיל?",
     // The grace sentence follows NEXT_PUBLIC_BOOKING_GRACE_DAYS (lib/planState publicGraceDays): her booking page stays open that long.
@@ -147,14 +147,14 @@ const COMPARE_EXTRAS = [
   "נבנתה על ידי קוסמטיקאית, רק לקוסמטיקאיות ולמניקוריסטיות",
 ];
 // Behind a deployment switch (lib/landingClaims.ts): only while it is really on for every business.
-function compareExtras(claims) {
+export function compareExtras(claims) {
   const out = [...COMPARE_EXTRAS];
   if (claims.deposits) out.splice(3, 0, claims.depositBit ? "מקדמה בכרטיס או בביט כבר בקביעת התור" : "מקדמה בכרטיס כבר בקביעת התור");
   if (claims.receipts) out.splice(4, 0, "מסמכי מס רשמיים מחשבון מורנינג שלך, ישר מהקופה");
   return out;
 }
 
-const DEMOS = [
+export const DEMOS = [
   { field: "cosmetics", title: "קוסמטיקה", href: "/demo/cosmetics" },
   { field: "nails", title: "ציפורניים", href: "/demo/nails" },
 ];
