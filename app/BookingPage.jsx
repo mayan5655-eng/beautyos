@@ -796,7 +796,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
   if (loading) {
     return (
       <div style={{ display: "flex", alignItems: "center", justifyContent: "center", height: "100dvh", fontFamily: "'Assistant',sans-serif", background: "var(--brand-cream, #FBF8F1)", fontSize:"var(--t-lg)", letterSpacing: "1px", color: pcText }}>
-        {tr("✦ טוען")}
+        {tr("טוען")}
       </div>
     );
   }
@@ -1612,7 +1612,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
             {/* STEP 4 — SUCCESS */}
             {step === 4 && (
               <div className="bk-card" style={{ textAlign: "center", paddingTop: 24 }}>
-                <div style={{ fontSize:"var(--t-hero)", marginBottom: 14, color: pcText }}>✦</div>
+                <div style={{ fontSize:"var(--t-hero)", marginBottom: 14, color: pcText }}>•</div>
                 <h2 className="serif" style={{ fontSize:"var(--t-3xl)", fontWeight: 600, color: deep, marginBottom: 10, letterSpacing: "0.3px" }}>{policyStep && policyStep.kind === "deposit" && policyStep.url ? tr("התור שמור עבורך") : tr("התור נקבע!")}</h2>
                 <p style={{ fontSize:"var(--t-md)", color: "var(--ink, #1F3A30)", lineHeight: 1.7, marginBottom: 22 }}>
                   {tr("נתראה ב{0} {1} בשעה {2}", [tr(DAYS_HE[selectedDate.getDay()]), `${selectedDate.getDate()}/${selectedDate.getMonth() + 1}`, fmtTime(selectedStart)])}

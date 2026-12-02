@@ -39,7 +39,7 @@ export default function LoyaltyClientCard({ state, client, businessName, pc, pcT
           const last = i === state.every - 1;
           return (
             <span key={i} style={{ flex: 1, aspectRatio: '1', maxWidth: 30, borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 13, border: `1.5px ${on || last ? 'solid' : 'dashed'} ${pc}`, background: on ? pc : 'var(--surface)', color: on ? 'var(--pc-contrast, #fff)' : 'var(--ink-3)' }}>
-              {last ? '🎁' : on ? '✦' : ''}
+              {last ? '★' : on ? '✓' : ''}
             </span>
           );
         })}

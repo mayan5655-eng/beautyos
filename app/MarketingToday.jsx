@@ -96,7 +96,7 @@ export default function MarketingToday({ settings, appointments, clients, servic
 
       {showWinback && (
         <div style={row}>
-          <span aria-hidden="true" style={{ color: pc, fontSize: 16 }}>✦</span>
+          <span aria-hidden="true" style={{ color: pc, fontSize: 16 }}>•</span>
           <span style={label}>
             {coldCount === 1 ? tr("לקוחה אחת לא הגיעה") : tr("{0} לקוחות לא הגיעו", [coldCount])} {tr("מעל")} {winbackDays} {tr("יום")}
             <span style={sub}>{tr("הודעה אישית קטנה מחזירה הרבה מהן")}</span>

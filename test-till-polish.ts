@@ -124,7 +124,7 @@ await ok('till screen: a tab bar only with more than one tab, panels stay mounte
   assert.ok(/<GrowPaymentRequests /.test(pay) && /todayAppts\.length>0/.test(pay) && /אישורי תשלום/.test(pay));
   // "תשלום חדש" stays above the tabs, reachable from every tab.
   const cashier = app.slice(app.indexOf('{activeTab==="cashier"&&('), app.indexOf('data-testid="till-tabs"'));
-  assert.match(cashier, /✦ תשלום חדש/);
+  assert.match(cashier, /\+ תשלום חדש/);
 });
 
 // ── 9. sell a voucher from "תשלום חדש" ──────────────────────────────────────

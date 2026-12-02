@@ -7,7 +7,7 @@ import BrandImage from '@/app/BrandImage';
 //
 // The one loading state: a gently pulsing flower, optionally with a short
 // label beside it. Replaces the word "loading" written eleven different
-// ways ("טוען...", "טוענת…", "מכינה רשימה…", "יוצרת פוסטים... ✦") so that
+// ways ("טוען...", "טוענת…", "מכינה רשימה…", "יוצרת פוסטים...") so that
 // waiting looks the same on every screen and never reads as text that
 // failed to update. (It replaced a plain spinning ring in the same spot -
 // she sees this many times a day, which is exactly why it was worth being

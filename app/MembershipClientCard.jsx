@@ -94,7 +94,7 @@ export default function MembershipClientCard({ client, pc = 'var(--pc)', pcTint 
           </div>
         </>
       ) : (
-        <button type="button" data-testid="membership-enroll-open" onClick={() => { setMade(null); setPlanId(plans[0]?.id || ''); setOpen(true); }} style={{ ...btn, width: '100%', background: 'var(--surface)', color: 'var(--pc-deep)', border: '1px solid var(--line-2)' }}>✦ צירוף למנוי</button>
+        <button type="button" data-testid="membership-enroll-open" onClick={() => { setMade(null); setPlanId(plans[0]?.id || ''); setOpen(true); }} style={{ ...btn, width: '100%', background: 'var(--surface)', color: 'var(--pc-deep)', border: '1px solid var(--line-2)' }}>צירוף למנוי</button>
       )}
 
       <Sheet open={open} onClose={() => setOpen(false)} busy={busy} title="צירוף למנוי" subtitle={client?.name || ''} zIndex={1060}>
@@ -115,7 +115,7 @@ export default function MembershipClientCard({ client, pc = 'var(--pc)', pcTint 
           </div>
         ) : (
           <div style={{ display: 'grid', gap: 8 }}>
-            <p style={{ fontSize: 'var(--t-sm)', color: 'var(--ink)', lineHeight: 1.65 }}>הקישור מוכן ✦ אם היא כאן לידך, פתחי אותו במכשיר ותני לה לאשר ולשמור כרטיס. אפשר גם לשלוח לה אותו מהוואטסאפ שלך.</p>
+            <p style={{ fontSize: 'var(--t-sm)', color: 'var(--ink)', lineHeight: 1.65 }}>הקישור מוכן · אם היא כאן לידך, פתחי אותו במכשיר ותני לה לאשר ולשמור כרטיס. אפשר גם לשלוח לה אותו מהוואטסאפ שלך.</p>
             <a href={made.link} target="_blank" rel="noopener noreferrer" style={{ ...btn, background: pcGrad || pc, color: 'var(--pc-contrast)', textDecoration: 'none', textAlign: 'center' }}>פתיחה כאן, היא לידי</a>
             {made.waLink && <a href={made.waLink} target="_blank" rel="noopener noreferrer" style={{ ...btn, background: 'var(--surface)', color: 'var(--ink)', border: '1px solid var(--line-2)', textDecoration: 'none', textAlign: 'center' }}>שליחה מהוואטסאפ שלי</a>}
             <button type="button" onClick={() => copy(made.link)} style={{ ...btn, background: 'var(--surface)', color: 'var(--ink)', border: '1px solid var(--line-2)' }}>העתקת הקישור</button>

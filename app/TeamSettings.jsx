@@ -68,7 +68,7 @@ export default function TeamSettings({ services = [], settings = null, pc = "var
     if (!form.allServices && form.services.length === 0) { toast(tr("סמני לפחות טיפול אחד, או ״כל הטיפולים״"), "error"); return; }
     const hours = form.ownHours ? Object.fromEntries(Object.entries(form.hours).map(([d, v]) => [d, v ? { open: v.open, close: v.close } : null])) : null;
     const ok = await post({ action: "save", staffId: form.staffId, staff: { name: form.name.trim(), color: form.color, hours, services: form.allServices ? null : form.services } },
-      form.staffId ? tr("נשמר ✦") : tr("{0} נוספה לצוות ✦", [form.name.trim()]));
+      form.staffId ? tr("נשמר") : tr("{0} נוספה לצוות", [form.name.trim()]));
     if (ok) setForm(null);
   };
 
@@ -90,7 +90,7 @@ export default function TeamSettings({ services = [], settings = null, pc = "var
             {!s.is_owner && (s.active ? (
               <button type="button" onClick={() => setConfirmOff(s)} disabled={busy} style={{ minHeight: 40, padding: "0 12px", borderRadius: "var(--r-sm)", border: "1px solid var(--line-2)", background: "var(--surface)", color: "var(--ink-2)", fontFamily: "inherit", fontSize: "var(--t-sm)", cursor: "pointer" }}>{tr("השבתה")}</button>
             ) : (
-              <button type="button" onClick={() => post({ action: "active", staffId: s.id, active: true }, tr("{0} חזרה לצוות ✦", [s.name]))} disabled={busy || activeCount >= MAX_ACTIVE_STAFF} style={{ minHeight: 40, padding: "0 12px", borderRadius: "var(--r-sm)", border: `1px solid ${pc}`, background: pcTint, color: "var(--ink)", fontFamily: "inherit", fontSize: "var(--t-sm)", cursor: "pointer" }}>{tr("החזרה לצוות")}</button>
+              <button type="button" onClick={() => post({ action: "active", staffId: s.id, active: true }, tr("{0} חזרה לצוות", [s.name]))} disabled={busy || activeCount >= MAX_ACTIVE_STAFF} style={{ minHeight: 40, padding: "0 12px", borderRadius: "var(--r-sm)", border: `1px solid ${pc}`, background: pcTint, color: "var(--ink)", fontFamily: "inherit", fontSize: "var(--t-sm)", cursor: "pointer" }}>{tr("החזרה לצוות")}</button>
             ))}
           </div>
         ))}

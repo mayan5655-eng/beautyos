@@ -35,7 +35,7 @@ export default function MyDayCard({ model, loading = false, brandNew = false, no
         <h2 className="serif" style={{ fontFamily: "var(--font-frank),'Frank Ruhl Libre',serif", fontSize: 21, fontWeight: 700, color: GREEN, margin: 0 }}>{tr("היום שלי")}</h2>
         {/* A day with bookings still gets a walk-in: the empty day has its own link below, this is the busy day's way in. */}
         {onNewAppt && model.rows.length > 0 && (
-          <button type="button" onClick={onNewAppt} data-testid="my-day-new-pill" style={{ display: "inline-flex", alignItems: "center", minHeight: 44, padding: "0 16px", borderRadius: "var(--r-full)", border: `1px solid ${pc || "var(--line-2)"}`, background: pcTint || "var(--pc-tint)", color: GREEN, fontFamily: "inherit", fontWeight: 700, fontSize: "var(--t-sm)", cursor: "pointer", whiteSpace: "nowrap" }}>{tr("✦ תור חדש")}</button>
+          <button type="button" onClick={onNewAppt} data-testid="my-day-new-pill" style={{ display: "inline-flex", alignItems: "center", minHeight: 44, padding: "0 16px", borderRadius: "var(--r-full)", border: `1px solid ${pc || "var(--line-2)"}`, background: pcTint || "var(--pc-tint)", color: GREEN, fontFamily: "inherit", fontWeight: 700, fontSize: "var(--t-sm)", cursor: "pointer", whiteSpace: "nowrap" }}>{tr("+ תור חדש")}</button>
         )}
       </div>
       <p data-testid="my-day-headline" style={{ fontSize: 13.5, color: MUTED, margin: "0 0 10px" }}>

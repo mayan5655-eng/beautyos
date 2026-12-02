@@ -56,7 +56,7 @@ export default function MembershipsPanel({ services = [], pc = 'var(--pc)', pcTi
   const savePlan = async () => {
     const j = await post({ action: 'save-plan', planId: form.planId || undefined, plan: { ...form, price: Number(form.price), credits: Number(form.credits), min_months: Number(form.min_months) || 0 } }, 'plan');
     if (!j) return;
-    toast?.(form.planId ? 'המנוי עודכן. מי שכבר הצטרפה ממשיכה בתנאים שאישרה ✦' : 'המנוי נשמר ✦');
+    toast?.(form.planId ? 'המנוי עודכן. מי שכבר הצטרפה ממשיכה בתנאים שאישרה' : 'המנוי נשמר');
     setForm(null); load();
   };
   const togglePlan = async (p) => { if (await post({ action: 'plan-active', planId: p.id, active: !p.active }, `plan:${p.id}`)) load(); };

@@ -125,7 +125,8 @@ export function buildAccentTokens(accent?: string | null): Record<string, string
     // sits behind navigation text, where readability wins over presence.
     '--pc-chrome': `rgba(${rgb.r},${rgb.g},${rgb.b},0.045)`,
     '--pc-shadow': `rgba(${rgb.r},${rgb.g},${rgb.b},0.28)`,
-    '--pc-grad': `linear-gradient(135deg,${pc2} 0%,${pcDeep} 100%)`,
+    // Solid since the 2026-12-03 design pass (owner: "should not look like AI"): one flat brand colour, no diagonal gradient.
+    '--pc-grad': pc,
     '--pc-contrast': contrastOn(pc),
   };
 }

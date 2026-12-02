@@ -582,7 +582,7 @@ export default function OnboardingPage() {
 
           {step === 4 && (
             <>
-              <h1 style={titleStyle}>✦ התחום שלך והשירותים</h1>
+              <h1 style={titleStyle}>התחום שלך והשירותים</h1>
               <p style={subtitleStyle}>
                 באיזה תחום את עובדת? אפשר לסמן יותר מאחד. מכאן והלאה נראה לך רק טיפולים רלוונטיים.
               </p>

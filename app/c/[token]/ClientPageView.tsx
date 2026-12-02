@@ -39,7 +39,7 @@ export default function ClientPageView({ page, children }: { page: PublicClientP
                 const last = i === page.loyalty!.every - 1;
                 return (
                   <li key={i} className={`${s.stamp} ${on ? s.stampOn : ''} ${last ? s.stampGift : ''}`} aria-hidden>
-                    {last ? '🎁' : on ? '✦' : i + 1}
+                    {last ? '★' : on ? '✓' : i + 1}
                   </li>
                 );
               })}
@@ -99,7 +99,7 @@ export default function ClientPageView({ page, children }: { page: PublicClientP
           <section className={`${s.card} ${s.care}`} aria-labelledby="cp-care">
             <h2 className={s.h2} id="cp-care">{tr("איך שומרות על התוצאה")}</h2>
             {page.aftercare.map((t, i) => (
-              <p key={i} className={s.tip}><span className={s.dot} aria-hidden>✦</span><span>{t}</span></p>
+              <p key={i} className={s.tip}><span className={s.dot} aria-hidden>•</span><span>{t}</span></p>
             ))}
           </section>
         )}
