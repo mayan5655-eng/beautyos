@@ -14,6 +14,8 @@ export default function Motion() {
     const root = document.querySelector(".wl");
     if (!root || typeof IntersectionObserver === "undefined") return;
     if (window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) return;
+    // Phones: no reveal at all (2026-12-03). On a long page a fast flick showed empty sections until each block faded in.
+    if (window.matchMedia?.("(max-width: 820px)").matches) return;
     root.classList.add("js");
     const secs = Array.from(root.querySelectorAll(":scope > section"));
     secs.forEach((s) => {
