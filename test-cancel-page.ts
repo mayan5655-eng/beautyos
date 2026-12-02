@@ -17,6 +17,8 @@ assert.ok(page.includes('label="מעדכנת את התור שלך"'), 'feminine 
 for (const f of ['./app/api/send-reminder-manual/route.js', './app/beautyos.jsx', './lib/reminders/dailyReminders.js']) {
   const s = read(f);
   assert.ok(!s.includes('אפשר לשנות כאן'), `${f}: the cancel link is not called "change"`);
-  assert.ok(s.includes('אם צריך לבטל, אפשר כאן: ${'), `${f}: says it cancels`);
+  // The daily reminder speaks her business's language since 2026-12-03: its Hebrew line lives in lib/clientMessages.ts.
+  if (f.includes('dailyReminders')) assert.ok(s.includes("say('cancelHere', lang, { url: cancelLink })") && read('./lib/clientMessages.ts').includes("he: 'אם צריך לבטל, אפשר כאן: {url}'"), `${f}: says it cancels`);
+  else assert.ok(s.includes('אם צריך לבטל, אפשר כאן: ${'), `${f}: says it cancels`);
 }
 console.log('test-cancel-page: ok');
