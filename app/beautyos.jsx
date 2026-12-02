@@ -1007,6 +1007,8 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   // "קבעי לה שוב" (client card / finished appointment): { client, appt } while the sheet is open.
   const [rebookNext,        setRebookNext]         = useState(null);
   const [formAnswersFor,    setFormAnswersFor]     = useState(null); // "צפייה בתשובות": the signed form whose answers are open (app/FormAnswersSheet)
+  // Client card: the less frequent actions sit behind "עוד פעולות" (2026-12-03 UX pass), open for one client at a time.
+  const [clientMoreFor,     setClientMoreFor]      = useState(null);
   const [clientPageFor,     setClientPageFor]      = useState(null); // "שליחת הדף שלה": the client whose personal results page is being prepared
   const [showPackageModal,  setShowPackageModal]   = useState(false);
   const [showWaitlistModal, setShowWaitlistModal]  = useState(false);
@@ -14248,6 +14250,9 @@ ${MARKETING_FOOTER}`))}`;
  {/* A payment for her without going through an appointment: the till opens with her already chosen (and links her one unpaid visit today, if there is exactly one). */}
  <button data-testid="client-drawer-pay" onClick={()=>{handleOpenCashier(null);setCashierClient(c);setCashierSearch(c.name||"");setSelectedClient(null);}} style={{display:"block",flex:1,minWidth:0,background:"rgba(255,255,255,0.95)",color:pc,border:"none",borderRadius:"var(--r-lg)",padding:"9px 0",minHeight:44,fontSize:"var(--t-xs)",fontWeight:700,textAlign:"center",cursor:"pointer",fontFamily:"inherit",boxShadow:"var(--shadow-md)"}}>{tr("₪ תשלום")}</button>
  </div>
+ {/* UX pass (2026-12-03): three actions up front (WhatsApp, book, pay); the rest one tap away, so the card opens on her details. */}
+ <button type="button" data-testid="client-more" aria-expanded={clientMoreFor===c.id} onClick={()=>setClientMoreFor(clientMoreFor===c.id?null:c.id)} style={{display:"flex",alignItems:"center",justifyContent:"center",gap:6,width:"100%",minHeight:40,marginTop:8,background:"transparent",color:"var(--surface)",border:"1.5px solid rgba(255,255,255,0.6)",borderRadius:"var(--r-lg)",padding:"8px 0",fontSize:"var(--t-xs)",fontWeight:700,cursor:"pointer",fontFamily:"inherit"}}>{clientMoreFor===c.id?tr("פחות פעולות"):tr("עוד פעולות")} <span aria-hidden style={{display:"inline-block",transform:clientMoreFor===c.id?"rotate(180deg)":"none"}}>▾</span></button>
+ {clientMoreFor===c.id&&(<>
  {/* One tap to the NEXT visit: her rhythm, the nearest free slot at her usual time (components/RebookNextSheet). */}
  <button data-testid="rebook-client" onClick={()=>{setRebookNext({client:c,appt:null});}} style={{display:"block",width:"100%",minHeight:40,marginTop:8,background:"transparent",color:"var(--surface)",border:"1.5px solid rgba(255,255,255,0.85)",borderRadius:"var(--r-lg)",padding:"9px 0",fontSize:"var(--t-xs)",fontWeight:700,textAlign:"center",cursor:"pointer",fontFamily:"inherit"}}>{tr("↻ קבעי לה שוב")}</button>
  {/* Her private results page: photos she agreed to, what was done, aftercare, next-visit button (app/ClientPageSheet). */}
@@ -14264,6 +14269,7 @@ ${MARKETING_FOOTER}`))}`;
  <input type="file" accept="image/*" disabled={scanLoading} onChange={e=>{const f=e.target.files?.[0]; if(f) scanClientSkin(c,f); e.target.value="";}} style={{display:"none"}}/>
  </label>
  )}
+ </>)}
  </div>
 
                 {(()=>{
