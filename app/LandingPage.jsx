@@ -155,6 +155,7 @@ export default function LandingPage({ signedIn = false }) {
         <span className="b"><Image src="/kalmea-wordmark.png" alt="Kalmea" width={WORDMARK_W} height={WORDMARK_H} priority /></span>
         <span className="l"><a href="#why">למה</a><a href="#see">במערכת</a><a href="#how">איך מתחילים</a><a href="#pricing">מחיר</a><a href="#faq">שאלות</a></span>
         <span className="r">
+          <Link href="/en" className="login" hrefLang="en" lang="en">English</Link>
           <Link href={signedIn ? "/dashboard" : "/login"} className="login">{signedIn ? "כניסה למערכת" : "להתחבר"}</Link>
           <Link href="/signup" className="pill a">התחילי בחינם</Link>
         </span>
