@@ -10,7 +10,7 @@
 import { useEffect, useRef, useState } from "react";
 import { tr, trv } from "@/lib/i18n/tr";
 import {
-  FEEDBACK_QUESTIONS, FEEDBACK_FACES, FEEDBACK_SHOW_DELAY_MS, FEEDBACK_MAX_TEXT, NOT_YET,
+  FEEDBACK_QUESTIONS, FEEDBACK_FACES, FEEDBACK_SHOW_DELAY_MS, FEEDBACK_MAX_TEXT, NOT_YET, quoteConsentOffered,
   feedbackEligible, feedbackStorageKey, readFeedbackState, feedbackDue, snoozeFeedback,
 } from "@/lib/feedbackBanner";
 
@@ -83,6 +83,8 @@ export default function FeedbackBanner({ plan, tenantId, counts, isDemo, suppres
   const [rating, setRating] = useState(0);
   const [answers, setAnswers] = useState({});
   const [freeText, setFreeText] = useState("");
+  // Her permission to quote her words on kalmea.app. Never ticked for her; only offered after four or five stars and her own words.
+  const [quoteConsent, setQuoteConsent] = useState(false);
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState("");
   // Closed for this visit, even where localStorage is blocked and cannot remember it.
@@ -125,7 +127,7 @@ export default function FeedbackBanner({ plan, tenantId, counts, isDemo, suppres
     setError("");
     let ok = false;
     try {
-      const res = await fetch("/api/feedback", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ rating, answers, freeText }) });
+      const res = await fetch("/api/feedback", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ rating, answers, freeText, quoteConsent: quoteConsent && quoteConsentOffered(rating, freeText) }) });
       const json = await res.json().catch(() => ({}));
       ok = res.ok && json?.success === true;
       if (!ok) setError(json?.error || STORE_ERROR);
@@ -220,6 +222,12 @@ export default function FeedbackBanner({ plan, tenantId, counts, isDemo, suppres
             style={{ width: "100%", boxSizing: "border-box", fontFamily: "inherit", fontSize: 16, color: "var(--ink)", background: "var(--surface)", border: "1px solid var(--line-2)", borderRadius: "var(--r-sm)", padding: "10px 12px", resize: "vertical" }}
           />
         </label>
+        {quoteConsentOffered(rating, freeText) && (
+          <label data-testid="feedback-quote-consent" style={{ display: "flex", gap: 8, alignItems: "flex-start", marginTop: 10, fontSize: "var(--t-sm)", color: "var(--ink)", lineHeight: 1.5, cursor: "pointer" }}>
+            <input type="checkbox" checked={quoteConsent} onChange={(e) => setQuoteConsent(e.target.checked)} style={{ width: 20, height: 20, marginTop: 2, flex: "none" }} />
+            <span>{tr("מותר לצטט את מה שכתבתי באתר של Kalmea, עם השם הפרטי שלי ושם העסק. לפני שזה עולה, נשלח לך את הנוסח לאישור.")}</span>
+          </label>
+        )}
         {error && <p role="alert" data-testid="feedback-error" style={{ fontSize: "var(--t-sm)", color: "var(--ink)", background: "var(--k-petal)", borderRadius: "var(--r-sm)", padding: "8px 12px", marginTop: 10 }}>{error}</p>}
         <button type="button" onClick={send} disabled={saving} data-testid="feedback-send"
           style={{ width: "100%", marginTop: 12, minHeight: 48, border: "none", borderRadius: "var(--r-md)", background: "var(--k-green)", color: "#fff", fontFamily: "inherit", fontSize: "var(--t-md)", fontWeight: 700, cursor: saving ? "default" : "pointer", opacity: saving ? 0.7 : 1 }}>

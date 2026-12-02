@@ -3,7 +3,7 @@
 import { loadFeedback } from '../loader'
 import { OwnerShell, Unavailable, Row, card, muted, h2, bigNumber } from '../OwnerShell'
 import { dateHe } from '@/lib/ownerControl'
-import { FEEDBACK_QUESTIONS, NOT_YET, faceFor, feedbackSummary } from '@/lib/feedbackBanner'
+import { FEEDBACK_QUESTIONS, NOT_YET, QUOTE_CONSENT, faceFor, feedbackSummary } from '@/lib/feedbackBanner'
 
 export const dynamic = 'force-dynamic'
 export const revalidate = 0
@@ -58,6 +58,8 @@ export default async function OwnerFeedbackPage() {
             return <Row key={q.id} left={q.shortLabel} right={a === NOT_YET ? 'עוד לא צפתה' : faceFor(a) || 'דילגה'} />
           })}
           {r.free_text && <p style={{ ...muted, marginTop: 10, whiteSpace: 'pre-wrap', overflowWrap: 'anywhere' }}>{r.free_text}</p>}
+          {/* Her permission to quote these words on kalmea.app (lib/feedbackBanner QUOTE_CONSENT). Send her the wording first, then add it to lib/testimonials.ts. */}
+          {r.answers?.[QUOTE_CONSENT] === true && <p data-testid="quote-consent" style={{ marginTop: 8, fontWeight: 700, color: '#183024' }}>✓ אישרה לצטט באתר (לשלוח לה את הנוסח לפני שמעלים)</p>}
         </section>
       ))}
     </OwnerShell>

@@ -98,7 +98,15 @@ export function snoozeFeedback(state: FeedbackLocalState, nowMs: number): Feedba
   return { ...state, snoozes: state.snoozes + 1, until: nowMs + FEEDBACK_SNOOZE_DAYS * 86_400_000 }
 }
 
-export type FeedbackAnswers = Record<string, number | typeof NOT_YET>
+export type FeedbackAnswers = Record<string, number | typeof NOT_YET | boolean>
+
+/**
+ * The key in `answers` that records her permission to quote her words on kalmea.app (2026-12-02, from the workshop: Kalmea needs real
+ * testimonials). Only ever true, and only with her own words in free_text and four or five stars; anything else is simply absent.
+ */
+export const QUOTE_CONSENT = 'quote_consent'
+/** The checkbox shows only when there is something to quote and she liked it. */
+export const quoteConsentOffered = (rating: number, freeText: string | null | undefined): boolean => rating >= 4 && !!String(freeText ?? '').trim()
 
 export type CleanFeedback =
   | { ok: true; rating: number; answers: FeedbackAnswers; freeText: string | null }
@@ -119,6 +127,7 @@ export function cleanFeedback(body: unknown): CleanFeedback {
     else if (q.videos && v === NOT_YET) answers[q.id] = NOT_YET
   }
   const text = typeof b.freeText === 'string' ? b.freeText.trim().slice(0, FEEDBACK_MAX_TEXT) : ''
+  if (b.quoteConsent === true && quoteConsentOffered(rating, text)) answers[QUOTE_CONSENT] = true
   return { ok: true, rating, answers, freeText: text || null }
 }
 
