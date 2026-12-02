@@ -7,7 +7,7 @@
 //
 // The owner's rules that still hold (2026-10-30, 2026-11-16, 2026-12-02):
 //   - Says who it is for at the top, sells what changes in her day.
-//   - No AI images or AI faces (the hero photo is real, Pexels 10600175), no invented testimonials, ratings or numbers.
+//   - No AI images or AI faces (the hero is the owner herself treating a client in her clinic, 2026-12-02), no invented testimonials, ratings or numbers.
 //     The workshop draft's 4.9 rating, "120+ users", customer quotes and dollar plans were samples and are NOT here.
 //   - Answering WhatsApp messages is "בקרוב" until the central number sends (platform_settings.whatsapp_auto_utility_enabled
 //     is off); reminders and messages are "ready to send", never "sent for her".
@@ -20,6 +20,7 @@ import DemoVideo from "./landing/DemoVideo";
 import Motion from "./landing/Motion";
 import Testimonials from "./landing/Testimonials";
 import CostTable from "./landing/CostTable";
+import Icon from "./Icon";
 import PublicFooterLinks from "./PublicFooterLinks";
 import KalmeaLegalFooter from "./KalmeaLegalFooter";
 import PublicAnalytics from "./PublicAnalytics";
@@ -32,9 +33,9 @@ import { landingClaims } from "@/lib/landingClaims";
 import "./landing/waller.css";
 
 const PAINS = [
-  { h: "הודעות שלא הספקת לענות עליהן.", p: "את באמצע טיפול, הטלפון מצפצף, ועד שאת מתפנה היא כבר קבעה אצל מישהי אחרת." },
-  { h: "חמישה כלים, חמישה חשבונות.", p: "יומן, קופה, חשבוניות, עיצוב ושיווק. ואף אחד מהם לא מדבר עם השני." },
-  { h: "אין זמן לשיווק.", p: "את המטפלת, המזכירה ומנהלת הרשתות. השיווק נדחה לסוף היום, ושוב לא קורה." },
+  { icon: "chat", h: "הודעות שלא הספקת לענות עליהן.", p: "את באמצע טיפול, הטלפון מצפצף, ועד שאת מתפנה היא כבר קבעה אצל מישהי אחרת." },
+  { icon: "package", h: "חמישה כלים, חמישה חשבונות.", p: "יומן, קופה, חשבוניות, עיצוב ושיווק. ואף אחד מהם לא מדבר עם השני." },
+  { icon: "megaphone", h: "אין זמן לשיווק.", p: "את המטפלת, המזכירה ומנהלת הרשתות. השיווק נדחה לסוף היום, ושוב לא קורה." },
 ];
 
 // Real recordings of the demo tenant (marketing/landing-clips.mjs). Nothing in them is sent or saved.
@@ -46,9 +47,9 @@ const CLIPS = [
 
 // Each step is live for every business: email signup, contacts / pasted-list import, the personal booking link.
 const STEPS = [
-  { b: "נרשמות בחינם", p: "אימייל וסיסמה. בלי כרטיס אשראי." },
-  { b: "מעבירות את הלקוחות", p: "מאנשי הקשר בטלפון או מרשימה, בלי להקליד מחדש." },
-  { b: "משתפות את הקישור", p: "בביו באינסטגרם ובוואטסאפ, והלקוחות קובעות לבד." },
+  { icon: "person", b: "נרשמות בחינם", p: "אימייל וסיסמה. בלי כרטיס אשראי." },
+  { icon: "contacts", b: "מעבירות את הלקוחות", p: "מאנשי הקשר בטלפון או מרשימה, בלי להקליד מחדש." },
+  { icon: "share", b: "משתפות את הקישור", p: "בביו באינסטגרם ובוואטסאפ, והלקוחות קובעות לבד." },
 ];
 
 // "Five tools, five bills" in numbers. No receptionist row (2026-11-16 audit, owner decision): most cosmeticians work alone,
@@ -131,6 +132,24 @@ export function compareExtras(claims) {
   return out;
 }
 
+// The price card shows each item as an icon and a few words; the full sentence stays in compareExtras (and in the title).
+const TILES = [
+  [/פוסטים|רילס/, "sparkle", "פוסטים ורילס בצבעים שלך"],
+  [/הודעת חזרה/, "heart", "הודעה ללקוחה שלא חזרה"],
+  [/מתפנה תור/, "refresh", "הצעה לתור שהתפנה"],
+  [/הצהרת בריאות/, "clipboard", "הצהרת בריאות דיגיטלית"],
+  [/שוברי מתנה/, "gift", "שוברי מתנה"],
+  [/סריקת עור/, "eye", "סריקת עור (קוסמטיקה)"],
+  [/יועצת עסקית/, "chart", "יועצת עסקית"],
+  [/נבנתה על ידי/, "spa", "נבנתה על ידי קוסמטיקאית"],
+  [/מקדמה/, "card", "מקדמה בקביעת התור"],
+  [/מסמכי מס|מורנינג/, "receipt", "קבלות ממורנינג"],
+];
+function tileOf(text) {
+  const hit = TILES.find(([re]) => re.test(text));
+  return hit ? [hit[1], hit[2]] : ["check", text];
+}
+
 export const DEMOS = [
   { field: "cosmetics", title: "קוסמטיקה", href: "/demo/cosmetics" },
   { field: "nails", title: "ציפורניים", href: "/demo/nails" },
@@ -164,7 +183,7 @@ export default function LandingPage({ signedIn = false }) {
       {/* ── HERO: who it is for, before any scroll. ───────────────────────── */}
       <header className="hero">
         <div className="bg">
-          <Image src="/landing/photo-cosmetician.jpg" alt="" fill priority fetchPriority="high" sizes="100vw" style={{ objectFit: "cover", objectPosition: "center 55%" }} />
+          <Image src="/landing/photo-maayan-treatment.jpg" alt="" fill priority fetchPriority="high" sizes="100vw" style={{ objectFit: "cover", objectPosition: "center 28%" }} />
         </div>
         <div className="in">
           <span className="kick rise">נבנתה על ידי קוסמטיקאית, בשביל קוסמטיקאיות ומניקוריסטיות שעובדות לבד</span>
@@ -178,7 +197,9 @@ export default function LandingPage({ signedIn = false }) {
             <a href="#see" className="pill g">איך זה נראה</a>
           </div>
           <div className="trust">
-            <span>חודש ראשון חינם</span><span>בלי כרטיס אשראי</span><span>{priceHe(PLAN_PRICES.launch)} לחודש, מחיר סופי</span><span>בלי אחוזים מהמכירות</span>
+            {[["gift", "חודש ראשון חינם"], ["card", "בלי כרטיס אשראי"], ["money", `${priceHe(PLAN_PRICES.launch)} לחודש, מחיר סופי`], ["percent", "בלי אחוזים מהמכירות"]].map(([i, t]) => (
+              <span key={t}><Icon name={i} size={18} />{t}</span>
+            ))}
           </div>
           {/* Plain <a>: /demo/<field> signs into the demo account, and <Link> would prefetch it (a GET) while scrolling. */}
           <p className="demos" data-testid="hero-demos">
@@ -194,7 +215,7 @@ export default function LandingPage({ signedIn = false }) {
           <span className="eb">01 / הבעיה</span>
           <h2 className="hd">נשמע מוכר? <span>כל שבוע זה עולה לך כסף.</span></h2>
           {PAINS.map((x, i) => (
-            <div className="pn" key={x.h}><span className="n" aria-hidden="true">0{i + 1}</span><div><h3>{x.h}</h3><p>{x.p}</p></div></div>
+            <div className="pn" key={x.h}><span className="pico" aria-hidden="true"><Icon name={x.icon} size={40} strokeWidth={1.5} /><b>0{i + 1}</b></span><div><h3>{x.h}</h3><p>{x.p}</p></div></div>
           ))}
         </div>
         <div className="turn"><h2 className="rv">יש דרך אחרת.</h2></div>
@@ -207,8 +228,19 @@ export default function LandingPage({ signedIn = false }) {
         <div className="fade" />
         <div className="in">
           <span className="eb" style={{ color: "#fff" }}>02 / הפתרון</span>
-          <h2>הלקוחות קובעות לבד. גם ב-22:43.</h2>
-          <p>קישור הזמנות אישי שעובד מסביב לשעון: הלקוחה בוחרת טיפול ושעה, ובבוקר התור כבר ביומן. ולקוחה קבועה שלא חזרה? Kalmea מזהה אותה אחרי 90 יום ומכינה לך הודעה אישית, ואת שולחת.</p>
+          <div className="fixg">
+            <div>
+              <h2>הלקוחות קובעות לבד. גם ב-22:43.</h2>
+              <p>קישור הזמנות אישי שעובד מסביב לשעון.</p>
+              <ul className="chips">
+                <li><Icon name="calendar" size={22} />בוחרת טיפול ושעה</li>
+                <li><Icon name="moon" size={22} />בבוקר התור כבר ביומן</li>
+                <li><Icon name="heart" size={22} />לא חזרה אחרי 90 יום? הודעה אישית מוכנה</li>
+              </ul>
+            </div>
+            {/* A real screenshot of the demo tenant's booking page (marketing/landing-shots.mjs). */}
+            <div className="phone"><Image src="/landing/app-booking.jpg" alt="צילום מסך של דף ההזמנות של Kalmea בטלפון" width={560} height={1212} sizes="(max-width: 820px) 60vw, 260px" /></div>
+          </div>
           {claims.deposits && <p className="note" data-testid="deposit-note" style={{ color: "rgba(255,255,255,.8)" }}>מקדמה ומדיניות ביטול פועלות אחרי חיבור לסליקה של Grow.</p>}
         </div>
       </section>
@@ -240,7 +272,7 @@ export default function LandingPage({ signedIn = false }) {
           <div className="track">
             <div className="rail" aria-hidden="true"><i /></div>
             {STEPS.map((s, i) => (
-              <div className="sp" key={s.b}><span className="n" aria-hidden="true">0{i + 1}</span><b>{s.b}</b><p>{s.p}</p></div>
+              <div className="sp" key={s.b}><span className="n" aria-hidden="true">0{i + 1}</span><b><Icon name={s.icon} size={28} style={{ verticalAlign: "-5px", marginInlineEnd: 10 }} />{s.b}</b><p>{s.p}</p></div>
             ))}
           </div>
         </div>
@@ -312,9 +344,10 @@ export default function LandingPage({ signedIn = false }) {
               {/* The yearly plan, only with NEXT_PUBLIC_ANNUAL_PLAN=1 (its price is pending the owner's confirmation, lib/pricing.ts). */}
               {annualPlanEnabled() && <p className="sb" data-testid="price-annual">{annualOfferHe(PLAN_PRICES.launch)}</p>}
               <ul>
-                <li>יומן שהלקוחות קובעות ומזיזות בו לבד, ותזכורות</li>
-                {compareExtras(claims).map((t) => <li key={t}>{t}</li>)}
-                <li className="soon">מענה להודעות וואטסאפ בזמן טיפול, עם הצעת תור פנוי<span className="tag">בקרוב</span></li>
+                <li className="tile"><Icon name="calendar" size={22} />יומן שקובעים בו לבד</li>
+                <li className="tile"><Icon name="clock" size={22} />תזכורות מוכנות</li>
+                {compareExtras(claims).map((t) => { const [icon, short] = tileOf(t); return <li key={t} className="tile" title={t}><Icon name={icon} size={22} />{short}</li>; })}
+                <li className="tile soon"><Icon name="whatsapp" size={22} />מענה להודעות וואטסאפ בזמן טיפול<span className="tag">בקרוב</span></li>
               </ul>
               <Link href="/signup" className="pill a">התחילי חודש בחינם</Link>
               <p className="sb" style={{ textAlign: "center", marginTop: 8 }}>בלי כרטיס אשראי</p>

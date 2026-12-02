@@ -14,6 +14,7 @@ import Link from "next/link";
 import DemoVideo from "../landing/DemoVideo";
 import Motion from "../landing/Motion";
 import PublicAnalytics from "../PublicAnalytics";
+import Icon from "../Icon";
 import { PLAN_PRICES } from "@/lib/pricing";
 import "../landing/waller.css";
 
@@ -31,9 +32,9 @@ export const metadata = {
 const CONTACT = "mailto:kalmea.app@gmail.com?subject=" + encodeURIComponent("Early access to Kalmea");
 
 const PAINS = [
-  { h: "Messages you couldn't answer.", p: "You're mid-treatment, the phone buzzes, and by the time your hands are free she has booked somewhere else." },
-  { h: "Five tools, five bills.", p: "Calendar, checkout, invoices, design and marketing. And none of them talk to each other." },
-  { h: "No time to market.", p: "You're the therapist, the receptionist and the social media manager. Marketing waits until the end of the day, again." },
+  { icon: "chat", h: "Messages you couldn't answer.", p: "You're mid-treatment, the phone buzzes, and by the time your hands are free she has booked somewhere else." },
+  { icon: "package", h: "Five tools, five bills.", p: "Calendar, checkout, invoices, design and marketing. And none of them talk to each other." },
+  { icon: "megaphone", h: "No time to market.", p: "You're the therapist, the receptionist and the social media manager. Marketing waits until the end of the day, again." },
 ];
 
 const CLIPS = [
@@ -43,9 +44,9 @@ const CLIPS = [
 ];
 
 const STEPS = [
-  { b: "Sign up", p: "Email and password. No credit card." },
-  { b: "Bring your clients", p: "From your phone contacts or a pasted list, no retyping." },
-  { b: "Share your link", p: "In your Instagram bio and on WhatsApp. Clients book themselves." },
+  { icon: "person", b: "Sign up", p: "Email and password. No credit card." },
+  { icon: "contacts", b: "Bring your clients", p: "From your phone contacts or a pasted list, no retyping." },
+  { icon: "share", b: "Share your link", p: "In your Instagram bio and on WhatsApp. Clients book themselves." },
 ];
 
 // Real words of solo estheticians and nail techs, public sources, as said (2026-12-02 workshop research). Not Kalmea customers.
@@ -59,16 +60,16 @@ const VOICES = [
   { text: "They ghosted me after I sent the price.", who: "Nail technician, Scratch Magazine", url: "https://scratchmagazine.co.uk/feature/nail-pros-clients-digital-ghosting" },
 ];
 
-const FEATURES = [
-  "A booking page where clients book and reschedule themselves, 24/7",
-  "Reminders the day before, ready to send in one tap",
-  "Finds clients who haven't returned in 90 days and drafts a personal note",
-  "Offers a freed-up slot to the right clients",
-  "Posts and reels with AI, in your own brand colours",
-  "Checkout, packages and gift vouchers",
-  "Digital health declaration before a treatment",
-  "An AI business advisor that reads your own numbers",
-  "Client booking pages in Hebrew, Arabic and English",
+const FEATURES: Array<[string, string]> = [
+  ["calendar", "Clients book themselves, 24/7"],
+  ["clock", "Reminders, ready to send"],
+  ["heart", "Win back clients after 90 days"],
+  ["refresh", "Fill a freed-up slot"],
+  ["sparkle", "Posts and reels in your colours"],
+  ["receipt", "Checkout, packages, gift vouchers"],
+  ["clipboard", "Digital health declaration"],
+  ["chart", "AI business advisor"],
+  ["chat", "Booking pages in Hebrew, Arabic, English"],
 ];
 
 const FAQ = [
@@ -92,7 +93,7 @@ export default function EnglishLanding() {
 
       <header className="hero">
         <div className="bg">
-          <Image src="/landing/photo-cosmetician.jpg" alt="" fill priority fetchPriority="high" sizes="100vw" style={{ objectFit: "cover", objectPosition: "center 55%" }} />
+          <Image src="/landing/photo-maayan-treatment.jpg" alt="" fill priority fetchPriority="high" sizes="100vw" style={{ objectFit: "cover", objectPosition: "center 28%" }} />
         </div>
         <div className="in">
           <span className="kick rise">Built by an esthetician, for estheticians and nail techs who work alone</span>
@@ -102,7 +103,11 @@ export default function EnglishLanding() {
             <a href={CONTACT} className="pill a">Get early access</a>
             <a href="#see" className="pill g">See it in action</a>
           </div>
-          <div className="trust"><span>Built by a working esthetician</span><span>No cut of your sales</span><span>Running in her own clinic</span></div>
+          <div className="trust">
+            {[["spa", "Built by a working esthetician"], ["percent", "No cut of your sales"], ["home", "Running in her own clinic"]].map(([i, t]) => (
+              <span key={t}><Icon name={i} size={18} />{t}</span>
+            ))}
+          </div>
         </div>
       </header>
 
@@ -111,7 +116,7 @@ export default function EnglishLanding() {
           <span className="eb">01 / The problem</span>
           <h2 className="hd">Sound familiar? <span>Every week, it costs you.</span></h2>
           {PAINS.map((x, i) => (
-            <div className="pn" key={x.h}><span className="n" aria-hidden="true">0{i + 1}</span><div><h3>{x.h}</h3><p>{x.p}</p></div></div>
+            <div className="pn" key={x.h}><span className="pico" aria-hidden="true"><Icon name={x.icon} size={40} strokeWidth={1.5} /><b>0{i + 1}</b></span><div><h3>{x.h}</h3><p>{x.p}</p></div></div>
           ))}
         </div>
         <div className="turn"><h2 className="rv">There&apos;s a better way.</h2></div>
@@ -123,8 +128,18 @@ export default function EnglishLanding() {
         <div className="fade" />
         <div className="in">
           <span className="eb" style={{ color: "#fff" }}>02 / The fix</span>
-          <h2>Clients book themselves. Even at 22:43.</h2>
-          <p>A personal booking link that works around the clock: she picks a treatment and a time, and by morning it&apos;s in your calendar. And a regular who hasn&apos;t been back? Kalmea spots her after 90 days and drafts a personal note for you to send.</p>
+          <div className="fixg">
+            <div>
+              <h2>Clients book themselves. Even at 22:43.</h2>
+              <p>A personal booking link that works around the clock.</p>
+              <ul className="chips">
+                <li><Icon name="calendar" size={22} />She picks a treatment and a time</li>
+                <li><Icon name="moon" size={22} />By morning it&apos;s in your calendar</li>
+                <li><Icon name="heart" size={22} />Not back in 90 days? A personal note, ready</li>
+              </ul>
+            </div>
+            <div className="phone"><Image src="/landing/app-booking.jpg" alt="Kalmea's booking page on a phone (in Hebrew)" width={560} height={1212} sizes="(max-width: 820px) 60vw, 260px" /></div>
+          </div>
         </div>
       </section>
 
@@ -153,7 +168,7 @@ export default function EnglishLanding() {
           <div className="track">
             <div className="rail" aria-hidden="true"><i /></div>
             {STEPS.map((s, i) => (
-              <div className="sp" key={s.b}><span className="n" aria-hidden="true">0{i + 1}</span><b>{s.b}</b><p>{s.p}</p></div>
+              <div className="sp" key={s.b}><span className="n" aria-hidden="true">0{i + 1}</span><b><Icon name={s.icon} size={28} style={{ verticalAlign: "-5px", marginInlineEnd: 10 }} />{s.b}</b><p>{s.p}</p></div>
             ))}
           </div>
         </div>
@@ -201,8 +216,8 @@ export default function EnglishLanding() {
               <div className="pr">₪{PLAN_PRICES.launch} <span className="per">/ month</span></div>
               <p className="sb">Final price, no cut of your sales. First month free. International pricing coming soon.</p>
               <ul>
-                {FEATURES.map((t) => <li key={t}>{t}</li>)}
-                <li className="soon">Automatic WhatsApp replies about prices and availability<span className="tag">Coming soon</span></li>
+                {FEATURES.map(([i, t]) => <li key={t} className="tile"><Icon name={i} size={22} />{t}</li>)}
+                <li className="tile soon"><Icon name="whatsapp" size={22} />Automatic WhatsApp replies<span className="tag">Coming soon</span></li>
               </ul>
               <a href={CONTACT} className="pill a">Get early access</a>
             </div>

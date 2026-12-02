@@ -92,7 +92,7 @@ ok('the page carries no long dashes or arrows, and says who it is for in the her
   // direct question to the reader (Meta's personal-attributes policy, from the workshop's stress test).
   const kicker = hero.indexOf('נבנתה על ידי קוסמטיקאית, בשביל קוסמטיקאיות ומניקוריסטיות שעובדות לבד');
   assert.ok(kicker > 0 && kicker < hero.indexOf('<h1'));
-  assert.match(page, /photo-cosmetician\.jpg/);
+  assert.match(page, /photo-maayan-treatment\.jpg/, 'the hero is the owner in her own clinic (2026-12-02)');
 });
 
 ok('owner, 2026-11-17: her own explainer reel is on the page, with sound, and the file is there', () => {
