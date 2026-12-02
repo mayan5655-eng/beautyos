@@ -63,6 +63,19 @@ const COST_ROWS = [
 const TOTAL_LOW = COST_ROWS.reduce((s, r) => s + r.low, 0);
 const TOTAL_HIGH = COST_ROWS.reduce((s, r) => s + r.high, 0);
 
+// What solo estheticians say about the pain, in their own words (2026-12-02). NOT testimonials about Kalmea: Kalmea has
+// none yet, and invented ones are a Meta ad-policy and consumer-law problem. Real public sources from the workshop's
+// customer-language research, translated, each with where it was said. Real testimonials go in lib/testimonials.ts.
+const EP = "https://www.buzzsprout.com/2384812/episodes/";
+const VOICES = [
+  { text: "העסק שלי פשוט אף פעם לא נכבה.", who: "קוסמטיקאית, The Esthetician Podcast, פרק 116", url: EP + "19054710-116-how-a-virtual-receptionist-helped-me-stop-working-24-7-as-an-esthetician" },
+  { text: "הייתי חוזרת הביתה, והטלפון לא הפסיק לצפצף.", who: "קוסמטיקאית, The Esthetician Podcast, פרק 116", url: EP + "19054710-116-how-a-virtual-receptionist-helped-me-stop-working-24-7-as-an-esthetician" },
+  { text: "הייתי עם המשפחה, אבל לא באמת הייתי איתם.", who: "קוסמטיקאית, The Esthetician Podcast, פרק 116", url: EP + "19054710-116-how-a-virtual-receptionist-helped-me-stop-working-24-7-as-an-esthetician" },
+  { text: "אני עדיין בשלב שבו אני רק מקווה שמישהי תקבע שוב.", who: "קוסמטיקאית, The Esthetician Podcast, פרק 108", url: EP + "18684582-108-booked-one-week-dead-the-next-fix-this" },
+  { text: "אני כל כך עסוקה, שפשוט אין לי זמן לשווק.", who: "קוסמטיקאית, The Esthetician Podcast, פרק 79", url: EP + "17576344-079-too-busy-is-killing-your-beauty-business-how-estheticians-can-reclaim-time-profit" },
+  { text: "הן נעלמו לי אחרי ששלחתי את המחיר.", who: "מניקוריסטית, Scratch Magazine", url: "https://scratchmagazine.co.uk/feature/nail-pros-clients-digital-ghosting" },
+];
+
 // An independent profile of Kalmea (2026-11-29); its figures match this page.
 const ARTICLE_URL = "https://40under40globe.com/kalmea";
 
@@ -230,6 +243,22 @@ export default function LandingPage({ signedIn = false }) {
             ))}
           </div>
         </div>
+      </section>
+
+      {/* ── VOICES: real words of solo estheticians, with sources (not testimonials) ─────────── */}
+      <section className="proof" aria-label="מה קוסמטיקאיות עצמאיות מספרות">
+        <div className="in"><span className="eb">בקול שלהן</span><h2>מה קוסמטיקאיות עצמאיות מספרות</h2></div>
+        <div className="mq-wrap">
+          <div className="mq">
+            {[0, 1].map((round) => VOICES.map((v) => (
+              <figure className="q" key={`${round}-${v.text}`} aria-hidden={round === 1 ? "true" : undefined}>
+                <blockquote>{v.text}</blockquote>
+                <figcaption><a href={v.url} target="_blank" rel="noopener noreferrer" tabIndex={round === 1 ? -1 : undefined}>{v.who}</a></figcaption>
+              </figure>
+            )))}
+          </div>
+        </div>
+        <p className="lab">ציטוטים אמיתיים ממקורות פומביים, מתורגמים מאנגלית. הן לא לקוחות של Kalmea.</p>
       </section>
 
       {/* ── WHO IS BEHIND KALMEA ───────────────────────────────────────── */}

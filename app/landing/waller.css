@@ -164,3 +164,17 @@
 .wl .costs{max-width:560px;margin:4vh 0 2vh}
 .wl .pl .bd2{margin:0}
 .wl .pl .pr .per{font-size:17px;font-weight:600;opacity:.75;font-family:var(--font-heebo),sans-serif}
+
+/* voices: a running wall of real quotes (the workshop's marquee, RTL) */
+.wl .proof{padding:12vh 0;overflow:hidden}
+.wl .proof h2{font-size:clamp(30px,3.6vw,52px);font-weight:800;margin:0 0 5vh;line-height:1.15}
+.wl .mq-wrap{overflow:hidden}
+.wl .mq{display:flex;gap:6vw;width:max-content;animation:wlmq 60s linear infinite;padding-inline-start:6vw}
+.wl .proof:hover .mq{animation-play-state:paused}
+.wl .q{width:min(480px,78vw);margin:0}
+.wl .q blockquote{margin:0 0 16px;font-size:clamp(24px,2.4vw,34px);line-height:1.3;font-weight:700}
+.wl .q blockquote:before{content:"״";color:var(--acc-ink)}.wl .q blockquote:after{content:"״";color:var(--acc-ink)}
+.wl .q figcaption{color:var(--mute);font-size:15px}.wl .q figcaption a{text-decoration:underline;text-underline-offset:3px}
+.wl .proof .lab{width:min(1100px,calc(100% - 48px));margin:5vh auto 0;color:var(--mute);font-size:14px}
+@keyframes wlmq{to{transform:translateX(50%)}}
+@media (prefers-reduced-motion:reduce){.wl .mq{animation:none;flex-wrap:wrap;width:auto}.wl .q[aria-hidden]{display:none}}
