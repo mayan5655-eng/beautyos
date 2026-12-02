@@ -38,7 +38,8 @@ import { planPayUrl } from "@/lib/planPay";
 import { PLAN_PRICES } from "@/lib/pricing";
 
 // `cta` (optional) is a button node from BillingNotices: "add a card" or "pay and continue". The WhatsApp button below stays as the fallback.
-export default function TrialBanner({ plan, pc, pcDeep, pcTint, pcGrad, pcShadow, cta = null }) {
+// `hideGentle`: the quiet line shows on the home screen only (2026-12-02 clarity pass); the urgent card and the blocked notice show everywhere.
+export default function TrialBanner({ plan, pc, pcDeep, pcTint, pcGrad, pcShadow, cta = null, hideGentle = false }) {
   // Covers 'active', a tenant whose row could not be read, and a trial with no
   // end date: all of them resolve to tone 'none' and show nothing at all.
   if (!plan || plan.tone === "none") return null;
@@ -47,6 +48,7 @@ export default function TrialBanner({ plan, pc, pcDeep, pcTint, pcGrad, pcShadow
 
   // ── GENTLE: a quiet single line for most of the trial. No button, no alarm.
   if (plan.tone === "gentle") {
+    if (hideGentle) return null;
     return (
       <div
         role="status"

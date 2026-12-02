@@ -112,7 +112,6 @@ export default function OnboardingPage() {
   // settings — and send her back through onboarding over populated tables.
   // They go in inside finish(), straight after the settings insert.
   const [pickedServices, setPickedServices] = useState<PickedService[]>([]);
-  const [colorDraft, setColorDraft] = useState<string | null>(null);
 
   const [data, setData] = useState<OnboardingData>({
     business_name: "",
@@ -550,23 +549,6 @@ export default function OnboardingPage() {
                 שימי לב: המערכת מפיקה &quot;אישור תשלום&quot; בלבד, לא קבלה או חשבונית מס. קבלה חוקית צריכה לצאת מתוכנה רשומה; אפשר לחבר אחת (למשל מורנינג) מאוחר יותר תחת <strong style={{ color: pc }}>הגדרות ← חיבורים</strong>.
               </div>
               <Field label="הצבע של העסק שלך (בדף ההזמנות ובעיצובים)">
-                <div style={{ display: "flex", gap: 8, alignItems: "center", marginBottom: 10 }}>
-                  <input type="color" value={data.primary_color} onChange={e => setData({ ...data, primary_color: e.target.value })}
-                    style={{ width: 56, height: 44, border: "1.5px solid var(--line)", borderRadius:"var(--r-sm)", cursor: "pointer", background: "var(--brand-cream, #FBF8F1)" }} />
-                  <input
-                    className="ob-input"
-                    value={colorDraft ?? data.primary_color}
-                    // Typed by hand: kept as a draft until it is a full #RRGGBB, so a half-typed value never paints the "next" button
-                    // white-on-white or gets saved to her branding (2026-10-21 audit).
-                    onChange={e => {
-                      const v = e.target.value.trim();
-                      if (/^#[0-9a-f]{6}$/i.test(v)) { setColorDraft(null); setData({ ...data, primary_color: v }); }
-                      else setColorDraft(e.target.value);
-                    }}
-                    onBlur={() => setColorDraft(null)}
-                    style={{ ...inputStyle, direction: "ltr", margin: 0, flex: 1 }}
-                  />
-                </div>
                 <div style={{ display: "flex", gap: 7, flexWrap: "wrap" }}>
                   {PRESET_COLORS.map(c => (
                     <button
@@ -584,6 +566,15 @@ export default function OnboardingPage() {
                       }}
                     />
                   ))}
+                  {/* Any other colour: the phone's own picker, behind one more circle. No colour-code field (2026-12-02 clarity pass:
+                      a "#E9A9A1" box is jargon on day one; the exact code is still editable later in Settings). */}
+                  <label className="swatch" title="צבע אחר" aria-label="צבע אחר"
+                    style={{ position: "relative", width: 40, height: 40, borderRadius: "50%", cursor: "pointer", overflow: "hidden",
+                      border: PRESET_COLORS.some(c => c.toLowerCase() === data.primary_color.toLowerCase()) ? "2px solid var(--line)" : "3px solid var(--ink)",
+                      background: "conic-gradient(#e57373, #ffb74d, #fff176, #81c784, #64b5f6, #ba68c8, #e57373)" }}>
+                    <input type="color" value={data.primary_color} onChange={e => setData({ ...data, primary_color: e.target.value })}
+                      style={{ position: "absolute", inset: 0, opacity: 0, width: "100%", height: "100%", cursor: "pointer" }} />
+                  </label>
                 </div>
               </Field>
             </>
