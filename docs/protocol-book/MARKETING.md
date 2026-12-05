@@ -63,3 +63,16 @@ since forms with the cosmetician's logo are used by a whole clinic.
 5. Later, inside the Kalmea app (flag off until live): the protocol opens from the client's appointment.
 Bonuses we generate from our own data: client answers by moment (before / during / after), stop signs by
 treatment, book dictionary with protocol references, clinic year from chapter 14.
+
+## Owner decision: buy once, zero handling (Dec 2026)
+"Someone buys it once and I don't need to deal with it."
+- Deliverable = files only: the book PDF (TOC, bookmarks, internal links, A-Z index, edition date), the bonus PDFs,
+  the forms. Works offline forever, no accounts, no logins, no server.
+- Delivery, receipt/invoice and VAT handled automatically by the sales platform (download link by email right after
+  payment). Platform fees need her approval before signing up.
+- "Ask the book" ships inside the PDF as a printed question index (client questions -> protocol numbers) plus the
+  PDF reader's own search. The web page out/ask.html stays an internal tool; nothing to host or maintain.
+- No AI assistant (running cost + upkeep). Dropped.
+- No update promise: the edition date is printed; terms say the buyer gets the edition current at purchase.
+- FAQ and terms on the sales page answer the usual questions (download, devices, licence, no cancellation) so
+  there are no support emails.
