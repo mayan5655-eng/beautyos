@@ -69,7 +69,7 @@ const glance = p.glance ? `<div class="glance">${p.glance.map(([k, v]) => `<div>
 const opener = `<div class="kick">פרוטוקול ${p.number}</div><h1>${p.title}</h1><p class="lead">${t(p.subtitle)}</p>${glance}
 ${box('מטרה ואיך זה עובד', `<p><b>${t(p.purpose || '')}</b></p><p>${t(p.what.text)}</p><p class="why">${t(p.what.why)}</p>`, 'sage')}
 ${box('<i class="ic ok">✓</i>למי מתאים', ul(p.suits, 'yes'))}
-<div class="cols">${box('<i class="ic no">✕</i>לא מטפלים', ul(p.contra.items, 'no'), 'red')}${p.contra.adapt ? box('<i class="ic ad">!</i>מטפלים, אבל בהתאמה', ul(p.contra.adapt, 'ad'), 'amber') : ''}</div>
+${p.contra.adapt ? `<div class="cols">${box('<i class="ic no">✕</i>לא מטפלים', ul(p.contra.items, 'no'), 'red')}${box('<i class="ic ad">!</i>מטפלים, אבל בהתאמה', ul(p.contra.adapt, 'ad'), 'amber')}</div>` : box('<i class="ic no">✕</i>לא מטפלים', ul(p.contra.items, 'no'), 'red')}
 <p class="why">${t(p.contra.why)}</p>`;
 const before = `<div class="cols">${box('ציוד ותכשירים', ul(p.equipment || []))}${box('הכנת המטופלת', (p.prep?.cards || []).map(([a, b]) => `<p><b>${a}:</b> ${t(b)}</p>`).join('') + `<p class="forms">טפסים: ${(p.forms || []).map((f) => `<a class="fl" href="forms.html#${f}">${FORMS[f]?.title || f}</a>`).join(' · ')}</p>`, 'sage')}</div>`;
 const mistakes = p.mistakes ? box('טעויות נפוצות ואיך נמנעים מהן', `<div class="mist">${p.mistakes.map(([a, b]) => `<div><p class="x"><i class="ic no">✕</i>${t(a)}</p><p class="v"><i class="ic ok">✓</i>${t(b)}</p></div>`).join('')}</div>`) : '';
@@ -108,6 +108,9 @@ const shell = pageWrap(0, '').replace('<b>0</b>', '<b class="pn"></b>');
 const paginate = `<script>
 (() => {
   const book = document.getElementById('book'), blocks = [...document.getElementById('flow').content.children];
+  // a long opener never gets clipped: blocks that do not fit move to the start of the flow
+  for (const fx of book.querySelectorAll('.page')) { const b = fx.querySelector('.body');
+    while (b.scrollHeight > b.clientHeight + 1 && b.children.length > 1) blocks.unshift(b.removeChild(b.lastElementChild)); }
   const pages = [...book.querySelectorAll('.page')];
   let n = ${START} + pages.length, page = null;
   const open = () => { const d = document.createElement('div'); d.innerHTML = ${JSON.stringify(shell)}; page = d.firstElementChild;
