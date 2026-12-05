@@ -12,7 +12,7 @@ Runs on every protocol in seconds, after every change:
 - Copy-paste: the same sentence in 3+ protocols where the text should be written for the treatment.
 - Layout (--layout): every protocol built as book pages, nothing clipped.
 
-## Layer 2: expert review panel (AI, one protocol at a time, needs the owner's go-ahead because it runs many agents)
+## Layer 2: expert review panel (AI, one protocol at a time; the owner approved running it once the whole book is written)
 Seven reviewers read each protocol with a fixed checklist, then a separate verifier confirms each finding before it is
 fixed: senior cosmetician and trainer, safety reviewer (contraindications, adjust table, referral), Hebrew editor,
 beginner reader (can a first-year cosmetician follow it alone), accessibility reviewer, designer (page photos of the
