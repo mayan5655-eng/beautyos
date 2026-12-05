@@ -33,7 +33,7 @@ const list = (items, cls = '') => `<div class="${cls}"><ul>${items.map((i) => `<
 const minis = (cards) => `<div class="grid2">${cards.map(([a, b]) => `<div class="mini"><b>${a}</b>${t(b)}</div>`).join('')}</div>`;
 
 const LV = { s: 'מחמיר', m: 'רגיל', r: 'פחות מחמיר' };
-const adjust = (a) => `<p>${t(a.intro)}</p>${ill('fitz-scale.html')}<div class="grp">${['s', 'm', 'r'].map((k) => `<div class="${k}"><b>${LV[k]}:</b> ${t(a.who[k])}</div>`).join('')}</div>`
+const adjust = (a, risk) => `<p>${t(a.intro)}</p>${risk ? '' : ill('fitz-scale.html')}<div class="grp">${['s', 'm', 'r'].map((k) => `<div class="${k}"><b>${LV[k]}:</b> ${t(a.who[k])}</div>`).join('')}</div>`
   + `<table class="adj"><tr><th class="p"></th>${['s', 'm', 'r'].map((k) => `<th class="${k}">${LV[k]}</th>`).join('')}</tr>`
   + a.rows.map(([p, ...v]) => `<tr><td class="p">${p}</td>${v.map((x, i) => `<td class="${'smr'[i]}">${t(x)}</td>`).join('')}</tr>`).join('')
   + `</table>${why(a.why)}`;
@@ -80,7 +80,7 @@ function pageBody(p) {
     card('מה זה ולמה זה עובד', `<p>${t(p.what.text)}</p>${why(p.what.why)}`),
     card('למי זה מתאים', list(p.suits, 'yes')),
     card('מתי לא לטפל (התוויות נגד)', list(p.contra.items, 'no') + (p.contra.adapt ? `<h3 style="margin-top:8px">מטפלים, אבל בהתאמה</h3>${list(p.contra.adapt)}` : '') + why(p.contra.why)),
-    card('התאמה לפי סוג העור: מחמיר או פחות מחמיר', adjust(p.adjust)),
+    card(p.chapter === 25 ? 'התאמה לפי רמת הסיכון: מחמיר או פחות מחמיר' : 'התאמה לפי סוג העור: מחמיר או פחות מחמיר', adjust(p.adjust, p.chapter === 25)),
     p.prep ? card('הכנה לפני הטיפול', minis(p.prep.cards) + why(p.prep.why)) : '',
     p.equipment ? card('ציוד', list(p.equipment)) : '',
     p.forms ? card('הטפסים לטיפול הזה', `<div class="formsbox">${p.forms.map(flink).join('')}</div><div class="why"><b>איך:</b> לוחצים על טופס, מוסיפים פעם אחת את הלוגו ושם העסק שלך, ומדפיסים או שולחים ללקוחה.</div>`) : '',

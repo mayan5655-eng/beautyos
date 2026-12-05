@@ -93,7 +93,7 @@ ${s.check ? `<p class="ck"><i class="ic ok">✓</i><b>בודקים:</b> ${t(s.ch
 
 const LV = { s: 'מחמיר', m: 'רגיל', r: 'פחות מחמיר' };
 const adj = `<table class="adj"><tr><th></th>${['s', 'm', 'r'].map((k) => `<th class="${k}">${LV[k]}</th>`).join('')}</tr>${p.adjust.rows.map(([a, ...v]) => `<tr><td class="p">${t(a)}</td>${v.map((x, i) => `<td class="${'smr'[i]}">${t(x)}</td>`).join('')}</tr>`).join('')}</table>`;
-const closing = [`${box('התאמה לפי סוג העור', `<p class="sm">${t(p.adjust.intro)}</p><div class="who">${['s', 'm', 'r'].map((k) => `<p class="${k}"><b>${LV[k]}:</b> ${t(p.adjust.who[k])}</p>`).join('')}</div>${adj}`)}`,
+const closing = [`${box(p.chapter === 25 ? 'התאמה לפי רמת הסיכון' : 'התאמה לפי סוג העור', `<p class="sm">${t(p.adjust.intro)}</p><div class="who">${['s', 'm', 'r'].map((k) => `<p class="${k}"><b>${LV[k]}:</b> ${t(p.adjust.who[k])}</p>`).join('')}</div>${adj}`)}`,
 `<div class="cols">${box('הנחיות סיום ומעקב', ul(p.after.items) + (p.series ? p.series.cards.map(([a, b]) => `<p><b>${a}:</b> ${t(b)}</p>`).join('') : ''), 'sage')}${box('מתי מפנים לרופא', `<p>${t(p.doctor)}</p>`, 'pink')}</div>`,
 `${p.tip ? `<div class="tip"><b>טיפ מקצועי.</b> ${t(p.tip)}</div>` : ''}`,
 `<div class="gl"><h3>מילון הדף</h3><dl>${p.glossary.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl></div>`,
@@ -105,7 +105,7 @@ const closing = [`${box('התאמה לפי סוג העור', `<p class="sm">${t(
 const START = 41; // sample page number; the full-book build assigns real numbers
 // The face/skin plate belongs to face treatments only (nails, waxing, body get no face plate).
 const planned = J('chapters.json').flatMap((c) => c.protocols || []).find((x) => x.number === p.number);
-const facePlate = !planned || (planned.area || []).some((a) => /face|eye|lip|neck/.test(a));
+const facePlate = p.chapter !== 25 && (!planned || (planned.area || []).some((a) => /face|eye|lip|neck/.test(a)));
 const fixed = [pageWrap(START, opener, 'opener'), ...(facePlate ? [pageWrap(START + 1, platePage, 'plate')] : [])];
 const flow = ['<h2 class="ph">לפני שמתחילים</h2>', before, '<h2 class="ph">שלבי הטיפול, לפי הסדר</h2>', ...p.steps.map(step), mistakes, say, ...closing, quick].filter(Boolean);
 const shell = pageWrap(0, '').replace('<b>0</b>', '<b class="pn"></b>');

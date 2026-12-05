@@ -26,3 +26,7 @@ Collected while building the book. Add to the owner's "שאלות לעורכת �
     under the Consumer Protection Law (misleading price/discount) and what wording is safe?
 18. Our book is inspired by the idea of a competitor's ingredient atlas (no text, images or layout copied).
     Any risk in selling a similar product category with our own content?
+19. Client records: how long must a cosmetician keep health declarations, consent forms and photos, and what does
+    the Privacy Protection Law require for storing them (paper and digital)? Chapter 25.10 currently says "check".
+20. Is there a duty to report a client's adverse reaction to a cosmetic or to a device to the Ministry of Health (25.17)?
+21. Home visits (25.14): is waxing or any treatment at a client's home allowed under the business licence rules?
