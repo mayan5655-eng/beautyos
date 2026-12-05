@@ -59,3 +59,11 @@ These rules apply to every protocol in the book (target: 500). Sample: `protocol
   tables, images or layout.
 - Brand-neutral: ingredient names, not product names.
 - Every fact rests on a source that was actually opened. The source list sits at the end of the chapter.
+
+## Forms
+- All forms (`forms/*.json`) sit on one main page, `out/forms.html`. The cosmetician enters her logo, business name and
+  phone once, and they appear on every form. Every form can be printed or saved as a PDF.
+- Every protocol has a `forms` field (which forms it uses), plus a "Forms for this treatment" box.
+- In the steps text, `{{form:id}}` becomes a clickable link to the form.
+- The cosmetician's guidance ("what to do if the answer is yes") is shown only with the toggle, and never printed on
+  the client's form.

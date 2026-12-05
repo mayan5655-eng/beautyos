@@ -110,10 +110,17 @@
     "סרום לחות, מסכה מרגיעה, SPF50",
     "טופס הסכמה ותיעוד"
   ],
+  "forms": [
+    "general",
+    "devices",
+    "skin-assessment",
+    "treatment-consent",
+    "photo-consent"
+  ],
   "steps": [
     {
       "title": "שיחה, הצהרת בריאות וצילום",
-      "text": "עוברים על הרשימה של מתי לא לטפל, הלקוחה חותמת על טופס הסכמה, ומצלמים \"לפני\"."
+      "text": "הלקוחה ממלאת {{form:general}} ו{{form:devices}}. את ממלאת {{form:skin-assessment}}, עוברות יחד על הרשימה של מתי לא לטפל, והלקוחה חותמת על {{form:treatment-consent}}. מצלמים \"לפני\" (עם {{form:photo-consent}})."
     },
     {
       "title": "ניקוי ויובש מלא",

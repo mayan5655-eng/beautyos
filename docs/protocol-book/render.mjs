@@ -15,12 +15,15 @@ const args = process.argv.slice(2);
 const png = args.includes('--png');
 const only = args.filter((a) => !a.startsWith('--'));
 
-const css = readFileSync(path.join(DIR, 'book.css'), 'utf8')
+const css = (readFileSync(path.join(DIR, 'book.css'), 'utf8') + readFileSync(path.join(DIR, 'forms.css'), 'utf8'))
   .replace('url(../../public/design-fonts/Heebo.ttf)', `url(file://${path.resolve(DIR, '../../public/design-fonts/Heebo.ttf')})`);
 const ill = (f) => readFileSync(path.join(DIR, 'illustrations', f), 'utf8');
 
 // [[term]] -> dotted, explained term
-const t = (s) => String(s).replace(/\[\[(.+?)\]\]/g, '<span class="t">$1</span>');
+const FORMS = Object.fromEntries(readdirSync(path.join(DIR, 'forms')).filter((f) => f.endsWith('.json'))
+  .map((f) => JSON.parse(readFileSync(path.join(DIR, 'forms', f), 'utf8'))).sort((a, b) => a.order - b.order).map((f) => [f.id, f]));
+const flink = (id) => { if (!FORMS[id]) throw new Error(`unknown form ${id}`); return `<a class="flink" href="forms.html#${id}">${FORMS[id].title}</a>`; };
+const t = (s) => String(s).replace(/\[\[(.+?)\]\]/g, '<span class="t">$1</span>').replace(/\{\{form:([a-z-]+)\}\}/g, (_, id) => flink(id));
 const why = (s) => (s ? `<div class="why">${t(s)}</div>` : '');
 const card = (title, body) => `<div class="card"><h2>${title}</h2>${body}</div>`;
 const list = (items, cls = '') => `<div class="${cls}"><ul>${items.map((i) => `<li>${t(i)}</li>`).join('')}</ul></div>`;
@@ -66,6 +69,7 @@ function page(p) {
     card('התאמה לפי סוג העור: מחמיר או פחות מחמיר', adjust(p.adjust)),
     p.prep ? card('הכנה לפני הטיפול', minis(p.prep.cards) + why(p.prep.why)) : '',
     p.equipment ? card('ציוד', list(p.equipment)) : '',
+    p.forms ? card('הטפסים לטיפול הזה', `<div class="formsbox">${p.forms.map(flink).join('')}</div><div class="why"><b>איך:</b> לוחצים על טופס, מוסיפים פעם אחת את הלוגו ושם העסק שלך, ומדפיסים או שולחים ללקוחה.</div>`) : '',
     card('שלבי הטיפול', steps),
     card('הנחיות ללקוחה אחרי הטיפול', list(p.after.items) + why(p.after.why)),
     card('מתי לפנות לרופא', `<div class="warn">${t(p.doctor)}</div>`),
@@ -77,6 +81,41 @@ function page(p) {
   ].join('').replace(/(\d+%?)\s*–\s*(\d+%?)/g, '<span dir="ltr" style="unicode-bidi:isolate">$1–$2</span>');
   return `<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${p.title}</title><style>${css}</style></head><body>${body}</body></html>`;
 }
+
+function formsPage() {
+  const opt = (o) => `<span>${o}</span>`;
+  const q = (x, n) => {
+    if (x.section) return `<div class="fsec">${x.section}</div>`;
+    let a = '';
+    if (x.type === 'yesno') a = `<div class="opts">${['כן', 'לא'].map(opt).join('')}</div>`;
+    else if (x.type === 'choice' || x.type === 'multi') a = `<div class="opts">${x.options.map(opt).join('')}</div>`;
+    else if (x.type === 'text') a = '<div class="line"></div>';
+    else a = '<div class="lines"><div class="line"></div><div class="line"></div></div>';
+    const g = x.ifYes ? `<div class="guide"><b>למטפלת, אם "כן":</b> ${x.ifYes}</div>` : x.rule ? `<div class="guide"><b>למטפלת:</b> ${x.rule}</div>` : '';
+    return `<div class="fq">${n}. ${x.q}${a}${g}</div>`;
+  };
+  const head = '<div class="fhead"><img class="logo" alt="" hidden><div class="biz"><b class="bname"></b><br><span class="bphone"></span></div></div>';
+  const one = (f) => { let n = 0; return `<section class="form" id="${f.id}">${head}<h2>${f.title}</h2><div class="fmeta">ממלאת: ${f.who} · מתי: ${f.when}</div>${f.intro ? `<p>${f.intro}</p>` : ''}${f.questions.map((x) => q(x, x.section ? 0 : ++n)).join('')}<div class="sign"><div>שם ${f.who === 'למטפלת' ? 'המטפלת' : 'הלקוחה'}</div><div>חתימה ותאריך</div></div><div class="noprint" style="margin-top:10px"><button class="btn p" onclick="printOne('${f.id}')">הדפסה / PDF</button> <a class="btn" href="#top">כל הטפסים</a></div></section>`; };
+  const hub = `<div class="hub" id="top"><div class="kick">ספר הפרוטוקולים · נספח</div><h1>טפסים להדפסה</h1><div class="sub">כל הטפסים במקום אחד. מוסיפים פעם אחת את הלוגו ושם העסק, והם מופיעים על כל טופס.</div>`
+    + Object.values(FORMS).map((f) => `<a class="fl" href="#${f.id}"><span><b>${f.title}</b><small>${f.when}</small></span><span class="who">${f.who}</span></a>`).join('') + '</div>';
+  const bar = `<div class="fbar"><div class="brand"><input type="text" id="bn" placeholder="שם העסק"><input type="text" id="bp" placeholder="טלפון / כתובת"><label class="btn">הלוגו שלך<input type="file" id="lg" accept="image/*" hidden></label><button class="btn" id="lgx" hidden>הסרת לוגו</button></div>
+<label style="display:block;font-size:12px;margin-top:6px"><input type="checkbox" id="sg"> הציגי הנחיות למטפלת ("מה עושים אם התשובה כן")</label></div>`;
+  const js = `<script>
+const K='pb-brand';let st={};try{st=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(st))}catch(e){}};
+const apply=()=>{document.querySelectorAll('.logo').forEach(i=>{if(st.logo){i.src=st.logo;i.hidden=false}else{i.hidden=true}});
+document.querySelectorAll('.bname').forEach(e=>e.textContent=st.name||'');document.querySelectorAll('.bphone').forEach(e=>e.textContent=st.phone||'');
+bn.value=st.name||'';bp.value=st.phone||'';lgx.hidden=!st.logo;};
+bn.oninput=()=>{st.name=bn.value;save();apply()};bp.oninput=()=>{st.phone=bp.value;save();apply()};
+lg.onchange=()=>{const f=lg.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const c=document.createElement('canvas');const s=Math.min(1,400/Math.max(im.width,im.height));c.width=im.width*s;c.height=im.height*s;c.getContext('2d').drawImage(im,0,0,c.width,c.height);st.logo=c.toDataURL('image/png');save();apply()};im.src=r.result};r.readAsDataURL(f)};
+lgx.onclick=()=>{delete st.logo;save();apply()};
+sg.onchange=()=>document.body.classList.toggle('showguide',sg.checked);
+function printOne(id){document.querySelectorAll('.form').forEach(f=>f.style.display=f.id===id?'':'none');window.print();document.querySelectorAll('.form').forEach(f=>f.style.display='')}
+apply();
+<\/script>`;
+  return `<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>טפסים להדפסה</title><style>${css}</style></head><body>${bar}${hub}${Object.values(FORMS).map(one).join('')}${js}</body></html>`;
+}
+writeFileSync(path.join(OUT, 'forms.html'), formsPage());
 
 const files = readdirSync(path.join(DIR, 'protocols')).filter((f) => f.endsWith('.json')).sort();
 const done = [];

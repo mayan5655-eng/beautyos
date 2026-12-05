@@ -2,7 +2,7 @@
 @font-face{font-family:Heebo;src:url(../../public/design-fonts/Heebo.ttf);font-weight:100 900}
 :root{--g:#1F3A30;--p:#E9A9A1;--pe:#FBEDE9;--s:#DCE4D5;--c:#FBF8F1;--r:#C0574B}
 *{box-sizing:border-box;margin:0}
-body{font-family:Heebo,sans-serif;background:var(--c);color:var(--g);width:390px;padding:22px 16px 28px}
+body{font-family:Heebo,sans-serif;background:var(--c);color:var(--g);max-width:480px;margin:0 auto;padding:22px 16px 28px}
 .kick{font-size:11px;letter-spacing:.12em;color:#7a8f84;font-weight:600}
 h1{font-size:22px;font-weight:800;margin:4px 0 2px}
 .sub{font-size:13px;color:#4a6157;margin-bottom:16px}
