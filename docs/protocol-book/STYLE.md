@@ -48,7 +48,9 @@ These rules apply to every protocol in the book (target: 500). Sample: `protocol
   as benign), sterile single-use needles/cartridges, professional insurance, consent and documentation. (Owner's
   decision, from field practice.)
 - Genuinely medical treatments do not get a protocol: injecting prescription drugs, fillers, botulinum, medium/deep
-  peels (TCA 35% and above), retinoic acid, destructive lasers. At most an explanation with a referral to a doctor.
+  peels, TCA at any strength, classic Jessner, glycolic above the cosmetic cap, retinoic acid, destructive lasers.
+  They do not appear in the book at all, not even as an explanation card (the owner's decision). Only a general line in the
+  contraindications/referral to a doctor, where relevant.
 - Pregnancy and breastfeeding: only with explicit support from a source, otherwise "according to the manufacturer and
   with a doctor's approval".
 
