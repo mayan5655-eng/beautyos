@@ -44,7 +44,7 @@ These rules apply to every protocol in the book (target: 500). Sample: `protocol
   low end.
 - Treatments that are common in cosmetic practice in Israel and fall in a "grey area" (microneedling = controlled
   micro-injury of the skin, mesotherapy without injection via a pen/nano/electroporation, plasma lesion removal with a
-  doctor's approval). **Cosmeticians do not inject**: no needle injection of any kind (owner's clarification) get a full protocol, opening with a mandatory **preconditions**
+  doctor's approval). Also plasma for tightening the upper eyelid skin (training and a certificate), salicylic and retinol peels within the cosmetic limits, and microneedling for acne scars (owner's decision). **Cosmeticians do not inject**: no needle injection of any kind (owner's clarification) get a full protocol, opening with a mandatory **preconditions**
   block: certification and training, a doctor's approval where needed (plasma: only on a lesion a doctor has diagnosed
   as benign), sterile single-use needles/cartridges, professional insurance, consent and documentation. (Owner's
   decision, from field practice.)

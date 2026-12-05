@@ -2433,6 +2433,37 @@
           "skin-assessment",
           "peel"
         ]
+      },
+      {
+        "id": "06-42",
+        "number": "6.42",
+        "title": "פילינג חומצה סליצילית (BHA) מקצועי",
+        "for": "אקנה, עור שמני ונקבוביות: תכשיר מקצועי בגבולות הקוסמטיים, לפי היצרן",
+        "sources": [
+          "peels.md"
+        ],
+        "forms": [
+          "general",
+          "treatment-consent",
+          "skin-assessment",
+          "peel"
+        ]
+      },
+      {
+        "id": "06-43",
+        "number": "6.43",
+        "title": "פילינג רטינול מקצועי (רטינול, לא חומצה רטינואית)",
+        "for": "הזדקנות, מרקם וכתמים: רטינול בריכוז קוסמטי, נשטף בבית לפי היצרן",
+        "sources": [
+          "peels.md",
+          "global-brands.md"
+        ],
+        "forms": [
+          "general",
+          "treatment-consent",
+          "skin-assessment",
+          "peel"
+        ]
       }
     ]
   },
@@ -4064,6 +4095,22 @@
       {
         "id": "11-22",
         "number": "11.22",
+        "title": "פלזמה להידוק עור העפעף העליון",
+        "for": "עודף עור קל בעפעף העליון: רק עם הסמכה ותעודה, מעל קו העצם בלבד",
+        "prerequisites": true,
+        "sources": [
+          "facials-devices.md"
+        ],
+        "forms": [
+          "general",
+          "treatment-consent",
+          "skin-assessment",
+          "plasma"
+        ]
+      },
+      {
+        "id": "11-23",
+        "number": "11.23",
         "title": "החלמה ומעקב אחרי פלזמה",
         "for": "כל לקוחה אחרי פלזמה: גלדים, היגיינה, שמש ומניעת כתמים",
         "prerequisites": true,
