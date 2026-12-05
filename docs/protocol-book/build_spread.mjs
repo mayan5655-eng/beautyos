@@ -96,7 +96,7 @@ const closing = [`${box('התאמה לפי סוג העור', `<p class="sm">${t(
 `<div class="cols">${box('הנחיות סיום ומעקב', ul(p.after.items) + (p.series ? p.series.cards.map(([a, b]) => `<p><b>${a}:</b> ${t(b)}</p>`).join('') : ''), 'sage')}${box('מתי מפנים לרופא', `<p>${t(p.doctor)}</p>`, 'pink')}</div>`,
 `${p.tip ? `<div class="tip"><b>טיפ מקצועי.</b> ${t(p.tip)}</div>` : ''}`,
 `<div class="gl"><h3>מילון הדף</h3><dl>${p.glossary.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl></div>`,
-`<div class="src"><b>מקורות:</b> ${(p.sources || []).join(' · ')}<br><b>בדיקה מקצועית:</b> ${p.reviewed ? p.reviewed : '<span class="pend">ממתין לבדיקה מקצועית. זמנים, עוצמות ולחצים מדויקים: לפי היצרן וההכשרה שלך.</span>'}</div>`].filter((x) => x.trim());
+`<div class="src"><b>מקורות:</b> ${(p.sources || []).map((x) => (typeof x === 'string' ? x : x.url ? `<a href="${x.url}">${x.title}</a>` : x.title)).join(' · ')}<br><b>בדיקה מקצועית:</b> ${p.reviewed ? p.reviewed : '<span class="pend">ממתין לבדיקה מקצועית. זמנים, עוצמות ולחצים מדויקים: לפי היצרן וההכשרה שלך.</span>'}</div>`].filter((x) => x.trim());
 
 // Fixed pages first (opener, anatomy plate); then the steps and closing blocks flow into as many pages as they
 // need. The paginator runs in the page itself (so the HTML, the PDF and every one of the 500 protocols paginate the
