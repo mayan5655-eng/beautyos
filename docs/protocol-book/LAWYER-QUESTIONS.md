@@ -16,3 +16,9 @@ Collected while building the book. Add to the owner's "שאלות לעורכת �
 9. Selling abroad: VAT on digital sales from Israel (EU OSS, UK, US), merchant-of-record platform vs own checkout.
 10. GDPR: health-declaration and consent form templates for EU / UK users; minors' consent age per country.
 11. AI-generated images in a commercial book: ownership and protection.
+12. Selling a book that teaches treatments which are doctor-only in some countries (France, Italy, California, New
+    York, Texas): with clear scope warnings, is there an "aiding illegal practice" risk?
+13. Product / publisher liability insurance covering the UK (and later EU / US) if a reader injures a client.
+14. Governing law and court in the terms of sale; does UK consumer law override it for UK buyers?
+15. Selling editable form templates to UK salons: does that make me a data controller under UK GDPR?
+16. UK edition after England's licensing starts (consultation closes 13 Jan 2027): what must change.
