@@ -76,3 +76,26 @@ treatment, book dictionary with protocol references, clinic year from chapter 14
 - No update promise: the edition date is printed; terms say the buyer gets the edition current at purchase.
 - FAQ and terms on the sales page answer the usual questions (download, devices, licence, no cancellation) so
   there are no support emails.
+
+## Second competitor: Golari Studio "The Facial Ladder" (English, Facebook ad, Dec 2026)
+What they sell: 48 manual facial protocols in "parts" (by skin concern, by client group), 16 "in-the-room moments",
+a "Refer Line" part (treatment room vs dermatologist), printables, 3 bonuses (contraindication and scope cards,
+a 30-day client plan, and more), $37.97 against a stated "total value $238", 30-day "try it on your next new client" guarantee,
+"How it works: choose, download the PDF, print and use it with your next client".
+
+What we took, in our own words and from our own content (built):
+- In-the-room moments -> bonus "מה עושים כשזה קורה" (moments.json, 18 situations, one page each: ask, decision,
+  today, not today, what to say, when she comes back, book references). Also searchable in "שאלי את הספר".
+- Contraindication cards -> bonus "אפשר לטפל בה היום?": every contraindication line in the book grouped by
+  condition (16 conditions), identical lines merged, protocol numbers next to each line. Generated, no new rules.
+- Rebook -> protocol 25.18 "סוף הטיפול: קובעים את הפעם הבאה": what you saw, next step, interval from the
+  protocol's frequency card, home sheet, two real slots, then silence; "I'll check my calendar"; no discount to close;
+  messages only with consent.
+- The Refer Line already exists as 1.15 (ABCDE, what to say, referral letter). Say it on the sales page.
+
+For the sales page (later):
+- Part cards with page counts and a "see all" list; a fan of 3 real sample pages per section.
+- "Works with the products you already have": we name product categories, never brands. True for us too.
+- A guarantee framed around use ("try it with your next client") reads better than a plain refund line.
+  Length and terms are an owner and lawyer decision (see LAWYER-QUESTIONS 22).
+- Do NOT copy "total value $238" unless each bonus is really sold separately at that price (see 17).

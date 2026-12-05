@@ -30,3 +30,10 @@ Collected while building the book. Add to the owner's "שאלות לעורכת �
     the Privacy Protection Law require for storing them (paper and digital)? Chapter 25.10 currently says "check".
 20. Is there a duty to report a client's adverse reaction to a cosmetic or to a device to the Ministry of Health (25.17)?
 21. Home visits (25.14): is waxing or any treatment at a client's home allowed under the business licence rules?
+
+22. Refund guarantee for a digital product: can we offer "X days, no questions asked" on downloadable PDFs,
+    and how does it interact with the consumer protection rules on cancelling distance sales of digital content?
+    Which length (7, 14, 30 days) and what wording?
+23. Protocol 25.18 tells the cosmetician to send one follow-up WhatsApp with two dates, only with the client's consent.
+    Does a reminder of this kind count as advertising under the Communications Law section 30A, and what consent
+    wording should she record in the client file?

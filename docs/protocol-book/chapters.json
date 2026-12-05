@@ -13255,6 +13255,28 @@
         "pregnancy": "ok",
         "darkSkin": "ok",
         "sensitiveOk": true
+      },
+      {
+        "id": "25-18",
+        "number": "25.18",
+        "title": "סוף הטיפול: קובעים את הפעם הבאה",
+        "for": "כל טיפול: מה ראית, הצעד הבא, בעוד כמה שבועות, ומועד בלי לחץ",
+        "sources": [
+          "israel.md"
+        ],
+        "forms": [
+          "general"
+        ],
+        "family": "business",
+        "conditions": [],
+        "area": [
+          "face",
+          "body",
+          "hands"
+        ],
+        "pregnancy": "ok",
+        "darkSkin": "ok",
+        "sensitiveOk": true
       }
     ]
   }

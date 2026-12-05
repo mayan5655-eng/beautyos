@@ -12,7 +12,7 @@ const P = readdirSync(path.join(DIR, 'protocols')).filter(f => f.endsWith('.json
 // passages: [protocolIndex, label, text]
 const docs = [], pas = [];
 P.forEach((p, i) => {
-  docs.push([p.id, p.number, clean(p.title), clean(p.chapterTitle)]);
+  docs.push([p.id + '.html', 'פרוטוקול ' + p.number, clean(p.title), clean(p.chapterTitle)]);
   const add = (label, text) => { text = clean(text); if (text.length > 3) pas.push([i, label, text]); };
   add('על הטיפול', `${p.title}. ${p.subtitle ?? ''} ${p.purpose?.what ?? p.purpose ?? ''}`);
   for (const [k, v] of p.glance ?? []) add('במבט אחד', `${k}: ${v}`);
@@ -30,6 +30,19 @@ P.forEach((p, i) => {
   for (const x of flat(p.doctor)) add('מתי מפנים לרופא', x);
   if (p.tip) add('טיפ מהקליניקה', p.tip);
   for (const g of p.glossary ?? []) add('מילון', Array.isArray(g) ? `${g[0]}: ${g[1]}` : `${g.term}: ${g.def}`);
+});
+// in-the-room moments (moments.json) are searchable too and open the bonus at their page
+const MOM = JSON.parse(readFileSync(path.join(DIR, 'moments.json'), 'utf8'));
+MOM.moments.forEach((m, k) => {
+  const i = docs.length;
+  docs.push([`bonus-moments.pdf#page=${k + 2}`, 'מה עושים כשזה קורה', clean(m.title), `${MOM.decisions[m.decision]} · ${m.see.join(', ')}`]);
+  const add = (label, text) => { text = clean(text); if (text.length > 3) pas.push([i, label, text]); };
+  add('המצב', `${m.title}. ${m.scene}`);
+  add('ההחלטה', MOM.decisions[m.decision]);
+  for (const x of m.ask) add('מה שואלים', x);
+  for (const x of m.today) add('מה עושים היום', x);
+  for (const x of m.not) add('מה לא עושים היום', x);
+  add('מה אומרים לה', m.say); add('מתי היא חוזרת', m.next);
 });
 
 // word families: any word in a group also searches the others
@@ -103,8 +116,8 @@ function search(q){const T=terms(q);if(!T.length)return[];const by=new Map();
  return{T,list:[...by.values()].sort((x,y)=>y.sc-x.sc).slice(0,8)};}
 function show(q){const r=search(q),el=document.getElementById('res');
  if(!r.list||!r.list.length){el.innerHTML='<div class="none">לא מצאתי בספר. נסי מילה אחרת, למשל שם הטיפול או שם החומר.</div>';return;}
- el.innerHTML=r.list.map(o=>{const d=D[o.d];return '<div class="card"><h2><a href="'+d[0]+'.html">'+esc(d[2])+'</a></h2><div class="num">פרוטוקול '+d[1]+' · '+esc(d[3])+'</div>'+
-  o.hits.slice(0,3).map(([s,i])=>'<div class="hit'+(/עוצרים|לא מטפלים/.test(A[i][1])?' stop':'')+'"><div class="lab">'+esc(A[i][1])+'</div>'+hl(A[i][2],r.T)+'</div>').join('')+'</div>';}).join('');}
+ el.innerHTML=r.list.map(o=>{const d=D[o.d];return '<div class="card"><h2><a href="'+d[0]+'">'+esc(d[2])+'</a></h2><div class="num">'+d[1]+' · '+esc(d[3])+'</div>'+
+  o.hits.slice(0,3).map(([s,i])=>'<div class="hit'+(/עוצרים|לא מטפלים|לא עושים/.test(A[i][1])?' stop':'')+'"><div class="lab">'+esc(A[i][1])+'</div>'+hl(A[i][2],r.T)+'</div>').join('')+'</div>';}).join('');}
 document.getElementById('f').onsubmit=e=>{e.preventDefault();const q=document.getElementById('q').value.trim();if(q){show(q);history.replaceState(null,'','#'+encodeURIComponent(q));}};
 document.getElementById('ex').innerHTML=EX.map(x=>'<button type="button" class="chip">'+x+'</button>').join('');
 document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{document.getElementById('q').value=b.textContent;show(b.textContent);});
