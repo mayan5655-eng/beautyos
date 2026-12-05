@@ -98,16 +98,24 @@ function pageBody(p) {
 const bidi = (s) => s.replace(/(\d+%?)\s*–\s*(\d+%?)/g, '<span dir="ltr" style="unicode-bidi:isolate">$1–$2</span>');
 
 // Foundations (chapter 1) sections: an explained, labelled image + short sections + page glossary.
+// Image + markers (the muscles page) and a figures/<id>.json plate are both optional; sources list when present.
 function sectionPage(f) {
-  const pins = f.markers.map((m) => `<span class="pin" style="left:${m.x}%;top:${m.y}%">${m.n}</span>`).join('');
-  const legend = f.markers.map((m) => `<div class="mk"><span class="pin s">${m.n}</span><div><b>${m.name}</b> <small dir="ltr">${m.term}</small><p><b>מה הוא עושה:</b> ${t(m.does)}</p><p><b>הקמט:</b> ${t(m.line)}</p><p class="mt"><b>בעיסוי:</b> ${t(m.tip)}</p></div></div>`).join('');
+  const markers = f.markers || [];
+  const pins = markers.map((m) => `<span class="pin" style="left:${m.x}%;top:${m.y}%">${m.n}</span>`).join('');
+  const legend = markers.map((m) => `<div class="mk"><span class="pin s">${m.n}</span><div><b>${m.name}</b> <small dir="ltr">${m.term}</small><p><b>מה הוא עושה:</b> ${t(m.does)}</p><p><b>הקמט:</b> ${t(m.line)}</p><p class="mt"><b>בעיסוי:</b> ${t(m.tip)}</p></div></div>`).join('');
+  const fig = f.figure ? JSON.parse(readFileSync(path.join(DIR, 'figures', `${f.figure}.json`), 'utf8')) : null;
+  const plate = fig ? `<figure class="anat"><div class="pins"><img src="${IMG}${fig.image}" alt="${fig.title}">${fig.labels.map((l, i) => `<span class="pin" style="left:${((l.x / fig.w) * 100).toFixed(1)}%;top:${((l.y / fig.h) * 100).toFixed(1)}%">${i + 1}</span>`).join('')}</div>`
+    + `<figcaption>${fig.labels.map((l, i) => `${i + 1}. ${l.name}`).join(' · ')}<br>${f.figureNote || fig.note}</figcaption></figure>` : '';
+  const kick = [`פרק ${f.chapter}`, f.chapterTitle, f.group, f.number].filter(Boolean).join(' · ');
   const body = [
-    `<div class="kick">פרק ${f.chapter} · ${f.chapterTitle} · ${f.group} · ${f.number}</div><h1>${f.title}</h1><div class="sub">${t(f.subtitle)}</div>`,
-    card('איך זה בנוי', `<p>${t(f.intro)}</p>`),
-    `<figure class="anat"><div class="pins"><img src="${IMG}${f.image}" alt="${f.title}">${pins}</div><figcaption>${f.imageNote}</figcaption></figure>`,
-    card('השרירים, אחד אחד', `<div class="mks">${legend}</div>`),
+    `<div class="kick">${kick}</div><h1>${f.title}</h1><div class="sub">${t(f.subtitle)}</div>`,
+    f.intro ? card('איך זה בנוי', `<p>${t(f.intro)}</p>`) : '',
+    f.image ? `<figure class="anat"><div class="pins"><img src="${IMG}${f.image}" alt="${f.title}">${pins}</div><figcaption>${f.imageNote}</figcaption></figure>` : '',
+    plate,
+    markers.length ? card('השרירים, אחד אחד', `<div class="mks">${legend}</div>`) : '',
     ...f.sections.map((x) => card(x.title, list(x.items) + why(x.why))),
     `<div class="gl"><h2>מילון הדף: מה פירוש המונחים</h2><dl>${f.glossary.map(([a, b]) => `<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl></div>`,
+    f.sources ? card('מקורות', list(f.sources)) : '',
   ].join('');
   return body;
 }
