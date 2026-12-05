@@ -318,7 +318,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -694,7 +694,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -943,7 +943,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -1256,7 +1256,7 @@
         "id": "04-06",
         "number": "4.6",
         "title": "חזרה הדרגתית לטיפולים אחרי איזוטרטינואין",
-        "for": "שישה חודשים אחרי סיום ובאישור רופא: קילוף בהדרגה",
+        "for": "חצי שנה אחרי סיום התרופה: חוזרים לקילוף בהדרגה",
         "sources": [
           "facials-devices.md"
         ],
@@ -1272,7 +1272,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -1395,7 +1395,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -1523,15 +1523,15 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
       {
         "id": "04-17",
         "number": "4.17",
-        "title": "טיפול נקודתי לאקנה ציסטית לצד רופא",
-        "for": "אקנה עמוקה בטיפול רופא: חומרים נקודתיים בלבד",
+        "title": "טיפול נקודתי לאקנה עמוקה",
+        "for": "אקנה עמוקה: חומרים נקודתיים בלבד, אקנה קשה מפנים לרופא עור",
         "sources": [
           "global-brands.md"
         ],
@@ -1547,7 +1547,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -1573,7 +1573,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -1676,7 +1676,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -2083,7 +2083,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -2107,7 +2107,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -2134,15 +2134,15 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
       {
         "id": "04-41",
         "number": "4.41",
-        "title": "כתמי שמש אחרי בדיקת רופא",
-        "for": "כתמי שמש שנבדקו: הבהרה ונוגדי חמצון",
+        "title": "כתמי שמש: הבהרה",
+        "for": "כתמי שמש: הבהרה ונוגדי חמצון, כתם שמשתנה מפנים לבדיקה",
         "sources": [
           "facials-devices.md"
         ],
@@ -2158,7 +2158,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -2208,7 +2208,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -2233,7 +2233,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -2284,7 +2284,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -2632,7 +2632,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -2657,7 +2657,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -2739,7 +2739,7 @@
         "area": [
           "eyes"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -2816,7 +2816,7 @@
         "area": [
           "eyes"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -2867,7 +2867,7 @@
         "area": [
           "lips"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -2893,7 +2893,7 @@
         "area": [
           "lips"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -2999,7 +2999,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -3107,7 +3107,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -3133,7 +3133,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -3161,7 +3161,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -3342,7 +3342,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -3367,7 +3367,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -3394,7 +3394,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -3420,7 +3420,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -3445,7 +3445,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -3631,7 +3631,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -3737,15 +3737,15 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
       {
         "id": "06-30",
         "number": "6.30",
-        "title": "פילינג משלים למלזמה בשיתוף רופא",
-        "for": "מלזמה מאובחנת: חומרים עדינים בלבד, הרופא מוביל",
+        "title": "פילינג משלים למלזמה",
+        "for": "מלזמה: חומרים עדינים בלבד והגנה קפדנית מהשמש",
         "sources": [
           "peels.md"
         ],
@@ -3763,7 +3763,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -3798,7 +3798,7 @@
         "id": "06-32",
         "number": "6.32",
         "title": "פילינג PHA לרוזציאה ולקופרוז",
-        "for": "רוזציאה באישור רופא או נימים: PHA בלבד, קר וללא חיכוך",
+        "for": "רוזציאה או נימים: PHA בלבד, קר וללא חיכוך",
         "sources": [
           "peels.md"
         ],
@@ -3816,7 +3816,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -3841,7 +3841,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -3867,7 +3867,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -3971,7 +3971,7 @@
         "area": [
           "hands"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -4135,7 +4135,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -4160,7 +4160,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -4186,7 +4186,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -4211,7 +4211,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -4237,7 +4237,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -4262,7 +4262,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -4288,7 +4288,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -4959,7 +4959,7 @@
           "neck",
           "hands"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -5251,7 +5251,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -5305,7 +5305,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -5873,7 +5873,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "caution",
         "sensitiveOk": true
       },
@@ -5900,7 +5900,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -5928,7 +5928,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -5953,7 +5953,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -5980,7 +5980,7 @@
           "neck",
           "hands"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -6083,7 +6083,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -6109,7 +6109,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -6282,7 +6282,7 @@
         "id": "11-04",
         "number": "11.4",
         "title": "מיקרונידלינג לגוון ולכתמים",
-        "for": "כתמי שמש ועמימות, מלזמה רק עם רופא: גישה שמרנית",
+        "for": "כתמי שמש ועמימות, מלזמה בגישה שמרנית",
         "prerequisites": true,
         "sources": [
           "facials-devices.md"
@@ -6367,7 +6367,7 @@
         "id": "11-07",
         "number": "11.7",
         "title": "מיקרונידלינג לקרקפת",
-        "for": "דילול שיער אחרי אבחון רופא: טוניק קוסמטי בלבד",
+        "for": "דילול שיער: טוניק קוסמטי בלבד, נשירה פתאומית מפנים לבדיקה",
         "prerequisites": true,
         "sources": [
           "facials-devices.md"
@@ -7141,7 +7141,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -7367,7 +7367,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -7417,7 +7417,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -7425,7 +7425,7 @@
         "id": "13-15",
         "number": "13.15",
         "title": "אקנה בהיריון",
-        "for": "פריצות בהיריון: בלי סליצילי ובלי רטינואידים, באישור רופא",
+        "for": "פריצות בהיריון: בלי סליצילי ובלי רטינואידים",
         "sources": [
           "facials-devices.md"
         ],
@@ -7442,7 +7442,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -7475,7 +7475,7 @@
       {
         "id": "13-17",
         "number": "13.17",
-        "title": "קילוף עדין בהיריון ובהנקה באישור רופא",
+        "title": "קילוף עדין בהיריון ובהנקה",
         "for": "היריון או הנקה: אנזים, לקטי או PHA בלבד",
         "sources": [
           "peels.md"
@@ -7494,7 +7494,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -7549,7 +7549,7 @@
         "id": "13-20",
         "number": "13.20",
         "title": "טיפול עדין בתקופת טיפולי פוריות",
-        "for": "טיפולי פוריות: שמרני, מודע להורמונים ובתיאום עם רופא",
+        "for": "טיפולי פוריות: שמרני ומודע לשינויים הורמונליים",
         "sources": [
           "facials-devices.md"
         ],
@@ -7565,7 +7565,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -7648,7 +7648,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -7701,7 +7701,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -7856,7 +7856,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -7889,7 +7889,7 @@
       {
         "id": "14-11",
         "number": "14.11",
-        "title": "התאוששות אחרי לייזר באישור רופא",
+        "title": "התאוששות אחרי לייזר",
         "for": "אחרי לייזר: קירור, מחסום ו-SPF, בלי קילוף",
         "sources": [
           "facials-devices.md",
@@ -8002,7 +8002,7 @@
           "face",
           "neck"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -8035,7 +8035,7 @@
         "id": "14-17",
         "number": "14.17",
         "title": "אחרי טיפול צלקות רפואי",
-        "for": "אחרי טיפול צלקות אצל רופא: הרגעה ו-SPF באישורו",
+        "for": "אחרי טיפול צלקות: הרגעה ו-SPF",
         "sources": [
           "facials-devices.md"
         ],
@@ -8703,7 +8703,7 @@
         "id": "15-27",
         "number": "15.27",
         "title": "שעווה ללקוחה סוכרתית",
-        "for": "סוכרת: אישור רופא, בדיקת שלמות העור וטיפוח נגד זיהום",
+        "for": "סוכרת: בדיקת שלמות העור, עבודה עדינה וטיפוח נגד זיהום",
         "sources": [
           "nails-wax-brows-body.md"
         ],
@@ -10453,7 +10453,7 @@
         "id": "18-25",
         "number": "18.25",
         "title": "שינויים בציפורן מתרופות",
-        "for": "כימותרפיה ותרופות אחרות: אישור רופא וטיפול עדין",
+        "for": "כימותרפיה ותרופות אחרות: בדיקת הציפורן וטיפול עדין",
         "level": "מקצועיות",
         "sources": [
           "nails-wax-brows-body.md"
@@ -11341,7 +11341,7 @@
         "area": [
           "feet"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -11735,7 +11735,7 @@
         "area": [
           "body"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -11761,7 +11761,7 @@
           "body",
           "back"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -11858,7 +11858,7 @@
         "area": [
           "body"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -11883,7 +11883,7 @@
         "area": [
           "body"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -11908,7 +11908,7 @@
         "area": [
           "body"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -11956,7 +11956,7 @@
         "area": [
           "back"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -11981,7 +11981,7 @@
           "back",
           "body"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -12036,7 +12036,7 @@
         "area": [
           "body"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -12063,7 +12063,7 @@
         "area": [
           "body"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -12089,7 +12089,7 @@
         "area": [
           "body"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -12114,7 +12114,7 @@
         "area": [
           "scalp"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -12479,7 +12479,7 @@
           "body",
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -12504,7 +12504,7 @@
           "body",
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -12530,7 +12530,7 @@
         "area": [
           "body"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       }
@@ -12585,7 +12585,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -12638,7 +12638,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -12842,7 +12842,7 @@
         "area": [
           "body"
         ],
-        "pregnancy": "doctor",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       }

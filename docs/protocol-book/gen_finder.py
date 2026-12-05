@@ -81,7 +81,7 @@ function results(){
  else{
   if(st.cond.size) r=r.filter(p=>(p.conditions||[]).some(c=>st.cond.has(c)));
   if(st.fam!=='all') r=r.filter(p=>p.family===st.fam);
-  if(st.sp.has('preg')){r=r.filter(p=>p.pregnancy!=='avoid');al.push('בהריון ובהנקה: מוצגים רק טיפולים שאינם אסורים. מה שמסומן "באישור רופא" רק עם אישור בכתב.');}
+  if(st.sp.has('preg')){r=r.filter(p=>p.pregnancy!=='avoid');al.push('בהריון ובהנקה: מוצגים רק טיפולים שאינם אסורים. מה שמסומן "בזהירות": רק חומרים עדינים, בשלב הנמוך ובעמודה המחמירה.');}
   if(st.sp.has('sens')) r=r.filter(p=>p.sensitiveOk!==false);
   if(st.sp.has('roa')){r=r.filter(p=>!NOROA.has(p.family));al.push('רואקוטן בחצי השנה האחרונה: הוסתרו פילינג, קילוף, מחטים, פלזמה ושעווה.');}
   if(st.sp.has('blood')){r=r.filter(p=>!NOBLOOD.has(p.family));al.push('מדללי דם: הוסתרו מחטים ופלזמה. בכל טיפול אחר, עבודה עדינה.');}
@@ -95,7 +95,7 @@ function results(){
  const L=document.getElementById('list');L.innerHTML='';if(!any) return;
  r.slice(0,200).forEach(p=>{const a=document.createElement(p.page?'a':'div');a.className='res'+(p.page?'':' soon');if(p.page)a.href=p.page;
   const b=[];if(st.fz>=4&&p.darkSkin==='caution')b.push('<span class="s">עור כהה: זהירות, עמודה מחמירה</span>');
-  if(p.pregnancy==='doctor'&&st.sp.has('preg'))b.push('<span class="s">באישור רופא</span>');
+  if(p.pregnancy==='careful'&&st.sp.has('preg'))b.push('<span class="s">בהריון: בזהירות</span>');
   if(p.prerequisites)b.push('<span class="s">תנאים מוקדמים</span>');if(p.level)b.push('<span class="w">'+p.level+'</span>');
   if(!p.page)b.push('<span>בכתיבה</span>');
   a.innerHTML='<b>'+p.number+' · '+p.title+'</b><small>'+(p.for||'')+'</small>'+(b.length?'<div class="bd">'+b.join('')+'</div>':'');L.append(a)});

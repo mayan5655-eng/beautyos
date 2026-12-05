@@ -45,15 +45,14 @@ These rules apply to every protocol in the book (target: 500). Sample: `protocol
 - Treatments that are common in cosmetic practice in Israel and fall in a "grey area" (microneedling = controlled
   micro-injury of the skin, mesotherapy without injection via a pen/nano/electroporation, plasma lesion removal with a
   doctor's approval). Also plasma for tightening the upper eyelid skin (training and a certificate), salicylic and retinol peels within the cosmetic limits, and microneedling for acne scars (owner's decision). **Cosmeticians do not inject**: no needle injection of any kind (owner's clarification) get a full protocol, opening with a mandatory **preconditions**
-  block: certification and training, a doctor's approval where needed (plasma: only on a lesion a doctor has diagnosed
+  block: certification and training, a doctor's diagnosis only for lesions (plasma: only on a lesion a doctor has diagnosed
   as benign), sterile single-use needles/cartridges, professional insurance, consent and documentation. (Owner's
   decision, from field practice.)
 - Genuinely medical treatments do not get a protocol: injecting prescription drugs, fillers, botulinum, medium/deep
   peels, TCA at any strength, classic Jessner, glycolic above the cosmetic cap, retinoic acid, destructive lasers.
   They do not appear in the book at all, not even as an explanation card (the owner's decision). Only a general line in the
   contraindications/referral to a doctor, where relevant.
-- Pregnancy and breastfeeding: only with explicit support from a source, otherwise "according to the manufacturer and
-  with a doctor's approval".
+- **No 'doctor's approval' (owner's decision):** apart from lesions in plasma treatment (a doctor's diagnosis that the lesion is benign), a cosmetician does not need a doctor's approval. She has to assess well and decide whether she can treat or not. The protocol gives her the criteria: what to treat, what to adjust (stricter column), what not to treat, and when to **refer** to a doctor (suspected lesion, infection, severe acne, a reaction that does not pass). Pregnancy: postpone elective treatments; only gentle materials (lactic, mandelic, PHA, enzymes) at the low stage; never salicylic, retinoids, needles, plasma, or current devices.
 
 ## Copyright
 - Brand protocols and articles are research only. We take facts (ranges, order, contraindications), never wording,
