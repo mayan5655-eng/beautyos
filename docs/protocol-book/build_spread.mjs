@@ -92,7 +92,7 @@ ${s.photo ? `<img src="${IMG}${s.photo[0]}" alt="${esc(s.photo[1])}">` : ''}
 ${s.check ? `<p class="ck"><i class="ic ok">✓</i><b>בודקים:</b> ${t(s.check)}</p>` : ''}${s.stop ? `<p class="sp"><i class="ic no">✕</i><b>עוצרים אם:</b> ${t(s.stop)}</p>` : ''}</div></div>`;
 
 const LV = { s: 'מחמיר', m: 'רגיל', r: 'פחות מחמיר' };
-const adj = `<table class="adj"><tr><th></th>${['s', 'm', 'r'].map((k) => `<th class="${k}">${LV[k]}</th>`).join('')}</tr>${p.adjust.rows.map(([a, ...v]) => `<tr><td class="p">${a}</td>${v.map((x, i) => `<td class="${'smr'[i]}">${t(x)}</td>`).join('')}</tr>`).join('')}</table>`;
+const adj = `<table class="adj"><tr><th></th>${['s', 'm', 'r'].map((k) => `<th class="${k}">${LV[k]}</th>`).join('')}</tr>${p.adjust.rows.map(([a, ...v]) => `<tr><td class="p">${t(a)}</td>${v.map((x, i) => `<td class="${'smr'[i]}">${t(x)}</td>`).join('')}</tr>`).join('')}</table>`;
 const closing = [`${box('התאמה לפי סוג העור', `<p class="sm">${t(p.adjust.intro)}</p><div class="who">${['s', 'm', 'r'].map((k) => `<p class="${k}"><b>${LV[k]}:</b> ${t(p.adjust.who[k])}</p>`).join('')}</div>${adj}`)}`,
 `<div class="cols">${box('הנחיות סיום ומעקב', ul(p.after.items) + (p.series ? p.series.cards.map(([a, b]) => `<p><b>${a}:</b> ${t(b)}</p>`).join('') : ''), 'sage')}${box('מתי מפנים לרופא', `<p>${t(p.doctor)}</p>`, 'pink')}</div>`,
 `${p.tip ? `<div class="tip"><b>טיפ מקצועי.</b> ${t(p.tip)}</div>` : ''}`,
