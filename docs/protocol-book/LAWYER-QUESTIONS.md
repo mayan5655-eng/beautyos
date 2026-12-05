@@ -22,3 +22,7 @@ Collected while building the book. Add to the owner's "שאלות לעורכת �
 14. Governing law and court in the terms of sale; does UK consumer law override it for UK buyers?
 15. Selling editable form templates to UK salons: does that make me a data controller under UK GDPR?
 16. UK edition after England's licensing starts (consultation closes 13 Jan 2027): what must change.
+17. Sales page pricing: a launch price with an end date, a "value" stack of bonuses, a countdown. What is allowed
+    under the Consumer Protection Law (misleading price/discount) and what wording is safe?
+18. Our book is inspired by the idea of a competitor's ingredient atlas (no text, images or layout copied).
+    Any risk in selling a similar product category with our own content?
