@@ -1,0 +1,21 @@
+# Where we stopped (protocol book), Dec 2026
+
+Done and pushed (branches claude/protocol-book-integration-oq1wsu and feat/protocol-book):
+- Bonuses: bonus-moments (18 in-the-room situations, moments.json), bonus-can-i (contraindications by condition).
+- Protocol 25.18 "סוף הטיפול: קובעים את הפעם הבאה" (511 protocols).
+- out/search.html opens out/book.pdf at the exact page (map out/book-pages.json written by book_pdf.py).
+- Web edition for phones: gen_web.mjs -> out/web (access code from WEB_CODE; owner chose the code, build with
+  WEB_CODE=<code> node gen_web.mjs). NOT published. Hosting decision waits for the owner (Vercel Pro billing check,
+  LAWYER-QUESTIONS 24).
+
+Open items, in order:
+1. Search ranking for "condition + device" questions (e.g. pacemaker + microcurrent ranks 24.9 above the moment).
+   Two attempts (condition boost, normalised stop words) lowered the question index from 145 to 138, so both were
+   reverted. Use the question index count from build_book.mjs as the regression test (currently 143 of 149; it
+   moves when protocols change during the review).
+2. Start page ("מאיפה מתחילים") in build_book.mjs: point to the two new bonuses and recommend Adobe Acrobat Reader
+   for phones.
+3. Download bundle: one folder (book, search.html, bonuses, handouts, forms) + a "פתחי אותי קודם" page; fonts embedded.
+4. Layer-2 review workflow (run wf_be535d81-b4e): collect applied fixes and owner questions, rerun render/qa,
+   rebuild book, bonuses, handouts, ask, web; send the owner the owner-decision list in Hebrew.
+5. build_spread print CSS: the max-width:900px media rule applies in print (extra page in single-protocol PDFs).
