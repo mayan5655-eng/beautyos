@@ -1,7 +1,7 @@
 // "שאלי את הספר": the cosmetician types the client's question, the page points to the exact place in the book.
 // Pure static page, no server, no AI, no cost. Answers come only from the book text, always with the protocol number.
 // Usage: node gen_ask.mjs  -> out/ask.html
-import { readFileSync, writeFileSync, readdirSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync } from 'node:fs';
 import path from 'node:path';
 const DIR = path.dirname(new URL(import.meta.url).pathname);
 const OUT = path.join(DIR, 'out'); mkdirSync(OUT, { recursive: true });
@@ -31,6 +31,16 @@ P.forEach((p, i) => {
   if (p.tip) add('טיפ מהקליניקה', p.tip);
   for (const g of p.glossary ?? []) add('מילון', Array.isArray(g) ? `${g[0]}: ${g[1]}` : `${g.term}: ${g.def}`);
 });
+// foundations (chapter 1 sections)
+readdirSync(path.join(DIR, 'foundations')).filter(f => /^01-\d\d.*\.json$/.test(f)).sort().forEach(f => {
+  const p = JSON.parse(readFileSync(path.join(DIR, 'foundations', f), 'utf8'));
+  const i = docs.length;
+  docs.push([p.id + '.html', 'יסודות ' + p.number, clean(p.title), clean(p.chapterTitle)]);
+  const add = (label, text) => { text = clean(text); if (text.length > 3) pas.push([i, label, text]); };
+  add('על הנושא', `${p.title}. ${p.subtitle ?? ''} ${p.intro ?? ''}`);
+  for (const sec of p.sections ?? []) { for (const x of sec.items ?? []) add(clean(sec.title), x); if (sec.why) add(clean(sec.title), sec.why); }
+  for (const g of p.glossary ?? []) add('מילון', Array.isArray(g) ? `${g[0]}: ${g[1]}` : `${g.term}: ${g.def}`);
+});
 // in-the-room moments (moments.json) are searchable too and open the bonus at their page
 const MOM = JSON.parse(readFileSync(path.join(DIR, 'moments.json'), 'utf8'));
 MOM.moments.forEach((m, k) => {
@@ -57,7 +67,7 @@ const SYN = [
   ['שילוב', 'לשלב', 'משלבים', 'ביחד', 'יחד'], ['גירוד', 'מגרד', 'עקצוץ'], ['צריבה', 'שורף', 'בוער'], ['נפיחות', 'נפוח', 'בצקת'],
   ['כוויה', 'נכווה', 'נכוותה'], ['פטרייה', 'פטריה'], ['יבלת', 'יבלות'], ['שערה חודרנית', 'שערות חודרניות', 'שיער חודרני'],
   ['מיקרונידלינג', 'דרמפן', 'מחטים'], ['פלזמה', 'פלזמה פן'], ['קורונה', 'חיסון'], ['כימותרפיה', 'אונקולוגי', 'סרטן', 'הקרנות'],
-  ['נער', 'נערה', 'נוער', 'מתבגרת', 'קטינה'], ['גבר', 'גברים'], ['מבוגרת', 'גיל המעבר', 'מנופאוזה'],
+  ['נער', 'נערה', 'נוער', 'מתבגרת', 'קטינה'], ['שומה', 'שומות', 'נקודת חן', 'נגע', 'נגעים', 'ABCDE'], ['השתנתה', 'שינתה', 'שינוי', 'משתנה'], ['גבר', 'גברים'], ['מבוגרת', 'גיל המעבר', 'מנופאוזה'],
 ];
 const STOP = new Set('אפשר מה איך אם את עם של זה זו היא הוא לי לה לו אני יש האם כן גם או על אחרי לפני כמה מתי למה מותר צריך צריכה רוצה שאלה שואלת אומרת לקוחה הלקוחה שלי שלה כל עוד רק כבר אז כי אבל אחד אחת עושים לעשות'.split(' '));
 
@@ -83,7 +93,7 @@ button{font:inherit;font-weight:700;border:0;border-radius:14px;background:var(-
 <div class="chips" id="ex"></div><div id="res"></div>
 <p class="note">התשובות לקוחות רק מתוך הספר, עם מספר הפרוטוקול. לפני טיפול תמיד פותחים את הפרוטוקול המלא ובודקים את "מתי לא לטפל".</p>
 <script>
-const D=${JSON.stringify(docs)},A=${JSON.stringify(pas)},SYN=${JSON.stringify(SYN)},STOP=new Set(${JSON.stringify([...STOP])});
+const BOOST=0.6;const D=${JSON.stringify(docs)},A=${JSON.stringify(pas)},SYN=${JSON.stringify(SYN)},STOP=new Set(${JSON.stringify([...STOP])});
 const EX=['אפשר שעווה אחרי רואקוטן?','לקוחה בהריון רוצה פילינג','רטינול מדקק את העור?','מה עושים אם העור נשרף בפילינג','מתי מפנים לרופא עם כתם','ג׳ל על ציפורן עם פטרייה'];
 const fin={'ך':'כ','ם':'מ','ן':'נ','ף':'פ','ץ':'צ'};
 const norm=s=>s.toLowerCase().replace(/[\\u0591-\\u05C7]/g,'').replace(/[׳'"״]/g,'').replace(/[ךםןףץ]/g,c=>fin[c]);
@@ -107,12 +117,12 @@ function hl(text,T){const al=T.flatMap(t=>t.alt).filter(x=>x.length>=2);let h=es
  if(!al.length)return h;const re=new RegExp('([\\u05D0-\\u05EAA-Za-z0-9]*('+al.map(x=>x.replace(/[.*+?^\${}()|[\\]\\\\]/g,'\\\\$&').replace(/[כמנפצ]/g,c=>'['+c+{'כ':'ך','מ':'ם','נ':'ן','פ':'ף','צ':'ץ'}[c]+']')).join('|')+')[\\u05D0-\\u05EAA-Za-z0-9]*)','gi');
  return h.replace(re,'<mark>$1</mark>');}
 function search(q){const T=terms(q);if(!T.length)return[];const by=new Map();
- A.forEach((a,i)=>{let sc=0,hit=0;for(const t of T){const m=t.alt.find(x=>IDX[i].has(x));if(m){sc+=idf(m);hit++;}}
+ A.forEach((a,i)=>{let sc=0,hit=0;for(const t of T){let b=0;for(const x of t.alt)if(IDX[i].has(x))b=Math.max(b,idf(x));if(b){sc+=b;hit++;}}
   if(!hit)return;sc*=hit/T.length;if(/עוצרים|לא מטפלים|רופא/.test(a[1])&&/(אפשר|מותר|מתי|אם)/.test(q))sc*=1.15;
   const d=a[0];if(!by.has(d))by.set(d,{d,sc:0,hits:[],cover:new Set()});const o=by.get(d);o.hits.push([sc,i]);
   T.forEach((t,k)=>{if(t.alt.some(x=>IDX[i].has(x)))o.cover.add(k);});});
  for(const o of by.values()){o.hits.sort((x,y)=>y[0]-x[0]);let ts=0;T.forEach(t=>{if(t.alt.some(x=>TI[o.d].has(x)))ts+=1;});
-  o.sc=o.hits[0][0]+0.35*(o.hits[1]?.[0]||0)+0.8*ts+1.5*(o.cover.size/T.length);}
+  o.sc=o.hits[0][0]+0.35*(o.hits[1]?.[0]||0)+0.8*ts+1.5*(o.cover.size/T.length)+(/^פרוטוקול/.test(D[o.d][1])?0:BOOST);}
  return{T,list:[...by.values()].sort((x,y)=>y.sc-x.sc).slice(0,8)};}
 function show(q){const r=search(q),el=document.getElementById('res');
  if(!r.list||!r.list.length){el.innerHTML='<div class="none">לא מצאתי בספר. נסי מילה אחרת, למשל שם הטיפול או שם החומר.</div>';return;}
@@ -124,4 +134,23 @@ document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{document.getElement
 if(location.hash){const q=decodeURIComponent(location.hash.slice(1));document.getElementById('q').value=q;show(q);}
 </script></body></html>`;
 writeFileSync(path.join(OUT, 'ask.html'), html);
+// search.html: the same search, but every result opens the full book PDF at its page (book.pdf next to this file).
+// Needs out/book-pages.json, written by book_pdf.py when the full book is built. Font embedded so the file works anywhere.
+const PAGES = path.join(OUT, 'book-pages.json');
+if (existsSync(PAGES)) {
+  const map = JSON.parse(readFileSync(PAGES, 'utf8'));
+  const bd = docs.map(d => {
+    if (d[0].startsWith('bonus-')) return d;
+    const pg = map[d[0].slice(0, 5)];
+    return pg ? [`book.pdf#page=${pg}`, `${d[1]} · עמוד ${pg}`, d[2], d[3]] : d;
+  });
+  const miss = bd.filter(d => d[0].endsWith('.html')).map(d => d[1]);
+  if (miss.length) console.warn('search.html: no book page for', miss.join(', '));
+  const font = 'data:font/ttf;base64,' + readFileSync(path.join(DIR, '../../public/design-fonts/Heebo.ttf')).toString('base64');
+  const sh = html.replace(JSON.stringify(docs), JSON.stringify(bd)).replace('url(../../../public/design-fonts/Heebo.ttf)', `url(${font})`)
+    .replace('<title>שאלי את הספר</title>', '<title>חיפוש בספר הפרוטוקולים</title>').replace('<h1>שאלי את הספר</h1>', '<h1>חיפוש בספר</h1>')
+    .replace('הספר יראה לך באיזה פרוטוקול ובאיזה סעיף נמצאת התשובה.', 'לוחצים על התוצאה, והספר נפתח בעמוד שבו נמצאת התשובה. הקובץ הזה צריך להיות באותה תיקייה עם קובץ הספר.');
+  writeFileSync(path.join(OUT, 'search.html'), sh);
+  console.log(`search.html: links to book.pdf pages (${bd.length - miss.length}/${bd.length})`);
+}
 console.log(`ask.html: ${P.length} protocols, ${pas.length} passages, ${(html.length / 1024 / 1024).toFixed(1)} MB`);

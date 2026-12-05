@@ -3,7 +3,7 @@
 # parts: internal links (TOC, indexes, chapter tabs, running heads, cross references), PDF bookmarks, RTL reading
 # direction and metadata. Uses pypdf only.
 #   python3 docs/protocol-book/book_pdf.py <manifest.json>
-import json, sys
+import json, os, sys
 from pypdf import PdfWriter
 from pypdf.generic import ArrayObject, DictionaryObject, FloatObject, NameObject, NullObject, NumberObject, TextStringObject
 
@@ -16,6 +16,8 @@ for part in m['parts']:
 
 pages = w.pages
 target = m['map']  # key -> page number (1-based)
+# page map for the search file (gen_ask.mjs -> out/search.html opens book.pdf#page=N)
+json.dump(target, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'out', 'book-pages.json'), 'w'))
 n_links = 0
 for part in m['parts']:
     for (pi, x, y, wd, ht, key) in part['links']:

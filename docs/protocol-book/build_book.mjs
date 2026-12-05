@@ -162,6 +162,7 @@ const startBlocks = [
   `<div class="box red" data-a="first-aid"><h3><i class="ic no">✕</i>משהו השתבש: עוצרים ופותחים כאן</h3><div class="fa">${emerg.map((n) => prow(NUM.get(n))).join('')}</div>
 <p class="why">בחירום רפואי מתקשרים קודם למד"א 101, ורק אחר כך פותחים את הספר.</p></div>`,
   `<p class="sm">ועוד: <span data-goto="index-preg" class="lk">טבלת הריון</span> (עמוד <i data-pageof="index-preg"></i>) · <span data-goto="index-az" class="lk">מפתח א–ת</span> (עמוד <i data-pageof="index-az"></i>)</p>`,
+  `<p class="sm"><b>מחפשת לפי שאלה?</b> פותחים את הקובץ "חיפוש בספר" שהגיע עם הספר, כותבים את השאלה כמו שהלקוחה שאלה, ולוחצים על התוצאה. הספר נפתח בעמוד הנכון. <b>מחפשת מילה?</b> בחיפוש של הקובץ עצמו: במחשב Ctrl+F, בטלפון סמל הזכוכית המגדלת.</p>`,
 ].map((h) => checkCopy('where to start', h));
 
 const discBlocks = [
@@ -236,7 +237,7 @@ async function questionUnit(browser) {
   const Q = J('book_questions.json');
   const pg = await browser.newPage();
   await pg.goto(`file://${path.join(OUT, 'ask.html')}`);
-  const res = await pg.evaluate((Q) => Q.map(([q, ...ok]) => { const r = search(q); return { q, ok, hits: (r.list || []).slice(0, 3).map((o) => ({ n: D[o.d][1], sc: o.sc, full: o.cover.size === r.T.length })) }; }), Q);
+  const res = await pg.evaluate((Q) => Q.map(([q, ...ok]) => { const r = search(q); return { q, ok, hits: (r.list || []).filter((o) => /\d/.test(D[o.d][1])).slice(0, 3).map((o) => ({ n: String(D[o.d][1]).replace(/^[^0-9]+/, '').split(' ')[0], sc: o.sc, full: o.cover.size === r.T.length })) }; }), Q);
   await pg.close();
   const keep = [], dropped = [];
   for (const r of res) {
