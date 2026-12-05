@@ -53,7 +53,7 @@ export const muscleFig = { image: 'anatomy-muscles-plate.jpg', w: 1024, h: 1536 
 //   opts.t      text filter (default tBase); the full book adds cross-reference links
 //   opts.head   page header (default: logo + chapter running head)
 //   opts.start  page number of the opener
-export function protocolBlocks(p, { t = tBase, head: headOpt, start: START = 41 } = {}) {
+export function protocolBlocks(p, { t = tBase, head: headOpt, start: START = 41, plate: withPlate = true } = {}) {
   const ul = (a, cls = '') => `<ul class="${cls}">${a.map((x) => `<li>${t(x)}</li>`).join('')}</ul>`;
   const head = (side, n) => `<header><img class="logo" src="${IMG}logo-kalmea.png" alt="kalmea"><div class="rh">פרק ${p.chapter} · ${p.chapterTitle}</div></header>`;
   const hd = headOpt || head;
@@ -98,8 +98,9 @@ ${s.check ? `<p class="ck"><i class="ic ok">✓</i><b>בודקים:</b> ${t(s.ch
   // The face/skin plate belongs to face treatments only (nails, waxing, body get no face plate).
   const planned = PLAN().find((x) => x.number === p.number);
   const facePlate = p.chapter !== 25 && (!planned || (planned.area || []).some((a) => /face|eye|lip|neck/.test(a)));
-  const fixed = [pageWrap(START, opener, 'opener'), ...(facePlate ? [pageWrap(START + 1, platePage, 'plate')] : [])];
-  const flow = ['<h2 class="ph">לפני שמתחילים</h2>', before, '<h2 class="ph">שלבי הטיפול, לפי הסדר</h2>', ...p.steps.map(step), mistakes, say, ...closing, quick].filter(Boolean);
+  const fixed = [pageWrap(START, opener, 'opener'), ...(facePlate && withPlate ? [pageWrap(START + 1, platePage, 'plate')] : [])];
+  const plateRef = facePlate && !withPlate ? `<p class="sm">על מה עובדים: שרירי הפנים ב-${t('(1.5)')}, שכבות העור ב-${t('(1.3)')}.</p>` : '';
+  const flow = ['<h2 class="ph">לפני שמתחילים</h2>', plateRef, before, '<h2 class="ph">שלבי הטיפול, לפי הסדר</h2>', ...p.steps.map(step), mistakes, say, ...closing, quick].filter(Boolean);
   const shell = pageWrap(0, '').replace('<b>0</b>', '<b class="pn"></b>');
   return { fixed, flow, shell };
 }
