@@ -13,9 +13,9 @@ Open items, in order:
    Two attempts (condition boost, normalised stop words) lowered the question index from 145 to 138, so both were
    reverted. Use the question index count from build_book.mjs as the regression test (currently 143 of 149; it
    moves when protocols change during the review).
-2. Start page ("מאיפה מתחילים") in build_book.mjs: point to the two new bonuses and recommend Adobe Acrobat Reader
-   for phones.
-3. Download bundle: one folder (book, search.html, bonuses, handouts, forms) + a "פתחי אותי קודם" page; fonts embedded.
+2. DONE: start page points to the bonuses and recommends Acrobat Reader.
+
+3. DONE: make_bundle.mjs -> out/bundle (folder + zip, start page, fonts embedded).
 4. Layer-2 review workflow (run wf_be535d81-b4e): collect applied fixes and owner questions, rerun render/qa,
    rebuild book, bonuses, handouts, ask, web; send the owner the owner-decision list in Hebrew.
 5. build_spread print CSS: the max-width:900px media rule applies in print (extra page in single-protocol PDFs).
