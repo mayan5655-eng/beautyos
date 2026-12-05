@@ -24,6 +24,9 @@ const FORMS = Object.fromEntries(readdirSync(path.join(DIR, 'forms')).filter((f)
   .map((f) => JSON.parse(readFileSync(path.join(DIR, 'forms', f), 'utf8'))).sort((a, b) => a.order - b.order).map((f) => [f.id, f]));
 const flink = (id) => { if (!FORMS[id]) throw new Error(`unknown form ${id}`); return `<a class="flink" href="forms.html#${id}">${FORMS[id].title}</a>`; };
 const t = (s) => String(s).replace(/\[\[(.+?)\]\]/g, '<span class="t">$1</span>').replace(/\{\{form:([a-z-]+)\}\}/g, (_, id) => flink(id));
+// Photos live in images/ (owner-supplied); pages in out/ reference them relatively. IMG lets the book build use absolute paths.
+let IMG = '../images/';
+const photo = (f, cap) => `<figure class="ph"><img src="${IMG}${f}" alt="${cap || ''}">${cap ? `<figcaption>${cap}</figcaption>` : ''}</figure>`;
 const why = (s) => (s ? `<div class="why">${t(s)}</div>` : '');
 const card = (title, body) => `<div class="card"><h2>${title}</h2>${body}</div>`;
 const list = (items, cls = '') => `<div class="${cls}"><ul>${items.map((i) => `<li>${t(i)}</li>`).join('')}</ul></div>`;
@@ -55,9 +58,11 @@ function validate(p) {
   return errs;
 }
 
-function page(p) {
+function page(p) { return wrap(p.title, pageBody(p)); }
+const wrap = (title, body) => `<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${title}</title><style>${css}</style></head><body>${body}</body></html>`;
+function pageBody(p) {
   const steps = p.steps.map((s, i) => {
-    const art = s.illustration ? ill(s.illustration) : '';
+    const art = (s.illustration ? ill(s.illustration) : '') + (s.photo ? photo(...s.photo) : '');
     return `<div class="step"><span class="n">${i + 1}</span><div><h3>${s.title}</h3><p>${t(s.text)}</p>${art}${why(s.why)}</div></div>`;
   }).join('');
   const body = [
@@ -65,7 +70,7 @@ function page(p) {
     `<div class="sub">${t(p.subtitle)}</div><div class="tags">${p.tags.map((x) => `<span>${x}</span>`).join('')}</div>`,
     card('מה זה ולמה זה עובד', `<p>${t(p.what.text)}</p>${why(p.what.why)}`),
     card('למי זה מתאים', list(p.suits, 'yes')),
-    card('מתי לא לטפל (התוויות נגד)', list(p.contra.items, 'no') + why(p.contra.why)),
+    card('מתי לא לטפל (התוויות נגד)', list(p.contra.items, 'no') + (p.contra.adapt ? `<h3 style="margin-top:8px">מטפלים, אבל בהתאמה</h3>${list(p.contra.adapt)}` : '') + why(p.contra.why)),
     card('התאמה לפי סוג העור: מחמיר או פחות מחמיר', adjust(p.adjust)),
     p.prep ? card('הכנה לפני הטיפול', minis(p.prep.cards) + why(p.prep.why)) : '',
     p.equipment ? card('ציוד', list(p.equipment)) : '',
@@ -78,8 +83,24 @@ function page(p) {
     `<div class="gl"><h2>📖 מילון הדף: מה פירוש המונחים</h2><dl>${p.glossary.map(([a, b]) => `<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl></div>`,
     p.status === 'draft-unverified' ? '<div class="foot">טיוטה לפני אימות מקורות · עוצמות וזמנים מדויקים תמיד לפי היצרן</div>'
       : '<div class="foot">עוצמות וזמנים מדויקים תמיד לפי היצרן</div>',
-  ].join('').replace(/(\d+%?)\s*–\s*(\d+%?)/g, '<span dir="ltr" style="unicode-bidi:isolate">$1–$2</span>');
-  return `<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${p.title}</title><style>${css}</style></head><body>${body}</body></html>`;
+  ].join('');
+  return bidi(body);
+}
+const bidi = (s) => s.replace(/(\d+%?)\s*–\s*(\d+%?)/g, '<span dir="ltr" style="unicode-bidi:isolate">$1–$2</span>');
+
+// Foundations (chapter 1) sections: an explained, labelled image + short sections + page glossary.
+function sectionPage(f) {
+  const pins = f.markers.map((m) => `<span class="pin" style="left:${m.x}%;top:${m.y}%">${m.n}</span>`).join('');
+  const legend = f.markers.map((m) => `<div class="mk"><span class="pin s">${m.n}</span><div><b>${m.name}</b> <small dir="ltr">${m.term}</small><p><b>מה הוא עושה:</b> ${t(m.does)}</p><p><b>הקמט:</b> ${t(m.line)}</p><p class="mt"><b>בעיסוי:</b> ${t(m.tip)}</p></div></div>`).join('');
+  const body = [
+    `<div class="kick">פרק ${f.chapter} · ${f.chapterTitle} · ${f.group} · ${f.number}</div><h1>${f.title}</h1><div class="sub">${t(f.subtitle)}</div>`,
+    card('איך זה בנוי', `<p>${t(f.intro)}</p>`),
+    `<figure class="anat"><div class="pins"><img src="${IMG}${f.image}" alt="${f.title}">${pins}</div><figcaption>${f.imageNote}</figcaption></figure>`,
+    card('השרירים, אחד אחד', `<div class="mks">${legend}</div>`),
+    ...f.sections.map((x) => card(x.title, list(x.items) + why(x.why))),
+    `<div class="gl"><h2>📖 מילון הדף: מה פירוש המונחים</h2><dl>${f.glossary.map(([a, b]) => `<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl></div>`,
+  ].join('');
+  return body;
 }
 
 function formsPage() {
@@ -115,7 +136,14 @@ apply();
 <\/script>`;
   return `<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>טפסים להדפסה</title><style>${css}</style></head><body>${bar}${hub}${Object.values(FORMS).map(one).join('')}${js}</body></html>`;
 }
+export { pageBody, sectionPage, validate, bidi, css, FORMS };
+export const setImg = (x) => { IMG = x; };
+if (process.env.PB_LIB) { /* imported by build_book.mjs: skip the CLI run */ } else {
 writeFileSync(path.join(OUT, 'forms.html'), formsPage());
+for (const f of readdirSync(path.join(DIR, 'foundations')).filter((x) => x.endsWith('.json'))) {
+  const s = JSON.parse(readFileSync(path.join(DIR, 'foundations', f), 'utf8'));
+  writeFileSync(path.join(OUT, `${s.id}.html`), wrap(s.title, bidi(sectionPage(s))));
+}
 
 const files = readdirSync(path.join(DIR, 'protocols')).filter((f) => f.endsWith('.json')).sort();
 const done = [];
@@ -141,3 +169,4 @@ if (png && done.length) {
   await b.close();
 }
 if (bad) process.exit(1);
+}

@@ -69,3 +69,12 @@ table.adj td.p{font-weight:700;text-align:right;background:#FBF8F1}
 table.adj td.s{background:#FBEDE9}table.adj td.m{background:#F4F7F1}table.adj td.r{background:#EEF2EA}
 .fitz{display:flex;gap:4px;margin:4px 0 2px}.fitz span{flex:1;height:22px;border-radius:6px;font-size:10.5px;font-weight:700;display:grid;place-items:center;color:#1F3A30}
 .fitzl{display:flex;justify-content:space-between;font-size:10.5px;color:#4a6157;margin-bottom:8px}
+/* photos inside steps (owner-supplied images/) */
+figure.ph{margin:8px 0 2px}figure.ph img{display:block;width:100%;border-radius:14px;aspect-ratio:6/7;object-fit:cover}
+figure.ph figcaption,figure.anat figcaption{font-size:11.5px;color:#5d7268;margin-top:4px;line-height:1.45}
+/* labelled anatomy figure */
+figure.anat{margin:0 0 14px}.pins{position:relative;border-radius:18px;overflow:hidden}.pins img{display:block;width:100%}
+.pin{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:var(--g);color:#fff;font-size:11.5px;font-weight:800;display:grid;place-items:center;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.3)}
+.pin.s{position:static;transform:none;flex:none;margin-top:2px}
+.mks{display:grid;gap:10px}.mk{display:flex;gap:9px;align-items:flex-start;border-top:1px dashed #E3E9DE;padding-top:9px}.mk:first-child{border-top:0;padding-top:0}
+.mk small{color:#7a8f84;font-size:11px}.mk p{font-size:12.8px;line-height:1.5;margin-top:2px}.mk p.mt{background:#F4F7F1;border-radius:9px;padding:4px 8px;margin-top:4px}

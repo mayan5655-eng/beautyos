@@ -67,3 +67,22 @@ These rules apply to every protocol in the book (target: 500). Sample: `protocol
 - In the steps text, `{{form:id}}` becomes a clickable link to the form.
 - The cosmetician's guidance ("what to do if the answer is yes") is shown only with the toggle, and never printed on
   the client's form.
+
+## Book layout (owner's visual brief, Kalmea_Visual_Reference.pdf)
+- Build: `node docs/protocol-book/build_spread.mjs <protocol-id>` makes `out/book-<id>.html` (digital, RTL, text-size
+  buttons), `out/book-<id>.pdf` (A4 pages) and spread previews. Sample: `03-01-classic-deep-cleansing`.
+- Pages: opener (title, at-a-glance strip, purpose, suits, do-not-treat / treat-with-adjustment) → anatomy plate (face
+  muscles + skin cross-section, Hebrew labels as a separate vector layer with leader lines) → flowing pages (before you
+  start, steps with photo + "what to check" + "stop if", common mistakes, what to say to the client, adjust table,
+  aftercare, referral, tip, page glossary, sources + professional-review date) → one-page quick card for the treatment
+  room. The paginator fills pages automatically, so every protocol lays out the same way.
+- Template fields added: `glance`, `purpose`, `contra.adapt`, step `check` / `stop` / `photo`, `mistakes`, `say`,
+  `sources`, `reviewed` (null = shown in red as "awaiting professional review").
+- The original logo only (`images/logo-kalmea.png`, from `public/kalmea-wordmark.png`). Text is always live Hebrew,
+  never inside an AI image. Same model, angle and light across a protocol's step photos.
+- Accessibility: body text ≥10pt, small text ≥8.3pt, dark text on cream (contrast ≥4.5:1). Status is shape + word,
+  never colour alone (✓ / ✕ / !).
+- Do not guess clinical numbers (doses, exposure times, concentrations, device settings, pressures, drainage paths).
+  Anything not verified stays "per manufacturer and your training" and the protocol stays `reviewed: null`.
+- Anatomy plates are artistic AI illustrations: label positions follow OpenStax Anatomy & Physiology 2e (ch. 5.1–5.2,
+  11.3) and need a professional check before print.
