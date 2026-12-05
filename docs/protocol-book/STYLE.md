@@ -42,8 +42,13 @@ These rules apply to every protocol in the book (target: 500). Sample: `protocol
   instructions and your certification".
 - Concentrations and times are a range plus "according to the manufacturer". The first treatment always starts at the
   low end.
-- Anything outside a cosmetician's scope in Israel (TCA, retinoic acid, needles beyond what is permitted, lasers) does
-  not get a protocol. At most an explanation with a referral to a doctor.
+- Treatments that are common in cosmetic practice in Israel and fall in a "grey area" (mesotherapy, plasma lesion
+  removal with a doctor's approval, microneedling) get a full protocol, opening with a mandatory **preconditions**
+  block: certification and training, a doctor's approval where needed (plasma: only on a lesion a doctor has diagnosed
+  as benign), sterile single-use needles/cartridges, professional insurance, consent and documentation. (Owner's
+  decision, from field practice.)
+- Genuinely medical treatments do not get a protocol: injecting prescription drugs, fillers, botulinum, medium/deep
+  peels (TCA 35% and above), retinoic acid, destructive lasers. At most an explanation with a referral to a doctor.
 - Pregnancy and breastfeeding: only with explicit support from a source, otherwise "according to the manufacturer and
   with a doctor's approval".
 
