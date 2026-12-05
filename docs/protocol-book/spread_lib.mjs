@@ -64,37 +64,37 @@ export function protocolBlocks(p, { t = tBase, head: headOpt, start: START = 41 
   // Shapes + words, never colour alone (colour-blind safe): ✓ suits / ✕ do not treat / ! treat with adjustment.
   const glance = p.glance ? `<div class="glance">${p.glance.map(([k, v]) => `<div><small>${k}</small><b>${t(v)}</b></div>`).join('')}</div>` : `<div class="tags">${p.tags.map((x) => `<span>${t(x)}</span>`).join('')}</div>`;
   const opener = `<div class="kick">פרוטוקול ${p.number}</div><h1>${p.title}</h1><p class="lead">${t(p.subtitle)}</p>${glance}
-  ${p.prereq ? box('<i class="ic ad">!</i>תנאים מוקדמים: בלי כל אלה לא מטפלים', ul(p.prereq.items, 'ad') + (p.prereq.why ? `<p class="why">${t(p.prereq.why)}</p>` : ''), 'amber') : ''}
-  ${box('מטרה ואיך זה עובד', `<p><b>${t(p.purpose || '')}</b></p><p>${t(p.what.text)}</p><p class="why">${t(p.what.why)}</p>`, 'sage')}
-  ${box('<i class="ic ok">✓</i>למי מתאים', ul(p.suits, 'yes'))}
-  ${p.contra.adapt ? `<div class="cols">${box('<i class="ic no">✕</i>לא מטפלים', ul(p.contra.items, 'no'), 'red')}${box('<i class="ic ad">!</i>מטפלים, אבל בהתאמה', ul(p.contra.adapt, 'ad'), 'amber')}</div>` : box('<i class="ic no">✕</i>לא מטפלים', ul(p.contra.items, 'no'), 'red')}
-  <p class="why">${t(p.contra.why)}</p>`;
+${p.prereq ? box('<i class="ic ad">!</i>תנאים מוקדמים: בלי כל אלה לא מטפלים', ul(p.prereq.items, 'ad') + (p.prereq.why ? `<p class="why">${t(p.prereq.why)}</p>` : ''), 'amber') : ''}
+${box('מטרה ואיך זה עובד', `<p><b>${t(p.purpose || '')}</b></p><p>${t(p.what.text)}</p><p class="why">${t(p.what.why)}</p>`, 'sage')}
+${box('<i class="ic ok">✓</i>למי מתאים', ul(p.suits, 'yes'))}
+${p.contra.adapt ? `<div class="cols">${box('<i class="ic no">✕</i>לא מטפלים', ul(p.contra.items, 'no'), 'red')}${box('<i class="ic ad">!</i>מטפלים, אבל בהתאמה', ul(p.contra.adapt, 'ad'), 'amber')}</div>` : box('<i class="ic no">✕</i>לא מטפלים', ul(p.contra.items, 'no'), 'red')}
+<p class="why">${t(p.contra.why)}</p>`;
   const before = `<div class="cols">${box('ציוד ותכשירים', ul(p.equipment || []))}${box('הכנת המטופלת', (p.prep?.cards || []).map(([a, b]) => `<p><b>${a}:</b> ${t(b)}</p>`).join('') + `<p class="forms">טפסים: ${(p.forms || []).map((f) => `<a class="fl" href="forms.html#${f}">${FORMS[f]?.title || f}</a>`).join(' · ')}</p>`, 'sage')}</div>`;
   const mistakes = p.mistakes ? box('טעויות נפוצות ואיך נמנעים מהן', `<div class="mist">${p.mistakes.map(([a, b]) => `<div><p class="x"><i class="ic no">✕</i>${t(a)}</p><p class="v"><i class="ic ok">✓</i>${t(b)}</p></div>`).join('')}</div>`) : '';
   const say = p.say ? box('מה אומרים ללקוחה', p.say.map(([a, b]) => `<p class="say"><b>${a}</b>${t(b)}</p>`).join(''), 'sage') : '';
   // One-page quick card for the treatment room: print, laminate, tick.
   const quick = `<div class="newpage quick"><h2 class="ph">כרטיס עבודה מהיר · ${p.number} ${p.title}</h2>
-  <p class="sm">לתלות ליד מיטת הטיפול. הפרטים המלאים בעמודים הקודמים.</p>
-  <div class="qgrid"><div>${box('<i class="ic no">✕</i>עוצרים לפני שמתחילים', ul(p.contra.items.map((x) => x.split(':')[0]), 'no'), 'red')}
-  ${box('<i class="ic ok">✓</i>אחרי הטיפול, ללקוחה', ul(p.after.items))}</div>
-  <ol class="qsteps">${p.steps.map((x) => `<li><span class="cb"></span><div><b>${x.title}</b>${x.stop ? `<small><i class="ic no">✕</i>${t(x.stop.split(':')[0])}</small>` : ''}</div></li>`).join('')}</ol></div></div>`;
+<p class="sm">לתלות ליד מיטת הטיפול. הפרטים המלאים בעמודים הקודמים.</p>
+<div class="qgrid"><div>${box('<i class="ic no">✕</i>עוצרים לפני שמתחילים', ul(p.contra.items.map((x) => x.split(':')[0]), 'no'), 'red')}
+${box('<i class="ic ok">✓</i>אחרי הטיפול, ללקוחה', ul(p.after.items))}</div>
+<ol class="qsteps">${p.steps.map((x) => `<li><span class="cb"></span><div><b>${x.title}</b>${x.stop ? `<small><i class="ic no">✕</i>${t(x.stop.split(':')[0])}</small>` : ''}</div></li>`).join('')}</ol></div></div>`;
 
   const platePage = `<h2 class="ph">על מה עובדים: מבנה הפנים והעור</h2>
-  <figure>${plate(muscleFig, { imgW: 470, gap: 27, size: 17 })}<figcaption>שרירי ההבעה. ${muscles.imageNote} פירוט מלא: סעיף 1.5.</figcaption></figure>
-  <figure>${plate(skin, { imgW: 500, gap: 27, size: 17 })}<figcaption>${skin.note}</figcaption></figure>`;
+<figure>${plate(muscleFig, { imgW: 470, gap: 27, size: 17 })}<figcaption>שרירי ההבעה. ${muscles.imageNote} פירוט מלא: סעיף 1.5.</figcaption></figure>
+<figure>${plate(skin, { imgW: 500, gap: 27, size: 17 })}<figcaption>${skin.note}</figcaption></figure>`;
 
   const step = (s, i) => `<div class="st ${s.photo ? 'hasph' : ''} ${i % 2 ? 'pk' : 'sg'}">
-  ${s.photo ? `<img src="${IMG}${s.photo[0]}" alt="${esc(s.photo[1])}">` : ''}
-  <div class="sc"><h4><span class="n">${i + 1}</span>${s.title}</h4><p>${t(s.text)}</p>
-  ${s.check ? `<p class="ck"><i class="ic ok">✓</i><b>בודקים:</b> ${t(s.check)}</p>` : ''}${s.stop ? `<p class="sp"><i class="ic no">✕</i><b>עוצרים אם:</b> ${t(s.stop)}</p>` : ''}</div></div>`;
+${s.photo ? `<img src="${IMG}${s.photo[0]}" alt="${esc(s.photo[1])}">` : ''}
+<div class="sc"><h4><span class="n">${i + 1}</span>${s.title}</h4><p>${t(s.text)}</p>
+${s.check ? `<p class="ck"><i class="ic ok">✓</i><b>בודקים:</b> ${t(s.check)}</p>` : ''}${s.stop ? `<p class="sp"><i class="ic no">✕</i><b>עוצרים אם:</b> ${t(s.stop)}</p>` : ''}</div></div>`;
 
   const LV = { s: 'מחמיר', m: 'רגיל', r: 'פחות מחמיר' };
   const adj = `<table class="adj"><tr><th></th>${['s', 'm', 'r'].map((k) => `<th class="${k}">${LV[k]}</th>`).join('')}</tr>${p.adjust.rows.map(([a, ...v]) => `<tr><td class="p">${t(a)}</td>${v.map((x, i) => `<td class="${'smr'[i]}">${t(x)}</td>`).join('')}</tr>`).join('')}</table>`;
   const closing = [`${box(p.chapter === 25 ? 'התאמה לפי רמת הסיכון' : 'התאמה לפי סוג העור', `<p class="sm">${t(p.adjust.intro)}</p><div class="who">${['s', 'm', 'r'].map((k) => `<p class="${k}"><b>${LV[k]}:</b> ${t(p.adjust.who[k])}</p>`).join('')}</div>${adj}`)}`,
-  `<div class="cols">${box('הנחיות סיום ומעקב', ul(p.after.items) + (p.series ? p.series.cards.map(([a, b]) => `<p><b>${a}:</b> ${t(b)}</p>`).join('') : ''), 'sage')}${box('מתי מפנים לרופא', `<p>${t(p.doctor)}</p>`, 'pink')}</div>`,
-  `${p.tip ? `<div class="tip"><b>טיפ מקצועי.</b> ${t(p.tip)}</div>` : ''}`,
-  `<div class="gl"><h3>מילון הדף</h3><dl>${p.glossary.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl></div>`,
-  `<div class="src"><b>מקורות:</b> ${(p.sources || []).map((x) => (typeof x === 'string' ? x : x.url ? `<a href="${x.url}">${x.title}</a>` : x.title)).join(' · ')}<br><b>בדיקה מקצועית:</b> ${p.reviewed ? p.reviewed : '<span class="pend">ממתין לבדיקה מקצועית. זמנים, עוצמות ולחצים מדויקים: לפי היצרן וההכשרה שלך.</span>'}</div>`].filter((x) => x.trim());
+`<div class="cols">${box('הנחיות סיום ומעקב', ul(p.after.items) + (p.series ? p.series.cards.map(([a, b]) => `<p><b>${a}:</b> ${t(b)}</p>`).join('') : ''), 'sage')}${box('מתי מפנים לרופא', `<p>${t(p.doctor)}</p>`, 'pink')}</div>`,
+`${p.tip ? `<div class="tip"><b>טיפ מקצועי.</b> ${t(p.tip)}</div>` : ''}`,
+`<div class="gl"><h3>מילון הדף</h3><dl>${p.glossary.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl></div>`,
+`<div class="src"><b>מקורות:</b> ${(p.sources || []).map((x) => (typeof x === 'string' ? x : x.url ? `<a href="${x.url}">${x.title}</a>` : x.title)).join(' · ')}<br><b>בדיקה מקצועית:</b> ${p.reviewed ? p.reviewed : '<span class="pend">ממתין לבדיקה מקצועית. זמנים, עוצמות ולחצים מדויקים: לפי היצרן וההכשרה שלך.</span>'}</div>`].filter((x) => x.trim());
   // The face/skin plate belongs to face treatments only (nails, waxing, body get no face plate).
   const planned = PLAN().find((x) => x.number === p.number);
   const facePlate = p.chapter !== 25 && (!planned || (planned.area || []).some((a) => /face|eye|lip|neck/.test(a)));
