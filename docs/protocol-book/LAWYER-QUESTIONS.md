@@ -1,0 +1,18 @@
+# Questions for the lawyer (protocol book)
+
+Collected while building the book. Add to the owner's "שאלות לעורכת דין" doc.
+
+1. Is the e-book "information" under the Israeli Consumer Protection Law, so it is exempt from the 14-day cancellation
+   right? What wording should the sales page carry ("digital product, opens immediately, no cancellation or refund")?
+2. The nail video course: is it a "service" (online course: 14 days, fee 5% or ₪100, whichever is lower) or
+   "information"? Can it be sold with no cancellation if access opens immediately?
+3. EU / UK buyers: the immediate-access waiver checkbox and confirmation email. Exact wording.
+4. Grey-zone treatments in Israel: microneedling, plasma (lesions after a doctor's benign diagnosis; upper eyelid),
+   body RF / cavitation / EMS. Liability for a book that teaches them.
+5. Professional liability and disclaimer for a professional protocol book; does it need professional review sign-off?
+6. Certificate of completion wording (no רישיון / מוכר / רשמי), in Israel and abroad.
+7. Nominative use of brand names (we stay brand-neutral; confirm).
+8. Status of tretinoin and hydroquinone for cosmeticians in Israel (the book excludes them).
+9. Selling abroad: VAT on digital sales from Israel (EU OSS, UK, US), merchant-of-record platform vs own checkout.
+10. GDPR: health-declaration and consent form templates for EU / UK users; minors' consent age per country.
+11. AI-generated images in a commercial book: ownership and protection.
