@@ -1,0 +1,97 @@
+// docs/protocol-book/render.mjs
+//
+// Renders every protocol JSON in protocols/ into a phone-width HTML page (out/<id>.html) and, with --png, a PNG.
+// Layout and rules: STYLE.md. Validation fails loudly on the safety and style rules so 500 protocols stay consistent.
+//
+//   node docs/protocol-book/render.mjs [--png] [id...]
+import { readFileSync, writeFileSync, readdirSync, mkdirSync } from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const DIR = path.dirname(fileURLToPath(import.meta.url));
+const OUT = path.join(DIR, 'out');
+mkdirSync(OUT, { recursive: true });
+const args = process.argv.slice(2);
+const png = args.includes('--png');
+const only = args.filter((a) => !a.startsWith('--'));
+
+const css = readFileSync(path.join(DIR, 'book.css'), 'utf8')
+  .replace('url(../../public/design-fonts/Heebo.ttf)', `url(file://${path.resolve(DIR, '../../public/design-fonts/Heebo.ttf')})`);
+const ill = (f) => readFileSync(path.join(DIR, 'illustrations', f), 'utf8');
+
+// [[term]] -> dotted, explained term
+const t = (s) => String(s).replace(/\[\[(.+?)\]\]/g, '<span class="t">$1</span>');
+const why = (s) => (s ? `<div class="why">${t(s)}</div>` : '');
+const card = (title, body) => `<div class="card"><h2>${title}</h2>${body}</div>`;
+const list = (items, cls = '') => `<div class="${cls}"><ul>${items.map((i) => `<li>${t(i)}</li>`).join('')}</ul></div>`;
+const minis = (cards) => `<div class="grid2">${cards.map(([a, b]) => `<div class="mini"><b>${a}</b>${t(b)}</div>`).join('')}</div>`;
+
+// Safety and style checks (STYLE.md).
+const DEVICE_NUMBERS = /\d+(\.\d+)?\s*(J\/cm|J\b|W\b|mW|kHz|MHz|Hz|nm\b|mm\b|ג׳ול|ג'ול|ואט|מ"מ|מ״מ|מילימטר|הרץ)/;
+function validate(p) {
+  const errs = [];
+  for (const k of ['id', 'number', 'title', 'subtitle', 'what', 'suits', 'contra', 'steps', 'after', 'doctor', 'glossary']) if (!p[k]) errs.push(`missing ${k}`);
+  const text = JSON.stringify(p);
+  if (DEVICE_NUMBERS.test(text)) errs.push('device power/energy/depth number found (STYLE: per manufacturer only)');
+  const strings = [];
+  const walk = (v) => { if (typeof v === 'string') strings.push(v); else if (v && typeof v === 'object') Object.values(v).forEach(walk); };
+  walk(p);
+  const marked = strings.flatMap((s) => [...s.matchAll(/\[\[(.+?)\]\]/g)].map((m) => m[1]));
+  const gl = (p.glossary || []).map(([a]) => a).join(' ');
+  for (const m of marked) {
+    const key = m.replace(/\s*\(.*\)\s*/g, ' ').split(' ').find((w) => w.length > 1);
+    if (key && !gl.includes(key) && !gl.includes(m.match(/\(([^)]+)\)/)?.[1] ?? '@@')) errs.push(`term "${m}" not in page glossary`);
+  }
+  if ((p.glossary || []).length < 3) errs.push('page glossary too short');
+  return errs;
+}
+
+function page(p) {
+  const steps = p.steps.map((s, i) => {
+    const art = s.illustration ? ill(s.illustration) : '';
+    return `<div class="step"><span class="n">${i + 1}</span><div><h3>${s.title}</h3><p>${t(s.text)}</p>${art}${why(s.why)}</div></div>`;
+  }).join('');
+  const body = [
+    `<div class="kick">פרק ${p.chapter} · ${p.chapterTitle} · פרוטוקול ${p.number}</div><h1>${p.title}</h1>`,
+    `<div class="sub">${t(p.subtitle)}</div><div class="tags">${p.tags.map((x) => `<span>${x}</span>`).join('')}</div>`,
+    card('מה זה ולמה זה עובד', `<p>${t(p.what.text)}</p>${why(p.what.why)}`),
+    card('למי זה מתאים', list(p.suits, 'yes')),
+    card('מתי לא לטפל (התוויות נגד)', list(p.contra.items, 'no') + why(p.contra.why)),
+    p.prep ? card('הכנה לפני הטיפול', minis(p.prep.cards) + why(p.prep.why)) : '',
+    p.equipment ? card('ציוד', list(p.equipment)) : '',
+    card('שלבי הטיפול', steps),
+    card('הנחיות ללקוחה אחרי הטיפול', list(p.after.items) + why(p.after.why)),
+    card('מתי לפנות לרופא', `<div class="warn">${t(p.doctor)}</div>`),
+    p.series ? card('סדרה והתקדמות', minis(p.series.cards) + why(p.series.why)) : '',
+    p.tip ? card('טיפ מקצועי', `<p>${t(p.tip)}</p>`) : '',
+    `<div class="gl"><h2>📖 מילון הדף: מה פירוש המונחים</h2><dl>${p.glossary.map(([a, b]) => `<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl></div>`,
+    p.status === 'draft-unverified' ? '<div class="foot">טיוטה לפני אימות מקורות · עוצמות וזמנים מדויקים תמיד לפי היצרן</div>'
+      : '<div class="foot">עוצמות וזמנים מדויקים תמיד לפי היצרן</div>',
+  ].join('');
+  return `<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${p.title}</title><style>${css}</style></head><body>${body}</body></html>`;
+}
+
+const files = readdirSync(path.join(DIR, 'protocols')).filter((f) => f.endsWith('.json')).sort();
+const done = [];
+let bad = 0;
+for (const f of files) {
+  const p = JSON.parse(readFileSync(path.join(DIR, 'protocols', f), 'utf8'));
+  if (only.length && !only.includes(p.id)) continue;
+  const errs = validate(p);
+  if (errs.length) { bad++; console.error(`✗ ${p.id}: ${errs.join('; ')}`); continue; }
+  writeFileSync(path.join(OUT, `${p.id}.html`), page(p));
+  done.push(p.id);
+}
+console.log(`rendered ${done.length} protocol(s)${bad ? `, ${bad} failed validation` : ''}`);
+if (png && done.length) {
+  const { chromium } = (await import('node:module')).createRequire(import.meta.url)('playwright');
+  const b = await chromium.launch();
+  const pg = await b.newPage({ viewport: { width: 390, height: 800 }, deviceScaleFactor: 2 });
+  for (const id of done) {
+    await pg.goto(`file://${path.join(OUT, `${id}.html`)}`);
+    await pg.waitForTimeout(250);
+    await pg.screenshot({ path: path.join(OUT, `${id}.png`), fullPage: true });
+  }
+  await b.close();
+}
+if (bad) process.exit(1);

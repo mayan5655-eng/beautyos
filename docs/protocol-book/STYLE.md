@@ -1,0 +1,53 @@
+# Protocol Book: writing rules (approved by the owner)
+
+These rules apply to every protocol in the book (target: 500). Sample: `protocols/11-04-mandelic.json`.
+
+## Language: plain first, the term after
+- Write the plain explanation first, then the professional term in parentheses, or "(in the profession this is called X)".
+  Example: "a dark mark left after irritation of the skin (in the profession this is called PIH)".
+- Every professional term gets a plain explanation the first time it appears on the page. A beginner cosmetician has to
+  understand the page in a single reading.
+- Explained terms are marked `[[term]]` in the JSON and render with a dotted underline. In the digital book, tapping one
+  opens the explanation.
+- Every protocol ends with a "page glossary" (`glossary`) covering every professional term that appears on it. The full
+  glossary of about 150 terms sits at the end of the book.
+- Product copy is in Hebrew. Short sentences. Feminine address to the cosmetician, matching the prototype.
+
+## A "why" next to every rule
+- Every rule or instruction that is not self-evident gets a `why` box: why it is done, or what happens if it isn't.
+
+## Fixed structure for every protocol
+1. Title, subtitle in plain words, tags (depth, time, suitable skin types, series)
+2. What it is and why it works
+3. Who it suits
+4. When not to treat (contraindications), with a "why"
+5. Preparation before the treatment
+6. Equipment
+7. Treatment steps (numbered), with illustrations inside the relevant steps
+8. Instructions for the client afterwards + what to expect
+9. When to refer to a doctor
+10. Series and progression + mandatory documentation
+11. Professional tip
+12. Page glossary
+
+## Illustrations
+- One unified style: brand colors (green #1F3A30, pink #E9A9A1, sage #DCE4D5, cream #FBF8F1). Clean line-art face with
+  closed eyes and a headband. Files in `illustrations/`.
+- An illustration sits inside the step it explains, not in a separate appendix.
+- No photos of real people unless she photographed them herself with consent. No AI-made before/after photos.
+
+## Professional safety
+- Equipment: never state a power, energy, frequency or depth number. Always write "according to the manufacturer's
+  instructions and your certification".
+- Concentrations and times are a range plus "according to the manufacturer". The first treatment always starts at the
+  low end.
+- Anything outside a cosmetician's scope in Israel (TCA, retinoic acid, needles beyond what is permitted, lasers) does
+  not get a protocol. At most an explanation with a referral to a doctor.
+- Pregnancy and breastfeeding: only with explicit support from a source, otherwise "according to the manufacturer and
+  with a doctor's approval".
+
+## Copyright
+- Brand protocols and articles are research only. We take facts (ranges, order, contraindications), never wording,
+  tables, images or layout.
+- Brand-neutral: ingredient names, not product names.
+- Every fact rests on a source that was actually opened. The source list sits at the end of the chapter.
