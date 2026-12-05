@@ -1,0 +1,147 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta name="robots" content="noindex,nofollow"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon.png"><meta name="theme-color" content="#1F3A30"><script>(function(){var ok=false;try{ok=localStorage.getItem('pb-unlock')==="13kisqe"}catch(e){}
+if(!ok&&!/(^|\/)(index\.html)?$/.test(location.pathname))location.replace('index.html');
+if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js');})()</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>מסכת חימר לפי אזורים</title><style>
+@font-face{font-family:Heebo;src:url(Heebo.ttf);font-weight:100 900}
+:root{--g:#1F3A30;--p:#E9A9A1;--pe:#FBEDE9;--s:#DCE4D5;--c:#FBF8F1;--r:#C0574B}
+*{box-sizing:border-box;margin:0}
+body{font-family:Heebo,sans-serif;background:var(--c);color:var(--g);max-width:480px;margin:0 auto;padding:22px 16px 28px}
+.kick{font-size:11px;letter-spacing:.12em;color:#7a8f84;font-weight:600}
+h1{font-size:22px;font-weight:800;margin:4px 0 2px}
+.sub{font-size:13px;color:#4a6157;margin-bottom:16px}
+.card{background:#fff;border-radius:18px;padding:14px 14px 12px;margin-bottom:14px;box-shadow:0 1px 0 rgba(31,58,48,.06),0 6px 18px rgba(31,58,48,.06)}
+.card h2{font-size:15px;font-weight:700;display:flex;gap:8px;align-items:center;margin-bottom:8px}
+.n{width:22px;height:22px;border-radius:50%;background:var(--g);color:#fff;font-size:12px;display:grid;place-items:center;flex:none}
+svg{display:block;width:100%;height:auto}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;margin-top:6px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-inline-end:5px;vertical-align:-1px}
+.scale{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:4px}
+.sw{border-radius:12px;padding:8px 6px 7px;text-align:center;font-size:11.5px;line-height:1.3}
+.sw b{display:block;font-size:12.5px}
+.sw .face{height:34px;border-radius:50%/60%;margin:0 auto 6px;width:34px;border:1.5px solid rgba(31,58,48,.25)}
+.tag{display:inline-block;margin-top:5px;font-size:10.5px;font-weight:700;padding:2px 7px;border-radius:99px}
+.note{font-size:11px;color:#6b7f75;margin-top:8px}
+
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 16px}.tags span{font-size:11.5px;font-weight:600;background:#fff;border:1px solid #DCE4D5;border-radius:99px;padding:3px 10px}
+p,li{font-size:13.5px;line-height:1.6}
+ul{padding-inline-start:18px;margin:0}li{margin-bottom:3px}
+.why{background:#F4F7F1;border-radius:12px;padding:8px 11px;font-size:12.5px;line-height:1.55;margin-top:8px}
+.why b{color:#1F3A30}
+.no li::marker{color:#C0574B}.yes li::marker{color:#1F3A30}
+.step{display:flex;gap:10px;align-items:flex-start;margin-bottom:12px}.step:last-child{margin-bottom:0}
+.step h3{font-size:14px;font-weight:700;margin-bottom:2px}
+.warn{background:#FBEDE9;border-right:4px solid #C0574B;border-radius:10px;padding:9px 11px;font-size:13px;line-height:1.55}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px}.mini{background:#F4F7F1;border-radius:12px;padding:8px 10px;font-size:12.5px;line-height:1.45}.mini b{display:block;font-size:13px}
+.foot{font-size:11px;color:#6b7f75;text-align:center;margin-top:6px}
+.gl{background:#FFFDF8;border:1.5px dashed #C9D4C1;border-radius:16px;padding:12px 14px;margin-bottom:14px}
+.gl h2{font-size:14px;margin-bottom:6px}.gl dl{margin:0}.gl dt{font-weight:700;font-size:13px;margin-top:7px}
+.gl dd{margin:0;font-size:12.5px;line-height:1.5;color:#3d5449}
+.t{border-bottom:1.5px dotted #8FA597}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 16px}.tags span{font-size:11.5px;font-weight:600;background:#fff;border:1px solid #DCE4D5;border-radius:99px;padding:3px 10px}
+p,li{font-size:13.5px;line-height:1.6}
+ul{padding-inline-start:18px;margin:0}li{margin-bottom:3px}
+.why{background:#F4F7F1;border-radius:12px;padding:8px 11px;font-size:12.5px;line-height:1.55;margin-top:8px}
+.why b{color:#1F3A30}
+.no li::marker{color:#C0574B}.yes li::marker{color:#1F3A30}
+.step{display:flex;gap:10px;align-items:flex-start;margin-bottom:12px}.step:last-child{margin-bottom:0}
+.step h3{font-size:14px;font-weight:700;margin-bottom:2px}
+.warn{background:#FBEDE9;border-right:4px solid #C0574B;border-radius:10px;padding:9px 11px;font-size:13px;line-height:1.55}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px}.mini{background:#F4F7F1;border-radius:12px;padding:8px 10px;font-size:12.5px;line-height:1.45}.mini b{display:block;font-size:13px}
+.foot{font-size:11px;color:#6b7f75;text-align:center;margin-top:6px}
+.gl{background:#FFFDF8;border:1.5px dashed #C9D4C1;border-radius:16px;padding:12px 14px;margin-bottom:14px}
+.gl h2{font-size:14px;margin-bottom:6px}.gl dl{margin:0}.gl dt{font-weight:700;font-size:13px;margin-top:7px}
+.gl dd{margin:0;font-size:12.5px;line-height:1.5;color:#3d5449}
+.t{border-bottom:1.5px dotted #8FA597}
+.adj{display:grid;gap:8px}
+.lv{border-radius:14px;padding:10px 12px}
+.lv h4{font-size:13.5px;font-weight:800;margin:0 0 2px;display:flex;align-items:center;gap:6px}
+.lv .who{font-size:12px;color:#4a6157;margin-bottom:5px}
+.lv ul{padding-inline-start:16px}.lv li{font-size:12.8px;margin-bottom:2px}
+.lv.s{background:#FBEDE9;border:1.5px solid #E9A9A1}.lv.m{background:#F4F7F1;border:1.5px solid #DCE4D5}.lv.r{background:#EEF2EA;border:1.5px solid #B9C8B0}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block}
+.grp{display:grid;gap:6px;margin:6px 0 10px}
+.grp div{border-radius:12px;padding:7px 10px;font-size:12.3px;line-height:1.45}
+.grp b{font-size:12.8px}
+.grp .s{background:#FBEDE9;border:1.5px solid #E9A9A1}.grp .m{background:#F4F7F1;border:1.5px solid #DCE4D5}.grp .r{background:#EEF2EA;border:1.5px solid #B9C8B0}
+table.adj{width:100%;border-collapse:separate;border-spacing:3px;table-layout:fixed;margin-top:4px}
+table.adj th{font-size:11.5px;font-weight:800;padding:6px 3px;border-radius:8px;color:#fff}
+table.adj th.p{background:none;color:#1F3A30;text-align:right;width:23%}
+table.adj th.s{background:#C0574B}table.adj th.m{background:#8FA597}table.adj th.r{background:#1F3A30}
+table.adj td{font-size:11.6px;line-height:1.35;padding:6px 4px;border-radius:8px;vertical-align:top;text-align:center}
+table.adj td.p{font-weight:700;text-align:right;background:#FBF8F1}
+table.adj td.s{background:#FBEDE9}table.adj td.m{background:#F4F7F1}table.adj td.r{background:#EEF2EA}
+.fitz{display:flex;gap:4px;margin:4px 0 2px}.fitz span{flex:1;height:22px;border-radius:6px;font-size:10.5px;font-weight:700;display:grid;place-items:center;color:#1F3A30}
+.fitzl{display:flex;justify-content:space-between;font-size:10.5px;color:#4a6157;margin-bottom:8px}
+/* photos inside steps (owner-supplied images/) */
+figure.ph{margin:8px 0 2px}figure.ph img{display:block;width:100%;border-radius:14px;aspect-ratio:6/7;object-fit:cover}
+figure.ph figcaption,figure.anat figcaption{font-size:11.5px;color:#5d7268;margin-top:4px;line-height:1.45}
+/* labelled anatomy figure */
+figure.anat{margin:0 0 14px}.pins{position:relative;border-radius:18px;overflow:hidden}.pins img{display:block;width:100%}
+.pin{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:var(--g);color:#fff;font-size:11.5px;font-weight:800;display:grid;place-items:center;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.3)}
+.pin.s{position:static;transform:none;flex:none;margin-top:2px}
+.mks{display:grid;gap:10px}.mk{display:flex;gap:9px;align-items:flex-start;border-top:1px dashed #E3E9DE;padding-top:9px}.mk:first-child{border-top:0;padding-top:0}
+.mk small{color:#7a8f84;font-size:11px}.mk p{font-size:12.8px;line-height:1.5;margin-top:2px}.mk p.mt{background:#F4F7F1;border-radius:9px;padding:4px 8px;margin-top:4px}
+.fbar{position:sticky;top:0;z-index:5;background:var(--c);padding:10px 0 8px;border-bottom:1px solid #E3E9DE;margin-bottom:12px}
+.brand{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.brand input[type=text]{flex:1;min-width:120px;font:inherit;font-size:13px;padding:7px 10px;border:1px solid #CBD6C4;border-radius:10px;background:#fff}
+.btn{font:inherit;font-size:12.5px;font-weight:700;padding:7px 12px;border-radius:99px;border:1.5px solid #1F3A30;background:#fff;color:#1F3A30;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.p{background:#1F3A30;color:#fff}
+.hub a.fl{display:flex;justify-content:space-between;gap:10px;align-items:center;background:#fff;border-radius:14px;padding:11px 13px;margin-bottom:8px;text-decoration:none;color:#1F3A30;box-shadow:0 1px 0 rgba(31,58,48,.06),0 4px 12px rgba(31,58,48,.05)}
+.fl b{font-size:14px}.fl small{display:block;font-size:11.5px;color:#5d7268}.fl .who{font-size:11px;font-weight:700;border-radius:99px;padding:2px 8px;background:#F4F7F1;white-space:nowrap}
+.form{background:#fff;border-radius:18px;padding:16px 16px 18px;margin-bottom:18px}
+.fhead{display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:2px solid #1F3A30;padding-bottom:10px;margin-bottom:10px}
+.fhead img{max-height:52px;max-width:150px;object-fit:contain}
+.fhead .biz{font-size:12px;color:#4a6157;text-align:left}
+.form h2{font-size:18px;margin:4px 0}
+.fmeta{font-size:11.5px;color:#5d7268;margin-bottom:8px}
+.fq{padding:8px 0;border-bottom:1px dashed #DCE4D5;font-size:13.5px;line-height:1.5}
+.fsec{font-size:13px;font-weight:800;margin:14px 0 2px;color:#1F3A30;background:#F4F7F1;border-radius:8px;padding:4px 8px}
+.opts{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:4px;font-size:12.5px}
+.opts span::before{content:"";display:inline-block;width:12px;height:12px;border:1.5px solid #1F3A30;border-radius:3px;margin-inline-end:5px;vertical-align:-2px}
+.line{border-bottom:1px solid #1F3A30;height:22px;margin-top:4px}.lines .line{height:24px}
+.guide{display:none;margin-top:5px;font-size:12px;background:#FBEDE9;border-right:3px solid #C0574B;border-radius:6px;padding:4px 8px}
+body.showguide .guide{display:block}
+.sign{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px;font-size:12px}
+.sign div{border-top:1px solid #1F3A30;padding-top:3px}
+.flink{display:inline-flex;align-items:center;gap:4px;font-weight:700;color:#1F3A30;background:#F4F7F1;border:1.5px solid #B9C8B0;border-radius:99px;padding:1px 9px;text-decoration:none;font-size:12.5px;white-space:nowrap}
+.flink::before{content:"📄"}
+.formsbox{display:flex;flex-wrap:wrap;gap:6px}
+@media print{body{background:#fff;width:auto;padding:0}.fbar,.hub,.noprint{display:none!important}.form{page-break-after:always;box-shadow:none;border-radius:0;padding:0}.guide{display:none!important}}
+</style><style>.pbnav{position:sticky;top:0;z-index:50;display:flex;gap:6px;overflow-x:auto;background:#1F3A30;padding:8px 10px;margin:-22px -16px 14px;scrollbar-width:none}
+.pbnav a{flex:none;color:#fff;text-decoration:none;font:600 14px Heebo,sans-serif;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.12)}.pbnav a.on{background:#E9A9A1;color:#1F3A30}
+.bar,.box{top:50px}#res{scroll-margin-top:120px}@media print{.pbnav{display:none}}</style></head><body><nav class="pbnav" aria-label="ניווט"><a href="index.html">חיפוש</a><a href="finder.html">מצאי פרוטוקול</a><a href="moments.html">מה עושים כשזה קורה</a><a href="forms.html">טפסים</a><a href="handouts.html">דפים ללקוחה</a></nav><div class="kick">פרק 3 · טיפולי פנים קלאסיים · פרוטוקול 3.13</div><h1>מסכת חימר לפי אזורים</h1><div class="sub">חימר רק על האזורים השמניים (בדרך כלל אזור T), ומסכת לחות על הלחיים. מנקה שומן בלי לייבש את מה שלא צריך.</div><div class="tags"><span>עומק: שטח העור בלבד</span><span><span dir="ltr" style="unicode-bidi:isolate">15–20</span> דקות</span><span>עור שמני ומעורב</span><span>בתוך טיפול</span></div><div class="card"><h2>מה זה ולמה זה עובד</h2><p><span class="t">חימר</span> סופג שומן ולכלוך מפני העור. בעור מעורב הוא מתאים ל<span class="t">אזור T</span> אבל מייבש את הלחיים. לכן עושים <span class="t">מסכה לפי אזורים</span>: חימר רק איפה שהמיפוי הראה שומן וסתימות, ומסכת לחות או קרם על שאר הפנים.</p><div class="why"><b>למה זה עובד:</b> לכל אזור בפנים יש כמות אחרת של בלוטות שומן. מסכה אחת לכל הפנים פוגעת בצד אחד: או שלא מנקה מספיק את המרכז, או שמייבשת את הצדדים. חלוקה לפי אזורים פותרת את זה.</div></div><div class="card"><h2>למי זה מתאים</h2><div class="yes"><ul><li>עור מעורב: שמני במרכז ויבש או רגיל בצדדים</li><li>עור שמני עם נקבוביות בולטות</li><li>אחרי הוצאות, כשהעור רגוע (אחרי 3.11)</li><li>עור כהה (<span class="t">פיצפטריק</span> IV–VI) והריון</li></ul></div></div><div class="card"><h2>מתי לא לטפל (התוויות נגד)</h2><div class="no"><ul><li>פצע הרפס פעיל (פצע קור בשפה): דוחים עד שנרפא לגמרי</li><li>זיהום בעור, פצע פתוח או פריחה שלא ברור מה היא: לא מטפלים ומפנים לרופא</li><li>שומה או נקודה שהשתנתה בצורה, בצבע או בגודל: לא נוגעים בה ומפנים לרופא</li><li>אלרגיה ידועה לרכיב במסכה: בוחרים מסכה אחרת</li><li>עור יבש מאוד, רגיש או <span class="t">רוזציאה</span>: לא חימר. מסכה מרגיעה או לחות במקום (3.12, 3.15)</li></ul></div><h3 style="margin-top:8px">מטפלים, אבל בהתאמה</h3><div class=""><ul><li>אקנה דלקתית: מורחים בעדינות בלי לשפשף, ולא מעל פצעונים פתוחים</li><li>כדורי <span class="t">איזוטרטינואין</span> (רואקוטן): לא חימר, כי העור כבר יבש מאוד</li></ul></div><div class="why"><b>למה:</b> חימר סופג שומן, גם את השומנים שמגינים על העור. בעור יבש או רגיש הוא מייבש, מותח ומגרה.</div></div><div class="card"><h2>התאמה לפי סוג העור: מחמיר או פחות מחמיר</h2><p>קובעים קבוצה לפי <span class="t">סולם פיצפטריק</span> ולפי <a class="flink" href="forms.html#skin-assessment">טופס אבחון עור</a>. כשיש ספק, עובדים לפי העמודה המחמירה.</p><div class="fitz"><span style="background:#F7E3D6">I</span><span style="background:#EFCFB8">II</span><span style="background:#DDB08F">III</span><span style="background:#B98461;color:#fff">IV</span><span style="background:#8A5A3C;color:#fff">V</span><span style="background:#4E3326;color:#fff">VI</span></div>
+<div class="fitzl"><span>עור בהיר, נשרף מהר</span><span>עור כהה, נוטה לכתמים אחרי טיפול</span></div>
+<div class="grp"><div class="s"><b>מחמיר:</b> עור מעורב עם לחיים יבשות או רגישות קלה, עור כהה שנוטה לכתמים, הריון והנקה.</div><div class="m"><b>רגיל:</b> עור מעורב רגיל.</div><div class="r"><b>פחות מחמיר:</b> עור שמני מאוד בכל הפנים.</div></div><table class="adj"><tr><th class="p"></th><th class="s">מחמיר</th><th class="m">רגיל</th><th class="r">פחות מחמיר</th></tr><tr><td class="p">איפה חימר</td><td class="s">רק על הנקודות השמניות (אף, סנטר)</td><td class="m">אזור T</td><td class="r">כל האזורים השמניים, גם לחיים אם שמניות</td></tr><tr><td class="p">סוג חימר</td><td class="s">עדין (כמו קאולין)</td><td class="m">לפי סוג העור</td><td class="r">לפי סוג העור</td></tr><tr><td class="p">זמן</td><td class="s">קצה נמוך לפי היצרן</td><td class="m">לפי היצרן</td><td class="r">לפי היצרן</td></tr><tr><td class="p">שאר הפנים</td><td class="s">מסכת לחות או מרגיעה</td><td class="m">מסכת לחות</td><td class="r">לפי הצורך</td></tr><tr><td class="p">טיפול ראשון</td><td class="s">קצה נמוך</td><td class="m">קצה נמוך</td><td class="r">קצה נמוך</td></tr></table><div class="why"><b>למה קצה נמוך:</b> עור שמתייבש מדי מגיב לפעמים בייצור שומן חזק יותר בימים שאחרי, וגם מאדים ומתקלף.</div></div><div class="card"><h2>הכנה לפני הטיפול</h2><div class="grid2"><div class="mini"><b>מיפוי</b>מהמיפוי בתחילת הטיפול (3.3 או 3.4) יודעים איפה שמני ואיפה יבש.</div><div class="mini"><b>מוצרים</b>שתי מסכות מוכנות ושני מכחולים נפרדים.</div></div><div class="why"><b>למה שני מכחולים:</b> מכחול אחד מערבב את המסכות על הפנים ומעביר חימר לאזור היבש.</div></div><div class="card"><h2>ציוד</h2><div class=""><ul><li>מסכת חימר לפי סוג העור</li><li>מסכת לחות או מרגיעה לאזורים היבשים</li><li>שני מכחולי מסכה נקיים</li><li>פדים לחים לעיניים</li><li>ספוגים ומים פושרים להסרה</li><li>טונר וקרם לחות קל</li></ul></div></div><div class="card"><h2>הטפסים לטיפול הזה</h2><div class="formsbox"><a class="flink" href="forms.html#general">הצהרת בריאות כללית</a><a class="flink" href="forms.html#treatment-consent">הסכמה לטיפול</a><a class="flink" href="forms.html#skin-assessment">טופס אבחון עור</a></div><div class="why"><b>איך:</b> לוחצים על טופס, מוסיפים פעם אחת את הלוגו ושם העסק שלך, ומדפיסים או שולחים ללקוחה.</div></div><div class="card"><h2>שלבי הטיפול</h2><div class="step"><span class="n">1</span><div><h3>שיחה, טפסים ואבחון</h3><p>הלקוחה ממלאת <a class="flink" href="forms.html#general">הצהרת בריאות כללית</a> וחותמת על <a class="flink" href="forms.html#treatment-consent">הסכמה לטיפול</a>. בטיפול ראשון ממלאים יחד את <a class="flink" href="forms.html#skin-assessment">טופס אבחון עור</a>. שואלים: איפה העור שלך שמני במהלך היום? איפה הוא מתוח?</p><div class="why"><b>למה:</b> רוב התקלות קורות כי לא שאלו. תרופות, הריון ורגישויות משתנים, ולכן שואלים בכל ביקור ולא רק בפעם הראשונה.</div></div></div><div class="step"><span class="n">2</span><div><h3>סימון האזורים</h3><p>לפי המיפוי ולפי מה שהלקוחה אמרה, מחליטות איפה חימר ואיפה לחות. בדרך כלל: מצח, אף וסנטר חימר, לחיים לחות.</p><svg viewBox="0 0 340 266"><defs><radialGradient id="sk" cx="50%" cy="38%" r="65%"><stop offset="0" stop-color="#FCF1EC"/><stop offset="1" stop-color="#F3DCD2"/></radialGradient><marker id="ar" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1F3A30"/></marker></defs>
+<path d="M108 64 C104 26 140 8 170 8 C200 8 236 26 232 64 Z" fill="#2E4A3F"/>
+<path d="M170 22 C216 22 240 54 240 104 C240 136 234 158 224 176 C210 202 191 220 170 222 C149 220 130 202 116 176 C106 158 100 136 100 104 C100 54 124 22 170 22Z" fill="url(#sk)" stroke="#2B4A3E" stroke-width="1.4"/>
+<path d="M102 106 C92 100 88 120 93 132 C96 140 104 141 107 134" fill="url(#sk)" stroke="#2B4A3E" stroke-width="1.2"/>
+<path d="M238 106 C248 100 252 120 247 132 C244 140 236 141 233 134" fill="url(#sk)" stroke="#2B4A3E" stroke-width="1.2"/>
+<path d="M104 62 C120 24 220 24 236 62 L234 76 C214 46 126 46 106 76 Z" fill="#DCE4D5" stroke="#2B4A3E" stroke-width="1.2"/>
+<path d="M146 216 C147 230 145 242 141 254 M194 216 C193 230 195 242 199 254" fill="none" stroke="#2B4A3E" stroke-width="1.3"/>
+<path d="M141 254 C122 258 100 260 76 262 M199 254 C218 258 240 260 264 262" fill="none" stroke="#2B4A3E" stroke-width="1.3"/>
+<g fill="none" stroke="#2B4A3E" stroke-linecap="round">
+<path d="M126 97 C136 90 150 90 160 94" stroke-width="2.4"/><path d="M180 94 C190 90 204 90 214 97" stroke-width="2.4"/>
+<path d="M131 113 C139 119 151 119 159 113" stroke-width="1.4"/><path d="M181 113 C189 119 201 119 209 113" stroke-width="1.4"/>
+<path d="M134 116 l-2 4 M140 118 l-1 4 M146 119 v4 M152 118 l1 4 M188 118 l-1 4 M194 119 v4 M200 118 l1 4 M206 116 l2 4" stroke-width=".9"/>
+<path d="M165 112 C164 126 160 140 156 146" stroke-width="1.2"/>
+<path d="M156 146 C155 153 163 155 170 153 C177 155 185 153 184 146" stroke-width="1.2"/>
+<path d="M162 150 q3 -2 5 0 M173 150 q3 -2 5 0" stroke-width="1"/>
+</g>
+<path d="M150 180 C158 174 165 174 170 177 C175 174 182 174 190 180 C182 183 176 184 170 184 C164 184 158 183 150 180Z" fill="#D99A90" stroke="#2B4A3E" stroke-width="1"/>
+<path d="M151 181 C159 192 181 192 189 181 C181 184 159 184 151 181Z" fill="#E3ACA3" stroke="#2B4A3E" stroke-width="1"/>
+
+<path d="M114 84 C140 64 200 64 226 84 L224 92 C200 78 140 78 116 92Z" fill="#1F3A30" opacity=".16"/>
+<path d="M164 100 L156 146 h28 L176 100Z" fill="#1F3A30" opacity=".12"/>
+<ellipse cx="170" cy="204" rx="24" ry="10" fill="#1F3A30" opacity=".12"/>
+<ellipse cx="128" cy="150" rx="20" ry="18" fill="#E9A9A1" opacity=".5"/><ellipse cx="212" cy="150" rx="20" ry="18" fill="#E9A9A1" opacity=".5"/>
+<rect x="146" y="228" width="48" height="22" rx="8" fill="#E9A9A1" opacity=".4"/>
+<g fill="none" stroke="#1F3A30" stroke-width="1.8" stroke-linecap="round" marker-end="url(#ar)">
+<path d="M206 82 Q170 70 134 82"/><path d="M170 112 L170 140"/><path d="M190 204 Q170 212 150 204"/>
+<path d="M232 136 Q216 160 204 160"/><path d="M108 136 Q124 160 136 160"/></g>
+<g font-family="Heebo" font-weight="800" font-size="12" fill="#fff" text-anchor="middle">
+<circle cx="170" cy="66" r="11" fill="#1F3A30"/><text x="170" y="70">1</text>
+<circle cx="194" cy="126" r="11" fill="#1F3A30"/><text x="194" y="130">2</text>
+<circle cx="170" cy="230" r="0"/>
+<circle cx="214" cy="204" r="11" fill="#1F3A30"/><text x="214" y="208">3</text>
+<circle cx="252" cy="128" r="11" fill="#C0574B"/><text x="252" y="132">4</text>
+<circle cx="88" cy="128" r="11" fill="#C0574B"/><text x="88" y="132">4</text>
+<circle cx="170" cy="240" r="11" fill="#C0574B"/><text x="170" y="244">5</text></g></svg><div class="why"><b>למה לשאול אותה:</b> אחרי ניקוי כל העור נראה דומה. היא יודעת איפה הוא מבריק בצהריים.</div></div></div><div class="step"><span class="n">3</span><div><h3>מריחת חימר</h3><p>במכחול נפרד, שכבה דקה ואחידה רק על האזורים השמניים. רחוק מהעיניים ומהשפתיים.</p><div class="why"><b>למה דקה:</b> שכבה עבה של חימר לא סופגת יותר, רק מתייבשת לאט ומושכת לחות מהעור.</div></div></div><div class="step"><span class="n">4</span><div><h3>מריחת מסכת לחות</h3><p>במכחול השני, על הלחיים ועל כל אזור שלא קיבל חימר. הגבול בין המסכות נקי.</p><div class="why"><b>למה גבול נקי:</b> חימר שנמרח על הלחי בטעות מייבש אותה.</div></div></div><div class="step"><span class="n">5</span><div><h3>המתנה ומעקב</h3><p>טיימר לפי היצרן. בודקות את החימר: מסירים לפני שהלקוחה מרגישה מתיחה חזקה. בזמן הזה אפשר לעסות ידיים (3.24).</p><div class="why"><b>למה לפני מתיחה חזקה:</b> מתיחה היא סימן שהחימר כבר מושך מהעור יותר משומן.</div></div></div><div class="step"><span class="n">6</span><div><h3>הסרה</h3><p>מרטיבות את החימר בספוג לח ומחכות רגע שיתרכך, ואז מסירות בתנועות רכות. אחר כך מסירות את מסכת הלחות ומורחות טונר.</p><div class="why"><b>למה להרטיב קודם:</b> חימר יבש שמגרדים מהעור משפשף אותו כמו פילינג.</div></div></div><div class="step"><span class="n">7</span><div><h3>סיום</h3><p>קרם לחות קל על אזור T ועשיר יותר על הלחיים, וקרם הגנה (3.22).</p><div class="why"><b>למה לחות גם לאזור השמני:</b> עור שמני יכול להיות חסר מים. בלי לחות הוא מייצר עוד שומן.</div></div></div></div><div class="card"><h2>הנחיות ללקוחה אחרי הטיפול</h2><div class=""><ul><li>לבית: מסכת חימר לפי אזורים פעם בשבוע, רק על האזורים השמניים</li><li>קרם לחות קל גם על אזור T</li><li>קרם הגנה בלי שמן כל בוקר</li></ul></div><div class="why"><b>למה פעם בשבוע:</b> שימוש תכוף בחימר מייבש ומגרה, גם בעור שמני.</div></div><div class="card"><h2>מתי לפנות לרופא</h2><div class="warn">מפנים לרופא אם: אקנה דלקתית מפושטת, <span class="t">ציסטות</span> או צלקות. פריחה או צריבה שלא חולפות תוך 48 שעות. שומה או נקודה שהשתנתה.</div></div><div class="card"><h2>סדרה והתקדמות</h2><div class="grid2"><div class="mini"><b>תדירות</b>בכל טיפול ניקוי לעור מעורב או שמני.</div><div class="mini"><b>תיעוד חובה</b>אילו אזורים קיבלו חימר, איזה חימר, זמן, ואיך העור הגיב.</div></div><div class="why"><b>למה לרשום אזורים:</b> בעונות שונות העור משתנה, והחלוקה משתנה איתו.</div></div><div class="card"><h2>טיפ מקצועי</h2><p>צלמי (בהסכמה) או שרטטי לעצמך את חלוקת האזורים בטופס. בטיפול הבא תראי מיד אם הלחיים הפכו ליבשות יותר בחורף ואם צריך לצמצם את החימר.</p></div><div class="gl"><h2>מילון הדף: מה פירוש המונחים</h2><dl><dt>חימר</dt><dd>אדמה עדינה (כמו קאולין או בנטוניט) שסופגת שומן ולכלוך מפני העור. יכולה לייבש אם משאירים יותר מדי.</dd><dt>אזור T</dt><dd>המצח, האף והסנטר. שם יש הכי הרבה בלוטות שומן, ולכן הוא שמני יותר משאר הפנים.</dd><dt>מסכה לפי אזורים</dt><dd>מריחת שתי מסכות או יותר בבת אחת, כל אחת על האזור שצריך אותה. למשל חימר על אזור T ומסכת לחות על הלחיים.</dd><dt>פיצפטריק (סולם פיצפטריק)</dt><dd>סולם של 6 סוגי עור לפי הגוון ולפי איך העור מגיב לשמש. I הכי בהיר ונשרף מהר, VI הכי כהה ונשרף לעיתים רחוקות.</dd><dt>רוזציאה</dt><dd>מצב עור כרוני של אדמומיות בלחיים ובאף, נימים נראים ולפעמים פצעונים. העור מגיב חזק לחום ולגירוי.</dd><dt>איזוטרטינואין (רואקוטן)</dt><dd>תרופת מרשם חזקה לאקנה. העור נעשה דק, יבש ונפצע בקלות, גם חודשים אחרי שמפסיקים.</dd><dt>ציסטות</dt><dd>גושים כואבים ועמוקים מתחת לעור באקנה קשה. לא לוחצים עליהן. זה לטיפול רופא עור.</dd></dl></div><div class="foot">טיוטה לפני אימות מקורות · עוצמות וזמנים מדויקים תמיד לפי היצרן</div></body></html>

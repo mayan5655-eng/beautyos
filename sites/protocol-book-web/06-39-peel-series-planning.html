@@ -1,0 +1,118 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta name="robots" content="noindex,nofollow"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon.png"><meta name="theme-color" content="#1F3A30"><script>(function(){var ok=false;try{ok=localStorage.getItem('pb-unlock')==="13kisqe"}catch(e){}
+if(!ok&&!/(^|\/)(index\.html)?$/.test(location.pathname))location.replace('index.html');
+if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js');})()</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>תכנון סדרת פילינג (שישה טיפולים)</title><style>
+@font-face{font-family:Heebo;src:url(Heebo.ttf);font-weight:100 900}
+:root{--g:#1F3A30;--p:#E9A9A1;--pe:#FBEDE9;--s:#DCE4D5;--c:#FBF8F1;--r:#C0574B}
+*{box-sizing:border-box;margin:0}
+body{font-family:Heebo,sans-serif;background:var(--c);color:var(--g);max-width:480px;margin:0 auto;padding:22px 16px 28px}
+.kick{font-size:11px;letter-spacing:.12em;color:#7a8f84;font-weight:600}
+h1{font-size:22px;font-weight:800;margin:4px 0 2px}
+.sub{font-size:13px;color:#4a6157;margin-bottom:16px}
+.card{background:#fff;border-radius:18px;padding:14px 14px 12px;margin-bottom:14px;box-shadow:0 1px 0 rgba(31,58,48,.06),0 6px 18px rgba(31,58,48,.06)}
+.card h2{font-size:15px;font-weight:700;display:flex;gap:8px;align-items:center;margin-bottom:8px}
+.n{width:22px;height:22px;border-radius:50%;background:var(--g);color:#fff;font-size:12px;display:grid;place-items:center;flex:none}
+svg{display:block;width:100%;height:auto}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;margin-top:6px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-inline-end:5px;vertical-align:-1px}
+.scale{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:4px}
+.sw{border-radius:12px;padding:8px 6px 7px;text-align:center;font-size:11.5px;line-height:1.3}
+.sw b{display:block;font-size:12.5px}
+.sw .face{height:34px;border-radius:50%/60%;margin:0 auto 6px;width:34px;border:1.5px solid rgba(31,58,48,.25)}
+.tag{display:inline-block;margin-top:5px;font-size:10.5px;font-weight:700;padding:2px 7px;border-radius:99px}
+.note{font-size:11px;color:#6b7f75;margin-top:8px}
+
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 16px}.tags span{font-size:11.5px;font-weight:600;background:#fff;border:1px solid #DCE4D5;border-radius:99px;padding:3px 10px}
+p,li{font-size:13.5px;line-height:1.6}
+ul{padding-inline-start:18px;margin:0}li{margin-bottom:3px}
+.why{background:#F4F7F1;border-radius:12px;padding:8px 11px;font-size:12.5px;line-height:1.55;margin-top:8px}
+.why b{color:#1F3A30}
+.no li::marker{color:#C0574B}.yes li::marker{color:#1F3A30}
+.step{display:flex;gap:10px;align-items:flex-start;margin-bottom:12px}.step:last-child{margin-bottom:0}
+.step h3{font-size:14px;font-weight:700;margin-bottom:2px}
+.warn{background:#FBEDE9;border-right:4px solid #C0574B;border-radius:10px;padding:9px 11px;font-size:13px;line-height:1.55}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px}.mini{background:#F4F7F1;border-radius:12px;padding:8px 10px;font-size:12.5px;line-height:1.45}.mini b{display:block;font-size:13px}
+.foot{font-size:11px;color:#6b7f75;text-align:center;margin-top:6px}
+.gl{background:#FFFDF8;border:1.5px dashed #C9D4C1;border-radius:16px;padding:12px 14px;margin-bottom:14px}
+.gl h2{font-size:14px;margin-bottom:6px}.gl dl{margin:0}.gl dt{font-weight:700;font-size:13px;margin-top:7px}
+.gl dd{margin:0;font-size:12.5px;line-height:1.5;color:#3d5449}
+.t{border-bottom:1.5px dotted #8FA597}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 16px}.tags span{font-size:11.5px;font-weight:600;background:#fff;border:1px solid #DCE4D5;border-radius:99px;padding:3px 10px}
+p,li{font-size:13.5px;line-height:1.6}
+ul{padding-inline-start:18px;margin:0}li{margin-bottom:3px}
+.why{background:#F4F7F1;border-radius:12px;padding:8px 11px;font-size:12.5px;line-height:1.55;margin-top:8px}
+.why b{color:#1F3A30}
+.no li::marker{color:#C0574B}.yes li::marker{color:#1F3A30}
+.step{display:flex;gap:10px;align-items:flex-start;margin-bottom:12px}.step:last-child{margin-bottom:0}
+.step h3{font-size:14px;font-weight:700;margin-bottom:2px}
+.warn{background:#FBEDE9;border-right:4px solid #C0574B;border-radius:10px;padding:9px 11px;font-size:13px;line-height:1.55}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px}.mini{background:#F4F7F1;border-radius:12px;padding:8px 10px;font-size:12.5px;line-height:1.45}.mini b{display:block;font-size:13px}
+.foot{font-size:11px;color:#6b7f75;text-align:center;margin-top:6px}
+.gl{background:#FFFDF8;border:1.5px dashed #C9D4C1;border-radius:16px;padding:12px 14px;margin-bottom:14px}
+.gl h2{font-size:14px;margin-bottom:6px}.gl dl{margin:0}.gl dt{font-weight:700;font-size:13px;margin-top:7px}
+.gl dd{margin:0;font-size:12.5px;line-height:1.5;color:#3d5449}
+.t{border-bottom:1.5px dotted #8FA597}
+.adj{display:grid;gap:8px}
+.lv{border-radius:14px;padding:10px 12px}
+.lv h4{font-size:13.5px;font-weight:800;margin:0 0 2px;display:flex;align-items:center;gap:6px}
+.lv .who{font-size:12px;color:#4a6157;margin-bottom:5px}
+.lv ul{padding-inline-start:16px}.lv li{font-size:12.8px;margin-bottom:2px}
+.lv.s{background:#FBEDE9;border:1.5px solid #E9A9A1}.lv.m{background:#F4F7F1;border:1.5px solid #DCE4D5}.lv.r{background:#EEF2EA;border:1.5px solid #B9C8B0}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block}
+.grp{display:grid;gap:6px;margin:6px 0 10px}
+.grp div{border-radius:12px;padding:7px 10px;font-size:12.3px;line-height:1.45}
+.grp b{font-size:12.8px}
+.grp .s{background:#FBEDE9;border:1.5px solid #E9A9A1}.grp .m{background:#F4F7F1;border:1.5px solid #DCE4D5}.grp .r{background:#EEF2EA;border:1.5px solid #B9C8B0}
+table.adj{width:100%;border-collapse:separate;border-spacing:3px;table-layout:fixed;margin-top:4px}
+table.adj th{font-size:11.5px;font-weight:800;padding:6px 3px;border-radius:8px;color:#fff}
+table.adj th.p{background:none;color:#1F3A30;text-align:right;width:23%}
+table.adj th.s{background:#C0574B}table.adj th.m{background:#8FA597}table.adj th.r{background:#1F3A30}
+table.adj td{font-size:11.6px;line-height:1.35;padding:6px 4px;border-radius:8px;vertical-align:top;text-align:center}
+table.adj td.p{font-weight:700;text-align:right;background:#FBF8F1}
+table.adj td.s{background:#FBEDE9}table.adj td.m{background:#F4F7F1}table.adj td.r{background:#EEF2EA}
+.fitz{display:flex;gap:4px;margin:4px 0 2px}.fitz span{flex:1;height:22px;border-radius:6px;font-size:10.5px;font-weight:700;display:grid;place-items:center;color:#1F3A30}
+.fitzl{display:flex;justify-content:space-between;font-size:10.5px;color:#4a6157;margin-bottom:8px}
+/* photos inside steps (owner-supplied images/) */
+figure.ph{margin:8px 0 2px}figure.ph img{display:block;width:100%;border-radius:14px;aspect-ratio:6/7;object-fit:cover}
+figure.ph figcaption,figure.anat figcaption{font-size:11.5px;color:#5d7268;margin-top:4px;line-height:1.45}
+/* labelled anatomy figure */
+figure.anat{margin:0 0 14px}.pins{position:relative;border-radius:18px;overflow:hidden}.pins img{display:block;width:100%}
+.pin{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:var(--g);color:#fff;font-size:11.5px;font-weight:800;display:grid;place-items:center;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.3)}
+.pin.s{position:static;transform:none;flex:none;margin-top:2px}
+.mks{display:grid;gap:10px}.mk{display:flex;gap:9px;align-items:flex-start;border-top:1px dashed #E3E9DE;padding-top:9px}.mk:first-child{border-top:0;padding-top:0}
+.mk small{color:#7a8f84;font-size:11px}.mk p{font-size:12.8px;line-height:1.5;margin-top:2px}.mk p.mt{background:#F4F7F1;border-radius:9px;padding:4px 8px;margin-top:4px}
+.fbar{position:sticky;top:0;z-index:5;background:var(--c);padding:10px 0 8px;border-bottom:1px solid #E3E9DE;margin-bottom:12px}
+.brand{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.brand input[type=text]{flex:1;min-width:120px;font:inherit;font-size:13px;padding:7px 10px;border:1px solid #CBD6C4;border-radius:10px;background:#fff}
+.btn{font:inherit;font-size:12.5px;font-weight:700;padding:7px 12px;border-radius:99px;border:1.5px solid #1F3A30;background:#fff;color:#1F3A30;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.p{background:#1F3A30;color:#fff}
+.hub a.fl{display:flex;justify-content:space-between;gap:10px;align-items:center;background:#fff;border-radius:14px;padding:11px 13px;margin-bottom:8px;text-decoration:none;color:#1F3A30;box-shadow:0 1px 0 rgba(31,58,48,.06),0 4px 12px rgba(31,58,48,.05)}
+.fl b{font-size:14px}.fl small{display:block;font-size:11.5px;color:#5d7268}.fl .who{font-size:11px;font-weight:700;border-radius:99px;padding:2px 8px;background:#F4F7F1;white-space:nowrap}
+.form{background:#fff;border-radius:18px;padding:16px 16px 18px;margin-bottom:18px}
+.fhead{display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:2px solid #1F3A30;padding-bottom:10px;margin-bottom:10px}
+.fhead img{max-height:52px;max-width:150px;object-fit:contain}
+.fhead .biz{font-size:12px;color:#4a6157;text-align:left}
+.form h2{font-size:18px;margin:4px 0}
+.fmeta{font-size:11.5px;color:#5d7268;margin-bottom:8px}
+.fq{padding:8px 0;border-bottom:1px dashed #DCE4D5;font-size:13.5px;line-height:1.5}
+.fsec{font-size:13px;font-weight:800;margin:14px 0 2px;color:#1F3A30;background:#F4F7F1;border-radius:8px;padding:4px 8px}
+.opts{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:4px;font-size:12.5px}
+.opts span::before{content:"";display:inline-block;width:12px;height:12px;border:1.5px solid #1F3A30;border-radius:3px;margin-inline-end:5px;vertical-align:-2px}
+.line{border-bottom:1px solid #1F3A30;height:22px;margin-top:4px}.lines .line{height:24px}
+.guide{display:none;margin-top:5px;font-size:12px;background:#FBEDE9;border-right:3px solid #C0574B;border-radius:6px;padding:4px 8px}
+body.showguide .guide{display:block}
+.sign{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px;font-size:12px}
+.sign div{border-top:1px solid #1F3A30;padding-top:3px}
+.flink{display:inline-flex;align-items:center;gap:4px;font-weight:700;color:#1F3A30;background:#F4F7F1;border:1.5px solid #B9C8B0;border-radius:99px;padding:1px 9px;text-decoration:none;font-size:12.5px;white-space:nowrap}
+.flink::before{content:"📄"}
+.formsbox{display:flex;flex-wrap:wrap;gap:6px}
+@media print{body{background:#fff;width:auto;padding:0}.fbar,.hub,.noprint{display:none!important}.form{page-break-after:always;box-shadow:none;border-radius:0;padding:0}.guide{display:none!important}}
+</style><style>.pbnav{position:sticky;top:0;z-index:50;display:flex;gap:6px;overflow-x:auto;background:#1F3A30;padding:8px 10px;margin:-22px -16px 14px;scrollbar-width:none}
+.pbnav a{flex:none;color:#fff;text-decoration:none;font:600 14px Heebo,sans-serif;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.12)}.pbnav a.on{background:#E9A9A1;color:#1F3A30}
+.bar,.box{top:50px}#res{scroll-margin-top:120px}@media print{.pbnav{display:none}}</style></head><body><nav class="pbnav" aria-label="ניווט"><a href="index.html">חיפוש</a><a href="finder.html">מצאי פרוטוקול</a><a href="moments.html">מה עושים כשזה קורה</a><a href="forms.html">טפסים</a><a href="handouts.html">דפים ללקוחה</a></nav><div class="kick">פרק 6 · פילינג כימי · פרוטוקול 6.39</div><h1>תכנון סדרת פילינג (שישה טיפולים)</h1><div class="sub">איך מתכננים סדרה של שישה טיפולי פילינג: מרווחים, שלבי עוצמה, מתי עוצרים, ותחזוקה כל חודשיים–שלושה. לכל מטרה ולכל חומצה.</div><div class="tags"><span>תכנון</span><span>20 דקות לשיחת התכנון</span><span>כל גווני העור</span><span>סדרה: 6 טיפולים + תחזוקה</span></div><div class="card"><h2>מה זה ולמה זה עובד</h2><p>פילינג בודד נותן רענון. סדרה נותנת תוצאה. התוכנית קובעת מראש: איזו חומצה, כל כמה זמן, מתי מחזקים ובאיזה סדר, מה עושים בבית, ומתי עוברים ל<span class="t">טיפול תחזוקה</span>. התוכנית כתובה, והלקוחה מקבלת עותק.</p><div class="why"><b>למה לתכנן מראש:</b> בלי תוכנית, כל טיפול נקבע לפי מצב הרוח, ומחזקים מהר מדי. עם תוכנית, משנים דבר אחד בכל פעם, יודעים מה גרם לכל תגובה, והלקוחה רואה לאן היא הולכת.</div></div><div class="card"><h2>למי זה מתאים</h2><div class="yes"><ul><li>כל לקוחה שמתחילה סדרת פילינג, לכל מטרה</li><li>לקוחה שעשתה פילינגים בודדים ולא ראתה תוצאה</li><li>מטפלת שרוצה מבנה קבוע לכל הסדרות שלה</li></ul></div></div><div class="card"><h2>מתי לא לטפל (התוויות נגד)</h2><div class="no"><ul><li>הריון והנקה: לא עושים פילינג. מציעים טיפול פנים קלאסי עדין עד אחרי ההנקה</li><li>לקוחה שלא יכולה להתחייב להגנה מהשמש כל יום: לא מתחילים סדרה</li><li>קיץ, בסדרות להבהרה ובעור כהה</li><li>כדורי רואקוטן לאקנה בחצי השנה האחרונה. הם מדללים את העור מאוד</li></ul></div><h3 style="margin-top:8px">מטפלים, אבל בהתאמה</h3><div class=""><ul><li>חופשה בשמש, אירוע גדול או ניתוח באמצע הסדרה: מתכננים את התאריכים סביבם, או דוחים את תחילת הסדרה</li></ul></div><div class="why"><b>למה:</b> סדרה דורשת רצף של חודשיים–שלושה. כל אחד מאלה שובר את הרצף או מסכן את העור באמצע.</div></div><div class="card"><h2>התאמה לפי סוג העור: מחמיר או פחות מחמיר</h2><p>העמודה קובעת את הקצב של כל הסדרה. קובעים לפי <span class="t">סולם פיצפטריק</span>, סוג העור והתגובה לטיפול הראשון. כשיש ספק, עובדים לפי העמודה המחמירה.</p><div class="fitz"><span style="background:#F7E3D6">I</span><span style="background:#EFCFB8">II</span><span style="background:#DDB08F">III</span><span style="background:#B98461;color:#fff">IV</span><span style="background:#8A5A3C;color:#fff">V</span><span style="background:#4E3326;color:#fff">VI</span></div>
+<div class="fitzl"><span>עור בהיר, נשרף מהר</span><span>עור כהה, נוטה לכתמים אחרי טיפול</span></div>
+<div class="grp"><div class="s"><b>מחמיר:</b> פיצפטריק IV–VI, עור רגיש או דק, נטייה לכתמים, או תגובה חזקה בטיפול הראשון.</div><div class="m"><b>רגיל:</b> פיצפטריק I–III, עור רגיל, טיפול ראשון עבר בשקט.</div><div class="r"><b>פחות מחמיר:</b> עור עבה ושמני שכבר עבר סדרה בעבר בלי תגובה.</div></div><table class="adj"><tr><th class="p"></th><th class="s">מחמיר</th><th class="m">רגיל</th><th class="r">פחות מחמיר</th></tr><tr><td class="p">הכנה בבית לפני</td><td class="s">4 שבועות</td><td class="m"><span dir="ltr" style="unicode-bidi:isolate">2–3</span> שבועות</td><td class="r"><span dir="ltr" style="unicode-bidi:isolate">1–2</span> שבועות</td></tr><tr><td class="p">מרווח בין טיפולים</td><td class="s">3 שבועות</td><td class="m">שבועיים</td><td class="r"><span dir="ltr" style="unicode-bidi:isolate">10–14</span> ימים</td></tr><tr><td class="p">טיפולים <span dir="ltr" style="unicode-bidi:isolate">1–2</span></td><td class="s">הריכוז והזמן הנמוכים</td><td class="m">הריכוז והזמן הנמוכים</td><td class="r">הריכוז הנמוך, זמן עולה</td></tr><tr><td class="p">טיפולים <span dir="ltr" style="unicode-bidi:isolate">3–4</span></td><td class="s">מאריכים זמן מעט</td><td class="m">מאריכים זמן</td><td class="r">מאריכים זמן או מוסיפים שכבה</td></tr><tr><td class="p">טיפולים <span dir="ltr" style="unicode-bidi:isolate">5–6</span></td><td class="s">נשארים, או מעלים ריכוז אם הכול שקט</td><td class="m">מעלים ריכוז, וחוזרים לזמן קצר</td><td class="r">מעלים ריכוז עד הטווח העליון של היצרן</td></tr><tr><td class="p">אחרי תגובה חריגה</td><td class="s">שני שלבים אחורה</td><td class="m">שלב אחד אחורה</td><td class="r">שלב אחד אחורה</td></tr><tr><td class="p">צילום</td><td class="s">טיפולים 1, 3, 6</td><td class="m">טיפולים 1, 3, 6</td><td class="r">טיפולים 1, 3, 6</td></tr><tr><td class="p">תחזוקה</td><td class="s">כל 3 חודשים</td><td class="m">כל <span dir="ltr" style="unicode-bidi:isolate">2–3</span> חודשים</td><td class="r">כל חודשיים</td></tr><tr><td class="p">עונה</td><td class="s">מתחילים באוקטובר–נובמבר</td><td class="m">סתיו וחורף</td><td class="r">כל השנה, עם הגנה קפדנית</td></tr></table><div class="why"><b>למה זמן לפני ריכוז:</b> הארכת זמן היא צעד קטן שאפשר לעצור באמצעו. העלאת ריכוז היא קפיצה, כמו תכשיר חדש, ולכן כשמעלים ריכוז חוזרים לזמן הקצר.</div></div><div class="card"><h2>הכנה לפני הטיפול</h2><div class="grid2"><div class="mini"><b>שיחת התכנון</b>מגדירות מטרה אחת עיקרית (כתמים, אקנה, מרקם), בוחרות חומצה מתאימה מהפרק, וקובעות את כל ששת התאריכים מראש.</div><div class="mini"><b>טופס הסדרה</b>דף אחד עם 6 שורות: תאריך, תכשיר, אחוז, זמן, שכבות, תגובה, החלטה לפעם הבאה. נשאר בתיק, ועותק אצל הלקוחה.</div></div><div class="why"><b>למה מטרה אחת:</b> סדרה שמנסה לתקן הכול בבת אחת מחזקת מהר מדי. מטרה אחת = בחירה אחת ברורה.</div></div><div class="card"><h2>ציוד</h2><div class=""><ul><li>התכשירים שנבחרו לסדרה, מאותו יצרן ומאותו קו (לפי הוראות היצרן)</li><li>טופס סדרה מודפס</li><li>מצלמה או טלפון עם תאורה קבועה ונקודת צילום מסומנת</li><li>תכשירי הכנה ותחזוקה ביתיים ו-SPF50 ללקוחה</li></ul></div></div><div class="card"><h2>הטפסים לטיפול הזה</h2><div class="formsbox"><a class="flink" href="forms.html#general">הצהרת בריאות כללית</a><a class="flink" href="forms.html#treatment-consent">הסכמה לטיפול</a><a class="flink" href="forms.html#skin-assessment">טופס אבחון עור</a><a class="flink" href="forms.html#peel">נספח הצהרת בריאות: פילינג</a><a class="flink" href="forms.html#photo-consent">אישור צילום</a></div><div class="why"><b>איך:</b> לוחצים על טופס, מוסיפים פעם אחת את הלוגו ושם העסק שלך, ומדפיסים או שולחים ללקוחה.</div></div><div class="card"><h2>שלבי הטיפול</h2><div class="step"><span class="n">1</span><div><h3>שיחה, הצהרת בריאות וצילום</h3><p>הלקוחה ממלאת <a class="flink" href="forms.html#general">הצהרת בריאות כללית</a> ו<a class="flink" href="forms.html#peel">נספח הצהרת בריאות: פילינג</a>. את ממלאת <a class="flink" href="forms.html#skin-assessment">טופס אבחון עור</a>, עוברות יחד על הרשימה של מתי לא לטפל, והלקוחה חותמת על <a class="flink" href="forms.html#treatment-consent">הסכמה לטיפול</a>. בשיחת התכנון מגדירות מטרה, ובודקות שאין סיבה לא להתחיל. מצלמים "לפני" באותה תאורה בכל טיפול (עם <a class="flink" href="forms.html#photo-consent">אישור צילום</a>).</p></div></div><div class="step"><span class="n">2</span><div><h3>בחירת החומצה</h3><p>לפי המטרה והעמודה: עור רגיש או כהה מתחיל בחומצה איטית (מנדלית, לקטית, PHA). עור עבה ושמני יכול להתחיל בגליקולית או בתערובת. כשיש ספק, בוחרים את העדינה.</p></div></div><div class="step"><span class="n">3</span><div><h3>כתיבת התוכנית</h3><p>ממלאים את ששת התאריכים ואת השלב המתוכנן לכל טיפול, לפי הטבלה. כותבים גם את תאריך התחזוקה הראשונה.</p><div class="why"><b>למה תאריכים מראש:</b> מרווח קבוע חשוב לתוצאה. סדרה שמתפזרת על חצי שנה מתחילה כל פעם מחדש.</div></div></div><div class="step"><span class="n">4</span><div><h3>לפני כל טיפול: החלטה</h3><p>קוראים את השורה הקודמת ושואלים איך עבר השבוע: ורוד, קילוף, כתם. מחליטים: קדימה, במקום או אחורה. כותבים לפני שפותחים בקבוק.</p></div></div><div class="step"><span class="n">5</span><div><h3>הטיפול עצמו</h3><p>לפי הפרוטוקול של החומצה שנבחרה, כולל הגנה, סדר מריחה ומעקב.</p><div class="scale">
+    <div class="sw" style="background:#F4F7F1"><div class="face" style="background:#F6E2D9"></div><b>העור לא השתנה</b>ממשיכים לעקוב<br><span class="tag" style="background:#DCE4D5">המשך</span></div>
+    <div class="sw" style="background:#F4F7F1"><div class="face" style="background:#F2C4B8"></div><b>ורוד אחיד</b>הגענו לתוצאה<br><span class="tag" style="background:#1F3A30;color:#fff">סיום</span></div>
+    <div class="sw" style="background:#FBEDE9"><div class="face" style="background:radial-gradient(circle at 30% 40%,#fff 0 3px,transparent 4px),radial-gradient(circle at 62% 58%,#fff 0 3px,transparent 4px),#ECA99C"></div><b>נקודות לבנות</b>עוצרים מיד<br><span class="tag" style="background:#C0574B;color:#fff">עצירה</span></div>
+    <div class="sw" style="background:#FBEDE9"><div class="face" style="background:#ECA99C;box-shadow:inset 0 0 0 4px #E2847A"></div><b>שורף מאוד</b>שוטפים, מקררים<br><span class="tag" style="background:#C0574B;color:#fff">עצירה</span></div>
+  </div><div class="why"><b>כלל לכל הסדרה:</b> משנים דבר אחד בכל טיפול. לעולם לא זמן וריכוז יחד.</div></div></div><div class="step"><span class="n">6</span><div><h3>צילום והשוואה</h3><p>בטיפולים 1, 3 ו-6 מצלמים באותה תאורה, מרחק וזווית, ומראים ללקוחה את ההשוואה.</p></div></div><div class="step"><span class="n">7</span><div><h3>סיום וסיבוב תחזוקה</h3><p>בטיפול השישי קובעים את התחזוקה הראשונה ביומן, ובוחרים לה חומצה עדינה יותר מזו של הסדרה.</p></div></div></div><div class="card"><h2>הנחיות ללקוחה אחרי הטיפול</h2><div class=""><ul><li>בין הטיפולים: SPF50 כל בוקר, והשגרה הביתית שנקבעה</li><li>הודעה לך ביום <span dir="ltr" style="unicode-bidi:isolate">2–3</span> אחרי כל טיפול: ורוד, קילוף, כתם</li><li>לא לעשות פילינג, שעווה או מכשירים במקום אחר באמצע הסדרה</li><li>שינוי בתרופות, הריון או חופשה בשמש: לעדכן לפני הטיפול הבא</li></ul></div><div class="why"><b>מה צפוי:</b> שינוי קטן אחרי כל טיפול, ושינוי ברור בתמונות של טיפול 3 ו-6. התוצאה נשמרת רק עם הגנה מהשמש ותחזוקה.</div></div><div class="card"><h2>מתי לפנות לרופא</h2><div class="warn">תגובה שלא נרגעת תוך 48 שעות, שלפוחיות או קרום, כתם כהה שמתגבר בין טיפולים, או בעיה שמחמירה במקום להשתפר אחרי 3 טיפולים. עוצרים את הסדרה, מתעדים ומפנים לרופא עור.</div></div><div class="card"><h2>סדרה והתקדמות</h2><div class="grid2"><div class="mini"><b>6 טיפולים</b>כל <span dir="ltr" style="unicode-bidi:isolate">2–3</span> שבועות לפי העמודה</div><div class="mini"><b>תחזוקה</b>כל <span dir="ltr" style="unicode-bidi:isolate">2–3</span> חודשים, בחומצה עדינה יותר</div></div><div class="why"><b>תיעוד חובה:</b> טופס הסדרה המלא: כל טיפול, כל החלטה והסיבה לה, ותמונות 1, 3 ו-6.</div></div><div class="card"><h2>טיפ מקצועי</h2><p>הדפיסי את טופס הסדרה ללקוחה עם מקום לסמן אחרי כל טיפול. לקוחה שרואה שהיא בטיפול 4 מתוך 6 לא עוזבת באמצע, ומגיעה לתחזוקה.</p></div><div class="gl"><h2>מילון הדף: מה פירוש המונחים</h2><dl><dt>טיפול תחזוקה</dt><dd>טיפול עדין שעושים בין סדרות, כדי לשמור על התוצאה בלי להעמיס על העור.</dd><dt>סולם פיצפטריק</dt><dd>סולם של 6 סוגי עור לפי הגוון ולפי התגובה לשמש: I נשרף תמיד ולא נשזף, VI כהה מאוד וכמעט לא נשרף. עוזר לנבא את הסיכון לכתמים אחרי טיפול.</dd><dt>SPF50</dt><dd>מקדם הגנה גבוה מהשמש. אחרי פילינג הוא חובה, כי העור החדש רגיש במיוחד.</dd><dt>נקודת סיום</dt><dd>הסימן על העור, או הזמן, שאומר שהגענו לתוצאה ועוצרים. בפילינג קוסמטי זה ורוד עדין ואחיד או סוף הזמן של היצרן, מה שמגיע קודם.</dd></dl></div><div class="foot">טיוטה לפני אימות מקורות · עוצמות וזמנים מדויקים תמיד לפי היצרן</div></body></html>

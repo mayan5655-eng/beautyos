@@ -1,0 +1,113 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta name="robots" content="noindex,nofollow"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon.png"><meta name="theme-color" content="#1F3A30"><script>(function(){var ok=false;try{ok=localStorage.getItem('pb-unlock')==="13kisqe"}catch(e){}
+if(!ok&&!/(^|\/)(index\.html)?$/.test(location.pathname))location.replace('index.html');
+if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js');})()</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>פילינג לבית השחי</title><style>
+@font-face{font-family:Heebo;src:url(Heebo.ttf);font-weight:100 900}
+:root{--g:#1F3A30;--p:#E9A9A1;--pe:#FBEDE9;--s:#DCE4D5;--c:#FBF8F1;--r:#C0574B}
+*{box-sizing:border-box;margin:0}
+body{font-family:Heebo,sans-serif;background:var(--c);color:var(--g);max-width:480px;margin:0 auto;padding:22px 16px 28px}
+.kick{font-size:11px;letter-spacing:.12em;color:#7a8f84;font-weight:600}
+h1{font-size:22px;font-weight:800;margin:4px 0 2px}
+.sub{font-size:13px;color:#4a6157;margin-bottom:16px}
+.card{background:#fff;border-radius:18px;padding:14px 14px 12px;margin-bottom:14px;box-shadow:0 1px 0 rgba(31,58,48,.06),0 6px 18px rgba(31,58,48,.06)}
+.card h2{font-size:15px;font-weight:700;display:flex;gap:8px;align-items:center;margin-bottom:8px}
+.n{width:22px;height:22px;border-radius:50%;background:var(--g);color:#fff;font-size:12px;display:grid;place-items:center;flex:none}
+svg{display:block;width:100%;height:auto}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;margin-top:6px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-inline-end:5px;vertical-align:-1px}
+.scale{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:4px}
+.sw{border-radius:12px;padding:8px 6px 7px;text-align:center;font-size:11.5px;line-height:1.3}
+.sw b{display:block;font-size:12.5px}
+.sw .face{height:34px;border-radius:50%/60%;margin:0 auto 6px;width:34px;border:1.5px solid rgba(31,58,48,.25)}
+.tag{display:inline-block;margin-top:5px;font-size:10.5px;font-weight:700;padding:2px 7px;border-radius:99px}
+.note{font-size:11px;color:#6b7f75;margin-top:8px}
+
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 16px}.tags span{font-size:11.5px;font-weight:600;background:#fff;border:1px solid #DCE4D5;border-radius:99px;padding:3px 10px}
+p,li{font-size:13.5px;line-height:1.6}
+ul{padding-inline-start:18px;margin:0}li{margin-bottom:3px}
+.why{background:#F4F7F1;border-radius:12px;padding:8px 11px;font-size:12.5px;line-height:1.55;margin-top:8px}
+.why b{color:#1F3A30}
+.no li::marker{color:#C0574B}.yes li::marker{color:#1F3A30}
+.step{display:flex;gap:10px;align-items:flex-start;margin-bottom:12px}.step:last-child{margin-bottom:0}
+.step h3{font-size:14px;font-weight:700;margin-bottom:2px}
+.warn{background:#FBEDE9;border-right:4px solid #C0574B;border-radius:10px;padding:9px 11px;font-size:13px;line-height:1.55}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px}.mini{background:#F4F7F1;border-radius:12px;padding:8px 10px;font-size:12.5px;line-height:1.45}.mini b{display:block;font-size:13px}
+.foot{font-size:11px;color:#6b7f75;text-align:center;margin-top:6px}
+.gl{background:#FFFDF8;border:1.5px dashed #C9D4C1;border-radius:16px;padding:12px 14px;margin-bottom:14px}
+.gl h2{font-size:14px;margin-bottom:6px}.gl dl{margin:0}.gl dt{font-weight:700;font-size:13px;margin-top:7px}
+.gl dd{margin:0;font-size:12.5px;line-height:1.5;color:#3d5449}
+.t{border-bottom:1.5px dotted #8FA597}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 16px}.tags span{font-size:11.5px;font-weight:600;background:#fff;border:1px solid #DCE4D5;border-radius:99px;padding:3px 10px}
+p,li{font-size:13.5px;line-height:1.6}
+ul{padding-inline-start:18px;margin:0}li{margin-bottom:3px}
+.why{background:#F4F7F1;border-radius:12px;padding:8px 11px;font-size:12.5px;line-height:1.55;margin-top:8px}
+.why b{color:#1F3A30}
+.no li::marker{color:#C0574B}.yes li::marker{color:#1F3A30}
+.step{display:flex;gap:10px;align-items:flex-start;margin-bottom:12px}.step:last-child{margin-bottom:0}
+.step h3{font-size:14px;font-weight:700;margin-bottom:2px}
+.warn{background:#FBEDE9;border-right:4px solid #C0574B;border-radius:10px;padding:9px 11px;font-size:13px;line-height:1.55}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px}.mini{background:#F4F7F1;border-radius:12px;padding:8px 10px;font-size:12.5px;line-height:1.45}.mini b{display:block;font-size:13px}
+.foot{font-size:11px;color:#6b7f75;text-align:center;margin-top:6px}
+.gl{background:#FFFDF8;border:1.5px dashed #C9D4C1;border-radius:16px;padding:12px 14px;margin-bottom:14px}
+.gl h2{font-size:14px;margin-bottom:6px}.gl dl{margin:0}.gl dt{font-weight:700;font-size:13px;margin-top:7px}
+.gl dd{margin:0;font-size:12.5px;line-height:1.5;color:#3d5449}
+.t{border-bottom:1.5px dotted #8FA597}
+.adj{display:grid;gap:8px}
+.lv{border-radius:14px;padding:10px 12px}
+.lv h4{font-size:13.5px;font-weight:800;margin:0 0 2px;display:flex;align-items:center;gap:6px}
+.lv .who{font-size:12px;color:#4a6157;margin-bottom:5px}
+.lv ul{padding-inline-start:16px}.lv li{font-size:12.8px;margin-bottom:2px}
+.lv.s{background:#FBEDE9;border:1.5px solid #E9A9A1}.lv.m{background:#F4F7F1;border:1.5px solid #DCE4D5}.lv.r{background:#EEF2EA;border:1.5px solid #B9C8B0}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block}
+.grp{display:grid;gap:6px;margin:6px 0 10px}
+.grp div{border-radius:12px;padding:7px 10px;font-size:12.3px;line-height:1.45}
+.grp b{font-size:12.8px}
+.grp .s{background:#FBEDE9;border:1.5px solid #E9A9A1}.grp .m{background:#F4F7F1;border:1.5px solid #DCE4D5}.grp .r{background:#EEF2EA;border:1.5px solid #B9C8B0}
+table.adj{width:100%;border-collapse:separate;border-spacing:3px;table-layout:fixed;margin-top:4px}
+table.adj th{font-size:11.5px;font-weight:800;padding:6px 3px;border-radius:8px;color:#fff}
+table.adj th.p{background:none;color:#1F3A30;text-align:right;width:23%}
+table.adj th.s{background:#C0574B}table.adj th.m{background:#8FA597}table.adj th.r{background:#1F3A30}
+table.adj td{font-size:11.6px;line-height:1.35;padding:6px 4px;border-radius:8px;vertical-align:top;text-align:center}
+table.adj td.p{font-weight:700;text-align:right;background:#FBF8F1}
+table.adj td.s{background:#FBEDE9}table.adj td.m{background:#F4F7F1}table.adj td.r{background:#EEF2EA}
+.fitz{display:flex;gap:4px;margin:4px 0 2px}.fitz span{flex:1;height:22px;border-radius:6px;font-size:10.5px;font-weight:700;display:grid;place-items:center;color:#1F3A30}
+.fitzl{display:flex;justify-content:space-between;font-size:10.5px;color:#4a6157;margin-bottom:8px}
+/* photos inside steps (owner-supplied images/) */
+figure.ph{margin:8px 0 2px}figure.ph img{display:block;width:100%;border-radius:14px;aspect-ratio:6/7;object-fit:cover}
+figure.ph figcaption,figure.anat figcaption{font-size:11.5px;color:#5d7268;margin-top:4px;line-height:1.45}
+/* labelled anatomy figure */
+figure.anat{margin:0 0 14px}.pins{position:relative;border-radius:18px;overflow:hidden}.pins img{display:block;width:100%}
+.pin{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:var(--g);color:#fff;font-size:11.5px;font-weight:800;display:grid;place-items:center;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.3)}
+.pin.s{position:static;transform:none;flex:none;margin-top:2px}
+.mks{display:grid;gap:10px}.mk{display:flex;gap:9px;align-items:flex-start;border-top:1px dashed #E3E9DE;padding-top:9px}.mk:first-child{border-top:0;padding-top:0}
+.mk small{color:#7a8f84;font-size:11px}.mk p{font-size:12.8px;line-height:1.5;margin-top:2px}.mk p.mt{background:#F4F7F1;border-radius:9px;padding:4px 8px;margin-top:4px}
+.fbar{position:sticky;top:0;z-index:5;background:var(--c);padding:10px 0 8px;border-bottom:1px solid #E3E9DE;margin-bottom:12px}
+.brand{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.brand input[type=text]{flex:1;min-width:120px;font:inherit;font-size:13px;padding:7px 10px;border:1px solid #CBD6C4;border-radius:10px;background:#fff}
+.btn{font:inherit;font-size:12.5px;font-weight:700;padding:7px 12px;border-radius:99px;border:1.5px solid #1F3A30;background:#fff;color:#1F3A30;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.p{background:#1F3A30;color:#fff}
+.hub a.fl{display:flex;justify-content:space-between;gap:10px;align-items:center;background:#fff;border-radius:14px;padding:11px 13px;margin-bottom:8px;text-decoration:none;color:#1F3A30;box-shadow:0 1px 0 rgba(31,58,48,.06),0 4px 12px rgba(31,58,48,.05)}
+.fl b{font-size:14px}.fl small{display:block;font-size:11.5px;color:#5d7268}.fl .who{font-size:11px;font-weight:700;border-radius:99px;padding:2px 8px;background:#F4F7F1;white-space:nowrap}
+.form{background:#fff;border-radius:18px;padding:16px 16px 18px;margin-bottom:18px}
+.fhead{display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:2px solid #1F3A30;padding-bottom:10px;margin-bottom:10px}
+.fhead img{max-height:52px;max-width:150px;object-fit:contain}
+.fhead .biz{font-size:12px;color:#4a6157;text-align:left}
+.form h2{font-size:18px;margin:4px 0}
+.fmeta{font-size:11.5px;color:#5d7268;margin-bottom:8px}
+.fq{padding:8px 0;border-bottom:1px dashed #DCE4D5;font-size:13.5px;line-height:1.5}
+.fsec{font-size:13px;font-weight:800;margin:14px 0 2px;color:#1F3A30;background:#F4F7F1;border-radius:8px;padding:4px 8px}
+.opts{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:4px;font-size:12.5px}
+.opts span::before{content:"";display:inline-block;width:12px;height:12px;border:1.5px solid #1F3A30;border-radius:3px;margin-inline-end:5px;vertical-align:-2px}
+.line{border-bottom:1px solid #1F3A30;height:22px;margin-top:4px}.lines .line{height:24px}
+.guide{display:none;margin-top:5px;font-size:12px;background:#FBEDE9;border-right:3px solid #C0574B;border-radius:6px;padding:4px 8px}
+body.showguide .guide{display:block}
+.sign{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px;font-size:12px}
+.sign div{border-top:1px solid #1F3A30;padding-top:3px}
+.flink{display:inline-flex;align-items:center;gap:4px;font-weight:700;color:#1F3A30;background:#F4F7F1;border:1.5px solid #B9C8B0;border-radius:99px;padding:1px 9px;text-decoration:none;font-size:12.5px;white-space:nowrap}
+.flink::before{content:"📄"}
+.formsbox{display:flex;flex-wrap:wrap;gap:6px}
+@media print{body{background:#fff;width:auto;padding:0}.fbar,.hub,.noprint{display:none!important}.form{page-break-after:always;box-shadow:none;border-radius:0;padding:0}.guide{display:none!important}}
+</style><style>.pbnav{position:sticky;top:0;z-index:50;display:flex;gap:6px;overflow-x:auto;background:#1F3A30;padding:8px 10px;margin:-22px -16px 14px;scrollbar-width:none}
+.pbnav a{flex:none;color:#fff;text-decoration:none;font:600 14px Heebo,sans-serif;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.12)}.pbnav a.on{background:#E9A9A1;color:#1F3A30}
+.bar,.box{top:50px}#res{scroll-margin-top:120px}@media print{.pbnav{display:none}}</style></head><body><nav class="pbnav" aria-label="ניווט"><a href="index.html">חיפוש</a><a href="finder.html">מצאי פרוטוקול</a><a href="moments.html">מה עושים כשזה קורה</a><a href="forms.html">טפסים</a><a href="handouts.html">דפים ללקוחה</a></nav><div class="kick">פרק 21 · גוף: פילינג, עטיפות ואקנה בגוף · פרוטוקול 21.17</div><h1>פילינג לבית השחי</h1><div class="sub">פילינג עדין לעור מחוספס או לא אחיד בבית השחי, ב<span class="t">חומצה מנדלית</span> או לקטית. לא סמוך לגילוח או לשעווה. לא בהריון ובהנקה.</div><div class="tags"><span>עומק: שכבת העור העליונה</span><span>30 דקות</span><span>כולם, עור כהה במחמירה</span><span>כל <span dir="ltr" style="unicode-bidi:isolate">3–4</span> שבועות, בסדרה</span></div><div class="card"><h2>מה זה ולמה זה עובד</h2><p>העור בבית השחי דק, מתחכך, מגולח לעיתים קרובות ופוגש דאודורנט כל יום. כל אלה משאירים אותו מחוספס ולפעמים כהה. פילינג עדין מחליק אותו, ובסדרה מבהיר מעט. הבחירה בחומצה עדינה כי העור כאן רגיש.</p><div class="why"><b>למה זה עובד:</b> חומצה מנדלית ולקטית משחררות תאים מתים בלי שפשוף, ומנדלית חודרת לאט ומגרה פחות. ההתכהות בבית השחי נובעת בעיקר מחיכוך ומגילוח, ולכן חלק מהטיפול הוא שינוי בהרגלים.</div></div><div class="card"><h2>למי זה מתאים</h2><div class="yes"><ul><li>עור מחוספס או לא אחיד בבית השחי</li><li>התכהות קלה מחיכוך ומגילוח</li><li>שערות חודרניות קלות</li><li>פיצפטריק I–VI</li></ul></div></div><div class="card"><h2>מתי לא לטפל (התוויות נגד)</h2><div class="no"><ul><li>הריון והנקה: לא. דוחים לאחרי ההנקה. מציעים בינתיים טיפול פנים קלאסי עדין (3.1)</li><li>גילוח או שעווה ב-72 השעות האחרונות</li><li>פצעים, זיהום, <span class="t">דלקת זקיקים</span> פעילה או פריחה באזור</li><li>גוש בבית השחי, או כאב: לא מטפלים ומפנים לרופא</li><li>עור כהה, עבה וקטיפתי בבית השחי ובעורף: חשד ל<span class="t">עור קטיפתי כהה (אקנתוזיס)</span>. מפנים לבירור</li><li>כדורי <span class="t">איזוטרטינואין (רואקוטן)</span> עכשיו או בחצי השנה האחרונה</li></ul></div><h3 style="margin-top:8px">מטפלים, אבל בהתאמה</h3><div class=""><ul><li>עור כהה: מנדלית בקצה הנמוך, בדיקת רגישות והכנה של שבועיים</li><li>עור רגיש: לקטית בקצה הנמוך או אנזים</li><li>שערות חודרניות: עובדות סביבן בלי לחפור</li></ul></div><div class="why"><b>למה:</b> גילוח ושעווה מורידים שכבה, והחומצה אחריהם צורבת ומשאירה כתם. גוש בבית השחי הוא בלוטה, וחייב בדיקת רופא. עור קטיפתי כהה יכול להיות קשור להורמונים או לאינסולין.</div></div><div class="card"><h2>התאמה לפי סוג העור: מחמיר או פחות מחמיר</h2><p>קובעים לפי <span class="t">סולם פיצפטריק</span> ולפי <a class="flink" href="forms.html#peel">נספח הצהרת בריאות: פילינג</a>. ריכוז וזמן לפי היצרן, במוצר מוכן לגוף. כשיש ספק, המחמירה.</p><div class="fitz"><span style="background:#F7E3D6">I</span><span style="background:#EFCFB8">II</span><span style="background:#DDB08F">III</span><span style="background:#B98461;color:#fff">IV</span><span style="background:#8A5A3C;color:#fff">V</span><span style="background:#4E3326;color:#fff">VI</span></div>
+<div class="fitzl"><span>עור בהיר, נשרף מהר</span><span>עור כהה, נוטה לכתמים אחרי טיפול</span></div>
+<div class="grp"><div class="s"><b>מחמיר:</b> עור כהה (פיצפטריק IV–VI), עור רגיש, התכהות, טיפול ראשון.</div><div class="m"><b>רגיל:</b> פיצפטריק II–III, עור מחוספס.</div><div class="r"><b>פחות מחמיר:</b> עור שכבר עבר את הטיפול בלי תגובה.</div></div><table class="adj"><tr><th class="p"></th><th class="s">מחמיר</th><th class="m">רגיל</th><th class="r">פחות מחמיר</th></tr><tr><td class="p">חומצה</td><td class="s">מנדלית</td><td class="m">מנדלית או לקטית</td><td class="r">מנדלית או לקטית</td></tr><tr><td class="p">מרווח מגילוח או שעווה</td><td class="s">5 ימים לפני ואחרי</td><td class="m">72 שעות לפני ואחרי</td><td class="r">72 שעות לפני ואחרי</td></tr><tr><td class="p">בדיקת רגישות</td><td class="s"><span dir="ltr" style="unicode-bidi:isolate">24–48</span> שעות לפני</td><td class="m">בטיפול הראשון</td><td class="r">כשמחליפים תכשיר</td></tr><tr><td class="p">טיפול ראשון</td><td class="s">הקצה הנמוך של היצרן</td><td class="m">הקצה הנמוך</td><td class="r">הקצה הנמוך</td></tr><tr><td class="p">נקודת סיום</td><td class="s">עקצוץ קל בלבד</td><td class="m">ורוד קל</td><td class="r">ורוד קל</td></tr><tr><td class="p">מרווח בין טיפולים</td><td class="s">4 שבועות</td><td class="m"><span dir="ltr" style="unicode-bidi:isolate">3–4</span> שבועות</td><td class="r">3 שבועות</td></tr></table><div class="why"><b>למה:</b> העור בבית השחי דק ומתחכך, ובעור כהה כל גירוי עלול להעמיק את ההתכהות שהלקוחה באה לשפר. לכן כאן גם העמודה הפחות מחמירה נשארת עדינה.</div></div><div class="card"><h2>הכנה לפני הטיפול</h2><div class="grid2"><div class="mini"><b>בתור</b>בלי גילוח ושעווה 72 שעות לפני. בלי דאודורנט ביום הטיפול.</div><div class="mini"><b>לפני שמתחילים</b>מגבת קטנה, ובדיקה שאין גוש.</div></div><div class="why"><b>למה בלי דאודורנט:</b> שאריות דאודורנט מפריעות לחומצה ועלולות לעקוץ.</div></div><div class="card"><h2>ציוד</h2><div class=""><ul><li>פילינג מקצועי מוכן לגוף: מנדלית או לקטית</li><li>מנקה עדין, פדים, מכחול קטן</li><li>מנטרל או מים לפי היצרן</li><li>שעון עצר, מגבות קרות</li><li>קרם מרגיע בלי בושם</li></ul></div></div><div class="card"><h2>הטפסים לטיפול הזה</h2><div class="formsbox"><a class="flink" href="forms.html#general">הצהרת בריאות כללית</a><a class="flink" href="forms.html#treatment-consent">הסכמה לטיפול</a><a class="flink" href="forms.html#body">נספח הצהרת בריאות: טיפולי גוף ועיסוי</a><a class="flink" href="forms.html#peel">נספח הצהרת בריאות: פילינג</a></div><div class="why"><b>איך:</b> לוחצים על טופס, מוסיפים פעם אחת את הלוגו ושם העסק שלך, ומדפיסים או שולחים ללקוחה.</div></div><div class="card"><h2>שלבי הטיפול</h2><div class="step"><span class="n">1</span><div><h3>שיחה והצהרות</h3><p>הלקוחה ממלאת <a class="flink" href="forms.html#general">הצהרת בריאות כללית</a> ואת <a class="flink" href="forms.html#body">נספח הצהרת בריאות: טיפולי גוף ועיסוי</a> ואת <a class="flink" href="forms.html#peel">נספח הצהרת בריאות: פילינג</a>, וחותמת על <a class="flink" href="forms.html#treatment-consent">הסכמה לטיפול</a>. שואלות מתי גילחה או עשתה שעווה, על הריון והנקה, ועל גושים או כאב.</p><div class="why"><b>למה כל פעם:</b> תרופות, לחץ דם, הריון ומצב העור משתנים בין ביקור לביקור. התשובות כאן קובעות אם מטפלים ובאיזו עמודה.</div></div></div><div class="step"><span class="n">2</span><div><h3>מבט ומישוש קל</h3><p>הלקוחה עם יד מורמת. מסתכלות על העור ושואלות על גוש. בלי לחפש גושים במישוש עמוק, זה לא תפקידך.</p><div class="why"><b>למה לשאול:</b> גוש בבית השחי צריך רופא, ולקוחה שהרגישה משהו תספר אם שואלים.</div></div></div><div class="step"><span class="n">3</span><div><h3>ניקוי</h3><p>מנקות שאריות דאודורנט ושומן, ומייבשות היטב.</p><div class="why"><b>למה:</b> שאריות דאודורנט ומים משנים את פעולת החומצה.</div></div></div><div class="step"><span class="n">4</span><div><h3>מריחה ושעון</h3><p>שכבה דקה ואחידה במכחול קטן. שעון מהמשיכה הראשונה. היד נשארת מורמת.</p><div class="why"><b>למה יד מורמת:</b> כשהיד יורדת, העור מתקפל, והחומצה מצטברת בקפל.</div></div></div><div class="step"><span class="n">5</span><div><h3>הסרה והרגעה</h3><p>לפי היצרן. מגבת קרה, וקרם מרגיע בלי בושם.</p><div class="why"><b>למה בלי בושם:</b> העור אחרי פילינג קולט יותר, ובושם בבית השחי מגרה.</div></div></div></div><div class="card"><h2>הנחיות ללקוחה אחרי הטיפול</h2><div class=""><ul><li>בלי גילוח ושעווה 72 שעות, לפי הטבלה</li><li>בלי דאודורנט היום, ומחר דאודורנט עדין בלי אלכוהול</li><li>בגד רפוי</li><li>בבית: גילוח עם הכיוון או שעווה, לא שניהם באותו שבוע עם פילינג</li></ul></div><div class="why"><b>למה:</b> גילוח, אלכוהול וחיכוך על עור אחרי פילינג משאירים אדמומיות וכתם.</div></div><div class="card"><h2>מתי לפנות לרופא</h2><div class="warn">מפנים לרופא: גוש בבית השחי, כאב או נפיחות. עור קטיפתי כהה ועבה בבית השחי או בעורף. דלקת זקיקים שחוזרת עם מוגלה. אדמומיות או צריבה אחרי הטיפול שלא חולפות תוך 48 שעות.</div></div><div class="card"><h2>סדרה והתקדמות</h2><div class="grid2"><div class="mini"><b>תדירות</b>סדרה של <span dir="ltr" style="unicode-bidi:isolate">4–6</span> טיפולים כל <span dir="ltr" style="unicode-bidi:isolate">3–4</span> שבועות, מתואמת עם הסרת השיער.</div><div class="mini"><b>תיעוד חובה</b>מתי גילחה, חומצה, זמן, תגובה, ותמונה באותה תאורה בהסכמה.</div></div><div class="why"><b>למה לתאם:</b> פילינג והסרת שיער באותו שבוע הם השילוב שגורם לרוב התגובות כאן.</div></div><div class="card"><h2>טיפ מקצועי</h2><p>קבעי את הפילינג באמצע בין שני מועדי הסרת שיער, ורשמי את שניהם ביומן של הלקוחה. כך היא לא צריכה לזכור, ואת לא צריכה לבטל.</p></div><div class="gl"><h2>מילון הדף: מה פירוש המונחים</h2><dl><dt>חומצה מנדלית</dt><dd>חומצת AHA עם מולקולה גדולה, שחודרת לאט. מגרה פחות, ולכן מתאימה לעור כהה ולעור עם אקנה.</dd><dt>דלקת זקיקים</dt><dd>בליטות קטנות ואדומות, לפעמים עם נקודה מוגלתית, סביב שערה. נגרמת מחיכוך, מגילוח או מחיידקים.</dd><dt>עור קטיפתי כהה (אקנתוזיס)</dt><dd>עור כהה, עבה וקטיפתי בבית השחי, בעורף או במפשעה. לפעמים קשור לאינסולין ולהורמונים, ולכן מפנים לרופא לבירור.</dd><dt>איזוטרטינואין (רואקוטן)</dt><dd>כדורים במרשם לאקנה קשה. העור נעשה דק, יבש ונפצע בקלות, ולכן בזמן הטיפול ובחצי השנה שאחריו לא עושים פילינג, הוצאות ושעווה.</dd><dt>פיצפטריק (סולם פיצפטריק)</dt><dd>סולם של 6 סוגי עור לפי הגוון ולפי איך העור מגיב לשמש. I הכי בהיר ונשרף מהר, VI הכי כהה ונשרף לעיתים רחוקות.</dd></dl></div><div class="foot">טיוטה לפני אימות מקורות · עוצמות וזמנים מדויקים תמיד לפי היצרן</div></body></html>

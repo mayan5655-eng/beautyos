@@ -19,3 +19,8 @@ Open items, in order:
 4. Layer-2 review workflow (run wf_be535d81-b4e): collect applied fixes and owner questions, rerun render/qa,
    rebuild book, bonuses, handouts, ask, web; send the owner the owner-decision list in Hebrew.
 5. build_spread print CSS: the max-width:900px media rule applies in print (extra page in single-protocol PDFs).
+
+Web edition in the repo: sites/protocol-book-web (a copy of out/web, built with the owner's code).
+To refresh: WEB_CODE=<code> node docs/protocol-book/gen_web.mjs, then
+find sites/protocol-book-web -mindepth 1 ! -name vercel.json -delete && cp -a docs/protocol-book/out/web/. sites/protocol-book-web/
+Vercel: a separate project from this repo, Root Directory = sites/protocol-book-web, Framework = Other, no build command.

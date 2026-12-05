@@ -1,0 +1,113 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta name="robots" content="noindex,nofollow"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon.png"><meta name="theme-color" content="#1F3A30"><script>(function(){var ok=false;try{ok=localStorage.getItem('pb-unlock')==="13kisqe"}catch(e){}
+if(!ok&&!/(^|\/)(index\.html)?$/.test(location.pathname))location.replace('index.html');
+if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js');})()</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>בדיקת רגישות למכשירים</title><style>
+@font-face{font-family:Heebo;src:url(Heebo.ttf);font-weight:100 900}
+:root{--g:#1F3A30;--p:#E9A9A1;--pe:#FBEDE9;--s:#DCE4D5;--c:#FBF8F1;--r:#C0574B}
+*{box-sizing:border-box;margin:0}
+body{font-family:Heebo,sans-serif;background:var(--c);color:var(--g);max-width:480px;margin:0 auto;padding:22px 16px 28px}
+.kick{font-size:11px;letter-spacing:.12em;color:#7a8f84;font-weight:600}
+h1{font-size:22px;font-weight:800;margin:4px 0 2px}
+.sub{font-size:13px;color:#4a6157;margin-bottom:16px}
+.card{background:#fff;border-radius:18px;padding:14px 14px 12px;margin-bottom:14px;box-shadow:0 1px 0 rgba(31,58,48,.06),0 6px 18px rgba(31,58,48,.06)}
+.card h2{font-size:15px;font-weight:700;display:flex;gap:8px;align-items:center;margin-bottom:8px}
+.n{width:22px;height:22px;border-radius:50%;background:var(--g);color:#fff;font-size:12px;display:grid;place-items:center;flex:none}
+svg{display:block;width:100%;height:auto}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;margin-top:6px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-inline-end:5px;vertical-align:-1px}
+.scale{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:4px}
+.sw{border-radius:12px;padding:8px 6px 7px;text-align:center;font-size:11.5px;line-height:1.3}
+.sw b{display:block;font-size:12.5px}
+.sw .face{height:34px;border-radius:50%/60%;margin:0 auto 6px;width:34px;border:1.5px solid rgba(31,58,48,.25)}
+.tag{display:inline-block;margin-top:5px;font-size:10.5px;font-weight:700;padding:2px 7px;border-radius:99px}
+.note{font-size:11px;color:#6b7f75;margin-top:8px}
+
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 16px}.tags span{font-size:11.5px;font-weight:600;background:#fff;border:1px solid #DCE4D5;border-radius:99px;padding:3px 10px}
+p,li{font-size:13.5px;line-height:1.6}
+ul{padding-inline-start:18px;margin:0}li{margin-bottom:3px}
+.why{background:#F4F7F1;border-radius:12px;padding:8px 11px;font-size:12.5px;line-height:1.55;margin-top:8px}
+.why b{color:#1F3A30}
+.no li::marker{color:#C0574B}.yes li::marker{color:#1F3A30}
+.step{display:flex;gap:10px;align-items:flex-start;margin-bottom:12px}.step:last-child{margin-bottom:0}
+.step h3{font-size:14px;font-weight:700;margin-bottom:2px}
+.warn{background:#FBEDE9;border-right:4px solid #C0574B;border-radius:10px;padding:9px 11px;font-size:13px;line-height:1.55}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px}.mini{background:#F4F7F1;border-radius:12px;padding:8px 10px;font-size:12.5px;line-height:1.45}.mini b{display:block;font-size:13px}
+.foot{font-size:11px;color:#6b7f75;text-align:center;margin-top:6px}
+.gl{background:#FFFDF8;border:1.5px dashed #C9D4C1;border-radius:16px;padding:12px 14px;margin-bottom:14px}
+.gl h2{font-size:14px;margin-bottom:6px}.gl dl{margin:0}.gl dt{font-weight:700;font-size:13px;margin-top:7px}
+.gl dd{margin:0;font-size:12.5px;line-height:1.5;color:#3d5449}
+.t{border-bottom:1.5px dotted #8FA597}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 16px}.tags span{font-size:11.5px;font-weight:600;background:#fff;border:1px solid #DCE4D5;border-radius:99px;padding:3px 10px}
+p,li{font-size:13.5px;line-height:1.6}
+ul{padding-inline-start:18px;margin:0}li{margin-bottom:3px}
+.why{background:#F4F7F1;border-radius:12px;padding:8px 11px;font-size:12.5px;line-height:1.55;margin-top:8px}
+.why b{color:#1F3A30}
+.no li::marker{color:#C0574B}.yes li::marker{color:#1F3A30}
+.step{display:flex;gap:10px;align-items:flex-start;margin-bottom:12px}.step:last-child{margin-bottom:0}
+.step h3{font-size:14px;font-weight:700;margin-bottom:2px}
+.warn{background:#FBEDE9;border-right:4px solid #C0574B;border-radius:10px;padding:9px 11px;font-size:13px;line-height:1.55}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px}.mini{background:#F4F7F1;border-radius:12px;padding:8px 10px;font-size:12.5px;line-height:1.45}.mini b{display:block;font-size:13px}
+.foot{font-size:11px;color:#6b7f75;text-align:center;margin-top:6px}
+.gl{background:#FFFDF8;border:1.5px dashed #C9D4C1;border-radius:16px;padding:12px 14px;margin-bottom:14px}
+.gl h2{font-size:14px;margin-bottom:6px}.gl dl{margin:0}.gl dt{font-weight:700;font-size:13px;margin-top:7px}
+.gl dd{margin:0;font-size:12.5px;line-height:1.5;color:#3d5449}
+.t{border-bottom:1.5px dotted #8FA597}
+.adj{display:grid;gap:8px}
+.lv{border-radius:14px;padding:10px 12px}
+.lv h4{font-size:13.5px;font-weight:800;margin:0 0 2px;display:flex;align-items:center;gap:6px}
+.lv .who{font-size:12px;color:#4a6157;margin-bottom:5px}
+.lv ul{padding-inline-start:16px}.lv li{font-size:12.8px;margin-bottom:2px}
+.lv.s{background:#FBEDE9;border:1.5px solid #E9A9A1}.lv.m{background:#F4F7F1;border:1.5px solid #DCE4D5}.lv.r{background:#EEF2EA;border:1.5px solid #B9C8B0}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block}
+.grp{display:grid;gap:6px;margin:6px 0 10px}
+.grp div{border-radius:12px;padding:7px 10px;font-size:12.3px;line-height:1.45}
+.grp b{font-size:12.8px}
+.grp .s{background:#FBEDE9;border:1.5px solid #E9A9A1}.grp .m{background:#F4F7F1;border:1.5px solid #DCE4D5}.grp .r{background:#EEF2EA;border:1.5px solid #B9C8B0}
+table.adj{width:100%;border-collapse:separate;border-spacing:3px;table-layout:fixed;margin-top:4px}
+table.adj th{font-size:11.5px;font-weight:800;padding:6px 3px;border-radius:8px;color:#fff}
+table.adj th.p{background:none;color:#1F3A30;text-align:right;width:23%}
+table.adj th.s{background:#C0574B}table.adj th.m{background:#8FA597}table.adj th.r{background:#1F3A30}
+table.adj td{font-size:11.6px;line-height:1.35;padding:6px 4px;border-radius:8px;vertical-align:top;text-align:center}
+table.adj td.p{font-weight:700;text-align:right;background:#FBF8F1}
+table.adj td.s{background:#FBEDE9}table.adj td.m{background:#F4F7F1}table.adj td.r{background:#EEF2EA}
+.fitz{display:flex;gap:4px;margin:4px 0 2px}.fitz span{flex:1;height:22px;border-radius:6px;font-size:10.5px;font-weight:700;display:grid;place-items:center;color:#1F3A30}
+.fitzl{display:flex;justify-content:space-between;font-size:10.5px;color:#4a6157;margin-bottom:8px}
+/* photos inside steps (owner-supplied images/) */
+figure.ph{margin:8px 0 2px}figure.ph img{display:block;width:100%;border-radius:14px;aspect-ratio:6/7;object-fit:cover}
+figure.ph figcaption,figure.anat figcaption{font-size:11.5px;color:#5d7268;margin-top:4px;line-height:1.45}
+/* labelled anatomy figure */
+figure.anat{margin:0 0 14px}.pins{position:relative;border-radius:18px;overflow:hidden}.pins img{display:block;width:100%}
+.pin{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:var(--g);color:#fff;font-size:11.5px;font-weight:800;display:grid;place-items:center;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.3)}
+.pin.s{position:static;transform:none;flex:none;margin-top:2px}
+.mks{display:grid;gap:10px}.mk{display:flex;gap:9px;align-items:flex-start;border-top:1px dashed #E3E9DE;padding-top:9px}.mk:first-child{border-top:0;padding-top:0}
+.mk small{color:#7a8f84;font-size:11px}.mk p{font-size:12.8px;line-height:1.5;margin-top:2px}.mk p.mt{background:#F4F7F1;border-radius:9px;padding:4px 8px;margin-top:4px}
+.fbar{position:sticky;top:0;z-index:5;background:var(--c);padding:10px 0 8px;border-bottom:1px solid #E3E9DE;margin-bottom:12px}
+.brand{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.brand input[type=text]{flex:1;min-width:120px;font:inherit;font-size:13px;padding:7px 10px;border:1px solid #CBD6C4;border-radius:10px;background:#fff}
+.btn{font:inherit;font-size:12.5px;font-weight:700;padding:7px 12px;border-radius:99px;border:1.5px solid #1F3A30;background:#fff;color:#1F3A30;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.p{background:#1F3A30;color:#fff}
+.hub a.fl{display:flex;justify-content:space-between;gap:10px;align-items:center;background:#fff;border-radius:14px;padding:11px 13px;margin-bottom:8px;text-decoration:none;color:#1F3A30;box-shadow:0 1px 0 rgba(31,58,48,.06),0 4px 12px rgba(31,58,48,.05)}
+.fl b{font-size:14px}.fl small{display:block;font-size:11.5px;color:#5d7268}.fl .who{font-size:11px;font-weight:700;border-radius:99px;padding:2px 8px;background:#F4F7F1;white-space:nowrap}
+.form{background:#fff;border-radius:18px;padding:16px 16px 18px;margin-bottom:18px}
+.fhead{display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:2px solid #1F3A30;padding-bottom:10px;margin-bottom:10px}
+.fhead img{max-height:52px;max-width:150px;object-fit:contain}
+.fhead .biz{font-size:12px;color:#4a6157;text-align:left}
+.form h2{font-size:18px;margin:4px 0}
+.fmeta{font-size:11.5px;color:#5d7268;margin-bottom:8px}
+.fq{padding:8px 0;border-bottom:1px dashed #DCE4D5;font-size:13.5px;line-height:1.5}
+.fsec{font-size:13px;font-weight:800;margin:14px 0 2px;color:#1F3A30;background:#F4F7F1;border-radius:8px;padding:4px 8px}
+.opts{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:4px;font-size:12.5px}
+.opts span::before{content:"";display:inline-block;width:12px;height:12px;border:1.5px solid #1F3A30;border-radius:3px;margin-inline-end:5px;vertical-align:-2px}
+.line{border-bottom:1px solid #1F3A30;height:22px;margin-top:4px}.lines .line{height:24px}
+.guide{display:none;margin-top:5px;font-size:12px;background:#FBEDE9;border-right:3px solid #C0574B;border-radius:6px;padding:4px 8px}
+body.showguide .guide{display:block}
+.sign{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px;font-size:12px}
+.sign div{border-top:1px solid #1F3A30;padding-top:3px}
+.flink{display:inline-flex;align-items:center;gap:4px;font-weight:700;color:#1F3A30;background:#F4F7F1;border:1.5px solid #B9C8B0;border-radius:99px;padding:1px 9px;text-decoration:none;font-size:12.5px;white-space:nowrap}
+.flink::before{content:"📄"}
+.formsbox{display:flex;flex-wrap:wrap;gap:6px}
+@media print{body{background:#fff;width:auto;padding:0}.fbar,.hub,.noprint{display:none!important}.form{page-break-after:always;box-shadow:none;border-radius:0;padding:0}.guide{display:none!important}}
+</style><style>.pbnav{position:sticky;top:0;z-index:50;display:flex;gap:6px;overflow-x:auto;background:#1F3A30;padding:8px 10px;margin:-22px -16px 14px;scrollbar-width:none}
+.pbnav a{flex:none;color:#fff;text-decoration:none;font:600 14px Heebo,sans-serif;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.12)}.pbnav a.on{background:#E9A9A1;color:#1F3A30}
+.bar,.box{top:50px}#res{scroll-margin-top:120px}@media print{.pbnav{display:none}}</style></head><body><nav class="pbnav" aria-label="ניווט"><a href="index.html">חיפוש</a><a href="finder.html">מצאי פרוטוקול</a><a href="moments.html">מה עושים כשזה קורה</a><a href="forms.html">טפסים</a><a href="handouts.html">דפים ללקוחה</a></nav><div class="kick">פרק 2 · ייעוץ ואבחון עור · פרוטוקול 2.5</div><h1>בדיקת רגישות למכשירים</h1><div class="sub">ביקור ראשון לפני טיפול במכשיר: שאלון מכשירים, בדיקה קצרה של אור או שאיבה על אזור קטן, וקריאה של התגובה לפני שמתחילים סדרה.</div><div class="tags"><span>אזור בדיקה קטן</span><span><span dir="ltr" style="unicode-bidi:isolate">20–30</span> דקות</span><span>כל סוגי העור, בהתאמה</span><span>לפני כל מכשיר חדש</span></div><div class="card"><h2>מה זה ולמה זה עובד</h2><p>לפני הטיפול הראשון במכשיר עוברים על שאלון המכשירים ובודקים את המכשיר על אזור קטן ונסתר, בהגדרה העדינה ביותר. במכשיר אור (כמו <span class="t">LED</span>) בודקים אם העור מגיב לאור. במכשיר שאיבה (כמו <span class="t">ואקום</span> בהוצאות או בניקוי) בודקים אם נשארים סימנים אדומים או נימים.</p><div class="why"><b>למה זה עובד:</b> כל מכשיר מגיב אחרת על כל עור. תרופות שמרגישות לשמש, נימים שבירים או מדללי דם משנים את התגובה. בדיקה קטנה מראה את זה על שטח בגודל מטבע, ולא על כל הפנים.</div></div><div class="card"><h2>למי זה מתאים</h2><div class="yes"><ul><li>כל לקוחה לפני טיפול ראשון במכשיר במכון</li><li>לקוחה שעברה בעבר טיפול במכשיר אחר, אבל לא אצלך</li><li>עור עם נימים, עור דק או נוטה לסימנים כחולים</li><li>לקוחה שנוטלת תרופות קבועות</li></ul></div></div><div class="card"><h2>מתי לא לטפל (התוויות נגד)</h2><div class="no"><ul><li>קוצב לב, דפיברילטור או שתל אלקטרוני: לא בודקים ולא מטפלים במכשיר חשמלי. מציעים טיפול ידני</li><li>אפילפסיה: לא בודקים ולא מטפלים במכשירי אור או זרם</li><li>הריון והנקה: השיחה מותרת, אבל לא עושים בדיקת מכשיר ולא טיפול במכשיר. מציעים טיפול פנים קלאסי עדין (3.1)</li><li>זיהום, הרפס פעיל, פצע פתוח או נגע חשוד באזור: לא מטפלים באזור</li><li>סרטן בטיפול: לא מטפלים במכשירים</li></ul></div><h3 style="margin-top:8px">מטפלים, אבל בהתאמה</h3><div class=""><ul><li>תרופות שמרגישות לאור: לא בודקים מכשיר אור עד שמבררים את התרופה. מכשיר שאיבה אפשר</li><li>נימים נראים, רוזציאה, מדללי דם או נטייה לסימנים כחולים: לא עושים שאיבה באזור. בוחרים ניקוי והוצאות בלי שאיבה</li><li>סוכרת או ירידה בתחושה: עובדים לאט ושואלים כל הזמן, כי היא לא תמיד מרגישה חום או לחץ</li><li>שתל מתכתי באזור: לא מעבירים זרם מעליו</li></ul></div><div class="why"><b>למה:</b> זרם, אור ושאיבה משפיעים לא רק על העור. אצל לקוחה עם קוצב, אפילפסיה או בהריון, הסיכון לא תלוי בעוצמה, ולכן לא בודקים בכלל.</div></div><div class="card"><h2>התאמה לפי סוג העור: מחמיר או פחות מחמיר</h2><p>הבדיקה תמיד מתחילה בהגדרה העדינה ביותר, לפי הוראות היצרן וההכשרה שלך, ובאף עמודה לא מציינים כאן מספרים. העמודה קובעת כמה זמן מחכים לקריאה וכמה לאט מתקדמים. משתמשים ב<span class="t">סולם פיצפטריק</span> וב<a class="flink" href="forms.html#skin-assessment">טופס אבחון עור</a>. כשיש ספק, עובדים במחמירה.</p><div class="fitz"><span style="background:#F7E3D6">I</span><span style="background:#EFCFB8">II</span><span style="background:#DDB08F">III</span><span style="background:#B98461;color:#fff">IV</span><span style="background:#8A5A3C;color:#fff">V</span><span style="background:#4E3326;color:#fff">VI</span></div>
+<div class="fitzl"><span>עור בהיר, נשרף מהר</span><span>עור כהה, נוטה לכתמים אחרי טיפול</span></div>
+<div class="grp"><div class="s"><b>מחמיר:</b> עור כהה (פיצפטריק IV–VI), נימים נראים או <span class="t">רוזציאה</span>, עור דק, מדללי דם, תרופות שמרגישות לאור, סוכרת.</div><div class="m"><b>רגיל:</b> עור בהיר עד בינוני (פיצפטריק II–III), בריא, בלי רגישות ידועה.</div><div class="r"><b>פחות מחמיר:</b> עור עבה, בלי נימים, שכבר עבר טיפול באותו סוג מכשיר בלי תגובה.</div></div><table class="adj"><tr><th class="p"></th><th class="s">מחמיר</th><th class="m">רגיל</th><th class="r">פחות מחמיר</th></tr><tr><td class="p">הגדרה בבדיקה</td><td class="s">העדינה ביותר, לזמן קצר</td><td class="m">העדינה ביותר</td><td class="r">העדינה ביותר</td></tr><tr><td class="p">אזור הבדיקה</td><td class="s">מאחורי האוזן או מתחת לקו הלסת</td><td class="m">קו הלסת או הלחי החיצונית</td><td class="r">קו הלסת</td></tr><tr><td class="p">קריאה</td><td class="s">מיד, ושוב אחרי <span dir="ltr" style="unicode-bidi:isolate">24–72</span> שעות</td><td class="m">מיד, ושוב למחרת</td><td class="r">מיד, ושואלים למחרת</td></tr><tr><td class="p">טיפול ראשון</td><td class="s">הגדרה עדינה, אזור אחד, זמן קצר</td><td class="m">הגדרה עדינה, כל הפנים</td><td class="r">הגדרה עדינה, כל הפנים</td></tr><tr><td class="p">העלאה</td><td class="s">רק אחרי 2 טיפולים בלי תגובה</td><td class="m">אחרי טיפול בלי תגובה, צעד קטן</td><td class="r">אחרי טיפול בלי תגובה</td></tr></table><div class="why"><b>למה:</b> בעור כהה חום וגירוי משאירים כתם (<span class="t">PIH</span>). בנימים ובמדללי דם שאיבה משאירה סימנים ושטפי דם. לכן קוראים גם אחרי יום-יומיים, ולא רק מיד.</div></div><div class="card"><h2>הכנה לפני הטיפול</h2><div class="grid2"><div class="mini"><b>בתור</b>מבקשים להגיע בלי איפור, להוריד תכשיטים ופירסינג בפנים, ולהביא רשימת תרופות.</div><div class="mini"><b>לפני שמתחילים</b><a class="flink" href="forms.html#general">הצהרת בריאות כללית</a> ו<a class="flink" href="forms.html#devices">נספח הצהרת בריאות: טיפול במכשירים</a> מלאים וחתומים. עדשות מגע מוציאים.</div></div><div class="why"><b>למה בלי תכשיטים:</b> מתכת מוליכה זרם וחום, ותכשיט קרוב לאזור עלול לגרום לכוויה.</div></div><div class="card"><h2>ציוד</h2><div class=""><ul><li>המכשיר שמתוכנן לסדרה, נקי ומחוטא, עם חלקים חד-פעמיים חדשים</li><li>משקפי מגן ללקוחה ולך במכשיר אור</li><li>מנקה עדין, פדים, ג'ל או מוליך לפי היצרן</li><li>קומפרס קריר</li><li>תיק לקוחה, שעון ותעודת ההכשרה שלך למכשיר</li></ul></div></div><div class="card"><h2>הטפסים לטיפול הזה</h2><div class="formsbox"><a class="flink" href="forms.html#general">הצהרת בריאות כללית</a><a class="flink" href="forms.html#treatment-consent">הסכמה לטיפול</a><a class="flink" href="forms.html#skin-assessment">טופס אבחון עור</a><a class="flink" href="forms.html#devices">נספח הצהרת בריאות: טיפול במכשירים</a></div><div class="why"><b>איך:</b> לוחצים על טופס, מוסיפים פעם אחת את הלוגו ושם העסק שלך, ומדפיסים או שולחים ללקוחה.</div></div><div class="card"><h2>שלבי הטיפול</h2><div class="step"><span class="n">1</span><div><h3>שאלון מכשירים</h3><p>עוברות יחד על <a class="flink" href="forms.html#general">הצהרת בריאות כללית</a> ועל <a class="flink" href="forms.html#devices">נספח הצהרת בריאות: טיפול במכשירים</a>: קוצב לב, שתלים, אפילפסיה, הריון, סוכרת, מדללי דם, תרופות שמרגישות לאור, הרפס, וטיפולים אחרונים באזור.</p><div class="why"><b>למה בנפרד:</b> שאלות המכשירים לא תמיד מופיעות בהצהרה הכללית, והן עונות על השאלה אם בכלל מותר לחבר את הלקוחה למכשיר.</div></div></div><div class="step"><span class="n">2</span><div><h3>בדיקת המכשיר</h3><p>לפני שהלקוחה שוכבת: בודקות שאין נזק בכבלים, שהחלקים נקיים ומחוטאים, ושהחלקים החד-פעמיים חדשים. מוודאות שהמכשיר על הגדרה העדינה ביותר.</p><div class="why"><b>למה:</b> רוב הכוויות במכשירים קורות מתקלה או מהגדרה שנשארה מהלקוחה הקודמת.</div></div></div><div class="step"><span class="n">3</span><div><h3>הכנת האזור</h3><p>מנקות את אזור הבדיקה ומייבשות. במכשיר אור: משקפי מגן לשתיכן. בשאיבה: מורחות שמן או ג'ל לפי היצרן, כדי שהראש יחליק.</p><div class="why"><b>למה משקפיים גם לך:</b> אור חזק פוגע בעיניים גם כשלא מסתכלים ישר עליו.</div></div></div><div class="step"><span class="n">4</span><div><h3>בדיקת אור</h3><p>מפעילות את מכשיר האור על אזור הבדיקה בהגדרה העדינה, לזמן קצר לפי היצרן. שואלות כל הזמן מה היא מרגישה. לא עוזבות את הלקוחה כשהמכשיר פועל.</p><div class="why"><b>למה לשאול:</b> חום או עקצוץ חריג הם סימן ראשון לרגישות לאור, הרבה לפני שרואים משהו.</div></div></div><div class="step"><span class="n">5</span><div><h3>בדיקת שאיבה</h3><p>מעבירות את ראש השאיבה בהגדרה העדינה ביותר על אזור קטן, בתנועה רציפה, בלי לעצור במקום אחד. מסתכלות על העור מיד אחרי.</p><div class="why"><b>למה בתנועה:</b> עצירה במקום אחד מרכזת את השאיבה ויוצרת סימן עגול או שטף דם קטן.</div></div></div><div class="step"><span class="n">6</span><div><h3>הרגעה וקריאה ראשונה</h3><p>מניחות קומפרס קריר על האזור. אחרי כמה דקות מסתכלות שוב ורושמות מה ראית. מסבירות ללקוחה מה לחפש בבית.</p><div class="why"><b>למה קריאה שנייה:</b> חלק מהתגובות, כמו כתם כהה או סימן כחול, מופיעות רק אחרי שעות או ימים.</div></div></div><div class="step"><span class="n">7</span><div><h3>תיעוד והחלטה</h3><p>רושמות בתיק הלקוחה: המכשיר, ההגדרה המדויקת שבה עבדת כפי שהיא מופיעה במכשיר, האזור, והתגובה מיד ולמחרת. אחרי קריאה תקינה קובעים טיפול ראשון בהגדרה עדינה, לפי העמודה.</p><div class="why"><b>למה לרשום את ההגדרה:</b> בטיפול הבא תדעי מאיפה להתחיל, ומה כבר עבר בשלום.</div></div></div></div><div class="card"><h2>הנחיות ללקוחה אחרי הטיפול</h2><div class=""><ul><li>אדמומיות קלה עוברת בדרך כלל תוך שעות</li><li>לצלם ולהודיע אם מופיעים כתם כהה, סימן כחול, שלפוחית או נפיחות</li><li>קרם הגנה כל בוקר</li><li>בלי סאונה וחום על האזור באותו יום</li></ul></div><div class="why"><b>למה:</b> אדמומיות שנשארת יותר מיום-יומיים, שלפוחית או כתם אחרי מכשיר הם סימן שהעור הגיב חזק. זה משנה את כל התוכנית.</div></div><div class="card"><h2>מתי לפנות לרופא</h2><div class="warn">מפנים לרופא אחרי כוויה, שלפוחית, נפיחות או שינוי צבע לא צפוי אחרי מכשיר. אדמומיות או נפיחות שנמשכות יותר מ-<span dir="ltr" style="unicode-bidi:isolate">24–72</span> שעות. סימני זיהום. לקוחה עם מחלה, תרופה או שתל שאת לא יודעת אם הם מתאימים למכשיר: לא מטפלים במכשיר, וממליצים לה לשאול את הרופא שמטפל בה.</div></div><div class="card"><h2>סדרה והתקדמות</h2><div class="grid2"><div class="mini"><b>מתי חוזרים על הבדיקה</b>לפני כל מכשיר חדש, אחרי החלפת ראש או מכשיר, ואחרי תרופה חדשה.</div><div class="mini"><b>תיעוד חובה</b>שאלון המכשירים, המכשיר והחלקים החד-פעמיים, ההגדרה המדויקת, האזור, התגובה מיד ולמחרת, ותמונה בהסכמה.</div></div><div class="why"><b>למה:</b> תרופה חדשה שמרגישה לאור יכולה להפוך מכשיר שהיה בטוח לסיכון.</div></div><div class="card"><h2>טיפ מקצועי</h2><p>שאלי בכל ביקור "התחלת לקחת משהו חדש?" לפני שמדליקים מכשיר אור. אנטיביוטיקה לשבוע, שהלקוחה לא חושבת עליה כתרופה קבועה, יכולה להספיק כדי לשנות את התגובה.</p></div><div class="gl"><h2>מילון הדף: מה פירוש המונחים</h2><dl><dt>LED</dt><dd>מכשיר שמאיר על העור באור בצבעים שונים, בלי חום חזק. תמיד עם משקפי מגן.</dd><dt>ואקום</dt><dd>שאיבה: ראש שיונק את העור בעדינות, לניקוי או להוצאות. עלול להשאיר סימנים בעור עם נימים.</dd><dt>סולם פיצפטריק</dt><dd>סולם של 6 סוגי עור לפי הגוון ולפי איך העור מגיב לשמש. I הכי בהיר, VI הכי כהה.</dd><dt>רוזציאה</dt><dd>מצב עור כרוני של אדמומיות בלחיים ובאף ונימים נראים. העור מגיב חזק לחום ולגירוי.</dd><dt>PIH</dt><dd>כתם כהה שנשאר אחרי גירוי, חום או טיפול חזק מדי. שכיח בעור כהה.</dd></dl></div><div class="foot">טיוטה לפני אימות מקורות · עוצמות וזמנים מדויקים תמיד לפי היצרן</div></body></html>

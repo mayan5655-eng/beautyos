@@ -1,0 +1,113 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta name="robots" content="noindex,nofollow"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon.png"><meta name="theme-color" content="#1F3A30"><script>(function(){var ok=false;try{ok=localStorage.getItem('pb-unlock')==="13kisqe"}catch(e){}
+if(!ok&&!/(^|\/)(index\.html)?$/.test(location.pathname))location.replace('index.html');
+if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js');})()</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LED אדום ואינפרא-אדום להתחדשות</title><style>
+@font-face{font-family:Heebo;src:url(Heebo.ttf);font-weight:100 900}
+:root{--g:#1F3A30;--p:#E9A9A1;--pe:#FBEDE9;--s:#DCE4D5;--c:#FBF8F1;--r:#C0574B}
+*{box-sizing:border-box;margin:0}
+body{font-family:Heebo,sans-serif;background:var(--c);color:var(--g);max-width:480px;margin:0 auto;padding:22px 16px 28px}
+.kick{font-size:11px;letter-spacing:.12em;color:#7a8f84;font-weight:600}
+h1{font-size:22px;font-weight:800;margin:4px 0 2px}
+.sub{font-size:13px;color:#4a6157;margin-bottom:16px}
+.card{background:#fff;border-radius:18px;padding:14px 14px 12px;margin-bottom:14px;box-shadow:0 1px 0 rgba(31,58,48,.06),0 6px 18px rgba(31,58,48,.06)}
+.card h2{font-size:15px;font-weight:700;display:flex;gap:8px;align-items:center;margin-bottom:8px}
+.n{width:22px;height:22px;border-radius:50%;background:var(--g);color:#fff;font-size:12px;display:grid;place-items:center;flex:none}
+svg{display:block;width:100%;height:auto}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;margin-top:6px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-inline-end:5px;vertical-align:-1px}
+.scale{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:4px}
+.sw{border-radius:12px;padding:8px 6px 7px;text-align:center;font-size:11.5px;line-height:1.3}
+.sw b{display:block;font-size:12.5px}
+.sw .face{height:34px;border-radius:50%/60%;margin:0 auto 6px;width:34px;border:1.5px solid rgba(31,58,48,.25)}
+.tag{display:inline-block;margin-top:5px;font-size:10.5px;font-weight:700;padding:2px 7px;border-radius:99px}
+.note{font-size:11px;color:#6b7f75;margin-top:8px}
+
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 16px}.tags span{font-size:11.5px;font-weight:600;background:#fff;border:1px solid #DCE4D5;border-radius:99px;padding:3px 10px}
+p,li{font-size:13.5px;line-height:1.6}
+ul{padding-inline-start:18px;margin:0}li{margin-bottom:3px}
+.why{background:#F4F7F1;border-radius:12px;padding:8px 11px;font-size:12.5px;line-height:1.55;margin-top:8px}
+.why b{color:#1F3A30}
+.no li::marker{color:#C0574B}.yes li::marker{color:#1F3A30}
+.step{display:flex;gap:10px;align-items:flex-start;margin-bottom:12px}.step:last-child{margin-bottom:0}
+.step h3{font-size:14px;font-weight:700;margin-bottom:2px}
+.warn{background:#FBEDE9;border-right:4px solid #C0574B;border-radius:10px;padding:9px 11px;font-size:13px;line-height:1.55}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px}.mini{background:#F4F7F1;border-radius:12px;padding:8px 10px;font-size:12.5px;line-height:1.45}.mini b{display:block;font-size:13px}
+.foot{font-size:11px;color:#6b7f75;text-align:center;margin-top:6px}
+.gl{background:#FFFDF8;border:1.5px dashed #C9D4C1;border-radius:16px;padding:12px 14px;margin-bottom:14px}
+.gl h2{font-size:14px;margin-bottom:6px}.gl dl{margin:0}.gl dt{font-weight:700;font-size:13px;margin-top:7px}
+.gl dd{margin:0;font-size:12.5px;line-height:1.5;color:#3d5449}
+.t{border-bottom:1.5px dotted #8FA597}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 16px}.tags span{font-size:11.5px;font-weight:600;background:#fff;border:1px solid #DCE4D5;border-radius:99px;padding:3px 10px}
+p,li{font-size:13.5px;line-height:1.6}
+ul{padding-inline-start:18px;margin:0}li{margin-bottom:3px}
+.why{background:#F4F7F1;border-radius:12px;padding:8px 11px;font-size:12.5px;line-height:1.55;margin-top:8px}
+.why b{color:#1F3A30}
+.no li::marker{color:#C0574B}.yes li::marker{color:#1F3A30}
+.step{display:flex;gap:10px;align-items:flex-start;margin-bottom:12px}.step:last-child{margin-bottom:0}
+.step h3{font-size:14px;font-weight:700;margin-bottom:2px}
+.warn{background:#FBEDE9;border-right:4px solid #C0574B;border-radius:10px;padding:9px 11px;font-size:13px;line-height:1.55}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px}.mini{background:#F4F7F1;border-radius:12px;padding:8px 10px;font-size:12.5px;line-height:1.45}.mini b{display:block;font-size:13px}
+.foot{font-size:11px;color:#6b7f75;text-align:center;margin-top:6px}
+.gl{background:#FFFDF8;border:1.5px dashed #C9D4C1;border-radius:16px;padding:12px 14px;margin-bottom:14px}
+.gl h2{font-size:14px;margin-bottom:6px}.gl dl{margin:0}.gl dt{font-weight:700;font-size:13px;margin-top:7px}
+.gl dd{margin:0;font-size:12.5px;line-height:1.5;color:#3d5449}
+.t{border-bottom:1.5px dotted #8FA597}
+.adj{display:grid;gap:8px}
+.lv{border-radius:14px;padding:10px 12px}
+.lv h4{font-size:13.5px;font-weight:800;margin:0 0 2px;display:flex;align-items:center;gap:6px}
+.lv .who{font-size:12px;color:#4a6157;margin-bottom:5px}
+.lv ul{padding-inline-start:16px}.lv li{font-size:12.8px;margin-bottom:2px}
+.lv.s{background:#FBEDE9;border:1.5px solid #E9A9A1}.lv.m{background:#F4F7F1;border:1.5px solid #DCE4D5}.lv.r{background:#EEF2EA;border:1.5px solid #B9C8B0}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block}
+.grp{display:grid;gap:6px;margin:6px 0 10px}
+.grp div{border-radius:12px;padding:7px 10px;font-size:12.3px;line-height:1.45}
+.grp b{font-size:12.8px}
+.grp .s{background:#FBEDE9;border:1.5px solid #E9A9A1}.grp .m{background:#F4F7F1;border:1.5px solid #DCE4D5}.grp .r{background:#EEF2EA;border:1.5px solid #B9C8B0}
+table.adj{width:100%;border-collapse:separate;border-spacing:3px;table-layout:fixed;margin-top:4px}
+table.adj th{font-size:11.5px;font-weight:800;padding:6px 3px;border-radius:8px;color:#fff}
+table.adj th.p{background:none;color:#1F3A30;text-align:right;width:23%}
+table.adj th.s{background:#C0574B}table.adj th.m{background:#8FA597}table.adj th.r{background:#1F3A30}
+table.adj td{font-size:11.6px;line-height:1.35;padding:6px 4px;border-radius:8px;vertical-align:top;text-align:center}
+table.adj td.p{font-weight:700;text-align:right;background:#FBF8F1}
+table.adj td.s{background:#FBEDE9}table.adj td.m{background:#F4F7F1}table.adj td.r{background:#EEF2EA}
+.fitz{display:flex;gap:4px;margin:4px 0 2px}.fitz span{flex:1;height:22px;border-radius:6px;font-size:10.5px;font-weight:700;display:grid;place-items:center;color:#1F3A30}
+.fitzl{display:flex;justify-content:space-between;font-size:10.5px;color:#4a6157;margin-bottom:8px}
+/* photos inside steps (owner-supplied images/) */
+figure.ph{margin:8px 0 2px}figure.ph img{display:block;width:100%;border-radius:14px;aspect-ratio:6/7;object-fit:cover}
+figure.ph figcaption,figure.anat figcaption{font-size:11.5px;color:#5d7268;margin-top:4px;line-height:1.45}
+/* labelled anatomy figure */
+figure.anat{margin:0 0 14px}.pins{position:relative;border-radius:18px;overflow:hidden}.pins img{display:block;width:100%}
+.pin{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:var(--g);color:#fff;font-size:11.5px;font-weight:800;display:grid;place-items:center;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.3)}
+.pin.s{position:static;transform:none;flex:none;margin-top:2px}
+.mks{display:grid;gap:10px}.mk{display:flex;gap:9px;align-items:flex-start;border-top:1px dashed #E3E9DE;padding-top:9px}.mk:first-child{border-top:0;padding-top:0}
+.mk small{color:#7a8f84;font-size:11px}.mk p{font-size:12.8px;line-height:1.5;margin-top:2px}.mk p.mt{background:#F4F7F1;border-radius:9px;padding:4px 8px;margin-top:4px}
+.fbar{position:sticky;top:0;z-index:5;background:var(--c);padding:10px 0 8px;border-bottom:1px solid #E3E9DE;margin-bottom:12px}
+.brand{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.brand input[type=text]{flex:1;min-width:120px;font:inherit;font-size:13px;padding:7px 10px;border:1px solid #CBD6C4;border-radius:10px;background:#fff}
+.btn{font:inherit;font-size:12.5px;font-weight:700;padding:7px 12px;border-radius:99px;border:1.5px solid #1F3A30;background:#fff;color:#1F3A30;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.p{background:#1F3A30;color:#fff}
+.hub a.fl{display:flex;justify-content:space-between;gap:10px;align-items:center;background:#fff;border-radius:14px;padding:11px 13px;margin-bottom:8px;text-decoration:none;color:#1F3A30;box-shadow:0 1px 0 rgba(31,58,48,.06),0 4px 12px rgba(31,58,48,.05)}
+.fl b{font-size:14px}.fl small{display:block;font-size:11.5px;color:#5d7268}.fl .who{font-size:11px;font-weight:700;border-radius:99px;padding:2px 8px;background:#F4F7F1;white-space:nowrap}
+.form{background:#fff;border-radius:18px;padding:16px 16px 18px;margin-bottom:18px}
+.fhead{display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:2px solid #1F3A30;padding-bottom:10px;margin-bottom:10px}
+.fhead img{max-height:52px;max-width:150px;object-fit:contain}
+.fhead .biz{font-size:12px;color:#4a6157;text-align:left}
+.form h2{font-size:18px;margin:4px 0}
+.fmeta{font-size:11.5px;color:#5d7268;margin-bottom:8px}
+.fq{padding:8px 0;border-bottom:1px dashed #DCE4D5;font-size:13.5px;line-height:1.5}
+.fsec{font-size:13px;font-weight:800;margin:14px 0 2px;color:#1F3A30;background:#F4F7F1;border-radius:8px;padding:4px 8px}
+.opts{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:4px;font-size:12.5px}
+.opts span::before{content:"";display:inline-block;width:12px;height:12px;border:1.5px solid #1F3A30;border-radius:3px;margin-inline-end:5px;vertical-align:-2px}
+.line{border-bottom:1px solid #1F3A30;height:22px;margin-top:4px}.lines .line{height:24px}
+.guide{display:none;margin-top:5px;font-size:12px;background:#FBEDE9;border-right:3px solid #C0574B;border-radius:6px;padding:4px 8px}
+body.showguide .guide{display:block}
+.sign{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px;font-size:12px}
+.sign div{border-top:1px solid #1F3A30;padding-top:3px}
+.flink{display:inline-flex;align-items:center;gap:4px;font-weight:700;color:#1F3A30;background:#F4F7F1;border:1.5px solid #B9C8B0;border-radius:99px;padding:1px 9px;text-decoration:none;font-size:12.5px;white-space:nowrap}
+.flink::before{content:"📄"}
+.formsbox{display:flex;flex-wrap:wrap;gap:6px}
+@media print{body{background:#fff;width:auto;padding:0}.fbar,.hub,.noprint{display:none!important}.form{page-break-after:always;box-shadow:none;border-radius:0;padding:0}.guide{display:none!important}}
+</style><style>.pbnav{position:sticky;top:0;z-index:50;display:flex;gap:6px;overflow-x:auto;background:#1F3A30;padding:8px 10px;margin:-22px -16px 14px;scrollbar-width:none}
+.pbnav a{flex:none;color:#fff;text-decoration:none;font:600 14px Heebo,sans-serif;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.12)}.pbnav a.on{background:#E9A9A1;color:#1F3A30}
+.bar,.box{top:50px}#res{scroll-margin-top:120px}@media print{.pbnav{display:none}}</style></head><body><nav class="pbnav" aria-label="ניווט"><a href="index.html">חיפוש</a><a href="finder.html">מצאי פרוטוקול</a><a href="moments.html">מה עושים כשזה קורה</a><a href="forms.html">טפסים</a><a href="handouts.html">דפים ללקוחה</a></nav><div class="kick">פרק 10 · מכשירים: אור, חמצן וקור · פרוטוקול 10.2</div><h1>LED אדום ואינפרא-אדום להתחדשות</h1><div class="sub">אור אדום, ובמכשירים שיש בהם גם אינפרא-אדום, בסדרה של כארבעה שבועות, לקווים עדינים ולעור שנפגע מהשמש. בלי חום ובלי השבתה.</div><div class="tags"><span>עומק: אור, בלי חום</span><span><span dir="ltr" style="unicode-bidi:isolate">20–30</span> דקות</span><span>קווים עדינים ונזקי שמש</span><span>סדרה של כ-4 שבועות</span></div><div class="card"><h2>מה זה ולמה זה עובד</h2><p>אור <span class="t">LED</span> אדום ואור <span class="t">אינפרא-אדום</span> נקלטים בתאי העור ומשפיעים על הפעילות שלהם, בלי חום (במקצוע: <span class="t">פוטוביומודולציה</span>). מניחים פאנל מעל הפנים לזמן שהיצרן מגדיר, בסדרה.</p><div class="why"><b>מה ידוע:</b> יש ראיות מתונות לשיפור במראה קווים עדינים ונזקי שמש, ולהחלמה מהירה יותר של העור אחרי טיפולים. השינוי הדרגתי ונראה אחרי סדרה, לא אחרי טיפול אחד. בטווח הקצר האור נחשב בטוח.</div></div><div class="card"><h2>למי זה מתאים</h2><div class="yes"><ul><li>קווים עדינים ועור שאיבד זוהר</li><li>עור עם נזקי שמש: מרקם לא אחיד, גוון עמום</li><li>לקוחה שרוצה טיפול בלי חום, קילוף או השבתה</li><li>כל גווני העור</li></ul></div></div><div class="card"><h2>מתי לא לטפל (התוויות נגד)</h2><div class="no"><ul><li>נוטלת תרופה או תוסף שמגבירים <span class="t">רגישות לאור</span> (אנטיביוטיקה מסוג טטרציקלין, רואקוטן, היפריקום ועוד): לא מאירים</li><li>רגישות לאור ידועה, מחלה שמחמירה באור, או <span class="t">בדיקת רגישות לאור</span> שהשאירה אדמומיות שעתיים ומעלה</li><li>אפילפסיה או פרכוסים, אצל הלקוחה או אצלך: אור מהבהב עלול לעורר התקף</li><li>הריון והנקה: לא מטפלים ב-LED. דוחים לאחרי ההנקה, ובינתיים מציעים טיפול פנים קלאסי עדין (3.1)</li><li>סרטן פעיל או בטיפול: לא מאירים</li><li>זריקת סטרואידים (קורטיזון) באזור בזמן האחרון</li><li>ילדות מתחת לגיל 13: היצרנים לא בדקו</li><li>פצע פתוח, זיהום או הרפס פעיל באזור</li></ul></div><h3 style="margin-top:8px">מטפלים, אבל בהתאמה</h3><div class=""><ul><li>פחד ממקומות סגורים או התקפי חרדה: פאנל פתוח מעל הפנים, לא מסכה שסוגרת אותן</li><li><span class="t">מלזמה</span> או עור כהה עם נטייה לכתמים: עמודה מחמירה, ובודקים בכל טיפול שהכתמים לא מתכהים</li><li>רטינול או רטינואיד ביתי: לא מורחים לפני האור, רק אחריו או בערב</li></ul></div><div class="why"><b>למה:</b> אור LED לא מחמם ולא פוגע בעור, אבל הוא נקלט בו. תרופות וצמחים מסוימים הופכים את העור לרגיש לאור, והתגובה יכולה להיות אדמומיות או כתמים. הבהוב של אור עלול לעורר התקף אצל מי שנוטה לפרכוסים, ולכן זה נכון גם לגבייך. בהריון ובהנקה הבטיחות לא נבדקה, ולכן דוחים.</div></div><div class="card"><h2>התאמה לפי סוג העור: מחמיר או פחות מחמיר</h2><p>אור אדום עדין לרוב העורות. קובעים קבוצה לפי <span class="t">סולם פיצפטריק</span>, נטייה לכתמים ורגישות, לפי ה<a class="flink" href="forms.html#skin-assessment">טופס אבחון עור</a>. כשיש ספק, עמודה מחמירה.</p><div class="fitz"><span style="background:#F7E3D6">I</span><span style="background:#EFCFB8">II</span><span style="background:#DDB08F">III</span><span style="background:#B98461;color:#fff">IV</span><span style="background:#8A5A3C;color:#fff">V</span><span style="background:#4E3326;color:#fff">VI</span></div>
+<div class="fitzl"><span>עור בהיר, נשרף מהר</span><span>עור כהה, נוטה לכתמים אחרי טיפול</span></div>
+<div class="grp"><div class="s"><b>מחמיר:</b> עור כהה (<span class="t">סולם פיצפטריק</span> IV–VI), <span class="t">מלזמה</span> או נטייה לכתמים, עור רגיש, פעם ראשונה.</div><div class="m"><b>רגיל:</b> עור בהיר עד בינוני (פיצפטריק I–III), בלי נטייה לכתמים.</div><div class="r"><b>פחות מחמיר:</b> לקוחה שעברה כבר סדרה בלי שום תגובה.</div></div><table class="adj"><tr><th class="p"></th><th class="s">מחמיר</th><th class="m">רגיל</th><th class="r">פחות מחמיר</th></tr><tr><td class="p">[[בדיקת רגישות לאור]]</td><td class="s">לפני הסדרה ובכל תרופה חדשה</td><td class="m">לפני הסדרה</td><td class="r">לפני הסדרה</td></tr><tr><td class="p">זמן תוכנית</td><td class="s">הקצר ביותר של היצרן</td><td class="m">לפי היצרן</td><td class="r">לפי היצרן</td></tr><tr><td class="p">תדירות בסדרה</td><td class="s">בתחתית הטווח של היצרן</td><td class="m">לפי היצרן</td><td class="r">לפי היצרן</td></tr><tr><td class="p">רטינול</td><td class="s">רק בבית בערב</td><td class="m">אחרי האור בלבד</td><td class="r">אחרי האור בלבד</td></tr><tr><td class="p">בדיקת כתמים</td><td class="s">בכל טיפול</td><td class="m">כל כמה טיפולים</td><td class="r">כל כמה טיפולים</td></tr></table><div class="why"><b>למה:</b> גם אור אדום הוא אור נראה, ובמלזמה ובעור שנוטה לכתמים כל אור יכול להעמיק פיגמנט. לכן בעמודה המחמירה מתחילים בזמן הקצר ביותר ובודקים כל פעם. ההגדרות המדויקות תמיד לפי היצרן וההכשרה שלך.</div></div><div class="card"><h2>הכנה לפני הטיפול</h2><div class="grid2"><div class="mini"><b>בפגישת הייעוץ</b>שואלים על תרופות ותוספים ועושים <span class="t">בדיקת רגישות לאור</span>.</div><div class="mini"><b>לכל טיפול</b>לבוא בלי איפור אם אפשר, ובלי רטינול על הפנים באותו בוקר.</div></div><div class="why"><b>למה בלי רטינול:</b> רטינול מתפרק באור, ויש מותגים שמזהירים מפני רטינול מתחת ל-LED.</div></div><div class="card"><h2>ציוד</h2><div class=""><ul><li>פאנל LED עם אור אדום (ואינפרא-אדום, אם יש במכשיר)</li><li>משקפי מגן ללקוחה ולך</li><li>מנקה עדין, תכשירים שמתאימים ל-LED</li><li>סרום, קרם לחות, SPF30 ומעלה</li></ul></div></div><div class="card"><h2>הטפסים לטיפול הזה</h2><div class="formsbox"><a class="flink" href="forms.html#general">הצהרת בריאות כללית</a><a class="flink" href="forms.html#treatment-consent">הסכמה לטיפול</a><a class="flink" href="forms.html#skin-assessment">טופס אבחון עור</a><a class="flink" href="forms.html#devices">נספח הצהרת בריאות: טיפול במכשירים</a></div><div class="why"><b>איך:</b> לוחצים על טופס, מוסיפים פעם אחת את הלוגו ושם העסק שלך, ומדפיסים או שולחים ללקוחה.</div></div><div class="card"><h2>שלבי הטיפול</h2><div class="step"><span class="n">1</span><div><h3>שיחה, הצהרת בריאות והסכמה</h3><p>הלקוחה ממלאת <a class="flink" href="forms.html#general">הצהרת בריאות כללית</a> ו<a class="flink" href="forms.html#devices">נספח הצהרת בריאות: טיפול במכשירים</a>. את ממלאת <a class="flink" href="forms.html#skin-assessment">טופס אבחון עור</a> ועוברות יחד על רשימת "מתי לא לטפל": תרופות שמגבירות רגישות לאור, אפילפסיה, הריון והנקה. הלקוחה חותמת על <a class="flink" href="forms.html#treatment-consent">הסכמה לטיפול</a>.</p><div class="why"><b>למה כל פעם:</b> אנטיביוטיקה או תוסף צמחי חדש יכולים להפוך את העור לרגיש לאור, והלקוחה לא תמיד יודעת שזה קשור.</div></div></div><div class="step"><span class="n">2</span><div><h3>בדיקת רגישות לאור</h3><p>בביקור קודם עושים <span class="t">בדיקת רגישות לאור</span>: מאירים אזור קטן באמה כמה דקות, לפי היצרן, והלקוחה בודקת אחרי שעתיים. היום שואלים מה ראתה. חוזרים על הבדיקה בכל תרופה חדשה.</p><div class="why"><b>למה מראש:</b> התגובה לאור מופיעה לפעמים רק אחרי זמן. תגובה על האמה היא אזהרה, תגובה על כל הפנים היא בעיה.</div></div></div><div class="step"><span class="n">3</span><div><h3>עור נקי לגמרי</h3><p>מסירים את כל האיפור, כולל איפור מינרלי וקרם הגנה, מנקים ומייבשים. לא מורחים שום דבר מלבד תכשיר שהיצרן מגדיר כמתאים ל-LED.</p><div class="why"><b>למה:</b> פיגמנטים של איפור, ובמיוחד מינרלים וקרם הגנה, מחזירים ומפזרים את האור, והעור מקבל פחות ממנו. תכשירים מחממים או רגישים לאור לא נכנסים מתחת לפאנל.</div></div></div><div class="step"><span class="n">4</span><div><h3>משקפי מגן ופאנל</h3><p>משקפי מגן ללקוחה ולך. מניחים את הפאנל קרוב ככל האפשר לעור, במרחק שהיצרן מגדיר, ובוחרים את התוכנית של היצרן לצבע שבחרת. נשארים בחדר לכל אורך התוכנית.</p><div class="why"><b>למה משקפיים לשתיכן:</b> האור חזק מספיק כדי לסנוור גם דרך עפעפיים סגורים, והוא משתקף לכל החדר. לקוחה לא נשארת לבד עם מכשיר שפועל.</div></div></div><div class="step"><span class="n">5</span><div><h3>האור</h3><p>מריצים את התוכנית של האור האדום, או האדום והאינפרא-אדום, עד הסוף.</p><div class="why"><b>למה לא להאריך:</b> התוכנית בנויה לפי כמות האור שהעור צריך. הארכה לא מוסיפה ויכולה לחמם.</div></div></div><div class="step"><span class="n">6</span><div><h3>סיום: לחות והגנה</h3><p>עכשיו, אחרי האור, מורחים סרום (ורטינול, אם מתאים לה), קרם לחות ו-SPF30 ומעלה.</p><div class="why"><b>למה אחרי:</b> רטינול וחומרים פעילים אחרים מתפרקים באור. אחרי האור הם עובדים כרגיל.</div></div></div><div class="step"><span class="n">7</span><div><h3>ניקוי המכשיר ותיעוד</h3><p>מכבים את המכשיר. מנקים ומחטאים את משטח הפאנל ומשקפי המגן לפי הוראות היצרן. רושמים בכרטיס הלקוחה: הצבע, התוכנית, הזמן, ותגובת העור.</p><div class="why"><b>למה לתעד:</b> בטיפול הבא תדעי מאיפה להמשיך, ואם תהיה תלונה, התיעוד מגן עלייך.</div></div></div></div><div class="card"><h2>הנחיות ללקוחה אחרי הטיפול</h2><div class=""><ul><li>אין השבתה: אפשר להתאפר</li><li>רטינול רק בערב</li><li>קרם הגנה כל בוקר</li><li>כתם שמתכהה: לצלם ולספר בטיפול הבא</li></ul></div><div class="why"><b>למה הגנה:</b> רוב הקווים העדינים ונזקי השמש באים מהשמש. בלי הגנה יומית, שום סדרה לא תספיק.</div></div><div class="card"><h2>מתי לפנות לרופא</h2><div class="warn">אדמומיות שנשארת יותר משעתיים, פריחה, שלפוחיות או כתמים כהים במקומות שנחשפו לאור. כאב ראש חזק, הפרעה בראייה או תחושת התקף בזמן האור: מכבים, ופונים לעזרה רפואית. מתעדים ומפנים לרופא.</div></div><div class="card"><h2>סדרה והתקדמות</h2><div class="grid2"><div class="mini"><b>סדרה</b>כמה טיפולים בשבוע לאורך כארבעה שבועות, לפי היצרן, ואחר כך תחזוקה לפי מה שרואים.</div><div class="mini"><b>תיעוד חובה</b>בכל טיפול: תוכנית, זמן, תרופות חדשות, ותגובת העור. תמונה בהתחלה ובסוף, באותה תאורה.</div></div><div class="why"><b>למה תמונות:</b> שינוי באור אדום איטי. רק השוואה באותם תנאים מראה אותו.</div></div><div class="card"><h2>טיפ מקצועי</h2><p>אור אדום הוא תוספת מצוינת לטיפולים אחרים, אבל לבד הוא איטי. ללקוחה שרוצה שינוי, בני תוכנית שמשלבת אותו עם טיפוח ביתי והגנה יומית, ולא רק עם עוד אור.</p></div><div class="gl"><h2>מילון הדף: מה פירוש המונחים</h2><dl><dt>LED</dt><dd>נורות שמפיקות אור בצבע אחד, כמעט בלי חום. כל צבע נקלט בעור אחרת: כחול לעור עם פצעונים, אדום להתחדשות ולהרגעה.</dd><dt>אינפרא-אדום</dt><dd>אור שקרוב לאדום אבל העין כמעט לא רואה אותו. מגיע מעט עמוק יותר מהאור האדום.</dd><dt>פוטוביומודולציה</dt><dd>השם המקצועי להשפעה של אור חלש על תאי העור: האור נקלט בתא ומשפיע על הפעילות שלו, בלי חום ובלי פגיעה.</dd><dt>רגישות לאור</dt><dd>מצב שבו העור מגיב לאור באדמומיות, צריבה או כתמים. יכול לבוא ממחלה, מתרופות (אנטיביוטיקה מסוג טטרציקלין, רואקוטן) או מצמחים כמו היפריקום.</dd><dt>בדיקת רגישות לאור</dt><dd>מאירים כמה דקות אזור קטן באמה ובודקים. אדמומיות שנשארת שעתיים או יותר: לא מטפלים.</dd><dt>מלזמה</dt><dd>כתמים חומים, בדרך כלל סימטריים, בלחיים, במצח ובשפה העליונה. קשורים להורמונים, לשמש ולאור, ומחמירים מחום ומגירוי.</dd><dt>סולם פיצפטריק</dt><dd>סולם של 6 סוגי עור לפי הגוון והתגובה לשמש. I הכי בהיר ונשרף מהר, VI הכי כהה ונשרף לעיתים רחוקות. עוזר לנבא סיכון לכתמים.</dd></dl></div><div class="foot">טיוטה לפני אימות מקורות · עוצמות וזמנים מדויקים תמיד לפי היצרן</div></body></html>
