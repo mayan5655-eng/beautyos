@@ -86,3 +86,11 @@ These rules apply to every protocol in the book (target: 500). Sample: `protocol
   Anything not verified stays "per manufacturer and your training" and the protocol stays `reviewed: null`.
 - Anatomy plates are artistic AI illustrations: label positions follow OpenStax Anatomy & Physiology 2e (ch. 5.1–5.2,
   11.3) and need a professional check before print.
+
+## No AI writing tells (owner's rule, enforced by render.mjs)
+- No em dash and no spaced dash (number and Roman-numeral ranges like 1–2, IV–VI are fine), no emoji, no "..." or
+  "…", no exclamation marks, no curly English quotes.
+- No stock filler: בהחלט, חשוב לציין, חשוב לזכור, לסיכום, ללא ספק, עולם של, מסע, קסם, יתרה מזאת, זאת ועוד,
+  ראוי לציין, "לא רק ... אלא גם".
+- Write like an experienced cosmetician explaining to a colleague: plain, direct, varied sentence shapes, no slogans,
+  no promises of results. Text never sits inside an AI image.

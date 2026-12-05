@@ -50,7 +50,7 @@ body = """
 <div class="kick">ספר הפרוטוקולים</div><h1>מצאי פרוטוקול</h1>
 <div class="sub">בוחרים מה מטריד את הלקוחה ואת גוון העור שלה, ומקבלים רק את הפרוטוקולים שמתאימים לה.</div>
 <div class="tabs"><button class="btn" id="t1" aria-pressed="true">לפי הלקוחה</button><button class="btn" id="t2" aria-pressed="false">לפי סוג טיפול</button></div>
-<input id="q" type="search" placeholder="חיפוש חופשי: מנדלי, שעווה, LED...">
+<input id="q" type="search" placeholder="חיפוש חופשי, לדוגמה: מנדלי, שעווה, LED">
 <div id="v1">
  <div class="card"><div class="q">1. מה מטריד את הלקוחה?</div><div class="qs">אפשר לבחור כמה</div><div class="chips" id="cond"></div></div>
  <div class="card"><div class="q">2. גוון העור (פיצפטריק)</div><div class="qs">לא בטוחה? בחרי את הכהה מבין השניים</div><div class="chips fz" id="fz"></div></div>

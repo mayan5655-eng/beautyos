@@ -40,6 +40,10 @@ const adjust = (a) => `<p>${t(a.intro)}</p>${ill('fitz-scale.html')}<div class="
 
 // Safety and style checks (STYLE.md).
 const DEVICE_NUMBERS = /\d+(\.\d+)?\s*(J\/cm|J\b|W\b|mW|kHz|MHz|Hz|nm\b|mm\b|ג׳ול|ג'ול|ואט|מ"מ|מ״מ|מילימטר|הרץ)/;
+const AI_TELLS = [
+  ['dash', /—|\s–|–\s/], ['emoji', /[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/u], ['ellipsis', /…|\.\.\./], ['exclamation', /!/], ['curly quotes', /[“”‘’]/],
+  ['filler', /חשוב לציין|חשוב לזכור|לסיכום|ללא ספק|בהחלט|עולם של|מסע |קסם|הבה |נצלול|מהפכני|פורץ דרך|אולטימטיבי|יתרה מזאת|זאת ועוד|ראוי לציין|לא רק .{1,40} אלא גם/],
+];
 function validate(p) {
   const errs = [];
   for (const k of ['id', 'number', 'title', 'subtitle', 'what', 'suits', 'contra', 'adjust', 'steps', 'after', 'doctor', 'glossary']) if (!p[k]) errs.push(`missing ${k}`);
@@ -55,6 +59,10 @@ function validate(p) {
     if (key && !gl.includes(key) && !gl.includes(m.match(/\(([^)]+)\)/)?.[1] ?? '@@')) errs.push(`term "${m}" not in page glossary`);
   }
   if ((p.glossary || []).length < 3) errs.push('page glossary too short');
+  // No machine-writing tells in product text (owner's rule): dashes as punctuation, emoji, ellipsis, exclamation
+  // marks, curly English quotes and stock filler phrases.
+  const visible = strings.join('\n');
+  for (const [name, re] of AI_TELLS) { const m = visible.match(re); if (m) errs.push(`AI tell (${name}): "${m[0]}"`); }
   return errs;
 }
 
@@ -80,7 +88,7 @@ function pageBody(p) {
     card('מתי לפנות לרופא', `<div class="warn">${t(p.doctor)}</div>`),
     p.series ? card('סדרה והתקדמות', minis(p.series.cards) + why(p.series.why)) : '',
     p.tip ? card('טיפ מקצועי', `<p>${t(p.tip)}</p>`) : '',
-    `<div class="gl"><h2>📖 מילון הדף: מה פירוש המונחים</h2><dl>${p.glossary.map(([a, b]) => `<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl></div>`,
+    `<div class="gl"><h2>מילון הדף: מה פירוש המונחים</h2><dl>${p.glossary.map(([a, b]) => `<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl></div>`,
     p.status === 'draft-unverified' ? '<div class="foot">טיוטה לפני אימות מקורות · עוצמות וזמנים מדויקים תמיד לפי היצרן</div>'
       : '<div class="foot">עוצמות וזמנים מדויקים תמיד לפי היצרן</div>',
   ].join('');
@@ -98,7 +106,7 @@ function sectionPage(f) {
     `<figure class="anat"><div class="pins"><img src="${IMG}${f.image}" alt="${f.title}">${pins}</div><figcaption>${f.imageNote}</figcaption></figure>`,
     card('השרירים, אחד אחד', `<div class="mks">${legend}</div>`),
     ...f.sections.map((x) => card(x.title, list(x.items) + why(x.why))),
-    `<div class="gl"><h2>📖 מילון הדף: מה פירוש המונחים</h2><dl>${f.glossary.map(([a, b]) => `<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl></div>`,
+    `<div class="gl"><h2>מילון הדף: מה פירוש המונחים</h2><dl>${f.glossary.map(([a, b]) => `<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl></div>`,
   ].join('');
   return body;
 }
