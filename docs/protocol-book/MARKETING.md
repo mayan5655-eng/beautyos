@@ -99,3 +99,10 @@ For the sales page (later):
 - A guarantee framed around use ("try it with your next client") reads better than a plain refund line.
   Length and terms are an owner and lawyer decision (see LAWYER-QUESTIONS 22).
 - Do NOT copy "total value $238" unless each bonus is really sold separately at that price (see 17).
+
+## Web edition for phones (built, not published, Dec 2026)
+gen_web.mjs -> out/web: search home page with one access code per edition (WEB_CODE), every protocol and foundation
+as a phone page, finder, forms, client sheets, the 18 moments, add-to-home-screen icon, works offline for pages
+already opened, noindex. Static files only: no server, no accounts. Hosting: inside the existing Vercel Pro team
+should add no cost (owner to confirm under Settings > Billing). Do not use a free Hobby account (non-commercial only).
+Sell it as a bonus to the PDF, without "lifetime access" (LAWYER-QUESTIONS 24).

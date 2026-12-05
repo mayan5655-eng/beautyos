@@ -37,3 +37,6 @@ Collected while building the book. Add to the owner's "שאלות לעורכת �
 23. Protocol 25.18 tells the cosmetician to send one follow-up WhatsApp with two dates, only with the client's consent.
     Does a reminder of this kind count as advertising under the Communications Law section 30A, and what consent
     wording should she record in the client file?
+24. Web edition (out/web, not published): the PDF is the product, and phone access through a website is a bonus
+    "while the site is available", with no lifetime promise. Is that wording enough, so that closing the site later
+    is not a breach? One shared access code per edition: any issue with that?
