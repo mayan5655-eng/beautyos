@@ -67,6 +67,7 @@ const box = (title, inner, cls = '') => `<div class="box ${cls}"><h3>${title}</h
 // Shapes + words, never colour alone (colour-blind safe): ✓ suits / ✕ do not treat / ! treat with adjustment.
 const glance = p.glance ? `<div class="glance">${p.glance.map(([k, v]) => `<div><small>${k}</small><b>${t(v)}</b></div>`).join('')}</div>` : `<div class="tags">${p.tags.map((x) => `<span>${t(x)}</span>`).join('')}</div>`;
 const opener = `<div class="kick">פרוטוקול ${p.number}</div><h1>${p.title}</h1><p class="lead">${t(p.subtitle)}</p>${glance}
+${p.prereq ? box('<i class="ic ad">!</i>תנאים מוקדמים: בלי כל אלה לא מטפלים', ul(p.prereq.items, 'ad') + (p.prereq.why ? `<p class="why">${t(p.prereq.why)}</p>` : ''), 'amber') : ''}
 ${box('מטרה ואיך זה עובד', `<p><b>${t(p.purpose || '')}</b></p><p>${t(p.what.text)}</p><p class="why">${t(p.what.why)}</p>`, 'sage')}
 ${box('<i class="ic ok">✓</i>למי מתאים', ul(p.suits, 'yes'))}
 ${p.contra.adapt ? `<div class="cols">${box('<i class="ic no">✕</i>לא מטפלים', ul(p.contra.items, 'no'), 'red')}${box('<i class="ic ad">!</i>מטפלים, אבל בהתאמה', ul(p.contra.adapt, 'ad'), 'amber')}</div>` : box('<i class="ic no">✕</i>לא מטפלים', ul(p.contra.items, 'no'), 'red')}
@@ -102,7 +103,10 @@ const closing = [`${box('התאמה לפי סוג העור', `<p class="sm">${t(
 // need. The paginator runs in the page itself (so the HTML, the PDF and every one of the 500 protocols paginate the
 // same way): it fills a page block by block and opens a new page when the next block would overflow.
 const START = 41; // sample page number; the full-book build assigns real numbers
-const fixed = [pageWrap(START, opener, 'opener'), pageWrap(START + 1, platePage, 'plate')];
+// The face/skin plate belongs to face treatments only (nails, waxing, body get no face plate).
+const planned = J('chapters.json').flatMap((c) => c.protocols || []).find((x) => x.number === p.number);
+const facePlate = !planned || (planned.area || []).some((a) => /face|eye|lip|neck/.test(a));
+const fixed = [pageWrap(START, opener, 'opener'), ...(facePlate ? [pageWrap(START + 1, platePage, 'plate')] : [])];
 const flow = ['<h2 class="ph">לפני שמתחילים</h2>', before, '<h2 class="ph">שלבי הטיפול, לפי הסדר</h2>', ...p.steps.map(step), mistakes, say, ...closing, quick].filter(Boolean);
 const shell = pageWrap(0, '').replace('<b>0</b>', '<b class="pn"></b>');
 const paginate = `<script>

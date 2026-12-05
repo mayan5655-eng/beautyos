@@ -76,6 +76,7 @@ function pageBody(p) {
   const body = [
     `<div class="kick">פרק ${p.chapter} · ${p.chapterTitle} · פרוטוקול ${p.number}</div><h1>${p.title}</h1>`,
     `<div class="sub">${t(p.subtitle)}</div><div class="tags">${p.tags.map((x) => `<span>${x}</span>`).join('')}</div>`,
+    p.prereq ? card('תנאים מוקדמים: בלי כל אלה לא מטפלים', list(p.prereq.items, 'no') + why(p.prereq.why)) : '',
     card('מה זה ולמה זה עובד', `<p>${t(p.what.text)}</p>${why(p.what.why)}`),
     card('למי זה מתאים', list(p.suits, 'yes')),
     card('מתי לא לטפל (התוויות נגד)', list(p.contra.items, 'no') + (p.contra.adapt ? `<h3 style="margin-top:8px">מטפלים, אבל בהתאמה</h3>${list(p.contra.adapt)}` : '') + why(p.contra.why)),
