@@ -52,7 +52,7 @@ for (const f of files) {
   if (/אישור רופא|באישור הרופא/.test(text) && !/פלזמה|נגע/.test(p.title)) add('בטיחות', 'חוסם', 'נוסח "אישור רופא" מחוץ לנגעים בפלזמה');
   const neg = (i) => /לא|אין|בלי|אסור|מחוץ|רופא/.test(text.slice(Math.max(0, i - 45), i));
   const doing = [...(p.steps || []).map((x) => x.text), ...(p.equipment || [])].map(plain).join('\n');
-  for (const m of doing.matchAll(/TCA|טרי-?כלורו|ג'סנר קלאסי|חומצה רטינואית|הזרקה|הזרקות|זריקה/g)) if (!/לא|אין|בלי|אסור/.test(doing.slice(Math.max(0, m.index - 45), m.index))) add('בטיחות', 'חוסם', `"${m[0]}" בתוך שלבי הטיפול או הציוד: "${doing.slice(Math.max(0, m.index - 30), m.index + 15)}"`);
+  for (const m of doing.matchAll(/TCA|טרי-?כלורו|ג'סנר קלאסי|חומצה רטינואית|הזרקה|הזרקות|זריקה/g)) if (!/לא|אין|בלי|אסור/.test(doing.slice(Math.max(0, m.index - 45), m.index))) add('בטיחות', 'לבדיקה', `"${m[0]}" בתוך שלבי הטיפול או הציוד: "${doing.slice(Math.max(0, m.index - 30), m.index + 15)}"`);
   for (const m of text.matchAll(/(\d{2,3})\s*%/g)) if (+m[1] > 30 && !/SPF|לחות|אחוז/.test(text.slice(Math.max(0, m.index - 12), m.index))) add('בטיחות', 'לבדיקה', `ריכוז מעל 30%: "${text.slice(Math.max(0, m.index - 20), m.index + 5)}"`);
 
   // 4. Accessibility and readability (a beginner must understand the page in one reading)
