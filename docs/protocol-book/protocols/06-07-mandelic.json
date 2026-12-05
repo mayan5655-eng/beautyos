@@ -26,12 +26,12 @@
   "contra": {
     "items": [
       "כדורי רואקוטן לאקנה בחצי השנה האחרונה. הם מדללים את העור מאוד",
-      "פצע הרפס פעיל (פצע קור בשפה). מי שסובלת מהרפס שחוזר: ממליצים לה להתייעץ עם רופא על טיפול מונע, כי הפילינג יכול לעורר אותו",
+      "פצע הרפס פעיל (פצע קור בשפה): לא מטפלים עד שהוא נרפא לגמרי. למי שסובלת מהרפס שחוזר, ממליצים להתייעץ עם רופא על מניעה, כי הפילינג יכול לעורר אותו",
       "פצעים פתוחים, כוויות, דלקת או גירוי פעיל באזור",
       "שעווה, לייזר או הזרקות באזור בשבוע האחרון",
       "קרמים עם ויטמין A (רטינול, רטין A) בשבוע האחרון, ובעור כהה בשבועיים האחרונים. הם כבר מקלפים את העור בעצמם",
       "חופשה בשמש או חשיפה צפויה בשבועיים הקרובים",
-      "הריון והנקה: דוחים טיפולים שאינם הכרחיים. אם בכל זאת, רק בעמודה המחמירה ובשלב הנמוך"
+      "הריון והנקה: דוחים טיפולים שאינם הכרחיים. אם בכל זאת מטפלים, רק בדרגה הנמוכה, בעמודה המחמירה ולפי הוראות היצרן"
     ],
     "why": "<b>למה:</b> כל אחד מאלה מחליש את השכבה העליונה שמגינה על העור. החומצה תחדור עמוק מדי ותגרום לכוויה או לכתם."
   },
@@ -81,7 +81,7 @@
       ],
       [
         "עוצרים כש...",
-        "מופיע ורוד ראשון",
+        "נגמר הזמן או מופיע ורוד ראשון, מה שקודם",
         "ורוד אחיד",
         "ורוד אחיד"
       ],
@@ -104,7 +104,7 @@
         "24–48 שעות"
       ]
     ],
-    "why": "<b>למה:</b> עור כהה מגיב לכל גירוי בייצור יתר של פיגמנט, ולכן הסיכון שלו לכתמים גבוה. עור דק נותן לחומצה לחדור מהר. עור עבה ושמני מאט את החומצה וסובל יותר. גם בעמודה הפחות מחמירה, הטיפול הראשון תמיד מתחיל נמוך."
+    "why": "<b>למה:</b> עור כהה מגיב לכל גירוי בייצור יתר של פיגמנט, ולכן הסיכון שלו לכתמים גבוה. בעור כהה קשה לראות ורוד, ולכן שם עוצרים לפי השעון. עור דק נותן לחומצה לחדור מהר. עור עבה ושמני מאט את החומצה וסובל יותר. גם בעמודה הפחות מחמירה, הטיפול הראשון תמיד מתחיל נמוך."
   },
   "prep": {
     "cards": [
@@ -239,5 +239,42 @@
       "סולם של 6 סוגי עור לפי הגוון ולפי התגובה לשמש: I נשרף תמיד ולא נשזף, VI כהה מאוד וכמעט לא נשרף. עוזר לנבא את הסיכון לכתמים אחרי טיפול."
     ]
   ],
-  "sources": []
+  "sources": [
+    {
+      "title": "Castillo & Keri 2018, Chemical peels in the treatment of acne (PMC6053170)",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6053170/fullTextXML"
+    },
+    {
+      "title": "Indian Pigmentary Expert Group, melasma consensus (PMC5724304)",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5724304/fullTextXML"
+    },
+    {
+      "title": "Khunger, Prevention of complications in chemical peeling (PMC3047741)",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3047741/fullTextXML"
+    },
+    {
+      "title": "Sharad 2013, Glycolic acid peel therapy (PMC3875240)",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3875240/fullTextXML"
+    },
+    {
+      "title": "Trivedi et al. 2017, Dermatologic treatments in pregnancy and lactation (PMC5418954)",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5418954/fullTextXML"
+    },
+    {
+      "title": "IADVL, Standard guidelines of care for chemical peels",
+      "url": "https://ijdvl.com/standard-guidelines-of-care-for-chemical-peels/"
+    },
+    {
+      "title": "EU SCCNFP opinion on alpha-hydroxy acids (salon products up to 30%, pH 3.0)",
+      "url": "https://ec.europa.eu/health/archive/ph_risk/committees/sccp/documents/out121_en.pdf"
+    },
+    {
+      "title": "Dermalogica, Pro Power Peel training manual (contraindications, patch test)",
+      "url": "https://education.dermalogica.co.uk/Content/docs/uk_pProPowerPeelTrainingManualp-07-01-2019.pdf"
+    },
+    {
+      "title": "Dermalogica, How to take care of your skin after a peel",
+      "url": "https://pro.dermalogica.com/wp-content/uploads/2021/02/how-to-take-care-of-your-skin-after-a-peel.pdf"
+    }
+  ]
 }

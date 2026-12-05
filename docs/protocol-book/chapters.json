@@ -292,7 +292,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -318,7 +318,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "careful",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -694,7 +694,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "careful",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -1248,7 +1248,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -1272,7 +1272,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "careful",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -2031,7 +2031,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -2359,7 +2359,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "avoid",
+        "pregnancy": "ok",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -2410,7 +2410,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -2486,7 +2486,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -2816,7 +2816,7 @@
         "area": [
           "eyes"
         ],
-        "pregnancy": "careful",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -2943,7 +2943,7 @@
         "area": [
           "lips"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -2999,7 +2999,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "careful",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -3107,7 +3107,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "careful",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -3133,7 +3133,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "careful",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -3161,7 +3161,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "careful",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -3342,7 +3342,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "careful",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -3367,7 +3367,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "careful",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -3394,7 +3394,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "careful",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -3420,7 +3420,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "careful",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -3445,7 +3445,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "careful",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -3631,7 +3631,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "careful",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -3737,7 +3737,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "careful",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -3763,7 +3763,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "careful",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -3816,7 +3816,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "careful",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -3841,7 +3841,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "careful",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -3867,7 +3867,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "careful",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -3971,7 +3971,7 @@
         "area": [
           "hands"
         ],
-        "pregnancy": "careful",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -4019,7 +4019,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -4045,7 +4045,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -4313,7 +4313,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -4341,7 +4341,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -4959,7 +4959,7 @@
           "neck",
           "hands"
         ],
-        "pregnancy": "careful",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -5225,7 +5225,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -5251,7 +5251,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "careful",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -5305,7 +5305,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "careful",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -5873,7 +5873,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "careful",
+        "pregnancy": "avoid",
         "darkSkin": "caution",
         "sensitiveOk": true
       },
@@ -5900,7 +5900,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "careful",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -5928,7 +5928,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "careful",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -5953,7 +5953,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "careful",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -5980,7 +5980,7 @@
           "neck",
           "hands"
         ],
-        "pregnancy": "careful",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -6083,7 +6083,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "careful",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -6109,7 +6109,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "careful",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -6135,7 +6135,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -6160,7 +6160,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -6185,7 +6185,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       }
@@ -7141,7 +7141,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "careful",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -7494,7 +7494,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "careful",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -7728,7 +7728,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -7933,7 +7933,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -8027,7 +8027,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -8132,7 +8132,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -8157,7 +8157,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -8181,7 +8181,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -8205,7 +8205,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -8229,7 +8229,7 @@
         "area": [
           "body"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -8253,7 +8253,7 @@
         "area": [
           "body"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -8277,7 +8277,7 @@
         "area": [
           "body"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -8302,7 +8302,7 @@
           "hands",
           "body"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -8327,7 +8327,7 @@
           "hands",
           "feet"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -8351,7 +8351,7 @@
         "area": [
           "body"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -8375,7 +8375,7 @@
         "area": [
           "body"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "caution",
         "sensitiveOk": false
       },
@@ -8399,7 +8399,7 @@
         "area": [
           "body"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "caution",
         "sensitiveOk": false
       },
@@ -8423,7 +8423,7 @@
         "area": [
           "body"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "caution",
         "sensitiveOk": false
       },
@@ -8447,7 +8447,7 @@
         "area": [
           "body"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "caution",
         "sensitiveOk": false
       },
@@ -8471,7 +8471,7 @@
         "area": [
           "body"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "caution",
         "sensitiveOk": false
       },
@@ -8495,7 +8495,7 @@
         "area": [
           "back"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -8520,7 +8520,7 @@
         "area": [
           "body"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -8545,7 +8545,7 @@
           "neck",
           "back"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -8569,7 +8569,7 @@
         "area": [
           "body"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -8593,7 +8593,7 @@
         "area": [
           "body"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -8619,7 +8619,7 @@
           "face",
           "body"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -8645,7 +8645,7 @@
           "face",
           "body"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -8670,7 +8670,7 @@
           "face",
           "body"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -8695,7 +8695,7 @@
         "area": [
           "body"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -8720,7 +8720,7 @@
           "body",
           "feet"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -8744,7 +8744,7 @@
         "area": [
           "body"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -8767,7 +8767,7 @@
           "face",
           "body"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -8815,7 +8815,7 @@
         "area": [
           "body"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -8839,7 +8839,7 @@
         "area": [
           "body"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -8863,7 +8863,7 @@
         "area": [
           "body"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "caution",
         "sensitiveOk": true
       },
@@ -8888,7 +8888,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -8913,7 +8913,7 @@
           "face",
           "body"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -8962,7 +8962,7 @@
         "area": [
           "body"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -8988,7 +8988,7 @@
           "face",
           "body"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -9013,7 +9013,7 @@
         "area": [
           "body"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       }
@@ -9191,7 +9191,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -9215,7 +9215,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -9239,7 +9239,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -9263,7 +9263,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -9409,7 +9409,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -9434,7 +9434,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       }
@@ -9465,7 +9465,7 @@
         "area": [
           "eyes"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -9489,7 +9489,7 @@
         "area": [
           "eyes"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -9513,7 +9513,7 @@
         "area": [
           "eyes"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -9537,7 +9537,7 @@
         "area": [
           "eyes"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -9561,7 +9561,7 @@
         "area": [
           "eyes"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -9585,7 +9585,7 @@
         "area": [
           "eyes"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -9609,7 +9609,7 @@
         "area": [
           "eyes"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -9633,7 +9633,7 @@
         "area": [
           "eyes"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -9657,7 +9657,7 @@
         "area": [
           "eyes"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -9681,7 +9681,7 @@
         "area": [
           "eyes"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -9706,7 +9706,7 @@
         "area": [
           "eyes"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -9731,7 +9731,7 @@
         "area": [
           "eyes"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -9755,7 +9755,7 @@
         "area": [
           "eyes"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -9779,7 +9779,7 @@
         "area": [
           "eyes"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -9803,7 +9803,7 @@
         "area": [
           "eyes"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -9828,7 +9828,7 @@
         "area": [
           "eyes"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       }
@@ -10504,7 +10504,7 @@
         "area": [
           "hands"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -10529,7 +10529,7 @@
         "area": [
           "hands"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -10554,7 +10554,7 @@
         "area": [
           "hands"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -10579,7 +10579,7 @@
         "area": [
           "hands"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -10604,7 +10604,7 @@
         "area": [
           "hands"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -10629,7 +10629,7 @@
         "area": [
           "hands"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -10654,7 +10654,7 @@
         "area": [
           "hands"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -10680,7 +10680,7 @@
         "area": [
           "hands"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -10705,7 +10705,7 @@
         "area": [
           "hands"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -10730,7 +10730,7 @@
         "area": [
           "hands"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -10755,7 +10755,7 @@
         "area": [
           "hands"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -10781,7 +10781,7 @@
         "area": [
           "hands"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -10807,7 +10807,7 @@
         "area": [
           "hands"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -10832,7 +10832,7 @@
         "area": [
           "hands"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -10857,7 +10857,7 @@
         "area": [
           "hands"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -10882,7 +10882,7 @@
         "area": [
           "hands"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -10907,7 +10907,7 @@
         "area": [
           "hands"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -10933,7 +10933,7 @@
         "area": [
           "hands"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -10983,7 +10983,7 @@
           "hands",
           "eyes"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -11031,7 +11031,7 @@
         "area": [
           "hands"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "careful",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -11930,7 +11930,7 @@
         "area": [
           "body"
         ],
-        "pregnancy": "avoid",
+        "pregnancy": "ok",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -12089,7 +12089,7 @@
         "area": [
           "body"
         ],
-        "pregnancy": "careful",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -12114,7 +12114,7 @@
         "area": [
           "scalp"
         ],
-        "pregnancy": "careful",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": false
       },
@@ -12454,7 +12454,7 @@
         "area": [
           "body"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -12479,7 +12479,7 @@
           "body",
           "face"
         ],
-        "pregnancy": "careful",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -12504,7 +12504,7 @@
           "body",
           "face"
         ],
-        "pregnancy": "careful",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
@@ -12530,7 +12530,7 @@
         "area": [
           "body"
         ],
-        "pregnancy": "careful",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       }
@@ -12716,7 +12716,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
