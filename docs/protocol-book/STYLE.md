@@ -21,6 +21,7 @@ These rules apply to every protocol in the book (target: 500). Sample: `protocol
 2. What it is and why it works
 3. Who it suits
 4. When not to treat (contraindications), with a "why"
+5. **Adjusting for skin type: stricter vs less strict.** Fitzpatrick scale + who belongs to each group (stricter / normal / less strict), then a table by parameter: how long the preparation lasts, patch test, stopping retinol, first treatment, when to step up, layers/passes, endpoint, interval between treatments, season, and restrictions after. In case of doubt, use the strictest column. The first treatment always starts low in every column. (Owner's example: preparation one week or two weeks depending on Fitzpatrick.)
 5. Preparation before the treatment
 6. Equipment
 7. Treatment steps (numbered), with illustrations inside the relevant steps

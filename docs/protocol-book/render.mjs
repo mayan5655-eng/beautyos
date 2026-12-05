@@ -26,11 +26,17 @@ const card = (title, body) => `<div class="card"><h2>${title}</h2>${body}</div>`
 const list = (items, cls = '') => `<div class="${cls}"><ul>${items.map((i) => `<li>${t(i)}</li>`).join('')}</ul></div>`;
 const minis = (cards) => `<div class="grid2">${cards.map(([a, b]) => `<div class="mini"><b>${a}</b>${t(b)}</div>`).join('')}</div>`;
 
+const LV = { s: 'מחמיר', m: 'רגיל', r: 'פחות מחמיר' };
+const adjust = (a) => `<p>${t(a.intro)}</p>${ill('fitz-scale.html')}<div class="grp">${['s', 'm', 'r'].map((k) => `<div class="${k}"><b>${LV[k]}:</b> ${t(a.who[k])}</div>`).join('')}</div>`
+  + `<table class="adj"><tr><th class="p"></th>${['s', 'm', 'r'].map((k) => `<th class="${k}">${LV[k]}</th>`).join('')}</tr>`
+  + a.rows.map(([p, ...v]) => `<tr><td class="p">${p}</td>${v.map((x, i) => `<td class="${'smr'[i]}">${t(x)}</td>`).join('')}</tr>`).join('')
+  + `</table>${why(a.why)}`;
+
 // Safety and style checks (STYLE.md).
 const DEVICE_NUMBERS = /\d+(\.\d+)?\s*(J\/cm|J\b|W\b|mW|kHz|MHz|Hz|nm\b|mm\b|ג׳ול|ג'ול|ואט|מ"מ|מ״מ|מילימטר|הרץ)/;
 function validate(p) {
   const errs = [];
-  for (const k of ['id', 'number', 'title', 'subtitle', 'what', 'suits', 'contra', 'steps', 'after', 'doctor', 'glossary']) if (!p[k]) errs.push(`missing ${k}`);
+  for (const k of ['id', 'number', 'title', 'subtitle', 'what', 'suits', 'contra', 'adjust', 'steps', 'after', 'doctor', 'glossary']) if (!p[k]) errs.push(`missing ${k}`);
   const text = JSON.stringify(p);
   if (DEVICE_NUMBERS.test(text)) errs.push('device power/energy/depth number found (STYLE: per manufacturer only)');
   const strings = [];
@@ -57,6 +63,7 @@ function page(p) {
     card('מה זה ולמה זה עובד', `<p>${t(p.what.text)}</p>${why(p.what.why)}`),
     card('למי זה מתאים', list(p.suits, 'yes')),
     card('מתי לא לטפל (התוויות נגד)', list(p.contra.items, 'no') + why(p.contra.why)),
+    card('התאמה לפי סוג העור: מחמיר או פחות מחמיר', adjust(p.adjust)),
     p.prep ? card('הכנה לפני הטיפול', minis(p.prep.cards) + why(p.prep.why)) : '',
     p.equipment ? card('ציוד', list(p.equipment)) : '',
     card('שלבי הטיפול', steps),
@@ -67,7 +74,7 @@ function page(p) {
     `<div class="gl"><h2>📖 מילון הדף: מה פירוש המונחים</h2><dl>${p.glossary.map(([a, b]) => `<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl></div>`,
     p.status === 'draft-unverified' ? '<div class="foot">טיוטה לפני אימות מקורות · עוצמות וזמנים מדויקים תמיד לפי היצרן</div>'
       : '<div class="foot">עוצמות וזמנים מדויקים תמיד לפי היצרן</div>',
-  ].join('');
+  ].join('').replace(/(\d+%?)\s*–\s*(\d+%?)/g, '<span dir="ltr" style="unicode-bidi:isolate">$1–$2</span>');
   return `<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${p.title}</title><style>${css}</style></head><body>${body}</body></html>`;
 }
 

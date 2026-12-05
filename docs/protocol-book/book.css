@@ -49,3 +49,23 @@ ul{padding-inline-start:18px;margin:0}li{margin-bottom:3px}
 .gl h2{font-size:14px;margin-bottom:6px}.gl dl{margin:0}.gl dt{font-weight:700;font-size:13px;margin-top:7px}
 .gl dd{margin:0;font-size:12.5px;line-height:1.5;color:#3d5449}
 .t{border-bottom:1.5px dotted #8FA597}
+.adj{display:grid;gap:8px}
+.lv{border-radius:14px;padding:10px 12px}
+.lv h4{font-size:13.5px;font-weight:800;margin:0 0 2px;display:flex;align-items:center;gap:6px}
+.lv .who{font-size:12px;color:#4a6157;margin-bottom:5px}
+.lv ul{padding-inline-start:16px}.lv li{font-size:12.8px;margin-bottom:2px}
+.lv.s{background:#FBEDE9;border:1.5px solid #E9A9A1}.lv.m{background:#F4F7F1;border:1.5px solid #DCE4D5}.lv.r{background:#EEF2EA;border:1.5px solid #B9C8B0}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block}
+.grp{display:grid;gap:6px;margin:6px 0 10px}
+.grp div{border-radius:12px;padding:7px 10px;font-size:12.3px;line-height:1.45}
+.grp b{font-size:12.8px}
+.grp .s{background:#FBEDE9;border:1.5px solid #E9A9A1}.grp .m{background:#F4F7F1;border:1.5px solid #DCE4D5}.grp .r{background:#EEF2EA;border:1.5px solid #B9C8B0}
+table.adj{width:100%;border-collapse:separate;border-spacing:3px;table-layout:fixed;margin-top:4px}
+table.adj th{font-size:11.5px;font-weight:800;padding:6px 3px;border-radius:8px;color:#fff}
+table.adj th.p{background:none;color:#1F3A30;text-align:right;width:23%}
+table.adj th.s{background:#C0574B}table.adj th.m{background:#8FA597}table.adj th.r{background:#1F3A30}
+table.adj td{font-size:11.6px;line-height:1.35;padding:6px 4px;border-radius:8px;vertical-align:top;text-align:center}
+table.adj td.p{font-weight:700;text-align:right;background:#FBF8F1}
+table.adj td.s{background:#FBEDE9}table.adj td.m{background:#F4F7F1}table.adj td.r{background:#EEF2EA}
+.fitz{display:flex;gap:4px;margin:4px 0 2px}.fitz span{flex:1;height:22px;border-radius:6px;font-size:10.5px;font-weight:700;display:grid;place-items:center;color:#1F3A30}
+.fitzl{display:flex;justify-content:space-between;font-size:10.5px;color:#4a6157;margin-bottom:8px}
