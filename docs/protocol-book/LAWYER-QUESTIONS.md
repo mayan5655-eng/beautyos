@@ -66,3 +66,8 @@ Collected while building the book. Add to the owner's "שאלות לעורכת �
 26. Blood spill: not a legal question. 10 minutes satisfies a 2-minute minimum too, so keep 10.
 27. Minors: under the Legal Capacity Law a minor's acts need the guardian's consent; written consent under 18 is the
     safe practice. A parent present under 16 and 16 as the age for nail enhancements are business policy, not law.
+28. Product guide by brand (owner idea, Dec 2026): a separate dated guide listing, per protocol, products from
+    several named companies as matching options, built only from each manufacturer's published data. Questions:
+    may we name brands and call products "matching" without their consent (trademark, comparative advertising)?
+    What disclaimer is needed so a wrong match or a changed formula is not on her? If any company gives a discount,
+    samples or commission, how must that be disclosed?
