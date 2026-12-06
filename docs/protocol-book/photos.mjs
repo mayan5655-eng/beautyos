@@ -23,7 +23,14 @@ STEP_PHOTO.push(...[
   [/^הסרה/, 'step-remove.jpg'], [/^ניקוי/, 'step-cleanse.jpg'], [/^מריחה|שלב חומצה/, 'step-apply.jpg'], [/מסכה/, 'step-mask.jpg'],
   [/^עיסוי/, 'step-massage.jpg'], [/קירור|^הרגעה/, 'step-cool.jpg'], [/^לחות/, 'step-moisture.jpg'], [/הגנה/, 'step-spf.jpg'],
   [/מבט על העור|^אבחון|^מיפוי/, 'step-skin-look.jpg'], [/^ריכוך/, 'step-warm-towel.jpg'],
+  [/^סיום$/, 'step-moisture.jpg'], [/^בדיקת המכשיר|^הכנת המכשיר/, 'step-device-clean.jpg'],
 ].map(([re, f]) => [FACE, re, f]));
+// the same pictures where they fit outside the face chapters (no nail chapters for the consultation: it shows a facial bed)
+STEP_PHOTO.push(
+  [[15, 16, 17, 21, 22, 24], /^שיחה/, 'step-consult.jpg'],
+  [[22], /^ניקוי המכשיר|^בדיקת המכשיר/, 'step-device-clean.jpg'],
+  [[18, 19], /^הכנת העמדה/, 'step-sterile.jpg'],
+);
 const has = (f) => existsSync(new URL(`./images/${f}`, import.meta.url));
 // only pictures that exist: a missing one never shows (falls back to a drawing or the step number)
 export const STEP_MATCH = (p, s) => STEP_PHOTO.find(([ch, re, f]) => ch.includes(p.chapter) && re.test(s.title.split(/[:(,]/)[0].trim()) && has(f))?.[2];
