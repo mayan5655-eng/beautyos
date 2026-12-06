@@ -28,3 +28,36 @@ Order of work:
   Gumroad or Paddle (Lemon Squeezy closes 31 Mar 2027). Fees need the owner's approval.
 - Consumer: immediate-access waiver = unticked checkbox + acknowledgement + confirmation email.
 - AI images: UK still protects computer-generated works (CDPA s.9(3)); keep a provenance log.
+
+## UK scope tags (uk_scope.json)
+
+Step 2 is done as a separate file, `uk_scope.json` (not in chapters.json or protocols/*.json): one entry per protocol
+number with `uk`, `why`, optional `note` (UK product limits, age, aftercare) and `confidence`, plus `_meta` (date
+2026-12-06, gov.uk sources, caveats). Checked on gov.uk on 6 Dec 2026: tiers below come from the indicative 2023 lists
+(the 7 Aug 2025 response kept the structure, no start date); the prescriber-only consultation (21 Oct 2026, updated
+2 Nov 2026) closes 13 Jan 2027. Today none of these is restricted for a trained therapist in England.
+
+Counts (512): **ok 403**, **licence 97** (green tier: superficial peels incl. body/feet acid work, LED, microneedling,
+nano-needling, pen and needle-free mesotherapy, spicules, ultrasonic infusion), **medical 11**, **not-for-therapists 1**.
+Confidence: high 389, medium 108, low 15.
+
+Medical (amber: medical oversight expected):
+- 9.16 RF קוסמטי לפנים; 9.17 RF לקו לסת ולצוואר; 9.18 RF לאזור העיניים; 9.19 סדרת RF עם תיעוד
+- 11.18 פלזמה: אבחון אצל רופא ונקודת בדיקה; 11.19 פלזמה להסרת תגי עור; 11.20 פלזמה לסבוריאה קרטוזיס שאובחנה;
+  11.21 פלזמה להסרת פיברומה רכה קטנה; 11.23 החלמה ומעקב אחרי פלזמה
+- 22.1 RF לגוף; 22.4 קביטציה אולטרסונית לעיצוב (low confidence: cavitation is not named in the lists)
+
+Not for therapists (leave out of the UK edition):
+- 11.22 פלזמה להידוק עור העפעף העליון
+
+Other UK flags in the notes: salicylic over 2% (BHA peels), retinol 0.3% RE (6.26, 6.31, 6.43, 4.50, 2.8, 24.5),
+no hydroquinone, lash/brow tint PPD 2% and H2O2 2%, not under 16; proposed 18+ for licensed procedures, so 13.3
+(teen peel) needs an adults-only or enzyme-only UK version; 25.8 and 25.13 are Israel-specific and need UK replacements.
+
+Recheck after 13 Jan 2027:
+- The government response and final regulations for the prescriber-only list (deep peels, dermal microcoring,
+  laser/IPL on the eyelid or orbital rim): does any periorbital energy device or plasma join it (11.22, 9.18)?
+- Whether the green/amber licensing scheme gets a start date and a final list: microneedling split by depth (11.x),
+  RF and plasma in amber, where cavitation and EMS land (22.4, 22.5), whether ultrasonic infusion and spicules count.
+- The minimum age for licensed procedures (13.3, 13.1, 13.2, 14.6, 25.11).
+- GB cosmetics annex: whether GB adopted the EU retinol 0.3% RE limit (not verified), and current salicylic/PPD entries.
