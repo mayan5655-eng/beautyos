@@ -106,3 +106,29 @@ as a phone page, finder, forms, client sheets, the 18 moments, add-to-home-scree
 already opened, noindex. Static files only: no server, no accounts. Hosting: inside the existing Vercel Pro team
 should add no cost (owner to confirm under Settings > Billing). Do not use a free Hobby account (non-commercial only).
 Sell it as a bonus to the PDF, without "lifetime access" (LAWYER-QUESTIONS 24).
+
+## Third competitor: "GLASS SKIN Korean peeling" course (Hebrew, Facebook ad, Dec 2026)
+What they sell: an online course on one peel (LHA, "glass skin"): theory, indications and contraindications, filmed
+step lessons, LED combinations, a PDF, a supplier list, an "international certificate". ₪399 crossed out, ₪129
+"today only, 68% off". Three bonuses (skin-type guide, Korean cosmetics guide, selling and loyalty). Read through a
+fetch of the page; the last third was not read, so a guarantee or FAQ may exist there (unverified).
+
+Their page order: promise headline, celebrity and trend line, the reader's doubts in quotes ("can I really learn
+this alone?"), the rival across the street, four numbered reasons she does not stand out, product as the answer,
+result photo grid, face-zone map, 4-step outline, what you get, bonuses, price, three-step "how it works", one CTA
+repeated, a "this is for you if" checklist ("two of five and it's for you"), student count, testimonials.
+
+What we take, in our own words:
+- The reader's own doubts in quotes, each answered by a real page of the book ("what if a client is pregnant?" -> the
+  pregnancy rule box; "what if something goes wrong?" -> the stop signs and chapter 25).
+- A "this book is for you if" checklist for the sales page (new cosmetician who wants a written method, adding a
+  treatment, training staff, wants forms with her logo, works with several skin types).
+- Show the method, not results: the step videos and a few real spreads instead of before/after photos.
+- Three-step "how it works" (pay, download link by email, open on phone or print). Already our model.
+
+What we do NOT copy:
+- "Without a cosmetician certificate" and "results from the first treatment": scope and result promises, both against
+  our content rules.
+- "Today only" with a crossed-out price never charged: Consumer Protection Law risk (see the first competitor notes).
+- "International certificate" and unverified student counts: we state only facts we can prove.
+- A single-treatment course is their whole product; ours covers 511 protocols. Say the breadth with page samples.
