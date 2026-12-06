@@ -7,12 +7,13 @@ import { spawn } from 'node:child_process';
 import { createRequire } from 'node:module';
 import path from 'node:path';
 import { illFor } from './illmap.mjs';
-import { stepPhoto } from './photos.mjs';
+import { stepPhoto, STEP_MATCH } from './photos.mjs';
+import { FORMS } from './spread_lib.mjs';
 const DIR = path.dirname(new URL(import.meta.url).pathname), OUT = path.join(DIR, 'out', 'video');
 mkdirSync(OUT, { recursive: true });
 const FPS = 25, W = 1080, H = 1920, INTRO = 3, STEP = 5, END = 3, FADE = 0.45;
 const files = readdirSync(path.join(DIR, 'protocols'));
-const clean = (s) => String(s ?? '').replace(/<[^>]+>/g, '').replace(/\[\[(.+?)\]\]/g, '$1').replace(/\{\{form:[a-z-]+\}\}/g, 'הטופס').replace(/\s+/g, ' ').trim();
+const clean = (s) => String(s ?? '').replace(/<[^>]+>/g, '').replace(/\[\[(.+?)\]\]/g, '$1').replace(/\{\{form:([a-z-]+)\}\}/g, (_, f) => FORMS[f]?.title || 'הטופס').replace(/\s+/g, ' ').trim();
 const esc = (s) => clean(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
 // the first one or two sentences, so a step can be read in a few seconds
 const lead = (t) => { const ss = clean(t).match(/[^.]+\./g) || [clean(t)]; let o = ss[0]; if (o.length < 70 && ss[1] && (o + ss[1]).length < 150) o += ss[1]; return o.trim(); };
@@ -28,8 +29,8 @@ const page = (p) => {
     <span class="num"><bdi>${p.number}</bdi></span><h1>${esc(p.title)}</h1><p class="sub">${p.steps.length} שלבים, צעד אחר צעד</p></div>` });
   p.steps.forEach((s, i) => {
     const ill = IL[i] ? `<div class="ill">${readFileSync(path.join(DIR, 'illustrations', IL[i]), 'utf8')}</div>` : '';
-    const ph = !ill && stepPhoto(p, s);
-    const vis = ill || (ph ? `<div class="ph"><img src="${b64('images/' + ph, 'image/jpeg')}"></div>` : '');
+    const ph = !ill && STEP_MATCH(p, s);
+    const vis = ill || (ph ? `<div class="ph"><img src="${b64('images/' + ph, 'image/jpeg')}"></div>` : `<div class="big"><b>${i + 1}</b></div>`);
     slides.push({ d: STEP, html: `<div class="step">${vis}<div class="txt"><p class="k"><i>${i + 1}</i><span>שלב ${i + 1} מתוך ${p.steps.length}</span></p>
       <h2>${esc(s.title)}</h2><p class="do">${esc(lead(s.text))}</p>${s.check ? `<p class="chk"><b>בודקות:</b> ${esc(lead(s.check))}</p>` : ''}</div></div>` });
   });
@@ -42,6 +43,7 @@ html,body{width:${W}px;height:${H}px;overflow:hidden;background:#FBF8F1;font-fam
 .brand{position:absolute;bottom:50px;left:0;right:0;text-align:center;z-index:5}.brand img{height:54px}
 .ph{border-radius:44px;overflow:hidden;height:820px;flex:none;box-shadow:0 18px 50px rgba(31,58,48,.18)}.ph img{width:100%;height:100%;object-fit:cover;transform:scale(var(--z,1))}
 .ill{height:820px;flex:none;background:#fff;border-radius:44px;display:flex;align-items:center;justify-content:center;padding:40px;box-shadow:0 18px 50px rgba(31,58,48,.12)}.ill svg{width:100%;height:100%;transform:scale(var(--z,1))}
+.big{height:620px;flex:none;display:flex;align-items:center;justify-content:center;border-radius:44px;background:#EDF1E9}.big b{font-size:420px;font-weight:800;color:#9FB09A;line-height:1;transform:scale(var(--z,1))}
 .intro .num{align-self:flex-start;margin-top:70px;background:#E9A9A1;border-radius:999px;padding:8px 34px;font-size:46px;font-weight:800}
 .intro h1{font-size:92px;line-height:1.12;margin-top:30px;font-weight:800}.intro .sub{font-size:44px;color:#6b7f76;margin-top:24px}
 .txt{margin-top:64px;transform:translateY(var(--y,0))}
