@@ -1,8 +1,7 @@
 # Book disclaimer, Hebrew (Dec 2026)
 
-Status: text only, NOT wired in. The book's "על הספר הזה" page is generated inside build_book.mjs (`discBlocks`),
-which was being edited by another agent, so it was not touched. To wire in: replace the sage box and the bullet list
-in `discBlocks` with the text below (keep `${xr('1.22')}` and `${xr('25.17')}` as cross-references).
+Status: wired in (Dec 2026). The book's "על הספר הזה" page (`discBlocks` in build_book.mjs) uses the text below,
+with 1.22 and 25.17 as cross-references.
 Source: lawyer question 5 (working answer, Dec 2026, not a signed legal opinion). A disclaimer is not full immunity.
 The same points are also in foundations 1.1, section "מה הספר לא עושה".
 
