@@ -1,77 +1,57 @@
-# Image prompts for an AI image generator (ChatGPT): the Protocol Book
+# הנחיות לתמונות לספר (להדביק ב-ChatGPT)
 
-Rules:
-- Paste the "style" paragraph at the start of every prompt, so all the images look the same.
-- Prompts are in English because generators draw better that way. **No text in the image**: they distort Hebrew.
-  I add the Hebrew labels afterwards.
-- Ask for a square image (1:1) or a vertical one (4:5), in high resolution. Send me the original file.
-- Before each image, ask: "make it without any text, letters or numbers".
-- A shot with a "real person" is a model created by the generator, not a real person.
+## הודעה ראשונה (פעם אחת, בתחילת השיחה)
 
-## Style (paste at the start of every prompt)
-```
-Style: premium medical-aesthetic textbook illustration, semi-realistic, soft natural light, clean cream background (#FBF8F1), muted palette of deep forest green (#1F3A30), blush pink (#E9A9A1) and sage (#DCE4D5). Elegant, calm, professional. No text, no letters, no numbers, no logos, no watermark.
-```
+הדביקי את זה כמו שזה, ואחר כך כל פעם שורה אחת מהרשימה למטה.
 
-## Anatomy (chapter "The face from the inside")
-1. Expression muscles:
 ```
-Front view of a woman's face, eyes open, neutral expression. The right half of the face shows natural skin; the left half shows the facial expression muscles anatomically accurate (frontalis, corrugator, orbicularis oculi, nasalis, zygomaticus major and minor, levator labii, orbicularis oris, depressor anguli oris, mentalis, masseter, platysma), muscle fibers clearly visible, reddish-pink tones.
-```
-2. Lymphatic drainage:
-```
-Front three-quarter view of a woman's face and neck with the lymphatic vessels and lymph nodes shown as delicate light-green lines and small nodes (preauricular, submandibular, cervical chains), arrows-free, skin semi-transparent, calm expression.
-```
-3. Skin layers in 3D:
-```
-3D cross-section block of human skin: epidermis, dermis with collagen and elastin fibers, hair follicle, sebaceous gland, sweat gland, blood vessels in red and blue, nerve endings, and the subcutaneous fat layer in yellow. Isometric view, textbook quality.
-```
-4. Fat pads and aging:
-```
-Side-by-side front views of the same woman's face at age 30 and age 60, showing how facial fat pads descend with age, semi-transparent overlay of the fat compartments in soft yellow.
-```
-5. Blood vessels (danger zones):
-```
-Front view of a woman's face with the main facial arteries and veins shown as thin red and blue lines over semi-transparent skin (facial artery, angular artery, supratrochlear, temporal), anatomically accurate.
+I am making a professional cosmetology protocol book. Please create a series of photorealistic images, all in ONE consistent style:
+
+STYLE FOR EVERY IMAGE:
+- Clean professional treatment-room photo, soft daylight, very light warm cream background (#FBF8F1), calm and clinical but warm.
+- Same client in every face image: a woman around 30, natural skin with real texture, eyes closed, dark green fabric headband holding back the hair, bare shoulders, relaxed.
+- The cosmetician is only seen as hands in clean white nitrile gloves (never her face).
+- Correct professional hygiene: gloves on, clean tools, disposable items, nothing touching the floor.
+- Muted colour palette: cream, sage green (#9FB09A, #DCE4D5), soft pink (#E9A9A1), deep green (#1F3A30).
+- NO text, NO letters, NO logos, NO brand names, NO product labels anywhere in the image.
+- Anatomically correct hands and fingers (five fingers, natural nails).
+- Landscape 4:3, high resolution.
+
+Reply "ready" and wait for my first image request.
 ```
 
-## Skin types
-6. Fitzpatrick scale:
-```
-Six close-up portraits in a row of women's cheeks and jaw, skin tones from very fair (type I) to deep brown (type VI), same lighting and pose, no makeup, natural skin texture.
-```
+## הבקשות (אחת בכל פעם)
 
-## Treatment scenes (protocol openers)
-7. Peel application:
-```
-Cosmetician in a clean white clinic applying a clear chemical peel solution with a flat fan brush to a client's forehead; client lying down with eyes closed, cotton pads on her eyes, hair covered with a sage headband. Gloved hands, top-down angle.
-```
-8. Microneedling:
-```
-Cosmetician wearing gloves performing microneedling with a pen device on a client's cheek, skin slightly pink, sterile tray with single-use cartridges in the background, clinical and calm.
-```
-9. Microdermabrasion:
-```
-Gloved hand stretching the skin of a client's cheek while the other hand glides a diamond-tip microdermabrasion handpiece, close-up, clinic setting.
-```
-10. Gel manicure:
-```
-Close-up of a nail technician's gloved hands applying gel polish to a client's nail, UV/LED lamp in the background, tidy workstation with dust extractor.
-```
-11. Waxing:
-```
-Close-up of a professional applying warm hard wax with a wooden spatula on a client's lower leg, skin held taut, clean single-use spatulas in a holder.
-```
-12. Lash lift:
-```
-Extreme close-up of a closed eye during a lash lift: lashes adhered to a silicone shield on the eyelid, gentle soft lighting, protective pad under the lower lashes.
-```
+כל שורה היא תמונה אחת. כשתמונה יוצאת לא טובה (אצבעות מוזרות, טקסט, כלי לא נכון), כותבים לו מה לתקן.
 
-## Chapter openers (one per chapter)
-```
-Minimal still life for a chapter cover: [chapter topic, e.g. "a glass bottle of peel solution, a fan brush and cotton pads"] on a cream linen surface, soft shadow, lots of empty space at the top.
-```
+### קודם: שלוש תמונות לדוגמה (לכרטיסים ששלחתי)
+1. `Face treatment, deep cleansing: gloved fingertips massage a soft white cleansing foam on the client's cheek.`
+2. `Calming treatment for inflamed acne: a flat brush applies a cool sage-green mask on the client's cheek; skin shows a few red inflamed spots, no squeezing.`
+3. `Classic manicure, top view: gloved hands push back the cuticle of a client's natural nail with a wooden stick, a small bowl of warm water beside, clean towel.`
 
-## What not to request
-- No "before/after" shots of real clients, and none created by AI. They mislead clients and are a problem under advertising law.
-- No brand names, no logos, no injections.
+### תמונה לכל פרק
+4. `Skin consultation: the cosmetician holds a magnifying lamp over the client's cheek, a paper consultation form on a clipboard (no readable text).`
+5. `Eye area care: gloved ring finger gently pats eye cream under the client's closed eye.`
+6. `Chemical peel: a fan brush applies a clear liquid to the forehead, eyes protected with damp cotton pads, a small glass dish on the tray.`
+7. `Enzyme exfoliation: a soft creamy pale-orange enzyme mask applied with a brush on the client's cheek.`
+8. `Hydro-dermabrasion: a handheld device tip glides on the client's cheek, gloved hand stretching the skin gently.`
+9. `Microcurrent facial: two small rounded metal probes held on the client's jawline, gloved hands, conductive gel visible.`
+10. `LED light therapy: a soft red LED panel curved over the client's face, eyes covered with protective goggles.`
+11. `Microneedling preparation: gloved hand holds a sterile pen device above the client's cheek, sealed sterile packaging on the tray (no blood, no needles touching skin).`
+12. `Facial massage: both gloved hands glide outward along the client's cheekbones, light oil sheen.`
+13. `Gentle facial for a pregnant client: client reclining semi-upright with a pillow, visible pregnant belly under a sage blanket, cosmetician applying cream to the cheek.`
+14. `Calm aftercare: a cool compress gently placed on the client's cheek, soothing atmosphere.`
+15. `Waxing: a wooden spatula spreads warm wax on the client's forearm in the direction of hair growth, gloved hand holding the skin taut.`
+16. `Brow shaping: tweezers shape the client's eyebrow, a small brow brush on the tray.`
+17. `Lash extensions: client lying with closed eyes, under-eye gel pads, gloved hands with fine tweezers placing a single lash.`
+18. `Manicure: a glass nail file shapes the free edge of a natural nail, client's hand resting on a folded towel.`
+19. `Gel manicure: a thin layer of soft pink gel brushed onto a natural nail, a small LED nail lamp beside (no brand).`
+20. `Cosmetic pedicure: client's foot in a clean basin with a disposable liner, gloved hands holding the foot.`
+21. `Body treatment: gloved hands apply a body scrub to the client's upper back, client lying face down on a covered bed.`
+22. `Body device: a smooth device head glides on the client's thigh with gel, towel draping for modesty.`
+23. `Spray tan: client in a disposable outfit inside a tanning tent, light mist from a spray gun, protective cap on the hair.`
+24. `Home care routine: three plain unlabeled skincare bottles and a small mirror on a bathroom shelf.`
+25. `Hygiene: a stainless steel tray with sterilization pouches, gloves and a surface being wiped clean.`
+
+## אחרי שהתמונות מוכנות
+שומרים את כל התמונות בתיקייה אחת, עם המספר מהרשימה בשם הקובץ (למשל 1.png, 2.png), ושולחים לי. אני מכניס אותן לספר, ובודק כל אחת לפני שהיא נכנסת.
