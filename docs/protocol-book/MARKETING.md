@@ -132,3 +132,14 @@ What we do NOT copy:
 - "Today only" with a crossed-out price never charged: Consumer Protection Law risk (see the first competitor notes).
 - "International certificate" and unverified student counts: we state only facts we can prove.
 - A single-treatment course is their whole product; ours covers 511 protocols. Say the breadth with page samples.
+
+## Price proposal (Dec 2026, waiting for owner sign-off)
+Market seen: ingredient atlas 89 ILS (stack "worth 409"), GLASS SKIN single-peel course 129 ILS (from "399"),
+Facial Ladder 48 protocols $37.97. Ours: 512 protocols, ~3,500 pages, forms with her logo, 5 bonus booklets,
+printable cards, phone edition, step videos.
+- Regular price 249 ILS. Launch price 179 ILS for two weeks with a real end date, then really 249 (so the "regular"
+  price is one we actually charge; lawyer question 17).
+- Studio licence (one clinic, its staff) 449 ILS.
+- Optional: 3 payments without interest if the payment provider supports it at no extra cost (check fees first).
+- Launch date: after the lawyer's answers, video hosting and the sales page. Suggested: launch Sunday 3.1.2027,
+  launch price ends Sunday 17.1.2027 at 23:59.
