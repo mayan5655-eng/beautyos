@@ -15,6 +15,14 @@ const STEP_PHOTO = [
   [[18, 19], /קוטיקול/, 'hands-cuticle.jpg'], [[18, 19], /שיוף|קיצור|צורה|פצירה/, 'hands-file.jpg'],
   [[19], /ג'ל|לק|שכב/, 'hands-gel.jpg'], [[20], /השרי|אמבט|רחצ/, 'feet-basin.jpg'], [[20], /גזיר|קיצור/, 'feet-clip.jpg'],
 ];
+// part D (IMAGE-PROMPTS.md 45-54): waxing, nails, devices, body. Put first so they win over the broader nail rules.
+STEP_PHOTO.unshift(
+  [[15], /בדיקת חום/, 'wax-heat-test.jpg'], [[15], /^ניקוי/, 'wax-cleanse.jpg'], [[15], /^הרגעה/, 'wax-soothe.jpg'],
+  [[15], /^שאריות/, 'wax-residue.jpg'], [[18, 19], /^הסרת לק/, 'nails-remove-polish.jpg'],
+  [[18, 19, 20], /^אחרי הלקוחה/, 'nails-clean-station.jpg'], [[18], /^לק/, 'nails-polish.jpg'],
+  [[8, 9, 22], /^ג.ל מוליך/, 'step-gel.jpg'], [[8, 9, 10, 11, 22], /^בלי מתכת/, 'step-no-metal.jpg'],
+  [[21], /^מבט על העור/, 'body-skin-look.jpg'],
+);
 // face chapters (2-14): close-ups of common steps, IMAGE-PROMPTS.md part C (29-44). Order matters: first match wins.
 const FACE = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14];
 STEP_PHOTO.push(...[

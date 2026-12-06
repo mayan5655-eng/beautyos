@@ -143,3 +143,22 @@ Reply "ready" and wait for my first request.
 
 ### שמות הקבצים
 שומרים כל תמונה עם המספר שלה (29.png עד 44.png) ושולחים ב-zip אחד. אני בודק כל אחת ומכניס אותה אוטומטית לכל השלבים המתאימים בכל הפרוטוקולים (למשל תמונה 30 תיכנס לכל שלב "ניקוי" בפרקי הפנים).
+
+---
+
+## חלק ד: עוד שלבים (שעווה, ציפורניים, מכשירים וגוף)
+
+הסגנון של חלק ב: רק ידיים בכפפות, בלי פנים של הקוסמטיקאית. פותחים שיחה חדשה ומדביקים את ההודעה הראשונה של חלק ב, ואז את הבקשות האלה אחת אחת.
+
+45. `Waxing: a gloved hand tests the warmth of the wax with a wooden spatula on the inside of her own wrist, a small unbranded wax heater beside.`
+46. `Waxing: gloved hands wipe the client's lower leg with a cotton pad and a clear skin antiseptic before waxing.`
+47. `Waxing: gloved fingertips spread a soothing white lotion on the client's freshly waxed forearm, the skin calm.`
+48. `Waxing: a gloved hand removes a small bit of wax residue from the client's leg with a cotton pad soaked in light oil.`
+49. `Manicure: gloved hands remove old soft-pink polish from the client's natural nail with a lint-free pad.`
+50. `Nail station after the client: gloved hands wipe the manicure table with a disinfectant wipe, clean tools inside a closed clear box.`
+51. `Manicure: a thin coat of soft-pink regular polish brushed onto a clean natural nail, the client's hand on a folded towel.`
+52. `Device treatment: a flat spatula spreads a clear conductive gel on the client's cheek, a small white handheld device resting on the trolley.`
+53. `Before a device treatment: the client places her small earrings and a ring into a little ceramic dish held by gloved hands.`
+54. `Body treatment: gloved hands gently check the skin of the client's upper back in soft daylight, she lies face down draped with a towel.`
+
+שומרים בשמות 45.png עד 54.png ושולחים ב-zip אחד, כמו בפעם הקודמת.
