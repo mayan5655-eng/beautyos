@@ -57,7 +57,7 @@ MOM.moments.forEach((m, k) => {
 
 // word families: any word in a group also searches the others
 const SYN = [
-  ['רואקוטן', 'איזוטרטינואין', 'רוקוטן'], ['הריון', 'בהריון', 'הרה', 'הריונית'], ['הנקה', 'מניקה', 'מיניקה', 'מניקות'],
+  ['רואקוטן', 'איזוטרטינואין', 'רוקוטן'], ['הריון', 'בהריון', 'הרה', 'הריונית', 'היריון', 'בהיריון'], ['הנקה', 'מניקה', 'מיניקה', 'מניקות'],
   ['רטינול', 'רטינואיד', 'רטינואידים', 'רטינואל'], ['פילינג', 'קילוף', 'פילינגים'], ['אקנה', 'פצעונים', 'חצקונים', 'פצעים'],
   ['כתמים', 'פיגמנטציה', 'כתם', 'PIH', 'מלזמה'], ['אדמומיות', 'אודם', 'רוזציאה', 'אדום'], ['שמש', 'SPF', 'קרם הגנה', 'SPF50'],
   ['שעווה', 'ווקס', 'שעוות'], ['סוכר', 'שוגרינג'], ['בוטוקס', 'רעלן', 'בוטולינום', 'הזרקה', 'זריקות'], ['פילר', 'חומרי מילוי', 'מילוי'],
@@ -67,7 +67,7 @@ const SYN = [
   ['שילוב', 'לשלב', 'משלבים', 'ביחד', 'יחד'], ['גירוד', 'מגרד', 'עקצוץ'], ['צריבה', 'שורף', 'בוער'], ['נפיחות', 'נפוח', 'בצקת'],
   ['כוויה', 'נכווה', 'נכוותה'], ['פטרייה', 'פטריה'], ['יבלת', 'יבלות'], ['שערה חודרנית', 'שערות חודרניות', 'שיער חודרני'],
   ['מיקרונידלינג', 'דרמפן', 'מחטים'], ['פלזמה', 'פלזמה פן'], ['קורונה', 'חיסון'], ['כימותרפיה', 'אונקולוגי', 'סרטן', 'הקרנות'],
-  ['נער', 'נערה', 'נוער', 'מתבגרת', 'קטינה'], ['שומה', 'שומות', 'נקודת חן', 'נגע', 'נגעים', 'ABCDE'], ['השתנתה', 'שינתה', 'שינוי', 'משתנה'], ['גבר', 'גברים'], ['מבוגרת', 'גיל המעבר', 'מנופאוזה'],
+  ['נער', 'נערה', 'נוער', 'מתבגרת', 'קטינה'], ['שומה', 'שומות', 'נקודת חן', 'נגע', 'נגעים', 'ABCDE'], ['השתנתה', 'שינתה', 'שינוי', 'משתנה'], ['גבר', 'גברים'], ['מעשנת', 'מעשנות', 'עישון', 'מעשנים'], ['מתנתקת', 'מורמת', 'מתרוממת', 'נפרדת'], ['בדיקת רגישות', 'מבחן רגישות'], ['בדיקת', 'מבחן'], ['ממפים', 'מיפוי', 'למפות'], ['מפנים', 'הפניה', 'להפנות'], ['מיטה', 'מצעים'], ['מבוגרת', 'גיל המעבר', 'מנופאוזה'],
 ];
 const STOP = new Set('אפשר מה איך אם את עם של זה זו היא הוא לי לה לו אני יש האם כן גם או על אחרי לפני כמה מתי למה מותר צריך צריכה רוצה שאלה שואלת אומרת לקוחה הלקוחה שלי שלה כל עוד רק כבר אז כי אבל אחד אחת עושים לעשות'.split(' '));
 
@@ -93,7 +93,7 @@ button{font:inherit;font-weight:700;border:0;border-radius:14px;background:var(-
 <div class="chips" id="ex"></div><div id="res"></div>
 <p class="note">התשובות לקוחות רק מתוך הספר, עם מספר הפרוטוקול. לפני טיפול תמיד פותחים את הפרוטוקול המלא ובודקים את "מתי לא לטפל".</p>
 <script>
-const BOOST=0.6;const D=${JSON.stringify(docs)},A=${JSON.stringify(pas)},SYN=${JSON.stringify(SYN)},STOP=new Set(${JSON.stringify([...STOP])});
+const BOOST=0.6,TW1=0.5,TW2=0.15,TF=4,GL=1,CB=1,DT=2;const D=${JSON.stringify(docs)},A=${JSON.stringify(pas)},SYN=${JSON.stringify(SYN)},STOP=new Set(${JSON.stringify([...STOP])});
 const EX=['אפשר שעווה אחרי רואקוטן?','לקוחה בהריון רוצה פילינג','רטינול מדקק את העור?','מה עושים אם העור נשרף בפילינג','מתי מפנים לרופא עם כתם','ג׳ל על ציפורן עם פטרייה'];
 const fin={'ך':'כ','ם':'מ','ן':'נ','ף':'פ','ץ':'צ'};
 const norm=s=>s.toLowerCase().replace(/[\\u0591-\\u05C7]/g,'').replace(/[׳'"״]/g,'').replace(/[ךםןףץ]/g,c=>fin[c]);
@@ -116,13 +116,14 @@ const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
 function hl(text,T){const al=T.flatMap(t=>t.alt).filter(x=>x.length>=2);let h=esc(text);
  if(!al.length)return h;const re=new RegExp('([\\u05D0-\\u05EAA-Za-z0-9]*('+al.map(x=>x.replace(/[.*+?^\${}()|[\\]\\\\]/g,'\\\\$&').replace(/[כמנפצ]/g,c=>'['+c+{'כ':'ך','מ':'ם','נ':'ן','פ':'ף','צ':'ץ'}[c]+']')).join('|')+')[\\u05D0-\\u05EAA-Za-z0-9]*)','gi');
  return h.replace(re,'<mark>$1</mark>');}
-function search(q){const T=terms(q);if(!T.length)return[];const by=new Map();
+const CONDQ=/הריונ|היריונ|הנקה|מניקה|קוצב|סוכרת|אפילפס|מדלל|קומדינ|אספירינ|איזוטרטינואינ|רואקוטנ|הרפס|שתל|לחצ דמ|סרטנ|כימותרפ|לב|כליות|כבד|דליות/;
+function search(q){const T=terms(q);if(!T.length)return[];const by=new Map();const cq=CONDQ.test(norm(q));
  A.forEach((a,i)=>{let sc=0,hit=0;for(const t of T){let b=0;for(const x of t.alt)if(IDX[i].has(x))b=Math.max(b,idf(x));if(b){sc+=b;hit++;}}
-  if(!hit)return;sc*=hit/T.length;if(/עוצרים|לא מטפלים|רופא/.test(a[1])&&/(אפשר|מותר|מתי|אם)/.test(q))sc*=1.15;
+  if(!hit)return;sc*=hit/T.length;if(a[1]==='מילון')sc*=GL;if(cq&&/לא מטפלים|בהתאמה|עוצרים/.test(a[1]))sc*=CB;if(/עוצרים|לא מטפלים|רופא/.test(a[1])&&/(אפשר|מותר|מתי|אם)/.test(q))sc*=1.15;
   const d=a[0];if(!by.has(d))by.set(d,{d,sc:0,hits:[],cover:new Set()});const o=by.get(d);o.hits.push([sc,i]);
   T.forEach((t,k)=>{if(t.alt.some(x=>IDX[i].has(x)))o.cover.add(k);});});
- for(const o of by.values()){o.hits.sort((x,y)=>y[0]-x[0]);let ts=0;T.forEach(t=>{if(t.alt.some(x=>TI[o.d].has(x)))ts+=1;});
-  o.sc=o.hits[0][0]+0.35*(o.hits[1]?.[0]||0)+0.8*ts+1.5*(o.cover.size/T.length)+(/^פרוטוקול/.test(D[o.d][1])?0:BOOST);}
+ for(const o of by.values()){o.hits.sort((x,y)=>y[0]-x[0]);let ts=0,tw=0,td=0;T.forEach(t=>{let b=0;for(const x of t.alt)if(TI[o.d].has(x))b=Math.max(b,idf(x));if(b){ts+=1;tw+=b;if(cq&&!CONDQ.test(t.w))td+=1;}});
+  o.sc=o.hits[0][0]+0.35*(o.hits[1]?.[0]||0)+TW1*ts+TW2*tw+(T.length>1&&ts===T.length?TF:0)+DT*td+1.5*(o.cover.size/T.length)+(/^פרוטוקול/.test(D[o.d][1])?0:BOOST);}
  return{T,list:[...by.values()].sort((x,y)=>y.sc-x.sc).slice(0,8)};}
 function show(q){const r=search(q),el=document.getElementById('res');
  if(!r.list||!r.list.length){el.innerHTML='<div class="none">לא מצאתי בספר. נסי מילה אחרת, למשל שם הטיפול או שם החומר.</div>';return;}
