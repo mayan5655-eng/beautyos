@@ -49,6 +49,11 @@ Collected while building the book. Add to the owner's "שאלות לעורכת �
     present under 16, and uses 16 as the minimum age for gel, acrylic, extensions and press-on nails. The Legal
     Capacity Law is quoted. Is written consent up to 18 required, must the parent be present, and is 16 a sensible
     line for nail enhancements?
+28. Product guide by brand (owner idea, Dec 2026): a separate dated guide listing, per protocol, products from
+    several named companies as matching options, built only from each manufacturer's published data. Questions:
+    may we name brands and call products "matching" without their consent (trademark, comparative advertising)?
+    What disclaimer is needed so a wrong match or a changed formula is not on her? If any company gives a discount,
+    samples or commission, how must that be disclosed?
 
 ## Working answers (owner asked Claude to answer as a lawyer would; not legal advice, confirm before launch)
 22. Refund: the 14-day distance-sale cancellation (Consumer Protection Law 14C) likely does not apply to digital
@@ -66,8 +71,3 @@ Collected while building the book. Add to the owner's "שאלות לעורכת �
 26. Blood spill: not a legal question. 10 minutes satisfies a 2-minute minimum too, so keep 10.
 27. Minors: under the Legal Capacity Law a minor's acts need the guardian's consent; written consent under 18 is the
     safe practice. A parent present under 16 and 16 as the age for nail enhancements are business policy, not law.
-28. Product guide by brand (owner idea, Dec 2026): a separate dated guide listing, per protocol, products from
-    several named companies as matching options, built only from each manufacturer's published data. Questions:
-    may we name brands and call products "matching" without their consent (trademark, comparative advertising)?
-    What disclaimer is needed so a wrong match or a changed formula is not on her? If any company gives a discount,
-    samples or commission, how must that be disclosed?
