@@ -5,6 +5,7 @@
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { createRequire } from 'node:module';
 
 export const DIR = path.dirname(fileURLToPath(import.meta.url));
 export const J = (f) => JSON.parse(readFileSync(path.join(DIR, f), 'utf8'));
@@ -17,6 +18,13 @@ export const FORMS = Object.fromEntries(['general', 'skin-assessment', 'treatmen
 export const IMG = `file://${path.join(DIR, 'images')}/`;
 export const FONT = `file://${path.resolve(DIR, '../../public/design-fonts/Heebo.ttf')}`;
 
+// training videos (videos.json): QR code in the printed book, nothing shown when a protocol has no video
+export const VIDEOS = J('videos.json').videos || {};
+const QR = createRequire(import.meta.url)('qrcode');
+export const qrSvg = (url) => { const m = QR.create(url, { errorCorrectionLevel: 'M' }).modules; let d = '';
+  for (let y = 0; y < m.size; y++) for (let x = 0; x < m.size; x++) if (m.data[y * m.size + x]) d += `M${x + 2} ${y + 2}h1v1h-1z`;
+  return `<svg viewBox="0 0 ${m.size + 4} ${m.size + 4}" class="qr" aria-hidden="true"><rect width="100%" height="100%" fill="#fff"/><path d="${d}" fill="#1F3A30"/></svg>`; };
+export const videoBox = (url, label) => `<a class="vq" href="${esc(url)}">${qrSvg(url)}<span><b>${label}</b><small>סורקים עם המצלמה של הטלפון</small></span></a>`;
 export const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
 export const tBase = (s) => String(s ?? '').replace(/\[\[(.+?)\]\]/g, '<span class="t">$1</span>')
   .replace(/\{\{form:([a-z-]+)\}\}/g, (_, f) => `<a class="fl" href="forms.html#${f}">${FORMS[f]?.title || f}</a>`)
@@ -86,7 +94,7 @@ ${box('<i class="ic ok">✓</i>אחרי הטיפול, ללקוחה', ul(p.after.
   const step = (s, i) => `<div class="st ${s.photo ? 'hasph' : ''} ${i % 2 ? 'pk' : 'sg'}">
 ${s.photo ? `<img src="${IMG}${s.photo[0]}" alt="${esc(s.photo[1])}">` : ''}
 <div class="sc"><h4><span class="n">${i + 1}</span>${s.title}</h4><p>${t(s.text)}</p>
-${s.check ? `<p class="ck"><i class="ic ok">✓</i><b>בודקים:</b> ${t(s.check)}</p>` : ''}${s.stop ? `<p class="sp"><i class="ic no">✕</i><b>עוצרים אם:</b> ${t(s.stop)}</p>` : ''}</div></div>`;
+${s.check ? `<p class="ck"><i class="ic ok">✓</i><b>בודקים:</b> ${t(s.check)}</p>` : ''}${s.stop ? `<p class="sp"><i class="ic no">✕</i><b>עוצרים אם:</b> ${t(s.stop)}</p>` : ''}${VIDEOS[p.number]?.steps?.[i + 1] ? videoBox(VIDEOS[p.number].steps[i + 1], 'סרטון לשלב הזה') : ''}</div></div>`;
 
   const LV = { s: 'מחמיר', m: 'רגיל', r: 'פחות מחמיר' };
   const adj = `<table class="adj"><tr><th></th>${['s', 'm', 'r'].map((k) => `<th class="${k}">${LV[k]}</th>`).join('')}</tr>${p.adjust.rows.map(([a, ...v]) => `<tr><td class="p">${t(a)}</td>${v.map((x, i) => `<td class="${'smr'[i]}">${t(x)}</td>`).join('')}</tr>`).join('')}</table>`;
@@ -100,7 +108,7 @@ ${s.check ? `<p class="ck"><i class="ic ok">✓</i><b>בודקים:</b> ${t(s.ch
   const facePlate = p.chapter !== 25 && (!planned || (planned.area || []).some((a) => /face|eye|lip|neck/.test(a)));
   const fixed = [pageWrap(START, opener, 'opener'), ...(facePlate && withPlate ? [pageWrap(START + 1, platePage, 'plate')] : [])];
   const plateRef = facePlate && !withPlate ? `<p class="sm">על מה עובדים: שרירי הפנים ב-${t('(1.5)')}, שכבות העור ב-${t('(1.3)')}.</p>` : '';
-  const flow = ['<h2 class="ph">לפני שמתחילים</h2>', plateRef, before, '<h2 class="ph">שלבי הטיפול, לפי הסדר</h2>', ...p.steps.map(step), mistakes, say, ...closing, quick].filter(Boolean);
+  const flow = ['<h2 class="ph">לפני שמתחילים</h2>', plateRef, before, '<h2 class="ph">שלבי הטיפול, לפי הסדר</h2>', VIDEOS[p.number]?.all ? videoBox(VIDEOS[p.number].all, 'סרטון של כל הטיפול') : '', ...p.steps.map(step), mistakes, say, ...closing, quick].filter(Boolean);
   const shell = pageWrap(0, '').replace('<b>0</b>', '<b class="pn"></b>');
   return { fixed, flow, shell };
 }
@@ -155,6 +163,7 @@ table.adj th{font-size:8.3pt}th.s{background:var(--pp)}th.m{background:var(--ss)
 .mist{display:grid;grid-template-columns:1fr 1fr;gap:2mm 4mm}.mist p{font-size:9.2pt;display:flex;align-items:flex-start;gap:.5mm}.mist .x{font-weight:700}.mist .v{color:#2f463c;margin-bottom:1mm}
 .say{margin-bottom:1.2mm}.say b{display:inline-block;min-width:12mm;color:#4d6358}
 .qgrid{display:grid;grid-template-columns:1fr 1.15fr;gap:4mm}.qgrid>div{display:flex;flex-direction:column;gap:3mm}
+.vq{display:flex;align-items:center;gap:3mm;margin:2mm 0;padding:2mm 3mm;background:#fff;border:1px solid var(--s);border-radius:3mm;color:inherit;text-decoration:none;break-inside:avoid}.vq .qr{width:16mm;height:16mm;flex:none}.vq b{display:block;font-size:10pt}.vq small{font-size:8.5pt;color:#6b7f76}
 .qsteps{list-style:none;padding:0;background:#fff;border-radius:4mm;padding:2mm 4mm}.qsteps li{display:flex;gap:3mm;align-items:flex-start;padding:2mm 0;border-bottom:1px dashed var(--s);font-size:10.5pt}
 .qsteps li:last-child{border:0}.qsteps small{display:flex;align-items:center;font-size:8.8pt;color:#8a3a31;margin-top:.5mm}
 .cb{width:5mm;height:5mm;border:1.6px solid var(--g);border-radius:1.2mm;flex:none;margin-top:.8mm}

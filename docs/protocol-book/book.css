@@ -78,3 +78,6 @@ figure.anat{margin:0 0 14px}.pins{position:relative;border-radius:18px;overflow:
 .pin.s{position:static;transform:none;flex:none;margin-top:2px}
 .mks{display:grid;gap:10px}.mk{display:flex;gap:9px;align-items:flex-start;border-top:1px dashed #E3E9DE;padding-top:9px}.mk:first-child{border-top:0;padding-top:0}
 .mk small{color:#7a8f84;font-size:11px}.mk p{font-size:12.8px;line-height:1.5;margin-top:2px}.mk p.mt{background:#F4F7F1;border-radius:9px;padding:4px 8px;margin-top:4px}
+
+/* training video link (videos.json) */
+.vid{display:inline-block;margin:6px 0;background:#1F3A30;color:#fff;border-radius:999px;padding:6px 14px;font-weight:700;text-decoration:none}

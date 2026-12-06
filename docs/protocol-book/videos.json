@@ -1,0 +1,4 @@
+{
+  "_how": "Training videos by protocol number. 'all': one video for the whole treatment. 'steps': key is the step number (1 = first step). Use an unlisted video link (for example YouTube unlisted). A protocol with no entry shows nothing, in the book, on the phone pages and on the web edition.",
+  "videos": {}
+}

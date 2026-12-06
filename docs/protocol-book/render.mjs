@@ -7,6 +7,8 @@
 import { readFileSync, writeFileSync, readdirSync, mkdirSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+// training videos by protocol number (videos.json); nothing is shown for a protocol without one
+const VIDEOS = JSON.parse(readFileSync(path.join(path.dirname(fileURLToPath(import.meta.url)), 'videos.json'), 'utf8')).videos || {};
 
 const DIR = path.dirname(fileURLToPath(import.meta.url));
 const OUT = path.join(DIR, 'out');
@@ -71,7 +73,8 @@ const wrap = (title, body) => `<!doctype html><html lang="he" dir="rtl"><head><m
 function pageBody(p) {
   const steps = p.steps.map((s, i) => {
     const art = (s.illustration ? ill(s.illustration) : '') + (s.photo ? photo(...s.photo) : '');
-    return `<div class="step"><span class="n">${i + 1}</span><div><h3>${s.title}</h3><p>${t(s.text)}</p>${art}${why(s.why)}</div></div>`;
+    const v = VIDEOS[p.number]?.steps?.[i + 1];
+    return `<div class="step"><span class="n">${i + 1}</span><div><h3>${s.title}</h3><p>${t(s.text)}</p>${art}${v ? `<a class="vid" href="${v}">צפייה בסרטון של השלב</a>` : ''}${why(s.why)}</div></div>`;
   }).join('');
   const body = [
     `<div class="kick">פרק ${p.chapter} · ${p.chapterTitle} · פרוטוקול ${p.number}</div><h1>${p.title}</h1>`,
@@ -84,7 +87,7 @@ function pageBody(p) {
     p.prep ? card('הכנה לפני הטיפול', minis(p.prep.cards) + why(p.prep.why)) : '',
     p.equipment ? card('ציוד', list(p.equipment)) : '',
     p.forms ? card('הטפסים לטיפול הזה', `<div class="formsbox">${p.forms.map(flink).join('')}</div><div class="why"><b>איך:</b> לוחצים על טופס, מוסיפים פעם אחת את הלוגו ושם העסק שלך, ומדפיסים או שולחים ללקוחה.</div>`) : '',
-    card('שלבי הטיפול', steps),
+    card('שלבי הטיפול', (VIDEOS[p.number]?.all ? `<a class="vid" href="${VIDEOS[p.number].all}">צפייה בסרטון של כל הטיפול</a>` : '') + steps),
     card('הנחיות ללקוחה אחרי הטיפול', list(p.after.items) + why(p.after.why)),
     card('מתי לפנות לרופא', `<div class="warn">${t(p.doctor)}</div>`),
     p.series ? card('סדרה והתקדמות', minis(p.series.cards) + why(p.series.why)) : '',
