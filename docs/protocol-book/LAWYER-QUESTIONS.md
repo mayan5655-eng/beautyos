@@ -49,3 +49,20 @@ Collected while building the book. Add to the owner's "שאלות לעורכת �
     present under 16, and uses 16 as the minimum age for gel, acrylic, extensions and press-on nails. The Legal
     Capacity Law is quoted. Is written consent up to 18 required, must the parent be present, and is 16 a sensible
     line for nail enhancements?
+
+## Working answers (owner asked Claude to answer as a lawyer would; not legal advice, confirm before launch)
+22. Refund: the 14-day distance-sale cancellation (Consumer Protection Law 14C) likely does not apply to digital
+    information delivered as a file (exception for "information" as defined in the Computers Law). State the policy
+    clearly before payment: no refund after download, except a technical fault we cannot fix within 7 days.
+23. WhatsApp: a reminder with dates for a treatment she asked about, sent with her recorded consent, is a service
+    message, not advertising. To stay safe under section 30A: record the consent, name the sender, add an opt-out
+    line ("השיבי הסר"), no promotions in it. Added to 25.18.
+24. Web edition: replace "while the site is available" with a minimum period (at least 12 months from purchase),
+    licence for personal use only, code not to be shared. An open-ended discretionary term risks being unfair in a
+    standard contract.
+25. Reporting (Penal Law 368D(a)): applies to every person with reasonable grounds to think an offence was recently
+    committed against a minor by the person responsible for her: report to a social worker or the police. The
+    book's wording matches; welfare hotline 118 can be added.
+26. Blood spill: not a legal question. 10 minutes satisfies a 2-minute minimum too, so keep 10.
+27. Minors: under the Legal Capacity Law a minor's acts need the guardian's consent; written consent under 18 is the
+    safe practice. A parent present under 16 and 16 as the age for nail enhancements are business policy, not law.
