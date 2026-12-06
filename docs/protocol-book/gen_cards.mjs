@@ -5,6 +5,7 @@ import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import path from 'node:path';
 import { illFor } from './illmap.mjs';
+import { photoFor } from './photos.mjs';
 const DIR = path.dirname(new URL(import.meta.url).pathname), OUT = path.join(DIR, 'out');
 const files = readdirSync(path.join(DIR, 'protocols'));
 const ids = process.argv.slice(2).length ? process.argv.slice(2) : ['03-01', '04-03', '18-01'];
@@ -12,15 +13,6 @@ const clean = (s) => String(s ?? '').replace(/<[^>]+>/g, '').replace(/\[\[(.+?)\
 const esc = (s) => clean(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const short = (s) => esc(clean(s).split(/[:(]/)[0].trim());
 const img = (f) => `data:image/jpeg;base64,${readFileSync(path.join(DIR, 'images', f)).toString('base64')}`;
-// a chapter picture where one exists; otherwise the protocol's first drawing
-const PHOTO = {
-  3: 'facial-cleanse.jpg', 4: 'facial-mask.jpg', 5: 'facial-moisturize.jpg', 13: 'facial-moisturize.jpg', 14: 'facial-remove.jpg',
-  15: 'ch-waxing.jpg', 16: 'ch-brows.jpg', 17: 'ch-lashes.jpg', 18: 'hands-cuticle.jpg', 19: 'hands-gel.jpg', 20: 'feet-basin.jpg',
-  21: 'ch-body-scrub.jpg', 22: 'ch-body-device.jpg', 23: 'spray-tan.jpg', 24: 'ch-homecare.jpg', 25: 'ch-hygiene.jpg',
-};
-// a closer match inside a chapter, by protocol title
-const PHOTO_BY_TITLE = [[[18, 19], /שיוף|פצירה|צורת/, 'hands-file.jpg'], [[20], /גזיר/, 'feet-clip.jpg']];
-const photoFor = (p) => PHOTO_BY_TITLE.find(([ch, re]) => ch.includes(p.chapter) && re.test(p.title))?.[2] ?? PHOTO[p.chapter];
 const I = {
   'זמן': '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
   'עומק': '<path d="M3 8h18M3 12h18M3 16h18"/><path d="M12 4v16" stroke-dasharray="2 2"/>',
