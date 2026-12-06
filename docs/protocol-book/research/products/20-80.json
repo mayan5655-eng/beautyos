@@ -1,0 +1,40 @@
+{
+  "company": "20/80 Skincare (2080skincare)",
+  "companyHe": "20/80 סקינקר",
+  "website": "https://2080skincare.co.il/",
+  "identifiedConfidence": "high",
+  "identificationNote": "Israeli paramedical skincare brand sold to Ministry-of-Health-licensed cosmeticians; name refers to 20% of care in the clinic and 80% at home. Owner/CEO listed as Sharon Masilati. The official site sits behind a Cloudflare bot block (HTTP 403 to automated fetches), so product data below comes from search-engine indexed text of the official pages only, not a full page read; re-check on the live site before printing. Official product pages found: PURIFIER, RESTORE, POLISHER, TEACHER, THERAPIST, NOURISHER 1, NOURISHER 3, MELABOOST, MELANIGHT. Not mapped because no category key fits or category is unclear: PURIFIER (acid cleanser: glycolic, lactic, mandelic, salicylic acids, tea tree oil; one indexed snippet also lists azelaic acid), TEACHER (leave-on cream with a 'high concentration' of azelaic acid, percentage not stated), THERAPIST (anti-inflammatory cream for acne-prone skin: niacinamide, zinc, green tea, bisabolol, hyaluronic acid, magnesium ascorbyl phosphate), NOURISHER 3 (anti-aging moisturizer with copper peptide and hyaluronic acid; texture not stated), MELABOOST (day/night pigmentation cream: retinol, azelaic and lactic acids, niacinamide, vitamin E), MELANIGHT (night pigmentation cream: retinol, niacinamide, azelaic, kojic and lactic acids, arbutin, vitamins E and B5). No concentrations or pH values are published for any product.",
+  "checked": "2026-12-06",
+  "products": [
+    {
+      "name": "POLISHER",
+      "category": "peel-lactic",
+      "use": "professional",
+      "actives": "Lactic acid, urea, sorbitol",
+      "concentration": null,
+      "ph": null,
+      "url": "https://www.2080skincare.co.il/portfolio/polisher/",
+      "note": "Maker calls it a night renewal cream and also a powerful peel used during clinic treatments; it is a cream format, not a liquid peel solution. No percentage, pH or clinic protocol published."
+    },
+    {
+      "name": "RESTORE",
+      "category": "cream-moisturizer-rich",
+      "use": "retail",
+      "actives": "Sea buckthorn (hippophae) oil, urea, lavender, plant lanolin",
+      "concentration": null,
+      "ph": null,
+      "url": "https://www.2080skincare.co.il/portfolio/restore/",
+      "note": "Repair and soothing cream with a rich texture, for very dry skin, seborrhea, skin after trauma such as burns, and scar healing. Home-use classification inferred from the brand's 80%-at-home model; sold through cosmeticians."
+    },
+    {
+      "name": "NOURISHER 1",
+      "category": "cream-moisturizer-light",
+      "use": "retail",
+      "actives": "Hyaluronic acid, sorbitol, hemp seed oil, perfluorodecalin, tocopheryl acetate (vitamin E)",
+      "concentration": null,
+      "ph": null,
+      "url": "https://www.2080skincare.co.il/portfolio/nourisher-1/",
+      "note": "Refreshing moisturizer for oily and acne-prone skin. The maker does not use the word non-comedogenic in the indexed text. Home-use classification inferred from the brand model."
+    }
+  ]
+}
