@@ -204,6 +204,7 @@ TABLE = """
 06-41 peel sensitive,redness face o o y
 06-42 peel acne,oily,pores face a o n
 06-43 peel aging,texture,pigmentation face a c n
+06-44 peel texture,pores,dull face a o n
 
 07-01 exfoliation sensitive,dull face d o y
 07-02 exfoliation sensitive face d o y

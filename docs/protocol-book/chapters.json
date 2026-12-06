@@ -4239,6 +4239,35 @@
         "pregnancy": "avoid",
         "darkSkin": "caution",
         "sensitiveOk": false
+      },
+      {
+        "id": "06-44",
+        "number": "6.44",
+        "title": "פילינג LHA למרקם ולזוהר (\"עור זכוכית\")",
+        "for": "מרקם, נקבוביות וזוהר: נגזרת של חומצה סליצילית, תכשיר מקצועי לפי היצרן, בלי הבטחת מראה",
+        "sources": [
+          "peels.md"
+        ],
+        "forms": [
+          "general",
+          "treatment-consent",
+          "skin-assessment",
+          "peel",
+          "photo-consent",
+          "minor-consent"
+        ],
+        "family": "peel",
+        "conditions": [
+          "texture",
+          "pores",
+          "dull"
+        ],
+        "area": [
+          "face"
+        ],
+        "pregnancy": "avoid",
+        "darkSkin": "ok",
+        "sensitiveOk": false
       }
     ]
   },
