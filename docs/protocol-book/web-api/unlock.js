@@ -10,7 +10,7 @@
   if (!window.PB_PERSONAL) return;
   var API = window.PB_API || '/api/check', WEEK = 7 * 864e5;
   var get = function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } };
-  var set = function (k, v) { try { v === null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch (e) {} };
+  var set = function (k, v) { try { if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) {} };
   var legacy = !!window.PB_LEGACY_HASH && get('pb-unlock') === window.PB_LEGACY_HASH;
   var unlocked = !!get('pb-tok') || legacy;
   var isHome = /(^|\/)(index\.html)?$/.test(location.pathname);

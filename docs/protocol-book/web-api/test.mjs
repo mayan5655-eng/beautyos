@@ -145,11 +145,14 @@ await t('flag off: every endpoint is 404 and nothing is called', async () => {
   assert.equal(calls.length, 0);
 });
 
+const visible = h => h.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<[^>]+>/g, ' ');
+const COPY_RULES = /!|…|\.\.\.| - | – | — |[\u{1F300}-\u{1FAFF}]/u; // Hebrew copy: no "!", no ellipsis, no dashes as punctuation, no emoji
 let cookieVal;
 await t('buy: form, validation, then Grow process and encrypted cookie', async () => {
   setEnv(GROW_ON); calls.length = 0;
   const g = await buy.GET(req('/api/buy')); const html = await g.text();
-  assert.equal(g.status, 200); assert.match(html, /dir="rtl"/); assert.match(html, /290₪/);
+  assert.equal(g.status, 200); assert.match(html, /dir="rtl"/); assert.match(html, /290₪/); assert.doesNotMatch(visible(html), COPY_RULES);
+  assert.doesNotMatch(visible(await (await buy.GET(req('/api/buy?c=1'))).text()), COPY_RULES);
   const bad = await buy.POST(req('/api/buy', { method: 'POST', body: new URLSearchParams({ fullName: 'דנה', phone: '0501234567' }) }));
   assert.match(await bad.text(), /שם פרטי ושם משפחה/); assert.equal(calls.length, 0);
   const r = await buy.POST(req('/api/buy', { method: 'POST', body: new URLSearchParams({ fullName: 'דנה כהן', phone: '050-123-4567', email: '' }) }));
@@ -168,12 +171,12 @@ await t('thanks: paid transaction shows the personal code, copy button and book 
   const code = core.codeFor('145111110', SECRET);
   assert.equal(r.status, 200); assert.ok(html.includes(code)); assert.match(html, /id="cp"/); assert.ok(html.includes('https://book.example/index.html#code=' + code));
   assert.equal(r.headers.get('cache-control'), 'no-store');
-  assert.doesNotMatch(html.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<style[\s\S]*?<\/style>/g, ''), /!|…|\.\.\.| - | – | — /); // copy rules
+  assert.doesNotMatch(visible(html), COPY_RULES);
 });
 await t('thanks: no cookie, unpaid, low amount, wrong token or revoked never show a code', async () => {
   const code = core.codeFor('145111110', SECRET);
   setEnv(GROW_ON);
-  let html = await (await thanks.GET(req('/api/thanks'))).text(); assert.ok(!html.includes(code)); assert.match(html, /מספר העסקה/);
+  let html = await (await thanks.GET(req('/api/thanks'))).text(); assert.ok(!html.includes(code)); assert.match(html, /מספר העסקה/); assert.doesNotMatch(visible(html), COPY_RULES);
   growState = { paid: false, sum: '290', txid: '145111110' };
   html = await (await thanks.GET(withCookie('/api/thanks'))).text(); assert.ok(!html.includes(code)); assert.match(html, /http-equiv="refresh"/);
   html = await (await thanks.GET(withCookie('/api/thanks?n=8'))).text(); assert.ok(!html.includes(code)); assert.match(html, /145111110/); assert.doesNotMatch(html, /http-equiv/);
