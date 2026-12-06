@@ -15,6 +15,7 @@ import path from 'node:path';
 import { createRequire } from 'node:module';
 import { execFileSync } from 'node:child_process';
 import { DIR, J, IMG, css as spreadCss, esc, plate, muscleFig, skin, muscles, protocolBlocks } from './spread_lib.mjs';
+import { cardHtml, CARD_CSS, FIT_JS } from './card_lib.mjs';
 
 const OUT = path.join(DIR, 'out');
 const TMP = process.env.BOOK_TMP || path.join(OUT, 'book-parts');
@@ -87,7 +88,9 @@ function protocolUnit(k) {
   const { data: p } = DOC[k];
   const head = () => header({ rc: `פרק ${p.chapter} · ${p.chapterTitle}`, rcKey: `ch-${p.chapter}`, rp: `${p.number} · ${p.title}`, rpKey: k, ch: p.chapter });
   const { fixed, flow, shell } = protocolBlocks(p, { t, head, start: 1, plate: false });
-  return unit(k, { fixed: fixed.map(noFormLinks), blocks: flow.map(noFormLinks), shell: noFormLinks(shell) });
+  // the "at a glance" card is the protocol's first page: TOC, bookmarks, running heads and cross references land on it
+  const card = page(cardHtml(p, { img: (f) => IMG + f, fill: true }), { head: head(), cls: 'cardp' });
+  return unit(k, { fixed: [card, ...fixed.map(noFormLinks)], blocks: flow.map(noFormLinks), shell: noFormLinks(shell) });
 }
 function sectionUnit(k) {
   const { data: f } = DOC[k];
@@ -144,6 +147,7 @@ const howBlocks = [
 <p><b>בודקים ועוצרים בכל שלב.</b> מתחת לכל שלב יש שתי שורות. "בודקים" אומרת מה צריך לראות לפני שממשיכים לשלב הבא. "עוצרים אם" היא הסימן שבו מפסיקים מיד, גם באמצע.</p></div>`,
   `<div class="how"><div class="hs"><table class="adj"><tr><th></th><th class="s">מחמיר</th><th class="m">רגיל</th><th class="r">פחות מחמיר</th></tr><tr><td class="p">הוצאות</td><td class="s">מעטות, בלי לחץ</td><td class="m">רק מה שיוצא בלחץ עדין</td><td class="r">יסודיות</td></tr></table></div>
 <p><b>הטבלה: מחמיר, רגיל, פחות מחמיר.</b> בוחרים עמודה לפי סוג העור, לפי גוון העור (סולם פיצפטריק) ולפי מה שעלה בשאלון. בספק בוחרים את העמודה המחמירה. הטיפול הראשון מתחיל נמוך בכל עמודה.</p></div>`,
+  `<div class="how"><p><b>כרטיס במבט אחד.</b> העמוד הראשון של כל פרוטוקול מסכם אותו בעמוד אחד: השלבים לפי הסדר, זמן, עומק, תדירות והריון, למי הטיפול מתאים ומתי לא מטפלים היום, שלוש העוצמות והטעות שהכי כדאי להימנע ממנה. הפרוטוקול המלא מתחיל בעמוד שאחריו.</p></div>`,
   `<div class="how"><p><b>הטפסים.</b> בכל פרוטוקול כתוב אילו טפסים ממלאים לפני הטיפול, למשל שאלון בריאות והסכמה לטיפול. ממלאים לפני שמתחילים, הלקוחה חותמת, והטופס נשמר בתיק שלה.</p>
 <p><b>מונחים ומספרים.</b> מילה עם קו מנוקד מתחתיה מוסברת במילון הדף שבסוף הפרוטוקול. מספר כמו 3.1 מפנה לפרוטוקול אחר בספר. בקובץ הדיגיטלי לוחצים עליו ומגיעים אליו, וגם הלשונית בצד העמוד מחזירה לפתיחת הפרק.</p>
 <p><b>כרטיס העבודה.</b> העמוד האחרון של כל פרוטוקול הוא כרטיס מקוצר לחדר הטיפולים: מה עוצר את הטיפול, השלבים עם משבצת לסימון, ומה אומרים ללקוחה בסוף. ההסבר המלא על מבנה הספר נמצא בסעיף ${xr('1.1')}.</p></div>`,
@@ -350,10 +354,13 @@ html,body{background:none;padding:0}
 .pgt{display:grid;grid-template-columns:34mm 1fr 1fr 1fr;gap:1.5mm;font-size:8.6pt;line-height:1.55}.pgt>span{border-radius:2mm;padding:1mm 2mm}
 .pgt>span:first-child{font-weight:600;background:#fff}.pgt i{font-style:normal;display:inline-block;margin-inline-end:1.6mm;white-space:nowrap}
 .pgt.ph2{font-weight:800;font-size:9.2pt}.pgt.ph2 span{background:none}
+${CARD_CSS}
+.cardp .body{gap:0}
 `;
 
 // ---------- the in-page paginator (generalised from build_spread.mjs: many units, columns, numbers set afterwards) ----------
 const PAGINATE = `<script>
+${FIT_JS}
 (async () => {
   await document.fonts.load('400 10pt Heebo'); await document.fonts.load('500 10pt Heebo'); await document.fonts.load('800 10pt Heebo'); await document.fonts.ready;
   const book = document.getElementById('book'); const pages = [];
@@ -366,6 +373,7 @@ const PAGINATE = `<script>
     let blocks = kids.filter((k) => !k.classList.contains('page'));
     const up = [];
     for (const fx of fixed) { book.appendChild(fx); up.push(fx);
+      const gc = fx.querySelector('.gc-fill'); if (gc && !fitCard(gc, fx.querySelector('.body'))) console.warn('card does not fit: ' + key);
       if (!fill) { const b = fx.querySelector('.body'); while (over(b) && b.children.length > 1) blocks.unshift(b.removeChild(b.lastElementChild)); } }
     let cs = [], ci = 0;
     const open = () => { const pg = shell.cloneNode(true); pg.classList.remove('shell'); book.appendChild(pg); up.push(pg); cs = conts(pg); ci = 0; };
@@ -504,4 +512,7 @@ log(`out/book.pdf: ${total} pages · links ${all.reduce((s, p) => s + p.links.le
 if (missing.length) console.warn(`skipped ${missing.length} missing protocol file(s), listed above`);
 if (over.length) console.error(`overflowing pages: ${over.join(', ')}`); else log('no overflowing pages');
 if (unresolved.length) console.error(`links without a target: ${unresolved.join(', ')}`);
+// the printable cards file (one card per A4 page), same card source as the book
+log('cards.pdf (gen_cards.mjs --pdf)');
+execFileSync('node', [path.join(DIR, 'gen_cards.mjs'), '--pdf'], { stdio: 'inherit' });
 if (tellErrors.length) { console.error(`writing rules broken in book copy:\n  ${tellErrors.join('\n  ')}`); process.exitCode = 1; }
