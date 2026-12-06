@@ -65,7 +65,7 @@
     "מסנן מינרלי עם גוון SPF30 ומעלה",
     "תמונות מהסדרה להשוואה"
   ],
-  "forms": ["general", "treatment-consent", "skin-assessment"],
+  "forms": ["general", "treatment-consent", "skin-assessment", "pregnancy"],
   "steps": [
     {
       "title": "שיחה, טפסים והשוואה",

@@ -105,7 +105,8 @@
   ],
   "forms": [
     "general",
-    "treatment-consent"
+    "treatment-consent",
+    "pregnancy"
   ],
   "steps": [
     {

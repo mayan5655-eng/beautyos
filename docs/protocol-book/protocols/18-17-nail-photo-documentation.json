@@ -106,7 +106,8 @@
     "treatment-consent",
     "nails",
     "photo-consent",
-    "minor-consent"
+    "minor-consent",
+    "pregnancy"
   ],
   "steps": [
     {

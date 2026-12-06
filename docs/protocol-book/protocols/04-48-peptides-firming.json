@@ -64,7 +64,7 @@
     "מסכה ממצקת, מסכת קרם או אלגינט",
     "קרם עיניים, קרם לחות וקרם הגנה SPF30 ומעלה"
   ],
-  "forms": ["general", "treatment-consent", "skin-assessment"],
+  "forms": ["general", "treatment-consent", "skin-assessment", "pregnancy"],
   "steps": [
     {
       "title": "שיחה וטפסים",

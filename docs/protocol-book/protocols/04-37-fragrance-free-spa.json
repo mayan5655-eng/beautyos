@@ -64,7 +64,7 @@
     "קרם לחות וקרם הגנה ללא בישום",
     "כפפות ללא לטקס אם יש רגישות"
   ],
-  "forms": ["general", "treatment-consent", "skin-assessment"],
+  "forms": ["general", "treatment-consent", "skin-assessment", "pregnancy"],
   "steps": [
     {
       "title": "שיחה, טפסים ובדיקת מוצרים",

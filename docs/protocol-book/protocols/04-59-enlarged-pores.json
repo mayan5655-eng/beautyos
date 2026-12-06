@@ -67,7 +67,7 @@
     "מסכת חימר ומסכת ג'ל קרירה, או כדורי קירור (כדורי זכוכית או מתכת שמקררים במקרר)",
     "קרם לחות קל וקרם הגנה SPF30 ומעלה"
   ],
-  "forms": ["general", "treatment-consent", "skin-assessment"],
+  "forms": ["general", "treatment-consent", "skin-assessment", "pregnancy"],
   "steps": [
     {
       "title": "שיחה, ציפיות וטפסים",

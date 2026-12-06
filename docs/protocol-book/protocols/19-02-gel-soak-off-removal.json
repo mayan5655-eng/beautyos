@@ -1,7 +1,7 @@
 {
   "id": "19-02-gel-soak-off-removal",
   "chapter": 19,
-  "chapterTitle": "ג'ל, בנייה ואקריל",
+  "chapterTitle": "ג'ל, בנייה, אקריל והסרה",
   "number": "19.2",
   "status": "draft-unverified",
   "title": "הסרת ג'ל בהשריה",
@@ -314,7 +314,8 @@
   "forms": [
     "general",
     "treatment-consent",
-    "nails"
+    "nails",
+    "pregnancy"
   ],
   "reviewed": null
 }

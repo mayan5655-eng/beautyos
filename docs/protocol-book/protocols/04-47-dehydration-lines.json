@@ -63,7 +63,7 @@
     "מסכה סוגרת: מסכת קרם עשירה, הידרוג'ל או אלגינט",
     "קרם לחות עם רכיבי מחסום וקרם הגנה SPF30 ומעלה"
   ],
-  "forms": ["general", "treatment-consent", "skin-assessment"],
+  "forms": ["general", "treatment-consent", "skin-assessment", "pregnancy"],
   "steps": [
     {
       "title": "שיחה וטפסים",

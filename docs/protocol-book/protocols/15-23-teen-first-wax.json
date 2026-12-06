@@ -119,7 +119,8 @@
     "general",
     "treatment-consent",
     "hair-removal",
-    "minor-consent"
+    "minor-consent",
+    "pregnancy"
   ],
   "steps": [
     {

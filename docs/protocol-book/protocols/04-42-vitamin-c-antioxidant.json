@@ -64,7 +64,7 @@
     "קרם עיסוי, קרם לחות וקרם הגנה SPF30 ומעלה",
     "כפפות, גזה ותכשיר חיטוי לעור"
   ],
-  "forms": ["general", "treatment-consent", "skin-assessment"],
+  "forms": ["general", "treatment-consent", "skin-assessment", "pregnancy"],
   "steps": [
     {
       "title": "שיחה וטפסים",

@@ -141,7 +141,8 @@
     "general",
     "treatment-consent",
     "skin-assessment",
-    "photo-consent"
+    "photo-consent",
+    "pregnancy"
   ],
   "steps": [
     {

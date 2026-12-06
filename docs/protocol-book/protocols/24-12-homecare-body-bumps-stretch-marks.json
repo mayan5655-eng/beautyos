@@ -105,7 +105,8 @@
     "general",
     "treatment-consent",
     "body",
-    "photo-consent"
+    "photo-consent",
+    "pregnancy"
   ],
   "steps": [
     {

@@ -103,7 +103,8 @@
     "general",
     "treatment-consent",
     "skin-assessment",
-    "devices"
+    "devices",
+    "pregnancy"
   ],
   "steps": [
     {

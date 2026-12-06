@@ -1,7 +1,7 @@
 {
   "id": "19-12-soft-gel-full-cover-tips",
   "chapter": 19,
-  "chapterTitle": "ג'ל, בנייה ואקריל",
+  "chapterTitle": "ג'ל, בנייה, אקריל והסרה",
   "number": "19.12",
   "status": "draft-unverified",
   "title": "טיפים מג'ל רך בכיסוי מלא",
@@ -292,7 +292,8 @@
   "forms": [
     "general",
     "treatment-consent",
-    "nails"
+    "nails",
+    "pregnancy"
   ],
   "reviewed": null
 }

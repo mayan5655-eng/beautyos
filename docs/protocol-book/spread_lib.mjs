@@ -108,7 +108,7 @@ ${wy(s.why)}${s.check ? `<p class="ck"><i class="ic ok">✓</i><b>בודקים:<
 `<div class="src"><b>מקורות:</b> ${(p.sources || []).map((x) => (typeof x === 'string' ? x : x.url ? `<a href="${x.url}">${x.title}</a>` : x.title)).join(' · ')}<br><b>בדיקה מקצועית:</b> ${p.reviewed ? p.reviewed : '<span class="pend">ממתין לבדיקה מקצועית. זמנים, עוצמות ולחצים מדויקים: לפי היצרן וההכשרה שלך.</span>'}</div>`].filter((x) => x.trim());
   // The face/skin plate belongs to face treatments only (nails, waxing, body get no face plate).
   const planned = PLAN().find((x) => x.number === p.number);
-  const facePlate = p.chapter !== 25 && (!planned || (planned.area || []).some((a) => /face|eye|lip|neck/.test(a)));
+  const facePlate = p.chapter !== 25 && p.facePlate !== false && (!planned || (planned.area || []).some((a) => /face|eye|lip|neck/.test(a)));
   const fixed = [pageWrap(START, opener, 'opener'), ...(facePlate && withPlate ? [pageWrap(START + 1, platePage, 'plate')] : [])];
   const plateRef = facePlate && !withPlate ? `<p class="sm">על מה עובדים: שרירי הפנים ב-${t('(1.5)')}, שכבות העור ב-${t('(1.3)')}.</p>` : '';
   const flow = ['<h2 class="ph">לפני שמתחילים</h2>', plateRef, before, '<h2 class="ph">שלבי הטיפול, לפי הסדר</h2>', VIDEOS[p.number]?.all ? videoBox(VIDEOS[p.number].all, 'סרטון של כל הטיפול') : '', ...p.steps.map(step), mistakes, say, ...closing, quick].filter(Boolean);
@@ -126,7 +126,7 @@ html{background:#ECE7DC}body{font-family:Heebo,sans-serif;color:var(--g);padding
 .page.l{border-left:5px solid var(--g);background:linear-gradient(to right,var(--c) 96%,#efe9dc)}
 .page.r::before{content:"";position:absolute;top:0;right:9mm;width:7mm;height:20mm;background:var(--g)}
 header{text-align:center;border-bottom:1px solid var(--g);padding-bottom:3mm;margin-bottom:5mm;position:relative}
-header .logo{height:13mm}.rh{position:absolute;bottom:3mm;font-size:8pt;letter-spacing:.06em;color:#5f766b}
+header .logo{height:13mm}.rh{position:absolute;bottom:3mm;font-size:8pt;letter-spacing:.06em;color:#5f766b;max-width:60mm;line-height:1.3}
 .page.r .rh{left:0}.page.l .rh{right:0}
 footer{position:absolute;bottom:6mm;left:14mm;right:14mm;height:6mm;border-radius:3mm;background:var(--g);color:#fff;display:flex;justify-content:space-between;align-items:center;padding:0 5mm;font-size:7.5pt}
 footer b{font-size:9pt}

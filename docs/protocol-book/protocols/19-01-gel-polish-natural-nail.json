@@ -1,7 +1,7 @@
 {
   "id": "19-01-gel-polish-natural-nail",
   "chapter": 19,
-  "chapterTitle": "ג'ל, בנייה ואקריל",
+  "chapterTitle": "ג'ל, בנייה, אקריל והסרה",
   "number": "19.1",
   "status": "draft-unverified",
   "title": "ג'ל לק (היבריד) על ציפורן טבעית",
@@ -359,7 +359,8 @@
   "forms": [
     "general",
     "treatment-consent",
-    "nails"
+    "nails",
+    "pregnancy"
   ],
   "reviewed": null
 }

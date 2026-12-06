@@ -64,7 +64,7 @@
     "מכחולים וספוגים חד-פעמיים, מרית חד-פעמית, פלטה",
     "מראה ביד לכל לקוחה"
   ],
-  "forms": ["general", "treatment-consent", "skin-assessment"],
+  "forms": ["general", "treatment-consent", "skin-assessment", "pregnancy"],
   "steps": [
     {
       "title": "שיחה וטפסים",

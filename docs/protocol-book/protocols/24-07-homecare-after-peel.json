@@ -107,7 +107,8 @@
     "general",
     "treatment-consent",
     "skin-assessment",
-    "peel"
+    "peel",
+    "pregnancy"
   ],
   "steps": [
     {

@@ -108,7 +108,8 @@
   "forms": [
     "general",
     "treatment-consent",
-    "skin-assessment"
+    "skin-assessment",
+    "pregnancy"
   ],
   "steps": [
     {

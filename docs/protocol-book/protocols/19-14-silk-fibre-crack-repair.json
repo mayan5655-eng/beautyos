@@ -1,7 +1,7 @@
 {
   "id": "19-14-silk-fibre-crack-repair",
   "chapter": 19,
-  "chapterTitle": "ג'ל, בנייה ואקריל",
+  "chapterTitle": "ג'ל, בנייה, אקריל והסרה",
   "number": "19.14",
   "status": "draft-unverified",
   "title": "תיקון סדק בציפורן במשי או סיבים",
@@ -272,7 +272,8 @@
   "forms": [
     "general",
     "treatment-consent",
-    "nails"
+    "nails",
+    "pregnancy"
   ],
   "reviewed": null
 }

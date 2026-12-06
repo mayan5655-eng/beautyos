@@ -1,7 +1,7 @@
 {
   "id": "19-07-tips-gel-overlay",
   "chapter": 19,
-  "chapterTitle": "ג'ל, בנייה ואקריל",
+  "chapterTitle": "ג'ל, בנייה, אקריל והסרה",
   "number": "19.7",
   "status": "draft-unverified",
   "title": "טיפים וציפוי ג'ל",
@@ -309,7 +309,8 @@
   "forms": [
     "general",
     "treatment-consent",
-    "nails"
+    "nails",
+    "pregnancy"
   ],
   "reviewed": null
 }

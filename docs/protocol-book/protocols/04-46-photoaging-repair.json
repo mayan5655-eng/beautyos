@@ -65,7 +65,7 @@
     "קרם לחות וקרם הגנה SPF30 ומעלה",
     "מנורת זכוכית מגדלת"
   ],
-  "forms": ["general", "treatment-consent", "skin-assessment"],
+  "forms": ["general", "treatment-consent", "skin-assessment", "pregnancy"],
   "steps": [
     {
       "title": "שיחה וטפסים",

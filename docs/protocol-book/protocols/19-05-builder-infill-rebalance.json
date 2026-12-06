@@ -1,7 +1,7 @@
 {
   "id": "19-05-builder-infill-rebalance",
   "chapter": 19,
-  "chapterTitle": "ג'ל, בנייה ואקריל",
+  "chapterTitle": "ג'ל, בנייה, אקריל והסרה",
   "number": "19.5",
   "status": "draft-unverified",
   "title": "מילוי ואיזון בילדר",
@@ -295,7 +295,8 @@
   "forms": [
     "general",
     "treatment-consent",
-    "nails"
+    "nails",
+    "pregnancy"
   ],
   "reviewed": null
 }

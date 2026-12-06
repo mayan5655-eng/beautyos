@@ -45,3 +45,7 @@ Collected while building the book. Add to the owner's "שאלות לעורכת �
     right wording for a cosmetician?
 26. Protocol 25.4 (blood spill on a surface): the book uses at least 10 minutes contact time to stay on the safe
     side. Please check against the printed uniform specification (section 3.12), which may say 2 minutes.
+27. Minors (18.7 and the nail chapters): the book now asks for written parent consent under 18, with the parent
+    present under 16, and uses 16 as the minimum age for gel, acrylic, extensions and press-on nails. The Legal
+    Capacity Law is quoted. Is written consent up to 18 required, must the parent be present, and is 16 a sensible
+    line for nail enhancements?

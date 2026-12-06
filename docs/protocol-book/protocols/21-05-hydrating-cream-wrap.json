@@ -109,7 +109,8 @@
   "forms": [
     "general",
     "treatment-consent",
-    "body"
+    "body",
+    "pregnancy"
   ],
   "steps": [
     {

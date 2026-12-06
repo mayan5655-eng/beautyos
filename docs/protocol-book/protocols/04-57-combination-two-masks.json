@@ -68,7 +68,7 @@
     "שני מכחולי מסכה נפרדים",
     "סרום ניאצינמיד, סרום לחות, קרם לחות וקרם הגנה SPF30 ומעלה"
   ],
-  "forms": ["general", "treatment-consent", "skin-assessment"],
+  "forms": ["general", "treatment-consent", "skin-assessment", "pregnancy"],
   "steps": [
     {
       "title": "שיחה וטפסים",

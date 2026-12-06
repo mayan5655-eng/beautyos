@@ -75,7 +75,8 @@
     "תיק הלקוחה"
   ],
   "forms": [
-    "general"
+    "general",
+    "pregnancy"
   ],
   "steps": [
     {

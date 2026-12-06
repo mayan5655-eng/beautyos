@@ -68,7 +68,7 @@
     "מסנן מינרלי עם גוון, SPF30 ומעלה",
     "מצלמה או טלפון לתיעוד, תאורה קבועה"
   ],
-  "forms": ["general", "treatment-consent", "skin-assessment", "photo-consent"],
+  "forms": ["general", "treatment-consent", "skin-assessment", "photo-consent", "pregnancy"],
   "steps": [
     {
       "title": "שיחה, טפסים וצילום",

@@ -94,7 +94,8 @@
     "general",
     "treatment-consent",
     "skin-assessment",
-    "brows-lashes"
+    "brows-lashes",
+    "pregnancy"
   ],
   "steps": [
     {

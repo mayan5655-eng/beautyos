@@ -68,7 +68,7 @@
     "מסכת חימר (קאולין או בנטונייט)",
     "קרם לחות קל וקרם הגנה SPF30 ומעלה בלי שמן"
   ],
-  "forms": ["general", "treatment-consent", "skin-assessment"],
+  "forms": ["general", "treatment-consent", "skin-assessment", "pregnancy"],
   "steps": [
     {
       "title": "שיחה וטפסים",

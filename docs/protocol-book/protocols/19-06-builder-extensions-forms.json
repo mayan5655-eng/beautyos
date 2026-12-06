@@ -1,7 +1,7 @@
 {
   "id": "19-06-builder-extensions-forms",
   "chapter": 19,
-  "chapterTitle": "ג'ל, בנייה ואקריל",
+  "chapterTitle": "ג'ל, בנייה, אקריל והסרה",
   "number": "19.6",
   "status": "draft-unverified",
   "title": "הארכה בבילדר על תבניות",
@@ -323,7 +323,8 @@
   "forms": [
     "general",
     "treatment-consent",
-    "nails"
+    "nails",
+    "pregnancy"
   ],
   "reviewed": null
 }

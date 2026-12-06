@@ -1,7 +1,7 @@
 {
   "id": "19-04-builder-gel-overlay",
   "chapter": 19,
-  "chapterTitle": "ג'ל, בנייה ואקריל",
+  "chapterTitle": "ג'ל, בנייה, אקריל והסרה",
   "number": "19.4",
   "status": "draft-unverified",
   "title": "שכבת חיזוק בבילדר ג'ל",
@@ -318,7 +318,8 @@
   "forms": [
     "general",
     "treatment-consent",
-    "nails"
+    "nails",
+    "pregnancy"
   ],
   "reviewed": null
 }

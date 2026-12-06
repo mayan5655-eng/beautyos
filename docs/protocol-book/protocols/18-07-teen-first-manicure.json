@@ -114,7 +114,8 @@
     "general",
     "treatment-consent",
     "nails",
-    "minor-consent"
+    "minor-consent",
+    "pregnancy"
   ],
   "steps": [
     {

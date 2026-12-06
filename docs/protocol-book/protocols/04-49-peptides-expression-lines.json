@@ -65,7 +65,7 @@
     "מסכה ממצקת או ג'ל מרגיע",
     "קרם עיניים, קרם לחות וקרם הגנה SPF30 ומעלה"
   ],
-  "forms": ["general", "treatment-consent", "skin-assessment", "devices"],
+  "forms": ["general", "treatment-consent", "skin-assessment", "devices", "pregnancy"],
   "steps": [
     {
       "title": "שיחה וטפסים",

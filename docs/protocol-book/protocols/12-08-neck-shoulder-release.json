@@ -3,6 +3,7 @@
   "chapter": 12,
   "chapterTitle": "טכניקות עיסוי פנים",
   "number": "12.8",
+  "facePlate": false,
   "status": "draft-unverified",
   "title": "שחרור צוואר וכתפיים",
   "subtitle": "חמש עד עשר דקות של עיסוי לגב הצוואר, לכתפיים ולחזה העליון, בתוך טיפול פנים. משחרר את המתח שמחזיק את הפנים מכווצות.",
@@ -99,7 +100,8 @@
   "forms": [
     "general",
     "treatment-consent",
-    "skin-assessment"
+    "skin-assessment",
+    "pregnancy"
   ],
   "steps": [
     {

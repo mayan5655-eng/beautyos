@@ -65,7 +65,7 @@
     "מסכה מבהירה",
     "קרם לחות וקרם הגנה SPF30 ומעלה, עדיף עם גוון"
   ],
-  "forms": ["general", "treatment-consent", "skin-assessment"],
+  "forms": ["general", "treatment-consent", "skin-assessment", "pregnancy"],
   "steps": [
     {
       "title": "שיחה וטפסים",

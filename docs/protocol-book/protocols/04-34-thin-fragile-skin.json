@@ -65,7 +65,7 @@
     "קרם עשיר וקרם הגנה SPF30 ומעלה",
     "כפפות חד-פעמיות, גזה סטרילית ותכשיר חיטוי לעור למקרה של שריטה"
   ],
-  "forms": ["general", "treatment-consent", "skin-assessment"],
+  "forms": ["general", "treatment-consent", "skin-assessment", "pregnancy"],
   "steps": [
     {
       "title": "שיחה, טפסים והסתכלות",

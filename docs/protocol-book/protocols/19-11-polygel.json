@@ -1,7 +1,7 @@
 {
   "id": "19-11-polygel",
   "chapter": 19,
-  "chapterTitle": "ג'ל, בנייה ואקריל",
+  "chapterTitle": "ג'ל, בנייה, אקריל והסרה",
   "number": "19.11",
   "status": "draft-unverified",
   "title": "פוליג'ל: שילוב אקריל וג'ל",
@@ -318,7 +318,8 @@
   "forms": [
     "general",
     "treatment-consent",
-    "nails"
+    "nails",
+    "pregnancy"
   ],
   "reviewed": null
 }

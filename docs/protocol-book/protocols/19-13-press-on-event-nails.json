@@ -1,7 +1,7 @@
 {
   "id": "19-13-press-on-event-nails",
   "chapter": 19,
-  "chapterTitle": "ג'ל, בנייה ואקריל",
+  "chapterTitle": "ג'ל, בנייה, אקריל והסרה",
   "number": "19.13",
   "status": "draft-unverified",
   "title": "ציפורניים מודבקות לאירוע",
@@ -278,7 +278,8 @@
     "general",
     "treatment-consent",
     "nails",
-    "minor-consent"
+    "minor-consent",
+    "pregnancy"
   ],
   "reviewed": null
 }

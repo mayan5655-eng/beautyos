@@ -109,7 +109,8 @@
     "general",
     "treatment-consent",
     "skin-assessment",
-    "minor-consent"
+    "minor-consent",
+    "pregnancy"
   ],
   "steps": [
     {
