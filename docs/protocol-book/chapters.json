@@ -764,7 +764,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "avoid",
         "darkSkin": "caution",
         "sensitiveOk": false
       },
@@ -1270,7 +1270,7 @@
       {
         "id": "04-05",
         "number": "4.5",
-        "title": "טיפול נוחות בזמן איזוטרטינואין (רואקוטן)",
+        "title": "טיפול נוחות בזמן איזוטרטינואין (כדורים לאקנה)",
         "for": "לקוחה בטיפול: בלי קילוף, שעווה או מכשירים, רק לחות",
         "sources": [
           "facials-devices.md"
@@ -9616,7 +9616,7 @@
         "area": [
           "face"
         ],
-        "pregnancy": "ok",
+        "pregnancy": "avoid",
         "darkSkin": "ok",
         "sensitiveOk": true
       },
