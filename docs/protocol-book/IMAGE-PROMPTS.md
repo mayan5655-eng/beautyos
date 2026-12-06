@@ -99,3 +99,47 @@ Reply "ready" and wait for my first request.
 שומרים כל תמונה עם המספר שלה מהרשימה כשם הקובץ (למשל 3.png, 23.png) ושולחים לי. אני בודק כל תמונה לפני שהיא נכנסת לספר: פנים, אצבעות, היגיינה ושאין טקסט.
 
 תמונות שלך שנוצרו ב-AI לא מתארים בדף המכירה כ"צילומים אמיתיים".
+
+---
+
+## חלק ג: תמונות לשלבים בפרקי הפנים (לסרטונים ולכרטיסים)
+
+תמונות קרובות של השלבים שחוזרים בהרבה פרוטוקולים. בכל תמונה רואים את הידיים שלך בכפפות ואת פני הלקוחה. הפנים שלך לא נמצאות בתמונה, ולכן לא צריך לצרף תמונות שלך.
+
+פותחים שיחה חדשה ב-ChatGPT. אם יש לך תמונה טובה של הלקוחה מהסדרה הקודמת (למשל 3.png), כדאי לצרף אותה להודעה הראשונה, כדי שזו תהיה אותה לקוחה.
+
+### הודעה ראשונה
+
+```
+Please create a series of photorealistic close-up images for a professional facial-treatment book, all in ONE consistent style:
+- Close-up of a facial treatment. Only the cosmetician's gloved hands (white nitrile gloves) and a bit of her sage-green sleeves (#9FB09A) are visible; her face is NOT in the frame.
+- The client is always the same woman (as in the attached image if there is one): around 30, natural skin with real texture, eyes closed, dark green fabric headband, lying on a treatment bed with a cream towel across the chest.
+- Soft daylight, warm cream background (#FBF8F1), calm and clean.
+- Correct hygiene: gloves on, clean tools, disposable items.
+- Muted palette: cream, sage green, soft pink (#E9A9A1), deep green (#1F3A30).
+- NO text, NO letters, NO logos, NO brand names, NO product labels.
+- Anatomically correct hands (five fingers).
+- Landscape 4:3, high resolution.
+Reply "ready" and wait for my first request.
+```
+
+### הבקשות (אחת בכל פעם)
+29. `Consultation: the client sits up on the bed, holding a pen and signing a plain form on a clipboard that the gloved hands hold for her.`
+30. `Cleansing: gloved fingertips massage a soft white cleansing milk in small circles on the client's cheek.`
+31. `Removal: gloved hands wipe the cleanser off the client's cheek with two damp round cotton pads, moving outward.`
+32. `Sensitivity test: a cotton swab applies a small dab of cream on the client's jawline under the ear.`
+33. `Applying a liquid: a fan brush spreads a clear liquid on the client's cheek, a small glass bowl in the other hand.`
+34. `Mask: a flat brush spreads a creamy white mask on the client's forehead, the eye area left clear.`
+35. `Sun protection: gloved fingertips spread small dots of white sunscreen over the client's cheek and nose.`
+36. `Cooling: two chilled steel facial globes glide on the client's cheeks.`
+37. `Extraction: fingertips wrapped in white gauze gently press beside the client's nose, under a round magnifying lamp. No blood, no redness.`
+38. `Massage: both gloved hands glide along the client's jawline toward the ears.`
+39. `Eye protection: gloved hands place dark protective goggles over the client's closed eyes.`
+40. `Cleaning a device: gloved hands wipe a small white handheld device tip with a disinfectant wipe; an open notebook on the trolley beside.`
+41. `Moisture: gloved fingertips gently pat a light serum into the client's cheek.`
+42. `Sterile workspace: gloved hands open a sealed sterile pouch on a clean steel tray with a fresh paper cover.`
+43. `Skin check: one gloved hand gently stretches the skin of the client's cheek while the other holds a round magnifying glass close to it.`
+44. `Softening: a warm, damp folded towel rests over the client's lower face and neck, gloved hands pressing it lightly.`
+
+### שמות הקבצים
+שומרים כל תמונה עם המספר שלה (29.png עד 44.png) ושולחים ב-zip אחד. אני בודק כל אחת ומכניס אותה אוטומטית לכל השלבים המתאימים בכל הפרוטוקולים (למשל תמונה 30 תיכנס לכל שלב "ניקוי" בפרקי הפנים).
