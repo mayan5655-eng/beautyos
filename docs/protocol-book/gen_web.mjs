@@ -7,6 +7,7 @@
 import { readFileSync, writeFileSync, readdirSync, mkdirSync, copyFileSync, rmSync, existsSync } from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
+import { cardHtml, CARD_CSS } from './card_lib.mjs';
 const DIR = path.dirname(new URL(import.meta.url).pathname);
 const OUT = path.join(DIR, 'out'), WEB = path.join(OUT, 'web');
 rmSync(WEB, { recursive: true, force: true }); mkdirSync(WEB, { recursive: true });
@@ -35,9 +36,19 @@ let n = 0, nv = 0;
 const VIDEO_BASE = (process.env.VIDEO_BASE || '').trim();
 // only pages whose source JSON still exists (out/ can hold stale pages of renamed protocols)
 const LIVE = new Set(['protocols', 'foundations'].flatMap(d => readdirSync(path.join(DIR, d)).filter(f => f.endsWith('.json')).map(f => f.replace(/\.json$/, '.html'))));
+// pictures: copied once into img/ (the pages in out/ point at ../images/, which is not part of the site)
+const PICS = new Set();
+const pic = f => { PICS.add(f); return `img/${f}`; };
+const CARD_STYLE = `<style>${CARD_CSS}.gc{margin:0 0 18px}</style>`;
 for (const f of readdirSync(OUT).filter(f => LIVE.has(f))) {
   const h = readFileSync(path.join(OUT, f), 'utf8');
-  let o = inject(h, '');
+  let o = inject(h, '').replace(/(["(])\.\.\/images\/([\w.-]+)/g, (_, q, x) => q + pic(x));
+  // "at a glance" card at the top of every protocol page (card_lib.mjs, the same card as the book's first page)
+  const pj = path.join(DIR, 'protocols', f.replace(/\.html$/, '.json'));
+  if (existsSync(pj)) {
+    const card = cardHtml(JSON.parse(readFileSync(pj, 'utf8')), { img: pic, logo: 'icon.png', foot: 'הפרוטוקול המלא למטה' });
+    o = o.replace('</head>', `${CARD_STYLE}</head>`).replace('</nav>', `</nav>${card}`);
+  }
   // step video (gen_video.mjs) only when a video host is configured and the file exists: nothing is shown otherwise
   const vid = f.replace(/\.html$/, '.mp4');
   if (VIDEO_BASE && existsSync(path.join(OUT, 'video', vid))) {
@@ -99,7 +110,9 @@ if (!ask.includes('<div id="app">')) throw new Error('search page layout changed
 ask = ask.replace('<p class="sub">', `<p class="tip">טיפ: בטלפון, "הוספה למסך הבית" בתפריט הדפדפן הופכת את הספר לאייקון, כמו אפליקציה.</p><p class="sub">`).replace('</style>', '.tip{font-size:14px;background:#DCE4D5;border-radius:12px;padding:8px 12px;margin:8px 0}</style>');
 writeFileSync(path.join(WEB, 'index.html'), ask);
 
-// 5) font, icon, manifest, offline cache, no indexing
+// 5) pictures, font, icon, manifest, offline cache, no indexing
+mkdirSync(path.join(WEB, 'img'), { recursive: true });
+for (const x of PICS) copyFileSync(path.join(DIR, 'images', x), path.join(WEB, 'img', x));
 copyFileSync(path.join(DIR, '../../public/design-fonts/Heebo.ttf'), path.join(WEB, 'Heebo.ttf'));
 copyFileSync(path.join(DIR, 'images/logo-kalmea.png'), path.join(WEB, 'icon.png'));
 writeFileSync(path.join(WEB, 'manifest.webmanifest'), JSON.stringify({ name: 'ספר הפרוטוקולים', short_name: 'פרוטוקולים', lang: 'he', dir: 'rtl', start_url: 'index.html', display: 'standalone', background_color: '#FBF8F1', theme_color: '#1F3A30', icons: [{ src: 'icon.png', sizes: 'any', type: 'image/png' }] }));

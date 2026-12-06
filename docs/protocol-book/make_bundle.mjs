@@ -23,6 +23,8 @@ const BONUS = [['bonus-moments.pdf', 'מה עושים כשזה קורה', '18 מ
   ['bonus-stop.pdf', 'מתי עוצרים', 'כל סימני העצירה של הספר, לפי טיפול.'],
   ['bonus-dictionary.pdf', 'המילון של הספר', 'כל מונח במילים פשוטות, עם הפרוטוקולים שבהם הוא מופיע.']];
 for (const [f] of BONUS) copyFileSync(need(f), path.join(B, f));
+const CARDS = 'protocol-cards.pdf'; // one "at a glance" card per A4 page (gen_cards.mjs --pdf, run by build_book.mjs)
+copyFileSync(need('cards.pdf'), path.join(B, CARDS));
 for (const f of ['forms.html', 'handouts.html']) writeFileSync(path.join(B, f), embed(readFileSync(need(f), 'utf8')));
 
 const row = (href, title, text) => `<a class="row" href="${href}"><b>${title}</b><span>${text}</span></a>`;
@@ -40,6 +42,7 @@ ${row('search.html', 'חיפוש בספר', 'כותבים שאלה כמו שהל
 <h2>מתנות שמגיעות עם הספר</h2>
 ${BONUS.map(([f, t, x]) => row(f, t, x)).join('\n')}
 <h2>לעבודה עם לקוחות</h2>
+${row(CARDS, 'כרטיסי מבט אחד', 'כל פרוטוקול בעמוד אחד: השלבים, הנתונים החשובים, למי מתאים ומתי לא מטפלים היום. להדפסה ולתלייה בחדר הטיפולים.')}
 ${row('forms.html', 'טפסים עם הלוגו שלך', 'הצהרת בריאות, הסכמה לטיפול ונספחים לכל סוג טיפול. מוסיפים לוגו פעם אחת ומדפיסים.')}
 ${row('handouts.html', 'דפי הנחיות ללקוחה', 'דף אחד לכל טיפול: מה צפוי, מה עושים בבית ומתי להתקשר. עם הלוגו, השם והטלפון שלך.')}
 <h2>בטלפון</h2>
