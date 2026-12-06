@@ -22,8 +22,8 @@ import { photoFor } from './photos.mjs';
 
 const DIR = path.dirname(fileURLToPath(import.meta.url));
 const clean = (s) => String(s ?? '').replace(/<[^>]+>/g, '').replace(/\[\[(.+?)\]\]/g, '$1').replace(/\{\{form:[a-z-]+\}\}/g, 'הטופס').trim();
-// number ranges such as 30–45 stay left to right inside the Hebrew line
-const esc = (s) => clean(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/(\d+%?)\s*–\s*(\d+%?)/g, '<span dir="ltr" style="unicode-bidi:isolate">$1–$2</span>');
+// number ranges such as 30–45 or IV–VI stay left to right, and on one line, inside the Hebrew line
+const esc = (s) => clean(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/(\d+%?|\b[IVX]+)\s*–\s*(\d+%?|[IVX]+\b)/g, '<span dir="ltr" style="unicode-bidi:isolate;white-space:nowrap">$1–$2</span>');
 // the first clause only (before ":" or "("), for the short yes / no lines and the intensities
 const short = (s) => { const c = clean(s), a = c.split(/[:(]/)[0].trim(); return esc(a || c); };
 
