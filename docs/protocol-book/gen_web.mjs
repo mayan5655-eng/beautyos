@@ -6,6 +6,7 @@
 // Usage: WEB_CODE=<code> node gen_web.mjs   (run render.mjs, gen_finder.py, gen_ask.mjs, gen_handouts.mjs first)
 import { readFileSync, writeFileSync, readdirSync, mkdirSync, copyFileSync, rmSync, existsSync } from 'node:fs';
 import path from 'node:path';
+import { execFileSync } from 'node:child_process';
 const DIR = path.dirname(new URL(import.meta.url).pathname);
 const OUT = path.join(DIR, 'out'), WEB = path.join(OUT, 'web');
 rmSync(WEB, { recursive: true, force: true }); mkdirSync(WEB, { recursive: true });
@@ -29,12 +30,23 @@ const fixFont = h => h.replace(/url\([^)]*Heebo\.ttf\)/g, 'url(Heebo.ttf)');
 const inject = (h, on) => fixFont(h).replace('<head>', `<head>${HEAD}`).replace(/<\/style><\/head><body([^>]*)>/, `</style>${NAV_CSS}</head><body$1>${nav(on)}`);
 
 // 1) protocol and foundation pages (phone layout from render.mjs)
-let n = 0;
+let n = 0, nv = 0;
+// where the step videos are served from: unset = no videos on the site; 'video/' = copied next to the pages
+const VIDEO_BASE = (process.env.VIDEO_BASE || '').trim();
 // only pages whose source JSON still exists (out/ can hold stale pages of renamed protocols)
 const LIVE = new Set(['protocols', 'foundations'].flatMap(d => readdirSync(path.join(DIR, d)).filter(f => f.endsWith('.json')).map(f => f.replace(/\.json$/, '.html'))));
 for (const f of readdirSync(OUT).filter(f => LIVE.has(f))) {
   const h = readFileSync(path.join(OUT, f), 'utf8');
-  const o = inject(h, '');
+  let o = inject(h, '');
+  // step video (gen_video.mjs) only when a video host is configured and the file exists: nothing is shown otherwise
+  const vid = f.replace(/\.html$/, '.mp4');
+  if (VIDEO_BASE && existsSync(path.join(OUT, 'video', vid))) {
+    const jpg = vid.replace(/\.mp4$/, '.jpg'), vj = path.join(OUT, 'video', jpg);
+    if (!existsSync(vj)) execFileSync('ffmpeg', ['-loglevel', 'error', '-y', '-ss', '1.5', '-i', path.join(OUT, 'video', vid), '-frames:v', '1', '-vf', 'scale=480:-1', '-q:v', '4', vj]);
+    if (VIDEO_BASE === 'video/') { mkdirSync(path.join(WEB, 'video'), { recursive: true }); for (const x of [vid, jpg]) copyFileSync(path.join(OUT, 'video', x), path.join(WEB, 'video', x)); }
+    o = o.replace(/(<div class="tags">.*?<\/div>)/, `$1<div class="stepvid"><video controls playsinline preload="none" poster="${VIDEO_BASE}${jpg}" src="${VIDEO_BASE}${vid}"></video><p>השלבים בסרטון קצר</p></div><style>.stepvid{margin:14px auto 18px;max-width:300px}.stepvid video{width:100%;aspect-ratio:9/16;border-radius:18px;background:#EDF1E9;display:block}.stepvid p{text-align:center;font-size:13px;color:#6b7f76;margin-top:6px}</style>`);
+    nv++;
+  }
   if (o === fixFont(h).replace('<head>', `<head>${HEAD}`)) throw new Error(`nav not injected: ${f}`);
   writeFileSync(path.join(WEB, f), o); n++;
 }
@@ -96,6 +108,6 @@ const VER = fnv(String(readdirSync(WEB).length) + ask.length);
 writeFileSync(path.join(WEB, 'sw.js'), `// network first, cache as fallback: pages already opened work without reception
 const C='pb-${VER}';self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(['index.html','finder.html','moments.html','Heebo.ttf'])))});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C).map(x=>caches.delete(x))))));
-self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;e.respondWith(fetch(e.request).then(r=>{const cp=r.clone();caches.open(C).then(c=>c.put(e.request,cp));return r}).catch(()=>caches.match(e.request)))});`);
+self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||/\\.mp4(\\?|$)/.test(e.request.url))return;e.respondWith(fetch(e.request).then(r=>{const cp=r.clone();caches.open(C).then(c=>c.put(e.request,cp));return r}).catch(()=>caches.match(e.request)))});`);
 const files = readdirSync(WEB);
-console.log(`web: ${files.length} files (${n} protocol and foundation pages, ${M.moments.length} moments) -> out/web, code hash ${HASH}${process.env.WEB_CODE ? '' : ' (default placeholder code, set WEB_CODE before publishing)'}`);
+console.log(`web: ${files.length} files (${n} protocol and foundation pages, ${M.moments.length} moments, ${nv} videos) -> out/web, code hash ${HASH}${process.env.WEB_CODE ? '' : ' (default placeholder code, set WEB_CODE before publishing)'}`);

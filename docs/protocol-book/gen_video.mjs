@@ -2,8 +2,11 @@
 // owner-approved images and our drawings: no new claims. Text is laid out by Chromium (real Hebrew shaping),
 // one frame at a time, then encoded with ffmpeg.
 // Usage: node gen_video.mjs <id prefix> [...]  -> out/video/<id>.mp4
-import { readFileSync, readdirSync, mkdirSync, writeFileSync } from 'node:fs';
+//        node gen_video.mjs --all [--jobs 3] [--force]   (skips videos that already exist unless --force)
+// OUT_W (default 720) sets the output width; the layout is always drawn at 1080x1920 and scaled.
+import { readFileSync, readdirSync, mkdirSync, writeFileSync, renameSync, unlinkSync } from 'node:fs';
 import { spawn } from 'node:child_process';
+import { existsSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import path from 'node:path';
 import { illFor } from './illmap.mjs';
@@ -11,7 +14,7 @@ import { stepPhoto, STEP_MATCH } from './photos.mjs';
 import { FORMS } from './spread_lib.mjs';
 const DIR = path.dirname(new URL(import.meta.url).pathname), OUT = path.join(DIR, 'out', 'video');
 mkdirSync(OUT, { recursive: true });
-const FPS = 25, W = 1080, H = 1920, INTRO = 3, STEP = 5, END = 3, FADE = 0.35;
+const OUT_W = Number(process.env.OUT_W || 720), FPS = 25, W = 1080, H = 1920, INTRO = 3, STEP = 5, END = 3, FADE = 0.35;
 const files = readdirSync(path.join(DIR, 'protocols'));
 const clean = (s) => String(s ?? '').replace(/<[^>]+>/g, '').replace(/\[\[(.+?)\]\]/g, '$1').replace(/\{\{form:([a-z-]+)\}\}/g, (_, f) => FORMS[f]?.title || 'הטופס').replace(/\s+/g, ' ').trim();
 const esc = (s) => clean(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
@@ -66,25 +69,38 @@ window.TOTAL=T;
 </script></body></html>` };
 };
 
+const argv = process.argv.slice(2), flag = (k) => argv.includes(k);
+const JOBS = Number(argv[argv.indexOf('--jobs') + 1]) || 3;
+let ids = argv.filter((a, i) => !a.startsWith('--') && argv[i - 1] !== '--jobs');
+if (flag('--all')) ids = files.filter((f) => f.endsWith('.json')).map((f) => f.replace(/\.json$/, '')).sort();
+if (!flag('--force')) ids = ids.filter((id) => !existsSync(path.join(OUT, `${files.find((f) => f.startsWith(id))?.replace(/\.json$/, '')}.mp4`)));
+// the parent splits the work across JOBS child processes (one browser each)
+if (flag('--all') && !process.env.VIDEO_CHILD) {
+  console.log(`videos to render: ${ids.length}, jobs: ${JOBS}`);
+  const parts = Array.from({ length: JOBS }, (_, j) => ids.filter((_, i) => i % JOBS === j)).filter((x) => x.length);
+  const codes = await Promise.all(parts.map((part) => new Promise((r) => spawn(process.execPath, [new URL(import.meta.url).pathname, ...part, '--force'],
+    { stdio: 'inherit', env: { ...process.env, VIDEO_CHILD: '1' } }).on('close', r))));
+  console.log(`done, exit codes: ${codes.join(',')}`); process.exit(codes.some(Boolean) ? 1 : 0);
+}
 const { chromium } = createRequire(import.meta.url)('playwright');
 const br = await chromium.launch();
-for (const id of process.argv.slice(2)) {
+for (const id of ids) {
   const p = JSON.parse(readFileSync(path.join(DIR, 'protocols', files.find((f) => f.startsWith(id))), 'utf8'));
   const { html } = page(p);
   const tmp = path.join(OUT, `${p.id}.html`); writeFileSync(tmp, html);
-  const pg = await br.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: 1 });
+  const pg = await br.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: OUT_W / W });
   await pg.goto('file://' + tmp); await pg.evaluate(() => document.fonts.ready);
   const total = await pg.evaluate(() => window.TOTAL), N = Math.round(total * FPS);
-  const mp4 = path.join(OUT, `${p.id}.mp4`);
+  const mp4 = path.join(OUT, `${p.id}.mp4`), part = mp4 + '.part.mp4';
   const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-',
-    '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-preset', 'medium', '-crf', '21', '-movflags', '+faststart', mp4], { stdio: ['pipe', 'inherit', 'inherit'] });
+    '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-preset', 'medium', '-crf', '24', '-movflags', '+faststart', part], { stdio: ['pipe', 'inherit', 'inherit'] });
   const done = new Promise((r, j) => ff.on('close', (c) => (c ? j(new Error('ffmpeg ' + c)) : r())));
   for (let f = 0; f < N; f++) {
     await pg.evaluate((t) => window.setT(t), f / FPS);
     const buf = await pg.screenshot({ type: 'jpeg', quality: 90 });
     if (!ff.stdin.write(buf)) await new Promise((r) => ff.stdin.once('drain', r));
   }
-  ff.stdin.end(); await done; await pg.close();
+  ff.stdin.end(); await done; await pg.close(); renameSync(part, mp4); unlinkSync(tmp);
   console.log(`video: ${p.number} ${total}s -> out/video/${p.id}.mp4`);
 }
 await br.close();
