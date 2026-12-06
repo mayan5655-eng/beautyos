@@ -164,7 +164,8 @@
         "forms": [
           "general",
           "treatment-consent",
-          "skin-assessment"
+          "skin-assessment",
+          "pregnancy"
         ],
         "family": "consult",
         "conditions": [],
@@ -309,7 +310,8 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "photo-consent"
         ],
         "family": "consult",
         "conditions": [
@@ -406,7 +408,8 @@
         "forms": [
           "general",
           "treatment-consent",
-          "skin-assessment"
+          "skin-assessment",
+          "photo-consent"
         ],
         "family": "consult",
         "conditions": [
@@ -508,8 +511,9 @@
         ],
         "forms": [
           "general",
+          "skin-assessment",
           "treatment-consent",
-          "skin-assessment"
+          "pregnancy"
         ],
         "family": "facial",
         "conditions": [
@@ -536,7 +540,8 @@
         "forms": [
           "general",
           "treatment-consent",
-          "skin-assessment"
+          "skin-assessment",
+          "pregnancy"
         ],
         "family": "facial",
         "conditions": [
@@ -560,7 +565,8 @@
         "forms": [
           "general",
           "treatment-consent",
-          "skin-assessment"
+          "skin-assessment",
+          "pregnancy"
         ],
         "family": "facial",
         "conditions": [],
@@ -1263,7 +1269,8 @@
         "forms": [
           "general",
           "treatment-consent",
-          "skin-assessment"
+          "skin-assessment",
+          "peel"
         ],
         "family": "facial",
         "conditions": [
@@ -1514,7 +1521,8 @@
         "forms": [
           "general",
           "treatment-consent",
-          "skin-assessment"
+          "skin-assessment",
+          "peel"
         ],
         "family": "facial",
         "conditions": [
@@ -2990,7 +2998,8 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "photo-consent"
         ],
         "family": "peel",
         "conditions": [
@@ -3016,7 +3025,8 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "photo-consent"
         ],
         "family": "peel",
         "conditions": [
@@ -3070,7 +3080,8 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "photo-consent"
         ],
         "family": "peel",
         "conditions": [
@@ -3097,7 +3108,8 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "photo-consent"
         ],
         "family": "peel",
         "conditions": [
@@ -3124,7 +3136,8 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "photo-consent"
         ],
         "family": "peel",
         "conditions": [
@@ -3148,9 +3161,10 @@
         ],
         "forms": [
           "general",
-          "treatment-consent",
+          "peel",
           "skin-assessment",
-          "peel"
+          "treatment-consent",
+          "photo-consent"
         ],
         "family": "peel",
         "conditions": [
@@ -3177,7 +3191,8 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "photo-consent"
         ],
         "family": "peel",
         "conditions": [
@@ -3202,7 +3217,8 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "photo-consent"
         ],
         "family": "peel",
         "conditions": [
@@ -3228,7 +3244,9 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "photo-consent",
+          "minor-consent"
         ],
         "family": "peel",
         "conditions": [
@@ -3253,7 +3271,8 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "photo-consent"
         ],
         "family": "peel",
         "conditions": [
@@ -3279,7 +3298,8 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "photo-consent"
         ],
         "family": "peel",
         "conditions": [
@@ -3305,7 +3325,8 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "photo-consent"
         ],
         "family": "peel",
         "conditions": [
@@ -3331,7 +3352,8 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "photo-consent"
         ],
         "family": "peel",
         "conditions": [
@@ -3358,7 +3380,8 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "photo-consent"
         ],
         "family": "peel",
         "conditions": [
@@ -3384,7 +3407,8 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "photo-consent"
         ],
         "family": "peel",
         "conditions": [
@@ -3410,7 +3434,8 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "photo-consent"
         ],
         "family": "peel",
         "conditions": [
@@ -3436,7 +3461,8 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "photo-consent"
         ],
         "family": "peel",
         "conditions": [
@@ -3461,7 +3487,8 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "photo-consent"
         ],
         "family": "peel",
         "conditions": [
@@ -3487,7 +3514,8 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "photo-consent"
         ],
         "family": "peel",
         "conditions": [
@@ -3540,7 +3568,8 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "photo-consent"
         ],
         "family": "peel",
         "conditions": [
@@ -3567,7 +3596,8 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "photo-consent"
         ],
         "family": "peel",
         "conditions": [
@@ -3595,7 +3625,8 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "photo-consent"
         ],
         "family": "peel",
         "conditions": [
@@ -3621,7 +3652,8 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "photo-consent"
         ],
         "family": "peel",
         "conditions": [
@@ -3648,7 +3680,8 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "photo-consent"
         ],
         "family": "peel",
         "conditions": [
@@ -3674,7 +3707,8 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "photo-consent"
         ],
         "family": "peel",
         "conditions": [
@@ -3700,7 +3734,9 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "photo-consent",
+          "minor-consent"
         ],
         "family": "peel",
         "conditions": [
@@ -3779,7 +3815,8 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "photo-consent"
         ],
         "family": "peel",
         "conditions": [
@@ -3806,7 +3843,8 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "photo-consent"
         ],
         "family": "peel",
         "conditions": [
@@ -3832,7 +3870,8 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "photo-consent"
         ],
         "family": "peel",
         "conditions": [
@@ -3857,7 +3896,8 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "photo-consent"
         ],
         "family": "peel",
         "conditions": [
@@ -3883,7 +3923,8 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "photo-consent"
         ],
         "family": "peel",
         "conditions": [
@@ -3909,7 +3950,8 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "photo-consent"
         ],
         "family": "peel",
         "conditions": [
@@ -3935,7 +3977,8 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "photo-consent"
         ],
         "family": "peel",
         "conditions": [
@@ -3962,7 +4005,8 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "photo-consent"
         ],
         "family": "peel",
         "conditions": [
@@ -4012,7 +4056,8 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "photo-consent"
         ],
         "family": "peel",
         "conditions": [],
@@ -4035,7 +4080,8 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "photo-consent"
         ],
         "family": "peel",
         "conditions": [
@@ -4061,7 +4107,9 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "photo-consent",
+          "minor-consent"
         ],
         "family": "peel",
         "conditions": [
@@ -4089,7 +4137,8 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "photo-consent"
         ],
         "family": "peel",
         "conditions": [
@@ -4125,7 +4174,8 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "pregnancy"
         ],
         "family": "exfoliation",
         "conditions": [
@@ -4151,7 +4201,8 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "pregnancy"
         ],
         "family": "exfoliation",
         "conditions": [
@@ -4176,7 +4227,8 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "pregnancy"
         ],
         "family": "exfoliation",
         "conditions": [
@@ -4202,7 +4254,8 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "pregnancy"
         ],
         "family": "exfoliation",
         "conditions": [
@@ -4227,7 +4280,8 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "pregnancy"
         ],
         "family": "exfoliation",
         "conditions": [
@@ -4253,7 +4307,8 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "pregnancy"
         ],
         "family": "exfoliation",
         "conditions": [
@@ -4278,7 +4333,8 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "peel"
+          "peel",
+          "pregnancy"
         ],
         "family": "exfoliation",
         "conditions": [
@@ -4710,9 +4766,10 @@
         ],
         "forms": [
           "general",
-          "treatment-consent",
+          "devices",
           "skin-assessment",
-          "devices"
+          "treatment-consent",
+          "photo-consent"
         ],
         "family": "device",
         "conditions": [
@@ -6211,7 +6268,8 @@
           "treatment-consent",
           "skin-assessment",
           "photo-consent",
-          "needles"
+          "needles",
+          "plasma"
         ],
         "family": "needles",
         "conditions": [],
@@ -6791,7 +6849,8 @@
           "general",
           "treatment-consent",
           "skin-assessment",
-          "plasma"
+          "plasma",
+          "photo-consent"
         ],
         "family": "plasma",
         "conditions": [
@@ -10132,7 +10191,8 @@
         "forms": [
           "general",
           "treatment-consent",
-          "nails"
+          "nails",
+          "photo-consent"
         ],
         "family": "nails",
         "conditions": [
@@ -10157,7 +10217,8 @@
         "forms": [
           "general",
           "treatment-consent",
-          "nails"
+          "nails",
+          "photo-consent"
         ],
         "family": "nails",
         "conditions": [
@@ -10259,7 +10320,8 @@
           "general",
           "treatment-consent",
           "nails",
-          "photo-consent"
+          "photo-consent",
+          "minor-consent"
         ],
         "family": "nails",
         "conditions": [
@@ -10797,7 +10859,8 @@
         "forms": [
           "general",
           "treatment-consent",
-          "nails"
+          "nails",
+          "minor-consent"
         ],
         "family": "gel",
         "conditions": [
@@ -10873,7 +10936,8 @@
         "forms": [
           "general",
           "treatment-consent",
-          "nails"
+          "nails",
+          "minor-consent"
         ],
         "family": "gel",
         "conditions": [
@@ -12129,7 +12193,8 @@
         "forms": [
           "general",
           "treatment-consent",
-          "body"
+          "body",
+          "pregnancy"
         ],
         "family": "body",
         "conditions": [
@@ -12153,7 +12218,8 @@
         "forms": [
           "general",
           "treatment-consent",
-          "body"
+          "body",
+          "pregnancy"
         ],
         "family": "body",
         "conditions": [
@@ -12576,7 +12642,8 @@
         "forms": [
           "general",
           "treatment-consent",
-          "skin-assessment"
+          "skin-assessment",
+          "photo-consent"
         ],
         "family": "homecare",
         "conditions": [
@@ -12628,7 +12695,8 @@
         "forms": [
           "general",
           "treatment-consent",
-          "skin-assessment"
+          "skin-assessment",
+          "photo-consent"
         ],
         "family": "homecare",
         "conditions": [
@@ -12654,7 +12722,8 @@
         "forms": [
           "general",
           "treatment-consent",
-          "skin-assessment"
+          "skin-assessment",
+          "photo-consent"
         ],
         "family": "homecare",
         "conditions": [
@@ -12832,7 +12901,8 @@
         "forms": [
           "general",
           "treatment-consent",
-          "body"
+          "body",
+          "photo-consent"
         ],
         "family": "homecare",
         "conditions": [
