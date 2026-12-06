@@ -68,7 +68,7 @@ export function idInCode(input) { const n = normalize(input); return kindOf(n) =
 export function revokedSet(env = '') {
   return new Set(String(env).split(/[,\n;]/).map(x => x.trim()).filter(Boolean).map(x => /^\d{1,11}$/.test(x) ? 'w:' + x : (kindOf(normalize(x)) === 'grow' ? 'w:' + idInCode(x) : 'g:' + normalize(x))));
 }
-export const isRevoked = (set, kind, id) => set.has((kind === 'gumroad' || kind === 'g' ? 'g:' : 'w:') + id);
+export const isRevoked = (set, kind, id) => (kind === 'gumroad' || kind === 'g') ? set.has('g:' + normalize(id)) : set.has('w:' + String(id));
 
 const b64 = b => Buffer.from(b).toString('base64url');
 /** Device token the page keeps in localStorage. kind 'w' = Grow transaction id, 'g' = Gumroad license key. */
@@ -101,7 +101,7 @@ export function unseal(s, secret) {
 /** Feature flags, read per request so a Vercel env change plus redeploy is all it takes. */
 export function flags(env = process.env) {
   const secret = env.PB_CODE_SECRET || '';
-  const grow = env.PB_PERSONAL_CODES === '1' && secretOk(secret) && !!(env.GROW_API_BASE && env.GROW_USER_ID && env.GROW_PAGE_CODE);
+  const grow = env.PB_PERSONAL_CODES === '1' && secretOk(secret) && !!(env.GROW_API_BASE && env.GROW_USER_ID && env.GROW_PAGE_CODE) && Number(env.PB_PRICE) > 0;
   const gumroad = !!(env.PB_GUMROAD_PRODUCT_ID || '').trim() && secretOk(secret);
   return { grow, gumroad, check: grow || gumroad, secret };
 }
