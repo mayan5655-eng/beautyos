@@ -11,7 +11,7 @@ import { stepPhoto, STEP_MATCH } from './photos.mjs';
 import { FORMS } from './spread_lib.mjs';
 const DIR = path.dirname(new URL(import.meta.url).pathname), OUT = path.join(DIR, 'out', 'video');
 mkdirSync(OUT, { recursive: true });
-const FPS = 25, W = 1080, H = 1920, INTRO = 3, STEP = 5, END = 3, FADE = 0.45;
+const FPS = 25, W = 1080, H = 1920, INTRO = 3, STEP = 5, END = 3, FADE = 0.35;
 const files = readdirSync(path.join(DIR, 'protocols'));
 const clean = (s) => String(s ?? '').replace(/<[^>]+>/g, '').replace(/\[\[(.+?)\]\]/g, '$1').replace(/\{\{form:([a-z-]+)\}\}/g, (_, f) => FORMS[f]?.title || 'הטופס').replace(/\s+/g, ' ').trim();
 const esc = (s) => clean(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
@@ -38,7 +38,7 @@ const page = (p) => {
   return { slides, html: `<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><style>
 @font-face{font-family:Heebo;src:url(${font});font-weight:100 900}*{box-sizing:border-box;margin:0;padding:0}
 html,body{width:${W}px;height:${H}px;overflow:hidden;background:#FBF8F1;font-family:Heebo,sans-serif;color:#1F3A30}
-.s{position:absolute;inset:0;opacity:0;padding:130px 80px 120px;display:flex;flex-direction:column}
+.s{position:absolute;inset:0;opacity:0;background:#FBF8F1;padding:130px 80px 120px;display:flex;flex-direction:column}
 .bar{position:absolute;top:60px;right:80px;left:80px;height:8px;border-radius:9px;background:#E7DFD0;z-index:5}.bar b{display:block;height:100%;border-radius:9px;background:#9FB09A;width:0}
 .brand{position:absolute;bottom:50px;left:0;right:0;text-align:center;z-index:5}.brand img{height:54px}
 .ph{border-radius:44px;overflow:hidden;height:820px;flex:none;box-shadow:0 18px 50px rgba(31,58,48,.18)}.ph img{width:100%;height:100%;object-fit:cover;transform:scale(var(--z,1))}
@@ -57,7 +57,7 @@ h2{font-size:72px;line-height:1.15;font-weight:800;margin:26px 0 22px}.do{font-s
 const D=${JSON.stringify(slides.map((s) => s.d))},F=${FADE};let st=[];D.reduce((a,d)=>(st.push(a),a+d),0);
 const T=D.reduce((a,b)=>a+b,0);
 window.setT=(t)=>{D.forEach((d,i)=>{const el=document.getElementById('s'+i),u=t-st[i];
- let o=u<0||u>d?0:Math.min(1,u/F,(d-u)/F+ (i===D.length-1?1:0));if(i===0&&u<F)o=1;el.style.opacity=Math.max(0,Math.min(1,o));
+ const O=0.25;let o=u<0?0:u<F?u/F:(u<=d-O||i===D.length-1)?1:u<=d?(d-u)/O:0;if(i===0&&u<F)o=1;el.style.opacity=Math.max(0,Math.min(1,o));
  const k=Math.max(0,Math.min(1,u/d));el.style.setProperty('--z',(1+0.06*k).toFixed(4));
  const e=Math.max(0,Math.min(1,(u-0.1)/0.6));el.style.setProperty('--y',(40*(1-e)*(1-e)).toFixed(1)+'px');});
  const n=D.length-2,cur=Math.min(n,Math.max(0,st.findLastIndex(x=>x<=t)));document.querySelector('.bar b').style.width=(100*Math.min(1,Math.max(0,(t-st[1])/(st[D.length-1]-st[1])))).toFixed(2)+'%';
