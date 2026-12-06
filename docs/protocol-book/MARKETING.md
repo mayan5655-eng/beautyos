@@ -174,3 +174,9 @@ From the owner's pasted answers (AI-assisted research, not a signed legal opinio
   training, medical guidance or legal advice; the practising cosmetician is responsible for treatment choice,
   suitability, approved equipment and safe performance; results vary, no promised result (full text: DISCLAIMER-HE.md).
 - AI images: check the image tool's commercial-use terms; no imitation of identifiable people or brands.
+
+## Owner decisions (Dec 2026)
+- No refund or satisfaction guarantee.
+- Personal access codes for the web edition (one per purchase), built behind a flag (docs/protocol-book/web-api).
+- Sales abroad through Gumroad as merchant of record (about 10% plus USD 0.50 per sale, approved). Its license keys
+  double as the personal web code. UK edition first; Israel stays on Grow.
