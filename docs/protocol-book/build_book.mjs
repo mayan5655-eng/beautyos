@@ -11,6 +11,7 @@
 //   BOOK_TMP=<dir> keeps the intermediate part PDFs there (default out/book-parts)
 // Needs out/cover.pdf (node build_cover.mjs). Runs gen_ask.mjs to score the client questions with the "ask the book" logic.
 import { readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync } from 'node:fs';
+import { REVIEW_LINE } from './author.mjs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
 import { execFileSync } from 'node:child_process';
@@ -104,7 +105,7 @@ function sectionUnit(k) {
     ...(f.markers || []).map((m) => `<div class="mk"><h4><span class="n">${m.n}</span>${m.name} <small dir="ltr">${m.term}</small></h4><p><b>מה הוא עושה:</b> ${t(m.does)}</p><p><b>הקמט:</b> ${t(m.line)}</p><p><b>בעיסוי:</b> ${t(m.tip)}</p></div>`),
     ...f.sections.map((x) => box(x.title, ul(x.items) + (x.why ? `<p class="why">${t(x.why)}</p>` : ''))),
     `<div class="gl"><h3>מילון הדף</h3><dl>${f.glossary.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl></div>`,
-    f.sources ? `<div class="src"><b>מקורות:</b> ${f.sources.map((x) => (typeof x === 'string' ? x : x.title)).join(' · ')}<br><b>בדיקה מקצועית:</b> ${f.reviewed ? f.reviewed : '<span class="pend">ממתין לבדיקה מקצועית.</span>'}</div>` : '',
+    f.sources ? `<div class="src"><b>מקורות:</b> ${f.sources.map((x) => (typeof x === 'string' ? x : x.title)).join(' · ')}<br><b>בדיקה מקצועית:</b> ${f.reviewed || REVIEW_LINE || '<span class="pend">ממתין לבדיקה מקצועית.</span>'}</div>` : '',
   ].filter(Boolean);
   return unit(k, { blocks, shell: page('', { head }) });
 }
@@ -133,7 +134,7 @@ const titlePage = bare(`<div class="tp"><img class="tlogo" src="${IMG}logo-kalme
 <p>${nP} פרוטוקולי טיפול ו-${nS} סעיפי יסוד לקוסמטיקאית, צעד אחר צעד: אבחון עור, התאמה לכל סוג עור, בטיחות וטפסים</p></div>`, 'nonum');
 const editionPage = bare(`<div class="ed"><p><b>ספר הפרוטוקולים: מהאבחון ועד התוצאה</b></p><p>${EDITION}</p>
 <p>בספר ${nP} פרוטוקולים ב-${nCh} פרקים, ולפניהם פרק יסודות עם ${nS} סעיפים.</p>
-<p>בסוף כל פרוטוקול מופיעים המקורות שעליהם הוא נשען ותאריך הבדיקה המקצועית. פרוטוקול שעוד לא נבדק מסומן "ממתין לבדיקה מקצועית".</p>
+<p>${REVIEW_LINE ? `בסוף כל פרוטוקול מופיעים המקורות שעליהם הוא נשען. ${REVIEW_LINE}` : 'בסוף כל פרוטוקול מופיעים המקורות שעליהם הוא נשען ותאריך הבדיקה המקצועית. פרוטוקול שעוד לא נבדק מסומן "ממתין לבדיקה מקצועית".'}</p>
 <p>Kalmea · kalmea.app</p></div>`, 'nonum');
 
 const s31 = DOC['03-01']?.data;
@@ -179,7 +180,7 @@ const discBlocks = [
 <li>בטיפולים שבתחום האפור (מיקרונידלינג, פלזמה, RF לגוף, קביטציה, EMS) המידע הוא להיכרות עיונית. גבולות המקצוע והרגולציה בישראל עשויים להשתנות. לפני שמבצעים, בודקים מול החוק, הנחיות הרשויות, פוליסת הביטוח המקצועי וההכשרה המוכרת שלך.</li>
 <li>כשהספר אומר להפנות לרופא, מפנים. לא מחכים לראות אם זה יעבור, ולא מטפלים באזור עד שהלקוחה נבדקה.</li>
 <li>עוצמות, זמני חשיפה, ריכוזים והגדרות של מכשירים נקבעים לפי הוראות היצרן וההכשרה שלך. הספר בכוונה לא נותן מספרים כאלה.</li>
-<li>פרוטוקול שמסומן "ממתין לבדיקה מקצועית" עוד לא נבדק בידי איש מקצוע מוסמך. קוראים אותו בזהירות כפולה.</li>
+${REVIEW_LINE ? '' : '<li>פרוטוקול שמסומן "ממתין לבדיקה מקצועית" עוד לא נבדק בידי איש מקצוע מוסמך. קוראים אותו בזהירות כפולה.</li>'}
 <li>אם יש סתירה בין הספר לבין החוק, הנחיות משרד הבריאות או הוראות היצרן, החוק, ההנחיות והיצרן קובעים.</li>
 <li>התוצאות משתנות מלקוחה ללקוחה, והספר לא מבטיח תוצאה.</li>
 <li>כל לקוחה שונה. בספק בוחרים בדרך הזהירה, ואם עדיין יש ספק, לא מטפלים היום.</li>

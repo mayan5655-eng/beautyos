@@ -3,6 +3,7 @@
 // Shared by build_spread.mjs (one protocol as A4 spreads) and build_book.mjs (the full book): the A4 page CSS, the
 // face/skin plates and the HTML blocks of one protocol. Extracted from build_spread.mjs without changing its output.
 import { readFileSync } from 'node:fs';
+import { REVIEW_LINE } from './author.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
@@ -105,7 +106,7 @@ ${wy(s.why)}${s.check ? `<p class="ck"><i class="ic ok">✓</i><b>בודקים:<
 `<div class="cols">${box('הנחיות סיום ומעקב', ul(p.after.items) + wy(p.after.why) + (p.series ? p.series.cards.map(([a, b]) => `<p><b>${a}:</b> ${t(b)}</p>`).join('') + wy(p.series.why) : ''), 'sage')}${box('מתי מפנים לרופא', `<p>${t(p.doctor)}</p>`, 'pink')}</div>`,
 `${p.tip ? `<div class="tip"><b>טיפ מקצועי.</b> ${t(p.tip)}</div>` : ''}`,
 `<div class="gl"><h3>מילון הדף</h3><dl>${p.glossary.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl></div>`,
-`<div class="src"><b>מקורות:</b> ${(p.sources || []).map((x) => (typeof x === 'string' ? x : x.url ? `<a href="${x.url}">${x.title}</a>` : x.title)).join(' · ')}<br><b>בדיקה מקצועית:</b> ${p.reviewed ? p.reviewed : '<span class="pend">ממתין לבדיקה מקצועית. זמנים, עוצמות ולחצים מדויקים: לפי היצרן וההכשרה שלך.</span>'}</div>`].filter((x) => x.trim());
+`<div class="src"><b>מקורות:</b> ${(p.sources || []).map((x) => (typeof x === 'string' ? x : x.url ? `<a href="${x.url}">${x.title}</a>` : x.title)).join(' · ')}<br><b>בדיקה מקצועית:</b> ${p.reviewed || (REVIEW_LINE ? `${REVIEW_LINE} זמנים, עוצמות ולחצים מדויקים: לפי היצרן וההכשרה שלך.` : '<span class="pend">ממתין לבדיקה מקצועית. זמנים, עוצמות ולחצים מדויקים: לפי היצרן וההכשרה שלך.</span>')}</div>`].filter((x) => x.trim());
   // The face/skin plate belongs to face treatments only (nails, waxing, body get no face plate).
   const planned = PLAN().find((x) => x.number === p.number);
   const facePlate = p.chapter !== 25 && p.facePlate !== false && (!planned || (planned.area || []).some((a) => /face|eye|lip|neck/.test(a)));
