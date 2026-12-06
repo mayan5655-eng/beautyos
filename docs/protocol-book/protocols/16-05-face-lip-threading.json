@@ -109,13 +109,12 @@
   "forms": [
     "general",
     "treatment-consent",
-    "brows-lashes",
     "hair-removal"
   ],
   "steps": [
     {
       "title": "שיחה, טפסים ובדיקה",
-      "text": "הלקוחה ממלאת {{form:general}}, {{form:brows-lashes}}, {{form:hair-removal}} ו{{form:treatment-consent}}. בודקות את כל הפנים במנורה המגדלת.",
+      "text": "הלקוחה ממלאת {{form:general}}, {{form:hair-removal}} ו{{form:treatment-consent}}. בודקות את כל הפנים במנורה המגדלת.",
       "why": "<b>למה כל הפנים:</b> גם אם היא ביקשה רק שפם, יבלת בלחי יכולה לעבור לשפה דרך החוט או הידיים.",
       "check": "אין יבלות, מולוסקום, פצע קור או פצעים באזור.",
       "stop": "יש: לא עובדות באזור הזה, ומפנות לרופא."

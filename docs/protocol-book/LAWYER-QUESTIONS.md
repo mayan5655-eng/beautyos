@@ -40,3 +40,8 @@ Collected while building the book. Add to the owner's "שאלות לעורכת �
 24. Web edition (out/web, not published): the PDF is the product, and phone access through a website is a bonus
     "while the site is available", with no lifetime promise. Is that wording enough, so that closing the site later
     is not a breach? One shared access code per edition: any issue with that?
+25. Protocol 25.11 (minors): when a cosmetician suspects a minor is being abused, the book says to report to a social
+    worker at the local authority or to the police, under Penal Law section 368D. Is that the right duty and the
+    right wording for a cosmetician?
+26. Protocol 25.4 (blood spill on a surface): the book uses at least 10 minutes contact time to stay on the safe
+    side. Please check against the printed uniform specification (section 3.12), which may say 2 minutes.
