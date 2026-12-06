@@ -1,0 +1,2744 @@
+{
+ "_meta": {
+  "date": "2026-12-06",
+  "purpose": "UK (England) scope tag for every protocol, step 2 of UK-EDITION.md. ok = lawful for a trained beauty therapist, not in the proposed licensing scheme; licence = green tier, needs the practitioner (and premises) licence once England's scheme starts; medical = amber tier or higher (medical oversight by a named regulated prescriber, or prescriber-only); not-for-therapists = leave out of the UK edition.",
+  "caveat": "England's licensing scheme (Health and Care Act 2022, s.180) is NOT final and has no start date. Tiers come from the indicative 2023 lists, confirmed in structure by the 7 Aug 2025 response. The prescriber-only consultation for high-risk procedures (published 21 Oct 2026, updated 2 Nov 2026) closes 13 Jan 2027; the final regulations and lists may change. Today, nothing tagged licence or medical is restricted for a trained therapist in England. Scotland, Wales and Northern Ireland have separate rules (not covered). Not legal advice.",
+  "product_limits_caveat": "Product notes use EU Annex III limits (salicylic 2%, retinol 0.3% RE, lash tint PPD 2% / H2O2 2%, not under 16). GB has its own retained Cosmetic Regulation; the retinol 0.3% RE rule (EU 2024/996) was NOT verified as adopted in GB.",
+  "sources": [
+   "https://www.gov.uk/government/consultations/licensing-of-non-surgical-cosmetic-procedures/the-licensing-of-non-surgical-cosmetic-procedures-in-england",
+   "https://www.gov.uk/government/consultations/licensing-of-non-surgical-cosmetic-procedures/outcome/the-licensing-of-non-surgical-cosmetic-procedures-in-england-consultation-response",
+   "https://www.gov.uk/government/consultations/restrictions-on-the-performance-of-high-risk-cosmetic-and-wellbeing-procedures-in-england",
+   "https://www.gov.uk/government/consultations/restrictions-on-the-performance-of-high-risk-cosmetic-and-wellbeing-procedures-in-england/restrictions-on-the-performance-of-high-risk-cosmetic-and-wellbeing-procedures-in-england-consultation-document",
+   "https://www.legislation.gov.uk/uksi/2026/23/pdfs/uksiem_20260023_en_001.pdf",
+   "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20250901",
+   "https://eur-lex.europa.eu/eli/reg/2024/996/oj"
+  ],
+  "recheck_after": "2027-01-13"
+ },
+ "2.1": {
+  "uk": "ok",
+  "why": "Consultation, screening and referral; not a licensed procedure.",
+  "confidence": "high"
+ },
+ "2.2": {
+  "uk": "ok",
+  "why": "Consultation, screening and referral; not a licensed procedure.",
+  "confidence": "high"
+ },
+ "2.3": {
+  "uk": "ok",
+  "why": "Consultation, screening and referral; not a licensed procedure.",
+  "confidence": "high"
+ },
+ "2.4": {
+  "uk": "ok",
+  "why": "Consultation, screening and referral; not a licensed procedure.",
+  "confidence": "high"
+ },
+ "2.5": {
+  "uk": "ok",
+  "why": "Device patch/test visit; the test itself is not a licensed procedure, but the device treated afterwards may be (LED is green tier).",
+  "confidence": "medium"
+ },
+ "2.6": {
+  "uk": "ok",
+  "why": "Consultation, screening and referral; not a licensed procedure.",
+  "confidence": "high"
+ },
+ "2.7": {
+  "uk": "ok",
+  "why": "Consultation, screening and referral; not a licensed procedure.",
+  "confidence": "high"
+ },
+ "2.8": {
+  "uk": "ok",
+  "why": "Retinol preparation consultation.",
+  "note": "Retinol/retinyl esters: EU cap 0.3% retinol equivalent in face products (Reg. 2024/996, applies in Northern Ireland); GB adoption not verified. Retinoic acid (tretinoin) is prescription-only.",
+  "confidence": "high"
+ },
+ "2.9": {
+  "uk": "ok",
+  "why": "Consultation, screening and referral; not a licensed procedure.",
+  "confidence": "high"
+ },
+ "2.10": {
+  "uk": "ok",
+  "why": "Consultation, screening and referral; not a licensed procedure.",
+  "confidence": "high"
+ },
+ "2.11": {
+  "uk": "ok",
+  "why": "Consultation, screening and referral; not a licensed procedure.",
+  "confidence": "high"
+ },
+ "2.12": {
+  "uk": "ok",
+  "why": "Consultation, screening and referral; not a licensed procedure.",
+  "confidence": "high"
+ },
+ "2.13": {
+  "uk": "ok",
+  "why": "Clearance to return after a medical procedure; referral-based.",
+  "note": "Aftercare or referral only; the medical procedure itself is outside a beauty therapist's scope.",
+  "confidence": "high"
+ },
+ "2.14": {
+  "uk": "ok",
+  "why": "Consultation, screening and referral; not a licensed procedure.",
+  "confidence": "high"
+ },
+ "3.1": {
+  "uk": "ok",
+  "why": "Classic facial step (cleansing, steam, extraction, masks, massage); not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "3.2": {
+  "uk": "ok",
+  "why": "Classic facial step (cleansing, steam, extraction, masks, massage); not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "3.3": {
+  "uk": "ok",
+  "why": "Modular facial; the optional acid module counts as a superficial peel (green tier) and follows chapter 6.",
+  "note": "If the acid module is used, apply the chapter 6 UK notes; Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "medium"
+ },
+ "3.4": {
+  "uk": "ok",
+  "why": "Classic facial step (cleansing, steam, extraction, masks, massage); not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "3.5": {
+  "uk": "ok",
+  "why": "Classic facial step (cleansing, steam, extraction, masks, massage); not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "3.6": {
+  "uk": "ok",
+  "why": "Classic facial step (cleansing, steam, extraction, masks, massage); not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "3.7": {
+  "uk": "ok",
+  "why": "Classic facial step (cleansing, steam, extraction, masks, massage); not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "3.8": {
+  "uk": "ok",
+  "why": "Classic facial step (cleansing, steam, extraction, masks, massage); not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "3.9": {
+  "uk": "ok",
+  "why": "Classic facial step (cleansing, steam, extraction, masks, massage); not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "3.10": {
+  "uk": "ok",
+  "why": "Classic facial step (cleansing, steam, extraction, masks, massage); not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "3.11": {
+  "uk": "ok",
+  "why": "Classic facial step (cleansing, steam, extraction, masks, massage); not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "3.12": {
+  "uk": "ok",
+  "why": "Classic facial step (cleansing, steam, extraction, masks, massage); not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "3.13": {
+  "uk": "ok",
+  "why": "Classic facial step (cleansing, steam, extraction, masks, massage); not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "3.14": {
+  "uk": "ok",
+  "why": "Classic facial step (cleansing, steam, extraction, masks, massage); not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "3.15": {
+  "uk": "ok",
+  "why": "Classic facial step (cleansing, steam, extraction, masks, massage); not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "3.16": {
+  "uk": "ok",
+  "why": "Classic facial step (cleansing, steam, extraction, masks, massage); not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "3.17": {
+  "uk": "ok",
+  "why": "Classic facial step (cleansing, steam, extraction, masks, massage); not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "3.18": {
+  "uk": "ok",
+  "why": "Classic facial step (cleansing, steam, extraction, masks, massage); not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "3.19": {
+  "uk": "ok",
+  "why": "Classic facial step (cleansing, steam, extraction, masks, massage); not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "3.20": {
+  "uk": "ok",
+  "why": "Classic facial step (cleansing, steam, extraction, masks, massage); not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "3.21": {
+  "uk": "ok",
+  "why": "Classic facial step (cleansing, steam, extraction, masks, massage); not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "3.22": {
+  "uk": "ok",
+  "why": "Classic facial step (cleansing, steam, extraction, masks, massage); not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "3.23": {
+  "uk": "ok",
+  "why": "Classic facial step (cleansing, steam, extraction, masks, massage); not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "3.24": {
+  "uk": "ok",
+  "why": "Classic facial step (cleansing, steam, extraction, masks, massage); not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "3.25": {
+  "uk": "ok",
+  "why": "Classic facial step (cleansing, steam, extraction, masks, massage); not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "4.1": {
+  "uk": "ok",
+  "why": "Acne facial with cosmetic products (optional cosmetic salicylic gel, not a peel).",
+  "note": "If a salicylic (BHA) product is used: GB/EU cosmetics cap salicylic acid at 2% in face products (Annex III entry 98); a 20-30% BHA peel is not a compliant cosmetic. Use only products whose UK safety report covers professional use, or swap to a non-BHA acid.",
+  "confidence": "high"
+ },
+ "4.2": {
+  "uk": "ok",
+  "why": "Acne facial with cosmetic products (optional cosmetic salicylic gel, not a peel).",
+  "note": "If a salicylic (BHA) product is used: GB/EU cosmetics cap salicylic acid at 2% in face products (Annex III entry 98); a 20-30% BHA peel is not a compliant cosmetic. Use only products whose UK safety report covers professional use, or swap to a non-BHA acid.",
+  "confidence": "high"
+ },
+ "4.3": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.4": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.5": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.6": {
+  "uk": "licence",
+  "why": "Gradual return after isotretinoin includes a low-strength lactic/mandelic acid layer: superficial peel (green tier).",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "medium"
+ },
+ "4.7": {
+  "uk": "ok",
+  "why": "Acne facial with cosmetic products (optional cosmetic salicylic gel, not a peel).",
+  "note": "If a salicylic (BHA) product is used: GB/EU cosmetics cap salicylic acid at 2% in face products (Annex III entry 98); a 20-30% BHA peel is not a compliant cosmetic. Use only products whose UK safety report covers professional use, or swap to a non-BHA acid.",
+  "confidence": "high"
+ },
+ "4.8": {
+  "uk": "ok",
+  "why": "Acne facial with cosmetic products (optional cosmetic salicylic gel, not a peel).",
+  "note": "If a salicylic (BHA) product is used: GB/EU cosmetics cap salicylic acid at 2% in face products (Annex III entry 98); a 20-30% BHA peel is not a compliant cosmetic. Use only products whose UK safety report covers professional use, or swap to a non-BHA acid.",
+  "confidence": "high"
+ },
+ "4.9": {
+  "uk": "ok",
+  "why": "Acne facial with cosmetic products (optional cosmetic salicylic gel, not a peel).",
+  "note": "If a salicylic (BHA) product is used: GB/EU cosmetics cap salicylic acid at 2% in face products (Annex III entry 98); a 20-30% BHA peel is not a compliant cosmetic. Use only products whose UK safety report covers professional use, or swap to a non-BHA acid.",
+  "confidence": "high"
+ },
+ "4.10": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.11": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.12": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.13": {
+  "uk": "ok",
+  "why": "Leave-on cosmetic salicylic gel, explicitly not a peel.",
+  "note": "If a salicylic (BHA) product is used: GB/EU cosmetics cap salicylic acid at 2% in face products (Annex III entry 98); a 20-30% BHA peel is not a compliant cosmetic. Use only products whose UK safety report covers professional use, or swap to a non-BHA acid.",
+  "confidence": "medium"
+ },
+ "4.14": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.15": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.16": {
+  "uk": "licence",
+  "why": "Pre-mask short acid layer is a superficial peel step (green tier); enzyme-only version would be ok.",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "low"
+ },
+ "4.17": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.18": {
+  "uk": "ok",
+  "why": "Acne facial with cosmetic products (optional cosmetic salicylic gel, not a peel).",
+  "note": "If a salicylic (BHA) product is used: GB/EU cosmetics cap salicylic acid at 2% in face products (Annex III entry 98); a 20-30% BHA peel is not a compliant cosmetic. Use only products whose UK safety report covers professional use, or swap to a non-BHA acid.",
+  "confidence": "high"
+ },
+ "4.19": {
+  "uk": "licence",
+  "why": "Graded acne peel series: superficial chemical peel (green tier).",
+  "note": "If a salicylic (BHA) product is used: GB/EU cosmetics cap salicylic acid at 2% in face products (Annex III entry 98); a 20-30% BHA peel is not a compliant cosmetic. Use only products whose UK safety report covers professional use, or swap to a non-BHA acid. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "4.20": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.21": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.22": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.23": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.24": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.25": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.26": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.27": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.28": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.29": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.30": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.31": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.32": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.33": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.34": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.35": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.36": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.37": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.38": {
+  "uk": "ok",
+  "why": "Melasma brightening with cosmetic actives, no heat, no peel.",
+  "note": "No hydroquinone in any skin product (cosmetics: artificial nail systems only); prescription-strength skincare (vitamin A acid, hydroquinone) is amber tier.",
+  "confidence": "high"
+ },
+ "4.39": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.40": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.41": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.42": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.43": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.44": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.45": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.46": {
+  "uk": "licence",
+  "why": "Photoaging protocol uses an acid layer (per chapter 6) and optional LED: both green tier.",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "medium"
+ },
+ "4.47": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.48": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.49": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.50": {
+  "uk": "ok",
+  "why": "Cosmetic retinoid facial (leave-on cosmetic retinol, not a peel).",
+  "note": "Retinol/retinyl esters: EU cap 0.3% retinol equivalent in face products (Reg. 2024/996, applies in Northern Ireland); GB adoption not verified. Retinoic acid (tretinoin) is prescription-only.",
+  "confidence": "medium"
+ },
+ "4.51": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.52": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.53": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.54": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.55": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.56": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.57": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.58": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.59": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.60": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "4.61": {
+  "uk": "licence",
+  "why": "Hydration step before a gentle acid peel; the acid step is a superficial peel (green tier).",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "medium"
+ },
+ "4.62": {
+  "uk": "ok",
+  "why": "Cosmetic facial with topical cosmetic products; no peel, needle or energy device in the core steps.",
+  "confidence": "high"
+ },
+ "5.1": {
+  "uk": "ok",
+  "why": "Cosmetic eye/lip care with cosmetic products; not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "5.2": {
+  "uk": "ok",
+  "why": "Cosmetic eye/lip care with cosmetic products; not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "5.3": {
+  "uk": "ok",
+  "why": "Cosmetic eye/lip care with cosmetic products; not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "5.4": {
+  "uk": "ok",
+  "why": "Cosmetic eye/lip care with cosmetic products; not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "5.5": {
+  "uk": "licence",
+  "why": "Gentle acid peel for the eye area: superficial peel (green tier).",
+  "note": "Eye-area acid work: keep strictly outside the orbital rim. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "medium"
+ },
+ "5.6": {
+  "uk": "ok",
+  "why": "Cosmetic eye/lip care with cosmetic products; not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "5.7": {
+  "uk": "ok",
+  "why": "Cosmetic eye/lip care with cosmetic products; not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "5.8": {
+  "uk": "ok",
+  "why": "Cosmetic eye/lip care with cosmetic products; not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "5.9": {
+  "uk": "ok",
+  "why": "Cosmetic eye/lip care with cosmetic products; not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "5.10": {
+  "uk": "ok",
+  "why": "Cosmetic eye/lip care with cosmetic products; not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "5.11": {
+  "uk": "ok",
+  "why": "Cosmetic eye/lip care with cosmetic products; not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "6.1": {
+  "uk": "licence",
+  "why": "Superficial chemical peel (epidermis only): green tier in England's proposed licensing scheme.",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "6.2": {
+  "uk": "licence",
+  "why": "Superficial chemical peel (epidermis only): green tier in England's proposed licensing scheme.",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "6.3": {
+  "uk": "licence",
+  "why": "Superficial chemical peel (epidermis only): green tier in England's proposed licensing scheme.",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "6.4": {
+  "uk": "licence",
+  "why": "Superficial chemical peel (epidermis only): green tier in England's proposed licensing scheme.",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "6.5": {
+  "uk": "licence",
+  "why": "Superficial chemical peel (epidermis only): green tier in England's proposed licensing scheme.",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "6.6": {
+  "uk": "licence",
+  "why": "Superficial chemical peel (epidermis only): green tier in England's proposed licensing scheme.",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "6.7": {
+  "uk": "licence",
+  "why": "Superficial chemical peel (epidermis only): green tier in England's proposed licensing scheme.",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "6.8": {
+  "uk": "licence",
+  "why": "Superficial chemical peel (epidermis only): green tier in England's proposed licensing scheme.",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "6.9": {
+  "uk": "licence",
+  "why": "Superficial chemical peel (epidermis only): green tier in England's proposed licensing scheme.",
+  "note": "If a salicylic (BHA) product is used: GB/EU cosmetics cap salicylic acid at 2% in face products (Annex III entry 98); a 20-30% BHA peel is not a compliant cosmetic. Use only products whose UK safety report covers professional use, or swap to a non-BHA acid. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "6.10": {
+  "uk": "licence",
+  "why": "Superficial chemical peel (epidermis only): green tier in England's proposed licensing scheme.",
+  "note": "If a salicylic (BHA) product is used: GB/EU cosmetics cap salicylic acid at 2% in face products (Annex III entry 98); a 20-30% BHA peel is not a compliant cosmetic. Use only products whose UK safety report covers professional use, or swap to a non-BHA acid. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "6.11": {
+  "uk": "licence",
+  "why": "Superficial chemical peel (epidermis only): green tier in England's proposed licensing scheme.",
+  "note": "If a salicylic (BHA) product is used: GB/EU cosmetics cap salicylic acid at 2% in face products (Annex III entry 98); a 20-30% BHA peel is not a compliant cosmetic. Use only products whose UK safety report covers professional use, or swap to a non-BHA acid. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "6.12": {
+  "uk": "licence",
+  "why": "Superficial chemical peel (epidermis only): green tier in England's proposed licensing scheme.",
+  "note": "If a salicylic (BHA) product is used: GB/EU cosmetics cap salicylic acid at 2% in face products (Annex III entry 98); a 20-30% BHA peel is not a compliant cosmetic. Use only products whose UK safety report covers professional use, or swap to a non-BHA acid. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "6.13": {
+  "uk": "licence",
+  "why": "Superficial chemical peel (epidermis only): green tier in England's proposed licensing scheme.",
+  "note": "If a salicylic (BHA) product is used: GB/EU cosmetics cap salicylic acid at 2% in face products (Annex III entry 98); a 20-30% BHA peel is not a compliant cosmetic. Use only products whose UK safety report covers professional use, or swap to a non-BHA acid. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "6.14": {
+  "uk": "licence",
+  "why": "Superficial chemical peel (epidermis only): green tier in England's proposed licensing scheme.",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "6.15": {
+  "uk": "licence",
+  "why": "Superficial chemical peel (epidermis only): green tier in England's proposed licensing scheme.",
+  "note": "If a salicylic (BHA) product is used: GB/EU cosmetics cap salicylic acid at 2% in face products (Annex III entry 98); a 20-30% BHA peel is not a compliant cosmetic. Use only products whose UK safety report covers professional use, or swap to a non-BHA acid. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "6.16": {
+  "uk": "licence",
+  "why": "Superficial chemical peel (epidermis only): green tier in England's proposed licensing scheme.",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "6.17": {
+  "uk": "licence",
+  "why": "Superficial chemical peel (epidermis only): green tier in England's proposed licensing scheme.",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "6.18": {
+  "uk": "licence",
+  "why": "Superficial chemical peel (epidermis only): green tier in England's proposed licensing scheme.",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "6.19": {
+  "uk": "licence",
+  "why": "Superficial chemical peel (epidermis only): green tier in England's proposed licensing scheme.",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "6.20": {
+  "uk": "licence",
+  "why": "Superficial chemical peel (epidermis only): green tier in England's proposed licensing scheme.",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "6.21": {
+  "uk": "licence",
+  "why": "Superficial chemical peel (epidermis only): green tier in England's proposed licensing scheme.",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "6.22": {
+  "uk": "licence",
+  "why": "Superficial chemical peel (epidermis only): green tier in England's proposed licensing scheme.",
+  "note": "If a salicylic (BHA) product is used: GB/EU cosmetics cap salicylic acid at 2% in face products (Annex III entry 98); a 20-30% BHA peel is not a compliant cosmetic. Use only products whose UK safety report covers professional use, or swap to a non-BHA acid. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "6.23": {
+  "uk": "licence",
+  "why": "Superficial chemical peel (epidermis only): green tier in England's proposed licensing scheme.",
+  "note": "If a salicylic (BHA) product is used: GB/EU cosmetics cap salicylic acid at 2% in face products (Annex III entry 98); a 20-30% BHA peel is not a compliant cosmetic. Use only products whose UK safety report covers professional use, or swap to a non-BHA acid. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "6.24": {
+  "uk": "licence",
+  "why": "Superficial chemical peel (epidermis only): green tier in England's proposed licensing scheme.",
+  "note": "If a salicylic (BHA) product is used: GB/EU cosmetics cap salicylic acid at 2% in face products (Annex III entry 98); a 20-30% BHA peel is not a compliant cosmetic. Use only products whose UK safety report covers professional use, or swap to a non-BHA acid. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "6.25": {
+  "uk": "licence",
+  "why": "Superficial chemical peel (epidermis only): green tier in England's proposed licensing scheme.",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "6.26": {
+  "uk": "licence",
+  "why": "Cosmetic retinol seal layer inside a peel visit: part of a superficial peel (green tier).",
+  "note": "Retinol/retinyl esters: EU cap 0.3% retinol equivalent in face products (Reg. 2024/996, applies in Northern Ireland); GB adoption not verified. Retinoic acid (tretinoin) is prescription-only. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "medium"
+ },
+ "6.27": {
+  "uk": "licence",
+  "why": "Superficial chemical peel (epidermis only): green tier in England's proposed licensing scheme.",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "6.28": {
+  "uk": "licence",
+  "why": "Superficial chemical peel (epidermis only): green tier in England's proposed licensing scheme.",
+  "note": "If a salicylic (BHA) product is used: GB/EU cosmetics cap salicylic acid at 2% in face products (Annex III entry 98); a 20-30% BHA peel is not a compliant cosmetic. Use only products whose UK safety report covers professional use, or swap to a non-BHA acid. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "6.29": {
+  "uk": "licence",
+  "why": "Superficial chemical peel (epidermis only): green tier in England's proposed licensing scheme.",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "6.30": {
+  "uk": "licence",
+  "why": "Superficial chemical peel (epidermis only): green tier in England's proposed licensing scheme.",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "6.31": {
+  "uk": "licence",
+  "why": "Multi-acid superficial peel: green tier.",
+  "note": "If a salicylic (BHA) product is used: GB/EU cosmetics cap salicylic acid at 2% in face products (Annex III entry 98); a 20-30% BHA peel is not a compliant cosmetic. Use only products whose UK safety report covers professional use, or swap to a non-BHA acid. Retinol/retinyl esters: EU cap 0.3% retinol equivalent in face products (Reg. 2024/996, applies in Northern Ireland); GB adoption not verified. Retinoic acid (tretinoin) is prescription-only. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "6.32": {
+  "uk": "licence",
+  "why": "Superficial chemical peel (epidermis only): green tier in England's proposed licensing scheme.",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "6.33": {
+  "uk": "licence",
+  "why": "Superficial chemical peel (epidermis only): green tier in England's proposed licensing scheme.",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "6.34": {
+  "uk": "licence",
+  "why": "Superficial chemical peel (epidermis only): green tier in England's proposed licensing scheme.",
+  "note": "If a salicylic (BHA) product is used: GB/EU cosmetics cap salicylic acid at 2% in face products (Annex III entry 98); a 20-30% BHA peel is not a compliant cosmetic. Use only products whose UK safety report covers professional use, or swap to a non-BHA acid. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "6.35": {
+  "uk": "licence",
+  "why": "Superficial chemical peel (epidermis only): green tier in England's proposed licensing scheme.",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "6.36": {
+  "uk": "licence",
+  "why": "Superficial chemical peel (epidermis only): green tier in England's proposed licensing scheme.",
+  "note": "If a salicylic (BHA) product is used: GB/EU cosmetics cap salicylic acid at 2% in face products (Annex III entry 98); a 20-30% BHA peel is not a compliant cosmetic. Use only products whose UK safety report covers professional use, or swap to a non-BHA acid. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "6.37": {
+  "uk": "licence",
+  "why": "Superficial chemical peel (epidermis only): green tier in England's proposed licensing scheme.",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "6.38": {
+  "uk": "licence",
+  "why": "Superficial chemical peel (epidermis only): green tier in England's proposed licensing scheme.",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "6.39": {
+  "uk": "licence",
+  "why": "Planning a six-visit superficial peel series: green tier.",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "medium"
+ },
+ "6.40": {
+  "uk": "licence",
+  "why": "Neutralisation and emergency response inside a superficial peel: green tier.",
+  "confidence": "high"
+ },
+ "6.41": {
+  "uk": "ok",
+  "why": "Post-peel follow-up and soothing visit; no acid applied.",
+  "confidence": "medium"
+ },
+ "6.42": {
+  "uk": "licence",
+  "why": "Superficial chemical peel (epidermis only): green tier in England's proposed licensing scheme.",
+  "note": "If a salicylic (BHA) product is used: GB/EU cosmetics cap salicylic acid at 2% in face products (Annex III entry 98); a 20-30% BHA peel is not a compliant cosmetic. Use only products whose UK safety report covers professional use, or swap to a non-BHA acid. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "6.43": {
+  "uk": "licence",
+  "why": "Professional retinol peel (superficial): green tier.",
+  "note": "Retinol/retinyl esters: EU cap 0.3% retinol equivalent in face products (Reg. 2024/996, applies in Northern Ireland); GB adoption not verified. Retinoic acid (tretinoin) is prescription-only. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "medium"
+ },
+ "6.44": {
+  "uk": "licence",
+  "why": "Superficial LHA peel (salicylic derivative): green tier.",
+  "note": "LHA is a salicylic acid derivative; check the product's GB/EU compliance and its safety report for professional use. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "medium"
+ },
+ "7.1": {
+  "uk": "ok",
+  "why": "Enzyme or mechanical exfoliation without an acid peel; not on any proposed licensing list.",
+  "confidence": "medium"
+ },
+ "7.2": {
+  "uk": "ok",
+  "why": "Enzyme or mechanical exfoliation without an acid peel; not on any proposed licensing list.",
+  "confidence": "medium"
+ },
+ "7.3": {
+  "uk": "ok",
+  "why": "Pumpkin enzyme exfoliation; if the product contains acids it is treated as a superficial peel.",
+  "confidence": "medium"
+ },
+ "7.4": {
+  "uk": "ok",
+  "why": "Enzyme or mechanical exfoliation without an acid peel; not on any proposed licensing list.",
+  "confidence": "medium"
+ },
+ "7.5": {
+  "uk": "ok",
+  "why": "Enzyme or mechanical exfoliation without an acid peel; not on any proposed licensing list.",
+  "confidence": "medium"
+ },
+ "7.6": {
+  "uk": "licence",
+  "why": "Enzyme followed by a PHA acid layer: superficial peel step (green tier).",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "low"
+ },
+ "7.7": {
+  "uk": "ok",
+  "why": "Enzyme or mechanical exfoliation without an acid peel; not on any proposed licensing list.",
+  "confidence": "medium"
+ },
+ "7.8": {
+  "uk": "ok",
+  "why": "Enzyme or mechanical exfoliation without an acid peel; not on any proposed licensing list.",
+  "confidence": "medium"
+ },
+ "7.9": {
+  "uk": "ok",
+  "why": "Enzyme or mechanical exfoliation without an acid peel; not on any proposed licensing list.",
+  "confidence": "medium"
+ },
+ "7.10": {
+  "uk": "ok",
+  "why": "Enzyme or mechanical exfoliation without an acid peel; not on any proposed licensing list.",
+  "confidence": "medium"
+ },
+ "7.11": {
+  "uk": "licence",
+  "why": "Herbal peel series with visible peeling; likely counted as a superficial peel (green tier).",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "low"
+ },
+ "7.12": {
+  "uk": "licence",
+  "why": "Spicule 'bio-microneedling' penetrates the stratum corneum; likely treated like microneedling or a superficial peel (green tier).",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "medium"
+ },
+ "7.13": {
+  "uk": "licence",
+  "why": "Intensive spicule treatment with peeling for days; likely green tier (microneedling / superficial peel).",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "medium"
+ },
+ "8.1": {
+  "uk": "ok",
+  "why": "Hydrodermabrasion; not named in the proposed lists.",
+  "note": "Optional mild acid solution step: if used, treat as a superficial peel (green tier, proposed 18+).",
+  "confidence": "medium"
+ },
+ "8.2": {
+  "uk": "ok",
+  "why": "Hydrodermabrasion; not named in the proposed lists.",
+  "note": "Optional mild acid solution step: if used, treat as a superficial peel (green tier, proposed 18+).",
+  "confidence": "medium"
+ },
+ "8.3": {
+  "uk": "ok",
+  "why": "Hydrodermabrasion, microdermabrasion, ultrasonic scrubber, vacuum or dermaplaning; not named in the proposed lists.",
+  "confidence": "medium"
+ },
+ "8.4": {
+  "uk": "ok",
+  "why": "Hydrodermabrasion; not named in the proposed lists.",
+  "note": "Optional mild acid solution step: if used, treat as a superficial peel (green tier, proposed 18+).",
+  "confidence": "medium"
+ },
+ "8.5": {
+  "uk": "ok",
+  "why": "Hydrodermabrasion; not named in the proposed lists.",
+  "note": "Optional mild acid solution step: if used, treat as a superficial peel (green tier, proposed 18+).",
+  "confidence": "medium"
+ },
+ "8.6": {
+  "uk": "ok",
+  "why": "Hydrodermabrasion; not named in the proposed lists.",
+  "note": "Optional mild acid solution step: if used, treat as a superficial peel (green tier, proposed 18+).",
+  "confidence": "medium"
+ },
+ "8.7": {
+  "uk": "ok",
+  "why": "Hydrodermabrasion, microdermabrasion, ultrasonic scrubber, vacuum or dermaplaning; not named in the proposed lists.",
+  "confidence": "medium"
+ },
+ "8.8": {
+  "uk": "ok",
+  "why": "Hydrodermabrasion; not named in the proposed lists.",
+  "note": "Optional mild acid solution step: if used, treat as a superficial peel (green tier, proposed 18+).",
+  "confidence": "medium"
+ },
+ "8.9": {
+  "uk": "ok",
+  "why": "Hydrodermabrasion, microdermabrasion, ultrasonic scrubber, vacuum or dermaplaning; not named in the proposed lists.",
+  "confidence": "medium"
+ },
+ "8.10": {
+  "uk": "ok",
+  "why": "Hydrodermabrasion, microdermabrasion, ultrasonic scrubber, vacuum or dermaplaning; not named in the proposed lists.",
+  "confidence": "medium"
+ },
+ "8.11": {
+  "uk": "ok",
+  "why": "Hydrodermabrasion, microdermabrasion, ultrasonic scrubber, vacuum or dermaplaning; not named in the proposed lists.",
+  "confidence": "medium"
+ },
+ "8.12": {
+  "uk": "ok",
+  "why": "Hydrodermabrasion, microdermabrasion, ultrasonic scrubber, vacuum or dermaplaning; not named in the proposed lists.",
+  "confidence": "medium"
+ },
+ "8.13": {
+  "uk": "ok",
+  "why": "Hydrodermabrasion, microdermabrasion, ultrasonic scrubber, vacuum or dermaplaning; not named in the proposed lists.",
+  "confidence": "medium"
+ },
+ "8.14": {
+  "uk": "ok",
+  "why": "Hydrodermabrasion, microdermabrasion, ultrasonic scrubber, vacuum or dermaplaning; not named in the proposed lists.",
+  "confidence": "medium"
+ },
+ "8.15": {
+  "uk": "ok",
+  "why": "Hydrodermabrasion, microdermabrasion, ultrasonic scrubber, vacuum or dermaplaning; not named in the proposed lists.",
+  "confidence": "medium"
+ },
+ "8.16": {
+  "uk": "licence",
+  "why": "Microdermabrasion plus a reduced acid layer the same day: superficial peel (green tier).",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "medium"
+ },
+ "8.17": {
+  "uk": "ok",
+  "why": "Hydrodermabrasion, microdermabrasion, ultrasonic scrubber, vacuum or dermaplaning; not named in the proposed lists.",
+  "confidence": "medium"
+ },
+ "8.18": {
+  "uk": "ok",
+  "why": "Hydrodermabrasion, microdermabrasion, ultrasonic scrubber, vacuum or dermaplaning; not named in the proposed lists.",
+  "confidence": "medium"
+ },
+ "8.19": {
+  "uk": "ok",
+  "why": "CO2 capsule gel exfoliation; topical, not carboxytherapy (gas infused under the skin is amber).",
+  "confidence": "medium"
+ },
+ "8.20": {
+  "uk": "ok",
+  "why": "Capsule exfoliation then ultrasound massage; not named in the proposed lists.",
+  "note": "Ultrasound used to push product into skin is how the 2023 glossary describes no-needle mesotherapy (green tier).",
+  "confidence": "low"
+ },
+ "8.21": {
+  "uk": "ok",
+  "why": "Hydrodermabrasion, microdermabrasion, ultrasonic scrubber, vacuum or dermaplaning; not named in the proposed lists.",
+  "confidence": "medium"
+ },
+ "8.22": {
+  "uk": "ok",
+  "why": "Hydrodermabrasion, microdermabrasion, ultrasonic scrubber, vacuum or dermaplaning; not named in the proposed lists.",
+  "confidence": "medium"
+ },
+ "8.23": {
+  "uk": "ok",
+  "why": "Hydrodermabrasion, microdermabrasion, ultrasonic scrubber, vacuum or dermaplaning; not named in the proposed lists.",
+  "confidence": "medium"
+ },
+ "8.24": {
+  "uk": "ok",
+  "why": "Hydrodermabrasion, microdermabrasion, ultrasonic scrubber, vacuum or dermaplaning; not named in the proposed lists.",
+  "confidence": "medium"
+ },
+ "8.25": {
+  "uk": "licence",
+  "why": "Ultrasonic infusion of serum matches the 2023 glossary definition of no-needle mesotherapy (green tier).",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "low"
+ },
+ "8.26": {
+  "uk": "licence",
+  "why": "Acid peel followed by ultrasonic infusion: superficial peel (green tier).",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "medium"
+ },
+ "8.27": {
+  "uk": "ok",
+  "why": "Hydrodermabrasion, microdermabrasion, ultrasonic scrubber, vacuum or dermaplaning; not named in the proposed lists.",
+  "confidence": "medium"
+ },
+ "8.28": {
+  "uk": "ok",
+  "why": "Hydrodermabrasion, microdermabrasion, ultrasonic scrubber, vacuum or dermaplaning; not named in the proposed lists.",
+  "confidence": "medium"
+ },
+ "8.29": {
+  "uk": "ok",
+  "why": "Hydrodermabrasion, microdermabrasion, ultrasonic scrubber, vacuum or dermaplaning; not named in the proposed lists.",
+  "confidence": "medium"
+ },
+ "8.30": {
+  "uk": "ok",
+  "why": "Hydrodermabrasion, microdermabrasion, ultrasonic scrubber, vacuum or dermaplaning; not named in the proposed lists.",
+  "confidence": "medium"
+ },
+ "8.31": {
+  "uk": "licence",
+  "why": "Dermaplaning plus an acid layer: superficial peel (green tier).",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "medium"
+ },
+ "8.32": {
+  "uk": "ok",
+  "why": "Hydrodermabrasion, microdermabrasion, ultrasonic scrubber, vacuum or dermaplaning; not named in the proposed lists.",
+  "confidence": "medium"
+ },
+ "8.33": {
+  "uk": "licence",
+  "why": "Multi-device signature treatment includes ultrasonic infusion and may include a peel; green tier parts.",
+  "note": "Each device follows its own protocol's UK tag; a single hybrid device combining 2+ technologies would be amber. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "low"
+ },
+ "9.1": {
+  "uk": "ok",
+  "why": "Low-level currents (galvanic, high frequency, microcurrent); not named in the proposed lists.",
+  "confidence": "medium"
+ },
+ "9.2": {
+  "uk": "ok",
+  "why": "Galvanic iontophoresis; not named in the proposed lists.",
+  "confidence": "medium"
+ },
+ "9.3": {
+  "uk": "ok",
+  "why": "Galvanic iontophoresis for brightening; not named in the proposed lists.",
+  "note": "No hydroquinone in any skin product (cosmetics: artificial nail systems only); prescription-strength skincare (vitamin A acid, hydroquinone) is amber tier.",
+  "confidence": "medium"
+ },
+ "9.4": {
+  "uk": "ok",
+  "why": "Low-level currents (galvanic, high frequency, microcurrent); not named in the proposed lists.",
+  "confidence": "medium"
+ },
+ "9.5": {
+  "uk": "ok",
+  "why": "Low-level currents (galvanic, high frequency, microcurrent); not named in the proposed lists.",
+  "confidence": "medium"
+ },
+ "9.6": {
+  "uk": "ok",
+  "why": "Low-level currents (galvanic, high frequency, microcurrent); not named in the proposed lists.",
+  "confidence": "medium"
+ },
+ "9.7": {
+  "uk": "ok",
+  "why": "Low-level currents (galvanic, high frequency, microcurrent); not named in the proposed lists.",
+  "confidence": "medium"
+ },
+ "9.8": {
+  "uk": "ok",
+  "why": "Low-level currents (galvanic, high frequency, microcurrent); not named in the proposed lists.",
+  "confidence": "medium"
+ },
+ "9.9": {
+  "uk": "ok",
+  "why": "Low-level currents (galvanic, high frequency, microcurrent); not named in the proposed lists.",
+  "confidence": "medium"
+ },
+ "9.10": {
+  "uk": "ok",
+  "why": "Low-level currents (galvanic, high frequency, microcurrent); not named in the proposed lists.",
+  "confidence": "medium"
+ },
+ "9.11": {
+  "uk": "ok",
+  "why": "Low-level currents (galvanic, high frequency, microcurrent); not named in the proposed lists.",
+  "confidence": "medium"
+ },
+ "9.12": {
+  "uk": "ok",
+  "why": "Low-level currents (galvanic, high frequency, microcurrent); not named in the proposed lists.",
+  "confidence": "medium"
+ },
+ "9.13": {
+  "uk": "ok",
+  "why": "Low-level currents (galvanic, high frequency, microcurrent); not named in the proposed lists.",
+  "confidence": "medium"
+ },
+ "9.14": {
+  "uk": "ok",
+  "why": "Low-level currents (galvanic, high frequency, microcurrent); not named in the proposed lists.",
+  "confidence": "medium"
+ },
+ "9.15": {
+  "uk": "licence",
+  "why": "Microcurrent plus LED: LED is green tier.",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "9.16": {
+  "uk": "medical",
+  "why": "Radiofrequency: amber tier (medical oversight by a named regulated prescriber) in England's proposed scheme.",
+  "note": "Not restricted today; recheck after the scheme starts. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "9.17": {
+  "uk": "medical",
+  "why": "Radiofrequency: amber tier (medical oversight by a named regulated prescriber) in England's proposed scheme.",
+  "note": "Not restricted today; recheck after the scheme starts. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "9.18": {
+  "uk": "medical",
+  "why": "Radiofrequency around the eyes: amber tier, and periorbital energy work is treated as high risk.",
+  "note": "Not restricted today; laser/IPL on the eyelid or within the orbital rim is in the prescriber-only consultation (RF is not named). Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "9.19": {
+  "uk": "medical",
+  "why": "Radiofrequency: amber tier (medical oversight by a named regulated prescriber) in England's proposed scheme.",
+  "note": "Not restricted today; recheck after the scheme starts. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "10.1": {
+  "uk": "licence",
+  "why": "LED therapy: green tier in England's proposed licensing scheme.",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "10.2": {
+  "uk": "licence",
+  "why": "LED therapy: green tier in England's proposed licensing scheme.",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "10.3": {
+  "uk": "licence",
+  "why": "LED therapy: green tier in England's proposed licensing scheme.",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "10.4": {
+  "uk": "licence",
+  "why": "LED therapy: green tier in England's proposed licensing scheme.",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "10.5": {
+  "uk": "licence",
+  "why": "LED therapy: green tier in England's proposed licensing scheme.",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "10.6": {
+  "uk": "licence",
+  "why": "Acid peel then LED: both green tier.",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "10.7": {
+  "uk": "licence",
+  "why": "Acid peel then LED: both green tier.",
+  "note": "If a salicylic (BHA) product is used: GB/EU cosmetics cap salicylic acid at 2% in face products (Annex III entry 98); a 20-30% BHA peel is not a compliant cosmetic. Use only products whose UK safety report covers professional use, or swap to a non-BHA acid. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "10.8": {
+  "uk": "licence",
+  "why": "LED therapy: green tier in England's proposed licensing scheme.",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "10.9": {
+  "uk": "ok",
+  "why": "Oxygen spray or cooling; not named in the proposed lists.",
+  "confidence": "medium"
+ },
+ "10.10": {
+  "uk": "ok",
+  "why": "Oxygen spray or cooling; not named in the proposed lists.",
+  "confidence": "medium"
+ },
+ "10.11": {
+  "uk": "ok",
+  "why": "Chilled tools glided on the skin; amber 'cryotherapy' covers only freezing the skin.",
+  "confidence": "medium"
+ },
+ "10.12": {
+  "uk": "ok",
+  "why": "Oxygen spray or cooling; not named in the proposed lists.",
+  "confidence": "medium"
+ },
+ "10.13": {
+  "uk": "ok",
+  "why": "Oxygen spray or cooling; not named in the proposed lists.",
+  "confidence": "medium"
+ },
+ "11.1": {
+  "uk": "licence",
+  "why": "Suitability screen for needling/penetrating treatments (green tier) and plasma (amber).",
+  "note": "Many 2023 responses asked to split microneedling by depth; deeper (dermal) needling could move to amber, and dermal microcoring is in the prescriber-only consultation. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "medium"
+ },
+ "11.2": {
+  "uk": "licence",
+  "why": "Microneedling at cosmetic depth: green tier in England's proposed scheme.",
+  "note": "Many 2023 responses asked to split microneedling by depth; deeper (dermal) needling could move to amber, and dermal microcoring is in the prescriber-only consultation. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "11.3": {
+  "uk": "licence",
+  "why": "Microneedling for atrophic acne scars: green tier now, but scar work pushes toward deeper needling.",
+  "note": "Many 2023 responses asked to split microneedling by depth; deeper (dermal) needling could move to amber, and dermal microcoring is in the prescriber-only consultation. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "medium"
+ },
+ "11.4": {
+  "uk": "licence",
+  "why": "Microneedling at cosmetic depth: green tier in England's proposed scheme.",
+  "note": "Many 2023 responses asked to split microneedling by depth; deeper (dermal) needling could move to amber, and dermal microcoring is in the prescriber-only consultation. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "11.5": {
+  "uk": "licence",
+  "why": "Microneedling at cosmetic depth: green tier in England's proposed scheme.",
+  "note": "Many 2023 responses asked to split microneedling by depth; deeper (dermal) needling could move to amber, and dermal microcoring is in the prescriber-only consultation. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "11.6": {
+  "uk": "licence",
+  "why": "Microneedling at cosmetic depth: green tier in England's proposed scheme.",
+  "note": "Many 2023 responses asked to split microneedling by depth; deeper (dermal) needling could move to amber, and dermal microcoring is in the prescriber-only consultation. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "11.7": {
+  "uk": "licence",
+  "why": "Microneedling at cosmetic depth: green tier in England's proposed scheme.",
+  "note": "Many 2023 responses asked to split microneedling by depth; deeper (dermal) needling could move to amber, and dermal microcoring is in the prescriber-only consultation. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "11.8": {
+  "uk": "ok",
+  "why": "72-hour home aftercare after microneedling; no procedure performed.",
+  "note": "Goes with the microneedling protocols, which need the licence.",
+  "confidence": "medium"
+ },
+ "11.9": {
+  "uk": "licence",
+  "why": "Pen mesotherapy = microneedling with a sterile serum: green tier (microneedling / mesotherapy).",
+  "note": "Many 2023 responses asked to split microneedling by depth; deeper (dermal) needling could move to amber, and dermal microcoring is in the prescriber-only consultation. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "11.10": {
+  "uk": "licence",
+  "why": "Pen mesotherapy = microneedling with a sterile serum: green tier (microneedling / mesotherapy).",
+  "note": "Many 2023 responses asked to split microneedling by depth; deeper (dermal) needling could move to amber, and dermal microcoring is in the prescriber-only consultation. Proposed 18+ minimum age for licensed procedures (2023 proposal). No hydroquinone in any skin product (cosmetics: artificial nail systems only); prescription-strength skincare (vitamin A acid, hydroquinone) is amber tier.",
+  "confidence": "high"
+ },
+ "11.11": {
+  "uk": "licence",
+  "why": "Nano-needling outside the orbital rim: green tier (microneedling).",
+  "note": "Many 2023 responses asked to split microneedling by depth; deeper (dermal) needling could move to amber, and dermal microcoring is in the prescriber-only consultation. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "medium"
+ },
+ "11.12": {
+  "uk": "licence",
+  "why": "Pen mesotherapy = microneedling with a sterile serum: green tier (microneedling / mesotherapy).",
+  "note": "Many 2023 responses asked to split microneedling by depth; deeper (dermal) needling could move to amber, and dermal microcoring is in the prescriber-only consultation. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "11.13": {
+  "uk": "licence",
+  "why": "Micro-infusion stamp with very short needles: green tier (microneedling / mesotherapy).",
+  "note": "Many 2023 responses asked to split microneedling by depth; deeper (dermal) needling could move to amber, and dermal microcoring is in the prescriber-only consultation. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "medium"
+ },
+ "11.14": {
+  "uk": "licence",
+  "why": "Needle-free mesotherapy (electroporation): 'mesotherapy' is green tier and the 2023 glossary includes no-needle delivery.",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "medium"
+ },
+ "11.15": {
+  "uk": "licence",
+  "why": "Needle-free mesotherapy (electroporation): 'mesotherapy' is green tier and the 2023 glossary includes no-needle delivery.",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal). No hydroquinone in any skin product (cosmetics: artificial nail systems only); prescription-strength skincare (vitamin A acid, hydroquinone) is amber tier.",
+  "confidence": "medium"
+ },
+ "11.16": {
+  "uk": "licence",
+  "why": "Needle-free mesotherapy (electroporation): 'mesotherapy' is green tier and the 2023 glossary includes no-needle delivery.",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "medium"
+ },
+ "11.17": {
+  "uk": "licence",
+  "why": "Needle-free mesotherapy (electroporation): 'mesotherapy' is green tier and the 2023 glossary includes no-needle delivery.",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "medium"
+ },
+ "11.18": {
+  "uk": "medical",
+  "why": "Plasma (fibroblast/ablation): amber tier, medical oversight by a named prescriber.",
+  "note": "Not restricted today. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "11.19": {
+  "uk": "medical",
+  "why": "Plasma removal of skin lesions: amber tier (plasma ablation / electrocautery), and lesions need a medical diagnosis first.",
+  "note": "Not restricted today. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "medium"
+ },
+ "11.20": {
+  "uk": "medical",
+  "why": "Plasma removal of skin lesions: amber tier (plasma ablation / electrocautery), and lesions need a medical diagnosis first.",
+  "note": "Not restricted today. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "medium"
+ },
+ "11.21": {
+  "uk": "medical",
+  "why": "Plasma removal of skin lesions: amber tier (plasma ablation / electrocautery), and lesions need a medical diagnosis first.",
+  "note": "Not restricted today. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "medium"
+ },
+ "11.22": {
+  "uk": "not-for-therapists",
+  "why": "Plasma on the upper eyelid: amber tier at best, and periorbital energy treatment is in the prescriber-only consultation for laser/IPL; the most exposed protocol in the book.",
+  "note": "Leave out of the UK edition; recheck after 13 Jan 2027.",
+  "confidence": "medium"
+ },
+ "11.23": {
+  "uk": "medical",
+  "why": "Recovery and follow-up after plasma; goes with the amber-tier plasma protocols.",
+  "note": "Aftercare itself is low risk; tag keeps it with the plasma block.",
+  "confidence": "medium"
+ },
+ "12.1": {
+  "uk": "ok",
+  "why": "Manual facial massage; not a licensed procedure.",
+  "confidence": "high"
+ },
+ "12.2": {
+  "uk": "ok",
+  "why": "Manual facial massage; not a licensed procedure.",
+  "confidence": "high"
+ },
+ "12.3": {
+  "uk": "ok",
+  "why": "Manual facial massage; not a licensed procedure.",
+  "confidence": "high"
+ },
+ "12.4": {
+  "uk": "ok",
+  "why": "Manual facial massage; not a licensed procedure.",
+  "confidence": "high"
+ },
+ "12.5": {
+  "uk": "ok",
+  "why": "Manual facial massage; not a licensed procedure.",
+  "confidence": "high"
+ },
+ "12.6": {
+  "uk": "ok",
+  "why": "Manual facial massage; not a licensed procedure.",
+  "confidence": "high"
+ },
+ "12.7": {
+  "uk": "ok",
+  "why": "Manual facial massage; not a licensed procedure.",
+  "confidence": "high"
+ },
+ "12.8": {
+  "uk": "ok",
+  "why": "Manual facial massage; not a licensed procedure.",
+  "confidence": "high"
+ },
+ "12.9": {
+  "uk": "ok",
+  "why": "Manual facial massage; not a licensed procedure.",
+  "confidence": "high"
+ },
+ "13.1": {
+  "uk": "ok",
+  "why": "First teen facial; not a licensed procedure.",
+  "note": "Under-18 client: parental consent; no peels or LED in the UK edition (proposed 18+ for licensed procedures).",
+  "confidence": "high"
+ },
+ "13.2": {
+  "uk": "ok",
+  "why": "Teen acne support series with cosmetic products.",
+  "note": "Under-18 client: keep peels and LED out (proposed 18+ for licensed procedures).",
+  "confidence": "medium"
+ },
+ "13.3": {
+  "uk": "licence",
+  "why": "Mandelic/enzyme peel for teenage acne: superficial peel (green tier).",
+  "note": "UK problem: the 2023 proposal restricts licensed procedures to 18+ unless approved by a doctor; rewrite as enzyme-only or adults-only for the UK edition.",
+  "confidence": "medium"
+ },
+ "13.4": {
+  "uk": "ok",
+  "why": "Facial adapted to a client group with cosmetic products; not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "13.5": {
+  "uk": "ok",
+  "why": "Facial adapted to a client group with cosmetic products; not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "13.6": {
+  "uk": "ok",
+  "why": "Facial adapted to a client group with cosmetic products; not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "13.7": {
+  "uk": "ok",
+  "why": "Facial adapted to a client group with cosmetic products; not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "13.8": {
+  "uk": "ok",
+  "why": "Facial adapted to a client group with cosmetic products; not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "13.9": {
+  "uk": "ok",
+  "why": "Facial adapted to a client group with cosmetic products; not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "13.10": {
+  "uk": "ok",
+  "why": "Facial adapted to a client group with cosmetic products; not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "13.11": {
+  "uk": "ok",
+  "why": "Facial adapted to a client group with cosmetic products; not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "13.12": {
+  "uk": "licence",
+  "why": "Mature-skin facial with red LED: green tier.",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "medium"
+ },
+ "13.13": {
+  "uk": "ok",
+  "why": "Facial adapted to a client group with cosmetic products; not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "13.14": {
+  "uk": "ok",
+  "why": "Facial adapted to a client group with cosmetic products; not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "13.15": {
+  "uk": "ok",
+  "why": "Facial adapted to a client group with cosmetic products; not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "13.16": {
+  "uk": "ok",
+  "why": "Facial adapted to a client group with cosmetic products; not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "13.17": {
+  "uk": "licence",
+  "why": "Gentle lactic/PHA peel after breastfeeding: superficial peel (green tier).",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "medium"
+ },
+ "13.18": {
+  "uk": "ok",
+  "why": "Postnatal facial; optional gentle acid only when not breastfeeding.",
+  "note": "If the acid option is used, treat as a superficial peel (green tier).",
+  "confidence": "low"
+ },
+ "13.19": {
+  "uk": "ok",
+  "why": "Facial adapted to a client group with cosmetic products; not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "13.20": {
+  "uk": "ok",
+  "why": "Facial adapted to a client group with cosmetic products; not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "13.21": {
+  "uk": "ok",
+  "why": "Comfort facial during/after oncology treatment with oncologist clearance.",
+  "note": "Aftercare or referral only; the medical procedure itself is outside a beauty therapist's scope.",
+  "confidence": "medium"
+ },
+ "13.22": {
+  "uk": "ok",
+  "why": "Facial adapted to a client group with cosmetic products; not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "14.1": {
+  "uk": "ok",
+  "why": "Event, seasonal or post-procedure comfort facial with cosmetic products; not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "14.2": {
+  "uk": "ok",
+  "why": "Event, seasonal or post-procedure comfort facial with cosmetic products; not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "14.3": {
+  "uk": "licence",
+  "why": "Express pre-event facial with optional LED: green tier when LED is used.",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "medium"
+ },
+ "14.4": {
+  "uk": "ok",
+  "why": "Event, seasonal or post-procedure comfort facial with cosmetic products; not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "14.5": {
+  "uk": "ok",
+  "why": "Event, seasonal or post-procedure comfort facial with cosmetic products; not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "14.6": {
+  "uk": "ok",
+  "why": "Teen pre-prom glow facial.",
+  "note": "Under-18 client: keep peels and LED out (proposed 18+ for licensed procedures).",
+  "confidence": "medium"
+ },
+ "14.7": {
+  "uk": "ok",
+  "why": "Event, seasonal or post-procedure comfort facial with cosmetic products; not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "14.8": {
+  "uk": "ok",
+  "why": "Event, seasonal or post-procedure comfort facial with cosmetic products; not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "14.9": {
+  "uk": "licence",
+  "why": "After-summer reset includes an acid step: superficial peel (green tier).",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "medium"
+ },
+ "14.10": {
+  "uk": "ok",
+  "why": "Event, seasonal or post-procedure comfort facial with cosmetic products; not on any proposed licensing list.",
+  "confidence": "high"
+ },
+ "14.11": {
+  "uk": "ok",
+  "why": "Comfort care after a medical procedure, or warning-sign referral.",
+  "note": "Aftercare or referral only; the medical procedure itself is outside a beauty therapist's scope.",
+  "confidence": "high"
+ },
+ "14.12": {
+  "uk": "ok",
+  "why": "Comfort care after a medical procedure, or warning-sign referral.",
+  "note": "Aftercare or referral only; the medical procedure itself is outside a beauty therapist's scope.",
+  "confidence": "high"
+ },
+ "14.13": {
+  "uk": "ok",
+  "why": "Comfort care after a medical procedure, or warning-sign referral.",
+  "note": "Aftercare or referral only; the medical procedure itself is outside a beauty therapist's scope.",
+  "confidence": "high"
+ },
+ "14.14": {
+  "uk": "ok",
+  "why": "Comfort care after a medical procedure, or warning-sign referral.",
+  "note": "Aftercare or referral only; the medical procedure itself is outside a beauty therapist's scope.",
+  "confidence": "high"
+ },
+ "14.15": {
+  "uk": "ok",
+  "why": "Gentle lymphatic drainage after facial surgery, with the surgeon's clearance.",
+  "note": "Aftercare or referral only; the medical procedure itself is outside a beauty therapist's scope.",
+  "confidence": "medium"
+ },
+ "14.16": {
+  "uk": "ok",
+  "why": "Comfort care after a medical procedure, or warning-sign referral.",
+  "note": "Aftercare or referral only; the medical procedure itself is outside a beauty therapist's scope.",
+  "confidence": "high"
+ },
+ "14.17": {
+  "uk": "ok",
+  "why": "Comfort care after a medical procedure, or warning-sign referral.",
+  "note": "Aftercare or referral only; the medical procedure itself is outside a beauty therapist's scope.",
+  "confidence": "high"
+ },
+ "15.1": {
+  "uk": "ok",
+  "why": "Waxing/sugaring; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "15.2": {
+  "uk": "ok",
+  "why": "Waxing/sugaring; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "15.3": {
+  "uk": "ok",
+  "why": "Waxing/sugaring; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "15.4": {
+  "uk": "ok",
+  "why": "Waxing/sugaring; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "15.5": {
+  "uk": "ok",
+  "why": "Waxing/sugaring; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "15.6": {
+  "uk": "ok",
+  "why": "Waxing/sugaring; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "15.7": {
+  "uk": "ok",
+  "why": "Waxing/sugaring; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "15.8": {
+  "uk": "ok",
+  "why": "Waxing/sugaring; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "15.9": {
+  "uk": "ok",
+  "why": "Waxing/sugaring; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "15.10": {
+  "uk": "ok",
+  "why": "Waxing/sugaring; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "15.11": {
+  "uk": "ok",
+  "why": "Waxing/sugaring; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "15.12": {
+  "uk": "ok",
+  "why": "Waxing/sugaring; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "15.13": {
+  "uk": "ok",
+  "why": "Waxing/sugaring; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "15.14": {
+  "uk": "ok",
+  "why": "Waxing/sugaring; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "15.15": {
+  "uk": "ok",
+  "why": "Waxing/sugaring; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "15.16": {
+  "uk": "ok",
+  "why": "Waxing/sugaring; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "15.17": {
+  "uk": "ok",
+  "why": "Waxing/sugaring; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "15.18": {
+  "uk": "ok",
+  "why": "Waxing/sugaring; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "15.19": {
+  "uk": "ok",
+  "why": "Waxing/sugaring; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "15.20": {
+  "uk": "ok",
+  "why": "Waxing/sugaring; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "15.21": {
+  "uk": "ok",
+  "why": "Waxing/sugaring; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "15.22": {
+  "uk": "ok",
+  "why": "Waxing/sugaring; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "15.23": {
+  "uk": "ok",
+  "why": "First wax for a teenager; outside the licensing scheme.",
+  "note": "Under-18 client: parental consent.",
+  "confidence": "high"
+ },
+ "15.24": {
+  "uk": "ok",
+  "why": "Waxing/sugaring; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "15.25": {
+  "uk": "ok",
+  "why": "Waxing/sugaring; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "15.26": {
+  "uk": "ok",
+  "why": "Waxing/sugaring; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "15.27": {
+  "uk": "ok",
+  "why": "Waxing/sugaring; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "15.28": {
+  "uk": "ok",
+  "why": "Waxing/sugaring; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "15.29": {
+  "uk": "ok",
+  "why": "Waxing/sugaring; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "15.30": {
+  "uk": "ok",
+  "why": "Waxing/sugaring; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "15.31": {
+  "uk": "ok",
+  "why": "Waxing/sugaring; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "15.32": {
+  "uk": "ok",
+  "why": "Waxing/sugaring; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "15.33": {
+  "uk": "ok",
+  "why": "Waxing/sugaring; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "15.34": {
+  "uk": "ok",
+  "why": "Waxing/sugaring; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "15.35": {
+  "uk": "ok",
+  "why": "Waxing/sugaring; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "15.36": {
+  "uk": "licence",
+  "why": "Mandelic/salicylic peel for ingrown hairs: superficial chemical peel (green tier).",
+  "note": "If a salicylic (BHA) product is used: GB/EU cosmetics cap salicylic acid at 2% in face products (Annex III entry 98); a 20-30% BHA peel is not a compliant cosmetic. Use only products whose UK safety report covers professional use, or swap to a non-BHA acid. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "low"
+ },
+ "15.37": {
+  "uk": "ok",
+  "why": "Waxing/sugaring; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "15.38": {
+  "uk": "ok",
+  "why": "Waxing/sugaring; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "15.39": {
+  "uk": "ok",
+  "why": "Waxing/sugaring; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "16.1": {
+  "uk": "ok",
+  "why": "Brow shaping, threading, tint or lamination; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "16.2": {
+  "uk": "ok",
+  "why": "Brow shaping, threading, tint or lamination; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "16.3": {
+  "uk": "ok",
+  "why": "Brow shaping, threading, tint or lamination; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "16.4": {
+  "uk": "ok",
+  "why": "Brow shaping, threading, tint or lamination; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "16.5": {
+  "uk": "ok",
+  "why": "Brow shaping, threading, tint or lamination; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "16.6": {
+  "uk": "ok",
+  "why": "Brow shaping, threading, tint or lamination; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "16.7": {
+  "uk": "ok",
+  "why": "Brow shaping, threading, tint or lamination; outside the proposed licensing scheme.",
+  "note": "Lash/brow tint: PPD (or toluene-2,5-diamine) max 2% after mixing and hydrogen peroxide max 2% in eyelash products, professional use only, not under 16, patch test first (EU Annex III 8b/12, mirrored in GB; verify current GB annex).",
+  "confidence": "high"
+ },
+ "16.8": {
+  "uk": "ok",
+  "why": "Brow henna; outside the licensing scheme.",
+  "note": "Only products sold for brow use; 'black henna' or any henna with PPD follows the tint limits. Lash/brow tint: PPD (or toluene-2,5-diamine) max 2% after mixing and hydrogen peroxide max 2% in eyelash products, professional use only, not under 16, patch test first (EU Annex III 8b/12, mirrored in GB; verify current GB annex).",
+  "confidence": "medium"
+ },
+ "16.9": {
+  "uk": "ok",
+  "why": "Brow shaping, threading, tint or lamination; outside the proposed licensing scheme.",
+  "note": "Lash/brow lift and lamination: hydrogen peroxide in eyelash products max 2%, professional use only; follow the product's UK label and patch test.",
+  "confidence": "high"
+ },
+ "16.10": {
+  "uk": "ok",
+  "why": "Brow lamination and tint in one visit; outside the licensing scheme.",
+  "note": "Lash/brow tint: PPD (or toluene-2,5-diamine) max 2% after mixing and hydrogen peroxide max 2% in eyelash products, professional use only, not under 16, patch test first (EU Annex III 8b/12, mirrored in GB; verify current GB annex). Lash/brow lift and lamination: hydrogen peroxide in eyelash products max 2%, professional use only; follow the product's UK label and patch test.",
+  "confidence": "high"
+ },
+ "16.11": {
+  "uk": "ok",
+  "why": "Brow shaping, threading, tint or lamination; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "16.12": {
+  "uk": "ok",
+  "why": "Brow shaping, threading, tint or lamination; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "16.13": {
+  "uk": "ok",
+  "why": "Brow shaping around existing permanent make-up; the micropigmentation itself is not done here.",
+  "confidence": "high"
+ },
+ "16.14": {
+  "uk": "ok",
+  "why": "Brow shaping, threading, tint or lamination; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "16.15": {
+  "uk": "ok",
+  "why": "Brow shaping, threading, tint or lamination; outside the proposed licensing scheme.",
+  "note": "Lash/brow tint: PPD (or toluene-2,5-diamine) max 2% after mixing and hydrogen peroxide max 2% in eyelash products, professional use only, not under 16, patch test first (EU Annex III 8b/12, mirrored in GB; verify current GB annex).",
+  "confidence": "high"
+ },
+ "16.16": {
+  "uk": "ok",
+  "why": "Brow shaping, threading, tint or lamination; outside the proposed licensing scheme.",
+  "note": "Lash/brow lift and lamination: hydrogen peroxide in eyelash products max 2%, professional use only; follow the product's UK label and patch test.",
+  "confidence": "high"
+ },
+ "16.17": {
+  "uk": "ok",
+  "why": "Brow shaping, threading, tint or lamination; outside the proposed licensing scheme.",
+  "note": "Lash/brow tint: PPD (or toluene-2,5-diamine) max 2% after mixing and hydrogen peroxide max 2% in eyelash products, professional use only, not under 16, patch test first (EU Annex III 8b/12, mirrored in GB; verify current GB annex).",
+  "confidence": "high"
+ },
+ "17.1": {
+  "uk": "ok",
+  "why": "Lash tint, lift or extensions; outside the proposed licensing scheme.",
+  "note": "Lash/brow tint: PPD (or toluene-2,5-diamine) max 2% after mixing and hydrogen peroxide max 2% in eyelash products, professional use only, not under 16, patch test first (EU Annex III 8b/12, mirrored in GB; verify current GB annex).",
+  "confidence": "high"
+ },
+ "17.2": {
+  "uk": "ok",
+  "why": "Lash tint, lift or extensions; outside the proposed licensing scheme.",
+  "note": "Lash/brow tint: PPD (or toluene-2,5-diamine) max 2% after mixing and hydrogen peroxide max 2% in eyelash products, professional use only, not under 16, patch test first (EU Annex III 8b/12, mirrored in GB; verify current GB annex).",
+  "confidence": "high"
+ },
+ "17.3": {
+  "uk": "ok",
+  "why": "Lash tint, lift or extensions; outside the proposed licensing scheme.",
+  "note": "Lash/brow lift and lamination: hydrogen peroxide in eyelash products max 2%, professional use only; follow the product's UK label and patch test.",
+  "confidence": "high"
+ },
+ "17.4": {
+  "uk": "ok",
+  "why": "Lash lift and tint; outside the licensing scheme.",
+  "note": "Lash/brow tint: PPD (or toluene-2,5-diamine) max 2% after mixing and hydrogen peroxide max 2% in eyelash products, professional use only, not under 16, patch test first (EU Annex III 8b/12, mirrored in GB; verify current GB annex). Lash/brow lift and lamination: hydrogen peroxide in eyelash products max 2%, professional use only; follow the product's UK label and patch test.",
+  "confidence": "high"
+ },
+ "17.5": {
+  "uk": "ok",
+  "why": "Lash tint, lift or extensions; outside the proposed licensing scheme.",
+  "note": "Lash/brow lift and lamination: hydrogen peroxide in eyelash products max 2%, professional use only; follow the product's UK label and patch test.",
+  "confidence": "high"
+ },
+ "17.6": {
+  "uk": "ok",
+  "why": "Lash tint, lift or extensions; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "17.7": {
+  "uk": "ok",
+  "why": "Lash tint, lift or extensions; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "17.8": {
+  "uk": "ok",
+  "why": "Lash tint, lift or extensions; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "17.9": {
+  "uk": "ok",
+  "why": "Lash tint, lift or extensions; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "17.10": {
+  "uk": "ok",
+  "why": "Lash tint, lift or extensions; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "17.11": {
+  "uk": "ok",
+  "why": "Lash tint, lift or extensions; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "17.12": {
+  "uk": "ok",
+  "why": "Lash tint, lift or extensions; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "17.13": {
+  "uk": "ok",
+  "why": "Lash tint, lift or extensions; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "17.14": {
+  "uk": "ok",
+  "why": "Lash tint, lift or extensions; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "17.15": {
+  "uk": "ok",
+  "why": "Lash tint, lift or extensions; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "17.16": {
+  "uk": "ok",
+  "why": "Lash tint, lift or extensions; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "18.1": {
+  "uk": "ok",
+  "why": "Manicure / nail care; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "18.2": {
+  "uk": "ok",
+  "why": "Manicure / nail care; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "18.3": {
+  "uk": "ok",
+  "why": "Manicure / nail care; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "18.4": {
+  "uk": "ok",
+  "why": "Manicure / nail care; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "18.5": {
+  "uk": "ok",
+  "why": "Manicure / nail care; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "18.6": {
+  "uk": "ok",
+  "why": "Manicure / nail care; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "18.7": {
+  "uk": "ok",
+  "why": "Manicure / nail care; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "18.8": {
+  "uk": "ok",
+  "why": "Manicure / nail care; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "18.9": {
+  "uk": "ok",
+  "why": "Manicure / nail care; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "18.10": {
+  "uk": "ok",
+  "why": "Manicure / nail care; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "18.11": {
+  "uk": "ok",
+  "why": "Manicure / nail care; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "18.12": {
+  "uk": "ok",
+  "why": "Manicure / nail care; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "18.13": {
+  "uk": "ok",
+  "why": "Manicure / nail care; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "18.14": {
+  "uk": "ok",
+  "why": "Manicure / nail care; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "18.15": {
+  "uk": "ok",
+  "why": "Manicure / nail care; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "18.16": {
+  "uk": "ok",
+  "why": "Manicure / nail care; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "18.17": {
+  "uk": "ok",
+  "why": "Manicure / nail care; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "18.18": {
+  "uk": "ok",
+  "why": "Manicure / nail care; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "18.19": {
+  "uk": "ok",
+  "why": "Manicure / nail care; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "18.20": {
+  "uk": "ok",
+  "why": "Manicure / nail care; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "18.21": {
+  "uk": "ok",
+  "why": "Manicure / nail care; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "18.22": {
+  "uk": "ok",
+  "why": "Manicure / nail care; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "18.23": {
+  "uk": "ok",
+  "why": "Manicure / nail care; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "18.24": {
+  "uk": "ok",
+  "why": "Manicure / nail care; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "18.25": {
+  "uk": "ok",
+  "why": "Manicure / nail care; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "19.1": {
+  "uk": "ok",
+  "why": "Nail enhancement or removal; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "19.2": {
+  "uk": "ok",
+  "why": "Nail enhancement or removal; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "19.3": {
+  "uk": "ok",
+  "why": "Nail enhancement or removal; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "19.4": {
+  "uk": "ok",
+  "why": "Nail enhancement or removal; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "19.5": {
+  "uk": "ok",
+  "why": "Nail enhancement or removal; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "19.6": {
+  "uk": "ok",
+  "why": "Nail enhancement or removal; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "19.7": {
+  "uk": "ok",
+  "why": "Nail enhancement or removal; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "19.8": {
+  "uk": "ok",
+  "why": "Nail enhancement or removal; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "19.9": {
+  "uk": "ok",
+  "why": "Nail enhancement or removal; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "19.10": {
+  "uk": "ok",
+  "why": "Nail enhancement or removal; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "19.11": {
+  "uk": "ok",
+  "why": "Nail enhancement or removal; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "19.12": {
+  "uk": "ok",
+  "why": "Nail enhancement or removal; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "19.13": {
+  "uk": "ok",
+  "why": "Nail enhancement or removal; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "19.14": {
+  "uk": "ok",
+  "why": "Nail enhancement or removal; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "19.15": {
+  "uk": "ok",
+  "why": "Nail enhancement or removal; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "19.16": {
+  "uk": "ok",
+  "why": "Nail enhancement or removal; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "19.17": {
+  "uk": "ok",
+  "why": "Nail enhancement or removal; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "19.18": {
+  "uk": "ok",
+  "why": "Nail enhancement or removal; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "19.19": {
+  "uk": "ok",
+  "why": "Nail enhancement or removal; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "19.20": {
+  "uk": "ok",
+  "why": "Nail enhancement or removal; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "19.21": {
+  "uk": "ok",
+  "why": "Nail enhancement or removal; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "19.22": {
+  "uk": "ok",
+  "why": "Nail enhancement or removal; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "19.23": {
+  "uk": "ok",
+  "why": "Nail enhancement or removal; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "19.24": {
+  "uk": "ok",
+  "why": "Nail enhancement or removal; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "19.25": {
+  "uk": "ok",
+  "why": "Nail enhancement or removal; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "19.26": {
+  "uk": "ok",
+  "why": "Nail enhancement or removal; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "19.27": {
+  "uk": "ok",
+  "why": "Nail enhancement or removal; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "20.1": {
+  "uk": "ok",
+  "why": "Cosmetic pedicure; outside the proposed licensing scheme (podiatry referrals kept).",
+  "confidence": "high"
+ },
+ "20.2": {
+  "uk": "ok",
+  "why": "Cosmetic pedicure; outside the proposed licensing scheme (podiatry referrals kept).",
+  "confidence": "high"
+ },
+ "20.3": {
+  "uk": "ok",
+  "why": "Cosmetic pedicure; outside the proposed licensing scheme (podiatry referrals kept).",
+  "confidence": "high"
+ },
+ "20.4": {
+  "uk": "ok",
+  "why": "Cosmetic pedicure; outside the proposed licensing scheme (podiatry referrals kept).",
+  "confidence": "high"
+ },
+ "20.5": {
+  "uk": "ok",
+  "why": "Cosmetic pedicure; outside the proposed licensing scheme (podiatry referrals kept).",
+  "confidence": "high"
+ },
+ "20.6": {
+  "uk": "ok",
+  "why": "Urea softening of callus; not a peel.",
+  "confidence": "medium"
+ },
+ "20.7": {
+  "uk": "licence",
+  "why": "Lactic acid peel/soak for the feet: likely counted as a superficial chemical peel (green tier).",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "low"
+ },
+ "20.8": {
+  "uk": "ok",
+  "why": "Cosmetic pedicure; outside the proposed licensing scheme (podiatry referrals kept).",
+  "confidence": "high"
+ },
+ "20.9": {
+  "uk": "ok",
+  "why": "Cosmetic pedicure; outside the proposed licensing scheme (podiatry referrals kept).",
+  "confidence": "high"
+ },
+ "20.10": {
+  "uk": "ok",
+  "why": "Cosmetic pedicure; outside the proposed licensing scheme (podiatry referrals kept).",
+  "confidence": "high"
+ },
+ "20.11": {
+  "uk": "ok",
+  "why": "Cosmetic pedicure; outside the proposed licensing scheme (podiatry referrals kept).",
+  "confidence": "high"
+ },
+ "20.12": {
+  "uk": "ok",
+  "why": "Cosmetic pedicure; outside the proposed licensing scheme (podiatry referrals kept).",
+  "confidence": "high"
+ },
+ "20.13": {
+  "uk": "ok",
+  "why": "Cosmetic pedicure; outside the proposed licensing scheme (podiatry referrals kept).",
+  "confidence": "high"
+ },
+ "20.14": {
+  "uk": "ok",
+  "why": "Cosmetic pedicure; outside the proposed licensing scheme (podiatry referrals kept).",
+  "confidence": "high"
+ },
+ "20.15": {
+  "uk": "ok",
+  "why": "Cosmetic pedicure; outside the proposed licensing scheme (podiatry referrals kept).",
+  "confidence": "high"
+ },
+ "20.16": {
+  "uk": "ok",
+  "why": "Cosmetic pedicure; outside the proposed licensing scheme (podiatry referrals kept).",
+  "confidence": "high"
+ },
+ "20.17": {
+  "uk": "ok",
+  "why": "Cosmetic pedicure; outside the proposed licensing scheme (podiatry referrals kept).",
+  "confidence": "high"
+ },
+ "20.18": {
+  "uk": "ok",
+  "why": "Cosmetic pedicure; outside the proposed licensing scheme (podiatry referrals kept).",
+  "confidence": "high"
+ },
+ "20.19": {
+  "uk": "ok",
+  "why": "Cosmetic pedicure; outside the proposed licensing scheme (podiatry referrals kept).",
+  "confidence": "high"
+ },
+ "21.1": {
+  "uk": "ok",
+  "why": "Body scrub, wrap or massage; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "21.2": {
+  "uk": "ok",
+  "why": "Body scrub, wrap or massage; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "21.3": {
+  "uk": "licence",
+  "why": "Enzyme or AHA body peel: superficial peel (green tier) when an acid is used.",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "medium"
+ },
+ "21.4": {
+  "uk": "ok",
+  "why": "Body scrub, wrap or massage; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "21.5": {
+  "uk": "ok",
+  "why": "Body scrub, wrap or massage; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "21.6": {
+  "uk": "ok",
+  "why": "Body scrub, wrap or massage; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "21.7": {
+  "uk": "ok",
+  "why": "Body scrub, wrap or massage; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "21.8": {
+  "uk": "ok",
+  "why": "Body scrub, wrap or massage; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "21.9": {
+  "uk": "ok",
+  "why": "Body scrub, wrap or massage; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "21.10": {
+  "uk": "ok",
+  "why": "Body scrub, wrap or massage; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "21.11": {
+  "uk": "ok",
+  "why": "Lymphatic drainage after plastic surgery, with the surgeon's clearance.",
+  "note": "Aftercare or referral only; the medical procedure itself is outside a beauty therapist's scope.",
+  "confidence": "medium"
+ },
+ "21.12": {
+  "uk": "licence",
+  "why": "Back facial with an optional AHA step: superficial peel (green tier) when used.",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "low"
+ },
+ "21.13": {
+  "uk": "ok",
+  "why": "Body scrub, wrap or massage; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "21.14": {
+  "uk": "licence",
+  "why": "Back and chest acid peel: superficial peel (green tier).",
+  "note": "If a salicylic (BHA) product is used: GB/EU cosmetics cap salicylic acid at 2% in face products (Annex III entry 98); a 20-30% BHA peel is not a compliant cosmetic. Use only products whose UK safety report covers professional use, or swap to a non-BHA acid. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "medium"
+ },
+ "21.15": {
+  "uk": "licence",
+  "why": "Lactic acid for keratosis pilaris: superficial peel (green tier).",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "low"
+ },
+ "21.16": {
+  "uk": "licence",
+  "why": "Acid smoothing for knees and elbows: superficial peel (green tier).",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "low"
+ },
+ "21.17": {
+  "uk": "licence",
+  "why": "Underarm acid peel: superficial peel (green tier).",
+  "note": "Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "low"
+ },
+ "21.18": {
+  "uk": "licence",
+  "why": "Scalp enzyme or BHA peel: superficial peel (green tier) when BHA is used.",
+  "note": "If a salicylic (BHA) product is used: GB/EU cosmetics cap salicylic acid at 2% in face products (Annex III entry 98); a 20-30% BHA peel is not a compliant cosmetic. Use only products whose UK safety report covers professional use, or swap to a non-BHA acid. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "low"
+ },
+ "21.19": {
+  "uk": "ok",
+  "why": "Body scrub, wrap or massage; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "21.20": {
+  "uk": "ok",
+  "why": "Body scrub, wrap or massage; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "21.21": {
+  "uk": "ok",
+  "why": "Body scrub, wrap or massage; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "21.22": {
+  "uk": "ok",
+  "why": "Body scrub, wrap or massage; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "22.1": {
+  "uk": "medical",
+  "why": "Body radiofrequency: amber tier (medical oversight) in England's proposed scheme.",
+  "note": "Not restricted today. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "confidence": "high"
+ },
+ "22.2": {
+  "uk": "ok",
+  "why": "Body device not named in the proposed lists.",
+  "confidence": "medium"
+ },
+ "22.3": {
+  "uk": "ok",
+  "why": "Body device not named in the proposed lists.",
+  "confidence": "medium"
+ },
+ "22.4": {
+  "uk": "medical",
+  "why": "Ultrasonic cavitation for body contouring: not named, but HIFU and cryolipolysis (fat-targeting) are amber; likely amber.",
+  "note": "Not restricted today. Never claim fat loss (ASA/CAP advertising rules).",
+  "confidence": "low"
+ },
+ "22.5": {
+  "uk": "ok",
+  "why": "EMS muscle toning; not named in the proposed lists.",
+  "note": "Do not claim fat loss or slimming (ASA/CAP).",
+  "confidence": "medium"
+ },
+ "22.6": {
+  "uk": "ok",
+  "why": "Body device not named in the proposed lists.",
+  "confidence": "medium"
+ },
+ "22.7": {
+  "uk": "ok",
+  "why": "Body device not named in the proposed lists.",
+  "confidence": "medium"
+ },
+ "22.8": {
+  "uk": "ok",
+  "why": "Body microdermabrasion; not named in the proposed lists.",
+  "confidence": "medium"
+ },
+ "23.1": {
+  "uk": "ok",
+  "why": "Spray or self tan; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "23.2": {
+  "uk": "ok",
+  "why": "Spray or self tan; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "23.3": {
+  "uk": "ok",
+  "why": "Spray or self tan; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "23.4": {
+  "uk": "ok",
+  "why": "Spray or self tan; outside the proposed licensing scheme.",
+  "confidence": "high"
+ },
+ "24.1": {
+  "uk": "ok",
+  "why": "Home-care plan and product advice; no procedure performed.",
+  "confidence": "high"
+ },
+ "24.2": {
+  "uk": "ok",
+  "why": "Home acne plan; product advice only.",
+  "note": "If a salicylic (BHA) product is used: GB/EU cosmetics cap salicylic acid at 2% in face products (Annex III entry 98); a 20-30% BHA peel is not a compliant cosmetic. Use only products whose UK safety report covers professional use, or swap to a non-BHA acid.",
+  "confidence": "high"
+ },
+ "24.3": {
+  "uk": "ok",
+  "why": "Home-care plan and product advice; no procedure performed.",
+  "confidence": "high"
+ },
+ "24.4": {
+  "uk": "ok",
+  "why": "Home pigmentation plan; product advice only.",
+  "note": "No hydroquinone in any skin product (cosmetics: artificial nail systems only); prescription-strength skincare (vitamin A acid, hydroquinone) is amber tier.",
+  "confidence": "high"
+ },
+ "24.5": {
+  "uk": "ok",
+  "why": "Home anti-ageing plan and retinol introduction; product advice only.",
+  "note": "Retinol/retinyl esters: EU cap 0.3% retinol equivalent in face products (Reg. 2024/996, applies in Northern Ireland); GB adoption not verified. Retinoic acid (tretinoin) is prescription-only.",
+  "confidence": "high"
+ },
+ "24.6": {
+  "uk": "ok",
+  "why": "Home-care plan and product advice; no procedure performed.",
+  "confidence": "high"
+ },
+ "24.7": {
+  "uk": "ok",
+  "why": "Home-care plan and product advice; no procedure performed.",
+  "confidence": "high"
+ },
+ "24.8": {
+  "uk": "ok",
+  "why": "Home-care plan and product advice; no procedure performed.",
+  "confidence": "high"
+ },
+ "24.9": {
+  "uk": "ok",
+  "why": "Teaching the client to use her own home LED/microcurrent devices; no salon procedure.",
+  "confidence": "medium"
+ },
+ "24.10": {
+  "uk": "ok",
+  "why": "Home-care plan and product advice; no procedure performed.",
+  "confidence": "high"
+ },
+ "24.11": {
+  "uk": "ok",
+  "why": "Home-care plan and product advice; no procedure performed.",
+  "confidence": "high"
+ },
+ "24.12": {
+  "uk": "ok",
+  "why": "Home-care plan and product advice; no procedure performed.",
+  "confidence": "high"
+ },
+ "25.1": {
+  "uk": "ok",
+  "why": "Business, hygiene or safety procedure; not a treatment.",
+  "confidence": "high"
+ },
+ "25.2": {
+  "uk": "ok",
+  "why": "Business, hygiene or safety procedure; not a treatment.",
+  "confidence": "high"
+ },
+ "25.3": {
+  "uk": "ok",
+  "why": "Business, hygiene or safety procedure; not a treatment.",
+  "confidence": "high"
+ },
+ "25.4": {
+  "uk": "ok",
+  "why": "Business, hygiene or safety procedure; not a treatment.",
+  "confidence": "high"
+ },
+ "25.5": {
+  "uk": "ok",
+  "why": "Business, hygiene or safety procedure; not a treatment.",
+  "confidence": "high"
+ },
+ "25.6": {
+  "uk": "ok",
+  "why": "Business, hygiene or safety procedure; not a treatment.",
+  "confidence": "high"
+ },
+ "25.7": {
+  "uk": "ok",
+  "why": "Business, hygiene or safety procedure; not a treatment.",
+  "confidence": "high"
+ },
+ "25.8": {
+  "uk": "ok",
+  "why": "Device registration check (Israeli AMAR register).",
+  "note": "Israel-specific content (registration/licensing); replace with UK equivalents in the UK edition (local authority registration, MHRA/UKCA device rules).",
+  "confidence": "high"
+ },
+ "25.9": {
+  "uk": "ok",
+  "why": "Product registration, storage and no self-compounding.",
+  "note": "UK: products must have a UK Responsible Person and be notified on SCPN; No hydroquinone in any skin product (cosmetics: artificial nail systems only); prescription-strength skincare (vitamin A acid, hydroquinone) is amber tier.",
+  "confidence": "high"
+ },
+ "25.10": {
+  "uk": "ok",
+  "why": "Informed consent and treatment records.",
+  "note": "UK GDPR: explicit consent for health data, privacy notice and retention period (see research/international.md section 5).",
+  "confidence": "high"
+ },
+ "25.11": {
+  "uk": "ok",
+  "why": "Parental consent for minors.",
+  "note": "UK: proposed 18+ for licensed procedures (green/amber) and an offence for high-risk procedures on under-18s; rewrite for the UK edition.",
+  "confidence": "high"
+ },
+ "25.12": {
+  "uk": "ok",
+  "why": "Professional liability insurance.",
+  "note": "UK: insurers will expect the licence once the scheme starts for green/amber procedures.",
+  "confidence": "high"
+ },
+ "25.13": {
+  "uk": "ok",
+  "why": "Israeli business licence 1.4a checklist.",
+  "note": "Israel-specific content (registration/licensing); replace with UK equivalents in the UK edition (local authority registration, MHRA/UKCA device rules).",
+  "confidence": "high"
+ },
+ "25.14": {
+  "uk": "ok",
+  "why": "Business, hygiene or safety procedure; not a treatment.",
+  "confidence": "high"
+ },
+ "25.15": {
+  "uk": "ok",
+  "why": "Advertising: words not to use.",
+  "note": "UK: replace Israeli rules with ASA/CAP code guidance for cosmetic interventions.",
+  "confidence": "high"
+ },
+ "25.16": {
+  "uk": "ok",
+  "why": "Business, hygiene or safety procedure; not a treatment.",
+  "confidence": "high"
+ },
+ "25.17": {
+  "uk": "ok",
+  "why": "Business, hygiene or safety procedure; not a treatment.",
+  "confidence": "high"
+ },
+ "25.18": {
+  "uk": "ok",
+  "why": "Business, hygiene or safety procedure; not a treatment.",
+  "confidence": "high"
+ }
+}
