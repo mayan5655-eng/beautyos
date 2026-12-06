@@ -13,7 +13,14 @@ const esc = (s) => clean(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const short = (s) => esc(clean(s).split(/[:(]/)[0].trim());
 const img = (f) => `data:image/jpeg;base64,${readFileSync(path.join(DIR, 'images', f)).toString('base64')}`;
 // a chapter picture where one exists; otherwise the protocol's first drawing
-const PHOTO = { 3: 'facial-cleanse.jpg', 4: 'facial-mask.jpg', 5: 'facial-moisturize.jpg', 13: 'facial-moisturize.jpg', 14: 'facial-remove.jpg' };
+const PHOTO = {
+  3: 'facial-cleanse.jpg', 4: 'facial-mask.jpg', 5: 'facial-moisturize.jpg', 13: 'facial-moisturize.jpg', 14: 'facial-remove.jpg',
+  15: 'ch-waxing.jpg', 16: 'ch-brows.jpg', 17: 'ch-lashes.jpg', 18: 'hands-cuticle.jpg', 19: 'hands-gel.jpg', 20: 'feet-basin.jpg',
+  21: 'ch-body-scrub.jpg', 22: 'ch-body-device.jpg', 23: 'spray-tan.jpg', 24: 'ch-homecare.jpg', 25: 'ch-hygiene.jpg',
+};
+// a closer match inside a chapter, by protocol title
+const PHOTO_BY_TITLE = [[[18, 19], /שיוף|פצירה|צורת/, 'hands-file.jpg'], [[20], /גזיר/, 'feet-clip.jpg']];
+const photoFor = (p) => PHOTO_BY_TITLE.find(([ch, re]) => ch.includes(p.chapter) && re.test(p.title))?.[2] ?? PHOTO[p.chapter];
 const I = {
   'זמן': '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
   'עומק': '<path d="M3 8h18M3 12h18M3 16h18"/><path d="M12 4v16" stroke-dasharray="2 2"/>',
@@ -25,7 +32,8 @@ const LOGO = `data:image/png;base64,${readFileSync(path.join(DIR, 'images', 'log
 const card = (p) => {
   const G = Object.fromEntries(p.glance);
   const ill = illFor(p).find(Boolean);
-  const pic = PHOTO[p.chapter] ? `<img src="${img(PHOTO[p.chapter])}" alt="">` : ill ? readFileSync(path.join(DIR, 'illustrations', ill), 'utf8') : '';
+  const ph = photoFor(p);
+  const pic = ph ? `<img src="${img(ph)}" alt="">` : ill ? readFileSync(path.join(DIR, 'illustrations', ill), 'utf8') : '';
   const facts = ['זמן', 'עומק', 'תדירות', 'הריון והנקה'].map((k) => `<div>${icon(k)}<p><small>${k}</small>${esc(G[k])}</p></div>`).join('');
   const route = p.steps.map((s, i) => `<li><i>${i + 1}</i><span>${esc(s.title)}</span></li>`).join('');
   const yes = p.suits.slice(0, 3).map((x) => `<li>${short(x)}</li>`).join('');
@@ -46,8 +54,8 @@ const P = ids.map((id) => JSON.parse(readFileSync(path.join(DIR, 'protocols', fi
 const font = `file://${path.resolve(DIR, '../../public/design-fonts/Heebo.ttf')}`;
 writeFileSync(path.join(OUT, 'cards.html'), `<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><style>
 @font-face{font-family:Heebo;src:url(${font});font-weight:100 900}*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Heebo,sans-serif;background:#ECE7DC;color:#1F3A30;padding:20px;display:flex;gap:24px;align-items:flex-start}
-.card{width:440px;background:#FBF8F1;border-radius:22px;padding:16px 18px 12px;box-shadow:0 10px 30px rgba(31,58,48,.16);border:1px solid #E7DFD0}
+body{font-family:Heebo,sans-serif;background:#ECE7DC;color:#1F3A30;padding:20px;display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start}
+.card{flex:none;width:440px;background:#FBF8F1;border-radius:22px;padding:16px 18px 12px;box-shadow:0 10px 30px rgba(31,58,48,.16);border:1px solid #E7DFD0}
 header{display:flex;justify-content:space-between;align-items:center}.logo{height:30px}.num{background:#E9A9A1;color:#1F3A30;font-weight:800;border-radius:999px;padding:3px 12px;font-size:15px}
 h1{font-size:24px;line-height:1.2;margin:8px 0 2px}.ch{font-size:11.5px;color:#6b7f76;margin-bottom:10px}
 h2{font-size:12px;letter-spacing:.04em;color:#6b7f76;font-weight:700;margin:0 0 5px}
