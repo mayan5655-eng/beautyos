@@ -8,6 +8,7 @@ import { readFileSync, writeFileSync, readdirSync, mkdirSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 // training videos by protocol number (videos.json); nothing is shown for a protocol without one
+import { illFor } from './illmap.mjs';
 const VIDEOS = JSON.parse(readFileSync(path.join(path.dirname(fileURLToPath(import.meta.url)), 'videos.json'), 'utf8')).videos || {};
 
 const DIR = path.dirname(fileURLToPath(import.meta.url));
@@ -71,8 +72,9 @@ function validate(p) {
 function page(p) { return wrap(p.title, pageBody(p)); }
 const wrap = (title, body) => `<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${title}</title><style>${css}</style></head><body>${body}</body></html>`;
 function pageBody(p) {
+  const IL = illFor(p);
   const steps = p.steps.map((s, i) => {
-    const art = (s.illustration ? ill(s.illustration) : '') + (s.photo ? photo(...s.photo) : '');
+    const art = (IL[i] ? `<figure class="sill">${ill(IL[i])}</figure>` : '') + (s.photo ? photo(...s.photo) : '');
     const v = VIDEOS[p.number]?.steps?.[i + 1];
     return `<div class="step"><span class="n">${i + 1}</span><div><h3>${s.title}</h3><p>${t(s.text)}</p>${art}${v ? `<a class="vid" href="${v}">צפייה בסרטון של השלב</a>` : ''}${why(s.why)}</div></div>`;
   }).join('');

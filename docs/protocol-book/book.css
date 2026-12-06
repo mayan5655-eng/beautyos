@@ -81,3 +81,4 @@ figure.anat{margin:0 0 14px}.pins{position:relative;border-radius:18px;overflow:
 
 /* training video link (videos.json) */
 .vid{display:inline-block;margin:6px 0;background:#1F3A30;color:#fff;border-radius:999px;padding:6px 14px;font-weight:700;text-decoration:none}
+.sill{margin:10px 0 4px;max-width:420px}

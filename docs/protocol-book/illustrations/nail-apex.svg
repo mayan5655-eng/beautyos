@@ -1,0 +1,8 @@
+<svg viewBox="0 0 340 220" font-family="Heebo,sans-serif" font-size="12" fill="#1F3A30"><defs><marker id="xa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1F3A30"/></marker></defs>
+<path d="M10 120 L230 120 L230 160 L10 160Z" fill="#F6E3DA" stroke="#2B4A3E" stroke-width="1.2"/>
+<path d="M40 120 C90 94 170 92 230 106 L320 110 L320 116 L230 116 L40 120Z" fill="#FBEDE9" stroke="#2B4A3E" stroke-width="1.4"/>
+<g stroke="#1F3A30" stroke-width="1" fill="none" marker-end="url(#xa)"><path d="M130 50 L130 96"/><path d="M50 70 L52 114"/><path d="M300 70 L300 108"/></g>
+<g direction="rtl" text-anchor="middle"><text x="130" y="44">השיא: באזור שבו הציפורן מתכופפת</text><text x="50" y="64">דק ליד העור</text><text x="300" y="64">דק בקצה</text></g>
+<path d="M40 200 L230 196 L320 196" stroke="#C0574B" stroke-width="1.4" fill="none" stroke-dasharray="4 3"/>
+<text x="180" y="186" text-anchor="middle" direction="rtl" fill="#8a3a31">ציפורן שטוחה בלי שיא נשברת באזור הלחץ</text>
+</svg>

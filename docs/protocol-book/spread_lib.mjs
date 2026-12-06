@@ -19,6 +19,7 @@ export const IMG = `file://${path.join(DIR, 'images')}/`;
 export const FONT = `file://${path.resolve(DIR, '../../public/design-fonts/Heebo.ttf')}`;
 
 // training videos (videos.json): QR code in the printed book, nothing shown when a protocol has no video
+import { illFor, illSvg } from './illmap.mjs';
 export const VIDEOS = J('videos.json').videos || {};
 const QR = createRequire(import.meta.url)('qrcode');
 export const qrSvg = (url) => { const m = QR.create(url, { errorCorrectionLevel: 'M' }).modules; let d = '';
@@ -91,10 +92,11 @@ ${box('<i class="ic ok">✓</i>אחרי הטיפול, ללקוחה', ul(p.after.
 <figure>${plate(muscleFig, { imgW: 470, gap: 27, size: 17 })}<figcaption>שרירי ההבעה. ${muscles.imageNote} פירוט מלא: סעיף 1.5.</figcaption></figure>
 <figure>${plate(skin, { imgW: 500, gap: 27, size: 17 })}<figcaption>${skin.note}</figcaption></figure>`;
 
+  const IL = [18, 19, 20].includes(p.chapter) ? illFor(p) : []; // other chapters keep their spreads as they were
   const step = (s, i) => `<div class="st ${s.photo ? 'hasph' : ''} ${i % 2 ? 'pk' : 'sg'}">
 ${s.photo ? `<img src="${IMG}${s.photo[0]}" alt="${esc(s.photo[1])}">` : ''}
 <div class="sc"><h4><span class="n">${i + 1}</span>${s.title}</h4><p>${t(s.text)}</p>
-${s.check ? `<p class="ck"><i class="ic ok">✓</i><b>בודקים:</b> ${t(s.check)}</p>` : ''}${s.stop ? `<p class="sp"><i class="ic no">✕</i><b>עוצרים אם:</b> ${t(s.stop)}</p>` : ''}${VIDEOS[p.number]?.steps?.[i + 1] ? videoBox(VIDEOS[p.number].steps[i + 1], 'סרטון לשלב הזה') : ''}</div></div>`;
+${s.check ? `<p class="ck"><i class="ic ok">✓</i><b>בודקים:</b> ${t(s.check)}</p>` : ''}${s.stop ? `<p class="sp"><i class="ic no">✕</i><b>עוצרים אם:</b> ${t(s.stop)}</p>` : ''}${IL[i] ? `<figure class="sill">${illSvg(IL[i])}</figure>` : ''}${VIDEOS[p.number]?.steps?.[i + 1] ? videoBox(VIDEOS[p.number].steps[i + 1], 'סרטון לשלב הזה') : ''}</div></div>`;
 
   const LV = { s: 'מחמיר', m: 'רגיל', r: 'פחות מחמיר' };
   const adj = `<table class="adj"><tr><th></th>${['s', 'm', 'r'].map((k) => `<th class="${k}">${LV[k]}</th>`).join('')}</tr>${p.adjust.rows.map(([a, ...v]) => `<tr><td class="p">${t(a)}</td>${v.map((x, i) => `<td class="${'smr'[i]}">${t(x)}</td>`).join('')}</tr>`).join('')}</table>`;
@@ -140,7 +142,7 @@ ul{padding-inline-start:4.5mm}li{margin-bottom:.6mm}.no li::marker{color:#C0574B
 h2.ph{font-size:13pt;font-weight:800;border-inline-start:4px solid var(--p);padding-inline-start:3mm}
 figure{background:#fff;border-radius:4mm;padding:2mm 2mm 2.5mm}figure svg{display:block;width:100%;height:auto;font-family:Heebo}
 figcaption{font-size:8.3pt;color:#3d5449;padding:0 3mm;line-height:1.4}
-.st{display:flex;gap:3mm;border-radius:4mm;padding:2.6mm 3mm;align-items:flex-start}.st.sg{background:var(--ss)}.st.pk{background:var(--pp)}
+figure.sill{margin:2mm 0 0;background:#fff;padding:2mm;width:fit-content;margin-inline-start:auto;margin-inline-end:auto}figure.sill svg{width:auto;height:44mm;max-width:100%}.st{display:flex;gap:3mm;border-radius:4mm;padding:2.6mm 3mm;align-items:flex-start}.st.sg{background:var(--ss)}.st.pk{background:var(--pp)}
 .st img{width:31mm;height:34mm;object-fit:cover;border-radius:3mm;flex:none}
 .sc{flex:1}.sc h4{font-size:10.2pt;font-weight:800;display:flex;gap:2mm;align-items:center;margin-bottom:.6mm}
 .n{width:5.6mm;height:5.6mm;border-radius:50%;background:var(--g);color:#fff;font-size:8pt;display:grid;place-items:center;flex:none}
