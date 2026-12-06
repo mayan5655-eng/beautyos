@@ -46,8 +46,8 @@ Possible second product: our own ingredient atlas in the book's spread style, fr
 
 ## Their closing block (screenshot 2)
 - Hero line built on the client's question ("can I combine this with what I use at home?") + one-line contents.
-- 7-day money-back guarantee (we chose no cancellation with the s.14C(d)(3) exemption; a guarantee is a choice
-  she can still make as a marketing decision, flag it to her, do not decide for her).
+- 7-day money-back guarantee (we chose no cancellation with the s.14C(d) exemption; owner decision Dec 2026: no
+  guarantee of any kind, see "Sales page and terms" below).
 - "Secure payment, download link right after payment".
 - Footer: study material, not a substitute for diagnosis or medical treatment; work within the scope of the
   profession; refer to a dermatologist; independent product not tied to any brand; not exam prep; personal
@@ -96,8 +96,8 @@ What we took, in our own words and from our own content (built):
 For the sales page (later):
 - Part cards with page counts and a "see all" list; a fan of 3 real sample pages per section.
 - "Works with the products you already have": we name product categories, never brands. True for us too.
-- A guarantee framed around use ("try it with your next client") reads better than a plain refund line.
-  Length and terms are an owner and lawyer decision (see LAWYER-QUESTIONS 22).
+- Their use-framed guarantee ("try it with your next client"): not for us. Owner decision Dec 2026: no guarantee
+  (see "Sales page and terms" below and LAWYER-QUESTIONS 22).
 - Do NOT copy "total value $238" unless each bonus is really sold separately at that price (see 17).
 
 ## Web edition for phones (built, not published, Dec 2026)
@@ -143,3 +143,34 @@ printable cards, phone edition, step videos.
 - Optional: 3 payments without interest if the payment provider supports it at no extra cost (check fees first).
 - Launch date: after the lawyer's answers, video hosting and the sales page. Suggested: launch Sunday 3.1.2027,
   launch price ends Sunday 17.1.2027 at 23:59.
+
+## Sales page and terms: legal working answers (Dec 2026)
+From the owner's pasted answers (AI-assisted research, not a signed legal opinion; see LAWYER-QUESTIONS.md,
+"Answers received"). What the sales page and terms must say:
+- No cancellation, no guarantee (owner decision Dec 2026: no satisfaction or refund guarantee of any kind). Before
+  payment, clearly and next to the pay button, say that this is a digital file delivered immediately, and that once
+  downloaded it cannot be cancelled or refunded under the Consumer Protection Law s.14C(d) (the "information"
+  exception), except a technical fault we cannot fix. Suggested Hebrew: "מוצר דיגיטלי שנשלח מיד לאחר התשלום.
+  לפי סעיף 14ג(ד) לחוק הגנת הצרכן, לאחר הורדת הקובץ אין ביטול עסקה והחזר כספי, למעט תקלה טכנית שלא נצליח לתקן."
+  The exemption only holds with this disclosure before payment. Do not write a guarantee anywhere on the page.
+- Written deal document (s.14C(b)): after payment the buyer gets, by email, a document with the deal details and
+  terms: seller details, what was bought, price paid, the no-cancellation term above, the licence terms below.
+- If a cancellation right ever applies (for example a future course sold as a service), the cancellation fee cap is
+  5% of the price or 100 ILS, whichever is lower.
+- Prices: the "regular price" must be a price we really charge. Launch price with an exact end date and time
+  (for example "מחיר השקה עד יום ראשון 17.1.2027 בשעה 23:59"), and after that the regular price is really charged.
+  No countdown that restarts, no crossed-out price never charged.
+- Bonuses created only for the book: write "בונוס בלעדי לרוכשות הספר", with no money value and no "total value" stack.
+- Web edition: "גישה לגרסת הטלפון ל-12 חודשים לפחות מיום הרכישה, לשימוש אישי בלבד". The terms forbid passing on
+  or publishing the access code, screen recording, copying and distribution. One shared code for all buyers is a
+  practical and legal weakness (a leak cannot be revoked for one buyer); personal codes or email-linked login are
+  better before launch.
+- Product guide (if published): name products factually by the maker's published data; never "approved by" or
+  "officially recommended by" a maker; no logos. Disclaimer: the choices rest on makers' published data and the
+  author's judgement, are not a medical recommendation or a maker's approval, and the cosmetician checks suitability
+  and the current instructions. Any commission, discount or free product is disclosed clearly next to the item it
+  relates to.
+- Book disclaimer on the page footer: theoretical information only, not a substitute for accredited practical
+  training, medical guidance or legal advice; the practising cosmetician is responsible for treatment choice,
+  suitability, approved equipment and safe performance; results vary, no promised result (full text: DISCLAIMER-HE.md).
+- AI images: check the image tool's commercial-use terms; no imitation of identifiable people or brands.

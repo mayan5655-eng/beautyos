@@ -71,3 +71,72 @@ Collected while building the book. Add to the owner's "שאלות לעורכת �
 26. Blood spill: not a legal question. 10 minutes satisfies a 2-minute minimum too, so keep 10.
 27. Minors: under the Legal Capacity Law a minor's acts need the guardian's consent; written consent under 18 is the
     safe practice. A parent present under 16 and 16 as the age for nail enhancements are business policy, not law.
+
+## Answers received (Dec 2026, pasted by the owner; AI-assisted research, not a signed legal opinion)
+The owner's answers were numbered 1 to 14; mapped by content to our numbering below. Treat as working answers.
+
+- **Q1 (owner 1), cancellation.** A digital file delivered immediately is likely within the s.14C(d) exceptions
+  ("information" as defined in the Computers Law), but only with clear disclosure before payment. Give the buyer a
+  written document with the deal details and terms (s.14C(b)). If a cancellation right does apply, the fee cap is 5%
+  or 100 ILS, whichever is lower. Applied: MARKETING.md "Sales page and terms".
+- **Q22 (owner 2), guarantee.** The answer offered an optional 7 to 14 day goodwill guarantee (book not matching
+  its description, request by email or WhatsApp, refund less clearing fees, one per buyer, void on suspected
+  copying). **Owner decision (Dec 2026): no satisfaction or refund guarantee at all.** The sales page says clearly
+  before payment that a downloaded digital file cannot be cancelled or refunded under s.14C(d), except a technical
+  fault we cannot fix. Recorded in MARKETING.md.
+- **Q17 (owner 3), prices.** "Regular price" must be a price really charged. Launch price with an exact end date and
+  time. Bonuses made only for the book: "בונוס בלעדי לרוכשות הספר", no money value. Applied: MARKETING.md.
+- **Q24 (owner 4), web edition.** "At least 12 months from purchase, personal use only"; forbid passing on or
+  publishing the code, screen recording, copying and distribution. One shared code for all buyers is a practical and
+  legal weakness (leaks, cannot revoke one user); personal codes or email-linked login are better. Applied:
+  MARKETING.md. The code mechanism itself (gen_web.mjs) is not changed here.
+- **Q5 (owner 5), disclaimer.** Theoretical information only, not a substitute for accredited practical training,
+  medical guidance or legal/regulatory advice; the practising cosmetician fully bears treatment choice, suitability
+  checks (contraindications, history), approved equipment and materials and safe performance; results vary, no
+  promised result. A disclaimer is not full immunity. Applied: foundations 1.1 and DISCLAIMER-HE.md (needs wiring
+  into the "על הספר הזה" page in build_book.mjs).
+- **Q4 (owner 6), grey-zone treatments.** State that the information is for theoretical familiarity; scope and
+  regulation in Israel may change or be interpreted by authorities and professional bodies; each reader checks the
+  law, authority guidance, her insurance policy and her accredited training. Applied: one shared sentence in every
+  chapter 11 protocol (prerequisites list) and in 22.1, 22.4, 22.5 (the "what" note).
+- **Q28 (owner 7), product guide.** Naming products factually by maker data is generally OK; never "approved" or
+  "officially recommended" by a maker; no logos; disclaimer that choices rest on makers' published data and the
+  author's judgement, not a medical recommendation or maker approval; disclose any commission, discount or free
+  product next to the item. Applied: MARKETING.md.
+- **Q11 (owner 8), AI images.** Fully AI images may lack full copyright protection; check the tool's commercial-use
+  terms; do not imitate identifiable people or brands.
+- **Q19 (owner 9), records.** No single statutory retention period for a cosmetician: data minimisation and purpose
+  (keep while needed for treatment, follow-up or defending a claim, then delete or anonymise). Health data is
+  sensitive; identifiable photos are personal data. Privacy Protection Law Amendment 13 (in force August 2025) and
+  the Data Security Regulations: storage per security level, need-to-know access, strong passwords and suitable
+  authentication, no sensitive data on a personal phone or uncontrolled app, inform clients at collection. Applied:
+  25.10 and 1.21 (the "keep client files five years too" advice removed).
+- **Q20 (owner 10), adverse reactions.** No routine general duty to report every reaction to the Ministry of Health.
+  On a suspected safety defect, a counterfeit or unapproved product or a serious unusual event: tell the
+  manufacturer or importer and the Ministry of Health or the relevant supervising unit, and document. Applied: 25.17.
+- **Q21 (owner 11), home visits.** A business licence covers a defined premises, not any home; issues of working
+  outside the licensed place, hygiene, insurance covering off-site work, and consumer-law rules for deals made
+  outside the business premises (special cancellation rules). Applied: 25.14.
+- **Q23 (owner 12), WhatsApp follow-up.** A one-off personal scheduling message to an existing client with her
+  consent is not a mass advertising campaign; scheduling only, no promotions, keep proof of consent and opt-out.
+  Consent wording applied in 25.18 and as a yes/no line in the treatment consent form (forms/treatment-consent.json).
+- **Q27 (owner 13), minors.** Under 18 is a minor; written parent or guardian consent is cautious accepted practice;
+  a parent present under 16 is a practical policy, not law; no law sets 16 as the minimum for nail enhancements.
+  Applied: 16 now presented as the book's safety policy in 25.11, 18.7 and 19.16.
+- **Q25 (owner 14), reporting.** The suggested wording for s.368D of the Penal Law (report without delay to a youth
+  law social worker at the local authority's social services department or to the Israel Police; do not question or
+  confront the minor; keep factual, objective records) is now in 25.11 verbatim. The 118 hotline was not in the
+  protocol, so it was not added.
+
+### Still needs a real lawyer (signed opinion) before launch
+- The s.14C(d) exemption and the exact pre-payment disclosure and deal-document wording (Q1, Q22): the whole
+  no-refund model rests on it.
+- The final disclaimer and terms of sale as one document, including the web-edition licence and code rules (Q5, Q24),
+  and governing law for foreign buyers (Q14).
+- Whether the shared web code must become personal codes or logins before launch (Q24).
+- Grey-zone treatments: whether teaching them carries "aiding" risk at home and abroad (Q4, Q12), and liability
+  insurance (Q13).
+- Product guide: comparative advertising and trademark risk once real brand names are listed (Q28).
+- Privacy: which Data Security Regulations level applies to a typical one-woman clinic, and a privacy notice template
+  for client forms (Q19).
+- Untouched by these answers: Q2, Q3, Q6, Q7, Q8, Q9, Q10, Q12, Q13, Q14, Q15, Q16, Q18, Q26.
