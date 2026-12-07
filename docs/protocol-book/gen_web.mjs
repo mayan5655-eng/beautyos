@@ -112,6 +112,39 @@ function foundation(o, f) {
     .replace('</nav>', `</nav>${rbar([], 0, false)}`).replace('</body>', `${READER_JS}</body>`);
 }
 
+// ---- digital book look for protocol and foundation pages (owner, Dec 2026): a paper page like the printed book,
+// running head with the chapter, the book's step cards, and a page footer with the previous and next page. No animation.
+const CHAPS = JSON.parse(readFileSync(path.join(DIR, 'chapters.json'), 'utf8'));
+const chapOf = num => CHAPS.find(c => c.chapter === Number(String(num).split('.')[0]));
+const ORDER = ['protocols', 'foundations'].flatMap(d => readdirSync(path.join(DIR, d)).filter(f => f.endsWith('.json')).map(f => {
+  const j = JSON.parse(readFileSync(path.join(DIR, d, f), 'utf8')); return { f: f.replace(/\.json$/, '.html'), num: String(j.number), title: clean(j.title) };
+})).sort((a, b) => { const x = a.num.split('.').map(Number), y = b.num.split('.').map(Number); return x[0] - y[0] || x[1] - y[1]; });
+const BOOK_SKIN = `<style>
+html{background:#E7E1D4}
+body{max-width:720px;background:#FBF8F1;padding:22px 26px 28px;min-height:100vh;box-shadow:inset -10px 0 14px -12px rgba(31,58,48,.35),0 0 0 1px #DED6C6,0 10px 40px rgba(31,58,48,.12);
+ background-image:linear-gradient(to left,rgba(31,58,48,.06),transparent 18px)}
+.pbnav{margin:-22px -26px 0}.rbar{margin:0 -26px 10px;padding-inline:18px}
+.rhead{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;border-bottom:1px solid #1F3A30;padding:14px 0 8px;margin:0 0 16px}
+.rhead img{height:30px;width:auto}.rhead span{font:500 13px Heebo,sans-serif;color:#4d6358}
+.card,.gc{border-radius:4px;box-shadow:none;border:1px solid #E6E0D2}.gc .gc-logo{display:none}
+.step{border-radius:4px;padding:12px 12px 10px;margin:0 -4px 10px}#steps .step:nth-of-type(odd){background:#EEF3EA}#steps .step:nth-of-type(even){background:#fff;border:1px solid #E6E0D2}
+.ck{background:#fff;border-right:4px solid #2B6A4F;border-radius:3px}.sp{background:#FBEDE9;border-right:4px solid #C0574B;border-radius:3px}
+.pfoot{margin:26px -4px 0}.pnext{display:flex;gap:10px}.pnext a{flex:1;min-width:0;display:block;text-decoration:none;color:#1F3A30;background:#fff;border:1px solid #DED6C6;border-radius:4px;padding:10px 12px;font:600 15px/1.35 Heebo,sans-serif}
+.pnext a small{display:block;font-weight:500;font-size:12.5px;color:#6b7f74;margin-bottom:2px}.pnext a.nx{text-align:left}
+.pbar{display:flex;justify-content:space-between;align-items:center;background:#1F3A30;color:#FBF8F1;border-radius:999px;padding:7px 16px;margin-top:14px;font:500 13px Heebo,sans-serif}.pbar b{font-weight:700}
+@media (max-width:520px){body{padding:22px 16px 28px;box-shadow:none;background-image:none}.pbnav{margin:-22px -16px 0}.rbar{margin:0 -16px 10px;padding-inline:12px}}
+@media print{.pfoot{display:none}html{background:none}body{box-shadow:none}}
+</style>`;
+function bookPage(o, num) {
+  const c = chapOf(num), k = ORDER.findIndex(x => x.num === String(num));
+  const prev = ORDER[k - 1], next = ORDER[k + 1];
+  const head = `<div class="rhead"><img src="icon.png" alt="Kalmea"><span>${c ? `פרק ${c.chapter} · ${esc(c.title)}` : ''}</span></div>`;
+  const link = (x, cls, lab) => x ? `<a class="${cls}" href="${x.f}"><small>${lab}</small>${x.num} ${esc(x.title)}</a>` : '<span style="flex:1"></span>';
+  const foot = `<div class="pfoot"><nav class="pnext" aria-label="דפדוף בספר">${link(prev, 'pv', 'העמוד הקודם')}${link(next, 'nx', 'העמוד הבא')}</nav><div class="pbar"><span>ספר הפרוטוקולים</span><b>${num}</b></div></div>`;
+  if (k < 0) throw new Error(`book order: ${num}`);
+  // the head goes right after the top menu; reader() then puts its reading bar above it
+  return o.replace('</head>', `${BOOK_SKIN}</head>`).replace('</nav>', `</nav>${head}`).replace(/<\/body>/, `${foot}</body>`);
+}
 // 1) protocol and foundation pages (phone layout from render.mjs)
 let n = 0, nv = 0;
 // where the step videos are served from: unset = no videos on the site; 'video/' = copied next to the pages
@@ -131,8 +164,8 @@ for (const f of readdirSync(OUT).filter(f => LIVE.has(f))) {
     const pd = JSON.parse(readFileSync(pj, 'utf8'));
     const card = cardHtml(pd, { img: pic, logo: 'icon.png', foot: 'הפרוטוקול המלא למטה' });
     o = o.replace('</head>', `${CARD_STYLE}</head>`).replace('</nav>', `</nav>${card}`);
-    o = reader(o, pd);
-  } else o = foundation(o, f);
+    o = reader(bookPage(o, pd.number), pd);
+  } else o = foundation(bookPage(o, JSON.parse(readFileSync(path.join(DIR, 'foundations', f.replace(/\.html$/, '.json')), 'utf8')).number), f);
   // step video (gen_video.mjs) only when a video host is configured and the file exists: nothing is shown otherwise
   const vid = f.replace(/\.html$/, '.mp4');
   if (VIDEO_BASE && existsSync(path.join(OUT, 'video', vid))) {
@@ -175,11 +208,16 @@ for (const m of M.moments) {
 }
 writeFileSync(path.join(WEB, 'moments.html'), shell(M.title, `<h1>${esc(M.title)}</h1><p>${esc(M.intro)}</p><div class="list">${M.moments.map(m => `<a href="m-${m.id}.html">${esc(m.title)}<small>${esc(M.decisions[m.decision])}</small></a>`).join('')}</div>`, 'moments.html'));
 
+const BOOK_CSS = '.book{display:block;margin:6px auto 18px;width:var(--bw,170px);aspect-ratio:1191/1685;position:relative;border-radius:3px 8px 8px 3px;overflow:hidden;'
+  + 'box-shadow:0 1px 0 #e8e1d2,-4px 4px 0 -1px #F4EEE2,-5px 5px 0 -1px #d9d0bf,-8px 8px 0 -2px #F4EEE2,-9px 10px 0 -2px #d9d0bf,0 18px 34px -10px rgba(31,58,48,.45)}'
+  + '.book img{display:block;width:100%;height:100%;object-fit:cover}'
+  + '.book::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(to left,rgba(0,0,0,.22) 0,rgba(255,255,255,.35) 2.2%,rgba(0,0,0,.08) 4%,transparent 9%,transparent 92%,rgba(255,255,255,.12))}';
+const BOOK = (w) => `<span class="book" style="--bw:${w}px" role="img" aria-label="כריכת ספר הפרוטוקולים"><img src="img/book-cover.jpg" alt="" width="1191" height="1685" decoding="async"></span>`;
 // 4) search home page with the access code
 let ask = readFileSync(path.join(OUT, 'ask.html'), 'utf8');
 ask = ask.replace(/bonus-moments\.pdf#page=(\d+)/g, (_, p) => `m-${M.moments[Number(p) - 2].id}.html`);
 if (/bonus-moments\.pdf/.test(ask)) throw new Error('moment link left');
-const LOCK = `<div id="lock" hidden><h1>ספר הפרוטוקולים</h1><p class="sub">כתבי את קוד הכניסה שקיבלת עם הספר. צריך לעשות את זה פעם אחת בכל טלפון.</p>
+const LOCK = `<div id="lock" hidden>${BOOK(210)}<h1>ספר הפרוטוקולים</h1><p class="sub">כתבי את קוד הכניסה שקיבלת עם הספר. צריך לעשות את זה פעם אחת בכל טלפון.</p>
 <form class="box" id="lf"><input id="lc" placeholder="קוד הכניסה" autocomplete="off" aria-label="קוד הכניסה"><button>כניסה</button></form><p id="le" class="none" hidden>הקוד לא נכון. בדקי את הקוד במייל שקיבלת עם הספר.</p></div>
 <script>(function(){var H=${JSON.stringify(HASH)};var f=function(s){var h=0x811c9dc5;for(var c of s){h^=c.codePointAt(0);h=Math.imul(h,0x01000193)>>>0}return h.toString(36)};
 var ok=false;try{ok=localStorage.getItem('pb-unlock')===H}catch(e){}var app=document.getElementById('app'),lock=document.getElementById('lock');
@@ -188,7 +226,7 @@ else{var go=function(){setTimeout(function(){document.getElementById('res').scro
 document.getElementById('lf').onsubmit=function(e){e.preventDefault();if(f(document.getElementById('lc').value.trim().toLowerCase())===H){try{localStorage.setItem('pb-unlock',H)}catch(e){}location.reload()}else document.getElementById('le').hidden=false}})()</script>`;
 ask = fixFont(ask).replace('<script>', '</div>' + LOCK + '<script>') // the page's only script, before the gate is added to <head>
   .replace('<head>', `<head>${HEAD}`).replace('<title>שאלי את הספר</title>', '<title>ספר הפרוטוקולים</title>')
-  .replace(/(<\/style>)(<\/head><body>)/, `$1${NAV_CSS}$2${nav('index.html')}<div id="app">`);
+  .replace(/(<\/style>)(<\/head><body>)/, `$1${NAV_CSS}<style>${BOOK_CSS}</style>$2${nav('index.html')}<div id="app">${BOOK(150)}`);
 if ((ask.match(/id="lock"/g) || []).length !== 1 || ask.indexOf('id="lock"') < ask.indexOf('<div id="app">')) throw new Error('lock placement');
 if (!ask.includes('<div id="app">')) throw new Error('search page layout changed');
 ask = ask.replace('<p class="sub">', `<p class="tip">טיפ: בטלפון, "הוספה למסך הבית" בתפריט הדפדפן הופכת את הספר לאייקון, כמו אפליקציה. <a href="#a2hs" onclick="document.getElementById('a2hs').open=true">איך עושים את זה</a></p><p class="sub">`).replace('</style>', '.tip{font-size:14px;background:#DCE4D5;border-radius:12px;padding:8px 12px;margin:8px 0}</style>');
@@ -198,12 +236,13 @@ for (const x of PICS) copyFileSync(path.join(DIR, 'images', x), path.join(WEB, '
 copyFileSync(path.join(DIR, '../../public/design-fonts/Heebo.ttf'), path.join(WEB, 'Heebo.ttf'));
 copyFileSync(path.join(DIR, 'images/logo-kalmea.png'), path.join(WEB, 'icon.png'));
 copyFileSync(path.join(DIR, 'web-api/fx.js'), path.join(WEB, 'fx.js'));
+execFileSync('python3', ['-I', '-c', 'import sys;from PIL import Image;im=Image.open(sys.argv[1]).convert("RGB");im.thumbnail((480,680));im.save(sys.argv[2],quality=82,optimize=True,progressive=True)', path.join(OUT, 'cover-1.png'), path.join(WEB, 'img/book-cover.jpg')]);
 // home screen icons: the logo on cream, square, with room for Android's round mask
 execFileSync('python3', ['-c', `from PIL import Image
 lo=Image.open(${JSON.stringify(path.join(DIR, 'images/logo-kalmea.png'))}).convert('RGBA')
 for s in (192,512):
   im=Image.new('RGB',(s,s),'#FBF8F1');w=int(s*.72);l=lo.resize((w,int(lo.height*w/lo.width)),Image.LANCZOS);im.paste(l,((s-w)//2,(s-l.height)//2),l);im.save(${JSON.stringify(WEB)}+'/icon-%d.png'%s)`]);
-const ALL = ['index.html', 'fx.js', 'manifest.webmanifest', ...readdirSync(WEB).filter(x => /\.(html|ttf|png)$/.test(x)), ...[...PICS].map(x => `img/${x}`)];
+const ALL = ['index.html', 'fx.js', 'img/book-cover.jpg', 'manifest.webmanifest', ...readdirSync(WEB).filter(x => /\.(html|ttf|png)$/.test(x)), ...[...PICS].map(x => `img/${x}`)];
 const VER = fnv(ALL.join() + fnv(ask) + n);
 const MB = Math.round((ALL.filter(x => x !== 'index.html' && existsSync(path.join(WEB, x))).reduce((a, x) => a + statSync(path.join(WEB, x)).size, 0) + Buffer.byteLength(ask)) / 1e6 / 5) * 5;
 const MINE = `<div id="mine"></div><div id="off" hidden><h2>הספר בטלפון, גם בלי אינטרנט</h2><p id="offt">אפשר לקרוא אונליין, או להוריד את כל הספר לטלפון פעם אחת, ואז כל פרוטוקול, החיפוש והטפסים נפתחים גם בלי קליטה. ההורדה תופסת בערך ${MB}MB, כדאי לעשות אותה בוויפיי.</p>
@@ -242,7 +281,7 @@ writeFileSync(path.join(WEB, 'manifest.webmanifest'), JSON.stringify({ name: 'ס
 writeFileSync(path.join(WEB, 'robots.txt'), 'User-agent: *\nDisallow: /\n'); // paid content: keep every page out of search engines
 writeFileSync(path.join(WEB, 'robots.txt'), 'User-agent: *\nDisallow: /\n');
 writeFileSync(path.join(WEB, 'sw.js'), `// network first, cache as fallback: pages already opened work without reception
-const C='pb-${VER}';self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(['index.html','finder.html','moments.html','Heebo.ttf','fx.js','icon.png'])))});
+const C='pb-${VER}';self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(['index.html','finder.html','moments.html','Heebo.ttf','fx.js','icon.png','img/book-cover.jpg'])))});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C).map(x=>caches.delete(x))))));
 // weak reception: after 3.5 seconds a saved copy is used if there is one (the network answer still refreshes the cache)
 self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||/\\.mp4(\\?|$)/.test(e.request.url)||new URL(e.request.url).origin!==location.origin)return;

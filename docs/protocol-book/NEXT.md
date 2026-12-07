@@ -25,3 +25,10 @@ Web edition in the repo: sites/protocol-book-web (a copy of out/web, built with 
 To refresh: WEB_CODE=<code> node docs/protocol-book/gen_web.mjs, then
 find sites/protocol-book-web -mindepth 1 ! -name vercel.json -delete && cp -a docs/protocol-book/out/web/. sites/protocol-book-web/
 Vercel: a separate project from this repo, Root Directory = sites/protocol-book-web, Framework = Other, no build command.
+
+## Web edition: digital book look (owner, Dec 2026)
+- Page turn, cover animation and paper sound are OFF (owner: pages should move normally). Kept behind `BOOK_FX` in web-api/fx.js.
+- Opening and home page show the book itself (the printed cover as a book with spine and page edges, img/book-cover.jpg).
+- Protocol and foundation pages are styled as book pages: paper page, running head with the chapter, the book's step cards,
+  and a page footer with the previous and next page and the protocol number.
+- Waiting on the owner: a new book name (proposed "התנ״ך של הקוסמטיקאית") and possibly her own face-anatomy picture for the cover.

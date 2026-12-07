@@ -4,6 +4,9 @@
    - A soft paper sound with each turn, made with Web Audio (no file, works offline). OFF until she turns it on.
    - prefers-reduced-motion: no animation and no sound. Nothing here ever waits before a navigation. */
 (function () {
+  // Owner decision (Dec 2026): pages move normally, no cover, page turn or sound. Kept behind this flag, set true to bring it back.
+  var BOOK_FX = false;
+  if (!BOOK_FX) return;
   var d = document, h = d.documentElement;
   var still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   function ls(k, v) { try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { return null; } }
