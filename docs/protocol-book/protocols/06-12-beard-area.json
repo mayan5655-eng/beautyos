@@ -171,7 +171,7 @@
       "בלי אפטרשייב עם אלכוהול ובלי חומצות 5–7 ימים",
       "SPF כל בוקר"
     ],
-    "why": "<b>מה צפוי:</b> ורוד קל ויובש ל-2–3 ימים. השינוי הדרגתי ושונה מלקוחה ללקוחה. משווים תמונות באמצע הסדרה ובסופה."
+    "why": "<b>מה צפוי:</b> ורוד קל ויובש ל-2–3 ימים. השינוי הדרגתי ושונה מלקוח ללקוח. משווים תמונות באמצע הסדרה ובסופה."
   },
   "doctor": "מוגלה, נפיחות כואבת או חום מקומי (זיהום), גושים שמתקשים, שלפוחיות, או צריבה שלא עוברת אחרי 24 שעות. לתעד, לצלם ולהפנות לרופא עור.",
   "series": {
@@ -231,6 +231,10 @@
     ]
   ],
   "sources": [
+    {
+      "title": "EU SCCNFP opinion on alpha-hydroxy acids (salon products up to 30%, pH 3.0)",
+      "url": "https://ec.europa.eu/health/archive/ph_risk/committees/sccp/documents/out121_en.pdf"
+    },
     {
       "title": "Castillo & Keri 2018, Chemical peels in the treatment of acne (PMC6053170)",
       "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6053170/fullTextXML"
