@@ -112,6 +112,7 @@ h1::after{content:"";display:block;width:24mm;height:1.2mm;background:#E9A9A1;bo
 .ck{display:flex;flex-wrap:wrap;align-items:center;gap:1mm 5mm;padding:1.25mm 0;border-bottom:1px dashed #DCE4D5}
 .ck .lb{margin-left:1mm}
 .hint,.aft{font-size:8.2pt;color:#4a6157}
+.aft{display:inline-flex;align-items:flex-end;gap:1.5mm;flex:1 1 45mm}.aft .il{flex:1}
 .cb{display:inline-flex;align-items:center;gap:1.4mm;white-space:nowrap;cursor:pointer}
 .cb input,.cbx input{appearance:none;-webkit-appearance:none;width:3.4mm;height:3.4mm;border:1.2px solid #1F3A30;border-radius:0.7mm;margin:0;flex:none;background:#fff;cursor:pointer}
 .cb input:checked,.cbx input:checked{background:#1F3A30;box-shadow:inset 0 0 0 0.6mm #fff}
@@ -184,7 +185,7 @@ h2{font-size:16pt;border-bottom:2px solid #E9A9A1;padding-bottom:1.5mm;margin:0 
 ul{margin:2mm 0;padding-inline-start:5mm}.foot{font-size:8.5pt;color:#6b7f76;margin-top:5mm}</style></head><body>
 <div class="cover"><img src="${logo}" alt="kalmea"><h1>טופסי מעקב טיפול</h1><p>${FORMS.length} טפסים להדפסה: כרטיס לקוחה, רישום טיפול, מעקב סדרה, בדיקת רגישות, תמונות, תגובה חריגה ושגרה ביתית.</p><div class="tag">מתנה לרוכשות ספר הפרוטוקולים</div></div>
 <div class="pg"><h2>מה יש כאן ואיך משתמשים</h2>
-<div class="intro">הספר אומר מה רושמים בכל ביקור (1.21 ו-25.10). הטפסים האלה הם המקום לרשום את זה. הצהרת הבריאות וההסכמות נמצאות בעמוד הטפסים. כאן נמצא מה שאת ממלאת אחריהן, ביקור אחרי ביקור.</div>
+<div class="intro">${esc('הספר אומר מה רושמים בכל ביקור (1.21 ו-25.10). הטפסים האלה הם המקום לרשום את זה. הצהרת הבריאות וההסכמות נמצאות בעמוד הטפסים. כאן נמצא מה שאת ממלאת אחריהן, ביקור אחרי ביקור.')}</div>
 ${FORMS.map((f) => `<div class="item"><b>${esc(f.title)}</b><span>${esc(f.when)}</span><span class="who">${esc(f.who)}</span></div>`).join('')}
 <ul><li>מדפיסים על A4 בגודל מלא (100%), בלי התאמה לעמוד.</li><li>בראש כל טופס יש מקום ללוגו או לחותמת, לשם העסק ולטלפון. בקובץ tracking.html אפשר להוסיף אותם פעם אחת, למלא על המסך ולהדפיס.</li><li>כל לקוחה מקבלת תיק אחד: כרטיס לקוחה בראש, ואחריו הטפסים שמולאו לפי הסדר.</li><li>מה שכותבים הוא מה שנעשה. לא כותבים מראש, ולא משנים אחר כך. תיקון: קו על הטעות, ותאריך וראשי תיבות לידו.</li></ul>
 <p class="foot">${esc(PRIV_LONG)} חומר לימוד מקצועי, לא תחליף לאבחון או לטיפול רפואי. את הטפסים מומלץ לבדוק פעם אחת עם עורך דין.</p></div></body></html>`;
