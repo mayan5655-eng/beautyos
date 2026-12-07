@@ -8,6 +8,8 @@ import { readFileSync, writeFileSync, readdirSync, mkdirSync, copyFileSync, rmSy
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { cardHtml, CARD_CSS } from './card_lib.mjs';
+process.env.PB_LIB = '1'; // render.mjs as a library: no CLI run
+const { bidi, FORMS } = await import('./render.mjs');
 const DIR = path.dirname(new URL(import.meta.url).pathname);
 const OUT = path.join(DIR, 'out'), WEB = path.join(OUT, 'web');
 rmSync(WEB, { recursive: true, force: true }); mkdirSync(WEB, { recursive: true });
@@ -30,6 +32,86 @@ const nav = on => `<nav class="pbnav" aria-label="ניווט">${[['index.html', 
 const fixFont = h => h.replace(/url\([^)]*Heebo\.ttf\)/g, 'url(Heebo.ttf)');
 const inject = (h, on) => fixFont(h).replace('<head>', `<head>${HEAD}`).replace(/<\/style><\/head><body([^>]*)>/, `</style>${NAV_CSS}</head><body$1>${nav(on)}`);
 
+// ---- reader tools on protocol and foundation pages (web edition only) ----
+// render.mjs pages leave out the step checks, the stop points, the common mistakes and what to say; the PDF has them.
+// They are added here from the protocol JSON, with the same wording as the book (spread_lib.mjs).
+const tx = s => bidi(String(s).replace(/\[\[(.+?)\]\]/g, '<span class="t">$1</span>').replace(/\{\{form:([a-z-]+)\}\}/g, (_, id) => FORMS[id] ? `<a class="flink" href="forms.html#${id}">${FORMS[id].title}</a>` : 'הטופס'));
+const SEC = [['מתי לא לטפל (התוויות נגד)', 'contra'], ['למי זה מתאים', 'suits'], ['שלבי הטיפול', 'steps'], ['הנחיות ללקוחה אחרי הטיפול', 'after'], ['מתי לפנות לרופא', 'doctor'], ['טיפ מקצועי', 'tip'], ['הכנה לפני הטיפול', 'prep']];
+const STAR = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z" fill="var(--sf,none)" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>';
+const READER_CSS = `<style>
+.pbnav{position:static}
+.rbar{position:sticky;top:0;z-index:60;background:#FBF8F1;margin:0 -16px 10px;padding:8px 12px 6px;box-shadow:0 1px 0 #DCE4D5}
+.rrow{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}.rrow::-webkit-scrollbar{display:none}
+.rbar a,.rbar button{flex:none;display:inline-flex;align-items:center;gap:4px;min-height:38px;font:600 14.5px Heebo,sans-serif;color:#1F3A30;background:#fff;border:1px solid #DCE4D5;border-radius:999px;padding:0 13px;text-decoration:none;cursor:pointer}
+.rbar .rstop{background:#FBEDE9;border-color:#E9A9A1;color:#8a2f25}.rbar .rfav[aria-pressed="true"]{--sf:#E9A9A1;background:#FBEDE9}
+.snow{display:none;align-items:center;gap:8px;margin-top:6px;font:600 15px Heebo,sans-serif}.snow.on{display:flex}
+.snow span{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.snow button{min-width:64px;justify-content:center}
+[id^="step-"],[id^="stop-"],.card[id],.gl[id]{scroll-margin-top:var(--rb,70px)}
+.step p,.step li{font-size:15.5px;line-height:1.65}.step h3{font-size:17px}.card li,.card>p,.card p{font-size:15.5px;line-height:1.6}
+.why,.mini,.warn{font-size:14.5px}.sub{font-size:15px}.kick{font-size:13px}.tags span{font-size:13px}dd{font-size:14.5px}.card h2{font-size:18px}
+.ck,.sp{font-size:15px;line-height:1.55;border-radius:10px;padding:8px 11px;margin-top:8px}.ck{background:#EEF3EA}.sp{background:#FBEDE9;border-right:4px solid #C0574B}
+.ck b,.sp b{margin-inline-end:4px}.sp b{color:#8a2f25}
+.mist>div{border-bottom:1px solid #EEF1EA;padding:8px 0}.mist>div:last-child{border:0}.mist p{margin:0;font-size:15px}.mist .x b{color:#8a2f25}.mist .v b{color:#1F3A30}
+.say p{margin:6px 0;font-size:15.5px}.say b{display:block;font-size:13px;color:#4d6358}
+.gc-route li[data-s]{cursor:pointer}.gc-route li[data-s] span{text-decoration:underline;text-decoration-color:#9FB09A;text-underline-offset:3px}
+.flash{animation:fl 2.2s ease-out}@keyframes fl{0%,40%{box-shadow:0 0 0 3px #E9A9A1}100%{box-shadow:0 0 0 3px transparent}}
+@media print{.rbar{display:none}}
+</style>`;
+const READER_JS = `<script>(function(){
+var KEY={r:'pb-recent',f:'pb-fav'};function get(k){try{return JSON.parse(localStorage.getItem(k)||'[]')}catch(e){return[]}}function put(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+var me={h:location.pathname.split('/').pop(),n:document.body.dataset.num||'',t:document.body.dataset.title||document.title};
+put(KEY.r,[me].concat(get(KEY.r).filter(function(x){return x.h!==me.h})).slice(0,12));
+var bar=document.querySelector('.rbar'),rb=function(){document.documentElement.style.setProperty('--rb',(bar?bar.offsetHeight+10:70)+'px')};rb();
+function go(el){if(!el)return;rb();el.scrollIntoView({behavior:'smooth',block:'start'});el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash')}
+document.querySelectorAll('.rbar a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();go(document.getElementById(a.getAttribute('href').slice(1)))})});
+document.querySelectorAll('.gc-route li[data-s]').forEach(function(li){li.setAttribute('role','link');li.tabIndex=0;li.onclick=function(){go(document.getElementById('step-'+li.dataset.s))}});
+var stops=[].slice.call(document.querySelectorAll('.sp[id]')),si=-1,sb=document.querySelector('.rstop');
+if(sb)sb.onclick=function(){si=(si+1)%stops.length;go(stops[si]);sb.querySelector('small').textContent=(si+1)+'/'+stops.length};
+var fb=document.querySelector('.rfav');if(fb){var on=function(){return get(KEY.f).some(function(x){return x.h===me.h})};var paint=function(){var v=on();fb.setAttribute('aria-pressed',v);fb.querySelector('span').textContent=v?'נשמר':'שמירה'};paint();
+ fb.onclick=function(){var l=get(KEY.f).filter(function(x){return x.h!==me.h});if(!on())l.unshift(me);put(KEY.f,l.slice(0,40));paint()}}
+var steps=[].slice.call(document.querySelectorAll('.step[id]')),sn=document.querySelector('.snow');
+if(sn&&steps.length){var lab=sn.querySelector('span'),cur=-1;var upd=function(){var y=(bar?bar.getBoundingClientRect().bottom:60)+40,c=-1;
+ for(var i=0;i<steps.length;i++){if(steps[i].getBoundingClientRect().top<=y)c=i}var card=document.getElementById('steps'),r=card&&card.getBoundingClientRect();
+ var inside=r&&r.top<y&&r.bottom>y+60&&c>=0;sn.classList.toggle('on',!!inside);if(inside&&c!==cur){cur=c;lab.textContent='שלב '+(c+1)+' מתוך '+steps.length+': '+steps[c].querySelector('h3').textContent}rb()};
+ addEventListener('scroll',upd,{passive:true});upd();
+ sn.querySelector('.prev').onclick=function(){go(steps[Math.max(0,cur-1)])};sn.querySelector('.next').onclick=function(){go(steps[Math.min(steps.length-1,cur+1)])}}
+if(location.hash){var t=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(t)setTimeout(function(){go(t)},120)}
+})()</script>`;
+const rbar = (jumps, stops, fav) => `<div class="rbar"><div class="rrow"><a href="index.html" aria-label="חזרה לחיפוש">חיפוש</a>${jumps.map(([id, l]) => `<a href="#${id}">${l}</a>`).join('')}${stops ? `<button type="button" class="rstop">עוצרים אם <small>${stops}</small></button>` : ''}${fav ? `<button type="button" class="rfav" aria-pressed="false">${STAR}<span>שמירה</span></button>` : ''}</div>`
+  + (fav ? '<div class="snow" aria-live="polite"><button type="button" class="prev">הקודם</button><span></span><button type="button" class="next">הבא</button></div>' : '') + '</div>';
+function reader(o, p) {
+  for (const [h, id] of SEC) o = o.replace(`<div class="card"><h2>${h}</h2>`, `<div class="card" id="${id}"><h2>${h}</h2>`);
+  o = o.replace('<div class="gl"><h2>', '<div class="gl" id="gl"><h2>');
+  let nstop = 0;
+  p.steps.forEach((st, i) => {
+    const n = i + 1, tag = `<div class="step"><span class="n">${n}</span><div><h3>`;
+    const at = o.indexOf(tag); if (at < 0) throw new Error(`${p.id}: step ${n} not found`);
+    o = o.slice(0, at) + `<div class="step" id="step-${n}"><span class="n">${n}</span><div><h3>` + o.slice(at + tag.length);
+    const extra = (st.check ? `<p class="ck"><b>בודקים:</b>${tx(st.check)}</p>` : '') + (st.stop ? `<p class="sp" id="stop-${n}"><b>עוצרים אם:</b>${tx(st.stop)}</p>` : '');
+    if (st.stop) nstop++;
+    if (extra) { const e = o.indexOf('</p>', at) + 4; o = o.slice(0, e) + extra + o.slice(e); }
+  });
+  const mist = p.mistakes?.length ? `<div class="card" id="mistakes"><h2>טעויות נפוצות ואיך נמנעים מהן</h2><div class="mist">${p.mistakes.map(m => Array.isArray(m) ? `<div><p class="x"><b>טעות:</b> ${tx(m[0])}</p><p class="v"><b>במקום:</b> ${tx(m[1])}</p></div>` : `<div><p>${tx(m)}</p></div>`).join('')}</div></div>` : '';
+  const say = p.say?.length ? `<div class="card say" id="say"><h2>מה אומרים ללקוחה</h2>${p.say.map(([a, b]) => `<p><b>${a}</b>${tx(b)}</p>`).join('')}</div>` : '';
+  if (mist || say) { const k = o.indexOf('<div class="card" id="after">'); if (k < 0) throw new Error(`${p.id}: no after card`); o = o.slice(0, k) + mist + say + o.slice(k); }
+  // the route on the "at a glance" card jumps to its step
+  o = o.replace(/(<div class="gc-route">[\s\S]*?<\/ol>)/, m => m.replace(/<li><i>(\d+)<\/i>/g, '<li data-s="$1"><i>$1</i>'));
+  const jumps = [['contra', 'לא מטפלים'], ['steps', 'שלבים'], ...(say ? [['say', 'מה אומרים']] : []), ['after', 'אחרי'], ['doctor', 'רופא']].filter(([id]) => o.includes(`id="${id}"`));
+  o = o.replace('</head>', `${READER_CSS}</head>`).replace(/<body([^>]*)>/, `<body$1 data-num="${p.number}" data-title="${esc(clean(p.title))}">`)
+    .replace('</nav>', `</nav>${rbar(jumps, nstop, true)}`).replace('</body>', `${READER_JS}</body>`);
+  return o;
+}
+// foundation pages: section anchors for the search, and the same "recent" list
+function foundation(o, f) {
+  const fj = path.join(DIR, 'foundations', f.replace(/\.html$/, '.json'));
+  if (!existsSync(fj)) return o;
+  const fd = JSON.parse(readFileSync(fj, 'utf8'));
+  (fd.sections || []).forEach((sec, k) => { const h = `<div class="card"><h2>${sec.title}</h2>`; if (o.includes(h)) o = o.replace(h, `<div class="card" id="sec-${k + 1}"><h2>${sec.title}</h2>`); });
+  o = o.replace('<div class="gl"><h2>', '<div class="gl" id="gl"><h2>');
+  return o.replace('</head>', `${READER_CSS}</head>`).replace(/<body([^>]*)>/, `<body$1 data-num="${fd.number}" data-title="${esc(clean(fd.title))}">`)
+    .replace('</nav>', `</nav>${rbar([], 0, false)}`).replace('</body>', `${READER_JS}</body>`);
+}
+
 // 1) protocol and foundation pages (phone layout from render.mjs)
 let n = 0, nv = 0;
 // where the step videos are served from: unset = no videos on the site; 'video/' = copied next to the pages
@@ -46,9 +128,11 @@ for (const f of readdirSync(OUT).filter(f => LIVE.has(f))) {
   // "at a glance" card at the top of every protocol page (card_lib.mjs, the same card as the book's first page)
   const pj = path.join(DIR, 'protocols', f.replace(/\.html$/, '.json'));
   if (existsSync(pj)) {
-    const card = cardHtml(JSON.parse(readFileSync(pj, 'utf8')), { img: pic, logo: 'icon.png', foot: 'הפרוטוקול המלא למטה' });
+    const pd = JSON.parse(readFileSync(pj, 'utf8'));
+    const card = cardHtml(pd, { img: pic, logo: 'icon.png', foot: 'הפרוטוקול המלא למטה' });
     o = o.replace('</head>', `${CARD_STYLE}</head>`).replace('</nav>', `</nav>${card}`);
-  }
+    o = reader(o, pd);
+  } else o = foundation(o, f);
   // step video (gen_video.mjs) only when a video host is configured and the file exists: nothing is shown otherwise
   const vid = f.replace(/\.html$/, '.mp4');
   if (VIDEO_BASE && existsSync(path.join(OUT, 'video', vid))) {

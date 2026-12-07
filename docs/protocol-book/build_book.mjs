@@ -400,7 +400,7 @@ ${FIT_JS}
       const last = up[up.length - 1], prev = up[up.length - 2], lb = last.querySelector('.body'), pb = prev.querySelector('.body');
       if (!lb.children.length || bottom(lb) > 0.5 * lb.clientHeight) return;
       const moved = [...lb.children]; pb.classList.add('sq'); pb.append(...moved);
-      if (over(pb)) { lb.append(...moved); pb.classList.remove('sq'); return; }
+      if (pb.scrollHeight > pb.clientHeight - 4) { lb.append(...moved); pb.classList.remove('sq'); return; }
       last.remove(); up.pop(); cs = conts(prev); ci = 0;
     };
     for (const bl of blocks) {

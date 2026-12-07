@@ -35,7 +35,9 @@ for (const f of FORMS) {
 if (errs.length) { console.error(errs.join('\n')); process.exit(1); }
 
 // ---- rendering
-const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
+const esc0 = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
+// section numbers like 1.21 or 25.10 are isolated so "ו-25.10" or "(1.21, 25.10)" keep their order in RTL
+const esc = (s) => esc0(s).replace(/\d+(?:\.\d+)+/g, '<bdi>$&</bdi>');
 const cb = (label = '') => `<label class="cb"><input type="checkbox"><span>${label}</span></label>`;
 // inline tokens: "__" -> a short writing line, "[]" -> a checkbox. <b> is allowed in notes.
 const inl = (s) => esc(s).replace(/&lt;(\/?b)>/g, '<$1>').replace(/__/g, '<span class="il" contenteditable></span>').replace(/\[\]\s*/g, () => '<span class="cbx"><input type="checkbox"></span>');
@@ -74,7 +76,8 @@ function block(b) {
   if (b.sign) return `<div class="sign">${b.sign.map((s) => `<div><span class="sl" contenteditable></span>${esc(s)}</div>`).join('')}</div>`;
   throw new Error('unknown block ' + JSON.stringify(b));
 }
-const PRIV = 'מידע רגיש: בריאות, תרופות ותמונות. שומרים במקום נעול או במערכת עם סיסמה, רק מי שמטפלת בה רואה, ורק כל עוד צריך לטיפול, למעקב או להתגוננות מתביעה (1.21, 25.10).';
+const PRIV = 'מידע רגיש. שומרים במקום נעול או במערכת עם סיסמה, רק מי שמטפלת בה רואה, ורק כל עוד צריך. ראי 1.21 ו-25.10.';
+const PRIV_LONG = 'הטפסים מכילים מידע רגיש: בריאות, תרופות ותמונות. שומרים אותם במקום נעול או במערכת עם סיסמה, רק את ומי שמטפלת בלקוחה רואות אותם, ושומרים רק כל עוד צריך לטיפול, למעקב או להתגוננות מתביעה. ראי 1.21 ו-25.10.';
 const PRIV_CLIENT = 'הדף הזה שלך. כשתביאי אותו, הוא יישמר בתיק שלך במקום מוגן, ורק אני אראה אותו.';
 const privacy = (f) => (f.client ? PRIV_CLIENT : PRIV);
 const head = (f) => `<header class="fh"><div class="logo"><img class="logoimg" alt="" hidden><span class="ph">מקום ללוגו או לחותמת</span></div>
@@ -100,13 +103,13 @@ h1::after{content:"";display:block;width:24mm;height:1.2mm;background:#E9A9A1;bo
 .meta{font-size:8.3pt;color:#4a6157;margin-bottom:2mm}
 .n{display:inline-block;direction:ltr;unicode-bidi:isolate;background:#F4F7F1;border-radius:1.5mm;padding:0 1.2mm}
 .intro{margin:1mm 0 2mm;background:#FBEDE9;border-radius:2.5mm;padding:2mm 3mm}
-.sec{font-size:10pt;font-weight:800;background:#DCE4D5;border-radius:2mm;padding:0.8mm 3mm;margin:3mm 0 1.2mm;page-break-after:avoid}
-.f{display:flex;align-items:flex-end;gap:2mm;min-height:7.5mm}
+.sec{font-size:10pt;font-weight:800;background:#DCE4D5;border-radius:2mm;padding:0.8mm 3mm;margin:2.4mm 0 1mm;page-break-after:avoid}
+.f{display:flex;align-items:flex-end;gap:2mm;min-height:7mm}
 .lb{white-space:nowrap;font-weight:600;font-size:9pt}
 .ln{flex:1;border-bottom:1px solid #1F3A30;min-height:6mm;padding:0 1mm;outline:none}
 .fields{display:grid;gap:0.6mm 7mm;margin:0.5mm 0}.fields.c1{grid-template-columns:1fr}.fields.c2{grid-template-columns:1fr 1fr}.fields.c3{grid-template-columns:1.3fr 1fr 1fr}
 .il{display:inline-block;min-width:24mm;border-bottom:1px solid #1F3A30;height:4.5mm;vertical-align:-1mm;outline:none}
-.ck{display:flex;flex-wrap:wrap;align-items:center;gap:1mm 5mm;padding:1.6mm 0;border-bottom:1px dashed #DCE4D5}
+.ck{display:flex;flex-wrap:wrap;align-items:center;gap:1mm 5mm;padding:1.25mm 0;border-bottom:1px dashed #DCE4D5}
 .ck .lb{margin-left:1mm}
 .hint,.aft{font-size:8.2pt;color:#4a6157}
 .cb{display:inline-flex;align-items:center;gap:1.4mm;white-space:nowrap;cursor:pointer}
@@ -116,8 +119,8 @@ h1::after{content:"";display:block;width:24mm;height:1.2mm;background:#E9A9A1;bo
 .cks{display:grid;gap:1.4mm 6mm;margin:1mm 0 1.5mm}.cks.c2{grid-template-columns:1fr 1fr}.cks.c1{grid-template-columns:1fr}
 .cks .cb{white-space:normal}
 .lines{margin:1.2mm 0}.lines .lb{display:block}
-.ln2{border-bottom:1px solid #1F3A30;height:7mm;outline:none;padding:1.5mm 1mm 0}
-.row2{display:grid;grid-template-columns:1fr 1fr;gap:6mm}
+.ln2{border-bottom:1px solid #1F3A30;height:6.6mm;outline:none;padding:1.5mm 1mm 0}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:6mm}.row2 .ck{border-bottom:0}
 .note{font-size:8.6pt;background:#F4F7F1;border-right:1.2mm solid #B9C8B0;border-radius:1.5mm;padding:1.4mm 3mm;margin:1.5mm 0;page-break-inside:avoid}
 .note.stop{background:#FBEDE9;border-right-color:#C0574B}.note.guide{background:#FBF8F1;border-right-color:#E9A9A1}
 .txt{margin:1.5mm 0}
@@ -131,8 +134,8 @@ h1::after{content:"";display:block;width:24mm;height:1.2mm;background:#E9A9A1;bo
 .tb td.cc{text-align:center}
 .tb td.co{font-size:7.6pt}.tb td.co .cb{margin-left:2mm}.tb td.co.stack .cb{display:flex;margin:0.4mm 0}
 .tb th .il{min-width:12mm;border-color:#fff}
-.sign{display:grid;grid-template-columns:1fr 1fr;gap:12mm;margin-top:6mm;font-size:8.6pt;color:#4a6157}
-.sign div{display:flex;flex-direction:column}.sl{border-bottom:1px solid #1F3A30;height:8mm;outline:none}
+.sign{display:grid;grid-template-columns:1fr 1fr;gap:12mm;margin-top:3mm;font-size:8.6pt;color:#4a6157}
+.sign div{display:flex;flex-direction:column}.sl{border-bottom:1px solid #1F3A30;height:7mm;outline:none}
 .pfoot{font-size:7.6pt;color:#4a6157;border-top:1px solid #DCE4D5;padding-top:1.5mm;margin-top:4mm}
 [contenteditable]:focus{background:#FBEDE9}
 .noprint{display:none}`;
@@ -169,9 +172,9 @@ apply();
 
 // PDF cover + guide page (same look as the other bonus booklets)
 const coverHtml = () => `<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><style>@font-face{font-family:Heebo;src:url(${font});font-weight:100 900}
-@page{size:A4;margin:16mm 15mm}*{box-sizing:border-box}
+@page{size:A4;margin:0}*{box-sizing:border-box}
 body{font-family:Heebo,sans-serif;color:#1F3A30;background:#FBF8F1;direction:rtl;font-size:10.5pt;line-height:1.55;margin:0}
-.cover{height:250mm;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;page-break-after:always}
+.pg{height:297mm;padding:16mm 15mm;overflow:hidden}.cover{height:297mm;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;page-break-after:always}
 .cover img{width:62mm}.cover h1{font-size:30pt;margin:10mm 0 3mm}.cover p{font-size:13pt;max-width:130mm;color:#3d564b}
 .cover .tag{background:#E9A9A1;color:#1F3A30;border-radius:20px;padding:2mm 6mm;font-weight:700;margin-top:6mm}
 h2{font-size:16pt;border-bottom:2px solid #E9A9A1;padding-bottom:1.5mm;margin:0 0 3mm}
@@ -180,11 +183,11 @@ h2{font-size:16pt;border-bottom:2px solid #E9A9A1;padding-bottom:1.5mm;margin:0 
 .item b{min-width:58mm}.item span{color:#3d564b;font-size:9.5pt}.who{margin-right:auto;font-size:8.5pt;font-weight:700;background:#F4F7F1;border-radius:99px;padding:0 2.5mm;white-space:nowrap}
 ul{margin:2mm 0;padding-inline-start:5mm}.foot{font-size:8.5pt;color:#6b7f76;margin-top:5mm}</style></head><body>
 <div class="cover"><img src="${logo}" alt="kalmea"><h1>טופסי מעקב טיפול</h1><p>${FORMS.length} טפסים להדפסה: כרטיס לקוחה, רישום טיפול, מעקב סדרה, בדיקת רגישות, תמונות, תגובה חריגה ושגרה ביתית.</p><div class="tag">מתנה לרוכשות ספר הפרוטוקולים</div></div>
-<h2>מה יש כאן ואיך משתמשים</h2>
+<div class="pg"><h2>מה יש כאן ואיך משתמשים</h2>
 <div class="intro">הספר אומר מה רושמים בכל ביקור (1.21 ו-25.10). הטפסים האלה הם המקום לרשום את זה. הצהרת הבריאות וההסכמות נמצאות בעמוד הטפסים. כאן נמצא מה שאת ממלאת אחריהן, ביקור אחרי ביקור.</div>
 ${FORMS.map((f) => `<div class="item"><b>${esc(f.title)}</b><span>${esc(f.when)}</span><span class="who">${esc(f.who)}</span></div>`).join('')}
 <ul><li>מדפיסים על A4 בגודל מלא (100%), בלי התאמה לעמוד.</li><li>בראש כל טופס יש מקום ללוגו או לחותמת, לשם העסק ולטלפון. בקובץ tracking.html אפשר להוסיף אותם פעם אחת, למלא על המסך ולהדפיס.</li><li>כל לקוחה מקבלת תיק אחד: כרטיס לקוחה בראש, ואחריו הטפסים שמולאו לפי הסדר.</li><li>מה שכותבים הוא מה שנעשה. לא כותבים מראש, ולא משנים אחר כך. תיקון: קו על הטעות, ותאריך וראשי תיבות לידו.</li></ul>
-<p class="foot">${esc(PRIV)} חומר לימוד מקצועי, לא תחליף לאבחון או לטיפול רפואי. את הטפסים מומלץ לבדוק פעם אחת עם עורך דין.</p></body></html>`;
+<p class="foot">${esc(PRIV_LONG)} חומר לימוד מקצועי, לא תחליף לאבחון או לטיפול רפואי. את הטפסים מומלץ לבדוק פעם אחת עם עורך דין.</p></div></body></html>`;
 
 const pageHtml = (f) => `<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><title>${esc(f.title)}</title><style>${CSS}</style></head><body>${formHtml(f, false)}</body></html>`;
 const FONT64 = readFileSync(FONT_PATH).toString('base64');

@@ -81,13 +81,13 @@ const DATA = {}; // data file -> {css, items}
 }
 
 // ---- 3) at-a-glance cards (same renderer and order as out/cards.pdf)
-const PHOTOS = new Set(['logo-kalmea.png']);
+const PHOTOS = new Set();
 {
   const items = {};
   for (const num of ORDER) {
     const { p, slug } = PROTO[num];
     if (cardPhoto(p)) PHOTOS.add(cardPhoto(p));
-    items[num] = `<div class="sheet">${cardHtml(p, { img: (f) => `img/${f}`, logo: 'img/logo-kalmea.png', foot: `הפרוטוקול המלא בספר הפרוטוקולים, פרוטוקול <bdi>${p.number}</bdi>`, fill: true })}</div>`;
+    items[num] = `<div class="sheet">${cardHtml(p, { img: (f) => `img/${f}`, logo: 'img/logo-kalmea.jpg', foot: `הפרוטוקול המלא בספר הפרוטוקולים, פרוטוקול <bdi>${p.number}</bdi>`, fill: true })}</div>`;
     ITEMS.push({ k: `cards/${num}`, cat: 'cards', group: p.chapter, title: p.title, num, pdf: `pdf/cards/${slug}.pdf`, data: 'cards' });
   }
   DATA.cards = { css: CARD_CSS + '.sheet{width:182mm;height:268mm;display:flex;flex-direction:column;overflow:hidden;break-inside:avoid}', items };
@@ -100,7 +100,7 @@ for (const id of BONUS) {
   const h = readFileSync(path.join(OUT, `${id}.html`), 'utf8');
   const title = (h.match(/<title>([\s\S]*?)<\/title>/) || [])[1] || id;
   const sub = (h.match(/<div class="cover">[\s\S]*?<p>([\s\S]*?)<\/p>/) || [])[1] || '';
-  const body = h.replace(/^[\s\S]*?<body[^>]*>/, '').replace(/<\/body>[\s\S]*$/, '').replace(LOGO_URL, 'img/logo-kalmea.png');
+  const body = h.replace(/^[\s\S]*?<body[^>]*>/, '').replace(/<\/body>[\s\S]*$/, '').replace(LOGO_URL, 'img/logo-kalmea.jpg');
   if (/file:\/\//.test(body)) throw new Error(`${id}: a file:// link is left in the body`);
   DATA[id] = { css: shadowCss(styleOf(h)), items: { [id]: body } };
   copyFileSync(path.join(OUT, `${id}.pdf`), path.join(D, 'pdf/bonuses', `${id}.pdf`));
@@ -125,16 +125,20 @@ if (TRACK_ON) {
   }
 }
 
-// ---- pictures the cards use: smaller copies (the cards print at about 9 cm wide)
+// ---- pictures: smaller copies (a card prints its picture about 9 cm wide, the logo about 4 cm), and the logo flattened
+// onto the cream page colour as a JPEG (a transparent PNG is stored twice in every PDF, picture and mask)
 {
   const py = `import sys
 from PIL import Image
 src, dst = sys.argv[1], sys.argv[2]
+logo = Image.open(f'{src}/logo-kalmea.png').convert('RGBA')
+logo.thumbnail((420, 420))
+bg = Image.new('RGB', logo.size, (0xFB, 0xF8, 0xF1)); bg.paste(logo, mask=logo.split()[3])
+bg.save(f'{dst}/logo-kalmea.jpg', quality=88, optimize=True)
 for f in sys.argv[3:]:
-    im = Image.open(f'{src}/{f}')
-    im.thumbnail((900, 900))
-    if f.endswith('.png'): im.save(f'{dst}/{f}', optimize=True)
-    else: im.convert('RGB').save(f'{dst}/{f}', quality=80, optimize=True, progressive=True)`;
+    im = Image.open(f'{src}/{f}').convert('RGB')
+    im.thumbnail((720, 720))
+    im.save(f'{dst}/{f}', quality=74, optimize=True, progressive=True)`;
   execFileSync('python3', ['-I', '-c', py, path.join(DIR, 'images'), path.join(D, 'img'), ...PHOTOS]);
 }
 

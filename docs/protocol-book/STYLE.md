@@ -53,6 +53,7 @@ These rules apply to every protocol in the book (target: 500). Sample: `protocol
   They do not appear in the book at all, not even as an explanation card (the owner's decision). Only a general line in the
   contraindications/referral to a doctor, where relevant.
 - **No 'doctor's approval' (owner's decision):** apart from lesions in plasma treatment (a doctor's diagnosis that the lesion is benign), a cosmetician does not need a doctor's approval. She has to assess well and decide whether she can treat or not. The protocol gives her the criteria: what to treat, what to adjust (stricter column), what not to treat, and when to **refer** to a doctor (suspected lesion, infection, severe acne, a reaction that does not pass). Pregnancy and breastfeeding (stricter, owner's decision): a classic facial (cleansing, gentle extractions, mask, massage, moisture and soothing) is permitted. Everything else is stricter: no acid peels at all, no devices (current, RF, LED, ultrasound, microdermabrasion, hydro), no needles, plasma, body devices, spray tanning, lash lift, lamination or tint. Only with caution and after a conversation: an enzymatic peel, waxing, gel with good ventilation, lash extensions.
+- **Upper eyelid plasma (11.22) stays in the book (owner's decision, Dec 2026):** only for a cosmetician with dedicated practical eyelid-plasma training; reading the protocol is not enough, and the protocol says so in its prerequisites.
 
 ## Copyright
 - Brand protocols and articles are research only. We take facts (ranges, order, contraindications), never wording,
