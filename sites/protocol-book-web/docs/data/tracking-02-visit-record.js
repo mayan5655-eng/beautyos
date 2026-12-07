@@ -1,0 +1,1 @@
+(window.DD=window.DD||{})["tracking-02-visit-record"]={"css":".pg{width:182mm;height:268mm;display:flex;align-items:center;justify-content:center;break-after:page}.pg:last-child{break-after:auto}.pg img{max-width:100%;max-height:100%;display:block}","items":{"02-visit-record":"<div class=\"pg\"><img src=\"img/tracking/02-visit-record-1.jpg\" alt=\"\"></div>"}};

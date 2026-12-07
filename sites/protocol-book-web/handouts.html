@@ -1,6 +1,6 @@
-<!doctype html><html lang="he" dir="rtl"><head><meta name="robots" content="noindex,nofollow"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon.png"><meta name="theme-color" content="#1F3A30"><script>(function(){var ok=false;try{ok=localStorage.getItem('pb-unlock')==="13kisqe"}catch(e){}
+<!doctype html><html lang="he" dir="rtl"><head><meta name="robots" content="noindex,nofollow"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-192.png"><meta name="theme-color" content="#1F3A30"><script>(function(){var ok=false;try{ok=localStorage.getItem('pb-unlock')==="13kisqe"}catch(e){}
 if(!ok&&!/(^|\/)(index\.html)?$/.test(location.pathname))location.replace('index.html');
-if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js');})()</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost'))navigator.serviceWorker.register('sw.js');})()</script><script src="fx.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>דפי הנחיות ללקוחה</title><style>
 @font-face{font-family:Heebo;src:url(Heebo.ttf);font-weight:100 900}
 :root{--g:#1F3A30;--p:#E9A9A1;--pe:#FBEDE9;--s:#DCE4D5;--c:#FBF8F1}
@@ -21,8 +21,8 @@ h2{font-size:21px;margin:14px 0 4px}.meta{font-size:14px;color:#3d564b}
 @media print{body{background:#fff;max-width:none;padding:0}.bar,.top,.np{display:none!important}.sheet{border:0;border-radius:0;margin:0;padding:0;break-after:page;break-inside:avoid}body.one .sheet{break-after:auto}.box{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 @page{size:A4;margin:16mm}
 </style><style>.pbnav{position:sticky;top:0;z-index:50;display:flex;gap:6px;overflow-x:auto;background:#1F3A30;padding:8px 10px;margin:-22px -16px 14px;scrollbar-width:none}
-.pbnav a{flex:none;color:#fff;text-decoration:none;font:600 14px Heebo,sans-serif;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.12)}.pbnav a.on{background:#E9A9A1;color:#1F3A30}
-.bar,.box{top:50px}#res{scroll-margin-top:120px}@media print{.pbnav{display:none}}</style></head><body><nav class="pbnav" aria-label="ניווט"><a href="index.html">חיפוש</a><a href="finder.html">מצאי פרוטוקול</a><a href="moments.html">מה עושים כשזה קורה</a><a href="forms.html">טפסים</a><a href="handouts.html" class="on">דפים ללקוחה</a></nav>
+.pbnav a{flex:none;display:inline-flex;align-items:center;min-height:40px;color:#fff;text-decoration:none;font:600 14px Heebo,sans-serif;padding:0 13px;border-radius:999px;background:rgba(255,255,255,.12)}.pbnav a.on{background:#E9A9A1;color:#1F3A30}
+.bar,.box{top:56px}#res{scroll-margin-top:126px}@media print{.pbnav{display:none}}</style></head><body><nav class="pbnav" aria-label="ניווט"><a href="index.html">חיפוש</a><a href="finder.html">מצאי פרוטוקול</a><a href="moments.html">מה עושים כשזה קורה</a><a href="forms.html">טפסים</a><a href="handouts.html" class="on">דפים ללקוחה</a><a href="docs/index.html">מסמכים להדפסה</a></nav>
 <div class="top"><h1>דפי הנחיות ללקוחה</h1><p class="sub">דף אחד לכל טיפול, עם הלוגו שלך. מוסיפים פעם אחת את הלוגו, שם העסק והטלפון, בוחרים טיפול ומדפיסים או שומרים כ-PDF לשליחה בוואטסאפ.</p></div>
 <div class="bar"><input id="bn" placeholder="שם העסק"><input id="bp" placeholder="טלפון"><label class="btn l">הלוגו שלך<input type="file" id="lg" accept="image/*" hidden></label><button class="btn l" id="lgx" hidden>הסרת לוגו</button>
 <select id="ch"><option value="">כל הפרקים</option><option value="2">2. ייעוץ ואבחון עור</option><option value="3">3. טיפולי פנים קלאסיים</option><option value="4">4. טיפולי פנים לפי מצב העור</option><option value="5">5. אזור העיניים והשפתיים</option><option value="6">6. פילינג כימי</option><option value="7">7. קילוף אנזימטי, מכני וצמחי</option><option value="8">8. מכשירים: הידרו, מיקרודרם, אולטרסוני ודרמפליינינג</option><option value="9">9. מכשירים: זרמים</option><option value="10">10. מכשירים: אור, חמצן וקור</option><option value="11">11. מיקרונידלינג, מזותרפיה ללא הזרקה ופלזמה</option><option value="12">12. טכניקות עיסוי פנים</option><option value="13">13. אוכלוסיות מיוחדות</option><option value="14">14. לפני אירוע, עונות השנה ואחרי פרוצדורה</option><option value="15">15. שעווה וסוכר</option><option value="16">16. חוט וגבות</option><option value="17">17. ריסים</option><option value="18">18. מניקור</option><option value="19">19. ג'ל, בנייה, אקריל והסרה</option><option value="20">20. פדיקור</option><option value="21">21. גוף: פילינג, עטיפות, טיפול גב ואקנה בגוף</option><option value="22">22. מכשירי גוף ועיצוב</option><option value="23">23. שיזוף עצמי והתזה</option><option value="24">24. תוכניות טיפוח ביתי</option></select><input id="fq" placeholder="חיפוש טיפול לפי שם או מספר"></div>
@@ -74,7 +74,7 @@ h2{font-size:21px;margin:14px 0 4px}.meta{font-size:14px;color:#3d564b}
 <div class="hd"><img class="logo" alt="" hidden><div class="biz"><b class="bname"></b><span class="bphone"></span></div></div>
 <h2>אחרי הטיפול: מבחן רגישות למכשירים</h2>
 <div class="meta">תאריך הטיפול: <span class="ln"></span> &nbsp; התור הבא: <span class="ln"></span></div>
-<div class="box exp"><h3>מה צפוי בימים הקרובים</h3><p>למה: אדמומיות שנשארת יותר מיום-יומיים, שלפוחית או כתם אחרי מכשיר הם סימן שהעור הגיב חזק. זה משנה את כל התוכנית.</p></div>
+<div class="box exp"><h3>מה צפוי בימים הקרובים</h3><p>למה: אדמומיות שנשארת יותר מיום או יומיים, שלפוחית או כתם אחרי מכשיר הם סימן שהעור הגיב חזק. זה משנה את כל התוכנית.</p></div>
 <div class="box"><h3>מה עושים בבית</h3><ul><li>אדמומיות קלה עוברת בדרך כלל תוך שעות</li><li>לצלם ולהודיע אם מופיעים כתם כהה, סימן כחול, שלפוחית או נפיחות</li><li>קרם הגנה כל בוקר</li><li>בלי סאונה וחום על האזור באותו יום</li></ul></div>
 <div class="box said"><h3>כמו שדיברנו</h3><p>אם מחר תראי באזור הזה כתם, סימן כחול או שלפוחית, תצלמי ותשלחי לי לפני הטיפול.</p></div>
 <div class="box call"><h3>מתי להתקשר אליי</h3><p>אם משהו מדאיג אותך, או שהתחושה מתחזקת במקום להירגע, התקשרי אליי. עדיף לשאול מוקדם.</p></div>
@@ -131,7 +131,7 @@ h2{font-size:21px;margin:14px 0 4px}.meta{font-size:14px;color:#3d564b}
 <div class="meta">תאריך הטיפול: <span class="ln"></span> &nbsp; התור הבא: <span class="ln"></span></div>
 <div class="box exp"><h3>מה צפוי בימים הקרובים</h3><p>למה: לקוחה שיודעת בדיוק למה היא אלרגית מגינה על עצמה גם מחוץ למכון שלך.</p></div>
 <div class="box"><h3>מה עושים בבית</h3><ul><li>לפנות לרופא עור לבירור אלרגיה, ולחזור עם מה שנמצא</li><li>לא לנסות לבד "חלופות" מאותה משפחה של חומרים</li><li>לספר על האלרגיה בכל מכון ולכל מטפלת</li><li>בתגובה בבית: לשטוף במים פושרים, לא למרוח תכשיר חדש, ובקושי בנשימה לפנות מיד לעזרה רפואית</li></ul></div>
-<div class="box said"><h3>כמו שדיברנו</h3><p>כדאי שרופאת עור תעשה לך בירור אלרגיה. תחזרי אליי עם התוצאות, ובינתיים יש הרבה טיפולים שאנחנו יכולות לעשות בלעדיו.</p></div>
+<div class="box said"><h3>כמו שדיברנו</h3><p>כדאי שרופאת עור תעשה לך בירור אלרגיה. תחזרי אליי עם התוצאות, ובינתיים יש הרבה טיפולים שאנחנו יכולות לעשות בלי החומר הזה.</p></div>
 <div class="box call"><h3>מתי להתקשר אליי</h3><p>אם משהו מדאיג אותך, או שהתחושה מתחזקת במקום להירגע, התקשרי אליי. עדיף לשאול מוקדם.</p></div>
 <div class="note">הערות אישיות: <div class="ln wide"></div><div class="ln wide"></div></div>
 <div class="np"><button onclick="printOne('s2.10')">הדפסה / PDF</button></div>
@@ -158,9 +158,9 @@ h2{font-size:21px;margin:14px 0 4px}.meta{font-size:14px;color:#3d564b}
 <div class="note">הערות אישיות: <div class="ln wide"></div><div class="ln wide"></div></div>
 <div class="np"><button onclick="printOne('s2.12')">הדפסה / PDF</button></div>
 </section>
-<section class="sheet" id="s2.13" data-ch="2" data-t="אישור חזרה לטיפולים אחרי פרוצדורה רפואית 2.13">
+<section class="sheet" id="s2.13" data-ch="2" data-t="חזרה לטיפולים אחרי פרוצדורה רפואית 2.13">
 <div class="hd"><img class="logo" alt="" hidden><div class="biz"><b class="bname"></b><span class="bphone"></span></div></div>
-<h2>אחרי הטיפול: אישור חזרה לטיפולים אחרי פרוצדורה רפואית</h2>
+<h2>אחרי הטיפול: חזרה לטיפולים אחרי פרוצדורה רפואית</h2>
 <div class="meta">תאריך הטיפול: <span class="ln"></span> &nbsp; התור הבא: <span class="ln"></span></div>
 <div class="box exp"><h3>מה צפוי בימים הקרובים</h3><p>למה: רוב הבעיות אחרי פרוצדורה קורות בשבועות הראשונים, מחום, שמש ולחץ. סימני החירום לא מחכים לטיפול הבא.</p></div>
 <div class="box"><h3>מה עושים בבית</h3><ul><li>להמשיך לפי ההנחיות של המרפאה, גם אם הן מחמירות יותר משלך</li><li>קרם הגנה כל בוקר, ואחרי לייזר הגנה קפדנית והימנעות משמש בשבועות הראשונים</li><li>לא לעסות ולא ללחוץ על אזור שהוזרק עד סוף התקופה שנאמרה לה</li><li>חיוורון, עור כחלחל, כאב שמתגבר או שינוי בראייה אחרי הזרקה: מיד למרפאה או לחדר מיון</li></ul></div>
@@ -229,7 +229,7 @@ h2{font-size:21px;margin:14px 0 4px}.meta{font-size:14px;color:#3d564b}
 <h2>אחרי הטיפול: ניקוי עדין יחיד</h2>
 <div class="meta">תאריך הטיפול: <span class="ln"></span> &nbsp; התור הבא: <span class="ln"></span></div>
 <div class="box exp"><h3>מה צפוי בימים הקרובים</h3><p>למה בדיקה על הזרוע: האקדמיה האמריקאית לדרמטולוגיה ממליצה לעור עם רוזציאה לנסות מוצר חדש כמה ימים על אזור קטן לפני שמורחים על הפנים.</p></div>
-<div class="box"><h3>מה עושים בבית</h3><ul><li>לבית: אותו מנקה עדין, בקצות האצבעות ובמים פושרים</li><li>בלי מגבוני רחצה, ספוגים ומברשות ניקוי</li><li>מוצר חדש בודקים קודם על אזור קטן בפנים הזרוע</li><li>קרם הגנה מינרלי כל בוקר</li></ul></div>
+<div class="box"><h3>מה עושים בבית</h3><ul><li>לבית: אותו מנקה עדין, בקצות האצבעות ובמים פושרים</li><li>בלי מגבוני רחצה, ספוגים ומברשות ניקוי</li><li>מוצר חדש בודקים קודם על אזור קטן בצד הפנימי של הזרוע</li><li>קרם הגנה מינרלי כל בוקר</li></ul></div>
 <div class="box said"><h3>כמו שדיברנו</h3><p>בבית אותו דבר: קצות אצבעות, מים פושרים, ובלי מגבונים.</p></div>
 <div class="box call"><h3>מתי להתקשר אליי</h3><p>אם משהו מדאיג אותך, או שהתחושה מתחזקת במקום להירגע, התקשרי אליי. עדיף לשאול מוקדם.</p></div>
 <div class="note">הערות אישיות: <div class="ln wide"></div><div class="ln wide"></div></div>
@@ -1383,7 +1383,7 @@ h2{font-size:21px;margin:14px 0 4px}.meta{font-size:14px;color:#3d564b}
 <div class="hd"><img class="logo" alt="" hidden><div class="biz"><b class="bname"></b><span class="bphone"></span></div></div>
 <h2>אחרי הטיפול: פילינג לאזור הזקן: גודש ופצעוני גילוח</h2>
 <div class="meta">תאריך הטיפול: <span class="ln"></span> &nbsp; התור הבא: <span class="ln"></span></div>
-<div class="box exp"><h3>מה צפוי בימים הקרובים</h3><p>ורוד קל ויובש ל-2–3 ימים. השינוי הדרגתי ושונה מלקוחה ללקוחה. משווים תמונות באמצע הסדרה ובסופה.</p></div>
+<div class="box exp"><h3>מה צפוי בימים הקרובים</h3><p>ורוד קל ויובש ל-2–3 ימים. השינוי הדרגתי ושונה מלקוח ללקוח. משווים תמונות באמצע הסדרה ובסופה.</p></div>
 <div class="box"><h3>מה עושים בבית</h3><ul><li>לא לגלח לפי הטבלה. אחר כך סכין חדשה, ג'ל גילוח, ובכיוון הצמיחה</li><li>48 שעות: בלי סאונה, חדר כושר או מים חמים מאוד</li><li>בלי אפטרשייב עם אלכוהול ובלי חומצות 5–7 ימים</li><li>SPF כל בוקר</li></ul></div>
 <div class="box said"><h3>כמו שדיברנו</h3><p>לא לגלח עד הזמן שקבענו, ואחר כך סכין חדשה ובכיוון הצמיחה. בלי אפטרשייב עם אלכוהול השבוע.</p></div>
 <div class="box call"><h3>מתי להתקשר אליי</h3><p>אם משהו מדאיג אותך, או שהתחושה מתחזקת במקום להירגע, התקשרי אליי. עדיף לשאול מוקדם.</p></div>
@@ -1802,7 +1802,7 @@ h2{font-size:21px;margin:14px 0 4px}.meta{font-size:14px;color:#3d564b}
 <h2>אחרי הטיפול: אנזים ו-PHA לעור במחסום פגוע</h2>
 <div class="meta">תאריך הטיפול: <span class="ln"></span> &nbsp; התור הבא: <span class="ln"></span></div>
 <div class="box exp"><h3>מה צפוי בימים הקרובים</h3><p>עור רך ופחות מחוספס, בלי קילוף נראה. השיפור במחסום מצטבר לאורך כמה טיפולים, יחד עם הבית.</p></div>
-<div class="box"><h3>מה עושים בבית</h3><ul><li>72 שעות: רק מנקה עדין, קרם מחסום ו-SPF50</li><li>לפי העמודה (3–7 ימים): בלי חומצות, רטינול ומברשות</li><li>בלי מים חמים מאוד על הפנים</li><li>אם מופיע עקצוץ מקרם רגיל, לספר לך</li></ul></div>
+<div class="box"><h3>מה עושים בבית</h3><ul><li>72 שעות: רק מנקה עדין, קרם מחסום ו-SPF50</li><li>לפי העמודה (3–5 ימים): בלי חומצות, רטינול ומברשות</li><li>בלי מים חמים מאוד על הפנים</li><li>אם מופיע עקצוץ מקרם רגיל, לספר לך</li></ul></div>
 <div class="box said"><h3>כמו שדיברנו</h3><p>שלושה ימים רק את הקרם הזה ומנקה עדין. בלי שום חומצה.</p></div>
 <div class="box call"><h3>מתי להתקשר אליי</h3><p>אם משהו מדאיג אותך, או שהתחושה מתחזקת במקום להירגע, התקשרי אליי. עדיף לשאול מוקדם.</p></div>
 <div class="note">הערות אישיות: <div class="ln wide"></div><div class="ln wide"></div></div>
@@ -3704,7 +3704,7 @@ h2{font-size:21px;margin:14px 0 4px}.meta{font-size:14px;color:#3d564b}
 <div class="hd"><img class="logo" alt="" hidden><div class="biz"><b class="bname"></b><span class="bphone"></span></div></div>
 <h2>אחרי הטיפול: היגיינת עמדת שעווה</h2>
 <div class="meta">תאריך הטיפול: <span class="ln"></span> &nbsp; התור הבא: <span class="ln"></span></div>
-<div class="box exp"><h3>מה צפוי בימים הקרובים</h3><p>למה הלקוחה שותפה: יבלות ומוליסקום מתפשטים גם בבית, במגבת משותפת ובגירוד. ההדרכה ממשיכה את מה שעשית בעמדה.</p></div>
+<div class="box exp"><h3>מה צפוי בימים הקרובים</h3><p>למה הלקוחה שותפה: יבלות ומולוסקום מתפשטים גם בבית, במגבת משותפת ובגירוד. ההדרכה ממשיכה את מה שעשית בעמדה.</p></div>
 <div class="box"><h3>מה עושים בבית</h3><ul><li>הלקוחה שוטפת ידיים לפני שהיא נוגעת באזור בבית</li><li>מגבת אישית בלבד באזור בימים הראשונים</li><li>לא לחלוק סכין גילוח או פינצטה עם אחרים</li><li>לפנות אם מופיעות בליטות חדשות שמתפשטות</li></ul></div>
 <div class="box said"><h3>כמו שדיברנו</h3><p>בימים הקרובים מגבת אישית בלבד, ולא לחלוק סכין או פינצטה.</p></div>
 <div class="box call"><h3>מתי להתקשר אליי</h3><p>אם משהו מדאיג אותך, או שהתחושה מתחזקת במקום להירגע, התקשרי אליי. עדיף לשאול מוקדם.</p></div>
@@ -4190,7 +4190,7 @@ h2{font-size:21px;margin:14px 0 4px}.meta{font-size:14px;color:#3d564b}
 <div class="meta">תאריך הטיפול: <span class="ln"></span> &nbsp; התור הבא: <span class="ln"></span></div>
 <div class="box exp"><h3>מה צפוי בימים הקרובים</h3><p>למה: עור יבש נסדק, וסדק בקפל הוא פתח לחיידקים. תלישת עור מושכת גם עור חי ופותחת פצע קטן שלא רואים.</p></div>
 <div class="box"><h3>מה עושים בבית</h3><ul><li>שמן קוטיקולה פעם או פעמיים ביום, בעיקר לפני השינה</li><li>כפפות לשטיפת כלים ולניקיון עם חומרים</li><li>לא לתלוש עור מת: לגזור בגוזז נקי או להשאיר לטיפול הבא</li><li>שמן קוטיקולה מתחיל רק אחרי שהלק התייבש או אחרי הג'ל, לא לפני</li><li>אדמומיות או כאב בקפל ביומיים שאחרי: לפנות אלייך מיד</li></ul></div>
-<div class="box said"><h3>כמו שדיברנו</h3><p>שמן על הבסיס כל ערב מעכשיו, אבל רק על הלק, לא לפני שהוא יבש.</p></div>
+<div class="box said"><h3>כמו שדיברנו</h3><p>שמן על הבסיס של הציפורן כל ערב, אבל רק אחרי שהלק התייבש לגמרי.</p></div>
 <div class="box call"><h3>מתי להתקשר אליי</h3><p>אם משהו מדאיג אותך, או שהתחושה מתחזקת במקום להירגע, התקשרי אליי. עדיף לשאול מוקדם.</p></div>
 <div class="note">הערות אישיות: <div class="ln wide"></div><div class="ln wide"></div></div>
 <div class="np"><button onclick="printOne('s18.2')">הדפסה / PDF</button></div>
@@ -4800,9 +4800,9 @@ h2{font-size:21px;margin:14px 0 4px}.meta{font-size:14px;color:#3d564b}
 <div class="note">הערות אישיות: <div class="ln wide"></div><div class="ln wide"></div></div>
 <div class="np"><button onclick="printOne('s20.5')">הדפסה / PDF</button></div>
 </section>
-<section class="sheet" id="s20.6" data-ch="20" data-t="פילינג אוריאה לעקבים 20.6">
+<section class="sheet" id="s20.6" data-ch="20" data-t="ריכוך עור קשה בעקבים באוריאה 20.6">
 <div class="hd"><img class="logo" alt="" hidden><div class="biz"><b class="bname"></b><span class="bphone"></span></div></div>
-<h2>אחרי הטיפול: פילינג אוריאה לעקבים</h2>
+<h2>אחרי הטיפול: ריכוך עור קשה בעקבים באוריאה</h2>
 <div class="meta">תאריך הטיפול: <span class="ln"></span> &nbsp; התור הבא: <span class="ln"></span></div>
 <div class="box exp"><h3>מה צפוי בימים הקרובים</h3><p>למה: העור שהתרכך ממשיך להשתחרר. תלישה ופצירה נוספת בבית מגיעות לעור חי.</p></div>
 <div class="box"><h3>מה עושים בבית</h3><ul><li>קרם אוריאה ביתי על העקב כל ערב, לא בין האצבעות</li><li>עור מת יכול להמשיך להתקלף בעדינות כמה ימים. לא לתלוש</li><li>בלי פילינג ביתי ובלי פצירה בבית שבוע</li><li>צריבה, אדמומיות או שלפוחית בימים שאחרי: לשטוף ולפנות אלייך</li></ul></div>
@@ -4910,9 +4910,9 @@ h2{font-size:21px;margin:14px 0 4px}.meta{font-size:14px;color:#3d564b}
 <div class="note">הערות אישיות: <div class="ln wide"></div><div class="ln wide"></div></div>
 <div class="np"><button onclick="printOne('s20.15')">הדפסה / PDF</button></div>
 </section>
-<section class="sheet" id="s20.16" data-ch="20" data-t="פדיקור בהיריון 20.16">
+<section class="sheet" id="s20.16" data-ch="20" data-t="פדיקור בהריון 20.16">
 <div class="hd"><img class="logo" alt="" hidden><div class="biz"><b class="bname"></b><span class="bphone"></span></div></div>
-<h2>אחרי הטיפול: פדיקור בהיריון</h2>
+<h2>אחרי הטיפול: פדיקור בהריון</h2>
 <div class="meta">תאריך הטיפול: <span class="ln"></span> &nbsp; התור הבא: <span class="ln"></span></div>
 <div class="box exp"><h3>מה צפוי בימים הקרובים</h3><p>למה: הרמת רגליים עוזרת לנוזלים לחזור. שני הסימנים האחרונים הם מצבים שרופא צריך לראות באותו יום.</p></div>
 <div class="box"><h3>מה עושים בבית</h3><ul><li>להרים רגליים כמה פעמים ביום, ולא לשבת עם רגל על רגל לאורך זמן</li><li>נעליים נוחות ורחבות, כי כף הרגל יכולה לגדול בהריון</li><li>נפיחות פתאומית בפנים או בידיים, כאב ראש חזק או טשטוש ראייה: לרופא מיד</li><li>שוק אחת נפוחה, חמה או כואבת: לרופא מיד</li></ul></div>
@@ -5289,7 +5289,7 @@ h2{font-size:21px;margin:14px 0 4px}.meta{font-size:14px;color:#3d564b}
 <h2>אחרי הטיפול: הכנה לשיזוף: הסרת שיער ופילינג יום לפני</h2>
 <div class="meta">תאריך הטיפול: <span class="ln"></span> &nbsp; התור הבא: <span class="ln"></span></div>
 <div class="box exp"><h3>מה צפוי בימים הקרובים</h3><p>למה בלי שמן: שמן שנשאר על העור יוצר כתמים בהירים, כי ה-DHA לא מגיע לעור שמתחתיו.</p></div>
-<div class="box"><h3>מה עושים בבית</h3><ul><li>לבדוק את אזור הבדיקה עד מחר, ולשלוח תמונה אם יש אדמומיות או גרד</li><li>לא לגלח ולא למרוח שמן גוף עד השיזוף</li><li>בלי שמש וסאונה עד השיזוף</li><li>להגיע עם עור נקי ובגדים רחבים וכהים</li></ul></div>
+<div class="box"><h3>מה עושים בבית</h3><ul><li>לבדוק את אזור הבדיקה עד יום השיזוף, ולשלוח תמונה אם יש אדמומיות או גרד</li><li>לא לגלח ולא למרוח שמן גוף עד השיזוף</li><li>בלי שמש וסאונה עד השיזוף</li><li>להגיע עם עור נקי ובגדים רחבים וכהים</li></ul></div>
 <div class="box said"><h3>כמו שדיברנו</h3><p>מחר תבואי נקייה: בלי דאודורנט, בלי שמן ובלי לגלח. ובגדים רחבים וכהים.</p></div>
 <div class="box call"><h3>מתי להתקשר אליי</h3><p>אם משהו מדאיג אותך, או שהתחושה מתחזקת במקום להירגע, התקשרי אליי. עדיף לשאול מוקדם.</p></div>
 <div class="note">הערות אישיות: <div class="ln wide"></div><div class="ln wide"></div></div>

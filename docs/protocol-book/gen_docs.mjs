@@ -323,7 +323,16 @@ const missing = ITEMS.filter((i) => !existsSync(path.join(D, i.pdf)));
 if (missing.length && !ONLY) throw new Error(`missing PDFs: ${missing.map((i) => i.pdf).join(', ')}`);
 
 // ---- web edition
-if (existsSync(path.join(OUT, 'web'))) { rmSync(path.join(OUT, 'web', 'docs'), { recursive: true, force: true }); cpSync(D, path.join(OUT, 'web', 'docs'), { recursive: true }); }
+// web copy: the per-item PDFs of cards and handouts (about 55 MB, regenerated with new bytes on every build) stay out of
+// the site; there each one prints from the page itself. Forms, tracking and bonus PDFs stay downloadable.
+const WEB_SKIP = ['pdf/cards', 'pdf/handouts'];
+if (existsSync(path.join(OUT, 'web'))) {
+  const W = path.join(OUT, 'web', 'docs');
+  rmSync(W, { recursive: true, force: true });
+  cpSync(D, W, { recursive: true, filter: (src) => !WEB_SKIP.some((d) => src.startsWith(path.join(D, d))) });
+  const ix = path.join(W, 'index.html');
+  writeFileSync(ix, readFileSync(ix, 'utf8').replace(new RegExp(`<a class="ln" href="(${WEB_SKIP.join('|')})/[^"]*"[^>]*>[^<]*</a>`, 'g'), ''));
+}
 
 const du = (p) => execFileSync('du', ['-sm', p]).toString().split('\t')[0];
 const by = Object.fromEntries(CATS.map(([c]) => [c, ITEMS.filter((i) => i.cat === c).length]));
