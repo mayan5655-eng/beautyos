@@ -17,7 +17,7 @@
 // Usage: node gen_docs.mjs   (after render.mjs, gen_handouts.mjs, gen_bonuses.mjs; optional gen_tracking.mjs)
 //   -> out/docs/ (index.html, data/, img/, pdf/), and out/web/docs/ when out/web exists. make_bundle.mjs copies out/docs.
 //   DOCS_ONLY=forms,cards   build only these categories' PDFs (quick checks; the page still lists everything)
-import { readFileSync, writeFileSync, mkdirSync, rmSync, readdirSync, existsSync, copyFileSync, statSync, cpSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, rmSync, readdirSync, existsSync, copyFileSync, cpSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { createRequire } from 'node:module';
 import path from 'node:path';
@@ -159,7 +159,7 @@ const FONTS = [['Heebo-400', '100 450'], ['Heebo-500', '451 550'], ['Heebo-700',
   .map(([f, w]) => `@font-face{font-family:Heebo;src:url(data:font/ttf;base64,${readFileSync(path.join(DIR, `../../public/design-fonts/${f}.ttf`)).toString('base64')});font-weight:${w}}`).join('\n');
 
 function page(pages = {}) {
-  const fmt = (n) => (n ? `${n} ${n === 1 ? 'עמוד' : 'עמודים'}` : '');
+  const fmt = (n) => (n ? (n === 1 ? 'עמוד אחד' : `${n} עמודים`) : '');
   const row = (i) => `<li class="it" data-k="${esc(i.k)}" data-q="${esc([i.title, i.num, i.sub, i.group && CH[i.group]].filter(Boolean).join(' '))}">
 <label><input type="checkbox" value="${esc(i.k)}"><span class="tt">${i.num ? `<bdi class="num">${esc(i.num)}</bdi>` : ''}<b>${esc(i.title)}</b>${i.sub ? `<small>${esc(i.sub)}</small>` : ''}</span></label>
 <span class="pg">${fmt(pages[i.pdf])}</span><a class="ln" href="${esc(i.pdf)}" target="_blank" rel="noopener">פתיחה</a><a class="ln" href="${esc(i.pdf)}" download>הורדה</a></li>`;
@@ -197,7 +197,7 @@ ul{list-style:none;margin:0;padding:0}
 .it label{flex:1;display:flex;gap:10px;align-items:flex-start;cursor:pointer;min-width:0}
 input[type=checkbox]{width:20px;height:20px;accent-color:var(--g);flex:none;margin:2px 0 0}
 .tt{min-width:0}.tt b{font-weight:600}.tt small{display:block;font-size:13px;color:var(--i2);line-height:1.35}
-.num{display:inline-block;font-size:12px;font-weight:700;background:var(--s);border-radius:6px;padding:0 6px;margin-inline-end:6px;direction:ltr}
+.num{display:inline-block;font-size:12px;font-weight:700;background:var(--s);border-radius:6px;padding:0 6px;margin-left:6px;direction:ltr}
 .pg{font-size:12px;color:var(--i2);white-space:nowrap}
 .ln{font-size:13px;font-weight:700;color:var(--g);text-decoration:none;border:1px solid var(--s);border-radius:99px;padding:3px 10px;white-space:nowrap}
 .ln:hover{background:var(--s)}
@@ -263,7 +263,7 @@ const mark=(cb,list)=>{const n=list.filter(b=>b.checked).length;cb.checked=list.
 const chosen=()=>$$('.it input:checked').map(b=>b.value);
 function sync(){$$('.cat').forEach(c=>mark(c.querySelector('.selc'),boxes(c)));$$('details.grp').forEach(d=>mark(d.querySelector('.selg'),boxes(d)));
 const k=chosen(),pg=k.reduce((a,x)=>a+(ITEMS[x].p||0),0);
-sel.textContent=k.length?(k.length===1?'נבחר מסמך אחד':'נבחרו '+k.length+' מסמכים')+(pg?', '+pg+' עמודים':''):'לא נבחרו מסמכים';go.disabled=clr.disabled=!k.length}
+sel.textContent=k.length?(k.length===1?'נבחר מסמך אחד':'נבחרו '+k.length+' מסמכים')+(pg?', '+(pg===1?'עמוד אחד':pg+' עמודים'):''):'לא נבחרו מסמכים';go.disabled=clr.disabled=!k.length}
 document.addEventListener('change',e=>{const t=e.target;if(t.matches('.selc'))boxes(t.closest('.cat')).forEach(b=>b.checked=t.checked);
 else if(t.matches('.selg'))boxes(t.closest('details')).forEach(b=>b.checked=t.checked);if(t.type==='checkbox')sync()});
 $$('summary label.all').forEach(l=>l.addEventListener('click',e=>e.stopPropagation()));

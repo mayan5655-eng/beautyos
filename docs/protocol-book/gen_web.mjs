@@ -27,7 +27,7 @@ const HEAD = `<meta name="robots" content="noindex,nofollow"><link rel="manifest
 const NAV_CSS = `<style>.pbnav{position:sticky;top:0;z-index:50;display:flex;gap:6px;overflow-x:auto;background:#1F3A30;padding:8px 10px;margin:-22px -16px 14px;scrollbar-width:none}
 .pbnav a{flex:none;display:inline-flex;align-items:center;min-height:40px;color:#fff;text-decoration:none;font:600 14px Heebo,sans-serif;padding:0 13px;border-radius:999px;background:rgba(255,255,255,.12)}.pbnav a.on{background:#E9A9A1;color:#1F3A30}
 .bar,.box{top:56px}#res{scroll-margin-top:126px}@media print{.pbnav{display:none}}</style>`;
-const nav = on => `<nav class="pbnav" aria-label="ניווט">${[['index.html', 'חיפוש'], ['finder.html', 'מצאי פרוטוקול'], ['moments.html', 'מה עושים כשזה קורה'], ['forms.html', 'טפסים'], ['handouts.html', 'דפים ללקוחה']]
+const nav = on => `<nav class="pbnav" aria-label="ניווט">${[['index.html', 'חיפוש'], ['finder.html', 'מצאי פרוטוקול'], ['moments.html', 'מה עושים כשזה קורה'], ['forms.html', 'טפסים'], ['handouts.html', 'דפים ללקוחה'], ['docs/index.html', 'מסמכים להדפסה']]
   .map(([h, t]) => `<a href="${h}"${h === on ? ' class="on"' : ''}>${t}</a>`).join('')}</nav>`;
 const fixFont = h => h.replace(/url\([^)]*Heebo\.ttf\)/g, 'url(Heebo.ttf)');
 const inject = (h, on) => fixFont(h).replace('<head>', `<head>${HEAD}`).replace(/<\/style><\/head><body([^>]*)>/, `</style>${NAV_CSS}</head><body$1>${nav(on)}`);

@@ -359,7 +359,8 @@ html,body{background:none;padding:0}
 .tp h1{font-size:40pt}.tp .tl{font-size:18pt;font-weight:600;color:#3f574c}.tp p{font-size:12pt;max-width:140mm;color:#2f463c;line-height:1.5}
 .rule{width:22mm;height:2.5px;background:var(--p);border-radius:2px}
 .kalmeap .body{justify-content:center}.kp{margin:0 auto;max-width:132mm;background:var(--ss);border-radius:8mm;padding:16mm 14mm 14mm;display:flex;flex-direction:column;align-items:center;text-align:center;gap:5mm}
-.kp h1{font-size:24pt;line-height:1.25}.kp p{font-size:12pt;line-height:1.7;color:#2f463c}
+.kp h1{font-size:24pt;line-height:1.25}.kp p{font-size:12pt;line-height:1.7;color:#2f463c;text-wrap:balance}
+h1{text-wrap:balance}
 .kurl{font-size:12pt;font-weight:700;color:var(--g);text-decoration:none;border-bottom:1.5px solid var(--p);padding-bottom:.4mm;margin-top:1mm}
 .ed{margin-top:auto;font-size:10pt;line-height:1.6;display:flex;flex-direction:column;gap:2.5mm;padding-bottom:10mm}
 .how{display:flex;flex-direction:column;gap:2mm;background:#fff;border-radius:4mm;padding:3mm 4mm}.how>p{font-size:9.8pt}.hs{pointer-events:none}.how .box{border:1px solid var(--s)}
@@ -400,7 +401,7 @@ ${FIT_JS}
     let cs = [], ci = 0;
     const open = () => { const pg = shell.cloneNode(true); pg.classList.remove('shell'); book.appendChild(pg); up.push(pg); cs = conts(pg); ci = 0; };
     if (fill && fixed.length) cs = conts(fixed[fixed.length - 1]); else if (blocks.length) open();
-    const HEAD = cols ? '.ih,.ig,.tch' : 'h2,h2+p.sm';
+    const HEAD = cols ? '.ih,.ig,.tch' : 'h2,h2+p.sm,.gl-a:not(.gl-z)'; // the glossary never breaks after its first row
     const nfix = up.length;
     // a page that would hold only a few closing lines (the end of the glossary, the sources) goes back onto the page
     // before it, set a little tighter (.sq), when that makes it fit; otherwise nothing changes
