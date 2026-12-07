@@ -16,6 +16,7 @@ Open items, in order:
 2. DONE: start page points to the bonuses and recommends Acrobat Reader.
 
 3. DONE: make_bundle.mjs -> out/bundle (folder + zip, start page, fonts embedded).
+- DONE (owner approved Dec 2026): treatment tracking forms bonus, 11 forms in tracking/*.json, `node gen_tracking.mjs` after gen_bonuses.mjs and before make_bundle.mjs -> out/bonus-tracking.pdf, out/tracking/*.pdf, out/tracking.html. Lawyer to review once, like the intake forms.
 4. Layer-2 review workflow (run wf_be535d81-b4e): collect applied fixes and owner questions, rerun render/qa,
    rebuild book, bonuses, handouts, ask, web; send the owner the owner-decision list in Hebrew.
 5. build_spread print CSS: the max-width:900px media rule applies in print (extra page in single-protocol PDFs).

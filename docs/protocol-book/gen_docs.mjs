@@ -176,7 +176,7 @@ function page(pages = {}) {
 ${FONTS}
 @page{size:A4;margin:14mm}
 :root{--c:#FBF8F1;--g:#1F3A30;--p:#E9A9A1;--pe:#FBEDE9;--s:#DCE4D5;--i2:#3d564b}
-*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}[hidden]{display:none!important}
 body{font-family:Heebo,sans-serif;background:var(--c);color:var(--g);margin:0;font-size:16px;line-height:1.5}
 #app{max-width:820px;margin:0 auto;padding:20px 16px 110px}
 h1{font-size:28px;margin:0;line-height:1.2}.lead{color:var(--i2);margin:6px 0 14px}
