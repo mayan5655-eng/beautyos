@@ -239,6 +239,7 @@ writeFileSync(path.join(WEB, 'index.html'), ask);
 
 // 5) pictures, font, icon, manifest, offline cache, no indexing
 writeFileSync(path.join(WEB, 'manifest.webmanifest'), JSON.stringify({ name: 'ספר הפרוטוקולים', short_name: 'פרוטוקולים', lang: 'he', dir: 'rtl', start_url: 'index.html', display: 'standalone', background_color: '#FBF8F1', theme_color: '#1F3A30', id: './', scope: './', icons: [{ src: 'icon-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' }, { src: 'icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' }, { src: 'icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' }] }));
+writeFileSync(path.join(WEB, 'robots.txt'), 'User-agent: *\nDisallow: /\n'); // paid content: keep every page out of search engines
 writeFileSync(path.join(WEB, 'robots.txt'), 'User-agent: *\nDisallow: /\n');
 writeFileSync(path.join(WEB, 'sw.js'), `// network first, cache as fallback: pages already opened work without reception
 const C='pb-${VER}';self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(['index.html','finder.html','moments.html','Heebo.ttf','fx.js','icon.png'])))});
