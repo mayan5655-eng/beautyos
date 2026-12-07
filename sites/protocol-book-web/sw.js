@@ -1,5 +1,5 @@
 // network first, cache as fallback: pages already opened work without reception
-const C='pb-1thp9lo';self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(['index.html','finder.html','moments.html','Heebo.ttf','fx.js','icon.png'])))});
+const C='pb-2ogedy';self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(['index.html','finder.html','moments.html','Heebo.ttf','fx.js','icon.png'])))});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C).map(x=>caches.delete(x))))));
 // weak reception: after 3.5 seconds a saved copy is used if there is one (the network answer still refreshes the cache)
 self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||/\.mp4(\?|$)/.test(e.request.url)||new URL(e.request.url).origin!==location.origin)return;
