@@ -74,15 +74,18 @@ const SYN = [
   ['brows', 'brow', 'גבות'], ['lamination', 'למינציה'], ['pedicure', 'פדיקור'], ['manicure', 'מניקור'], ['ingrown', 'חודרנית'],
   ['הידרודרמבריזן', 'הידרפציאל', 'הידרהפציאל', 'hydrafacial', 'hydradermabrasion'], ['מיקרודרמבריישן', 'מיקרודרם', 'microdermabrasion'],
   ['דרמפליינינג', 'dermaplaning'], ['מיקרוזרם', 'microcurrent'], ['RF', 'רדיופרקוונסי', 'microneedlingrf'], ['LED', 'לד'], ['כלואזמה', 'מלזמה'],
-  ['ביתי', 'ביתית', 'בבית', 'home'], ['ניקוי', 'cleansing', 'facial', 'פציאל'],
+  ['ביתי', 'ביתית', 'בבית', 'home'], ['צילום', 'צילומי', 'מצלמים', 'לצלם', 'מצלמת', 'צילומים', 'תמונות'], ['ניקוי', 'cleansing', 'facial', 'פציאל'],
   ['נער', 'נערה', 'נוער', 'מתבגרת', 'קטינה'], ['שומה', 'שומות', 'נקודת חן', 'נגע', 'נגעים', 'ABCDE'], ['השתנתה', 'שינתה', 'שינוי', 'משתנה'], ['גבר', 'גברים'], ['מעשנת', 'מעשנות', 'עישון', 'מעשנים'], ['מתנתקת', 'מורמת', 'מתרוממת', 'נפרדת'], ['בדיקת רגישות', 'מבחן רגישות'], ['בדיקת', 'מבחן'], ['ממפים', 'מיפוי', 'למפות'], ['מפנים', 'הפניה', 'להפנות'], ['מיטה', 'מצעים'], ['מבוגרת', 'גיל המעבר', 'מנופאוזה'],
 ];
+// spelling variants (full and short Hebrew spelling): the same word, mapped to one form in the index and in the question
+const SPELL = { 'היריון': 'הריון', 'בהיריון': 'בהריון', 'להיריון': 'להריון', 'ההיריון': 'ההריון', 'סכרת': 'סוכרת', 'רוזצאה': 'רוזציאה', 'רוזציה': 'רוזציאה',
+  'פיגמנטציה': 'פיגמנטציה', 'מיקרונידלינג': 'מיקרונידלינג', 'מיקרו נידלינג': 'מיקרונידלינג', 'אקנע': 'אקנה', 'קולגן': 'קולגן' };
 // whole phrases rewritten before the search (several words for one thing, mostly English)
 const ALIAS = [['lash lift', 'הרמת ריסים'], ['lash lifting', 'הרמת ריסים'], ['ליפט ריסים', 'הרמת ריסים'], ['brow lamination', 'למינציה לגבות'],
   ['home care', 'טיפוח ביתי'], ['aftercare', 'אחרי הטיפול'], ['after care', 'אחרי הטיפול'], ['high frequency', 'תדר גבוה'], ['radio frequency', 'RF'],
   ['רדיו תדר', 'RF'], ['הידרה פיישל', 'הידרודרמבריזן'], ['הידרה פציאל', 'הידרודרמבריזן'], ['chemical peel', 'פילינג כימי'], ['skin booster', 'בוסטר'],
   ['חומצה היאלורונית', 'היאלורונית'], ['פצעי בגרות', 'אקנה'], ['ראשים שחורים', 'ראשים שחורים קומדונים']];
-const STOP = new Set('אפשר מה איך אם את עם של זה זו היא הוא לי לה לו אני יש האם כן גם או על אחרי לפני כמה מתי למה מותר צריך צריכה רוצה שאלה שואלת אומרת לקוחה הלקוחה שלי שלה כל עוד רק כבר אז כי אבל אחד אחת עושים לעשות'.split(' '));
+const STOP = new Set('אפשר מה איך אם את עם של זה זו היא הוא לי לה לו אני יש האם כן גם או על אחרי לפני כמה מתי למה מותר צריך צריכה רוצה שאלה שואלת אומרת לקוחה הלקוחה שלי שלה כל עוד רק כבר אז כי אבל אחד אחת עושים לעשות בלי ללא'.split(' '));
 
 const html = `<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>שאלי את הספר</title><style>
@@ -101,6 +104,7 @@ a.hit{display:block;color:inherit;text-decoration:none;border-right:4px solid va
 .hit.stop{border-color:var(--r)}.hit.stop .lab{color:#9a3b31}mark{background:var(--pe);color:inherit;border-radius:4px;padding:0 2px;font-weight:600}
 .go{font-size:13px;font-weight:700;color:var(--g);text-decoration:underline}
 .none{background:var(--s);border-radius:14px;padding:14px}.note{font-size:14px;color:var(--m);margin-top:20px}
+.tl{background:#fff;border:1px solid var(--s);border-radius:16px;padding:10px 14px;margin:10px 0 18px}.tl a{display:block;color:var(--g);text-decoration:none;padding:9px 0;border-bottom:1px solid #EEF1EA;line-height:1.35}.tl a:last-of-type{border:0}.tl b{display:inline-block;min-width:44px;color:var(--m);font-weight:600}
 .fz{font-size:15px;color:var(--m);margin:6px 0}.more{display:block;width:100%;margin:8px 0;padding:12px;background:var(--s);color:var(--g)}
 </style></head><body>
 <h1>שאלי את הספר</h1>
@@ -109,12 +113,13 @@ a.hit{display:block;color:inherit;text-decoration:none;border-right:4px solid va
 <div class="chips" id="ex"></div><div id="res" aria-live="polite"></div>
 <p class="note">התשובות לקוחות רק מתוך הספר, עם מספר הפרוטוקול. לפני טיפול תמיד פותחים את הפרוטוקול המלא ובודקים את "מתי לא לטפל".</p>
 <script>
-const BOOST=0.6,TW1=0.5,TW2=0.15,TF=4,GL=1,CB=1,DT=2,SW=0.85,FW=0.8,OT=0.6;const D=${JSON.stringify(docs)},A=${JSON.stringify(pas)},SYN=${JSON.stringify(SYN)},ALIAS=${JSON.stringify(ALIAS)},STOP0=${JSON.stringify([...STOP])};
+const BOOST=0.6,TW1=1,TW2=0.15,TF=4,GL=1,CB=1,DT=2,SW=0.85,FW=0.8,OT=2;const D=${JSON.stringify(docs)},A=${JSON.stringify(pas)},SYN=${JSON.stringify(SYN)},ALIAS=${JSON.stringify(ALIAS)},SPELL=${JSON.stringify(SPELL)},STOP0=${JSON.stringify([...STOP])};
 const EX=['אפשר שעווה אחרי רואקוטן?','לקוחה בהריון רוצה פילינג','רטינול מדקק את העור?','מה עושים אם העור נשרף בפילינג','מתי מפנים לרופא עם כתם','ג׳ל על ציפורן עם פטרייה'];
 const fin={'ך':'כ','ם':'מ','ן':'נ','ף':'פ','ץ':'צ'};
 // one spelling for everything: no niqqud, no geresh or quotes, no final letters, double vav/yod as one (שעווה = שעוה)
-const norm=s=>s.toLowerCase().replace(/[֑-ׇ]/g,'').replace(/[׳'"״\`’]/g,'').replace(/[ךםןףץ]/g,c=>fin[c]).replace(/וו+/g,'ו').replace(/יי+/g,'י');
-const words=s=>norm(s).split(/[^a-z0-9א-ת]+/).filter(Boolean);
+const norm=s=>s.toLowerCase().replace(/[\\u0591-\\u05C7]/g,'').replace(/[׳'"״\`’]/g,'').replace(/[ךםןףץ]/g,c=>fin[c]).replace(/וו+/g,'ו').replace(/יי+/g,'י');
+const SPN=Object.fromEntries(Object.entries(SPELL).map(([a,b])=>[norm(a),norm(b)]));
+const words=s=>norm(s).split(/[^a-z0-9\\u05D0-\\u05EA]+/).filter(Boolean).map(w=>SPN[w]||w);
 const STOP=new Set(STOP0.map(norm));
 const PRE=['וכש','שכש','וה','וב','ול','ומ','וש','שה','שב','של','כש','מה','ה','ו','ב','ל','מ','ש','כ'];
 // prefixes (ו ה ב ל מ ש כ), plural and feminine endings, and the construct ת of a ה word (כוויית שעווה = כוויה)
@@ -148,7 +153,7 @@ function terms(q,live){const out=[];let nq=' '+norm(q)+' ';for(const [a,b] of AL
 const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
 // marks whole words whose normalised form contains one of the search stems
 function hl(text,T){const al=[...new Set(T.flatMap(t=>t.alt))].filter(x=>x.length>=2);if(!al.length)return esc(text);
- return text.split(/([א-תA-Za-z0-9֑-ׇ'׳"״-]+)/).map((p,i)=>{if(i%2===0)return esc(p);const w=norm(p);
+ return text.split(/([\\u05D0-\\u05EAA-Za-z0-9\\u0591-\\u05C7'׳"״-]+)/).map((p,i)=>{if(i%2===0)return esc(p);const w=norm(p);
   return al.some(x=>w.includes(x)&&(x.length>=3||w===x||w.length<=x.length+2))?'<mark>'+esc(p)+'</mark>':esc(p);}).join('');}
 const CONDQ=/הריונ|הירינ|הנקה|מניקה|קוצב|סוכרת|אפילפס|מדלל|קומדינ|אספירינ|איזוטרטינואינ|רואקוטנ|הרפס|שתל|לחצ דמ|סרטנ|כימותרפ|לב|כליות|כבד|דליות/;
 function search(q,live){const T=terms(q,live);if(!T.length)return{T,list:[]};const by=new Map();const cq=CONDQ.test(norm(q));
@@ -159,15 +164,20 @@ function search(q,live){const T=terms(q,live);if(!T.length)return{T,list:[]};con
   T.forEach((t,k)=>{if(t.alt.some(x=>IDX[i].has(x)))o.cover.add(k);});});
  for(const o of by.values()){o.hits.sort((x,y)=>y[0]-x[0]);let ts=0,tw=0,td=0,to=0;T.forEach(t=>{const b=bw(t,TI[o.d]);if(b){ts+=1;tw+=b;if(cq&&!CONDQ.test(t.w))td+=1;for(const x of t.alt)if(t.wt.get(x)===1&&TI[o.d].has(x)){to+=1;break;}}});
   o.sc=o.hits[0][0]+0.35*(o.hits[1]?.[0]||0)+TW1*ts+TW2*tw+OT*to+(T.length>1&&ts===T.length?TF:0)+DT*td+1.5*(o.cover.size/T.length)+(/^פרוטוקול/.test(D[o.d][1])?0:BOOST);}
- return{T,list:[...by.values()].sort((x,y)=>y.sc-x.sc).slice(0,30)};}
+ // short queries ("אקנה", "שעווה", "LED"): every protocol with the words in its name, in book order
+ const titles=T.length<=2?D.map((d,k)=>k).filter(k=>/\\d/.test(D[k][1])&&T.every(t=>bw(t,TI[k])>0)):[];
+ const own=k=>T.every(t=>t.alt.some(x=>t.wt.get(x)===1&&TI[k].has(x)));titles.sort((a,b)=>(own(b)-own(a))||a-b);
+ return{T,titles,list:[...by.values()].sort((x,y)=>y.sc-x.sc).slice(0,30)};}
 const link=(d,i)=>{const at=i!=null&&A[i][3];return d[0]+(at&&/\\.html$/.test(d[0])?'#'+at:'');};
 let shown=8,lastQ='';
 function show(q,live){const r=search(q,live),el=document.getElementById('res');if(q!==lastQ){shown=8;lastQ=q;}
  const fz=r.T.filter(t=>t.fz).map(t=>t.fz);
  if(!r.list.length){el.innerHTML='<div class="none"><b>לא מצאתי את זה בספר.</b><br>נסי מילה אחת: שם הטיפול (פילינג), מה רואים על העור (אקנה, כתמים) או שם החומר (רטינול). אפשר לכתוב גם בלי ניקוד ובלי סיומות.'+(window.PB_MORE||'')+'</div>';return;}
- el.innerHTML=(fz.length?'<p class="fz">חיפשתי גם: '+esc(fz.join(', '))+'</p>':'')+r.list.slice(0,shown).map(o=>{const d=D[o.d];return '<div class="card"><h2><a href="'+link(d)+'">'+esc(d[2])+'</a></h2><div class="num">'+d[1]+' · '+esc(d[3])+'</div>'+
+ const tl=r.titles.length>=2?'<div class="tl"><p class="lab">'+r.titles.length+' פרוטוקולים עם המילה הזו בשם</p>'+r.titles.map((k,j)=>'<a href="'+link(D[k])+'"'+(j>=5?' class="x" hidden':'')+'><b>'+esc(D[k][1].replace(/^[^0-9]+/,''))+'</b> '+esc(D[k][2])+'</a>').join('')+(r.titles.length>5?'<button type="button" class="more" id="tlm">כל '+r.titles.length+' הפרוטוקולים</button>':'')+'</div><p class="lab">התשובות בתוך הפרוטוקולים</p>':'';
+ el.innerHTML=(fz.length?'<p class="fz">חיפשתי גם: '+esc(fz.join(', '))+'</p>':'')+tl+r.list.slice(0,shown).map(o=>{const d=D[o.d];return '<div class="card"><h2><a href="'+link(d)+'">'+esc(d[2])+'</a></h2><div class="num">'+d[1]+' · '+esc(d[3])+'</div>'+
   o.hits.slice(0,2).map(([s,i])=>'<a class="hit'+(/עוצרים|לא מטפלים|לא עושים/.test(A[i][1])?' stop':'')+'" href="'+link(d,i)+'"><div class="lab">'+esc(A[i][1])+'</div><div class="tx">'+hl(A[i][2],r.T)+'</div></a>').join('')+'</div>';}).join('')+
   (r.list.length>shown?'<button type="button" class="more" id="more">עוד תוצאות</button>':'');
+ const tm2=document.getElementById('tlm');if(tm2)tm2.onclick=()=>{el.querySelectorAll('.tl .x').forEach(a=>a.hidden=false);tm2.remove();};
  const m=document.getElementById('more');if(m)m.onclick=()=>{shown+=10;show(q,live);};}
 const qi=document.getElementById('q');let tm=0;
 const run=(q,live)=>{if(q){show(q,live);history.replaceState(null,'','#'+encodeURIComponent(q));}else{document.getElementById('res').innerHTML='';history.replaceState(null,'',location.pathname);}};

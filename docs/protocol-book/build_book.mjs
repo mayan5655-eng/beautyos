@@ -15,7 +15,8 @@ import { REVIEW_LINE } from './author.mjs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
 import { execFileSync } from 'node:child_process';
-import { DIR, J, IMG, css as spreadCss, esc, plate, muscleFig, skin, muscles, protocolBlocks } from './spread_lib.mjs';
+import { DIR, J, IMG, css as spreadCss, esc, plate, muscleFig, skin, muscles, protocolBlocks, glBlocks } from './spread_lib.mjs';
+import { PHOTO } from './photos.mjs';
 import { cardHtml, CARD_CSS, FIT_JS } from './card_lib.mjs';
 
 const OUT = path.join(DIR, 'out');
@@ -104,7 +105,7 @@ function sectionUnit(k) {
     f.markers ? `<figure>${plate(muscleFig, { imgW: 470, gap: 27, size: 17 })}<figcaption>${f.imageNote}</figcaption></figure>` : '',
     ...(f.markers || []).map((m) => `<div class="mk"><h4><span class="n">${m.n}</span>${m.name} <small dir="ltr">${m.term}</small></h4><p><b>מה הוא עושה:</b> ${t(m.does)}</p><p><b>הקמט:</b> ${t(m.line)}</p><p><b>בעיסוי:</b> ${t(m.tip)}</p></div>`),
     ...f.sections.map((x) => box(x.title, ul(x.items) + (x.why ? `<p class="why">${t(x.why)}</p>` : ''))),
-    `<div class="gl"><h3>מילון הדף</h3><dl>${f.glossary.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl></div>`,
+    ...glBlocks(f.glossary),
     f.sources ? `<div class="src"><b>מקורות:</b> ${f.sources.map((x) => (typeof x === 'string' ? x : x.title)).join(' · ')}<br><b>בדיקה מקצועית:</b> ${f.reviewed || REVIEW_LINE || '<span class="pend">ממתין לבדיקה מקצועית.</span>'}</div>` : '',
   ].filter(Boolean);
   return unit(k, { blocks, shell: page('', { head }) });
@@ -117,8 +118,9 @@ const ref = (k) => `<span class="ref" data-goto="${k}"><b>${DOC[k].number}</b><s
 function chapterOpener(c) {
   const items = (c.sections || c.protocols || []).filter((x) => DOC[x.id]);
   const n = items.length;
-  const top = `<div class="cho"><div class="chn"><small>פרק</small><b>${c.chapter}</b></div><h1>${esc(c.title)}</h1><p class="lead">${esc(c.description || '')}</p>
-<p class="meta">${n} ${c.chapter === 1 ? 'סעיפים' : 'פרוטוקולים'} · עמודים <span data-range></span></p></div><h2 class="ph">בפרק הזה</h2>`;
+  const pic = PHOTO[c.chapter] && existsSync(path.join(DIR, 'images', PHOTO[c.chapter])) ? `<div class="chimg"><img src="${IMG}${PHOTO[c.chapter]}" alt=""></div>` : '';
+  const top = `<div class="cho${pic ? ' haspic' : ''}"><div class="cht"><div class="chn"><small>פרק</small><b>${c.chapter}</b></div><h1>${esc(c.title)}</h1><p class="lead">${esc(c.description || '')}</p>
+<p class="meta">${n} ${c.chapter === 1 ? 'סעיפים' : 'פרוטוקולים'} · עמודים <span data-range></span></p></div>${pic}</div><h2 class="ph">בפרק הזה</h2>`;
   const head = header({ rc: `פרק ${c.chapter} · ${esc(c.title)}`, ch: c.chapter });
   return unit(`ch-${c.chapter}`, { mode: 'cols', fixed: [page(top + COLS, { head, cls: 'chopen' })], shell: page(COLS, { head }), blocks: items.map((x) => prow(x.id)) });
 }
@@ -148,8 +150,8 @@ const howBlocks = [
 <p><b>בודקים ועוצרים בכל שלב.</b> מתחת לכל שלב יש שתי שורות. "בודקים" אומרת מה צריך לראות לפני שממשיכים לשלב הבא. "עוצרים אם" היא הסימן שבו מפסיקים מיד, גם באמצע.</p></div>`,
   `<div class="how"><div class="hs"><table class="adj"><tr><th></th><th class="s">מחמיר</th><th class="m">רגיל</th><th class="r">פחות מחמיר</th></tr><tr><td class="p">הוצאות</td><td class="s">מעטות, בלי לחץ</td><td class="m">רק מה שיוצא בלחץ עדין</td><td class="r">יסודיות</td></tr></table></div>
 <p><b>הטבלה: מחמיר, רגיל, פחות מחמיר.</b> בוחרים עמודה לפי סוג העור, לפי גוון העור (סולם פיצפטריק) ולפי מה שעלה בשאלון. בספק בוחרים את העמודה המחמירה. הטיפול הראשון מתחיל נמוך בכל עמודה.</p></div>`,
-  `<div class="how"><p><b>כרטיס במבט אחד.</b> העמוד הראשון של כל פרוטוקול מסכם אותו בעמוד אחד: השלבים לפי הסדר, זמן, עומק, תדירות והריון, למי הטיפול מתאים ומתי לא מטפלים היום, שלוש העוצמות והטעות שהכי כדאי להימנע ממנה. הפרוטוקול המלא מתחיל בעמוד שאחריו.</p></div>`,
-  `<div class="how"><p><b>הטפסים.</b> בכל פרוטוקול כתוב אילו טפסים ממלאים לפני הטיפול, למשל שאלון בריאות והסכמה לטיפול. ממלאים לפני שמתחילים, הלקוחה חותמת, והטופס נשמר בתיק שלה.</p>
+  `<div class="how${s31 ? ' hcardw' : ''}">${s31 ? `<div class="hs hcard">${cardHtml(s31, { img: (f) => IMG + f, foot: 'דוגמה: הכרטיס של פרוטוקול 3.1' })}</div>` : ''}<p><b>כרטיס במבט אחד.</b> העמוד הראשון של כל פרוטוקול מסכם אותו בעמוד אחד: השלבים לפי הסדר, זמן, עומק, תדירות והריון, למי הטיפול מתאים ומתי לא מטפלים היום, שלוש העוצמות והטעות שהכי כדאי להימנע ממנה. הפרוטוקול המלא מתחיל בעמוד שאחריו.</p>
+<p><b>הטפסים.</b> בכל פרוטוקול כתוב אילו טפסים ממלאים לפני הטיפול, למשל שאלון בריאות והסכמה לטיפול. ממלאים לפני שמתחילים, הלקוחה חותמת, והטופס נשמר בתיק שלה.</p>
 <p><b>מונחים ומספרים.</b> מילה עם קו מנוקד מתחתיה מוסברת במילון הדף שבסוף הפרוטוקול. מספר כמו 3.1 מפנה לפרוטוקול אחר בספר. בקובץ הדיגיטלי לוחצים עליו ומגיעים אליו, וגם הלשונית בצד העמוד מחזירה לפתיחת הפרק.</p>
 <p><b>כרטיס העבודה.</b> העמוד האחרון של כל פרוטוקול הוא כרטיס מקוצר לחדר הטיפולים: מה עוצר את הטיפול, השלבים עם משבצת לסימון, ומה אומרים ללקוחה בסוף. ההסבר המלא על מבנה הספר נמצא בסעיף ${xr('1.1')}.</p></div>`,
 ].filter(Boolean).map((h) => checkCopy('how to use', h));
@@ -333,12 +335,15 @@ html,body{background:none;padding:0}
 .tr .no{flex:none;width:9mm;font-weight:700;color:#4d6358}.tr .tt{flex:0 1 auto}.tr .ld{flex:1 1 3mm;border-bottom:1px dotted #9fb1a6;margin-bottom:1.2mm;min-width:3mm}
 .tr .pg{flex:none;min-width:8mm;text-align:left;font-size:8.6pt}
 .tr.tch{margin-top:2.2mm;background:var(--ss);border-radius:2mm;padding:1mm 2mm;font-weight:800;font-size:9.6pt}.tr.tch .ld{border:0}.tr.tch0{font-weight:700}
-.cho{display:flex;flex-direction:column;gap:2.5mm;padding:6mm 0 4mm}.chn{width:30mm;height:30mm;border-radius:50%;background:var(--g);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.cho{display:flex;flex-direction:column;gap:2.5mm;padding:6mm 0 4mm}.cht{display:flex;flex-direction:column;gap:2.5mm}
+.cho.haspic{display:grid;grid-template-columns:1fr 78mm;gap:7mm;align-items:center;padding:3mm 0 4mm}.cho.haspic::after{display:none}
+.cho.haspic .cht::after{content:"";width:24mm;height:2.5px;background:var(--p);border-radius:2px}
+.chimg{height:84mm;border-radius:6mm;overflow:hidden;background:#fff}.chimg img{width:100%;height:100%;object-fit:cover;display:block}.chn{width:30mm;height:30mm;border-radius:50%;background:var(--g);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center}
 .chn small{font-size:10pt;letter-spacing:.1em}.chn b{font-size:34pt;line-height:1}.cho h1{font-size:26pt}.cho .lead{font-size:11.5pt;max-width:150mm}
 .cho .meta{font-size:9pt;color:#4d6358;font-weight:600}.cho::after{content:"";width:24mm;height:2.5px;background:var(--p);border-radius:2px}
 .ih{font-size:10.5pt;font-weight:800;margin:2.2mm 0 1mm;border-bottom:1.5px solid var(--p);padding-bottom:.6mm}.ih.az{font-size:15pt;border:0;color:var(--g);margin-top:3mm}
 .ig{font-size:12pt;font-weight:800;background:var(--g);color:#fff;border-radius:2mm;padding:1mm 3mm;margin-top:3mm}
-.ie{font-size:8.6pt;line-height:1.4;padding:.35mm 0;padding-inline-start:4mm;text-indent:-4mm}.ie .term{font-weight:700}.ie.tl .term{font-weight:600;font-style:italic}
+.ie{font-size:8.6pt;line-height:1.4;padding:.35mm 0;padding-inline-start:4mm;text-indent:-4mm}.ie .term{font-weight:700}.ie .term{font-weight:800}.ie.tl .term{font-weight:500;color:#3f574c}
 .ref{display:inline-block;text-indent:0;margin-inline-start:1.6mm;white-space:nowrap}.ref small{color:#5f766b;font-size:7.6pt}.ref i{font-style:normal}
 .more{color:#5f766b;font-size:7.6pt;margin-inline-start:1.6mm}
 .qe{font-size:9pt;line-height:1.4;padding:.8mm 0 1mm;border-bottom:1px dashed var(--s)}.qe p{font-weight:600}.qe .refs{margin-top:.3mm}.qe .ref{margin-inline-start:0;margin-inline-end:2.5mm}
@@ -360,6 +365,9 @@ html,body{background:none;padding:0}
 .pgt.ph2{font-weight:800;font-size:9.2pt}.pgt.ph2 span{background:none}
 ${CARD_CSS}
 .cardp .body{gap:0}
+.hcardw{display:grid;grid-template-columns:1fr 66mm;gap:3mm 6mm;align-items:center}.hcardw .hcard{grid-column:2;grid-row:1/span 4;align-self:start}
+.hcard .gc{width:440px;zoom:.56;box-shadow:none}
+.body.sq{gap:2.4mm;line-height:1.5}.body.sq .gl:not(.gl-a){margin-top:-2.4mm}.body.sq>.gl:not(.gl-a):first-child{margin-top:0}
 `;
 
 // ---------- the in-page paginator (generalised from build_spread.mjs: many units, columns, numbers set afterwards) ----------
@@ -382,9 +390,21 @@ ${FIT_JS}
     let cs = [], ci = 0;
     const open = () => { const pg = shell.cloneNode(true); pg.classList.remove('shell'); book.appendChild(pg); up.push(pg); cs = conts(pg); ci = 0; };
     if (fill && fixed.length) cs = conts(fixed[fixed.length - 1]); else if (blocks.length) open();
-    const HEAD = cols ? '.ih,.ig,.tch' : 'h2';
+    const HEAD = cols ? '.ih,.ig,.tch' : 'h2,h2+p.sm';
+    const nfix = up.length;
+    // a page that would hold only a few closing lines (the end of the glossary, the sources) goes back onto the page
+    // before it, set a little tighter (.sq), when that makes it fit; otherwise nothing changes
+    const bottom = (c) => (c.lastElementChild ? c.lastElementChild.getBoundingClientRect().bottom - c.getBoundingClientRect().top : 0);
+    const squeeze = () => {
+      if (cols || up.length - nfix < 2) return;
+      const last = up[up.length - 1], prev = up[up.length - 2], lb = last.querySelector('.body'), pb = prev.querySelector('.body');
+      if (!lb.children.length || bottom(lb) > 0.5 * lb.clientHeight) return;
+      const moved = [...lb.children]; pb.classList.add('sq'); pb.append(...moved);
+      if (over(pb)) { lb.append(...moved); pb.classList.remove('sq'); return; }
+      last.remove(); up.pop(); cs = conts(prev); ci = 0;
+    };
     for (const bl of blocks) {
-      if (bl.classList.contains('newpage') && cs[ci].children.length) open();
+      if (bl.classList.contains('newpage') && cs[ci].children.length) { squeeze(); open(); }
       cs[ci].appendChild(bl);
       if (over(cs[ci]) && cs[ci].children.length > 1) {
         const prev = cs[ci]; prev.removeChild(bl);
@@ -393,6 +413,15 @@ ${FIT_JS}
         if (ci + 1 < cs.length) ci++; else open();
         cs[ci].append(...carry);
       }
+    }
+    squeeze();
+    // the last page of a two-column list: when everything sits in the first column, share it between both
+    const lp = up[up.length - 1], lc = lp ? [...lp.querySelectorAll('.col')] : [];
+    if (lc.length === 2 && !lc[1].children.length && lc[0].children.length > 5) {
+      while (lc[0].children.length > 1 && bottom(lc[1]) < bottom(lc[0])) lc[1].prepend(lc[0].lastElementChild);
+      if (bottom(lc[1]) > bottom(lc[0]) + 1 && lc[1].children.length > 1) lc[0].append(lc[1].firstElementChild);
+      while (lc[0].children.length > 1 && lc[0].lastElementChild.matches(HEAD)) lc[1].prepend(lc[0].lastElementChild);
+      if (over(lc[1])) lc[0].append(...lc[1].children);
     }
     if (up[0]) up[0].dataset.anchor = up[0].dataset.anchor || key;
     pages.push(...up);

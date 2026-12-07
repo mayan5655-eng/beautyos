@@ -59,6 +59,13 @@ export function plate({ image, w, h, labels }, { width = 1000, imgW = 520, gap =
 const CROP = 215;
 export const muscleFig = { image: 'anatomy-muscles-plate.jpg', w: 1024, h: 1536 - CROP, labels: muscles.markers.map((m) => ({ x: (m.x / 100) * 1024, y: (m.y / 100) * 1536 - CROP, name: m.name })) };
 
+// The page glossary as a row of blocks (two terms each, one grid row), so a long glossary flows across pages instead
+// of jumping whole to a new page and leaving a half-empty page behind it. gl-a opens the box, gl-z closes it.
+export function glBlocks(gl) {
+  const rows = []; for (let i = 0; i < gl.length; i += 2) rows.push(gl.slice(i, i + 2));
+  return rows.map((r, i) => `<div class="gl${i === 0 ? ' gl-a' : ''}${i === rows.length - 1 ? ' gl-z' : ''}">${i === 0 ? '<h3>מילון הדף</h3>' : ''}<dl>${r.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl></div>`);
+}
+
 // One protocol's book blocks: fixed pages (opener, face plate) and the flowing blocks the paginator lays out.
 //   opts.t      text filter (default tBase); the full book adds cross-reference links
 //   opts.head   page header (default: logo + chapter running head)
@@ -105,7 +112,7 @@ ${wy(s.why)}${s.check ? `<p class="ck"><i class="ic ok">✓</i><b>בודקים:<
   const closing = [`${box(p.chapter === 25 ? 'התאמה לפי רמת הסיכון' : 'התאמה לפי סוג העור', `<p class="sm">${t(p.adjust.intro)}</p><div class="who">${['s', 'm', 'r'].map((k) => `<p class="${k}"><b>${LV[k]}:</b> ${t(p.adjust.who[k])}</p>`).join('')}</div>${adj}${wy(p.adjust.why)}`)}`,
 `<div class="cols">${box('הנחיות סיום ומעקב', ul(p.after.items) + wy(p.after.why) + (p.series ? p.series.cards.map(([a, b]) => `<p><b>${a}:</b> ${t(b)}</p>`).join('') + wy(p.series.why) : ''), 'sage')}${box('מתי מפנים לרופא', `<p>${t(p.doctor)}</p>`, 'pink')}</div>`,
 `${p.tip ? `<div class="tip"><b>טיפ מקצועי.</b> ${t(p.tip)}</div>` : ''}`,
-`<div class="gl"><h3>מילון הדף</h3><dl>${p.glossary.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl></div>`,
+...glBlocks(p.glossary),
 `<div class="src"><b>מקורות:</b> ${(p.sources || []).map((x) => (typeof x === 'string' ? x : x.url ? `<a href="${x.url}">${x.title}</a>` : x.title)).join(' · ')}<br><b>בדיקה מקצועית:</b> ${p.reviewed || (REVIEW_LINE ? `${REVIEW_LINE} זמנים, עוצמות ולחצים מדויקים: לפי היצרן וההכשרה שלך.` : '<span class="pend">ממתין לבדיקה מקצועית. זמנים, עוצמות ולחצים מדויקים: לפי היצרן וההכשרה שלך.</span>')}</div>`].filter((x) => x.trim());
   // The face/skin plate belongs to face treatments only (nails, waxing, body get no face plate).
   const planned = PLAN().find((x) => x.number === p.number);
@@ -144,26 +151,26 @@ ul{padding-inline-start:4.5mm}li{margin-bottom:.6mm}.no li::marker{color:#C0574B
 h2.ph{font-size:13pt;font-weight:800;border-inline-start:4px solid var(--p);padding-inline-start:3mm}
 figure{background:#fff;border-radius:4mm;padding:2mm 2mm 2.5mm}figure svg{display:block;width:100%;height:auto;font-family:Heebo}
 figcaption{font-size:8.3pt;color:#3d5449;padding:0 3mm;line-height:1.4}
-figure.sill{margin:2mm 0 0;background:#fff;padding:2mm;width:fit-content;margin-inline-start:auto;margin-inline-end:auto}figure.sill svg{width:auto;height:44mm;max-width:100%}.st{display:flex;gap:3mm;border-radius:4mm;padding:2.6mm 3mm;align-items:flex-start}.st.sg{background:var(--ss)}.st.pk{background:var(--pp)}
+figure.sill{margin:2mm 0 0;background:#fff;padding:2mm;width:fit-content;margin-inline-start:auto;margin-inline-end:auto}figure.sill svg{width:auto;height:44mm;max-width:100%}.st{display:flex;gap:3mm;border-radius:4mm;padding:2.6mm 3mm;align-items:flex-start}.st.sg{background:var(--ss)}.st.pk{background:#fff;border:1px solid var(--s)}
 .st img{width:31mm;height:34mm;object-fit:cover;border-radius:3mm;flex:none}
 .sc{flex:1}.sc h4{font-size:10.2pt;font-weight:800;display:flex;gap:2mm;align-items:center;margin-bottom:.6mm}
 .n{width:5.6mm;height:5.6mm;border-radius:50%;background:var(--g);color:#fff;font-size:8pt;display:grid;place-items:center;flex:none}
-.ck,.sp{font-size:9.2pt;margin-top:.8mm;padding:.6mm 2.2mm;border-radius:2mm;background:rgba(255,255,255,.7)}.sp{border-inline-start:3px solid #C0574B}
+.ck,.sp{font-size:9.2pt;margin-top:.9mm;padding:.7mm 2.2mm;border-radius:2mm;border-start-start-radius:0;border-end-start-radius:0}.ck{background:rgba(255,255,255,.85);border:1px solid #C9D4C1;border-inline-start:3px solid var(--g)}.ck b{color:#2B4A3E}.sp{background:#FBE6E2;border:1px solid #EDC3BC;border-inline-start:3px solid #B4483D}.sp b{color:#8E3329}
 .who p{font-size:9pt;margin-bottom:.6mm;padding:.5mm 2mm;border-radius:2mm}.who .s{background:var(--pp)}.who .m{background:var(--ss)}.who .r{background:#E4EBDF}
 .sm{font-size:9pt;margin-bottom:1mm}
 table.adj{width:100%;border-collapse:separate;border-spacing:0;font-size:8.8pt;margin-top:1.5mm}table.adj td,table.adj th{padding:1mm 1.6mm;border-bottom:1px solid #E7ECE3;vertical-align:top}
 table.adj th{font-size:8.3pt}th.s{background:var(--pp)}th.m{background:var(--ss)}th.r{background:#E4EBDF}td.p{font-weight:700;width:22%}
 .tip{background:var(--g);color:#fff;border-radius:4mm;padding:3mm 4mm;font-size:9pt}
-.gl{border:1.3px dashed #C9D4C1;border-radius:4mm;padding:2.5mm 4mm}.gl h3{font-size:10pt;margin-bottom:1mm}.gl dl{display:grid;grid-template-columns:1fr 1fr;gap:1mm 5mm}
+.gl{border:1.3px dashed #C9D4C1;border-radius:4mm;padding:2.5mm 4mm}.gl h3{font-size:10pt;margin-bottom:1mm}.gl:not(.gl-z){border-bottom-color:transparent;border-bottom-left-radius:0;border-bottom-right-radius:0;padding-bottom:.6mm}.gl:not(.gl-a){border-top-color:transparent;border-top-left-radius:0;border-top-right-radius:0;padding-top:.6mm;margin-top:-3.2mm}.body>.gl:not(.gl-a):first-child{margin-top:0;border-top-color:#C9D4C1;border-top-left-radius:4mm;border-top-right-radius:4mm}.body>.gl:not(.gl-z):last-child{border-bottom-color:#C9D4C1;border-bottom-left-radius:4mm;border-bottom-right-radius:4mm}.gl dl{display:grid;grid-template-columns:1fr 1fr;gap:1mm 5mm}
 .gl dt{font-weight:800;font-size:9.4pt}.gl dd{font-size:9pt;color:#2f463c}
-.src{font-size:8.6pt;color:#2f463c;border-top:1px solid var(--s);padding-top:1.5mm}.pend{color:#C0574B;font-weight:600}
+.src{font-size:8.6pt;color:#2f463c;border-top:1px solid var(--s);padding-top:1.5mm}.src a{color:inherit;text-decoration:none;border-bottom:1px solid #C9D4C1}.pend{color:#C0574B;font-weight:600}
 @media screen and (max-width:900px){.spread{flex-direction:column;width:100%;box-shadow:none}.page{width:100%;height:auto;min-height:0;padding:16px 16px 52px}.page.r::before{display:none}.cols,.gl dl{grid-template-columns:1fr}}
 .opener .body{gap:2.8mm}
 .glance{display:grid;grid-template-columns:repeat(6,1fr);gap:1.6mm}.glance div{background:#fff;border:1px solid var(--s);border-radius:3mm;padding:1.4mm 2mm;text-align:center}
 .glance small{display:block;font-size:8pt;color:#4d6358}.glance b{font-size:9.2pt;line-height:1.3;display:block}
 .ic{font-style:normal;display:inline-grid;place-items:center;width:4.6mm;height:4.6mm;border-radius:50%;font-size:7.5pt;font-weight:800;color:#fff;margin-inline-end:1.5mm;flex:none;vertical-align:middle}
 .ic.ok{background:var(--g)}.ic.no{background:#B4483D}.ic.ad{background:#B7791F}.box h3:has(.ic)::before{display:none}
-.box.red{background:#F8E3E0;border-inline-start:4px solid #B4483D}.box.amber{background:#FBF0DC;border-inline-start:4px solid #B7791F}.ad li::marker{color:#B7791F}
+.box.red{background:#F8E3E0;border-inline-start:4px solid #B4483D}.box.amber{background:#FBF0DC;border-inline-start:4px solid #B7791F}.box.red,.box.amber{border-start-start-radius:1mm;border-end-start-radius:1mm}.ad li::marker{color:#B7791F}
 .mist{display:grid;grid-template-columns:1fr 1fr;gap:2mm 4mm}.mist p{font-size:9.2pt;display:flex;align-items:flex-start;gap:.5mm}.mist .x{font-weight:700}.mist .v{color:#2f463c;margin-bottom:1mm}
 .say{margin-bottom:1.2mm}.say b{display:inline-block;min-width:12mm;color:#4d6358}
 .qgrid{display:grid;grid-template-columns:1fr 1.15fr;gap:4mm}.qgrid>div{display:flex;flex-direction:column;gap:3mm}

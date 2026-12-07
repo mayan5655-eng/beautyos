@@ -1,15 +1,18 @@
 // docs/protocol-book/build_cover.mjs — the book cover with live Hebrew text (never text inside the AI image).
 //   node docs/protocol-book/build_cover.mjs  → out/cover-<n>.png (+ out/cover.pdf for the chosen title, COVERS[0])
-import { writeFileSync, mkdirSync } from 'node:fs';
+import { writeFileSync, mkdirSync, readFileSync, readdirSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
 const DIR = path.dirname(fileURLToPath(import.meta.url)), OUT = path.join(DIR, 'out'); mkdirSync(OUT, { recursive: true });
 const IMG = `file://${path.join(DIR, 'images')}/`, FONT = `file://${path.resolve(DIR, '../../public/design-fonts/Heebo.ttf')}`;
+// the protocol count on the cover is the book's own count (same rule as the title page in build_book.mjs), never typed in
+const PFILES = new Set(readdirSync(path.join(DIR, 'protocols')).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, 5)));
+const NP = JSON.parse(readFileSync(path.join(DIR, 'chapters.json'), 'utf8')).filter((c) => c.chapter !== 1).flatMap((c) => c.protocols || []).filter((x) => PFILES.has(x.id)).length;
 // [kicker, title, subtitle]; first = recommended
 export const COVERS = [
   // chosen by the owner: the book name is the main title
-  ['ספר הפרוטוקולים', 'מהאבחון ועד התוצאה', '512 פרוטוקולי טיפול לקוסמטיקאית, צעד אחר צעד: אבחון עור, התאמה לכל סוג עור, בטיחות וטפסים'],
+  ['ספר הפרוטוקולים', 'מהאבחון ועד התוצאה', `${NP} פרוטוקולי טיפול לקוסמטיקאית, צעד אחר צעד: אבחון עור, התאמה לכל סוג עור, בטיחות וטפסים`],
   ['המדריך המקצועי לקוסמטיקאית', 'לטפל נכון, בביטחון', '500 פרוטוקולים מוסברים בשפה פשוטה, מהטיפול הראשון ועד הטיפול המתקדם'],
   ['אטלס הטיפולים', 'לקוסמטיקאית המקצועית', 'פנים, פילינג, מכשירים, שעווה, ריסים, ציפורניים וגוף: 500 פרוטוקולים, צעד אחר צעד'],
 ];
