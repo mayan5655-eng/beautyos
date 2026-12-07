@@ -89,7 +89,7 @@ ${footInline ? `<p class="pfoot">${esc(privacy(f))}</p>` : ''}<div class="noprin
 
 const CSS = `@font-face{font-family:Heebo;src:url(${font});font-weight:100 900}
 @page{size:A4;margin:11mm 12mm 14mm}
-*{box-sizing:border-box}
+*{box-sizing:border-box}[hidden]{display:none!important}
 html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 body{font-family:Heebo,sans-serif;color:#1F3A30;background:#fff;direction:rtl;font-size:9.6pt;line-height:1.4;margin:0}
 .form{page-break-before:always}.form:first-of-type{page-break-before:auto}
@@ -119,7 +119,7 @@ h1::after{content:"";display:block;width:24mm;height:1.2mm;background:#E9A9A1;bo
 .cbx{display:inline-flex;vertical-align:-0.6mm;margin:0 0.5mm 0 1mm}
 .cks{display:grid;gap:1.4mm 6mm;margin:1mm 0 1.5mm}.cks.c2{grid-template-columns:1fr 1fr}.cks.c1{grid-template-columns:1fr}
 .cks .cb{white-space:normal}
-.lines{margin:1.2mm 0}.lines .lb{display:block}
+.lines{margin:1.2mm 0}.lines .lb{display:block;white-space:normal}
 .ln2{border-bottom:1px solid #1F3A30;height:6.6mm;outline:none;padding:1.5mm 1mm 0}
 .row2{display:grid;grid-template-columns:1fr 1fr;gap:6mm}.row2 .ck{border-bottom:0}
 .note{font-size:8.6pt;background:#F4F7F1;border-right:1.2mm solid #B9C8B0;border-radius:1.5mm;padding:1.4mm 3mm;margin:1.5mm 0;page-break-inside:avoid}
@@ -151,11 +151,11 @@ const SCREEN_CSS = `@media screen{body{background:#FBF8F1;max-width:820px;margin
 .hub h2{font-size:24px;margin:16px 0 4px}.hub p{color:#3d564b;margin:0 0 10px}
 .hub a{display:flex;justify-content:space-between;gap:10px;background:#fff;border-radius:12px;padding:10px 13px;margin-bottom:7px;text-decoration:none;color:#1F3A30}
 .hub small{display:block;color:#5d7268}.hub .who{font-size:11px;font-weight:700;border-radius:99px;padding:2px 8px;background:#F4F7F1;white-space:nowrap;align-self:center}}
-@media screen and (max-width:640px){.fields.c2,.fields.c3,.row2,.cks.c2{grid-template-columns:1fr}.tb{display:block;overflow-x:auto}.fh{flex-wrap:wrap}}
+@media screen and (max-width:640px){.lb{white-space:normal}.ck .lb{flex-basis:100%}.fields.c2,.fields.c3,.row2,.cks.c2{grid-template-columns:1fr}.tb{display:block;overflow-x:auto}.fh{flex-wrap:wrap}}
 @media print{.bar,.hub,.noprint{display:none!important}}`;
 const screenHtml = () => `<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>טופסי מעקב טיפול</title><style>${CSS}${SCREEN_CSS}</style></head><body>
 <div class="bar noprint"><input type="text" id="bn" placeholder="שם העסק"><input type="text" id="bp" placeholder="טלפון"><label class="btn">הלוגו שלך<input type="file" id="lg" accept="image/*" hidden></label><button class="btn" id="lgx" hidden>הסרת לוגו</button></div>
-<div class="hub noprint" id="top"><h2>טופסי מעקב טיפול</h2><p>מוסיפים פעם אחת את הלוגו, שם העסק והטלפון, והם מופיעים על כל טופס. אפשר להדפיס ריק ולמלא ביד, או למלא כאן ולהדפיס. מה שכותבים כאן לא נשמר בדפדפן, אז מדפיסים או שומרים כ PDF לפני שסוגרים.</p>
+<div class="hub noprint" id="top"><h2>טופסי מעקב טיפול</h2><p>מוסיפים פעם אחת את הלוגו, שם העסק והטלפון, והם מופיעים על כל טופס. אפשר להדפיס ריק ולמלא ביד, או למלא כאן ולהדפיס. מה שכותבים כאן לא נשמר בדפדפן, אז מדפיסים או שומרים כ-PDF לפני שסוגרים.</p>
 ${FORMS.map((f) => `<a href="#${f.id}"><span><b>${esc(f.title)}</b><small>${esc(f.when)}</small></span><span class="who">${esc(f.who)}</span></a>`).join('')}</div>
 ${FORMS.map((f) => formHtml(f, true)).join('\n')}
 <script>

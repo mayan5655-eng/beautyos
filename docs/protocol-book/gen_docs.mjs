@@ -207,6 +207,7 @@ details.grp summary::-webkit-details-marker{display:none}
 details.grp summary::after{content:"";width:8px;height:8px;border:solid var(--g);border-width:0 0 2px 2px;transform:rotate(-45deg);margin-inline-start:6px;transition:transform .15s}
 details.grp[open] summary::after{transform:rotate(135deg)}
 details.grp summary .cnt{margin-inline-start:auto}
+details.grp summary label.all{white-space:normal;flex:1;min-width:0;align-items:flex-start}
 .none{color:var(--i2);font-size:14px}
 .bar{position:fixed;bottom:0;left:0;right:0;z-index:9;background:var(--g);color:#fff;padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
 .bar>div{max-width:820px;margin:0 auto;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
@@ -247,10 +248,12 @@ bn.oninput=()=>{st.name=bn.value;save();applyBrand()};bp.oninput=()=>{st.phone=b
 lg.onchange=()=>{const f=lg.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const c=document.createElement('canvas');const s=Math.min(1,400/Math.max(im.width,im.height));c.width=im.width*s;c.height=im.height*s;c.getContext('2d').drawImage(im,0,0,c.width,c.height);st.logo=c.toDataURL('image/png');save();applyBrand()};im.src=r.result};r.readAsDataURL(f)};
 lgx.onclick=()=>{delete st.logo;save();applyBrand()};
 // search
-const norm=s=>String(s||'').toLowerCase().replace(/[\\u0591-\\u05C7]/g,'').replace(/[-–_.]/g,' ').replace(/\\s+/g,' ').trim();
-$$('.it').forEach(li=>li.dataset.n=norm(li.dataset.q));
+// a protocol number (3.1, 3-1) matches that protocol only; every other word matches anywhere in the title or subject
+const norm=s=>String(s||'').toLowerCase().replace(/[\\u0591-\\u05C7]/g,'').replace(/(\\d)\\s*[-–_]\\s*(\\d)/g,'$1.$2').replace(/\\s+/g,' ').trim();
+const isNum=w=>/^\\d+\\.\\d+$/.test(w);
+$$('.it').forEach(li=>{li.dataset.n=norm(li.dataset.q);li.dataset.num=(li.querySelector('.num')||{}).textContent||''});
 const filt=()=>{const w=norm(q.value).split(' ').filter(Boolean);
-$$('.it').forEach(li=>li.hidden=!w.every(x=>li.dataset.n.includes(x)));
+$$('.it').forEach(li=>li.hidden=!w.every(x=>isNum(x)?li.dataset.num===x:li.dataset.n.includes(x)));
 $$('details.grp').forEach(d=>{const any=d.querySelector('.it:not([hidden])');d.hidden=!any;if(w.length)d.open=!!any});
 $$('.cat').forEach(c=>{c.querySelector('.none').hidden=!!c.querySelector('.it:not([hidden])')});sync()};
 q.oninput=filt;

@@ -21,11 +21,13 @@ const BONUS = [['bonus-moments.pdf', 'מה עושים כשזה קורה', '18 מ
   ['bonus-can-i.pdf', 'אפשר לטפל בה היום?', 'כל מה שהספר אומר על תרופות ומצבים רפואיים, מרוכז לפי המצב.'],
   ['bonus-say.pdf', 'מה אומרים ללקוחה', 'משפטים מוכנים לפני הטיפול, בזמן הטיפול ואחריו.'],
   ['bonus-stop.pdf', 'מתי עוצרים', 'כל סימני העצירה של הספר, לפי טיפול.'],
-  ['bonus-dictionary.pdf', 'המילון של הספר', 'כל מונח במילים פשוטות, עם הפרוטוקולים שבהם הוא מופיע.']];
+  ['bonus-dictionary.pdf', 'המילון של הספר', 'כל מונח במילים פשוטות, עם הפרוטוקולים שבהם הוא מופיע.'],
+  ['bonus-tracking.pdf', 'טופסי מעקב טיפול', 'כרטיס לקוחה, רישום טיפול, מעקב סדרה, בדיקת רגישות, תמונות, תגובה חריגה ושגרה ביתית. להדפסה ולמילוי ביד.']]; // gen_tracking.mjs
 for (const [f] of BONUS) copyFileSync(need(f), path.join(B, f));
 const CARDS = 'protocol-cards.pdf'; // one "at a glance" card per A4 page (gen_cards.mjs --pdf, run by build_book.mjs)
 copyFileSync(need('cards.pdf'), path.join(B, CARDS));
 for (const f of ['forms.html', 'handouts.html']) writeFileSync(path.join(B, f), embed(readFileSync(need(f), 'utf8')));
+writeFileSync(path.join(B, 'tracking.html'), embed(readFileSync(need('tracking.html'), 'utf8'))); // tracking forms, fillable on screen (gen_tracking.mjs)
 
 const row = (href, title, text) => `<a class="row" href="${href}"><b>${title}</b><span>${text}</span></a>`;
 writeFileSync(path.join(B, '0-start-here.html'), `<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>פתחי אותי קודם</title><style>
@@ -45,6 +47,7 @@ ${BONUS.map(([f, t, x]) => row(f, t, x)).join('\n')}
 ${row(CARDS, 'כרטיסי מבט אחד', 'כל פרוטוקול בעמוד אחד: השלבים, הנתונים החשובים, למי מתאים ומתי לא מטפלים היום. להדפסה ולתלייה בחדר הטיפולים.')}
 ${row('forms.html', 'טפסים עם הלוגו שלך', 'הצהרת בריאות, הסכמה לטיפול ונספחים לכל סוג טיפול. מוסיפים לוגו פעם אחת ומדפיסים.')}
 ${row('handouts.html', 'דפי הנחיות ללקוחה', 'דף אחד לכל טיפול: מה צפוי, מה עושים בבית ומתי להתקשר. עם הלוגו, השם והטלפון שלך.')}
+${row('tracking.html', 'טופסי מעקב עם הלוגו שלך', 'אותם טופסי מעקב, למילוי על המסך או להדפסה, עם הלוגו, השם והטלפון שלך.')}
 <h2>בטלפון</h2>
 <div class="tip"><ol><li>מעבירים את קובץ הספר לטלפון.</li><li>פותחים אותו באפליקציה החינמית Adobe Acrobat Reader. החיפוש בה מהיר, והקישורים שבתוך הספר עובדים.</li><li>מחפשים מילה עם סמל הזכוכית המגדלת, או פותחים את עמוד "מאיפה מתחילים" בתחילת הספר.</li></ol></div>
 <p class="sub" style="margin-top:20px">הספר הוא חומר לימוד מקצועי ולא תחליף לאבחון או לטיפול רפואי. בחירום רפואי מתקשרים קודם למד"א 101.</p>

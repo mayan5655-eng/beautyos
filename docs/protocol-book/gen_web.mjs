@@ -23,7 +23,7 @@ const clean = s => String(s ?? '').replace(/<[^>]+>/g, '').replace(/\[\[(.+?)\]\
 const GATE = `<script>(function(){var ok=false;try{ok=localStorage.getItem('pb-unlock')===${JSON.stringify(HASH)}}catch(e){}
 if(!ok&&!/(^|\\/)(index\\.html)?$/.test(location.pathname))location.replace('index.html');
 if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost'))navigator.serviceWorker.register('sw.js');})()</script>`;
-const HEAD = `<meta name="robots" content="noindex,nofollow"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon.png"><meta name="theme-color" content="#1F3A30">${GATE}`;
+const HEAD = `<meta name="robots" content="noindex,nofollow"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-192.png"><meta name="theme-color" content="#1F3A30">${GATE}<script src="fx.js"></script>`;
 const NAV_CSS = `<style>.pbnav{position:sticky;top:0;z-index:50;display:flex;gap:6px;overflow-x:auto;background:#1F3A30;padding:8px 10px;margin:-22px -16px 14px;scrollbar-width:none}
 .pbnav a{flex:none;color:#fff;text-decoration:none;font:600 14px Heebo,sans-serif;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.12)}.pbnav a.on{background:#E9A9A1;color:#1F3A30}
 .bar,.box{top:50px}#res{scroll-margin-top:120px}@media print{.pbnav{display:none}}</style>`;
@@ -64,7 +64,7 @@ put(KEY.r,[me].concat(get(KEY.r).filter(function(x){return x.h!==me.h})).slice(0
 var bar=document.querySelector('.rbar'),rb=function(){document.documentElement.style.setProperty('--rb',(bar?bar.offsetHeight+10:70)+'px')};rb();
 function go(el){if(!el)return;rb();el.scrollIntoView({behavior:'smooth',block:'start'});el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash')}
 document.querySelectorAll('.rbar a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();go(document.getElementById(a.getAttribute('href').slice(1)))})});
-document.querySelectorAll('.gc-route li[data-s]').forEach(function(li){li.setAttribute('role','link');li.tabIndex=0;li.onclick=function(){go(document.getElementById('step-'+li.dataset.s))}});
+document.querySelectorAll('.gc-route li[data-s]').forEach(function(li){li.setAttribute('role','link');li.tabIndex=0;li.onclick=function(){var el=document.getElementById('step-'+li.dataset.s);go(el);if(window.pbFlip)pbFlip(el)}});
 var stops=[].slice.call(document.querySelectorAll('.sp[id]')),si=-1,sb=document.querySelector('.rstop');
 if(sb)sb.onclick=function(){si=(si+1)%stops.length;go(stops[si]);sb.querySelector('small').textContent=(si+1)+'/'+stops.length};
 var fb=document.querySelector('.rfav');if(fb){var on=function(){return get(KEY.f).some(function(x){return x.h===me.h})};var paint=function(){var v=on();fb.setAttribute('aria-pressed',v);fb.querySelector('span').textContent=v?'נשמר':'שמירה'};paint();
@@ -74,7 +74,7 @@ if(sn&&steps.length){var lab=sn.querySelector('span'),cur=-1;var upd=function(){
  for(var i=0;i<steps.length;i++){if(steps[i].getBoundingClientRect().top<=y)c=i}var card=document.getElementById('steps'),r=card&&card.getBoundingClientRect();
  var inside=r&&r.top<y&&r.bottom>y+60&&c>=0;sn.classList.toggle('on',!!inside);if(inside&&c!==cur){cur=c;lab.textContent='שלב '+(c+1)+' מתוך '+steps.length+': '+steps[c].querySelector('h3').textContent}rb()};
  addEventListener('scroll',upd,{passive:true});upd();
- sn.querySelector('.prev').onclick=function(){go(steps[Math.max(0,cur-1)])};sn.querySelector('.next').onclick=function(){go(steps[Math.min(steps.length-1,cur+1)])}}
+ var turn=function(el){go(el);if(window.pbFlip)pbFlip(el)};sn.querySelector('.prev').onclick=function(){turn(steps[Math.max(0,cur-1)])};sn.querySelector('.next').onclick=function(){turn(steps[Math.min(steps.length-1,cur+1)])}}
 if(location.hash){var t=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(t)setTimeout(function(){go(t)},120)}
 })()</script>`;
 const rbar = (jumps, stops, fav) => `<div class="rbar"><div class="rrow"><a href="index.html" aria-label="חזרה לחיפוש">חיפוש</a>${jumps.map(([id, l]) => `<a href="#${id}">${l}</a>`).join('')}${stops ? `<button type="button" class="rstop">עוצרים אם <small>${stops}</small></button>` : ''}${fav ? `<button type="button" class="rfav" aria-pressed="false">${STAR}<span>שמירה</span></button>` : ''}</div>`
@@ -197,28 +197,40 @@ mkdirSync(path.join(WEB, 'img'), { recursive: true });
 for (const x of PICS) copyFileSync(path.join(DIR, 'images', x), path.join(WEB, 'img', x));
 copyFileSync(path.join(DIR, '../../public/design-fonts/Heebo.ttf'), path.join(WEB, 'Heebo.ttf'));
 copyFileSync(path.join(DIR, 'images/logo-kalmea.png'), path.join(WEB, 'icon.png'));
-const ALL = ['index.html', ...readdirSync(WEB).filter(x => /\.(html|ttf|png)$/.test(x)), ...[...PICS].map(x => `img/${x}`)];
+copyFileSync(path.join(DIR, 'web-api/fx.js'), path.join(WEB, 'fx.js'));
+// home screen icons: the logo on cream, square, with room for Android's round mask
+execFileSync('python3', ['-c', `from PIL import Image
+lo=Image.open(${JSON.stringify(path.join(DIR, 'images/logo-kalmea.png'))}).convert('RGBA')
+for s in (192,512):
+  im=Image.new('RGB',(s,s),'#FBF8F1');w=int(s*.72);l=lo.resize((w,int(lo.height*w/lo.width)),Image.LANCZOS);im.paste(l,((s-w)//2,(s-l.height)//2),l);im.save(${JSON.stringify(WEB)}+'/icon-%d.png'%s)`]);
+const ALL = ['index.html', 'fx.js', 'manifest.webmanifest', ...readdirSync(WEB).filter(x => /\.(html|ttf|png)$/.test(x)), ...[...PICS].map(x => `img/${x}`)];
 const VER = fnv(ALL.join() + fnv(ask) + n);
-const MB = Math.round((ALL.filter(x => x !== 'index.html').reduce((a, x) => a + statSync(path.join(WEB, x)).size, 0) + Buffer.byteLength(ask)) / 1e6 / 5) * 5;
-const MINE = `<div id="mine"></div><div id="off" hidden><h2>הספר בטלפון, גם בלי קליטה</h2><p>בחדר הטיפולים אין תמיד קליטה. שמרי את כל הספר בטלפון פעם אחת, וכל פרוטוקול ייפתח גם בלי אינטרנט. זה תופס בערך ${MB}MB, כדאי לעשות את זה בוויפיי.</p><button type="button" id="offb">שמירת הספר בטלפון</button><p id="offs" class="lab" hidden></p></div>`;
+const MB = Math.round((ALL.filter(x => x !== 'index.html' && existsSync(path.join(WEB, x))).reduce((a, x) => a + statSync(path.join(WEB, x)).size, 0) + Buffer.byteLength(ask)) / 1e6 / 5) * 5;
+const MINE = `<div id="mine"></div><div id="off" hidden><h2>הספר בטלפון, גם בלי אינטרנט</h2><p id="offt">אפשר לקרוא אונליין, או להוריד את כל הספר לטלפון פעם אחת, ואז כל פרוטוקול, החיפוש והטפסים נפתחים גם בלי קליטה. ההורדה תופסת בערך ${MB}MB, כדאי לעשות אותה בוויפיי.</p>
+<p id="offs" class="offs" hidden></p><div class="offp" id="offp" hidden><i></i></div><button type="button" id="offb">הורדת הספר לטלפון לעבודה בלי אינטרנט</button><button type="button" id="offr" class="offr" hidden>הסרת ההורדה מהטלפון</button></div>
+<details class="a2hs"><summary>איך שמים את הספר כאייקון במסך הבית</summary><p><b>באייפון (ספארי):</b> מקישים על כפתור השיתוף בתחתית המסך, גוללים ובוחרים "הוספה למסך הבית", ואז "הוספה".</p><p><b>באנדרואיד (כרום):</b> מקישים על שלוש הנקודות למעלה, ובוחרים "הוספה למסך הבית" או "התקנת אפליקציה".</p><p>הספר נפתח מהאייקון במסך מלא, כמו אפליקציה.</p></details>`;
 const MINE_CSS = `#mine h2,#off h2{font-size:17px;margin:18px 0 6px}#res:not(:empty)~#mine,#res:not(:empty)~#off{display:none}
 .ml a{display:flex;gap:10px;align-items:baseline;background:#fff;border:1px solid var(--s);border-radius:14px;padding:11px 14px;margin:6px 0;color:var(--g);text-decoration:none;font-weight:600;line-height:1.35}.ml small{flex:none;color:var(--m);font-weight:500;font-size:13px;min-width:40px}
-#off{background:#fff;border:1px solid var(--s);border-radius:16px;padding:4px 16px 14px;margin:18px 0}#off p{font-size:15px;margin:4px 0 10px}#offb{width:100%;padding:12px}`;
+#off{background:#fff;border:1px solid var(--s);border-radius:16px;padding:4px 16px 14px;margin:18px 0}#off p{font-size:15px;margin:4px 0 10px}#offb{width:100%;padding:12px}
+.offs{font-weight:700}.offs.ok{color:var(--g)}.offs.ok:before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:#5c8a6c;margin-inline-end:7px}.offp{height:8px;background:var(--s);border-radius:9px;overflow:hidden;margin:6px 0 10px}.offp i{display:block;height:100%;width:0;background:var(--g);transition:width .2s}
+.offr{display:block;margin:8px auto 0;background:none;color:var(--m);text-decoration:underline;font-weight:500;font-size:15px}.a2hs{background:var(--s);border-radius:14px;padding:10px 14px;margin:0 0 18px}.a2hs summary{font-weight:700;cursor:pointer;min-height:32px}.a2hs p{font-size:15px;margin:6px 0}`;
 const MINE_JS = `<script>(function(){function get(k){try{return JSON.parse(localStorage.getItem(k)||'[]')}catch(e){return[]}}
 var e=function(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;')};
 var li=function(l){return '<div class="ml">'+l.map(function(x){return '<a href="'+e(x.h)+'"><small>'+e(x.n)+'</small>'+e(x.t)+'</a>'}).join('')+'</div>'};
 var f=get('pb-fav'),r=get('pb-recent').slice(0,6),h='';if(f.length)h+='<h2>השמורים שלך</h2>'+li(f);if(r.length)h+='<h2>נפתחו לאחרונה</h2>'+li(r);
 document.getElementById('mine').innerHTML=h;
-var C=${JSON.stringify('pb-' + VER)},ALL=${JSON.stringify(ALL)},off=document.getElementById('off'),b=document.getElementById('offb'),st=document.getElementById('offs');
+var C=${JSON.stringify('pb-' + VER)},ALL=${JSON.stringify(ALL)},off=document.getElementById('off'),b=document.getElementById('offb'),rm=document.getElementById('offr'),st=document.getElementById('offs'),pr=document.getElementById('offp'),bar=pr.firstChild;
 if(!('caches' in window)||!('serviceWorker' in navigator)||!window.isSecureContext)return;
 var flag=function(v){try{v?localStorage.setItem('pb-offline','1'):localStorage.removeItem('pb-offline')}catch(x){}},want=function(){try{return localStorage.getItem('pb-offline')==='1'}catch(x){return false}};
-function save(quiet){b.disabled=true;var done=0,fail=0,i=0;st.hidden=quiet;caches.open(C).then(function(c){
- function next(){if(i>=ALL.length)return Promise.resolve();var u=ALL[i++];return c.match(u).then(function(m){return m||c.add(u)}).catch(function(){fail++}).then(function(){done++;if(!quiet)st.textContent='נשמרו '+done+' מתוך '+ALL.length;return next()})}
- return Promise.all([next(),next(),next(),next()])}).then(function(){if(fail){b.disabled=false;st.hidden=false;st.textContent='חלק מהעמודים לא נשמרו. בדקי שיש אינטרנט ונסי שוב.';return}
- flag(1);done1()})}
-function done1(){off.hidden=false;b.hidden=true;st.hidden=false;st.textContent='הספר שמור בטלפון. כל הפרוטוקולים נפתחים גם בלי קליטה.'}
-caches.open(C).then(function(c){return c.keys()}).then(function(k){off.hidden=false;if(k.length>=ALL.length)return done1();if(want()&&navigator.onLine)save(true)});
-b.onclick=function(){save(false)};})()</script>`;
+var say=function(t,ok){st.hidden=!t;st.textContent=t||'';st.className='offs'+(ok?' ok':'')};
+function state(saved){off.hidden=false;b.hidden=saved;rm.hidden=!saved;pr.hidden=true;b.disabled=false;say(saved?'הספר שמור בטלפון. הכול נפתח גם בלי אינטרנט.':'',saved)}
+function save(quiet){b.disabled=true;var done=0,fail=0,i=0;if(!quiet){pr.hidden=false;say('מורידה את הספר. אפשר להמשיך לקרוא בינתיים.')}caches.open(C).then(function(c){
+ function next(){if(i>=ALL.length)return Promise.resolve();var u=ALL[i++];return c.match(u).then(function(m){return m||c.add(u)}).catch(function(){fail++}).then(function(){done++;bar.style.width=Math.round(done*100/ALL.length)+'%';return next()})}
+ return Promise.all([next(),next(),next(),next()])}).then(function(){if(fail){b.disabled=false;pr.hidden=true;say('חלק מהעמודים לא ירדו. בדקי שיש אינטרנט ונסי שוב.');return}
+ flag(1);state(true)})}
+caches.open(C).then(function(c){return c.keys()}).then(function(k){if(k.length>=ALL.length&&want())return state(true);state(false);if(want()&&navigator.onLine)save(true)});
+b.onclick=function(){save(false)};
+rm.onclick=function(){flag(0);caches.keys().then(function(k){return Promise.all(k.filter(function(x){return x.indexOf('pb-')===0}).map(function(x){return caches.delete(x)}))}).then(function(){state(false);say('ההורדה הוסרה. הספר נשאר זמין אונליין.')})};})()</script>`;
 ask = ask.replace('<div id="res" aria-live="polite"></div>', `<div id="res" aria-live="polite"></div>${MINE}`).replace('</style>', `${MINE_CSS}</style>`)
   .replace('</body>', `${MINE_JS}</body>`)
   .replace('</head>', `<script>window.PB_MORE='<br><br>אפשר גם לחפש לפי מה שרואים על העור ב<a href="finder.html">מצאי פרוטוקול</a>, או לפתוח את <a href="moments.html">מה עושים כשזה קורה</a>.'</script></head>`);
@@ -226,10 +238,10 @@ if (!ask.includes('id="mine"')) throw new Error('search page: results block chan
 writeFileSync(path.join(WEB, 'index.html'), ask);
 
 // 5) pictures, font, icon, manifest, offline cache, no indexing
-writeFileSync(path.join(WEB, 'manifest.webmanifest'), JSON.stringify({ name: 'ספר הפרוטוקולים', short_name: 'פרוטוקולים', lang: 'he', dir: 'rtl', start_url: 'index.html', display: 'standalone', background_color: '#FBF8F1', theme_color: '#1F3A30', icons: [{ src: 'icon.png', sizes: 'any', type: 'image/png' }] }));
+writeFileSync(path.join(WEB, 'manifest.webmanifest'), JSON.stringify({ name: 'ספר הפרוטוקולים', short_name: 'פרוטוקולים', lang: 'he', dir: 'rtl', start_url: 'index.html', display: 'standalone', background_color: '#FBF8F1', theme_color: '#1F3A30', id: './', scope: './', icons: [{ src: 'icon-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' }, { src: 'icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' }, { src: 'icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' }] }));
 writeFileSync(path.join(WEB, 'robots.txt'), 'User-agent: *\nDisallow: /\n');
 writeFileSync(path.join(WEB, 'sw.js'), `// network first, cache as fallback: pages already opened work without reception
-const C='pb-${VER}';self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(['index.html','finder.html','moments.html','Heebo.ttf'])))});
+const C='pb-${VER}';self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(['index.html','finder.html','moments.html','Heebo.ttf','fx.js','icon.png'])))});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C).map(x=>caches.delete(x))))));
 // weak reception: after 3.5 seconds a saved copy is used if there is one (the network answer still refreshes the cache)
 self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||/\\.mp4(\\?|$)/.test(e.request.url)||new URL(e.request.url).origin!==location.origin)return;

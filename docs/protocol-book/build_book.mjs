@@ -398,9 +398,9 @@ ${FIT_JS}
     const squeeze = () => {
       if (cols || up.length - nfix < 2) return;
       const last = up[up.length - 1], prev = up[up.length - 2], lb = last.querySelector('.body'), pb = prev.querySelector('.body');
-      if (!lb.children.length || bottom(lb) > 0.5 * lb.clientHeight) return;
-      const moved = [...lb.children]; pb.classList.add('sq'); pb.append(...moved);
-      if (pb.scrollHeight > pb.clientHeight - 4) { lb.append(...moved); pb.classList.remove('sq'); return; }
+      if (!lb.children.length || lb.firstElementChild.classList.contains('newpage') || bottom(lb) > 0.5 * lb.clientHeight) return;
+      const moved = [...lb.children], was = pb.classList.contains('sq'); pb.classList.add('sq'); pb.append(...moved);
+      if (over(pb) || bottom(pb) > pb.clientHeight - 4) { lb.append(...moved); if (!was) pb.classList.remove('sq'); return; }
       last.remove(); up.pop(); cs = conts(prev); ci = 0;
     };
     for (const bl of blocks) {
