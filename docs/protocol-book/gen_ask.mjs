@@ -13,33 +13,34 @@ const P = readdirSync(path.join(DIR, 'protocols')).filter(f => f.endsWith('.json
 const docs = [], pas = [];
 P.forEach((p, i) => {
   docs.push([p.id + '.html', 'פרוטוקול ' + p.number, clean(p.title), clean(p.chapterTitle)]);
-  const add = (label, text) => { text = clean(text); if (text.length > 3) pas.push([i, label, text]); };
+  // 4th field: the section anchor on the web page (gen_web.mjs adds these ids), '' = top of the page
+  const add = (label, text, at = '') => { text = clean(text); if (text.length > 3) pas.push(at ? [i, label, text, at] : [i, label, text]); };
   add('על הטיפול', `${p.title}. ${p.subtitle ?? ''} ${p.purpose?.what ?? p.purpose ?? ''}`);
   for (const [k, v] of p.glance ?? []) add('במבט אחד', `${k}: ${v}`);
-  for (const x of p.contra?.items ?? []) add('מתי לא מטפלים', x);
-  for (const x of p.contra?.adapt ?? []) add('מטפלים בהתאמה', x);
-  for (const x of p.suits ?? []) add('למי מתאים', x);
-  for (const s of p.steps ?? []) {
-    add(`שלב: ${clean(s.title)}`, s.text);
-    if (s.stop) add(`עוצרים אם (${clean(s.title)})`, s.stop);
-  }
-  for (const m of p.mistakes ?? []) add('טעות נפוצה', Array.isArray(m) ? `${m[0]}. מה עושים: ${m[1]}` : m);
-  for (const s of p.say ?? []) add(`מה אומרים ללקוחה (${s[0]})`, s[1]);
+  for (const x of p.contra?.items ?? []) add('מתי לא מטפלים', x, 'contra');
+  for (const x of p.contra?.adapt ?? []) add('מטפלים בהתאמה', x, 'contra');
+  for (const x of p.suits ?? []) add('למי מתאים', x, 'suits');
+  (p.steps ?? []).forEach((s, k) => {
+    add(`שלב: ${clean(s.title)}`, s.text, `step-${k + 1}`);
+    if (s.stop) add(`עוצרים אם (${clean(s.title)})`, s.stop, `stop-${k + 1}`);
+  });
+  for (const m of p.mistakes ?? []) add('טעות נפוצה', Array.isArray(m) ? `${m[0]}. מה עושים: ${m[1]}` : m, 'mistakes');
+  for (const s of p.say ?? []) add(`מה אומרים ללקוחה (${s[0]})`, s[1], 'say');
   const flat = v => v == null ? [] : typeof v === 'string' ? [v] : Array.isArray(v) ? v.flatMap(flat) : Object.values(v).flatMap(flat);
-  for (const x of flat(p.after)) add('אחרי הטיפול', x);
-  for (const x of flat(p.doctor)) add('מתי מפנים לרופא', x);
-  if (p.tip) add('טיפ מהקליניקה', p.tip);
-  for (const g of p.glossary ?? []) add('מילון', Array.isArray(g) ? `${g[0]}: ${g[1]}` : `${g.term}: ${g.def}`);
+  for (const x of flat(p.after)) add('אחרי הטיפול', x, 'after');
+  for (const x of flat(p.doctor)) add('מתי מפנים לרופא', x, 'doctor');
+  if (p.tip) add('טיפ מהקליניקה', p.tip, 'tip');
+  for (const g of p.glossary ?? []) add('מילון', Array.isArray(g) ? `${g[0]}: ${g[1]}` : `${g.term}: ${g.def}`, 'gl');
 });
 // foundations (chapter 1 sections)
 readdirSync(path.join(DIR, 'foundations')).filter(f => /^01-\d\d.*\.json$/.test(f)).sort().forEach(f => {
   const p = JSON.parse(readFileSync(path.join(DIR, 'foundations', f), 'utf8'));
   const i = docs.length;
   docs.push([p.id + '.html', 'יסודות ' + p.number, clean(p.title), clean(p.chapterTitle)]);
-  const add = (label, text) => { text = clean(text); if (text.length > 3) pas.push([i, label, text]); };
+  const add = (label, text, at = '') => { text = clean(text); if (text.length > 3) pas.push(at ? [i, label, text, at] : [i, label, text]); };
   add('על הנושא', `${p.title}. ${p.subtitle ?? ''} ${p.intro ?? ''}`);
-  for (const sec of p.sections ?? []) { for (const x of sec.items ?? []) add(clean(sec.title), x); if (sec.why) add(clean(sec.title), sec.why); }
-  for (const g of p.glossary ?? []) add('מילון', Array.isArray(g) ? `${g[0]}: ${g[1]}` : `${g.term}: ${g.def}`);
+  (p.sections ?? []).forEach((sec, k) => { for (const x of sec.items ?? []) add(clean(sec.title), x, `sec-${k + 1}`); if (sec.why) add(clean(sec.title), sec.why, `sec-${k + 1}`); });
+  for (const g of p.glossary ?? []) add('מילון', Array.isArray(g) ? `${g[0]}: ${g[1]}` : `${g.term}: ${g.def}`, 'gl');
 });
 // in-the-room moments (moments.json) are searchable too and open the bonus at their page
 const MOM = JSON.parse(readFileSync(path.join(DIR, 'moments.json'), 'utf8'));
