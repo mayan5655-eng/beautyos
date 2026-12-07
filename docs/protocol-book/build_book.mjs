@@ -365,8 +365,8 @@ html,body{background:none;padding:0}
 .pgt.ph2{font-weight:800;font-size:9.2pt}.pgt.ph2 span{background:none}
 ${CARD_CSS}
 .cardp .body{gap:0}
-.hcardw{display:grid;grid-template-columns:1fr 66mm;gap:3mm 6mm;align-items:center}.hcardw .hcard{grid-column:2;grid-row:1/span 4;align-self:start}
-.hcard .gc{width:440px;zoom:.56;box-shadow:none}
+.hcardw{display:grid;grid-template-columns:1fr 84mm;gap:3mm 6mm;align-items:center}.hcardw .hcard{grid-column:2;grid-row:1/span 4;align-self:start}
+.hcard .gc{width:440px;zoom:.72;box-shadow:none}
 .body.sq{gap:2.4mm;line-height:1.5}.body.sq .gl:not(.gl-a){margin-top:-2.4mm}.body.sq>.gl:not(.gl-a):first-child{margin-top:0}
 `;
 
