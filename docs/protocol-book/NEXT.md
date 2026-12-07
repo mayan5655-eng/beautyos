@@ -32,3 +32,5 @@ Vercel: a separate project from this repo, Root Directory = sites/protocol-book-
 - Protocol and foundation pages are styled as book pages: paper page, running head with the chapter, the book's step cards,
   and a page footer with the previous and next page and the protocol number.
 - Waiting on the owner: a new book name (proposed "התנ״ך של הקוסמטיקאית") and possibly her own face-anatomy picture for the cover.
+- DONE: step videos live on Cloudflare R2 (bucket kalmea-book-videos, public r2.dev address in video-base.txt, folder in video-key.txt).
+  1024 files uploaded (512 videos + posters). gen_web.mjs reads video-base.txt; VIDEO_BASE= (empty) builds without videos.

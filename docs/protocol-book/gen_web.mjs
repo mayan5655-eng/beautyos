@@ -148,7 +148,8 @@ function bookPage(o, num) {
 // 1) protocol and foundation pages (phone layout from render.mjs)
 let n = 0, nv = 0;
 // where the step videos are served from: unset = no videos on the site; 'video/' = copied next to the pages
-const VIDEO_BASE = (process.env.VIDEO_BASE || '').trim();
+// video-base.txt holds the R2 public address of the uploaded videos (upload_videos.mjs); the env var overrides it
+const VIDEO_BASE = (process.env.VIDEO_BASE ?? (existsSync(path.join(DIR, 'video-base.txt')) ? readFileSync(path.join(DIR, 'video-base.txt'), 'utf8') : '')).trim();
 // only pages whose source JSON still exists (out/ can hold stale pages of renamed protocols)
 const LIVE = new Set(['protocols', 'foundations'].flatMap(d => readdirSync(path.join(DIR, d)).filter(f => f.endsWith('.json')).map(f => f.replace(/\.json$/, '.html'))));
 // pictures: copied once into img/ (the pages in out/ point at ../images/, which is not part of the site)
