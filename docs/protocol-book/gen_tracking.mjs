@@ -80,12 +80,15 @@ const PRIV = 'מידע רגיש. שומרים במקום נעול או במער�
 const PRIV_LONG = 'הטפסים מכילים מידע רגיש: בריאות, תרופות ותמונות. שומרים אותם במקום נעול או במערכת עם סיסמה, רק את ומי שמטפלת בלקוחה רואות אותם, ושומרים רק כל עוד צריך לטיפול, למעקב או להתגוננות מתביעה. ראי 1.21 ו-25.10.';
 const PRIV_CLIENT = 'הדף הזה שלך. כשתביאי אותו, הוא יישמר בתיק שלך במקום מוגן, ורק אני אראה אותו.';
 const privacy = (f) => (f.client ? PRIV_CLIENT : PRIV);
+// owner's request (Dec 2026): one gentle line about Kalmea, only on the forms the cosmetician fills, never on client-facing ones
+const KALMEA = 'רוצה בלי נייר? Kalmea מנהלת את כל זה בשבילך בטלפון · kalmea.app';
+const promo = (f) => (f.client ? '' : KALMEA);
 const head = (f) => `<header class="fh"><div class="logo"><img class="logoimg" alt="" hidden><span class="ph">מקום ללוגו או לחותמת</span></div>
 <div class="biz"><div class="f"><span class="lb">שם העסק</span><span class="ln bname"></span></div><div class="f"><span class="lb">טלפון</span><span class="ln bphone"></span></div></div></header>
 <h1>${esc(f.title)}</h1><div class="meta">ממלאת: ${esc(f.who)} · מתי: ${esc(f.when)}${f.client ? '' : ` · בספר: ${f.refs.map((r) => `<span class="n">${r}</span>`).join(' ')}`}</div>
 ${f.intro ? `<p class="intro">${esc(f.intro)}</p>` : ''}`;
 const formHtml = (f, footInline) => `<section class="form" id="${f.id}">${head(f)}${f.blocks.map(block).join('\n')}
-${footInline ? `<p class="pfoot">${esc(privacy(f))}</p>` : ''}<div class="noprint act"><button class="btn p" onclick="printOne('${f.id}')">הדפסה / PDF</button> <a class="btn" href="#top">כל הטפסים</a></div></section>`;
+${footInline ? `<p class="pfoot">${esc(privacy(f))}${promo(f) ? `<br><span class="kal">${esc(promo(f))}</span>` : ''}</p>` : ''}<div class="noprint act"><button class="btn p" onclick="printOne('${f.id}')">הדפסה / PDF</button> <a class="btn" href="#top">כל הטפסים</a></div></section>`;
 
 const CSS = `@font-face{font-family:Heebo;src:url(${font});font-weight:100 900}
 @page{size:A4;margin:11mm 12mm 14mm}
@@ -137,7 +140,7 @@ h1::after{content:"";display:block;width:24mm;height:1.2mm;background:#E9A9A1;bo
 .tb th .il{min-width:12mm;border-color:#fff}
 .sign{display:grid;grid-template-columns:1fr 1fr;gap:12mm;margin-top:3mm;font-size:8.6pt;color:#4a6157}
 .sign div{display:flex;flex-direction:column}.sl{border-bottom:1px solid #1F3A30;height:7mm;outline:none}
-.pfoot{font-size:7.6pt;color:#4a6157;border-top:1px solid #DCE4D5;padding-top:1.5mm;margin-top:4mm}
+.kal{color:#2B4A3E}.pfoot{font-size:7.6pt;color:#4a6157;border-top:1px solid #DCE4D5;padding-top:1.5mm;margin-top:4mm}
 [contenteditable]:focus{background:#FBEDE9}
 .noprint{display:none}`;
 
@@ -192,7 +195,7 @@ ${FORMS.map((f) => `<div class="item"><b>${esc(f.title)}</b><span>${esc(f.when)}
 
 const pageHtml = (f) => `<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><title>${esc(f.title)}</title><style>${CSS}</style></head><body>${formHtml(f, false)}</body></html>`;
 const FONT64 = readFileSync(FONT_PATH).toString('base64');
-const footer = (f) => `<style>@font-face{font-family:HeeboF;src:url(data:font/ttf;base64,${FONT64})}</style><div style="font-family:HeeboF,sans-serif;direction:rtl;width:100%;font-size:6.8pt;color:#4a6157;padding:0 12mm;display:flex;justify-content:space-between;gap:6mm"><span>${esc(privacy(f))}</span><span style="white-space:nowrap">${esc(f.title)} · <span class="pageNumber"></span>/<span class="totalPages"></span></span></div>`;
+const footer = (f) => `<style>@font-face{font-family:HeeboF;src:url(data:font/ttf;base64,${FONT64})}</style><div style="font-family:HeeboF,sans-serif;direction:rtl;width:100%;font-size:6.8pt;color:#4a6157;padding:0 12mm;display:flex;justify-content:space-between;gap:6mm"><span>${esc(privacy(f))}${promo(f) ? `<br><span style="color:#2B4A3E">${esc(promo(f))}</span>` : ''}</span><span style="white-space:nowrap">${esc(f.title)} · <span class="pageNumber"></span>/<span class="totalPages"></span></span></div>`;
 
 const { chromium } = createRequire(import.meta.url)('playwright');
 const br = await chromium.launch();

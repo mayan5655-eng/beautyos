@@ -127,10 +127,14 @@ const stems=w=>{const o=new Set([w]);for(const p of PRE)if(w.startsWith(p)&&w.le
  for(const x of [...o]){for(const s of ['ות','ים','ית','ה'])if(x.endsWith(s)&&x.length-s.length>=3)o.add(x.slice(0,-s.length));if(x.length>=4&&x.endsWith('ת'))o.add(x.slice(0,-1)+'ה');}return o;};
 const SYNN=SYN.map(g=>g.map(norm));
 const ALN=ALIAS.map(([a,b])=>[norm(a),b]);
-const IDX=A.map(a=>{const ws=words(a[2]+' '+a[1]),set=new Set();for(const w of ws)for(const s of stems(w))set.add(s);return set;});
-const TI=D.map(d=>{const set=new Set();for(const w of words(d[2]))for(const s of stems(w))set.add(s);return set;});
-const DF=new Map();IDX.forEach(s=>s.forEach(w=>DF.set(w,(DF.get(w)||0)+1)));TI.forEach(s=>s.forEach(w=>{if(!DF.has(w))DF.set(w,1)}));
+// the index is built in small slices after the page shows, so the phone stays responsive; a search finishes it at once
+const IDX=new Array(A.length),TI=D.map(d=>{const set=new Set();for(const w of words(d[2]))for(const s of stems(w))set.add(s);return set;});
+const DF=new Map();let built=0,tiDone=false;
 const idf=w=>Math.log(1+A.length/(1+(DF.get(w)||0)));
+function slice(n){const end=Math.min(A.length,built+n);for(;built<end;built++){const a=A[built],ws=words(a[2]+' '+a[1]),set=new Set();for(const w of ws)for(const s of stems(w))set.add(s);IDX[built]=set;set.forEach(w=>DF.set(w,(DF.get(w)||0)+1));}
+ if(built===A.length&&!tiDone){tiDone=true;TI.forEach(s=>s.forEach(w=>{if(!DF.has(w))DF.set(w,1)}));}}
+const ready=()=>{if(built<A.length)slice(A.length);};
+(function bg(){if(built<A.length){slice(1500);setTimeout(bg,0);}})();
 let VOC=null;const voc=()=>VOC||(VOC=[...DF.keys()].filter(w=>w.length>=3&&(DF.get(w)||0)>=2));
 // edit distance with a cap (typos: one letter missing, extra, swapped or wrong)
 function lev(a,b,k){if(Math.abs(a.length-b.length)>k)return k+1;let p=[];for(let j=0;j<=b.length;j++)p[j]=j;
@@ -141,7 +145,7 @@ function near(w){const k=w.length>=7?2:1,out=[];if(w.length<4)return out;
  for(const v of voc()){if(Math.abs(v.length-w.length)>k)continue;const d=lev(w,v,k);if(d<=k)out.push([d,-(DF.get(v)||0),v]);}
  out.sort((a,b)=>a[0]-b[0]||a[1]-b[1]);return out.slice(0,3).map(x=>x[2]);}
 function pref(w){if(w.length<3)return[];return voc().filter(v=>v.length>w.length&&v.startsWith(w)).sort((a,b)=>(DF.get(b)||0)-(DF.get(a)||0)).slice(0,6);}
-function terms(q,live){const out=[];let nq=' '+norm(q)+' ';for(const [a,b] of ALN)if(nq.includes(' '+a+' '))nq=nq.replace(' '+a+' ',' '+norm(b)+' ');
+function terms(q,live){ready();const out=[];let nq=' '+norm(q)+' ';for(const [a,b] of ALN)if(nq.includes(' '+a+' '))nq=nq.replace(' '+a+' ',' '+norm(b)+' ');
  const ws=words(nq);ws.forEach((w,wi)=>{if(STOP.has(w)||w.length<2)return;const own=stems(w),wt=new Map();own.forEach(x=>wt.set(x,1));
   const syn=new Set(own);for(const g of SYNN)if(g.some(x=>own.has(x)||x===w))for(const x of g)for(const s of stems(x.split(' ')[0]))if(!wt.has(s))wt.set(s,SW);
   let fz=null;if(!known(own)){const cand=(live&&wi===ws.length-1?pref(w):[]);const nr=cand.length?cand:near(w);
