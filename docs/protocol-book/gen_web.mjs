@@ -4,7 +4,7 @@
 // anyone can read the page source, the same as anyone can forward the PDF).
 // Not published anywhere by this script. Publishing is the owner's decision.
 // Usage: WEB_CODE=<code> node gen_web.mjs   (run render.mjs, gen_finder.py, gen_ask.mjs, gen_handouts.mjs first)
-import { readFileSync, writeFileSync, readdirSync, mkdirSync, copyFileSync, rmSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, readdirSync, mkdirSync, copyFileSync, rmSync, existsSync, statSync } from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { cardHtml, CARD_CSS } from './card_lib.mjs';
@@ -22,7 +22,7 @@ const clean = s => String(s ?? '').replace(/<[^>]+>/g, '').replace(/\[\[(.+?)\]\
 // shared head bits: gate, home-screen icon, no indexing, offline cache
 const GATE = `<script>(function(){var ok=false;try{ok=localStorage.getItem('pb-unlock')===${JSON.stringify(HASH)}}catch(e){}
 if(!ok&&!/(^|\\/)(index\\.html)?$/.test(location.pathname))location.replace('index.html');
-if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js');})()</script>`;
+if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost'))navigator.serviceWorker.register('sw.js');})()</script>`;
 const HEAD = `<meta name="robots" content="noindex,nofollow"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon.png"><meta name="theme-color" content="#1F3A30">${GATE}`;
 const NAV_CSS = `<style>.pbnav{position:sticky;top:0;z-index:50;display:flex;gap:6px;overflow-x:auto;background:#1F3A30;padding:8px 10px;margin:-22px -16px 14px;scrollbar-width:none}
 .pbnav a{flex:none;color:#fff;text-decoration:none;font:600 14px Heebo,sans-serif;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.12)}.pbnav a.on{background:#E9A9A1;color:#1F3A30}
@@ -163,7 +163,7 @@ h1{font-size:24px;margin:4px 0}.scene{font-style:italic;color:#3d564b}.card{back
 .dec{display:inline-block;font-weight:700;border-radius:10px;padding:4px 14px}.dec.go{background:var(--s)}.dec.adapt{background:var(--pe)}.dec.delay{background:var(--p)}.dec.stop{background:var(--r);color:#fff}
 .see a{display:inline-block;margin:4px 0 0 6px;background:var(--s);color:var(--g);border-radius:999px;padding:2px 12px;text-decoration:none;font-weight:600}
 .list a{display:block;background:#fff;border:1px solid var(--s);border-radius:14px;padding:12px 14px;margin:8px 0;color:var(--g);text-decoration:none;font-weight:600}.list small{display:block;font-weight:400;color:#6b7f76}`;
-const shell = (title, body, on) => `<!doctype html><html lang="he" dir="rtl"><head>${HEAD}<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)}</title><style>${PCSS}</style>${NAV_CSS}</head><body>${nav(on)}${body}</body></html>`;
+const shell = (title, body, on, track) => `<!doctype html><html lang="he" dir="rtl"><head>${HEAD}<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)}</title><style>${PCSS}</style>${NAV_CSS}</head><body${track ? ` data-num="מה עושים כשזה קורה" data-title="${esc(title)}"` : ''}>${nav(on)}${body}${track ? READER_JS : ''}</body></html>`;
 const li = a => `<ul>${a.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`;
 for (const m of M.moments) {
   const see = m.see.map(r => { const f = pageOf(r); if (!f) throw new Error(`moment ${m.id}: no page for ${r}`); return `<a href="${f}">${r}</a>`; }).join('');
@@ -171,7 +171,7 @@ for (const m of M.moments) {
 <div class="card"><h2>מה שואלים</h2>${li(m.ask)}</div><p><span class="dec ${m.decision}">ההחלטה: ${esc(M.decisions[m.decision])}</span></p>
 <div class="card yes"><h2>מה עושים היום</h2>${li(m.today)}</div><div class="card no"><h2>מה לא עושים היום</h2>${li(m.not)}</div>
 <div class="card say"><h2>מה אומרים לה</h2><p>${esc(m.say)}</p></div><div class="card"><h2>מתי היא חוזרת</h2><p>${esc(m.next)}</p></div>
-<p class="see">הפירוט המלא: ${see}</p>`, 'moments.html'));
+<p class="see">הפירוט המלא: ${see}</p>`, 'moments.html', true));
 }
 writeFileSync(path.join(WEB, 'moments.html'), shell(M.title, `<h1>${esc(M.title)}</h1><p>${esc(M.intro)}</p><div class="list">${M.moments.map(m => `<a href="m-${m.id}.html">${esc(m.title)}<small>${esc(M.decisions[m.decision])}</small></a>`).join('')}</div>`, 'moments.html'));
 
@@ -192,19 +192,49 @@ ask = fixFont(ask).replace('<script>', '</div>' + LOCK + '<script>') // the page
 if ((ask.match(/id="lock"/g) || []).length !== 1 || ask.indexOf('id="lock"') < ask.indexOf('<div id="app">')) throw new Error('lock placement');
 if (!ask.includes('<div id="app">')) throw new Error('search page layout changed');
 ask = ask.replace('<p class="sub">', `<p class="tip">טיפ: בטלפון, "הוספה למסך הבית" בתפריט הדפדפן הופכת את הספר לאייקון, כמו אפליקציה.</p><p class="sub">`).replace('</style>', '.tip{font-size:14px;background:#DCE4D5;border-radius:12px;padding:8px 12px;margin:8px 0}</style>');
-writeFileSync(path.join(WEB, 'index.html'), ask);
-
-// 5) pictures, font, icon, manifest, offline cache, no indexing
+// files of the site, for "save the whole book on this phone" (the service worker serves them without reception)
 mkdirSync(path.join(WEB, 'img'), { recursive: true });
 for (const x of PICS) copyFileSync(path.join(DIR, 'images', x), path.join(WEB, 'img', x));
 copyFileSync(path.join(DIR, '../../public/design-fonts/Heebo.ttf'), path.join(WEB, 'Heebo.ttf'));
 copyFileSync(path.join(DIR, 'images/logo-kalmea.png'), path.join(WEB, 'icon.png'));
+const ALL = ['index.html', ...readdirSync(WEB).filter(x => /\.(html|ttf|png)$/.test(x)), ...[...PICS].map(x => `img/${x}`)];
+const VER = fnv(ALL.join() + fnv(ask) + n);
+const MB = Math.round((ALL.filter(x => x !== 'index.html').reduce((a, x) => a + statSync(path.join(WEB, x)).size, 0) + Buffer.byteLength(ask)) / 1e6 / 5) * 5;
+const MINE = `<div id="mine"></div><div id="off" hidden><h2>הספר בטלפון, גם בלי קליטה</h2><p>בחדר הטיפולים אין תמיד קליטה. שמרי את כל הספר בטלפון פעם אחת, וכל פרוטוקול ייפתח גם בלי אינטרנט. זה תופס בערך ${MB}MB, כדאי לעשות את זה בוויפיי.</p><button type="button" id="offb">שמירת הספר בטלפון</button><p id="offs" class="lab" hidden></p></div>`;
+const MINE_CSS = `#mine h2,#off h2{font-size:17px;margin:18px 0 6px}#res:not(:empty)~#mine,#res:not(:empty)~#off{display:none}
+.ml a{display:flex;gap:10px;align-items:baseline;background:#fff;border:1px solid var(--s);border-radius:14px;padding:11px 14px;margin:6px 0;color:var(--g);text-decoration:none;font-weight:600;line-height:1.35}.ml small{flex:none;color:var(--m);font-weight:500;font-size:13px;min-width:40px}
+#off{background:#fff;border:1px solid var(--s);border-radius:16px;padding:4px 16px 14px;margin:18px 0}#off p{font-size:15px;margin:4px 0 10px}#offb{width:100%;padding:12px}`;
+const MINE_JS = `<script>(function(){function get(k){try{return JSON.parse(localStorage.getItem(k)||'[]')}catch(e){return[]}}
+var e=function(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;')};
+var li=function(l){return '<div class="ml">'+l.map(function(x){return '<a href="'+e(x.h)+'"><small>'+e(x.n)+'</small>'+e(x.t)+'</a>'}).join('')+'</div>'};
+var f=get('pb-fav'),r=get('pb-recent').slice(0,6),h='';if(f.length)h+='<h2>השמורים שלך</h2>'+li(f);if(r.length)h+='<h2>נפתחו לאחרונה</h2>'+li(r);
+document.getElementById('mine').innerHTML=h;
+var C=${JSON.stringify('pb-' + VER)},ALL=${JSON.stringify(ALL)},off=document.getElementById('off'),b=document.getElementById('offb'),st=document.getElementById('offs');
+if(!('caches' in window)||!('serviceWorker' in navigator)||!window.isSecureContext)return;
+var flag=function(v){try{v?localStorage.setItem('pb-offline','1'):localStorage.removeItem('pb-offline')}catch(x){}},want=function(){try{return localStorage.getItem('pb-offline')==='1'}catch(x){return false}};
+function save(quiet){b.disabled=true;var done=0,fail=0,i=0;st.hidden=quiet;caches.open(C).then(function(c){
+ function next(){if(i>=ALL.length)return Promise.resolve();var u=ALL[i++];return c.match(u).then(function(m){return m||c.add(u)}).catch(function(){fail++}).then(function(){done++;if(!quiet)st.textContent='נשמרו '+done+' מתוך '+ALL.length;return next()})}
+ return Promise.all([next(),next(),next(),next()])}).then(function(){if(fail){b.disabled=false;st.hidden=false;st.textContent='חלק מהעמודים לא נשמרו. בדקי שיש אינטרנט ונסי שוב.';return}
+ flag(1);done1()})}
+function done1(){off.hidden=false;b.hidden=true;st.hidden=false;st.textContent='הספר שמור בטלפון. כל הפרוטוקולים נפתחים גם בלי קליטה.'}
+caches.open(C).then(function(c){return c.keys()}).then(function(k){off.hidden=false;if(k.length>=ALL.length)return done1();if(want()&&navigator.onLine)save(true)});
+b.onclick=function(){save(false)};})()</script>`;
+ask = ask.replace('<div id="res" aria-live="polite"></div>', `<div id="res" aria-live="polite"></div>${MINE}`).replace('</style>', `${MINE_CSS}</style>`)
+  .replace('</body>', `${MINE_JS}</body>`)
+  .replace('</head>', `<script>window.PB_MORE='<br><br>אפשר גם לחפש לפי מה שרואים על העור ב<a href="finder.html">מצאי פרוטוקול</a>, או לפתוח את <a href="moments.html">מה עושים כשזה קורה</a>.'</script></head>`);
+if (!ask.includes('id="mine"')) throw new Error('search page: results block changed');
+writeFileSync(path.join(WEB, 'index.html'), ask);
+
+// 5) pictures, font, icon, manifest, offline cache, no indexing
 writeFileSync(path.join(WEB, 'manifest.webmanifest'), JSON.stringify({ name: 'ספר הפרוטוקולים', short_name: 'פרוטוקולים', lang: 'he', dir: 'rtl', start_url: 'index.html', display: 'standalone', background_color: '#FBF8F1', theme_color: '#1F3A30', icons: [{ src: 'icon.png', sizes: 'any', type: 'image/png' }] }));
 writeFileSync(path.join(WEB, 'robots.txt'), 'User-agent: *\nDisallow: /\n');
-const VER = fnv(String(readdirSync(WEB).length) + ask.length);
 writeFileSync(path.join(WEB, 'sw.js'), `// network first, cache as fallback: pages already opened work without reception
 const C='pb-${VER}';self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(['index.html','finder.html','moments.html','Heebo.ttf'])))});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C).map(x=>caches.delete(x))))));
-self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||/\\.mp4(\\?|$)/.test(e.request.url))return;e.respondWith(fetch(e.request).then(r=>{const cp=r.clone();caches.open(C).then(c=>c.put(e.request,cp));return r}).catch(()=>caches.match(e.request)))});`);
+// weak reception: after 3.5 seconds a saved copy is used if there is one (the network answer still refreshes the cache)
+self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||/\\.mp4(\\?|$)/.test(e.request.url)||new URL(e.request.url).origin!==location.origin)return;
+const net=fetch(e.request).then(r=>{if(r.ok){const cp=r.clone();caches.open(C).then(c=>c.put(e.request,cp))}return r});
+e.respondWith(new Promise(res=>{let done=false;const fb=()=>caches.match(e.request,{ignoreSearch:true}).then(m=>{if(m&&!done){done=true;res(m)}return m});
+const t=setTimeout(fb,3500);net.then(r=>{clearTimeout(t);if(!done){done=true;res(r)}}).catch(()=>{clearTimeout(t);fb().then(m=>{if(!done){done=true;res(m||Response.error())}})})}))});`);
 const files = readdirSync(WEB);
 console.log(`web: ${files.length} files (${n} protocol and foundation pages, ${M.moments.length} moments, ${nv} videos) -> out/web, code hash ${HASH}${process.env.WEB_CODE ? '' : ' (default placeholder code, set WEB_CODE before publishing)'}`);
