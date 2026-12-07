@@ -75,65 +75,94 @@ const STOP = new Set('אפשר מה איך אם את עם של זה זו היא 
 const html = `<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>שאלי את הספר</title><style>
 @font-face{font-family:Heebo;src:url(../../../public/design-fonts/Heebo.ttf);font-weight:100 900}
-:root{--g:#1F3A30;--p:#E9A9A1;--pe:#FBEDE9;--s:#DCE4D5;--c:#FBF8F1;--r:#C0574B}
+:root{--g:#1F3A30;--p:#E9A9A1;--pe:#FBEDE9;--s:#DCE4D5;--c:#FBF8F1;--r:#C0574B;--m:#4d6358}
 *{box-sizing:border-box}body{font-family:Heebo,sans-serif;background:var(--c);color:var(--g);margin:0 auto;max-width:640px;padding:20px 16px 40px;font-size:17px;line-height:1.6}
 h1{font-size:26px;margin:4px 0}.sub{margin:0 0 14px;color:#3d564b}
 .box{display:flex;gap:8px;position:sticky;top:0;background:var(--c);padding:8px 0;z-index:2}
-input{flex:1;font:inherit;font-size:18px;padding:12px 14px;border:2px solid var(--g);border-radius:14px;background:#fff;color:var(--g)}
-button{font:inherit;font-weight:700;border:0;border-radius:14px;background:var(--g);color:#fff;padding:0 18px;cursor:pointer}
+input{flex:1;min-width:0;font:inherit;font-size:18px;padding:12px 14px;border:2px solid var(--g);border-radius:14px;background:#fff;color:var(--g)}
+button{font:inherit;font-weight:700;border:0;border-radius:14px;background:var(--g);color:#fff;padding:0 18px;cursor:pointer;min-height:44px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 16px}.chip{background:var(--s);color:var(--g);font-weight:500;font-size:15px;padding:6px 12px}
 .card{background:#fff;border:1px solid var(--s);border-radius:16px;padding:14px 16px;margin:12px 0}
-.card h2{font-size:18px;margin:0}.card h2 a{color:var(--g)}.num{font-size:14px;color:#6b7f76;font-weight:500}
-.hit{border-right:4px solid var(--p);padding:4px 10px 4px 0;margin:10px 0 0}.lab{font-size:13px;font-weight:700;color:#6b7f76}
-.hit.stop{border-color:var(--r)}mark{background:var(--pe);color:inherit;border-radius:4px;padding:0 2px}
-.none{background:var(--s);border-radius:14px;padding:14px}.note{font-size:14px;color:#6b7f76;margin-top:20px}
+.card h2{font-size:18px;margin:0;line-height:1.35}.card h2 a{color:var(--g);text-decoration:none;display:block;padding:2px 0}.num{font-size:14px;color:var(--m);font-weight:500}
+a.hit{display:block;color:inherit;text-decoration:none;border-right:4px solid var(--p);padding:4px 10px 4px 0;margin:10px 0 0}.lab{font-size:13px;font-weight:700;color:var(--m)}
+.hit .tx{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.hit.stop{border-color:var(--r)}.hit.stop .lab{color:#9a3b31}mark{background:var(--pe);color:inherit;border-radius:4px;padding:0 2px;font-weight:600}
+.go{font-size:13px;font-weight:700;color:var(--g);text-decoration:underline}
+.none{background:var(--s);border-radius:14px;padding:14px}.note{font-size:14px;color:var(--m);margin-top:20px}
+.fz{font-size:15px;color:var(--m);margin:6px 0}.more{display:block;width:100%;margin:8px 0;padding:12px;background:var(--s);color:var(--g)}
 </style></head><body>
 <h1>שאלי את הספר</h1>
 <p class="sub">כתבי את השאלה כמו שהלקוחה שאלה אותך. הספר יראה לך באיזה פרוטוקול ובאיזה סעיף נמצאת התשובה.</p>
-<form class="box" id="f"><input id="q" placeholder="למשל: אפשר שעווה אחרי רואקוטן?" autocomplete="off" aria-label="השאלה"><button>חפשי</button></form>
-<div class="chips" id="ex"></div><div id="res"></div>
+<form class="box" id="f" role="search"><input id="q" type="search" enterkeyhint="search" placeholder="למשל: אפשר שעווה אחרי רואקוטן?" autocomplete="off" aria-label="השאלה"><button>חפשי</button></form>
+<div class="chips" id="ex"></div><div id="res" aria-live="polite"></div>
 <p class="note">התשובות לקוחות רק מתוך הספר, עם מספר הפרוטוקול. לפני טיפול תמיד פותחים את הפרוטוקול המלא ובודקים את "מתי לא לטפל".</p>
 <script>
-const BOOST=0.6,TW1=0.5,TW2=0.15,TF=4,GL=1,CB=1,DT=2;const D=${JSON.stringify(docs)},A=${JSON.stringify(pas)},SYN=${JSON.stringify(SYN)},STOP=new Set(${JSON.stringify([...STOP])});
+const BOOST=0.6,TW1=0.5,TW2=0.15,TF=4,GL=1,CB=1,DT=2,SW=0.85,FW=0.8,OT=0.6;const D=${JSON.stringify(docs)},A=${JSON.stringify(pas)},SYN=${JSON.stringify(SYN)},ALIAS=${JSON.stringify(ALIAS)},STOP0=${JSON.stringify([...STOP])};
 const EX=['אפשר שעווה אחרי רואקוטן?','לקוחה בהריון רוצה פילינג','רטינול מדקק את העור?','מה עושים אם העור נשרף בפילינג','מתי מפנים לרופא עם כתם','ג׳ל על ציפורן עם פטרייה'];
 const fin={'ך':'כ','ם':'מ','ן':'נ','ף':'פ','ץ':'צ'};
-const norm=s=>s.toLowerCase().replace(/[\\u0591-\\u05C7]/g,'').replace(/[׳'"״]/g,'').replace(/[ךםןףץ]/g,c=>fin[c]);
-const words=s=>norm(s).split(/[^a-z0-9\\u05D0-\\u05EA]+/).filter(Boolean);
+// one spelling for everything: no niqqud, no geresh or quotes, no final letters, double vav/yod as one (שעווה = שעוה)
+const norm=s=>s.toLowerCase().replace(/[֑-ׇ]/g,'').replace(/[׳'"״\`’]/g,'').replace(/[ךםןףץ]/g,c=>fin[c]).replace(/וו+/g,'ו').replace(/יי+/g,'י');
+const words=s=>norm(s).split(/[^a-z0-9א-ת]+/).filter(Boolean);
+const STOP=new Set(STOP0.map(norm));
 const PRE=['וכש','שכש','וה','וב','ול','ומ','וש','שה','שב','של','כש','מה','ה','ו','ב','ל','מ','ש','כ'];
 const stems=w=>{const o=new Set([w]);for(const p of PRE)if(w.startsWith(p)&&w.length-p.length>=2)o.add(w.slice(p.length));
- for(const x of [...o]){for(const s of ['ות','ים','ית','ה'])if(x.endsWith(s)&&x.length-s.length>=3)o.add(x.slice(0,-s.length));}return o;};
+ for(const x of [...o]){for(const s of ['ות','ים','ית','ה','י'])if(x.endsWith(s)&&x.length-s.length>=3)o.add(x.slice(0,-s.length));}return o;};
 const SYNN=SYN.map(g=>g.map(norm));
+const ALN=ALIAS.map(([a,b])=>[norm(a),b]);
 const IDX=A.map(a=>{const ws=words(a[2]+' '+a[1]),set=new Set();for(const w of ws)for(const s of stems(w))set.add(s);return set;});
 const TI=D.map(d=>{const set=new Set();for(const w of words(d[2]))for(const s of stems(w))set.add(s);return set;});
-const DF=new Map();IDX.forEach(s=>s.forEach(w=>DF.set(w,(DF.get(w)||0)+1)));
+const DF=new Map();IDX.forEach(s=>s.forEach(w=>DF.set(w,(DF.get(w)||0)+1)));TI.forEach(s=>s.forEach(w=>{if(!DF.has(w))DF.set(w,1)}));
 const idf=w=>Math.log(1+A.length/(1+(DF.get(w)||0)));
-function terms(q){const out=[];const nq=norm(q);
- for(const w of words(q)){if(STOP.has(w)||w.length<2)continue;const alt=new Set(stems(w));
-  for(const g of SYNN)if(g.some(x=>alt.has(x)||x===w))for(const x of g)for(const s of stems(x.split(' ')[0]))alt.add(s);
-  out.push({w,alt:[...alt]});}
- for(const g of SYNN)for(const x of g)if(x.includes(' ')&&nq.includes(x)&&!out.some(t=>t.alt.includes(x.split(' ')[0])))out.push({w:x,alt:g.map(y=>y.split(' ')[0])});
+let VOC=null;const voc=()=>VOC||(VOC=[...DF.keys()].filter(w=>w.length>=3&&(DF.get(w)||0)>=2));
+// edit distance with a cap (typos: one letter missing, extra, swapped or wrong)
+function lev(a,b,k){if(Math.abs(a.length-b.length)>k)return k+1;let p=[];for(let j=0;j<=b.length;j++)p[j]=j;
+ for(let i=1;i<=a.length;i++){const c=[i];let mn=i;for(let j=1;j<=b.length;j++){c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));
+  if(i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])c[j]=Math.min(c[j],(p2[j-2]??9)+1);mn=Math.min(mn,c[j]);}if(mn>k)return k+1;var p2=p;p=c;}return p[b.length];}
+const known=st=>[...st].some(x=>DF.has(x));
+function near(w){const k=w.length>=7?2:1,out=[];if(w.length<4)return out;
+ for(const v of voc()){if(Math.abs(v.length-w.length)>k)continue;const d=lev(w,v,k);if(d<=k)out.push([d,-(DF.get(v)||0),v]);}
+ out.sort((a,b)=>a[0]-b[0]||a[1]-b[1]);return out.slice(0,3).map(x=>x[2]);}
+function pref(w){if(w.length<3)return[];return voc().filter(v=>v.length>w.length&&v.startsWith(w)).sort((a,b)=>(DF.get(b)||0)-(DF.get(a)||0)).slice(0,6);}
+function terms(q,live){const out=[];let nq=' '+norm(q)+' ';for(const [a,b] of ALN)if(nq.includes(' '+a+' '))nq=nq.replace(' '+a+' ',' '+norm(b)+' ');
+ const ws=words(nq);ws.forEach((w,wi)=>{if(STOP.has(w)||w.length<2)return;const own=stems(w),wt=new Map();own.forEach(x=>wt.set(x,1));
+  const syn=new Set(own);for(const g of SYNN)if(g.some(x=>own.has(x)||x===w))for(const x of g)for(const s of stems(x.split(' ')[0]))if(!wt.has(s))wt.set(s,SW);
+  let fz=null;if(!known(own)){const cand=(live&&wi===ws.length-1?pref(w):[]);const nr=cand.length?cand:near(w);
+   for(const v of nr){for(const s of stems(v))if(!wt.has(s))wt.set(s,FW);for(const g of SYNN)if(g.includes(v))for(const x of g)for(const s of stems(x.split(' ')[0]))if(!wt.has(s))wt.set(s,FW*SW);}
+   if(nr.length&&!cand.length)fz=nr[0];}
+  out.push({w,alt:[...wt.keys()],wt,fz});});
+ for(const g of SYNN)for(const x of g)if(x.includes(' ')&&nq.includes(x)&&!out.some(t=>t.alt.includes(x.split(' ')[0]))){const wt=new Map(g.map(y=>[y.split(' ')[0],SW]));out.push({w:x,alt:[...wt.keys()],wt});}
  return out;}
 const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
-function hl(text,T){const al=T.flatMap(t=>t.alt).filter(x=>x.length>=2);let h=esc(text);
- if(!al.length)return h;const re=new RegExp('([\\u05D0-\\u05EAA-Za-z0-9]*('+al.map(x=>x.replace(/[.*+?^\${}()|[\\]\\\\]/g,'\\\\$&').replace(/[כמנפצ]/g,c=>'['+c+{'כ':'ך','מ':'ם','נ':'ן','פ':'ף','צ':'ץ'}[c]+']')).join('|')+')[\\u05D0-\\u05EAA-Za-z0-9]*)','gi');
- return h.replace(re,'<mark>$1</mark>');}
-const CONDQ=/הריונ|היריונ|הנקה|מניקה|קוצב|סוכרת|אפילפס|מדלל|קומדינ|אספירינ|איזוטרטינואינ|רואקוטנ|הרפס|שתל|לחצ דמ|סרטנ|כימותרפ|לב|כליות|כבד|דליות/;
-function search(q){const T=terms(q);if(!T.length)return[];const by=new Map();const cq=CONDQ.test(norm(q));
- A.forEach((a,i)=>{let sc=0,hit=0;for(const t of T){let b=0;for(const x of t.alt)if(IDX[i].has(x))b=Math.max(b,idf(x));if(b){sc+=b;hit++;}}
+// marks whole words whose normalised form contains one of the search stems
+function hl(text,T){const al=[...new Set(T.flatMap(t=>t.alt))].filter(x=>x.length>=2);if(!al.length)return esc(text);
+ return text.split(/([א-תA-Za-z0-9֑-ׇ'׳"״-]+)/).map((p,i)=>{if(i%2===0)return esc(p);const w=norm(p);
+  return al.some(x=>w.includes(x)&&(x.length>=3||w===x||w.length<=x.length+2))?'<mark>'+esc(p)+'</mark>':esc(p);}).join('');}
+const CONDQ=/הריונ|הירינ|הנקה|מניקה|קוצב|סוכרת|אפילפס|מדלל|קומדינ|אספירינ|איזוטרטינואינ|רואקוטנ|הרפס|שתל|לחצ דמ|סרטנ|כימותרפ|לב|כליות|כבד|דליות/;
+function search(q,live){const T=terms(q,live);if(!T.length)return{T,list:[]};const by=new Map();const cq=CONDQ.test(norm(q));
+ const bw=(t,set)=>{let b=0;for(const x of t.alt)if(set.has(x))b=Math.max(b,idf(x)*t.wt.get(x));return b;};
+ A.forEach((a,i)=>{let sc=0,hit=0;for(const t of T){const b=bw(t,IDX[i]);if(b){sc+=b;hit++;}}
   if(!hit)return;sc*=hit/T.length;if(a[1]==='מילון')sc*=GL;if(cq&&/לא מטפלים|בהתאמה|עוצרים/.test(a[1]))sc*=CB;if(/עוצרים|לא מטפלים|רופא/.test(a[1])&&/(אפשר|מותר|מתי|אם)/.test(q))sc*=1.15;
   const d=a[0];if(!by.has(d))by.set(d,{d,sc:0,hits:[],cover:new Set()});const o=by.get(d);o.hits.push([sc,i]);
   T.forEach((t,k)=>{if(t.alt.some(x=>IDX[i].has(x)))o.cover.add(k);});});
- for(const o of by.values()){o.hits.sort((x,y)=>y[0]-x[0]);let ts=0,tw=0,td=0;T.forEach(t=>{let b=0;for(const x of t.alt)if(TI[o.d].has(x))b=Math.max(b,idf(x));if(b){ts+=1;tw+=b;if(cq&&!CONDQ.test(t.w))td+=1;}});
-  o.sc=o.hits[0][0]+0.35*(o.hits[1]?.[0]||0)+TW1*ts+TW2*tw+(T.length>1&&ts===T.length?TF:0)+DT*td+1.5*(o.cover.size/T.length)+(/^פרוטוקול/.test(D[o.d][1])?0:BOOST);}
- return{T,list:[...by.values()].sort((x,y)=>y.sc-x.sc).slice(0,8)};}
-function show(q){const r=search(q),el=document.getElementById('res');
- if(!r.list||!r.list.length){el.innerHTML='<div class="none">לא מצאתי בספר. נסי מילה אחרת, למשל שם הטיפול או שם החומר.</div>';return;}
- el.innerHTML=r.list.map(o=>{const d=D[o.d];return '<div class="card"><h2><a href="'+d[0]+'">'+esc(d[2])+'</a></h2><div class="num">'+d[1]+' · '+esc(d[3])+'</div>'+
-  o.hits.slice(0,3).map(([s,i])=>'<div class="hit'+(/עוצרים|לא מטפלים|לא עושים/.test(A[i][1])?' stop':'')+'"><div class="lab">'+esc(A[i][1])+'</div>'+hl(A[i][2],r.T)+'</div>').join('')+'</div>';}).join('');}
-document.getElementById('f').onsubmit=e=>{e.preventDefault();const q=document.getElementById('q').value.trim();if(q){show(q);history.replaceState(null,'','#'+encodeURIComponent(q));}};
+ for(const o of by.values()){o.hits.sort((x,y)=>y[0]-x[0]);let ts=0,tw=0,td=0,to=0;T.forEach(t=>{const b=bw(t,TI[o.d]);if(b){ts+=1;tw+=b;if(cq&&!CONDQ.test(t.w))td+=1;for(const x of t.alt)if(t.wt.get(x)===1&&TI[o.d].has(x)){to+=1;break;}}});
+  o.sc=o.hits[0][0]+0.35*(o.hits[1]?.[0]||0)+TW1*ts+TW2*tw+OT*to+(T.length>1&&ts===T.length?TF:0)+DT*td+1.5*(o.cover.size/T.length)+(/^פרוטוקול/.test(D[o.d][1])?0:BOOST);}
+ return{T,list:[...by.values()].sort((x,y)=>y.sc-x.sc).slice(0,30)};}
+const link=(d,i)=>{const at=i!=null&&A[i][3];return d[0]+(at&&/\\.html$/.test(d[0])?'#'+at:'');};
+let shown=8,lastQ='';
+function show(q,live){const r=search(q,live),el=document.getElementById('res');if(q!==lastQ){shown=8;lastQ=q;}
+ const fz=r.T.filter(t=>t.fz).map(t=>t.fz);
+ if(!r.list.length){el.innerHTML='<div class="none"><b>לא מצאתי את זה בספר.</b><br>נסי מילה אחת: שם הטיפול (פילינג), מה רואים על העור (אקנה, כתמים) או שם החומר (רטינול). אפשר לכתוב גם בלי ניקוד ובלי סיומות.'+(window.PB_MORE||'')+'</div>';return;}
+ el.innerHTML=(fz.length?'<p class="fz">חיפשתי גם: '+esc(fz.join(', '))+'</p>':'')+r.list.slice(0,shown).map(o=>{const d=D[o.d];return '<div class="card"><h2><a href="'+link(d)+'">'+esc(d[2])+'</a></h2><div class="num">'+d[1]+' · '+esc(d[3])+'</div>'+
+  o.hits.slice(0,2).map(([s,i])=>'<a class="hit'+(/עוצרים|לא מטפלים|לא עושים/.test(A[i][1])?' stop':'')+'" href="'+link(d,i)+'"><div class="lab">'+esc(A[i][1])+'</div><div class="tx">'+hl(A[i][2],r.T)+'</div></a>').join('')+'</div>';}).join('')+
+  (r.list.length>shown?'<button type="button" class="more" id="more">עוד תוצאות</button>':'');
+ const m=document.getElementById('more');if(m)m.onclick=()=>{shown+=10;show(q,live);};}
+const qi=document.getElementById('q');let tm=0;
+const run=(q,live)=>{if(q){show(q,live);history.replaceState(null,'','#'+encodeURIComponent(q));}else{document.getElementById('res').innerHTML='';history.replaceState(null,'',location.pathname);}};
+document.getElementById('f').onsubmit=e=>{e.preventDefault();clearTimeout(tm);run(qi.value.trim(),false);qi.blur();};
+qi.addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(()=>{const q=qi.value.trim();if(q.length>=2||!q)run(q,true);},180);});
 document.getElementById('ex').innerHTML=EX.map(x=>'<button type="button" class="chip">'+x+'</button>').join('');
-document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{document.getElementById('q').value=b.textContent;show(b.textContent);});
-if(location.hash){const q=decodeURIComponent(location.hash.slice(1));document.getElementById('q').value=q;show(q);}
+document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{qi.value=b.textContent;run(b.textContent,false);});
+if(location.hash){const q=decodeURIComponent(location.hash.slice(1));qi.value=q;show(q);}
 </script></body></html>`;
 writeFileSync(path.join(OUT, 'ask.html'), html);
 // search.html: the same search, but every result opens the full book PDF at its page (book.pdf next to this file).
