@@ -219,7 +219,7 @@
   "sources": [
     {
       "title": "Indian Pigmentary Expert Group, melasma consensus (PMC5724304)",
-      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5724304/fullTextXML"
+      "url": "https://europepmc.org/article/PMC/PMC5724304"
     },
     {
       "title": "SR Cosmetics (Israel), professional protocols 2025 (acne series, pinpoint layer)",
@@ -227,7 +227,7 @@
     },
     {
       "title": "Castillo & Keri 2018, Chemical peels in the treatment of acne (PMC6053170)",
-      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6053170/fullTextXML"
+      "url": "https://europepmc.org/article/PMC/PMC6053170"
     },
     {
       "title": "EU SCCNFP opinion on alpha-hydroxy acids (salon products up to 30%, pH 3.0)",
@@ -235,7 +235,7 @@
     },
     {
       "title": "Khunger, Prevention of complications in chemical peeling (PMC3047741)",
-      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3047741/fullTextXML"
+      "url": "https://europepmc.org/article/PMC/PMC3047741"
     }
   ],
   "purpose": "לתת שכבה עדינה לכל הפנים ועוצמה נוספת רק באזורי המטרה: כתמים, סתימות או מרקם מקומי.",

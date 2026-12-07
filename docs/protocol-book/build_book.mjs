@@ -317,6 +317,12 @@ function azUnit() {
   return listUnit('index-az', 'מפתח א–ת', 'כל מונח שמוסבר במילון של אחד הדפים, וכל שם של פרוטוקול. ליד כל אחד: מספר הפרוטוקול והעמוד. מונח שמופיע בהרבה פרוטוקולים מפנה קודם לסעיפי היסוד ולפרוטוקולים שבהם הוא מרכזי.', rows, 'מפתח א–ת');
 }
 
+// 5. the last page: Kalmea, quietly (owner's copy, Dec 2026)
+const kalmeaPage = () => unit('kalmea', { fixed: [bare(checkCopy('kalmea page', `<div class="kp"><img class="tlogo" src="${IMG}logo-kalmea.png" alt="kalmea"><div class="rule"></div>
+<h1>מהספר לקליניקה, בלי נייר</h1>
+<p>את מה שהספר מלמד לרשום, Kalmea מנהלת בשבילך בטלפון: הצהרת בריאות דיגיטלית שהלקוחה ממלאת בקישור, תזכורת לבדיקת רגישות, תיק לקוחה, יומן תורים ותזכורות ללקוחות.</p>
+<a class="kurl" href="https://kalmea.app" dir="ltr">kalmea.app</a></div>`), 'nonum kalmeap')] });
+
 // ---------- book CSS: the spread CSS, print only, plus the book parts ----------
 const stripMedia = (s, q) => { const i = s.indexOf(q); if (i < 0) return s; let d = 0, j = i + q.length - 1; for (; j < s.length; j++) { if (s[j] === '{') d++; else if (s[j] === '}' && --d === 0) break; } return s.slice(0, i) + s.slice(j + 1); };
 const bookCss = stripMedia(spreadCss, '@media (max-width:900px){') + `
@@ -352,6 +358,9 @@ html,body{background:none;padding:0}
 .tp{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:4mm}.tlogo{height:20mm}
 .tp h1{font-size:40pt}.tp .tl{font-size:18pt;font-weight:600;color:#3f574c}.tp p{font-size:12pt;max-width:140mm;color:#2f463c;line-height:1.5}
 .rule{width:22mm;height:2.5px;background:var(--p);border-radius:2px}
+.kalmeap .body{justify-content:center}.kp{margin:0 auto;max-width:132mm;background:var(--ss);border-radius:8mm;padding:16mm 14mm 14mm;display:flex;flex-direction:column;align-items:center;text-align:center;gap:5mm}
+.kp h1{font-size:24pt;line-height:1.25}.kp p{font-size:12pt;line-height:1.7;color:#2f463c}
+.kurl{font-size:12pt;font-weight:700;color:var(--g);text-decoration:none;border-bottom:1.5px solid var(--p);padding-bottom:.4mm;margin-top:1mm}
 .ed{margin-top:auto;font-size:10pt;line-height:1.6;display:flex;flex-direction:column;gap:2.5mm;padding-bottom:10mm}
 .how{display:flex;flex-direction:column;gap:2mm;background:#fff;border-radius:4mm;padding:3mm 4mm}.how>p{font-size:9.8pt}.hs{pointer-events:none}.how .box{border:1px solid var(--s)}
 .sh4{display:grid;grid-template-columns:1fr 1fr;gap:4mm}.shb{background:var(--g);color:#fff;border-radius:5mm;padding:5mm;display:flex;flex-direction:column;gap:1.5mm;min-height:52mm}
@@ -416,9 +425,9 @@ ${FIT_JS}
       }
     }
     squeeze();
-    // the last page of a two-column list: when everything sits in the first column, share it between both
+    // the last page of a two-column list: when the second column holds much less than the first, share them evenly
     const lp = up[up.length - 1], lc = lp ? [...lp.querySelectorAll('.col')] : [];
-    if (lc.length === 2 && !lc[1].children.length && lc[0].children.length > 5) {
+    if (lc.length === 2 && lc[0].children.length > 5 && bottom(lc[1]) < 0.6 * bottom(lc[0])) {
       while (lc[0].children.length > 1 && bottom(lc[1]) < bottom(lc[0])) lc[1].prepend(lc[0].lastElementChild);
       if (bottom(lc[1]) > bottom(lc[0]) + 1 && lc[1].children.length > 1) lc[0].append(lc[1].firstElementChild);
       while (lc[0].children.length > 1 && lc[0].lastElementChild.matches(HEAD)) lc[1].prepend(lc[0].lastElementChild);
@@ -516,7 +525,7 @@ for (let i = 0; i < CH.length; i++) {
 
 // end matter (needs every protocol's page), then the front matter again with real page numbers
 const q = await questionUnit(browser);
-const endUnits = [condUnit(), q.unit, pregUnit(), azUnit()];
+const endUnits = [condUnit(), q.unit, pregUnit(), azUnit(), kalmeaPage()];
 const probeEnd = await load('end', endUnits); const endN = await probeEnd.evaluate(([s, m]) => finish(s, false, m), [next, map]);
 const endAnchors = await probeEnd.evaluate(() => collect().anchors); await probeEnd.close();
 for (const [k, [pi]] of Object.entries(endAnchors)) map[k] = next + pi;

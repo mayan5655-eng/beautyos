@@ -29,6 +29,7 @@ flags below are set in Vercel and `gen_web.mjs` is wired (see "Wiring"). The rea
 | `api/_lib/page.mjs` | Small Hebrew RTL page in the Kalmea palette |
 | `unlock.js` | Client gate that replaces the shared-code check when `window.PB_PERSONAL` is true |
 | `code_for.mjs` | CLI: transaction id to code (lost code), or code to transaction id |
+| `fx.js` | Book feel, copied into the site by `gen_web.mjs` (not part of the code flow): cover opening on the home page, page turn between pages and steps, Web Audio page sound (off until she turns it on), nothing under reduced motion |
 | `test.mjs` | `node docs/protocol-book/web-api/test.mjs` (27 tests, mocks only) |
 
 Underscore folders under `api/` are not turned into Vercel functions; they are bundled into the functions that import them.
