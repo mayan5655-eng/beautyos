@@ -102,7 +102,7 @@ for (const id of BONUS) {
   const sub = (h.match(/<div class="cover">[\s\S]*?<p>([\s\S]*?)<\/p>/) || [])[1] || '';
   const body = h.replace(/^[\s\S]*?<body[^>]*>/, '').replace(/<\/body>[\s\S]*$/, '').replace(LOGO_URL, 'img/logo-kalmea.jpg');
   if (/file:\/\//.test(body)) throw new Error(`${id}: a file:// link is left in the body`);
-  DATA[id] = { css: shadowCss(styleOf(h)), items: { [id]: body } };
+  DATA[id] = { css: shadowCss(styleOf(h)) + '.docroot{background:none}', items: { [id]: body } };
   copyFileSync(path.join(OUT, `${id}.pdf`), path.join(D, 'pdf/bonuses', `${id}.pdf`));
   ITEMS.push({ k: `bonuses/${id}`, cat: 'bonuses', title: title.replace(/<[^>]+>/g, '').trim(), sub: sub.replace(/<[^>]+>/g, '').trim(), pdf: `pdf/bonuses/${id}.pdf`, data: id });
 }

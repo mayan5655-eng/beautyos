@@ -1,8 +1,8 @@
 // The buyer's download: one folder and one zip with everything that works offline.
 // Book PDF, search file (opens the book at the page), bonus booklets, forms and client sheets with her logo,
 // and a "start here" page. Fonts are embedded so the HTML files look right on any computer.
-// Usage: node make_bundle.mjs  (after build_book.mjs, gen_bonuses.mjs, gen_handouts.mjs, render.mjs)
-import { readFileSync, writeFileSync, mkdirSync, rmSync, copyFileSync, existsSync, statSync, readdirSync } from 'node:fs';
+// Usage: node make_bundle.mjs  (after build_book.mjs, gen_bonuses.mjs, gen_handouts.mjs, render.mjs, gen_docs.mjs)
+import { readFileSync, writeFileSync, mkdirSync, rmSync, copyFileSync, existsSync, statSync, readdirSync, cpSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import path from 'node:path';
 const DIR = path.dirname(new URL(import.meta.url).pathname);
@@ -28,6 +28,9 @@ const CARDS = 'protocol-cards.pdf'; // one "at a glance" card per A4 page (gen_c
 copyFileSync(need('cards.pdf'), path.join(B, CARDS));
 for (const f of ['forms.html', 'handouts.html']) writeFileSync(path.join(B, f), embed(readFileSync(need(f), 'utf8')));
 writeFileSync(path.join(B, 'tracking.html'), embed(readFileSync(need('tracking.html'), 'utf8'))); // tracking forms, fillable on screen (gen_tracking.mjs)
+// the documents center (gen_docs.mjs): every printable document, pick and print. Latin folder name, safe in any unzip.
+const DOCS = 'documents';
+cpSync(path.dirname(need('docs/index.html')), path.join(B, DOCS), { recursive: true });
 
 const row = (href, title, text) => `<a class="row" href="${href}"><b>${title}</b><span>${text}</span></a>`;
 writeFileSync(path.join(B, '0-start-here.html'), `<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>פתחי אותי קודם</title><style>
@@ -44,6 +47,7 @@ ${row('search.html', 'חיפוש בספר', 'כותבים שאלה כמו שהל
 <h2>מתנות שמגיעות עם הספר</h2>
 ${BONUS.map(([f, t, x]) => row(f, t, x)).join('\n')}
 <h2>לעבודה עם לקוחות</h2>
+${row(`${DOCS}/index.html`, 'המסמכים להדפסה', 'כל הטפסים, הדפים ללקוחה, כרטיסי העבודה והבונוסים במקום אחד. מסמנים מה צריך ומדפיסים רק אותו, או מורידים כל מסמך כקובץ PDF.')}
 ${row(CARDS, 'כרטיסי מבט אחד', 'כל פרוטוקול בעמוד אחד: השלבים, הנתונים החשובים, למי מתאים ומתי לא מטפלים היום. להדפסה ולתלייה בחדר הטיפולים.')}
 ${row('forms.html', 'טפסים עם הלוגו שלך', 'הצהרת בריאות, הסכמה לטיפול ונספחים לכל סוג טיפול. מוסיפים לוגו פעם אחת ומדפיסים.')}
 ${row('handouts.html', 'דפי הנחיות ללקוחה', 'דף אחד לכל טיפול: מה צפוי, מה עושים בבית ומתי להתקשר. עם הלוגו, השם והטלפון שלך.')}

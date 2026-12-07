@@ -122,7 +122,7 @@ function chapterOpener(c) {
   const top = `<div class="cho${pic ? ' haspic' : ''}"><div class="cht"><div class="chn"><small>פרק</small><b>${c.chapter}</b></div><h1>${esc(c.title)}</h1><p class="lead">${esc(c.description || '')}</p>
 <p class="meta">${n} ${c.chapter === 1 ? 'סעיפים' : 'פרוטוקולים'} · עמודים <span data-range></span></p></div>${pic}</div><h2 class="ph">בפרק הזה</h2>`;
   const head = header({ rc: `פרק ${c.chapter} · ${esc(c.title)}`, ch: c.chapter });
-  return unit(`ch-${c.chapter}`, { mode: 'cols', fixed: [page(top + COLS, { head, cls: 'chopen' })], shell: page(COLS, { head }), blocks: items.map((x) => prow(x.id)) });
+  return unit(`ch-${c.chapter}`, { mode: 'cols', fixed: [page(top + COLS, { head, cls: `chopen${n <= 34 ? ' few' : ''}` })], shell: page(COLS, { head }), blocks: items.map((x) => prow(x.id)) });
 }
 
 // ---------- front matter ----------
@@ -338,6 +338,7 @@ html,body{background:none;padding:0}
 .cho{display:flex;flex-direction:column;gap:2.5mm;padding:6mm 0 4mm}.cht{display:flex;flex-direction:column;gap:2.5mm}
 .cho.haspic{display:grid;grid-template-columns:1fr 78mm;gap:7mm;align-items:center;padding:3mm 0 4mm}.cho.haspic::after{display:none}
 .cho.haspic .cht::after{content:"";width:24mm;height:2.5px;background:var(--p);border-radius:2px}
+.chopen.few .tr{font-size:9.8pt;padding:.9mm 0}.chopen.few .tr .pg{font-size:9.4pt}
 .chimg{height:84mm;border-radius:6mm;overflow:hidden;background:#fff}.chimg img{width:100%;height:100%;object-fit:cover;display:block}.chn{width:30mm;height:30mm;border-radius:50%;background:var(--g);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center}
 .chn small{font-size:10pt;letter-spacing:.1em}.chn b{font-size:34pt;line-height:1}.cho h1{font-size:26pt}.cho .lead{font-size:11.5pt;max-width:150mm}
 .cho .meta{font-size:9pt;color:#4d6358;font-weight:600}.cho::after{content:"";width:24mm;height:2.5px;background:var(--p);border-radius:2px}
