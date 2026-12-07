@@ -117,8 +117,9 @@ const norm=s=>s.toLowerCase().replace(/[֑-ׇ]/g,'').replace(/[׳'"״\`’]/g,''
 const words=s=>norm(s).split(/[^a-z0-9א-ת]+/).filter(Boolean);
 const STOP=new Set(STOP0.map(norm));
 const PRE=['וכש','שכש','וה','וב','ול','ומ','וש','שה','שב','של','כש','מה','ה','ו','ב','ל','מ','ש','כ'];
+// prefixes (ו ה ב ל מ ש כ), plural and feminine endings, and the construct ת of a ה word (כוויית שעווה = כוויה)
 const stems=w=>{const o=new Set([w]);for(const p of PRE)if(w.startsWith(p)&&w.length-p.length>=2)o.add(w.slice(p.length));
- for(const x of [...o]){for(const s of ['ות','ים','ית','ה','י'])if(x.endsWith(s)&&x.length-s.length>=3)o.add(x.slice(0,-s.length));}return o;};
+ for(const x of [...o]){for(const s of ['ות','ים','ית','ה'])if(x.endsWith(s)&&x.length-s.length>=3)o.add(x.slice(0,-s.length));if(x.length>=4&&x.endsWith('ת'))o.add(x.slice(0,-1)+'ה');}return o;};
 const SYNN=SYN.map(g=>g.map(norm));
 const ALN=ALIAS.map(([a,b])=>[norm(a),b]);
 const IDX=A.map(a=>{const ws=words(a[2]+' '+a[1]),set=new Set();for(const w of ws)for(const s of stems(w))set.add(s);return set;});
