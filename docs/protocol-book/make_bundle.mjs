@@ -40,7 +40,7 @@ h1{font-size:28px;margin:0}h2{font-size:19px;margin:24px 0 6px}.sub{color:#3d564
 .row{display:block;background:#fff;border:1px solid #DCE4D5;border-radius:14px;padding:12px 16px;margin:8px 0;color:#1F3A30;text-decoration:none}.row b{display:block;font-size:18px}.row span{color:#3d564b;font-size:15px}
 .main{border:2px solid #1F3A30}.tip{background:#DCE4D5;border-radius:14px;padding:12px 16px}ol{padding-inline-start:22px}
 </style></head><body>
-<h1>ספר הפרוטוקולים</h1><p class="sub">ברוכה הבאה. כל הקבצים שבתיקייה הזאת שלך, ועובדים גם בלי אינטרנט. כדאי להשאיר את כולם יחד באותה תיקייה.</p>
+<h1>התנ״ך של הקוסמטיקאית</h1><p class="sub">ברוכה הבאה. כל הקבצים שבתיקייה הזאת שלך, ועובדים גם בלי אינטרנט. כדאי להשאיר את כולם יחד באותה תיקייה.</p>
 <h2>מתחילים כאן</h2>
 ${row(BOOK, 'הספר המלא', 'כל הפרוטוקולים, היסודות, תוכן העניינים, מפתח שאלות, מפתח לפי מה שרואים על העור וטבלת הריון. כל מספר בספר הוא קישור.')}
 ${row('search.html', 'חיפוש בספר', 'כותבים שאלה כמו שהלקוחה שאלה, לוחצים על התוצאה, והספר נפתח בעמוד הנכון. עובד הכי טוב במחשב.')}

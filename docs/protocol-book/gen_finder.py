@@ -47,7 +47,7 @@ extra = """
 .btn{font:inherit;font-size:13px;font-weight:700;padding:8px 12px;border-radius:99px;border:1.5px solid #1F3A30;background:#fff;color:#1F3A30;cursor:pointer}.btn[aria-pressed=true]{background:#1F3A30;color:#fff}
 """
 body = """
-<div class="kick">ספר הפרוטוקולים</div><h1>מצאי פרוטוקול</h1>
+<div class="kick">התנ״ך של הקוסמטיקאית</div><h1>מצאי פרוטוקול</h1>
 <div class="sub">בוחרים מה מטריד את הלקוחה ואת גוון העור שלה, ומקבלים רק את הפרוטוקולים שמתאימים לה.</div>
 <div class="tabs"><button class="btn" id="t1" aria-pressed="true">לפי הלקוחה</button><button class="btn" id="t2" aria-pressed="false">לפי סוג טיפול</button></div>
 <input id="q" type="search" placeholder="חיפוש חופשי, לדוגמה: מנדלי, שעווה, LED">

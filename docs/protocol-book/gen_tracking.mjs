@@ -186,7 +186,7 @@ h2{font-size:16pt;border-bottom:2px solid #E9A9A1;padding-bottom:1.5mm;margin:0 
 .item{background:#fff;border:1px solid #DCE4D5;border-radius:3mm;padding:1.8mm 3.5mm;margin:1.4mm 0;display:flex;gap:3mm;align-items:baseline}
 .item b{min-width:58mm}.item span{color:#3d564b;font-size:9.5pt}.who{margin-right:auto;font-size:8.5pt;font-weight:700;background:#F4F7F1;border-radius:99px;padding:0 2.5mm;white-space:nowrap}
 ul{margin:2mm 0;padding-inline-start:5mm}.foot{font-size:8.5pt;color:#6b7f76;margin-top:5mm}</style></head><body>
-<div class="cover"><img src="${logo}" alt="kalmea"><h1>טופסי מעקב טיפול</h1><p>${FORMS.length} טפסים להדפסה: כרטיס לקוחה, רישום טיפול, מעקב סדרה, בדיקת רגישות, תמונות, תגובה חריגה ושגרה ביתית.</p><div class="tag">מתנה לרוכשות ספר הפרוטוקולים</div></div>
+<div class="cover"><img src="${logo}" alt="kalmea"><h1>טופסי מעקב טיפול</h1><p>${FORMS.length} טפסים להדפסה: כרטיס לקוחה, רישום טיפול, מעקב סדרה, בדיקת רגישות, תמונות, תגובה חריגה ושגרה ביתית.</p><div class="tag">מתנה לרוכשות התנ״ך של הקוסמטיקאית</div></div>
 <div class="pg"><h2>מה יש כאן ואיך משתמשים</h2>
 <div class="intro">${esc('הספר אומר מה רושמים בכל ביקור (1.21 ו-25.10). הטפסים האלה הם המקום לרשום את זה. הצהרת הבריאות וההסכמות נמצאות בעמוד הטפסים. כאן נמצא מה שאת ממלאת אחריהן, ביקור אחרי ביקור.')}</div>
 ${FORMS.map((f) => `<div class="item"><b>${esc(f.title)}</b><span>${esc(f.when)}</span><span class="who">${esc(f.who)}</span></div>`).join('')}

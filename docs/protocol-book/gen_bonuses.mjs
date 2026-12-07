@@ -38,7 +38,7 @@ h3{font-size:11.5pt;margin:4mm 0 1.5mm;page-break-after:avoid}
 .box h3{margin:0 0 1mm}.box ul{margin:0;padding-inline-start:5mm}.box.no{border-right:3mm solid #C0574B}.box.yes{border-right:3mm solid #1F3A30}.box.say{background:#FBEDE9;border:0}
 .cnd{page-break-before:always}.cnd:first-of-type{page-break-before:auto}`;
 const page = (title, sub, intro, body) => `<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><title>${esc(title)}</title><style>${CSS}</style></head><body>
-<div class="cover"><img src="${logo}" alt="kalmea"><h1>${esc(title)}</h1><p>${esc(sub)}</p><div class="tag">מתנה לרוכשות ספר הפרוטוקולים</div></div>
+<div class="cover"><img src="${logo}" alt="kalmea"><h1>${esc(title)}</h1><p>${esc(sub)}</p><div class="tag">מתנה לרוכשות התנ״ך של הקוסמטיקאית</div></div>
 <div class="intro">${intro}</div>${body}
 <p class="foot">כל פריט מפנה לפרוטוקול בספר. ההסבר המלא, מתי לא לטפל וההתאמה לסוג העור נמצאים שם. חומר לימוד מקצועי, לא תחליף לאבחון או לטיפול רפואי.</p></body></html>`;
 const byChapter = () => { const m = new Map(); for (const p of P) { if (!m.has(p.chapter)) m.set(p.chapter, { title: p.chapterTitle, list: [] }); m.get(p.chapter).list.push(p); } return m; };

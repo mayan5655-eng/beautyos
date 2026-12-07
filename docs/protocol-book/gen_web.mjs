@@ -140,7 +140,7 @@ function bookPage(o, num) {
   const prev = ORDER[k - 1], next = ORDER[k + 1];
   const head = `<div class="rhead"><img src="icon.png" alt="Kalmea"><span>${c ? `פרק ${c.chapter} · ${esc(c.title)}` : ''}</span></div>`;
   const link = (x, cls, lab) => x ? `<a class="${cls}" href="${x.f}"><small>${lab}</small>${x.num} ${esc(x.title)}</a>` : '<span style="flex:1"></span>';
-  const foot = `<div class="pfoot"><nav class="pnext" aria-label="דפדוף בספר">${link(prev, 'pv', 'העמוד הקודם')}${link(next, 'nx', 'העמוד הבא')}</nav><div class="pbar"><span>ספר הפרוטוקולים</span><b>${num}</b></div></div>`;
+  const foot = `<div class="pfoot"><nav class="pnext" aria-label="דפדוף בספר">${link(prev, 'pv', 'העמוד הקודם')}${link(next, 'nx', 'העמוד הבא')}</nav><div class="pbar"><span>התנ״ך של הקוסמטיקאית</span><b>${num}</b></div></div>`;
   if (k < 0) throw new Error(`book order: ${num}`);
   // the head goes right after the top menu; reader() then puts its reading bar above it
   return o.replace('</head>', `${BOOK_SKIN}</head>`).replace('</nav>', `</nav>${head}`).replace(/<\/body>/, `${foot}</body>`);
@@ -212,12 +212,12 @@ const BOOK_CSS = '.book{display:block;margin:6px auto 18px;width:var(--bw,170px)
   + 'box-shadow:0 1px 0 #e8e1d2,-4px 4px 0 -1px #F4EEE2,-5px 5px 0 -1px #d9d0bf,-8px 8px 0 -2px #F4EEE2,-9px 10px 0 -2px #d9d0bf,0 18px 34px -10px rgba(31,58,48,.45)}'
   + '.book img{display:block;width:100%;height:100%;object-fit:cover}'
   + '.book::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(to left,rgba(0,0,0,.22) 0,rgba(255,255,255,.35) 2.2%,rgba(0,0,0,.08) 4%,transparent 9%,transparent 92%,rgba(255,255,255,.12))}';
-const BOOK = (w) => `<span class="book" style="--bw:${w}px" role="img" aria-label="כריכת ספר הפרוטוקולים"><img src="img/book-cover.jpg" alt="" width="1191" height="1685" decoding="async"></span>`;
+const BOOK = (w) => `<span class="book" style="--bw:${w}px" role="img" aria-label="כריכת התנ״ך של הקוסמטיקאית"><img src="img/book-cover.jpg" alt="" width="1191" height="1685" decoding="async"></span>`;
 // 4) search home page with the access code
 let ask = readFileSync(path.join(OUT, 'ask.html'), 'utf8');
 ask = ask.replace(/bonus-moments\.pdf#page=(\d+)/g, (_, p) => `m-${M.moments[Number(p) - 2].id}.html`);
 if (/bonus-moments\.pdf/.test(ask)) throw new Error('moment link left');
-const LOCK = `<div id="lock" hidden>${BOOK(210)}<h1>ספר הפרוטוקולים</h1><p class="sub">כתבי את קוד הכניסה שקיבלת עם הספר. צריך לעשות את זה פעם אחת בכל טלפון.</p>
+const LOCK = `<div id="lock" hidden>${BOOK(210)}<h1>התנ״ך של הקוסמטיקאית</h1><p class="sub">כתבי את קוד הכניסה שקיבלת עם הספר. צריך לעשות את זה פעם אחת בכל טלפון.</p>
 <form class="box" id="lf"><input id="lc" placeholder="קוד הכניסה" autocomplete="off" aria-label="קוד הכניסה"><button>כניסה</button></form><p id="le" class="none" hidden>הקוד לא נכון. בדקי את הקוד במייל שקיבלת עם הספר.</p></div>
 <script>(function(){var H=${JSON.stringify(HASH)};var f=function(s){var h=0x811c9dc5;for(var c of s){h^=c.codePointAt(0);h=Math.imul(h,0x01000193)>>>0}return h.toString(36)};
 var ok=false;try{ok=localStorage.getItem('pb-unlock')===H}catch(e){}var app=document.getElementById('app'),lock=document.getElementById('lock');
@@ -225,7 +225,7 @@ if(!ok){app.hidden=true;lock.hidden=false;document.querySelector('.pbnav').style
 else{var go=function(){setTimeout(function(){document.getElementById('res').scrollIntoView({behavior:'smooth',block:'start'})},60)};document.getElementById('f').addEventListener('submit',go);document.getElementById('ex').addEventListener('click',go)}
 document.getElementById('lf').onsubmit=function(e){e.preventDefault();if(f(document.getElementById('lc').value.trim().toLowerCase())===H){try{localStorage.setItem('pb-unlock',H)}catch(e){}location.reload()}else document.getElementById('le').hidden=false}})()</script>`;
 ask = fixFont(ask).replace('<script>', '</div>' + LOCK + '<script>') // the page's only script, before the gate is added to <head>
-  .replace('<head>', `<head>${HEAD}`).replace('<title>שאלי את הספר</title>', '<title>ספר הפרוטוקולים</title>')
+  .replace('<head>', `<head>${HEAD}`).replace('<title>שאלי את הספר</title>', '<title>התנ״ך של הקוסמטיקאית</title>')
   .replace(/(<\/style>)(<\/head><body>)/, `$1${NAV_CSS}<style>${BOOK_CSS}</style>$2${nav('index.html')}<div id="app">${BOOK(150)}`);
 if ((ask.match(/id="lock"/g) || []).length !== 1 || ask.indexOf('id="lock"') < ask.indexOf('<div id="app">')) throw new Error('lock placement');
 if (!ask.includes('<div id="app">')) throw new Error('search page layout changed');
@@ -277,7 +277,7 @@ if (!ask.includes('id="mine"')) throw new Error('search page: results block chan
 writeFileSync(path.join(WEB, 'index.html'), ask);
 
 // 5) pictures, font, icon, manifest, offline cache, no indexing
-writeFileSync(path.join(WEB, 'manifest.webmanifest'), JSON.stringify({ name: 'ספר הפרוטוקולים', short_name: 'פרוטוקולים', lang: 'he', dir: 'rtl', start_url: 'index.html', display: 'standalone', background_color: '#FBF8F1', theme_color: '#1F3A30', id: './', scope: './', icons: [{ src: 'icon-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' }, { src: 'icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' }, { src: 'icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' }] }));
+writeFileSync(path.join(WEB, 'manifest.webmanifest'), JSON.stringify({ name: 'התנ״ך של הקוסמטיקאית', short_name: 'התנ״ך', lang: 'he', dir: 'rtl', start_url: 'index.html', display: 'standalone', background_color: '#FBF8F1', theme_color: '#1F3A30', id: './', scope: './', icons: [{ src: 'icon-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' }, { src: 'icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' }, { src: 'icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' }] }));
 writeFileSync(path.join(WEB, 'robots.txt'), 'User-agent: *\nDisallow: /\n'); // paid content: keep every page out of search engines
 writeFileSync(path.join(WEB, 'robots.txt'), 'User-agent: *\nDisallow: /\n');
 writeFileSync(path.join(WEB, 'sw.js'), `// network first, cache as fallback: pages already opened work without reception

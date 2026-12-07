@@ -74,7 +74,7 @@ export function protocolBlocks(p, { t = tBase, head: headOpt, start: START = 41,
   const ul = (a, cls = '') => `<ul class="${cls}">${a.map((x) => `<li>${t(x)}</li>`).join('')}</ul>`;
   const head = (side, n) => `<header><img class="logo" src="${IMG}logo-kalmea.png" alt="kalmea"><div class="rh">פרק ${p.chapter} · ${p.chapterTitle}</div></header>`;
   const hd = headOpt || head;
-  const foot = (n) => `<footer><span>ספר הפרוטוקולים</span><b>${n}</b></footer>`;
+  const foot = (n) => `<footer><span>התנ״ך של הקוסמטיקאית</span><b>${n}</b></footer>`;
   const pageWrap = (n, inner, cls = '') => `<section class="page ${n % 2 ? 'r' : 'l'} ${cls}">${hd(n % 2 ? 'r' : 'l', n)}<div class="body">${inner}</div>${foot(n)}</section>`;
   const wy = (x) => (x ? `<p class="why">${t(x)}</p>` : '');
   const box = (title, inner, cls = '') => `<div class="box ${cls}"><h3>${title}</h3>${inner}</div>`;

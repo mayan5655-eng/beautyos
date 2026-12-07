@@ -6,7 +6,7 @@ import { createProcess } from './_lib/grow.mjs';
 import { page, esc, siteUrl } from './_lib/page.mjs';
 
 const price = env => Number(env.PB_PRICE);
-const form = (env, { msg = '', name = '', phone = '', email = '' } = {}) => page('ספר הפרוטוקולים', `<h1>ספר הפרוטוקולים, מהדורת הטלפון</h1>
+const form = (env, { msg = '', name = '', phone = '', email = '' } = {}) => page('התנ״ך של הקוסמטיקאית', `<h1>התנ״ך של הקוסמטיקאית, מהדורת הטלפון</h1>
 <p>אחרי התשלום תקבלי מיד קוד כניסה אישי, שפותח את הספר בטלפון שלך.</p>${msg ? `<p class="err" role="alert">${esc(msg)}</p>` : ''}
 <form class="card" method="post" action="/api/buy" autocomplete="on">
 <label for="n">שם מלא</label><input id="n" name="fullName" required minlength="4" maxlength="60" autocomplete="name" value="${esc(name)}">
@@ -37,7 +37,7 @@ export async function POST(request) {
   const site = siteUrl(request, env);
   let proc = null;
   try {
-    proc = await createProcess(env, { sum: price(env), description: env.PB_PRODUCT_DESC || 'ספר הפרוטוקולים מהדורת הטלפון',
+    proc = await createProcess(env, { sum: price(env), description: env.PB_PRODUCT_DESC || 'התנ״ך של הקוסמטיקאית, מהדורת הטלפון',
       successUrl: `${site}/api/thanks?r=1`, cancelUrl: `${site}/api/buy?c=1`, notifyUrl: `${site}/api/notify`, fullName: name, phone, email });
   } catch { proc = null; }
   if (!proc) return form(env, { ...v, msg: 'לא הצלחנו לפתוח את עמוד התשלום כרגע. נסי שוב בעוד כמה דקות.' });

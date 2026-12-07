@@ -102,7 +102,7 @@ body{font-family:Heebo,system-ui,sans-serif;background:#FBF8F1;color:#1F3A30;max
 .k{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin:14px 0}.k div{background:#fff;border-radius:14px;padding:10px 12px}.k b{display:block;font-size:24px}
 details{background:#fff;border-radius:12px;margin:6px 0;padding:8px 12px}summary{cursor:pointer}summary em{float:left;font-style:normal;background:#F4F7F1;border-radius:99px;padding:0 8px}
 li{margin:4px 0;font-size:14px;line-height:1.5}.s{font-size:12px;font-weight:700;border-radius:99px;padding:1px 8px}.s0{background:#F8E3E0;color:#8a2f26}.s1{background:#FBF0DC;color:#7a4f10}.s2{background:#EDF1E9}
-.a{font-size:12px;color:#4d6358;font-weight:600}</style></head><body><h1>בקרת איכות לספר הפרוטוקולים</h1>
+.a{font-size:12px;color:#4d6358;font-weight:600}</style></head><body><h1>בקרת איכות לתנ״ך של הקוסמטיקאית</h1>
 <p>שכבה 1: בדיקות אוטומטיות. נכתבו ${written} מתוך ${planned} פרוטוקולים מתוכננים.</p>
 <div class="k"><div><b>${clean}</b>נקיים לגמרי</div><div><b>${count('חוסם')}</b>חוסמים</div><div><b>${count('חסר')}</b>חסרים</div><div><b>${count('לבדיקה')}</b>לבדיקה</div>${Object.entries(byArea).map(([a, n]) => `<div><b>${n}</b>${a}</div>`).join('')}</div>${rows}</body></html>`;
 writeFileSync(path.join(OUT, 'qa-report.html'), html);

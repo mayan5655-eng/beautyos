@@ -48,7 +48,7 @@ const paginate = `<script>
   document.body.dataset.ready = '1';
 })();
 <\/script>`;
-const html = `<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${p.title} · ספר הפרוטוקולים</title><style>${css}</style></head><body><div id="book">${fixed.join('')}</div><template id="flow">${flow.join('')}</template>${paginate}<div class="size" aria-label="גודל טקסט"><button onclick="z(1)" aria-label="הגדלת טקסט">א+</button><button onclick="z(-1)" aria-label="הקטנת טקסט">א-</button></div><script>let Z=1;try{Z=+localStorage.getItem('pb-zoom')||1}catch(e){}const zz=()=>{document.getElementById('book').style.zoom=Z};function z(d){Z=Math.min(1.8,Math.max(.8,Z+d*.15));try{localStorage.setItem('pb-zoom',Z)}catch(e){}zz()}zz()<\/script></body></html>`;
+const html = `<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${p.title} · התנ״ך של הקוסמטיקאית</title><style>${css}</style></head><body><div id="book">${fixed.join('')}</div><template id="flow">${flow.join('')}</template>${paginate}<div class="size" aria-label="גודל טקסט"><button onclick="z(1)" aria-label="הגדלת טקסט">א+</button><button onclick="z(-1)" aria-label="הקטנת טקסט">א-</button></div><script>let Z=1;try{Z=+localStorage.getItem('pb-zoom')||1}catch(e){}const zz=()=>{document.getElementById('book').style.zoom=Z};function z(d){Z=Math.min(1.8,Math.max(.8,Z+d*.15));try{localStorage.setItem('pb-zoom',Z)}catch(e){}zz()}zz()<\/script></body></html>`;
 const file = path.join(OUT, `book-${id}.html`);
 writeFileSync(file, html);
 

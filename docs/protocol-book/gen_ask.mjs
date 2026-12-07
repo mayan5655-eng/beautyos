@@ -206,7 +206,7 @@ if (existsSync(PAGES)) {
   if (miss.length) console.warn('search.html: no book page for', miss.join(', '));
   const font = 'data:font/ttf;base64,' + readFileSync(path.join(DIR, '../../public/design-fonts/Heebo.ttf')).toString('base64');
   const sh = html.replace(JSON.stringify(docs), JSON.stringify(bd)).replace('url(../../../public/design-fonts/Heebo.ttf)', `url(${font})`)
-    .replace('<title>שאלי את הספר</title>', '<title>חיפוש בספר הפרוטוקולים</title>').replace('<h1>שאלי את הספר</h1>', '<h1>חיפוש בספר</h1>')
+    .replace('<title>שאלי את הספר</title>', '<title>חיפוש בתנ״ך של הקוסמטיקאית</title>').replace('<h1>שאלי את הספר</h1>', '<h1>חיפוש בספר</h1>')
     .replace('הספר יראה לך באיזה פרוטוקול ובאיזה סעיף נמצאת התשובה.', 'לוחצים על התוצאה, והספר נפתח בעמוד שבו נמצאת התשובה. הקובץ הזה צריך להיות באותה תיקייה עם קובץ הספר.');
   writeFileSync(path.join(OUT, 'search.html'), sh);
   console.log(`search.html: links to book.pdf pages (${bd.length - miss.length}/${bd.length})`);

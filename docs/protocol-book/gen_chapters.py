@@ -13,7 +13,7 @@ def entry(p):
     pre = ' `[תנאים מוקדמים]`' if p.get('prerequisites') else ''
     return f"- **{p['number']}** – {p['title']}{lvl}{pre} – {p.get('for') or p.get('about', '')}"
 
-md = ["# ספר הפרוטוקולים: רשימת פרקים ופרוטוקולים", "",
+md = ["# התנ״ך של הקוסמטיקאית: רשימת פרקים ופרוטוקולים", "",
       f"סטטוס: טיוטה לאישור. סה\"כ **{total} פרוטוקולים** ב-{len(d) - 1} פרקים, ועוד פרק יסודות ({len(d[0]['sections'])} סעיפים).", "",
       "| פרק | שם הפרק | מספר פרוטוקולים |", "|---|---|---|"]
 for c in d:
@@ -41,7 +41,7 @@ rows = ''.join(f"<tr><td>{c['chapter']}</td><td>{c['title']}</td><td>{len(c['sec
 secs = ''.join(
     f"<details class='card'><summary><span class='n'>{c['chapter']}</span><b>{c['title']}</b><em>{(str(len(c['sections'])) + ' סעיפים') if c['chapter'] == 1 else len(c['protocols'])}</em></summary>"
     f"<p class='d'>{c.get('description', '')}</p><ol>{''.join(li(p) for p in (c['sections'] if c['chapter'] == 1 else c['protocols']))}</ol></details>" for c in d)
-body = (f"<div class='kick'>ספר הפרוטוקולים · טיוטה לאישור</div><h1>רשימת הפרקים</h1><div class='sub'>{total} פרוטוקולים ב-{len(d) - 1} פרקים, ועוד פרק יסודות. לחיצה על פרק פותחת את הרשימה שלו.</div>"
+body = (f"<div class='kick'>התנ״ך של הקוסמטיקאית · טיוטה לאישור</div><h1>רשימת הפרקים</h1><div class='sub'>{total} פרוטוקולים ב-{len(d) - 1} פרקים, ועוד פרק יסודות. לחיצה על פרק פותחת את הרשימה שלו.</div>"
         f"<div class='card'><table class='toc'>{rows}<tr><td></td><td><b>סה\"כ פרוטוקולים</b></td><td>{total}</td></tr></table></div>{secs}")
 body = re.sub(r'(\d+%?)\s*–\s*(\d+%?)', r'<span dir="ltr" style="unicode-bidi:isolate">\1–\2</span>', body)
 open(os.path.join(D, 'CHAPTERS.html'), 'w').write(

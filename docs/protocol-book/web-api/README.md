@@ -45,7 +45,7 @@ Files are `.mjs` because the site has no `package.json` with `"type": "module"` 
 | `GROW_API_BASE` | Grow flow | Grow server base URL, without a path. Sandbox: `https://sandbox.meshulam.co.il`. Production: ask Grow (UNVERIFIED) |
 | `GROW_USER_ID` | Grow flow | From Grow support |
 | `GROW_PAGE_CODE` | Grow flow | From Grow support, the payment page or method used for the book |
-| `PB_PRODUCT_DESC` | optional | Description on the Grow transaction. Default `ספר הפרוטוקולים מהדורת הטלפון` |
+| `PB_PRODUCT_DESC` | optional | Description on the Grow transaction. Default `התנ״ך של הקוסמטיקאית, מהדורת הטלפון` |
 | `PB_SITE_URL` | optional | Public address of the web edition, for example `https://book.example`. Default: the request's own origin |
 | `PB_CONTACT_URL` | optional | https link shown as "לפנייה אלינו" when a payment cannot be confirmed (a contact page, not a personal number in code) |
 | `PB_REVOKED` | optional | Comma separated transaction ids, codes or Gumroad license keys that must stop working |

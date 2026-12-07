@@ -78,7 +78,7 @@ const TAB = (n) => `<span class="thumb t${n % 3}" data-goto="ch-${n}" style="top
 const header = ({ rc = '', rp = '', ch = null, rcKey = null, rpKey = null } = {}) => `<header><img class="logo" src="${IMG}logo-kalmea.png" alt="kalmea">`
   + `<div class="rh">${rp ? `<span class="rc"${rcKey ? ` data-goto="${rcKey}"` : ''}>${rc}</span><span class="rp"${rpKey ? ` data-goto="${rpKey}"` : ''}>${rp}</span>` : `<span${rcKey ? ` data-goto="${rcKey}"` : ''}>${rc}</span>`}</div>`
   + `<div class="nav"><span data-goto="toc">תוכן</span>${ch ? `<span data-goto="ch-${ch}">פרק ${ch}</span>` : ''}</div></header>${ch ? TAB(ch) : ''}`;
-const FOOT = '<footer><span>ספר הפרוטוקולים</span><b class="pn"></b></footer>';
+const FOOT = '<footer><span>התנ״ך של הקוסמטיקאית</span><b class="pn"></b></footer>';
 const page = (inner, { cls = '', head = header(), anchor = '' } = {}) => `<section class="page ${cls}"${anchor ? ` data-anchor="${anchor}"` : ''}>${head}<div class="body">${inner}</div>${FOOT}</section>`;
 const COLS = '<div class="c2"><div class="col"></div><div class="col"></div></div>';
 // A unit = fixed pages + blocks that flow into pages cloned from its shell. mode "cols" fills two columns per page.
@@ -132,9 +132,9 @@ const EDITION = `מהדורה ראשונה, ${HM[now.getMonth()]} ${now.getFullY
 const nP = PROTOS.length, nS = ALL.length - nP, nCh = new Set(PROTOS.map((x) => x.chapter)).size;
 const bare = (inner, cls = '') => `<section class="page bare ${cls}"><div class="body">${inner}</div>${FOOT}</section>`;
 
-const titlePage = bare(`<div class="tp"><img class="tlogo" src="${IMG}logo-kalmea.png" alt="kalmea"><h1>ספר הפרוטוקולים</h1><div class="tl">מהאבחון ועד התוצאה</div><div class="rule"></div>
+const titlePage = bare(`<div class="tp"><img class="tlogo" src="${IMG}logo-kalmea.png" alt="kalmea"><h1>התנ״ך של הקוסמטיקאית</h1><div class="tl">מהאבחון ועד התוצאה</div><div class="rule"></div>
 <p>${nP} פרוטוקולי טיפול ו-${nS} סעיפי יסוד לקוסמטיקאית, צעד אחר צעד: אבחון עור, התאמה לכל סוג עור, בטיחות וטפסים</p></div>`, 'nonum');
-const editionPage = bare(`<div class="ed"><p><b>ספר הפרוטוקולים: מהאבחון ועד התוצאה</b></p><p>${EDITION}</p>
+const editionPage = bare(`<div class="ed"><p><b>התנ״ך של הקוסמטיקאית: מהאבחון ועד התוצאה</b></p><p>${EDITION}</p>
 <p>בספר ${nP} פרוטוקולים ב-${nCh} פרקים, ולפניהם פרק יסודות עם ${nS} סעיפים.</p>
 <p>${REVIEW_LINE ? `בסוף כל פרוטוקול מופיעים המקורות שעליהם הוא נשען. ${REVIEW_LINE}` : 'בסוף כל פרוטוקול מופיעים המקורות שעליהם הוא נשען ותאריך הבדיקה המקצועית. פרוטוקול שעוד לא נבדק מסומן "ממתין לבדיקה מקצועית".'}</p>
 <p>Kalmea · kalmea.app</p></div>`, 'nonum');
@@ -190,7 +190,7 @@ ${REVIEW_LINE ? '' : '<li>פרוטוקול שמסומן "ממתין לבדיקה
 ].map((h) => checkCopy('disclaimer', h));
 
 function tocUnit() {
-  const top = '<div class="kick">ספר הפרוטוקולים</div><h1>תוכן העניינים</h1>';
+  const top = '<div class="kick">התנ״ך של הקוסמטיקאית</div><h1>תוכן העניינים</h1>';
   const fr = (key, label) => `<div class="tr tch0" data-goto="${key}"><span class="tt">${label}</span><span class="ld"></span><b class="pg" data-pageof="${key}"></b></div>`;
   const rows = [fr('howto', 'איך להשתמש בספר'), fr('start', 'מאיפה מתחילים'), fr('disclaimer', 'על הספר הזה')];
   for (const c of CH) {
@@ -203,7 +203,7 @@ function tocUnit() {
 }
 
 function frontDoc() {
-  const head = header({ rc: 'ספר הפרוטוקולים' });
+  const head = header({ rc: 'התנ״ך של הקוסמטיקאית' });
   return [
     unit('title', { fixed: [titlePage] }), unit('edition', { fixed: [editionPage] }),
     unit('howto', { blocks: howBlocks, shell: page('', { head }) }),
@@ -547,7 +547,7 @@ const outline = [
   ...CH.map((c) => ({ title: `פרק ${c.chapter}: ${c.title}`, key: `ch-${c.chapter}`, kids: (c.sections || c.protocols || []).filter((x) => DOC[x.id]).map((x) => ({ title: `${DOC[x.id].number} ${DOC[x.id].title}`, key: x.id })) })),
   { title: 'לפי מה שרואים על העור', key: 'index-cond' }, { title: 'שאלות שלקוחות שואלות', key: 'index-q' }, { title: 'טבלת הריון', key: 'index-preg' }, { title: 'מפתח א–ת', key: 'index-az' },
 ];
-const manifest = { out: path.join(OUT, 'book.pdf'), cover: path.join(OUT, 'cover.pdf'), title: 'ספר הפרוטוקולים: מהאבחון ועד התוצאה', parts: all.map(({ file, start, n, links, pw, ph }) => ({ file, start, n, links, pw, ph })), map, outline };
+const manifest = { out: path.join(OUT, 'book.pdf'), cover: path.join(OUT, 'cover.pdf'), title: 'התנ״ך של הקוסמטיקאית: מהאבחון ועד התוצאה', parts: all.map(({ file, start, n, links, pw, ph }) => ({ file, start, n, links, pw, ph })), map, outline };
 writeFileSync(path.join(TMP, 'manifest.json'), JSON.stringify(manifest));
 log('merging, links and bookmarks (book_pdf.py)');
 execFileSync('python3', [path.join(DIR, 'book_pdf.py'), path.join(TMP, 'manifest.json')], { stdio: 'inherit' });

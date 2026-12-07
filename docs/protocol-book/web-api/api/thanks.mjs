@@ -30,7 +30,7 @@ export async function GET(request) {
   if (isRevoked(revokedSet(env.PB_REVOKED), 'w', id)) return trouble(env, id);
   const code = codeFor(id, f.secret), site = siteUrl(request, env);
   return page('קוד הכניסה שלך', `<h1>תודה, הספר שלך מחכה לך</h1>
-<p>זה קוד הכניסה האישי שלך למהדורת הטלפון של ספר הפרוטוקולים:</p>
+<p>זה קוד הכניסה האישי שלך למהדורת הטלפון של התנ״ך של הקוסמטיקאית:</p>
 <div class="card"><div class="code" id="code">${code}</div><button type="button" id="cp">העתקת הקוד</button>
 <a class="btn soft" href="${esc(site)}/index.html#code=${code}">לפתיחת הספר</a></div>
 <p><b>חשוב לשמור את הקוד</b>, למשל בצילום מסך או בהערה בטלפון. הוא פותח את הספר בכל טלפון שלך, ובכל טלפון צריך להקליד אותו פעם אחת בלבד.</p>

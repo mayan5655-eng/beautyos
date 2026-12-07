@@ -15,7 +15,7 @@
     + 'html.pb-cover body::before{content:"";position:fixed;inset:0;z-index:9999;pointer-events:auto;transform-origin:100% 50%;backface-visibility:hidden;'
     + 'background:url(icon.png) center 38%/62% auto no-repeat,radial-gradient(circle at 70% 30%,#2a4c3f,#1F3A30 70%);box-shadow:inset -14px 0 18px rgba(0,0,0,.35);'
     + 'animation:pbopen 1s cubic-bezier(.45,.05,.35,1) .15s both}'
-    + 'html.pb-cover body::after{content:"ספר הפרוטוקולים";position:fixed;left:0;right:0;top:58%;z-index:10000;text-align:center;color:#FBF8F1;font:700 26px Heebo,sans-serif;letter-spacing:.02em;pointer-events:none;animation:pbfade .5s ease-in .15s both}'
+    + 'html.pb-cover body::after{content:"התנ״ך של הקוסמטיקאית";position:fixed;left:0;right:0;top:58%;z-index:10000;text-align:center;color:#FBF8F1;font:700 26px Heebo,sans-serif;letter-spacing:.02em;pointer-events:none;animation:pbfade .5s ease-in .15s both}'
     + '@keyframes pbopen{0%{transform:perspective(1400px) rotateY(0)}100%{transform:perspective(1400px) rotateY(100deg)}}'
     + '@keyframes pbfade{to{opacity:0}}'
     + 'html.pb-turn body::before{content:"";position:fixed;inset:0;z-index:9998;pointer-events:none;transform-origin:100% 50%;backface-visibility:hidden;'

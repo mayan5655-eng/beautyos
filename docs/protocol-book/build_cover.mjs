@@ -12,7 +12,7 @@ const NP = JSON.parse(readFileSync(path.join(DIR, 'chapters.json'), 'utf8')).fil
 // [kicker, title, subtitle]; first = recommended
 export const COVERS = [
   // chosen by the owner: the book name is the main title
-  ['ספר הפרוטוקולים', 'מהאבחון ועד התוצאה', `${NP} פרוטוקולי טיפול לקוסמטיקאית, צעד אחר צעד: אבחון עור, התאמה לכל סוג עור, בטיחות וטפסים`],
+  ['התנ״ך של הקוסמטיקאית', 'ספר הפרוטוקולים המלא, מהאבחון ועד התוצאה', `${NP} פרוטוקולי טיפול לקוסמטיקאית, צעד אחר צעד: אבחון עור, התאמה לכל סוג עור, בטיחות וטפסים`],
   ['המדריך המקצועי לקוסמטיקאית', 'לטפל נכון, בביטחון', '500 פרוטוקולים מוסברים בשפה פשוטה, מהטיפול הראשון ועד הטיפול המתקדם'],
   ['אטלס הטיפולים', 'לקוסמטיקאית המקצועית', 'פנים, פילינג, מכשירים, שעווה, ריסים, ציפורניים וגוף: 500 פרוטוקולים, צעד אחר צעד'],
 ];
@@ -24,7 +24,7 @@ body{width:210mm;height:297mm;background:#FBF8F1;font-family:Heebo;color:#1F3A30
 .k{font-size:14pt;font-weight:600;letter-spacing:.18em;margin-top:5mm;color:#4d6358}
 h1{font-size:40pt;font-weight:800;line-height:1.1;margin-top:1.5mm}
 .s{font-size:12.5pt;line-height:1.5;margin:3.5mm auto 0;max-width:150mm;color:#2f463c}
-.big{font-size:50pt;margin-top:5mm;letter-spacing:-.01em}.tl{font-size:19pt;font-weight:600;color:#3f574c;margin-top:1.5mm}
+.big{font-size:42pt;margin-top:5mm;letter-spacing:-.01em}.tl{font-size:19pt;font-weight:600;color:#3f574c;margin-top:1.5mm}
 .rule{width:22mm;height:2.5px;background:#E9A9A1;margin:4.5mm auto 0;border-radius:2px}
 .img{position:absolute;bottom:20mm;left:50%;transform:translateX(-50%);width:162mm;-webkit-mask-image:linear-gradient(to bottom,transparent,#000 9%,#000 94%,transparent);mask-image:linear-gradient(to bottom,transparent,#000 9%,#000 94%,transparent)}
 .ft{position:absolute;bottom:11mm;left:18mm;right:18mm;border-top:1px solid #1F3A30;padding-top:2mm;display:flex;justify-content:space-between;font-size:9pt;color:#4d6358}

@@ -716,7 +716,7 @@ with open(base + "/chapters.json", "w", encoding="utf-8") as fh:
     json.dump(out, fh, ensure_ascii=False, indent=2)
 
 L = []
-L.append("# ספר הפרוטוקולים: רשימת פרקים ופרוטוקולים\n")
+L.append("# התנ״ך של הקוסמטיקאית: רשימת פרקים ופרוטוקולים\n")
 nsec=len(out[0]["sections"])
 L.append(f"סטטוס: טיוטה לאישור. סה\"כ **{total} פרוטוקולים** ב-24 פרקים, ועוד פרק יסודות ({nsec} סעיפים).\n")
 L.append("מקורות המחקר: peels.md, facials-devices.md, device-makers.md, nails-wax-brows-body.md, global-brands.md, israel.md. כללי הכתיבה: STYLE.md.\n")

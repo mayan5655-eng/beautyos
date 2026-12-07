@@ -33,7 +33,7 @@ body{font-family:Heebo,sans-serif;background:#ECE7DC;padding:20px;display:flex;f
     .filter((id) => files.some((f) => f.startsWith(id)));
   const P = ORDER.map(load);
   const IMG = `file://${path.join(DIR, 'images')}/`;
-  const sheet = (p) => `<div class="sheet">${cardHtml(p, { img: (f) => IMG + f, logo: `${IMG}logo-kalmea.png`, foot: `הפרוטוקול המלא בספר הפרוטוקולים, פרוטוקול <bdi>${p.number}</bdi>`, fill: true })}</div>`;
+  const sheet = (p) => `<div class="sheet">${cardHtml(p, { img: (f) => IMG + f, logo: `${IMG}logo-kalmea.png`, foot: `הפרוטוקול המלא בתנ״ך של הקוסמטיקאית, פרוטוקול <bdi>${p.number}</bdi>`, fill: true })}</div>`;
   const file = path.join(OUT, 'cards-print.html');
   writeFileSync(file, `<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><title>כרטיסי מבט אחד</title><style>${FONT_CSS}
 @page{size:A4;margin:0}*{box-sizing:border-box;margin:0;padding:0}html,body{background:#fff}

@@ -87,7 +87,7 @@ const PHOTOS = new Set();
   for (const num of ORDER) {
     const { p, slug } = PROTO[num];
     if (cardPhoto(p)) PHOTOS.add(cardPhoto(p));
-    items[num] = `<div class="sheet">${cardHtml(p, { img: (f) => `img/${f}`, logo: 'img/logo-kalmea.jpg', foot: `הפרוטוקול המלא בספר הפרוטוקולים, פרוטוקול <bdi>${p.number}</bdi>`, fill: true })}</div>`;
+    items[num] = `<div class="sheet">${cardHtml(p, { img: (f) => `img/${f}`, logo: 'img/logo-kalmea.jpg', foot: `הפרוטוקול המלא בתנ״ך של הקוסמטיקאית, פרוטוקול <bdi>${p.number}</bdi>`, fill: true })}</div>`;
     ITEMS.push({ k: `cards/${num}`, cat: 'cards', group: p.chapter, title: p.title, num, pdf: `pdf/cards/${slug}.pdf`, data: 'cards' });
   }
   DATA.cards = { css: CARD_CSS + '.sheet{width:182mm;height:268mm;display:flex;flex-direction:column;overflow:hidden;break-inside:avoid}', items };
