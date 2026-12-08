@@ -10,6 +10,8 @@ const IMG = `file://${path.join(DIR, 'images')}/`, FONT = `file://${path.resolve
 const PFILES = new Set(readdirSync(path.join(DIR, 'protocols')).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, 5)));
 const NP = JSON.parse(readFileSync(path.join(DIR, 'chapters.json'), 'utf8')).filter((c) => c.chapter !== 1).flatMap((c) => c.protocols || []).filter((x) => PFILES.has(x.id)).length;
 // [kicker, title, subtitle]; first = recommended
+// owner's own face-anatomy picture on the cover (Dec 2026); empty string brings back the earlier illustration
+const COVER_FACE = 'cover-face-owner.jpg';
 export const COVERS = [
   // chosen by the owner: the book name is the main title
   ['התנ״ך של הקוסמטיקאית', 'ספר הפרוטוקולים המלא, מהאבחון ועד התוצאה', `${NP} פרוטוקולי טיפול לקוסמטיקאית, צעד אחר צעד: אבחון עור, התאמה לכל סוג עור, בטיחות וטפסים`],
@@ -26,11 +28,12 @@ h1{font-size:40pt;font-weight:800;line-height:1.1;margin-top:1.5mm}
 .s{font-size:12.5pt;line-height:1.5;margin:3.5mm auto 0;max-width:150mm;color:#2f463c}
 .big{font-size:42pt;margin-top:5mm;letter-spacing:-.01em}.tl{font-size:19pt;font-weight:600;color:#3f574c;margin-top:1.5mm}
 .rule{width:22mm;height:2.5px;background:#E9A9A1;margin:4.5mm auto 0;border-radius:2px}
+.img.own{width:auto;height:172mm;mix-blend-mode:multiply;-webkit-mask-image:linear-gradient(to bottom,transparent,#000 6%,#000 90%,transparent),linear-gradient(to right,transparent,#000 8%,#000 92%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to bottom,transparent,#000 6%,#000 90%,transparent),linear-gradient(to right,transparent,#000 8%,#000 92%,transparent);mask-composite:intersect}
 .img{position:absolute;bottom:20mm;left:50%;transform:translateX(-50%);width:162mm;-webkit-mask-image:linear-gradient(to bottom,transparent,#000 9%,#000 94%,transparent);mask-image:linear-gradient(to bottom,transparent,#000 9%,#000 94%,transparent)}
 .ft{position:absolute;bottom:11mm;left:18mm;right:18mm;border-top:1px solid #1F3A30;padding-top:2mm;display:flex;justify-content:space-between;font-size:9pt;color:#4d6358}
 </style></head><body><div class="fr"></div><div class="top"><img class="logo" src="${IMG}logo-kalmea.png" alt="kalmea">
 ${main ? `<h1 class="big">${k}</h1><div class="tl">${t}</div>` : `<div class="k">${k}</div><h1>${t}</h1>`}<div class="rule"></div><div class="s">${s}</div></div>
-<img class="img" src="${IMG}cover-anatomy.jpg" alt=""><div class="ft"><span>פנים · פילינג · מכשירים · שעווה · ריסים · ציפורניים · גוף</span><span>kalmea.app</span></div></body></html>`;
+<img class="img${COVER_FACE ? ' own' : ''}" src="${IMG}${COVER_FACE || 'cover-anatomy.jpg'}" alt=""><div class="ft"><span>פנים · פילינג · מכשירים · שעווה · ריסים · ציפורניים · גוף</span><span>kalmea.app</span></div></body></html>`;
 const { chromium } = createRequire(import.meta.url)('playwright');
 const b = await chromium.launch(); const pg = await b.newPage({ viewport: { width: 794, height: 1123 }, deviceScaleFactor: 1.5 });
 for (const [i, c] of COVERS.entries()) {
