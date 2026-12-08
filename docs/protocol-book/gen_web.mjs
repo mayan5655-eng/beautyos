@@ -272,7 +272,7 @@ const MINE_CSS = `#mine h2,#off h2{font-size:17px;margin:18px 0 6px}#res:not(:em
 .ml a{display:flex;gap:10px;align-items:baseline;background:#fff;border:1px solid var(--s);border-radius:14px;padding:11px 14px;margin:6px 0;color:var(--g);text-decoration:none;font-weight:600;line-height:1.35}.ml small{flex:none;color:var(--m);font-weight:500;font-size:13px;min-width:40px}
 #off{background:#fff;border:1px solid var(--s);border-radius:16px;padding:4px 16px 14px;margin:18px 0}#off p{font-size:15px;margin:4px 0 10px}#offb{width:100%;padding:12px}
 .offs{font-weight:700}.offs.ok{color:var(--g)}.offs.ok:before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:#5c8a6c;margin-inline-end:7px}.offp{height:8px;background:var(--s);border-radius:9px;overflow:hidden;margin:6px 0 10px}.offp i{display:block;height:100%;width:0;background:var(--g);transition:width .2s}
-.offr[hidden]{display:none}.offr{display:block;margin:8px auto 0;background:none;color:var(--m);text-decoration:underline;font-weight:500;font-size:15px}.a2hs{background:var(--s);border-radius:14px;padding:10px 14px;margin:0 0 18px}.a2hs summary{font-weight:700;cursor:pointer;min-height:32px}.a2hs p{font-size:15px;margin:6px 0}`;
+.offr[hidden]{display:none}.offr{display:block;margin:8px auto 0;background:none;color:var(--m);text-decoration:underline;font-weight:500;font-size:15px}.a2hs{background:var(--s);border-radius:14px;padding:10px 14px;margin:0 0 18px}.a2hs summary{font-weight:700;cursor:pointer;min-height:32px}.a2hs p{font-size:15px;margin:6px 0}.okd{border:0;border-radius:18px;padding:22px 20px 16px;max-width:340px;background:#FBF8F1;color:#1F3A30;box-shadow:0 20px 60px rgba(0,0,0,.3)}.okd::backdrop{background:rgba(31,58,48,.45)}.okd h2{margin:0 0 8px;font-size:20px}.okd p{margin:0 0 14px;font-size:15.5px;line-height:1.6}.okd button{width:100%;min-height:46px;border:0;border-radius:999px;background:#1F3A30;color:#fff;font:700 16px Heebo,sans-serif}`;
 const MINE_JS = `<script>(function(){function get(k){try{return JSON.parse(localStorage.getItem(k)||'[]')}catch(e){return[]}}
 var e=function(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;')};
 var li=function(l){return '<div class="ml">'+l.map(function(x){return '<a href="'+e(x.h)+'"><small>'+e(x.n)+'</small>'+e(x.t)+'</a>'}).join('')+'</div>'};
@@ -281,6 +281,7 @@ document.getElementById('mine').innerHTML=h;
 var C=${JSON.stringify('pb-' + VER)},ALL=${JSON.stringify(ALL)},off=document.getElementById('off'),b=document.getElementById('offb'),rm=document.getElementById('offr'),st=document.getElementById('offs'),pr=document.getElementById('offp'),bar=pr.firstChild;
 if(!('caches' in window)||!('serviceWorker' in navigator)||!window.isSecureContext)return;
 var flag=function(v){try{v?localStorage.setItem('pb-offline','1'):localStorage.removeItem('pb-offline')}catch(x){}},want=function(){try{return localStorage.getItem('pb-offline')==='1'}catch(x){return false}};
+var done_dialog=function(){var d=document.createElement('dialog');d.className='okd';d.innerHTML='<h2>הספר נשמר בטלפון</h2><p>מעכשיו כל הפרוטוקולים, החיפוש והטפסים נפתחים גם בלי אינטרנט. אין קובץ לחפש: פותחים את הספר כרגיל, מהאייקון במסך הבית או מהקישור הזה.</p><form method="dialog"><button>הבנתי</button></form>';document.body.appendChild(d);if(d.showModal)d.showModal();else alert('הספר נשמר בטלפון. פותחים אותו כרגיל, גם בלי אינטרנט.')};
 var say=function(t,ok){st.hidden=!t;st.textContent=t||'';st.className='offs'+(ok?' ok':'')};
 // iPhone: Safari and the home screen icon keep separate storage, so the download must happen inside the icon
 var ios=/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1),app=navigator.standalone===true||(window.matchMedia&&matchMedia('(display-mode: standalone)').matches);
@@ -289,7 +290,7 @@ function state(saved){off.hidden=false;b.hidden=saved;rm.hidden=!saved;pr.hidden
 function save(quiet){b.disabled=true;var done=0,fail=0,i=0;if(!quiet){pr.hidden=false;say('מורידה את הספר. אפשר להמשיך לקרוא בינתיים.')}caches.open(C).then(function(c){
  function next(){if(i>=ALL.length)return Promise.resolve();var u=ALL[i++];return c.match(u).then(function(m){return m||c.add(u)}).catch(function(){fail++}).then(function(){done++;bar.style.width=Math.round(done*100/ALL.length)+'%';return next()})}
  return Promise.all([next(),next(),next(),next()])}).then(function(){if(fail){b.disabled=false;pr.hidden=true;say('חלק מהעמודים לא ירדו. בדקי שיש אינטרנט ונסי שוב.');return}
- flag(1);state(true)})}
+ flag(1);state(true);if(!quiet)done_dialog()})}
 caches.open(C).then(function(c){return c.keys()}).then(function(k){if(k.length>=ALL.length&&want())return state(true);state(false);if(want()&&navigator.onLine)save(true)});
 b.onclick=function(){save(false)};
 rm.onclick=function(){flag(0);caches.keys().then(function(k){return Promise.all(k.filter(function(x){return x.indexOf('pb-')===0}).map(function(x){return caches.delete(x)}))}).then(function(){state(false);say('ההורדה הוסרה. הספר נשאר זמין אונליין.')})};})()</script>`;
