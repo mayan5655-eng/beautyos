@@ -9,6 +9,7 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { cardHtml, CARD_CSS } from './card_lib.mjs';
 import { flipPage } from './web-api/flip_page.mjs';
+import { salesPage } from './web-api/sales_page.mjs';
 process.env.PB_LIB = '1'; // render.mjs as a library: no CLI run
 const { bidi, FORMS } = await import('./render.mjs');
 const DIR = path.dirname(new URL(import.meta.url).pathname);
@@ -261,6 +262,12 @@ if (FLIP) {
   const chapters = [['תוכן העניינים', BOOK_PAGES.toc], ...CHAPS.map(c => [`${c.chapter}. ${c.title}`, BOOK_PAGES[`ch-${c.chapter}`]]).filter(x => x[1]), ['מפתחות', BOOK_PAGES['index-cond']]].filter(x => x[1]);
   writeFileSync(path.join(WEB, 'flip.html'), flipPage({ base: FLIP_BASE, pages: n, chapters: chapters.map(([t, p]) => [esc(t), p]), head: HEAD }));
   copyFileSync(path.join(DIR, 'web-api/vendor/page-flip.browser.js'), path.join(WEB, 'page-flip.browser.js'));
+  if (existsSync(path.join(OUT, 'flip-links.json'))) copyFileSync(path.join(OUT, 'flip-links.json'), path.join(WEB, 'flip-links.json'));
+}
+// sales page: only when buying is really on (personal codes + price); otherwise nothing about buying exists on the site
+if (process.env.PB_PERSONAL_CODES === '1' && Number(process.env.PB_PRICE) > 0) {
+  writeFileSync(path.join(WEB, 'sales.html'), salesPage({ price: Number(process.env.PB_PRICE), protocols: readdirSync(path.join(DIR, 'protocols')).filter(f => f.endsWith('.json')).length,
+    foundations: readdirSync(path.join(DIR, 'foundations')).filter(f => f.endsWith('.json')).length, chapters: CHAPS.length, videos: nv, docs: 1037 }));
 }
 const ALL = ['index.html', 'fx.js', ...(FLIP ? ['page-flip.browser.js'] : []), 'img/book-cover.jpg', 'img/book-3d.webp', 'manifest.webmanifest', ...readdirSync(WEB).filter(x => /\.(html|ttf|png)$/.test(x)), ...[...PICS].map(x => `img/${x}`)];
 const VER = fnv(ALL.join() + fnv(ask) + n);
