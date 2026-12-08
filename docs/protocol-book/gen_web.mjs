@@ -269,7 +269,10 @@ var C=${JSON.stringify('pb-' + VER)},ALL=${JSON.stringify(ALL)},off=document.get
 if(!('caches' in window)||!('serviceWorker' in navigator)||!window.isSecureContext)return;
 var flag=function(v){try{v?localStorage.setItem('pb-offline','1'):localStorage.removeItem('pb-offline')}catch(x){}},want=function(){try{return localStorage.getItem('pb-offline')==='1'}catch(x){return false}};
 var say=function(t,ok){st.hidden=!t;st.textContent=t||'';st.className='offs'+(ok?' ok':'')};
-function state(saved){off.hidden=false;b.hidden=saved;rm.hidden=!saved;pr.hidden=true;b.disabled=false;say(saved?'הספר שמור בטלפון. הכול נפתח גם בלי אינטרנט.':'',saved)}
+// iPhone: Safari and the home screen icon keep separate storage, so the download must happen inside the icon
+var ios=/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1),app=navigator.standalone===true||(window.matchMedia&&matchMedia('(display-mode: standalone)').matches);
+if(ios&&!app){off.hidden=false;b.hidden=true;rm.hidden=true;document.getElementById('offt').innerHTML='באייפון שומרים את הספר מתוך האייקון שלו: קודם מוסיפים אותו למסך הבית (בספארי: כפתור השיתוף, ואז "הוספה למסך הבית"), פותחים אותו מהאייקון, ושם לוחצים "הורדת הספר לטלפון". הורדה מתוך ספארי לא עוברת לאייקון. <a href="#a2hs" onclick="document.getElementById(&quot;a2hs&quot;).open=true">איך מוסיפים למסך הבית</a>';return}
+function state(saved){off.hidden=false;b.hidden=saved;rm.hidden=!saved;pr.hidden=true;b.disabled=false;say(saved?'הספר שמור בתוך הדפדפן בטלפון, לא כקובץ בתיקיית ההורדות. כדי לקרוא בלי אינטרנט פותחים אותו כרגיל, מהאייקון במסך הבית או מהקישור הזה, והכול נפתח גם בלי קליטה.':'',saved)}
 function save(quiet){b.disabled=true;var done=0,fail=0,i=0;if(!quiet){pr.hidden=false;say('מורידה את הספר. אפשר להמשיך לקרוא בינתיים.')}caches.open(C).then(function(c){
  function next(){if(i>=ALL.length)return Promise.resolve();var u=ALL[i++];return c.match(u).then(function(m){return m||c.add(u)}).catch(function(){fail++}).then(function(){done++;bar.style.width=Math.round(done*100/ALL.length)+'%';return next()})}
  return Promise.all([next(),next(),next(),next()])}).then(function(){if(fail){b.disabled=false;pr.hidden=true;say('חלק מהעמודים לא ירדו. בדקי שיש אינטרנט ונסי שוב.');return}
