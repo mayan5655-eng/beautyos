@@ -147,8 +147,8 @@ html{background:#ECE7DC}body{font-family:Heebo,sans-serif;color:var(--g);padding
 header{position:relative;margin-bottom:5mm;padding-bottom:4.6mm}
 .kh{display:flex;align-items:center;gap:4.5mm;margin:0 22mm}.kh i{flex:1;border-top:.7pt solid var(--ln)}
 .kw{font-family:var(--serif);font-size:15pt;font-weight:400;letter-spacing:.02em;line-height:1;direction:ltr}
-.spr{position:absolute;top:-9mm;width:25mm;height:25mm;opacity:.9;pointer-events:none}
-.page.r .spr{right:-13mm;transform:scaleX(-1)}.page.l .spr{left:-13mm}
+.spr{position:absolute;top:-10mm;width:23mm;height:23mm;opacity:.9;pointer-events:none}
+.page.r .spr{right:-15mm;transform:scaleX(-1)}.page.l .spr{left:-15mm}
 .rh{position:absolute;bottom:0;font-size:7.8pt;letter-spacing:.03em;color:#5f766b;max-width:130mm;line-height:1.3;white-space:nowrap}
 .page.r .rh{left:0}.page.l .rh{right:0}
 footer{position:absolute;bottom:7mm;left:15mm;right:15mm;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:4mm;font-size:7.5pt;color:#5f766b}
@@ -161,7 +161,7 @@ footer span{grid-row:1;grid-column:1;justify-self:start;background:var(--c);padd
 h1{font-family:var(--serif);font-size:25pt;line-height:1.15;font-weight:700}
 .body>h1{text-align:center}
 .lead{font-size:10.5pt;color:#3f574c}
-.body>.lead{display:flex;align-items:center;gap:4mm;text-align:center}.lead .lw{flex:0 1 auto;max-width:140mm;text-wrap:balance}.body>.lead::before,.body>.lead::after{content:"";flex:1 0 12mm;border-top:.7pt solid var(--ln)}
+.body>.lead{display:flex;align-items:center;gap:4mm;text-align:center}.lead .lw{flex:0 0 auto;max-width:136mm}.body>.lead::before,.body>.lead::after{content:"";flex:1 1 0;min-width:8mm;border-top:.7pt solid var(--ln)}
 .tags{display:flex;gap:2mm;flex-wrap:wrap;justify-content:center}.tags span{font-size:8pt;font-weight:600;border:1px solid var(--s);background:#fff;border-radius:99px;padding:.6mm 3mm}
 .box{background:#fff;border-radius:2.2mm;padding:3mm 4mm}.box.sage{background:var(--ss)}.box.pink{background:var(--pp)}
 .box h3{font-family:var(--serif);font-size:12pt;font-weight:700;line-height:1.3;margin-bottom:1.2mm;display:flex;gap:2mm;align-items:center}.box h3::before{content:"";width:2.6mm;height:2.6mm;border-radius:50%;background:var(--p);flex:none}
@@ -174,8 +174,8 @@ h2.ph{font-family:var(--serif);font-size:15pt;font-weight:700;line-height:1.3;di
 figure{background:#fff;border-radius:2.2mm;padding:2mm 2mm 2.5mm}figure svg{display:block;width:100%;height:auto;font-family:Heebo}
 figcaption{font-size:8.3pt;color:#3d5449;padding:0 3mm;line-height:1.4}
 figure.sill{margin:2mm 0 0;background:#fff;padding:2mm;width:fit-content;margin-inline-start:auto;margin-inline-end:auto}figure.sill svg{width:auto;height:44mm;max-width:100%}
-.st{background:#fff;border:1px solid #E1E7DB;border-radius:2.2mm;overflow:hidden}
-.st h4{display:flex;align-items:center;background:var(--ss);padding:1.5mm 4mm;font-family:var(--serif);font-size:12.5pt;font-weight:700;line-height:1.25}
+.st{background:#fff;border:1px solid #E1E7DB;border-radius:2.2mm;flex:none}
+.st h4{display:flex;align-items:center;background:var(--ss);border-radius:calc(2.2mm - 1px) calc(2.2mm - 1px) 0 0;padding:1.5mm 4mm;font-family:var(--serif);font-size:12.5pt;font-weight:700;line-height:1.25}
 .st h4 .n{font-family:var(--serif);font-weight:400;font-size:19pt;line-height:1;color:var(--pn);flex:none;padding-inline-end:3.2mm;margin-inline-end:3.2mm;border-inline-end:1px solid rgba(31,58,48,.32);direction:ltr}
 .stb{display:flex;gap:3.5mm;padding:2.4mm 4mm 3mm;align-items:flex-start}
 .st img{width:31mm;height:34mm;object-fit:cover;border-radius:2mm;flex:none}
