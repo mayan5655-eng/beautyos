@@ -23,7 +23,9 @@ const clean = s => String(s ?? '').replace(/<[^>]+>/g, '').replace(/\[\[(.+?)\]\
 const GATE = `<script>(function(){var ok=false;try{ok=localStorage.getItem('pb-unlock')===${JSON.stringify(HASH)}}catch(e){}
 if(!ok&&!/(^|\\/)(index\\.html)?$/.test(location.pathname))location.replace('index.html');
 if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost'))navigator.serviceWorker.register('sw.js');})()</script>`;
-const HEAD = `<meta name="robots" content="noindex,nofollow"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-192.png"><meta name="theme-color" content="#1F3A30">${GATE}<script src="fx.js"></script>`;
+// the book's address, for the link preview picture (WhatsApp and others need a full address)
+const SITE = (process.env.BOOK_SITE || 'https://book.kalmea.app/').trim();
+const HEAD = `<meta name="robots" content="noindex,nofollow"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-192.png"><link rel="icon" type="image/png" href="icon-192.png"><meta property="og:title" content="התנ״ך של הקוסמטיקאית"><meta property="og:description" content="ספר הפרוטוקולים המלא לקוסמטיקאית, מהאבחון ועד התוצאה"><meta property="og:image" content="${SITE}og-book.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#1F3A30">${GATE}<script src="fx.js"></script>`;
 const NAV_CSS = `<style>.pbnav{position:sticky;top:0;z-index:50;display:flex;gap:6px;overflow-x:auto;background:#1F3A30;padding:8px 10px;margin:-22px -16px 14px;scrollbar-width:none}
 .pbnav a{flex:none;display:inline-flex;align-items:center;min-height:40px;color:#fff;text-decoration:none;font:600 14px Heebo,sans-serif;padding:0 13px;border-radius:999px;background:rgba(255,255,255,.12)}.pbnav a.on{background:#E9A9A1;color:#1F3A30}
 .bar,.box{top:56px}#res{scroll-margin-top:126px}.tip a{color:#2B4A3E;font-weight:700;text-decoration-color:#E9A9A1;text-underline-offset:3px}@media print{.pbnav{display:none}}</style>`;
@@ -257,7 +259,9 @@ for s in (192,512):
   for t in range(sp.width):
     a=int(70*(1-t/sp.width)**1.6);ds.line((sp.width-1-t,0,sp.width-1-t,h),fill=(0,0,0,a))
   im.paste(sp,(x+w-sp.width,y),sp)
-  im.save(sys.argv[2]+'/icon-%d.png'%s)`, path.join(OUT, 'cover-1.png'), WEB]);
+  im.save(sys.argv[2]+'/icon-%d.png'%s)
+im=Image.open(sys.argv[2]+'/icon-512.png').resize((630,630),Image.LANCZOS)
+og=Image.new('RGB',(1200,630),'#1F3A30');og.paste(im,(285,0));og.save(sys.argv[2]+'/og-book.jpg',quality=88)`, path.join(OUT, 'cover-1.png'), WEB]);
 const ALL = ['index.html', 'fx.js', 'img/book-cover.jpg', 'manifest.webmanifest', ...readdirSync(WEB).filter(x => /\.(html|ttf|png)$/.test(x)), ...[...PICS].map(x => `img/${x}`)];
 const VER = fnv(ALL.join() + fnv(ask) + n);
 const MB = Math.round((ALL.filter(x => x !== 'index.html' && existsSync(path.join(WEB, x))).reduce((a, x) => a + statSync(path.join(WEB, x)).size, 0) + Buffer.byteLength(ask)) / 1e6 / 5) * 5;
