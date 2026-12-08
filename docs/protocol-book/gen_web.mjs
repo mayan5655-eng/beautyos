@@ -8,6 +8,7 @@ import { readFileSync, writeFileSync, readdirSync, mkdirSync, copyFileSync, rmSy
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { cardHtml, CARD_CSS } from './card_lib.mjs';
+import { flipPage } from './web-api/flip_page.mjs';
 process.env.PB_LIB = '1'; // render.mjs as a library: no CLI run
 const { bidi, FORMS } = await import('./render.mjs');
 const DIR = path.dirname(new URL(import.meta.url).pathname);
@@ -25,11 +26,15 @@ if(!ok&&!/(^|\\/)(index\\.html)?$/.test(location.pathname))location.replace('ind
 if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost'))navigator.serviceWorker.register('sw.js');})()</script>`;
 // the book's address, for the link preview picture (WhatsApp and others need a full address)
 const SITE = (process.env.BOOK_SITE || 'https://book.kalmea.app/').trim();
+// flipbook reader: shown only when the page pictures are uploaded (flip-base.txt, written by upload_flip.mjs) or FLIP_BASE is set
+const FLIP_BASE = (process.env.FLIP_BASE ?? (existsSync(path.join(DIR, 'flip-base.txt')) ? readFileSync(path.join(DIR, 'flip-base.txt'), 'utf8') : '')).trim();
+const BOOK_PAGES = existsSync(path.join(OUT, 'book-pages.json')) ? JSON.parse(readFileSync(path.join(OUT, 'book-pages.json'), 'utf8')) : {};
+const FLIP = !!(FLIP_BASE && BOOK_PAGES.toc);
 const HEAD = `<meta name="robots" content="noindex,nofollow"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-192.png"><link rel="icon" type="image/png" href="icon-192.png"><meta property="og:title" content="התנ״ך של הקוסמטיקאית"><meta property="og:description" content="ספר הפרוטוקולים המלא לקוסמטיקאית, מהאבחון ועד התוצאה"><meta property="og:image" content="${SITE}og-book.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#1F3A30">${GATE}<script src="fx.js"></script>`;
 const NAV_CSS = `<style>.pbnav{position:sticky;top:0;z-index:50;display:flex;gap:6px;overflow-x:auto;background:#1F3A30;padding:8px 10px;margin:-22px -16px 14px;scrollbar-width:none}
 .pbnav a{flex:none;display:inline-flex;align-items:center;min-height:40px;color:#fff;text-decoration:none;font:600 14px Heebo,sans-serif;padding:0 13px;border-radius:999px;background:rgba(255,255,255,.12)}.pbnav a.on{background:#E9A9A1;color:#1F3A30}
 .bar,.box{top:56px}#res{scroll-margin-top:126px}.tip a{color:#2B4A3E;font-weight:700;text-decoration-color:#E9A9A1;text-underline-offset:3px}@media print{.pbnav{display:none}}</style>`;
-const nav = on => `<nav class="pbnav" aria-label="ניווט">${[['index.html', 'חיפוש'], ['finder.html', 'מצאי פרוטוקול'], ['moments.html', 'מה עושים כשזה קורה'], ['forms.html', 'טפסים'], ['handouts.html', 'דפים ללקוחה'], ['docs/index.html', 'מסמכים להדפסה']]
+const nav = on => `<nav class="pbnav" aria-label="ניווט">${[...(FLIP ? [['flip.html', 'הספר']] : []), ['index.html', 'חיפוש'], ['finder.html', 'מצאי פרוטוקול'], ['moments.html', 'מה עושים כשזה קורה'], ['forms.html', 'טפסים'], ['handouts.html', 'דפים ללקוחה'], ['docs/index.html', 'מסמכים להדפסה']]
   .map(([h, t]) => `<a href="${h}"${h === on ? ' class="on"' : ''}>${t}</a>`).join('')}</nav>`;
 const fixFont = h => h.replace(/url\([^)]*Heebo\.ttf\)/g, 'url(Heebo.ttf)');
 const inject = (h, on) => fixFont(h).replace('<head>', `<head>${HEAD}`).replace(/<\/style><\/head><body([^>]*)>/, `</style>${NAV_CSS}</head><body$1>${nav(on)}`);
@@ -142,7 +147,9 @@ function bookPage(o, num) {
   const prev = ORDER[k - 1], next = ORDER[k + 1];
   const head = `<div class="rhead"><img src="icon.png" alt="Kalmea"><span>${c ? `פרק ${c.chapter} · ${esc(c.title)}` : ''}</span></div>`;
   const link = (x, cls, lab) => x ? `<a class="${cls}" href="${x.f}"><small>${lab}</small>${x.num} ${esc(x.title)}</a>` : '<span style="flex:1"></span>';
-  const foot = `<div class="pfoot"><nav class="pnext" aria-label="דפדוף בספר">${link(prev, 'pv', 'העמוד הקודם')}${link(next, 'nx', 'העמוד הבא')}</nav><div class="pbar"><span>התנ״ך של הקוסמטיקאית</span><b>${num}</b></div></div>`;
+  const bp = FLIP && BOOK_PAGES[ORDER[k] ? ORDER[k].f.slice(0, 5) : ''];
+  const inBook = bp ? `<p style="text-align:center;margin:0 0 12px"><a href="flip.html#p=${bp}" style="color:#1F3A30;font-weight:700">לקרוא את הפרוטוקול בספר, עמוד ${bp}</a></p>` : '';
+  const foot = `<div class="pfoot">${inBook}<nav class="pnext" aria-label="דפדוף בספר">${link(prev, 'pv', 'העמוד הקודם')}${link(next, 'nx', 'העמוד הבא')}</nav><div class="pbar"><span>התנ״ך של הקוסמטיקאית</span><b>${num}</b></div></div>`;
   if (k < 0) throw new Error(`book order: ${num}`);
   // the head goes right after the top menu; reader() then puts its reading bar above it
   return o.replace('</head>', `${BOOK_SKIN}</head>`).replace('</nav>', `</nav>${head}`).replace(/<\/body>/, `${foot}</body>`);
@@ -226,7 +233,7 @@ else{var go=function(){setTimeout(function(){document.getElementById('res').scro
 document.getElementById('lf').onsubmit=function(e){e.preventDefault();if(f(document.getElementById('lc').value.trim().toLowerCase())===H){try{localStorage.setItem('pb-unlock',H)}catch(e){}location.reload()}else document.getElementById('le').hidden=false}})()</script>`;
 ask = fixFont(ask).replace('<script>', '</div>' + LOCK + '<script>') // the page's only script, before the gate is added to <head>
   .replace('<head>', `<head>${HEAD}`).replace('<title>שאלי את הספר</title>', '<title>התנ״ך של הקוסמטיקאית</title>')
-  .replace(/(<\/style>)(<\/head><body>)/, `$1${NAV_CSS}<style>${BOOK_CSS}</style>$2${nav('index.html')}<div id="app">${BOOK(150)}`);
+  .replace(/(<\/style>)(<\/head><body>)/, `$1${NAV_CSS}<style>${BOOK_CSS}</style>$2${nav('index.html')}<div id="app">${FLIP ? `<a href="flip.html" aria-label="פתיחת הספר">${BOOK(150)}</a><p style="text-align:center;margin:-6px 0 14px"><a href="flip.html" style="display:inline-block;background:#1F3A30;color:#fff;text-decoration:none;font-weight:700;padding:10px 22px;border-radius:999px">פתיחת הספר</a></p>` : BOOK(150)}`);
 if ((ask.match(/id="lock"/g) || []).length !== 1 || ask.indexOf('id="lock"') < ask.indexOf('<div id="app">')) throw new Error('lock placement');
 if (!ask.includes('<div id="app">')) throw new Error('search page layout changed');
 ask = ask.replace('<p class="sub">', `<p class="tip">טיפ: בטלפון, "הוספה למסך הבית" בתפריט הדפדפן הופכת את הספר לאייקון, כמו אפליקציה. <a href="#a2hs" onclick="document.getElementById('a2hs').open=true">איך עושים את זה</a></p><p class="sub">`).replace('</style>', '.tip{font-size:14px;background:#DCE4D5;border-radius:12px;padding:8px 12px;margin:8px 0}</style>');
@@ -249,7 +256,13 @@ def put(cw,ch,hh,dx=0):
   im.alpha_composite(b,((cw-w)//2+dx,(ch-h)//2));return im.convert('RGB')
 for s in (192,512): put(s,s,s*.64).save(sys.argv[2]+'/icon-%d.png'%s)
 put(1200,630,560).save(sys.argv[2]+'/og-book.jpg',quality=88)`, path.join(OUT, 'book-3d.png'), WEB]);
-const ALL = ['index.html', 'fx.js', 'img/book-cover.jpg', 'img/book-3d.webp', 'manifest.webmanifest', ...readdirSync(WEB).filter(x => /\.(html|ttf|png)$/.test(x)), ...[...PICS].map(x => `img/${x}`)];
+if (FLIP) {
+  const n = Object.values(BOOK_PAGES).reduce((a, b) => Math.max(a, b), 0);
+  const chapters = [['תוכן העניינים', BOOK_PAGES.toc], ...CHAPS.map(c => [`${c.chapter}. ${c.title}`, BOOK_PAGES[`ch-${c.chapter}`]]).filter(x => x[1]), ['מפתחות', BOOK_PAGES['index-cond']]].filter(x => x[1]);
+  writeFileSync(path.join(WEB, 'flip.html'), flipPage({ base: FLIP_BASE, pages: n, chapters: chapters.map(([t, p]) => [esc(t), p]), head: HEAD }));
+  copyFileSync(path.join(DIR, 'web-api/vendor/page-flip.browser.js'), path.join(WEB, 'page-flip.browser.js'));
+}
+const ALL = ['index.html', 'fx.js', ...(FLIP ? ['page-flip.browser.js'] : []), 'img/book-cover.jpg', 'img/book-3d.webp', 'manifest.webmanifest', ...readdirSync(WEB).filter(x => /\.(html|ttf|png)$/.test(x)), ...[...PICS].map(x => `img/${x}`)];
 const VER = fnv(ALL.join() + fnv(ask) + n);
 const MB = Math.round((ALL.filter(x => x !== 'index.html' && existsSync(path.join(WEB, x))).reduce((a, x) => a + statSync(path.join(WEB, x)).size, 0) + Buffer.byteLength(ask)) / 1e6 / 5) * 5;
 const MINE = `<div id="mine"></div><div id="off" hidden><h2>הספר בטלפון, גם בלי אינטרנט</h2><p id="offt">אפשר לקרוא אונליין, או להוריד את כל הספר לטלפון פעם אחת, ואז כל פרוטוקול, החיפוש והטפסים נפתחים גם בלי קליטה. ההורדה תופסת בערך ${MB}MB, כדאי לעשות אותה בוויפיי.</p>
