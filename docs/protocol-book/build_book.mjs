@@ -15,7 +15,7 @@ import { REVIEW_LINE } from './author.mjs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
 import { execFileSync } from 'node:child_process';
-import { DIR, J, IMG, css as spreadCss, esc, plate, muscleFig, skin, muscles, protocolBlocks, glBlocks } from './spread_lib.mjs';
+import { DIR, J, IMG, css as spreadCss, esc, plate, muscleFig, skin, muscles, protocolBlocks, glBlocks, KHEAD, LOTUS } from './spread_lib.mjs';
 import { PHOTO } from './photos.mjs';
 import { cardHtml, CARD_CSS, FIT_JS } from './card_lib.mjs';
 
@@ -75,7 +75,7 @@ const checkCopy = (where, html) => { const s = plain(html.replace(/<i class="ic[
 
 // ---------- page chrome ----------
 const TAB = (n) => `<span class="thumb t${n % 3}" data-goto="ch-${n}" style="top:${(34 + (n - 1) * 9.3).toFixed(1)}mm">${n}</span>`;
-const header = ({ rc = '', rp = '', ch = null, rcKey = null, rpKey = null } = {}) => `<header><img class="logo" src="${IMG}logo-kalmea.png" alt="kalmea">`
+const header = ({ rc = '', rp = '', ch = null, rcKey = null, rpKey = null } = {}) => `<header>${KHEAD}`
   + `<div class="rh">${rp ? `<span class="rc"${rcKey ? ` data-goto="${rcKey}"` : ''}>${rc}</span><span class="rp"${rpKey ? ` data-goto="${rpKey}"` : ''}>${rp}</span>` : `<span${rcKey ? ` data-goto="${rcKey}"` : ''}>${rc}</span>`}</div>`
   + `<div class="nav"><span data-goto="toc">תוכן</span>${ch ? `<span data-goto="ch-${ch}">פרק ${ch}</span>` : ''}</div></header>${ch ? TAB(ch) : ''}`;
 const FOOT = '<footer><span>התנ״ך של הקוסמטיקאית</span><b class="pn"></b></footer>';
@@ -119,7 +119,7 @@ function chapterOpener(c) {
   const items = (c.sections || c.protocols || []).filter((x) => DOC[x.id]);
   const n = items.length;
   const pic = PHOTO[c.chapter] && existsSync(path.join(DIR, 'images', PHOTO[c.chapter])) ? `<div class="chimg"><img src="${IMG}${PHOTO[c.chapter]}" alt=""></div>` : '';
-  const top = `<div class="cho${pic ? ' haspic' : ''}"><div class="cht"><div class="chn"><small>פרק</small><b>${c.chapter}</b></div><h1>${esc(c.title)}</h1><p class="lead">${esc(c.description || '')}</p>
+  const top = `<div class="cho${pic ? ' haspic' : ''}"><div class="cht"><div class="chn"><small>פרק</small><b>${String(c.chapter).padStart(2, '0')}</b></div><h1>${esc(c.title)}</h1><p class="lead">${esc(c.description || '')}</p>
 <p class="meta">${n} ${c.chapter === 1 ? 'סעיפים' : 'פרוטוקולים'} · עמודים <span data-range></span></p></div>${pic}</div><h2 class="ph">בפרק הזה</h2>`;
   const head = header({ rc: `פרק ${c.chapter} · ${esc(c.title)}`, ch: c.chapter });
   return unit(`ch-${c.chapter}`, { mode: 'cols', fixed: [page(top + COLS, { head, cls: `chopen${n <= 34 ? ' few' : ''}` })], shell: page(COLS, { head }), blocks: items.map((x) => prow(x.id)) });
@@ -146,7 +146,7 @@ const howBlocks = [
   s31?.glance ? `<div class="how"><div class="hs"><div class="glance">${s31.glance.map(([k, v]) => `<div><small>${k}</small><b>${t(v)}</b></div>`).join('')}</div></div><p><b>רצועת המבט האחד.</b> שש משבצות בראש הפרוטוקול: כמה זמן הטיפול לוקח, לאיזה עומק הוא מגיע, לאילו סוגי עור, מה בהריון ובהנקה, באיזו תדירות ולאיזו רמה של מטפלת. מבט אחד ואת יודעת אם הטיפול מתאים לתור שקבעת.</p></div>` : '',
   `<div class="how"><div class="hs cols">${box('<i class="ic no">✕</i>לא מטפלים', '<ul class="no"><li>פצע הרפס פעיל בשפה</li></ul>', 'red')}${box('<i class="ic ad">!</i>מטפלים, אבל בהתאמה', '<ul class="ad"><li>לקוחה שלוקחת רואקוטן: טיפול עדין בלבד</li></ul>', 'amber')}</div>
 <p><b>התיבה האדומה.</b> אם אחד הסעיפים בה נכון ללקוחה שלך, לא מתחילים את הטיפול היום. ברוב הסעיפים כתוב גם למי מפנים. <b>התיבה הכתומה</b> אומרת שאפשר לטפל, אבל בשינוי: בעוצמה נמוכה יותר, באזור קטן יותר או אחרי בדיקה. השינוי כתוב בתוך הסעיף.</p></div>`,
-  `<div class="how"><div class="hs"><div class="st sg"><div class="sc"><h4><span class="n">4</span>הסרה וטונר</h4><p class="ck"><i class="ic ok">✓</i><b>בודקים:</b> לא נשארו שאריות מנקה על הצדעים ובאף.</p><p class="sp"><i class="ic no">✕</i><b>עוצרים אם:</b> העור מסמיק מהשפשוף.</p></div></div></div>
+  `<div class="how"><div class="hs"><div class="st sg"><h4><span class="n">04</span>הסרה וטונר</h4><div class="stb"><div class="sc"><p class="ck"><i class="ic ok">✓</i><b>בודקים:</b> לא נשארו שאריות מנקה על הצדעים ובאף.</p><p class="sp"><i class="ic no">✕</i><b>עוצרים אם:</b> העור מסמיק מהשפשוף.</p></div></div></div></div>
 <p><b>בודקים ועוצרים בכל שלב.</b> מתחת לכל שלב יש שתי שורות. "בודקים" אומרת מה צריך לראות לפני שממשיכים לשלב הבא. "עוצרים אם" היא הסימן שבו מפסיקים מיד, גם באמצע.</p></div>`,
   `<div class="how"><div class="hs"><table class="adj"><tr><th></th><th class="s">מחמיר</th><th class="m">רגיל</th><th class="r">פחות מחמיר</th></tr><tr><td class="p">הוצאות</td><td class="s">מעטות, בלי לחץ</td><td class="m">רק מה שיוצא בלחץ עדין</td><td class="r">יסודיות</td></tr></table></div>
 <p><b>הטבלה: מחמיר, רגיל, פחות מחמיר.</b> בוחרים עמודה לפי סוג העור, לפי גוון העור (סולם פיצפטריק) ולפי מה שעלה בשאלון. בספק בוחרים את העמודה המחמירה. הטיפול הראשון מתחיל נמוך בכל עמודה.</p></div>`,
@@ -190,11 +190,11 @@ ${REVIEW_LINE ? '' : '<li>פרוטוקול שמסומן "ממתין לבדיקה
 ].map((h) => checkCopy('disclaimer', h));
 
 function tocUnit() {
-  const top = '<div class="kick">התנ״ך של הקוסמטיקאית</div><h1>תוכן העניינים</h1>';
+  const top = `<div class="kick">התנ״ך של הקוסמטיקאית</div><h1>תוכן העניינים</h1><div class="orn"><i></i>${LOTUS}<i></i></div>`;
   const fr = (key, label) => `<div class="tr tch0" data-goto="${key}"><span class="tt">${label}</span><span class="ld"></span><b class="pg" data-pageof="${key}"></b></div>`;
   const rows = [fr('howto', 'איך להשתמש בספר'), fr('start', 'מאיפה מתחילים'), fr('disclaimer', 'על הספר הזה')];
   for (const c of CH) {
-    rows.push(`<div class="tr tch" data-goto="ch-${c.chapter}"><span class="no">${c.chapter}</span><span class="tt">${esc(c.title)}</span><span class="ld"></span><b class="pg" data-pageof="ch-${c.chapter}"></b></div>`);
+    rows.push(`<div class="tr tch" data-goto="ch-${c.chapter}"><span class="no">${String(c.chapter).padStart(2, '0')}</span><span class="tt">${esc(c.title)}</span><span class="ld"></span><b class="pg" data-pageof="ch-${c.chapter}"></b></div>`);
     for (const x of c.sections || c.protocols || []) if (DOC[x.id]) rows.push(prow(x.id));
   }
   rows.push('<div class="tr tch"><span class="tt">מפתחות וטבלאות</span></div>', fr('index-cond', 'לפי מה שרואים על העור'), fr('index-q', 'שאלות שלקוחות שואלות'), fr('index-preg', 'טבלת הריון: מה מותר'), fr('index-az', 'מפתח א–ת'));
@@ -329,43 +329,45 @@ const bookCss = stripMedia(spreadCss, '@media (max-width:900px){') + `
 html,body{background:none;padding:0}
 .page{break-after:page}.page:last-child{break-after:auto}
 .page.r .rp,.page.l .rc{display:none}
-.nav{position:absolute;bottom:3mm;display:flex;gap:2.5mm;font-size:7.5pt;color:#5f766b}.nav span{border-bottom:1px solid var(--p)}
+.nav{position:absolute;bottom:0;display:flex;gap:2.5mm;font-size:7.8pt;color:#5f766b;line-height:1.3}.nav span{border-bottom:1px solid var(--p)}
 .page.r .nav{right:0}.page.l .nav{left:0}
-.thumb{position:absolute;width:7mm;height:8.6mm;display:grid;place-items:center;font-size:8.5pt;font-weight:800;z-index:2}
+.thumb{position:absolute;width:6.4mm;height:8.6mm;display:grid;place-items:center;font-family:var(--serif);font-size:9pt;font-weight:700;z-index:2}
 .page.r .thumb{right:0;border-radius:2mm 0 0 2mm}.page.l .thumb{left:0;border-radius:0 2mm 2mm 0}
-.thumb.t0{background:var(--g);color:#fff}.thumb.t1{background:var(--p);color:var(--g)}.thumb.t2{background:var(--s);color:var(--g)}
+.thumb.t0{background:var(--s);color:var(--g)}.thumb.t1{background:var(--pp);color:var(--g)}.thumb.t2{background:var(--ss);color:var(--g)}
 .xr{border-bottom:1px solid var(--p);white-space:nowrap}span.fl{font-weight:700;border-bottom:1.5px solid var(--p)}
 .page.bare header{display:none}.page.bare::before{display:none}.page.nonum footer{display:none}.page.blank>*{display:none}
 .c2{flex:1;min-height:0;display:flex;gap:7mm}.col{flex:1;min-width:0;overflow:hidden}
 .tr{display:flex;align-items:flex-end;gap:1.5mm;font-size:8.8pt;line-height:1.35;padding:.45mm 0}
 .tr .no{flex:none;width:9mm;font-weight:700;color:#4d6358}.tr .tt{flex:0 1 auto}.tr .ld{flex:1 1 3mm;border-bottom:1px dotted #9fb1a6;margin-bottom:1.2mm;min-width:3mm}
 .tr .pg{flex:none;min-width:8mm;text-align:left;font-size:8.6pt}
-.tr.tch{margin-top:2.2mm;background:var(--ss);border-radius:2mm;padding:1mm 2mm;font-weight:800;font-size:9.6pt}.tr.tch .ld{border:0}.tr.tch0{font-weight:700}
+.tr.tch{margin-top:3mm;padding:0 0 1.2mm;align-items:center;border-bottom:.7pt solid var(--ln);font-family:var(--serif);font-weight:700;font-size:12.5pt;line-height:1.2}.tr.tch .ld{border:0}.tr.tch0{font-weight:700}
+.tr.tch .no{width:auto;min-width:11mm;font-weight:400;font-size:20pt;line-height:1;color:var(--pn);margin-inline-end:2mm;direction:ltr;text-align:right}.tr.tch .pg{font-family:Heebo,sans-serif;font-size:9pt;font-weight:600}
+.orn{display:flex;align-items:center;gap:3mm;margin:-1mm 22mm 1mm}.orn i{flex:1;border-top:.7pt solid var(--ln)}.orn .lotus{width:11mm;height:5.5mm;flex:none}
 .cho{display:flex;flex-direction:column;gap:2.5mm;padding:6mm 0 4mm}.cht{display:flex;flex-direction:column;gap:2.5mm}
 .cho.haspic{display:grid;grid-template-columns:1fr 78mm;gap:7mm;align-items:center;padding:3mm 0 4mm}.cho.haspic::after{display:none}
-.cho.haspic .cht::after{content:"";width:24mm;height:2.5px;background:var(--p);border-radius:2px}
+.cho.haspic .cht::after{content:"";width:30mm;height:0;border-top:.7pt solid var(--ln)}
 .chopen.few .tr{font-size:9.8pt;padding:.9mm 0}.chopen.few .tr .pg{font-size:9.4pt}
-.chimg{height:84mm;border-radius:6mm;overflow:hidden;background:#fff}.chimg img{width:100%;height:100%;object-fit:cover;display:block}.chn{width:30mm;height:30mm;border-radius:50%;background:var(--g);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center}
-.chn small{font-size:10pt;letter-spacing:.1em}.chn b{font-size:34pt;line-height:1}.cho h1{font-size:26pt}.cho .lead{font-size:11.5pt;max-width:150mm}
-.cho .meta{font-size:9pt;color:#4d6358;font-weight:600}.cho::after{content:"";width:24mm;height:2.5px;background:var(--p);border-radius:2px}
-.ih{font-size:10.5pt;font-weight:800;margin:2.2mm 0 1mm;border-bottom:1.5px solid var(--p);padding-bottom:.6mm}.ih.az{font-size:15pt;border:0;color:var(--g);margin-top:3mm}
-.ig{font-size:12pt;font-weight:800;background:var(--g);color:#fff;border-radius:2mm;padding:1mm 3mm;margin-top:3mm}
+.chimg{height:84mm;border-radius:2.2mm;overflow:hidden;background:#fff}.chimg img{width:100%;height:100%;object-fit:cover;display:block}.chn{display:flex;flex-direction:column;align-items:flex-start;gap:1mm}
+.chn small{font-size:9pt;font-weight:600;letter-spacing:.03em;background:var(--pp);border-radius:99px;padding:.5mm 4.5mm}.chn b{font-family:var(--serif);font-weight:400;font-size:50pt;line-height:.95;color:var(--pn);direction:ltr}.cho h1{font-size:30pt}.cho .lead{font-size:11.5pt;max-width:150mm}
+.cho .meta{font-size:9pt;color:#4d6358;font-weight:600}.cho::after{content:"";width:30mm;height:0;border-top:.7pt solid var(--ln)}
+.ih{font-family:var(--serif);font-size:11.5pt;font-weight:700;margin:2.2mm 0 1mm;border-bottom:.7pt solid var(--p);padding-bottom:.6mm}.ih.az{font-size:18pt;font-weight:400;border:0;color:var(--pn);margin-top:3mm}
+.ig{font-family:var(--serif);font-size:13pt;font-weight:700;background:var(--ss);color:var(--g);border-radius:2.2mm;padding:1mm 3mm;margin-top:3mm}
 .ie{font-size:8.6pt;line-height:1.4;padding:.35mm 0;padding-inline-start:4mm;text-indent:-4mm}.ie .term{font-weight:700}.ie .term{font-weight:800}.ie.tl .term{font-weight:500;color:#3f574c}
 .ref{display:inline-block;text-indent:0;margin-inline-start:1.6mm;white-space:nowrap}.ref small{color:#5f766b;font-size:7.6pt}.ref i{font-style:normal}
 .more{color:#5f766b;font-size:7.6pt;margin-inline-start:1.6mm}
 .qe{font-size:9pt;line-height:1.4;padding:.8mm 0 1mm;border-bottom:1px dashed var(--s)}.qe p{font-weight:600}.qe .refs{margin-top:.3mm}.qe .ref{margin-inline-start:0;margin-inline-end:2.5mm}
-.mk{background:#fff;border-radius:4mm;padding:2.5mm 4mm;font-size:9.4pt}.mk h4{display:flex;gap:2mm;align-items:center;font-size:10.2pt}.mk small{font-weight:500;color:#4d6358}
+.mk{background:#fff;border-radius:2.2mm;padding:2.5mm 4mm;font-size:9.4pt}.mk h4{display:flex;gap:2mm;align-items:center;font-family:var(--serif);font-size:11.5pt;font-weight:700}.mk h4 .n{font-family:Heebo,sans-serif}.mk small{font-weight:500;color:#4d6358}
 .tp{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:4mm}.tlogo{height:20mm}
-.tp h1{font-size:40pt}.tp .tl{font-size:18pt;font-weight:600;color:#3f574c}.tp p{font-size:12pt;max-width:140mm;color:#2f463c;line-height:1.5}
-.rule{width:22mm;height:2.5px;background:var(--p);border-radius:2px}
-.kalmeap .body{justify-content:center}.kp{margin:0 auto;max-width:132mm;background:var(--ss);border-radius:8mm;padding:16mm 14mm 14mm;display:flex;flex-direction:column;align-items:center;text-align:center;gap:5mm}
+.tp h1{font-size:44pt}.tp .tl{font-size:18pt;font-weight:600;color:#3f574c}.tp p{font-size:12pt;max-width:140mm;color:#2f463c;line-height:1.5}
+.rule{width:30mm;height:0;border-top:.8pt solid var(--pn)}
+.kalmeap .body{justify-content:center}.kp{margin:0 auto;max-width:132mm;background:var(--ss);border-radius:2.2mm;padding:16mm 14mm 14mm;display:flex;flex-direction:column;align-items:center;text-align:center;gap:5mm}
 .kp h1{font-size:24pt;line-height:1.25}.kp p{font-size:12pt;line-height:1.7;color:#2f463c;text-wrap:balance}
 h1{text-wrap:balance}
 .kurl{font-size:12pt;font-weight:700;color:var(--g);text-decoration:none;border-bottom:1.5px solid var(--p);padding-bottom:.4mm;margin-top:1mm}
 .ed{margin-top:auto;font-size:10pt;line-height:1.6;display:flex;flex-direction:column;gap:2.5mm;padding-bottom:10mm}
-.how{display:flex;flex-direction:column;gap:2mm;background:#fff;border-radius:4mm;padding:3mm 4mm}.how>p{font-size:9.8pt}.hs{pointer-events:none}.how .box{border:1px solid var(--s)}
-.sh4{display:grid;grid-template-columns:1fr 1fr;gap:4mm}.shb{background:var(--g);color:#fff;border-radius:5mm;padding:5mm;display:flex;flex-direction:column;gap:1.5mm;min-height:52mm}
-.shb small{font-size:9pt;opacity:.9;letter-spacing:.04em}.shb b{font-size:15pt;line-height:1.2}.shb p{font-size:9.6pt;flex:1}.shb span{font-size:9pt;font-weight:700;border-top:1px solid rgba(255,255,255,.35);padding-top:1.5mm}
+.how{display:flex;flex-direction:column;gap:2mm;background:#fff;border-radius:2.2mm;padding:3mm 4mm}.how>p{font-size:9.8pt}.hs{pointer-events:none}.how .box{border:1px solid var(--s)}
+.sh4{display:grid;grid-template-columns:1fr 1fr;gap:4mm}.shb{background:var(--g);color:#fff;border-radius:2.2mm;padding:5mm;display:flex;flex-direction:column;gap:1.5mm;min-height:52mm}
+.shb small{font-size:9pt;opacity:.9;letter-spacing:.04em}.shb b{font-family:var(--serif);font-size:16pt;font-weight:700;line-height:1.2}.shb p{font-size:9.6pt;flex:1}.shb span{font-size:9pt;font-weight:700;border-top:1px solid rgba(255,255,255,.35);padding-top:1.5mm}
 .shb.pk{background:var(--p);color:var(--g)}.shb.sg{background:var(--s);color:var(--g)}.shb.rd{background:#F8E3E0;color:var(--g);border:2px solid #B4483D}
 .shb.pk span,.shb.sg span,.shb.rd span{border-color:rgba(31,58,48,.25)}.fa{columns:2;column-gap:6mm}.fa .tr{break-inside:avoid}
 .lk{font-weight:700;border-bottom:1.5px solid var(--p)}
@@ -385,7 +387,8 @@ ${CARD_CSS}
 const PAGINATE = `<script>
 ${FIT_JS}
 (async () => {
-  await document.fonts.load('400 10pt Heebo'); await document.fonts.load('500 10pt Heebo'); await document.fonts.load('800 10pt Heebo'); await document.fonts.ready;
+  await document.fonts.load('400 10pt Heebo'); await document.fonts.load('500 10pt Heebo'); await document.fonts.load('800 10pt Heebo');
+  for (const w of [400, 700, 900]) await document.fonts.load(w + ' 12pt "Frank Ruhl Libre"', 'אב'); await document.fonts.ready;
   const book = document.getElementById('book'); const pages = [];
   const over = (el) => el.scrollHeight > el.clientHeight + 1;
   const conts = (pg) => { const c = [...pg.querySelectorAll('.col')]; return c.length ? c : [pg.querySelector('.body')]; };
@@ -466,7 +469,9 @@ window.collect = () => {
 };
 <\/script>`;
 const ph = (h) => h.replace(/(data-pageof="[^"]+">)(<\/)/g, (_, a, b) => `${a}0000${b}`).replace('<span data-range></span>', '<span data-range>0000–0000</span>');
-const docHtml = (units, title) => `<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><title>${title}</title><style>${bookCss}</style></head><body><div id="book"></div>${ph(units.join(''))}${PAGINATE}</body></html>`;
+// a lead line gets an inner span, so the thin rules on its sides frame the whole line
+const leadWrap = (h) => h.replace(/<p class="lead">(?!<span class="lw">)([\s\S]*?)<\/p>/g, '<p class="lead"><span class="lw">$1</span></p>');
+const docHtml = (units, title) => `<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><title>${title}</title><style>${bookCss}</style></head><body><div id="book"></div>${leadWrap(ph(units.join('')))}${PAGINATE}</body></html>`;
 
 // ---------- render ----------
 const { chromium } = createRequire(import.meta.url)('playwright');
