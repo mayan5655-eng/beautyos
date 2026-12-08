@@ -211,11 +211,8 @@ for (const m of M.moments) {
 }
 writeFileSync(path.join(WEB, 'moments.html'), shell(M.title, `<h1>${esc(M.title)}</h1><p>${esc(M.intro)}</p><div class="list">${M.moments.map(m => `<a href="m-${m.id}.html">${esc(m.title)}<small>${esc(M.decisions[m.decision])}</small></a>`).join('')}</div>`, 'moments.html'));
 
-const BOOK_CSS = '.book{display:block;margin:6px auto 18px;width:var(--bw,170px);aspect-ratio:1191/1685;position:relative;border-radius:3px 8px 8px 3px;overflow:hidden;'
-  + 'box-shadow:0 1px 0 #e8e1d2,-4px 4px 0 -1px #F4EEE2,-5px 5px 0 -1px #d9d0bf,-8px 8px 0 -2px #F4EEE2,-9px 10px 0 -2px #d9d0bf,0 18px 34px -10px rgba(31,58,48,.45)}'
-  + '.book img{display:block;width:100%;height:100%;object-fit:cover}'
-  + '.book::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(to left,rgba(0,0,0,.22) 0,rgba(255,255,255,.35) 2.2%,rgba(0,0,0,.08) 4%,transparent 9%,transparent 92%,rgba(255,255,255,.12))}';
-const BOOK = (w) => `<span class="book" style="--bw:${w}px" role="img" aria-label="כריכת התנ״ך של הקוסמטיקאית"><img src="img/book-cover.jpg" alt="" width="1191" height="1685" decoding="async"></span>`;
+const BOOK_CSS = '.book{display:block;margin:4px auto 14px;width:var(--bw,170px);height:auto}';
+const BOOK = (w) => `<img class="book" style="--bw:${w}px" src="img/book-3d.webp" alt="כריכת התנ״ך של הקוסמטיקאית" width="1094" height="1495" decoding="async">`;
 // 4) search home page with the access code
 let ask = readFileSync(path.join(OUT, 'ask.html'), 'utf8');
 ask = ask.replace(/bonus-moments\.pdf#page=(\d+)/g, (_, p) => `m-${M.moments[Number(p) - 2].id}.html`);
@@ -240,29 +237,19 @@ copyFileSync(path.join(DIR, '../../public/design-fonts/Heebo.ttf'), path.join(WE
 copyFileSync(path.join(DIR, 'images/logo-kalmea.png'), path.join(WEB, 'icon.png'));
 copyFileSync(path.join(DIR, 'web-api/fx.js'), path.join(WEB, 'fx.js'));
 execFileSync('python3', ['-I', '-c', 'import sys;from PIL import Image;im=Image.open(sys.argv[1]).convert("RGB");im.thumbnail((480,680));im.save(sys.argv[2],quality=82,optimize=True,progressive=True)', path.join(OUT, 'cover-1.png'), path.join(WEB, 'img/book-cover.jpg')]);
-// home screen icons (owner, Dec 2026): the book itself, its cover with page edges and a shadow, on the brand green.
-// Kept inside the middle 64% so Android's round mask never cuts it.
+execFileSync('python3', ['-I', path.join(DIR, 'mockup.py')]);
+execFileSync('python3', ['-I', '-c', 'import sys;from PIL import Image;im=Image.open(sys.argv[1]);im.thumbnail((560,800));im.save(sys.argv[2],quality=86,method=6)', path.join(OUT, 'book-3d.png'), path.join(WEB, 'img/book-3d.webp')]);
+// home screen icons and the link preview (owner, Dec 2026): the 3D book (mockup.py) on the brand green,
+// inside the middle of the square so Android's round mask never cuts it
 execFileSync('python3', ['-I', '-c', `import sys
-from PIL import Image, ImageDraw, ImageFilter
-cv=Image.open(sys.argv[1]).convert('RGB')
-for s in (192,512):
-  im=Image.new('RGB',(s,s),'#1F3A30')
-  h=int(s*.64);w=int(h*cv.width/cv.height);c=cv.resize((w,h),Image.LANCZOS)
-  x=(s-w)//2+int(s*.02);y=(s-h)//2
-  sh=Image.new('L',(s,s),0);ImageDraw.Draw(sh).rectangle((x-int(s*.03),y+int(s*.02),x+w+int(s*.01),y+h+int(s*.035)),fill=150)
-  im.paste((10,26,20),(0,0),sh.filter(ImageFilter.GaussianBlur(s*.025)))
-  d=ImageDraw.Draw(im);e=max(2,int(s*.008))
-  for k in (3,2,1):
-    d.rectangle((x-k*e,y+k*e,x+w-k*e,y+h+k*e),fill='#E9E2D3' if k%2 else '#FBF8F1')
-  im.paste(c,(x,y))
-  sp=Image.new('RGBA',(int(w*.09),h));ds=ImageDraw.Draw(sp)
-  for t in range(sp.width):
-    a=int(70*(1-t/sp.width)**1.6);ds.line((sp.width-1-t,0,sp.width-1-t,h),fill=(0,0,0,a))
-  im.paste(sp,(x+w-sp.width,y),sp)
-  im.save(sys.argv[2]+'/icon-%d.png'%s)
-im=Image.open(sys.argv[2]+'/icon-512.png').resize((630,630),Image.LANCZOS)
-og=Image.new('RGB',(1200,630),'#1F3A30');og.paste(im,(285,0));og.save(sys.argv[2]+'/og-book.jpg',quality=88)`, path.join(OUT, 'cover-1.png'), WEB]);
-const ALL = ['index.html', 'fx.js', 'img/book-cover.jpg', 'manifest.webmanifest', ...readdirSync(WEB).filter(x => /\.(html|ttf|png)$/.test(x)), ...[...PICS].map(x => `img/${x}`)];
+from PIL import Image
+bk=Image.open(sys.argv[1]).convert('RGBA')
+def put(cw,ch,hh,dx=0):
+  im=Image.new('RGBA',(cw,ch),'#1F3A30');h=int(hh);w=int(h*bk.width/bk.height);b=bk.resize((w,h),Image.LANCZOS)
+  im.alpha_composite(b,((cw-w)//2+dx,(ch-h)//2));return im.convert('RGB')
+for s in (192,512): put(s,s,s*.64).save(sys.argv[2]+'/icon-%d.png'%s)
+put(1200,630,560).save(sys.argv[2]+'/og-book.jpg',quality=88)`, path.join(OUT, 'book-3d.png'), WEB]);
+const ALL = ['index.html', 'fx.js', 'img/book-cover.jpg', 'img/book-3d.webp', 'manifest.webmanifest', ...readdirSync(WEB).filter(x => /\.(html|ttf|png)$/.test(x)), ...[...PICS].map(x => `img/${x}`)];
 const VER = fnv(ALL.join() + fnv(ask) + n);
 const MB = Math.round((ALL.filter(x => x !== 'index.html' && existsSync(path.join(WEB, x))).reduce((a, x) => a + statSync(path.join(WEB, x)).size, 0) + Buffer.byteLength(ask)) / 1e6 / 5) * 5;
 const MINE = `<div id="mine"></div><div id="off" hidden><h2>הספר בטלפון, גם בלי אינטרנט</h2><p id="offt">אפשר לקרוא אונליין, או להוריד את כל הספר לטלפון פעם אחת, ואז כל פרוטוקול, החיפוש והטפסים נפתחים גם בלי קליטה. ההורדה תופסת בערך ${MB}MB, כדאי לעשות אותה בוויפיי.</p>
@@ -301,7 +288,7 @@ writeFileSync(path.join(WEB, 'manifest.webmanifest'), JSON.stringify({ name: 'ה
 writeFileSync(path.join(WEB, 'robots.txt'), 'User-agent: *\nDisallow: /\n'); // paid content: keep every page out of search engines
 writeFileSync(path.join(WEB, 'robots.txt'), 'User-agent: *\nDisallow: /\n');
 writeFileSync(path.join(WEB, 'sw.js'), `// network first, cache as fallback: pages already opened work without reception
-const C='pb-${VER}';self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(['index.html','finder.html','moments.html','Heebo.ttf','fx.js','icon.png','img/book-cover.jpg'])))});
+const C='pb-${VER}';self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(['index.html','finder.html','moments.html','Heebo.ttf','fx.js','icon.png','img/book-cover.jpg','img/book-3d.webp'])))});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C).map(x=>caches.delete(x))))));
 // weak reception: after 3.5 seconds a saved copy is used if there is one (the network answer still refreshes the cache)
 self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||/\\.mp4(\\?|$)/.test(e.request.url)||new URL(e.request.url).origin!==location.origin)return;
