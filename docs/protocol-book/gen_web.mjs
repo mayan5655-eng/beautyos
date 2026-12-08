@@ -266,7 +266,8 @@ if (FLIP) {
 }
 // sales page: only when buying is really on (personal codes + price); otherwise nothing about buying exists on the site
 if (process.env.PB_PERSONAL_CODES === '1' && Number(process.env.PB_PRICE) > 0) {
-  writeFileSync(path.join(WEB, 'sales.html'), salesPage({ price: Number(process.env.PB_PRICE), protocols: readdirSync(path.join(DIR, 'protocols')).filter(f => f.endsWith('.json')).length,
+  [861, 915, 916].forEach((pg, i) => { const f = path.join(OUT, 'flip', `p-${String(pg).padStart(4, '0')}.webp`); if (existsSync(f)) copyFileSync(f, path.join(WEB, 'img', `sample-${i + 1}.webp`)); });
+  writeFileSync(path.join(WEB, 'sales.html'), salesPage({ price: Number(process.env.PB_PRICE), was: Number(process.env.PB_PRICE_WAS || 0), pages: BOOK_PAGES.kalmea || 0, chapterList: CHAPS.map(c => c.title), protocols: readdirSync(path.join(DIR, 'protocols')).filter(f => f.endsWith('.json')).length,
     foundations: readdirSync(path.join(DIR, 'foundations')).filter(f => f.endsWith('.json')).length, chapters: CHAPS.length, videos: nv, docs: 1037 }));
 }
 const ALL = ['index.html', 'fx.js', ...(FLIP ? ['page-flip.browser.js'] : []), 'img/book-cover.jpg', 'img/book-3d.webp', 'manifest.webmanifest', ...readdirSync(WEB).filter(x => /\.(html|ttf|png)$/.test(x)), ...[...PICS].map(x => `img/${x}`)];
