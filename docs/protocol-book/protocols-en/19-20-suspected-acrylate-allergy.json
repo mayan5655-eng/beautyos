@@ -1,0 +1,290 @@
+{
+  "id": "19-20-suspected-acrylate-allergy",
+  "chapter": 19,
+  "chapterTitle": "Gel, extensions, acrylic and removal",
+  "number": "19.20",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Suspected allergy to acrylates",
+  "subtitle": "A client, or you yourself, with itching, cracks or eczema on the fingertips, swelling around the nail or a rash on the eyelids: stop every gel and acrylic service, remove gently, keep records and refer her to her GP, who may refer her to dermatology for patch testing.",
+  "tags": [
+    "Depth: removal and checking only",
+    "30–45 minutes",
+    "All skin types",
+    "Once, with follow-up"
+  ],
+  "purpose": "To spot an allergy to acrylates early, stop the exposure, and refer her for diagnosis without making the reaction worse.",
+  "glance": [
+    [
+      "Time",
+      "30–45 minutes"
+    ],
+    [
+      "Depth",
+      "Removal and checking only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "After a conversation, with ventilation"
+    ],
+    [
+      "Frequency",
+      "Once, with follow-up"
+    ],
+    [
+      "Level",
+      "Experienced"
+    ]
+  ],
+  "what": {
+    "text": "A [[contact allergy]] to [[acrylates]] usually appears after months of exposure. It starts with itching and eczema on the fingertips and the nail folds, and sometimes on the eyelids, face, neck or lips, because they are touched with the fingers. Once it has developed, it stays for life.",
+    "why": "<b>Why it works:</b> in reviews, the typical person who develops this allergy is a young woman, often a nail technician, about a year after her first exposure. Those who stopped all contact with acrylates improved in most cases. So the most important step is to stop early."
+  },
+  "suits": [
+    "A client with itching, redness, cracks or blisters on the fingertips or around the nail after gel or acrylic",
+    "A client with a rash on the eyelids, face or neck that started during a period of gel",
+    "A nail lifting from its bed or thickening under gel for no clear reason",
+    "A technician with the same signs on her own fingers"
+  ],
+  "contra": {
+    "items": [
+      "No recoating with any gel, acrylic, polygel or superglue, not even a \"HEMA-free product\"",
+      "No removal with an e-file: the dust lands on the irritated skin",
+      "Open blisters, pus or spreading redness: do not touch, and refer her to her GP the same day (or NHS 111, NHS 24 in Scotland, if she cannot be seen that day)"
+    ],
+    "why": "<b>Why:</b> every further exposure makes an allergic person's reaction stronger. Different acrylates can cause a cross-reaction, so changing brand does not solve it. Infection on top of eczema is already a medical matter.",
+    "adapt": [
+      "Removal: by soaking only (19.2 or 19.10), in nitrile gloves, with an oil barrier on the skin and without touching the residue with your hand",
+      "Cracked or open skin on the fingertips: remove only what you can without acetone on the sores, and leave the rest until the skin has calmed down",
+      "Pregnancy and breastfeeding: after a conversation. Remove in a ventilated room, and if the smell bothers her, split it into two visits"
+    ]
+  },
+  "adjust": {
+    "intro": "In this protocol you do not treat, you stop and remove. What you adjust is how forceful the removal is. Decide which group the client belongs to by the [[Fitzpatrick scale]] and what you see on the skin. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Cracked or open skin or skin with blisters, a reaction on the eyelids or the face, darker skin (Fitzpatrick IV–VI), pregnancy and breastfeeding.",
+      "m": "Itching and redness with no open sores, fair to medium skin (Fitzpatrick II–III).",
+      "r": "A mild, one-off sign, unbroken skin."
+    },
+    "rows": [
+      [
+        "Removal today",
+        "Only nails with unbroken skin around them",
+        "All the nails, by soaking",
+        "All the nails, by soaking"
+      ],
+      [
+        "Barrier on the skin",
+        "Oil or barrier cream, essential",
+        "Oil on the fold",
+        "Oil on the fold"
+      ],
+      [
+        "Filing residue",
+        "No",
+        "A soft buffer, one pass",
+        "A soft buffer, one pass"
+      ],
+      [
+        "Alternative service",
+        "None, oil only",
+        "Regular polish once the skin has calmed down",
+        "Regular polish once the skin has calmed down"
+      ],
+      [
+        "Referral",
+        "To her GP soon, who may refer her to dermatology",
+        "To her GP, who may refer her to dermatology for [[allergy patch tests]]",
+        "To her GP, who may refer her to dermatology for [[allergy patch tests]]"
+      ]
+    ],
+    "why": "<b>Why:</b> acetone and filing on open skin make the irritation worse and can let in infection. On darker skin, inflammation that goes on leaves a mark ([[PIH]]). Even a mild reaction needs a diagnosis, because without knowing which substance it is, there is no way to know what to avoid."
+  },
+  "prep": {
+    "cards": [
+      [
+        "On the phone",
+        "If the client describes itching or eczema around the nails: no peeling, no filing at home, come in for removal."
+      ],
+      [
+        "Before the removal",
+        "The list of products used on her, from your records, ready to copy."
+      ]
+    ],
+    "why": "<b>Why:</b> the doctor will want to know which product, and usually the ingredients list too. Your records are the most accurate source."
+  },
+  "equipment": [
+    "Acetone and pads for soaking, foil",
+    "Cuticle oil or barrier cream",
+    "A single-use orange stick",
+    "[[nitrile gloves]]",
+    "A camera for records, with consent",
+    "Your records: the names of the products and systems used"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask her to rest her hands on the towel, backs of the hands up, and check every finger in strong light: the colour of the plate, thickness, the [[nail fold]], wounds, and dry or cracked skin on the fingertips. Ask her to tell you when the itching started, where, and whether it also appears on her eyelids or face. Look at the fingertips, the folds and the plate under the gel.",
+      "why": "<b>Why:</b> the nail form asks about any previous reaction to gel. Itching or cracks on the fingertips and on the eyelids are sometimes the first sign of allergy, and the client does not always connect them with her nails.",
+      "check": "The forms are complete and signed, and the signs are written down by place.",
+      "stop": "Pus, local warmth, spreading redness or open blisters: do not remove anything today, and refer her to her GP the same day (or NHS 111, NHS 24 in Scotland). Swelling of the face, lips or throat, or difficulty breathing: call 999."
+    },
+    {
+      "title": "Recognising the signs",
+      "text": "Look for: redness, peeling or cracked skin on the fingertips, swelling around the nail, small blisters, a nail lifting from its bed or thickening. Ask about a rash on the eyelids, face, neck or lips.",
+      "why": "<b>Why:</b> the reaction is not always next to the nail. It can appear anywhere the fingers touch, and clients do not connect a rash on the eyelids with gel.",
+      "check": "The signs are written down by place.",
+      "stop": "Pus, local warmth or spreading redness: do not remove, and refer her to her GP the same day."
+    },
+    {
+      "title": "Photos and records",
+      "text": "With consent, photograph the hands and the places where there is a rash. Copy from your records the names of the products and systems used on her in recent months.",
+      "why": "<b>Why:</b> the photos show the doctor the condition even if it has improved by the appointment. The list of products helps choose which substances to test.",
+      "check": "There are photos and a list of products."
+    },
+    {
+      "title": "Removal by soaking",
+      "text": "Nitrile gloves. Oil or barrier cream on the skin around every nail. On unbroken skin only, take the shine off with one gentle pass of a soft buffer, over the extraction. On cracked or open skin, do not file at all. Wrap with pads and acetone on the nail only, and ease off with a stick only what has softened, as in 19.2. Do not touch the soft residue with your hand.",
+      "why": "<b>Why:</b> soaking makes no dust, and the oil protects the irritated skin from the acetone. Gel that has softened can still irritate, so you do not touch it.",
+      "check": "The gel is off, and the skin has not got worse.",
+      "stop": "Strong burning on open skin: take off the wrap, rinse, and leave that nail for another visit."
+    },
+    {
+      "title": "Washing and oil",
+      "text": "The client washes her hands in lukewarm water and a mild soap. Apply an unperfumed oil or cream to the skin and the nails.",
+      "why": "<b>Why:</b> washing removes traces of acetone and soft gel. An unperfumed cream does not add another substance that could irritate.",
+      "check": "The skin is clean and moisturised."
+    },
+    {
+      "title": "Referral and explanation",
+      "text": "Explain that this is a suspicion and not a diagnosis, and that her GP can refer her to a dermatologist for [[allergy patch tests]] to find out exactly which substance she is sensitive to. Give her the list of products. Advise her to tell her dentist and other doctors about the suspicion, because acrylates are also found in medical and dental materials.",
+      "why": "<b>Why:</b> an allergy to acrylates can also cause a reaction to filling materials or medical adhesives. When the doctor knows in advance, they choose a different material.",
+      "check": "The client knows why she is seeing her GP and what to tell her dentist."
+    },
+    {
+      "title": "Marking the file and next steps",
+      "text": "Write in the client's file: suspected allergy to acrylates, date, signs, products. Mark that she is not offered gel, acrylic, polygel, glued-on tips or lash adhesive until there is an answer from a doctor. Carry on treating her with manicure and regular polish once the skin has calmed down.",
+      "why": "<b>Why:</b> a clear mark on the file stops another technician in the salon, or you in six months' time, from offering her gel by mistake.",
+      "check": "The mark is on the file."
+    },
+    {
+      "title": "If the signs are on you",
+      "text": "If the signs are on your own fingertips: stop working with gel and acrylic until you have seen your GP, who may refer you to a dermatologist for patch testing, and review your working habits following 19.21. Gloves alone are not always enough once the sensitivity exists.",
+      "why": "<b>Why:</b> technicians are at especially high risk of developing an allergy to acrylates, usually through small, repeated contact on the fingers. Carrying on working with an existing sensitivity makes it worse, and sometimes ends in leaving the profession.",
+      "check": "There is a GP appointment and a change in your working routine."
+    }
+  ],
+  "after": {
+    "items": [
+      "No gel, acrylic, polygel or glued-on tips anywhere until the dermatology result",
+      "No home gel kits and no lash adhesive",
+      "Tell the dentist and other doctors about the suspicion",
+      "Unperfumed hand cream, and cotton gloves under rubber gloves for wet work",
+      "Getting worse, blisters, or swelling of the face or eyelids: see her GP. Swelling of the face, lips or throat, or difficulty breathing: call 999"
+    ],
+    "why": "<b>Why:</b> a sensitivity to acrylates does not go away. Avoidance is the treatment, and it has to include sources the client does not think of."
+  },
+  "doctor": "Refer her to her GP soon for every suspicion; her GP may refer her to dermatology for [[allergy patch tests]]. Refer her to her GP the same day (or NHS 111, NHS 24 in Scotland, if she cannot be seen that day) if there is: pus, local warmth or spreading redness, swollen eyelids, or open, painful blisters. Swelling of the face, lips or throat, or difficulty breathing: call 999. A nail that is coming away or thickening on several fingers.",
+  "series": {
+    "cards": [
+      [
+        "Follow-up",
+        "A short visit after 2 weeks to see that the skin has calmed down. Do not bring back acrylate services without an answer from a dermatologist."
+      ],
+      [
+        "Records you must keep",
+        "Date, signs and where they are, photos, list of products, removal, referral, and the mark on the file."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> this is the case where records protect you most: they show that you spotted it, stopped and referred her."
+  },
+  "tip": "Every few months, ask each regular gel client whether she has any itching on her fingers or eyelids. Clients do not mention it on their own, and in the early stage the itching is slight. A ten-second question can stop it before it becomes a lifelong reaction.",
+  "glossary": [
+    [
+      "contact allergy",
+      "An immune system reaction to a substance that touched the skin: itching, redness, swelling, cracks or blisters. It develops after months of exposure and stays for life."
+    ],
+    [
+      "acrylates",
+      "Acrylates and methacrylates: the family of substances that gel, builder gel, acrylic and polygel are made from. Once cured they are relatively safe. While they are still liquid they can cause allergy."
+    ],
+    [
+      "allergy patch tests",
+      "A test done by a dermatologist: patches with different substances are stuck on the back for a few days, to find out exactly which substance causes the allergy."
+    ],
+    [
+      "HEMA",
+      "One of the most common monomers in gel. Most people who have developed an allergy to gel have been found to be sensitive to it."
+    ],
+    [
+      "nitrile gloves",
+      "Disposable gloves made of synthetic rubber. They stand up to nail products better than latex and do not cause latex allergy."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury next to the nail more easily leaves a dark mark."
+    ],
+    [
+      "PIH",
+      "A dark mark left after an injury, a burn or irritation of the skin. Common on darker skin and can last for months."
+    ],
+    [
+      "nail fold",
+      "The skin that surrounds the base of the nail and its sides. Together with the cuticle it seals the root of the nail against water and bacteria."
+    ]
+  ],
+  "sources": [
+    "Review on gel polish safety: damage to the plate, allergy to HEMA, under-curing and lamps (PMC13217139)",
+    "Systematic review of skin disease from nail products and how common HEMA is in products (PMC12539760)",
+    "Guidance from the French labour ministry (DREETS Grand Est): reducing methacrylates, nitrile gloves and extraction",
+    "Health and Safety Authority (Ireland): safety at the nail station, dust, vapours, gloves and blood-borne viruses",
+    "General professional knowledge of nail technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "mistakes": [
+    [
+      "Switching to another brand and carrying on",
+      "Stop all acrylates until there is a dermatology result."
+    ],
+    [
+      "Removing with an e-file to finish quickly",
+      "Soaking only, with an oil barrier."
+    ],
+    [
+      "Not connecting a rash on the eyelids with gel",
+      "Ask about the eyelids, face and neck."
+    ],
+    [
+      "Not marking the file",
+      "A clear mark: no gel, acrylic or glue."
+    ],
+    [
+      "Ignoring itching on your own fingers",
+      "Stop working with acrylates and see your GP."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"What I can see may be a reaction to the substances in the gel. It is not a diagnosis, but I do not want to expose you to them any more.\""
+    ],
+    [
+      "During",
+      "\"I am taking it off by gentle soaking, with almost no filing, and protecting your skin with oil.\""
+    ],
+    [
+      "After",
+      "\"It is worth seeing your GP, who can refer you to a skin specialist for testing. Here is the list of products used on you. And tell your dentist too.\""
+    ]
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "reviewed": null
+}

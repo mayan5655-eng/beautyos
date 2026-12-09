@@ -1,0 +1,300 @@
+{
+  "id": "19-22-lifting-troubleshooting",
+  "chapter": 19,
+  "chapterTitle": "Gel, extensions, acrylic and removal",
+  "number": "19.22",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Troubleshooting lifting",
+  "subtitle": "When gel, builder gel or acrylic lifts again and again: first check your own preparation, curing and application, and only then the client. And before anything else, rule out allergy and a lifted nail.",
+  "tags": [
+    "Depth: checking and recoating",
+    "60–75 minutes",
+    "All skin types",
+    "Once, with follow-up"
+  ],
+  "purpose": "To find the cause of repeated lifting and put it right, without sealing over a gap and without missing an allergy or a problem with the nail.",
+  "glance": [
+    [
+      "Time",
+      "60–75 minutes"
+    ],
+    [
+      "Depth",
+      "Checking and recoating"
+    ],
+    [
+      "Skin types",
+      "All, darker skin in the stricter column"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "After a conversation, with good ventilation"
+    ],
+    [
+      "Frequency",
+      "Once, with follow-up"
+    ],
+    [
+      "Level",
+      "Experienced"
+    ]
+  ],
+  "what": {
+    "text": "[[lifting]] is the coating coming away from the plate. In most cases the cause is in the preparation (oil, moisture or dead skin on the plate), the application (product on the cuticle, a thick coat) or the curing (a lamp that does not match). But lifting can also be a sign of allergy or of [[onycholysis]]. So you check in a fixed order.",
+    "why": "<b>Why it works:</b> if you blame the client, you keep making the same mistake. If you miss an allergy, you keep exposing her. A fixed order of checks catches both problems."
+  },
+  "suits": [
+    "A client whose coating lifts within days, at several visits in a row",
+    "Lifting that keeps coming back on the same fingers or in the same place",
+    "A technician who is getting lifting on several clients"
+  ],
+  "contra": {
+    "items": [
+      "A known allergy to gel or acrylic, or a reaction in the past (itching, swelling, cracks or blisters around the nail or on the eyelids): no coating. Regular polish or nail care only, and continue following 19.20",
+      "Inflammation of the [[nail fold]] (red, hot, swollen, painful, perhaps pus): do not treat the finger, and refer her to her GP the same day (see 18.21)",
+      "A thick, yellow, green or crumbling nail: no coating, and refer her (see 18.19 and 18.20)",
+      "A cut, open wound or bleeding crack on the finger: do not work on the finger until it has closed",
+      "A white, opaque area spreading under the coating, or a nail coming away from its bed: no recoating (see 18.18)"
+    ],
+    "why": "<b>Why:</b> coating over a lifted nail makes it worse, and the area that has come away does not stick down again. Coating over an allergy makes the allergy worse.",
+    "adapt": [
+      "Itching, redness or swelling around the nails that appears together with the lifting: stop and move on to 19.20",
+      "Wet work all day: a short reinforcement instead of length, and gloves (see 18.15)",
+      "Darker skin ([[Fitzpatrick scale]] IV–VI): a scratch or a heat burn in the fold can leave a dark mark ([[PIH]]). Work in the stricter column",
+      "Pregnancy and breastfeeding: only after a conversation. Extraction running and good ventilation, and check that the smell does not bother her. If she has nausea, switch to regular polish or postpone"
+    ]
+  },
+  "adjust": {
+    "intro": "The fix includes removal and recoating. Before anything else, decide which group the client belongs to by the [[Fitzpatrick scale]], the form and what you see under the coating. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "A thin or soft nail, dry or cracked skin around the nail, a history of eczema, darker skin (Fitzpatrick IV–VI), a client new to enhancements, pregnancy and breastfeeding.",
+      "m": "A nail of normal thickness, fair to medium skin (Fitzpatrick II–III), no previous reaction.",
+      "r": "A strong nail in a regular client who has had enhancements with no reaction and no lifting."
+    },
+    "rows": [
+      [
+        "Removal",
+        "Soaking only",
+        "Soaking, or an e-file down to the base",
+        "Soaking, or an e-file down to the base"
+      ],
+      [
+        "Preparing the plate",
+        "A soft buffer, one pass, removing dead skin",
+        "A buffer, removing dead skin",
+        "A buffer, removing dead skin"
+      ],
+      [
+        "Thickness of coats",
+        "Very thin",
+        "Thin",
+        "Thin"
+      ],
+      [
+        "Gap from the skin",
+        "A wide clean gap",
+        "A thin clean gap",
+        "A thin clean gap"
+      ],
+      [
+        "Length",
+        "Short",
+        "Shorter than usual",
+        "As needed"
+      ],
+      [
+        "Follow-up",
+        "After a week",
+        "After 2 weeks",
+        "At the next visit"
+      ]
+    ],
+    "why": "<b>Why:</b> every removal and recoat adds strain on the plate. A short length reduces the lever on the base and helps you check whether the cause is mechanical. On darker skin a scratch in the fold leaves a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the visit",
+        "Open the records of the last few visits: system, lamp, which nails lifted and when."
+      ],
+      [
+        "Before the client",
+        "A lamp that has been checked (19.19), products from the same system, strong light."
+      ]
+    ],
+    "why": "<b>Why:</b> without records, every lifting looks like a one-off. With records, you see a pattern."
+  },
+  "equipment": [
+    "Acetone, pads and foil for removal",
+    "A torch or strong lamp, a magnifier",
+    "A single-use file and buffer, a cuticle pusher, an orange stick",
+    "Nail plate cleanser and lint-free pads",
+    "Products from the same system and a matching [[curing lamp]]",
+    "[[nitrile gloves]], extraction",
+    "A check sheet and records"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask her to rest her hands on the towel, backs of the hands up, and check every finger in strong light: the colour of the plate, thickness, the [[nail fold]], wounds, and dry or cracked skin on the fingertips. Ask: when the lifting starts, on which fingers, what she does with her hands, and whether there is itching or redness around the nails.",
+      "why": "<b>Why:</b> the nail form asks about any previous reaction to gel. Itching or cracks on the fingertips and on the eyelids are sometimes the first sign of allergy, and the client does not always connect them with her nails.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "There has been a previous reaction to gel or acrylic, a red, swollen fold, or a thick, crumbling nail: do not go on."
+    },
+    {
+      "title": "A lifting map",
+      "text": "Look at every nail in strong light, from the side and from above, and mark on the sheet where the lifting starts: next to the cuticle, at the sides, or from the tip.",
+      "why": "<b>Why:</b> the place hints at the cause. Next to the cuticle: dead skin or product on the skin. At the sides: product that touched the side walls. From the tip: a tip that was not sealed, or knocks.",
+      "check": "For every nail, the starting point is marked."
+    },
+    {
+      "title": "Ruling out allergy and a problem with the nail",
+      "text": "Remove the coating from the nails that have lifted: gel polish by soaking (19.2), builder gel with an e-file down to the base (19.3), acrylic following 19.10. Look at the plate and the skin: a white, opaque area with a sharp edge, a green or yellow colour, red and itchy skin around it.",
+      "why": "<b>Why:</b> lifting with itching is a known sign of allergy to acrylates. A white area with a sharp edge is a nail that has come away from its bed. In both cases better technique will not help.",
+      "check": "The plate is pink and even, and the skin is calm.",
+      "stop": "Itching or redness: move on to 19.20. A white or green area: no coating, and move on to 18.18 or 18.20."
+    },
+    {
+      "title": "Checking the preparation",
+      "text": "On a clean nail, push back the cuticle and look through the magnifier: is there clear dead skin left stuck to the base and the sides. Take the shine off with a soft buffer and wipe with cleanser. Ask the client whether she touched her face or hair after the wipe.",
+      "why": "<b>Why:</b> clear dead skin is almost invisible to the eye, and the coating sticks to it and not to the plate. Oil from the skin on the plate does the same.",
+      "check": "The base and the sides are completely free of dead skin."
+    },
+    {
+      "title": "Checking the application",
+      "text": "Coat one nail while you watch yourself: is the brush overloaded, is there a clean gap from the skin and the sides, is the coat thin, is the tip sealed.",
+      "why": "<b>Why:</b> product that touches the skin comes away when the skin moves and pulls the coat with it. A thick coat shrinks as it cures and pulls away from the base.",
+      "check": "A clean gap, a thin coat, a sealed tip."
+    },
+    {
+      "title": "Checking the curing",
+      "text": "Check that the lamp matches the system and was checked this month (19.19). Watch how the client places her hand: flat, fingers in the centre, thumbs separately, facing the lamp. Cure following the manufacturer's instructions.",
+      "why": "<b>Why:</b> gel that has not cured right through sticks less well and lifts, and it also raises the risk of allergy.",
+      "check": "Every coat is hard after the manufacturer's time.",
+      "stop": "The coat is soft: do not go on with this lamp."
+    },
+    {
+      "title": "Recoating and follow-up",
+      "text": "Coat the nails according to what you found, at a short length. Write down what you changed. Book a short follow-up visit to see whether the lifting has come back.",
+      "why": "<b>Why:</b> one change at a time lets you know what helped. If you change everything at once and do not come back to check, you learn nothing.",
+      "check": "There is a record of the change and a follow-up appointment."
+    }
+  ],
+  "after": {
+    "items": [
+      "Gloves for washing up and cleaning",
+      "Do not peel or glue anything at home",
+      "Take a photo and send it, with the date, if anything starts to lift",
+      "Itching or redness around the nails: contact you straight away"
+    ],
+    "why": "<b>Why:</b> a dated photo shows when and where the lifting starts, and that is the information usually missing."
+  },
+  "doctor": "Refer her to her GP if you see: a red, hot, swollen and painful nail fold (the same day, or NHS 111, NHS 24 in Scotland, if she cannot be seen that day). A thick, yellow, green or crumbling nail. Itching, cracks or blisters on the fingertips or the eyelids after gel or acrylic (her GP can refer her to a dermatologist for [[allergy patch tests]]). A new dark band in the nail.",
+  "series": {
+    "cards": [
+      [
+        "Follow-up",
+        "A short visit after 1 or 2 weeks, then back to routine."
+      ],
+      [
+        "Records you must keep",
+        "The lifting map, what each check found, what was changed, and the result at follow-up."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> if the same problem appears in several clients, the records will show that the cause is at the station: the lamp, a product or a habit."
+  },
+  "tip": "If several different clients get lifting in the same week, do not look for the answer in the clients. Check the lamp first, the date the bottle was opened, and the nail plate cleanser. Something at the station has changed.",
+  "glossary": [
+    [
+      "lifting",
+      "When gel or acrylic comes away from the natural nail, usually near the base or at the sides. Water and dirt get into the gap."
+    ],
+    [
+      "onycholysis",
+      "The plate comes away from the skin underneath it and looks white and opaque. The part that has lifted does not stick down again, it has to grow out."
+    ],
+    [
+      "curing lamp",
+      "A lamp that hardens gel with light. Every gel system is made for a particular lamp, and a lamp that does not match leaves the gel soft inside."
+    ],
+    [
+      "under-curing",
+      "A layer of gel that has not hardened right through, because it is too thick, the lamp does not match the gel or the time was too short. Liquid monomer is left in it, which irritates the skin and raises the risk of allergy."
+    ],
+    [
+      "cuticle",
+      "A thin layer of dead skin that sticks to the base of the plate. You push it back and remove only what is already dead and detached. Live skin is never cut."
+    ],
+    [
+      "nitrile gloves",
+      "Disposable gloves made of synthetic rubber. They stand up to nail products better than latex and do not cause latex allergy."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury next to the nail more easily leaves a dark mark."
+    ],
+    [
+      "PIH",
+      "A dark mark left after an injury, a burn or irritation of the skin. Common on darker skin and can last for months."
+    ],
+    [
+      "allergy patch tests",
+      "A test done by a dermatologist: patches with different substances are stuck on the back for a few days, to find out exactly which substance causes the allergy."
+    ],
+    [
+      "nail fold",
+      "The skin that surrounds the base of the nail and its sides. Together with the cuticle it seals the root of the nail against water and bacteria."
+    ]
+  ],
+  "sources": [
+    "Review on gel polish safety: damage to the plate, allergy to HEMA, under-curing and lamps (PMC13217139)",
+    "Systematic review of skin disease from nail products and how common HEMA is in products (PMC12539760)",
+    "DermNet: a nail lifting from its bed (onycholysis)",
+    "Gel and acrylic manufacturers' guidance on use and removal (background research, no wording copied): a matching lamp, soaking, no peeling",
+    "General professional knowledge of nail technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "mistakes": [
+    [
+      "Blaming the client straight away",
+      "Check preparation, application and curing first."
+    ],
+    [
+      "Filling over lifting",
+      "Remove and recoat."
+    ],
+    [
+      "Missing itching around the nail",
+      "Ask and check, and move on to 19.20 if it is there."
+    ],
+    [
+      "Changing everything at once",
+      "One change, and record it."
+    ],
+    [
+      "Skipping the lamp check",
+      "A lamp checked this month, following 19.19."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I want to understand why this is lifting. I am checking what I do first, and then we will talk about what happens at home.\""
+    ],
+    [
+      "During",
+      "\"Under the gel everything looks fine. Now I am checking the preparation closely.\""
+    ],
+    [
+      "After",
+      "\"I have changed the preparation at the base. If anything lifts, take a photo and send it to me with the date.\""
+    ]
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "reviewed": null
+}

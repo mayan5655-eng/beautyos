@@ -41,7 +41,7 @@
     ]
   ],
   "what": {
-    "text": "Press-on nails are a ready-made set of [[tip]]s in the shape and colour she wants. You stick them on the natural nail with double-sided adhesive tabs or with glue. Tabs hold for a short time and come off easily. Glue holds for longer, but is harder to remove and can cause allergy.",
+    "text": "Press-on nails are a ready-made set of [[nail tip]]s in the shape and colour she wants. You stick them on the natural nail with double-sided adhesive tabs or with glue. Tabs hold for a short time and come off easily. Glue holds for longer, but is harder to remove and can cause allergy.",
     "why": "<b>Why it works:</b> for an event of a day or a weekend, a tab is enough and needs no solvent to remove. [[cyanoacrylate adhesive]] is an acrylate, and a client who is sensitive to acrylates can react to it too."
   },
   "suits": [
@@ -203,7 +203,7 @@
     ],
     [
       "cyanoacrylate adhesive",
-      "Superglue that hardens on contact with moisture, found in some press-on nail kits. It also belongs to the acrylate family and can cause allergy."
+      "A superglue that hardens on contact with moisture, used in some glue-on nail systems. It also belongs to the acrylate family and can cause allergy."
     ],
     [
       "acrylates",

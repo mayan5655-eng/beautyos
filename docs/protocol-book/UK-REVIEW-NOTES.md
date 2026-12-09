@@ -794,3 +794,86 @@ HEBREW: 19.2 contra says acetone allergy means "remove by gentle hand filing onl
 HEBREW: 19.8 suits a "professional technician with acrylic training" while the guide's fixed term is beauty therapist; translated as "A beauty therapist trained in acrylic".
 HEBREW: 18.25 adjust table says regular polish is allowed in the standard and less strict columns, while the stricter column and mistakes say "only if the medical team has not said otherwise". Consistent in spirit; the condition is stated only in the stricter column and the mistakes.
 HEBREW: the 18.25 glance gives pregnancy "Fine, fragrance-free products", but the stricter group includes pregnancy and breastfeeding. Kept as written.
+
+## Batch 37 (19.12 to 19.23)
+
+Files written to docs/protocol-book/protocols-en/ (all uk_scope "ok", no UK prerequisites paragraph needed):
+19-12-soft-gel-full-cover-tips, 19-13-press-on-event-nails, 19-14-silk-fibre-crack-repair, 19-15-french-ombre-gel,
+19-16-nail-art-paint-foil-chrome, 19-17-nail-rehab-after-enhancements, 19-18-hema-aware-gel-service,
+19-19-curing-lamp-audit, 19-20-suspected-acrylate-allergy, 19-21-technician-self-protection,
+19-22-lifting-troubleshooting, 19-23-efile-bit-disinfection.
+validate_en.py: 12 files, 0 problems. Nothing left out of the UK edition.
+
+### New glossary labels
+- silk or fibre wrap (19.14). Body term [[silk]].
+- foil (19.16)
+- chrome powder (19.16)
+- HEMA (19.18, 19.20). Same definition in both.
+- Reused labels from 18.x/19.x/17.x/04.x with the same English: nail tip (aligned with 19.07/19.08), cyanoacrylate adhesive
+  (aligned with 19.07; 17.06 uses the same label with a lash-adhesive definition), local extraction (aligned with 19.08),
+  contact allergy (label from 04.37, new nail-specific definition in 19.20/19.21), high-level disinfection (19.23 has a
+  shorter Hebrew definition, so it omits "such as nippers and scissors"), safety data sheet (SDS) (17.16), sterilisation,
+  e-file bit, nail plate, nail fold, cuticle, onycholysis, lifting, curing lamp, under-curing, sticky layer, monomer,
+  acrylates, nitrile gloves, Fitzpatrick scale, PIH, allergy patch tests.
+- Level: the Hebrew "advanced" = Advanced, "professional" = Experienced, "beginners" = Beginner (as in earlier batches).
+
+### Referral and emergency wording
+- Every "refer to a doctor" became "her GP", with "NHS 111, NHS 24 in Scotland" for same-day cases, and "her GP can refer
+  her to a dermatologist for allergy patch tests", matching 19.1.
+- 19.20: referral is her GP, who may refer her to dermatology for patch testing (subtitle, rows, steps, doctor box, say).
+  Swelling of the face, lips or throat, or difficulty breathing: call 999 (added to step 1 stop, aftercare and doctor box).
+  The Hebrew lists swollen face, eyelids or lips only as "same day"; swollen eyelids stay as same-day GP/NHS 111.
+  Reviewer: confirm this split.
+- 19.21: the Hebrew "occupational doctor" became "an occupational health service".
+
+### Minors (19.13, 19.16)
+- Under 16: added "written parental consent ... and a parent present", following the guide's under-16 rule and 18.7.
+  The book's own policy (no glued nails or gel under 16) is kept as written and called this book's policy.
+
+### Items for the reviewer to verify against GB rules or evidence
+- 19.13, 19.14, 19.20: the Hebrew says cyanoacrylate "is an acrylate" and that people sensitive to (meth)acrylates "can
+  react to it too", and that the adhesive on some press-on tabs contains acrylate. Kept. Cross-reaction between
+  cyanoacrylates and (meth)acrylates is debated; please check the wording.
+- 19.17: "six months of gel use changed the make-up of the plate" (from a review). Kept; check the citation.
+- 19.18: "HEMA appeared in more than half of hundreds of gel products, and almost everyone diagnosed reacted to it". Kept;
+  check against PMC12539760. No UK limit for HEMA, di-HEMA TMHDC or TPO was added. GB cosmetics rules on HEMA/di-HEMA
+  TMHDC ("professional use only" labelling) and on TPO are NOT mentioned in the Hebrew and were not added; the reviewer
+  may want a UK note.
+- 19.18 tip: "do not advertise hypoallergenic gel". In the UK, advertising claims fall under the ASA/CAP code; the Hebrew
+  does not name any rule. Not added.
+- 19.19: "cases of skin cancer linked to curing lamps have only rarely been reported, most studies found a low risk". Kept.
+- 19.21: COSHH not added. The Hebrew never talks about a workplace chemical risk assessment or an employer's duty, so per
+  instructions it is flagged here only. A UK reviewer may want: COSHH risk assessment, safety data sheets on file, LEV
+  (local exhaust ventilation) examination, RPE fit testing for the "combined gas and particle mask" (the Hebrew follows
+  INRS and names no filter class; none was invented), and RIDDOR reporting of occupational dermatitis/asthma.
+- 19.21: "hepatitis B and C can pass in nail services through blood" cites the Irish HSA. Kept with the attribution.
+- 19.21 doctor box: no timing is given for blood exposure in the Hebrew; a UK reviewer may want "the same day, or A&E"
+  (needlestick guidance). Not added.
+- 19.23: every "according to the specification" (the Israeli Ministry of Health uniform specification) became "the hygiene specification this
+  book follows (1.16)", as in 18.x. Statements that come from that specification and need a GB check: porous items
+  single-use; a sterilisation pouch older than a month no longer counts as sterile; a sterile pack is opened in front of the
+  client; the sterilisation log is compulsory; equipment that is not immersed is wiped and disinfected. "Contact time
+  and strength following the manufacturer and the regulations" became "the manufacturer and the rules where you work".
+- 19.23 "do not use chlorine bleach on metal bits": the Hebrew "chlorine" translated as chlorine bleach.
+
+### Israeli sources (kept, marked Israel)
+- Business Licensing Regulations (proper sanitary conditions ...) (Israel, 1992): 19.12, 19.23.
+- Ministry of Health uniform specification for item 1.4a (Israel ...): 19.19, 19.23.
+- California Board of Barbering and Cosmetology source in 19.23 keeps the Hebrew's "(for comparison, not law in Israel)".
+- New source translations: Spanish National Institute for Safety and Health at Work (INSST); Italian safety guidance for
+  the beauty sector (PuntoSicuro/INAIL); Guidance from the French labour ministry (DREETS Grand Est); Survey of air
+  quality in nail salons in Boston (PMC4008780).
+
+### Hebrew contradictions and unclear source
+HEBREW: 19.17 tip says "most clients do not leave gel because of the nail, but because their hands feel uncared for", which
+reads backwards in context. Translated as the evident meaning: clients who go back to gel early do so because their hands
+do not look cared for.
+HEBREW: 19.22 the stricter column says "removal: soaking only", but step 3 removes builder gel with an e-file down to the
+base (19.3) for every client. Builder gel usually does not soak off. Translated as written; the Hebrew needs one rule.
+- Note only: 19.15 lists "under-curing" in its glossary with no [[term]] in the body. Kept to preserve shape.
+
+### Other choices
+- The Hebrew "device" is always "e-file"; "drill" not used.
+- The Hebrew "building" (enhancements) translated as "enhancements" or "extensions" by context.
+- 19.16 chrome step: the Hebrew "top coat with no sticky layer" = "a no-wipe top coat (one with no sticky layer)".
+- Glossary entries identical in Hebrew to earlier files were copied verbatim from the earlier English file.

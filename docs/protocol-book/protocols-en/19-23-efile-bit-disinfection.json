@@ -1,0 +1,276 @@
+{
+  "id": "19-23-efile-bit-disinfection",
+  "chapter": 19,
+  "chapterTitle": "Gel, extensions, acrylic and removal",
+  "number": "19.23",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Disinfecting e-file bits",
+  "subtitle": "Every [[e-file bit]] is a tool like any other: you clean it, then disinfect or sterilise it according to what it touched. A bit with blood on it goes for [[sterilisation]] or in the bin, and sanding bands go in the bin.",
+  "tags": [
+    "Depth: tool care",
+    "10 minutes of work, plus soaking time following the manufacturer",
+    "All skin types",
+    "After every client"
+  ],
+  "purpose": "To stop fungi, bacteria and blood-borne viruses passing from client to client on e-file bits.",
+  "glance": [
+    [
+      "Time",
+      "10 minutes of work, plus soaking time following the manufacturer"
+    ],
+    [
+      "Depth",
+      "Tool care"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed"
+    ],
+    [
+      "Frequency",
+      "After every client"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "what": {
+    "text": "A bit spins right against the nail and the skin, and dust, skin and sometimes blood are left in its grooves. Under the hygiene specification this book follows (1.16), a bit that touches the plate or the skin is a tool: first you clean off what has stuck to it, then you disinfect it to the level that suits the contact. A bit that has had blood on it is sterilised or thrown away.",
+    "why": "<b>Why it works:</b> disinfectant does not get under a layer of dust and skin. So without cleaning first, the disinfection does not work. And where there is blood, only sterilisation reliably kills viruses such as hepatitis B and C as well."
+  },
+  "suits": [
+    "Anyone who works with a manicure e-file",
+    "Manicure and pedicure with an e-file, gel removal, filing enhancements",
+    "A salon that wants one clear procedure for all its technicians"
+  ],
+  "contra": {
+    "items": [
+      "A bit that is broken, bent, worn or has clogged grooves that will not come clean: do not disinfect it again, throw it away",
+      "A bit that has had blood on it when you have no equipment to sterilise: do not use it again, throw it into the sharps bin",
+      "Sanding bands and porous heads: do not disinfect them, throw them away after every client"
+    ],
+    "why": "<b>Why:</b> a damaged bit wobbles and scratches, and its clogged grooves cannot be cleaned. Porous items soak up whatever they touched, and under the hygiene specification this book follows they are single-use.",
+    "adapt": [
+      "A client on blood thinners or with diabetes: a gentle bit only next to the skin, and be ready to sterilise if there was a spot of blood",
+      "Suspected fungus or a wart: separate bits for that finger, and sterilisation afterwards",
+      "Pregnancy and breastfeeding (the client's or yours): allowed. Gloves and ventilation when working with disinfectants"
+    ]
+  },
+  "adjust": {
+    "intro": "In this protocol the table is about the bit, not the skin: how much it touched, and what. The rule is the same for all skin types, whatever the [[Fitzpatrick scale]]. When in doubt about contact with blood, work in the stricter column.",
+    "who": {
+      "s": "A bit that has had blood on it, has broken the skin, or has worked next to a nail with suspected fungus, infection or a wart. And a client on blood thinners or with diabetes, whose skin easily becomes a wound on contact.",
+      "m": "A bit that touched the plate or unbroken skin around the nail.",
+      "r": "A bit that touched only gel or acrylic, with no contact with the plate or the skin."
+    },
+    "rows": [
+      [
+        "Cleaning",
+        "Brush, water and soap, deep cleaning of the grooves",
+        "Brush, water and soap",
+        "Brush, water and soap"
+      ],
+      [
+        "Level of treatment",
+        "[[sterilisation]] or throwing away",
+        "[[high-level disinfection]]",
+        "Disinfection following the hygiene specification, according to the contact"
+      ],
+      [
+        "Packing",
+        "A sterilisation pouch with a date and an indicator",
+        "A closed, disinfected container",
+        "A closed, disinfected container"
+      ],
+      [
+        "Sanding bands",
+        "In the bin straight away",
+        "In the bin straight away",
+        "In the bin straight away"
+      ],
+      [
+        "Records",
+        "In the sterilisation log",
+        "In the disinfection log",
+        "In the disinfection log"
+      ]
+    ],
+    "why": "<b>Why:</b> under the hygiene specification this book follows, tools that touch skin that may not be intact without penetrating it go through high-level disinfection, and any tool that has penetrated the skin or had blood on it is sterilised. Whenever in doubt, sterilisation is better."
+  },
+  "prep": {
+    "cards": [
+      [
+        "At the start of the day",
+        "Clean, disinfected bits in a closed container, a container marked \"used\" with a lid, fresh disinfectant solution following the manufacturer."
+      ],
+      [
+        "After every client",
+        "All the bits that were used into the used container, sanding bands in the bin."
+      ]
+    ],
+    "why": "<b>Why:</b> a separate, marked container stops a used bit going back to the station by mistake."
+  },
+  "equipment": [
+    "A brush kept for cleaning bits",
+    "Soap or a cleaning product, water",
+    "An ultrasonic cleaner following the manufacturer, if you have one",
+    "A disinfectant solution suitable for metal tools, following the manufacturer",
+    "A closed container for clean bits, and a marked container for used bits",
+    "Sterilisation pouches with a sterilisation indicator, and a steriliser if you have one",
+    "Disposable paper for drying, heavy-duty [[nitrile gloves]] for cleaning",
+    "A disinfection and sterilisation log"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "For every client: she fills in the {{form:general}} and the {{form:nails}} and signs the {{form:treatment-consent}}. Before you start, check for a wound, infection, suspected fungus or a wart, so you know in advance which bits will need sterilising.",
+      "why": "<b>Why:</b> the forms tell you in advance where there is a wound, infection, fungus, a wart, diabetes or blood thinners, and which bits will go for sterilisation.",
+      "check": "The forms are complete, and you know in advance which bits will go for sterilisation."
+    },
+    {
+      "title": "Sorting after the client",
+      "text": "At the end of the treatment, wearing gloves, take the bit out of the e-file and decide: did it have blood on it or break the skin? Into the sterilisation pouch or the bin. Did it touch the plate or the skin? Into the used container for disinfection. Did it touch only product? Into the used container. A sanding band goes in the bin.",
+      "why": "<b>Why:</b> the decision is made now, while you remember what happened. Three clients later, nobody remembers which bit touched blood.",
+      "check": "Every bit has somewhere to go, and no used bit is left on the table."
+    },
+    {
+      "title": "Cleaning",
+      "text": "In heavy-duty gloves. Soak the bits in water with a cleaning product if residue needs softening. Brush each bit with the brush kept for it in the direction of the grooves, turning it between your fingers to reach every side, and rinse under running water. An ultrasonic cleaner following the manufacturer, if you have one.",
+      "why": "<b>Why:</b> under the hygiene specification, cleaning always comes before disinfection or sterilisation. Dust and skin in the grooves shield the germs from the disinfectant.",
+      "check": "Under the magnifier the grooves are clean, with no dust and no gel residue.",
+      "stop": "Residue that will not come off: clean again. A bit that will not come clean at all: in the bin."
+    },
+    {
+      "title": "Drying",
+      "text": "Wipe each bit with lint-free disposable paper, or dry it in a drying cabinet. Do not leave it to dry in the open air.",
+      "why": "<b>Why:</b> the hygiene specification calls for drying with disposable paper or in a cabinet. Water left on the bit dilutes the disinfectant, and a wet bit in the air collects dust.",
+      "check": "The bits are completely dry."
+    },
+    {
+      "title": "Disinfection",
+      "text": "Immerse the bits completely in a disinfectant solution suitable for metal tools, following the manufacturer, in a container with a lid. Contact time and strength of the solution follow the manufacturer and the rules where you work. Do not use chlorine bleach on metal bits, because it causes rust. Then rinse if the manufacturer says so, and dry.",
+      "why": "<b>Why:</b> a bit that is not fully immersed is not fully disinfected. A shorter time than needed is not enough to kill what is left.",
+      "check": "The bits are completely immersed, and the time is measured.",
+      "stop": "The solution is cloudy or older than the manufacturer allows: change it before you immerse anything."
+    },
+    {
+      "title": "Sterilising a bit with blood on it",
+      "text": "A bit that has had blood on it, once cleaned and dried, goes into a sterilisation pouch. Write the date, seal it and sterilise it in the steriliser following the instructions. After sterilising, check that the sterilisation indicator on the pouch has changed colour.",
+      "why": "<b>Why:</b> under the hygiene specification this book follows, a pouch whose indicator has not changed colour counts as not sterile, and a pouch more than a month old no longer counts as sterile.",
+      "check": "The indicator has changed colour, and the date is written.",
+      "stop": "No steriliser: the bit goes into the sharps bin."
+    },
+    {
+      "title": "Storage",
+      "text": "Disinfected, dry bits into a closed, clean container. Sterilised pouches in a closed drawer. Open the sterilised pouch in front of the client and show her the date.",
+      "why": "<b>Why:</b> under the hygiene specification, a sterile pack is opened in front of the client, with the date where she can see it. It is also part of her trust in you.",
+      "check": "No clean bit is lying uncovered on the table."
+    },
+    {
+      "title": "The e-file body and the log",
+      "text": "Wipe the handpiece and the cable with a disinfectant wipe at the end of every client. Write in the log: date, which bits were disinfected or sterilised, and who did it.",
+      "why": "<b>Why:</b> under the hygiene specification, equipment that is not immersed is wiped and disinfected. The log is the proof that the procedure was done.",
+      "check": "The log is up to date for today."
+    }
+  ],
+  "after": {
+    "items": [
+      "For the client: if redness, warmth or pain appears next to the nail in the next two days, contact you",
+      "For you: change the disinfectant solution following the manufacturer, and check the steriliser following its instructions"
+    ],
+    "why": "<b>Why:</b> inflammation after a manicure sometimes appears only after a day or two. A complaint like that is also a sign to check the procedure."
+  },
+  "doctor": "Refer her to her GP if, after an e-file treatment, she has: a red, hot, swollen and painful nail fold, or pus (the same day, or NHS 111, NHS 24 in Scotland, if she cannot be seen that day). A wound that has not closed within a few days. And for you: a cut or puncture from a tool with a client's blood on it, or blood that gets into the eye: see a doctor the same day.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "After every client. Disinfectant solution following the manufacturer, the steriliser following its instructions and the hygiene specification."
+      ],
+      [
+        "Records you must keep",
+        "A disinfection and sterilisation log: date, tools, method, who did it, and the indicator result."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> the hygiene specification this book follows makes the sterilisation log compulsory. At an inspection or after a complaint, it is what shows you did the work."
+  },
+  "tip": "Buy enough bits for three or four clients in a row. When you have enough bits, there is no pressure to cut the disinfection time short so a bit is ready for the next client.",
+  "glossary": [
+    [
+      "e-file bit",
+      "The changeable head of the e-file. Each task has its own bit, chosen by its shape, material and grit."
+    ],
+    [
+      "high-level disinfection",
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it. Always clean the tool before you disinfect it."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria, viruses and spores, in an autoclave or a dry heat oven. Required for every tool that has penetrated the skin or had blood on it."
+    ],
+    [
+      "nitrile gloves",
+      "Disposable gloves made of synthetic rubber. They stand up to nail products better than latex and do not cause latex allergy."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury next to the nail more easily leaves a dark mark."
+    ]
+  ],
+  "sources": [
+    "Ministry of Health uniform specification for item 1.4a (Israel; non-medical body treatments, manicure and pedicure): hygiene, disinfection and sterilisation",
+    "Business Licensing Regulations (proper sanitary conditions for non-medical businesses treating the human body) (Israel, 1992)",
+    "Health and Safety Authority (Ireland): safety at the nail station, dust, vapours, gloves and blood-borne viruses",
+    "California Board of Barbering and Cosmetology: MMA ban and single-use items (for comparison, not law in Israel)",
+    "General professional knowledge of nail technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "mistakes": [
+    [
+      "Putting a dusty bit straight into disinfectant",
+      "Brush, water and soap first."
+    ],
+    [
+      "Disinfecting a sanding band",
+      "A sanding band goes in the bin after every client."
+    ],
+    [
+      "Leaving a bit to dry in the air",
+      "Disposable paper or a drying cabinet."
+    ],
+    [
+      "A bit with blood on it into ordinary disinfection",
+      "Sterilisation or the bin."
+    ],
+    [
+      "Forgetting the e-file handpiece",
+      "A disinfectant wipe after every client."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"My bits are disinfected after every client, and this pouch is sterilised. Can you see the date?\""
+    ],
+    [
+      "During",
+      "\"This sanding band is new, and it gets thrown away at the end.\""
+    ],
+    [
+      "After",
+      "\"If tomorrow there is warmth or redness next to the nail, message me.\""
+    ]
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "reviewed": null
+}

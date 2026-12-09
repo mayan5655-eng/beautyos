@@ -81,3 +81,5 @@
 - HEBREW: 19.8 suits a "professional technician with acrylic training" while the guide's fixed term is beauty therapist; translated as "A beauty therapist trained in acrylic".
 - HEBREW: 18.25 adjust table says regular polish is allowed in the standard and less strict columns, while the stricter column and mistakes say "only if the medical team has not said otherwise". Consistent in spirit; the condition is stated only in the stricter column and the mistakes.
 - HEBREW: the 18.25 glance gives pregnancy "Fine, fragrance-free products", but the stricter group includes pregnancy and breastfeeding. Kept as written.
+- HEBREW: 19.17 tip says "most clients do not leave gel because of the nail, but because their hands feel uncared for", which
+- HEBREW: 19.22 the stricter column says "removal: soaking only", but step 3 removes builder gel with an e-file down to the

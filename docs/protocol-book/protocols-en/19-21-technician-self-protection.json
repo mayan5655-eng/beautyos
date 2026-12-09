@@ -1,0 +1,291 @@
+{
+  "id": "19-21-technician-self-protection",
+  "chapter": 19,
+  "chapterTitle": "Gel, extensions, acrylic and removal",
+  "number": "19.21",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Protecting yourself as a technician",
+  "subtitle": "The routine that protects you every working day: nitrile gloves changed in time, working without touching the product, extraction next to the hands, safety glasses when filing, and checking your own skin.",
+  "tags": [
+    "Depth: working routine",
+    "Every day",
+    "All skin types",
+    "With every client"
+  ],
+  "purpose": "To protect the technician's skin, lungs and eyes from nail products, dust and vapour over years of work.",
+  "glance": [
+    [
+      "Time",
+      "Every day"
+    ],
+    [
+      "Depth",
+      "Working routine"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, with ventilation and extra care"
+    ],
+    [
+      "Frequency",
+      "With every client"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "what": {
+    "text": "The technician is exposed to products more than any client: several clients a day, every day. [[contact allergy]] to acrylates is especially common in technicians, and dust from artificial nails is linked to asthma. Protection is built in layers: a less irritating product, extraction next to the hand, ventilation, and finally gloves and safety glasses.",
+    "why": "<b>Why it works:</b> gloves alone are not enough, and a surgical mask does not stop vapour or fine dust. What works is catching the product at its source, and not touching it at all."
+  },
+  "suits": [
+    "Every nail technician, from the first day",
+    "A technician starting to work with gel or acrylic",
+    "A technician with dry skin, or a history of eczema or asthma"
+  ],
+  "contra": {
+    "items": [
+      "A crack, cut or open wound on your fingers: cover it with a waterproof plaster under the glove, and do not work with acrylates if it cannot be covered",
+      "Itching, redness or cracks on your fingertips that do not go away: stop working with acrylates and move on to 19.20",
+      "The extraction is not working and there is no ventilation: no acrylic and no filing"
+    ],
+    "why": "<b>Why:</b> broken skin absorbs products and viruses faster. Early signs of allergy get worse with every further exposure.",
+    "adapt": [
+      "Asthma or a tendency to breathing allergies: local extraction for all filing, and no acrylic if there is no extraction",
+      "A history of eczema on the hands: thin cotton gloves under the nitrile for long jobs, and unperfumed hand cream in breaks and at the end of the day",
+      "Pregnancy and breastfeeding: you may work, with good local extraction and ventilation. It is worth choosing gel over acrylic and filing less. It is a good idea to talk about the exposure with your doctor or an occupational health service"
+    ]
+  },
+  "adjust": {
+    "intro": "In this protocol the table is about you, not the client. Your skin is the skin that is exposed every day. Decide which group you belong to by your skin, your breathing and your situation. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "A technician with eczema, dry and cracked skin, asthma or a tendency to allergy, early signs on the fingers, pregnancy and breastfeeding.",
+      "m": "A technician with normal skin and breathing who works with gel.",
+      "r": "A technician who works mainly on natural nails and with regular polish."
+    },
+    "rows": [
+      [
+        "Nitrile gloves",
+        "Every client, changed straight away on contact and halfway through a long job",
+        "Every client, changed straight away on contact",
+        "When working with products and when touching broken skin"
+      ],
+      [
+        "Local extraction",
+        "For every service",
+        "For every gel service and all filing",
+        "For filing"
+      ],
+      [
+        "Safety glasses",
+        "For all filing and removal",
+        "For all filing and removal",
+        "For filing with an e-file"
+      ],
+      [
+        "Mask",
+        "A combined gas and particle mask (following INRS) if the extraction is not enough",
+        "Extraction, not a surgical mask",
+        "Extraction"
+      ],
+      [
+        "Checking your skin",
+        "Every day",
+        "Every week",
+        "Every week"
+      ],
+      [
+        "Breaks",
+        "A short break between clients, stepping out into fresh air",
+        "A break between clients",
+        "A break between clients"
+      ]
+    ],
+    "why": "<b>Why:</b> dry, cracked skin lets products in faster, so you change gloves often. The French National Research and Safety Institute recommends a combined gas and particle mask when there is no extraction, and stresses that a surgical mask does not protect against vapour and dust. In pregnancy it is worth reducing exposure as far as possible."
+  },
+  "prep": {
+    "cards": [
+      [
+        "At the start of the day",
+        "The extraction working, a clean filter following the manufacturer, a window or ventilation open, a box of nitrile gloves in your size."
+      ],
+      [
+        "At the end of the day",
+        "Wash your hands, unperfumed hand cream, and check your fingertips in good light."
+      ]
+    ],
+    "why": "<b>Why:</b> a glove in the wrong size tears or limits movement, and then you take it off. A daily check catches an allergy while it is still small."
+  },
+  "equipment": [
+    "[[nitrile gloves]] in the right size",
+    "[[local extraction]] at the station and replacement filters",
+    "Safety glasses",
+    "A combined gas and particle mask, for situations where the extraction is not enough",
+    "Wrapped sticks and pads for cleaning up without contact",
+    "A bin with a lid",
+    "Unperfumed hand cream",
+    "An adjustable chair"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and preparation",
+      "text": "For every client: she fills in the {{form:general}} and the {{form:nails}} and signs the {{form:treatment-consent}}. Before she sits down, you switch on the extraction, wash your hands and put on nitrile gloves.",
+      "why": "<b>Why:</b> starting the same way with every client turns protection into a habit, not a decision.",
+      "check": "The extraction is working and the gloves are intact."
+    },
+    {
+      "title": "Working without contact",
+      "text": "Do not wipe the brush on your finger or on your glove, only on the neck of the bottle or on a pad. Do not touch a nail that has not been cured yet. Open one bottle at a time and close it straight away.",
+      "why": "<b>Why:</b> most allergies in technicians start on the fingertips of the hand that holds the brush. Small contact, a few times a day, is enough.",
+      "check": "At the end of the client there is no gel on the gloves.",
+      "stop": "Gel or liquid on the glove: change it straight away."
+    },
+    {
+      "title": "Changing and taking off gloves correctly",
+      "text": "Take hold of the first glove on the outside at the wrist and peel it off so it turns inside out. Hold it in the gloved hand. Slide a clean finger under the second glove from the inside, and peel it off over the first. Both into the bin, and wash your hands.",
+      "why": "<b>Why:</b> a glove pulled off by the fingertips smears the product on it onto your skin.",
+      "check": "The outside of the gloves has not touched your skin."
+    },
+    {
+      "title": "Extraction and ventilation",
+      "text": "The client's hands are always over the extraction while filing and working with liquid. Your head is not between her hand and the extraction. A window or general ventilation open. The filter is changed following the manufacturer.",
+      "why": "<b>Why:</b> the Spanish National Institute for Safety and Health at Work found that a technician who sits between the work and the extraction breathes in what the extraction was meant to catch. In the Boston survey, without ventilation the vapour and dust spread across the whole salon.",
+      "check": "The dust is drawn downwards and does not rise to your face."
+    },
+    {
+      "title": "Eyes and breathing",
+      "text": "Safety glasses for all filing, removal and work with acrylic, for you and for the client. Without enough extraction, a combined gas and particle mask instead of a surgical mask.",
+      "why": "<b>Why:</b> acrylic chips fly into the eyes, and acid primer burns them. A surgical mask was not made for vapour and fine dust.",
+      "check": "The glasses are on before the file moves."
+    },
+    {
+      "title": "Blood and wounds",
+      "text": "If the client bleeds: stop, press with gauze, cover. The tool goes for [[sterilisation]] or in the bin. Change your gloves. A wound on your finger: cover it with a waterproof plaster before the glove.",
+      "why": "<b>Why:</b> according to the Health and Safety Authority in Ireland, hepatitis B and C can be passed on in nail services through blood. The glove and the plaster are the barrier.",
+      "check": "No blood touches uncovered skin."
+    },
+    {
+      "title": "Body and posture",
+      "text": "A chair at a height where your elbows rest, your back supported, and the client's hand on a cushion at working height. A short break between clients: stand up, move your shoulders and wrists, and step out into fresh air.",
+      "why": "<b>Why:</b> working bent over and repeating the same movement causes pain in the shoulders, neck and wrists. A break also takes you out of the room air.",
+      "check": "You are sitting upright, and the client's hand is not pulling you forward."
+    },
+    {
+      "title": "Weekly check of your hands",
+      "text": "Once a week, and every day if you are in the stricter column: look in good light at your fingertips, the folds and the skin between the fingers. Look for redness, peeling, cracks and itching. Write it down.",
+      "why": "<b>Why:</b> in reviews, about a year passed on average between the first exposure and the signs. A regular check catches the stage at which you can still change your habits.",
+      "check": "There is a weekly record.",
+      "stop": "Signs that keep coming back or do not go away: stop working with acrylates and move on to 19.20."
+    }
+  ],
+  "after": {
+    "items": [
+      "For you, at the end of every day: wash your hands, unperfumed cream, and a quick check of your fingers",
+      "No eating or drinking at the station",
+      "Separate work clothes, washed often",
+      "For the client: a short explanation of why you work with gloves and extraction"
+    ],
+    "why": "<b>Why:</b> dust and product residue stay on clothes and surfaces. Eating at the station puts them in your mouth."
+  },
+  "doctor": "See your GP or an occupational health service if you have: itching, cracks or blisters on the fingertips that keep coming back (your GP can refer you to a dermatologist for [[allergy patch tests]]). Coughing, wheezing or a tight chest on working days that gets better on holiday. Headaches, dizziness or nausea at work that keep coming back. Exposure to blood through a wound or in the eye.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every day, with every client. A hand check every week."
+      ],
+      [
+        "Records you must keep",
+        "A weekly record of the state of your hands, filter changes, and every incident of contact with product or blood."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> a record of your hands over months shows a gradual change that you do not notice from day to day."
+  },
+  "tip": "Keep one single-use pad next to the bottles, only for wiping the brush. When there is a clear place to wipe, your hand stops reaching for your finger.",
+  "glossary": [
+    [
+      "contact allergy",
+      "An immune system reaction to a substance that touched the skin: itching, redness, swelling, cracks or blisters. It develops after months of exposure and stays for life."
+    ],
+    [
+      "acrylates",
+      "Acrylates and methacrylates: the family of substances that gel, builder gel, acrylic and polygel are made from. Once cured they are relatively safe. While they are still liquid they can cause allergy."
+    ],
+    [
+      "nitrile gloves",
+      "Disposable gloves made of synthetic rubber. They stand up to nail products better than latex and do not cause latex allergy."
+    ],
+    [
+      "local extraction",
+      "An extractor that sits right at the station, under or next to the client's hands, and catches the dust and vapour before they rise into the air you breathe."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria, viruses and spores, in an autoclave or a dry heat oven. Required for every tool that has penetrated the skin or had blood on it."
+    ],
+    [
+      "allergy patch tests",
+      "A test done by a dermatologist: patches with different substances are stuck on the back for a few days, to find out exactly which substance causes the allergy."
+    ]
+  ],
+  "sources": [
+    "Health and Safety Authority (Ireland): safety at the nail station, dust, vapours, gloves and blood-borne viruses",
+    "French National Research and Safety Institute (INRS): ventilation, dust extraction and masks at the nail station",
+    "Spanish National Institute for Safety and Health at Work (INSST): chemicals in professional manicure and pedicure",
+    "Guidance from the French labour ministry (DREETS Grand Est): reducing methacrylates, nitrile gloves and extraction",
+    "Survey of air quality in nail salons in Boston: ventilation, vapours and dust (PMC4008780)",
+    "Italian safety guidance for the beauty sector (PuntoSicuro/INAIL): local extraction, gloves and single-use items",
+    "Review on gel polish safety: damage to the plate, allergy to HEMA, under-curing and lamps (PMC13217139)",
+    "Systematic review of skin disease from nail products and how common HEMA is in products (PMC12539760)",
+    "General professional knowledge of nail technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "mistakes": [
+    [
+      "Wiping the brush on your finger",
+      "One pad kept next to the bottles."
+    ],
+    [
+      "Carrying on with a glove that gel has touched",
+      "Change it straight away, and take it off correctly."
+    ],
+    [
+      "A surgical mask instead of extraction",
+      "Extraction next to the hand, and a combined gas and particle mask when there is none."
+    ],
+    [
+      "Sitting between the work and the extraction",
+      "The client's hands over the extraction, your head out of the airflow."
+    ],
+    [
+      "Waiting for the itching to go away on its own",
+      "A weekly check, and your GP when it keeps coming back."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I work with gloves and extraction to protect both of us from the dust and the products.\""
+    ],
+    [
+      "During",
+      "\"Keep your hands over the grille, so the dust is drawn down.\""
+    ],
+    [
+      "After",
+      "\"Leave the glasses with me, I clean them before the next client.\""
+    ]
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "reviewed": null
+}
