@@ -25,12 +25,12 @@
   ],
   "contra": {
     "items": [
-      "Inflammation of the nail fold (red, hot, swollen, painful, perhaps pus): do not treat the finger, and refer her to her GP the same day (see 18.21)",
+      "Inflammation of the nail fold (red, hot, swollen, painful, perhaps pus): do not treat the finger, and refer him to his GP the same day (see 18.21)",
       "A cut, open wound or bleeding crack on the fingers: do not work on the area until it has closed",
-      "A thick, yellow or grey, crumbling nail: no coating, separate tools, and refer her (see 18.19)",
-      "A wart on the finger or next to the nail: work around it and refer her (see 18.24)",
-      "Small, painful blisters on the fingertip: do not touch, and refer her to her GP",
-      "A new dark band in the nail, or a mark on the skin of the hand that has changed in shape, colour or size: do not treat over it, and refer her to her GP"
+      "A thick, yellow or grey, crumbling nail: no coating, separate tools, and refer him (see 18.19)",
+      "A wart on the finger or next to the nail: work around it and refer him (see 18.24)",
+      "Small, painful blisters on the fingertip: do not touch, and refer him to his GP",
+      "A new dark band in the nail, or a mark on the skin of the hand that has changed in shape, colour or size: do not treat over it, and refer him to his GP"
     ],
     "why": "<b>Why:</b> the cuticle and the nail fold are the seal that stops water and bacteria reaching the root of the nail. When the seal is injured or infected, manicure tools carry bacteria, fungi and warts from finger to finger and from client to client.",
     "adapt": [
@@ -187,7 +187,7 @@
     {
       "title": "Oil and hand massage",
       "text": "A drop of oil on each nail fold, massaged in with small circles of your thumb. Then hand cream and a 3–5 minute massage: strokes from the fingers to the wrist, circles in the palm, and a gentle pull along the length of each finger. A fast-absorbing cream, so the client can go straight back to work.",
-      "why": "<b>Why:</b> the oil gives flexibility back to the fold and the cuticle, and flexible skin does not crack or tear. The massage warms the hands and relaxes her.",
+      "why": "<b>Why:</b> the oil gives flexibility back to the fold and the cuticle, and flexible skin does not crack or tear. The massage warms the hands and relaxes him.",
       "check": "The folds are soft and shiny, and the client is relaxed.",
       "stop": "Pain in a joint, swelling or broken skin: skip the area and massage with light stroking only."
     },
@@ -208,7 +208,7 @@
     ],
     "why": "<b>Why:</b> dry skin cracks, and a crack in the fold is an opening for bacteria. Pulling off skin also pulls live skin and opens a small wound you cannot see."
   },
-  "doctor": "Refer her to her GP if you see: a red, hot, swollen and painful nail fold (the same day, or NHS 111, NHS 24 in Scotland, if she cannot be seen that day). Painful blisters on the fingertip. A thick, yellow or crumbling nail, or a nail that lifts for no clear reason. A new dark band in the nail, or a mark on the skin of the hand that has changed. A wound or redness that does not pass within 48 hours of the treatment.",
+  "doctor": "Refer him to his GP if you see: a red, hot, swollen and painful nail fold (the same day, or NHS 111, NHS 24 in Scotland, if he cannot be seen that day). Painful blisters on the fingertip. A thick, yellow or crumbling nail, or a nail that lifts for no clear reason. A new dark band in the nail, or a mark on the skin of the hand that has changed. A wound or redness that does not pass within 48 hours of the treatment.",
   "series": {
     "cards": [
       [
