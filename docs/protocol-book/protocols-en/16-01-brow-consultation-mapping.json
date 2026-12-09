@@ -1,0 +1,263 @@
+{
+  "id": "16-01-brow-consultation-mapping",
+  "chapter": 16,
+  "chapterTitle": "Threading and brows",
+  "number": "16.1",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Brow consultation and mapping",
+  "subtitle": "A first brow appointment: look at the face, mark a suggested line, and get the client's agreement before a single hair comes out.",
+  "tags": [
+    "Depth: no removal, marking only",
+    "20 minutes",
+    "Everyone",
+    "The first time and for a change of shape"
+  ],
+  "what": {
+    "text": "[[brow mapping]] is marking three points on the face: where the brow starts, the arch and the end. Mark with a white or light pencil, show the client in the mirror, and adjust until she is happy. Only then choose a removal method.",
+    "why": "<b>Why it works:</b> a hair that is plucked does not come back tomorrow. When the line is marked and agreed in advance, there are no surprises. The marking also shows where the brow is sparse and where hairs need to be left so it can fill in."
+  },
+  "suits": [
+    "A client new to brows",
+    "A client who wants to change the shape",
+    "A client whose brows were over-plucked in the past, so the line is unclear",
+    "All skin types, including darker skin ([[Fitzpatrick scale]] IV–VI)",
+    "Pregnancy and breastfeeding: the consultation and marking are fine"
+  ],
+  "contra": {
+    "items": [
+      "A wound, rash or infection in the brow area: do not mark on the skin. Record it and postpone the consultation until the skin has healed",
+      "Scaling, broken hairs or bald patches in the brow: do not touch, and refer her to a doctor"
+    ],
+    "why": "<b>Why:</b> the pencil and brush pass over the skin. On damaged skin they carry bacteria, and broken hairs with scaling can be a fungal infection that needs a diagnosis.",
+    "adapt": [
+      "A client who asks for a line that does not suit her brow: explain what the result will be, and suggest a step in between",
+      "A very sparse or heavily over-plucked brow: no removal today. Suggest a regrowth plan (16.11)",
+      "Hair loss in patches or sudden hair loss: no shaping. Refer her to a doctor (16.14)"
+    ]
+  },
+  "adjust": {
+    "intro": "No hair is removed at the consultation, but this is already where you decide which group the client belongs to, by the [[Fitzpatrick scale]] and the {{form:brows-lashes}}. That decision sets the method and how much is removed at the treatment that follows.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI) prone to marks, thin or sensitive skin, routine [[retinoids]], a sparse brow.",
+      "m": "Fair to medium skin (Fitzpatrick II–III), a full brow, no sensitivity.",
+      "r": "Thick skin, thick and full hair, a client who has had her brows done before with no reaction."
+    },
+    "rows": [
+      [
+        "Method recommended afterwards",
+        "Tweezers or thread, no wax the first time",
+        "According to the hair and skin",
+        "Wax, thread or tweezers"
+      ],
+      [
+        "How much to remove the first time",
+        "Only hairs clearly outside the line",
+        "Outside the marked line",
+        "Outside the marked line"
+      ],
+      [
+        "Change of shape",
+        "Gradual, over several appointments",
+        "In one appointment if there is enough hair",
+        "In one appointment"
+      ],
+      [
+        "Patch test before tint or lamination",
+        "Always",
+        "Always",
+        "Always"
+      ],
+      [
+        "Marking pencil",
+        "Gentle, removed with water only",
+        "Gentle",
+        "Standard"
+      ],
+      [
+        "Gap before the next treatment",
+        "When the hair has grown back",
+        "When the hair has grown back",
+        "When the hair has grown back"
+      ]
+    ],
+    "why": "<b>Why:</b> on darker skin any irritation, even repeated pulling in the same spot, can leave a mark ([[PIH]]). A brow that has been over-plucked takes months to come back, so always start with care and change the shape gradually."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her to come with her brows as they are, without plucking at home in the weeks before, and without brow make-up."
+      ],
+      [
+        "In the chair",
+        "Good light from the front, a hand mirror for the client, and sitting upright. Mark with the face level, not lying down."
+      ]
+    ],
+    "why": "<b>Why no plucking before:</b> you can only choose a good line when you can see all the hair. A brow plucked at home hides where the natural brow starts."
+  },
+  "equipment": [
+    "Disposable brow brush",
+    "A light marking pencil, sharpened before every client",
+    "A flexible ruler or a clean straight stick for measuring",
+    "A mirror for the client",
+    "A wipe to clean off make-up residue",
+    "A camera, for a before photo (only with consent)"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "brows-lashes",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Conversation and forms",
+      "text": "The client fills in the {{form:general}} and the {{form:brows-lashes}}. Ask what bothers her about her brows, how she shapes them at home, and whether she has tint, uses [[retinoids]] or has [[permanent make-up]].",
+      "why": "<b>Why ask about home:</b> a client who fills in her brows with pencil every morning usually wants a fuller brow than the one she has. That changes the whole marking.",
+      "check": "The forms are complete, and you know what she wants.",
+      "stop": "Scaling, bald patches or sudden hair loss: do not go on, and refer her to a doctor."
+    },
+    {
+      "title": "Look at the brow as it is",
+      "text": "Brush the hairs upwards. Look at the thickness, the direction of growth, sparse areas and the difference between the two brows.",
+      "why": "<b>Why brush:</b> hairs lying flat hide gaps and long hairs. Only when they are brushed do you see the real shape.",
+      "check": "You know where the brow is full and where it is sparse."
+    },
+    {
+      "title": "Starting point",
+      "text": "Hold a straight stick against the side of the nose, pointing upwards through the inner corner of the eye. Mark a dot where the stick meets the brow.",
+      "why": "<b>Why from the side of the nose:</b> this is a line that suits the proportions of her face, not a trend. It is a starting point, and you move it to suit what she wants.",
+      "check": "The dot is marked on both sides."
+    },
+    {
+      "title": "Arch and end",
+      "text": "From the side of the nose through the centre of the pupil, or slightly outside it, mark the arch. From the side of the nose through the outer corner of the eye, mark the end.",
+      "why": "<b>Why marking and not by eye:</b> the two brows are almost always different from each other. Marking with fixed lines keeps them as symmetrical as possible without chasing a perfect brow.",
+      "check": "Three dots on each side."
+    },
+    {
+      "title": "Join into a line and show her",
+      "text": "Join the dots with a fine line above and below. Give her a mirror. Ask: too thick, too thin, too high?",
+      "why": "<b>Why a mirror now:</b> this is the only moment when everything can still be changed. After removal there is no going back.",
+      "check": "She sees the line and understands what will come off.",
+      "stop": "She is not sure: remove less, and carry on next time."
+    },
+    {
+      "title": "Consent and choosing a method",
+      "text": "When she agrees, fill in the {{form:treatment-consent}}. Choose a method from the table: tweezers (16.6), thread (16.4), hard wax (16.3) or a combination (16.2).",
+      "why": "<b>Why record the line:</b> a photo of the marked line in her records saves an argument next time, and gives you a fixed starting point.",
+      "check": "The consent is signed, the line is photographed (with consent), and the method is chosen."
+    }
+  ],
+  "after": {
+    "items": [
+      "No plucking at home of anything inside the line",
+      "If we agreed a regrowth plan, do not touch the hairs between the brows until the next appointment",
+      "Filling in with pencil as usual is fine"
+    ],
+    "why": "<b>Why no plucking at home:</b> plucking at home usually goes past the line we marked, and the brow loses the agreed shape."
+  },
+  "doctor": "Refer her to her GP if you see: scaling, redness and broken hairs in the brow. Round bald patches or sudden loss of brow hair. A mole in the brow that has changed in colour, shape or size.",
+  "series": {
+    "cards": [
+      [
+        "When to repeat the consultation",
+        "The first time, and whenever she wants a different shape."
+      ],
+      [
+        "Records you must keep",
+        "The before photo, the marked line, the agreed points and the method chosen."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> at the next treatment you work to the same line, even if months have passed."
+  },
+  "tip": "Let her hold the mirror herself and look close up and from a distance. Close up she sees every hair. From a distance she sees her face, and that is what other people see.",
+  "glossary": [
+    [
+      "brow mapping",
+      "Marking three points by the proportions of the face: where the brow starts, where the arch is highest and where the brow ends."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest and burns quickly, type VI the darkest. The darker the skin, the more easily irritation leaves a mark."
+    ],
+    [
+      "PIH",
+      "A dark mark left after irritation, a cut, a burn or a strong pull. Common on darker skin and can last for months."
+    ],
+    [
+      "retinoids",
+      "Vitamin A ingredients: retinol in cosmetics, and prescription creams. They thin the top layer of the skin, so wax or a chemical product can irritate it or lift it."
+    ],
+    [
+      "permanent make-up",
+      "Pigment implanted into the skin with needles to draw a brow or a line. After every session the skin must heal completely before any treatment in the area."
+    ]
+  ],
+  "purpose": "To mark a brow line that suits the client's face, and get her agreement before any removal.",
+  "sources": [
+    "Accepted professional knowledge not verified in an open source (flagged for professional review): mapping by lines from the side of the nose",
+    "Ministry of Health uniform specification for businesses offering non-medical body treatments (Israel, item 1.4a): single-use thread, disinfecting tools, skin antisepsis before hair removal",
+    "Professional literature on brow shaping and infection risks"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "20 minutes"
+    ],
+    [
+      "Depth",
+      "No removal, marking only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Yes"
+    ],
+    [
+      "Frequency",
+      "The first time and for a change of shape"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Starting to remove before she has seen the line",
+      "Marking and the mirror first, and remove only after she agrees."
+    ],
+    [
+      "Chasing two identical brows",
+      "Bring them closer to each other; do not keep removing until they match."
+    ],
+    [
+      "Taking everything off the first time",
+      "On sensitive skin and a sparse brow, change the shape gradually."
+    ],
+    [
+      "Marking while she lies down",
+      "Mark while she sits upright and looks straight ahead."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"First we will mark together how the brow will look. Not a single hair comes off until you agree.\""
+    ],
+    [
+      "During",
+      "\"Look in the mirror close up, then from further away. Does anything feel too thick or too thin to you?\""
+    ],
+    [
+      "After",
+      "\"This is our line. Do not pluck inside it at home, and we will keep to it next time too.\""
+    ]
+  ]
+}
