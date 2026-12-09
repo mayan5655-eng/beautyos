@@ -603,3 +603,40 @@ HEBREW: 16.5 source line 4 has two parenthetical tails "(background research, no
 HEBREW: 16.12 men's brows lists the "pregnancy" form while glance says pregnancy "Not applicable"; form list kept unchanged.
 HEBREW: 16.10 stricter column says lamination patch test "usually 48 to 72 hours", while the patch test glossary (shared with 16.9 and 17.1) says "usually 48 hours"; kept as written.
 HEBREW: 16.5 tip says to ask the doctor about cold sores, the mistakes row says "doctor or pharmacist"; kept as written.
+
+## Batch 32 (16.13 to 17.8)
+
+Files: protocols-en/16-13, 16-14, 16-15, 16-16, 16-17, 17-02, 17-03, 17-04, 17-05, 17-06, 17-07, 17-08. All uk_scope tags are `ok`, so nothing was left out. validate_en.py: 12 files, 0 problems.
+
+UK wording added
+- Tint (16.15, 17.2, 17.4): the guide's lash tint wording is in the equipment line (PPD 2% after mixing, toluene-2,5-diamine 2% or 3.6% as sulfate, H2O2 2%, professional use only, not under 16, 48-hour allergy alert test). 16.15 tip opens with a "UK note:" saying the GB limits are written for eyelash products, lash tint is for eyelashes only, and brows need a product labelled for brows. 16.15 "what" also says that UK salons often call this the allergy alert test. 16.14 adapt: brow tint only "with a product labelled for brows".
+- Lift and lamination (16.16, 17.3, 17.4, 17.5): a "UK note:" at the start of the tip. It says the lotions are perming products (commonly thioglycolate-based), to use products labelled for lashes and for professional use, to follow the UK label for timing and the patch test, and that H2O2 in a product for the lashes is no more than 2%. No other limits were added. 17.3 equipment also takes the 16-09 wording "never hair perming lotion".
+- Under 16 (17.2, 17.4): reused the 17-01 English line "The tint products themselves say so, and the UK cosmetics rules for lash tints set the same age limit".
+- Reactions (16.17): Israeli 101 / MDA became 999 throughout. In the table, the referral for a local reaction is "Her GP the same day, or NHS 111 (NHS 24 in Scotland)". After-care and the doctor field use the brief's escalation: swelling of the face, lips or throat, or difficulty breathing: 999. Chemical in the eye: rinse at once and go to A&E. Spreading rash or a worsening reaction: NHS 111 (NHS 24 in Scotland) or GP the same day. To keep the shape, two Hebrew after-care lines were merged into one item. Adrenaline: "help her use her own auto-injector as the 999 call handler directs" (Hebrew: "as MDA directs on the phone").
+- Doctor fields in 16.15, 16.16, 17.6, 17.7 and 17.8 now add "her GP the same day, or NHS 111 (NHS 24 in Scotland)" for non-emergency reactions. The Hebrew gave only "to a doctor".
+- PMU (16.13): the tip opens with a "UK note:". It says the permanent make-up itself is outside this protocol, England requires council registration where the council has adopted the 1982 Act rules (semi-permanent skin-colouring), and Wales requires a special procedure licence. Both are supported by research/uk-regulation-2026-12.md sections 3 and 5.
+- FLAG: Scotland was NOT mentioned for PMU. The research file says micropigmentation is "not named" in SSI 2026/87. The Scottish 2006 skin piercing and tattooing licensing order, which may cover it, is not in the research file. The UK reviewer should check this before Scotland is added. Northern Ireland is not covered either.
+- Israeli sources: "Ministry of Health uniform specification ... (Israel, item 1.4a)" was kept in 16.13 sources. In body text and glossary, "Ministry of Health specification" became "the hygiene specification", reusing the 16-02 strings.
+
+Formaldehyde claims (FLAG, translated faithfully and not softened)
+- 17.6, 17.7 and 17.8 contra.why say "All the adhesives tested released formaldehyde". This comes from a review that is cited without its name or year, so it needs a check.
+- The "cyanoacrylate adhesive" glossary entry says "The main suspect in allergy is the formaldehyde it releases". This is questionable, because acrylates/cyanoacrylate are recognised allergens in their own right. The reviewer should consider rewording it.
+- "formaldehyde" glossary: "released from lash adhesive as it cures". The contra items list "a known allergy to formaldehyde".
+- The research file mentions SI 2026/23 (formaldehyde labelling) without details. No UK labelling wording was added, and the reviewer may want to add some.
+- No cyanoacrylate limits were invented.
+
+Adhesive patch test timing (reviewer): the Hebrew says to check "at least two days" after the test lashes (17.6 to 17.8 glossary, 17.11). The research file reports the NHF/NBF industry code as "sensitivity test 24 hours before lash lift or extensions". The Hebrew was kept and needs a reviewer decision.
+
+Terminology decisions
+- Labels reused exactly from 16-02, 16-07, 16-09 and 17-01: permanent make-up, slanted tweezers, high-level disinfection, hard wax, skin antiseptic, Fitzpatrick scale, PIH, brow mapping, patch test, PPD (para-phenylenediamine), developer, black henna, oxidative tint, delayed reaction, sterile eyewash solution, under-eye shield, contact lenses, dry eye, eyelid inflammation (blepharitis), brow lamination, softening lotion (step 1), fixer (step 2), over-processing. Where the Hebrew definitions were identical, the "delayed reaction" and "brow lamination" definitions were aligned word for word with 16-07 and 16-09.
+- New labels (grepped, not present before): alopecia, severe allergic reaction, lash lift, silicone shield, lash cycle, cyanoacrylate adhesive, lash isolation, traction alopecia (the Hebrew already gave this English term), formaldehyde, gel pad, adhesive remover, demodex, trichotillomania, adhesive patch test, fan, young lash.
+- "lash cycle" (מחזור הריס) was kept separate from 16-09's "growth cycle", because the Hebrew term and the definition differ (the lash version mentions extensions).
+- Level "מתקדמות מאוד" (17.7, 17.8) became "Very advanced". This is a new value, not in the guide's list, and a later pass may want to normalise it. Level "כל המטפלות, חובה" (16.17) became "Required for every therapist", reusing an existing value. "מתקדמות, אחרי הכשרה" became "Advanced, with training".
+
+Hebrew issues
+- HEBREW: 16.15 table, "Checking" row: the standard column says "you look at it yourself" and the less strict column says "ask and look". Step 5 and the mistakes table say always look AND feel it yourself and never rely on "I didn't feel anything". The table is weaker than the steps.
+- HEBREW: 16.15 stricter column says to repeat the test "before every tint", but adjust.why says very frequent repeat tests can themselves sensitise, so do not repeat without a reason.
+- HEBREW: 17.3 table, stricter column: "Patch test: always, 48 hours before". But 16.16 (the lift/lamination test that 17.3 points to) says 48 to 72 hours, with "the long end of the manufacturer's window" for the stricter column.
+- HEBREW: 17.7 "say / During" offers a break: "I'll ventilate for a moment, and then you can open your eyes". Every step says she opens her eyes only at the very end, after the pads are removed. Opening the eyes mid-set near fresh adhesive contradicts this.
+- HEBREW: 17.3 and 17.5 glossaries contain "lash cycle" (מחזור הריס), which is not linked anywhere in their text, and its definition is about extensions. It is harmless, but it is a leftover.
+- HEBREW: 16.17 doctor field sends a chemical in the eye to "an eye doctor or the emergency room". Following the brief, the English says rinse at once and go to A&E. The adapt line now says "rinse at once ... 17.16; she then goes to A&E".

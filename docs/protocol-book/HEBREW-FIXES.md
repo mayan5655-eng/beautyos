@@ -58,3 +58,9 @@
 - HEBREW: 16.12 men's brows lists the "pregnancy" form while glance says pregnancy "Not applicable"; form list kept unchanged.
 - HEBREW: 16.10 stricter column says lamination patch test "usually 48 to 72 hours", while the patch test glossary (shared with 16.9 and 17.1) says "usually 48 hours"; kept as written.
 - HEBREW: 16.5 tip says to ask the doctor about cold sores, the mistakes row says "doctor or pharmacist"; kept as written.
+- HEBREW: 16.15 table, "Checking" row: the standard column says "you look at it yourself" and the less strict column says "ask and look". Step 5 and the mistakes table say always look AND feel it yourself and never rely on "I didn't feel anything". The table is weaker than the steps.
+- HEBREW: 16.15 stricter column says to repeat the test "before every tint", but adjust.why says very frequent repeat tests can themselves sensitise, so do not repeat without a reason.
+- HEBREW: 17.3 table, stricter column: "Patch test: always, 48 hours before". But 16.16 (the lift/lamination test that 17.3 points to) says 48 to 72 hours, with "the long end of the manufacturer's window" for the stricter column.
+- HEBREW: 17.7 "say / During" offers a break: "I'll ventilate for a moment, and then you can open your eyes". Every step says she opens her eyes only at the very end, after the pads are removed. Opening the eyes mid-set near fresh adhesive contradicts this.
+- HEBREW: 17.3 and 17.5 glossaries contain "lash cycle" (מחזור הריס), which is not linked anywhere in their text, and its definition is about extensions. It is harmless, but it is a leftover.
+- HEBREW: 16.17 doctor field sends a chemical in the eye to "an eye doctor or the emergency room". Following the brief, the English says rinse at once and go to A&E. The adapt line now says "rinse at once ... 17.16; she then goes to A&E".
