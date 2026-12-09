@@ -1,0 +1,271 @@
+{
+  "id": "23-01-tan-prep",
+  "chapter": 23,
+  "chapterTitle": "Self-tan and spray tan",
+  "number": "23.1",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Tan preparation: hair removal and exfoliation the day before",
+  "subtitle": "A preparation visit the day before the tan: consultation, a patch test, gentle exfoliation and hair removal, and instructions for tan day. The preparation decides whether the colour comes out even.",
+  "tags": [
+    "Depth: skin surface",
+    "45–60 minutes",
+    "All skin tones",
+    "The day before every tan"
+  ],
+  "what": {
+    "text": "[[DHA]] takes in the top layer of the skin. When that layer carries dead cells, cream residue or hair, the colour takes unevenly and wears off in patches. So the day before the tan you remove dead cells with a gentle exfoliation, remove hair, and check that the skin does not react to the product.",
+    "why": "<b>Why the day before and not on the day:</b> after waxing or shaving the hair openings are open and irritated, and the colour collects in them as dark dots. One day lets the skin settle. <b>Most important for the client:</b> the colour [[DHA]] gives is a cosmetic colour, not a real tan. It gives almost no sun protection, so she carries on with sunscreen as usual, even when she looks tanned."
+  },
+  "suits": [
+    "Every client before a spray tan (23.2) or a hand-applied tan (23.3)",
+    "A new client, so that you can do a patch test before her first tan",
+    "A client before an event, so that there is time to correct",
+    "All skin tones"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no tanning in the salon, neither spray nor hand-applied. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "An open wound, a rash, active eczema or psoriasis, sunburn or a skin infection: the product stings and takes unevenly",
+      "[[isotretinoin (e.g. Roaccutane)]] (acne tablets) in the last six months: no exfoliation and no waxing",
+      "Retinoids or acids on the body: stop them a few days before waxing, or shave instead",
+      "A past reaction to self-tan (rash, itching, swelling): no tan without a patch test, and with a clear reaction no tan at all",
+      "Sunburn, or long sun exposure in the last 24 hours: postpone"
+    ],
+    "why": "<b>Why:</b> exfoliation and waxing remove a layer of skin. On skin that is damaged, burnt or thinned by medicine they open a wound, and the tanning product that follows them stings. In pregnancy there is no tanning in the salon, so there is no tan preparation either.",
+    "adapt": [
+      "Sensitive skin or eczema between flare-ups: a gentle sugar or enzyme exfoliation, and a patch test is a must",
+      "Ingrown hairs: gentle exfoliation in the area, without digging and without squeezing",
+      "A client who shaves at home: she shaves the day before, after the exfoliation, not on the morning of the tan"
+    ]
+  },
+  "adjust": {
+    "intro": "For tan preparation the column depends on how sensitive the skin is and on her history with tanning products. You also choose the shade of the product using the [[Fitzpatrick scale]]. When in doubt, the stricter column.",
+    "who": {
+      "s": "Sensitive or allergic skin, eczema between flare-ups, very dry skin, very fair skin (Fitzpatrick I–II) where every streak shows, a first time.",
+      "m": "Normal skin that has already had self-tan with no reaction.",
+      "r": "A regular client, even skin that is not dry, several tans with no reaction at all."
+    },
+    "rows": [
+      [
+        "Patch test",
+        "Always, with every new product",
+        "For a first tan and a new product",
+        "For a new product"
+      ],
+      [
+        "Type of exfoliation",
+        "Gentle sugar or enzyme",
+        "Sugar or gentle salt",
+        "According to skin type"
+      ],
+      [
+        "Hair removal",
+        "Gentle shaving or waxing, at least a day before",
+        "Waxing or shaving, at least a day before",
+        "Waxing or shaving, at least a day before"
+      ],
+      [
+        "Moisturiser afterwards",
+        "A light oil-free cream, only on dry areas",
+        "A light oil-free cream",
+        "A light oil-free cream"
+      ],
+      [
+        "Recommended shade for a first tan",
+        "The lightest that suits her",
+        "One shade above her own",
+        "According to past experience"
+      ]
+    ],
+    "why": "<b>Why:</b> sensitive skin reacts both to the exfoliation and to the product, and when the two are close together the reaction is stronger. On very fair skin every mistake shows, so you start with a light shade. A shade that is too strong the first time is the most common complaint."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Book the preparation the day before the tan, and the tan a few days before an event, not on the same morning."
+      ],
+      [
+        "Before you start",
+        "Go through {{form:self-tan}} and ask about past reactions, allergies, pregnancy and breathing problems."
+      ]
+    ],
+    "why": "<b>Why not on the morning of the event:</b> the colour develops over several hours. If a streak or the wrong shade comes out, you need time to correct it."
+  },
+  "equipment": [
+    "A gentle body exfoliant: sugar, enzyme or gentle salt, with no oil left on the skin",
+    "Waxing equipment as in chapter 15, or instructions for shaving at home",
+    "A little of the tanning product for the patch test, and a cotton pad",
+    "A light oil-free moisturiser",
+    "An instruction sheet for the client for tan day"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "self-tan"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and consent",
+      "text": "The client fills in {{form:general}} and {{form:self-tan}}. Go through the \"when not to treat\" list together. For the preparation, also ask about retinoids and acids on the body, and when she was last in the sun. The client signs {{form:treatment-consent}}, including the sentence that a sunless tan does not protect from the sun.",
+      "why": "<b>Why every time:</b> pregnancy, a new reaction to a product or a breathing problem can appear between one tan and the next.",
+      "check": "The form is complete and signed, and nothing from the \"when not to treat\" list applies.",
+      "stop": "She is pregnant or breastfeeding, she has had a clear reaction to self-tan, or another item on the list applies."
+    },
+    {
+      "title": "Choosing a shade and setting expectations",
+      "text": "Choose a shade together based on her skin, the [[Fitzpatrick scale]] and the event. Explain that the colour develops over several hours and fades gradually as the skin renews, and that it does not protect from the sun.",
+      "why": "<b>Why now:</b> a client who understands that the colour develops will not panic when she leaves looking pale, and will not shower too early.",
+      "check": "A shade has been chosen, and the client knows the tan does not protect from the sun.",
+      "stop": "She expects the tan to replace sunscreen: explain again, and note it on the form."
+    },
+    {
+      "title": "Patch test",
+      "text": "For a first tan or a new product, do the test two days before the tan, even if that means a short separate visit. Apply a little of the product that will be used for the tan to a small, hidden area, such as the inner elbow. Ask her to check the area until tan day and to send a photo if there is redness or itching.",
+      "why": "<b>Why two days before:</b> a [[contact allergy]] sometimes appears only a day or two later. If it appears, it is better to find it on a small spot than on the whole body.",
+      "check": "The area is noted in the records, and the client knows what to look for.",
+      "stop": "Redness, itching or swelling in the area before tan day: do not tan with this product."
+    },
+    {
+      "title": "Gentle body exfoliation",
+      "text": "Exfoliate the body with gentle circular movements, paying more attention to the elbows, knees, ankles and feet. Rinse well and dry.",
+      "why": "<b>Why there in particular:</b> dead cells build up on the thick areas, DHA takes more strongly there, and they come out too dark.",
+      "check": "The skin feels smooth, with no redness.",
+      "stop": "Stinging or redness: rinse with lukewarm water and stop."
+    },
+    {
+      "title": "Hair removal",
+      "text": "After the exfoliation, not before it: waxing as in chapter 15, or the client shaves at home this evening. Finish with a light, oil-free calming cream.",
+      "why": "<b>Why in this order:</b> exfoliating skin that has just been waxed stings and irritates. When the exfoliation comes first, it also prepares the skin for waxing.",
+      "check": "The hair has been removed, and the skin is calm.",
+      "stop": "Strong redness or spots of blood after waxing: calm the skin and consider postponing the tan by a day."
+    },
+    {
+      "title": "Instructions for tan day",
+      "text": "Give her a sheet: arrive with clean skin, with no deodorant, perfume, body oil, cream or make-up. No shaving in the morning. Bring loose, dark clothes and open shoes.",
+      "why": "<b>Why no products:</b> any layer on the skin blocks the DHA. Deodorant and perfume also change the shade in the armpits and on the neck.",
+      "check": "The client knows what not to do tomorrow."
+    },
+    {
+      "title": "Records",
+      "text": "Note on her record card: the chosen shade, where the patch test was done and with which product, the type of exfoliation, the hair removal method and how the skin reacted.",
+      "why": "<b>Why keep records:</b> at the next tan you will know which shade and product worked, and if there is a reaction, you will know to which product.",
+      "check": "The record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "Check the patch test area until tan day, and send a photo if there is redness or itching",
+      "No shaving and no body oil until the tan",
+      "No sun and no sauna until the tan",
+      "Arrive with clean skin and loose, dark clothes"
+    ],
+    "why": "<b>Why no oil:</b> oil left on the skin creates pale patches, because the DHA does not reach the skin underneath."
+  },
+  "doctor": "Refer her to her GP, or NHS 111 (NHS 24 in Scotland) if it is urgent, for an itchy rash or swelling in the patch test area that spreads or does not settle within two days, or inflamed, pus-filled spots after waxing that are getting worse. Swelling of the face or difficulty breathing is an emergency: call 999.",
+  "series": {
+    "cards": [
+      [
+        "Before every tan",
+        "Exfoliation and hair removal the day before, every time. A patch test two days before, for a first tan and for every new product."
+      ],
+      [
+        "Between tans",
+        "Moisturiser every day, and gentle exfoliation only when you want to remove the old colour before a new tan."
+      ]
+    ],
+    "why": "<b>Records you must keep:</b> the shade, the product, the patch test area and its result."
+  },
+  "tip": "The evening before, send the client a short message with three lines: no oil, no deodorant, loose clothes. Most patchy tans start on a morning when she forgot one of them.",
+  "glossary": [
+    [
+      "DHA",
+      "A simple sugar that reacts with proteins in the top layer of the skin and creates a brown shade. The colour fades as the cells renew. It does not protect from the sun."
+    ],
+    [
+      "contact allergy",
+      "An itchy rash that appears where a substance touched the skin, sometimes only a day or two later. In tanning products it is caused mainly by fragrance and preservatives."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "A prescription medicine for severe acne. It thins the skin and slows healing, even six months after stopping it."
+    ]
+  ],
+  "purpose": "To prepare the skin the day before the tan, so that the colour comes out even and safely, and to find a reaction to the product before it appears all over the body.",
+  "sources": [
+    "Collected background research on self-tan and spray tan: exfoliation and hair removal the day before, barrier cream, nose filters, ventilation and a mask for the therapist (professional practice)",
+    "US Food and Drug Administration page on sunless tanning products: DHA for external use only, not on the area around the eyes, the lips or mucous membranes, and protection from inhaling the spray",
+    "Systematic review on DHA (PMC13675557): negligible and short-lived sun protection, and safety questions about inhalation and sun exposure",
+    "Study on allergens in self-tanning products (PMC10852387): fragrance, propylene glycol, preservatives and plant extracts",
+    "Collected background research on body exfoliation: not after shaving or waxing, salt stings on shaved skin",
+    "Trivedi et al. 2017, skin treatments in pregnancy and breastfeeding (PMC5418954)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45–60 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface"
+    ],
+    [
+      "Skin types",
+      "All skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "The day before every tan"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Waxing, then exfoliating",
+      "Exfoliate first, then wax."
+    ],
+    [
+      "Removing hair on the morning of the tan",
+      "At least a day before."
+    ],
+    [
+      "A rich, oily cream after the preparation",
+      "A light oil-free cream, only where the skin is dry."
+    ],
+    [
+      "Skipping the test because \"the product is natural\"",
+      "Plant extracts and fragrance are among the common allergens."
+    ],
+    [
+      "Not saying that it does not protect from the sun",
+      "Say it out loud and note it on the form."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Today we are only preparing: exfoliation and waxing. The tan itself is tomorrow.\""
+    ],
+    [
+      "During",
+      "\"I am putting a little of the product here on your elbow. If it is red or itchy before tan day, send me a photo.\""
+    ],
+    [
+      "After",
+      "\"Tomorrow come with clean skin: no deodorant, no oil and no shaving. And loose, dark clothes.\""
+    ]
+  ]
+}
