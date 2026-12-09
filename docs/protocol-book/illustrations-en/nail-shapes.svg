@@ -1,0 +1,7 @@
+<svg viewBox="0 0 340 170" font-family="Heebo,sans-serif" font-size="12" fill="#1F3A30" text-anchor="middle">
+<g fill="#FBEDE9" stroke="#2B4A3E" stroke-width="1.4">
+<path d="M14 140 L14 40 L56 40 L56 140"/><path d="M80 140 L80 46 Q80 40 86 40 L116 40 Q122 40 122 46 L122 140"/>
+<path d="M146 140 L146 62 Q146 40 167 40 Q188 40 188 62 L188 140"/><path d="M212 140 L212 70 Q212 30 233 30 Q254 30 254 70 L254 140"/>
+<path d="M278 140 L278 74 Q278 46 299 22 Q320 46 320 74 L320 140"/></g>
+<text x="35" y="160">Square</text><text x="101" y="160">Squoval</text><text x="167" y="160">Round</text><text x="233" y="160">Oval</text><text x="299" y="160">Almond</text>
+</svg>

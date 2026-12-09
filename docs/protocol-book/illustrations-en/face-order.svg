@@ -1,0 +1,35 @@
+<svg viewBox="0 0 340 266"><defs><radialGradient id="sk" cx="50%" cy="38%" r="65%"><stop offset="0" stop-color="#FCF1EC"/><stop offset="1" stop-color="#F3DCD2"/></radialGradient><marker id="ar" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1F3A30"/></marker></defs>
+<path d="M108 64 C104 26 140 8 170 8 C200 8 236 26 232 64 Z" fill="#2E4A3F"/>
+<path d="M170 22 C216 22 240 54 240 104 C240 136 234 158 224 176 C210 202 191 220 170 222 C149 220 130 202 116 176 C106 158 100 136 100 104 C100 54 124 22 170 22Z" fill="url(#sk)" stroke="#2B4A3E" stroke-width="1.4"/>
+<path d="M102 106 C92 100 88 120 93 132 C96 140 104 141 107 134" fill="url(#sk)" stroke="#2B4A3E" stroke-width="1.2"/>
+<path d="M238 106 C248 100 252 120 247 132 C244 140 236 141 233 134" fill="url(#sk)" stroke="#2B4A3E" stroke-width="1.2"/>
+<path d="M104 62 C120 24 220 24 236 62 L234 76 C214 46 126 46 106 76 Z" fill="#DCE4D5" stroke="#2B4A3E" stroke-width="1.2"/>
+<path d="M146 216 C147 230 145 242 141 254 M194 216 C193 230 195 242 199 254" fill="none" stroke="#2B4A3E" stroke-width="1.3"/>
+<path d="M141 254 C122 258 100 260 76 262 M199 254 C218 258 240 260 264 262" fill="none" stroke="#2B4A3E" stroke-width="1.3"/>
+<g fill="none" stroke="#2B4A3E" stroke-linecap="round">
+<path d="M126 97 C136 90 150 90 160 94" stroke-width="2.4"/><path d="M180 94 C190 90 204 90 214 97" stroke-width="2.4"/>
+<path d="M131 113 C139 119 151 119 159 113" stroke-width="1.4"/><path d="M181 113 C189 119 201 119 209 113" stroke-width="1.4"/>
+<path d="M134 116 l-2 4 M140 118 l-1 4 M146 119 v4 M152 118 l1 4 M188 118 l-1 4 M194 119 v4 M200 118 l1 4 M206 116 l2 4" stroke-width=".9"/>
+<path d="M165 112 C164 126 160 140 156 146" stroke-width="1.2"/>
+<path d="M156 146 C155 153 163 155 170 153 C177 155 185 153 184 146" stroke-width="1.2"/>
+<path d="M162 150 q3 -2 5 0 M173 150 q3 -2 5 0" stroke-width="1"/>
+</g>
+<path d="M150 180 C158 174 165 174 170 177 C175 174 182 174 190 180 C182 183 176 184 170 184 C164 184 158 183 150 180Z" fill="#D99A90" stroke="#2B4A3E" stroke-width="1"/>
+<path d="M151 181 C159 192 181 192 189 181 C181 184 159 184 151 181Z" fill="#E3ACA3" stroke="#2B4A3E" stroke-width="1"/>
+
+<path d="M114 84 C140 64 200 64 226 84 L224 92 C200 78 140 78 116 92Z" fill="#1F3A30" opacity=".16"/>
+<path d="M164 100 L156 146 h28 L176 100Z" fill="#1F3A30" opacity=".12"/>
+<ellipse cx="170" cy="204" rx="24" ry="10" fill="#1F3A30" opacity=".12"/>
+<ellipse cx="128" cy="150" rx="20" ry="18" fill="#E9A9A1" opacity=".5"/><ellipse cx="212" cy="150" rx="20" ry="18" fill="#E9A9A1" opacity=".5"/>
+<rect x="146" y="228" width="48" height="22" rx="8" fill="#E9A9A1" opacity=".4"/>
+<g fill="none" stroke="#1F3A30" stroke-width="1.8" stroke-linecap="round" marker-end="url(#ar)">
+<path d="M134 82 Q170 70 206 82"/><path d="M170 112 L170 140"/><path d="M150 204 Q170 212 190 204"/>
+<path d="M232 136 Q216 160 204 160"/><path d="M108 136 Q124 160 136 160"/></g>
+<g font-family="Heebo" font-weight="800" font-size="12" fill="#fff" text-anchor="middle">
+<circle cx="170" cy="66" r="11" fill="#1F3A30"/><text x="170" y="70">1</text>
+<circle cx="146" cy="126" r="11" fill="#1F3A30"/><text x="146" y="130">2</text>
+<circle cx="170" cy="230" r="0"/>
+<circle cx="126" cy="204" r="11" fill="#1F3A30"/><text x="126" y="208">3</text>
+<circle cx="252" cy="128" r="11" fill="#C0574B"/><text x="252" y="132">4</text>
+<circle cx="88" cy="128" r="11" fill="#C0574B"/><text x="88" y="132">4</text>
+<circle cx="170" cy="240" r="11" fill="#C0574B"/><text x="170" y="244">5</text></g></svg>
