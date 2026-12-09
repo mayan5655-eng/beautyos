@@ -1,0 +1,320 @@
+{
+  "id": "18-16-polish-change-nail-check",
+  "chapter": 18,
+  "chapterTitle": "Manicure",
+  "number": "18.16",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Polish change and nail health check",
+  "subtitle": "A short maintenance visit: remove the polish, check the nail underneath in a fixed order, record it, and apply new polish. The check is the part you never skip.",
+  "tags": [
+    "Depth: nail plate only",
+    "25 minutes",
+    "All skin types",
+    "Every 1–2 weeks"
+  ],
+  "what": {
+    "text": "A polish change is the only moment you see the [[nail plate]] uncovered. Use it for a short check of every nail and every fold, record what you saw, and only then apply the new colour.",
+    "why": "<b>Why it works:</b> polish hides changes in colour, lifting and infection. A client who changes her polish every week may not see her own nails for months. A regular check catches a change early, while there is still time to refer her."
+  },
+  "suits": [
+    "A regular client who changes regular polish",
+    "Between two full manicures",
+    "All skin tones",
+    "A client who is pregnant or breastfeeding"
+  ],
+  "contra": {
+    "items": [
+      "Inflammation of the nail fold (red, hot, swollen, painful, perhaps pus): do not treat the finger, and refer her to her GP the same day (see 18.21)",
+      "A thick, yellow or grey, crumbling nail: no coating, separate tools, and refer her (see 18.19)",
+      "Green or yellow colour under the plate: no coating, and refer her (see 18.20)",
+      "A nail lifted from its bed: do not coat the lifted area (see 18.18)",
+      "A new dark band in the nail, or a mark on the skin of the hand that has changed in shape, colour or size: do not treat over it, and refer her to her GP",
+      "A cut, open wound or bleeding crack on the fingers: do not work on the area until it has closed"
+    ],
+    "why": "<b>Why:</b> the cuticle and the nail fold are the seal that stops water and bacteria reaching the root of the nail. When the seal is injured or infected, manicure tools carry bacteria, fungi and warts from finger to finger and from client to client. Polish over an unhealthy nail closes it in and hides the change until the next visit.",
+    "adapt": [
+      "Diabetes, weak sensation in the fingers or poor circulation: no [[cuticle nippers]] and no hot water, work in the stricter column",
+      "Pregnancy and breastfeeding: fine. Good ventilation, and polish and remover without a strong smell if she has nausea",
+      "A peeling or thin nail: a break from polish or a strengthening base coat (see 18.13)"
+    ]
+  },
+  "adjust": {
+    "intro": "A manicure looks simple, but the nail fold is easily injured. Before anything else, decide which group the client belongs to by the [[Fitzpatrick scale]], the form and what you see when you check her hands. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Thin skin or skin that injures easily (older age, blood-thinning medicines), diabetes or weak sensation in the fingers, eczema or psoriasis on the hands, darker skin (Fitzpatrick IV–VI), pregnancy and breastfeeding.",
+      "m": "Healthy hands, fair to medium skin (Fitzpatrick II–III), no known sensitivity.",
+      "r": "Thick, dry skin around the nail and strong nails, in a regular client who has had manicures with no reaction."
+    },
+    "rows": [
+      [
+        "Remover",
+        "Acetone-free",
+        "Gentle",
+        "Regular"
+      ],
+      [
+        "Work on the cuticle",
+        "None, oil only",
+        "A soft push with an orange stick",
+        "A soft push with an orange stick"
+      ],
+      [
+        "Filing",
+        "A fine file, a little, in one direction",
+        "A fine file in one direction",
+        "A medium file to shorten, a fine one to finish"
+      ],
+      [
+        "Checking",
+        "Every nail, in strong light and with a magnifying glass",
+        "Every nail in strong light",
+        "Every nail in strong light"
+      ],
+      [
+        "Break from polish",
+        "Every few changes",
+        "When the plate is dry or peeling",
+        "Depending on the state of the plate"
+      ],
+      [
+        "Interval",
+        "1–2 weeks",
+        "1–2 weeks",
+        "1–2 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> thin skin and blood-thinning medicines bleed from any scratch. With diabetes a wound heals slowly and infects easily, and sometimes the client does not feel it. With eczema and psoriasis a small injury sets off a new flare in that spot. On darker skin a scratch next to the nail can leave a dark mark ([[PIH]]). In pregnancy good ventilation matters because of the fumes from polish and remover."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her not to take the polish off at home, so the removal and the check happen at the station."
+      ],
+      [
+        "Before you start",
+        "A short question: has anything changed? A new medicine, pain, a nail that broke or changed colour?"
+      ]
+    ],
+    "why": "<b>Why:</b> a change in medicines can change the nail, and the client only remembers to mention it when you ask."
+  },
+  "equipment": [
+    "Polish remover and pads",
+    "A new fine file and orange stick",
+    "A magnifying glass and strong light",
+    "A nail record sheet in the client file",
+    "Base coat, polish and top coat",
+    "Cuticle oil"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask her to rest her hands on the towel, backs of the hands up, and check every finger in good light: the nail folds, the colour of the plate, thickness, lifting, wounds and warts. With a regular client, ask what has changed since last time.",
+      "why": "<b>Why:</b> the nail form asks about gel allergy, fungus, diabetes and wet work. Every answer changes the treatment, and a close check picks up what the client has not noticed.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "You see a red, swollen fold, a thick crumbling nail, a wart or a wound: stop and move to the right protocol in this chapter."
+    },
+    {
+      "title": "Preparing the station and hygiene",
+      "text": "Disinfect the work surface and lay out a clean towel and disposable paper. Wash your hands, and the client washes her hands at the basin. Metal tools come out of a closed container after [[high-level disinfection]]. Open a sterile pouch in front of the client and show her the date. A new file, [[buffer]] and orange stick.",
+      "why": "<b>Why:</b> under the hygiene specification this book follows (1.16), files, buffers and orange sticks are single-use, and nippers and scissors go through high-level disinfection between clients. That way fungi, warts and blood-borne viruses do not pass from client to client. The full detail is in 1.16.",
+      "check": "The surface is clean, the tools are ready within reach, and the single-use items are new.",
+      "stop": "A sterile pouch that is open, torn or undated, or whose [[sterilisation indicator]] has not changed colour: do not use it."
+    },
+    {
+      "title": "Removing old polish",
+      "text": "Lay a pad soaked in remover on the nail, press for a few seconds and slide from the base to the tip in one movement. In the corners and along the sides, go over with an orange stick wrapped in cotton wool.",
+      "why": "<b>Why press and not rub:</b> pressing gives the remover time to dissolve the polish. Rubbing smears the colour onto the skin and dries out the fold.",
+      "check": "The plate is completely clean, at the sides and the tip too. Now you can see the real nail.",
+      "stop": "Under the polish there is green or yellow colour, or a lifted nail: stop and move to protocol 18.18, 18.19 or 18.20."
+    },
+    {
+      "title": "A recorded nail check",
+      "text": "On a clean plate, in strong light and with a magnifying glass, go nail by nail in a fixed order: the colour of the plate, thickness, lifting from the tip, lines, pits, and then the fold: red, swollen, cuticle present. Record it on the form next to the finger number.",
+      "why": "<b>Why a fixed order:</b> when you always check in the same order you do not skip anything, and the comparison with the last visit is accurate.",
+      "check": "All ten nails have a line on the form, even if it says \"normal\".",
+      "stop": "You see green colour, a thick crumbling nail, a new dark band or a swollen fold: no coating, and move to the right protocol in this chapter."
+    },
+    {
+      "title": "Comparing with the last visit",
+      "text": "Open the previous record and compare. If something is new or has grown, show the client, explain in plain words, and ask whether she has noticed it.",
+      "why": "<b>Why show her:</b> the client is the one who will go to her GP. When she sees it herself, she understands why.",
+      "check": "Every change is recorded with a date, and a significant change is marked for referral."
+    },
+    {
+      "title": "Shortening and shaping",
+      "text": "If the nail needs a lot taken off, cut first with nail clippers in a straight line. Hold the client's finger between your thumb and index finger, and hold the file at a slight angle under the [[free edge]]. File from the side towards the centre, in one direction, not back and forth.",
+      "why": "<b>Why in one direction:</b> filing back and forth separates the layers of the nail at the tip, and after a few days the tip peels.",
+      "check": "The shape is the same on all ten nails, and the edge is smooth when you run a finger over it.",
+      "stop": "The client feels heat or pain at the fingertip: stop filing that nail."
+    },
+    {
+      "title": "Pushing back the skin",
+      "text": "Dry the finger and apply a little cuticle softener at the base. Hold an orange stick like a pencil, almost flat on the plate, and push the skin back in small movements from the centre out to the sides. Do not press on the [[nail fold]] itself.",
+      "why": "<b>Why almost flat:</b> an upright tip digs into the plate and leaves a groove, or goes under the fold and opens the seal that protects the [[nail matrix]].",
+      "check": "The fold moves back easily, and you can see a thin, clear strip of dead skin on the plate.",
+      "stop": "The client feels stinging or pain, or the skin goes red: stop pushing."
+    },
+    {
+      "title": "Polish",
+      "text": "Clean the oil off the plate with a pad and remover. Regular polish: a thin base coat, two thin coats of colour and a top coat. For each coat: a small drop near the base, one stroke down the centre and one on each side. Leave a thin, clean line next to the skin, and seal the tip with a light stroke along the edge.",
+      "why": "<b>Why thin coats and a line next to the skin:</b> a thick coat does not dry right through and peels. Polish that touches the skin lifts and pulls the whole coat with it.",
+      "check": "The coat is smooth, with no bubbles, and there is a clean, even line between the polish and the skin.",
+      "stop": "Polish gets onto the skin: clean it straight away with an orange stick dipped in remover, before the coat dries."
+    },
+    {
+      "title": "Oil and finishing",
+      "text": "A drop of oil on each fold once the polish is dry to the touch.",
+      "why": "<b>Why:</b> oil keeps the fold flexible between visits.",
+      "check": "The client knows when her next visit is and whether she needs a break from polish."
+    },
+    {
+      "title": "After the client: tools and station",
+      "text": "Metal tools go into a container marked \"used\". Clean them with water, soap and a brush, rinse, dry with disposable paper, and pass them on for [[high-level disinfection]] following the specification. A tool that has had blood on it goes for [[sterilisation]] or in the bin. File, buffer and orange stick in the bin. Disinfect the surface and the bowl.",
+      "why": "<b>Why clean first:</b> disinfectant does not get through skin residue and dirt. A tool that has not been cleaned is not really disinfected, even if it sat in the container.",
+      "check": "The tools are in a closed, clean container, the sterilisation log is up to date if tools were sterilised, and the station is ready for the next client."
+    }
+  ],
+  "after": {
+    "items": [
+      "Do not peel off polish. Remove it with remover",
+      "Cuticle oil in the evening",
+      "Watch for a change in colour, pain or lifting under the polish, and tell you",
+      "A week without polish every few changes"
+    ],
+    "why": "<b>Why:</b> peeling off polish takes layers off the plate, and a break from polish lets the plate recover and be seen."
+  },
+  "doctor": "Refer her to her GP if you see: a red, hot, swollen and painful nail fold (the same day, or NHS 111, NHS 24 in Scotland, if she cannot be seen that day). Painful blisters on the fingertip. A thick, yellow or crumbling nail, or a nail that lifts for no clear reason. A new dark band in the nail, or a mark on the skin of the hand that has changed. A wound or redness that does not pass within 48 hours of the treatment.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 1–2 weeks, with a check every time."
+      ],
+      [
+        "Records you must keep",
+        "A line for each nail at every visit: colour, thickness, lifting, fold. A significant change is photographed, with written consent."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> without a record, \"it has always been like that\" is a guess. With a record you know when it started."
+  },
+  "tip": "Set up a fixed template on the form, ten lines for ten fingers. After a few visits the check takes a minute and a half, and the client file tells the whole story of her nails.",
+  "glossary": [
+    [
+      "nail plate",
+      "The hard part of the nail, the part you put polish on."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury more easily leaves a dark mark."
+    ],
+    [
+      "PIH",
+      "A dark mark left after an injury to the skin or irritation. Common on darker skin and can last for months."
+    ],
+    [
+      "high-level disinfection",
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as nippers and scissors. Clean the tool before you disinfect it."
+    ],
+    [
+      "free edge",
+      "The part of the nail that sticks out beyond the fingertip. This is the part you shorten and shape."
+    ],
+    [
+      "nail fold",
+      "The live skin that covers the base of the nail and its sides. It is the seal that protects the nail matrix, and you do not cut it."
+    ],
+    [
+      "nail matrix",
+      "The area under the fold where the nail is formed. Damage to it leaves a flaw that grows out with the nail for months."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria, viruses and spores, in an autoclave or a dry heat oven. Required for every tool that has penetrated the skin or had blood on it."
+    ],
+    [
+      "cuticle nippers",
+      "Small, sharp nippers for trimming dead skin that is already detached. Not for cutting live skin."
+    ],
+    [
+      "buffer",
+      "A soft, very smooth file for smoothing and shining the plate. Single-use only."
+    ],
+    [
+      "sterilisation indicator",
+      "A strip on the sterilisation pouch that changes colour once the pouch has been through sterilisation. If the colour has not changed, the tools in the pouch have not been sterilised."
+    ]
+  ],
+  "purpose": "A quick polish change with a recorded check of every nail and every fold.",
+  "sources": [
+    "Ministry of Health uniform specification for item 1.4a (Israel; non-medical body treatments, manicure and pedicure): hygiene, disinfection and sterilisation",
+    "Business Licensing Regulations (proper sanitary conditions for non-medical businesses treating the human body) (Israel, 1992)",
+    "DermNet: a nail lifting from its bed, causes and cosmetic care",
+    "DermNet and NHS: fungal nail infection, signs and risk groups",
+    "DermNet: paronychia, acute and chronic",
+    "Study on changes in plate density after two weeks of polish (PMID 34783156, abstract)",
+    "General professional knowledge of manicure technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "25 minutes"
+    ],
+    [
+      "Depth",
+      "Nail plate only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Fine, with good ventilation"
+    ],
+    [
+      "Frequency",
+      "Every 1–2 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Applying new colour without looking at the plate",
+      "A check in a fixed order before every polish."
+    ],
+    [
+      "Writing \"normal\" for the whole hand",
+      "A separate line for each nail."
+    ],
+    [
+      "Covering a nail that has changed with polish so the client leaves looking nice",
+      "No coating. Show her, and refer her."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Before the new colour I look at your nails without polish. It takes a minute.\""
+    ],
+    [
+      "During",
+      "\"Can you see the white area here? It was not there last time. We should keep an eye on it, and if it grows, your GP should look at it.\""
+    ],
+    [
+      "After",
+      "\"It is all in my records. In a few changes we will do a week without polish, so the plate can recover and we can see it uncovered.\""
+    ]
+  ]
+}

@@ -1,0 +1,322 @@
+{
+  "id": "18-13-peeling-ridged-nails",
+  "chapter": 18,
+  "chapterTitle": "Manicure",
+  "number": "18.13",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Peeling and ridged nails",
+  "subtitle": "A nail that peels in layers at the tip, or has ridges along its length: less filing, less polish and remover, more oil and gloves. A change that appears suddenly in many nails is referred.",
+  "tags": [
+    "Depth: nail plate only",
+    "35 minutes",
+    "All skin types",
+    "Every 2–3 weeks, a two-month course"
+  ],
+  "what": {
+    "text": "A nail that peels in thin layers at the tip is a dry, brittle nail. You shorten it below the peeling area, seal the tip with a fine file, limit buffing and polish, and build a strengthening home routine with the client: oil, gloves and breaks from polish.",
+    "why": "<b>Why it works:</b> water, soap, acetone and filing dry out the [[nail plate]], and its layers separate. A small study found a change in the density of the plate after only two weeks of polish. When you remove the causes and bring back oil, the new nail that grows tends to peel less."
+  },
+  "suits": [
+    "A nail that peels in layers at the tip",
+    "Ridges along the nail, common with age",
+    "A nail that breaks after years of polish or gel (see also 19.17)",
+    "Hands that spend a lot of time in water"
+  ],
+  "contra": {
+    "items": [
+      "Inflammation of the nail fold (red, hot, swollen, painful, perhaps pus): do not treat the finger, and refer her to her GP the same day (see 18.21)",
+      "A cut, open wound or bleeding crack on the fingers: do not work on the area until it has closed",
+      "A thick, yellow or grey, crumbling nail: no coating, separate tools, and refer her (see 18.19)",
+      "Green or yellow colour under the plate: no coating, and refer her (see 18.20)",
+      "A new dark band in the nail, or a mark on the skin of the hand that has changed in shape, colour or size: do not treat over it, and refer her to her GP",
+      "A change that appears in many nails at once (lines across the nail, pits, a change in colour or shape): no coating, and refer her"
+    ],
+    "why": "<b>Why:</b> peeling at the tip is usually a matter of dryness and filing. A change that appears suddenly in several nails can be a sign of a skin condition, a medicine or a general health problem, and it is not cosmetic.",
+    "adapt": [
+      "A client who wants gel on a peeling nail: better to stop for a while and let the nail recover. If she still wants it, see 19.17",
+      "Nail hardener: only one approved for use, following the manufacturer, and not used for long periods without a break, because some contain formaldehyde, which dries and irritates",
+      "Pregnancy and breastfeeding: fine. Good ventilation, and polish and remover without a strong smell if she has nausea"
+    ]
+  },
+  "adjust": {
+    "intro": "A manicure looks simple, but the nail fold is easily injured. Before anything else, decide which group the client belongs to by the [[Fitzpatrick scale]], the form and what you see when you check her hands. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Thin, soft nails peeling on every finger, after years of gel, hands that do wet work, darker skin (Fitzpatrick IV–VI), pregnancy and breastfeeding.",
+      "m": "Peeling at the tip on several nails, a plate of normal thickness.",
+      "r": "Ridges only, no peeling, a strong plate."
+    },
+    "rows": [
+      [
+        "Soak",
+        "None",
+        "None",
+        "Short"
+      ],
+      [
+        "Filing",
+        "Very fine, in one direction only",
+        "Fine, in one direction",
+        "Fine, in one direction"
+      ],
+      [
+        "Buffer",
+        "None",
+        "None, a ridge-filling base coat instead",
+        "One light pass on a prominent ridge only"
+      ],
+      [
+        "Polish",
+        "A break from polish, oil only",
+        "A strengthening base coat only, or polish with breaks",
+        "Regular polish with breaks"
+      ],
+      [
+        "Remover",
+        "Acetone-free",
+        "Acetone-free",
+        "Gentle"
+      ],
+      [
+        "Work on the cuticle",
+        "A soft push with an orange stick only",
+        "A push with a rounded cuticle pusher, and lifting dead skin off the plate",
+        "A push and thorough lifting of dead skin off the plate"
+      ],
+      [
+        "Interval",
+        "Every 2 weeks",
+        "Every 2–3 weeks",
+        "Every 3 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> a thin, peeling nail loses more with every pass of the buffer and every clean with acetone. On darker skin a scratch on the fold can leave a dark mark ([[PIH]]). As the nail gets stronger, you return to polish gradually."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask how long she has been wearing polish or gel, how she removes it, and how many hours a day her hands are in water."
+      ],
+      [
+        "Before you start",
+        "Photograph the nails after she signs the {{form:photo-consent}}, so you can compare in two months."
+      ]
+    ],
+    "why": "<b>Why:</b> the nail renews itself slowly, and some of the change only shows after months. Without a photo it is hard to see."
+  },
+  "equipment": [
+    "A new very fine file",
+    "Acetone-free remover and pads",
+    "Cuticle oil and hand cream",
+    "A formaldehyde-free strengthening base coat, optional",
+    "New orange sticks",
+    "Nail clippers and a rounded cuticle pusher after high-level disinfection",
+    "Gloves and gauze"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "photo-consent",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask her to rest her hands on the towel, backs of the hands up, and check every finger in good light: the nail folds, the colour of the plate, thickness, lifting, wounds and warts. Check whether the peeling is on every nail or only some, and whether there are lines, pits or a change in colour.",
+      "why": "<b>Why:</b> the nail form asks about gel allergy, fungus, diabetes and wet work. Every answer changes the treatment, and a close check picks up what the client has not noticed.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "You see a red, swollen fold, a thick crumbling nail, a wart or a wound: stop and move to the right protocol in this chapter."
+    },
+    {
+      "title": "Preparing the station and hygiene",
+      "text": "Disinfect the work surface and lay out a clean towel and disposable paper. Wash your hands, and the client washes her hands at the basin. Metal tools come out of a closed container after [[high-level disinfection]]. Open a sterile pouch in front of the client and show her the date. A new file, buffer and orange stick.",
+      "why": "<b>Why:</b> under the hygiene specification this book follows (1.16), files, buffers and orange sticks are single-use, and nippers and scissors go through high-level disinfection between clients. That way fungi, warts and blood-borne viruses do not pass from client to client. The full detail is in 1.16.",
+      "check": "The surface is clean, the tools are ready within reach, and the single-use items are new.",
+      "stop": "A sterile pouch that is open, torn or undated, or whose indicator has not changed colour: do not use it."
+    },
+    {
+      "title": "Gentle polish removal",
+      "text": "Acetone-free remover, a pad left on the nail for a few seconds, and one slide from the base to the tip. Do not rub the peeling tip.",
+      "why": "<b>Why no rubbing:</b> rubbing a peeling tip pulls out more layers.",
+      "check": "The plate is clean and the tip has not peeled further."
+    },
+    {
+      "title": "Shortening below the peeling area",
+      "text": "Clip in a straight line a little below the separated layers, so that the new tip is whole. Then a very fine file, in one direction only, from the side to the centre.",
+      "why": "<b>Why shorten:</b> layers that have already separated will not stick back. A short, whole tip peels less than a long, damaged one.",
+      "check": "The tip is whole, with no separated layers.",
+      "stop": "The client feels pain at the tip: stop shortening, the nail is short enough."
+    },
+    {
+      "title": "Sealing the tip",
+      "text": "A fine file, held straight under the tip, in one light movement from the side to the centre. This closes the layers at the edge against each other.",
+      "why": "<b>Why:</b> a closed, smooth edge does not catch on clothes and does not open up in water.",
+      "check": "When you run a finger over the tip it is smooth and even."
+    },
+    {
+      "title": "Ridges",
+      "text": "Ridges along the nail do not need treatment. If they bother the client, a ridge-filling base coat smooths the look without filing. Only in the less strict column is one light pass of the buffer allowed on a prominent ridge.",
+      "why": "<b>Why not file:</b> to level a ridge you have to take a layer off the plate, and a nail that is already dry and peeling gets weaker still.",
+      "check": "The look is even, and the plate is no thinner."
+    },
+    {
+      "title": "Pushing back the skin",
+      "text": "Dry the finger and apply a little cuticle softener at the base. Hold an orange stick like a pencil, almost flat on the plate, and push the skin back in small movements from the centre out to the sides. Do not press on the [[nail fold]] itself.",
+      "why": "<b>Why almost flat:</b> an upright tip digs into the plate and leaves a groove, or goes under the fold and opens the seal that protects the [[nail matrix]].",
+      "check": "The fold moves back easily, and you can see a thin, clear strip of dead skin on the plate.",
+      "stop": "The client feels stinging or pain, or the skin goes red: stop pushing."
+    },
+    {
+      "title": "Oil and hand massage",
+      "text": "A drop of oil on each nail fold, massaged in with small circles of your thumb. Then hand cream and a 3–5 minute massage: strokes from the fingers to the wrist, circles in the palm, and a gentle pull along the length of each finger. Apply oil to the plate itself and the tip as well.",
+      "why": "<b>Why:</b> the oil gives flexibility back to the fold and the cuticle, and flexible skin does not crack or tear. The massage warms the hands and relaxes him.",
+      "check": "The folds are soft and shiny, and the client is relaxed.",
+      "stop": "Pain in a joint, swelling or broken skin: skip the area and massage with light stroking only."
+    },
+    {
+      "title": "Strengthening base coat or a break",
+      "text": "In the stricter column: oil only, no polish. In the standard column: clean the oil off the plate with a pad and acetone-free remover, then a thin coat of strengthening base coat, or polish with a plan for breaks. Explain the plan to the client in three sentences.",
+      "why": "<b>Why breaks:</b> polish and remover used without a break dry out the plate. The break lets the oil reach the plate itself.",
+      "check": "The client knows what she does at home and when she comes back."
+    },
+    {
+      "title": "After the client: tools and station",
+      "text": "Metal tools go into a container marked \"used\". Clean them with water, soap and a brush, rinse, dry with disposable paper, and pass them on for [[high-level disinfection]] following the specification. A tool that has had blood on it goes for [[sterilisation]] or in the bin. File, buffer and orange stick in the bin. Disinfect the surface and the bowl.",
+      "why": "<b>Why clean first:</b> disinfectant does not get through skin residue and dirt. A tool that has not been cleaned is not really disinfected, even if it sat in the container.",
+      "check": "The tools are in a closed, clean container, the sterilisation log is up to date if tools were sterilised, and the station is ready for the next client."
+    }
+  ],
+  "after": {
+    "items": [
+      "Oil on the nail and the fold twice a day, including the tip",
+      "Gloves for all wet work and for cleaning products",
+      "Acetone-free remover, and no more than once a week",
+      "Do not peel off polish, and do not use the nail as a tool for opening things",
+      "File in one direction only, never back and forth"
+    ],
+    "why": "<b>Why:</b> each of these takes away moisture or separates layers at the tip. The new nail will only grow strong if you remove the causes."
+  },
+  "doctor": "Refer her to her GP if you see: a change that appears in many nails at once (lines across the nail, small pits, lifting, a change in colour). A thick, yellow or crumbling nail. A new dark band in the nail. A red, swollen fold. Nails that keep peeling despite two months of the right routine.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 2–3 weeks for two months, then look at the photos together."
+      ],
+      [
+        "Records you must keep",
+        "A photo at every visit in the same lighting (with written consent), which nails are peeling, what the home routine is, and when she last had polish or gel."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> a nail grows slowly, and you only see the difference when you compare photos."
+  },
+  "tip": "Ask her how she opens cans and stickers. Many nails peel not because of polish but because they are used as a small screwdriver all day.",
+  "glossary": [
+    [
+      "ridges",
+      "Raised lines along the nail, from the base to the tip. Common with age and not a disease."
+    ],
+    [
+      "nail peeling",
+      "Separation of the tip into thin layers. Usually caused by dryness, water, acetone and filing."
+    ],
+    [
+      "nail plate",
+      "The hard part of the nail, the part you put polish on."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury more easily leaves a dark mark."
+    ],
+    [
+      "PIH",
+      "A dark mark left after an injury to the skin or irritation. Common on darker skin and can last for months."
+    ],
+    [
+      "high-level disinfection",
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as nippers and scissors. Clean the tool before you disinfect it."
+    ],
+    [
+      "nail fold",
+      "The live skin that covers the base of the nail and its sides. It is the seal that protects the nail matrix, and you do not cut it."
+    ],
+    [
+      "nail matrix",
+      "The area under the fold where the nail is formed. Damage to it leaves a flaw that grows out with the nail for months."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria, viruses and spores, in an autoclave or a dry heat oven. Required for every tool that has penetrated the skin or had blood on it."
+    ]
+  ],
+  "purpose": "To stop peeling at the tip and strengthen the new nail with the right routine.",
+  "sources": [
+    "Study on changes in plate density after two weeks of polish (PMID 34783156, abstract)",
+    "Review on gel polish safety: damage to the plate, allergy and lamps (PMC13217139)",
+    "Systematic review of skin disease from nail cosmetics (PMC12539760)",
+    "Health and Safety Authority (Ireland): safety at the nail station, dust, gloves and blood-borne viruses",
+    "Ministry of Health uniform specification for item 1.4a (Israel; non-medical body treatments, manicure and pedicure): hygiene, disinfection and sterilisation",
+    "General professional knowledge of manicure technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "35 minutes"
+    ],
+    [
+      "Depth",
+      "Nail plate only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Fine, with good ventilation"
+    ],
+    [
+      "Frequency",
+      "Every 2–3 weeks, a two-month course"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Buffing the ridges until they disappear",
+      "A ridge-filling base coat smooths the look without thinning the nail."
+    ],
+    [
+      "Filing back and forth on a peeling tip",
+      "In one direction, and finish by sealing the edge."
+    ],
+    [
+      "Leaving the separated layers",
+      "Shorten below them. They will not stick back."
+    ],
+    [
+      "Nail hardener every day without a break",
+      "Only as the manufacturer says, and formaldehyde-free if possible."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Your nails are dry, and that is why they peel. Let's try two months of a different routine and see in the photos.\""
+    ],
+    [
+      "During",
+      "\"I am shortening a little below the part that has peeled. It will not stick back, and a whole tip lasts longer.\""
+    ],
+    [
+      "After",
+      "\"Oil twice a day, on the tip too, and gloves for anything with water. And no opening cans with your nails.\""
+    ]
+  ]
+}

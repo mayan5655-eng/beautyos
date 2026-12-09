@@ -1,0 +1,324 @@
+{
+  "id": "18-18-onycholysis",
+  "chapter": 18,
+  "chapterTitle": "Manicure",
+  "number": "18.18",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Nail lifted from its bed (onycholysis)",
+  "subtitle": "The plate has lifted from the skin underneath and looks white at the tip: shorten it, do not clean underneath and do not coat the lifted area. Refer her when the cause is unclear, or there is colour or pain.",
+  "tags": [
+    "Depth: nail plate only",
+    "25 minutes",
+    "All skin types",
+    "Follow-up every 2–4 weeks"
+  ],
+  "what": {
+    "text": "In [[onycholysis]] the plate separates from the [[nail bed]], usually from the tip inwards. The lifted area is white and opaque with a sharp border. It does not stick back down, it only grows out. The manicure here makes sure the area does not grow: a short, dry nail, and no tools underneath.",
+    "why": "<b>Why it works:</b> the common causes are small repeated knocks, cleaning under the nail, water and chemicals. When you remove them, the new nail usually grows attached. Under the lifted area a damp space forms, and bacteria and fungi grow there easily."
+  },
+  "suits": [
+    "A nail with a white, lifted area at the tip, with no pain and no colour",
+    "A client who cleans under her nails with tools, or who does a lot of wet work",
+    "A nail that lifted after a long nail got caught, or after gel"
+  ],
+  "contra": {
+    "items": [
+      "The lifted area is green, yellow or brown: no coating, and refer her (see 18.20)",
+      "Pain, swelling or redness around the nail: refer her",
+      "Several nails lifting at once, with no clear cause: no coating, and refer her",
+      "A thick, yellow or grey, crumbling nail: no coating, separate tools, and refer her (see 18.19)",
+      "Gel, acrylic or an artificial nail on a lifted nail: no"
+    ],
+    "why": "<b>Why:</b> lifting can also come from fungus, psoriasis, the thyroid gland, an allergy to gel or medicines that increase sensitivity to the sun. These are not cosmetic, so when there is no clear cause, you refer her. A coating over the area seals moisture inside.",
+    "adapt": [
+      "The client is taking a new medicine, for example certain antibiotics, anti-inflammatories or acne medicines: note it on the form and suggest she asks the doctor who prescribed it",
+      "Lifting after gel: it may be an allergy to acrylates. Stop gel and refer her (see 19.20)",
+      "Pregnancy and breastfeeding: fine. Good ventilation, and polish and remover without a strong smell if she has nausea"
+    ]
+  },
+  "adjust": {
+    "intro": "A manicure looks simple, but the nail fold is easily injured. Before anything else, decide which group the client belongs to by the [[Fitzpatrick scale]], the form and what you see when you check her hands. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Several lifted nails, a lifted area that is growing, wet work, diabetes, darker skin (Fitzpatrick IV–VI), pregnancy and breastfeeding.",
+      "m": "One or two nails, with no colour and no pain, and a clear cause (a knock, a long nail).",
+      "r": "A small lifted area that is already getting shorter from visit to visit."
+    },
+    "rows": [
+      [
+        "Length",
+        "Very short, to the edge of the lifted area",
+        "Short, to the edge of the lifted area",
+        "Short"
+      ],
+      [
+        "Cleaning under the nail",
+        "None",
+        "None",
+        "None"
+      ],
+      [
+        "Polish",
+        "None",
+        "Regular polish only on the attached part, if at all",
+        "Regular polish only on the attached part"
+      ],
+      [
+        "Remover",
+        "Acetone-free",
+        "Acetone-free",
+        "Gentle"
+      ],
+      [
+        "Work on the cuticle",
+        "A soft push with an orange stick only",
+        "A push with a rounded [[cuticle pusher]], and lifting dead skin off the plate",
+        "A push and thorough lifting of dead skin off the plate"
+      ],
+      [
+        "Follow-up interval",
+        "Every two weeks",
+        "Every 2–4 weeks",
+        "Every 4 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> any water, product or tool under the lifted area makes it bigger and invites infection. In the stricter column you give up coating and any work near the area altogether. On darker skin irritation of the fold can leave a dark mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask when it started, on which nails, and whether there was gel, a knock, wet work or a new medicine."
+      ],
+      [
+        "Before you start",
+        "Photograph it, with consent, with a paper ruler (see 18.17), so you can see at the next visit whether the area has shrunk or grown."
+      ]
+    ],
+    "why": "<b>Why:</b> only comparing photos shows whether the nail is reattaching from the base or the area is spreading."
+  },
+  "equipment": [
+    "New clippers and a new fine file",
+    "Acetone-free remover",
+    "New orange sticks",
+    "Cuticle oil",
+    "A paper ruler and a phone for records",
+    "Gloves"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask her to rest her hands on the towel, backs of the hands up, and check every finger in good light: the nail folds, the colour of the plate, thickness, lifting, wounds and warts.",
+      "why": "<b>Why:</b> the nail form asks about gel allergy, fungus, diabetes and wet work. Every answer changes the treatment, and a close check picks up what the client has not noticed.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "You see a red, swollen fold, a thick crumbling nail, a wart or a wound: stop and move to the right protocol in this chapter."
+    },
+    {
+      "title": "Preparing the station and hygiene",
+      "text": "Disinfect the work surface and lay out a clean towel and disposable paper. Wash your hands, and the client washes her hands at the basin. Metal tools come out of a closed container after [[high-level disinfection]]. Open a sterile pouch in front of the client and show her the date. A new file, [[buffer]] and orange stick.",
+      "why": "<b>Why:</b> under the hygiene specification this book follows (1.16), files, buffers and orange sticks are single-use, and [[cuticle nippers]] and scissors go through high-level disinfection between clients. That way fungi, warts and blood-borne viruses do not pass from client to client. The full detail is in 1.16.",
+      "check": "The surface is clean, the tools are ready within reach, and the single-use items are new.",
+      "stop": "A sterile pouch that is open, torn or undated, or whose [[sterilisation indicator]] has not changed colour: do not use it."
+    },
+    {
+      "title": "Removing old polish",
+      "text": "Lay a pad soaked in remover on the nail, press for a few seconds and slide from the base to the tip in one movement. In the corners and along the sides, go over with an orange stick wrapped in cotton wool.",
+      "why": "<b>Why press and not rub:</b> pressing gives the remover time to dissolve the polish. Rubbing smears the colour onto the skin and dries out the fold.",
+      "check": "The plate is completely clean, at the sides and the tip too. Now you can see the real nail.",
+      "stop": "Under the polish there is green or yellow colour, or a lifted nail: stop and move to protocol 18.18, 18.19 or 18.20."
+    },
+    {
+      "title": "Checking and recording",
+      "text": "In strong light, look at every nail: where the white area starts, what colour is in it, and whether light pressure on the plate hurts. Photograph it with a ruler.",
+      "why": "<b>Why:</b> a white area with no colour and no pain, and a clear cause, is cosmetic. Colour, pain, or several nails with no cause are a reason to refer.",
+      "check": "There is a photo and a record for every lifted nail.",
+      "stop": "Green, yellow or brown colour, pain or swelling: stop and refer her."
+    },
+    {
+      "title": "Shortening to the edge of the area",
+      "text": "Clip in a straight line, as close as possible to the line where the plate is still attached, without cutting into the flesh. When the lifted area is large and shortening to its edge would expose the bed, shorten only to the fingertip, and refer her. Then a fine file in one direction.",
+      "why": "<b>Why shorten:</b> every lifted part is a lever. When it catches on something, it lifts more of the nail. A short nail does not catch.",
+      "check": "The tip is short and smooth, and no \"roof\" is left over a space.",
+      "stop": "The client feels pain: stop. Do not shorten into the flesh."
+    },
+    {
+      "title": "Do not clean underneath",
+      "text": "Do not put a stick, a pusher or a brush under the lifted area. If there is dirt, rinse with water and dry well with a pad, from the outside.",
+      "why": "<b>Why:</b> cleaning under the nail is one of the causes of lifting. Every tool there separates a little more of the plate.",
+      "check": "The area is dry and has not been touched from the inside."
+    },
+    {
+      "title": "Pushing back the skin",
+      "text": "Dry the finger and apply a little cuticle softener at the base. Hold an orange stick like a pencil, almost flat on the plate, and push the skin back in small movements from the centre out to the sides. Do not press on the [[nail fold]] itself.",
+      "why": "<b>Why almost flat:</b> an upright tip digs into the plate and leaves a groove, or goes under the fold and opens the seal that protects the [[nail matrix]].",
+      "check": "The fold moves back easily, and you can see a thin, clear strip of dead skin on the plate.",
+      "stop": "The client feels stinging or pain, or the skin goes red: stop pushing."
+    },
+    {
+      "title": "Coating or not",
+      "text": "In the stricter column, no polish at all. Otherwise, regular polish only on the attached part, not on the white area. No gel and no acrylic.",
+      "why": "<b>Why no gel:</b> a hard coating over a lifted nail adds weight and leverage, and seals moisture inside the space.",
+      "check": "The lifted area is uncovered and dry."
+    },
+    {
+      "title": "Oil and explanation",
+      "text": "Oil on the folds, not under the nail. Explain to the client that the white area will not reattach and has to grow out, and roughly how long that takes: months.",
+      "why": "<b>Why explain:</b> a client who expects it to disappear in a week will start digging underneath or ask for gel to hide it.",
+      "check": "She knows what not to do and when the follow-up is."
+    },
+    {
+      "title": "After the client: tools and station",
+      "text": "Metal tools go into a container marked \"used\". Clean them with water, soap and a brush, rinse, dry with disposable paper, and pass them on for [[high-level disinfection]] following the hygiene specification (1.16). A tool that has had blood on it goes for [[sterilisation]] or in the bin. File, buffer and orange stick in the bin. Disinfect the surface and the bowl.",
+      "why": "<b>Why clean first:</b> disinfectant does not get through skin residue and dirt. A tool that has not been cleaned is not really disinfected, even if it sat in the container.",
+      "check": "The tools are in a closed, clean container, the sterilisation log is up to date if tools were sterilised, and the station is ready for the next client."
+    }
+  ],
+  "after": {
+    "items": [
+      "Do not clean under the nail with any tool",
+      "Gloves for all wet work and chemicals",
+      "Keep the nail short, and clip it as it grows",
+      "No gel, acrylic or stick-on nails until the area has grown out",
+      "Green or yellow colour, pain or swelling: see her GP"
+    ],
+    "why": "<b>Why:</b> the lifted area only grows out when it is not separated further, and a damp space under the nail is a place for infection."
+  },
+  "doctor": "Refer her to her GP if the cause is unclear, or if the lifted area is green, yellow or brown. Also when there is pain or swelling, when several nails are lifting, or when the area grows despite the right routine. And also when the lifting started after a new medicine, or after gel with itching and redness.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Follow-up every 2–4 weeks until the lifted area has grown out. This takes months."
+      ],
+      [
+        "Records you must keep",
+        "A photo with a ruler at every visit, which nails, the edge of the area, the likely cause, and whether she was referred."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> this is how you see whether the nail is reattaching from the base, or the area is spreading and she needs referring."
+  },
+  "tip": "Ask whether she cleans under her nails with the tip of another nail or a pin. Very often that is the habit that starts the lifting, and she does not think about it at all.",
+  "glossary": [
+    [
+      "onycholysis",
+      "A nail that has lifted from its bed. The lifted part is white and opaque. It does not stick back down, it only grows out."
+    ],
+    [
+      "nail bed",
+      "The pink skin that the plate sits on and sticks to."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury more easily leaves a dark mark."
+    ],
+    [
+      "PIH",
+      "A dark mark left after an injury to the skin or irritation. Common on darker skin and can last for months."
+    ],
+    [
+      "high-level disinfection",
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as nippers and scissors. Clean the tool before you disinfect it."
+    ],
+    [
+      "nail fold",
+      "The live skin that covers the base of the nail and its sides. It is the seal that protects the nail matrix, and you do not cut it."
+    ],
+    [
+      "nail matrix",
+      "The area under the fold where the nail is formed. Damage to it leaves a flaw that grows out with the nail for months."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria, viruses and spores, in an autoclave or a dry heat oven. Required for every tool that has penetrated the skin or had blood on it."
+    ],
+    [
+      "cuticle nippers",
+      "Small, sharp nippers for trimming dead skin that is already detached. Not for cutting live skin."
+    ],
+    [
+      "cuticle pusher",
+      "A metal tool with a rounded, flat end for pushing back the skin, and at the other end a bevelled edge for lifting dead skin off the plate."
+    ],
+    [
+      "buffer",
+      "A soft, very smooth file for smoothing and shining the plate. Single-use only."
+    ],
+    [
+      "sterilisation indicator",
+      "A strip on the sterilisation pouch that changes colour once the pouch has been through sterilisation. If the colour has not changed, the tools in the pouch have not been sterilised."
+    ]
+  ],
+  "purpose": "To keep the lifted area from growing until the nail grows out attached, and to refer when needed.",
+  "sources": [
+    "DermNet: a nail lifting from its bed, causes and cosmetic care",
+    "Systematic review of skin disease from nail cosmetics (PMC12539760)",
+    "Review on gel polish safety: damage to the plate, allergy and lamps (PMC13217139)",
+    "Ministry of Health uniform specification for item 1.4a (Israel; non-medical body treatments, manicure and pedicure): hygiene, disinfection and sterilisation",
+    "Business Licensing Regulations (proper sanitary conditions for non-medical businesses treating the human body) (Israel, 1992)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "25 minutes"
+    ],
+    [
+      "Depth",
+      "Nail plate only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Fine, with good ventilation"
+    ],
+    [
+      "Frequency",
+      "Follow-up every 2–4 weeks"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Cleaning under the white area",
+      "No tool underneath. Rinse and dry from the outside."
+    ],
+    [
+      "Gel to hide the white",
+      "No hard coating until the area has grown out."
+    ],
+    [
+      "Promising it will reattach",
+      "Explain that it only grows out, over months."
+    ],
+    [
+      "Not asking about medicines and gel",
+      "Always ask. These are causes that need referral."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"The white part here is nail that has lifted from the skin. It will not stick back down, but we can keep it from spreading.\""
+    ],
+    [
+      "During",
+      "\"I am shortening it to where the nail is still attached, so it does not catch and lift further.\""
+    ],
+    [
+      "After",
+      "\"No cleaning underneath, gloves for anything with water, and keep it short. If the colour changes or it hurts, see your GP.\""
+    ]
+  ]
+}

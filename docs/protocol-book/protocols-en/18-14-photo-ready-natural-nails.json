@@ -1,0 +1,344 @@
+{
+  "id": "18-14-photo-ready-natural-nails",
+  "chapter": 18,
+  "chapterTitle": "Manicure",
+  "number": "18.14",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Photo-ready natural nails",
+  "subtitle": "Before a photo shoot, a production or an event: the same shape on all ten nails, tidy skin and a deep shine with no polish and no coating.",
+  "tags": [
+    "Depth: nail plate and dead skin only",
+    "50 minutes",
+    "All skin types",
+    "One or two days before the event"
+  ],
+  "what": {
+    "text": "A full manicure whose aim is how the hands look on camera: the same length and shape, a tidy [[nail fold]] with no tears, moisturised skin on the hands, and a natural shine from a shine [[buffer]] or a thin clear coat. All the work is checked in strong light and with the phone camera.",
+    "why": "<b>Why it works:</b> a camera magnifies every asymmetry, dry skin and hanging piece of skin. When the shape is even and the skin is moisturised, the nail looks well cared for even in a close-up."
+  },
+  "suits": [
+    "A product shoot, a production or a hand shoot",
+    "A wedding, an engagement or an event where hands are photographed",
+    "A client who does not want polish but wants well-groomed hands"
+  ],
+  "contra": {
+    "items": [
+      "Inflammation of the nail fold (red, hot, swollen, painful, perhaps pus): do not treat the finger, and refer her to her GP the same day (see 18.21)",
+      "A cut, open wound or bleeding crack on the fingers: do not work on the area until it has closed",
+      "A thick, yellow or grey, crumbling nail: no coating, separate tools, and refer her (see 18.19)",
+      "A wart on the finger or next to the nail: work around it and refer her (see 18.24)",
+      "Small, painful blisters on the fingertip: do not touch, and refer her to her GP",
+      "A new dark band in the nail, or a mark on the skin of the hand that has changed in shape, colour or size: do not treat over it, and refer her to her GP"
+    ],
+    "why": "<b>Why:</b> the cuticle and the nail fold are the seal that stops water and bacteria reaching the root of the nail. When the seal is injured or infected, manicure tools carry bacteria, fungi and warts from finger to finger and from client to client. An injury the day before a shoot shows on camera, so on a day like that you work especially gently.",
+    "adapt": [
+      "Shoot tomorrow: no [[cuticle nippers]] and no deep work on the fold. A little redness will show in the photo",
+      "One broken nail: shorten them all to its length, or repair it following 19.14",
+      "Pregnancy and breastfeeding: fine. Good ventilation, and polish and remover without a strong smell if she has nausea"
+    ]
+  },
+  "adjust": {
+    "intro": "A manicure looks simple, but the nail fold is easily injured. Before anything else, decide which group the client belongs to by the [[Fitzpatrick scale]], the form and what you see when you check her hands. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Thin skin or skin that injures easily (older age, blood-thinning medicines), diabetes, eczema or psoriasis on the hands, darker skin (Fitzpatrick IV–VI), skin that reddens easily, a thin nail, pregnancy and breastfeeding.",
+      "m": "Healthy nails and skin.",
+      "r": "Strong nails, a regular client whose skin does not react."
+    },
+    "rows": [
+      [
+        "Soak",
+        "Short, in lukewarm water, or no soak",
+        "A few minutes in lukewarm water",
+        "Until the skin softens"
+      ],
+      [
+        "Work on the cuticle",
+        "A soft push with an orange stick only",
+        "A push with a rounded [[cuticle pusher]], and lifting dead skin off the plate",
+        "A push and thorough lifting of dead skin off the plate"
+      ],
+      [
+        "Nippers",
+        "None, and never the day before",
+        "Only detached skin, and not the day before",
+        "Only detached skin"
+      ],
+      [
+        "Filing",
+        "A fine file, a little, in one direction",
+        "A fine file in one direction",
+        "A medium file to shorten, a fine one to finish"
+      ],
+      [
+        "Shine",
+        "A thin clear coat instead of a buffer",
+        "One shine pass",
+        "One shine pass"
+      ],
+      [
+        "How long before the event",
+        "Two days before, so any redness settles",
+        "One or two days before",
+        "The day before"
+      ],
+      [
+        "Massage",
+        "Soft stroking, no pressure on the joints",
+        "Medium",
+        "Medium to deep"
+      ]
+    ],
+    "why": "<b>Why:</b> thin skin and blood-thinning medicines bleed from any scratch. With diabetes a wound heals slowly and infects easily, and sometimes the client does not feel it. With eczema and psoriasis a small injury sets off a new flare in that spot. On darker skin a scratch next to the nail can leave a dark mark ([[PIH]]). In pregnancy good ventilation matters because of the fumes from polish and remover."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask when the shoot is, what is being photographed (a close-up or hands in the picture), and whether there is jewellery or a product the nails need to match."
+      ],
+      [
+        "Before you start",
+        "Strong light at the station, a phone ready for a check photo, and a picture of the shape the client wants."
+      ]
+    ],
+    "why": "<b>Why:</b> a product close-up needs a different precision from a wedding photo, and the timing of the shoot decides how much work you can do on the skin."
+  },
+  "equipment": [
+    "All the classic manicure equipment (18.1)",
+    "A new shine buffer",
+    "A thin clear coat",
+    "Cuticle oil and a hand cream that absorbs",
+    "Strong light and a phone for a check photo",
+    "An extra fine file for finishing",
+    "A magnifying glass"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask her to rest her hands on the towel, backs of the hands up, and check every finger in good light: the nail folds, the colour of the plate, thickness, lifting, wounds and warts. Ask when the shoot is, because that decides how much work you can do on the fold.",
+      "why": "<b>Why:</b> the nail form asks about gel allergy, fungus, diabetes and wet work. Every answer changes the treatment, and a close check picks up what the client has not noticed.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "You see a red, swollen fold, a thick crumbling nail, a wart or a wound: stop and move to the right protocol in this chapter."
+    },
+    {
+      "title": "Preparing the station and hygiene",
+      "text": "Disinfect the work surface and lay out a clean towel and disposable paper. Wash your hands, and the client washes her hands at the basin. Metal tools come out of a closed container after [[high-level disinfection]]. Open a sterile pouch in front of the client and show her the date. A new file, buffer and orange stick.",
+      "why": "<b>Why:</b> under the hygiene specification this book follows (1.16), files, buffers and orange sticks are single-use, and nippers and scissors go through high-level disinfection between clients. That way fungi, warts and blood-borne viruses do not pass from client to client. The full detail is in 1.16.",
+      "check": "The surface is clean, the tools are ready within reach, and the single-use items are new.",
+      "stop": "A sterile pouch that is open, torn or undated, or whose [[sterilisation indicator]] has not changed colour: do not use it."
+    },
+    {
+      "title": "Removing old polish",
+      "text": "Lay a pad soaked in remover on the nail, press for a few seconds and slide from the base to the tip in one movement. In the corners and along the sides, go over with an orange stick wrapped in cotton wool.",
+      "why": "<b>Why press and not rub:</b> pressing gives the remover time to dissolve the polish. Rubbing smears the colour onto the skin and dries out the fold.",
+      "check": "The plate is completely clean, at the sides and the tip too. Now you can see the real nail.",
+      "stop": "Under the polish there is green or yellow colour, or a lifted nail: stop and move to protocol 18.18, 18.19 or 18.20."
+    },
+    {
+      "title": "Setting length and shape",
+      "text": "Find the shortest nail and match all the others to it. Look at each hand from above, from the side and from the tip, and compare the two hands.",
+      "why": "<b>Why go by the shortest:</b> one short nail stands out in a photo far more than all of them being a little shorter.",
+      "check": "On the same hand and between the hands, the length and the curve are the same."
+    },
+    {
+      "title": "Shortening and shaping",
+      "text": "If the nail needs a lot taken off, cut first with nail clippers in a straight line. Hold the client's finger between your thumb and index finger, and hold the file at a slight angle under the [[free edge]]. File from the side towards the centre, in one direction, not back and forth. Finish with a very gentle pass along the edge, so no fibres are left.",
+      "why": "<b>Why in one direction:</b> filing back and forth separates the layers of the nail at the tip, and after a few days the tip peels.",
+      "check": "The shape is the same on all ten nails, and the edge is smooth when you run a finger over it.",
+      "stop": "The client feels heat or pain at the fingertip: stop filing that nail."
+    },
+    {
+      "title": "A short soak",
+      "text": "A clean bowl with lukewarm water and a little mild soap, or a bowl with a disposable liner. The client dips the fingertips of one hand, up to below the first joint, for a few minutes. Meanwhile you work on the other hand.",
+      "why": "<b>Why a short soak:</b> water softens the dead skin. A long soak swells and softens the plate, and a soft nail scratches easily under the buffer. The water is changed for every client.",
+      "check": "The skin around the nail is soft and slightly whitish.",
+      "stop": "The water is too hot for the client: add cold water. Test it on your own wrist first."
+    },
+    {
+      "title": "Pushing back the skin",
+      "text": "Dry the finger and apply a little cuticle softener at the base. Hold a metal cuticle pusher with a rounded end, or an orange stick, like a pencil, almost flat on the plate, and push the skin back in small movements from the centre out to the sides. Do not press on the [[nail fold]] itself.",
+      "why": "<b>Why almost flat:</b> an upright tip digs into the plate and leaves a groove, or goes under the fold and opens the seal that protects the [[nail matrix]].",
+      "check": "The fold moves back easily, and you can see a thin, clear strip of dead skin on the plate.",
+      "stop": "The client feels stinging or pain, or the skin goes red: stop pushing."
+    },
+    {
+      "title": "Lifting dead skin off the plate",
+      "text": "With the bevelled end of the pusher (the side made for scraping, not cutting), or the tip of an orange stick, gently scrape the [[cuticle]] off the plate in short movements towards the tip of the nail. The dead skin comes off like a thin, clear film.",
+      "why": "<b>Why only from the plate:</b> the cuticle is dead skin stuck to the plate, and it is fine to remove it. The fold above it is live skin, and any cut in it opens a way in for infection.",
+      "check": "The plate is smooth and clean near the base, and the fold is whole and soft.",
+      "stop": "A spot of blood appears: stop, put on a glove, press with sterile gauze, and the tool goes for [[sterilisation]]."
+    },
+    {
+      "title": "The skin line",
+      "text": "Check every fold with a magnifying glass. Gently lift any dead skin left on the plate. Trim a detached piece of skin only if the shoot is not tomorrow.",
+      "why": "<b>Why take care before a shoot:</b> a small cut goes red and swells for a day or two, and in a close-up it shows more than dead skin does.",
+      "check": "The skin line is even on every nail, with no tears and no redness.",
+      "stop": "Redness in the fold: leave it and apply oil."
+    },
+    {
+      "title": "Shine",
+      "text": "A shine buffer, one pass, light movements along the nail. Or, in the stricter column, a single thin coat of clear coat.",
+      "why": "<b>Why one pass:</b> shine comes from a smooth plate, not a thin one. Another pass takes off a layer without adding shine.",
+      "check": "An even shine that reflects the light in the same place on every nail."
+    },
+    {
+      "title": "Moisture and a camera check",
+      "text": "Oil on the folds, a hand cream that absorbs and a short massage following the column, then wipe off the excess. Photograph the hands with the phone in strong light, and zoom in. Correct what you see.",
+      "why": "<b>Why on camera:</b> your eye gets used to the hands during the treatment. The camera shows them as the photographer will see them.",
+      "check": "In the zoomed photo there is no hanging skin, uneven tip or redness."
+    },
+    {
+      "title": "After the client: tools and station",
+      "text": "Metal tools go into a container marked \"used\". Clean them with water, soap and a brush, rinse, dry with disposable paper, and pass them on for [[high-level disinfection]] following the specification. A tool that has had blood on it goes for [[sterilisation]] or in the bin. File, buffer and orange stick in the bin. Disinfect the surface and the bowl.",
+      "why": "<b>Why clean first:</b> disinfectant does not get through skin residue and dirt. A tool that has not been cleaned is not really disinfected, even if it sat in the container.",
+      "check": "The tools are in a closed, clean container, the sterilisation log is up to date if tools were sterilised, and the station is ready for the next client."
+    }
+  ],
+  "after": {
+    "items": [
+      "Until the shoot: gloves for all wet work and cleaning",
+      "Oil in the evening and on the morning of the shoot, and wipe it off before",
+      "Do not pull off any piece of skin, however small",
+      "No gardening or packing that puts the tips at risk"
+    ],
+    "why": "<b>Why:</b> one day of water, or one piece of skin pulled off, is enough to spoil how the result looks in the photo."
+  },
+  "doctor": "Refer her to her GP if you see: a red, hot, swollen and painful nail fold (the same day, or NHS 111, NHS 24 in Scotland, if she cannot be seen that day). Painful blisters on the fingertip. A thick, yellow or crumbling nail, or a nail that lifts for no clear reason. A new dark band in the nail, or a mark on the skin of the hand that has changed. A wound or redness that does not pass within 48 hours of the treatment.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Once before the shoot. For clients who are photographed often, a regular manicure every 2–3 weeks keeps the base in good shape."
+      ],
+      [
+        "Records you must keep",
+        "When the shoot is, what was done, and what you saw in the folds. If you photographed the result for your portfolio, only with written consent."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> next time you will know how long before a shoot her skin needs to settle."
+  },
+  "tip": "Photograph the hands from the side too. In product photos the hands often appear in profile, and that is where you see a ridge or a thick tip that you cannot see from above.",
+  "glossary": [
+    [
+      "nail fold",
+      "The live skin that covers the base of the nail and its sides. It is the seal that protects the nail matrix, and you do not cut it."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury more easily leaves a dark mark."
+    ],
+    [
+      "PIH",
+      "A dark mark left after an injury to the skin or irritation. Common on darker skin and can last for months."
+    ],
+    [
+      "high-level disinfection",
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as nippers and scissors. Clean the tool before you disinfect it."
+    ],
+    [
+      "free edge",
+      "The part of the nail that sticks out beyond the fingertip. This is the part you shorten and shape."
+    ],
+    [
+      "nail matrix",
+      "The area under the fold where the nail is formed. Damage to it leaves a flaw that grows out with the nail for months."
+    ],
+    [
+      "cuticle",
+      "A thin, clear layer of dead skin that sticks to the nail plate near the base. This is what you lift and remove gently."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria, viruses and spores, in an autoclave or a dry heat oven. Required for every tool that has penetrated the skin or had blood on it."
+    ],
+    [
+      "cuticle nippers",
+      "Small, sharp nippers for trimming dead skin that is already detached. Not for cutting live skin."
+    ],
+    [
+      "cuticle pusher",
+      "A metal tool with a rounded, flat end for pushing back the skin, and at the other end a bevelled edge for lifting dead skin off the plate."
+    ],
+    [
+      "buffer",
+      "A soft, very smooth file for smoothing and shining the plate. Single-use only."
+    ],
+    [
+      "sterilisation indicator",
+      "A strip on the sterilisation pouch that changes colour once the pouch has been through sterilisation. If the colour has not changed, the tools in the pouch have not been sterilised."
+    ]
+  ],
+  "purpose": "Even, tidy and shiny natural nails for the camera, with no polish and no injury.",
+  "sources": [
+    "Ministry of Health uniform specification for item 1.4a (Israel; non-medical body treatments, manicure and pedicure): hygiene, disinfection and sterilisation",
+    "Business Licensing Regulations (proper sanitary conditions for non-medical businesses treating the human body) (Israel, 1992)",
+    "DermNet: paronychia, acute and chronic",
+    "General professional knowledge of manicure technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "50 minutes"
+    ],
+    [
+      "Depth",
+      "Nail plate and dead skin only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Fine, with good ventilation"
+    ],
+    [
+      "Frequency",
+      "One or two days before the event"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Nippers the day before a close-up",
+      "No nippers. A little redness shows in the photo."
+    ],
+    [
+      "Matching them all to the longest nail",
+      "Match them all to the shortest."
+    ],
+    [
+      "Buffing until the plate is thin",
+      "One shine pass, or a clear coat."
+    ],
+    [
+      "Checking by eye only",
+      "Take a photo and zoom in, as the photographer will see it."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Tell me when the shoot is and what is being photographed. That decides how much I work on the skin today.\""
+    ],
+    [
+      "During",
+      "\"I am photographing your hands only to check. The photo is not kept unless you agree.\""
+    ],
+    [
+      "After",
+      "\"Until the shoot, gloves for anything with water, and oil in the evening. In the morning, wipe the oil off.\""
+    ]
+  ]
+}
