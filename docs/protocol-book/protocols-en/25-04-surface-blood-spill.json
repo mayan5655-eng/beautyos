@@ -1,0 +1,263 @@
+{
+  "id": "25-04-surface-blood-spill",
+  "chapter": 25,
+  "chapterTitle": "Business, hygiene and safety",
+  "number": "25.4",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Surface disinfection and blood spills",
+  "subtitle": "How to disinfect the work station at the start of the day and between clients, and what to do when there is blood or a body fluid on a surface.",
+  "tags": [
+    "Work procedure",
+    "2–5 minutes between clients",
+    "Every work station",
+    "Start of the day and between clients"
+  ],
+  "what": {
+    "text": "Surfaces that touch the client, the devices and your hands collect bacteria over the day. The hygiene specification this book follows (1.16) says to disinfect them with [[hypochlorite]] at the start of the day and after every client. When there is a [[blood spill]], absorb it first and then disinfect at a concentration ten times higher.",
+    "why": "<b>Why it matters:</b> viruses carried in blood, such as hepatitis, survive on a dry surface. An ordinary wipe spreads them around. A disinfectant at the right concentration and contact time destroys them."
+  },
+  "suits": [
+    "Treatment couch, trolley, manicure table, rests, device handles",
+    "The sink and the tool cleaning area",
+    "Everyone on the team who sets up a work station, including the cleaner"
+  ],
+  "contra": {
+    "items": [
+      "Disinfecting without first cleaning off visible dirt: it does not work. Clean, then disinfect",
+      "Mixing bleach with another cleaning product: not allowed. Mix it only with water",
+      "A reusable cloth for disinfecting between clients: no. Disposable wipes only"
+    ],
+    "why": "<b>Why:</b> dirt residue neutralises the product. Mixing with other products can release harmful fumes. A cloth carries what it picked up to the next work station.",
+    "adapt": [
+      "A device surface or upholstery the manufacturer says must not have chlorine on it: check in the manufacturer's instructions which product is allowed, and use a disposable cover",
+      "A strong smell bothers the client or you: air the room, and disinfect before the client comes in",
+      "Hands sensitive to the product: work gloves for all disinfecting"
+    ]
+  },
+  "adjust": {
+    "intro": "Here the columns are not decided by skin tone. They are decided by what is on the surface. When it is not clear whether there is blood, treat it as if there is.",
+    "who": {
+      "s": "Blood or a body fluid on the surface.",
+      "m": "A surface that touched the client during the treatment: couch, rest, trolley.",
+      "r": "Start of the day, and surfaces the client does not touch directly."
+    },
+    "rows": [
+      [
+        "Hypochlorite concentration",
+        "10,000 milligrams per litre",
+        "1,000 milligrams per litre",
+        "1,000 milligrams per litre"
+      ],
+      [
+        "Before disinfecting",
+        "Absorb the spill with disposable material",
+        "Remove visible dirt",
+        "Remove dust and visible dirt"
+      ],
+      [
+        "Contact time",
+        "At least 10 minutes",
+        "Until it dries, and at least 2 minutes",
+        "Until it dries, and at least 2 minutes"
+      ],
+      [
+        "Gloves",
+        "Disposable gloves. Two pairs when there is a lot of blood or when you pick up glass or a sharp object",
+        "Work gloves or disposable gloves",
+        "Work gloves"
+      ],
+      [
+        "Wipes",
+        "Disposable, into a sealed bag",
+        "Disposable",
+        "Disposable"
+      ],
+      [
+        "Records",
+        "Record it in the incident log (25.6)",
+        "Not needed for every wipe",
+        "In the daily cleaning chart"
+      ]
+    ],
+    "why": "<b>Why:</b> blood carries far more viruses than an ordinary surface, so the specification requires a concentration ten times higher. Absorbing it first stops the blood diluting the product."
+  },
+  "prep": {
+    "cards": [
+      [
+        "At the start of the day",
+        "Make up a fresh dilution following the product label, in a labelled bottle with the date."
+      ],
+      [
+        "Next to every work station",
+        "A closed spill kit: gloves, absorbent material, wipes, a bag, and disinfectant for the higher concentration."
+      ]
+    ],
+    "why": "<b>Why:</b> diluted bleach weakens over time and in the light, so make it up fresh. A ready kit saves searching while there is blood on the couch."
+  },
+  "equipment": [
+    "A hypochlorite product (bleach) with a label that shows the concentration",
+    "A labelled bottle for the dilution, and a measuring cylinder or jug",
+    "Disposable wipes",
+    "Disposable gloves and work gloves",
+    "Disposable absorbent material for spills (paper, gauze)",
+    "Sealable bags and a bin with a lid",
+    "Disposable couch roll"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Making up the dilution",
+      "text": "At the start of the day, make up a fresh dilution following the instructions on the label. Write the concentration and the date on the bottle.",
+      "why": "<b>Why:</b> the concentration in the product varies from one manufacturer to another, so you work it out from the label and not from habit.",
+      "check": "The bottle is labelled with the concentration and today's date.",
+      "stop": "It is not clear what concentration the product is: do not guess. Buy a product with a clear label."
+    },
+    {
+      "title": "Disinfecting at the start of the day",
+      "text": "Wipe the couch, trolley, rests and handles with a disposable wipe. Leave them wet until they dry, at least 2 minutes.",
+      "why": "<b>Why:</b> the contact time is what destroys the bacteria. Wiping and drying straight away is not enough.",
+      "check": "All the surfaces were wetted and stayed wet for at least 2 minutes."
+    },
+    {
+      "title": "Between clients",
+      "text": "Remove the paper and the linen. Clean off visible dirt, disinfect everything that touched the client, and put down fresh paper.",
+      "why": "<b>Why:</b> the specification requires disinfection after every client. The next client touches exactly the same places.",
+      "check": "The surface is dry and covered with clean paper before the next client comes in."
+    },
+    {
+      "title": "Blood spill: stop and gloves",
+      "text": "Stop the treatment, take care of the client first (25.6), and put on disposable gloves.",
+      "why": "<b>Why:</b> the client comes before the surface. Gloves protect you from viruses in the blood.",
+      "check": "The client has been taken care of, and the gloves are on."
+    },
+    {
+      "title": "Blood spill: absorbing",
+      "text": "Absorb the blood with disposable material, without smearing it to the sides. Put it in a bag.",
+      "why": "<b>Why:</b> if you pour disinfectant straight onto a lot of blood, the blood dilutes it and it works less well.",
+      "check": "No visible blood is left."
+    },
+    {
+      "title": "Blood spill: disinfecting at the high concentration",
+      "text": "Disinfect the area with hypochlorite at 10,000 milligrams per litre, leave it for at least 10 minutes, and wipe with a disposable wipe.",
+      "why": "<b>Why:</b> this is the concentration the specification sets for spills of blood and body fluids. For the contact time, the longer time is chosen, to be on the safe side.",
+      "check": "The area stayed wet with the product for at least 10 minutes.",
+      "stop": "The spill reached fabric upholstery or a carpet: record it and get advice on replacing it, because they cannot be disinfected properly."
+    },
+    {
+      "title": "Finishing and records",
+      "text": "The bag is sealed and goes in the bin with a lid. Take off the gloves and wash your hands. Record in the incident log what happened and what was done.",
+      "why": "<b>Why:</b> recording the incident shows at an inspection or after a complaint that the procedure was carried out.",
+      "check": "The bag is sealed, the hands are washed, and the record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "If there was blood in the treatment, the client knows what happened and what was done",
+      "She is welcome to ask how you disinfect the work station"
+    ],
+    "why": "<b>Why:</b> a short, calm explanation after a blood incident prevents worry and rumours. The client sees that there is a procedure and that it was carried out."
+  },
+  "doctor": "The procedure itself does not need a doctor. If you were exposed to a client's blood through a wound in your skin, in the eyes or in the mouth, get urgent medical advice the same day (25.6). If you breathed in strong fumes and find it hard to breathe, go out into the fresh air and get medical help.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "At the start of every day, after every client, and straight away for any spill."
+      ],
+      [
+        "Records",
+        "A daily cleaning chart by the work station, and an incident log for every blood spill. They are kept as part of the self-check plan."
+      ]
+    ],
+    "why": "<b>Why:</b> the specification requires a self-check plan that includes cleaning and disinfection. A signed chart shows it really happens and is not only written in the plan."
+  },
+  "tip": "Make up two bottles in different colours: one for the standard concentration and one for the high concentration for spills. Under the pressure of the moment with blood, the colour prevents a mistake.",
+  "glossary": [
+    [
+      "hypochlorite",
+      "The active ingredient in bleach. The basic surface disinfectant under the hygiene specification."
+    ],
+    [
+      "blood spill",
+      "Blood or a body fluid that has got onto a surface, the floor or equipment. It is dealt with at the high disinfectant concentration."
+    ],
+    [
+      "contact time",
+      "The time the surface stays wet with the disinfectant. The product works only during this time."
+    ]
+  ],
+  "purpose": "That every client lies on a clean, disinfected surface, and that spilt blood does not pass any further.",
+  "sources": [
+    "Ministry of Health uniform specification for licensing item 1.4a (Israel, 2026 edition): health chapter: section 3.12, hypochlorite at 1,000 and 10,000 milligrams per litre, contact time, disposable wipes; self-check plan",
+    "Professional glossary of hygiene terms (Israel; background research)",
+    "Contact time for a blood spill: the longer time in infection control sources was chosen, beyond the minimum in the specification. Check against the printed specification before printing"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "2–5 minutes per work station"
+    ],
+    [
+      "Depth",
+      "Procedure, no skin treatment"
+    ],
+    [
+      "Skin types",
+      "For every client"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "The same procedure for everyone"
+    ],
+    [
+      "Frequency",
+      "Start of the day, between clients and for every spill"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Spraying and wiping straight away",
+      "Leave it wet until it dries, and at least 2 minutes."
+    ],
+    [
+      "Diluting \"by eye\"",
+      "Measure following the label, and mark the concentration and date."
+    ],
+    [
+      "Pouring bleach straight onto blood",
+      "Absorb it first, then disinfect."
+    ],
+    [
+      "The same wipe for all the work stations",
+      "A disposable wipe for each work station."
+    ],
+    [
+      "Mixing bleach with a cleaning product",
+      "Only bleach and water."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"The work station was disinfected after the last client, and the paper is new.\""
+    ],
+    [
+      "During",
+      "\"I have stopped for a moment because there is a drop of blood. I am dealing with it and disinfecting, and then we will carry on.\""
+    ],
+    [
+      "After",
+      "\"Everything has been cleaned and disinfected following the procedure. If you have any questions, I am here.\""
+    ]
+  ]
+}

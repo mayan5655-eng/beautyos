@@ -1,0 +1,265 @@
+{
+  "id": "24-09-home-devices-guidance",
+  "chapter": 24,
+  "chapterTitle": "Home care plans",
+  "number": "24.9",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Guidance on home devices (LED, microcurrent)",
+  "subtitle": "A client who has bought a home device, LED or microcurrent: check that it suits her, teach safe use following its own instructions, and fit it around her treatments in the salon.",
+  "tags": [
+    "Depth: home routine",
+    "A 30-minute visit",
+    "All skin types, after a check",
+    "Follow-up every 6–8 weeks"
+  ],
+  "what": {
+    "text": "A guidance visit for a device the client already has. Go through the instruction booklet together, check the contraindications, and teach her to use it the way the manufacturer says. Home [[microcurrent]] and light (LED) devices are weaker than professional ones, but the contraindications are similar. You do not set strengths or times: everything follows the manufacturer's booklet.",
+    "why": "<b>Why it works:</b> a home device used the wrong way can irritate the skin, and in some situations it can be dangerous: a pacemaker, epilepsy, pregnancy, medicines that make the skin more sensitive to light. A client who uses the device in the same week as a peel in the salon adds irritation on top of irritation. Proper guidance prevents this."
+  },
+  "suits": [
+    "A client who has bought an LED or microcurrent device for home",
+    "A client who is asking whether to buy a device",
+    "A client on a course of treatments in the salon who uses a device at home",
+    "Darker skin, in the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: not in this plan. Postpone until after breastfeeding, and in the meantime offer a routine of cleansing, moisture and protection, and a gentle classic facial (3.1)",
+      "A pacemaker or any implanted electronic device, metal in the area (screws, plates, a brace on the teeth), epilepsy, heart disease or uncontrolled blood pressure: no microcurrent",
+      "Active cancer, reduced sensation in the area, under 18, a blood clot or inflamed veins, broken skin, recent surgery or injections in the area: no microcurrent",
+      "Epilepsy, light sensitivity, medicines or products that make the skin more sensitive to the sun: no LED",
+      "Melasma or a tendency to dark marks: no blue light"
+    ],
+    "why": "<b>Why:</b> an electric current can interfere with implanted devices and can affect epilepsy. Metal in the area concentrates the current and can heat up, and with reduced sensation she will not feel it if something burns. Flashing light can trigger a seizure, and some medicines make the skin sensitive to light. A home device does not let you skip this check.",
+    "adapt": [
+      "Retinol: do not apply it before the light. If she needs it, after",
+      "Sensitive skin: start with the shortest time in the booklet",
+      "A client on a course in the salon: no home device in the days before and after a strong treatment in the salon, as the two of you agree"
+    ]
+  },
+  "adjust": {
+    "intro": "Everyone uses the device following the manufacturer's booklet. The difference is in the pace and the caution. Decide the group by the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), melasma, sensitive skin or rosacea, regular medicines, a client on a course of peels in the salon.",
+      "m": "Fair to medium skin, not sensitive.",
+      "r": "Skin that is not sensitive and has already used the device without a reaction."
+    },
+    "rows": [
+      [
+        "[[patch test]] beforehand",
+        "LED: on the arm, following the booklet. Redness that does not go within the time given in the booklet: do not use it",
+        "LED: on the arm",
+        "Following the manufacturer's booklet"
+      ],
+      [
+        "Programme at the start",
+        "The shortest and gentlest in the booklet",
+        "Following the booklet, from the start",
+        "Following the booklet"
+      ],
+      [
+        "Blue light",
+        "Not on darker skin, with melasma or with a tendency to dark marks",
+        "According to the aim",
+        "According to the aim"
+      ],
+      [
+        "Eye protection",
+        "Always",
+        "Always",
+        "Always"
+      ],
+      [
+        "Around a treatment in the salon",
+        "A break before and after, as agreed with you",
+        "A break before and after a strong treatment",
+        "A break before and after a strong treatment"
+      ],
+      [
+        "Microcurrent on the neck",
+        "Only on the sides, not on the midline",
+        "Only on the sides",
+        "Only on the sides"
+      ]
+    ],
+    "why": "<b>Why:</b> on darker skin and with melasma, visible light can trigger [[PIH]] and dark marks, so there is no blue light. On sensitive skin start with the short programme, because even a weak device irritates skin that reacts."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her to bring the device and the instruction booklet."
+      ],
+      [
+        "Beforehand",
+        "Check that the device was sold through a proper channel where she lives, with instructions in a language she understands."
+      ]
+    ],
+    "why": "<b>Why:</b> without the booklet there is no way to know what is allowed with that particular device. And your guidance does not replace it."
+  },
+  "equipment": [
+    "The client's device and the instruction booklet",
+    "Protective glasses, if it is LED",
+    "Conductive gel following the manufacturer, if it is microcurrent",
+    "A printable home routine card"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "devices"
+  ],
+  "steps": [
+    {
+      "title": "Forms and contraindications",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}} and the {{form:devices}}. Go through the contraindications in the form and in the booklet together.",
+      "why": "<b>Why at home too:</b> contraindications do not depend on the place. A pacemaker is a pacemaker in the living room too.",
+      "check": "There is no contraindication.",
+      "stop": "There is a contraindication: she does not use the device, and you explain why."
+    },
+    {
+      "title": "Reading the booklet",
+      "text": "Read it together: what the device is for, how long, how many times a week, and where not to use it.",
+      "why": "<b>Why together:</b> clients skip the booklet and use the device \"by feel\".",
+      "check": "The client knows what it says."
+    },
+    {
+      "title": "Demonstration",
+      "text": "She switches it on herself, in front of you, on clean skin. LED: protective glasses, no make-up, no retinol beforehand. Microcurrent: gel following the manufacturer, slow movement, not on the midline of the neck and not over the thyroid gland.",
+      "why": "<b>Why she operates it:</b> only when she does it herself can you see what is not clear to her.",
+      "check": "She uses it correctly without help.",
+      "stop": "Pain, burning, redness that is getting stronger or an unpleasant sensation: stop."
+    },
+    {
+      "title": "Fitting it into the routine",
+      "text": "Write on the card together: which days, what time, and what she applies before and after.",
+      "why": "<b>Why:</b> a device without a fixed place in the routine becomes an ornament, or gets used every day.",
+      "check": "There are fixed days on the card."
+    },
+    {
+      "title": "Coordinating with the salon",
+      "text": "Note in her file that she has a device, and when she stops using it before and after treatments in the salon.",
+      "why": "<b>Why:</b> irritation from home and more irritation from the salon in the same week add up.",
+      "check": "There is a note in the file."
+    },
+    {
+      "title": "Expectations and follow-up",
+      "text": "Explain that home devices give a gentle, gradual change, and that she needs to keep at it. Book a follow-up (24.1).",
+      "why": "<b>Why:</b> a client who expects the result of a professional device is disappointed and uses it more.",
+      "check": "There is an appointment."
+    }
+  ],
+  "after": {
+    "items": [
+      "Use it only as the booklet says, no more often and no longer",
+      "LED: protective glasses, no make-up and no retinol beforehand",
+      "Microcurrent: not on the midline of the neck",
+      "Stop before and after treatments in the salon, as written on the card",
+      "Tell you about a new medicine, a pregnancy or an implanted device",
+      "Burning, pain or redness that does not go: stop and call you"
+    ],
+    "why": "<b>Why:</b> a home device is safe when it is used as the instructions say and with breaks. Most problems come from \"just a bit more\" and from using it in the same week as a salon treatment."
+  },
+  "doctor": "Refer her to her GP for: a burn, a blister or a new mark after use, redness or a rash that does not go, a headache or a neurological symptom after flashing light, and any doubt about an implanted device.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Guidance once, and a follow-up after 6–8 weeks."
+      ],
+      [
+        "Records to keep",
+        "The type of device, the contraindications checked, the guidance given, the days in the routine, and when she stops around salon treatments."
+      ]
+    ],
+    "why": "<b>Why:</b> when the skin reacts, you need to know there is a device at home and when she used it."
+  },
+  "tip": "Do not sell a device as a replacement for treatments in the salon, and do not frighten her off it. Present it as part of the routine, something you know about and coordinate. That way the client keeps coming, and does not hide from you what she does at home.",
+  "glossary": [
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI the darkest and rarely burns."
+    ],
+    [
+      "PIH",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."
+    ],
+    [
+      "patch test",
+      "Applying a new product to a small area, such as the inner arm or behind the ear, a few days before the face, to see whether the skin reacts."
+    ],
+    [
+      "microcurrent",
+      "A very weak electric current that passes through the skin between two contacts, in a treatment that aims at a fresher, more supple look. Not allowed with a pacemaker, epilepsy or pregnancy."
+    ],
+    [
+      "LED",
+      "A device that shines light of a particular colour on the skin, without heat. Usually red for ageing skin and blue for acne. Always with eye protection."
+    ]
+  ],
+  "purpose": "To make sure a home device suits the client, that she uses it as the manufacturer says, and that it is coordinated with her treatments in the salon.",
+  "sources": [
+    "Research review of device manufacturers: contraindications for microcurrent and light, protective glasses, a patch test on the arm, retinol after the light",
+    "Public instruction booklets for home devices: a patch test before the first use and a fixed routine (background research, no wording copied)",
+    "American Academy of Dermatology: red light, and visible light and melasma"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "A 30-minute visit"
+    ],
+    [
+      "Depth",
+      "Home routine"
+    ],
+    [
+      "Skin types",
+      "All, after a check"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No. Postpone, and offer a classic facial"
+    ],
+    [
+      "Frequency",
+      "Follow-up every 6–8 weeks"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Setting the time and strength for her \"from experience\"",
+      "Only following the booklet for her device."
+    ],
+    [
+      "Not asking about a pacemaker and epilepsy",
+      "Go through the contraindications, just as in the salon."
+    ],
+    [
+      "Blue light for a client with melasma",
+      "No blue."
+    ],
+    [
+      "Not knowing there is a device at home",
+      "Ask, and note it in the file."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Bring the device and the booklet. We will go through them together, and you will switch it on in front of me.\""
+    ],
+    [
+      "During",
+      "\"Glasses, no make-up, and no retinol beforehand. The retinol, if you need it, goes on afterwards.\""
+    ],
+    [
+      "After",
+      "\"In a week when you have a peel with me, the device has a rest. I have written on your card when.\""
+    ]
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "id": "25-07-daily-device-safety-check",
+  "chapter": 25,
+  "chapterTitle": "Business, hygiene and safety",
+  "number": "25.7",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Daily safety check for electrical devices",
+  "subtitle": "A short check at the start of every shift and before every client: cables, heads, electrodes, gel and the log. A device that has not passed it does not work today.",
+  "tags": [
+    "Work procedure",
+    "5 minutes per device",
+    "Every electrical device",
+    "Every shift"
+  ],
+  "what": {
+    "text": "Many burns and electric shocks from beauty devices start with a small fault that could have been seen: a cracked cable, a broken head, a dirty electrode, water near the electricity. A regular check at the start of the day catches most of these faults. A [[device log]] shows the check was done.",
+    "why": "<b>Why it matters:</b> the cosmetology curriculum this book follows (Ministry of Labour, Israel) includes a section on operating devices and their safety. In the practical exam, a therapist must show that she operates a device safely."
+  },
+  "suits": [
+    "Every device that plugs into the mains: steamer, galvanic, high frequency, ultrasonic, microcurrent, RF, LED, microdermabrasion, wax heater",
+    "Every therapist who operates a device, even if she did not buy it",
+    "A new device, a device back from repair, and a device that has not been used for a long time"
+  ],
+  "contra": {
+    "items": [
+      "A cracked cable, a hot or scorched plug, or a burning smell: do not switch it on",
+      "A cracked or broken head, [[electrode]] or glass: do not switch it on",
+      "A device that has been dropped or has got wet inside: do not switch it on until a service engineer has checked it"
+    ],
+    "why": "<b>Why:</b> a damaged cable or a wet device can cause an electric shock. A broken head can cut, and a cracked electrode can cause a burn.",
+    "adapt": [
+      "A client with a [[pacemaker]] or an implanted device: manual treatment only, no electrical device",
+      "Epilepsy or metal implants in the area: check in the {{form:devices}} what is not allowed with each device",
+      "Pregnancy and breastfeeding: no device treatments at all. Offer a gentle classic facial (3.1)",
+      "A device with instructions in a foreign language: ask the supplier for a translation before use"
+    ]
+  },
+  "adjust": {
+    "intro": "Here the columns are not decided by skin tone. They are decided by the type of device: how close it is to current passing through the body, to heat or to water. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Devices that pass current through the skin: galvanic, high frequency, microcurrent, RF.",
+      "m": "Devices with heat, suction or water: steamer, wax heater, microdermabrasion, hydro device.",
+      "r": "Devices with no current in the body: LED, magnifying lamp, cooling tools."
+    },
+    "rows": [
+      [
+        "Check before every client",
+        "Cable, head, electrode and full contact with the skin",
+        "Cable, head, water or wax",
+        "Cable and cleanliness"
+      ],
+      [
+        "Gel or contact medium",
+        "Following the manufacturer, enough to cover the whole contact area",
+        "Not relevant",
+        "Following the manufacturer"
+      ],
+      [
+        "On the skin beforehand",
+        "No alcohol, no jewellery and no metal in the area",
+        "Heat test on your own wrist",
+        "Protective glasses if the manufacturer requires them"
+      ],
+      [
+        "Questionnaire",
+        "{{form:devices}} at every first treatment and at every change in health",
+        "{{form:devices}} at the first treatment",
+        "{{form:devices}} at the first treatment"
+      ],
+      [
+        "Client alone with a device switched on",
+        "Never",
+        "Never",
+        "Never"
+      ],
+      [
+        "Log",
+        "A signed daily check",
+        "A signed daily check",
+        "Check every shift, and record it in the log once a week in a signed line"
+      ]
+    ],
+    "why": "<b>Why:</b> current passing through the skin needs even contact, because partial contact concentrates the current in a small spot and can cause a burn. Alcohol on the skin under an electrical device is a fire risk and an irritant."
+  },
+  "prep": {
+    "cards": [
+      [
+        "At the start of the shift",
+        "Devices unplugged, cables laid out for checking, electrodes and heads clean and disinfected."
+      ],
+      [
+        "Surroundings",
+        "The device away from water and flammable materials. Dry hands. A socket without an overloaded extension lead."
+      ]
+    ],
+    "why": "<b>Why:</b> checking a device while it is unplugged is safer. Water near electricity, and an extension lead overloaded with several hot devices, are the common causes of faults."
+  },
+  "equipment": [
+    "The manufacturer's instructions for every device, available in the room",
+    "A device log, printed or digital",
+    "New heads, electrodes and single-use parts in stock",
+    "Gel or contact medium following the manufacturer",
+    "A cleaning and disinfecting product the manufacturer allows",
+    "A \"do not use\" label for a faulty device"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "devices",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Questionnaire and today's devices",
+      "text": "The client fills in the {{form:general}}, the {{form:devices}} and the {{form:treatment-consent}}. Check in advance which devices will be used today.",
+      "why": "<b>Why:</b> a pacemaker, epilepsy and metal implants change the whole plan, and you need to know about them before you switch anything on.",
+      "check": "The questionnaire is complete, and there is nothing that rules out the device.",
+      "stop": "There is a pacemaker or an implanted device: manual treatment only."
+    },
+    {
+      "title": "Cable and plug",
+      "text": "Run your hand along the whole length of the cable. Look for a crack, a cut, a sharp kink or a bare wire. Check that the plug is intact and not scorched.",
+      "why": "<b>Why:</b> most electrical faults start with a cable that has been crushed under the trolley or bent again and again.",
+      "check": "The cable is intact along its whole length.",
+      "stop": "Any fault in the cable: a \"do not use\" label, and take it out of the room."
+    },
+    {
+      "title": "Heads, electrodes and glass",
+      "text": "Check that there is no crack, break or residue. Hold glass electrodes up and check them against the light.",
+      "why": "<b>Why:</b> a cracked electrode can break on the skin and cut, and uneven contact concentrates heat.",
+      "check": "The head is intact, clean and disinfected.",
+      "stop": "A crack or break: replace the head before the client."
+    },
+    {
+      "title": "Test run",
+      "text": "Switch the device on without a client. Check that the lights, the screen and the strength respond as usual, and that there is no unusual noise, smell or heat.",
+      "why": "<b>Why:</b> a device that behaves differently from yesterday shows a sign before it fails on the client.",
+      "check": "The device responds as it always does, and starts from the lowest strength.",
+      "stop": "Noise, a smell, heat or an unexpected response: switch it off, unplug it and call the supplier."
+    },
+    {
+      "title": "Before the client",
+      "text": "Clean, dry skin, no alcohol. Take off jewellery. Gel or contact medium following the manufacturer. Start at the lowest strength following the manufacturer's instructions and your training.",
+      "why": "<b>Why:</b> alcohol is flammable, and metal jewellery concentrates current and heat.",
+      "check": "The client understands that she should say straight away if it is hot, prickly or unpleasant.",
+      "stop": "The client feels burning, pain or unusual heat: stop straight away."
+    },
+    {
+      "title": "During the treatment",
+      "text": "Do not leave the room while the device is on, not even for a moment. Ask the client how she feels.",
+      "why": "<b>Why:</b> a burn can develop in seconds, and a client on her own does not always know how to switch the device off.",
+      "check": "You are next to the client the whole time."
+    },
+    {
+      "title": "End of the shift and the log",
+      "text": "Clean and disinfect following the manufacturer, unplug, and record in the log: date, device, working or not, and who checked it.",
+      "why": "<b>Why:</b> the log shows when a fault started and who saw it, and protects you if there is a complaint.",
+      "check": "The line in the log is complete and signed."
+    }
+  ],
+  "after": {
+    "items": [
+      "If redness that does not go, a blister or a mark that looks like a burn appears, the client calls you straight away",
+      "If she starts a new medicine, has an implant fitted or becomes pregnant, she tells you before the next treatment"
+    ],
+    "why": "<b>Why:</b> a burn from a device does not always show straight away. A change in the client's health can turn an allowed device into a forbidden one."
+  },
+  "doctor": "The client feels severe pain, sees a blister, or the skin looks white or grey after a device: cool it with lukewarm water and refer her for medical advice (her GP, or NHS 111, NHS 24 in Scotland, if it is urgent). Dizziness, an irregular pulse or a seizure during a device treatment: switch it off straight away and call 999. An electric shock to a client or a therapist: do not touch her until the power is off, and call 999.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "At the start of every shift and before every client. Periodic servicing on the manufacturer's schedule."
+      ],
+      [
+        "Records",
+        "The device log, service and repair invoices, and the manufacturer's instructions. Keep them as part of the self-check plan."
+      ]
+    ],
+    "why": "<b>Why:</b> if a client is injured, the first question will be when the device was last checked. The log answers it."
+  },
+  "tip": "Photograph every device on the day it is new: cable, head and screen. When something looks different to you, you have a photo to compare it with.",
+  "glossary": [
+    [
+      "electrode",
+      "The part of an electrical device that touches the skin and passes the current. It needs full, even contact."
+    ],
+    [
+      "pacemaker",
+      "A device implanted in the body that regulates the heart rhythm. Current from a beauty device can interfere with it."
+    ],
+    [
+      "device log",
+      "A record of checks, faults, servicing and repairs for every device in the business."
+    ]
+  ],
+  "purpose": "To catch a fault in a device before it injures the client or you.",
+  "sources": [
+    "Research on device manufacturers: checking before use, cables, heads, single-use parts, no alcohol under an electrical device, not leaving the client alone (background research, no wording copied)",
+    "Ministry of Labour cosmetology curriculum (601) and practical exam guidelines (Israel): technologies and devices section, operation and safety",
+    "Contraindications for electrical devices from manufacturers' training booklets and European regulators (background research)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "5 minutes per device"
+    ],
+    [
+      "Depth",
+      "Procedure, no skin treatment"
+    ],
+    [
+      "Skin types",
+      "For every client"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No devices in pregnancy or breastfeeding"
+    ],
+    [
+      "Frequency",
+      "Every shift and before every client"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Switching on and checking \"during the treatment\"",
+      "Check before the client comes in."
+    ],
+    [
+      "Wiping with alcohol and switching on straight away",
+      "Clean, dry skin, no alcohol under the device."
+    ],
+    [
+      "Leaving the room for a minute",
+      "Never leave a client alone with a device switched on."
+    ],
+    [
+      "Mending a cable with insulating tape",
+      "A damaged cable goes out of use until a professional repairs it."
+    ],
+    [
+      "Starting at the previous client's strength",
+      "Always start at the lowest strength."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I checked the device this morning. If anything feels hot, prickly or unpleasant, tell me straight away and I will stop.\""
+    ],
+    [
+      "During",
+      "\"How does that feel now? Pleasantly warm or too hot?\""
+    ],
+    [
+      "After",
+      "\"If you see redness that does not go or a blister, call me straight away.\""
+    ]
+  ]
+}

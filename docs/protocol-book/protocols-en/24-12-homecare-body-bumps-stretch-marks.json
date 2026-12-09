@@ -1,0 +1,265 @@
+{
+  "id": "24-12-homecare-body-bumps-stretch-marks",
+  "chapter": 24,
+  "chapterTitle": "Home care plans",
+  "number": "24.12",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Body care at home for bumps and stretch marks",
+  "subtitle": "A body routine for small bumps on the arms and thighs and for stretch marks: gentle exfoliation, regular moisture and massage. An improvement in texture and look, not erasing them.",
+  "tags": [
+    "Depth: home routine",
+    "A 30-minute visit",
+    "All skin types",
+    "Follow-up every 6–8 weeks"
+  ],
+  "what": {
+    "text": "A routine for two common body conditions. [[keratosis pilaris]]: small, rough bumps on the arms and thighs. Treat it with gentle chemical exfoliation (a body cream with lactic acid or urea, following the manufacturer) and regular moisture. [[stretch marks]]: moisture, massage and cosmetic ingredients such as hyaluronic acid and centella. In both, the aim is better texture and a better look.",
+    "why": "<b>Why it works:</b> in keratosis pilaris, keratin collects in the openings of the hair follicles and forms small plugs. Gentle chemical exfoliation softens them, and moisture stops them coming back quickly. Stretch marks are a tear in the deep layer of the skin. Fresh, red marks respond better than old, white ones. A cream does not erase them, but moisture and massage improve the texture."
+  },
+  "suits": [
+    "Small, rough bumps on the arms, thighs or buttocks",
+    "Fresh (red) or old (white) stretch marks",
+    "Dry, rough body skin",
+    "Darker skin, in the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "Itchy, uniform bumps on the upper back and chest, without blackheads, that do not respond to acne treatment: suspected fungal infection of the follicles. Refer her to her GP",
+      "Stretch marks that appear suddenly, many of them, with no clear reason such as pregnancy, growth or a change in weight: refer her to her GP",
+      "Eczema, a rash, infection or broken skin in the area: do not treat the area, and refer her to her GP"
+    ],
+    "why": "<b>Why:</b> sudden stretch marks can be a sign of a hormonal problem or of steroid use. Itchy bumps on the back that look like acne are sometimes a fungal infection, which needs medical treatment.",
+    "adapt": [
+      "Pregnancy and breastfeeding: only after a conversation. No acids at all and no retinol. Moisture (low-strength urea is possible), an oil or a rich cream, and gentle massage",
+      "Darker skin: the stricter column, because rubbing and irritation leave dark marks",
+      "Sensitive skin: low-strength urea instead of an acid",
+      "Skin that was shaved or waxed in the last day: no exfoliating cream on that area"
+    ]
+  },
+  "adjust": {
+    "intro": "How fast to start exfoliating depends on the skin. Decide the group by the [[Fitzpatrick scale]] and the {{form:body}}. When in doubt, the stricter column. Everyone starts at the low end.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), sensitive or atopic skin, skin prone to dark marks, pregnancy and breastfeeding.",
+      "m": "Fair to medium skin, not sensitive.",
+      "r": "Thick body skin that is not sensitive and has already used a cream with acid without irritation."
+    },
+    "rows": [
+      [
+        "Chemical exfoliation",
+        "Low-strength urea. In pregnancy no acids",
+        "A cream with lactic acid or urea, following the manufacturer",
+        "A cream with lactic acid or urea, following the manufacturer"
+      ],
+      [
+        "[[patch test]]",
+        "Several days on a small area",
+        "Several days on a small area",
+        "24 hours on a small area"
+      ],
+      [
+        "Frequency at the start",
+        "A few evenings a week",
+        "Every other evening",
+        "Every other evening"
+      ],
+      [
+        "Rubbing or scrub",
+        "None",
+        "None",
+        "Gentle, rarely"
+      ],
+      [
+        "Moisture",
+        "Twice a day, on damp skin",
+        "Twice a day",
+        "Once or twice a day"
+      ],
+      [
+        "Sun on the area",
+        "Protection on exposed areas",
+        "Protection on exposed areas",
+        "Protection on exposed areas"
+      ]
+    ],
+    "why": "<b>Why:</b> on darker skin, hard rubbing of the bumps leaves [[PIH]] that shows more than the bumps themselves. That is why the stricter column gives up rubbing and starts with the gentle ingredient."
+  },
+  "prep": {
+    "cards": [
+      [
+        "At the visit",
+        "Look at the area and record in the {{form:body}}: the type of bumps, the colour of the stretch marks, and when they appeared."
+      ],
+      [
+        "Ask",
+        "Pregnancy, medicines, steroids, and what she applies and scrubs with now."
+      ]
+    ],
+    "why": "<b>Why:</b> fresh marks respond differently from old ones. And aggressive scrubbing at home is often part of the problem."
+  },
+  "equipment": [
+    "A printable home routine card",
+    "Samples for a patch test",
+    "A camera and consistent lighting, only with consent"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "body",
+    "photo-consent",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Forms and assessment",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. Fill in the {{form:body}} together.",
+      "why": "<b>Why:</b> itchy bumps on the back, or sudden stretch marks, are not for a home routine.",
+      "check": "The bumps and marks look ordinary, and there is an explanation for them.",
+      "stop": "Itchy, uniform bumps on the back, or sudden marks with no reason: refer her to her GP."
+    },
+    {
+      "title": "No rubbing",
+      "text": "Explain: no harsh scrub, no loofah and no trying to squeeze the bumps.",
+      "why": "<b>Why:</b> rubbing irritates, reddens and leaves dark marks. The bumps do not come off with it.",
+      "check": "The client gives up the rubbing."
+    },
+    {
+      "title": "Gentle exfoliation",
+      "text": "Choose a body cream following the table and the manufacturer. First a test on a small area, then at the frequency in the table. Not on skin shaved that day.",
+      "why": "<b>Why chemical and not mechanical:</b> the ingredient softens the plug in the follicle without rubbing the skin around it.",
+      "check": "The client knows what, where and when.",
+      "stop": "Burning, redness or itching in the test: step down to low-strength urea, or leave it out."
+    },
+    {
+      "title": "Moisture and massage",
+      "text": "Body cream or oil twice a day, on slightly damp skin after a shower. On stretch marks: gentle massage with a moisturiser, with hyaluronic acid or centella if she wants.",
+      "why": "<b>Why on damp skin:</b> the moisture stays in the skin, and the cream spreads easily.",
+      "check": "She knows the routine."
+    },
+    {
+      "title": "Expectations",
+      "text": "Explain: the bumps improve, but come back if she stops. Fresh stretch marks can improve in colour and texture, old ones less. No cream erases them.",
+      "why": "<b>Why say it:</b> a client who expects them to vanish stops in the second month. A client who expects an improvement carries on.",
+      "check": "The client understands what to expect."
+    },
+    {
+      "title": "Photos and follow-up",
+      "text": "Take photos in the same lighting, only with a signed {{form:photo-consent}}. Book a follow-up (24.1). In the salon, body treatments follow chapter 21.",
+      "why": "<b>Why:</b> change on the body is slow, and without a photo you do not see it.",
+      "check": "There is a photo and an appointment."
+    }
+  ],
+  "after": {
+    "items": [
+      "The exfoliating cream only on the evenings on the card, not on skin shaved that day",
+      "Moisture twice a day, on slightly damp skin",
+      "No harsh scrub and no squeezing bumps",
+      "Sun protection on exposed areas, especially with an acid",
+      "Burning or a rash: stop the cream and call you"
+    ],
+    "why": "<b>Why:</b> both conditions are long-term. What keeps the improvement is a regular, gentle routine, not one strong treatment."
+  },
+  "doctor": "Refer her to her GP for: itchy, uniform bumps on the upper back and chest that do not respond to treatment, sudden stretch marks, many of them, with no clear reason, eczema, a rash or infection in the area, and a reaction to a cream that does not go after she stops it.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "A follow-up after 6–8 weeks, then following 24.1."
+      ],
+      [
+        "Records to keep",
+        "The areas, the type of bumps and the colour of the marks, the cream and the frequency, and photos in the same lighting only with written consent."
+      ]
+    ],
+    "why": "<b>Why:</b> on the body, improvement is slow and the areas are large. The photos show the change the client does not see in the mirror."
+  },
+  "tip": "Do not sell a stretch mark cream as the answer. Offer a routine of moisture and massage, and explain honestly what she can expect. A client who heard the truth from you comes back to you, not to whoever made her promises.",
+  "glossary": [
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI the darkest and rarely burns."
+    ],
+    [
+      "PIH",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."
+    ],
+    [
+      "patch test",
+      "Applying a new product to a small area, such as the inner arm or behind the ear, a few days before the face, to see whether the skin reacts."
+    ],
+    [
+      "keratosis pilaris",
+      "Small, rough bumps on the arms, thighs and buttocks, from keratin that collects in the openings of the hair follicles. Common and harmless, and it improves with gentle exfoliation and moisture."
+    ],
+    [
+      "stretch marks",
+      "Lines in the skin from a tear in the deep layer, after pregnancy, growth or a change in weight. Red at first, and white over time."
+    ]
+  ],
+  "purpose": "To improve the texture and look of bumps on the body and of stretch marks, with a gentle, regular home routine.",
+  "sources": [
+    "Research review on body treatments: exfoliation for bumps, stretch marks, hyaluronic acid and centella, honest expectations and referral",
+    "DermNet: fungal infection of the follicles on the back and chest",
+    "Scientific review on stretch marks: fresh marks compared with old ones, and treatments that are medical",
+    "Research review on pregnancy: avoiding acids and retinol over a large area"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "A 30-minute visit"
+    ],
+    [
+      "Depth",
+      "Home routine"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, no acids and no retinol"
+    ],
+    [
+      "Frequency",
+      "Follow-up every 6–8 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "A harsh scrub for bumps",
+      "Gentle chemical exfoliation and moisture."
+    ],
+    [
+      "Promising that stretch marks will disappear",
+      "An improvement in texture and colour, not erasing them."
+    ],
+    [
+      "An acid on skin shaved that day",
+      "Wait a day."
+    ],
+    [
+      "Treating itchy bumps on the back like acne",
+      "Refer her to her GP if they do not respond."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"These bumps do not come off with scrubbing. They usually get better with a gentle cream and moisture, every day.\""
+    ],
+    [
+      "During",
+      "\"We will test the cream on a small area first. If it stings, we will change it.\""
+    ],
+    [
+      "After",
+      "\"Stretch marks do not get erased. But with moisture and massage they can become softer and less noticeable, especially while they are still red.\""
+    ]
+  ]
+}

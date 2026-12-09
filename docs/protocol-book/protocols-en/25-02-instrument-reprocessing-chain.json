@@ -1,0 +1,282 @@
+{
+  "id": "25-02-instrument-reprocessing-chain",
+  "chapter": 25,
+  "chapterTitle": "Business, hygiene and safety",
+  "number": "25.2",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "The tool reprocessing chain: cleaning, disinfection, sterilisation and storage",
+  "subtitle": "What to do with every reusable tool after a client. The type of contact with the skin decides whether disinfection is enough, or whether it must be sterilised or thrown away.",
+  "tags": [
+    "Work procedure",
+    "15–30 minutes per round of tools",
+    "Every reusable tool",
+    "After every client"
+  ],
+  "what": {
+    "text": "Reprocessing a tool is always a chain in the same order: [[cleaning]], then [[disinfection]] or [[sterilisation]], then drying and closed storage. The level is decided by the contact: a tool that did not touch the client needs low-level disinfection. A tool that touched broken skin needs [[high-level disinfection]]. A tool that penetrated the skin, even by accident, must be sterilised or thrown away.",
+    "why": "<b>Why it matters:</b> disinfection does not work on a dirty tool, because skin residue and grease protect the bacteria. That is why cleaning always comes first. Infections, warts and fungus passed on by tools are documented in the literature after waxing, threading and manicure."
+  },
+  "suits": [
+    "Every reusable tool: tweezers, extraction loop, scissors, nail clippers, metal spatulas, bowls",
+    "Device heads and parts that can be taken apart and immersed",
+    "A salon that works with reusable tools, whatever its size"
+  ],
+  "contra": {
+    "items": [
+      "A porous item (wood, fabric, sponge, file, buffer): not reprocessed. Throw it away after one client",
+      "A tool that penetrated the skin when you have no steriliser: do not disinfect it and put it back. Throw it away, or switch to single-use",
+      "A tool that is cracked, rusty or has a damaged tip: take it out of use"
+    ],
+    "why": "<b>Why:</b> in a porous item, material soaks inside, and no disinfection reaches it there. A cracked or rusty tool holds dirt in its cracks, so it does not come out clean either.",
+    "adapt": [
+      "A device that cannot be immersed (a device head, a handle): cover it with a sealed disposable cover, and after the client wipe it with detergent and disinfectant",
+      "A tool that touched diseased skin, a diseased nail or body fluids: sterilise it or throw it away, even if it did not penetrate the skin",
+      "An ultrasonic cleaner for tools: use it only for the cleaning step, and after it you still disinfect or sterilise"
+    ]
+  },
+  "adjust": {
+    "intro": "Here the columns are not decided by skin tone. They are decided by what the tool did to the last client's skin. When in doubt whether a tool penetrated the skin, treat it as if it did.",
+    "who": {
+      "s": "A tool that penetrated the skin or touched blood, deliberately or by accident: a needle, a lancet, clippers that cut, tweezers that drew blood.",
+      "m": "A tool that touched broken skin without penetrating it: tweezers, an extraction loop, nail scissors, clippers.",
+      "r": "A tool used on intact skin or that did not touch the client: a spatula, hair scissors, a mask bowl, a lamp, a magnifying glass."
+    },
+    "rows": [
+      [
+        "Level of treatment for the tool",
+        "[[sterilisation]], or disposal in a [[clinical waste]] container",
+        "[[high-level disinfection]]",
+        "Intermediate-level disinfection (intact skin) or low-level (no contact)"
+      ],
+      [
+        "Straight after use",
+        "Straight into a rigid container for reprocessing, or into clinical waste",
+        "Into a closed, labelled container for dirty tools",
+        "Into a closed, labelled container for dirty tools"
+      ],
+      [
+        "Cleaning first",
+        "Required",
+        "Required",
+        "Required"
+      ],
+      [
+        "Preferred method",
+        "Steam steriliser or dry heat (25.3)",
+        "Heat, and only if that is not possible a chemical product with full immersion",
+        "Heat or a chemical product following the label"
+      ],
+      [
+        "Storage",
+        "In a sealed sterilisation pouch with a date, for up to a month",
+        "A closed, disinfected box",
+        "A closed, disinfected box"
+      ],
+      [
+        "Single-use alternative",
+        "Preferred when there is no steriliser",
+        "Possible",
+        "Not needed"
+      ]
+    ],
+    "why": "<b>Why:</b> a bacterium that has reached the blood needs the least to cause harm, so such a tool must be sterilised, which also destroys [[spores]]. A tool on intact skin carries few bacteria, and disinfection is enough for it."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before you start the day",
+        "At least two sets of tools for each therapist, and more depending on how busy you are. Every set ready and clean."
+      ],
+      [
+        "The cleaning area",
+        "An area separate from the treatment area, with a dirty side and a clean side. Tools move only from dirty to clean."
+      ]
+    ],
+    "why": "<b>Why:</b> the hygiene specification this book follows (1.16) requires at least two sets for each therapist, so you are not in a hurry to reuse a tool that has not finished the chain. Separating clean and dirty stops a tool that has already been reprocessed from being contaminated again."
+  },
+  "equipment": [
+    "A closed, labelled container for dirty tools, and a rigid container for tools that penetrated the skin",
+    "Thick work gloves for cleaning, and an apron",
+    "Detergent, a brush kept for tools, hot water",
+    "An ultrasonic cleaner (if you have one), following the manufacturer's instructions",
+    "Lint-free disposable paper, or a drying cabinet",
+    "An approved disinfectant for tools, or a heat disinfector",
+    "Sterilisation pouches and a steriliser, if you sterilise",
+    "Closed, disinfected boxes for storage"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Sorting straight after the client",
+      "text": "After the treatment, sort: a tool that penetrated the skin into the rigid container, the rest into the dirty-tools container. Single-use items into the bin. If the client noted a skin disease or infection in the {{form:general}}, all her tools are sterilised or thrown away.",
+      "why": "<b>Why:</b> sorting is the moment you decide which column a tool belongs to. Later, nobody remembers what each tool did.",
+      "check": "Every tool is in the right container, and no used tool is left on the trolley.",
+      "stop": "Not sure whether a tool penetrated the skin: treat it as if it did."
+    },
+    {
+      "title": "Soaking, only if needed",
+      "text": "If you cannot clean straight away, soak in water and detergent in a covered, labelled container, for up to 3 hours. Take apart tools that come apart.",
+      "why": "<b>Why:</b> dirt that dries sticks to the tool and is hard to remove. The specification limits soaking to 3 hours, and the soaking container is cleaned and disinfected after every use.",
+      "check": "The tools are fully covered with water and the container is closed."
+    },
+    {
+      "title": "Cleaning",
+      "text": "With work gloves: rinse, scrub with a brush in hot water and detergent, or clean in an ultrasonic cleaner. Rinse again under running water.",
+      "why": "<b>Why:</b> this is the step that removes the residue. An ultrasonic cleaner only cleans, and does not replace disinfection.",
+      "check": "There is no visible residue, including in the hinges and the teeth of the tweezers.",
+      "stop": "Residue is left: repeat the cleaning before you carry on."
+    },
+    {
+      "title": "Drying",
+      "text": "Dry on lint-free disposable paper, or in a drying cabinet. Do not leave tools to dry in the open air.",
+      "why": "<b>Why:</b> a wet tool dilutes the disinfectant, and in the open air it collects dust and bacteria.",
+      "check": "The tool is completely dry."
+    },
+    {
+      "title": "Disinfection or sterilisation by column",
+      "text": "A tool from the stricter column: into a sterilisation pouch and the steriliser (25.3). A tool from the standard column: high-level disinfection, preferably by heat. A tool from the less strict column: intermediate or low-level disinfection. With a chemical product: full immersion, and the time on the label and in the specification.",
+      "why": "<b>Why:</b> the specification prefers disinfection by heat, and a chemical product only when heat is not possible. With a chemical product, any part that is not immersed is not disinfected.",
+      "check": "The tool has had the level for its column, for the full time.",
+      "stop": "The disinfectant is past its date, cloudy, or nobody knows when it was made up: replace it and start the time again."
+    },
+    {
+      "title": "Storage",
+      "text": "Disinfected tools go into a closed, disinfected box. Sterilised tools stay in the sealed pouch with the date. A UV cabinet is for storage only.",
+      "why": "<b>Why:</b> the specification states that a UV cabinet does not replace disinfection. A clean tool left open on the table gets dirty again.",
+      "check": "The boxes are closed, and no clean tool is left uncovered."
+    },
+    {
+      "title": "Cleaning the work area and records",
+      "text": "Clean and disinfect the containers and the surface of the cleaning area. With a steriliser, record every cycle in the log.",
+      "why": "<b>Why:</b> the cleaning area is the dirtiest place in the business. If it is not disinfected, the next tools get dirty there.",
+      "check": "The area is clean, and the log is up to date."
+    }
+  ],
+  "after": {
+    "items": [
+      "If the client sees redness, pus or heat in the treated area, she calls you",
+      "In a treatment with a sterilised tool: the client sees the pouch opened in front of her",
+      "She is welcome to ask how the tools are reprocessed"
+    ],
+    "why": "<b>Why:</b> a client who understands the procedure reports a suspicious sign early. An early report lets you check whether a particular tool or a step in the chain failed."
+  },
+  "doctor": "The procedure itself does not need a doctor. Refer the client to her GP if there are signs of infection after a treatment: local heat, swelling, pus, spots spreading in a line, or pain that is getting worse. Get urgent medical advice for yourself the same day if you are pricked by a used tool during cleaning (25.6).",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "After every client. Clean and refill the soaking and disinfectant containers following the label, and whenever they are cloudy."
+      ],
+      [
+        "Records to keep",
+        "A steriliser log for every cycle, and a written [[self-check plan]] that sets who checks the chain and how often. Keep them for 5 years."
+      ]
+    ],
+    "why": "<b>Why:</b> the specification requires a self-check plan and keeping records for 5 years. If a client claims she caught an infection from you, the records are the proof that the procedure was followed."
+  },
+  "tip": "Mark each set with a different colour (coloured tape on the handle). That way you see at once if the same set has worked twice in a row without going through the chain.",
+  "glossary": [
+    [
+      "cleaning",
+      "Removing dirt, grease and residue with water, detergent and scrubbing. Always comes before disinfection or sterilisation."
+    ],
+    [
+      "disinfection",
+      "Destroying most bacteria and viruses on a tool or surface, but not all spores."
+    ],
+    [
+      "high-level disinfection",
+      "Disinfection that destroys almost everything except spores. For tools that touch broken skin without penetrating it."
+    ],
+    [
+      "sterilisation",
+      "Destroying all micro-organisms, including spores. Required for every tool that has penetrated the skin."
+    ],
+    [
+      "spores",
+      "An especially resistant form of bacteria that survives ordinary disinfection. Only sterilisation destroys it."
+    ],
+    [
+      "clinical waste",
+      "Sharp items that have penetrated the skin. They go into a rigid plastic container with a lid, and are collected by a licensed clinical waste carrier."
+    ],
+    [
+      "self-check plan",
+      "A written plan that sets what is checked, by whom and how often. A requirement of the hygiene specification."
+    ]
+  ],
+  "purpose": "That every tool going back to the next client is clean and safe, at the level that matches what it did to the skin.",
+  "sources": [
+    "Ministry of Health uniform specification for licensing item 1.4a (Israel, 2026 edition): health chapter: appendices 1–3, disinfection levels by type of contact, the cleaning chain, UV cabinet, ultrasonic cleaner, keeping records",
+    "Business Licensing Regulations (proper sanitary conditions for non-medical businesses treating the human body) (Israel, 1992): at least two sets of tools for each therapist",
+    "Medical literature on infections after waxing, threading and manicure (background research)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "15–30 minutes per round"
+    ],
+    [
+      "Depth",
+      "Procedure, no skin treatment"
+    ],
+    [
+      "Skin types",
+      "For every client"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "The same procedure for everyone"
+    ],
+    [
+      "Frequency",
+      "After every client"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Disinfecting a tool without cleaning it first",
+      "Clean with a brush and detergent, always before disinfection."
+    ],
+    [
+      "A UV cabinet instead of disinfection",
+      "A UV cabinet is for storage only, after disinfection."
+    ],
+    [
+      "Air-drying tools on a cloth towel",
+      "Lint-free disposable paper or a drying cabinet."
+    ],
+    [
+      "Disinfecting a file or buffer and using it again",
+      "Porous items are thrown away after one client."
+    ],
+    [
+      "Disinfecting tweezers that drew blood",
+      "A tool that touched blood is sterilised or thrown away."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"These tools were cleaned and disinfected after the last client. I am opening the sterile tool now, in front of you.\""
+    ],
+    [
+      "During",
+      "\"Can you see the date on the pouch? That is the day the tool was sterilised.\""
+    ],
+    [
+      "After",
+      "\"If there is redness, heat or pus in the area over the next few days, call me.\""
+    ]
+  ]
+}

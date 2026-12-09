@@ -1,0 +1,252 @@
+{
+  "id": "25-05-linen-waste-sharps",
+  "chapter": 25,
+  "chapterTitle": "Business, hygiene and safety",
+  "number": "25.5",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Linen, couch roll and waste, including sharps",
+  "subtitle": "Where everything that comes out of a treatment goes: a towel, couch roll, gauze, a needle or a blade. And how to wash so that the next towel really is clean.",
+  "tags": [
+    "Work procedure",
+    "3–5 minutes between clients",
+    "Every room",
+    "After every client"
+  ],
+  "what": {
+    "text": "Towels, gowns and sheets pass between clients, so they must be washed hot. Couch roll is changed for every client. [[clinical waste]] means sharp items that have penetrated the skin: needles, lancets, blades. They go into a rigid [[sharps bin]], and are collected by a licensed clinical waste carrier.",
+    "why": "<b>Why it matters:</b> a prick from a used needle can pass on viruses carried in blood. An ordinary bag tears on a needle, and whoever empties the bin gets pricked. A wash that is too cool leaves bacteria and fungi in the towel."
+  },
+  "suits": [
+    "Every treatment room, every therapist and every cleaner",
+    "A salon that uses needles, lancets, blades or razors",
+    "A salon that does its own laundry, or sends it to a laundry service"
+  ],
+  "contra": {
+    "items": [
+      "A needle, lancet or blade in an ordinary bin: not allowed. Only into the sharps bin",
+      "Putting the cap back on a needle by hand: do not recap. Drop the needle straight into the bin",
+      "A used towel going back on the shelf \"because it was hardly touched\": no. Every used towel goes in the wash"
+    ],
+    "why": "<b>Why:</b> most needlestick injuries happen when a cap is put back on a needle or when a needle is left in an ordinary bin. A towel that has touched a client carries her bacteria even if it looks clean.",
+    "adapt": [
+      "An outside laundry service: confirm in writing that it meets the washing temperature the specification requires",
+      "A small number of sharps in the business: still a rigid bin and a licensed clinical waste carrier, with less frequent collections",
+      "A towel with blood on it: into the dirty laundry basket, and the hot wash only"
+    ]
+  },
+  "adjust": {
+    "intro": "Here the columns are not decided by skin tone. They are decided by the type of waste or laundry. When it is not clear, treat the item by the stricter column.",
+    "who": {
+      "s": "Sharp items that penetrated the skin: a needle, a lancet, a blade, a disposable razor.",
+      "m": "Items with blood or body fluids that are not sharp: gauze, a towel, couch roll.",
+      "r": "Items without blood: couch roll, towels, a head cover, packaging waste."
+    },
+    "rows": [
+      [
+        "Where it goes",
+        "A rigid sharps bin with a lid, marked \"clinical waste\"",
+        "Gauze and paper into a sealed bag. Towels into the dirty laundry basket",
+        "An ordinary bin with a lid. Towels into the dirty laundry basket"
+      ],
+      [
+        "Where the bin is",
+        "Right next to where the sharps are used",
+        "Next to the work station",
+        "Next to the work station"
+      ],
+      [
+        "When it is emptied",
+        "Close it when it reaches the fill line on the bin",
+        "At the end of every day",
+        "At the end of every day"
+      ],
+      [
+        "Who collects it",
+        "A licensed clinical waste carrier. Until then the bin is closed and locked away",
+        "Ordinary collection in a sealed bag",
+        "Ordinary collection"
+      ],
+      [
+        "Washing",
+        "Not relevant",
+        "As in the less strict column, without sorting by hand",
+        "Within 72 hours. Wash at 70 degrees for at least 15 minutes and then tumble dry, or wash at up to 60 degrees and then tumble dry at 80 degrees for 15 minutes"
+      ]
+    ],
+    "why": "<b>Why:</b> a sharp that has penetrated the skin can prick and infect, so it has its own route until it is collected. Blood on a soft item does not prick, so it goes into a sealed bag. Washing hot destroys most bacteria and fungi."
+  },
+  "prep": {
+    "cards": [
+      [
+        "At the start of the day",
+        "The sharps bin in its place, closed, not filled beyond the line. A dirty laundry basket with a lid and a bag."
+      ],
+      [
+        "On the shelf",
+        "Clean linen in a separate, closed cupboard. Dirty and clean are never in the same cupboard."
+      ]
+    ],
+    "why": "<b>Why:</b> the hygiene specification this book follows (1.16) requires separate cupboards for clean and dirty, and a rigid container for sharps. Shared storage makes the clean towels dirty before they have even been used."
+  },
+  "equipment": [
+    "A rigid plastic sharps bin, with a wide opening and a lid, marked \"clinical waste\"",
+    "A contract or agreement with a licensed clinical waste carrier",
+    "A closed, sealed laundry basket with a bag, marked \"dirty laundry\"",
+    "Bins with a lid, a pedal and a strong bag",
+    "A roll of disposable couch roll",
+    "Enough towels, sheets and gowns in stock for the day",
+    "A closed cupboard for clean linen"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Preparing the room",
+      "text": "The client fills in the {{form:general}} and the {{form:treatment-consent}}. Make up the couch with fresh couch roll and clean towels from the closed cupboard, and check that the sharps bin is within reach.",
+      "why": "<b>Why:</b> a sharps bin that is far away leads to a needle being put down on the trolley \"for a moment\", and that is where it pricks someone.",
+      "check": "The couch is ready, and the bin is within arm's reach of where you work.",
+      "stop": "The sharps bin is full to the line: do not start a treatment with sharps until there is a new bin."
+    },
+    {
+      "title": "Sharps during the treatment",
+      "text": "A needle, lancet or blade goes into the bin straight after use, with one hand, without recapping.",
+      "why": "<b>Why:</b> every second a used needle lies exposed is a chance for a needlestick injury.",
+      "check": "There is no used sharp on the trolley.",
+      "stop": "You have been pricked: stop and follow the blood exposure procedure (25.6)."
+    },
+    {
+      "title": "At the end of the treatment: soft waste",
+      "text": "Gauze, cotton wool and paper with blood on them into a bag that is sealed. Couch roll without blood into the bin with a lid.",
+      "why": "<b>Why:</b> a sealed bag stops the cleaner coming into contact with blood.",
+      "check": "No waste is left open on the surface."
+    },
+    {
+      "title": "At the end of the treatment: linen",
+      "text": "Fold the towels and the sheet inwards, without shaking them, and put them in the dirty laundry basket.",
+      "why": "<b>Why:</b> shaking scatters skin, hair and bacteria into the air and onto clean surfaces.",
+      "check": "The basket is closed after the linen goes in."
+    },
+    {
+      "title": "Washing",
+      "text": "Wash within 72 hours. There are two ways: wash at 70 degrees for at least 15 minutes, then tumble dry. Or wash at a lower temperature, up to 60 degrees, then tumble dry at 80 degrees for 15 minutes.",
+      "why": "<b>Why:</b> these are the conditions the specification sets. A towel left wet for days grows bacteria and mould.",
+      "check": "The machine programme is right, and the drying is complete.",
+      "stop": "No tumble dryer: you do not meet the conditions of the specification. Look for an outside laundry service that does."
+    },
+    {
+      "title": "Closing and collecting the sharps bin",
+      "text": "When it reaches the fill line, close the lid for good. The closed bin is kept in a locked place until the licensed clinical waste carrier collects it.",
+      "why": "<b>Why:</b> an overfilled bin gets forced shut and needles stick out of it. The specification requires collection by a licensed carrier and locked storage.",
+      "check": "The bin is closed, locked away, and the collection date is recorded."
+    }
+  ],
+  "after": {
+    "items": [
+      "The client gets fresh towels and couch roll at every treatment",
+      "If she saw a needle, she sees it go into the rigid bin",
+      "If redness, itching or a rash appears on skin that touched the towel, she tells you"
+    ],
+    "why": "<b>Why:</b> a rash where the towel touched can point to leftover detergent or a problem with the washing. A client's report is a sign to check the process."
+  },
+  "doctor": "The procedure itself does not need a doctor. If someone on the team is pricked by a used needle, she gets urgent medical advice the same day (25.6). A rash or itching that appears in several clients after using the towels: refer the clients to their GP if it does not go, and check the washing.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Linen and couch roll for every client. Bins and bags at the end of every day. The sharps bin by the fill line."
+      ],
+      [
+        "Records",
+        "Collection notes from the licensed clinical waste carrier, and, if you use an outside laundry service, the agreement with it. Keep them for 5 years."
+      ]
+    ],
+    "why": "<b>Why:</b> at an inspection they ask to see that clinical waste is collected by a licensed carrier. Without the paperwork, there is no proof the needles did not go out with the household rubbish."
+  },
+  "tip": "Write on the bin the date you started using it. If it fills up slowly, you will know when to book a collection, and you will not find an old, forgotten bin in the cupboard.",
+  "glossary": [
+    [
+      "clinical waste",
+      "Sharp items that penetrated the skin during use. Under the specification they go in a separate container and are collected by a licensed carrier."
+    ],
+    [
+      "sharps bin",
+      "A rigid plastic container with a wide opening and a lid, which a needle cannot pierce. Marked \"clinical waste\"."
+    ],
+    [
+      "fill line",
+      "The mark on the sharps bin that shows how far to fill it. Above it, the bin is closed."
+    ]
+  ],
+  "purpose": "That every client gets clean linen, and that sharp waste does not injure anyone.",
+  "sources": [
+    "Ministry of Health uniform specification for licensing item 1.4a (Israel, 2026 edition): health chapter: sections 3.13 and 3.18, laundry, clinical waste, rigid container, licensed collection and locked storage",
+    "Business Licensing Regulations (proper sanitary conditions for non-medical businesses treating the human body) (Israel, 1992): bins with a lid and a pedal, a rigid container for sharps, separate cupboards for clean and dirty"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "3–5 minutes between clients"
+    ],
+    [
+      "Depth",
+      "Procedure, no skin treatment"
+    ],
+    [
+      "Skin types",
+      "For every client"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "The same procedure for everyone"
+    ],
+    [
+      "Frequency",
+      "After every client"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Recapping a needle",
+      "Drop the needle straight into the bin, without the cap."
+    ],
+    [
+      "A needle in an ordinary bin \"just this once\"",
+      "Every sharp that penetrated the skin goes into the sharps bin."
+    ],
+    [
+      "Shaking a towel next to the couch",
+      "Fold it inwards and put it in the closed basket."
+    ],
+    [
+      "A cool wash to save money",
+      "Temperature and drying as the specification says."
+    ],
+    [
+      "An open sharps bin in the storeroom",
+      "A full bin is closed and kept locked away until it is collected."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"The towels are fresh from the wash and the couch roll is new. Everything goes in the wash or the bin straight after you.\""
+    ],
+    [
+      "During",
+      "\"This needle goes straight into the rigid bin, and nobody touches it again.\""
+    ],
+    [
+      "After",
+      "\"If you get itching or a rash on your skin in the next few days, let me know.\""
+    ]
+  ]
+}
