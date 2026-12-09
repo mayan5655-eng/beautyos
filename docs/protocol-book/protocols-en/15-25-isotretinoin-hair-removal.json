@@ -1,0 +1,261 @@
+{
+  "id": "15-25-isotretinoin-hair-removal",
+  "chapter": 15,
+  "chapterTitle": "Waxing and sugaring",
+  "number": "15.25",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Hair removal while on isotretinoin",
+  "subtitle": "A client taking tablets for severe acne, or who has recently finished them: no wax and no sugar, shaving guidance instead, and a written date from which she can come back.",
+  "tags": [
+    "Depth: no wax",
+    "15–20 minutes",
+    "All skin types",
+    "Throughout the course of medicine and afterwards"
+  ],
+  "what": {
+    "text": "[[isotretinoin (e.g. Roaccutane)]] thins and dries the skin all over the body, not only on the face. Wax or sugar on skin like this can take off a whole layer of skin and leave a wound. During the course, recommend shaving or trimming, and explain how to do them without irritation.",
+    "why": "<b>Why shaving:</b> a razor cuts the hair at skin level and does not pull on the skin itself. The DermNet medical guide recommends shaving rather than waxing during the course."
+  },
+  "suits": [
+    "A client who is taking tablets for severe acne now",
+    "A client who finished the course in the last six months",
+    "A client who is not sure of the name of her medicine",
+    "Teenagers on the course, with a parent"
+  ],
+  "contra": {
+    "items": [
+      "During the course of medicine: no wax and no sugar on any area of the body",
+      "After the course ends: no wax for at least six months from the last tablet. This is accepted practice in the profession, and it is what the consultation form supplement says too",
+      "Threading: this pulls and irritates too. Not during the course and not in the six months after the last tablet, as with wax. Tweezers for single hairs are fine when the skin is intact"
+    ],
+    "why": "<b>Why all over the body:</b> the medicine works from the inside, so the skin is thin on the legs and underarms too, even if the acne is only on the face.",
+    "adapt": [
+      "A client who is not sure whether her medicine is isotretinoin: no wax until she has checked the name",
+      "Skin that is dry and cracked from the medicine: prepare the skin with moisture even for shaving, and work gently"
+    ]
+  },
+  "adjust": {
+    "intro": "First decide which group the client belongs to, by the [[Fitzpatrick scale]], the consultation form and what you see on the area. When in doubt, work in the stricter column. Here there is no wax in any column. The column decides only how much care goes into the guidance and the return.",
+    "who": {
+      "s": "Darker skin ([[Fitzpatrick scale]] IV–VI), thin or sensitive skin, a tendency to marks or ingrown hairs, [[rosacea]] or [[capillaries]], pregnancy, and a client having her first wax.",
+      "m": "Fair to medium skin (Fitzpatrick II–III), with no particular sensitivity, who has been waxed before with no unusual reaction.",
+      "r": "Thick skin, a regular waxing client whose records you have, with no reaction at all in the past."
+    },
+    "rows": [
+      [
+        "Wax and sugar during the course",
+        "No",
+        "No",
+        "No"
+      ],
+      [
+        "Waiting after the course ends",
+        "At least six months, and a test spot first",
+        "At least six months, and a test spot first",
+        "At least six months, and a test spot first"
+      ],
+      [
+        "Method in the meantime",
+        "Trimming with clippers, no close shave",
+        "Shaving with the direction of growth",
+        "Shaving with the direction of growth"
+      ],
+      [
+        "First treatment after coming back",
+        "One small area, hard wax with oil",
+        "One area, hard wax",
+        "Depending on the area, with care"
+      ],
+      [
+        "Moisture before shaving",
+        "Always, and a gentle fragrance-free gel",
+        "Always",
+        "Recommended"
+      ]
+    ],
+    "why": "<b>Why the same wait in every column:</b> the skin does not show from the outside that it is still thin. So the wait does not depend on skin type, and only the return itself is more careful on darker or sensitive skin."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "If a client cancels a wax because of the medicine, offer her a short guidance appointment instead of losing her."
+      ],
+      [
+        "Before you start",
+        "Ask to see the name of the medicine on the box or the prescription, and ask when she started and when it is due to finish."
+      ]
+    ],
+    "why": "<b>Why see the name:</b> clients call the medicine by different names. The name on the box prevents mistakes."
+  },
+  "equipment": [
+    "The hair removal section of the consultation form",
+    "A shaving and trimming guidance sheet",
+    "The appointment diary, for setting a return date",
+    "A sample of gentle fragrance-free moisturiser"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "hair-removal",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and the {{form:hair-removal}}, and signs the {{form:treatment-consent}}. Ask directly: are you taking tablets for acne now, or have you taken them in the last six months?",
+      "why": "<b>Why every time:</b> medicines, creams and the condition of the skin change from visit to visit. A new retinoid or acne tablets turn a normal wax into skin lifting.",
+      "check": "The form is complete and signed, and there is nothing from the \"when not to treat\" list.",
+      "stop": "The client is starting an acne medicine, is using a prescription product on the area, or is not sure what she is taking: no wax today."
+    },
+    {
+      "title": "Identifying it and the dates",
+      "text": "Write down the name of the medicine, the start date and the expected or actual end date.",
+      "why": "<b>Why dates:</b> the return date is worked out from them, and without the end date you cannot know when it is safe.",
+      "check": "The name of the medicine and the dates are on the record card."
+    },
+    {
+      "title": "Explaining to the client",
+      "text": "Explain simply: the medicine thins the skin all over the body, so wax can take off skin and not only hair. It is temporary.",
+      "why": "<b>Why explain and not just refuse:</b> a client who understands will not go and get waxed somewhere else. A client who only heard \"no\" sometimes will.",
+      "check": "The client understands why, and knows it is temporary."
+    },
+    {
+      "title": "Shaving guidance",
+      "text": "Damp, soft skin after a shower, a gentle shaving gel or cream, a clean, sharp razor, shaving with the direction of growth and without going over the same spot many times. Afterwards, a fragrance-free moisturiser. On sensitive skin, trimming with clippers is better.",
+      "why": "<b>Why with the direction of growth:</b> shaving against it cuts the hair below skin level, which raises the chance of an [[ingrown hair]], especially with curly hair.",
+      "check": "The client knows how to shave without irritating the skin."
+    },
+    {
+      "title": "A written return date",
+      "text": "Work it out together: at least six months from the end of the course. Write it on the record card and send the client the date in a message.",
+      "why": "<b>Why in writing:</b> six months is a long time. A written date prevents arguments and hazy memories.",
+      "check": "The date is written down, both with you and with the client."
+    },
+    {
+      "title": "The return visit",
+      "text": "On the agreed date: ask about medicines again, look at the skin, and do a small test spot with hard wax and [[pre-wax oil]] before each area.",
+      "why": "<b>Why a small spot:</b> even after the wait the skin can still be sensitive. The spot shows this before you work on a whole area.",
+      "check": "The test spot came through with no shine and no lifting.",
+      "stop": "The spot is shiny or moist: postpone again and carry on with shaving."
+    }
+  ],
+  "after": {
+    "items": [
+      "Shave with the direction of growth, on damp skin, with a clean razor",
+      "Fragrance-free moisturiser after every shave",
+      "Do not try waxing at home or anywhere else before the date",
+      "Let you know if her doctor extends the course"
+    ],
+    "why": "<b>Why let you know:</b> if the course is longer, the return date moves too. Work it out again from the actual end date."
+  },
+  "doctor": "Refer her to her GP, or to the doctor who prescribed the medicine, or NHS 111 (NHS 24 in Scotland) if it is urgent, if any of these appear: sores, cracks or lifted skin that do not heal, infection on a shaved area (spreading redness, pus, heat), or a wound after a wax done somewhere else during the course.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "One guidance appointment, and a return appointment on the agreed date."
+      ],
+      [
+        "Records you must keep",
+        "At every visit: the name of the medicine, the start and end dates, the return date and what was explained. At the return visit: the area, the type of wax, the temperature as the manufacturer says and the result of the test spot."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> at the next treatment you will know what the skin tolerated and what irritated it. If there is a complaint, the records are what protect you."
+  },
+  "tip": "Add a clear \"no wax until\" mark with the date to the record card of a client like this. That way a colleague, or you in four months' time, will not start heating wax without noticing.",
+  "glossary": [
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "An oral medicine for severe acne. It dries and thins the skin all over the body, even where no change can be seen."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ],
+    [
+      "capillaries",
+      "Very fine blood vessels that show through the skin as red or purple lines, on the face or legs."
+    ],
+    [
+      "ingrown hair",
+      "A hair whose tip curls and grows back into the skin instead of coming out. It causes a red bump, sometimes with pus, and on darker skin a mark as well."
+    ],
+    [
+      "pre-wax oil",
+      "A very thin layer of oil applied before hard wax. It separates the wax from the skin and lowers the chance of skin lifting."
+    ]
+  ],
+  "purpose": "To protect skin thinned by a medicine, give the client a solution that works in the meantime, and record when she can come back to waxing.",
+  "sources": [
+    "DermNet on isotretinoin: shaving instead of waxing during treatment",
+    "California Board of Barbering and Cosmetology waxing safety guidance: contraindications, no double dipping, gloves",
+    "The book's research on hair removal: waiting six months before waxing after isotretinoin is accepted practice in the profession. DermNet gives six months for skin resurfacing and laser, and recommends shaving instead of waxing during the course",
+    "DermNet on shaving bumps, and the NHS on ingrown hairs",
+    "Ministry of Health uniform specification for item 1.4a (Israel, 2026): skin antisepsis before hair removal, single-use wax, sugar and strips, disinfecting waxing equipment, gloves"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "15–20 minutes"
+    ],
+    [
+      "Depth",
+      "No wax"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No wax in pregnancy either. Pregnancy while on the medicine: refer her straight away to the doctor who prescribed it"
+    ],
+    [
+      "Frequency",
+      "Throughout the course and afterwards"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Waxing the legs because \"the medicine is only for the face\"",
+      "The medicine thins the skin all over the body. No wax on any area."
+    ],
+    [
+      "Relying on \"I finished ages ago\" without a date",
+      "Ask for the end date, and work from it."
+    ],
+    [
+      "Refusing and sending her home with no solution",
+      "Give shaving and trimming guidance, and set a return date."
+    ],
+    [
+      "Going back to waxing on the date without checking",
+      "Ask again and do a small test spot before each area."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Are you taking tablets for acne now, or have you taken any in the last six months? What are they called?\""
+    ],
+    [
+      "During",
+      "\"For now, shaving, on damp skin and in the direction the hair grows. That way your skin will not be damaged.\""
+    ],
+    [
+      "After",
+      "\"I have sent you the date when we can go back to waxing. If your course is extended, let me know.\""
+    ]
+  ]
+}
