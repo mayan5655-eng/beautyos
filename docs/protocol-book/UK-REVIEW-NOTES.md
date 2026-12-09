@@ -338,3 +338,33 @@ All twelve are uk_scope `ok`, so none has a "UK prerequisites" paragraph.
 - Muscle names follow the foundations-en 1.5 plain names: forehead muscle, brow-furrowing muscle, muscle of the bridge of the nose, chewing muscle (masseter).
 - Strings shared with earlier files were reused only where the Hebrew is identical. Two reused labels were fixed for these tables: "Few" became "A little" or "A few", and "interval" and "base of the skull" were capitalised.
 - No Hebrew contradictions found.
+
+## Batch 22 (11.12 to 11.23)
+
+Files: 11-12, 11-13, 11-14, 11-15, 11-16, 11-17, 11-18, 11-19, 11-20, 11-21, 11-23 (11.22 is not-for-therapists and was not translated, as instructed).
+validate_en.py: 11 files, 0 problems.
+
+### Israeli references kept or made generic
+- Sources: "Ministry of Health response (Israel, 2023)" and "Ministry of Health uniform specification for cosmetic treatment businesses (Israel, licensing item 1.4a, 2021)" kept and marked "(Israel)" (same wording as 11.1 to 11.11).
+- Israeli "AMAR" device registration (אמ״ר) is translated as the chapter glossary label "medical device registration", generic. The UK reviewer may want to name MHRA registration / UKCA marking.
+- "Doctor" (רופא) is kept generic ("a doctor", "the doctor's letter") for lesion diagnosis. No Israeli prices, brands, phone numbers or HMOs in these files.
+- Source titles naming FDA, Health Canada, Toronto Public Health and Professional Beauty were kept as written.
+
+### Regulatory flags
+- Tags applied from uk_scope.json: 11.12 to 11.17 licence ("UK prerequisites" licence paragraph, verified 9 Dec wording); 11.18, 11.19, 11.20, 11.21, 11.23 medical ("UK prerequisites" medical paragraph).
+- 11.12, 11.13 (needles): added the microneedling UK note ("keep needle depth under 1.5 mm; deeper needling, or needling with RF, is clinic-only in Scotland"), as in 11.10.
+- 11.15: added "UK note: hydroquinone is banned in UK cosmetics." The uk_scope note calls prescription skincare "amber tier"; per the guide this was NOT written.
+- 11.14 to 11.17: needle-free mesotherapy (electroporation) is tagged licence at medium confidence (the 2023 England glossary includes no-needle delivery). Reviewer check.
+- 11.16 (electroporation around the eye, on the orbital rim): England's prescriber-only consultation (closes 13 Jan 2027) covers laser/IPL on the eyelid or within the orbital rim; electroporation is not named. Recheck after 13 Jan 2027, together with 11.22.
+- 11.17: the Hebrew says minoxidil is prescription-only. In the UK topical minoxidil is sold over the counter as a pharmacy/general sale medicine. Body text was made neutral ("hair-loss products such as minoxidil are medicines, not cosmetics"); contra item still says "minoxidil or any prescription product" and the source title (literal) says "prescription-only". Reviewer to confirm and adjust.
+- 11.18 step 5 why (and 11.10-style text): "strong numbing creams are prescription medicines". In the UK, lidocaine 4-5% creams are pharmacy medicines, not prescription-only. Reviewer check (same sentence exists in earlier chapter 11 files).
+- The medical paragraph's Scotland sentence names radiofrequency as the example of energy-based treatment; whether Scotland's 2027 scheme covers plasma pens is not stated in the guide. Reviewer check.
+- LESION REMOVAL (11.19 skin tags, 11.20 seborrhoeic keratosis, 11.21 soft fibroma, also 11.18 test spot on a listed lesion): the content has the therapist removing skin lesions with plasma. In the UK, removing or diagnosing a lesion needs a medical professional's diagnosis first. The Hebrew already requires a written doctor's diagnosis that each lesion is benign, matched one to one, before any touch, and sends changed or recurring lesions back to the doctor, so the text is consistent with that rule. Reviewer: decide whether lesion removal by therapists stays in the UK edition at all, given the amber tier (named prescriber oversight) and the melanoma risk the protocols themselves describe.
+- Cross-references to the excluded 11.22 (upper eyelid plasma) remain, unchanged per the guide: 11.18 step 9 ("a course (11.19–11.22)"), 11.23 suits[0] ("11.18–11.22"), suits[2] and contra.adapt[2] (plasma on the eyelid), step 1 ("not required for eyelid tightening, 11.22"), and source 4 (upper eyelid pilot study). These need editing when 11.22 is left out of the UK edition; the shape rule did not allow removing list items.
+- Proposed 18+ age (uk_scope note on every file) is covered by the licence/medical paragraphs ("clients must be 18 or over" in Scotland); nothing extra added.
+
+### Hebrew contradictions
+- HEBREW: 11.16 what.why says "electrical devices are not used on the eyelid, because the eye lies directly beneath it", while 11.22 (and 11.23's references to it) describe plasma, an electrical device, on the upper eyelid.
+- HEBREW: 11.18 prereq.why says the doctor's letter is "the only place in the book where you need a letter from a doctor", while 11.23 step 1 exempts eyelid tightening (11.22) from the letter. Read together, the letter rule covers lesions only; the wording should say so.
+- HEBREW: 11.13 contra.adapt[3] says a client with an event in a week is suitable (just not in the last 72 hours), while the tip says to plan the last treatment one to two weeks before an event. Minor, but the two timings differ.
+- HEBREW: 11.17 says minoxidil is prescription-only (true in Israel for some forms, not for UK topical minoxidil); see regulatory flags.
