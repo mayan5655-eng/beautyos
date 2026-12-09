@@ -1,0 +1,167 @@
+{
+  "id": "04-54-multi-weight-hyaluronic",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.54",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Multi-weight hyaluronic acid for dehydrated skin",
+  "subtitle": "For dehydrated skin that feels tight and looks tired: layers of hyaluronic acid in different sizes, and a hydrogel mask that seals them in.",
+  "tags": ["Depth: skin surface only", "50 minutes", "Dehydrated skin", "Every 2–4 weeks"],
+  "purpose": "To give dehydrated skin back water at several levels of the top layer, and seal it in so the feel and the look last.",
+  "what": {
+    "text": "In cosmetics [[hyaluronic acid]] comes in different molecule sizes, also called [[molecular weights]]. A large molecule stays on the skin surface and forms a moist, soft layer. A smaller molecule goes a little deeper into the top layer. In the treatment you apply several layers, from the lightest to the heaviest, and seal them with a [[hydrogel mask]]. Unlike 4.47, which focuses on dehydration lines, here the aim is moisture for the whole face.",
+    "why": "<b>Why it works:</b> dehydrated skin lacks water, not oil. Hyaluronic acid attracts water and holds it, and with several sizes it holds it at several levels. A hydrogel mask sits close against the skin and stops the water evaporating. The immediate feel is strong, and it lasts only if she keeps going at home."
+  },
+  "suits": [
+    "Skin that feels tight after washing and looks dull and tired",
+    "Skin after a flight, air conditioning, winter or illness",
+    "Oily skin that has been dried out by anti-acne products",
+    "All skin tones ([[Fitzpatrick scale]] I–VI)"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no. In pregnancy and breastfeeding this book works from the classic facial (3.1). This treatment is built on layers of hyaluronic acid in several weights, and there is not enough information on combining them in pregnancy and breastfeeding. So offer a gentle classic facial with a hydrating mask instead (3.1)",
+      "Skin infection, an open wound or an active herpes sore: postpone",
+      "Severe dryness with cracks, itching and thick scaling: do not treat, and refer to a doctor",
+      "A rash around the mouth that gets worse with creams: do not treat, and refer to a doctor (see 2.12)"
+    ],
+    "why": "<b>Why:</b> cracked skin or skin with a rash needs a diagnosis, and an occlusive mask on a rash around the mouth can make it worse.",
+    "adapt": [
+      "Sensitive skin: fragrance-free products, no steam, and a tolerance test for the serum",
+      "Oily skin with spots: thin layers, and a light finishing cream",
+      "Darker skin: follow the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group using the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Sensitive skin, darker skin (Fitzpatrick IV–VI), skin prone to spots.",
+      "m": "Normal dehydrated skin.",
+      "r": "Dehydrated, thick skin that has already had this treatment."
+    },
+    "rows": [
+      ["Cleansing", "One gentle cleanse", "Gentle double cleanse", "Double cleanse"],
+      ["Warmth", "No steam", "A warm towel", "A warm towel"],
+      ["Exfoliation", "None", "Gentle enzyme, for a short time", "Gentle enzyme"],
+      ["Hyaluronic layers", "2 layers", "3 layers", "3 layers"],
+      ["Mask", "Hydrogel", "Hydrogel", "Hydrogel or alginate"],
+      ["Interval", "3–4 weeks", "2–4 weeks", "2–3 weeks"]
+    ],
+    "why": "<b>Why:</b> even in a moisture treatment, enzyme and heat irritate sensitive skin. And on darker skin irritation can leave a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      ["When booking", "Ask her to come without make-up, and to tell you about medicines and the products she uses."],
+      ["Before you start", "Consultation form. Make sure she is not pregnant or breastfeeding."]
+    ],
+    "why": "<b>Why medicines and products:</b> sometimes the dehydration comes from an anti-acne product or a medicine. The treatment will help, but you need to know the cause."
+  },
+  "equipment": [
+    "Cleansing oil and a gentle cleanser",
+    "Gentle enzyme exfoliant",
+    "Hydrating toner spray",
+    "Hyaluronic acid serums in several sizes, or one serum that combines several sizes",
+    "Hydrogel mask",
+    "Moisturiser with barrier ingredients and SPF 30 or higher sunscreen"
+  ],
+  "forms": ["general", "treatment-consent", "skin-assessment"],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. You complete the {{form:skin-assessment}}. Ask about pregnancy and breastfeeding, medicines and products.",
+      "why": "<b>Why:</b> pregnancy or breastfeeding rules the treatment out, and a drying medicine changes the home advice.",
+      "check": "No pregnancy or breastfeeding, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Pregnancy or breastfeeding: switch to 3.1. Cracks or a rash: do not treat, and refer."
+    },
+    {
+      "title": "Gentle cleansing",
+      "text": "Cleanse according to the table, with a cleanser that does not leave the skin tight. Remove with pressing movements.",
+      "why": "<b>Why gentle:</b> a strong cleanser strips the lipids that hold water in, and takes the skin back to the same dehydration.",
+      "check": "The skin is clean and not tight."
+    },
+    {
+      "title": "Enzyme according to the table",
+      "text": "A gentle enzyme per the manufacturer's instructions, for the short time. In the stricter column, skip it.",
+      "why": "<b>Why:</b> dead, dry cells on the skin surface hold the serum back. Removing them gently helps it absorb.",
+      "check": "The skin is smooth.",
+      "stop": "Stinging: remove at once."
+    },
+    {
+      "title": "Hyaluronic layers",
+      "text": "Spray hydrating toner. Apply the lightest serum (small molecule) to damp skin, wait for it to absorb, then the next one, up to the heaviest. Number of layers according to the table. Between layers, spray again if the skin has dried.",
+      "why": "<b>Why light to heavy:</b> the small molecule needs to reach the skin first. A heavy layer on top seals it in, not the other way round.",
+      "check": "The skin feels plump and soft.",
+      "stop": "Stinging: wipe it off and switch to one serum only."
+    },
+    {
+      "title": "Light lymphatic massage",
+      "text": "5–10 minutes of light strokes from the centre towards the ears and the neck, with a little cream.",
+      "why": "<b>Why light:</b> dehydrated skin also looks puffy and tired. Lymphatic strokes help fluid flow and do not heat the skin.",
+      "check": "The client is relaxed."
+    },
+    {
+      "title": "Hydrogel mask",
+      "text": "Lay the hydrogel mask close against the skin, with no air bubbles. Leave it on according to the manufacturer's instructions. Remove it, and massage what is left on the skin until it is absorbed.",
+      "why": "<b>Why no bubbles:</b> where there is air the mask does not seal, and there the water evaporates.",
+      "check": "The mask is in contact with the whole face.",
+      "stop": "Itching or burning: remove it."
+    },
+    {
+      "title": "Finishing and protection",
+      "text": "A moisturiser with barrier ingredients, and sunscreen.",
+      "why": "<b>Why a barrier cream:</b> it keeps the water you have put in inside the skin even after the client goes out into air conditioning and wind.",
+      "check": "The skin is moist, soft and protected."
+    }
+  ],
+  "after": {
+    "items": [
+      "Hyaluronic serum on damp skin straight after washing, with cream on top",
+      "A lukewarm shower and a short wash",
+      "A humidifier in the room in winter or with air conditioning, if possible",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why on damp skin:</b> hyaluronic acid holds the water around it. On completely dry skin it works much less well."
+  },
+  "doctor": "Refer to a doctor if: the dryness comes with cracks, itching, a rash or thick scaling. Sudden dryness all over the body, or together with unusual thirst and tiredness. Dryness that started with a new medicine: suggest she talks to the doctor who prescribed it.",
+  "series": {
+    "cards": [
+      ["Frequency", "Every 2–4 weeks, and in winter or before an event as needed."],
+      ["Records you must keep", "The number of layers, the mask, and how the client felt a week later."]
+    ],
+    "why": "<b>Why ask after a week:</b> the immediate feel is always good. The question is how long it lasts at home."
+  },
+  "tip": "Show the client the difference: half the face with serum on damp skin and half on dry skin. She will feel it straight away, and from that day she will apply it correctly.",
+  "glossary": [
+    ["hyaluronic acid", "A substance found naturally in the skin that holds water. In a serum it gives immediate moisture."],
+    ["molecular weights", "Different sizes of the same molecule. With hyaluronic acid, a large molecule stays on the skin surface and a small one goes a little deeper into the top layer."],
+    ["hydrogel mask", "A sheet mask made of gel that clings to the skin and stops the moisture evaporating."],
+    ["Fitzpatrick scale", "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest and burns quickly, type VI is the darkest."],
+    ["PIH (post-inflammatory hyperpigmentation)", "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."]
+  ],
+  "sources": [
+    "Published treatment pages from European skincare companies: hyaluronic acid in several sizes and a hydrogel mask (background research, no wording copied)",
+    "American Academy of Dermatology (AAD): dry skin, moisturising damp skin and humidifiers",
+    "DermNet: dry skin compared with dehydrated skin"
+  ],
+  "reviewed": null,
+  "glance": [
+    ["Time", "50 minutes"],
+    ["Depth", "Skin surface only"],
+    ["Skin types", "Dehydrated, all skin tones"],
+    ["Pregnancy and breastfeeding", "No. Offer 3.1"],
+    ["Frequency", "Every 2–4 weeks"],
+    ["Level", "Beginner"]
+  ],
+  "mistakes": [
+    ["A heavy serum before a light one", "From light to heavy."],
+    ["Serum on completely dry skin", "Spray toner and apply to damp skin."],
+    ["Air bubbles under the hydrogel", "Smooth the mask on from the centre outwards."],
+    ["Treating in pregnancy because \"it is only moisture\"", "In pregnancy and breastfeeding, switch to 3.1."]
+  ],
+  "say": [
+    ["Before", "\"Your skin is thirsty for water. Today we will lay down several layers of moisture and seal them in with a mask.\""],
+    ["During", "\"The mask should feel cool and close-fitting. If anything itches, tell me.\""],
+    ["After", "\"At home, the serum only on damp skin, and cream on top straight away. That is the whole secret.\""]
+  ]
+}

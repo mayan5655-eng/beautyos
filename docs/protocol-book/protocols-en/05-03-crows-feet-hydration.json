@@ -1,0 +1,252 @@
+{
+  "id": "05-03-crows-feet-hydration",
+  "chapter": 5,
+  "chapterTitle": "Eye and lip area",
+  "number": "5.3",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Hydration for crow's feet",
+  "subtitle": "Laughter lines at the outer corner of the eye: a hydrating mask made for the eyes and a gentle massage. The skin feels fuller and softer, and the fine lines can look less visible for a short time.",
+  "tags": [
+    "Depth: skin surface only",
+    "30 minutes",
+    "All skin types",
+    "Once every one to two weeks"
+  ],
+  "what": {
+    "text": "Fine lines at the corner of the eye ([[expression lines]]) form from smiling and squinting, and deepen when the skin is dehydrated and loses elasticity with age and sun. In the treatment you fill the skin with water using [[humectants]] (such as hyaluronic acid and glycerin), apply an eye mask made for the purpose, and massage gently.",
+    "why": "<b>Why it works:</b> skin full of water looks smoother, and the fine lines look less visible. The immediate result is mainly a filling of moisture, and it is temporary. Deep expression lines do not disappear with a cream or a mask, and you tell the client this in advance."
+  },
+  "suits": [
+    "Fine lines at the corner of the eye, especially when the skin is dehydrated",
+    "Before an event, as an add-on within a facial",
+    "Mature, dry skin",
+    "Sensitive skin, and a client who is pregnant (in the stricter column)"
+  ],
+  "contra": {
+    "items": [
+      "A red eye, discharge, a stye or an inflamed eyelid: do not treat, and refer to a doctor",
+      "Eczema or itching on the eyelids: do not treat, and refer to a doctor",
+      "Recent surgery or laser in the eye area: do not treat until fully healed (2.13)",
+      "Known allergy to one of the mask's ingredients: do not use it"
+    ],
+    "why": "<b>Why:</b> a mask and massage on an irritated or infected eyelid make it worse, and product that travels into an inflamed eye irritates it further.",
+    "adapt": [
+      "Botulinum toxin (Botox) at the corner of the eye: do not massage or press on the area until the clinic's aftercare period is over. Mask only (2.13)",
+      "Contact lenses: take them out before the treatment",
+      "Very thin skin or visible capillaries: no massage, only a mask and moisture"
+    ]
+  },
+  "adjust": {
+    "intro": "The skin at the corner of the eye is thin in every column. The column decides how much massage and which products. Use the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Very thin skin, visible capillaries, skin that is sensitive or allergic to products, darker skin (Fitzpatrick IV–VI), pregnancy and breastfeeding.",
+      "m": "Normal to dry skin with no sensitivity.",
+      "r": "Thicker skin that has already had this treatment with no reaction."
+    },
+    "rows": [
+      [
+        "Products",
+        "Few ingredients, fragrance-free",
+        "Hydrating serum and eye mask",
+        "Hydrating serum and eye mask"
+      ],
+      [
+        "Massage",
+        "Patting only",
+        "Patting and light circular movements",
+        "Patting and light circular movements"
+      ],
+      [
+        "Warmth",
+        "None",
+        "None",
+        "None"
+      ],
+      [
+        "Mask time",
+        "The manufacturer's shortest time",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Interval between treatments",
+        "Two weeks",
+        "One to two weeks",
+        "One week"
+      ]
+    ],
+    "why": "<b>Why no warmth:</b> heat dries the thin skin and dilates capillaries. On darker skin friction can leave darkening, so in the stricter column, patting only."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask the client to arrive without eye make-up, and to tell you about any injections at the corner of the eye."
+      ],
+      [
+        "Before you start",
+        "An updated {{form:general}}: allergies, eyes, injections in recent months."
+      ]
+    ],
+    "why": "<b>Why ask about injections:</b> botulinum toxin at the corner of the eye means an area you do not massage in the period afterwards. Unless you ask, you do not know."
+  },
+  "equipment": [
+    "Gentle eye make-up remover and pads",
+    "Hydrating serum with hyaluronic acid or glycerin, made for the eyes",
+    "Eye mask made for the purpose (hydrogel or sheet)",
+    "Rich eye cream",
+    "Sunscreen",
+    "Cool water in a spray bottle, or damp pads"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Questions and a look",
+      "text": "Ask about injections at the corner of the eye, allergies and what she applies at home. Look at the lines at rest and when she smiles.",
+      "why": "<b>Why at rest and smiling:</b> lines that show only when smiling are expression lines. Lines that stay at rest are deeper, and the result will be smaller. It is worth knowing in advance.",
+      "check": "The lines are described, and you have an answer about injections.",
+      "stop": "An inflamed eye or eczema on the eyelid: do not treat."
+    },
+    {
+      "title": "Cleansing",
+      "text": "Lenses out. Remove make-up with a damp pad, pressing and gliding outwards, and cleanse the face.",
+      "why": "<b>Why pressing:</b> rubbing stretches the thin skin, and over time adds to the lines.",
+      "check": "The skin is clean, with no mascara left."
+    },
+    {
+      "title": "First layer of moisture",
+      "text": "Spray cool water or place a damp pad, and straight away pat a hydrating serum onto the damp skin, at the corner of the eye and under the eye.",
+      "why": "<b>Why on damp skin:</b> humectants draw in water. When the skin is damp, they have something to draw in.",
+      "check": "The serum has absorbed, and the skin feels soft.",
+      "stop": "Stinging or watering eyes: remove with a damp pad."
+    },
+    {
+      "title": "Gentle massage",
+      "text": "Following the column: light patting with the fingertips along the cheekbone and at the corner of the eye, and small, light circular movements on the bone, not on the eyelid. A few minutes.",
+      "why": "<b>Why on the bone:</b> the bone supports the skin, and the pressure does not reach the eye. The massage brings blood to the area and relaxes the muscle around the eye.",
+      "check": "The fingers do not pull the skin.",
+      "stop": "Discomfort, or an area injected recently: stop massaging the area."
+    },
+    {
+      "title": "Eye mask",
+      "text": "Place the eye mask under the eyes and at the corners, without covering the lashes. Leave it on following the manufacturer's instructions. Meanwhile you can work on the rest of the face.",
+      "why": "<b>Why a mask:</b> the mask stops the water evaporating, and the serum underneath keeps working.",
+      "check": "The mask lies flat and does not touch the lashes."
+    },
+    {
+      "title": "Sealing and protection",
+      "text": "Remove the mask, pat the residue in, and apply a rich eye cream that seals in the moisture. Sunscreen to finish.",
+      "why": "<b>Why seal:</b> without a rich layer on top, the water that went in evaporates within hours, and the lines come back quickly.",
+      "check": "The skin is full and soft, and the fine lines are less visible."
+    }
+  ],
+  "after": {
+    "items": [
+      "Moisturising eye cream morning and evening, patted in",
+      "Sunscreen and sunglasses. Squinting in the sun deepens the lines",
+      "Do not rub the eyes",
+      "The result is temporary, and is kept up with moisture at home"
+    ],
+    "why": "<b>Why sunglasses:</b> sun damages the skin's elasticity, and squinting against it is exactly the movement that creates the lines."
+  },
+  "doctor": "Refer to a doctor: itching, flaking or eczema on the eyelids, a red eye with discharge or pain, and a reaction to a product that has not settled within two days. A client who wants treatment for deep wrinkles: injections and laser are done by a doctor.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Once every one to two weeks, following the column, or as an add-on in every facial."
+      ],
+      [
+        "Records you must keep",
+        "What you saw, injections in the area and when, the products, and how the skin reacted. A photo in the same lighting, with consent."
+      ]
+    ],
+    "why": "<b>Why record injections:</b> at every treatment you need to know whether enough time has passed since botulinum toxin in the area for you to massage."
+  },
+  "tip": "When you apply the eye cream at the end, do it in front of the client and slowly. Most clients apply eye cream by rubbing it in quickly. Showing her how to pat with the ring finger is worth more than any explanation.",
+  "glossary": [
+    [
+      "expression lines",
+      "Lines formed by repeated movement of the facial muscles, such as smiling and squinting. At first they show only with movement, and over the years at rest too."
+    ],
+    [
+      "humectants",
+      "Ingredients that draw water into the skin and hold it there, such as hyaluronic acid and glycerin. They work best on damp skin."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest, type VI is the darkest."
+    ]
+  ],
+  "purpose": "To fill the skin at the corner of the eye with moisture so that the fine lines look less visible.",
+  "sources": [
+    "Professional literature on wrinkles: expression lines compared with permanent wrinkles, the immediate result of a cream is mainly moisture and temporary",
+    "American Academy of Dermatology: creams and firmness",
+    "Public professional protocols for the eye area: an eye mask while the face mask is on (background research, no wording copied)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "30 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Once every one to two weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Promising the lines will disappear",
+      "Explain that this is moisture, and the result is temporary."
+    ],
+    [
+      "Massaging after botulinum toxin at the corner of the eye",
+      "Ask, and do not massage until the clinic's aftercare period is over."
+    ],
+    [
+      "Applying serum to dry skin",
+      "Water first, then the serum."
+    ],
+    [
+      "Covering the lashes with the mask",
+      "The mask goes under the eye and at the corner, not on the lashes."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"The treatment fills your skin with moisture, so the fine lines look less visible. It does not erase your smile lines, and that is a good thing.\""
+    ],
+    [
+      "During",
+      "\"Now an eye mask. Close your eyes and rest.\""
+    ],
+    [
+      "After",
+      "\"Eye cream patted in, not rubbed, and sunglasses outdoors. That way it lasts.\""
+    ]
+  ]
+}

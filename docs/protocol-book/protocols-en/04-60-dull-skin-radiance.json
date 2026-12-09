@@ -1,0 +1,273 @@
+{
+  "id": "04-60-dull-skin-radiance",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.60",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Dull skin: restoring radiance",
+  "subtitle": "For grey, tired skin: an enzyme that removes dead cells, a massage that brings back colour, and a brightening mask. In most cases the skin already looks fresher as the client leaves.",
+  "tags": [
+    "Depth: skin surface only",
+    "55 minutes",
+    "Dull, tired skin",
+    "Every 3–4 weeks"
+  ],
+  "purpose": "To bring back glow and colour to dull skin, and to find out with the client what causes the dullness so that the result lasts.",
+  "what": {
+    "text": "[[Dull skin]] is skin that does not reflect light: it looks grey, tired and flat. The common causes are a build-up of dead cells on the skin surface, dryness, uneven tone, smoking, lack of sleep and stress. In the treatment you remove the dead cells with an [[enzyme exfoliant]], bring blood to the surface with massage, and apply a brightening mask. For thick, dull skin that needs an acid peel, see 6.35, and for smokers, see 4.62.",
+    "why": "<b>Why it works:</b> a thick layer of dead cells scatters light instead of reflecting it, so the skin looks grey. When you remove it gently, the smooth skin underneath reflects light. Massage brings blood to the surface and adds a pink colour, and the mask adds moisture and brightness. The instant glow comes from the treatment, and the glow that lasts depends on what happens at home."
+  },
+  "suits": [
+    "Grey, tired skin with no specific skin problem",
+    "Skin after winter, an illness, a busy period or sleepless nights",
+    "A client before an event who wants glow without visible peeling",
+    "All skin tones. On darker skin, dullness sometimes shows as a greyish tone ([[Fitzpatrick scale]] IV–VI)"
+  ],
+  "contra": {
+    "items": [
+      "Infection, an open wound or an active herpes sore: postpone",
+      "Fresh sunburn: postpone",
+      "Sudden dullness with extreme tiredness, paleness, yellowish skin or a change in skin colour over the whole body: this is no longer a cosmetic matter. Refer to a doctor",
+      "A mole or spot that has changed: do not touch it, and refer"
+    ],
+    "why": "<b>Why:</b> dullness is usually a matter of the skin, but a sudden change in colour with tiredness can be a sign of something in the body that needs checking.",
+    "adapt": [
+      "Pregnancy and breastfeeding: only after a conversation. A gentle enzyme for the shortest time, no steam, and a brightening mask only if the manufacturer states it is suitable in pregnancy and breastfeeding. Otherwise a moisturising mask",
+      "Sensitive skin: a very gentle enzyme or none, and no steam",
+      "Darker skin: follow the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group using the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "Sensitive skin, darker skin (Fitzpatrick IV–VI), pregnancy and breastfeeding.",
+      "m": "Ordinary dull skin.",
+      "r": "Thick, dull skin that has already had this treatment with no redness."
+    },
+    "rows": [
+      [
+        "Warmth",
+        "No steam, a lukewarm towel",
+        "A warm towel",
+        "Steam from a distance, briefly"
+      ],
+      [
+        "Enzyme",
+        "Gentle, the manufacturer's shortest time",
+        "Per the manufacturer",
+        "Per the manufacturer, can be combined with light massage"
+      ],
+      [
+        "Extractions",
+        "Only ripe blackheads",
+        "Up to 10 minutes",
+        "Up to 10 minutes"
+      ],
+      [
+        "Massage",
+        "Light, 10 minutes",
+        "Medium, 15 minutes",
+        "Medium to deep, 15 minutes"
+      ],
+      [
+        "Mask",
+        "Moisturising, or gentle brightening",
+        "Brightening",
+        "Brightening"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "3–4 weeks",
+        "3 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> on sensitive skin a strong enzyme leaves redness instead of glow. On darker skin any irritation can leave a mark ([[PIH]]), which is exactly the opposite of an even tone."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask the client to arrive without make-up and not to exfoliate at home in the two days before."
+      ],
+      [
+        "Before you start",
+        "Consultation form. Ask about sleep, smoking, drinking water and what has changed recently."
+      ]
+    ],
+    "why": "<b>Why ask about lifestyle:</b> dullness that comes from smoking or lack of sleep will come back quickly. The client needs to know this so she can choose what to change."
+  },
+  "equipment": [
+    "Oil cleanser and gentle cleanser",
+    "Enzyme exfoliant (papain, bromelain or pumpkin)",
+    "Steamer or warm towels",
+    "Gloves, gauze and skin antiseptic",
+    "Antioxidant serum",
+    "Massage cream or oil",
+    "Brightening mask or moisturising mask",
+    "Moisturiser and sunscreen SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. Complete the {{form:skin-assessment}}. Ask when the skin started to look dull and what has changed.",
+      "why": "<b>Why ask when:</b> gradual dullness is usually a matter of the skin. Sudden dullness with other symptoms can be a matter for a doctor.",
+      "check": "The form is signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "A sudden change in colour with extreme tiredness: do not treat, and refer."
+    },
+    {
+      "title": "Double cleanse and mapping",
+      "text": "Oil cleanser followed by a gentle cleanser. Under the lamp: dryness, fine flaking, uneven tone, blockages.",
+      "why": "<b>Why the mapping:</b> if the dullness comes from dryness, the mask will be moisturising. If it comes from uneven tone, brightening.",
+      "check": "It is clear what is causing the dullness."
+    },
+    {
+      "title": "Enzyme exfoliation",
+      "text": "Enzyme with a brush over the whole face, avoiding the eye area, for the time in the table and per the manufacturer. In the less strict column, with gentle warmth over it. Remove well with lukewarm water.",
+      "why": "<b>Why an enzyme:</b> it breaks the bonds between dead cells without friction, so the skin becomes smooth without reddening.",
+      "check": "The skin feels smooth to the touch and reflects light.",
+      "stop": "Strong tingling or redness: remove at once and cool."
+    },
+    {
+      "title": "Extractions following the table",
+      "text": "Only what comes out with gentle pressure, and for the time in the table. Then antiseptic.",
+      "why": "<b>Why only a few:</b> many extractions leave redness that hides the glow. The aim here is radiance.",
+      "check": "The blockages came out easily.",
+      "stop": "Blood or pain: leave it."
+    },
+    {
+      "title": "Antioxidants and massage",
+      "text": "Antioxidant serum, then massage with cream or oil, for the length and at the pressure in the table: circular movements, light kneading on the cheeks, gentle tapping with the fingertips, and lymphatic strokes to finish.",
+      "why": "<b>Why gentle tapping:</b> it brings blood to the skin and adds a pink colour that the client sees in the mirror straight away.",
+      "check": "The cheeks have gained colour, and the client is relaxed.",
+      "stop": "Inflamed spots in the area: skip it."
+    },
+    {
+      "title": "Mask",
+      "text": "A mask following the table and the mapping, applied with a brush, avoiding the eye area. While the mask is on, a hand or scalp massage.",
+      "why": "<b>Why follow the mapping:</b> dry, dull skin needs moisture, and skin with uneven tone needs brightening.",
+      "check": "The mask is even.",
+      "stop": "Itching or burning: remove."
+    },
+    {
+      "title": "Finish and protection",
+      "text": "Remove, then moisturiser and sunscreen. Show the client her skin in the mirror, in good light.",
+      "why": "<b>Why show her:</b> the glow is visible straight away. When she sees it, it is easier to talk about what will keep it at home.",
+      "check": "The skin is glowing, moisturised and protected."
+    }
+  ],
+  "after": {
+    "items": [
+      "No heavy make-up until the evening, so as not to block what you have just cleared",
+      "Gentle exfoliation at home once a week at most",
+      "An antioxidant in the morning with sunscreen over it",
+      "Enough sleep and drinking water through the day. Smoking dulls the skin (see 4.62)",
+      "No sauna and no home exfoliation for 48 hours"
+    ],
+    "why": "<b>Why:</b> the glow from the treatment lasts a few days. What keeps it over time is a simple routine and good habits."
+  },
+  "doctor": "Refer to a doctor if: there is a sudden change in colour over the whole body, unusual paleness or yellowish skin. Dullness with extreme tiredness, a change in weight or hair loss. A mole or spot that has changed. A rash or swelling that has not settled within 48 hours of the treatment.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 3–4 weeks, or before an event. After 2–3 treatments you can move to maintenance."
+      ],
+      [
+        "Records you must keep",
+        "What caused the dullness according to the mapping, the enzyme and its time, the mask, and a photo in the same lighting, only with written consent."
+      ]
+    ],
+    "why": "<b>Why record the cause:</b> next time you will know whether it has changed, and whether the treatment needs to change with it."
+  },
+  "tip": "Before an event, give this treatment 2–3 days before and not on the day itself. If a spot appears from the extractions, or slight redness, it will have time to settle.",
+  "glossary": [
+    [
+      "Dull skin",
+      "Skin that does not reflect light and looks grey and tired, usually because of dead cells, dryness or uneven tone."
+    ],
+    [
+      "enzyme exfoliant",
+      "Exfoliation with fruit enzymes, such as papaya, pineapple and pumpkin, which break the bonds between dead cells without friction."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ]
+  ],
+  "sources": [
+    "Review of facials by skin condition: causes of dull skin and treatment with exfoliation, moisture, antioxidants and massage",
+    "Study on hydradermabrasion (PMC10983707): removal of dead cells and a thinner top layer",
+    "Public protocols from professional skincare companies: enzyme, massage and a brightening mask (background research, no wording copied)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "55 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Many extractions in a radiance treatment",
+      "Only a few extractions, so that no redness is left."
+    ],
+    [
+      "Treating on the day of the event",
+      "2–3 days before."
+    ],
+    [
+      "Leaving the enzyme on longer \"so that it works\"",
+      "Per the manufacturer, and in the stricter column the shortest time."
+    ],
+    [
+      "Ignoring sudden dullness with tiredness",
+      "Ask, and refer if needed."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"We will remove the tired layer on your skin, massage it and bring back its colour. You usually see a difference by the end.\""
+    ],
+    [
+      "During",
+      "\"The enzyme works without rubbing. A slight tingle is fine. If it is more than that, tell me.\""
+    ],
+    [
+      "After",
+      "\"This glow lasts a few days. An antioxidant in the morning with sunscreen over it, and it will last longer.\""
+    ]
+  ]
+}

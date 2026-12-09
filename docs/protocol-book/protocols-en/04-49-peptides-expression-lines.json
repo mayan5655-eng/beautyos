@@ -1,0 +1,170 @@
+{
+  "id": "04-49-peptides-expression-lines",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.49",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Peptides for expression lines",
+  "subtitle": "For forehead and frown lines: a massage that relaxes the forehead and brow muscles, followed by peptide serum infused with an ultrasonic device according to your training.",
+  "tags": ["Depth: skin surface only", "60 minutes", "Forehead and frown lines, non-sensitive skin", "Course every 2–3 weeks"],
+  "purpose": "To soften the look of expression lines on the forehead and between the brows, by combining manual relaxation of the area with infusion of a peptide serum.",
+  "what": {
+    "text": "[[expression lines]] form from repeated movement: frowning, raising the forehead, a concentrated gaze. At first they show only during the movement, and over the years they stay even at rest. In the treatment you first relax the forehead and brow muscles with a focused massage, then infuse a [[peptides]] serum using [[ultrasonic infusion]], following the manufacturer's instructions and your training (see 8.25).",
+    "why": "<b>Why it works:</b> a focused massage releases tension in the forehead and brows, and the area looks calmer. The device's vibration helps the serum spread and absorb better than applying it alone. Peptides are designed to support the skin and its smooth appearance. The improvement is subtle and gradual: a cosmetic treatment does not paralyse muscles or fill wrinkles, and you tell the client this at the start."
+  },
+  "suits": [
+    "Lines on the forehead and between the brows, especially ones that still soften when the face is relaxed",
+    "A client who frowns a lot: screen work, concentration, glasses that are not right for her",
+    "Normal to thick skin, not sensitive",
+    "All skin tones ([[Fitzpatrick scale]] I–VI)"
+  ],
+  "contra": {
+    "items": [
+      "For the device stage: a pacemaker or another implanted device, epilepsy, a metal implant in the area, heart disease, reduced sensation in the face (for example with diabetes), cancer under treatment. In these cases do the treatment without the device",
+      "An injection or filler in the forehead or between the brows: do not massage or use the device on the area until the time the clinic gave the client has passed, and not less than two weeks (see 14.13)",
+      "Infection, an open wound, an active herpes sore or a rash in the area: postpone",
+      "Sensitive skin, rosacea or a damaged barrier: no. Switch to 4.47 or 12.6"
+    ],
+    "why": "<b>Why:</b> devices that work by vibration or current affect implanted devices and tissues. And after an injection any pressure on the area can move the product.",
+    "adapt": [
+      "Pregnancy and breastfeeding: only the manual version, without the device. Gentle massage and the serum applied by hand only. Enzyme only after a conversation, and if in doubt skip it",
+      "Contact lenses: ask her to take them out beforehand, because you work close to the eyes",
+      "Darker skin: follow the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group using the [[Fitzpatrick scale]], the {{form:skin-assessment}} and the {{form:devices}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), a first device treatment, thin skin on the forehead, pregnancy and breastfeeding (no device).",
+      "m": "Normal skin that has already had device treatments with no reaction.",
+      "r": "Thick skin that has already had this treatment."
+    },
+    "rows": [
+      ["Exfoliation", "Gentle enzyme, for a short time", "Gentle enzyme", "Enzyme or a gentle gommage"],
+      ["Forehead and brow massage", "10 minutes, light pressure", "10–15 minutes", "15 minutes"],
+      ["Device", "None in pregnancy. Otherwise the lowest level per the manufacturer and your training", "Per the manufacturer and your training", "Per the manufacturer and your training"],
+      ["Device area", "Forehead only", "Forehead and between the brows", "Forehead, between the brows and the corners of the eyes, per the manufacturer"],
+      ["Mask", "Calming gel", "Firming mask", "Firming mask"],
+      ["Interval", "3 weeks", "2–3 weeks", "2 weeks"]
+    ],
+    "why": "<b>Why:</b> with a new device you always start at the lowest level. On darker skin heat or irritation from the device can leave a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      ["When booking", "Ask about a pacemaker, epilepsy, implants and injections already on the phone. Ask her to come without make-up and without contact lenses."],
+      ["Before you start", "Consultation form and the devices add-on. Check that the device is clean and working and that you have the manufacturer's protocol in front of you."]
+    ],
+    "why": "<b>Why already on the phone:</b> a client with a pacemaker needs to know in advance that the treatment will be manual, not find out on the couch."
+  },
+  "equipment": [
+    "Gentle cleanser and an enzyme exfoliant",
+    "Peptide serum suitable for device infusion",
+    "Conductive gel if the manufacturer requires it",
+    "Ultrasonic device with an infusion mode, a clean and disinfected spatula or head",
+    "Massage oil or cream",
+    "Firming mask or calming gel",
+    "Eye cream, moisturiser and SPF 30 or higher sunscreen"
+  ],
+  "forms": ["general", "treatment-consent", "skin-assessment", "devices", "pregnancy"],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and the {{form:devices}}, and signs the {{form:treatment-consent}}. You complete the {{form:skin-assessment}}. Ask her to frown and raise her forehead, and take photos at rest and in movement, only with written consent.",
+      "why": "<b>Why photograph in movement and at rest:</b> this shows which lines stay even at rest. Those are harder to soften, and it helps you agree realistic expectations.",
+      "check": "Nothing rules out the device, or you have decided on the manual version.",
+      "stop": "A pacemaker, epilepsy, pregnancy or another reason on the list: continue without the device."
+    },
+    {
+      "title": "Cleansing and gentle exfoliation",
+      "text": "A gentle cleanse, then an enzyme according to the table and the manufacturer's instructions.",
+      "why": "<b>Why exfoliate:</b> dead cells on the skin surface slow down absorption of the serum.",
+      "check": "The skin is smooth and clean.",
+      "stop": "Redness: remove and cool."
+    },
+    {
+      "title": "Forehead and brow massage",
+      "text": "Length and pressure according to the table. Glide along the brows from the centre to the temples, press slowly along the brow line, and open the area between the brows with two fingers moving outwards (see 12.6).",
+      "why": "<b>Why massage first:</b> a relaxed muscle does not pull the skin into a line. The area looks smoother even before the serum.",
+      "check": "The forehead is soft and the client is not frowning.",
+      "stop": "Headache or discomfort: lighten the pressure."
+    },
+    {
+      "title": "Serum infusion with the device",
+      "text": "Apply peptide serum, and conductive gel if the manufacturer requires it. Move the device in infusion mode slowly and continuously, following the manufacturer's instructions and your training. Do not go closer to the eyes than the manufacturer allows. In the manual version, pat the serum in lightly.",
+      "why": "<b>Why keep moving:</b> a device held still concentrates the energy on one spot and can heat or irritate it.",
+      "check": "The skin is moist, with no heat and no redness.",
+      "stop": "Heat, stinging, pain or redness: stop the device."
+    },
+    {
+      "title": "Mask",
+      "text": "A mask according to the table, avoiding the eye area. While the mask is on, massage the hands.",
+      "why": "<b>Why:</b> the mask keeps the serum on the skin and calms it after the device.",
+      "check": "The mask is even.",
+      "stop": "Itching or burning: remove it."
+    },
+    {
+      "title": "Finishing and cleaning the device",
+      "text": "Remove the mask, then eye cream, moisturiser and sunscreen. Clean and disinfect the device head according to the manufacturer's instructions.",
+      "why": "<b>Why disinfect straight away:</b> a head that touches the skin is a tool used on intact skin, and it needs disinfecting before the next client.",
+      "check": "The skin is protected and the device is clean."
+    },
+    {
+      "title": "Habits",
+      "text": "Talk together about what makes her frown: a screen that is too bright, glasses that are not right for her, sun without sunglasses. Give her an exercise: two fingers gently opening the area between the brows, once a day.",
+      "why": "<b>Why habits:</b> an expression line forms from thousands of frowns a day. Every frown saved is worth more than any serum.",
+      "check": "The client recognises when she is frowning."
+    }
+  ],
+  "after": {
+    "items": [
+      "Peptide serum at home, per the manufacturer",
+      "Sunglasses outdoors, and an eye test if she frowns at a screen",
+      "Sunscreen every morning",
+      "No sauna or heat on the face for 24 hours"
+    ],
+    "why": "<b>Why sunglasses:</b> squinting into the sun is one of the common causes of lines between the brows."
+  },
+  "doctor": "Refer to a doctor if: there are warning signs after an injection in the area (white or purplish skin, pain that is getting worse, a change in vision): urgently to the practitioner who injected. Redness, a burn or a blister after the device. Recurring headaches with frowning: suggest an eye test. The client wants the result of an injection: explain that this belongs to the medical field.",
+  "series": {
+    "cards": [
+      ["Course", "6 treatments every 2–3 weeks, then monthly maintenance."],
+      ["Records you must keep", "Device settings by the programme names on the device (no numbers in the book), the serum, the skin's reaction, and photos at rest and in movement, only with written consent."]
+    ],
+    "why": "<b>Why record the device programme:</b> at the next treatment you start from the same point and step up only if the skin reacted well last time."
+  },
+  "tip": "Ask the client when she notices herself frowning. Often the answer is \"at the computer\". Moving the screen, turning down the brightness or new glasses will do more for her forehead than any treatment.",
+  "glossary": [
+    ["expression lines", "Lines that form from repeated movement of the facial muscles, such as frowning and raising the forehead. At first they show only during movement."],
+    ["peptides", "Short chains of amino acids. In cosmetics they are ingredients designed to support the skin and its smooth appearance."],
+    ["ultrasonic infusion", "Using the vibration of an ultrasonic device to help a serum spread and absorb into the top layer of the skin."],
+    ["Fitzpatrick scale", "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest and burns quickly, type VI is the darkest."],
+    ["PIH (post-inflammatory hyperpigmentation)", "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."]
+  ],
+  "sources": [
+    "Contraindications for electrical devices from published training guides and Italian regulations (DM 206/2015)",
+    "Review of wrinkles and skin changes (PMC7859014)",
+    "Published protocols from professional skincare companies: peptide serum with device infusion (background research, no wording copied)",
+    "Ministry of Health uniform specification for beauty businesses (Israel): disinfecting tools that touch intact skin"
+  ],
+  "reviewed": null,
+  "glance": [
+    ["Time", "60 minutes"],
+    ["Depth", "Skin surface only"],
+    ["Skin types", "Not sensitive"],
+    ["Pregnancy and breastfeeding", "Allowed, without the device"],
+    ["Frequency", "Every 2–3 weeks"],
+    ["Level", "Advanced"]
+  ],
+  "mistakes": [
+    ["Using the device without asking about a pacemaker and epilepsy", "The devices add-on at every visit."],
+    ["Holding the device still on the line", "Slow, continuous movement."],
+    ["Promising a result like an injection", "Explain that the improvement is subtle and gradual."],
+    ["Skipping the massage to save time", "The massage is half the treatment."]
+  ],
+  "say": [
+    ["Before", "\"First we will relax your forehead and brows by hand, then infuse a serum with the device. It does not hurt, you will feel a gentle vibration.\""],
+    ["During", "\"If you feel heat or stinging from the device, tell me straight away.\""],
+    ["After", "\"These lines come from frowning. Sunglasses and a less bright screen will help you as much as the serum.\""]
+  ]
+}

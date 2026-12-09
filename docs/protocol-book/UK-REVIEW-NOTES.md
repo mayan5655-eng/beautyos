@@ -129,3 +129,18 @@ All 12 are tagged `ok` in uk_scope.json, so none has a "UK prerequisites" paragr
 - 4.46 (licence): opened the tip with "UK prerequisites:", naming superficial chemical peels and LED light treatments (the acid and red light stages), with an 18+ minimum age proposed. Spelt "photoageing" in British English. The glossary notes the US spelling "photoaging".
 - 4.46: red light efficacy is stated as "studies show can slightly improve fine lines, texture and pigmentation" (AAD). The wording was kept modest. Check it against UK advertising rules before it is used in any promotional text.
 - General: "מכון" was rendered as "salon" and "רופאת המשפחה" as "GP". Times, intervals and course lengths are unchanged from the Hebrew.
+
+# UK reviewer notes: protocols 4.47–4.58
+
+All twelve are uk_scope `ok`, so none has a "UK prerequisites" paragraph.
+
+- 4.48: the Hebrew says to call the Israeli emergency number when stroke signs appear. Changed to "call 999".
+- 4.49: the source "Italian regulations (DM 206/2015)" is left as in the Hebrew. The "devices add-on" is the {{form:devices}} form. Ultrasonic infusion is covered only by "per the manufacturer and your training". Please check whether a UK insurer or training body requires anything more.
+- 4.49, 4.51, 4.58: the Israeli Ministry of Health uniform specification is kept in the sources and marked "(Israel)" under the Sources rule. The body text has no Israeli rule.
+- 4.50: there is a "UK note:" at the start of the tip, based on the uk_scope note. It says the EU and Northern Ireland limit face products to 0.3% retinol equivalent, the GB position needs checking, and tretinoin is prescription-only. Nothing checks whether a "professional cosmetic retinoid" product used in the salon is within the 0.3% limit, and the note does not cover retinal. Please confirm the GB position and whether salon retinoid products are compliant cosmetics.
+- 4.50: the Hebrew level "מנוסות" is translated as "Experienced", following the updated guide.
+- 4.52: "No sunbeds" is translated as written. No UK under-18 sunbed law was added.
+- 4.53: "radiotherapy" translates the Hebrew for radiation treatment. "crepey skin" is used as the glossary term.
+- 4.56, 4.57, 4.58: the source "Vidal" (a French drug and health reference) is kept and marked "(France)" in 4.56, as the Hebrew does.
+- Uncertain terms: "occlusive mask" and "occlusive cream" are used for the Hebrew sealing mask and cream. The Hebrew contrasts "dry" with "dehydrated" skin, and this is kept.
+- HEBREW (inconsistent across protocols): on pregnancy and breastfeeding, 4.47 (layered hyaluronic acid with an occlusive mask) and 4.55 allow treatment in the stricter column. 4.51, 4.52, 4.54 and 4.56 rule it out because "there is not enough information" on layering hyaluronic acid, antioxidants or active serums. 4.54's mistakes list even says do not treat in pregnancy because "it is only moisture", while 4.47 does almost the same treatment and allows it. All are translated as written.

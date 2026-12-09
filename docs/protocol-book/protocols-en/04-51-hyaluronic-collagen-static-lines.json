@@ -1,0 +1,170 @@
+{
+  "id": "04-51-hyaluronic-collagen-static-lines",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.51",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Hyaluronic acid and collagen for static wrinkles",
+  "subtitle": "For wrinkles that stay even when the face is relaxed: boosters of hyaluronic acid and collagen-supporting ingredients, laid on the lines with a smooth roller, no needles.",
+  "tags": ["Depth: skin surface only", "60 minutes", "Static wrinkles, mature skin", "Course every 2–4 weeks"],
+  "purpose": "To soften the look of static wrinkles with deep hydration and collagen-supporting ingredients, with an honest explanation that the wrinkle softens and does not disappear.",
+  "what": {
+    "text": "[[static wrinkles]] are wrinkles that stay even when the face is not moving: the folds from nose to mouth, lines on the forehead and cheeks. They form from loss of collagen and moisture over years. In the treatment you lay [[boosters]] (a highly concentrated serum of one ingredient) of [[hyaluronic acid]] and of cosmetic [[collagen-supporting ingredients]] on the lines, and roll them along the line with a cold [[smooth roller]], no needles. Then a mask seals everything in.",
+    "why": "<b>Why it works:</b> hyaluronic acid attracts water and plumps the top layer, so the wrinkle looks shallower for a few days. Collagen-supporting ingredients are designed to help the skin over time, with consistency. The roller spreads the booster exactly on the line and massages it in without friction. The wrinkle itself does not disappear: filling a static wrinkle is a medical treatment."
+  },
+  "suits": [
+    "Static wrinkles on the forehead, cheeks and nose-to-mouth folds, on mature skin",
+    "Dry or dehydrated skin where wrinkles look more pronounced",
+    "A client who wants a treatment focused on the lines without a device",
+    "All skin tones ([[Fitzpatrick scale]] I–VI)"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no. In pregnancy and breastfeeding this book works from the classic facial (3.1). This treatment is built on concentrated boosters of hyaluronic acid and collagen, and there is not enough information on combining them in pregnancy and breastfeeding. So offer a gentle classic facial with a hydrating mask instead (3.1)",
+      "Injections or fillers in the area: do not roll or massage over them until the time the clinic gave the client has passed, and not less than two weeks (see 14.13)",
+      "Warning signs after an injection (white or purplish skin, pain that is getting worse, a change in vision): stop and send her urgently to the practitioner who injected",
+      "Infection, an open wound, an active herpes sore or a rash in the area: postpone"
+    ],
+    "why": "<b>Why:</b> pressure and movement on a recently injected area can move the product. And warning signs after an injection are an emergency.",
+    "adapt": [
+      "Thin, fragile skin: roll with only the weight of the roller",
+      "Rosacea or sensitive skin: a cold roller, no heat, and one booster only",
+      "Darker skin: follow the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group using the [[Fitzpatrick scale]], the {{form:skin-assessment}} and the thickness of the skin. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Thin or sensitive skin, rosacea, darker skin (Fitzpatrick IV–VI).",
+      "m": "Normal mature skin with static wrinkles.",
+      "r": "Thick skin that has already had this treatment."
+    },
+    "rows": [
+      ["Exfoliation", "None, or a gentle enzyme for a short time", "Gentle enzyme", "Enzyme or a gentle gommage"],
+      ["Warmth", "None", "A warm towel", "A warm towel"],
+      ["Boosters", "Hyaluronic acid only", "Hyaluronic acid and collagen support", "Hyaluronic acid and collagen support"],
+      ["Roller pressure", "The roller's weight only", "Light", "Light to medium"],
+      ["Mask", "Alginate or hydrogel", "Occlusive mask", "Occlusive mask"],
+      ["Interval", "3–4 weeks", "2–4 weeks", "2–3 weeks"]
+    ],
+    "why": "<b>Why:</b> thin skin bruises and stretches easily, and on sensitive skin every extra booster is another possible irritant. On darker skin irritation leaves a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      ["When booking", "Ask about injections and fillers: where and when. Ask her to come without make-up."],
+      ["Before you start", "Consultation form. Make sure she is not pregnant or breastfeeding. Photograph the lines, only with written consent."]
+    ],
+    "why": "<b>Why photograph:</b> a static wrinkle changes only a little at each treatment. Without photos the change is hard to see."
+  },
+  "equipment": [
+    "Cleansing oil and a gentle cream cleanser",
+    "Gentle enzyme exfoliant",
+    "Hyaluronic acid booster and a collagen-supporting booster",
+    "Smooth stone or metal roller, no needles, chilled and disinfected",
+    "Occlusive mask: hydrogel, alginate or cream",
+    "Eye cream, moisturiser and SPF 30 or higher sunscreen"
+  ],
+  "forms": ["general", "treatment-consent", "skin-assessment"],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. You complete the {{form:skin-assessment}}. Mark the lines to treat and the injected areas on the face map.",
+      "why": "<b>Why mark them:</b> this way you know exactly which lines you are working on and which areas you do not touch.",
+      "check": "No pregnancy or breastfeeding, and the lines and injected areas are marked.",
+      "stop": "Pregnancy or breastfeeding: switch to 3.1. Warning signs after an injection: send her urgently to the practitioner who injected."
+    },
+    {
+      "title": "Cleansing and exfoliation",
+      "text": "A double cleanse, then exfoliation according to the table and the manufacturer's instructions.",
+      "why": "<b>Why exfoliate:</b> dead cells collect inside the wrinkle. Removing them gently lets the booster absorb into the line.",
+      "check": "The skin is smooth and clean.",
+      "stop": "Redness: remove and cool."
+    },
+    {
+      "title": "Booster on the lines",
+      "text": "Place a few drops of booster along each marked line, and a little on the rest of the face. In the stricter column, hyaluronic acid only.",
+      "why": "<b>Why mainly on the line:</b> that is where the skin lacks most. The rest of the face gets a thin layer so the look stays even.",
+      "check": "Every marked line has had booster."
+    },
+    {
+      "title": "Rolling along the line",
+      "text": "A smooth, cold roller, along the line and then across it, with the pressure in the table. Several slow passes on each line. Put the roller back in the fridge when it warms up.",
+      "why": "<b>Why along and across:</b> along the line the booster goes into it, and across it the skin stretches slightly and the booster spreads to both sides.",
+      "check": "The booster has absorbed and the skin is not red.",
+      "stop": "Pain, a bruise or an injected area: skip it."
+    },
+    {
+      "title": "Light massage",
+      "text": "5–10 minutes with cream, lifting movements and lymphatic strokes. No pressure on injected areas.",
+      "why": "<b>Why:</b> the massage boosts blood flow and relaxes the face, and the lines look softer.",
+      "check": "The client is relaxed."
+    },
+    {
+      "title": "Occlusive mask",
+      "text": "A mask according to the table, avoiding the eye area. While the mask is on, massage the hands.",
+      "why": "<b>Why occlusive:</b> it keeps the moisture from the boosters in the skin and stops it evaporating.",
+      "check": "The mask is even.",
+      "stop": "Itching or burning: remove it."
+    },
+    {
+      "title": "Finishing and cleaning the roller",
+      "text": "Remove the mask, then eye cream, moisturiser and sunscreen. Wash the roller and disinfect it before the next client.",
+      "why": "<b>Why disinfect:</b> the roller touches every client's skin. A tool used on intact skin needs cleaning and disinfecting between clients.",
+      "check": "The skin is protected and the roller is clean."
+    }
+  ],
+  "after": {
+    "items": [
+      "Hyaluronic acid serum at home on damp skin, with cream on top",
+      "Sunscreen every morning",
+      "No sauna or heat on the face for 24 hours",
+      "A roller at home only if it is clean, and only with light pressure"
+    ],
+    "why": "<b>Why:</b> the plumping from moisture is temporary. What keeps it is moisture every day and protection from the sun, which damages collagen."
+  },
+  "doctor": "Refer to a doctor if: there are warning signs after an injection (white or purplish skin, pain that is getting worse, a change in vision): urgently to the practitioner who injected. A bump, a lump or swelling in an injected area. The client wants her wrinkles filled: explain that this is a medical treatment.",
+  "series": {
+    "cards": [
+      ["Course", "6 treatments every 2–4 weeks, then monthly maintenance."],
+      ["Records you must keep", "The map of lines and injected areas, the boosters, and photos in the same lighting, only with written consent."]
+    ],
+    "why": "<b>Why record injections:</b> clients do not always remember to mention them. When it is on her record card, you ask about them at every visit."
+  },
+  "tip": "Photograph the lines, only with written consent, from the same angle and in the same light at every second treatment. A static wrinkle improves slowly, and the photos show the client a change that is hard to see in the mirror from one day to the next.",
+  "glossary": [
+    ["boosters", "A highly concentrated serum, usually of one active ingredient, placed on a specific area or added to a treatment."],
+    ["static wrinkles", "Wrinkles that show even when the face is not moving. They form from loss of collagen and moisture over years."],
+    ["hyaluronic acid", "A substance found naturally in the skin that holds water. In a serum or booster it gives moisture and temporary plumping."],
+    ["collagen-supporting ingredients", "Cosmetic ingredients, such as certain peptides, designed to support the skin and its collagen over time."],
+    ["smooth roller", "A stone or metal roller without needles, moved over the skin to spread a product and massage. Not the same as a needle roller."],
+    ["Fitzpatrick scale", "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest and burns quickly, type VI is the darkest."],
+    ["PIH (post-inflammatory hyperpigmentation)", "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."]
+  ],
+  "sources": [
+    "Published treatment pages from European skincare companies: hyaluronic acid and collagen support with a roller on the lines (background research, no wording copied)",
+    "American Academy of Dermatology (AAD): immediate plumping from moisture is temporary",
+    "Ministry of Health uniform specification for beauty businesses (Israel): disinfecting tools that touch intact skin",
+    "Brazilian Society of Dermatology: warning signs after an injection"
+  ],
+  "reviewed": null,
+  "glance": [
+    ["Time", "60 minutes"],
+    ["Depth", "Skin surface only"],
+    ["Skin types", "Mature, all skin tones"],
+    ["Pregnancy and breastfeeding", "No. Offer 3.1"],
+    ["Frequency", "Every 2–4 weeks"],
+    ["Level", "Beginner"]
+  ],
+  "mistakes": [
+    ["Promising the wrinkle will be filled", "Explain that it softens, and that filling is a medical treatment."],
+    ["A needle roller \"so more gets in\"", "This treatment uses only a smooth roller. Needles are a different protocol with its own conditions."],
+    ["Rolling over a recently injected area", "Mark it on the face map and skip it."],
+    ["A roller not disinfected between clients", "Wash and disinfect it after every client."]
+  ],
+  "say": [
+    ["Before", "\"We will work specifically on the lines. They will soften and fill with moisture, but they will not disappear. Filling a wrinkle is a job for a doctor.\""],
+    ["During", "\"The roller is cold, that is how it should feel. If it presses too hard, tell me.\""],
+    ["After", "\"At home, serum on damp skin with cream on top, and sunscreen every morning. The sun is what breaks down collagen.\""]
+  ]
+}

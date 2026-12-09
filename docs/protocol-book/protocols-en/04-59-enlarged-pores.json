@@ -1,0 +1,270 @@
+{
+  "id": "04-59-enlarged-pores",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.59",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Enlarged pores",
+  "subtitle": "For visible pores: cleansing, clearing the blockages and a tightening mask, with an honest explanation that pores do not close and that the difference is in how they look.",
+  "tags": [
+    "Depth: skin surface only",
+    "55 minutes",
+    "Visible pores, skin that is not sensitive",
+    "Every 3–4 weeks"
+  ],
+  "purpose": "To reduce the look of visible pores with cleansing, exfoliation and a mask, and to give the client realistic expectations and a routine that keeps the result.",
+  "what": {
+    "text": "[[Pores]] are the openings of the hair follicles and oil glands in the skin. Their size is set mainly by genetics, the amount of oil and age. They look larger when they are full of oil and dead cells, when the skin loses firmness, and after years of sun. The treatment clears the blockages, smooths the skin surface and finishes with a mask that tightens the look for a few hours. For a peel for pores, see 6.9.",
+    "why": "<b>Why it works:</b> a blocked pore stretches and looks like a dark dot. When you clear it and smooth the skin around it, it looks smaller. A tightening mask adds a tighter look for a short time. No cosmetic treatment closes a pore for good, and you tell the client this right at the start."
+  },
+  "suits": [
+    "Visible pores on the nose, inner cheeks and forehead",
+    "Oily or combination skin with blackheads",
+    "Mature skin where the pores look larger with the years",
+    "All skin tones. On darker skin, follow the stricter column ([[Fitzpatrick scale]] IV–VI)"
+  ],
+  "contra": {
+    "items": [
+      "Sensitive skin, rosacea or a damaged barrier: not this treatment. Move to 4.29 or 4.47",
+      "Acne with deep painful lumps or scars: refer to a dermatologist",
+      "Infection, an open wound or an active herpes sore: postpone",
+      "A mole or spot that has changed: do not touch it, and refer"
+    ],
+    "why": "<b>Why not for sensitive skin:</b> the treatment includes warmth, extractions and a tightening mask. On sensitive skin they irritate, and irritated pores actually look larger.",
+    "adapt": [
+      "Pores in mature skin that has lost firmness: fewer extractions, more moisture and support (see 4.48)",
+      "Inflamed spots: no extractions on them",
+      "Pregnancy and breastfeeding: follow the stricter column. Use an enzyme only after talking it through with the client, and if in doubt, skip it",
+      "Darker skin: follow the stricter column",
+      "Prescription acne tablets (isotretinoin) now or in the last six months: no extractions and no exfoliation. The skin is thin and injures easily"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group using the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), mature and thin skin, pregnancy and breastfeeding.",
+      "m": "Ordinary oily or combination skin.",
+      "r": "Thick, oily skin with many blockages that has already had this treatment."
+    },
+    "rows": [
+      [
+        "Warmth",
+        "A warm towel",
+        "Steam from a distance",
+        "Steam as needed"
+      ],
+      [
+        "Exfoliation",
+        "Gentle enzyme",
+        "Enzyme",
+        "Enzyme or gommage"
+      ],
+      [
+        "Extractions",
+        "Up to 5 minutes",
+        "Up to 10 minutes",
+        "Up to 15 minutes"
+      ],
+      [
+        "Mask",
+        "Gentle clay, briefly, followed by a cool gel",
+        "Clay followed by cooling",
+        "Clay followed by cooling"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "3–4 weeks",
+        "3 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> long extractions on darker skin leave marks ([[PIH]]) that stand out more than the pores. On mature, thin skin, strong extractions damage skin that is already less firm."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask the client to arrive without heavy make-up and not to exfoliate at home in the two days before."
+      ],
+      [
+        "Before you start",
+        "Consultation form. Ask the client what she expects to see."
+      ]
+    ],
+    "why": "<b>Why ask about expectations:</b> a client who expects her pores to disappear will be disappointed. It is better to talk about it before you start."
+  },
+  "equipment": [
+    "Oil cleanser and gel cleanser",
+    "Enzyme exfoliant",
+    "Steamer or warm towels",
+    "Magnifying lamp",
+    "Gloves, gauze and skin antiseptic",
+    "Niacinamide serum",
+    "Clay mask and a cool gel mask, or cooling globes (glass or metal globes chilled in the fridge)",
+    "Light moisturiser and sunscreen SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, expectations and forms",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. Complete the {{form:skin-assessment}}. Explain simply what the treatment can do and what it cannot.",
+      "why": "<b>Why at the start:</b> when the client knows in advance that the aim is the look and not closing the pores, she values the result.",
+      "check": "The client understands what to expect, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Sensitive skin or painful lumps: move to another treatment or refer."
+    },
+    {
+      "title": "Double cleanse",
+      "text": "Oil cleanser on dry skin, followed by a gel cleanser. Remove by pressing.",
+      "why": "<b>Why oil:</b> oil dissolves the sebum inside the pores and softens them even before exfoliation.",
+      "check": "The skin is clean."
+    },
+    {
+      "title": "Mapping",
+      "text": "Under the lamp: where the pores are most visible, which are blocked and which are open and clean. Mark them on the form.",
+      "why": "<b>Why tell them apart:</b> you clear a blocked pore. You do not extract from an open, clean pore, because there is nothing to take out.",
+      "check": "The map is recorded."
+    },
+    {
+      "title": "Exfoliation and softening",
+      "text": "Enzyme following the table and the manufacturer, then warmth following the table.",
+      "why": "<b>Why:</b> the enzyme removes dead cells from the pore opening, and the warmth softens the blockage.",
+      "check": "The skin is soft.",
+      "stop": "Redness or burning: remove and cool."
+    },
+    {
+      "title": "Clearing the blockages",
+      "text": "Gauze around the fingertips, gentle pressure from both sides, on blocked pores only. Up to 2 attempts per pore, and for the time in the table. Then antiseptic.",
+      "why": "<b>Why not to press a clean pore:</b> pressing an empty pore only stretches and irritates it. That is the opposite of what you want.",
+      "check": "The blockages came out whole.",
+      "stop": "Blood, pain or two attempts with no result: leave it."
+    },
+    {
+      "title": "Niacinamide",
+      "text": "Niacinamide serum over the whole face.",
+      "why": "<b>Why:</b> niacinamide helps balance oil and improve the look of pores over time, and calms the skin after extractions.",
+      "check": "The serum absorbs with no tingling."
+    },
+    {
+      "title": "Clay and cooling",
+      "text": "Clay on the areas with visible pores, removed before it dries completely. Then a cool gel mask or cooling globes over the whole face.",
+      "why": "<b>Why cold at the end:</b> cold tightens the skin for a short time, and the pores look smaller as the client leaves.",
+      "check": "The skin is matt, cool and smooth.",
+      "stop": "Tingling or strong tightness: remove."
+    },
+    {
+      "title": "Finish and protection",
+      "text": "Light moisturiser and sunscreen.",
+      "why": "<b>Why protection:</b> the sun breaks down the collagen that supports the pore walls. Over the years pores look larger in skin that is not protected.",
+      "check": "The skin is moisturised and protected."
+    }
+  ],
+  "after": {
+    "items": [
+      "No make-up until the evening",
+      "Gentle cleansing twice a day, and an oil cleanser in the evening if she wears make-up",
+      "Do not squeeze the pores in front of the mirror",
+      "A clay mask at home once a week at most",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why not to squeeze:</b> squeezing by hand stretches the pore and leaves marks. What does not come out easily does not need to come out."
+  },
+  "doctor": "Refer to a doctor if: there are painful lumps, scars or acne that is not improving. Small yellowish bumps with a dip in the centre that do not come out with pressure. A mole or spot that has changed. The client wants a medical treatment for her pores: explain that this is in the medical field.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 3–4 weeks. After a course of 3–4 treatments, maintenance every month or two."
+      ],
+      [
+        "Records you must keep",
+        "The map, the extraction time, and a close-up photo in the same lighting, only with written consent."
+      ]
+    ],
+    "why": "<b>Why a close-up photo:</b> in an ordinary mirror the client will always see her pores. A close-up shows the difference between blocked and clean."
+  },
+  "tip": "Explain to the client that pores are not a problem but part of the skin. She can improve how they look, not erase them. A client who understands this stops squeezing in front of the mirror, and that alone improves her skin.",
+  "glossary": [
+    [
+      "Pores",
+      "The openings of the hair follicles and oil glands in the skin. Their size is set mainly by genetics, oil and age."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ]
+  ],
+  "sources": [
+    "DermNet: comedones, oily skin and sun damage",
+    "Study on hydradermabrasion (PMC10983707): no measurable change in pores after two weeks",
+    "Public protocols from professional skincare companies: clearing and a tightening mask, temporary result (background research, no wording copied)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "55 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Oily or combination, not sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Promising to \"close the pores\"",
+      "Explain that the look improves, not the size."
+    ],
+    [
+      "Pressing clean pores",
+      "Clear only the blocked ones."
+    ],
+    [
+      "Clay that dries until it cracks",
+      "Remove it while it is still slightly damp."
+    ],
+    [
+      "Forgetting sunscreen",
+      "Sun makes pores look larger over the years."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Pores do not close. But when they are clean and the skin is smooth, they look much smaller. That is what we will do today.\""
+    ],
+    [
+      "During",
+      "\"I am only clearing the blocked ones. I am not pressing the rest.\""
+    ],
+    [
+      "After",
+      "\"At home, no squeezing in front of the mirror. Gentle cleansing, clay once a week and sunscreen every morning.\""
+    ]
+  ]
+}

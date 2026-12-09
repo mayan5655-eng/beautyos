@@ -1,0 +1,289 @@
+{
+  "id": "05-05-eye-area-gentle-peel",
+  "chapter": 5,
+  "chapterTitle": "Eye and lip area",
+  "number": "5.5",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Gentle peel made for the eye area",
+  "subtitle": "Thin, dull, lined skin under the eye: a peel that the manufacturer has explicitly made for the eye area, in a tiny amount, only under the eye and at the outer corner, well away from the eyelid and the lashes.",
+  "tags": [
+    "Depth: top layer only",
+    "30–40 minutes",
+    "Normal to dry skin, not sensitive",
+    "A course, at least two weeks apart"
+  ],
+  "what": {
+    "text": "A gentle chemical peel that removes the top layer of dead cells from the skin under the eye and at the outer corner. You use only a product that the manufacturer has labelled as made for the eye area, in a tiny amount. Never apply it to the moving eyelid or inside the edge of the bone of the eye socket (the professional term is the [[orbital rim]]), unless the manufacturer has stated this explicitly.",
+    "why": "<b>Why it works:</b> gently removing dead cells smooths the skin surface, improves its glow and helps moisturising products absorb. The skin here is especially thin, so only a dedicated product, a small amount and one layer to start with. An ordinary facial peel close to the eye can cause a burn and injury to the eye."
+  },
+  "suits": [
+    "Dull, dry, slightly lined skin under the eye",
+    "Fine lines under the eye that have not improved with moisture alone (5.3)",
+    "Fair to medium skin that is not sensitive",
+    "Darker skin, only in the stricter column and after preparation"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no peel. Offer a gentle classic facial (3.1) and hydration for the eyes (5.3) until breastfeeding has finished",
+      "Sensitive skin, rosacea, eczema or itching on the eyelids: do not do this peel",
+      "A red eye, inflammation, a stye, or recent surgery or laser in the area: do not treat",
+      "Prescription acne medicine (isotretinoin) now or in the last six months, or prescription retinoids: no peeling (5.10)",
+      "An active herpes sore, a wound, sunburn or a fresh tan in the area: postpone"
+    ],
+    "why": "<b>Why:</b> the skin under the eye is among the thinnest on the face, and the eye is close. What is mild irritation on the cheek can be a burn here. For sensitive skin or in pregnancy the risk is greater than the benefit.",
+    "adapt": [
+      "Darker skin (Fitzpatrick IV–VI): only after preparation (2.7), one layer and the shortest time, and only with the manufacturer's gentlest eye product",
+      "Contact lenses: take them out before the treatment",
+      "Botulinum toxin (Botox) or filler in the area: only after the waiting period in the table in 2.13"
+    ]
+  },
+  "adjust": {
+    "intro": "In every column: only a dedicated eye product, a tiny amount, and the first peel at the low end. Times and layers per the manufacturer's instructions, never beyond. Use the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), very thin skin, a history of marks after irritation, very mature, dry skin.",
+      "m": "Fair to medium skin (Fitzpatrick II–III), normal to dry.",
+      "r": "Skin that has already had this peel with no reaction at all, in a previous course."
+    },
+    "rows": [
+      [
+        "Home preparation",
+        "2–4 weeks: moisture, protection, stopping retinoids two weeks before (2.7)",
+        "Two weeks: moisture and protection, stopping retinoids 5–7 days before",
+        "One week, stopping retinoids 5–7 days before"
+      ],
+      [
+        "Patch test",
+        "Required, read after 48 hours",
+        "Required, 24–48 hours",
+        "Required with a new product"
+      ],
+      [
+        "First peel",
+        "One layer, the manufacturer's shortest time",
+        "One layer, the shortest time",
+        "One layer, the shortest time"
+      ],
+      [
+        "Stepping up",
+        "Only after 2 treatments with no reaction, and one step",
+        "After a treatment with no reaction, one step",
+        "After a treatment with no reaction"
+      ],
+      [
+        "Endpoint",
+        "By the clock, before any redness",
+        "By the clock, or slight redness",
+        "By the clock, or slight redness"
+      ],
+      [
+        "Interval between treatments",
+        "3 weeks",
+        "Two weeks",
+        "Two weeks"
+      ],
+      [
+        "Season",
+        "Autumn and winter only",
+        "Not in summer",
+        "With strict sun protection"
+      ]
+    ],
+    "why": "<b>Why:</b> on darker skin, irritation under the eye leaves a mark ([[PIH]]) that is very hard to lighten afterwards. And for every column: a white or grey patch on the skin is a sign that the peel has penetrated too deeply, and you stop at once."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Following the column: a preparation routine, stopping retinoids, no waxing or brow work in the week before, and no sun."
+      ],
+      [
+        "Before you start",
+        "The {{form:general}} and {{form:peel}} complete, a clear patch test, and the {{form:treatment-consent}} signed."
+      ]
+    ],
+    "why": "<b>Why no brow waxing:</b> skin pulled by wax in the last week is more exposed, and the acid penetrates it faster than expected."
+  },
+  "equipment": [
+    "A peel that the manufacturer has explicitly made for the eye area, in date",
+    "A separate small cup, an applicator or a small cotton bud",
+    "Petroleum jelly for the lash line and the inner corner of the eye",
+    "Dry cotton buds for tears",
+    "Sterile eyewash solution (saline) ready within reach",
+    "Cool eye pads, cool water, and a neutraliser if the manufacturer requires it",
+    "Calming eye cream and mineral sunscreen",
+    "A clock with a second hand"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel"
+  ],
+  "steps": [
+    {
+      "title": "Check before you start",
+      "text": "Go through the {{form:general}} and the {{form:peel}}, check the result of the patch test, and ask about retinol, waxing, sun and injections. Look at the skin and the eyes.",
+      "why": "<b>Why every time:</b> what was true at the last treatment is not always true today: a herpes sore, a tan or a new retinol changes everything.",
+      "check": "Nothing on the \"do not treat\" list applies, and the test was clear.",
+      "stop": "Something on the \"do not treat\" list applies: no peel today."
+    },
+    {
+      "title": "Cleansing and protecting the eye",
+      "text": "Lenses out. Cleanse and dry thoroughly. Apply a thin layer of petroleum jelly along the lower lash line and in the inner corner of the eye. A dry cotton bud ready for tears, and eyewash solution within reach.",
+      "why": "<b>Why petroleum jelly:</b> it stops the acid travelling into the eye with a tear. And a tear running over skin with acid on it spreads the acid to places you did not plan.",
+      "check": "The skin is completely dry, the petroleum jelly is in place, and the equipment is ready.",
+      "stop": "The skin is not dry: wait. Acid on damp skin spreads."
+    },
+    {
+      "title": "Application",
+      "text": "Pour a tiny amount into a separate cup. With an almost dry cotton bud, apply one thin layer, only under the eye and at the outer corner, on the skin over the cheekbone, well away from the petroleum jelly. Not on the moving eyelid. Start the clock at the first stroke.",
+      "why": "<b>Why an almost dry bud:</b> a wet bud drips, and a drop of acid close to the eye is exactly what must not happen.",
+      "check": "A thin, even layer, well away from the lashes.",
+      "stop": "The client's eyes water or she feels burning in the eye: blot with a dry bud, and if it has reached the eye, rinse at once with plenty of eyewash solution or water."
+    },
+    {
+      "title": "Close monitoring",
+      "text": "Do not leave the client. Ask how it feels and watch the skin the whole time. Cool the air with a fan if needed. The client keeps her eyes closed and relaxed.",
+      "why": "<b>Why not leave:</b> on thin skin, change is fast. A white patch can appear within seconds, and only you can see it.",
+      "check": "A slight tingle, with no strong burning and no white patch.",
+      "stop": "Strong burning, a white or grey patch, or swelling: remove at once."
+    },
+    {
+      "title": "Removal or neutralising",
+      "text": "At the end of the manufacturer's time, or earlier according to the endpoint in the column, remove following the manufacturer's instructions: cool water on damp pads, or a [[neutraliser]]. Press, do not rub, and make sure the water does not run into the eye.",
+      "why": "<b>Why follow the manufacturer:</b> each product has its own way of removal. Some acids need neutralising, others only rinsing.",
+      "check": "No acid is left, and the sensation is settling.",
+      "stop": "The burning does not settle after removal: keep cooling, and record it."
+    },
+    {
+      "title": "Calming",
+      "text": "Cool pads on the area for a few minutes, followed by a calming eye cream patted in.",
+      "why": "<b>Why cooling:</b> cold brings down the redness and the feeling of heat, and calms the skin straight away.",
+      "check": "The redness is slight and going down."
+    },
+    {
+      "title": "Protection and records",
+      "text": "Mineral sunscreen patted in. Record: the product, the number of layers, the time, the endpoint, and how the skin reacted. Explain to the client what to expect over the next few days.",
+      "why": "<b>Why mineral:</b> it irritates skin that has had a peel less, and stings less if it travels into the eye.",
+      "check": "The records are complete, and the client knows what to do at home."
+    }
+  ],
+  "after": {
+    "items": [
+      "Slight redness on the day of the treatment, and sometimes gentle peeling in the days after. Do not peel it off by hand",
+      "No eye make-up, retinol or acids until the peeling has finished",
+      "Calming eye cream morning and evening, and sunscreen and sunglasses every time she goes out",
+      "No sauna, heat or eye rubbing for 48 hours",
+      "Burning in the eye, blurred vision or swelling that gets worse: see a doctor at once"
+    ],
+    "why": "<b>Why:</b> the new skin under the layer that was removed is sensitive to sun and irritation, and on thin skin a mark or irritation lasts a long time."
+  },
+  "doctor": "Refer to a doctor at once if acid has reached the eye and burning, redness or blurring remain even after prolonged rinsing. Refer to a doctor: a blister, crusting, a white patch that does not fade, swelling that gets worse, a new dark mark, or irritation that has not settled within two days.",
+  "series": {
+    "cards": [
+      [
+        "Course",
+        "A short course following the manufacturer's instructions, at the interval in the column (at least two weeks). Maintenance per the manufacturer, and only when the skin is intact and calm."
+      ],
+      [
+        "Records you must keep",
+        "The product and its batch number, the patch test, layers, time, the endpoint, the reaction straight away and on the following day, and a photo in the same lighting, with consent."
+      ]
+    ],
+    "why": "<b>Why an interval:</b> the skin under the eye needs to heal completely between treatments. A peel on skin that is still peeling deepens the irritation."
+  },
+  "tip": "UK prerequisites: England plans to bring superficial chemical peels into its licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises. The scheme is not in force yet and has no start date, and a minimum client age of 18 has been proposed. Scotland, Wales and Northern Ireland have separate rules. Check the current position before you offer this peel. In this edition, keep eye-area acid strictly outside the orbital rim, even where a manufacturer allows closer use. Give the client a dry cotton bud to hold before you start, and tell her: \"If you feel a tear, tell me and I will blot it.\" A client who knows there is something she can do does not open her eyes in a panic.",
+  "glossary": [
+    [
+      "neutraliser",
+      "A solution the manufacturer supplies to stop the acid working at the end of the time. Use it only if the manufacturer says it is needed, and exactly according to their instructions."
+    ],
+    [
+      "orbital rim",
+      "The edge of the bone that surrounds the eye. Inside this edge the skin is very thin and the eye is close, and you do not apply a peel there unless the manufacturer has stated it."
+    ],
+    [
+      "patch test",
+      "Applying a little of the product to a hidden area, and reading it after a set time, before applying it near the eye."
+    ],
+    [
+      "endpoint",
+      "The sign that the peel has finished working: the time the manufacturer set, or slight, even redness, whichever comes first. A white or grey patch is a sign to stop at once."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Types IV–VI are more prone to marks after irritation."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation or a peel that was too strong. Under the eye it is especially hard to lighten."
+    ]
+  ],
+  "purpose": "To smooth and brighten the thin skin under the eye, with a dedicated product in a tiny amount, without putting the eye at risk.",
+  "sources": [
+    "Review of sources on peels: a dedicated eye product only, not inside the orbital rim, a cotton bud for tears and eyewash solution",
+    "A manufacturer's professional peel catalogue: eye peel in layers and a small amount, every 15 days (background research, no wording copied)",
+    "Review of sources on peels: preparation, patch test, endpoint, aftercare and contraindications",
+    "Professional literature on the eye area: thin skin, restrictions near the eye"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "30–40 minutes"
+    ],
+    [
+      "Depth",
+      "Top layer only"
+    ],
+    [
+      "Skin types",
+      "Normal to dry, not sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No. Offer a classic facial"
+    ],
+    [
+      "Frequency",
+      "A course, at least two weeks apart"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Using the ordinary facial peel close to the eye",
+      "Only a product the manufacturer has made for the eyes."
+    ],
+    [
+      "A wet cotton bud that drips",
+      "An almost dry bud, and a tiny amount in a separate cup."
+    ],
+    [
+      "Leaving the client for a minute",
+      "Close monitoring until removal."
+    ],
+    [
+      "Not having eyewash solution ready",
+      "Solution within reach before you open the bottle."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This is a gentle peel made only for the eye area. You will feel a slight tingle. Keep your eyes closed, and if you feel a tear, tell me.\""
+    ],
+    [
+      "During",
+      "\"How does it feel, from one to ten? If it goes up, I will remove it.\""
+    ],
+    [
+      "After",
+      "\"Over the next few days the skin may peel a little. Do not peel it, no eye make-up or retinol, and sunscreen and sunglasses.\""
+    ]
+  ]
+}

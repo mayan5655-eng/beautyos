@@ -7,3 +7,4 @@
 - 4.38, 4.41: adaptations say no brighteners (4.38: no cold tools) in pregnancy and breastfeeding, but the table puts pregnancy in the stricter column, which uses one layer of brightening serum (and cold tools in 4.38).
 - 4.40: the reason given for no tranexamic serum in pregnancy is "it is an acid": weak reasoning, worth rewording.
 - 4.40, 4.41, 4.43, 4.46: text requires written photo consent, but the forms list has no photo-consent form.
+- Pregnancy rule for layered hydration differs between protocols: 4.47 and 4.55 allow it in the stricter column, 4.51, 4.52, 4.54 and 4.56 forbid it ("not enough information"); 4.54 even warns against the reasoning 4.47 uses. Needs one book-wide rule.

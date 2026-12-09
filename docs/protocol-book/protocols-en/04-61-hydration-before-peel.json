@@ -1,0 +1,279 @@
+{
+  "id": "04-61-hydration-before-peel",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.61",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Hydration before a peel",
+  "subtitle": "For dehydrated, dull skin that needs exfoliation but does not tolerate it well: a layer of hydrating gel before the acid, so that the peel is gentler and more even.",
+  "tags": [
+    "Depth: skin surface only",
+    "60 minutes",
+    "Dehydrated, dull skin, not sensitive",
+    "Course: every 2–4 weeks"
+  ],
+  "purpose": "To give dehydrated skin the benefits of a gentle acid peel, without the stinging and uneven peeling that dry skin tends to get.",
+  "what": {
+    "text": "[[Dehydrated skin]] that is dull needs exfoliation to bring back its glow, but it is exactly this skin that tends to sting and peel in patches from acid. In this treatment you first apply a layer of hydrating gel with ingredients that draw in moisture. Only then do you apply a [[gentle acid]] such as mandelic or lactic at a cosmetic strength, following the manufacturer's instructions and the protocols in chapter 6 (6.1, 6.5, 6.7). This order is the reverse of the usual one, and that is the point.",
+    "why": "<b>Why it works:</b> dry skin absorbs acid unevenly: in the dry areas it penetrates quickly and stings. A layer of moisture beforehand evens out the skin surface and softens the contact with the acid, so the peel is gentler and more even. It also means the acid works a little less strongly, so you adjust the plan over the course."
+  },
+  "suits": [
+    "Dehydrated, dull skin that has stung during a peel in the past",
+    "Skin that peels in patches after acid",
+    "A client who wants glow and a smooth texture, and whose skin is not sensitive",
+    "Mainly fair to medium skin ([[Fitzpatrick scale]] I–III). Darker skin follows the stricter column, with mandelic acid"
+  ],
+  "contra": {
+    "items": [
+      "Sensitive skin, rosacea, eczema or a damaged barrier: not this treatment. Move to 4.29 or 4.54",
+      "Acne tablets (isotretinoin) now or in the last six months, or a prescription retinoid: no",
+      "Facial waxing in the last week, sunburn, a fresh tan: postpone",
+      "An active herpes sore, infection or an open wound: postpone",
+      "Allergy to an ingredient of the acid (for example to milk, in lactic acid): choose another acid or do not do it"
+    ],
+    "why": "<b>Why:</b> acid on damaged skin, skin thinned by medication or skin freshly waxed penetrates deeper than planned and causes a burn. The layer of moisture does not protect against this.",
+    "adapt": [
+      "Pregnancy and breastfeeding: only after a conversation. No acid at all. Instead, a gentle enzyme after the hydrating layer, following the rules in this book",
+      "Retinol at home: stop a week before",
+      "Darker skin: follow the stricter column, mandelic acid only"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group using the [[Fitzpatrick scale]], the {{form:skin-assessment}} and how the skin reacted to a previous peel. When in doubt, the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), a first peel, skin that stung badly in the past, pregnancy and breastfeeding (no acid).",
+      "m": "Fair to medium skin (Fitzpatrick II–III) that has had a gentle peel with no unusual reaction.",
+      "r": "Thick skin that has already had this treatment."
+    },
+    "rows": [
+      [
+        "Preparation beforehand",
+        "Two weeks: moisture at home, no retinol or acids",
+        "One week",
+        "One week"
+      ],
+      [
+        "Patch test",
+        "At least 24 hours before",
+        "At least 24 hours before",
+        "At least 24 hours before, at the first treatment"
+      ],
+      [
+        "Acid",
+        "In pregnancy, an enzyme. Otherwise mandelic, the lowest strength",
+        "Mandelic or lactic, the lowest strength at the first treatment",
+        "Per the manufacturer"
+      ],
+      [
+        "Time on the skin",
+        "The manufacturer's shortest time",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Layers",
+        "One layer",
+        "One layer",
+        "Up to 2 layers"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "2–3 weeks",
+        "2 weeks"
+      ],
+      [
+        "Season",
+        "Winter only",
+        "Autumn to spring",
+        "Autumn to spring"
+      ]
+    ],
+    "why": "<b>Why:</b> on darker skin acid easily leaves a mark ([[PIH]]). Mandelic acid penetrates more slowly and is considered gentle for this skin. In every column the first treatment starts at the lowest strength and time."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the course",
+        "A patch test of the acid and the gel on the jawline, at least 24 hours before. One to two weeks of moisture at home, with no retinol or acids."
+      ],
+      [
+        "On the day of the treatment",
+        "No make-up. Ask again about medication, waxing, sun and pregnancy."
+      ]
+    ],
+    "why": "<b>Why test in advance:</b> a reaction to acid sometimes appears only after several hours. A test on the day of the treatment will not show it."
+  },
+  "equipment": [
+    "Gentle cleanser and a prep product per the manufacturer",
+    "Hydrating gel with ingredients that draw in moisture, oil-free",
+    "Professional mandelic or lactic acid at a cosmetic strength, or a gentle enzyme for pregnancy",
+    "Barrier cream for the corners of the eyes, the nostrils and the lips",
+    "Fan brush, small bowl, hand fan, timer",
+    "Towels and cool water, neutralising solution if the manufacturer requires it",
+    "Calming mask, moisturiser and sunscreen SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. Complete the {{form:skin-assessment}}. Check the result of the patch test and ask about isotretinoin, retinol, waxing, sun, herpes and pregnancy.",
+      "why": "<b>Why all the questions:</b> any single yes changes the acid, the time or whether you treat at all.",
+      "check": "The patch test showed no reaction, and nothing on the \"when not to treat\" list applies.",
+      "stop": "A reaction to the test or a reason from the list: no acid today."
+    },
+    {
+      "title": "Cleansing and preparation",
+      "text": "Gentle cleanser and a prep product per the manufacturer. Pat dry. A thin layer of barrier cream in the corners of the eyes, the nostrils and on the lips.",
+      "why": "<b>Why protect:</b> in these areas the skin is thin and the acid collects in the creases.",
+      "illustration": "face-protect.svg",
+      "check": "The skin is clean, dry and protected in the sensitive areas."
+    },
+    {
+      "title": "Layer of hydrating gel",
+      "text": "A thin layer of hydrating gel over the whole face. Wait until it has fully absorbed and the skin feels dry to the touch before you carry on.",
+      "why": "<b>Why wait until it absorbs:</b> wet gel dilutes the acid and spreads it unpredictably. A layer that has absorbed evens out the skin surface without changing the acid.",
+      "check": "The skin is soft and dry to the touch."
+    },
+    {
+      "title": "Acid",
+      "text": "Apply a thin, even layer with a fan brush in a fixed order: forehead, cheeks, nose, chin. Start the timer. Do not leave the room, and give the client a hand fan. In pregnancy and breastfeeding: a gentle enzyme instead of acid.",
+      "why": "<b>Why a fixed order:</b> the acid starts working from the first area. When the order is fixed, you know exactly where to start removing.",
+      "illustration": "face-order.svg",
+      "check": "A slight, steady tingle, and even pink at most.",
+      "stop": "Burning that gets stronger, skin that turns white, or patchy redness: remove at once and neutralise per the manufacturer (see 6.40)."
+    },
+    {
+      "title": "Removal or neutralising",
+      "text": "When the manufacturer's time is up: neutralise if the manufacturer requires it, and remove with cool towels until there is no feeling of activity at all.",
+      "why": "<b>Why until there is no activity:</b> any acid left on the skin keeps working even after the client has gone.",
+      "check": "No tingling, and the skin is slightly pink at most."
+    },
+    {
+      "title": "Calming",
+      "text": "A calming, moisturising mask, avoiding the eye area, following the manufacturer's instructions.",
+      "why": "<b>Why a calming mask:</b> the skin is exposed now, and the mask gives back moisture and brings down the redness.",
+      "check": "The redness is going down.",
+      "stop": "Redness that does not go down: cool compresses, and record it."
+    },
+    {
+      "title": "Finish and protection",
+      "text": "Moisturiser and a generous layer of sunscreen. Explain what to expect over the next few days.",
+      "why": "<b>Why protection:</b> after acid the skin is more sensitive to the sun, and sun now can leave a mark.",
+      "check": "The skin is protected and the client knows what to do."
+    }
+  ],
+  "after": {
+    "items": [
+      "Slight dryness or gentle peeling over the next two days: do not peel it off",
+      "No retinol, acids or scrubs for at least 4 days",
+      "No sauna, strenuous exercise or direct sun for 48 hours",
+      "Moisturiser morning and evening, and a hydrating serum on damp skin",
+      "Sunscreen every morning, reapplied outdoors"
+    ],
+    "why": "<b>Why:</b> after acid the skin renews itself. Any heat, sun or active ingredient now increases the chance of irritation and a mark."
+  },
+  "doctor": "Refer to a doctor if: there are blisters, crusting, weeping or strong burning that does not pass. Swelling in the face or eyelids. A dark mark that appears after the treatment and does not fade. A herpes outbreak after the treatment.",
+  "series": {
+    "cards": [
+      [
+        "Course",
+        "4–6 treatments at the interval in the table. Raise the strength or time only after a treatment with no reaction (see 6.39 for planning a course)."
+      ],
+      [
+        "Records you must keep",
+        "The patch test result, the acid, the strength, the time on the skin, how the skin reacted and the reaction over the following two days."
+      ]
+    ],
+    "why": "<b>Why record strength and time:</b> it is the only way to step up gradually and to step back exactly when the skin reacts."
+  },
+  "tip": "UK prerequisites: England plans to bring superficial chemical peels, such as the acid step in this treatment, into its licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises. The scheme is not in force yet and has no start date, and a minimum client age of 18 has been proposed. Scotland, Wales and Northern Ireland have separate rules. Check the current position before you offer this treatment. If the client tells you that a previous peel \"burned on my cheeks and I felt nothing on my forehead\", that is exactly the skin this treatment is built for. The layer of moisture evens out the contact with the acid.",
+  "glossary": [
+    [
+      "Dehydrated skin",
+      "Skin that is short of water. It feels tight, looks dull and can peel in patches."
+    ],
+    [
+      "gentle acid",
+      "Exfoliating acids at a cosmetic strength that penetrate relatively slowly, such as mandelic and lactic. Details in chapter 6."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ]
+  ],
+  "sources": [
+    "Public protocol from a professional skincare company: moisture before the peel, followed by mandelic acid (background research, no wording copied)",
+    "Public guides from skincare companies: patch test 24 hours before, removal until there is no activity, stopping retinoids, waxing and sun windows",
+    "Reviews on pregnancy and aesthetic treatments (PMC9364454, PMC5418954)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "60 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Dehydrated, not sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, no acid"
+    ],
+    [
+      "Frequency",
+      "Every 2–4 weeks"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Acid on gel that is still wet",
+      "Wait until the gel has fully absorbed."
+    ],
+    [
+      "Leaving the acid on longer because \"the gel weakens it\"",
+      "Time per the manufacturer, and step up only at the next treatment."
+    ],
+    [
+      "Skipping the patch test",
+      "At least 24 hours before."
+    ],
+    [
+      "Acid in pregnancy because it is \"gentle\"",
+      "In pregnancy and breastfeeding, an enzyme only."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"First we will put on a layer of moisture, and only then the acid. That way it works gently and evenly.\""
+    ],
+    [
+      "During",
+      "\"A slight tingle is fine. If it gets stronger or feels very concentrated in one spot, tell me straight away.\""
+    ],
+    [
+      "After",
+      "\"For a couple of days there may be slight dryness. Do not peel it, use plenty of moisturiser and sunscreen, and no retinol or acids for four days.\""
+    ]
+  ]
+}

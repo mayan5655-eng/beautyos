@@ -1,0 +1,170 @@
+{
+  "id": "04-50-cosmetic-retinoid-renewal",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.50",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Cosmetic retinoid renewal facial",
+  "subtitle": "For fine lines and uneven texture: an enzyme powder applied with a brush, then a cosmetic retinoid in layers per the manufacturer's instructions, on skin that is already used to retinol.",
+  "tags": ["Depth: skin surface only", "60 minutes", "Lines and texture, non-sensitive skin", "Course every 3–4 weeks"],
+  "purpose": "To renew texture and soften fine lines with a cosmetic retinoid in the salon, on skin that has been prepared for it and for a client who understands the days afterwards.",
+  "what": {
+    "text": "[[cosmetic retinoids]] are a family of vitamin A derivatives permitted in cosmetics, such as retinol and retinal. They speed up skin renewal and support collagen. In the treatment you first remove dead cells with an enzyme powder applied with a brush, then lay a cosmetic retinoid on in layers, following the manufacturer's instructions. This is a retinoid treatment within a facial. For a full retinol peel see 6.43, and for a retinoid layer at the end of a peel see 6.26. Retinoic acid is a prescription medicine and is not part of this book.",
+    "why": "<b>Why it works:</b> the retinoid signals the skin cells to renew faster. The top layer becomes smoother and more even, and over time the fine lines soften too. The enzyme beforehand clears the way. The same action is also the reason for the peeling and redness in the days afterwards."
+  },
+  "suits": [
+    "Fine lines, uneven texture and visible pores on mature skin",
+    "Skin that already uses retinol at home and tolerates it",
+    "Normal, combination or oily skin, not sensitive",
+    "Fair to medium skin ([[Fitzpatrick scale]] I–III). Darker skin only following the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no. Retinoids are not used in pregnancy or breastfeeding. Postpone, and offer a gentle classic facial (3.1)",
+      "Isotretinoin tablets for acne now or in the last six months, or a prescription retinoid on the face: no",
+      "Sensitive skin, rosacea, eczema or a damaged barrier: no",
+      "Sunburn, a tan, facial waxing in the last week, infection, an open wound or an active herpes sore: postpone"
+    ],
+    "why": "<b>Why:</b> a retinoid adds its action to skin that is already peeling or irritated, and there it causes a burn and heavy peeling. In pregnancy and breastfeeding this book does not allow retinoids at all.",
+    "adapt": [
+      "A client who has never used retinol: first a preparation visit and several weeks of low-strength retinol at home (see 2.8)",
+      "A client planning a pregnancy: explain that retinoids stop when she starts trying",
+      "Darker skin: follow the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group using the [[Fitzpatrick scale]], the {{form:skin-assessment}} and how long the client has been using retinol at home. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), a first retinoid treatment in the salon, skin that peels in response to retinol at home.",
+      "m": "Fair to medium skin (Fitzpatrick II–III) that has used retinol for several months with no reaction.",
+      "r": "Thick skin that has already had this treatment with no unusual reaction."
+    },
+    "rows": [
+      ["Preparation beforehand", "Home retinol following the preparation visit (2.8), only after several completely calm weeks. Stop one week before", "Home retinol, stop one week before", "Stop one week before"],
+      ["Enzyme powder", "Short time, light pressure", "Per the manufacturer", "Per the manufacturer"],
+      ["Retinoid layers", "One layer", "Up to 2 layers, one minute between layers", "Up to 2 layers per the manufacturer"],
+      ["Time on the skin", "The shortest per the manufacturer", "Per the manufacturer", "Per the manufacturer"],
+      ["Interval", "4 weeks", "3–4 weeks", "3 weeks"],
+      ["Season", "Winter only", "Autumn to spring", "Autumn to spring"],
+      ["Afterwards", "No retinol or acids for a week", "No retinol or acids for 4–7 days", "No retinol or acids for at least 4 days"]
+    ],
+    "why": "<b>Why:</b> a retinoid causes peeling and redness. On darker skin that kind of irritation can leave a mark ([[PIH]]), so you start with one layer and the shortest time."
+  },
+  "prep": {
+    "cards": [
+      ["Preparation visit", "Only a client who uses retinol at home and tolerates it comes for the treatment. If not, start with preparation (2.8)."],
+      ["One week before", "Stop retinol, acids and scrubs at home. No facial waxing. Sunscreen every morning."],
+      ["On the day of the treatment", "No make-up. Make sure she is not pregnant or breastfeeding."]
+    ],
+    "why": "<b>Why stop retinol beforehand:</b> the salon treatment is stronger than the home product. Home retinol up to the day of the treatment adds to it and raises the risk of a burn."
+  },
+  "equipment": [
+    "Gentle cleanser and a degreasing prep product",
+    "Enzyme powder or enzyme and rice powder, a fan brush and a small bowl",
+    "Professional cosmetic retinoid (retinol or retinal)",
+    "Barrier cream for the corners of the eyes, the nostrils and the lips",
+    "Hand fan for the client",
+    "Calming serum, moisturiser and SPF 30 or higher sunscreen"
+  ],
+  "forms": ["general", "treatment-consent", "skin-assessment"],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. You complete the {{form:skin-assessment}}. Ask about: pregnancy, breastfeeding or planning a pregnancy, isotretinoin, a prescription retinoid, waxing, and when she stopped home retinol.",
+      "why": "<b>Why all the questions:</b> each one on its own is enough reason not to do the treatment today.",
+      "check": "No pregnancy or breastfeeding, the preparation has been done, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Pregnancy or breastfeeding: switch to 3.1. Any other reason on the list: postpone."
+    },
+    {
+      "title": "Cleansing and preparation",
+      "text": "A gentle cleanse and a prep product per the manufacturer. A thin layer of barrier cream at the corners of the eyes, the nostrils and the lips.",
+      "why": "<b>Why protect:</b> the retinoid tends to collect in these delicate creases and cause heavy peeling there.",
+      "illustration": "face-protect.svg",
+      "check": "The skin is clean, dry and protected in the sensitive areas."
+    },
+    {
+      "title": "Enzyme powder with a brush",
+      "text": "Activate the powder with a little water and apply with a fan brush in small circles, for the time and with the pressure in the table. Remove thoroughly with lukewarm water and dry by pressing a towel on the skin, without rubbing.",
+      "why": "<b>Why dry it:</b> a retinoid on wet skin absorbs unevenly, so some areas react strongly and others do not.",
+      "check": "The skin is smooth and dry, with no redness.",
+      "stop": "Redness or stinging already from the powder: do not go on to the retinoid today."
+    },
+    {
+      "title": "Retinoid layer",
+      "text": "A thin, even layer with gloves or a brush, in this order: forehead, cheeks, nose, chin. Not on the eyelids or the lips. For a second layer, only according to the table, wait about a minute before adding it.",
+      "why": "<b>Why a fixed order:</b> this way you do not miss an area or apply twice in the same place.",
+      "illustration": "face-order.svg",
+      "check": "The layer is even, with a feeling of warmth or slight stinging at most.",
+      "stop": "Strong burning, patchy redness or a blister: remove at once with cool water."
+    },
+    {
+      "title": "Waiting time",
+      "text": "Leave it on according to the manufacturer's instructions: some products are removed in the salon and some stay on and the client washes them off at home. Do not leave the room. Give the client a hand fan.",
+      "why": "<b>Why stay:</b> a strong reaction can start after a few minutes. You need to be there.",
+      "check": "The stinging is slight and steady.",
+      "stop": "The stinging is getting stronger: remove, cool and record it."
+    },
+    {
+      "title": "Calming and finishing",
+      "text": "If the product is removed in the salon: remove it with cool water, then calming serum. In every case: moisturiser and sunscreen.",
+      "why": "<b>Why protection:</b> after a retinoid the skin is more sensitive to the sun for the next few days.",
+      "check": "The skin is slightly pink at most, and protected."
+    },
+    {
+      "title": "Guidance for the days afterwards",
+      "text": "Explain: if the product stays on the skin, what time to wash it off. What to expect: redness and dryness, and gentle peeling over the next few days. When to go back to home retinol.",
+      "why": "<b>Why explain in advance:</b> a client who did not know she would peel will panic and apply something that irritates further.",
+      "check": "The client knows when to wash it off and what to expect."
+    }
+  ],
+  "after": {
+    "items": [
+      "Wash it off at the agreed time if the product stays on the skin",
+      "Redness, dryness and gentle peeling over the next few days are expected. Do not peel the skin off",
+      "No retinol, acids or scrubs, according to the table",
+      "A gentle moisturiser and sunscreen every morning",
+      "No sauna, strenuous exercise or direct sun for 48 hours"
+    ],
+    "why": "<b>Why:</b> the skin is renewing itself. Any further irritation now turns gentle peeling into a burn."
+  },
+  "doctor": "Refer to a doctor if: there are blisters, crusting, weeping or strong burning that does not pass. Swelling of the face or eyelids. A new dark mark that appears after the treatment. Peeling and redness that have not gone within a week.",
+  "series": {
+    "cards": [
+      ["Course", "4–6 treatments every 3–4 weeks, in seasons without strong sun. Between treatments, home retinol as agreed."],
+      ["Records you must keep", "The product, the number of layers, time on the skin, the reaction in the days afterwards (ask by phone), and photos only with written consent."]
+    ],
+    "why": "<b>Why ask about the days afterwards:</b> the real reaction appears at home. Without asking you will not know whether to add a layer or take one away."
+  },
+  "tip": "UK note: in the EU and Northern Ireland, cosmetic face products are limited to 0.3% retinol equivalent (retinol and retinyl esters); check the current rules in Great Britain before choosing a professional product. Retinoic acid (tretinoin) is prescription-only and has no place in this facial. Ask every client of childbearing age whether she is planning a pregnancy in the coming months. If she is, now is the time to plan the move to treatments that suit pregnancy with her, not to find out in the middle of a course.",
+  "glossary": [
+    ["cosmetic retinoids", "Vitamin A derivatives permitted in cosmetics, such as retinol and retinal. They speed up skin renewal. Retinoic acid is a prescription medicine."],
+    ["Fitzpatrick scale", "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest and burns quickly, type VI is the darkest."],
+    ["PIH (post-inflammatory hyperpigmentation)", "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."]
+  ],
+  "sources": [
+    "Published service page from a professional skincare company: enzyme powder with a brush and a retinoid in layers, one minute between layers, removal in the salon or at home (background research, no wording copied)",
+    "Published guides from skincare companies: no retinoids in pregnancy, stopping retinol before and after, six months after isotretinoin",
+    "Reviews of pregnancy and aesthetic treatments (PMC9364454, PMC5418954)"
+  ],
+  "reviewed": null,
+  "glance": [
+    ["Time", "60 minutes"],
+    ["Depth", "Skin surface only"],
+    ["Skin types", "Not sensitive, used to retinol"],
+    ["Pregnancy and breastfeeding", "No. Offer 3.1"],
+    ["Frequency", "Every 3–4 weeks"],
+    ["Level", "Experienced"]
+  ],
+  "mistakes": [
+    ["A salon retinoid for a client who has never used retinol", "First preparation and several weeks of home retinol."],
+    ["A second layer at the first treatment", "One layer, and add more only at the next treatment."],
+    ["Not asking about pregnancy plans", "Ask every client of childbearing age."],
+    ["Sending her home without explaining the peeling", "Explain what to expect and what not to do."]
+  ],
+  "say": [
+    ["Before", "\"This is an active treatment. Over the next few days your skin will be a little red and dry and will peel gently. That is part of the process.\""],
+    ["During", "\"Slight stinging is fine. If it turns into burning, tell me straight away.\""],
+    ["After", "\"Do not peel it, just a gentle cream and sunscreen. Go back to your retinol at home only when the peeling has finished.\""]
+  ]
+}
