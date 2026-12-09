@@ -1,0 +1,278 @@
+{
+  "id": "13-05-men-shave-irritation",
+  "chapter": 13,
+  "chapterTitle": "Special client groups",
+  "number": "13.5",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Calming shaving irritation and shaving bumps",
+  "subtitle": "A calming treatment for a man with red spots and ingrown hairs after shaving. Calm the skin, gently free hairs that have already come out, and change his shaving habits.",
+  "tags": [
+    "Depth: skin surface only",
+    "45 minutes",
+    "All skin types",
+    "Series: 3–4 treatments"
+  ],
+  "what": {
+    "text": "[[shaving bumps (pseudofolliculitis)]] form when the sharp tip of a cut hair curls back into the skin. The skin reacts to the hair as it would to a foreign body: a red spot, sometimes with pus, and on darker skin a mark as well. The treatment calms the skin, exfoliates gently so that the hairs can come out, and frees a hair only when it is already visible above the skin.",
+    "why": "<b>Why it works:</b> most of the problem comes from the shaving itself. Gentle exfoliation stops dead cells trapping the hair, and calming reduces the inflammation. But without a change in shaving the spots come back, so half the treatment is teaching."
+  },
+  "suits": [
+    "A man with red spots on the neck and jawline after shaving",
+    "Curly, coarse hair and darker skin ([[Fitzpatrick scale]] IV–VI), where this is more common",
+    "Skin that stings and goes red after every shave",
+    "A woman with ingrown hairs on the chin after shaving, with the same method"
+  ],
+  "contra": {
+    "items": [
+      "Infection: a lot of pus, spreading redness, a high temperature or severe pain: do not treat the area, and refer him to a doctor",
+      "Painful lumps or scars in the area, including thick, raised scars (keloid): do not touch, and refer him to a dermatologist",
+      "An active herpes sore, an open wound or an unexplained rash: postpone",
+      "[[isotretinoin]] (e.g. Roaccutane) tablets for acne now or in the last six months: no exfoliation and no freeing of hairs"
+    ],
+    "why": "<b>Why:</b> an infection of the follicles spreads easily by touch and sometimes needs antibiotics. On skin that tends to raised scars, any injury, even a small one, can leave a scar.",
+    "adapt": [
+      "Shaved today: calming and moisture only. Exfoliation and freeing hairs at another visit",
+      "Darker skin or marks after spots: in the stricter column",
+      "Pregnancy (in a woman): in the stricter column. An enzyme exfoliant only with care and after talking it through with her, no acid and no devices. Free a hair only if it is already above the skin"
+    ]
+  },
+  "adjust": {
+    "intro": "In the shaving area, every irritation adds spots. Decide on the group by the [[Fitzpatrick scale]], the hair type and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), curly, coarse hair, marks after spots, a tendency to scars.",
+      "m": "Fair to medium skin, a few spots after shaving.",
+      "r": "Thick skin, few spots, that has already had this treatment with no unusual reaction."
+    },
+    "rows": [
+      [
+        "Heat",
+        "A lukewarm compress only",
+        "A short warm towel",
+        "A warm towel"
+      ],
+      [
+        "Exfoliation in the treatment",
+        "A gentle enzyme exfoliant",
+        "Enzyme exfoliant",
+        "Enzyme exfoliant or a gentle gommage"
+      ],
+      [
+        "Freeing hairs",
+        "Only a hair whose loop is already above the skin",
+        "Only a hair that is visible above the skin",
+        "Only a hair that is visible above the skin"
+      ],
+      [
+        "Extractions",
+        "None",
+        "Only ripe [[comedones]] outside the area with spots",
+        "Only ripe comedones"
+      ],
+      [
+        "Mask",
+        "Calming and cool",
+        "Calming",
+        "Calming"
+      ],
+      [
+        "Interval",
+        "3–4 weeks",
+        "2–3 weeks",
+        "Two weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> on darker skin and with curly hair, every spot leaves a mark ([[PIH]]) and sometimes a scar. Digging for a hair under the skin creates a wound, so you do not do it in any column."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask him not to shave for two days before, so that the hairs grow a little and can be seen."
+      ],
+      [
+        "Before you start",
+        "Ask exactly how he shaves: razor or electric shaver, how many blades, how close, against or with the grain, and how often he changes the blade."
+      ]
+    ],
+    "why": "<b>Why the details:</b> a very close shave against the direction of the hair is the main cause. Without changing it, no treatment will last."
+  },
+  "equipment": [
+    "A gentle cleanser",
+    "An enzyme exfoliant",
+    "A magnifying lamp",
+    "Gloves, gauze and a skin antiseptic",
+    "Sterilised or single-use tweezers",
+    "A calming mask, a cold compress",
+    "A calming moisturiser and sunscreen"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Talk and forms",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. At a first treatment, complete the {{form:skin-assessment}}. Note down his shaving method and the areas with spots.",
+      "why": "<b>Why note the method:</b> at the next visit you will know whether the change you recommended has helped.",
+      "check": "No signs of infection.",
+      "stop": "A lot of pus, spreading redness, severe pain or a high temperature: refer him to a doctor."
+    },
+    {
+      "title": "Gentle cleansing",
+      "text": "A gentle cleanser with the fingers, in the direction of hair growth. No sponge and no brush.",
+      "why": "<b>Why no sponge:</b> rubbing opens the spots and irritates them even more.",
+      "check": "The skin is clean."
+    },
+    {
+      "title": "Assessment",
+      "text": "A magnifying lamp: look for hairs visible under the skin as a dark line, loops that have already come out above the skin, spots and marks.",
+      "why": "<b>Why tell them apart:</b> a hair that is still under the skin you do not touch. A hair whose loop is already out can be freed without a wound.",
+      "check": "You know which hairs can be freed.",
+      "stop": "A large, painful, deep spot: do not touch it, and refer him."
+    },
+    {
+      "title": "Gentle exfoliation",
+      "text": "An [[enzyme exfoliant]] as the manufacturer directs, with a warm compress as in the table.",
+      "why": "<b>Why exfoliate:</b> dead cells on the surface close the opening of the follicle, and the hair is trapped. Gentle exfoliation opens the way for it.",
+      "check": "The skin is soft, with no burning.",
+      "stop": "Burning: remove with lukewarm water."
+    },
+    {
+      "title": "Freeing hairs",
+      "text": "Gloves, and disinfect the area. Only a hair whose loop is already above the skin: slide the tip of the sterilised tweezers under the loop and lift the end out. Do not pull the hair out and do not dig in the skin.",
+      "why": "<b>Why not pull it out:</b> the hair needs to grow outwards. Plucking leaves an empty follicle that can block again, and digging creates a wound that leaves a mark.",
+      "check": "The end has come out with no blood.",
+      "stop": "You need to press or dig to reach it: leave it."
+    },
+    {
+      "title": "Antiseptic and calming",
+      "text": "A gentle antiseptic, a calming mask and a cold compress.",
+      "why": "<b>Why cold:</b> it reduces the redness and swelling around the spots.",
+      "check": "The redness goes down."
+    },
+    {
+      "title": "Moisture, protection and shaving advice",
+      "text": "A calming moisturiser and sunscreen. Advise him: shave in the direction of hair growth, not too close, on wet skin with gel, change the blade often, and do not stretch the skin. A trimmer that leaves the hair short is a good option.",
+      "why": "<b>Why not close:</b> a hair cut below the skin surface is the one that grows back inwards. A short hair left above the skin grows straight out.",
+      "check": "The client knows what to change in his shaving."
+    }
+  ],
+  "after": {
+    "items": [
+      "No shaving for two days, then as advised",
+      "Do not dig or pluck hairs at home",
+      "A calming moisturiser after every shave",
+      "Pus, pain that is getting worse or spreading redness: see a doctor"
+    ],
+    "why": "<b>Why no digging at home:</b> digging with a needle or a nail creates a wound, and from there an infection and a mark. The hair will come out by itself when the skin is exfoliated and the shaving changes."
+  },
+  "doctor": "Refer him to a doctor if there is a lot of pus, spreading redness, a high temperature or severe pain (a suspected infection: the same day, or call NHS 111 (NHS 24 in Scotland)), painful lumps, scars or raised scars, or no improvement after changing the shaving method and 3–4 treatments. In a woman: coarse hair on the chin that has appeared or increased recently, to be checked.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "A series of 3–4 treatments at the interval in the table, together with a change in shaving."
+      ],
+      [
+        "Records you must keep",
+        "The shaving method before and after the advice, a rough number of spots, the areas, and a photo in the same lighting, only with written consent."
+      ]
+    ],
+    "why": "<b>Why record it:</b> the only way to know whether the improvement comes from the treatment or from the shaving is to see both together."
+  },
+  "tip": "Ask him to show you how he shaves, with a movement of his hand in the air. Many men shave against the grain and stretch the skin without knowing it. One change in the movement does more than any cream.",
+  "glossary": [
+    [
+      "shaving bumps (pseudofolliculitis)",
+      "A short hair cut by shaving that curls back into the skin. The skin reacts with a red spot. Common with curly, coarse hair and on darker skin."
+    ],
+    [
+      "enzyme exfoliant",
+      "A gentle exfoliant that uses enzymes from fruit such as papaya and pineapple. It breaks down dead cells in the top layer with no acid and no rubbing."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and tends to get marks after irritation."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "A prescription medicine for severe acne. It thins the skin and slows healing, even six months after stopping it."
+    ],
+    [
+      "PIH",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."
+    ],
+    [
+      "comedones",
+      "Blocked pores. A blackhead is an open blockage that has darkened as it oxidises in the air. A whitehead is a closed blockage under the skin."
+    ]
+  ],
+  "purpose": "To calm skin irritated by shaving, gently free ingrown hairs, and change the shaving so that the spots do not come back.",
+  "sources": [
+    "DermNet and the NHS on shaving bumps and ingrown hairs: causes, cosmetic measures and when to refer",
+    "A review of male skin: thicker skin, more oil, shaving and moisture (abstract, 22913441), and hygiene guidance for shaving with acne (Vidal)",
+    "Ministry of Health uniform specification (Israel, 2021): sterilised or single-use tools"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "In a woman: allowed in the stricter column, enzyme only with care and after a talk"
+    ],
+    [
+      "Frequency",
+      "A series of 3–4"
+    ],
+    [
+      "Level",
+      "Experienced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Digging for a hair under the skin",
+      "Only a hair whose loop is already out."
+    ],
+    [
+      "Pulling the hair out",
+      "Lift the end out and leave it to grow."
+    ],
+    [
+      "Treating without changing the shaving",
+      "The advice is half the treatment."
+    ],
+    [
+      "Extracting a spot with a hair in the middle",
+      "It is an ingrown hair, not a blackhead."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"These spots come from shaving. We will calm the skin, and I will show you what to change so that they do not come back.\""
+    ],
+    [
+      "During",
+      "\"I am only lifting this hair out, not pulling it.\""
+    ],
+    [
+      "After",
+      "\"From now on: with the grain, not too close, a new blade. And no digging at home.\""
+    ]
+  ]
+}

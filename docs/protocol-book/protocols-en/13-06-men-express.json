@@ -1,0 +1,255 @@
+{
+  "id": "13-06-men-express",
+  "chapter": 13,
+  "chapterTitle": "Special client groups",
+  "number": "13.6",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Express facial for men",
+  "subtitle": "Thirty minutes: cleansing, gentle exfoliation, a mask and moisture, and at the end a three-step home routine. For a man who has no time for a full treatment.",
+  "tags": [
+    "Depth: skin surface only",
+    "30 minutes",
+    "All skin types",
+    "Every 3–4 weeks"
+  ],
+  "what": {
+    "text": "A short treatment built from four steps only: a double cleanse, an [[enzyme exfoliant]] or gommage, a mask for the skin type, and moisture with sun protection. There are no extractions and no steam. The important part is the home routine the client leaves with.",
+    "why": "<b>Why this way:</b> a busy man will come for 30 minutes, not for an hour. Without extractions he leaves with no redness and goes back to work. What changes the skin over time is the three steps at home, so they get most of the attention."
+  },
+  "suits": [
+    "A man who comes in his lunch break or before an event",
+    "A man who wants to start looking after his skin and does not know where to begin",
+    "All skin types, including sensitive",
+    "Someone who needs a deep cleanse with extractions: 13.4 is better"
+  ],
+  "contra": {
+    "items": [
+      "An active herpes sore, an infection, an open wound or an unexplained rash: postpone",
+      "Acne with painful lumps ([[cysts]]): refer him to a dermatologist",
+      "A mole or spot that has changed: do not touch it, and refer him to a doctor"
+    ],
+    "why": "<b>Why:</b> even a short treatment includes touch and exfoliation, and on injured or infected skin they spread the problem.",
+    "adapt": [
+      "Shaved this morning: no exfoliation on the shaved area, only gentle cleansing. The rest of the face in the stricter column",
+      "[[isotretinoin]] (e.g. Roaccutane) tablets for acne now or in the last six months: no exfoliation",
+      "Darker or sensitive skin, or rosacea: in the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "Even in a short treatment, some skin needs care. Decide on the group by the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), sensitive skin or [[rosacea]], shaved that morning.",
+      "m": "Fair to medium skin, normal to oily.",
+      "r": "Thick, oily skin that has already had treatments with no unusual reaction."
+    },
+    "rows": [
+      [
+        "Exfoliation",
+        "A gentle enzyme exfoliant, or none",
+        "Enzyme exfoliant or gommage",
+        "Gommage or enzyme exfoliant"
+      ],
+      [
+        "Mask",
+        "Calming",
+        "By skin type",
+        "Clay on the oily areas"
+      ],
+      [
+        "Short massage",
+        "Light strokes only",
+        "A few minutes while applying moisturiser",
+        "A few minutes while applying moisturiser"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "3–4 weeks",
+        "3 weeks"
+      ],
+      [
+        "Heat",
+        "None",
+        "A short lukewarm towel",
+        "A short warm towel"
+      ]
+    ],
+    "why": "<b>Why:</b> on darker and sensitive skin, even short exfoliation can leave redness or a mark ([[PIH]]). A man going back to work needs to leave with no marks."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Tell him the treatment takes 30 minutes and that he can go straight back to work. Ask him not to shave that morning."
+      ],
+      [
+        "Before you start",
+        "Ask what he puts on his skin now. Often the answer is \"nothing\" or \"soap\"."
+      ]
+    ],
+    "why": "<b>Why ask:</b> the starting point decides the routine. Someone who uses nothing gets three basic products, not a serum."
+  },
+  "equipment": [
+    "An oil cleanser and a gel cleanser",
+    "An enzyme exfoliant or gommage",
+    "A mask for the skin type",
+    "A light moisturiser and sunscreen",
+    "A written routine card for the client"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Talk and forms",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. At a first treatment, complete the {{form:skin-assessment}}, quickly and without skipping anything.",
+      "why": "<b>Why not skip:</b> even in 30 minutes, a form that was not filled in is where things go wrong.",
+      "check": "No contraindications."
+    },
+    {
+      "title": "Double cleanse",
+      "text": "An oil cleanser, then a gel cleanser. In the beard, in the direction of the hair. Look at the skin while you cleanse.",
+      "why": "<b>Why assess as you go:</b> in a short treatment the assessment happens during cleansing, not as a separate step.",
+      "check": "The face is clean."
+    },
+    {
+      "title": "Exfoliation",
+      "text": "Enzyme or gommage as in the table. Not on skin shaved today.",
+      "why": "<b>Why exfoliate:</b> this is what gives the fresh look straight away, and thick male skin builds up dead cells.",
+      "check": "The skin is smooth.",
+      "stop": "Burning: remove it at once."
+    },
+    {
+      "title": "Mask",
+      "text": "A mask for the skin type. While the mask is on, write his routine card.",
+      "why": "<b>Why while the mask is on:</b> he is lying down and listening, and you have time to write without rushing.",
+      "check": "The layer is even, and the card is written."
+    },
+    {
+      "title": "Moisture and a short massage",
+      "text": "Moisturiser with a few minutes of massage, then sunscreen.",
+      "why": "<b>Why a short massage:</b> it is the part he will remember, and it gives the feeling of a treatment even in half an hour.",
+      "check": "The skin looks fresh, not shiny."
+    },
+    {
+      "title": "A three-step routine",
+      "text": "Give him a written card: morning: face cleanser, moisturiser with sun protection. Evening: face cleanser and moisturiser. And show him the products in your hand.",
+      "why": "<b>Why only three:</b> a man who uses nothing will keep up three steps. Five he will drop.",
+      "check": "He can say what is for the morning and what is for the evening."
+    }
+  ],
+  "after": {
+    "items": [
+      "He can go straight back to work",
+      "No shaving until tomorrow",
+      "Start the routine this evening"
+    ],
+    "why": "<b>Why start this evening:</b> a habit that starts on the day of the treatment sticks. A habit put off until \"tomorrow\" never starts."
+  },
+  "doctor": "Refer him to a doctor if there are painful lumps ([[cysts]]) or scars, a spot that has changed in colour, shape or size, or a rash and swelling that do not pass within 48 hours.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 3–4 weeks, or before events. Every few treatments, a full cleanse (13.4) is worth doing."
+      ],
+      [
+        "Records you must keep",
+        "What you saw on the skin, the products in the treatment, and the routine you gave. At the next visit, ask whether he is doing it."
+      ]
+    ],
+    "why": "<b>Why record the routine:</b> at the next visit you will check whether he is doing it, and add a product only when the basics are stable."
+  },
+  "tip": "Do not sell him a serum and a home mask the first time. Give him three products that work, and when he comes back happy he will ask for more himself.",
+  "glossary": [
+    [
+      "enzyme exfoliant",
+      "A gentle exfoliant that uses enzymes from fruit such as papaya and pineapple. It breaks down dead cells in the top layer with no acid and no rubbing."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and tends to get marks after irritation."
+    ],
+    [
+      "rosacea",
+      "A chronic skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ],
+    [
+      "cysts",
+      "Deep, painful lumps under the skin in severe acne. Do not squeeze them. They are for a dermatologist to treat."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "A prescription medicine for severe acne. It thins the skin and slows healing, even six months after stopping it."
+    ],
+    [
+      "PIH",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."
+    ]
+  ],
+  "purpose": "To give a busy man a short, refreshing treatment and a simple home routine that he will actually follow.",
+  "sources": [
+    "A review of male skin: thicker skin, more oil, shaving and moisture (abstract, 22913441), and hygiene guidance for shaving with acne (Vidal)",
+    "The structure of treatment menus by time (30, 60, 90 minutes) at professional skincare brands (background research, no wording copied)",
+    "The building blocks of a facial: double cleanse, steam, extractions and hygiene according to the uniform specification (background research for chapter 3)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "30 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Not relevant (a treatment for men)"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Squeezing an hour's treatment into half an hour",
+      "Four steps only, with no extractions."
+    ],
+    [
+      "Skipping the consultation form because \"it is short\"",
+      "Fill it in every time."
+    ],
+    [
+      "A long routine",
+      "Three steps on a written card."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Half an hour, and usually you can go straight back to work.\""
+    ],
+    [
+      "During",
+      "\"What do you put on your face now? 'Nothing' is a good answer too, we will start from there.\""
+    ],
+    [
+      "After",
+      "\"Three things: face cleanser, moisturiser, sun protection in the morning. Start this evening.\""
+    ]
+  ]
+}

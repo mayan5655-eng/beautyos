@@ -1,0 +1,277 @@
+{
+  "id": "13-01-teen-first-facial",
+  "chapter": 13,
+  "chapterTitle": "Special client groups",
+  "number": "13.1",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "A first facial for a teenage girl",
+  "subtitle": "A short, gentle treatment for a teenager coming for the first time. Half of it is treatment and half is teaching: how to cleanse, what to apply and why not to squeeze spots. With a parent's consent.",
+  "tags": [
+    "Depth: skin surface only",
+    "45 minutes",
+    "All skin types",
+    "Once, then as needed"
+  ],
+  "what": {
+    "text": "A shortened classic facial: cleansing, looking at the skin together, a gentle gommage, a few extractions of ripe [[comedones]], a mask and moisture. At every step you explain to the teenager what you are doing and why, so that she can do the home part on her own.",
+    "why": "<b>Why this way:</b> acne affects most young people at 16–18. What decides the state of the skin at this age is the routine at home, not the treatment in the salon. A teenager who understands why not to squeeze a spot saves herself marks and scars."
+  },
+  "suits": [
+    "A girl under 18, with a parent's written consent",
+    "Young skin with blackheads, oiliness or a few spots",
+    "A teenager who has no routine yet, or who uses products she has seen on social media",
+    "All skin tones, including darker skin ([[Fitzpatrick scale]] IV–VI)"
+  ],
+  "contra": {
+    "items": [
+      "No written consent from a parent or guardian: do not treat",
+      "An active herpes sore, an infection, an open wound or an unexplained rash: postpone and refer her to a doctor",
+      "Acne with painful lumps ([[cysts]]) or scars forming: no extractions, and refer her to a dermatologist"
+    ],
+    "why": "<b>Why:</b> a teenager is a minor, so a parent's consent is needed. Severe acne at this age leaves scars for life, so you refer early and do not try to treat it in the salon.",
+    "adapt": [
+      "[[isotretinoin]] (e.g. Roaccutane) tablets for acne now or in the last six months: no gommage and no extractions, only gentle cleansing, a calming mask and moisture",
+      "A girl under 16: a parent stays in the room or in the salon throughout the treatment",
+      "Prescription acne medicine (a cream or tablets): no exfoliation and no active products, only cleansing and moisture",
+      "Darker skin or a tendency to marks after spots: very few extractions, in the stricter column",
+      "Pregnancy: in the stricter column, and see 13.13"
+    ]
+  },
+  "adjust": {
+    "intro": "Young skin reacts quickly, for better and for worse. At a first treatment you work gently in every column. Decide on the group by the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), sensitive skin, marks after spots, acne medicine.",
+      "m": "Fair to medium skin (Fitzpatrick II–III), blackheads and a few spots.",
+      "r": "Oily, thick skin with a lot of blackheads and no inflamed spots."
+    },
+    "rows": [
+      [
+        "Heat",
+        "A short lukewarm towel, no steam",
+        "Steam from a distance, briefly",
+        "Steam from a distance, briefly"
+      ],
+      [
+        "Exfoliation in the treatment",
+        "None. Darker or sensitive skin with no medicine: a very gentle gommage",
+        "Gentle gommage",
+        "Gentle gommage"
+      ],
+      [
+        "Extractions",
+        "Only a few ripe blackheads",
+        "Only what comes out with gentle pressure",
+        "Only what comes out with gentle pressure, up to 2 attempts"
+      ],
+      [
+        "Extraction time",
+        "Up to 5 minutes",
+        "Up to 10 minutes",
+        "Up to 10 minutes"
+      ],
+      [
+        "Mask",
+        "Calming",
+        "By skin type",
+        "Clay on the oily areas only"
+      ],
+      [
+        "Next visit",
+        "After 4–6 weeks",
+        "After 4 weeks",
+        "After 4 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> at this age the most important thing is not to irritate. Strong extraction or strong exfoliation irritates spots, and on darker skin it leaves a mark ([[PIH]]) for months. Even in the less strict column you do not start with acid. Peels for teenagers: 13.3."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Send the parent the {{form:minor-consent}} to sign in advance, and ask the teenager to bring the products she uses."
+      ],
+      [
+        "Before you start",
+        "Talk to the teenager directly, not only to the parent: what bothers her, what she does at home, whether she squeezes spots."
+      ]
+    ],
+    "why": "<b>Why bring the products:</b> many teenagers use products that are too strong, or several acids together. Only when you see the products can you say what to stop."
+  },
+  "equipment": [
+    "A gentle cleanser for young skin",
+    "A gentle gommage",
+    "A magnifying lamp",
+    "Gloves, gauze and a skin antiseptic",
+    "A calming mask or a clay mask",
+    "A light, non-blocking moisturiser and sunscreen",
+    "A hand mirror, to show the teenager"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "minor-consent",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consent, forms and a talk",
+      "text": "The parent signs the {{form:minor-consent}}. The teenager and the parent fill in the {{form:general}} together and sign the {{form:treatment-consent}}. You complete the {{form:skin-assessment}}. Ask about acne medicines and about what she applies at home.",
+      "why": "<b>Why the parent signs:</b> a minor cannot give valid consent on her own, and treating without a parent's consent leaves you open to a complaint.",
+      "check": "The consent is signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "No consent, or you see cysts and scars: do not treat, and refer her."
+    },
+    {
+      "title": "Cleansing, with an explanation",
+      "text": "Cleanse gently, and explain to the teenager: how much cleanser, for how long, lukewarm water, pat dry.",
+      "why": "<b>Why explain now:</b> the teenager feels the movement on her own face and will remember it better than a handout.",
+      "check": "The face is clean, with no cleanser left on it."
+    },
+    {
+      "title": "Looking together",
+      "text": "A magnifying lamp, and a hand mirror for the teenager. Show her what a blackhead is, what a whitehead is and what an inflamed spot is, and how the treatment differs.",
+      "why": "<b>Why show her:</b> a teenager who understands that an inflamed spot does not come out by squeezing stops squeezing it.",
+      "check": "You have identified the skin type and the type of spots.",
+      "stop": "Cysts, scars or many inflamed spots: refer her to a dermatologist."
+    },
+    {
+      "title": "Gommage and heat",
+      "text": "A gentle gommage as in the table, then a lukewarm towel or steam from a distance for a short time.",
+      "why": "<b>Why gentle:</b> young skin reacts to rubbing with redness and new spots.",
+      "check": "The skin is soft, with no redness.",
+      "stop": "Burning or redness: remove with lukewarm water and skip the heat."
+    },
+    {
+      "title": "A few extractions",
+      "text": "Gloves and gauze, gentle pressure from both sides of the pore, only on ripe comedones. Do not touch an inflamed spot.",
+      "why": "<b>Why only a few:</b> the aim at a first treatment is that the teenager leaves with no new spots and wants to come back.",
+      "check": "The blockage comes out easily.",
+      "stop": "Two attempts with no result, blood, or she flinches: leave it."
+    },
+    {
+      "title": "Antiseptic and mask",
+      "text": "A gentle antiseptic, then a mask as in the table. While the mask is on, talk about the home routine.",
+      "why": "<b>Why while the mask is on:</b> there are ten quiet minutes, and the teenager is free to listen.",
+      "check": "The layer is even, and away from the eyes and lips."
+    },
+    {
+      "title": "Moisture, protection and a routine",
+      "text": "A light moisturiser and sunscreen. Write the teenager a routine of three things: gentle cleansing morning and evening, a light moisturiser, sunscreen in the morning. And two rules: no squeezing, hair off the face.",
+      "why": "<b>Why only three:</b> a teenager keeps up a short routine. A routine of eight products she gives up after a week.",
+      "check": "The teenager can say the routine from memory."
+    }
+  ],
+  "after": {
+    "items": [
+      "No make-up until the evening",
+      "One or two spots in the next few days are to be expected. Do not squeeze them",
+      "Do not add new products until the next visit",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why no new products:</b> if irritation appears, you need to know what caused it. One new product at a time."
+  },
+  "doctor": "Refer her to a dermatologist if there are painful lumps ([[cysts]]), scars forming, many inflamed spots, acne that is strongly affecting the teenager's mood, or acne that does not improve after 2–3 months of a good routine.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "A follow-up visit after 4–6 weeks to check the routine. For a teenager with acne: the support series (13.2)."
+      ],
+      [
+        "Records you must keep",
+        "The signed consent, what you saw on the skin, the products she uses, and what you advised her to stop and to start."
+      ]
+    ],
+    "why": "<b>Why record it:</b> at the next visit you will know whether the routine is working. And with a minor, signed consent and clear records are your protection."
+  },
+  "tip": "UK note: for a client under 16, you need a parent's written consent and a parent present throughout. Do not rely on Gillick competence, which is about medical treatment, not beauty treatment. Any peel or acid step, LED or device treatment needs the client to be 18 or over by law in Scotland from 6 September 2027, and 18+ is proposed in England. In Scotland from that date, leave those steps out for clients under 18. This treatment uses none of them. Talk with the teenager, not over her head with the parent. When she feels it is her treatment, she does the routine. At the end of the treatment, give the parent two minutes for questions.",
+  "glossary": [
+    [
+      "comedones",
+      "Blocked pores. A blackhead is an open blockage that has darkened as it oxidises in the air. A whitehead is a closed blockage under the skin."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and tends to get marks after irritation."
+    ],
+    [
+      "cysts",
+      "Deep, painful lumps under the skin in severe acne. Do not squeeze them. They are for a dermatologist to treat."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "A prescription medicine for severe acne. It thins the skin and slows healing, even six months after stopping it."
+    ],
+    [
+      "PIH",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."
+    ]
+  ],
+  "purpose": "To introduce a teenager to a gentle facial and teach her a simple home routine, with a parent's consent.",
+  "sources": [
+    "A research review of teenage skin: how common acne is, a basic home routine and early referral for moderate and severe acne (DermNet)",
+    "Legal Capacity and Guardianship Law, 1962 (Israel) (parental consent to a minor's actions), and this book's policy on treating minors",
+    "The structure of facials for special client groups in the protocols of professional skincare brands (background research, no wording copied)",
+    "The building blocks of a facial: double cleanse, steam, extractions and hygiene according to the uniform specification (background research for chapter 3)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Once, with a follow-up visit after 4–6 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Treating without a parent's signed consent",
+      "Without a signed {{form:minor-consent}}, you do not start."
+    ],
+    [
+      "Aggressive cleansing to \"clear everything\"",
+      "A few extractions, ripe comedones only."
+    ],
+    [
+      "Selling the teenager a lot of products",
+      "Three products and two rules."
+    ],
+    [
+      "Treating severe acne in the salon",
+      "Refer her to a dermatologist early, before scars are left."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Today we are going to get to know your skin. I will explain everything I do, and you can ask me anything.\""
+    ],
+    [
+      "During",
+      "\"This is a blackhead. It comes out with gentle pressure. This is a red spot. You do not squeeze that one, not at home either.\""
+    ],
+    [
+      "After",
+      "\"Three things: wash gently morning and evening, moisturiser, sunscreen. And no squeezing.\""
+    ]
+  ]
+}

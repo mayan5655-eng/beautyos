@@ -1,0 +1,311 @@
+{
+  "id": "13-03-teen-gentle-peel",
+  "chapter": 13,
+  "chapterTitle": "Special client groups",
+  "number": "13.3",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "A gentle peel for teenage acne",
+  "subtitle": "A superficial mandelic acid peel, or an enzyme exfoliant for sensitive skin, for a teenager with mild to moderate acne. With a parent's consent, and always from the manufacturer's lowest starting point.",
+  "tags": [
+    "Depth: superficial",
+    "45 minutes",
+    "All skin tones",
+    "Series: 4–6 treatments"
+  ],
+  "what": {
+    "text": "[[mandelic acid]] is a fruit acid with a large molecule that penetrates the skin slowly and evenly, and it also has a gentle effect against bacteria. For sensitive skin, or for a teenager having her first exfoliation, you use an [[enzyme exfoliant]] instead of acid.",
+    "why": "<b>Why these two:</b> both options are gentle and also suit darker skin, where a strong peel leaves marks. Mandelic acid helps with blockages and spots. The enzyme only smooths and refreshes, and is good as a first step. Young skin does not need more than this."
+  },
+  "suits": [
+    "A teenager with mild to moderate acne who already has a home routine (13.2)",
+    "Blackheads and oily skin",
+    "Dark marks left after spots",
+    "Darker skin ([[Fitzpatrick scale]] IV–VI), in the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "No written consent from a parent or guardian: do not treat",
+      "Pregnancy and breastfeeding: no peel. Postpone, and offer a gentle classic facial (3.1)",
+      "Severe acne with [[cysts]] or scars: no peel, and refer her to a dermatologist",
+      "[[isotretinoin]] (e.g. Roaccutane) tablets for acne now or in the last six months",
+      "A prescription acne cream (a retinoid or an acid) in the last week, or skin irritated by it",
+      "An active herpes sore, an open wound, sunburn, or facial waxing in the last week",
+      "Allergy to papaya, pineapple or latex: do not use the enzyme"
+    ],
+    "why": "<b>Why:</b> medicines, waxing, sunburn and wounds weaken the top layer that protects the skin, and the acid will penetrate too deeply. Severe acne needs medical treatment, and a peel only delays it.",
+    "adapt": [
+      "A girl under 16: a parent is in the salon throughout the treatment, and you start with the enzyme",
+      "Darker or sensitive skin, or marks after spots: in the stricter column",
+      "A teenager who does not yet keep up her sunscreen: wait with the acid until the routine is stable"
+    ]
+  },
+  "adjust": {
+    "intro": "On young skin you always start from the manufacturer's lowest starting point, in every column. Decide on the group by the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), sensitive skin, marks after spots, a girl under 16.",
+      "m": "Fair to medium skin (Fitzpatrick II–III), mild acne, no sensitivity.",
+      "r": "Oily, thick skin, Fitzpatrick I–III, that has already had a gentle peel with no unusual reaction."
+    },
+    "rows": [
+      [
+        "Product",
+        "Enzyme, and mandelic only after 2 good treatments",
+        "Mandelic, at the manufacturer's lowest concentration",
+        "Mandelic, as the manufacturer directs"
+      ],
+      [
+        "Preparation at home beforehand",
+        "4 weeks of a routine and sunscreen",
+        "2–3 weeks",
+        "1–2 weeks"
+      ],
+      [
+        "Patch test",
+        "Always, at least 48 hours before",
+        "At the first treatment",
+        "At the first treatment"
+      ],
+      [
+        "Stopping retinol, acids and home exfoliation",
+        "As the manufacturer directs, and in the stricter column at the long end of its range",
+        "As the manufacturer directs",
+        "As the manufacturer directs"
+      ],
+      [
+        "First treatment",
+        "The manufacturer's lowest concentration and time",
+        "The manufacturer's lowest concentration and time",
+        "The manufacturer's lowest concentration and time"
+      ],
+      [
+        "Number of layers",
+        "One layer",
+        "One layer",
+        "1–2, as the manufacturer directs"
+      ],
+      [
+        "When to stop",
+        "The time is up, or the first pink",
+        "The time is up, or even pink",
+        "The time is up, or even pink"
+      ],
+      [
+        "Extractions on the same day",
+        "None",
+        "None",
+        "None"
+      ],
+      [
+        "Interval between treatments",
+        "3 weeks",
+        "Two weeks",
+        "10–14 days"
+      ],
+      [
+        "No sun or hard exercise afterwards",
+        "72 hours",
+        "48 hours",
+        "24–48 hours"
+      ]
+    ],
+    "why": "<b>Why:</b> darker skin reacts to irritation with a mark ([[PIH]]), and pink is hard to see on it, so you stop by the clock. Extractions on the same day as a peel raise the risk of marks, so you do not do them in any column. Even in the less strict column, the first treatment starts low."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the series",
+        "The teenager follows a routine of a gentle cleanser, moisturiser and sunscreen for at least a few weeks, as in the table. No grainy scrubs and no squeezing. She stops retinol, acids and home exfoliation before the treatment, as in the table."
+      ],
+      [
+        "Before the first treatment",
+        "A [[patch test]]: a little of the product on a small spot behind the ear (see 1.17 and 2.4), at the time in the table: in the stricter column at least 48 hours before, and in the other columns 24–48 hours before. Check that there is no reaction."
+      ]
+    ],
+    "why": "<b>Why wait for the routine:</b> a teenager who does not apply sunscreen will get marks after a peel. The routine is a condition, not a recommendation."
+  },
+  "equipment": [
+    "A gentle cleanser and a degreasing product, as the manufacturer directs",
+    "A professional mandelic acid or enzyme exfoliant",
+    "Petroleum jelly, eye pads, a brush",
+    "A timer",
+    "A bowl of cold water and pads for rinsing, and a neutraliser if the manufacturer directs",
+    "A cold compress, a calming cream and SPF 50 sunscreen"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "minor-consent",
+    "peel"
+  ],
+  "steps": [
+    {
+      "title": "Consent, forms and a talk",
+      "text": "The parent signs the {{form:minor-consent}}. The teenager and the parent fill in the {{form:general}} and the {{form:peel}}, and sign the {{form:treatment-consent}}. You complete the {{form:skin-assessment}}. Ask about acne medicines, pregnancy and sun in the coming weeks.",
+      "why": "<b>Why ask about sun:</b> a beach holiday after a peel is the quickest way to a mark.",
+      "check": "The consent is signed, and the patch test is clear.",
+      "stop": "No consent, a reaction to the patch test, or something on the \"when not to treat\" list."
+    },
+    {
+      "title": "Cleansing and degreasing",
+      "text": "Cleanse twice without rubbing the spots, degrease as the manufacturer directs and pat dry.",
+      "why": "<b>Why degrease:</b> a layer of oil makes the acid absorb unevenly.",
+      "check": "The skin is dry and clean."
+    },
+    {
+      "title": "Protection",
+      "text": "Petroleum jelly on the sides of the nose, the corners of the mouth and any open spot. Damp pads over the eyes.",
+      "illustration": "face-protect.svg",
+      "why": "<b>Why on an open spot:</b> acid on an open wound stings and leaves a mark.",
+      "check": "All the sensitive areas are covered."
+    },
+    {
+      "title": "Application",
+      "text": "A thin layer with a brush: forehead, nose and chin, then the cheeks. Start the timer at the first stroke. With the enzyme: as the manufacturer directs. If the manufacturer calls for heat, in the stricter column use only a lukewarm towel.",
+      "why": "<b>Why a timer:</b> on young skin the acid works quickly, and on darker skin pink is not always visible. The clock is the limit.",
+      "check": "The layer is thin and even."
+    },
+    {
+      "title": "Monitoring",
+      "text": "Stay beside the client the whole time and ask how it feels. A slight tingling is normal.",
+      "illustration": "endpoint-scale.html",
+      "why": "<b>Rule:</b> stop when the manufacturer's time is up, or at the first pink in the stricter column, whichever comes first.",
+      "check": "A slight, even tingling.",
+      "stop": "Strong burning, uneven redness (in patches) or a white spot: rinse at once."
+    },
+    {
+      "title": "Removal",
+      "text": "Rinse with cool water until there is no tingling, or neutralise if the manufacturer directs.",
+      "why": "<b>Why until there is no tingling:</b> acid left on the skin keeps working even after the time is up.",
+      "check": "No tingling."
+    },
+    {
+      "title": "Calming, protection and an explanation",
+      "text": "A cold compress, a calming cream, sunscreen. No extractions today. Explain to the teenager and the parent what to expect and what to avoid.",
+      "why": "<b>Why no extractions:</b> skin after acid is sensitive, and squeezing it raises the risk of a mark.",
+      "check": "The skin is calm, and the teenager knows what to do at home."
+    }
+  ],
+  "after": {
+    "items": [
+      "Sunscreen every morning, and reapply when outdoors",
+      "No direct sun, sea or swimming pool, as in the table",
+      "Do not peel or scratch if there is light flaking",
+      "No home exfoliation or active creams until the skin is completely calm",
+      "Do not squeeze spots"
+    ],
+    "why": "<b>Why:</b> after a peel the top layer is thinner for a few days. Sun, scratching and active products will cause a mark or irritation."
+  },
+  "doctor": "Refer her to a doctor if there is redness or burning that does not pass within 48 hours, blisters, a crust or a wound, a dark mark that appears after the treatment, or acne that gets worse or starts to leave scars.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "A series of 4–6 treatments at the interval in the table. Increase the strength only after a treatment with no unusual reaction, and in the stricter column only after two."
+      ],
+      [
+        "Records you must keep",
+        "The product, the concentration, the time, the number of layers, how the skin reacted, and a photo in the same lighting. The parent's signed consent in the file."
+      ]
+    ],
+    "why": "<b>Why record it:</b> at the next treatment you increase the strength only on the basis of what happened at the last one. And with a minor, full records are your protection."
+  },
+  "tip": "UK prerequisites: England plans to bring this peel into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. In Scotland, superficial peels, microneedling under 1.5 mm, radiofrequency and light treatments need a licence from 6 September 2027, and clients must be 18 or over. Wales and Northern Ireland have their own rules. Check the current position where you work before you offer it. UK note: under the Scottish licence, this peel cannot be offered to clients under 18 from 6 September 2027, so in Scotland from that date leave it out for teenagers and offer the facial in 13.1 instead. 18+ is proposed in England. For a client under 16, you need a parent's written consent and a parent present throughout. Do not rely on Gillick competence, which is about medical treatment, not beauty treatment. At this age the acid is only one part. A teenager who stops squeezing spots and wears sunscreen will see an improvement even with the gentlest enzyme. Do not raise the strength to make up for a routine that is not happening.",
+  "glossary": [
+    [
+      "mandelic acid",
+      "A fruit acid (from bitter almonds) with a large molecule, which penetrates the skin slowly. It is relatively gentle and suits skin with spots and darker skin."
+    ],
+    [
+      "enzyme exfoliant",
+      "A gentle exfoliant that uses enzymes from fruit such as papaya and pineapple. It breaks down dead cells in the top layer with no acid and no rubbing."
+    ],
+    [
+      "patch test",
+      "Applying a little of the product to a small spot behind the ear, 24–48 hours before the treatment (at least 48 in the stricter column), to check that there is no reaction."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and tends to get marks after irritation."
+    ],
+    [
+      "cysts",
+      "Deep, painful lumps under the skin in severe acne. Do not squeeze them. They are for a dermatologist to treat."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "A prescription medicine for severe acne. It thins the skin and slows healing, even six months after stopping it."
+    ],
+    [
+      "PIH",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."
+    ]
+  ],
+  "purpose": "To improve mild to moderate acne in teenagers with a gentle peel, without irritating the skin and without leaving marks.",
+  "sources": [
+    "Background research for the peels chapter: mandelic acid for acne and darker skin, cosmetic concentration, patch test, and no extractions on the same day",
+    "Background research for the peels chapter: enzyme exfoliation, allergy to papaya, pineapple and latex",
+    "Legal Capacity and Guardianship Law, 1962 (Israel) (parental consent to a minor's actions), and this book's policy on treating minors",
+    "A research review of teenage skin: how common acne is, a basic home routine and early referral for moderate and severe acne (DermNet)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Superficial"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "A series of 4–6"
+    ],
+    [
+      "Level",
+      "Experienced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Doing a peel before there is a routine and sunscreen",
+      "First the routine (13.2), then the peel."
+    ],
+    [
+      "Extractions on the same day",
+      "Extractions at a different visit, not after acid."
+    ],
+    [
+      "Raising the concentration because \"there is no result\"",
+      "Increase the strength only as in the table and after a treatment with no reaction."
+    ],
+    [
+      "Starting without signed consent",
+      "Without a signed {{form:minor-consent}}, you do not start."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"You will feel a little tingling. On a scale from 0 to 10, if it goes past 6, tell me and we will rinse it off at once.\""
+    ],
+    [
+      "During",
+      "\"One more minute. How does it feel?\""
+    ],
+    [
+      "After",
+      "\"This week, sunscreen every morning, no strong sun, and do not scratch if it flakes.\""
+    ]
+  ]
+}

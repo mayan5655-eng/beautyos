@@ -1,0 +1,266 @@
+{
+  "id": "13-08-beard-skin-care",
+  "chapter": 13,
+  "chapterTitle": "Special client groups",
+  "number": "13.8",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Caring for the skin under the beard",
+  "subtitle": "For a man with a beard whose skin underneath is dry, itchy or flaking. Thorough cleansing between the hairs, gentle exfoliation, moisture, and a home routine for the beard.",
+  "tags": [
+    "Depth: skin surface only",
+    "45 minutes",
+    "All skin types",
+    "Every 4–6 weeks"
+  ],
+  "what": {
+    "text": "Under a beard, oil, dead cells and product residue build up, and the skin does not get the cleansing and moisture the rest of the face gets. The treatment cleanses between the hairs down to the skin, exfoliates gently, and restores moisture to the [[skin barrier]] without leaving the beard greasy.",
+    "why": "<b>Why it works:</b> most itching and flaking under a beard comes from dryness and build-up. Cleansing down to the skin and the right moisture solve most cases. Greasy, yellowish flakes with redness that keep coming back are a skin condition that needs a doctor, and there the treatment only supports."
+  },
+  "suits": [
+    "A man with a full or partial beard and dry, itchy or flaking skin under it",
+    "Small white flakes in the beard",
+    "A man who has recently grown a beard and feels itchy",
+    "All skin tones"
+  ],
+  "contra": {
+    "items": [
+      "Inflamed follicles with pus, spreading redness or pain: do not treat the area, and refer him to a doctor",
+      "Round patches in the beard with hair loss: refer him to a doctor",
+      "An active herpes sore, an open wound or an unexplained rash: postpone"
+    ],
+    "why": "<b>Why:</b> an infection of the follicles in the beard spreads by touch, and hair loss in round patches can be a fungal infection or a condition that needs a diagnosis.",
+    "adapt": [
+      "[[seborrhoeic dermatitis]] (greasy, yellowish flakes with redness): treat gently, with no strong exfoliation, and advise him to see a doctor",
+      "Darker skin or a tendency to shaving bumps along the beard line: in the stricter column, and see 13.5",
+      "[[isotretinoin]] (e.g. Roaccutane) tablets for acne now or in the last six months: no exfoliation, only gentle cleansing and moisture"
+    ]
+  },
+  "adjust": {
+    "intro": "The work in the beard is similar for everyone. What changes is the exfoliation and the heat. Decide on the group by the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), sensitive skin, seborrhoeic dermatitis, a tendency to shaving bumps.",
+      "m": "Normal to dry skin under the beard.",
+      "r": "Thick, oily skin under the beard, with no sensitivity."
+    },
+    "rows": [
+      [
+        "Exfoliation in the beard",
+        "A gentle enzyme exfoliant",
+        "Enzyme exfoliant",
+        "Enzyme exfoliant or a gentle gommage with the fingers"
+      ],
+      [
+        "Heat",
+        "A lukewarm towel",
+        "A warm towel",
+        "A warm towel"
+      ],
+      [
+        "Moisture",
+        "A light, fragrance-free cream or lotion",
+        "A lotion or beard oil",
+        "A light beard oil"
+      ],
+      [
+        "Interval",
+        "6 weeks",
+        "4–6 weeks",
+        "4 weeks"
+      ],
+      [
+        "Comb",
+        "Very soft, in the direction of growth",
+        "In the direction of growth",
+        "In the direction of growth"
+      ]
+    ],
+    "why": "<b>Why fragrance-free in the stricter column:</b> fragrance is one of the most common causes of irritation, and in a beard it stays against the skin all day. On darker skin, repeated irritation leaves a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask him to come with his beard as it usually is, with no beard oil that day."
+      ],
+      [
+        "Before you start",
+        "Ask what he washes his beard with, how often, and what he puts on it."
+      ]
+    ],
+    "why": "<b>Why ask what he washes with:</b> many men wash their beard with hair shampoo or soap, and this dries the skin underneath."
+  },
+  "equipment": [
+    "A gentle face cleanser",
+    "An enzyme exfoliant",
+    "A clean beard comb",
+    "Warm towels",
+    "A magnifying lamp",
+    "A moisturising lotion or a light beard oil, fragrance-free for sensitive skin",
+    "Sunscreen for the bare areas"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Talk and forms",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. At a first treatment, complete the {{form:skin-assessment}}. Ask about itching, since when, and what he puts on his beard.",
+      "why": "<b>Why since when:</b> itching in the first weeks of a new beard is common and passes. Itching that has lasted for months, with flakes, needs a closer look.",
+      "check": "No signs of infection and no hair loss in round patches.",
+      "stop": "Inflamed follicles with pus, or hair loss in round patches."
+    },
+    {
+      "title": "Assessment between the hairs",
+      "text": "Part the hairs with your fingers or a comb and look at the skin under the lamp: dryness, white flakes, greasy yellowish flakes, redness, inflamed follicles.",
+      "why": "<b>Why tell the types of flakes apart:</b> white, dry flakes respond to moisture. Greasy, yellowish flakes with redness are usually a condition that needs a doctor.",
+      "check": "You know what kind of problem it is."
+    },
+    {
+      "title": "Cleansing down to the skin",
+      "text": "A gentle cleanser, massaged with the fingers into the beard down to the skin, in the direction of hair growth. Rinse thoroughly with towels, as in the table.",
+      "why": "<b>Why down to the skin:</b> cleansing that stays on the hairs does not reach the skin, and that is where the problem is.",
+      "check": "No cleanser left in the beard."
+    },
+    {
+      "title": "Gentle exfoliation",
+      "text": "An [[enzyme exfoliant]] as the manufacturer directs. Work it with your fingers into the beard and onto the bare skin. A towel as in the table. Remove with a damp towel until there is nothing left in the beard.",
+      "why": "<b>Why an enzyme:</b> it works without rubbing, so it reaches the skin under the hairs without pulling them.",
+      "check": "The flakes soften.",
+      "stop": "Burning: remove it at once."
+    },
+    {
+      "title": "Comb",
+      "text": "Comb the beard gently in the direction of growth, to bring out the flakes that have softened.",
+      "why": "<b>Why gently:</b> hard combing scratches the skin and leaves it red.",
+      "check": "The flakes come out."
+    },
+    {
+      "title": "Moisture",
+      "text": "A lotion or beard oil as in the table, a little, worked in with the fingers down to the skin. On the bare skin, moisturiser and sunscreen.",
+      "why": "<b>Why a little:</b> a lot of oil stays on the hairs, clogs and looks greasy. A little that reaches the skin does the job.",
+      "check": "The skin is soft, and the beard is not shiny."
+    },
+    {
+      "title": "A routine for home",
+      "text": "Recommend: wash the beard with a gentle face cleanser, not hair shampoo, pat dry, and apply a little moisture down to the skin every day.",
+      "why": "<b>Why a face cleanser:</b> the skin under the beard is facial skin, and it needs what the face needs.",
+      "check": "The client knows what to change."
+    }
+  ],
+  "after": {
+    "items": [
+      "Do not scratch, even if it itches in the first few days",
+      "Wash the beard with a gentle face cleanser",
+      "A little moisture down to the skin every day",
+      "Greasy, red flakes that keep coming back: see a doctor"
+    ],
+    "why": "<b>Why not scratch:</b> scratching opens the skin and lets bacteria into the follicles."
+  },
+  "doctor": "Refer him to a doctor if there are greasy, yellowish flakes with redness that keep coming back even with a good routine, inflamed follicles with pus, hair loss in round patches, or severe itching that does not improve.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 4–6 weeks, with a daily routine at home."
+      ],
+      [
+        "Records you must keep",
+        "What you saw under the beard, which products, and what he changed at home."
+      ]
+    ],
+    "why": "<b>Why record it:</b> if the flakes do not improve after the routine has changed, that is a reason to refer, and the records show that you tried."
+  },
+  "tip": "Ask whether his family complain that the beard is prickly or scratchy. Many men come because of this, and a routine of moisture down to the skin softens the hairs too.",
+  "glossary": [
+    [
+      "skin barrier",
+      "The top layer of the skin and the lipids in it. It keeps moisture in and irritants out."
+    ],
+    [
+      "seborrhoeic dermatitis",
+      "Greasy, yellowish flakes with redness, in the beard, the eyebrows, beside the nose or on the scalp. It is a skin condition that keeps coming back, and a doctor treats it."
+    ],
+    [
+      "enzyme exfoliant",
+      "A gentle exfoliant that uses enzymes from fruit such as papaya and pineapple. It breaks down dead cells in the top layer with no acid and no rubbing."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and tends to get marks after irritation."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "A prescription medicine for severe acne. It thins the skin and slows healing, even six months after stopping it."
+    ],
+    [
+      "PIH",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."
+    ]
+  ],
+  "purpose": "To cleanse the skin under the beard and restore its moisture, and to tell simple dryness apart from a condition that needs a doctor.",
+  "sources": [
+    "A review of male skin: thicker skin, more oil, shaving and moisture (abstract, 22913441), and hygiene guidance for shaving with acne (Vidal)",
+    "The American Academy of Dermatology and DermNet on dry skin: lukewarm cleansing, moisturiser on damp skin, barrier lipids",
+    "DermNet on follicle infections and fungal infections: when itchy, uniform spots need medical treatment",
+    "The structure of facials for special client groups in the protocols of professional skincare brands (background research, no wording copied)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Not relevant (a treatment for men)"
+    ],
+    [
+      "Frequency",
+      "Every 4–6 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Cleansing only the hairs",
+      "Massage with your fingers down to the skin."
+    ],
+    [
+      "A lot of beard oil",
+      "A little, down to the skin."
+    ],
+    [
+      "Scrubbing off greasy, red flakes by force",
+      "Gentleness, and a referral to a doctor."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"What do you wash your beard with? That is often where the problem starts.\""
+    ],
+    [
+      "During",
+      "\"I am taking the cleanser down to the skin, not just the hairs.\""
+    ],
+    [
+      "After",
+      "\"A face cleanser, not shampoo, and a little moisture down to the skin every day.\""
+    ]
+  ]
+}

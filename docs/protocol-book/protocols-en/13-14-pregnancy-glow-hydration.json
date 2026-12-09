@@ -1,0 +1,260 @@
+{
+  "id": "13-14-pregnancy-glow-hydration",
+  "chapter": 13,
+  "chapterTitle": "Special client groups",
+  "number": "13.14",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Glow and hydration in pregnancy",
+  "subtitle": "For dull, dehydrated skin in pregnancy: a gentle enzyme exfoliation and a hydrating mask. The enzyme only after a conversation and a patch test, with no heat and no acid.",
+  "tags": [
+    "Depth: skin surface only",
+    "45 minutes",
+    "Dull, dehydrated skin",
+    "Every 3–4 weeks"
+  ],
+  "what": {
+    "text": "An [[enzyme exfoliant]] breaks down dead cells in the top layer of the skin with no acid and no rubbing. After it come layers of moisture and a hydrating mask. In pregnancy this is the only exfoliation beyond a gommage, so it comes only after a conversation.",
+    "why": "<b>Why it works:</b> dull skin is usually skin with a layer of dead cells and little water. The enzyme removes that layer gently, and the moisture fills the skin. Medical sources treat enzymes as a gentle option in pregnancy. The book's rule: allowed with care, after a conversation."
+  },
+  "suits": [
+    "A pregnant woman with dull, tight or dehydrated skin",
+    "Before an event in pregnancy: a maternity photo shoot, a wedding",
+    "Sensitive skin, because the enzyme needs no rubbing",
+    "A client who does not want exfoliation: the same treatment without the enzyme (13.13)"
+  ],
+  "contra": {
+    "items": [
+      "Allergy to papaya, pineapple, kiwi, fig or latex: no enzyme",
+      "An active cold sore (herpes), an infection, an open wound, sunburn or a rash: postpone",
+      "A high-risk pregnancy, or any symptom on the warning list: pain or swelling in the calf, a severe headache with blurred vision, bleeding, contractions, or sudden swelling of the face and hands: do not treat. With symptoms, she contacts her midwife or maternity unit straight away, or call 999 if it is severe",
+      "After the conversation the client is not sure she wants exfoliation: no enzyme, moisture only"
+    ],
+    "why": "<b>Why:</b> fruit enzymes can trigger an allergy in someone who is allergic to those fruits or to latex. And a conversation that ends in doubt is an answer: no.",
+    "adapt": [
+      "Sensitive skin or prone to marks: a short time, no heat, in the stricter column",
+      "Melasma: no heat at all, and 13.16 for protection",
+      "Later months: semi-reclined or on her side"
+    ]
+  },
+  "adjust": {
+    "intro": "In pregnancy every column is already within the book's strict rule: manual treatment only, no acids and no devices. The table only changes how much heat, pressure and time. Decide on the column by the stage of pregnancy, the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Later months, prone to [[melasma]] or marks, darker skin (Fitzpatrick IV–VI), sensitive skin, a high-risk pregnancy.",
+      "m": "A pregnancy with no complications, skin with no particular sensitivity and no marks.",
+      "r": "Oily, thick skin, a pregnancy with no complications, a client who has already had treatments in pregnancy with no unusual reaction."
+    },
+    "rows": [
+      [
+        "Patch test for the enzyme",
+        "Always, 48 hours before",
+        "Always, 24–48 hours before",
+        "Always, 24–48 hours before"
+      ],
+      [
+        "Enzyme time",
+        "The manufacturer's shortest time",
+        "The shortest time at the first treatment, then as the manufacturer says",
+        "As the manufacturer says"
+      ],
+      [
+        "Heat to activate the enzyme",
+        "None",
+        "None",
+        "None"
+      ],
+      [
+        "Mask",
+        "Calming and hydrating",
+        "Hydrating",
+        "Hydrating"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "3–4 weeks",
+        "3 weeks"
+      ]
+    ],
+    "why": "<b>Why no heat in any column:</b> an enzyme works more strongly with heat, and manufacturers sometimes recommend steam or a hot towel. In pregnancy heat makes marks worse, so leave it out and accept a gentler enzyme."
+  },
+  "prep": {
+    "cards": [
+      [
+        "The conversation beforehand",
+        "Explain what the enzyme is, that it is not an acid, and that the treatment can also be done without it. Ask about allergies to fruit and to latex. She decides."
+      ],
+      [
+        "24–48 hours before",
+        "A [[patch test]] with the enzyme near the jawline, as the table says."
+      ]
+    ],
+    "why": "<b>Why a conversation:</b> the book's rule allows an enzyme in pregnancy only after a conversation. She needs to understand and choose, not just sign."
+  },
+  "equipment": [
+    "Gentle cleanser",
+    "Professional enzyme exfoliant",
+    "Timer",
+    "Lukewarm towels for removal",
+    "Hydrating serum (hyaluronic acid, glycerin). Hyaluronic acid is a moisturising ingredient, not an exfoliating acid, so it is allowed in pregnancy",
+    "Hydrating mask",
+    "Moisturiser and tinted mineral sunscreen",
+    "Support pillows"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and the {{form:pregnancy}}, and signs the {{form:treatment-consent}}. Complete the {{form:skin-assessment}}. Check the patch test and agree together whether to use the enzyme.",
+      "why": "<b>Why check the test:</b> redness, itching or swelling in the test area means no enzyme today.",
+      "check": "The test is clear and she has chosen the exfoliation.",
+      "stop": "A reaction to the test, an allergy, or she is not sure: moisture only."
+    },
+    {
+      "title": "Position and cleansing",
+      "text": "Position as in 13.13, and cleanse gently with lukewarm water.",
+      "why": "<b>Why lukewarm:</b> heat, even in water, adds to the tendency to marks.",
+      "check": "The skin is clean."
+    },
+    {
+      "title": "Enzyme",
+      "text": "A thin, even layer, keeping away from the area around the eyes and lips. Set the timer as the table says. No hot towel and no steam.",
+      "why": "<b>Why a timer:</b> even a gentle enzyme irritates when it is left on too long.",
+      "check": "A slight tingle, or nothing at all.",
+      "stop": "Burning, itching or redness on the marks: remove at once with lukewarm water."
+    },
+    {
+      "title": "Removal",
+      "text": "Remove thoroughly with lukewarm towels, pressing, until no product is left.",
+      "why": "<b>Why thoroughly:</b> any enzyme left behind keeps working.",
+      "check": "No residue, and the skin is smooth."
+    },
+    {
+      "title": "Moisture and mask",
+      "text": "Hydrating serum, pressed in, and a hydrating mask on top. While the mask is on, check that her position is comfortable.",
+      "why": "<b>Why straight after:</b> skin whose top layer has been removed takes in moisture well, and that is what gives the glow.",
+      "check": "The skin absorbs it, and the position is comfortable."
+    },
+    {
+      "title": "If something feels wrong",
+      "text": "If the client reports pain or swelling in the calf, a severe headache with blurred vision, bleeding, contractions, or sudden swelling of the face and hands: stop the treatment and send her for medical help at once. She contacts her midwife or maternity unit straight away, or call 999 if it is severe.",
+      "why": "<b>Why:</b> these are signs linked to the pregnancy, not to the skin, and some of them are urgent. This is not the time to finish the mask.",
+      "check": "None of the symptoms is present, and she feels well."
+    },
+    {
+      "title": "Moisture and protection",
+      "text": "Moisturiser and a tinted mineral sunscreen. Help her get up slowly.",
+      "why": "<b>Why protection:</b> after exfoliation, even gentle, the skin is more sensitive to the sun, and in pregnancy the sun is the main cause of marks.",
+      "check": "The skin is glowing and calm."
+    }
+  ],
+  "after": {
+    "items": [
+      "Tinted sunscreen every morning",
+      "No home exfoliation and no gommage for 48 hours",
+      "Moisturiser on damp skin, morning and evening",
+      "Drink plenty"
+    ],
+    "why": "<b>Why no home exfoliation:</b> more exfoliation on top of the enzyme weakens the skin, and in pregnancy that increases the tendency to marks."
+  },
+  "doctor": "Stop at once and send her for medical help if any of these appear: pain or swelling in the calf, a severe headache with blurred vision, bleeding, contractions, or sudden swelling of the face and hands. She contacts her midwife or maternity unit straight away, or call 999 if it is severe. Also refer her to her GP for: a mole or spot that has changed, an itchy rash that is spreading, or acne with painful lumps. And also: a rash, swelling or itching that has not gone within 48 hours of the enzyme.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 3–4 weeks as the table says, and no more often."
+      ],
+      [
+        "Records you must keep",
+        "The conversation and her decision, the patch test, the product, the time and how the skin reacted. The week of pregnancy at every treatment."
+      ]
+    ],
+    "why": "<b>Why record the conversation:</b> the rule allows an enzyme in pregnancy only after a conversation, and the records show that it took place."
+  },
+  "tip": "In pregnancy many women want to \"glow\" for photos. Book the treatment a few days before the photo shoot and not on the same day, so that if there is slight redness, it has time to settle.",
+  "glossary": [
+    [
+      "enzyme exfoliant",
+      "A gentle exfoliation using enzymes from fruits such as papaya and pineapple. It breaks down dead cells in the top layer with no acid and no rubbing."
+    ],
+    [
+      "patch test",
+      "Applying a little of the product to a small spot, 24–48 hours before the treatment, to check that there is no reaction."
+    ],
+    [
+      "melasma",
+      "Symmetrical brown patches, usually on the cheeks, forehead and upper lip. Linked to hormones, sun and light, and made worse by heat and irritation. In pregnancy it is also called \"the mask of pregnancy\"."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and tends to get marks after irritation."
+    ]
+  ],
+  "purpose": "To bring glow and moisture back to dull skin in pregnancy, with a gentle enzyme after a conversation and with no heat.",
+  "sources": [
+    "The background research for the peels chapter: enzymes, lactic acid and PHA, and the rule of postponing in pregnancy",
+    "DermNet on skin changes in pregnancy, and a review of aesthetic treatments in pregnancy (PMC9364454): pigment, melasma, blood vessels and healing",
+    "Trivedi et al. 2017, safety of cosmetic procedures in pregnancy and breastfeeding (PMC5418954)",
+    "The book's pregnancy rule (owner's decision): a classic facial is allowed. No acids, no devices and no needles. Enzyme only after a conversation"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Dull and dehydrated"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Enzyme only after a conversation. The column depends on the stage of pregnancy and the skin"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Activating the enzyme with heat",
+      "In pregnancy, no heat, in every column."
+    ],
+    [
+      "Skipping the patch test",
+      "Always a test before an enzyme in pregnancy."
+    ],
+    [
+      "Using the enzyme without a conversation",
+      "Explain first, she chooses, and then you record it."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"The enzyme is not an acid. It only breaks down the dead cells. We can also do it without. What would you prefer?\""
+    ],
+    [
+      "During",
+      "\"If anything itches or burns, tell me and I will take it off at once.\""
+    ],
+    [
+      "After",
+      "\"Two days with no exfoliation at home, and tinted sunscreen every morning.\""
+    ]
+  ]
+}

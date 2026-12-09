@@ -1,0 +1,253 @@
+{
+  "id": "13-18-postpartum-care",
+  "chapter": 13,
+  "chapterTitle": "Special client groups",
+  "number": "13.18",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Postnatal skin care",
+  "subtitle": "A gradual return to facials after the birth. The first question is whether she is breastfeeding, because that decides what is allowed. A short, calming treatment adapted for a tired mum.",
+  "tags": [
+    "Depth: skin surface only",
+    "45 minutes",
+    "All skin types",
+    "Every 4–6 weeks"
+  ],
+  "what": {
+    "text": "After the birth the skin goes through another change: hormones drop, there is tiredness and little sleep, and sometimes spots, dryness, marks left from the pregnancy and hair loss. The treatment starts like a gentle classic facial, and what you add to it depends on one question: is she breastfeeding.",
+    "why": "<b>Why breastfeeding decides:</b> while breastfeeding, the same strict rule applies as in pregnancy: manual treatment, no acids and no devices. A client who is not breastfeeding returns gradually to the usual treatments, from the lowest point. In both cases, the skin after the birth does not always react as it did before the pregnancy."
+  },
+  "suits": [
+    "A woman after the birth who is coming back to treatments",
+    "Tired, dry skin, or skin with spots after the birth",
+    "Marks left from the pregnancy",
+    "Breastfeeding: follow 13.19"
+  ],
+  "contra": {
+    "items": [
+      "An active cold sore (herpes), an infection, an open wound or an unexplained rash: postpone",
+      "A temperature, bleeding that is getting heavier, pain or swelling in the leg, or pain and heat in the breast: do not treat, and send her for medical help. She contacts her midwife or GP the same day, or calls NHS 111 (NHS 24 in Scotland). Heavy bleeding: call 999",
+      "A mole or spot that has changed: do not touch it, and refer her to her GP"
+    ],
+    "why": "<b>Why:</b> in the weeks after the birth there are complications that need a doctor at once: infection, a blood clot, inflammation of the breast. These are not situations for a facial.",
+    "adapt": [
+      "Breastfeeding: by the strict rule, manual treatment only, and 13.19",
+      "Not breastfeeding: she returns to the usual treatments gradually, from the lowest point, once she feels ready",
+      "Marks from the pregnancy: protection (13.16), and treat them only after breastfeeding",
+      "A caesarean birth: a comfortable position, no pressure on the abdomen, and a pillow under the knees"
+    ]
+  },
+  "adjust": {
+    "intro": "The table separates a client who is breastfeeding from one who is not. Decide on the column by breastfeeding, the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Breastfeeding, marks from the pregnancy, darker skin (Fitzpatrick IV–VI), sensitive skin, a caesarean in the last few weeks.",
+      "m": "Not breastfeeding, skin with no particular sensitivity, some weeks after the birth.",
+      "r": "Not breastfeeding, months after the birth, skin that is back to how it was before the pregnancy."
+    },
+    "rows": [
+      [
+        "Exfoliation",
+        "A gentle gommage. An enzyme only after a conversation",
+        "A gommage or an enzyme",
+        "An enzyme, and later a gentle acid from the lowest point (13.17)"
+      ],
+      [
+        "Devices",
+        "None",
+        "Only after a few treatments with no reaction, from the lowest setting",
+        "As the chapter says, from the lowest setting"
+      ],
+      [
+        "Heat",
+        "A lukewarm towel",
+        "A lukewarm towel",
+        "As needed"
+      ],
+      [
+        "Duration",
+        "45 minutes",
+        "45–60 minutes",
+        "60 minutes"
+      ],
+      [
+        "Interval",
+        "4–6 weeks",
+        "4 weeks",
+        "4 weeks"
+      ]
+    ],
+    "why": "<b>Why start low even without breastfeeding:</b> after pregnancy the skin is still changing, and it is prone to marks. A gentle first treatment shows how the skin reacts today, not how it reacted a year ago."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask whether she is breastfeeding and whether she will need to feed or express during the treatment. If so, plan a break."
+      ],
+      [
+        "Before you start",
+        "Ask how she is feeling, how much she has slept, and what bothers her most about her skin right now."
+      ]
+    ],
+    "why": "<b>Why a planned break:</b> a mum who is worried the baby will wake does not relax. When she knows in advance that you can stop, the treatment works."
+  },
+  "equipment": [
+    "Gentle cleanser and oil cleanser",
+    "Gentle gommage and enzyme exfoliant",
+    "Magnifying lamp",
+    "Lukewarm towels",
+    "Gloves, gauze and skin antiseptic",
+    "Fragrance-free massage cream",
+    "Calming or hydrating mask",
+    "Moisturiser and tinted sunscreen",
+    "Support pillows"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and the {{form:pregnancy}} (where breastfeeding is marked), and signs the {{form:treatment-consent}}. Complete the {{form:skin-assessment}} again from the start.",
+      "why": "<b>Why from the start:</b> the skin after the birth is different from the skin you recorded before the pregnancy.",
+      "check": "It is clear whether she is breastfeeding, and there are no signs of a complication.",
+      "stop": "A temperature, pain in the leg, pain and heat in the breast, or bleeding that is getting heavier."
+    },
+    {
+      "title": "Position",
+      "text": "Semi-reclined, or lying with a pillow under the knees. After a caesarean, no pressure on the abdomen. If she is breastfeeding and her breasts are tender: no weight on the chest.",
+      "why": "<b>Why:</b> a body after the birth hurts in unexpected places. A comfortable position is half of relaxing.",
+      "check": "She is comfortable."
+    },
+    {
+      "title": "Cleansing and assessment",
+      "text": "Cleanse gently, then look under the lamp: spots, dryness, marks from the pregnancy, capillaries.",
+      "why": "<b>Why the marks:</b> melasma from the pregnancy sometimes stays. Record it so you can follow it.",
+      "check": "The condition of the skin is clear.",
+      "stop": "A mole or spot that has changed: refer."
+    },
+    {
+      "title": "Exfoliation and extractions by column",
+      "text": "Exfoliate as the table says. Gentle extractions, only ripe comedones.",
+      "why": "<b>Why by column:</b> while breastfeeding there is no acid. When she is not breastfeeding, start gently and build up over the following treatments.",
+      "check": "The skin is soft, and the blockages come out easily.",
+      "stop": "Burning or blood: stop."
+    },
+    {
+      "title": "Relaxing massage",
+      "text": "A relaxing massage (12.3) with a focus on the shoulders and neck, with a fragrance-free cream.",
+      "illustration": "face-passes.svg",
+      "why": "<b>Why the shoulders:</b> after the birth, lifting and feeding, the shoulders and neck are very tight.",
+      "check": "She relaxes."
+    },
+    {
+      "title": "Mask and moisture",
+      "text": "A calming or hydrating mask, moisturiser and a tinted sunscreen. Help her get up slowly.",
+      "why": "<b>Why tinted:</b> the tendency to marks continues after the birth too.",
+      "check": "The skin is calm and moist."
+    }
+  ],
+  "after": {
+    "items": [
+      "Tinted sunscreen every morning",
+      "A short routine: gentle cleansing, moisturiser, protection",
+      "Breastfeeding: no retinol and no acids at home",
+      "Hair loss after the birth is common. Hair loss that goes on for many months: get it checked by her GP"
+    ],
+    "why": "<b>Why a short routine:</b> a mum after the birth has no time. A three-step routine is a routine that actually happens."
+  },
+  "doctor": "Send her for medical help at once if there is: a temperature, pain or swelling in the leg, pain and heat in the breast, or bleeding that is getting heavier. She contacts her midwife or GP the same day, or calls NHS 111 (NHS 24 in Scotland). Heavy bleeding: call 999. Also refer her to her GP for: hair loss that goes on for many months, marks that do not fade after breastfeeding, acne with lumps, or a mole or spot that has changed.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 4–6 weeks. Build up the intensity only after a treatment with no reaction, and only if she is not breastfeeding."
+      ],
+      [
+        "Records you must keep",
+        "Breastfeeding or not, at every treatment, how long since the birth, what was done and how the skin reacted. A photo of the marks in the same lighting, only with written consent."
+      ]
+    ],
+    "why": "<b>Why record breastfeeding every time:</b> she may stop breastfeeding between treatments, and then what is allowed changes."
+  },
+  "tip": "UK note: if you use the acid option in the less strict column (13.17), it counts as a superficial peel, so the UK prerequisites in 13.17 apply to that step. For a mum after the birth, an hour of not looking after anyone is worth a lot. Do not fill it with explanations about products. Let her rest, and write the routine for her on a card.",
+  "glossary": [
+    [
+      "comedones",
+      "Blocked pores. A blackhead is an open blockage that has darkened in the air. A whitehead is a closed blockage under the skin."
+    ],
+    [
+      "melasma",
+      "Symmetrical brown patches, usually on the cheeks, forehead and upper lip. Linked to hormones, sun and light, and made worse by heat and irritation. In pregnancy it is also called \"the mask of pregnancy\"."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and tends to get marks after irritation."
+    ]
+  ],
+  "purpose": "To bring a woman back to facials gradually after the birth, according to breastfeeding and the condition of her skin.",
+  "sources": [
+    "DermNet on skin changes in pregnancy, and a review of aesthetic treatments in pregnancy (PMC9364454): pigment, melasma, blood vessels and healing",
+    "Trivedi et al. 2017, safety of cosmetic procedures in pregnancy and breastfeeding (PMC5418954)",
+    "The book's pregnancy rule (owner's decision): a classic facial is allowed. No acids, no devices and no needles. Enzyme only after a conversation",
+    "The structure of facials for special client groups in the protocols of professional skincare companies (background research, no wording copied)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Breastfeeding: in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Every 4–6 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Not asking about breastfeeding",
+      "It is the first question."
+    ],
+    [
+      "Going straight back to the treatments she had before the pregnancy",
+      "Start low even without breastfeeding."
+    ],
+    [
+      "Lying on her front, or pressure on the breast",
+      "Semi-reclined, with no weight on the chest."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Are you breastfeeding? That decides what we do today. And if you need to stop halfway, that is fine.\""
+    ],
+    [
+      "During",
+      "\"Your shoulders are very tight. Let us spend a few minutes on them.\""
+    ],
+    [
+      "After",
+      "\"Three things at home: gentle cleansing, moisturiser, protection. That is enough for now.\""
+    ]
+  ]
+}

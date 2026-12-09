@@ -1,0 +1,270 @@
+{
+  "id": "13-02-teen-acne-series",
+  "chapter": 13,
+  "chapterTitle": "Special client groups",
+  "number": "13.2",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "A support series for teenage acne",
+  "subtitle": "Four short visits, a few weeks apart, for a teenager with mild to moderate acne. At every visit: check the routine, cleanse gently and record. If she does not improve, she goes to a dermatologist in time.",
+  "tags": [
+    "Depth: skin surface only",
+    "30 minutes a visit",
+    "All skin types",
+    "Series: 4 visits"
+  ],
+  "what": {
+    "text": "A support series is not four facials. It is four short sessions in which you check what the teenager does at home, correct it, cleanse gently and take photos in the same lighting. The aim is a routine that works and, if that is not enough, a referral to a dermatologist before scars are left.",
+    "why": "<b>Why it works:</b> in mild acne, gentle cleansing, moisture, sun protection and no squeezing improve a great deal, but only if they are done every day. The visits keep up the commitment, and the photos show the teenager and the parent whether there is an improvement."
+  },
+  "suits": [
+    "A teenager with mild to moderate acne: blackheads, whiteheads and a few red spots",
+    "A teenager who has already had a first treatment (13.1) or who comes with questions about a routine",
+    "A teenager who squeezes spots and is left with marks",
+    "All skin tones"
+  ],
+  "contra": {
+    "items": [
+      "No written consent from a parent or guardian: do not treat",
+      "Severe acne: painful lumps ([[cysts]]), scars, or many inflamed spots: she does not join the series, and you refer her to a dermatologist",
+      "An infection, an active herpes sore, an open wound or an unexplained rash: postpone and refer her to a doctor",
+      "[[isotretinoin]] (e.g. Roaccutane) tablets for acne now or in the last six months: not this series. Only gentle cleansing and moisture, as her treating doctor told her"
+    ],
+    "why": "<b>Why:</b> severe acne needs medicine, and every month of trying in the salon can leave a scar. This series suits only acne that skincare can help.",
+    "adapt": [
+      "A girl under 16: a parent is in the salon throughout every visit",
+      "Prescription acne cream or tablets: no peel and no extra active products. The series focuses on the routine, cleansing and moisture",
+      "Darker skin or marks after spots: very few extractions, in the stricter column",
+      "Pregnancy: in the stricter column and see 13.15, with no acid and no 13.3"
+    ]
+  },
+  "adjust": {
+    "intro": "The treatment is gentle at every visit. What changes is how many extractions you do and whether you add exfoliation. Decide on the group by the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), marks after spots, acne medicine, sensitive skin.",
+      "m": "Fair to medium skin, mild acne.",
+      "r": "Oily, thick skin with a lot of blackheads and no tendency to marks."
+    },
+    "rows": [
+      [
+        "Extractions",
+        "A few ripe blackheads only",
+        "Only what comes out with gentle pressure",
+        "Only what comes out with gentle pressure, up to 2 attempts"
+      ],
+      [
+        "Exfoliation",
+        "None in the series. Acne medicine or pregnancy: no exfoliation at all. Darker skin: 13.3 in the stricter column, only after the series",
+        "Gentle gommage, or 13.3 from the second visit",
+        "Gentle gommage, or 13.3 from the second visit"
+      ],
+      [
+        "Mask",
+        "Calming",
+        "Clay on the oily areas",
+        "Clay on the oily areas"
+      ],
+      [
+        "Interval between visits",
+        "4–6 weeks",
+        "4 weeks",
+        "3–4 weeks"
+      ],
+      [
+        "When to refer to a doctor",
+        "If there is no improvement after 2 visits, or new marks",
+        "If there is no improvement after the series",
+        "If there is no improvement after the series"
+      ]
+    ],
+    "why": "<b>Why:</b> on darker skin every spot and every squeeze leaves a mark ([[PIH]]) that lasts for months, so there you shorten the time to a referral. Thick, oily skin has many blockages, and you can work a little more."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the series",
+        "The parent signs the {{form:minor-consent}} and the {{form:photo-consent}}. Explain to both of them that this is a support series, and that if there is no improvement there will be a referral to a dermatologist."
+      ],
+      [
+        "At every visit",
+        "The teenager brings her products and says on how many days she did the routine."
+      ]
+    ],
+    "why": "<b>Why mention a referral in advance:</b> this way the referral is part of the plan and not a failure, and the parents are not surprised."
+  },
+  "equipment": [
+    "A gentle cleanser",
+    "A magnifying lamp",
+    "Gloves, gauze and a skin antiseptic",
+    "A clay mask and a calming mask",
+    "A light, non-blocking moisturiser and sunscreen",
+    "A camera or phone, and a fixed spot with the same lighting for photos"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "minor-consent",
+    "photo-consent",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "First visit: forms and photos",
+      "text": "The parent signs the {{form:minor-consent}} and the {{form:photo-consent}}. The teenager and the parent fill in the {{form:general}} and sign the {{form:treatment-consent}}. You complete the {{form:skin-assessment}}, roughly count the inflamed spots and blackheads, and take photos from the front and from both sides.",
+      "why": "<b>Why count:</b> without a starting number, at the fourth visit you cannot tell whether there was an improvement.",
+      "check": "The consents are signed, and the photos are in the same lighting.",
+      "stop": "Cysts, scars or many inflamed spots: she does not join the series, and you refer her."
+    },
+    {
+      "title": "Checking the routine",
+      "text": "Go through the products she has brought. Stop products that are too strong or that double up. Keep: a gentle cleanser, a light moisturiser, sunscreen. At the following visits, ask on how many days she did the routine.",
+      "why": "<b>Why stop products:</b> combining several acids, or a grainy scrub, irritates the skin, and the acne gets worse.",
+      "check": "There is a routine of 3 products that the teenager understands."
+    },
+    {
+      "title": "Cleansing and heat",
+      "text": "Gentle cleansing, and a lukewarm towel or steam from a distance, as in the table.",
+      "why": "<b>Why short:</b> in a 30-minute visit the aim is gentle cleansing, not a full treatment.",
+      "check": "The skin is clean and soft, with no redness."
+    },
+    {
+      "title": "Short extractions",
+      "text": "Gloves and gauze, only ripe [[comedones]], as in the table. Explain to the teenager what you are taking out and why you leave the red spot alone.",
+      "why": "<b>Why explain every time:</b> at this age the habit of squeezing comes back, and repeating the explanation helps.",
+      "check": "The blockages come out easily.",
+      "stop": "Blood, pain, or two attempts with no result: leave it."
+    },
+    {
+      "title": "Mask",
+      "text": "Clay on the oily areas only, or a calming mask, as in the table.",
+      "why": "<b>Why only on the oily areas:</b> clay on dry cheeks dries and irritates them.",
+      "check": "The clay is only on the oily areas."
+    },
+    {
+      "title": "Moisture, protection and a photo",
+      "text": "Moisturiser and sunscreen. At visits 2–4, take photos again in the same lighting and from the same angle, and compare them with the teenager.",
+      "why": "<b>Why compare together:</b> improvement in acne is slow. When the teenager sees it in the photo, she keeps going.",
+      "check": "There is a photo from every visit."
+    },
+    {
+      "title": "Fourth visit: a decision",
+      "text": "Compare the count and the photos with the first visit. An improvement: move on to a maintenance visit every few months. No improvement: a referral to a dermatologist, with the photos and the records.",
+      "why": "<b>Why a clear decision:</b> a series that goes on without end and without improvement delays medical treatment that could prevent scars.",
+      "check": "There is a written decision, explained to the parent."
+    }
+  ],
+  "after": {
+    "items": [
+      "Do not squeeze spots",
+      "Wash the face gently after sport",
+      "Change the pillowcase once a week",
+      "Hair off the face, and no greasy hair products on the forehead",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why the pillowcase and hair:</b> oil, sweat and hair products reach the skin every night and can block pores."
+  },
+  "doctor": "Refer her to a dermatologist if there are painful lumps ([[cysts]]) or scars, many inflamed spots, no improvement after the series, new marks after every spot on darker skin, or acne that is strongly affecting the teenager's mood.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "4 visits at the interval in the table. Then maintenance every 2–3 months, or a referral."
+      ],
+      [
+        "Records you must keep",
+        "At every visit: a rough count of spots, photos in the same lighting, what changed in the routine and what you saw."
+      ]
+    ],
+    "why": "<b>Why record it:</b> the records are what shows an improvement, and also what helps the dermatologist if you refer her. They are also your protection when you treat a minor."
+  },
+  "tip": "UK note: for a client under 16, you need a parent's written consent and a parent present at every visit. Do not rely on Gillick competence, which is about medical treatment, not beauty treatment. Any peel or acid step, LED or device treatment, including the teen peel (13.3) in the exfoliation row, needs the client to be 18 or over by law in Scotland from 6 September 2027, and 18+ is proposed in England. In Scotland from that date, leave those steps out for clients under 18 and keep to the gommage. Send a short message halfway between visits, to the teenager and the parent, or to the teenager with the parent's consent: \"How is the routine going?\". One question from you does more than another product.",
+  "glossary": [
+    [
+      "comedones",
+      "Blocked pores. A blackhead is an open blockage that has darkened as it oxidises in the air. A whitehead is a closed blockage under the skin."
+    ],
+    [
+      "cysts",
+      "Deep, painful lumps under the skin in severe acne. Do not squeeze them. They are for a dermatologist to treat."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "A prescription medicine for severe acne. It thins the skin and slows healing, even six months after stopping it."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and tends to get marks after irritation."
+    ],
+    [
+      "PIH",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."
+    ]
+  ],
+  "purpose": "To guide a teenager with mild to moderate acne to a routine that works, and to refer her to a dermatologist in time when needed.",
+  "sources": [
+    "A research review of teenage skin: how common acne is, a basic home routine and early referral for moderate and severe acne (DermNet)",
+    "Legal Capacity and Guardianship Law, 1962 (Israel) (parental consent to a minor's actions), and this book's policy on treating minors",
+    "DermNet and the American Academy of Dermatology: acne grades, not squeezing and when to refer to a dermatologist",
+    "The structure of facials for special client groups in the protocols of professional skincare brands (background research, no wording copied)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "30 minutes a visit"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "4 visits, every 3–6 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Carrying on with a series with no improvement",
+      "After the series, decide: maintenance or a dermatologist."
+    ],
+    [
+      "Taking photos in different lighting each time",
+      "The same place, the same lighting, the same angle."
+    ],
+    [
+      "Adding products at every visit",
+      "One new product, only when the basic routine is stable."
+    ],
+    [
+      "Talking only to the parent",
+      "The teenager is the one who does the routine."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"We will meet four times. Each time we will check what is working. If we do not see an improvement, I will send you to a dermatologist, and that is part of the plan.\""
+    ],
+    [
+      "During",
+      "\"On how many days this week did you do the routine? It does not have to be perfect, just tell me honestly.\""
+    ],
+    [
+      "After",
+      "\"Let us look together at the photo from the first time. What do you see?\""
+    ]
+  ]
+}

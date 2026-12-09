@@ -23,3 +23,8 @@
 - 9.12: massage stop line says lower intensity and add gel; the tip says move hands closer and add gel before lowering intensity.
 
 - 10.2, 10.4: the table says retinol "only after the light" (standard and less strict columns), but the finishing step says retinol "only at home in the evening". Pick one.
+- HEBREW: 13.18 is Level "מתחילות" (Beginner), but its less strict column includes a gentle acid peel and devices, while 13.17 (the acid return) is Level "מנוסות" (Experienced). Translated as written.
+- HEBREW: 13.18 table, the stricter column says "an enzyme only after a conversation", while the standard column (not breastfeeding) allows "a gommage or an enzyme" with no conversation; consistent with the rule only if the standard column never includes breastfeeding clients, which the "who" row implies. Translated as written.
+- HEBREW: 13.20 glance "Pregnancy and breastfeeding" reads literally "as in pregnancy, only after a conversation". Rendered "As in pregnancy, enzyme only after a conversation" to make the sense clear.
+- HEBREW: 13.21 lists the {{form:pregnancy}} form in "forms" but no step uses it. Left as is (forms list must not change).
+- HEBREW: 13.19 contra.adapt sends exfoliation to 13.17, while other files send the enzyme conversation to 13.14. Both are valid cross-references; kept.

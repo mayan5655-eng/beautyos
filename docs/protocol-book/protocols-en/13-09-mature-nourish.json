@@ -1,0 +1,284 @@
+{
+  "id": "13-09-mature-nourish",
+  "chapter": 13,
+  "chapterTitle": "Special client groups",
+  "number": "13.9",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Nourishing facial for mature skin",
+  "subtitle": "For dry, mature skin, usually from sixty: gentle cleansing, an enzyme exfoliant, a rich mask and a soft massage. No suction, no blades and no firm pressure.",
+  "tags": [
+    "Depth: skin surface only",
+    "60 minutes",
+    "Dry and mature skin",
+    "Every 4–6 weeks"
+  ],
+  "what": {
+    "text": "At this age the skin is thinner, drier and slower to heal. The treatment restores lipids and moisture to the [[skin barrier]], removes dead cells gently with an [[enzyme exfoliant]], and adds a soft massage that brings blood to the skin.",
+    "why": "<b>Why it works:</b> mature skin makes less oil and less [[hyaluronic acid]], so it loses water and looks dull. A rich mask and products with barrier lipids (such as ceramides) bring back softness. Gentle exfoliation brings back the glow, and longer intervals give the skin time to recover."
+  },
+  "suits": [
+    "Dry, thin, dull skin, usually from sixty",
+    "Skin that feels tight after cleansing",
+    "A client who wants a pleasant, nourishing treatment, not an aggressive one",
+    "All skin tones"
+  ],
+  "contra": {
+    "items": [
+      "A spot that has changed in colour, shape or size, a sore that has not healed, or a rough, scaly patch that does not go away: do not touch it, and refer her to a doctor",
+      "An active herpes sore, an infection, an open wound or an unexplained rash: postpone",
+      "Fresh sunburn: postpone"
+    ],
+    "why": "<b>Why:</b> at this age skin cancer and pre-cancerous patches are more common, and sometimes the beauty therapist is the first to see them. A rough, scaly patch that keeps coming back can be sun damage that needs a doctor.",
+    "adapt": [
+      "Anticoagulants (blood thinners): no extractions, a light massage, because the skin bruises easily",
+      "Diabetes: sensation and healing are reduced. No extractions, no strong heat, and keep asking how it feels",
+      "Very thin skin that tears easily: no gommage, no peel-off mask, and touch with pressing movements, not pulling",
+      "Sensitive skin or rosacea: in the stricter column",
+      "Retinol, a prescription retinoid or acids at home: no exfoliation in the treatment, or in the stricter column if they were stopped as the manufacturer directs"
+    ]
+  },
+  "adjust": {
+    "intro": "Mature skin needs gentleness in every column. Decide on the group by the thickness of the skin, her medicines and conditions, the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Very thin skin, anticoagulants, diabetes, sensitive skin or [[rosacea]], darker skin that tends to marks.",
+      "m": "Dry, mature skin, with no conditions or medicines that affect the skin.",
+      "r": "Mature but thick, stable skin that has already had these treatments with no unusual reaction."
+    },
+    "rows": [
+      [
+        "Cleansing",
+        "A cream cleanser, once",
+        "An oil cleanser, then a cream cleanser",
+        "An oil cleanser, then a cream cleanser"
+      ],
+      [
+        "Exfoliation",
+        "Enzyme exfoliant, a short time",
+        "Enzyme exfoliant",
+        "Enzyme exfoliant"
+      ],
+      [
+        "Heat",
+        "A lukewarm towel",
+        "A short warm towel",
+        "A warm towel"
+      ],
+      [
+        "Extractions",
+        "None",
+        "Only a single, ripe blackhead",
+        "Only a single, ripe blackhead"
+      ],
+      [
+        "Massage",
+        "Soft strokes, no pulling",
+        "Soft",
+        "Soft to medium"
+      ],
+      [
+        "Mask",
+        "Rich cream",
+        "Rich cream",
+        "Rich cream or a hydrating mask"
+      ],
+      [
+        "Interval",
+        "6 weeks",
+        "4–6 weeks",
+        "4 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> mature skin heals more slowly, so the intervals between exfoliations are longer. With anticoagulants and on thin skin, any pressure or pulling can leave a bruise or a small tear."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her to bring her list of medicines. Many clients of this age take several medicines and do not remember them all."
+      ],
+      [
+        "Before you start",
+        "Prepare a support cushion for the neck and knees, and raise the head of the couch a little."
+      ]
+    ],
+    "why": "<b>Why a list of medicines:</b> blood thinners, diabetes medicines and medicines that increase sensitivity to the sun change the treatment."
+  },
+  "equipment": [
+    "An oil cleanser and a cream cleanser",
+    "An enzyme exfoliant",
+    "A magnifying lamp",
+    "Lukewarm towels",
+    "A hydrating serum (hyaluronic acid, glycerin)",
+    "A rich cream mask",
+    "A rich massage oil or cream",
+    "A moisturiser with barrier lipids, and sunscreen"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Talk and forms",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. At a first treatment, complete the {{form:skin-assessment}}. Go through her list of medicines.",
+      "why": "<b>Why the medicines:</b> blood thinners and diabetes change the whole treatment, from extractions to the strength of the massage.",
+      "check": "Nothing on the \"when not to treat\" list applies.",
+      "stop": "A spot that has changed, a sore that has not healed or a scaly patch that keeps coming back."
+    },
+    {
+      "title": "Gentle cleansing",
+      "text": "Cleanse as in the table, with lukewarm water, using pressing movements, not rubbing.",
+      "why": "<b>Why lukewarm:</b> hot water dissolves the little oil mature skin has left and dries it even more.",
+      "check": "The skin is clean and not tight."
+    },
+    {
+      "title": "Assessment and looking at spots",
+      "text": "A magnifying lamp. As well as the skin type, look at every dark spot, every translucent or shiny spot, every scaly patch and every sore that has not healed.",
+      "why": "<b>Why:</b> at this age, what a beauty therapist notices can lead to an early diagnosis.",
+      "check": "There are no suspicious spots.",
+      "stop": "A suspicious spot: do not treat it, record it and refer her."
+    },
+    {
+      "title": "Enzyme exfoliation",
+      "text": "An enzyme exfoliant as the manufacturer directs, for the short time at a first treatment. Remove with pressing movements using a lukewarm towel. In the standard and less strict columns, a single, ripe blackhead: gloves and gauze, gentle pressure, one attempt.",
+      "why": "<b>Why an enzyme:</b> it removes dead cells with no rubbing and no acid, so it suits thin skin.",
+      "check": "The skin is smooth and glows a little.",
+      "stop": "Burning or redness: remove it at once."
+    },
+    {
+      "title": "Serum and a soft massage",
+      "text": "A hydrating serum, then a soft massage with a rich oil or cream: strokes from the bottom upwards, without pulling the skin.",
+      "illustration": "face-passes.svg",
+      "why": "<b>Why no pulling:</b> mature skin is less elastic, and repeated pulling does not help and can tear thin skin.",
+      "check": "The skin gains colour and softens.",
+      "stop": "A red or blue mark appearing from the pressure: lighten it at once."
+    },
+    {
+      "title": "Rich mask",
+      "text": "A rich cream mask, leaving out the area around the eyes. While the mask is on, a hand massage, if she would like one.",
+      "why": "<b>Why a cream mask:</b> it leaves a layer of lipids that gives the skin back what it is missing. A peel-off mask pulls the skin.",
+      "check": "The layer is even, and away from the eyes."
+    },
+    {
+      "title": "Moisture and protection",
+      "text": "Remove gently, and apply a moisturiser with barrier lipids and sunscreen.",
+      "why": "<b>Why protection:</b> sun damage builds up over a lifetime, and mature skin is sensitive to it even in a little sun.",
+      "check": "The skin is soft, moist and calm."
+    }
+  ],
+  "after": {
+    "items": [
+      "A rich moisturiser morning and evening, on damp skin",
+      "Gentle cleansing with lukewarm water, no soap",
+      "Sunscreen every morning, in winter too",
+      "A spot that changes or a sore that does not heal: see a doctor"
+    ],
+    "why": "<b>Why on damp skin:</b> cream on damp skin seals the water in and works better than cream on dry skin."
+  },
+  "doctor": "Refer her to a doctor if there is a spot that has changed in colour, shape or size, a spot that bleeds, a sore that has not healed within a few weeks, a rough, scaly patch that keeps coming back, or severe itching with no visible dryness.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 4–6 weeks. The interval is longer than for young skin, because healing is slow."
+      ],
+      [
+        "Records you must keep",
+        "The up-to-date list of medicines, what you saw on the skin, spots you referred her for, and a photo in the same lighting, only with written consent."
+      ]
+    ],
+    "why": "<b>Why record spots:</b> at the next visit you can compare and see whether a spot has changed, and that is the information the doctor will ask for."
+  },
+  "tip": "Set aside two minutes at the end of the treatment to see how she gets up from the couch. Older clients get up slowly, sometimes feeling dizzy, and your supporting hand is part of the treatment.",
+  "glossary": [
+    [
+      "skin barrier",
+      "The top layer of the skin and the lipids in it. It keeps moisture in and irritants out."
+    ],
+    [
+      "enzyme exfoliant",
+      "A gentle exfoliant that uses enzymes from fruit such as papaya and pineapple. It breaks down dead cells in the top layer with no acid and no rubbing."
+    ],
+    [
+      "hyaluronic acid",
+      "A substance found naturally in the skin that holds water. There is less of it with age."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and tends to get marks after irritation."
+    ],
+    [
+      "rosacea",
+      "A chronic skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ]
+  ],
+  "purpose": "To give mature, dry skin back its moisture, softness and glow, gently and without harming thin skin.",
+  "sources": [
+    "A review of the menopause and the skin: lower oestrogen, thin, dry skin, slow healing (PMC7859014)",
+    "The American Academy of Dermatology and DermNet on dry skin: lukewarm cleansing, moisturiser on damp skin, barrier lipids",
+    "Background research for the peels chapter: enzyme exfoliation for sensitive and thin skin",
+    "The structure of facials for special client groups in the protocols of professional skincare brands (background research, no wording copied)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "60 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Dry and mature"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed in the stricter column. Enzyme only with care and after a talk"
+    ],
+    [
+      "Frequency",
+      "Every 4–6 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Gommage or suction on thin skin",
+      "Enzyme and pressing movements only."
+    ],
+    [
+      "Not asking about medicines",
+      "A list of medicines at every visit."
+    ],
+    [
+      "Ignoring a spot that has \"always been there\"",
+      "Ask whether it has changed, record it and compare."
+    ],
+    [
+      "A peel-off mask",
+      "A rich cream mask."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Today is a gentle, nourishing treatment. Please bring me your list of medicines, it changes how I work.\""
+    ],
+    [
+      "During",
+      "\"I can see a spot here by your ear. Do you know it? Has it changed recently?\""
+    ],
+    [
+      "After",
+      "\"A rich cream on damp skin, morning and evening, and sunscreen in winter too.\""
+    ]
+  ]
+}

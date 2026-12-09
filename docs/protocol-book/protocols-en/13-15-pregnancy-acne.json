@@ -1,0 +1,277 @@
+{
+  "id": "13-15-pregnancy-acne",
+  "chapter": 13,
+  "chapterTitle": "Special client groups",
+  "number": "13.15",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Acne in pregnancy",
+  "subtitle": "For a pregnant woman with breakouts: cleansing, gentle extractions and a calming mask. No salicylic acid, no retinoids, no acid peel and no devices.",
+  "tags": [
+    "Depth: skin surface only",
+    "45–60 minutes",
+    "Oily skin with spots",
+    "Every 3–4 weeks"
+  ],
+  "what": {
+    "text": "In pregnancy, hormonal changes can bring out spots, even in a woman who never had them. Many of the usual acne treatments are not suitable in pregnancy. What is left: thorough, gentle cleansing, extraction of [[comedones]], a calming or absorbing mask, and a home routine without active ingredients that have not been checked.",
+    "why": "<b>Why no salicylic acid and no retinoids:</b> salicylic acid over a large area is absorbed into the body, so a salicylic peel is not done in pregnancy. [[retinoids]] are not allowed in pregnancy. In addition, the book's rule rules out every acid peel and every device in pregnancy. A gentle enzyme is possible only after a conversation (13.14)."
+  },
+  "suits": [
+    "Breakouts that started or got worse in pregnancy",
+    "Blackheads and whiteheads, and a few red spots",
+    "Skin that is oilier than before",
+    "Darker skin, where every spot leaves a mark, in the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "Painful lumps ([[cysts]]) or acne that leaves scars: no extractions, gentle cleansing and calming only, and refer her to her GP",
+      "An infection, an active cold sore (herpes), an open wound or an unexplained rash: postpone",
+      "A high-risk pregnancy, or any symptom on the warning list: pain or swelling in the calf, a severe headache with blurred vision, bleeding, contractions, or sudden swelling of the face and hands: do not treat. With symptoms, she contacts her midwife or maternity unit straight away, or call 999 if it is severe"
+    ],
+    "why": "<b>Why:</b> severe acne in pregnancy needs a doctor to choose a treatment that suits the pregnancy. Extracting deep lumps only spreads the inflammation and leaves a scar.",
+    "adapt": [
+      "She also wants exfoliation: a gentle enzyme only, after a conversation and a patch test (13.14)",
+      "Darker skin or marks after spots: in the stricter column, and 13.16 for protection",
+      "An acne product for home: only what her GP or midwife has said suits her"
+    ]
+  },
+  "adjust": {
+    "intro": "In pregnancy every column is already within the book's strict rule: manual treatment only, no acids and no devices. The table only changes how much heat, pressure and time. Decide on the column by the stage of pregnancy, the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Later months, prone to [[melasma]] or marks, darker skin (Fitzpatrick IV–VI), sensitive skin, a high-risk pregnancy.",
+      "m": "A pregnancy with no complications, skin with no particular sensitivity and no marks.",
+      "r": "Oily, thick skin, a pregnancy with no complications, a client who has already had treatments in pregnancy with no unusual reaction."
+    },
+    "rows": [
+      [
+        "Heat",
+        "A short lukewarm towel",
+        "A lukewarm towel",
+        "A lukewarm towel"
+      ],
+      [
+        "Extractions",
+        "Only ripe blackheads, a few",
+        "Only what comes out with gentle pressure",
+        "Only what comes out with gentle pressure, up to 2 attempts"
+      ],
+      [
+        "Extraction time",
+        "Up to 5 minutes",
+        "Up to 10 minutes",
+        "Up to 10 minutes"
+      ],
+      [
+        "Massage",
+        "None over the spots",
+        "None over the spots",
+        "None over the spots"
+      ],
+      [
+        "Mask",
+        "Calming",
+        "Clay on the oily areas",
+        "Clay on the oily areas"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "3–4 weeks",
+        "3 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> in pregnancy the skin is prone to marks, and any firm pressure on a spot leaves a mark ([[PIH]]) for months. Massage over spots spreads bacteria, in every column."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her to bring all the products she uses, including anything she was given by a doctor."
+      ],
+      [
+        "Before you start",
+        "Go through the products and look for retinol, retinoids and salicylic acid. Anything that appears there, she checks with her GP or midwife."
+      ]
+    ],
+    "why": "<b>Why check the products:</b> many women carry on in pregnancy with the retinol cream they used before. You do not decide on her medicines, but you can spot the problem and refer her."
+  },
+  "equipment": [
+    "Gentle gel cleanser",
+    "Magnifying lamp",
+    "Lukewarm towels",
+    "Gloves, gauze and a skin antiseptic without salicylic acid",
+    "Clay mask and calming mask",
+    "Light non-comedogenic moisturiser and tinted mineral sunscreen",
+    "Support pillows"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and the {{form:pregnancy}}, and signs the {{form:treatment-consent}}. Complete the {{form:skin-assessment}}. Go through the products she brought.",
+      "why": "<b>Why the products:</b> a product with a retinoid in pregnancy matters more than anything you do in the treatment.",
+      "check": "The pregnancy is going normally, and it is clear whether there are cysts.",
+      "stop": "One of the symptoms on the warning list: stop. Cysts or scars: no extractions, cleansing and calming only, and refer."
+    },
+    {
+      "title": "Position and cleansing",
+      "text": "Position as in 13.13. Cleanse without rubbing the spots.",
+      "why": "<b>Why no rubbing:</b> rubbing opens spots and spreads what is inside them.",
+      "check": "The skin is clean."
+    },
+    {
+      "title": "Assessment",
+      "text": "Magnifying lamp: blackheads and whiteheads, red spots, deep lumps, marks.",
+      "why": "<b>Why tell them apart:</b> only comedones are extracted. A red spot and a deep lump are left alone.",
+      "check": "You know what to extract and what not to.",
+      "stop": "Deep, painful lumps: no extractions, and refer."
+    },
+    {
+      "title": "Softening and extractions",
+      "text": "Warmth as the table says, then extractions with gloves and gauze, only ripe comedones.",
+      "why": "<b>Why only ripe ones:</b> a blockage that is not ready does not come out, and pressing on it leaves a mark.",
+      "check": "The blockages come out easily.",
+      "stop": "Two attempts, blood or pain: leave it."
+    },
+    {
+      "title": "Antiseptic and mask",
+      "text": "A gentle antiseptic without salicylic acid, and a mask as the table says. No massage over the spots.",
+      "why": "<b>Why check the antiseptic:</b> some acne toners contain salicylic acid. In pregnancy, choose a product without it.",
+      "check": "The antiseptic has no salicylic acid, and the mask is only on the right areas."
+    },
+    {
+      "title": "If something feels wrong",
+      "text": "If the client reports pain or swelling in the calf, a severe headache with blurred vision, bleeding, contractions, or sudden swelling of the face and hands: stop the treatment and send her for medical help at once. She contacts her midwife or maternity unit straight away, or call 999 if it is severe.",
+      "why": "<b>Why:</b> these are signs linked to the pregnancy, not to the skin, and some of them are urgent. This is not the time to finish the mask.",
+      "check": "None of the symptoms is present, and she feels well."
+    },
+    {
+      "title": "Moisture, protection and routine",
+      "text": "A light moisturiser and a tinted mineral sunscreen. The home routine: gentle cleansing morning and evening, a light moisturiser, protection. Any acne product only after she has checked it with her GP or midwife.",
+      "why": "<b>Why refer the question of products:</b> choosing an active acne ingredient in pregnancy is a medical decision.",
+      "check": "She knows what to do at home."
+    }
+  ],
+  "after": {
+    "items": [
+      "Do not squeeze spots",
+      "Tinted sunscreen every morning",
+      "Change the pillowcase once a week",
+      "A new acne product: only after checking with her GP or midwife"
+    ],
+    "why": "<b>Why not squeeze:</b> in pregnancy every spot that is squeezed leaves a mark, and marks in pregnancy tend to stay."
+  },
+  "doctor": "Stop at once and send her for medical help if any of these appear: pain or swelling in the calf, a severe headache with blurred vision, bleeding, contractions, or sudden swelling of the face and hands. She contacts her midwife or maternity unit straight away, or call 999 if it is severe. Also refer her to her GP for: a mole or spot that has changed, an itchy rash that is spreading, or acne with painful lumps. And also: many inflamed spots, scars forming, or acne that is getting worse despite the routine.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 3–4 weeks as the table says. After the birth: 13.18."
+      ],
+      [
+        "Records you must keep",
+        "The week of pregnancy, her products and which ones you referred her to check, what you extracted, and a photo in the same lighting, only with written consent."
+      ]
+    ],
+    "why": "<b>Why record the products you referred:</b> it shows that you spotted an ingredient that is not allowed in pregnancy and acted correctly."
+  },
+  "tip": "UK note: UK cosmetics may contain no more than 2% salicylic acid (most products). In pregnancy this protocol leaves salicylic acid out altogether, whatever the strength. Many women are embarrassed by spots in pregnancy and feel their skin has \"gone back to being a teenager\". Explain that it is common and usually settles after the birth. That lowers stress, and stress leads to more touching of the face.",
+  "glossary": [
+    [
+      "comedones",
+      "Blocked pores. A blackhead is an open blockage that has darkened in the air. A whitehead is a closed blockage under the skin."
+    ],
+    [
+      "cysts",
+      "Deep, painful lumps under the skin in severe acne. Do not press on them. They are for a dermatologist to treat."
+    ],
+    [
+      "retinoids",
+      "Vitamin A derivatives, such as retinol and prescription acne medicines. Not allowed in pregnancy."
+    ],
+    [
+      "PIH",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and tends to get marks after irritation."
+    ],
+    [
+      "melasma",
+      "Symmetrical brown patches, usually on the cheeks, forehead and upper lip. Linked to hormones, sun and light, and made worse by heat and irritation. In pregnancy it is also called \"the mask of pregnancy\"."
+    ]
+  ],
+  "purpose": "To calm breakouts in pregnancy with a gentle, manual treatment, without ingredients that are not allowed in pregnancy.",
+  "sources": [
+    "DermNet on skin changes in pregnancy, and a review of aesthetic treatments in pregnancy (PMC9364454): pigment, melasma, blood vessels and healing",
+    "The background research for the peels chapter: salicylic acid is not recommended in pregnancy, and retinoids are not allowed in pregnancy",
+    "Trivedi et al. 2017, safety of cosmetic procedures in pregnancy and breastfeeding (PMC5418954)",
+    "The book's pregnancy rule (owner's decision): a classic facial is allowed. No acids, no devices and no needles. Enzyme only after a conversation"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45–60 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Oily, with spots"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Enzyme only after a conversation. The column depends on the stage of pregnancy and the skin"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "An acne toner with salicylic acid",
+      "Check the ingredients of every product."
+    ],
+    [
+      "A \"gentle\" acid peel",
+      "In pregnancy, no acids. Enzyme only after a conversation."
+    ],
+    [
+      "Recommending an acne product for home",
+      "Refer the question to her GP or midwife."
+    ],
+    [
+      "Massaging over spots",
+      "Skip the area."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Spots in pregnancy are very common. We will work without acids and without devices, and we can still do a lot.\""
+    ],
+    [
+      "During",
+      "\"I am not going to extract this one, it is deep. Pressing would only leave a mark.\""
+    ],
+    [
+      "After",
+      "\"No squeezing, and sunscreen every morning. And any acne product, check it first with your GP or midwife.\""
+    ]
+  ]
+}

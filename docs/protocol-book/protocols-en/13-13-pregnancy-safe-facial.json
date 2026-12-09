@@ -1,0 +1,288 @@
+{
+  "id": "13-13-pregnancy-safe-facial",
+  "chapter": 13,
+  "chapterTitle": "Special client groups",
+  "number": "13.13",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Pregnancy-safe facial",
+  "subtitle": "A manual facial for every stage of pregnancy: cleansing, gentle extractions, light massage, a mask and moisture. No acids and no devices, with the option of lying on her side.",
+  "tags": [
+    "Depth: skin surface only",
+    "45–60 minutes",
+    "All skin types",
+    "Every 4–6 weeks"
+  ],
+  "what": {
+    "text": "This is the classic facial (3.1) in a pregnancy version. Everything that is allowed in pregnancy is in it: cleansing, softening with gentle warmth, gentle extractions, light massage, a mask, moisture and protection. What is not allowed does not come in at all: acids, devices, needles. The main difference is in the position and in being careful with heat.",
+    "why": "<b>Why it is done this way:</b> medical sources allow some gentle peels in pregnancy, but recommend postponing aesthetic treatments that can wait. Beauty industry sources are stricter, and rule out electrical devices in pregnancy. This book follows the stricter view. In pregnancy the skin is prone to marks and [[melasma]], so heat is limited too."
+  },
+  "suits": [
+    "Any pregnant woman, in any trimester",
+    "Skin that has changed in pregnancy: oilier, drier or more sensitive",
+    "A regular client who wants to keep having treatments in pregnancy",
+    "Darker skin prone to marks, in the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "An active cold sore (herpes), an infection, an open wound or an unexplained rash: postpone and refer her to her GP",
+      "A high-risk pregnancy where her doctor or midwife has told her to rest or avoid exertion: postpone until things are stable",
+      "Any symptom on the warning list: pain or swelling in the calf, a severe headache with blurred vision, bleeding, contractions, or sudden swelling of the face and hands: do not treat. She contacts her midwife or maternity unit straight away, or call 999 if it is severe",
+      "A mole or spot that has changed: do not touch it, and refer her to her GP"
+    ],
+    "why": "<b>Why:</b> these are situations where the treatment can do harm, or where they are a sign of a problem in the pregnancy that comes before any facial.",
+    "adapt": [
+      "Later months: she does not lie flat on her back for long. Semi-reclined, or on her left side with a pillow between her knees",
+      "Prone to melasma or marks: no steam, only a lukewarm towel, and see 13.16",
+      "Acne in pregnancy: follow 13.15",
+      "Nausea: no strong scents, and you can stop at any moment"
+    ]
+  },
+  "adjust": {
+    "intro": "In pregnancy every column is already within the book's strict rule: manual treatment only, no acids and no devices. The table only changes how much heat, pressure and time. Decide on the column by the stage of pregnancy, the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Later months, prone to [[melasma]] or marks, darker skin (Fitzpatrick IV–VI), sensitive skin, a high-risk pregnancy.",
+      "m": "A pregnancy with no complications, skin with no particular sensitivity and no marks.",
+      "r": "Oily, thick skin, a pregnancy with no complications, a client who has already had treatments in pregnancy with no unusual reaction."
+    },
+    "rows": [
+      [
+        "Position",
+        "Semi-reclined or on her side",
+        "Semi-reclined, with breaks to change position",
+        "On her back with her head raised, in early pregnancy"
+      ],
+      [
+        "Heat",
+        "A short lukewarm towel, no steam",
+        "A lukewarm towel",
+        "A lukewarm towel"
+      ],
+      [
+        "Exfoliation within the treatment",
+        "None, or a very gentle [[gommage]]",
+        "A gentle gommage",
+        "A gentle gommage"
+      ],
+      [
+        "Extractions",
+        "Few, only ripe blackheads",
+        "Only what comes out with gentle pressure",
+        "Only what comes out with gentle pressure"
+      ],
+      [
+        "Massage",
+        "Soft and short",
+        "Soft",
+        "Soft to medium"
+      ],
+      [
+        "Scents",
+        "No essential oils and no fragrance",
+        "No essential oils",
+        "No essential oils"
+      ],
+      [
+        "Duration",
+        "45 minutes",
+        "45–60 minutes",
+        "60 minutes"
+      ]
+    ],
+    "why": "<b>Why:</b> in pregnancy the skin is prone to marks, and heat makes them worse. In the later months, lying flat on the back for a long time is uncomfortable and can cause dizziness. There is not enough information on essential oils in pregnancy, so leave them out."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask how many weeks pregnant she is, whether the pregnancy is going normally, and whether she has nausea or is sensitive to smells."
+      ],
+      [
+        "The room",
+        "Pillows for support: under the knees, between the knees and behind the back. Water to drink within reach."
+      ]
+    ],
+    "why": "<b>Why pillows:</b> a pregnant woman who is comfortable relaxes. A woman who is not comfortable suffers through the whole treatment and does not say so."
+  },
+  "equipment": [
+    "Gentle cleanser and oil cleanser",
+    "Gentle gommage",
+    "Magnifying lamp",
+    "Lukewarm towels",
+    "Gloves, gauze and skin antiseptic",
+    "Fragrance-free massage cream",
+    "Calming or hydrating mask",
+    "Moisturiser and tinted mineral sunscreen",
+    "Support pillows"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and the {{form:pregnancy}}, and signs the {{form:treatment-consent}}. Complete the {{form:skin-assessment}} and ask what has changed in her skin since the pregnancy began.",
+      "why": "<b>Why ask what has changed:</b> the skin changes in pregnancy, and not always in a direction she recognises. The assessment from before the pregnancy is no longer accurate.",
+      "check": "The pregnancy is going normally, and there are no symptoms from the warning list.",
+      "stop": "A high-risk pregnancy, or one of the symptoms on the warning list."
+    },
+    {
+      "title": "Position",
+      "text": "Settle her as the table says, with pillows. In the later months, semi-reclined or lying on her left side. Ask whether she is comfortable.",
+      "why": "<b>Why ask:</b> what is comfortable at the start of the treatment is not always comfortable after 20 minutes. Ask again halfway through.",
+      "check": "The client is comfortable."
+    },
+    {
+      "title": "Cleansing and assessment",
+      "text": "Cleanse gently, then look under the lamp: new marks, capillaries, spots, dryness.",
+      "why": "<b>Why look for marks:</b> melasma often starts in pregnancy, and it is worth catching it early and talking about protection (13.16).",
+      "check": "You know the condition of the skin.",
+      "stop": "A mole or spot that has changed: refer."
+    },
+    {
+      "title": "Softening and gentle extractions",
+      "text": "A lukewarm towel as the table says, then gentle extractions with gloves and gauze, only what comes out easily.",
+      "why": "<b>Why gentle:</b> in pregnancy the skin heals differently and is more prone to marks, and firm pressure leaves a mark.",
+      "check": "The blockages come out easily.",
+      "stop": "Two attempts, blood or pain: leave it."
+    },
+    {
+      "title": "Light massage",
+      "text": "A relaxing massage (12.3) or light drainage (12.1), with a fragrance-free cream, and go around any area she does not like being touched.",
+      "illustration": "face-passes.svg",
+      "why": "<b>Why go around it:</b> in pregnancy some women cannot bear touch in certain places, mainly the neck. Go around it without arguing.",
+      "check": "The client is relaxed.",
+      "stop": "Nausea, dizziness or discomfort: stop and change her position."
+    },
+    {
+      "title": "Mask",
+      "text": "A calming or hydrating mask. While the mask is on, check again that her position is comfortable.",
+      "why": "<b>Why check again:</b> during the mask she lies without moving, and that is when the position starts to feel heavy.",
+      "check": "The position is still comfortable for her."
+    },
+    {
+      "title": "If something feels wrong",
+      "text": "If the client reports pain or swelling in the calf, a severe headache with blurred vision, bleeding, contractions, or sudden swelling of the face and hands: stop the treatment and send her for medical help at once. She contacts her midwife or maternity unit straight away, or call 999 if it is severe.",
+      "why": "<b>Why:</b> these are signs linked to the pregnancy, not to the skin, and some of them are urgent. This is not the time to finish the mask.",
+      "check": "None of the symptoms is present, and she feels well."
+    },
+    {
+      "title": "Moisture and protection",
+      "text": "Moisturiser and a tinted mineral sunscreen. Help her get up slowly, through sitting.",
+      "why": "<b>Why a tinted cream:</b> it also blocks some [[visible light]], which makes melasma worse. And get up slowly, because dizziness on getting up is common in pregnancy.",
+      "check": "The skin is calm and she gets up without dizziness."
+    }
+  ],
+  "after": {
+    "items": [
+      "Tinted sunscreen every morning, and a hat in the sun",
+      "No sauna and no direct heat on the face",
+      "Do not squeeze spots",
+      "At home: no retinol and no acids until after breastfeeding. Before any other active product: ask"
+    ],
+    "why": "<b>Why so much protection:</b> in pregnancy, sun and heat are the main causes of marks that can stay for years."
+  },
+  "doctor": "Stop at once and send her for medical help if any of these appear: pain or swelling in the calf, a severe headache with blurred vision, bleeding, contractions, or sudden swelling of the face and hands. She contacts her midwife or maternity unit straight away, or call 999 if it is severe. Also refer her to her GP for: a mole or spot that has changed, an itchy rash that is spreading, or acne with painful lumps.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 4–6 weeks through the pregnancy. After the birth: 13.18 and 13.19."
+      ],
+      [
+        "Records you must keep",
+        "The week of pregnancy at every treatment, the position, what was done and what was not, and how the skin reacted. A photo of new marks, only with written consent."
+      ]
+    ],
+    "why": "<b>Why the week of pregnancy:</b> it decides the position and the column, and the records show that you worked by the rule."
+  },
+  "tip": "At the start of every treatment, ask her \"How are you feeling today?\" and not only \"How is your skin?\". In pregnancy every day is different, and sometimes the right treatment is short, quiet and without extractions.",
+  "glossary": [
+    [
+      "melasma",
+      "Symmetrical brown patches, usually on the cheeks, forehead and upper lip. Linked to hormones, sun and light, and made worse by heat and irritation. In pregnancy it is also called \"the mask of pregnancy\"."
+    ],
+    [
+      "visible light",
+      "The light the eye can see, beyond UV radiation. It too can make melasma worse, which is why a tinted sunscreen is recommended."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and tends to get marks after irritation."
+    ],
+    [
+      "gommage",
+      "An exfoliating cream that dries on the skin and is rolled off with the fingers. It removes dead cells without acid. Allowed in pregnancy, gently."
+    ]
+  ],
+  "purpose": "To give a pregnant woman a manual facial that is pleasant and safe, at every stage of pregnancy.",
+  "sources": [
+    "DermNet on skin changes in pregnancy, and a review of aesthetic treatments in pregnancy (PMC9364454): pigment, melasma, blood vessels and healing",
+    "Trivedi et al. 2017, safety of cosmetic procedures in pregnancy and breastfeeding (PMC5418954)",
+    "Training guides from professional skincare brands: pregnancy as a contraindication to all electrical devices, also when the therapist is pregnant (background research)",
+    "Background research on the limits of massage in pregnancy: increased risk of a blood clot, lying on the side, and symptoms where you stop and send her for medical help",
+    "The book's pregnancy rule (owner's decision): a classic facial is allowed. No acids, no devices and no needles. Enzyme only after a conversation"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45–60 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed throughout pregnancy. The column depends on the stage of pregnancy and the skin"
+    ],
+    [
+      "Frequency",
+      "Every 4–6 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "\"Just a little\" acid or a device",
+      "In pregnancy, manual treatment only."
+    ],
+    [
+      "Leaving her flat on her back in the later months",
+      "Semi-reclined or on her side."
+    ],
+    [
+      "Strong steam",
+      "A lukewarm towel. Heat makes marks worse."
+    ],
+    [
+      "Scented oil",
+      "No essential oils."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Today is a manual treatment only, with no acids and no devices. If the position is not comfortable, tell me and we will change it.\""
+    ],
+    [
+      "During",
+      "\"How is the position? Would you like another pillow?\""
+    ],
+    [
+      "After",
+      "\"Tinted sunscreen every morning. In pregnancy the skin is prone to marks, and this is what protects you.\""
+    ]
+  ]
+}
