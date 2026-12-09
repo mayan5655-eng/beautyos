@@ -1,0 +1,333 @@
+{
+  "id": "15-33-brazilian-sugaring",
+  "chapter": 15,
+  "chapterTitle": "Waxing and sugaring",
+  "number": "15.33",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Brazilian with sugar",
+  "subtitle": "Hair removal in the intimate area with sugar paste: small sections, a personal portion that is thrown away at the end, and gloves throughout the treatment.",
+  "tags": [
+    "Depth: skin surface",
+    "30–45 minutes",
+    "All skin types, with care on darker skin",
+    "When the hair grows back"
+  ],
+  "what": {
+    "text": "The technique of 15.31, with the extent and positions of a Brazilian (15.14). [[sugar paste]] works well here because it grips living skin less, and the hairs come out in the direction of growth. Because you work with your hands, a personal portion and gloves are the foundation.",
+    "why": "<b>Why a personal portion matters especially here:</b> your hands touch the area again and again. Paste that goes back into the pot after the pubic area carries bacteria to the next client."
+  },
+  "suits": [
+    "A client with sensitive skin in the pubic area",
+    "A client who gets ingrown hairs after waxing",
+    "A client allergic to [[colophony]]",
+    "Darker skin, in the stricter column only"
+  ],
+  "contra": {
+    "items": [
+      "Broken, irritated or sunburnt skin, or a rash on the area: do not treat the area",
+      "Warts, [[molluscum]], a cold sore, spots with pus or a raised mole: skip the spot, and if they are spread out, do not treat",
+      "[[isotretinoin (e.g. Roaccutane)]] now or in the last six months, or prescription [[retinoids]] on the area: no sugaring (see 15.25 and 15.24)",
+      "An acid peel or microdermabrasion on the area in the last week, or waxing on the same area in the last 24 hours: postpone (see 15.24)",
+      "Chemotherapy, radiotherapy or treatment that suppresses the immune system: no waxing",
+      "Sores, blisters, warts or lumps in the pubic or genital area: do not treat, and refer her to her GP",
+      "Never apply paste on a [[mucous membrane]]"
+    ],
+    "why": "<b>Why:</b> sugar grips the skin too, not only the hair. On thin, broken or irritated skin it can take off a whole layer of skin, and over warts or an infection it spreads them across the whole area.",
+    "adapt": [
+      "Darker skin or a tendency to marks: small sections, no more than two applications, and home care against marks (15.38)",
+      "Period: you can treat if the client prefers and is using a tampon or a menstrual cup, in the stricter column",
+      "Pregnancy, the pill or hormone treatment: the skin is more sensitive. Start with a small test spot and work in the stricter column",
+      "Diabetes, blood thinners, antibiotics or steroids recently: skin that is injured or bleeds easily. Small pieces and the stricter column (see 15.27)"
+    ]
+  },
+  "adjust": {
+    "intro": "First decide which group the client belongs to, by the [[Fitzpatrick scale]], the consultation form and what you see on the area. When in doubt, work in the stricter column. The first treatment always starts with care, in every column.",
+    "who": {
+      "s": "Darker skin ([[Fitzpatrick scale]] IV–VI), thin or sensitive skin, a tendency to marks or ingrown hairs, [[rosacea]] or [[capillaries]], pregnancy, and a client having her first wax.",
+      "m": "Fair to medium skin (Fitzpatrick II–III), with no particular sensitivity, who has been waxed before with no unusual reaction.",
+      "r": "Thick skin, a regular waxing client whose records you have, with no reaction at all in the past."
+    },
+    "rows": [
+      [
+        "Test beforehand",
+        "A small spot at the first treatment, and carry on only if the skin is calm",
+        "A small spot at the first treatment",
+        "Only if something has changed on the consultation form"
+      ],
+      [
+        "Paste temperature",
+        "At the low end of the manufacturer's range, test on the wrist",
+        "As the manufacturer says, test on the wrist",
+        "As the manufacturer says, test on the wrist"
+      ],
+      [
+        "Section size",
+        "Very small",
+        "Small",
+        "Small to medium"
+      ],
+      [
+        "Number of applications on the same section",
+        "As few as possible, and what is left with tweezers",
+        "As few as possible, as the manufacturer says",
+        "As few as possible, as the manufacturer says"
+      ],
+      [
+        "Extent at the first treatment",
+        "Extended bikini, and go further at the next appointment",
+        "As agreed",
+        "As agreed"
+      ],
+      [
+        "Restrictions afterwards",
+        "Two days with no heat, exercise, swimming pool or sex",
+        "24 hours with no heat, exercise, swimming pool or sex",
+        "24 hours with no heat, exercise, swimming pool or sex"
+      ]
+    ],
+    "why": "<b>Why:</b> sugar grips living skin less than wax does, but it still pulls. On darker skin any irritation can leave a mark ([[PIH]]), and on skin thinned by retinoids even sugar lifts the skin. So take the same care as with wax."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her to come after a shower and not to shave beforehand. Offer disposable briefs."
+      ],
+      [
+        "Before you start",
+        "Explain the positions while the client is still dressed, and agree the extent."
+      ]
+    ],
+    "why": "<b>Why after a shower:</b> the hygiene specification asks the client to wash the area before hair removal. Clean skin means fewer bacteria in the open follicles."
+  },
+  "equipment": [
+    "Sugar paste, heated as the manufacturer says",
+    "A clean tool for taking out a portion, and a disposable surface",
+    "Disposable gloves (nitrile), several pairs",
+    "Skin antiseptic, powder as the manufacturer says",
+    "Scissors for trimming, disinfected tweezers",
+    "Disposable couch roll, a towel for covering, disposable briefs",
+    "A hand mirror, lukewarm water and a fragrance-free soothing product"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "hair-removal",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and the {{form:hair-removal}}, and signs the {{form:treatment-consent}}.",
+      "why": "<b>Why every time:</b> medicines, creams and the condition of the skin change from visit to visit. A new retinoid or acne tablets turn a normal wax into skin lifting.",
+      "check": "The form is complete and signed, and there is nothing from the \"when not to treat\" list.",
+      "stop": "The client is starting an acne medicine, is using a prescription product on the area, or is not sure what she is taking: no sugar today."
+    },
+    {
+      "title": "Agreeing the line",
+      "text": "Show the client, with a mirror or a drawing, exactly what you will remove and what you will leave. Write it on her record card. Explain each position before you ask for it, and ask before every touch. The client can stop at any moment.",
+      "why": "<b>Why before and not during:</b> in an intimate area, clear agreement beforehand prevents awkwardness and complaints. Hair that has been removed does not come back the same day.",
+      "check": "The client has confirmed in her own words what is being removed, and her agreement is written down."
+    },
+    {
+      "title": "Gloves and trimming",
+      "text": "Wash your hands and put on new gloves. Trim long hair with scissors to a length of about one centimetre.",
+      "why": "<b>Why trim:</b> long hair tangles in the paste and is pulled before it comes out, and that is what hurts. At this length the paste wraps around it and takes it out cleanly.",
+      "check": "The hair is an even length, and the gloves are intact.",
+      "stop": "A glove has torn or touched a surface that is not clean: change it."
+    },
+    {
+      "title": "Cleansing and antisepsis",
+      "text": "Clean the area with [[skin antiseptic]] and wait for it to dry completely.",
+      "why": "<b>Why wait for it to dry:</b> the hygiene specification this book follows (1.16) calls for skin antisepsis before hair removal. On damp or oily skin the paste slides and does not grip the hair.",
+      "check": "The skin is clean and dry, with no cream, deodorant or sweat on it.",
+      "stop": "You see an open wound, a rash, warts or spots with pus: skip the spot, and if it is spread over the whole area, do not treat today."
+    },
+    {
+      "title": "Personal portion",
+      "text": "With a clean tool, take from the pot a portion of [[sugar paste]] big enough for the whole treatment, and put it to one side on a disposable surface. Close what is left in the pot. If you move on to the back area, a new portion and new gloves.",
+      "why": "<b>Why a personal portion:</b> with sugar you work with your hands, and the paste touches the skin again and again. If it goes back into the pot, everything that was on the client's skin passes to the next client.",
+      "check": "There is a personal portion to one side, and the pot is closed.",
+      "stop": "The portion runs out halfway: take a new portion with a clean tool and new gloves. Do not go back into the pot with the gloves from the treatment."
+    },
+    {
+      "title": "Testing temperature and texture",
+      "text": "Sugar paste is worked warm, as the manufacturer says. Test first on the inside of your own wrist, then on a small spot on the client. Knead the paste between your fingers until it is pliable and does not run.",
+      "why": "<b>Why with sugar too:</b> paste that has been overheated can burn like wax. And paste that is too soft smears and does not grip the hair.",
+      "check": "The paste is warm, pliable and does not stick to the gloves.",
+      "stop": "Too hot on the wrist: wait for it to cool. Sticking to the gloves: add talc, or change to a firmer paste as the manufacturer says."
+    },
+    {
+      "title": "Applying and removing by hand",
+      "text": "Spread the paste with your thumb or fingers, several times over the same section, so that it gets in around the hairs. The direction of application and removal is as the manufacturer says: usually you apply against the [[direction of growth]] and remove with a fast, low movement in the direction of growth, while stretching the skin with your other hand. For the sides, the client bends one knee and lets it fall to the side. For the back area, the positions are as in a Brazilian (15.14). On the outer labia both knees are open and the client stretches the skin with her hand. Small sections, and only on skin that has hair, not on a [[mucous membrane]].",
+      "why": "<b>Why in the direction of growth:</b> the hair comes out in the direction it grows, so it breaks less. This is one of the reasons sugar suits sensitive skin and hair that tends to grow back into the skin.",
+      "check": "The hairs come out with the root, and the skin is not shiny.",
+      "stop": "The hairs break instead of coming out: check the texture and the direction. Shiny skin: stop on that area."
+    },
+    {
+      "title": "Checking together",
+      "text": "Finish single hairs with disinfected tweezers. Give the client a hand mirror and check together that the line is as agreed. Throw away the whole portion and change gloves before the soothing product.",
+      "why": "<b>Why check together:</b> the client sees the result before she gets dressed, and if something is missing you fix it straight away rather than in a complaint on the phone.",
+      "check": "The client has seen it and the line is as agreed."
+    },
+    {
+      "title": "Soothing and checking together",
+      "text": "Put on a cool compress if the area is hot, and apply a fragrance-free soothing product.",
+      "why": "<b>Why fragrance-free:</b> the follicles are open after removal. Fragrance and alcohol get into them and sting.",
+      "check": "The skin is clean, the redness is starting to settle, and the client has seen the result.",
+      "stop": "A spot that is shiny, moist or especially sore: this is [[skin lifting]]. Do not touch it again, cool it and cover it, and write it down."
+    }
+  ],
+  "after": {
+    "items": [
+      "24 hours with no sauna, swimming pool, sea, hot bath or exercise that makes you sweat",
+      "Cotton underwear and loose clothing, with no friction",
+      "No sex for 24 hours",
+      "Do not scratch or touch the area. Wash with lukewarm water only",
+      "Gentle exfoliation only after a few days, and then regularly against ingrown hairs",
+      "Redness and small bumps in the first few hours are a normal reaction"
+    ],
+    "why": "<b>Why:</b> the pubic area is warm, moist and under friction all the time, and the follicles are open after removal. That is the combination that causes [[folliculitis]], so the first 24 hours matter most."
+  },
+  "doctor": "Refer her to her GP, or NHS 111 (NHS 24 in Scotland) if it is urgent, if any of these appear: spreading redness, pus, heat, or a painful lump that is getting bigger (possible abscess). A blister after a burn. An itchy rash that spreads. Sores, blisters or lumps in the genital area that you saw before or after the treatment.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "When the hair has grown back to a length the paste can grip."
+      ],
+      [
+        "Records you must keep",
+        "At every treatment: the area, the type of paste, the temperature as the manufacturer says, how the skin reacted and what you recommended for home. The extent, how many applications the skin tolerated, and reactions."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> at the next treatment you will know what the skin tolerated and what irritated it. If there is a complaint, the records are what protect you."
+  },
+  "tip": "In the intimate area, split the portion in two right at the start: one for the front and one for the back, if needed. That way you do not go back into the pot halfway with gloves that have touched the skin.",
+  "glossary": [
+    [
+      "sugar paste",
+      "A mixture of sugar, water and lemon cooked into a paste. It grips hair and dead cells more than living skin, and is removed in the direction of growth."
+    ],
+    [
+      "colophony",
+      "A tree resin found in many types of wax. In some people it causes a contact allergy: itching, redness and a rash on the spot."
+    ],
+    [
+      "molluscum",
+      "Small skin-coloured bumps with a tiny dip in the middle, caused by a virus. They spread by touch, and wax or thread spreads them across the whole area."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "An oral medicine for severe acne. It dries and thins the skin all over the body, even where no change can be seen."
+    ],
+    [
+      "retinoids",
+      "Vitamin A ingredients that speed up skin renewal: retinol in cosmetics, and stronger prescription products. Skin using them is thinner, and wax can lift it."
+    ],
+    [
+      "mucous membrane",
+      "The moist, thin skin at the openings of the body, such as the inside of the lips or the opening of the vagina. There is no hair on it to treat, and wax never touches it."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ],
+    [
+      "capillaries",
+      "Very fine blood vessels that show through the skin as red or purple lines, on the face or legs."
+    ],
+    [
+      "PIH",
+      "A dark mark left after irritation, inflammation or injury to the skin. Common on darker skin and can last for months."
+    ],
+    [
+      "skin antiseptic",
+      "A product that removes bacteria from the surface of the skin before the treatment. Apply it and wait for it to dry completely before you start."
+    ],
+    [
+      "direction of growth",
+      "The direction the hairs lean as they come out of the skin. Check it before applying, because it decides which way you apply and which way you pull."
+    ],
+    [
+      "skin lifting",
+      "When the wax takes off a layer of the skin itself, not only hair. The skin is left pink, shiny and sensitive, and sometimes moist. On darker skin it can leave a mark."
+    ],
+    [
+      "folliculitis",
+      "Inflammation at the opening of the hair follicle. It looks like small spots, red or white-headed, around the hairs. It usually appears a day or two after hair removal."
+    ]
+  ],
+  "purpose": "To give a gentle Brazilian for sensitive skin, with full hygiene, without touching the mucous membrane.",
+  "sources": [
+    "A survey of pubic hair removal methods, including sugaring and waxing, and their complications (PMC6196448)",
+    "The book's hair removal research: sugar paste in a personal portion for each client, thrown away at the end, never returned to the pot [common practice, not confirmed in a source that was opened]",
+    "A professional guide to Brazilian waxing (background research only): gloves, trimming the hair, working from the outside in, positions and a final check",
+    "Ministry of Health uniform specification for item 1.4a (Israel, 2026): skin antisepsis before hair removal, single-use wax, sugar and strips, disinfecting waxing equipment, gloves",
+    "California Board of Barbering and Cosmetology waxing safety guidance: contraindications, no double dipping, gloves"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "30–45 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface"
+    ],
+    [
+      "Skin types",
+      "All, with care on darker skin"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "When the hair grows back"
+    ],
+    [
+      "Level",
+      "Experienced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Going back into the pot halfway with the same gloves",
+      "Take enough at the start, and if you need more, new gloves."
+    ],
+    [
+      "Large sections on the outer labia",
+      "Small sections, with the client stretching the skin."
+    ],
+    [
+      "Going over the same section again and again",
+      "As few applications as possible, as the manufacturer says. In the stricter column, the fewest."
+    ],
+    [
+      "Leaving sugar residue",
+      "Lukewarm water, so that it does not attract dirt and bacteria."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Sugar is gentler, and this portion is just for you. Let us agree together what we are removing.\""
+    ],
+    [
+      "During",
+      "\"Put two fingers here and pull towards your tummy. Now a breath.\""
+    ],
+    [
+      "After",
+      "\"No exercise, swimming pool or sex until tomorrow. Cotton underwear, and gentle exfoliation in a few days.\""
+    ]
+  ]
+}
