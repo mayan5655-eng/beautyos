@@ -44,3 +44,32 @@ All 12 are tagged `ok` in uk_scope.json, so they are translated only. No "UK pre
 - 3.3: added a UK note (acid module would count as a superficial peel, 18+ proposed).
 - Sources in 02-14, 03-07, 03-09 to 03-11 were genericised before the "(Israel)" rule was set: align them with TRANSLATION-GUIDE.md "Sources" in the review pass.
 - Unverified claims kept from source: warm compress instead of steam (3.7), never leave client alone with a steamer (3.6). Italian Decree 206/2015 (3.6).
+
+# UK reviewer notes: protocols 3.24, 3.25, 4.1–4.10
+
+Tags in uk_scope.json: 4.6 is `licence`; all the others are `ok`. Nothing here is `medical` or `not-for-therapists`, so nothing was left out.
+
+## UK adaptations made
+- 4.6 (licence): the `tip` now opens with a "UK prerequisites:" paragraph, in the same wording as 06-07. It covers the acid layer in treatments 3 and 4: superficial peel, practitioner licence and licensed premises, not in force, no start date, 18+ proposed, separate rules in Scotland, Wales and Northern Ireland, check before offering.
+- 4.1, 4.2, 4.7, 4.8, 4.9 (salicylic note): the `tip` opens with "UK note:". It says to use a cosmetic with no more than 2% salicylic acid whose UK safety report covers professional use, that a 20–30% BHA peel is not a compliant cosmetic, and to use a non-BHA product if in doubt. "(no more than 2%)" was also added to each salicylic gel cell in the adjustment tables, and to the home salicylic product in 4.1. Neither 4.3 nor 4.10 has the salicylic note in uk_scope.json. 4.10 recommends a home salicylic gel or toner, so I added "(a cosmetic with no more than 2%)" there to match the product_limits_caveat. Please confirm that addition.
+- 3.25: the "why" for high-level disinfection named the Israeli Ministry of Health specification. I changed it to "the hygiene specification this book follows (1.16)", as 03-09 does. The glossary entry now says "the hygiene specification" instead of naming the Ministry.
+- 4.7: "רופאת נשים או רופא משפחה" (a gynaecologist or family doctor) is now "her GP or a gynaecologist". I put the GP first because that is the usual UK route. Please confirm.
+- 4.3: the source named "an Israeli skincare company's" heat-free acne protocol. It is now "a heat-free acne protocol from a professional skincare company".
+- 4.1, 4.2: "under 18 with a parent's consent" is translated as in the source. There is no UK rule behind it, and it was not checked against UK guidance on treating minors.
+
+## Israeli or foreign sources kept
+- The Israeli Ministry of Health uniform specification is still listed under `sources` in 3.25, 4.1 and 4.10. I kept the name so the citation stays accurate, as 02-01 and 02-02 do. Consider replacing it with UK local-authority or HSE infection-control guidance.
+- American Academy of Dermatology is cited in 4.1, 4.2, 4.3, 4.5, 4.6, 4.7, 4.8 and 4.9. Consider adding the British Association of Dermatologists or the NHS.
+- French Society of Dermatology is cited in 4.4 ("a daily moisturiser helps the skin tolerate acne treatments").
+- DermNet (New Zealand) is cited throughout and was kept as is.
+
+## Terms or claims to check
+- 4.5 and 4.6: "six months after the last isotretinoin tablet" before exfoliation, waxing, dermaplaning, microdermabrasion and needles. This comes from the source and has no UK citation.
+- 4.4: "return two weeks after stopping a prescription retinoid" comes from the source and is not checked.
+- 4.4: the generic names "tretinoin, adapalene" are used. The Hebrew "אדפלן" was read as adapalene. Benzoyl peroxide and the topical antibiotic are generic.
+- 4.5 and 4.6: the glossary label is "isotretinoin (Roaccutane)", as in the existing files. Roaccutane may not be the brand name used in the UK now.
+- 4.3 and 4.7: "this book does not use acids in pregnancy" is the reason given for leaving out azelaic acid. It is a book rule, not a UK rule.
+- 4.10: "ultrasonic spatula" is optional and "following the manufacturer and your training". It is a device. It is not on the licence list, and uk_scope.json tags 4.10 `ok`.
+- 4.10: capillaries on the nose "do not reverse without laser treatment from a doctor" comes from the source.
+- New glossary labels added here: slanted tweezers, brow mapping, desincrustation (softening gel), papules, pustules, benzoyl peroxide, retinoid, comfort treatment, androgens, referral checklist, PCOS (polycystic ovary syndrome), acne mechanica, perioral dermatitis (lower case, where 02-12 has "Perioral dermatitis"), post-workout routine, sebaceous filaments, ultrasonic spatula. The labels already used elsewhere (effleurage, lymphoedema, lymph nodes, high-level disinfection, skin barrier, alginate, cysts, comedones, PIH (post-inflammatory hyperpigmentation), Fitzpatrick scale) are spelled the same way as in the other files.
+- 3.24: "בזמן המסכה" is "During the mask" in the tag and the glance. 3.25: "בסוף טיפול פנים" is "At the end of a facial".

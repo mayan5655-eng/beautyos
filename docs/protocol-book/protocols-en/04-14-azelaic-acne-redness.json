@@ -1,0 +1,276 @@
+{
+  "id": "04-14-azelaic-acne-redness",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.14",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Azelaic treatment: acne, redness and marks",
+  "subtitle": "Skin with spots, redness and the marks the spots have left, all at once. Cosmetic azelaic acid addresses all three, gently enough for sensitive skin too.",
+  "tags": [
+    "Depth: skin surface only",
+    "50 minutes",
+    "All skin types",
+    "Every 3–4 weeks"
+  ],
+  "purpose": "To calm spots and redness and brighten marks in the same treatment, without irritating sensitive skin.",
+  "glance": [
+    [
+      "Time",
+      "50 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All, including sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Intermediate"
+    ]
+  ],
+  "what": {
+    "text": "Cosmetic [[azelaic acid]] works in three ways: it calms inflammation, reduces blockages and acne bacteria, and slows pigment production, so dark marks fade gradually. In this treatment it comes as a cosmetic serum or mask, after a gentle cleanse and cooling. Its peel version is in chapter 6 (6.14, 6.15).",
+    "why": "<b>Why azelaic acid and not a strong acid:</b> on skin with both acne and redness, strong acids irritate. Azelaic acid is well tolerated and suits every skin tone."
+  },
+  "suits": [
+    "Mild spots together with redness on the cheeks",
+    "Red or brown marks left by spots",
+    "Sensitive skin with acne",
+    "Darker skin with acne and a tendency to marks",
+    "Pregnancy and breastfeeding, in the stricter column: no azelaic acid, niacinamide only"
+  ],
+  "contra": {
+    "items": [
+      "Deep lumps or scarring: refer to a dermatologist",
+      "Rosacea with spots (and no blackheads): work following 4.25",
+      "An active herpes sore, infection, open wound or sunburn: postpone",
+      "A previous reaction to azelaic acid: do not use it"
+    ],
+    "why": "<b>Why rosacea is separate:</b> rosacea bumps look like acne, but the skin reacts differently and does not tolerate extractions.",
+    "adapt": [
+      "Isotretinoin tablets for acne now or in the last six months: comfort treatment only, following 4.5",
+      "Prescription acne cream or gel: no extractions, and check there is no azelaic acid in the prescription already, so you do not double up",
+      "Darker skin and sensitive skin: the stricter column",
+      "Pregnancy and breastfeeding: the stricter column, with no azelaic acid. Use niacinamide instead of the serum and the mask, and niacinamide only at home too. This book does not use acids in pregnancy and breastfeeding"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group using the [[Fitzpatrick scale]] and what stands out most: redness, spots or marks. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Sensitive or very red skin, darker skin (Fitzpatrick IV–VI), pregnancy and breastfeeding, first treatment.",
+      "m": "Fitzpatrick I–III, spots and marks with no particular sensitivity.",
+      "r": "Oily, thick skin with blockages that has already had azelaic acid with no reaction."
+    },
+    "rows": [
+      [
+        "Patch test",
+        "Always, 24–48 hours before",
+        "At the first treatment",
+        "At the first treatment"
+      ],
+      [
+        "Warmth",
+        "None",
+        "Lukewarm towel",
+        "Lukewarm towel"
+      ],
+      [
+        "Exfoliation",
+        "None",
+        "Gentle enzyme",
+        "Enzyme"
+      ],
+      [
+        "Extractions",
+        "None",
+        "Ripe blockages only, not in a red area",
+        "Blockages only, up to 10 minutes"
+      ],
+      [
+        "Azelaic acid",
+        "Serum, a thin layer",
+        "Serum and mask",
+        "Serum and mask"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "3–4 weeks",
+        "3 weeks"
+      ]
+    ],
+    "why": "<b>Why no extractions in the stricter column:</b> on red, sensitive skin any squeezing increases the redness, and on darker skin it adds another mark ([[PIH]]) instead of reducing them."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "A patch test with the azelaic acid on the jawline. A week before: stop home exfoliation."
+      ],
+      [
+        "Before you start",
+        "The consultation form. Ask about pregnancy, acne medicines, and whether the redness gets worse with heat, alcohol or spicy food."
+      ]
+    ],
+    "why": "<b>Why ask about spicy food and heat:</b> redness that flares with them points to rosacea, and then the protocol is different."
+  },
+  "equipment": [
+    "Gentle fragrance-free cleanser",
+    "Gentle enzyme exfoliant",
+    "Cool compresses",
+    "Gloves, gauze, skin antiseptic",
+    "Serum and mask with cosmetic azelaic acid, as the manufacturer directs",
+    "Niacinamide serum, fragrance-free moisturiser, mineral sunscreen SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and mapping",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}, and you complete the {{form:skin-assessment}}. Mark in three colours: spots, redness, and marks left by spots.",
+      "why": "<b>Why three:</b> this way you know what you are treating in each area, and at the next treatment you see what has reduced.",
+      "check": "No lumps, no obvious rosacea.",
+      "stop": "Constant redness in the centre of the face with spots but no blockages: switch to 4.25."
+    },
+    {
+      "title": "Gentle cleansing",
+      "text": "A single or double cleanse as in the table, with fingertips and lukewarm water.",
+      "why": "<b>Why lukewarm:</b> hot water reddens skin that tends to redness.",
+      "check": "The skin is clean and no redder than at the start."
+    },
+    {
+      "title": "Enzyme exfoliant (not in the stricter column)",
+      "text": "A gentle enzyme for the manufacturer's shortest time, with no warmth on top.",
+      "why": "<b>Why no warmth:</b> heat increases the enzyme's action, but also the redness.",
+      "check": "No new redness.",
+      "stop": "Burning: remove at once."
+    },
+    {
+      "title": "Selective extractions",
+      "text": "A lukewarm towel over the blockages as in the table, then extractions: only ripe blockages and only in areas that are not red. Then antiseptic.",
+      "why": "<b>Why only outside the red areas:</b> there the skin is already irritated, and any squeezing will increase the redness.",
+      "check": "The blockages came out with light pressure.",
+      "stop": "Blood, pain or spreading redness: stop."
+    },
+    {
+      "title": "Cooling",
+      "text": "Cool compresses over the whole face, several rounds.",
+      "why": "<b>Why now:</b> you bring the redness down before the active ingredient, so it is better tolerated.",
+      "check": "The skin is calm."
+    },
+    {
+      "title": "Azelaic acid",
+      "text": "A thin layer of azelaic serum, and in the standard and less strict columns also a mask with azelaic acid for the manufacturer's time. A slight tingle at first is expected.",
+      "why": "<b>Why the tingle is fine:</b> azelaic acid sometimes gives a slight tingle in the first few minutes that passes. Burning that gets stronger is a sign to stop.",
+      "check": "The tingle goes down within minutes.",
+      "stop": "Burning that gets stronger, redness or itching: remove with cool water. In pregnancy and breastfeeding, skip this step and apply niacinamide."
+    },
+    {
+      "title": "Finish and guidance",
+      "text": "Niacinamide, fragrance-free moisturiser and mineral sunscreen. At home: cosmetic azelaic acid in the evening, moisture, and sunscreen every day.",
+      "why": "<b>Why sunscreen whatever happens:</b> sun darkens the marks and increases redness. Without protection, the azelaic acid works for nothing.",
+      "check": "She knows that improvement in the marks takes weeks to months."
+    }
+  ],
+  "after": {
+    "items": [
+      "A slight tingle from the azelaic acid at home in the first week is expected. Strong burning: stop and let you know",
+      "No sauna, hot water or spicy food on the day of the treatment",
+      "Do not squeeze",
+      "Sunscreen every morning, in winter too",
+      "Do not add more active ingredients without asking"
+    ],
+    "why": "<b>Why not add more:</b> on skin that is both red and acne-prone, more active ingredients almost always make things worse."
+  },
+  "doctor": "Refer to a dermatologist when there are deep lumps ([[cysts]]), scarring, constant redness in the centre of the face that does not improve, thickening of the nose, or red, burning eyes. A mark that changes in colour, shape or size: refer for a check.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 3–4 weeks, 4–6 treatments. The marks fade slowly, over months."
+      ],
+      [
+        "Records you must keep",
+        "The map with the three kinds of marking, the patch test, what was applied and for how long, and the reaction. A photo in the same lighting only with written consent."
+      ]
+    ],
+    "why": "<b>Why a photo:</b> marks fade slowly, and without a photo the client does not see the change."
+  },
+  "tip": "Azelaic acid works slowly but safely. Tell the client in advance that any change in the marks shows slowly, over months, and that meanwhile the first sign of improvement is fewer new spots.",
+  "glossary": [
+    [
+      "azelaic acid",
+      "A gentle acid that calms inflammation, reduces blockages and acne bacteria, and brightens marks. Suits sensitive skin. Not used in pregnancy and breastfeeding."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A brown mark left after a spot or irritation."
+    ],
+    [
+      "cysts",
+      "Painful, deep lumps in severe acne. They are for a dermatologist to treat."
+    ]
+  ],
+  "mistakes": [
+    [
+      "Steam on red skin",
+      "No heat. Cool compresses."
+    ],
+    [
+      "Extractions in the red area",
+      "Only outside the red, and none at all in the stricter column."
+    ],
+    [
+      "Confusing rosacea with acne",
+      "No blackheads and constant redness: 4.25."
+    ],
+    [
+      "Scaring the client over a slight tingle",
+      "Explain in advance that a slight tingle that passes is expected."
+    ],
+    [
+      "Promising the marks will disappear quickly",
+      "Talk in months."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"The product I am using today calms the spots and the redness, and helps the marks fade gradually. It is gentle and works slowly.\""
+    ],
+    [
+      "During",
+      "\"You will feel a little tingle at first, and it passes. If it gets stronger, tell me.\""
+    ],
+    [
+      "After",
+      "\"At home, azelaic acid in the evening and sunscreen in the morning. We will look at the marks together in two months, in a photo.\""
+    ]
+  ],
+  "sources": [
+    "Professional reviews of azelaic acid in acne, redness and pigmentation",
+    "DermNet: acne and post-inflammatory marks",
+    "Training manuals from professional skincare companies: azelaic acid treatments (background research, no wording copied)"
+  ],
+  "reviewed": null
+}

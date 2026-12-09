@@ -1,0 +1,278 @@
+{
+  "id": "04-05-isotretinoin-comfort",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.5",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Comfort treatment during isotretinoin (acne tablets)",
+  "subtitle": "The client is taking isotretinoin tablets for acne. The skin is thin, dry and injures easily. No exfoliation, no waxing, no extractions and no devices. Only moisture, lips and calming.",
+  "tags": [
+    "Depth: skin surface only",
+    "40 minutes",
+    "Skin on isotretinoin",
+    "Every 4 weeks"
+  ],
+  "purpose": "To ease the dryness and cracking the medicine causes, without injuring skin that heals slowly.",
+  "glance": [
+    [
+      "Time",
+      "40 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All, including sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No. The medicine must not be taken in pregnancy"
+    ],
+    [
+      "Frequency",
+      "Every 4 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "what": {
+    "text": "[[isotretinoin]] is a prescription tablet for severe acne. It greatly shrinks the oil glands, so the skin, lips and eyes become dry. The skin becomes thin, injures easily and heals slowly. During the treatment and for six months after it, you give only a [[comfort treatment]]: gentle cleansing, moisture, replacing lipids, a calming mask and care for the lips.",
+    "why": "<b>Why no exfoliation at all:</b> any injury to skin on this medicine heals slowly and can leave a scar or a mark. Waxing can tear off the skin itself. What is safe is whatever puts moisture back and does not remove a layer."
+  },
+  "suits": [
+    "A client currently taking isotretinoin tablets",
+    "A client who finished the tablets less than six months ago",
+    "Cracked lips, peeling and tight skin",
+    "Every skin tone"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: not relevant to this protocol. The medicine must not be taken in pregnancy, so a pregnant client is no longer taking it. Offer a gentle classic facial (3.1)",
+      "Open wounds, bleeding cracks or suspected infection (pus, local heat): do not treat the area, and refer to a doctor",
+      "A new rash, skin peeling in large sheets, or red and painful eyes: send her to the doctor who prescribed it",
+      "An active herpes sore: postpone"
+    ],
+    "why": "<b>Why:</b> effects like these are part of managing the medicine, and the doctor who prescribed it needs to see them. A beauty treatment on an injured area raises the risk of infection.",
+    "adapt": [
+      "Not allowed while on the medicine and for six months after it: exfoliation of any kind, gommage, extractions, facial waxing, threading, blade shaving of the face (dermaplaning), mechanical resurfacing (microdermabrasion), needles and devices",
+      "Contact lenses and dry eyes: do not work close to the eyes, and no fragranced products",
+      "Darker skin: stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "Here every column is very gentle, and the difference is in how much touch and how long. Decide using the [[Fitzpatrick scale]] and how injured the skin is. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Cracks, heavy peeling, darker skin (Fitzpatrick IV–VI), the first months on the medicine.",
+      "m": "Moderate dryness with no cracks.",
+      "r": "Finished the tablets a few months ago, slight dryness."
+    },
+    "rows": [
+      [
+        "Cleansing",
+        "Cleansing milk, one cleanse, cool water",
+        "Cleansing milk or oil, one cleanse",
+        "Cleansing milk or oil, one cleanse"
+      ],
+      [
+        "Exfoliation of any kind",
+        "Not allowed",
+        "Not allowed",
+        "Not allowed"
+      ],
+      [
+        "Extractions",
+        "Not allowed",
+        "Not allowed",
+        "Not allowed"
+      ],
+      [
+        "Facial waxing or threading",
+        "Not allowed",
+        "Not allowed",
+        "Not allowed until six months after the last tablet"
+      ],
+      [
+        "Touch",
+        "Resting the hands and effleurage",
+        "A short, light massage with oil or cream",
+        "Light massage"
+      ],
+      [
+        "Mask",
+        "Alginate or a calming cream",
+        "A rich cream mask",
+        "A rich cream mask"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "4 weeks",
+        "3–4 weeks"
+      ]
+    ],
+    "why": "<b>Why waxing is not allowed even in the less strict column:</b> on skin taking this medicine, wax can lift the layer of skin together with the hair and leave a wound, a scar or a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask when she started the tablets, and if she has finished, when she took the last one. Write down the date."
+      ],
+      [
+        "Before you start",
+        "Consultation form. Ask about cracks, nosebleeds, dry eyes and any recent waxing."
+      ]
+    ],
+    "why": "<b>Why the date:</b> six months after the last tablet is the point from which she starts returning to normal treatments, following 4.6."
+  },
+  "equipment": [
+    "A fragrance-free cleansing milk or cleansing oil",
+    "Soft pads, small lukewarm towels",
+    "Thermal water",
+    "A serum with ceramides and hyaluronic acid",
+    "A rich cream mask, or a powder mask you mix with water that sets into soft rubber (alginate)",
+    "A rich lip balm, a rich fragrance-free moisturiser, a mineral sunscreen SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "{{form:general}}, {{form:treatment-consent}} and {{form:skin-assessment}}. Write down the date she started the tablets and the planned end date. Check for cracks, bleeding areas and the eyes.",
+      "why": "<b>Why check the eyes:</b> the medicine dries the eyes. A red, painful eye needs a doctor, and in the treatment you do not go near it.",
+      "check": "No open wound, no infection, no new rash.",
+      "stop": "A bleeding crack, pus or a rash: do not treat the area, and send her to the doctor who prescribed it."
+    },
+    {
+      "title": "One gentle cleanse",
+      "text": "Cleansing milk or oil with the fingertips, without rubbing, removed with a soft pad and cool or lukewarm water.",
+      "why": "<b>Why oil:</b> it cleanses without removing the few lipids left in the skin.",
+      "check": "The skin is clean, with no stinging.",
+      "stop": "Stinging: cool water, and stop cleansing."
+    },
+    {
+      "title": "Moisture in layers",
+      "text": "Thermal water, then a serum with ceramides and hyaluronic acid, pressed in with the palm rather than glided.",
+      "why": "<b>Why press:</b> gliding pulls thin, dry skin. Pressing works the product in with no friction.",
+      "check": "The skin looks less tight.",
+      "stop": "Tingling: switch to cream only."
+    },
+    {
+      "title": "Calming touch",
+      "text": "Following the table: resting the hands and effleurage, or a short, light massage with a rich cream. Not on cracks.",
+      "why": "<b>Why touch at all:</b> the client is going through months of uncomfortable skin. Touch is part of the treatment, as long as it does not pull the skin.",
+      "check": "The skin does not redden from the touch.",
+      "stop": "Redness appears: stop and keep only to resting the hands."
+    },
+    {
+      "title": "Mask and lips",
+      "text": "A rich cream mask or alginate on the face. On the lips, a thick layer of balm, with a damp pad over it for a few minutes.",
+      "why": "<b>Why the lips:</b> this is the most common and most troublesome effect of the medicine. A sealing layer softens the cracks.",
+      "check": "The lips are softer when you remove it.",
+      "stop": "Itching or tingling: remove."
+    },
+    {
+      "title": "Finish and home routine",
+      "text": "A rich moisturiser and a mineral sunscreen. Give her a routine: gentle cleansing, a rich cream twice a day, lip balm every few hours, sunscreen every morning. Remind her what is not allowed until six months after the last tablet.",
+      "why": "<b>Why sunscreen:</b> skin on this medicine burns faster in the sun.",
+      "check": "She knows what is not allowed outside the salon too: waxing, home exfoliation, devices."
+    }
+  ],
+  "after": {
+    "items": [
+      "Lip balm every few hours",
+      "A rich moisturiser twice a day",
+      "No waxing, home exfoliation, scrubbing or devices until six months after the last tablet",
+      "Sunscreen every morning, and a hat in the sun",
+      "Painful eyes, nosebleeds or a rash: contact the doctor who prescribed it"
+    ],
+    "why": "<b>Why six months:</b> the skin stays thin and vulnerable even after the tablets stop, and it takes time to recover."
+  },
+  "doctor": "Send her to the doctor who prescribed the medicine when there is a rash, bleeding cracks, red and painful eyes, or any new effect. Suspected infection (pus, local heat, pain that is getting worse): refer to a doctor. This is a comfort treatment only, and it does not treat the acne itself.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 4 weeks throughout the medicine. Six months after the last tablet, return gradually following 4.6."
+      ],
+      [
+        "Records you must keep",
+        "The start date and the date of the last tablet, what you applied, how the skin reacted. Any question about waxing or exfoliation: write down what you answered."
+      ]
+    ],
+    "why": "<b>Why record that you said no:</b> if she has waxing somewhere else and is injured, there is a record that you explained it to her."
+  },
+  "tip": "Give her a small sheet with a \"not until\" list: what is not allowed, and until exactly when. Clients on this medicine sometimes go for a brow wax without thinking. A sheet on the fridge saves an injury.",
+  "glossary": [
+    [
+      "isotretinoin (Roaccutane)",
+      "A prescription tablet for severe acne. It shrinks the oil glands and makes the skin very dry. It must not be taken in pregnancy."
+    ],
+    [
+      "comfort treatment",
+      "A treatment that aims to ease the skin rather than change it: gentle cleansing, moisture and calming, with no exfoliation at all."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after an injury to the skin or irritation."
+    ],
+    [
+      "alginate",
+      "A powder mask you mix with water. It sets on the face into a layer of soft rubber, and comes off in one piece."
+    ]
+  ],
+  "mistakes": [
+    [
+      "Waxing the brows because it is only a small area",
+      "A small area injures too. Not allowed until six months after the last tablet."
+    ],
+    [
+      "Peeling off the flakes",
+      "Soften them with cream and leave them."
+    ],
+    [
+      "Wiping with strong gliding strokes",
+      "Press with the palm, no pulling."
+    ],
+    [
+      "Promising the skin will be smooth",
+      "The aim is comfort, not a result."
+    ],
+    [
+      "Forgetting to record the date of the last tablet",
+      "Record it at every treatment."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"While you are on the tablets your skin is thin and injures quickly. Today we will only put moisture back and calm it. No exfoliation and no pressing.\""
+    ],
+    [
+      "During",
+      "\"I have put a thick balm on your lips, feel how it softens them.\""
+    ],
+    [
+      "After",
+      "\"Until six months after the last tablet, no waxing, no exfoliation and no devices, not even on your brows. After that we will slowly go back to your usual treatments.\""
+    ]
+  ],
+  "sources": [
+    "American Academy of Dermatology (AAD): isotretinoin, microdermabrasion and waxing",
+    "Professional guidance on treatments during and after isotretinoin (medical review)",
+    "Training guides from professional skincare companies: contraindications to exfoliation and dermaplaning (background research, no wording copied)"
+  ],
+  "reviewed": null
+}

@@ -1,0 +1,285 @@
+{
+  "id": "04-07-hormonal-jawline-acne",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.7",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Hormonal acne on the chin and jawline",
+  "subtitle": "An adult woman with spots that keep coming back on the chin and jaw, often before her period. Treat gently, and go through a short list of signs together that call for a medical check.",
+  "tags": [
+    "Depth: skin surface only",
+    "50 minutes",
+    "Adult woman",
+    "Every 4 weeks"
+  ],
+  "purpose": "To calm the spots on the jaw, prevent marks, and recognise in time a client who needs a hormonal check.",
+  "glance": [
+    [
+      "Time",
+      "50 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All, not very sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Every 4 weeks"
+    ],
+    [
+      "Level",
+      "Intermediate"
+    ]
+  ],
+  "what": {
+    "text": "In adult women, acne often sits in the lower part of the face: the chin, the jawline, the neck. The spots are deeper, painful, and flare with the menstrual cycle. The cause is linked to [[androgens]], hormones that increase oil production. In the treatment: gentle cleansing, extracting blockages only, calming ingredients, and a [[referral checklist]].",
+    "why": "<b>Why a referral checklist:</b> sometimes acne is a sign of a hormonal problem that needs investigating, such as [[PCOS]]. The beauty therapist is often the first person who sees the client every month, so she is in a position to notice."
+  },
+  "suits": [
+    "A woman over 25 with spots on the chin and jaw",
+    "Spots that flare before her period or after changing the contraceptive pill",
+    "Combination skin: normal or dry cheeks, an oily chin",
+    "A client who has already been checked and is receiving medical treatment, and wants support"
+  ],
+  "contra": {
+    "items": [
+      "Deep, painful lumps or scars: do not squeeze, and refer to a dermatologist",
+      "Isotretinoin tablets for acne now or in the last six months: comfort treatment only, following 4.5",
+      "An active herpes sore, infection or an open wound: postpone",
+      "Fresh sunburn: postpone"
+    ],
+    "why": "<b>Why:</b> spots on the jaw are deeper than teenage spots. Squeezing them leaves scars and marks more easily.",
+    "adapt": [
+      "A prescription acne cream or gel (a retinoid, benzoyl peroxide): no exfoliation and no extractions, follow 4.4 only",
+      "A hormonal medicine or the contraceptive pill: she carries on as usual, and you follow this protocol",
+      "Darker skin (Fitzpatrick IV–VI): stricter column",
+      "Pregnancy and breastfeeding: allowed in the stricter column, with no salicylic acid, no azelaic acid and no devices. To finish and at home, niacinamide only"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group using the [[Fitzpatrick scale]], how deep the spots are and the tendency to mark. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), old marks on the jaw, deep spots, pregnancy and breastfeeding.",
+      "m": "Fitzpatrick I–III, few and superficial spots.",
+      "r": "Thick, oily skin on the chin with many blockages and little inflammation."
+    },
+    "rows": [
+      [
+        "Heat",
+        "No steam, a lukewarm towel only on areas with no spots",
+        "A lukewarm towel",
+        "Short steam from a distance, not on the spots"
+      ],
+      [
+        "Exfoliation",
+        "Enzyme only",
+        "Enzyme, or a cosmetic salicylic gel (no more than 2%) on blockages",
+        "A cosmetic salicylic gel (no more than 2%) on blockages"
+      ],
+      [
+        "Extractions",
+        "Blackheads only, up to 5 minutes",
+        "Blockages only, up to 10 minutes",
+        "Blockages only, up to 10 minutes"
+      ],
+      [
+        "A red or deep spot",
+        "Do not touch",
+        "Do not touch",
+        "Do not touch"
+      ],
+      [
+        "Mask on the jaw",
+        "Calming",
+        "Calming, sulphur on the spots only",
+        "Clay on the blockages, sulphur on the spots only"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "4 weeks",
+        "3–4 weeks"
+      ]
+    ],
+    "why": "<b>Why you do not touch a deep spot in any column:</b> the inflammation in it sits under the skin. Pressing spreads it and leaves a scar or a mark ([[PIH]]) that remains after the spot itself has gone."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "If possible, book after her period and not in the week before it."
+      ],
+      [
+        "Before you start",
+        "Consultation form. Ask about the contraceptive pill, pregnancy, medication, and when in the month the spots get worse."
+      ]
+    ],
+    "why": "<b>Why after her period:</b> in the week before a period the skin is more inflamed and sensitive, and it is easier to make it worse."
+  },
+  "equipment": [
+    "A gentle gel cleanser",
+    "Enzyme exfoliant, softening gel",
+    "Gloves, gauze, skin antiseptic",
+    "A calming mask, a sulphur mask for spot use, a clay mask",
+    "Azelaic acid or niacinamide serum",
+    "A light moisturiser, sunscreen SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and referral checklist",
+      "text": "{{form:general}}, {{form:treatment-consent}} and {{form:skin-assessment}}. Ask quietly: irregular periods, excess hair on the chin or body, hair loss from the scalp, weight gain with no explanation, acne that appeared suddenly after the age of 25.",
+      "why": "<b>Why ask:</b> a combination of several of these signs can point to a hormonal problem. That is for a doctor to investigate, not something beauty treatment solves.",
+      "check": "You have gone through the list with her and written down the answers.",
+      "stop": "Two or more of the signs are present: treat as usual, and recommend a check with her GP or a gynaecologist."
+    },
+    {
+      "title": "Cleansing and mapping",
+      "text": "A gentle double cleanse. Mark on the face map: blockages, superficial spots and deep spots.",
+      "why": "<b>Why three groups:</b> blockages you extract, superficial spots you calm, deep spots you do not touch.",
+      "check": "The map is clear.",
+      "stop": "Many deep lumps: no extractions, and refer to a dermatologist."
+    },
+    {
+      "title": "Gentle exfoliation",
+      "text": "Enzyme over the whole face, or a cosmetic salicylic gel on the blockages only, following the table. In pregnancy and breastfeeding: enzyme only, after a conversation, with no salicylic gel.",
+      "why": "<b>Why gentle:</b> adult skin with acne is often also sensitive or dry on the cheeks. A strong exfoliation dries the cheeks and does not help the jaw.",
+      "check": "No new redness.",
+      "stop": "Stinging: remove at once."
+    },
+    {
+      "title": "Extracting blockages only",
+      "text": "Softening and heat following the table. Extractions with gauze on blockages only, up to 2 attempts. Leave the red spots alone.",
+      "why": "<b>Why blockages only:</b> a blockage that stays is next month's spot. A red spot that is squeezed is the mark of the next six months.",
+      "check": "The blockages come out easily.",
+      "stop": "Blood or pain: leave it."
+    },
+    {
+      "title": "Antiseptic and cooling",
+      "text": "A gentle skin antiseptic, and a cool compress on the jaw and chin.",
+      "why": "<b>Why cold:</b> it reduces swelling and pain in the deep spots.",
+      "check": "The spots are less red.",
+      "stop": "A bleeding point: press with gauze and record it."
+    },
+    {
+      "title": "Masks by zone",
+      "text": "Sulphur on the spots only, for the short time the manufacturer sets. A calming mask on the cheeks. In the less strict column: clay on the blockages on the chin.",
+      "why": "<b>Why by zone:</b> the cheeks of an adult woman do not need drying. Only the jaw does.",
+      "check": "The sulphur is on the lesions only.",
+      "stop": "Strong tingling: remove."
+    },
+    {
+      "title": "Finish and home routine",
+      "text": "Azelaic or niacinamide serum, a light moisturiser and sunscreen. Routine: gentle cleansing, azelaic acid or niacinamide, moisturiser, sunscreen. In pregnancy and breastfeeding: niacinamide only, both in the salon and at home. Explain that this acne responds slowly, over months.",
+      "why": "<b>Why azelaic acid:</b> it calms inflammation, helps with blockages and fades marks, and sensitive skin tolerates it too. In pregnancy and breastfeeding choose niacinamide, because this book does not use acids in pregnancy.",
+      "check": "She knows what to apply, and if needed, who to see for a check."
+    }
+  ],
+  "after": {
+    "items": [
+      "Do not squeeze, especially not the deep spots",
+      "Keep your hand off your chin: the phone, sitting with a hand on the face",
+      "Clean the phone screen and change the pillowcase twice a week",
+      "A cold compress on a painful spot",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why:</b> touch and friction on the chin add inflammation to acne that is already sensitive to hormones."
+  },
+  "doctor": "Recommend a check with her GP or a gynaecologist when there is sudden acne in adulthood together with irregular periods, excess hair, hair loss or a change in weight. Refer to a dermatologist when there are deep lumps ([[cysts]]), scars, or acne that has not improved after several months of the right routine.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 4 weeks, at the same point in her cycle if possible, so you can compare."
+      ],
+      [
+        "Records you must keep",
+        "The map, the number of deep spots, the point in her cycle, the answers to the referral checklist and what you recommended."
+      ]
+    ],
+    "why": "<b>Why the point in her cycle:</b> spots before a period and none after it is a normal picture. Comparing at the same point shows real improvement."
+  },
+  "tip": "UK note: any salicylic acid (BHA) product you use here should be a cosmetic with no more than 2% salicylic acid, and its UK safety report should cover professional use. A 20–30% BHA peel is not a compliant cosmetic, so it has no place in this facial. If in doubt, use a non-BHA product. Ask her what she does when she has a spot on her chin. The answer is almost always \"I touch it\". Give her clear spot patches (hydrocolloid patches) for home: they cover the spot and keep her hand off it.",
+  "glossary": [
+    [
+      "androgens",
+      "Hormones that women have too, which increase oil production in the skin."
+    ],
+    [
+      "referral checklist",
+      "A few fixed questions that pick out a client who needs a medical check: periods, hair, weight, sudden acne."
+    ],
+    [
+      "PCOS (polycystic ovary syndrome)",
+      "A hormonal condition that can cause acne, excess hair and irregular periods. A doctor diagnoses it."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after a spot. Common on the jaw and on darker skin."
+    ],
+    [
+      "cysts",
+      "Deep, painful lumps in severe acne. They are for a dermatologist to treat."
+    ]
+  ],
+  "mistakes": [
+    [
+      "Treating the whole face like oily skin",
+      "Only the jaw is oily. The cheeks need moisture."
+    ],
+    [
+      "Pressing on a deep spot on the jaw",
+      "Do not touch it. Cooling and sulphur on the spot only."
+    ],
+    [
+      "Diagnosing PCOS",
+      "Ask and refer for a check. You do not make a diagnosis."
+    ],
+    [
+      "Promising the acne will go away",
+      "Explain that hormonal acne responds slowly and sometimes needs medical treatment."
+    ],
+    [
+      "Skipping the questions because they are awkward",
+      "Ask quietly and in private, as part of the assessment."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Acne on the jaw in women is often linked to hormones. I will ask you a few questions, so we know whether it is worth having it checked by a doctor.\""
+    ],
+    [
+      "During",
+      "\"I am not pressing on the deep spots. I am cooling them and putting something on just the spots.\""
+    ],
+    [
+      "After",
+      "\"What you said about your periods is worth checking with your GP or a gynaecologist. In the meantime, hands away from your chin and azelaic acid every evening.\""
+    ]
+  ],
+  "sources": [
+    "DermNet: acne, hormonal factors and when to investigate",
+    "American Academy of Dermatology (AAD): home care for acne",
+    "Training guides from professional skincare companies: azelaic acid for adult acne (background research, no wording copied)"
+  ],
+  "reviewed": null
+}

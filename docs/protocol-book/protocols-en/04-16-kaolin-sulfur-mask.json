@@ -1,0 +1,286 @@
+{
+  "id": "04-16-kaolin-sulfur-mask",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.16",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Kaolin and sulphur mask for active acne",
+  "subtitle": "A moderate number of active spots. A short layer of gentle acid, then a kaolin and sulphur mask for a short time, and finally a long calming mask. No extractions on the same day.",
+  "tags": [
+    "Depth: skin surface only",
+    "60 minutes",
+    "Oily and combination skin",
+    "Course: every 2–3 weeks"
+  ],
+  "purpose": "To dry out active spots and reduce bacteria, then calm the skin so it does not become dry and irritated.",
+  "glance": [
+    [
+      "Time",
+      "60 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Oily and combination, not sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, no sulphur"
+    ],
+    [
+      "Frequency",
+      "Every 2–3 weeks"
+    ],
+    [
+      "Level",
+      "Intermediate"
+    ]
+  ],
+  "what": {
+    "text": "Used on spots, [[sulphur]] dries them out, reduces bacteria and lightly exfoliates the skin surface. Alongside it, [[kaolin]] is a gentle clay that absorbs oil. Together they suit active acne. Before the mask you apply a short layer of gentle acid to prepare the way, and after the mask comes a long calming mask that gives moisture back.",
+    "why": "<b>Why this order:</b> the acid removes dead cells, the sulphur works better on skin that is clear of them, and the calming mask at the end balances the drying. Without the last step, the skin comes out tight and irritated."
+  },
+  "suits": [
+    "A mild to moderate number of active spots",
+    "Oily skin with spots and blockages",
+    "A client who wants a short course before an important period",
+    "A follow-on from 4.2 when the spots are not going down"
+  ],
+  "contra": {
+    "items": [
+      "Deep lumps or scarring: refer to a dermatologist. Spot treatment only, following 4.17",
+      "Allergy to sulphur: do not use it",
+      "Isotretinoin tablets for acne now or in the last six months, or a prescription acne cream or gel: no",
+      "An active herpes sore, open wound, infection or sunburn: postpone",
+      "Very sensitive skin or rosacea: not suitable"
+    ],
+    "why": "<b>Why sensitive skin:</b> sulphur and acid together are drying. On sensitive skin this ends in burning and redness that lingers.",
+    "adapt": [
+      "Pregnancy and breastfeeding: only after a conversation, in the stricter column. No sulphur, no acid step and no salicylic acid. An enzyme exfoliant instead of the acid, and a kaolin or clay mask without sulphur instead of the sulphur mask. If without the sulphur there is not enough left for a treatment, offer a gentle classic facial (3.1) instead",
+      "Darker skin (Fitzpatrick IV–VI): the stricter column",
+      "Facial waxing: not in the week before or the week after"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group using the [[Fitzpatrick scale]], the number of spots and how dry the skin is. The first treatment is always in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), first treatment, combination skin with dry cheeks, pregnancy and breastfeeding.",
+      "m": "Fitzpatrick I–III, oily skin, has already had one treatment with no reaction.",
+      "r": "Very oily, thick skin that has had several treatments with no reaction."
+    },
+    "rows": [
+      [
+        "Patch test",
+        "Always, 24–48 hours before",
+        "At the first treatment",
+        "At the first treatment"
+      ],
+      [
+        "Stopping retinol beforehand",
+        "7 days",
+        "5 days",
+        "3–5 days"
+      ],
+      [
+        "Preparatory layer",
+        "Enzyme, or mandelic acid at the lowest strength and the shortest time. In pregnancy and breastfeeding: enzyme only, after a conversation",
+        "Gentle acid as the manufacturer directs, the shortest time",
+        "Gentle acid as the manufacturer directs"
+      ],
+      [
+        "Sulphur mask",
+        "On the spots only, a short time. In pregnancy and breastfeeding: no sulphur, only a kaolin or clay mask without sulphur, after a conversation",
+        "On the areas with spots",
+        "On the areas with spots, up to the manufacturer's maximum time"
+      ],
+      [
+        "Calming mask",
+        "Long, as the manufacturer directs",
+        "As the manufacturer directs",
+        "As the manufacturer directs"
+      ],
+      [
+        "Extractions",
+        "Not on the same day",
+        "Not on the same day",
+        "Not on the same day"
+      ],
+      [
+        "Interval",
+        "3 weeks",
+        "2–3 weeks",
+        "2 weeks"
+      ]
+    ],
+    "why": "<b>Why no extractions on the same day:</b> after acid and sulphur the skin is sensitive. Squeezing it greatly increases the risk of a mark ([[PIH]]). Extractions are done in a separate treatment."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "A patch test with the acid and the mask on the jawline. Stop retinol and home exfoliation as in the table."
+      ],
+      [
+        "Before you start",
+        "The consultation form. Ask about pregnancy, breastfeeding, allergies, acne medicines and waxing. In pregnancy and breastfeeding, have a kaolin or clay mask without sulphur ready."
+      ]
+    ],
+    "why": "<b>Why test both:</b> if there is a reaction, you need to know whether it is the acid or the sulphur."
+  },
+  "equipment": [
+    "Gentle cleanser, degreasing product for before the acid",
+    "Petroleum jelly for the corners of the eyes, the nostrils and the lips",
+    "Gentle acid (mandelic or lactic at a cosmetic strength) or an enzyme exfoliant, and neutraliser as the manufacturer directs",
+    "Kaolin and sulphur mask, brush, hand fan",
+    "For pregnancy and breastfeeding: a kaolin or clay mask without sulphur",
+    "Calming mask: gel, a soaked sheet mask, or a powder mask mixed with water that sets into soft rubber (alginate)",
+    "Light moisturiser, mineral sunscreen SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, forms and patch test",
+      "text": "The client fills in the {{form:general}}, signs the {{form:treatment-consent}}, and fills in the {{form:peel}}, and you complete the {{form:skin-assessment}}. Check the patch test and mark the spots.",
+      "why": "<b>Why:</b> the treatment includes two active ingredients. The test and the mapping decide how much and where.",
+      "check": "The test is quiet, no lumps.",
+      "stop": "A reaction at the test or deep lumps: do not do the treatment."
+    },
+    {
+      "title": "Cleansing and preparation",
+      "text": "A gentle cleanse, degreasing, petroleum jelly on the corners of the eyes, the nostrils and the lips. Give the client a fan to hold.",
+      "why": "<b>Why petroleum jelly:</b> the acid collects in these creases and stings more there than anywhere else.",
+      "check": "The skin is dry and clean, and the sensitive areas are protected."
+    },
+    {
+      "title": "Preparatory layer",
+      "text": "Gentle acid or enzyme as in the table, in one thin layer, for the manufacturer's shortest time. Neutralise or remove as the manufacturer directs, and dry.",
+      "why": "<b>Why short:</b> this layer only prepares the skin for the mask. There is no aim of redness.",
+      "check": "Light pink at most.",
+      "stop": "Strong burning, uneven redness, or a spot where the skin turns white (frosting): remove at once with cold water."
+    },
+    {
+      "title": "Kaolin and sulphur mask",
+      "text": "On dry skin, the mask as in the table. In pregnancy and breastfeeding: a kaolin or clay mask without sulphur. Time it by the clock, not by feel. Remove with damp gauze and lukewarm water.",
+      "why": "<b>Why by the clock:</b> sulphur keeps drying as long as it is on the skin. Past its time it starts to irritate.",
+      "check": "The mask stayed within the edges you marked.",
+      "stop": "Burning or itching: remove at once."
+    },
+    {
+      "title": "Calming mask",
+      "text": "A calming mask over the whole face for the manufacturer's time. Meanwhile you can massage the hands or shoulders.",
+      "why": "<b>Why long:</b> it gives back moisture and brings down the redness from the two previous steps. This is the step that lets the skin tolerate the treatment.",
+      "check": "The redness is going down.",
+      "stop": "Redness that does not go down: record it, and use the stricter column next time."
+    },
+    {
+      "title": "Finish and guidance",
+      "text": "Light moisturiser and mineral sunscreen. Explain: slight dryness and peeling for a day or two, do not peel it off, and no active ingredients at home for 5–7 days.",
+      "why": "<b>Why no active ingredients:</b> the skin has had two exfoliating ingredients. One more at home will cause burning.",
+      "check": "She knows what to expect and when to go back to her routine."
+    }
+  ],
+  "after": {
+    "items": [
+      "Slight dryness and peeling for a day or two. Do not peel it off by hand",
+      "No retinol, acids or home exfoliation for 5–7 days",
+      "No sauna, heat or sweaty exercise for 48 hours",
+      "Do not squeeze",
+      "Sunscreen every morning",
+      "After a sulphur mask, a faint smell of sulphur on the skin that day is expected"
+    ],
+    "why": "<b>Why no heat:</b> heat and sweat on skin that has had acid increase redness and burning."
+  },
+  "doctor": "Refer to a dermatologist when there are deep lumps ([[cysts]]), scarring, or acne that does not improve after a course. Redness, burning or peeling that has not passed within 48 hours: refer. Suspected infection: refer.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "3–5 treatments, every 2–3 weeks. In between you can do an extraction treatment following 4.1, at least a week after."
+      ],
+      [
+        "Records you must keep",
+        "The patch test, which acid, strength and time, the mask time, and the reaction during the treatment and the next day."
+      ]
+    ],
+    "why": "<b>Why record the times:</b> at the next treatment you lengthen or shorten them according to the reaction, and this is the only way to know where to start."
+  },
+  "tip": "UK prerequisites: England plans to bring superficial chemical peels into its licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises, and the short acid layer before the mask counts as a peel step. The scheme is not in force yet and has no start date, and a minimum client age of 18 has been proposed. Scotland, Wales and Northern Ireland have separate rules. Check the current position before you offer this treatment. Time the sulphur with a clock that rings. In a busy treatment it is easy to get caught up in something else and forget it, and forgotten sulphur leaves the skin dry and burning for a week.",
+  "glossary": [
+    [
+      "sulphur",
+      "A long-established acne ingredient. It dries out spots, reduces bacteria and exfoliates lightly. It has a characteristic smell."
+    ],
+    [
+      "kaolin",
+      "A gentle white clay that absorbs oil without drying the skin strongly."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation or a spot."
+    ],
+    [
+      "cysts",
+      "Painful, deep lumps in severe acne. They are for a dermatologist to treat."
+    ],
+    [
+      "alginate",
+      "A powder mask mixed with water. It sets on the face into a layer of soft rubber and comes off in one piece."
+    ]
+  ],
+  "mistakes": [
+    [
+      "Extractions after the mask because the skin is clean",
+      "Not on the same day. A separate treatment at least a week later."
+    ],
+    [
+      "Leaving sulphur on longer than its time",
+      "A clock that rings."
+    ],
+    [
+      "Skipping the calming mask because time is short",
+      "This is the step that prevents irritation. Do not skip it."
+    ],
+    [
+      "Acid or sulphur in pregnancy and breastfeeding",
+      "In pregnancy and breastfeeding no acid and no sulphur. Only an enzyme and a kaolin or clay mask without sulphur, after a conversation. If that is not enough, a gentle classic facial (3.1)."
+    ],
+    [
+      "Starting in the standard column",
+      "The first treatment is always in the stricter column."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"You will feel a little tingling from the acid at first. The fan is for you. Then a mask with a slightly strong smell, that is the sulphur.\""
+    ],
+    [
+      "During",
+      "\"Now the calming mask, this is the nice part. Meanwhile I will massage your hands.\""
+    ],
+    [
+      "After",
+      "\"Tomorrow your skin will be a bit dry. Moisturise, no acids for a week, and do not peel it. We will book the next treatment according to how your skin reacted.\""
+    ]
+  ],
+  "sources": [
+    "Acne protocol from a professional peel company: preparatory layer, kaolin and sulphur mask and recovery mask (background research, no wording copied)",
+    "Professional literature on superficial peels: patch test, protecting sensitive areas and stopping retinoids",
+    "DermNet: topical treatments for acne"
+  ],
+  "reviewed": null
+}

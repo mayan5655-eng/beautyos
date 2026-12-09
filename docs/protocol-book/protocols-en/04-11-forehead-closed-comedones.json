@@ -1,0 +1,276 @@
+{
+  "id": "04-11-forehead-closed-comedones",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.11",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Closed comedones on the forehead",
+  "subtitle": "Lots of small skin-coloured bumps on the forehead, with no black head. You soften them with an enzyme exfoliant and gently remove only what has opened. No piercing the skin.",
+  "tags": [
+    "Depth: skin surface only",
+    "45 minutes",
+    "All skin types",
+    "Every 3–4 weeks"
+  ],
+  "purpose": "To smooth the forehead gradually, without injuring it, and to find out what is blocking it.",
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All, including sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Intermediate"
+    ]
+  ],
+  "what": {
+    "text": "In [[closed comedones]] the opening of the blockage is closed, so they look like small skin-coloured bumps. They often build up on the forehead, because of hair products, a fringe, hats and heavy creams. They are harder to remove than a blackhead. In this treatment you soften them with an [[enzyme exfoliant]], gently remove only what opens with light pressure, and leave the rest for the next treatments.",
+    "why": "<b>Why an enzyme:</b> an enzyme breaks down the protein of the dead cells that close the opening, with no friction and no acid. The blockage softens and comes closer to the surface. At the second and third treatment more comes out, without injury."
+  },
+  "suits": [
+    "Small skin-coloured bumps on the forehead that you can feel to the touch",
+    "A client with a fringe, or who wears a hat or a helmet",
+    "Sensitive skin that does not tolerate acids",
+    "Pregnancy and breastfeeding, after a conversation"
+  ],
+  "contra": {
+    "items": [
+      "Small, uniform bumps that itch: suspected fungal infection of the hair follicles. Do not treat, and refer to a doctor",
+      "Very hard white grains (milia) in large numbers: do not pierce. Refer to someone qualified to do it",
+      "Allergy to pineapple, papaya or latex: no enzyme exfoliant",
+      "An active herpes sore, infection or open wound: postpone",
+      "Isotretinoin tablets for acne now or in the last six months: comfort treatment only, following 4.5"
+    ],
+    "why": "<b>Why a fruit allergy matters:</b> most professional enzymes are extracted from papaya, pineapple or pumpkin, and there is cross-reactivity with latex.",
+    "adapt": [
+      "Pregnancy and breastfeeding: only after a conversation. A gentle enzyme exfoliant, no strong heat, no acid and no devices",
+      "Prescription acne cream or gel: no exfoliation and no extractions, follow 4.4 only",
+      "Darker skin (Fitzpatrick IV–VI): the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group using the [[Fitzpatrick scale]], how sensitive the skin is and how hard the blockages are. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), sensitive skin, pregnancy and breastfeeding, first treatment.",
+      "m": "Fitzpatrick I–III, normal or combination skin.",
+      "r": "An oily, thick forehead that has already had this treatment with no reaction."
+    },
+    "rows": [
+      [
+        "Patch test for the enzyme",
+        "Always, 24–48 hours before",
+        "At the first treatment",
+        "At the first treatment"
+      ],
+      [
+        "Warmth over the enzyme",
+        "Lukewarm towel only",
+        "Warm towel",
+        "Warm towel or brief steam"
+      ],
+      [
+        "Enzyme time",
+        "The manufacturer's shortest",
+        "As the manufacturer says",
+        "As the manufacturer says"
+      ],
+      [
+        "Extractions",
+        "Only what opens with light pressure, up to 5 minutes",
+        "Up to 10 minutes",
+        "Up to 10 minutes"
+      ],
+      [
+        "When to check progress",
+        "At every treatment",
+        "At every treatment",
+        "At every treatment"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "3–4 weeks",
+        "3 weeks"
+      ]
+    ],
+    "why": "<b>Why you do not rush:</b> a closed comedone squeezed hard bursts inwards and turns into a spot. On darker skin this ends in a mark ([[PIH]]) in the middle of the forehead."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her to come with her hair tied back, and to bring the names of her hair products. At the first treatment: a patch test for the enzyme."
+      ],
+      [
+        "Before you start",
+        "The consultation form. Ask about pregnancy, allergies to fruit and latex, and active products used at home."
+      ]
+    ],
+    "why": "<b>Why hair products:</b> hair oils, sprays and gels run down onto the forehead during sleep and with sweat, and they are one of the most common causes of blockages on the forehead."
+  },
+  "equipment": [
+    "Gentle cleanser",
+    "Enzyme exfoliant as the manufacturer directs, brush",
+    "Warm towels, cling film for covering (optional)",
+    "Magnifying lamp, gloves, gauze, skin antiseptic",
+    "Calming mask",
+    "Light moisturising gel and sunscreen"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and touch check",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}, and you complete the {{form:skin-assessment}}. Run a finger over the forehead and look under the lamp at an angle. Mark where the bumps are.",
+      "why": "<b>Why by touch:</b> closed comedones are barely visible in direct light. At an angle and by touch you see how many there really are.",
+      "check": "Skin-coloured bumps, not itchy, no inflammation.",
+      "stop": "Itching and very uniform bumps: suspected fungal infection, refer to a doctor."
+    },
+    {
+      "title": "Cleansing",
+      "text": "A gentle cleanse, including the hairline. Hair held back with a wide headband.",
+      "why": "<b>Why the headband:</b> hair touching the forehead puts the hair products back onto the skin during the treatment.",
+      "check": "The forehead is clean and the hair is out of the way."
+    },
+    {
+      "title": "Enzyme exfoliant",
+      "text": "Brush the enzyme onto the forehead, or a thin layer over the whole face. On top: a towel as in the table, or cling film for the manufacturer's time. Check every few minutes.",
+      "why": "<b>Why warmth on top:</b> enzymes work better with warmth and moisture. But strong heat on sensitive skin causes redness, so in the stricter column it is lukewarm only.",
+      "check": "Light pink at most.",
+      "stop": "Burning, itching or patchy redness: remove at once with lukewarm water."
+    },
+    {
+      "title": "Removal and check",
+      "text": "Remove the enzyme with lukewarm water until nothing is left. Check under the lamp which comedones have become more raised.",
+      "why": "<b>Why check again:</b> after softening you can see which blockages are close to opening. You work only on those.",
+      "check": "The enzyme has been removed completely."
+    },
+    {
+      "title": "Gentle extraction",
+      "text": "Fingertips wrapped in gauze, gentle pressure from both sides. Only a blockage that opens and comes out with light pressure. Do not pierce the skin with any instrument. Up to 2 attempts.",
+      "why": "<b>Why no piercing:</b> piercing injures the skin and needs a sterile single-use instrument and training. Without piercing, what does not come out today will come out after more softening.",
+      "check": "The blockage comes out and the skin around it is not red.",
+      "stop": "It does not open, there is blood or pain: leave it."
+    },
+    {
+      "title": "Antiseptic and calming",
+      "text": "A gentle skin antiseptic, and a calming mask on the forehead or over the whole face.",
+      "why": "<b>Why:</b> after an enzyme and extractions the skin is sensitive. Calming prevents redness that lingers.",
+      "check": "The forehead is calm.",
+      "stop": "Redness that does not go down: record it, and use the stricter column next time."
+    },
+    {
+      "title": "Finish and home routine",
+      "text": "Light moisturising gel and sunscreen. At home: hair products kept away from the forehead, a clean pillowcase, no heavy cream on the forehead.",
+      "why": "<b>Why a gel and not a rich cream:</b> rich cream on the forehead is one of the causes of these blockages.",
+      "check": "She knows which hair products to change or keep away from her face."
+    }
+  ],
+  "after": {
+    "items": [
+      "Do not touch or squeeze",
+      "In the shower: shampoo and conditioner first, and only then wash the face. Hair products kept away from the hairline",
+      "A clean fringe and clean hats, a clean pillowcase twice a week",
+      "A light moisturising gel, not a heavy cream, on the forehead",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why the order in the shower:</b> conditioner and hair masks run down onto the forehead. When you wash the face after them, the residue comes off."
+  },
+  "doctor": "Refer to a doctor when there are itchy, uniform bumps (suspected fungal infection), a rash that gets worse with creams, hard white grains in large numbers, deep lumps, or suspected infection after the treatment.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 3–4 weeks. Check progress at every treatment against the map. Then maintenance following 4.20."
+      ],
+      [
+        "Records you must keep",
+        "The map, the enzyme time, the patch test, what came out and what remained, and the hair products she has changed."
+      ]
+    ],
+    "why": "<b>Why record what remained:</b> this way you see the number going down from treatment to treatment, even when to the eye it does not look dramatic."
+  },
+  "tip": "Photograph the forehead in side lighting at the first treatment, with consent. Closed comedones are almost invisible in an ordinary photo. In side lighting it is easier to compare treatments.",
+  "glossary": [
+    [
+      "closed comedones",
+      "Blocked pores whose opening is closed. They look like small skin-coloured bumps (whiteheads)."
+    ],
+    [
+      "enzyme exfoliant",
+      "An exfoliant in which an enzyme from plants, such as papaya or pineapple, breaks down dead cells with no friction and no acid."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation or a spot."
+    ]
+  ],
+  "mistakes": [
+    [
+      "Piercing a closed comedone without training and a sterile instrument",
+      "Do not pierce. Soften and wait for the next treatment."
+    ],
+    [
+      "Insisting on removing everything in one treatment",
+      "Remove only what opens. The rest next time."
+    ],
+    [
+      "Using an enzyme without asking about allergies",
+      "Ask about papaya, pineapple and latex, and do a patch test."
+    ],
+    [
+      "Ignoring hair products",
+      "Ask about them, and keep them away from the forehead."
+    ],
+    [
+      "Rich cream on the forehead at the end",
+      "A light moisturising gel."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"These bumps are closed blockages. They do not come out in one go. We will soften them, and more will come out at each treatment.\""
+    ],
+    [
+      "During",
+      "\"The enzyme is working now. If it itches or burns, tell me.\""
+    ],
+    [
+      "After",
+      "\"Keep hair products away from your forehead, and use a light gel instead of a cream. At each treatment we will check together what has changed.\""
+    ]
+  ],
+  "sources": [
+    "DermNet: closed comedones and their causes",
+    "Professional literature on enzyme exfoliants: allergies and cross-reactivity",
+    "Ministry of Health uniform specification for beauty businesses (Israel): skin piercing and single-use instruments",
+    "Training manuals from professional skincare companies (background research, no wording copied)"
+  ],
+  "reviewed": null
+}
