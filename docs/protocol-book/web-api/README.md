@@ -41,7 +41,7 @@ Files are `.mjs` because the site has no `package.json` with `"type": "module"` 
 |---|---|---|
 | `PB_PERSONAL_CODES` | Grow flow | `1` turns it on. Anything else: `/api/buy`, `/api/thanks`, `/api/notify` answer 404 |
 | `PB_CODE_SECRET` | everything | Random, at least 32 characters. Never change it after launch: every code depends on it |
-| `PB_PRICE` | Grow flow | Price in shekels, for example `290`. Also the minimum paid sum accepted |
+| `PB_PRICE` | Grow flow | Price in shekels. Approved: `179` at launch (regular price `249`, kept in `price.json` for the landing page). Also the minimum paid sum accepted |
 | `GROW_API_BASE` | Grow flow | Grow server base URL, without a path. Sandbox: `https://sandbox.meshulam.co.il`. Production: ask Grow (UNVERIFIED) |
 | `GROW_USER_ID` | Grow flow | From Grow support |
 | `GROW_PAGE_CODE` | Grow flow | From Grow support, the payment page or method used for the book |
