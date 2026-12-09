@@ -450,3 +450,54 @@ HEBREW: 13.9, 13.10 and 13.11 (mature skin, menopause, hot flushes) carry a preg
 - HEBREW: 14.6 is for minors but its glance says "Pregnancy and breastfeeding: allowed, in the stricter column", and it lists the {{form:pregnancy}} form. Translated as written. The forms list must not change.
 - HEBREW: 14.11 (after laser) allows pregnancy and breastfeeding in the stricter column. 14.12 (after a medical peel) excludes them from what is a similar comfort treatment. Translated as written.
 - HEBREW: 14.3 is Level Beginner but includes an LED step that needs training (and a licence under the proposed schemes). Translated as written.
+
+## Batch 27 (14.13 to 15.7)
+
+All 12 files are tagged `ok` in uk_scope.json. Translated only, with no "UK prerequisites:" paragraph. validate_en.py: 12 files, 0 problems.
+
+### 14.13 After injections: treating only the areas that were not injected
+- Emergency signs (paleness, bluish or mottled skin, worsening pain): straight back to the injecting clinic, or A&E or 999 if they cannot be reached at once. Vision change: 999 or A&E immediately. This wording is in contra, after, doctor and say.
+- Glossary label "signs of a blocked blood vessel" reused from 02-13. "filler" reused. "zone chart" is a new label (used again in 14.14 and 14.15).
+- Hebrew "SPF30 ומעלה" became "SPF 30 or higher".
+
+### 14.14 Recognising warning signs after injections (vascular occlusion)
+- Israeli emergency number 101 (in prep card, equipment and step 4) replaced with 999. NHS 111 (NHS 24 in Scotland) added to the wall sheet and to the doctor line, for urgent problems that are not life-threatening when the clinic cannot be reached.
+- Step 4 now reads: back to the injector, or A&E or 999 if they cannot be reached at once. Vision change: 999 or A&E immediately. If no one can take her: 999.
+- "vascular occlusion" is given in brackets in what.why and in the glossary entry, so reviewers can match it to UK guidance.
+- Source "Ministry of Health: injections are a medical procedure" became "Ministry of Health (Israel): ...".
+- HEBREW: the subtitle and the after list say "clinic or A&E" with no order. The UK edition puts the injector first, then A&E or 999, as the brief asks.
+
+### 14.15 Lymphatic drainage after facial surgery
+- Doctor line: the Hebrew says "refer to a doctor at once" for a swollen painful leg or shortness of breath. Split for the UK: leg = same day via GP or NHS 111 (NHS 24 in Scotland); shortness of breath or chest pain = 999. Please check.
+- Existing label "lymphatic drainage" reused. "incision lines" is a new label.
+
+### 14.16 After medical microneedling
+- New label "barrier lipids". This is the first English use; the Hebrew term also appears in 14.07, 14.10, 14.11, 14.12, 24.06 and 24.07, so those batches should use the same label.
+- NHS 111 (NHS 24 in Scotland) added to the doctor line for urgent cases when the clinic cannot be reached.
+- No UK microneedling depth note was added. This protocol is aftercare only, and the procedure is done by a doctor.
+
+### 14.17 After medical scar treatment
+- Hebrew "צלקות שקועות" is mapped to the existing label "atrophic acne scars" (11.1, 11.3). New label "post-acne marks". "post-acne red marks" already exists in 11.12, so a reviewer may want one label.
+- Written as "isotretinoin (e.g. Roaccutane)". The SmPC note (no waxing for at least 6 months) agrees with the Hebrew six months.
+- Doctor line: "dermatologist (through her GP)".
+
+### 15.1 Choosing a method
+- Uses "isotretinoin (e.g. Roaccutane)" as label and link. The Israeli Ministry of Health spec source is kept and marked "(Israel, 2026)".
+- No regulation note. Waxing, sugaring, threading and shaving are not licensed, and no rule was invented.
+- HEBREW: this is a consultation-only protocol (no treatment), but the table and the "who" groups are the waxing template (a test spot, a first treatment, home care). The text is translated as written.
+
+### 15.2 Setting expectations for hair reduction
+- Israeli rule removed: "in Israel only with a registered device and an operator trained on it", plus the step 5 "why" line saying the uniform specification requires a laser registered in the medical devices register. Replaced with generic wording ("a suitable device, operated by someone trained on it") and UK points taken from the research file:
+  - Laser and IPL: in Scotland, laser and light treatments need a licence from 6 Sep 2027, clients 18+ (SSI 2026/87 covers "non-ablative laser and light treatment"). In England there is a planned licensing scheme with no start date.
+  - FLAG: the research file does not say where laser or IPL hair removal will sit in England's tiers. Its green/amber lists do not name it. The only England laser/IPL item it names is the proposed prescriber-only "laser or IPL on the eyelid or within the periorbital rim". So the text says only that England "plans a licensing scheme", with no tier. A UK reviewer should confirm. Northern Ireland and Wales laser rules are not covered by the research, so they are not stated.
+  - Electrolysis: registration with the local council in England (LG(MP)A 1982 s.15, where adopted; London boroughs license it separately under the 1991 Act) and a special procedure licence in Wales (since 29 Nov 2024). Scotland and Northern Ireland are not stated. Under SSI 2026/87, Scotland licenses "advanced electrolysis" from Sep 2027; plain electrolysis is not covered by the research.
+- "can count as misleading advertising" is kept generic (no ASA citation added).
+- Doctor and adapt lines use "her GP".
+
+### 15.3 to 15.7 Waxing (upper lip, chin and jawline, full face, sideburns and cheeks, underarm)
+- Step 2 "why": "the Ministry of Health uniform specification requires skin antisepsis" became "the hygiene specification this book follows (1.16) calls for skin antisepsis". The source line is kept with "(Israel, 2026)".
+- Hebrew "חומצת פירות" is linked as the existing label "AHA (alpha hydroxy acids)". New labels: hard wax, soft wax, sugar paste, molluscum, pre-wax oil, direction of growth, skin support, skin lifting, folliculitis, ingrown hair, hirsutism, mottled skin, varicose veins.
+- Each doctor line adds "her GP, or NHS 111 (NHS 24 in Scotland) if it is urgent". In 15.7, sudden swelling or a bluish arm after underarm waxing goes to A&E, or 999 if she is very unwell (the Hebrew says "doctor or emergency room immediately").
+- 15.7: "Men and women" is kept from the Hebrew, although the rest of the text uses "she".
+- HEBREW: 15.5 table row "Going over the same spot again" allows "once at most" in the standard and less strict columns. Step 3 "why" ("a second pass on facial skin means skin lifting") and mistake 4 ("each area once") forbid it. 15.7 has the same conflict (table vs step 6 check "every area has been done once"). The same row appears in 15.4 and 15.6. 15.3 says "No" in all columns.
+- 15.4 to 15.7 share the waxing template text with 15.3. The English reuses the 15.3 wording only where the Hebrew is identical and the context is the same.

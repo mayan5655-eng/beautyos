@@ -37,3 +37,6 @@
 - HEBREW: 14.6 is for minors but its glance says "Pregnancy and breastfeeding: allowed, in the stricter column", and it lists the {{form:pregnancy}} form. Translated as written. The forms list must not change.
 - HEBREW: 14.11 (after laser) allows pregnancy and breastfeeding in the stricter column. 14.12 (after a medical peel) excludes them from what is a similar comfort treatment. Translated as written.
 - HEBREW: 14.3 is Level Beginner but includes an LED step that needs training (and a licence under the proposed schemes). Translated as written.
+- HEBREW: the subtitle and the after list say "clinic or A&E" with no order. The UK edition puts the injector first, then A&E or 999, as the brief asks.
+- HEBREW: this is a consultation-only protocol (no treatment), but the table and the "who" groups are the waxing template (a test spot, a first treatment, home care). The text is translated as written.
+- HEBREW: 15.5 table row "Going over the same spot again" allows "once at most" in the standard and less strict columns. Step 3 "why" ("a second pass on facial skin means skin lifting") and mistake 4 ("each area once") forbid it. 15.7 has the same conflict (table vs step 6 check "every area has been done once"). The same row appears in 15.4 and 15.6. 15.3 says "No" in all columns.
