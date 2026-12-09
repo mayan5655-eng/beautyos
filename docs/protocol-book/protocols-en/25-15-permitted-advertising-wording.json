@@ -1,0 +1,250 @@
+{
+  "id": "25-15-permitted-advertising-wording",
+  "chapter": 25,
+  "chapterTitle": "Business, hygiene and safety",
+  "number": "25.15",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Advertising: words you must not use",
+  "subtitle": "How to write about your treatments without misleading anyone: no \"medical\", no \"podiatric\", no promised results, and no photos that are not really yours.",
+  "tags": [
+    "Business procedure",
+    "10 minutes for each post or advert",
+    "All marketing",
+    "Every time you advertise"
+  ],
+  "what": {
+    "text": "Consumer law forbids [[misleading]] clients about any material matter, including approval or endorsement of a service, compliance with a standard, and professional opinion. Health professions law reserves the title \"podiatrist\", and any [[similar title]], for those who hold the qualification. Regulators have called \"medical cosmetics\" and \"paramedical\" forbidden and misleading terms.",
+    "why": "<b>Why it matters:</b> misleading advertising brings in a client with an expectation the treatment cannot meet. Then come disappointment, a complaint, and sometimes a claim. One word in a post can cost you dearly."
+  },
+  "suits": [
+    "All advertising: Instagram, Facebook, website, WhatsApp, signs, price list, business card",
+    "Everyone who writes for the business, including an outside social media manager",
+    "Certificates you give out on a course you teach"
+  ],
+  "contra": {
+    "items": [
+      "\"Medical\", \"paramedical\", \"medical cosmetics\": do not write them",
+      "\"Podiatrist\", \"medical pedicure\" or any similar title: do not write them",
+      "A before and after photo that was made with artificial intelligence, edited, or is not of your own client: do not publish it"
+    ],
+    "why": "<b>Why:</b> medical words suggest that the treatment is a medical treatment and that you are allowed to carry it out. An edited photo shows a result that did not happen, and that is misleading.",
+    "adapt": [
+      "A real photo of a client: only with a {{form:photo-consent}} on which consent to publish is ticked",
+      "Stating your training: write exactly what you studied, where and for how many hours, without \"certified\" or \"accredited\" unless it is true and documented",
+      "The name of a product or brand: only a true description, no logo, and no hint that the brand recommends you"
+    ]
+  },
+  "adjust": {
+    "intro": "Here the columns are not set by skin tone. They are set by the type of claim in the advert. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Claims about results, health or the body: before and after, \"removes pigmentation\", \"treats acne\".",
+      "m": "Claims about training, recognition and titles: certificates, \"expert\", \"recognised by\".",
+      "r": "A factual description: what the treatment includes, how long it takes, what it costs."
+    },
+    "rows": [
+      [
+        "An example of safe wording",
+        "\"The treatment helps the skin look fresher. Results vary from person to person\"",
+        "\"I completed a private course in peels, 40 hours, in 2025\"",
+        "\"Classic facial, 60 minutes\""
+      ],
+      [
+        "What must be documented",
+        "Consent to publish for every photo, and an unedited photo",
+        "A certificate with the name of the provider, the hours and the date",
+        "A correct price and content"
+      ],
+      [
+        "Words you must not use",
+        "Medical, healing, guaranteed result, forever, painless",
+        "Licence, licensed, government certificate, recognised by a ministry (if not true)",
+        "None, as long as it is true"
+      ],
+      [
+        "Who checks before publishing",
+        "You, and when in doubt a solicitor",
+        "You, against the certificate",
+        "You"
+      ],
+      [
+        "Photos",
+        "Only your own clients, with consent, in the same lighting, no filters",
+        "A real certificate only",
+        "A photo of the salon or of the treatment"
+      ]
+    ],
+    "why": "<b>Why:</b> a claim about results or health is the easiest to turn into a misleading one, so it needs the most documentation and care."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before every post or advert",
+        "Read the text against the list of words you must not use."
+      ],
+      [
+        "Advertising file",
+        "Training certificates, photo consent forms, and original photos before editing."
+      ]
+    ],
+    "why": "<b>Why:</b> most advertising mistakes happen in a rush. A two-minute check against a fixed list catches them."
+  },
+  "equipment": [
+    "The list of words you must not use (from this protocol)",
+    "Signed {{form:photo-consent}} forms",
+    "Training certificates",
+    "Original, unedited photos",
+    "An up-to-date price list"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "What you want to say",
+      "text": "Write in one sentence what the treatment does, who it is for, and how long it takes.",
+      "why": "<b>Why:</b> when the message is clear to you, it is easy to write it without exaggeration.",
+      "check": "The sentence is factual and can be backed up."
+    },
+    {
+      "title": "Medical words",
+      "text": "Check that there is no \"medical\", \"paramedical\", \"podiatric\", \"healing\", \"treats a disease\" or the name of a disease as the aim.",
+      "why": "<b>Why:</b> beauty therapy is not a medical profession. Medical words suggest something you are not allowed to do.",
+      "check": "There is no medical word in the text.",
+      "stop": "The treatment really is meant for a medical condition: it does not belong in the salon, and you refer to a doctor."
+    },
+    {
+      "title": "Promises",
+      "text": "No \"guaranteed\", no \"100%\", no \"forever\", no \"instant results\" and no \"painless\". Write \"results vary from person to person\".",
+      "why": "<b>Why:</b> a promise that is not kept is misleading. The consent form also tells the client that no result is promised.",
+      "check": "There is no promise in the text."
+    },
+    {
+      "title": "Titles and training",
+      "text": "Write exactly: the name of the course, who ran it, how many hours. No \"licence\", \"government certificate\" or \"recognised by a ministry\" unless it is true and documented.",
+      "why": "<b>Why:</b> unless you actually hold a licence, a claim to recognition that does not exist misleads about approval or endorsement.",
+      "check": "Every title in the text is backed by a certificate on file."
+    },
+    {
+      "title": "Photos",
+      "text": "Only photos of your own clients, with consent to publish, in the same lighting, with no filter and no editing. No AI images and no brand photos.",
+      "why": "<b>Why:</b> an edited photo, or one that is not yours, shows a result that did not happen.",
+      "check": "Every photo has a consent form and a source.",
+      "stop": "There is no consent form for publication: do not publish."
+    },
+    {
+      "title": "Final check",
+      "text": "Read the advert as if you were the client: what did I understand will happen to me? If the answer is bigger than what the treatment does, change it.",
+      "why": "<b>Why:</b> whether something is misleading is judged by what the client understood, not by what you meant.",
+      "check": "The client will understand exactly what the treatment is."
+    }
+  ],
+  "after": {
+    "items": [
+      "A client who comes because of an advert fills in the {{form:general}} and the {{form:treatment-consent}}, and hears in the consultation the same thing that was written",
+      "If she expects more than the treatment gives, tell her before you start"
+    ],
+    "why": "<b>Why:</b> a gap between what was written and what is said in the treatment room is the most common source of complaints."
+  },
+  "doctor": "Advertising itself does not need a doctor. A client who comes because of an advert with a medical problem (severe acne, a lesion, a skin disease, a wound on a diabetic foot): do not treat the condition, and refer her to a doctor or a podiatrist.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "A check for every new post or advert, and a review of the website and profiles once a year."
+      ],
+      [
+        "Records",
+        "An advertising file: published texts, original photos, consent forms and certificates."
+      ]
+    ],
+    "why": "<b>Why:</b> if there is a complaint about an advert, you need to show what was published and what it is based on."
+  },
+  "tip": "UK note: in the UK, ads, websites and social media posts must follow the CAP Code, which the ASA enforces. Make no medical claims, and no claim you cannot back with evidence. For electrical and light devices, say no more than that they temporarily tone and tighten the skin; do not claim they rejuvenate, restore or rebuild the skin, and do not call a treatment a \"non-surgical facelift\". Claims that a treatment treats acne or rosacea are medicinal claims. The word lists in this protocol come from the original edition, so check them against the CAP Code. Before you publish, ask yourself whether you would be happy to show the post to a dermatologist or a solicitor. If you would hesitate, change the wording.",
+  "glossary": [
+    [
+      "misleading",
+      "Anything that could mislead a client about a material matter, by what is said or by what is left out. Consumer law forbids it."
+    ],
+    [
+      "similar title",
+      "A title that could be confused with a title protected by law, such as \"podiatrist\". It is also reserved for those who hold the qualification."
+    ],
+    [
+      "consent to publish",
+      "A separate tick box on the photo form that allows a photo of the client to be published."
+    ]
+  ],
+  "purpose": "To advertise the business honestly, with no claim that could mislead a client or break the law.",
+  "sources": [
+    "Consumer Protection Law (Israel, 1981): section 2, misleading, including endorsement or approval, compliance with a standard and professional opinion",
+    "Regulation of Health Professions Law (Israel, 2008): sections 4 and 6, the title \"podiatrist\" and similar titles",
+    "State Comptroller Report 69B (Israel, 2019): aesthetic treatments, \"medical cosmetics\" and \"paramedical\" as forbidden and misleading terms",
+    "Regulatory research (Israel): wording to avoid on certificates and in advertising"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "10 minutes for each advert"
+    ],
+    [
+      "Depth",
+      "Procedure, no skin treatment"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "The same procedure for everyone"
+    ],
+    [
+      "Frequency",
+      "Every time you advertise"
+    ],
+    [
+      "Level",
+      "Business owners"
+    ]
+  ],
+  "mistakes": [
+    [
+      "\"Medical pedicure\" on the price list",
+      "Cosmetic pedicure, with no medical words."
+    ],
+    [
+      "\"Guaranteed results\"",
+      "\"Results vary from person to person\"."
+    ],
+    [
+      "A before and after photo from a brand's website",
+      "Only photos of your own clients, with consent."
+    ],
+    [
+      "\"Qualified beauty therapist\" without the right certificate",
+      "Write exactly which course you did."
+    ],
+    [
+      "A filter on the \"after\" photo",
+      "No filter and no editing, in the same lighting."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"The treatment can help your skin look fresher. Results vary from person to person, and I will tell you honestly what to expect.\""
+    ],
+    [
+      "During",
+      "\"May I take before and after photos for your file? I will ask you separately about publishing them.\""
+    ],
+    [
+      "After",
+      "\"If you would like me to publish the photo, tick it on the form. And you can ask me to take it down at any time.\""
+    ]
+  ]
+}

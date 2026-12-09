@@ -1,0 +1,266 @@
+{
+  "id": "25-17-adverse-reaction-reporting",
+  "chapter": 25,
+  "chapterTitle": "Business, hygiene and safety",
+  "number": "25.17",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Reporting and recording an adverse reaction",
+  "subtitle": "What to do when the skin reacts more than expected: first aid, what to record, whom to tell, when to refer to a doctor, and how to handle a client's complaint.",
+  "tags": [
+    "Emergency procedure",
+    "10–20 minutes and follow-up",
+    "Every treatment",
+    "At every reaction"
+  ],
+  "what": {
+    "text": "After most treatments there is an expected, short reaction: slight redness, warmth or tingling that passes. An [[adverse reaction]] is a reaction that is stronger, lasts longer, or is different from what is expected: burning, a blister, swelling, a rash or a mark. A severe [[allergic reaction]], with difficulty breathing or swelling of the lips and tongue, is an emergency.",
+    "why": "<b>Why it matters:</b> a reaction handled quickly and in the right order usually ends without harm. A reaction that is ignored, or not recorded, turns into harm, a complaint and sometimes a claim."
+  },
+  "suits": [
+    "Every treatment, from peels and devices to tinting and waxing",
+    "A reaction during the treatment, and a reaction the client reports from home",
+    "A client's complaint, even with no reaction in the skin"
+  ],
+  "contra": {
+    "items": [
+      "Difficulty breathing, swelling of the lips, tongue or eyes, dizziness or fainting: do not continue. Call 999 at once",
+      "A burn, a blister, or skin that has turned white or grey: stop the treatment and refer to a doctor",
+      "A reaction in the eye (pain, blurred vision, strong redness): rinse with water and refer to a doctor"
+    ],
+    "why": "<b>Why:</b> these are signs that the reaction is already beyond the cosmetic scope. Every minute of continued treatment adds to the harm.",
+    "adapt": [
+      "A client with a history of reacting to a product: fill in the extended allergy questionnaire (2.9), and patch test before every new product",
+      "A client after a treatment with a doctor (filler, injection, laser) with whitening, a dark patch or increasing pain in the area: refer her at once to the doctor who treated her",
+      "An expected reaction that lasts a little longer than usual: a follow-up call the next day, and a record"
+    ]
+  },
+  "adjust": {
+    "intro": "Here the columns are not set by skin tone. They are set by how severe the reaction is. When it is not clear how severe the reaction is, work in the stricter column.",
+    "who": {
+      "s": "A severe reaction: difficulty breathing, swelling of the face, a blister, a burn, a reaction in the eye, a spreading rash.",
+      "m": "A moderate reaction: redness, swelling or burning stronger than expected, a local rash.",
+      "r": "An expected, mild reaction: redness or warmth that passes, as you explained before the treatment."
+    },
+    "rows": [
+      [
+        "What to do at once",
+        "Stop, remove the product, and in an emergency call 999",
+        "Stop, remove, cool gently",
+        "Continue or finish gently"
+      ],
+      [
+        "Referral",
+        "At once: call 999, or a doctor the same day",
+        "To a doctor if it has not settled within 48 hours",
+        "Not needed"
+      ],
+      [
+        "Follow-up",
+        "A call the same day and the next day",
+        "A call the next day and after 48 hours",
+        "A call or message the next day if needed"
+      ],
+      [
+        "Records",
+        "A full incident log entry, and photos with consent",
+        "Incident log and client file, and photos with consent",
+        "Client file"
+      ],
+      [
+        "Whom to tell",
+        "The insurer, the manufacturer or importer. For a serious, unusual incident, the health authorities too",
+        "The supplier or importer if a product or device is suspected",
+        "Not needed"
+      ],
+      [
+        "Returning to treatment",
+        "Only after the cause is clear, without the same product",
+        "Once the skin has settled, at the low end",
+        "As usual"
+      ]
+    ],
+    "why": "<b>Why:</b> the more severe the reaction, the faster it needs treating, and the fuller the records and reports need to be. That way you can find out whether the problem is in the product, the device or the technique."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before every treatment",
+        "Explain to the client what is expected and what is not, and record the products and batch in the file."
+      ],
+      [
+        "At every workstation",
+        "Water for rinsing, cold compresses, gauze, gloves, a phone to hand, and a blank incident sheet."
+      ]
+    ],
+    "why": "<b>Why:</b> a client who knows what to expect is not alarmed by slight redness, and calls when something else happens. Without a record of the product and batch you cannot know what caused the reaction."
+  },
+  "equipment": [
+    "Lukewarm water and eyewash",
+    "Cold compresses and gauze",
+    "Single-use gloves",
+    "A phone with the emergency numbers",
+    "Incident log and incident sheet",
+    "A business device for record photos"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Stop",
+      "text": "At any unusual sign, stop the treatment. Find out what the client is feeling. Check the {{form:general}} and the {{form:treatment-consent}} for allergies and medicines.",
+      "why": "<b>Why:</b> carrying on treating skin that is reacting deepens the harm.",
+      "check": "The treatment has stopped.",
+      "stop": "Difficulty breathing or swelling of the face: call 999 at once, and do not leave the client. A client with her own adrenaline auto-injector in a severe reaction: call 999 and help her use her own auto-injector, as the 999 call handler instructs."
+    },
+    {
+      "title": "Remove the cause",
+      "text": "Remove the product as the manufacturer directs, usually with lukewarm water, or switch off the device and move it away. With a wax burn, do not peel off wax stuck to the skin. In the eye: rinse under running water.",
+      "why": "<b>Why:</b> as long as the product is on the skin, it keeps working.",
+      "check": "No product is left on the skin."
+    },
+    {
+      "title": "Calm the skin",
+      "text": "A cold, gentle compress. Do not apply an active product, do not cover a blister with cream, and do not burst it.",
+      "why": "<b>Why:</b> cold calms redness and burning. More products can make an allergic reaction worse.",
+      "check": "The redness and burning start to ease.",
+      "stop": "No improvement, or a blister appears: refer to a doctor."
+    },
+    {
+      "title": "Records",
+      "text": "Record in the incident log: the date and time, the treatment, the product and batch or the device, what the client felt, what you saw, what you did, and where she was referred. Take photos only with consent.",
+      "why": "<b>Why:</b> accurate records let you and the doctor understand what happened, and protect you if there is a complaint.",
+      "check": "The record is complete the same day."
+    },
+    {
+      "title": "Whom to tell",
+      "text": "If a product or device is suspected: tell the supplier or importer, with the batch. For a severe reaction, or when a complaint is likely: tell your insurer as the policy requires (25.12). There is no general duty to report every reaction to the authorities. If you suspect a safety defect, a fake or unapproved product, or there is a serious, unusual incident: tell the manufacturer or importer, and the health authorities or the relevant regulator, and record it in the client file.",
+      "why": "<b>Why:</b> reporting to the supplier may show that other clients reacted to the same batch too.",
+      "check": "The reports have gone, and you have recorded to whom and when."
+    },
+    {
+      "title": "Follow-up",
+      "text": "Call the client as the column says. Ask whether she feels better, and ask for a photo if she agrees.",
+      "why": "<b>Why:</b> a reaction develops over the first few days. Early follow-up catches it getting worse.",
+      "check": "There is a recorded call.",
+      "stop": "The reaction has not settled within 48 hours, or is getting worse: refer to a doctor."
+    },
+    {
+      "title": "A client's complaint",
+      "text": "Listen to the end, without arguing and without blaming. Record the complaint in her words. Explain what you will do and when you will come back to her. Before you commit to any compensation, consult your insurer.",
+      "why": "<b>Why:</b> a client who feels listened to is usually satisfied with a good answer. A promise made under pressure can harm your insurance cover.",
+      "check": "The complaint is recorded, and the client knows when she will get an answer."
+    }
+  ],
+  "after": {
+    "items": [
+      "Slight redness and warmth can last a few hours. That is expected",
+      "Increasing pain, a blister, spreading swelling, a rash or pus: call you and see a doctor",
+      "Difficulty breathing or swelling of the lips and tongue: call 999 at once",
+      "Do not apply active products to the area until the skin has settled"
+    ],
+    "why": "<b>Why:</b> a client who knows what is normal and what is not gets help in time and does not wait for her next appointment."
+  },
+  "doctor": "Call 999 at once: difficulty breathing, swelling of the lips, tongue or eyes, dizziness or fainting. At once, to the doctor who treated her: whitening, a dark patch or increasing pain after filler, an injection or laser. A doctor the same day: a burn, a blister, skin that has turned white or grey, a reaction in the eye. A doctor if it has not settled within 48 hours: redness, swelling or a rash. And any sign of infection: local heat, pus, increasing pain.",
+  "series": {
+    "cards": [
+      [
+        "After every incident",
+        "Work out what caused it: the product, the batch, the device, the technique, or a question that was not asked. Correct the procedure."
+      ],
+      [
+        "Records you must keep",
+        "Incident log, client file, reports to the supplier, the insurer and the health authorities if any were sent, and documents from the doctor if there are any."
+      ]
+    ],
+    "why": "<b>Why:</b> two reactions to the same product in a month are already a sign. Only an orderly log shows it."
+  },
+  "tip": "UK note: call 999 for a life-threatening reaction (swelling of the lips, tongue or throat, difficulty breathing, collapse). For urgent advice that is not life-threatening, the client can use NHS 111 (NHS 24 on 111 in Scotland) or see her GP. Every cosmetic product sold in Great Britain has a responsible person established in the UK, so when a product is suspected, tell the supplier or the product's responsible person, with the batch number. Prepare a printed incident sheet with all the fields in advance. At the moment of a reaction you do not have to think about what to record, only fill it in.",
+  "glossary": [
+    [
+      "adverse reaction",
+      "A reaction of the skin that is stronger, lasts longer or is different from what is expected after the treatment."
+    ],
+    [
+      "allergic reaction",
+      "A reaction of the immune system to a substance. In its severe form there is swelling of the face and difficulty breathing, and it is an emergency."
+    ],
+    [
+      "batch",
+      "The production number on the packaging. It identifies all the units made together, and lets you check whether the fault is in the product."
+    ]
+  ],
+  "purpose": "To recognise a reaction in time, handle it correctly, record it, and refer when needed.",
+  "sources": [
+    "Contraindication lists and stop signs from device manufacturers: stop, cool, record, refer (background research, no wording copied)",
+    "A review of facial treatment research: recording the product, batch and reaction at every treatment, and emergency signs after medical treatments",
+    "Regulatory research (Israel): the Ministry of Health Cosmetics Department and keeping track of product updates",
+    "Working answers to the legal questions (Israel, December 2026, not a signed legal opinion): no routine duty to report every reaction; in a suspected defect, a fake product or a serious incident, tell the manufacturer or importer and the Ministry of Health"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "10–20 minutes and follow-up"
+    ],
+    [
+      "Depth",
+      "Procedure, no skin treatment"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "The same procedure for everyone"
+    ],
+    [
+      "Frequency",
+      "At every reaction"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "\"It will pass, just put some cream on\"",
+      "Remove, cool, record, and refer according to the column."
+    ],
+    [
+      "Carrying on because \"there is only the last step left\"",
+      "Stop at any unusual sign."
+    ],
+    [
+      "Not recording a mild reaction",
+      "Every reaction is recorded in the file."
+    ],
+    [
+      "Arguing with a client who complains",
+      "Listen, record, and come back with an answer."
+    ],
+    [
+      "Not keeping the batch number",
+      "Record the batch at every active treatment."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"After the treatment there may be slight redness for a few hours. If there is strong burning, a blister or swelling, call me straight away.\""
+    ],
+    [
+      "During",
+      "\"I am stopping and removing the product. Your skin is reacting more than it should, and I am not going on.\""
+    ],
+    [
+      "After",
+      "\"I will call you tomorrow to hear how you are. If it gets worse before then, see a doctor and let me know.\""
+    ]
+  ]
+}

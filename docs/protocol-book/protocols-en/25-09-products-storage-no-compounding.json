@@ -1,0 +1,263 @@
+{
+  "id": "25-09-products-storage-no-compounding",
+  "chapter": 25,
+  "chapterTitle": "Business, hygiene and safety",
+  "number": "25.9",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Products: approval, storage and no mixing your own",
+  "subtitle": "Every product in the salon must be lawfully on the market, in date and in its original packaging. You decant into another container only by the rules, and you never mix products yourself.",
+  "tags": [
+    "Work procedure",
+    "A check when stock arrives and once a month",
+    "All products",
+    "At every treatment"
+  ],
+  "what": {
+    "text": "The hygiene specification this book follows (1.16) forbids the business to make or mix products. Every product must be approved for sale, in date, and used as the manufacturer directs. The product stays in its original packaging with its label. [[decanting]] is allowed only into a single-use or disinfected container, and nothing ever goes back into the packaging.",
+    "why": "<b>Why it matters:</b> official reviews have found beauty therapists using peel products above the permitted concentration, and products they had made themselves, causing burns and infections. A product in an open pot that fingers touch becomes contaminated from one client to the next."
+  },
+  "suits": [
+    "Every product that touches the client: creams, masks, acids, wax, tints, gels, oils",
+    "Everyone who orders stock, receives it or arranges the shelf",
+    "A salon that buys from an importer, a distributor or from abroad"
+  ],
+  "contra": {
+    "items": [
+      "A product you mixed or made yourself (a \"home-made\" peel, a blended cream, a solution): not allowed",
+      "A product with no label, a handwritten label, or past its expiry date: do not use it",
+      "A prescription product, such as retinoic acid or hydroquinone: not in the salon"
+    ],
+    "why": "<b>Why:</b> the specification forbids mixing your own. A product with no label cannot be identified when there is a reaction. Prescription products are outside the cosmetic scope, and this book does not include them.",
+    "adapt": [
+      "A product bought abroad: check through the importer that it has been notified to, or registered with, the cosmetics regulator",
+      "A product in a large pot: take out a portion with a clean spatula into a single-use container, and do not go back in with the same spatula",
+      "A product with a \"releases formaldehyde\" warning on the label: ask the client about sensitivity before you use it"
+    ]
+  },
+  "adjust": {
+    "intro": "Here the columns are not set by skin tone. They are set by the risk of the product: how active it is and how easily it can be contaminated. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Active products: acids and peels, tints and products for lashes and brows, products for treatments that penetrate the skin.",
+      "m": "Products in a pot or a large container used for several clients: creams, masks, wax.",
+      "r": "Products in single portions or with a pump."
+    },
+    "rows": [
+      [
+        "Approval check",
+        "Before the first order, and with every new batch",
+        "Before the first order",
+        "Before the first order"
+      ],
+      [
+        "Decanting",
+        "Only a portion for one treatment, into a single-use container. What is left is thrown away",
+        "A portion into a single-use or disinfected container, with nothing going back",
+        "Not needed"
+      ],
+      [
+        "Application tool",
+        "A single-use or disinfected spatula or brush for each client",
+        "A clean spatula every time you take product out of the pot",
+        "Straight from the pump"
+      ],
+      [
+        "Records",
+        "Batch and expiry date in the client file",
+        "The details of the decanted product, until it is used up",
+        "The product name in the client file"
+      ],
+      [
+        "Storage",
+        "Closed, as the manufacturer directs, away from cleaning products",
+        "Closed, as the manufacturer directs",
+        "Closed, as the manufacturer directs"
+      ],
+      [
+        "Expiry check",
+        "At every treatment",
+        "Once a month",
+        "Once a month"
+      ]
+    ],
+    "why": "<b>Why:</b> with an active product, a mistake in identity or strength can cause a burn. So you record the batch and do not keep leftovers. With a product in a pot the risk is contamination, so the rule is a clean spatula every time you take some out."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When stock arrives",
+        "Check the label, the expiry date, that the packaging is intact, and which importer it came from."
+      ],
+      [
+        "On the shelf",
+        "Oldest at the front (what expires first goes out first). Cleaning products in a separate cupboard."
+      ]
+    ],
+    "why": "<b>Why:</b> the regulations this book follows require cleaning products to be kept apart from products for the client. Mixing up two white bottles can end up on the client's skin."
+  },
+  "equipment": [
+    "Single-use or disinfected spatulas",
+    "Small single-use containers for portions",
+    "Labels for recording the details of a decanted product",
+    "A closed cupboard for products, and a separate cupboard for cleaning products",
+    "A stock list with expiry dates",
+    "Pump dispensers, if the manufacturer supplies them"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Before use",
+      "text": "The client fills in the {{form:general}} and the {{form:treatment-consent}}, so you know about allergies before you choose a product.",
+      "why": "<b>Why:</b> an allergy to a particular ingredient rules out the product, even if it is approved and in date.",
+      "check": "The consultation form shows no allergy to an ingredient in the product.",
+      "stop": "There is an allergy to an ingredient: choose another product, and do a patch test as in 2.4."
+    },
+    {
+      "title": "When stock arrives",
+      "text": "Check each product: a clear label, the expiry date, intact packaging, and that the importer can show it has been notified to, or registered with, the cosmetics regulator.",
+      "why": "<b>Why:</b> the specification requires every product to be approved. Once a product is on the shelf, it is hard to check where it came from.",
+      "check": "Every item was checked before it went on the shelf.",
+      "stop": "There is no proper label, or the importer cannot show approval: send it back."
+    },
+    {
+      "title": "Storage",
+      "text": "In the original packaging, closed, as the manufacturer directs for temperature and light. Do not stick a handwritten label on the packaging.",
+      "why": "<b>Why:</b> changing the packaging or the label wipes out the information that lets you identify the product when there is a reaction.",
+      "check": "Every product is in its place, closed and identifiable."
+    },
+    {
+      "title": "Taking out a portion",
+      "text": "A pump or a single portion. From a pot: a clean spatula, into a single-use or disinfected container. Do not put leftovers back into the packaging.",
+      "why": "<b>Why:</b> a finger or a used spatula in the pot puts bacteria into all the product that is left.",
+      "check": "The packaging was closed straight away, and nothing went back into it."
+    },
+    {
+      "title": "Recording a decanted portion",
+      "text": "If you decant an amount into another container for use over a few days, write on it the name, manufacturer, batch and expiry date, until it is used up.",
+      "why": "<b>Why:</b> the specification requires you to keep the details of a decanted product, so that it can be identified.",
+      "check": "The container is labelled with all the details."
+    },
+    {
+      "title": "Checking expiry and condition",
+      "text": "Once a month go through the shelf. A product that has expired, changed in smell, colour or texture, or separated: it goes.",
+      "why": "<b>Why:</b> a product that has gone off can irritate the skin, even if the expiry date has not passed.",
+      "check": "There is no expired or changed product on the shelf."
+    },
+    {
+      "title": "Recording in the client file",
+      "text": "Record which products were used in the treatment. For an active product, the batch too.",
+      "why": "<b>Why:</b> when there is a reaction you know exactly what was applied, and you can report it to the importer (25.17).",
+      "check": "The file is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "The client gets the name of the active product you applied, if she asks",
+      "If a reaction appears at home, she calls you and does not apply another product to the area"
+    ],
+    "why": "<b>Why:</b> the product name lets the doctor and you identify what caused the reaction, and avoid it in future."
+  },
+  "doctor": "The procedure itself does not need a doctor. Refer the client to a doctor if a reaction to a product does not settle within 48 hours, or there are blisters, spreading swelling, or any reaction in the eyes. Difficulty breathing or swelling of the lips and tongue: call 999 at once.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "A check every time stock arrives, a shelf review once a month, and an expiry check before every use of an active product."
+      ],
+      [
+        "Records",
+        "A stock list with importers, batches and expiry dates. The details of a decanted product are kept until it is used up."
+      ]
+    ],
+    "why": "<b>Why:</b> when there is a reaction or a recall, the list shows at once which clients received the batch."
+  },
+  "tip": "UK note: in Great Britain every cosmetic product needs a responsible person established in the UK, who holds the product safety report and notifies the product on SCPN before it is sold. Hydroquinone and tretinoin are banned in cosmetics. Buy from suppliers who can confirm this. Buy active products in small sizes, even if the large size is better value. A small pack that is finished within its expiry date is safer than a large pack that changes before you finish it.",
+  "glossary": [
+    [
+      "decanting",
+      "Moving an amount of a product into another container. Allowed only into a single-use or disinfected container, and nothing goes back into the packaging."
+    ],
+    [
+      "cosmetics notification",
+      "The record that a cosmetic product has been notified to the regulator by its importer or responsible person before sale. The supplier should be able to show it."
+    ],
+    [
+      "batch",
+      "The production number printed on the packaging. It identifies all the units that were made together."
+    ]
+  ],
+  "purpose": "That every product that touches the client is approved, in date, clean and identifiable.",
+  "sources": [
+    "Ministry of Health uniform specification for licensing item 1.4a (Israel, 2026 edition): health chapter, sections 3.4.5–3.4.6 and 3.5, ban on manufacturing and compounding, Ministry of Health approval, original packaging, decanting",
+    "Business Licensing Regulations (proper sanitary conditions for non-medical businesses treating the human body) (Israel, 1992): approved products, application with a disinfected or single-use tool, separation from cleaning products",
+    "Ministry of Health Cosmetics Department notice (Israel, 2025): the \"releases formaldehyde\" warning",
+    "State Comptroller Report 69B (Israel, 2019): aesthetic treatments, peel products above the permitted concentration and self-made products"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "30 minutes a month"
+    ],
+    [
+      "Depth",
+      "Procedure, no skin treatment"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "The same procedure for everyone"
+    ],
+    [
+      "Frequency",
+      "When stock arrives and once a month"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Mixing two acids to \"make it stronger\"",
+      "Use the product as it is, as the manufacturer directs."
+    ],
+    [
+      "Putting leftover mask back into the pot",
+      "What has come out does not go back."
+    ],
+    [
+      "Dipping a finger into the cream",
+      "A clean spatula every time."
+    ],
+    [
+      "A handwritten label on an original bottle",
+      "Original packaging and labels only."
+    ],
+    [
+      "Buying from a foreign website with no importer",
+      "Only products from an importer who can show approval."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This product is approved and in date. I am taking out a portion just for you.\""
+    ],
+    [
+      "During",
+      "\"If anything stings or itches, tell me and I will remove it at once.\""
+    ],
+    [
+      "After",
+      "\"I have written in your file what I applied. If you have a reaction at home, call me.\""
+    ]
+  ]
+}

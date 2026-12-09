@@ -1,0 +1,261 @@
+{
+  "id": "25-11-minors-parental-consent",
+  "chapter": 25,
+  "chapterTitle": "Business, hygiene and safety",
+  "number": "25.11",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Treating minors: parental consent",
+  "subtitle": "Every client under 18 comes with written consent from a parent or guardian. Under this book's policy, under 16 the parent is also present at the treatment. Some treatments are never done on minors.",
+  "tags": [
+    "Work procedure",
+    "10 minutes before the treatment",
+    "Every client under 18",
+    "At every new treatment"
+  ],
+  "what": {
+    "text": "A [[minor]] needs the consent of her [[legal representative]], usually her parents, for treatment. Without that consent the agreement may not stand. In this book we are stricter: written consent for every minor, and a parent present under 16. The age of 16 is this book's safety policy, not an age set by law.",
+    "why": "<b>Why it matters:</b> a girl's skin is young and sensitive, and the decision about an active treatment belongs to the parent. Written consent protects you if the parent later says they did not know."
+  },
+  "suits": [
+    "A girl coming for her first facial (13.1) or for acne treatment",
+    "A minor asking for waxing, brow shaping, a manicure or make-up for an event",
+    "Every minor, even if she looks older or comes with a friend"
+  ],
+  "contra": {
+    "items": [
+      "A minor without a parent's written consent: do not treat. A conversation and explanation only",
+      "Sunbeds under 18: not allowed by law, even with a parent's consent",
+      "Needles and plasma under 18: do not treat, even with a parent's consent",
+      "Under 16: chemical peels, devices, needles, and tinting, lifting or lamination of lashes and brows: do not treat"
+    ],
+    "why": "<b>Why:</b> an agreement made by a minor without consent may be set aside. The law forbids sunbed use under 18. A young girl's skin and eyes are too sensitive for active products.",
+    "adapt": [
+      "Two parents: consent from one of them is enough, unless you know the other parent objects",
+      "A guardian who is not a parent: ask to see a document showing that they are the guardian",
+      "A girl with severe acne or cysts: do not treat the acne, and refer her to a dermatologist with her parent"
+    ]
+  },
+  "adjust": {
+    "intro": "Here the columns are not set by skin tone. They are set by age and the type of treatment. When you are unsure of her age, ask for ID and work in the stricter column.",
+    "who": {
+      "s": "Under 16, any treatment.",
+      "m": "Age 16–17, an active treatment: waxing, tinting, a gentle peel, extractions. No needles and no plasma.",
+      "r": "Age 16–17, a simple treatment: a gentle classic cleanse, a manicure, make-up."
+    },
+    "rows": [
+      [
+        "Written consent",
+        "Signed {{form:minor-consent}}, for each type of treatment",
+        "Signed {{form:minor-consent}}, for each type of treatment",
+        "Signed {{form:minor-consent}}"
+      ],
+      [
+        "Parent present",
+        "At every treatment",
+        "At the first treatment of each type",
+        "Not required. The parent can be reached by phone"
+      ],
+      [
+        "Treatments allowed",
+        "Gentle cleanse, classic facial, brow shaping, manicure without cutting the skin",
+        "As in the protocols for teenagers, at the low end",
+        "As in the protocols for teenagers"
+      ],
+      [
+        "Patch test",
+        "Before every new product",
+        "Before every active product",
+        "Before a new product"
+      ],
+      [
+        "Photos",
+        "Only with a parent's written consent, and for the file only",
+        "Only with a parent's written consent",
+        "Only with a parent's written consent"
+      ],
+      [
+        "Sunbeds",
+        "Not allowed",
+        "Not allowed",
+        "Not allowed"
+      ]
+    ],
+    "why": "<b>Why:</b> the younger the girl, the more it is the parent who needs to hear the explanation and see the treatment. The low end protects skin that is still developing."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When the appointment is booked",
+        "Ask her age. For a minor, send the {{form:minor-consent}} in advance, and say when the parent needs to be present."
+      ],
+      [
+        "On the day",
+        "The parent comes with ID, or the form has been filled in and signed in advance."
+      ]
+    ],
+    "why": "<b>Why:</b> when you explain in advance, there is no argument at the door. A girl who arrives alone without a form understands that this is the procedure, not a lack of trust."
+  },
+  "equipment": [
+    "{{form:minor-consent}}, {{form:general}} and {{form:treatment-consent}}",
+    "The parent's phone number in the client file",
+    "An aftercare sheet suited to her age",
+    "A chair for the parent in the treatment room"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "minor-consent",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Checking age",
+      "text": "Ask her age, and if in doubt ask for ID. Record it in the file.",
+      "why": "<b>Why:</b> girls sometimes look older than they are. A mistake about age does not release you from the duty.",
+      "check": "Her age is recorded.",
+      "stop": "The client will not say her age: treat her as a minor."
+    },
+    {
+      "title": "Parental consent",
+      "text": "The parent fills in and signs the {{form:minor-consent}} and the {{form:general}}. Write on the form exactly which treatment the consent is for.",
+      "why": "<b>Why:</b> the consent is for a specific treatment. A different treatment needs new consent.",
+      "check": "The form is signed, with the parent's name, phone number and the treatment.",
+      "stop": "There is no written consent: do not treat."
+    },
+    {
+      "title": "Explaining to the parent and the girl",
+      "text": "Explain to the parent and the girl what will be done, what to expect and what the risks are. The girl also signs the {{form:treatment-consent}} where it suits the treatment.",
+      "why": "<b>Why:</b> the girl needs to understand what is happening to her skin, and the parent needs to know what they are signing.",
+      "check": "The parent and the girl know what will happen.",
+      "stop": "The girl does not want the treatment, even if the parent does: do not treat."
+    },
+    {
+      "title": "Choosing the treatment",
+      "text": "Choose only treatments from the column for her age, at the low end. No sunbeds, and under 16 no active products.",
+      "why": "<b>Why:</b> a girl's skin reacts more strongly, and a bad first reaction can put her off skincare for years.",
+      "check": "The treatment matches the column."
+    },
+    {
+      "title": "The treatment",
+      "text": "Under 16 the parent is in the room. Explain each step before you do it.",
+      "why": "<b>Why:</b> the parent's presence protects the girl and you.",
+      "check": "Under 16, the parent is in the room for the whole treatment.",
+      "stop": "The girl becomes anxious or asks to stop: stop."
+    },
+    {
+      "title": "Records and aftercare",
+      "text": "Record the treatment and the consent in the file. Give written aftercare to the parent and the girl.",
+      "why": "<b>Why:</b> the girl does not always remember aftercare. The parent makes sure it is followed.",
+      "check": "The file and the form are kept together."
+    }
+  ],
+  "after": {
+    "items": [
+      "The parent and the girl get written aftercare",
+      "Sunscreen every morning, and no squeezing spots",
+      "A reaction, redness that does not go away, or a rash: the parent calls you"
+    ],
+    "why": "<b>Why:</b> girls tend to touch their skin and squeeze spots after a treatment. The parent is the one who will notice a reaction and call."
+  },
+  "doctor": "Refer to a dermatologist with the parent: acne with painful lumps or scars, an unclear rash, a mole that has changed, or a reaction to treatment that does not settle within 48 hours. If in the course of your work you have a reasonable suspicion of harm, abuse, neglect or an offence against a minor (anyone under 18), report it without delay to the child protection services or the police, as the law where you work requires. Do not question the minor yourself or confront her with the suspicion, and keep only factual, objective records.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Consent for each type of treatment, and a question at every visit about whether anything has changed."
+      ],
+      [
+        "Records you must keep",
+        "Signed parental consent form, consultation form, treatment record. Kept together in the client file."
+      ]
+    ],
+    "why": "<b>Why:</b> if there is a dispute with a parent, the signed form shows what was explained and what was agreed."
+  },
+  "tip": "UK note: there is no general age law for beauty treatments in England. Under 16, treat only with written consent from a parent or guardian and with a parent present; do not rely on Gillick competence, which is about medical treatment, not beauty treatment. Clients must be 18 or over by law in Scotland from 6 September 2027 for licensed procedures (such as superficial peels, microneedling, radiofrequency and light treatments), and 18+ is proposed in England. Sunbeds, tattooing and, in England, botulinum toxin and fillers are 18+ by law. Lash and brow tint products are labelled not for use under 16, and a patch test does not change that. When a girl comes for the first time with her mother, let her lead the conversation about her skin. When she feels listened to, she will come back, and she will listen to the aftercare too.",
+  "glossary": [
+    [
+      "minor",
+      "Anyone under 18. Treatment needs the consent of her legal representative."
+    ],
+    [
+      "legal representative",
+      "The person who decides on the minor's behalf. Usually the parents, sometimes an appointed guardian."
+    ],
+    [
+      "patch test",
+      "Applying a small amount of a product to a small area before a treatment, to see whether the skin reacts."
+    ]
+  ],
+  "purpose": "To treat a minor only with valid consent from a parent, and only with treatments that suit her age.",
+  "sources": [
+    "Legal Capacity and Guardianship Law, 1962 (Israel): sections 4, 5, 14 and 18",
+    "Health Warning in Tanning Salons Regulations (Israel, 2014), as approved by the Knesset: ban on tanning under 18",
+    "Knesset Research and Information Centre (Israel, 2014): medical treatment of minors and guardian consent",
+    "Ministry of Labour beauty therapy curriculum (601) and practical exam guidelines (Israel): recognising signs of abuse",
+    "Penal Law, 1977 (Israel), section 368D: duty to report suspected harm to a minor. The wording in the book follows working answers to the legal questions (December 2026), not a signed legal opinion"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "10 minutes before"
+    ],
+    [
+      "Depth",
+      "Procedure, no skin treatment"
+    ],
+    [
+      "Skin types",
+      "Every minor"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "The same procedure for everyone"
+    ],
+    [
+      "Frequency",
+      "At every new treatment"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "\"Her mum said yes on the phone\"",
+      "Written consent, on the form."
+    ],
+    [
+      "One consent for all treatments",
+      "Consent for each type of treatment."
+    ],
+    [
+      "Photographing a girl for the salon's Instagram",
+      "Only with a parent's written consent, and only what was ticked."
+    ],
+    [
+      "A strong peel for a girl's acne",
+      "The low end, and severe acne goes to a dermatologist."
+    ],
+    [
+      "Treating because \"she looks 18\"",
+      "Ask her age, and if in doubt ask for ID."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Before any treatment for a girl under 18 I need written consent from a parent. I am sending you the form now.\""
+    ],
+    [
+      "During",
+      "\"Now I am cleansing. Do you feel anything unpleasant? Tell me.\""
+    ],
+    [
+      "After",
+      "\"Here is the aftercare for you both. If there is redness or a rash, Mum calls me.\""
+    ]
+  ]
+}

@@ -1107,3 +1107,77 @@ Hebrew contradictions
 HEBREW: 23.4 says the patch test is "the day before" (table row and the "When booking" card, which cites 23.1), but 23.1 and 23.2 say two days before, because a contact allergy can take a day or two to show. Translated as written; the Hebrew 23.4 should probably say two days.
 HEBREW: 24.6 puts pregnancy and breastfeeding in the stricter column, where home exfoliation is "none", but the adapt line and the glance say a home enzyme exfoliant is allowed after a conversation. Translated as written.
 HEBREW: 24.4 gives level "Advanced" for a home care plan visit, while the other plans in chapter 24 except 24.5 are "Beginner". Possibly intended (pigment and melasma), but worth a check.
+
+## Batch 45 (25.9 to 25.18)
+
+All 10 files written to protocols-en/, `python3 -I validate_en.py` reports 0 problems. All uk_scope tags are `ok`; none left out.
+Chapter title: "Business, hygiene and safety" (chapter-titles-en.json). Israeli sources kept and marked "(Israel)".
+Reference files: protocols-en has no 25-0* files yet, and the 01-* files are in foundations-en (used those and 02-01).
+
+### Glossary labels
+- Reused as they stand: Informed consent, client file, patch test, batch, adverse reaction, allergic reaction, skin penetration,
+  treatment course, maintenance.
+- New labels: decanting, cosmetics notification (25.9; replaces Israel's Cosmetics Department), minor, legal representative,
+  professional liability insurance, public liability (for Israeli "third-party" cover), exclusion, item 1.4a (marked Israel),
+  uniform specification, self-audit, non-penetrating treatment, sealed kit, misleading, similar title, consent to publish,
+  time blocks, add-ons, frequency.
+
+### Per file (needs UK content = the UK reviewer must supply or confirm)
+- 25.9: "Ministry of Health approval" and "Hebrew label" made generic ("approved for sale", "a clear label", "notified to the
+  cosmetics regulator"). State Comptroller finding made generic ("official reviews"). The UK note gives only what the research
+  supports: a UK responsible person, a product safety report and SCPN notification, and the ban on hydroquinone and tretinoin.
+  Needs UK content: the research does not say that a salon that mixes its own products becomes the "responsible person" with
+  its own safety report, so that sentence was left out. Also needs UK content: GB labelling-language rule.
+- 25.10: Israeli privacy law and Amendment 13 made generic in the body. The UK note covers UK GDPR special category (health)
+  data, explicit written consent, security, no fixed retention period (set, justify, review, delete), and separate photo
+  consent for the file and for marketing (research section 7). No retention periods invented. "Arabic or another language" made
+  generic ("another language"). "5 years" for sterilisation records is the Israeli specification, attributed to "the
+  specification this book follows". Needs UK content: privacy notice and DPIA wording, if wanted.
+- 25.11: Israeli Legal Capacity Law made generic ("the agreement may not stand", "may be set aside"). The UK note uses the guide
+  wording for under 16 (written parental consent, parent present, no Gillick), Scotland 18+ from 6 September 2027, 18+ proposed in
+  England, and the 18+ statutes (sunbeds, tattooing, botox and fillers in England) and under-16 tint labels from research
+  section 6. The sunbed and tattoo Acts were not read directly (research says so). Needs UK content: the Israeli Penal Law
+  s.368D duty to report suspected abuse was made generic ("child protection services or the police, as the law where you
+  work requires"); the UK safeguarding route needs UK content.
+- 25.12: FLAG. Israeli "third-party" insurance is now "public liability". The UK note (public and products liability plus
+  treatment or professional liability; insurers will expect the licence once England's scheme starts) comes from the brief and
+  the uk_scope note. The research file does not cover insurance types. No insurers or amounts named. "Courts have ordered
+  therapists to pay compensation for burns" is an Israeli finding (source marked Israel) and is now stated generically.
+  Needs UK content.
+- 25.13: FLAG. Title is now "Business licence: a hygiene checklist". The body says that the checklist comes from Israel's
+  item 1.4a, and keeps the Israeli measurements (18 to 25 degrees, 300 lux, 55 degrees water, 2 m, 1.8 m tiles, 1.5 m between
+  businesses, 5-year records) as the specification's checks. "60 days' notice" became "the notice period your licence sets", the
+  Ministry of Health download became "your licensing authority", and "fire chapters 4 and 5" became "fire safety
+  requirements". The UK note uses only research sections 2 to 5: England LG(MP)A registration where adopted, London borough
+  special treatment licences, the planned England scheme with no start date, Wales special procedure licence, Scotland licence
+  from 6 September 2027. Needs UK content: the UK figures for every measurement, record-keeping period and notice period; the
+  MHRA/UKCA device rules named in the uk_scope note are not in the research and were left out.
+- 25.14: Hebrew content kept. "Uniform specification" became "the hygiene specification this book follows (1.16)", and Israeli
+  Consumer Protection Law became generic ("off-premises contract ... under consumer law"). The UK note only tells the
+  therapist to check whether her local registration or licence covers mobile work. FLAG: whether local licensing or
+  registration covers mobile work needs UK content (the research mentions Welsh approval certificates for "premises or
+  vehicle" only).
+- 25.15: FLAG. Israeli Consumer Protection Law, the Health Professions Law ("podiatrist") and the State Comptroller were made
+  generic ("consumer law", "health professions law", "regulators"). "There is no licence for beauty therapists in Israel" became
+  "unless you actually hold a licence". The UK note gives the CAP Code and ASA, no medical or unsubstantiated claims, the device
+  limit ("temporarily tones and tightens"), no "rejuvenate/restore/rebuild" and no "non-surgical facelift", and that acne and
+  rosacea claims are medicinal claims (research section 8). Needs UK content: the Israeli word lists (contra, adjust rows,
+  mistakes) need checking against CAP, and whether "podiatrist" and "chiropodist" are UK protected titles (HCPC) is not in
+  the research.
+- 25.16: "Unregistered device (25.8)" became "a device without the required registration". The October to March season row
+  was kept as the guide says. The Israeli reason ("the sun is strong most of the year in Israel") became "these months come
+  from the original edition". The UK reviewer should check the months. No UK note added; the file is `ok` with no note.
+- 25.17: MDA 101 became 999, including the adrenaline auto-injector step ("as the 999 call handler instructs"). "Ministry of
+  Health" became "the health authorities". The UK note gives the 999 and NHS 111 / NHS 24 wording (research section 10) and
+  says to tell the supplier or responsible person, with the batch. Needs UK content: the research does not cover reporting
+  serious undesirable effects of cosmetics to the responsible person (SUE) or reporting device problems to the MHRA (Yellow
+  Card), so neither is in the text.
+- 25.18: Israeli Communications Law s.30A became "the law on electronic marketing". Needs UK content: whether PECR applies
+  to service and marketing messages is not in the research. The "הסר" opt-out became "STOP". The example times are written as
+  "ten in the morning" and "five in the afternoon" (no 24-hour clock). "קליניקה" in the consent quote became "salon".
+  The source has one-line arrays; the output is indent=2, so the shape is the same.
+
+### Hebrew
+HEBREW: 25.14 contra says waxing and filing away hard skin are never done in the client's home, but the adapt line and the
+stricter column ("who.s") allow them with written confirmation from the local authority. The text is translated as written;
+the Hebrew editor may want contra to mention the exception.

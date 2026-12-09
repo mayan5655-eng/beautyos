@@ -1,0 +1,262 @@
+{
+  "id": "25-13-business-license-checklist",
+  "chapter": 25,
+  "chapterTitle": "Business, hygiene and safety",
+  "number": "25.13",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Business licence: a hygiene checklist",
+  "subtitle": "Go through the health requirements in the specification this book follows before an inspection: premises, treatment room, therapist, tools, surfaces, laundry, waste and records.",
+  "tags": [
+    "Business procedure",
+    "2–3 hours",
+    "Salon owners",
+    "Before an inspection and once a year"
+  ],
+  "what": {
+    "text": "In Israel, where this checklist comes from, a beauty salon needs a business licence under [[item 1.4a]]. The [[uniform specification]] for that item brings together the conditions of every licensing body, and its chapter 3 is the health chapter. This protocol is a checklist based on that chapter. Fire safety requirements apply too, and you check them separately. Where you work, check which licence or registration applies to your premises.",
+    "why": "<b>Why it matters:</b> working without the licence you need, or against its conditions, can lead to a closure order. A self-check before the inspection saves surprises, and the specification itself requires a [[self-audit]] plan."
+  },
+  "suits": [
+    "A salon owner before opening or before an inspection",
+    "An existing salon adding a treatment, a workstation or a partner",
+    "A therapist who works in a rented room inside someone else's business"
+  ],
+  "contra": {
+    "items": [
+      "A change to the business (a new treatment, adding waxing, expanding) without telling the licensing authority in advance: no. Give notice within the period your licence sets",
+      "A treatment that penetrates the skin without a separate cleaning area and without a sharps container: do not start",
+      "A carpet in the treatment room, or a sink without hot water: do not treat until it is fixed"
+    ],
+    "why": "<b>Why:</b> a change to the business can change the conditions of the licence. A room that does not meet the basic conditions does not allow clean work, even if the therapist is careful.",
+    "adapt": [
+      "Several types of business under one roof: separate workstations with a partition, a curtain or 1.5 metres between them",
+      "A salon that works only with single-use tools: some of the cleaning area requirements change. Check the relevant section of the specification",
+      "A new edition of the licensing conditions: check what has changed before every inspection"
+    ]
+  },
+  "adjust": {
+    "intro": "Here the columns are not set by skin tone. They are set by the type of work in the business. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "A business with treatments that penetrate the skin and instrument sterilisation.",
+      "m": "A business with reusable tools (for example in manicure and pedicure), with no treatments that penetrate the skin.",
+      "r": "A business with single-use tools and only treatments that do not penetrate the skin."
+    },
+    "rows": [
+      [
+        "Instrument cleaning area",
+        "Separate, with a clean side and a dirty side",
+        "Separate, with a clean side and a dirty side",
+        "As the specification requires for a business with no reusable tools"
+      ],
+      [
+        "Steriliser and log",
+        "Required (25.3)",
+        "According to the tools, or a single-use alternative",
+        "Not needed"
+      ],
+      [
+        "Sharps container and licensed collection",
+        "Required (25.5)",
+        "If there are sharps",
+        "If there are sharps"
+      ],
+      [
+        "Single-use gown for each client",
+        "For treatments that penetrate the skin",
+        "Not needed",
+        "Not needed"
+      ],
+      [
+        "Self-audit",
+        "A written plan and a regular internal inspection",
+        "A written plan and an internal inspection",
+        "A written plan"
+      ],
+      [
+        "Hygiene training",
+        "On joining and once a year, with a log",
+        "On joining and once a year, with a log",
+        "On joining and once a year, with a log"
+      ]
+    ],
+    "why": "<b>Why:</b> the more work with blood and sharps in the business, the more separation, equipment and records the specification requires."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before you start",
+        "Get the current edition of the licensing conditions that apply to your premises from your licensing authority."
+      ],
+      [
+        "Who goes through it",
+        "The business owner, and one more therapist who knows the day-to-day work."
+      ]
+    ],
+    "why": "<b>Why:</b> the conditions are updated, and the requirements in this book were written for a particular edition. Only the current edition counts. A therapist who does the work sees things the owner no longer notices."
+  },
+  "equipment": [
+    "The current edition of the licensing conditions for your premises",
+    "A printed checklist based on this protocol",
+    "A water thermometer",
+    "Logs: sterilisation, training, cleaning, incidents",
+    "A written self-audit plan",
+    "Clinical waste collection certificates"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Premises",
+      "text": "Check: hard, washable walls, a level tiled floor, no carpet in the treatment room, a temperature between 18 and 25 degrees, lighting of at least 300 lux at the work area, and ventilation.",
+      "why": "<b>Why:</b> washable surfaces can be disinfected. A carpet collects dirt and cannot be disinfected.",
+      "check": "Every item for the premises is ticked.",
+      "stop": "An item does not comply: write it down, and fix it before the inspection."
+    },
+    {
+      "title": "The treatment room",
+      "text": "A hand-wash sink with hot water of at least 55 degrees and cold water, liquid soap, paper towels and a bin with a lid. The sink does not splash onto the treatment area. Furniture covered in an impermeable, washable material.",
+      "why": "<b>Why:</b> without a sink in the room, the therapist goes out to wash her hands and touches doors on the way.",
+      "check": "The water runs hot, and there is liquid soap and paper."
+    },
+    {
+      "title": "The therapist",
+      "text": "Light-coloured work clothes, no jewellery on the hands, hand washing at the five moments (before a client, before an invasive treatment, after contact with body fluids, after removing gloves, after a break), gloves as in 25.1. Do not work with an infectious illness.",
+      "why": "<b>Why:</b> this is the requirement the inspector sees first, as she walks into the room.",
+      "check": "Every therapist meets the requirements."
+    },
+    {
+      "title": "Tools and products",
+      "text": "At least two sets of tools for each therapist, a reprocessing chain, that is cleaning, disinfecting and sterilising every tool after use (25.2), sterilisation pouches in date. Products approved, in date, in their original packaging, with no mixing your own (25.9).",
+      "why": "<b>Why:</b> these are the points where it is easiest to get caught out: a tool without a pouch, or a product without a label.",
+      "check": "There is no tool or product that does not meet the rules."
+    },
+    {
+      "title": "Surfaces, laundry and waste",
+      "text": "Disinfection at the start of the day and between clients (25.4), a closed basket for dirty laundry, laundry at the required temperature, a sharps container and licensed collection (25.5).",
+      "why": "<b>Why:</b> these are the requirements that stop infection passing between clients through the surface, the towel and the waste.",
+      "check": "Everything is in place, and the certificates are on file."
+    },
+    {
+      "title": "Cleaning area",
+      "text": "2 metres from the treatment area, or a partition, door or curtain. A clean side and a dirty side, wall tiles up to a height of 1.8 metres, two sinks or a divided sink with half a metre of worktop on each side.",
+      "why": "<b>Why:</b> a cleaning area right next to the couch splashes dirty water onto the treatment area.",
+      "check": "The area meets the measurements."
+    },
+    {
+      "title": "Records and monitoring",
+      "text": "Client forms ({{form:general}} and {{form:treatment-consent}}), sterilisation and calibration log, training log, self-audit plan, waste collection certificates, device files (25.8). Keep them for 5 years. Tell the licensing authority about any change to the business in advance, within the notice period your licence sets.",
+      "why": "<b>Why:</b> at an inspection, what is not recorded counts as not done.",
+      "check": "All the records are available in one place.",
+      "stop": "A record is missing: start recording from today, and do not fill in backwards."
+    }
+  ],
+  "after": {
+    "items": [
+      "Clients see a clean, tidy salon with visible procedures",
+      "You can display the licence and the hygiene procedure where clients can see them"
+    ],
+    "why": "<b>Why:</b> a business that shows its procedures builds trust, and a client who sees them understands why the treatment costs what it does."
+  },
+  "doctor": "The checklist does not need a doctor. It covers the procedures that protect against infection, and if there are still signs of infection after a treatment (local heat, swelling, pus), refer the client to a doctor, and check which step of the procedure failed.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Before every inspection, once a year as a full self-check, and at every change to the business."
+      ],
+      [
+        "Records",
+        "The full, signed checklist goes into the self-audit file. Keep it for 5 years."
+      ]
+    ],
+    "why": "<b>Why:</b> the specification requires a self-audit plan and internal inspections. A signed, dated checklist is the proof."
+  },
+  "tip": "UK note: the UK position is different from the Israeli licence this checklist is based on, so use the checklist as a hygiene self-audit and ask your local authority what applies to your premises. In England, where the council has adopted the rules, tattooing, semi-permanent skin colouring, cosmetic piercing and electrolysis need registration of the person and the premises. In London, each borough licenses special treatments (such as massage and light or electrical treatments), and boroughs read the list differently. England's national licensing scheme for non-surgical cosmetic procedures is planned but has no start date. Wales requires a special procedure licence for acupuncture, body piercing, electrolysis and tattooing (including semi-permanent make-up). Scotland requires a licence for procedures such as superficial peels, microneedling under 1.5 mm, radiofrequency and light treatments from 6 September 2027. Go through the checklist once with the eyes of a new client: what does she see when she walks into the room? A towel on a chair, an open tool on the trolley, a small rug by the couch. These are the things the inspector sees first.",
+  "glossary": [
+    [
+      "item 1.4a",
+      "The entry in Israel's list of businesses that need a licence: non-medical treatments of the body, including beauty salons, manicure and pedicure, and tanning salons."
+    ],
+    [
+      "uniform specification",
+      "A document that brings together all the licence conditions of the approving bodies for one type of business (Israel)."
+    ],
+    [
+      "self-audit",
+      "A written plan that sets out what is checked, by whom and how often. The uniform specification requires one."
+    ]
+  ],
+  "purpose": "That the business meets all the health requirements of its licence, and that you can show it at an inspection.",
+  "sources": [
+    "Ministry of Health uniform specification for licensing item 1.4a (Israel, 2026 edition): health chapter, sections 3.4 to 3.21, premises, treatment room, therapist hygiene, cleaning area, keeping records, 60 days' notice of changes, training and self-audit",
+    "Business Licensing Regulations (proper sanitary conditions for non-medical businesses treating the human body) (Israel, 1992): premises, temperature, lighting, furniture, bins, two sets of tools",
+    "Business Licensing Law (Israel, 1968) and Business Licensing Order: a beauty and cosmetics salon needs a licence"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "2–3 hours"
+    ],
+    [
+      "Depth",
+      "Procedure, no skin treatment"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "The same procedure for everyone"
+    ],
+    [
+      "Frequency",
+      "Before an inspection and once a year"
+    ],
+    [
+      "Level",
+      "Business owners"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Working to an old edition of the licensing conditions",
+      "Get the current one before every check."
+    ],
+    [
+      "Adding a treatment and telling the authority afterwards",
+      "Give notice before the change, within the period your licence sets."
+    ],
+    [
+      "Filling in logs backwards before an inspection",
+      "Record in real time, and carry on from today."
+    ],
+    [
+      "Forgetting fire safety",
+      "Check the fire safety requirements too."
+    ],
+    [
+      "A UV cabinet used as a \"steriliser\"",
+      "A UV cabinet is for storage only."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Every tool here is cleaned and disinfected after every client, following the hygiene rules we work to.\""
+    ],
+    [
+      "During",
+      "\"This is the hand-wash sink in the room. I wash my hands before every client.\""
+    ],
+    [
+      "After",
+      "\"The towels go for a hot wash, and the workstation is disinfected before the next client.\""
+    ]
+  ]
+}
