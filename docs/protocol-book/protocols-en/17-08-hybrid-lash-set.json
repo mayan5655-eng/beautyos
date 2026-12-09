@@ -1,0 +1,320 @@
+{
+  "id": "17-08-hybrid-lash-set",
+  "chapter": 17,
+  "chapterTitle": "Lashes",
+  "number": "17.8",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Hybrid lash set",
+  "subtitle": "A mix of classic extensions and volume fans in one set: a look between natural and full, where each lash gets what it can carry.",
+  "tags": [
+    "Depth: on the lash, no contact with the skin",
+    "120 minutes",
+    "Everyone",
+    "Infill every 2–3 weeks"
+  ],
+  "what": {
+    "text": "In a hybrid set some lashes get one classic extension (17.6) and some get a small [[fan]] (17.7). The decision depends on the lash: a strong, mature lash can carry a fan, while a fine lash or a [[young lash]] gets a classic extension or is left without. The result is fuller than classic and softer than volume.",
+    "why": "<b>Why it works:</b> the lash line is not even: it has thick lashes, fine lashes and young lashes. When you match each lash with its own extension, the set looks full without any lash carrying too much. The classic extensions give definition, and the fans fill gaps."
+  },
+  "suits": [
+    "A client who wants more than classic but not a very full look",
+    "An uneven lash line, with sparse areas",
+    "A client moving gradually from classic to volume",
+    "Pregnancy and breastfeeding: only after a conversation, and following the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "Eye infection, a stye, or an eye that is red, swollen or watering, or active [[eyelid inflammation (blepharitis)]]: do not treat until the eye is healthy",
+      "Eye surgery or eye treatment that has not yet healed: no",
+      "Fresh [[permanent make-up]] on the lash line: not until it has fully healed",
+      "A known allergy to cyanoacrylate adhesive, to formaldehyde or to extensions: no",
+      "[[dry eye]] that is treated with drops or is troublesome, or recurring [[eyelid inflammation (blepharitis)]]: no",
+      "Lashes that are being pulled out ([[trichotillomania]]) or lash loss during chemotherapy: do not attach extensions",
+      "Natural lashes that have thinned along the whole line: no hybrid. A break (17.15) or a light classic set"
+    ],
+    "why": "<b>Why:</b> in a series of 107 patients with complications from lash extensions, most of the problems were adhesive or remover getting into the eye, and allergic eyelid inflammation from the adhesive. All the adhesives tested released formaldehyde. An eye that is already dry, irritated or unwell is harmed more quickly.",
+    "adapt": [
+      "Pregnancy and breastfeeding: only after a conversation, and following the stricter column. A well-ventilated room, lying with the head slightly raised, and breaks as needed. If she is hesitant, postpone and offer a gentle classic facial (3.1)",
+      "An eye that is sensitive to vapour: fewer fans, more classic extensions, and less adhesive",
+      "Young, short lashes: leave them without an extension, or give them the lightest one"
+    ]
+  },
+  "adjust": {
+    "intro": "Here the decision is made lash by lash, by thickness and maturity. The overall group follows the {{form:brows-lashes}} and the eye. The [[Fitzpatrick scale]] is relevant only to irritation of the skin around the eye.",
+    "who": {
+      "s": "Fine lashes, a sensitive eye, a past allergy that is not active, pregnancy and breastfeeding, a first hybrid set.",
+      "m": "Healthy lashes, has worn extensions before with no reaction.",
+      "r": "Thick lashes, a regular client."
+    },
+    "rows": [
+      [
+        "Ratio of classic to fans",
+        "Mostly classic, fans only in gaps",
+        "About half and half, by the lashes",
+        "By the lashes"
+      ],
+      [
+        "Which lash gets a fan",
+        "Only thick, mature lashes",
+        "Mature lashes",
+        "Mature lashes"
+      ],
+      [
+        "Fan size",
+        "Small",
+        "Small to medium",
+        "Medium"
+      ],
+      [
+        "Young lashes",
+        "No extension",
+        "A light classic extension, or none",
+        "A light classic extension"
+      ],
+      [
+        "Amount of adhesive",
+        "Minimal",
+        "A little",
+        "A little"
+      ],
+      [
+        "Ventilation",
+        "Strong, with a break",
+        "Good",
+        "Good"
+      ]
+    ],
+    "why": "<b>Why:</b> a young lash is not yet ready to carry weight. An extension on it makes it fall sooner. The more fans there are, the more adhesive near the eye, so in the stricter column most of the set is classic."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before",
+        "Look at the lash line with a comb: where it is thick, where it is sparse, where the lashes are young. Plan a map."
+      ],
+      [
+        "Patch test",
+        "If this is her first time with extensions, following 17.11."
+      ]
+    ],
+    "why": "<b>Why a map:</b> a good hybrid looks deliberate. Without a plan, the fans bunch in one place and the classic extensions in another."
+  },
+  "equipment": [
+    "Classic extensions and volume extensions",
+    "[[cyanoacrylate adhesive]], in date",
+    "Gel pads",
+    "Dedicated tweezers after [[high-level disinfection]]",
+    "Oil-free cleanser, disposable lash combs",
+    "Good ventilation",
+    "A cream or gel [[adhesive remover]]",
+    "[[sterile eyewash solution]]"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "brows-lashes",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, forms and checking the eye",
+      "text": "The client fills in the {{form:general}}, the {{form:brows-lashes}} and the {{form:treatment-consent}}. Ask about allergy to adhesives and to formaldehyde, [[dry eye]], eye drops, lenses, lash pulling and pregnancy. Look at the rim of the eyelid and at the natural lashes.",
+      "why": "<b>Why look at the rim of the eyelid:</b> flakes, redness or debris at the base of the lashes are a sign of [[eyelid inflammation (blepharitis)]] or [[demodex]]. Extensions on an eyelid like that make it worse.",
+      "check": "The eye and eyelid are healthy, there is no known allergy, and an [[adhesive patch test]] has been done if this is the first time (17.11).",
+      "stop": "Something on the \"when not to treat\" list applies: do not attach."
+    },
+    {
+      "title": "Preparation and pads",
+      "text": "The client removes her [[contact lenses]] and lies down. Clean the lashes with an oil-free cleanser and dry them. With her eyes closed, place a [[gel pad]] over the lower lashes, on the skin and not on the eye.",
+      "why": "<b>Why not on the eye:</b> in a series of patients with complications, pads that touched the eye caused scratches on the surface of the eye.",
+      "check": "The pad is on the skin, and the client cannot feel it on her eye.",
+      "stop": "She feels stinging or a prickle in the eye: reposition it."
+    },
+    {
+      "title": "Ventilation and adhesive",
+      "text": "Make sure the room is well ventilated. A small, fresh drop of [[cyanoacrylate adhesive]], kept away from the client's face, replaced as the manufacturer directs.",
+      "why": "<b>Why ventilation:</b> the adhesive gives off vapour and [[formaldehyde]]. In still air they irritate the eyes and the airways, yours too.",
+      "check": "The air is moving, the adhesive is fresh."
+    },
+    {
+      "title": "Attaching",
+      "text": "Work lash by lash following the map: a thick, mature lash gets a small fan, a medium lash a classic extension, and a young lash is left or gets a light classic extension. Every attachment after isolation, a small gap away from the eyelid.",
+      "why": "<b>Why lash by lash:</b> the decision is made by what the lash can carry, not by the density you would like.",
+      "check": "The spread is even, and no lash is overloaded.",
+      "stop": "Tears, burning, or the eye opens: stop, ventilate and check. Pain or redness in the eye: following 17.16."
+    },
+    {
+      "title": "Checking and finishing",
+      "text": "Go through all the lashes with a comb: every natural lash separate, no adhesive on the eyelid, no extension joining two lashes. Wait as the manufacturer directs, remove the pads gently, and only then does she open her eyes.",
+      "why": "<b>Why check for joined lashes:</b> two natural lashes stuck together are not replaced on their own. One of them is torn out when it is due to fall, which hurts and weakens the lash line.",
+      "check": "All the lashes are separate and the eye is calm."
+    }
+  ],
+  "after": {
+    "items": [
+      "For the first hours, no water, steam or sauna on the lashes, following the manufacturer's instructions",
+      "Clean the lash line every day with an oil-free cleanser (17.13)",
+      "No oil-based make-up remover, no rubbing and no pulling out extensions",
+      "Redness, itching, swelling, pain or sensitivity to light: call the salon straight away",
+      "Infill every two to three weeks (17.9)"
+    ],
+    "why": "<b>Why no water in the first hours:</b> the adhesive carries on curing for hours after the treatment. Water and steam weaken the bond, and also increase the release of vapour near the eye."
+  },
+  "doctor": "Refer to an eye doctor or A&E if there is: pain in the eye, sensitivity to light, blurred vision, redness that does not pass, discharge, or a feeling of something in the eye that does not go away. Swelling, itching and redness of the eyelids in the hours or days afterwards (suspected allergy to the adhesive): her GP the same day, or NHS 111 (NHS 24 in Scotland). Remove the extensions only if it can be done safely and without irritating the eye; otherwise refer her as she is.",
+  "series": {
+    "cards": [
+      [
+        "Infill",
+        "Every two to three weeks (17.9)."
+      ],
+      [
+        "Records you must keep",
+        "Ratio of classic to fans, fan size, lengths, adhesive, any reaction, the condition of the natural lashes."
+      ]
+    ],
+    "why": "<b>Why record the ratio:</b> at the infill you keep the same look, or go lighter if the natural lashes have weakened."
+  },
+  "tip": "A hybrid set is also the best way to reduce the load gradually for a volume client whose lashes have started to thin. At the next infill, replace some of the fans with classic extensions, and the look hardly changes.",
+  "glossary": [
+    [
+      "fan",
+      "Several very fine extensions joined at one base and attached together to one natural lash."
+    ],
+    [
+      "cyanoacrylate adhesive",
+      "The adhesive used for lash extensions. It cures with the moisture in the air and gives off vapour. The main suspect in allergy is the formaldehyde it releases."
+    ],
+    [
+      "lash isolation",
+      "Separating one natural lash from its neighbours before attaching, so that each lash grows and falls out on its own."
+    ],
+    [
+      "traction alopecia",
+      "Loss of natural lashes when the extension is too heavy or too long for the lash that carries it."
+    ],
+    [
+      "formaldehyde",
+      "A substance released from lash adhesive as it cures. It irritates the eye and can cause allergy."
+    ],
+    [
+      "gel pad",
+      "A thin gel pad placed over the lower lashes while you work on the upper lashes. It must sit on the skin and not touch the eye itself."
+    ],
+    [
+      "adhesive remover",
+      "A cream or gel product that dissolves extension adhesive. It stays where it is applied, so it is safer near the eye than a liquid remover."
+    ],
+    [
+      "dry eye",
+      "An eye that does not make enough tears, or whose tears evaporate quickly. It feels gritty and burns. Extensions and adhesive can make it worse."
+    ],
+    [
+      "eyelid inflammation (blepharitis)",
+      "Redness, itching and flaking on the rim of the eyelid, near the lash roots. A condition that an eye doctor diagnoses and treats."
+    ],
+    [
+      "demodex",
+      "A tiny mite that lives in the lash follicles. When the lash line is not kept clean it multiplies and causes itching and inflammation on the rim of the eyelid."
+    ],
+    [
+      "trichotillomania",
+      "A recurring urge to pull out hair, including lashes and brows. A condition treated by mental health professionals. Extensions cannot be attached to a lash that has been pulled out."
+    ],
+    [
+      "contact lenses",
+      "Lenses worn on the surface of the eye. Take them out before any chemical treatment or adhesive work near the eye, because product or vapour trapped underneath irritates the eye."
+    ],
+    [
+      "high-level disinfection",
+      "The disinfection that the hygiene specification requires for tools that touch skin that may not be intact, such as tweezers. By heat or by a product, following the manufacturer. A tool that has touched blood goes for sterilisation."
+    ],
+    [
+      "sterile eyewash solution",
+      "Sterile saline for rinsing the eyes. A sealed, in-date bottle is always on the trolley for every lash or brow treatment."
+    ],
+    [
+      "permanent make-up",
+      "Pigment implanted into the skin with needles to draw a brow or a line. After every session the skin must heal completely before any treatment in the area."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest and burns quickly, type VI the darkest. The darker the skin, the more easily irritation leaves a mark."
+    ],
+    [
+      "adhesive patch test",
+      "Attaching a small number of extensions before a first set, and checking again at least two days later (17.11)."
+    ],
+    [
+      "young lash",
+      "A new lash still in its growth phase: shorter and finer, and not yet at its full length. It cannot hold weight yet. A mature lash is a lash at its full length and thickness."
+    ]
+  ],
+  "purpose": "To combine classic and volume so that each natural lash carries only what suits it.",
+  "sources": [
+    "Amano and colleagues, 2012: 107 cases of eye complications from lash extensions (adhesive, remover, pads, removal under pressure)",
+    "Review on lash extensions and dry eye: formaldehyde in adhesive, demodex and debris on the lash line",
+    "Survey of side effects among users of artificial lashes: heaviness, watering, itching, lash loss",
+    "US Food and Drug Administration, safety page on eye-area cosmetics: lash and brow tints and eye injuries, extensions and adhesives",
+    "Accepted professional knowledge not verified in an open source (flagged for professional review): a small gap from the eyelid, weight and length matched to the natural lash"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "120 minutes"
+    ],
+    [
+      "Depth",
+      "On the lash, no contact with the skin"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Infill every 2–3 weeks"
+    ],
+    [
+      "Level",
+      "Very advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "A fan on a young lash",
+      "A young lash is left without, or gets a light classic extension."
+    ],
+    [
+      "Fans bunched in one area",
+      "A map beforehand, and an even spread."
+    ],
+    [
+      "Starting without checking the line with a comb",
+      "Check every area first."
+    ],
+    [
+      "Deciding by the photo she brought",
+      "Decide by her own lashes."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"We will mix them: small fans where the lash is strong, and a single extension where it is delicate.\""
+    ],
+    [
+      "During",
+      "\"Do you feel any burning? I will stop and ventilate, and we will carry on only when it passes.\""
+    ],
+    [
+      "After",
+      "\"Clean them every evening with no oil, and I will see you for an infill in two to three weeks.\""
+    ]
+  ]
+}
