@@ -1,0 +1,172 @@
+{
+  "id": "04-40-tranexamic-serum-tone",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.40",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Cosmetic tranexamic serum for an even skin tone",
+  "subtitle": "For melasma or brown marks after spots: layers of cosmetic tranexamic serum and niacinamide, with no heat and no exfoliation.",
+  "tags": ["Depth: skin surface only", "45 minutes", "Pigmentation, melasma, marks after acne", "Course, every 3–4 weeks"],
+  "purpose": "To improve evenness of tone with layers of gentle brightening ingredients, in a treatment that does not irritate the skin and so also suits skin prone to pigmentation.",
+  "what": {
+    "text": "In cosmetics, [[tranexamic acid]] is a brightening ingredient applied to the skin at a cosmetic strength. It slows the signals that make the pigment cells work harder after sun or inflammation. In the treatment you apply several thin layers of tranexamic serum, add a layer of [[niacinamide]], and seal with a cool mask. There is no exfoliation and no heat here, so this treatment also suits clients who cannot have a peel.",
+    "why": "<b>Why it works:</b> a brown mark is excess pigment. Ingredients that slow its production, applied consistently and without irritating the skin, lighten it gradually. Two ingredients that work in different ways work better together, and thin layers let the skin absorb each one. Tranexamic acid in tablet form is a medical treatment, and it is not part of this protocol."
+  },
+  "suits": [
+    "Stable melasma, as part of a course or between 4.38 treatments",
+    "Brown marks left after spots ([[PIH]], see also 4.22)",
+    "Uneven tone in sensitive skin that does not tolerate acids",
+    "All skin tones, including darker skin ([[Fitzpatrick scale]] IV–VI)"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no. Tranexamic acid is an acid, and you do not brighten in pregnancy and breastfeeding. Offer 13.16 and plan the course for after breastfeeding",
+      "A patch that is not symmetrical, raised, changing or bleeding: do not treat it, and refer to a doctor",
+      "Sunburn, a fresh tan, infection, an open wound or an active herpes sore: postpone",
+      "Active acne with many inflamed spots: calm the acne first (4.2 or 4.3), and only then brighten"
+    ],
+    "why": "<b>Why wait with acne:</b> every new spot produces a new mark. Brightening without calming the acne is work that never ends.",
+    "adapt": [
+      "A client using a brightening cream from a doctor: add no brighteners at home, and ask her to let her doctor know",
+      "Sensitive skin or rosacea: follow the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group using the [[Fitzpatrick scale]], the {{form:skin-assessment}} and how the skin reacted to brighteners in the past. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), melasma, sensitive skin.",
+      "m": "Medium skin with marks after spots.",
+      "r": "Fair, thick skin that has already tolerated the serum."
+    },
+    "rows": [
+      ["Tolerance test", "On the jawline, a week before", "On the jawline, at the start of the treatment", "On the jawline, at the start of the treatment"],
+      ["Tranexamic layers", "One layer", "2 layers", "Up to 3 layers following the manufacturer's instructions"],
+      ["Niacinamide", "Only if tested separately", "One layer", "One layer"],
+      ["Heat", "None", "None", "None"],
+      ["Mask", "Cold alginate", "Alginate or gel", "Alginate or gel"],
+      ["Interval", "4 weeks", "3–4 weeks", "3 weeks"]
+    ],
+    "why": "<b>Why one layer in the stricter column:</b> even a gentle brightener can irritate when there is a lot of it, and irritation on darker skin adds a mark. Start low and add more only after a treatment with no reaction."
+  },
+  "prep": {
+    "cards": [
+      ["Two weeks before", "Tinted sunscreen every morning, no scrubs and no new products."],
+      ["On the day", "No make-up. Take photos in the same lighting, only with written consent."]
+    ],
+    "why": "<b>Why no new products:</b> if the skin reacts during the treatment, you need to know what caused it."
+  },
+  "equipment": [
+    "Gentle fragrance-free cleanser",
+    "Towels and cool water",
+    "Cosmetic tranexamic serum",
+    "Niacinamide serum",
+    "Cool alginate or gel mask",
+    "Fragrance-free moisturiser",
+    "Tinted mineral sunscreen SPF 30 or higher"
+  ],
+  "forms": ["general", "treatment-consent", "skin-assessment"],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. Complete the {{form:skin-assessment}}: where the marks come from (spots, sun, pregnancy), when they appeared and what she has tried.",
+      "why": "<b>Why ask where they come from:</b> a mark after a spot, melasma and a sun spot look similar, but the progress and the expectations are different.",
+      "check": "The type of pigmentation is clear and there is no suspicious patch.",
+      "stop": "A patch that is not symmetrical, raised or changing: do not treat it, and refer."
+    },
+    {
+      "title": "Cool cleanse and mapping",
+      "text": "Gentle cleanser with cool water, removing with pressing movements. Mark the patches on the form.",
+      "why": "<b>Why cool:</b> heat triggers pigment, especially in melasma.",
+      "check": "The skin is clean and the map is complete."
+    },
+    {
+      "title": "Tolerance test",
+      "text": "A drop of the tranexamic serum and of the niacinamide on the jawline, and wait a few minutes. In the stricter column the test was done a week before.",
+      "why": "<b>Why:</b> two different ingredients, and the skin can react to either of them. If tingling appears, you know which ingredient to leave out.",
+      "check": "No tingling or redness.",
+      "stop": "A reaction to one of the serums: do not use it today."
+    },
+    {
+      "title": "Tranexamic layers",
+      "text": "A thin layer of tranexamic serum over the whole face, pressed in with your palms. Wait for it to absorb, and only then apply another layer following the table.",
+      "why": "<b>Why wait between layers:</b> a layer on top of a wet layer just mixes in and stays on the skin. A layer that has absorbed makes room for the next.",
+      "check": "Each layer has absorbed before the next.",
+      "stop": "Heat, tingling or redness: do not add another layer."
+    },
+    {
+      "title": "Niacinamide layer",
+      "text": "One layer of niacinamide over the whole face, pressed in.",
+      "why": "<b>Why another ingredient:</b> niacinamide slows the transfer of pigment to the upper skin cells and calms the skin. It complements the tranexamic acid.",
+      "check": "The serum absorbs with no reaction."
+    },
+    {
+      "title": "Cool mask",
+      "text": "Alginate mixed with cold water, or a cool gel, over the layers, avoiding the eye area. While the mask is on, massage the hands. Remove following the manufacturer's instructions.",
+      "why": "<b>Why a sealing mask:</b> the mask stops the serums evaporating and keeps the skin cool.",
+      "check": "The mask is off and the skin is calm.",
+      "stop": "Itching or stinging: remove at once."
+    },
+    {
+      "title": "Finish and protection",
+      "text": "Moisturiser and a tinted mineral sunscreen in a generous layer.",
+      "why": "<b>Why tinted:</b> pigmentation also darkens from visible light, and the tint blocks some of it.",
+      "check": "The client knows how much sunscreen to apply."
+    },
+    {
+      "title": "Home routine",
+      "text": "Recommend one brightening serum at home, morning or evening as the manufacturer directs, and sunscreen every morning. Do not add any further brighteners.",
+      "why": "<b>Why only one:</b> several brighteners together at home raise the chance of irritation, and irritation darkens.",
+      "check": "The client has a simple plan."
+    }
+  ],
+  "after": {
+    "items": [
+      "Tinted sunscreen every morning, and reapply when outdoors",
+      "No heat on the face: sauna, hot tub, hot showers",
+      "Do not squeeze spots, every spot is a new mark",
+      "One brightening serum at home, without adding more"
+    ],
+    "why": "<b>Why:</b> brightening is slow, and any sun, heat or spot sets it back."
+  },
+  "doctor": "Refer to a doctor if: there is a patch that is not symmetrical, raised, rough or changing. Acne with lumps or scars that keeps producing new marks. The pigmentation does not improve after a full course and consistent protection. The client asks about tranexamic acid tablets: that is a medical treatment decided by a doctor.",
+  "series": {
+    "cards": [
+      ["Course", "4–6 treatments every 3–4 weeks. A visible change usually comes after about two months."],
+      ["Records you must keep", "Photos in the same lighting, the number of layers at each treatment and how the skin reacted."]
+    ],
+    "why": "<b>Why record the layers:</b> that way you build up gradually and know exactly where to step back to if the skin reacted."
+  },
+  "tip": "With marks after spots, ask first whether the acne is under control. A client who keeps getting spots needs acne treatment first, otherwise you will lighten one mark and two new ones will appear.",
+  "glossary": [
+    ["tranexamic acid", "An ingredient applied to the skin in cosmetics to reduce pigmentation. In tablet form it is a medicine, and using it that way is a doctor's decision."],
+    ["niacinamide", "A form of vitamin B3. A cosmetic ingredient that calms the skin and helps even out skin tone."],
+    ["PIH (post-inflammatory hyperpigmentation)", "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."],
+    ["Fitzpatrick scale", "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest."]
+  ],
+  "sources": [
+    "Review of the treatment of pigmentation (PMC11840225): tranexamic acid and niacinamide as cosmetic brighteners, oral tranexamic acid as a medical treatment",
+    "American Academy of Dermatology (AAD): dark spots and melasma",
+    "Public descriptions of brightening treatments with tranexamic acid and niacinamide from professional skincare companies (background research, no wording copied)"
+  ],
+  "reviewed": null,
+  "glance": [
+    ["Time", "45 minutes"],
+    ["Depth", "Skin surface only"],
+    ["Skin types", "All tones"],
+    ["Pregnancy and breastfeeding", "No. Offer 13.16"],
+    ["Frequency", "Every 3–4 weeks"],
+    ["Level", "Beginner"]
+  ],
+  "mistakes": [
+    ["Many layers at the very first treatment", "Start at the lowest number of layers in the table and add only at the next treatment."],
+    ["Applying a layer over a wet layer", "Wait for each layer to absorb."],
+    ["Brightening while the acne is active", "Calm the acne first."],
+    ["Giving the client three brighteners for home", "One brightener and sunscreen."]
+  ],
+  "say": [
+    ["Before", "\"Today we will not exfoliate or use heat. We will apply a few layers of a gentle brightening serum and seal it with a cool mask.\""],
+    ["During", "\"If you feel heat or tingling between the layers, tell me and I will stop.\""],
+    ["After", "\"The change in the marks is slow, about two months. What makes the difference is the sunscreen every morning.\""]
+  ]
+}

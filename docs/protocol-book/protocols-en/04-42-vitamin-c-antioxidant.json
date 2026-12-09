@@ -1,0 +1,167 @@
+{
+  "id": "04-42-vitamin-c-antioxidant",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.42",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Vitamin C antioxidant brightening facial",
+  "subtitle": "For dull skin with the first signs of pigmentation: vitamin C at three points in the treatment, in the cleansing powder, the mask and the finishing serum.",
+  "tags": ["Depth: skin surface only", "50 minutes", "Dull skin, early pigmentation", "Every 3–4 weeks"],
+  "purpose": "To give the skin back its radiance and improve uneven tone at an early stage, using vitamin C brought into the treatment at three different points.",
+  "what": {
+    "text": "Vitamin C is an [[antioxidant]] that protects the skin from sun and pollution damage and helps even out skin tone. In this treatment it comes in three times: in an enzyme cleansing powder activated with water, in the mask, and in the serum that stays on the skin at the end. In between there is a massage that brings colour back to the cheeks.",
+    "why": "<b>Why it works:</b> pure vitamin C ([[ascorbic acid]]) is sensitive to light and air and breaks down quickly. When it comes in several forms and at several stages, the skin receives it throughout the treatment. The powder removes dead cells and opens the way, the mask calms and brightens, and the serum stays on to protect all day."
+  },
+  "suits": [
+    "Dull, greyish skin with no radiance",
+    "Early pigmentation and uneven tone",
+    "Young to mature skin exposed to sun and city pollution",
+    "All skin tones, including darker skin ([[Fitzpatrick scale]] IV–VI)"
+  ],
+  "contra": {
+    "items": [
+      "A spot that is changing, bleeding or irregular: do not treat it, and refer to a doctor",
+      "Sunburn, infection, an open wound or an active herpes sore: postpone",
+      "A previous reaction to vitamin C products (strong stinging or a rash): do not use it, and switch to another antioxidant"
+    ],
+    "why": "<b>Why:</b> vitamin C in its acidic form stings some sensitive skin. A previous reaction is a clear sign that this skin does not tolerate it.",
+    "adapt": [
+      "Sensitive skin or rosacea: choose a gentle form of vitamin C (a stable derivative) and skip the powder",
+      "Pregnancy and breastfeeding: only after a conversation. A gentle vitamin C derivative only, and either skip the enzyme powder or use it carefully for a short time",
+      "Darker skin: follow the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group using the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), sensitive skin or rosacea, pregnancy and breastfeeding.",
+      "m": "Normal dull skin, fair to medium.",
+      "r": "Thick, oily skin that has already had this treatment with no stinging."
+    },
+    "rows": [
+      ["Form of vitamin C", "A stable, gentle derivative", "By skin type", "By skin type"],
+      ["Cleansing powder", "Skip, or a gentle powder for a short time", "Powder following the manufacturer", "Powder following the manufacturer"],
+      ["Warmth", "No steam", "A warm towel", "Steam from a distance, briefly"],
+      ["Extractions", "None", "Only ripe blackheads", "Up to 10 minutes"],
+      ["Massage", "Light", "Medium", "Medium"],
+      ["Interval", "4 weeks", "3–4 weeks", "3 weeks"]
+    ],
+    "why": "<b>Why:</b> on sensitive skin the acidic form of vitamin C can sting, and on darker skin irritation leaves a mark ([[PIH]]). A gentle derivative works more slowly, but without irritation."
+  },
+  "prep": {
+    "cards": [
+      ["When booking", "Ask her to arrive without make-up and not to exfoliate at home for two days before."],
+      ["Before you start", "Consultation form. Ask about previous reactions to vitamin C."]
+    ],
+    "why": "<b>Why no home exfoliation:</b> skin that has already been exfoliated reacts more strongly to the powder and to vitamin C."
+  },
+  "equipment": [
+    "Oil cleanser and gentle cleanser",
+    "Enzyme cleansing powder with vitamin C",
+    "Fan brush and a small bowl",
+    "Mask with vitamin C",
+    "Vitamin C serum in a dark, closed bottle",
+    "Massage cream, moisturiser and sunscreen SPF 30 or higher",
+    "Gloves, gauze and skin antiseptic"
+  ],
+  "forms": ["general", "treatment-consent", "skin-assessment", "pregnancy"],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. At the first treatment, complete the {{form:skin-assessment}}.",
+      "why": "<b>Why:</b> the treatment looks simple, but sensitivity to vitamin C, pregnancy or a suspicious spot changes it.",
+      "check": "The form is signed and nothing on the \"when not to treat\" list applies.",
+      "stop": "A suspicious spot or infection: do not treat, and refer."
+    },
+    {
+      "title": "Double cleanse and mapping",
+      "text": "Oil cleanser, then a gentle cleanser. Under the lamp, mark the pigmentation, dullness and blockages.",
+      "why": "<b>Why:</b> the mapping decides whether there are extractions, and where the patches are that the serum needs to cover well.",
+      "check": "The make-up is off and the map is recorded."
+    },
+    {
+      "title": "First point: vitamin C powder",
+      "text": "Mix a little powder with water in a small bowl until it foams or forms a paste, and apply with a fan brush. Massage gently in small circles for the time in the manufacturer's instructions, and remove with lukewarm water.",
+      "why": "<b>Why mix it only now:</b> the powder only starts working when it meets water. Mixing it in advance wastes it.",
+      "check": "The skin is smooth and even.",
+      "stop": "Tingling or redness: remove at once."
+    },
+    {
+      "title": "Softening and extractions following the table",
+      "text": "Warmth following the table, and extractions only of what comes out with gentle pressure. Then antiseptic.",
+      "why": "<b>Why so few:</b> the aim here is radiance. Lots of extractions leave redness that hides exactly the result you want.",
+      "check": "The blockages that came out came out easily.",
+      "stop": "Blood or pain: leave the pore alone."
+    },
+    {
+      "title": "Massage",
+      "text": "10 minutes with massage cream, from the centre outwards and from the bottom up, finishing with lymphatic strokes. Pressure follows the table.",
+      "why": "<b>Why:</b> massage brings blood to the skin and gives it back its colour, and with dull skin that is part of the result the client sees.",
+      "check": "The cheeks have colour and the client is at ease.",
+      "stop": "Inflamed spots in an area: skip it."
+    },
+    {
+      "title": "Second point: vitamin C mask",
+      "text": "Mask applied with a brush, avoiding the eye area. Leave on according to the manufacturer's instructions. While the mask is on, massage the hands.",
+      "why": "<b>Why a mask after the massage:</b> the skin is warm and receptive from the massage, and the mask calms it and adds vitamin C.",
+      "check": "The mask is even.",
+      "stop": "Itching or stinging: remove."
+    },
+    {
+      "title": "Third point: serum and finish",
+      "text": "Remove the mask. Apply vitamin C serum, then moisturiser and sunscreen.",
+      "why": "<b>Why serum under the sunscreen:</b> vitamin C and sunscreen work together: the sunscreen blocks, and the antioxidant deals with what gets through.",
+      "check": "The skin is glowing and protected."
+    }
+  ],
+  "after": {
+    "items": [
+      "Vitamin C serum in the morning, under the sunscreen",
+      "Keep the serum closed, in a dark, cool place. Replace a serum that has turned dark orange or brown",
+      "No home exfoliation for 48 hours",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why keep it in the dark:</b> vitamin C oxidises in air and light. A serum that has oxidised loses its effect."
+  },
+  "doctor": "Refer to a doctor if: there is a spot that is changing, bleeding or irregular. A rash or swelling after the treatment that does not settle within 48 hours. Sudden dullness with extreme tiredness, or a change in skin colour over the whole body: this is no longer a cosmetic matter.",
+  "series": {
+    "cards": [
+      ["Frequency", "Every 3–4 weeks, especially in autumn and winter after the summer."],
+      ["Records you must keep", "The form of vitamin C you used, the times for the powder and the mask, and how the skin reacted."]
+    ],
+    "why": "<b>Why record the form:</b> if the skin stung, you will know to switch to a gentle derivative at the next treatment."
+  },
+  "tip": "Check the opening date of the vitamin C serum in your salon. A bottle that stands open on the trolley for months oxidises, and that is exactly the product meant to deliver the radiance.",
+  "glossary": [
+    ["antioxidant", "An ingredient that protects the skin from sun and pollution damage. Vitamin C is one of the best known."],
+    ["ascorbic acid", "Vitamin C in its pure form. Strong but sensitive to light and air, and it can sting sensitive skin. It has more stable, gentler derivatives."],
+    ["Fitzpatrick scale", "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest."],
+    ["PIH (post-inflammatory hyperpigmentation)", "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."]
+  ],
+  "sources": [
+    "Public protocols from professional skincare companies for a vitamin C facial: vitamin C at three points (background research, no wording copied)",
+    "Review of the treatment of pigmentation (PMC11840225): vitamin C as a cosmetic brightener",
+    "American Academy of Dermatology (AAD): sun damage and antioxidants"
+  ],
+  "reviewed": null,
+  "glance": [
+    ["Time", "50 minutes"],
+    ["Depth", "Skin surface only"],
+    ["Skin types", "All"],
+    ["Pregnancy and breastfeeding", "Only after a conversation, in the stricter column"],
+    ["Frequency", "Every 3–4 weeks"],
+    ["Level", "Beginner"]
+  ],
+  "mistakes": [
+    ["Mixing the powder in advance", "Mix it with water only a moment before applying."],
+    ["An open, clear bottle of vitamin C serum on the trolley", "A dark, closed bottle, and check the colour."],
+    ["Acidic vitamin C on sensitive skin", "A gentle derivative in the stricter column."],
+    ["Finishing without sunscreen", "Vitamin C does not replace sunscreen."]
+  ],
+  "say": [
+    ["Before", "\"Today vitamin C comes in at three points: in the cleanse, in the mask and in the serum at the end.\""],
+    ["During", "\"If the powder stings more than a slight tingle, tell me and I will remove it.\""],
+    ["After", "\"Use the serum in the morning, under your sunscreen. And keep it closed and in the dark, or it goes off.\""]
+  ]
+}

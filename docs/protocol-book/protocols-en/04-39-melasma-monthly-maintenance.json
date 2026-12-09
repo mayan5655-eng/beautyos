@@ -1,0 +1,163 @@
+{
+  "id": "04-39-melasma-monthly-maintenance",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.39",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Monthly maintenance for melasma",
+  "subtitle": "For stable melasma after a course: a short, cool visit that checks, refreshes and makes sure the daily protection from light and sun is really working.",
+  "tags": ["Depth: skin surface only", "40 minutes", "Stable melasma", "Once a month"],
+  "purpose": "To keep the result achieved in the course, to catch any worsening early, and to strengthen the habits that prevent it coming back.",
+  "what": {
+    "text": "After a brightening course (4.38) the [[melasma]] does not disappear. It calms down, and stays ready to come back with the summer, a holiday in the sun or a hormonal change. The maintenance visit is short: a check and a comparison with the photos, cleansing and cooling, a layer of cosmetic brightener, a cold mask, and above all a check of the client's routine for protection against sun and [[visible light]].",
+    "why": "<b>Why it works:</b> melasma is a chronic condition. What holds the result is daily protection and a gentle brightener over time, not a strong treatment every few months. A regular visit keeps the habits going and lets you respond before the patch darkens."
+  },
+  "suits": [
+    "A client who has finished a brightening course for melasma and whose patches are stable",
+    "Melasma that tends to get worse every summer",
+    "A client who finds it hard to keep up her protection and benefits from a monthly reminder",
+    "All skin tones ([[Fitzpatrick scale]] I–VI)"
+  ],
+  "contra": {
+    "items": [
+      "A new patch that is not symmetrical, raised or changing: do not treat it, and refer to a doctor",
+      "Sunburn or a fresh tan: postpone",
+      "Skin infection, an open wound or an active herpes sore: postpone"
+    ],
+    "why": "<b>Why:</b> a maintenance visit is also a checking visit. A patch that does not fit the picture of melasma does not go into the routine, it goes to a doctor.",
+    "adapt": [
+      "The melasma has got worse since the last visit: go back to the course (4.38) and find out what changed, for example a holiday, the contraceptive pill or stopping protection",
+      "Pregnancy and breastfeeding: an advice visit and a cool cleanse only, no brightening serum and no cold tools (see 13.16)",
+      "Raynaud's phenomenon (fingers that turn white in the cold), cold urticaria (a rash from cold) or sensitivity to cold: no cold tools",
+      "Darker or sensitive skin: follow the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group using the [[Fitzpatrick scale]] and how the skin reacted during the course, as recorded in the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), skin that reacted with redness during the course, pregnancy and breastfeeding.",
+      "m": "Medium skin that went through the course with no reaction.",
+      "r": "Fair, stable skin that has already had several maintenance visits."
+    },
+    "rows": [
+      ["Heat", "None", "None", "None"],
+      ["Exfoliation", "None", "None", "A gentle enzyme once every few visits, if the skin has tolerated it"],
+      ["Brightening serum", "One layer", "One layer", "One or two layers, following the manufacturer"],
+      ["Mask", "Cold alginate", "Cold alginate or gel", "Cold alginate"],
+      ["Frequency in summer", "Every 3 weeks", "Every 3–4 weeks", "Once a month"],
+      ["Photos", "At every visit", "Every second visit", "Every third visit"]
+    ],
+    "why": "<b>Why:</b> in maintenance the aim is stability, not fast improvement. On darker skin any irritation can add a mark ([[PIH]]), so do not increase the strength even when the client asks."
+  },
+  "prep": {
+    "cards": [
+      ["When booking", "Ask her to bring the sunscreen she uses and to arrive without make-up."],
+      ["Before you start", "Ask about holidays, changes in medication or hormones, and whether there was a period without protection."]
+    ],
+    "why": "<b>Why bring the sunscreen:</b> you can see whether it is tinted, whether it is in date, and how much of it has been used since the last visit."
+  },
+  "equipment": [
+    "Gentle fragrance-free cleanser",
+    "Disinfected cold tools",
+    "Cosmetic brightening serum (the one the client tolerated during the course)",
+    "Alginate mask mixed with cold water",
+    "Fragrance-free moisturiser",
+    "Tinted mineral sunscreen SPF 30 or higher",
+    "Photos from the course for comparison"
+  ],
+  "forms": ["general", "treatment-consent", "skin-assessment", "pregnancy"],
+  "steps": [
+    {
+      "title": "Consultation, forms and comparison",
+      "text": "The client updates the {{form:general}} and signs the {{form:treatment-consent}}. Update the {{form:skin-assessment}}. Compare the skin with the photos from the course, in the same lighting.",
+      "why": "<b>Why compare:</b> the client sees herself every day and does not notice gradual darkening. The comparison shows whether she needs to go back to the course.",
+      "check": "There is no new patch, and the melasma has not darkened.",
+      "stop": "A new or changing patch: do not treat it, and refer. The melasma has darkened: move to the course (4.38)."
+    },
+    {
+      "title": "Cool cleanse",
+      "text": "Gentle cleanser with cool water, removing with pressing movements.",
+      "why": "<b>Why cool:</b> there is no heat in maintenance either, because melasma stays sensitive to heat even when it is stable.",
+      "check": "The skin is clean and calm."
+    },
+    {
+      "title": "Cooling",
+      "text": "Cold tools moving slowly from the centre outwards, without stopping in one place.",
+      "why": "<b>Why:</b> cooling calms the skin before the serum and reduces any redness the client has brought in from outside.",
+      "check": "The skin is cool, not white.",
+      "stop": "The skin turns white or hurts: stop."
+    },
+    {
+      "title": "Serum and mask",
+      "text": "A layer of brightening serum over the whole face following the table, with cold alginate on top. Remove in one piece following the manufacturer's instructions.",
+      "why": "<b>Why the same serum:</b> in maintenance you do not change a product that works. Every new product is a risk of irritation.",
+      "check": "The mask has come off in one piece and the skin is calm.",
+      "stop": "Tingling or stinging: remove and rinse with cool water."
+    },
+    {
+      "title": "Checking the protection routine",
+      "text": "The client applies the sunscreen she brought herself, in front of the mirror. Check the amount, the coverage (hairline, nose, upper lip) and when she reapplies. If it is not tinted, explain why it is worth switching to a sunscreen with [[iron oxides]].",
+      "why": "<b>Why she applies it:</b> when she applies it in front of you, you see what really happens every morning. Most clients apply less than they need and miss the upper lip.",
+      "check": "The client applies enough and covers all the areas.",
+      "stop": "The sunscreen stings: wipe it off and choose a gentler mineral sunscreen."
+    },
+    {
+      "title": "A plan for the coming month",
+      "text": "Sum up: what she does every morning, what in the evening, and what changes if there is a holiday or an event in the sun. Book the next visit.",
+      "why": "<b>Why plan for a holiday:</b> even a short exposure to sun without protection can darken the melasma again.",
+      "check": "The client knows what to do before a holiday."
+    }
+  ],
+  "after": {
+    "items": [
+      "Tinted sunscreen every morning, and reapply when outdoors",
+      "A wide-brimmed hat, sunglasses and shade on holiday",
+      "No sauna and no direct heat on the face",
+      "Carry on with the brightening serum at home as usual",
+      "If the patch darkens before the next visit, take a photo and send it"
+    ],
+    "why": "<b>Why:</b> in maintenance almost all the work is done at home. The visit only checks and reinforces."
+  },
+  "doctor": "Refer to a doctor if: a new patch appears that is not symmetrical, raised, rough or changing. The melasma is clearly getting worse despite good protection. The client is starting or stopping hormonal treatment and asks about its effect on the patches.",
+  "series": {
+    "cards": [
+      ["Frequency", "Once a month, and in summer following the table. If the patches stay stable over time, the visits can be spaced out."],
+      ["Records you must keep", "Photos following the table, products, and what the client told you about sun exposure since the last visit."]
+    ],
+    "why": "<b>Why record exposure:</b> if the melasma darkens, you can link it to the cause and not to the treatment."
+  },
+  "tip": "Keep the name of her sunscreen and the date she opened it on the client's record card. If after two months the bottle is still almost full, you know what to talk about at the visit.",
+  "glossary": [
+    ["melasma", "Symmetrical brown patches on the face triggered by sun, light, hormones and heat. Long-term and tends to come back."],
+    ["visible light", "The light the eye can see. It also makes melasma worse, and tinted sunscreens block some of it."],
+    ["iron oxides", "Mineral pigments that give a sunscreen its tint. They block some visible light."],
+    ["Fitzpatrick scale", "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest."],
+    ["PIH (post-inflammatory hyperpigmentation)", "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."]
+  ],
+  "sources": [
+    "American Academy of Dermatology (AAD): skin care for melasma, tinted sunscreen and visible light",
+    "DermNet: melasma as a chronic, recurring condition",
+    "Brazilian Society of Dermatology and MSD: regular maintenance in melasma"
+  ],
+  "reviewed": null,
+  "glance": [
+    ["Time", "40 minutes"],
+    ["Depth", "Skin surface only"],
+    ["Skin types", "All tones"],
+    ["Pregnancy and breastfeeding", "Only after a conversation, in the stricter column"],
+    ["Frequency", "Once a month"],
+    ["Level", "Beginner"]
+  ],
+  "mistakes": [
+    ["Increasing the strength because \"the patches are stable\"", "In maintenance you do not increase. Stability is the success."],
+    ["Not checking the client's sunscreen", "She applies it in front of you at every visit."],
+    ["Changing the serum every month", "Stay with what the skin has tolerated."],
+    ["Missing a new patch within the melasma", "Compare with the photos and the map at every visit."]
+  ],
+  "say": [
+    ["Before", "\"Let us compare with the photos from the course and see how your skin held up this month.\""],
+    ["During", "\"Now put your sunscreen on the way you do in the morning, and I will watch.\""],
+    ["After", "\"Before your holiday, get a hat, a sunscreen to reapply and sunglasses ready. Even a few days in the sun without protection can darken the patches again.\""]
+  ]
+}

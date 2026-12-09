@@ -1,0 +1,178 @@
+{
+  "id": "04-43-kojic-arbutin-mask",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.43",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Kojic and arbutin mask for sun spots",
+  "subtitle": "For sun spots on skin that is not sensitive: a brightening booster of kojic acid and arbutin mixed into an enzyme mask, for exfoliation and brightening in one step.",
+  "tags": ["Depth: skin surface only", "50 minutes", "Sun spots, non-sensitive skin", "Course, every 3–4 weeks"],
+  "purpose": "To lighten sun spots on skin that tolerates active ingredients, using a mask that combines gentle enzyme exfoliation with brighteners.",
+  "what": {
+    "text": "Two brightening ingredients, [[kojic acid]] and [[arbutin]], slow pigment production in the skin. In this treatment they come as a [[booster]]: a small concentrate that you mix into an enzyme mask a moment before applying it. The mask removes dead cells, and the brighteners work on the newly exposed skin. This is a treatment for lightening well-defined sun spots. Melasma has a separate protocol (4.38), and for a kojic and lactic peel see 6.20.",
+    "why": "<b>Why it works:</b> when the enzyme removes the top layer of dead cells, the brighteners reach the skin more easily. So in one step you get both gentle exfoliation and brightening. This combination of exfoliation and brightening is also the reason the treatment does not suit sensitive skin."
+  },
+  "suits": [
+    "Well-defined sun spots on fair to medium skin ([[Fitzpatrick scale]] I–III)",
+    "Normal, combination or oily skin that tolerates active ingredients",
+    "A client who has already had a gentle brightening treatment (4.41) with no reaction and wants a further step",
+    "Darker skin only following the stricter column, and after a tolerance test"
+  ],
+  "contra": {
+    "items": [
+      "Sensitive skin, rosacea or a damaged barrier: no. Switch to 4.40 or 4.41",
+      "A spot that is changing, bleeding, irregular or rough: do not treat it, and refer to a doctor",
+      "A known allergy to kojic acid or arbutin, or a previous reaction to a brightening product: do not do this treatment",
+      "Sunburn, a fresh tan, infection, an open wound or an active herpes sore: postpone",
+      "Pregnancy and breastfeeding: no. Kojic acid and arbutin are not used in pregnancy and breastfeeding. Offer 13.16"
+    ],
+    "why": "<b>Why not for sensitive skin:</b> kojic acid is known as an ingredient that can irritate and sometimes cause allergy. Together with an enzyme it is more than sensitive skin tolerates.",
+    "adapt": [
+      "A prescription retinoid or isotretinoin (Roaccutane) in the last six months: do not do this treatment",
+      "Darker skin: follow the stricter column, with a tolerance test a week before"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group using the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), a first treatment with brighteners.",
+      "m": "Fair to medium skin (Fitzpatrick II–III) that has tolerated brighteners in the past.",
+      "r": "Fair, thick skin that has already had this mask with no redness."
+    },
+    "rows": [
+      ["Tolerance test", "A week before, on the jawline", "At the start of the treatment, on the jawline", "At the start of the treatment"],
+      ["Amount of booster", "The lowest dose following the manufacturer", "Following the manufacturer", "Following the manufacturer"],
+      ["Mask time", "The shortest time following the manufacturer", "About 10 minutes or following the manufacturer", "Following the manufacturer"],
+      ["Warmth", "None", "Lukewarm towel", "Warm towel"],
+      ["Interval", "4 weeks", "3–4 weeks", "3 weeks"],
+      ["Season", "Winter only", "Autumn to spring", "Autumn to spring"]
+    ],
+    "why": "<b>Why:</b> on darker skin irritation can leave a new mark ([[PIH]]) that is worse than the spot you came to lighten. Start with the lowest amount and time in each column."
+  },
+  "prep": {
+    "cards": [
+      ["A week before", "No retinol, acids or scrubs at home. Sunscreen every morning."],
+      ["On the day", "No make-up. Photograph the spots in the same lighting, only with written consent."]
+    ],
+    "why": "<b>Why a week without retinol and acids:</b> skin that has already been exfoliated reacts more strongly to the enzyme and the brighteners."
+  },
+  "equipment": [
+    "Gentle cleanser",
+    "Professional enzyme mask",
+    "Brightening booster with kojic acid and arbutin",
+    "Small bowl and brush, disposable spatula",
+    "Barrier cream for the corners of the eyes, the nostrils and the lips",
+    "Towels and cool water for removal",
+    "Calming serum, moisturiser and sunscreen SPF 30 or higher"
+  ],
+  "forms": ["general", "treatment-consent", "skin-assessment"],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. Complete the {{form:skin-assessment}}. Ask about retinol, acids, medication and previous reactions to brighteners.",
+      "why": "<b>Why:</b> this treatment is more active than most of the brightening treatments in the chapter. What the client applies at home can make it too strong.",
+      "check": "No prescription retinoid, no sensitivity and no suspicious spot.",
+      "stop": "Sensitive skin, a damaged barrier or a suspicious spot: do not do this treatment."
+    },
+    {
+      "title": "Cleansing and checking the spots",
+      "text": "Gentle cleanser, removed with pressing movements. Under the lamp, go over every spot and mark it on the map.",
+      "why": "<b>Why check every spot:</b> only a flat, even, well-defined spot goes in for brightening. Any other spot goes to a doctor.",
+      "check": "The spots look typical of sun spots.",
+      "stop": "An unusual spot: do not treat it, cover it and refer."
+    },
+    {
+      "title": "Tolerance test",
+      "text": "A drop of the mask with the booster on the jawline, and wait a few minutes. In the stricter column the test was done a week before.",
+      "why": "<b>Why:</b> if the skin reacts, it is better to find out on a small spot than on the whole face.",
+      "check": "No strong tingling or redness.",
+      "stop": "A reaction at the test site: do not do the treatment today."
+    },
+    {
+      "title": "Protecting sensitive areas",
+      "text": "A thin barrier cream at the corners of the eyes, at the sides of the nostrils and on the lips.",
+      "why": "<b>Why:</b> in these areas the skin is thin, and the mask tends to run into them and sting.",
+      "illustration": "face-protect.svg",
+      "check": "All the sensitive areas are covered."
+    },
+    {
+      "title": "Mixing and applying",
+      "text": "Mix the mask with the booster in a small bowl following the manufacturer's instructions, only a moment before applying. Apply an even layer with a brush over the whole face, avoiding the eye area. Start at the forehead, then move to the cheeks, the nose and the chin.",
+      "why": "<b>Why a moment before:</b> the brightening ingredients are less stable once mixed. And why the whole face: applying only on the spot leaves the surrounding skin darker, and the spot looks like a patch.",
+      "illustration": "face-order.svg",
+      "check": "The layer is even.",
+      "stop": "Strong tingling or heat: remove at once."
+    },
+    {
+      "title": "Mask time",
+      "text": "Leave on following the table and the manufacturer. Do not leave the room. Check the skin every few minutes and ask the client what she feels. Massage the hands during this time.",
+      "why": "<b>Why not leave the room:</b> an enzyme with brighteners can suddenly start to sting. You need to be there when it happens.",
+      "check": "The tingling is mild and steady, and the skin is not reddening in patches.",
+      "stop": "Tingling that gets stronger or patchy redness: remove at once."
+    },
+    {
+      "title": "Removal and calming",
+      "text": "Remove with cool, damp towels until nothing is left on the skin. Apply a calming serum.",
+      "why": "<b>Why cool:</b> cool water stops the enzyme working and calms the skin.",
+      "check": "No residue, and the skin is slightly pink at most.",
+      "stop": "Strong redness that does not fade: a cool compress, and record it."
+    },
+    {
+      "title": "Finish and protection",
+      "text": "Moisturiser and sunscreen in a generous layer.",
+      "why": "<b>Why:</b> after exfoliation the skin is more sensitive to the sun, and sun darkens exactly the spots we have lightened.",
+      "check": "The skin is protected."
+    }
+  ],
+  "after": {
+    "items": [
+      "No retinol, acids or scrubs for 3–4 days",
+      "Light flaking for a day or two: do not peel it off, just moisturise",
+      "No direct sun, sauna or strenuous exercise for 48 hours",
+      "Sunscreen every morning, and reapply when outdoors"
+    ],
+    "why": "<b>Why:</b> after the treatment the skin is more exposed. Irritation or sun now can leave a mark."
+  },
+  "doctor": "Refer to a doctor if: there is a spot that is changing, bleeding, irregular or rough. Redness, swelling or a rash that does not settle within 48 hours. Blisters or crusting. A new dark mark that appeared after the treatment and is not fading.",
+  "series": {
+    "cards": [
+      ["Course", "4–6 treatments every 3–4 weeks, in the seasons without strong sun."],
+      ["Records you must keep", "The amount of booster, the mask time, how the skin reacted, and photos in the same lighting, only with written consent."]
+    ],
+    "why": "<b>Why record amount and time:</b> that way you build up gradually at the next treatment, and step back straight away if the skin reacted."
+  },
+  "tip": "If the client says her skin \"tolerates everything\", check anyway. Many clients who feel that way are already using three acids at home, and their skin is closer to its limit than they think.",
+  "glossary": [
+    ["kojic acid", "A brightening ingredient that slows pigment production. It can irritate sensitive skin and sometimes cause allergy."],
+    ["arbutin", "A plant-derived brightening ingredient that slows pigment production. Relatively gentle."],
+    ["booster", "A small concentrate of an active ingredient that you mix into a mask or cleanser to add to what it does."],
+    ["Fitzpatrick scale", "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest."],
+    ["PIH (post-inflammatory hyperpigmentation)", "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."]
+  ],
+  "sources": [
+    "Public protocols from a professional skincare company: brightening booster in an enzyme mask, about 10 minutes (background research, no wording copied)",
+    "Review of the treatment of pigmentation (PMC11840225): arbutin and kojic acid as cosmetic brighteners",
+    "American Academy of Dermatology (AAD): dark spots and sun protection"
+  ],
+  "reviewed": null,
+  "glance": [
+    ["Time", "50 minutes"],
+    ["Depth", "Skin surface only"],
+    ["Skin types", "Not sensitive"],
+    ["Pregnancy and breastfeeding", "No. Offer 13.16"],
+    ["Frequency", "Every 3–4 weeks"],
+    ["Level", "Advanced"]
+  ],
+  "mistakes": [
+    ["Mixing the mask in advance", "Mix it a moment before applying."],
+    ["Leaving the room during the mask", "Stay and check every few minutes."],
+    ["Doing this treatment on sensitive skin because \"she has pigmentation\"", "There are gentler treatments for sensitive skin: 4.40 or 4.41."],
+    ["Applying only on the spot", "Over the whole face, so that the tone lightens evenly."]
+  ],
+  "say": [
+    ["Before", "\"This mask both exfoliates gently and brightens. You will feel a slight tingling, and that is fine. If it gets stronger, tell me.\""],
+    ["During", "\"I am right here beside you the whole time. What do you feel now?\""],
+    ["After", "\"A few days without retinol and acids, and sunscreen every morning. If the skin flakes a little, do not peel it.\""]
+  ]
+}

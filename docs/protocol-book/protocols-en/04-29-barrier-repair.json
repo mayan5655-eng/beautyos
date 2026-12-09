@@ -1,0 +1,280 @@
+{
+  "id": "04-29-barrier-repair",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.29",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Skin barrier repair",
+  "subtitle": "Tight, dry skin that burns with every product. No exfoliation of any kind. Give the skin back the lipids it is missing, calm it, and build a short routine that gives it time to heal.",
+  "tags": [
+    "Depth: skin surface only",
+    "50 minutes",
+    "Sensitive and dry skin",
+    "Every 2–4 weeks"
+  ],
+  "purpose": "To restore the skin's ability to hold moisture and withstand irritation, so that it stops burning and reacting.",
+  "glance": [
+    [
+      "Time",
+      "50 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Sensitive, dry, irritated"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Every 2–4 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "what": {
+    "text": "The [[skin barrier]] is the top layer, built like a wall: flat cells with lipids between them, mainly [[ceramides]], cholesterol and fatty acids. When the wall cracks, water gets out and irritants get in. The skin is tight, dry, flaking and burns even with products that were fine before. The common causes: too much exfoliation and too many actives, harsh cleansing, hot water, dry air and cold. In the treatment you replace lipids, calm the skin, and do not exfoliate at all.",
+    "why": "<b>Why no exfoliation:</b> exfoliation removes exactly the layer you are trying to build. A barrier rebuilds itself when you stop harming it and give it the building materials. Healing takes weeks, not one treatment."
+  },
+  "suits": [
+    "Tight, dry skin that burns with ordinary products",
+    "Skin after too much exfoliation, retinol or acids at home (when it is severe: 4.32)",
+    "Skin dried out by winter, air conditioning or flights",
+    "Every skin tone, pregnancy and breastfeeding"
+  ],
+  "contra": {
+    "items": [
+      "A rash, strong itching or active eczema: do not treat, and refer to a doctor",
+      "Open sores, bleeding cracks or suspected infection: refer to a doctor",
+      "A chemical burn from a product (blisters, raw skin): refer to a doctor",
+      "An active herpes sore: postpone"
+    ],
+    "why": "<b>Why eczema:</b> active eczema is a disease, and during a flare it needs medical treatment. Between flares, work to 4.31.",
+    "adapt": [
+      "Burning after a peel or retinol in the last few days: work to 4.32",
+      "Isotretinoin (Roaccutane) tablets for acne now or in the last six months, or a prescription cream: suitable, as this is a treatment with no exfoliation. On tablets, work in the stricter column, as in 4.5",
+      "Pregnancy and breastfeeding: allowed, in the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "No column includes exfoliation. The difference is in the number of products, the warmth and the touch. Decide using the [[Fitzpatrick scale]] and how much the skin is burning today. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Burning with every product, redness, flaking, darker skin (Fitzpatrick IV–VI), pregnancy and breastfeeding.",
+      "m": "Tightness and dryness, burning with some products.",
+      "r": "Dryness with no burning, skin that has already started to heal."
+    },
+    "rows": [
+      [
+        "Cleansing",
+        "Cleansing milk, once, cool water",
+        "Cleansing milk or oil, once",
+        "Cleansing milk or oil, once"
+      ],
+      [
+        "Exfoliation of any kind",
+        "None",
+        "None",
+        "None"
+      ],
+      [
+        "Warmth",
+        "None",
+        "Lukewarm towel",
+        "Lukewarm towel"
+      ],
+      [
+        "Products in the treatment",
+        "Four at most",
+        "Up to six",
+        "As needed"
+      ],
+      [
+        "Mask",
+        "A thick layer of the rich cream",
+        "Rich cream mask, lukewarm",
+        "Rich cream mask, lukewarm"
+      ],
+      [
+        "Massage",
+        "Resting hands",
+        "Light massage with oil or cream",
+        "Medium massage with oil or cream"
+      ],
+      [
+        "Interval",
+        "2 weeks",
+        "2–3 weeks",
+        "3–4 weeks"
+      ]
+    ],
+    "why": "<b>Why few products in the stricter column:</b> when the barrier is damaged, every extra ingredient is another chance of a reaction. And on darker skin any irritation can leave a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her to bring all the products she uses, and to stop every exfoliant, retinol and acid from today."
+      ],
+      [
+        "Before you start",
+        "Consultation form. Ask what has changed recently: a new product, a treatment, the weather, hot water."
+      ]
+    ],
+    "why": "<b>Why stop from today:</b> every extra day of an active on a damaged barrier delays healing."
+  },
+  "equipment": [
+    "Fragrance-free cleansing milk or oil",
+    "Thermal spring water, small towels",
+    "Serum with ceramides, cholesterol and fatty acids",
+    "Hydrating serum with glycerin or hyaluronic acid",
+    "Rich cream mask or alginate",
+    "Rich fragrance-free cream, lip balm, mineral sunscreen SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and product check",
+      "text": "{{form:general}}, {{form:treatment-consent}} and {{form:skin-assessment}}. Go through the products she brought. Take everything that exfoliates out of her routine for now: acids, retinol, strong vitamin C, brushes, scrubs.",
+      "why": "<b>Why for now:</b> the client does not need to throw anything away. She needs a break of a few weeks until the skin recovers.",
+      "check": "No active eczema, no infection, and there is a list of what to stop.",
+      "stop": "A rash, strong itching or bleeding cracks: refer to a doctor."
+    },
+    {
+      "title": "One gentle cleanse",
+      "text": "Cleansing milk or oil with your fingertips, removed with a soft pad and cool or lukewarm water.",
+      "why": "<b>Why oil or milk:</b> they cleanse without stripping lipids. A foaming cleanser removes exactly what is missing.",
+      "check": "The skin is clean and no tighter."
+    },
+    {
+      "title": "Water-based hydration",
+      "text": "A mist of thermal water, and straight after it a serum with glycerin or hyaluronic acid, pressed in with the palms. In the stricter column, skip this serum and the lip balm, and the mask is a thick layer of the rich cream. That leaves four: cleansing milk, barrier serum, rich cream, sunscreen.",
+      "why": "<b>Why straight away:</b> water-attracting ingredients work better on damp skin. On completely dry skin they can draw water out of the skin itself.",
+      "check": "The skin looks less tight.",
+      "stop": "Stinging: remove it and stay with cream only."
+    },
+    {
+      "title": "Replacing lipids",
+      "text": "Serum with ceramides, cholesterol and fatty acids, pressed in.",
+      "why": "<b>Why the combination:</b> these are the three lipids the barrier is built from. Given together, the skin uses them to rebuild the wall.",
+      "check": "No burning."
+    },
+    {
+      "title": "Touch and mask",
+      "text": "Touch following the table. A rich cream mask, lukewarm and not hot, and in the stricter column a thick layer of the rich cream. In the other columns, a thick lip balm on the lips while the mask is on.",
+      "why": "<b>Why lukewarm:</b> gentle warmth helps the lipids go in, but strong heat irritates damaged skin.",
+      "check": "The client is relaxed, and the skin is not reddening.",
+      "stop": "Redness or burning: remove with cool water."
+    },
+    {
+      "title": "Finish",
+      "text": "Rich fragrance-free cream and mineral sunscreen.",
+      "why": "<b>Why mineral:</b> mineral filters are usually better tolerated on sensitive, damaged skin.",
+      "check": "The skin is soft and not burning."
+    },
+    {
+      "title": "A four-product routine",
+      "text": "Write it down for her: gentle cleanser, barrier serum, rich cream, sunscreen. Three to four weeks with no actives. Lukewarm water, and no towel that rubs.",
+      "why": "<b>Why weeks:</b> a barrier rebuilds slowly. If she goes back to actives after a week because it \"got better\", it cracks again.",
+      "check": "She knows how long to stay off actives, and what the sign is that she can go back."
+    }
+  ],
+  "after": {
+    "items": [
+      "Only four products: gentle cleanser, barrier serum, rich cream, sunscreen",
+      "No exfoliants, retinol, acids or brushes for 3–4 weeks",
+      "Lukewarm water, pat dry",
+      "Sunscreen every morning",
+      "Burning that does not pass, a rash or itching: see a doctor"
+    ],
+    "why": "<b>Why the sign to go back:</b> when an ordinary cream no longer burns and the tightness has gone, the barrier has recovered. Then she brings back actives one at a time."
+  },
+  "doctor": "Refer to a doctor when there is a rash, strong itching, bleeding cracks, blisters, suspected eczema, or burning that does not improve after two weeks of a gentle routine. Suspected infection (pus, local heat, pain that is getting worse): refer.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 2–4 weeks, usually 2–3 treatments. Then a gradual return to a normal routine, one active ingredient at a time."
+      ],
+      [
+        "Records you must keep",
+        "What was stopped and when, what you applied, how the skin reacted, and when each ingredient was brought back."
+      ]
+    ],
+    "why": "<b>Why record the return:</b> if the skin cracks again, you will know which ingredient brought the problem back."
+  },
+  "tip": "Most clients with a damaged barrier got there by trying too hard to help their skin. Do not make her feel guilty. Say: your skin just needs a break. Clients hear that with relief.",
+  "glossary": [
+    [
+      "skin barrier",
+      "The top layer of the skin, built from cells and lipids. It keeps water in and stops irritants getting through."
+    ],
+    [
+      "ceramides",
+      "Lipids found naturally between the cells of the top layer. A key building material of the barrier."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation."
+    ]
+  ],
+  "mistakes": [
+    [
+      "A \"gentle\" enzyme exfoliant to remove flakes",
+      "No exfoliation of any kind."
+    ],
+    [
+      "Adding five calming products",
+      "No more than the table allows: four in the stricter column, up to six in the standard one."
+    ],
+    [
+      "A hot mask",
+      "Lukewarm, and in the stricter column a thick layer of the rich cream."
+    ],
+    [
+      "Going back to actives after a week",
+      "Three to four weeks, and one at a time."
+    ],
+    [
+      "Blaming the client",
+      "Explain that the skin needs a break."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Your skin is tired from all the actives. Today we will just give it back what it is missing, without exfoliating anything.\""
+    ],
+    [
+      "During",
+      "\"This serum contains exactly the lipids your skin is built from.\""
+    ],
+    [
+      "After",
+      "\"For three weeks, only four products. When an ordinary cream stops burning, we will bring the rest back one by one.\""
+    ]
+  ],
+  "sources": [
+    "DermNet: sensitive skin, dry skin and the skin barrier",
+    "American Academy of Dermatology (AAD): care for dry skin",
+    "Reviews on the skin barrier: ceramides, cholesterol and fatty acids",
+    "Training guides from professional skincare companies: repair treatments without exfoliation (background research, no wording copied)"
+  ],
+  "reviewed": null
+}

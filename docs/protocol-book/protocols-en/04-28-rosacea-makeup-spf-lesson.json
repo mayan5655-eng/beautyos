@@ -1,0 +1,261 @@
+{
+  "id": "04-28-rosacea-makeup-spf-lesson",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.28",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Make-up and sun protection lesson for rosacea",
+  "subtitle": "A coaching session, not a treatment. The client learns to choose and apply mineral sunscreen, neutralise redness with a green corrector, and wear make-up without irritating her skin.",
+  "tags": [
+    "Depth: skin surface only",
+    "45 minutes",
+    "Rosacea",
+    "One session, refresher as needed"
+  ],
+  "purpose": "To give a client with rosacea everyday tools: sun protection she will actually use, and make-up that hides redness without making it worse.",
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Rosacea, sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Once, refresher as needed"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "what": {
+    "text": "Sun is one of the strongest triggers of [[rosacea]], and unsuitable make-up irritates and reddens. In this session you work on two things: [[mineral sunscreen]] (zinc oxide and titanium dioxide), which is usually better tolerated on skin with rosacea, and [[green corrector]], a thin layer in a greenish shade that neutralises red before foundation. The client applies everything herself, and you coach.",
+    "why": "<b>Why a lesson and not a treatment:</b> what affects rosacea most is what she does every morning. Once she knows how to choose and apply correctly, she is exposed to fewer triggers, and she has tools to hide redness from today."
+  },
+  "suits": [
+    "A client with rosacea or couperose who wants to hide redness",
+    "A client who reacts to ordinary sunscreens with burning",
+    "A client who does not use sunscreen because it \"burns\" or \"leaves a white cast\"",
+    "A follow-on from 4.23 or 4.24"
+  ],
+  "contra": {
+    "items": [
+      "An active flare-up with burning: postpone the lesson and do 4.26",
+      "Red, burning eyes: do not apply anything near the eyes, and refer to a doctor",
+      "Many rosacea spots: treatment and referral first, following 4.25",
+      "A known allergy to an ingredient in the products: do not use it"
+    ],
+    "why": "<b>Why postpone in a flare-up:</b> on irritated skin every product burns, and the client will wrongly conclude that the products do not suit her.",
+    "adapt": [
+      "Darker skin (Fitzpatrick IV–VI): a tinted mineral sunscreen, because a clear mineral one leaves a white cast on darker skin",
+      "Contact lenses: take care with powders and products near the eyes",
+      "Pregnancy and breastfeeding: allowed in the stricter column. A mineral sunscreen is a good choice in pregnancy"
+    ]
+  },
+  "adjust": {
+    "intro": "The lesson suits everyone, and the adjustment is in the number of products and the testing. Decide using the [[Fitzpatrick scale]] and how much the skin reacts to products. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Skin that reacts to many products, darker skin (Fitzpatrick IV–VI), pregnancy and breastfeeding.",
+      "m": "Stable rosacea, reacts to some products.",
+      "r": "Mild rosacea, already knows products that suit her."
+    },
+    "rows": [
+      [
+        "Testing a new product",
+        "On the inner forearm for 7–10 days, then a small square on the jawline",
+        "On the inner forearm for 7–10 days",
+        "On the inner forearm for a few days"
+      ],
+      [
+        "Number of products in the morning",
+        "Three: moisturiser, tinted sunscreen, powder",
+        "Four: moisturiser, sunscreen, green corrector, foundation",
+        "As needed"
+      ],
+      [
+        "Application",
+        "Patting with the fingers",
+        "Patting with the fingers or a clean sponge",
+        "A clean sponge or a soft brush"
+      ],
+      [
+        "Removal in the evening",
+        "Cleansing milk, once",
+        "Cleansing milk or oil, once",
+        "A gentle double cleanse"
+      ],
+      [
+        "Top-up during the day",
+        "Mineral powder with SPF",
+        "Mineral powder or SPF mist",
+        "As needed"
+      ]
+    ],
+    "why": "<b>Why patting and not gliding:</b> gliding a product over skin with rosacea is friction, and friction reddens. Patting sets the product in place."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her to bring all her make-up and sun protection products, and to arrive with a clean face."
+      ],
+      [
+        "Before you start",
+        "Consultation form. Ask which products have burned in the past, and what she wants to hide."
+      ]
+    ],
+    "why": "<b>Why her own products:</b> the most useful lesson is about what is already in her bag. Take things out of it first, and only then recommend."
+  },
+  "equipment": [
+    "Gentle fragrance-free cleansing milk, thermal spring water",
+    "Fragrance-free moisturiser",
+    "Mineral sunscreen SPF 30 or higher, clear and tinted",
+    "Green corrector in cream or liquid, mineral foundation, mineral powder",
+    "Clean or disposable sponges and brushes",
+    "Hand mirror, printed guidance sheet"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and checking her bag",
+      "text": "{{form:general}}, {{form:treatment-consent}} and {{form:skin-assessment}}. Go through the products she brought. Sort them into two piles: what stays, and what is worth replacing. Look for alcohol, fragrance, menthol and camphor in the ingredients list.",
+      "why": "<b>Why piles:</b> a client understands faster when she sees her own products being sorted than from a list on paper.",
+      "check": "There is a list of what to replace and why.",
+      "stop": "An active flare-up: postpone the application part."
+    },
+    {
+      "title": "Cleansing and moisture",
+      "text": "The client cleanses herself with a gentle milk and lukewarm water, and pats in moisturiser. You correct her movements.",
+      "why": "<b>Why her and not you:</b> what she does with her own hands in the salon, she will repeat at home.",
+      "check": "She cleanses without rubbing."
+    },
+    {
+      "title": "Mineral sunscreen",
+      "text": "Show her how much: two strips of cream along two fingers, for the face and neck. She pats it on, one area after another. On darker skin: a tinted cream.",
+      "why": "<b>Why the amount:</b> most people apply less than they need, and get much less protection. Once she has seen the amount, she remembers it.",
+      "check": "The cream covers the whole face, including the jawline and neck.",
+      "stop": "Burning: remove it, and test a different cream."
+    },
+    {
+      "title": "Green corrector",
+      "text": "A very small amount, only on the red areas, patted on with a finger. A thin layer until the red looks greyish, not green.",
+      "why": "<b>Why green:</b> green and red cancel each other out. A thick layer will show green through the foundation.",
+      "check": "The red is toned down, and no green is left.",
+      "stop": "Stinging: remove it."
+    },
+    {
+      "title": "Foundation and powder",
+      "text": "A thin mineral foundation patted on with a clean sponge, followed by mineral powder with a soft brush. In the stricter column: only powder over the tinted sunscreen.",
+      "why": "<b>Why mineral:</b> mineral products usually have fewer irritating ingredients, and the powder also adds protection.",
+      "check": "The client sees an even complexion in the mirror, and the skin is not burning."
+    },
+    {
+      "title": "Removal and guidance sheet",
+      "text": "Explain how to remove make-up in the evening without rubbing. Give her a sheet: the morning steps, the amount, a list of ingredients to avoid, and how to test a new product.",
+      "why": "<b>Why removal:</b> rubbing in the evening undoes everything achieved in the morning.",
+      "check": "She has the sheet, and she knows how to test a new product."
+    }
+  ],
+  "after": {
+    "items": [
+      "Mineral sunscreen every morning, in the amount you showed her",
+      "A new product: a test on the inner forearm for 7–10 days first",
+      "Clean sponges and brushes, washed once a week",
+      "Gentle removal in the evening, without rubbing",
+      "Look for \"fragrance-free\", not just \"unscented\""
+    ],
+    "why": "<b>Why a clean sponge:</b> dirt and bacteria build up in a used sponge, and skin with rosacea reacts to them."
+  },
+  "doctor": "Refer to a doctor when there are eye signs, thickening on the nose, many spots, or redness that does not settle with a gentle routine. A reaction to a product that does not pass within two days, or swelling: refer.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "One session. A refresher when the season changes or when she wants to change products."
+      ],
+      [
+        "Records you must keep",
+        "The products replaced, what was tolerated and what was not, and what you gave her on the sheet."
+      ]
+    ],
+    "why": "<b>Why a product list:</b> at the next session you do not start from scratch, and you know what has already failed for her."
+  },
+  "tip": "Ask her to photograph herself in the mirror before and after the green corrector, in the same light. Clients with rosacea have lived with the redness for years, and that photo alone is enough to keep them on the routine.",
+  "glossary": [
+    [
+      "rosacea",
+      "A chronic skin condition with redness in the centre of the face, flushing and sensitivity. Sun is a major trigger."
+    ],
+    [
+      "mineral sunscreen",
+      "A sunscreen whose filters are zinc oxide and titanium dioxide. It is usually well tolerated on sensitive skin."
+    ],
+    [
+      "green corrector",
+      "A make-up product in a greenish shade that neutralises red. Apply a thin layer only on the red areas."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun."
+    ]
+  ],
+  "mistakes": [
+    [
+      "Doing her make-up for her",
+      "She applies, you coach."
+    ],
+    [
+      "A thick layer of green",
+      "A little, only on the red."
+    ],
+    [
+      "Clear mineral sunscreen on darker skin",
+      "A tinted cream."
+    ],
+    [
+      "Recommending ten new products",
+      "First take out what irritates, and add little."
+    ],
+    [
+      "Applying by gliding",
+      "Patting."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Today I am not treating, I am teaching. You will apply everything, and I will show you how to do it without irritating your skin.\""
+    ],
+    [
+      "During",
+      "\"Very little green, only on the red. Watch how it tones down.\""
+    ],
+    [
+      "After",
+      "\"The same amount of sunscreen every morning. And test any new product on your arm for a week first.\""
+    ]
+  ],
+  "sources": [
+    "American Academy of Dermatology (AAD): rosacea, mineral sunscreen, product testing and ingredients to avoid",
+    "American Academy of Dermatology (AAD): visible light and tinted sunscreen",
+    "DermNet: rosacea and triggers"
+  ],
+  "reviewed": null
+}

@@ -1,0 +1,169 @@
+{
+  "id": "04-34-thin-fragile-skin",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.34",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Thin, fragile skin",
+  "subtitle": "For thin skin that injures, tears or bruises easily: no suction, no blade, and as little friction as possible at every step.",
+  "tags": ["Depth: skin surface only", "50 minutes", "Thin, mature or sensitive skin", "Every 4–6 weeks"],
+  "purpose": "To give thin skin cleansing, moisture and nourishment without stretching, rubbing or pressing it, and without leaving a scratch or a bruise.",
+  "what": {
+    "text": "You see thin skin mainly in older clients, after years of sun, in clients who have used steroid creams for a long time, and in clients who take blood thinners. The skin is slightly translucent, capillaries show through it, and it tears or bruises from touch that ordinary skin would not notice. The treatment is built on resting rather than gliding: rich products, cleansing with oil, only gentle exfoliation with an oil that emulsifies in water or a gentle enzyme, no grains, and a nourishing mask.",
+    "why": "<b>Why it works:</b> thin skin has fewer protective layers and less [[collagen]] holding it together. Any pull can tear the top layer, and any pressure can break a small capillary ([[petechiae]]). When you take away the pulling and the pressure, you can give this skin a nourishing, pampering treatment without damage."
+  },
+  "suits": [
+    "Mature, thin, translucent skin with capillaries showing through",
+    "A client who bruises easily or takes blood thinners",
+    "Skin that has had a lot of sun exposure over the years",
+    "A client who uses or has used a steroid cream on her face for a long time (in line with what her doctor told her)"
+  ],
+  "contra": {
+    "items": [
+      "An open wound, a fresh tear in the skin or a large bruise in the area: do not treat the area",
+      "A mole or spot that has changed, is bleeding or is not healing: do not touch it, and refer to a doctor",
+      "A rough, scaly patch that does not go away: refer to a doctor to have it checked",
+      "A skin infection or an active herpes sore: postpone"
+    ],
+    "why": "<b>Why:</b> thin skin heals slowly. A small wound on it becomes a wound that lasts weeks, and a suspicious spot needs a doctor's eye before any treatment.",
+    "adapt": [
+      "Blood thinners: no pressure at all, no extractions, and record every bruise that appears",
+      "A steroid cream on the face: do not tell her to stop. Treat with maximum gentleness and ask her to speak to the prescribing doctor if her skin has become thin",
+      "Pregnancy and breastfeeding, darker skin: work in the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "Every client on this protocol starts in the stricter column at her first treatment. Decide the group using the [[Fitzpatrick scale]], what you see in the {{form:skin-assessment}} and how the skin reacted at the previous treatment.",
+    "who": {
+      "s": "Translucent skin with capillaries, blood thinners, a steroid cream, past bruising, darker skin (Fitzpatrick IV–VI), pregnancy and breastfeeding.",
+      "m": "Thin skin that has had this treatment with you with no bruise and no scratch.",
+      "r": "Mature skin that feels thin only in certain areas, such as around the eyes and the neck."
+    },
+    "rows": [
+      ["Cleansing", "Oil cleanse and a damp towel, resting", "Oil followed by a gentle cleanser", "Oil followed by a gentle cleanser"],
+      ["Exfoliation", "None", "Emulsifying oil only", "Emulsifying oil or a gentle enzyme, following the instructions"],
+      ["Extractions", "None", "None", "Only a blackhead that comes out without pressure"],
+      ["Massage", "Resting hands and lymphatic strokes", "Light lymphatic strokes", "Light massage with no pulling"],
+      ["Mask", "Nourishing cream or alginate", "Nourishing cream", "Nourishing cream"],
+      ["Interval", "6 weeks", "4–6 weeks", "4 weeks"]
+    ],
+    "why": "<b>Why:</b> on thin skin the difference between gentle and harmful is very small. Start in the stricter column and move on only after one treatment with no mark."
+  },
+  "prep": {
+    "cards": [
+      ["When booking", "Ask on the phone already about blood thinners and creams. Ask her to arrive without make-up."],
+      ["Before you start", "A full consultation form. Look at the skin in good light before any touch."]
+    ],
+    "why": "<b>Why on the phone already:</b> if there is a blood thinner, you plan a treatment with no extractions and no pressure in advance, before the client even arrives."
+  },
+  "equipment": [
+    "Cleansing oil or balm that emulsifies in water",
+    "Very soft towels and soft pads",
+    "Gentle cream cleanser",
+    "Hydrating serum with [[hyaluronic acid]] and glycerin",
+    "Nourishing cream mask or alginate",
+    "Rich cream and sunscreen SPF 30 or higher",
+    "Disposable gloves, sterile gauze and skin antiseptic in case of a scratch"
+  ],
+  "forms": ["general", "treatment-consent", "skin-assessment", "pregnancy"],
+  "steps": [
+    {
+      "title": "Consultation, forms and looking",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. Complete the {{form:skin-assessment}} and mark every bruise, scratch or suspicious spot that is already there.",
+      "why": "<b>Why mark what is already there:</b> it is clear what was there before the treatment, and if a new bruise appears you know it came from the treatment and can adjust.",
+      "check": "Every existing mark is recorded.",
+      "stop": "A spot that has changed or is bleeding, or a scaly patch that does not go away: do not touch it, and refer."
+    },
+    {
+      "title": "Oil cleanse by resting",
+      "text": "Warm a little cleansing oil between your palms and rest it on the face. Small, slow circles, without pulling. Remove by pressing with a damp, lukewarm towel.",
+      "why": "<b>Why oil:</b> oil dissolves make-up and sebum without any need to rub, and its slip reduces the friction on the skin.",
+      "check": "The skin is clean, with no redness and no pull marks.",
+      "stop": "A scratch or a spot of blood appears: press with sterile gauze, apply antiseptic and record it."
+    },
+    {
+      "title": "Gentle exfoliation following the table",
+      "text": "In the stricter column, skip it. In the standard column: an oil that turns milky when you add water, with soft movements for a minute or two, removed by pressing. In the less strict column you can use a gentle enzyme instead, following the manufacturer's instructions, for the shorter time. No gommage, no grains and no brush.",
+      "why": "<b>Why no gommage:</b> gommage removes cells by rolling, which means friction, and on thin skin friction can tear.",
+      "check": "The skin is smooth and calm.",
+      "stop": "Redness in streaks: stop and cool the skin."
+    },
+    {
+      "title": "Hydrating serum",
+      "text": "Hydrating serum applied by resting the palms, one area after another. Do not pull the skin upwards.",
+      "why": "<b>Why moisture:</b> thin skin loses water quickly. Good hydration softens it and reduces the chance of a tear.",
+      "check": "The serum is absorbed without stretching."
+    },
+    {
+      "title": "Gentle lymphatic touch",
+      "text": "Very light, slow strokes from the centre to the ears and from there to the neck, with only the weight of the hand (see 12.1). In the stricter column, resting hands only.",
+      "why": "<b>Why no pressure:</b> capillaries in thin skin break easily and leave small red dots or a bruise. Lymphatic drainage does not need pressure to work.",
+      "check": "The skin is not reddening, and the client is relaxed.",
+      "stop": "Small red dots appear: stop, cool the skin and record it."
+    },
+    {
+      "title": "Nourishing mask",
+      "text": "A nourishing cream mask applied with a brush, avoiding the eyes. Leave on according to the manufacturer's instructions and remove by pressing with damp pads.",
+      "why": "<b>Why cream:</b> a cream mask adds lipids and softness without drying and pulling the skin as a clay mask does.",
+      "check": "The mask comes off easily, without pulling.",
+      "stop": "Stinging or redness: remove it."
+    },
+    {
+      "title": "Finish and protection",
+      "text": "Rich cream and sunscreen, applied by resting. Check the whole face in good light before the client gets up.",
+      "why": "<b>Why check at the end:</b> a small scratch you did not see becomes a complaint tomorrow. If there is something, record it and explain it to the client now.",
+      "check": "No new mark, and the skin is moisturised and protected."
+    }
+  ],
+  "after": {
+    "items": [
+      "Pat the face dry with a towel, do not rub",
+      "No scrubs and no cleansing brushes at home",
+      "Rich cream morning and evening",
+      "Sunscreen every morning. Sun is one of the reasons skin becomes thin",
+      "If a bruise or small red dots appear, photograph them and send them to you"
+    ],
+    "why": "<b>Why:</b> what happens at home every day affects thin skin more than one treatment a month."
+  },
+  "doctor": "Refer to a doctor if: there is a spot or mole that has changed, is bleeding or is not healing. A rough, scaly patch that keeps coming back. Bruises that appear for no clear reason. The skin has become very thin in a short time, especially in a client applying a steroid cream. A wound that has not closed within two weeks.",
+  "series": {
+    "cards": [
+      ["Frequency", "Every 4–6 weeks. There is no need for a close course: this skin needs consistency, not strength."],
+      ["Records you must keep", "Every bruise or scratch before and after, how much pressure you used, and how the skin reacted. A photo only with written consent."]
+    ],
+    "why": "<b>Why:</b> with a client with thin skin, your records protect you and show her that you notice every detail."
+  },
+  "tip": "If you are not sure your touch is gentle enough, rest your hand and wait a second before you move. Thin skin does not need more work, it needs more patience.",
+  "glossary": [
+    ["collagen", "A protein that builds the middle layer of the skin and gives it strength and elasticity. With age and sun there is less of it."],
+    ["petechiae", "Small red dots that appear when tiny capillaries break under pressure. They fade by themselves, but they show that the pressure was too strong."],
+    ["hyaluronic acid", "A substance found naturally in the skin that holds water. In a serum it gives instant moisture."],
+    ["Fitzpatrick scale", "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest."]
+  ],
+  "sources": [
+    "DermNet and AAD: mature skin, sun damage and dry skin",
+    "Public protocol for fragile skin from a professional skincare company: exfoliation with an emulsifying oil and minimal friction (background research, no wording copied)",
+    "Review on skin changes in the menopause (PMC7859014)"
+  ],
+  "reviewed": null,
+  "glance": [
+    ["Time", "50 minutes"],
+    ["Depth", "Skin surface only"],
+    ["Skin types", "Thin, mature, sensitive"],
+    ["Pregnancy and breastfeeding", "Allowed, in the stricter column"],
+    ["Frequency", "Every 4–6 weeks"],
+    ["Level", "Advanced"]
+  ],
+  "mistakes": [
+    ["Using a suction device or a blade on mature skin \"to renew it\"", "No suction and no blade on thin skin. They tear and bruise."],
+    ["Pulling the skin upwards while applying products", "Rest the product on with your palms, without pulling."],
+    ["Persisting with a blackhead", "No extractions in the stricter and standard columns. In the less strict column, only a blackhead that comes out without pressure."],
+    ["Not asking about blood thinners", "Ask at every visit. Medication changes."]
+  ],
+  "say": [
+    ["Before", "\"Your skin is thin and delicate, so today we will work by resting, not rubbing. You will not feel any pressure at all.\""],
+    ["During", "\"Now a nourishing mask. If anything feels like it is pulling or getting warm, tell me.\""],
+    ["After", "\"At home, pat dry with a towel, rich cream and sunscreen every morning. If a bruise appears, take a photo and send it to me.\""]
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "id": "04-41-sun-spots-brightening",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.41",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Sun spots: brightening",
+  "subtitle": "For well-defined sun spots on skin that has been exposed to the sun for years: check every spot before the treatment, then brighten and add antioxidants.",
+  "tags": ["Depth: skin surface only", "50 minutes", "Skin with sun spots", "Course, every 3–4 weeks"],
+  "purpose": "To lighten sun spots gradually, to strengthen the skin against further sun damage, and to recognise a spot that needs a doctor before you touch it.",
+  "what": {
+    "text": "Sun spots ([[solar lentigo]]) are brown, flat, well-defined spots that appear in places exposed to the sun: cheeks, forehead, backs of the hands and the décolleté. They are different from melasma, which is broad and symmetrical. The treatment starts by checking every spot, and continues with a gentle enzyme, a brightening serum, [[antioxidants]] and a brightening mask.",
+    "why": "<b>Why it works:</b> a sun spot is an area where the pigment cells overwork after years of sun. Gentle exfoliation removes the dark upper cells, the brightener slows new pigment production, and the antioxidants protect against the damage the sun keeps doing. Without sun protection the spots come back."
+  },
+  "suits": [
+    "Well-defined sun spots on the face, neck and décolleté",
+    "Skin that has had a lot of sun exposure over the years",
+    "A client who wants a more even tone and is willing to keep up sun protection",
+    "Mainly fair to medium skin ([[Fitzpatrick scale]] I–III), and darker skin following the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "A spot that is changing in shape, colour or size, a spot with several colours or irregular edges, a spot that bleeds, itches or does not heal: do not treat, and refer to a doctor",
+      "A rough, scaly spot that keeps coming back: refer for a check",
+      "Sunburn or a fresh tan: postpone",
+      "Infection, an open wound or an active herpes sore: postpone"
+    ],
+    "why": "<b>Why so strict:</b> not every brown spot is a sun spot. A spot that is changing can be skin cancer, and lightening it hides exactly what the doctor needs to see.",
+    "adapt": [
+      "Pregnancy and breastfeeding: no brighteners and no acids. Only cleansing, a gentle enzyme after a conversation, a gentle antioxidant and moisture, and advice on protection following 13.16",
+      "Melasma on the same skin: treat following 4.38, with no heat",
+      "Darker or sensitive skin: follow the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group using the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), sensitive or thin skin, melasma, pregnancy and breastfeeding.",
+      "m": "Fair to medium skin (Fitzpatrick II–III) with sun spots.",
+      "r": "Fair, thick skin that has already had this treatment with no redness."
+    },
+    "rows": [
+      ["Exfoliation", "None, or a gentle, short enzyme if tested", "Gentle enzyme", "Gentle enzyme, full time following the manufacturer"],
+      ["Warmth", "None", "A short lukewarm towel", "A warm towel"],
+      ["Brightening serum", "One layer", "1–2 layers", "Up to 2 layers following the manufacturer"],
+      ["Mask", "Gentle brightening mask or alginate", "Brightening", "Brightening"],
+      ["Interval", "4 weeks", "3–4 weeks", "3 weeks"],
+      ["Season", "Winter only", "Autumn to spring", "Autumn to spring"]
+    ],
+    "why": "<b>Why:</b> on darker skin any irritation can leave a new mark ([[PIH]]), so instead of lightening you add marks. In summer the sun is strong and skin after exfoliation is more sensitive to it."
+  },
+  "prep": {
+    "cards": [
+      ["Two weeks before", "Sunscreen every morning. No tanning and no sunbeds."],
+      ["On the day", "No make-up. Photograph the spots in the same lighting, only with written consent."]
+    ],
+    "why": "<b>Why no tanning:</b> tanned skin hides the edges of the spots, and after exfoliation it is more prone to new marks."
+  },
+  "equipment": [
+    "Gentle cleanser",
+    "Magnifying lamp and good lighting",
+    "Gentle enzyme exfoliant",
+    "Cosmetic brightening serum (for example niacinamide, arbutin, kojic acid or vitamin C)",
+    "Antioxidant serum",
+    "Brightening mask",
+    "Moisturiser and sunscreen SPF 30 or higher, preferably tinted"
+  ],
+  "forms": ["general", "treatment-consent", "skin-assessment", "pregnancy"],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. Complete the {{form:skin-assessment}}. Ask whether any spot has changed recently, and whether she has had her skin checked by a dermatologist.",
+      "why": "<b>Why ask about a check:</b> a client who has had a recent skin check knows which spots were examined. If not, you are the first person looking at them closely.",
+      "check": "The form is signed.",
+      "stop": "The client mentions a spot that has grown, changed colour or bleeds: do not treat it, and refer."
+    },
+    {
+      "title": "Cleansing and checking every spot",
+      "text": "Gentle cleanser, removed with pressing movements. Under the lamp, go over every spot: is it flat, evenly coloured, with a clear edge. Mark every spot you treat on the map.",
+      "why": "<b>Why every spot:</b> a typical sun spot is flat, even and well defined. A spot with several colours, an irregular edge, a raised area or scaling needs a doctor.",
+      "check": "All the spots on the map look typical.",
+      "stop": "One spot is unusual: do not treat it, cover it, and refer. You can carry on with the rest."
+    },
+    {
+      "title": "Gentle enzyme",
+      "text": "Enzyme exfoliant following the table and the manufacturer's instructions. Remove with lukewarm water.",
+      "why": "<b>Why an enzyme:</b> it removes the upper dead cells gently, and the brightener that follows absorbs better.",
+      "check": "The skin is smooth, with no redness.",
+      "stop": "Stinging or redness: remove at once and cool the skin."
+    },
+    {
+      "title": "Brightening serum and antioxidants",
+      "text": "A layer of brightening serum over the whole face, then a layer of antioxidants. Each layer absorbs before the next.",
+      "why": "<b>Why the whole face:</b> the skin around the spots had the same sun. Applying only on the spot leaves the surrounding skin darker, and the spot looks like a patch.",
+      "check": "The layers have absorbed with no tingling.",
+      "stop": "Tingling or heat: wipe off and do not add another layer."
+    },
+    {
+      "title": "Short massage",
+      "text": "A light massage of 5–10 minutes with cream, from the centre outwards. In the stricter column, lymphatic strokes only.",
+      "why": "<b>Why short:</b> massage improves circulation and relaxes, but a long massage warms the skin, and heat does not help pigmentation.",
+      "check": "The client is at ease and the skin is not red."
+    },
+    {
+      "title": "Brightening mask",
+      "text": "A brightening mask applied with a brush, avoiding the eye area. Leave on according to the manufacturer's instructions.",
+      "why": "<b>Why a mask:</b> the mask keeps the ingredients on the skin for a while longer and calms it.",
+      "check": "The mask is even.",
+      "stop": "Itching or stinging: remove."
+    },
+    {
+      "title": "Finish and protection",
+      "text": "Moisturiser and sunscreen in a generous layer, including the neck, ears and backs of the hands.",
+      "why": "<b>Why the hands and ears too:</b> that is where the next sun spots are already starting.",
+      "check": "All exposed areas are protected."
+    }
+  ],
+  "after": {
+    "items": [
+      "Sunscreen every morning, and reapply when outdoors",
+      "A hat and time in the shade, especially around midday",
+      "No home exfoliation and no direct sun for 48 hours",
+      "One brightening serum at home and an antioxidant in the morning",
+      "Watch for any spot that changes and mention it"
+    ],
+    "why": "<b>Why:</b> sun spots form from years of exposure. Without protection they come back faster than you can lighten them."
+  },
+  "doctor": "Refer to a doctor if there is a spot that is changing in shape, colour or size, or a spot with several colours or an irregular edge. Also refer a spot that bleeds, itches or does not heal, and a rough, scaly spot that keeps coming back. And also a new spot in later life that looks different from the others. It is worth recommending a regular skin check with a doctor to every client with many sun spots.",
+  "series": {
+    "cards": [
+      ["Course", "4–6 treatments every 3–4 weeks, in the seasons without strong sun. After that, maintenance every two months."],
+      ["Records you must keep", "A map of the spots and photos in the same lighting, only with written consent. Every spot you referred to a doctor, and when."]
+    ],
+    "why": "<b>Why record referrals:</b> at the next visit you will ask whether the client has been checked. A spot you referred that has not been checked does not go into the treatment."
+  },
+  "tip": "When you look at spots, look at the ones the client did not ask about too. Very often the beauty therapist is the first to see a spot on the hairline or behind the ear.",
+  "glossary": [
+    ["solar lentigo", "A sun spot: a brown, flat, well-defined spot that appears after years of sun exposure, mainly on the face and hands."],
+    ["antioxidants", "Ingredients such as vitamin C and vitamin E that help protect the skin from the damage that sun and pollution cause."],
+    ["Fitzpatrick scale", "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest."],
+    ["PIH (post-inflammatory hyperpigmentation)", "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."]
+  ],
+  "sources": [
+    "Review of the treatment of pigmentation (PMC11840225): sun spots, and the irregular spot that needs a doctor",
+    "American Academy of Dermatology (AAD): dark spots, sun protection",
+    "DermNet: sun damage and pigmented spots"
+  ],
+  "reviewed": null,
+  "glance": [
+    ["Time", "50 minutes"],
+    ["Depth", "Skin surface only"],
+    ["Skin types", "Mainly fair to medium"],
+    ["Pregnancy and breastfeeding", "Only after a conversation, in the stricter column"],
+    ["Frequency", "Every 3–4 weeks"],
+    ["Level", "Advanced"]
+  ],
+  "mistakes": [
+    ["Treating every brown spot without looking at it", "Check every spot before you touch it."],
+    ["Lightening a spot the client said has changed", "A spot that has changed goes to a doctor, not to brightening."],
+    ["A course in summer", "Run the course in seasons without strong sun."],
+    ["Forgetting the backs of the hands", "Sunscreen on the hands, neck and ears too."]
+  ],
+  "say": [
+    ["Before", "\"Before we brighten, I will go over every spot. If one of them looks different to me, I will ask you to have a dermatologist look at it.\""],
+    ["During", "\"Now a brightening serum. If anything stings, tell me and I will stop.\""],
+    ["After", "\"Without sunscreen every day the spots will come back. And if a spot starts to change, tell me or your doctor.\""]
+  ]
+}

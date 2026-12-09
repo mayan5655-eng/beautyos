@@ -1,0 +1,168 @@
+{
+  "id": "04-45-camouflage-makeup-lesson",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.45",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Camouflage make-up lesson for pigmentation",
+  "subtitle": "For any client with pigmentation: a lesson in which she learns to cover patches with colour correction and thin layers, and to apply a tinted sunscreen that also protects.",
+  "tags": ["No skin treatment", "45 minutes", "Any client with pigmentation", "Once, with a refresher as needed"],
+  "purpose": "To teach the client to conceal pigmentation herself in a natural way, and in the same routine to protect it from sun and visible light.",
+  "what": {
+    "text": "A camouflage lesson is not a skin treatment but teaching. You apply make-up to one side of the face and explain, and the client does the other side herself in front of the mirror. You use [[colour correction]] to neutralise the shade of the patch, concealer in thin layers, and a tinted sunscreen containing [[iron oxides]].",
+    "why": "<b>Why it works:</b> a brown patch on fair skin looks greyish under concealer, and on darker skin it looks dark and grey. An opposite shade in a thin layer neutralises it, and then very little coverage is needed. And when a tinted sunscreen is the base, the client protects her pigmentation every time she puts on make-up."
+  },
+  "suits": [
+    "A client with melasma, sun spots or marks after spots, at any stage of treatment",
+    "A client on a brightening course who wants to conceal the patches until the result shows",
+    "A client who applies heavy layers of foundation and feels it only makes things more noticeable",
+    "All skin tones ([[Fitzpatrick scale]] I–VI)"
+  ],
+  "contra": {
+    "items": [
+      "Infection, an open wound, an active herpes sore or a rash in the area: do not apply make-up over it",
+      "A known allergy to an ingredient in make-up: check the ingredients before the lesson",
+      "A new, changing or bleeding spot: do not conceal it. Refer to a doctor first"
+    ],
+    "why": "<b>Why not conceal a changing spot:</b> make-up that hides a suspicious spot delays the check it needs.",
+    "adapt": [
+      "Sensitive skin or rosacea: fragrance-free products, applied by patting, not by sweeping",
+      "Oily skin with spots: products that do not block pores, and disposable brushes or sponges",
+      "Pregnancy and breastfeeding: allowed. This is a make-up lesson, and a tinted sunscreen is especially important in pregnancy (see 13.16)"
+    ]
+  },
+  "adjust": {
+    "intro": "Here the adjustment is to the skin's tone and sensitivity, not to strength. Decide using the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Sensitive skin, rosacea or active acne, very dark skin (Fitzpatrick V–VI) where finding a shade is difficult.",
+      "m": "Normal skin with brown patches, Fitzpatrick II–IV.",
+      "r": "Skin that is not sensitive, of a client who already wears make-up every day and only needs direction."
+    },
+    "rows": [
+      ["Products", "Fragrance-free, tested on the arm beforehand", "Fragrance-free preferred", "As the client prefers"],
+      ["Application", "Patting only, no sweeping", "Patting and light blending", "Patting and light blending"],
+      ["Colour correction", "A very thin layer, only on the patch", "A thin layer", "A thin layer"],
+      ["Tools", "Disposable for each client", "Disinfected or disposable", "Disinfected or disposable"],
+      ["Tinted sunscreen", "Mineral", "Mineral or combined", "As preferred"],
+      ["Refresher", "After a month, to check for reactions", "As needed", "As needed"]
+    ],
+    "why": "<b>Why:</b> on sensitive skin even make-up can irritate, and rubbing every morning adds redness. On darker skin irritation from make-up leaves further marks ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      ["When booking", "Ask the client to bring the make-up and sunscreen she uses, and to arrive wearing her usual make-up."],
+      ["Before you start", "Photograph how she does her make-up today, only with written consent, to compare at the end."]
+    ],
+    "why": "<b>Why wearing make-up:</b> you can see what she does now and what needs to change, instead of teaching from scratch."
+  },
+  "equipment": [
+    "Gentle cleanser and damp wipes or pads",
+    "Light moisturiser",
+    "Tinted sunscreen in several shades",
+    "Colour correctors in peach, orange and apricot",
+    "Concealer in several shades, translucent powder",
+    "Disposable brushes and sponges, disposable spatula, palette",
+    "A hand mirror for each client"
+  ],
+  "forms": ["general", "treatment-consent", "skin-assessment", "pregnancy"],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. Complete the {{form:skin-assessment}}, focusing on the type of pigmentation, the skin tone and sensitivity. Ask what bothers her and how she does her make-up now.",
+      "why": "<b>Why ask what bothers her:</b> sometimes the patch that bothers her is not the one you notice first.",
+      "check": "You are clear about what the client wants to conceal.",
+      "stop": "A new or changing spot: do not conceal it, refer."
+    },
+    {
+      "title": "Cleansing and preparation",
+      "text": "Remove the make-up, cleanse gently and apply a light moisturiser. Wait for it to absorb.",
+      "why": "<b>Why wait:</b> sunscreen and make-up on top of wet cream slide and move during the day.",
+      "check": "The skin is clean and moisturised, not shiny."
+    },
+    {
+      "title": "Tinted sunscreen as the base",
+      "text": "Match the shade on the jawline, in daylight. Apply a full amount over the whole face, with your fingers or a sponge.",
+      "why": "<b>Why sunscreen and not foundation:</b> the tinted sunscreen protects from sun and visible light, and in the same layer it already evens out some of the tone.",
+      "check": "The shade disappears at the jawline, and the amount is enough for protection.",
+      "stop": "The sunscreen stings or reddens the skin: wipe it off and try a mineral sunscreen."
+    },
+    {
+      "title": "Colour correction on the first side",
+      "text": "On one side of the face: a very thin layer of colour corrector, only on the patch, by patting. On fair skin usually peach, and on darker skin orange or apricot. Explain out loud what you are doing and why.",
+      "why": "<b>Why an opposite shade:</b> orange and peach neutralise the greyish tone of a brown patch. After that, much less concealer is needed.",
+      "check": "The patch looks neutral, not orange.",
+      "stop": "The patch looks orange: take some off with a clean sponge."
+    },
+    {
+      "title": "Concealer and powder",
+      "text": "Concealer in the skin's shade, in a thin layer, patted on only where needed. Blur the edges. A little translucent powder on top, only over what you have covered.",
+      "why": "<b>Why thin layers:</b> a thick layer cracks and settles into lines, and actually draws attention to the area.",
+      "check": "The patch is hardly visible, and the area does not look \"covered\".",
+      "stop": "It goes cakey or cracks: take it off with a sponge and start with a thinner layer."
+    },
+    {
+      "title": "The client does the other side",
+      "text": "The client applies the other side herself, in front of a hand mirror. Correct her with words rather than your hands, as far as possible.",
+      "why": "<b>Why she does it:</b> tomorrow morning she will be alone in front of the mirror. What she has done herself once, she will remember.",
+      "check": "The two sides look alike.",
+      "stop": "She is really struggling: go over one step at a time."
+    },
+    {
+      "title": "A list for home",
+      "text": "Write down for the client: the shades you matched, the order (moisturiser, tinted sunscreen, colour corrector, concealer, powder) and the amounts. Photograph the result, only with written consent.",
+      "why": "<b>Why a list:</b> in the shop she will face dozens of shades. An exact list saves her guesswork and unnecessary products.",
+      "check": "The client leaves with a clear list."
+    }
+  ],
+  "after": {
+    "items": [
+      "Tinted sunscreen every morning, even on days without make-up",
+      "Reapply sunscreen when outdoors. A powder with SPF can help with reapplying over make-up",
+      "Remove make-up every evening with a gentle cleanse",
+      "Clean brushes and sponges, and replace sponges often",
+      "If redness or spots appear from a product, stop using it and let the salon know"
+    ],
+    "why": "<b>Why clean the tools:</b> a dirty sponge transfers bacteria to the skin every morning, and new spots leave new marks."
+  },
+  "doctor": "Refer to a doctor if: there is a new, changing, bleeding or irregular spot. A rash or swelling after a make-up product that does not go away. A white patch that is spreading, or a patch that is losing colour, which needs a diagnosis before it is concealed.",
+  "series": {
+    "cards": [
+      ["Frequency", "One lesson, and a short refresher when the pigmentation changes, in the summer season, or when the client changes products."],
+      ["Records you must keep", "The shades and products you matched, a before and after photo only with written consent, and any reaction to products."]
+    ],
+    "why": "<b>Why record shades:</b> next time she changes a product, you can match a shade for her without starting again."
+  },
+  "tip": "Most clients try to cover a patch with more concealer. Show her that a thin layer of colour correction does most of the work. Once she sees it in the mirror, she stops applying thick layers.",
+  "glossary": [
+    ["colour correction", "A make-up product in the shade opposite to the patch, which neutralises it before concealer. For a brown patch, use peach, orange or apricot."],
+    ["iron oxides", "Mineral pigments that give a sunscreen its tint. They block some of the visible light that makes pigmentation worse."],
+    ["Fitzpatrick scale", "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest."],
+    ["PIH (post-inflammatory hyperpigmentation)", "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."]
+  ],
+  "sources": [
+    "American Academy of Dermatology (AAD): tinted sunscreen and iron oxides in melasma, camouflage make-up",
+    "Review of the treatment of pigmentation (PMC11840225): camouflage make-up as part of treatment",
+    "Ministry of Health uniform specification for beauty businesses (Israel): single-use portions and disposable tools"
+  ],
+  "reviewed": null,
+  "glance": [
+    ["Time", "45 minutes"],
+    ["Depth", "No skin treatment"],
+    ["Skin types", "All tones"],
+    ["Pregnancy and breastfeeding", "Allowed"],
+    ["Frequency", "Once, with a refresher"],
+    ["Level", "Beginner"]
+  ],
+  "mistakes": [
+    ["Making up the whole face yourself", "You do one side, she does the other."],
+    ["A thick layer of concealer", "A thin colour correction, then a thin concealer."],
+    ["Dipping the same brush back into the concealer", "Take product out onto a palette with a disposable spatula."],
+    ["Concealing a new spot the client has not had checked", "A new or changing spot goes to a doctor first."]
+  ],
+  "say": [
+    ["Before", "\"Today we will not treat the skin, we will learn. I will do one side, and you will do the other.\""],
+    ["During", "\"Notice how little you need. The orange neutralises the brown, and the concealer just finishes it off.\""],
+    ["After", "\"The tinted sunscreen is the base of every morning, even when you are not wearing make-up. It conceals and protects in the same layer.\""]
+  ]
+}

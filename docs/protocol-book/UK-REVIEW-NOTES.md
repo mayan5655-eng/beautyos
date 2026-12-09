@@ -98,3 +98,19 @@ Tags in uk_scope.json: 4.6 is `licence`; all the others are `ok`. Nothing here i
   - "prescription acne cream or gel" for משחה לאקנה במרשם.
   - "sulphur" uses British spelling.
 - New glossary labels: closed comedones, enzyme exfoliant, cooling, cooling tools, hydrocolloid patch, salicylic acid, azelaic acid, prebiotics and probiotics, microbiome, sulphur, kaolin, nodules, core steps, optional steps, routine check, red light, cosmetic brighteners.
+
+# UK reviewer notes: protocols 4.23–4.34 (rosacea, sensitive and fragile skin)
+
+All 12 are tagged `ok` in uk_scope.json, so none has a "UK prerequisites" paragraph. Nothing was left out.
+
+- **Emergency number (4.26):** "מד״א 101" became "call 999" in the contraindications, the stop step and the doctor section, following the fixed-terms table.
+- **Azelaic acid (4.23, 4.25):** the source says "cosmetic azelaic acid" for salon use. In the UK, azelaic acid at medicine strength is prescription-only. The text keeps "cosmetic" and says the medical form is used by doctors. Please check that a cosmetic-strength product is a fair recommendation and add a strength limit if you want one. I did not invent one.
+- **Vitamin K and flavonoids (4.24):** the text says only that they "support" the blood vessels and "do not make capillaries disappear". Please check that this is acceptable cosmetic claim wording in the UK.
+- **Israeli sources:** 4.23 cites a rosacea protocol from an Israeli skincare company. Its source line now ends with "(Israel; background research, no wording copied)". No Israeli law, body or brand appears in the body text of any of the 12 files.
+- **French Ministry of Health (4.23, 4.24, 4.25):** the source lists cite it, and I translated it literally. It is not a UK body. You decide whether to add a UK source such as NHS or BAD.
+- **Unscented and fragrance-free (4.23, 4.28, 4.30, 4.33):** the Hebrew contrasts "בלי ריח" with "ללא בישום". I rendered this as "unscented" versus "fragrance-free". Please confirm that UK labels make the same distinction.
+- **Isotretinoin (4.29, 4.32):** both have "isotretinoin (Roaccutane)", matching the existing files.
+- **Herpes on atopic skin (4.31):** the text describes it in plain words ("spread over a large area", "refer to a doctor the same day"). It does not use the term eczema herpeticum. Please check whether "same day" should also point to A&E or NHS 111 when no GP is available.
+- **"Blade" (4.34):** this means dermaplaning. I kept the generic word "blade" as the source does.
+- **Glossary labels added (new):** visible capillaries, capillaries, flavonoids, flare-up, alginate mask, green corrector, mineral sunscreen, few ingredients (minimal product), reactive skin, atopic dermatitis (atopic eczema), emollients, petechiae, colloidal oatmeal, ceramides. These labels reused existing wording: rosacea, couperose, papules, pustules, comedones, lymphatic drainage, lymph nodes, skin barrier, perioral dermatitis, collagen, hyaluronic acid, Fitzpatrick scale, PIH (post-inflammatory hyperpigmentation).
+- **Product tests (all 12 files):** the source's "מבחן" for a 7–10 day test on the forearm is rendered as "a test on the inner forearm". I did not call it a "patch test", because it is a repeated-use test rather than the formal patch test in 1.17. Please check that this matches how 1.17 uses the term.
