@@ -1,0 +1,92 @@
+{
+  "id": "01-04-skin-layers-3d",
+  "chapter": 1,
+  "chapterTitle": "Professional foundations",
+  "group": "Inside the face",
+  "number": "1.4",
+  "lang": "en-GB",
+  "title": "The layers of the skin in 3D",
+  "subtitle": "A cross-section view: where each layer ends, and which layer each treatment works in. This is the map that helps you decide what is within your scope and what belongs with a doctor.",
+  "intro": "Imagine a slice of skin, like a slice of layered cake. At the top is a thin [[epidermis]], with living cells at its base and a [[stratum corneum]] of dead cells on top. Beneath it is a thick [[dermis]], with collagen, blood vessels and nerves. At the bottom is the [[subcutaneous fat layer]]. Every treatment reaches a certain depth in this slice. The deeper you go, the bigger the result, and the bigger the risk.",
+  "figure": "skin-cross-section",
+  "figureNote": "Schematic illustration, not to scale. The thickness of each layer varies from area to area: the skin of the eyelid is very thin, on the back and the soles of the feet it is thick. Structures follow OpenStax Anatomy & Physiology 2e (sections 5.1 and 5.2).",
+  "sections": [
+    {
+      "title": "On the surface: cleansing, masks and moisture",
+      "items": [
+        "Cleansing, masks, creams and serums work mainly on the surface of the skin and in the stratum corneum.",
+        "Most ingredients in a cream do not get past the barrier. This is how the body protects itself.",
+        "Collagen in a cream does not enter the dermis. It moisturises the surface of the skin. See 1.18.",
+        "Examples: protocols 3.1, 3.12 and 3.14."
+      ],
+      "why": "<b>Why it matters:</b> when the client asks whether the serum will \"go in deep\", the honest answer is that it works mainly on the surface. That way you do not promise what a product cannot deliver."
+    },
+    {
+      "title": "The stratum corneum: superficial exfoliation",
+      "items": [
+        "Enzyme exfoliation, a cream exfoliant that rolls off the skin (gommage), gentle acid peels, microdermabrasion, hydrodermabrasion and dermaplaning remove dead cells from the stratum corneum.",
+        "The result: smoother, brighter skin, and products absorb better.",
+        "The stratum corneum renews itself, so after a correct treatment there is no wound.",
+        "Examples: protocols 7.1, 6.1, 8.10 and 8.29."
+      ],
+      "why": "<b>Why you can work here with confidence:</b> what is removed from the stratum corneum comes back within days without a trace. This is the depth at which beauty therapy works most safely."
+    },
+    {
+      "title": "The whole epidermis: the upper limit of beauty therapy",
+      "items": [
+        "A superficial peel at the strong end of the cosmetic range can go past the stratum corneum and reach the living cells of the epidermis.",
+        "The melanocytes also sit here. Stimulating them is the reason for a dark mark after a treatment that was too strong. See 1.12.",
+        "Warning signs that you have gone too deep: whitening in one spot, a blister, pain of 7 or more on the scale (see 1.2).",
+        "Cosmetic microneedling is designed for a cosmetic depth only, following the manufacturer and your training. See protocol 11.1."
+      ],
+      "why": "<b>Why this is the limit:</b> up to here the skin heals without a scar when you work correctly. Below it the blood vessels and nerves begin, and damage there can be permanent."
+    },
+    {
+      "title": "The dermis: what belongs with a doctor",
+      "items": [
+        "Medium and deep peels, ablative lasers, injections and injected mesotherapy reach the dermis. They belong with a doctor and do not appear in this book.",
+        "Signs that your treatment has reached the dermis: pinpoints of blood, sharp pain, whitening that does not fade. Stop at once.",
+        "Devices such as RF heat deeper layers through the skin without wounding it. Use them only following the manufacturer and your training, without going beyond the instructions. See protocol 9.16."
+      ],
+      "why": "<b>Why:</b> a peel that reaches the dermis is a medical treatment, not a beauty treatment. When you know where the boundary is, you can explain to the client why a particular treatment is not done in the salon."
+    },
+    {
+      "title": "The fat layer: out of range",
+      "items": [
+        "No beauty treatment changes the fat layer in the face.",
+        "Massage improves circulation and relaxes muscles, but it does not \"fill\" or \"burn\" fat.",
+        "When the client wants volume or a slimmer face, explain honestly what is possible and what is not. See 1.9."
+      ],
+      "why": "<b>Why you need to know:</b> a promise that will not come true damages trust, and may also count as misleading advertising."
+    }
+  ],
+  "glossary": [
+    [
+      "epidermis",
+      "The top layer of the skin, with no blood vessels. A beauty treatment stays within it."
+    ],
+    [
+      "stratum corneum",
+      "The upper part of the epidermis, dead cells and lipids. It replaces itself within a few weeks."
+    ],
+    [
+      "dermis",
+      "The layer under the epidermis, with collagen, blood vessels and nerves. A treatment that deliberately reaches it belongs with a doctor."
+    ],
+    [
+      "subcutaneous fat layer",
+      "The layer under the dermis. It insulates and cushions. A beauty treatment does not change it."
+    ],
+    [
+      "melanocytes",
+      "The cells at the base of the epidermis that produce pigment. Stimulating them creates a dark mark."
+    ]
+  ],
+  "sources": [
+    "OpenStax Anatomy & Physiology 2e textbook, sections 5.1, 5.2 and 5.3: the layers of the skin and their functions",
+    "Israeli State Comptroller report 69B (2019) and the Israeli Ministry of Labour beauty therapy curriculum 601: medium and deep peels are for doctors only (from the research file on Israel)",
+    "The research file on peels: the depth of superficial peels (stratum corneum and epidermis)"
+  ],
+  "status": "draft-unverified",
+  "reviewed": null
+}

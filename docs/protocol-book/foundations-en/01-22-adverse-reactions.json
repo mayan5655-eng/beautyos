@@ -1,0 +1,110 @@
+{
+  "id": "01-22-adverse-reactions",
+  "chapter": 1,
+  "chapterTitle": "Professional foundations",
+  "number": "1.22",
+  "lang": "en-GB",
+  "title": "Adverse reactions and how to handle them",
+  "subtitle": "Even when you work correctly, the skin sometimes reacts more than expected. What decides the outcome is how quickly you recognise it, stop and act. Here is the order for each common reaction, and when to refer.",
+  "intro": "An [[adverse reaction]] is any reaction of the skin or the body that goes beyond what the protocol describes as expected. Mild, even redness after a peel is expected. Patchy redness, pain of 7 or more on the scale, a blister or swelling are not. The first rule is the same in every case: stop, remove whatever is on the skin, calm, and record. Then decide whether to refer. Keep a first aid kit in the salon, cool running water, and the emergency number, 999, somewhere visible.",
+  "sections": [
+    {
+      "title": "Redness and irritation stronger than expected",
+      "items": [
+        "Stop the treatment. If there is product on the skin, remove it following the manufacturer's instructions: neutralise or rinse with water.",
+        "Cool with cool compresses, not ice directly on the skin.",
+        "Apply a simple calming product with no active ingredients, and do not add anything else that day.",
+        "For the client at home: gentle cleansing, moisture, sun protection, and no acids or retinol until the skin has settled.",
+        "If the redness does not settle within a day or two, or gets worse: refer to a doctor."
+      ],
+      "why": "<b>Why not add anything:</b> irritated skin absorbs more. Every extra product, even a \"calming\" one with many ingredients, can make it worse."
+    },
+    {
+      "title": "A burn: from acid, heat or a device",
+      "items": [
+        "Signs: whitening or greyness in one spot, sharp pain, a blister, skin that looks wet or peels straight away.",
+        "Acid: neutralise or rinse at once, following the manufacturer. See protocol 6.40.",
+        "Heat or a device: switch off, move it away, and cool under cool running water.",
+        "Do not open a blister, do not apply oil or a home remedy, and cover with a clean dressing.",
+        "Any blister, a burn on the face, or a burn larger than the client's palm: refer to a doctor the same day.",
+        "A burn from wax: see protocol 15.29."
+      ],
+      "why": "<b>Why so fast:</b> every second the product or the heat stays, the burn gets deeper. And on darker skin a burn often leaves a mark, so the referral comes early."
+    },
+    {
+      "title": "Allergic reaction",
+      "items": [
+        "Signs: itching, redness that spreads beyond the treatment area, bumps, swelling.",
+        "Remove the product with water at once. Record exactly which product it was and the batch number.",
+        "Swelling of the lips, tongue or eyes, shortness of breath, hoarseness, dizziness: call 999 straight away. Do not wait for it to pass.",
+        "Dizziness or fainting in the chair: stop, lay her down with her legs raised, and do not leave her alone. If she does not come round straight away, or there is shortness of breath or chest pain: call 999.",
+        "A reaction in the eye from tint, adhesive or a solution: rinse with water or eyewash solution and refer. See protocol 17.16.",
+        "Acid or an irritating product in the eye: rinse straight away with plenty of lukewarm running water, with the eye open as far as possible, and keep rinsing until help arrives. Call 999 or send her straight to A&E.",
+        "A delayed reaction, which appears a day or two later: the client phones you, and you refer her to a doctor."
+      ],
+      "why": "<b>Why 999:</b> swelling in the face and throat can block breathing within minutes. This is not something you treat in the salon."
+    },
+    {
+      "title": "A dark or light mark after a treatment",
+      "items": [
+        "A dark mark that appears days to weeks after a treatment is usually [[PIH]]. See 1.12.",
+        "Stop exfoliating treatments in the area, and switch to strict sun protection and gentle brightening. See protocol 4.22.",
+        "Explain to the client that most marks fade with time, as long as they are not irritated again.",
+        "A light mark, or a mark that has not faded after a few months: refer to a dermatologist."
+      ],
+      "why": "<b>Why stop:</b> every further irritation wakes up the pigment-producing cells again, and the mark lasts longer."
+    },
+    {
+      "title": "Infection and herpes",
+      "items": [
+        "Signs of [[infection]]: pain that gets worse after the second day, local heat, swelling, pus, red streaks, or a raised temperature. Refer to a doctor the same day.",
+        "Small painful blisters around the mouth after a peel or a lip treatment: probably a herpes outbreak. Refer to a doctor, and do not treat the area until it has healed.",
+        "Any treatment that penetrated the skin and is followed by signs of infection: check the sterilisation chain for that day. See 1.16.",
+        "Exposure to blood, such as a needlestick from a used tool: see protocol 25.6.",
+        "A cut or injury to you in the middle of a treatment: stop, wash with soap and water, cover with a waterproof plaster and change gloves. If the tool had touched the client first, this is a blood exposure: see protocol 25.6."
+      ],
+      "why": "<b>Why the same day:</b> infection in the face spreads quickly, and in some cases needs prescription antibiotics."
+    },
+    {
+      "title": "Once things have settled",
+      "items": [
+        "Record in the file: what happened, when, what you did, and what the client was told. See 1.21.",
+        "Phone the client the next day to ask how she is. Record that too.",
+        "Work out what caused the reaction: a missed contraindication, the wrong column, a new product, strength increased too fast.",
+        "At the next treatment go back at least one step, or change the treatment.",
+        "Reporting and properly recording a reaction: see protocol 25.17."
+      ],
+      "why": "<b>Why record and phone:</b> a client who feels you care keeps trusting you even when something has gone wrong. And a record written on the same day is your best protection."
+    }
+  ],
+  "glossary": [
+    [
+      "adverse reaction",
+      "Any reaction of the skin or the body that goes beyond what the protocol describes as expected."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark that remains after irritation, a burn or inflammation. More common on darker skin."
+    ],
+    [
+      "infection",
+      "Bacteria, viruses or fungi getting into the skin. Signs: pain that gets worse, heat, swelling, pus."
+    ],
+    [
+      "neutralising",
+      "Stopping an acid from working with a suitable solution or with water, following the manufacturer's instructions."
+    ],
+    [
+      "999",
+      "The UK emergency number for an ambulance. Call straight away for swelling in the face, shortness of breath or fainting."
+    ]
+  ],
+  "sources": [
+    "The research file on Israel, glossary of terms: chemical burn (stop, neutralise or rinse, cool, refer if there are blisters) and allergic reaction (swelling in the face or breathing difficulty: call the emergency services)",
+    "The research file on facials: a burn, blister or pigment change after a device: stop and refer; recurrent herpes after peels and needles",
+    "The research file on facials: PIH after aggressive treatments, and most marks fade when they are not irritated again (DermNet, American Academy of Dermatology)",
+    "Signs of infection, cooling under running water, not opening a blister, the burn size that needs referral, and lying down with the legs raised when fainting: accepted first aid, with no source opened. Needs professional checking"
+  ],
+  "status": "draft-unverified",
+  "reviewed": null
+}

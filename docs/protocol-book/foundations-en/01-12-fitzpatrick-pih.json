@@ -1,0 +1,101 @@
+{
+  "id": "01-12-fitzpatrick-pih",
+  "chapter": 1,
+  "chapterTitle": "Professional foundations",
+  "number": "1.12",
+  "lang": "en-GB",
+  "title": "The Fitzpatrick scale and post-inflammatory pigmentation (PIH)",
+  "subtitle": "Skin tone decides how likely the skin is to leave a mark after irritation. On darker skin, a treatment that looks gentle can leave a brown mark for months. This is why this scale opens the adjustment table in every protocol.",
+  "intro": "The [[Fitzpatrick scale]] divides skin into six types according to how it reacts to the sun. Type I always burns and never tans. Type VI almost never burns. The higher the number, the more active the [[melanocytes]]. They protect better against the sun, but they react more strongly to any irritation and produce excess pigment. The result is a dark mark that remains after a spot, a burn, a scratch or a treatment that was too strong (professionally this is called [[PIH]]).",
+  "sections": [
+    {
+      "title": "The six types, and how to ask",
+      "items": [
+        "Type I: always burns, never tans. Very fair skin, usually with freckles.",
+        "Type II: burns easily, tans a little.",
+        "Type III: sometimes burns, tans gradually.",
+        "Type IV: rarely burns, tans easily.",
+        "Type V: very rarely burns, tans to a deep shade.",
+        "Type VI: almost never burns. Very dark skin.",
+        "Ask: \"What happens to your skin after an hour in the sun without sunscreen, at the start of the summer?\". Do not decide on the colour you see alone.",
+        "Record the type in the {{form:skin-assessment}}."
+      ],
+      "why": "<b>Why ask and not just look:</b> a tanned client can look like type IV and in fact be type II. And the other way round, a fair client of Mediterranean origin can react like type IV and mark easily."
+    },
+    {
+      "title": "Who goes in the stricter column",
+      "items": [
+        "Fitzpatrick IV–VI: always in the stricter column in protocols that exfoliate, heat or penetrate the skin.",
+        "Type III with a history of marks after spots: also the stricter column.",
+        "Broad hormonal pigmentation ([[melasma]]), pregnancy and breastfeeding, and a client who comes back tanned from holiday: the stricter column whatever the type.",
+        "When you are unsure between two types, choose the higher one."
+      ],
+      "why": "<b>Why:</b> a mistake on the careful side costs one treatment that was too gentle. A mistake on the other side costs months of a mark."
+    },
+    {
+      "title": "How PIH forms and how to prevent it",
+      "items": [
+        "Any inflammation wakes up the melanocytes: a squeezed spot, eczema, a burn, wax that is too hot, a strong peel, friction.",
+        "They produce excess pigment, and the mark stays for weeks to months. On darker skin it is darker and lasts longer.",
+        "Severe injury can do the opposite: a light patch that is very hard to correct.",
+        "Prevention: work in the stricter column, do a [[test spot]] before a new treatment, prepare the skin in advance following the protocol, no extractions on peel day, and sun protection before and after.",
+        "Preparing the skin in advance and the test spot: see protocol 2.7 and 1.17."
+      ],
+      "why": "<b>Why prevention matters more than treatment:</b> most marks fade by themselves if they are not irritated again. But it takes time, and the client remembers who left her with a mark."
+    },
+    {
+      "title": "Brown mark, red mark",
+      "items": [
+        "A brown mark after a spot is PIH, excess pigment. Treat it with sun protection, gentle brightening and patience. See protocol 4.22.",
+        "A red or purple mark after a spot, mainly on fair skin, is [[PIE]]: blood vessels that have dilated. Brightening products do not help it. See protocol 4.21.",
+        "Press gently on the mark: if it pales for a moment, it is probably red from blood vessels. If the colour stays, it is pigment.",
+        "A mark that changes shape, colour or size, or bleeds: this is not PIH. Refer to a doctor. See 1.15."
+      ],
+      "why": "<b>Why tell them apart:</b> each type of mark has a different treatment. If you treat a red mark with brightening products, the client pays for a treatment that does not work."
+    },
+    {
+      "title": "Redness on darker skin",
+      "items": [
+        "On darker skin redness is hard to see. It looks darker, tending towards purple or brown.",
+        "Rely more on the sensation scale (see 1.2), on touch and the warmth of the skin, and on the question \"Does your skin feel hot or irritated to you?\".",
+        "A before and after photo in the same lighting helps you see a change. See 1.21."
+      ],
+      "why": "<b>Why:</b> if you wait for redness you cannot see, you carry on too long. This is how most marks on darker skin are made."
+    }
+  ],
+  "glossary": [
+    [
+      "Fitzpatrick scale",
+      "A classification of skin into six types, I to VI, by its reaction to the sun. A higher type is more prone to marks after irritation."
+    ],
+    [
+      "melanocytes",
+      "The cells that produce pigment. In darker skin they are more active and react more strongly to irritation."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark that remains after inflammation or irritation of the skin."
+    ],
+    [
+      "melasma",
+      "Broad brown patches, usually similar on both sides of the face, linked to hormones and sun. They tend to come back."
+    ],
+    [
+      "PIE (post-inflammatory erythema)",
+      "A red or purple mark that remains after a spot, from blood vessels that have dilated. It is not pigment, so brightening products do not help it."
+    ],
+    [
+      "test spot",
+      "Carrying out the treatment on a small, hidden area before the whole face, to see how this skin reacts."
+    ]
+  ],
+  "sources": [
+    "The research file on Israel, glossary of terms: the Fitzpatrick scale I–VI and the link to PIH risk",
+    "The research file on facials: PIH after any inflammation, stronger and longer-lasting on darker skin, severe injury can leave a light patch (DermNet, American Academy of Dermatology)",
+    "The research file on facials: redness is hard to see on darker skin (reviews on rosacea)",
+    "The research file on peels: preparing the skin before a peel and careful work on Fitzpatrick IV–VI",
+    "The detailed description of types II–V and the pressure test for telling a red mark from a brown one: accepted professional knowledge, with no source opened"
+  ],
+  "status": "draft-unverified",
+  "reviewed": null
+}

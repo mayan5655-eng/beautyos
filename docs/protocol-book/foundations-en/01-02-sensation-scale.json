@@ -1,0 +1,74 @@
+{
+  "id": "01-02-sensation-scale",
+  "chapter": 1,
+  "chapterTitle": "Professional foundations",
+  "number": "1.2",
+  "lang": "en-GB",
+  "title": "Pressure and sensation scale 0–10",
+  "subtitle": "One question, \"How much is it from 0 to 10?\", turns what the client feels into a number you can work to and write on the record card. This scale comes back in every protocol in the book.",
+  "intro": "One client says \"it's fine\" when she is suffering. Another is alarmed by a slight tingle. A number from 0 to 10 evens out the difference: 0 is feeling nothing, 10 is the strongest she can imagine. Ask before you start, during the treatment, and every time something changes: a new product on the skin, another layer, firmer pressure with your fingers.",
+  "sections": [
+    {
+      "title": "Three zones on the scale",
+      "items": [
+        "0–3, mild: no sensation, a pleasant feeling or a gentle tingle. Carry on as normal.",
+        "4–6, moderate: she feels it clearly, but it is bearable. Carry on with care, ask again within a minute, and look at the skin rather than only listening to the number.",
+        "7 and above: stop. Remove the product, ease the pressure or switch off the device, and check the skin.",
+        "If the number jumps quickly, for example from 3 to 6 within a minute, treat it as a 7.",
+        "A protocol can set a lower limit. With some peels you rinse off above 5. What the protocol says decides."
+      ],
+      "why": "<b>Why stop at 7:</b> strong pain is a sign that the skin is reacting more than planned. With an acid this can be the start of a burn, and with a device, overheating. It is better to stop a minute too early than to treat a burn."
+    },
+    {
+      "title": "How to ask properly",
+      "items": [
+        "Explain the scale before you start: \"0 is feeling nothing, 10 is the strongest possible. Above 6, tell me straight away\".",
+        "Ask an open question with a number: \"How much is it now from 0 to 10?\". Not \"Is that OK?\", because almost everyone answers \"yes\" to that.",
+        "With acids and devices, ask about once a minute, and every time you move to a new area.",
+        "Agree on a hand signal for stopping with her, for example a raised hand, in case she finds it hard to speak.",
+        "Write the highest number reached during the treatment on the record card. At the next treatment you know where to start."
+      ],
+      "why": "<b>Why a number and not \"Is that OK?\":</b> many clients do not want to interrupt or do not want to seem sensitive. A number gives them permission to tell the truth, and gives you something to record and compare."
+    },
+    {
+      "title": "The number does not replace your eyes",
+      "items": [
+        "Stop because of what you see, even if the client says 2: whitening of the skin, a blister, patchy redness instead of even redness, swelling.",
+        "On darker skin redness is less visible. There the number and touch matter even more. See 1.12.",
+        "In areas with reduced sensation, for example in a client with diabetes or after surgery, she may not feel it. There you do not use a device that heats, you work in the stricter column, and you do not rely on the number. See 1.8.",
+        "A client who has taken a painkiller before the treatment feels less. Ask about this beforehand, and if she has taken one, work in the stricter column and rely more on what you see in the skin."
+      ],
+      "why": "<b>Why:</b> the scale measures sensation, not damage. In some situations the skin is injured before it hurts, so your eyes are the second check."
+    },
+    {
+      "title": "Where it appears in the book",
+      "items": [
+        "In every peel, for example protocols 6.1 and 6.40 (neutralising and emergency response).",
+        "In deep massage and jaw release, for example protocols 12.2 and 12.7.",
+        "With devices, for example protocols 9.16 and 8.9.",
+        "In waxing and sugaring of sensitive areas, for example protocol 15.14."
+      ],
+      "why": "<b>Why the same scale everywhere:</b> the client learns it once. So do you: 7 always means stop, in every treatment."
+    }
+  ],
+  "glossary": [
+    [
+      "sensation scale",
+      "A question in which the client rates from 0 to 10 how strongly she feels tingling, heat or pressure. Used to decide whether to carry on."
+    ],
+    [
+      "whitening",
+      "The skin turns white or grey in one spot. In a peel this is a warning sign: neutralise or rinse straight away."
+    ],
+    [
+      "reduced sensation",
+      "A state in which the skin feels less than usual, for example with diabetes or after surgery. The client may not notice that she is being injured."
+    ]
+  ],
+  "sources": [
+    "Common professional practice: repeated tingling checks in peels and with devices (guides from professional skincare companies, background research only)",
+    "The 0–3, 4–6, 7 and above division is the book's own decision. It has no single research source"
+  ],
+  "status": "draft-unverified",
+  "reviewed": null
+}

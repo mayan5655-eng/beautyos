@@ -1,0 +1,95 @@
+{
+  "id": "01-15-referral-abcde",
+  "chapter": 1,
+  "chapterTitle": "Professional foundations",
+  "number": "1.15",
+  "lang": "en-GB",
+  "title": "Referral to a dermatologist (ABCDE)",
+  "subtitle": "You see skin close up, in good light, more than anyone else in the client's life. You do not diagnose and you do not remove lesions. But you can notice, and tell her to go and have it checked.",
+  "intro": "The accepted rule for spotting a [[suspicious lesion]] is called ABCDE, five letters for five signs. One mole with one sign from the list is enough to recommend a check. Beyond moles, there are other situations in which the treatment stops and you refer to a doctor. In each of them the referral is a recommendation to the client to go and be examined, not a request for permission. The decision whether to treat today, and where, stays yours.",
+  "sections": [
+    {
+      "title": "The five signs in a mole",
+      "items": [
+        "A, [[asymmetry]]: one half does not match the other half.",
+        "B, border: edges that are not sharp, jagged or blurred.",
+        "C, colour: several colours in the same spot, for example brown, black, red, white or blue.",
+        "D, diameter: larger than the rubber on the end of a pencil, or clearly larger than her other moles.",
+        "E, evolving: it has grown, changed colour or shape, itches, bleeds or does not heal.",
+        "A spot that is \"different from all the others\" on her body is also worth a check."
+      ],
+      "why": "<b>Why you:</b> the client does not see her back, her scalp or the side of her face the way you do. Early detection of a dangerous skin lesion changes the outcome."
+    },
+    {
+      "title": "Other situations in which you refer",
+      "items": [
+        "A sore that has not healed for several weeks, or a rough, scaly patch that keeps coming back in the same place on sun-exposed skin.",
+        "Acne with deep, painful lumps, scars, or acne with a raised temperature and joint pain.",
+        "Acne that appears suddenly in adulthood together with irregular periods or excess hair.",
+        "Rosacea with eye symptoms or thickening of the nose.",
+        "A rash around the mouth, nose or eyes that gets worse with creams. See protocol 2.12.",
+        "Suspected infection, fungal infection, eczema or psoriasis that has not been diagnosed.",
+        "Cracked lips that have not improved after two to three weeks of correct care.",
+        "A reaction to a treatment that does not settle, a blister, or a new mark after a treatment. See 1.22.",
+        "Plasma: treat only a lesion that a doctor has diagnosed as benign. See protocol 11.18."
+      ],
+      "why": "<b>Why:</b> all of these could be a disease that needs a diagnosis or medicine. A beauty treatment could hide it or make it worse."
+    },
+    {
+      "title": "How to say it without frightening her",
+      "items": [
+        "In private, in a calm tone, without words like \"cancer\" or \"dangerous\". You do not know, and you are not supposed to know.",
+        "\"I noticed a spot on the side of your cheek. I can't tell what it is, but I would like you to show it to your GP or a dermatologist.\"",
+        "Suggest she photographs the spot on her own phone, so she can show it to the doctor and keep an eye on it.",
+        "If it applies: \"Today I won't treat that area. Everything else we will do as usual.\""
+      ],
+      "why": "<b>Why this way:</b> a client who is frightened does not hear what comes next. A calm client goes to be checked."
+    },
+    {
+      "title": "Wording for a referral letter",
+      "items": [
+        "Dear Doctor. My client [name], aged [age], has been having facials with me since [date].",
+        "At the treatment on [date] I noticed [description in plain words: position, colour, approximate size, how long she says it has been there, what has changed].",
+        "I did not treat the area, and I would be grateful if you could examine it.",
+        "[Name, business, phone, signature].",
+        "Keep a copy in the client's file, with the photo if one was taken with consent. See 1.21."
+      ],
+      "why": "<b>Why a letter:</b> the doctor gets an accurate description from someone who has seen the skin close up, and you have a record that you referred. Do not write a diagnosis in the letter."
+    },
+    {
+      "title": "What you do not do",
+      "items": [
+        "Do not remove a mole, skin tag or lesion by any method without a doctor's diagnosis.",
+        "Do not say \"it's nothing\". Nor \"that looks bad\".",
+        "Do not carry on treating the area until the client has been checked."
+      ],
+      "why": "<b>Why:</b> removing a lesion needs a diagnosis first, so it belongs with a doctor. Your reassurance could stop her going to be checked."
+    }
+  ],
+  "glossary": [
+    [
+      "suspicious lesion",
+      "A spot on the skin, usually a mole, with one or more of the ABCDE signs. The beauty therapist does not diagnose, she only recommends a check."
+    ],
+    [
+      "asymmetry",
+      "When one half of the spot does not match the other half. The first sign in ABCDE."
+    ],
+    [
+      "ABCDE",
+      "The five warning signs in a mole: asymmetry, border, colour, diameter and evolving."
+    ],
+    [
+      "referral",
+      "A recommendation to the client to go and be examined by a doctor. It is not a request for permission to treat."
+    ]
+  ],
+  "sources": [
+    "The research file on Israel, glossary of terms: suspicious lesion, asymmetry, irregular border, several colours, large diameter, change",
+    "The research file on facials: the signs for referral (a new mole, or one that is changing, bleeding or not healing, severe acne, rosacea in the eyes, a rash around the mouth, lips that do not heal) following DermNet and the American Academy of Dermatology",
+    "Israeli State Comptroller report 69B (2019): removing lesions requires a diagnosis and is for doctors only (from the research file on Israel)",
+    "The letter wording and how to put it to the client: written for this book, with no source"
+  ],
+  "status": "draft-unverified",
+  "reviewed": null
+}

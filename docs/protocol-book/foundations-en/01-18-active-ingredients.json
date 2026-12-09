@@ -1,0 +1,101 @@
+{
+  "id": "01-18-active-ingredients",
+  "chapter": 1,
+  "chapterTitle": "Professional foundations",
+  "number": "1.18",
+  "lang": "en-GB",
+  "title": "Glossary of active ingredients",
+  "subtitle": "The book names ingredients, not brands. When you understand what each ingredient does, you can read any label and choose a suitable product from any company.",
+  "intro": "An active ingredient is the substance in a product that does the work: exfoliating, brightening, moisturising or calming. The rest is the base that carries it. The strength of an ingredient depends on the concentration, the pH of the product, the time it stays on the skin and the condition of the skin. That is why the book always says \"following the manufacturer's instructions\", and you start at the low end. In pregnancy and breastfeeding, no acids and no retinoids are used in the salon (see 1.14).",
+  "sections": [
+    {
+      "title": "Exfoliating acids",
+      "items": [
+        "[[AHA]]: water-soluble acids that loosen the bonds between dead cells. They improve texture, tone and radiance.",
+        "Glycolic acid: the smallest molecule, penetrates quickly. Effective, but it can irritate sensitive skin and, on darker skin, leave a mark after irritation. See 1.12 and protocol 6.2.",
+        "Lactic acid: gentler, and adds moisture. Suits beginners and dry skin. See protocol 6.1.",
+        "Mandelic acid: a large molecule that penetrates slowly. A good choice for darker, sensitive or pigmentation-prone skin. See protocol 6.7.",
+        "[[BHA]], salicylic acid: oil-soluble and gets inside the pore. Suits oily skin and acne. Not for a client who is sensitive to aspirin. See protocol 6.42.",
+        "[[PHA]]: very large molecules, exfoliate gently and moisturise. For sensitive skin and for clients who cannot tolerate AHAs. See protocol 6.16.",
+        "Azelaic acid: calms redness, reduces spots and brightens. Suits rosacea, acne and pigmentation. See protocol 4.14."
+      ],
+      "why": "<b>Why it is important to know the differences:</b> the same \"exfoliating acid\" can be gentle for one skin and too strong for another. Molecule size and solubility decide how fast and how deep it goes in."
+    },
+    {
+      "title": "Enzymes",
+      "items": [
+        "Papain from papaya, bromelain from pineapple, and enzymes from pumpkin: they break down the protein of dead cells.",
+        "Gentle exfoliation, suitable for sensitive skin and beginners. See protocols 7.1 to 7.3.",
+        "Not for a client with an allergy to papaya, pineapple or latex. In pregnancy: only after a conversation, and with care."
+      ],
+      "why": "<b>Why they are gentle:</b> they do not change the pH of the skin and work only on dead cells, so they irritate less."
+    },
+    {
+      "title": "Retinoids",
+      "items": [
+        "[[Retinoids]] are a family of substances from vitamin A. They speed up cell renewal and improve lines, acne and pigmentation.",
+        "Retinol and retinaldehyde are cosmetic. Start at a low concentration and low frequency, and stop a few days before a peel or waxing. See protocols 4.50 and 6.43.",
+        "Retinoic acid (tretinoin) is a prescription medicine. It is not used in the salon. A client who uses it at home: her skin is thinner and more sensitive.",
+        "Isotretinoin (acne tablets) is a medicine taken by mouth. See 1.14."
+      ],
+      "why": "<b>Why tell them apart:</b> cosmetic and medicine sound similar. The first is within your scope, the second is not, and both change the decision about peels and waxing."
+    },
+    {
+      "title": "Brighteners and antioxidants",
+      "items": [
+        "Vitamin C: an antioxidant that helps the skin cope with sun damage, brightens and supports collagen production. It does not replace sunscreen. The pure form is sensitive to light and air and can tingle. See protocol 4.42.",
+        "Niacinamide (vitamin B3): strengthens the barrier, balances oil, reduces redness and helps with pigmentation. Well tolerated.",
+        "Kojic acid and alpha arbutin: inhibit pigment production. Kojic acid can irritate, so check for sensitivity. See protocol 4.43.",
+        "Tranexamic acid in a cosmetic product: reduces the signals that switch on pigment production. See protocol 4.40.",
+        "Hydroquinone is a medical treatment and is not used in the salon."
+      ],
+      "why": "<b>Why:</b> no brightener works without sun protection. See 1.19. And irritation from the brightener itself can create a new mark, so start gently."
+    },
+    {
+      "title": "Moisture, barrier and calming",
+      "items": [
+        "Hyaluronic acid and glycerin: draw water into the top layer. For dehydrated skin. Applied to the skin it is cosmetic. Injection is a medical treatment.",
+        "Ceramides: the lipids that hold the \"bricks\" of the stratum corneum together. For repairing a damaged barrier. See protocol 4.29.",
+        "[[Peptides]]: short chains of amino acids that act as signals to the skin. Common in firming and anti-wrinkle products. See protocols 4.48 and 4.49.",
+        "Panthenol and allantoin: calm and help healing after a treatment.",
+        "Urea: moisturises, and at high concentration softens thick skin. See protocol 20.6.",
+        "Collagen in a product does not enter the dermis. It moisturises the surface of the skin."
+      ],
+      "why": "<b>Why:</b> after every exfoliating treatment the skin needs moisture and barrier support. When you know the ingredients, you choose the right mask and cream to finish."
+    }
+  ],
+  "glossary": [
+    [
+      "AHA",
+      "Alpha hydroxy acids, water-soluble: glycolic, lactic, mandelic. They exfoliate the top layer."
+    ],
+    [
+      "BHA",
+      "Beta hydroxy acid, mainly salicylic. Oil-soluble, it clears the pore from the inside."
+    ],
+    [
+      "PHA",
+      "Polyhydroxy acids with a very large molecule. They exfoliate gently and moisturise."
+    ],
+    [
+      "Retinoids",
+      "A family of substances from vitamin A. Retinol is cosmetic, and retinoic acid is a prescription medicine."
+    ],
+    [
+      "Peptides",
+      "Short chains of amino acids that act as signals to the skin, mainly in firming products."
+    ],
+    [
+      "active ingredient",
+      "The substance in a product that does the work: exfoliating, brightening, moisturising or calming."
+    ]
+  ],
+  "sources": [
+    "The research file on Israel, glossary of terms, active ingredients section",
+    "The research file on peels: the acid families, enzymes, retinol, and stopping retinoids before treatment",
+    "The research file on facials: cosmetic brighteners for pigmentation, and medical treatments outside the scope (hydroquinone)",
+    "The book's pregnancy and breastfeeding rule, as decided by the book's owner"
+  ],
+  "status": "draft-unverified",
+  "reviewed": null
+}

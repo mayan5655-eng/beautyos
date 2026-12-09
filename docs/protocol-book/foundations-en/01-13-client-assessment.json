@@ -1,0 +1,93 @@
+{
+  "id": "01-13-client-assessment",
+  "chapter": 1,
+  "chapterTitle": "Professional foundations",
+  "number": "1.13",
+  "lang": "en-GB",
+  "title": "Client consultation and skin assessment",
+  "subtitle": "Before you choose a treatment, gather information in four ways: ask, look, touch and photograph. Every protocol in the book assumes you have done this.",
+  "intro": "The assessment starts with the questionnaire (the [[medical history]]) and ends with a decision: which column of the adjustment table the client belongs to, and what you treat today. At the first visit this takes time. At later visits you ask only what has changed. The assessment is recorded in the {{form:skin-assessment}}, and the questionnaire in the {{form:general}}.",
+  "sections": [
+    {
+      "title": "1. Ask",
+      "items": [
+        "Medication: tablets for severe acne (isotretinoin) now or in the last six months, prescription retinoids, blood thinners, medicines that increase sensitivity to the sun, steroids.",
+        "Allergies: to products or creams, to hair dye or black henna, to latex, to aspirin, to papaya or pineapple. See 1.17.",
+        "Conditions: pregnancy, breastfeeding, fertility treatment, diabetes, epilepsy, a pacemaker, metal in the body, skin diseases, herpes, a tendency to raised scars.",
+        "Recent treatments: laser, peels, injections, surgery, waxing.",
+        "Home routine: what she applies morning and evening, including sunscreen.",
+        "Sun and smoking, and what bothers her about her skin. Her goal, in her own words.",
+        "Ask at every visit: \"Has anything changed since last time? A new medicine, pregnancy, treatment with a doctor?\". See 1.14."
+      ],
+      "why": "<b>Why every time:</b> many contraindications cannot be seen. A regular client may have started a new medicine last week."
+    },
+    {
+      "title": "2. Look",
+      "items": [
+        "On clean skin, after removing make-up, and after a few minutes so that the redness from cleansing settles.",
+        "Good lighting, ideally daylight or a white lamp, and a [[magnifying lamp]].",
+        "What to check: skin type (see 1.11), oil and pores by area, comedones and spots, redness and capillaries, pigmentation, lines, texture.",
+        "Look out for suspicious lesions. Do not diagnose, just notice. See 1.15.",
+        "Mark the findings on the face map on the form."
+      ],
+      "why": "<b>Why after a few minutes:</b> cleansing itself reddens the skin. If you check straight away, you conclude there is sensitivity that is not there."
+    },
+    {
+      "title": "3. Touch",
+      "items": [
+        "With gloves or clean hands: skin thickness, smoothness, dryness, rough areas.",
+        "[[Turgor]]: pinch gently and check how quickly the skin springs back. Dehydrated or mature skin returns slowly.",
+        "Draw a fingernail tip or a stick gently along the arm: a red, raised line that appears quickly is a sign of high sensitivity.",
+        "Ask whether there is any area with altered sensation or numbness. See 1.8."
+      ],
+      "why": "<b>Why:</b> the thickness and warmth of the skin do not show in a photo. Touch tells you how much the skin will tolerate."
+    },
+    {
+      "title": "4. Photograph",
+      "items": [
+        "Only after the client has signed the {{form:photo-consent}}.",
+        "The same place, the same lighting, the same distance and the same angle every time: front and both sides.",
+        "No make-up, hair tied back, no filter.",
+        "Store in the client's file with the date. See protocol 2.14 and 1.21."
+      ],
+      "why": "<b>Why:</b> slow change is hard to remember. Consistent photos show you both the progress, and protect you if there is ever a claim of harm."
+    },
+    {
+      "title": "The decision",
+      "items": [
+        "Is there a contraindication? If so, do not treat, or treat with adjustments following the protocol.",
+        "Is there anything that needs referral to a doctor? See 1.15.",
+        "Which column does she belong to: stricter, standard or less strict. See 1.1 and 1.12.",
+        "What is today's aim, and what is the long-term aim. See 1.20.",
+        "Explain to her what will happen and what will not, and only then start."
+      ],
+      "why": "<b>Why sum it up out loud:</b> a client who hears the plan understands why you are not doing today what she asked for, and gives informed consent."
+    }
+  ],
+  "glossary": [
+    [
+      "medical history",
+      "Structured questions about health, medication, previous treatments and lifestyle. Without it you cannot know whether there is a contraindication."
+    ],
+    [
+      "magnifying lamp",
+      "A lamp with a magnifying glass for looking at the skin close up."
+    ],
+    [
+      "Turgor",
+      "The tension and fullness of the skin, checked by touch. Low turgor suggests dehydrated or ageing skin."
+    ],
+    [
+      "face map",
+      "A drawing of the face on the assessment form, where you mark where each finding is."
+    ]
+  ],
+  "sources": [
+    "The Israeli Ministry of Labour beauty therapy curriculum 601: skin assessment by questioning, touch, observation and lamps, and the assessment questionnaire of the practical exam (from the research file on Israel)",
+    "The research file on facials: the standard list of questions before treatment",
+    "The research file on Israel, glossary of terms: medical history (anamnesis), turgor, magnifying lamp, dermographism",
+    "The advice to wait a few minutes after cleansing before the assessment: professional practice, with no source opened"
+  ],
+  "status": "draft-unverified",
+  "reviewed": null
+}
