@@ -1,0 +1,326 @@
+{
+  "id": "19-11-polygel",
+  "chapter": 19,
+  "chapterTitle": "Gel, extensions, acrylic and removal",
+  "number": "19.11",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Polygel: a cross between acrylic and gel",
+  "subtitle": "Light extensions from a thick product that does not run: you shape it with a brush dampened in [[slip solution]], and cure it in the lamp following the manufacturer. Work slowly, because the product does not harden until it goes into the lamp.",
+  "tags": [
+    "Depth: on the nail plate and the form",
+    "75–90 minutes",
+    "All skin types",
+    "Infill every 3–4 weeks"
+  ],
+  "purpose": "To extend or strengthen a nail with polygel in a light, balanced structure, without the product or the slip solution touching the skin.",
+  "glance": [
+    [
+      "Time",
+      "75–90 minutes"
+    ],
+    [
+      "Depth",
+      "On the nail plate and the form"
+    ],
+    [
+      "Skin types",
+      "All, darker skin in the stricter column"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "After a conversation, with good ventilation"
+    ],
+    [
+      "Frequency",
+      "Infill every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "what": {
+    "text": "[[polygel]] is a thick, dough-like product that hardens only in the lamp. You take a small amount, place it on the nail or the form, and shape it by patting with a brush dampened in slip solution. When the shape is ready, you cure it following the manufacturer.",
+    "why": "<b>Why it works:</b> the product does not run and does not harden in the air, so there is time to shape it without pressure. It is lighter than acrylic, with almost no liquid smell. It is still made from [[acrylates]], and all the rules for gel on the skin apply here too."
+  },
+  "suits": [
+    "A client who wants light extensions and does not want the smell of acrylic",
+    "A beauty therapist moving from gel to building who wants time to shape",
+    "Strengthening a natural nail with a thin layer"
+  ],
+  "contra": {
+    "items": [
+      "A known allergy to gel or acrylic, or a reaction in the past (itching, swelling, cracks or blisters around the nail or on the eyelids): no coating. Regular polish or nail care only, and continue following 19.20",
+      "Inflammation of the [[nail fold]] (red, hot, swollen, painful, perhaps pus): do not treat the finger, and refer her to her GP the same day (see 18.21)",
+      "A thick, yellow, green or crumbling nail: no coating, and refer her (see 18.19 and 18.20)",
+      "A cut, open wound or bleeding crack on the finger: do not work on the finger until it has closed",
+      "A nail lifting from its bed ([[onycholysis]]): do not build (see 18.18)"
+    ],
+    "why": "<b>Why:</b> a structure over a lifted or unhealthy nail seals moisture underneath and hides what is happening in it.",
+    "adapt": [
+      "Wet or physical work: short length only",
+      "Darker skin ([[Fitzpatrick scale]] IV–VI): a scratch or a heat burn in the fold can leave a dark mark ([[PIH]]). Work in the stricter column",
+      "Pregnancy and breastfeeding: only after a conversation. Extraction running and good ventilation, and check that the smell does not bother her. If she has nausea, switch to regular polish or postpone"
+    ]
+  },
+  "adjust": {
+    "intro": "Building uses more product and more filing, so the difference between the groups is bigger. Before anything else, decide which group the client belongs to by the [[Fitzpatrick scale]], the form and what you see when you check her hands. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "A thin or soft nail, dry or cracked skin around the nail, a history of eczema, darker skin (Fitzpatrick IV–VI), a client new to builder gel, pregnancy and breastfeeding.",
+      "m": "A nail of normal thickness, fair to medium skin (Fitzpatrick II–III), no previous reaction.",
+      "r": "A strong nail in a regular client who has had builder gel with no reaction and no lifting."
+    },
+    "rows": [
+      [
+        "Length the first time",
+        "Very short, or strengthening only",
+        "Short",
+        "Short to medium"
+      ],
+      [
+        "Amount of slip solution",
+        "Very little",
+        "A little",
+        "A little"
+      ],
+      [
+        "Distance from the skin",
+        "A wide clean gap",
+        "A thin clean gap",
+        "A thin clean gap"
+      ],
+      [
+        "Thickness of the structure",
+        "Thin",
+        "Medium",
+        "Medium"
+      ],
+      [
+        "Curing",
+        "Following the manufacturer, thumbs separately",
+        "Following the manufacturer, thumbs separately",
+        "Following the manufacturer, thumbs separately"
+      ],
+      [
+        "Infill",
+        "Every 3 weeks",
+        "Every 3–4 weeks",
+        "Every 3–4 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> excess slip solution runs into the fold and carries the product with it onto the skin. A thin structure on a thin plate does not weigh it down. On darker skin a scratch in the fold leaves a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the first day",
+        "Practise on an empty form until you know how much product each nail size needs."
+      ],
+      [
+        "Before every client",
+        "A lamp that matches the system (19.19), slip solution from the same manufacturer, extraction running."
+      ]
+    ],
+    "why": "<b>Why:</b> most problems with polygel start with the amount: too much product needs long filing, and too little leaves a weak structure."
+  },
+  "equipment": [
+    "[[polygel]] and base from the same system",
+    "[[slip solution]] from the same manufacturer",
+    "A flat polygel brush and a small spatula",
+    "Forms",
+    "A matching [[curing lamp]]",
+    "Single-use files and buffer, a pusher, an orange stick",
+    "[[nitrile gloves]], extraction, safety glasses"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask her to rest her hands on the towel, backs of the hands up, and check every finger in strong light: the colour of the plate, thickness, the [[nail fold]], wounds, and dry or cracked skin on the fingertips. Ask whether she has ever reacted to gel or acrylic, because polygel is made from the same family.",
+      "why": "<b>Why:</b> the nail form asks about any previous reaction to gel. Itching or cracks on the fingertips and on the eyelids are sometimes the first sign of allergy, and the client does not always connect them with her nails.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "There has been a previous reaction to gel or acrylic, a red, swollen fold, or a thick, crumbling nail: do not go on."
+    },
+    {
+      "title": "Preparing the station",
+      "text": "Switch on the extraction, put on nitrile gloves and take out a new file and buffer. The tube and the slip solution stay closed and in the shade, away from the lamp.",
+      "why": "<b>Why:</b> polygel starts to harden even in strong room light, and open slip solution evaporates into the air.",
+      "check": "The extraction is running, and the tube and the solution are closed.",
+      "stop": "No extraction and no window: do not start."
+    },
+    {
+      "title": "Preparing the plate",
+      "text": "Push back the cuticle with a flat pusher and remove only detached dead skin. Take off the shine with a soft buffer and feather-light pressure, brush off the dust and wipe with nail plate cleanser. From here on, nobody touches the plate.",
+      "why": "<b>Why:</b> dead skin and oil on the plate are the common cause of [[lifting]]. But a strong structure does not need a worn-down plate: a matt, clean surface is enough.",
+      "check": "The plate is matt and clean, with no pink areas.",
+      "stop": "A spot of blood in the fold: do not build on that finger today."
+    },
+    {
+      "title": "Base and form",
+      "text": "A thin base coat, a clean gap from the skin, sealing the tip, and cure following the manufacturer. Place a form tight and straight, as in 19.6.",
+      "why": "<b>Why:</b> the base joins the polygel to the plate. A crooked form builds a crooked nail.",
+      "check": "A hard, thin base, and a form with no gap and in a straight line."
+    },
+    {
+      "title": "Taking the product",
+      "text": "Squeeze a small amount from the tube, the size of a grain of rice or a little more depending on the size of the nail, and cut it off with the spatula. Place the product on the form, right up against the natural tip.",
+      "why": "<b>Why:</b> it is better to add a second time than to file it off later. Less product also means less dust.",
+      "check": "A small amount, in the right place.",
+      "stop": "The product has touched the skin: wipe it off at once with a wrapped stick."
+    },
+    {
+      "title": "Shaping by patting",
+      "text": "Dip the brush in the slip solution and wipe it on paper until it is almost dry. Pat the product with the flat side of the brush, and draw it along the length and to the sides. Then draw it thin towards the base, and build a gentle arch in the middle.",
+      "why": "<b>Why:</b> a brush that is too wet slides the product onto the skin and leaves liquid in it. An almost dry brush shapes without smearing.",
+      "check": "From the side there is an arch in the middle, and the area next to the skin is thin.",
+      "stop": "Liquid or product runs into the fold: wipe it off and start that nail again."
+    },
+    {
+      "title": "Curing",
+      "text": "Cure following the manufacturer's instructions, hand flat in the centre of the lamp, and thumbs separately facing the lamp. Check from the side and from the tip before it goes into the lamp.",
+      "why": "<b>Why:</b> a thick building gel gives off heat as it hardens. The client feels it as sudden burning, and it is a sign that the layer is too thick or the lamp is too strong for the system. She takes her hand out for a moment and puts it back.",
+      "check": "The product is hard and does not move when touched with a stick.",
+      "stop": "Strong burning in the lamp: she takes her hand out for a moment."
+    },
+    {
+      "title": "Removing the form and shaping",
+      "text": "Take the form off slowly to the sides. Wipe off the [[sticky layer]] if there is one. Shape with a flat file: sides, tip, and a long pass over the surface. Do not file the apex until it disappears.",
+      "why": "<b>Why:</b> take product off the edges, not off the middle that carries the load.",
+      "check": "From above, from the side and from the tip: a straight line and a continuous arch."
+    },
+    {
+      "title": "Finishing",
+      "text": "Brush off the dust, colour and top coat, cure, cuticle oil. Pads and files in the bin with a lid.",
+      "why": "<b>Why:</b> residue of product and solution on pads has not been cured yet.",
+      "check": "The nail is glossy and hard, and the skin is clean."
+    }
+  ],
+  "after": {
+    "items": [
+      "Cuticle oil every day",
+      "Do not use the nails as a tool",
+      "Lifting or a break: do not peel it, book an appointment",
+      "Itching or redness around the nails or on the eyelids: contact you straight away"
+    ],
+    "why": "<b>Why:</b> polygel bonds strongly to the plate. Peeling it tears layers off the nail."
+  },
+  "doctor": "Refer her to her GP if you see: a red, hot, swollen and painful nail fold (the same day, or NHS 111, NHS 24 in Scotland, if she cannot be seen that day). A thick, yellow, green or crumbling nail. Itching, cracks or blisters on the fingertips or the eyelids after gel or acrylic (her GP can refer her to a dermatologist for [[allergy patch tests]]). A new dark band in the nail.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Infill and rebalance every 3–4 weeks, on the same principle as 19.5."
+      ],
+      [
+        "Records you must keep",
+        "System and lamp, length, how much product for each finger, and whether product or solution touched the skin."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> a set amount for each finger shortens the work and the filing at every visit."
+  },
+  "tip": "Keep absorbent paper next to the slip solution dish, and wipe the brush on it before every touch of the product. Most runs onto the skin happen when the brush is loaded with liquid.",
+  "glossary": [
+    [
+      "polygel",
+      "A thick product that combines properties of acrylic and gel. You shape it with a brush and slip solution and cure it in the lamp."
+    ],
+    [
+      "slip solution",
+      "A liquid you dampen the brush with so that the polygel does not stick to it and is easy to spread. It does not thin the product."
+    ],
+    [
+      "acrylates",
+      "Acrylates and methacrylates: the family of substances that gel, builder gel, acrylic and polygel are made from. Once cured they are relatively safe. While they are still liquid they can cause allergy."
+    ],
+    [
+      "sticky layer",
+      "A thin, sticky layer left on the surface of some gels after curing, also called the inhibition layer. In some systems you wipe it off at the end. It still contains uncured product, so you never touch it with your hand."
+    ],
+    [
+      "curing lamp",
+      "A lamp that hardens gel with light. Every gel system is made for a particular lamp, and a lamp that does not match leaves the gel soft inside."
+    ],
+    [
+      "onycholysis",
+      "The plate comes away from the skin underneath it and looks white and opaque. The part that has lifted does not stick down again, it has to grow out."
+    ],
+    [
+      "nitrile gloves",
+      "Disposable gloves made of synthetic rubber. They stand up to nail products better than latex and do not cause latex allergy."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury next to the nail more easily leaves a dark mark."
+    ],
+    [
+      "PIH",
+      "A dark mark left after an injury, a burn or irritation of the skin. Common on darker skin and can last for months."
+    ],
+    [
+      "allergy patch tests",
+      "A test done by a dermatologist: patches with different substances are stuck on the back for a few days, to find out exactly which substance causes the allergy."
+    ],
+    [
+      "nail fold",
+      "The skin that surrounds the base of the nail and its sides. Together with the cuticle it seals the root of the nail against water and bacteria."
+    ],
+    [
+      "lifting",
+      "When gel or acrylic comes away from the natural nail, usually near the base or at the sides. Water and dirt get into the gap."
+    ],
+    [
+      "under-curing",
+      "A layer of gel that has not hardened right through, because it is too thick, the lamp does not match the gel or the time was too short. Liquid monomer is left in it, which irritates the skin and raises the risk of allergy."
+    ]
+  ],
+  "sources": [
+    "Review on gel polish safety: damage to the plate, allergy to HEMA, under-curing and lamps (PMC13217139)",
+    "Systematic review of skin disease from nail products and how common HEMA is in products (PMC12539760)",
+    "Gel and acrylic manufacturers' guidance on use and removal (background research, no wording copied): a matching lamp, soaking, no peeling",
+    "Health and Safety Authority (Ireland): safety at the nail station, dust, vapours, gloves and blood-borne viruses",
+    "General professional knowledge of nail technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "mistakes": [
+    [
+      "A brush wet with slip solution",
+      "Wipe it on paper until it is almost dry."
+    ],
+    [
+      "A large amount at once",
+      "A small grain, and add more if needed."
+    ],
+    [
+      "Placing product next to the cuticle",
+      "Start at the tip and the middle, and draw it thin towards the base."
+    ],
+    [
+      "Building an apex and then filing it away",
+      "Take product off the sides and the tip only."
+    ],
+    [
+      "Thinking that no smell means no risk",
+      "It is an acrylate, so you work in gloves and with no contact with the skin."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This is a light product that only hardens in the lamp, so I have time to shape it without rushing.\""
+    ],
+    [
+      "During",
+      "\"I am patting the product to build the shape. If you feel anything on your skin, tell me.\""
+    ],
+    [
+      "After",
+      "\"In three or four weeks we will rebalance. And in the meantime, do not peel anything that lifts.\""
+    ]
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "reviewed": null
+}

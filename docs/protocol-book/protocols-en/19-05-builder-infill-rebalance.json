@@ -1,0 +1,303 @@
+{
+  "id": "19-05-builder-infill-rebalance",
+  "chapter": 19,
+  "chapterTitle": "Gel, extensions, acrylic and removal",
+  "number": "19.5",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Builder gel infill and rebalance",
+  "subtitle": "The return visit for a builder gel client: check what has lifted and what is happening underneath, remove the lifted part, and bring the apex back to its place.",
+  "tags": [
+    "Depth: on the nail plate only",
+    "60–75 minutes",
+    "All skin types",
+    "Every 3–4 weeks"
+  ],
+  "purpose": "To bring the structure back to the right place after the nail has grown, without sealing over lifting and without wearing down the plate.",
+  "glance": [
+    [
+      "Time",
+      "60–75 minutes"
+    ],
+    [
+      "Depth",
+      "On the nail plate only"
+    ],
+    [
+      "Skin types",
+      "All, darker skin in the stricter column"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "After a conversation, with good ventilation"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "what": {
+    "text": "After a few weeks the nail has grown, a band of bare nail has opened up next to the cuticle, and the [[apex]] has moved forward towards the tip. In an infill you take off the excess bulk, fill the new band, and rebuild the apex in the middle.",
+    "why": "<b>Why it works:</b> an apex that has moved to the tip makes the nail heavy at the front, like a lever. Every knock pulls the base upwards. Rebalancing puts the weight back where the nail is strong."
+  },
+  "suits": [
+    "A builder gel client coming back after 3–4 weeks",
+    "Building on the natural length (19.4) or on forms (19.6)",
+    "A structure that is intact or has a little lifting at the edges"
+  ],
+  "contra": {
+    "items": [
+      "A known allergy to gel or acrylic, or a reaction in the past (itching, swelling, cracks or blisters around the nail or on the eyelids): no coating. Regular polish or nail care only, and continue following 19.20",
+      "Inflammation of the [[nail fold]] (red, hot, swollen, painful, perhaps pus): do not treat the finger, and refer her to her GP the same day (see 18.21)",
+      "A thick, yellow, green or crumbling nail: no coating, and refer her (see 18.19 and 18.20)",
+      "A cut, open wound or bleeding crack on the finger: do not work on the finger until it has closed",
+      "Under the structure you see a green, yellow, or white and opaque mark that is spreading: remove all the structure from that nail and do not build (see 18.18 and 18.20)"
+    ],
+    "why": "<b>Why:</b> an infill over [[lifting]] seals water and dirt inside. Within a few weeks this can turn into a green bacterial mark or a nail that comes away from its bed.",
+    "adapt": [
+      "Lifting on several nails at every visit: stop and move to 19.22 before you go on building",
+      "A nail that has become thin under the structure: remove everything and move on to rehab (19.17)",
+      "Darker skin ([[Fitzpatrick scale]] IV–VI): a scratch or a heat burn in the fold can leave a dark mark ([[PIH]]). Work in the stricter column",
+      "Pregnancy and breastfeeding: only after a conversation. Extraction running and good ventilation, and check that the smell does not bother her. If she has nausea, switch to regular polish or postpone"
+    ]
+  },
+  "adjust": {
+    "intro": "An infill comes round every month, so its damage adds up. Before anything else, decide which group the client belongs to by the [[Fitzpatrick scale]], the form and what you see under the structure. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "A thin or soft nail, dry or cracked skin around the nail, a history of eczema, darker skin (Fitzpatrick IV–VI), a client new to builder gel, pregnancy and breastfeeding.",
+      "m": "A nail of normal thickness, fair to medium skin (Fitzpatrick II–III), no previous reaction.",
+      "r": "A strong nail in a regular client who has had builder gel with no reaction and no lifting."
+    },
+    "rows": [
+      [
+        "Removing the lifted part",
+        "A file by hand only",
+        "A file or a fine bit",
+        "A file or a bit as set in your training"
+      ],
+      [
+        "Taking off bulk",
+        "Minimal, leave a thin structure",
+        "Until the apex is back in the middle",
+        "Until the apex is back in the middle"
+      ],
+      [
+        "Preparing the new band",
+        "A soft buffer, one pass",
+        "A buffer, one or two passes",
+        "A buffer, up to two passes"
+      ],
+      [
+        "Distance from the skin",
+        "A wide clean gap",
+        "A thin clean gap",
+        "A thin clean gap"
+      ],
+      [
+        "Lifting on several nails",
+        "Full removal and a break",
+        "Check following 19.22",
+        "Check following 19.22"
+      ],
+      [
+        "Gap to the next infill",
+        "3 weeks",
+        "3–4 weeks",
+        "3–4 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> every infill includes filing, and on a thin plate it adds up. Lifting that keeps coming back is sometimes a sign of allergy or a problem in the nail, not only of technique. On darker skin a scratch in the fold leaves a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her not to peel off lifted parts at home, and to tell you if anything broke."
+      ],
+      [
+        "Before every client",
+        "The records from the last visit open next to you: system, thickness, length."
+      ]
+    ],
+    "why": "<b>Why:</b> peeling at home takes layers off the plate and hides from you what caused the lifting."
+  },
+  "equipment": [
+    "The same base and builder system as at the last visit",
+    "A matching [[curing lamp]]",
+    "Single-use files and buffer, a pusher, an orange stick",
+    "An e-file and a fine bit, only with qualified training",
+    "A torch or a strong lamp for checking under the structure",
+    "[[nitrile gloves]], extraction, safety glasses"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask her to rest her hands on the towel, backs of the hands up, and check every finger in strong light: the colour of the plate, thickness, the [[nail fold]], wounds, and dry or cracked skin on the fingertips. Open the records from last time and ask what has happened in the last few weeks: breaks, lifting, itching.",
+      "why": "<b>Why:</b> the nail form asks about any previous reaction to gel. Itching or cracks on the fingertips and on the eyelids are sometimes the first sign of allergy, and the client does not always connect them with her nails.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Itching, cracks or blisters around the nail or on the eyelids since the last visit: no infill. Remove the structure in gloves (19.2 or 19.3) and continue following 19.20. A red, swollen fold or a thick, crumbling nail: no infill on that finger, and refer her."
+    },
+    {
+      "title": "Checking the structure close up",
+      "text": "Tilt each nail towards the light and look from above and from the side. Lifting shows as a light or grey area near the base or at the sides. Press lightly with the end of the orange stick on the tip of the nail and see whether the structure moves.",
+      "why": "<b>Why:</b> small lifting is easy to miss, and an infill over it seals it in. A one-second check on each nail saves a month of trouble.",
+      "check": "Each nail has a decision: intact, partly lifted, or for full removal.",
+      "stop": "A green mark, a smell, or pain when pressed: remove from that nail and do not build."
+    },
+    {
+      "title": "Removing the lifted part",
+      "text": "Hold a file flat and file the edges of the lifted area until they disappear into the structure, without lifting or cutting underneath them. If you have qualified e-file training, a fine bit lying flat, in continuous movement.",
+      "why": "<b>Why:</b> a lifted part that you try to lever up with a stick takes with it the layer of plate it sits on.",
+      "check": "There is no lifted edge, and the join between the structure and the nail is smooth.",
+      "stop": "The lifted area is more than half the nail: remove all the structure from that nail, by soaking if the manufacturer says the builder comes off in acetone (19.2), and if not, by filing down to a thin layer without reaching the plate."
+    },
+    {
+      "title": "Taking off bulk and bringing back the apex",
+      "text": "Look from the side: the apex has moved towards the tip. With a flat file, take off the excess at the tip and the front area in long strokes until the structure is thin at the tip. Do not touch the new band next to the base.",
+      "why": "<b>Why:</b> a heavy tip is the reason an infill breaks. Take the weight off the front before you add at the back.",
+      "check": "The structure is thin at the tip, and ready for infill in the base area.",
+      "stop": "You can see the plate through the product at the tip: stop."
+    },
+    {
+      "title": "Preparing the new band",
+      "text": "Push back the cuticle with a flat pusher, take the shine off the new band with a soft buffer, brush and wipe with cleanser.",
+      "why": "<b>Why:</b> this is the only part of the plate that has not been prepared before. If dead skin is left on it, the infill will lift there.",
+      "check": "The new band is matt and clean, and its border with the old structure is smooth."
+    },
+    {
+      "title": "Base and infill",
+      "text": "A thin base coat on the new band, a clean gap from the skin, cure. Place a small bead of builder at the join between old and new, and rebuild the apex in the middle of the nail. Check from the side, turn the finger over for a moment, and cure following the manufacturer, thumbs separately.",
+      "why": "<b>Why:</b> when the finger is upside down for a moment, gravity pulls the builder to the middle and builds the apex without more product. If the client feels burning in the lamp, it is a sign of a layer that is too thick.",
+      "check": "From the side the arch is back in the middle, and you cannot feel the join with the new band.",
+      "stop": "Builder has run onto the skin: clean it before the lamp."
+    },
+    {
+      "title": "Shaping and finishing",
+      "text": "Wipe off the [[sticky layer]] if there is one. Smooth with a flat file, shape the tip, brush off the dust. Colour and top coat as she asks, and oil at the end.",
+      "why": "<b>Why:</b> a smooth finish leaves no step where water and dirt get caught.",
+      "check": "The structure is smooth, glossy and balanced."
+    },
+    {
+      "title": "Records",
+      "text": "Write down which nails lifted, exactly where, and what you did. Pads and files in the bin with a lid.",
+      "why": "<b>Why:</b> lifting that keeps coming back on the same finger and in the same place points to the cause: preparation, curing, or something in the nail itself.",
+      "check": "There is a record for every nail that lifted."
+    }
+  ],
+  "after": {
+    "items": [
+      "Cuticle oil every day, especially on the new band",
+      "Gloves for washing up and cleaning",
+      "Lifting or a crack: do not peel it, book an appointment",
+      "Itching or redness around the nails or on the eyelids: contact you straight away"
+    ],
+    "why": "<b>Why:</b> the new band is the youngest part of the infill. Oil keeps the fold flexible and the skin around it unbroken."
+  },
+  "doctor": "Refer her to her GP if you see: a red, hot, swollen and painful nail fold (the same day, or NHS 111, NHS 24 in Scotland, if she cannot be seen that day). A thick, yellow, green or crumbling nail. Itching, cracks or blisters on the fingertips or the eyelids after gel or acrylic (her GP can refer her to a dermatologist for [[allergy patch tests]]). A new dark band in the nail.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 3–4 weeks. Do not stretch it to five or six weeks, because by then the apex is at the tip."
+      ],
+      [
+        "Records you must keep",
+        "Which nails lifted and where, what was removed, and whether she felt heat."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> a map of lifting over several visits is the best tool for finding the cause."
+  },
+  "tip": "Photograph the nails from the side at the end of every infill, in the same lighting (with consent). At the next visit you will see exactly how far the apex has moved, and you will know whether the gap between visits suits this client.",
+  "glossary": [
+    [
+      "apex",
+      "The highest, thickest point in the structure of a built nail, roughly in its middle third. That is where the nail needs the most strength, because that is where it bends."
+    ],
+    [
+      "lifting",
+      "When gel or acrylic comes away from the natural nail, usually near the base or at the sides. Water and dirt get into the gap."
+    ],
+    [
+      "sticky layer",
+      "A thin, sticky layer left on the surface of some gels after curing, also called the inhibition layer. In some systems you wipe it off at the end. It still contains uncured product, so you never touch it with your hand."
+    ],
+    [
+      "curing lamp",
+      "A lamp that hardens gel with light. Every gel system is made for a particular lamp, and a lamp that does not match leaves the gel soft inside."
+    ],
+    [
+      "nitrile gloves",
+      "Disposable gloves made of synthetic rubber. They stand up to nail products better than latex and do not cause latex allergy."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury next to the nail more easily leaves a dark mark."
+    ],
+    [
+      "PIH",
+      "A dark mark left after an injury, a burn or irritation of the skin. Common on darker skin and can last for months."
+    ],
+    [
+      "allergy patch tests",
+      "A test done by a dermatologist: patches with different substances are stuck on the back for a few days, to find out exactly which substance causes the allergy."
+    ],
+    [
+      "nail fold",
+      "The skin that surrounds the base of the nail and its sides. Together with the cuticle it seals the root of the nail against water and bacteria."
+    ]
+  ],
+  "sources": [
+    "Review on gel polish safety: damage to the plate, allergy to HEMA, under-curing and lamps (PMC13217139)",
+    "Systematic review of skin disease from nail products and how common HEMA is in products (PMC12539760)",
+    "DermNet: a nail lifting from its bed (onycholysis)",
+    "Gel and acrylic manufacturers' guidance on use and removal (background research, no wording copied): a matching lamp, soaking, no peeling",
+    "General professional knowledge of nail technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "mistakes": [
+    [
+      "Filling over a small area of lifting",
+      "File the lifted part until it disappears, and only then fill."
+    ],
+    [
+      "Adding product without taking any off the tip",
+      "First take weight off the front, then build at the back."
+    ],
+    [
+      "Levering up a lifted part with a stick",
+      "File the edges, do not lift them."
+    ],
+    [
+      "Forgetting the new band in the preparation",
+      "Push back, buffer and clean the narrow band too."
+    ],
+    [
+      "Blaming the client for every bit of lifting",
+      "Check preparation and curing following 19.22."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"First I check every nail close up, under the product too. If something has lifted, I want to see why.\""
+    ],
+    [
+      "During",
+      "\"I am taking a little off the tip because it has got heavy, and bringing the strength back to the middle.\""
+    ],
+    [
+      "After",
+      "\"It is balanced now. If anything starts to move before the next visit, take a photo and send it to me.\""
+    ]
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "reviewed": null
+}

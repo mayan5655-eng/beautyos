@@ -1,0 +1,308 @@
+{
+  "id": "19-10-acrylic-removal",
+  "chapter": 19,
+  "chapterTitle": "Gel, extensions, acrylic and removal",
+  "number": "19.10",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Acrylic removal",
+  "subtitle": "The removal that does the least harm to the plate: take off most of the bulk by filing, wearing safety glasses, soak the thin layer that is left, and slide off only what has softened. No peeling and no cuticle nippers.",
+  "tags": [
+    "Depth: the acrylic only",
+    "45–60 minutes",
+    "All skin types",
+    "Once, at the end of the series"
+  ],
+  "purpose": "To remove an acrylic set without tearing layers off the plate and without harming the eyes with filings.",
+  "glance": [
+    [
+      "Time",
+      "45–60 minutes"
+    ],
+    [
+      "Depth",
+      "The acrylic only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "After a conversation, with an open window"
+    ],
+    [
+      "Frequency",
+      "Once, at the end of the series"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "what": {
+    "text": "Acrylic is hard and thick, and [[acetone]] on its own works on it slowly. So first you file off most of the bulk and leave a thin layer. You soak that layer in acetone following the manufacturer, and slide off what has softened.",
+    "why": "<b>Why it works:</b> when the layer is thin, the acetone reaches it quickly and there is no need to file close to the plate. Trying to lift acrylic by force tears the top layers of the nail, because the acrylic is stronger than the nail."
+  },
+  "suits": [
+    "A client who wants to stop wearing acrylic",
+    "A set that has mostly lifted or broken",
+    "Before nail rehab (19.17)"
+  ],
+  "contra": {
+    "items": [
+      "Inflammation of the [[nail fold]] (red, hot, swollen, painful, perhaps pus): do not treat the finger, and refer her to her GP the same day (see 18.21)",
+      "A thick, yellow, green or crumbling nail: no coating, and refer her (see 18.19 and 18.20)",
+      "A cut, open wound or bleeding crack on the finger: do not work on the finger until it has closed",
+      "A known allergy to acetone, or cracked, bleeding skin on all the fingertips: take off bulk by filing only, and postpone the soak until the skin has healed"
+    ],
+    "why": "<b>Why:</b> an infection under acrylic is not solved by removal, but removal lets you see it. So remove carefully, and if you see inflammation, refer her.",
+    "adapt": [
+      "Suspected especially hard acrylic that barely dissolves (possibly [[MMA]] from another salon): do not force it. File slowly down to a thin layer, soak again, and explain to the client why",
+      "A thin nail underneath: leave a thinner layer for soaking, and do not file close to the plate",
+      "Darker skin ([[Fitzpatrick scale]] IV–VI): a scratch or a heat burn in the fold can leave a dark mark ([[PIH]]). Work in the stricter column",
+      "Pregnancy and breastfeeding: only after a conversation. Acetone fumes are strong, so an open window and extraction running. If she has nausea, stop and finish another time"
+    ]
+  },
+  "adjust": {
+    "intro": "The removal itself is the same, but a thin plate and dry skin suffer more quickly. Before anything else, decide which group the client belongs to by the [[Fitzpatrick scale]], the form and what you see. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "A thin or soft nail, dry or cracked skin around the nail, a history of eczema or asthma, sensitivity to smells, darker skin (Fitzpatrick IV–VI), pregnancy and breastfeeding.",
+      "m": "A nail of normal thickness, fair to medium skin (Fitzpatrick II–III), no previous reaction.",
+      "r": "A strong nail in a regular client who has had this service with no reaction."
+    },
+    "rows": [
+      [
+        "Taking off bulk",
+        "A file by hand, leaving a fairly thick layer",
+        "A file or a bit, down to a thin layer",
+        "A file or a bit, down to a thin layer"
+      ],
+      [
+        "Protecting the skin",
+        "Oil or a barrier cream, always",
+        "Oil on the fold",
+        "As needed"
+      ],
+      [
+        "Soaking time",
+        "Following the manufacturer, at the longer end, perhaps twice",
+        "Following the manufacturer",
+        "Following the manufacturer"
+      ],
+      [
+        "Releasing",
+        "Only what almost falls off by itself",
+        "A flat orange stick, with light pressure",
+        "A flat orange stick, with light pressure"
+      ],
+      [
+        "Residue",
+        "Leave it to grow out",
+        "A soft buffer, one pass",
+        "A buffer, up to two passes"
+      ],
+      [
+        "Ventilation",
+        "An open window and extraction",
+        "Extraction running",
+        "Extraction running"
+      ]
+    ],
+    "why": "<b>Why:</b> in reviews on nails, filing down to the plate was the removal that caused the worst damage. On a thin plate it is better to soak once more than to file. On darker skin a scratch from the stick in the fold leaves a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her not to peel it or try to take it off at home. Explain that removal takes time."
+      ],
+      [
+        "Before every client",
+        "Safety glasses for you both, extraction running, acetone in a closed bottle, a metal bin with a lid."
+      ]
+    ],
+    "why": "<b>Why:</b> acrylic filings fly off during filing and can injure the eye. Acetone and soaked pads are flammable and evaporate."
+  },
+  "equipment": [
+    "A coarse file and a fine file, a buffer, all single-use",
+    "An e-file and a bit for taking off bulk, only with qualified training",
+    "[[acetone]] in a closed pump bottle",
+    "Lint-free pads, foil or clips",
+    "An orange stick or a flat pusher",
+    "Safety glasses for you and the client, [[local extraction]], [[nitrile gloves]]",
+    "Cuticle oil and hand cream",
+    "A metal bin with a lid"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask her to rest her hands on the towel, backs of the hands up, and check every finger in strong light: the colour of the plate, thickness, the [[nail fold]], wounds, and dry or cracked skin on the fingertips. Ask where and when the set was done, and look for lifting or marks underneath.",
+      "why": "<b>Why:</b> the nail form asks about any previous reaction to gel. Itching or cracks on the fingertips and on the eyelids are sometimes the first sign of allergy, and the client does not always connect them with her nails.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "A red, swollen fold: do not touch that finger, and refer her the same day (18.21). A previous reaction to gel or acrylic: remove in gloves, with no residue on the skin, and do not rebuild (19.20). A thick or crumbling nail under the acrylic: remove gently and refer her."
+    },
+    {
+      "title": "Preparing the station",
+      "text": "Extraction running, window open, safety glasses for you both. First shorten the length with a tip cutter, so there is less product to file.",
+      "why": "<b>Why:</b> shortening saves a lot of filing and dust. Glasses, because acrylic filings fly off when you file and cut.",
+      "check": "The glasses are on and the extraction is running.",
+      "stop": "No safety glasses for the client: do not file."
+    },
+    {
+      "title": "Taking off the bulk",
+      "text": "Hold a coarse file flat on the surface of the acrylic, and file in long strokes from the base to the tip, nail by nail. Stop when the layer is thin but you can still see acrylic covering the whole nail.",
+      "why": "<b>Why:</b> the thinner the layer, the faster the acetone works. But if you can see the plate, you have gone past the limit.",
+      "check": "A thin, even layer of acrylic over the whole nail.",
+      "stop": "Heat, or a pink area showing through: stop on that nail."
+    },
+    {
+      "title": "Protecting and wrapping",
+      "text": "Oil or barrier cream on the fold and the sides. A pad soaked in acetone on the nail only, wrapped tight in foil or a clip. Soaking time following the manufacturer.",
+      "why": "<b>Why:</b> oil protects the skin from drying. A tight wrap keeps the acetone on the acrylic.",
+      "check": "All the wraps are tight.",
+      "stop": "Strong stinging: open it, rinse and check the skin."
+    },
+    {
+      "title": "Checking and releasing",
+      "text": "Open one nail. Acrylic that is ready looks soft and slightly jelly-like. Hold an orange stick almost flat and slide from the base to the tip. Whatever does not move with light pressure goes back into the wrap. Do not push a stick under the acrylic and do not use [[cuticle nippers]].",
+      "why": "<b>Why:</b> acrylic that has not yet softened is bonded to the plate more strongly than the plate's own layers. Lifting it peels the nail.",
+      "check": "The acrylic comes off soft, and the plate underneath is intact.",
+      "stop": "The acrylic does not soften even after a second soak: file a little more and soak again, without force."
+    },
+    {
+      "title": "Residue",
+      "text": "Take off thin residue with a soft buffer, one pass, only on the spot. Whatever is left stuck right to the plate can be left to grow out.",
+      "why": "<b>Why:</b> a small spot of acrylic on an intact plate is better than a smooth, thin plate.",
+      "check": "The plate is intact, with no warm or pink area."
+    },
+    {
+      "title": "Washing, oil and checking",
+      "text": "The client washes her hands. Apply oil and cream, and check every plate in the light: thickness, white marks, lifted areas, changes of colour. Shorten the natural tip. Record it.",
+      "why": "<b>Why:</b> after acrylic the plate is usually soft and thin. A short tip does not catch and tear while it gets stronger.",
+      "check": "The findings are written down, and the client knows what comes next.",
+      "stop": "A green, thick or lifted nail: refer her following 18.18–18.20."
+    },
+    {
+      "title": "Tidying up",
+      "text": "Pads, foil and files in the metal bin with a lid. Brush the dust towards the extraction. Wipe the surface.",
+      "why": "<b>Why:</b> pads soaked in acetone in an open bin go on giving off flammable vapour.",
+      "check": "The bin is closed and the surface is clean."
+    }
+  ],
+  "after": {
+    "items": [
+      "Cuticle oil twice a day",
+      "Short nails for the next few weeks",
+      "Gloves for washing up and cleaning",
+      "The nail is likely to be soft or tender for the first few days. Pain, swelling or redness in the fold: contact you",
+      "Nail rehab following 19.17"
+    ],
+    "why": "<b>Why:</b> after months under acrylic the plate needs time to get its flexibility back. Oil and a short tip prevent breaks along the way."
+  },
+  "doctor": "Refer her to her GP if you see: a red, hot, swollen and painful nail fold (the same day, or NHS 111, NHS 24 in Scotland, if she cannot be seen that day). A thick, yellow, green or crumbling nail. Itching, cracks or blisters on the fingertips or the eyelids after gel or acrylic (her GP can refer her to a dermatologist for [[allergy patch tests]]). A new dark band in the nail.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Once, followed by rehab (19.17) for six to eight weeks."
+      ],
+      [
+        "Records you must keep",
+        "The state of each plate after removal, a photo in the same lighting with consent, and whether MMA was suspected."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> the photo after removal is the starting point for rehab, and it protects you if the client claims the damage was caused by the removal."
+  },
+  "tip": "Plan removal as a separate service, not as the start of a new set. When you are not under time pressure, you soak once more instead of filing once more, and that is the difference between an intact nail and a thin one.",
+  "glossary": [
+    [
+      "acetone",
+      "A strong solvent that softens gel and acrylic so they can be removed. It is flammable, evaporates quickly and dries the skin and the nail."
+    ],
+    [
+      "MMA (methyl methacrylate)",
+      "A cheap liquid linked to damage and deformity of the nail and to skin inflammation. In California it is banned in salons, and in Ireland it is not recommended. A very strong smell and a hard result that barely dissolves in acetone are signs to suspect it."
+    ],
+    [
+      "local extraction",
+      "An extractor that sits right at the station, under or next to the client's hands, and catches the dust and vapour before they rise into the air you breathe."
+    ],
+    [
+      "nitrile gloves",
+      "Disposable gloves made of synthetic rubber. They stand up to nail products better than latex and do not cause latex allergy."
+    ],
+    [
+      "nail fold",
+      "The skin that surrounds the base of the nail and its sides. Together with the cuticle it seals the root of the nail against water and bacteria."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury next to the nail more easily leaves a dark mark."
+    ],
+    [
+      "PIH",
+      "A dark mark left after an injury, a burn or irritation of the skin. Common on darker skin and can last for months."
+    ],
+    [
+      "allergy patch tests",
+      "A test done by a dermatologist: patches with different substances are stuck on the back for a few days, to find out exactly which substance causes the allergy."
+    ],
+    [
+      "cuticle nippers",
+      "Small nippers with sharp blades, for trimming dead skin around the nail. Never use them to lift or tear off gel or acrylic."
+    ]
+  ],
+  "sources": [
+    "Review on gel polish safety: damage to the plate, allergy to HEMA, under-curing and lamps (PMC13217139)",
+    "Health and Safety Authority (Ireland): safety at the nail station, dust, vapours, gloves and blood-borne viruses",
+    "French National Research and Safety Institute (INRS): ventilation, dust extraction and masks at the nail station",
+    "US Food and Drug Administration: nail care products, MMA, EMA and primers",
+    "California Board of Barbering and Cosmetology: MMA ban and single-use items (for comparison, not Israeli law)",
+    "Gel and acrylic manufacturers' guidance on use and removal (background research, no wording copied): a matching lamp, soaking, no peeling",
+    "General professional knowledge of nail technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "mistakes": [
+    [
+      "Lifting acrylic with nippers or a stick underneath it",
+      "Soak until it is soft, and slide it off from above."
+    ],
+    [
+      "Filing down to the plate to save soaking",
+      "Leave a thin layer, and the acetone does the rest."
+    ],
+    [
+      "Filing without safety glasses",
+      "Glasses for you both before the first cut."
+    ],
+    [
+      "Leaving the full length on for soaking",
+      "Shorten first: less product and less time."
+    ],
+    [
+      "Sending her home without a plan",
+      "Oil, a short tip and rehab."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Removal takes time because I do not peel. That way your nail is harmed the least.\""
+    ],
+    [
+      "During",
+      "\"The product softens in acetone. Whatever does not come off easily, I soak once more.\""
+    ],
+    [
+      "After",
+      "\"Your nails will be soft for a few days. Oil twice a day and a short tip, and we will make a rehab plan.\""
+    ]
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "reviewed": null
+}

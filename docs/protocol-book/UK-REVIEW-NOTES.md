@@ -742,3 +742,55 @@ HEBREW: 18.24 step 9 title and text ("כלים אחרי ציפורן חשודה"
 HEBREW: 18.24 step 5 ("ערכה נפרדת") is also copied from 18.19 and talks about "the suspect area" while the rest of the protocol says "the wart". Translated as written.
 HEBREW: 18.24 what/text sends the wart "to a doctor or pharmacist", but glossary/0/1 and steps/7/why say that removing a wart is a medical treatment. This is a minor tension; translated as written.
 HEBREW: 18.21 contra/adapt/0 and steps/0/stop say "refer immediately" for red streaks and a fever, but steps/4 sends her first to the family doctor and then to urgent care. The UK text uses the brief's routing (same day through GP/NHS 111, A&E/999 if very unwell) in all of these places.
+
+## Batch 36 (18.25 to 19.11)
+
+Files: protocols-en/18-25, 19-01 to 19-11 (12 files). All 12 are tagged `ok` in uk_scope.json, so there are no "UK prerequisites:" paragraphs and no "UK note:" lines. Chapter titles from chapter-titles-en.json: "Manicure" (18.25), "Gel, extensions, acrylic and removal" (19.x). `python3 -I validate_en.py` on the 12 files: 12 files, 0 problems.
+
+### New glossary labels (grepped protocols-en first; none existed)
+- photosensitising medicine (18.25)
+- chemotherapy (18.25)
+- curing lamp
+- monomer
+- under-curing
+- sticky layer (definition says "also called the inhibition layer")
+- cuticle line (where the product stops next to the cuticle; the clean gap)
+- lifting
+- apex
+- nail form
+- nail tip
+- primer
+- monomer vapour
+- local extraction
+- EMA (ethyl methacrylate)
+- MMA (methyl methacrylate)
+- acetone
+- polygel
+- slip solution
+- nitrile gloves (was used as body text in 02-09 and 09-12, never as a label)
+
+Existing labels reused exactly: nail fold, cuticle, nail plate, free edge, cuticle nippers, cuticle pusher, onycholysis, e-file bit, sterilisation, sterilisation indicator, Fitzpatrick scale, PIH, acrylates (02-09; the Hebrew label "acrylates (methacrylates)" became label "acrylates" with "Acrylates and methacrylates:" in the definition), allergy patch tests (02-09; Hebrew "mivchan tlai" here means the dermatologist's patch testing, not the salon patch test), cyanoacrylate adhesive (17-06), safety data sheet (SDS) (17-16). Wording: "e-file" throughout, never "drill"; "e-file bit"; "Following the manufacturer and your training" for speed and pressure, as in 18.4.
+
+Consistency note for the parallel batch: 19-12 (not mine) uses the label "tip" where 19.7 uses "nail tip"; 19-13 uses "nail tip". The reviewer may want one label.
+
+### Chemicals: flagged for a reviewer, NOT added as UK statements
+- HEMA and di-HEMA TMHDC: the Hebrew mentions HEMA only in source titles (19.1 to 19.7, 19.10, 19.11: "allergy to HEMA", "how common HEMA is in products"). I added nothing about the EU professional-use restriction or any GB position. REVIEWER: decide whether the UK edition should say anything (EU restricts them to professional use; GB status not verified here).
+- TPO in gels: not mentioned anywhere in the Hebrew of this batch, so nothing added. REVIEWER: EU ban from 2025; GB status not verified. If the reviewer wants a line, 19.1 equipment or tip is the natural place.
+- MMA in acrylic liquid: kept the Hebrew's own warnings exactly ("EMA liquid only, never MMA", 19.8 subtitle, step 2, mistakes; 19.10 suspected MMA from another salon). 19.8 step 2 why and the MMA glossary keep the Hebrew's comparisons ("In California it is banned in salons", "in Ireland it is not recommended", "an inspection in Germany found products with very high percentages of MMA"). I added no UK statement. REVIEWER: confirm the GB legal position on MMA in nail products before anything UK-specific is written.
+- Allergy to (meth)acrylates: kept as the Hebrew says (gel, builder, acrylic, polygel and nail glue are acrylates; liquid monomer on the skin is the main cause; eyelid itching; stop and go to 19.20).
+
+### UK adaptation decisions
+- Referrals: "refer to a doctor" became "refer her to her GP", with "the same day, or NHS 111, NHS 24 in Scotland, if she cannot be seen that day" for a red, hot, swollen fold (same wording as 18.4). Allergy signs: "her GP can refer her to a dermatologist for [[allergy patch tests]]" (Hebrew: "to a dermatologist, for patch testing"; in the UK the route is via the GP).
+- 18.25 (chemotherapy): the Hebrew refers to "the treating team". Rendered "her medical team". In the doctor field I added: "If she is having chemotherapy, she uses the urgent contact number her medical team gave her; if she cannot reach anyone, NHS 111 (NHS 24 in Scotland), or 999 if she is seriously unwell." REVIEWER: confirm this triage; infection or fever during chemotherapy is treated in the UK as a possible emergency (neutropenic sepsis), and the reviewer may prefer "call the chemotherapy 24-hour helpline at once" wording.
+- Isotretinoin written as "isotretinoin (e.g. Roaccutane)" (18.25 suits and adapt). No glossary link (the Hebrew had none).
+- Israeli rule in body text: 19.8 step 2 "according to the specification in Israel, a product stays in its original labelled packaging" became "The hygiene specification this book follows (1.16) keeps every product in its original, labelled container." Israeli sources kept and marked "(Israel)" (Ministry of Health uniform specification 1.4a; Business Licensing Regulations 1992). California source: "(for comparison, not Israeli law)", as in earlier batches.
+- "Hasmakha" (certification for e-file work) became "qualified training" / "following your training", in line with 18.4. Table cells "as set in the certification" were changed to "Following your training".
+- "Technician" (tekhna'it): the person is "beauty therapist" (fixed term). One factual line keeps "nail technicians" (19.1 step 2 why: "nail technicians are the largest group to develop an allergy to gel"), because it describes the occupational group in the research.
+- Translation memory from finished files gave a few wrong-context strings that I overrode: "Stray hairs" (a waxing heading) became "Residue" in 19.2 and 19.10; "Fine" for a thin line or thin coat became "Thin"; capitalised labels from table cells ("Local extraction", "Primer", "Nitrile gloves", "Nippers") were set to the lower-case glossary labels.
+
+### Hebrew issues
+HEBREW: 19.11 (polygel) step 6 why says "a thick building gel gives off heat as it hardens" in a polygel protocol (copied from the builder gel wording). Translated as written; the point applies to polygel too.
+HEBREW: 19.2 contra says acetone allergy means "remove by gentle hand filing only", while 19.3 and 19.10 say filing near the plate is the most damaging removal. Not strictly a contradiction (19.10 says the same: file the bulk and postpone the soak), but the reviewer may want one rule.
+HEBREW: 19.8 suits a "professional technician with acrylic training" while the guide's fixed term is beauty therapist; translated as "A beauty therapist trained in acrylic".
+HEBREW: 18.25 adjust table says regular polish is allowed in the standard and less strict columns, while the stricter column and mistakes say "only if the medical team has not said otherwise". Consistent in spirit; the condition is stated only in the stricter column and the mistakes.
+HEBREW: the 18.25 glance gives pregnancy "Fine, fragrance-free products", but the stricter group includes pregnancy and breastfeeding. Kept as written.

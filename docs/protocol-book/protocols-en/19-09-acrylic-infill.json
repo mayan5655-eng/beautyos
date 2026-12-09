@@ -1,0 +1,328 @@
+{
+  "id": "19-09-acrylic-infill",
+  "chapter": 19,
+  "chapterTitle": "Gel, extensions, acrylic and removal",
+  "number": "19.9",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Acrylic infill",
+  "subtitle": "The return visit for an acrylic client: check every nail for lifting, file what has lifted until it disappears, and rebalance the structure. Never seal over a gap.",
+  "tags": [
+    "Depth: on the nail plate and the existing acrylic",
+    "60–90 minutes",
+    "All skin types",
+    "Every 2–3 weeks"
+  ],
+  "purpose": "To bring an acrylic set back into balance without sealing in lifting and without wearing down the new band of plate.",
+  "glance": [
+    [
+      "Time",
+      "60–90 minutes"
+    ],
+    [
+      "Depth",
+      "On the nail plate and the existing acrylic"
+    ],
+    [
+      "Skin types",
+      "All, darker skin in the stricter column"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No acrylic, regular polish or gel instead"
+    ],
+    [
+      "Frequency",
+      "Every 2–3 weeks"
+    ],
+    [
+      "Level",
+      "Experienced"
+    ]
+  ],
+  "what": {
+    "text": "The nail has grown, a band of bare plate has opened up next to the cuticle, and the apex has moved forward. In an infill you remove every part that has lifted, take bulk off the tip, fill the new band with acrylic and rebuild the apex.",
+    "why": "<b>Why it works:</b> a small area of [[lifting]] sealed under acrylic collects water and dirt in a closed space. That is an ideal place for bacteria, so the lifted part comes out before every infill."
+  },
+  "suits": [
+    "An acrylic client coming back after 2–3 weeks",
+    "A set that is intact or has a little lifting at the edges",
+    "A beauty therapist who works in acrylic following 19.8"
+  ],
+  "contra": {
+    "items": [
+      "A known allergy to gel or acrylic, or a reaction in the past (itching, swelling, cracks or blisters around the nail or on the eyelids): no coating. Regular polish or nail care only, and continue following 19.20",
+      "Inflammation of the [[nail fold]] (red, hot, swollen, painful, perhaps pus): do not treat the finger, and refer her to her GP the same day (see 18.21)",
+      "A thick, yellow, green or crumbling nail: no coating, and refer her (see 18.19 and 18.20)",
+      "A cut, open wound or bleeding crack on the finger: do not work on the finger until it has closed",
+      "A green, yellow, or white and opaque mark under the acrylic: remove the acrylic from that nail and do not infill (see 18.18 and 18.20)"
+    ],
+    "why": "<b>Why:</b> a green mark under a coating is usually bacteria growing in the damp. An infill over it seals it in.",
+    "adapt": [
+      "Lifting on several nails at every visit: check following 19.22 before you go on",
+      "Itching or cracks on the fingertips: stop and move to 19.20",
+      "Darker skin ([[Fitzpatrick scale]] IV–VI): a scratch or a heat burn in the fold can leave a dark mark ([[PIH]]). Work in the stricter column",
+      "Pregnancy and breastfeeding: no acrylic, because of the strong smell of [[monomer vapour]]. Offer regular polish, or gel with good ventilation after a conversation"
+    ]
+  },
+  "adjust": {
+    "intro": "Acrylic has two extra risks: vapour from the liquid and dust from filing. Before anything else, decide which group the client belongs to by the [[Fitzpatrick scale]], the form and what you see when you check her hands. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "A thin or soft nail, dry or cracked skin around the nail, a history of eczema or asthma, sensitivity to smells, darker skin (Fitzpatrick IV–VI), a client new to acrylic.",
+      "m": "A nail of normal thickness, fair to medium skin (Fitzpatrick II–III), no previous reaction.",
+      "r": "A strong nail in a regular client who has had acrylic with no reaction and no lifting."
+    },
+    "rows": [
+      [
+        "Removing the lifted part",
+        "A file by hand only",
+        "A file or a fine bit",
+        "A file or a bit as set in your training"
+      ],
+      [
+        "Taking off bulk",
+        "Minimal",
+        "Until the apex is back in the middle",
+        "Until the apex is back in the middle"
+      ],
+      [
+        "Preparing the new band",
+        "A soft buffer, one pass",
+        "A buffer, one or two passes",
+        "A buffer, up to two passes"
+      ],
+      [
+        "Bead next to the base",
+        "Fairly dry and thin",
+        "Thin",
+        "Thin"
+      ],
+      [
+        "Ventilation",
+        "Local extraction and a window",
+        "Local extraction",
+        "Local extraction"
+      ],
+      [
+        "Gap to the next infill",
+        "2 weeks",
+        "2–3 weeks",
+        "2–3 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> filing again every two weeks adds up on the plate. Lifting that keeps coming back can be a sign of allergy or of a problem in the nail, so another infill is not enough. On darker skin a scratch in the fold leaves a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her not to peel or glue anything at home, and to tell you if anything broke or itched."
+      ],
+      [
+        "Before every client",
+        "The records from last time, the same liquid and powder system, extraction with a clean filter."
+      ]
+    ],
+    "why": "<b>Why:</b> a different system in the infill does not always bond to the existing product, and that is lifting waiting to happen."
+  },
+  "equipment": [
+    "[[EMA]] liquid and powder from the same system as the set",
+    "[[primer]] following the manufacturer",
+    "An acrylic brush and a liquid dish with a lid",
+    "Single-use files and buffer, a pusher, an orange stick",
+    "An e-file and a fine bit, only with qualified training",
+    "[[local extraction]], safety glasses, [[nitrile gloves]]"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask her to rest her hands on the towel, backs of the hands up, and check every finger in strong light: the colour of the plate, thickness, the [[nail fold]], wounds, and dry or cracked skin on the fingertips. Ask about breaks, lifting or itching since the last visit, and open the records.",
+      "why": "<b>Why:</b> the nail form asks about any previous reaction to gel. Itching or cracks on the fingertips and on the eyelids are sometimes the first sign of allergy, and the client does not always connect them with her nails.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Itching, cracks or blisters around the nail or on the eyelids since the last visit: no infill. Remove the acrylic in gloves (19.10) and continue following 19.20. A red, swollen fold or a thick, crumbling nail: no infill on that finger, and refer her."
+    },
+    {
+      "title": "Preparing the station for acrylic",
+      "text": "Switch on the local extraction and rest the client's hands over it. Open a window if you can. Pour a little liquid into a small dish with a lid, and close the bottle straight away. Put on nitrile gloves, and you both put on safety glasses for the filing stage.",
+      "why": "<b>Why:</b> [[monomer vapour]] causes headaches, dizziness and nausea, and in a survey from Boston the vapour and dust spread through the whole salon when ventilation was poor. A surgical mask does not stop vapour or fine dust, so you catch them with extraction next to the hand.",
+      "check": "The extraction is running, the bottle is closed, and the small dish is covered when you are not working.",
+      "stop": "No local extraction and no window: do not work with acrylic."
+    },
+    {
+      "title": "Checking every nail",
+      "text": "Tilt each nail towards a strong light. Lifting shows as a light or grey area near the base or at the sides. Press lightly on the tip and see whether anything moves. Look at the plate under the acrylic: an even colour, with no marks.",
+      "why": "<b>Why:</b> thin lifting is easy to miss, and hard to fix once you have sealed over it.",
+      "check": "Each nail has a decision: intact, a little lifting, or full removal.",
+      "stop": "A green mark, a smell or pain: remove the acrylic from that nail."
+    },
+    {
+      "title": "Filing the lifting",
+      "text": "Hold a flat file and file the edges of the lifted area, in short strokes towards the tip, until there is no edge left that catches when you run the end of an orange stick over it. Do not lift or cut underneath. The client's hands stay over the extraction.",
+      "why": "<b>Why:</b> lifted acrylic that you lever up with a stick or [[cuticle nippers]] takes a layer of the plate with it. Filing takes off only the acrylic.",
+      "check": "The join between the acrylic and the plate is completely smooth.",
+      "stop": "The lifting is more than half the nail: remove everything from that nail (19.10)."
+    },
+    {
+      "title": "Taking bulk off the tip",
+      "text": "Looking from the side: the apex has moved forward. With a flat file, take off the excess at the tip and the front part in long strokes, until the tip is thin again.",
+      "why": "<b>Why:</b> a heavy tip pulls the base with every knock, and that is why lifting starts next to the cuticle.",
+      "check": "The tip is thin, and the structure is ready for infill at the back."
+    },
+    {
+      "title": "Preparing the new band",
+      "text": "Push back the cuticle with a flat pusher, take the shine off the new band only with a soft buffer, brush and wipe. Primer: a tiny drop on the new band, well away from the skin.",
+      "why": "<b>Why:</b> the new band is natural plate that has not been prepared. Without preparation, the infill will lift exactly there.",
+      "check": "The new band is matt and clean, and the skin is dry.",
+      "stop": "Stinging from the primer: rinse with water at once."
+    },
+    {
+      "title": "Infill and rebalance",
+      "text": "Dip the brush in the liquid, wipe it on the edge of the dish until it is damp and not dripping, and touch its tip in the powder. A small, glossy bead forms. A good bead holds its shape when you place it, and does not run or crumble. Place a medium bead over the join between old and new, and build the apex in the middle. A small, dry bead next to the base, drawn very thin towards the skin, with a clean gap.",
+      "why": "<b>Why:</b> too much liquid leaves [[monomer]] in the bead that has not bonded. It runs onto the skin, irritates and raises the risk of allergy. Too little liquid leaves a dry, brittle bead.",
+      "check": "From the side the arch is in the middle, and the area next to the skin is paper-thin.",
+      "stop": "Acrylic has touched the skin: take it off with a stick before it hardens."
+    },
+    {
+      "title": "Filing, finishing and records",
+      "text": "Once the acrylic has hardened, shape with a flat file with the extraction running, brush off, top coat and oil. Write down which nails lifted and where.",
+      "why": "<b>Why:</b> a map of lifting over several visits shows whether the problem is in the preparation, the structure or the nail itself.",
+      "check": "The structure is balanced, the station is clean, and the records are written."
+    }
+  ],
+  "after": {
+    "items": [
+      "Cuticle oil every day, especially on the new band",
+      "Gloves for washing up and cleaning",
+      "Lifting or a crack: do not peel it and do not glue it at home, book an appointment",
+      "Itching or redness around the nails or on the eyelids: contact you straight away"
+    ],
+    "why": "<b>Why:</b> a client who glues at home seals damp under the acrylic, and that is where green marks start."
+  },
+  "doctor": "Refer her to her GP if you see: a red, hot, swollen and painful nail fold (the same day, or NHS 111, NHS 24 in Scotland, if she cannot be seen that day). A thick, yellow, green or crumbling nail. Itching, cracks or blisters on the fingertips or the eyelids after gel or acrylic (her GP can refer her to a dermatologist for [[allergy patch tests]]). A new dark band in the nail.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 2–3 weeks. After a few months, consider a break and rehab (19.17)."
+      ],
+      [
+        "Records you must keep",
+        "Which nails lifted and where, what was removed, and whether liquid touched the skin."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> lifting that keeps coming back in the same place points to a cause you can fix."
+  },
+  "tip": "In an infill, the time goes on filing. If the filing takes you longer than the infill itself, the set was probably built too thick in the first place. Building thinner next time will shorten every infill.",
+  "glossary": [
+    [
+      "lifting",
+      "When gel or acrylic comes away from the natural nail, usually near the base or at the sides. Water and dirt get into the gap."
+    ],
+    [
+      "EMA (ethyl methacrylate)",
+      "The usual liquid for acrylic work. It hardens by reacting with the powder, with no lamp."
+    ],
+    [
+      "primer",
+      "A liquid that improves how well the product sticks to the plate. Some primers are acidic and burn skin and eyes, so you apply a small drop to the plate only."
+    ],
+    [
+      "monomer",
+      "The liquid product that has not yet hardened. In gel it is inside the bottle, in acrylic it is the liquid in the dappen dish. Monomer on the skin is the main cause of allergy."
+    ],
+    [
+      "monomer vapour",
+      "The strong smell that rises from acrylic liquid and from gels. It can cause headaches, dizziness and nausea, and stays in the air of the whole salon if there is no ventilation."
+    ],
+    [
+      "local extraction",
+      "An extractor that sits right at the station, under or next to the client's hands, and catches the dust and vapour before they rise into the air you breathe."
+    ],
+    [
+      "safety data sheet (SDS)",
+      "An information sheet the manufacturer provides for every hazardous product: what it contains, how to store it, what to do after a spill or contact with the skin or eyes, and what protection is needed."
+    ],
+    [
+      "MMA (methyl methacrylate)",
+      "A cheap liquid linked to damage and deformity of the nail and to skin inflammation. In California it is banned in salons, and in Ireland it is not recommended. A very strong smell and a hard result that barely dissolves in acetone are signs to suspect it."
+    ],
+    [
+      "nitrile gloves",
+      "Disposable gloves made of synthetic rubber. They stand up to nail products better than latex and do not cause latex allergy."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury next to the nail more easily leaves a dark mark."
+    ],
+    [
+      "PIH",
+      "A dark mark left after an injury, a burn or irritation of the skin. Common on darker skin and can last for months."
+    ],
+    [
+      "allergy patch tests",
+      "A test done by a dermatologist: patches with different substances are stuck on the back for a few days, to find out exactly which substance causes the allergy."
+    ],
+    [
+      "nail fold",
+      "The skin that surrounds the base of the nail and its sides. Together with the cuticle it seals the root of the nail against water and bacteria."
+    ],
+    [
+      "apex",
+      "The highest, thickest point in the structure of a built nail, roughly in its middle third. That is where the nail needs the most strength, because that is where it bends."
+    ],
+    [
+      "cuticle nippers",
+      "Small nippers with sharp blades, for trimming dead skin around the nail. Never use them to lift or tear off gel or acrylic."
+    ]
+  ],
+  "sources": [
+    "Health and Safety Authority (Ireland): safety at the nail station, dust, vapours, gloves and blood-borne viruses",
+    "French National Research and Safety Institute (INRS): ventilation, dust extraction and masks at the nail station",
+    "US Food and Drug Administration: nail care products, MMA, EMA and primers",
+    "DermNet: a nail lifting from its bed (onycholysis)",
+    "Systematic review of skin disease from nail products and how common HEMA is in products (PMC12539760)",
+    "General professional knowledge of nail technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "mistakes": [
+    [
+      "Filling over lifting",
+      "File the lifted part until it disappears, and only then fill."
+    ],
+    [
+      "Levering up lifted acrylic with nippers",
+      "Filing only, without lifting."
+    ],
+    [
+      "A different system in the infill",
+      "The same liquid and powder as the set."
+    ],
+    [
+      "Building on a heavy tip",
+      "First take bulk off the front."
+    ],
+    [
+      "A wet bead on the new band",
+      "A fairly dry, thin bead next to the skin."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I check every nail, under the acrylic too. If something has lifted, I file it away and do not seal over it.\""
+    ],
+    [
+      "During",
+      "\"I am taking a little off the tip because it has got heavy. That way the base is not pulled.\""
+    ],
+    [
+      "After",
+      "\"If anything starts to move, do not glue it. Take a photo, send it to me, and we will book you in.\""
+    ]
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails"
+  ],
+  "reviewed": null
+}

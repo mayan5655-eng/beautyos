@@ -1,0 +1,326 @@
+{
+  "id": "19-04-builder-gel-overlay",
+  "chapter": 19,
+  "chapterTitle": "Gel, extensions, acrylic and removal",
+  "number": "19.4",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Builder gel overlay",
+  "subtitle": "A thin, strong structure on the client's natural length: a thick building gel that forms a small arch where the nail bends, with no extension and no filing down of the plate.",
+  "tags": [
+    "Depth: on the nail plate only",
+    "75 minutes",
+    "All skin types",
+    "Infill every 3–4 weeks"
+  ],
+  "purpose": "To strengthen a weak natural nail so it can grow to its own length, without adding artificial length.",
+  "glance": [
+    [
+      "Time",
+      "75 minutes"
+    ],
+    [
+      "Depth",
+      "On the nail plate only"
+    ],
+    [
+      "Skin types",
+      "All, darker skin in the stricter column"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "After a conversation, with good ventilation"
+    ],
+    [
+      "Frequency",
+      "Infill every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "what": {
+    "text": "Builder gel is a thick gel that stays where you put it. You build a thin layer from it at the sides and the tip, a little thicker in the middle of the nail, at the [[apex]]. The structure carries part of the load instead of the natural nail, and the nail breaks less at the tip.",
+    "why": "<b>Why it works:</b> a nail breaks where it bends. A slightly thicker layer exactly there stiffens it, without adding weight at the tip."
+  },
+  "suits": [
+    "A natural nail that breaks or bends before it reaches the length the client wants",
+    "A client who is tired of gel polish cracking at the tip",
+    "A client who is stopping nail biting, once the skin around the nail has healed (see 18.12)"
+  ],
+  "contra": {
+    "items": [
+      "A known allergy to gel or acrylic, or a reaction in the past (itching, swelling, cracks or blisters around the nail or on the eyelids): no coating. Regular polish or nail care only, and continue following 19.20",
+      "Inflammation of the [[nail fold]] (red, hot, swollen, painful, perhaps pus): do not treat the finger, and refer her to her GP the same day (see 18.21)",
+      "A thick, yellow, green or crumbling nail: no coating, and refer her (see 18.19 and 18.20)",
+      "A cut, open wound or bleeding crack on the finger: do not work on the finger until it has closed",
+      "A nail lifting from its bed ([[onycholysis]]): do not build over the lifted area (see 18.18)"
+    ],
+    "why": "<b>Why:</b> a hard structure over an unhealthy or lifted nail presses on it and hides it. Water gets in underneath, and that is a good place for bacteria.",
+    "adapt": [
+      "A very thin nail: an especially thin overlay, and if it hurts under pressure, move on to rehab first (19.17)",
+      "Wet work all day: short length, and strength instead of length (see 18.15)",
+      "Darker skin ([[Fitzpatrick scale]] IV–VI): a scratch or a heat burn in the fold can leave a dark mark ([[PIH]]). Work in the stricter column",
+      "Pregnancy and breastfeeding: only after a conversation. Extraction running and good ventilation, and check that the smell does not bother her. If she has nausea, switch to regular polish or postpone"
+    ]
+  },
+  "adjust": {
+    "intro": "Building uses more product and more filing, so the difference between the groups is bigger. Before anything else, decide which group the client belongs to by the [[Fitzpatrick scale]], the form and what you see when you check her hands. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "A thin or soft nail, dry or cracked skin around the nail, a history of eczema, darker skin (Fitzpatrick IV–VI), a client new to builder gel, pregnancy and breastfeeding.",
+      "m": "A nail of normal thickness, fair to medium skin (Fitzpatrick II–III), no previous reaction.",
+      "r": "A strong nail in a regular client who has had builder gel with no reaction and no lifting."
+    },
+    "rows": [
+      [
+        "Removing the shine",
+        "A soft buffer, one pass",
+        "A buffer, one or two passes",
+        "A buffer, up to two passes"
+      ],
+      [
+        "Thickness of the structure",
+        "Thin, a gentle apex",
+        "Medium",
+        "Medium"
+      ],
+      [
+        "Length",
+        "The natural length, shortened",
+        "The natural length",
+        "The natural length"
+      ],
+      [
+        "Distance from the skin",
+        "A wide clean gap",
+        "A thin clean gap",
+        "A thin clean gap"
+      ],
+      [
+        "Curing",
+        "Following the manufacturer, thin layers, thumbs separately",
+        "Following the manufacturer, thumbs separately",
+        "Following the manufacturer, thumbs separately"
+      ],
+      [
+        "Filing the shape",
+        "A fine file by hand",
+        "A file by hand or a fine bit",
+        "A file by hand or a bit as set in your training"
+      ],
+      [
+        "Infill",
+        "Every 3 weeks",
+        "Every 3–4 weeks",
+        "Every 3–4 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> a thick structure on a thin plate weighs it down and pulls on it with every knock. Heat from curing is felt more through a thin plate. An earlier infill stops the apex moving forward and breaking the tip. On darker skin a scratch in the fold leaves a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her to come with clean nails, or book time for removal (19.2)."
+      ],
+      [
+        "Before every client",
+        "A lamp that matches the system (19.19), extraction running, a builder gel from the same system as the base."
+      ]
+    ],
+    "why": "<b>Why:</b> gels from different systems do not always cure in the same lamp. Mixing systems is a good way to get [[under-curing]]."
+  },
+  "equipment": [
+    "Base gel and builder gel from the same system",
+    "A [[curing lamp]] the manufacturer matches to the system",
+    "A flat brush for building",
+    "Single-use files and buffer, a cuticle pusher",
+    "Nail plate cleanser and lint-free pads",
+    "[[nitrile gloves]], extraction at the station, a bin with a lid"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask her to rest her hands on the towel, backs of the hands up, and check every finger in strong light: the colour of the plate, thickness, the [[nail fold]], wounds, and dry or cracked skin on the fingertips. Ask what breaks her nails: work, a keyboard, water.",
+      "why": "<b>Why:</b> the nail form asks about any previous reaction to gel. Itching or cracks on the fingertips and on the eyelids are sometimes the first sign of allergy, and the client does not always connect them with her nails.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "There has been a previous reaction to gel or acrylic, a red, swollen fold, or a thick, crumbling nail: do not go on."
+    },
+    {
+      "title": "Preparing the station",
+      "text": "Switch on the extraction, put on nitrile gloves and take out a new file and buffer. Open each pot only while you work from it, and keep it in the shade, away from the lamp.",
+      "why": "<b>Why:</b> thick building gel starts to harden even in strong room light. An open pot next to the lamp hardens, and gives off vapour.",
+      "check": "The extraction is running and the product stays soft in the pot.",
+      "stop": "No extraction and no window: do not start."
+    },
+    {
+      "title": "Preparing the plate",
+      "text": "Push back the cuticle with a flat pusher and remove only detached dead skin. Take off the shine with a soft buffer and feather-light pressure, brush off the dust and wipe with nail plate cleanser. From here on, nobody touches the plate.",
+      "why": "<b>Why:</b> dead skin and oil on the plate are the common cause of [[lifting]]. But a strong structure does not need a worn-down plate: a matt, clean surface is enough.",
+      "check": "The plate is matt and clean, with no pink areas.",
+      "stop": "A spot of blood in the fold: do not build on that finger today."
+    },
+    {
+      "title": "A thin base coat",
+      "text": "A very thin base coat, a clean gap next to the skin, sealing the tip. Cure following the manufacturer's instructions, hand flat in the centre of the lamp, and thumbs separately facing the lamp.",
+      "why": "<b>Why:</b> the base is what holds the builder to the plate. A thin coat cures right through, and a thick coat stays soft inside.",
+      "check": "An even, hard coat, and the skin is clean.",
+      "stop": "Gel has touched the skin: clean it before the lamp."
+    },
+    {
+      "title": "Placing the builder",
+      "text": "Pick up a small bead of builder on the brush. Place it in the middle of the nail, not next to the cuticle. Gently draw it forward to the tip and back towards the base, leaving it slightly thicker in the middle and thin at the sides and the tip.",
+      "why": "<b>Why:</b> builder spreads towards the skin by itself if you place it too close. When you start in the middle, you have time to guide it before it reaches the fold.",
+      "check": "From the side you see a gentle arch, highest in the middle of the nail.",
+      "stop": "The product runs towards the skin or the sides: clean it with a wrapped stick and start that nail again."
+    },
+    {
+      "title": "Letting the arch settle",
+      "text": "Turn the client's finger over for a moment so the nail faces the floor, and turn it back. Check from the side and from the tip that the arch is in place, then cure. Cure following the manufacturer's instructions, hand flat in the centre of the lamp, and thumbs separately facing the lamp.",
+      "why": "<b>Why:</b> when the finger is upside down for a moment, gravity pulls the builder to the middle and builds the apex without more product. If the client feels burning in the lamp, it is a sign of a layer that is too thick.",
+      "check": "The arch is symmetrical seen from the tip, and the product is hard after curing.",
+      "stop": "The client feels strong burning in the lamp: she takes her hand out for a moment and puts it back."
+    },
+    {
+      "title": "Wiping and shaping",
+      "text": "If there is a [[sticky layer]], wipe it off with a pad and cleanser. Hold a fine file flat on the surface of the structure, and make long strokes from the base to the tip to smooth out bumps. File the tip from underneath in one direction. Do not file the base area down to the plate.",
+      "why": "<b>Why:</b> the structure needs to be smooth, not thin. Any filing on the apex weakens the very place where you built the strength.",
+      "check": "From the side the line is continuous, and the apex stays in the middle.",
+      "stop": "Heat under the file: stop and wait."
+    },
+    {
+      "title": "Top coat and oil",
+      "text": "Brush off the dust, wipe, and apply a thin top coat, or colour followed by a top coat. Cure following the manufacturer. Cuticle oil at the end.",
+      "why": "<b>Why:</b> the top coat seals the surface of the structure, and the colour does not scratch.",
+      "check": "The nail is glossy and hard, and the skin around it is clean."
+    },
+    {
+      "title": "Tidying up after the client",
+      "text": "Pads and files in the bin with a lid. Take your gloves off without touching the outside, and wash your hands.",
+      "why": "<b>Why:</b> builder residue on pads and gloves is still liquid and can irritate skin.",
+      "check": "The station is clean and the pots are closed."
+    }
+  ],
+  "after": {
+    "items": [
+      "Cuticle oil once or twice a day",
+      "Gloves for washing up and cleaning",
+      "Do not use the nails as a tool for opening cans or stickers",
+      "Lifting or a crack: do not peel it, book an appointment",
+      "Itching or redness around the nails or on the eyelids: contact you straight away"
+    ],
+    "why": "<b>Why:</b> a structure that opens at the tip collects water and dirt. Peeling it tears off the very layers of the plate it was meant to protect."
+  },
+  "doctor": "Refer her to her GP if you see: a red, hot, swollen and painful nail fold (the same day, or NHS 111, NHS 24 in Scotland, if she cannot be seen that day). A thick, yellow, green or crumbling nail. Itching, cracks or blisters on the fingertips or the eyelids after gel or acrylic (her GP can refer her to a dermatologist for [[allergy patch tests]]). A new dark band in the nail.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Infill and rebalance every 3–4 weeks (19.5), because the nail grows and the apex moves forward."
+      ],
+      [
+        "Records you must keep",
+        "System and lamp, thickness of the structure, length, and whether she felt heat."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> once you know the thickness and length that worked for her, the next infill is faster and more accurate."
+  },
+  "tip": "Look at the nail from the side and from the tip before every cure. What looks good from above can be flat or crooked from the side. After the lamp you can no longer fix it without filing.",
+  "glossary": [
+    [
+      "apex",
+      "The highest, thickest point in the structure of a built nail, roughly in its middle third. That is where the nail needs the most strength, because that is where it bends."
+    ],
+    [
+      "lifting",
+      "When gel or acrylic comes away from the natural nail, usually near the base or at the sides. Water and dirt get into the gap."
+    ],
+    [
+      "under-curing",
+      "A layer of gel that has not hardened right through, because it is too thick, the lamp does not match the gel or the time was too short. Liquid monomer is left in it, which irritates the skin and raises the risk of allergy."
+    ],
+    [
+      "sticky layer",
+      "A thin, sticky layer left on the surface of some gels after curing, also called the inhibition layer. In some systems you wipe it off at the end. It still contains uncured product, so you never touch it with your hand."
+    ],
+    [
+      "curing lamp",
+      "A lamp that hardens gel with light. Every gel system is made for a particular lamp, and a lamp that does not match leaves the gel soft inside."
+    ],
+    [
+      "onycholysis",
+      "The plate comes away from the skin underneath it and looks white and opaque. The part that has lifted does not stick down again, it has to grow out."
+    ],
+    [
+      "nitrile gloves",
+      "Disposable gloves made of synthetic rubber. They stand up to nail products better than latex and do not cause latex allergy."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury next to the nail more easily leaves a dark mark."
+    ],
+    [
+      "PIH",
+      "A dark mark left after an injury, a burn or irritation of the skin. Common on darker skin and can last for months."
+    ],
+    [
+      "allergy patch tests",
+      "A test done by a dermatologist: patches with different substances are stuck on the back for a few days, to find out exactly which substance causes the allergy."
+    ],
+    [
+      "nail fold",
+      "The skin that surrounds the base of the nail and its sides. Together with the cuticle it seals the root of the nail against water and bacteria."
+    ]
+  ],
+  "sources": [
+    "Review on gel polish safety: damage to the plate, allergy to HEMA, under-curing and lamps (PMC13217139)",
+    "Systematic review of skin disease from nail products and how common HEMA is in products (PMC12539760)",
+    "Gel and acrylic manufacturers' guidance on use and removal (background research, no wording copied): a matching lamp, soaking, no peeling",
+    "Health and Safety Authority (Ireland): safety at the nail station, dust, vapours, gloves and blood-borne viruses",
+    "General professional knowledge of nail technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "mistakes": [
+    [
+      "Placing the builder right against the cuticle",
+      "Start in the middle of the nail and draw it slowly towards the base."
+    ],
+    [
+      "An apex too close to the tip",
+      "The apex in the middle of the nail, where it bends."
+    ],
+    [
+      "Filing the structure until it is thin",
+      "Only smooth it, do not take away the strength."
+    ],
+    [
+      "One thick layer instead of two",
+      "Thin layers, cured following the manufacturer after each one."
+    ],
+    [
+      "Ignoring burning in the lamp",
+      "She takes her hand out for a moment, and next time a thinner layer."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I am building a strengthening layer on your own nail, with no extension. The length will come from your own nail.\""
+    ],
+    [
+      "During",
+      "\"Sometimes there is a moment of heat in the lamp. If that happens, take your hand out for a second and put it back.\""
+    ],
+    [
+      "After",
+      "\"The nail will grow, and the strong part will move forward with it. In three or four weeks we will rebalance it.\""
+    ]
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "reviewed": null
+}
