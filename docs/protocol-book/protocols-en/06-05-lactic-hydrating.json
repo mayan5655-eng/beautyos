@@ -1,0 +1,358 @@
+{
+  "id": "06-05-lactic-hydrating",
+  "chapter": 6,
+  "chapterTitle": "Chemical peels",
+  "number": "6.5",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Hydrating lactic peel",
+  "subtitle": "A peel for dry and dehydrated skin: lactic acid left on for longer, and a finish that gives the skin back moisture and lipids. The skin comes out soft, not tight.",
+  "tags": [
+    "Depth: very superficial",
+    "50–60 minutes",
+    "All skin tones",
+    "Course: 4–6 treatments"
+  ],
+  "what": {
+    "text": "[[lactic acid]] is a gentle fruit acid that also binds moisture (a [[humectant]]): it draws water into the top layer of the skin. So it exfoliates without leaving the skin dry, and it suits skin that is already short of water.",
+    "why": "<b>Why a longer time:</b> lactic acid penetrates slowly, so manufacturers give it a longer contact time than glycolic acid. The time itself follows the manufacturer's instructions. <b>Why a nourishing finish:</b> after exfoliation the [[skin barrier]] is exposed. A hydrating mask and a cream with [[skin lipids]] close it up again."
+  },
+  "suits": [
+    "Dry, rough, flaky skin",
+    "[[dehydrated skin]]: skin that feels tight even when it looks shiny",
+    "Mature skin that looks dull and \"tired\"",
+    "Skin that reacted to glycolic acid by drying out",
+    "Winter: skin damaged by air conditioning and central heating"
+  ],
+  "contra": {
+    "items": [
+      "Skin that is cracked, itchy or already peeling now: repair the barrier first, and only then peel",
+      "Isotretinoin tablets for acne in the last six months. They thin the skin a great deal",
+      "An active herpes sore (cold sore on the lip): do not treat until it has fully healed. If the client gets recurring herpes, recommend she asks a doctor about prevention before a peel around the mouth, because the peel can trigger it",
+      "Open wounds, sunburn, inflammation or infection in the area (fungal infection, impetigo, warts)",
+      "Active eczema, psoriasis or dermatitis in the area",
+      "Waxing in the area in the last week, injections in the last week, or laser, a peel or microdermabrasion in the last two weeks",
+      "Vitamin A creams (retinol or a prescription cream) in the last week, and on darker skin in the last two weeks. They already exfoliate the skin by themselves",
+      "Skin that is tanned right now, or a sunny holiday in the next two weeks",
+      "Known allergy to an ingredient in the product",
+      "Pregnancy and breastfeeding: no peel. Offer a gentle classic facial until breastfeeding has finished"
+    ],
+    "why": "<b>Why:</b> very dry skin is sometimes skin whose barrier is already damaged. Acid on skin like that stings, even when it is gentle."
+  },
+  "adjust": {
+    "intro": "With dry skin the important question is how intact the barrier is. Decide the group by the [[Fitzpatrick scale]] and by what you see and feel in the skin. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Very dry, thin skin, with redness or stinging from creams, or Fitzpatrick IV–VI.",
+      "m": "Dry or dehydrated skin, intact, with no sensitivity.",
+      "r": "Dehydrated but thick, oily skin that has already had an acid peel with no reaction."
+    },
+    "rows": [
+      [
+        "A week before",
+        "A lipid-rich cream twice a day, no acids",
+        "A moisturiser twice a day",
+        "A moisturiser, a gentle home acid"
+      ],
+      [
+        "Darker skin with an intact barrier",
+        "Home preparation 3–4 weeks beforehand",
+        "Not in this column",
+        "Not in this column"
+      ],
+      [
+        "Patch test",
+        "Always, 48 hours before",
+        "At the first treatment",
+        "At the first treatment"
+      ],
+      [
+        "Stopping retinol beforehand",
+        "14 days",
+        "7 days",
+        "7 days"
+      ],
+      [
+        "Degreasing",
+        "One gentle pass, on the T-zone only",
+        "One pass over the whole face",
+        "One pass over the whole face"
+      ],
+      [
+        "First treatment",
+        "The manufacturer's lowest concentration and time",
+        "The manufacturer's lowest concentration and time",
+        "The manufacturer's lowest concentration and time"
+      ],
+      [
+        "Contact time later on",
+        "The short part of the manufacturer's range",
+        "The middle of the range",
+        "Up to the upper end of the manufacturer's range"
+      ],
+      [
+        "Endpoint",
+        "Time is up or the first pink appears",
+        "Time is up or even pink",
+        "Time is up or even pink"
+      ],
+      [
+        "Finishing mask",
+        "A hydrating, calming mask, according to the manufacturer's instructions",
+        "A hydrating mask, according to the manufacturer's instructions",
+        "A hydrating mask, according to the manufacturer's instructions"
+      ],
+      [
+        "Interval",
+        "3 weeks",
+        "2 weeks",
+        "2 weeks"
+      ],
+      [
+        "Season",
+        "Autumn and winter only",
+        "Autumn and winter preferred",
+        "All year, with strict sun protection"
+      ],
+      [
+        "No heat or exercise afterwards",
+        "72 hours",
+        "48 hours",
+        "48 hours"
+      ]
+    ],
+    "why": "<b>Why less degreasing on dry skin:</b> on dry skin, the lipids that are left are what protect it. Remove only as much as you need for the acid to spread evenly, no more."
+  },
+  "prep": {
+    "cards": [
+      [
+        "A week before",
+        "A moisturiser suited to the skin type twice a day, and SPF 50 every morning. No grainy scrubs."
+      ],
+      [
+        "On the day",
+        "Touch the skin before anything else: if it stings to the touch, is cracked or red, postpone and repair."
+      ]
+    ],
+    "why": "<b>Why:</b> in a hydrating peel, preparing the barrier matters more than the acid. Well-nourished skin takes the acid better and recovers faster."
+  },
+  "equipment": [
+    "Ready-to-use professional lactic product, up to 30% (according to the manufacturer's instructions)",
+    "Gentle soap-free cleanser, a degreasing product, petroleum jelly, eye pads",
+    "Brush, timer, hand fan, cold compresses",
+    "Hydrating, calming mask, serum with hyaluronic acid or glycerin",
+    "Lipid-rich cream, SPF 50, record form"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "photo-consent"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, health questionnaire and photos",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Ask about hot showers, air conditioning and creams that sting. These are signs of a weak barrier. Take a \"before\" photo in the same lighting at every treatment (with the {{form:photo-consent}}).",
+      "check": "The form is complete and signed, nothing on the \"when not to treat\" list applies, and the \"before\" photo has been taken.",
+      "stop": "Something on the \"when not to treat\" list applies, or the skin is already cracked and peeling: repair the barrier first."
+    },
+    {
+      "title": "Gentle cleansing and measured degreasing",
+      "text": "Cleanse with a soap-free cleanser, and degrease according to your column: in the stricter column, on the T-zone only. Pat dry.",
+      "why": "<b>Why pat:</b> rubbing dry skin with a towel already exfoliates it a little, and then the acid penetrates more strongly where it was rubbed.",
+      "check": "The skin is clean, the oil has been removed according to the column, and the skin has been patted dry."
+    },
+    {
+      "title": "Protecting sensitive areas",
+      "text": "Petroleum jelly on the sides of the nose, the corners of the mouth and around the lips, and on every small crack. Damp pads over the eyes.",
+      "illustration": "face-protect.svg",
+      "why": "<b>Why on cracks:</b> dry skin has tiny cracks at the corners of the mouth and on the sides of the nose. Acid that gets into them stings strongly.",
+      "check": "Petroleum jelly on the sides of the nose, the corners of the mouth, around the lips and on every crack. Pads over the eyes."
+    },
+    {
+      "title": "Application",
+      "text": "One thin layer: forehead, nose and chin, then the cheeks. Timer from the first stroke.",
+      "illustration": "face-order.svg",
+      "check": "One thin layer, in order, and the timer is running."
+    },
+    {
+      "title": "Contact time and monitoring",
+      "text": "Lactic acid works slowly, so the time is longer than with glycolic acid. At the first treatment: the manufacturer's short time. Watch, and ask about the stinging every minute or two.",
+      "illustration": "endpoint-scale.html",
+      "why": "<b>Rule:</b> stinging of 7 or above or a white spot: stop and rinse at once, even if the time is not up.",
+      "check": "The stinging score every minute or two, and the colour of the skin.",
+      "stop": "Stinging of 7 or above or a white spot: stop and rinse at once, even if the time is not up."
+    },
+    {
+      "title": "Removal",
+      "text": "Stop the acid as the manufacturer directs ([[neutralising]] or rinsing), and rinse with cool water until there is no stinging.",
+      "check": "No stinging after rinsing."
+    },
+    {
+      "title": "A finish that restores moisture",
+      "text": "A humectant serum on damp skin, a hydrating, calming mask according to the column, then a lipid-rich cream and SPF 50.",
+      "why": "<b>Why on damp skin:</b> an ingredient that binds moisture needs water in order to hold it. On completely dry skin it can draw water out of the skin itself.",
+      "check": "The serum went on damp skin, and the rich cream and SPF 50 are on."
+    }
+  ],
+  "after": {
+    "items": [
+      "A rich moisturiser twice a day, and a generous layer at night",
+      "48 hours: no hot water, sauna or strenuous exercise",
+      "No acids, retinol or home exfoliation for 5–7 days, and until the skin stops feeling tight",
+      "SPF 50 every morning, and every two hours outdoors"
+    ],
+    "why": "<b>What to expect:</b> the skin usually feels softer in the days after. Visible peeling hardly ever appears. If the skin is tight and stinging on day 2, shorten the time at the next treatment."
+  },
+  "doctor": "Burning that has not passed after 24 hours, cracks that bleed, an itchy rash, or redness that spreads. Record it, photograph it and refer to a dermatologist.",
+  "series": {
+    "cards": [
+      [
+        "4–6 treatments",
+        "One every two weeks, and in winter you can continue as monthly maintenance"
+      ],
+      [
+        "Step up slowly",
+        "Extend the contact time first, and only then the concentration. The nourishing finish stays at every treatment"
+      ]
+    ],
+    "why": "<b>Records you must keep:</b> product, percentage, contact time, how much degreasing, which mask, and how the skin felt on day 2."
+  },
+  "tip": "UK prerequisites: England plans to bring superficial chemical peels into its licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises. The scheme is not in force yet and has no start date, and a minimum client age of 18 has been proposed. Scotland, Wales and Northern Ireland have separate rules. Check the current position before you offer this peel. With dry skin, the way to know whether the peel worked is to ask \"how did your skin feel the morning after?\". If the skin was soft, the treatment worked. If it was tight, there was more acid than moisture, and you rebalance next time.",
+  "glossary": [
+    [
+      "lactic acid",
+      "A milk acid from the AHA group. Gentle, it binds moisture to the skin and slows down pigment production."
+    ],
+    [
+      "humectant",
+      "An ingredient that draws water in and holds it in the skin, such as glycerin, hyaluronic acid and lactic acid."
+    ],
+    [
+      "skin barrier",
+      "The top layer of the skin and the lipids in it. It keeps moisture in and irritants out. When it is damaged the skin is sensitive, dry and stings."
+    ],
+    [
+      "skin lipids",
+      "The fats that hold the cells of the top layer together, like mortar between bricks. Without them water escapes and the skin stings."
+    ],
+    [
+      "dehydrated skin",
+      "Skin that is short of water, not oil. Even oily skin can be dehydrated: shiny but tight and flaky."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "neutralising",
+      "Stopping the acid working with an alkaline solution or with water, according to the manufacturer's instructions."
+    ],
+    [
+      "SPF50",
+      "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
+    ],
+    [
+      "isotretinoin (Roaccutane)",
+      "A strong acne medicine taken as tablets. It thins the skin, so no peels for six months after it."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "EU SCCNFP opinion on alpha-hydroxy acids (salon products up to 30%, pH 3.0)",
+      "url": "https://ec.europa.eu/health/archive/ph_risk/committees/sccp/documents/out121_en.pdf"
+    },
+    {
+      "title": "Castillo & Keri 2018, Chemical peels in the treatment of acne (PMC6053170)",
+      "url": "https://europepmc.org/article/PMC/PMC6053170"
+    },
+    {
+      "title": "Indian Pigmentary Expert Group, melasma consensus (PMC5724304)",
+      "url": "https://europepmc.org/article/PMC/PMC5724304"
+    },
+    {
+      "title": "Kornhauser 2010, Hydroxy acids: PHA and bionic acids (PMC3047947)",
+      "url": "https://europepmc.org/article/PMC/PMC3047947"
+    },
+    {
+      "title": "Khunger, Prevention of complications in chemical peeling (PMC3047741)",
+      "url": "https://europepmc.org/article/PMC/PMC3047741"
+    },
+    {
+      "title": "Arif 2015, Salicylic acid as a peeling agent (PMC4554394)",
+      "url": "https://europepmc.org/article/PMC/PMC4554394"
+    },
+    {
+      "title": "Dermalogica, How to take care of your skin after a peel",
+      "url": "https://pro.dermalogica.com/wp-content/uploads/2021/02/how-to-take-care-of-your-skin-after-a-peel.pdf"
+    },
+    {
+      "title": "Dermalogica, Pro Power Peel training manual (contraindications, patch test, layers on neck and chest)",
+      "url": "https://education.dermalogica.co.uk/Content/docs/uk_pProPowerPeelTrainingManualp-07-01-2019.pdf"
+    }
+  ],
+  "purpose": "To gently renew dry and dehydrated skin, and give it back moisture and lipids at the end of the treatment.",
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "50–60 minutes"
+    ],
+    [
+      "Depth",
+      "Very superficial"
+    ],
+    [
+      "Skin types",
+      "All skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No peel"
+    ],
+    [
+      "Frequency",
+      "Every two weeks, 4–6 treatments"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Rubbing dry skin with a towel",
+      "Pat dry, so the acid does not penetrate strongly where the skin was rubbed."
+    ],
+    [
+      "Degreasing the whole face hard on sensitive skin",
+      "In the stricter column, degrease only the T-zone."
+    ],
+    [
+      "Forgetting the small cracks",
+      "Petroleum jelly on every crack at the corners of the mouth and on the sides of the nose."
+    ],
+    [
+      "Applying a humectant serum to completely dry skin",
+      "Apply it to damp skin, with a rich cream after it."
+    ],
+    [
+      "Treating cracked, peeling skin",
+      "Repair the barrier first, and only then peel."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Your skin is dry, so we will work slowly and finish with plenty of moisture.\""
+    ],
+    [
+      "During",
+      "\"How is the stinging now? In a moment, a hydrating mask, that is the nice part.\""
+    ],
+    [
+      "After",
+      "\"Rich cream twice a day and a generous layer at night. If your skin is tight and stinging tomorrow, message me and we will shorten it next time.\""
+    ]
+  ]
+}

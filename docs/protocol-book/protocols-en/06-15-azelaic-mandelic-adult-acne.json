@@ -1,0 +1,320 @@
+{
+  "id": "06-15-azelaic-mandelic-adult-acne",
+  "chapter": 6,
+  "chapterTitle": "Chemical peels",
+  "number": "6.15",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Azelaic and mandelic peel for adult acne",
+  "subtitle": "Acne that appears at 25 and over, mainly on the jaw and chin: a combined product of azelaic acid and mandelic acid, gentle on mature, sensitive skin.",
+  "tags": [
+    "Depth: very superficial",
+    "45–50 minutes",
+    "All skin tones",
+    "Course: about 6 treatments"
+  ],
+  "what": {
+    "text": "Adult acne is different from teenage acne: the spots are deeper, mainly along the jawline and on the chin, and the skin itself is usually drier and more sensitive. [[azelaic acid]] calms inflammation and slows marks, and [[mandelic acid]] exfoliates slowly and works against bacteria. In a ready-made combined product they work together without drying the skin.",
+    "why": "<b>What is known:</b> in a study of women with adult acne, a combined peel based on azelaic acid, every two weeks for 6 treatments, improved the acne and was well tolerated. <b>Note:</b> some of these products stay on the skin for a few hours and are washed off at home, and some also contain a little salicylic acid. Read the instructions."
+  },
+  "suits": [
+    "Recurring spots along the jawline, on the chin and neck, at 25 and over",
+    "Acne that gets worse before a period",
+    "Mature skin that reacts with dryness to ordinary acne treatments",
+    "Marks and redness left after the spots"
+  ],
+  "contra": {
+    "items": [
+      "Severe acne with deep, painful lumps or scars forming: refer to a dermatologist",
+      "If the product contains salicylic acid: allergy to aspirin",
+      "Skin that is tanned right now, or a sunny holiday in the next two weeks",
+      "Active eczema, psoriasis or dermatitis in the area",
+      "Pregnancy and breastfeeding: no peel. Offer a gentle classic facial until breastfeeding has finished",
+      "Isotretinoin tablets for acne in the last six months. They thin the skin a great deal",
+      "An active herpes sore (cold sore on the lip): do not treat until it has fully healed. If the client gets recurring cold sores, suggest she asks a doctor about prevention before a peel around the mouth, because the peel can trigger an outbreak",
+      "Open wounds, sunburn, inflammation or infection in the area (fungal infection, impetigo, warts)",
+      "Waxing in the area in the last week, injections in the last week, or laser, a peel or microdermabrasion in the last two weeks",
+      "Vitamin A creams (retinol or a prescription cream) in the last week, and on darker skin in the last two weeks. They already exfoliate the skin by themselves"
+    ],
+    "why": "<b>Why:</b> a peel helps mild to moderate acne. When the acne is deep, a peel on its own only delays the right treatment. When there are hormonal signs, you treat and at the same time recommend a check with a doctor.",
+    "adapt": [
+      "Acne that appeared suddenly together with excess hair, irregular periods or a change in weight: you can treat, and recommend she has a check with a doctor, because it can be a hormonal sign"
+    ]
+  },
+  "adjust": {
+    "intro": "Mature skin with acne has two problems at once: inflammation and dryness. Decide the group by the [[Fitzpatrick scale]], how dry the skin is, and how many marks are left after spots. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Fitzpatrick IV–VI, dry or sensitive skin, or dark marks after every spot.",
+      "m": "Fitzpatrick I–III, combination skin, spots on the jaw.",
+      "r": "Oily, thick skin with no marks, that has already had a peel with no reaction."
+    },
+    "rows": [
+      [
+        "Home preparation beforehand",
+        "3–4 weeks",
+        "2 weeks",
+        "1–2 weeks"
+      ],
+      [
+        "Patch test",
+        "Always, 48 hours before",
+        "At the first treatment",
+        "At the first treatment"
+      ],
+      [
+        "Stopping retinol beforehand",
+        "14 days",
+        "7 days",
+        "7 days"
+      ],
+      [
+        "First treatment",
+        "One layer, the manufacturer's shortest time",
+        "One layer, the manufacturer's shortest time",
+        "One layer, the manufacturer's shortest time"
+      ],
+      [
+        "If the product stays on the skin",
+        "Washed off early at home, at the manufacturer's shortest time",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Layers later on",
+        "One",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Endpoint",
+        "By the clock",
+        "Time is up or even pink",
+        "Time is up or even pink"
+      ],
+      [
+        "Interval",
+        "3 weeks",
+        "2 weeks",
+        "2 weeks"
+      ],
+      [
+        "Moisture afterwards",
+        "A rich cream twice a day",
+        "Moisturiser twice a day",
+        "A light cream"
+      ]
+    ],
+    "why": "<b>Why moisture even with acne:</b> mature skin loses oils, and dry, irritated skin produces more inflammation. A moisturiser that does not block pores is part of treating acne, not the opposite of it."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the course",
+        "A gentle cleanser, a moisturiser that does not block pores, and SPF 50. No squeezing and no grainy scrubs ([[preparation (priming)]])."
+      ],
+      [
+        "A small diary",
+        "Ask the client to note when the spots appear (before her period, after stress, after a certain food). It helps you time the treatments."
+      ]
+    ],
+    "why": "<b>Why a diary:</b> when the acne is cyclical, the diary helps you book appointments in the weeks when the skin is calmer."
+  },
+  "equipment": [
+    "Professional combined peel product of azelaic acid and mandelic acid, within the limits allowed in cosmetics (according to the manufacturer's instructions)",
+    "Gentle cleanser, a degreasing product, petroleum jelly, eye pads",
+    "Brush, timer, hand fan, cold compresses",
+    "A calming cream that does not block pores, SPF 50",
+    "A sheet of instructions for washing off at home, if the product stays on the skin"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "photo-consent"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and photos",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Ask about her periods, about the pill or any change in it, and about acne medicines. If the product contains salicylic acid, ask about aspirin too. Take a \"before\" photo in the same lighting at every treatment (with the {{form:photo-consent}}).",
+      "check": "The form is complete and signed, nothing on the \"when not to treat\" list applies, and the \"before\" photo has been taken. You know about her periods, the pill and acne medicines.",
+      "stop": "Severe acne with deep, painful lumps or scars forming: do not treat and refer to a dermatologist."
+    },
+    {
+      "title": "Cleansing and degreasing",
+      "text": "Cleanse twice gently, degrease and pat dry. Do not rub the spots.",
+      "check": "The skin is clean and dry, and the spots were not rubbed."
+    },
+    {
+      "title": "Protecting sensitive areas",
+      "text": "Petroleum jelly on the sides of the nose, the corners of the mouth, the inner corners of the eyes and the lip line. Damp pads over the eyes. A dot of petroleum jelly on any open or scratched spot too.",
+      "illustration": "face-protect.svg",
+      "check": "Petroleum jelly on the sensitive areas and on any open spot, and pads over the eyes."
+    },
+    {
+      "title": "Application",
+      "text": "A thin layer: forehead, nose and chin, cheeks, then the jawline and upper neck, where most of the spots are. Timer from the first stroke.",
+      "illustration": "face-order.svg",
+      "check": "A thin layer, in order, down to the jawline and upper neck. The timer is running."
+    },
+    {
+      "title": "Monitoring",
+      "text": "Ask and look. The expected sensation: gentle tingling and warmth.",
+      "illustration": "endpoint-scale.html",
+      "why": "<b>Rule:</b> stinging at 7 or above or white spots: remove and rinse at once.",
+      "check": "Only gentle tingling and warmth.",
+      "stop": "Stinging at 7 or above, white spots, or (with a product containing salicylic acid) ringing in the ears, nausea or dizziness: remove and rinse at once."
+    },
+    {
+      "title": "Removal or leaving on",
+      "text": "If the product is rinsed off: remove according to the manufacturer with cool water. If it stays on the skin: write down for the client the time to wash it off and how.",
+      "why": "<b>Why in writing:</b> a product left on too long works too much.",
+      "check": "The product has been removed, or the time to wash it off is written down for the client."
+    },
+    {
+      "title": "Calming and protection",
+      "text": "A calming cream that does not block pores and SPF 50. No extractions today.",
+      "check": "A calming cream that does not block pores and SPF 50, and no extractions today."
+    }
+  ],
+  "after": {
+    "items": [
+      "Wash off the product at the time written down, if it stays on the skin",
+      "48 hours: no sauna, strenuous exercise or hot water",
+      "No pressing and no squeezing, even if a new spot appears",
+      "No acids or retinol for 5–7 days. SPF 50 every morning"
+    ],
+    "why": "<b>What to expect:</b> slight dryness and gentle peeling for 2–3 days. The change is gradual and differs from client to client. Compare photos in the middle of the course and at the end."
+  },
+  "doctor": "Acne that gets worse or turns into deep lumps, hormonal signs (excess hair, irregular periods), blisters, a rash, or redness that has not settled within 48 hours. Record it, photograph it and refer to a doctor.",
+  "series": {
+    "cards": [
+      [
+        "About 6 treatments",
+        "One every two weeks, preferably in the week before the expected breakout"
+      ],
+      [
+        "Progress check",
+        "After 3 treatments compare photos. No improvement: recommend a check with a dermatologist"
+      ]
+    ],
+    "why": "<b>Records you must keep:</b> product, time, whether it stayed on the skin and for how many hours, number of spots, and when her last period was."
+  },
+  "tip": "UK prerequisites: England plans to bring superficial chemical peels into its licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises. The scheme is not in force yet and has no start date, and a minimum client age of 18 has been proposed. Scotland, Wales and Northern Ireland have separate rules. Check the current position before you offer this peel. UK note: if the product contains salicylic acid (BHA), it should be a cosmetic with no more than 2% salicylic acid in a face product, and its UK safety report should cover professional use. A 20–30% BHA peel is not a compliant cosmetic. If in doubt, choose a product without BHA. With an adult client with acne, match the appointments to her diary. A treatment in the week before her usual breakout calms the skin before the inflammation starts.",
+  "glossary": [
+    [
+      "azelaic acid",
+      "An acid that comes from grains. It calms redness, works against acne bacteria and slows pigment production. Very gentle."
+    ],
+    [
+      "mandelic acid",
+      "An AHA with a large molecule, originally from bitter almonds. It penetrates slowly and evenly, irritates less and works against acne bacteria."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "preparation (priming)",
+      "A home routine for a few weeks before the treatment that gets the skin ready for acid and lowers the risk of pigmentation marks."
+    ],
+    [
+      "SPF 50",
+      "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
+    ],
+    [
+      "isotretinoin (Roaccutane)",
+      "A strong acne medicine taken as tablets. It thins the skin, so no peels for six months after it."
+    ],
+    [
+      "patch test",
+      "Applying a little of the product to a small spot, usually near the jawline or behind the ear, and checking after 24–48 hours that there is no redness, itching or swelling."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Azelaic blend vs pyruvic peel RCT in adult acne (PMC7387545)",
+      "url": "https://europepmc.org/article/PMC/PMC7387545"
+    },
+    {
+      "title": "Castillo & Keri 2018, Chemical peels in the treatment of acne (PMC6053170)",
+      "url": "https://europepmc.org/article/PMC/PMC6053170"
+    },
+    {
+      "title": "Indian Pigmentary Expert Group, melasma consensus (PMC5724304)",
+      "url": "https://europepmc.org/article/PMC/PMC5724304"
+    },
+    {
+      "title": "IADVL, Standard guidelines of care for chemical peels",
+      "url": "https://ijdvl.com/standard-guidelines-of-care-for-chemical-peels/"
+    },
+    {
+      "title": "Dermalogica, Pro Power Peel training manual (contraindications, patch test, layers on neck and chest)",
+      "url": "https://education.dermalogica.co.uk/Content/docs/uk_pProPowerPeelTrainingManualp-07-01-2019.pdf"
+    }
+  ],
+  "purpose": "To calm adult acne on the jaw and chin with a gentle product that does not dry out mature skin.",
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45–50 minutes"
+    ],
+    [
+      "Depth",
+      "Very superficial"
+    ],
+    [
+      "Skin types",
+      "All skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No peel"
+    ],
+    [
+      "Frequency",
+      "Every two weeks, about 6 treatments"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Forgetting the jawline and neck",
+      "That is where most of the spots are in adult acne. Apply down to the upper neck."
+    ],
+    [
+      "Ignoring hormonal signs",
+      "Ask about her periods and the pill, and recommend a check when there are signs."
+    ],
+    [
+      "Doing extractions on the same day",
+      "No extractions today."
+    ],
+    [
+      "Carrying on without checking progress",
+      "After 3 treatments compare photos. No improvement: recommend a dermatologist."
+    ],
+    [
+      "Not writing down when to wash it off",
+      "Write down for the client the time to wash it off and how."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I will ask a little about your periods and the pill, because with adult acne that is part of the picture.\""
+    ],
+    [
+      "During",
+      "\"Gentle tingling and warmth are normal. If it gets stronger, tell me.\""
+    ],
+    [
+      "After",
+      "\"Do not press, even if a new spot appears. Slight dryness for a few days, moisturiser and SPF 50.\""
+    ]
+  ]
+}

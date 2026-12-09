@@ -1,0 +1,343 @@
+{
+  "id": "06-09-bha-congestion",
+  "chapter": 6,
+  "chapterTitle": "Chemical peels",
+  "number": "6.9",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Professional BHA blend for congestion and pores",
+  "subtitle": "A professional BHA product for blackheads and blocked pores: an acid that gets into the oil and clears the pore from the inside. No neutralising, rinse off.",
+  "tags": [
+    "Depth: very superficial",
+    "40–50 minutes",
+    "All skin tones",
+    "Course: 3–6 treatments"
+  ],
+  "what": {
+    "text": "[[salicylic acid]] is the [[BHA]]: unlike the fruit acids, it dissolves in oil. So it gets into the pore, dissolves the plug of oil and dead cells ([[comedones]]), and calms inflammation.",
+    "why": "<b>Why this is different from an AHA:</b> fruit acids work on the skin surface. A BHA also works inside the pore, so it is the choice for oily, congested skin. In beauty therapy you use only a ready-made professional product, within the permitted concentration limits, and not the high concentrations that doctors use."
+  },
+  "suits": [
+    "Blackheads and whiteheads, mainly on the nose, chin and forehead",
+    "Oily skin with visible pores",
+    "Mild acne with closed spots",
+    "All skin tones, including darker skin"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no peel. Offer a gentle classic facial until breastfeeding has finished",
+      "Allergy to aspirin or to salicylates: this is the same chemical family as salicylic acid",
+      "Taking aspirin or medicines from the salicylate family regularly",
+      "Under 18 without a parent's consent. In England a minimum age of 18 has been proposed for licensed procedures, so check the current position",
+      "Isotretinoin tablets for acne in the last six months. They thin the skin a great deal",
+      "An active herpes sore (cold sore on the lip): do not treat until it has fully healed. If the client gets recurring herpes, recommend she asks a doctor about prevention before a peel around the mouth, because the peel can trigger it",
+      "Open wounds, sunburn, inflammation or infection in the area (fungal infection, impetigo, warts)",
+      "Active eczema, psoriasis or dermatitis in the area",
+      "Waxing in the area in the last week, injections in the last week, or laser, a peel or microdermabrasion in the last two weeks",
+      "Vitamin A creams (retinol or a prescription cream) in the last week, and on darker skin in the last two weeks. They already exfoliate the skin by themselves",
+      "Severe acne with deep, painful lumps: this is beyond beauty therapy, refer to a dermatologist"
+    ],
+    "why": "<b>Why:</b> a little salicylic acid is absorbed into the body. For someone sensitive to aspirin or who is pregnant, even a small amount can do harm."
+  },
+  "adjust": {
+    "intro": "A BHA suits every skin tone, but it still causes mild inflammation. Decide the group by the [[Fitzpatrick scale]], how oily the skin is and how thick it is. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Fitzpatrick IV–VI, skin that tends to mark after spots, or combination skin with dry cheeks.",
+      "m": "Oily to combination skin, Fitzpatrick I–III.",
+      "r": "Very oily, thick skin that has already had a BHA peel with no unusual dryness."
+    },
+    "rows": [
+      [
+        "Home preparation beforehand",
+        "2–3 weeks",
+        "1–2 weeks",
+        "One week"
+      ],
+      [
+        "Patch test",
+        "Always, 48 hours before",
+        "At the first treatment",
+        "At the first treatment"
+      ],
+      [
+        "Stopping retinol beforehand",
+        "14 days",
+        "7 days",
+        "7 days"
+      ],
+      [
+        "First treatment",
+        "One layer, the manufacturer's shortest time",
+        "One layer, the manufacturer's shortest time",
+        "One layer, the manufacturer's shortest time"
+      ],
+      [
+        "Number of layers later on",
+        "One",
+        "Up to 2, per the manufacturer",
+        "Up to the manufacturer's maximum number"
+      ],
+      [
+        "Endpoint",
+        "By the clock",
+        "By the clock",
+        "By the clock"
+      ],
+      [
+        "Area",
+        "Congested areas only",
+        "The whole face",
+        "The whole face"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "3 weeks",
+        "Two to three weeks"
+      ],
+      [
+        "Moisture afterwards",
+        "A rich cream twice a day, for a week",
+        "A moisturiser twice a day",
+        "A light moisturiser"
+      ]
+    ],
+    "why": "<b>Why by the clock and not by the colour:</b> with a BHA a white layer sometimes appears, which is only [[acid crystals]] and not damage. It is confusing, so the manufacturer's time decides. Dryness after a BHA is common, so on drier skin you add more moisture."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the treatment",
+        "SPF 50 every morning and gentle cleansing. No grainy scrubs in the last week."
+      ],
+      [
+        "24–48 hours before",
+        "A [[patch test]] behind the ear or near the jawline, at the first treatment."
+      ]
+    ],
+    "why": "<b>Why a test:</b> the client does not always know she is allergic to salicylates. A test on a small spot reveals it before the acid is on the whole face."
+  },
+  "equipment": [
+    "Ready-to-use professional [[BHA]] product, within the concentration limits permitted in cosmetics (according to the manufacturer's instructions). In GB cosmetics law salicylic acid in face products is capped at 2%: use only a product whose UK safety report covers professional use, or choose a non-BHA acid",
+    "Cleanser, a degreasing product, petroleum jelly, eye pads",
+    "Brush or gauze, timer, hand fan",
+    "Gentle cleanser for rinsing off the crystals, cold compresses",
+    "Light moisturiser, SPF 50, record form"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "photo-consent"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, health questionnaire and photos",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Ask directly: \"Are you sensitive to aspirin?\" and \"Are you pregnant or breastfeeding?\". A yes to either: do not do this peel. Take a \"before\" photo in the same lighting at every treatment (with the {{form:photo-consent}}).",
+      "check": "The form is complete and signed, nothing on the \"when not to treat\" list applies, and the \"before\" photo has been taken. She is not sensitive to aspirin and is not pregnant or breastfeeding.",
+      "stop": "Sensitive to aspirin, pregnant or breastfeeding: do not do this peel."
+    },
+    {
+      "title": "Cleansing and thorough degreasing",
+      "text": "Cleanse twice and degrease well, especially on the nose and chin. Dry completely.",
+      "why": "<b>Why thorough:</b> a BHA dissolves in oil. A layer of oil on the skin surface \"drinks\" it before it reaches the pore.",
+      "check": "The oil has been removed well, especially on the nose and chin, and the skin is dry."
+    },
+    {
+      "title": "Sun protection",
+      "text": "Petroleum jelly on the sides of the nose, the corners of the mouth and the lip line, damp pads over the eyes.",
+      "illustration": "face-protect.svg",
+      "check": "Petroleum jelly on the sides of the nose, the corners of the mouth and the lip line, and pads over the eyes."
+    },
+    {
+      "title": "Application",
+      "text": "A thin layer: forehead, nose and chin, then the cheeks. Timer from the first stroke. Hand fan ready.",
+      "illustration": "face-order.svg",
+      "check": "A thin layer, in order. The timer is running and the hand fan is ready."
+    },
+    {
+      "title": "Monitoring by the clock",
+      "text": "In the first one to three minutes the stinging gets stronger, and then the skin feels slightly \"numb\". This is normal. Sometimes a thin white layer appears: these are the acid crystals, not a sign to stop and not a sign of success.",
+      "illustration": "endpoint-scale.html",
+      "why": "<b>Rule:</b> stop at the manufacturer's time. Stinging of 7 or above, a white spot that does not wipe away with a gentle touch of damp gauze, or burning: rinse at once. If the client reports ringing in the ears, nausea, dizziness or fast breathing ([[salicylism]]): stop, rinse at once and get medical help.",
+      "check": "The stinging, white spots that do not wipe away, and how the client feels.",
+      "stop": "Stinging of 7 or above, burning, ringing in the ears, nausea, dizziness or fast breathing: stop and rinse at once. With symptoms in the body, get medical help."
+    },
+    {
+      "title": "Rinsing",
+      "text": "A BHA does not need a neutralising solution. Rinse with cool water and a gentle cleanser until all the crystals have come off and the stinging has gone.",
+      "check": "All the crystals have come off and the stinging has gone."
+    },
+    {
+      "title": "Moisture and protection",
+      "text": "Cold compress, light moisturiser and SPF 50. No extractions on the same day.",
+      "why": "<b>Why no extractions:</b> the skin is irritated after a peel, and extraction on top of that increases the risk of a dark mark ([[PIH]]). Do extractions at a different treatment.",
+      "check": "Light moisturiser and SPF 50, and no extractions today."
+    }
+  ],
+  "after": {
+    "items": [
+      "Dryness and fine peeling are common: moisturiser twice a day",
+      "48 hours: only a gentle cleanser and a simple cream, no sauna or strenuous exercise",
+      "No acids, retinol or home exfoliation for 5–7 days",
+      "SPF 50 every morning. Do not peel, and do not squeeze spots"
+    ],
+    "why": "<b>What to expect:</b> in the first few days the skin is dry and peels a little, and sometimes \"brings out\" a few spots. This passes. The change is gradual and differs from client to client. Compare photos in the middle of the course and at the end."
+  },
+  "doctor": "Ringing in the ears, nausea or dizziness (get medical help at once), a rash or swelling, blisters, crusting, or redness that does not pass within 48 hours. Record it, photograph it and refer.",
+  "series": {
+    "cards": [
+      [
+        "3–6 treatments",
+        "One every 2–4 weeks, according to the column"
+      ],
+      [
+        "Step up slowly",
+        "Another layer or more time, one at a time, and never beyond the manufacturer's instructions"
+      ]
+    ],
+    "why": "<b>Records you must keep:</b> product name, number of layers, time, whether crystals appeared, and dryness in the days after."
+  },
+  "tip": "UK prerequisites: England plans to bring superficial chemical peels into its licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises. The scheme is not in force yet and has no start date, and a minimum client age of 18 has been proposed. Scotland, Wales and Northern Ireland have separate rules. Check the current position before you offer this peel. The white that appears with a BHA alarms new therapists. Wipe gently with damp gauze: if it comes off, it is crystals. If the skin under it is white, the skin has been damaged, and you rinse at once.",
+  "glossary": [
+    [
+      "salicylic acid",
+      "The BHA. It dissolves in oil and gets into the pores. In beauty therapy only in a professional product within the permitted limits. Not to be used in pregnancy or with an aspirin allergy."
+    ],
+    [
+      "BHA (salicylic acid)",
+      "An acid that dissolves in oil, so it gets into the pores and clears them from the inside. It also calms inflammation. Not to be used in pregnancy."
+    ],
+    [
+      "comedones",
+      "Blocked pores: blackheads (open) or whiteheads (closed)."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "acid crystals (pseudo-frost)",
+      "A thin white layer that stays on the skin during a salicylic peel as the acid dries. It is not damage to the skin, and you do not use it to decide when to stop."
+    ],
+    [
+      "patch test",
+      "Applying a little product to a small spot, usually near the jawline or behind the ear, and checking after 24–48 hours that there is no redness, itching or swelling."
+    ],
+    [
+      "salicylism",
+      "A reaction of the body to salicylic acid absorbed from too large an area: ringing in the ears, nausea, dizziness, fast breathing. Stop, rinse and get medical help."
+    ],
+    [
+      "PIH",
+      "A dark mark left after inflammation or irritation of the skin, for example after a spot or a peel that was too strong. Most common on darker skin."
+    ],
+    [
+      "SPF50",
+      "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
+    ],
+    [
+      "isotretinoin (Roaccutane)",
+      "A strong acne medicine taken as tablets. It thins the skin, so no peels for six months after it."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Arif 2015, Salicylic acid as a peeling agent (PMC4554394)",
+      "url": "https://europepmc.org/article/PMC/PMC4554394"
+    },
+    {
+      "title": "Castillo & Keri 2018, Chemical peels in the treatment of acne (PMC6053170)",
+      "url": "https://europepmc.org/article/PMC/PMC6053170"
+    },
+    {
+      "title": "Stiftung Warentest, Peelings: too much acid irritates the skin",
+      "url": "https://www.test.de/Peelings-Zu-viel-Saeure-kann-die-Haut-reizen-5917226-0/"
+    },
+    {
+      "title": "Trivedi et al. 2017, Dermatologic treatments in pregnancy and lactation (PMC5418954)",
+      "url": "https://europepmc.org/article/PMC/PMC5418954"
+    },
+    {
+      "title": "2022 review: dermatologic procedures in pregnancy (PMC9364454)",
+      "url": "https://europepmc.org/article/PMC/PMC9364454"
+    },
+    {
+      "title": "IADVL, Standard guidelines of care for chemical peels",
+      "url": "https://ijdvl.com/standard-guidelines-of-care-for-chemical-peels/"
+    },
+    {
+      "title": "Rev Med Liège, superficial peels: contraindications and tests",
+      "url": "https://orbi.uliege.be/bitstream/2268/9373/1/COMMENT..JEUNESSE.pdf"
+    },
+    {
+      "title": "Dermalogica, Pro Power Peel training manual (contraindications, patch test, layers on neck and chest)",
+      "url": "https://education.dermalogica.co.uk/Content/docs/uk_pProPowerPeelTrainingManualp-07-01-2019.pdf"
+    }
+  ],
+  "purpose": "To clear blocked pores and blackheads from the inside, with an acid that gets into the oil.",
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "40–50 minutes"
+    ],
+    [
+      "Depth",
+      "Very superficial"
+    ],
+    [
+      "Skin types",
+      "All skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No peel"
+    ],
+    [
+      "Frequency",
+      "Every 2–4 weeks, 3–6 treatments"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Not asking about aspirin sensitivity",
+      "Ask directly. A yes: do not do this peel."
+    ],
+    [
+      "Thinking the white layer is the end of the treatment",
+      "These are acid crystals. Stop by the manufacturer's time, not by them."
+    ],
+    [
+      "Leaving oil on the nose and chin",
+      "Degrease thoroughly, because the oil \"drinks\" the acid."
+    ],
+    [
+      "Doing extractions on the same day",
+      "Do extractions at a different treatment, so as not to leave a mark."
+    ],
+    [
+      "Ignoring nausea or dizziness",
+      "Stop, rinse at once and get medical help."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Are you sensitive to aspirin? And are you pregnant or breastfeeding? I have to ask before this peel.\""
+    ],
+    [
+      "During",
+      "\"At first the stinging gets stronger and then the skin feels a bit numb, and that is normal. If you feel sick or have ringing in your ears, tell me straight away.\""
+    ],
+    [
+      "After",
+      "\"Dryness and fine peeling over the next few days are normal, and sometimes a few spots come out. Do not squeeze, use moisturiser and SPF 50.\""
+    ]
+  ]
+}

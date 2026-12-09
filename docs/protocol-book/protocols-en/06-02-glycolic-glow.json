@@ -1,0 +1,371 @@
+{
+  "id": "06-02-glycolic-glow",
+  "chapter": 6,
+  "chapterTitle": "Chemical peels",
+  "number": "6.2",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Glycolic peel for radiance (up to 30%)",
+  "subtitle": "The fastest of the fruit acids, for dull, rough skin. Work by the clock, neutralise on time, and never go above 30%.",
+  "tags": [
+    "Depth: very superficial",
+    "40–50 minutes",
+    "Fair to medium skin",
+    "Course: 4–6 treatments"
+  ],
+  "what": {
+    "text": "[[glycolic acid]] is derived from sugar cane, and its molecule is the smallest in the family of [[alpha hydroxy acids (AHA)]], the fruit acids. So it penetrates quickly and works strongly: it dissolves dead cells, smooths the skin surface and brings back its glow.",
+    "why": "<b>In practice:</b> the speed is both the advantage and the danger. Glycolic acid does not \"wait\" for you. It keeps working until you neutralise it, so here the clock and the neutralising solution are part of the treatment, not an extra. In a professional cosmetic product it is up to 30%, with a [[pH]] of 3.0 or above."
+  },
+  "suits": [
+    "Dull, grey skin with no glow",
+    "Skin that feels rough to the touch",
+    "Oily skin with visible pores and [[comedones]] (blackheads)",
+    "First fine lines",
+    "A client who has already had a lactic or mandelic peel with no unusual reaction"
+  ],
+  "contra": {
+    "items": [
+      "[[rosacea]] or broken capillaries on the cheeks: glycolic acid makes redness worse. Do not use glycolic acid, and move to a PHA peel (protocol 6.32)",
+      "Flaking and redness around the nose and eyebrows (seborrhoeic dermatitis): the skin there peels too much",
+      "Isotretinoin tablets for acne in the last six months. They thin the skin a great deal",
+      "An active herpes sore (cold sore on the lip): do not treat until it has fully healed. If the client gets recurring herpes, recommend she asks a doctor about prevention before a peel around the mouth, because the peel can trigger it",
+      "Open wounds, sunburn, inflammation or infection in the area (fungal infection, impetigo, warts)",
+      "Active eczema, psoriasis or dermatitis in the area",
+      "Waxing in the area in the last week, injections in the last week, or laser, a peel or microdermabrasion in the last two weeks",
+      "Vitamin A creams (retinol or a prescription cream) in the last week, and on darker skin in the last two weeks. They already exfoliate the skin by themselves",
+      "Skin that is tanned right now, or a sunny holiday in the next two weeks",
+      "Pregnancy and breastfeeding: no peel. Offer a gentle classic facial until breastfeeding has finished"
+    ],
+    "why": "<b>Why:</b> glycolic acid penetrates quickly. In skin that is already irritated, inflamed or thin, it gets too deep before you have had time to see, and that is the risk of a burn and a mark.",
+    "adapt": [
+      "Medicines that increase sensitivity to the sun (some antibiotics for acne, for example): ask what she is taking, work in the stricter column and be strict about SPF 50"
+    ]
+  },
+  "adjust": {
+    "intro": "With glycolic acid the difference between the columns is especially large, because the acid is fast. Decide the group by the [[Fitzpatrick scale]], the thickness of the skin and what came up in the consultation. When in doubt, work in the stricter column, or choose a slower acid.",
+    "who": {
+      "s": "Fitzpatrick IV–VI, thin or sensitive skin, a tendency to marks. Here it is worth considering mandelic acid first.",
+      "m": "Fair to medium skin (Fitzpatrick I–III), normal or combination, with no sensitivity.",
+      "r": "Thick, oily, rough skin (Fitzpatrick I–III) that has already had 2 glycolic peels with no unusual reaction."
+    },
+    "rows": [
+      [
+        "Home preparation beforehand",
+        "4 weeks",
+        "2–3 weeks",
+        "2 weeks"
+      ],
+      [
+        "Patch test",
+        "Always, 48 hours before",
+        "At the first treatment",
+        "With every new product"
+      ],
+      [
+        "Stopping retinol beforehand",
+        "14 days",
+        "7 days",
+        "7 days"
+      ],
+      [
+        "First treatment",
+        "The manufacturer's lowest concentration and shortest time",
+        "The manufacturer's lowest concentration and shortest time",
+        "The manufacturer's lowest concentration and shortest time"
+      ],
+      [
+        "Maximum time later on",
+        "The short end of the manufacturer's range",
+        "The middle of the manufacturer's range",
+        "The upper end of the manufacturer's range"
+      ],
+      [
+        "Number of layers",
+        "One",
+        "One",
+        "1–2, per the manufacturer"
+      ],
+      [
+        "Endpoint",
+        "By the clock only",
+        "Time is up or even pink, whichever comes first",
+        "Time is up or even pink, whichever comes first"
+      ],
+      [
+        "Interval between treatments",
+        "3 weeks",
+        "2 weeks",
+        "2 weeks"
+      ],
+      [
+        "Season",
+        "Autumn and winter only",
+        "Autumn and winter preferred",
+        "All year, with strict sun protection"
+      ],
+      [
+        "No heat or exercise afterwards",
+        "72 hours",
+        "48 hours",
+        "48 hours"
+      ]
+    ],
+    "why": "<b>Why by the clock on darker skin:</b> on darker skin you can hardly see pink, and by the time you see it the acid is already deep. So there the time decides, not the colour. In the less strict column, extend the time only after two good treatments, and never beyond the manufacturer's instructions."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the treatment",
+        "SPF 50 every morning and a home product with a low concentration of fruit acid ([[preparation (priming)]]). No grainy scrubs and no waxing in the last week."
+      ],
+      [
+        "On the morning of the treatment",
+        "Prepare and open the neutralising solution before you open the acid. It stands next to the couch, with damp gauze."
+      ]
+    ],
+    "why": "<b>Why the neutraliser is ready in advance:</b> if a white spot appears, you have seconds, not minutes. There is no time to look for a bottle in a drawer."
+  },
+  "equipment": [
+    "Ready-to-use professional glycolic product, up to 30% (according to the manufacturer's instructions)",
+    "The manufacturer's neutralising solution, open and ready next to the couch",
+    "Cleanser, a degreasing product, gauze, petroleum jelly, eye pads",
+    "Application brush, glass dish, timer, hand fan",
+    "Cold compresses, calming cream, SPF 50, record form"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "photo-consent"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, health questionnaire and photos",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Ask directly about recurring redness on the cheeks and flaking around the nose. If there is any, no glycolic acid today. Take a \"before\" photo in the same lighting at every treatment (with the {{form:photo-consent}}).",
+      "check": "The form is complete and signed, nothing on the \"when not to treat\" list applies, and the \"before\" photo has been taken. No recurring redness on the cheeks and no flaking around the nose.",
+      "stop": "Rosacea, broken capillaries or flaking around the nose: no glycolic acid today."
+    },
+    {
+      "title": "Cleansing and degreasing",
+      "text": "Cleanse twice, degrease and dry completely. Check there is no scratch or open spot.",
+      "why": "<b>Why check:</b> glycolic acid gets in through every small crack and burns there. Put a dot of petroleum jelly on a scratch, or skip the area.",
+      "check": "The skin is clean, completely dry, and has no scratch or open spot.",
+      "stop": "There is a scratch: cover it with petroleum jelly or skip the area."
+    },
+    {
+      "title": "Protecting sensitive areas",
+      "text": "A thin layer of petroleum jelly on the sides of the nose, the corners of the mouth, the inner corners of the eyes and the lip line. Damp pads over the closed eyes.",
+      "illustration": "face-protect.svg",
+      "check": "A thin layer of petroleum jelly on the sides of the nose, the corners of the mouth, the corners of the eyes and the lip line, and pads over the eyes."
+    },
+    {
+      "title": "Quick, even application",
+      "text": "Pour into the dish, not over the face. Apply a thin, quick layer with the brush: forehead, nose and chin, then the cheeks. Start the timer at the first stroke, not the last.",
+      "illustration": "face-order.svg",
+      "why": "<b>Why quickly:</b> if the application takes a minute, the forehead has already been working for a minute before the cheek starts. When you apply quickly, all areas get almost the same time.",
+      "check": "A thin, quick layer, in order. The timer runs from the first stroke."
+    },
+    {
+      "title": "Close monitoring against the clock",
+      "text": "At the first treatment, the manufacturer's short time, according to the column. Watch the skin all the time and ask \"how much does it sting, from 0 to 10?\". A hand fan helps.",
+      "illustration": "endpoint-scale.html",
+      "why": "<b>Rule:</b> a white or grey spot ([[epidermolysis]]) or stinging of 7 or above: neutralise the whole face at once, even if the time is not up.",
+      "check": "The colour of the skin, white or grey spots, and the stinging score.",
+      "stop": "A white or grey spot, or stinging of 7 or above: neutralise the whole face at once, even if the time is not up."
+    },
+    {
+      "title": "Neutralising",
+      "text": "Apply the neutralising solution to the whole face according to the manufacturer's instructions. There may be slight foaming, which is a sign the acid is being neutralised. Continue until the foam and the stinging have gone, and rinse with cool water.",
+      "why": "<b>Why it is essential:</b> without [[neutralising]], glycolic acid keeps working even after the client has left.",
+      "check": "The foam and the stinging have gone completely.",
+      "stop": "A grey or white area remains after neutralising: record it, photograph it and refer to a dermatologist."
+    },
+    {
+      "title": "Calming and protection",
+      "text": "Cold compress, a calming cream with no active ingredients, and SPF 50. The client does not leave without protection.",
+      "check": "The skin is calm and SPF 50 is on before she leaves."
+    }
+  ],
+  "after": {
+    "items": [
+      "48 hours: no sauna, strenuous exercise, very hot water or swimming pool",
+      "No retinol, acids, home exfoliation or waxing until the peeling has finished, and for at least 5–7 days",
+      "Two to three weeks: avoid the sun, SPF 50 every two hours outdoors, and a hat",
+      "Do not peel. Light make-up is fine after a few hours"
+    ],
+    "why": "<b>What to expect:</b> pinkness that passes within a few hours, and a tight feeling on the first day. Fine peeling on days 2–4, or none at all. The skin usually feels smoother in the days after."
+  },
+  "doctor": "A grey or white area that remains after neutralising, blisters, crusting, redness that lasts more than 3–5 days, or a dark mark that keeps getting stronger. Record it, photograph it and refer to a dermatologist.",
+  "series": {
+    "cards": [
+      [
+        "4–6 treatments",
+        "One every two weeks, then maintenance every 2–3 months"
+      ],
+      [
+        "Step up slowly",
+        "Extend the time first, and only then raise the concentration. Change only one thing at each treatment"
+      ]
+    ],
+    "why": "<b>Records you must keep at every treatment:</b> product name, percentage, pH if stated, exact time in seconds, when it was neutralised and why, and how the skin reacted."
+  },
+  "tip": "UK prerequisites: England plans to bring superficial chemical peels into its licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises. The scheme is not in force yet and has no start date, and a minimum client age of 18 has been proposed. Scotland, Wales and Northern Ireland have separate rules. Check the current position before you offer this peel. With glycolic acid, your hand should be on the neutraliser bottle before it is on the brush. The best peel is one neutralised half a minute too early, not one second too late.",
+  "glossary": [
+    [
+      "glycolic acid",
+      "The AHA with the smallest molecule. It penetrates quickly and works strongly, so it needs a fixed time and neutralising."
+    ],
+    [
+      "AHA (alpha hydroxy acids)",
+      "A group of acids that exfoliate the skin surface, such as glycolic, lactic and mandelic. They dissolve in water."
+    ],
+    [
+      "pH (acidity level)",
+      "A number that shows how acidic a product is. The lower the number, the stronger the acid. For a professional AHA product a pH of 3.0 or above is standard."
+    ],
+    [
+      "comedones",
+      "Blocked pores: blackheads (open) or whiteheads (closed)."
+    ],
+    [
+      "rosacea",
+      "A chronic skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. Very sensitive to heat, acids and rubbing. The diagnosis is a doctor's."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "preparation (priming)",
+      "A home routine for a few weeks before the treatment that gets the skin ready for acid and lowers the risk of pigmentation marks."
+    ],
+    [
+      "epidermolysis",
+      "White or grey spots that appear when the acid has started to damage the layer of living cells. A sign to stop, neutralise and rinse at once."
+    ],
+    [
+      "neutralising",
+      "Stopping the acid working with an alkaline solution or with water, according to the manufacturer's instructions."
+    ],
+    [
+      "SPF50",
+      "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
+    ],
+    [
+      "isotretinoin (Roaccutane)",
+      "A strong acne medicine taken as tablets. It thins the skin, so no peels for six months after it."
+    ],
+    [
+      "PIH",
+      "A dark mark left after inflammation or irritation of the skin, for example after a spot or a peel that was too strong. Most common on darker skin."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Sharad 2013, Glycolic acid peel therapy (PMC3875240)",
+      "url": "https://europepmc.org/article/PMC/PMC3875240"
+    },
+    {
+      "title": "IADVL, Standard guidelines of care for chemical peels",
+      "url": "https://ijdvl.com/standard-guidelines-of-care-for-chemical-peels/"
+    },
+    {
+      "title": "EU SCCNFP opinion on alpha-hydroxy acids (salon products up to 30%, pH 3.0)",
+      "url": "https://ec.europa.eu/health/archive/ph_risk/committees/sccp/documents/out121_en.pdf"
+    },
+    {
+      "title": "US FDA, Alpha hydroxy acids in cosmetics",
+      "url": "https://www.fda.gov/cosmetics/cosmetic-ingredients/alpha-hydroxy-acids"
+    },
+    {
+      "title": "PTA heute 2021, How chemical peels work (rosacea and couperose caution)",
+      "url": "https://www.ptaheute.de/aktuelles/2021/11/04/wie-chemische-peelings-funktionieren"
+    },
+    {
+      "title": "Rev Med Liège, superficial peels: contraindications and tests",
+      "url": "https://orbi.uliege.be/bitstream/2268/9373/1/COMMENT..JEUNESSE.pdf"
+    },
+    {
+      "title": "Khunger, Prevention of complications in chemical peeling (PMC3047741)",
+      "url": "https://europepmc.org/article/PMC/PMC3047741"
+    },
+    {
+      "title": "Stiftung Warentest, Peelings: too much acid irritates the skin",
+      "url": "https://www.test.de/Peelings-Zu-viel-Saeure-kann-die-Haut-reizen-5917226-0/"
+    },
+    {
+      "title": "Dermalogica, How to take care of your skin after a peel",
+      "url": "https://pro.dermalogica.com/wp-content/uploads/2021/02/how-to-take-care-of-your-skin-after-a-peel.pdf"
+    },
+    {
+      "title": "Dermalogica, Pro Power Peel training manual (contraindications, patch test, layers on neck and chest)",
+      "url": "https://education.dermalogica.co.uk/Content/docs/uk_pProPowerPeelTrainingManualp-07-01-2019.pdf"
+    }
+  ],
+  "purpose": "To bring smoothness and glow back to dull, rough skin, with glycolic acid up to 30% and full control of the time.",
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "40–50 minutes"
+    ],
+    [
+      "Depth",
+      "Very superficial"
+    ],
+    [
+      "Skin types",
+      "Fair to medium"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No peel"
+    ],
+    [
+      "Frequency",
+      "Every two weeks, 4–6 treatments"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Starting the timer at the last stroke",
+      "The timer runs from the first stroke, because the forehead started working first."
+    ],
+    [
+      "Using glycolic acid on skin with rosacea or broken capillaries",
+      "Ask about recurring redness. If there is any, move to a PHA peel (protocol 6.32)."
+    ],
+    [
+      "Waiting for the time to end when a white spot appears",
+      "A white spot or stinging of 7 or above: neutralise at once."
+    ],
+    [
+      "Letting her go without full neutralising",
+      "Neutralise until the foam and the stinging have gone, and rinse with cool water."
+    ],
+    [
+      "Raising time and concentration in the same treatment",
+      "Change only one thing at each treatment: time first, and only then concentration."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This acid works fast, so I stand next to you watching the clock the whole time.\""
+    ],
+    [
+      "During",
+      "\"How much does it sting, from 0 to 10? Now I am neutralising, you may feel a little foaming.\""
+    ],
+    [
+      "After",
+      "\"Pinkness for a few hours and slight tightness tomorrow are normal. Do not peel, and SPF 50 every two hours when you are outdoors.\""
+    ]
+  ]
+}

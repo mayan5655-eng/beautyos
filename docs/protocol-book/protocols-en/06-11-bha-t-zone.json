@@ -1,0 +1,323 @@
+{
+  "id": "06-11-bha-t-zone",
+  "chapter": 6,
+  "chapterTitle": "Chemical peels",
+  "number": "6.11",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Targeted BHA for the T-zone",
+  "subtitle": "A peel targeted by a map: BHA only in the centre of the face, where the oil and pores are, and a gentle PHA on the cheeks. Each area gets what it needs.",
+  "tags": [
+    "Depth: very superficial",
+    "45 minutes",
+    "All skin tones",
+    "Course: 4–6 treatments"
+  ],
+  "what": {
+    "text": "In combination skin the [[T-zone]] (forehead, nose and chin) is oily and congested, while the cheeks are normal or dry. So you apply two products: [[BHA]] in the centre, which gets into the oil and clears the pores, and [[PHA]] on the cheeks, which exfoliates very gently and also binds moisture.",
+    "why": "<b>Why not one product:</b> a product strong enough for the nose will dry and irritate the cheeks. A product gentle enough for the cheeks will do nothing on the nose. Two products from the same manufacturer, each in its own area, give an even result."
+  },
+  "suits": [
+    "Combination skin: shiny in the centre, normal or dry at the sides",
+    "Blackheads on the nose and chin, with sensitive cheeks",
+    "Visible pores only in the centre of the face",
+    "A client whose cheeks reacted with dryness to an all-over peel"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no peel. Offer a gentle classic facial until breastfeeding has finished",
+      "Allergy to aspirin or salicylates: this is the same chemical family as salicylic acid",
+      "Isotretinoin tablets for acne in the last six months. They thin the skin a great deal",
+      "An active herpes sore (cold sore on the lip): do not treat until it has fully healed. If the client gets recurring cold sores, suggest she asks a doctor about prevention before a peel around the mouth, because the peel can trigger an outbreak",
+      "Open wounds, sunburn, inflammation or infection in the area (fungal infection, impetigo, warts)",
+      "Active eczema, psoriasis or dermatitis in the area",
+      "Waxing in the area in the last week, injections in the last week, or laser, a peel or microdermabrasion in the last two weeks",
+      "Vitamin A creams (retinol or a prescription cream) in the last week, and on darker skin in the last two weeks. They already exfoliate the skin by themselves",
+      "Skin that is tanned right now, or a sunny holiday in the next two weeks"
+    ],
+    "why": "<b>Why:</b> even when the BHA goes only on the centre, it is still salicylic acid, with the same rules on pregnancy and aspirin allergy."
+  },
+  "adjust": {
+    "intro": "Decide the group by the [[Fitzpatrick scale]] and by the difference between the centre and the sides. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Fitzpatrick IV–VI, sensitive or red cheeks, a tendency to marks.",
+      "m": "Ordinary combination skin, Fitzpatrick I–III.",
+      "r": "A very oily, thick T-zone that has already had BHA with no unusual dryness."
+    },
+    "rows": [
+      [
+        "Home preparation beforehand",
+        "2–3 weeks",
+        "1–2 weeks",
+        "1 week"
+      ],
+      [
+        "Patch test",
+        "For both products, 48 hours before",
+        "For both products, at the first treatment",
+        "For both products, at the first treatment"
+      ],
+      [
+        "Stopping retinol beforehand",
+        "14 days",
+        "7 days",
+        "7 days"
+      ],
+      [
+        "BHA on the T-zone",
+        "One layer, a short time",
+        "One layer, later up to 2 per the manufacturer",
+        "Up to the manufacturer's maximum number"
+      ],
+      [
+        "PHA on the cheeks",
+        "One layer, a short time",
+        "One layer",
+        "One layer"
+      ],
+      [
+        "Transition strip",
+        "Wide, 2 fingers with no BHA",
+        "One finger",
+        "One finger"
+      ],
+      [
+        "Endpoint",
+        "By the clock in each area",
+        "By the clock",
+        "By the clock"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "3 weeks",
+        "2–3 weeks"
+      ]
+    ],
+    "why": "<b>Why a transition strip:</b> at the border between the products it is easy to slip and put BHA on the cheek. A strip that only the PHA reaches prevents a red line exactly at the border."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the treatment",
+        "SPF 50 every morning and a gentle cleanse. At home: a light moisturiser in the centre, a richer one on the cheeks."
+      ],
+      [
+        "On the day of the treatment",
+        "Mark the map for yourself: where the oil ends. Touch the skin with a clean tissue and see where it stays shiny."
+      ]
+    ],
+    "why": "<b>Why a tissue:</b> it shows where the oil really ends, not where it appears to end at a glance."
+  },
+  "equipment": [
+    "Ready-to-use professional [[BHA]] product, within the concentration limits allowed in cosmetics (according to the manufacturer's instructions)",
+    "Ready-to-use professional PHA product (according to the manufacturer's instructions)",
+    "Two separate brushes and two labelled cups",
+    "Cleanser, a degreasing product, petroleum jelly, eye pads, timer",
+    "A light cream for the centre, a richer cream for the cheeks, SPF 50"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "photo-consent"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and photos",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Ask about aspirin and pregnancy. Map the oily areas together. Take a \"before\" photo in the same lighting at every treatment (with the {{form:photo-consent}}).",
+      "check": "The form is complete and signed, nothing on the \"when not to treat\" list applies, and the \"before\" photo has been taken. The map of the oily areas is ready.",
+      "stop": "Sensitive to aspirin, pregnant or breastfeeding: no treatment with this peel."
+    },
+    {
+      "title": "Cleansing and degreasing",
+      "text": "Cleanse twice. Degrease thoroughly on the T-zone and gently on the cheeks. Dry.",
+      "check": "The oil has been removed thoroughly on the T-zone and gently on the cheeks, and the skin is dry."
+    },
+    {
+      "title": "Protection",
+      "text": "Petroleum jelly on the sides of the nose, the corners of the mouth and the lip line. Damp pads over the eyes.",
+      "illustration": "face-protect.svg",
+      "check": "Petroleum jelly on the sides of the nose, the corners of the mouth and the lip line, and pads over the eyes."
+    },
+    {
+      "title": "PHA on the cheeks first",
+      "text": "Apply PHA to the cheeks and the transition strip, with a separate brush and cup.",
+      "why": "<b>Why PHA first:</b> it is gentle, and this way the cheeks do not get a drop of BHA by mistake while you are applying the centre.",
+      "check": "PHA on the cheeks and the transition strip, with a separate brush and cup."
+    },
+    {
+      "title": "Then BHA on the T-zone",
+      "text": "With the second brush: forehead, nose and chin only, up to the transition strip. A timer for each area separately, according to the time for each product.",
+      "illustration": "face-order.svg",
+      "check": "BHA only on the forehead, nose and chin, up to the transition strip. A timer for each area.",
+      "stop": "BHA has touched the cheek: wipe it off at once with damp gauze."
+    },
+    {
+      "title": "Monitoring",
+      "text": "Check both areas. In the centre white [[acid crystals]] may appear, and that is normal. On the cheeks there should be almost no pink.",
+      "illustration": "endpoint-scale.html",
+      "why": "<b>Rule:</b> redness on the cheeks during the treatment means they are reacting more than expected: rinse them at once. If the client reports ringing in the ears, nausea, dizziness or fast breathing ([[salicylism]]): stop, rinse at once and get medical help.",
+      "check": "Crystals in the centre are normal. On the cheeks there should be almost no pink.",
+      "stop": "Stinging at 7 or above, white skin under the crystals, ringing in the ears, nausea, dizziness or fast breathing: stop and rinse at once. With symptoms in the body, get medical help. Redness on the cheeks: rinse the cheeks at once."
+    },
+    {
+      "title": "Rinsing and finishing",
+      "text": "Remove according to the manufacturer, and rinse with cool water and a gentle cleanser until there are no crystals and no stinging. A light cream in the centre, a richer one on the cheeks, and SPF 50.",
+      "check": "No crystals and no stinging, and SPF 50 is on."
+    }
+  ],
+  "after": {
+    "items": [
+      "48 hours: no sauna, strenuous exercise or hot water",
+      "Slight dryness on the nose and chin: a light cream, no picking",
+      "No acids or retinol for 5–7 days",
+      "SPF 50 every morning"
+    ],
+    "why": "<b>What to expect:</b> fine peeling on the T-zone on days 2–4, and calm cheeks with no peeling. If the cheeks peeled, widen the transition strip next time."
+  },
+  "doctor": "Ringing in the ears, nausea or dizziness (at once), blisters, a rash, or redness that has not passed within 48 hours. Record it, photograph it and refer to a dermatologist.",
+  "series": {
+    "cards": [
+      [
+        "4–6 treatments",
+        "One every 2–4 weeks"
+      ],
+      [
+        "An updated map",
+        "At every treatment check the edges of the oily area again. In winter the T-zone shrinks, in summer it grows"
+      ]
+    ],
+    "why": "<b>Records you must keep:</b> a small drawing of the map, which product went on each area, times and layers."
+  },
+  "tip": "UK prerequisites: England plans to bring superficial chemical peels into its licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises. The scheme is not in force yet and has no start date, and a minimum client age of 18 has been proposed. Scotland, Wales and Northern Ireland have separate rules. Check the current position before you offer this peel. UK note: the BHA product should be a cosmetic with no more than 2% salicylic acid in a face product, and its UK safety report should cover professional use. A 20–30% BHA peel is not a compliant cosmetic. If in doubt, use a non-BHA acid on the T-zone. Prepare two cups in different colours and two brushes that never swap. Most mistakes in a targeted peel come from one brush going into the wrong cup.",
+  "glossary": [
+    [
+      "T-zone",
+      "The forehead, nose and chin. This is where there are the most oil glands, so it is oilier than the rest of the face."
+    ],
+    [
+      "BHA (salicylic acid)",
+      "An acid that dissolves in oil, so it gets inside the pores and clears them from within. It also calms inflammation. Not used in pregnancy."
+    ],
+    [
+      "PHA (polyhydroxy acids)",
+      "Acids with a very large molecule, such as gluconolactone. They penetrate slowly, hardly irritate, and also bind moisture and protect against oxidation."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "acid crystals (pseudo-frost)",
+      "A thin white layer left on the skin in a salicylic peel as the acid dries. It is not damage to the skin, and you do not use it to decide when to stop."
+    ],
+    [
+      "salicylism",
+      "A body reaction to salicylic acid absorbed from too large an area: ringing in the ears, nausea, dizziness, fast breathing. Stop, rinse and get medical help."
+    ],
+    [
+      "SPF 50",
+      "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
+    ],
+    [
+      "isotretinoin (Roaccutane)",
+      "A strong acne medicine taken as tablets. It thins the skin, so no peels for six months after it."
+    ],
+    [
+      "patch test",
+      "Applying a little of the product to a small spot, usually near the jawline or behind the ear, and checking after 24–48 hours that there is no redness, itching or swelling."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Arif 2015, Salicylic acid as a peeling agent (PMC4554394)",
+      "url": "https://europepmc.org/article/PMC/PMC4554394"
+    },
+    {
+      "title": "Kornhauser 2010, Hydroxy acids: PHA and bionic acids (PMC3047947)",
+      "url": "https://europepmc.org/article/PMC/PMC3047947"
+    },
+    {
+      "title": "Castillo & Keri 2018, Chemical peels in the treatment of acne (PMC6053170)",
+      "url": "https://europepmc.org/article/PMC/PMC6053170"
+    },
+    {
+      "title": "Stiftung Warentest, Peelings: too much acid irritates the skin",
+      "url": "https://www.test.de/Peelings-Zu-viel-Saeure-kann-die-Haut-reizen-5917226-0/"
+    },
+    {
+      "title": "Dermalogica, Pro Power Peel training manual (contraindications, patch test, layers on neck and chest)",
+      "url": "https://education.dermalogica.co.uk/Content/docs/uk_pProPowerPeelTrainingManualp-07-01-2019.pdf"
+    },
+    {
+      "title": "Image Skincare, Peel protocols (order, gradual time, one layer on the neck)",
+      "url": "https://cdn.shopify.com/s/files/1/0104/2852/files/PEEL-PROTOCOLS-201009.pdf"
+    }
+  ],
+  "purpose": "To treat each area according to what it needs: BHA for the oil and pores in the centre of the face, a gentle PHA on the cheeks.",
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Very superficial"
+    ],
+    [
+      "Skin types",
+      "All skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No peel"
+    ],
+    [
+      "Frequency",
+      "Every 2–4 weeks, 4–6 treatments"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Applying BHA to the whole face",
+      "BHA only on the T-zone. The cheeks get a gentle PHA."
+    ],
+    [
+      "Using the same brush for both products",
+      "A separate brush and cup for each product."
+    ],
+    [
+      "Applying the BHA first",
+      "PHA on the cheeks first, so that no drop of BHA falls on them."
+    ],
+    [
+      "Using the same map in every season",
+      "Check the edges of the oily area at every treatment. In summer the T-zone grows."
+    ],
+    [
+      "Ignoring peeling on the cheeks",
+      "Widen the transition strip next time."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Each area of your face will get something different: an acid for the pores in the centre, and a gentle acid on the cheeks.\""
+    ],
+    [
+      "During",
+      "\"The white layer on your nose and chin is normal. If your cheeks start to sting, tell me.\""
+    ],
+    [
+      "After",
+      "\"Fine peeling on your nose and chin over the next few days is normal. Do not pick, use a light cream, and SPF 50 every morning.\""
+    ]
+  ]
+}

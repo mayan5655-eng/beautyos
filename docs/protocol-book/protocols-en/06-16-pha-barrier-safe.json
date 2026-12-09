@@ -1,0 +1,313 @@
+{
+  "id": "06-16-pha-barrier-safe",
+  "chapter": 6,
+  "chapterTitle": "Chemical peels",
+  "number": "6.16",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Barrier-safe PHA peel",
+  "subtitle": "The gentlest peel in the chapter: PHA acids with a large molecule, which exfoliate with almost no redness and without harming the skin barrier.",
+  "tags": [
+    "Depth: very superficial",
+    "40 minutes",
+    "All skin tones",
+    "Course: 4–6 treatments"
+  ],
+  "what": {
+    "text": "[[PHA]] are the \"next generation\" of fruit acids, such as [[gluconolactone]] and [[bionic acid]]. Their molecule is very large, so they penetrate slowly and stay on the skin surface. They exfoliate like fruit acids, but also bind moisture ([[moisture binder (humectant)]]) and protect the skin from oxidation.",
+    "why": "<b>In practice:</b> a result similar to fruit acids, with far less irritation. This is the option for skin that tolerates no other acid, for a first peel on sensitive skin, and for dry skin. There is no single accepted concentration for them, so you work according to the manufacturer."
+  },
+  "suits": [
+    "Sensitive skin that reddens or burns with other acids",
+    "Dry or [[dehydrated skin]]",
+    "A first peel on sensitive skin",
+    "Skin that reddens easily, and settled [[rosacea]] (see also 6.32)",
+    "A client with an event coming up who cannot afford any peeling"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no peel. Offer a gentle classic facial until breastfeeding has finished",
+      "Isotretinoin tablets for acne in the last six months. They thin the skin a great deal",
+      "An active herpes sore (cold sore on the lip): do not treat until it has fully healed. If the client gets recurring cold sores, suggest she asks a doctor about prevention before a peel around the mouth, because the peel can trigger an outbreak",
+      "Open wounds, sunburn, inflammation or infection in the area (fungal infection, impetigo, warts)",
+      "Active eczema or dermatitis: even PHA will burn. Repair the skin first",
+      "Vitamin A creams (retinol or a prescription cream) in the last week, and on darker skin in the last two weeks. They already exfoliate the skin by themselves",
+      "Skin that burns with water or a simple moisturiser: the barrier is too damaged, postpone",
+      "Waxing in the area in the last week, injections in the last week, or laser, a peel or microdermabrasion in the last two weeks",
+      "Skin that is tanned right now, or a sunny holiday in the next two weeks"
+    ],
+    "why": "<b>Why there are contraindications here too:</b> PHA is gentle, but it is still an acid. When the barrier is so damaged that even water burns, any acid will irritate."
+  },
+  "adjust": {
+    "intro": "With PHA most clients are in the stricter column anyway, because this is exactly the skin it is chosen for. Decide by the [[Fitzpatrick scale]] and by how sensitive the skin is. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Skin that burns with creams, settled rosacea, very thin skin, or Fitzpatrick IV–VI with marks.",
+      "m": "Sensitive or dry skin, with no constant redness.",
+      "r": "Normal skin choosing PHA for maintenance or before an event."
+    },
+    "rows": [
+      [
+        "Home preparation beforehand",
+        "2 weeks of calming cream only",
+        "1 week",
+        "Not needed"
+      ],
+      [
+        "Patch test",
+        "Always, 48 hours before",
+        "At the first treatment",
+        "At the first treatment"
+      ],
+      [
+        "Stopping retinol beforehand",
+        "14 days",
+        "7 days",
+        "7 days"
+      ],
+      [
+        "First treatment",
+        "The manufacturer's shortest time",
+        "The manufacturer's shortest time",
+        "The manufacturer's shortest time"
+      ],
+      [
+        "Time later on",
+        "Stay at the short time",
+        "The middle of the range",
+        "The manufacturer's upper range"
+      ],
+      [
+        "Endpoint",
+        "By the clock",
+        "By the clock",
+        "By the clock"
+      ],
+      [
+        "Interval",
+        "2 weeks",
+        "1–2 weeks",
+        "1–2 weeks"
+      ],
+      [
+        "No heat afterwards",
+        "48 hours",
+        "24 hours",
+        "24 hours"
+      ]
+    ],
+    "why": "<b>Why by the clock only:</b> with PHA almost no pink should appear. If you wait for pink, you have already gone past what this skin needs."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the treatment",
+        "A gentle cleanser, calming cream and SPF 50. No products with fragrance or alcohol."
+      ],
+      [
+        "24–48 hours before",
+        "A [[patch test]] near the jawline, even when the acid is gentle."
+      ]
+    ],
+    "why": "<b>Why a test even for a gentle acid:</b> on very sensitive skin the reaction is not always to the acid. Sometimes it is to a preservative or fragrance in the product."
+  },
+  "equipment": [
+    "Ready-to-use professional PHA product (according to the manufacturer's instructions)",
+    "A gentle soap-free cleanser, a gentle degreasing product, eye pads",
+    "Soft brush, timer",
+    "Calming mask, a cream rich in lipids, mineral SPF 50"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "photo-consent"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and photos",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Ask what made the skin react in the past: which cream, which treatment, and what happened. Take a \"before\" photo in the same lighting at every treatment (with the {{form:photo-consent}}).",
+      "check": "The form is complete and signed, nothing on the \"when not to treat\" list applies, and the \"before\" photo has been taken. You know what made the skin react in the past.",
+      "stop": "The skin burns with water or a simple moisturiser, or there is active eczema: postpone and repair the skin first."
+    },
+    {
+      "title": "Gentle cleansing",
+      "text": "Cleanse with a gentle cleanser and lukewarm water. Degrease gently, one pass, and pat dry.",
+      "why": "<b>Why gently:</b> on this skin the cleansing itself can irritate. There is no point protecting it from the acid and then rubbing it with a towel.",
+      "check": "One gentle pass with lukewarm water, and patted dry."
+    },
+    {
+      "title": "Protection",
+      "text": "Damp pads over the eyes, and a little petroleum jelly at the corners of the mouth and on the sides of the nose.",
+      "illustration": "face-protect.svg",
+      "check": "Pads over the eyes, and a little petroleum jelly at the corners of the mouth and on the sides of the nose."
+    },
+    {
+      "title": "Application",
+      "text": "A thin layer with a soft brush: forehead, nose and chin, then the cheeks. No massage and no pressure. Timer.",
+      "illustration": "face-order.svg",
+      "check": "A thin layer with a soft brush, no massage and no pressure."
+    },
+    {
+      "title": "Monitoring",
+      "text": "Expect almost nothing: perhaps very slight tingling. Every minute or two, look and ask: \"How much does it sting, from 0 to 10?\"",
+      "illustration": "endpoint-scale.html",
+      "why": "<b>Rule:</b> pink that appears, heat, or stinging above 4 with PHA: this skin is more sensitive today than expected. Remove.",
+      "check": "Almost nothing: perhaps very slight tingling.",
+      "stop": "Pink that appears, heat, or stinging above 4: remove."
+    },
+    {
+      "title": "Removal and a calming finish",
+      "text": "Remove according to the manufacturer with cool water, then a calming mask, a rich cream and a mineral SPF 50.",
+      "check": "The skin is calm, and the calming mask, rich cream and mineral SPF 50 are done."
+    }
+  ],
+  "after": {
+    "items": [
+      "24 hours: no sauna, hot water or strenuous exercise",
+      "Calming cream twice a day",
+      "No acids or retinol for 3–5 days",
+      "SPF 50 every morning. Make-up is fine from the next day"
+    ],
+    "why": "<b>What to expect:</b> soft, hydrated, glowing skin, with no peeling and no recovery days. The change in texture builds up over several treatments."
+  },
+  "doctor": "Burning, redness or swelling that has not settled within 24 hours, or an itchy rash. Record it, photograph it and refer to a dermatologist.",
+  "series": {
+    "cards": [
+      [
+        "4–6 treatments",
+        "One every 1–2 weeks"
+      ],
+      [
+        "Moving on?",
+        "After a calm course you can try lactic or mandelic acid (protocol 6.33)"
+      ]
+    ],
+    "why": "<b>Records you must keep:</b> product name, time, and the exact reaction, even when there is no reaction. This is the information that will let you move on."
+  },
+  "tip": "UK prerequisites: England plans to bring superficial chemical peels into its licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises. The scheme is not in force yet and has no start date, and a minimum client age of 18 has been proposed. Scotland, Wales and Northern Ireland have separate rules. Check the current position before you offer this peel. A very sensitive client usually comes to you after one treatment that hurt. Your first treatment is a chance to win back her trust: tell her beforehand that she will hardly feel anything, and make sure that is true.",
+  "glossary": [
+    [
+      "PHA (polyhydroxy acids)",
+      "Acids with a very large molecule, such as gluconolactone. They penetrate slowly, hardly irritate, and also bind moisture and protect against oxidation."
+    ],
+    [
+      "gluconolactone",
+      "The most common PHA. It exfoliates gently, binds moisture and suits sensitive skin."
+    ],
+    [
+      "bionic acid (lactobionic)",
+      "An acid from the PHA group, with an especially large molecule. It exfoliates very gently, binds moisture and acts as an antioxidant."
+    ],
+    [
+      "moisture binder (humectant)",
+      "An ingredient that draws water and holds it in the skin, such as glycerin, hyaluronic acid and lactic acid."
+    ],
+    [
+      "dehydrated skin",
+      "Skin that lacks water, not oil. Even oily skin can be dehydrated: shiny but tight and flaky."
+    ],
+    [
+      "rosacea",
+      "A chronic skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. Very sensitive to heat, acids and rubbing. A doctor's diagnosis."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "patch test",
+      "Applying a little of the product to a small spot, usually near the jawline or behind the ear, and checking after 24–48 hours that there is no redness, itching or swelling."
+    ],
+    [
+      "SPF 50",
+      "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
+    ],
+    [
+      "isotretinoin (Roaccutane)",
+      "A strong acne medicine taken as tablets. It thins the skin, so no peels for six months after it."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Kornhauser 2010, Hydroxy acids: PHA and bionic acids (PMC3047947)",
+      "url": "https://europepmc.org/article/PMC/PMC3047947"
+    },
+    {
+      "title": "Castillo & Keri 2018, Chemical peels in the treatment of acne (PMC6053170)",
+      "url": "https://europepmc.org/article/PMC/PMC6053170"
+    },
+    {
+      "title": "Khunger, Prevention of complications in chemical peeling (PMC3047741)",
+      "url": "https://europepmc.org/article/PMC/PMC3047741"
+    },
+    {
+      "title": "Dermalogica, Pro Power Peel training manual (contraindications, patch test, layers on neck and chest)",
+      "url": "https://education.dermalogica.co.uk/Content/docs/uk_pProPowerPeelTrainingManualp-07-01-2019.pdf"
+    },
+    {
+      "title": "Dermalogica, How to take care of your skin after a peel",
+      "url": "https://pro.dermalogica.com/wp-content/uploads/2021/02/how-to-take-care-of-your-skin-after-a-peel.pdf"
+    }
+  ],
+  "purpose": "To exfoliate the skin very gently without harming the barrier, even on very sensitive skin.",
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "40 minutes"
+    ],
+    [
+      "Depth",
+      "Very superficial"
+    ],
+    [
+      "Skin types",
+      "All skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No peel"
+    ],
+    [
+      "Frequency",
+      "Every 1–2 weeks, 4–6 treatments"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Rubbing the skin with a towel",
+      "Pat dry. On this skin even the cleansing can irritate."
+    ],
+    [
+      "Thinking PHA suits every skin",
+      "Skin that burns with water or a simple cream: postpone and repair it first."
+    ],
+    [
+      "Ignoring \"slight\" stinging",
+      "With PHA, stinging above 4 means the skin is sensitive today. Remove."
+    ],
+    [
+      "Moving quickly to a stronger acid",
+      "Only after a calm course do you try lactic or mandelic acid (protocol 6.33)."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This is the gentlest peel I have. You will hardly feel it.\""
+    ],
+    [
+      "During",
+      "\"If you feel any heat or stinging, even slight, tell me.\""
+    ],
+    [
+      "After",
+      "\"You can wear make-up from tomorrow. Calming cream twice a day and SPF 50 every morning.\""
+    ]
+  ]
+}

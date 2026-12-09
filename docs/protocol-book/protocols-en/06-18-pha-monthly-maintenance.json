@@ -1,0 +1,275 @@
+{
+  "id": "06-18-pha-monthly-maintenance",
+  "chapter": 6,
+  "chapterTitle": "Chemical peels",
+  "number": "6.18",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "PHA peel for maintenance between courses",
+  "subtitle": "A PHA peel once every two to three months, between courses: it helps keep what the course achieved, without overloading the skin and with no recovery days.",
+  "tags": [
+    "Depth: very superficial",
+    "30–40 minutes",
+    "All skin tones",
+    "Maintenance: every 2–3 months"
+  ],
+  "what": {
+    "text": "After a course, the skin gradually goes back to building up a thick layer of dead cells. A [[PHA]] peel once every two to three months removes it gently and helps keep what the course achieved. PHA also binds moisture and protects against oxidation.",
+    "why": "<b>Why PHA and not the acid from the course:</b> in maintenance the aim is to keep, not to correct. A strong acid again and again over years tires the skin. PHA keeps the rhythm going without irritating."
+  },
+  "suits": [
+    "A client who has finished a peel course",
+    "Sensitive skin that needs regular renewal",
+    "The summer months, when a full course is not suitable",
+    "A client who wants a short, regular treatment"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no peel. Offer a gentle classic facial until breastfeeding has finished",
+      "A peel course that has not finished yet, or another peel in the last two weeks",
+      "Isotretinoin tablets for acne in the last six months. They thin the skin a great deal",
+      "An active herpes sore (cold sore on the lip): do not treat until it has fully healed. If the client gets recurring cold sores, suggest she asks a doctor about prevention before a peel around the mouth, because the peel can trigger an outbreak",
+      "Open wounds, sunburn, inflammation or infection in the area (fungal infection, impetigo, warts)",
+      "Active eczema, psoriasis or dermatitis in the area",
+      "Vitamin A creams (retinol or a prescription cream) in the last week, and on darker skin in the last two weeks. They already exfoliate the skin by themselves"
+    ],
+    "why": "<b>Why:</b> maintenance only comes in when the skin is calm. It does not replace a course that is still running."
+  },
+  "adjust": {
+    "intro": "In maintenance you already know the skin from the course. Decide the group by the [[Fitzpatrick scale]] and by how the skin reacted during the course. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Fitzpatrick IV–VI, skin prone to marks, or a client who reacted during the course.",
+      "m": "Normal or combination skin, a calm course.",
+      "r": "Thick, oily skin that tolerated strong acids."
+    },
+    "rows": [
+      [
+        "Interval from the end of the course",
+        "3 months",
+        "2–3 months",
+        "2 months"
+      ],
+      [
+        "Patch test",
+        "With every new product",
+        "With every new product",
+        "With every new product"
+      ],
+      [
+        "Stopping retinol beforehand",
+        "14 days",
+        "7 days",
+        "7 days"
+      ],
+      [
+        "Time",
+        "The manufacturer's shortest",
+        "The middle of the range",
+        "The manufacturer's upper range"
+      ],
+      [
+        "Endpoint",
+        "By the clock",
+        "By the clock",
+        "By the clock"
+      ],
+      [
+        "Frequency",
+        "Every 3 months",
+        "Every 2–3 months",
+        "Every 2 months"
+      ],
+      [
+        "In summer",
+        "Yes, with strict protection",
+        "Yes",
+        "Yes"
+      ]
+    ],
+    "why": "<b>Why in summer too:</b> PHA hardly peels and does not expose new skin to the sun the way other acids do. It is the way to look after the skin in the season when strong courses stop."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before",
+        "SPF 50 every morning, and the home routine built during the course."
+      ],
+      [
+        "On the day of the treatment",
+        "Compare with the photo from the end of the course: has anything come back? If so, she may need a course rather than maintenance."
+      ]
+    ],
+    "why": "<b>Why compare:</b> without a comparison, maintenance becomes a habit, and you do not see when the problem comes back."
+  },
+  "equipment": [
+    "Ready-to-use professional PHA product (according to the manufacturer's instructions)",
+    "Gentle cleanser, a degreasing product, eye pads, petroleum jelly",
+    "Brush, timer",
+    "Hydrating mask, cream, SPF 50"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "photo-consent"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and photos",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Update the form together: new medicines, treatments elsewhere, changes to her routine. Take a \"before\" photo in the same lighting at every treatment (with the {{form:photo-consent}}).",
+      "check": "The form is complete and signed, nothing on the \"when not to treat\" list applies, and the \"before\" photo has been taken. The form has been updated: new medicines, treatments elsewhere, changes to her routine.",
+      "stop": "A course that has not finished, or another peel in the last two weeks: not today."
+    },
+    {
+      "title": "Cleansing and degreasing",
+      "text": "Cleanse twice, degrease and dry.",
+      "check": "The skin is clean, oil-free and dry."
+    },
+    {
+      "title": "Protection",
+      "text": "Petroleum jelly at the corners of the mouth and on the sides of the nose, damp pads over the eyes.",
+      "illustration": "face-protect.svg",
+      "check": "Petroleum jelly at the corners of the mouth and on the sides of the nose, and pads over the eyes."
+    },
+    {
+      "title": "Application",
+      "text": "A thin layer: forehead, nose and chin, then the cheeks. The neck too if you wish. Timer.",
+      "illustration": "face-order.svg",
+      "check": "A thin layer, in order, and the timer is running."
+    },
+    {
+      "title": "Monitoring",
+      "text": "Slight tingling at most. Ask: \"How much does it sting, from 0 to 10?\" Use the waiting time to check the skin and update the plan.",
+      "illustration": "endpoint-scale.html",
+      "why": "<b>Rule:</b> clear pink or stinging above 4: remove. With PHA this is a sign that the skin is sensitive today.",
+      "check": "Slight tingling at most. During the wait, check the skin and update the plan.",
+      "stop": "Clear pink or stinging above 4: remove. The skin is sensitive today."
+    },
+    {
+      "title": "Removal and finishing",
+      "text": "Remove according to the manufacturer with cool water, then a hydrating mask, cream and SPF 50.",
+      "check": "Hydrating mask, cream and SPF 50."
+    }
+  ],
+  "after": {
+    "items": [
+      "24 hours: no sauna or very hot water",
+      "No acids or retinol for 2–3 days",
+      "SPF 50 every morning",
+      "Make-up is fine the next day"
+    ],
+    "why": "<b>What to expect:</b> no peeling and no redness. Smooth, hydrated skin the same day."
+  },
+  "doctor": "A rash, burning or swelling that has not settled within 24 hours. Record it, photograph it and refer to a dermatologist.",
+  "series": {
+    "cards": [
+      [
+        "Once every 2–3 months",
+        "Between courses, all year round. See 1.20"
+      ],
+      [
+        "When to stop maintenance",
+        "When the original problem comes back: then plan a new course"
+      ]
+    ],
+    "why": "<b>Records you must keep:</b> date, product, time, and what you saw compared with the end of the course."
+  },
+  "tip": "UK prerequisites: England plans to bring superficial chemical peels into its licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises. The scheme is not in force yet and has no start date, and a minimum client age of 18 has been proposed. Scotland, Wales and Northern Ireland have separate rules. Check the current position before you offer this peel. Book the next maintenance appointment on the day the course ends. A client who leaves with a date in the diary comes back. A client who leaves with \"we will talk\" comes back when the problem has already returned.",
+  "glossary": [
+    [
+      "PHA (polyhydroxy acids)",
+      "Acids with a very large molecule, such as gluconolactone. They penetrate slowly, hardly irritate, and also bind moisture and protect against oxidation."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "SPF 50",
+      "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
+    ],
+    [
+      "isotretinoin (Roaccutane)",
+      "A strong acne medicine taken as tablets. It thins the skin, so no peels for six months after it."
+    ],
+    [
+      "patch test",
+      "Applying a little of the product to a small spot, usually near the jawline or behind the ear, and checking after 24–48 hours that there is no redness, itching or swelling."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Kornhauser 2010, Hydroxy acids: PHA and bionic acids (PMC3047947)",
+      "url": "https://europepmc.org/article/PMC/PMC3047947"
+    },
+    {
+      "title": "mesoestetic, mesopeel professional catalogue (layers, sessions, maintenance)",
+      "url": "https://cdn.shopify.com/s/files/1/1047/2716/files/KFPPEL0010_catalogo_mesopeel_PROF_EN_AF-compressed.pdf"
+    },
+    {
+      "title": "Dermalogica, How to take care of your skin after a peel",
+      "url": "https://pro.dermalogica.com/wp-content/uploads/2021/02/how-to-take-care-of-your-skin-after-a-peel.pdf"
+    }
+  ],
+  "purpose": "To keep the result between courses with a short, gentle PHA peel, with no recovery days.",
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "30–40 minutes"
+    ],
+    [
+      "Depth",
+      "Very superficial"
+    ],
+    [
+      "Skin types",
+      "All skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No peel"
+    ],
+    [
+      "Frequency",
+      "Once every 2–3 months, and every 3 months in the stricter column"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Doing maintenance in the middle of a course",
+      "Wait until the course has finished, and at least two weeks after another peel."
+    ],
+    [
+      "Not updating the form with a regular client",
+      "Every time, ask about new medicines and treatments elsewhere."
+    ],
+    [
+      "Ignoring pink with PHA",
+      "Clear pink or stinging above 4: remove."
+    ],
+    [
+      "Carrying on with maintenance when the problem has come back",
+      "When the original problem comes back, plan a new course."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This is a short, gentle maintenance treatment. No peeling, and you can wear make-up tomorrow.\""
+    ],
+    [
+      "During",
+      "\"While the product works I am checking your skin, and we will decide together what comes next.\""
+    ],
+    [
+      "After",
+      "\"Two or three days with no acids or retinol at home, and SPF 50 every morning.\""
+    ]
+  ]
+}

@@ -1,0 +1,360 @@
+{
+  "id": "06-01-lactic-first-peel",
+  "chapter": 6,
+  "chapterTitle": "Chemical peels",
+  "number": "6.1",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "First peel: lactic acid for beginners",
+  "subtitle": "The client's first chemical peel: a gentle acid, a low concentration and a short time. The aim is not a dramatic result, but to learn how her skin reacts.",
+  "tags": [
+    "Depth: very superficial",
+    "40–50 minutes",
+    "All skin tones",
+    "Introductory treatment"
+  ],
+  "what": {
+    "text": "[[lactic acid]] is a milk acid from the family of [[alpha hydroxy acids (AHA)]], the fruit acids. It dissolves the bonds between the dead cells in the outer layer of the skin (the [[stratum corneum]]), the cells shed and the skin looks smooth and fresh. Its molecule is larger than that of glycolic acid, so it penetrates more slowly.",
+    "why": "<b>Why this acid for the first time:</b> it is gentle, binds moisture to the skin and suits every skin tone. The first treatment gives you a \"profile\" of the skin: how much it tolerates, when it turns pink and how it peels. The whole course is built on that."
+  },
+  "suits": [
+    "A client who has never had a chemical peel",
+    "A nervous client who wants to \"try\" before committing to a course",
+    "Dull, slightly dry skin",
+    "A client whose skin reaction to acids is not yet known",
+    "Naturally darker or olive skin, as a careful introductory treatment"
+  ],
+  "contra": {
+    "items": [
+      "Isotretinoin tablets for acne in the last six months. They thin the skin a great deal",
+      "An active herpes sore (cold sore on the lip): do not treat until it has fully healed. If the client gets recurring herpes, recommend she asks a doctor about prevention before a peel around the mouth, because the peel can trigger it",
+      "Open wounds, sunburn, inflammation or infection in the area (fungal infection, impetigo, warts)",
+      "Active eczema, psoriasis or dermatitis in the area",
+      "Waxing in the area in the last week, injections in the last week, or laser, a peel or microdermabrasion in the last two weeks",
+      "Vitamin A creams (retinol or a prescription cream) in the last week, and on darker skin in the last two weeks. They already exfoliate the skin by themselves",
+      "Skin that is tanned right now, or a sunny holiday in the next two weeks",
+      "Known allergy to any ingredient in the product. Read the ingredient list beforehand",
+      "Pregnancy and breastfeeding: no peel. Offer a gentle classic facial until breastfeeding has finished"
+    ],
+    "why": "<b>Why:</b> the first time, you have no information about the skin yet. Each of these conditions weakens the [[skin barrier]], and then even a gentle acid can burn or leave a dark mark ([[PIH]])."
+  },
+  "adjust": {
+    "intro": "At a first peel you have no history of the skin yet. So the decision rests on skin tone and how the skin reacts to the sun (the [[Fitzpatrick scale]]) and on what comes up in the consultation. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Naturally darker or olive skin (Fitzpatrick IV–VI), thin or sensitive skin or skin that reddens easily, a client who has been left with marks after spots.",
+      "m": "Fair to medium skin (Fitzpatrick II–III), with no known sensitivity.",
+      "r": "Thick, oily skin (Fitzpatrick I–III) that already uses gentle acids at home with no problem."
+    },
+    "rows": [
+      [
+        "Home preparation beforehand",
+        "3–4 weeks",
+        "2 weeks",
+        "1–2 weeks"
+      ],
+      [
+        "Patch test",
+        "Essential, 48 hours before",
+        "Essential, 24–48 hours before",
+        "Essential, 24 hours before"
+      ],
+      [
+        "Stopping retinol beforehand",
+        "14 days",
+        "7 days",
+        "7 days"
+      ],
+      [
+        "Concentration and time",
+        "The manufacturer's lowest",
+        "The manufacturer's lowest",
+        "The manufacturer's lowest"
+      ],
+      [
+        "Treatment area",
+        "Face only",
+        "Face only",
+        "Face, and the neck only at the next treatment"
+      ],
+      [
+        "Endpoint",
+        "Time is up or the first pink appears",
+        "Time is up or a gentle, even pink",
+        "Time is up or a gentle, even pink"
+      ],
+      [
+        "Follow-up afterwards",
+        "A message on day 1 and day 3",
+        "A message on day 2",
+        "A message on day 2"
+      ],
+      [
+        "Interval to the next treatment",
+        "3 weeks",
+        "2 weeks",
+        "2 weeks"
+      ],
+      [
+        "Season",
+        "Autumn and winter only",
+        "Autumn and winter preferred",
+        "All year, with strict sun protection"
+      ],
+      [
+        "No heat or exercise afterwards",
+        "72 hours",
+        "48 hours",
+        "48 hours"
+      ]
+    ],
+    "why": "<b>Why:</b> darker skin responds to any irritation by overproducing pigment, and redness is hard to see on it, so you stop by the clock. Thin skin lets the acid in quickly. At a first treatment all the columns start at the same low point: the difference is in the preparation, the follow-up and the pace."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the treatment",
+        "SPF 50 sunscreen every morning, and a gentle home product with a low concentration of acid as you recommend ([[preparation (priming)]]). How long for? According to the table."
+      ],
+      [
+        "24–48 hours before",
+        "Apply a little of the professional product near the jawline and check there is no redness, itching or swelling (a [[patch test]])."
+      ]
+    ],
+    "why": "<b>Why a patch test at every first peel:</b> this is the first time the skin meets the product. An allergic reaction shows up on a small spot and not on the whole face."
+  },
+  "equipment": [
+    "Ready-to-use professional lactic product, up to 30%, at the lowest concentration the manufacturer offers (according to the manufacturer's instructions)",
+    "Gentle cleanser, a degreasing product, gauze and cotton wool",
+    "Petroleum jelly, eye pads, application brush, small glass dish",
+    "Hand fan, cold compresses, timer",
+    "Calming cream, SPF 50, record form"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "photo-consent"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, health questionnaire and photos",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. At a first peel, explain beforehand what she will feel: slight tingling and warmth, and that this is normal. A client who knows what to expect is less anxious and reports better. Take a \"before\" photo in the same lighting at every treatment (with the {{form:photo-consent}}).",
+      "check": "The form is complete and signed, nothing on the \"when not to treat\" list applies, and the \"before\" photo has been taken. The patch test passed with no reaction.",
+      "stop": "Something on the \"when not to treat\" list applies, or there was a reaction to the patch test: no peel today."
+    },
+    {
+      "title": "Cleansing and degreasing",
+      "text": "Cleanse the face twice, wipe over a product that removes the skin's natural oil, and dry completely.",
+      "why": "<b>Why:</b> oil and water on the skin make the acid penetrate unevenly, which creates patches of burning.",
+      "check": "The skin is clean, oil-free and completely dry.",
+      "stop": "You find an open wound, sunburn or inflammation in the area: no treatment today."
+    },
+    {
+      "title": "Protecting sensitive areas",
+      "text": "A thin layer of petroleum jelly on the sides of the nose, the corners of the mouth, the inner corners of the eyes and the lip line. Damp pads over the closed eyes.",
+      "illustration": "face-protect.svg",
+      "check": "A thin layer of petroleum jelly on the sides of the nose, the corners of the mouth, the corners of the eyes and the lip line, and pads over the eyes."
+    },
+    {
+      "title": "Application: one thin layer",
+      "text": "Pour a little product into the dish, not over the face. With the brush, apply one thin layer: forehead, nose and chin, then the cheeks. At a first peel, do not apply to the neck. Start the timer at the first stroke.",
+      "illustration": "face-order.svg",
+      "why": "<b>Why start on the forehead:</b> the skin on the forehead is thicker and tolerates more. The acid works longest there, and the sensitive cheeks get less.",
+      "check": "One thin layer, in order: forehead, nose, chin and then cheeks. The timer runs from the first stroke."
+    },
+    {
+      "title": "You do not leave her side",
+      "text": "Watch the clock together. Ask every minute \"how much does it sting, from 0 to 10?\" and look at the skin. A hand fan eases the tingling. The first time, stop at the manufacturer's shortest time, even if everything looks excellent.",
+      "illustration": "endpoint-scale.html",
+      "why": "<b>Rule:</b> 7 or above on the scale, or white spots, stop and rinse at once. A gentle, even pink is the end, not the beginning.",
+      "check": "The stinging score every minute, and the colour of the skin.",
+      "stop": "Stinging of 7 or above or white spots: stop and rinse at once."
+    },
+    {
+      "title": "Removal and neutralising",
+      "text": "Stop the acid working according to the manufacturer's instructions ([[neutralising]] with a solution or rinsing), and rinse with cool water until there is no stinging at all.",
+      "check": "No stinging at all after rinsing.",
+      "stop": "The stinging does not pass: keep rinsing with cool water. If it does not go away, or a white or grey area appears: record it, photograph it and refer to a dermatologist."
+    },
+    {
+      "title": "Calming, protection and the skin's \"profile\"",
+      "text": "Cold compress, calming cream and SPF 50. Record on the form the product, the time, the minute pink appeared, and the highest score on the stinging scale.",
+      "why": "<b>Why record all this:</b> it is the basis for the decision at the next treatment. Without records, every treatment starts from zero.",
+      "check": "The skin is calm, SPF 50 is on, and the form is complete: product, time, the minute of pink and the stinging score."
+    }
+  ],
+  "after": {
+    "items": [
+      "48 hours: no sauna, strenuous exercise, very hot water or swimming pool",
+      "No retinol, acids or home exfoliation until the peeling has finished, and for at least 5–7 days",
+      "SPF 50 every morning, and every two hours outdoors. A hat for the next two weeks",
+      "A gentle cleanser and a simple moisturiser for the first two days",
+      "Do not peel or scratch"
+    ],
+    "why": "<b>What to expect:</b> slight pinkness for a few hours. After a first lactic peel there is usually no visible peeling, just smoother, softer skin. This is normal."
+  },
+  "doctor": "Blisters, burning or redness that has not passed after 24 hours, swelling, itching and a rash (a sign of allergy), or a dark mark that starts to appear. Record it, photograph it and refer to a dermatologist.",
+  "series": {
+    "cards": [
+      [
+        "Introductory treatment",
+        "Afterwards you decide: continue with lactic acid, step up, or move to another acid according to the reaction"
+      ],
+      [
+        "Next treatment",
+        "Change only one thing: a little more time, or a higher concentration. Never both"
+      ]
+    ],
+    "why": "<b>Records you must keep:</b> product name, percentage, time, the minute pink appeared, the stinging score, and what the client reported on day 2."
+  },
+  "tip": "UK prerequisites: England plans to bring superficial chemical peels into its licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises. The scheme is not in force yet and has no start date, and a minimum client age of 18 has been proposed. Scotland, Wales and Northern Ireland have separate rules. Check the current position before you offer this peel. At a first peel, success is a client who comes back. Better that she says \"I hardly felt it\" than that she leaves red and frightened. You raise the strength next time.",
+  "glossary": [
+    [
+      "lactic acid",
+      "A milk acid from the AHA group. Gentle, it binds moisture to the skin and slows down pigment production."
+    ],
+    [
+      "AHA (alpha hydroxy acids)",
+      "A group of acids that exfoliate the skin surface, such as glycolic, lactic and mandelic. They dissolve in water."
+    ],
+    [
+      "stratum corneum",
+      "The outermost layer of the skin, made of dead cells. A cosmetic peel works only on this layer."
+    ],
+    [
+      "skin barrier",
+      "The top layer of the skin and the lipids in it. It keeps moisture in and irritants out. When it is damaged the skin is sensitive, dry and stings."
+    ],
+    [
+      "PIH",
+      "A dark mark left after inflammation or irritation of the skin, for example after a spot or a peel that was too strong. Most common on darker skin."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "preparation (priming)",
+      "A home routine for a few weeks before the treatment that gets the skin ready for acid and lowers the risk of pigmentation marks."
+    ],
+    [
+      "patch test",
+      "Applying a little product to a small spot, usually near the jawline or behind the ear, and checking after 24–48 hours that there is no redness, itching or swelling."
+    ],
+    [
+      "neutralising",
+      "Stopping the acid working with an alkaline solution or with water, according to the manufacturer's instructions."
+    ],
+    [
+      "SPF50",
+      "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
+    ],
+    [
+      "isotretinoin (Roaccutane)",
+      "A strong acne medicine taken as tablets. It thins the skin, so no peels for six months after it."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Castillo & Keri 2018, Chemical peels in the treatment of acne (PMC6053170)",
+      "url": "https://europepmc.org/article/PMC/PMC6053170"
+    },
+    {
+      "title": "Khunger, Prevention of complications in chemical peeling (PMC3047741)",
+      "url": "https://europepmc.org/article/PMC/PMC3047741"
+    },
+    {
+      "title": "Trivedi et al. 2017, Dermatologic treatments in pregnancy and lactation (PMC5418954)",
+      "url": "https://europepmc.org/article/PMC/PMC5418954"
+    },
+    {
+      "title": "Indian Pigmentary Expert Group, melasma consensus (PMC5724304)",
+      "url": "https://europepmc.org/article/PMC/PMC5724304"
+    },
+    {
+      "title": "IADVL, Standard guidelines of care for chemical peels",
+      "url": "https://ijdvl.com/standard-guidelines-of-care-for-chemical-peels/"
+    },
+    {
+      "title": "EU SCCNFP opinion on alpha-hydroxy acids (salon products up to 30%, pH 3.0)",
+      "url": "https://ec.europa.eu/health/archive/ph_risk/committees/sccp/documents/out121_en.pdf"
+    },
+    {
+      "title": "Dermalogica, Pro Power Peel training manual (contraindications, patch test, layers on neck and chest)",
+      "url": "https://education.dermalogica.co.uk/Content/docs/uk_pProPowerPeelTrainingManualp-07-01-2019.pdf"
+    },
+    {
+      "title": "Dermalogica, How to take care of your skin after a peel",
+      "url": "https://pro.dermalogica.com/wp-content/uploads/2021/02/how-to-take-care-of-your-skin-after-a-peel.pdf"
+    },
+    {
+      "title": "DermNet NZ, Chemical peels",
+      "url": "https://dermnetnz.org/topics/chemical-peels"
+    }
+  ],
+  "purpose": "To give the client a gentle first peel and learn how her skin reacts to acid.",
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "40–50 minutes"
+    ],
+    [
+      "Depth",
+      "Very superficial"
+    ],
+    [
+      "Skin types",
+      "All skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No peel"
+    ],
+    [
+      "Frequency",
+      "An introductory treatment, then you decide"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Extending the time because \"I can't feel anything\"",
+      "The first time, stop at the manufacturer's shortest time, even if everything looks excellent."
+    ],
+    [
+      "Skipping the patch test",
+      "A test near the jawline 24–48 hours before every first peel."
+    ],
+    [
+      "Pouring the product over the face",
+      "Pour it into a small dish, and apply with a brush."
+    ],
+    [
+      "Leaving oil or water on the skin",
+      "Degrease and dry completely, otherwise patches of burning form."
+    ],
+    [
+      "Not recording what happened in the treatment",
+      "Record the product, the time, the minute of pink and the stinging score. The next treatment is built on that."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"You will feel slight tingling and warmth, and that is normal. Every minute I will ask you how much it stings, from 0 to 10.\""
+    ],
+    [
+      "During",
+      "\"How much does it sting now, from 0 to 10? If it goes up quickly, tell me and we will rinse straight away.\""
+    ],
+    [
+      "After",
+      "\"You may have slight pinkness for a few hours, and usually no peeling. Two days without sauna or strenuous exercise, and sunscreen every morning.\""
+    ]
+  ]
+}

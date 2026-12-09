@@ -158,3 +158,16 @@ All twelve are uk_scope `ok`, so none has a "UK prerequisites" paragraph.
 - "Optometrist" in 5.4 comes from the Hebrew. 5.1 and 5.2 say "eye doctor" only, as in the Hebrew.
 - Sources: "hydradermabrasion (PMC10983707)" in 4.59 and 4.60 keeps the spelling used in earlier files. No Israeli sources in this batch.
 - Glossary labels added in this batch: Pores, Dull skin, Dehydrated skin, gentle acid, free radicals, smoker's lines, expression lines, humectants, orbital rim, neutraliser, orbicularis oris, herpes (cold sore), chewing muscle (masseter), pigmentation.
+
+# UK reviewer notes: protocols 5.9, 5.10, 5.11, 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.8, 6.9, 6.10
+
+- 5.9, 5.10, 5.11 are `ok` in uk_scope.json: translated only, no "UK prerequisites" paragraph.
+- 6.1–6.6, 6.8–6.10 are `licence`: the standard "UK prerequisites:" paragraph (England licensing scheme, not in force, 18+ proposed, devolved nations separate) opens each `tip`.
+- 6.9 and 6.10 (salicylic acid): the uk_scope note is reflected in `equipment[0]`: GB cosmetics law caps salicylic acid in face products at 2%, so use only a product whose UK safety report covers professional use, or choose a non-BHA acid. Please confirm the wording against the current Annex III entry.
+- 6.9 and 6.10: the Hebrew contraindication "under 18 without a parent's consent" is kept, with an added line that England has proposed an 18+ minimum for licensed procedures. You decide whether the under-18 route should stay in the UK edition at all.
+- 5.9: after a lip injection, the emergency route is the injecting clinic first, then A&E (2.13). It is not 999, because the Hebrew says to send the client to the clinic or the emergency department. Please check whether you want 999 added for vision changes.
+- 5.11: it recommends asking a doctor about preventive treatment before peels, needles or plasma around the mouth. No medicine names are given, and none were added. Microneedling and plasma are on England's proposed licensing list, which this `ok` protocol does not mention.
+- 6.3 and 6.6: the season rows say "October–November" or "October to March only". These follow the Hebrew (Israeli climate) and fit the UK, but you may prefer "autumn and winter".
+- 6.10 sources: "SR Cosmetics (Israel), professional protocols 2025" is an Israeli brand source. It is kept and marked "(Israel)" under the Sources rule.
+- Glossary labels "SPF50" (no space) come through unchanged from the Hebrew files, while body text uses "SPF 50".
+- New glossary labels in this batch: prodrome, epidermolysis, pH (acidity level), stratum corneum, skin lipids, dehydrated skin, tyrosinase, melanin, malic acid, citric acid, tartaric acid (wine acid), acid crystals (pseudo-frost), salicylism.

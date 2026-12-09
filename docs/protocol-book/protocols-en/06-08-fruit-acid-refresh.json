@@ -1,0 +1,311 @@
+{
+  "id": "06-08-fruit-acid-refresh",
+  "chapter": 6,
+  "chapterTitle": "Chemical peels",
+  "number": "6.8",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Fruit acid peel to refresh",
+  "subtitle": "A gentle blend of several fruit acids, to refresh the skin and maintain the result between courses. No peeling and no recovery days.",
+  "tags": [
+    "Depth: very superficial",
+    "30–40 minutes",
+    "All skin tones",
+    "Maintenance: once every 4–6 weeks"
+  ],
+  "what": {
+    "text": "The blend contains several relatively weak [[alpha hydroxy acids (AHA)]], such as [[malic acid]] from apples, [[citric acid]] from citrus fruit and [[tartaric acid]] from grapes, sometimes with a little lactic acid. Each is at a low concentration, and together they remove only the top layer of dead cells.",
+    "why": "<b>Why a blend and not one strong acid:</b> the aim here is not to fix a problem but to maintain. Several gentle acids give glow and smoothness without irritating, and can be repeated over time. The evidence for these acids as a treatment on their own is weak, so do not promise to correct marks or wrinkles with them."
+  },
+  "suits": [
+    "A client who has finished a course of peels and wants to keep the result",
+    "Dull skin before an event, when there is no time to recover (not as a first peel)",
+    "Normal to combination skin that needs refreshing",
+    "The summer months, when a stronger peel is not suitable"
+  ],
+  "contra": {
+    "items": [
+      "Isotretinoin tablets for acne in the last six months. They thin the skin a great deal",
+      "An active herpes sore (cold sore on the lip): do not treat until it has fully healed. If the client gets recurring herpes, recommend she asks a doctor about prevention before a peel around the mouth, because the peel can trigger it",
+      "Open wounds, sunburn, inflammation or infection in the area (fungal infection, impetigo, warts)",
+      "Active eczema, psoriasis or dermatitis in the area",
+      "Another peel in the last two weeks, or a course that has not finished yet",
+      "Vitamin A creams (retinol or a prescription cream) in the last week, and on darker skin in the last two weeks. They already exfoliate the skin by themselves",
+      "An event in less than 3 days, if the client has never had an acid peel",
+      "Known allergy to an ingredient in the blend. Read the ingredient list",
+      "Pregnancy and breastfeeding: no peel. Offer a gentle classic facial until breastfeeding has finished"
+    ],
+    "why": "<b>Why:</b> even a gentle treatment adds up. On skin that is still recovering from a course, a \"refresh\" becomes irritation."
+  },
+  "adjust": {
+    "intro": "Gentle maintenance, but still an acid. Decide the group by the [[Fitzpatrick scale]] and by how the skin reacted in the previous course. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Fitzpatrick IV–VI, sensitive skin, or a client who reacted with a mark in the previous course.",
+      "m": "Normal or combination skin, Fitzpatrick I–III, the previous course went smoothly.",
+      "r": "Thick, oily skin that tolerated stronger acids well."
+    },
+    "rows": [
+      [
+        "Interval from the end of the course",
+        "4 weeks",
+        "3 weeks",
+        "2 weeks"
+      ],
+      [
+        "Patch test",
+        "With every new blend",
+        "With every new blend",
+        "With every new blend"
+      ],
+      [
+        "Stopping retinol beforehand",
+        "14 days",
+        "7 days",
+        "7 days"
+      ],
+      [
+        "Time",
+        "The manufacturer's shortest",
+        "The middle of the manufacturer's range",
+        "The upper end of the manufacturer's range"
+      ],
+      [
+        "Number of layers",
+        "One",
+        "One",
+        "One"
+      ],
+      [
+        "Endpoint",
+        "Time is up, before any pink",
+        "Time is up or slight pink",
+        "Time is up or slight pink"
+      ],
+      [
+        "Frequency",
+        "Every 6 weeks",
+        "Every 4–6 weeks",
+        "Every 4 weeks"
+      ],
+      [
+        "Season",
+        "All year, in summer only with strict sun protection",
+        "All year",
+        "All year"
+      ]
+    ],
+    "why": "<b>Why a patch test all the same:</b> a blend contains several ingredients, and there can be an allergy to any of them. Even a long-standing client has a patch test when you change the blend."
+  },
+  "prep": {
+    "cards": [
+      [
+        "A week before",
+        "SPF 50 every morning. No grainy scrubs and no facial waxing."
+      ],
+      [
+        "On the day",
+        "Check in her record when the last peel was and what the reaction was. If she is still peeling, postpone."
+      ]
+    ],
+    "why": "<b>Why check the record:</b> a maintenance client arrives \"on autopilot\". You need to remember to ask whether she had a peel somewhere else two weeks ago."
+  },
+  "equipment": [
+    "Ready-to-use professional fruit acid blend (according to the manufacturer's instructions)",
+    "Cleanser, a degreasing product, petroleum jelly, eye pads",
+    "Brush, timer, hand fan",
+    "Hydrating mask, calming cream, SPF 50"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "photo-consent"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, health questionnaire and photos",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Ask about every treatment she has had since the last visit, including outside the salon. Take a \"before\" photo in the same lighting at every treatment (with the {{form:photo-consent}}).",
+      "check": "The form is complete and signed, nothing on the \"when not to treat\" list applies, and the \"before\" photo has been taken. There has been no other peel in the last two weeks.",
+      "stop": "Another peel in the last two weeks, or a course that has not finished: not today."
+    },
+    {
+      "title": "Cleansing and degreasing",
+      "text": "Cleanse twice, degrease and dry.",
+      "check": "The skin is clean, oil-free and dry."
+    },
+    {
+      "title": "Sun protection",
+      "text": "Petroleum jelly on the sides of the nose and the corners of the mouth, damp pads over the eyes.",
+      "illustration": "face-protect.svg",
+      "check": "Petroleum jelly on the sides of the nose and the corners of the mouth, and pads over the eyes."
+    },
+    {
+      "title": "Application",
+      "text": "One thin layer: forehead, nose and chin, then the cheeks. Timer from the first stroke.",
+      "illustration": "face-order.svg",
+      "check": "One thin layer, in order, and the timer is running."
+    },
+    {
+      "title": "Follow-up",
+      "text": "Expected sensation: slight tingling or warmth. Ask and watch.",
+      "illustration": "endpoint-scale.html",
+      "why": "<b>Rule:</b> in maintenance you are not looking for pink. Stinging above 5 on the scale with a gentle blend like this is a sign that the skin is sensitive today: stop.",
+      "check": "Only slight tingling or warmth.",
+      "stop": "Stinging above 5 on the scale: the skin is sensitive today, stop."
+    },
+    {
+      "title": "Removal and finish",
+      "text": "Remove as the manufacturer directs ([[neutralising]] or rinsing with cool water until there is no stinging), a hydrating mask for a few minutes, calming cream and SPF 50.",
+      "check": "No stinging, and the hydrating mask and SPF 50 are on."
+    }
+  ],
+  "after": {
+    "items": [
+      "24 hours: no sauna, swimming pool or strenuous exercise",
+      "No retinol or home acids for 3 days",
+      "SPF 50 every morning",
+      "Make-up is fine from the next day"
+    ],
+    "why": "<b>What to expect:</b> the skin usually feels fresh, with no visible peeling. Slight pinkness that passes within an hour or two."
+  },
+  "doctor": "Burning that has not passed after 24 hours, an itchy rash or swelling (a sign of allergy), or blisters. Record it, photograph it and refer to a dermatologist.",
+  "series": {
+    "cards": [
+      [
+        "Maintenance",
+        "Once every 4–6 weeks, between courses"
+      ],
+      [
+        "When to return to the course",
+        "When the original problem comes back (marks, acne, texture), and not \"because it has been a while\""
+      ]
+    ],
+    "why": "<b>Records you must keep:</b> name of the blend, time, reaction, and the date of the last course."
+  },
+  "tip": "UK prerequisites: England plans to bring superficial chemical peels into its licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises. The scheme is not in force yet and has no start date, and a minimum client age of 18 has been proposed. Scotland, Wales and Northern Ireland have separate rules. Check the current position before you offer this peel. A maintenance treatment is a chance to check the skin, not just to refresh it. At every visit, look for anything that has come back and needs a course, and offer one only when there is a reason.",
+  "glossary": [
+    [
+      "AHA (alpha hydroxy acids)",
+      "A group of acids that exfoliate the skin surface, such as glycolic, lactic and mandelic. They dissolve in water."
+    ],
+    [
+      "malic acid",
+      "An AHA from apples. Gentle, and found mainly in blends."
+    ],
+    [
+      "citric acid",
+      "An AHA from citrus fruit. In blends it balances the acidity and acts as an antioxidant."
+    ],
+    [
+      "tartaric acid (wine acid)",
+      "An AHA from grapes. Gentle, and found mainly in fruit acid blends."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "neutralising",
+      "Stopping the acid working with an alkaline solution or with water, according to the manufacturer's instructions."
+    ],
+    [
+      "SPF50",
+      "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
+    ],
+    [
+      "isotretinoin (Roaccutane)",
+      "A strong acne medicine taken as tablets. It thins the skin, so no peels for six months after it."
+    ],
+    [
+      "patch test",
+      "Applying a little product to a small spot, usually near the jawline or behind the ear, and checking after 24–48 hours that there is no redness, itching or swelling."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "IADVL, Standard guidelines of care for chemical peels",
+      "url": "https://ijdvl.com/standard-guidelines-of-care-for-chemical-peels/"
+    },
+    {
+      "title": "Castillo & Keri 2018, Chemical peels in the treatment of acne (PMC6053170)",
+      "url": "https://europepmc.org/article/PMC/PMC6053170"
+    },
+    {
+      "title": "mesoestetic, mesopeel professional catalogue (layers, sessions, maintenance)",
+      "url": "https://cdn.shopify.com/s/files/1/1047/2716/files/KFPPEL0010_catalogo_mesopeel_PROF_EN_AF-compressed.pdf"
+    },
+    {
+      "title": "EU SCCNFP opinion on alpha-hydroxy acids (salon products up to 30%, pH 3.0)",
+      "url": "https://ec.europa.eu/health/archive/ph_risk/committees/sccp/documents/out121_en.pdf"
+    },
+    {
+      "title": "Dermalogica, How to take care of your skin after a peel",
+      "url": "https://pro.dermalogica.com/wp-content/uploads/2021/02/how-to-take-care-of-your-skin-after-a-peel.pdf"
+    }
+  ],
+  "purpose": "To refresh the skin and maintain the result between courses, with no peeling and no recovery days.",
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "30–40 minutes"
+    ],
+    [
+      "Depth",
+      "Very superficial"
+    ],
+    [
+      "Skin types",
+      "All skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No peel"
+    ],
+    [
+      "Frequency",
+      "Once every 4–6 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Doing a first peel before an event",
+      "A client who has never had an acid peel: not less than 3 days before an event."
+    ],
+    [
+      "Looking for pink in maintenance",
+      "In maintenance you are not looking for pink. Stop on time."
+    ],
+    [
+      "Treating in the middle of another course",
+      "Wait for the course to finish, and at least two weeks after another peel."
+    ],
+    [
+      "Going back to a course \"because it has been a while\"",
+      "Go back to a course only when the original problem comes back."
+    ],
+    [
+      "Skipping the patch test with a new blend",
+      "A patch test with every new blend."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This is a gentle refreshing treatment. No peeling, and you can wear make-up tomorrow.\""
+    ],
+    [
+      "During",
+      "\"There should be slight tingling or a pleasant warmth. If it is more than that, tell me and we will stop.\""
+    ],
+    [
+      "After",
+      "\"Three days without acids or retinol at home, and SPF 50 every morning.\""
+    ]
+  ]
+}
