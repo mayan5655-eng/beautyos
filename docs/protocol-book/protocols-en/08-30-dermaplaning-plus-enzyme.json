@@ -1,0 +1,313 @@
+{
+  "id": "08-30-dermaplaning-plus-enzyme",
+  "chapter": 8,
+  "chapterTitle": "Devices: hydrodermabrasion, microdermabrasion, ultrasonic and dermaplaning",
+  "number": "8.30",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Dermaplaning with enzyme",
+  "subtitle": "For sensitive skin (not rosacea): after the blade, a gentle, short enzyme instead of an acid. The skin now absorbs more, so the time is shorter than usual.",
+  "tags": [
+    "Depth: superficial",
+    "50 minutes",
+    "All skin tones",
+    "Every 4–6 weeks"
+  ],
+  "purpose": "To smooth sensitive skin with the blade and finish with gentle exfoliation, without acid.",
+  "glance": [
+    [
+      "Time",
+      "50 minutes"
+    ],
+    [
+      "Depth",
+      "Superficial"
+    ],
+    [
+      "Skin types",
+      "Sensitive, fine facial hair"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "Every 4–6 weeks"
+    ],
+    [
+      "Level",
+      "Advanced, with training"
+    ]
+  ],
+  "what": {
+    "text": "Gentle [[dermaplaning]], followed by an [[enzyme]] instead of the acid that is usually added. The enzyme breaks down what the blade has left, without changing the skin's acidity.",
+    "why": "<b>Why enzyme and not acid:</b> after the blade, whatever you apply penetrates more. On sensitive skin an acid can burn, and a short enzyme gives the same smooth feel with less risk."
+  },
+  "suits": [
+    "Sensitive skin (without rosacea) that would like dermaplaning",
+    "Skin that reddens from acids",
+    "Fine facial hair and dull skin",
+    "All skin tones"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no dermaplaning. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Inflamed acne, eczema or dermatitis in the area",
+      "Isotretinoin tablets for acne now or in the last six months: the skin is thin and injured easily",
+      "An active herpes sore (cold sore on the lip), an open wound, sunburn, a rash or an infection in the area",
+      "A mole or spot that has changed, bleeds or does not heal: do not treat, refer to a doctor",
+      "Uncontrolled diabetes",
+      "Blood-thinning medicines: a small nick will bleed more",
+      "Retinol in the last 5 days, or waxing, threading or sugaring in the last week",
+      "Skin with [[rosacea]], or skin that stings from water",
+      "Allergy to papaya, pineapple, kiwi, fig or latex: no enzyme"
+    ],
+    "why": "<b>Why:</b> the blade scrapes away the top layer and sometimes a little beneath it. On skin that is inflamed, thin or bleeds easily, it causes injury. Under the hygiene specification this book follows (1.16), scraping with a blade counts as skin penetration. In pregnancy and breastfeeding the skin reacts more strongly and tends to pigment, and under this book's rules no device treatments are done then.",
+    "adapt": [
+      "Fitzpatrick IV–VI: allowed, in the stricter column",
+      "Dark, coarse facial hair: the blade is not suitable for it, work around it or refer for hair removal",
+      "Recurrent herpes: advise her to talk to a doctor about prevention before a treatment around the mouth"
+    ]
+  },
+  "adjust": {
+    "intro": "Sensitive skin starts here in the stricter column. Decide which group the client belongs to by the [[Fitzpatrick scale]], the thickness of her skin, its sensitivity and what came up in the consultation. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Every client at the first treatment, thin skin, Fitzpatrick IV–VI with marks.",
+      "m": "Sensitive skin that has had this treatment with no reaction.",
+      "r": "Normal skin that chooses an enzyme instead of an acid."
+    },
+    "rows": [
+      [
+        "No retinol or acids beforehand",
+        "7 days",
+        "5 days",
+        "5 days"
+      ],
+      [
+        "Waxing or threading beforehand",
+        "2 weeks",
+        "1–2 weeks",
+        "1 week"
+      ],
+      [
+        "Areas",
+        "Cheeks and jawline only",
+        "The whole face except the eyes and lips",
+        "The whole face except the eyes and lips"
+      ],
+      [
+        "Strokes per area",
+        "One pass",
+        "One pass, and a second only where hair is left",
+        "Up to 2"
+      ],
+      [
+        "Enzyme time afterwards",
+        "Half the manufacturer's short time, no heat",
+        "The manufacturer's shortest time, no warmth",
+        "The manufacturer's shortest time"
+      ],
+      [
+        "When to stop",
+        "First pink",
+        "First pink",
+        "First pink"
+      ],
+      [
+        "Interval",
+        "4–6 weeks",
+        "4 weeks",
+        "4 weeks"
+      ],
+      [
+        "After",
+        "No acids for 72 hours",
+        "No acids for 48 hours",
+        "No acids for 48 hours"
+      ]
+    ],
+    "why": "<b>Why:</b> the blade takes off more than it seems, and whatever you apply afterwards penetrates much more. On thin or darker skin this means a higher risk of irritation and of a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "1–2 weeks before",
+        "No facial waxing, threading or sugaring. No retinol for 5–7 days following the column in the adjustment table, and no home peels for 3–5 days."
+      ],
+      [
+        "48 hours before",
+        "A [[patch test]] for the enzyme."
+      ],
+      [
+        "Before the treatment",
+        "A sterile single-use blade in a sealed pack, and a [[sharps container]] by the couch."
+      ]
+    ],
+    "why": "<b>Why:</b> waxing and threading also take off the top layer. The two together irritate too much. A blade opened in advance is no longer sterile."
+  },
+  "equipment": [
+    "A clean, disinfected handle, sterile single-use blades in sealed packs",
+    "A [[sharps container]] by the couch",
+    "Gloves, cleanser, degreasing product, eye pads",
+    "Sterile gauze, skin antiseptic",
+    "Gentle professional enzyme, soft brush, timer, cool towels",
+    "Fragrance-free calming serum, SPF 50"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "devices"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and skin analysis",
+      "text": "The client fills in the {{form:general}} and the {{form:devices}}. You fill in the {{form:skin-assessment}}, you go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Ask when she last had waxing, threading, retinol and peels, and about allergy to fruit and latex.",
+      "why": "<b>Why every time:</b> medicines, pregnancy and recent treatments change from visit to visit. Most problems happen because nobody asked.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the list applies, or the client is not sure whether she is pregnant: no treatment today."
+    },
+    {
+      "title": "Protection and cleansing",
+      "text": "Contact lenses out, jewellery and earrings off, hair tied back. Damp pads over the eyes. Remove make-up and cleanse twice.",
+      "illustration": "face-protect.svg",
+      "why": "<b>Why:</b> the eyes are the easiest area to injure in a device treatment. Jewellery gets in the way of movement, and with electrical devices it also conducts.",
+      "check": "The eyes are covered, and the skin is clean with no make-up."
+    },
+    {
+      "title": "Degreasing and drying completely",
+      "text": "Degrease and dry completely. If the manufacturer recommends it, a drop of a thin glide oil. The client lies still, without talking.",
+      "why": "<b>Why dry:</b> on damp or oily skin the blade glides unevenly. A client who talks moves her cheeks, and that is the moment nicks happen.",
+      "check": "The skin is dry and clean, and the client is relaxed and quiet."
+    },
+    {
+      "title": "Scraping with the blade",
+      "text": "Put on gloves and fit a new blade to the handle. One hand stretches the skin well. Hold the blade at a low, steady angle, following your training, and make short strokes in the opposite direction to the stretching hand, as you learnt in training, area by area, with a small overlap. Work around moles, bumps, spots and coarse hair.",
+      "illustration": "device-stretch.svg",
+      "why": "<b>Why a low, steady angle:</b> a high angle turns the blade into a knife that cuts. Good stretching is what prevents a nick.",
+      "check": "Fine hair and dead cells collect on the blade, and the skin is smooth.",
+      "stop": "A nick, bleeding, or the client moves: stop at once. A nick: press with clean gauze, apply antiseptic and record it."
+    },
+    {
+      "title": "Short enzyme",
+      "text": "Apply a thin layer of enzyme with a soft brush, for the time in the column, with no heat. Look and ask every minute. Remove with lukewarm water.",
+      "illustration": "face-order.svg",
+      "why": "<b>Why shorter than usual:</b> after the blade the enzyme penetrates and works faster. The usual time is already too much here.",
+      "check": "Slight tingling at most, with almost no pinkness.",
+      "stop": "Stinging above 3 on a scale of 0 to 10 as rated by the client, or pinkness: remove at once."
+    },
+    {
+      "title": "Cooling",
+      "text": "A cool towel for a few minutes.",
+      "check": "The skin is calm."
+    },
+    {
+      "title": "Finish and protection",
+      "text": "Fragrance-free calming serum, followed by calming moisturiser and SPF 50. The client does not leave the salon without protection.",
+      "why": "<b>Why in winter too:</b> after exfoliation the protective layer is thinner, and sun in the first few days raises the risk of pigmentation.",
+      "check": "The skin is calm, pink at most, and protected. The client knows what to do at home."
+    },
+    {
+      "title": "Cleaning the device and records",
+      "text": "The blade goes straight into the [[sharps container]], without recapping and without cleaning. The handle is cleaned and has [[disinfection]] following the manufacturer. Record in the client file: the areas, the number of strokes per area, any nicks and what you did, the actual enzyme time, and how the skin reacted.",
+      "why": "<b>Why straight away:</b> a used blade is sharp, contaminated waste. Under the hygiene specification this book follows (1.16), an instrument that has penetrated the skin is never reused.",
+      "check": "Single-use items are in the bin, reusable parts have been cleaned, and the file is up to date."
+    }
+  ],
+  "mistakes": [
+    [
+      "The usual enzyme time after the blade",
+      "Shorter than usual."
+    ],
+    [
+      "Heat on the enzyme",
+      "No heat here."
+    ],
+    [
+      "Treating rosacea",
+      "Rosacea does not get the blade."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"You will feel something like gentle scraping. It is important that you do not talk or move your face while I use the blade.\""
+    ],
+    [
+      "During",
+      "\"One more area. Are you all right?\""
+    ],
+    [
+      "After",
+      "\"For two days, only products your skin already knows, no heat, and sunscreen.\""
+    ]
+  ],
+  "after": {
+    "items": [
+      "24 hours: no heavy make-up, sauna, swimming pool or hard exercise",
+      "No retinol, acids or home peels: for the number of days your beauty therapist wrote down for you",
+      "SPF 50 every day, and every two hours outdoors",
+      "48 hours: only products your skin already knows, no heat",
+      "A simple moisturiser twice a day"
+    ],
+    "why": "<b>What to expect:</b> light pinkness that fades within a few hours, and sometimes a feeling of tightness for up to three days. Peeling should not appear. If there is peeling, the treatment was too strong, and next time you lower the intensity."
+  },
+  "doctor": "Bruising, blisters, open sores, redness or swelling that does not go down after 48–72 hours, a new dark mark in the weeks after, or signs of infection (local heat, pus, pain that is getting worse): record it, take a photo and refer to a doctor. Itching or a rash after the enzyme (suspected allergy): refer to a doctor too.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 4–6 weeks."
+      ],
+      [
+        "Build up slowly",
+        "Only the enzyme time, and only after a calm treatment."
+      ]
+    ],
+    "why": "<b>Records you must keep at every treatment:</b> the device, the tip or solutions, the settings you chose following the manufacturer, the number of passes and how the skin reacted."
+  },
+  "tip": "On sensitive skin, use the blade only on the cheeks and jawline at the first treatment. If the skin stays calm, add the forehead and chin next time.",
+  "glossary": [
+    [
+      "dermaplaning",
+      "Exfoliation with a sterile single-use blade that scrapes away dead cells and fine facial hair at a low angle."
+    ],
+    [
+      "enzyme",
+      "A protein from a fruit or plant that breaks down the bonds between the dead cells in the top layer. It works gently, and gentle warmth increases its action."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. The skin reacts strongly to heat, rubbing and suction."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "PIH",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ],
+    [
+      "sharps container",
+      "A rigid, closed box for sharp waste such as blades. Never throw a blade into an ordinary bin."
+    ],
+    [
+      "patch test",
+      "Applying a little of the product to a small, hidden area (behind the ear or near the jawline) and checking after 24–48 hours that there is no redness, itching or swelling."
+    ],
+    [
+      "disinfection",
+      "Killing most of the bacteria on an instrument with a suitable product or with heat. Suitable for instruments that touch intact skin."
+    ]
+  ],
+  "sources": [
+    "California Board of Barbering and Cosmetology notice on dermaplaning (2022): preparation, hygiene and blade disposal",
+    "Dermaplaning guide from an international skincare company (background research, no wording copied)",
+    "Laboratory study on removal of the top layer and on product penetration after dermaplaning",
+    "Ministry of Health uniform specification (Israel, 2021): scraping and shaving count as skin penetration",
+    "2025 scientific review of the enzymes papain and bromelain (Applied Sciences)"
+  ],
+  "reviewed": null
+}
