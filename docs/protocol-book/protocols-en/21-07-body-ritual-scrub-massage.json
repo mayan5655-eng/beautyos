@@ -1,0 +1,276 @@
+{
+  "id": "21-07-body-ritual-scrub-massage",
+  "chapter": 21,
+  "chapterTitle": "Body: exfoliation, wraps, back treatments and body acne",
+  "number": "21.7",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Body ritual: scrub and massage",
+  "subtitle": "A body treatment of about an hour and a half for relaxation: about half an hour of scrub, and about an hour of body massage. The order, the pace and the quiet are part of the treatment.",
+  "tags": [
+    "Depth: skin surface and muscles, medium pressure",
+    "90 minutes",
+    "All skin types",
+    "As needed"
+  ],
+  "what": {
+    "text": "A combined treatment: a short [[opening ritual]], a body scrub (salt 21.1 or sugar 21.2), removal, and then a full body massage with oil or cream. The aim is relaxation and soft skin, not fixing a problem.",
+    "why": "<b>Why it works:</b> the scrub prepares the skin, the massage that follows glides over smooth skin, and the oil is absorbed better. Slow, steady touch relaxes the muscles and calms. A fixed order helps the client know what is coming, so she lets go faster."
+  },
+  "suits": [
+    "A client who wants rest and relaxation",
+    "A gift, a birthday, before an event",
+    "Dry or dull body skin",
+    "Fitzpatrick I–VI",
+    "Pregnancy: only after a conversation and after the first trimester, in the [[side-lying position]], as in 21.21"
+  ],
+  "contra": {
+    "items": [
+      "A suspected blood clot ([[DVT (deep vein thrombosis)]]): a swollen, hot, painful calf. Do not touch, and send her for an urgent GP appointment or to NHS 111 the same day",
+      "A temperature, an acute illness or a skin infection on the area",
+      "Heart failure or kidney failure",
+      "Active cancer, or chemotherapy or radiotherapy now",
+      "An inflamed vein (a vein that is red, hot and painful along its length)",
+      "High blood pressure that is not controlled",
+      "Wounds, sunburn, a rash or [[eczema]] in a flare: not on the area",
+      "Surgery in the last six months on an area that has not healed"
+    ],
+    "why": "<b>Why:</b> massage moves blood and fluid around the whole body. With a blood clot it can move the clot, and with a weak heart or kidneys it adds strain. With a temperature or an infection the body needs rest, not stimulation.",
+    "adapt": [
+      "Pregnancy: only after a conversation, in the stricter column, lying on her side and with no deep work on the calves (21.21)",
+      "Breastfeeding: no essential oils on the chest, and lying on her front only if she is comfortable",
+      "Varicose veins: a light stroke only over them, with no pressure",
+      "Fresh shaving: a gentle sugar scrub, and skip the shaved area"
+    ]
+  },
+  "adjust": {
+    "intro": "In the ritual, adjusting is about pressure, the scrub and the position. Decide by the {{form:body}} and the [[Fitzpatrick scale]]. When in doubt, the stricter column.",
+    "who": {
+      "s": "Pregnancy, varicose veins, thin or sensitive skin, an older client, darker skin prone to marks from friction, a first treatment.",
+      "m": "A healthy client who is used to massage.",
+      "r": "A client with tight muscles who likes firm pressure and knows the treatment."
+    },
+    "rows": [
+      [
+        "Scrub",
+        "Gentle sugar, one pass",
+        "Sugar or salt",
+        "Salt"
+      ],
+      [
+        "Massage pressure",
+        "Light, stroking",
+        "Medium",
+        "Medium to firm on the shoulders and back"
+      ],
+      [
+        "Position",
+        "On her side, or on her back with a pillow under the knees. In pregnancy, on her side only (21.21)",
+        "Back and front",
+        "Back and front"
+      ],
+      [
+        "Calves",
+        "A light stroke only",
+        "Medium",
+        "Medium"
+      ],
+      [
+        "Oil",
+        "No fragrance and no essential oils",
+        "Your choice",
+        "Your choice"
+      ],
+      [
+        "Room warmth",
+        "Pleasant, with no warm blanket",
+        "Pleasant",
+        "Pleasant"
+      ]
+    ],
+    "why": "<b>Why:</b> firm pressure on fragile blood vessels or on varicose veins can do harm, and in pregnancy the risk of a clot is higher. In the stricter column she gets the same relaxation from light pressure and a slow pace."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her not to shave the day before, to eat lightly and to arrive ten minutes early."
+      ],
+      [
+        "The room",
+        "Warm, low lighting, quiet music, a disposable sheet and warm towels ready."
+      ]
+    ],
+    "why": "<b>Why:</b> relaxation starts before the touch. A cold room or time pressure cancels it out."
+  },
+  "equipment": [
+    "A salt or sugar body scrub, a bowl for each client",
+    "Massage oil or cream, with a fragrance-free version",
+    "A disposable sheet and disposable briefs, towels, support pillows",
+    "A shower or warm damp towels",
+    "A glass of water"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "body",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and the {{form:body}}, and signs the {{form:treatment-consent}}. Ask what she likes in a massage, and whether there is an area that hurts or must not be touched.",
+      "why": "<b>Why every time:</b> medicines, blood pressure, pregnancy and the state of the skin change from one visit to the next. The answers here decide whether you treat and in which column.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the \"when not to treat\" list applies, or the client is not sure and does not want to answer: do not treat today."
+    },
+    {
+      "title": "Opening ritual",
+      "text": "The client lies on her front, covered. In pregnancy, start in the [[side-lying position]] and stay in it for the whole treatment. Rest your hands on her upper back, and take three slow breaths together. Then one long stroke from the shoulders to the feet.",
+      "why": "<b>Why:</b> a moment of quiet touch tells the body that the treatment has started and it can let go.",
+      "check": "The client's breathing slows down.",
+      "stop": "The client is not comfortable on her front: move to her back or her side."
+    },
+    {
+      "title": "Scrub",
+      "text": "About half an hour: legs, back, arms and abdomen, as in 21.1 or 21.2 and according to the column. Skip shaved areas and varicose veins.",
+      "why": "<b>Why in this order:</b> the client turns over only once, and does not get cold.",
+      "check": "The skin is slightly pink and smooth.",
+      "stop": "Stinging or red patches: remove the scrub from the area."
+    },
+    {
+      "title": "Removal",
+      "text": "A lukewarm shower without soap, or warm damp towels.",
+      "why": "<b>Why no soap:</b> the oil left from the scrub is the base for the massage.",
+      "check": "No grains are left."
+    },
+    {
+      "title": "Back and shoulder massage",
+      "text": "Warm oil in your hands, long strokes along the back, then kneading of the shoulders. Do not press on the spine itself.",
+      "why": "<b>Why not on the spine:</b> the pressure belongs on the muscles beside it. On the bone it hurts and does not relax.",
+      "check": "The muscles soften, and the client breathes deeply.",
+      "stop": "Sharp pain or numbness: lighten the pressure and move to another area."
+    },
+    {
+      "title": "Leg and arm massage",
+      "text": "From the feet upwards, long strokes. On the calves, pressure according to the column. Then the arms and hands.",
+      "why": "<b>Why upwards:</b> it is the direction in which blood and lymph return to the heart.",
+      "check": "The client is relaxed.",
+      "stop": "One calf is swollen, hot or painful: do not continue on that leg, and send her for an urgent GP appointment or to NHS 111 the same day."
+    },
+    {
+      "title": "Closing and waking up",
+      "text": "One last long stroke, cover her with a towel, and a minute of quiet. The client sits up slowly and drinks water.",
+      "why": "<b>Why slowly:</b> after an hour and a half of lying still and relaxed, getting up quickly can cause dizziness.",
+      "check": "The client is steady and feels well."
+    }
+  ],
+  "after": {
+    "items": [
+      "Drink water",
+      "Leave the oil on the skin until the evening",
+      "No sauna and no shaving for 24 hours",
+      "Mild muscle ache the next day is possible, and passes by itself"
+    ],
+    "why": "<b>Why:</b> the oil keeps softening the skin. Heat and shaving on skin that has just been scrubbed irritate it."
+  },
+  "doctor": "Urgent: a swollen, hot, painful calf needs an urgent GP appointment or NHS 111 (NHS 24 in Scotland) the same day. Shortness of breath or chest pain: call 999. Refer her to her GP for: a new lump you found by touch, a rash that does not pass within 48 hours, or pain that gets worse after the treatment.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "As needed. Regular clients: once a month."
+      ],
+      [
+        "Records you must keep",
+        "Scrub, oil, pressure, position, areas you skipped, and what the client liked."
+      ]
+    ],
+    "why": "<b>Why record it:</b> next time the client gets the same treatment she liked, without having to ask everything again."
+  },
+  "tip": "Before the treatment, ask what she does not like, not only what she likes. Touch on the feet, the abdomen or the scalp can be unpleasant for some clients, and that is the difference between a good massage and one she remembers.",
+  "glossary": [
+    [
+      "opening ritual",
+      "A short moment of quiet touch and breathing at the start of the treatment, which tells the client that she can now let go."
+    ],
+    [
+      "DVT (deep vein thrombosis)",
+      "A blood clot in a deep vein, usually in the leg. Signs: a swollen, painful, warm calf, usually in one leg. Massage can move it, so do not treat, and send her for an urgent GP appointment or to NHS 111 the same day. Breathlessness or chest pain: call 999."
+    ],
+    [
+      "side-lying position",
+      "A position with a pillow between the knees, a pillow under the bump and a pillow under the head. This keeps pressure off the abdomen and the large blood vessels."
+    ],
+    [
+      "eczema",
+      "A chronic inflammation of the skin with dryness, redness and itching. In a flare the skin is damaged, and you do not treat it."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and rarely burns."
+    ]
+  ],
+  "purpose": "To give an hour and a half of relaxation, with skin left soft by a scrub and a full body massage.",
+  "sources": [
+    "Spa menus of skincare brands: a body scrub of about half an hour, a massage of an hour, and a combined ritual (background research)",
+    "Body protocols of professional skincare brands: the structure of a scrub and massage, and keeping away from shaved areas (background research, no wording copied)",
+    "List of contraindications to massage: blood clot, temperature, heart and kidney failure, active cancer (accepted massage literature, not verified in a primary source)",
+    "A case report on massage in pregnancy: a 5 times higher risk of a blood clot, lying on the side, no deep work on the calves (PMC13537309)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "90 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface and muscles, medium pressure"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, in the stricter column, on her side"
+    ],
+    [
+      "Frequency",
+      "As needed"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Moving on to the massage without asking about pain and sensitive areas",
+      "Ask at the first consultation, and note it in her record."
+    ],
+    [
+      "Firm pressure on the calves in pregnancy",
+      "A light stroke only, as in 21.21."
+    ],
+    [
+      "Getting the client up quickly at the end",
+      "A minute of quiet, sitting up, and water."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"First a scrub, then a quick shower and a massage. Tell me if the pressure is too firm or too light.\""
+    ],
+    [
+      "During",
+      "\"Is the pressure all right?\""
+    ],
+    [
+      "After",
+      "\"Sit for a moment and have a drink. Leave the oil on your skin until this evening.\""
+    ]
+  ]
+}

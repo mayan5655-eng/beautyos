@@ -85,3 +85,8 @@
 - HEBREW: 19.22 the stricter column says "removal: soaking only", but step 3 removes builder gel with an e-file down to the
 - HEBREW: 20.3 forbids the e-file only for "diabetes with neuropathy" or poor circulation, which implies it is fine for diabetes without neuropathy. But 20.8, the protocol for every client with diabetes, rules out the e-file in all columns ("E-file, acid, callus softener ... No"). 20.3 should say diabetes of any kind, following 20.8.
 - HEBREW: 20.11 is the men's pedicure, but step 3 and step 9 of the Hebrew refer to the client in the feminine ("לקוחה"), including "ready for the next client (f)". I wrote "he/him" for this client throughout. This is a gender slip in the Hebrew, not a content contradiction.
+- HEBREW: 21.4 and 21.5, contra.why explain the heart, blood pressure, varicose veins and claustrophobia risks, but those conditions are only in "adapt" (do the stricter column), not in "items". This is consistent with the stricter column being heat-free, but the "why" reads as if they were contraindications.
+- HEBREW: 21.7 suits says pregnancy is "after the first trimester", but adapt and the glance do not mention the trimester. 21.8 and 21.9 do not mention it either.
+- HEBREW: 21.11, the Hebrew contra item lumps "a swollen, hot, painful calf, or shortness of breath" together as "medical help at once". I split them into the UK routes (same-day GP or NHS 111, or 999).
+- HEBREW: 21.12 contra sends suspected Malassezia to "a doctor", while the doctor field sends the same signs to "a dermatologist". I used "her GP" in contra and "her GP or a dermatologist" in doctor.
+- HEBREW: 21.3 contra lists "pregnancy and breastfeeding: no acid" as a contraindication item, and also lists it in adapt. This is consistent, just duplicated.

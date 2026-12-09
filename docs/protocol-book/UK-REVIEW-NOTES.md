@@ -957,3 +957,45 @@ Points for the reviewer
 - 20.17 tip contains "you can't" in quotes. The apostrophe is straight.
 - HEBREW: 20.11 is the men's pedicure, but step 3 and step 9 of the Hebrew refer to the client in the feminine ("לקוחה"), including "ready for the next client (f)". I wrote "he/him" for this client throughout. This is a gender slip in the Hebrew, not a content contradiction.
 - Coordinator: '(for comparison, not Israeli law)' changed to 'not UK law' in all English files.
+
+## Batch 40 (21.1 to 21.12)
+
+Files: protocols-en/21-01 to 21-12 (12 files). validate_en.py: 12 files, 0 problems. Chapter title from chapter-titles-en.json: "Body: exfoliation, wraps, back treatments and body acne". "lang" is placed after "status", as in the earlier files.
+Note: 21-01, 21-02 and 21-03 were picked up by the repo's own checkpoint commits (af85443, 6e10cb0) while this batch was running. I did not commit anything. The committed content is the final version.
+
+UK tags (uk_scope.json)
+- 21.3 licence: the tip opens with the verified "UK prerequisites:" paragraph, naming "the acid (AHA) version of this treatment" (the enzyme-only version is not a peel).
+- 21.12 licence (confidence low): the tip opens with the same paragraph, naming "the AHA step in this treatment". Enzyme or gommage alone would not be a peel. The reviewer should confirm that a back facial with an optional body AHA belongs in the scheme.
+- 21.11: tagged ok, with the note "aftercare or referral only". The Hebrew already makes written surgeon clearance and advanced training conditions, so no change was needed.
+- All other files are ok. There is no salicylic acid anywhere in this batch, so there is no GB 2% note.
+
+Labels
+- Reused exactly: lymphatic drainage, lymph nodes, lymphoedema, DVT (deep vein thrombosis), Fitzpatrick scale, PIH, eczema, psoriasis, isotretinoin (e.g. Roaccutane), comedones, occlusion (for the Hebrew "closed wrap (occlusion)"), skin barrier, AHA (alpha hydroxy acids), lactic acid, mandelic acid, enzyme exfoliant (for the Hebrew "enzymatic peel"), essential oils, carrier oil, thyroid gland.
+- New: mechanical exfoliation, side-lying position, keratosis pilaris, iodine, opening ritual, cellulite, lipoedema, seroma, compression garment, yeast folliculitis (Malassezia). The last label matches the one the 21.13 to 21.22 batch uses. Their keratosis pilaris and side-lying position entries match mine.
+- The DVT glossary text uses the UK route: an urgent GP appointment or NHS 111 the same day, and 999 for breathlessness or chest pain. It is the same text in every file in this batch.
+
+UK adaptations (body text)
+- Referrals: "a doctor" became "her GP", with "(if it is urgent, NHS 111, NHS 24 in Scotland)" in doctor fields where the Hebrew lists infection signs. A dermatologist referral (21.12) became "her GP or a dermatologist". In 21.12, suspected Malassezia goes to "her GP".
+- 21.4, 21.5: "chest pressure, shortness of breath or fainting during the treatment needs medical help at once" became "call 999 at once".
+- 21.6: shortness of breath or swelling of the face or lips is "call 999". A rash that does not pass within 48 hours goes to her GP. Every iodine, shellfish, seafood, thyroid and pregnancy warning is kept. I added one short clause to the thyroid contraindication: "If she is not sure, she checks with her GP before she books". That clause is not in the Hebrew.
+- 21.7 to 21.11, suspected DVT: a swollen, hot, painful calf needs an urgent GP appointment or NHS 111 the same day; breathlessness or chest pain means 999. In 21.11 this replaces the Hebrew "medical help at once" and the "say" line "straight to the ER" (A&E). The clearance is written "the surgeon's written clearance" throughout.
+- 21.10: sudden swelling in pregnancy goes to her midwife or maternity unit the same day, as in 12.1. "Refer to a qualified physiotherapist" for lymphoedema became "her GP or the lymphoedema service that treats her". The reviewer should check that this is the right UK route.
+- 21.8: essential oil warnings are kept as written: "a low amount, as the manufacturer instructs", no essential oils in pregnancy or breastfeeding or for children, and caution with citrus oils and sun. No UK limits were invented.
+- 21.1, 21.12: the Israeli Ministry of Health uniform specification stays in sources, marked "(Israel, item 1.4a)". No Israeli rule appears in body text.
+- 21.9 sources cite "EU Regulation 2024/996: the retinol limit in body products". No UK note was added, because the guide's retinol note covers face products (0.3%) and the EU body-lotion limit is lower. The reviewer may want a body-specific UK note saying Great Britain sets no retinol limit.
+
+Possible ASA issues (cellulite, wraps; the wording is about appearance and feel only, but please review)
+- 21.9 what.why: "Products with caffeine or body retinol gave a small improvement in studies." This is an efficacy claim for products. If it is used in marketing, it needs evidence.
+- 21.9 what.text/why: "the massage brings blood to the area, softens the tissue", "blood and lymph flow more slowly... Massage stimulates them", and the step 5 "helps fluid flow". These are physiological claims that could be read as medical.
+- 21.9: "a lasting improvement in appearance needs a course and maintenance", "the difference in appearance is small and builds up". Cumulative-result wording, which the ASA looks at closely for cellulite.
+- 21.9 mistakes and say: the wording explicitly denies slimming and fat removal. That is good. No inch-loss claims are made.
+- 21.4 and 21.6: weight loss after a wrap is explained as water, and the text says "do not promise slimming". 21.6 subtitle: "leaves the skin feeling taut and refreshed". I avoided "firming" because the ASA treats firming and toning as claims that need evidence.
+- 21.10: "comfort and a feeling of lightness" is cosmetic. "Mild puffiness before a period" in suits could be read as a health claim.
+- 21.8 tip: the text already warns against promising better sleep or a detox.
+
+Hebrew points
+HEBREW: 21.4 and 21.5, contra.why explain the heart, blood pressure, varicose veins and claustrophobia risks, but those conditions are only in "adapt" (do the stricter column), not in "items". This is consistent with the stricter column being heat-free, but the "why" reads as if they were contraindications.
+HEBREW: 21.7 suits says pregnancy is "after the first trimester", but adapt and the glance do not mention the trimester. 21.8 and 21.9 do not mention it either.
+HEBREW: 21.11, the Hebrew contra item lumps "a swollen, hot, painful calf, or shortness of breath" together as "medical help at once". I split them into the UK routes (same-day GP or NHS 111, or 999).
+HEBREW: 21.12 contra sends suspected Malassezia to "a doctor", while the doctor field sends the same signs to "a dermatologist". I used "her GP" in contra and "her GP or a dermatologist" in doctor.
+HEBREW: 21.3 contra lists "pregnancy and breastfeeding: no acid" as a contraindication item, and also lists it in adapt. This is consistent, just duplicated.

@@ -1,0 +1,269 @@
+{
+  "id": "21-11-post-surgery-body-drainage",
+  "chapter": 21,
+  "chapterTitle": "Body: exfoliation, wraps, back treatments and body acne",
+  "number": "21.11",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Drainage after cosmetic surgery",
+  "subtitle": "Lymphatic drainage for the body after cosmetic surgery, only when the surgeon has given the client written clearance for manual drainage, and only if you have had advanced training for it. Otherwise, refer.",
+  "tags": [
+    "Depth: skin surface, very light pressure",
+    "45–60 minutes",
+    "All skin types",
+    "As the surgeon instructs"
+  ],
+  "what": {
+    "text": "Very gentle [[lymphatic drainage]] on the body, in the period after surgery such as liposuction or a tummy tuck. You do not decide when to start or what is allowed: that is written in the clearance the surgeon gave the client. You work within the clearance, away from incisions, with very light pressure.",
+    "why": "<b>Why it works:</b> after surgery, fluid builds up in the tissue. Light, rhythmic touch helps it flow towards healthy [[lymph nodes]]. In small studies this reduced swelling after cosmetic surgery. In this period the body is at high risk of a blood clot and of infection, so the conditions here are strict."
+  },
+  "suits": [
+    "A client after cosmetic surgery on the body, with written clearance from the surgeon for manual drainage",
+    "Only when you have had advanced training in drainage after surgery",
+    "All skin types"
+  ],
+  "contra": {
+    "items": [
+      "No written clearance from the surgeon, or it is not clear: do not treat",
+      "You have not had advanced training in drainage after surgery: refer her to a qualified therapist",
+      "An open incision, stitches, a drain, discharge or a scab: do not touch the area",
+      "Heat, spreading redness, pain that is getting worse or a smell: a possible infection. Send her back to the surgeon",
+      "A soft swelling that moves under the finger ([[seroma]]), or swelling that is getting worse or is on one side only: send her back to the surgeon",
+      "A swollen, hot, painful calf: a possible blood clot ([[DVT (deep vein thrombosis)]]). An urgent GP appointment or NHS 111 the same day. Shortness of breath or chest pain: call 999",
+      "Heart or kidney failure, active cancer",
+      "Pregnancy: do not treat, and refer her to a therapist who works with the surgeon"
+    ],
+    "why": "<b>Why:</b> after surgery, healing is in the surgeon's hands. The risk of a blood clot and of infection is high in the first weeks, and drainage over an infection, a clot or a seroma can make them worse.",
+    "adapt": [
+      "Breastfeeding: the stricter column, and only as the surgeon's clearance says",
+      "An area with reduced feeling after the surgery: even lighter pressure, and ask about every area",
+      "[[compression garment]]: take it off and put it back on only as the surgeon instructed, with the client's help",
+      "Darker skin: redness is less obvious, so ask about heat and pain, and feel for warmth with the back of your hand"
+    ]
+  },
+  "adjust": {
+    "intro": "Here the surgeon's clearance sets the frame, and the table only adjusts within it. Decide by the clearance, the {{form:body}} and what you see on the skin. When in doubt, the stricter column.",
+    "who": {
+      "s": "The first weeks after surgery, a large area, reduced feeling, swelling that is still changing.",
+      "m": "Healing is progressing as the clearance describes, and the incisions are closed.",
+      "r": "A late stage, the swelling is stable and soft, and the surgeon has widened the clearance."
+    },
+    "rows": [
+      [
+        "Pressure",
+        "Very light, away from the operated area",
+        "Very light",
+        "Very light"
+      ],
+      [
+        "Areas",
+        "Only opening the nodes and nearby areas",
+        "Around the area, not on the incisions",
+        "As the clearance says"
+      ],
+      [
+        "Duration",
+        "Short, as the clearance says",
+        "As the clearance says",
+        "As the clearance says"
+      ],
+      [
+        "Frequency",
+        "Only as the clearance says",
+        "Only as the clearance says",
+        "Only as the clearance says"
+      ],
+      [
+        "Check beforehand",
+        "Look, compare both sides, warmth, questions about pain",
+        "The same",
+        "The same"
+      ],
+      [
+        "Records",
+        "A photo of the area with consent, every treatment",
+        "Every treatment",
+        "Every treatment"
+      ]
+    ],
+    "why": "<b>Why:</b> in the period after surgery, every small change matters. Regular checks and records show the trend, and let you send the client back to the surgeon early."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the first treatment",
+        "The client brings the written clearance from the surgeon. Photograph it with her consent and add it to her record."
+      ],
+      [
+        "On the day of the treatment",
+        "Ask how the week went: pain, heat, discharge, breathing, her legs."
+      ]
+    ],
+    "why": "<b>Why the clearance in the record:</b> if anything happens, the clearance shows that you worked within what the surgeon set."
+  },
+  "equipment": [
+    "Disposable gloves",
+    "A little oil or cream, or none",
+    "A disposable sheet, support pillows",
+    "A camera and a photo consent form",
+    "The written clearance from the surgeon"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "body"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and the {{form:body}}, and signs the {{form:treatment-consent}}. Read the surgeon's clearance together: when she may start, which areas, and what is not allowed. Write down the date of the surgery.",
+      "why": "<b>Why every time:</b> medicines, blood pressure, pregnancy and the state of the skin change from one visit to the next. The answers here decide whether you treat and in which column.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the \"when not to treat\" list applies, or the client is not sure and does not want to answer: do not treat today."
+    },
+    {
+      "title": "Checking before you touch",
+      "text": "Without touching: incisions closed, colour, similar swelling on both sides, soft swellings. Ask about pain and breathing. Compare the two calves.",
+      "why": "<b>Why every time:</b> infection, a seroma and a clot show up as swelling on one side, heat and pain that is getting worse. They can develop between one treatment and the next.",
+      "check": "The incisions are closed, there is no heat, no soft swelling, and the calves look alike.",
+      "stop": "An open incision, heat, a soft swelling or swelling on one side: do not treat, and send her back to the surgeon. A swollen, hot, painful calf: an urgent GP appointment or NHS 111 the same day. Shortness of breath or chest pain: call 999."
+    },
+    {
+      "title": "Opening the nodes",
+      "text": "Very light strokes at the neck, the armpit and the groin, according to the areas in the clearance.",
+      "why": "<b>Why:</b> you open the way out for the fluid before you move it.",
+      "check": "The client is at ease.",
+      "stop": "Pain or dizziness: stop."
+    },
+    {
+      "title": "Drainage around the area",
+      "text": "Area by area, from the operated area towards the healthy nodes. Do not cross incisions, and do not press on an area that is hard or painful.",
+      "why": "<b>Why not cross them:</b> on an incision that is healing, stretching and pressure can open it or harm the scar.",
+      "check": "The swelling is soft, and the skin does not go red.",
+      "stop": "Pain, redness or swelling that is getting worse: stop and record it."
+    },
+    {
+      "title": "Compression garment and getting up",
+      "text": "Help the client put the compression garment back on as the clearance says. The client sits up slowly and has a drink.",
+      "why": "<b>Why:</b> the garment is part of the healing the surgeon set. Getting up quickly after lying down can cause dizziness.",
+      "check": "The garment is in place, and the client is steady."
+    },
+    {
+      "title": "Records",
+      "text": "The date of the surgery, what the clearance says, what you saw in the check, areas, duration and reaction. A photo with consent.",
+      "why": "<b>Why:</b> the records show the surgeon and the client how the swelling is progressing, and they protect you.",
+      "check": "The records are complete and signed."
+    }
+  ],
+  "after": {
+    "items": [
+      "Compression garment, walking and drinking as the surgeon instructed",
+      "Warning signs that mean contacting the surgeon: heat, redness, discharge, pain that is getting worse",
+      "A swollen, painful calf: an urgent GP appointment or NHS 111 the same day. Shortness of breath or chest pain: call 999",
+      "No sauna, hot tub or sun on the scars until the surgeon tells the client it is fine"
+    ],
+    "why": "<b>Why:</b> in the weeks after surgery, being late to spot an infection or a clot is the big risk. The client needs to know the signs."
+  },
+  "doctor": "Call 999 at once: shortness of breath or chest pain. A swollen, hot, painful calf: an urgent GP appointment or NHS 111 (NHS 24 in Scotland) the same day. Send her back to the surgeon for: heat, spreading redness, discharge, a smell, pain that is getting worse, a soft swelling under the skin, swelling that is getting worse or is on one side, or an incision that has opened.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Only as the surgeon's clearance says. You do not lengthen or shorten the course."
+      ],
+      [
+        "Records you must keep",
+        "The clearance in her record, and at every treatment: the check, areas, duration, reaction and a photo with consent."
+      ]
+    ],
+    "why": "<b>Why so much recording:</b> this is the highest-risk treatment in the chapter. The records protect the client and you."
+  },
+  "tip": "If you do not have advanced training in drainage after surgery, the referral is the service. Build a connection with one or two qualified therapists in your area, and give the client their names. She will remember that you looked after her.",
+  "glossary": [
+    [
+      "lymphatic drainage",
+      "A very light, slow massage that helps the fluid between the cells (lymph) flow towards the lymph nodes."
+    ],
+    [
+      "lymph nodes",
+      "Small filtering stations for lymph fluid. On the body they are grouped in the armpit, the groin, behind the knee and in the neck."
+    ],
+    [
+      "seroma",
+      "A build-up of fluid under the skin at the site of surgery. It feels like a soft swelling that moves under the finger. It is treated by the surgeon."
+    ],
+    [
+      "compression garment",
+      "A tight garment the surgeon tells the client to wear after body surgery, to reduce swelling. Only the surgeon decides when it comes off."
+    ],
+    [
+      "DVT (deep vein thrombosis)",
+      "A blood clot in a deep vein, usually in the leg. Signs: a swollen, painful, warm calf, usually in one leg. Massage can move it, so do not treat, and send her for an urgent GP appointment or to NHS 111 the same day. Breathlessness or chest pain: call 999."
+    ]
+  ],
+  "purpose": "To ease swelling after cosmetic surgery on the body, within the surgeon's clearance and under strict conditions, or to refer.",
+  "sources": [
+    "Research abstract: manual lymphatic drainage reduced swelling after cosmetic surgery in small studies (PMC13641654)",
+    "List of contraindications to massage: blood clot, temperature, heart and kidney failure, active cancer (accepted massage literature, not verified in a primary source)",
+    "Research abstract: treating lymphoedema is medical treatment (PMC13486885)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45–60 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface, very light pressure"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Not in pregnancy, refer. Breastfeeding: the stricter column"
+    ],
+    [
+      "Frequency",
+      "As the surgeon instructs"
+    ],
+    [
+      "Level",
+      "Advanced training only"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Starting because the client said it is allowed",
+      "Only with written clearance in her record."
+    ],
+    [
+      "Massaging a soft swelling",
+      "A seroma belongs to the surgeon. Do not touch it, and send her back."
+    ],
+    [
+      "Skipping the comparison of the calves",
+      "At every treatment, without exception."
+    ],
+    [
+      "Taking the compression garment off for a long time",
+      "Only as the clearance says, and put it back on straight away at the end."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Before I touch anything, I would like to see the surgeon's written clearance and check the area and your legs.\""
+    ],
+    [
+      "During",
+      "\"This should feel very light. If anything hurts or pulls, tell me straight away.\""
+    ],
+    [
+      "After",
+      "\"If there is heat, redness or pain that is getting worse, phone your surgeon. A hot, swollen, painful leg: an urgent GP appointment or NHS 111 today. Shortness of breath or chest pain: call 999.\""
+    ]
+  ]
+}

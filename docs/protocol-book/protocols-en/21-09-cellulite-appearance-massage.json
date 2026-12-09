@@ -1,0 +1,271 @@
+{
+  "id": "21-09-cellulite-appearance-massage",
+  "chapter": 21,
+  "chapterTitle": "Body: exfoliation, wraps, back treatments and body acne",
+  "number": "21.9",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Manual massage for the appearance of cellulite",
+  "subtitle": "A stimulating manual massage for the thighs and buttocks, for skin that feels smoother and looks more even. Be honest: it is not slimming, it does not get rid of cellulite, and any improvement in appearance is temporary.",
+  "tags": [
+    "Depth: skin and tissue, medium pressure",
+    "45 minutes",
+    "All skin types",
+    "A course of 6–8, once a week"
+  ],
+  "what": {
+    "text": "[[cellulite]] is fat pushing up into the layer of skin, which gives a dimpled look. Almost all women have it. The massage brings blood to the area, softens the tissue and makes the skin look smoother for a while. Add a cream with caffeine if the client wants one.",
+    "why": "<b>Why it works, and how far:</b> in areas with cellulite, blood and lymph flow more slowly. Massage stimulates them, and the skin looks smoother and more even for a few days. Products with caffeine or body retinol gave a small improvement in studies. No manual treatment changes the structure of the fat, so the result is temporary."
+  },
+  "suits": [
+    "A client who is bothered by the dimpled look and understands that the improvement is temporary",
+    "Thighs, buttocks and the sides of the abdomen",
+    "As an add-on to a scrub (21.1) or a wrap",
+    "Fitzpatrick I–VI, with adjusted pressure"
+  ],
+  "contra": {
+    "items": [
+      "A suspected blood clot ([[DVT (deep vein thrombosis)]]): a swollen, hot, painful calf. Do not touch, and send her for an urgent GP appointment or to NHS 111 the same day",
+      "A temperature, an acute illness or a skin infection on the area",
+      "Heart failure or kidney failure",
+      "Active cancer, or chemotherapy or radiotherapy now",
+      "An inflamed vein (a vein that is red, hot and painful along its length)",
+      "High blood pressure that is not controlled",
+      "Prominent varicose veins on the area: do not massage over them",
+      "Heavy, painful legs with symmetrical fat build-up that does not respond to diet: suspected [[lipoedema]]. Refer her to her GP"
+    ],
+    "why": "<b>Why:</b> a stimulating massage uses fairly firm pressure. On varicose veins and on skin that bruises easily it leaves bruises. Lipoedema is painful to touch, and firm massage makes it worse.",
+    "adapt": [
+      "Pregnancy and breastfeeding: only after a conversation, in the stricter column. In pregnancy no abdomen, no inner thighs, and a light stroke only. A pregnancy massage (21.21) is usually the better choice",
+      "Darker skin or skin that bruises easily: light pressure, no pinching",
+      "A client who expects to slim: explain before you start, and if she still expects it, do not sell a course",
+      "Bruising easily, or a blood-thinning medicine: stroking and soft kneading only. If a bruise appeared at a previous treatment, do not continue the course"
+    ]
+  },
+  "adjust": {
+    "intro": "The pressure here is firmer than in a relaxing massage, so adjusting matters. Decide by the {{form:body}} and the [[Fitzpatrick scale]]. When in doubt, the stricter column.",
+    "who": {
+      "s": "Mild varicose veins, thin skin, a tendency to bruise, darker skin, pregnancy and breastfeeding, a first treatment.",
+      "m": "A healthy client, normal skin.",
+      "r": "Thick, firm tissue, a client who has already had a course with no bruising."
+    },
+    "rows": [
+      [
+        "Pressure",
+        "Light, stroking and soft kneading",
+        "Medium",
+        "Medium to firm"
+      ],
+      [
+        "Pinching and skin rolling",
+        "None",
+        "Gentle, short",
+        "As is comfortable"
+      ],
+      [
+        "Hand tools (cups, brush)",
+        "None",
+        "None",
+        "Only if you have trained with these tools, not at the first treatment"
+      ],
+      [
+        "Time on each area",
+        "Short",
+        "As planned",
+        "As planned"
+      ],
+      [
+        "Interval between treatments",
+        "One to two weeks",
+        "One week",
+        "Twice a week to once a week"
+      ],
+      [
+        "When to add pressure",
+        "Do not add",
+        "After 2 treatments with no bruising",
+        "According to the reaction"
+      ]
+    ],
+    "why": "<b>Why:</b> a bruise is a sign that the pressure is too firm for this skin. On darker skin it can leave a mark. The change in appearance does not depend on pain, so there is no need to hurt."
+  },
+  "prep": {
+    "cards": [
+      [
+        "At the consultation before the course",
+        "Explain what cellulite is, what the massage does and what it does not. Take a before photo, only with written consent."
+      ],
+      [
+        "On the day of the treatment",
+        "No shaving the day before, and drink water."
+      ]
+    ],
+    "why": "<b>Why the conversation beforehand:</b> expecting to slim is the main reason for disappointment and complaints with these treatments."
+  },
+  "equipment": [
+    "Massage oil or cream, and if chosen, a body cream with caffeine",
+    "A disposable sheet and disposable briefs, towels",
+    "A camera, fixed lighting and a photo consent form"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "body",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and the {{form:body}}, and signs the {{form:treatment-consent}}. Ask about varicose veins, bruising, blood-thinning medicines, pregnancy, and legs that hurt when touched.",
+      "why": "<b>Why every time:</b> medicines, blood pressure, pregnancy and the state of the skin change from one visit to the next. The answers here decide whether you treat and in which column.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the \"when not to treat\" list applies, or the client is not sure and does not want to answer: do not treat today."
+    },
+    {
+      "title": "Talking about expectations",
+      "text": "Explain in simple sentences: the skin can look smoother for a few days, and a lasting improvement in appearance needs a course and maintenance. It does not reduce weight and does not get rid of cellulite.",
+      "why": "<b>Why in simple words:</b> a client who understands what to expect is happy with the real result.",
+      "check": "The client understands and agrees.",
+      "stop": "She expects to slim or a permanent change: do not start a course."
+    },
+    {
+      "title": "Looking at the skin",
+      "text": "The client is in disposable briefs, covered with a towel. Uncover one area at a time and look: varicose veins, bruises, areas that are tender to touch, moles.",
+      "why": "<b>Why before you touch:</b> on broken, burnt or flaring skin, every product stings and every bit of friction makes it worse. You only see it if you look first.",
+      "check": "The skin is intact, with no cuts, sunburn or rash.",
+      "stop": "A wound, an unexplained rash, a mole that has changed or an infection: skip the area, and if needed refer her to her GP."
+    },
+    {
+      "title": "Warming the tissue",
+      "text": "Long strokes from the knee upwards, then soft kneading of the thigh and buttock.",
+      "why": "<b>Why start soft:</b> warm tissue takes pressure without pain and without bruising.",
+      "check": "The skin is pink and warm.",
+      "stop": "The client flinches with pain: lighten the pressure."
+    },
+    {
+      "title": "Stimulating work",
+      "text": "Kneading, circular movements and pressing along the thigh and buttock, always upwards, towards the groin. Pressure as the table says. Skip varicose veins.",
+      "why": "<b>Why towards the groin:</b> that is where the [[lymph nodes]] of the leg are. In that direction the movement helps fluid flow.",
+      "check": "The skin is evenly pink, with no red dots.",
+      "stop": "Small red dots or a bluish mark: the pressure is too firm. Lighten it at once."
+    },
+    {
+      "title": "Finishing and cream",
+      "text": "Long, slow strokes upwards, then apply the cream.",
+      "why": "<b>Why:</b> the strokes calm the tissue after the work, and the cream absorbs well into warm skin.",
+      "check": "The client feels well, and the skin is calm."
+    }
+  ],
+  "after": {
+    "items": [
+      "Drink water",
+      "Redness passes after an hour or two",
+      "At home: a short self-massage with cream, upwards",
+      "Moving and walking help more than any cream"
+    ],
+    "why": "<b>Why moving:</b> walking works the calf muscles, which are the natural pump for blood and lymph in the legs."
+  },
+  "doctor": "Refer her to her GP: legs that hurt when touched, with easy bruising and symmetrical fat build-up (suspected lipoedema). Bruises that appear for no reason. A swollen, hot, painful calf: an urgent GP appointment or NHS 111 (NHS 24 in Scotland) the same day. Breathlessness or chest pain: call 999.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "A course of 6–8 treatments, once a week, then maintenance once a month."
+      ],
+      [
+        "Records you must keep",
+        "Pressure, areas, reaction, and a photo every 3 treatments in the same lighting and the same position, with written consent."
+      ]
+    ],
+    "why": "<b>Why photos:</b> the difference in appearance is small and builds up slowly. Without a photo in the same lighting, neither you nor the client will see it."
+  },
+  "tip": "Always photograph in the same lighting, at the same distance and with the leg in the same position. A small change in lighting hides or adds dimples, and that misleads both of you.",
+  "glossary": [
+    [
+      "cellulite",
+      "A dimpled look in the skin of the thighs, buttocks and abdomen, from fat pushing up into the layer of skin. Almost all women have it, and it is not a disease."
+    ],
+    [
+      "lipoedema",
+      "A condition in which fat builds up symmetrically in the legs and sometimes the arms, with tenderness to touch and a tendency to bruise. It is not cellulite, and it needs a diagnosis from a doctor."
+    ],
+    [
+      "lymph nodes",
+      "Small filtering stations for lymph fluid. On the body they are grouped in the armpit, the groin, behind the knee and in the neck."
+    ],
+    [
+      "DVT (deep vein thrombosis)",
+      "A blood clot in a deep vein, usually in the leg. Signs: a swollen, painful, warm calf, usually in one leg. Massage can move it, so do not treat, and send her for an urgent GP appointment or to NHS 111 the same day. Breathlessness or chest pain: call 999."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and rarely burns."
+    ]
+  ],
+  "purpose": "To improve, for a while, how skin with cellulite looks and feels, with an honest conversation and no slimming promises.",
+  "sources": [
+    "DermNet: cellulite, definition, causes, and mixed results for devices",
+    "A review on cellulite: blood and lymph flow in the area, and caffeine and retinoid products (PMC11214470)",
+    "EU Regulation 2024/996: the retinol limit in body products",
+    "List of contraindications to massage: blood clot, temperature, heart and kidney failure, active cancer (accepted massage literature, not verified in a primary source)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Skin and tissue, medium pressure"
+    ],
+    [
+      "Skin types",
+      "All, with adjusted pressure"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, in the stricter column, no abdomen"
+    ],
+    [
+      "Frequency",
+      "A course, once a week"
+    ],
+    [
+      "Level",
+      "Experienced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Saying it slims or removes fat",
+      "Smoother-looking skin for a while, and that is all."
+    ],
+    [
+      "Pressing until it hurts and bruises",
+      "Pressure that feels pleasant to the client. The result does not depend on pain."
+    ],
+    [
+      "Massaging over varicose veins",
+      "Skip them."
+    ],
+    [
+      "Not taking a before photo",
+      "A photo before the course, with written consent."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"The massage brings blood to the area, and for most women the skin looks smoother for a few days. It does not reduce weight. Would you like to start on that basis?\""
+    ],
+    [
+      "During",
+      "\"This should feel firm but pleasant. If it hurts, tell me.\""
+    ],
+    [
+      "After",
+      "\"It is a little red now, that will pass. Water, walking, and cream with a short massage at home.\""
+    ]
+  ]
+}

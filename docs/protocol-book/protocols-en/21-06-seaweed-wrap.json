@@ -1,0 +1,267 @@
+{
+  "id": "21-06-seaweed-wrap",
+  "chapter": 21,
+  "chapterTitle": "Body: exfoliation, wraps, back treatments and body acne",
+  "number": "21.6",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Seaweed wrap",
+  "subtitle": "A seaweed body wrap that leaves the skin feeling taut and refreshed. Before every treatment, check for an allergy to [[iodine]] and for any condition of the [[thyroid gland]]. Not in pregnancy or while breastfeeding.",
+  "tags": [
+    "Depth: the skin surface only",
+    "60 minutes",
+    "Normal skin",
+    "Every 3–4 weeks"
+  ],
+  "what": {
+    "text": "Apply a seaweed paste or powder to the body and wrap for a short time. The skin feels tight and fresh after removal. The feeling is temporary, and it involves no slimming and no change in body shape.",
+    "why": "<b>Why it feels tight:</b> the seaweed dries on the skin and forms a layer that pulls it taut. That is what the client feels. Seaweed contains [[iodine]], so a client who is sensitive to iodine or whose thyroid gland is not working normally is not suitable for this treatment."
+  },
+  "suits": [
+    "A client who wants her skin to feel taut and fresh",
+    "Before an event, for how the skin feels and looks",
+    "Normal to oily skin",
+    "Fitzpatrick I–VI"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no. The iodine in seaweed is absorbed, so postpone until after breastfeeding. In the meantime, offer a gentle classic facial (3.1), or a cream wrap with no heat (21.5)",
+      "An allergy to iodine or to shellfish and seafood",
+      "A thyroid condition, or medicine for the thyroid. If she is not sure, she checks with her GP before she books",
+      "Wounds, an infection, sunburn or a rash on the area"
+    ],
+    "why": "<b>Why:</b> seaweed contains iodine, and some of it is absorbed through the skin. With a thyroid condition, an allergy or a pregnancy, you do not take that risk for a treatment that is about how the skin feels. The heat and the closed wrap add the risks of any wrap.",
+    "adapt": [
+      "Sensitive skin: a test on the inner arm 24–48 hours before, and a short time",
+      "Any client on the heart, blood pressure and varicose veins list who has no problem with iodine: seaweed at room temperature, with no closed wrap",
+      "Heart disease, heart failure or a pacemaker: no heat and no closed wrap",
+      "High blood pressure that is not controlled, or low blood pressure with dizziness: no heat",
+      "Prominent varicose veins or a history of a blood clot ([[DVT (deep vein thrombosis)]]): no heat on the legs",
+      "Claustrophobia: no closed wrap ([[occlusion]])"
+    ]
+  },
+  "adjust": {
+    "intro": "The iodine and thyroid question comes before everything else. After that, decide on the group by the {{form:body}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "The heart, blood pressure, varicose veins or claustrophobia list, sensitive skin, a first treatment.",
+      "m": "A healthy client with no sensitivity to iodine, who has already had a wrap.",
+      "r": "A client who has had a seaweed wrap with no reaction."
+    },
+    "rows": [
+      [
+        "Patch test",
+        "24–48 hours before",
+        "At the first treatment",
+        "When you change product"
+      ],
+      [
+        "Heat",
+        "No heat",
+        "Warm, not hot",
+        "Warm"
+      ],
+      [
+        "Closing the wrap",
+        "None, only a towel",
+        "A loose wrap",
+        "A full wrap, head and arms out"
+      ],
+      [
+        "Time",
+        "The manufacturer's low end",
+        "As the manufacturer says",
+        "As the manufacturer says"
+      ],
+      [
+        "Areas",
+        "Legs or back only",
+        "Legs, abdomen and arms",
+        "The whole body except the chest and face"
+      ],
+      [
+        "Interval between treatments",
+        "4 weeks",
+        "3–4 weeks",
+        "3 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> a seaweed wrap has two risks: the iodine and the heat. You deal with the first by asking and testing. You reduce the second in the stricter column, as with any wrap."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask about iodine, shellfish and seafood, the thyroid and pregnancy when she books."
+      ],
+      [
+        "On the day of the treatment",
+        "A light meal and water beforehand, and no hard workout."
+      ]
+    ],
+    "why": "<b>Why at booking:</b> a client with a thyroid problem will be offered another treatment, and will not find out on the couch."
+  },
+  "equipment": [
+    "A professional seaweed body product",
+    "A wide brush, a bowl",
+    "A disposable wrap sheet, towels, a blanket",
+    "A shower or warm damp towels",
+    "Body cream, a glass of water"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "body"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and the {{form:body}}, and signs the {{form:treatment-consent}}. Ask directly: iodine, shellfish and seafood, the thyroid, medicines, pregnancy and breastfeeding. Then heart, blood pressure, varicose veins and claustrophobia.",
+      "why": "<b>Why every time:</b> medicines, blood pressure, pregnancy and the state of the skin change from one visit to the next. The answers here decide whether you treat and in which column.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the \"when not to treat\" list applies, or the client is not sure and does not want to answer: do not treat today."
+    },
+    {
+      "title": "Looking at the skin",
+      "text": "The client is in disposable briefs, covered with a towel. Uncover one area at a time and look: wounds, rashes, varicose veins, sunburn and moles.",
+      "why": "<b>Why before you touch:</b> on broken, burnt or flaring skin, every product stings and every bit of friction makes it worse. You only see it if you look first.",
+      "check": "The skin is intact, with no cuts, sunburn or rash.",
+      "stop": "A wound, an unexplained rash, a mole that has changed or an infection: skip the area, and if needed refer her to her GP."
+    },
+    {
+      "title": "A short scrub",
+      "text": "A gentle sugar scrub (21.2) on the areas you will wrap, if she has not just shaved. Remove with water.",
+      "why": "<b>Why:</b> skin without dead cells takes the product evenly.",
+      "check": "The skin is clean and intact.",
+      "stop": "She has just shaved: skip it."
+    },
+    {
+      "title": "Applying the seaweed",
+      "text": "An even layer, area by area, avoiding the chest, the face and the groin.",
+      "why": "<b>Why even:</b> an even layer dries evenly, and the tightness feels pleasant rather than pulling.",
+      "check": "The product is at a pleasant temperature.",
+      "stop": "Itching, stinging or a rash: remove it at once and record it."
+    },
+    {
+      "title": "Wrapping and supervision",
+      "text": "According to the column. Head and arms out. Stay in the room or come back every few minutes.",
+      "why": "<b>Why supervise:</b> an allergic reaction or dizziness develops quietly.",
+      "check": "The client is breathing calmly and is comfortable.",
+      "stop": "Spreading itching, swelling, shortness of breath, a pounding heart or dizziness: open the wrap at once. Shortness of breath or swelling of the face: call 999 at once."
+    },
+    {
+      "title": "Removal",
+      "text": "Open the wrap; the client sits up slowly and showers in lukewarm water, or remove it with damp towels.",
+      "why": "<b>Why slowly:</b> after lying in the warmth, blood pressure drops.",
+      "check": "No residue is left, and the client is steady."
+    },
+    {
+      "title": "Moisturising and finishing",
+      "text": "A light body cream, and water to drink.",
+      "why": "<b>Why:</b> seaweed leaves the skin slightly dry and tight.",
+      "check": "The skin is soft, and the client feels well."
+    }
+  ],
+  "after": {
+    "items": [
+      "Drink water during the day",
+      "No sauna and no hard workout on the same day",
+      "Body cream in the evening",
+      "A rash or itching in the next few hours: contact you"
+    ],
+    "why": "<b>Why:</b> a reaction to iodine or to the product can also appear a few hours later."
+  },
+  "doctor": "Call 999 at once: shortness of breath, swelling of the face or lips, or a rash that spreads fast during or after the treatment. Refer her to her GP: a rash or itching that does not pass within 48 hours.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 3–4 weeks, or before an event. The feeling is temporary."
+      ],
+      [
+        "Records you must keep",
+        "Her answers about iodine and the thyroid, product and batch, heat, time and reaction."
+      ]
+    ],
+    "why": "<b>Why record it:</b> if a reaction appears, you will know exactly what was applied and when."
+  },
+  "tip": "The iodine question should be part of booking, not only of the consultation form. That way you do not find the problem when the client is already on the couch, and you have time to offer her a different wrap.",
+  "glossary": [
+    [
+      "iodine",
+      "A mineral found in seaweed and seafood. The thyroid gland uses it, and some people are allergic to it."
+    ],
+    [
+      "thyroid gland",
+      "A gland in the neck that controls the rate of metabolism. A condition of the thyroid changes how sensitive the body is to iodine."
+    ],
+    [
+      "occlusion",
+      "Covering the skin with plastic film, foil or a blanket, so that heat and moisture stay in. The product penetrates better, but the body also heats up."
+    ],
+    [
+      "DVT (deep vein thrombosis)",
+      "A blood clot in a deep vein, usually in the leg. Signs: a swollen, painful, warm calf, usually in one leg. Massage can move it, so do not treat, and send her for an urgent GP appointment or to NHS 111 the same day. Breathlessness or chest pain: call 999."
+    ]
+  ],
+  "purpose": "To give the skin a fresh, taut feeling, only for a client with no sensitivity to iodine and no thyroid problem.",
+  "sources": [
+    "Background research for the body chapter: body scrubs and wraps, contraindications, and no slimming or detox promises",
+    "Caution with heat wraps: heart, blood pressure, varicose veins, pregnancy and claustrophobia (accepted professional practice, not verified in a primary source)",
+    "This book's pregnancy and breastfeeding policy: what is allowed, what only after a conversation and what is postponed"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "60 minutes"
+    ],
+    [
+      "Depth",
+      "The skin surface only"
+    ],
+    [
+      "Skin types",
+      "Normal skin"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Asking about iodine only on the couch",
+      "Ask when she books."
+    ],
+    [
+      "Calling it a slimming treatment",
+      "Talk about the skin feeling taut, which is temporary."
+    ],
+    [
+      "A warm wrap for a client with varicose veins",
+      "The stricter column, no heat."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Seaweed contains iodine, so I have to ask: are you sensitive to iodine, or do you have a thyroid problem?\""
+    ],
+    [
+      "During",
+      "\"You will feel your skin tighten as the seaweed dries. That is expected. Itching is not, so if you feel any, tell me.\""
+    ],
+    [
+      "After",
+      "\"Your skin will feel fresh and taut today and tomorrow. Water, no sauna, and cream this evening.\""
+    ]
+  ]
+}
