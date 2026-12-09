@@ -73,3 +73,28 @@ Tags in uk_scope.json: 4.6 is `licence`; all the others are `ok`. Nothing here i
 - 4.10: capillaries on the nose "do not reverse without laser treatment from a doctor" comes from the source.
 - New glossary labels added here: slanted tweezers, brow mapping, desincrustation (softening gel), papules, pustules, benzoyl peroxide, retinoid, comfort treatment, androgens, referral checklist, PCOS (polycystic ovary syndrome), acne mechanica, perioral dermatitis (lower case, where 02-12 has "Perioral dermatitis"), post-workout routine, sebaceous filaments, ultrasonic spatula. The labels already used elsewhere (effleurage, lymphoedema, lymph nodes, high-level disinfection, skin barrier, alginate, cysts, comedones, PIH (post-inflammatory hyperpigmentation), Fitzpatrick scale) are spelled the same way as in the other files.
 - 3.24: "בזמן המסכה" is "During the mask" in the tag and the glance. 3.25: "בסוף טיפול פנים" is "At the end of a facial".
+
+# UK reviewer notes: protocols 4.11–4.22
+
+- Chapter title used: "Facials by skin condition" (matches the other chapter 4 batches).
+- 4.13, 4.18, 4.19 (salicylic): added the uk_scope note that a cosmetic face product in the UK may contain no more than 2% salicylic acid. In 4.13 and 4.19 I also added that the product's UK safety assessment must cover professional use. In 4.19 I added that a 20–30% BHA peel is not a compliant cosmetic. Please confirm the GB retained-regulation wording.
+- 4.16 (licence, low confidence): "UK prerequisites:" opens the tip. It says the short acid layer before the mask counts as a peel step. The scope file says an enzyme-only version would be "ok", but I did not put that in the body text. Please decide whether the UK edition should offer an enzyme-only version.
+- 4.19 (licence): "UK prerequisites:" opens the tip. The Hebrew "Under 18 with a parent's consent" adaptation stays, with a sentence added on the proposed 18+ minimum in England. The reviewer may prefer adults only.
+- 4.21 (tagged ok): it has an optional red-light (LED) step. UK-EDITION.md puts LED in the proposed green licence tier. I added no UK prerequisites paragraph because the tag says ok. Please check whether this step needs one or should be left out.
+- Possible contradictions in the source, translated as written:
+  - 4.12: pregnancy allows only niacinamide as a spot product, but the stricter column (which includes pregnancy) lists azelaic acid.
+  - 4.14: the glance says pregnancy is "Allowed, in the stricter column", but the suits and adapt lists say no azelaic acid in pregnancy, which is the core of this treatment.
+- Israel-specific sources:
+  - 4.11: the Ministry of Health uniform specification is marked "(Israel)".
+  - 4.17: "an Israeli skincare company" became "a skincare company (Israel)".
+  - No Israeli rules appear in the body text.
+- Terms to check:
+  - "frosting" for הלבנה (4.16, 4.19).
+  - "hydrocolloid patch".
+  - "cooling tools" for chilled globes or rollers.
+  - "core steps / optional steps" for the modular 4.18.
+  - "routine check" (4.20).
+  - "cosmetic brighteners" (4.22).
+  - "prescription acne cream or gel" for משחה לאקנה במרשם.
+  - "sulphur" uses British spelling.
+- New glossary labels: closed comedones, enzyme exfoliant, cooling, cooling tools, hydrocolloid patch, salicylic acid, azelaic acid, prebiotics and probiotics, microbiome, sulphur, kaolin, nodules, core steps, optional steps, routine check, red light, cosmetic brighteners.
