@@ -1,0 +1,270 @@
+{
+  "id": "19-19-curing-lamp-audit",
+  "chapter": 19,
+  "chapterTitle": "Gel, extensions, acrylic and removal",
+  "number": "19.19",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Checking the curing lamp",
+  "subtitle": "A routine quality check for every lamp in the salon: does it match the gel system you work with, is it undamaged and clean, and does the gel really cure right through in it.",
+  "tags": [
+    "Depth: equipment check",
+    "20 minutes per lamp",
+    "All skin types",
+    "Once a month and at every change of system"
+  ],
+  "purpose": "To make sure every lamp in the salon cures the gel you work with right through, and to replace it following the manufacturer before it leaves gel soft.",
+  "glance": [
+    [
+      "Time",
+      "20 minutes per lamp"
+    ],
+    [
+      "Depth",
+      "Equipment check"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed"
+    ],
+    [
+      "Frequency",
+      "Once a month and at every change of system"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "what": {
+    "text": "A [[curing lamp]] hardens gel with light. Every gel system is made for a particular kind of light, and a lamp that does not match, is dirty or has bulbs that have weakened leaves gel that looks hard on the outside and is soft inside. The check covers matching the lamp to the system, a visual check, and a cure test on a tip.",
+    "why": "<b>Why it works:</b> [[under-curing]] raises the risk of allergy, because liquid [[monomer]] is left in the gel. Reviews point to lamps that do not match or are weak, and to thick coats, as the main causes. The lamp is something you can check before a client is harmed."
+  },
+  "suits": [
+    "Every salon that works with gel polish, builder gel or polygel",
+    "When you change gel system or buy a lamp",
+    "When clients complain of lifting or of heat in the lamp"
+  ],
+  "contra": {
+    "items": [
+      "A lamp with a bulb that is out, a cracked screen, a damaged cable or unusual heating: do not use it until it is repaired or replaced",
+      "A lamp with no manufacturer's name or no instructions: do not use it for clients' gel",
+      "A home lamp bought for personal use: not at the station"
+    ],
+    "why": "<b>Why:</b> a faulty lamp cures unevenly, sometimes only on some of the fingers. Without the manufacturer's instructions there is no way to know whether it matches the system.",
+    "adapt": [
+      "A client taking a medicine that increases sensitivity to the sun: broad-spectrum sunscreen on the backs of the hands, or fingerless lamp gloves",
+      "A client with very fair skin ([[Fitzpatrick scale]] I–II) who comes every 2 weeks: the same protection, as a recommendation",
+      "Pregnancy and breastfeeding: the check itself does not involve the client. Gel for a client who is pregnant or breastfeeding only after a conversation and with good ventilation, following 19.1"
+    ]
+  },
+  "adjust": {
+    "intro": "The check is of the equipment, but the protection in the lamp changes with the client. Decide which group she belongs to by the [[Fitzpatrick scale]] and the form. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Very fair skin (Fitzpatrick I–II), medicines that increase sensitivity to the sun, a history of sun damage on the hands, a client who comes very often.",
+      "m": "Fair to medium skin (Fitzpatrick II–III), no special medicines.",
+      "r": "Darker skin (Fitzpatrick IV–VI) with no medicines that increase sensitivity to the sun."
+    },
+    "rows": [
+      [
+        "Protecting the backs of the hands",
+        "Broad-spectrum sunscreen or fingerless gloves",
+        "Offer sunscreen",
+        "On request"
+      ],
+      [
+        "Time in the lamp",
+        "Following the manufacturer, no longer",
+        "Following the manufacturer",
+        "Following the manufacturer"
+      ],
+      [
+        "Cure test on a tip",
+        "Once a month and whenever in doubt",
+        "Once a month",
+        "Once a month"
+      ],
+      [
+        "Checking the thumbs",
+        "Always separately",
+        "Always separately",
+        "Always separately"
+      ],
+      [
+        "Replacing bulbs or the lamp",
+        "Following the manufacturer",
+        "Following the manufacturer",
+        "Following the manufacturer"
+      ]
+    ],
+    "why": "<b>Why:</b> cases of skin cancer linked to curing lamps have only rarely been reported, and most studies found a low risk. Protection is a simple precaution, mainly for fair skin and for medicines that increase sensitivity to the sun. A longer time than the manufacturer's does not improve the cure, it only adds exposure and heat."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Once",
+        "A list of every lamp in the salon: manufacturer, model, date of purchase, and which gel system each one matches."
+      ],
+      [
+        "Before every check",
+        "Test tips, gel from the system, an orange stick, a pad with cleanser, the log sheet."
+      ]
+    ],
+    "why": "<b>Why:</b> without a list, an old lamp moves from station to station and nobody knows which gel it was bought for."
+  },
+  "equipment": [
+    "The list of lamps and the manufacturer's instructions for each one",
+    "Test tips",
+    "Base gel, a dark colour and top coat from the system in use",
+    "An orange stick, pads and nail plate cleanser",
+    "A cloth and a surface disinfectant",
+    "A check log"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and protection for clients",
+      "text": "The check itself is done without a client. For every client having gel services: she fills in the {{form:general}} and the {{form:nails}} and signs the {{form:treatment-consent}}, and you ask her about medicines that increase sensitivity to the sun.",
+      "why": "<b>Why:</b> a client on such a medicine needs protection on the backs of the hands in the lamp, and she does not always know that it matters.",
+      "check": "There is a question about medicines in the file of every gel client."
+    },
+    {
+      "title": "Matching the lamp to the system",
+      "text": "Compare every lamp with the gel manufacturer's instructions: is it listed there, or does it match the kind of light the gel needs. A lamp that does not match comes off the station.",
+      "why": "<b>Why:</b> a gel made for one kind of light may cure only partly in another lamp, even if that lamp looks powerful.",
+      "check": "For every lamp it is written down which system it matches."
+    },
+    {
+      "title": "Visual check and cleaning",
+      "text": "Unplug the lamp and look inside: bulbs that are out, gel stuck on, cracks. Wipe with a cloth and surface disinfectant, following the manufacturer.",
+      "why": "<b>Why:</b> gel that has dripped and stuck to a bulb blocks the light exactly where a finger rests. The lamp surface touches the client's unbroken skin, so you wipe it with surface disinfectant between clients, and at the monthly check you clean the bulbs too.",
+      "check": "All the bulbs are on, and the inside is clean and undamaged.",
+      "stop": "A bulb that is out or a crack: the lamp goes out of use until it is repaired or replaced."
+    },
+    {
+      "title": "Cure test on a tip",
+      "text": "Stick five tips onto sticks or a tip holder. Place four of them inside the lamp where the four fingers rest, and the fifth where a thumb goes when you cure thumbs separately. A thin base coat, a dark colour and a top coat, each coat cured following the manufacturer.",
+      "why": "<b>Why:</b> a dark colour blocks light more than any other colour, so it is the hard test. Five finger positions show whether there is a corner the light does not reach.",
+      "check": "Every tip has had the same time, following the manufacturer."
+    },
+    {
+      "title": "Reading the result",
+      "text": "Press on the side of each tip with an orange stick, and wipe it with a pad and cleanser. Gel that has cured right through is hard, leaves no mark, and the pad stays clean.",
+      "why": "<b>Why:</b> colour on the pad or a mark from the stick are signs of gel that has not cured right through.",
+      "check": "All the tips are hard, and the pads are clean.",
+      "stop": "One tip or more is soft or colours the pad: the lamp is not used until you have checked the positions, the bulbs and the manufacturer's instructions."
+    },
+    {
+      "title": "Recording and replacing",
+      "text": "Write in the log: date, lamp, system, result, who checked. Compare with the date of purchase and the manufacturer's instructions on replacing bulbs or the lamp, and set the date of the next check.",
+      "why": "<b>Why:</b> bulbs weaken gradually, and you cannot see it by eye. A log shows a trend before it becomes a problem for a client.",
+      "check": "The log is complete, and there is a date for the next check."
+    }
+  ],
+  "after": {
+    "items": [
+      "For a client on medicines that increase sensitivity to the sun: sunscreen on the backs of the hands on gel days",
+      "Strong heat or burning in the lamp: tell you during the treatment",
+      "Do not use a home lamp between treatments"
+    ],
+    "why": "<b>Why:</b> strong heat in the lamp is sometimes a sign of a coat that is too thick, and a weak home lamp leaves gel soft on the nail."
+  },
+  "doctor": "Refer her to her GP if you see: a mark on the skin on the back of the hand or the fingers that has changed in shape, colour or size, or a sore that does not heal. Itching, cracks or blisters on the fingertips or the eyelids after gel (her GP can refer her to a dermatologist for [[allergy patch tests]]). A red, hot, swollen and painful nail fold (the same day, or NHS 111, NHS 24 in Scotland, if she cannot be seen that day).",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "A cure test once a month, at every change of system or lamp, and whenever clients complain of lifting or heat."
+      ],
+      [
+        "Records you must keep",
+        "A log for every lamp: date, system, result, cleaning, bulb replacement."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> if a client develops an allergy, the log shows that the lamp was checked and the gel cured. That protects you."
+  },
+  "tip": "Keep each month's five test tips in a bag with the date. If one day a new tip comes out soft, you can compare it with the earlier tips and see whether the lamp weakened gradually or something sudden happened.",
+  "glossary": [
+    [
+      "curing lamp",
+      "A lamp that hardens gel with light. Every gel system is made for a particular lamp, and a lamp that does not match leaves the gel soft inside."
+    ],
+    [
+      "under-curing",
+      "A layer of gel that has not hardened right through, because it is too thick, the lamp does not match the gel or the time was too short. Liquid monomer is left in it, which irritates the skin and raises the risk of allergy."
+    ],
+    [
+      "monomer",
+      "The liquid product that has not yet hardened. In gel it is inside the bottle, in acrylic it is the liquid in the dappen dish. Monomer on the skin is the main cause of allergy."
+    ],
+    [
+      "sticky layer",
+      "A thin, sticky layer left on the surface of some gels after curing, also called the inhibition layer. In some systems you wipe it off at the end. It still contains uncured product, so you never touch it with your hand."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury next to the nail more easily leaves a dark mark."
+    ],
+    [
+      "allergy patch tests",
+      "A test done by a dermatologist: patches with different substances are stuck on the back for a few days, to find out exactly which substance causes the allergy."
+    ],
+    [
+      "nail fold",
+      "The skin that surrounds the base of the nail and its sides. Together with the cuticle it seals the root of the nail against water and bacteria."
+    ]
+  ],
+  "sources": [
+    "Review on gel polish safety: damage to the plate, allergy to HEMA, under-curing and lamps (PMC13217139)",
+    "Systematic review of skin disease from nail products and how common HEMA is in products (PMC12539760)",
+    "Ministry of Health uniform specification for item 1.4a (Israel; non-medical body treatments, manicure and pedicure): hygiene, disinfection and sterilisation",
+    "Gel and acrylic manufacturers' guidance on use and removal (background research, no wording copied): a matching lamp, soaking, no peeling",
+    "General professional knowledge of nail technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "mistakes": [
+    [
+      "Buying a \"stronger\" lamp instead of a matching one",
+      "The lamp the gel manufacturer names."
+    ],
+    [
+      "Testing only with a pale colour",
+      "Test with a dark colour, the hard test."
+    ],
+    [
+      "Adding time in the lamp to be on the safe side",
+      "Time following the manufacturer, and check the lamp."
+    ],
+    [
+      "Scraping gel off the bulb with a knife",
+      "A cloth and a product following the manufacturer, after unplugging."
+    ],
+    [
+      "Not writing it down",
+      "A log for every lamp, every check."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Do you take any regular medicine? Some medicines increase sensitivity to light, and then I recommend sunscreen on the backs of your hands.\""
+    ],
+    [
+      "During",
+      "\"This lamp was checked this month with the gel I work with.\""
+    ],
+    [
+      "After",
+      "\"If you felt strong heat in the lamp, tell me next time. It helps me judge the thickness of the coats.\""
+    ]
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "reviewed": null
+}

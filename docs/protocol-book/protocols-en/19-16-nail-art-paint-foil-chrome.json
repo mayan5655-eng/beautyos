@@ -1,0 +1,304 @@
+{
+  "id": "19-16-nail-art-paint-foil-chrome",
+  "chapter": 19,
+  "chapterTitle": "Gel, extensions, acrylic and removal",
+  "number": "19.16",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Nail art: painting, foil and chrome",
+  "subtitle": "Artistic design on gel: painting with a fine brush, transferring [[foil]] and rubbing in [[chrome powder]]. The powders are very fine and float in the air, so you work with extraction and small amounts.",
+  "tags": [
+    "Depth: on the nail plate only",
+    "An extra 15–45 minutes",
+    "All skin types",
+    "Every 2–3 weeks"
+  ],
+  "purpose": "To add artistic design to gel polish without exposing the skin and the lungs to powders and uncured gel.",
+  "glance": [
+    [
+      "Time",
+      "An extra 15–45 minutes"
+    ],
+    [
+      "Depth",
+      "On the nail plate only"
+    ],
+    [
+      "Skin types",
+      "All, darker skin in the stricter column"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "After a conversation, with good ventilation"
+    ],
+    [
+      "Frequency",
+      "Every 2–3 weeks"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "what": {
+    "text": "Nail art is built between the colour coat and the top coat of gel polish (19.1). Painting is done with colour gel and a fine brush. Foil is transferred onto a sticky layer. Chrome is a powder that you rub onto cured gel until it has a mirror shine. At the end everything is sealed under the top coat.",
+    "why": "<b>Why it works:</b> the design itself does not touch the nail, it sits inside the gel layers. There are two risks: fine powder that rises into the air, and extra coats that do not cure right through."
+  },
+  "suits": [
+    "A gel polish client who wants a special design",
+    "Events and holidays",
+    "A technician who has mastered gel polish (19.1)"
+  ],
+  "contra": {
+    "items": [
+      "A known allergy to gel or acrylic, or a reaction in the past (itching, swelling, cracks or blisters around the nail or on the eyelids): no coating. Regular polish or nail care only, and continue following 19.20",
+      "Inflammation of the [[nail fold]] (red, hot, swollen, painful, perhaps pus): do not treat the finger, and refer her to her GP the same day (see 18.21)",
+      "A thick, yellow, green or crumbling nail: no coating, and refer her (see 18.19 and 18.20)",
+      "A cut, open wound or bleeding crack on the finger: do not work on the finger until it has closed",
+      "Asthma that gets worse with dust: no chrome powders and no dry glitter. Painting and foil only"
+    ],
+    "why": "<b>Why:</b> dust from the nail station is linked to asthma, wheezing and a tight chest. Chrome powder is especially fine and stays in the air.",
+    "adapt": [
+      "Under 16: no gel, by this book's policy. Painting and stickers on regular polish only, with written parental consent on the {{form:minor-consent}} and a parent present (see 18.7)",
+      "Darker skin ([[Fitzpatrick scale]] IV–VI): a scratch or a heat burn in the fold can leave a dark mark ([[PIH]]). Work in the stricter column",
+      "Pregnancy and breastfeeding: only after a conversation. Extraction running and good ventilation, and check that the smell does not bother her. If she has nausea, switch to regular polish or postpone"
+    ]
+  },
+  "adjust": {
+    "intro": "This service is built on gel, so the same rules apply: how much you work on the plate and the fold. Before anything else, decide which group the client belongs to by the [[Fitzpatrick scale]], the form and what you see when you check her hands. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "A thin or soft nail, dry or cracked skin around the nail, a history of eczema, darker skin (Fitzpatrick IV–VI), a client new to this service, pregnancy and breastfeeding.",
+      "m": "A nail of normal thickness, fair to medium skin (Fitzpatrick II–III), no previous reaction.",
+      "r": "A strong nail in a regular client who has had gel with no reaction."
+    },
+    "rows": [
+      [
+        "Powders",
+        "No powders, or a tiny amount with extraction",
+        "A small amount, extraction running",
+        "A small amount, extraction running"
+      ],
+      [
+        "Design coats",
+        "As few as possible",
+        "As the design needs, thin",
+        "As the design needs, thin"
+      ],
+      [
+        "Gap from the skin",
+        "A wide clean gap",
+        "A thin clean gap",
+        "A thin clean gap"
+      ],
+      [
+        "Curing",
+        "Following the manufacturer, every coat, thumbs separately",
+        "Following the manufacturer, every coat",
+        "Following the manufacturer, every coat"
+      ],
+      [
+        "Tool for applying powder",
+        "A single-use sponge applicator",
+        "A single-use sponge applicator or a clean brush kept for it",
+        "A single-use sponge applicator or a clean brush kept for it"
+      ],
+      [
+        "Gap between treatments",
+        "At least 3 weeks",
+        "2–3 weeks",
+        "2–3 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> any powder that rises into the air is breathed in by both of you. Every extra coat raises the chance of [[under-curing]]. On darker skin a scratch in the fold leaves a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before every client",
+        "Extraction running, powders in closed jars, a small amount taken out onto a single-use dish, single-use sponge applicators."
+      ],
+      [
+        "At the end of the day",
+        "Wipe the station with a damp cloth and do not shake dust into the air."
+      ]
+    ],
+    "why": "<b>Why:</b> powder in an open jar spreads with every movement of the hand. Shaking or blowing lifts it up to face height."
+  },
+  "equipment": [
+    "Gel polish, colour gel for painting, top coat from the same system",
+    "Fine brushes for painting",
+    "[[foil]] and [[chrome powder]] in closed jars",
+    "Single-use sponge applicators and a single-use dish for the powder",
+    "A matching [[curing lamp]]",
+    "[[local extraction]], [[nitrile gloves]]",
+    "A damp cloth for cleaning up dust"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask her to rest her hands on the towel, backs of the hands up, and check every finger in strong light: the colour of the plate, thickness, the [[nail fold]], wounds, and dry or cracked skin on the fingertips. Agree on the design and on how many nails will have it, and ask about asthma.",
+      "why": "<b>Why:</b> the nail form asks about any previous reaction to gel. Itching or cracks on the fingertips and on the eyelids are sometimes the first sign of allergy, and the client does not always connect them with her nails.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "There has been a previous reaction to gel or acrylic, a red, swollen fold, or a thick, crumbling nail: do not go on."
+    },
+    {
+      "title": "Base coat and colour",
+      "text": "Preparation, base coat and colour coats as in 19.1, including a clean gap from the skin and full curing.",
+      "why": "<b>Why:</b> the design sits on the colour. If the base is not good, everything lifts together.",
+      "check": "Even, hard colour, and the skin is clean."
+    },
+    {
+      "title": "Painting",
+      "text": "Dip the tip of the fine brush lightly in colour gel. Rest the little finger of your painting hand on the table or on one of the client's fingers, and let only the tip of the brush touch the nail. Every line in one continuous stroke. After every element, cure following the manufacturer.",
+      "why": "<b>Why:</b> a hand that is resting does not shake. Thin painting gel cures quickly, but if you pile up several elements before curing, they smear into each other.",
+      "check": "The lines are clean and fine, and every element is hard before the next.",
+      "stop": "Painting gel has touched the skin: clean it with a wrapped stick before the lamp."
+    },
+    {
+      "title": "Foil",
+      "text": "If the system leaves a [[sticky layer]], lay the foil on the nail shiny side up, rub it with the tip of an orange stick from the centre outwards, and lift it off in one quick movement. If there is no sticky layer, use a foil adhesive made for the same system and cure following the manufacturer.",
+      "why": "<b>Why:</b> the foil sticks only to a sticky surface. A sticky layer that touches the skin is an exposure, so you work on the nail only.",
+      "check": "The foil has transferred evenly, with no large tears."
+    },
+    {
+      "title": "Chrome",
+      "text": "The client's hands over the extraction. Apply a no-wipe top coat (one with no sticky layer) and cure following the manufacturer. Take a tiny amount of powder out onto a single-use dish and close the jar. Dip a sponge applicator in the powder and rub in small movements over the nail until it shines. Brush the excess towards the extraction.",
+      "why": "<b>Why:</b> a tiny amount is enough for the whole hand. Any excess flies into the air or stays on the skin. Brush towards the extraction, never blow.",
+      "check": "An even shine, and the skin around the nail is free of powder.",
+      "stop": "The client coughs or sneezes: stop, ventilate the room, and do not go on with chrome."
+    },
+    {
+      "title": "Sealing",
+      "text": "A thin top coat that wraps the whole design and seals the edge of the tip. With chrome, take care to seal the edges of the powder too. Cure following the manufacturer's instructions, the hand flat in the centre of the lamp, and the thumbs separately, facing the lamp.",
+      "why": "<b>Why:</b> a design that is not sealed peels off, and powder that is not sealed wears away into the air and onto the skin.",
+      "check": "The surface of the nail is smooth, with no ridges of foil or powder."
+    },
+    {
+      "title": "Cleaning the station",
+      "text": "Sponge applicators and the dish in the bin with a lid. Wipe the station with a damp cloth. Take your gloves off the right way and wash your hands.",
+      "why": "<b>Why:</b> powder on a dry table rises into the air with every movement. A damp cloth catches it.",
+      "check": "There is no visible powder on the table."
+    }
+  ],
+  "after": {
+    "items": [
+      "Cuticle oil every day",
+      "Gloves for washing up and cleaning",
+      "Do not peel off a design that lifts: book a removal",
+      "Itching or redness around the nails or on the eyelids: contact you straight away"
+    ],
+    "why": "<b>Why:</b> a design adds coats, and peeling them off takes more of the plate."
+  },
+  "doctor": "Refer her to her GP if you see: a red, hot, swollen and painful nail fold (the same day, or NHS 111, NHS 24 in Scotland, if she cannot be seen that day). A thick, yellow, green or crumbling nail. Itching, cracks or blisters on the fingertips or the eyelids after gel or acrylic (her GP can refer her to a dermatologist for [[allergy patch tests]]). A new dark band in the nail.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Together with gel polish, every 2–3 weeks."
+      ],
+      [
+        "Records you must keep",
+        "Which powders and foils, the gel system, and whether there was any reaction on the skin or in her breathing."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> a photo of the design, with consent, is both a portfolio and a record if the client wants it again."
+  },
+  "tip": "Keep a small jar of your own for each powder, and fill it from the large pack outside working hours, next to the extraction. During the treatment only the small jar is opened, and almost no powder flies about.",
+  "glossary": [
+    [
+      "foil",
+      "A thin metallic sheet that transfers colour or shine onto a sticky layer of gel."
+    ],
+    [
+      "chrome powder",
+      "A very fine powder that you rub onto gel to get a mirror finish. It spreads into the air easily."
+    ],
+    [
+      "sticky layer",
+      "A thin, sticky layer left on the surface of some gels after curing, also called the inhibition layer. In some systems you wipe it off at the end. It still contains uncured product, so you never touch it with your hand."
+    ],
+    [
+      "under-curing",
+      "A layer of gel that has not hardened right through, because it is too thick, the lamp does not match the gel or the time was too short. Liquid monomer is left in it, which irritates the skin and raises the risk of allergy."
+    ],
+    [
+      "curing lamp",
+      "A lamp that hardens gel with light. Every gel system is made for a particular lamp, and a lamp that does not match leaves the gel soft inside."
+    ],
+    [
+      "local extraction",
+      "An extractor that sits right at the station, under or next to the client's hands, and catches dust and vapour before they rise into the air you breathe."
+    ],
+    [
+      "nitrile gloves",
+      "Disposable gloves made of synthetic rubber. They stand up to nail products better than latex and do not cause latex allergy."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury next to the nail more easily leaves a dark mark."
+    ],
+    [
+      "PIH",
+      "A dark mark left after an injury, a burn or irritation of the skin. Common on darker skin and can last for months."
+    ],
+    [
+      "allergy patch tests",
+      "A test done by a dermatologist: patches with different substances are stuck on the back for a few days, to find out exactly which substance causes the allergy."
+    ],
+    [
+      "nail fold",
+      "The skin that surrounds the base of the nail and its sides. Together with the cuticle it seals the root of the nail against water and bacteria."
+    ]
+  ],
+  "sources": [
+    "Health and Safety Authority (Ireland): safety at the nail station, dust, vapours, gloves and blood-borne viruses",
+    "French National Research and Safety Institute (INRS): ventilation, dust extraction and masks at the nail station",
+    "Survey of air quality in nail salons in Boston: ventilation, vapours and dust (PMC4008780)",
+    "Review on gel polish safety: damage to the plate, allergy to HEMA, under-curing and lamps (PMC13217139)",
+    "General professional knowledge of nail technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "mistakes": [
+    [
+      "Opening a jar of powder over the hand",
+      "A tiny amount onto a dish, and the jar is closed."
+    ],
+    [
+      "Blowing away the excess powder",
+      "A brush towards the extraction."
+    ],
+    [
+      "Several elements before curing",
+      "Cure after every element."
+    ],
+    [
+      "Foil on a sticky layer that touched the skin",
+      "Work on the nail only, with a clean gap."
+    ],
+    [
+      "Not sealing the edges of the chrome",
+      "The top coat wraps the whole design."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This powder is very fine, so I work with extraction and a small amount. If anything tickles your throat, tell me.\""
+    ],
+    [
+      "During",
+      "\"Every detail is cured on its own in the lamp, so it does not smear.\""
+    ],
+    [
+      "After",
+      "\"The design is sealed under the top coat. If anything starts to peel, do not pull it, come to me.\""
+    ]
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "minor-consent",
+    "pregnancy"
+  ],
+  "reviewed": null
+}

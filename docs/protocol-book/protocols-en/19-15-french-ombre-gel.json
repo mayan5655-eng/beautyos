@@ -1,0 +1,292 @@
+{
+  "id": "19-15-french-ombre-gel",
+  "chapter": 19,
+  "chapterTitle": "Gel, extensions, acrylic and removal",
+  "number": "19.15",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "French and ombre in gel",
+  "subtitle": "Two design techniques on the same safety base as gel polish: a clean white line at the tip, or a soft colour fade from the base to the tip. The colour changes, the rules do not.",
+  "tags": [
+    "Depth: on the nail plate only",
+    "75–90 minutes",
+    "All skin types",
+    "Every 2–3 weeks"
+  ],
+  "purpose": "To create a French or ombre design in gel polish with thin coats that cure right through and do not touch the skin.",
+  "glance": [
+    [
+      "Time",
+      "75–90 minutes"
+    ],
+    [
+      "Depth",
+      "On the nail plate only"
+    ],
+    [
+      "Skin types",
+      "All, darker skin in the stricter column"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "After a conversation, with good ventilation"
+    ],
+    [
+      "Frequency",
+      "Every 2–3 weeks"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "what": {
+    "text": "A French is a nail in a natural shade with a line of colour at the tip. An ombre is a soft fade between two shades, from the base to the tip. Both are built on the same preparation, base coat and top coat as regular gel polish (19.1). The only difference is the colour coats in the middle.",
+    "why": "<b>Why it works:</b> a design adds coats, and every extra coat is another chance of a thick coat or of gel on the skin. So every design coat is thin and is cured before the next, and at the end one top coat seals everything."
+  },
+  "suits": [
+    "A gel polish client who wants a subtle or festive look",
+    "A healthy natural nail or a builder gel structure",
+    "A technician who has mastered gel polish (19.1)"
+  ],
+  "contra": {
+    "items": [
+      "A known allergy to gel or acrylic, or a reaction in the past (itching, swelling, cracks or blisters around the nail or on the eyelids): no coating. Regular polish or nail care only, and continue following 19.20",
+      "Inflammation of the [[nail fold]] (red, hot, swollen, painful, perhaps pus): do not treat the finger, and refer her to her GP the same day (see 18.21)",
+      "A thick, yellow, green or crumbling nail: no coating, and refer her (see 18.19 and 18.20)",
+      "A cut, open wound or bleeding crack on the finger: do not work on the finger until it has closed",
+      "A nail lifting from its bed ([[onycholysis]]): do not coat the lifted area (see 18.18)"
+    ],
+    "why": "<b>Why:</b> a design does not change the risk of the gel. Everything that is ruled out for gel polish is ruled out here too.",
+    "adapt": [
+      "Darker skin ([[Fitzpatrick scale]] IV–VI): a scratch or a heat burn in the fold can leave a dark mark ([[PIH]]). Work in the stricter column",
+      "Pregnancy and breastfeeding: only after a conversation. Extraction running and good ventilation, and check that the smell does not bother her. If she has nausea, switch to regular polish or postpone"
+    ]
+  },
+  "adjust": {
+    "intro": "This service is built on gel, so the same rules apply: how much you work on the plate and the fold. Before anything else, decide which group the client belongs to by the [[Fitzpatrick scale]], the form and what you see when you check her hands. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "A thin or soft nail, dry or cracked skin around the nail, a history of eczema, darker skin (Fitzpatrick IV–VI), a client new to this service, pregnancy and breastfeeding.",
+      "m": "A nail of normal thickness, fair to medium skin (Fitzpatrick II–III), no previous reaction.",
+      "r": "A strong nail in a regular client who has had gel with no reaction."
+    },
+    "rows": [
+      [
+        "Removing the shine",
+        "A soft buffer, one pass",
+        "A buffer, one or two passes",
+        "A buffer, up to two passes"
+      ],
+      [
+        "Number of design coats",
+        "As few as possible, very thin coats",
+        "Thin",
+        "Thin"
+      ],
+      [
+        "Sponge for ombre",
+        "A single-use sponge, gentle dabbing",
+        "A single-use sponge",
+        "A single-use sponge or a brush"
+      ],
+      [
+        "Gap from the skin",
+        "A wide clean gap",
+        "A thin clean gap",
+        "A thin clean gap"
+      ],
+      [
+        "Curing",
+        "Following the manufacturer, every coat, thumbs separately",
+        "Following the manufacturer, every coat",
+        "Following the manufacturer, every coat"
+      ],
+      [
+        "Gap between treatments",
+        "At least 3 weeks",
+        "2–3 weeks",
+        "2–3 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> more coats mean a thicker coating. Removing a thick coating needs more soaking and more work on the plate. On darker skin a scratch in the fold leaves a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the first day",
+        "Practise the French line and the ombre fade on tips until the line is even on every finger."
+      ],
+      [
+        "Before every client",
+        "A matching lamp, colours from the same system, single-use sponges, extraction running."
+      ]
+    ],
+    "why": "<b>Why:</b> practising on the client leads to corrections, and corrections in gel mean more coats and more cleaning next to the skin."
+  },
+  "equipment": [
+    "Base, colours and top coat from the same system",
+    "A matching [[curing lamp]]",
+    "A fine, flat brush for the French line",
+    "A single-use sponge for ombre",
+    "A wrapped stick for cleaning up",
+    "A single-use file and buffer",
+    "[[nitrile gloves]], extraction"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask her to rest her hands on the towel, backs of the hands up, and check every finger in strong light: the colour of the plate, thickness, the [[nail fold]], wounds, and dry or cracked skin on the fingertips. Agree on the design and the shades before you start.",
+      "why": "<b>Why:</b> the nail form asks about any previous reaction to gel. Itching or cracks on the fingertips and on the eyelids are sometimes the first sign of allergy, and the client does not always connect them with her nails.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "There has been a previous reaction to gel or acrylic, a red, swollen fold, or a thick, crumbling nail: do not go on."
+    },
+    {
+      "title": "Preparation and base coat",
+      "text": "Prepare the plate and apply the base coat exactly as in 19.1: push back the cuticle, a soft buffer, cleaning, a thin base coat, a clean gap, sealing the tip, curing.",
+      "why": "<b>Why:</b> a good design does not hold on poor preparation.",
+      "check": "A thin, hard base coat, and the skin is clean."
+    },
+    {
+      "title": "French: the base shade",
+      "text": "A thin coat of a semi-sheer natural shade over the whole nail, and cure.",
+      "why": "<b>Why:</b> the shade evens out the colour of the plate, and the line will stand out on it.",
+      "check": "The shade is even."
+    },
+    {
+      "title": "French: the line",
+      "text": "Hold the client's finger turned slightly to the side. Place the fine brush at one side of the tip, and draw one continuous arc to the other side, following the natural line of the tip. Clean up the line of the arc with a clean brush if needed, before curing.",
+      "why": "<b>Why:</b> one stroke comes out smoother than three short ones. The line follows the natural tip, so it looks natural.",
+      "check": "The line is at the same height and in the same arc on every finger.",
+      "stop": "The gel runs onto the skin at the side: clean it with a wrapped stick before the lamp."
+    },
+    {
+      "title": "Ombre: two shades",
+      "text": "A thin coat of the lighter shade over the whole nail, and cure. Paint the second shade onto a single-use sponge, dab it once on paper, then dab gently on the half of the nail nearest the tip. Move the sponge slightly with each dab to soften the edge.",
+      "why": "<b>Why:</b> a sponge with the excess taken off on paper leaves a thin coat. A thick coat from the sponge leaves bubbles and stays soft inside.",
+      "check": "The fade is soft, with no sharp line.",
+      "stop": "Colour on the skin from the sponge: clean it before the lamp."
+    },
+    {
+      "title": "Curing the design",
+      "text": "Cure following the manufacturer's instructions, the hand flat in the centre of the lamp, and the thumbs separately, facing the lamp. If the fade is not soft enough yet, another thin coat with the sponge, and cure.",
+      "why": "<b>Why:</b> every design coat is cured on its own. Coats piled up before curing do not get full light.",
+      "check": "The design is hard and does not smear when you touch it with a stick."
+    },
+    {
+      "title": "Top coat and finish",
+      "text": "A thin top coat over the whole nail, including the edge of the tip, and cure. Wipe off the [[sticky layer]] if there is one, without touching the skin. Cuticle oil. Sponges and pads in the bin with a lid.",
+      "why": "<b>Why:</b> the top coat smooths all the design coats into one layer and seals the tip.",
+      "check": "The nail is smooth and glossy, and the line or the fade is the same on every finger."
+    }
+  ],
+  "after": {
+    "items": [
+      "Cuticle oil every day",
+      "Gloves for washing up and cleaning",
+      "Do not peel it off: book a removal",
+      "Itching or redness around the nails or on the eyelids: contact you straight away"
+    ],
+    "why": "<b>Why:</b> a design is several coats of gel. Peeling them off tears the plate with them."
+  },
+  "doctor": "Refer her to her GP if you see: a red, hot, swollen and painful nail fold (the same day, or NHS 111, NHS 24 in Scotland, if she cannot be seen that day). A thick, yellow, green or crumbling nail. Itching, cracks or blisters on the fingertips or the eyelids after gel or acrylic (her GP can refer her to a dermatologist for [[allergy patch tests]]). A new dark band in the nail.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 2–3 weeks, with removal by soaking (19.2)."
+      ],
+      [
+        "Records you must keep",
+        "The shades and the system, the number of coats, and whether gel touched the skin."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> recorded shades let you repeat exactly the same design."
+  },
+  "tip": "For a French, paint both little fingers first. If the line comes out well on the smallest, roundest nail, you know exactly which arc to paint on the rest.",
+  "glossary": [
+    [
+      "curing lamp",
+      "A lamp that hardens gel with light. Every gel system is made for a particular lamp, and a lamp that does not match leaves the gel soft inside."
+    ],
+    [
+      "sticky layer",
+      "A thin, sticky layer left on the surface of some gels after curing, also called the inhibition layer. In some systems you wipe it off at the end. It still contains uncured product, so you never touch it with your hand."
+    ],
+    [
+      "under-curing",
+      "A layer of gel that has not hardened right through, because it is too thick, the lamp does not match the gel or the time was too short. Liquid monomer is left in it, which irritates the skin and raises the risk of allergy."
+    ],
+    [
+      "onycholysis",
+      "The plate comes away from the skin underneath it and looks white and opaque. The part that has lifted does not stick down again, it has to grow out."
+    ],
+    [
+      "nitrile gloves",
+      "Disposable gloves made of synthetic rubber. They stand up to nail products better than latex and do not cause latex allergy."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury next to the nail more easily leaves a dark mark."
+    ],
+    [
+      "PIH",
+      "A dark mark left after an injury, a burn or irritation of the skin. Common on darker skin and can last for months."
+    ],
+    [
+      "allergy patch tests",
+      "A test done by a dermatologist: patches with different substances are stuck on the back for a few days, to find out exactly which substance causes the allergy."
+    ],
+    [
+      "nail fold",
+      "The skin that surrounds the base of the nail and its sides. Together with the cuticle it seals the root of the nail against water and bacteria."
+    ]
+  ],
+  "sources": [
+    "Review on gel polish safety: damage to the plate, allergy to HEMA, under-curing and lamps (PMC13217139)",
+    "Gel and acrylic manufacturers' guidance on use and removal (background research, no wording copied): a matching lamp, soaking, no peeling",
+    "General professional knowledge of nail technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "mistakes": [
+    [
+      "A French line in several short strokes",
+      "One continuous stroke from side to side."
+    ],
+    [
+      "A sponge loaded with colour",
+      "Dab once on paper before the nail."
+    ],
+    [
+      "Several design coats before curing",
+      "Every coat is cured on its own."
+    ],
+    [
+      "Cleaning colour off the skin after the lamp",
+      "Clean it while it is still liquid."
+    ],
+    [
+      "Skipping sealing the tip with the top coat",
+      "The top coat also goes over the edge."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Let us choose the shades together. The design sits on the same base as regular gel.\""
+    ],
+    [
+      "During",
+      "\"I am dabbing gently with a sponge. If there is colour on the skin, I clean it straight away.\""
+    ],
+    [
+      "After",
+      "\"A design is not peeled off either. When you want to change it, we will remove it by soaking.\""
+    ]
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "reviewed": null
+}
