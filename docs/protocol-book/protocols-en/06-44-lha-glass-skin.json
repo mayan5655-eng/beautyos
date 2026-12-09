@@ -1,0 +1,363 @@
+{
+  "id": "06-44-lha-glass-skin",
+  "chapter": 6,
+  "chapterTitle": "Chemical peels",
+  "number": "6.44",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "LHA peel for texture and glow (\"glass skin\")",
+  "subtitle": "An oil-loving derivative of salicylic acid that exfoliates gently, cell by cell: for uneven texture, pores and dull skin. \"Glass skin\" is a look clients ask for, not a result you can promise.",
+  "tags": [
+    "Depth: very superficial",
+    "40–50 minutes",
+    "All skin tones",
+    "Course: 4–6 treatments"
+  ],
+  "what": {
+    "text": "[[LHA]] (capryloyl salicylic acid) is a derivative of [[salicylic acid]] with a long fatty chain. It dissolves in oil even more than salicylic acid does, so it is drawn to the pores and the plugs in them ([[comedones]]). It penetrates the skin slowly and less deeply, and loosens the top layer cell by cell rather than in sheets. According to the literature, an LHA peel does not need a neutralising solution.",
+    "why": "<b>What is known and what is not:</b> most studies on LHA are small, and most were carried out or funded by the company that developed it. In one comparison, a 5–10% LHA peel worked about as well as a stronger glycolic peel on fine lines and marks, with no significant difference between the two. In peels for acne, LHA and BHA were similar, and clients actually rated BHA as more comfortable. <b>The limit:</b> in the salon you work only with a ready-made professional product intended for beauty therapists, at the manufacturer's concentration and time."
+  },
+  "suits": [
+    "Skin with uneven texture and visible pores",
+    "Oily or combination skin with blackheads and small whiteheads",
+    "Dull skin with fine lines and mild marks",
+    "All skin tones, including darker skin, with a cautious start",
+    "A client who asks for \"glass skin\", after a conversation about what the treatment can and cannot do"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no peel. Offer a gentle classic facial until breastfeeding has finished",
+      "Allergy to aspirin or to salicylates: LHA is a derivative of salicylic acid, from the same chemical family",
+      "Taking aspirin or medicines from the salicylate family regularly",
+      "Under 18 without a parent's consent. In England a minimum age of 18 has been proposed for licensed procedures, so check the current position",
+      "Severe acne with painful lumps, cysts or scars forming: refer to a dermatologist",
+      "Isotretinoin tablets for acne in the last six months. They thin the skin a great deal",
+      "An active herpes sore (cold sore on the lip): do not treat until it has fully healed. If the client gets recurring cold sores, suggest she asks a doctor about prevention before a peel around the mouth, because the peel can trigger an outbreak",
+      "Open wounds, sunburn, inflammation or infection in the area (fungal infection, impetigo, warts)",
+      "Active eczema, psoriasis or dermatitis in the area",
+      "Waxing in the area in the last week, injections in the last week, or laser, a peel or microdermabrasion in the last two weeks",
+      "Vitamin A creams (retinol or a prescription cream) in the last week, and on darker skin in the last two weeks. They already exfoliate the skin by themselves"
+    ],
+    "why": "<b>Why:</b> LHA penetrates the skin much less than salicylic acid, but it is from the same chemical family, so you work by the same rules. The other contraindications apply to any peel.",
+    "adapt": [
+      "Settled [[rosacea]] or skin that reddens easily: only in the stricter column, and consider PHA first (protocol 6.32)",
+      "A client who expects skin with no pores and no texture at all: no peel can meet that expectation. Talk it through before you decide to treat",
+      "Back and chest: this protocol is for the face only. For the back and chest, work according to protocol 6.42"
+    ]
+  },
+  "adjust": {
+    "intro": "LHA suits all skin tones, but the difference between the columns is about sensitivity and the tendency to marks. Decide by the [[Fitzpatrick scale]], how sensitive the skin is and previous experience with acids. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Fitzpatrick IV–VI with a tendency to marks, sensitive skin or skin that reddens easily, or a first ever peel.",
+      "m": "Normal to oily skin, Fitzpatrick I–III, that has already had a superficial peel with no unusual reaction.",
+      "r": "Oily, thick skin that has already had an LHA or BHA peel with no unusual dryness."
+    },
+    "rows": [
+      [
+        "Home preparation beforehand",
+        "2–3 weeks",
+        "1–2 weeks",
+        "1 week"
+      ],
+      [
+        "Patch test",
+        "Always, 48 hours before, behind the ear",
+        "At the first treatment",
+        "At the first treatment"
+      ],
+      [
+        "Stopping retinol beforehand",
+        "14 days",
+        "7 days",
+        "7 days"
+      ],
+      [
+        "First treatment",
+        "The manufacturer's lowest concentration and shortest time",
+        "The manufacturer's lowest concentration and shortest time",
+        "The manufacturer's lowest concentration and shortest time"
+      ],
+      [
+        "Stepping up later on",
+        "Only if the previous treatment went calmly, and by one step",
+        "According to the manufacturer, one step per treatment",
+        "Up to the manufacturer's maximum level"
+      ],
+      [
+        "Endpoint",
+        "By the clock",
+        "By the clock",
+        "By the clock"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "3 weeks",
+        "2 weeks"
+      ],
+      [
+        "Moisture afterwards",
+        "A rich cream twice a day, for a week",
+        "Cream twice a day",
+        "A light cream"
+      ]
+    ],
+    "why": "<b>Why by the clock:</b> LHA should not turn the skin white and gives no clear sign on the skin telling you when to stop. So stop at the manufacturer's time, even when it seems you could go on. <b>Why one step at a time:</b> that way you know what caused a reaction, if there is one."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the treatment",
+        "SPF 50 every morning, gentle cleansing and a moisturiser. No grainy scrubs, no acids at home and no squeezing spots."
+      ],
+      [
+        "Patch test",
+        "A [[patch test]] behind the ear: in the stricter column 48 hours before, in the other columns at the start of the first treatment."
+      ]
+    ],
+    "why": "<b>Why a simple routine beforehand:</b> many clients looking for \"glass skin\" are already layering several exfoliating products. A stack like that irritates the skin and damages the [[skin barrier]], and a peel on such skin will sting more."
+  },
+  "equipment": [
+    "Ready-to-use professional LHA product, within the concentration permitted in cosmetics (according to the manufacturer's instructions)",
+    "Cleanser, a degreasing product, petroleum jelly, eye pads",
+    "Brush or gauze, timer, hand fan",
+    "Whatever the manufacturer specifies for removal, and cold compresses",
+    "Non-comedogenic moisturiser, SPF 50"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "photo-consent",
+    "minor-consent"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and photos",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Ask directly about aspirin and regular medicines, and about pregnancy and breastfeeding. Also ask what she applies at home, and what exactly bothers her: pores, texture or dullness. A client under 18: a parent signs the {{form:minor-consent}} before the treatment. Take a \"before\" photo in the same lighting at every treatment (with the {{form:photo-consent}}).",
+      "why": "<b>Why ask what bothers her:</b> \"glass skin\" is a look from social media, not a measure. When she says what bothers her, the two of you have a goal you can see in the photos over the course.",
+      "check": "The form is complete and signed, nothing on the \"when not to treat\" list applies, and the \"before\" photo has been taken. No aspirin sensitivity, regular aspirin, pregnancy or breastfeeding. You know what she applies at home.",
+      "stop": "Any yes about aspirin, pregnancy or breastfeeding: no LHA treatment. Severe acne with lumps: refer to a dermatologist."
+    },
+    {
+      "title": "Cleansing and degreasing",
+      "text": "Cleanse twice, degrease and pat completely dry.",
+      "why": "<b>Why degrease:</b> LHA dissolves in oil. A layer of oil on the skin leaves areas the acid reaches less, and the result is uneven.",
+      "check": "The oil has been removed and the skin is completely dry."
+    },
+    {
+      "title": "Protecting sensitive areas",
+      "text": "Petroleum jelly on the sides of the nose, the corners of the mouth, the inner corners of the eyes and the lip line. Damp pads over the eyes.",
+      "illustration": "face-protect.svg",
+      "check": "Petroleum jelly on the sides of the nose, the corners of the mouth, the corners of the eyes and the lip line, and pads over the eyes."
+    },
+    {
+      "title": "Application",
+      "text": "A thin, even layer according to the manufacturer: forehead, nose and chin, then the cheeks. Timer from the first stroke, and a hand fan in the client's hand.",
+      "illustration": "face-order.svg",
+      "check": "A thin layer, in order. The timer is running and the hand fan is ready."
+    },
+    {
+      "title": "Monitoring by the clock",
+      "text": "Every minute or two, look and ask: \"How much does it sting, from 0 to 10?\" Stinging or slight warmth is possible. LHA should not turn the skin white.",
+      "illustration": "endpoint-scale.html",
+      "why": "<b>Rule:</b> stop at the manufacturer's time. Skin turning white, stinging above 7, burning or redness that spreads quickly: remove at once.",
+      "check": "The stinging and the colour of the skin, every minute or two.",
+      "stop": "Skin turning white, stinging above 7, burning or redness that spreads quickly: remove at once."
+    },
+    {
+      "title": "Removal",
+      "text": "No neutralising solution: an LHA peel does not need neutralising. Remove exactly according to the manufacturer's instructions, until the skin is clear of the product and the stinging has settled. Then a cold compress.",
+      "why": "<b>Why not neutralise \"just in case\":</b> a neutralising solution is meant for fruit acids. Here it is not needed, and any extra contact only irritates skin that has just been peeled.",
+      "check": "The product has been removed according to the manufacturer and the stinging has settled."
+    },
+    {
+      "title": "Moisture and protection",
+      "text": "Non-comedogenic moisturiser and SPF 50. No extractions today.",
+      "why": "<b>Why no extractions:</b> squeezing skin that has had acid raises the risk of a dark mark ([[PIH]]).",
+      "check": "Non-comedogenic moisturiser and SPF 50, and no extractions today."
+    }
+  ],
+  "after": {
+    "items": [
+      "Mild redness that passes the same day, and sometimes dryness and fine peeling: moisturiser twice a day",
+      "48 hours: gentle cleanser and cream only, no sauna or strenuous exercise",
+      "No acids, retinol or home exfoliation for 5–7 days",
+      "SPF 50 every morning. Do not peel, and do not squeeze spots",
+      "Do not keep adding exfoliating products at home to \"speed things up\". It irritates the skin and does not bring the result any closer"
+    ],
+    "why": "<b>What to expect:</b> in the studies, the common reaction was redness that passed within less than two hours. Some of those treated had burning and crusting after the first treatment. After a superficial peel, fine peeling, if any, usually lasts 1–3 days. An improvement in texture and glow, if it comes, builds up over the course rather than after one treatment, and not for everyone."
+  },
+  "doctor": "Blisters, crusting that does not heal, an itchy rash, acne that is getting worse into painful lumps, or redness that has not settled within 48 hours. Record it, photograph it and refer to a doctor.",
+  "series": {
+    "cards": [
+      [
+        "4–6 treatments",
+        "In the studies: one every two weeks. In your salon, according to the column"
+      ],
+      [
+        "At home",
+        "Gentle cleanser, moisturiser and SPF every morning. No stacking of exfoliating products"
+      ]
+    ],
+    "why": "<b>Records you must keep:</b> product name, concentration, time, stinging from 0 to 10, and the reaction in the days after. \"Before\" photos in the same lighting at every treatment are what show the client the real change, with no filter."
+  },
+  "tip": "UK prerequisites: England plans to bring superficial chemical peels into its licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises. The scheme is not in force yet and has no start date, and a minimum client age of 18 has been proposed. Scotland, Wales and Northern Ireland have separate rules. Check the current position before you offer this peel. UK note: LHA is a derivative of salicylic acid. Check that the product is compliant under GB and EU cosmetics rules and that its UK safety report covers professional use. When a client shows you a photo of \"glass skin\", do not argue with the photo. Ask what exactly she likes about it: the smoothness, the glow or the pores. That is what you work on, and that is what you photograph. Real skin with no pores and no texture does not exist, and dermatologists say so too.",
+  "glossary": [
+    [
+      "LHA (lipohydroxy acid)",
+      "A derivative of salicylic acid with a fatty chain. It dissolves in oil, penetrates slowly and less deeply, and exfoliates cell by cell. An LHA peel does not need neutralising. Not allowed in pregnancy, breastfeeding or with an aspirin allergy."
+    ],
+    [
+      "salicylic acid (BHA)",
+      "An acid that dissolves in oil, so it gets inside the pores and cleans them from within. LHA is a derivative of it."
+    ],
+    [
+      "comedones",
+      "Plugs of oil and dead cells inside the pore: blackheads (open) and whiteheads (closed)."
+    ],
+    [
+      "glass skin",
+      "A term from Korean beauty for skin that looks very smooth, even and shiny. It is a look from social media, not a skin condition and not a treatment result. Skin with no pores and no texture at all does not exist."
+    ],
+    [
+      "skin barrier",
+      "The top layer of the skin, which keeps moisture in and protects against irritants. When it is damaged, the skin stings, reddens and dries out."
+    ],
+    [
+      "rosacea",
+      "A chronic skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. Very sensitive to heat, acids and rubbing. A doctor's diagnosis."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "patch test",
+      "Applying a little of the product to a small spot, usually near the jawline or behind the ear, and checking after 24–48 hours that there is no redness, itching or swelling."
+    ],
+    [
+      "PIH",
+      "A dark mark left after inflammation or irritation of the skin, for example after a spot or a peel that was too strong. Most common on darker skin."
+    ],
+    [
+      "SPF 50",
+      "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
+    ],
+    [
+      "isotretinoin (Roaccutane)",
+      "A strong acne medicine taken as tablets. It thins the skin, so no peels for six months after it."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Zeichner 2016, The use of lipohydroxy acid in skin care and acne treatment (PMC5300717)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5300717/"
+    },
+    {
+      "title": "Rendon et al. 2010, Evidence and considerations in the application of chemical peels (PMC2921757)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2921757/"
+    },
+    {
+      "title": "Oresajo et al. 2008, Capryloyl salicylic acid peel compared to a glycolic acid peel (PMID 19146601)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19146601/"
+    },
+    {
+      "title": "Saint-Léger et al. 2007, Characteristics of C8-lipohydroxy acid (PMID 17348998)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17348998/"
+    },
+    {
+      "title": "Uhoda et al. 2003, Comedolysis by a lipohydroxyacid formulation in acne-prone subjects (PMID 12609785)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12609785/"
+    },
+    {
+      "title": "Chen et al. 2018, Chemical peels for acne vulgaris: systematic review of RCTs (PMC5931279)",
+      "url": "https://europepmc.org/article/PMC/PMC5931279"
+    },
+    {
+      "title": "Goff & Stein 2025, Cosmeceuticals in the pediatric population part II (the glass skin trend) (PMC11950794)",
+      "url": "https://europepmc.org/article/PMC/PMC11950794"
+    },
+    {
+      "title": "Trivedi et al. 2017, Dermatologic treatments in pregnancy and lactation (PMC5418954)",
+      "url": "https://europepmc.org/article/PMC/PMC5418954"
+    },
+    {
+      "title": "Castillo & Keri 2018, Chemical peels in the treatment of acne (PMC6053170)",
+      "url": "https://europepmc.org/article/PMC/PMC6053170"
+    },
+    {
+      "title": "Khunger, Prevention of complications in chemical peeling (PMC3047741)",
+      "url": "https://europepmc.org/article/PMC/PMC3047741"
+    },
+    {
+      "title": "IADVL, Standard guidelines of care for chemical peels",
+      "url": "https://ijdvl.com/standard-guidelines-of-care-for-chemical-peels/"
+    }
+  ],
+  "purpose": "To improve texture, pores and glow gently, with a professional LHA product within cosmetic limits, without promising a look.",
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "40–50 minutes"
+    ],
+    [
+      "Depth",
+      "Very superficial"
+    ],
+    [
+      "Skin types",
+      "All skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No peel"
+    ],
+    [
+      "Frequency",
+      "Every 2–4 weeks, 4–6 treatments"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Promising \"glass skin\"",
+      "Describe what the treatment can improve: texture, pores and glow. Do not promise a look."
+    ],
+    [
+      "Reaching for a neutralising solution",
+      "An LHA peel does not need neutralising. Remove it according to the manufacturer's instructions."
+    ],
+    [
+      "Assuming LHA does not sting",
+      "Compared with a BHA peel, clients actually rated BHA as more comfortable. Ask about the stinging here too."
+    ],
+    [
+      "Forgetting it is in the salicylate family",
+      "Ask about aspirin, pregnancy and breastfeeding, exactly as for a BHA peel."
+    ],
+    [
+      "Letting the client stack home exfoliants",
+      "A simple routine at home. A stack of exfoliating products damages the skin barrier."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"What bothers you most about your skin: the pores, the texture or that it looks tired? That is what we will work on. Nobody has skin with no pores at all.\""
+    ],
+    [
+      "During",
+      "\"You may feel some stinging or slight warmth. Tell me how much it stings from 0 to 10, and if it goes up, I will remove it.\""
+    ],
+    [
+      "After",
+      "\"Today there may be slight redness that passes. Moisturiser, SPF 50 every morning, and no acids at home for a week. We will see the change in the photos over the course.\""
+    ]
+  ]
+}
