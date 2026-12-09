@@ -100,3 +100,6 @@
 - HEBREW: 22.6 and 22.7 give the pacemaker contraindication reason as "the boot can press on it". Leg boots do not reach a pacemaker in the chest; the reason only fits a worn device such as an insulin pump. The contraindication is kept.
 - HEBREW: 22.3 is the only protocol in the chapter with no "Under 18" contraindication (22.1, 22.2, 22.4 to 22.8 all have it).
 - HEBREW: 22.2 adapt says an underactive thyroid or controlled diabetes gives "a weaker response". There is no source for this.
+- HEBREW: 23.4 says the patch test is "the day before" (table row and the "When booking" card, which cites 23.1), but 23.1 and 23.2 say two days before, because a contact allergy can take a day or two to show. Translated as written; the Hebrew 23.4 should probably say two days.
+- HEBREW: 24.6 puts pregnancy and breastfeeding in the stricter column, where home exfoliation is "none", but the adapt line and the glance say a home enzyme exfoliant is allowed after a conversation. Translated as written.
+- HEBREW: 24.4 gives level "Advanced" for a home care plan visit, while the other plans in chapter 24 except 24.5 are "Beginner". Possibly intended (pigment and melasma), but worth a check.

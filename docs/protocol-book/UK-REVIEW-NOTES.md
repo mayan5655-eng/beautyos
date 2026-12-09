@@ -1076,3 +1076,34 @@ HEBREW: 22.4 "No metal" step (copied from 22.1) says metal concentrates "the cur
 HEBREW: 22.6 and 22.7 give the pacemaker contraindication reason as "the boot can press on it". Leg boots do not reach a pacemaker in the chest; the reason only fits a worn device such as an insulin pump. The contraindication is kept.
 HEBREW: 22.3 is the only protocol in the chapter with no "Under 18" contraindication (22.1, 22.2, 22.4 to 22.8 all have it).
 HEBREW: 22.2 adapt says an underactive thyroid or controlled diabetes gives "a weaker response". There is no source for this.
+
+## Batch 43 (23.1 to 24.8)
+
+Files: protocols-en/23-01 to 23-04 and 24-01 to 24-08 (12 files). validate_en.py: 12 files, 0 problems. Chapter titles from chapter-titles-en.json: "Self-tan and spray tan" (23), "Home care plans" (24). "lang" is placed after "status", as in the earlier files.
+Note: all 12 files were picked up by the repo's own checkpoint commits (daef687 for 23-01, 298caf4 for the other 11) while this batch was running. I did not commit anything. The committed content is the final version.
+
+UK tags (uk_scope.json)
+- All 12 are "ok". No licence or medical paragraph.
+- 24.2 (salicylic acid): the tip opens with "UK note: UK cosmetics may contain no more than 2% salicylic acid (most products).", plus one sentence to choose a product sold as a UK cosmetic within that limit.
+- 24.4 (hydroquinone): the tip opens with "UK note: Hydroquinone is banned in UK cosmetics.", plus the GP or pharmacist check for creams bought online or abroad (same wording as earlier batches). The uk_scope.json note still says prescription skincare is "amber tier"; I did not use that, as the guide's verified section says not to. The uk_scope note is out of date.
+- 24.5 (retinol): the tip opens with the verified retinol note (GB no limit; EU and Northern Ireland 0.3% retinol equivalent; tretinoin prescription-only). The uk_scope.json note still says "GB adoption not verified"; the guide replaces it. The uk_scope note is out of date.
+- Kojic acid is not mentioned anywhere in this batch, so there is no kojic note.
+- Spray tan (23.2): every Hebrew warning on eyes, eyelids, brows, lips, mucous membranes and breathing in the mist is kept. No UK limits, ages or DHA percentages were added. Nothing was added on under-18s.
+
+Labels
+- Reused exactly: Fitzpatrick scale, contact allergy, isotretinoin (e.g. Roaccutane), PIH, patch test, cysts, active ingredient, rosacea, cosmetic brighteners, melasma, retinol, antioxidants, humectants, barrier lipids, skin barrier, dry skin, dehydrated skin, peeling (for the Hebrew "killuf", the skin that flakes after a peel), iron oxides, visible light.
+- New: DHA, colour development, bronzer, barrier cream, nose filters, spray mist, streaking (chapter 23); home routine, broad spectrum (chapter 24). Each new label is identical in every file of this batch that uses it.
+- The Hebrew "bdika al ezor katan" (test on a small area, chapter 23) and "mivchan regishut" (chapter 24) are both "patch test", the fixed term.
+
+UK adaptations (body text)
+- Referrals: "a doctor" became "her GP"; acne with cysts or scars "her GP or a dermatologist". Doctor fields with eye, rash or infection signs add "or NHS 111 (NHS 24 in Scotland) if it is urgent". 23.2 step 5 "a doctor or a medical centre" became the same GP / NHS 111 wording.
+- Emergencies: "chirum" (emergency) for swelling of the face or difficulty breathing (23.1 to 23.4), and "call medical help" for wheezing that does not pass during spraying (23.2 step 4), became "call 999".
+- Isotretinoin: written "isotretinoin (e.g. Roaccutane)" everywhere, including the unlinked mentions in 24.2 and 24.5.
+- Sun protection: the Hebrew says SPF30 throughout chapter 24; written "SPF 30" with a space. No SPF 50 appears in this batch.
+- No Israeli rules, bodies, brands, prices or climate remarks in this batch. "A holiday in strong sun" (24.5) was already generic. No Israeli sources. Non-Israeli sources kept as written (FDA, AAD, DermNet, French and Brazilian bodies, Irish Health and Safety Authority leaflet).
+- 24.5 retinol glossary: I added "(tretinoin)" after "retinoic acid", to match the UK note. Not in the Hebrew.
+
+Hebrew contradictions
+HEBREW: 23.4 says the patch test is "the day before" (table row and the "When booking" card, which cites 23.1), but 23.1 and 23.2 say two days before, because a contact allergy can take a day or two to show. Translated as written; the Hebrew 23.4 should probably say two days.
+HEBREW: 24.6 puts pregnancy and breastfeeding in the stricter column, where home exfoliation is "none", but the adapt line and the glance say a home enzyme exfoliant is allowed after a conversation. Translated as written.
+HEBREW: 24.4 gives level "Advanced" for a home care plan visit, while the other plans in chapter 24 except 24.5 are "Beginner". Possibly intended (pigment and melasma), but worth a check.
