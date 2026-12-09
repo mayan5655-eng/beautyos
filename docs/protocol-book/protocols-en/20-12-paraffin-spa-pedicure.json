@@ -1,0 +1,308 @@
+{
+  "id": "20-12-paraffin-spa-pedicure",
+  "chapter": 20,
+  "chapterTitle": "Pedicure (cosmetic only, with podiatrist referrals)",
+  "number": "20.12",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Spa pedicure with paraffin wax",
+  "subtitle": "A pampering pedicure that ends with a warm paraffin wrap. Paraffin only after a sensation check, and in a single portion for each client, never by dipping in a shared paraffin bath.",
+  "tags": [
+    "Depth: skin surface only",
+    "75 minutes",
+    "Dry skin",
+    "Every 4–6 weeks"
+  ],
+  "what": {
+    "text": "A classic pedicure (20.1) with an added relaxation stage: after the cream you wrap the foot in warm [[paraffin wax]] from a single portion, cover it with a plastic bag and a bootee, and the client rests. After the waiting time you peel the paraffin off, and the skin is soft and warm.",
+    "why": "<b>Why it works:</b> the paraffin seals the heat and the cream onto the skin. The warmth is calming and pleasant, and the cream gets into dry skin better. Studies of heat on the hands show temporary relief in comfort, but in this book it is skin care and pampering only, with no promise of a therapeutic effect."
+  },
+  "suits": [
+    "Dry, rough skin on the feet",
+    "A client who wants a calming, warm treatment, especially in winter",
+    "All skin tones"
+  ],
+  "contra": {
+    "items": [
+      "Reduced sensation in the feet ([[neuropathy (loss of sensation)]]), including with diabetes: no paraffin",
+      "[[poor circulation]] or sensitivity to heat: no paraffin",
+      "A wound, cut, rash, infection or broken skin: no paraffin and no pedicure on the area",
+      "Prominent [[varicose veins]] or a swollen, warm calf: no paraffin on the lower leg, and for a swollen, warm calf refer her straight away for an urgent GP appointment or to NHS 111 the same day (999 if she is breathless or has chest pain)",
+      "A known allergy to paraffin or to added fragrance in it: no paraffin"
+    ],
+    "why": "<b>Why:</b> a client who does not feel well will not know the paraffin is too hot, and can be burnt. With poor circulation the skin does not disperse heat well. On broken or infected skin, the heat and the closed wrap encourage infection.",
+    "adapt": [
+      "Pregnancy and breastfeeding: only with care, after a conversation with the client. In the stricter column, and only on the foot up to the ankle. If in doubt, leave out the paraffin",
+      "Thin skin or older age: cooler paraffin and a short time",
+      "Nails with polish: apply polish after the paraffin, not before"
+    ]
+  },
+  "adjust": {
+    "intro": "The adjustment with paraffin is heat, time, and how far up the leg you go. The melting temperature follows the manufacturer. Decide the group by the forms, the sensation check and the [[Fitzpatrick scale]]. When in doubt, work in the stricter column, or leave out the paraffin.",
+    "who": {
+      "s": "Pregnancy, thin skin, older age, sensitive skin, a first time with paraffin, a client who says she \"does not like heat\".",
+      "m": "A healthy client with good sensation, who has had paraffin before with no reaction.",
+      "r": "A healthy client used to paraffin, with very dry skin."
+    },
+    "rows": [
+      [
+        "Heat test",
+        "On your own wrist and then on the back of the client's hand, and wait for it to cool a little more",
+        "Your wrist, then the back of her hand",
+        "Your wrist, then the back of her hand"
+      ],
+      [
+        "Layers",
+        "One or two thin layers",
+        "Several layers, following the manufacturer",
+        "Several layers, following the manufacturer"
+      ],
+      [
+        "How high",
+        "Foot up to the ankle",
+        "Foot and ankle",
+        "Foot and ankle"
+      ],
+      [
+        "Waiting time",
+        "Short, check every few minutes",
+        "Following the manufacturer",
+        "Following the manufacturer"
+      ],
+      [
+        "Cream underneath",
+        "Ordinary cream",
+        "Rich cream",
+        "Rich cream or a foot mask"
+      ],
+      [
+        "Gap between treatments",
+        "4–6 weeks",
+        "4–6 weeks",
+        "3–4 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> thin skin and skin in pregnancy are sensitive to heat, and in pregnancy the book's rule is stricter about heat on the body. A first time always starts gently, because you do not know how the skin will react."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the day",
+        "Switch the paraffin heater on far enough in advance, following the manufacturer, for it to reach a steady temperature."
+      ],
+      [
+        "Before you start",
+        "The consultation form and the nail section. Ask about diabetes, sensation, circulation and allergies."
+      ]
+    ],
+    "why": "<b>Why the time:</b> paraffin that has not fully melted is hot in one place and cold in another. A steady temperature is a predictable temperature."
+  },
+  "equipment": [
+    "A paraffin heater with temperature control, following the manufacturer",
+    "Cosmetic paraffin wax, a disposable cup or small bowl for a single portion, a disposable brush or a bag for filling",
+    "Plastic foot bags, clean bootees or towelling boots",
+    "All the classic pedicure equipment (20.1), including a [[disposable basin liner]]",
+    "A rich foot cream, a cotton bud for the sensation check",
+    "Gloves, towels and disposable paper"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the feet",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. The client sits in the chair with her feet resting on a clean towel on the footrest. In good light check the top and bottom of the foot, the heel, between all the toes (part them gently with your fingers), every nail, and the leg up to the knee.",
+      "why": "<b>Why check before the water:</b> after soaking the skin is white and soft, and a small wound, crack or peeling between the toes is almost invisible. What you find now decides whether you treat, how, or whether you refer.",
+      "check": "The forms are complete and signed. There is no wound, bleeding crack, open blister, white peeling between the toes, thick or discoloured nail, red side of a nail, or shaving cuts on the leg.",
+      "stop": "You find something on the \"when not to treat\" list: do not start. Explain to the client what you saw and who to see, and write it on her record card."
+    },
+    {
+      "title": "Sensation check before paraffin",
+      "text": "The client closes her eyes. Touch the pad of the big toe, the middle of the sole and the heel on both feet with the tip of a cotton bud, and ask \"Where did I touch?\".",
+      "why": "<b>Why before anything else:</b> hot paraffin is the only real risk in this treatment. A client who cannot feel a light touch will not feel heat that is too strong either.",
+      "check": "The client feels and names every touch.",
+      "stop": "She cannot feel a touch in one place or more: do a classic pedicure with no paraffin, and record it."
+    },
+    {
+      "title": "Classic pedicure",
+      "text": "Carry out the classic pedicure stages following 20.1: removing polish, a short soak, cutting straight across, pushing back the cuticle, smoothing hard skin and exfoliating. Do not apply polish at this stage.",
+      "why": "<b>Why no polish yet:</b> the paraffin and the cream leave grease on the plate, and polish applied before the peel-off smears and peels.",
+      "check": "The feet are clean and dry, including between the toes."
+    },
+    {
+      "title": "Cream and a single portion",
+      "text": "Apply a rich cream to the foot. Pour from the heater into a disposable bowl only the amount of paraffin you need for this client. Test the temperature: a drop on your own wrist, then on the back of the client's hand.",
+      "why": "<b>Why a single portion:</b> a paraffin bath that every client dips into is a place where dead skin and bacteria pass from client to client. A single portion is thrown away after the treatment.",
+      "check": "The paraffin feels pleasant and warm on your wrist and on the client's hand.",
+      "stop": "Too hot on your wrist: wait a few minutes and test again."
+    },
+    {
+      "title": "Applying the paraffin",
+      "text": "The client rests her heel on a towel. With the brush, apply a thin layer from the toes to the heel and the ankle, wait for it to set a little, and add layers following the table. Another way: pour the portion into a bag, and the client puts her foot into it.",
+      "why": "<b>Why a thin first layer:</b> the first layer sets quickly and forms a shell. The next layers rest on it and do not touch the skin directly, so the heat feels gentler.",
+      "check": "The foot is evenly covered, and the client says it feels pleasant.",
+      "stop": "The client says it is too hot, or the skin goes red at the edges: peel it off straight away."
+    },
+    {
+      "title": "Wrapping and resting",
+      "text": "Wrap the foot in a plastic bag with a bootee or towelling boot over it. The client leans back, with her feet slightly raised on the footrest. Stay with her for the waiting time, and ask how she is from time to time.",
+      "why": "<b>Why wrap:</b> the wrap holds the heat for longer, and the paraffin does not crack and fall off.",
+      "check": "The client is calm, and the wrap is closed.",
+      "stop": "Discomfort, tingling or strong heat: remove it straight away."
+    },
+    {
+      "title": "Peeling off and massage",
+      "text": "Take off the bootee and the bag. Start at the ankle and peel the paraffin off towards the toes, like a sock. The paraffin goes in the bin. Massage the remaining cream into the skin with circles of your thumbs.",
+      "why": "<b>Why from the ankle:</b> the paraffin comes off in one piece, without scraping the skin.",
+      "check": "The skin is soft, warm and a normal colour.",
+      "stop": "Redness that does not fade within a few minutes, or a blister: a cool compress and a record, and for a blister refer her to her GP."
+    },
+    {
+      "title": "Polish",
+      "text": "Wipe the plates with a pad and remover until there is no grease left. New toe separators, and thin coats of polish.",
+      "why": "<b>Why wipe well:</b> after paraffin there is a greasy layer on the plate that you cannot see, and polish does not stick to it.",
+      "check": "The polish is smooth and off the skin."
+    },
+    {
+      "title": "After the client: basin, tools and log",
+      "text": "The liner goes from the basin into the bin, and you wipe and disinfect the basin following 20.19. Metal tools go into a closed container marked \"used\". Then clean them with water, soap and a brush, rinse, dry with disposable paper, and pass them on for [[high-level disinfection]] or [[sterilisation]] according to the kind of contact. File, buffers, orange stick and toe separators go in the bin, or are given to the client. Cover the heater, and never put leftover paraffin back into it.",
+      "why": "<b>Why clean first:</b> disinfectant does not get through skin residue. A tool that has not been cleaned is not really disinfected, even if it sat in the container. A tool that has had blood on it goes for sterilisation in every case.",
+      "check": "The basin is dry and entered in the [[cleaning log]], the used tools are in the closed container, and the station is ready for the next client."
+    }
+  ],
+  "after": {
+    "items": [
+      "Foot cream every evening",
+      "No hot-water bottle or heat pad on the feet that day",
+      "Redness or burning: a cool compress and contact you. A blister: see her GP"
+    ],
+    "why": "<b>Why:</b> the skin has already had heat, and more heat the same day can irritate it."
+  },
+  "doctor": "Refer her to her GP if you see: a blister or burn after the paraffin. Redness that does not pass within a few hours. An itchy rash after the treatment (a possible allergy). A swollen, hot, painful calf: straight away, as an urgent GP appointment or through NHS 111 the same day, and call 999 if she is breathless or has chest pain.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 4–6 weeks, like an ordinary pedicure. In winter it can be more often."
+      ],
+      [
+        "Records you must keep",
+        "The result of the sensation check at every visit, how many layers, how long, and how the skin reacted."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> sensation can drop between visits. A check recorded every time shows you tested before you used heat."
+  },
+  "tip": "Keep a thermometer and cotton buds next to the heater, so the sensation check and the heat test become habit rather than a decision. And when a client is not suitable for paraffin, offer her a soft massage with a rich cream, with no heat. That is a treat too.",
+  "glossary": [
+    [
+      "paraffin wax",
+      "A soft wax that melts at a low heat and stays warm on the skin. It seals in heat and moisture, and the skin softens. In pedicure you work with a single portion for each client."
+    ],
+    [
+      "neuropathy (loss of sensation)",
+      "Nerve damage that reduces sensation in the feet. Common with diabetes. The client does not feel heat, a cut or pressure, so she can be injured without knowing."
+    ],
+    [
+      "poor circulation",
+      "Blood reaching the feet slowly. Signs: cold, pale or bluish feet, thin shiny skin, wounds that heal slowly. A small wound here heals with difficulty."
+    ],
+    [
+      "varicose veins",
+      "Widened, twisting veins in the legs, blue and raised under the skin. The blood flows slowly in them, and pressure or heat on them puts a strain on them."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin, hard rubbing or a scratch more easily leaves a dark mark."
+    ],
+    [
+      "disposable basin liner",
+      "A plastic bag that lines the foot basin and is thrown away after every client. The water never touches the basin itself."
+    ],
+    [
+      "high-level disinfection",
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as nail clippers and a cuticle pusher. Before disinfecting, clean the tool with water, soap and a brush."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria, viruses and spores, in an autoclave or a dry heat oven. Required for every tool that has penetrated the skin or had blood on it. The tools are packed in a pouch with a date and a colour indicator."
+    ],
+    [
+      "cleaning log",
+      "A sheet or file where you record, after every client, when the basin was cleaned and disinfected, with what and by whom. At an inspection it shows the procedure is really carried out."
+    ]
+  ],
+  "purpose": "To add to a classic pedicure a warm paraffin wrap that softens and calms, only after a sensation check and in a single portion.",
+  "sources": [
+    "Meta-analysis of heat therapy including paraffin on the hands (PMC13463912), for comfort only and with no therapeutic claim",
+    "Background research on paraffin for hands and feet: single portion, heat test on the wrist, excluding reduced sensation (general professional knowledge, not verified in an open source)",
+    "DermNet: diabetic foot ulcer, loss of sensation, ulcers under hard skin, prompt treatment of cracks and athlete's foot",
+    "Ministry of Health uniform specification for item 1.4a (Israel; manicure and pedicure): foot basins, disposable liners, disinfection and sterilisation",
+    "General professional knowledge of pedicure technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "75 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Dry skin"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "With care, after a conversation"
+    ],
+    [
+      "Frequency",
+      "Every 4–6 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Dipping feet in a shared paraffin bath",
+      "A single portion in a bowl or a bag, then thrown away."
+    ],
+    [
+      "Skipping the sensation check with a regular client",
+      "Check every time. Sensation can drop."
+    ],
+    [
+      "Testing the heat only on your own hand",
+      "Your wrist, then the back of the client's hand."
+    ],
+    [
+      "Polish before the paraffin",
+      "Polish after the peel-off, on a plate wiped free of grease."
+    ],
+    [
+      "Putting leftovers back in the heater",
+      "Leftovers go in the bin. What has touched skin never goes back."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Before the paraffin I check your sensation. Close your eyes and tell me where I am touching.\""
+    ],
+    [
+      "During",
+      "\"It should feel warm and pleasant. If it is too hot, tell me straight away and I will take it off.\""
+    ],
+    [
+      "After",
+      "\"Your skin is soft now. No hot-water bottle on your feet today, just cream in the evening.\""
+    ]
+  ]
+}

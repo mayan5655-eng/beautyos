@@ -1,0 +1,323 @@
+{
+  "id": "20-06-urea-heel-peel",
+  "chapter": 20,
+  "chapterTitle": "Pedicure (cosmetic only, with podiatrist referrals)",
+  "number": "20.6",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Softening heel callus with urea",
+  "subtitle": "A professional urea product on dry hard skin on the heel, under a cover, then gentle smoothing. Not for a client with diabetes, reduced sensation, circulation problems, bleeding cracks or infection.",
+  "tags": [
+    "Depth: dead skin only",
+    "50 minutes",
+    "Dry, thick heel",
+    "Every 2–4 weeks"
+  ],
+  "what": {
+    "text": "[[urea]] at a high concentration softens and breaks down thick, dry skin. You apply a professional product only to the hard skin on the heel and the ball of the foot, cover it with plastic or a sock ([[occlusion]]), and wait following the manufacturer. Then the softened skin comes away with a gentle file, with no effort.",
+    "why": "<b>Why it works:</b> urea binds water to the skin and loosens the bonds between dead skin cells. At low to medium concentrations it improves dry skin on the foot, and at higher concentrations it softens thickened skin. The cover keeps the product moist, so it gets into the thick skin better."
+  },
+  "suits": [
+    "Dry, thick hard skin on the heel and the ball of the foot, with no bleeding cracks",
+    "A client whose hard skin is very hard to file",
+    "As part of a callus reduction programme (see 20.4)",
+    "All skin tones, and a client who is pregnant or breastfeeding"
+  ],
+  "contra": {
+    "items": [
+      "Diabetes: no urea softening. A gentle pedicure following 20.8",
+      "[[neuropathy]] (reduced sensation) or [[poor circulation]] in the feet: do not treat, refer her to an HCPC-registered [[podiatrist]]",
+      "A bleeding crack, a wound, a blister or damaged skin on the heel: do not treat until it has closed (see 20.5)",
+      "Infection, peeling and itching ([[athlete's foot]]), or redness and heat: do not treat, and refer her to her GP or a pharmacist",
+      "A previous reaction to a urea product, or an allergy to an ingredient in the product: do not use it"
+    ],
+    "why": "<b>Why:</b> a professional urea product is active and goes on working on thin skin too. A client who cannot feel well will not say it is stinging, and on a foot with poor circulation a small wound heals slowly and becomes infected. In an open crack the product stings and irritates.",
+    "adapt": [
+      "Thin or sensitive skin: in the stricter column, and only on the thickest skin",
+      "Darker skin (Fitzpatrick IV–VI): suitable, because there is no hard rubbing. Take care the product does not reach the top of the foot",
+      "Pregnancy and breastfeeding: fine only with an acid-free urea product. Check the ingredient list. Work in the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "The adjustment here is the time the product stays on, where you apply it, and how much you file afterwards. The concentration of the product and the time always follow the manufacturer. Decide the group from the forms, the foot check and the [[Fitzpatrick scale]]. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Thin or sensitive skin, blood-thinning medicines, pregnancy, a first treatment with the product.",
+      "m": "Dry, moderate hard skin in a healthy client who has already had pedicures with no reaction.",
+      "r": "Very thick hard skin in a regular client who has had urea softening with no reaction."
+    },
+    "rows": [
+      [
+        "Time on the skin",
+        "The low end of the manufacturer's range",
+        "Following the manufacturer",
+        "Following the manufacturer, at the top of the range"
+      ],
+      [
+        "Where to apply it",
+        "Only on the thickest area",
+        "Heel and ball of the foot",
+        "Heel, ball of the foot and the edge of the big toe"
+      ],
+      [
+        "Cover",
+        "Plastic only, check after a few minutes",
+        "Plastic and a sock",
+        "Plastic and a sock"
+      ],
+      [
+        "Filing afterwards",
+        "One gentle pass",
+        "Until the skin is smooth",
+        "Until the skin is smooth, leaving a layer"
+      ],
+      [
+        "First time",
+        "A test on a small area of the heel before the whole heel",
+        "The low end of the time",
+        "The low end of the time"
+      ],
+      [
+        "Interval between treatments",
+        "4 weeks",
+        "3–4 weeks",
+        "2–3 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> a first treatment always starts at the low end, because you do not yet know how the skin reacts. Thin skin softens quickly, and filing after urea takes off more than usual. Here too, you leave a protective layer."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When she books",
+        "Ask about diabetes, sensation, circulation and bleeding cracks. If any apply, offer a gentle pedicure instead."
+      ],
+      [
+        "Before you start",
+        "Consultation form, nail form and peel form. Check the label and the expiry date of the product."
+      ]
+    ],
+    "why": "<b>Why when she books:</b> most of the exclusions here are known in advance. It is better not to book than to send a client home from the chair."
+  },
+  "equipment": [
+    "A professional urea product for hard skin, following the manufacturer, in a single portion",
+    "Disposable gloves, a single-use spatula or a clean brush",
+    "Cling film, single-use plastic socks and a towel",
+    "A clock or timer",
+    "A fine [[foot file]] with single-use pads",
+    "Damp towels, foot cream, urea cream for home",
+    "Sterile gauze and a skin antiseptic"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "peel",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the feet",
+      "text": "The client fills in the {{form:general}}, the {{form:nails}} and the {{form:peel}}, and signs the {{form:treatment-consent}}. The client sits in the chair with her feet resting on a clean towel on the footrest. In good light, check the foot from above and below, the heel, between all the toes (spread them gently with your fingers), every nail, and the lower leg up to the knee. Ask again, clearly, about diabetes and about feeling in her feet.",
+      "why": "<b>Why check before the product:</b> after urea the skin is white and soft, and a small wound, a crack or peeling between the toes is almost invisible. What you find now decides whether you treat, how, or whether you refer.",
+      "check": "The forms are complete and signed. There is no wound, bleeding crack, open blister, white peeling between the toes, thick or discoloured nail, red nail side, or shaving cuts on the lower leg.",
+      "stop": "You find something on the \"when not to treat\" list: do not start. Explain to the client what you saw and who to see, and write it on her record card."
+    },
+    {
+      "title": "Cleaning and drying",
+      "text": "Put on gloves. Clean the foot with a wipe or a quick rinse, and dry it well, including between the toes. Do not soak first.",
+      "why": "<b>Why no soaking:</b> skin full of water dilutes the product and makes it run into areas you did not intend. On dry skin it stays in place.",
+      "check": "The skin is clean and dry."
+    },
+    {
+      "title": "Protecting the delicate areas",
+      "text": "Apply a thin layer of rich cream or ointment around the hard skin: between the toes, on the top of the foot, and at the edges where the skin is thin.",
+      "why": "<b>Why:</b> the product is meant for the thick skin only. On thin skin it softens too much and can sting.",
+      "check": "There is a clear protective line around the treatment area."
+    },
+    {
+      "title": "Applying the urea",
+      "text": "Take out a single portion into a clean dish. With a spatula or brush, apply an even layer only on the hard skin, following the table. At a first treatment in the stricter column: a small area of the heel first, and wait a few minutes.",
+      "why": "<b>Why a single portion:</b> if you go back into the jar with a tool, you put dead skin and bacteria from the client into it.",
+      "check": "An even layer, only on the thick skin.",
+      "stop": "Burning, strong tingling or redness: remove it at once with a damp towel and rinse."
+    },
+    {
+      "title": "Covering and waiting",
+      "text": "Wrap the heel in cling film, with a sock on top. Set a timer for the time given by the manufacturer and the table. While you wait, work on the nails or let the client rest, and ask from time to time how she feels.",
+      "why": "<b>Why a timer:</b> the time on the skin decides how deep the product works. Judging it \"by eye\" always runs over.",
+      "check": "The wrap is closed and the timer is running.",
+      "stop": "The client feels burning or strong heat: remove it before the time is up."
+    },
+    {
+      "title": "Removing",
+      "text": "Remove the wrap and wipe off the product with a damp towel, following the manufacturer's instructions. Look at the skin: softened hard skin looks white and slightly wrinkled, and you can move it slightly with your thumb.",
+      "why": "<b>Why look first:</b> this way you know how much has softened and where, and you are not filing blind.",
+      "check": "The hard skin has softened, and the skin around it is normal, with no redness.",
+      "stop": "Redness on the thin skin, a blister or burning that goes on: do not file today, apply a cool compress, and write it down."
+    },
+    {
+      "title": "Gentle smoothing",
+      "text": "A fine [[foot file]], in long strokes with very light pressure. The softened skin comes away easily, so stop earlier than usual and check by touch.",
+      "why": "<b>Why very light pressure:</b> after urea the protective layer is softened too. With normal pressure you reach live skin quickly without feeling it.",
+      "check": "The skin is smooth, an even colour, and a thin layer is left.",
+      "stop": "The skin is pink or warm: stop at once."
+    },
+    {
+      "title": "Moisture and home advice",
+      "text": "Wipe, dry and apply foot cream. Give her a home [[urea]] cream at a low to medium concentration (5–25%, following the manufacturer), and show her how to apply it only on the heel, every evening.",
+      "why": "<b>Why a home cream:</b> the salon treatment softens the skin once every few weeks. The cream at home keeps the skin soft and stops it thickening again.",
+      "check": "The client knows what to apply, where and when."
+    },
+    {
+      "title": "After the client: station, tools and log",
+      "text": "Towels go to the laundry, and the surface and footrest are wiped with disinfectant. Metal tools go into a closed container marked \"used\". Then clean them with soap, water and a brush, rinse, dry with disposable paper, and pass them on for [[high-level disinfection]] or [[sterilisation]] according to the type of contact. File, abrasive pads, orange stick and separators go into the bin, or to the client. Single-use application tools go into the bin.",
+      "why": "<b>Why clean first:</b> disinfectant does not get through skin residue. A tool that has not been cleaned is not really disinfected, even if it sat in the container. A tool that had blood on it goes for sterilisation in every case.",
+      "check": "The surface is clean, the used tools are in the closed container, and the station is ready for the next client."
+    }
+  ],
+  "after": {
+    "items": [
+      "Home urea cream on the heel every evening, not between the toes",
+      "Dead skin may go on peeling gently for a few days. Do not pull it",
+      "No home exfoliant and no filing at home for a week",
+      "Burning, redness or a blister in the days after: rinse and contact you"
+    ],
+    "why": "<b>Why:</b> the softened skin goes on loosening. Pulling and more filing at home reach live skin."
+  },
+  "doctor": "Refer her to her GP or an HCPC-registered [[podiatrist]] if you see: a blister, a wound or burning that does not pass within 48 hours. Redness, heat or swelling that is getting worse (if it is urgent, NHS 111, NHS 24 in Scotland). A crack that opens and bleeds. A client who tells you after the treatment about diabetes or reduced sensation that she did not mention before.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 2–4 weeks following the table, 2–4 treatments, then an ordinary pedicure and cream at home."
+      ],
+      [
+        "Records you must keep",
+        "The product name, the batch number if there is one, the time on the skin, the areas, how the skin reacted and what you gave her for home."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> at the next treatment you will know whether to lengthen the time, and if there was a reaction you will know exactly which product it was."
+  },
+  "tip": "If the client applies urea cream at home for a few weeks before the first treatment, her skin already arrives softer, and you need less filing. Suggest the cream when she books.",
+  "glossary": [
+    [
+      "urea",
+      "A moisturising substance the skin already knows. At a low concentration it moisturises, and at a higher concentration it also softens and loosens thick, dry skin."
+    ],
+    [
+      "occlusion",
+      "Covering the product with plastic or a sock after you apply it. The cover keeps the product moist and active, so it gets further into the thick skin."
+    ],
+    [
+      "neuropathy",
+      "Nerve damage that reduces feeling in the feet. Common with diabetes. The client does not feel heat, a cut or pressure, so she can be injured without knowing."
+    ],
+    [
+      "poor circulation",
+      "Blood reaching the feet slowly. Signs: cold, pale or bluish feet, thin, shiny skin, wounds that heal slowly. A small wound here heals badly."
+    ],
+    [
+      "podiatrist",
+      "A health professional registered with the Health and Care Professions Council (HCPC) who treats problems of the foot: corns, ingrown toenails, fungal infection, wounds and the diabetic foot. In the UK \"podiatrist\" and \"chiropodist\" are protected titles. A beauty therapist never presents herself as either."
+    ],
+    [
+      "athlete's foot",
+      "A fungal infection of the skin, mainly between the toes: white peeling, cracks, itching and sometimes a smell. It is contagious. Refer her to a pharmacist or her GP, and do not treat the area."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin hard rubbing or a scratch more easily leaves a dark mark."
+    ],
+    [
+      "callus",
+      "A thick, slightly yellow layer of dead skin where the foot is pressed or rubbed, such as the heel and the ball of the foot. Also called hard skin. In a cosmetic pedicure you smooth it with a file, you do not cut it."
+    ],
+    [
+      "foot file",
+      "A wide file with a handle for hard skin. Best used with single-use abrasive pads that stick onto a metal base and are changed for every client."
+    ],
+    [
+      "high-level disinfection",
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as toenail clippers and pushers. Clean the tool with soap, water and a brush before you disinfect it."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria, viruses and spores, in an autoclave or a dry heat oven. Required for every tool that has penetrated the skin or had blood on it. The tools are packed in a pouch with a date and a colour indicator."
+    ],
+    [
+      "cleaning log",
+      "A sheet or file where you record, after every client, when the foot bath was cleaned and disinfected, with what and by whom. In an inspection it shows the procedure is really carried out."
+    ]
+  ],
+  "purpose": "To soften thick, dry hard skin on the heel with a urea product under a cover, and smooth it gently without cutting.",
+  "sources": [
+    "Review of urea in dermatology (PMC8611129): concentrations for dryness of the foot and thickened skin",
+    "Background research on foot peels: urea and lactic acid, excluding diabetes, circulation problems, bleeding cracks and infection",
+    "DermNet: diabetic foot ulcer, reduced sensation, ulcer inside hard skin, prompt treatment of cracks and athlete's foot",
+    "Ministry of Health uniform specification for item 1.4a (Israel; manicure and pedicure): foot baths, single-use liners, disinfection and sterilisation",
+    "General professional knowledge of pedicure technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "50 minutes"
+    ],
+    [
+      "Depth",
+      "Dead skin only"
+    ],
+    [
+      "Skin types",
+      "Dry, thick heel"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Fine, acid-free urea, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Every 2–4 weeks"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Applying urea between the toes too",
+      "Only on the thick skin, with a protective line of ointment around it."
+    ],
+    [
+      "Soaking first",
+      "Clean, dry skin. Water dilutes the product and spreads it."
+    ],
+    [
+      "Filing after urea with normal pressure",
+      "Very light pressure and stop early. The protective layer is soft too."
+    ],
+    [
+      "Treating a client with diabetes \"because it is only a cream\"",
+      "Diabetes is an exclusion. A gentle pedicure following 20.8."
+    ],
+    [
+      "Timing it \"by eye\"",
+      "A timer, following the manufacturer, and the first time at the low end."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I am putting a product on your heel that softens the hard skin, and wrapping it. If anything stings, tell me and I will take it off at once.\""
+    ],
+    [
+      "During",
+      "\"A few more minutes. The skin is softening, and then it comes away with hardly any filing.\""
+    ],
+    [
+      "After",
+      "\"It may peel a little more over the next few days. Do not pull it, and use only this cream on your heel every evening.\""
+    ]
+  ]
+}

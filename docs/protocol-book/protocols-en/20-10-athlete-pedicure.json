@@ -1,0 +1,317 @@
+{
+  "id": "20-10-athlete-pedicure",
+  "chapter": 20,
+  "chapterTitle": "Pedicure (cosmetic only, with podiatrist referrals)",
+  "number": "20.10",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Pedicure for sportswomen",
+  "subtitle": "For runners and women who train: a short, straight nail that is not pressed by the shoe, intact blisters left intact, hard skin smoothed but not removed, and a check for fungus.",
+  "tags": [
+    "Depth: dead skin and nail plate only",
+    "50 minutes",
+    "All skin types",
+    "Every 4–6 weeks"
+  ],
+  "what": {
+    "text": "A pedicure adapted to feet that work hard. You shorten the nails straight across so they are not pressed against the end of the shoe. You smooth hard skin only so there are no edges that tear, and leave a protective layer. You check for a [[blister]], a dark nail and signs of fungus, and explain about socks and shoes.",
+    "why": "<b>Why it works like this:</b> when she runs, the toes hit the end of the shoe thousands of times. A long nail gets pressed, and blood collects under it. A thin layer of hard skin helps the foot stand up to friction, and if you take it all off before a race, blisters form. Sportswomen are also at higher risk of fungus in the nails and on the skin."
+  },
+  "suits": [
+    "Runners, long-distance walkers, dancers and women who train at the gym",
+    "Hard skin on the ball of the foot and the side of the big toe, nails that are pressed by the shoe",
+    "A client before a sports event, with the timing planned",
+    "All skin tones, and a pregnant client who carries on training"
+  ],
+  "contra": {
+    "items": [
+      "An open blister, a wound or torn skin: do not treat the area until it has closed",
+      "White peeling, cracks and itching between the toes ([[athlete's foot]]): do not treat, and refer her to a pharmacist or her GP",
+      "A thick, yellow or crumbling nail: do not cut it or coat it, and refer her (see 18.19)",
+      "A black or blue nail with no known knock, or a dark band in the nail: refer her to her GP",
+      "A red, painful side of the nail: do not touch, and refer her to her GP or an HCPC-registered podiatrist (see 20.14)"
+    ],
+    "why": "<b>Why:</b> a sportswoman's foot spends hours in a warm, damp shoe. An open wound or fungus spreads quickly there, and tools and water carry them on. A dark mark in the nail is usually blood from a knock, but when there is no known knock a doctor needs to see it.",
+    "adapt": [
+      "[[bleeding under the nail]] from a known knock, with no pain: cut short, do not press on the plate, and do not apply dark polish, so it can be watched",
+      "A race in the coming week: do not remove hard skin, only smooth the edges",
+      "Pregnancy and breastfeeding: fine, in the stricter column. A half-sitting position and no deep calf massage (see 20.16)"
+    ]
+  },
+  "adjust": {
+    "intro": "With a sportswoman the adjustment is mainly about timing and how much hard skin you leave. Decide the group by the forms, the foot check, her training schedule and the [[Fitzpatrick scale]]. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "A race or a long event in the coming week, recurring blisters, darker skin (Fitzpatrick IV–VI) on the top of the foot, sensitive skin, pregnancy.",
+      "m": "Normal training, no event coming up, healthy skin.",
+      "r": "A rest period from training, thick, healthy hard skin."
+    },
+    "rows": [
+      [
+        "How much hard skin to remove",
+        "Only raised edges",
+        "Until the skin is smooth, a clear layer stays",
+        "Until the skin is smooth, a thin layer stays"
+      ],
+      [
+        "Timing before an event",
+        "At least a few days before, or afterwards",
+        "Not the day before",
+        "In a rest period"
+      ],
+      [
+        "Nail length",
+        "Short and straight, the tip level with the end of the toe",
+        "Short and straight",
+        "Short and straight"
+      ],
+      [
+        "Exfoliation",
+        "None",
+        "Gentle",
+        "Gentle to standard"
+      ],
+      [
+        "Massage",
+        "Foot only, soft",
+        "Foot and calf",
+        "Foot and calf, deeper on the calf"
+      ],
+      [
+        "Gap between treatments",
+        "4–6 weeks",
+        "4–6 weeks",
+        "4 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> skin that was smoothed right down before a long event does not have time to toughen, and friction causes blisters. On darker skin hard rubbing on the top of the foot leaves a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask about any event or race coming up, and fix the date according to the table."
+      ],
+      [
+        "Before you start",
+        "The consultation form and the nail section. Ask her to bring her running or training shoes."
+      ]
+    ],
+    "why": "<b>Why the shoes:</b> where the shoe is worn and how tight it is at the end show why the nail is pressed and where blisters form."
+  },
+  "equipment": [
+    "A foot basin with a [[disposable basin liner]], or equipment for a dry pedicure",
+    "Sterilised nail clippers and cuticle pusher, new files and orange sticks",
+    "A [[foot file]] with disposable pads",
+    "A soft plaster or a gel pad to protect an intact blister",
+    "Foot cream, light polish if wanted",
+    "Gloves, sterile gauze and skin antiseptic"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the feet",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask when her next training session is and when the next event is. The client sits in the chair with her feet resting on a clean towel on the footrest. In good light check the top and bottom of the foot, the heel, between all the toes (part them gently with your fingers), every nail, and the leg up to the knee. Look especially for dark nails, blisters and peeling between the toes.",
+      "why": "<b>Why check before the water:</b> after soaking the skin is white and soft, and a small wound, crack or peeling between the toes is almost invisible. What you find now decides whether you treat, how, or whether you refer.",
+      "check": "The forms are complete and signed. There is no wound, bleeding crack, open blister, white peeling between the toes, thick or discoloured nail, red side of a nail, or shaving cuts on the leg.",
+      "stop": "You find something on the \"when not to treat\" list: do not start. Explain to the client what you saw and who to see, and write it on her record card."
+    },
+    {
+      "title": "Looking at the shoe",
+      "text": "Look inside the running shoe: where the lining is worn, and whether there is room for the toes at the end. Ask the client to put it on and show you where the big toe touches.",
+      "why": "<b>Why:</b> a nail that gets pressed or a blister that keeps coming back in the same place is usually a problem of size or lacing. Advice about the shoe is part of the treatment.",
+      "check": "It is clear to you where the pressure is."
+    },
+    {
+      "title": "A short soak or cleansing",
+      "text": "A short soak in lukewarm water in a basin with a liner, or cleansing with a wipe. Dry well between the toes.",
+      "why": "<b>Why short:</b> skin soaked in water tears under the file. And for a sportswoman the skin needs to stay strong for the next training session.",
+      "check": "The skin is clean and dry between the toes."
+    },
+    {
+      "title": "Short, straight nails",
+      "text": "Cut straight across in small cuts, until the tip is level with the end of the toe or slightly below it. File off the point at the corner. Check that no sharp edge sticks up.",
+      "why": "<b>Why short:</b> a nail that sticks out past the toe hits the end of the shoe at every step. That is what causes a black nail, and sometimes a nail that falls off.",
+      "check": "All the nails are short and straight, with no points.",
+      "stop": "A lifted, painful or dark nail: do not press on it, and cut only the part that is free."
+    },
+    {
+      "title": "Blisters: protect, do not pop",
+      "text": "An intact blister: do not pop it and do not file next to it. Cover it with a soft plaster or a gel pad. A blister that has opened: do not treat the area, apply antiseptic to the skin around it and cover it.",
+      "why": "<b>Why not pop it:</b> the skin of the blister is the best barrier against bacteria. Under it is new, sensitive skin that injures straight away.",
+      "check": "Every blister is protected.",
+      "stop": "Redness around a blister, heat or pus: refer her to her GP, or NHS 111 (NHS 24 in Scotland) if it is urgent. Redness that is spreading, a fever or feeling very unwell: A&E or 999."
+    },
+    {
+      "title": "Smoothing hard skin around the training schedule",
+      "text": "The foot file in long strokes with light pressure, following the table. On the ball of the foot and the side of the big toe, smooth the raised edges and leave a layer. Check by touch.",
+      "why": "<b>Why leave some:</b> a thin layer of hard skin is the foot's protection against friction. Raised edges, on the other hand, catch on the sock and tear, so those are what you smooth.",
+      "check": "The skin is smooth, with no edges, and a layer is left.",
+      "stop": "The skin is pink or warm: stop."
+    },
+    {
+      "title": "Release massage",
+      "text": "Cream or oil. Thumbs in circles along the arch of the foot from the heel to the ball, a gentle pull on the toes, and following the table, stroking and soft kneading (pressing and rolling the muscle between your fingers) of the calf towards the knee.",
+      "why": "<b>Why:</b> a runner's foot and calf are tight. Massage is calming and pleasant, but it does not replace treatment for an injury.",
+      "check": "The muscles are soft, and the client is relaxed.",
+      "stop": "Sharp pain in one spot, swelling or heat: do not massage there, and suggest she has it checked by a health professional."
+    },
+    {
+      "title": "Advice and polish",
+      "text": "Explain: socks that wick away moisture, changing them after training, drying between the toes, flip-flops in shared showers. Light polish if she wants it, so any change of colour in the nail can be seen.",
+      "why": "<b>Why light polish:</b> dark polish hides bleeding, fungus or a dark band that is starting. With a sportswoman it is worth being able to see the nail.",
+      "check": "The client knows what to do after training."
+    },
+    {
+      "title": "After the client: basin, tools and log",
+      "text": "The liner goes from the basin into the bin, and you wipe and disinfect the basin following 20.19. Metal tools go into a closed container marked \"used\". Then clean them with water, soap and a brush, rinse, dry with disposable paper, and pass them on for [[high-level disinfection]] or [[sterilisation]] according to the kind of contact. File, buffers, orange stick and toe separators go in the bin, or are given to the client.",
+      "why": "<b>Why clean first:</b> disinfectant does not get through skin residue. A tool that has not been cleaned is not really disinfected, even if it sat in the container. A tool that has had blood on it goes for sterilisation in every case.",
+      "check": "The basin is dry and entered in the [[cleaning log]], the used tools are in the closed container, and the station is ready for the next client."
+    }
+  ],
+  "after": {
+    "items": [
+      "Cut the nails straight and short every few weeks, and do not cut into the corners",
+      "Dry socks, a change after training, and drying between the toes",
+      "Flip-flops in shared showers and changing rooms",
+      "Do not pop blisters. Cover them and let them settle",
+      "A dark nail with no known knock, peeling between the toes or a nail that thickens: see her GP"
+    ],
+    "why": "<b>Why:</b> damp, warmth and shared changing rooms are how fungus spreads. An intact blister heals faster than an open one."
+  },
+  "doctor": "Refer her to her GP or an HCPC-registered [[podiatrist]] if you see: a black or blue nail, or one with a dark band, with no known knock, or a mark that does not move forward as the nail grows. A thick, yellow or crumbling nail. Peeling and itching between the toes. A blister with redness, heat or pus (her GP, or NHS 111, NHS 24 in Scotland, if it is urgent; redness that is spreading, a fever or feeling very unwell: A&E or 999). Sharp pain in the foot when running. A red, painful side of the nail.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 4–6 weeks, planned around the race season: the main smoothing in a rest period."
+      ],
+      [
+        "Records you must keep",
+        "Coming events, dark nails and how they look, blisters, the hard skin left on, and advice about shoes and socks."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> with a dark area in the nail, check from visit to visit that it moves forward as the nail grows. That is how you know it is blood and not something else."
+  },
+  "tip": "Ask every sportswoman when her next event is, and write it down. A thorough pedicure two days before a marathon can cause blisters. A light treatment before, and a thorough one after.",
+  "glossary": [
+    [
+      "blister",
+      "A bubble of fluid under the skin, caused by friction. An intact blister is a natural barrier. Do not pop it."
+    ],
+    [
+      "bleeding under the nail",
+      "A nail that has turned black or blue from blood collected under it, for example in runners. If there was no known knock, or the mark does not move forward as the nail grows, refer her to her GP."
+    ],
+    [
+      "athlete's foot",
+      "A fungal infection of the skin, mainly between the toes: white peeling, cracks, itching and sometimes a smell. It is contagious. Refer her to a pharmacist or her GP, and do not treat the area."
+    ],
+    [
+      "podiatrist",
+      "A health professional who treats foot problems: corns, ingrown nails, fungus, wounds and the diabetic foot. In the UK \"podiatrist\" and \"chiropodist\" are protected titles: only someone registered with the HCPC (Health and Care Professions Council) may use them. A beauty therapist never presents herself as one."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin, hard rubbing or a scratch more easily leaves a dark mark."
+    ],
+    [
+      "PIH",
+      "A dark mark left after rubbing, injury or irritation of the skin. Common on darker skin and can last for months, on the top of the foot and the ankle too."
+    ],
+    [
+      "disposable basin liner",
+      "A plastic bag that lines the foot basin and is thrown away after every client. The water never touches the basin itself."
+    ],
+    [
+      "foot file",
+      "A wide file with a handle for hard skin. Best used with disposable abrasive pads that stick onto a metal base and are changed for every client."
+    ],
+    [
+      "high-level disinfection",
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as nail clippers and a cuticle pusher. Before disinfecting, clean the tool with water, soap and a brush."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria, viruses and spores, in an autoclave or a dry heat oven. Required for every tool that has penetrated the skin or had blood on it. The tools are packed in a pouch with a date and a colour indicator."
+    ],
+    [
+      "cleaning log",
+      "A sheet or file where you record, after every client, when the basin was cleaned and disinfected, with what and by whom. At an inspection it shows the procedure is really carried out."
+    ]
+  ],
+  "purpose": "To keep a sportswoman's feet strong and clean: a short nail that is not pressed, hard skin smoothed but still protective, and a check for fungus and a dark nail.",
+  "sources": [
+    "DermNet and NHS: nail fungus, risk groups, and people with diabetes seeing a doctor",
+    "California Board of Barbering and Cosmetology: safe pedicure advice, hard skin is smoothed and not removed, no razor tools for hard skin (for comparison, not Israeli law)",
+    "Ministry of Health uniform specification for item 1.4a (Israel; manicure and pedicure): foot basins, disposable liners, disinfection and sterilisation",
+    "General professional knowledge of pedicure technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "50 minutes"
+    ],
+    [
+      "Depth",
+      "Dead skin and nail plate only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Fine, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Every 4–6 weeks"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Taking off all the hard skin two days before a marathon",
+      "Before an event, only the edges. The thorough work comes afterwards, in a rest period."
+    ],
+    [
+      "Popping a blister \"to make it comfortable\"",
+      "Do not pop it. Cover and protect it."
+    ],
+    [
+      "Leaving a nail long because \"it looks nice\"",
+      "Short and straight, the tip level with the end of the toe."
+    ],
+    [
+      "Dark polish on a nail that has turned black",
+      "Light polish or none, so you can watch it."
+    ],
+    [
+      "Not asking about an event coming up",
+      "Ask when she books, and write it down."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"When is your next run? That tells me how much hard skin to take off today.\""
+    ],
+    [
+      "During",
+      "\"I am not opening the blister. I am covering it, because its skin is protecting you.\""
+    ],
+    [
+      "After",
+      "\"Dry socks, flip-flops in the shower, and cut your nails straight. If a nail goes dark without a knock, show it to your GP.\""
+    ]
+  ]
+}
