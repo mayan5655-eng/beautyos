@@ -1,0 +1,288 @@
+{
+  "id": "17-12-sensitive-client-extensions",
+  "chapter": 17,
+  "chapterTitle": "Lashes",
+  "number": "17.12",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Extensions for a sensitive client",
+  "subtitle": "A client with a history of allergy that is not active: an adhesive patch test, control of vapour, a light set, and a clear warning about a late reaction.",
+  "tags": [
+    "Depth: on the lash, no contact with the skin",
+    "90–120 minutes",
+    "Sensitive skin and eyes",
+    "Infill every 2–3 weeks"
+  ],
+  "what": {
+    "text": "A client with past allergies, such as hay fever, old eczema or a sensitivity to cosmetics, can wear extensions. But here you work to the stricter column on every setting: an [[adhesive patch test]], a little adhesive, strong ventilation, a light set, and a clear warning that a reaction can appear even weeks later.",
+    "why": "<b>Why it works:</b> most reactions to extensions are linked to the adhesive and its vapour. When you reduce the amount of adhesive, ventilate and keep a gap from the eyelid, the eye's exposure is small. But sensitivity can develop over time, so the warning matters as much as the technique."
+  },
+  "suits": [
+    "A history of allergy that is not active today",
+    "An eye that is sensitive to vapour or fragrance",
+    "Pregnancy and breastfeeding: only after a conversation, and following the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "Eye infection, a stye, or an eye that is red, swollen or watering, or active [[eyelid inflammation (blepharitis)]]: do not treat until the eye is healthy",
+      "Eye surgery or eye treatment that has not yet healed: no",
+      "Fresh [[permanent make-up]] on the lash line: not until it has fully healed",
+      "An allergy that is active today: itchy, watering or swollen eyes, or active eczema around the eyes: no",
+      "A previous reaction to cyanoacrylate adhesive or to extensions, even a mild one: do not attach",
+      "An allergy to acrylates from nails: no, and refer her to have it investigated",
+      "Treated [[dry eye]] or recurring [[eyelid inflammation (blepharitis)]]: no"
+    ],
+    "why": "<b>Why:</b> an eye that is reacting today will react more strongly to vapour. And a previous reaction to the adhesive means the body already recognises it.",
+    "adapt": [
+      "Pregnancy and breastfeeding: only after a conversation, and following the stricter column. A well-ventilated room, lying with the head slightly raised, and breaks as needed. If she is hesitant, postpone and offer a gentle classic facial (3.1)",
+      "Hay fever season: better to book before or after it, when the eyes are calm",
+      "A client taking allergy medication: it can mask a reaction. Extend the waiting time in the test"
+    ]
+  },
+  "adjust": {
+    "intro": "Here almost everything follows the stricter column. The table shows the difference between a very sensitive client, a sensitive client, and a sensitive client who has already worn extensions with you with no reaction. Decide from the {{form:brows-lashes}}, and use the [[Fitzpatrick scale]] for the skin around the eye.",
+    "who": {
+      "s": "Many allergies, asthma, a sensitive eye, pregnancy and breastfeeding.",
+      "m": "One old history of allergy, a normal eye.",
+      "r": "A sensitive client who has already worn several sets with you with no reaction."
+    },
+    "rows": [
+      [
+        "Adhesive patch test",
+        "Always, with a long wait",
+        "Always",
+        "With every change of adhesive"
+      ],
+      [
+        "Type of set",
+        "A light, short classic set",
+        "Classic or a light hybrid",
+        "By the lashes"
+      ],
+      [
+        "Amount of adhesive",
+        "Minimal",
+        "A little",
+        "A little"
+      ],
+      [
+        "Ventilation",
+        "Strong the whole time, with breaks",
+        "Strong",
+        "Good"
+      ],
+      [
+        "Gap from the eyelid",
+        "Always, slightly larger",
+        "Always",
+        "Always"
+      ],
+      [
+        "Follow-up afterwards",
+        "A message the next day and a check at the infill",
+        "A message the next day",
+        "At the infill"
+      ]
+    ],
+    "why": "<b>Why:</b> every drop less of adhesive means less vapour and less [[formaldehyde]] near the eye. A slightly larger gap from the eyelid keeps the adhesive away from the sensitive skin."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before",
+        "An [[adhesive patch test]] following 17.11, with a wait following the column."
+      ],
+      [
+        "In the room",
+        "Strong ventilation, no scented candles and no perfume in the room."
+      ]
+    ],
+    "why": "<b>Why no scents:</b> a sensitive client also reacts to smells and other vapours, and then it is hard to tell what caused the irritation."
+  },
+  "equipment": [
+    "Light extensions",
+    "[[cyanoacrylate adhesive]], in date, that has been tested on her",
+    "Gel pads",
+    "Tweezers after [[high-level disinfection]]",
+    "A small fan",
+    "Oil-free cleanser",
+    "A cream or gel [[adhesive remover]]",
+    "[[sterile eyewash solution]]"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "brows-lashes",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and checking",
+      "text": "The client fills in the {{form:general}}, the {{form:brows-lashes}} and the {{form:treatment-consent}}. Go through all her allergies, her medication and the adhesive patch test result. Look at the eye and eyelid.",
+      "why": "<b>Why ask about medication:</b> allergy medication can mask a reaction in the test, and it will appear only after the set.",
+      "check": "The adhesive patch test is clear, and the eye is calm today.",
+      "stop": "The eye is itchy, watering or swollen today: do not attach."
+    },
+    {
+      "title": "Preparation",
+      "text": "Lenses out, oil-free cleansing, a [[gel pad]] on the skin. Angle the fan so the air flows over the face, not straight into the eye.",
+      "why": "<b>Why not straight into the eye:</b> a direct draught dries the eye and brings on tears, and tears draw vapour in.",
+      "check": "The air is moving and the eye is calm."
+    },
+    {
+      "title": "Attaching sparingly",
+      "text": "A small, fresh drop of adhesive, kept away from the face. A minimal amount on each extension, a gap from the eyelid, and work in sections with a break halfway.",
+      "why": "<b>Why a break:</b> during the break you ventilate while her eyes are still closed, and the vapour disperses. Only then does she open her eyes and blink, which reduces the vapour that builds up around the eye.",
+      "check": "No adhesive on the skin, and the client is comfortable.",
+      "stop": "Tears, burning, stinging or itching: stop. If it does not pass, remove and refer her."
+    },
+    {
+      "title": "Checking and finishing",
+      "text": "Comb through and check. Wait as the manufacturer directs, remove the pads, and she opens her eyes.",
+      "why": "<b>Why wait before she opens her eyes:</b> the adhesive gives off the most vapour in the first few minutes.",
+      "check": "Everything is separate and the eye is calm."
+    },
+    {
+      "title": "A clear warning",
+      "text": "Tell her in plain words: a reaction to the adhesive can appear even days and weeks later, even after several good sets. Itching, redness or swelling of the eyelid: call the salon.",
+      "why": "<b>Why even after good sets:</b> sensitivity can develop over time. A client who does not know this will think it is something else.",
+      "check": "She understands, and knows who to contact."
+    }
+  ],
+  "after": {
+    "items": [
+      "For the first hours, no water, steam or sauna on the lashes, following the manufacturer",
+      "Clean the lash line every day with no oil (17.13)",
+      "Itching, redness or swelling of the eyelid, even weeks later: call the salon",
+      "Pain, sensitivity to light or blurred vision: an eye doctor or A&E"
+    ],
+    "why": "<b>Why daily cleansing matters especially here:</b> debris and residue at the base of the lashes irritate a sensitive eye, and make it hard to tell irritation from allergy."
+  },
+  "doctor": "Refer to an eye doctor or A&E if there is: pain in the eye, sensitivity to light, blurred vision, redness that does not pass, discharge, or a feeling of something in the eye that does not go away. Swelling, itching and redness of the eyelids in the hours or days afterwards (suspected allergy to the adhesive): her GP the same day, or NHS 111 (NHS 24 in Scotland). Remove the extensions only if it can be done safely; otherwise refer her as she is.",
+  "series": {
+    "cards": [
+      [
+        "Infill",
+        "Every two to three weeks, and at every infill check the eyelid and ask about itching."
+      ],
+      [
+        "Records you must keep",
+        "Allergies and medication, the adhesive patch test, adhesive, amount, any reaction, the follow-up message."
+      ]
+    ],
+    "why": "<b>Why record the follow-up message:</b> it shows that you warned her and checked after the treatment too."
+  },
+  "tip": "Give a sensitive client a small card with three signs to check at home: itching, redness of the eyelid, swelling. And on the back: what to do. When it is written down, she does not hesitate.",
+  "glossary": [
+    [
+      "adhesive patch test",
+      "Attaching a small number of extensions before a first set, and checking again at least two days later. A reaction to adhesive sometimes appears only after hours or days."
+    ],
+    [
+      "cyanoacrylate adhesive",
+      "The adhesive used for lash extensions. It cures with the moisture in the air and gives off vapour. The main suspect in allergy is the formaldehyde it releases."
+    ],
+    [
+      "formaldehyde",
+      "A substance released from lash adhesive as it cures. It irritates the eye and can cause allergy."
+    ],
+    [
+      "gel pad",
+      "A thin gel pad placed over the lower lashes while you work on the upper lashes. It must sit on the skin and not touch the eye itself."
+    ],
+    [
+      "adhesive remover",
+      "A cream or gel product that dissolves extension adhesive. It stays where it is applied, so it is safer near the eye than a liquid remover."
+    ],
+    [
+      "dry eye",
+      "An eye that does not make enough tears, or whose tears evaporate quickly. It feels gritty and burns. Extensions and adhesive can make it worse."
+    ],
+    [
+      "eyelid inflammation (blepharitis)",
+      "Redness, itching and flaking on the rim of the eyelid, near the lash roots. A condition that an eye doctor diagnoses and treats."
+    ],
+    [
+      "high-level disinfection",
+      "The disinfection that the hygiene specification requires for tools that touch skin that may not be intact, such as tweezers. By heat or by a product, following the manufacturer. A tool that has touched blood goes for sterilisation."
+    ],
+    [
+      "sterile eyewash solution",
+      "Sterile saline for rinsing the eyes. A sealed, in-date bottle is always on the trolley for every lash or brow treatment."
+    ],
+    [
+      "permanent make-up",
+      "Pigment implanted into the skin with needles to draw a brow or a line. After every session the skin must heal completely before any treatment in the area."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest and burns quickly, type VI the darkest. The darker the skin, the more easily irritation leaves a mark."
+    ]
+  ],
+  "purpose": "To make extensions possible for a sensitive client with the least possible exposure to adhesive, and with a clear warning about a late reaction.",
+  "sources": [
+    "Amano and colleagues, 2012: 107 cases of eye complications from lash extensions (adhesive, remover, pads, removal under pressure)",
+    "Review on lash extensions and dry eye: formaldehyde in adhesive, demodex and debris on the lash line",
+    "Survey of side effects among users of artificial lashes: heaviness, watering, itching, lash loss",
+    "Accepted professional knowledge not verified in an open source (flagged for professional review): adhesive patch test and vapour control"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "90–120 minutes"
+    ],
+    [
+      "Depth",
+      "On the lash, no contact with the skin"
+    ],
+    [
+      "Skin types",
+      "Sensitive skin and eyes"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Infill every 2–3 weeks"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Attaching when the eye is itchy today",
+      "Attach only when the eye is calm. If not, postpone."
+    ],
+    [
+      "A fan blowing straight into the eye",
+      "The air flows over the face."
+    ],
+    [
+      "Saying \"you passed the test, you are fine\"",
+      "Warn her that a reaction can still appear later."
+    ],
+    [
+      "A dense volume set as a first set",
+      "A light classic set."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"With your history we will use very little adhesive and strong ventilation, and start with a light set.\""
+    ],
+    [
+      "During",
+      "\"Now a short break. I am just ventilating, and then you can open your eyes and blink.\""
+    ],
+    [
+      "After",
+      "\"Even if everything is fine today, if you get itching or redness in a week or a month, call me.\""
+    ]
+  ]
+}
