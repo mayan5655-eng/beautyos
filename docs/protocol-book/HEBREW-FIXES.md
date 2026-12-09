@@ -69,3 +69,6 @@
 - HEBREW: 17.14 who.s lists pregnancy and breastfeeding, and the stricter column says "no new set today", so a pregnant client with healthy lashes gets no rebuild. That clashes with the adapt line, which allows extensions in pregnancy after a conversation.
 - HEBREW: 17.11 forms include "pregnancy", but step 1 asks for only the general, brows-lashes and consent forms (the same is true of 17.13 and 17.14). Forms list left unchanged.
 - HEBREW: 17.13 contra and doctor send a red, itchy eyelid to "an eye doctor". In the UK a pharmacist or optometrist is usually the first stop for blepharitis. Kept as "eye doctor" for consistency with 17.1 to 17.8; the reviewer may want "optician (optometrist) or GP".
+- HEBREW: 18.1, 18.2 and 18.9: the adjust table's "less strict" column gives a 1–2 week gap between treatments, but the series card says every 2–3 weeks (18.2: every 2–4 weeks). I translated both as written.
+- HEBREW: 18.12 lists "pregnancy and breastfeeding" in the stricter group without saying why (no products in this protocol depend on pregnancy). I translated it as written.
+- HEBREW: 18.7 limits gel/acrylic to 16+ as "book policy", but its contra list says written consent is legally required under 18. In the UK edition the legal part is gone (see above), so the two ages now both read as policy.

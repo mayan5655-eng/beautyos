@@ -1,0 +1,291 @@
+{
+  "id": "18-12-nail-biter-manicure",
+  "chapter": 18,
+  "chapterTitle": "Manicure",
+  "number": "18.12",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Manicure for nail biters",
+  "subtitle": "A client who bites her nails or the skin: close visits, smooth edges with nothing to bite, oil, and support with the habit. Injured or infected skin is not treated, it is referred.",
+  "tags": [
+    "Depth: nail plate and dead skin only",
+    "30 minutes",
+    "All skin types",
+    "Every 1–2 weeks"
+  ],
+  "what": {
+    "text": "Do not try to fix everything at once. Smooth every rough edge, soften and oil the bitten skin, and apply a clear or light polish. The visits are close together so the nail grows without a break, and the client sees progress.",
+    "why": "<b>Why it works:</b> a rough edge or a hanging piece of skin draws the finger to the mouth. When there is nothing to bite, and when the nail looks good, it is easier to stop. A visit soon gives her a reason to hold out until then."
+  },
+  "suits": [
+    "A client who bites her nails or the skin around them and wants to stop",
+    "Girls and women of any age (under 16 with written parental consent and a parent present, see 18.7)",
+    "All skin tones"
+  ],
+  "contra": {
+    "items": [
+      "Inflammation of the nail fold (red, hot, swollen, painful, perhaps pus): do not treat the finger, and refer her to her GP the same day (see 18.21)",
+      "Skin bitten into an open or bleeding wound: do not work on the finger until it has closed",
+      "A wart on the finger or next to the nail: work around it and refer her (see 18.24). Nail biters spread warts to the mouth and to other fingers",
+      "Small, painful blisters on the fingertip: do not touch, and refer her to her GP",
+      "A nail that grows misshapen or without part of the plate: refer her to be checked"
+    ],
+    "why": "<b>Why:</b> bitten skin is injured skin, and the mouth carries bacteria to it every day. Manicure tools on skin like that increase the risk of infection.",
+    "adapt": [
+      "Severe biting with repeated wounds, or a client who describes stress or anxiety: gently suggest she also talks to her GP. It is a habit, and there is help for it",
+      "Artificial nails to \"block\" biting: not on injured skin and not on a very short nail. Once the nail has grown, see chapter 19",
+      "Pregnancy and breastfeeding: fine. Good ventilation, and polish and remover without a strong smell if she has nausea"
+    ]
+  },
+  "adjust": {
+    "intro": "A manicure looks simple, but the nail fold is easily injured. Before anything else, decide which group the client belongs to by the [[Fitzpatrick scale]], the form and what you see when you check her hands. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Skin bitten until red or injured, a very short nail, darker skin (Fitzpatrick IV–VI), pregnancy and breastfeeding.",
+      "m": "A short nail with bitten but intact skin.",
+      "r": "A client who has already partly stopped, and the nails are starting to grow."
+    },
+    "rows": [
+      [
+        "Soak",
+        "None",
+        "Short",
+        "Short"
+      ],
+      [
+        "Work on the cuticle",
+        "None, oil only",
+        "A soft push with an orange stick",
+        "A soft push with an orange stick"
+      ],
+      [
+        "Nippers",
+        "None",
+        "Only detached dead skin, not bitten skin",
+        "Only detached dead skin"
+      ],
+      [
+        "Filing",
+        "Only smoothing the edge, no shortening",
+        "Smoothing the edge only",
+        "Smoothing and light shaping"
+      ],
+      [
+        "Polish",
+        "Clear, or bitter nail polish if she wants it",
+        "Sheer or light",
+        "Her choice"
+      ],
+      [
+        "Gap",
+        "Every week",
+        "Every 1–2 weeks",
+        "Every two weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> bitten skin is already injured. Every tool on it makes the wound bigger, and on darker skin a wound next to the nail can leave a dark mark ([[PIH]]). As the skin heals, add more work."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "No judgement. Ask when she bites (in front of a screen, under stress, while driving), so you can find a substitute with her."
+      ],
+      [
+        "Before you start",
+        "Photograph her hands after she signs the {{form:photo-consent}}, so she can see the progress in a few weeks."
+      ]
+    ],
+    "why": "<b>Why a photo:</b> with nail biting progress is slow, and a photo from a month ago shows what the mirror does not."
+  },
+  "equipment": [
+    "A new very fine file and buffer",
+    "New orange sticks",
+    "Cuticle oil and hand cream",
+    "Clear or light polish, and bitter nail polish if she chooses",
+    "Nippers after high-level disinfection, for limited use",
+    "Gloves and gauze"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "photo-consent",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask her to rest her hands on the towel, backs of the hands up, and check every finger in good light: the nail folds, the colour of the plate, thickness, lifting, wounds and warts. Note which fingers are bitten more, and whether there is open skin.",
+      "why": "<b>Why:</b> the nail form asks about gel allergy, fungus, diabetes and wet work. Every answer changes the treatment, and a close check picks up what the client has not noticed.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "You see a red, swollen fold, a thick crumbling nail, a wart or a wound: stop and move to the right protocol in this chapter."
+    },
+    {
+      "title": "Preparing the station and hygiene",
+      "text": "Disinfect the work surface and lay out a clean towel and disposable paper. Wash your hands, and the client washes her hands at the basin. Metal tools come out of a closed container after [[high-level disinfection]]. Open a sterile pouch in front of the client and show her the date. A new file, buffer and orange stick.",
+      "why": "<b>Why:</b> under the hygiene specification this book follows (1.16), files, buffers and orange sticks are single-use, and nippers and scissors go through high-level disinfection between clients. That way fungi, warts and blood-borne viruses do not pass from client to client. The full detail is in 1.16.",
+      "check": "The surface is clean, the tools are ready within reach, and the single-use items are new.",
+      "stop": "A sterile pouch that is open, torn or undated, or whose indicator has not changed colour: do not use it."
+    },
+    {
+      "title": "Smoothing the edges",
+      "text": "Do not shorten. A very fine file, in one direction, only to smooth every snag and every sharp corner at the tip of the nail. Run a finger over it and check that nothing catches.",
+      "why": "<b>Why smooth:</b> the rough edge is what invites the teeth. A smooth edge gives less reason to bite.",
+      "check": "Every edge is completely smooth to the touch.",
+      "stop": "Pain when you touch the edge: the nail is too short, leave it."
+    },
+    {
+      "title": "Bitten skin",
+      "text": "A drop of oil on each fold, massaged in with your thumb. A piece of dead skin that is already fully detached: one small cut with the [[cuticle nippers]]. Bitten skin that is still attached stays, and you oil it.",
+      "why": "<b>Why almost no nippers:</b> bitten skin is already injured. Every cut makes the wound bigger and leaves another piece to bite.",
+      "check": "No hanging pieces, and the skin is soft.",
+      "stop": "Open or bleeding skin: do not touch the finger, oil around it only."
+    },
+    {
+      "title": "Pushing back the skin",
+      "text": "Only in the standard and less strict columns, and only on intact skin: dry the finger, hold an orange stick like a pencil, almost flat on the plate, and push gently from the centre out to the sides, with no cuticle softener on bitten skin. Do not press on the [[nail fold]] itself. In the stricter column, skip this step.",
+      "why": "<b>Why almost flat:</b> an upright tip digs into the plate and leaves a groove, or goes under the fold and opens the seal that protects the [[nail matrix]].",
+      "check": "The fold moves back easily, and you can see a thin, clear strip of dead skin on the plate.",
+      "stop": "The client feels stinging or pain, or the skin goes red: stop pushing."
+    },
+    {
+      "title": "Polish",
+      "text": "Clean the leftover oil off the plate with a pad and remover. Clear or light polish in thin coats. If the client wants it, clear bitter nail polish on top, which reminds her when her finger reaches her mouth.",
+      "why": "<b>Why clear or light:</b> clear or light polish hides less, so any crack or wound shows straight away. Bitter nail polish helps some clients notice the habit.",
+      "check": "A smooth coat, with no lifted edges."
+    },
+    {
+      "title": "A small plan for home",
+      "text": "Choose with her one substitute for the moments when she bites: oil in her bag, a stress ball, or a small file to smooth an edge that has broken. Book the next visit in one or two weeks.",
+      "why": "<b>Why a substitute:</b> it is hard to stop a habit without putting something else in its place. A file in her bag deals with a broken edge before it reaches her teeth.",
+      "check": "The client knows what the substitute is and when the next visit is."
+    },
+    {
+      "title": "After the client: tools and station",
+      "text": "Metal tools go into a container marked \"used\". Clean them with water, soap and a brush, rinse, dry with disposable paper, and pass them on for [[high-level disinfection]] following the hygiene specification (1.16). A tool that has had blood on it goes for [[sterilisation]] or in the bin. File, buffer and orange stick in the bin. Disinfect the surface and the bowl.",
+      "why": "<b>Why clean first:</b> disinfectant does not get through skin residue and dirt. A tool that has not been cleaned is not really disinfected, even if it sat in the container.",
+      "check": "The tools are in a closed, clean container, the sterilisation log is up to date if tools were sterilised, and the station is ready for the next client."
+    }
+  ],
+  "after": {
+    "items": [
+      "Cuticle oil several times a day, at work too",
+      "An edge that has broken: smooth it with a file, not with the teeth",
+      "Do not pull off skin. Trim a hanging piece with clean clippers or wait for the visit",
+      "Redness, swelling or pus next to a nail: see her GP"
+    ],
+    "why": "<b>Why:</b> every piece left untreated becomes the next bite, and every bite carries bacteria from the mouth into the skin."
+  },
+  "doctor": "Refer her to her GP if you see: a fold that is red, hot, swollen or has pus (NHS 111, NHS 24 in Scotland, if it is urgent and she cannot see her GP). Repeated wounds that do not close. Warts around the nails or in the mouth. A nail that grows misshapen. And when the client describes the biting as linked to stress or anxiety, gently suggest she talks to her GP about that too.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 1–2 weeks in the first two months, then every 3–4 weeks."
+      ],
+      [
+        "Records you must keep",
+        "A photo at every visit in the same light (with written consent), which fingers are bitten, wounds, and the substitute you chose together."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> a series of photos shows the client her progress, and that is what keeps her going."
+  },
+  "tip": "Praise every small step forward, even one nail that has grown. Do not comment on a new bite. A client who feels ashamed stops coming, and then nobody sees the infection in time.",
+  "glossary": [
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury more easily leaves a dark mark."
+    ],
+    [
+      "PIH",
+      "A dark mark left after an injury to the skin or irritation. Common on darker skin and can last for months."
+    ],
+    [
+      "high-level disinfection",
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as nippers and scissors. Clean the tool before you disinfect it."
+    ],
+    [
+      "cuticle nippers",
+      "Small, sharp nippers for trimming dead skin that is already detached. Not for cutting live skin."
+    ],
+    [
+      "nail fold",
+      "The live skin that covers the base of the nail and its sides. It is the seal that protects the nail matrix, and you do not cut it."
+    ],
+    [
+      "nail matrix",
+      "The area under the fold where the nail is formed. Damage to it leaves a flaw that grows out with the nail for months."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria, viruses and spores, in an autoclave or a dry heat oven. Required for every tool that has penetrated the skin or had blood on it."
+    ]
+  ],
+  "purpose": "Smooth nails and soft skin that help her stop biting, with close visits and no judgement.",
+  "sources": [
+    "Ministry of Health uniform specification for item 1.4a (Israel; non-medical body treatments, manicure and pedicure): hygiene, disinfection and sterilisation",
+    "Business Licensing Regulations (proper sanitary conditions for non-medical businesses treating the human body) (Israel, 1992)",
+    "DermNet: paronychia, acute and chronic",
+    "Study on the spread of warts after hair removal treatments and unclean tools (PMID 26203322, abstract)",
+    "General professional knowledge of manicure technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "30 minutes"
+    ],
+    [
+      "Depth",
+      "Nail plate and dead skin only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Fine, with good ventilation"
+    ],
+    [
+      "Frequency",
+      "Every 1–2 weeks"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Shortening a nail that is already bitten",
+      "Only smooth the edge."
+    ],
+    [
+      "Cutting off all the bitten skin",
+      "Oil it. Cut only a piece that is fully detached."
+    ],
+    [
+      "Commenting on a new bite",
+      "Focus on what has improved."
+    ],
+    [
+      "The next visit in a month",
+      "At first, every 1–2 weeks."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"There is no judgement here, lots of people have this habit. We will work on it together, one step at a time.\""
+    ],
+    [
+      "During",
+      "\"I am only smoothing the edges, so there is nothing that catches and tempts you to bite.\""
+    ],
+    [
+      "After",
+      "\"Take the little file for your bag. A nail that breaks, you smooth it, you do not bite it. See you in a week.\""
+    ]
+  ]
+}

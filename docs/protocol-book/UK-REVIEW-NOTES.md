@@ -674,3 +674,39 @@ HEBREW: 17.15 glance level is "מתחילות" (Beginner), but step 2 is full re
 HEBREW: 17.14 who.s lists pregnancy and breastfeeding, and the stricter column says "no new set today", so a pregnant client with healthy lashes gets no rebuild. That clashes with the adapt line, which allows extensions in pregnancy after a conversation.
 HEBREW: 17.11 forms include "pregnancy", but step 1 asks for only the general, brows-lashes and consent forms (the same is true of 17.13 and 17.14). Forms list left unchanged.
 HEBREW: 17.13 contra and doctor send a red, itchy eyelid to "an eye doctor". In the UK a pharmacist or optometrist is usually the first stop for blepharitis. Kept as "eye doctor" for consistency with 17.1 to 17.8; the reviewer may want "optician (optometrist) or GP".
+
+## Batch 34 (18.1 to 18.12)
+
+Files: protocols-en/18-01 to 18-12 (manicure). All 12 are tagged `ok` in uk_scope.json (manicure is outside the proposed licensing scheme), so there are no "UK prerequisites:" paragraphs and no "UK note:" lines. Chapter title "Manicure" comes from chapter-titles-en.json. `python3 -I validate_en.py`: 12 files, 0 problems (the full run over every file also shows 0 problems).
+
+### New glossary labels (first nails chapter: later nail batches should reuse these exactly)
+- nail fold (Hebrew: kefel hatsiporen)
+- cuticle (dead skin on the plate only; the live skin is "nail fold")
+- nail plate
+- nail matrix (Hebrew label "shoresh hatsiporen (matritsa)"; body text links [[nail matrix]])
+- free edge
+- cuticle nippers (Hebrew "nipper"; table rows say "Nippers")
+- paronychia
+- onycholysis (18.6)
+- e-file bit (18.3, 18.4)
+- paraffin wax (18.10)
+- single portion (18.10, the paraffin wax or oil poured out for one client)
+
+Existing labels reused as they are: Fitzpatrick scale, PIH, high-level disinfection, sterilisation.
+
+### Fixed nail-trade wording used in body text (not glossary labels, but keep them the same)
+e-file (for "makhshir maniqur"; never "drill"), bit, collet, sanding band, dust extraction, cuticle pusher (metal, rounded end), orange stick, cuticle softener, cuticle oil, nail clippers, fine/medium file, buffer, shine buffer, base coat / top coat, ridge-filling base coat, regular polish vs gel polish, builder gel, glue-on nails, quick-dry drops, bitter nail polish, lint-free pads, disposable liner (for the soaking bowl), soak, "push back", "lift dead skin off the plate". The person is still "beauty therapist" (TRANSLATION-GUIDE fixed term), not "nail technician"; the reviewer may want "nail technician" in chapters 18 to 20.
+
+### UK adaptation decisions
+- Israeli spec in body text: every "according to the Ministry of Health uniform specification (1.4a)" became "under the hygiene specification this book follows (1.16)" (step 2 in all twelve, 18.4 step 10, 18.11 prep). Bare "following the specification" became "following the hygiene specification (1.16)".
+- Sources: Israeli items kept and marked "(Israel)": Ministry of Health uniform specification, item 1.4a; Business Licensing Regulations 1992; Legal Capacity and Guardianship Law 1962 (18.7). California board source: "for comparison, not law in Israel" became "for comparison, not Israeli law". The Irish HSA, INRS and NHS sources are non-Israeli and kept as they are.
+- Referrals: "refer to a doctor" became "refer her to her GP". Infection signs (red, hot, swollen fold): the same day, or NHS 111 (NHS 24 in Scotland) if urgent / she cannot be seen. These protocols have no 999/A&E scenario. Isotretinoin does not come up in this batch.
+- 18.7 (teen): written parental consent plus a parent present for under 16s, and "do not rely on the young person's own consent (Gillick competence)". The Hebrew bases consent under 18 on Israeli law. I kept written parental consent for 16 and 17 but called it "this book's policy", not law. The reviewer should confirm she wants that policy in the UK edition. "No gel/acrylic under 16" stays as the book's safety policy, as the Hebrew says. Bat mitzvah became "a school prom".
+- 18.6 (men): the Hebrew uses masculine forms. Shared strings that read "refer her / relaxes her" were changed to him/his.
+- 18.3 subtitle keeps "Russian manicure" in quotes, because that is what clients call it.
+- Nothing was invented about UK nail regulation. Manicure is unlicensed in England; I added no local-authority or registration wording (the reviewer may want a general line in the chapter intro about local council rules for skin-piercing, which do not cover manicure).
+
+### Hebrew issues
+HEBREW: 18.1, 18.2 and 18.9: the adjust table's "less strict" column gives a 1–2 week gap between treatments, but the series card says every 2–3 weeks (18.2: every 2–4 weeks). I translated both as written.
+HEBREW: 18.12 lists "pregnancy and breastfeeding" in the stricter group without saying why (no products in this protocol depend on pregnancy). I translated it as written.
+HEBREW: 18.7 limits gel/acrylic to 16+ as "book policy", but its contra list says written consent is legally required under 18. In the UK edition the legal part is gone (see above), so the two ages now both read as policy.
