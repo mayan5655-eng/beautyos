@@ -1,0 +1,259 @@
+{
+  "id": "15-29-wax-burn-first-aid",
+  "chapter": 15,
+  "chapterTitle": "Waxing and sugaring",
+  "number": "15.29",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Wax burn and skin lifting: first aid",
+  "subtitle": "What to do when the wax was too hot or the skin has lifted: cool or lukewarm running water, a clean cover, records, and referral when needed.",
+  "tags": [
+    "Depth: emergency",
+    "At once, 20 minutes of running water",
+    "All skin types",
+    "When it happens"
+  ],
+  "what": {
+    "text": "Two different events: a burn, when the wax was too hot, and [[skin lifting]], when the wax took off a layer of skin. In both the skin is red, sore and sometimes shiny or moist. The first response is similar: stop, cool, cover and record.",
+    "why": "<b>Why cool it:</b> burnt skin goes on being damaged by the heat even after the wax has come off. Cool running water stops this and eases the pain."
+  },
+  "suits": [
+    "Every therapist who works with wax or sugar",
+    "A small burn from a drop of hot wax",
+    "Skin lifting on the face or body",
+    "An incident with a client, or with you"
+  ],
+  "contra": {
+    "items": [
+      "Do not put ice or iced water on the skin",
+      "Do not put butter, toothpaste, cooking oil, creams or home remedies on a burn. Wax remover oil only on the wax itself, gently (step 3)",
+      "Do not burst a blister and do not remove skin that has lifted",
+      "Do not tear off wax that has stuck to burnt skin"
+    ],
+    "why": "<b>Why:</b> ice damages skin that is already injured, and creams and home remedies hold in the heat and bring in bacteria. An unbroken blister is a natural cover that protects against infection.",
+    "adapt": [
+      "A small red burn with no blister: first aid here, and follow-up",
+      "A blister that is more than a small spot, or a burn in an intimate area or on the palm: first aid, then NHS 111 or her GP. A large, deep or facial burn, or a blistered area larger than her hand or on the hands, feet, arms, legs or genitals: first aid and A&E, or call 999",
+      "Darker skin: after healing, strict sun protection, because the spot can leave a mark ([[PIH]])"
+    ]
+  },
+  "adjust": {
+    "intro": "Even in first aid, darker and sensitive skin needs more care, mainly in the days afterwards. When in doubt, work in the stricter column and refer.",
+    "who": {
+      "s": "Darker skin ([[Fitzpatrick scale]] IV–VI), thin or sensitive skin, a tendency to marks or ingrown hairs, [[rosacea]] or [[capillaries]], pregnancy, and a client having her first wax.",
+      "m": "Fair to medium skin (Fitzpatrick II–III), with no particular sensitivity, who has been waxed before with no unusual reaction.",
+      "r": "Thick skin, a regular waxing client whose records you have, with no reaction at all in the past."
+    },
+    "rows": [
+      [
+        "Cooling",
+        "Cool or lukewarm running water, never ice-cold, 20 minutes",
+        "Cool or lukewarm running water, 20 minutes",
+        "Cool or lukewarm running water, 20 minutes"
+      ],
+      [
+        "Cover",
+        "A layer of cling film laid over it, not wrapped round",
+        "A layer of cling film laid over it, not wrapped round",
+        "A layer of cling film laid over it, not wrapped round"
+      ],
+      [
+        "Referral",
+        "Any blister, or any burn in an intimate area, on the palm or over a joint: NHS 111 or her GP. Large, deep or facial burns, or blisters over an area larger than her hand or on the hands, feet, arms, legs or genitals: A&E or 999",
+        "A blister that is more than a small spot, or any burn in an intimate area, on the palm or over a joint: NHS 111 or her GP. Large, deep or facial burns, or blisters over an area larger than her hand or on the hands, feet, arms, legs or genitals: A&E or 999",
+        "A blister that is more than a small spot, or any burn in an intimate area, on the palm or over a joint: NHS 111 or her GP. Large, deep or facial burns, or blisters over an area larger than her hand or on the hands, feet, arms, legs or genitals: A&E or 999"
+      ],
+      [
+        "Sun after healing",
+        "Strict protection for a long time",
+        "Protection for a few weeks",
+        "Protection for a few weeks"
+      ],
+      [
+        "Waxing the area again",
+        "Only after full healing with no mark, and with a different method",
+        "Only after full healing",
+        "Only after full healing"
+      ]
+    ],
+    "why": "<b>Why:</b> on darker skin an injury like this often leaves a dark mark ([[PIH]]) for months. Sun protection and a longer healing time lower the chance."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Every waxing station has a ready kit: cling film, sterile non-stick gauze, plasters, wax remover oil, and an incident form."
+      ],
+      [
+        "Before you start",
+        "Before every treatment, test the wax temperature on the inside of your own wrist, then on the client. The temperature as the manufacturer says."
+      ]
+    ],
+    "why": "<b>Why a ready kit:</b> at the moment of a burn there is no time to search. And what prevents a burn in the first place is the test on your wrist."
+  },
+  "equipment": [
+    "Access to a tap with cool running water",
+    "Cling film, sterile non-stick gauze and plasters",
+    "Oil for removing wax residue",
+    "Disposable gloves",
+    "An incident record form"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "hair-removal",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Stop",
+      "text": "Stop the treatment at once. Calmly explain to the client what has happened and what you are doing now.",
+      "why": "<b>Why calmly:</b> a client who panics moves and touches the area. A calm explanation helps her cooperate.",
+      "check": "The treatment has stopped and the client knows what is happening."
+    },
+    {
+      "title": "Cool",
+      "text": "Cool the area under cool or lukewarm running water for 20 minutes, following NHS first aid advice. No ice and no iced water. If there is no tap close by, take her to the nearest one; a cool wet compress, changed often, is only a stopgap on the way.",
+      "why": "<b>Why not ice:</b> extreme cold on burnt skin damages it further.",
+      "check": "The pain is easing, and the skin no longer feels hot to the touch.",
+      "stop": "The pain is not easing, the area is large or deep, or the client feels faint: call 999 or go to A&E."
+    },
+    {
+      "title": "Wax residue",
+      "text": "Do not tear off wax that has stuck to burnt skin. If after cooling it comes away easily, remove it gently with wax remover oil, only on the wax. If not, leave it and refer her.",
+      "why": "<b>Why not tear it:</b> wax stuck to a burn takes the injured skin with it, and that is an open wound.",
+      "check": "There is no wax on the skin, or it has been left on deliberately."
+    },
+    {
+      "title": "Cover",
+      "text": "Cover the burn with a layer of cling film laid loosely over it, not wrapped tightly round, with no pressure. If you have no cling film, use sterile non-stick gauze. Do not apply any cream or home remedy. Do not open a blister.",
+      "why": "<b>Why cling film:</b> it does not stick to the wound, so it does not tear it again when it comes off, and it keeps the burn clean while she gets help.",
+      "check": "The area is covered with something clean."
+    },
+    {
+      "title": "Decide on referral",
+      "text": "A large, deep or facial burn, or a blistered area larger than her hand or on the hands, feet, arms, legs or genitals: A&E, or call 999. A blister that is more than a small spot, a burn in an intimate area or on the palm, or pain that does not ease: NHS 111 or her GP the same day. A small burn with no blister: explanation and follow-up.",
+      "why": "<b>Why these areas:</b> there a scar or an infection matters more, and the skin heals in harder conditions.",
+      "check": "The decision is clear, and the client knows where to go."
+    },
+    {
+      "title": "Record it and check why it happened",
+      "text": "Write down: the time, the area, the size, what you did, and what you told the client. Check the pot: the temperature as the manufacturer says, and whether the wrist test was done. Phone her the next day.",
+      "why": "<b>Why check the pot:</b> if the pot is too hot, the next client will be burnt too. And the records protect you if there is a complaint.",
+      "check": "The record is complete, the pot has been checked, and a follow-up call is booked."
+    }
+  ],
+  "after": {
+    "items": [
+      "Keep the area clean and covered, and change the cover as advised",
+      "Do not burst a blister or peel the skin",
+      "No sun, heat or friction until fully healed",
+      "After healing, sunscreen on the spot every day",
+      "Call NHS 111 or see her GP if there are signs of infection"
+    ],
+    "why": "<b>Why protect it afterwards:</b> skin that has been burnt or lifted is sensitive to the sun, and on darker skin especially, the spot can leave a mark that lasts for months."
+  },
+  "doctor": "A&E, or call 999: a large or deep burn, a burn on the face, or a blistered area larger than the client's hand. NHS 111 (NHS 24 in Scotland) or her GP the same day: a blister that is more than a small spot, a burn in an intimate area, on the palm or over a joint, pain that does not ease after cooling, or wax stuck to a burn that will not come off. In the days afterwards, NHS 111 or her GP: spreading redness, pus, heat or a wound that is not healing.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "A follow-up call the next day, and a check when the client comes back. Wax on the area only after full healing."
+      ],
+      [
+        "Records you must keep",
+        "At every treatment: the area, the type of wax, the temperature as the manufacturer says, how the skin reacted and what you recommended for home. The incident form: the time, area, size, what was done, what was said, the referral, and the result of the pot check."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> at the next treatment you will know what the skin tolerated and what irritated it. If there is a complaint, the records are what protect you."
+  },
+  "tip": "Practise the whole sequence once, without a client: stop, take her to the tap, cover, fill in the form. When it is already familiar, on the day it happens you act instead of thinking.",
+  "glossary": [
+    [
+      "skin lifting",
+      "When the wax takes off a layer of the skin itself, not only hair. The skin is left pink, shiny and sensitive, and sometimes moist. On darker skin it can leave a mark."
+    ],
+    [
+      "PIH",
+      "A dark mark left after irritation, inflammation or injury to the skin. Common on darker skin and can last for months."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ],
+    [
+      "capillaries",
+      "Very fine blood vessels that show through the skin as red or purple lines, on the face or legs."
+    ]
+  ],
+  "purpose": "To respond correctly and quickly to a burn or skin lifting during waxing, limit the damage, and record it.",
+  "sources": [
+    "California Board of Barbering and Cosmetology waxing safety guidance: contraindications, no double dipping, gloves",
+    "Manufacturer's instructions for film wax: warnings about overheating and burns, and testing the temperature before use (background research only)",
+    "Professional manufacturers' waxing guides (background research only, no wording copied): hard versus soft wax, testing the temperature on the wrist, supporting the skin",
+    "NHS (UK) on burns: cooling under cool running water for 20 minutes, with no creams, oils or butter"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "At once, 20 minutes of running water"
+    ],
+    [
+      "Depth",
+      "Emergency"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "The same first aid. A burn in pregnancy: she should also contact her midwife"
+    ],
+    [
+      "Frequency",
+      "When it happens"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Putting ice straight on the burn",
+      "Cool or lukewarm running water, never ice-cold."
+    ],
+    [
+      "Tearing off wax that has stuck to burnt skin",
+      "Leave it, or remove it with oil only if it comes away easily."
+    ],
+    [
+      "Carrying on with the same pot for the next client",
+      "Check the temperature and the pot before you carry on."
+    ],
+    [
+      "Not recording it because \"it was only small\"",
+      "Record every incident, even a small one."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I have stopped. The wax was too hot on this spot, so now we will cool it under the water.\""
+    ],
+    [
+      "During",
+      "\"I am covering it with cling film. At home, do not burst a blister and do not put any cream or home remedy on it.\""
+    ],
+    [
+      "After",
+      "\"I will phone you tomorrow to ask how it looks. If there is pus, heat or the pain gets worse, call NHS 111 or your GP straight away.\""
+    ]
+  ]
+}

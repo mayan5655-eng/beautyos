@@ -1,0 +1,272 @@
+{
+  "id": "15-30-wax-station-hygiene",
+  "chapter": 15,
+  "chapterTitle": "Waxing and sugaring",
+  "number": "15.30",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Waxing station hygiene",
+  "subtitle": "The rules every therapist who works with wax and sugar follows: a new spatula for every dip, wax that has been removed never goes back into the pot, and the pot and roller are cleaned as the hygiene specification sets out.",
+  "tags": [
+    "Depth: hygiene",
+    "Before, during and after every client",
+    "All skin types",
+    "Every day"
+  ],
+  "what": {
+    "text": "A wax pot is the place where all your clients meet. If a spatula that has touched skin goes back into the pot, bacteria, viruses and skin fungi pass into the wax, and from there to the next client. Medical papers have described warts, [[molluscum]] and folliculitis spreading after waxing and threading in unhygienic conditions.",
+    "why": "<b>Why this works:</b> the heat of the pot does not sterilise the wax. What prevents transfer is that the wax in the pot never meets skin, and that everything that has touched skin is thrown away or disinfected."
+  },
+  "suits": [
+    "Every therapist who works with wax, sugar or a roller",
+    "Setting up a new station",
+    "Training a new member of staff",
+    "Preparing for a hygiene inspection"
+  ],
+  "contra": {
+    "items": [
+      "There is no situation in which these rules are skipped, even with a regular client and a short treatment"
+    ],
+    "why": "<b>Why even with a regular client:</b> you cannot know what is on her skin today. A small wart or an infection starts before anyone can see it.",
+    "adapt": [
+      "Working with a roller: a disposable head, or a cartridge that goes through a wax disinfection unit, as the hygiene specification this book follows (1.16) sets out, before another client",
+      "Sugar: an individual portion for each client, thrown away at the end",
+      "Intimate area: gloves, changed at every move between areas"
+    ]
+  },
+  "adjust": {
+    "intro": "There are no relaxations in hygiene. The table shows where you are stricter still: on intimate areas, on skin with spots, and with clients whose immune system is weak.",
+    "who": {
+      "s": "Intimate area, skin with spots or wounds, a client with a weak immune system or diabetes",
+      "m": "All other treatments",
+      "r": "All other treatments"
+    },
+    "rows": [
+      [
+        "Spatulas",
+        "A new one for every dip",
+        "A new one for every dip",
+        "A new one for every dip"
+      ],
+      [
+        "Gloves",
+        "A new pair for every area",
+        "A new pair for every client, after any tear, and at every move to an intimate area",
+        "A new pair for every client, after any tear, and at every move to an intimate area"
+      ],
+      [
+        "Wax that has been removed",
+        "In the bin, never back in the pot",
+        "In the bin, never back in the pot",
+        "In the bin, never back in the pot"
+      ],
+      [
+        "Couch roll",
+        "New for every client",
+        "New for every client",
+        "New for every client"
+      ],
+      [
+        "Disinfecting surfaces",
+        "After every client, and at the start of the day",
+        "After every client, and at the start of the day",
+        "After every client, and at the start of the day"
+      ]
+    ],
+    "why": "<b>Why there is no less strict column:</b> infection does not check the skin type. The rules are the same for everyone, and on higher-risk areas you add extra care."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "At the start of the day: disinfect surfaces, pot covered, a stock of spatulas, gloves, couch roll, and a bin with a lid next to the couch."
+      ],
+      [
+        "Before you start",
+        "Before every client: new couch roll, new gloves, new spatulas within reach, and antisepsis of the client's skin."
+      ]
+    ],
+    "why": "<b>Why a ready stock:</b> when the spatulas run out halfway through, the temptation to dip the same spatula again is strong. A full stock prevents it."
+  },
+  "equipment": [
+    "A wax pot with a lid",
+    "Enough disposable spatulas for the whole treatment",
+    "Disposable gloves (nitrile)",
+    "Disposable couch roll",
+    "A bin with a lid next to the couch",
+    "Skin and surface disinfectant, as the hygiene specification sets out",
+    "A wax disinfection unit if you work with a roller with reusable heads"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "hair-removal",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Opening the day",
+      "text": "Disinfect the surfaces and the couch. Check that the pot is covered and clean on the outside, and that there is enough stock. Put a bin with a lid next to the couch.",
+      "why": "<b>Why a bin next to the couch:</b> a used spatula with nowhere to go gets put down on the table, and from there it is easy to dip it by mistake.",
+      "check": "The station is clean and has everything you need."
+    },
+    {
+      "title": "Before a client",
+      "text": "New couch roll, wash your hands and put on new gloves. The client washes the area or you clean it, then apply [[skin antiseptic]] and let it dry before the wax.",
+      "why": "<b>Why skin antisepsis:</b> the hygiene specification this book follows (1.16) calls for skin antisepsis before hair removal. It lowers the number of bacteria that get into the open follicles.",
+      "check": "Everything is new and clean before you warm a spatula."
+    },
+    {
+      "title": "Dipping",
+      "text": "Every dip with a new spatula. A spatula that has touched skin goes straight in the bin. Even the clean end of a used spatula does not go back into the pot.",
+      "why": "<b>Why not even the clean end:</b> you cannot know for certain which end touched. A single case of [[double dipping]] is enough to contaminate the whole pot.",
+      "check": "No spatula goes into the pot twice.",
+      "stop": "You touched the pot with a glove that had touched skin: change gloves and disinfect the outside of the pot. If the glove or a used spatula touched the wax itself, throw away the wax in the pot."
+    },
+    {
+      "title": "Removed wax and strips",
+      "text": "Wax removed from the skin, strips and sugar paste go in the bin. Do not reheat them and do not filter them.",
+      "why": "<b>Why:</b> under the hygiene specification, wax, sugar and strips are single-use. Used wax contains hair, skin cells and bacteria.",
+      "check": "No used wax is reused."
+    },
+    {
+      "title": "Roller",
+      "text": "A roller head that has touched skin: disposable, into the bin, or a cartridge that goes through a wax disinfection unit before another client. The hygiene specification this book follows (1.16) sets at least 15 minutes at 80°C for this.",
+      "why": "<b>Why:</b> the [[roller]] touches the client's skin directly and then goes back into the cartridge. Without disinfection, it passes on whatever was on the skin.",
+      "check": "Every roller head is disposable or recorded as disinfected."
+    },
+    {
+      "title": "After a client",
+      "text": "Throw away the gloves, the couch roll and everything disposable. Disinfect the surfaces, the pot handles and the lamp. Tweezers and scissors are cleaned and disinfected as the hygiene specification sets out.",
+      "why": "<b>Why the handles and the lamp:</b> you touched them with gloves during the treatment. Afterwards the next client, or you without gloves, will touch them again.",
+      "check": "The station is ready for the next client."
+    },
+    {
+      "title": "End of the day",
+      "text": "Cover the pot, clean drips from the outside, and record the disinfection of the rollers and tools in the log.",
+      "why": "<b>Why a log:</b> inspectors ask to see it. And a tidy log also reminds you what is left to do.",
+      "check": "The pot is covered and the log is up to date."
+    }
+  ],
+  "after": {
+    "items": [
+      "The client washes her hands before she touches the area at home",
+      "Only her own towel on the area for the first few days",
+      "Do not share a razor or tweezers with anyone",
+      "Get help if new bumps appear and spread"
+    ],
+    "why": "<b>Why the client takes part:</b> warts and molluscum also spread at home, through a shared towel and scratching. The guidance carries on what you did at the station."
+  },
+  "doctor": "Refer a client to her GP, or NHS 111 (NHS 24 in Scotland) if it is urgent, if she has: new small bumps spreading on a waxed area (possible warts or molluscum), spots with pus, spreading redness or heat. And if several clients complain of the same reaction, stop using the pot and investigate.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every day, with every client."
+      ],
+      [
+        "Records you must keep",
+        "At every treatment: the area, the type of wax, the temperature as the manufacturer says, how the skin reacted and what you recommended for home. A disinfection log for rollers and tools, and the dates the pot was cleaned."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> at the next treatment you will know what the skin tolerated and what irritated it. If there is a complaint, the records are what protect you."
+  },
+  "tip": "Count in advance how many spatulas you need for each treatment and put them all in a cup next to the pot. When the cup is empty, you know the treatment is nearly over, and there is no reason left to dip a spatula twice.",
+  "glossary": [
+    [
+      "molluscum",
+      "Small skin-coloured bumps with a tiny dip in the middle, caused by a virus. They spread by touch, and wax or thread spreads them across the whole area."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ],
+    [
+      "capillaries",
+      "Very fine blood vessels that show through the skin as red or purple lines, on the face or legs."
+    ],
+    [
+      "skin antiseptic",
+      "A product that removes bacteria from the surface of the skin before the treatment. Apply it and wait for it to dry completely before you start."
+    ],
+    [
+      "double dipping",
+      "Putting a spatula that has already touched a client's skin back into the pot. Bacteria from the skin then pass into all the wax in the pot, so it is not allowed."
+    ],
+    [
+      "roller",
+      "A wax cartridge with a roller head that spreads a thin layer straight onto the skin. The roller head touches the skin, so it is disposable or is disinfected as the hygiene specification sets out before the next client."
+    ]
+  ],
+  "purpose": "To stop infection passing from client to client through the pot, the spatulas, the roller or the couch.",
+  "sources": [
+    "Ministry of Health uniform specification for item 1.4a (Israel, 2026): skin antisepsis before hair removal, single-use wax, sugar and strips, disinfecting waxing equipment, gloves",
+    "The book's research on the law in Israel: wax, sugar and strips are single-use, and a reusable waxing device goes in a disinfection unit for at least 15 minutes at 80°C (specification 1.4a, Israel)",
+    "California Board of Barbering and Cosmetology waxing safety guidance: contraindications, no double dipping, gloves",
+    "Medical papers on infections after waxing and threading: warts, molluscum and folliculitis (abstracts 26203322, 33911422)",
+    "A professional guide to Brazilian waxing (background research only): gloves, trimming the hair, working from the outside in, positions and a final check"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "Before, during and after every client"
+    ],
+    [
+      "Depth",
+      "Hygiene"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Fine. Not a skin treatment"
+    ],
+    [
+      "Frequency",
+      "Every day"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Dipping again \"just to finish off\"",
+      "A new spatula for every dip, with no exceptions."
+    ],
+    [
+      "Putting wax that was left on the spatula and did not touch the skin back into the pot",
+      "Everything that came out of the pot on a spatula that touched skin goes in the bin."
+    ],
+    [
+      "Touching the pot with a glove that has touched skin",
+      "Change gloves before you touch the pot."
+    ],
+    [
+      "Using the same roller head for the next client",
+      "A disposable head, or disinfection as the specification sets out, recorded in the log."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I take a new spatula for every dip, so the wax in the pot stays clean.\""
+    ],
+    [
+      "During",
+      "\"I am changing gloves before I move on to the next area.\""
+    ],
+    [
+      "After",
+      "\"For the next few days, only your own towel, and do not share a razor or tweezers.\""
+    ]
+  ]
+}

@@ -524,3 +524,36 @@ HEBREW: 15.17 glossary "mucous membrane" gives "the opening of the vagina" as an
 HEBREW: 15.8 and 15.9 adjust row "Going over the same spot again" says "once at most, with hard wax and oil" for the standard and less strict columns of a soft-wax strip protocol, while the type-of-wax row for 15.8 says soft only. Kept as written. It probably means that you finish with hard wax.
 HEBREW: 15.8 contraindications cover varicose veins and "an inflamed vein in the leg", but the doctor line only gives the one-sided swollen calf as urgent. Kept the same structure.
 - Step titles: "הרגעה" is "Soothing" (to match "soothing product" in 15.3), and "מיפוי" is "Mapping" (direction-of-growth mapping in 15.10 and 15.19). Other files use "Calming" and "Skin mapping" for these words in other contexts.
+
+## Batch 29 (15.20 to 15.31)
+
+All 12 files tagged `ok` in uk_scope.json, so there is no "UK prerequisites:" paragraph. validate_en.py: 12 files, 0 problems.
+
+Wording reused exactly from 15-01 to 15-07 wherever the Hebrew string is identical (contraindications, the adjust rows, standard steps, after-care, glossary entries). Only 15-01 to 15-07 existed in protocols-en when this batch started.
+
+New glossary labels (none existed in protocols-en before): "double dipping" (15.21, 15.30, same text in both), "mucous membrane" (15.21), "roller" (15.30).
+Existing labels reused with a local definition, because the Hebrew definition is different: "shaving bumps (pseudofolliculitis)" (15.20), "colophony" (15.31).
+[[חומצת פירות]] in 15.24 is linked as [[AHA (alpha hydroxy acids)]], using the existing glossary entry.
+
+UK adaptation:
+- Every `doctor` field: "Refer her to her GP, or NHS 111 (NHS 24 in Scotland) if it is urgent". 15.20 is a men's protocol, so it says "him/his".
+- 15.23 teen: Kept the book's own rule that every client under 18 needs a parent's written consent. Added the UK point for under-16s: a parent must be present, and you do not rely on Gillick competence. This is in suits, contra, prep, steps 1, records and mistakes. There is no 18+ rule for waxing, because waxing is not in the Scottish licence scheme. "Paediatrician" became "her GP".
+- OWNER FLAG 15.23: the Hebrew contra item "Extended bikini, Brazilian and Hollywood: not under 18" is kept as the book's own house rule. It is not a UK legal age limit. The owner should confirm she wants this in the UK edition. Under-18 intimate waxing is a safeguarding-sensitive area, so a UK reviewer should also check the wording. The outer bikini line is still allowed for under-18s (suits[2]).
+- 15.24: The tip opens with the guide's retinol "UK note:", word for word (GB has no limit; EU/NI 0.3%; tretinoin is prescription-only).
+- 15.25: "isotretinoin (e.g. Roaccutane)" is used in links and the glossary. The doctor line also names the prescribing doctor.
+- 15.26 pregnancy: An urgent leg sign (hot, swollen calf), dizziness, abdominal pain or bleeding refers her to her midwife or maternity unit straight away. If it is severe, or she has shortness of breath or chest pain, call 999.
+- 15.27 diabetes: Every referral goes to her GP or diabetes team. A foot wound goes there the same day.
+- 15.28: A possible DVT (hot, swollen, painful calf) means an urgent GP appointment or NHS 111 the same day. With breathlessness or chest pain, call 999. This follows the NHS DVT advice. The Hebrew said "doctor or ER".
+- 15.29 burn: Rewritten to NHS first aid without changing any list length. The burn is cooled under cool or lukewarm running water for 20 minutes, with no ice, iced water, creams or butter, and covered with cling film laid over it, not wrapped round. Sterile non-stick gauze is the fallback. The cling film was added to the kit, the equipment and what you say to the client.
+  A&E or 999: large, deep or facial burns, or blisters over an area larger than her hand. NHS 111 or her GP: other blisters, burns in intimate areas, on the palm or over a joint, and pain that does not ease.
+  Reviewer: the NHS page also sends blistering burns on the hands, feet, arms, legs or genitals to A&E. This is stricter than the brief, so check whether to bring it into line.
+- 15.30 hygiene: "Ministry of Health" in the body text became "the hygiene specification this book follows (1.16)" or "the hygiene specification". The figure of 15 min at 80°C is kept as the book's specification, not as a UK rule. suits[3] "Preparing for a Ministry of Health inspection" became "Preparing for a hygiene inspection". Israeli sources are kept and marked "(Israel)".
+- 15.21: "Under the specification" became "Under the hygiene specification this book follows (1.16)".
+
+HEBREW: 15.22 contra.adapt has two pregnancy lines: [0] the generic "pregnancy, the pill or hormone treatment" and [2] a pregnancy-specific line. They overlap. Suggest dropping the pregnancy part of [0].
+HEBREW: 15.23 adjust.intro says a teenager's first wax is always in the stricter column, and the other columns apply only from the second appointment. But adjust.rows[5] is "Extent of the first treatment" and fills in the standard and less strict columns, which by that rule never apply to a first treatment.
+HEBREW: 15.26 adjust.intro says pregnancy and breastfeeding are always in the stricter column. Some standard/less strict cells say "Not in pregnancy", while others (rows 0, 1, 4, 6) still give normal values. Also, "Not in pregnancy" does not cover breastfeeding, although suits[2] applies the same adjustments to breastfeeding. contra.adapt[1] (the generic pregnancy/pill line) repeats inside a pregnancy protocol.
+HEBREW: 15.27 contra.items[5] says legs are "only trimming". adjust.rows[5] and what.why also allow gentle shaving.
+HEBREW: 15.31 adjust.rows[3] says "as few applications as possible on the same strip". steps[4] tells you to spread the paste several times over the same strip. Clarify that one is about spreading and the other is about removal passes.
+
+- Coordinator: 15.29 A&E list aligned with NHS burns advice (blistering burns on the hands, feet, arms, legs or genitals go to A&E). Lines that still route an intimate-area blister to NHS 111 should be reconciled by the UK reviewer.
