@@ -1,0 +1,285 @@
+{
+  "id": "07-10-herbal-peel-no-peel",
+  "chapter": 7,
+  "chapterTitle": "Enzyme, mechanical and herbal exfoliation",
+  "number": "7.10",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Light herbal peel with no visible peeling",
+  "subtitle": "A refresh for dull skin: a low dose of a herbal blend massaged into the skin. The skin turns pink and looks refreshed, without days of peeling. Only with the manufacturer's certification.",
+  "tags": [
+    "Depth: superficial",
+    "45 minutes",
+    "All skin tones, with care on darker skin",
+    "Every 3–4 weeks"
+  ],
+  "purpose": "To refresh dull skin and give it a glow with no visible peeling and no recovery days.",
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Superficial"
+    ],
+    [
+      "Skin types",
+      "Dull, normal to thick"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Manufacturer-certified"
+    ]
+  ],
+  "what": {
+    "text": "A [[herbal peel]] is a blend of ground plants that is massaged into the skin. The tiny particles stimulate the skin and speed up cell turnover in the top layer. At a low dose the skin turns pink and looks refreshed with no visible peeling.",
+    "why": "<b>Note:</b> this is a manufacturer's method, and you work with it only after certification by that manufacturer and only following its protocol. This book gives the safe framework. The dose, massage time and number of layers are set in the certification training, not in this book."
+  },
+  "suits": [
+    "Dull, tired skin",
+    "Normal to thick skin that wants a glow before an event",
+    "A client who has no time for peeling days",
+    "An introduction to the method before a classic course (7.11)"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: do not do this treatment. Postpone until breastfeeding has finished, and in the meantime offer a gentle classic facial (3.1)",
+      "Skin with [[rosacea]] or eczema, or a damaged [[skin barrier]]",
+      "Active acne with red or pus-filled spots",
+      "Isotretinoin tablets for acne now or in the last six months: the skin is thin and injured easily",
+      "An active herpes sore (cold sore on the lip), an open wound, sunburn, a rash or an infection in the area",
+      "A mole or spot that has changed, bleeds or does not heal: do not touch it, and refer to a doctor",
+      "A peel, laser, microdermabrasion or waxing in the area in the last two weeks",
+      "A tendency to [[keloids]] (scars that grow and become raised)"
+    ],
+    "why": "<b>Why:</b> even at a low dose the skin is stimulated. On a damaged barrier, rosacea, active acne or a tendency to keloids it makes things worse.",
+    "adapt": [
+      "Fitzpatrick IV–VI: allowed, in the stricter column and only in a season without strong sun",
+      "Recurring cold sores: recommend she asks a doctor about prevention before treatment around the mouth",
+      "Sensitive skin without rosacea: a patch test and the shortest time"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide using the [[Fitzpatrick scale]], the thickness of the skin and what came up in the consultation. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Fitzpatrick IV–VI, thin or sensitive skin, a tendency to marks, a client who will be in the sun in the coming month.",
+      "m": "Normal skin, Fitzpatrick I–III.",
+      "r": "Thick, oily skin that has already had this treatment with no reaction."
+    },
+    "rows": [
+      [
+        "Home preparation beforehand",
+        "2 weeks: SPF 50 daily and no acids",
+        "1 week",
+        "1 week"
+      ],
+      [
+        "Patch test",
+        "Always, 48 hours before",
+        "At the first treatment",
+        "At the first treatment"
+      ],
+      [
+        "Stopping retinol",
+        "14 days",
+        "7 days",
+        "5–7 days"
+      ],
+      [
+        "First treatment",
+        "The manufacturer's lowest dose",
+        "The manufacturer's lowest dose",
+        "The manufacturer's lowest dose"
+      ],
+      [
+        "Later in the course",
+        "Stay at the low dose",
+        "Go up only if the certification allows it",
+        "Following the certification, still with no visible peeling"
+      ],
+      [
+        "When to stop",
+        "Stinging above 4, or even pink",
+        "Stinging above 5, or even pink",
+        "Following the manufacturer's certification"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "3–4 weeks",
+        "3 weeks"
+      ],
+      [
+        "Season",
+        "Autumn and winter only",
+        "Autumn and winter preferred",
+        "All year, with SPF 50"
+      ]
+    ],
+    "why": "<b>Why:</b> these treatments stimulate the skin more than it looks. On darker skin any strong irritation can leave a mark ([[PIH]]) for months, so the stricter column has longer preparation, a low dose, and only a season without strong sun."
+  },
+  "prep": {
+    "cards": [
+      [
+        "1–2 weeks before",
+        "SPF 50 every morning, no acids and no retinol, according to the column."
+      ],
+      [
+        "48 hours before",
+        "A [[patch test]] following the manufacturer."
+      ]
+    ],
+    "why": "<b>Why:</b> skin that arrives protected from the sun and with no extra irritation reacts more predictably."
+  },
+  "equipment": [
+    "The manufacturer's herbal peel kit that you are certified in",
+    "Cleanser, a degreasing product, eye pads, petroleum jelly",
+    "Gloves, small bowl, spatula",
+    "The manufacturer's finishing products, mineral SPF 50",
+    "A valid certificate of certification"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and skin analysis",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Ask exactly when she last had a peel, laser, waxing or retinol, and when she will be in the sun in the coming weeks.",
+      "why": "<b>Why every time:</b> medicines, pregnancy and recent treatments change from visit to visit. Most problems happen because nobody asked.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the list applies, or the client is not sure whether she is pregnant: no treatment today."
+    },
+    {
+      "title": "Cleansing and degreasing",
+      "text": "Double cleanse, degrease gently and dry completely, following the manufacturer.",
+      "why": "<b>Why:</b> traces of oil and cream change the way the product grips the skin, and then the result is uneven.",
+      "check": "The skin is clean, dry and free of residue."
+    },
+    {
+      "title": "Protection",
+      "text": "Pads over the eyes, and a little petroleum jelly at the corners of the mouth, on the sides of the nose and at the corners of the eyes.",
+      "illustration": "face-protect.svg",
+      "check": "The sensitive areas are covered."
+    },
+    {
+      "title": "Preparing the mixture and massaging at a low dose",
+      "text": "Put on gloves. Prepare the mixture following the manufacturer, in the low amount the certification sets for a no-peeling treatment. Massage in the order of areas and for the massage time you were taught, and ask the client every minute how it feels.",
+      "why": "<b>Why a low dose:</b> the amount and the massage time decide whether there will be peeling. Here the aim is a refresh only.",
+      "check": "The skin turns pink gradually, and the stinging is tolerable.",
+      "stop": "Stinging above the column's limit (above 4 in the stricter column, above 5 in the standard column), or patchy redness: stop massaging that area."
+    },
+    {
+      "title": "Checking the skin",
+      "text": "At the end of the massage, look at each area in good light.",
+      "illustration": "endpoint-scale.html",
+      "why": "<b>Rule:</b> look for even pink and stinging that the client describes as tolerable. White patches, blisters or sharp pain are a sign to stop at once.",
+      "check": "Even pink and tolerable stinging.",
+      "stop": "Pain, burning above the column's limit (above 4 in the stricter column, above 5 in the standard column, on the sensation scale in 1.2), white patches or blisters: stop, remove following the manufacturer, and cool."
+    },
+    {
+      "title": "Finishing following the manufacturer",
+      "text": "Finish only with the manufacturer's products or products the certification approves, and mineral SPF 50. Explain verbally and in writing what to expect over the next few days.",
+      "why": "<b>Why only its products:</b> after the treatment the skin absorbs much more than usual. Fragrance, acid or an essential oil absorbed now can irritate a great deal.",
+      "check": "The client knows what to apply, what not to, and from when."
+    }
+  ],
+  "mistakes": [
+    [
+      "Using the method without the manufacturer's certification",
+      "Certification first, treatment after."
+    ],
+    [
+      "Increasing the dose so that \"something shows\"",
+      "In this treatment the aim is no peeling."
+    ],
+    [
+      "Treating before a sunny holiday",
+      "Postpone, or SPF 50 and a hat every time she goes out."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This is a peel made from plants. You will feel tingling and warmth, and at this dose there should not be any peeling.\""
+    ],
+    [
+      "During",
+      "\"How is the tingling, from 0 to 10?\""
+    ],
+    [
+      "After",
+      "\"Your skin will be pink for a few hours. Two days with no sauna and no direct sun.\""
+    ]
+  ],
+  "after": {
+    "items": [
+      "48 hours: no sauna, hot water, strenuous exercise or direct sun",
+      "3–5 days: no acids, retinol, home exfoliation or waxing",
+      "Do not peel or scratch the skin",
+      "Only the products you gave her, and SPF 50 every morning and every two hours outdoors"
+    ],
+    "why": "<b>Why:</b> even with no visible peeling, the skin is stimulated and more sensitive in the first days. Heat increases irritation, and sun on this skin is the most common cause of a dark mark after treatment."
+  },
+  "doctor": "Blisters, open sores, swelling, redness or burning that does not settle within 48 hours, dark marks that appear in the following weeks, or signs of infection (local heat, pus): record it, photograph it and refer to a doctor.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 3–4 weeks, or the manufacturer's minimum interval, whichever is longer."
+      ],
+      [
+        "Records you must keep",
+        "The kit and batch number, the dose and time following the certification, how the skin reacted, and what the client was told."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> with manufacturers' methods, your records are also the proof that you worked according to the certification."
+  },
+  "tip": "Hang your certificate in the treatment room and check when it expires. An expired certification is the same as treating without one.",
+  "glossary": [
+    [
+      "herbal peel",
+      "A blend of ground plants massaged into the skin. Depending on the amount and the massage time, the result ranges from a refresh with no peeling to several days of peeling."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. The skin reacts strongly to heat, rubbing and suction."
+    ],
+    [
+      "skin barrier",
+      "The outer layer of the skin, which keeps moisture in and keeps irritants out. When it is damaged, the skin stings, reddens and dries out."
+    ],
+    [
+      "keloids",
+      "Scars that keep growing and are raised above the skin. A client who is prone to them must be careful of any injury to the skin."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ],
+    [
+      "patch test",
+      "Applying a little of the product to a small, hidden area (behind the ear or near the jawline) and checking after 24–48 hours that there is no redness, itching or swelling."
+    ]
+  ],
+  "sources": [
+    "Official page of a herbal peel manufacturer: an acid-free plant blend, used only by certified practitioners (background research)",
+    "Summary of the general rules for superficial exfoliation from the dermatology literature: care before and after, and intervals"
+  ],
+  "reviewed": null
+}

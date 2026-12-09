@@ -1,0 +1,310 @@
+{
+  "id": "07-03-pumpkin-enzyme",
+  "chapter": 7,
+  "chapterTitle": "Enzyme, mechanical and herbal exfoliation",
+  "number": "7.3",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Pumpkin enzyme exfoliation",
+  "subtitle": "A fruit enzyme mask (pumpkin) for dull, congested skin. Before anything else, read the label: many pumpkin masks also contain acid.",
+  "tags": [
+    "Depth: superficial",
+    "45 minutes",
+    "All skin tones",
+    "Every 1–2 weeks"
+  ],
+  "purpose": "To refresh dull, congested skin and soften blockages with a fruit enzyme, after checking exactly what is in the product.",
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Very superficial"
+    ],
+    [
+      "Skin types",
+      "Dull, congested, normal to oily"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation"
+    ],
+    [
+      "Frequency",
+      "Every 1–2 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "what": {
+    "text": "A pumpkin mask is a fruit [[enzyme]] that breaks down the dead cells in the [[stratum corneum]]. Many of these products also add a fruit acid, and sometimes salicylic acid. What is written on the label decides how you treat.",
+    "why": "<b>Why the label matters:</b> an enzyme on its own is a very gentle exfoliation. An enzyme with acid already behaves like an acid peel, with all the rules of chapter 6. The same orange mask can be two different treatments."
+  },
+  "suits": [
+    "Dull, grey, tired skin",
+    "Congested skin with small blackheads ([[comedones]])",
+    "Normal to oily skin that wants a refresh before an event",
+    "Preparation for a deep cleansing facial"
+  ],
+  "contra": {
+    "items": [
+      "Allergy to papaya, pineapple, fig, kiwi or latex: do not use the enzyme. They share a [[cross-allergy]]",
+      "The product contains salicylic acid and the client has an aspirin allergy: do not use it",
+      "Isotretinoin tablets for acne now or in the last six months: the skin is thin and injured easily",
+      "An active herpes sore (cold sore on the lip), an open wound, sunburn, a rash or an infection in the area",
+      "A mole or spot that has changed, bleeds or does not heal: do not touch it, and refer to a doctor",
+      "Waxing in the area in the last 72 hours, or a peel, laser or microdermabrasion in the last two weeks",
+      "Very sensitive skin or active [[rosacea]]: choose a pure enzyme (7.1 or 7.5)"
+    ],
+    "why": "<b>Why:</b> a fruit mask with acid irritates more than a pure enzyme. In clients allergic to fruit, aspirin or latex it can trigger a reaction.",
+    "adapt": [
+      "Pregnancy and breastfeeding: only after a conversation, and only an enzyme product with no acid. If the label lists an acid (glycolic, lactic, salicylic), do not use it in pregnancy or breastfeeding. If in doubt: a classic facial (3.1)",
+      "Inflamed acne: no warmth, and do not apply over open spots",
+      "Darker skin (Fitzpatrick IV–VI) and a product with acid: follow the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide using the [[Fitzpatrick scale]], the skin type and the product: with acid or without. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Fitzpatrick IV–VI, thin skin, a tendency to marks, pregnancy and breastfeeding, or a product with acid at the first treatment.",
+      "m": "Normal to combination skin, with no particular sensitivity.",
+      "r": "Thick, oily skin that has already had the product with no reaction."
+    },
+    "rows": [
+      [
+        "Patch test",
+        "Always, 24–48 hours before",
+        "At the first treatment and with every new product",
+        "At the first treatment and with every new product"
+      ],
+      [
+        "Stopping retinol and acids beforehand",
+        "5–7 days",
+        "3 days",
+        "48 hours"
+      ],
+      [
+        "Warmth",
+        "A lukewarm towel, or no warmth",
+        "A warm towel or steam from a distance",
+        "Steam per the manufacturer"
+      ],
+      [
+        "Product with acid",
+        "Only a product with no acid. In pregnancy and breastfeeding, no acid at all.",
+        "Allowed, following the rules of chapter 6",
+        "Allowed, following the rules of chapter 6"
+      ],
+      [
+        "First treatment",
+        "The manufacturer's shortest time",
+        "The manufacturer's shortest time",
+        "The manufacturer's shortest time"
+      ],
+      [
+        "Later in the course",
+        "Stay at the shortest time",
+        "The middle of the manufacturer's range",
+        "Up to the top of the manufacturer's range"
+      ],
+      [
+        "When to stop",
+        "Time is up, or stinging above 3",
+        "Time is up, or stinging above 4",
+        "Time is up, or stinging above 4"
+      ],
+      [
+        "Interval between treatments",
+        "2 weeks",
+        "1–2 weeks",
+        "1 week"
+      ],
+      [
+        "After the treatment",
+        "No heat and no acids for 48 hours",
+        "No heat for 24 hours",
+        "No heat for 24 hours"
+      ]
+    ],
+    "why": "<b>Why:</b> when the product contains acid, the risk of a dark mark ([[PIH]]) and of irritation goes up, especially on darker skin. So in the stricter column a pure enzyme is preferred."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before you order a product",
+        "Read the ingredient list and look for: glycolic, lactic or salicylic acid, or \"AHA/BHA\". Note it on the record card."
+      ],
+      [
+        "48 hours before",
+        "A [[patch test]] with the product itself."
+      ]
+    ],
+    "why": "<b>Why:</b> if there is acid, the peel rules apply as well: stopping retinol, pregnancy, and sun protection."
+  },
+  "equipment": [
+    "Professional pumpkin enzyme mask, after checking the ingredient list",
+    "Gentle cleanser, sponges or pads, calming toner",
+    "Eye pads, petroleum jelly, soft brush, timer",
+    "Warm towels or a steamer",
+    "Calming mask, moisturiser, SPF 50"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and skin analysis",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Check the product's ingredient list together, and ask about allergy to fruit, latex and aspirin. In pregnancy or breastfeeding, fill in the {{form:pregnancy}} together as well.",
+      "why": "<b>Why every time:</b> medicines, pregnancy and recent treatments change from visit to visit. Most problems happen because nobody asked.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the list applies, or the client is not sure whether she is pregnant: no treatment today."
+    },
+    {
+      "title": "Gentle cleanse",
+      "text": "Remove make-up and cleanse with a gentle cleanser and lukewarm water. Pat dry, without rubbing.",
+      "why": "<b>Why gently:</b> an enzyme works on clean skin, but rubbing beforehand already irritates the skin and increases the reaction.",
+      "check": "No traces of make-up or cream are left, and the skin is not red.",
+      "stop": "The skin is already reddening from the cleanse: move to the stricter column."
+    },
+    {
+      "title": "Protecting the eyes",
+      "text": "Damp pads over the eyes. On sensitive skin, a little petroleum jelly at the corners of the mouth and on the sides of the nose.",
+      "illustration": "face-protect.svg",
+      "why": "<b>Why:</b> enzyme in the eye stings and irritates. At the corners of the mouth and nose the skin is thin, and that is where the first stinging is felt.",
+      "check": "The pads cover the eyes, and the client is comfortable."
+    },
+    {
+      "title": "Application",
+      "text": "Apply an even layer with a brush: forehead, nose and chin, then the cheeks. A thinner layer on dry areas. Timer from the first stroke.",
+      "illustration": "face-order.svg",
+      "why": "<b>Why in a fixed order:</b> you start on the areas that tolerate more and finish on the sensitive ones, so the time on the cheeks and around the mouth is the shortest.",
+      "check": "An even layer, away from the eyes and lips. The timer is running.",
+      "stop": "Immediate burning or itching: remove at once with lukewarm water."
+    },
+    {
+      "title": "Warmth and monitoring",
+      "text": "Gentle warmth according to the column. If the product contains acid, monitor as for an acid peel: even pink or the end of the time, whichever comes first.",
+      "why": "<b>Rule:</b> with an enzyme you stop by the clock, not by redness. There should be very little pink. Strong pink or rising stinging is a sign that the skin is more sensitive today than expected.",
+      "check": "The client feels at most a slight tingling, and the skin hardly changes colour.",
+      "stop": "Stinging above 4 (above 3 in the stricter column) on the 0–10 sensation scale (1.2), patchy redness, itching or swelling: remove at once."
+    },
+    {
+      "title": "Thorough removal",
+      "text": "Remove with lukewarm water using damp sponges or pads, several times, until no product is left. Finish with a calming toner.",
+      "why": "<b>Why thoroughly:</b> enzyme left on the skin keeps working even after the client has gone.",
+      "check": "The skin is clean, soft and calm.",
+      "stop": "Redness remains: a cool compress for a few minutes before you continue."
+    },
+    {
+      "title": "Calming mask and protection",
+      "text": "A calming mask or a hydrating mask to suit the skin type, then moisturiser and SPF 50.",
+      "why": "<b>Why protection:</b> after any exfoliation, even a gentle one, the protective layer is thinner for a day or two.",
+      "check": "The skin is calm and protected."
+    }
+  ],
+  "mistakes": [
+    [
+      "Not reading the label",
+      "Check whether there is acid before the first treatment, and note it down."
+    ],
+    [
+      "Using a mask with acid in pregnancy or breastfeeding",
+      "In pregnancy and breastfeeding, a pure enzyme only, and only after a conversation."
+    ],
+    [
+      "Warming a mask that contains acid",
+      "Heat increases the action of the acid. Gentle warmth only, or none."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This is a pumpkin mask that exfoliates gently. It contains a fruit enzyme. You will feel some warmth and a little tingling.\""
+    ],
+    [
+      "During",
+      "\"How does it feel? If it goes above 4, tell me.\""
+    ],
+    [
+      "After",
+      "\"Your skin usually feels fresh by this evening. No home exfoliation for three days, and sunscreen every morning.\""
+    ]
+  ],
+  "after": {
+    "items": [
+      "24 hours: no sauna, very hot water or strenuous exercise",
+      "2–3 days: no acids, retinol or home exfoliation",
+      "A simple moisturiser and SPF 50 every morning",
+      "Make-up is fine from the next day, and on the same day only if she must"
+    ],
+    "why": "<b>What to expect:</b> smooth, fresh skin by the same evening, with no visible peeling and no recovery days. If there is peeling or redness the next day, the enzyme worked too strongly, and next time you shorten the time."
+  },
+  "doctor": "Refer to a doctor if swelling, a rash or itching appears and spreads (suspected allergy), if redness or burning does not settle within 24–48 hours, or if there are sores or blisters. If she has difficulty breathing or swelling of the lips and eyelids: call 999 at once.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Once a week to once every two weeks, a course of 3–6 treatments, then maintenance once a month."
+      ],
+      [
+        "Step up slowly",
+        "Each time, change one thing only: a little more time, or slightly more warmth."
+      ],
+      [
+        "Records you must keep",
+        "The product and batch number, the actual time, the warmth you chose, and how the skin reacted."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> an enzyme is gentle, so it is easy to forget what you did. At the next treatment you will know exactly where to continue from."
+  },
+  "tip": "Keep a photo of each mask's ingredient list in your product folder. When the manufacturer changes the formula, that is what will show you that the \"gentle\" mask now contains acid.",
+  "glossary": [
+    [
+      "enzyme",
+      "A protein from a fruit or plant that breaks down the bonds between the dead cells in the top layer. It works gently, and gentle warmth increases its action."
+    ],
+    [
+      "stratum corneum",
+      "The very top layer of the skin, made of flat, dead cells. The exfoliations in this chapter work on it only."
+    ],
+    [
+      "comedones",
+      "Blocked pores: blackheads (open) or whiteheads (closed)."
+    ],
+    [
+      "cross-allergy",
+      "When someone allergic to one substance also reacts to a similar one. For example, a latex allergy can come together with an allergy to pineapple, papaya, kiwi or fig."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. The skin reacts strongly to heat, rubbing and suction."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ],
+    [
+      "patch test",
+      "Applying a little of the product to a small, hidden area (behind the ear or near the jawline) and checking after 24–48 hours that there is no redness, itching or swelling."
+    ]
+  ],
+  "sources": [
+    "Scientific review from 2025 on the enzymes papain, bromelain and ficin: heat, acidity and cross-allergies (Applied Sciences)",
+    "Professional exfoliation manual from an international skincare company: enzyme contact times and contraindications for exfoliation (background research, wording not copied)",
+    "Summary of the general rules for superficial peels from the dermatology literature: patch test, care before and after, intervals",
+    "Collection of professional skincare companies' protocols for fruit enzyme masks (background research, wording not copied)"
+  ],
+  "reviewed": null
+}

@@ -210,3 +210,17 @@ All twelve are uk_scope `ok`, so none has a "UK prerequisites" paragraph.
 - 6.41 (a follow-up visit with no acid) keeps the Hebrew line "Pregnancy and breastfeeding: no peel" in its contraindications and its at-a-glance box. It is correct but reads oddly for a calming visit.
 - Glossary labels were made consistent with chapter 6: "neutralising" in lower case (some earlier files have "Neutralising") and "SPF 50" with a space in the labels and body text.
 - 6.44 cites protocols 6.32 (PHA) and 6.42 (BHA for back and chest), and its evidence summary depends on small studies funded by the company that makes the product, as the Hebrew says. Sources were left unchanged. None of them are Israeli.
+
+## Batch 14: protocols 7.1–7.12 (enzyme, mechanical and herbal exfoliation)
+
+- Chapter title used: "Enzyme, mechanical and herbal exfoliation". Hebrew "פילינג" for enzymes and gommage is rendered as "exfoliation" (not "peel") so these do not read as acid peels; herbal peels (7.10, 7.11) keep "herbal peel".
+- 7.6, 7.11, 7.12 are tagged `licence`: each `tip` now opens with "UK prerequisites:" (scheme not in force, no start date, 18+ proposed, devolved nations separate). 7.6 says the PHA step is likely to count as a superficial peel; 7.11 says a herbal peel with visible peeling is likely to count as one; 7.12 says spicules are likely to be treated like microneedling. All three tags are low or medium confidence in uk_scope.json, so please confirm.
+- 7.3 (pumpkin): the Hebrew already says that a pumpkin product with acid follows the acid peel rules (chapter 6). This matches the uk_scope note. No UK prerequisites paragraph was added because the tag is `ok`. If the product contains salicylic acid, the GB 2% cosmetic cap may be worth a "UK note:". I did not add one because uk_scope has no note for 7.3.
+- 7.9 source: the Israeli Ministry of Health uniform specification (2021) is kept and marked "(Israel)". The UK reviewer can decide whether to add a UK hygiene source.
+- 7.10–7.12 Level label: the Hebrew "מוסמכות יצרן" is not one of the four fixed Level labels. I translated it as "Manufacturer-certified", the same as the existing 7.13.
+- Emergency wording: "עזרה רפואית מיד" (difficulty breathing, swelling of the lips or eyelids) became "call 999 at once" in 7.1–7.4.
+- Pregnancy is handled differently across the chapter. Enzymes (7.1–7.5, 7.7) are allowed after a conversation. A standalone roll-off gommage (7.8), the gentlest method, is not allowed, although gommage as a step inside 3.1 is. The rotary brush (7.9) and herbal and spicule treatments (7.10–7.12) are postponed. I translated this as written. Please check that the logic is what the author intends.
+- 7.6: the Hebrew says that under the book's rules there are no acids in pregnancy, so it uses the enzyme step only. This is consistent with 7.3.
+- Season rows ("autumn and winter only" and similar) are kept as written.
+- 7.12 sources cite PMC13636246 and PMC13504699. These were kept as written and not checked.
+- Shared strings are translated the same way across the batch. The step title "Consultation, consultation form and skin analysis" matches 7.13.

@@ -13,3 +13,4 @@
 - 6.29: series card says autumn and winter, but the less strict column allows all year.
 - 6.33: total of 6 treatments does not match the column counts (5 to 7).
 - 6.41: a follow-up visit with no acid still lists "pregnancy and breastfeeding: no peel" in contraindications and the glance box.
+- Chapter 7 pregnancy rules are uneven: enzymes (7.1-7.5, 7.7) allowed after a conversation, standalone roll-off gommage (7.8) not (although gommage inside 3.1 is), brush, herbal and spicules (7.9-7.12) postponed.

@@ -1,0 +1,272 @@
+{
+  "id": "07-08-gommage-roll-off",
+  "chapter": 7,
+  "chapterTitle": "Enzyme, mechanical and herbal exfoliation",
+  "number": "7.8",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Roll-off gommage",
+  "subtitle": "The gentlest mechanical exfoliation: a paste that dries on the skin and is rolled off with the fingers. No acid, no sharp grains and no device.",
+  "tags": [
+    "Depth: skin surface only",
+    "40 minutes",
+    "All skin tones",
+    "Every 1–2 weeks"
+  ],
+  "purpose": "To exfoliate very sensitive skin gently and with full control, without acid and without a device.",
+  "glance": [
+    [
+      "Time",
+      "40 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Very sensitive, all"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Not as a separate treatment"
+    ],
+    [
+      "Frequency",
+      "Every 1–2 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "what": {
+    "text": "A [[gommage]] is a paste you apply in a thin layer and let dry a little. When you roll it with your fingers, it gathers into crumbs and takes dead cells from the [[stratum corneum]] with it.",
+    "why": "<b>Why it is the gentlest:</b> there is no active ingredient that keeps working after you remove it, and no grains that scratch the skin. You control every movement and can stop at any moment."
+  },
+  "suits": [
+    "Very sensitive skin that does not tolerate acid or enzymes",
+    "Dry skin with small flakes",
+    "Thin or mature skin",
+    "All skin tones, including Fitzpatrick IV–VI"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no exfoliation as a separate treatment, so postpone this treatment until breastfeeding has finished. The restriction is on exfoliation as a treatment in its own right. A gentle classic facial (3.1) includes a gentle gommage as one short step, which is allowed and is enough",
+      "Inflamed acne with red or pus-filled spots: rolling spreads bacteria",
+      "Isotretinoin tablets for acne now or in the last six months: the skin is thin and injured easily",
+      "An active herpes sore (cold sore on the lip), an open wound, sunburn, a rash or an infection in the area",
+      "A mole or spot that has changed, bleeds or does not heal: do not touch it, and refer to a doctor",
+      "An acid peel planned for the coming week: do not exfoliate before it",
+      "Waxing in the area in the last 72 hours"
+    ],
+    "why": "<b>Why:</b> even gentle rolling is friction. On inflamed or injured skin it irritates and spreads. Before an acid peel, skin that has already been exfoliated will react too strongly.",
+    "adapt": [
+      "Settled [[rosacea]]: a little paste, brief rolling on the forehead and chin only, and not the cheeks",
+      "Mature, thin skin: hold the skin taut while rolling"
+    ]
+  },
+  "adjust": {
+    "intro": "Gommage is gentle enough for almost any skin, but the amount of rolling varies. Decide using the [[Fitzpatrick scale]] and how sensitive the skin is. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Thin skin, settled rosacea, skin that reddens when touched, Fitzpatrick IV–VI with marks.",
+      "m": "Sensitive or dry skin with no constant redness.",
+      "r": "A client with normal skin who chooses gommage for maintenance."
+    },
+    "rows": [
+      [
+        "Stopping acids and retinol",
+        "3 days",
+        "48 hours",
+        "24 hours"
+      ],
+      [
+        "Patch test",
+        "At the first treatment",
+        "With a new product",
+        "With a new product"
+      ],
+      [
+        "Areas",
+        "Forehead and chin, cheeks only if they are calm",
+        "The whole face except the eyes",
+        "The whole face and neck"
+      ],
+      [
+        "Number of passes",
+        "One pass per area",
+        "1–2",
+        "Up to 2"
+      ],
+      [
+        "Holding the skin taut",
+        "Always, with the other hand",
+        "Always",
+        "Always"
+      ],
+      [
+        "When to stop",
+        "First pink",
+        "First pink",
+        "First pink"
+      ],
+      [
+        "Interval",
+        "2 weeks",
+        "1–2 weeks",
+        "1 week"
+      ],
+      [
+        "Before an acid peel",
+        "Not in the week before",
+        "Not in the week before",
+        "Not in the week before"
+      ]
+    ],
+    "why": "<b>Why pink is the limit:</b> a gommage should not leave any colour. Pink means the friction is already irritating, and on darker skin irritation can leave a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "No acids or retinol for 1–3 days before, according to the column."
+      ],
+      [
+        "Before you start",
+        "Check there are no red spots in the areas you will roll."
+      ]
+    ],
+    "why": "<b>Why:</b> even gentle rolling on skin that has already been exfoliated at home will redden quickly."
+  },
+  "equipment": [
+    "Professional gommage (a roll-off paste), following the manufacturer's instructions",
+    "Gentle cleanser, damp sponges, eye pads",
+    "Calming mask or hydrating mask",
+    "Moisturiser and SPF 50"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and skin analysis",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}.",
+      "why": "<b>Why every time:</b> medicines, pregnancy and recent treatments change from visit to visit. Most problems happen because nobody asked.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the list applies, or the client is not sure whether she is pregnant: no treatment today."
+    },
+    {
+      "title": "Cleansing and drying",
+      "text": "Cleanse with a gentle cleanser and pat dry. A gommage needs dry skin to grip and roll.",
+      "why": "<b>Why dry:</b> on wet skin the paste slides and does not gather, so you roll for longer and irritate more.",
+      "check": "The skin is clean and dry."
+    },
+    {
+      "title": "Application",
+      "text": "Damp pads over the eyes. Apply a very thin layer with your fingers or a brush, away from the eyes and lips. Wait a few moments, per the manufacturer, until the paste starts to dry.",
+      "check": "A thin, even layer that is starting to turn matt.",
+      "stop": "Burning or itching: remove at once with lukewarm water."
+    },
+    {
+      "title": "Rolling with the skin held taut",
+      "text": "One hand holds the skin taut, and the fingers of the other hand roll in short, light movements outwards. Area by area: forehead, nose, chin, cheeks.",
+      "illustration": "device-stretch.svg",
+      "why": "<b>Why hold it taut:</b> when the skin is taut, rolling gathers cells and does not drag the skin. Loose skin gets pulled and reddens.",
+      "check": "The paste gathers into crumbs, and the skin underneath is smooth.",
+      "stop": "Pink appears: stop in that area."
+    },
+    {
+      "title": "Removal",
+      "text": "Remove the crumbs with a damp sponge, pressing and not rubbing.",
+      "check": "No crumbs are left in the brows, along the hairline or on the sides of the nose."
+    },
+    {
+      "title": "Mask and protection",
+      "text": "A calming or hydrating mask, moisturiser and sun protection.",
+      "why": "<b>Why a mask:</b> after exfoliation, products are absorbed better, and this is the time to give the skin moisture.",
+      "check": "The skin is calm and soft."
+    }
+  ],
+  "mistakes": [
+    [
+      "Rolling without holding the skin taut",
+      "One hand always holds the skin taut."
+    ],
+    [
+      "Rolling the same area again and again",
+      "One or two passes, then move on."
+    ],
+    [
+      "Gommage over red spots",
+      "Go around the area."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This is the gentlest exfoliation there is: a paste that I roll off with my fingers. No acid.\""
+    ],
+    [
+      "During",
+      "\"If it feels as if I am pulling your skin, tell me.\""
+    ],
+    [
+      "After",
+      "\"Your skin will be soft. You can carry on as normal, with sunscreen.\""
+    ]
+  ],
+  "after": {
+    "items": [
+      "24 hours: no home exfoliation",
+      "A simple moisturiser",
+      "Sunscreen every morning",
+      "Make-up is fine on the same day"
+    ],
+    "why": "<b>What to expect:</b> soft, smooth skin with no redness and no peeling. If redness stays, you rolled too much."
+  },
+  "doctor": "Redness, burning or a rash that does not pass within 24–48 hours, a spreading rash, or skin that keeps flaking and itching over time (suspected eczema or dermatitis): refer to a dermatologist.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 1–2 weeks, according to the column. It can be a treatment on its own or a step within a facial."
+      ],
+      [
+        "Records you must keep",
+        "The product, the areas, the number of passes and how the skin reacted."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> on very sensitive skin the difference between good and irritated is one pass. Your records keep the limit."
+  },
+  "tip": "A good gommage is half product and half hands. Practise holding the skin taut on the back of your own hand: if you feel a pull, your other hand is not holding the skin taut enough.",
+  "glossary": [
+    [
+      "gommage",
+      "A cream or paste that you apply, let dry a little, then roll off with the fingers. Rolling gathers the dead cells without acid and without sharp grains."
+    ],
+    [
+      "stratum corneum",
+      "The very top layer of the skin, made of flat, dead cells. The exfoliations in this chapter work on it only."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. The skin reacts strongly to heat, rubbing and suction."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ]
+  ],
+  "sources": [
+    "Professional exfoliation manual from an international skincare company: brush, gommage and contraindications for friction (background research, wording not copied)",
+    "Summary of the general rules for superficial exfoliation from the dermatology literature: care before and after, and intervals"
+  ],
+  "reviewed": null
+}

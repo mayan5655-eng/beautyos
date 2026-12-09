@@ -1,0 +1,329 @@
+{
+  "id": "08-02-hydro-congested",
+  "chapter": 8,
+  "chapterTitle": "Devices: hydrodermabrasion, microdermabrasion, ultrasonic and dermaplaning",
+  "number": "8.2",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Hydrodermabrasion for congested skin",
+  "subtitle": "For skin with many blackheads and an oily T-zone: a longer, targeted extraction step, and calming at the end. No inflamed acne.",
+  "tags": [
+    "Depth: superficial",
+    "60 minutes",
+    "All skin tones",
+    "Every 3–4 weeks"
+  ],
+  "purpose": "To clear blockages from the pores gently, without finger pressure, and to calm the skin afterwards.",
+  "glance": [
+    [
+      "Time",
+      "60 minutes"
+    ],
+    [
+      "Depth",
+      "Superficial"
+    ],
+    [
+      "Skin types",
+      "Oily, combination, congested"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Advanced, with training"
+    ]
+  ],
+  "what": {
+    "text": "The same device as 8.1, with the emphasis on the extraction step. Once the exfoliation has softened the skin surface, repeated short passes over congested areas draw out the soft contents of the [[comedones]]. At the end you calm the area.",
+    "why": "<b>Why it works:</b> gentle suction on the move draws out soft blockages without tearing the pore wall, as strong finger pressure does. It does not replace treatment for inflamed acne."
+  },
+  "suits": [
+    "Many blackheads on the nose, chin and forehead",
+    "An oily T-zone with visible pores",
+    "Combination skin that reddens with manual extractions",
+    "All skin tones, because there is no finger pressure"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no device treatments. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Inflamed acne with red or pus-filled spots or [[cysts]]: no suction, and refer to a dermatologist",
+      "Isotretinoin (Roaccutane) tablets for acne now or in the last six months: the skin is thin and injures easily",
+      "An active herpes sore (cold sore on the lip), an open wound, sunburn, a rash or an infection in the area",
+      "A mole or spot that has changed, bleeds or does not heal: do not touch it, and refer to a doctor",
+      "Injections (botulinum toxin or fillers) in the area in the last two weeks, or laser or a deep peel with a doctor less than a month ago",
+      "An allergy to an ingredient in one of the solutions"
+    ],
+    "why": "<b>Why:</b> the device suctions and exfoliates. On broken, inflamed or very thin skin it makes the problem worse. In pregnancy and breastfeeding the skin reacts more strongly and is prone to pigmentation, and under this book's rules there are no device treatments then.",
+    "adapt": [
+      "Blood-thinning medication or a clotting disorder: gentle pressure and suction only, and record it",
+      "Settled [[rosacea]], [[visible capillaries]] or thin skin: gentle suction, gentle solutions and no acid step (8.3)",
+      "Recurrent herpes: advise her to talk to a doctor about prevention before a treatment around the mouth",
+      "A single spot: go around it, and do not use suction over it"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide which group the client belongs to by the [[Fitzpatrick scale]], the thickness of her skin, its sensitivity and what came up in the consultation. When in doubt, work in the stricter column. In every column, the exact device settings always follow the manufacturer's instructions and your training.",
+    "who": {
+      "s": "Thin skin, visible capillaries on the nose and cheeks, Fitzpatrick IV–VI with a tendency to marks.",
+      "m": "Combination skin with blockages in the T-zone.",
+      "r": "Thick, oily skin with many blockages that has already had the treatment with no reaction."
+    },
+    "rows": [
+      [
+        "Stopping retinol and acids beforehand",
+        "7 days",
+        "5 days",
+        "3 days"
+      ],
+      [
+        "Patch test",
+        "At every first treatment and with every new solution",
+        "At the first treatment",
+        "At the first treatment"
+      ],
+      [
+        "Suction strength",
+        "The manufacturer's lowest",
+        "Low to medium, per the manufacturer",
+        "Medium, per the manufacturer"
+      ],
+      [
+        "Acid step",
+        "None",
+        "The gentle solution, if the skin responds well",
+        "Per the manufacturer"
+      ],
+      [
+        "Extraction passes on the T-zone",
+        "One",
+        "2",
+        "2–3 short strokes per area"
+      ],
+      [
+        "When to stop",
+        "First pink",
+        "Light, even pink",
+        "Light, even pink"
+      ],
+      [
+        "Interval between treatments",
+        "4–6 weeks",
+        "4 weeks",
+        "3–4 weeks"
+      ],
+      [
+        "After",
+        "No heat for 72 hours, and no retinol or acids for 5 days",
+        "No retinol or acids for 3 days",
+        "No retinol or acids for 3 days"
+      ]
+    ],
+    "why": "<b>Why:</b> in thin or sensitive skin the blood vessels are close to the surface, so any suction is felt more and can leave redness or pinpoint bleeding. On darker skin repeated irritation can leave a mark ([[PIH]]). Thick, oily skin is more resilient and responds well to more thorough work."
+  },
+  "prep": {
+    "cards": [
+      [
+        "A week before",
+        "No retinol, acids or home exfoliation, and no facial waxing, following the column."
+      ],
+      [
+        "Before every treatment",
+        "A new tip, an empty waste container, and the system flush from the previous treatment completed."
+      ]
+    ],
+    "why": "<b>Why:</b> skin that has already been exfoliated at home reacts more strongly to exfoliation and suction, and a system that has not been flushed passes on residue."
+  },
+  "equipment": [
+    "Hydrodermabrasion device with new single-use tips",
+    "The manufacturer's solutions: cleansing, gentle acid (if suitable), extraction and moisture",
+    "Cleanser, damp eye pads",
+    "Calming moisturiser and SPF 50",
+    "A calming mask or a gentle clay mask"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "devices"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and skin analysis",
+      "text": "The client fills in the {{form:general}} and the {{form:devices}}. You complete the {{form:skin-assessment}}, you go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}.",
+      "why": "<b>Why every time:</b> medication, pregnancy and recent treatments change from visit to visit. Most problems happen because nobody asked.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the list applies, or the client is not sure whether she is pregnant: do not treat today."
+    },
+    {
+      "title": "Preparing the device",
+      "text": "A new single-use treatment tip, the solution bottles full and closed, the tubes intact and the waste container empty. Run the device as a test before the client lies down.",
+      "why": "<b>Why a new tip:</b> the tip touches skin that is being exfoliated. Under the manufacturer's rules it is single-use, and you do not clean it to use again.",
+      "check": "The device works, the single-use tip is new and still in its packaging, and everything is within reach.",
+      "stop": "A tube is cracked, a cable is damaged, or there is no new tip: do not treat with this device today."
+    },
+    {
+      "title": "Protection and cleansing",
+      "text": "Contact lenses out, jewellery and earrings off, hair tied back. Damp pads over the eyes. Remove make-up and cleanse twice.",
+      "illustration": "face-protect.svg",
+      "why": "<b>Why:</b> the eyes are the easiest area to injure in a device treatment. Jewellery gets in the way of movement, and with electrical devices it also conducts.",
+      "check": "The eyes are covered, and the skin is clean with no make-up."
+    },
+    {
+      "title": "Test on a small area",
+      "text": "Start on the gentlest setting the manufacturer recommends, and make one short pass by the ear or near the jawline. Wait a moment and look.",
+      "why": "<b>Why:</b> this shows you how this skin reacts today, before you go over the whole face. \"Start low\" is a rule with every device.",
+      "check": "Light pink at most.",
+      "stop": "Red streaks, pinpoint bleeding, burning or pain: stop, and do not carry on with the same device today."
+    },
+    {
+      "title": "Cleansing and exfoliation pass",
+      "text": "One hand stretches the skin. Place the tip flat so that the solution starts to flow, and draw long, overlapping strokes, area by area: forehead, nose, cheeks, chin and jawline. Lift at the end of each stroke. Never work without solution.",
+      "illustration": "device-stretch.svg",
+      "why": "<b>Why the solution always flows:</b> the tip is built to work with liquid. Without liquid it rubs dry skin and leaves red streaks. And why lift at the end of each stroke: so the suction does not stay in one place.",
+      "check": "The solution flows the whole time, and the skin stays flat and taut under the tip.",
+      "stop": "The tip \"sticks\" to the skin, or red streaks or pinpoint bleeding appear: stop and lower the suction."
+    },
+    {
+      "title": "Gentle acid step (only if suitable)",
+      "text": "If the skin responds well and the column allows it, one pass with the manufacturer's gentle acid solution, using the same technique.",
+      "why": "<b>Why only if suitable:</b> this is the most irritating step. On sensitive skin, on darker skin with marks, or on a day when the skin is already pink, skip it without hesitating.",
+      "check": "The skin is light pink at most.",
+      "stop": "Tingling above 4 on the 0 to 10 sensation scale (1.2), burning or patchy redness: stop this step and move on to extraction."
+    },
+    {
+      "title": "Extraction pass",
+      "text": "A targeted extraction pass: nose, chin, forehead and the creases beside the nostrils. Short strokes in different directions, lifting after each one. Following the column, go over the area once or twice more, no more.",
+      "why": "<b>Why short strokes:</b> the suction draws out the soft contents of the pore. Long suction in one place does not draw out more; it only leaves a mark.",
+      "check": "The solution in the waste container looks cloudy, and the skin is not left with circular marks.",
+      "stop": "A red circle that stays, or pinpoint bleeding: stop in that area."
+    },
+    {
+      "title": "Flushing the system",
+      "text": "After the extraction step, run a flush of the tubes following the manufacturer's instructions, before you move on to the moisture solution.",
+      "why": "<b>Why:</b> what was drawn out of the pores stays in the tube. Without a flush, it goes back onto the skin with the serum.",
+      "check": "The flush has finished and the tube is clean."
+    },
+    {
+      "title": "Moisture and infusion pass",
+      "text": "A last pass with the manufacturer's moisture solution or serum over the whole face, using the same technique. You can make two passes.",
+      "why": "<b>Why at the end:</b> after exfoliation the skin absorbs better, and this is the moment to give it moisture. Serum applied before exfoliation is simply suctioned out.",
+      "check": "The skin is moist, even and calm."
+    },
+    {
+      "title": "Calming",
+      "text": "A cool compress or a calming mask on the areas you extracted, for a few minutes, then remove gently.",
+      "why": "<b>Why:</b> after suction the pores are open and the skin is pink. Cooling tightens and calms.",
+      "check": "The pinkness goes down."
+    },
+    {
+      "title": "Finish and protection",
+      "text": "Calming moisturiser and SPF 50. The client does not leave the salon without protection.",
+      "why": "<b>Why in winter too:</b> after exfoliation the protective layer is thinner, and sun in the first few days raises the risk of pigmentation.",
+      "check": "The skin is calm, pink at most, and protected. The client knows what to do at home."
+    },
+    {
+      "title": "Cleaning the device and records",
+      "text": "Throw away the single-use tip, empty the waste container, run a flush following the manufacturer's instructions and wipe the handpiece and tubes. Record in the client file: the device and tip, the settings you chose, the areas, the number of passes and how the skin reacted.",
+      "why": "<b>Why:</b> anything that touched one client's skin does not pass to the next without cleaning, disinfection or sterilisation according to the type of instrument. The records are the starting point for the next treatment.",
+      "check": "Single-use items are in the bin, reusable parts have been cleaned, and the file is up to date."
+    }
+  ],
+  "mistakes": [
+    [
+      "Using suction over a red spot",
+      "Go around it. Suction over inflammation spreads it."
+    ],
+    [
+      "Going over the same area until it turns red",
+      "Up to the number of passes in the table."
+    ],
+    [
+      "Adding strong manual extractions afterwards",
+      "Whatever did not come out with suction will come out at the next treatment."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Today we will focus on your nose and chin. You will feel a little suction there, that is expected.\""
+    ],
+    [
+      "During",
+      "\"One more pass on this area, and then we will calm it.\""
+    ],
+    [
+      "After",
+      "\"A spot or two in the next few days is normal. Do not squeeze.\""
+    ]
+  ],
+  "after": {
+    "items": [
+      "24 hours: no heavy make-up, sauna, swimming pool or hard exercise",
+      "3–5 days: no retinol, acids or home exfoliation",
+      "SPF 50 every day, and every two hours outdoors",
+      "Do not squeeze or touch the spots",
+      "A simple moisturiser twice a day"
+    ],
+    "why": "<b>What to expect:</b> light pinkness that fades within a few hours, and sometimes a feeling of tightness for up to three days. Peeling should not appear. If there is peeling, the treatment was too strong, and next time you lower the intensity."
+  },
+  "doctor": "Bruising, blisters, open sores, redness or swelling that does not go down after 48–72 hours, a new dark mark in the weeks after, or signs of infection (local heat, pus, pain that is getting worse): record it, photograph it and refer to a doctor. Painful lumps or acne that leaves scars: refer to a dermatologist as well.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 3–4 weeks. For very oily skin, a course of 3 treatments and then monthly maintenance."
+      ],
+      [
+        "Step up slowly",
+        "Change one thing at a time: one more stroke on the T-zone, or slightly more suction, following the manufacturer's instructions and your training."
+      ]
+    ],
+    "why": "<b>Records you must keep at every treatment:</b> the device, the tip or solutions, the settings you chose following the manufacturer, the number of passes and how the skin reacted."
+  },
+  "tip": "UK note: if you use the optional acid solution step, treat that step as a superficial peel. England plans to bring superficial peels into its licensing scheme for non-surgical cosmetic procedures, with a proposed minimum client age of 18; the scheme is not in force yet. Any salicylic acid (BHA) product you recommend for home should be a cosmetic with no more than 2% salicylic acid. A home routine with a suitable cleanser and gentle salicylic acid ([[BHA]]) between treatments decides how quickly the blockages come back. Without it, every treatment starts from zero.",
+  "glossary": [
+    [
+      "comedones",
+      "Blocked pores: blackheads (open) or whiteheads (closed)."
+    ],
+    [
+      "cysts",
+      "Deep, painful lumps under the skin in severe acne. Do not squeeze them. They are for a dermatologist to treat."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. The skin reacts strongly to heat, rubbing and suction."
+    ],
+    [
+      "visible capillaries",
+      "Small, dilated blood vessels that show through the skin as fine red lines. Suction, heat and rubbing make them worse."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "PIH",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."
+    ],
+    [
+      "BHA",
+      "Salicylic acid: an acid that dissolves in oil and gets into the pores, so it helps against blackheads."
+    ]
+  ],
+  "sources": [
+    "Public instructions for use from a manufacturer of hydrodermabrasion devices, aesthetic version (including Hebrew): order of steps, contraindications and waiting times",
+    "Small imaging study of the top layer after hydrodermabrasion (PMC10983707)",
+    "Ministry of Health uniform specification for cosmetic treatment businesses (Israel, 2021): disinfection, sterilisation, single-use items and products",
+    "General device safety template from manufacturers' public instructions for use (background research, no wording copied)",
+    "Professional information on congested skin and extractions: hygiene and limits"
+  ],
+  "reviewed": null
+}
