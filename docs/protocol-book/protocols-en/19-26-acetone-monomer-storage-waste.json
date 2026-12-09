@@ -1,0 +1,275 @@
+{
+  "id": "19-26-acetone-monomer-storage-waste",
+  "chapter": 19,
+  "chapterTitle": "Gel, extensions, acrylic and removal",
+  "number": "19.26",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Storing acetone and monomer, and waste",
+  "subtitle": "Acetone and acrylic liquid are flammable and evaporate: original, closed bottles, a small amount at the station, away from heat and flame, and a metal bin with a lid for everything soaked in them.",
+  "tags": [
+    "Depth: storage procedure",
+    "Every day",
+    "All skin types",
+    "Weekly check"
+  ],
+  "purpose": "To prevent fire, spills and unnecessary vapour from acetone, acrylic liquid and the waste soaked in them.",
+  "glance": [
+    [
+      "Time",
+      "Every day"
+    ],
+    [
+      "Depth",
+      "Storage procedure"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Fine, with ventilation"
+    ],
+    [
+      "Frequency",
+      "Weekly check"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "what": {
+    "text": "[[acetone]] and acrylic liquid ([[monomer]]) are flammable liquids that evaporate quickly. Every open bottle, every soaked pad in an open bin and every spill adds vapour to the air and a risk of fire. This procedure sets where you store them, how much you keep at the station, how you decant into a small container and where waste goes.",
+    "why": "<b>Why it works:</b> Ireland's Health and Safety Authority lists the basic steps: put the cap back at once, small amounts, a metal bin with a lid, and no flames. Under the hygiene specification this book follows (1.16), a product stays in its original, labelled packaging, and anything decanted into another container does not go back into the bottle."
+  },
+  "suits": [
+    "Every nail salon",
+    "A technician who works from home or in the client's home",
+    "A salon that keeps a large stock of acetone and liquids"
+  ],
+  "contra": {
+    "items": [
+      "A candle, an electric scent diffuser, a heater or a cigarette near the station: do not work with acetone or liquid until they are moved away",
+      "A bottle with no label, decanted from another bottle, or poured into a water bottle: do not use it",
+      "A large spill: stop work, ventilate and soak it up before anything else"
+    ],
+    "why": "<b>Why:</b> acetone vapour is flammable even at a distance from the bottle. A bottle with no label causes confusion, and a water bottle with acetone in it is an accident waiting to happen.",
+    "adapt": [
+      "A small salon with no window: the minimum amount at the station, and the stock in a closed cupboard in a ventilated place",
+      "Children at home or in the salon: stock in a locked cupboard",
+      "Pregnancy and breastfeeding: fine, with ventilation. It is better for someone else to decant from a large bottle"
+    ]
+  },
+  "adjust": {
+    "intro": "This table is about the place and who is in it. The rule is the same for every skin type on the [[Fitzpatrick scale]]. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "A room with no window, working from home with children, many stations doing acrylic, a pregnant member of staff.",
+      "m": "A salon with ventilation and extraction, gel and a little acrylic.",
+      "r": "A station that works only with regular polish and small amounts of remover."
+    },
+    "rows": [
+      [
+        "Amount at the station",
+        "Only for the current client",
+        "Only for that day",
+        "Only for that day"
+      ],
+      [
+        "Stock",
+        "In a closed, locked, ventilated cupboard",
+        "In a closed, ventilated cupboard",
+        "In a closed cupboard"
+      ],
+      [
+        "Bin for soaked waste",
+        "Metal with a lid, emptied several times a day",
+        "Metal with a lid, emptied at the end of the day",
+        "With a lid, emptied at the end of the day"
+      ],
+      [
+        "Decanting from a large bottle",
+        "Next to a window or extraction, by someone who is not pregnant",
+        "Next to a window or extraction",
+        "Next to a window"
+      ],
+      [
+        "Stock check",
+        "Every week",
+        "Every week",
+        "Every month"
+      ]
+    ],
+    "why": "<b>Why:</b> the smaller and less ventilated the room, the faster the vapour builds up, and a small amount at the station reduces both vapour and the damage from a spill. A lid on the bin stops the vapour from the soaked pads."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Once",
+        "Choose a place for the stock: a closed cupboard, away from a heater, exposed electrics and a sunny window. Keep the [[safety data sheet (SDS)]] for every product next to it."
+      ],
+      [
+        "Every morning",
+        "Fill a small pump bottle for the station, and check that the bin is empty and the lid closes."
+      ]
+    ],
+    "why": "<b>Why:</b> the safety data sheet tells you what to do after a spill or contact with the skin or eyes. When an accident happens there is no time to look for it."
+  },
+  "equipment": [
+    "Small, labelled pump bottles for acetone and remover",
+    "A small container with a lid for acrylic liquid",
+    "A closed cupboard for the stock",
+    "A metal bin with a lid for soaked waste",
+    "Absorbent material and nitrile gloves for spills",
+    "A [[safety data sheet (SDS)]] for every product",
+    "A fire extinguisher, as the fire safety rules for your premises require"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "For every client: she fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask about sensitivity to smells, asthma and pregnancy, so you can decide how much acetone and liquid to open at the station.",
+      "why": "<b>Why:</b> the forms tell you in advance who is sensitive to vapour: asthma, sensitivity to smells or pregnancy.",
+      "check": "The forms are complete, and you know how much acetone and liquid to open at the station."
+    },
+    {
+      "title": "Receiving stock",
+      "text": "Check that every bottle is closed, with a clear label and a list of ingredients. For acrylic liquid, check that it is [[EMA]] and not [[MMA]]. Put it in the stock cupboard and update the list.",
+      "why": "<b>Why:</b> under the hygiene specification, a product must be approved, in date and in its original packaging. MMA is linked to damage to the nail and is banned in salons in California.",
+      "check": "Every bottle has a label and is on the list.",
+      "stop": "A leaking bottle, no label or an unidentified liquid: it does not go into the cupboard."
+    },
+    {
+      "title": "Decanting for the station",
+      "text": "Next to a window or extraction, wearing gloves. Pour from the large bottle into a small pump bottle with the same label. Pour acrylic liquid into a small container only at the start of the work, and close the large bottle at once. Never pour back into the original bottle.",
+      "why": "<b>Why:</b> under the hygiene specification, you decant only into a single-use or disinfected container, and what has been poured out does not go back into the original. That keeps the original product clean.",
+      "check": "The large bottle is closed and back in the cupboard."
+    },
+    {
+      "title": "At the station",
+      "text": "The pump bottle stays closed when you are not pressing it. The liquid container is covered at every pause. No candle, warm scent diffuser or heater at the station.",
+      "why": "<b>Why:</b> vapour from an open bottle spreads through the whole room. Next to a heat source it can catch fire.",
+      "check": "No bottle is open without a reason."
+    },
+    {
+      "title": "Soaked waste",
+      "text": "Pads, foil and paper used to soak up liquid: into the metal bin with the lid, not the ordinary bin. Close the lid after everything you throw in. At the end of the day, tie the bag and take it out to an outside bin.",
+      "why": "<b>Why:</b> pads soaked in acetone in an open bin keep giving off flammable vapour all day. A metal bin with a lid stops fire from spreading.",
+      "check": "The bin is closed, and the bag went out at the end of the day."
+    },
+    {
+      "title": "Leftover acrylic liquid",
+      "text": "Liquid left in the container at the end of the work does not go back into the bottle and is not poured down the sink or any drain. Soak it up with paper and put it in the metal bin. If there is a large amount, follow the safety data sheet: unwanted liquid or old stock is hazardous waste, and it goes to a licensed waste carrier for hazardous waste.",
+      "why": "<b>Why:</b> liquid that goes back into the bottle contaminates all of it with powder and dust. Pouring it down the sink sends a flammable chemical into the drains.",
+      "check": "The container is empty, clean and covered."
+    },
+    {
+      "title": "A spill",
+      "text": "Stop work and move any heat source away. Open a window. Wearing gloves, soak it up with absorbent material or paper, from the edges towards the centre. Everything goes into the metal bin. If liquid touched the skin, wash with soap and water. If it got into an eye, rinse under running water and follow the safety data sheet.",
+      "why": "<b>Why:</b> soaking up from the edges towards the centre does not spread the spill. The safety data sheet tells you what that particular product needs.",
+      "check": "The surface is dry and the room is ventilated.",
+      "stop": "A large spill, a strong smell that does not go away, or dizziness: leave the room and ventilate it before you go back in."
+    }
+  ],
+  "after": {
+    "items": [
+      "For the client: do not light a cigarette or a candle straight after removal with acetone, while her hands still smell of it",
+      "For you: a weekly check of the stock, expiry dates and labels",
+      "For the salon: a lid on the bin at all times, not only at the end of the day"
+    ],
+    "why": "<b>Why:</b> acetone on the skin and clothes goes on evaporating for a few minutes after the treatment."
+  },
+  "doctor": "Get medical help if: acrylic liquid, primer or acetone got into an eye and the irritation does not pass after rinsing. A chemical burn on the skin. Dizziness, headache or nausea that do not pass after going out into fresh air. If a product is swallowed by mistake: call NHS 111 (NHS 24 in Scotland) at once, or 999 if it is life-threatening, with the bottle or the safety data sheet to hand.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every day: the amount at the station and the bin. Every week: stock, labels and expiry dates."
+      ],
+      [
+        "Records you must keep",
+        "A list of the products in the salon with a safety data sheet for each one (the starting point for your COSHH risk assessment), and a record of spills and accidents."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> in an inspection in Germany, most nail salons did not keep a list of hazardous substances. The list is the basis of every safety procedure."
+  },
+  "tip": "Paint the lid of the metal bin a bright colour and put a small sign next to it: \"Pads with acetone and liquid only here\". When the bin looks different, even a new member of staff will not throw a soaked pad into the ordinary bin.",
+  "glossary": [
+    [
+      "acetone",
+      "A strong solvent that softens gel and acrylic so they can be removed. It is flammable, evaporates quickly and dries the skin and the nail."
+    ],
+    [
+      "monomer",
+      "The liquid product that has not yet hardened. In gel it is inside the bottle, in acrylic it is the liquid in the dappen dish. Monomer on the skin is the main cause of allergy."
+    ],
+    [
+      "safety data sheet (SDS)",
+      "An information sheet the manufacturer provides for every hazardous product: what it contains, how to store it, what to do after a spill or contact with the skin or eyes, and what protection is needed."
+    ],
+    [
+      "EMA (ethyl methacrylate)",
+      "The usual liquid for acrylic work. It hardens by reacting with the powder, with no lamp."
+    ],
+    [
+      "MMA (methyl methacrylate)",
+      "A cheap liquid linked to damage and deformity of the nail and to skin inflammation. In California it is banned in salons, and in Ireland it is not recommended. A very strong smell and a hard result that barely dissolves in acetone are signs to suspect it."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury next to the nail more easily leaves a dark mark."
+    ]
+  ],
+  "sources": [
+    "Health and Safety Authority (Ireland): safety at the nail station, dust, vapours, gloves and blood-borne viruses",
+    "French National Research and Safety Institute (INRS): ventilation, dust extraction and masks at the nail station",
+    "Ministry of Health uniform specification for item 1.4a (Israel; non-medical body treatments, manicure and pedicure): hygiene, disinfection and sterilisation",
+    "Business Licensing Regulations (proper sanitary conditions for non-medical businesses treating the human body) (Israel, 1992)",
+    "California Board of Barbering and Cosmetology: MMA ban and single-use items (for comparison, not Israeli law)",
+    "Labour inspectorate of Hesse, Germany: findings from inspections of nail salons and the share of MMA in products",
+    "General professional knowledge of nail technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "mistakes": [
+    [
+      "Acetone in a water bottle or with no label",
+      "A labelled pump bottle only."
+    ],
+    [
+      "Pouring acrylic liquid back into the bottle",
+      "Soak it up with paper and throw it into the metal bin."
+    ],
+    [
+      "Soaked pads in the ordinary bin",
+      "A metal bin with a lid."
+    ],
+    [
+      "A large bottle on the table all day",
+      "Enough for that day, and the large one in the cupboard."
+    ],
+    [
+      "A scented candle next to the station",
+      "No flames and no heat sources."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I am moving the candle away from here. Acetone is flammable.\""
+    ],
+    [
+      "During",
+      "\"I close the bottle after every use, so there is less smell in the room.\""
+    ],
+    [
+      "After",
+      "\"Your hands still have a little acetone on them, so no cigarette and no flame for a few minutes.\""
+    ]
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "reviewed": null
+}

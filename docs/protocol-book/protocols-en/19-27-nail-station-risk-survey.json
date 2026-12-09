@@ -1,0 +1,288 @@
+{
+  "id": "19-27-nail-station-risk-survey",
+  "chapter": 19,
+  "chapterTitle": "Gel, extensions, acrylic and removal",
+  "number": "19.27",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Risk assessment for the nail station",
+  "subtitle": "A structured check for the salon owner, once a year and at every change: a list of products and safety data sheets, products, ventilation and extraction, gloves and protection, disinfection, waste and training. What is not written down has not been checked.",
+  "tags": [
+    "Depth: business check",
+    "2–3 hours",
+    "All skin types",
+    "Once a year and at every change"
+  ],
+  "purpose": "To map the risks at the nail stations, put them right in order of priority, and keep a record that the check was done.",
+  "glance": [
+    [
+      "Time",
+      "2–3 hours"
+    ],
+    [
+      "Depth",
+      "Business check"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Fine"
+    ],
+    [
+      "Frequency",
+      "Once a year and at every change"
+    ],
+    [
+      "Level",
+      "Experienced"
+    ]
+  ],
+  "what": {
+    "text": "A risk assessment is a structured walk round the salon with a checklist. You go through every product, every station and every procedure, and ask: what could cause harm, to whom, and how likely it is. Every finding gets a fix, a person responsible and a date. At the end there is one document that shows what was checked and what was put right. In the UK this is your workplace risk assessment, and the part that covers hazardous products is your COSHH risk assessment.",
+    "why": "<b>Why it works:</b> in an inspection by the labour authority in Hesse, Germany, 89 per cent of nail and beauty salons had no risk assessment, and 85 per cent had no list of hazardous substances. Without a list, there is no way to know whether there is MMA in the salon, which acidic primer is in use, or whether the extraction works."
+  },
+  "suits": [
+    "The owner of a nail salon, or of a nail station inside a beauty salon",
+    "A salon starting to work with acrylic or an e-file",
+    "Before adding a station, a new member of staff or a new system"
+  ],
+  "contra": {
+    "items": [
+      "A finding of MMA, a liquid with no label or an unapproved product: take it out of use at once, do not wait for the end of the assessment",
+      "Local extraction that does not work: stop acrylic and filing at that station until it is repaired",
+      "A member of staff with signs on her hands or in her breathing: she stops working with acrylates and sees her GP (19.20, 19.21)"
+    ],
+    "why": "<b>Why:</b> an assessment that finds an immediate danger and does not stop it is just a document. Some findings do not wait for the plan.",
+    "adapt": [
+      "A member of staff who is pregnant or breastfeeding: add a check of her exposure, and choose gel over acrylic and services with less filing for her. It is a good idea for her to talk about the exposure with her GP or an occupational health adviser",
+      "A new member of staff: training on the procedures before the first client",
+      "Working in the client's home: the same assessment for the mobile kit: amounts, bin, ventilation"
+    ]
+  },
+  "adjust": {
+    "intro": "This table is about the type of business and who works in it. The rules are the same for every skin type on the [[Fitzpatrick scale]]. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "A salon with acrylic, many stations, a room with no window, a pregnant member of staff, a member of staff with asthma or eczema.",
+      "m": "A salon with gel and e-file filing, ventilation and extraction.",
+      "r": "A single station working on natural nails with regular polish."
+    },
+    "rows": [
+      [
+        "How often to assess",
+        "Every six months and at every change",
+        "Once a year and at every change",
+        "Once a year"
+      ],
+      [
+        "Extraction and filter checks",
+        "Daily and weekly",
+        "Daily and weekly",
+        "Weekly"
+      ],
+      [
+        "Checking staff hands",
+        "Every week, recorded",
+        "Every week",
+        "Every month"
+      ],
+      [
+        "Staff training",
+        "Before starting work and every six months",
+        "Before starting work and every year",
+        "Before starting work"
+      ],
+      [
+        "Stock and safety data sheets",
+        "At every purchase",
+        "At every purchase",
+        "At every purchase"
+      ],
+      [
+        "Disinfection, sterilisation and lamp logs",
+        "Checked monthly",
+        "Checked monthly",
+        "Checked every three months"
+      ]
+    ],
+    "why": "<b>Why:</b> the more product, the more filing and the more people in the room, the more things can go wrong between assessments. The order of the check itself is fixed: first replace a hazardous product, then extraction and ventilation, then procedures and protection."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the assessment",
+        "Gather: a list of every product, safety data sheets, disinfection and sterilisation logs, the filter and lamp log, a list of staff and training."
+      ],
+      [
+        "On the day",
+        "An hour with no clients, a checklist, a camera, and one member of staff who knows the daily work."
+      ]
+    ],
+    "why": "<b>Why:</b> a member of staff who works at the station every day knows where the procedures do not hold up in practice, even if everything is fine on paper."
+  },
+  "equipment": [
+    "A written checklist following the sections in the steps",
+    "A list of products and a [[safety data sheet (SDS)]] for each one",
+    "Disinfection, sterilisation, filter and lamp logs",
+    "A piece of thin paper for checking extraction",
+    "A camera for records",
+    "An action plan form: finding, fix, person responsible, date"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "For every client: she fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. In the assessment itself, check the forms too: that every client filled them in, that the allergy and pregnancy questions are really asked, and that the forms are kept.",
+      "why": "<b>Why:</b> a form that was not filled in or an allergy question that was not asked is a gap in the procedure, just like extraction that does not work.",
+      "check": "You checked a sample of client files: the forms are complete, signed and kept."
+    },
+    {
+      "title": "List of products",
+      "text": "Go through every shelf, drawer and cupboard. Write down every product: name, manufacturer, type, amount. Attach a safety data sheet to each one. Check that the acrylic liquid is [[EMA]] and not [[MMA]], which primer you have, and which gels contain [[HEMA]].",
+      "why": "<b>Why:</b> you cannot manage the risk of a product you do not know is in the salon. Under the hygiene specification this book follows (1.16), every product must be approved, in date and in its original packaging.",
+      "check": "Every product on the list has a safety data sheet.",
+      "stop": "MMA, a product with no label or one decanted into another bottle: it goes out of use today."
+    },
+    {
+      "title": "Air: extraction and ventilation",
+      "text": "At every station: check that the extraction draws down thin paper, that the grille is clear, and that the filter is within the manufacturer's interval. Check that there is a window or general ventilation, and where the technician sits in relation to the airflow (19.24).",
+      "why": "<b>Why:</b> in the Boston survey, the air in most salons did not change enough, and the vapour and dust spread through the whole room.",
+      "check": "Every station works, and every filter is in date.",
+      "stop": "A station with no working extraction: no acrylic and no filing there until it is repaired."
+    },
+    {
+      "title": "Skin: gloves and contact procedures",
+      "text": "Check that there are nitrile gloves in every size, and that staff change them after contact and take them off correctly (19.21). Ask every member of staff about itching, cracks or eczema on her hands, and check the weekly record.",
+      "why": "<b>Why:</b> nail technicians are at particularly high risk of developing an allergy to acrylates, usually through small, repeated contact on the fingers. Gloves in the wrong size are gloves that do not get worn.",
+      "check": "Gloves are available, and no member of staff has signs that have not been dealt with."
+    },
+    {
+      "title": "Eyes, lamps and electrics",
+      "text": "Safety glasses at every station. Every curing lamp is on the list, matches the system and was checked this month (19.19). Cables intact, and no overloaded extension leads near acetone.",
+      "why": "<b>Why:</b> acrylic chips and acidic primer injure the eyes. A lamp that does not match leaves soft gel, which raises the risk of allergy.",
+      "check": "The lamp log is up to date, and there are glasses at every station."
+    },
+    {
+      "title": "Disinfection, single-use items and waste",
+      "text": "Check the disinfection and sterilisation logs (19.23), the stock of single-use items (19.25), the metal bin with a lid and the storage of acetone and liquid (19.26).",
+      "why": "<b>Why:</b> under the hygiene specification, a sterilisation log is required, and porous items are single-use. An open bin with soaked pads is a fire risk.",
+      "check": "The logs are complete, and nothing is missing from the single-use stock."
+    },
+    {
+      "title": "Posture and training",
+      "text": "Check adjustable chairs, working height and breaks. Check that every member of staff has been trained in the procedures in this chapter, and write down the date.",
+      "why": "<b>Why:</b> back, shoulder and wrist pain from bent, repetitive work is common in nail technicians. Recorded training shows that everyone knows the procedures.",
+      "check": "There is a training list with dates."
+    },
+    {
+      "title": "Action plan",
+      "text": "Every finding goes into a table: what the problem is, what the fix is, who is responsible, and by when. Put them in order of severity: immediate danger first, then whatever affects every station, and improvements last. Sign it and keep it with the date.",
+      "why": "<b>Why:</b> an assessment without a plan changes nothing. A date and a person responsible turn a finding into action.",
+      "check": "Every finding has a person responsible and a date."
+    }
+  ],
+  "after": {
+    "items": [
+      "For staff: report signs on the hands, in the eyes or in breathing straight away",
+      "For clients: a short explanation, on a sign or in conversation, about gloves, extraction and single-use items",
+      "For the salon owner: check the action plan every month until it is closed"
+    ],
+    "why": "<b>Why:</b> the assessment is a snapshot of one moment. What keeps the salon safe through the year is the follow-up."
+  },
+  "doctor": "A member of staff sees her GP or an occupational health service if she reports: itching, cracks or blisters that keep coming back on the fingertips (her GP can refer her to a dermatologist for [[allergy patch tests]]). A cough, wheezing or chest tightness on working days. Headaches or dizziness that keep coming back at work. Exposure to blood through a wound or in the eye (the same day).",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "A full assessment once a year, and at every change: a new system, acrylic, a station, a member of staff or premises."
+      ],
+      [
+        "Records you must keep",
+        "The assessment sheet, the list of products and safety data sheets, the action plan with dates, and the training list."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> in an inspection, a complaint or a claim, this document shows that you checked and put things right. Without a document, there is no way to show it."
+  },
+  "tip": "Do the assessment together with the newest member of staff in the salon. She still sees what the experienced staff no longer notice, and it is also the best training she can get.",
+  "glossary": [
+    [
+      "safety data sheet (SDS)",
+      "An information sheet the manufacturer provides for every hazardous product: what it contains, how to store it, what to do after a spill or contact with the skin or eyes, and what protection is needed."
+    ],
+    [
+      "EMA (ethyl methacrylate)",
+      "The usual liquid for acrylic work. It hardens by reacting with the powder, with no lamp."
+    ],
+    [
+      "MMA (methyl methacrylate)",
+      "A cheap liquid linked to damage and deformity of the nail and to skin inflammation. In California it is banned in salons, and in Ireland it is not recommended. A very strong smell and a hard result that barely dissolves in acetone are signs to suspect it."
+    ],
+    [
+      "HEMA",
+      "One of the most common monomers in gel. Most people who have developed an allergy to gel have been found to be sensitive to it."
+    ],
+    [
+      "allergy patch tests",
+      "A test done by a dermatologist: patches with different substances are stuck on the back for a few days, to find out exactly which substance causes the allergy."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury next to the nail more easily leaves a dark mark."
+    ]
+  ],
+  "sources": [
+    "Labour inspectorate of Hesse, Germany: findings from inspections of nail salons and the share of MMA in products",
+    "Health and Safety Authority (Ireland): safety at the nail station, dust, vapours, gloves and blood-borne viruses",
+    "French National Research and Safety Institute (INRS): ventilation, dust extraction and masks at the nail station",
+    "Spanish National Institute for Safety and Health at Work (INSST): chemicals in professional manicure and pedicure",
+    "French labour ministry guidance (DREETS Grand Est): reducing methacrylates, nitrile gloves and extraction",
+    "Italian safety guidance for the beauty sector (PuntoSicuro/INAIL): local extraction, gloves and single-use items",
+    "Survey of air quality in nail salons in Boston: ventilation, vapour and dust (PMC4008780)",
+    "Ministry of Health uniform specification for item 1.4a (Israel; non-medical body treatments, manicure and pedicure): hygiene, disinfection and sterilisation",
+    "Business Licensing Regulations (proper sanitary conditions for non-medical businesses treating the human body) (Israel, 1992)"
+  ],
+  "mistakes": [
+    [
+      "An assessment on paper without walking round the stations",
+      "Check every station by eye and with thin paper."
+    ],
+    [
+      "A list of products without safety data sheets",
+      "A sheet for every product, next to the stock."
+    ],
+    [
+      "Waiting until the end of the assessment to deal with MMA",
+      "Take it out of use that minute."
+    ],
+    [
+      "Findings with no person responsible and no date",
+      "An action table with a name and a deadline."
+    ],
+    [
+      "Not asking staff about their hands",
+      "A question and a check of the weekly record in every assessment."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Today I am going through all the stations and products. It is not a test. I want to know where it is hard for you to work to the procedure.\""
+    ],
+    [
+      "During",
+      "\"Do you have any itching or cracks on your fingers? It is part of the check, not to blame anyone.\""
+    ],
+    [
+      "After",
+      "\"Here is what we found and what we are fixing by the end of the month. If something does not work for you, tell me.\""
+    ]
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "reviewed": null
+}

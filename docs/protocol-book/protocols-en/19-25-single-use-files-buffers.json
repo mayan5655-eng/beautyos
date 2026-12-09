@@ -1,0 +1,257 @@
+{
+  "id": "19-25-single-use-files-buffers",
+  "chapter": 19,
+  "chapterTitle": "Gel, extensions, acrylic and removal",
+  "number": "19.25",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Single-use items: files, buffers and pumice",
+  "subtitle": "Anything porous that cannot be fully disinfected is used for one client only: it is thrown away at the end of the treatment or given to her to take home. A new item is opened in front of the client.",
+  "tags": [
+    "Depth: equipment procedure",
+    "Every treatment",
+    "All skin types",
+    "For every client"
+  ],
+  "purpose": "To stop fungi, warts, bacteria and blood-borne viruses passing from client to client through files, buffers and porous items.",
+  "glance": [
+    [
+      "Time",
+      "Every treatment"
+    ],
+    [
+      "Depth",
+      "Equipment procedure"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Fine"
+    ],
+    [
+      "Frequency",
+      "For every client"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "what": {
+    "text": "A board file, a sponge buffer, pumice, an orange stick and an e-file sanding band are porous items. Skin, dust and fluids get inside them, and disinfectant does not reach there. That is why the hygiene specification this book follows (1.16) treats them as single-use. A metal or glass file can be cleaned and disinfected, like any tool.",
+    "why": "<b>Why it works:</b> fungi and warts pass between clients through shared tools, and so do blood-borne viruses such as hepatitis B and C. A new item for every client is the only way to be sure the porous item is clean."
+  },
+  "suits": [
+    "Every manicure, pedicure, gel and acrylic service",
+    "Every salon, from one station upwards",
+    "A technician who works in the client's home"
+  ],
+  "contra": {
+    "items": [
+      "A porous item that has already touched another client: do not use it, even if it looks clean",
+      "An item that fell on the floor or was opened too early: into the bin",
+      "An item that had blood on it: into the bin at once, in a closed bag"
+    ],
+    "why": "<b>Why:</b> you cannot see what has got inside a file or a buffer. Looking clean says nothing about what is inside.",
+    "adapt": [
+      "A client with a suspected fungal infection, wart or infection: the items used on that finger go straight into the bin in a closed bag and are not given to her",
+      "A client who asks to take the items home: give them to her in a closed bag with her name on it, for her own use only",
+      "Pregnancy and breastfeeding: fine. No special product is involved"
+    ]
+  },
+  "adjust": {
+    "intro": "This table is about what the item met during the treatment, not about the skin. The rule is the same for every skin type on the [[Fitzpatrick scale]]. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "An item that touched blood, a wound, a suspected fungal infection, a wart or an infection.",
+      "m": "An item that touched the nail and intact skin.",
+      "r": "An item that touched only gel or acrylic."
+    },
+    "rows": [
+      [
+        "Board file, buffer, pumice, orange stick",
+        "Into the bin at once, in a closed bag",
+        "Into the bin or to the client",
+        "Into the bin or to the client"
+      ],
+      [
+        "E-file sanding band",
+        "Into the bin at once",
+        "Into the bin",
+        "Into the bin"
+      ],
+      [
+        "Metal or glass file",
+        "Cleaning and [[sterilisation]]",
+        "Cleaning and [[high-level disinfection]]",
+        "Cleaning and disinfection following the hygiene specification"
+      ],
+      [
+        "Giving it to the client",
+        "No",
+        "Yes, in a bag with her name",
+        "Yes, in a bag with her name"
+      ],
+      [
+        "Records",
+        "In the log, with the reason",
+        "Not needed",
+        "Not needed"
+      ]
+    ],
+    "why": "<b>Why:</b> under the hygiene specification this book follows, a tool that has touched diseased skin, a diseased nail or body fluids is sterilised or thrown away. A porous item cannot be sterilised, so it is thrown away. A client who takes home an item that touched a fungal infection reinfects herself."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Every morning",
+        "A stock of new items in a closed drawer marked \"new\". Small bags for items the client takes home."
+      ],
+      [
+        "Before every client",
+        "Open new items in front of the client."
+      ]
+    ],
+    "why": "<b>Why:</b> when the client sees the item is new, she does not need to ask. And when the stock is ready, there is no temptation to \"use it just once more\"."
+  },
+  "equipment": [
+    "Single-use files, buffers, pumice and orange sticks",
+    "Single-use sanding bands for the e-file",
+    "A closed drawer or box marked \"new\"",
+    "A container marked \"used\" for metal tools",
+    "Small bags with space for a name",
+    "A bin with a lid, and a sharps bin",
+    "[[nitrile gloves]]"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "For every client: she fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask about fungal infection, warts, diabetes or wounds, so you know in advance where items will be thrown away at once.",
+      "why": "<b>Why:</b> the forms tell you in advance where there is a fungal infection, a wart, diabetes or a wound, and which items will be thrown away at once.",
+      "check": "The forms are complete, and you know in advance which fingers get separate items."
+    },
+    {
+      "title": "Opening in front of the client",
+      "text": "Take a new file, buffer and orange stick out of the closed drawer, and open the wrapper or take them out of the bag in front of the client. Lay them on clean disposable paper.",
+      "why": "<b>Why:</b> under the hygiene specification, packaging is opened in front of the client. It also shows her that the procedure is real.",
+      "check": "The client saw the items come out of their packaging."
+    },
+    {
+      "title": "Separate use on a problem area",
+      "text": "If one finger has a suspected fungal infection or wart, use a separate file for that finger, and treat it last. That file does not go back to the other fingers.",
+      "why": "<b>Why:</b> one file for the whole hand carries fungus from finger to finger on the same client.",
+      "check": "The item for the problem finger stays to one side."
+    },
+    {
+      "title": "At the end of the treatment: sorting",
+      "text": "Items that touched blood, a suspected fungal infection, a wart or an infection: into a closed bag and the bin. Ordinary items: into the bin, or into a bag with the client's name if she wants them. Sanding band: into the bin. Metal tools: into the used container.",
+      "why": "<b>Why:</b> you sort straight away, while you know what happened on each finger. Mixing them up on the table leads to mistakes.",
+      "check": "There are no used items left on the table."
+    },
+    {
+      "title": "Giving items to the client",
+      "text": "If the client is taking the items, write her name on the bag, put them in and close it. Explain that they are for her use only, and that a worn-out file is thrown away.",
+      "why": "<b>Why:</b> items kept in the salon \"for the client\" get mixed up with others. At home they are hers alone.",
+      "check": "The bag is closed and has her name on it."
+    },
+    {
+      "title": "Non-porous tools",
+      "text": "A metal or glass file: clean it with a brush, soap and water, dry it with paper, and disinfect or sterilise it according to what it touched, as for bits (19.23).",
+      "why": "<b>Why:</b> a tool that can be fully cleaned can be used again, but only after the full process.",
+      "check": "The tool is in a closed, clean container."
+    }
+  ],
+  "after": {
+    "items": [
+      "For a client who took items home: keep them dry and separate, and do not lend them",
+      "Throw away a home file that is worn out or got wet",
+      "Contact you if redness, heat or pain appears next to a nail after the treatment"
+    ],
+    "why": "<b>Why:</b> a file kept damp in a bag is a good place for fungi."
+  },
+  "doctor": "Refer her to her GP if you see: a thick, yellow or crumbling nail, or peeling, itchy skin between the toes or fingers (suspected fungal infection). Warts that are spreading. A red, hot, swollen and painful nail fold (the same day, or NHS 111, NHS 24 in Scotland, if she cannot be seen that day). A wound that has not healed after a treatment.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "For every client, with no exceptions."
+      ],
+      [
+        "Records you must keep",
+        "Items thrown away at once because of blood, fungal infection or infection, with the date and the reason. A weekly stock count."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> a stock count shows whether the amount bought matches the number of clients. A big gap means someone is using items twice."
+  },
+  "tip": "Buy smaller files and buffers in larger quantities. A small single-use item costs less, and there is no feeling that it is \"a shame to throw away\" a big file that looks new.",
+  "glossary": [
+    [
+      "sterilisation",
+      "A process that kills all bacteria, viruses and spores, in an autoclave or a dry heat oven. Required for every tool that has penetrated the skin or had blood on it."
+    ],
+    [
+      "high-level disinfection",
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it. Clean the tool before you disinfect it."
+    ],
+    [
+      "nitrile gloves",
+      "Disposable gloves made of synthetic rubber. They stand up to nail products better than latex and do not cause latex allergy."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury next to the nail more easily leaves a dark mark."
+    ]
+  ],
+  "sources": [
+    "Ministry of Health uniform specification for item 1.4a (Israel; non-medical body treatments, manicure and pedicure): hygiene, disinfection and sterilisation",
+    "Business Licensing Regulations (proper sanitary conditions for non-medical businesses treating the human body) (Israel, 1992)",
+    "California Board of Barbering and Cosmetology: MMA ban and single-use items (for comparison, not Israeli law)",
+    "Health and Safety Authority (Ireland): safety at the nail station, dust, vapours, gloves and blood-borne viruses",
+    "Italian safety guidance for the beauty sector (PuntoSicuro/INAIL): local extraction, gloves and single-use items"
+  ],
+  "mistakes": [
+    [
+      "Using a file again because it looks clean",
+      "A porous item is for one client."
+    ],
+    [
+      "Opening the items before the client arrives",
+      "Open them in front of her."
+    ],
+    [
+      "Giving the client an item that touched a fungal infection",
+      "An item like that goes into the bin in a closed bag."
+    ],
+    [
+      "One file for the whole hand when one finger has a problem",
+      "A separate file for that finger, and treat it last."
+    ],
+    [
+      "Disinfecting a sanding band",
+      "A sanding band goes into the bin."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"The file and the buffer are new, I am opening them now.\""
+    ],
+    [
+      "During",
+      "\"I am using a separate file for this finger.\""
+    ],
+    [
+      "After",
+      "\"Would you like to take the file home? It is yours only, and I will write your name on it.\""
+    ]
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "reviewed": null
+}
