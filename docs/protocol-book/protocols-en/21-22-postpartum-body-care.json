@@ -1,0 +1,267 @@
+{
+  "id": "21-22-postpartum-body-care",
+  "chapter": 21,
+  "chapterTitle": "Body: exfoliation, wraps, back treatments and body acne",
+  "number": "21.22",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Postnatal body care",
+  "subtitle": "Gentle body care after the birth: massage, moisture and care for stretch marks. After a [[caesarean section]], do not touch the abdomen until the scar has healed and the client has had her postnatal check.",
+  "tags": [
+    "Depth: skin surface and muscles, light pressure",
+    "60 minutes",
+    "All skin types",
+    "Every 2–4 weeks"
+  ],
+  "what": {
+    "text": "A body treatment for a mum after the birth: massage for the back and shoulders, which are loaded from breastfeeding and carrying, moisture for skin that has changed, and care for stretch marks (21.19). The abdomen is treated only once it has healed, and gently.",
+    "why": "<b>Why it helps:</b> after the birth the body is tired, the shoulders are tight from breastfeeding and lifting, and the skin is dry and stretched. Gentle touch and an hour of rest help. In the first weeks the risk of a blood clot is still higher, and the tissues of the abdomen are still healing, so you take care with the calves and the abdomen."
+  },
+  "suits": [
+    "A mum after a vaginal birth, once she feels ready",
+    "After a caesarean section, with no work on the abdomen until it has healed",
+    "Tight shoulders and back from breastfeeding",
+    "New stretch marks",
+    "Breastfeeding: no essential oils and no products on the breasts"
+  ],
+  "contra": {
+    "items": [
+      "Bleeding that is getting heavier, a temperature, or a discharge that smells: do not treat. She contacts her midwife, health visitor or GP the same day. Heavy bleeding: call 999",
+      "A calf that is swollen, hot or painful: suspected [[DVT (deep vein thrombosis)]]. Do not touch it, and send her for an urgent GP appointment or to NHS 111 the same day. Breathlessness: call 999",
+      "A caesarean scar that is open, red, weeping or painful: do not touch the abdomen, and refer her to her midwife or GP",
+      "A severe headache or blurred vision in the days after the birth: do not treat. She contacts her midwife or GP straight away, or calls 999 if it is severe",
+      "A breast that is red, hot and painful, with a temperature: refer her to her midwife or GP the same day"
+    ],
+    "why": "<b>Why:</b> in the weeks after the birth, infection, a blood clot and high blood pressure can appear. Their signs look like ordinary tiredness, so you ask directly.",
+    "adapt": [
+      "Caesarean section: do not treat the abdomen until the scar is closed, dry and not painful, and the client has had her postnatal check",
+      "Breastfeeding: no essential oils, no products on the breasts, and lying on her front only if she is comfortable",
+      "A bulge along the middle of the abdomen when she sits up ([[diastasis recti]]): no deep massage on the abdomen, and recommend a physiotherapist",
+      "Stitches in the area between the vagina and the anus (the perineum): sitting and lying with a cushion, and ask about comfort"
+    ]
+  },
+  "adjust": {
+    "intro": "Here the adjustment depends on the time since the birth, the type of birth and breastfeeding. Decide by the {{form:pregnancy}}, the {{form:body}} and the consultation. When in doubt, the stricter column.",
+    "who": {
+      "s": "The first weeks after the birth, a caesarean section, varicose veins, extreme tiredness.",
+      "m": "After the postnatal check, a vaginal birth, everything has healed.",
+      "r": "A few months after the birth, fully healed, a client who has already had the treatment."
+    },
+    "rows": [
+      [
+        "Abdomen",
+        "None",
+        "Stroking and moisture, with no pressure",
+        "Stroking, moisture and a gentle massage"
+      ],
+      [
+        "Calves",
+        "Light stroking only",
+        "Light stroking",
+        "Medium pressure"
+      ],
+      [
+        "Back and shoulders",
+        "Light to medium",
+        "Medium",
+        "Medium"
+      ],
+      [
+        "Position",
+        "On her side or semi-reclined",
+        "As she is comfortable",
+        "As she is comfortable"
+      ],
+      [
+        "Oil",
+        "Fragrance-free carrier oil",
+        "Fragrance-free carrier oil while breastfeeding",
+        "As you choose, no essential oils while breastfeeding"
+      ],
+      [
+        "Stretch marks",
+        "Moisture only",
+        "Following 21.19",
+        "Following 21.19 or 21.20. While breastfeeding: only the stricter column, no acids and no retinoids"
+      ]
+    ],
+    "why": "<b>Why:</b> the tissues in the abdomen and pelvis heal more slowly than it looks from the outside, and the risk of a clot falls gradually. So you start with the back, and widen to the abdomen and calves as healing progresses."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When she books",
+        "Ask when the birth was, what kind, whether she has had her postnatal check, and whether she is breastfeeding."
+      ],
+      [
+        "On the day of the treatment",
+        "She can bring the baby if someone can watch them. Time to feed before the treatment."
+      ]
+    ],
+    "why": "<b>Why feed before:</b> full breasts hurt when lying down, and if crying disturbs her, the client will not relax."
+  },
+  "equipment": [
+    "Plenty of pillows, a cushion to sit on",
+    "A fragrance-free carrier oil",
+    "A moisturiser and a stretch mark product",
+    "A sheet, towels, breast pads for the client's use",
+    "A glass of water"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "body",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}}, the {{form:body}} and the {{form:pregnancy}}, and signs the {{form:treatment-consent}}. Ask about the type of birth, the postnatal check, bleeding, temperature, breastfeeding and pain.",
+      "why": "<b>Why:</b> complications after the birth look like tiredness. Only a direct question uncovers them.",
+      "check": "No signs from the list apply, and you know whether the abdomen is part of the treatment.",
+      "stop": "A temperature, bleeding that is getting heavier, or a sign from the list: do not treat, and refer."
+    },
+    {
+      "title": "Checking the calves and the scar",
+      "text": "Compare the two calves. After a caesarean, look at the scar without touching it: closed, dry, with no redness.",
+      "why": "<b>Why look:</b> a scar that looks closed on the outside can be red or tender. That is a sign to wait.",
+      "check": "The calves look alike, and the scar is quiet, or the abdomen is not being treated.",
+      "stop": "A swollen, painful calf: do not touch it, and send her for an urgent GP appointment or to NHS 111 the same day; breathlessness means 999. A red or weeping scar: do not touch the abdomen, and refer her to her midwife or GP."
+    },
+    {
+      "title": "Position",
+      "text": "On her side or semi-reclined, with pillows. Lying on her front only if she is comfortable, with a pillow under the chest.",
+      "why": "<b>Why:</b> full breasts and a tender abdomen make lying on her front uncomfortable in the first weeks.",
+      "check": "The client is comfortable.",
+      "stop": "Pain in the abdomen or breasts: change position."
+    },
+    {
+      "title": "Back, shoulders and neck",
+      "text": "Long strokes and kneading of the shoulders and neck. Most of the time is spent here.",
+      "why": "<b>Why:</b> breastfeeding and frequent lifting load the shoulders and upper back.",
+      "check": "The muscles soften.",
+      "stop": "Sharp pain or numbness: lighten the pressure."
+    },
+    {
+      "title": "Abdomen and stretch marks",
+      "text": "Only as in the table. Stroking with a moisturiser or a stretch mark product, with no pressure. After a caesarean, not on the scar.",
+      "why": "<b>Why no pressure:</b> the abdominal muscles and the tissues under them are still healing.",
+      "check": "The client is comfortable.",
+      "stop": "Pain, pulling at the scar, or a bulge in the middle of the abdomen: stop."
+    },
+    {
+      "title": "Legs and finish",
+      "text": "Light stroking on the calves, a foot massage. Getting up slowly, and water.",
+      "why": "<b>Why light stroking on the calves:</b> the risk of a clot stays higher in the weeks after the birth.",
+      "check": "The client is steady and feels well."
+    }
+  ],
+  "after": {
+    "items": [
+      "Drink water, especially while breastfeeding",
+      "Moisturiser on the abdomen and the marks once or twice a day",
+      "No essential oils on the breasts while breastfeeding",
+      "Calf pain, a temperature or bleeding that is getting heavier: she contacts her midwife, health visitor or GP the same day, or NHS 111 (NHS 24 in Scotland). Breathlessness or heavy bleeding: call 999"
+    ],
+    "why": "<b>Why:</b> the client is busy with the baby and forgets herself. A short reminder of the warning signs can matter."
+  },
+  "doctor": "Call 999 at once for: breathlessness, chest pain or heavy bleeding. A calf that is swollen, hot and painful: an urgent GP appointment or NHS 111 the same day. She contacts her midwife, health visitor or GP the same day for: a temperature, bleeding that is getting heavier, a discharge that smells, a scar that is red or weeping, a red, painful breast with a temperature, a severe headache or blurred vision. A bulge in the middle of the abdomen: to a physiotherapist. A client who tells you about deep sadness, anxiety or thoughts of harming herself: suggest gently that she contacts her GP or health visitor today, or NHS 111 (NHS 24 in Scotland) if it is urgent.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 2–4 weeks in the first months, depending on the time and energy she has."
+      ],
+      [
+        "Records you must keep",
+        "Date and type of birth, the postnatal check, breastfeeding, the state of the scar, the areas treated and the areas not treated."
+      ]
+    ],
+    "why": "<b>Why:</b> the decision on when to add the abdomen rests on these records."
+  },
+  "tip": "Offer flexible times and an appointment that can be moved on the morning of the day. A mum in the first months cancels a lot, and your flexibility is what will make her come back.",
+  "glossary": [
+    [
+      "caesarean section",
+      "A birth by an operation through a cut in the lower abdomen. The scar on the outside closes faster than the tissues underneath."
+    ],
+    [
+      "DVT (deep vein thrombosis)",
+      "A blood clot in a deep vein, usually in the leg. Signs: a swollen, painful, warm calf, usually in one leg. Massage can move it, so do not treat, and send her for an urgent GP appointment or to NHS 111 the same day. Breathlessness or chest pain: call 999."
+    ],
+    [
+      "diastasis recti",
+      "A gap between the two sides of the straight abdominal muscle that remains after pregnancy. It shows as a bulge along the middle of the abdomen when she sits up. A physiotherapist treats it."
+    ],
+    [
+      "stretch marks",
+      "Lines in the skin that form when it stretches fast: in pregnancy, at puberty, with weight gain or loss. At first red or purple, and over time white and sunken."
+    ]
+  ],
+  "purpose": "To give a mum after the birth rest and care for her body, taking care with the abdomen and calves until healing has progressed.",
+  "sources": [
+    "Case report on massage in pregnancy: a 5 times higher risk of a blood clot, lying on the side, no deep work on the calves (PMC13537309)",
+    "Review of stretch marks: red versus white, and what helps within cosmetic scope (PMC6615396)",
+    "List of contraindications to massage: blood clot, fever, heart and kidney failure, active cancer (accepted massage literature, not verified in a primary source)",
+    "This book's pregnancy and breastfeeding policy: what is allowed, what only after a conversation and what is postponed"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "60 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface and muscles, light pressure"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, no essential oils while breastfeeding"
+    ],
+    [
+      "Frequency",
+      "Every 2–4 weeks"
+    ],
+    [
+      "Level",
+      "Experienced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Massaging the abdomen after a caesarean because the scar looks closed",
+      "Only after the postnatal check, and when the scar is quiet."
+    ],
+    [
+      "Deep pressure on the calves in the first weeks",
+      "Light stroking only."
+    ],
+    [
+      "Essential oils on the breasts while breastfeeding",
+      "A fragrance-free carrier oil."
+    ],
+    [
+      "Not asking about temperature and bleeding",
+      "Ask directly at every visit."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"How was the birth, and how are you feeling? Have you had your postnatal check yet?\""
+    ],
+    [
+      "During",
+      "\"Today we will focus on your back and shoulders. We will leave the tummy for another time.\""
+    ],
+    [
+      "After",
+      "\"Drink plenty. If you have pain in your leg, a temperature or bleeding that gets heavier, call your midwife or GP straight away, and 999 if the bleeding is heavy.\""
+    ]
+  ]
+}

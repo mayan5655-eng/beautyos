@@ -1,0 +1,267 @@
+{
+  "id": "21-21-pregnancy-massage",
+  "chapter": 21,
+  "chapterTitle": "Body: exfoliation, wraps, back treatments and body acne",
+  "number": "21.21",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Pregnancy massage",
+  "subtitle": "A relaxing body massage in the second and third trimesters, in the [[side-lying position]], with no deep work on the calves and a clear list of when to stop. A high-risk pregnancy is not treated.",
+  "tags": [
+    "Depth: muscles, light to medium pressure",
+    "60 minutes",
+    "All skin types",
+    "Every 2–4 weeks"
+  ],
+  "what": {
+    "text": "A relaxing massage for the back, shoulders, thighs and feet, with the client lying on her side, supported by pillows. The abdomen is not massaged, only stroked if she wants. On the calves, only light stroking.",
+    "why": "<b>Why this way:</b> in pregnancy the risk of a blood clot in the legs is about 5 times higher, so you never press deeply on the calves. Lying on her side keeps pressure off the abdomen and the large blood vessels. In this position the back and shoulders, which carry a heavy load in pregnancy, are easy to reach and can release."
+  },
+  "suits": [
+    "Second and third trimesters, a healthy pregnancy",
+    "Back pain and tension in the shoulders",
+    "Tiredness and stress",
+    "Tired feet, with no sudden swelling"
+  ],
+  "contra": {
+    "items": [
+      "First trimester: postpone until the second trimester, and in the meantime offer a pregnancy-safe facial (13.13)",
+      "A high-risk pregnancy: [[pre-eclampsia]], a problem with the placenta, bleeding, early contractions in the past or now. Do not treat, and offer a pregnancy-safe facial (13.13)",
+      "A calf that is swollen, hot or painful, especially in one leg: suspected [[DVT (deep vein thrombosis)]]. Do not touch it, and send her for an urgent GP appointment or to NHS 111 the same day. Breathlessness: call 999",
+      "Bleeding, contractions, waters breaking or abdominal pain: do not treat. She contacts her midwife or maternity unit straight away, or calls 999 if it is severe",
+      "A severe headache, blurred vision or sudden swelling of the face and hands: do not treat. She contacts her midwife or maternity unit straight away, or calls 999 if it is severe",
+      "A temperature or an acute illness"
+    ],
+    "why": "<b>Why:</b> in a high-risk pregnancy every change needs to be under medical follow-up, and a massage is not worth the risk. Sudden swelling, a headache and blurred vision are signs of pre-eclampsia. A clot in the leg can move under pressure.",
+    "adapt": [
+      "Essential oils: no. A fragrance-free carrier oil only",
+      "Varicose veins: light stroking over them, with no pressure",
+      "Nausea or heartburn: head raised, and a shorter time",
+      "A client who is not comfortable on her side: seated with support, for the back and shoulders only"
+    ]
+  },
+  "adjust": {
+    "intro": "In pregnancy all three columns are careful. The difference between them is the stage of pregnancy and comfort, and the calves are the same in all of them. Decide by the {{form:pregnancy}} and the {{form:body}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "Third trimester, varicose veins, slight swelling in the legs, sensitive skin, a first massage in pregnancy.",
+      "m": "Second trimester, a healthy pregnancy, no varicose veins.",
+      "r": "Second trimester, a client who has already had a pregnancy massage with no problem. Here too, no deep pressure on the calves."
+    },
+    "rows": [
+      [
+        "Position",
+        "On her side only",
+        "On her side, and on her back semi-reclined for a short time",
+        "On her side, and on her back semi-reclined for a short time"
+      ],
+      [
+        "Length",
+        "45 minutes",
+        "60 minutes",
+        "60 minutes"
+      ],
+      [
+        "Back and shoulders",
+        "Light to medium",
+        "Medium",
+        "Medium"
+      ],
+      [
+        "Calves",
+        "Light stroking only",
+        "Light stroking only",
+        "Light stroking only"
+      ],
+      [
+        "Abdomen",
+        "None, or a resting hand",
+        "Light stroking if she wants",
+        "Light stroking if she wants"
+      ],
+      [
+        "Warmth of the room and the oil",
+        "Comfortable, no hot blanket",
+        "Comfortable",
+        "Comfortable"
+      ],
+      [
+        "Oil",
+        "Fragrance-free carrier oil",
+        "Fragrance-free carrier oil",
+        "Fragrance-free carrier oil"
+      ]
+    ],
+    "why": "<b>Why the calves are the same in every column:</b> the risk of a clot is there throughout pregnancy, even for a client who feels great. So there is no column where you press deeply on the calves."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When she books",
+        "Ask how many weeks she is, whether the pregnancy is healthy and being followed, and whether her doctor or midwife has told her to be careful about anything."
+      ],
+      [
+        "The room",
+        "Plenty of pillows: between the knees, under the bump, under the head. Water and a toilet close by."
+      ]
+    ],
+    "why": "<b>Why pillows:</b> without support the bump pulls on the back, and lying on her side is uncomfortable. Comfort is the basis of relaxation."
+  },
+  "equipment": [
+    "4–5 pillows, or a long pregnancy pillow",
+    "A carrier oil with no fragrance and no essential oils",
+    "A sheet and towels",
+    "A glass of water"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "body",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}}, the {{form:body}} and the {{form:pregnancy}}, and signs the {{form:treatment-consent}}. Ask about the week of pregnancy, bleeding, contractions, blood pressure, swelling and headaches.",
+      "why": "<b>Why every time:</b> the pregnancy changes from week to week. What was fine a month ago is not necessarily fine today.",
+      "check": "Second or third trimester, a healthy pregnancy, and nothing on the \"when not to treat\" list applies.",
+      "stop": "One of the signs on the list, or she is not sure: do not treat today."
+    },
+    {
+      "title": "Checking the calves",
+      "text": "Compare the two calves: size, warmth, pain. Ask about swelling in the face and hands.",
+      "why": "<b>Why:</b> a clot in the leg and pre-eclampsia often show first as swelling. It takes a minute.",
+      "check": "The calves look alike, with no warmth or pain.",
+      "stop": "One calf that is swollen, hot or painful: do not treat, and send her for an urgent GP appointment or to NHS 111 the same day. Sudden swelling of the face: she contacts her midwife or maternity unit straight away."
+    },
+    {
+      "title": "Position",
+      "text": "On her side, preferably the left, with a pillow between the knees, a pillow under the bump and a pillow under the head. Ask whether she is comfortable.",
+      "why": "<b>Why on her side:</b> lying on her back, the womb presses on large blood vessels, and some women feel dizzy and sick.",
+      "check": "The client is comfortable, her back is straight and the bump is supported.",
+      "stop": "Dizziness or nausea: change sides or sit her up."
+    },
+    {
+      "title": "Back and shoulders",
+      "text": "Long strokes along the back, kneading of the shoulders and lower back with the pressure from the table. Not on the spine.",
+      "why": "<b>Why most of the time is spent here:</b> the lower back and shoulders carry most of the load in pregnancy.",
+      "check": "The muscles soften and the client breathes deeply.",
+      "stop": "Sharp pain, tightening of the abdomen or contractions: stop."
+    },
+    {
+      "title": "Thighs, calves and feet",
+      "text": "Thigh: long upward strokes. Calf: light stroking only. Foot: a pleasant, gentle massage.",
+      "why": "<b>Why only stroking on the calf:</b> that is where most clots form in pregnancy, and deep pressure could move a clot nobody knew about.",
+      "check": "The client is relaxed.",
+      "stop": "Pain in the calf when touched: stop, and refer."
+    },
+    {
+      "title": "Second side, arms and finish",
+      "text": "The client turns onto her other side with your help, and you repeat the back and leg. Then the arms and shoulders. She gets up slowly, by rolling onto her side, and has a drink.",
+      "why": "<b>Why via her side:</b> sitting straight up from her back puts a load on the stretched abdominal muscles.",
+      "check": "The client is steady and feels well."
+    }
+  ],
+  "after": {
+    "items": [
+      "Drink water",
+      "Get up slowly, by rolling onto her side",
+      "No sauna, hot tub or hot bath",
+      "If sudden swelling, a severe headache, bleeding or contractions appear: she contacts her midwife or maternity unit straight away, or calls 999 if it is severe. Calf pain: an urgent GP appointment or NHS 111 the same day"
+    ],
+    "why": "<b>Why:</b> these signs are not linked to the massage, but the client needs to know them, and you can be the one who reminds her."
+  },
+  "doctor": "Stop and send her for medical help at once if any of these appear: a severe headache, blurred vision, sudden swelling of the face or hands. Bleeding, contractions, waters breaking or abdominal pain. She contacts her midwife or maternity unit straight away, or calls 999 if it is severe. A calf that is swollen, hot or painful: an urgent GP appointment or NHS 111 the same day. Breathlessness: call 999.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 2–4 weeks, from the second trimester until the birth, as long as the pregnancy is healthy."
+      ],
+      [
+        "Records you must keep",
+        "The week of pregnancy, her answers to the questions, the calf check, position, pressure and reaction."
+      ]
+    ],
+    "why": "<b>Why record the week:</b> every visit is a different stage of the pregnancy, and what suits week 20 does not always suit week 36."
+  },
+  "tip": "Keep a small list of the warning signs in the room, and give it to the client at the first visit. Most women have already heard them, but hearing them from you builds trust.",
+  "glossary": [
+    [
+      "side-lying position",
+      "A position with a pillow between the knees, a pillow under the bump and a pillow under the head. This keeps pressure off the abdomen and the large blood vessels."
+    ],
+    [
+      "DVT (deep vein thrombosis)",
+      "A blood clot in a deep vein, usually in the leg. Signs: a swollen, painful, warm calf, usually in one leg. Massage can move it, so do not treat, and send her for an urgent GP appointment or to NHS 111 the same day. Breathlessness or chest pain: call 999."
+    ],
+    [
+      "pre-eclampsia",
+      "A condition in pregnancy with high blood pressure. Warning signs: a severe headache, blurred vision, sudden swelling of the face and hands. She contacts her midwife or maternity unit straight away, or calls 999 if it is severe."
+    ]
+  ],
+  "purpose": "To ease the load on the back and shoulders and to relax in pregnancy, in a safe position and with no deep pressure on the calves.",
+  "sources": [
+    "Case report on massage in pregnancy: a 5 times higher risk of a blood clot, lying on the side, no deep work on the calves (PMC13537309)",
+    "List of contraindications to massage: blood clot, fever, heart and kidney failure, active cancer (accepted massage literature, not verified in a primary source)",
+    "This book's pregnancy and breastfeeding policy: what is allowed, what only after a conversation and what is postponed"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "60 minutes"
+    ],
+    [
+      "Depth",
+      "Muscles, light to medium pressure"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, second and third trimesters"
+    ],
+    [
+      "Frequency",
+      "Every 2–4 weeks"
+    ],
+    [
+      "Level",
+      "Experienced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Massaging the calves deeply because she complains they feel heavy",
+      "Light stroking only, and a check that there is no swelling on one side."
+    ],
+    [
+      "Lying on her back for a long time",
+      "On her side, and on her back only semi-reclined for a short time."
+    ],
+    [
+      "\"Relaxing\" essential oils",
+      "A fragrance-free carrier oil."
+    ],
+    [
+      "Not asking at every visit",
+      "Things change. Ask every time."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"How many weeks are you? Is everything fine at your check-ups? I will just check your legs before we start.\""
+    ],
+    [
+      "During",
+      "\"Are you comfortable with the pillows? If anything pulls or presses, we will move it.\""
+    ],
+    [
+      "After",
+      "\"Get up slowly, by rolling onto your side. If you get sudden swelling or a severe headache, contact your midwife straight away. Pain in your leg: call NHS 111 the same day.\""
+    ]
+  ]
+}

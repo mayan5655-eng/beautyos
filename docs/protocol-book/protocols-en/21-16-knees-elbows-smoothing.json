@@ -1,0 +1,275 @@
+{
+  "id": "21-16-knees-elbows-smoothing",
+  "chapter": 21,
+  "chapterTitle": "Body: exfoliation, wraps, back treatments and body acne",
+  "number": "21.16",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Smoothing knees and elbows",
+  "subtitle": "A treatment for rough, dark knees and elbows: [[lactic acid]] and [[urea]] in the salon, and moisture at home. It softens and brightens a little, without scrubbing.",
+  "tags": [
+    "Depth: the top layer of the skin",
+    "30 minutes",
+    "All, darker skin in the stricter column",
+    "Every 3–4 weeks"
+  ],
+  "what": {
+    "text": "On the knees and elbows the skin is thick and dry and rubs every day, so it becomes rough and sometimes darker. You soften the thickened layer with lactic acid and urea, and bring back moisture. The darkening comes from friction, so it improves slowly, as the friction and dryness go down.",
+    "why": "<b>Why it works:</b> urea softens thickened skin and draws water into it, and lactic acid releases dead cells and adds moisture. Hard scrubbing, which looks like the answer, is itself friction. On darker skin it deepens the [[friction darkening]]."
+  },
+  "suits": [
+    "Knees and elbows that are dry, rough or slightly cracked",
+    "Slight darkening from friction",
+    "Preparation for an event in a short dress or short sleeves",
+    "Fitzpatrick I–VI"
+  ],
+  "contra": {
+    "items": [
+      "Cracks that bleed, wounds or an infection on the area",
+      "Raised red patches with silvery scales: suspected [[psoriasis]]. Refer her to her GP",
+      "[[eczema]] in a flare",
+      "[[isotretinoin (e.g. Roaccutane)]] tablets (tablets for acne) now or in the last six months",
+      "Shaving or waxing on the knees in the last 48 hours"
+    ],
+    "why": "<b>Why:</b> the knees and elbows are the most common place for psoriasis, which at first glance looks like dry skin. An acid on it irritates it and makes it worse. On an open crack or freshly shaved skin, it burns.",
+    "adapt": [
+      "Pregnancy and breastfeeding: only after a conversation. No acid: urea cream and moisture, and a gentle sugar scrub (21.2)",
+      "Darker skin: lactic acid at the low end, or urea on its own, and explain that the brightening is slow",
+      "Diabetes: check carefully that there is no wound or crack, and do not scrub at all"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide by the [[Fitzpatrick scale]] and the {{form:peel}}. The products as the manufacturer says. When in doubt, the stricter column.",
+    "who": {
+      "s": "Darker skin with darkening, sensitive skin, pregnancy, a first treatment.",
+      "m": "Fitzpatrick II–III, dry, rough skin.",
+      "r": "Very thick skin that has already had the treatment with no reaction."
+    },
+    "rows": [
+      [
+        "Product",
+        "Urea, or lactic acid at the low end. In pregnancy and breastfeeding: urea only, no acid",
+        "Lactic acid and urea, as the manufacturer says",
+        "Lactic acid and urea, as the manufacturer says"
+      ],
+      [
+        "Patch test",
+        "24–48 hours before",
+        "At the first treatment",
+        "When you change product"
+      ],
+      [
+        "Covering after application",
+        "None",
+        "As the manufacturer says, only over urea",
+        "As the manufacturer says, only over urea. Never warm over an acid"
+      ],
+      [
+        "Endpoint",
+        "Slight tingling",
+        "Light pink",
+        "Even pink"
+      ],
+      [
+        "At home",
+        "A gentle urea cream",
+        "A urea or lactic acid cream",
+        "A urea or lactic acid cream, twice a day"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "3–4 weeks",
+        "3 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> on darker skin the aim is to reduce friction and irritation, not to force a layer off. So the stricter column is built on urea and moisture, and the result comes slowly."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When she books",
+        "Ask about psoriasis, eczema and diabetes. No shaving or waxing on the knees for two days before."
+      ],
+      [
+        "Before you start",
+        "Look at the knees and elbows in good light. A photo with consent."
+      ]
+    ],
+    "why": "<b>Why:</b> psoriasis on the knees and elbows is common, and you must recognise it before any acid."
+  },
+  "equipment": [
+    "A professional lactic acid body peel and a professional urea body product",
+    "A brush, a bowl, a timer",
+    "Damp towels and a warm towel",
+    "A rich cream and sunscreen"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "body",
+    "peel",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}}, the {{form:body}} and the {{form:peel}}, and signs the {{form:treatment-consent}}. Ask about psoriasis, eczema, diabetes and medicines.",
+      "why": "<b>Why every time:</b> medicines, blood pressure, pregnancy and the state of the skin change from one visit to the next. The answers here decide whether you treat and in which column.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the \"when not to treat\" list applies, or the client is not sure and does not want to answer: do not treat today."
+    },
+    {
+      "title": "Looking",
+      "text": "Look at the knees and elbows: dryness, cracks, darkening, raised red patches with silvery scales.",
+      "why": "<b>Why:</b> silvery scales on a raised red patch are a sign of psoriasis, not of dry skin.",
+      "check": "Dry, rough skin, with no open cracks and no raised patches.",
+      "stop": "A crack that bleeds, an infection or suspected psoriasis: do not treat, and refer."
+    },
+    {
+      "title": "Cleansing",
+      "text": "Cleanse and dry. Do not scrub.",
+      "why": "<b>Why no scrubbing:</b> scrubbing is friction, and friction is part of the problem.",
+      "check": "The skin is clean and dry."
+    },
+    {
+      "title": "Application and timer",
+      "text": "An even layer as in the table. In the standard and less strict columns, cover (wrap in film or a towel) as the manufacturer says, and only over urea.",
+      "why": "<b>Why cover:</b> on thick skin, a short covering softens it and helps the product work. Over an acid you never cover or warm, because that deepens how far it goes in.",
+      "check": "The layer is even, and the timer is running.",
+      "stop": "Strong stinging: remove it at once."
+    },
+    {
+      "title": "Removal and moisture",
+      "text": "Remove or neutralise as the manufacturer instructs, and apply a rich cream.",
+      "why": "<b>Why:</b> after the acid the skin needs moisture so that it does not dry out and crack.",
+      "check": "The skin is soft and calm."
+    },
+    {
+      "title": "Home plan",
+      "text": "The cream from the table, and above all: less friction. A cushion under the knees when kneeling, no leaning on the elbows, and sun protection in summer.",
+      "why": "<b>Why friction:</b> as long as the friction goes on, the skin will keep thickening and darkening.",
+      "check": "The client knows what to apply and what to change."
+    }
+  ],
+  "after": {
+    "items": [
+      "The cream from the plan every day",
+      "No scrubbing with a loofah or a pumice stone",
+      "Less friction: a cushion for the knees, no leaning on the elbows",
+      "Sun protection on bare knees"
+    ],
+    "why": "<b>Why:</b> the brightening is slow, and it depends on how much friction and sun remain."
+  },
+  "doctor": "Refer her to her GP for: raised red patches with silvery scales (suspected psoriasis). Cracks that bleed or do not close. Velvety darkening that also appears on the back of the neck or in the underarms.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "3–4 treatments every 3–4 weeks, then as needed. Home care every day."
+      ],
+      [
+        "Records you must keep",
+        "A photo in the same lighting, product, time and reaction."
+      ]
+    ],
+    "why": "<b>Why:</b> the brightening is slow, and without photos you do not see it."
+  },
+  "tip": "UK prerequisites: England plans to bring the lactic acid step of this treatment into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. In Scotland, superficial peels, microneedling under 1.5 mm, radiofrequency and light treatments need a licence from 6 September 2027, and clients must be 18 or over. Wales and Northern Ireland have their own rules. Check the current position where you work before you offer it. Ask how the client sits at work and how she cleans the house. For a client who leans on her elbows all day, a cushion under the elbow will help more than another treatment.",
+  "glossary": [
+    [
+      "AHA (alpha hydroxy acids)",
+      "A group of acids that loosen the bond between dead skin cells in the top layer. Lactic and mandelic acid belong to this group."
+    ],
+    [
+      "lactic acid",
+      "A gentle AHA. It loosens the bond between dead skin cells and adds moisture to the skin."
+    ],
+    [
+      "urea",
+      "A substance found naturally in the skin. It draws water into the skin, and at a higher strength it softens hard, thickened skin."
+    ],
+    [
+      "friction darkening",
+      "Darkening of the skin on areas that rub, such as the knees, elbows and underarms. The skin responds to the repeated friction by making pigment."
+    ],
+    [
+      "psoriasis",
+      "A chronic skin disease with red, raised patches covered in silvery scales. In a flare, do not treat the area."
+    ],
+    [
+      "eczema",
+      "A chronic inflammation of the skin with dryness, redness and itching. In a flare the skin is damaged, and you do not treat it."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "Prescription tablets for severe acne. The skin becomes thin, dry and easily injured, so during treatment and for six months after it, no peels, no extractions and no waxing."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and rarely burns."
+    ]
+  ],
+  "purpose": "To soften and smooth rough knees and elbows, and to brighten them a little without friction.",
+  "sources": [
+    "Background research for the peels chapter: notes by body area (back, underarms, knees and elbows, scalp)",
+    "Review of urea: moisture for dry skin and softening thickened skin (PMC8611129)",
+    "Cosmetic limits for acids in professional and ready-made products (EU regulations and FDA, background research for the peels chapter)",
+    "This book's pregnancy and breastfeeding policy: what is allowed, what only after a conversation and what is postponed"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "30 minutes"
+    ],
+    [
+      "Depth",
+      "The top layer of the skin"
+    ],
+    [
+      "Skin types",
+      "All, darker skin in the stricter column"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, no acid"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Scrubbing the knees hard",
+      "Acid and urea, with no scrubbing."
+    ],
+    [
+      "Treating psoriasis as if it were dryness",
+      "Silvery scales on a raised patch: refer."
+    ],
+    [
+      "Promising fast brightening",
+      "The brightening is slow and depends on friction."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"The skin here is thick and rubs every day. We will soften it gently, with no scrubbing.\""
+    ],
+    [
+      "During",
+      "\"A slight tingle is fine. Burning is not.\""
+    ],
+    [
+      "After",
+      "\"Cream every day, and use a cushion when you kneel. If the colour improves, it happens slowly.\""
+    ]
+  ]
+}
