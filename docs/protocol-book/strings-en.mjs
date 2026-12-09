@@ -124,6 +124,7 @@ table.adj td{hyphens:manual;overflow-wrap:break-word}
 .flink.nf{cursor:default;white-space:normal}
 table.adj .flink.nf{display:inline;padding:0 4px;font-size:inherit;font-weight:600;hyphens:manual;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .card>p+p{margin-top:8px}
+.fl b{display:block}.form h2::first-letter,.fl b::first-letter{text-transform:uppercase}
 `;
 
 // Soft hyphens for the long words in the narrow adjustment-table cells. Browsers without an English hyphenation

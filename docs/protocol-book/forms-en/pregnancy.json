@@ -1,0 +1,55 @@
+{
+  "id": "pregnancy",
+  "order": 13,
+  "lang": "en-GB",
+  "title": "pregnancy and breastfeeding supplement",
+  "who": "Client",
+  "when": "When the client is pregnant, trying to get pregnant or breastfeeding",
+  "intro": "In pregnancy and while breastfeeding the skin is more sensitive, and some ingredients must not be used. This supplement helps choose a safe treatment.",
+  "questions": [
+    {
+      "section": "Pregnancy and breastfeeding"
+    },
+    {
+      "q": "Status",
+      "type": "choice",
+      "options": [
+        "Trying to get pregnant",
+        "Pregnant",
+        "Breastfeeding"
+      ]
+    },
+    {
+      "q": "Week of pregnancy (if relevant)",
+      "type": "text",
+      "optional": true
+    },
+    {
+      "q": "Are there any complications in your pregnancy (blood pressure, gestational diabetes, bleeding)?",
+      "type": "yesno",
+      "ifYes": "Do not treat during a pregnancy with complications. She is welcome back after the birth."
+    },
+    {
+      "q": "Has your doctor or midwife restricted any treatments or ingredients?",
+      "type": "yesno",
+      "ifYes": "Follow the restriction."
+    },
+    {
+      "q": "I understand that during pregnancy and breastfeeding only a gentle classic facial is offered: no acid peels, no devices, no needles or plasma, and no lash lift, lamination or tinting.",
+      "type": "choice",
+      "options": [
+        "I confirm"
+      ]
+    },
+    {
+      "section": "Declaration and signature"
+    },
+    {
+      "q": "I confirm that all the information I have given is true and complete, and that I will tell the therapist if anything changes before my next treatment.",
+      "type": "choice",
+      "options": [
+        "I confirm"
+      ]
+    }
+  ]
+}

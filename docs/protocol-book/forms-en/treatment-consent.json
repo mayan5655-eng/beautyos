@@ -1,0 +1,68 @@
+{
+  "id": "treatment-consent",
+  "order": 3,
+  "lang": "en-GB",
+  "title": "treatment consent form",
+  "who": "Client",
+  "when": "Before every new treatment, and before every needle, plasma or peel treatment",
+  "intro": "Before we start, the therapist explains what will happen, what to expect and what the risks are. Here you confirm that you have understood.",
+  "questions": [
+    {
+      "q": "The treatment",
+      "type": "text"
+    },
+    {
+      "q": "It has been explained to me what the treatment involves and what it aims to do.",
+      "type": "choice",
+      "options": [
+        "I agree"
+      ]
+    },
+    {
+      "q": "It has been explained to me what to expect after the treatment (redness, peeling and so on) and what the risks are.",
+      "type": "choice",
+      "options": [
+        "I agree"
+      ]
+    },
+    {
+      "q": "I have been given aftercare instructions and I agree to follow them.",
+      "type": "choice",
+      "options": [
+        "I agree"
+      ]
+    },
+    {
+      "q": "I understand that results vary from person to person and that no result is guaranteed.",
+      "type": "choice",
+      "options": [
+        "I agree"
+      ]
+    },
+    {
+      "q": "I understand that I can stop the treatment at any moment.",
+      "type": "choice",
+      "options": [
+        "I agree"
+      ]
+    },
+    {
+      "q": "I agree to receive service messages and appointment reminders about my treatments (including by WhatsApp or SMS). I understand that I can ask the salon at any time to stop sending them, simply by getting in touch. My contact details are used only for this and are not passed to anyone for marketing.",
+      "type": "choice",
+      "options": [
+        "I agree",
+        "I do not agree"
+      ]
+    },
+    {
+      "section": "Declaration and signature"
+    },
+    {
+      "q": "I confirm that all the information I have given is true and complete, and that I will tell the therapist if anything changes before my next treatment.",
+      "type": "choice",
+      "options": [
+        "I agree"
+      ]
+    }
+  ]
+}

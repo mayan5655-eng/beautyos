@@ -1,0 +1,51 @@
+{
+  "id": "minor-consent",
+  "order": 14,
+  "lang": "en-GB",
+  "title": "parental consent form",
+  "who": "Parent or guardian",
+  "when": "For every client under 18",
+  "intro": "Treating a client under 18 needs the written consent of a parent or guardian. If she is under 16, the parent or guardian also signs in person and stays with her for the whole treatment. Some treatments are for clients aged 18 or over only, so check the current rules where you work.",
+  "questions": [
+    {
+      "section": "Details"
+    },
+    {
+      "q": "Young person's name",
+      "type": "text"
+    },
+    {
+      "q": "Age",
+      "type": "text"
+    },
+    {
+      "q": "Parent's or guardian's name",
+      "type": "text"
+    },
+    {
+      "q": "Phone",
+      "type": "text"
+    },
+    {
+      "section": "Consent"
+    },
+    {
+      "q": "The treatment I agree to",
+      "type": "text"
+    },
+    {
+      "q": "The treatment, its risks and the aftercare have been explained to me.",
+      "type": "choice",
+      "options": [
+        "I confirm"
+      ]
+    },
+    {
+      "q": "I agree to the treatment described. If she is under 16, I will be present for the whole treatment.",
+      "type": "choice",
+      "options": [
+        "I confirm"
+      ]
+    }
+  ]
+}

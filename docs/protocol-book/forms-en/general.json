@@ -1,0 +1,148 @@
+{
+  "id": "general",
+  "order": 1,
+  "lang": "en-GB",
+  "title": "consultation form",
+  "who": "Client",
+  "when": "Before the first treatment, then updated once a year or whenever something changes",
+  "intro": "A few questions about your health, so that your treatment is safe and right for you. Under UK data protection law (UK GDPR) health information is special category data, so I keep your answers only with your explicit written consent, which you give by ticking and signing at the end of this form. I keep them to decide which treatments are safe for you and to keep a record of your care, and for no other purpose. They are stored securely and kept confidential, for a retention period that the business sets and reviews, and then deleted. You can ask at any time to see your information or to have it corrected.",
+  "questions": [
+    {
+      "section": "Your details"
+    },
+    {
+      "q": "Full name",
+      "type": "text"
+    },
+    {
+      "q": "Phone",
+      "type": "text"
+    },
+    {
+      "q": "Age range",
+      "type": "choice",
+      "options": [
+        "Under 18",
+        "18 to 29",
+        "30 to 44",
+        "45 to 59",
+        "60 or over"
+      ]
+    },
+    {
+      "section": "Your health"
+    },
+    {
+      "q": "Are you pregnant, trying to get pregnant, or breastfeeding?",
+      "type": "yesno",
+      "ifYes": "Go to the pregnancy and breastfeeding supplement. A gentle classic facial only. Everything else waits until after pregnancy and breastfeeding."
+    },
+    {
+      "q": "Do you have a long-term health condition?",
+      "type": "multi",
+      "options": [
+        "Diabetes",
+        "Heart condition or blood pressure",
+        "Epilepsy",
+        "Autoimmune condition",
+        "Thyroid condition",
+        "Cancer (now or in the past)",
+        "Other",
+        "None"
+      ],
+      "other": "Other",
+      "none": "None",
+      "flag": true,
+      "ifYes": "Check the protocol to see whether it is a contraindication. If in any doubt, choose a gentler treatment or do not treat."
+    },
+    {
+      "q": "What medicines do you take regularly?",
+      "type": "text",
+      "placeholder": "If none, write none",
+      "flag": true,
+      "ifYes": "Look especially for blood thinners, isotretinoin (e.g. Roaccutane), antibiotics, steroids and medicines that make the skin sensitive to the sun."
+    },
+    {
+      "q": "Have you taken isotretinoin (e.g. Roaccutane) in the last six months?",
+      "type": "yesno",
+      "ifYes": "No peels, abrasive devices, needles or facial waxing until six months after she stops the medicine. Soothing and hydrating treatments only."
+    },
+    {
+      "q": "Do you take blood thinners or aspirin regularly?",
+      "type": "yesno",
+      "ifYes": "Risk of bruising. No needles and no plasma. Work gently in all other treatments."
+    },
+    {
+      "q": "Do you have any allergies? To what?",
+      "type": "text",
+      "placeholder": "Medicines, food, cosmetics, latex, metals. If none, write none",
+      "flag": true,
+      "ifYes": "Note it in her file, and check the ingredient list of every product."
+    },
+    {
+      "q": "Do you have a pacemaker, a defibrillator or a metal implant anywhere in your body?",
+      "type": "yesno",
+      "ifYes": "No electrical current treatments, no RF and no electrical devices."
+    },
+    {
+      "q": "Do you get recurring cold sores (herpes)?",
+      "type": "yesno",
+      "ifYes": "When was the last outbreak? You can treat when there is no active sore. Before peels, needles or plasma around the mouth, suggest the client asks her GP about preventive treatment."
+    },
+    {
+      "q": "Do you tend to get raised scars (keloids)?",
+      "type": "yesno",
+      "ifYes": "No needles, no plasma and no strong peels."
+    },
+    {
+      "q": "Do you have a skin condition?",
+      "type": "multi",
+      "options": [
+        "Acne",
+        "Rosacea",
+        "Eczema",
+        "Psoriasis",
+        "Vitiligo",
+        "Other",
+        "None"
+      ],
+      "other": "Other",
+      "none": "None",
+      "flag": true,
+      "ifYes": "Do not treat an active area. Rosacea and eczema: sensitive skin protocols only."
+    },
+    {
+      "q": "Treatments you have had on the area in the last month",
+      "type": "multi",
+      "options": [
+        "Botox",
+        "Fillers",
+        "Laser",
+        "Peel",
+        "Surgery",
+        "Waxing",
+        "Other",
+        "None"
+      ],
+      "other": "Other",
+      "none": "None",
+      "flag": true,
+      "ifYes": "Check the protocol for how long to wait."
+    },
+    {
+      "q": "Is there anything else about your health that I should know?",
+      "type": "longtext",
+      "optional": true
+    },
+    {
+      "section": "Declaration and signature"
+    },
+    {
+      "q": "I confirm that all the information I have given is true and complete, and that I will tell the therapist if anything changes before my next treatment. I give my explicit consent for my health information to be kept and used as described at the start of this form.",
+      "type": "choice",
+      "options": [
+        "I agree"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "photo-consent",
+  "order": 15,
+  "lang": "en-GB",
+  "title": "photo consent",
+  "who": "Client",
+  "when": "Before taking before and after photos or photos of the work",
+  "questions": [
+    {
+      "q": "Client file: I consent to before and after photos being taken to record my treatment and its progress. They are kept only in my client file.",
+      "type": "choice",
+      "options": [
+        "I agree",
+        "I do not agree"
+      ]
+    },
+    {
+      "q": "Marketing: I consent to photos being used on the business's website and social media, without details that identify me. This is a separate choice: saying no does not affect my treatment.",
+      "type": "choice",
+      "options": [
+        "I agree",
+        "I do not agree"
+      ]
+    },
+    {
+      "q": "I understand that photos showing my skin or treatment can count as health information under UK data protection law (UK GDPR). They are stored securely, kept for a retention period that the business sets and reviews, and then deleted. I can ask at any time to see them, to have my details corrected, to have a photo removed, or to withdraw either consent.",
+      "type": "choice",
+      "options": [
+        "I agree"
+      ]
+    }
+  ]
+}
