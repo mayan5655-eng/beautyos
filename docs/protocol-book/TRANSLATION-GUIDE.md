@@ -58,3 +58,9 @@ Read UK-EDITION.md and STYLE.md first. The pilot files in `protocols-en/` (03-01
 ## Validation (run before reporting)
 python3 -I: each output parses; shape equals source (ignoring the added "lang"); no U+0590-U+05FF; same count of `<b>`,
 `{{form:` and `[[` per string as the source; every `[[term]]` has a glossary label equal to it; no "!" or "...".
+
+## Sources (decided 9 Dec 2026, after the first batches)
+Israeli sources in `sources` lists stay, translated literally and marked "(Israel)", e.g. "Ministry of Health uniform
+specification for beauty businesses (Israel, 2021)". Do not genericise them: that hides where a fact came from. In body
+text, never present an Israeli rule as a UK requirement; say "the hygiene specification this book follows (1.16)" or
+neutral professional wording. The UK reviewer decides later whether to add UK sources.

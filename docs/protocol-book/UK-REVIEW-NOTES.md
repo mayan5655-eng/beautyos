@@ -37,3 +37,10 @@ All 12 are tagged `ok` in uk_scope.json, so they are translated only. No "UK pre
 - Spelling choices: "lymphoedema" (UK), "décolletage" (the Hebrew uses the French "décolleté"; the file id keeps "decollete"), "gommage" and "effleurage" (trade terms, defined in the glossary).
 - New glossary labels added here: alginate, occlusive, clay, T-zone, zoned mask, hydrogel, bio-cellulose, humectant, hyaluronic acid, essential oils, carrier oil, effleurage, ampoule, grounding, base of the skull, warm neck roll, lymphoedema, gommage. Please check them for consistency with later chapters.
 - Glance and tags: the Hebrew "בתוך טיפול" is rendered "Within a treatment", and "לפי הצורך" is rendered "As needed" (3.16).
+
+## 2.13, 2.14, 3.2 to 3.11
+- 3.10 opening milia with a lancet: skin penetration, may need local-authority registration or fall under licensing; uk_scope says ok.
+- 2.14 photos of minors: UK consent and data-protection rules not added.
+- 3.3: added a UK note (acid module would count as a superficial peel, 18+ proposed).
+- Sources in 02-14, 03-07, 03-09 to 03-11 were genericised before the "(Israel)" rule was set: align them with TRANSLATION-GUIDE.md "Sources" in the review pass.
+- Unverified claims kept from source: warm compress instead of steam (3.7), never leave client alone with a steamer (3.6). Italian Decree 206/2015 (3.6).
