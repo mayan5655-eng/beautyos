@@ -1,0 +1,290 @@
+{
+  "id": "18-05-express-manicure",
+  "chapter": 18,
+  "chapterTitle": "Manicure",
+  "number": "18.5",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Twenty-minute express manicure",
+  "subtitle": "A client on her lunch break: shaping, tidying the skin by pushing only, and polish. No soak, no nippers and no e-file, because in twenty minutes there is no time for gentle work on the fold.",
+  "tags": [
+    "Depth: nail plate only",
+    "20 minutes",
+    "All skin types",
+    "As needed"
+  ],
+  "what": {
+    "text": "A short version of the manicure: remove polish, shorten and shape, push the skin back with an orange stick and a little softener, and apply polish. Work on the [[cuticle]] beyond pushing is kept for a full manicure.",
+    "why": "<b>Why it works:</b> most of the tidy look comes from an even shape and clean polish. When you are in a hurry, nippers and a sharp pusher are the source of cuts, so in an express manicure you leave them out."
+  },
+  "suits": [
+    "A client with healthy nails who wants a tidy look quickly",
+    "A regular client between two full manicures",
+    "All skin tones",
+    "A client who is pregnant or breastfeeding"
+  ],
+  "contra": {
+    "items": [
+      "Inflammation of the nail fold (red, hot, swollen, painful, perhaps pus): do not treat the finger, and refer her to her GP the same day (see 18.21)",
+      "A cut, open wound or bleeding crack on the fingers: do not work on the area until it has closed",
+      "A thick, yellow or grey, crumbling nail: no coating, separate tools, and refer her (see 18.19)",
+      "A wart on the finger or next to the nail: work around it and refer her (see 18.24)",
+      "Small, painful blisters on the fingertip: do not touch, and refer her to her GP",
+      "A new dark band in the nail, or a mark on the skin of the hand that has changed in shape, colour or size: do not treat over it, and refer her to her GP",
+      "Dry, cracked, ragged skin around the nail: this is not right for an express manicure. Offer a full manicure (18.1) or an oil treatment (18.11)"
+    ],
+    "why": "<b>Why:</b> the cuticle and the nail fold are the seal that stops water and bacteria reaching the root of the nail. When the seal is injured or infected, manicure tools carry bacteria, fungi and warts from finger to finger and from client to client.",
+    "adapt": [
+      "Diabetes, weak sensation in the fingers or poor circulation: no nippers and no hot water, work in the stricter column",
+      "Blood-thinning medicines: the skin bleeds easily. No cutting, only a soft push with an orange stick",
+      "Pregnancy and breastfeeding: fine. Good ventilation, and polish and remover without a strong smell if she has nausea"
+    ]
+  },
+  "adjust": {
+    "intro": "A manicure looks simple, but the nail fold is easily injured. Before anything else, decide which group the client belongs to by the [[Fitzpatrick scale]], the form and what you see when you check her hands. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Thin skin or skin that injures easily (older age, blood-thinning medicines), diabetes or weak sensation in the fingers, eczema or psoriasis on the hands, darker skin (Fitzpatrick IV–VI), pregnancy and breastfeeding.",
+      "m": "Healthy hands, fair to medium skin (Fitzpatrick II–III), no known sensitivity.",
+      "r": "Thick, dry skin around the nail and strong nails, in a regular client who has had manicures with no reaction."
+    },
+    "rows": [
+      [
+        "Soak",
+        "None",
+        "None",
+        "None"
+      ],
+      [
+        "Work on the cuticle",
+        "A soft push with an orange stick",
+        "A push with an orange stick and softener",
+        "A push with an orange stick and softener"
+      ],
+      [
+        "Nippers",
+        "None",
+        "None",
+        "None"
+      ],
+      [
+        "Filing",
+        "A fine file, a little, in one direction",
+        "A fine file in one direction",
+        "A medium file to shorten, a fine one to finish"
+      ],
+      [
+        "Polish",
+        "A light or sheer colour, which forgives a line that is not perfect",
+        "Her choice",
+        "Her choice"
+      ],
+      [
+        "Drying time before she leaves",
+        "As fully dry as possible, quick-dry drops",
+        "Quick-dry drops",
+        "Quick-dry drops"
+      ],
+      [
+        "Gap between treatments",
+        "3–4 weeks",
+        "2–3 weeks",
+        "1–2 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> thin skin and blood-thinning medicines bleed from any scratch. With diabetes a wound heals slowly and infects easily, and sometimes the client does not feel it. With eczema and psoriasis a small injury sets off a new flare in that spot. On darker skin a scratch next to the nail can leave a dark mark ([[PIH]]). In pregnancy good ventilation matters because of the fumes from polish and remover."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask in advance which colour, so the bottle is waiting on the table. Ask her to come without old gel."
+      ],
+      [
+        "Before you start",
+        "A short consultation form: has anything changed since last time. The client washes her hands."
+      ]
+    ],
+    "why": "<b>Why:</b> in an express manicure every minute counts, but the check stays. A change in medicines or an infection that is starting does not wait for next time."
+  },
+  "equipment": [
+    "Polish remover and pads",
+    "Nail clippers, a new fine file and a new orange stick",
+    "Cuticle softener",
+    "Base coat, polish, top coat and quick-dry drops",
+    "Cuticle oil",
+    "Disposable gloves and gauze"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask her to rest her hands on the towel, backs of the hands up, and check every finger in good light: the nail folds, the colour of the plate, thickness, lifting, wounds and warts. In an express manicure the check is quick, but you do not skip it.",
+      "why": "<b>Why:</b> the nail form asks about gel allergy, fungus, diabetes and wet work. Every answer changes the treatment, and a close check picks up what the client has not noticed.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "You see a red, swollen fold, a thick crumbling nail, a wart or a wound: stop and move to the right protocol in this chapter."
+    },
+    {
+      "title": "Preparing the station and hygiene",
+      "text": "Disinfect the work surface and lay out a clean towel and disposable paper. Wash your hands, and the client washes her hands at the basin. Metal tools come out of a closed container after [[high-level disinfection]]. Open a sterile pouch in front of the client and show her the date. A new file, buffer and orange stick.",
+      "why": "<b>Why:</b> under the hygiene specification this book follows (1.16), files, buffers and orange sticks are single-use, and nippers and scissors go through high-level disinfection between clients. That way fungi, warts and blood-borne viruses do not pass from client to client. The full detail is in 1.16.",
+      "check": "The surface is clean, the tools are ready within reach, and the single-use items are new.",
+      "stop": "A sterile pouch that is open, torn or undated, or whose indicator has not changed colour: do not use it."
+    },
+    {
+      "title": "Removing old polish",
+      "text": "Lay a pad soaked in remover on the nail, press for a few seconds and slide from the base to the tip in one movement. In the corners and along the sides, go over with an orange stick wrapped in cotton wool.",
+      "why": "<b>Why press and not rub:</b> pressing gives the remover time to dissolve the polish. Rubbing smears the colour onto the skin and dries out the fold.",
+      "check": "The plate is completely clean, at the sides and the tip too. Now you can see the real nail.",
+      "stop": "Under the polish there is green or yellow colour, or a lifted nail: stop and move to protocol 18.18, 18.19 or 18.20."
+    },
+    {
+      "title": "Shortening and shaping",
+      "text": "If the nail needs a lot taken off, cut first with nail clippers in a straight line. Hold the client's finger between your thumb and index finger, and hold the file at a slight angle under the [[free edge]]. File from the side towards the centre, in one direction, not back and forth.",
+      "why": "<b>Why in one direction:</b> filing back and forth separates the layers of the nail at the tip, and after a few days the tip peels.",
+      "check": "The shape is the same on all ten nails, and the edge is smooth when you run a finger over it.",
+      "stop": "The client feels heat or pain at the fingertip: stop filing that nail."
+    },
+    {
+      "title": "Pushing back with an orange stick",
+      "text": "A drop of cuticle softener on 2–3 nails at a time, and a gentle push with a flat orange stick from the centre out to the sides, for the manufacturer's time. That is all: no nippers and no lifting with the pusher.",
+      "why": "<b>Why only an orange stick:</b> an orange stick is soft enough not to cut, and in a short time there is no room for precise work with a sharp tool.",
+      "check": "The fold is pushed back a little, and the plate is clean for colour.",
+      "stop": "Stinging or redness: wipe off the softener."
+    },
+    {
+      "title": "Polish",
+      "text": "Clean the oil off the plate with a pad and remover. Regular polish: a thin base coat, two thin coats of colour and a top coat. For each coat: a small drop near the base, one stroke down the centre and one on each side. Leave a thin, clean line next to the skin, and seal the tip with a light stroke along the edge.",
+      "why": "<b>Why thin coats and a line next to the skin:</b> a thick coat does not dry right through and peels. Polish that touches the skin lifts and pulls the whole coat with it.",
+      "check": "The coat is smooth, with no bubbles, and there is a clean, even line between the polish and the skin.",
+      "stop": "Polish gets onto the skin: clean it straight away with an orange stick dipped in remover, before the coat dries."
+    },
+    {
+      "title": "Drying and oil",
+      "text": "Quick-dry drops on each nail, and after a minute a drop of oil on the folds. Show the client how to put her hand into her bag without touching the polish.",
+      "why": "<b>Why:</b> regular polish is still soft under the top layer, and the client goes straight back to work.",
+      "check": "The polish does not smudge when a finger lightly touches the tip."
+    },
+    {
+      "title": "After the client: tools and station",
+      "text": "Metal tools go into a container marked \"used\". Clean them with water, soap and a brush, rinse, dry with disposable paper, and pass them on for [[high-level disinfection]] following the specification. A tool that has had blood on it goes for [[sterilisation]] or in the bin. File, buffer and orange stick in the bin. Disinfect the surface.",
+      "why": "<b>Why clean first:</b> disinfectant does not get through skin residue and dirt. A tool that has not been cleaned is not really disinfected, even if it sat in the container.",
+      "check": "The tools are in a closed, clean container, the sterilisation log is up to date if tools were sterilised, and the station is ready for the next client."
+    }
+  ],
+  "after": {
+    "items": [
+      "The polish is soft for a few hours: no rummaging in her bag and no washing up in hot water for the next few hours",
+      "Cuticle oil in the evening",
+      "Do not pull off dead skin that is left, it will be dealt with in the full manicure"
+    ],
+    "why": "<b>Why:</b> regular polish hardens slowly, and skin pulled off at home opens a wound you cannot see."
+  },
+  "doctor": "Refer her to her GP if you see: a red, hot, swollen and painful nail fold (the same day, or NHS 111, NHS 24 in Scotland, if she cannot be seen that day). Painful blisters on the fingertip. A thick, yellow or crumbling nail, or a nail that lifts for no clear reason. A new dark band in the nail, or a mark on the skin of the hand that has changed. A wound or redness that does not pass within 48 hours of the treatment.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "As needed, and between every two express manicures one full manicure that also treats the skin is a good idea."
+      ],
+      [
+        "Records you must keep",
+        "Any change on the form, the colour, and what you saw on the nails."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> even in a short visit you see changes in the nail, and only records show when it started."
+  },
+  "tip": "Prepare a set express tray, with all the single-use items already in a bag. That way you do not hunt for tools, and the time goes on the hands, not the cupboard.",
+  "glossary": [
+    [
+      "cuticle",
+      "A thin, clear layer of dead skin that sticks to the nail plate near the base. This is what you lift and remove gently."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury more easily leaves a dark mark."
+    ],
+    [
+      "PIH",
+      "A dark mark left after an injury to the skin or irritation. Common on darker skin and can last for months."
+    ],
+    [
+      "high-level disinfection",
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as nippers and scissors. Clean the tool before you disinfect it."
+    ],
+    [
+      "free edge",
+      "The part of the nail that sticks out beyond the fingertip. This is the part you shorten and shape."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria, viruses and spores, in an autoclave or a dry heat oven. Required for every tool that has penetrated the skin or had blood on it."
+    ]
+  ],
+  "purpose": "A tidy look within twenty minutes, with no sharp tools and no harm to the fold.",
+  "sources": [
+    "Ministry of Health uniform specification for item 1.4a (Israel; non-medical body treatments, manicure and pedicure): hygiene, disinfection and sterilisation",
+    "Business Licensing Regulations (proper sanitary conditions for non-medical businesses treating the human body) (Israel, 1992)",
+    "DermNet: paronychia, acute and chronic",
+    "General professional knowledge of manicure technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "20 minutes"
+    ],
+    [
+      "Depth",
+      "Nail plate only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Fine, with good ventilation"
+    ],
+    [
+      "Frequency",
+      "As needed"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Getting out the nippers when you are in a hurry",
+      "No nippers in an express manicure. Dead skin that is left waits for a full manicure."
+    ],
+    [
+      "Skipping the question of what has changed since last time",
+      "One question, thirty seconds, every visit."
+    ],
+    [
+      "A dark, thick polish when there is no drying time",
+      "Thin coats and quick-dry drops, or a lighter colour."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"In twenty minutes we will shape and polish. We will really work on the skin next time, in the full manicure.\""
+    ],
+    [
+      "During",
+      "\"One more minute of drying and you are free to go.\""
+    ],
+    [
+      "After",
+      "\"The polish is still soft for a few hours, so no rummaging in your bag. In the evening, a drop of oil on the base of the nail.\""
+    ]
+  ]
+}
