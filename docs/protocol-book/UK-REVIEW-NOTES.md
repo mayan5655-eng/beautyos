@@ -640,3 +640,37 @@ Hebrew issues
 - HEBREW: 17.7 "say / During" offers a break: "I'll ventilate for a moment, and then you can open your eyes". Every step says she opens her eyes only at the very end, after the pads are removed. Opening the eyes mid-set near fresh adhesive contradicts this.
 - HEBREW: 17.3 and 17.5 glossaries contain "lash cycle" (מחזור הריס), which is not linked anywhere in their text, and its definition is about extensions. It is harmless, but it is a leftover.
 - HEBREW: 16.17 doctor field sends a chemical in the eye to "an eye doctor or the emergency room". Following the brief, the English says rinse at once and go to A&E. The adapt line now says "rinse at once ... 17.16; she then goes to A&E".
+
+## Batch 33 (17.9 to 17.16)
+
+All eight files are tagged `ok` in uk_scope.json (no note), so no "UK prerequisites:" or "UK note:" paragraph was added. validate_en.py: 8 files, 0 problems.
+
+Glossary labels reused exactly from 17-06, 17-01, 17-03, 16-15 and 16-16: cyanoacrylate adhesive, adhesive remover, gel pad, lash isolation, traction alopecia, formaldehyde, demodex, trichotillomania, adhesive patch test, high-level disinfection (the "hygiene specification" wording, no Israeli Ministry of Health), sterile eyewash solution, contact lenses, dry eye, eyelid inflammation (blepharitis), permanent make-up, Fitzpatrick scale, lash cycle, lash lift, severe allergic reaction.
+New labels (grepped first, none existed): "infill" (17.9), "chemical eye irritation" (17.10, 17.16), "prostaglandin analogue" (17.15), "safety data sheet (SDS)" (17.16).
+New level string: "Beginner, after training" (17.13, Hebrew "מתחילות, אחרי הדרכה"). "Very advanced" (17.14) and "Required for every therapist" (17.16) reuse existing strings.
+
+Formaldehyde claims (flag for the UK reviewer; translated as written, nothing invented):
+- 17.9, 17.12, 17.14 and every glossary "cyanoacrylate adhesive" entry: "The main suspect in allergy is the formaldehyde it releases." Published lash-adhesive allergy cases mostly point to the cyanoacrylates/acrylates themselves; formaldehyde is a breakdown product. Needs a source or softening.
+- 17.11 what.why: "a reaction to the adhesive, mainly to the formaldehyde it releases". Same issue.
+- 17.9 and 17.14 contra.why: "All the adhesives tested released formaldehyde" (from the dry-eye review). Keep only if the review says this.
+- 17.11 series.why: "different adhesives release different amounts of vapour and formaldehyde".
+- No adhesive limits or percentages were added anywhere.
+
+NHS escalation choices:
+- 17.9 to 17.12 and 17.14 doctor: reused the 17.6 English pattern (eye doctor or A&E for eye symptoms; suspected adhesive allergy: her GP the same day, or NHS 111 (NHS 24 in Scotland)).
+- 17.16 (eye emergency) list lengths kept. Hebrew "מד"א (101)" -> call 999. Hebrew "eye A&E / ER" -> A&E. The Hebrew middle column ("burning, redness, tears that do not pass after rinsing: eye doctor the same day") was changed to "A&E straight after rinsing", following NHS advice for chemicals in the eye; please confirm. The mild column became "follow-up call, and NHS 111 (NHS 24 in Scotland) the same day if there is a symptom / a red, sore eye comes back". I did not add a pharmacist or optician for mild irritation, because the Hebrew sends any returning symptom after chemical exposure to a doctor.
+- 17.16 doctor: added one closing sentence, "A red, sore eye in the following days that is not an emergency: NHS 111 (NHS 24 in Scotland) the same day", as briefed. The 4th aftercare item also gained that sentence (list length unchanged).
+- 17.16 subtitle and what.text: "refer to an eye doctor" became "get her medical care straight away" / "send her to A&E straight after rinsing, or call 999 if it is severe".
+- 17.13 and 17.15 doctor kept as "an eye doctor" / "a doctor" (non-urgent referrals, as in the Hebrew).
+
+Israel-specific wording made generic:
+- 17.12 adapt: "allergy season (pollen season in spring)" -> "Hay fever season" (the UK pollen season runs later and longer; months left out).
+- "high-level disinfection" glossary: Israeli Ministry of Health specification -> "the hygiene specification" (same as 17-06).
+- No Israeli sources in this batch; nothing marked "(Israel)". No isotretinoin mentions.
+
+Hebrew issues:
+HEBREW: 17.15 adapt says very weakened lashes may have "only a tint, after a patch test, or mascara", but the stricter column of the table allows "gentle mascara only". The English keeps both as written.
+HEBREW: 17.15 glance level is "מתחילות" (Beginner), but step 2 is full removal following 17.10, which is rated Advanced.
+HEBREW: 17.14 who.s lists pregnancy and breastfeeding, and the stricter column says "no new set today", so a pregnant client with healthy lashes gets no rebuild. That clashes with the adapt line, which allows extensions in pregnancy after a conversation.
+HEBREW: 17.11 forms include "pregnancy", but step 1 asks for only the general, brows-lashes and consent forms (the same is true of 17.13 and 17.14). Forms list left unchanged.
+HEBREW: 17.13 contra and doctor send a red, itchy eyelid to "an eye doctor". In the UK a pharmacist or optometrist is usually the first stop for blepharitis. Kept as "eye doctor" for consistency with 17.1 to 17.8; the reviewer may want "optician (optometrist) or GP".
