@@ -1,0 +1,286 @@
+{
+  "id": "16-05-face-lip-threading",
+  "chapter": 16,
+  "chapterTitle": "Threading and brows",
+  "number": "16.5",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Upper lip and face threading",
+  "subtitle": "Removing hair from the upper lip, chin and cheeks with thread: a check for warts and molluscum first, a thread of her own for every client, and working in sections.",
+  "tags": [
+    "Depth: skin surface and follicle",
+    "10–20 minutes",
+    "Everyone, with adjustments",
+    "When the hair grows back"
+  ],
+  "what": {
+    "text": "The same [[threading]] technique as on the brows, over a larger area: upper lip, chin, cheeks and sideburns. On the face there is more fine hair, and sometimes warts or bumps nobody has noticed, so the check beforehand matters especially here.",
+    "why": "<b>Why it works:</b> the thread pulls the hair out from the root with no heat and no product on the skin. When you work in small sections and stretch well, the skin stays intact even in sensitive areas such as the lip."
+  },
+  "suits": [
+    "Hair on the upper lip, chin, cheeks or sideburns",
+    "A client using [[retinoids]] who cannot have wax, when the skin is intact",
+    "All skin types, adjusted for darker skin ([[Fitzpatrick scale]] IV–VI)",
+    "Pregnancy and breastfeeding: yes. New facial hair in pregnancy is common"
+  ],
+  "contra": {
+    "items": [
+      "[[flat warts]] or [[molluscum]] on the face: do not work in the area, and refer her to a doctor",
+      "An active cold sore on the lip: do not work on the lip until it has fully healed",
+      "Inflamed spots, a wound, a rash or sunburn in the area: no",
+      "A mole: do not pass the thread over it and do not remove hairs growing from it",
+      "Skin that is cracked or peeling from a retinoid: not on that area"
+    ],
+    "why": "<b>Why:</b> the thread runs along the skin and can drag a virus from one spot into a whole row. In a clinical study, clients developed warts, molluscum and fungal infection on the face after threading and waxing in salons. A cold sore spreads with irritation.",
+    "adapt": [
+      "Facial hair that has appeared suddenly and heavily, together with irregular periods or new acne: treat her, and suggest she has it checked by a doctor",
+      "Darker skin, [[rosacea]], sensitive skin: the stricter column",
+      "Spots on the chin: work around them, and only on clear skin"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group by the [[Fitzpatrick scale]] and the {{form:hair-removal}}. On the face the skin is thinner on the lip and thicker on the cheeks, so adjust for each area.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), skin prone to spots on the chin, rosacea, retinoids.",
+      "m": "Fair to medium skin (Fitzpatrick II–III), no sensitivity.",
+      "r": "Thick skin, thick hair, a regular client with no reaction."
+    },
+    "rows": [
+      [
+        "Upper lip",
+        "Two halves, with a break between them",
+        "Two halves",
+        "Two halves"
+      ],
+      [
+        "Passes over the same spot",
+        "One",
+        "One",
+        "Up to two"
+      ],
+      [
+        "First treatment",
+        "One area, and watch the reaction",
+        "All the areas agreed",
+        "All the areas"
+      ],
+      [
+        "Cooling afterwards",
+        "A cool compress for a few minutes",
+        "A short compress",
+        "As needed"
+      ],
+      [
+        "Product afterwards",
+        "Soothing, fragrance-free and alcohol-free",
+        "Gentle soothing",
+        "Gentle soothing"
+      ],
+      [
+        "Sun afterwards",
+        "No direct sun for 48 hours, and sun protection",
+        "24 hours",
+        "24 hours"
+      ]
+    ],
+    "why": "<b>Why:</b> on darker skin, repeated rubbing on the lip and chin leaves a dark mark ([[PIH]]) that is very hard to clear. On skin prone to spots, going over the same place again irritates the follicles and causes [[folliculitis]]."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Check beforehand",
+        "Look over the whole face in good light, with a magnifying lamp, for flat warts, molluscum and cold sores."
+      ],
+      [
+        "On the trolley",
+        "New thread from a closed spool, [[skin antiseptic]], gauze and a compress."
+      ]
+    ],
+    "why": "<b>Why a magnifying lamp:</b> skin-coloured flat warts are almost invisible to the eye. The thread would spread them exactly where the client sees them most."
+  },
+  "equipment": [
+    "A closed spool of cotton thread, new thread for every client",
+    "Magnifying lamp",
+    "[[skin antiseptic]] and pads",
+    "[[slanted tweezers]] after [[high-level disinfection]]",
+    "A cool compress, gauze",
+    "A gentle soothing product",
+    "A mirror for the client"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "hair-removal",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and check",
+      "text": "The client fills in the {{form:general}}, the {{form:hair-removal}} and the {{form:treatment-consent}}. Check the whole face under the magnifying lamp.",
+      "why": "<b>Why the whole face:</b> even if she asked only for the upper lip, a wart on the cheek can be carried to the lip by the thread or your hands.",
+      "check": "No warts, molluscum, cold sore or wounds in the area.",
+      "stop": "There are: do not work on that area, and refer her to a doctor."
+    },
+    {
+      "title": "Antisepsis and drying",
+      "text": "Clean off make-up residue, apply [[skin antiseptic]] and wait for it to dry.",
+      "why": "<b>Why drying:</b> thread slides on damp skin, and then you end up going over the same spot twice.",
+      "check": "The skin is dry."
+    },
+    {
+      "title": "Upper lip in two halves",
+      "text": "The client stretches the lip from inside with her tongue, or holds it herself. Work from the middle outwards, one half and then the other.",
+      "why": "<b>Why in halves:</b> the whole lip at once is very painful and brings tears. In halves she can breathe in between, and the skin is less irritated.",
+      "check": "The lip is clear and the skin is intact.",
+      "stop": "Spots of blood or strong redness: stop and cool the area."
+    },
+    {
+      "title": "Chin, cheeks and sideburns",
+      "text": "In small areas, with stretching, against the direction of growth. Work around spots and moles.",
+      "why": "<b>Why work around spots:</b> thread over a spot opens it and spreads bacteria into the follicles next to it.",
+      "check": "The area is clear, with no open spots."
+    },
+    {
+      "title": "Cooling, mirror and finishing",
+      "text": "A cool compress, a soothing product, a mirror. Throw the thread away.",
+      "why": "<b>Why a compress:</b> cold tightens the open follicles and calms the redness quickly.",
+      "check": "The skin is calm and the thread is in the bin."
+    }
+  ],
+  "after": {
+    "items": [
+      "24 hours with no make-up on the area, no sauna, swimming pool or direct sun",
+      "Do not touch or scratch",
+      "Two days with no retinol, acids or exfoliation on the area",
+      "New bumps in the coming weeks: send you a photo"
+    ],
+    "why": "<b>Why no make-up:</b> make-up on open follicles blocks them and brings small spots, especially on the chin."
+  },
+  "doctor": "Refer her to her GP if there are: warts, molluscum or new bumps on the face. A cold sore that comes back after every treatment. Spots with pus or redness that spreads. Facial hair that has appeared suddenly and heavily, with irregular periods or new acne (for a check-up, not as an emergency).",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "When the hair grows back. On the lip this is usually sooner than on the brows."
+      ],
+      [
+        "Records you must keep",
+        "The areas, what you found in the check, what you worked around, the reaction."
+      ]
+    ],
+    "why": "<b>Why record what you worked around:</b> if a wart appears in a month, the record shows it was not in the area you worked on, or that you worked around it."
+  },
+  "tip": "A client with recurring cold sores can ask her doctor what to do before treatments on the lip. You do not recommend a medicine; you only tell her to ask.",
+  "glossary": [
+    [
+      "threading",
+      "Hair removal with twisted cotton thread that catches several hairs together and pulls them out from the root. The thread is single-use for each client."
+    ],
+    [
+      "skin antiseptic",
+      "An antiseptic applied to the skin before hair removal and left to dry. That gives it time to work, as the hygiene specification requires."
+    ],
+    [
+      "flat warts",
+      "Small, flat, skin-coloured bumps caused by a virus. They pass on through touch, thread and wax, and spread along the line."
+    ],
+    [
+      "molluscum",
+      "Small, smooth, shiny bumps with a dip in the middle, caused by a virus. They pass on through touch and thread, so you do not work on them."
+    ],
+    [
+      "folliculitis",
+      "Red spots or spots with pus around the hairs after removal. Usually from poor hygiene, heat or friction."
+    ],
+    [
+      "high-level disinfection",
+      "The disinfection that the hygiene specification requires for tools that touch skin that may not be intact, such as tweezers. By heat or by a product, following the manufacturer. A tool that has touched blood goes for sterilisation."
+    ],
+    [
+      "slanted tweezers",
+      "Tweezers with a tip cut at an angle. They grip a single hair close to the root."
+    ],
+    [
+      "retinoids",
+      "Vitamin A ingredients: retinol in cosmetics, and prescription creams. They thin the top layer of the skin, so wax or a chemical product can irritate it or lift it."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest and burns quickly, type VI the darkest. The darker the skin, the more easily irritation leaves a mark."
+    ],
+    [
+      "PIH",
+      "A dark mark left after irritation, a cut, a burn or a strong pull. Common on darker skin and can last for months."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ]
+  ],
+  "purpose": "To remove facial hair with thread without passing on warts or infection, and without leaving a mark.",
+  "sources": [
+    "Ministry of Health uniform specification for businesses offering non-medical body treatments (Israel, item 1.4a): single-use thread, disinfecting tools, skin antisepsis before hair removal",
+    "Clinical studies on the spread of warts, molluscum and fungal infection after threading and waxing on the face",
+    "California Board of Barbering and Cosmetology waxing safety guidance: contraindications, no double dipping, gloves (cold sore, mole and wart as contraindications)",
+    "A manufacturer's professional waxing guide: hard wax for the face, testing the temperature on the wrist, small areas, supporting the skin (background research, no wording copied; the lip in sections)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "10–20 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface and follicle"
+    ],
+    [
+      "Skin types",
+      "All, with adjustments"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Yes"
+    ],
+    [
+      "Frequency",
+      "When the hair grows back"
+    ],
+    [
+      "Level",
+      "Intermediate, after threading training"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Checking only the lip",
+      "Check the whole face under the lamp, before the thread."
+    ],
+    [
+      "The whole lip in one continuous pull",
+      "Two halves, with a break."
+    ],
+    [
+      "Going over a spot on the chin",
+      "Work around it. Thread opens it."
+    ],
+    [
+      "Recommending a cream for her cold sore",
+      "Tell her to ask her doctor or pharmacist."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I am just looking at your skin under the lamp before we start. That way I know where not to go.\""
+    ],
+    [
+      "During",
+      "\"We will do the lip in two halves. A breath, and one more.\""
+    ],
+    [
+      "After",
+      "\"No make-up here today. If any new bumps appear, send me a photo.\""
+    ]
+  ]
+}

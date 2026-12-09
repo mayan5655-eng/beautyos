@@ -581,3 +581,25 @@ Hebrew contradictions
 - HEBREW: 15.32 antisepsis "why" (copied from the wax protocols) says the wax slides on damp skin; this protocol uses sugar gel. Translated as "gel"; same in 15.33/15.34 ("paste").
 - HEBREW: 15.32, 15.34 and 15.37/15.38 contra "why" and several glossary entries (skin lifting, skin support) talk about wax although the protocol is sugaring; left as the shared wording because the point applies to both.
 - HEBREW: 15.36 contra says postpone after shaving/waxing "in the last few days", while the stricter column says "not in the week before". Not strictly a contradiction (column-dependent), but the reviewer may want one rule.
+
+## Batch 31 (16.1 to 16.12)
+
+All 12 files tagged `ok` in uk_scope.json; nothing left out. validate_en.py: 12 files, 0 problems.
+
+UK adaptations
+- 16.7, 16.10 equipment: guide lash tint wording (PPD 2% after mixing, toluene-2,5-diamine 2% / 3.6% as sulfate, H2O2 2%, professional use only, not under 16, 48-hour allergy alert test) plus "Use only a product labelled for brows" (GB limits are written for eyelash products). Under-16 contra item uses the 17.1 wording.
+- 16.8 henna: Hebrew already warns about black henna (contra, glossary, prep). Equipment adds "only a product sold for brow use, and never black henna"; if the ingredients list PPD or a related dye, the tint label limits apply (per uk_scope note).
+- 16.9, 16.10 lamination: "UK note:" at start of tip: lotions are perming products (commonly thioglycolate-based), use only products labelled for brows or lashes and for professional use, follow the UK label for timing and patch test; if the fixer contains hydrogen peroxide, eyelash products max 2% (uk_scope note). REVIEWER: no thioglycolate or cysteamine concentration/pH limit was stated; please confirm the GB annex entry for thioglycolic acid in eyelash/brow products and whether brow lamination products fall under the eyelash entries.
+- 16.9 source keeps "cysteamine-based lamination" from the Hebrew, while the tip says "commonly thioglycolate-based". REVIEWER: check both statements sit together correctly.
+- Emergencies: delayed tint/henna/lamination allergy -> GP same day or NHS 111 (NHS 24 in Scotland); product in the eye -> rinse at once and go to A&E (Hebrew said "rinse and eye doctor"); airway swelling -> call 999. Wax burns/infection (16.3) -> GP or NHS 111 if urgent.
+- Isotretinoin written as "isotretinoin (e.g. Roaccutane)" with that glossary label.
+- Body-text Israeli rules ("the Ministry of Health specification requires...") became "the hygiene specification this book follows (1.16)" / "the hygiene specification". Israeli sources kept and marked "(Israel, item 1.4a)".
+- New glossary labels added (grepped first, none existed): flat warts, threading, delayed reaction, brow henna, brow lamination, softening lotion (step 1), fixer (step 2), over-processing, growth cycle, alopecia. Reused exact labels/definitions from 17.1 for tint terms (oxidative tint, developer, PPD, black henna, patch test, sterile eyewash solution) and from 15.3/03.25 for others.
+- 16.3: Hebrew "rosin" given as "rosin (colophony)".
+- Threading and waxing: no rules invented.
+
+Hebrew issues
+HEBREW: 16.5 source line 4 has two parenthetical tails "(background research, no wording copied) (the lip in sections)"; merged into one parenthesis.
+HEBREW: 16.12 men's brows lists the "pregnancy" form while glance says pregnancy "Not applicable"; form list kept unchanged.
+HEBREW: 16.10 stricter column says lamination patch test "usually 48 to 72 hours", while the patch test glossary (shared with 16.9 and 17.1) says "usually 48 hours"; kept as written.
+HEBREW: 16.5 tip says to ask the doctor about cold sores, the mistakes row says "doctor or pharmacist"; kept as written.

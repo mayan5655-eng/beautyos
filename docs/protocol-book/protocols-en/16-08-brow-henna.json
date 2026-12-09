@@ -1,0 +1,285 @@
+{
+  "id": "16-08-brow-henna",
+  "chapter": 16,
+  "chapterTitle": "Threading and brows",
+  "number": "16.8",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Brow henna",
+  "subtitle": "A colour that stains the hair and the skin underneath: check the ingredients for PPD or related dyes, and do a patch test first.",
+  "tags": [
+    "Depth: the hair and the top layer of the skin",
+    "30–40 minutes",
+    "Everyone, after a patch test",
+    "When the colour fades"
+  ],
+  "what": {
+    "text": "[[brow henna]] stains both the hairs and the skin underneath them, so the brow looks fuller in the first few days. The colour in the skin fades faster than the colour in the hair. Pure plant henna hardly ever causes allergy, but many dark products contain [[PPD]] or related dyes.",
+    "why": "<b>Why it works:</b> the skin in the brow is renewed all the time, so the colour in the skin disappears with the top cells. In the hair the colour stays longer. Together they give a full look at first and colour that lasts afterwards."
+  },
+  "suits": [
+    "Brows with gaps, for a client who wants a full look without filling in every day",
+    "A client aged 16 or over, after a negative patch test",
+    "All skin types. On very dark skin the colour in the skin shows less"
+  ],
+  "contra": {
+    "items": [
+      "A past reaction to hair dye, lash or brow tint, or a [[black henna]] tattoo: do not tint, not even after a test",
+      "No [[patch test]] done, or one that showed redness, itching, swelling or a blister: do not tint",
+      "A rash, wound or irritation on the face, especially around the brows and eyes: no",
+      "An eye infection, a stye, a red or swollen eye, or an eye still healing from surgery: no",
+      "A product whose ingredients list PPD or related dyes (such as PTD): treat it exactly like an oxidative tint. A patch test is done before every henna, even when PPD is not on the list",
+      "Fresh [[permanent make-up]] in the brows: not until it has fully healed",
+      "Pregnancy and breastfeeding: do not tint. Postpone until breastfeeding has finished, and in the meantime offer a tweezer tidy (16.6) or a gentle classic facial (3.1)"
+    ],
+    "why": "<b>Why:</b> [[oxidative tint]] contains [[PPD]] or related dyes. Anyone who has developed an allergy to it stays allergic for life, and the next reaction can be stronger: swelling of the eyelids and face, and rarely shortness of breath. Next to the eye the risk is double: an allergy in the skin and also injury to the eye itself. \"Henna\" on the packaging does not mean there is no PPD in it.",
+    "adapt": [
+      "Dry or flaking skin in the brows: moisturise for a few days before, because the colour does not hold on flaking skin",
+      "Retinol or acids around the brows: stop a few days before and after",
+      "Sensitive skin: a patch test even if she has had henna elsewhere"
+    ]
+  },
+  "adjust": {
+    "intro": "First of all: read the ingredients list and do a patch test. Then decide the group by the [[Fitzpatrick scale]] and the {{form:brows-lashes}}.",
+    "who": {
+      "s": "Sensitive skin, many allergies, thin or dry skin, first treatment.",
+      "m": "Normal skin, has had henna before with no reaction.",
+      "r": "Oily, thick skin that the colour does not hold on, a regular client."
+    },
+    "rows": [
+      [
+        "Patch test",
+        "Always, 48 hours before",
+        "Always, 48 hours before",
+        "The first time, and after a long break or a new product"
+      ],
+      [
+        "Shade at the first treatment",
+        "Light",
+        "To match the hair",
+        "To match the hair"
+      ],
+      [
+        "Development time",
+        "The manufacturer's shortest time",
+        "Per the manufacturer",
+        "Per the manufacturer, never past the maximum"
+      ],
+      [
+        "Preparing the skin",
+        "Gentle cleansing, no exfoliation",
+        "Gentle cleansing",
+        "Cleansing and degreasing"
+      ],
+      [
+        "Layers",
+        "One",
+        "One, and a second only if the manufacturer allows it",
+        "Per the manufacturer"
+      ],
+      [
+        "Retinol around the brows",
+        "Stop a few days before and after",
+        "A few days before",
+        "A few days before"
+      ]
+    ],
+    "why": "<b>Why:</b> henna stays on the skin longer than a standard tint. On sensitive skin that means more contact time with ingredients that may irritate. Exfoliating beforehand opens the skin and increases how much colour gets into it."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When choosing a product",
+        "Read the ingredients list. If there is PPD or a related dye, treat it exactly like an oxidative tint."
+      ],
+      [
+        "48 hours before",
+        "A [[patch test]] following 16.15, with the product itself."
+      ]
+    ],
+    "why": "<b>Why read the ingredients:</b> products called \"henna\" can contain PPD to give a dark shade. A client who is allergic to PPD and sure that henna is safe could have a strong reaction. And allergy is a [[delayed reaction]], so it will not show during the treatment."
+  },
+  "equipment": [
+    "Brow henna prepared as the manufacturer says, in date. Use only a product sold for brow use, and never black henna. If the ingredients list PPD or a related dye, check the label as for a tint: PPD no more than 2% after mixing (toluene-2,5-diamine 2%, or 3.6% as sulfate), hydrogen peroxide no more than 2%, professional use only, not under 16, with a 48-hour allergy alert test",
+    "Disposable mixing dish and brush, sticks for shaping the line",
+    "Marking pencil and a disposable brush",
+    "A gentle degreasing cleanser for the skin",
+    "Cotton wool pads and water",
+    "Disposable gloves",
+    "Timer",
+    "[[sterile eyewash solution]] on the trolley"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "brows-lashes"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms, ingredients and test",
+      "text": "The client fills in the {{form:general}}, the {{form:brows-lashes}} and the {{form:treatment-consent}}. Show her the ingredients list, ask about [[black henna]] and hair dye, and check the patch test site.",
+      "why": "<b>Why show her the ingredients:</b> if she already knows she is allergic to PPD, she will recognise it. And if not, she sees that you have checked.",
+      "check": "The test is negative, no past reaction.",
+      "stop": "A past reaction or a reaction to the test: do not tint."
+    },
+    {
+      "title": "Mapping and line",
+      "text": "Mark the line following 16.1. With henna the line matters especially, because the skin underneath will be stained in exactly this shape.",
+      "why": "<b>Why precise marking:</b> henna applied outside the line stains the skin there, and the mark stays for a few days.",
+      "check": "The line is marked and agreed."
+    },
+    {
+      "title": "Cleansing the skin",
+      "text": "Clean oil and make-up off the brows with a gentle cleanser. No exfoliation.",
+      "why": "<b>Why no exfoliation:</b> exfoliation opens the skin and increases irritation. Degreasing is enough for the colour to hold.",
+      "check": "The skin is clean and dry."
+    },
+    {
+      "title": "Applying inside the line",
+      "text": "Apply with a fine brush inside the marked line, from the tail to the start. Apply the start last, in a gentle layer.",
+      "why": "<b>Why the start last:</b> that way it gets less time and stays soft. A start that is too dark looks drawn on.",
+      "check": "The colour is inside the line only.",
+      "stop": "Burning, itching or strong stinging: remove at once."
+    },
+    {
+      "title": "Timing and removal",
+      "text": "Wait as the manufacturer says. Remove with damp pads from the brow outwards, gently. Clean the edges with a cotton bud and the remover the manufacturer recommends.",
+      "why": "<b>Why gently:</b> rubbing takes the colour off the skin too early and irritates it.",
+      "check": "The line is sharp, with no stains outside it."
+    },
+    {
+      "title": "Mirror and records",
+      "text": "A mirror for the client. Write down the product, shade, time and result.",
+      "why": "<b>Why write down the product:</b> a change of product is a reason for a new patch test.",
+      "check": "She is happy and the record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "24 hours with no water, no make-up and no cream on the brows",
+      "In the following days, no exfoliation, no oil-based remover and no retinol on the brows",
+      "The colour in the skin fades faster than the colour in the hair. That is expected",
+      "Itching, redness or swelling in the next few days: rinse with water and call the salon"
+    ],
+    "why": "<b>Why no water for a day:</b> the colour in the skin keeps settling in the first few hours. Water, oil and rubbing take it off quickly."
+  },
+  "doctor": "Refer her to a doctor if there is: redness, swelling, itching or blisters on the brows or eyelids in the hours or days afterwards (to her GP the same day, or NHS 111 (NHS 24 in Scotland)). Colour in the eye: rinse at once with plenty of water or eyewash and go to A&E. Shortness of breath or swelling of the lips and throat: call 999 immediately.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "When the colour in the hairs fades. The skin clears faster, and that is not a reason to tint again early."
+      ],
+      [
+        "Records you must keep",
+        "The product name and ingredients list, date and result of the patch test, shade, time, reaction."
+      ]
+    ],
+    "why": "<b>Why keep the ingredients list:</b> if there is a reaction, the doctor will ask exactly what was in the colour."
+  },
+  "tip": "Keep a photo of the ingredients list of every henna product you work with, in one folder. When a client asks whether there is PPD, you can answer in a second.",
+  "glossary": [
+    [
+      "brow henna",
+      "A plant dye that stains both the hair and the skin underneath. Dark products may contain PPD or related dyes."
+    ],
+    [
+      "PPD (para-phenylenediamine)",
+      "An ingredient in dark oxidative tints that causes allergy. Anyone who develops an allergy to it stays allergic for life. Many people allergic to it also react to related dyes such as PTD (toluene-2,5-diamine). In lash tint it must not exceed 2% once mixed."
+    ],
+    [
+      "black henna",
+      "A temporary henna tattoo with PPD added to make it darker. It causes strong allergic reactions. Anyone who has reacted to it does not have lash or brow tints."
+    ],
+    [
+      "patch test",
+      "Applying a little of the mixed product to a small spot behind the ear or in the crook of the elbow and waiting as the manufacturer directs, usually 48 hours, before the first treatment and after a long break."
+    ],
+    [
+      "oxidative tint",
+      "Tint that is mixed with developer just before application. The mixture penetrates the hair and changes its colour for a few weeks."
+    ],
+    [
+      "delayed reaction",
+      "An allergic reaction that appears after hours or days: redness, swelling, itching or blisters. Brief stinging during application is usually irritation, not allergy."
+    ],
+    [
+      "sterile eyewash solution",
+      "Sterile saline for rinsing the eyes. A sealed, in-date bottle is always on the trolley for every lash or brow treatment."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest and burns quickly, type VI the darkest. The darker the skin, the more easily irritation leaves a mark."
+    ],
+    [
+      "permanent make-up",
+      "Pigment implanted into the skin with needles to draw a brow or a line. After every session the skin must heal completely before any treatment in the area."
+    ]
+  ],
+  "purpose": "To colour the brow and the skin with henna without being caught unprepared by a PPD allergy.",
+  "sources": [
+    "DermNet NZ: PPD allergy, patch testing and its limits, black henna",
+    "NHS: hair dye allergy, patch testing and signs of a severe reaction",
+    "A clinical review of reactions to tattoos and permanent make-up: PPD in black henna",
+    "Lash and brow tint manufacturers' information sheets: warnings, minimum age, patch test window, shorter time after a lift (background research, no wording copied)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "30–40 minutes"
+    ],
+    [
+      "Depth",
+      "The hair and the top layer of the skin"
+    ],
+    [
+      "Skin types",
+      "All, after a patch test"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No"
+    ],
+    [
+      "Frequency",
+      "When the colour fades"
+    ],
+    [
+      "Level",
+      "Intermediate"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Assuming henna is always plant-based",
+      "Read the ingredients of every product."
+    ],
+    [
+      "Applying outside the line",
+      "A fine brush, and a stick to correct it before the colour takes."
+    ],
+    [
+      "Exfoliating beforehand so it takes better",
+      "Degreasing only."
+    ],
+    [
+      "Tinting again because the colour in the skin has gone",
+      "The colour in the skin goes quickly. Wait for the hairs."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This is the ingredients list for the henna. Have you ever had a black henna tattoo, or reacted to a tint?\""
+    ],
+    [
+      "During",
+      "\"The start of the brow gets the least, so it will look natural.\""
+    ],
+    [
+      "After",
+      "\"No water on your brows until tomorrow. The colour in the skin will go faster; that is fine.\""
+    ]
+  ]
+}

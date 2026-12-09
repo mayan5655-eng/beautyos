@@ -1,0 +1,267 @@
+{
+  "id": "16-11-brow-regrowth-plan",
+  "chapter": 16,
+  "chapterTitle": "Threading and brows",
+  "number": "16.11",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Brow regrowth plan",
+  "subtitle": "Over-plucked brows: eight to twelve weeks with no removal inside the line, support at short appointments, and mapping again at the end.",
+  "tags": [
+    "Depth: no removal inside the line",
+    "15 minutes at each visit",
+    "Everyone",
+    "A visit every few weeks"
+  ],
+  "what": {
+    "text": "A brow that has been plucked again and again in the same place needs time to come back. In this plan nothing is removed inside the chosen line for eight to twelve weeks. You remove only hairs that are clearly far from the brow, fill in with pencil in the meantime, and map again at the end. If the brow does not fill in at all, look for the reason.",
+    "why": "<b>Why it works:</b> each hair has its own [[growth cycle]]. Hairs that were removed recently need weeks to appear and reach their length. When you leave the line alone, you find out how much hair there really is, and only then can you choose a shape."
+  },
+  "suits": [
+    "Brows plucked at home for years",
+    "A client who wants a fuller brow",
+    "A client after shaping that took off too much",
+    "All skin types, pregnancy and breastfeeding"
+  ],
+  "contra": {
+    "items": [
+      "A brow that does not grow at all in one area, round bald patches, or hair loss that started suddenly: not a regrowth plan. Refer her to a doctor (16.14)",
+      "Scaling, redness and broken hairs in the brow: refer her to a doctor"
+    ],
+    "why": "<b>Why:</b> a regrowth plan helps when the cause is plucking. When the cause is medical, such as [[alopecia]], a thyroid problem or an infection, waiting only delays the diagnosis.",
+    "adapt": [
+      "A client who cannot wait: remove only hairs very far from the line, and teach her to fill in with pencil",
+      "A client who wants tint during regrowth: tint following 16.7 helps the new hairs show, but not in pregnancy and breastfeeding",
+      "A brow serum she has bought: ask to see the ingredients. If it contains an ingredient from lash-growth medicines, do not recommend it, and if she has questions, refer her to a doctor"
+    ]
+  },
+  "adjust": {
+    "intro": "Here there is no removal inside the line, so the difference between the columns is in how much you remove outside the line and how often you meet. The [[Fitzpatrick scale]] matters mainly for the hairs you do remove.",
+    "who": {
+      "s": "A very sparse brow or years of plucking, darker skin prone to marks.",
+      "m": "A brow that has been over-plucked but still has a line.",
+      "r": "A fairly full brow where only one area needs correcting."
+    },
+    "rows": [
+      [
+        "Length of the plan",
+        "12 weeks",
+        "8–10 weeks",
+        "8 weeks"
+      ],
+      [
+        "Removal outside the line",
+        "Only hairs very far away, with tweezers",
+        "Only under the arch and between the brows, with tweezers",
+        "With tweezers, outside the line"
+      ],
+      [
+        "Follow-up visits",
+        "Every 3–4 weeks",
+        "Every 4 weeks",
+        "At the end only"
+      ],
+      [
+        "Filling in with pencil",
+        "Teach her at the first visit",
+        "As needed",
+        "As needed"
+      ],
+      [
+        "Photo for comparison",
+        "At every visit",
+        "At every visit",
+        "At the start and at the end"
+      ],
+      [
+        "When to stop and refer",
+        "An area that has not grown by the end of the period",
+        "An area that does not grow",
+        "An area that does not grow"
+      ]
+    ],
+    "why": "<b>Why:</b> a client whose brow is very sparse needs more time and more support, or she will pluck at home. A photo at every visit shows her that there is progress."
+  },
+  "prep": {
+    "cards": [
+      [
+        "At the first visit",
+        "Photos from the front and the sides in the same light, and mapping of the line you are aiming for (16.1)."
+      ],
+      [
+        "What she brings",
+        "Her own pencil or brow powder, so you can teach her to fill in with them."
+      ]
+    ],
+    "why": "<b>Why a photo:</b> slow growth does not show from day to day. Only comparing photos shows the client that it is working, so she keeps going."
+  },
+  "equipment": [
+    "Disposable brow brush and a marking pencil",
+    "[[slanted tweezers]] after [[high-level disinfection]], for distant hairs only",
+    "Skin antiseptic and pads",
+    "A camera and consistent lighting",
+    "A mirror for the client",
+    "A follow-up card with dates"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "brows-lashes",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Conversation and forms",
+      "text": "The client fills in the {{form:general}}, the {{form:brows-lashes}} and the {{form:treatment-consent}}. Ask how long she has been plucking, how, and whether there is an area that has never grown.",
+      "why": "<b>Why ask about an area that does not grow:</b> an area that has never grown, or that stopped suddenly, is not from plucking. It is a reason to refer her.",
+      "check": "You know the reason for the sparseness.",
+      "stop": "Sudden hair loss or bald patches: refer her to a doctor (16.14)."
+    },
+    {
+      "title": "Mapping and photo",
+      "text": "Mark the line you are aiming for, and take a photo. Explain that during the plan nothing inside the line is removed.",
+      "why": "<b>Why mark the goal:</b> when she sees where you are heading, it is easier for her to wait. The hairs inside the line are part of the new brow.",
+      "check": "The line is marked and photographed."
+    },
+    {
+      "title": "Removal outside the line only",
+      "text": "Apply antiseptic to the skin. Following the table: only hairs clearly far from the line, with tweezers.",
+      "why": "<b>Why only distant hairs:</b> a hair that looks outside the line today can be part of the arch in a month, once more grow around it.",
+      "check": "Nothing inside the line has been removed."
+    },
+    {
+      "title": "Filling in with pencil",
+      "text": "Teach her to fill in with short strokes like hairs, inside the marked line.",
+      "why": "<b>Why teach her:</b> the brow looks good even during the wait, and she does not feel the need to pluck.",
+      "check": "She fills in by herself."
+    },
+    {
+      "title": "Follow-up",
+      "text": "At every visit: a photo in the same light, a comparison, and removal outside the line following the table.",
+      "why": "<b>Why the same light:</b> different lighting changes how the brow looks. A fair comparison is only possible in the same conditions.",
+      "check": "You can see growth in the photos.",
+      "stop": "An area that has not grown at all by the end of the period: refer her to a doctor."
+    },
+    {
+      "title": "End of the plan",
+      "text": "After the period: mapping again (16.1) and gentle shaping (16.2 or 16.6).",
+      "why": "<b>Why map again:</b> now you can see how much hair there really is, and sometimes the best line is different from the one planned at the start.",
+      "check": "There is a new, agreed line."
+    }
+  ],
+  "after": {
+    "items": [
+      "No plucking at home, not even a single hair inside the line",
+      "Fill in with pencil as we practised",
+      "Do not rub the brows when removing make-up",
+      "Send a photo to the salon if you have a question, instead of touching"
+    ],
+    "why": "<b>Why not even a single hair:</b> plucking at home is almost always the reason the brow is sparse. Every hair that is plucked sends its clock back to the start."
+  },
+  "doctor": "Refer her to her GP if there is: an area in the brow that has not grown at all after eight to twelve weeks. Round bald patches, or hair loss that started suddenly. Brow hair loss together with tiredness, a change in weight or hair loss on the scalp. Scaling and broken hairs.",
+  "series": {
+    "cards": [
+      [
+        "Length",
+        "Eight to twelve weeks, following the table."
+      ],
+      [
+        "Records you must keep",
+        "Photos at every visit, the marked line, what was removed outside the line."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> the photos are the proof that the plan is working, and if an area does not grow, they are what the doctor will want to see."
+  },
+  "tip": "Give her your number for \"just before I pluck\" photos. Most clients do not really want to pluck; they just need someone to tell them to wait one more week.",
+  "glossary": [
+    [
+      "growth cycle",
+      "Each hair grows, rests and falls out at its own pace. A plucked hair needs a few weeks to grow back and reach its length, so a regrowth plan takes two to three months."
+    ],
+    [
+      "alopecia",
+      "Hair loss with a medical cause, sometimes in round patches. A doctor diagnoses and treats the hair loss. The beauty therapist only helps to disguise it."
+    ],
+    [
+      "brow mapping",
+      "Marking three points by the proportions of the face: where the brow starts, where the arch is highest and where the brow ends."
+    ],
+    [
+      "slanted tweezers",
+      "Tweezers with a tip cut at an angle. They grip a single hair close to the root."
+    ],
+    [
+      "high-level disinfection",
+      "The disinfection that the hygiene specification requires for tools that touch skin that may not be intact, such as tweezers. By heat or by a product, following the manufacturer. A tool that has touched blood goes for sterilisation."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest and burns quickly, type VI the darkest. The darker the skin, the more easily irritation leaves a mark."
+    ]
+  ],
+  "purpose": "To give an over-plucked brow time to come back, and to find out in time if the cause is not plucking at all.",
+  "sources": [
+    "Accepted professional knowledge not verified in an open source (flagged for professional review): a plan of 8–12 weeks with no removal",
+    "Professional literature on brow shaping and the hair growth cycle",
+    "Ministry of Health uniform specification for businesses offering non-medical body treatments (Israel, item 1.4a): single-use thread, disinfecting tools, skin antisepsis before hair removal"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "15 minutes at each visit"
+    ],
+    [
+      "Depth",
+      "No removal inside the line"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Yes"
+    ],
+    [
+      "Frequency",
+      "A visit every few weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Removing \"just a few\" hairs inside the line",
+      "Inside the line, nothing is touched until the end of the plan."
+    ],
+    [
+      "Not taking a photo at the start",
+      "A photo at the first visit, in the same light as later on."
+    ],
+    [
+      "Carrying on waiting when an area does not grow",
+      "At the end of the period, refer her to a doctor."
+    ],
+    [
+      "Recommending a growth serum",
+      "Ask to see the ingredients, and do not recommend medicinal ingredients."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"To find out what brow you really have, we will wait two to three months without touching anything inside the line. I will be with you all the way.\""
+    ],
+    [
+      "During",
+      "\"Look at the photo from a month ago and now. Can you see the new hairs in the arch?\""
+    ],
+    [
+      "After",
+      "\"When you feel like plucking, send me a photo first.\""
+    ]
+  ]
+}

@@ -54,3 +54,7 @@
 - HEBREW: 15.32 antisepsis "why" (copied from the wax protocols) says the wax slides on damp skin; this protocol uses sugar gel. Translated as "gel"; same in 15.33/15.34 ("paste").
 - HEBREW: 15.32, 15.34 and 15.37/15.38 contra "why" and several glossary entries (skin lifting, skin support) talk about wax although the protocol is sugaring; left as the shared wording because the point applies to both.
 - HEBREW: 15.36 contra says postpone after shaving/waxing "in the last few days", while the stricter column says "not in the week before". Not strictly a contradiction (column-dependent), but the reviewer may want one rule.
+- HEBREW: 16.5 source line 4 has two parenthetical tails "(background research, no wording copied) (the lip in sections)"; merged into one parenthesis.
+- HEBREW: 16.12 men's brows lists the "pregnancy" form while glance says pregnancy "Not applicable"; form list kept unchanged.
+- HEBREW: 16.10 stricter column says lamination patch test "usually 48 to 72 hours", while the patch test glossary (shared with 16.9 and 17.1) says "usually 48 hours"; kept as written.
+- HEBREW: 16.5 tip says to ask the doctor about cold sores, the mistakes row says "doctor or pharmacist"; kept as written.

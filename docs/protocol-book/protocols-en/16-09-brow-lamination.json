@@ -1,0 +1,299 @@
+{
+  "id": "16-09-brow-lamination",
+  "chapter": 16,
+  "chapterTitle": "Threading and brows",
+  "number": "16.9",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Brow lamination",
+  "subtitle": "Unruly brows, or brows that look sparse: soften the hairs, set them in a new direction and fix them. Timing per the manufacturer and the hair type.",
+  "tags": [
+    "Depth: the structure of the hair",
+    "45–60 minutes",
+    "Everyone, after a patch test",
+    "About every 4–6 weeks"
+  ],
+  "what": {
+    "text": "In [[brow lamination]] you apply a [[softening lotion (step 1)]] that opens the bonds inside the hair. Brush the hairs up and to the side, then apply a [[fixer (step 2)]] that closes the bonds in the new direction. The result lasts until the hairs are replaced ([[growth cycle]]).",
+    "why": "<b>Why it works:</b> the shape of a hair depends on chemical bonds inside it. When you open them, bend the hair and close them again, the hair stays in the new direction. So a brow that grows downwards or in every direction looks neat and full."
+  },
+  "suits": [
+    "Brows that grow in every direction",
+    "Brows that look sparse and that the client wants to look fuller",
+    "Thick, stubborn brow hair, at the manufacturer's times for that hair",
+    "All skin types, after a negative patch test"
+  ],
+  "contra": {
+    "items": [
+      "No [[patch test]] to the lamination products, or a positive one: no",
+      "A rash, wound, spots, sunburn or irritation in the brow area: no",
+      "An eye infection, a stye, a red or swollen eye, or an eye healing from surgery: no",
+      "Fresh [[permanent make-up]] in the brows, or wax or a peel on the area in the last few days: no",
+      "A past reaction to perming or lamination products: no",
+      "Brow hair that is broken, very fine, or laminated in the last few weeks: no, not until the hair has been replaced",
+      "Pregnancy and breastfeeding: no lamination. Postpone until breastfeeding has finished, and in the meantime offer a tweezer tidy (16.6) or a gentle classic facial (3.1)"
+    ],
+    "why": "<b>Why:</b> lamination products open the bonds inside the hair. They are strong, they irritate damaged skin, and they can cause allergy. Use only products made for brows and lashes: hair perming solutions near the eye have caused serious eye injuries.",
+    "adapt": [
+      "Retinol or acids around the brows: stop a few days before and a few days after",
+      "Fine, fair or tinted hair: the manufacturer's shortest time",
+      "Sensitive skin: a thick layer of barrier cream on the skin, and product on the hairs only"
+    ]
+  },
+  "adjust": {
+    "intro": "In lamination the group is decided mainly by the hair: fine, normal or thick. The [[Fitzpatrick scale]] and the {{form:brows-lashes}} decide how much to protect the skin.",
+    "who": {
+      "s": "Fine, fair, tinted or broken hair, sensitive skin, first treatment.",
+      "m": "Medium hair, has had lamination before with no reaction.",
+      "r": "Thick, stubborn hair, after a first treatment that showed the time was not enough."
+    },
+    "rows": [
+      [
+        "Patch test",
+        "Always, 48 hours before",
+        "Always the first time",
+        "Always the first time and with a new product"
+      ],
+      [
+        "Step 1 time",
+        "The manufacturer's shortest time",
+        "Per the manufacturer for normal hair",
+        "The long end of the manufacturer's range, only after a first treatment"
+      ],
+      [
+        "Step 2 time",
+        "Per the manufacturer, matched to step 1 or fixed",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Flexibility check",
+        "Before the time is up, on the thick hairs",
+        "Before the time is up",
+        "Before the time is up"
+      ],
+      [
+        "Protecting the skin",
+        "A thick layer of barrier cream",
+        "A layer of barrier cream",
+        "A layer of barrier cream"
+      ],
+      [
+        "Tint on the same day",
+        "Not at the first treatment",
+        "Only with a shortened time (16.10)",
+        "Only with a shortened time (16.10)"
+      ],
+      [
+        "Retinol and acids around the brows",
+        "A few days before and after",
+        "A few days before and after",
+        "A few days before and after"
+      ]
+    ],
+    "why": "<b>Why:</b> fine or processed hair opens quickly. Every minute past that causes [[over-processing]]: frizzy or broken hairs, and sometimes you only see it days later. So the first treatment is always at the short time, and you lengthen it only when you see it was not enough."
+  },
+  "prep": {
+    "cards": [
+      [
+        "48 hours before",
+        "A [[patch test]] following 16.16 with the lamination products."
+      ],
+      [
+        "At the appointment",
+        "No retinol, acids or exfoliation around the brows for a few days before. No brow wax in the same week. She comes without brow make-up."
+      ]
+    ],
+    "why": "<b>Why no retinol:</b> retinol thins the skin. The products are strong, and on thin skin they burn and irritate."
+  },
+  "equipment": [
+    "Brow lamination products from the same range: step 1, step 2 and a nourishing product if there is one. Only products made and labelled for brows or lashes, for professional use, never hair perming lotion",
+    "Adhesive or setting gel for the hairs, from the range",
+    "Barrier cream for the skin",
+    "Disposable brushes and sticks",
+    "Cling film or a cover as the manufacturer says",
+    "Cotton wool pads and water",
+    "Disposable gloves, timer",
+    "[[sterile eyewash solution]] on the trolley"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "brows-lashes"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and test",
+      "text": "The client fills in the {{form:general}}, the {{form:brows-lashes}} and the {{form:treatment-consent}}. Ask about retinol, peels, recent waxing and pregnancy. Check the patch test site.",
+      "why": "<b>Why ask about waxing:</b> brow wax in the last few days leaves the skin open, and the products will burn.",
+      "check": "The test is negative and there is no reason to postpone.",
+      "stop": "Something on the \"when not to treat\" list applies: do not start."
+    },
+    {
+      "title": "Assessing the hair",
+      "text": "Brush and look: fine or thick, fair or dark, tinted or not, any broken hairs. Choose a column in the table.",
+      "why": "<b>Why assess first:</b> the time is set by the hair. The same time for fine hair and thick hair will frizz one or not work on the other.",
+      "check": "The column is chosen and written down."
+    },
+    {
+      "title": "Cleansing and protection",
+      "text": "Clean off oil and make-up. Apply barrier cream to the skin around the brow, without touching the hairs.",
+      "why": "<b>Why on the skin and not the hairs:</b> cream on the hairs blocks the product, and the result is uneven.",
+      "check": "The skin is protected, the hairs are clean."
+    },
+    {
+      "title": "Step 1",
+      "text": "Apply the softening lotion to the hairs only, and brush them in the direction you want, usually up and to the side. Cover as the manufacturer says and start the timer.",
+      "why": "<b>Why cover:</b> the cover keeps warmth and moisture even, and the product works evenly. Time and cover only as the manufacturer says.",
+      "check": "The hairs are in place and the timer is running.",
+      "stop": "Burning or strong stinging on the skin: remove at once with water."
+    },
+    {
+      "title": "Flexibility check and removal",
+      "text": "Before the time is up, gently try to bend a few of the thick hairs. When they are flexible, remove the product with a dry pad, without rubbing.",
+      "why": "<b>Why check before the end:</b> fine hair can be ready before the timer runs out. What is ready, you remove, so as not to cause over-processing.",
+      "check": "The hairs are flexible, the product is off.",
+      "stop": "Hairs are breaking or frizzy: remove step 1 at once, apply the fixer for the manufacturer's shortest time to close the bonds, and do not add time. Record it."
+    },
+    {
+      "title": "Step 2 and setting",
+      "text": "Apply the fixer to the hairs, in the same direction, and wait as the manufacturer says. Remove it. If there is a nourishing product, apply it as the manufacturer says.",
+      "why": "<b>Why the fixer is a must:</b> without step 2 the bonds stay open, and the hairs weaken and break.",
+      "check": "The hairs are set in the new direction."
+    },
+    {
+      "title": "Finishing and records",
+      "text": "Brush, and a mirror for the client. Write down the column, the times and the result.",
+      "why": "<b>Why write down the times:</b> next time you start from the same times and adjust by the result.",
+      "check": "She is happy and the record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "24 hours with no water, no steam, sauna or swimming pool, and no make-up on the brows",
+      "A few days with no retinol, acids or exfoliation around the brows, and no self-tan on the face",
+      "Brush every morning in the new direction",
+      "Itching, redness or swelling: rinse with water and call the salon"
+    ],
+    "why": "<b>Why no water for a day:</b> the bonds keep settling in the first few hours. Water and steam can send the hairs back to their old direction."
+  },
+  "doctor": "Refer her to a doctor if there is: redness, swelling, itching or blisters on the brows or eyelids that do not settle (to her GP, or NHS 111 (NHS 24 in Scotland) if it is urgent). Product that has got into the eye: rinse at once with plenty of water or eyewash and go to A&E, especially with redness, pain, sensitivity to light or blurred vision. Shortness of breath or swelling of the lips and throat: call 999 immediately.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "About every 4–6 weeks, depending on how fast the hairs are replaced. Do not repeat before the hair has been replaced."
+      ],
+      [
+        "Records you must keep",
+        "The patch test result, hair type, column, time for each step, result and reaction."
+      ]
+    ],
+    "why": "<b>Why not repeat early:</b> lamination on hairs that have already been laminated is almost always over-processing."
+  },
+  "tip": "UK note: brow lamination lotions are perming products (commonly thioglycolate-based). Use only a product labelled for brows or lashes and for professional use, and follow its UK label for timing and the patch test. If the fixer contains hydrogen peroxide, eyelash products may contain no more than 2%.\n\nPhotograph the brow at the end, and again when she comes back after a few weeks. The second photo tells you whether the time was right: frizzy hairs mean less time. Hairs that went quickly back to their old direction mean you can use a little more, within the manufacturer's limits.",
+  "glossary": [
+    [
+      "brow lamination",
+      "A chemical perm for the brow: a first product softens the bonds inside the hair, the hairs are set in a new direction, and a second product fixes them."
+    ],
+    [
+      "softening lotion (step 1)",
+      "The first product in lamination and lifting. It opens the bonds inside the hair so that it can be bent."
+    ],
+    [
+      "fixer (step 2)",
+      "The second product. It closes the bonds in the hair again in the new shape."
+    ],
+    [
+      "over-processing",
+      "Leaving the product on too long. The hair becomes frizzy, dry or broken, and sometimes this only shows days or weeks later."
+    ],
+    [
+      "patch test",
+      "Applying a little of the mixed product to a small spot behind the ear or in the crook of the elbow and waiting as the manufacturer directs, usually 48 hours, before the first treatment and after a long break."
+    ],
+    [
+      "sterile eyewash solution",
+      "Sterile saline for rinsing the eyes. A sealed, in-date bottle is always on the trolley for every lash or brow treatment."
+    ],
+    [
+      "growth cycle",
+      "Each hair grows, rests and falls out at its own pace. So the result of a tint, lamination or lift lasts roughly a few weeks, until the hairs are replaced."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest and burns quickly, type VI the darkest. The darker the skin, the more easily irritation leaves a mark."
+    ],
+    [
+      "permanent make-up",
+      "Pigment implanted into the skin with needles to draw a brow or a line. After every session the skin must heal completely before any treatment in the area."
+    ]
+  ],
+  "purpose": "To set the brow hairs in a new direction for a few weeks, without burning the hair and without irritating the skin.",
+  "sources": [
+    "California cosmetology board guidance on lash lifting and lamination: patch test, contact lenses, eyewash, products for eye use only",
+    "Manufacturers' guides to lash lifting and lamination: the logic of processing times by hair type, shield size, aftercare (no numbers, no wording copied)",
+    "A manufacturer's timing sheet for cysteamine-based lamination: hair assessment and step 2 matched to step 1 (no numbers)",
+    "Lash product manufacturers' safety data sheets: first aid for eye contact"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45–60 minutes"
+    ],
+    [
+      "Depth",
+      "The structure of the hair"
+    ],
+    [
+      "Skin types",
+      "All, after a patch test"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No"
+    ],
+    [
+      "Frequency",
+      "About every 4–6 weeks"
+    ],
+    [
+      "Level",
+      "Advanced, with training"
+    ]
+  ],
+  "mistakes": [
+    [
+      "The same time for every client",
+      "The time follows the hair, and the first time it is the shortest."
+    ],
+    [
+      "Waiting for the timer without checking flexibility",
+      "Check before the time is up and remove what is ready."
+    ],
+    [
+      "Using a hair perming solution",
+      "Only products made for brows and lashes."
+    ],
+    [
+      "Lamination again after two weeks",
+      "Wait for the hair to be replaced."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Your brows are fine, so we will start with the shortest time. If it comes out too subtle, we will go longer next time.\""
+    ],
+    [
+      "During",
+      "\"You should feel a little coolness or nothing at all. If it burns, tell me.\""
+    ],
+    [
+      "After",
+      "\"No water and no sauna until tomorrow. In the morning, brush them upwards with a clean brush.\""
+    ]
+  ]
+}
