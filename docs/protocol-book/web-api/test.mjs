@@ -107,7 +107,7 @@ await t('payment cookie seal: round trip, tamper, wrong secret', () => {
 });
 
 // ---------- handlers with mocked Grow / Gumroad ----------
-const ENV_KEYS = ['PB_PERSONAL_CODES', 'PB_CODE_SECRET', 'PB_REVOKED', 'PB_PRICE', 'GROW_API_BASE', 'GROW_USER_ID', 'GROW_PAGE_CODE', 'PB_GUMROAD_PRODUCT_ID', 'PB_SITE_URL', 'PB_CONTACT_URL'];
+const ENV_KEYS = ['PB_PERSONAL_CODES', 'PB_CODE_SECRET', 'PB_REVOKED', 'PB_PRICE', 'GROW_API_BASE', 'GROW_USER_ID', 'GROW_PAGE_CODE', 'GROW_API_KEY', 'PB_GUMROAD_PRODUCT_ID', 'PB_SITE_URL', 'PB_CONTACT_URL'];
 const setEnv = o => { for (const k of ENV_KEYS) delete process.env[k]; Object.assign(process.env, o); };
 const GROW_ON = { PB_PERSONAL_CODES: '1', PB_CODE_SECRET: SECRET, PB_PRICE: '290', GROW_API_BASE: 'https://grow.mock', GROW_USER_ID: 'u1', GROW_PAGE_CODE: 'pc1', PB_SITE_URL: 'https://book.example' };
 const calls = [];
@@ -162,6 +162,15 @@ await t('buy: form, validation, then Grow process and encrypted cookie', async (
   const sent = calls[0].body;
   assert.equal(sent.successUrl, 'https://book.example/api/thanks?r=1'); assert.equal(sent.notifyUrl, 'https://book.example/api/notify');
   assert.equal(sent.sum, '290'); assert.equal(sent['pageField[phone]'], '0501234567'); assert.equal(sent.pageCode, 'pc1'); assert.equal(sent.userId, 'u1');
+});
+
+await t('Kalmea credentials: base with the path is not doubled, platform apiKey goes in the body', async () => {
+  setEnv({ ...GROW_ON, GROW_API_BASE: 'https://grow.mock/api/light/server/1.0/', GROW_API_KEY: 'k-platform' }); calls.length = 0;
+  const r = await buy.POST(req('/api/buy', { method: 'POST', body: new URLSearchParams({ fullName: 'דנה כהן', phone: '0501234567' }) }));
+  assert.equal(r.status, 303); assert.equal(calls[0].url, 'https://grow.mock/api/light/server/1.0/createPaymentProcess'); assert.equal(calls[0].body.apiKey, 'k-platform');
+  setEnv(GROW_ON); calls.length = 0;
+  await buy.POST(req('/api/buy', { method: 'POST', body: new URLSearchParams({ fullName: 'דנה כהן', phone: '0501234567' }) }));
+  assert.equal(calls[0].body.apiKey, undefined);
 });
 
 const withCookie = path => req(path, { headers: { cookie: 'x=1; __Host-pb_proc=' + cookieVal } });

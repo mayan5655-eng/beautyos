@@ -42,7 +42,8 @@ Files are `.mjs` because the site has no `package.json` with `"type": "module"` 
 | `PB_PERSONAL_CODES` | Grow flow | `1` turns it on. Anything else: `/api/buy`, `/api/thanks`, `/api/notify` answer 404 |
 | `PB_CODE_SECRET` | everything | Random, at least 32 characters. Never change it after launch: every code depends on it |
 | `PB_PRICE` | Grow flow | Price in shekels. Approved: `179` at launch (regular price `249`, kept in `price.json` for the landing page). Also the minimum paid sum accepted |
-| `GROW_API_BASE` | Grow flow | Grow server base URL, without a path. Sandbox: `https://sandbox.meshulam.co.il`. Production: ask Grow (UNVERIFIED) |
+| `GROW_API_BASE` | Grow flow | Grow server base URL, with or without `/api/light/server/1.0`. Use the same value as the Kalmea Vercel project |
+| `GROW_API_KEY` | Grow flow, optional | The Kalmea platform key (same value as in the Kalmea project). Sent as a body field `apiKey`, as Kalmea does |
 | `GROW_USER_ID` | Grow flow | From Grow support |
 | `GROW_PAGE_CODE` | Grow flow | From Grow support, the payment page or method used for the book |
 | `PB_PRODUCT_DESC` | optional | Description on the Grow transaction. Default `התנ״ך של הקוסמטיקאית, מהדורת הטלפון` |
@@ -57,6 +58,8 @@ site. Unset: the build is byte for byte what it is today.
 ## הגדרה חד פעמית (לבעלת העסק)
 
 ### מכירה בישראל דרך Grow
+
+עדכון דצמבר 2026: Grow אישרו שאין צורך לפתוח משהו חדש, החיבור של Kalmea משמש גם לספר. מעתיקים מהפרויקט של Kalmea ב Vercel את הערכים של `GROW_API_KEY`, `GROW_API_BASE` ו `GROW_PAGE_CODE`, ומוסיפים `GROW_USER_ID` של העסק שלך ב Grow.
 
 1. לפנות לתמיכה של Grow ולבקש חיבור API לדף תשלום (Light API, יצירת תהליך תשלום מהשרת). לבקש מהם:
    מזהה משתמש (userId), קוד דף (pageCode) לדף שישמש למכירת הספר, וכתובת השרת לסביבת הייצור.

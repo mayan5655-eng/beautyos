@@ -1,11 +1,14 @@
 // Grow (formerly Meshulam) server calls. UNVERIFIED against a live account: no credentials existed when this was written.
 // Endpoints and field names come from developers.grow.business (see web-api/README.md for the exact pages).
 // All Grow calls are POST multipart/form-data from the server only (Grow blocks browser calls).
-const BASE = env => String(env.GROW_API_BASE || '').replace(/\/+$/, '') + '/api/light/server/1.0/';
+// Same Grow credentials as Kalmea (Grow, Dec 2026: "no need to open anything new, you already built it through KALMEA").
+// GROW_API_BASE may be given with or without the /api/light/server/1.0 path (Kalmea's value includes it).
+const BASE = env => String(env.GROW_API_BASE || '').replace(/\/+$/, '').replace(/\/api\/light\/server\/1\.0$/, '') + '/api/light/server/1.0/';
 
 async function call(env, method, fields) {
   const fd = new FormData();
   for (const [k, v] of Object.entries(fields)) if (v !== undefined && v !== null && v !== '') fd.append(k, String(v));
+  if (env.GROW_API_KEY) fd.append('apiKey', String(env.GROW_API_KEY)); // platform key, as Kalmea sends it: a body field (Grow refuses a header, error 701)
   const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 12000);
   try {
     const r = await fetch(BASE(env) + method, { method: 'POST', body: fd, signal: ctl.signal });
