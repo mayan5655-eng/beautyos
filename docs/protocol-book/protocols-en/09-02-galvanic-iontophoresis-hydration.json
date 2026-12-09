@@ -1,0 +1,355 @@
+{
+  "id": "09-02-galvanic-iontophoresis-hydration",
+  "chapter": 9,
+  "chapterTitle": "Devices: currents (galvanic, high frequency, microcurrent, RF)",
+  "number": "9.2",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Galvanic iontophoresis for hydration",
+  "subtitle": "A weak galvanic current helps a water-based hydrating serum into the upper layers of the skin. For skin that lacks water and feels tight.",
+  "tags": [
+    "Depth: skin surface only",
+    "45–60 minutes",
+    "Dehydrated skin",
+    "Every 2–4 weeks"
+  ],
+  "what": {
+    "text": "Some ingredients in a serum carry an electrical charge. When you pass a [[galvanic current]] with the same charge, the current pushes them into the upper layers of the skin (the professional term is [[iontophoresis]]). In this treatment you use a hydrating serum, for example with [[hyaluronic acid]], on the pole the manufacturer states on the serum.",
+    "why": "<b>In practice:</b> the serum is absorbed better than when it is simply applied, and the skin looks plump and soft at the end of the treatment. It does not replace home care: dehydrated skin needs moisture every day, and the treatment gives it a boost."
+  },
+  "suits": [
+    "Dehydrated skin: feels tight after cleansing, looks dull, with fine lines that disappear when cream is applied",
+    "Skin that is oily and dehydrated at the same time (oil on the surface, lacking water underneath)",
+    "Skin after winter, flights or air conditioning",
+    "All skin tones"
+  ],
+  "contra": {
+    "items": [
+      "A pacemaker, defibrillator or any implanted electronic device (insulin pump, nerve stimulator): the current can disrupt how it works. She has manual treatment only",
+      "Metal in the body in the treatment area (screws, plates or metal implants in the face and jaw, a fixed brace on the teeth): metal concentrates the current and can heat up and burn",
+      "Epilepsy or a history of seizures: electrical stimulation can trigger a seizure",
+      "Pregnancy and breastfeeding: no treatment with current. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Heart disease or uncontrolled high blood pressure: do not pass current through the body",
+      "Active cancer, or recent chemotherapy or radiotherapy: no device treatment",
+      "Reduced sensation in the area (for example diabetes with nerve damage): she will not feel if something is burning",
+      "An open wound, infection, rash or active herpes in the area: the current irritates and spreads it",
+      "Very sensitive or irritated skin, prominent dilated capillaries, active [[rosacea]] or [[oedema]] in the area: the current increases redness and swelling",
+      "Surgery in the area in the last six months, or a silicone implant in the area: the tissue is still healing",
+      "Thrombosis (a blood clot) or an inflamed vein: do not pass current through the body",
+      "[[isotretinoin]] (acne tablets) in the last six months: the skin is thin and injures easily"
+    ],
+    "why": "<b>Why:</b> electric current passes through the body, not only through the skin. It disrupts implanted devices, concentrates in metal, and can trigger a seizure in someone prone to them. In pregnancy you do no device treatment at all: there is no proof of harm, but there is no proof of safety either.",
+    "adapt": [
+      "Metal fillings in the teeth: a metallic taste in the mouth is a familiar sensation with galvanic. Explain it beforehand, and if it is strong, lower the intensity",
+      "Darker skin ([[Fitzpatrick scale]] IV–VI) or a first time on the device: work in the stricter column",
+      "Very dry, cracked or peeling skin: first rebuild its protective layer with home care. On cracked skin the current concentrates and can burn"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group by the thickness of the skin, how dry it is, the [[Fitzpatrick scale]] and what you saw in the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Thin or very dry skin, darker skin (Fitzpatrick IV–VI), an older client, or a first time on the device.",
+      "m": "Normal or combination skin that lacks water and has already had galvanic with no reaction.",
+      "r": "Thick, oily skin that lacks water and has had several treatments with no reaction."
+    },
+    "rows": [
+      [
+        "No retinol or acids beforehand",
+        "7 days",
+        "5 days",
+        "3 days"
+      ],
+      [
+        "Exfoliation before the current",
+        "No exfoliation",
+        "Gentle enzyme",
+        "Enzyme or gommage"
+      ],
+      [
+        "Intensity at the first treatment",
+        "The manufacturer's lowest",
+        "Low, following the manufacturer",
+        "Low, following the manufacturer"
+      ],
+      [
+        "Raising the intensity",
+        "Only until the client feels something",
+        "Up to a light tingle",
+        "Up to a light tingle and no more"
+      ],
+      [
+        "Time with current",
+        "The manufacturer's low end",
+        "Within the manufacturer's range",
+        "Within the manufacturer's range"
+      ],
+      [
+        "Mask afterwards",
+        "Calming alginate",
+        "Alginate or hydrating gel",
+        "Hydrating gel"
+      ],
+      [
+        "Interval between treatments",
+        "4 weeks",
+        "3–4 weeks",
+        "2–3 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> on very dry or thin skin the current is felt more, and the skin's protective layer is weak anyway. On darker skin mild irritation can leave a mark ([[PIH]]). The exact settings always follow the manufacturer and your training."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask about a pacemaker, metal in the body, epilepsy and pregnancy. Ask her not to apply retinol or acids, following the table, and not to exfoliate at home."
+      ],
+      [
+        "The serum",
+        "Check on the packaging that it is water-based, that it is intended for iontophoresis, and which pole it works on."
+      ]
+    ],
+    "why": "<b>Why check the serum:</b> a serum on the wrong pole does not go in, and a serum with oil or alcohol blocks the current or irritates."
+  },
+  "equipment": [
+    "Galvanic device with a polarity switch, a passive electrode and an active electrode (roller or ball)",
+    "Water-based hydrating serum intended for iontophoresis, with its pole marked",
+    "A calming water-based serum suitable for the positive pole, for finishing if the main serum is for the negative pole",
+    "Gauze and cotton pads, a small bowl of water",
+    "Water-based cleanser, gentle enzyme exfoliant",
+    "Alginate or hydrating gel mask, moisturiser, SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "devices"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and consent",
+      "text": "The client fills in the {{form:general}} and the {{form:devices}}. You fill in the {{form:skin-assessment}} and go through the \"when not to treat\" list together, question by question: pacemaker, metal in the body, epilepsy, pregnancy and breastfeeding. The client signs the {{form:treatment-consent}}.",
+      "why": "<b>Why every time:</b> a pacemaker, a pregnancy or an operation with screws can appear between one treatment and the next. A regular client will not always mention it herself.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "She has a pacemaker or an implanted device, she is pregnant or breastfeeding, or she is not sure whether she has metal in her body."
+    },
+    {
+      "title": "No metal",
+      "text": "The client takes off earrings, necklaces, piercings and hair clips, and you take off rings and your watch. Hair tied back with a headband.",
+      "why": "<b>Why:</b> metal draws the current towards it. An earring or ring near the area can heat up or give a small electric sting.",
+      "check": "Neither of you is wearing jewellery, and the hair is covered.",
+      "stop": "A piercing that will not come out: do not work in its area."
+    },
+    {
+      "title": "Cleansing and drying",
+      "text": "Remove make-up and cleanse with a water-based cleanser, with no oil. Remove all residue and pat dry gently.",
+      "why": "<b>Why no oil:</b> oil and silicone block the current. The work is uneven, and where the current does pass, it concentrates.",
+      "check": "The skin is completely clean, with no film of oil and no make-up residue.",
+      "stop": "After cleansing you find a wound, a rash or a mole that has changed: do not treat the area, and refer to a doctor."
+    },
+    {
+      "title": "Gentle exfoliation, following the table",
+      "text": "In the standard and less strict columns: an enzyme exfoliant, or an exfoliant you roll off the skin with your fingers ([[gommage]]), for a short time. In the stricter column, skip it. Remove thoroughly and pat dry.",
+      "why": "<b>Why:</b> a thick layer of dead cells makes it hard for the serum to go in. But on very dry skin exfoliation weakens the protective layer, so there you leave it out.",
+      "check": "The skin is smooth and clean, with no redness.",
+      "stop": "Burning or redness: remove with lukewarm water and skip the current today."
+    },
+    {
+      "title": "The passive electrode",
+      "text": "Wrap the handle that closes the electrical circuit (the [[passive electrode]]) in damp gauze. The client holds it in her hand throughout the treatment, or it lies under her shoulder, following the manufacturer.",
+      "why": "<b>Why damp:</b> dry gauze does not conduct current. Contact is lost, or the current concentrates in one spot on the hand and tingles.",
+      "check": "Contact is steady across the whole palm, and the gauze is damp.",
+      "stop": "The client feels heat or burning in her hand: lower the intensity and dampen the gauze again."
+    },
+    {
+      "title": "Checking the device",
+      "text": "Check that the cable and handle are intact, the electrodes are clean and disinfected, and the intensity is at zero before you switch on. Check that you know which switch sets the [[polarity]] and that it is in the right position. Choose the settings following the manufacturer's instructions and your training, and at the first treatment start from the lowest.",
+      "why": "<b>Why intensity at zero:</b> switching on at high intensity when the electrode is already on the skin gives a small electric shock, and the client will be startled and lose trust in the treatment.",
+      "check": "The device works properly and the intensity is at zero.",
+      "stop": "A damaged cable, a cracked electrode or a device that heats up: do not use it."
+    },
+    {
+      "title": "Applying the serum",
+      "text": "Apply the hydrating serum to one area at a time, in a generous layer. The skin must stay moist throughout the work.",
+      "why": "<b>Why moist:</b> the serum is both the active product and the conductor. When it dries, the current concentrates and tingles.",
+      "check": "The area is shiny and moist.",
+      "stop": "Burning from the serum itself, even before the current: remove it and do not use it."
+    },
+    {
+      "title": "Iontophoresis",
+      "text": "Select the pole marked on the serum. Place the roller on the skin, and only then raise the intensity slowly, up to a light tingle at most. Glide from the centre outwards in a continuous movement: forehead, cheeks, chin, jawline, for the time the manufacturer recommends. Add serum when the skin dries. At the end, turn down to zero and only then lift off.",
+      "illustration": "face-passes.svg",
+      "why": "<b>Why the serum's pole:</b> like charges repel. The right pole pushes the product into the skin, and the opposite pole draws it out.",
+      "check": "A light, even tingle, and the client is relaxed.",
+      "stop": "Burning, pain or a strong red patch in one spot: turn down to zero at once."
+    },
+    {
+      "title": "If you worked on the negative pole: finish on the positive",
+      "text": "If the serum was marked for the negative pole, switch to the positive pole. Apply a thin layer of a calming water-based serum suitable for this pole, and glide at low intensity over the whole treated area, for a short time following the manufacturer. Turn down to zero and only then lift off.",
+      "why": "<b>Why:</b> the negative pole leaves the skin alkaline and irritated. The positive pole calms it and restores its acidity, as in 9.1.",
+      "check": "The skin is calm and the redness is fading.",
+      "stop": "Burning or a red patch in one spot: turn down to zero at once."
+    },
+    {
+      "title": "Hydrating mask",
+      "text": "An alginate or hydrating gel mask following the table, avoiding the eye and lip area, for the time the manufacturer recommends.",
+      "why": "<b>Why a mask now:</b> the mask seals the serum under a layer and stops water evaporating from the skin.",
+      "check": "The layer is even and well away from the eyes.",
+      "stop": "Itching or burning: remove at once."
+    },
+    {
+      "title": "Finish: moisture and protection",
+      "text": "Remove the mask, and apply a moisturiser suited to the skin type and SPF 30 or higher.",
+      "why": "<b>Why protection:</b> after any device work the skin is a little more sensitive, and any sun mark in the next few days will stand out.",
+      "check": "The skin is calm, and the client knows what to do at home."
+    },
+    {
+      "title": "Cleaning the device and records",
+      "text": "Switch off the device. Clean and disinfect the roller, the passive electrode and the cables following the manufacturer's instructions. Write on the client's record card: the serum, the pole, the time, the settings you chose and how the skin reacted.",
+      "why": "<b>Why keep records:</b> at the next treatment you will know where to carry on from, and if there is ever a complaint, your records protect you.",
+      "check": "The equipment is clean and ready for the next client, and the record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "Moisturiser morning and evening, even on oily skin",
+      "Drink water during the day",
+      "For two days: no home exfoliation or acids",
+      "No very hot showers or sauna until tomorrow",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why at home:</b> the treatment brings moisture into the upper layers, but dehydrated skin loses water every day. Without a regular moisturiser the tight feeling comes back within a few days."
+  },
+  "doctor": "A burn, a blister, or a white or dark mark that remains after the treatment. Redness, swelling or burning that has not passed within 48 hours. Signs of infection: local heat, pus, pain that is getting worse. A mole that has changed in colour, shape or size. Record it, photograph it and refer to a doctor.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 2–4 weeks following the table, especially in winter and when the seasons change."
+      ],
+      [
+        "Records you must keep",
+        "At every treatment: which serum, on which pole, for how long, the settings you chose, and how the skin felt and looked at the end."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> this shows whether the moisture lasts longer between treatments, and that is what shows the home care is working."
+  },
+  "tip": "Oily skin can be dehydrated. If the client says her skin is \"oily but tight\", she is exactly the client for this treatment, and she usually skips moisturiser at home. That is the first thing to change.",
+  "glossary": [
+    [
+      "galvanic current",
+      "A very weak direct current that flows in one direction between two electrodes. Used to soften blockages and to infuse water-based products."
+    ],
+    [
+      "iontophoresis",
+      "Infusing a water-soluble active ingredient into the upper layers of the skin with galvanic current. The ingredient is pushed away from the pole with the same charge."
+    ],
+    [
+      "hyaluronic acid",
+      "A substance found naturally in the skin that holds water. In a serum it gives instant moisture and a plump look."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. It reacts strongly to heat, friction and irritation."
+    ],
+    [
+      "oedema",
+      "A build-up of fluid in the tissue that causes swelling."
+    ],
+    [
+      "isotretinoin",
+      "A prescription medicine for severe acne. It thins the skin and slows healing for up to six months after stopping."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns. It helps predict the risk of marks."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ],
+    [
+      "passive electrode",
+      "A metal handle, wrapped in damp gauze, that the client holds in her hand or that lies under her shoulder. It closes the electrical circuit."
+    ],
+    [
+      "polarity",
+      "The direction of the galvanic current. On the negative pole (minus) the skin softens and opens. On the positive pole (plus) the skin calms, tightens and returns to its natural acidity."
+    ],
+    [
+      "gommage",
+      "An exfoliant in a cream or gel that dries on the skin and is rolled off with the fingers, removing dead cells without grains."
+    ]
+  ],
+  "purpose": "To bring a water-based hydrating serum into the upper layers of the skin with galvanic current, and seal it in with a mask.",
+  "sources": [
+    "Operating manuals from galvanic device manufacturers: polarity, passive electrode, finishing on the positive pole (background research, no wording copied)",
+    "A technical training booklet from a professional skincare brand on salon devices: electrical contraindications and order of work",
+    "A review of iontophoresis in cosmetics (2023) and a controlled study of tranexamic acid with iontophoresis (PMC11344540)",
+    "Collected protocols from professional skincare brands (background research, no wording copied)",
+    "Trivedi et al. 2017, Dermatologic treatments in pregnancy and lactation (PMC5418954), and a review of aesthetic treatments in pregnancy (PMC9364454)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45–60 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Dehydrated, all skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "Every 2–4 weeks"
+    ],
+    [
+      "Level",
+      "Advanced, with galvanic training"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Serum that has dried on the skin",
+      "Add serum every time the skin stops shining."
+    ],
+    [
+      "A serum with oil, or one not intended for iontophoresis",
+      "Only a water-based serum with a pole stated by the manufacturer."
+    ],
+    [
+      "Switching on when the electrode is already on the skin",
+      "Intensity at zero, place it on the skin, and only then raise it slowly."
+    ],
+    [
+      "Lifting the electrode while the current is running",
+      "Turn down to zero, and only then lift off."
+    ],
+    [
+      "Skipping the question about a pacemaker and metal with a regular client",
+      "Ask at every treatment. Things change."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"The device helps the serum into the upper layers of your skin. You might feel a small tingle, and if anything burns, tell me.\""
+    ],
+    [
+      "During",
+      "\"Now a hydrating mask. You can close your eyes and rest.\""
+    ],
+    [
+      "After",
+      "\"Your skin has taken in a lot of water today. To make it last, moisturiser morning and evening, and sunscreen in the morning.\""
+    ]
+  ]
+}

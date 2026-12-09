@@ -17,3 +17,5 @@
 - 8.10: table intervals by column are 3-4, 2-3 and 2 weeks, but the series card and glance say every 2-3 weeks.
 - 8.19-8.23: acids after treatment disagree: table "After" row says 24 h (48 h stricter), aftercare says 3-5 days, "say" lines say tomorrow (8.19) vs three to five days (8.21, 8.22).
 - 8.23: subtitle and script say twenty minutes, tags and glance say 20-30 minutes.
+- 8.33: "one exfoliating device only" counts the ultrasonic scrubber as exfoliating, but the optional extractions step softens with the scrubber after exfoliation.
+- 8.32: a changed mole or spot is listed twice in contraindications.

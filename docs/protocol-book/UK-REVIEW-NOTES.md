@@ -253,3 +253,15 @@ All twelve are uk_scope `ok`, so none has a "UK prerequisites" paragraph.
 - 8.13 `steps.0` asks whether marks followed pregnancy or "the contraceptive pill"; 8.13 refers melasma to a dermatologist (no UK route added).
 - 8.18: metal dental fillings or a bridge are treated as "stricter column only, or no galvanic", while heart disease, uncontrolled blood pressure and epilepsy are "no current". These are the book's own conservative rules, not cited regulations.
 - New glossary labels in this batch: water-based serum (8.15), galvanic, iontophoresis, passive electrode (8.18), capsule (8.19, 8.20), ultrasonic scrubber (8.21–8.23). Spatula is used for the scrubber blade in client-facing lines, matching chapter 8 usage.
+
+# UK reviewer notes: protocols 8.24–8.33
+
+- 8.25, 8.26, 8.31, 8.33 (uk_scope `licence`): `tip` now opens with a "UK prerequisites:" paragraph (proposed English licensing scheme, Health and Care Act 2022, not in force, proposed 18+, devolved nations differ). 8.25 is low confidence: it says ultrasonic infusion "may count as no-needle mesotherapy under the proposals". 8.33 adds that each device step follows its own protocol's UK note, and that a single hybrid device combining two or more technologies may fall into a higher-risk tier. Please confirm the wording.
+- 8.24, 8.27, 8.28, 8.29, 8.30, 8.32 (`ok`): translated only.
+- Israeli Ministry of Health rules in body text (blade disinfection level in 8.24/8.25, "blade scraping counts as skin penetration" and "instruments that penetrated the skin are never reused" in 8.29–8.32) are rewritten as "the hygiene specification this book follows (1.16)". The UK reviewer may want to add the UK basis (local authority skin-piercing/special treatment rules) where relevant.
+- Sources: Israeli Ministry of Health specification kept and marked "(Israel, 2021)". In 8.33 "user guide from an Israeli manufacturer" became "User guide from a device manufacturer (Israel)". The California dermaplaning notice is named as the California Board of Barbering and Cosmetology. Please check that name.
+- Season rows ("Autumn–winter" / "All year with SPF 50") in 8.26, 8.32 and 8.33 are kept as written.
+- Terms to keep consistent with 8.19–8.23 (other batches): "ultrasonic scrubber", "ultrasonic infusion", "water-based serum", "oxygenation capsule" (Hebrew "oxidation capsule", 8.19), "mechanical vacuum massage" (8.28, brand name avoided), "vellus hair" (Hebrew "fluffy hair", glossary says the trade term is vellus), "sharps container", "disinfection" (glossary label, lowercase).
+- 8.25 tip: the Hebrew says silicone shows up "in the English ingredient list" as dimethicone. This is now "silicone usually appears as dimethicone".
+- Possible inconsistency in the Hebrew (8.33): the "one exfoliating device only" rule lists the ultrasonic scrubber as an exfoliating device, but the optional extractions step softens with the scrubber (8.24) after the exfoliation step. Translated as written.
+- 8.32: the contraindications list "a mole or spot that has changed" and also "a pigmented mark that has changed, grown or bleeds". The near-duplicate is in the Hebrew and is translated as written.
