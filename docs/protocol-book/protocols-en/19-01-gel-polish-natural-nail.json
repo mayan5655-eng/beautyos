@@ -1,0 +1,367 @@
+{
+  "id": "19-01-gel-polish-natural-nail",
+  "chapter": 19,
+  "chapterTitle": "Gel, extensions, acrylic and removal",
+  "number": "19.1",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Gel polish on the natural nail",
+  "subtitle": "The basis of all the gel work in this chapter: preparing the plate without wearing it down, thin coats that do not touch the skin, and full curing in the lamp the manufacturer matched to the gel.",
+  "tags": [
+    "Depth: on the nail plate only",
+    "60 minutes",
+    "All skin types",
+    "Every 2–3 weeks"
+  ],
+  "purpose": "To coat a natural nail in gel polish that lasts, without weakening the plate and without the product touching the skin.",
+  "glance": [
+    [
+      "Time",
+      "60 minutes"
+    ],
+    [
+      "Depth",
+      "On the nail plate only"
+    ],
+    [
+      "Skin types",
+      "All, darker skin in the stricter column"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "After a conversation, with good ventilation"
+    ],
+    [
+      "Frequency",
+      "Every 2–3 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "what": {
+    "text": "Gel polish is a polish that hardens only under the light of a [[curing lamp]]. It is made from [[acrylates]]: while it is in the bottle it is a liquid, and in the lamp it turns into a hard, glossy layer. You apply a base, two coats of colour and a top coat, and each coat is cured before the next.",
+    "why": "<b>Why it works:</b> gel that has cured right through sticks well and does not irritate. The problems start when the coat is too thick, the lamp does not match, or the product touches the skin. That is where liquid [[monomer]] is left behind, and it is the main cause of allergy."
+  },
+  "suits": [
+    "Most clients with healthy natural nails",
+    "A client who wants colour that lasts 2–3 weeks without peeling",
+    "Short to medium nails with no cracks",
+    "Darker skin ([[Fitzpatrick scale]] IV–VI), with gentle work next to the fold"
+  ],
+  "contra": {
+    "items": [
+      "A known allergy to gel or acrylic, or a reaction in the past (itching, swelling, cracks or blisters around the nail or on the eyelids): no coating. Regular polish or nail care only, and continue following 19.20",
+      "Inflammation of the [[nail fold]] (red, hot, swollen, painful, perhaps pus): do not treat the finger, and refer her to her GP the same day (see 18.21)",
+      "A thick, yellow, green or crumbling nail: no coating, and refer her (see 18.19 and 18.20)",
+      "A cut, open wound or bleeding crack on the finger: do not work on the finger until it has closed",
+      "A nail lifting from its bed ([[onycholysis]]): do not coat the lifted area (see 18.18)",
+      "A wart on the finger or next to the nail: work around it and refer her (see 18.24)"
+    ],
+    "why": "<b>Why:</b> gel seals the plate. Under a sealed coat an infection or fungus goes on growing unseen, and a client with an allergy reacts more strongly with every exposure.",
+    "adapt": [
+      "A thin or soft nail, or one after years of gel: preparation with almost no buffing, and move on to rehab (19.17)",
+      "Eczema or psoriasis on the hands: only on calm, unbroken skin, and leave a wider gap from the skin (see 18.23)",
+      "Medicines that increase sensitivity to the sun: sunscreen on the backs of the hands before the lamp, or fingerless lamp gloves",
+      "Darker skin ([[Fitzpatrick scale]] IV–VI): a scratch or a heat burn in the fold can leave a dark mark ([[PIH]]). Work in the stricter column",
+      "Pregnancy and breastfeeding: only after a conversation. Extraction running and good ventilation, and check that the smell does not bother her. If she has nausea, switch to regular polish or postpone"
+    ]
+  },
+  "adjust": {
+    "intro": "The gel itself is the same for everyone. What changes is how much you work on the plate and the fold. Before anything else, decide which group the client belongs to by the [[Fitzpatrick scale]], the form and what you see when you check her hands. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "A thin or soft nail, dry or cracked skin around the nail, a history of eczema, darker skin (Fitzpatrick IV–VI), a client new to gel, pregnancy and breastfeeding.",
+      "m": "A nail of normal thickness, fair to medium skin (Fitzpatrick II–III), no previous reaction.",
+      "r": "A thick, strong nail in a regular client who has had gel with no reaction at all."
+    },
+    "rows": [
+      [
+        "Removing the shine",
+        "A soft buffer, one pass",
+        "A buffer, one or two passes",
+        "A buffer, up to two passes"
+      ],
+      [
+        "Work on the cuticle",
+        "A soft push only",
+        "A push and removal of detached dead skin",
+        "A push and removal of detached dead skin"
+      ],
+      [
+        "Width of the clean gap next to the skin",
+        "Wide",
+        "Thin",
+        "Thin"
+      ],
+      [
+        "Thickness of coats",
+        "Very thin",
+        "Thin",
+        "Thin"
+      ],
+      [
+        "Curing",
+        "Following the manufacturer, every coat, thumbs separately",
+        "Following the manufacturer, every coat",
+        "Following the manufacturer, every coat"
+      ],
+      [
+        "Ventilation",
+        "Extraction and an open window",
+        "Extraction running",
+        "Extraction running"
+      ],
+      [
+        "Gap between treatments",
+        "At least 3 weeks",
+        "2–3 weeks",
+        "2–3 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> every pass of the buffer takes a layer off the plate, and a thin plate has nothing to spare. Cracked skin or skin with eczema absorbs product faster, so you keep the gel well away from it. On darker skin a scratch in the fold leaves a mark ([[PIH]]). In pregnancy good ventilation matters because of the smell."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her to come without polish, or book time for removal (19.2). No cutting the cuticle at home beforehand."
+      ],
+      [
+        "Before every client",
+        "Extraction running, bottles closed, a lamp that matches the system (19.19), a new file and buffer."
+      ]
+    ],
+    "why": "<b>Why:</b> a cuticle cut at home leaves small wounds, and gel getting into a wound is the fast route to allergy. A lamp that does not match the system leaves [[under-curing]]."
+  },
+  "equipment": [
+    "A [[curing lamp]] that the manufacturer of the gel system has matched to it",
+    "Base, colours and top coat from the same system",
+    "A single-use file and buffer, a cuticle pusher, a single-use orange stick",
+    "Nail plate cleanser and lint-free pads",
+    "A fine brush or a wrapped stick for cleaning up mistakes",
+    "[[nitrile gloves]], extraction at the station, a bin with a lid",
+    "Cuticle oil"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask her to rest her hands on the towel, backs of the hands up, and check every finger in strong light: the colour of the plate, thickness, the [[nail fold]], wounds, and dry or cracked skin on the fingertips.",
+      "why": "<b>Why:</b> the nail form asks about any previous reaction to gel. Itching or cracks on the fingertips and on the eyelids are sometimes the first sign of allergy, and the client does not always connect them with her nails.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "There has been a previous reaction to gel, a red, swollen fold, or a thick, crumbling nail: no coating."
+    },
+    {
+      "title": "Preparing the station",
+      "text": "Switch on the extraction, lay down disposable paper and take a new file and buffer out of the pack. Put on nitrile gloves. Open only one bottle at a time, and close it as soon as the brush is out.",
+      "why": "<b>Why:</b> open gel evaporates into the air that you and the client breathe. The gloves protect you: nail technicians are the largest group to develop an allergy to gel.",
+      "check": "The extraction is working, and no bottle is open that is not in use.",
+      "stop": "The extraction is not working and there is no open window either: do not start."
+    },
+    {
+      "title": "Pushing back the cuticle",
+      "text": "Hold the client's finger between your thumb and index finger, and gently stretch the skin back. Lay the pusher almost flat on the plate, and push the [[cuticle]] in small movements from the centre to the sides. Gently scrape off only the dead skin stuck to the plate.",
+      "why": "<b>Why:</b> gel does not stick to dead skin, and that is exactly where it lifts. But live skin is never cut, because the fold is the seal over the root of the nail.",
+      "check": "There is a clean line at the base of the plate, and the skin around it is unbroken and pink.",
+      "stop": "A spot of blood appears: press with gauze, disinfect, and do not coat that finger today."
+    },
+    {
+      "title": "Shaping the free edge",
+      "text": "Hold the file under the [[free edge]] at a slight angle, and file in one direction from the side to the centre. Move to the other side in the same way. Do not file back and forth.",
+      "why": "<b>Why:</b> a back-and-forth movement opens the layers at the tip, and the nail starts to peel from there.",
+      "check": "All the nails are the same shape and length, and the tip is smooth to the touch.",
+      "stop": "The tip splits into layers: shorten it a little instead of filing more."
+    },
+    {
+      "title": "Removing the shine",
+      "text": "Pass a soft buffer over the plate in short movements from the base to the tip, with feather-light pressure. It is enough for the shine to disappear. Brush off the dust.",
+      "why": "<b>Why:</b> gel needs a matt surface to grip. But every bit of extra pressure takes a layer off the [[nail plate]], and a thin plate is the most common complaint after gel.",
+      "check": "The plate is matt and even, with no pink or see-through area.",
+      "stop": "The client feels heat or tenderness: leave that nail."
+    },
+    {
+      "title": "Removing the oil",
+      "text": "Wipe each nail with a lint-free pad and nail plate cleanser, from the base to the tip and along the sides. From this moment on, nobody touches the plate, neither you nor the client.",
+      "why": "<b>Why:</b> oil from the skin and moisture under the gel are the most common cause of [[lifting]].",
+      "check": "The plate looks matt and dry, with no fibres.",
+      "stop": "The client has touched her face or hair: wipe again."
+    },
+    {
+      "title": "Base coat",
+      "text": "Wipe the brush on the neck of the bottle until only a small drop is left. Place it a little above the base, and draw a very thin coat to the tip: one stroke down the centre and one on each side. Leave a [[cuticle line]]: a thin, clean gap between the gel and the skin. Run the brush along the edge of the tip to seal it.",
+      "why": "<b>Why:</b> gel touching the skin is the main cause of allergy. A thick coat does not cure right through inside, and liquid product is left in it.",
+      "check": "The coat is clear and even, and there is a clean gap around the base and the sides.",
+      "stop": "Gel has touched the skin: clean it with a wrapped stick before the lamp, not after."
+    },
+    {
+      "title": "Curing in the lamp",
+      "text": "The client puts her hand flat in the centre of the lamp, fingers against the surface. The thumb turns to the side and does not get good light, so cure both thumbs separately, with the nail facing the lamp. Curing time following the manufacturer's instructions.",
+      "why": "<b>Why:</b> any area that did not get full light stays soft inside ([[under-curing]]). You cannot see it from outside, but it irritates the skin and lifts.",
+      "check": "The coat is hard and does not move when you touch the side with an orange stick.",
+      "stop": "The client feels strong heat in the lamp: she takes her hand out for a second and puts it back. It is a sign of a coat that is too thick."
+    },
+    {
+      "title": "Two coats of colour",
+      "text": "The same movement as the base: a small drop, a stroke down the centre and on each side, a clean gap from the skin and sealing the tip. Cure after every coat. Two thin coats are better than one thick one.",
+      "why": "<b>Why:</b> a dark colour blocks more light than a pale one. In a thick coat the light does not reach the bottom, and the gel there stays soft.",
+      "check": "The colour is even, with no streaks and no bubbles.",
+      "stop": "The gel runs to the sides: clean it straight away and cure one hand at a time."
+    },
+    {
+      "title": "Top coat and finish",
+      "text": "A thin top coat, including sealing the tip, and cure. If the system leaves a [[sticky layer]], wipe it off with a pad and cleanser, nail by nail, without touching the skin. Cuticle oil at the end.",
+      "why": "<b>Why:</b> the sticky layer still contains uncured product. If it gets smeared onto the client's skin or onto your hand, that is an exposure you did not need.",
+      "check": "The nail is glossy and hard, and the skin around it is clean and calm.",
+      "stop": "Redness or itching around the nail already now: record it, do not go on to gel next time, and move to 19.20."
+    },
+    {
+      "title": "Tidying up after the client",
+      "text": "Pads, file and buffer in the bin with a lid. Take your gloves off so that the outside does not touch your skin, and wash your hands. Wipe the lamp and the surface.",
+      "why": "<b>Why:</b> gel on pads and gloves is still active. A glove taken off the wrong way puts it exactly on the skin you wanted to protect.",
+      "check": "The station is clean and the bottles are closed."
+    }
+  ],
+  "after": {
+    "items": [
+      "Cuticle oil once or twice a day",
+      "Gloves for washing up and cleaning",
+      "Do not peel or lift gel that starts to lift: book an appointment for removal",
+      "Itching, redness or swelling around the nails or on the eyelids: contact you straight away",
+      "Removal only with you or by soaking, not by peeling at home"
+    ],
+    "why": "<b>Why:</b> peeling gel pulls layers of the plate off with it, and that is the common cause of a thin, brittle nail. Itching on the eyelids can appear because the client touches her eyes with her fingers."
+  },
+  "doctor": "Refer her to her GP if you see: a red, hot, swollen and painful nail fold (the same day, or NHS 111, NHS 24 in Scotland, if she cannot be seen that day). A thick, yellow, green or crumbling nail. Itching, cracks or blisters on the fingertips or the eyelids after gel (her GP can refer her to a dermatologist for [[allergy patch tests]]). A new dark band in the nail.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 2–3 weeks. Remove and recoat. Never coat over gel that has lifted."
+      ],
+      [
+        "Records you must keep",
+        "Which system and which lamp, the state of the plate beforehand, whether gel touched the skin, and how the client reacted."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> if an allergy appears, you will need to know exactly which product it was. A plate that gets thinner from visit to visit is a sign to stop and move on to rehab."
+  },
+  "tip": "Practise the small drop. Most mistakes with gel start with an overloaded brush: it floods the cuticle and leaves a thick coat. Wipe the brush on both sides on the neck of the bottle, and only then put it on the nail.",
+  "glossary": [
+    [
+      "acrylates",
+      "Acrylates and methacrylates: the family of substances that gel, builder gel, acrylic and polygel are made from. Once cured they are relatively safe. While they are still liquid they can cause allergy."
+    ],
+    [
+      "monomer",
+      "The liquid product that has not yet hardened. In gel it is inside the bottle, in acrylic it is the liquid in the dappen dish. Monomer on the skin is the main cause of allergy."
+    ],
+    [
+      "curing lamp",
+      "A lamp that hardens gel with light. Every gel system is made for a particular lamp, and a lamp that does not match leaves the gel soft inside."
+    ],
+    [
+      "under-curing",
+      "A layer of gel that has not hardened right through, because it is too thick, the lamp does not match the gel or the time was too short. Liquid monomer is left in it, which irritates the skin and raises the risk of allergy."
+    ],
+    [
+      "sticky layer",
+      "A thin, sticky layer left on the surface of some gels after curing, also called the inhibition layer. In some systems you wipe it off at the end. It still contains uncured product, so you never touch it with your hand."
+    ],
+    [
+      "nail fold",
+      "The skin that surrounds the base of the nail and its sides. Together with the cuticle it seals the root of the nail against water and bacteria."
+    ],
+    [
+      "cuticle",
+      "A thin layer of dead skin that sticks to the base of the plate. You push it back and remove only what is already dead and detached. Live skin is never cut."
+    ],
+    [
+      "nail plate",
+      "The hard, see-through part of the nail. It is made of thin layers, and every layer that is buffed away or torn off is missing until the nail grows out."
+    ],
+    [
+      "free edge",
+      "The part of the nail that has grown past the fingertip and does not sit on the skin."
+    ],
+    [
+      "cuticle line",
+      "The line where the product ends next to the cuticle. You leave a thin, clean gap between the product and the skin, so the product does not touch the skin and does not lift."
+    ],
+    [
+      "lifting",
+      "When gel or acrylic comes away from the natural nail, usually near the base or at the sides. Water and dirt get into the gap."
+    ],
+    [
+      "onycholysis",
+      "The plate comes away from the skin underneath it and looks white and opaque. The part that has lifted does not stick down again, it has to grow out."
+    ],
+    [
+      "nitrile gloves",
+      "Disposable gloves made of synthetic rubber. They stand up to nail products better than latex and do not cause latex allergy."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury next to the nail more easily leaves a dark mark."
+    ],
+    [
+      "PIH",
+      "A dark mark left after an injury, a burn or irritation of the skin. Common on darker skin and can last for months."
+    ],
+    [
+      "allergy patch tests",
+      "A test done by a dermatologist: patches with different substances are stuck on the back for a few days, to find out exactly which substance causes the allergy."
+    ]
+  ],
+  "sources": [
+    "Review on gel polish safety: damage to the plate, allergy to HEMA, under-curing and lamps (PMC13217139)",
+    "Systematic review of skin disease from nail products and how common HEMA is in products (PMC12539760)",
+    "US Food and Drug Administration: nail care products, MMA, EMA and primers",
+    "Gel and acrylic manufacturers' guidance on use and removal (background research, no wording copied): a matching lamp, soaking, no peeling",
+    "Health and Safety Authority (Ireland): safety at the nail station, dust, vapours, gloves and blood-borne viruses",
+    "Ministry of Health uniform specification for item 1.4a (Israel; non-medical body treatments, manicure and pedicure): hygiene, disinfection and sterilisation",
+    "General professional knowledge of nail technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "mistakes": [
+    [
+      "An overloaded brush that floods the cuticle",
+      "Wipe the brush and leave a clean gap next to the skin."
+    ],
+    [
+      "A thick coat to save a coat",
+      "Two thin coats, and cure after each one."
+    ],
+    [
+      "A lamp from another system",
+      "A lamp the manufacturer matched to the gel you are using."
+    ],
+    [
+      "Forgetting the thumbs",
+      "Cure them separately, facing the lamp."
+    ],
+    [
+      "Cleaning gel off the skin after the lamp",
+      "Clean it before curing, while it is still liquid."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I am preparing the nail gently, without taking a layer off it. If you feel heat in the lamp, take your hand out for a second.\""
+    ],
+    [
+      "During",
+      "\"I cure your thumbs separately, so they get full light too.\""
+    ],
+    [
+      "After",
+      "\"If anything starts to lift, do not peel it. Come to me and I will take it off gently. And if itching appears around the nail or on your eyelids, message me straight away.\""
+    ]
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "reviewed": null
+}

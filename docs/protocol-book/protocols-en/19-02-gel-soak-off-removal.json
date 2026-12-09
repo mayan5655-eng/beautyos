@@ -1,0 +1,322 @@
+{
+  "id": "19-02-gel-soak-off-removal",
+  "chapter": 19,
+  "chapterTitle": "Gel, extensions, acrylic and removal",
+  "number": "19.2",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Gel soak-off removal",
+  "subtitle": "The gentlest way to take off gel polish: break the top coat, soak in acetone following the manufacturer, and release only what has already softened. No peeling and no digging.",
+  "tags": [
+    "Depth: the gel layers only",
+    "30 minutes",
+    "All skin types",
+    "At every change"
+  ],
+  "purpose": "To take off gel polish without tearing layers off the plate and without drying the skin more than necessary.",
+  "glance": [
+    [
+      "Time",
+      "30 minutes"
+    ],
+    [
+      "Depth",
+      "The gel layers only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "After a conversation, with an open window"
+    ],
+    [
+      "Frequency",
+      "At every change"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "what": {
+    "text": "[[acetone]] softens the gel until it comes away from the plate. For the acetone to reach the gel, you first take the shine off the top coat. Then you wrap each nail in a soaked pad, wait following the manufacturer, and slide off what has softened.",
+    "why": "<b>Why it works:</b> in reviews on gel polish, most complaints of a broken, thin nail appeared after removal. Peeling tears layers off the [[nail plate]], and deep filing wears it down. Patient soaking is the removal that does the least harm."
+  },
+  "suits": [
+    "Every gel polish client before a new set or a break",
+    "A client with a thin nail that is not suited to an e-file",
+    "A beauty therapist who is starting out: this is the first removal method you learn"
+  ],
+  "contra": {
+    "items": [
+      "Inflammation of the [[nail fold]] (red, hot, swollen, painful, perhaps pus): do not treat the finger, and refer her to her GP the same day (see 18.21)",
+      "A thick, yellow, green or crumbling nail: no coating, and refer her (see 18.19 and 18.20)",
+      "A cut, open wound or bleeding crack on the finger: do not work on the finger until it has closed",
+      "A known allergy to acetone, or cracked, bleeding skin on all the fingertips: no soaking. Remove by gentle hand filing only, or wait for the skin to heal"
+    ],
+    "why": "<b>Why:</b> acetone also dissolves the skin's natural oils. On injured skin it stings, and on an infection it solves nothing, it only hides it for a few more days.",
+    "adapt": [
+      "Allergy to gel or a previous reaction: remove by soaking, in gloves, with no residue on the skin, and do not recoat (see 19.20)",
+      "A thin or soft nail: soak more and file less, and at the end move on to rehab (19.17)",
+      "Very dry skin or calm eczema: oil or a barrier cream on the skin around the nail before wrapping",
+      "Darker skin ([[Fitzpatrick scale]] IV–VI): a scratch or a heat burn in the fold can leave a dark mark ([[PIH]]). Work in the stricter column",
+      "Pregnancy and breastfeeding: only after a conversation. Acetone fumes are strong, so an open window and extraction running. If she has nausea, stop and finish another time"
+    ]
+  },
+  "adjust": {
+    "intro": "Removal is the same in principle, but a thin plate and dry skin suffer quickly. Before anything else, decide which group the client belongs to by the [[Fitzpatrick scale]], the form and what you see when you check her hands. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "A thin, soft or peeling nail, dry or cracked skin around the nail, a history of eczema, darker skin (Fitzpatrick IV–VI), pregnancy and breastfeeding.",
+      "m": "A nail of normal thickness, fair to medium skin (Fitzpatrick II–III), no previous reaction.",
+      "r": "A thick, strong nail in a regular client who has had this service with no reaction."
+    },
+    "rows": [
+      [
+        "Breaking the top coat",
+        "A buffer only, until the shine has gone",
+        "A fine file, until the shine has gone",
+        "A fine file, until the shine has gone"
+      ],
+      [
+        "Protecting the skin",
+        "Oil or a barrier cream, always",
+        "Oil on the fold",
+        "As needed"
+      ],
+      [
+        "Soaking time",
+        "Following the manufacturer, at the longer end",
+        "Following the manufacturer",
+        "Following the manufacturer"
+      ],
+      [
+        "Releasing",
+        "Only what almost falls off by itself",
+        "A flat orange stick, with light pressure",
+        "A flat orange stick, with light pressure"
+      ],
+      [
+        "Gel that does not move",
+        "More soaking",
+        "More soaking",
+        "More soaking, no digging"
+      ],
+      [
+        "Residue",
+        "Leave it, or one pass of the buffer",
+        "One pass of the buffer",
+        "One or two passes of the buffer"
+      ],
+      [
+        "Ventilation",
+        "An open window and extraction",
+        "Extraction running",
+        "Extraction running"
+      ]
+    ],
+    "why": "<b>Why:</b> a thin plate loses a layer with every touch of the file, so you let the acetone do the work. Dry skin cracks from acetone, and a crack in the fold is an opening for bacteria. On darker skin a scratch from the stick in the fold leaves a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her not to peel the gel at home, even if it is lifting."
+      ],
+      [
+        "Before every client",
+        "An open window or extraction running, acetone in a closed pump bottle, pads cut in advance, a metal bin with a lid."
+      ]
+    ],
+    "why": "<b>Why:</b> acetone is flammable and evaporates quickly. A small amount in a closed bottle cuts both the fumes in the room and the risk of fire."
+  },
+  "equipment": [
+    "[[acetone]] in a closed pump bottle",
+    "Lint-free pads cut to nail size",
+    "Foil or removal clips",
+    "A single-use fine file and buffer",
+    "A single-use orange stick or a flat pusher",
+    "Cuticle oil and hand cream",
+    "[[nitrile gloves]], a metal bin with a lid"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask her to rest her hands on the towel, backs of the hands up, and check every finger in strong light: the colour of the plate, thickness, the [[nail fold]], wounds, and dry or cracked skin on the fingertips. Ask how she removed it last time, and look at whether the gel is already lifting or broken.",
+      "why": "<b>Why:</b> the nail form asks about any previous reaction to gel. Itching or cracks on the fingertips and on the eyelids are sometimes the first sign of allergy, and the client does not always connect them with her nails.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "A red, swollen fold: do not touch that finger, and refer her (18.21). A previous reaction to gel or acrylic: remove by soaking, in gloves, with no residue on the skin, and do not recoat (19.20). A thick, crumbling nail: remove gently, do not recoat, and refer her."
+    },
+    {
+      "title": "Preparing the station",
+      "text": "Open a window or switch on the extraction. Lay down a towel and disposable paper, and put on nitrile gloves. The acetone stays closed until the moment you wet the pads, and there is no candle or heat source near it.",
+      "why": "<b>Why:</b> acetone fumes rise quickly and spread through the whole room. They irritate the eyes and the airways, and at high concentration near a flame they are flammable.",
+      "check": "Air is moving, and the bottle is closed.",
+      "stop": "The client or you feel dizzy or have a headache: ventilate before you go on."
+    },
+    {
+      "title": "Breaking the top coat",
+      "text": "Hold the file flat on the nail, and pass it in short movements from the base to the tip, without pressing. Stop when the whole surface is matt and the colour looks dull. Do not reach the natural plate.",
+      "why": "<b>Why:</b> the top coat seals, and acetone does not get through it. But breaking it is enough. The acetone does everything underneath without a file.",
+      "check": "There are no shiny spots on the nail.",
+      "stop": "You can see the natural plate showing through: leave that nail."
+    },
+    {
+      "title": "Protecting the skin",
+      "text": "Apply a drop of cuticle oil or barrier cream to the fold and the skin at the sides, not to the gel.",
+      "why": "<b>Why:</b> the oil forms a thin barrier, and the acetone dries the skin less.",
+      "check": "The skin is slightly shiny, the gel is still dry."
+    },
+    {
+      "title": "Wrapping",
+      "text": "Wet a pad with acetone until it is soaked but not dripping. Place it on the nail only, and wrap it in foil or a clip so the pad sits tight. Start with the little finger and work towards the thumb. Soaking time following the manufacturer's instructions.",
+      "why": "<b>Why:</b> a tight pad keeps the acetone on the gel and stops it evaporating. A pad that touches the skin for a long time dries it until it cracks.",
+      "check": "All the wraps are tight, and the skin around them is fairly dry.",
+      "stop": "Strong stinging in a finger: open it, rinse with water and check for a wound."
+    },
+    {
+      "title": "Checking one nail",
+      "text": "When the time is up, open only the wrap on the first nail. Gel that is ready looks wrinkled and lifted off the plate. If it is still smooth and stuck down, close it again and wait.",
+      "why": "<b>Why:</b> one nail shows whether the whole hand is ready. If you open everything too early, the acetone evaporates and you start again.",
+      "check": "The gel is wrinkled and coming away at the edges.",
+      "stop": "The gel has not changed at all after the manufacturer's time: the top coat may not have been broken. Take the shine off again and rewrap."
+    },
+    {
+      "title": "Releasing the gel",
+      "text": "Hold the orange stick almost flat on the plate, and slide from the base towards the tip. The soft gel slides off in front of the stick. Whatever does not move with light pressure goes back into the wrap.",
+      "why": "<b>Why:</b> gel that has not softened is still stuck to the plate. If you push or lift it by force, it takes a layer of the nail with it.",
+      "check": "The gel comes off in soft strips, and the plate underneath is intact.",
+      "stop": "The client says it hurts, or the stick catches: do not force it, soak again."
+    },
+    {
+      "title": "Residue",
+      "text": "Take off thin residue with a soft buffer, one pass in each direction, only on the spot itself. If the client is going on to gel, there is no need to take everything off: the preparation for the next coat will take off the rest.",
+      "why": "<b>Why:</b> this is where it is easiest to wear down the plate. The aim is a clean surface, not a shiny one.",
+      "check": "The plate is even, with no pink or warm area.",
+      "stop": "The client feels heat: stop buffing."
+    },
+    {
+      "title": "Washing and oil",
+      "text": "The client washes her hands with soap and water. Apply cuticle oil and hand cream, and massage it in with small movements over the fold.",
+      "why": "<b>Why:</b> acetone strips the oils out of the plate and the skin. Oil gives the nail back its flexibility and prevents cracks.",
+      "check": "The skin is soft, with no redness."
+    },
+    {
+      "title": "Checking and recording",
+      "text": "Look at every plate in the light: thickness, white marks, a lifted area, a change of colour. Record it. Pads and foil in the metal bin with a lid.",
+      "why": "<b>Why:</b> the moment after removal is the only time you see the real nail. This is where you find [[onycholysis]] or fungus before you coat again.",
+      "check": "The findings are written down, and the bin is closed.",
+      "stop": "A green, thick or lifted nail: no coating, continue following 18.18–18.20."
+    }
+  ],
+  "after": {
+    "items": [
+      "Cuticle oil twice a day for the next week",
+      "Gloves for washing up and cleaning",
+      "A nail that is soft after removal hardens again within a day. Do not bite it or use it as a tool",
+      "If she is taking a break from gel: shorten a little so the tip does not break"
+    ],
+    "why": "<b>Why:</b> after soaking the plate is thirsty and more flexible than usual. Oil gives back its oils, and a short tip does not catch and tear."
+  },
+  "doctor": "Refer her to her GP if you see: a red, hot, swollen and painful nail fold (the same day, or NHS 111, NHS 24 in Scotland, if she cannot be seen that day). A thick, yellow, green or crumbling nail. Itching, cracks or blisters on the fingertips or the eyelids after gel or acrylic (her GP can refer her to a dermatologist for [[allergy patch tests]]). A new dark band in the nail.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "At every gel change. After three or four removals in a row, consider a short break or rehab (19.17)."
+      ],
+      [
+        "Records you must keep",
+        "How long the soak took, whether you had to file, and the state of the plate after removal."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> if the plate gets thinner from one removal to the next, you only see it in the records."
+  },
+  "tip": "Warm the client's hands with a warm towel over the wraps. Acetone works slowly on cold fingers, and a client with cold hands will wait longer. But never warm them with an electrical appliance near the acetone.",
+  "glossary": [
+    [
+      "acetone",
+      "A strong solvent that softens gel and acrylic so they can be removed. It is flammable, evaporates quickly and dries the skin and the nail."
+    ],
+    [
+      "nail plate",
+      "The hard, see-through part of the nail. It is made of thin layers, and every layer that is buffed away or torn off is missing until the nail grows out."
+    ],
+    [
+      "nail fold",
+      "The skin that surrounds the base of the nail and its sides. Together with the cuticle it seals the root of the nail against water and bacteria."
+    ],
+    [
+      "onycholysis",
+      "The plate comes away from the skin underneath it and looks white and opaque. The part that has lifted does not stick down again, it has to grow out."
+    ],
+    [
+      "nitrile gloves",
+      "Disposable gloves made of synthetic rubber. They stand up to nail products better than latex and do not cause latex allergy."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury next to the nail more easily leaves a dark mark."
+    ],
+    [
+      "PIH",
+      "A dark mark left after an injury, a burn or irritation of the skin. Common on darker skin and can last for months."
+    ],
+    [
+      "allergy patch tests",
+      "A test done by a dermatologist: patches with different substances are stuck on the back for a few days, to find out exactly which substance causes the allergy."
+    ]
+  ],
+  "sources": [
+    "Review on gel polish safety: damage to the plate, allergy to HEMA, under-curing and lamps (PMC13217139)",
+    "Gel and acrylic manufacturers' guidance on use and removal (background research, no wording copied): a matching lamp, soaking, no peeling",
+    "Health and Safety Authority (Ireland): safety at the nail station, dust, vapours, gloves and blood-borne viruses",
+    "French National Research and Safety Institute (INRS): ventilation, dust extraction and masks at the nail station",
+    "DermNet: a nail lifting from its bed (onycholysis)",
+    "General professional knowledge of nail technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "mistakes": [
+    [
+      "Peeling gel that has lifted at the tip",
+      "Soak only. Whatever does not come off with light pressure goes back into the wrap."
+    ],
+    [
+      "Filing off all the gel before soaking",
+      "Only take off the shine, and the acetone does the rest."
+    ],
+    [
+      "Opening all the wraps together",
+      "Check one nail first."
+    ],
+    [
+      "Pushing with the stick at a steep angle",
+      "The stick almost flat, from the base to the tip."
+    ],
+    [
+      "Forgetting the oil at the end",
+      "Oil and cream are part of the removal, not an extra."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I do not peel or dig. The acetone softens the gel, and that takes a few minutes.\""
+    ],
+    [
+      "During",
+      "\"If you feel stinging under the wrap, tell me. It should not burn.\""
+    ],
+    [
+      "After",
+      "\"The nail is a little soft now, and that passes by tomorrow. Oil twice a day, and no biting or opening things with it.\""
+    ]
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "reviewed": null
+}

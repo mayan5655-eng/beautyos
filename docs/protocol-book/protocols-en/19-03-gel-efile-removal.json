@@ -1,0 +1,301 @@
+{
+  "id": "19-03-gel-efile-removal",
+  "chapter": 19,
+  "chapterTitle": "Gel, extensions, acrylic and removal",
+  "number": "19.3",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Gel removal with an e-file",
+  "subtitle": "Fast removal for someone who already has full control of the e-file: the bit takes off the top coat and colour only, and you stop when the base coat shows. The natural plate never meets the bit.",
+  "tags": [
+    "Depth: top coat and colour only, down to the base",
+    "20–30 minutes",
+    "All skin types",
+    "At every change"
+  ],
+  "purpose": "To take off most of the gel with an e-file without touching the natural plate and without heating it.",
+  "glance": [
+    [
+      "Time",
+      "20–30 minutes"
+    ],
+    [
+      "Depth",
+      "Down to the base coat"
+    ],
+    [
+      "Skin types",
+      "All, darker skin in the stricter column"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No e-file, soak-off removal (19.2)"
+    ],
+    [
+      "Frequency",
+      "At every change"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "prereq": {
+    "items": [
+      "Qualified training in e-file work, and practice on a practice finger until your hand is steady",
+      "Full control of the e-file manicure on a natural nail (18.4)",
+      "Local extraction running, and safety glasses"
+    ],
+    "why": "<b>Why:</b> in reviews on gel, removal with an e-file or a file caused the worst damage to the plate of all the removal methods. It is safe only in a hand that feels when to stop."
+  },
+  "what": {
+    "text": "A spinning [[e-file bit]] takes the gel off in thin layers. You work only on the top coat and the colour, and stop when you reach the base coat. You leave the base: either you recoat over it, or you remove it with a short soak (19.2).",
+    "why": "<b>Why it works:</b> the base coat is a safety layer between the bit and the plate. As long as it is there, the bit does not touch the natural nail."
+  },
+  "suits": [
+    "A regular gel client who changes colour every few weeks",
+    "A nail of normal thickness, with no large area of lifting",
+    "A beauty therapist with qualified e-file training and practice"
+  ],
+  "contra": {
+    "items": [
+      "Inflammation of the [[nail fold]] (red, hot, swollen, painful, perhaps pus): do not treat the finger, and refer her to her GP the same day (see 18.21)",
+      "A thick, yellow, green or crumbling nail: no coating, and refer her (see 18.19 and 18.20)",
+      "A cut, open wound or bleeding crack on the finger: do not work on the finger until it has closed",
+      "Allergy to gel or a previous reaction: no e-file, because the dust lands on the skin. Remove by soaking (19.2)",
+      "A thin or soft nail, or one after years of gel: no e-file. Soaking only (19.2)"
+    ],
+    "why": "<b>Why:</b> a bit on an unhealthy nail spreads dust carrying fungi and bacteria, and on a thin nail it reaches the plate in a second.",
+    "adapt": [
+      "Wide lifting: before you start, file the edges of the lifted part by hand until they are flush, without lifting or cutting underneath them, because a bit that catches on a lifted edge pulls the gel and lifts the plate",
+      "Darker skin ([[Fitzpatrick scale]] IV–VI): a scratch or a heat burn in the fold can leave a dark mark ([[PIH]]). Work in the stricter column",
+      "Pregnancy and breastfeeding: no e-file removal. Remove by soaking (19.2)"
+    ]
+  },
+  "adjust": {
+    "intro": "The e-file is fast, so the limit matters more than the speed. Before anything else, decide which group the client belongs to by the [[Fitzpatrick scale]], the form and what you see when you check the plate. When in doubt, work in the stricter column, or soak instead.",
+    "who": {
+      "s": "A thin, soft or peeling nail, dry or cracked skin around the nail, a history of eczema, darker skin (Fitzpatrick IV–VI).",
+      "m": "A nail of normal thickness, fair to medium skin (Fitzpatrick II–III), no previous reaction.",
+      "r": "A thick, strong nail in a regular client who has had this service with no reaction."
+    },
+    "rows": [
+      [
+        "How much the e-file takes off",
+        "Top coat only, the rest by soaking",
+        "Top coat and colour, stop at the base",
+        "Top coat and colour, stop at the base"
+      ],
+      [
+        "e-file bit",
+        "The finest",
+        "Fine, following your training",
+        "Following your training"
+      ],
+      [
+        "Speed and pressure",
+        "Following the manufacturer and your training, the lowest",
+        "Following the manufacturer and your training, start low",
+        "Following the manufacturer and your training"
+      ],
+      [
+        "Next to the cuticle",
+        "No e-file, orange stick only",
+        "A fine bit, one short pass",
+        "A fine bit, one short pass"
+      ],
+      [
+        "Pauses to check for heat",
+        "After every pass",
+        "Every few passes",
+        "Every few passes"
+      ],
+      [
+        "After removal",
+        "A short soak of the base",
+        "Recoat or soak",
+        "Recoat or soak"
+      ]
+    ],
+    "why": "<b>Why:</b> a thin plate leaves no margin for error, so the e-file takes off only the top. Heat builds quickly, and the client does not always feel it until it is too late. On darker skin a small friction burn in the fold leaves a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the first day",
+        "Practise on tips coated in gel until you can see exactly where the colour ends and the base begins."
+      ],
+      [
+        "Before every client",
+        "Clean, disinfected bits (19.23), extraction running, safety glasses for you and for her."
+      ]
+    ],
+    "why": "<b>Why:</b> the difference between colour and base is a small change in shade and texture. You only see it after practice."
+  },
+  "equipment": [
+    "An e-file with reversible rotation",
+    "An [[e-file bit]] for gel removal as set in your training, and a fine bit for the cuticle area",
+    "Local extraction",
+    "Safety glasses and [[nitrile gloves]]",
+    "A dust brush, an orange stick, a single-use buffer",
+    "Acetone and pads for a short soak of the base"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask her to rest her hands on the towel, backs of the hands up, and check every finger in strong light: the colour of the plate, thickness, the [[nail fold]], wounds, and dry or cracked skin on the fingertips. Look at the gel from the side: where it is thick, and whether there is lifting.",
+      "why": "<b>Why:</b> the nail form asks about any previous reaction to gel. Itching or cracks on the fingertips and on the eyelids are sometimes the first sign of allergy, and the client does not always connect them with her nails.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "There has been a previous reaction to gel or acrylic, a red, swollen fold, or a thick, crumbling nail: do not go on."
+    },
+    {
+      "title": "Preparing the station",
+      "text": "Switch on the extraction and rest the client's hands over it. You both put on safety glasses. Push a bit all the way in, and run it for a second in the air, away from the client.",
+      "why": "<b>Why:</b> gel dust rises from the bit straight to face height. A surgical mask does not stop dust this fine, so you catch it with extraction next to the hand.",
+      "check": "The bit spins straight and quietly, and the extraction is running.",
+      "stop": "The bit wobbles: change it before you start."
+    },
+    {
+      "title": "Holding the e-file",
+      "text": "Hold the e-file like a pen. Your little finger rests on the client's finger, and with the thumb of your other hand you hold her finger steady. The bit lies almost flat on the surface of the nail.",
+      "why": "<b>Why:</b> a fixed point of support stops the bit jumping. A bit standing on its edge digs a groove.",
+      "check": "Your hand is relaxed and not hanging in the air."
+    },
+    {
+      "title": "Taking off the top coat and colour",
+      "text": "Start in the centre of the nail, and keep the bit moving from side to side in short strokes, like a paintbrush. Do not stay in one spot. Speed and pressure following the manufacturer and your training, start low.",
+      "why": "<b>Why:</b> a bit that stays in one place heats the spot within seconds. Continuous movement spreads the heat.",
+      "check": "The colour comes off evenly, and the layer gets thinner over the whole nail at once.",
+      "stop": "The client says it is hot: lift off at once and wait for the heat to pass."
+    },
+    {
+      "title": "Stopping at the base",
+      "text": "As soon as the colour is gone, you see an even clear or milky layer. That is the base. Stop here. Brush off the dust and check in the light: if there is a spot of colour, take it off with one gentle pass.",
+      "why": "<b>Why:</b> the plate is under the base. One unnecessary pass of the bit leaves a dip in it that will take months to grow out.",
+      "check": "An even, clear layer over the whole nail, with no pink spots.",
+      "stop": "You see an area that is pinker or more see-through than the rest: that is the plate. Stop on that nail."
+    },
+    {
+      "title": "The cuticle area",
+      "text": "Next to the base, work with a fine bit lying flat and parallel to the skin line, in one short pass. Whatever is left right against the skin comes off with an orange stick, not the e-file.",
+      "why": "<b>Why:</b> this is the area where the bit comes closest to the [[nail fold]]. A scratch here opens the seal over the root of the nail.",
+      "check": "The skin is unbroken, with no redness.",
+      "stop": "Redness or a spot of blood: stop. Press with gauze, disinfect, do not coat that finger today, and record it. The bit goes for [[sterilisation]]."
+    },
+    {
+      "title": "Decision: recoat or soak",
+      "text": "If the client is going on to gel, take the shine off the base with a buffer and coat over it (19.1). If she is stopping, remove the base with a short soak (19.2).",
+      "why": "<b>Why:</b> an intact base coat is a good surface for new gel, and there is no reason to file it down to the plate.",
+      "check": "There is a clear plan for every nail."
+    },
+    {
+      "title": "Cleaning and looking after the bits",
+      "text": "Brush the dust off the hand and the table towards the extraction. Bits for cleaning and disinfection following 19.23, and a bit that has had blood on it for [[sterilisation]]. The body of the e-file with a disinfectant wipe.",
+      "why": "<b>Why:</b> gel dust is dust of a product that can still irritate skin. You wipe it up, you do not blow it away.",
+      "check": "The station is clean, and the bits are in a closed container."
+    }
+  ],
+  "after": {
+    "items": [
+      "Cuticle oil twice a day",
+      "Heat, tenderness or pain in a nail tomorrow: contact you",
+      "Do not peel off residue at home"
+    ],
+    "why": "<b>Why:</b> heat from friction does not always hurt straight away. If a nail is tender the next day, it is a sign to check your technique and to switch to soaking for this client."
+  },
+  "doctor": "Refer her to her GP if you see: a red, hot, swollen and painful nail fold (the same day, or NHS 111, NHS 24 in Scotland, if she cannot be seen that day). A thick, yellow, green or crumbling nail. Itching, cracks or blisters on the fingertips or the eyelids after gel or acrylic (her GP can refer her to a dermatologist for [[allergy patch tests]]). A new dark band in the nail.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "At every change. A client whose plate is getting thinner moves to soaking."
+      ],
+      [
+        "Records you must keep",
+        "Which bit, whether she felt heat, and whether you reached the plate on any nail."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> a list of \"I reached the plate\" shows you where your hand needs more practice."
+  },
+  "tip": "In your head, colour the base coat in a warning colour. When the shade changes from colour to milky, your hand should lift off by itself. That is exactly what you practise on tips before you work on a client.",
+  "glossary": [
+    [
+      "e-file bit",
+      "The changeable head of the e-file. Each task has its own bit, chosen by its shape, material and grit."
+    ],
+    [
+      "nail fold",
+      "The skin that surrounds the base of the nail and its sides. Together with the cuticle it seals the root of the nail against water and bacteria."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria, viruses and spores, in an autoclave or a dry heat oven. Required for every tool that has penetrated the skin or had blood on it."
+    ],
+    [
+      "nitrile gloves",
+      "Disposable gloves made of synthetic rubber. They stand up to nail products better than latex and do not cause latex allergy."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury next to the nail more easily leaves a dark mark."
+    ],
+    [
+      "PIH",
+      "A dark mark left after an injury, a burn or irritation of the skin. Common on darker skin and can last for months."
+    ],
+    [
+      "allergy patch tests",
+      "A test done by a dermatologist: patches with different substances are stuck on the back for a few days, to find out exactly which substance causes the allergy."
+    ]
+  ],
+  "sources": [
+    "Review on gel polish safety: damage to the plate, allergy to HEMA, under-curing and lamps (PMC13217139)",
+    "Health and Safety Authority (Ireland): safety at the nail station, dust, vapours, gloves and blood-borne viruses",
+    "French National Research and Safety Institute (INRS): ventilation, dust extraction and masks at the nail station",
+    "Ministry of Health uniform specification for item 1.4a (Israel; non-medical body treatments, manicure and pedicure): hygiene, disinfection and sterilisation",
+    "Gel and acrylic manufacturers' guidance on use and removal (background research, no wording copied): a matching lamp, soaking, no peeling",
+    "General professional knowledge of nail technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "mistakes": [
+    [
+      "Taking everything off with the e-file down to the plate",
+      "Stop when the base shows, and soak or recoat the rest."
+    ],
+    [
+      "Leaving the bit in one place",
+      "Continuous movement from side to side, always."
+    ],
+    [
+      "Working without resting your hand",
+      "Your little finger rests on the client's finger."
+    ],
+    [
+      "Cleaning the cuticle with the e-file",
+      "An orange stick next to the skin, the bit only on the gel."
+    ],
+    [
+      "Relying on a surgical mask",
+      "Extraction next to the hand is the protection from dust."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I only take the colour off with the e-file. The bottom layer stays on and protects your nail.\""
+    ],
+    [
+      "During",
+      "\"As soon as you feel heat, tell me. I lift off straight away.\""
+    ],
+    [
+      "After",
+      "\"The bottom layer stayed on the nail to protect it. If anything feels tender tomorrow, message me.\""
+    ]
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails"
+  ],
+  "reviewed": null
+}
