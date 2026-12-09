@@ -1,0 +1,253 @@
+{
+  "id": "03-05-single-gentle-cleanse",
+  "chapter": 3,
+  "chapterTitle": "Classic facials",
+  "number": "3.5",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Single gentle cleanse",
+  "subtitle": "An opening for sensitive skin or [[rosacea]]: one product, fingertips, lukewarm to cool water, and no rubbing.",
+  "tags": [
+    "Depth: skin surface only",
+    "5 minutes",
+    "Sensitive skin and rosacea",
+    "At the start of every treatment"
+  ],
+  "what": {
+    "text": "Instead of a [[double cleanse]] you use one gentle cleanser: a fragrance-free milk or cream. Work with your fingertips, in lukewarm to cool water, and remove with soft presses. If there is heavy make-up, repeat with the same cleanser a second time.",
+    "why": "<b>Why it works:</b> on sensitive skin and skin with rosacea, every extra product, every rub and all hot water increase redness. The American Academy of Dermatology recommends fingertip touch, lukewarm water and fragrance-free products for this kind of skin, without sponges, brushes or washcloths."
+  },
+  "suits": [
+    "Rosacea and [[visible capillaries]] on the cheeks and nose",
+    "Sensitive skin that reacts with stinging or redness",
+    "Skin with a damaged [[skin barrier]]: after harsh treatments at home, or severe dryness",
+    "Darker skin (types IV–VI on the [[Fitzpatrick scale]]) that tends to mark after irritation",
+    "Pregnancy, when the skin becomes sensitive"
+  ],
+  "contra": {
+    "items": [
+      "Infected skin, an open wound or a rash you cannot identify: do not treat, and refer to a doctor",
+      "An active herpes sore: do not touch the area, and postpone the treatment",
+      "Rosacea with red, stinging or dry eyes: refer to a doctor"
+    ],
+    "why": "<b>Why:</b> rosacea that involves the eyes needs medical treatment, and an undiagnosed rash may be a condition that creams make worse.",
+    "adapt": [
+      "A rash of small bumps around the mouth, nose or eyes that gets worse with creams: do not apply any product to the area, and refer to a doctor",
+      "A known allergy to an ingredient: check the cleanser's ingredient list beforehand"
+    ]
+  },
+  "adjust": {
+    "intro": "The whole module is built for the stricter column, but even here there are degrees. Decide using the [[Fitzpatrick scale]] and the {{form:skin-assessment}}.",
+    "who": {
+      "s": "Rosacea in a flare, skin that is red and stinging today, a damaged barrier.",
+      "m": "Settled rosacea, sensitive skin with no reaction today, darker skin (Fitzpatrick IV–VI) that tends to mark.",
+      "r": "Sensitive skin that already knows the cleanser and has not reacted to it."
+    },
+    "rows": [
+      [
+        "Water",
+        "Cool",
+        "Lukewarm to cool",
+        "Lukewarm"
+      ],
+      [
+        "How many times",
+        "Once",
+        "Once, or twice with make-up",
+        "Twice with make-up"
+      ],
+      [
+        "Removal",
+        "Soft pads, pressing only",
+        "Soft pads, pressing",
+        "Soft pads, pressing and light gliding"
+      ],
+      [
+        "Toner",
+        "None, or a calming face mist",
+        "Calming, alcohol-free",
+        "Calming, alcohol-free"
+      ],
+      [
+        "The rest of the treatment",
+        "Calming and moisture only",
+        "Following the treatment's stricter column",
+        "Following the treatment's stricter column"
+      ]
+    ],
+    "why": "<b>Why cool:</b> heat dilates blood vessels. On skin with rosacea and visible capillaries it increases the redness and the flare."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask the client to arrive without make-up if possible, and to bring the products she uses."
+      ],
+      [
+        "Before you start",
+        "Check that the cleanser is fragrance-free. \"Unscented\" on the label does not always mean fragrance-free."
+      ]
+    ],
+    "why": "<b>Why check:</b> the American Academy of Dermatology recommends completely fragrance-free products. A product labelled \"unscented\" can contain an ingredient that masks smell, and that is still fragrance."
+  },
+  "equipment": [
+    "One gentle cleanser: a fragrance-free milk or cream",
+    "Soft cotton pads (no sponges and no rough wipes)",
+    "Lukewarm to cool water",
+    "A soft towel for patting dry",
+    "An alcohol-free calming face mist"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, forms and analysis",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. At the first treatment you complete the {{form:skin-assessment}} together. Ask: what makes you flush? Which products sting? When was your last flare?",
+      "why": "<b>Why:</b> most problems happen because nobody asked. Medication, pregnancy and sensitivities change, so you ask at every visit, not only the first time.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the \"when not to treat\" list applies: do not start, and offer an alternative or another date."
+    },
+    {
+      "title": "A look before you touch",
+      "text": "Look at the skin before any product: where the redness is, whether there are visible capillaries, spots or peeling. Write it down.",
+      "why": "<b>Why before:</b> that way you will know at the end whether the redness comes from the skin itself or from the treatment.",
+      "check": "The form records what was red before you started.",
+      "stop": "The skin is red and hot all over the face, or already stinging: do calming and moisture only."
+    },
+    {
+      "title": "Cleansing with the fingertips",
+      "text": "Warm a little cleanser between your fingertips and apply it in slow, broad movements, with no quick circles. Eyes: rest a soaked pad and glide downwards.",
+      "why": "<b>Why slowly:</b> quick movements create friction and heat, and that is exactly what makes this skin flush.",
+      "check": "The cleanser covers the face without the skin flushing.",
+      "stop": "Stinging or tingling: remove at once with cool water."
+    },
+    {
+      "title": "Removal by pressing",
+      "text": "Soft pads dipped in lukewarm to cool water. Place, press lightly and lift. Do not glide and do not rub.",
+      "why": "<b>Why pressing:</b> gliding is friction. Pressing removes the product with almost no friction.",
+      "check": "No cleanser is left, and the redness has not increased.",
+      "stop": "The redness is increasing: move to a cool compress and stop cleansing."
+    },
+    {
+      "title": "Drying and a second look",
+      "text": "Pat dry with a soft towel. Compare with the redness you recorded at the start and decide on the rest of the treatment by the column.",
+      "why": "<b>Why compare:</b> if the skin has already reacted to the gentle cleanse, it will not tolerate exfoliation or extractions today.",
+      "check": "The redness is the same as at the start or less. Carry on following the treatment's stricter column."
+    }
+  ],
+  "after": {
+    "items": [
+      "At home: the same gentle cleanser, with the fingertips and in lukewarm water",
+      "No washcloths, sponges or cleansing brushes",
+      "Try a new product first on a small area on the inner arm",
+      "Mineral sunscreen every morning"
+    ],
+    "why": "<b>Why a test on the arm:</b> the American Academy of Dermatology recommends that people with rosacea try a new product for a few days on a small area before putting it on the face."
+  },
+  "doctor": "Refer to a doctor if: a client with [[rosacea]] has red, stinging or dry eyes. The nose is thickening. Redness is getting worse and not improving. A rash around the mouth, nose or eyes gets worse with creams. A mole or spot has changed.",
+  "series": {
+    "cards": [
+      [
+        "When",
+        "At the start of every treatment for a sensitive client or one with rosacea."
+      ],
+      [
+        "Records you must keep",
+        "What was red before and after, and which cleanser you used."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> on sensitive skin one product can irritate. Records help you find it."
+  },
+  "tip": "With sensitive skin, the client knows her triggers better than you do. Ask her what makes her flush, and write it down. Sometimes the answer (hot water in the shower, a rough towel) matters more than any product.",
+  "glossary": [
+    [
+      "double cleanse",
+      "Cleansing in two stages: first an oil cleanser that dissolves make-up and sebum, then a water-based cleanser."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ],
+    [
+      "visible capillaries (couperose)",
+      "Small red blood vessels that show through the skin, mostly on the cheeks and nose. Heat, steam and rubbing dilate them."
+    ],
+    [
+      "skin barrier",
+      "The top layer of the skin, which keeps water in and irritants out. When it is damaged the skin stings, reddens and dries out."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ]
+  ],
+  "purpose": "To cleanse skin that reacts to every touch, without setting off redness before the treatment has even started.",
+  "sources": [
+    "American Academy of Dermatology: skincare guidance for skin with rosacea and sensitive skin",
+    "Published treatment guides from international professional skincare companies (structure and order of steps only, no wording copied)",
+    "DermNet: acne, comedones, milia and skin conditions that need referral"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "5 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Sensitive, rosacea"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed"
+    ],
+    [
+      "Frequency",
+      "At every treatment for sensitive skin"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Hot water \"to open the pores\"",
+      "Lukewarm to cool. Heat increases redness."
+    ],
+    [
+      "A sponge or rough towel for removal",
+      "Soft pads, pressing."
+    ],
+    [
+      "An \"unscented\" cleanser that contains a masking fragrance",
+      "Check that there is no fragrance in the ingredient list."
+    ],
+    [
+      "Going on to exfoliation after the skin has already reacted to the cleanse",
+      "Skin that reacted to the cleanse gets only calming today."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I am using one gentle product and cool water. If anything stings, tell me straight away.\""
+    ],
+    [
+      "During",
+      "\"I am not rubbing, only pressing. That way your skin does not flush.\""
+    ],
+    [
+      "After",
+      "\"At home, the same: fingertips, lukewarm water, and no wipes.\""
+    ]
+  ]
+}

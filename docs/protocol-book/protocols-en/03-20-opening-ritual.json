@@ -1,0 +1,269 @@
+{
+  "id": "03-20-opening-ritual",
+  "chapter": 3,
+  "chapterTitle": "Classic facials",
+  "number": "3.20",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Opening ritual: breathing and grounding at the décolletage",
+  "subtitle": "A quiet opening of a few minutes: hands on the décolletage, breathing, and strokes towards the lymph nodes. It prepares the client to relax before the cleanse.",
+  "tags": [
+    "Depth: skin surface only",
+    "2–3 minutes",
+    "All skin types",
+    "At the start of every treatment"
+  ],
+  "what": {
+    "text": "[[grounding]] is an opening with still, quiet touch. You rest your palms on the [[décolletage]], and press lightly each time the client breathes out. After three breaths you glide towards the armpits, and then towards the [[base of the skull]]. Only then do you start the cleanse.",
+    "why": "<b>Why it works:</b> many skincare companies open a treatment with breathing and still touch, because a relaxed client breathes slowly, lets her shoulders drop and enjoys every step more. The strokes towards the [[lymph nodes]] prepare the way for the drainage massage later on."
+  },
+  "suits": [
+    "Every client, at the start of a facial",
+    "A stressed client, or one who arrives in a rush",
+    "A new client, to build trust through touch",
+    "Sensitive skin and [[rosacea]] (the touch does not involve the face)",
+    "Pregnancy and breastfeeding, in a comfortable position"
+  ],
+  "contra": {
+    "items": [
+      "A client who does not want to be touched on the chest: do not ask twice. Work on the shoulders only",
+      "A wound, rash, infection or recent surgery on the chest, neck or armpit: do not touch the area"
+    ],
+    "why": "<b>Why:</b> touch on the chest is personal. Without clear consent it turns from a calming ritual into an unpleasant experience. And you do not massage an area that is injured or has had surgery.",
+    "adapt": [
+      "Pregnancy: lying on her side or half sitting, and no scent in the breathing step",
+      "Asthma or sensitivity to smells: no scent",
+      "Swelling in the arm or armpit with no known cause: do not glide towards the armpit, and ask whether it has been checked",
+      "Lymph nodes removed from the armpit, or long-term swelling in the arm ([[lymphoedema]]): do not glide towards the armpit on that side. Only rest your hands on the shoulders"
+    ]
+  },
+  "adjust": {
+    "intro": "The ritual is gentle for everyone. The adjustment is mainly in the touch and the position. Decide from the {{form:skin-assessment}} and the conversation. The [[Fitzpatrick scale]] makes no difference here, because nothing irritates the skin.",
+    "who": {
+      "s": "A new client, a client who does not like touch, pregnancy and breastfeeding, after chest surgery (healed).",
+      "m": "Most clients.",
+      "r": "A regular client who enjoys the ritual."
+    },
+    "rows": [
+      [
+        "Where you touch",
+        "Shoulders, over the towel",
+        "Décolletage over the towel or on the skin, with consent",
+        "Décolletage on the skin, with consent"
+      ],
+      [
+        "Pressure",
+        "Resting hands only",
+        "A light press on the out-breath",
+        "A light press on the out-breath"
+      ],
+      [
+        "Scent",
+        "None",
+        "Her choice",
+        "Her choice"
+      ],
+      [
+        "Warm neck roll",
+        "Her choice, check the heat",
+        "Yes, check the heat",
+        "Yes, check the heat"
+      ],
+      [
+        "Position",
+        "In pregnancy, on her side or half sitting",
+        "Lying comfortably",
+        "Lying comfortably"
+      ]
+    ],
+    "why": "<b>Why over the towel for a new client:</b> she does not know you yet. Touch through a towel calms without crossing a boundary."
+  },
+  "prep": {
+    "cards": [
+      [
+        "The room",
+        "Dim lighting, quiet or soft music, a comfortable temperature."
+      ],
+      [
+        "Before",
+        "Explain in one sentence what is about to happen and ask whether she is comfortable with touch on the upper chest."
+      ]
+    ],
+    "why": "<b>Why ask:</b> consent to a facial is not consent to touch on the chest. One sentence beforehand saves awkwardness."
+  },
+  "equipment": [
+    "A towel over the chest and shoulders",
+    "A [[warm neck roll]] (a rolled towel) if wanted",
+    "A gentle scent in a small bowl, only if the client wants it and there is no contraindication",
+    "Warm, clean hands"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, forms and skin analysis",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. At the first treatment you complete the {{form:skin-assessment}} together. Ask: are you comfortable with touch on the upper chest? Any smells you react to? Pregnancy? Any surgery on the chest or armpit?",
+      "why": "<b>Why:</b> most problems happen because nobody asked. Medication, pregnancy and sensitivities change, so you ask at every visit, not only the first.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "She does not want to be touched on the chest: work on the shoulders only."
+    },
+    {
+      "title": "Position and neck roll",
+      "text": "The client lies comfortably. In pregnancy: on her side or half sitting. If wanted, a warm neck roll under the back of the neck, after checking the heat on your wrist.",
+      "why": "<b>Why check the heat:</b> the back of the neck is sensitive, and a roll that is too hot turns a calming moment into a burn.",
+      "check": "The client is comfortable and the roll feels pleasant.",
+      "stop": "She is too hot or her back is uncomfortable: remove it and change position."
+    },
+    {
+      "title": "Scent (optional)",
+      "text": "If she chose a scent: a drop on your palms, hands cupped over the face without touching, three breaths.",
+      "why": "<b>Why without touching:</b> it is the scent that should reach her, not the oil. Oil on the nose and eyes stings.",
+      "check": "She is breathing slowly.",
+      "stop": "Coughing, nausea or a headache: stop and air the room."
+    },
+    {
+      "title": "Hands on the décolletage and breathing",
+      "text": "Rest both palms on the décolletage, below the collarbones (or on the shoulders). Ask for three deep breaths. Press lightly on each out-breath, and release on the in-breath.",
+      "why": "<b>Why on the out-breath:</b> the body relaxes as it breathes out. A light press at that moment teaches the body to relax further.",
+      "check": "The shoulders drop and the breathing slows.",
+      "stop": "She tenses or is uncomfortable: move to the shoulders."
+    },
+    {
+      "title": "Strokes towards the armpits",
+      "text": "Glide with open palms from the décolletage outwards towards the armpits, three times, slowly and with very light pressure.",
+      "why": "<b>Why towards the armpits:</b> there are large lymph nodes there. The strokes direct the drainage towards them before you start working on the face.",
+      "check": "A slow, continuous movement.",
+      "stop": "Swelling in the area or pain: stop and ask."
+    },
+    {
+      "title": "Strokes towards the back of the neck",
+      "text": "Glide from the shoulders along the sides of the neck up to the base of the skull, three times. Finish by resting your hands briefly. Keep one hand on the shoulder, take the cleanser you prepared beforehand in a small bowl, and begin the cleanse.",
+      "why": "<b>Why without breaking contact:</b> a smooth move from the ritual to the cleanse keeps the calm you have built.",
+      "check": "The client is relaxed and ready for the treatment."
+    }
+  ],
+  "after": {
+    "items": [
+      "There is no special aftercare for the ritual itself. Aftercare follows the full treatment"
+    ],
+    "why": "<b>Why:</b> the ritual does not irritate the skin."
+  },
+  "doctor": "Refer to a doctor if: there is a lump or swelling in the armpit, the neck or above the collarbone with no known cause. Sudden swelling in the arm. A mole or spot on the chest or neck has changed.",
+  "series": {
+    "cards": [
+      [
+        "When",
+        "At the start of every facial, if the client enjoys it."
+      ],
+      [
+        "Records you must keep",
+        "Whether she consented to touch on the chest, scent or no scent, and her position in pregnancy."
+      ]
+    ],
+    "why": "<b>Why record consent:</b> next time you do not need to ask again, and if anything changes she will tell you."
+  },
+  "tip": "Three minutes of quiet at the start of the treatment is your cheapest investment. Clients do not always remember which mask they had, but they remember that they relaxed the moment you touched them.",
+  "glossary": [
+    [
+      "grounding",
+      "Opening a treatment with still, quiet touch and no movement, together with breathing. It helps the client move from rushing to resting."
+    ],
+    [
+      "décolletage",
+      "The skin of the upper chest, from below the collarbones down to the neckline. Thin skin that gets a lot of sun."
+    ],
+    [
+      "base of the skull",
+      "The area at the back of the neck, just below the skull bone, where small lymph nodes sit."
+    ],
+    [
+      "lymph nodes",
+      "Small stations that filter lymph fluid. In the face and neck they are by the ear, under the jaw, along the neck and above the collarbone."
+    ],
+    [
+      "warm neck roll",
+      "A warm rolled towel placed under the back of the neck at the start of the treatment. It relaxes the neck and shoulders."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "lymphoedema",
+      "Long-term swelling in the arm or hand, because lymph fluid does not drain properly. It happens mainly after lymph nodes are removed from the armpit, for example after breast cancer treatment."
+    ]
+  ],
+  "purpose": "To help the client move from the rush of the day to rest, and to build trust through touch before you start working on the face.",
+  "sources": [
+    "Public treatment guides from international professional skincare companies (structure and order of steps only, no wording copied)",
+    "A comparison of more than 15 openly published professional protocols: the classic treatment order and usual timings",
+    "Professional literature and small studies on facial massage and lymphatic drainage"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "2–3 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in a comfortable position and without scent"
+    ],
+    [
+      "Frequency",
+      "Every treatment"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Touching the chest without asking",
+      "Ask first, and offer the shoulders as an alternative."
+    ],
+    [
+      "Cold hands",
+      "Warm your hands first."
+    ],
+    [
+      "A strong scent without asking",
+      "Scent only if she chose it."
+    ],
+    [
+      "Breaking contact between the ritual and the cleanse",
+      "The cleanser is ready beforehand, and one hand stays on the client during the change."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I am going to start with a few breaths, with my hands on your upper chest. Is that all right, or would you prefer the shoulders?\""
+    ],
+    [
+      "During",
+      "\"Breathe in deeply, and a long breath out. Once more.\""
+    ],
+    [
+      "After",
+      "\"Now we will start the cleanse. You can keep breathing like this.\""
+    ]
+  ]
+}

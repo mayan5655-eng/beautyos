@@ -1,0 +1,253 @@
+{
+  "id": "03-17-marine-algae-mask",
+  "chapter": 3,
+  "chapterTitle": "Classic facials",
+  "number": "3.17",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Marine mask: seaweed and minerals",
+  "subtitle": "A cool seaweed mask mixed fresh from a powder, for tired, dull skin that needs refreshing and a sense of vitality.",
+  "tags": [
+    "Depth: skin surface only",
+    "15–25 minutes",
+    "All skin types",
+    "Within a treatment"
+  ],
+  "what": {
+    "text": "A seaweed mask is a powder of ground seaweed, sometimes with marine minerals. You mix it fresh with a gel or water following the manufacturer's instructions, and apply it while it is cool. There are two forms: a soft mask that stays on for a short time and is rinsed off, and an [[alginate]] mask that sets and is lifted off in one piece (3.12).",
+    "why": "<b>Why it works:</b> seaweed is rich in substances that hold water, and the cool mask tightens slightly and refreshes. Marine skincare companies build treatments for tired skin around it. The skin looks fresher mainly because of the hydration and the cooling."
+  },
+  "suits": [
+    "Tired, dull skin, after a stressful time or a flight",
+    "Dehydrated skin",
+    "Sensitive skin, when you choose a fragrance-free mask",
+    "Darker skin (types IV–VI on the [[Fitzpatrick scale]]) and pregnancy"
+  ],
+  "contra": {
+    "items": [
+      "An active herpes sore (cold sore on the lip): postpone until it has fully healed",
+      "Infected skin, an open wound or a rash you cannot identify: do not treat, and refer to a doctor",
+      "A mole or spot that has changed in shape, colour or size: do not touch it, and refer to a doctor",
+      "A known sensitivity to seaweed or marine ingredients: no. Use a different mask",
+      "An allergy to fish or seafood: no. Choose a different mask"
+    ],
+    "why": "<b>Why:</b> a reaction to an ingredient in a mask that covers the whole face is a large reaction. Ask first.",
+    "adapt": [
+      "[[rosacea]] and sensitive skin: a cool mask, fragrance-free, for a short time",
+      "A client who is bothered by the smell (for example, with nausea in pregnancy): a different mask, or ask first and let her smell it"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group using the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Sensitive skin, rosacea, pregnancy and breastfeeding.",
+      "m": "Most clients.",
+      "r": "Thick, oily skin that is not sensitive."
+    },
+    "rows": [
+      [
+        "Type of mask",
+        "Soft and cool, or alginate",
+        "According to the skin analysis",
+        "According to the skin analysis"
+      ],
+      [
+        "Patch test",
+        "Yes, beforehand",
+        "At the first treatment",
+        "No, if she has had it before"
+      ],
+      [
+        "Time",
+        "The lower end of the manufacturer's range",
+        "Following the manufacturer",
+        "Following the manufacturer"
+      ],
+      [
+        "Fragrance",
+        "None",
+        "Your choice",
+        "Your choice"
+      ],
+      [
+        "Removal",
+        "Sponges and lukewarm water without rubbing. If there is redness: a cool compress",
+        "Sponges and lukewarm water until nothing is left",
+        "Sponges and lukewarm water until nothing is left"
+      ]
+    ],
+    "why": "<b>Why the lower end:</b> even a gentle mask can sting sensitive skin. Start short and leave it longer next time."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Beforehand",
+        "Read the manufacturer's instructions: the ratio of powder to liquid, the temperature and the time."
+      ],
+      [
+        "The client",
+        "Ask about sensitivity to seaweed, and let her smell the mask first."
+      ]
+    ],
+    "why": "<b>Why let her smell it:</b> seaweed has a strong sea smell. A client who does not like it will not relax under the mask."
+  },
+  "equipment": [
+    "Professional seaweed powder",
+    "Gel or mixing liquid as specified by the manufacturer",
+    "Clean bowl and a brush or spatula",
+    "Damp pads for the eyes, tissue to edge the mask",
+    "Sponges and lukewarm water for removal",
+    "Timer"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, forms and skin analysis",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. At the first treatment you complete the {{form:skin-assessment}} together. Ask: any sensitivity to seaweed, or to fish and seafood? Does the smell bother you?",
+      "why": "<b>Why:</b> most problems happen because nobody asked. Medication, pregnancy and sensitivities change, so you ask at every visit, not only the first.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the \"when not to treat\" list applies: do not start, and offer an alternative or another date."
+    },
+    {
+      "title": "Mixing fresh",
+      "text": "Mix enough for one treatment only, at the manufacturer's ratio, to a smooth paste.",
+      "why": "<b>Why fresh:</b> a mask left standing dries out and changes texture, and you do not keep what is left for the next client.",
+      "check": "A smooth, cool paste that is easy to apply.",
+      "stop": "The texture is not right: mix again."
+    },
+    {
+      "title": "Preparing and applying",
+      "text": "Damp pads over the eyes, and tissue along the hairline and under the jaw to edge the mask. Apply an even layer, well away from the eyes and lips.",
+      "illustration": "face-passes.svg",
+      "why": "<b>Why tissue at the edges:</b> a seaweed mask stains towels and hair. The tissue keeps the edges clean.",
+      "check": "The layer is even, and the edges are clean.",
+      "stop": "Stinging or burning: remove at once."
+    },
+    {
+      "title": "Waiting",
+      "text": "Set a timer following the manufacturer. Meanwhile, a hand massage (3.24) or the neck.",
+      "why": "<b>Why use the time:</b> a cool mask and warm hands are a combination the client remembers.",
+      "check": "The mask is still moist, and the client is relaxed.",
+      "stop": "Itching or redness: remove it."
+    },
+    {
+      "title": "Removal",
+      "text": "Soft mask: sponges and lukewarm water until no green traces are left. Alginate mask: in one piece, as in 3.12.",
+      "why": "<b>Why remove it all:</b> green traces around the sides of the nose and along the hairline are the first thing the client will see in the mirror.",
+      "check": "The skin is clean, with nothing left on it.",
+      "stop": "The skin is red: a cool compress."
+    },
+    {
+      "title": "Finish",
+      "text": "Finishing layers and sunscreen (3.22).",
+      "why": "<b>Why:</b> the hydration the mask gave is held in better under a cream.",
+      "check": "The skin is fresh and protected."
+    }
+  ],
+  "after": {
+    "items": [
+      "Aftercare follows the full treatment",
+      "Drinking enough, and moisturiser at home",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why:</b> the mask on its own needs no restrictions, and the freshness lasts when the skin also gets moisture at home."
+  },
+  "doctor": "Refer to a doctor if: a rash, swelling or itching has not settled within 48 hours (suspected allergy). A mole or spot has changed. You suspect a skin infection.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "In any treatment where the skin is tired or dull."
+      ],
+      [
+        "Records you must keep",
+        "The type of mask, the time and the reaction."
+      ]
+    ],
+    "why": "<b>Why:</b> if there was a reaction, you need to know to avoid the same mask next time."
+  },
+  "tip": "In summer, a cool seaweed mask after a hot day is one of the easiest treatments to sell. But do not promise \"minerals that penetrate the skin\". Say what the client will feel: coolness, moisture and freshness.",
+  "glossary": [
+    [
+      "alginate",
+      "A powder extracted from seaweed. Mixed with water, it sets into a flexible, rubbery layer that is lifted off in one piece."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ]
+  ],
+  "purpose": "To refresh tired, dull skin, give it moisture and a sense of vitality, and add a refreshing, calming moment to the treatment.",
+  "sources": [
+    "Public treatment guides from international professional skincare companies (structure and order of steps only, no wording copied)",
+    "A comparison of more than 15 openly published professional protocols: the classic treatment order and usual timings"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "15–25 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed"
+    ],
+    [
+      "Frequency",
+      "Within a treatment"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Mixing a large batch and keeping it",
+      "Mix for one treatment only."
+    ],
+    [
+      "Not asking about sensitivity to seaweed",
+      "Ask every new client."
+    ],
+    [
+      "Leaving green traces",
+      "Check the sides of the nose, the hairline and the ears."
+    ],
+    [
+      "Promising results you cannot prove",
+      "Describe how it feels: coolness and moisture."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This is a cool seaweed mask. It smells of the sea. Would you like to smell it first?\""
+    ],
+    [
+      "During",
+      "\"While the mask is working, I will give you a hand massage.\""
+    ],
+    [
+      "After",
+      "\"Your skin has had a lot of moisture. At home, keep going with moisturiser and drink enough water.\""
+    ]
+  ]
+}

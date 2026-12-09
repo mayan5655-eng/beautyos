@@ -1,0 +1,251 @@
+{
+  "id": "03-04-double-cleanse",
+  "chapter": 3,
+  "chapterTitle": "Classic facials",
+  "number": "3.4",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Double cleanse: oil, then water",
+  "subtitle": "The opening module of every facial: an oil cleanser that dissolves make-up and sebum, a first look at the skin, and a second cleanser chosen from what you saw.",
+  "tags": [
+    "Depth: skin surface only",
+    "5–10 minutes",
+    "All skin types",
+    "At the start of every treatment"
+  ],
+  "what": {
+    "text": "A [[double cleanse]] has two stages. The first: an oil cleanser (an oil, a balm or a rich milk) on dry skin. It dissolves make-up, sunscreen and sebum. The second: a water-based cleanser that suits the skin type, which removes whatever is left. Between the two you take a look at the skin, and choose the second cleanser from what you see.",
+    "why": "<b>Why it works:</b> oil dissolves oil. Long-wear make-up and sunscreen do not come off with a water-based cleanser alone, and rubbing to get them off irritates the skin. The oil does the work without friction, and the second cleanser leaves the skin clean of the oil."
+  },
+  "suits": [
+    "Every client, at the start of every facial in the book",
+    "A client who arrives wearing make-up or sunscreen",
+    "Oily skin: the oil does not add oil, it dissolves it",
+    "Darker skin (types IV–VI on the [[Fitzpatrick scale]]), dry skin and pregnancy"
+  ],
+  "contra": {
+    "items": [
+      "Infected skin, an open wound or a rash you cannot identify: do not treat, and refer to a doctor",
+      "An active herpes sore: do not touch the area, and postpone the treatment"
+    ],
+    "why": "<b>Why:</b> even a gentle cleanse moves bacteria across the face. On a wound or infection it spreads them.",
+    "adapt": [
+      "Very sensitive skin or [[rosacea]] in a flare: one gentle cleanse instead of two (3.5)",
+      "Contact lenses: ask her to take them out before you cleanse the eyes, or work only on the outside of the lashes",
+      "A known allergy to an ingredient in the cleanser: choose a different cleanser, and check the ingredients beforehand"
+    ]
+  },
+  "adjust": {
+    "intro": "The cleanse is gentle for everyone, but the product and the touch change. Decide the group using the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Sensitive skin, rosacea, very dry skin, darker skin that tends to mark, pregnancy and breastfeeding.",
+      "m": "Most clients.",
+      "r": "Oily, thick skin, or heavy long-wear make-up."
+    },
+    "rows": [
+      [
+        "First cleanser",
+        "A gentle fragrance-free milk or balm",
+        "Oil or balm",
+        "Oil or balm"
+      ],
+      [
+        "Second cleanser",
+        "A gentle cream or milk, or leave it out",
+        "By skin type",
+        "A gentle foaming gel"
+      ],
+      [
+        "Water",
+        "Lukewarm to cool",
+        "Lukewarm",
+        "Lukewarm"
+      ],
+      [
+        "Removal",
+        "Soft pads, pressing, no gliding",
+        "Damp sponges or pads",
+        "Damp sponges or pads"
+      ],
+      [
+        "Time working on the skin",
+        "Short",
+        "About a minute per cleanse",
+        "About one to two minutes per cleanse"
+      ]
+    ],
+    "why": "<b>Why:</b> on sensitive skin every touch adds up, and a long cleanse already reddens it before the treatment has started. The American Academy of Dermatology recommends fingertips and lukewarm to cool water for this kind of skin."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the client arrives",
+        "Prepare damp pads for the eyes and for removal, and have the cleansers open within reach."
+      ],
+      [
+        "With the client",
+        "Hair tied back with a headband, a towel over the neck. Ask about contact lenses."
+      ]
+    ],
+    "why": "<b>Why:</b> cleanser that gets into an eye with a lens in causes long-lasting stinging and stops the treatment."
+  },
+  "equipment": [
+    "Eye and lip make-up remover",
+    "Oil cleanser: an oil, a balm or a rich milk",
+    "A second cleanser for the skin type: gel, foam, cream or milk",
+    "Cotton pads, sponges or small towels, lukewarm water",
+    "Magnifying lamp",
+    "Balancing toner"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, forms and analysis",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. At the first treatment you complete the {{form:skin-assessment}} together. Ask: which cleanser do you use at home, and does anything sting?",
+      "why": "<b>Why:</b> most problems happen because nobody asked. Medication, pregnancy and sensitivities change, so you ask at every visit, not only the first time.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the \"when not to treat\" list applies: do not start, and offer an alternative or another date."
+    },
+    {
+      "title": "Eyes and lips",
+      "text": "Rest a pad soaked in make-up remover on the closed eye for a few seconds. Then glide downwards, in the direction of the lashes. A clean pad for each eye. Then the lips.",
+      "why": "<b>Why rest and wait:</b> the remover dissolves the mascara while you wait. Rubbing pulls out lashes and irritates the thin skin of the eyelid.",
+      "check": "The lashes are clean, with no black along the lash line.",
+      "stop": "The eye waters and burns: rinse with lukewarm water and wait for it to settle."
+    },
+    {
+      "title": "First cleanser: oil on dry skin",
+      "text": "Warm the oil cleanser between your palms and apply it to a dry face, in small circular movements from the bottom up. Add a little water so it turns milky, and remove with damp sponges or pads.",
+      "why": "<b>Why on dry skin:</b> water on the skin stops the oil from gripping the make-up. Only once the make-up has melted do you add water, so it comes off easily.",
+      "check": "The make-up and the morning's sunscreen have come off, including along the jawline and the hairline.",
+      "stop": "The skin reddens in patches or stings: remove with water and switch to a single gentle cleanse (3.5)."
+    },
+    {
+      "title": "A first look at the skin",
+      "text": "Through the lamp: is the skin oily or dry, where are the blockages, the redness or the capillaries. This decides the second cleanser and the rest of the treatment.",
+      "why": "<b>Why now:</b> after the oil you see the skin itself. A second cleanser chosen from what you saw suits it better than one chosen in advance.",
+      "check": "You know which second cleanser to choose, and you have written it on the form.",
+      "stop": "You see a rash or a wound you had not seen before: do not carry on in that area."
+    },
+    {
+      "title": "Second cleanser: by skin type",
+      "text": "Apply with your fingertips to damp skin, in circular movements from the bottom up, and carry on to the neck if the treatment includes it. Remove with damp pads or sponges by pressing, without rubbing.",
+      "why": "<b>Why no rubbing:</b> rubbing irritates the skin before you have even started, and sensitive skin flushes straight away.",
+      "check": "No cleanser is left on the temples, the sides of the nose or under the chin.",
+      "stop": "The skin flushes from the removal: switch to pressing instead of gliding."
+    },
+    {
+      "title": "Drying and toner",
+      "text": "Pat dry with a clean towel, without rubbing. Apply a balancing toner that suits the skin type, and move on to the next step.",
+      "why": "<b>Why toner:</b> it removes the last of the water and cleanser and prepares the skin for the next product.",
+      "check": "The skin is clean, calm and ready."
+    }
+  ],
+  "after": {
+    "items": [
+      "The cleanse is an opening, and the aftercare is set by the full treatment",
+      "At home: a double cleanse in the evening, especially on days with make-up or sunscreen",
+      "In the morning one gentle cleanse is enough"
+    ],
+    "why": "<b>Why in the evening:</b> at the end of the day the skin has make-up, sunscreen and a whole day's sebum on it. In the morning there is less to remove."
+  },
+  "doctor": "Refer to a doctor if you see during the cleanse: a mole or spot that has changed in colour, shape or size. A rash around the mouth, nose or eyes that gets worse with creams. Persistent redness that does not improve, or red, dry eyes in a client with [[rosacea]].",
+  "series": {
+    "cards": [
+      [
+        "When",
+        "At the start of every facial in the book."
+      ],
+      [
+        "Records you must keep",
+        "Which cleansers you used, and what you saw at the first look."
+      ]
+    ],
+    "why": "<b>Why record what you saw:</b> the first look is the point of comparison for every treatment that follows."
+  },
+  "tip": "Show the client the difference on her own hand: a little sunscreen on the back of the hand, a water-based cleanser alone and then oil. Once she sees it, she will double cleanse at home.",
+  "glossary": [
+    [
+      "double cleanse",
+      "Cleansing in two stages: first an oil cleanser that dissolves make-up and sebum, then a water-based cleanser."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ]
+  ],
+  "purpose": "To remove everything on the skin without irritating it, and to see it clean before you decide what to do next.",
+  "sources": [
+    "Published treatment guides from international professional skincare companies (structure and order of steps only, no wording copied)",
+    "American Academy of Dermatology: skincare guidance for skin with rosacea and sensitive skin",
+    "A comparison of more than 15 open professional protocols: the order of the classic facial and usual timings"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "5–10 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed"
+    ],
+    [
+      "Frequency",
+      "At every treatment"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Applying an oil cleanser to a wet face",
+      "On dry skin and with dry hands, and only then water."
+    ],
+    [
+      "Choosing the second cleanser before you have seen the skin",
+      "A look through the lamp, and only then the choice."
+    ],
+    [
+      "Rubbing the eyelid to remove mascara",
+      "A soaked pad on the eye, wait, and glide downwards."
+    ],
+    [
+      "Forgetting the jawline and the hairline",
+      "That is where make-up and sunscreen stay behind. Check before you carry on."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"We will start with the cleanse. If you wear lenses, it is better to take them out now.\""
+    ],
+    [
+      "During",
+      "\"First an oil that melts the make-up, then a second cleanser that I choose from what I can see in your skin right now.\""
+    ],
+    [
+      "After",
+      "\"At home, on evenings when you have worn make-up, do the same: first oil, then your usual cleanser.\""
+    ]
+  ]
+}

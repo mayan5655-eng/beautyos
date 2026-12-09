@@ -1,0 +1,277 @@
+{
+  "id": "03-13-clay-mask-zones",
+  "chapter": 3,
+  "chapterTitle": "Classic facials",
+  "number": "3.13",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Zoned clay mask",
+  "subtitle": "Clay only on the oily areas (usually the T-zone) and a hydrating mask on the cheeks. It clears oil without drying out what does not need it.",
+  "tags": [
+    "Depth: skin surface only",
+    "15–20 minutes",
+    "Oily and combination skin",
+    "Within a treatment"
+  ],
+  "what": {
+    "text": "[[clay]] absorbs oil and dirt from the surface of the skin. On combination skin it suits the [[T-zone]] but dries out the cheeks. So you use a [[zoned mask]]: clay only where the skin mapping showed oil and blockages, and a hydrating mask or cream on the rest of the face.",
+    "why": "<b>Why it works:</b> each area of the face has a different number of oil glands. One mask over the whole face fails on one side: either it does not cleanse the centre enough, or it dries out the sides. Dividing the face by area solves this."
+  },
+  "suits": [
+    "Combination skin: oily in the centre and dry or normal at the sides",
+    "Oily skin with visible pores",
+    "After extractions, once the skin has calmed (after 3.11)",
+    "Darker skin (types IV–VI on the [[Fitzpatrick scale]]) and pregnancy"
+  ],
+  "contra": {
+    "items": [
+      "An active herpes sore (cold sore on the lip): postpone until it has fully healed",
+      "Infected skin, an open wound or a rash you cannot identify: do not treat, and refer to a doctor",
+      "A mole or spot that has changed in shape, colour or size: do not touch it, and refer to a doctor",
+      "A known allergy to an ingredient in the mask: choose a different mask",
+      "Very dry skin, sensitive skin or [[rosacea]]: no clay. Use a calming or hydrating mask instead (3.12, 3.15)"
+    ],
+    "why": "<b>Why:</b> clay absorbs oil, including the lipids that protect the skin. On dry or sensitive skin it dries, tightens and irritates.",
+    "adapt": [
+      "Inflamed acne: apply gently without rubbing, and not over open spots",
+      "[[isotretinoin]] tablets (acne tablets): no clay, because the skin is already very dry"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group using the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Combination skin with dry or mildly sensitive cheeks, darker skin that tends to mark, pregnancy and breastfeeding.",
+      "m": "Ordinary combination skin.",
+      "r": "Very oily skin across the whole face."
+    },
+    "rows": [
+      [
+        "Where the clay goes",
+        "Only on the oily spots (nose, chin)",
+        "The T-zone",
+        "All the oily areas, including the cheeks if they are oily"
+      ],
+      [
+        "Type of clay",
+        "Gentle (such as kaolin)",
+        "By skin type",
+        "By skin type"
+      ],
+      [
+        "Time",
+        "The lower end of the manufacturer's range",
+        "Following the manufacturer",
+        "Following the manufacturer"
+      ],
+      [
+        "Rest of the face",
+        "Hydrating or calming mask",
+        "Hydrating mask",
+        "As needed"
+      ],
+      [
+        "First treatment",
+        "Lower end",
+        "Lower end",
+        "Lower end"
+      ]
+    ],
+    "why": "<b>Why the lower end:</b> skin that is over-dried becomes tight and irritated, even when it looks shiny, and sometimes reddens and flakes."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Skin mapping",
+        "From the skin mapping at the start of the treatment (3.3 or 3.4) you know where the skin is oily and where it is dry."
+      ],
+      [
+        "Products",
+        "Two masks ready and two separate brushes."
+      ]
+    ],
+    "why": "<b>Why two brushes:</b> a single brush mixes the masks on the face and carries clay onto the dry area."
+  },
+  "equipment": [
+    "Clay mask for the skin type",
+    "Hydrating or calming mask for the dry areas",
+    "Two clean mask brushes",
+    "Damp pads for the eyes",
+    "Sponges and lukewarm water for removal",
+    "Toner and a light moisturiser"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, forms and skin analysis",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. At the first treatment you complete the {{form:skin-assessment}} together. Ask: where does your skin get oily during the day? Where does it feel tight?",
+      "why": "<b>Why:</b> most problems happen because nobody asked. Medication, pregnancy and sensitivities change, so you ask at every visit, not only the first.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the \"when not to treat\" list applies: do not start, and offer an alternative or another date."
+    },
+    {
+      "title": "Marking the zones",
+      "text": "From the skin mapping and what the client told you, decide where the clay goes and where the hydration goes. Usually: clay on the forehead, nose and chin, hydration on the cheeks.",
+      "illustration": "face-order.svg",
+      "why": "<b>Why ask her:</b> after cleansing, all the skin looks much the same. She knows where it shines by midday.",
+      "check": "You know which area gets which mask.",
+      "stop": "The cheeks are red or flaking: hydrating mask only today."
+    },
+    {
+      "title": "Applying the clay",
+      "text": "With a separate brush, a thin, even layer only on the oily areas. Keep well away from the eyes and lips.",
+      "why": "<b>Why thin:</b> a thick layer of clay does not absorb more, it just dries slowly and draws moisture out of the skin.",
+      "check": "The clay is only on the areas you marked.",
+      "stop": "Stinging or burning: remove at once."
+    },
+    {
+      "title": "Applying the hydrating mask",
+      "text": "With the second brush, on the cheeks and any area that did not get clay. Keep a clean border between the masks.",
+      "why": "<b>Why a clean border:</b> clay that strays onto the cheek dries it out.",
+      "check": "The whole face is covered, each area with its own mask.",
+      "stop": "The masks are running into each other: wipe the border and reapply."
+    },
+    {
+      "title": "Waiting and watching",
+      "text": "Set a timer following the manufacturer. Keep an eye on the clay: remove it before the client feels strong tightness. Meanwhile you can massage the hands (3.24).",
+      "why": "<b>Why before strong tightness:</b> tightness is a sign that the clay is now drawing more from the skin than oil.",
+      "check": "The clay is starting to dry at the edges.",
+      "stop": "The client feels tightness or burning: remove it."
+    },
+    {
+      "title": "Removal",
+      "text": "Wet the clay with a damp sponge and wait a moment for it to soften, then remove it with soft movements. Then remove the hydrating mask and apply toner.",
+      "why": "<b>Why wet it first:</b> scraping dry clay off the skin rubs it like a scrub.",
+      "check": "No clay is left around the sides of the nose or along the hairline.",
+      "stop": "The skin is red after removal: apply a cool compress."
+    },
+    {
+      "title": "Finish",
+      "text": "A light moisturiser on the T-zone and a richer one on the cheeks, then sunscreen (3.22).",
+      "why": "<b>Why moisturise the oily area too:</b> oily skin can lack water. Without moisture it becomes tight and irritated, even when it looks shiny.",
+      "check": "The skin is balanced: not shiny and not tight."
+    }
+  ],
+  "after": {
+    "items": [
+      "At home: a zoned clay mask once a week, only on the oily areas",
+      "A light moisturiser on the T-zone too",
+      "Oil-free sunscreen every morning"
+    ],
+    "why": "<b>Why once a week:</b> frequent use of clay dries and irritates, even oily skin."
+  },
+  "doctor": "Refer to a doctor if: there is widespread inflamed acne, [[cysts]] or scarring. A rash or burning has not settled within 48 hours. A mole or spot has changed.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "In every cleansing treatment for combination or oily skin."
+      ],
+      [
+        "Records you must keep",
+        "Which areas got clay, which clay, the time, and how the skin reacted."
+      ]
+    ],
+    "why": "<b>Why record the areas:</b> the skin changes with the seasons, and the zoning changes with it."
+  },
+  "tip": "Photograph (with consent) or sketch the zoning on the form. At the next treatment you will see straight away whether the cheeks have become drier over the winter and whether you need to cut back on the clay.",
+  "glossary": [
+    [
+      "clay",
+      "A fine earth (such as kaolin or bentonite) that absorbs oil and dirt from the surface of the skin. It can dry the skin if left on too long."
+    ],
+    [
+      "T-zone",
+      "The forehead, nose and chin. This is where there are the most oil glands, so it is oilier than the rest of the face."
+    ],
+    [
+      "zoned mask",
+      "Applying two or more masks at once, each on the area that needs it. For example, clay on the T-zone and a hydrating mask on the cheeks."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ],
+    [
+      "isotretinoin (Roaccutane)",
+      "A strong prescription medicine for acne. The skin becomes thin and dry and injures easily, even months after stopping."
+    ],
+    [
+      "cysts",
+      "Deep, painful lumps under the skin in severe acne. Do not squeeze them. They are for a dermatologist to treat."
+    ]
+  ],
+  "purpose": "To absorb excess oil and cleanse the oily areas, while giving hydration to the dry areas at the same time.",
+  "sources": [
+    "A comparison of more than 15 openly published professional protocols: the classic treatment order and usual timings",
+    "Public treatment guides from international professional skincare companies (structure and order of steps only, no wording copied)",
+    "American Academy of Dermatology: caring for skin with acne, and why not to squeeze spots"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "15–20 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Oily, combination"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed"
+    ],
+    [
+      "Frequency",
+      "Within a treatment"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Clay over the whole face on combination skin",
+      "Clay only on the oily areas, hydration on the rest."
+    ],
+    [
+      "Leaving it on until the clay cracks and pulls",
+      "Remove it before strong tightness."
+    ],
+    [
+      "Scraping dry clay off the skin",
+      "Wet it, wait, and remove gently."
+    ],
+    [
+      "One brush for both masks",
+      "A separate brush for each mask."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"On your nose and chin I will put a clay that absorbs oil, and on your cheeks a hydrating mask. Each area gets what it needs.\""
+    ],
+    [
+      "During",
+      "\"If you feel your skin pulling tight, tell me and I will take it off.\""
+    ],
+    [
+      "After",
+      "\"The same at home: clay only where you get shiny, once a week.\""
+    ]
+  ]
+}

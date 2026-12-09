@@ -1,0 +1,265 @@
+{
+  "id": "03-11-post-extraction-calm",
+  "chapter": 3,
+  "chapterTitle": "Classic facials",
+  "number": "3.11",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Antiseptic and calming after extractions",
+  "subtitle": "Closing off the extraction area: gentle antiseptic, cooling and calming, to prevent infection and bring down redness before the client leaves.",
+  "tags": [
+    "Depth: skin surface only",
+    "5–10 minutes",
+    "All skin types",
+    "After every extraction"
+  ],
+  "what": {
+    "text": "After extractions (3.9) or opening milia (3.10), the pores are open and the skin is irritated. Wipe with a gentle [[skin antiseptic]], press on any bleeding points, cool with a cool compress, and apply a calming mask or gel. Only then carry on with the rest of the treatment.",
+    "why": "<b>Why it works:</b> antiseptic reduces the bacteria that can get into an open pore and cause a spot. Cold constricts blood vessels and calms the redness. Professional sources treat antiseptic and calming straight after extractions as part of the extraction itself."
+  },
+  "suits": [
+    "Every client after extractions or opening milia",
+    "Skin that has reddened from extractions, including sensitive skin",
+    "Darker skin (types IV–VI on the [[Fitzpatrick scale]]), where quick calming lowers the risk of a mark",
+    "Pregnancy and breastfeeding"
+  ],
+  "contra": {
+    "items": [
+      "A known allergy to an ingredient in the antiseptic or the mask (for example propolis): choose a different product",
+      "An open wound not caused by the treatment, or suspected infection: do not treat, and refer to a doctor"
+    ],
+    "why": "<b>Why:</b> the module itself is gentle, but a product the client is allergic to, on open skin, will cause a stronger reaction than usual.",
+    "adapt": [
+      "[[rosacea]] and sensitive skin: alcohol-free antiseptic, and a cool compress, not an icy one",
+      "Blood thinners: press longer on bleeding points, and record it"
+    ]
+  },
+  "adjust": {
+    "intro": "Calming suits everyone, but how long and how cold depends on the skin. Decide the group using the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), sensitive skin, rosacea, pregnancy and breastfeeding, after many extractions.",
+      "m": "Fair to medium skin (Fitzpatrick I–III) after ordinary extractions.",
+      "r": "Thick, oily skin that hardly reddens."
+    },
+    "rows": [
+      [
+        "Antiseptic",
+        "Gentle, alcohol-free",
+        "Gentle, alcohol-free",
+        "By skin type"
+      ],
+      [
+        "Cooling",
+        "A cool compress, followed by a calming mask",
+        "A cool compress",
+        "A cool compress if there is redness"
+      ],
+      [
+        "Calming mask",
+        "Always (gel or alginate)",
+        "As needed",
+        "As needed"
+      ],
+      [
+        "Massage afterwards",
+        "None on the treated area",
+        "Short, not on the area",
+        "Short, not on the area"
+      ],
+      [
+        "Leaving",
+        "Only once the redness has come down",
+        "Once the redness has come down",
+        "Once the redness has come down"
+      ]
+    ],
+    "why": "<b>Why full calming on darker skin:</b> irritation that lingers is what leaves a mark ([[PIH]]). The faster the redness comes down, the lower the risk."
+  },
+  "prep": {
+    "cards": [
+      [
+        "In advance",
+        "The antiseptic, gauze and compresses are ready before you start extractions."
+      ],
+      [
+        "Cooling",
+        "Clean compresses or cooling tools, chilled as the manufacturer instructs."
+      ]
+    ],
+    "why": "<b>Why in advance:</b> after extractions you do not leave the client to look for things. Calming needs to start straight away."
+  },
+  "equipment": [
+    "Clean gloves (change them after the extractions)",
+    "Antiseptic for facial skin, gentle and without strong alcohol",
+    "Clean gauze",
+    "Cool compresses or clean cooling tools",
+    "A calming mask: gel or [[alginate]] (3.12)"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Changing gloves",
+      "text": "Take off the gloves you used for extractions and put on new ones. The used gauze goes in the bin.",
+      "why": "<b>Why:</b> the extraction gloves have touched sebum and bacteria from all over the face. You do not carry them onto open skin.",
+      "check": "New gloves, and clean gauze within reach.",
+      "stop": "A glove has torn: change it again."
+    },
+    {
+      "title": "Antiseptic",
+      "text": "Gauze soaked in antiseptic, pressing and gliding lightly over every treated area. Work from the clean area towards the area that had the most extractions.",
+      "why": "<b>Why from clean to congested:</b> that way you do not carry bacteria from the dirty area to the clean one.",
+      "check": "Every treated area has had antiseptic.",
+      "stop": "Strong stinging from the product: remove with cool water and switch to a gentler product."
+    },
+    {
+      "title": "Bleeding points",
+      "text": "If there is a spot of blood: press on it with clean gauze, with steady pressure, until the bleeding stops. Do not rub.",
+      "why": "<b>Why steady pressure:</b> rubbing opens the point again. Pressure closes it.",
+      "check": "The bleeding has stopped.",
+      "stop": "The bleeding does not stop with pressure: keep pressing without a break and ask again about blood thinners. If it has not stopped after a few minutes of steady pressure, record it and refer to a doctor."
+    },
+    {
+      "title": "Cooling",
+      "text": "A cool compress or a clean cooling tool on the red areas, with no pressure. No ice directly on the skin.",
+      "why": "<b>Why no ice:</b> extreme cold on open skin is an irritant in itself, and with rosacea it can make redness worse once the skin warms up again.",
+      "check": "The redness is starting to come down.",
+      "stop": "The client says it is too cold or it hurts: take it off."
+    },
+    {
+      "title": "Calming mask",
+      "text": "Following the column: a calming gel or an alginate mask (3.12) over the whole face, by the manufacturer's instructions. During this time, do not massage the treated area.",
+      "illustration": "face-passes.svg",
+      "why": "<b>Why no massage:</b> massage over open pores pushes oil and bacteria into them.",
+      "check": "The mask is even, and the client is relaxed.",
+      "stop": "Itching or stinging from the mask: remove it at once."
+    },
+    {
+      "title": "A check before you carry on",
+      "text": "Remove the mask and look: has the redness come down? Are there bleeding points? Write it down and carry on to the next step of the treatment: massage (not on the treated area), a mask or the finish (3.22).",
+      "why": "<b>Why check:</b> what you see now is what the client will see in the mirror. If it is still red, add more cooling.",
+      "check": "The skin is calm enough for the client to leave comfortably."
+    }
+  ],
+  "after": {
+    "items": [
+      "No make-up until the evening",
+      "Do not touch or squeeze",
+      "No sauna, swimming pool or exercise that makes her sweat for 48 hours",
+      "There may be a spot or two ([[temporary flare-up]])",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why no make-up:</b> the pores stay open for a few hours, and make-up gets into them and blocks them again."
+  },
+  "doctor": "Refer to a doctor if: redness, swelling or a sore has not settled within 48 hours. Local heat, pus and pain that is getting worse (suspected infection). Bleeding that does not stop with pressure. A mole or spot has changed.",
+  "series": {
+    "cards": [
+      [
+        "When",
+        "After every extraction and every time milia are opened, without exception."
+      ],
+      [
+        "Records you must keep",
+        "The antiseptic used, any bleeding points, and the state of the skin when she left."
+      ]
+    ],
+    "why": "<b>Why record bleeding:</b> if the client comes back with a mark, you will know where it came from."
+  },
+  "tip": "Give the client a mirror only after the calming. Red skin straight after extractions is alarming, and the same skin ten minutes later looks good.",
+  "glossary": [
+    [
+      "skin antiseptic",
+      "A product that reduces bacteria on the skin surface. For the face, choose a gentle product without strong alcohol that is suitable for open skin."
+    ],
+    [
+      "alginate",
+      "A powder made from seaweed. You mix it with water and it sets into a flexible, rubbery layer that comes off in one piece."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ],
+    [
+      "temporary flare-up",
+      "A spot or two that comes up in the days after a cleanse or a new active ingredient. The blockage was already there, and the treatment only brought it out sooner."
+    ]
+  ],
+  "purpose": "To reduce the bacteria on skin that has been opened, calm the redness, and send the client home with quiet skin.",
+  "sources": [
+    "A national training curriculum for beauty therapists: the order of treatment and the practical exam",
+    "A health-authority hygiene specification for beauty salons: disinfecting tools, single-use items and sharps waste",
+    "Published treatment guides from international professional skincare companies (structure and order of steps only, no wording copied)",
+    "A comparison of more than 15 open professional protocols: the order of the classic facial and usual timings"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "5–10 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed"
+    ],
+    [
+      "Frequency",
+      "After every extraction"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Carrying on in the gloves you used for extractions",
+      "Change gloves before the antiseptic."
+    ],
+    [
+      "A toner with strong alcohol on open skin",
+      "A gentle facial antiseptic, without strong alcohol."
+    ],
+    [
+      "Ice directly on the skin",
+      "A cool compress or a clean cooling tool."
+    ],
+    [
+      "Massage straight after extractions",
+      "Not on the treated area."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Now I will apply antiseptic and cool your skin, so no bacteria get in and the redness comes down.\""
+    ],
+    [
+      "During",
+      "\"This will feel cool and pleasant. Rest for a few minutes.\""
+    ],
+    [
+      "After",
+      "\"No make-up today and no squeezing anything. If a spot comes up, it was already there.\""
+    ]
+  ]
+}

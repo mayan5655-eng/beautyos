@@ -1,0 +1,306 @@
+{
+  "id": "03-08-desincrustation-gel",
+  "chapter": 3,
+  "chapterTitle": "Classic facials",
+  "number": "3.8",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Gel to soften comedones without current (desincrustation)",
+  "subtitle": "Chemical softening of the sebum blockages in congested areas, with an alkaline gel or solution, before extractions. No device and no electric current.",
+  "tags": [
+    "Depth: skin surface only",
+    "3–10 minutes",
+    "Oily, congested skin",
+    "Within a treatment"
+  ],
+  "what": {
+    "text": "[[desincrustation]] means softening the sebum that blocks the pores. The gel or solution is alkaline (not acidic), and you apply it only to the congested areas you marked on the map. It works for a few minutes, following the manufacturer's instructions, and then you remove it thoroughly and bring the skin back into balance with a toner. Then extractions (3.9).",
+    "why": "<b>Why it works:</b> an alkaline product (with a high [[pH]]) softens the sebum inside [[comedones]] and makes it soft and easy to release. Skincare companies use it before extractions, on its own or together with steam or a towel. The extractions themselves then need less pressure."
+  },
+  "suits": [
+    "Oily, thick skin with many blackheads",
+    "A congested nose, chin and forehead on combination skin",
+    "Stubborn blackheads that do not come out after steam alone",
+    "Darker skin (types IV–VI on the [[Fitzpatrick scale]]) that is not sensitive, for the shortest time"
+  ],
+  "contra": {
+    "items": [
+      "An active herpes sore (cold sore on the lip): postpone until it has fully healed",
+      "Infected skin, an open wound or a rash you cannot identify: do not treat, and refer to a doctor",
+      "A mole or spot that has changed in shape, colour or size: do not touch it, and refer to a doctor",
+      "Pregnancy and breastfeeding: no. Leave this module out and offer a gentle classic facial (3.1) with a warm towel (3.7) instead",
+      "Sensitive skin, [[rosacea]] or a damaged [[skin barrier]]: no",
+      "Inflamed acne (red spots or spots with pus) in the area: do not apply it over them",
+      "[[isotretinoin]] tablets (acne tablets) now or in the last six months: no",
+      "A known allergy to an ingredient in the gel: no"
+    ],
+    "why": "<b>Why:</b> an alkaline product breaks down oils, including the lipids that hold the skin barrier together. On sensitive, damaged or thin skin it stings and dries. In pregnancy and breastfeeding the book fully allows only a gentle classic facial, and an active alkaline product like this gel is not part of it.",
+    "adapt": [
+      "Combination skin: only on the T-zone, not on the cheeks",
+      "Retinol or acids at home: stop for a few days beforehand, depending on what the client uses, and use the shortest time at the first treatment"
+    ]
+  },
+  "adjust": {
+    "intro": "The gel is active, and the time decides how much it works. Decide the group using the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), thin skin, skin that uses retinol or acids at home.",
+      "m": "Fair to medium skin (Fitzpatrick I–III), oily, with no sensitivity.",
+      "r": "Very thick, oily skin that has already had the gel with no reaction."
+    },
+    "rows": [
+      [
+        "Test spot",
+        "Yes, on a small area of the jawline first",
+        "At the first treatment",
+        "No, if she has had it before"
+      ],
+      [
+        "Working time",
+        "The shortest the manufacturer allows",
+        "By the manufacturer, starting at the low end",
+        "By the manufacturer, up to the top end"
+      ],
+      [
+        "Where",
+        "Only on congested spots",
+        "T-zone",
+        "T-zone and any congested area"
+      ],
+      [
+        "With warmth",
+        "None, or a lukewarm towel",
+        "A warm towel (3.7)",
+        "Steam (3.6) or a towel"
+      ],
+      [
+        "First treatment",
+        "The shortest",
+        "The shortest",
+        "The shortest"
+      ],
+      [
+        "Interval",
+        "4–6 weeks",
+        "4 weeks",
+        "3–4 weeks"
+      ]
+    ],
+    "why": "<b>Why the first treatment is always short:</b> until you see how the skin reacts, there is no way of knowing whether it will tolerate the full time. On darker skin, stinging can leave a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "A week before",
+        "Ask about retinol, acids and exfoliation at home. Ask her to stop for a few days beforehand, depending on the product."
+      ],
+      [
+        "Before you start",
+        "Read the manufacturer's instructions for the gel: time, areas, and whether it needs covering or warming."
+      ]
+    ],
+    "why": "<b>Why stop retinol and acids:</b> they thin the top layer. An alkaline gel on skin like that stings far more."
+  },
+  "equipment": [
+    "A professional desincrustation gel or solution, used by the manufacturer's instructions",
+    "A small brush",
+    "Damp gauze for covering if the manufacturer recommends it",
+    "A warm towel or a steamer",
+    "Sponges or pads, lukewarm water",
+    "Balancing toner",
+    "Timer"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, forms and analysis",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. At the first treatment you complete the {{form:skin-assessment}} together. Ask in particular about: pregnancy and breastfeeding, isotretinoin, retinol and acids at home, sensitivity.",
+      "why": "<b>Why:</b> most problems happen because nobody asked. Medication, pregnancy and sensitivities change, so you ask at every visit, not only the first time.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Pregnancy or breastfeeding, isotretinoin, sensitive skin or rosacea: do not use the gel."
+    },
+    {
+      "title": "Cleansing and mapping",
+      "text": "Double cleanse (3.4). Mark on the map exactly where the blockages are: usually the nose, chin and centre of the forehead.",
+      "why": "<b>Why map:</b> the gel is meant only for the congested areas. On a dry cheek all it does is dry.",
+      "check": "The areas are marked on the form.",
+      "stop": "You find inflamed spots in the area: skip them."
+    },
+    {
+      "title": "Test spot (following the column)",
+      "text": "A little gel on a small area at the side of the jawline, for the shortest time the manufacturer allows. Remove it and check.",
+      "why": "<b>Why the side of the jawline:</b> if there is a reaction, it is in an area nobody looks at closely.",
+      "check": "No stinging and no redness.",
+      "stop": "Stinging or redness: do not use the gel today."
+    },
+    {
+      "title": "Applying it to the congested areas",
+      "text": "With a brush, a thin layer, only on the marked areas. Well away from the eyes, the corners of the mouth and the inside of the nostrils. Cover with damp gauze, or warm with a towel or steam, if the manufacturer recommends it.",
+      "why": "<b>Why away from the eyes:</b> an alkaline product that gets into the eye stings badly.",
+      "check": "A thin, even layer, only on the right areas.",
+      "stop": "The client feels stinging: remove at once."
+    },
+    {
+      "title": "Working time and monitoring",
+      "text": "A timer set to the time in the column. Stay with the client and ask every minute or two how it feels.",
+      "why": "<b>Why ask:</b> slight tingling can be normal. Stinging is a sign to remove it. Only the client knows what she feels.",
+      "check": "The skin feels soft, with no redness.",
+      "stop": "Stinging, patchy redness or pain: remove at once with lukewarm water."
+    },
+    {
+      "title": "Thorough removal and rebalancing",
+      "text": "Remove with lukewarm water and sponges, two or three times, until the skin no longer feels slippery. Apply a balancing toner.",
+      "why": "<b>Why thoroughly:</b> any alkaline product left behind keeps working and dries the skin. The toner brings the skin back to its natural acidity.",
+      "check": "The skin is not slippery and does not feel tight.",
+      "stop": "The skin is tight and stinging after removal: a cool compress, and no extractions today."
+    },
+    {
+      "title": "Extractions",
+      "text": "Go straight on to extractions following 3.9, followed by antiseptic and calming (3.11).",
+      "why": "<b>Why straight away:</b> the blockages are soft now, and come out with little pressure.",
+      "check": "The blockages come out much more easily than without softening."
+    }
+  ],
+  "after": {
+    "items": [
+      "No make-up until the evening",
+      "No sauna, swimming pool or home exfoliation for 48 hours",
+      "Go back to retinol and acids at home only once the skin is completely calm, and not before two days",
+      "Moisturiser and sunscreen every morning"
+    ],
+    "why": "<b>Why wait with retinol:</b> the gel and the extractions have stirred up the skin. Retinol too soon adds irritation."
+  },
+  "doctor": "Refer to a doctor if you see: a mole or spot that has changed in colour, shape or size, or is bleeding. Painful lumps under the skin ([[cysts]]) or acne that is leaving scars. A rash, swelling or sore that has not settled within 48 hours of the treatment. Suspected infection: local heat, pus and pain that is getting worse. Stinging that has left an area red, peeling or painful for more than a day: record it and refer.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "As part of a cleansing facial, once a month at most."
+      ],
+      [
+        "Progression",
+        "Lengthen the time only if there was no redness at the previous treatment, and by one step."
+      ],
+      [
+        "Records you must keep",
+        "Product name, working time, areas, warmth yes or no, and the skin's reaction."
+      ]
+    ],
+    "why": "<b>Why record the time:</b> it is the only figure that changes from treatment to treatment, and you need to know where to carry on from."
+  },
+  "tip": "On very oily skin the gel saves a lot of extraction time. But if you find you need it at every treatment, think about a home routine with an ingredient that prevents blockages. The gel softens what is already blocked, and does not prevent the next blockage.",
+  "glossary": [
+    [
+      "desincrustation",
+      "Softening the sebum blockages in the pores with an alkaline (not acidic) solution or gel, so that extractions are easier."
+    ],
+    [
+      "pH",
+      "A measure of acidity. The skin surface is slightly acidic. An alkaline product (high pH) softens sebum, but if it is left on the skin it dries and irritates."
+    ],
+    [
+      "comedones",
+      "Blocked pores. A blackhead is an open blockage that has darkened as it oxidises in the air. A whitehead is a closed blockage under the skin."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ],
+    [
+      "skin barrier",
+      "The top layer of the skin, which keeps water in and irritants out. When it is damaged the skin stings, reddens and dries out."
+    ],
+    [
+      "isotretinoin (Roaccutane)",
+      "A strong prescription medicine for acne. The skin becomes thin, dry and easily injured, even months after stopping."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ],
+    [
+      "skin mapping",
+      "Checking the skin zone by zone (forehead, nose, cheeks, chin, jawline, neck) and writing down what you see in each zone. From this you choose what to do in the treatment."
+    ],
+    [
+      "cysts",
+      "Deep, painful lumps under the skin in severe acne. Do not squeeze them. They are for a dermatologist to treat."
+    ]
+  ],
+  "purpose": "To soften stubborn blockages so that they come out with gentle pressure, and to shorten extraction time.",
+  "sources": [
+    "Published treatment guides from international professional skincare companies (structure and order of steps only, no wording copied)",
+    "A comparison of more than 15 open professional protocols: the order of the classic facial and usual timings",
+    "Medical reviews of aesthetic treatments in pregnancy, and the contraindication lists of skincare companies"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "3–10 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Oily, congested"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No"
+    ],
+    [
+      "Frequency",
+      "Within a cleansing facial"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Applying it to the whole face",
+      "Only on the congested areas you marked."
+    ],
+    [
+      "Leaving it on longer \"so it works well\"",
+      "By the manufacturer, and the shortest time at the first treatment."
+    ],
+    [
+      "Incomplete removal",
+      "Rinse until the skin is no longer slippery, and toner afterwards."
+    ],
+    [
+      "Using it in pregnancy because \"it is only a gel\"",
+      "In pregnancy and breastfeeding, a warm towel (3.7) instead."
+    ],
+    [
+      "Leaving the client during the working time",
+      "Stay and ask how she feels."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I am going to apply a gel that softens the blockages on your nose and chin. You may feel a little tingling. If it stings, tell me straight away.\""
+    ],
+    [
+      "During",
+      "\"Two more minutes. How does it feel?\""
+    ],
+    [
+      "After",
+      "\"No make-up today, and retinol at home only once your skin is completely calm.\""
+    ]
+  ]
+}

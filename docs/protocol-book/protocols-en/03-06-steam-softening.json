@@ -1,0 +1,286 @@
+{
+  "id": "03-06-steam-softening",
+  "chapter": 3,
+  "chapterTitle": "Classic facials",
+  "number": "3.6",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Steam to soften the skin",
+  "subtitle": "Softening the top layer and the blockages before extractions, with a steamer, for congested skin that is not sensitive.",
+  "tags": [
+    "Depth: skin surface only",
+    "5–10 minutes",
+    "Oily and combination skin",
+    "Within a treatment"
+  ],
+  "what": {
+    "text": "A steamer heats water and produces warm steam that is directed at the face from a distance. The steam softens the top layer of the skin and the sebum inside [[comedones]]. After the steam you go straight on to extractions (3.9).",
+    "why": "<b>Why it works:</b> a layer of dead cells and hardened sebum closes the opening of the pore. Warmth and moisture soften them, so the blockage comes out with less pressure. Less pressure means less damage to the pore wall."
+  },
+  "suits": [
+    "Oily or combination skin with blackheads and whiteheads",
+    "Thick, congested skin, before extractions"
+  ],
+  "contra": {
+    "items": [
+      "An active herpes sore (cold sore on the lip): postpone until it has fully healed",
+      "Infected skin, an open wound or a rash you cannot identify: do not treat, and refer to a doctor",
+      "A mole or spot that has changed in shape, colour or size: do not touch it, and refer to a doctor",
+      "[[rosacea]], [[visible capillaries]] or sensitive, reactive skin: no steam. Use a lukewarm towel instead (3.7)",
+      "[[melasma]] or a tendency to marks from heat: no steam",
+      "Active inflamed acne in the area: no steam",
+      "A recent treatment on the skin (a peel, a device, laser): no steam until the skin has healed"
+    ],
+    "why": "<b>Why:</b> heat dilates blood vessels and increases redness. With rosacea and visible capillaries it makes things worse, and with melasma heat is one of the triggers that darkens the patches.",
+    "adapt": [
+      "Asthma: switch off the [[ozone]] lamp and use plain steam only, from a distance. If the steam makes breathing difficult, stop",
+      "A client who is uncomfortable with heat or feels smothered: a lukewarm towel (3.7)",
+      "Pregnancy and breastfeeding: no steam. A lukewarm towel (3.7) instead"
+    ]
+  },
+  "adjust": {
+    "intro": "Steam is heat, and heat is an irritant. Decide the group using the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), skin that tends to mark, thin skin, pregnancy and breastfeeding.",
+      "m": "Fair to medium skin (Fitzpatrick I–III), oily or combination, with no sensitivity.",
+      "r": "Very thick, oily skin with many blockages that has already had steam with no reaction."
+    },
+    "rows": [
+      [
+        "Steam or not",
+        "No steam. A lukewarm towel (3.7)",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Distance",
+        "No steam",
+        "By the manufacturer's instructions",
+        "By the manufacturer's instructions"
+      ],
+      [
+        "Duration",
+        "No steam",
+        "A few minutes, by the manufacturer",
+        "By the manufacturer's instructions, up to the maximum time they set"
+      ],
+      [
+        "Ozone",
+        "No steam",
+        "By the manufacturer, off for asthma",
+        "By the manufacturer, off for asthma"
+      ],
+      [
+        "First treatment",
+        "No steam",
+        "Short, and longer at the next treatment if there was no redness",
+        "Short, and longer if there was no redness"
+      ]
+    ],
+    "why": "<b>Why no steam in the stricter column:</b> heat and irritation on darker skin can leave a mark ([[PIH]]), and in pregnancy the skin is more prone to marks from heat. The aim is softening, not redness."
+  },
+  "prep": {
+    "cards": [
+      [
+        "The steamer",
+        "Fill the tank with water as the manufacturer instructs (distilled water for most steamers), up to the marked line. Check that the steamer is clean and the cable is sound."
+      ],
+      [
+        "Heating up in advance",
+        "Switch the steamer on while it points away from the couch, until the steam comes out evenly."
+      ]
+    ],
+    "why": "<b>Why away from the client:</b> at the start of heating, the steamer can spit drops of boiling water. If it is pointing at the face, that is a burn."
+  },
+  "equipment": [
+    "A steamer in good working order, used by the manufacturer's instructions",
+    "Water as the manufacturer instructs (distilled for most steamers)",
+    "Damp pads for the eyes",
+    "A towel for the neck and chest",
+    "Timer",
+    "A lukewarm towel as an alternative (3.7)"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "devices",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, forms and analysis",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. At the first treatment you complete the {{form:skin-assessment}} together. Ask in particular about: asthma or difficulty breathing, visible capillaries, pigmentation, recent treatments. Mark the {{form:devices}} form.",
+      "why": "<b>Why:</b> most problems happen because nobody asked. Medication, pregnancy and sensitivities change, so you ask at every visit, not only the first time.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Rosacea, visible capillaries, melasma or sensitive skin: do not use steam, and switch to a lukewarm towel (3.7)."
+    },
+    {
+      "title": "Preparing the steamer",
+      "text": "Check the water, cleanliness and cable. Heat it with the nozzle pointing away from the couch, until the steam is even and free of drops.",
+      "why": "<b>Why:</b> boiling drops at the start of heating are the most common cause of steam burns.",
+      "check": "The steam comes out evenly, with no dripping and no unusual noise.",
+      "stop": "The steamer drips, spits or is faulty: do not use it today."
+    },
+    {
+      "title": "Preparing the face",
+      "text": "After cleansing (3.4) and gentle exfoliation if chosen. Damp pads over the eyes, a towel over the neck.",
+      "why": "<b>Why pads:</b> steam dries and irritates the eyes, especially in a client with contact lenses.",
+      "check": "The eyes are covered and the client is comfortable.",
+      "stop": "The client feels smothered or anxious: switch to a lukewarm towel."
+    },
+    {
+      "title": "Positioning and starting",
+      "text": "Turn the nozzle towards the face at the distance the manufacturer sets, with the steam reaching the face from below and at an angle. At the first treatment: the shortest time in the table. Do not leave the room.",
+      "why": "<b>Why not leave:</b> the client cannot see if the steamer starts to drip, and skincare companies state that you never leave a client alone with a running steamer.",
+      "check": "The warmth is pleasant, and the skin becomes moist without reddening.",
+      "stop": "The client says it is too hot, or the skin reddens in patches: move it further away or stop."
+    },
+    {
+      "title": "A check halfway",
+      "text": "Touch the skin with a gloved hand and look: has it softened, is there redness. On combination skin you can direct the steam to the T-zone only.",
+      "why": "<b>Why check:</b> the time in the table is a maximum, not a target. Once the skin has softened, stop the steam and move on to extractions.",
+      "check": "The skin feels soft and supple to the touch.",
+      "stop": "Redness appears: stop, even if the time is not up."
+    },
+    {
+      "title": "Finishing and moving on to extractions",
+      "text": "Turn the steamer away from the client before you switch it off. Pat lightly with a towel and go straight on to extractions (3.9).",
+      "why": "<b>Why straight away:</b> the softening only lasts a few minutes. If you wait, the blockages harden again.",
+      "check": "The steamer is off and pointing away, and the skin is ready for extractions."
+    },
+    {
+      "title": "Cleaning the steamer",
+      "text": "At the end of the day, empty and refill as the manufacturer instructs, and descale the tank following the instructions.",
+      "why": "<b>Why:</b> standing water and limescale damage the steamer and cause dripping next time.",
+      "check": "The steamer is clean and ready for the next client."
+    }
+  ],
+  "after": {
+    "items": [
+      "Aftercare follows the full treatment. After steam and extractions: no make-up until the evening",
+      "No sauna, swimming pool or exercise that makes her sweat for 48 hours",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why no extra heat:</b> the skin has already had heat in the treatment. More heat on the same day increases redness."
+  },
+  "doctor": "Refer to a doctor if you see: a mole or spot that has changed in colour, shape or size, or is bleeding. Painful lumps under the skin ([[cysts]]) or acne that is leaving scars. A rash, swelling or sore that has not settled within 48 hours of the treatment. Suspected infection: local heat, pus and pain that is getting worse. A burn or blister from steam: cool it under lukewarm to cool water, record it and refer.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "As part of a cleansing facial, once a month."
+      ],
+      [
+        "Records you must keep",
+        "Whether there was steam, for how long, ozone yes or no, and how the skin reacted."
+      ]
+    ],
+    "why": "<b>Why record the time:</b> next time you will know whether you can go longer or need to go shorter."
+  },
+  "tip": "If you are not sure whether the skin is sensitive enough to skip steam, you can always start with a lukewarm towel. A lukewarm towel hardly ever puts the skin at risk, and steam that is too strong does.",
+  "glossary": [
+    [
+      "comedones",
+      "Blocked pores. A blackhead is an open blockage that has darkened as it oxidises in the air. A whitehead is a closed blockage under the skin."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ],
+    [
+      "visible capillaries (couperose)",
+      "Small red blood vessels that show through the skin, mostly on the cheeks and nose. Heat, steam and rubbing dilate them."
+    ],
+    [
+      "melasma",
+      "Symmetrical brown patches on the forehead, cheeks and upper lip. Linked to sun, heat and hormones (for example pregnancy), and comes back easily."
+    ],
+    [
+      "ozone",
+      "A gas produced by some steamers (sold as \"ozone steam\"). It irritates the airways, so you switch it off for a client with asthma."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ],
+    [
+      "cysts",
+      "Deep, painful lumps under the skin in severe acne. Do not squeeze them. They are for a dermatologist to treat."
+    ]
+  ],
+  "purpose": "To soften the skin and the blockages in the pores, so that extractions are easier and gentler.",
+  "sources": [
+    "Italian regulations on devices for beauty therapists (Decree 206/2015): steam that is not overheated, at the distance the manufacturer sets",
+    "Published treatment guides from international professional skincare companies (structure and order of steps only, no wording copied)",
+    "American Academy of Dermatology: skincare guidance for skin with rosacea and sensitive skin",
+    "American Academy of Dermatology and consensus publications: melasma, heat and sun protection"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "5–10 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Oily, combination, congested"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, a lukewarm towel (3.7) instead"
+    ],
+    [
+      "Frequency",
+      "Within a cleansing facial"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Switching the steamer on while it points at the face",
+      "Heat it pointing away, and turn it round only when the steam is even."
+    ],
+    [
+      "Steam for rosacea, visible capillaries or melasma",
+      "A lukewarm towel (3.7) or no heat at all."
+    ],
+    [
+      "Moving it closer \"so it works faster\"",
+      "The distance follows the manufacturer. Closer is hotter, not more effective."
+    ],
+    [
+      "Leaving the room during the steam",
+      "Stay by the client the whole time."
+    ],
+    [
+      "Waiting after the steam before extractions",
+      "Move on straight away, while the skin is soft."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Now some warm steam to soften your skin. If you feel too hot or it is hard to breathe, tell me and I will move it away.\""
+    ],
+    [
+      "During",
+      "\"I am right here with you. A few more minutes and we will move on to the cleanse.\""
+    ],
+    [
+      "After",
+      "\"Your skin has had heat today, so no sauna and no swimming pool for the next two days.\""
+    ]
+  ]
+}

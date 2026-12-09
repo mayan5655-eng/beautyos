@@ -1,0 +1,272 @@
+{
+  "id": "03-02-express-facial",
+  "chapter": 3,
+  "chapterTitle": "Classic facials",
+  "number": "3.2",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Express facial (30 minutes)",
+  "subtitle": "A shortened version of the classic facial (3.1) for a busy client: a double cleanse, one focused step chosen for the skin, and a finish with protection.",
+  "tags": [
+    "Depth: skin surface only",
+    "30 minutes",
+    "All skin types",
+    "As needed"
+  ],
+  "what": {
+    "text": "The treatment is built from three parts of about ten minutes each: a [[double cleanse]] with a look at the skin, one focused step, and the finishing layers with sunscreen. You choose the focused step after looking at the clean skin: a gentle exfoliation, a mask, a short massage or a few extractions.",
+    "why": "<b>Why it works:</b> professional skincare companies build treatments from ten-minute blocks. Three blocks leave enough time for one step done properly. One good step is worth more than five rushed ones."
+  },
+  "suits": [
+    "A busy client, in a lunch break or before a small event",
+    "A regular client between full treatments, to keep the result",
+    "Sensitive skin, including [[rosacea]], when you choose a calming mask as the focused step",
+    "Darker skin (types IV–VI on the [[Fitzpatrick scale]]) and pregnancy, following the stricter column",
+    "A new client who wants to get to know you before a full treatment"
+  ],
+  "contra": {
+    "items": [
+      "An active herpes sore (cold sore on the lip): postpone until it has fully healed",
+      "Infected skin, an open wound or a rash you cannot identify: do not treat, and refer to a doctor",
+      "A mole or spot that has changed in shape, colour or size: do not touch it, and refer to a doctor",
+      "Fresh sunburn: postpone until the skin has settled"
+    ],
+    "why": "<b>Why:</b> even a short treatment touches the skin and moves bacteria from one area to another. On broken or infected skin it spreads the problem.",
+    "adapt": [
+      "Skin with many blockages that needs thorough extractions: not in an express facial. Book a full treatment (3.1), because there is no time here to calm the skin after many extractions",
+      "[[isotretinoin]] tablets (acne tablets): only cleansing and a calming mask, no exfoliation and no extractions",
+      "Pregnancy and breastfeeding, darker skin, sensitive skin: following the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "Even in a short treatment you decide the group using the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), sensitive skin or rosacea, pregnancy and breastfeeding.",
+      "m": "Fair to medium skin (Fitzpatrick I–III) with no particular sensitivity.",
+      "r": "Thick, oily skin that has already had treatments with you with no unusual reaction."
+    },
+    "rows": [
+      [
+        "The focused step",
+        "A calming or hydrating mask",
+        "Gentle exfoliation or a mask",
+        "Exfoliation, a mask or a few extractions"
+      ],
+      [
+        "Exfoliation",
+        "None, or gentle gommage only",
+        "Gommage or enzyme",
+        "Gommage or enzyme"
+      ],
+      [
+        "Extractions",
+        "Not in an express facial",
+        "Only when extractions are the focused step you chose, up to 5 minutes",
+        "Up to 5 minutes, only what is ripe"
+      ],
+      [
+        "Warmth (only before extractions)",
+        "None",
+        "A short warm towel",
+        "A short warm towel"
+      ],
+      [
+        "Massage",
+        "Light strokes while applying the cream",
+        "A few minutes",
+        "A few minutes"
+      ],
+      [
+        "Interval between treatments",
+        "As needed, no less than 3 weeks if there was exfoliation",
+        "As needed",
+        "As needed"
+      ]
+    ],
+    "why": "<b>Why:</b> in an express facial there is no time to calm skin that has reacted. So on skin that tends to redness or marks ([[PIH]]) you choose a step that does not irritate at all."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Tell the client it is a half-hour treatment with one focused step, so she does not expect a full deep cleanse."
+      ],
+      [
+        "Before you start",
+        "The equipment for every step is ready in advance, including the mask and the creams. There is no time to search for things halfway through."
+      ]
+    ],
+    "why": "<b>Why:</b> most disappointment with a short treatment comes from the wrong expectation. One sentence at booking saves it."
+  },
+  "equipment": [
+    "Oil cleanser and water-based cleanser",
+    "Damp pads or sponges",
+    "Magnifying lamp",
+    "Gommage or enzyme exfoliant, and a mask for the skin type",
+    "Gloves, gauze and skin antiseptic (if there are extractions)",
+    "Toner, serum, moisturiser and sunscreen SPF 30 or higher",
+    "A clock or timer that only you can see"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, forms and analysis",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. At the first treatment you complete the {{form:skin-assessment}} together, and in pregnancy or breastfeeding the {{form:pregnancy}} as well. With a regular client, ask only what has changed since last time: medication, pregnancy, other treatments.",
+      "why": "<b>Why:</b> most problems happen because nobody asked. Medication, pregnancy and sensitivities change, so you ask at every visit, not only the first time.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the \"when not to treat\" list applies: do not start, and offer an alternative or another date."
+    },
+    {
+      "title": "Double cleanse",
+      "text": "An oil cleanser on dry skin, followed by a water-based cleanser. The full detail is in 3.4.",
+      "why": "<b>Why even in a short version:</b> without a good cleanse no other step works, because the product sits on make-up and sebum.",
+      "check": "The make-up and the morning's sunscreen have come off completely.",
+      "stop": "The cleanser stings: rinse and switch to a single gentle cleanse (3.5)."
+    },
+    {
+      "title": "A quick look and choosing the focused step",
+      "text": "Look at the clean skin through the lamp and choose one step from the table. Tell the client what you chose and why.",
+      "why": "<b>Why only one:</b> one step done properly gives a result. Three rushed steps give irritation.",
+      "check": "You chose a step that suits the client's column, and it is recorded on the form.",
+      "stop": "The skin needs many extractions: offer her a full treatment (3.1) instead."
+    },
+    {
+      "title": "The focused step",
+      "text": "Do the step you chose, following its own protocol: gentle exfoliation (as in 3.1), a mask (3.12–3.17), a short massage, or a few extractions (3.9) followed by antiseptic (3.11). If you chose extractions, first a short warm towel (3.7), following the column.",
+      "why": "<b>Why follow the full protocol:</b> a shorter time does not shorten the safety rules. A mask stays on for the manufacturer's time, even in an express facial.",
+      "check": "The step is complete and the skin is calm.",
+      "stop": "Stinging, spreading redness or pain: remove with lukewarm water and calm the skin."
+    },
+    {
+      "title": "Finishing layers and protection",
+      "text": "Toner, serum, moisturiser and sunscreen, as in 3.22. Apply with light strokes so the client gets a moment of massage.",
+      "why": "<b>Why protection:</b> after cleansing and exfoliation the skin is more sensitive to the sun, and the client goes straight out into the street.",
+      "check": "The skin is moisturised and protected, with no mask left along the hairline or under the chin."
+    },
+    {
+      "title": "Leaving, and one recommendation for home",
+      "text": "Sit the client up slowly, give her water and leave her with one clear recommendation, as in 3.21. Offer a date for a full treatment if the skin needs it.",
+      "why": "<b>Why one recommendation:</b> in half an hour there is no time for a whole routine. One recommendation she will actually follow is better.",
+      "check": "The client knows what to do today and at home."
+    }
+  ],
+  "after": {
+    "items": [
+      "If there were extractions: no make-up until the evening, and no sauna or swimming pool for 48 hours",
+      "If there was only cleansing and a mask: light make-up is fine the same day",
+      "Sunscreen every morning",
+      "Do not squeeze spots"
+    ],
+    "why": "<b>Why:</b> the aftercare depends on the step you did. Extractions open the skin, and a mask on its own does not."
+  },
+  "doctor": "Refer to a doctor if you see: a mole or spot that has changed in colour, shape or size, or is bleeding. Painful lumps under the skin ([[cysts]]) or acne that is leaving scars. A rash, swelling or sore that has not settled within 48 hours of the treatment. Suspected infection: local heat, pus and pain that is getting worse.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "As needed, in addition to a full treatment once a month. It does not replace a deep cleanse when the skin needs one."
+      ],
+      [
+        "Records you must keep",
+        "Which focused step you chose and why, the products, and how the skin reacted."
+      ]
+    ],
+    "why": "<b>Why record the choice:</b> next time you will know what has already been done, and can choose a different step if needed."
+  },
+  "tip": "Set a timer that only you can see. The client needs to feel she has time, even while you are counting minutes. If it turns out the skin needs more, it is better to say so and book a full treatment than to cram it in.",
+  "glossary": [
+    [
+      "double cleanse",
+      "Cleansing in two stages: first an oil cleanser that dissolves make-up and sebum, then a water-based cleanser."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ],
+    [
+      "isotretinoin (Roaccutane)",
+      "A strong prescription medicine for acne. The skin becomes thin, dry and easily injured, even months after stopping."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ],
+    [
+      "cysts",
+      "Deep, painful lumps under the skin in severe acne. Do not squeeze them. They are for a dermatologist to treat."
+    ]
+  ],
+  "purpose": "To give the skin a real cleanse and refresh in half an hour, without cutting corners on safety and without trying to cram a full treatment into a short time.",
+  "sources": [
+    "Published treatment guides from international professional skincare companies (structure and order of steps only, no wording copied)",
+    "A comparison of more than 15 open professional protocols: the order of the classic facial and usual timings"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "30 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "As needed"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Cramming the whole full treatment into half an hour",
+      "One focused step, and the rest of the time for cleansing and the finish."
+    ],
+    [
+      "Many extractions with no time to calm the skin",
+      "Skin that needs many extractions gets a full treatment (3.1)."
+    ],
+    [
+      "Shortening the mask time because you are in a hurry",
+      "Mask time follows the manufacturer. Cut the talking, not the product."
+    ],
+    [
+      "Skipping the consultation form because it is \"only an express\"",
+      "Ask at every visit. Contraindications do not change with the length of the treatment."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"We have half an hour. We will cleanse, I will choose the one step your skin needs most today, and we will finish with protection.\""
+    ],
+    [
+      "During",
+      "\"Today I chose a hydrating mask, because your skin is thirsty. You can close your eyes for a few minutes.\""
+    ],
+    [
+      "After",
+      "\"Your skin looks lovely. If you would like a deep cleanse, we will book a full one-hour treatment next time.\""
+    ]
+  ]
+}

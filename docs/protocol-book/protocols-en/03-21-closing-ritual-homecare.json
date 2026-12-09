@@ -1,0 +1,247 @@
+{
+  "id": "03-21-closing-ritual-homecare",
+  "chapter": 3,
+  "chapterTitle": "Classic facials",
+  "number": "3.21",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Closing ritual: getting up, water and handing over the home routine",
+  "subtitle": "The end of every treatment: bring the client back gently, sit her up slowly, give her water, check her sun protection, and hand over a short written home routine.",
+  "tags": [
+    "Depth: skin surface only",
+    "5 minutes",
+    "All skin types",
+    "At the end of every treatment"
+  ],
+  "what": {
+    "text": "The treatment does not end when the mask comes off. Let the client know the treatment is ending, sit her up slowly, give her a glass of water, show her the skin in the mirror, and check that sunscreen is on (3.22). Then hand her a short card: what to do today, what to do at home, and when to come back.",
+    "why": "<b>Why it works:</b> after lying down and relaxing for a long time, getting up quickly can cause dizziness. Many skincare companies hand over a home routine, because what the client does at home affects the skin as much as the treatment does. And what is written down is remembered far better than what is said."
+  },
+  "suits": [
+    "Every client, at the end of every treatment",
+    "A new client who needs a basic routine",
+    "A pregnant client, who needs to get up especially slowly"
+  ],
+  "contra": {
+    "items": [
+      "There are no contraindications. If the client feels dizzy, weak or sick, do not let her leave until she feels well"
+    ],
+    "why": "<b>Why:</b> a client who falls on her way out of the salon gets hurt, even if the treatment was perfect.",
+    "adapt": [
+      "Pregnancy: she gets up by rolling onto her side, slowly, with help",
+      "An older client or one with low blood pressure: she sits on the couch for a minute before standing"
+    ]
+  },
+  "adjust": {
+    "intro": "The finish is essentially the same for everyone. The adjustment is in the pace and in what goes on the card, based on the {{form:skin-assessment}} and the treatment you gave. The [[Fitzpatrick scale]] mainly changes how much you stress sun protection.",
+    "who": {
+      "s": "Pregnancy, an older client, low blood pressure, darker skin or skin that tends to mark (stress sun protection).",
+      "m": "Most clients.",
+      "r": "A regular client who knows the routine."
+    },
+    "rows": [
+      [
+        "Getting up",
+        "By rolling onto her side, in stages, with help",
+        "In stages",
+        "In stages"
+      ],
+      [
+        "Home card",
+        "Full, with the stress on sun protection",
+        "Full",
+        "Only what has changed"
+      ],
+      [
+        "Number of recommended products",
+        "3, and at most 4",
+        "3, and at most 4",
+        "An update to one"
+      ],
+      [
+        "Restrictions",
+        "According to the treatment, in writing",
+        "According to the treatment, in writing",
+        "According to the treatment"
+      ],
+      [
+        "Before she leaves",
+        "She sits on the couch for a minute before standing, a glass of water, and she does not leave until she feels well",
+        "She sits for a moment before standing, and a glass of water",
+        "She sits for a moment before standing, and a glass of water"
+      ]
+    ],
+    "why": "<b>Why few products:</b> a short routine gets done. A list of eight products stays in her bag."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Beforehand",
+        "Printed cards with your logo and blank lines, a glass of water, a mirror."
+      ],
+      [
+        "During the mask",
+        "Fill in the card, so you are not writing while the client is already standing with her bag."
+      ]
+    ],
+    "why": "<b>Why during the mask:</b> at the end there is no time to think, and the card comes out rushed."
+  },
+  "equipment": [
+    "A glass of water",
+    "A mirror",
+    "A printed home routine card",
+    "A diary or system for booking the next appointment",
+    "Sunscreen for checking and reapplying"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Signalling the end",
+      "text": "Rest your hands briefly on her shoulders, and say quietly: \"We have finished. Take your time.\"",
+      "why": "<b>Why signal it:</b> a client who has dozed off or is deeply relaxed is startled if you suddenly speak to her in a normal voice.",
+      "check": "The client opens her eyes and comes round slowly.",
+      "stop": "She looks pale or says she feels weak: she stays lying down."
+    },
+    {
+      "title": "Getting up in stages",
+      "text": "Raise the back of the couch, or help her sit up by rolling onto her side. She sits for a moment with her legs down before she stands.",
+      "why": "<b>Why in stages:</b> after lying down for a long time, blood pressure drops at the moment of getting up, and this is a common cause of dizziness.",
+      "check": "She is sitting steadily and feels well.",
+      "stop": "Dizziness: she lies back down, has water, and you wait."
+    },
+    {
+      "title": "Water and the mirror",
+      "text": "A glass of water. Show her the skin and explain what she can see: \"The redness here should fade over the next few hours. If it has not gone down by tomorrow, send me a message.\"",
+      "why": "<b>Why explain:</b> redness with no explanation looks like something went wrong. The same redness with an explanation looks like a treatment that worked.",
+      "check": "The client understands what she is looking at."
+    },
+    {
+      "title": "Checking sun protection",
+      "text": "Check that sunscreen is on the face, neck and ears. If she is going out into the sun, remind her to reapply.",
+      "why": "<b>Why check:</b> after a treatment the skin is more sensitive to the sun, and she is going straight out into the street.",
+      "check": "Sun protection is on, and if it is not, apply it now (3.22)."
+    },
+    {
+      "title": "The home routine card",
+      "text": "Hand over a card in three parts: today (restrictions), at home (cleanse, moisturise and protect, with a targeted product only if there is a clear need, and then it is the fourth and last), and when to come back. Go through it with her.",
+      "why": "<b>Why in writing:</b> most of what is said at the end of a treatment is forgotten by the evening. A card stays on the bathroom shelf.",
+      "check": "She knows what to avoid today and what to do at home.",
+      "stop": "She does not understand or is confused: cut it down to two things only."
+    },
+    {
+      "title": "Next appointment and records",
+      "text": "Book the next appointment according to the course. Once she has left, record in her file what was done and what you gave her.",
+      "why": "<b>Why book it now:</b> an appointment made on the way out is far more likely to happen than one you will \"talk about\".",
+      "check": "There is an appointment in the diary and a record in her file."
+    }
+  ],
+  "after": {
+    "items": [
+      "The restrictions for the treatment given, written on the card",
+      "If anything does not look right over the next few days (redness that does not pass, a rash, pain): contact you"
+    ],
+    "why": "<b>Why ask her to contact you:</b> a reaction caught on the first day is easy to deal with. A reaction discovered at the next appointment has already left a mark."
+  },
+  "doctor": "Refer to a doctor if you see: a mole or spot that has changed in colour, shape or size, or is bleeding. Painful lumps under the skin ([[cysts]]) or acne that is leaving scars. A rash, swelling or sore that has not settled within 48 hours of the treatment. Suspected infection: local heat, pus and pain that is getting worse.",
+  "series": {
+    "cards": [
+      [
+        "When",
+        "At the end of every treatment, without exception."
+      ],
+      [
+        "Records you must keep",
+        "What was on the card, which products were recommended, and when the next appointment is."
+      ]
+    ],
+    "why": "<b>Why record the recommendations:</b> at the next appointment you will ask whether she used them, and build the next step from that."
+  },
+  "tip": "Write one personal sentence on the card, by hand: \"Your skin responded well to the clay on your nose.\" It takes ten seconds, and clients keep cards like that.",
+  "glossary": [
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "SPF",
+      "The protection factor against UVB rays (the ones that cause burning). In professional treatment, 30 or higher is recommended, with broad-spectrum protection against UVA as well."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ],
+    [
+      "cysts",
+      "Deep, painful lumps under the skin in severe acne. Do not squeeze them. They are for a dermatologist to treat."
+    ]
+  ],
+  "purpose": "To send the client home safely with a clear home routine, and to book the next visit.",
+  "sources": [
+    "Public treatment guides from international professional skincare companies (structure and order of steps only, no wording copied)",
+    "A comparison of more than 15 openly published professional protocols: the classic treatment order and usual timings"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "5 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, getting up by rolling onto her side"
+    ],
+    [
+      "Frequency",
+      "At the end of every treatment"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Sitting her up in one go",
+      "In stages, with a moment sitting before standing."
+    ],
+    [
+      "A long list of products",
+      "3 products, and at most 4, in writing."
+    ],
+    [
+      "Letting her go without checking sunscreen",
+      "Check the face, neck and ears."
+    ],
+    [
+      "\"We will talk about the next appointment\"",
+      "Book it before she leaves."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"We have finished. Take your time, there is no rush.\""
+    ],
+    [
+      "During",
+      "\"Here is your card: what not to do today, and three things for home.\""
+    ],
+    [
+      "After",
+      "\"If anything does not look right to you tomorrow, send me a message. See you in a month.\""
+    ]
+  ]
+}

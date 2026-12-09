@@ -1,0 +1,272 @@
+{
+  "id": "03-19-ampoule-booster",
+  "chapter": 3,
+  "chapterTitle": "Classic facials",
+  "number": "3.19",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Ampoule and vitamin booster chosen from the skin analysis",
+  "subtitle": "Two or three ampoules chosen from the skin analysis, applied in two doses around the massage. For tired, dehydrated skin.",
+  "tags": [
+    "Depth: skin surface only",
+    "10–15 minutes",
+    "All skin types",
+    "Within a treatment"
+  ],
+  "what": {
+    "text": "An [[ampoule]] is a single dose of concentrate, for use on the surface of the skin only. You choose from the skin analysis: [[hyaluronic acid]] for dehydrated skin, vitamin C for dull skin, niacinamide for oily or uneven skin, peptides for mature skin, and a calming concentrate for red skin. Half the amount goes on before the massage, and the rest after it.",
+    "why": "<b>Why it works:</b> professional skincare companies divide the ampoule into two doses: the first is absorbed during the massage, the second tops up what the skin has already taken in. Combining two or three ampoules lets you address more than one need without changing the whole treatment."
+  },
+  "suits": [
+    "Tired, dull or dehydrated skin",
+    "Skin with two needs at once, for example dryness and a lack of radiance",
+    "Sensitive skin, when you choose a fragrance-free calming concentrate",
+    "Darker skin (types IV–VI on the [[Fitzpatrick scale]]) and pregnancy (without retinol)"
+  ],
+  "contra": {
+    "items": [
+      "An active herpes sore (cold sore on the lip): postpone until it has fully healed",
+      "Infected skin, an open wound or a rash you cannot identify: do not treat, and refer to a doctor",
+      "A mole or spot that has changed in shape, colour or size: do not touch it, and refer to a doctor",
+      "A known allergy to an ingredient in the ampoule: do not use it",
+      "An ampoule not intended for the skin surface (for example, one for injection, or a medicine): never. Cosmetic concentrates for use on the skin surface only"
+    ],
+    "why": "<b>Why cosmetic, on the skin surface only:</b> a product for injection or a medicine is not a cosmetic, and a beauty therapist does not use them. Even in advanced treatments they have caused serious reactions.",
+    "adapt": [
+      "Pregnancy and breastfeeding: no ampoules containing retinol or other retinoids, and no exfoliating acids of any kind (such as glycolic, lactic, mandelic or salicylic). Hyaluronic acid, vitamins and calming concentrates are allowed",
+      "Sensitive skin: vitamin C can sting. A patch test, or a calming concentrate instead",
+      "Retinol or acids at home: no additional active ampoules today, only hydration and calming"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group using the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Sensitive skin, [[rosacea]], darker skin that tends to mark after irritation, pregnancy and breastfeeding.",
+      "m": "Most clients.",
+      "r": "Thick skin that has already had the ampoules with no reaction."
+    },
+    "rows": [
+      [
+        "How many ampoules",
+        "One or two, gentle",
+        "Two",
+        "Up to three"
+      ],
+      [
+        "Types",
+        "Hydrating and calming",
+        "According to the skin analysis",
+        "According to the skin analysis"
+      ],
+      [
+        "Vitamin C",
+        "Only after a patch test",
+        "According to the skin analysis",
+        "According to the skin analysis"
+      ],
+      [
+        "Retinol",
+        "No (and never in pregnancy)",
+        "Following the manufacturer",
+        "Following the manufacturer"
+      ],
+      [
+        "First treatment",
+        "One ampoule",
+        "Two, gentle",
+        "Two"
+      ]
+    ],
+    "why": "<b>Why one at the first treatment on sensitive skin:</b> if there is a reaction, you will know exactly which concentrate caused it."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Beforehand",
+        "Check the expiry date, that the packaging is intact and that the ampoule is intended for use on the skin."
+      ],
+      [
+        "Before the massage",
+        "Choose from the skin analysis and explain to the client what each one does."
+      ]
+    ],
+    "why": "<b>Why explain:</b> a client who understands why you chose them also knows what to look for at home."
+  },
+  "equipment": [
+    "2–3 sealed cosmetic ampoules chosen from the skin analysis",
+    "An ampoule opener or gauze (for glass ampoules)",
+    "A clean small bowl if mixing, only if the manufacturer allows it",
+    "A suitable massage cream or oil"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, forms and skin analysis",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. At the first treatment you complete the {{form:skin-assessment}} together. Ask: any sensitivity to ingredients? Pregnancy or breastfeeding? Retinol or acids at home?",
+      "why": "<b>Why:</b> most problems happen because nobody asked. Medication, pregnancy and sensitivities change, so you ask at every visit, not only the first.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the \"when not to treat\" list applies: do not start, and offer an alternative or another date."
+    },
+    {
+      "title": "Choosing from the skin analysis",
+      "text": "After cleansing and skin mapping, choose two or three following the column. Each one for a single purpose. Record them.",
+      "why": "<b>Why each for one purpose:</b> three ampoules for the same purpose do not work three times as well, they only overload the skin.",
+      "check": "You have a reason for every ampoule.",
+      "stop": "She is pregnant and you chose an ampoule with retinol or an exfoliating acid: change it."
+    },
+    {
+      "title": "Opening in front of the client",
+      "text": "Open them in front of her. Glass ampoule: wrap it in gauze and snap it away from yourself and the client.",
+      "why": "<b>Why gauze:</b> breaking glass cuts fingers. The gauze protects you and catches any fragments.",
+      "check": "The ampoule is open, with no glass fragments.",
+      "stop": "There are glass fragments in the liquid: throw it away."
+    },
+    {
+      "title": "First dose",
+      "text": "Half of each ampoule. The most watery first, then the thicker one. Apply with patting and light strokes from the centre outwards, before the massage.",
+      "illustration": "face-passes.svg",
+      "why": "<b>Why from watery to thick:</b> a thick texture forms a layer that the watery one cannot pass through.",
+      "check": "The concentrate has absorbed, and the skin is moist.",
+      "stop": "Strong stinging or redness: remove with lukewarm water."
+    },
+    {
+      "title": "Massage",
+      "text": "A facial massage as in 3.1, with a little massage cream or oil if you need more glide.",
+      "why": "<b>Why massage afterwards:</b> massage warms slightly and brings blood to the skin, and the concentrate is absorbed while you work.",
+      "check": "The client is relaxed and the skin is smooth.",
+      "stop": "Pain or discomfort: soften the pressure or skip the area."
+    },
+    {
+      "title": "Second dose",
+      "text": "Apply what is left with light patting after the massage, before the mask.",
+      "why": "<b>Why two doses:</b> the second dose tops up what the skin has already taken in, and stays under the mask.",
+      "check": "The ampoules are empty, and the skin is moist.",
+      "stop": "Stinging: do not add more, and move on to a calming mask."
+    },
+    {
+      "title": "Mask and finish",
+      "text": "A mask for the skin type (3.12–3.15 or 3.17), finishing layers and sunscreen (3.22). The empty ampoules go in the bin.",
+      "why": "<b>Why not keep them:</b> an ampoule is a single dose. Once opened it does not stay sterile.",
+      "check": "The skin is protected, and the ampoules have been thrown away."
+    }
+  ],
+  "after": {
+    "items": [
+      "Aftercare follows the full treatment",
+      "If a vitamin C or retinol ampoule was used: sunscreen every morning is essential",
+      "At home: one serum for the main goal, not three"
+    ],
+    "why": "<b>Why one serum:</b> three active products at home raise the risk of irritation and do not add much."
+  },
+  "doctor": "Refer to a doctor if: a rash, swelling or itching has not settled within 48 hours. A mole or spot has changed. You suspect a skin infection.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "In any treatment where the skin needs a boost. It can be given as a course of several treatments with the same ampoules."
+      ],
+      [
+        "Records you must keep",
+        "The names of the ampoules and the manufacturer, the order, and the reaction."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> if a reaction appears only after several treatments, you will know what was repeated."
+  },
+  "tip": "Keep a small \"kit\" of five or six ampoules you know well, rather than twenty. That way choosing is quick and the records are easy.",
+  "glossary": [
+    [
+      "ampoule",
+      "A small vial holding a single dose of active concentrate, for use on the surface of the skin only. Opened in front of the client and thrown away at the end."
+    ],
+    [
+      "hyaluronic acid",
+      "A humectant the skin makes itself. It holds a lot of water and gives the skin a plump, fresh look. It is not an exfoliating acid."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ],
+    [
+      "patch test",
+      "Applying a little of a product to a small, hidden area and checking for a reaction before using it on the whole face."
+    ]
+  ],
+  "purpose": "To give the skin concentrates that match exactly what it needs today, and to work them into the massage so they absorb well.",
+  "sources": [
+    "Public treatment guides from international professional skincare companies (structure and order of steps only, no wording copied)",
+    "A comparison of more than 15 openly published professional protocols: the classic treatment order and usual timings",
+    "Medical reviews of beauty treatments in pregnancy, and the contraindication lists of skincare companies"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "10–15 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, without retinoids and without exfoliating acids"
+    ],
+    [
+      "Frequency",
+      "Within a treatment"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Three ampoules for the same purpose",
+      "Each ampoule for a different purpose."
+    ],
+    [
+      "A retinol ampoule in pregnancy",
+      "In pregnancy, hydration, vitamins and calming only, without retinoids or acids."
+    ],
+    [
+      "All the concentrate at once",
+      "Half before the massage and half after."
+    ],
+    [
+      "Snapping glass without gauze",
+      "Wrap it in gauze and snap it well away from the face."
+    ],
+    [
+      "Keeping an opened ampoule",
+      "A single dose, then into the bin."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I have chosen two ampoules for you: one for hydration and one for radiance. Half now and half after the massage.\""
+    ],
+    [
+      "During",
+      "\"If anything stings, tell me and I will take it off.\""
+    ],
+    [
+      "After",
+      "\"At home one serum is enough. What matters most for you right now is hydration.\""
+    ]
+  ]
+}

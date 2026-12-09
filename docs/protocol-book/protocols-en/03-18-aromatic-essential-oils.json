@@ -1,0 +1,294 @@
+{
+  "id": "03-18-aromatic-essential-oils",
+  "chapter": 3,
+  "chapterTitle": "Classic facials",
+  "number": "3.18",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Aromatic facial with essential oils",
+  "subtitle": "A sensory, calming treatment for combination skin: you choose a diluted oil blend to suit the skin, the client breathes it in, and you massage the face with it.",
+  "tags": [
+    "Depth: skin surface only",
+    "60 minutes",
+    "Combination and normal skin",
+    "Once a month"
+  ],
+  "what": {
+    "text": "The framework is the classic facial (3.1). The difference: after the skin analysis you choose a blend of [[essential oils]] diluted in a [[carrier oil]], based on what the skin needs today. The client breathes in the scent at the start of the treatment, and the blend is used for the massage. You set the amount of essential oil in the blend from the manufacturer's instructions and your training, and you always start at the lower end. The skin's tolerance comes before everything else.",
+    "why": "<b>Why it works:</b> a pleasant scent and slow breathing help the client relax, and a massage with oil nourishes and softens the skin. Concentrated essential oils irritate the skin, so the whole strength of the method lies in correct dilution and careful choice."
+  },
+  "suits": [
+    "Combination or normal skin that is not sensitive",
+    "A stressed client who enjoys scents and a sensory treatment",
+    "Tired skin that needs a nourishing massage",
+    "Darker skin (types IV–VI on the [[Fitzpatrick scale]]) with no sensitivity"
+  ],
+  "contra": {
+    "items": [
+      "An active herpes sore (cold sore on the lip): postpone until it has fully healed",
+      "Infected skin, an open wound or a rash you cannot identify: do not treat, and refer to a doctor",
+      "A mole or spot that has changed in shape, colour or size: do not touch it, and refer to a doctor",
+      "An allergy to fragrance or essential oils, or an earlier reaction to a scented product: no",
+      "Sensitive skin, [[rosacea]] or a damaged [[skin barrier]]: no. A gentle classic facial without essential oils (3.1)",
+      "Asthma or migraine set off by smells: no",
+      "Epilepsy: no essential oils. Massage with carrier oil only"
+    ],
+    "why": "<b>Why:</b> essential oils are among the common causes of allergic reactions to cosmetic products. On sensitive skin, a long massage with essential oils is exactly what professional sources recommend avoiding.",
+    "adapt": [
+      "Pregnancy and breastfeeding: only after a conversation. Offer a massage with carrier oil only, without essential oils. Leave out the breathing step if she has nausea. Stop at once if there is nausea or a headache",
+      "A client who has not tried the blend: a [[patch test]] first",
+      "Very oily skin or acne: a light carrier oil, and not over inflamed spots"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group using the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Thin skin, darker skin that tends to mark after irritation, a new client who has not tried essential oils, pregnancy and breastfeeding (after a conversation).",
+      "m": "Combination or normal skin that has used essential oils before with no reaction.",
+      "r": "Thick skin, not sensitive, that has had the blend before with no reaction."
+    },
+    "rows": [
+      [
+        "Essential oils",
+        "None, or the minimum in a manufacturer's ready-made blend",
+        "Diluted, a little",
+        "Diluted, up to the manufacturer's limit"
+      ],
+      [
+        "Patch test",
+        "Yes, at an earlier visit",
+        "Yes, at an earlier visit",
+        "No, if she has had it before"
+      ],
+      [
+        "Breathing step",
+        "None, or carrier oil only",
+        "Short",
+        "Short"
+      ],
+      [
+        "Length of massage",
+        "Short",
+        "10–15 minutes",
+        "10–15 minutes"
+      ],
+      [
+        "First treatment",
+        "No essential oils",
+        "One gentle blend",
+        "One gentle blend"
+      ]
+    ],
+    "why": "<b>Why a gentle first treatment:</b> you cannot know in advance who will react to which oil. If you start with one gentle blend and there is a reaction, you know what caused it."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Beforehand",
+        "Ready-made blends from a professional manufacturer, or a blend you dilute following the manufacturer's instructions and your training. Labelled with the date."
+      ],
+      [
+        "When booking",
+        "Ask about allergies, smells she dislikes, asthma, migraine and pregnancy."
+      ]
+    ],
+    "why": "<b>Why labelled:</b> oils oxidise over time, and oxidised oil is more irritating. A date on the bottle tells you when to replace it."
+  },
+  "equipment": [
+    "Diluted, labelled oil blends, or essential oils and a carrier oil following the manufacturer's instructions",
+    "A small clean bowl for each client",
+    "All the equipment for the classic facial (3.1)",
+    "Pads and sponges to remove the oil",
+    "A gentle cleanser to remove the oil after the massage"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, forms and skin analysis",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. At the first treatment you complete the {{form:skin-assessment}} together. Ask: any allergy to fragrance? Asthma or migraine from smells? Epilepsy? Pregnancy or breastfeeding? Which scents do you like or dislike?",
+      "why": "<b>Why:</b> most problems happen because nobody asked. Medication, pregnancy and sensitivities change, so you ask at every visit, not only the first.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "An allergy to fragrance, sensitive skin, rosacea, or asthma from smells: a classic facial without essential oils."
+    },
+    {
+      "title": "Cleansing and skin analysis",
+      "text": "Double cleanse (3.4) and skin mapping. Decide what the skin needs today: balancing, calming or nourishing.",
+      "why": "<b>Why the analysis first:</b> the blend is chosen for the skin as it is today, not for a scent you like.",
+      "check": "The skin mapping is recorded, and the direction is clear.",
+      "stop": "The skin is red or sensitive today: no essential oils."
+    },
+    {
+      "title": "Choosing a blend and testing",
+      "text": "Choose one blend. Let the client smell it from the bottle. A client who has not tried the blend: a patch test at an earlier visit, following the manufacturer's instructions. If no such test was done, work with carrier oil only today.",
+      "why": "<b>Why smell it first:</b> a scent she does not like will stay with her for an hour. <b>Why test at an earlier visit:</b> a reaction to an essential oil can appear even hours later, and a reaction over the whole face is a large reaction.",
+      "check": "The client likes the scent, and there was no reaction to the test.",
+      "stop": "Redness, itching, or the scent bothers her: switch to carrier oil only."
+    },
+    {
+      "title": "Breathing (not in pregnancy with nausea)",
+      "text": "A drop of the blend on your palms, rub them lightly, and hold your hands cupped over the face without touching. Three slow breaths.",
+      "why": "<b>Why without touching:</b> the breathing is a moment of calm. Oil on the nose and eyes before she is ready is startling and can sting.",
+      "check": "The client is breathing slowly and relaxing.",
+      "stop": "Coughing, nausea or a headache: stop and air the room."
+    },
+    {
+      "title": "The classic steps",
+      "text": "Gentle exfoliation, softening and extractions as needed, and antiseptic (as in 3.1). Do not apply the oil to an area that has had extractions.",
+      "why": "<b>Why not after extractions:</b> oil on open pores blocks them again and can irritate.",
+      "check": "The areas that had extractions are disinfected and calm.",
+      "stop": "Redness is spreading: calm the skin and shorten the massage."
+    },
+    {
+      "title": "Massage with the blend",
+      "text": "Warm a little of the blend in your hands. A long [[effleurage]] stroke to open, then massage following the column: from the centre outwards and from the bottom up, finishing with strokes towards the ears and neck.",
+      "illustration": "face-passes.svg",
+      "why": "<b>Why a little:</b> a large amount adds no calm, it only leaves a greasy layer that is hard to remove.",
+      "check": "The skin is soft, and the client is relaxed.",
+      "stop": "Stinging, burning or redness: remove with a gentle cleanser."
+    },
+    {
+      "title": "Removal, mask and finish",
+      "text": "Remove the excess oil with sponges, and with a gentle cleanser if needed. A mask for the skin type, then finishing layers with sunscreen (3.22).",
+      "why": "<b>Why remove it:</b> oil left under the mask and the sunscreen stops them working.",
+      "check": "The skin is soft, not greasy, and protected."
+    },
+    {
+      "title": "Recommendation for home",
+      "text": "If the client wants to carry on at home: a ready-made, diluted product from a manufacturer, not pure essential oils on the skin.",
+      "why": "<b>Why not pure:</b> undiluted essential oil on the skin is a common cause of reactions.",
+      "check": "The client knows what she can and cannot do at home."
+    }
+  ],
+  "after": {
+    "items": [
+      "The aftercare for the classic facial: no sauna, swimming pool or home exfoliation for 48 hours if there were extractions",
+      "If itching or a rash appears the same day or the next: rinse with lukewarm water and let you know",
+      "Do not apply undiluted essential oils to the skin",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why let you know:</b> an allergic reaction to an essential oil can appear even hours later. If you know about it, you record it and do not use that oil again."
+  },
+  "doctor": "Refer to a doctor if you see: a mole or spot that has changed in colour, shape or size, or is bleeding. Painful lumps under the skin ([[cysts]]) or acne that is leaving scars. A rash, swelling or sore that has not settled within 48 hours of the treatment. Suspected infection: local heat, pus and pain that is getting worse. An itchy rash or swelling after the treatment (suspected allergy): refer. Difficulty breathing: stop at once and call 999.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Once a month, like the classic facial."
+      ],
+      [
+        "Records you must keep",
+        "The name of the blend and the manufacturer, the amount, the patch test and the reaction. In pregnancy: what was agreed in the conversation."
+      ]
+    ],
+    "why": "<b>Why record the blend:</b> if there was a reaction, it is the first thing you will need to know."
+  },
+  "tip": "The client remembers the scent more than any other step. Let her choose between two blends that suit her skin. She will feel it is her treatment, and you keep the professional choice.",
+  "glossary": [
+    [
+      "essential oils",
+      "Concentrated, fragrant extracts from plants. They are used only when diluted in a carrier oil, because concentrated they irritate the skin."
+    ],
+    [
+      "carrier oil",
+      "A gentle plant oil (such as almond or jojoba) used to dilute essential oils."
+    ],
+    [
+      "effleurage",
+      "A long, soft, continuous massage stroke with an open hand. It opens and closes every massage and spreads the product."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ],
+    [
+      "skin barrier",
+      "The top layer of the skin, which keeps water in and irritants out. When it is damaged the skin stings, reddens and dries out."
+    ],
+    [
+      "patch test",
+      "Applying a little of a product to a small, hidden area and checking for a reaction before using it on the whole face."
+    ],
+    [
+      "cysts",
+      "Deep, painful lumps under the skin in severe acne. Do not squeeze them. They are for a dermatologist to treat."
+    ]
+  ],
+  "purpose": "To balance combination skin and give the client a calming treatment in which the scent is part of the experience, without irritating the skin.",
+  "sources": [
+    "Public treatment guides from international professional skincare companies (structure and order of steps only, no wording copied)",
+    "A comparison of more than 15 openly published professional protocols: the classic treatment order and usual timings",
+    "Medical reviews of beauty treatments in pregnancy, and the contraindication lists of skincare companies"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "60 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Combination, normal"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "After a conversation, carrier oil only"
+    ],
+    [
+      "Frequency",
+      "Once a month"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Undiluted essential oil on the skin",
+      "Always diluted, following the manufacturer."
+    ],
+    [
+      "Choosing a scent without asking the client",
+      "Let her smell and choose."
+    ],
+    [
+      "An aromatic facial for sensitive skin or rosacea",
+      "A gentle classic facial without essential oils."
+    ],
+    [
+      "Treating pregnancy as usual",
+      "A conversation first, and carrier oil only."
+    ],
+    [
+      "Forgetting to record the blend",
+      "The name, manufacturer and amount at every treatment."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Smell these two blends and tell me which one you like. If anything is unpleasant for you, we will work without it.\""
+    ],
+    [
+      "During",
+      "\"Three slow breaths. There is no rush.\""
+    ],
+    [
+      "After",
+      "\"If any itching appears today or tomorrow, rinse with lukewarm water and send me a message.\""
+    ]
+  ]
+}
