@@ -1,0 +1,347 @@
+{
+  "id": "06-21-brightening-series-primed",
+  "chapter": 6,
+  "chapterTitle": "Chemical peels",
+  "number": "6.21",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Brightening course after priming",
+  "subtitle": "A brightening course that starts at home: a few weeks of preparation with cosmetic products and sun protection, and only then five treatments in the salon.",
+  "tags": [
+    "Depth: very superficial",
+    "45 minutes per treatment",
+    "All skin tones",
+    "Course: 5 treatments"
+  ],
+  "what": {
+    "text": "With uneven tone, what happens at home before the course matters as much as the peel. In the [[preparation (priming)]] stage the client uses a gentle cosmetic product with [[alpha hydroxy acids (AHA)]] or [[PHA]] every evening, and SPF 50 every morning. After 2–4 weeks the skin is more even, reacts to the acid predictably, and produces less pigment in response to irritation.",
+    "why": "<b>Why it works:</b> prepared skin takes the peel evenly, and the risk of a new mark ([[PIH]]) is lower. <b>What you do not do:</b> preparation with prescription brightening products or with [[retinoic acid]] is a matter for a doctor. You work only with cosmetic products."
+  },
+  "suits": [
+    "Uneven tone, marks after sun or after spots",
+    "Darker skin that wants brightening with a lower risk of marks",
+    "A client who is ready to commit to a home routine and a course of two to three months",
+    "A client who had a peel in the past and was left with a mark"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no peel. Offer a gentle classic facial until breastfeeding has finished",
+      "Symmetrical patches ([[melasma]]): switch to protocol 6.30",
+      "A mark that changes, itches or bleeds: refer to a doctor to have it checked",
+      "A client who cannot or will not use SPF every day: do not start a course",
+      "Isotretinoin tablets for acne in the last six months. They thin the skin a great deal",
+      "An active herpes sore (cold sore on the lip): do not treat until it has fully healed. If the client gets recurring cold sores, suggest she asks a doctor about prevention before a peel around the mouth, because the peel can trigger an outbreak",
+      "Open wounds, sunburn, inflammation or infection in the area (fungal infection, impetigo, warts)",
+      "Active eczema, psoriasis or dermatitis in the area",
+      "Vitamin A creams (retinol or a prescription cream) in the last week, and on darker skin in the last two weeks. They already exfoliate the skin by themselves",
+      "Waxing in the area in the last week, injections in the last week, or laser, a peel or microdermabrasion in the last two weeks",
+      "Skin that is tanned right now, or a sunny holiday in the next two weeks"
+    ],
+    "why": "<b>Why SPF is a condition:</b> without daily protection, the preparation and the course only irritate the skin and make the marks worse."
+  },
+  "adjust": {
+    "intro": "Here the column mainly decides the length of the preparation and the pace. Decide the group by the [[Fitzpatrick scale]] and the tendency to marks. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Fitzpatrick IV–VI, or anyone who was left with a mark after a peel, waxing or a spot.",
+      "m": "Fitzpatrick II–III, mild marks.",
+      "r": "Fitzpatrick I–II, thick skin, no history of marks."
+    },
+    "rows": [
+      [
+        "Home preparation",
+        "4 weeks",
+        "3 weeks",
+        "2 weeks"
+      ],
+      [
+        "Home acid during preparation",
+        "PHA, every other evening",
+        "A gentle AHA or PHA, every evening",
+        "A gentle AHA, every evening"
+      ],
+      [
+        "Check visit before treatment 1",
+        "Yes, at the end of the preparation",
+        "Yes",
+        "Yes, it can be short"
+      ],
+      [
+        "Patch test",
+        "Always, 48 hours before",
+        "At the first treatment",
+        "At the first treatment"
+      ],
+      [
+        "Stopping retinol beforehand",
+        "14 days",
+        "7 days",
+        "7 days"
+      ],
+      [
+        "Stopping the home acid before each treatment",
+        "5 days",
+        "3 days",
+        "3 days"
+      ],
+      [
+        "Acid in the salon",
+        "Mandelic or lactic",
+        "Lactic, mandelic or a brightening blend",
+        "According to the goal"
+      ],
+      [
+        "Endpoint",
+        "By the clock, before pink",
+        "The first pink or the end of the time",
+        "Even pink or the end of the time"
+      ],
+      [
+        "Interval",
+        "3 weeks",
+        "2 weeks",
+        "2 weeks"
+      ],
+      [
+        "Season",
+        "Start the preparation in September–October",
+        "Autumn and winter",
+        "Autumn and winter"
+      ]
+    ],
+    "why": "<b>Why a check visit:</b> it shows whether the client really did the preparation and whether the skin responded well to it. Skin that reacted to the preparation with irritation does not start the course until it has calmed down."
+  },
+  "prep": {
+    "cards": [
+      [
+        "The preparation weeks",
+        "Morning: a gentle cleanser and SPF 50, reapplied at midday. Evening: the home product you chose according to the table, and moisturiser."
+      ],
+      [
+        "The check visit",
+        "Check for dryness, irritation or a new mark. Take the starting photo for the course."
+      ]
+    ],
+    "why": "<b>Why the preparation is longer on darker skin:</b> this skin needs more time to get used to acid without producing pigment in response."
+  },
+  "equipment": [
+    "Ready-to-use professional product: lactic acid, mandelic acid or a brightening blend, up to 30% (according to the manufacturer's instructions)",
+    "Cosmetic home preparation products and SPF 50 for the client",
+    "Cleanser, a degreasing product, petroleum jelly, eye pads, brush, timer",
+    "Gentle brightening serum, calming cream, SPF 50",
+    "A course chart and photos in the same lighting"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "photo-consent"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and photos",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. At the first appointment, build the preparation routine together and book the check visit. The first treatment is booked only after it. Take a \"before\" photo in the same lighting at every treatment (with the {{form:photo-consent}}).",
+      "check": "The form is complete and signed, nothing on the \"when not to treat\" list applies, and the \"before\" photo has been taken. The preparation routine is in place and the check visit is booked.",
+      "stop": "She is not ready to use SPF every day, or there are symmetrical patches: do not start the course."
+    },
+    {
+      "title": "The check visit",
+      "text": "At the end of the preparation: check the skin, ask whether the routine was done every day, and take photos. Irritation, marked dryness or a new mark: postpone the first treatment and calm the skin.",
+      "check": "The routine was done every day, and there is no irritation, marked dryness or new mark.",
+      "stop": "Irritation, marked dryness or a new mark: postpone the first treatment and calm the skin."
+    },
+    {
+      "title": "Cleansing, degreasing and protection",
+      "text": "Cleanse twice, degrease and dry. Petroleum jelly on the sides of the nose, the corners of the mouth and the lip line, pads over the eyes.",
+      "illustration": "face-protect.svg",
+      "check": "The skin is clean and dry, and petroleum jelly and pads are on the sensitive areas."
+    },
+    {
+      "title": "Application",
+      "text": "One thin, even layer on the whole face: forehead, nose and chin, then the cheeks. Timer.",
+      "illustration": "face-order.svg",
+      "check": "One thin, even layer on the whole face, and the timer is running."
+    },
+    {
+      "title": "Monitoring",
+      "text": "Stop according to the column. On darker skin, by the clock only.",
+      "illustration": "endpoint-scale.html",
+      "why": "<b>Rule:</b> in a brightening course any strong pink is a risk. Stop early and step up slowly.",
+      "check": "The time against the column. On darker skin, by the clock only.",
+      "stop": "Strong pink: stop early and step up slowly."
+    },
+    {
+      "title": "Removal and protection",
+      "text": "Remove according to the manufacturer ([[neutralising]] or rinsing), then a gentle brightening serum, calming cream and SPF 50.",
+      "check": "Gentle brightening serum, calming cream and SPF 50."
+    }
+  ],
+  "after": {
+    "items": [
+      "SPF 50 every morning, and every two hours outdoors",
+      "48 hours: no sauna, strenuous exercise or hot water",
+      "Go back to the home routine only after 5–7 days, once there is no peeling",
+      "No picking and no scratching"
+    ],
+    "why": "<b>What to expect:</b> gentle peeling or none. The change in tone, when it appears, is gradual and builds up over the course. Compare with photos."
+  },
+  "doctor": "A new mark that has not lightened within two weeks, a mark that changes, burning or redness that has not passed within 48 hours, or a rash. Record it, photograph it and refer to a dermatologist.",
+  "series": {
+    "cards": [
+      [
+        "Preparation + 5 treatments",
+        "2–4 weeks at home, then a treatment every two weeks"
+      ],
+      [
+        "After the course",
+        "The home routine and SPF continue. Maintenance every 2–3 months"
+      ]
+    ],
+    "why": "<b>Records you must keep:</b> the preparation routine, the findings at the check visit, and at every treatment: product, time, reaction and a photo."
+  },
+  "tip": "UK prerequisites: England plans to bring superficial chemical peels into its licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises. The scheme is not in force yet and has no start date, and a minimum client age of 18 has been proposed. Scotland, Wales and Northern Ireland have separate rules. Check the current position before you offer this course. Give the client a preparation chart to tick every evening, and ask her to bring it to the check visit. A client who arrives with a full chart arrives with prepared skin, and one who does not needs another week.",
+  "glossary": [
+    [
+      "preparation (priming)",
+      "A home routine for a few weeks before the treatment that gets the skin ready for acid and lowers the risk of pigmentation marks."
+    ],
+    [
+      "AHA (alpha hydroxy acids)",
+      "A group of \"fruit\" acids that exfoliate the skin surface, such as glycolic, lactic and mandelic. They dissolve in water."
+    ],
+    [
+      "PHA (polyhydroxy acids)",
+      "Acids with a very large molecule, such as gluconolactone. They penetrate slowly, hardly irritate, and also bind moisture and protect against oxidation."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after inflammation or irritation of the skin, for example after a spot or a peel that was too strong. Most common on darker skin."
+    ],
+    [
+      "retinoic acid (tretinoin)",
+      "A form of vitamin A that is a prescription-only medicine. It is not allowed in cosmetics, so it is not used in the salon."
+    ],
+    [
+      "melasma",
+      "Symmetrical brown patches on the cheeks, forehead or above the lip, linked to hormones and sun. They react badly to any irritation and come back easily, so they are treated only very gently."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "neutralising",
+      "Stopping the acid working with an alkaline solution or with water, according to the manufacturer's instructions."
+    ],
+    [
+      "SPF 50",
+      "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
+    ],
+    [
+      "isotretinoin (Roaccutane)",
+      "A strong acne medicine taken as tablets. It thins the skin, so no peels for six months after it."
+    ],
+    [
+      "patch test",
+      "Applying a little of the product to a small spot, usually near the jawline or behind the ear, and checking after 24–48 hours that there is no redness, itching or swelling."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "EU SCCNFP opinion on alpha-hydroxy acids (salon products up to 30%, pH 3.0)",
+      "url": "https://ec.europa.eu/health/archive/ph_risk/committees/sccp/documents/out121_en.pdf"
+    },
+    {
+      "title": "Khunger, Prevention of complications in chemical peeling (PMC3047741)",
+      "url": "https://europepmc.org/article/PMC/PMC3047741"
+    },
+    {
+      "title": "IADVL, Standard guidelines of care for chemical peels",
+      "url": "https://ijdvl.com/standard-guidelines-of-care-for-chemical-peels/"
+    },
+    {
+      "title": "Indian Pigmentary Expert Group, melasma consensus (PMC5724304)",
+      "url": "https://europepmc.org/article/PMC/PMC5724304"
+    },
+    {
+      "title": "Castillo & Keri 2018, Chemical peels in the treatment of acne (PMC6053170)",
+      "url": "https://europepmc.org/article/PMC/PMC6053170"
+    },
+    {
+      "title": "mesoestetic, mesopeel professional catalogue (layers, sessions, maintenance)",
+      "url": "https://cdn.shopify.com/s/files/1/1047/2716/files/KFPPEL0010_catalogo_mesopeel_PROF_EN_AF-compressed.pdf"
+    },
+    {
+      "title": "Dermalogica, pigment programme trade brochure (prep rules, timing by Fitzpatrick)",
+      "url": "https://pro.dermalogica.ca/wp-content/uploads/2024/08/Melanopro-Trade-Brochure-1100198031-manual-format-Smaller-1.pdf"
+    },
+    {
+      "title": "Dermalogica, How to take care of your skin after a peel",
+      "url": "https://pro.dermalogica.com/wp-content/uploads/2021/02/how-to-take-care-of-your-skin-after-a-peel.pdf"
+    }
+  ],
+  "purpose": "To brighten uneven tone safely: preparation at home first, and only after it a course of five treatments.",
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45 minutes per treatment"
+    ],
+    [
+      "Depth",
+      "Very superficial"
+    ],
+    [
+      "Skin types",
+      "All skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No peel"
+    ],
+    [
+      "Frequency",
+      "Preparation, then every two weeks, 5 treatments"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Booking the first treatment without a check visit",
+      "The first treatment is booked only after the check visit."
+    ],
+    [
+      "Starting a course with a client who will not use SPF",
+      "Without SPF every day, do not start a course."
+    ],
+    [
+      "Not stopping the home acid before a treatment",
+      "Stop it before every treatment, according to the table."
+    ],
+    [
+      "Stepping up the strength quickly",
+      "In a brightening course, stop early and step up slowly."
+    ],
+    [
+      "Stopping the routine at the end of the course",
+      "The home routine and SPF continue after the course too."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"The course starts at home. Your routine over the next few weeks matters as much as the treatments with me.\""
+    ],
+    [
+      "During",
+      "\"If the stinging gets stronger, tell me. With brightening we work slowly.\""
+    ],
+    [
+      "After",
+      "\"Go back to your home routine only once there is no peeling. SPF 50 every morning, and every two hours outdoors.\""
+    ]
+  ]
+}

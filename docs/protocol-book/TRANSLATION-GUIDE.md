@@ -64,3 +64,9 @@ Israeli sources in `sources` lists stay, translated literally and marked "(Israe
 specification for beauty businesses (Israel, 2021)". Do not genericise them: that hides where a fact came from. In body
 text, never present an Israeli rule as a UK requirement; say "the hygiene specification this book follows (1.16)" or
 neutral professional wording. The UK reviewer decides later whether to add UK sources.
+
+## More fixed choices (added during translation)
+- Level "מנוסות" and "מקצועיות": Experienced.
+- Sun protection: "SPF 50" with a space in body text (a final pass normalises older files).
+- UK salicylic 2% note: put it at the start of `tip` as "UK note:", after any "UK prerequisites:" paragraph.
+- Season rows (months for peels): keep as written; the UK reviewer checks them.

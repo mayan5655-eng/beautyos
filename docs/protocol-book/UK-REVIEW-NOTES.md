@@ -171,3 +171,16 @@ All twelve are uk_scope `ok`, so none has a "UK prerequisites" paragraph.
 - 6.10 sources: "SR Cosmetics (Israel), professional protocols 2025" is an Israeli brand source. It is kept and marked "(Israel)" under the Sources rule.
 - Glossary labels "SPF50" (no space) come through unchanged from the Hebrew files, while body text uses "SPF 50".
 - New glossary labels in this batch: prodrome, epidermolysis, pH (acidity level), stratum corneum, skin lipids, dehydrated skin, tyrosinase, melanin, malic acid, citric acid, tartaric acid (wine acid), acid crystals (pseudo-frost), salicylism.
+
+## UK reviewer notes: protocols 6.11–6.22
+
+- All 12 are tagged `licence` in uk_scope.json: each `tip` opens with the standard "UK prerequisites:" paragraph (England licensing scheme proposed, not in force, no start date, 18+ proposed, devolved nations separate).
+- BHA products (6.11, 6.12, 6.13, 6.15, 6.22): a "UK note:" follows the prerequisites paragraph in `tip`, stating the 2% salicylic acid cap for face cosmetics, that the UK safety report should cover professional use, that a 20–30% BHA peel is not a compliant cosmetic, and a non-BHA fallback. In the Hebrew, 6.15 contains salicylic acid only in some products, so the note there is conditional. (06-09 put this note in `equipment` instead; the placement differs within the chapter.)
+- 6.13 Level: the Hebrew uses "מקצועיות" (professionals), which is not one of the four fixed level labels. I rendered it "Experienced" (the top level). Please confirm.
+- 6.13 title: the Hebrew calls it a "layered multi-acid peel without resorcinol". The sources still say "modified Jessner". I kept the generic name in the text.
+- 6.20: the Hebrew justifies a winter-only course by "Israeli summer sun". I made that neutral ("strong summer sun"). Please check that the season rows still make sense in the UK: 6.19 and 6.20 say "November to March only", and 6.21 says "start the preparation in September–October".
+- 6.20: kojic acid "usually 1–4% in professional products" comes from the Hebrew. I did not check it against GB cosmetics rules.
+- 6.12 (beard area) is written for male clients. Where the Hebrew uses feminine forms for the client (cold-sore line, say lines), I used "he" or neutral wording.
+- Salicylism steps say "get medical help" as in the Hebrew. You could add "call 999 if breathing is affected", but I did not add it because the source does not say it.
+- Style inconsistency in chapter 6: these files use "SPF 50" (as in pilot 6.7), but 6.1–6.10 from another batch use "SPF50". Pick one when you do the final pass.
+- No Hebrew self-contradictions found in this batch. One cross-protocol point: 6.14 sends settled rosacea away from azelaic to the PHA peel (6.32), and 6.16 lists settled rosacea as suitable for PHA, so the two agree.
