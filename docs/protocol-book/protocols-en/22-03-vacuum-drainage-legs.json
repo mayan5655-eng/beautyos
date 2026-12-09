@@ -1,0 +1,311 @@
+{
+  "id": "22-03-vacuum-drainage-legs",
+  "chapter": 22,
+  "chapterTitle": "Body devices and contouring",
+  "number": "22.3",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Vacuum drainage for heavy legs",
+  "subtitle": "Gentle suction in the direction of drainage: first the thigh, then the knee and the calf, always moving upwards, to ease a feeling of heaviness and puffiness in the legs. Before anything else: screening for vein problems and clots.",
+  "tags": [
+    "Depth: skin surface",
+    "30–40 minutes",
+    "All skin tones",
+    "As needed or as a course"
+  ],
+  "what": {
+    "text": "A gentle [[vacuum]] head lifts the skin and moves it slowly in the direction of [[lymphatic drainage]]: first you clear the stations near the groin and behind the knee, then you work section by section, from the thigh to the calf, moving upwards in each section. This is a wellbeing treatment for a feeling of heaviness, not a treatment for a medical problem.",
+    "why": "<b>Why it helps:</b> gentle suction and slow movement towards the [[lymph nodes]] help fluid flow, and the legs feel lighter. Here the suction is much gentler than in the massage for cellulite (22.2): the aim is to help the flow, not to knead."
+  },
+  "suits": [
+    "A feeling of heaviness and mild puffiness at the end of the day, after long standing or sitting",
+    "Tired legs in summer or after a flight, when there is no sign at all of a clot",
+    "A client who prefers a device to manual massage (21.10)"
+  ],
+  "contra": {
+    "items": [
+      "[[DVT (deep vein thrombosis)]] now or in the past, or a suspected clot (one swollen, hot, painful calf): do not treat, and send her for an urgent GP appointment or to NHS 111 the same day",
+      "[[phlebitis]] or large, prominent [[varicose veins]]: do not work on that leg",
+      "After vein treatment or surgery: do not treat the leg until the area has fully healed",
+      "Heart disease, heart failure, an irregular heartbeat or blood pressure that is not under control: the fluid that moves puts a load on the heart",
+      "Kidney failure or respiratory failure",
+      "Pregnancy and breastfeeding: no body device treatments. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "[[lymphoedema]] or [[lipoedema]]: these need medical treatment, so refer her to her GP",
+      "Active cancer, or recent chemotherapy or radiotherapy: no device treatment",
+      "A temperature, an acute illness or an infection: postpone",
+      "An open wound, infection, rash, active eczema or psoriasis, sunburn or herpes in the area",
+      "Blood-thinning medicine or a clotting disorder: a risk of bruising",
+      "Pain, numbness or swelling with no known cause: refer her to her GP to find out why",
+      "Swelling in one leg only, or swelling that came on suddenly: do not treat, and refer her to her GP to find out why"
+    ],
+    "why": "<b>Why the list is long:</b> swelling in the legs is sometimes a sign of a problem with the heart, kidneys or veins, and not just tiredness. Pressure on a vein with a clot can shift it. So you screen first, and only then treat. In pregnancy the risk of a clot in the veins is about five times higher.",
+    "adapt": [
+      "Small capillaries and small varicose veins: skip their area and work around them, in the stricter column",
+      "Blood pressure controlled with medicine: possible, in the stricter column, and the client gets up slowly",
+      "Compression stockings her doctor recommended: she puts them back on after the treatment, and does not go without them"
+    ]
+  },
+  "adjust": {
+    "intro": "In drainage the group depends on the veins, not on skin tone. Check the legs while she stands and fill in the {{form:body}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "Capillaries or small varicose veins, thin skin, blood pressure controlled with medicine, an older client, first time.",
+      "m": "Legs with no signs of vein problems, that have already had drainage with no reaction.",
+      "r": "Healthy legs, thick skin, several treatments with no sign at all."
+    },
+    "rows": [
+      [
+        "Suction",
+        "The manufacturer's gentlest",
+        "Gentle, per the manufacturer",
+        "Gentle, per the manufacturer"
+      ],
+      [
+        "Speed",
+        "Very slow",
+        "Slow",
+        "Slow"
+      ],
+      [
+        "Behind the knee",
+        "Hand strokes only, no device",
+        "Hand strokes only, no device",
+        "Hand strokes only, no device"
+      ],
+      [
+        "Inner thigh",
+        "Hand strokes only, no device",
+        "Very gentle suction",
+        "Very gentle suction"
+      ],
+      [
+        "Areas with capillaries",
+        "Skip",
+        "Skip",
+        "Skip"
+      ],
+      [
+        "Duration",
+        "The shortest in the manufacturer's range",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Frequency",
+        "Once a week",
+        "Once or twice a week, per the manufacturer",
+        "Per the manufacturer"
+      ]
+    ],
+    "why": "<b>Why gentle suction in every column:</b> the lymph vessels lie just under the skin, and strong pressure closes them instead of helping them. In drainage, the gentler the suction, the more it helps. The settings always follow the manufacturer and your training."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before you buy or operate a device",
+        "Check whether it is registered as a medical device ([[medical device registration]]). If it is, use it only for its intended purpose and under the conditions of its registration."
+      ],
+      [
+        "When booking",
+        "Ask about clots, varicose veins, heart and kidney disease, pregnancy and swelling that came on suddenly. Ask her to come in comfortable clothes."
+      ]
+    ],
+    "why": "<b>Why ask on the phone already:</b> a client with one swollen leg needs a doctor today, not a drainage appointment next week."
+  },
+  "equipment": [
+    "Vacuum device with a drainage head the manufacturer approves for the body",
+    "The manufacturer's oil or glide product, if the head needs it",
+    "Towels, a pillow under the knees",
+    "Disposable briefs",
+    "Drinking water for the client"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "body",
+    "devices"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and consent",
+      "text": "The client fills in the {{form:general}}, the {{form:body}} and the {{form:devices}}. You go through the \"when not to treat\" list together, question by question. Ask directly: a painful calf? One leg more swollen than the other? A long flight or surgery recently? The client signs the {{form:treatment-consent}}.",
+      "why": "<b>Why every time:</b> a clot, surgery, a pregnancy or a new medicine can appear between one treatment and the next. A regular client will not always mention it herself.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the list applies, she is pregnant or breastfeeding, or she is not sure and does not want to answer."
+    },
+    {
+      "title": "Checking the legs while she stands",
+      "text": "The client stands. Look at both legs from every side together: [[varicose veins]], capillaries, red streaks, a difference in size between the legs, skin that is warm or bluish. Touch the calves gently and compare them.",
+      "why": "<b>Why standing:</b> when she lies down the veins empty and are less visible. Standing, you see what you need to work around.",
+      "check": "Both legs are similar in size and colour, with no heat or pain.",
+      "stop": "One leg is swollen, hot, painful or red: do not treat. This is a suspected clot: send her for an urgent GP appointment or to NHS 111 today."
+    },
+    {
+      "title": "Checking the device",
+      "text": "Check that the cable, handle and drainage head are intact, clean and disinfected, and that the intensity is at zero before you switch on. Choose the settings according to the manufacturer's instructions and your training, and at a first treatment start from the lowest.",
+      "why": "<b>Why intensity at zero:</b> switching on at high suction when the head is already on the skin gives a strong, sudden pull, and the client will be startled.",
+      "check": "The device is working properly and the intensity is at zero.",
+      "stop": "A torn cable, a cracked head, or a device that heats up or makes an unusual noise: do not use it."
+    },
+    {
+      "title": "Position and opening the stations",
+      "text": "The client lies on her back with a pillow under her knees and her legs slightly raised. Start with gentle hand strokes in the fold of the groin and behind the knee, and only then move on to the device.",
+      "why": "<b>Why from the top:</b> first you clear the way near the [[lymph nodes]], and then you move the fluid towards them from below.",
+      "check": "The client is comfortable, and her legs are slightly raised.",
+      "stop": "Shortness of breath when lying down: raise her back, and if it does not pass, stop the treatment."
+    },
+    {
+      "title": "Drainage in sections: thigh, knee, calf",
+      "text": "At the gentlest suction, work in sections: first the thigh, then the knee, then the calf, each section with slow movements upwards, towards the groin. At the end, go over the whole leg in one continuous stroke, from the ankle to the groin. Work around varicose veins and capillaries.",
+      "why": "<b>Why the top first:</b> you clear the part closest to the nodes, and then the fluid from below has somewhere to flow.",
+      "check": "The movement is slow and upwards, and the skin hardly reddens.",
+      "stop": "Pain in the calf, numbness, a bruise mark or patchy redness: stop on that leg."
+    },
+    {
+      "title": "Finishing and getting up",
+      "text": "Hand strokes from the ankle to the groin, a light moisturiser, and the client sits for a moment before she gets up. Offer her a glass of water.",
+      "why": "<b>Why sit for a moment:</b> after lying with raised legs the blood pressure drops, and getting up quickly can cause dizziness.",
+      "check": "The client feels light and steady.",
+      "stop": "Dizziness or weakness: sit her down, give her water and wait."
+    },
+    {
+      "title": "Cleaning the device and record keeping",
+      "text": "Switch the device off. Clean and disinfect the heads and cables according to the manufacturer's instructions, and put single-use items in the bin. Record on the client record: the areas, the suction you chose, the areas you worked around and why, and how the client felt afterwards.",
+      "why": "<b>Why record it:</b> at the next treatment you will know where to continue from, and if there is a complaint, the record protects you.",
+      "check": "The equipment is clean and ready for the next client, and the record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "Walk a little after the treatment, and do not sit for hours",
+      "Drink water as usual",
+      "Raise your legs in the evening when you can",
+      "Compression stockings, if they were recommended to you: carry on as usual",
+      "One swollen, hot, painful leg: an urgent GP appointment or NHS 111 the same day"
+    ],
+    "why": "<b>Why walking:</b> the calf muscle is the leg's pump. Every step carries on what the drainage started."
+  },
+  "doctor": "One swollen, hot, red or painful leg (a suspected clot): an urgent GP appointment or NHS 111 (NHS 24 in Scotland) the same day. Shortness of breath or chest pain during or after the treatment: stop and call 999 at once. Swelling that has not gone down by the morning, swelling that keeps a dent when pressed, or symmetrical, painful swelling that fits [[lipoedema]]: refer her to her GP to find out why.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "As needed, or a short course once a week in hot periods. The number of treatments per the manufacturer."
+      ],
+      [
+        "Check afresh every time",
+        "Check the legs while she stands at every treatment, even with a regular client."
+      ]
+    ],
+    "why": "<b>Records required:</b> what you saw when you checked the legs, the areas you worked around, the suction and how she felt."
+  },
+  "tip": "When a client says \"only my right leg is swollen this week\", that is not a drainage appointment. That sentence should set off an alarm for you. Tell her gently to see a doctor today, and offer to rebook once she has been checked.",
+  "glossary": [
+    [
+      "vacuum",
+      "Gentle suction from the device that lifts a fold of skin into the treatment head or between rollers and moves it."
+    ],
+    [
+      "lymphatic drainage",
+      "Movements or suction towards the lymph nodes, to help fluid flow and ease a feeling of puffiness and heaviness."
+    ],
+    [
+      "lymph nodes",
+      "Small filtering stations for lymph fluid. In the legs they are grouped behind the knee and in the groin, and for the arm in the armpit."
+    ],
+    [
+      "DVT (deep vein thrombosis)",
+      "A blood clot in a deep vein, usually in the leg. Signs: a swollen, painful, warm calf, usually in one leg. Pressure and movement can shift the clot, so do not treat, and send her for an urgent GP appointment or to NHS 111 the same day. Breathlessness or chest pain: call 999."
+    ],
+    [
+      "varicose veins",
+      "Widened, raised, twisting veins on the legs. Do not press, apply suction or heat over them."
+    ],
+    [
+      "phlebitis",
+      "An inflamed vein near the surface: a red, hot, painful line along the leg. Refer her to her GP."
+    ],
+    [
+      "lymphoedema",
+      "Long-term swelling when lymph does not drain properly, for example in an arm or leg after cancer surgery. It needs medical treatment, not cosmetic treatment."
+    ],
+    [
+      "lipoedema",
+      "A painful, symmetrical build-up of fat in the legs that does not go down with dieting, with a tendency to bruise. It needs a diagnosis from a doctor."
+    ],
+    [
+      "medical device registration",
+      "Official registration of a device as a medical device. A registered device is operated only for the purpose and under the conditions stated in its registration."
+    ]
+  ],
+  "purpose": "To ease a feeling of heaviness and mild puffiness in the legs with gentle suction in the direction of drainage, after screening for vein problems and clots.",
+  "sources": [
+    "Manufacturers' instructions for suction devices and cupping drainage: working towards the nodes, gentle suction, vein-related contraindications",
+    "Reviews of manual lymphatic drainage (PMC13641654, PMC13486885): limited evidence, and lymphoedema needs medical treatment",
+    "A case report on massage in pregnancy, with background on a 5 times higher risk of a blood clot in pregnancy and on avoiding deep massage of the legs (PMC13537309)",
+    "Ministry of Labour beauty therapy curriculum and practical exam guidelines (Israel): electrical devices, RF, vacuum and ultrasound",
+    "Trivedi et al. 2017, Dermatologic treatments in pregnancy and lactation (PMC5418954)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "30–40 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface, gentle suction"
+    ],
+    [
+      "Skin types",
+      "All skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "As needed or once a week"
+    ],
+    [
+      "Level",
+      "Certified for the device"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Starting at the ankle",
+      "First clear near the groin and the knee, then work from below."
+    ],
+    [
+      "Strong suction \"so she can feel it\"",
+      "In drainage, gentle suction works better."
+    ],
+    [
+      "Treating one swollen leg",
+      "One swollen leg is a referral to a doctor, not a treatment."
+    ],
+    [
+      "Skipping the standing check with a regular client",
+      "Check afresh every time."
+    ],
+    [
+      "Sending her straight from the couch out to the street",
+      "Sit for a moment, a glass of water, then get up."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"First I look at your legs while you stand. It is part of the treatment, not just a check.\""
+    ],
+    [
+      "During",
+      "\"This should be very gentle, almost a stroke. If anything presses, tell me.\""
+    ],
+    [
+      "After",
+      "\"Walk a little now, and put your feet up this evening. If one leg suddenly swells and hurts, do not wait: book an urgent GP appointment or call NHS 111 the same day.\""
+    ]
+  ]
+}

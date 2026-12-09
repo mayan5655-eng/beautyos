@@ -95,3 +95,8 @@
 - HEBREW: 21.18 standard and less strict columns put BHA on the whole scalp. 21.14 (and the salicylic source 21.18 itself cites) limit body BHA to one area per treatment because of salicylism. Should the scalp also be limited by area?
 - HEBREW: 21.16 is "Beginner" (מתחילות), but the sister acid treatments 21.15 and 21.17 are "Experienced". In the UK it is tagged licence like the others.
 - HEBREW: 21.13 standard and less strict columns use an AHA or the 21.14 peel in the salon, but the protocol is tagged ok. I handled it with a step-specific UK note, not a licence paragraph.
+- HEBREW: 22.4 after.why says no special diet is needed ("water, movement and normal food"), but the "after" say line tells the client "no heavy meal today". Both are translated as written.
+- HEBREW: 22.4 "No metal" step (copied from 22.1) says metal concentrates "the current or the heat". Cavitation passes no current, and its contra item says "the metal heats up". The reason may not fit an ultrasound device.
+- HEBREW: 22.6 and 22.7 give the pacemaker contraindication reason as "the boot can press on it". Leg boots do not reach a pacemaker in the chest; the reason only fits a worn device such as an insulin pump. The contraindication is kept.
+- HEBREW: 22.3 is the only protocol in the chapter with no "Under 18" contraindication (22.1, 22.2, 22.4 to 22.8 all have it).
+- HEBREW: 22.2 adapt says an underactive thyroid or controlled diabetes gives "a weaker response". There is no source for this.

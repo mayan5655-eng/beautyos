@@ -1,0 +1,329 @@
+{
+  "id": "22-02-vacuum-roller-cellulite",
+  "chapter": 22,
+  "chapterTitle": "Body devices and contouring",
+  "number": "22.2",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Vacuum and roller for the look of cellulite",
+  "subtitle": "Mechanical massage with a head that has rollers and gentle suction, in the direction of drainage. Start with a pinch test and before records, so that you can both compare honestly at the end of the course.",
+  "tags": [
+    "Depth: massage of the skin and the tissue beneath it",
+    "35–45 minutes",
+    "All skin tones",
+    "Course, then maintenance"
+  ],
+  "what": {
+    "text": "The device head lifts a fold of skin with [[vacuum]] and rolls it between two rollers. It is a mechanical massage that moves the skin and the tissue beneath it in the direction of [[lymphatic drainage]], from the outer end towards the [[lymph nodes]]. The client wears the bodysuit the manufacturer specifies.",
+    "why": "<b>What is known:</b> in areas with [[cellulite]], blood and lymph flow more slowly. Mechanical massage improves the look of the skin and how it feels to the touch for a while. Research shows mixed results, and it is not known how long they last. It does not remove fat and does not get rid of cellulite."
+  },
+  "suits": [
+    "Cellulite in appearance on the thighs, buttocks and abdomen",
+    "A client who is ready for a close course in the first month, then maintenance",
+    "All skin tones, because there is no heat",
+    "A client who enjoys massage and understands that the improvement is moderate"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no body device treatments. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Active cancer, or recent chemotherapy or radiotherapy: no device treatment",
+      "[[DVT (deep vein thrombosis)]] now or in the past, or a suspected clot (one swollen, hot, painful calf): do not treat, and send her for an urgent GP appointment or to NHS 111 the same day",
+      "Prominent [[varicose veins]], [[phlebitis]] or broken capillaries in the area: do not work over them",
+      "Blood-thinning medicine or a clotting disorder: a risk of bruising",
+      "Heart disease, heart failure, an irregular heartbeat or blood pressure that is not under control: the fluid that moves puts a load on the heart",
+      "A blood disorder, an organ transplant or kidney failure",
+      "An open wound, infection, rash, active eczema or psoriasis, sunburn or herpes in the area: the suction spreads and irritates it",
+      "A temperature, an acute illness or an infection: postpone",
+      "Fillers in the area in the last two weeks, or she does not know what was injected and when",
+      "Surgery in the area that has not fully healed. Drainage after cosmetic surgery: protocol 21.11",
+      "[[lymphoedema]] or [[lipoedema]]: these need medical treatment, so refer her to her GP",
+      "Pain, numbness or swelling with no known cause: refer her to her GP to find out why",
+      "Under 18"
+    ],
+    "why": "<b>Why:</b> suction and pressure move blood and lymph. Over a damaged vein, a clot or fragile blood vessels this is dangerous or leaves bruises. Kidney, heart and blood disorders change how the body copes with the fluid that moves.",
+    "adapt": [
+      "Small capillaries on the legs: the stricter column, and skip their area",
+      "An underactive thyroid or diabetes under control: you can treat, and tell her beforehand that the response is weaker",
+      "Long-term steroid treatment: the skin is thin and bruises easily. The stricter column, gentle suction only",
+      "Very thin or very lax skin: the stricter column, gentle suction only"
+    ]
+  },
+  "adjust": {
+    "intro": "There is no heat here, so skin tone matters less. What matters is the thickness of the skin, the capillaries on the legs and how she tolerates suction. When in doubt, the stricter column.",
+    "who": {
+      "s": "Thin or lax skin, capillaries on the legs, a tendency to bruise slightly, first time on the device.",
+      "m": "Normal skin that has already had mechanical massage with no marks.",
+      "r": "Thick, firm skin that has had several treatments with no marks at all."
+    },
+    "rows": [
+      [
+        "Suction at the first treatment",
+        "The manufacturer's gentlest",
+        "Gentle, per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Speed of movement",
+        "Slow and even",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Behind the knee",
+        "Skip",
+        "Skip",
+        "Skip"
+      ],
+      [
+        "Inner thigh",
+        "Skip",
+        "Gentle suction, a few passes",
+        "Gentle suction, per the manufacturer"
+      ],
+      [
+        "Test on a small area",
+        "At every first treatment and at every change",
+        "At the first treatment",
+        "At the first treatment"
+      ],
+      [
+        "Suction marks at which you stop",
+        "Any pinkness that does not fade quickly",
+        "Patchy redness",
+        "Patchy redness"
+      ],
+      [
+        "Frequency in the first month",
+        "Once a week",
+        "Twice a week, per the manufacturer",
+        "Twice a week, per the manufacturer"
+      ]
+    ],
+    "why": "<b>Why:</b> on thin skin and over capillaries the suction breaks small blood vessels and leaves bruise marks. Start gently, see how the skin responds, and only then step up. The settings always follow the manufacturer and your training."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before you buy or operate a device",
+        "Check whether it is registered as a medical device ([[medical device registration]]). If it is, use it only for its intended purpose and under the conditions of its registration."
+      ],
+      [
+        "When booking",
+        "Ask about varicose veins, clots, blood-thinning medicine and pregnancy. Ask her not to put oil or cream on her body on the day of the treatment, unless the manufacturer specifies otherwise."
+      ]
+    ],
+    "why": "<b>Why a bodysuit:</b> it keeps things hygienic between clients, holds the head in proper contact, and protects the client's modesty."
+  },
+  "equipment": [
+    "Vacuum device with rollers and a head the manufacturer approves for the body",
+    "The manufacturer's bodysuit or a disposable garment",
+    "Camera and fixed lighting for records",
+    "Towels, a simple moisturiser",
+    "Disinfectant for the head, per the manufacturer"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "body",
+    "devices"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and consent",
+      "text": "The client fills in the {{form:general}}, the {{form:body}} and the {{form:devices}}. You go through the \"when not to treat\" list together, question by question. Check her legs while she stands: varicose veins, capillaries, a swollen or red calf. The client signs the {{form:treatment-consent}}.",
+      "why": "<b>Why every time:</b> a clot, surgery, a pregnancy or a new medicine can appear between one treatment and the next. A regular client will not always mention it herself.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the list applies, she is pregnant or breastfeeding, or she is not sure and does not want to answer."
+    },
+    {
+      "title": "Pinch test and before records",
+      "text": "While she stands, do a [[pinch test]] on the thigh and buttock: do the dimples appear only when pinched, or also when she simply stands? Take photos in the same lighting and at the same distance, only with written consent.",
+      "why": "<b>Why:</b> the test shows you both where you are starting from, and the photos are the only way to measure a moderate change.",
+      "check": "What you saw when pinched and when standing is written down, and there are before photos.",
+      "stop": "A lump, pain when pressed or uneven swelling: do not treat, and refer her to her GP to find out why."
+    },
+    {
+      "title": "Setting expectations",
+      "text": "Say it simply: the massage improves the look of the skin and how it feels to the touch, gradually. It does not remove fat and does not get rid of cellulite. What she does at home, movement and moisturising, matters just as much.",
+      "why": "<b>Why now:</b> a client who expects to slim will be disappointed even by an excellent treatment. What is said before the treatment is what she will measure it by afterwards.",
+      "check": "The client knows what the treatment can and cannot give, and has said it in her own words.",
+      "stop": "She expects to lose weight or inches: do not sell her a course, and explain again."
+    },
+    {
+      "title": "Checking the device",
+      "text": "Check that the cable, handle and rollers are intact, clean and disinfected, and that the intensity is at zero before you switch on. Choose the settings according to the manufacturer's instructions and your training, and at a first treatment start from the lowest.",
+      "why": "<b>Why intensity at zero:</b> switching on at high suction when the head is already on the skin gives a strong, sudden pull, and the client will be startled.",
+      "check": "The device is working properly and the intensity is at zero.",
+      "stop": "A torn cable, a cracked head, or a device that heats up or makes an unusual noise: do not use it."
+    },
+    {
+      "title": "Test on a small area",
+      "text": "At the lowest suction, make a few passes on the outer thigh and ask how it feels. Wait a moment and look at the skin.",
+      "why": "<b>Why:</b> some skin marks quickly. It is better to find that out on a small area.",
+      "check": "Slight pinkness that fades quickly, and the client feels a pleasant massage.",
+      "stop": "Bruise marks, small red dots or pain: do not continue today."
+    },
+    {
+      "title": "Massage in the direction of drainage",
+      "text": "Work along the route the manufacturer specifies, always from the outer end towards the [[lymph nodes]]: from the knee towards the groin, from the buttock towards the groin, and on the abdomen towards the groin below the navel and towards the armpit above the navel. The head keeps moving and never stops. Skip varicose veins and capillaries.",
+      "why": "<b>Why this direction:</b> lymph flows towards the nodes. Working in the opposite direction pushes against the flow and feels unpleasant.",
+      "check": "The head is in full contact, the movement is continuous, and the skin is evenly pink.",
+      "stop": "Pain, numbness, a bruise mark, or the client flushes and feels unwell: stop."
+    },
+    {
+      "title": "Finishing and moisturising",
+      "text": "A simple moisturiser, and the client gets up slowly. Repeat the pinch test for comparison only at the end of the month, before the treatment.",
+      "why": "<b>Why slowly:</b> after lying down with massage on the legs, some clients feel dizzy if they get up quickly.",
+      "check": "The skin is calm, and the client feels well when standing.",
+      "stop": "Dizziness or weakness: sit her down, give her water and wait."
+    },
+    {
+      "title": "Cleaning the device and record keeping",
+      "text": "Switch the device off. Clean and disinfect the heads and cables according to the manufacturer's instructions, and put single-use items in the bin. Record on the client record: the areas, the suction you chose, the result of the pinch test and the skin's reaction.",
+      "why": "<b>Why record it:</b> at the next treatment you will know where to continue from, and if there is a complaint, the record protects you.",
+      "check": "The equipment is clean and ready for the next client, and the record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "Slight pinkness that passes within a short time is expected",
+      "Drink water as usual and keep moving",
+      "Body moisturiser every day",
+      "A small bruise mark can appear on thin skin. Tell me about it at the next treatment",
+      "A swollen, hot, painful calf: an urgent GP appointment or NHS 111 the same day"
+    ],
+    "why": "<b>Why movement and moisturising:</b> the massage in the salon is only a small part of her week. Walking and moisturising at home carry on what we started."
+  },
+  "doctor": "Large or painful bruises, a lump in the area or pain that is getting worse: refer her to her GP. One swollen, hot, painful calf (a suspected clot): an urgent GP appointment or NHS 111 (NHS 24 in Scotland) the same day. Breathlessness or chest pain: call 999. Symmetrical, painful swelling in the legs that does not go down and fits [[lipoedema]]: refer her to her GP for a diagnosis.",
+  "series": {
+    "cards": [
+      [
+        "Course",
+        "Twice a week in the first month, per the manufacturer, then maintenance once a month. At the end of the month, photograph again in the same conditions."
+      ],
+      [
+        "Step up slowly",
+        "Increase the suction only after a treatment with no marks, and by one level."
+      ]
+    ],
+    "why": "<b>Records required at every treatment:</b> the suction, the areas, the pinch test and how the skin responded."
+  },
+  "tip": "Show the client her before photos only at the end of the month, next to the new ones. Comparing every week is frustrating, because the change is too slow to see from one treatment to the next.",
+  "glossary": [
+    [
+      "vacuum",
+      "Gentle suction from the device that lifts a fold of skin into the treatment head or between rollers and moves it."
+    ],
+    [
+      "lymphatic drainage",
+      "Movements or suction towards the lymph nodes, to help fluid flow and ease a feeling of puffiness and heaviness."
+    ],
+    [
+      "lymph nodes",
+      "Small filtering stations for lymph fluid. In the legs they are grouped behind the knee and in the groin, and for the arm in the armpit."
+    ],
+    [
+      "cellulite",
+      "A dimpled look in the skin of the thighs, buttocks and abdomen, from fat pushing up into the layer of skin. Almost all women have it, and it is not a disease."
+    ],
+    [
+      "pinch test",
+      "Gather a fold of skin between your thumb and fingers and look at whether the dimples appear only when pinched or also when she simply stands. It helps record the starting point."
+    ],
+    [
+      "DVT (deep vein thrombosis)",
+      "A blood clot in a deep vein, usually in the leg. Signs: a swollen, painful, warm calf, usually in one leg. Pressure and movement can shift the clot, so do not treat, and send her for an urgent GP appointment or to NHS 111 the same day. Breathlessness or chest pain: call 999."
+    ],
+    [
+      "varicose veins",
+      "Widened, raised, twisting veins on the legs. Do not press, apply suction or heat over them."
+    ],
+    [
+      "phlebitis",
+      "An inflamed vein near the surface: a red, hot, painful line along the leg. Refer her to her GP."
+    ],
+    [
+      "lymphoedema",
+      "Long-term swelling when lymph does not drain properly, for example in an arm or leg after cancer surgery. It needs medical treatment, not cosmetic treatment."
+    ],
+    [
+      "lipoedema",
+      "A painful, symmetrical build-up of fat in the legs that does not go down with dieting, with a tendency to bruise. It needs a diagnosis from a doctor."
+    ],
+    [
+      "medical device registration",
+      "Official registration of a device as a medical device. A registered device is operated only for the purpose and under the conditions stated in its registration."
+    ]
+  ],
+  "purpose": "To gradually improve the look of cellulite and how the skin feels to the touch with mechanical massage and suction, with records that allow an honest comparison.",
+  "sources": [
+    "FAQ page from a French manufacturer of roller and suction body devices: contraindications, bodysuit, an intensive course then maintenance",
+    "DermNet on cellulite, and a scientific review of cellulite treatments (PMC11214470): devices give mixed results",
+    "Ministry of Labour beauty therapy curriculum and practical exam guidelines (Israel): electrical devices, RF, vacuum and ultrasound",
+    "A case report on massage in pregnancy, with background on a 5 times higher risk of a blood clot in pregnancy and on avoiding deep massage of the legs (PMC13537309)",
+    "Trivedi et al. 2017, Dermatologic treatments in pregnancy and lactation (PMC5418954)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "35–45 minutes"
+    ],
+    [
+      "Depth",
+      "Mechanical massage, no heat"
+    ],
+    [
+      "Skin types",
+      "All skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "Twice a week in the first month"
+    ],
+    [
+      "Level",
+      "Certified for the device"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Working against the direction of drainage",
+      "Always from the outer end towards the nodes."
+    ],
+    [
+      "Skipping the pinch test at the first treatment",
+      "Without a starting point there is nothing to compare."
+    ],
+    [
+      "Strong suction from the very first time",
+      "Start with the gentlest and test on a small area."
+    ],
+    [
+      "Going over varicose veins \"just gently\"",
+      "Skip them completely."
+    ],
+    [
+      "Comparing photos every week",
+      "Compare at the end of the month, in the same lighting."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"It feels like a firm massage with a pull. If anything presses or hurts, tell me and I will turn it down.\""
+    ],
+    [
+      "During",
+      "\"I am working from the bottom up, in the direction of drainage. How does it feel?\""
+    ],
+    [
+      "After",
+      "\"At the end of the month we will take photos again and compare. In the meantime, walking and moisturiser every day, it is an important part of the result.\""
+    ]
+  ]
+}

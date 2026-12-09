@@ -1,0 +1,307 @@
+{
+  "id": "22-06-pressotherapy-heavy-legs",
+  "chapter": 22,
+  "chapterTitle": "Body devices and contouring",
+  "number": "22.6",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Pressotherapy for heavy legs",
+  "subtitle": "Boots with air chambers that inflate in order from the foot upwards, for a feeling of lightness. Before anything else: screening for heart and vein problems and clots, and only with a device intended for cosmetic use.",
+  "tags": [
+    "Depth: air pressure from outside",
+    "30–45 minutes",
+    "All skin tones",
+    "As needed or as a course"
+  ],
+  "what": {
+    "text": "In [[pressotherapy]] the client lies down wearing boots that contain several air chambers. The device inflates them one after another, from the foot upwards, and then deflates them. The alternating pressure helps fluid flow in the direction of [[lymphatic drainage]], and the legs feel lighter.",
+    "why": "<b>An important limit:</b> most pressotherapy devices are registered as medical equipment for treating swelling (oedema). In the salon you work only with a device intended for cosmetic use, and only for a feeling of heaviness in a healthy woman. Any real swelling belongs with a doctor, not in a boot."
+  },
+  "suits": [
+    "A feeling of heaviness and mild puffiness at the end of the day, after standing, sitting or a flight",
+    "A healthy client with no sign at all of a problem with her veins, heart or kidneys",
+    "A client who wants a calm treatment with no hands-on touch"
+  ],
+  "contra": {
+    "items": [
+      "A pacemaker, defibrillator or any device implanted in or worn on the body (insulin pump, nerve stimulator): the boot can press on it",
+      "Heart disease, an irregular heartbeat, blood pressure that is not under control, or kidney or respiratory failure: the pressure moves fluid towards the heart",
+      "[[DVT (deep vein thrombosis)]] now or in the past, or a suspected clot (one swollen, hot, painful calf): do not treat, and send her for an urgent GP appointment or to NHS 111 the same day",
+      "[[phlebitis]], large varicose veins, arterial disease in the legs, or recent vein treatment",
+      "Reduced sensation in the legs: she will not feel if the pressure is too strong",
+      "A temperature, an infection, or a wound, rash or lymph inflammation (a red streak moving up) on the leg",
+      "Active cancer, or recent chemotherapy or radiotherapy: no device treatment",
+      "Surgery or a joint replacement in the area, or recent surgery",
+      "Pregnancy and breastfeeding: no body device treatments. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "[[lymphoedema]] or [[lipoedema]]: these need medical treatment, so refer her to her GP",
+      "Under 18",
+      "Swelling in one leg, sudden swelling or swelling with no known cause: refer her to her GP to find out why"
+    ],
+    "why": "<b>Why:</b> the pressure pushes fluid from the legs into the body. A heart, kidneys or lungs that are not working well cannot cope with that load. Pressure on a vein with a clot can shift it to the lungs. And on a blocked artery, pressure from outside reduces the blood flow even further. In pregnancy the risk of a clot is about five times higher.",
+    "adapt": [
+      "Small capillaries and small varicose veins: the stricter column, low pressure",
+      "Blood pressure controlled with medicine: the stricter column, and the client gets up slowly",
+      "Diabetes under control: check the feet beforehand (wounds, sensation), and the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "In pressotherapy the group depends on the heart, the veins and the sensation in the legs, not on skin tone. When in doubt, the stricter column, and when in serious doubt, do not treat.",
+    "who": {
+      "s": "An older client, blood pressure controlled with medicine, capillaries or small varicose veins, diabetes under control, first time.",
+      "m": "A healthy woman who has already had pressotherapy with no reaction.",
+      "r": "A healthy, active woman after several treatments with no reaction at all."
+    },
+    "rows": [
+      [
+        "Pressure at the first treatment",
+        "The manufacturer's lowest",
+        "Low, per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Duration",
+        "The shortest in the manufacturer's range",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Comfort check",
+        "After every inflation cycle at the start",
+        "At the start of the treatment and halfway through",
+        "At the start of the treatment"
+      ],
+      [
+        "Position",
+        "Back slightly raised",
+        "Lying comfortably",
+        "Lying comfortably"
+      ],
+      [
+        "Getting up",
+        "Sitting for a few minutes, water, then getting up",
+        "Sitting briefly",
+        "Sitting briefly"
+      ],
+      [
+        "Frequency",
+        "Once a week",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ]
+    ],
+    "why": "<b>Why:</b> in an older body, or with blood pressure medicine, fluid that moves quickly is felt as dizziness or shortness of breath. Low pressure and a short time give the body time to adjust. The settings always follow the manufacturer and your training."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before you buy or operate a device",
+        "Check that the device is intended for cosmetic use, and check its registration ([[medical device registration]]). A device registered as medical equipment is operated only for its intended purpose and under the conditions of its registration."
+      ],
+      [
+        "When booking",
+        "Ask about clots, heart, kidney and lung disease, blood pressure, pregnancy and swelling in one leg. Ask her to come in comfortable clothes."
+      ]
+    ],
+    "why": "<b>Why ask on the phone already:</b> almost all the exclusions here are medical conditions the client knows about. It is better to find out before she comes."
+  },
+  "equipment": [
+    "Cosmetic pressotherapy device with boots in a suitable size",
+    "A disposable cover or clean cloth between the leg and the boot",
+    "A pillow for the back, a thin blanket",
+    "Drinking water for the client",
+    "Product for cleaning the boots, per the manufacturer"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "body",
+    "devices"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and consent",
+      "text": "The client fills in the {{form:general}}, the {{form:body}} and the {{form:devices}}. You go through the \"when not to treat\" list together, question by question. With pressotherapy, ask out loud about the heart, kidneys, lungs and clots, even with a regular client. The client signs the {{form:treatment-consent}}.",
+      "why": "<b>Why every time:</b> a clot, surgery, a pregnancy or a new medicine can appear between one treatment and the next. A regular client will not always mention it herself.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the list applies, she is pregnant or breastfeeding, or she is not sure and does not want to answer."
+    },
+    {
+      "title": "Checking the legs",
+      "text": "The client stands. Look at both legs together: a difference in size, redness, heat, wounds, [[varicose veins]]. Also check the feet: wounds, cracks and sensation.",
+      "why": "<b>Why:</b> the boot presses on the whole leg. A wound under it gets rubbed, and one swollen leg is a sign of a problem that needs a doctor.",
+      "check": "Both legs are similar, with no heat, redness or wounds.",
+      "stop": "One leg is swollen, hot, painful or red: do not treat, and send her for an urgent GP appointment or to NHS 111 today."
+    },
+    {
+      "title": "Checking the device",
+      "text": "Check that the cable, boots and tubes are intact, clean and disinfected, and that the intensity is at zero before you switch on. Choose the settings according to the manufacturer's instructions and your training, and at a first treatment start from the lowest.",
+      "why": "<b>Why intensity at zero:</b> switching on at high pressure when the boots are already on the legs gives strong, sudden pressure, and the client will be startled.",
+      "check": "The device is working properly and the intensity is at zero.",
+      "stop": "A torn cable, a torn boot or tube, or a device that heats up or makes an unusual noise: do not use it."
+    },
+    {
+      "title": "Fitting the boots",
+      "text": "Cover the leg with a disposable cover. Put on boots in the right size, close them without pressure, and connect the tubes in the order the manufacturer specifies, from the foot upwards.",
+      "why": "<b>Why the order matters:</b> if the chambers inflate in the reverse order, the pressure pushes fluid towards the foot instead of away from it.",
+      "check": "The boot is closed comfortably, and the tubes are connected in order.",
+      "stop": "The boot is too tight and presses even before you switch on: change the size or do not treat."
+    },
+    {
+      "title": "Switching on and a comfort check",
+      "text": "Switch on at the lowest pressure. After the first inflation cycle, ask: \"Is that a pleasant squeeze, or too strong?\" Change things only per the manufacturer and her comfort.",
+      "why": "<b>Why ask:</b> the right pressure feels like a firm hug. Pressure that is too strong closes the lymph vessels instead of helping.",
+      "check": "The client is calm and describes a pleasant pressure.",
+      "stop": "Pain, numbness, tingling, blue or cold toes, shortness of breath or dizziness: stop and release."
+    },
+    {
+      "title": "During the treatment",
+      "text": "At the first treatment, and at every treatment in the stricter column, stay in the room the whole time. At later treatments stay at least within earshot, and the client holds a bell in her hand. Check from time to time that she feels well and that the boot is in place.",
+      "why": "<b>Why stay close:</b> dizziness or shortness of breath needs an immediate stop, and a client lying down in boots cannot get up by herself.",
+      "check": "The client is relaxed and breathing easily.",
+      "stop": "Shortness of breath or chest pain: stop, release, sit her up and call 999 at once."
+    },
+    {
+      "title": "Removing and getting up",
+      "text": "Switch off, wait for the air to empty, and take off the boots. The client sits for a few moments, drinks water, and only then gets up.",
+      "why": "<b>Why sit first:</b> after the fluid has moved, getting up quickly can lower the blood pressure and cause dizziness.",
+      "check": "The client is steady and feels light.",
+      "stop": "Dizziness or weakness: stay seated, water, and wait."
+    },
+    {
+      "title": "Cleaning the device and record keeping",
+      "text": "Switch the device off. Clean and disinfect the heads and cables according to the manufacturer's instructions, and put single-use items in the bin. Record on the client record: the pressure you chose, the duration, what you saw when you checked the legs, and how the client felt.",
+      "why": "<b>Why record it:</b> at the next treatment you will know where to continue from, and if there is a complaint, the record protects you.",
+      "check": "The equipment is clean and ready for the next client, and the record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "Walk a little, and do not sit for hours",
+      "Drink water as usual. You may need to go to the toilet more often",
+      "Compression stockings, if they were recommended: carry on as usual",
+      "One swollen, painful leg: an urgent GP appointment or NHS 111 the same day. Shortness of breath or chest pain: call 999 at once"
+    ],
+    "why": "<b>Why walking:</b> the calf muscle carries on what the boot did. Sitting for a long time straight afterwards brings the feeling back."
+  },
+  "doctor": "Shortness of breath or chest pain during or after the treatment: call 999 at once. One swollen, hot, painful leg (a suspected clot): an urgent GP appointment or NHS 111 (NHS 24 in Scotland) the same day. Swelling that keeps a dent when pressed, swelling that does not go down, or swelling that fits [[lymphoedema]] or [[lipoedema]]: refer her to her GP to find out why.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "As needed, or a short course once a week in hot periods. The duration and number per the manufacturer."
+      ],
+      [
+        "Check afresh every time",
+        "Questions about the heart and clots, and checking the legs, at every treatment."
+      ]
+    ],
+    "why": "<b>Records required:</b> the pressure, the duration, the leg check and how she felt when she got up."
+  },
+  "tip": "Have a chair beside the couch and a bottle of water ready before you start. If a client feels dizzy, it usually happens in the minutes after the boots come off, and you want her to sit down, not look around for somewhere to sit.",
+  "glossary": [
+    [
+      "pressotherapy",
+      "Boots or sleeves with air chambers that inflate and deflate in order, from the foot upwards, creating alternating pressure."
+    ],
+    [
+      "lymphatic drainage",
+      "Movements or suction towards the lymph nodes, to help fluid flow and ease a feeling of puffiness and heaviness."
+    ],
+    [
+      "DVT (deep vein thrombosis)",
+      "A blood clot in a deep vein, usually in the leg. Signs: a swollen, painful, warm calf, usually in one leg. Pressure and movement can shift the clot, so do not treat, and send her for an urgent GP appointment or to NHS 111 the same day. Breathlessness or chest pain: call 999."
+    ],
+    [
+      "varicose veins",
+      "Widened, raised, twisting veins on the legs. Do not press, apply suction or heat over them."
+    ],
+    [
+      "phlebitis",
+      "An inflamed vein near the surface: a red, hot, painful line along the leg. Refer her to her GP."
+    ],
+    [
+      "lymphoedema",
+      "Long-term swelling when lymph does not drain properly, for example in an arm or leg after cancer surgery. It needs medical treatment, not cosmetic treatment."
+    ],
+    [
+      "lipoedema",
+      "A painful, symmetrical build-up of fat in the legs that does not go down with dieting, with a tendency to bruise. It needs a diagnosis from a doctor."
+    ],
+    [
+      "medical device registration",
+      "Official registration of a device as a medical device. A registered device is operated only for the purpose and under the conditions stated in its registration."
+    ]
+  ],
+  "purpose": "To ease a feeling of heaviness in the legs with alternating air pressure, in a healthy woman, after screening for heart and vein problems and clots.",
+  "sources": [
+    "Guide from an Italian manufacturer of a pressotherapy device (Class IIa medical device): contraindications, protective cover, connecting the chambers from the bottom up",
+    "Contraindications page from a Polish government trade agency on pressotherapy (weak source, for confirmation only)",
+    "A case report on massage in pregnancy, with background on a 5 times higher risk of a blood clot in pregnancy and on avoiding deep massage of the legs (PMC13537309)",
+    "Reviews of lymphatic drainage (PMC13641654, PMC13486885): lymphoedema needs medical treatment",
+    "Ministry of Labour beauty therapy curriculum and practical exam guidelines (Israel): electrical devices, RF, vacuum and ultrasound",
+    "Trivedi et al. 2017, Dermatologic treatments in pregnancy and lactation (PMC5418954)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "30–45 minutes"
+    ],
+    [
+      "Depth",
+      "Air pressure from outside"
+    ],
+    [
+      "Skin types",
+      "All skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "As needed or once a week"
+    ],
+    [
+      "Level",
+      "Certified for the device"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Connecting the tubes in the reverse order",
+      "From the foot upwards, per the manufacturer."
+    ],
+    [
+      "Not asking about the heart and kidneys \"because she is young\"",
+      "Ask every client, every time."
+    ],
+    [
+      "Leaving the room for another treatment",
+      "At the first treatment and in the stricter column, stay in the room. After that, at least within earshot, with a bell in the client's hand."
+    ],
+    [
+      "Letting her go straight from the couch",
+      "Sit, water, then get up."
+    ],
+    [
+      "Treating \"swelling\" with no known cause",
+      "Unexplained swelling is a referral, not a treatment."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"The boots will inflate slowly from your feet upwards, like a firm hug. If it squeezes too much or something goes numb, tell me.\""
+    ],
+    [
+      "During",
+      "\"How is the pressure? Are you breathing comfortably?\""
+    ],
+    [
+      "After",
+      "\"Sit for a moment and have a drink. Then a short walk. If one leg swells, book an urgent GP appointment or call NHS 111 today. And if it suddenly becomes hard to breathe, call 999 straight away.\""
+    ]
+  ]
+}

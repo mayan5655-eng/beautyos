@@ -1,0 +1,309 @@
+{
+  "id": "22-07-pressotherapy-body-wrap",
+  "chapter": 22,
+  "chapterTitle": "Body devices and contouring",
+  "number": "22.7",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Pressotherapy with a body wrap",
+  "subtitle": "A spa ritual: a moist wrap on the legs with air pressure boots over it. All the exclusions of pressotherapy, plus a temperature check, and no promises of slimming or detox.",
+  "tags": [
+    "Depth: skin surface and pressure from outside",
+    "60 minutes",
+    "All skin tones",
+    "A single ritual or as needed"
+  ],
+  "what": {
+    "text": "Apply a wrap product to the legs, clay, seaweed or cream, and wrap them in a sheet. Over the wrap, put on [[pressotherapy]] boots at low pressure. This is a calm ritual that combines skin care with a feeling of lightness. It is built on 22.6 and adds a [[body wrap]].",
+    "why": "<b>What it gives and what it does not:</b> the skin comes out soft and moisturised, and the legs feel light. Any loss of inches after a wrap is a temporary loss of water, and it comes back within hours. So you do not sell a wrap as slimming, and you do not promise \"detox\"."
+  },
+  "suits": [
+    "A healthy client who wants a pampering ritual and a feeling of lightness",
+    "Dry skin on the legs, with a cream wrap",
+    "Before an event, when she knows the feeling is temporary"
+  ],
+  "contra": {
+    "items": [
+      "A pacemaker, defibrillator or any device implanted in or worn on the body (insulin pump, nerve stimulator): the boot can press on it",
+      "Heart disease, an irregular heartbeat, blood pressure that is not under control, or kidney or respiratory failure: the pressure moves fluid towards the heart",
+      "[[DVT (deep vein thrombosis)]] now or in the past, or a suspected clot (one swollen, hot, painful calf): do not treat, and send her for an urgent GP appointment or to NHS 111 the same day",
+      "[[phlebitis]], large varicose veins, arterial disease in the legs, or recent vein treatment",
+      "Reduced sensation in the legs: she will not feel if the pressure is too strong",
+      "A temperature, an infection, or a wound, rash or lymph inflammation (a red streak moving up) on the leg",
+      "Active cancer, or recent chemotherapy or radiotherapy: no device treatment",
+      "Surgery or a joint replacement in the area, or recent surgery",
+      "Pregnancy and breastfeeding: no body device treatments. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "[[lymphoedema]] or [[lipoedema]]: these need medical treatment, so refer her to her GP",
+      "Under 18",
+      "Swelling in one leg, sudden swelling or swelling with no known cause: refer her to her GP to find out why",
+      "Claustrophobia: no closed wrap, 22.6 only",
+      "Iodine, shellfish or a thyroid condition: no seaweed"
+    ],
+    "why": "<b>Why:</b> everything that rules out pressotherapy rules this out too, because the pressure is the same. The wrap adds heat and seals the skin. Heat widens the veins and puts a load on the heart, and seaweed contains iodine. In pregnancy you combine neither pressure nor heat.",
+    "adapt": [
+      "Sensitivity to heat, small varicose veins or blood pressure controlled with medicine: a wrap at room temperature, with no warming",
+      "Sensitive or allergy-prone skin: a fragrance-free cream wrap, and a test on a small area",
+      "A client who gets cold easily: a blanket over the wrap, not a warmed product"
+    ]
+  },
+  "adjust": {
+    "intro": "The group is decided as in 22.6, by the heart, the veins and the sensation in the legs, and also by how sensitive the skin is to the wrap product. When in doubt, the stricter column.",
+    "who": {
+      "s": "An older client, blood pressure controlled with medicine, capillaries or small varicose veins, sensitive or allergy-prone skin, first time.",
+      "m": "A healthy woman who has already had pressotherapy and a wrap with no reaction.",
+      "r": "A healthy woman after several rituals with no reaction at all."
+    },
+    "rows": [
+      [
+        "Wrap product",
+        "Fragrance-free cream",
+        "Clay or cream",
+        "Her choice, after asking about iodine"
+      ],
+      [
+        "Temperature of the product",
+        "Room temperature",
+        "Lukewarm, tested on the wrist",
+        "Lukewarm, tested on the wrist"
+      ],
+      [
+        "Boot pressure",
+        "The manufacturer's lowest",
+        "Low, per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Wrap time",
+        "The shortest in the manufacturer's range",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Skin test beforehand",
+        "A small area for every new product",
+        "With a new product",
+        "With a new product"
+      ],
+      [
+        "Getting up",
+        "Sitting for a few minutes, and water",
+        "Sitting briefly, and water",
+        "Sitting briefly, and water"
+      ]
+    ],
+    "why": "<b>Why the temperature is checked:</b> under the wrap and the boot the heat has nowhere to go. A product that is too hot does not cool down, and sensitive skin can burn or react. The device settings always follow the manufacturer and your training."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before you buy or operate a device",
+        "Only a pressotherapy device intended for cosmetic use, with its registration checked ([[medical device registration]]). The wrap product from a manufacturer that lists its ingredients."
+      ],
+      [
+        "When booking",
+        "All the questions from 22.6, plus: claustrophobia, allergy to iodine or shellfish, a thyroid condition, and sensitivity to heat."
+      ]
+    ],
+    "why": "<b>Why ask about iodine:</b> seaweed contains iodine, and some clients react to it or have a thyroid that is sensitive to it."
+  },
+  "equipment": [
+    "Cosmetic pressotherapy device and boots in a suitable size",
+    "Wrap product from a manufacturer that lists its ingredients, and a brush or gloves to apply it",
+    "Disposable wrap sheet, towels and a thin blanket",
+    "A shower or warm towels for removal",
+    "Moisturiser, drinking water"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "body",
+    "devices"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and consent",
+      "text": "The client fills in the {{form:general}}, the {{form:body}} and the {{form:devices}}. You go through the \"when not to treat\" list together, question by question. Also ask about claustrophobia, iodine, shellfish, the thyroid and heat. The client signs the {{form:treatment-consent}}.",
+      "why": "<b>Why every time:</b> a clot, surgery, a pregnancy or a new medicine can appear between one treatment and the next. A regular client will not always mention it herself.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the list applies, she is pregnant or breastfeeding, or she is not sure and does not want to answer."
+    },
+    {
+      "title": "Checking the legs",
+      "text": "Standing: a difference in size between the legs, redness, heat, wounds, [[varicose veins]]. On the feet: wounds, cracks and sensation.",
+      "why": "<b>Why:</b> the wrap and the boot cover everything. What you do not see now, you will not see until the end.",
+      "check": "Both legs are similar, with no heat, redness or wounds.",
+      "stop": "One leg is swollen, hot or painful: do not treat, and send her for an urgent GP appointment or to NHS 111 today."
+    },
+    {
+      "title": "Checking the device",
+      "text": "Check that the cable, boots and tubes are intact, clean and disinfected, and that the intensity is at zero before you switch on. Choose the settings according to the manufacturer's instructions and your training, and at a first treatment start from the lowest.",
+      "why": "<b>Why intensity at zero:</b> switching on at high pressure when the boots are already on the legs gives strong, sudden pressure, and the client will be startled.",
+      "check": "The device is working properly and the intensity is at zero.",
+      "stop": "A torn cable, a torn boot or tube, or a device that heats up or makes an unusual noise: do not use it."
+    },
+    {
+      "title": "Temperature and skin check",
+      "text": "Check the warmth of the product on your own wrist, then apply a little to a small area of the leg and wait a moment. In the stricter column, the product is at room temperature.",
+      "why": "<b>Why the wrist:</b> the skin on the wrist is thin and sensitive. If it feels hot to you there, it will be too hot for her under the wrap.",
+      "check": "The product is lukewarm, and the skin does not react.",
+      "stop": "Burning, itching or redness: remove it and switch to a gentler product, or leave out the wrap."
+    },
+    {
+      "title": "Applying and wrapping",
+      "text": "Apply an even layer from the ankle to the thigh, and wrap in a disposable sheet, not tightly. Do not apply to or wrap the foot. Do not wrap the abdomen or chest.",
+      "why": "<b>Why not tightly:</b> the wrap needs to hold the product, not to squeeze. The boots give the pressure, in a controlled way.",
+      "check": "The wrap is even and comfortable, and the client is calm.",
+      "stop": "She feels pressure or anxiety from being covered: open it and leave out the closed wrap."
+    },
+    {
+      "title": "Boots at low pressure",
+      "text": "Put the boots on over the wrap, connect them from the foot upwards, and switch on at the lowest pressure. At the first treatment, and at every treatment in the stricter column, stay in the room the whole time. After that, stay at least within earshot, and the client holds a bell in her hand. Ask about the pressure and the warmth after the first cycle, and again halfway through.",
+      "why": "<b>Why ask about warmth too:</b> under the wrap and the boot heat builds up, and she will feel it before you see anything.",
+      "check": "Pleasant pressure, pleasant warmth, calm breathing.",
+      "stop": "Too hot, burning, numbness, dizziness or shortness of breath: stop, take off the boots and open the wrap."
+    },
+    {
+      "title": "Removing, rinsing and moisturising",
+      "text": "Switch off, and take off the boots and the wrap. The client sits for a few moments and drinks water. Only then remove the product with warm towels, or she goes to the shower with someone nearby, and apply moisturiser.",
+      "why": "<b>Why sit:</b> heat and pressure together sometimes lower the blood pressure, and the dizziness appears on getting up.",
+      "check": "The skin is calm and soft, and the client is steady.",
+      "stop": "A rash, burning or dizziness that does not pass: record it and refer as needed."
+    },
+    {
+      "title": "Cleaning the device and record keeping",
+      "text": "Switch the device off. Clean and disinfect the heads and cables according to the manufacturer's instructions, and put single-use items in the bin. Record on the client record: the wrap product, the temperature, the boot pressure, the duration, and how the client felt.",
+      "why": "<b>Why record it:</b> at the next treatment you will know where to continue from, and if there is a complaint, the record protects you.",
+      "check": "The equipment is clean and ready for the next client, and the record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "Drink water as usual",
+      "The inches lost after the wrap come back within hours, and that is expected",
+      "A short walk, not a long sit straight away",
+      "A rash or itching in the days after: take a photo and let me know",
+      "One swollen, painful leg: an urgent GP appointment or NHS 111 the same day. Shortness of breath: call 999 at once"
+    ],
+    "why": "<b>Why mention the inches:</b> a client who measures herself in the evening and sees that everything has come back will think the treatment failed. When she knows beforehand, she enjoys the feeling and is not disappointed."
+  },
+  "doctor": "Shortness of breath, chest pain, or difficulty breathing and swollen lips after a seaweed wrap: call 999 at once. One swollen, hot, painful leg (a suspected clot): an urgent GP appointment or NHS 111 (NHS 24 in Scotland) the same day. A rash, swelling or itching that spreads after a wrap: refer her to her GP the same day, or to NHS 111 if she cannot be seen.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "A single ritual, or as needed. It has no \"course\" with a cumulative result, and you do not sell it as one."
+      ],
+      [
+        "New product",
+        "Every new wrap product: a test on a small area first."
+      ]
+    ],
+    "why": "<b>Records required:</b> the product and its ingredients, the temperature, the boot pressure, the duration and the skin's reaction."
+  },
+  "tip": "Ask her before booking whether she likes being wrapped. Some women find a wrap calming and some find it stressful, and a stressed client will not enjoy even the best product.",
+  "glossary": [
+    [
+      "pressotherapy",
+      "Boots or sleeves with air chambers that inflate and deflate in order, from the foot upwards, creating alternating pressure."
+    ],
+    [
+      "body wrap",
+      "Applying a product (clay, seaweed or cream) to the body and covering it with a sheet, so that the product works on the skin while she rests."
+    ],
+    [
+      "DVT (deep vein thrombosis)",
+      "A blood clot in a deep vein, usually in the leg. Signs: a swollen, painful, warm calf, usually in one leg. Pressure and movement can shift the clot, so do not treat, and send her for an urgent GP appointment or to NHS 111 the same day. Breathlessness or chest pain: call 999."
+    ],
+    [
+      "varicose veins",
+      "Widened, raised, twisting veins on the legs. Do not press, apply suction or heat over them."
+    ],
+    [
+      "phlebitis",
+      "An inflamed vein near the surface: a red, hot, painful line along the leg. Refer her to her GP."
+    ],
+    [
+      "lymphoedema",
+      "Long-term swelling when lymph does not drain properly, for example in an arm or leg after cancer surgery. It needs medical treatment, not cosmetic treatment."
+    ],
+    [
+      "lipoedema",
+      "A painful, symmetrical build-up of fat in the legs that does not go down with dieting, with a tendency to bruise. It needs a diagnosis from a doctor."
+    ],
+    [
+      "medical device registration",
+      "Official registration of a device as a medical device. A registered device is operated only for the purpose and under the conditions stated in its registration."
+    ]
+  ],
+  "purpose": "To give a calm ritual that combines a wrap with air pressure, for soft skin and a feeling of lightness, safely and with no slimming claims.",
+  "sources": [
+    "Guide from an Italian manufacturer of a pressotherapy device: contraindications and connecting the chambers from the bottom up",
+    "The background research collection on body wraps: heat and sealing, iodine in seaweed, and water loss rather than weight loss (professional practice, not verified in a primary source)",
+    "A case report on massage in pregnancy, with background on a 5 times higher risk of a blood clot in pregnancy and on avoiding deep massage of the legs (PMC13537309)",
+    "Ministry of Labour beauty therapy curriculum and practical exam guidelines (Israel): electrical devices, RF, vacuum and ultrasound",
+    "Trivedi et al. 2017, Dermatologic treatments in pregnancy and lactation (PMC5418954)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "60 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface and pressure from outside"
+    ],
+    [
+      "Skin types",
+      "All skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "As needed"
+    ],
+    [
+      "Level",
+      "Certified for the device"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Warming the product without checking",
+      "Your own wrist first, always."
+    ],
+    [
+      "Wrapping tightly \"to draw out fluid\"",
+      "A loose wrap, and the pressure comes only from the boots."
+    ],
+    [
+      "Selling the ritual as slimming",
+      "Soft skin and a feeling of lightness, and that is all."
+    ],
+    [
+      "A seaweed wrap without asking about iodine",
+      "Ask about iodine, shellfish and the thyroid."
+    ],
+    [
+      "Leaving her alone while she is wrapped",
+      "At the first treatment and in the stricter column, stay in the room. After that, at least within earshot, with a bell in the client's hand. She cannot get up by herself."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"We will wrap your legs in a lukewarm product, with boots over it that squeeze slowly. If it feels hot, tight or closed in, tell me and we will open it.\""
+    ],
+    [
+      "During",
+      "\"How is the warmth under the wrap? And the pressure?\""
+    ],
+    [
+      "After",
+      "\"Your skin is soft and your legs feel light. If the inches come back this evening, that is normal, it was water. Have a drink and walk a little.\""
+    ]
+  ]
+}

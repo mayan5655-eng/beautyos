@@ -1038,3 +1038,41 @@ HEBREW: 21.18 standard and less strict columns put BHA on the whole scalp. 21.14
 HEBREW: 21.16 is "Beginner" (מתחילות), but the sister acid treatments 21.15 and 21.17 are "Experienced". In the UK it is tagged licence like the others.
 HEBREW: 21.13 standard and less strict columns use an AHA or the 21.14 peel in the salon, but the protocol is tagged ok. I handled it with a step-specific UK note, not a licence paragraph.
 - Coordinator: 21.22 doctor field now adds 999 for immediate risk and Samaritans 116 123.
+
+## Batch 42 (22.1 to 22.8)
+
+Files: protocols-en/22-01 to 22-08 (all 8 translated, none left out). validate_en.py: 8 files, 0 problems.
+Chapter title: "Body devices and contouring" (chapter-titles-en.json).
+
+### UK tags applied
+- 22.1 RF body: tagged **medical** in uk_scope.json (not licence), so the tip opens with the Medical prerequisites paragraph, verbatim from TRANSLATION-GUIDE.md. That paragraph already names radiofrequency for Scotland. No file in this batch is tagged licence, so no licence paragraph was used.
+- 22.4 cavitation: tagged **medical**; Medical paragraph used verbatim.
+  - **22.4 may be retagged ok/licence; decision pending.** The research says cavitation is not restricted today: it is not named in any England tier (2023 lists), not named in Scotland's licensing order (SSI 2026/87), and Bexley lists it as needing no licence. Note: uk_scope.json gives confidence "low" for 22.4, not "medium".
+  - The verbatim Medical paragraph says "In Scotland, energy-based treatments such as radiofrequency need a licence from 6 September 2027". Scotland's order does not name cavitation, so in 22.4 that sentence only gives general context. If 22.4 stays medical, consider a cavitation-specific Scotland sentence.
+- 22.2, 22.3, 22.5, 22.6, 22.7, 22.8: ok, translated only. The uk_scope notes (22.4 and 22.5 say no fat-loss claims; 22.1 says 18+) are already covered by the Hebrew text.
+
+### ASA/CAP wording to review (kept as the Hebrew says it, not strengthened)
+- 22.1 subtitle, purpose and tip: "a gradual improvement in how firm the skin looks and in the look of cellulite" and "improves the look of the skin and how it feels". ASA advice for devices allows only "temporarily tones and tightens the skin", and it accepts no claims that cellulite is reduced. Client-facing use should add "temporary" and drop cellulite.
+- 22.2 title "Vacuum and roller for the look of cellulite" and purpose "improve the look of cellulite": these are cellulite claims (ASA weight-control/cellulite advice). The body text does say "does not get rid of cellulite" and "temporary".
+- 22.4 title "Ultrasonic cavitation for body contouring" (Hebrew "for shaping"), and the chapter title "Body devices and contouring": "contouring" can be read as a change in shape or inches, which CAP 13.9 does not allow without evidence. The body text rules out fat loss and inch loss.
+- 22.5 title "EMS for muscle tone" and "a feeling of tone": a muscle-toning claim needs evidence. It is softened to "a feeling of" as in the Hebrew.
+- 22.3 and 22.6: "to ease a feeling of heaviness and mild puffiness". This is a wellbeing claim and low risk, but "puffiness/swelling" could be read as treating oedema (a medical claim).
+- 22.7: "the inches lost come back within hours" is honest about water loss. Keep it, but it should never appear in ads as "inch loss".
+
+### Changes made for the UK edition
+- Israeli device registry: "medical device registration" (existing label) in 22.1 to 22.7. 22.8 has no registry mention.
+- "Checking the limits" paragraph (22.1, 22.4, 22.5): "regulation in Israel" became "the regulations where you work". 22.5 "In Israel, check the device's registration" became "Where you work, check the device's registration".
+- MDA (101): call 999 (22.3, 22.6, 22.7, including the client "say" lines).
+- DVT: "refer to a doctor at once" became "an urgent GP appointment or NHS 111 (NHS 24 in Scotland) the same day". In 22.1 and 22.2 the `doctor` field mentions the clot but not breathing, so I added "Breathlessness or chest pain: call 999", as in 21.9 to 21.11. The DVT glossary entry matches 21.x.
+- Other referrals: "refer her to her GP", or NHS 111 (NHS 24 in Scotland) if urgent. 22.5: very dark urine with severe muscle pain goes to "a doctor or A&E the same day". 22.8: dermatologist became "her GP or a dermatologist".
+- Isotretinoin: "[[isotretinoin (e.g. Roaccutane)]] (acne tablets)" in 22.1 and 22.8.
+- Sources: Israeli sources kept and marked "(Israel)": Ministry of Labour curriculum, State Comptroller Report 69B (2019), Ministry of Health uniform specification item 1.4a.
+- Pacemaker and implant contraindications kept as in the Hebrew in every file.
+- New glossary labels (no existing equivalent found by grep): pinch test, phlebitis, cavitation, ultrasound, EMS, pressotherapy, body wrap. All other labels reuse existing labels exactly (RF, dermis, vacuum, cellulite, lymph nodes, coupling gel, DVT (deep vein thrombosis), varicose veins, Fitzpatrick scale, PIH (post-inflammatory hyperpigmentation), isotretinoin (e.g. Roaccutane), medical device registration, lymphatic drainage, lymphoedema, lipoedema, electrode, microdermabrasion, stratum corneum, keratosis pilaris).
+
+### Hebrew issues
+HEBREW: 22.4 after.why says no special diet is needed ("water, movement and normal food"), but the "after" say line tells the client "no heavy meal today". Both are translated as written.
+HEBREW: 22.4 "No metal" step (copied from 22.1) says metal concentrates "the current or the heat". Cavitation passes no current, and its contra item says "the metal heats up". The reason may not fit an ultrasound device.
+HEBREW: 22.6 and 22.7 give the pacemaker contraindication reason as "the boot can press on it". Leg boots do not reach a pacemaker in the chest; the reason only fits a worn device such as an insulin pump. The contraindication is kept.
+HEBREW: 22.3 is the only protocol in the chapter with no "Under 18" contraindication (22.1, 22.2, 22.4 to 22.8 all have it).
+HEBREW: 22.2 adapt says an underactive thyroid or controlled diabetes gives "a weaker response". There is no source for this.
