@@ -1,0 +1,290 @@
+{
+  "id": "23-04-body-treatment-even-tan",
+  "chapter": 23,
+  "chapterTitle": "Self-tan and spray tan",
+  "number": "23.4",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Body treatment for an even tan",
+  "subtitle": "One treatment that combines a gentle body exfoliation, thorough drying and a tan. No areas that were shaved or waxed today, and no oil on the skin before the colour.",
+  "tags": [
+    "Depth: skin surface",
+    "75–90 minutes",
+    "All skin tones",
+    "As needed"
+  ],
+  "what": {
+    "text": "In one appointment you remove dead cells with a gentle exfoliation, rinse and dry thoroughly, and only then apply or spray the [[DHA]] product as in 23.2 or 23.3. The difference from 23.1 is that everything happens in the same visit, so the critical step is drying: damp or oily skin takes the colour in patches.",
+    "why": "<b>When it suits:</b> a client who cannot come twice, and who removed her hair at least a day before. Exfoliating on the same day removes dead cells from the thick areas, so they do not come out too dark. <b>Most important for the client:</b> the colour [[DHA]] gives is a cosmetic colour, not a real tan. It gives almost no sun protection, so she carries on with sunscreen as usual, even when she looks tanned."
+  },
+  "suits": [
+    "A client who removed her hair at least a day before and wants one appointment",
+    "Rough or dull body skin that needs exfoliating before the colour",
+    "A client topping up her tan who wants the old colour removed in the same visit",
+    "All skin tones"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no tanning in the salon, neither spray nor hand-applied. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Waxing or shaving on the area today: the skin is open, the product stings and the colour takes in dots. Skip this area for both the exfoliation and the tan",
+      "An open wound, a rash, active eczema or psoriasis, sunburn or a skin infection: the product stings and takes unevenly",
+      "A past reaction to self-tan (rash, itching, swelling): no tan without a patch test, and with a clear reaction no tan at all",
+      "A known allergy to fragrance, preservatives or any ingredient in the product: read the ingredient list beforehand, and if the ingredient is there, do not use this product",
+      "An acid peel, machine skin resurfacing (microdermabrasion) or another exfoliating treatment on the area in the last week: the skin is thin and the colour will take unevenly",
+      "[[isotretinoin (e.g. Roaccutane)]] (acne tablets) in the last six months: no exfoliation",
+      "Retinoids or acids on the body in the last few days: no exfoliation on the area, or a light touch only, as in the stricter column",
+      "Asthma, bronchitis or any difficulty breathing: do not spray. Tan by hand as in 23.3"
+    ],
+    "why": "<b>Why:</b> exfoliating skin that was shaved today stings, and the tanning product that follows takes in the hair openings and leaves dark dots. On damaged skin both irritate. In pregnancy there is no tanning in the salon.",
+    "adapt": [
+      "Sensitive skin: an enzyme or gentle sugar exfoliation, and a fragrance-free product",
+      "One area was shaved today and the rest was not: treat the rest, and explain that this area will get colour next time",
+      "An old tan that has faded in patches: a little extra gentle exfoliation on the dark patches, without rubbing hard"
+    ]
+  },
+  "adjust": {
+    "intro": "Here there are two irritants in the same appointment, exfoliation and product, so the stricter column matters especially. The column depends on how sensitive the skin is, her history with products and the [[Fitzpatrick scale]]. When in doubt, the stricter column.",
+    "who": {
+      "s": "Sensitive or allergic skin, eczema between flare-ups, very dry skin, very fair skin (Fitzpatrick I–II) where every streak shows, a first time.",
+      "m": "Normal skin that has already had self-tan with no reaction.",
+      "r": "A regular client, even skin that is not dry, several tans with no reaction at all."
+    },
+    "rows": [
+      [
+        "Type of exfoliation",
+        "Enzyme or gentle sugar",
+        "Sugar, according to skin type",
+        "Sugar or gentle salt"
+      ],
+      [
+        "Pressure",
+        "A light touch only",
+        "Medium",
+        "Medium, more on the joints"
+      ],
+      [
+        "Time between exfoliation and tan",
+        "Until the skin is completely dry and calm",
+        "Until the skin is dry",
+        "Until the skin is dry"
+      ],
+      [
+        "Patch test",
+        "The day before, with every new product",
+        "The day before, for a first tan and a new product",
+        "For a new product"
+      ],
+      [
+        "Shade",
+        "The lightest that suits her",
+        "One shade above her own",
+        "According to past experience"
+      ],
+      [
+        "Tanning method",
+        "By hand (23.3)",
+        "By hand or spray",
+        "By hand or spray"
+      ]
+    ],
+    "why": "<b>Why gentle:</b> a strong exfoliation leaves the skin red and irritated, and the tanning product on irritated skin stings and takes more strongly on the red areas. A light exfoliation and an even tan are better."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her to remove hair at least a day before, and to arrive without body oil, deodorant or perfume. For a first tan: a patch test the day before (23.1)."
+      ],
+      [
+        "Before you start",
+        "Ask what was removed, how and when. Make a note for yourself of areas shaved today and skip them."
+      ]
+    ],
+    "why": "<b>Why ask \"when\":</b> many clients shave in the morning \"to be ready\", without knowing that this is exactly what leaves dots."
+  },
+  "equipment": [
+    "A gentle body exfoliant that leaves no oil on the skin: sugar, enzyme or gentle salt",
+    "A shower or warm towels for removal, and dry towels",
+    "An oil-free body balancing spray (toner), if the tanning product's manufacturer recommends it",
+    "All the equipment for 23.2 or 23.3, depending on the method",
+    "A fan for drying"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "self-tan",
+    "body"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and consent",
+      "text": "The client fills in {{form:general}}, {{form:self-tan}} and {{form:body}}. Go through the \"when not to treat\" list together. Ask when and how hair was removed, and what she has put on her skin today. The client signs {{form:treatment-consent}}, including the sentence that a sunless tan does not protect from the sun.",
+      "why": "<b>Why every time:</b> pregnancy, a new reaction to a product or a breathing problem can appear between one tan and the next.",
+      "check": "The form is complete and signed, and nothing from the \"when not to treat\" list applies.",
+      "stop": "She is pregnant or breastfeeding, she has had a clear reaction to self-tan, or another item on the list applies."
+    },
+    {
+      "title": "Mapping the areas",
+      "text": "Check the skin in good light: areas shaved today, wounds, dryness, patches of old tan. Decide together what gets exfoliation and tan, and what is skipped.",
+      "why": "<b>Why before the exfoliation:</b> after exfoliating the skin is red and you cannot see what was shaved.",
+      "check": "There is a clear plan of the areas.",
+      "stop": "Most of the body was shaved today: offer to postpone the whole treatment by a day."
+    },
+    {
+      "title": "Gentle body exfoliation",
+      "text": "Exfoliate in circular movements according to the column in the table, from the ankle upwards, paying more attention to the elbows, knees and ankles. Skip areas shaved today.",
+      "why": "<b>Why there in particular:</b> dead cells build up on the thick areas, and they come out too dark if you do not exfoliate them.",
+      "check": "The skin feels smooth, with no redness.",
+      "stop": "Stinging or redness: remove with water and do not tan the area today."
+    },
+    {
+      "title": "Rinsing and drying thoroughly",
+      "text": "Rinse well with lukewarm water, with no soap that leaves a film, and pat dry. If the manufacturer recommends it, a body balancing spray (toner) that removes residue and leaves the skin clean before the product. Wait until the skin is completely dry and calm.",
+      "why": "<b>Why completely dry:</b> water and oil on the skin dilute the product in that spot, and pale patches come out.",
+      "check": "The skin feels dry, with no redness and no exfoliant residue.",
+      "stop": "The skin stays red after the wait: do not tan the area today."
+    },
+    {
+      "title": "Tanning by the chosen method",
+      "text": "Carry on as in 23.2 (spray) or 23.3 (by hand): preparation, [[barrier cream]], protection for the eyes, lips and nose, and applying or spraying area by area. Do not apply to the areas you skipped.",
+      "why": "<b>Why not cut corners here:</b> after exfoliation the skin takes up more. The protection and the barrier cream matter as much as in any other tan.",
+      "check": "Even coverage, the protection in place, and the shaved areas left without product.",
+      "stop": "Stinging, itching or redness: stop, rinse and do not carry on."
+    },
+    {
+      "title": "Drying, dressing and instructions",
+      "text": "Dry with the fan. The client puts on loose, dark clothes and receives the aftercare instructions in writing, including the product's development time.",
+      "why": "<b>Why loose clothes:</b> tight clothing rubs against the skin during development and leaves lines.",
+      "check": "The skin feels dry, and the client knows the tan does not protect from the sun."
+    },
+    {
+      "title": "Cleaning and records",
+      "text": "Clean the shower, the equipment and the room, and ventilate. Note: the type of exfoliation, the areas you skipped and why, the product and shade, the method and the skin's reaction.",
+      "why": "<b>Why note what you skipped:</b> next time you will know to remind her not to shave in the morning.",
+      "check": "The room is clean and the record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "No water, sweat or touching until the end of the manufacturer's development time",
+      "First shower lukewarm, with no soap or sponge",
+      "Moisturiser every day, and gentle shaving only after the first shower",
+      "Sunscreen as usual. The colour does not protect from the sun",
+      "Areas that did not get colour today will get it next time"
+    ],
+    "why": "<b>Why moisturiser every day:</b> skin dries out faster after exfoliation, and dry skin flakes and takes the colour off in patches."
+  },
+  "doctor": "Refer her to her GP, or NHS 111 (NHS 24 in Scotland) if it is urgent, for an itchy rash, swelling or blisters that spread (suspected [[contact allergy]]), inflamed, pus-filled spots in the hair openings that are getting worse, or a red, painful eye that does not settle after rinsing. Difficulty breathing is an emergency: call 999.",
+  "series": {
+    "cards": [
+      [
+        "Top-up",
+        "When the colour starts to fade in patches. The exfoliation at the start of the treatment also removes what is left of the old colour."
+      ],
+      [
+        "Hair removal",
+        "Always at least a day before. If that is hard for her, it is better to split it into two visits as in 23.1."
+      ]
+    ],
+    "why": "<b>Records you must keep:</b> the exfoliation, the areas you skipped, the product, the shade and the method."
+  },
+  "tip": "When she books, write to her in the same message \"no shaving today, only yesterday\". One sentence at the time of booking saves most of the areas you would otherwise have to skip.",
+  "glossary": [
+    [
+      "DHA",
+      "A simple sugar that reacts with proteins in the top layer of the skin and creates a brown shade. The colour fades as the cells renew. It does not protect from the sun."
+    ],
+    [
+      "streaking",
+      "Dark or light marks in lines, when the product is not spread evenly or when water touches the skin during development."
+    ],
+    [
+      "barrier cream",
+      "A thin layer of cream that stops the tanning product being absorbed too much on dry areas: palms, nails, feet, elbows and knees."
+    ],
+    [
+      "contact allergy",
+      "An itchy rash that appears where a substance touched the skin, sometimes only a day or two later. In tanning products it is caused mainly by fragrance and preservatives."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "A prescription medicine for severe acne. It thins the skin and slows healing, even six months after stopping it."
+    ]
+  ],
+  "purpose": "To combine a gentle body exfoliation and a sunless tan in one visit, so that the colour comes out even, without tanning areas shaved today.",
+  "sources": [
+    "Description of a body protocol from an international professional skincare brand: exfoliation followed by self-tan, avoiding shaved areas (background research, no wording copied)",
+    "US Food and Drug Administration page on sunless tanning products: DHA for external use only, not on the area around the eyes, the lips or mucous membranes, and protection from inhaling the spray",
+    "Systematic review on DHA (PMC13675557): negligible and short-lived sun protection, and safety questions about inhalation and sun exposure",
+    "Study on allergens in self-tanning products (PMC10852387): fragrance, propylene glycol, preservatives and plant extracts",
+    "Collected background research on self-tan and spray tan: exfoliation and hair removal the day before, barrier cream, nose filters, ventilation and a mask for the therapist (professional practice)",
+    "Trivedi et al. 2017, skin treatments in pregnancy and breastfeeding (PMC5418954)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "75–90 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface"
+    ],
+    [
+      "Skin types",
+      "All skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "As needed"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Tanning an area shaved that morning",
+      "Skip it, and it will get colour next time."
+    ],
+    [
+      "Tanning skin that is still damp",
+      "Wait until it is completely dry to the touch."
+    ],
+    [
+      "A strong exfoliation \"so the colour lasts\"",
+      "A gentle exfoliation, and calm skin before the colour."
+    ],
+    [
+      "An exfoliant that leaves oil on the skin",
+      "An exfoliant that rinses off clean, with no film."
+    ],
+    [
+      "Cutting the protection because \"we have already exfoliated\"",
+      "All the protection in 23.2 and 23.3 still applies."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"What did you shave, and when? We will leave the area you shaved today for next time, otherwise you will get dark dots.\""
+    ],
+    [
+      "During",
+      "\"Now we wait for the skin to dry completely. This is the step that decides whether the colour comes out even.\""
+    ],
+    [
+      "After",
+      "\"Moisturiser every day, shaving only after the first shower, and sunscreen as usual.\""
+    ]
+  ]
+}

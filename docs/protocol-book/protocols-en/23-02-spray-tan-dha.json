@@ -1,0 +1,309 @@
+{
+  "id": "23-02-spray-tan-dha",
+  "chapter": 23,
+  "chapterTitle": "Self-tan and spray tan",
+  "number": "23.2",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Spray tan (DHA)",
+  "subtitle": "Spraying a sunless tanning product onto the body, in a ventilated room, with the eyes, lips and nose protected. A cosmetic colour that develops over several hours and does not protect from the sun.",
+  "tags": [
+    "Depth: the top layer only",
+    "20–30 minutes",
+    "All skin tones",
+    "As needed"
+  ],
+  "what": {
+    "text": "You spray a thin layer of a product containing [[DHA]] onto the skin. DHA reacts with proteins in the top layer and creates a brown shade whose [[colour development]] takes several hours. Many products also contain a [[bronzer]], so that you can see where you have already sprayed. The colour fades gradually as the skin renews.",
+    "why": "<b>Why the protection:</b> DHA is meant for the skin only, not for the eyes, eyelids, brows, lips or mucous membranes, and not for breathing in. When spraying it is hard to prevent all of these, so the room is ventilated, the eyes and nose are protected, and the face is sprayed carefully or done by hand. <b>Most important for the client:</b> the colour [[DHA]] gives is a cosmetic colour, not a real tan. It gives almost no sun protection, so she carries on with sunscreen as usual, even when she looks tanned."
+  },
+  "suits": [
+    "A client who wants a tanned look without the sun, for an event or for the summer",
+    "All skin tones, with a matched shade",
+    "Only after the preparation (23.1) and a patch test before the first tan"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no tanning in the salon, neither spray nor hand-applied. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Asthma, bronchitis or any difficulty breathing: do not spray. Offer a hand-applied tan (23.3)",
+      "A past reaction to self-tan (rash, itching, swelling): no tan without a patch test, and with a clear reaction no tan at all",
+      "A known allergy to fragrance, preservatives or any ingredient in the product: read the ingredient list beforehand, and if the ingredient is there, do not use this product",
+      "An open wound, a rash, active eczema or psoriasis, sunburn or a skin infection: the product stings and takes unevenly",
+      "Waxing or shaving on the area today: the skin is open, the product stings and the colour takes in dots",
+      "An acid peel, machine skin resurfacing (microdermabrasion) or another exfoliating treatment on the area in the last week: the skin is thin and the colour will take unevenly",
+      "Eye inflammation, contact lenses that cannot be taken out, or recent eye surgery: do not spray the face"
+    ],
+    "why": "<b>Why:</b> the spray droplets float in the air and get into the nose, mouth and eyes. In someone who has difficulty breathing this can set off an attack. On damaged skin the product stings and takes in patches. In pregnancy there is no spraying at all, because there is not enough information about breathing in the spray.",
+    "adapt": [
+      "Sensitive skin or eczema between flare-ups: a fragrance-free product, and a patch test is a must",
+      "A client who prefers not to have her face sprayed: apply a small amount to the face by hand, as in 23.3",
+      "A fully healed tattoo: spray as usual, and explain that it will look darker until the colour fades. A new tattoo that has not healed yet: do not spray the area until it heals, because it is open skin"
+    ]
+  },
+  "adjust": {
+    "intro": "For tanning the column depends on how sensitive the skin is, her history with tanning products and her natural tone on the [[Fitzpatrick scale]]. When in doubt, the stricter column.",
+    "who": {
+      "s": "Sensitive or allergic skin, eczema between flare-ups, very dry skin, very fair skin (Fitzpatrick I–II) where every streak shows, a first time.",
+      "m": "Normal skin that has already had self-tan with no reaction.",
+      "r": "A regular client, even skin that is not dry, several tans with no reaction at all."
+    },
+    "rows": [
+      [
+        "Patch test",
+        "Always, with every new product",
+        "For a first tan and a new product",
+        "For a new product"
+      ],
+      [
+        "Product shade",
+        "The lightest that suits her",
+        "One shade above her own",
+        "According to past experience"
+      ],
+      [
+        "Layers",
+        "One layer",
+        "One layer, and a second only on the areas that need it",
+        "As the manufacturer says"
+      ],
+      [
+        "Development time before showering",
+        "The shortest in the manufacturer's range",
+        "As the manufacturer says",
+        "As the manufacturer says"
+      ],
+      [
+        "[[barrier cream]]",
+        "Hands, nails, feet, elbows, knees and ankles",
+        "Hands, nails, feet and joints",
+        "Hands, nails and feet"
+      ],
+      [
+        "Face",
+        "By hand, a small amount",
+        "A short spray with protection",
+        "A short spray with protection"
+      ]
+    ],
+    "why": "<b>Why:</b> sensitive skin reacts to fragrance and preservatives, and the more product there is on the skin, the more exposure. On fair skin every streak stands out, so a light shade and one layer are more forgiving of mistakes."
+  },
+  "prep": {
+    "cards": [
+      [
+        "The room",
+        "Good ventilation or an extraction system for the mist, a door that closes for privacy, a covered floor, and a fan for drying."
+      ],
+      [
+        "The therapist",
+        "A mask suitable for spray as the manufacturer instructs, gloves, and dark clothes. You spray client after client, and your exposure adds up."
+      ]
+    ],
+    "why": "<b>Why ventilation:</b> the spray stays in the air even after you have finished. Without good extraction, you and the next client breathe it in."
+  },
+  "equipment": [
+    "A spray machine and a DHA tanning product with a full ingredient list",
+    "A spray tent or a protected wall, and extraction or good ventilation",
+    "A spray mask and gloves for the therapist",
+    "Disposable nose filters, eye pads, lip balm or petroleum jelly for the lips",
+    "Barrier cream for the hands, nails, feet and joints",
+    "A disposable hair cap, disposable underwear and foot stickers",
+    "A fan for drying"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "self-tan"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and consent",
+      "text": "The client fills in {{form:general}} and {{form:self-tan}}. Go through the \"when not to treat\" list together. Ask specifically about asthma and difficulty breathing, and check that the preparation (23.1) was done and that the patch test passed with no reaction. The client signs {{form:treatment-consent}}, including the sentence that a sunless tan does not protect from the sun.",
+      "why": "<b>Why every time:</b> pregnancy, a new reaction to a product or a breathing problem can appear between one tan and the next.",
+      "check": "The form is complete and signed, and nothing from the \"when not to treat\" list applies.",
+      "stop": "She is pregnant or breastfeeding, she has had a clear reaction to self-tan, or another item on the list applies."
+    },
+    {
+      "title": "Preparing the room and the therapist",
+      "text": "Switch on the extraction or open up for ventilation. Put on a mask suitable for spray and gloves. Check that the machine is clean and that the product is in the chosen shade.",
+      "why": "<b>Why before she comes in:</b> extraction switched on halfway through is not enough to clear what is already in the air.",
+      "check": "The extraction is running, your mask is on, and the shade is right.",
+      "stop": "The extraction is not working: no spraying today, or switch to a hand-applied tan (23.3)."
+    },
+    {
+      "title": "Preparing the client",
+      "text": "The client takes off her jewellery, gathers her hair into a cap and puts on disposable underwear. She puts in [[nose filters]]. Apply [[barrier cream]] according to the table, including on the nails and between the fingers.",
+      "why": "<b>Why barrier cream:</b> on dry, thick areas DHA takes too strongly and they come out orange. Dark palms are the first sign of a tan that looks unnatural.",
+      "check": "The hair is covered, the nose filters are in, and the barrier cream is on.",
+      "stop": "She does not agree to nose filters and she has a breathing sensitivity: do not spray the upper body, switch to hand application."
+    },
+    {
+      "title": "Spraying the body",
+      "text": "Spray in straight, even movements from side to side, with a slight overlap, area by area in the manufacturer's order. Distance and amount as the manufacturer instructs. Less on the joints, elbows and knees. The client turns as you direct and raises her arms. When you spray the shoulders, neck and chest, she closes her eyes.",
+      "why": "<b>Why straight movements with overlap:</b> spraying in circles or with pauses creates [[streaking]] and dark patches where you stopped.",
+      "check": "The bronzer shows even coverage, with no drips running.",
+      "stop": "Stinging, itching or redness anywhere: stop, rinse the area and do not carry on. Coughing, wheezing or difficulty breathing: stop spraying, take her into fresh air, and if it does not pass quickly, call 999."
+    },
+    {
+      "title": "The face: eyes, lips and nose protected",
+      "text": "Apply petroleum jelly to the lips and the sides of the nose. The client closes her eyes, eye pads go on, and she takes a deep breath before you start. She holds her breath during a short spray on the face, and breathes only after you have stopped. Do not spray the eyelids or the brows. In the stricter column, apply to the face by hand.",
+      "illustration": "face-protect.svg",
+      "why": "<b>Why:</b> DHA is not meant for the eyes, eyelids or lips, and inhaled droplets reach the lungs. Holding the breath briefly and pads on the eyes cut out most of the exposure.",
+      "check": "The eyes, lips and nose are protected, and the spray is short.",
+      "stop": "Product gets into the eye: rinse with clean running water. Stinging or redness that does not pass: refer her to her GP, or NHS 111 (NHS 24 in Scotland) if it is urgent."
+    },
+    {
+      "title": "Drying and checking",
+      "text": "Dry with the fan. Check for streaks, drips that have run, and the palms. Gently wipe the palms and nails with a dry wipe.",
+      "why": "<b>Why wait for it to dry:</b> clothes on wet skin leave a mark, and sweat or touch creates a patch.",
+      "check": "The skin feels dry, and the coverage is even.",
+      "stop": "A streak or a drip: correct it now as the manufacturer says, not after the colour has developed."
+    },
+    {
+      "title": "Dressing and instructions",
+      "text": "The client puts on loose, dark clothes and open shoes. She takes out the nose filters. She receives the aftercare instructions in writing, including the development time for this product.",
+      "why": "<b>Why in writing:</b> the common mistake is showering too early or exercising the same evening. A sheet she keeps prevents that.",
+      "check": "The client knows when she may shower, and that the tan does not protect from the sun."
+    },
+    {
+      "title": "Cleaning and records",
+      "text": "Clean the machine, the tent and the floor as the manufacturer says, and ventilate before the next client. Note: the product and shade, the number of layers, the barrier areas, and how the skin reacted.",
+      "why": "<b>Why ventilate between clients:</b> the previous client's spray is still in the air, and the next one will breathe it in.",
+      "check": "The room is clean and ventilated, and the record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "No water, sweat, exercise or touching until the end of the development time the manufacturer sets",
+      "First shower in lukewarm water, with no soap or sponge, and pat dry",
+      "Moisturiser every day, so that the colour fades evenly",
+      "Sunscreen as usual. This tan does not protect from the sun",
+      "Chlorinated pools, sauna and exfoliation shorten the life of the colour"
+    ],
+    "why": "<b>Why pat dry:</b> rubbing with a towel removes the top layer, and the colour with it, in streaks."
+  },
+  "doctor": "Refer her to her GP, or NHS 111 (NHS 24 in Scotland) if it is urgent, for an itchy rash, swelling or blisters that spread in the days after (suspected [[contact allergy]]), or a red or painful eye that does not settle after rinsing. Coughing, wheezing or difficulty breathing after spraying is an emergency: call 999.",
+  "series": {
+    "cards": [
+      [
+        "Top-up",
+        "When the colour starts to fade in patches, gentle exfoliation and a new tan. Every tan starts with the preparation (23.1)."
+      ],
+      [
+        "New product",
+        "Every new product or shade: a patch test two days before, as in 23.1."
+      ]
+    ],
+    "why": "<b>Records you must keep:</b> the product and shade code, the number of layers, the barrier areas and the skin's reaction."
+  },
+  "tip": "At the end of every tan, photograph the client's palms and ankles (with her consent). These are the places that show whether the barrier cream worked, and at the next tan you will know exactly where to add or take away.",
+  "glossary": [
+    [
+      "DHA",
+      "A simple sugar that reacts with proteins in the top layer of the skin and creates a brown shade. The colour fades as the cells renew. It does not protect from the sun."
+    ],
+    [
+      "colour development",
+      "The time during which DHA keeps reacting with the skin after application. The final shade shows only after several hours, depending on the manufacturer."
+    ],
+    [
+      "bronzer",
+      "A temporary cosmetic colour in the product that shows straight away where you have already applied or sprayed. It washes off in the first shower."
+    ],
+    [
+      "barrier cream",
+      "A thin layer of cream that stops the tanning product being absorbed too much on dry areas: palms, nails, feet, elbows and knees."
+    ],
+    [
+      "nose filters",
+      "Small disposable filters placed in the nostrils to reduce breathing in the spray droplets."
+    ],
+    [
+      "spray mist",
+      "Tiny droplets that float in the air. They can be breathed in, so you protect the nose and mouth and ventilate the room."
+    ],
+    [
+      "streaking",
+      "Dark or light marks in lines, when the product is not spread evenly or when water touches the skin during development."
+    ],
+    [
+      "contact allergy",
+      "An itchy rash that appears where a substance touched the skin, sometimes only a day or two later. In tanning products it is caused mainly by fragrance and preservatives."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ]
+  ],
+  "purpose": "To give an even tanned shade without the sun, with spraying that is safe for the breathing, the eyes and the skin, and to make sure the client knows it does not protect from the sun.",
+  "sources": [
+    "US Food and Drug Administration page on sunless tanning products: DHA for external use only, not on the area around the eyes, the lips or mucous membranes, and protection from inhaling the spray",
+    "Systematic review on DHA (PMC13675557): negligible and short-lived sun protection, and safety questions about inhalation and sun exposure",
+    "Study on allergens in self-tanning products (PMC10852387): fragrance, propylene glycol, preservatives and plant extracts",
+    "Collected background research on self-tan and spray tan: exfoliation and hair removal the day before, barrier cream, nose filters, ventilation and a mask for the therapist (professional practice)",
+    "Irish Health and Safety Authority leaflet on chemicals in beauty businesses: ventilation and local extraction",
+    "Trivedi et al. 2017, skin treatments in pregnancy and breastfeeding (PMC5418954)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "20–30 minutes"
+    ],
+    [
+      "Depth",
+      "The top layer only"
+    ],
+    [
+      "Skin types",
+      "All skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "As needed, when the colour fades"
+    ],
+    [
+      "Level",
+      "Beginner, after training on the machine"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Spraying without extraction because \"it is only a tan\"",
+      "Ventilation and extraction for every spray, and a mask for you too."
+    ],
+    [
+      "Spraying the eyelids and brows",
+      "Pads on the eyes, and skip the eyelids and brows."
+    ],
+    [
+      "Forgetting barrier cream on the nails",
+      "Nails and between the fingers, before spraying."
+    ],
+    [
+      "Saying \"now you are protected\"",
+      "A sunless tan does not protect. Sunscreen as usual."
+    ],
+    [
+      "Spraying a client with asthma",
+      "Offer a hand-applied tan."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I will tell you when to close your eyes and when to hold your breath. It is a few seconds each time.\""
+    ],
+    [
+      "During",
+      "\"Deep breath, and now hold it. Done, you can breathe.\""
+    ],
+    [
+      "After",
+      "\"The colour will keep getting darker for a few hours. No shower until the time on the sheet. And sunscreen as usual, this does not protect you from the sun.\""
+    ]
+  ]
+}

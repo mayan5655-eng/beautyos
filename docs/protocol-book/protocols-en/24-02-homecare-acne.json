@@ -1,0 +1,271 @@
+{
+  "id": "24-02-homecare-acne",
+  "chapter": 24,
+  "chapterTitle": "Home care plans",
+  "number": "24.2",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Home care plan for acne",
+  "subtitle": "A home routine for acne-prone skin: gentle cleansing, one cosmetic active ingredient, moisturiser and sun protection. No scrubs, no alcohol and no squeezing.",
+  "tags": [
+    "Depth: home routine",
+    "A 30-minute visit",
+    "Oily, acne-prone skin",
+    "Follow-up every 4–6 weeks"
+  ],
+  "what": {
+    "text": "A short, written routine for morning and evening. A gentle cleanser, one cosmetic [[active ingredient]] only (salicylic acid, azelaic acid or niacinamide at a cosmetic strength), a moisturiser that does not block pores, and sunscreen. It suits mild to moderate acne. Severe acne goes to a doctor.",
+    "why": "<b>Why it works:</b> acne forms in a follicle that becomes blocked and inflamed. Gentle cleansing removes oil without irritating. One active ingredient helps to clear blockages or calm inflammation. Moisturiser actually improves how well the skin tolerates the active ingredient. Harsh cleansing, alcohol and scrubs irritate, and the skin responds with more oil and more inflammation."
+  },
+  "suits": [
+    "Oily or combination skin with blackheads and spots",
+    "Mild to moderate acne, with no cysts and no scars",
+    "Teenagers, with an explanation for the parent too",
+    "A client on medical treatment for acne: only cleansing, moisturiser and sun protection, with no active ingredient of your own"
+  ],
+  "contra": {
+    "items": [
+      "Acne with [[cysts]], scars, or acne that does not improve after several months: refer her to her GP or a dermatologist",
+      "Sudden adult acne with irregular periods or excess hair growth: refer her to her GP",
+      "isotretinoin (e.g. Roaccutane) tablets or prescription acne treatment: do not add an active ingredient, only cleansing, moisturiser and sun protection",
+      "Allergy to salicylates or aspirin: no salicylic acid"
+    ],
+    "why": "<b>Why:</b> severe acne leaves scars, and early medical treatment prevents them. And for someone already on medical treatment, an extra active ingredient only irritates the skin.",
+    "adapt": [
+      "Pregnancy and breastfeeding: only after a conversation. No retinol and no acids, even in a wash-off product. Gentle cleansing, niacinamide at a cosmetic strength, moisturiser and sun protection",
+      "Darker skin: the stricter column, because every spot leaves a mark",
+      "Sensitive skin: niacinamide or azelaic acid, not salicylic acid"
+    ]
+  },
+  "adjust": {
+    "intro": "The active ingredient and how fast it is introduced depend on the skin. Set the column using the [[Fitzpatrick scale]] and {{form:skin-assessment}}. When in doubt, the stricter column. Everyone starts at the low end.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), sensitive skin, a tendency to marks after spots, pregnancy and breastfeeding.",
+      "m": "Fair to medium skin, oily, not sensitive.",
+      "r": "Thick, oily skin that has already used active ingredients without irritation."
+    },
+    "rows": [
+      [
+        "[[patch test]]",
+        "A few days on the arm, then a spot on the jawline",
+        "A few days on the arm",
+        "Behind the ear, at least 24 hours"
+      ],
+      [
+        "First active ingredient",
+        "Niacinamide. Azelaic acid only when she is not pregnant or breastfeeding",
+        "According to the type of acne",
+        "According to the type of acne"
+      ],
+      [
+        "How many times a week at first",
+        "A few evenings a week",
+        "Every other evening",
+        "Every other evening"
+      ],
+      [
+        "Increasing",
+        "Only after several quiet weeks",
+        "After two quiet weeks",
+        "After two quiet weeks"
+      ],
+      [
+        "Cleansing",
+        "Twice a day, a very gentle cleanser",
+        "Twice a day, and after exercise",
+        "Twice a day, and after exercise"
+      ],
+      [
+        "When to expect a change",
+        "Several weeks to months",
+        "Several weeks to months",
+        "Several weeks to months"
+      ]
+    ],
+    "why": "<b>Why:</b> an active ingredient that irritates darker skin leaves [[PIH]], and then the client is fighting marks as well. So in the stricter column you start with the gentle ingredient and a low frequency."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her to bring all her products and her list of medicines."
+      ],
+      [
+        "At the visit",
+        "Cleanse, look under the lamp, and mark the type of acne on {{form:skin-assessment}}: blackheads, spots, inflamed."
+      ]
+    ],
+    "why": "<b>Why:</b> the type of acne decides the ingredient. Blackheads and blockages respond to salicylic acid. Redness and inflammation respond better to azelaic acid or niacinamide."
+  },
+  "equipment": [
+    "A magnifying lamp",
+    "Photos in the same lighting, only with consent",
+    "A [[home routine]] card to print",
+    "Samples for a patch test"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "photo-consent",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, forms and assessment",
+      "text": "The client fills in {{form:general}} and signs {{form:treatment-consent}}. Fill in {{form:skin-assessment}} together. Ask about medical treatment, medicines, her periods, and what she puts on her skin.",
+      "why": "<b>Why:</b> acne with hormonal signs, or acne under medical treatment, changes the whole plan.",
+      "check": "Mild to moderate acne, with no cysts or scars.",
+      "stop": "Cysts, scars or hormonal signs: refer her to her GP, and in the meantime only cleansing, moisturiser and sun protection."
+    },
+    {
+      "title": "What comes out of the routine",
+      "text": "Take scrubs, toners with alcohol, brushes and drying products out of the routine.",
+      "why": "<b>Why:</b> skin that dries out responds with more oil and more irritation. Harsh cleansing does not clean better.",
+      "check": "A gentle cleanser, moisturiser and sun protection are left."
+    },
+    {
+      "title": "Choosing one active ingredient",
+      "text": "Choose one ingredient according to the type of acne and the table, at a cosmetic strength as the manufacturer says. A client on medical treatment does not get an active ingredient.",
+      "why": "<b>Why one:</b> two ingredients together double the irritation, and you cannot tell which one helped.",
+      "check": "There is one ingredient, or none."
+    },
+    {
+      "title": "Patch test",
+      "text": "The client starts the ingredient on a small area as in the table, before the face.",
+      "why": "<b>Why:</b> a reaction on the arm is a small inconvenience. A reaction over the whole face is a bad week.",
+      "check": "The client knows where, for how many days, and what to look for.",
+      "stop": "Redness, swelling or itching: choose another ingredient."
+    },
+    {
+      "title": "Writing the routine",
+      "text": "A card: morning: cleanse, moisturiser, sun protection. Evening: cleanse, active ingredient at the set frequency, moisturiser. And also: cleanse after exercise, hair away from the forehead, hands away from the face.",
+      "why": "<b>Why written:</b> a routine given out loud turns into a different routine after a week.",
+      "check": "The client repeats the routine in her own words."
+    },
+    {
+      "title": "Expectations and follow-up",
+      "text": "Explain that it takes weeks to months, and that the sun does not heal acne. Book a follow-up visit (24.1).",
+      "why": "<b>Why:</b> a client who expects a change in a week stops in the second week.",
+      "check": "There is a follow-up appointment."
+    }
+  ],
+  "after": {
+    "items": [
+      "A gentle cleanser with the fingertips, morning and evening, and after sweating",
+      "Active ingredient only on the evenings on the card",
+      "Moisturiser every day, even for oily skin",
+      "Sunscreen every morning. The sun seems to help, but after a few weeks it makes acne worse and darkens marks",
+      "Do not squeeze or pick spots",
+      "Change the pillowcase often, and clean the phone screen"
+    ],
+    "why": "<b>Why:</b> acne improves slowly, with persistence. One squeeze or one scrub can set the skin back several weeks."
+  },
+  "doctor": "Refer her to her GP or a dermatologist for: painful lumps ([[cysts]]), scars, or acne over a large area. Acne that does not improve after several months of a routine. Sudden adult acne with irregular periods or excess hair growth. Acne with a fever or joint pain.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "A follow-up visit after 4–6 weeks, then as in 24.1. In the salon, acne treatments as in chapter 4."
+      ],
+      [
+        "Records you must keep",
+        "The type of acne, photos in the same lighting only with a signed {{form:photo-consent}}, the active ingredient, the frequency and the skin's reaction."
+      ]
+    ],
+    "why": "<b>Why:</b> with acne, improvement is slow and the ups and downs are large. Without photos it is hard to see that there is a trend."
+  },
+  "tip": "UK note: UK cosmetics may contain no more than 2% salicylic acid (most products). If you recommend a salicylic acid product for home, choose one sold as a UK cosmetic within that limit.\n\nAsk how she cleanses, not only with what. Clients with acne scrub hard, because they feel dirty. Once they understand that this is what irritates, half the work is done.",
+  "glossary": [
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "PIH",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."
+    ],
+    [
+      "home routine",
+      "A short written list of what the client applies, when and in what order. Here: cleansing, one active ingredient at most, moisturiser and sun protection."
+    ],
+    [
+      "patch test",
+      "Applying a new product to a small area, such as the inner arm or behind the ear, for a few days before the face, to see whether the skin reacts."
+    ],
+    [
+      "active ingredient",
+      "An ingredient in a product that does a defined job in the skin, such as clearing blockages or calming inflammation. Here: salicylic acid, azelaic acid or niacinamide at a cosmetic strength."
+    ],
+    [
+      "cysts",
+      "Deep, painful lumps under the skin in severe acne. Do not squeeze them. They are for a dermatologist to treat."
+    ]
+  ],
+  "purpose": "To build a short home routine that calms mild to moderate acne without irritating the skin.",
+  "sources": [
+    "American Academy of Dermatology: gentle cleansing, no alcohol or scrubs, no squeezing, and a timescale of weeks to months",
+    "French Society of Dermatology and French sources: moisturiser improves tolerance, and the sun makes acne worse after a few weeks",
+    "DermNet: acne, grading and when to refer",
+    "Research review on pregnancy: salicylic acid over a large area is absorbed"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "A 30-minute visit"
+    ],
+    [
+      "Depth",
+      "Home routine"
+    ],
+    [
+      "Skin types",
+      "Oily and acne-prone"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, no retinol and no acids"
+    ],
+    [
+      "Frequency",
+      "Follow-up every 4–6 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Three active ingredients \"so it works fast\"",
+      "One ingredient, at a low frequency."
+    ],
+    [
+      "Leaving out moisturiser for oily skin",
+      "Moisturiser improves tolerance of the active ingredient."
+    ],
+    [
+      "Adding an active ingredient for a client on medical treatment",
+      "Only cleansing, moisturiser and sun protection."
+    ],
+    [
+      "Waiting with cysts",
+      "Refer her to her GP or a dermatologist."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Harsh cleansing does not clean better. It only irritates, and the skin answers with more oil.\""
+    ],
+    [
+      "During",
+      "\"We will start with one ingredient, a few evenings a week. On your arm first.\""
+    ],
+    [
+      "After",
+      "\"This takes weeks. Let us take a photo today and compare in a month.\""
+    ]
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "id": "24-05-homecare-aging-retinol",
+  "chapter": 24,
+  "chapterTitle": "Home care plans",
+  "number": "24.5",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Home care plan for ageing skin and starting retinol",
+  "subtitle": "A home routine for ageing skin: cosmetic retinol introduced slowly, an antioxidant in the morning and sunscreen every day. No prescription products and no promises of lifting.",
+  "tags": [
+    "Depth: home routine",
+    "A 30-minute visit",
+    "Mature skin, all tones",
+    "Follow-up every 4–6 weeks"
+  ],
+  "what": {
+    "text": "A routine in three parts. In the morning: cleanse, [[antioxidants]] such as vitamin C, moisturiser and sunscreen. In the evening: cleanse, [[retinol]] at a low cosmetic strength, at a frequency that rises slowly, and moisturiser. The start of retinol is planned at the preparation visit (2.8). Here you build the full routine around it.",
+    "why": "<b>Why it works:</b> retinol is a cosmetic form of vitamin A. Over time it improves texture and fine lines. Antioxidants help the skin against sun damage, and sunscreen prevents most new damage. Creams give a gentle improvement. They do not lift loose skin, and that is what you tell the client."
+  },
+  "suits": [
+    "Skin with fine lines, uneven texture and sun damage",
+    "Skin in the menopause, adjusted for dryness",
+    "A client who has had a retinol preparation visit (2.8)",
+    "Darker skin, in the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: not in this plan. Postpone until after breastfeeding, and in the meantime offer a routine of cleansing, moisturiser and sun protection, and a gentle classic facial (3.1)",
+      "Trying for a baby: do not start retinol",
+      "Prescription retinoids or isotretinoin (e.g. Roaccutane): do not add cosmetic retinol",
+      "Active eczema, rosacea in a flare-up or broken skin: calm it first",
+      "Sunburn, or a holiday in strong sun in the coming weeks: postpone the start"
+    ],
+    "why": "<b>Why:</b> vitamin A ingredients are not suitable in pregnancy and breastfeeding. Someone on a prescription retinoid will get too much. And on irritated skin, retinol adds irritation.",
+    "adapt": [
+      "Very dry skin or skin in the menopause: retinol over a moisturiser, and a cream rich in barrier lipids",
+      "Sensitive skin or calm rosacea: the stricter column, and a very small amount",
+      "A client having peels or device treatments in the salon: she stops retinol before each treatment as set in 2.8"
+    ]
+  },
+  "adjust": {
+    "intro": "How fast retinol is introduced depends on the skin. Set the column using the [[Fitzpatrick scale]] and {{form:skin-assessment}}. When in doubt, the stricter column. Everyone starts at the low strength.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), sensitive or thin skin, calm rosacea, very dry skin.",
+      "m": "Fair to medium skin, normal to combination, not sensitive.",
+      "r": "Thick, oily skin that has already used active ingredients without irritation."
+    },
+    "rows": [
+      [
+        "Retinol strength",
+        "Very low cosmetic, as the manufacturer says",
+        "Low cosmetic, as the manufacturer says",
+        "Low cosmetic, as the manufacturer says"
+      ],
+      [
+        "Frequency at first",
+        "A few evenings a week, over a moisturiser",
+        "A few evenings a week",
+        "A few evenings a week"
+      ],
+      [
+        "Increasing the frequency",
+        "Only after several completely quiet weeks",
+        "After two quiet weeks",
+        "After two quiet weeks"
+      ],
+      [
+        "Increasing the strength",
+        "Only after the full frequency has been quiet for several months",
+        "After the full frequency has been quiet",
+        "After the full frequency has been quiet"
+      ],
+      [
+        "Morning antioxidant",
+        "Low strength, after a test",
+        "As the manufacturer says",
+        "As the manufacturer says"
+      ],
+      [
+        "Break before a salon peel",
+        "Two weeks",
+        "5–7 days",
+        "5–7 days"
+      ]
+    ],
+    "why": "<b>Why:</b> irritation from retinol on darker skin can leave [[PIH]], and on sensitive skin it can turn into inflammation. A low strength and a slow increase prevent this, and the client does not give up halfway."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before",
+        "The client has had a preparation visit (2.8): a barrier check and a patch test."
+      ],
+      [
+        "At the visit",
+        "Ask her to bring all her products, including acids and home peels."
+      ]
+    ],
+    "why": "<b>Why:</b> retinol with an acid on the same evening doubles the irritation. Only when you see all the products can you build a routine with no clashes."
+  },
+  "equipment": [
+    "A magnifying lamp",
+    "A camera and fixed lighting",
+    "A home routine card with an evening chart",
+    "Samples for a patch test"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "photo-consent"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, forms and assessment",
+      "text": "The client fills in {{form:general}} and signs {{form:treatment-consent}}. Fill in {{form:skin-assessment}} together. Ask about pregnancy, breastfeeding, trying for a baby and skin medicines.",
+      "why": "<b>Why trying for a baby:</b> retinoids are not suitable in pregnancy. A client trying to get pregnant comes under the same rule.",
+      "check": "Nothing from \"when not to treat\" applies.",
+      "stop": "Pregnancy, breastfeeding, trying for a baby or a prescription retinoid: do not start retinol."
+    },
+    {
+      "title": "Morning routine",
+      "text": "Gentle cleanse, antioxidant, moisturiser, and a broad-spectrum sunscreen, SPF 30 or higher.",
+      "why": "<b>Why an antioxidant in the morning:</b> the antioxidant helps the skin against the day's sun damage, under the sunscreen.",
+      "check": "The morning routine is written down."
+    },
+    {
+      "title": "Evening routine",
+      "text": "Cleanse, then retinol on dry skin on the evenings in the chart, and moisturiser. In the stricter column, retinol over a moisturiser. Do not apply it in the corners of the nose, the corners of the mouth or near the eyes.",
+      "why": "<b>Why on dry skin:</b> on damp skin retinol penetrates faster and irritates more.",
+      "check": "The client knows which evenings, how much and where not."
+    },
+    {
+      "title": "What comes out of the routine",
+      "text": "Take acids, home peels and scrubs out of the retinol evenings.",
+      "why": "<b>Why:</b> retinol on its own is enough work for the skin at the start.",
+      "check": "There is no other active ingredient on those evenings."
+    },
+    {
+      "title": "Expectations",
+      "text": "Explain: mild dryness and gentle flaking in the first weeks are expected. A change in texture takes months. A cream does not lift loose skin.",
+      "why": "<b>Why:</b> a client who knows what to expect does not panic at flaking, and is not disappointed by a cream.",
+      "check": "The client understands what is expected and what is not."
+    },
+    {
+      "title": "Photos, coordination and follow-up",
+      "text": "Take photos in the same lighting, only with a signed {{form:photo-consent}}. Note in her file that she is on a retinol routine, and when to stop before salon treatments. Book a follow-up (24.1).",
+      "why": "<b>Why in the file:</b> retinol thins the top layer. A peel or waxing without knowing can lift too much.",
+      "check": "There is a photo, a note in the file and an appointment."
+    }
+  ],
+  "after": {
+    "items": [
+      "Retinol only in the evening, according to the chart, on dry skin",
+      "If there is stinging or redness: skip a few evenings, and go back slowly",
+      "Sunscreen every morning",
+      "No acids or peels on the same evenings",
+      "Tell the therapist straight away about a pregnancy or trying for a baby"
+    ],
+    "why": "<b>Why:</b> most clients stop retinol because of irritation that slowing down would have prevented. Slow persistence gives more than a fast start."
+  },
+  "doctor": "Refer her to her GP for: a rash, swelling or stinging that does not go after stopping the retinol, a mark or mole that has changed, or a rough, scaly patch. A client who wants a lifting or filling result: that is medical territory.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Follow-up after 4–6 weeks, then as in 24.1."
+      ],
+      [
+        "Records you must keep",
+        "The retinol strength and frequency, the date of every increase, the skin's reaction, and photos in the same lighting only with written consent."
+      ]
+    ],
+    "why": "<b>Why:</b> when the skin reacts, the records show when the frequency went up, and it is easy to go one step back."
+  },
+  "tip": "UK note: Great Britain sets no limit on retinol in cosmetics; the EU and Northern Ireland limit face products to 0.3% retinol equivalent, and many UK products follow it. Tretinoin is prescription-only.\n\nGive her a real evening chart, with the days marked. Clients who remember \"twice a week\" actually apply it four times. A chart on the mirror works better than memory.",
+  "glossary": [
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "PIH",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."
+    ],
+    [
+      "retinol",
+      "A cosmetic form of vitamin A that slowly improves texture and fine lines. Start at a low strength. Not in pregnancy or breastfeeding. Different from retinoic acid (tretinoin), which is a prescription medicine."
+    ],
+    [
+      "antioxidants",
+      "Ingredients such as vitamin C that help the skin cope with damage from sun and air pollution. They work in a daily routine, together with sunscreen."
+    ]
+  ],
+  "purpose": "To build a home routine for ageing skin around cosmetic retinol introduced slowly, an antioxidant and daily protection.",
+  "sources": [
+    "Review of sources on peels and retinol: cosmetic retinol, avoiding it in pregnancy and breastfeeding, stopping before a peel",
+    "American Academy of Dermatology: creams give a gentle improvement and do not lift loose skin",
+    "Research review on skin ageing and the menopause: dryness, slow healing, sun protection",
+    "Recurring patterns in the protocols of professional skincare companies: retinol in the evening, stopping before treatments (background research, no wording copied)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "A 30-minute visit"
+    ],
+    [
+      "Depth",
+      "Home routine"
+    ],
+    [
+      "Skin types",
+      "Mature, all tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No. Postpone, and offer a classic facial"
+    ],
+    [
+      "Frequency",
+      "Follow-up every 4–6 weeks"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Retinol every evening from the first week",
+      "A few evenings a week, and increase slowly."
+    ],
+    [
+      "Retinol and an acid on the same evening",
+      "Separate evenings, or retinol on its own."
+    ],
+    [
+      "Promising lifting",
+      "A cream can improve texture and fine lines. It does not lift."
+    ],
+    [
+      "Forgetting to note it in the file",
+      "Retinol is flagged in the file before every peel or wax."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"We will start slowly, a few evenings a week. Better slow and not stopping than fast and ending up irritated.\""
+    ],
+    [
+      "During",
+      "\"A bit of dryness and flaking in the first weeks is expected. Stinging is not. If it stings, skip a few evenings.\""
+    ],
+    [
+      "After",
+      "\"A cream does not lift skin. Over time it can improve texture and fine lines, as long as you wear sunscreen every morning.\""
+    ]
+  ]
+}
