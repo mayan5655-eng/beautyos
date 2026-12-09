@@ -1,0 +1,280 @@
+{
+  "id": "17-16-eye-emergency-lash-brow",
+  "chapter": 17,
+  "chapterTitle": "Lashes",
+  "number": "17.16",
+  "facePlate": false,
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Eye emergency in a lash or brow treatment",
+  "subtitle": "When tint, lifting lotion, adhesive or remover gets into the eye: rinse at once and generously, take out lenses while rinsing, stop the treatment and get her medical care straight away.",
+  "tags": [
+    "Depth: first aid",
+    "At once",
+    "Everyone",
+    "Every incident"
+  ],
+  "what": {
+    "text": "Any product that gets into the eye during a lash or brow treatment is an emergency. The steps are always the same: stop, rinse at once and generously with lukewarm water or [[sterile eyewash solution]], take out [[contact lenses]] while rinsing if it is easy, do not rub, and send her to A&E straight after rinsing, or call 999 if it is severe. Do not put in drops and do not try to remove product with tools.",
+    "why": "<b>Why it works:</b> tints, lifting lotions, adhesive and remover are chemicals. In the eye they cause [[chemical eye irritation]], and in severe cases damage to sight. Rinsing reduces the amount of product and the time it is in contact with the eye, and every second counts. What happens after that, only a doctor can assess."
+  },
+  "suits": [
+    "Every lash or brow treatment: tint, henna, lamination, lift, extensions, removal",
+    "A client who calls after the treatment with pain, redness or blurred vision in the eye",
+    "Everyone who works in the salon: a procedure everyone knows and practises"
+  ],
+  "contra": {
+    "items": [
+      "Do not rub the eye, and do not let the client rub it",
+      "Do not put in drops, ointments or home remedies",
+      "Do not try to remove adhesive or product from the eye with tweezers, a stick or a finger",
+      "Do not carry on with the treatment that day"
+    ],
+    "why": "<b>Why:</b> rubbing spreads the product and scratches the surface of the eye. Drops and ointments can react with the product and hide what the doctor needs to see. Tools near an injured eye add injury.",
+    "adapt": [
+      "Lash adhesive that has set on the lashes and the eyelid is stuck: do not force it apart. Rinse and get her to A&E",
+      "A client with extensions and eye symptoms: remove the extensions only if it is safe and quick; otherwise send her as she is",
+      "A frightened client: speak slowly, support her head, and explain every step",
+      "Pregnancy and breastfeeding: the first aid is exactly the same, and she is seen the same day, following the table"
+    ]
+  },
+  "adjust": {
+    "intro": "Here the table is not by skin type but by how serious the situation is. The [[Fitzpatrick scale]] changes nothing here. The only decision is where to send her.",
+    "who": {
+      "s": "Severe eye pain, a sudden change in vision, she cannot open the eye, or a strong product such as lifting lotion in quantity: A&E straight away, or call 999.",
+      "m": "Burning, redness and watering that do not pass after rinsing: A&E straight after rinsing.",
+      "r": "A mild sting that went away completely with rinsing, no redness: follow-up, and NHS 111 (NHS 24 in Scotland) the same day if a red, sore eye comes back."
+    },
+    "rows": [
+      [
+        "Rinsing",
+        "At once and generously, and on the way too",
+        "At once and generously",
+        "At once and generously"
+      ],
+      [
+        "Contact lenses",
+        "Take them out while rinsing, if it is easy",
+        "While rinsing",
+        "While rinsing"
+      ],
+      [
+        "Where to send her",
+        "Call 999, or A&E straight away",
+        "A&E straight after rinsing",
+        "A follow-up call, and NHS 111 (NHS 24 in Scotland) the same day if there is a symptom"
+      ],
+      [
+        "What to take to the doctor",
+        "Product name, the packaging or the safety data sheet",
+        "Product name and the packaging",
+        "Product name"
+      ],
+      [
+        "Continuing the treatment",
+        "No",
+        "No",
+        "Not that day"
+      ],
+      [
+        "Records",
+        "Complete, with times",
+        "Complete",
+        "Complete"
+      ]
+    ],
+    "why": "<b>Why:</b> a sting that has passed can come back hours later. So even in the mild case you follow up, and even in the mild case you do not carry on with the treatment."
+  },
+  "prep": {
+    "cards": [
+      [
+        "In every lash and brow treatment",
+        "A sealed, in-date bottle of sterile eyewash solution on the trolley, a sink with lukewarm water within reach, and a phone to hand."
+      ],
+      [
+        "In the salon",
+        "The safety data sheets for all lash and brow products in one folder, and every member of staff knows the procedure."
+      ]
+    ],
+    "why": "<b>Why safety data sheets in a folder:</b> the doctor will want to know what the product is. There is no time to search for it in an emergency."
+  },
+  "equipment": [
+    "[[sterile eyewash solution]], sealed and in date",
+    "Lukewarm water and a clean container, or a sink nearby",
+    "Clean towels",
+    "Disposable gloves",
+    "A folder of product safety data sheets",
+    "An incident record sheet",
+    "A phone to hand"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "brows-lashes"
+  ],
+  "steps": [
+    {
+      "title": "Stop",
+      "text": "The moment the client says something has got into her eye, it stings, or the eye has opened and is watering: stop everything.",
+      "why": "<b>Why at once:</b> every second of contact increases the damage.",
+      "check": "The treatment has stopped.",
+      "stop": "Severe pain, she cannot open the eye, or blurred vision: someone else calls 999 while you rinse. If you are alone, call on speakerphone and keep rinsing."
+    },
+    {
+      "title": "Rinse at once",
+      "text": "Tilt her head towards the injured eye, so the water runs from the inner corner outwards and not into the other eye. Rinse generously, with a gentle stream of eyewash solution or lukewarm water, without stopping. Rinse for at least the time given on the product's [[safety data sheet]], and keep rinsing until help arrives. The client opens and moves the eye as she rinses, as far as she can.",
+      "why": "<b>Why tilt towards the injured side:</b> this way the product is not washed into the healthy eye.",
+      "check": "Rinsed without stopping, for at least the time on the safety data sheet, and still rinsing until help arrives."
+    },
+    {
+      "title": "Lenses, and rinsing continues",
+      "text": "If she wears [[contact lenses]] and they are easy to take out, the client takes them out, or you do it with clean gloves, and you keep rinsing. Product left on the lashes and skin: wipe it off outwards with a damp pad only between rinses, without stopping the rinsing.",
+      "why": "<b>Why rinse first:</b> every second of contact increases the damage. A lens left in traps product under it, so take it out as soon as you can, while rinsing.",
+      "check": "The lenses are out, there is no product around the eye, and the rinsing has not stopped.",
+      "stop": "Still pain, blurred vision or sensitivity to light after rinsing: A&E straight away, or call 999."
+    },
+    {
+      "title": "Send her for care",
+      "text": "Following the table. Give the client the product name, the packaging or the safety data sheet, and ask her not to drive herself.",
+      "why": "<b>Why not drive:</b> an injured eye and blurred vision are a danger on the road.",
+      "check": "The client is on her way to medical care, with the product name."
+    },
+    {
+      "title": "Record it",
+      "text": "Write down: the time, the product and batch, what happened, how long you rinsed and with what, what the client said, and where she was sent.",
+      "why": "<b>Why the times:</b> the doctor will ask how long passed between contact and rinsing, and the record also protects you.",
+      "check": "The sheet is complete."
+    },
+    {
+      "title": "Follow-up and learning",
+      "text": "Call her a few hours later and the next day. Then work out what caused the incident: a shield that moved, a brush that was too wet, talking during the treatment, and change the procedure.",
+      "why": "<b>Why learn from every incident:</b> most mishaps happen again for the same reason. A small change to the procedure prevents the next one.",
+      "check": "The follow-up is done and the procedure is updated."
+    }
+  ],
+  "after": {
+    "items": [
+      "Do not rub the eye",
+      "No drops or ointments that a doctor has not given",
+      "No contact lenses until the doctor says so",
+      "Pain that gets worse, blurred vision or sensitivity to light: A&E straight away, or call 999. A red, sore eye that is not getting worse: NHS 111 (NHS 24 in Scotland) the same day"
+    ],
+    "why": "<b>Why no lenses:</b> a lens on an irritated eye traps product and bacteria, and slows healing."
+  },
+  "doctor": "Product in the eye that leaves redness, pain, watering, sensitivity to light, blurred vision or a feeling of something in the eye after rinsing: A&E straight after rinsing. Severe eye pain, a sudden change in vision, or she cannot open the eye: A&E straight away, or call 999. An allergic reaction with difficulty breathing, or swelling of the face, lips or throat (a severe allergic reaction): call 999 immediately. A red, sore eye in the following days that is not an emergency: NHS 111 (NHS 24 in Scotland) the same day.",
+  "series": {
+    "cards": [
+      [
+        "After an incident",
+        "No further treatment in the eye area until the eye is completely healthy, and if the product caused a reaction, never use it on her again."
+      ],
+      [
+        "Records you must keep",
+        "Times, product, what happened, rinsing, where she was sent, follow-up, and what changed in the procedure."
+      ]
+    ],
+    "why": "<b>Why record the change to the procedure:</b> it shows that you learnt from the incident, and reminds everyone who works with you."
+  },
+  "tip": "Put the six steps up on the wall next to the lash station, in print large enough to read from there. And practise with your staff every few months, including tilting the head and rinsing.",
+  "glossary": [
+    [
+      "safety data sheet (SDS)",
+      "An information sheet the manufacturer provides for every hazardous product: what it contains, how to store it, what to do after a spill or contact with the skin or eyes, and what protection is needed."
+    ],
+    [
+      "sterile eyewash solution",
+      "Sterile saline for rinsing the eyes. A sealed, in-date bottle is always on the trolley for every lash or brow treatment."
+    ],
+    [
+      "contact lenses",
+      "Lenses worn on the surface of the eye. Take them out before any chemical treatment or adhesive work near the eye, because product or vapour trapped underneath irritates the eye."
+    ],
+    [
+      "chemical eye irritation",
+      "Irritation and inflammation of the surface of the eye when adhesive, remover or another product gets into it. The signs: redness, pain, watering, sensitivity to light, blurred vision. This is for a doctor."
+    ],
+    [
+      "cyanoacrylate adhesive",
+      "The adhesive used for lash extensions. It cures with the moisture in the air and gives off vapour. The main suspect in allergy is the formaldehyde it releases."
+    ],
+    [
+      "adhesive remover",
+      "A cream or gel product that dissolves extension adhesive. It stays where it is applied, so it is safer near the eye than a liquid remover."
+    ],
+    [
+      "severe allergic reaction",
+      "A fast, serious reaction: shortness of breath, swelling of the lips, tongue or throat, dizziness. This is an emergency: call 999 immediately."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest and burns quickly, type VI the darkest. The darker the skin, the more easily irritation leaves a mark."
+    ]
+  ],
+  "purpose": "To act correctly and quickly when product gets into the eye: rinse, stop, send her for care and keep a record.",
+  "sources": [
+    "Lash product manufacturers' safety data sheets: first aid for eye contact",
+    "California cosmetology board guidance on lash lifting and lamination: patch test, contact lenses, eyewash, products for eye use only (eyewash within reach)",
+    "US Food and Drug Administration, safety page on eye-area cosmetics: lash and brow tints and eye injuries, extensions and adhesives",
+    "Amano and colleagues, 2012: 107 cases of eye complications from lash extensions (adhesive, remover, pads, removal under pressure)",
+    "Review on lash extensions: seeing a doctor quickly with eye symptoms"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "At once"
+    ],
+    [
+      "Depth",
+      "First aid"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "The same first aid"
+    ],
+    [
+      "Frequency",
+      "Every incident"
+    ],
+    [
+      "Level",
+      "Required for every therapist"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Rinsing for a few seconds and carrying on",
+      "At least the time on the safety data sheet, keep rinsing until help arrives, and the treatment stops."
+    ],
+    [
+      "Putting in \"soothing\" drops",
+      "Only rinsing, and a doctor."
+    ],
+    [
+      "Forgetting the lenses",
+      "Rinse at once, and take the lenses out while rinsing."
+    ],
+    [
+      "Letting her drive herself",
+      "Someone else drives her."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"If anything gets into your eye, tell me straight away. I have eyewash here, and I know what to do.\""
+    ],
+    [
+      "During",
+      "\"Tilt your head towards me, and open your eye as much as you can. I am rinsing it, you are not on your own.\""
+    ],
+    [
+      "After",
+      "\"This is the product name, show it to the doctor. Do not rub your eye and do not put your lenses in. I will call you this evening.\""
+    ]
+  ]
+}

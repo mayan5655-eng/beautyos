@@ -1,0 +1,334 @@
+{
+  "id": "18-03-combined-dry-efile-manicure",
+  "chapter": 18,
+  "chapterTitle": "Manicure",
+  "number": "18.3",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Combined manicure: dry prep and e-file finish",
+  "subtitle": "A very clean look around the nail, which clients know as a \"Russian manicure\", but in the safe version: the e-file touches only dead skin on the nail plate, and the live fold stays whole.",
+  "tags": [
+    "Depth: dead skin on the nail plate only",
+    "50 minutes",
+    "All skin types",
+    "Every 3–4 weeks"
+  ],
+  "what": {
+    "text": "Prepare the nail as in a dry manicure (18.2), then use an e-file with a fine [[e-file bit]] to clean only the remains of the [[cuticle]] left on the plate and the lines at the sides. Do not sand or cut the live [[nail fold]].",
+    "why": "<b>Why it works:</b> the bit removes thin dead skin that is hard to lift with a pusher, so the line next to the skin looks sharp and clean. The live skin stays a whole seal, and that is what prevents infection."
+  },
+  "suits": [
+    "A client who wants a very clean line next to the skin before gel",
+    "Healthy natural nails",
+    "Skin with a lot of dead skin stuck to the plate",
+    "A beauty therapist who already works confidently with an e-file (protocol 18.4)"
+  ],
+  "contra": {
+    "items": [
+      "Inflammation of the nail fold (red, hot, swollen, painful, perhaps pus): do not treat the finger, and refer her to her GP the same day (see 18.21)",
+      "A cut, open wound or bleeding crack on the fingers: do not work on the area until it has closed",
+      "A thick, yellow or grey, crumbling nail: no coating, separate tools, and refer her (see 18.19)",
+      "A wart on the finger or next to the nail: work around it and refer her (see 18.24)",
+      "Small, painful blisters on the fingertip: do not touch, and refer her to her GP",
+      "A new dark band in the nail, or a mark on the skin of the hand that has changed in shape, colour or size: do not treat over it, and refer her to her GP",
+      "A thin, soft nail, or one after years of gel: no e-file on the plate (see 19.17)"
+    ],
+    "why": "<b>Why:</b> the cuticle and the nail fold are the seal that stops water and bacteria reaching the root of the nail. When the seal is injured or infected, manicure tools carry bacteria, fungi and warts from finger to finger and from client to client. A spinning bit heats and sands within seconds, so it magnifies every mistake.",
+    "adapt": [
+      "Diabetes, weak sensation in the fingers or poor circulation: no nippers, no e-file next to the skin and no hot water, work in the stricter column",
+      "Blood-thinning medicines: the skin bleeds easily. No cutting, no nippers and no e-file next to the skin",
+      "Darker skin (Fitzpatrick IV–VI): any scratch next to the nail can leave a dark mark. Work in the stricter column",
+      "Pregnancy and breastfeeding: do not use a nail e-file. Offer a dry manicure (18.2) instead. Good ventilation, and polish and remover without a strong smell if she has nausea"
+    ]
+  },
+  "adjust": {
+    "intro": "A manicure looks simple, but the nail fold is easily injured. Before anything else, decide which group the client belongs to by the [[Fitzpatrick scale]], the form and what you see when you check her hands. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Thin skin or skin that injures easily (older age, blood-thinning medicines), diabetes or weak sensation in the fingers, eczema or psoriasis on the hands, darker skin (Fitzpatrick IV–VI).",
+      "m": "Healthy hands, fair to medium skin (Fitzpatrick II–III), no known sensitivity.",
+      "r": "Thick, dry skin around the nail and strong nails, in a regular client who has had manicures with no reaction."
+    },
+    "rows": [
+      [
+        "Work on the cuticle",
+        "A soft push with an orange stick only",
+        "A push with a rounded cuticle pusher, and lifting dead skin off the plate",
+        "A push and thorough lifting of dead skin off the plate"
+      ],
+      [
+        "E-file",
+        "No e-file next to the skin, only on the free edge",
+        "A fine bit on dead skin on the plate",
+        "A fine bit on dead skin on the plate and at the sides"
+      ],
+      [
+        "Speed and pressure",
+        "Not relevant",
+        "Following the manufacturer and your training, start low",
+        "Following the manufacturer and your training"
+      ],
+      [
+        "Nippers",
+        "None",
+        "Only dead skin that is already detached and hanging",
+        "Only detached dead skin, at the sides too"
+      ],
+      [
+        "Filing",
+        "A fine file, a little, in one direction",
+        "A fine file in one direction",
+        "A medium file to shorten, a fine one to finish"
+      ],
+      [
+        "Buffer",
+        "None, or one light pass",
+        "One or two passes",
+        "Up to two passes, only on prominent ridges"
+      ],
+      [
+        "Gap between treatments",
+        "4 weeks",
+        "3–4 weeks",
+        "3–4 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> thin skin and blood-thinning medicines bleed from any scratch. With diabetes a wound heals slowly and infects easily, and sometimes the client does not feel it. With eczema and psoriasis a small injury sets off a new flare in that spot. On darker skin a scratch next to the nail can leave a dark mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Explain that the clean line is achieved without cutting live skin. A client who asks you to \"take all the skin off\" hears why not."
+      ],
+      [
+        "Before you start",
+        "Check the e-file: a clean, disinfected bit, a working collet, and dust extraction or ventilation running."
+      ]
+    ],
+    "why": "<b>Why:</b> a case report describes infection of the fold and loss of the nail after an e-file manicure that removed all the skin. The client's expectations need to be clear before you start."
+  },
+  "equipment": [
+    "An e-file with dust extraction, or good ventilation",
+    "Bits for dead skin on the plate, clean and disinfected following 19.23",
+    "Safety glasses and a dust mask for the therapist",
+    "All the dry manicure equipment (18.2)",
+    "Cuticle softener and oil",
+    "Disposable gloves and sterile gauze"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask her to rest her hands on the towel, backs of the hands up, and check every finger in good light: the nail folds, the colour of the plate, thickness, lifting, wounds and warts.",
+      "why": "<b>Why:</b> the nail form asks about gel allergy, fungus, diabetes and wet work. Every answer changes the treatment, and a close check picks up what the client has not noticed.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "You see a red, swollen fold, a thick crumbling nail, a wart or a wound: stop and move to the right protocol in this chapter."
+    },
+    {
+      "title": "Preparing the station and hygiene",
+      "text": "Disinfect the work surface and lay out a clean towel and disposable paper. Wash your hands, and the client washes her hands at the basin. Metal tools come out of a closed container after [[high-level disinfection]]. Open a sterile pouch in front of the client and show her the date. A new file, buffer and orange stick.",
+      "why": "<b>Why:</b> under the hygiene specification this book follows (1.16), files, buffers and orange sticks are single-use, and nippers and scissors go through high-level disinfection between clients. That way fungi, warts and blood-borne viruses do not pass from client to client. The full detail is in 1.16.",
+      "check": "The surface is clean, the tools are ready within reach, and the single-use items are new.",
+      "stop": "A sterile pouch that is open, torn or undated, or whose indicator has not changed colour: do not use it."
+    },
+    {
+      "title": "Removing old polish",
+      "text": "Lay a pad soaked in remover on the nail, press for a few seconds and slide from the base to the tip in one movement. In the corners and along the sides, go over with an orange stick wrapped in cotton wool.",
+      "why": "<b>Why press and not rub:</b> pressing gives the remover time to dissolve the polish. Rubbing smears the colour onto the skin and dries out the fold.",
+      "check": "The plate is completely clean, at the sides and the tip too. Now you can see the real nail.",
+      "stop": "Under the polish there is green or yellow colour, or a lifted nail: stop and move to protocol 18.18, 18.19 or 18.20."
+    },
+    {
+      "title": "Shortening and shaping",
+      "text": "If the nail needs a lot taken off, cut first with nail clippers in a straight line. Hold the client's finger between your thumb and index finger, and hold the file at a slight angle under the [[free edge]]. File from the side towards the centre, in one direction, not back and forth.",
+      "why": "<b>Why in one direction:</b> filing back and forth separates the layers of the nail at the tip, and after a few days the tip peels.",
+      "check": "The shape is the same on all ten nails, and the edge is smooth when you run a finger over it.",
+      "stop": "The client feels heat or pain at the fingertip: stop filing that nail."
+    },
+    {
+      "title": "Dry prep",
+      "text": "Cuticle softener on 2–3 nails, a push with the pusher almost flat, and lifting dead skin off the plate, as in 18.2.",
+      "why": "<b>Why by hand first:</b> most of the dead skin comes off with the pusher. Only a fine finish is left for the e-file, so it spends less time next to the skin.",
+      "check": "Most of the dead skin is off, and only thin remains are left near the base and at the sides."
+    },
+    {
+      "title": "Hold and support",
+      "text": "The client's finger rests on a steady surface. Hold her finger between your thumb and index finger and stretch the fold back a little. The e-file is in your other hand, and your little finger rests on the client's hand.",
+      "why": "<b>Why support:</b> a hand that is resting does not jump. Most e-file injuries happen when the client moves or when the therapist's hand hovers in the air.",
+      "check": "Your hand is steady, and the fold is stretched a little away from the plate."
+    },
+    {
+      "title": "E-file finish",
+      "text": "Run the e-file following the manufacturer and your training, and start at a low speed. Lay the bit almost flat on the plate, right up to the skin line but not on it, and keep it moving all the time in short movements from side to side. Very light pressure.",
+      "why": "<b>Why always moving:</b> a bit that stays in one place heats and wears down one spot on the plate or the skin within seconds.",
+      "check": "The remains of dead skin disappear, the plate does not change colour, and there is no scratch at the skin line.",
+      "stop": "The client feels heat or stinging, or the skin goes red: lift the bit straight away and switch to the pusher."
+    },
+    {
+      "title": "Trimming hanging dead skin",
+      "text": "Only if there is a piece of dead skin that is already detached and hanging at the side of the nail. Hold the [[cuticle nippers]] with the blades parallel to the skin, take only the detached part and cut in one touch. Do not pull, and do not cut a continuous line around the nail.",
+      "why": "<b>Why not cut live skin:</b> a cut in the live fold is the shortest route to [[paronychia]], an infection of the nail fold. Skin that has been cut also thickens and comes back harder.",
+      "check": "The edge that is left is smooth, with no raised lip that will tear again.",
+      "stop": "The skin is not fully detached, or the client flinches: leave it and apply oil instead."
+    },
+    {
+      "title": "Cleaning and checking",
+      "text": "Brush off the dust, wipe with a damp pad, and check every nail with a magnifier or in strong light: no scratches, no spots of blood, the fold is whole.",
+      "why": "<b>Why check:</b> a small scratch does not always hurt straight away. What you do not see now becomes inflamed two days later.",
+      "check": "All ten nails are clean, and the folds are whole.",
+      "stop": "A spot of blood: stop, press with gauze wearing a glove, and the bit goes for [[sterilisation]]."
+    },
+    {
+      "title": "Moving on to the coating or finishing",
+      "text": "Go on to 19.1 with no oil, or regular polish and oil at the end.",
+      "why": "<b>Why no oil before gel:</b> oil stops the gel from bonding to the plate.",
+      "check": "The plate is dry and clean for the coating."
+    },
+    {
+      "title": "After the client: tools and station",
+      "text": "Metal tools go into a container marked \"used\". Clean them with water, soap and a brush, rinse, dry with disposable paper, and pass them on for [[high-level disinfection]] following the specification. A tool that has had blood on it goes for [[sterilisation]] or in the bin. File, buffer and orange stick in the bin. Disinfect the surface.",
+      "why": "<b>Why clean first:</b> disinfectant does not get through skin residue and dirt. A tool that has not been cleaned is not really disinfected, even if it sat in the container.",
+      "check": "The tools are in a closed, clean container, the sterilisation log is up to date if tools were sterilised, and the station is ready for the next client."
+    }
+  ],
+  "after": {
+    "items": [
+      "Cuticle oil once or twice a day, especially before bed",
+      "Gloves for washing up and for cleaning with chemicals",
+      "Do not pull off dead skin: trim it with clean clippers or leave it for the next treatment",
+      "Redness, heat or pain in the fold in the next two days: contact you straight away",
+      "If she feels stinging or sees redness around the nail: no more polish until it passes, and she should call you"
+    ],
+    "why": "<b>Why:</b> dry skin cracks, and a crack in the fold is an opening for bacteria. Pulling off skin also pulls live skin and opens a small wound you cannot see."
+  },
+  "doctor": "Refer her to her GP if you see: a red, hot, swollen and painful nail fold (the same day, or NHS 111, NHS 24 in Scotland, if she cannot be seen that day). Painful blisters on the fingertip. A thick, yellow or crumbling nail, or a nail that lifts for no clear reason. A new dark band in the nail, or a mark on the skin of the hand that has changed. A wound or redness that does not pass within 48 hours of the treatment.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 3–4 weeks, with the gel change. Do not repeat the e-file finish between treatments."
+      ],
+      [
+        "Records you must keep",
+        "Which bits, where you worked with the e-file, whether there was a scratch or blood, and how the folds looked at the start of the treatment."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> skin that reacts on the same finger every time is a sign to cut down the e-file work there."
+  },
+  "tip": "If you are not sure whether something is dead or live skin, it is live. Dead skin is clear, dry and stuck to the plate. Live skin is pink, flexible and attached to the finger.",
+  "glossary": [
+    [
+      "e-file bit",
+      "The changeable head of the e-file. Each task has its own bit, chosen by its shape, material and grit."
+    ],
+    [
+      "cuticle",
+      "A thin, clear layer of dead skin that sticks to the nail plate near the base. This is what you lift and remove gently."
+    ],
+    [
+      "nail fold",
+      "The live skin that covers the base of the nail and its sides. It is the seal that protects the nail matrix, and you do not cut it."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury more easily leaves a dark mark."
+    ],
+    [
+      "PIH",
+      "A dark mark left after an injury to the skin or irritation. Common on darker skin and can last for months."
+    ],
+    [
+      "high-level disinfection",
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as nippers and scissors. Clean the tool before you disinfect it."
+    ],
+    [
+      "free edge",
+      "The part of the nail that sticks out beyond the fingertip. This is the part you shorten and shape."
+    ],
+    [
+      "Nippers",
+      "Small, sharp nippers for trimming dead skin that is already detached. Not for cutting live skin."
+    ],
+    [
+      "paronychia",
+      "Infection of the nail fold. Acute: red, swollen and painful within hours. Chronic: swelling that lasts for weeks and the cuticle disappears, mostly on hands that do wet work."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria, viruses and spores, in an autoclave or a dry heat oven. Required for every tool that has penetrated the skin or had blood on it."
+    ]
+  ],
+  "purpose": "A clean, precise line next to the skin, with an e-file that touches only dead skin on the plate.",
+  "sources": [
+    "Ministry of Health uniform specification for item 1.4a (Israel; non-medical body treatments, manicure and pedicure): hygiene, disinfection and sterilisation",
+    "Business Licensing Regulations (proper sanitary conditions for non-medical businesses treating the human body) (Israel, 1992)",
+    "Case report of nail fold infection and nail shedding after an e-file manicure that removed all the skin (PMID 36407651, abstract)",
+    "DermNet: paronychia, acute and chronic",
+    "Health and Safety Authority (Ireland): safety at the nail station, dust, gloves and blood-borne viruses",
+    "Gel polish and manicure equipment manufacturers' guidance (background research, no wording copied): do not cut live skin, work according to the manufacturer",
+    "General professional knowledge of manicure technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "50 minutes"
+    ],
+    [
+      "Depth",
+      "Dead skin on the plate only"
+    ],
+    [
+      "Skin types",
+      "All, darker skin in the stricter column"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No e-file, a dry manicure (18.2) instead"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Sanding the live fold with the e-file to get a clean line",
+      "The e-file only on dead skin on the plate. The fold stays whole."
+    ],
+    [
+      "Working with a bit that stays in one place",
+      "A short, continuous movement, so one spot does not heat up."
+    ],
+    [
+      "A hovering hand with no support",
+      "Your little finger rests on the client's hand."
+    ],
+    [
+      "Skipping safety glasses and extraction",
+      "The dust flies into the eyes and lungs, yours and the client's."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I will use the e-file only to clean the dead skin on the nail. The live skin stays on, because it is what protects you from infections.\""
+    ],
+    [
+      "During",
+      "\"If you feel heat, tell me straight away and I will lift it off.\""
+    ],
+    [
+      "After",
+      "\"If there is stinging or redness around a nail tomorrow, send me a photo.\""
+    ]
+  ]
+}

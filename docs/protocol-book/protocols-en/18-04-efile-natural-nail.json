@@ -1,0 +1,311 @@
+{
+  "id": "18-04-efile-natural-nail",
+  "chapter": 18,
+  "chapterTitle": "Manicure",
+  "number": "18.4",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "E-file manicure for the natural nail",
+  "subtitle": "The protocol where you learn the e-file: which bit for which task, how to hold it, and how to work with speed and pressure following the manufacturer and your training, on natural nails only.",
+  "tags": [
+    "Depth: nail plate and dead skin only",
+    "45 minutes",
+    "All skin types",
+    "Every 3–4 weeks"
+  ],
+  "what": {
+    "text": "An e-file is a small motor that spins an [[e-file bit]]. On a natural nail you use it for three tasks: shaping the free edge, gently smoothing the plate, and cleaning dead skin off the plate. Speed and pressure are set by the manufacturer and your training, and you always start low.",
+    "why": "<b>Why it works:</b> the right bit does even, fast work. But it also heats and wears down quickly, so a natural nail gets a fine bit, light pressure and short work."
+  },
+  "suits": [
+    "A beauty therapist starting to work with an e-file after training",
+    "Healthy natural nails of normal thickness",
+    "A regular client who has had manual manicures with no reaction"
+  ],
+  "contra": {
+    "items": [
+      "Inflammation of the nail fold (red, hot, swollen, painful, perhaps pus): do not treat the finger, and refer her to her GP the same day (see 18.21)",
+      "A cut, open wound or bleeding crack on the fingers: do not work on the area until it has closed",
+      "A thick, yellow or grey, crumbling nail: no coating, separate tools, and refer her (see 18.19)",
+      "A wart on the finger or next to the nail: work around it and refer her (see 18.24)",
+      "Small, painful blisters on the fingertip: do not touch, and refer her to her GP",
+      "A new dark band in the nail, or a mark on the skin of the hand that has changed in shape, colour or size: do not treat over it, and refer her to her GP",
+      "A thin, soft or peeling nail, or one after years of gel: no e-file on the plate (see 18.13 and 19.17)"
+    ],
+    "why": "<b>Why:</b> the cuticle and the nail fold are the seal that stops water and bacteria reaching the root of the nail. When the seal is injured or infected, manicure tools carry bacteria, fungi and warts from finger to finger and from client to client. With an e-file a one-second mistake leaves a scratch or heat.",
+    "adapt": [
+      "Diabetes, weak sensation in the fingers or poor circulation: no nippers, no e-file next to the skin and no hot water, work in the stricter column",
+      "Blood-thinning medicines: the skin bleeds easily. No cutting, e-file on the free edge only",
+      "Darker skin (Fitzpatrick IV–VI): any scratch next to the nail can leave a dark mark. Work in the stricter column",
+      "Pregnancy and breastfeeding: do not use a nail e-file. Offer a wet (18.1) or dry (18.2) manicure instead"
+    ]
+  },
+  "adjust": {
+    "intro": "A manicure looks simple, but the nail fold is easily injured. Before anything else, decide which group the client belongs to by the [[Fitzpatrick scale]], the form and what you see when you check her hands. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Thin skin or skin that injures easily (older age, blood-thinning medicines), diabetes or weak sensation in the fingers, eczema or psoriasis on the hands, darker skin (Fitzpatrick IV–VI).",
+      "m": "Healthy hands, fair to medium skin (Fitzpatrick II–III), no known sensitivity.",
+      "r": "Thick, dry skin around the nail and strong nails, in a regular client who has had manicures with no reaction."
+    },
+    "rows": [
+      [
+        "Tasks with the e-file",
+        "Shaping the free edge only",
+        "Shaping, light smoothing, dead skin on the plate",
+        "Shaping, light smoothing, dead skin on the plate and at the sides"
+      ],
+      [
+        "Type of bit",
+        "The finest",
+        "Fine",
+        "By task, fine next to the skin"
+      ],
+      [
+        "Speed and pressure",
+        "Following the manufacturer and your training, the lowest",
+        "Following the manufacturer and your training, start low",
+        "Following the manufacturer and your training"
+      ],
+      [
+        "Time next to the skin",
+        "None",
+        "Short",
+        "Short"
+      ],
+      [
+        "Nippers",
+        "None",
+        "Only dead skin that is already detached and hanging",
+        "Only detached dead skin, at the sides too"
+      ],
+      [
+        "Buffer",
+        "None, or one light pass",
+        "One or two passes",
+        "Up to two passes, only on prominent ridges"
+      ],
+      [
+        "Gap between treatments",
+        "4 weeks",
+        "3–4 weeks",
+        "3–4 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> thin skin and blood-thinning medicines bleed from any scratch. With diabetes a wound heals slowly and infects easily, and sometimes the client does not feel it. With eczema and psoriasis a small injury sets off a new flare in that spot. On darker skin a scratch next to the nail can leave a dark mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the first day",
+        "Practise on artificial nails on a practice finger until your hand is steady. Only then on a client."
+      ],
+      [
+        "Before every client",
+        "Bits clean and disinfected following 19.23, new sanding bands, safety glasses, dust extraction running."
+      ]
+    ],
+    "why": "<b>Why:</b> nail reviews found that removal and sanding with an e-file are the most damaging to the plate. A steady hand is built on a practice finger, not on a client."
+  },
+  "equipment": [
+    "An e-file with reversible rotation",
+    "A fine bit for dead skin, a bit for shaping the free edge, a fine smoothing head",
+    "Single-use sanding bands",
+    "Dust extraction at the station, or good ventilation",
+    "Safety glasses, a dust mask and nitrile gloves",
+    "All the dry manicure equipment (18.2)"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask her to rest her hands on the towel, backs of the hands up, and check every finger in good light: the nail folds, the colour of the plate, thickness, lifting, wounds and warts.",
+      "why": "<b>Why:</b> the nail form asks about gel allergy, fungus, diabetes and wet work. Every answer changes the treatment, and a close check picks up what the client has not noticed.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "You see a red, swollen fold, a thick crumbling nail, a wart or a wound: stop and move to the right protocol in this chapter."
+    },
+    {
+      "title": "Preparing the station and hygiene",
+      "text": "Disinfect the work surface and lay out a clean towel and disposable paper. Wash your hands, and the client washes her hands at the basin. Metal tools come out of a closed container after [[high-level disinfection]]. Open a sterile pouch in front of the client and show her the date. A new file, buffer and orange stick.",
+      "why": "<b>Why:</b> under the hygiene specification this book follows (1.16), files, buffers and orange sticks are single-use, and nippers and scissors go through high-level disinfection between clients. That way fungi, warts and blood-borne viruses do not pass from client to client. The full detail is in 1.16.",
+      "check": "The surface is clean, the tools are ready within reach, and the single-use items are new.",
+      "stop": "A sterile pouch that is open, torn or undated, or whose indicator has not changed colour: do not use it."
+    },
+    {
+      "title": "Choosing a bit for each task",
+      "text": "Lay out the bits in the order of work: a bit for shaping the free edge, a fine bit for dead skin, and a smoothing head. Push a bit all the way into the collet and check it does not wobble. Run it for a second in the air, away from the client.",
+      "why": "<b>Why test it in the air:</b> a bit that is not seated well vibrates, and vibration next to the skin means a scratch. Each bit is made for a different task, and a coarse bit on a natural plate wears it down.",
+      "check": "The bit spins straight and quietly.",
+      "stop": "The bit vibrates or makes a noise: change it before you start."
+    },
+    {
+      "title": "Shaping the free edge",
+      "text": "Hold the e-file like a pen, with your little finger resting on the client's hand. The bit is parallel to the tip of the nail, touches only the edge, and moves from side to side. Speed and pressure following the manufacturer and your training, start low.",
+      "why": "<b>Why parallel to the edge:</b> a bit at an angle cuts into the side of the nail and weakens it.",
+      "check": "The shape is even on all the nails, and the edge is smooth.",
+      "stop": "Heat at the fingertip: lift off and wait."
+    },
+    {
+      "title": "Preparing the skin",
+      "text": "Cuticle softener and a push with the pusher almost flat, as in a dry manicure. Only then the e-file.",
+      "why": "<b>Why:</b> the live skin needs to be well away from the bit before it starts to spin.",
+      "check": "The fold is pushed back, and you can see the dead skin on the plate."
+    },
+    {
+      "title": "Dead skin on the plate",
+      "text": "A fine bit, almost flat on the plate, right up to the skin line but not on it. Short, continuous movements from side to side. The direction of rotation depends on the hand you are working on and on your training.",
+      "why": "<b>Why the direction of rotation matters:</b> spinning the wrong way pulls the bit towards the skin instead of away from it.",
+      "check": "The dead skin comes off, and the bit has not touched the fold.",
+      "stop": "Redness, stinging or a spot of blood: stop, and the bit goes for [[sterilisation]]."
+    },
+    {
+      "title": "Gentle smoothing",
+      "text": "Only if there is a prominent ridge or leftover coating: a fine, flat smoothing head, one short pass. Do not take a layer off the whole plate.",
+      "why": "<b>Why only a little:</b> the natural plate does not grow back. Every layer you take off is missing until the nail grows out.",
+      "check": "The plate is an even colour, with no see-through area.",
+      "stop": "The client feels heat: stop on that nail."
+    },
+    {
+      "title": "Cleaning and checking",
+      "text": "Brush off the dust, wipe with a damp pad, and check every fold and every plate in strong light.",
+      "why": "<b>Why:</b> a small scratch in the fold does not always hurt straight away, but it is the opening for infection.",
+      "check": "No scratches, no blood, the plate is intact."
+    },
+    {
+      "title": "Polish",
+      "text": "Clean dust and grease off the plate with a pad and remover. If you are going on to gel, move to 19.1. Regular polish: a thin base coat, two thin coats of colour and a top coat. For each coat: a small drop near the base, one stroke down the centre and one on each side. Leave a thin, clean line next to the skin, and seal the tip with a light stroke along the edge.",
+      "why": "<b>Why thin coats and a line next to the skin:</b> a thick coat does not dry right through and peels. Polish that touches the skin lifts and pulls the whole coat with it.",
+      "check": "The coat is smooth, with no bubbles, and there is a clean, even line between the polish and the skin.",
+      "stop": "Polish gets onto the skin: clean it straight away with an orange stick dipped in remover, before the coat dries."
+    },
+    {
+      "title": "After the client: bits and e-file",
+      "text": "Clean the bits with water, soap and a brush, then disinfect them according to their level of contact (19.23). A bit that has had blood on it goes for [[sterilisation]] or in the bin. Sanding bands in the bin. Wipe the body of the e-file with a disinfectant wipe.",
+      "why": "<b>Why:</b> under the specification, a bit that touches the plate or the skin is a tool like any other, and porous items such as sanding bands are single-use.",
+      "check": "The bits are clean, disinfected and stored in a closed container."
+    }
+  ],
+  "after": {
+    "items": [
+      "Cuticle oil once or twice a day, especially before bed",
+      "Gloves for washing up and for cleaning with chemicals",
+      "Do not pull off dead skin: trim it with clean clippers or leave it for the next treatment",
+      "Redness, heat or pain in the fold in the next two days: contact you straight away",
+      "Heat, stinging or a red spot next to the nail tomorrow: call you before putting anything on it"
+    ],
+    "why": "<b>Why:</b> dry skin cracks, and a crack in the fold is an opening for bacteria. Pulling off skin also pulls live skin and opens a small wound you cannot see."
+  },
+  "doctor": "Refer her to her GP if you see: a red, hot, swollen and painful nail fold (the same day, or NHS 111, NHS 24 in Scotland, if she cannot be seen that day). Painful blisters on the fingertip. A thick, yellow or crumbling nail, or a nail that lifts for no clear reason. A new dark band in the nail, or a mark on the skin of the hand that has changed. A wound or redness that does not pass within 48 hours of the treatment.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 3–4 weeks. Do not smooth the plate at every visit, only when there is a ridge or leftover coating."
+      ],
+      [
+        "Records you must keep",
+        "Which bits and for which task, whether there was a scratch, blood or heat, and the thickness of the plate."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> a plate that gets thinner from visit to visit is a sign to stop smoothing with the e-file."
+  },
+  "tip": "Listen to the sound. When the bit is working correctly the sound is even and quiet. A sound that suddenly changes means you are pressing too hard or the bit is touching the wrong place.",
+  "glossary": [
+    [
+      "e-file bit",
+      "The changeable head of the e-file. Each task has its own bit, chosen by its shape, material and grit."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury more easily leaves a dark mark."
+    ],
+    [
+      "PIH",
+      "A dark mark left after an injury to the skin or irritation. Common on darker skin and can last for months."
+    ],
+    [
+      "high-level disinfection",
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as nippers and scissors. Clean the tool before you disinfect it."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria, viruses and spores, in an autoclave or a dry heat oven. Required for every tool that has penetrated the skin or had blood on it."
+    ]
+  ],
+  "purpose": "To learn to work with an e-file on a natural nail without wearing down the plate and without touching the live skin.",
+  "sources": [
+    "Ministry of Health uniform specification for item 1.4a (Israel; non-medical body treatments, manicure and pedicure): hygiene, disinfection and sterilisation",
+    "Case report of nail fold infection and nail shedding after an e-file manicure that removed all the skin (PMID 36407651, abstract)",
+    "Review on gel polish safety: damage to the plate, allergy and lamps (PMC13217139)",
+    "Health and Safety Authority (Ireland): safety at the nail station, dust, gloves and blood-borne viruses",
+    "French National Research and Safety Institute (INRS): ventilation and dust extraction at the nail station",
+    "Gel polish and manicure equipment manufacturers' guidance (background research, no wording copied): do not cut live skin, work according to the manufacturer",
+    "General professional knowledge of manicure technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Nail plate and dead skin only"
+    ],
+    [
+      "Skin types",
+      "All, darker skin in the stricter column"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No e-file, a manual manicure instead"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Starting on a client without practice",
+      "A practice finger until your hand is steady, and only then a client."
+    ],
+    [
+      "A coarse bit on a natural plate",
+      "A fine bit, and one task for each bit."
+    ],
+    [
+      "High speed to finish quickly",
+      "Following the manufacturer and your training, and always start low."
+    ],
+    [
+      "Smoothing the whole plate at every visit",
+      "Only a prominent ridge or leftover coating, one pass."
+    ],
+    [
+      "Forgetting the direction of rotation when you change hands",
+      "Check the direction before each hand."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I am working with an e-file, so you will hear a buzz. It does not touch your live skin.\""
+    ],
+    [
+      "During",
+      "\"If you feel heat in the nail, tell me straight away. It is a sign I need to lift off.\""
+    ],
+    [
+      "After",
+      "\"I worked gently and only where it was needed. If anything feels sensitive tomorrow, message me.\""
+    ]
+  ]
+}
