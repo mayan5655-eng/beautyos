@@ -15,11 +15,13 @@ files = sys.argv[1:] or sorted(glob.glob('protocols-en/*.json') + glob.glob('fou
 bad = 0
 for f in files:
     src = f.replace('protocols-en/', 'protocols/').replace('foundations-en/', 'foundations/')
-    e, h = json.load(open(f)), json.load(open(src))
+    e = json.load(open(f))
+    # an English-only page ("enOnly": true, e.g. foundations-en/01-23) has no Hebrew source: skip the shape and token checks
+    h = {} if e.get('enOnly') and not os.path.exists(src) else json.load(open(src))
     errs = []
     if e.get('lang') != 'en-GB': errs.append('lang missing')
-    e2 = {k: v for k, v in e.items() if k != 'lang'}
-    if shape(e2) != shape(h): errs.append('shape differs from source')
+    e2 = {k: v for k, v in e.items() if k not in ('lang', 'enOnly')}
+    if h and shape(e2) != shape(h): errs.append('shape differs from source')
     hs = dict(strings(h))
     for p, s in strings(e2):
         if re.search('[֐-׿]', s): errs.append(f'Hebrew left at {p}')

@@ -55,8 +55,8 @@
       [
         "Patch test",
         "Essential, 48 hours before",
-        "Essential, 24–48 hours before",
-        "Essential, 24 hours before"
+        "Essential, 48 hours before (or the manufacturer's time, if longer)",
+        "Essential, 48 hours before (or the manufacturer's time, if longer)"
       ],
       [
         "Stopping retinol beforehand",
@@ -116,7 +116,7 @@
         "SPF 50 sunscreen every morning, and a gentle home product with a low concentration of acid as you recommend ([[preparation (priming)]]). How long for? According to the table."
       ],
       [
-        "24–48 hours before",
+        "48 hours before, or longer if the manufacturer says so",
         "Apply a little of the professional product near the jawline and check there is no redness, itching or swelling (a [[patch test]])."
       ]
     ],
@@ -208,7 +208,7 @@
     ],
     "why": "<b>Records you must keep:</b> product name, percentage, time, the minute pink appeared, the stinging score, and what the client reported on day 2."
   },
-  "tip": "UK prerequisites: England plans to bring this peel into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Many local councils, in London and elsewhere, already require a special treatment licence, so check with your local council before you offer it. Working in Scotland or Wales: check the local licensing rules there. At a first peel, success is a client who comes back. Better that she says \"I hardly felt it\" than that she leaves red and frightened. You raise the strength next time.",
+  "tip": "UK prerequisites: England plans to bring this peel into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Before you offer it, see Working in England (1.23) at the front of the book. At a first peel, success is a client who comes back. Better that she says \"I hardly felt it\" than that she leaves red and frightened. You raise the strength next time.",
   "glossary": [
     [
       "lactic acid",
@@ -240,7 +240,7 @@
     ],
     [
       "patch test",
-      "Applying a little product to a small spot, usually near the jawline or behind the ear, and checking after 24–48 hours that there is no redness, itching or swelling."
+      "Applying a little product to a small spot, usually near the jawline or behind the ear, and checking after 48 hours (or the manufacturer's time, if longer) that there is no redness, itching or swelling."
     ],
     [
       "neutralising",
@@ -328,7 +328,7 @@
     ],
     [
       "Skipping the patch test",
-      "A test near the jawline 24–48 hours before every first peel."
+      "A test near the jawline 48 hours before every first peel, or the manufacturer's time if longer."
     ],
     [
       "Pouring the product over the face",

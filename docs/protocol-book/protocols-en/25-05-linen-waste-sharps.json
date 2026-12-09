@@ -14,7 +14,7 @@
     "After every client"
   ],
   "what": {
-    "text": "Towels, gowns and sheets pass between clients, so they must be washed hot. Couch roll is changed for every client. [[clinical waste]] means sharp items that have penetrated the skin: needles, lancets, blades. They go into a rigid [[sharps bin]], and are collected by a licensed clinical waste carrier.",
+    "text": "Towels, gowns and sheets pass between clients, so they must be washed hot. Couch roll is changed for every client. [[clinical waste]] means sharp items that have penetrated the skin (needles, lancets, blades) and items soiled with blood or body fluids. Sharps go into a rigid [[sharps bin]], the rest into a sealed, marked bag, and all of it is collected by a licensed clinical waste carrier.",
     "why": "<b>Why it matters:</b> a prick from a used needle can pass on viruses carried in blood. An ordinary bag tears on a needle, and whoever empties the bin gets pricked. A wash that is too cool leaves bacteria and fungi in the towel."
   },
   "suits": [
@@ -46,7 +46,7 @@
       [
         "Where it goes",
         "A rigid sharps bin with a lid, marked \"clinical waste\"",
-        "Gauze and paper into a sealed bag. Towels into the dirty laundry basket",
+        "Gauze and paper with blood on them into a sealed bag marked \"clinical waste\". Towels into the dirty laundry basket",
         "An ordinary bin with a lid. Towels into the dirty laundry basket"
       ],
       [
@@ -64,7 +64,7 @@
       [
         "Who collects it",
         "A licensed clinical waste carrier. Until then the bin is closed and locked away",
-        "Ordinary collection in a sealed bag",
+        "A licensed clinical waste carrier. Until then the bag stays sealed",
         "Ordinary collection"
       ],
       [
@@ -120,7 +120,7 @@
     },
     {
       "title": "At the end of the treatment: soft waste",
-      "text": "Gauze, cotton wool and paper with blood on them into a bag that is sealed. Couch roll without blood into the bin with a lid.",
+      "text": "Gauze, cotton wool and paper with blood on them into a clinical waste bag that is sealed. Couch roll without blood into the bin with a lid.",
       "why": "<b>Why:</b> a sealed bag stops the cleaner coming into contact with blood.",
       "check": "No waste is left open on the surface."
     },
@@ -170,7 +170,7 @@
   "glossary": [
     [
       "clinical waste",
-      "Sharp items that penetrated the skin during use. Under the specification they go in a separate container and are collected by a licensed carrier."
+      "Sharp items that penetrated the skin during use, and items soiled with blood or body fluids. Under the specification they go in a separate container or bag and are collected by a licensed carrier."
     ],
     [
       "sharps bin",

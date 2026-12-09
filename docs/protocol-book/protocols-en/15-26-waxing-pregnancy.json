@@ -51,14 +51,14 @@
       [
         "Test beforehand",
         "A small spot at the first treatment, and carry on only if the skin is calm",
-        "A small spot at the first treatment",
-        "Only if something has changed on the consultation form"
+        "Not in pregnancy",
+        "Not in pregnancy"
       ],
       [
         "Wax temperature",
         "At the low end of the manufacturer's range. Test on the wrist before every area",
-        "As the manufacturer says. Test on the wrist before you start",
-        "As the manufacturer says. Test on the wrist before you start"
+        "Not in pregnancy",
+        "Not in pregnancy"
       ],
       [
         "Type of wax",
@@ -75,8 +75,8 @@
       [
         "Going over the same spot again",
         "No. Take out what is left with tweezers",
-        "Once at most, with hard wax and oil",
-        "Once at most"
+        "Not in pregnancy",
+        "Not in pregnancy"
       ],
       [
         "Position",
@@ -87,8 +87,8 @@
       [
         "Restrictions afterwards",
         "Two days with no sun, heat, exercise or friction",
-        "24 hours with no sun, heat or friction",
-        "24 hours with no sun, heat or friction"
+        "Not in pregnancy",
+        "Not in pregnancy"
       ]
     ],
     "why": "<b>Why only the stricter column:</b> in pregnancy the skin reacts more strongly and blood flow is greater, even in a long-standing client. What worked before the pregnancy does not guarantee the same reaction now."

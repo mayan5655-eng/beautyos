@@ -48,8 +48,8 @@
       [
         "Patch test for the enzyme",
         "Always, 48 hours before",
-        "Always, 24–48 hours before",
-        "Always, 24–48 hours before"
+        "Always, 48 hours before (or the manufacturer's time, if longer)",
+        "Always, 48 hours before (or the manufacturer's time, if longer)"
       ],
       [
         "Enzyme time",
@@ -85,7 +85,7 @@
         "Explain what the enzyme is, that it is not an acid, and that the treatment can also be done without it. Ask about allergies to fruit and to latex. She decides."
       ],
       [
-        "24–48 hours before",
+        "48 hours before, or longer if the manufacturer says so",
         "A [[patch test]] with the enzyme near the jawline, as the table says."
       ]
     ],
@@ -184,7 +184,7 @@
     ],
     [
       "patch test",
-      "Applying a little of the product to a small spot, 24–48 hours before the treatment, to check that there is no reaction."
+      "Applying a little of the product to a small spot, 48 hours before the treatment (or the manufacturer's time, if longer), to check that there is no reaction."
     ],
     [
       "melasma",

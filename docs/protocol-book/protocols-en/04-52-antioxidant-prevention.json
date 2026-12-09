@@ -21,7 +21,7 @@
   ],
   "contra": {
     "items": [
-      "Pregnancy and breastfeeding: no. In pregnancy and breastfeeding this book works from the classic facial (3.1). This treatment is built on layers of concentrated antioxidants, and there is not enough information on combining them in pregnancy and breastfeeding. So offer a gentle classic facial with a hydrating mask instead (3.1)",
+      "Pregnancy and breastfeeding: allowed, in the stricter column only. No acids, no retinoids and no steam. An enzyme only after a conversation and a patch test (13.14). Hyaluronic acid is a moisturising ingredient, not an exfoliating acid (13.14). Niacinamide is allowed. Vitamin C only as a gentle derivative, after a conversation (1.18)",
       "Skin infection, an open wound or an active herpes sore: postpone",
       "Fresh sunburn: postpone until the skin has settled",
       "A mole or spot that has changed: do not touch it, and refer to a doctor"
@@ -30,14 +30,14 @@
     "adapt": [
       "Sensitive skin: a gentle vitamin C derivative, no steam",
       "Oily skin with spots: antioxidants in a light texture, and gentle extractions as needed",
-      "Darker skin: follow the stricter column",
+      "Pregnancy and breastfeeding, and darker skin: follow the stricter column",
       "Prescription acne tablets (isotretinoin) now or in the last six months: no extractions and no exfoliation. The skin is thin and is easily injured"
     ]
   },
   "adjust": {
     "intro": "Decide the group using the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
     "who": {
-      "s": "Sensitive skin, darker skin (Fitzpatrick IV–VI).",
+      "s": "Sensitive skin, darker skin (Fitzpatrick IV–VI), pregnancy and breastfeeding.",
       "m": "Normal young skin.",
       "r": "Oily, thick skin that has already had this treatment."
     },
@@ -67,7 +67,7 @@
     "Moisturiser and SPF 30 or higher sunscreen in several textures",
     "Gloves, gauze and skin antiseptic"
   ],
-  "forms": ["general", "treatment-consent", "skin-assessment"],
+  "forms": ["general", "treatment-consent", "skin-assessment", "pregnancy"],
   "steps": [
     {
       "title": "Consultation and forms",
@@ -151,7 +151,7 @@
     ["Time", "50 minutes"],
     ["Depth", "Skin surface only"],
     ["Skin types", "Young skin, all types"],
-    ["Pregnancy and breastfeeding", "No. Offer 3.1"],
+    ["Pregnancy and breastfeeding", "Allowed, in the stricter column. Vitamin C only as a gentle derivative, after a conversation"],
     ["Frequency", "Every 4–6 weeks"],
     ["Level", "Beginner"]
   ],

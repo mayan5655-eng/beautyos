@@ -31,7 +31,7 @@
     ],
     "why": "<b>Why:</b> the specification allows only treatments that do not penetrate the skin at home. A device on an unstable surface or near water is an electrical and falling risk.",
     "adapt": [
-      "Waxing and filing away hard skin: under the specification's definition, scraping and tearing count as skin penetration, so they are not done in the client's home. Only if you have written confirmation from the local authority that they do not count as skin penetration, work at home in the stricter column",
+      "Waxing and filing away hard skin: under the specification's definition, scraping and tearing count as skin penetration, so they are never done in the client's home, with no exception. Offer her an appointment at the salon",
       "A bed-bound client: work in a position comfortable for you both, and cover the bed with paper or a single-use sheet",
       "In an institution: coordinate with the staff, and ask about medicines and medical conditions before the treatment"
     ]
@@ -39,7 +39,7 @@
   "adjust": {
     "intro": "Here the columns are not set by skin tone. They are set by how close the treatment comes to injuring the skin. When in doubt, work in the stricter column, or move the treatment to the salon.",
     "who": {
-      "s": "Treatments that could injure the skin without penetrating it: nail care without cutting the skin. Waxing and filing away hard skin only with written confirmation from the authority.",
+      "s": "Treatments that could injure the skin without penetrating it: nail care without cutting the skin.",
       "m": "A classic facial without extractions, masks, a gentle enzyme peel.",
       "r": "Make-up, massage, a mask."
     },

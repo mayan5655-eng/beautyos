@@ -55,9 +55,9 @@
       ],
       [
         "Patch test",
-        "At least 24 hours before",
-        "At least 24 hours before",
-        "At least 24 hours before, at the first treatment"
+        "At least 48 hours before (or the manufacturer's time, if longer)",
+        "At least 48 hours before (or the manufacturer's time, if longer)",
+        "At least 48 hours before (or the manufacturer's time, if longer), at the first treatment"
       ],
       [
         "Acid",
@@ -96,7 +96,7 @@
     "cards": [
       [
         "Before the course",
-        "A patch test of the acid and the gel on the jawline, at least 24 hours before. One to two weeks of moisture at home, with no retinol or acids."
+        "A patch test of the acid and the gel on the jawline, at least 48 hours before (or the manufacturer's time, if longer). One to two weeks of moisture at home, with no retinol or acids."
       ],
       [
         "On the day of the treatment",
@@ -193,7 +193,7 @@
     ],
     "why": "<b>Why record strength and time:</b> it is the only way to step up gradually and to step back exactly when the skin reacts."
   },
-  "tip": "UK prerequisites: England plans to bring the acid step in this treatment into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. That step counts as a superficial chemical peel. Many local councils, in London and elsewhere, already require a special treatment licence, so check with your local council before you offer it. Working in Scotland or Wales: check the local licensing rules there. If the client tells you that a previous peel \"burned on my cheeks and I felt nothing on my forehead\", that is exactly the skin this treatment is built for. The layer of moisture evens out the contact with the acid.",
+  "tip": "UK prerequisites: England plans to bring the acid step in this treatment into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. That step counts as a superficial chemical peel. Before you offer it, see Working in England (1.23) at the front of the book. If the client tells you that a previous peel \"burned on my cheeks and I felt nothing on my forehead\", that is exactly the skin this treatment is built for. The layer of moisture evens out the contact with the acid.",
   "glossary": [
     [
       "dehydrated skin",
@@ -255,7 +255,7 @@
     ],
     [
       "Skipping the patch test",
-      "At least 24 hours before."
+      "At least 48 hours before, or the manufacturer's time if longer."
     ],
     [
       "Acid in pregnancy because it is \"gentle\"",

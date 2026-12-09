@@ -83,15 +83,15 @@ prescriber-only consultation closes 13 January 2027; many local councils (London
 treatment licence.
 Licence tag, start of `tip`:
 "UK prerequisites: England plans to bring this procedure into a licensing scheme for non-surgical cosmetic procedures
-(Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Many local
-councils, in London and elsewhere, already require a special treatment licence, so check with your local council before you
-offer it. Working in Scotland or Wales: check the local licensing rules there."  (Name the relevant part when only one step
-is affected, e.g. "the acid step". render.mjs ends the paragraph after the Scotland/Wales line.)
+(Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Before you
+offer it, see Working in England (1.23) at the front of the book."  (Name the relevant part when only one step is affected,
+e.g. "the acid step". render.mjs ends the paragraph after "at the front of the book." and links "Working in England (1.23)"
+to foundations-en/01-23-working-in-england.json, an English-only page ("enOnly": true) that holds the council licences, age,
+GB product limits and the Scotland/Wales line. Do not repeat those in the tag.)
 Medical tag, start of `tip`:
 "UK prerequisites: under England's proposed licensing scheme this procedure is expected to need oversight by a named
-regulated prescriber, as well as a practitioner licence and licensed premises; the scheme has no start date yet. Many local
-councils, in London and elsewhere, already require a special treatment licence, so check with your local council before you
-offer it. Working in Scotland or Wales: check the local licensing rules there."
+regulated prescriber, as well as a practitioner licence and licensed premises; the scheme has no start date yet. Before you
+offer it, see Working in England (1.23) at the front of the book."
 Product notes ("UK note:"):
 - Retinol: "Great Britain sets no limit on retinol in cosmetics; the EU and Northern Ireland limit face products to 0.3%
   retinol equivalent, and many UK products follow it. Tretinoin is prescription-only." Never write "GB adoption not verified".

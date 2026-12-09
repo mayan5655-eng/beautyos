@@ -49,7 +49,7 @@
       ["Exfoliation during the treatment", "Gentle gommage only, no acid", "Gommage or a gentle enzyme exfoliant", "Gommage or enzyme exfoliant"],
       ["Heat", "No steam. A short lukewarm towel", "Steam from a distance, for a short time", "Steam as needed"],
       ["Extractions", "Only ripe blackheads, a few", "Only what comes out with gentle pressure", "Only what comes out with gentle pressure, up to 2 attempts"],
-      ["Patch test for a new product", "Before the treatment, read after 48 hours", "Before the treatment, read after 24–48 hours", "Before the treatment, read after at least 24 hours"],
+      ["Patch test for a new product", "Before the treatment, read after 48 hours", "Before the treatment, read after 48 hours (or the manufacturer's time, if longer)", "Before the treatment, read after at least 48 hours (or the manufacturer's time, if longer)"],
       ["Photos", "Full face and a close-up of every problem area", "Full face and close-ups as needed", "Full face"],
       ["Next treatment", "After 4–6 weeks", "After 4 weeks", "After 3–4 weeks"]
     ],

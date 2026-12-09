@@ -15,7 +15,7 @@
   ],
   "what": {
     "text": "With diabetes the skin heals more slowly, and infection develops more quickly. Some clients also have reduced feeling in the legs and feet, and do not notice that the wax is too hot or that a wound has opened. So check first, work with [[hard wax]] in small pieces and at the low end of the temperature range, and explain aftercare.",
-    "why": "<b>Why not the legs:</b> on a diabetic foot or leg, a small wound can turn into an ulcer that does not hurt and does not heal. It is not worth the risk: remove hair there with gentle shaving, or not at all."
+    "why": "<b>Why not the legs:</b> on a diabetic foot or leg, a small wound can turn into an ulcer that does not hurt and does not heal. It is not worth the risk: remove hair there by trimming only, or not at all."
   },
   "suits": [
     "A client with well-controlled diabetes, intact skin and normal feeling",
@@ -78,9 +78,9 @@
       ],
       [
         "Legs",
-        "No. Only trimming or gentle shaving",
-        "No. Only trimming or gentle shaving",
-        "No. Only trimming or gentle shaving"
+        "No. Trimming only",
+        "No. Trimming only",
+        "No. Trimming only"
       ],
       [
         "Restrictions afterwards",

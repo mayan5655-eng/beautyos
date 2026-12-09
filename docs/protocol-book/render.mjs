@@ -141,9 +141,10 @@ function heTwin(p) {
   return h;
 }
 // English tip: the UK paragraphs the translation puts first (TRANSLATION-GUIDE.md) get a bold label and their own paragraph;
-// the prerequisites paragraph ends at "before you offer ..." plus the optional one-line Scotland/Wales pointer
-const ukTip = (h) => h.replace(/^(UK prerequisites:.*?before you offer [^.<]*\.(?: Working in Scotland or Wales: check the local licensing rules there\.)?) (?=\S)/, '$1</p><p>').replace(/ (UK note:)/g, '</p><p>$1')
-  .replace(/(UK prerequisites:|UK note:)/g, '<b>$1</b>');
+// The paragraph ends at the pointer to foundations-en/01-23 (older wording: at the council and Scotland/Wales lines).
+const ukTip = (h) => h.replace(/^(UK prerequisites:.*?(?:at the front of the book\.|before you offer [^.<]*\.(?: Working in Scotland or Wales: check the local licensing rules there\.)?)) (?=\S)/, '$1</p><p>').replace(/ (UK note:)/g, '</p><p>$1')
+  .replace(/(UK prerequisites:|UK note:)/g, '<b>$1</b>')
+  .replace(/Working in England \(1\.23\)/g, '<a href="01-23-working-in-england.html">$&</a>');
 // English: no bidi isolation is needed, but a number range (24–48, IV–VI) is kept on one line
 const bidi = (s) => EN ? s.replace(/(\d+%?|\b[IVX]+)\s*–\s*(\d+%?|[IVX]+\b)/g, '<span class="nw">$1–$2</span>') : s.replace(/(\d+%?)\s*–\s*(\d+%?)/g, '<span dir="ltr" style="unicode-bidi:isolate">$1–$2</span>');
 

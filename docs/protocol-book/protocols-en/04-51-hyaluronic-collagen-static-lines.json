@@ -21,7 +21,7 @@
   ],
   "contra": {
     "items": [
-      "Pregnancy and breastfeeding: no. In pregnancy and breastfeeding this book works from the classic facial (3.1). This treatment is built on concentrated boosters of hyaluronic acid and collagen, and there is not enough information on combining them in pregnancy and breastfeeding. So offer a gentle classic facial with a hydrating mask instead (3.1)",
+      "Pregnancy and breastfeeding: allowed, in the stricter column only. No acids, no retinoids and no steam. An enzyme only after a conversation and a patch test (13.14). Hyaluronic acid is a moisturising ingredient, not an exfoliating acid (13.14)",
       "Injections or fillers in the area: do not roll or massage over them until the time the clinic gave the client has passed, and not less than two weeks (see 14.13)",
       "Warning signs after an injection (white or purplish skin, pain that is getting worse, a change in vision): stop and send her urgently to the practitioner who injected",
       "Infection, an open wound, an active herpes sore or a rash in the area: postpone"
@@ -30,13 +30,13 @@
     "adapt": [
       "Thin, fragile skin: roll with only the weight of the roller",
       "Rosacea or sensitive skin: a cold roller, no heat, and one booster only",
-      "Darker skin: follow the stricter column"
+      "Pregnancy and breastfeeding, and darker skin: follow the stricter column"
     ]
   },
   "adjust": {
     "intro": "Decide the group using the [[Fitzpatrick scale]], the {{form:skin-assessment}} and the thickness of the skin. When in doubt, work in the stricter column.",
     "who": {
-      "s": "Thin or sensitive skin, rosacea, darker skin (Fitzpatrick IV–VI).",
+      "s": "Thin or sensitive skin, rosacea, darker skin (Fitzpatrick IV–VI), pregnancy and breastfeeding.",
       "m": "Normal mature skin with static wrinkles.",
       "r": "Thick skin that has already had this treatment."
     },
@@ -53,7 +53,7 @@
   "prep": {
     "cards": [
       ["When booking", "Ask about injections and fillers: where and when. Ask her to come without make-up."],
-      ["Before you start", "Consultation form. Make sure she is not pregnant or breastfeeding. Photograph the lines, only with written consent."]
+      ["Before you start", "Consultation form. Ask about pregnancy and breastfeeding. Photograph the lines, only with written consent."]
     ],
     "why": "<b>Why photograph:</b> a static wrinkle changes only a little at each treatment. Without photos the change is hard to see."
   },
@@ -65,14 +65,14 @@
     "Occlusive mask: hydrogel, alginate or cream",
     "Eye cream, moisturiser and SPF 30 or higher sunscreen"
   ],
-  "forms": ["general", "treatment-consent", "skin-assessment"],
+  "forms": ["general", "treatment-consent", "skin-assessment", "pregnancy"],
   "steps": [
     {
       "title": "Consultation and forms",
       "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. You complete the {{form:skin-assessment}}. Mark the lines to treat and the injected areas on the face map.",
       "why": "<b>Why mark them:</b> this way you know exactly which lines you are working on and which areas you do not touch.",
-      "check": "No pregnancy or breastfeeding, and the lines and injected areas are marked.",
-      "stop": "Pregnancy or breastfeeding: switch to 3.1. Warning signs after an injection: send her urgently to the practitioner who injected."
+      "check": "You know whether she is pregnant or breastfeeding, and the lines and injected areas are marked.",
+      "stop": "Pregnancy or breastfeeding: switch to the stricter column. Warning signs after an injection: send her urgently to the practitioner who injected."
     },
     {
       "title": "Cleansing and exfoliation",
@@ -152,7 +152,7 @@
     ["Time", "60 minutes"],
     ["Depth", "Skin surface only"],
     ["Skin types", "Mature, all skin tones"],
-    ["Pregnancy and breastfeeding", "No. Offer 3.1"],
+    ["Pregnancy and breastfeeding", "Allowed, in the stricter column"],
     ["Frequency", "Every 2–4 weeks"],
     ["Level", "Beginner"]
   ],

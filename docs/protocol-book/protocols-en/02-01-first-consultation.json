@@ -53,8 +53,8 @@
       [
         "Patch test before an active product",
         "Always, read after 48 hours",
-        "Always, read after 24–48 hours",
-        "For every new product, read after at least 24 hours"
+        "Always, read after 48 hours (or the manufacturer's time, if longer)",
+        "For every new product, read after at least 48 hours (or the manufacturer's time, if longer)"
       ],
       [
         "First treatment",
@@ -163,7 +163,7 @@
   ],
   "after": {
     "items": [
-      "If the plan includes an active treatment: a patch test at least 24 hours before (2.4)",
+      "If the plan includes an active treatment: a patch test at least 48 hours before, or the manufacturer's time if longer (2.4)",
       "She carries on with her usual routine, adding only the recommendation she was given",
       "Sunscreen every morning, in winter too",
       "She tells you before the next treatment if anything has changed: pregnancy, a medicine, a treatment with a doctor"
