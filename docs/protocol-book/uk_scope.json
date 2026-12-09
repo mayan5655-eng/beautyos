@@ -3,7 +3,7 @@
   "date": "2026-12-06",
   "purpose": "UK (England) scope tag for every protocol, step 2 of UK-EDITION.md. ok = lawful for a trained beauty therapist, not in the proposed licensing scheme; licence = green tier, needs the practitioner (and premises) licence once England's scheme starts; medical = amber tier or higher (medical oversight by a named regulated prescriber, or prescriber-only); not-for-therapists = leave out of the UK edition.",
   "caveat": "England's licensing scheme (Health and Care Act 2022, s.180) is NOT final and has no start date. Tiers come from the indicative 2023 lists, confirmed in structure by the 7 Aug 2025 response. The prescriber-only consultation for high-risk procedures (published 21 Oct 2026, updated 2 Nov 2026) closes 13 Jan 2027; the final regulations and lists may change. Today, nothing tagged licence or medical is restricted for a trained therapist in England. Scotland, Wales and Northern Ireland have separate rules (not covered). Not legal advice.",
-  "product_limits_caveat": "Product notes use EU Annex III limits (salicylic 2%, retinol 0.3% RE, lash tint PPD 2% / H2O2 2%, not under 16). GB has its own retained Cosmetic Regulation; the retinol 0.3% RE rule (EU 2024/996) was NOT verified as adopted in GB.",
+  "product_limits_caveat": "Verified on legislation.gov.uk on 9 Dec 2026 (research/uk-regulation-2026-12.md): GB salicylic acid max 2% (most products); lash tint PPD 2% after mixing, toluene-2,5-diamine 2% (3.6% as sulfate), H2O2 2%, professional use, not under 16 (eyelash entries only); hydroquinone and tretinoin banned in cosmetics; kojic acid 1% face and hand; NO GB retinol limit (EU 0.3% RE applies in Northern Ireland only); no GB limit for glycolic or lactic acid.",
   "sources": [
    "https://www.gov.uk/government/consultations/licensing-of-non-surgical-cosmetic-procedures/the-licensing-of-non-surgical-cosmetic-procedures-in-england",
    "https://www.gov.uk/government/consultations/licensing-of-non-surgical-cosmetic-procedures/outcome/the-licensing-of-non-surgical-cosmetic-procedures-in-england-consultation-response",
@@ -13,7 +13,9 @@
    "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20250901",
    "https://eur-lex.europa.eu/eli/reg/2024/996/oj"
   ],
-  "recheck_after": "2027-01-13"
+  "recheck_after": "2027-01-13",
+  "nations": "Scotland: licence from 6 Sep 2027 for superficial peels, microneedling under 1.5 mm, RF, HIFU, non-ablative laser and light, cryo, electrocautery, clients 18+ (SSI 2026/87); deeper peels, microneedling 1.5 mm+ or with RF, injectables in HIS-registered clinics only (asp 2026/13). Wales: special procedure licence (acupuncture, piercing, electrolysis, tattooing incl. semi-permanent make-up) since 29 Nov 2024. England: 1982 Act registration for tattooing, semi-permanent make-up, piercing, electrolysis; London special treatment licences vary by borough.",
+  "verified": "2026-12-09"
  },
  "2.1": {
   "uk": "ok",

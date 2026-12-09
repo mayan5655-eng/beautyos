@@ -73,3 +73,32 @@ neutral professional wording. The UK reviewer decides later whether to add UK so
 - Chapter titles: use exactly the value for the chapter in chapter-titles-en.json.
 - Level "מתקדמות, עם הכשרה": Advanced, with training.
 - Reusing an English string from another file: only when the Hebrew is identical AND the context is the same device or step (e.g. do not reuse "Preparing the steamer" for another device).
+
+## UK regulation wording, verified 9 Dec 2026 (research/uk-regulation-2026-12.md). These replace the earlier wording.
+Licence tag, start of `tip`:
+"UK prerequisites: England plans to bring this procedure into a licensing scheme for non-surgical cosmetic procedures
+(Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. In Scotland,
+superficial peels, microneedling under 1.5 mm, radiofrequency and light treatments need a licence from 6 September 2027,
+and clients must be 18 or over. Wales and Northern Ireland have their own rules. Check the current position where you work
+before you offer it."  (Name the relevant part when only one step is affected, e.g. "the acid step".)
+Medical tag, start of `tip`:
+"UK prerequisites: under England's proposed licensing scheme this procedure is expected to need oversight by a named
+regulated prescriber, as well as a practitioner licence and licensed premises; the scheme has no start date yet. In Scotland,
+energy-based treatments such as radiofrequency need a licence from 6 September 2027, and clients must be 18 or over.
+Check the current position where you work before you offer it."
+Product notes ("UK note:"):
+- Retinol: "Great Britain sets no limit on retinol in cosmetics; the EU and Northern Ireland limit face products to 0.3%
+  retinol equivalent, and many UK products follow it. Tretinoin is prescription-only." Never write "GB adoption not verified".
+- Salicylic acid: "UK cosmetics may contain no more than 2% salicylic acid (most products)." A strong BHA peel (e.g. 14-30%)
+  is not a compliant cosmetic in the UK.
+- Hydroquinone: "Hydroquinone is banned in UK cosmetics." Do not claim prescription skincare is "amber tier".
+- Kojic acid: max 1%, face and hand products only.
+- Lash tint: "PPD no more than 2% after mixing (toluene-2,5-diamine 2%, or 3.6% as sulfate), hydrogen peroxide no more than
+  2%, professional use only, not under 16, with a 48-hour allergy alert test." Brows: "use only a product labelled for brows"
+  (the GB limits are written for eyelash products).
+- Medium/deep peels: a peel reaching the dermis is on England's proposed prescriber-only list (consultation closes 13 Jan 2027).
+- Microneedling: "keep needle depth under 1.5 mm; deeper needling, or needling with RF, is clinic-only in Scotland."
+Under-18s: "18 or over by law in Scotland from 6 September 2027, proposed in England." Under 16: written parental consent and
+a parent present; do not rely on Gillick competence.
+Isotretinoin: "isotretinoin (e.g. Roaccutane)". Urgent but not life-threatening: "call NHS 111 (NHS 24 in Scotland)";
+life-threatening: 999.
