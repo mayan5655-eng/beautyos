@@ -1,0 +1,402 @@
+{
+  "id": "20-01-classic-cosmetic-pedicure",
+  "chapter": 20,
+  "chapterTitle": "Pedicure (cosmetic only, with podiatrist referrals)",
+  "number": "20.1",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Classic cosmetic pedicure with a single-use liner",
+  "subtitle": "The base pedicure of the chapter: a foot bath with a single-use liner, cutting straight across, smoothing hard skin with a file and no blade, massage and polish. Every other pedicure in the chapter builds on it.",
+  "tags": [
+    "Depth: dead skin and nail plate only",
+    "60 minutes",
+    "All skin types",
+    "Every 4–6 weeks"
+  ],
+  "what": {
+    "text": "A cosmetic pedicure is care for healthy skin and nails on the foot. You soften the feet in lukewarm water, cut and file the nails, push back the skin around them, and smooth the [[callus]] with a file until it is smooth. You finish with an exfoliant, massage, cream and polish.",
+    "why": "<b>Why it works:</b> lukewarm water softens the dead skin, so it comes away with a gentle file and no cutting. Hard skin forms from pressure and friction, so you smooth it rather than removing all of it: a thin layer of it protects the foot. What is alive and intact stays intact."
+  },
+  "suits": [
+    "Any client with healthy feet, with no wounds and no infection",
+    "Dry skin and light to moderate hard skin on the heel and the ball of the foot",
+    "Healthy nails that need shortening, shaping and polishing",
+    "All skin tones, including darker skin ([[Fitzpatrick scale]] IV–VI), in the stricter column",
+    "A client who is pregnant or breastfeeding: fine, in a comfortable position (see 20.16)"
+  ],
+  "contra": {
+    "items": [
+      "A wound, a bleeding crack, an open blister or a cut on the foot or the lower leg: do not treat until the skin has closed",
+      "White peeling, cracks and itching between the toes ([[athlete's foot]]): do not treat, and refer her to a pharmacist or her GP",
+      "A thick, yellow or crumbling nail (suspected [[onychomycosis]], a fungal nail infection): do not cut it or coat it, and refer her to an HCPC-registered [[podiatrist]] or her GP (see 18.19)",
+      "The side of a nail red, swollen and painful (an inflamed [[ingrown toenail]]): do not touch it, and refer her to a podiatrist (see 20.14)",
+      "A [[corn]] or a [[viral wart]]: do not cut or file it, and refer her (see 20.15 and 18.24)",
+      "Legs shaved today or yesterday: no soaking and no exfoliant on the lower leg"
+    ],
+    "why": "<b>Why:</b> water, files and tools carry bacteria, fungi and warts from broken skin to healthy skin, and from client to client. Tiny shaving cuts are an opening for bacteria from the water, and in a documented salon outbreak, shaving the legs was a risk factor.",
+    "adapt": [
+      "Diabetes, weak sensation or [[poor circulation]] in the feet: work following 20.8, in the stricter column",
+      "Blood-thinning medicines or thin skin in older age: no cutting of skin, a gentle file only (see 20.9)",
+      "[[varicose veins]] on the lower legs: no massage over the veins (see 20.17)",
+      "Pregnancy and breastfeeding: fine. A half-sitting position, and no deep massage of the lower legs (see 20.16)"
+    ]
+  },
+  "adjust": {
+    "intro": "Even in the base pedicure, some feet need more care. Decide the group from the forms, from what you saw when you checked the feet, and from the [[Fitzpatrick scale]] of the skin on the top of the foot. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Diabetes, weak sensation or circulation, blood-thinning medicines, thin skin in older age, darker skin (Fitzpatrick IV–VI) on the top of the foot and the ankle, pregnancy.",
+      "m": "Healthy feet, light to moderate hard skin, no known sensitivity.",
+      "r": "Thick hard skin in a healthy regular client who has had pedicures with no reaction."
+    },
+    "rows": [
+      [
+        "Water",
+        "Lukewarm, checked with a thermometer or on your wrist",
+        "Lukewarm",
+        "Lukewarm to warm"
+      ],
+      [
+        "Soaking",
+        "Short, or none (dry pedicure, 20.2)",
+        "A few minutes",
+        "Until the hard skin softens, no longer"
+      ],
+      [
+        "Smoothing hard skin",
+        "A gentle pass only, leaving a layer",
+        "Until the skin feels smooth",
+        "Thorough, over several visits (20.4)"
+      ],
+      [
+        "Filing tool",
+        "A fine file only",
+        "A fine to medium file",
+        "A medium file, then a fine one"
+      ],
+      [
+        "Work on the cuticle",
+        "Pushing back with an orange stick only",
+        "Pushing back with a rounded pusher",
+        "Pushing back and lifting dead skin off the plate"
+      ],
+      [
+        "Exfoliant",
+        "A soft cream with no grains, or none",
+        "Fine grains",
+        "Grains to suit the skin type"
+      ],
+      [
+        "Massage",
+        "Soft stroking on the foot only",
+        "Foot and lower leg, medium",
+        "Foot and lower leg, medium to deep"
+      ],
+      [
+        "Interval between treatments",
+        "4–6 weeks",
+        "4–6 weeks",
+        "3–4 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> with diabetes and weak sensation, the client does not feel hot water or a scratch, and a small wound heals slowly. Blood-thinning medicines and thin skin bleed from any scratch. On darker skin, hard rubbing on the top of the foot and the ankle leaves a dark mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When she books",
+        "Ask the client not to shave or remove hair on her legs before the treatment, and to come in open shoes if she wants polish."
+      ],
+      [
+        "Before you start",
+        "Consultation form and nail form. Ask about diabetes, circulation, blood-thinning medicines and fungal infection."
+      ]
+    ],
+    "why": "<b>Why:</b> tiny shaving cuts open a way in for bacteria from the water. A closed shoe straight after polish smudges it."
+  },
+  "equipment": [
+    "A stable pedicure chair, a footrest, clean towels and disposable paper",
+    "An ordinary foot bath with no jets, a single-use foot bath liner, mild soap",
+    "Polish remover, pads, new orange sticks and single-use toe separators",
+    "Toenail clippers and a rounded metal pusher, sterilised in a closed pouch",
+    "A [[foot file]] with single-use abrasive pads, a new nail file",
+    "Cuticle softener, foot exfoliant, massage cream or oil, foot cream",
+    "Base coat, polish and top coat",
+    "Disposable gloves, sterile gauze and a skin antiseptic in case of a scratch"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the feet",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. The client sits in the chair with her feet resting on a clean towel on the footrest. In good light, check the foot from above and below, the heel, between all the toes (spread them gently with your fingers), every nail, and the lower leg up to the knee.",
+      "why": "<b>Why check before the water:</b> after soaking the skin is white and soft, and a small wound, a crack or peeling between the toes is almost invisible. What you find now decides whether you treat, how, or whether you refer.",
+      "check": "The forms are complete and signed. There is no wound, bleeding crack, open blister, white peeling between the toes, thick or discoloured nail, red nail side, or shaving cuts on the lower leg.",
+      "stop": "You find something on the \"when not to treat\" list: do not start. Explain to the client what you saw and who to see, and write it on her record card."
+    },
+    {
+      "title": "Preparing the station and clean tools",
+      "text": "Line the foot bath (an ordinary bath, not a [[whirlpool foot spa]]) with a new [[single-use foot bath liner]], and only then fill it with water. Wash your hands, take off rings and bracelets, and put on gloves. Open the pouch of sterilised tools in front of the client and show her the date. A new file, abrasive pads, orange stick and toe separators come out of their packaging.",
+      "why": "<b>Why in front of the client:</b> this way she sees that the tools have been through [[sterilisation]] and were not used on another client. Under the hygiene specification this book follows (1.16), a reusable foot bath is cleaned and disinfected after every client, or lined with a single-use liner.",
+      "check": "The pouch is closed, dated, and the indicator on it has changed colour. The single-use items are new.",
+      "stop": "The pouch is open, torn, undated, more than a month old, or the indicator has not changed colour: do not use those tools."
+    },
+    {
+      "title": "Removing old polish",
+      "text": "The client rests one foot on the towel on your knee. Place a pad soaked in remover on the big toenail, press for a few seconds and slide it from the base to the tip in one movement. In the corners, go over with an orange stick wrapped in cotton wool.",
+      "why": "<b>Why before the water:</b> yellow colour, a lifted nail or a mark can hide under polish. You only see them on a clean nail, before you decide how to go on.",
+      "check": "All ten nails are clean, including at the sides.",
+      "stop": "Under the polish the nail is thick, yellow, crumbling or lifted: do not coat it, carry on with the skin only and refer her (see 18.19)."
+    },
+    {
+      "title": "A short soak",
+      "text": "Check the water with a thermometer or on your wrist, then ask the client to dip one toe in. The water should be lukewarm and pleasant. Both feet in the water for a few minutes, until the hard skin on the heel looks slightly whitish and feels softer.",
+      "why": "<b>Why short:</b> a long soak causes [[maceration]]. Skin that is too soft tears under the file, and you cannot see where the dead skin ends and the live skin starts.",
+      "check": "The skin on the heel and the ball of the foot has softened, but is not wrinkled and completely white.",
+      "stop": "The client says the water is too hot, or the skin turns red: add cold water or take the feet out."
+    },
+    {
+      "title": "Cutting the nails straight across",
+      "text": "Take one foot out, dry it well, including between the toes, and rest it on the towel. Hold the toe between the thumb and index finger of your non-working hand. Cut the [[free edge]] in several small, straight cuts, from side to side, not one big cut. The corners stay visible, above the skin at the side.",
+      "why": "<b>Why straight and not rounded:</b> a corner cut deep and rounded grows into the skin. This is the most common route to an ingrown toenail.",
+      "check": "The edge is straight, roughly level with the tip of the toe, and the corners can be seen above the skin.",
+      "stop": "The clippers do not go in easily because the nail is too thick, or the corner is already buried in the skin: do not dig, leave it and refer her to a podiatrist."
+    },
+    {
+      "title": "Filing the edge",
+      "text": "A fine file, at a slight angle under the edge. File in one direction, from the side to the centre, only to smooth the edge and take off the sharp point at the corner. Do not file into the side of the nail.",
+      "why": "<b>Why only the point:</b> a sharp point at the corner catches on socks and scratches the next toe. Filing into the side creates the same deep corner you were trying to avoid.",
+      "check": "Run a finger over the edge: it is smooth, and the corners are slightly softened but not rounded.",
+      "stop": "The client feels heat or pain: stop filing that nail."
+    },
+    {
+      "title": "Pushing back the skin around the nail",
+      "text": "Apply a drop of cuticle softener at the base of each nail. Hold the rounded pusher or an orange stick like a pencil, almost flat on the plate, and push back the [[cuticle]] in small movements from the centre to the sides. Do not cut the skin around the nail.",
+      "why": "<b>Why not cut:</b> the [[nail fold]] is the seal that protects the root of the nail from bacteria and fungi. On the foot, which spends all day in a damp shoe, a cut in it easily becomes infected.",
+      "check": "The fold has moved back slightly, and you can see a thin, clear strip of dead skin on the plate.",
+      "stop": "A spot of blood appears: stop, press with sterile gauze, apply antiseptic, and the tool goes for [[sterilisation]]. Write it on her record card."
+    },
+    {
+      "title": "Smoothing hard skin with a file",
+      "text": "Dry the heel a little with a towel. Your non-working hand holds the foot from above, over the toes. A [[foot file]] with a new abrasive pad lies flat on the heel, and you move it in long strokes in one direction, with light pressure, following the curve of the heel. Every few strokes, stop and run your palm over the skin.",
+      "why": "<b>Why a file and not a blade:</b> a hard skin blade takes off too much at once and injures live skin. Authorities that regulate pedicures also say to smooth hard skin, not remove it. After heavy removal the skin also builds up again faster.",
+      "check": "The skin feels smooth, is an even colour with the skin around it, and a thin, protective layer is left.",
+      "stop": "The skin turns pink, shiny or warm, or the client says it burns: stop in that area. You see a dark mark or a spot inside the hard skin: do not file it, and refer her."
+    },
+    {
+      "title": "Exfoliant and rinsing",
+      "text": "Apply a foot exfoliant to the foot and the lower leg, in circles from the toes up to the knee. Remove it with a damp towel, or dip the foot in the water and dry it well, especially between the toes.",
+      "why": "<b>Why dry between the toes:</b> moisture left between the toes inside a sock encourages fungus and makes the skin peel.",
+      "check": "The skin is smooth, with no grains left, and dry between all the toes.",
+      "stop": "The lower leg is red or stings from the grains: rinse and skip the exfoliant on the lower leg."
+    },
+    {
+      "title": "Massaging the foot and lower leg",
+      "text": "Apply massage cream or oil. Hold the foot in both hands, thumbs on the sole. Circles with the thumbs from the heel to the toes, a gentle pull on each toe, and long strokes from the ankle up to the knee. 5–10 minutes for both feet.",
+      "why": "<b>Why towards the knee:</b> stroking upwards follows the flow of blood back to the heart and is relaxing. Firm pressure on the lower leg does not suit [[varicose veins]] or pregnancy.",
+      "check": "The muscles are soft, the feet are warm and the client is relaxed.",
+      "stop": "Pain, raised veins, a swollen, warm lower leg or broken skin: skip that area and massage only the foot with light stroking."
+    },
+    {
+      "title": "Polish",
+      "text": "Wipe the plate with a pad and remover to take off oil. New toe separators between the toes. A thin base coat, two thin coats of colour and a top coat. For each coat: one stroke down the centre and one down each side, and a thin, clean line next to the skin.",
+      "why": "<b>Why a line next to the skin:</b> polish that touches the skin lifts quickly. On the toes the shoe also presses on the tip, and a thick coat smudges and does not dry.",
+      "check": "The coat is smooth, with no bubbles, and the skin around the nail is clean.",
+      "stop": "Polish on the skin: clean it at once with an orange stick dipped in remover, before the coat dries."
+    },
+    {
+      "title": "After the client: foot bath, tools and log",
+      "text": "The liner from the foot bath goes into the bin, and you wipe and disinfect the foot bath following 20.19. Metal tools go into a closed container marked \"used\". Then clean them with soap, water and a brush, rinse, dry with disposable paper, and pass them on for [[high-level disinfection]] or [[sterilisation]] according to the type of contact. File, abrasive pads, orange stick and separators go into the bin, or to the client.",
+      "why": "<b>Why clean first:</b> disinfectant does not get through skin residue. A tool that has not been cleaned is not really disinfected, even if it sat in the container. A tool that had blood on it goes for sterilisation in every case.",
+      "check": "The foot bath is dry and recorded in the [[cleaning log]], the used tools are in the closed container, and the station is ready for the next client."
+    }
+  ],
+  "after": {
+    "items": [
+      "Foot cream every evening, on the heel and the ball of the foot, but not between the toes",
+      "Dry well between the toes after a shower",
+      "Do not cut hard skin at home, and do not use a blade or razor on hard skin",
+      "Cut the nails straight across, not too short, and do not dig into the corners",
+      "Redness, heat, swelling or pain next to a nail in the two days after: see a podiatrist or her GP, and let you know"
+    ],
+    "why": "<b>Why:</b> cream stops the hard skin drying out and cracking. Moisture between the toes encourages fungus. Cutting at home is the most common cause of a wound and infection on the foot."
+  },
+  "doctor": "Refer her to her GP or an HCPC-registered [[podiatrist]] if you see: a wound, a bleeding crack or an open blister. The side of a nail red, swollen, painful or with pus. A thick, yellow or crumbling nail. Peeling and cracks between the toes. A corn or a painful spot inside hard skin. A dark mark on the skin or a new dark band in the nail. Redness, heat or swelling that is getting worse after the treatment (if it is urgent, NHS 111, NHS 24 in Scotland).",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 4–6 weeks. That is how long it takes the nail to grow and the hard skin to build up again."
+      ],
+      [
+        "Records you must keep",
+        "At every treatment: the condition of the skin and nails, where there is hard skin, whether there was a scratch and what you advised. Photos only with written consent."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> you will see whether the hard skin is reducing from visit to visit, and if there is a complaint, the records show what was there before the treatment."
+  },
+  "tip": "Clients want to \"take it all off\" the heel. Explain that hard skin is a reaction to pressure, and if you remove all of it, it comes back thicker. A smooth heel with a thin layer and cream every evening lasts longer than a pink heel burnt by the file.",
+  "glossary": [
+    [
+      "callus",
+      "A thick, slightly yellow layer of dead skin where the foot is pressed or rubbed, such as the heel and the ball of the foot. Also called hard skin. In a cosmetic pedicure you smooth it with a file, you do not cut it."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin hard rubbing or a scratch more easily leaves a dark mark."
+    ],
+    [
+      "PIH",
+      "A dark mark left after rubbing, an injury or irritation of the skin. Common on darker skin and can last for months, including on the top of the foot and the ankle."
+    ],
+    [
+      "athlete's foot",
+      "A fungal infection of the skin, mainly between the toes: white peeling, cracks, itching and sometimes a smell. It is contagious. Refer her to a pharmacist or her GP, and do not treat the area."
+    ],
+    [
+      "onychomycosis",
+      "A fungal infection of the nail: thick, yellow, white or grey, crumbling or lifting, usually on the big toe. It is contagious. A beauty therapist does not diagnose it, treat it or coat it."
+    ],
+    [
+      "podiatrist",
+      "A health professional registered with the Health and Care Professions Council (HCPC) who treats problems of the foot: corns, ingrown toenails, fungal infection, wounds and the diabetic foot. In the UK \"podiatrist\" and \"chiropodist\" are protected titles. A beauty therapist never presents herself as either."
+    ],
+    [
+      "ingrown toenail",
+      "The corner of the nail growing into the skin at the side. When the side is red, swollen, painful or has pus, it is inflamed, and the treatment is for a podiatrist or a doctor."
+    ],
+    [
+      "corn",
+      "A small, round patch of hard skin with a hard core in the centre that presses inwards and hurts. Usually on a toe, between the toes or under the ball of the foot. Treating it is a job for a podiatrist."
+    ],
+    [
+      "viral wart",
+      "A harmless growth on the skin caused by a virus, and contagious. On the foot it looks like rough skin, sometimes with small black dots, and it breaks the lines of the skin. Do not touch it, refer her."
+    ],
+    [
+      "poor circulation",
+      "Blood reaching the feet slowly. Signs: cold, pale or bluish feet, thin, shiny skin, wounds that heal slowly. A small wound here heals badly."
+    ],
+    [
+      "varicose veins",
+      "Widened, twisting veins on the legs, blue and raised under the skin. Blood flows slowly in them, and pressure or heat on them puts a strain on them."
+    ],
+    [
+      "whirlpool foot spa",
+      "A foot bath with jets and pipes that swirl the water. The hygiene specification this book follows (1.16) does not allow it, because dirt and bacteria build up in the pipes and do not come out with cleaning."
+    ],
+    [
+      "single-use foot bath liner",
+      "A plastic liner that lines the foot bath and is thrown away after every client. The water does not touch the bath itself."
+    ],
+    [
+      "maceration",
+      "Skin that has been in water too long: white, wrinkled and very soft. Skin like this tears easily under the file, so you do not soak for long."
+    ],
+    [
+      "free edge",
+      "The part of the nail that sticks out beyond the toe. This is the part you cut and file."
+    ],
+    [
+      "cuticle",
+      "A thin, clear layer of dead skin that sticks to the nail plate near the base. This is what you push back and lift gently off the plate."
+    ],
+    [
+      "nail fold",
+      "The live skin that covers the base of the nail and its sides. It is the seal that protects the root of the nail, and you do not cut it."
+    ],
+    [
+      "foot file",
+      "A wide file with a handle for hard skin. Best used with single-use abrasive pads that stick onto a metal base and are changed for every client."
+    ],
+    [
+      "high-level disinfection",
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as toenail clippers and pushers. Clean the tool with soap, water and a brush before you disinfect it."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria, viruses and spores, in an autoclave or a dry heat oven. Required for every tool that has penetrated the skin or had blood on it. The tools are packed in a pouch with a date and a colour indicator."
+    ],
+    [
+      "cleaning log",
+      "A sheet or file where you record, after every client, when the foot bath was cleaned and disinfected, with what and by whom. In an inspection it shows the procedure is really carried out."
+    ]
+  ],
+  "purpose": "To care for healthy skin and nails on the foot: a nail cut straight across, hard skin smoothed without cutting, and soft, clean feet.",
+  "sources": [
+    "Ministry of Health uniform specification for item 1.4a (Israel; manicure and pedicure): foot baths, single-use liners, disinfection and sterilisation",
+    "Business Licensing Regulations (proper sanitary conditions for non-medical businesses treating the human body) (Israel, 1992)",
+    "Regulation of Health Professions Law (Israel, 2008): podiatry as a regulated profession, and the Fifth Schedule (ingrown toenail, diabetic foot, corns)",
+    "California Board of Barbering and Cosmetology: advice on safe pedicures, smoothing rather than removing hard skin, ban on razor tools for hard skin (for comparison, not Israeli law)",
+    "Vugia and colleagues, 2005: bacteria in 29 of 30 whirlpool foot spas in salons (PMC3320319)",
+    "Winthrop and colleagues, 2002: salon outbreak, shaving the legs as a risk factor",
+    "DermNet and NHS: fungal nail infection, risk groups, and people with diabetes seeing a doctor",
+    "General professional knowledge of pedicure technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "60 minutes"
+    ],
+    [
+      "Depth",
+      "Dead skin and nail plate only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Fine. Pregnancy in the stricter column, breastfeeding as the table shows"
+    ],
+    [
+      "Frequency",
+      "Every 4–6 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Taking off all the hard skin until the heel is pink",
+      "Smooth until the skin feels smooth, and leave a thin layer."
+    ],
+    [
+      "Cutting the big toenail rounded and deep at the corners",
+      "Several small, straight cuts, and the corners stay above the skin."
+    ],
+    [
+      "A quarter of an hour's soak \"so it is soft\"",
+      "A few minutes is enough. Skin that is too soft tears under the file."
+    ],
+    [
+      "Not drying between the toes",
+      "Dry every gap with a towel, and do not put cream there."
+    ],
+    [
+      "Skipping the foot check on a regular client",
+      "Check every time. Fungal infection, wounds and ingrown toenails start quietly."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"First I look at your feet, then lukewarm water. I smooth the hard skin with a file, I do not cut it.\""
+    ],
+    [
+      "During",
+      "\"If the water is too hot or something stings on your heel, tell me and I will stop. It should not hurt.\""
+    ],
+    [
+      "After",
+      "\"Cream on your heels every evening, and dry well between your toes. That way your skin stays soft until I see you again.\""
+    ]
+  ]
+}

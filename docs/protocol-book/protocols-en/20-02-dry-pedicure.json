@@ -1,0 +1,324 @@
+{
+  "id": "20-02-dry-pedicure",
+  "chapter": 20,
+  "chapterTitle": "Pedicure (cosmetic only, with podiatrist referrals)",
+  "number": "20.2",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Dry pedicure",
+  "subtitle": "A pedicure with no foot bath and no soaking: softener on the hard skin, filing on dry skin, wiping with a warm towel. Suits a client who does not want to soak, a salon with no foot bath, and before gel on the toes.",
+  "tags": [
+    "Depth: dead skin and nail plate only",
+    "45 minutes",
+    "All skin types",
+    "Every 4–6 weeks"
+  ],
+  "what": {
+    "text": "Instead of water, you apply a professional softener to the hard skin, wait following the manufacturer, and smooth it with a file when the skin is almost dry. You cut the nails and push back the cuticles without soaking. You wipe the feet with a warm, damp, single-use towel and finish with cream and polish.",
+    "why": "<b>Why it works:</b> on dry skin you can see exactly where the dead skin ends, and the file does not tear skin that is too soft. The plate does not swell with water, so polish and gel stick better. And with no foot bath, there is no shared water."
+  },
+  "suits": [
+    "A client who does not want to, or cannot, soak her feet",
+    "A salon or station with no foot bath, or a treatment in the client's home",
+    "Before gel polish on the toes (see 20.13)",
+    "Light to moderate hard skin, with no bleeding cracks",
+    "All skin tones, and a client who is pregnant or breastfeeding"
+  ],
+  "contra": {
+    "items": [
+      "A wound, a bleeding crack, an open blister or a cut on the foot: do not treat until the skin has closed",
+      "White peeling and itching between the toes ([[athlete's foot]]): do not treat, and refer her to a pharmacist or her GP",
+      "A thick, yellow or crumbling nail (suspected [[onychomycosis]], a fungal nail infection): do not cut or coat it, and refer her (see 18.19)",
+      "A red, painful nail side, a wart or a corn: do not touch, and refer her to an HCPC-registered [[podiatrist]] (see 20.14 and 20.15)",
+      "A known allergy to an ingredient in the softener: choose another product or work without softener"
+    ],
+    "why": "<b>Why:</b> callus softener is active and stings on broken skin. Filing infected skin spreads fungi and warts to the rest of the foot.",
+    "adapt": [
+      "Diabetes or weak sensation: no callus softener at all. Work following 20.8, in the stricter column, with moisturising cream only",
+      "Very thick hard skin: one dry pedicure will not be enough, move to a programme of several visits (20.4)",
+      "Pregnancy and breastfeeding: fine, but only an acid-free softener. Check the ingredient list, and if you are not sure, work with moisturising cream. Choose a softener without a strong scent if she has nausea"
+    ]
+  },
+  "adjust": {
+    "intro": "In a dry pedicure the strength comes from the softener and the file, so that is where you adjust. Decide the group from the forms, the foot check and the [[Fitzpatrick scale]]. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Diabetes, weak sensation or circulation, blood-thinning medicines, thin skin, skin that reacts to products, darker skin (Fitzpatrick IV–VI) on the top of the foot, pregnancy.",
+      "m": "Healthy feet with light to moderate hard skin.",
+      "r": "Thick hard skin in a regular client who has responded well to the softener."
+    },
+    "rows": [
+      [
+        "Callus softener",
+        "A short time within the manufacturer's range, or moisturising cream instead",
+        "Following the manufacturer",
+        "Following the manufacturer, at the top of the range"
+      ],
+      [
+        "Where to apply it",
+        "Only on the hard skin itself",
+        "Heel and ball of the foot",
+        "Heel, ball of the foot and the edge of the big toe"
+      ],
+      [
+        "Filing",
+        "Gentle, a few passes only",
+        "Gentle to medium",
+        "Medium, then gentle"
+      ],
+      [
+        "Work on the cuticle",
+        "Pushing back with an orange stick only",
+        "Pushing back with a rounded pusher",
+        "Pushing back and lifting dead skin off the plate"
+      ],
+      [
+        "Wiping",
+        "A lukewarm towel, checked on your wrist",
+        "A warm towel",
+        "A warm towel"
+      ],
+      [
+        "Interval between treatments",
+        "4–6 weeks",
+        "4–6 weeks",
+        "3–4 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> the softener breaks down dead skin, and on thin or sensitive skin it goes on working on the live skin too. On darker skin, hard rubbing on the top of the foot leaves [[PIH]]. With weak sensation, the client will not tell you the towel is too hot."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When she books",
+        "Ask her not to shave her legs before the treatment, and to come in open shoes."
+      ],
+      [
+        "Before you start",
+        "Consultation form and nail form. Ask about allergy to creams and skincare products."
+      ]
+    ],
+    "why": "<b>Why:</b> softener on a lower leg with shaving cuts stings. You find an allergy to an ingredient by asking, not after the skin is red."
+  },
+  "equipment": [
+    "A chair, a footrest, clean towels and disposable paper",
+    "Wipes for cleaning the foot, and small towels that are single-use or laundered for each client",
+    "A professional callus softener, cling film or single-use plastic socks",
+    "A [[foot file]] with single-use abrasive pads",
+    "Sterilised toenail clippers and rounded pusher, new orange sticks and file",
+    "Foot cream, cuticle oil, base coat, polish and top coat",
+    "Disposable gloves, sterile gauze and a skin antiseptic"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the feet",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. The client sits in the chair with her feet resting on a clean towel on the footrest. In good light, check the foot from above and below, the heel, between all the toes (spread them gently with your fingers), every nail, and the lower leg up to the knee.",
+      "why": "<b>Why check before you start:</b> after softener and filing the skin is white and dusty, and a small wound, a crack or peeling between the toes is almost invisible. What you find now decides whether you treat, how, or whether you refer.",
+      "check": "The forms are complete and signed. There is no wound, bleeding crack, open blister, white peeling between the toes, thick or discoloured nail, red nail side, or shaving cuts on the lower leg.",
+      "stop": "You find something on the \"when not to treat\" list: do not start. Explain to the client what you saw and who to see, and write it on her record card."
+    },
+    {
+      "title": "Preparing the station and cleaning the feet",
+      "text": "Wash your hands and put on gloves. Open the pouch of sterilised tools in front of the client. Clean each foot with a wipe or a pad with a skin cleanser, from the toes to the heel, and between the toes too.",
+      "why": "<b>Why clean when there is no water:</b> without soaking, cleaning is what takes sweat and dirt off the skin before tools touch it.",
+      "check": "The feet are clean and dry, and the tools were opened in front of the client.",
+      "stop": "A tool pouch with no date or with an indicator that has not changed: do not use it."
+    },
+    {
+      "title": "Softener on the hard skin",
+      "text": "Apply a thin layer of softener only on the hard skin: the heel, the ball under the toes, and the side of the big toe if there is hard skin there. Not between the toes and not on the top of the foot. Wrap in cling film or a plastic sock, and wait following the manufacturer. Meanwhile, work on the nails.",
+      "why": "<b>Why only on the hard skin:</b> the softener breaks down dead skin. On thin skin it stings and peels live skin, and between the toes it stays damp and causes irritation.",
+      "check": "The product is only on the thick areas, and the wrap is closed.",
+      "stop": "Burning, tingling or redness: remove it at once with a damp towel and carry on without softener."
+    },
+    {
+      "title": "Cutting and filing without soaking",
+      "text": "While the softener works: cut each nail straight across in several small cuts, from side to side, with the corners left above the skin. Then gently file the edge in one direction.",
+      "why": "<b>Why this is easier dry:</b> a dry nail is hard and cuts in a clean line, without splitting into layers. You can see the side and the corner well.",
+      "check": "The edge is straight and smooth, and the corners are visible.",
+      "stop": "A very thick nail the clippers will not go into: leave it and refer her to a podiatrist."
+    },
+    {
+      "title": "Pushing back the cuticle",
+      "text": "A drop of cuticle softener at the base of the nail, wait a few seconds, and push back with an orange stick or a rounded pusher, almost flat on the plate, from the centre to the sides. Lift only [[cuticle]] that has stuck to the plate.",
+      "why": "<b>Why no cutting:</b> without soaking, the skin around the nail is harder, and the temptation to cut is greater. The [[nail fold]] is live skin, and a cut in it opens a way in for infection.",
+      "check": "You can see a clean plate near the base, and the fold is intact.",
+      "stop": "A spot of blood: press with sterile gauze, apply antiseptic, and the tool goes for [[sterilisation]]."
+    },
+    {
+      "title": "Unwrapping and filing the hard skin",
+      "text": "Remove the wrap and wipe off the softener with a damp towel, following the manufacturer's instructions. Wait until the skin is almost dry. Your non-working hand holds the foot from above. A [[foot file]] flat on the heel, long strokes in one direction with light pressure, and check by touch every few strokes.",
+      "why": "<b>Why on almost dry skin:</b> the softened dead skin comes away as a fine white powder, and the live skin underneath stays intact. On very wet skin the file tears rather than smooths.",
+      "check": "A white powder comes away, and the skin feels smooth and is an even colour.",
+      "stop": "The skin is pink, shiny or warm, or the client feels burning: stop in that area."
+    },
+    {
+      "title": "Wiping with a warm towel",
+      "text": "A small, damp, warm towel, checked first on your wrist. Wrap the foot in it for a few seconds, then wipe from the toes to the heel, including between the toes. Dry with a dry towel.",
+      "why": "<b>Why a towel for each client:</b> a shared towel carries dead skin, fungi and warts. It is single-use or washed after every client.",
+      "check": "No softener or powder is left, and the skin is dry between the toes."
+    },
+    {
+      "title": "Cream, a short massage and polish",
+      "text": "Foot cream on the sole and the heel, not between the toes. A short massage with thumb circles from the heel to the toes. Wipe the oil off the plate, new toe separators, and thin coats of polish with a clean line next to the skin.",
+      "why": "<b>Why wipe before polish:</b> oil and cream on the plate stop the polish from gripping, and it peels within days.",
+      "check": "The feet are soft, the polish is smooth and the skin around it is clean.",
+      "stop": "Polish on the skin: clean it at once with an orange stick and remover."
+    },
+    {
+      "title": "After the client: station, tools and log",
+      "text": "Used towels go to the laundry, and the surface and footrest are wiped with disinfectant. Metal tools go into a closed container marked \"used\". Then clean them with soap, water and a brush, rinse, dry with disposable paper, and pass them on for [[high-level disinfection]] or [[sterilisation]] according to the type of contact. File, abrasive pads, orange stick and separators go into the bin, or to the client.",
+      "why": "<b>Why clean first:</b> disinfectant does not get through skin residue. A tool that has not been cleaned is not really disinfected, even if it sat in the container. A tool that had blood on it goes for sterilisation in every case.",
+      "check": "The surface is clean, the used tools are in the closed container, and the station is ready for the next client."
+    }
+  ],
+  "after": {
+    "items": [
+      "Foot cream every evening on the heel and the ball of the foot",
+      "Dry well between the toes after a shower, and do not put cream there",
+      "Do not cut or scrape hard skin at home",
+      "Burning or redness where the softener was: rinse with water and contact you"
+    ],
+    "why": "<b>Why:</b> skin that has been smoothed only stays smooth if it does not dry out. Irritation from the softener usually passes after rinsing, and if it does not, you need to know before the next treatment."
+  },
+  "doctor": "Refer her to her GP or an HCPC-registered [[podiatrist]] if you see: a wound, a bleeding crack or an open blister. A thick, yellow or crumbling nail. A red, swollen nail side. Peeling and itching between the toes. A wart. Burning, redness or blisters from the softener that do not pass within 48 hours.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 4–6 weeks, like an ordinary pedicure. Before summer you can bring it a little closer."
+      ],
+      [
+        "Records you must keep",
+        "Which softener, for how long, how the skin reacted, and the state of the hard skin in each area."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> next time you will know whether to lengthen or shorten the softener time, and whether the skin reacted to a particular ingredient."
+  },
+  "tip": "A dry pedicure particularly suits a client who comes for gel on her toes. The plate has not absorbed water, and the gel grips it better. Offer it as the default before gel, and keep soaking for a spa pedicure.",
+  "glossary": [
+    [
+      "athlete's foot",
+      "A fungal infection of the skin, mainly between the toes: white peeling, cracks, itching and sometimes a smell. It is contagious. Refer her to a pharmacist or her GP, and do not treat the area."
+    ],
+    [
+      "onychomycosis",
+      "A fungal infection of the nail: thick, yellow, white or grey, crumbling or lifting, usually on the big toe. It is contagious. A beauty therapist does not diagnose it, treat it or coat it."
+    ],
+    [
+      "podiatrist",
+      "A health professional registered with the Health and Care Professions Council (HCPC) who treats problems of the foot: corns, ingrown toenails, fungal infection, wounds and the diabetic foot. In the UK \"podiatrist\" and \"chiropodist\" are protected titles. A beauty therapist never presents herself as either."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin hard rubbing or a scratch more easily leaves a dark mark."
+    ],
+    [
+      "PIH",
+      "A dark mark left after rubbing, an injury or irritation of the skin. Common on darker skin and can last for months, including on the top of the foot and the ankle."
+    ],
+    [
+      "foot file",
+      "A wide file with a handle for hard skin. Best used with single-use abrasive pads that stick onto a metal base and are changed for every client."
+    ],
+    [
+      "cuticle",
+      "A thin, clear layer of dead skin that sticks to the nail plate near the base. This is what you push back and lift gently off the plate."
+    ],
+    [
+      "nail fold",
+      "The live skin that covers the base of the nail and its sides. It is the seal that protects the root of the nail, and you do not cut it."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria, viruses and spores, in an autoclave or a dry heat oven. Required for every tool that has penetrated the skin or had blood on it. The tools are packed in a pouch with a date and a colour indicator."
+    ],
+    [
+      "high-level disinfection",
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as toenail clippers and pushers. Clean the tool with soap, water and a brush before you disinfect it."
+    ],
+    [
+      "cleaning log",
+      "A sheet or file where you record, after every client, when the foot bath was cleaned and disinfected, with what and by whom. In an inspection it shows the procedure is really carried out."
+    ],
+    [
+      "callus",
+      "A thick, slightly yellow layer of dead skin where the foot is pressed or rubbed, such as the heel and the ball of the foot. Also called hard skin. In a cosmetic pedicure you smooth it with a file, you do not cut it."
+    ]
+  ],
+  "purpose": "To smooth hard skin and care for the nails without soaking, while the dead skin and the live skin can be seen clearly.",
+  "sources": [
+    "Ministry of Health uniform specification for item 1.4a (Israel; manicure and pedicure): foot baths, single-use liners, disinfection and sterilisation",
+    "California Board of Barbering and Cosmetology: advice on safe pedicures, smoothing rather than removing hard skin, ban on razor tools for hard skin (for comparison, not Israeli law)",
+    "DermNet and NHS: fungal nail infection, risk groups, and people with diabetes seeing a doctor",
+    "General professional knowledge of pedicure technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Dead skin and nail plate only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Fine, with an acid-free softener"
+    ],
+    [
+      "Frequency",
+      "Every 4–6 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Putting softener on the whole foot",
+      "Only on the thick skin. The top of the foot and between the toes stay without it."
+    ],
+    [
+      "Filing straight after wiping, while the skin is wet",
+      "Wait until the skin is almost dry, and then it comes away as powder."
+    ],
+    [
+      "Leaving the softener on longer than the label says",
+      "Work within the manufacturer's range, and at the low end in the stricter column."
+    ],
+    [
+      "One towel for several clients",
+      "A towel for each client, single-use or laundered."
+    ],
+    [
+      "Cutting hard skin next to the nail because it has not softened",
+      "Leave it for the next visit, and oil it."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"No water today. I put softener on your heel and wrap it, and meanwhile I work on your nails.\""
+    ],
+    [
+      "During",
+      "\"If the softener burns or tingles, tell me straight away and I will take it off.\""
+    ],
+    [
+      "After",
+      "\"Your heel is smooth now. Cream every evening, and it will last until next time.\""
+    ]
+  ]
+}
