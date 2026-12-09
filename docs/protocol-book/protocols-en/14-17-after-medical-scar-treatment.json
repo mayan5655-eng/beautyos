@@ -1,0 +1,268 @@
+{
+  "id": "14-17-after-medical-scar-treatment",
+  "chapter": 14,
+  "chapterTitle": "Before events, through the seasons and after procedures",
+  "number": "14.17",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "After medical scar treatment",
+  "subtitle": "A client having a course of scar treatments with a doctor: calming and sun protection between treatments, and keeping the acne quiet so that no new scars form.",
+  "tags": [
+    "Depth: skin surface only",
+    "50 minutes",
+    "All skin types, with care",
+    "Between clinic treatments"
+  ],
+  "what": {
+    "text": "Deep acne scars ([[atrophic acne scars]]) are a doctor's field. If the client is having a course like this, your role is different: to calm the skin between treatments, keep up the sun protection, and treat acne that is still active so that no new scars form. [[post-acne marks]], red or brown, are not scars either, and there you do have something to offer.",
+    "why": "<b>Why it works:</b> every inflamed spot that is squeezed or left untreated can leave a new scar, and undo part of what the doctor has built. Skin between medical treatments is sensitive to sun and irritation. A calming treatment, quiet acne and daily protection keep the result."
+  },
+  "suits": [
+    "A client having a course of scar treatments with a doctor, whose doctor has told her a gentle facial is allowed",
+    "Skin with red or brown marks after acne",
+    "Mild acne that is still active alongside the scars",
+    "Pregnancy and breastfeeding, in the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "The skin in the treated area has not healed yet, or the time her doctor gave her has not passed: do not treat the area",
+      "Acne with [[cysts]], or acne that is leaving new scars: refer her to a dermatologist, because this needs medical treatment",
+      "An infection, an open wound, an active cold sore (herpes) or a rash: do not treat the area, and send her back to the doctor",
+      "Strong acne tablets (isotretinoin (e.g. Roaccutane)) now or in the last six months: no exfoliation, no extractions and no waxing, because the skin is thin and tears easily. Gentle treatment only"
+    ],
+    "why": "<b>Why:</b> acne that is still causing scars is the first reason to see a doctor. A cosmetic treatment does not stop it, and only delays the right treatment.",
+    "adapt": [
+      "Darker skin: the stricter column, because irritation leaves a mark that hides the improvement",
+      "Red marks after acne: no heat and no rubbing, calming only",
+      "Pregnancy and breastfeeding: allowed, in the stricter column. A gentle classic facial, no acids and no devices"
+    ]
+  },
+  "adjust": {
+    "intro": "When you can treat after each medical treatment is set by the instructions the client was given by her doctor. The table sets what you do between treatments. Decide on the column by the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), red marks, sensitive skin, a medical treatment in the last few weeks, isotretinoin tablets in the last six months, pregnancy and breastfeeding.",
+      "m": "Fair to medium skin, with no active acne, midway between treatments.",
+      "r": "Thick, oily skin that has had treatments with you with no reaction."
+    },
+    "rows": [
+      [
+        "When to treat",
+        "As her treating doctor told the client, and only once the skin has healed",
+        "As her treating doctor told the client",
+        "As her treating doctor told the client"
+      ],
+      [
+        "Extractions",
+        "None, or a single blackhead that comes out with a touch",
+        "Superficial blackheads only, away from the treated area",
+        "Superficial blackheads, away from the treated area"
+      ],
+      [
+        "Exfoliation",
+        "None",
+        "A gentle enzyme, only if the doctor has said it is allowed",
+        "A gentle enzyme, only if the doctor has said it is allowed"
+      ],
+      [
+        "Heat and steam",
+        "None",
+        "A short lukewarm towel",
+        "A lukewarm towel"
+      ],
+      [
+        "Mask",
+        "Calming",
+        "Calming or hydrating",
+        "According to the skin type"
+      ],
+      [
+        "Sun protection",
+        "Every morning, tinted",
+        "Every morning",
+        "Every morning"
+      ]
+    ],
+    "why": "<b>Why:</b> skin having scar treatments is always at some stage of healing. More irritation triggers [[PIH]] and red marks, which hide the improvement. So in the stricter column you do little."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask when her last clinic treatment was, when the next one is, and what she was told about treatments, exfoliation and sun."
+      ],
+      [
+        "Before you start",
+        "Mark the treated areas and the active spots on the {{form:skin-assessment}}."
+      ]
+    ],
+    "why": "<b>Why:</b> your treatment needs to fit into the clinic's schedule, not clash with it."
+  },
+  "equipment": [
+    "A gentle cleanser for acne-prone skin",
+    "Pads and sponges",
+    "Disposable gloves and gauze",
+    "A calming mask",
+    "A fragrance-free calming serum",
+    "A light moisturiser that does not block pores",
+    "Sunscreen SPF 30 or higher, tinted and untinted"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, forms and assessment",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. Complete the {{form:skin-assessment}} together: the treated areas, dates, active acne, and red or brown marks.",
+      "why": "<b>Why tell them apart:</b> a depressed scar belongs to the doctor. A red or brown mark, and an active spot, are yours.",
+      "check": "The time she was given has passed, and the skin has healed.",
+      "stop": "Cysts, new scars or an area that has not healed: do not treat the area, and refer her."
+    },
+    {
+      "title": "Cleansing",
+      "text": "Gentle cleansing, with no rubbing, especially over red marks.",
+      "why": "<b>Why:</b> a red mark is small blood vessels that widened after the inflammation, and they react to friction. Rubbing keeps it red for longer.",
+      "check": "The skin is clean and no redder than before."
+    },
+    {
+      "title": "Active acne",
+      "text": "Extractions only as the table says, away from the treated area. Do not squeeze inflamed spots.",
+      "why": "<b>Why:</b> squeezing an inflamed spot is the quickest way to a new scar.",
+      "check": "The blackheads came out without leaving a mark.",
+      "stop": "Blood, pain, or a blackhead that does not come out after 2 attempts: leave it."
+    },
+    {
+      "title": "Calming",
+      "text": "A calming serum and a mask as the table says.",
+      "why": "<b>Why:</b> calm skin heals better and is less prone to marks.",
+      "check": "The skin is calm.",
+      "stop": "Stinging or itching: remove it."
+    },
+    {
+      "title": "Moisture and protection",
+      "text": "A light moisturiser and sunscreen. In the stricter column, tinted.",
+      "why": "<b>Why protection:</b> marks after acne darken in the sun, and skin between treatments is more sensitive to it.",
+      "check": "The skin is protected."
+    },
+    {
+      "title": "Coordination and records",
+      "text": "Write down: what was done, the areas treated at the clinic, and when the next treatment there is. Book her next visit so that it is not close to the medical treatment.",
+      "why": "<b>Why:</b> a treatment with you the day before a medical treatment can leave the skin irritated just when the doctor needs it calm.",
+      "check": "There are records and a coordinated appointment."
+    }
+  ],
+  "after": {
+    "items": [
+      "Keep following the clinic's instructions",
+      "Do not squeeze spots. Every squeeze can become a new scar",
+      "Sunscreen every morning",
+      "Gentle cleansing morning and evening, and after exercise",
+      "Active ingredients and home exfoliation only as the doctor said"
+    ],
+    "why": "<b>Why:</b> the doctor treats the scars that are already there. What she does at home decides whether new ones form."
+  },
+  "doctor": "Refer her to a dermatologist (through her GP) for: acne with [[cysts]], acne that is leaving new scars, or acne that is not under control. Send her back to the doctor who treated her for: an area that is not healing, signs of infection, a cold sore, a new dark mark or redness that does not go away.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 3–4 weeks, coordinated with the clinic treatments and not close to them."
+      ],
+      [
+        "Records you must keep",
+        "The dates of the medical treatments as she passed them on, what she was told, what you did, and how the skin reacted."
+      ]
+    ],
+    "why": "<b>Why:</b> when the client works with both you and a doctor, the records stop the treatments clashing."
+  },
+  "tip": "Explain to the client the difference between a scar and a red or brown mark. Many think every mark is a scar, and lose heart. Marks usually fade with time and protection, and that gives her a reason to keep going.",
+  "glossary": [
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "PIH",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ],
+    [
+      "atrophic acne scars",
+      "Acne scars that leave a dip in the skin: narrow and deep, wide with sharp edges, or wide with rounded edges. Treating them is medical."
+    ],
+    [
+      "post-acne marks",
+      "Flat red or brown patches left after a spot. They are not scars, and they usually fade with time, sun protection and gentle treatment."
+    ],
+    [
+      "cysts",
+      "Deep, painful lumps under the skin in severe acne. Do not squeeze them. They are for a dermatologist to treat."
+    ]
+  ],
+  "purpose": "To support the skin between medical scar treatments, keep the acne quiet and protect it from the sun.",
+  "sources": [
+    "A research review on marks and scars after acne: types of scars, the difference between a mark and a scar, scar treatments are medical",
+    "American Academy of Dermatology: active acne creates new scars, sun protection",
+    "DermNet: acne scars and post-inflammatory marks"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "50 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All, with care"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Between clinic treatments"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Promising an improvement in the scars",
+      "The scars belong to the doctor. You work on the marks and the acne."
+    ],
+    [
+      "Extracting inflamed spots",
+      "Only superficial blackheads, away from the treated area."
+    ],
+    [
+      "Booking a treatment the day before the medical treatment",
+      "Coordinate, and leave a gap."
+    ],
+    [
+      "Not sending severe active acne to a doctor",
+      "Acne that is creating new scars goes to a dermatologist."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"When is your next clinic treatment? We will book you in with me so that it is not too close.\""
+    ],
+    [
+      "During",
+      "\"I am not squeezing the red spots. Squeezing is exactly what makes a new scar.\""
+    ],
+    [
+      "After",
+      "\"The red and brown marks usually fade with time, especially when you protect your skin from the sun every morning. They are not scars.\""
+    ]
+  ]
+}

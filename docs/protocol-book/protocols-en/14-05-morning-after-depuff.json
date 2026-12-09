@@ -1,0 +1,258 @@
+{
+  "id": "14-05-morning-after-depuff",
+  "chapter": 14,
+  "chapterTitle": "Before events, through the seasons and after procedures",
+  "number": "14.5",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Morning-after depuffing",
+  "subtitle": "A client who arrives puffy after an evening event: cold, gentle drainage and moisture. No peel, no extractions and no heat.",
+  "tags": [
+    "Depth: skin surface only",
+    "30 minutes",
+    "All skin types",
+    "As needed"
+  ],
+  "what": {
+    "text": "A short treatment that reduces puffiness in the face and under the eyes for a while. You use only two tools: cold and [[lymphatic drainage]]. The skin gets moisture at the end, and no active ingredient at all.",
+    "why": "<b>Why it works:</b> after a short night, salt and alcohol, fluid builds up under the skin, mainly under the eyes. Cold narrows the blood vessels for a short time, and a light, slow touch helps the fluid flow towards the lymph nodes. The effect is temporary, and that is what you tell the client."
+  },
+  "suits": [
+    "Puffiness on the morning after an event, a short night or a flight",
+    "Mild puffiness under the eyes",
+    "Sensitive skin, including calm rosacea",
+    "Pregnancy and breastfeeding, in the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "Swelling on one side, swelling with pain, local heat or a red eye: do not treat, and refer her to her GP the same day, or to NHS 111 (NHS 24 in Scotland)",
+      "Swelling of the lips or tongue, or difficulty breathing: an emergency. Call 999 at once",
+      "An allergy to cold (cold urticaria), Raynaud's phenomenon or unusual sensitivity to cold: no cold, drainage only",
+      "A facial injection in the last few days: do not touch the area, as she was told at the clinic (14.13)",
+      "A temperature or acute illness, a blood clot now or in the past, or lymphoedema after cancer treatment: no drainage, and refer her to her GP to be checked (12.1)"
+    ],
+    "why": "<b>Why:</b> morning puffiness is symmetrical and passes. Swelling on one side, with pain or heat, can be an infection or an allergy. That is not a cosmetic treatment.",
+    "adapt": [
+      "Rosacea that flares in the cold: light cold from a distance, or no cold",
+      "Very dry skin: cold with fast movement and a rich mask at the end",
+      "Pregnancy and breastfeeding: allowed, in the stricter column. A light touch, and a half-sitting position"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide on the group by the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "Thin or sensitive skin, rosacea, very dry skin, pregnancy and breastfeeding.",
+      "m": "Normal skin with mild puffiness.",
+      "r": "Thick skin that is not sensitive and has already had cold with you."
+    },
+    "rows": [
+      [
+        "Cold",
+        "A chilled tool with fast movement, or a cool compress",
+        "Chilled tools in continuous movement",
+        "Chilled tools in continuous movement"
+      ],
+      [
+        "Time on each area",
+        "Brief touches",
+        "Short, keep moving",
+        "Short, keep moving"
+      ],
+      [
+        "Drainage pressure",
+        "A feather-light touch",
+        "Light",
+        "Light"
+      ],
+      [
+        "Under the eyes",
+        "A cool compress only",
+        "A cold tool and very light drainage",
+        "A cold tool and very light drainage"
+      ],
+      [
+        "Mask",
+        "Alginate or a calming sheet mask",
+        "Alginate or sheet eye masks",
+        "Alginate or sheet eye masks"
+      ],
+      [
+        "Products",
+        "Fragrance-free moisture",
+        "Moisture",
+        "Moisture"
+      ]
+    ],
+    "why": "<b>Why:</b> thin skin and sensitive skin are harmed by cold and friction more quickly. Drainage does not need pressure to work, so you lower the intensity without giving up the result."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When she phones",
+        "Ask whether the puffiness is on both sides, whether there is pain or a red eye, and whether she has had a facial injection recently."
+      ],
+      [
+        "On the day",
+        "Chill the tools in advance as the manufacturer directs, not in the freezer unless the manufacturer says so."
+      ]
+    ],
+    "why": "<b>Why:</b> the questions on the phone filter out swelling that needs a doctor, before she even arrives."
+  },
+  "equipment": [
+    "A gentle cleanser and pads",
+    "Chilled tools (globes, rollers or stones) or cold compresses",
+    "A hydrating serum",
+    "An alginate mask or sheet eye masks",
+    "A moisturiser and sunscreen SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Talk, forms and a look",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. Complete the {{form:skin-assessment}} together. Look at the puffiness: is it symmetrical, soft and painless?",
+      "why": "<b>Why:</b> ordinary morning puffiness is symmetrical and soft. Anything else goes to a doctor, not to the cold tools.",
+      "check": "The puffiness is on both sides, with no pain, redness or heat.",
+      "stop": "One side, pain, heat, a red eye or swollen lips: do not treat, and refer her."
+    },
+    {
+      "title": "Gentle cleansing",
+      "text": "Cleanse with soft movements and remove with a damp pad, without rubbing.",
+      "why": "<b>Why:</b> rubbing reddens, and the skin under the eyes is thin and reacts quickly.",
+      "check": "The skin is clean and calm."
+    },
+    {
+      "title": "Hydrating serum",
+      "text": "Apply a thin layer of hydrating serum. It also helps the tools glide.",
+      "why": "<b>Why:</b> a cold tool on dry skin catches and drags the skin.",
+      "check": "The tools glide easily."
+    },
+    {
+      "title": "Cold",
+      "text": "Move the cold tools from the centre outwards, in continuous movement. Under the eyes, very light touches, from the nose towards the temple.",
+      "why": "<b>Why keep moving:</b> cold in one place can harm the skin. Movement cools without harm.",
+      "check": "The skin is cool, not white.",
+      "stop": "White skin, pain or itching: stop and warm it with your palm."
+    },
+    {
+      "title": "Drainage",
+      "text": "[[lymphatic drainage]] with very light pressure: from the centre outwards, to the front of the ear, and from there down along the neck. Each movement slow and repeated. You know the routes from 12.1.",
+      "why": "<b>Why to the neck:</b> the fluid drains into the nodes in the neck. Drainage that does not reach there only moves it from side to side.",
+      "check": "The puffiness under the eyes has gone down.",
+      "stop": "Discomfort or redness: lighten the touch further or skip the area."
+    },
+    {
+      "title": "Mask and finish",
+      "text": "An alginate mask or sheet eye masks. Then a moisturiser and sunscreen.",
+      "why": "<b>Why a mask:</b> the mask holds the cold and the moisture for a few more minutes.",
+      "check": "The skin is fresh and not red."
+    }
+  ],
+  "after": {
+    "items": [
+      "Drink water and cut down on salt today",
+      "Sleep with the head slightly raised tonight",
+      "A cool compress at home, always wrapped, never ice straight on the skin",
+      "If the puffiness does not go down within a day or two, or appears on one side: see her GP"
+    ],
+    "why": "<b>Why:</b> the treatment reduces puffiness for a few hours. What she does today and tonight decides whether it comes back tomorrow."
+  },
+  "doctor": "Refer her to her GP for: swelling on one side, swelling with pain, heat or redness, a red or itchy eye, or puffiness that does not go down within a day or two. If it is urgent and she cannot get a GP appointment, she calls NHS 111 (NHS 24 in Scotland). Swelling of the lips or tongue, or difficulty breathing: an emergency, call 999 at once.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "As needed. Puffiness that comes back every morning with no clear reason is worth having checked by her GP."
+      ],
+      [
+        "Records you must keep",
+        "What the puffiness looked like, which tools you used, and whether there was any particular reason to refer her."
+      ]
+    ],
+    "why": "<b>Why:</b> puffiness that comes back again and again is information. The records show you when it is no longer just a morning after."
+  },
+  "tip": "Do not promise that the puffiness will not come back. Explain that the cold and drainage reduce it for hours, and that water, sleep and salt decide tomorrow. A client who understands this comes back, and is not disappointed.",
+  "glossary": [
+    [
+      "lymphatic drainage",
+      "A slow, very light massage, with rhythmic movements towards the lymph nodes in the neck and in front of the ear. It reduces puffiness for a while."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and rarely burns."
+    ],
+    [
+      "cold urticaria",
+      "An allergic reaction to cold: the skin swells and itches where it gets cold. A client with it does not have cold treatments."
+    ]
+  ],
+  "purpose": "To reduce puffiness for a while on the morning after an event, with cold, drainage and moisture only.",
+  "sources": [
+    "A research review of cold treatments for the face: temporary narrowing of blood vessels, the risk of leaving cold in one place, contraindications",
+    "American Academy of Dermatology and sources on the eye area: a cold compress for puffiness",
+    "A research review of lymphatic drainage: a light touch towards the nodes"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "30 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "As needed"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Treating swelling on one side",
+      "Swelling that is not symmetrical goes to a doctor."
+    ],
+    [
+      "Holding a cold tool on the same spot",
+      "The cold always keeps moving."
+    ],
+    [
+      "Drainage with firm pressure",
+      "A light touch is enough. Pressure only reddens."
+    ],
+    [
+      "Promising that the puffiness will not come back",
+      "Explain that the result is temporary, and what helps at home."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"The puffiness is on both sides and soft, which fits morning puffiness. If it does not go down within a day or two, it is worth having it checked by your GP.\""
+    ],
+    [
+      "During",
+      "\"This will be cold and gentle. If it is too cold, I will move it away.\""
+    ],
+    [
+      "After",
+      "\"This will last a few hours. Water, less salt and a higher pillow tonight will help for tomorrow.\""
+    ]
+  ]
+}

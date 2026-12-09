@@ -32,3 +32,8 @@
 - HEBREW: 13.4, 13.6, 13.7, 13.8 list the "pregnancy" form while their glance says pregnancy is "not relevant (a treatment for men)". Kept as in source (forms are never changed).
 - HEBREW: 13.3 contra rules out any peel in pregnancy and breastfeeding, including the enzyme option, while 13.5, 13.9, 13.10 and 13.11 allow an enzyme in pregnancy "with care and after a talk". Possibly intended (13.3 is a peel series), but worth a line in the Hebrew.
 - HEBREW: 13.9, 13.10 and 13.11 (mature skin, menopause, hot flushes) carry a pregnancy glance row "allowed in the stricter column, enzyme only with care". Harmless, but the row reads oddly for menopause protocols.
+- HEBREW: chapterTitle differs within chapter 14. 14.1 to 14.9 say "אירועים, עונות ואחרי פרוצדורה", but 14.10 to 14.12 say "לפני אירוע, עונות השנה ואחרי פרוצדורה". All 12 use the chapter-titles-en.json value.
+- HEBREW: in 14.3 the enzyme patch test is "behind the ear (see 2.4)", the prep card's sensitivity test is "(2.5)" "behind the ear or along the jawline", and the sources say the LED test is "on the arm" (the existing "light patch test" glossary says forearm). Translated as written. Please check the 2.4 and 2.5 cross-references and the test site.
+- HEBREW: 14.6 is for minors but its glance says "Pregnancy and breastfeeding: allowed, in the stricter column", and it lists the {{form:pregnancy}} form. Translated as written. The forms list must not change.
+- HEBREW: 14.11 (after laser) allows pregnancy and breastfeeding in the stricter column. 14.12 (after a medical peel) excludes them from what is a similar comfort treatment. Translated as written.
+- HEBREW: 14.3 is Level Beginner but includes an LED step that needs training (and a licence under the proposed schemes). Translated as written.

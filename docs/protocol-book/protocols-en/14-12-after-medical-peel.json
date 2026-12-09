@@ -1,0 +1,271 @@
+{
+  "id": "14-12-after-medical-peel",
+  "chapter": 14,
+  "chapterTitle": "Before events, through the seasons and after procedures",
+  "number": "14.12",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "After a medical peel",
+  "subtitle": "A client after a peel at a medical clinic: hydration, lipids and calming, with no exfoliating and no touching the peeling skin. When to start depends on what the treating clinic or prescriber told her.",
+  "tags": [
+    "Depth: skin surface only",
+    "40 minutes",
+    "All skin types, with care",
+    "After a medical peel"
+  ],
+  "what": {
+    "text": "A comfort treatment for skin after a peel done at a medical clinic. The peel itself and its healing are in the hands of the clinic or prescriber who did it. You receive skin that no longer has open areas or crusts, and give it water, [[skin lipids]] and calm. Skin that is still peeling is not removed, not with a peel, not with gauze and not with fingers.",
+    "why": "<b>Why it works:</b> after a peel the top layer is replaced, and the new skin underneath is delicate and dry. Lipids and moisture help it feel comfortable. When you remove skin that is still attached, the skin left underneath is not ready, and it reddens and tends to mark."
+  },
+  "suits": [
+    "A client after a medical peel, when the treating clinic or prescriber has told her a gentle facial is allowed",
+    "Dry, tight skin at the end of healing",
+    "Darker skin, in the stricter column",
+    "A client who finds it hard not to touch the peeling skin"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: not in this protocol. Postpone until after pregnancy and breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Open areas, crusts, bleeding or swelling: do not treat the area, and send her back to the clinic or prescriber who did the peel",
+      "The time she was given has not yet passed, or she does not know what she was told: do not treat until she has checked",
+      "Signs of infection or a herpes sore in the area: send her back to the treating clinic or prescriber",
+      "A new dark mark or redness that does not calm down: send her back to the treating clinic or prescriber"
+    ],
+    "why": "<b>Why:</b> after a medical peel the skin is very vulnerable to infection and marks. Any sign that healing is not progressing as it should belongs with the clinic or prescriber who did the treatment.",
+    "adapt": [
+      "Skin that is still peeling gently: work around it, with light pressing, and do not remove the peeling skin",
+      "Darker skin: the stricter column, because the risk of a mark after a peel is higher",
+      "Very sensitive skin: only a cool compress and cream"
+    ]
+  },
+  "adjust": {
+    "intro": "The waiting time is set by the instructions the client received from the treating clinic or prescriber. The table sets what you do once it is allowed. Decide on the group by the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, the stricter column. For a cosmetic peel you did yourself, see 6.41.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), skin that is still peeling, sensitive skin, a tendency to marks.",
+      "m": "Fair to medium skin that has finished peeling.",
+      "r": "Skin that finished peeling some time ago and feels normal."
+    },
+    "rows": [
+      [
+        "When to start",
+        "As the treating clinic or prescriber told the client, and only when there are no open areas",
+        "As the treating clinic or prescriber told the client, after the peeling has ended",
+        "As the treating clinic or prescriber told the client, after the peeling has ended"
+      ],
+      [
+        "Cleansing",
+        "A very gentle cleanser, by pressing",
+        "A gentle cleanser",
+        "A gentle cleanser"
+      ],
+      [
+        "Exfoliation, extractions and scrub",
+        "None",
+        "None",
+        "None"
+      ],
+      [
+        "Heat and steam",
+        "None",
+        "None",
+        "None"
+      ],
+      [
+        "Massage",
+        "None, only resting the hands",
+        "Light strokes",
+        "Gentle"
+      ],
+      [
+        "Mask",
+        "A cool compress or a sheet mask",
+        "Alginate or a sheet mask",
+        "Alginate or a calming cream"
+      ],
+      [
+        "Going back to acids and retinol",
+        "Only when the clinic or prescriber has told her",
+        "Only when the clinic or prescriber has told her",
+        "Only when the clinic or prescriber has told her"
+      ]
+    ],
+    "why": "<b>Why:</b> new skin after a peel is thin and sensitive. Friction and heat trigger redness, and on darker skin [[PIH]] too. So there is no exfoliation in any column, and in the stricter column no massage either."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When she books",
+        "Ask when the peel was done and what she was told about treatments and sun, and ask for the aftercare sheet."
+      ],
+      [
+        "Before you start",
+        "Look over the whole face under the lamp: where there is still peeling, and whether there is any open area."
+      ]
+    ],
+    "why": "<b>Why:</b> the clinic knows the type of peel and the expected healing. You know what you can see on the skin today."
+  },
+  "equipment": [
+    "A very gentle cleanser and soft pads",
+    "Cool compresses",
+    "A sheet mask or alginate",
+    "A fragrance-free serum with [[humectants]]",
+    "A fragrance-free cream with [[skin lipids]]",
+    "Sunscreen SPF 30 or higher, broad-spectrum",
+    "A lip ointment"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment"
+  ],
+  "steps": [
+    {
+      "title": "Talk, forms and assessment",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. Complete the {{form:skin-assessment}} together: when, and what she was told at the clinic.",
+      "why": "<b>Why:</b> the clinic or prescriber manages the healing. You work only within what she was told.",
+      "check": "The time she was given has passed, and she knows what is allowed.",
+      "stop": "She does not know, or the time has not passed: do not treat."
+    },
+    {
+      "title": "Looking at the skin",
+      "text": "Under the lamp, check for peeling, open areas, crusts, redness, swelling or new marks.",
+      "why": "<b>Why:</b> skin that is healing slowly, or starting to darken, needs to go back to the clinic, not to a treatment.",
+      "check": "There are no open areas or crusts.",
+      "stop": "An open area, a crust, swelling or a new mark: do not treat, and send her back to the treating clinic or prescriber."
+    },
+    {
+      "title": "Cleansing by pressing",
+      "text": "A gentle cleanser, with lukewarm or cool water. Remove by pressing with a soft pad, without sliding. Do not touch the peeling skin.",
+      "why": "<b>Why pressing:</b> sliding pulls at the peeling skin and tears it off before its time.",
+      "check": "The skin is clean, and the peeling skin is still in place."
+    },
+    {
+      "title": "Cooling and moisture",
+      "text": "Cool compresses, then a thin layer of hydrating serum.",
+      "why": "<b>Why:</b> new skin loses water quickly. Cooling calms, and the serum puts water back.",
+      "check": "The skin is soft and does not sting.",
+      "stop": "Tingling or burning: rinse with cool water and skip the serum."
+    },
+    {
+      "title": "Mask",
+      "text": "A mask as in the table, away from the eyes and lips.",
+      "why": "<b>Why:</b> a cool mask calms without friction.",
+      "check": "The mask feels comfortable.",
+      "stop": "Itching or stinging: remove it."
+    },
+    {
+      "title": "Lipids, protection and explanation",
+      "text": "A cream with skin lipids, sunscreen and lip ointment. Explain to her why she must not peel the skin off.",
+      "why": "<b>Why explain:</b> most of the damage after a peel is done at home, in front of the mirror, with the fingers.",
+      "check": "The skin is protected, and the client knows what not to do."
+    }
+  ],
+  "after": {
+    "items": [
+      "Do not peel or scratch the peeling skin. It falls off on its own",
+      "A cream with lipids several times a day, when the skin feels tight",
+      "No heat: sauna, long hot showers and hard exercise, as the clinic told her",
+      "Sunscreen every morning, and keep out of the sun",
+      "Acids, retinol and home peels only when the clinic says they are allowed"
+    ],
+    "why": "<b>Why:</b> the new skin is thin. Early peeling, heat and sun in these weeks are the main causes of marks after a peel."
+  },
+  "doctor": "Send her back to the clinic or prescriber who did the peel for: open areas, crusts or bleeding, swelling, pain that is getting worse, signs of infection, a herpes sore in the area, a new dark mark, or redness that does not calm down. If it is urgent and she cannot reach them, she calls NHS 111 (NHS 24 in Scotland). Spreading redness with a temperature, or feeling very unwell: call 999 or go to A&E.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "One or two comfort treatments at the end of healing, then back to the routine as in 2.13."
+      ],
+      [
+        "Records you must keep",
+        "The date of the peel, what she was told at the clinic as she reported it, the state of the skin, and what you did."
+      ]
+    ],
+    "why": "<b>Why:</b> if a mark appears weeks later, the records show that you did not exfoliate and did not apply heat."
+  },
+  "tip": "UK note: in England, a peel that reaches the dermis is on the proposed list of procedures for prescribers only (the consultation closes on 13 January 2027). Whoever did the peel, the healing stays with that clinic or prescriber, and you work within their instructions. A client who cannot stop touching the peeling skin: give her a small ointment for her bag. When she feels tight skin she applies it, instead of peeling. That works better than another explanation.",
+  "glossary": [
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and rarely burns."
+    ],
+    [
+      "PIH",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."
+    ],
+    [
+      "skin lipids",
+      "The lipids that hold the cells of the top layer together: ceramides, cholesterol and fatty acids. Products that contain them help the barrier recover."
+    ],
+    [
+      "humectants",
+      "Ingredients that draw in water and hold it in the top layer of the skin, such as hyaluronic acid and glycerin."
+    ]
+  ],
+  "purpose": "To give the skin comfort, water and lipids after a medical peel, without touching the peeling skin and without putting the healing at risk.",
+  "sources": [
+    "Recurring patterns in the protocols of professional skincare brands: aftercare after peels, no peeling off, no heat, sun protection and a gradual return to active ingredients (background research, no wording copied)",
+    "A research review of care after procedures: calming, barrier and protection",
+    "American Academy of Dermatology: dark marks after irritation"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "40 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All, with care"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No. Postpone, and offer a classic facial"
+    ],
+    [
+      "Frequency",
+      "After a medical peel"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Cleansing with sliding movements and pulling the peeling skin",
+      "Only pressing with a soft pad."
+    ],
+    [
+      "A \"gentle\" enzyme to finish off the peeling",
+      "No exfoliation at all. The peeling skin falls off on its own."
+    ],
+    [
+      "Going back to retinol because \"a week has passed\"",
+      "Only when the clinic has said it is allowed."
+    ],
+    [
+      "Treating skin with crusts",
+      "Send her back to the treating clinic or prescriber."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"What did the clinic tell you? When is a treatment allowed, and when do you go back to acids?\""
+    ],
+    [
+      "During",
+      "\"I am not removing the peeling skin. I am only adding moisture and calming.\""
+    ],
+    [
+      "After",
+      "\"When it feels tight, apply cream, do not peel. And sunscreen every morning.\""
+    ]
+  ]
+}

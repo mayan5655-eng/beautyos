@@ -1,0 +1,274 @@
+{
+  "id": "14-10-winter-barrier-comfort",
+  "chapter": 14,
+  "chapterTitle": "Before events, through the seasons and after procedures",
+  "number": "14.10",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Winter: comfort for the barrier and wind-damaged skin",
+  "subtitle": "Skin harmed by cold, wind and central heating: gentle cleansing, lipids and rich masks. In winter you give the skin back what it loses, rather than exfoliating it.",
+  "tags": [
+    "Depth: skin surface only",
+    "60 minutes",
+    "All skin types",
+    "Once a month in winter"
+  ],
+  "what": {
+    "text": "A winter treatment that rebuilds the [[skin barrier]]. You cleanse without stripping lipids, add [[skin lipids]] and rich cream masks, and calm redness from the wind. For sensitive skin this treatment is the whole treatment. For normal skin it is a base you add a little to.",
+    "why": "<b>Why it works:</b> in winter the air is dry outside and indoors, and hot water in the shower strips lipids. The barrier weakens, water gets out and irritants get in, and the skin stings, flakes and reddens. Lipids similar to the skin's own help it recover."
+  },
+  "suits": [
+    "Skin that is dry, flaking or tight in winter",
+    "Skin that reddens and stings in wind and cold",
+    "Calm [[rosacea]] and sensitive skin",
+    "Pregnancy and breastfeeding, in the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "Active eczema, cracked skin that bleeds or an unexplained rash: do not treat the area, and refer her to her GP",
+      "An infection, an open wound or an active herpes sore: do not treat the area, and refer her to her GP",
+      "Cracked lips that have not improved after 2–3 weeks of good care: refer her to her GP"
+    ],
+    "why": "<b>Why:</b> eczema is a condition that needs a diagnosis. Between flare-ups you can treat gently on intact skin, but not during a flare-up.",
+    "adapt": [
+      "Rosacea that flares in the cold: a light touch, no heat and no strong cold, everything at room temperature",
+      "Oily skin that dries out in winter: a rich mask on the cheeks, a light one on the T-zone",
+      "Pregnancy and breastfeeding: allowed, in the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide on the group by the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "Sensitive or thin skin, rosacea, skin that stings with every product, cracked skin, pregnancy and breastfeeding.",
+      "m": "Normal or combination skin that has dried out in winter.",
+      "r": "Oily skin that feels tight only in winter."
+    },
+    "rows": [
+      [
+        "Cleansing",
+        "A cream or oil cleanser, one cleanse",
+        "A gentle double cleanse",
+        "Double cleanse"
+      ],
+      [
+        "Exfoliation",
+        "None",
+        "None, or a gentle enzyme if the skin does not sting",
+        "A gentle enzyme"
+      ],
+      [
+        "Steam or heat",
+        "None",
+        "A short lukewarm towel",
+        "A short warm towel"
+      ],
+      [
+        "Massage",
+        "Light, with oil",
+        "Medium, with oil",
+        "Medium"
+      ],
+      [
+        "Mask",
+        "A rich cream",
+        "A rich cream or [[alginate]]",
+        "A rich cream on the cheeks only"
+      ],
+      [
+        "Cream at the end",
+        "Rich, with skin lipids",
+        "With skin lipids",
+        "Light, with skin lipids"
+      ]
+    ],
+    "why": "<b>Why:</b> on a damaged barrier every exfoliation and all heat irritate, and the skin stings more. So in the stricter column you leave them out and put the effort into lipids."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask what she is applying now and how she showers: how hot, and with which cleanser."
+      ],
+      [
+        "Before you start",
+        "Check that there is no active eczema and no bleeding cracks."
+      ]
+    ],
+    "why": "<b>Why:</b> sometimes the problem is a long hot shower or a cleanser that is too strong. A small change at home does more than any treatment."
+  },
+  "equipment": [
+    "A cream cleanser or a cleansing oil",
+    "Soft pads and sponges",
+    "A massage oil",
+    "A rich cream mask and an alginate mask",
+    "A serum with [[humectants]]",
+    "A cream with [[skin lipids]]",
+    "A protective lip balm and a lip ointment",
+    "Sunscreen SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Talk, forms and assessment",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. Complete the {{form:skin-assessment}} together. Ask whether an ordinary cream stings her skin.",
+      "why": "<b>Why:</b> when an ordinary cream stings, the barrier is damaged. That decides the whole treatment.",
+      "check": "The skin is intact, with no active eczema and no cracks.",
+      "stop": "Active eczema or bleeding cracks: do not treat the area, and refer her."
+    },
+    {
+      "title": "Gentle cleansing",
+      "text": "Cleanse as in the table, with lukewarm water. Remove by pressing, without rubbing.",
+      "why": "<b>Why oil:</b> oil dissolves dirt without stripping the skin's own lipids.",
+      "check": "The skin is clean and not tight."
+    },
+    {
+      "title": "Hydration",
+      "text": "A thin layer of hydrating serum.",
+      "why": "<b>Why before the massage:</b> water first, lipids afterwards. The lipids seal the water into the skin.",
+      "check": "The skin is soft."
+    },
+    {
+      "title": "Massage",
+      "text": "Massage as in the table, with oil, from the centre outwards and from the bottom up. On sensitive skin, strokes only.",
+      "why": "<b>Why:</b> massage brings blood flow and softens tight skin. On sensitive skin friction reddens, so you lighten it.",
+      "check": "The client is relaxed, and the skin is not red.",
+      "stop": "Redness or stinging: change to light stroking or stop."
+    },
+    {
+      "title": "Rich mask",
+      "text": "A mask as in the table, and meanwhile ointment on the lips.",
+      "why": "<b>Why:</b> a cream mask holds lipids and water on the skin for a long time.",
+      "check": "The mask feels comfortable.",
+      "stop": "Itching or stinging: remove it."
+    },
+    {
+      "title": "Cream and protection",
+      "text": "A cream with skin lipids and sunscreen. A protective balm on the lips.",
+      "why": "<b>Why protection in winter:</b> winter sun still does harm, and skin after a treatment is more sensitive to it.",
+      "check": "The skin is calm and comfortable."
+    }
+  ],
+  "after": {
+    "items": [
+      "A short, lukewarm shower, not a hot one",
+      "A gentle, low-foam cleanser, applied with the fingers",
+      "Moisturiser straight after cleansing, on slightly damp skin",
+      "A humidifier in the bedroom, if the air is dry",
+      "A scarf against cold wind, and sunscreen every morning",
+      "Do not lick the lips, and apply ointment"
+    ],
+    "why": "<b>Why:</b> the barrier is rebuilt at home, day by day. One treatment does not last if the shower stays hot and the cleanser stays strong."
+  },
+  "doctor": "Refer her to her GP for: eczema, an itchy rash or cracked skin that bleeds, cracked lips that have not improved after 2–3 weeks, redness that does not calm down, or signs of infection.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Once a month in winter. For very sensitive skin, every 3 weeks is possible."
+      ],
+      [
+        "Records you must keep",
+        "The state of the barrier (stinging, flaking, redness), the products, and what was recommended for home."
+      ]
+    ],
+    "why": "<b>Why:</b> a barrier that is recovering shows in the records: less stinging and less flaking from visit to visit."
+  },
+  "tip": "Ask how long she spends in the shower and how hot it is. In winter that is often the difference between skin that recovers and skin that stings, more than any cream you sell her.",
+  "glossary": [
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and rarely burns."
+    ],
+    [
+      "skin barrier",
+      "The top layer of the skin, made of cells and lipids. It keeps water in and irritants out."
+    ],
+    [
+      "skin lipids",
+      "The lipids that hold the cells of the top layer together: ceramides, cholesterol and fatty acids. Products that contain them help the barrier recover."
+    ],
+    [
+      "humectants",
+      "Ingredients that draw in water and hold it in the top layer of the skin, such as hyaluronic acid and glycerin."
+    ],
+    [
+      "rosacea",
+      "Persistent redness in the centre of the face that flares with heat, cold, sun or irritating products. Sometimes with visible blood vessels."
+    ],
+    [
+      "alginate",
+      "A powder mask mixed with water. It sets into a flexible layer, cools, and comes off in one piece."
+    ]
+  ],
+  "purpose": "To strengthen the skin barrier in winter and calm skin harmed by cold, wind and central heating.",
+  "sources": [
+    "A research review of dry and sensitive skin: barrier lipids, lukewarm water, a gentle cleanser and a humidifier",
+    "American Academy of Dermatology: dry skin and chapped lips",
+    "DermNet: eczema and sensitive skin",
+    "Recurring patterns in the protocols of professional skincare brands: barrier treatments (background research, no wording copied)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "60 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Once a month in winter"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "A peel for skin that is flaking from dryness",
+      "Flaking is a sign of a damaged barrier. Do not exfoliate, repair."
+    ],
+    [
+      "Steam for skin that stings",
+      "No heat at all."
+    ],
+    [
+      "Recommending a cream without asking about the shower",
+      "A short, lukewarm shower is part of the routine."
+    ],
+    [
+      "Giving up sunscreen in winter",
+      "Protection every morning, all year round."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Your skin does not need a peel now. It needs lipids, and for us to stop stripping them away.\""
+    ],
+    [
+      "During",
+      "\"This is a soft massage with oil. If anything stings, tell me.\""
+    ],
+    [
+      "After",
+      "\"A lukewarm shower, cream on damp skin, and a scarf in the wind. That is what will make the result last.\""
+    ]
+  ]
+}

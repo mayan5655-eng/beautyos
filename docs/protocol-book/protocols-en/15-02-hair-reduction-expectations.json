@@ -1,0 +1,259 @@
+{
+  "id": "15-02-hair-reduction-expectations",
+  "chapter": 15,
+  "chapterTitle": "Waxing and sugaring",
+  "number": "15.2",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Setting expectations for hair reduction",
+  "subtitle": "A client who asks whether the hair will go for good gets honest facts: what wax and sugar do, how long the result lasts, and what really counts as long-term removal.",
+  "tags": [
+    "Depth: conversation only",
+    "10–15 minutes",
+    "All skin types",
+    "As needed"
+  ],
+  "what": {
+    "text": "Wax and sugar pull the hair out from the root, but the follicle stays and the hair grows back. Within a few weeks new hair can already be seen. The pace differs from area to area and from client to client. The consultation explains this honestly, and separates temporary removal from methods that reduce hair over the long term.",
+    "why": "<b>Why it matters:</b> a client who thought the hair would disappear is disappointed and stops halfway, or moves to a place that tells her what cannot be delivered. An honest explanation builds trust and a regular client."
+  },
+  "suits": [
+    "A client who asks about permanent removal",
+    "A client who cannot decide between waxing and laser",
+    "A client who is disappointed by how fast the hair comes back",
+    "A client with thick hair that has appeared recently"
+  ],
+  "contra": {
+    "items": [
+      "There is no situation in which you skip the consultation. If a hormonal problem is suspected, refer her before starting a course"
+    ],
+    "why": "<b>Why:</b> the consultation does not touch the skin. What matters in it is not to make promises, and not to miss a sign that needs checking by a doctor.",
+    "adapt": [
+      "[[hirsutism]] that appeared suddenly, with acne, hair loss on the scalp or irregular periods: recommend she sees her GP",
+      "A client who wants laser or IPL: explain that it is done only with a suitable device, by someone trained on it, and that it is not part of this protocol. In the UK the rules differ by nation: in Scotland, laser and light treatments need a licence from 6 September 2027 and clients must be 18 or over; England plans a licensing scheme for non-surgical cosmetic procedures, with no start date yet. Check the current position where you work",
+      "Pregnancy: changes in hair during pregnancy are common. Do not start a new course because of a change like this; wait for it to settle"
+    ]
+  },
+  "adjust": {
+    "intro": "Even in a consultation, some clients need more care in what you recommend. Use the [[Fitzpatrick scale]] and what you see on the area. When in doubt, choose the stricter column.",
+    "who": {
+      "s": "Darker skin ([[Fitzpatrick scale]] IV–VI), thin or sensitive skin, a tendency to marks or ingrown hairs, [[rosacea]] or [[capillaries]], pregnancy, and a client having her first wax.",
+      "m": "Fair to medium skin (Fitzpatrick II–III), with no particular sensitivity, who has been waxed before with no unusual reaction.",
+      "r": "Thick skin, a regular waxing client whose records you have, with no reaction at all in the past."
+    },
+    "rows": [
+      [
+        "First recommendation",
+        "Sugar or hard wax, slowly, watching for marks",
+        "Wax according to the area",
+        "Wax according to the area"
+      ],
+      [
+        "Expected frequency",
+        "When the hair has grown back to a length the wax can grip, not sooner",
+        "When the hair has grown back to a length the wax can grip",
+        "When the hair has grown back to a length the wax can grip"
+      ],
+      [
+        "Shaving between appointments",
+        "Not recommended, because of ingrown hairs",
+        "Better not",
+        "Possible on non-intimate areas, in the direction of growth"
+      ],
+      [
+        "Test beforehand",
+        "A small spot at the first treatment, and carry on only if the skin is calm",
+        "A small spot at the first treatment",
+        "Only if something has changed on the consultation form"
+      ],
+      [
+        "Talking about laser",
+        "Explain that darker skin needs a device and an operator suited to darker skin",
+        "A general explanation",
+        "A general explanation"
+      ]
+    ],
+    "why": "<b>Why:</b> on darker skin, both hair removal methods and an unsuitable laser can leave marks ([[PIH]]). So the recommendation is more careful, and expectations are set in advance."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "If she has already asked about laser in a message, ask her to bring what she was told elsewhere."
+      ],
+      [
+        "Before you start",
+        "Look at the area: the type of hair, its colour and thickness, and whether there are ingrown hairs."
+      ]
+    ],
+    "why": "<b>Why:</b> when you can see the hair, your explanation of what can be achieved becomes precise rather than general."
+  },
+  "equipment": [
+    "Client record card",
+    "Good light",
+    "A home sheet explaining hair growth and care between appointments"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "hair-removal",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and the {{form:hair-removal}}, and signs the {{form:treatment-consent}}. Ask too when the hair started to bother her and whether it has changed recently.",
+      "why": "<b>Why every time:</b> medicines, creams and the condition of the skin change from visit to visit. A new retinoid or acne tablets turn a normal wax into skin lifting.",
+      "check": "The form is complete and signed, and there is nothing from the \"when not to treat\" list.",
+      "stop": "The client is starting an acne medicine, is using a prescription product on the area, or is not sure what she is taking: no wax today."
+    },
+    {
+      "title": "What she has heard and what she expects",
+      "text": "Ask what she knows about permanent removal and what she has seen in adverts. Listen to the end before you correct anything.",
+      "why": "<b>Why listen first:</b> when you know what she expects, you can correct it gently rather than argue.",
+      "check": "You know what the client expects."
+    },
+    {
+      "title": "How hair grows",
+      "text": "Explain simply: every hair has a follicle under the skin. Wax and sugar take the hair out, but the follicle stays and grows a new hair. Not all hairs are at the same stage, so there are always some that come back quickly.",
+      "why": "<b>Why explain:</b> a client who understands why new hair shows after just a few weeks does not think the treatment failed.",
+      "check": "The client can explain in her own words why the hair comes back."
+    },
+    {
+      "title": "What to expect",
+      "text": "Say honestly: wax and sugar give smooth skin for a while, and she needs to come back. We have no source showing that the hair weakens for good, so do not promise it.",
+      "why": "<b>Why not promise:</b> a promise that is not kept damages trust, and can count as misleading advertising.",
+      "check": "No promise of a permanent result was made."
+    },
+    {
+      "title": "If she wants more",
+      "text": "Explain that long-term hair reduction is done by laser, with a suitable device and an operator trained on it, or by electrolysis with sterile needles. Say that these are separate treatments. In the UK, electrolysis needs registration with the local council in England (London boroughs license it separately) and a special procedure licence in Wales.",
+      "why": "<b>Why spell out the conditions:</b> a client who knows to ask about the device, the operator's training and the licence or registration chooses a safe place.",
+      "check": "The client knows what to ask if she chooses laser or electrolysis."
+    },
+    {
+      "title": "Signs that need checking",
+      "text": "If the thick hair appeared suddenly, with acne, hair loss on the scalp or irregular periods, say gently that it is worth seeing her GP before starting a course.",
+      "why": "<b>Why:</b> [[hirsutism]] can be a sign of hormones out of balance. Hair removal hides the sign and does not solve the cause.",
+      "check": "If there was a sign, it is written down and the recommendation was made."
+    },
+    {
+      "title": "Plan and records",
+      "text": "Sum up: method, approximate frequency, care between appointments. Write on the card what was said.",
+      "why": "<b>Why write down what was said:</b> if in future she says she was promised a permanent result, the card shows what was explained.",
+      "check": "The summary is written on the card."
+    }
+  ],
+  "after": {
+    "items": [
+      "Do not shave between appointments, so the hair is at a length the wax can grip",
+      "Gentle exfoliation at home a few days after each removal",
+      "Note when the hair comes back, to set the right frequency",
+      "Come back to you with any question before changing method"
+    ],
+    "why": "<b>Why:</b> a client who keeps track of her regrowth helps you set a frequency that suits her, rather than an average."
+  },
+  "doctor": "Refer her to her GP if you see: thick hair that has suddenly appeared in male-pattern areas, especially with acne, hair loss on the scalp, a deepened voice or irregular periods. A rapid change in the amount of hair with no explanation.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "One consultation, repeated when the client is considering another method."
+      ],
+      [
+        "Records you must keep",
+        "At every treatment: the area, the type of wax, the temperature as the manufacturer says, how the skin reacted and what you recommended for home. In this consultation: what was explained and what the client chose."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> at the next treatment you will know what the skin tolerated and what irritated it. If there is a complaint, the records are what protect you."
+  },
+  "tip": "When a client asks \"Will it go away?\", the best answer is a question: \"What bothers you most today?\". Sometimes what bothers her is the ingrown hairs or the marks, and those can be improved at the very next appointment.",
+  "glossary": [
+    [
+      "hirsutism",
+      "Thick, dark hair on a woman in places where it usually grows on men, such as the chin, chest or abdomen. Sometimes linked to hormones."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ],
+    [
+      "capillaries",
+      "Very fine blood vessels that show through the skin as red or purple lines, on the face or legs."
+    ],
+    [
+      "PIH",
+      "A dark mark left after irritation, inflammation or injury to the skin. Common on darker skin and can last for months."
+    ]
+  ],
+  "purpose": "To give the client a true picture of what hair removal in the salon can offer, with no promises, so that she chooses with her eyes open.",
+  "sources": [
+    "A professional guide to Brazilian waxing (background research only): gloves, trimming the hair, working from the outside in, positions and a final check",
+    "A survey of pubic hair removal methods and their complications (PMC6196448)",
+    "Ministry of Health uniform specification for item 1.4a (Israel, 2026): skin antisepsis before hair removal, single-use wax, sugar and strips, disinfecting waxing equipment, gloves",
+    "DermNet on shaving bumps, and the NHS on ingrown hairs"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "10–15 minutes"
+    ],
+    [
+      "Depth",
+      "Conversation only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed"
+    ],
+    [
+      "Frequency",
+      "As needed"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Saying as a fact that the hair will weaken over time",
+      "Say that no source shows this, so you do not promise it."
+    ],
+    [
+      "Running down laser to keep the client",
+      "Explain fairly what it is and what makes it safe."
+    ],
+    [
+      "Removing new thick hair without asking when it appeared",
+      "Ask about periods, acne and hair loss, and write it down."
+    ],
+    [
+      "Recommending shaving between appointments without checking the skin",
+      "Recommend waiting, and only on thick skin with no tendency to ingrown hairs allow shaving in the direction of growth, outside intimate areas."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Tell me what you have heard about permanent removal, and we will go through together what can really be done here.\""
+    ],
+    [
+      "During",
+      "\"Wax takes the hair out from the root, but the follicle stays. That is why the hair comes back, and we will book appointments to suit your pace.\""
+    ],
+    [
+      "After",
+      "\"If you would like laser, ask there what device they use, who trained the person using it, and whether they are licensed where that applies.\""
+    ]
+  ]
+}

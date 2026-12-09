@@ -1,0 +1,259 @@
+{
+  "id": "14-16-after-medical-microneedling",
+  "chapter": 14,
+  "chapterTitle": "Before events, through the seasons and after procedures",
+  "number": "14.16",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "After medical microneedling",
+  "subtitle": "A client after microneedling by a doctor: calming, moisture and sun protection. Minimal fragrance-free products, and make-up only when the doctor has told her it is allowed.",
+  "tags": [
+    "Depth: skin surface only",
+    "40 minutes",
+    "All skin types, with care",
+    "After medical microneedling"
+  ],
+  "what": {
+    "text": "A calming treatment for the skin after microneedling done at a clinic. The doctor decides on the medical treatment and the healing times. You receive skin that has healed and give it cooling, moisture and [[barrier lipids]], with a small number of gentle products. For cosmetic microneedling done in your own salon, see 11.8.",
+    "why": "<b>Why it works:</b> after microneedling the skin absorbs whatever is applied to it more strongly, so a product with fragrance or an active ingredient can irritate it. Healing skin needs little: gentle cleansing, moisture, lipids and protection. Every extra product is another risk of irritation."
+  },
+  "suits": [
+    "A client whose skin has healed after medical microneedling, whose doctor has told her a gentle facial is allowed",
+    "Skin that has stayed dry, tight or pinkish",
+    "A client who wants to know what she can apply",
+    "Darker skin, in the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: not in this protocol. Postpone until after pregnancy and breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "The skin is still red, swollen, with pinpoint bleeding, a scab or peeling: do not treat the area until it has healed",
+      "The time her doctor gave her has not yet passed, or she does not know what she was told: do not treat until she finds out",
+      "A cold sore (herpes) that appears after the treatment, signs of infection, a rash or strong itching: send her back to the doctor who treated her"
+    ],
+    "why": "<b>Why:</b> after microneedling the skin is more open to bacteria and irritants. A cold sore can flare up after a treatment like this, and that too belongs with the doctor who treated her.",
+    "adapt": [
+      "Darker skin: the stricter column, because irritation leaves a mark",
+      "Sensitive skin: only cooling and cream, no mask",
+      "A client using a serum she was given at the clinic: she carries on as she was told, and you do not add anything on top"
+    ]
+  },
+  "adjust": {
+    "intro": "The waiting time is set by the instructions the client was given by her doctor. The table sets what you do once it is allowed. Decide on the column by the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), skin that is still pinkish, sensitive skin, a history of cold sores.",
+      "m": "Fair to medium skin that has fully healed.",
+      "r": "Skin that healed some time ago and feels normal."
+    },
+    "rows": [
+      [
+        "When to start",
+        "As her treating doctor told the client, and only after full healing. When in doubt, the longer wait",
+        "As her treating doctor told the client, after full healing",
+        "As her treating doctor told the client, after full healing"
+      ],
+      [
+        "Number of products",
+        "3: cleanser, cream, protection",
+        "4–5",
+        "4–5"
+      ],
+      [
+        "Fragrance and essential oils",
+        "None",
+        "None",
+        "None"
+      ],
+      [
+        "Exfoliation, extractions and heat",
+        "None",
+        "None",
+        "None on the treated area"
+      ],
+      [
+        "Mask",
+        "A cool compress only",
+        "A calming alginate or sheet mask",
+        "A calming alginate or sheet mask"
+      ],
+      [
+        "Make-up",
+        "Only when the doctor has told her",
+        "Only when the doctor has told her",
+        "Only when the doctor has told her"
+      ]
+    ],
+    "why": "<b>Why:</b> after microneedling everything you apply goes in deeper. On darker skin, a little irritation leaves [[PIH]]. So in the stricter column you cut the products down to the minimum."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask when the treatment was done, on which area, and what she was told about treatments, make-up and sun. Ask for the instruction sheet."
+      ],
+      [
+        "Before you start",
+        "Ask what she is using at home now, including any serum from the clinic."
+      ]
+    ],
+    "why": "<b>Why:</b> if the clinic gave her products, you do not replace them or add to them. You only adapt your treatment."
+  },
+  "equipment": [
+    "A very gentle fragrance-free cleanser",
+    "Soft pads",
+    "Cool compresses",
+    "A fragrance-free alginate mask or sheet mask",
+    "A fragrance-free cream with [[barrier lipids]]",
+    "Sunscreen SPF 30 or higher, mineral for sensitive skin"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, forms and assessment",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. Complete the {{form:skin-assessment}} together: when, where, what she was told and what she is using.",
+      "why": "<b>Why:</b> the clinic manages the healing. You work within its instructions.",
+      "check": "The time she was given has passed, and you have a list of what she is using.",
+      "stop": "She does not know what she was told, or the time has not passed: do not treat."
+    },
+    {
+      "title": "Looking at the skin",
+      "text": "Under the lamp, check for: redness, swelling, pinpoint bleeding, scabs, a rash or cold sores.",
+      "why": "<b>Why:</b> the skin needs to look healed, even if the time has passed.",
+      "check": "The skin has healed.",
+      "stop": "A cold sore, infection, a rash or strong itching: send her back to the doctor."
+    },
+    {
+      "title": "Cleansing",
+      "text": "A gentle cleanser with lukewarm water, pressing, not rubbing.",
+      "why": "<b>Why:</b> the skin is still delicate. Friction makes it red.",
+      "check": "The skin is clean and calm."
+    },
+    {
+      "title": "Cooling",
+      "text": "Cool compresses over the whole face.",
+      "why": "<b>Why:</b> cooling calms any remaining redness, without another product.",
+      "check": "The skin is cool and settled.",
+      "stop": "Redness that is getting worse: stop and write it down."
+    },
+    {
+      "title": "Mask",
+      "text": "As the table says. In the stricter column, carry on with compresses instead of a mask.",
+      "why": "<b>Why:</b> fewer products, less risk of irritation.",
+      "check": "The mask feels pleasant.",
+      "stop": "Itching or stinging: remove it."
+    },
+    {
+      "title": "Lipids and protection",
+      "text": "A cream with barrier lipids, and sunscreen. If the clinic gave her a cream, use that.",
+      "why": "<b>Why:</b> lipids help the barrier recover, and protection prevents marks on skin that is still healing.",
+      "check": "The skin is protected, and the client knows what to apply at home."
+    }
+  ],
+  "after": {
+    "items": [
+      "Keep following the clinic's instructions",
+      "Few products, no fragrance, and no active ingredients until the doctor says they are allowed",
+      "Make-up only when she has been told it is allowed",
+      "Sunscreen every morning, and stay out of the sun",
+      "A cold sore around the mouth, a rash or itching: phone the clinic"
+    ],
+    "why": "<b>Why:</b> in these weeks the skin absorbs more and reacts more. A short, gentle routine protects the healing."
+  },
+  "doctor": "Send her back to the doctor who treated her for: a cold sore, signs of infection (local heat, pus, pain that is getting worse), a rash or strong itching, swelling or redness that does not go away, or a new dark mark. If the clinic cannot be reached and it is urgent, call NHS 111 (NHS 24 in Scotland).",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "A calming treatment between clinic treatments, when the doctor has told her it is allowed."
+      ],
+      [
+        "Records you must keep",
+        "The date of the medical treatment, the instructions as she passed them on, the condition of the skin, and the products you used."
+      ]
+    ],
+    "why": "<b>Why:</b> if the skin reacts to a product, the records show exactly what was applied and when."
+  },
+  "tip": "Clients after a medical treatment want to \"help\" their skin and add products. The most professional thing you can do is take products off her shelf, not add more.",
+  "glossary": [
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "PIH",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ],
+    [
+      "barrier lipids",
+      "The lipids that hold the cells of the top layer of skin together: ceramides, cholesterol and fatty acids. Products that contain them help the barrier recover."
+    ]
+  ],
+  "purpose": "To calm and protect skin that has healed after medical microneedling, with the minimum of products and no irritation.",
+  "sources": [
+    "A research review on microneedling: increased product penetration after the treatment, risk of a herpes flare-up",
+    "Toronto Public Health: only products for the skin surface, not close to the treatment",
+    "A research review on care after procedures: no make-up until the doctor allows it, calming and protection"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "40 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All, with care"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No. Postpone, and offer a classic facial"
+    ],
+    [
+      "Frequency",
+      "After medical microneedling"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "A vitamin C serum \"to speed up the result\"",
+      "No active ingredients until the doctor says they are allowed."
+    ],
+    [
+      "A scented, pampering mask",
+      "No fragrance and no essential oils."
+    ],
+    [
+      "Replacing the cream she was given at the clinic",
+      "Use it, and do not add anything on top."
+    ],
+    [
+      "Treating a cold sore that has appeared",
+      "Send her back to the doctor who treated her."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"What did the clinic give you to put on? I work around that, I do not replace it.\""
+    ],
+    [
+      "During",
+      "\"Today is just cooling and moisture, with no scent at all and no active ingredients.\""
+    ],
+    [
+      "After",
+      "\"Fewer products is better right now. Cleanser, cream, protection. And make-up only once you have been told it is allowed.\""
+    ]
+  ]
+}

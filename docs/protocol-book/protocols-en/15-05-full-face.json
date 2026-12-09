@@ -1,0 +1,325 @@
+{
+  "id": "15-05-full-face",
+  "chapter": 15,
+  "chapterTitle": "Waxing and sugaring",
+  "number": "15.5",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Full face wax",
+  "subtitle": "Removing hair from the whole face: lip, chin, jaw, cheeks and sideburns. The big risk here is skin thinned by acids or retinoids, so the check beforehand matters more than the technique.",
+  "tags": [
+    "Depth: skin surface",
+    "30–40 minutes",
+    "All skin types",
+    "When the hair grows back"
+  ],
+  "what": {
+    "text": "A full face is several small areas that each behave differently: a thin lip, a chin with thick hair, cheeks with fine hair, and sideburns near the hairline. Work area by area with [[hard wax]], or with a very thin layer of [[soft wax]] on fine hair on the cheeks.",
+    "why": "<b>Why the check beforehand matters so much:</b> the face is where most retinol and acids are applied. Skin like this looks normal, but the wax takes a layer off it and leaves a pink, shiny strip that lasts for days."
+  },
+  "suits": [
+    "Scattered hair on several areas of the face",
+    "A client who wants a smooth face before an event, not on the day itself",
+    "Normal or oily skin",
+    "Sensitive skin, only after a small test spot"
+  ],
+  "contra": {
+    "items": [
+      "Broken, irritated or sunburnt skin, or a rash on the area: do not treat the area",
+      "Warts, [[molluscum]], a cold sore, spots with pus or a raised mole: skip the spot, and if they are spread out, do not treat",
+      "[[isotretinoin (e.g. Roaccutane)]] now or in the last six months, or prescription [[retinoids]] on the area: no wax (see 15.25 and 15.24)",
+      "Waxing on the same area in the last 24 hours: postpone",
+      "Chemotherapy, radiotherapy or treatment that suppresses the immune system: no waxing",
+      "Retinol or an [[AHA (alpha hydroxy acids)]] on the face in the last few days: postpone, or switch to threading or shaving. See 15.24",
+      "A facial with exfoliation, microdermabrasion or a resurfacing device in the last week: postpone"
+    ],
+    "why": "<b>Why:</b> wax grips the skin too, not only the hair. On thin, broken or irritated skin it takes off a whole layer of skin, and over warts or an infection it spreads them across the whole area.",
+    "adapt": [
+      "[[rosacea]] or [[capillaries]] on the cheeks: only [[hard wax]] in small pieces, or sugar (15.34)",
+      "Pregnancy and breastfeeding: only after a conversation, with a small test spot and in the stricter column (see 15.26). The pill or hormone treatment: the skin is more sensitive, start with a small test spot",
+      "Diabetes, blood thinners, antibiotics or steroids recently: skin that is injured or bleeds easily. Small pieces and the stricter column (see 15.27)"
+    ]
+  },
+  "adjust": {
+    "intro": "First decide which group the client belongs to, by the [[Fitzpatrick scale]], the consultation form and what you see on the area. When in doubt, work in the stricter column. The first treatment always starts with care, in every column.",
+    "who": {
+      "s": "Darker skin ([[Fitzpatrick scale]] IV–VI), thin or sensitive skin, a tendency to marks or ingrown hairs, [[rosacea]] or [[capillaries]], pregnancy, and a client having her first wax.",
+      "m": "Fair to medium skin (Fitzpatrick II–III), with no particular sensitivity, who has been waxed before with no unusual reaction.",
+      "r": "Thick skin, a regular waxing client whose records you have, with no reaction at all in the past."
+    },
+    "rows": [
+      [
+        "Test beforehand",
+        "A small spot at the first treatment, and carry on only if the skin is calm",
+        "A small spot at the first treatment",
+        "Only if something has changed on the consultation form"
+      ],
+      [
+        "Wax temperature",
+        "At the low end of the manufacturer's range. Test on the wrist before every area",
+        "As the manufacturer says. Test on the wrist before you start",
+        "As the manufacturer says. Test on the wrist before you start"
+      ],
+      [
+        "Type of wax",
+        "Hard only, or sugar (15.34)",
+        "Hard, and thin soft wax on the cheeks",
+        "Hard and soft"
+      ],
+      [
+        "Piece size",
+        "Very small",
+        "Small",
+        "Medium on the cheeks"
+      ],
+      [
+        "Going over the same spot again",
+        "No. Take out what is left with tweezers",
+        "Once at most, with hard wax and oil",
+        "Once at most"
+      ],
+      [
+        "Number of areas at the first treatment",
+        "One or two areas, and the rest of the face at the next appointment",
+        "The whole face, in a set order",
+        "The whole face"
+      ],
+      [
+        "Restrictions afterwards",
+        "Two days with no sun, heat, exercise or friction",
+        "24 hours with no sun, heat or friction",
+        "24 hours with no sun, heat or friction"
+      ]
+    ],
+    "why": "<b>Why:</b> every pull irritates the skin. On darker skin irritation leaves a mark ([[PIH]]), on thin skin it lifts the skin, and on sensitive skin it stays red for days. So start gently, and step up only after you have seen how the skin reacted."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Book at least a few days before an event, not on the day itself. Ask her to stop retinol and acids beforehand, as agreed (15.24)."
+      ],
+      [
+        "Before you start",
+        "Go through the list of creams again. On sensitive skin, do a small test spot near the ear and wait to see whether it settles."
+      ]
+    ],
+    "why": "<b>Why not on the day of the event:</b> redness and small bumps after waxing the face can last a few hours, and on sensitive skin a day."
+  },
+  "equipment": [
+    "Hard wax, and soft wax with thin strips if you have chosen it",
+    "Disposable spatulas sized for the area, a new spatula for every dip",
+    "Skin antiseptic, pre-wax oil and a wax residue remover",
+    "Disposable gloves and disposable couch roll",
+    "Disinfected tweezers and small scissors",
+    "A cold compress and a fragrance-free soothing product",
+    "A headband and a magnifying lamp"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "hair-removal",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and the {{form:hair-removal}}, and signs the {{form:treatment-consent}}. Go through every cream she puts on her face, including night cream and serum.",
+      "why": "<b>Why every time:</b> medicines, creams and the condition of the skin change from visit to visit. A new retinoid or acne tablets turn a normal wax into skin lifting.",
+      "check": "The form is complete and signed, and there is nothing from the \"when not to treat\" list.",
+      "stop": "The client is starting an acne medicine, is using a prescription product on the area, or is not sure what she is taking: no wax today."
+    },
+    {
+      "title": "Cleansing and antisepsis",
+      "text": "Wash your hands and put on disposable gloves. Clean the whole face with [[skin antiseptic]] and wait for it to dry completely. Gather her hair back in a headband, away from the sideburns.",
+      "why": "<b>Why wait for it to dry:</b> the hygiene specification this book follows (1.16) calls for skin antisepsis before hair removal. On damp or oily skin the wax slides and does not grip the hair.",
+      "check": "The skin is clean and dry, with no cream, make-up or sweat on it.",
+      "stop": "You see an open wound, a rash, warts or spots with pus: skip the spot, and if it is spread over the whole area, do not treat today."
+    },
+    {
+      "title": "A plan by area",
+      "text": "Divide the face into areas and write down a set order: lip, chin, jaw, cheeks, sideburns. The brows and eyelids are not included here.",
+      "why": "<b>Why a set order:</b> with an order, you do not go back over an area that has already been done by mistake, and a second pass on facial skin means skin lifting.",
+      "check": "There is a clear order, and each area is marked by its direction of growth."
+    },
+    {
+      "title": "Testing the wax temperature",
+      "text": "Dip a new spatula. Test first on the inside of your own wrist, then on a small spot on the client. The temperature as the manufacturer says. On the face, test again every time you move to a new area.",
+      "why": "<b>Why twice:</b> most waxing burns happen when the wax is too hot. Your wrist picks this up before the client is hurt, and the spot on her shows how her skin reacts.",
+      "check": "The wax is warm and pleasant, spreads easily and does not drip from the spatula.",
+      "stop": "The wax is too hot on your wrist or the client flinches: wait for it to cool and test again."
+    },
+    {
+      "title": "Small areas",
+      "text": "The lip in halves (15.3) and the chin in small pieces (15.4). Hold the skin taut with one hand ([[skin support]]) and pull with the other hand, fast, low and parallel to the skin, against the direction of growth. Press on the spot with your palm straight away.",
+      "why": "<b>Why low and parallel:</b> pulling upwards lifts the skin with the wax and snaps the hair instead of pulling it out. Pressing straight afterwards calms the feeling of pain.",
+      "check": "The lip and chin are smooth, with no shiny marks.",
+      "stop": "A shiny spot or a sharp pain: stop on this area and cool it."
+    },
+    {
+      "title": "Cheeks and sideburns",
+      "text": "On the cheeks the hair is fine: a thin layer of hard wax, or very thin soft wax with a strip. On the sideburns, keep a distance from the hairline (15.6). Do not go near the eyes.",
+      "why": "<b>Why a thin layer:</b> fine hair is gripped by a thin layer. A thick layer on the cheeks only adds weight and pulls skin.",
+      "check": "The cheeks are smooth, and there is a clear gap from the eyes and the hairline.",
+      "stop": "Patchy redness appears, or capillaries become more visible: stop on this area."
+    },
+    {
+      "title": "Soothing and checking together",
+      "text": "Remove residue with wax remover, put a cool compress on if the facial skin is hot, and apply a fragrance-free soothing product. Finish with sunscreen.",
+      "why": "<b>Why fragrance-free:</b> the follicles are open after removal. Fragrance and alcohol get into them and sting, and sticky wax residue attracts dirt.",
+      "check": "The skin is free of residue, the redness is starting to settle, and the client has seen the result.",
+      "stop": "A spot that is shiny, moist or especially sore: this is [[skin lifting]]. Do not touch it again, cool it and cover it, and write it down."
+    }
+  ],
+  "after": {
+    "items": [
+      "No make-up until the evening, and if she must, only light mineral make-up",
+      "Sunscreen every morning",
+      "24 hours with no sun, sauna, swimming pool, hot bath or exercise that makes you sweat",
+      "Do not scratch or touch the area. If you must, only with clean hands",
+      "24 hours with no fragrance, alcohol toner or exfoliation on the area",
+      "Redness and small bumps in the first few hours are a normal reaction and settle on their own",
+      "Go back to retinol and acids only after a few days, once the skin is completely calm"
+    ],
+    "why": "<b>Why:</b> the follicles are open after removal. Heat, sweat and friction let bacteria into them, and that is usually what causes [[folliculitis]], not the wax itself."
+  },
+  "doctor": "Refer her to her GP, or NHS 111 (NHS 24 in Scotland) if it is urgent, if any of these appear: spreading redness, pus, heat or large painful spots (possible infection). A blister after a burn that is bigger than a small spot. An itchy rash that spreads after the treatment (possible allergy to the wax). A lump or mole on the area that has changed. A strip of lifted skin that is not healing or is still peeling after a few days.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "When the hair grows back. You can split it: areas that grow quickly at a short appointment, and the rest of the face at a full one."
+      ],
+      [
+        "Records you must keep",
+        "At every treatment: the area, the type of wax, the temperature as the manufacturer says, how the skin reacted and what you recommended for home. Which areas were done and with which wax."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> at the next treatment you will know what the skin tolerated and what irritated it. If there is a complaint, the records are what protect you."
+  },
+  "tip": "For a full face, keep a small map of the face on the card with the pieces you did. After three appointments you will see exactly where the skin is sensitive and where you can work faster.",
+  "glossary": [
+    [
+      "hard wax",
+      "Wax that hardens on the skin and wraps around the hair. It grips the hair more than the skin, and is removed without a strip. Suits small, sensitive areas and short or thick hair."
+    ],
+    [
+      "soft wax",
+      "A thin wax spread in a thin layer and removed with a fabric or paper strip. Suits large, flat areas with longer hair."
+    ],
+    [
+      "molluscum",
+      "Small skin-coloured bumps with a tiny dip in the middle, caused by a virus. They spread by touch, and wax or thread spreads them across the whole area."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "An oral medicine for severe acne. It dries and thins the skin all over the body, even where no change can be seen."
+    ],
+    [
+      "retinoids",
+      "Vitamin A ingredients that speed up skin renewal: retinol in cosmetics, and stronger prescription products. Skin using them is thinner, and wax can lift it."
+    ],
+    [
+      "AHA (alpha hydroxy acids)",
+      "Acids that loosen the glue between dead skin cells, such as glycolic, lactic and mandelic acid. After a peel with them the skin is thinner and more sensitive to wax."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ],
+    [
+      "capillaries",
+      "Very fine blood vessels that show through the skin as red or purple lines, on the face or legs."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "PIH",
+      "A dark mark left after irritation, inflammation or injury to the skin. Common on darker skin and can last for months."
+    ],
+    [
+      "skin antiseptic",
+      "A product that removes bacteria from the surface of the skin before the treatment. Apply it and wait for it to dry completely before you start."
+    ],
+    [
+      "skin support",
+      "Holding the skin taut with both hands, on either side of the wax, just before the pull. Skin that is not supported is pulled along with the wax, which causes pain, bruising and skin lifting."
+    ],
+    [
+      "skin lifting",
+      "When the wax takes off a layer of the skin itself, not only hair. The skin is left pink, shiny and sensitive, and sometimes moist. On darker skin it can leave a mark."
+    ],
+    [
+      "folliculitis",
+      "Inflammation at the opening of the hair follicle. It looks like small spots, red or white-headed, around the hairs. It usually appears a day or two after hair removal."
+    ]
+  ],
+  "purpose": "To remove hair from the whole face safely, area by area, with no skin lifting and without going near the eyes.",
+  "sources": [
+    "Professional manufacturers' waxing guides (background research only, no wording copied): hard versus soft wax, testing the temperature on the wrist, supporting the skin",
+    "California Board of Barbering and Cosmetology waxing safety guidance: contraindications, no double dipping, gloves",
+    "DermNet on isotretinoin: shaving instead of waxing during treatment",
+    "Ministry of Health uniform specification for item 1.4a (Israel, 2026): skin antisepsis before hair removal, single-use wax, sugar and strips, disinfecting waxing equipment, gloves"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "30–40 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface"
+    ],
+    [
+      "Skin types",
+      "All, with care on sensitive skin"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "When the hair grows back"
+    ],
+    [
+      "Level",
+      "Experienced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Booking a face wax on the day of an event",
+      "Book a few days before, so the redness goes down."
+    ],
+    [
+      "Believing \"I do not put anything on\" without asking by name",
+      "Ask about retinol, acids, serum and night cream."
+    ],
+    [
+      "Applying a thick layer on the fine hair of the cheeks",
+      "A thin layer, and on sensitive skin sugar is better."
+    ],
+    [
+      "Skipping the order and going back to an area already done",
+      "A set order, and each area once."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"We will go area by area. If anything stings more than last time, tell me straight away.\""
+    ],
+    [
+      "During",
+      "\"Now the cheeks. The hair here is fine, so it will feel less than the lip.\""
+    ],
+    [
+      "After",
+      "\"No make-up today if you can, and sunscreen in the morning. Go back to retinol only in a few days' time.\""
+    ]
+  ]
+}

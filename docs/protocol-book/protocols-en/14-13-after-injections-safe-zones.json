@@ -1,0 +1,267 @@
+{
+  "id": "14-13-after-injections-safe-zones",
+  "chapter": 14,
+  "chapterTitle": "Before events, through the seasons and after procedures",
+  "number": "14.13",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "After injections: treating only the areas that were not injected",
+  "subtitle": "A client who has had filler or botulinum toxin injected by a doctor: treat only the areas that were not injected, and do not touch the injected area until the end of the period her doctor gave her.",
+  "tags": [
+    "Depth: skin surface only",
+    "45 minutes",
+    "All skin types",
+    "In the period after injections"
+  ],
+  "what": {
+    "text": "A normal facial, with one difference: part of the face is closed. Mark on a [[zone chart]] where she was injected, and in those areas there is no massage, pressure, heat, setting mask or device until the end of the period the client was given by her doctor. Treat the rest of the face as usual, according to the skin type.",
+    "why": "<b>Why it works:</b> in the days and weeks after an injection, pressure, heat and massage can move [[filler]] or affect the result of botulinum toxin. The clinic knows how long to wait, because it depends on the product and the technique. This way the client does not miss out on a treatment, and the doctor's result is protected."
+  },
+  "suits": [
+    "A client who has had filler in the last few months",
+    "A client who has had botulinum toxin in the last few weeks",
+    "A client who has injections regularly",
+    "Pregnancy and breastfeeding: allowed, in the stricter column. Injections are not usually given in pregnancy, so this situation is less common"
+  ],
+  "contra": {
+    "items": [
+      "Paleness, bluish or mottled skin, strong pain that is getting worse, or a change in vision after an injection: an emergency. Do not treat. Send her straight back to the clinic that injected her, or to A&E or call 999 if the clinic cannot be reached at once. A change in vision: call 999 or go to A&E immediately (14.14)",
+      "Swelling, a lump, redness or heat in the injected area: do not treat the area, and send her back to the clinic",
+      "The client does not know what was injected or where: do not touch the whole surrounding area until she finds out",
+      "An infection, an open wound or an active cold sore (herpes): do not treat the area, and refer her to a doctor"
+    ],
+    "why": "<b>Why:</b> the emergency signs after an injection are those of a blocked blood vessel. In this situation every minute counts, and you may be the first person to see it.",
+    "adapt": [
+      "After botulinum toxin on the forehead or around the eyes: do not massage or press on the area, and do not put a heavy mask on it either",
+      "After filler in the lips or cheeks: work on the forehead, chin and neck, and leave the area out",
+      "Pregnancy and breastfeeding: allowed, in the stricter column, following the classic facial (3.1)"
+    ]
+  },
+  "adjust": {
+    "intro": "The period in which the area is closed is set by the instructions the client was given by her doctor. The table sets how you work on the rest of the face. Decide on the column by the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, the stricter column. The full return check is in 2.13.",
+    "who": {
+      "s": "An injection in the last two weeks, filler, a large area, sensitive skin, swelling that can still be seen, pregnancy and breastfeeding. In pregnancy and breastfeeding: no acid peel at all.",
+      "m": "Botulinum toxin where the time the doctor gave has passed, with no swelling.",
+      "r": "An injection far from the area being treated, where the period she was given has ended."
+    },
+    "rows": [
+      [
+        "The injected area",
+        "Do not touch, as her treating doctor told her",
+        "Do not touch, as her treating doctor told her",
+        "Do not touch, as her treating doctor told her"
+      ],
+      [
+        "Lying down",
+        "On her back, with no pillow pressing on the face",
+        "On her back",
+        "On her back"
+      ],
+      [
+        "Heat and steam on the rest of the face",
+        "None",
+        "A lukewarm towel, away from the area",
+        "According to the skin type, away from the area"
+      ],
+      [
+        "Massage on the rest of the face",
+        "Light strokes, away from the area",
+        "Gentle, away from the area",
+        "According to the skin type, away from the area"
+      ],
+      [
+        "Mask",
+        "Only on open areas, no setting mask",
+        "Only on open areas",
+        "Only on open areas"
+      ],
+      [
+        "Acid peel after botulinum toxin",
+        "Only as her treating doctor told her. When in doubt, the longer wait",
+        "Only as her treating doctor told her. When in doubt, the longer wait",
+        "Only as her treating doctor told her. When in doubt, the longer wait"
+      ],
+      [
+        "Acid peel after filler",
+        "Only as her treating doctor told her. When in doubt, the longer wait",
+        "Only as her treating doctor told her. When in doubt, the longer wait",
+        "Only as her treating doctor told her. When in doubt, the longer wait"
+      ]
+    ],
+    "why": "<b>Why:</b> pressure and heat are what can move or spread the product. So on the injected area there is no difference between the columns: do not touch it. The difference is only in how careful you are on the rest of the face. Whenever you are unsure about the time, the longer wait."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask whether she has had any injections in the last few months: what, where and when, and what she was told about treatments."
+      ],
+      [
+        "Before you start",
+        "Mark the closed areas on the [[zone chart]], and show her the chart."
+      ]
+    ],
+    "why": "<b>Why:</b> when the chart is in front of you, your hands know where to stop, even in the middle of a massage."
+  },
+  "equipment": [
+    "A [[zone chart]] in the client's record",
+    "Gentle cleanser and pads",
+    "Massage cream",
+    "A mask for the skin type, not a setting mask",
+    "Moisturiser and sunscreen SPF 30 or higher",
+    "A sheet of the [[signs of a blocked blood vessel]] on the wall of the room"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, forms and chart",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. Complete the {{form:skin-assessment}} together, and mark on the chart: what was injected, where, when, and until when the area is closed, according to what she was told.",
+      "why": "<b>Why a chart:</b> \"near the lip\" is not an exact place. A drawing prevents a mistake of a centimetre.",
+      "check": "There is a chart, a date, and the date on which the area opens.",
+      "stop": "She does not know what or where: do not touch the whole surrounding area."
+    },
+    {
+      "title": "Checking for signs",
+      "text": "Look at the injected area without touching it: colour, swelling, a lump. Ask about pain.",
+      "why": "<b>Why:</b> in the first days after an injection, you may be the first person to see an emergency sign.",
+      "check": "The skin in the area is its normal colour, with no pain.",
+      "stop": "Paleness, bluish or mottled skin, pain that is getting worse or a change in vision: stop everything and send her at once (14.14)."
+    },
+    {
+      "title": "Cleansing",
+      "text": "Cleanse the open areas as usual. On the injected area, only if she was told it is allowed: a touch of a damp pad, with no pressure and no sliding.",
+      "why": "<b>Why:</b> even normal cleansing applies pressure and friction.",
+      "check": "The open areas are clean, and the closed area was not pressed."
+    },
+    {
+      "title": "Treating the open areas",
+      "text": "Continue with the facial that suits the skin (3.1), only on the open areas, with a gap from the closed area. No heat that reaches it.",
+      "why": "<b>Why a gap:</b> hands tend to slide during a massage. A gap of a few centimetres is your safety margin.",
+      "check": "Your hands did not go into the closed area."
+    },
+    {
+      "title": "Mask",
+      "text": "A mask that does not set, only on the open areas.",
+      "why": "<b>Why not a setting mask:</b> a mask that sets puts weight on the skin and pulls when you remove it.",
+      "check": "The mask is well away from the closed area."
+    },
+    {
+      "title": "Finishing and records",
+      "text": "Moisturiser and sunscreen, dabbed on. Write in the record until when the area is closed, and remind the client of the emergency signs.",
+      "why": "<b>Why write it down and remind her:</b> the record tells you at the next treatment whether the area is still closed. The reminder matters because emergency signs usually appear at home, not in your salon.",
+      "check": "The records are complete, and the client knows what to look for."
+    }
+  ],
+  "after": {
+    "items": [
+      "Keep following the clinic's instructions",
+      "Do not massage, press or heat the area until the end of the period she was given",
+      "No home devices on the area",
+      "Paleness, bluish skin, pain that is getting worse: straight back to the clinic, or A&E or 999 if the clinic cannot be reached at once. A change in vision: call 999 or go to A&E immediately"
+    ],
+    "why": "<b>Why:</b> the first period after an injection is the most sensitive. Emergency signs do not wait for the next appointment."
+  },
+  "doctor": "Send her at once, as an emergency: paleness, bluish or mottled skin, strong pain that is getting worse, or a change in vision after an injection. She goes straight back to the clinic that injected her, or to A&E or call 999 if the clinic cannot be reached at once. A change in vision: call 999 or go to A&E immediately. Send her back to the clinic that injected her for: swelling, a lump, redness or heat that does not go away, and signs of infection.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "The same as her usual facial, with an updated chart at every visit."
+      ],
+      [
+        "Records you must keep",
+        "What was injected, where, when, and until when the area is closed according to what she was told, on the chart. What you did, and where you did not touch."
+      ]
+    ],
+    "why": "<b>Why:</b> if there is a problem in the area, the records show that you did not touch it."
+  },
+  "tip": "For clients who have injections regularly, add a standing question to the intake form: \"Have you had any injections since last time?\". Clients do not always think it is relevant to a facial.",
+  "glossary": [
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "signs of a blocked blood vessel",
+      "Signs that an injected product has blocked a blood vessel: paleness, bluish or mottled skin, strong pain that is getting worse, a change in vision. A medical emergency."
+    ],
+    [
+      "filler",
+      "A substance a doctor injects under the skin to add volume. In the period afterwards, do not massage or press on the area."
+    ],
+    [
+      "zone chart",
+      "A simple drawing of the face in the client's record, marking which areas were treated by a doctor and when, and so must not be touched."
+    ]
+  ],
+  "purpose": "To give the client a full facial on the areas that are allowed, without touching the injected area until the end of the period she was given.",
+  "sources": [
+    "A research review on care after injections: no massage, pressure, heat or devices on the injected area, and the signs of a blocked blood vessel",
+    "Brazilian Society of Dermatology: complications after injections",
+    "Recurring patterns in protocols from professional skincare companies: waiting times for peels after botulinum toxin and filler (background research, no wording copied)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "In the period after injections"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Massaging the whole face because \"it is only botulinum toxin\"",
+      "The area is closed until the end of the period she was given."
+    ],
+    [
+      "An alginate mask (a mask that sets into a flexible layer and is peeled off in one piece) over the whole face",
+      "A mask that does not set, only on the open areas."
+    ],
+    [
+      "Relying on memory instead of a chart",
+      "Mark the chart at every visit."
+    ],
+    [
+      "Waiting for the next treatment with a worrying sign",
+      "An emergency sign: straight back to the clinic."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"What did you have injected, where and when? Let us mark it on the drawing, so I know exactly where not to touch.\""
+    ],
+    [
+      "During",
+      "\"I am leaving this area alone. Everything else, we will pamper.\""
+    ],
+    [
+      "After",
+      "\"If over the next few days the area goes pale, turns bluish or hurts more, go straight back to the clinic. If you cannot reach them, go to A&E. Any change in your vision, call 999. Do not wait.\""
+    ]
+  ]
+}

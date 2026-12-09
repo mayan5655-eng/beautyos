@@ -1,0 +1,276 @@
+{
+  "id": "14-01-bridal-three-month-plan",
+  "chapter": 14,
+  "chapterTitle": "Before events, through the seasons and after procedures",
+  "number": "14.1",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "A three-month bridal plan",
+  "subtitle": "A three-month plan for a bride: you start with treatments that correct, move on to treatments that settle the skin, and finish with a treatment that cannot surprise anyone on the wedding day.",
+  "tags": [
+    "Depth: skin surface, by stage",
+    "A 3-month series",
+    "Most skin types",
+    "A visit every 3–4 weeks"
+  ],
+  "what": {
+    "text": "A plan worked out backwards from the wedding date. In the first month you treat what bothers her: blockages, dryness or an uneven tone. In the second month you settle the skin and check that it responds well to everything you chose. In the last month you bring in nothing new, and only repeat what has already proved itself.",
+    "why": "<b>Why it works:</b> a reaction to a new treatment, such as redness, peeling or spots coming out (in professional terms, [[purging]]), can appear a few days later. When all the trials end a month before, on the wedding day the skin is familiar and predictable."
+  },
+  "suits": [
+    "A bride who comes three months or more before the wedding",
+    "A bride with blockages, dryness or dull skin who wants calm skin on the day",
+    "The mother of the bride, or a client before another big event",
+    "Darker skin (Fitzpatrick IV–VI), in the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "An active herpes sore: postpone treatment in that area until it has healed",
+      "An infection, an open wound or an unexplained rash: do not treat, and refer her to her GP",
+      "Isotretinoin (e.g. Roaccutane) tablets now or in the last six months: no peels, no extractions and no facial waxing. Hydrating treatments only",
+      "Acne with [[cysts]] or scars: refer her to a dermatologist through her GP at the first visit, because medical treatment needs time"
+    ],
+    "why": "<b>Why:</b> three months is enough time to deal with most cosmetic problems, but not with a medical problem found late. Whatever needs a doctor, you send straight away.",
+    "adapt": [
+      "Pregnancy and breastfeeding: only after a conversation. The whole plan is built from classic facials (3.1) and hydrating masks, with no acids, no devices and no needles",
+      "Sensitive skin or rosacea: no acid peel at all, and a gentle enzyme only if it has been tested",
+      "Darker skin: the stricter column, because a mark after irritation lasts longer than the whole plan"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide on the group by the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column. In every column the first treatment starts at the gentle end.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), sensitive skin or rosacea, a tendency to marks after spots, pregnancy and breastfeeding.",
+      "m": "Fair to medium skin (Fitzpatrick II–III), with no particular sensitivity.",
+      "r": "Thick, oily skin that has already had a gentle peel in the salon with no reaction."
+    },
+    "rows": [
+      [
+        "First month",
+        "A classic facial and hydration, a gentle enzyme after testing. In pregnancy and breastfeeding: classic facial and hydration only",
+        "A classic facial, an enzyme or a gentle peel after testing",
+        "A classic facial and a gentle peel she already knows"
+      ],
+      [
+        "Acid peel",
+        "No",
+        "Only if she has had it before with no reaction",
+        "Up to six weeks before"
+      ],
+      [
+        "New home product",
+        "Only in the first month, one at a time. In pregnancy and breastfeeding no retinoids and no acids",
+        "Up to two months before",
+        "Up to two months before"
+      ],
+      [
+        "Extractions",
+        "A few, only in the first month",
+        "Up to 3 weeks before",
+        "Up to two weeks before"
+      ],
+      [
+        "Facial waxing",
+        "Two weeks before, if she has had it before",
+        "1–2 weeks before",
+        "1–2 weeks before"
+      ],
+      [
+        "Last treatment",
+        "Hydrating and calming, a week before",
+        "Hydrating and calming, 3–7 days before (14.2)",
+        "Hydrating and calming, 3–7 days before (14.2)"
+      ],
+      [
+        "Gap between visits",
+        "4 weeks",
+        "3–4 weeks",
+        "3 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> every new treatment is a small trial. On darker skin a trial that went wrong leaves [[PIH]] that will not have time to fade before the wedding. So in the stricter column you leave out acids and bring everything new forward."
+  },
+  "prep": {
+    "cards": [
+      [
+        "At the first visit",
+        "Write down the wedding date, and plan all the visits backwards in the diary now."
+      ],
+      [
+        "A week before each visit",
+        "The bride does not start a new product at home or do a home peel without asking you."
+      ]
+    ],
+    "why": "<b>Why:</b> a bride gets a lot of advice from friends and online. A new product slipped in quietly halfway through the plan can confuse you when the skin reacts."
+  },
+  "equipment": [
+    "Assessment form and face chart",
+    "A camera and fixed lighting for before and after photos",
+    "Cleansing products, a gentle enzyme, hydrating and alginate masks",
+    "Disposable gloves and gauze for extractions",
+    "A moisturiser and sunscreen SPF 30 or higher",
+    "A printed plan for the bride"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "photo-consent",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Talk, forms and assessment",
+      "text": "The bride fills in the {{form:general}} and signs the {{form:treatment-consent}}. You complete the {{form:skin-assessment}} together, and sign the {{form:photo-consent}} if you are taking photos. Ask what bothers her most and what she does at home.",
+      "why": "<b>Why now:</b> three months before, there is time to find a medical problem and send her to a doctor. A month before is already too late.",
+      "check": "There is a wedding date, a full assessment and signed consents.",
+      "stop": "Acne with cysts, a spot that has changed or an unexplained rash: refer her to her GP before you build a plan."
+    },
+    {
+      "title": "Starting photos",
+      "text": "Take photos in the same lighting, at the same angle and without make-up: front and both sides.",
+      "why": "<b>Why:</b> when change is slow, the bride does not see it in the mirror. A photo from the first day shows you both what has changed.",
+      "check": "Three sharp photos, with no shadows."
+    },
+    {
+      "title": "Building the plan backwards",
+      "text": "Write out a timetable: a visit every 3–4 weeks as in the table, and mark on it the last date for anything new: peel, home product, extractions and waxing.",
+      "why": "<b>Why backwards:</b> this way you see in advance when the time for trials ends, and do not find out a week before.",
+      "check": "The bride has a written timetable and knows when new things stop."
+    },
+    {
+      "title": "First month: treating",
+      "text": "Treat according to what you found in the assessment: cleansing and extractions for blockages, hydration for dryness, a gentle enzyme for dull skin. In the stricter column start with a classic facial (3.1).",
+      "why": "<b>Why here:</b> this is the month in which the skin is allowed to react, and there is time for it to calm down before the event.",
+      "check": "The skin reacted as you expected, with no mark and no lasting irritation.",
+      "stop": "The skin reacted with irritation: that treatment does not go back into the plan."
+    },
+    {
+      "title": "Second month: settling",
+      "text": "Repeat only what worked. Add one home product if needed, and check it at the next visit. After the end of this month, bring in nothing new.",
+      "why": "<b>Why one:</b> if you add two products and there is a reaction, you cannot tell which caused it.",
+      "check": "The skin is stable and the home routine is fixed.",
+      "stop": "A home product causes irritation: stop it and go back to the previous routine."
+    },
+    {
+      "title": "Third month: maintaining",
+      "text": "A hydrating and calming treatment, with no deep extractions and no peel. The last treatment is 14.2, 3–7 days before the wedding.",
+      "why": "<b>Why only hydration:</b> a treatment she has already had twice will not surprise her. That is exactly what is needed in the week of the wedding.",
+      "check": "There is no new treatment at all in the last month."
+    },
+    {
+      "title": "Final photos and records",
+      "text": "Take photos again in the same conditions. At every visit, record what was done, how the skin reacted and what changed at home.",
+      "why": "<b>Why:</b> the records show why each treatment was chosen, and protect you if the bride asks questions later.",
+      "check": "There are starting and final photos, and records for every visit."
+    }
+  ],
+  "after": {
+    "items": [
+      "Do not start a new product without asking you, especially in the last month",
+      "Sunscreen every morning, in winter too",
+      "Do not squeeze spots, not even a week before. A squeezed spot leaves a mark that shows through make-up",
+      "No tanning and no sunbeds for the whole plan",
+      "Make-up trial with the make-up artist: not on the same day as a treatment"
+    ],
+    "why": "<b>Why:</b> most surprises before a wedding come from home: a new product, a peel she did herself, or a spot squeezed on a stressful night."
+  },
+  "doctor": "Refer her to her GP or a dermatologist for: acne with painful lumps ([[cysts]]) or scars, a mole or spot that has changed, a rash that does not go away, or irritation after a treatment that has not calmed down within 48 hours. A bride who wants injections or laser before the wedding: that is for a medical clinic, and you coordinate the dates with her according to what the treating clinic told her (14.13, 14.11).",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "A visit every 3–4 weeks, roughly the time the skin takes to renew its top layer. Three to four visits in all."
+      ],
+      [
+        "Records you must keep",
+        "The wedding date, the plan, what was done at each visit and how the skin reacted, and photos in the same lighting, only with written consent."
+      ]
+    ],
+    "why": "<b>Why:</b> when a bride comes with a question a month before, you open her file and see what worked for her and what did not."
+  },
+  "tip": "Ask who the make-up artist is and when the make-up trial is. Make-up artists prefer calm, hydrated skin without layers of active products. A short conversation between the two of you saves the bride a surprise on the morning of the wedding.",
+  "glossary": [
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and rarely burns."
+    ],
+    [
+      "PIH",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."
+    ],
+    [
+      "purging",
+      "Spots that come out after a treatment or a new product, because blockages under the skin rise to the surface faster. It passes on its own, but not in the week of an event."
+    ],
+    [
+      "cysts",
+      "Deep, painful lumps under the skin in severe acne. Do not squeeze them. They are for a dermatologist to treat."
+    ]
+  ],
+  "purpose": "To reach the wedding with calm, predictable skin, after a plan in which all the trials ended a month before.",
+  "sources": [
+    "A research review of pre-event facials: no new ingredients, deep extractions or peels in the last week",
+    "Recurring patterns in the protocols of professional skincare brands: series structure and waiting times for waxing and peels (background research, no wording copied)",
+    "American Academy of Dermatology: how the skin behaves after irritation and treatment"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "3 visits or more, 60 minutes each"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Most skin types"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, classic facials only"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "A first-ever peel a month before the wedding",
+      "Every new treatment ends a month before, and a new home product two months before. In the last month, only what has already worked."
+    ],
+    [
+      "Adding three home products at once",
+      "One product at a time, checked at the next visit."
+    ],
+    [
+      "Deep extractions a week before",
+      "Gentle extractions as in the table, and never in the last two weeks. In the last week, hydration and calming."
+    ],
+    [
+      "Not asking about injections and laser",
+      "Ask at every visit, and coordinate the dates with what the treating clinic told her."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"We will build a plan from the wedding backwards. Anything new we try now, so that there are no surprises in the last month.\""
+    ],
+    [
+      "During",
+      "\"Today I am checking how your skin responds to this. If anything feels unpleasant, tell me straight away.\""
+    ],
+    [
+      "After",
+      "\"From now on, every new product goes through me before it joins your routine. Even if a friend recommends it warmly.\""
+    ]
+  ]
+}

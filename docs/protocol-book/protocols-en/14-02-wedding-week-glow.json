@@ -1,0 +1,276 @@
+{
+  "id": "14-02-wedding-week-glow",
+  "chapter": 14,
+  "chapterTitle": "Before events, through the seasons and after procedures",
+  "number": "14.2",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Wedding-week glow",
+  "subtitle": "The treatment for the week before the wedding: hydration, calming and less puffiness. No deep extractions, no peel and no product the skin does not already know.",
+  "tags": [
+    "Depth: skin surface only",
+    "60 minutes",
+    "All skin types",
+    "Once, 3–7 days before"
+  ],
+  "what": {
+    "text": "A soft treatment aimed at hydrated, calm, even skin that takes make-up well. You cleanse gently, hydrate in layers, reduce puffiness with cold and [[lymphatic drainage]] massage, and finish with a hydrating mask. Every product is one her skin has already met.",
+    "why": "<b>Why it works:</b> dehydrated skin looks dull and make-up settles into lines on it. Water and lipids in the top layer smooth it for a few days. Cold and drainage reduce puffiness for a short time, which is why the timing is close to the event."
+  },
+  "suits": [
+    "A bride 3–7 days before the wedding, at the end of a plan (14.1) or without one",
+    "Any client before a big event",
+    "Sensitive skin, including calm rosacea",
+    "Pregnancy and breastfeeding, in the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "An active herpes sore: do not treat the area. Refer her to her GP or a pharmacist if she wants quick treatment before the event",
+      "An infection, an open wound or an unexplained rash: do not treat, and refer her to her GP",
+      "Fresh sunburn: only a cool compress and moisture, no massage",
+      "A temperature or acute illness, a blood clot now or in the past, or lymphoedema after cancer treatment: no drainage (12.1)"
+    ],
+    "why": "<b>Why:</b> a week before an event there is no time to put a reaction right. You do not treat broken or inflamed skin, because any touch may make it worse just before the day.",
+    "adapt": [
+      "A single inflamed spot: do not squeeze. Apply a cold compress, and explain that a make-up artist hides a quiet spot better than a wound left after squeezing",
+      "Rosacea: no heat and no steam, a light touch and a cooling mask",
+      "Pregnancy and breastfeeding: allowed, in the stricter column. No devices, and a comfortable position lying on her side or half sitting"
+    ]
+  },
+  "adjust": {
+    "intro": "Even a soft treatment needs adjusting. Decide on the group by the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), sensitive skin, rosacea, pregnancy and breastfeeding, any bride you have not treated before.",
+      "m": "Fair to medium skin that knows your treatments.",
+      "r": "Thick, oily skin that has had the same treatment with you with no reaction."
+    },
+    "rows": [
+      [
+        "Heat or steam",
+        "None. A short lukewarm towel",
+        "A short warm towel",
+        "Steam from a distance, briefly"
+      ],
+      [
+        "Extractions",
+        "None",
+        "Only a blackhead that comes out at a touch",
+        "Only superficial blackheads, no pressure"
+      ],
+      [
+        "Exfoliation in the treatment",
+        "None",
+        "None, or an enzyme she already knows",
+        "An enzyme she already knows"
+      ],
+      [
+        "Massage",
+        "Soft drainage only",
+        "Drainage and gentle massage",
+        "Drainage and medium massage"
+      ],
+      [
+        "Mask",
+        "Alginate or a calming sheet mask",
+        "Alginate or a sheet mask",
+        "By skin type, one she already knows"
+      ],
+      [
+        "How long before the event",
+        "5–7 days",
+        "3–7 days",
+        "3–7 days"
+      ]
+    ],
+    "why": "<b>Why:</b> any redness or spot that appears this week will still be there on the day. On darker skin a small irritation leaves [[PIH]], so in the stricter column you bring the treatment forward and leave out extractions."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Book 3–7 days before the event, and check that there is no facial waxing or new product trial in the same week."
+      ],
+      [
+        "On the day",
+        "Ask what has changed since the last visit: products, medicines, injections, treatments with a doctor."
+      ]
+    ],
+    "why": "<b>Why:</b> waxing and a peel in the same week add irritation on top of irritation. A fresh injection changes what you may touch (14.13)."
+  },
+  "equipment": [
+    "A gentle cleanser, pads and soft sponges",
+    "A calming toner",
+    "A hydrating serum with [[humectants]]",
+    "Chilled tools or cold compresses",
+    "A massage oil or cream the skin knows",
+    "An alginate mask or a sheet mask",
+    "A moisturiser and sunscreen SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Talk, forms and assessment",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. Update the {{form:skin-assessment}} together. Ask when the event is and what has changed since last time.",
+      "why": "<b>Why:</b> in the week of an event, clients try new things under stress. One question saves a surprise.",
+      "check": "Nothing on the \"when not to treat\" list applies, and there is no new product from the last few days.",
+      "stop": "An active herpes sore, an infection or an injection in the area in the last few days: do not treat the area."
+    },
+    {
+      "title": "Gentle cleansing",
+      "text": "Cleanse with soft circular movements. If she is wearing make-up, an oil cleanser first and then a water-based cleanser. Remove with a damp pad, pressing rather than wiping.",
+      "why": "<b>Why pressing:</b> rubbing reddens the skin before you have even started, and this week any redness is unwanted.",
+      "check": "The skin is clean and not red.",
+      "stop": "Stinging from the cleanser: rinse with lukewarm water and change to a gentler cleanser."
+    },
+    {
+      "title": "Layers of hydration",
+      "text": "A calming toner, then a hydrating serum, in two thin layers. Each layer sinks in before the next.",
+      "why": "<b>Why in layers:</b> two thin layers absorb better than one thick one, and the skin takes in water without feeling sticky.",
+      "check": "The skin looks plump and feels soft."
+    },
+    {
+      "title": "Cold and depuffing",
+      "text": "Move chilled tools continuously, from the centre outwards, and very gently under the eyes. Never leave them in one place.",
+      "why": "<b>Why keep moving:</b> cold narrows the blood vessels and reduces puffiness for a short time. Cold that stays in one place can harm the skin.",
+      "check": "The puffiness has gone down, and the skin is cool and not white.",
+      "stop": "Skin that is white, painful or itchy from the cold: stop and warm it with your palm."
+    },
+    {
+      "title": "Drainage massage",
+      "text": "Soft [[lymphatic drainage]]: slow strokes from the centre outwards, then towards the front of the ear and down along the neck. No firm pressure. You know the technique from 12.1.",
+      "why": "<b>Why soft:</b> the fluid moves just under the skin. Firm pressure does not move it more, but it reddens the skin.",
+      "check": "The skin is not red, and the client is relaxed.",
+      "stop": "Pain or redness in an area: skip it."
+    },
+    {
+      "title": "Mask",
+      "text": "An alginate mask or a sheet mask as in the table, away from the eyes and lips. Leave it on as the manufacturer instructs.",
+      "why": "<b>Why alginate:</b> the mask sets and holds moisture in the skin, and it also cools. Sensitive skin tolerates it well.",
+      "check": "The mask is even and comfortable.",
+      "stop": "Itching or stinging: remove it at once."
+    },
+    {
+      "title": "Finish: moisture and protection",
+      "text": "A moisturiser that suits the skin type, and sunscreen. Show her her skin and explain what to do until the event.",
+      "why": "<b>Why protection:</b> a week before an event, a tan or a mild burn changes the skin tone against the planned make-up.",
+      "check": "The skin is calm and hydrated, and the client knows what to do until the event."
+    }
+  ],
+  "after": {
+    "items": [
+      "Do not start any new product before the event",
+      "No home peel, scrub or facial waxing until after the event",
+      "Drink water and sleep well in the last few nights, because it shows in the skin",
+      "Moisturiser morning and evening, sunscreen every morning",
+      "A spot appears: do not squeeze it, phone you"
+    ],
+    "why": "<b>Why:</b> the work of this week is to maintain. Anything new before the event is a risk there is no time to put right."
+  },
+  "doctor": "Refer her to her GP or a pharmacist for a herpes sore before an event, if she wants quick treatment. Refer her to her GP for a rash, swelling or irritation that does not go within 48 hours, a mole or spot that has changed, or a deep, painful lump ([[cysts]]).",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Once before the event. If she wishes, she comes back for the same treatment before her next event."
+      ],
+      [
+        "Records you must keep",
+        "The date of the event, the products you used and how the skin reacted. That way next time you repeat exactly what worked."
+      ]
+    ],
+    "why": "<b>Why:</b> a client whose skin responded well to this treatment will want it again before her next event, and the records save guesswork."
+  },
+  "tip": "Keep a fixed kit for brides, of products you know thoroughly. The week of a wedding is not the time to try a serum that arrived from the supplier yesterday.",
+  "glossary": [
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and rarely burns."
+    ],
+    [
+      "PIH",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."
+    ],
+    [
+      "lymphatic drainage",
+      "A slow, very light massage, with rhythmic movements towards the lymph nodes in the neck and in front of the ear. It reduces puffiness for a while."
+    ],
+    [
+      "humectants",
+      "Ingredients that draw in water and hold it in the top layer of the skin, such as hyaluronic acid and glycerin."
+    ],
+    [
+      "cysts",
+      "Deep, painful lumps under the skin in severe acne. Do not squeeze them. They are for a dermatologist to treat."
+    ]
+  ],
+  "purpose": "To give the skin hydration, calm and an even look before an event, with the lowest possible risk of a reaction.",
+  "sources": [
+    "A research review of pre-event facials: hydration, cold and drainage, with no deep extractions or new ingredients",
+    "American Academy of Dermatology and sources on cold: temporary reduction of puffiness and the risk of leaving cold in one place",
+    "Recurring patterns in the protocols of professional skincare brands: the order of a hydrating treatment (background research, no wording copied)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "60 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Once before an event"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Deep extractions because \"there is still a week\"",
+      "This week, only blackheads that come out at a touch, or none at all."
+    ],
+    [
+      "Trying a new mask on a bride",
+      "Only products her skin has already met."
+    ],
+    [
+      "Leaving a cold tool on the cheek",
+      "The cold always keeps moving."
+    ],
+    [
+      "Not asking about an injection in the last few days",
+      "Ask, and do not touch an injected area (14.13)."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Nothing new today. Just hydration and calm, with products your skin already knows.\""
+    ],
+    [
+      "During",
+      "\"Now a little cold under the eyes. If it is too cold, tell me and I will move it away.\""
+    ],
+    [
+      "After",
+      "\"Until the wedding: no new products and no touching spots. If something pops up, send me a photo.\""
+    ]
+  ]
+}

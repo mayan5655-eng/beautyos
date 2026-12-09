@@ -1,0 +1,259 @@
+{
+  "id": "14-14-post-injection-warning-signs",
+  "chapter": 14,
+  "chapterTitle": "Before events, through the seasons and after procedures",
+  "number": "14.14",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Recognising warning signs after injections",
+  "subtitle": "A short conversation with a client who has had injections recently: which signs mean she must go straight back to the injector, to A&E or call 999, and what you do if you see them.",
+  "tags": [
+    "Conversation and check, no treatment",
+    "15 minutes",
+    "Every client after injections",
+    "At every visit after injections"
+  ],
+  "what": {
+    "text": "This is not a treatment. It is a check and a conversation built into every visit by a client who has had injections recently. You look at the area, ask a set of standard questions, and teach her the [[signs of a blocked blood vessel]]. If there is a sign, your only action is to send her for medical help at once.",
+    "why": "<b>Why it works:</b> an injected product can block a blood vessel (vascular occlusion). When this happens, the skin in the area gets no blood, which can damage the skin and even harm the eyesight. It is treated within minutes and hours, and only by a doctor or the injecting prescriber. A beauty therapist who knows the signs can save precious time."
+  },
+  "suits": [
+    "Every client who has had filler or botulinum toxin in the last few weeks",
+    "A client who comes in asking about something odd in the injected area",
+    "A client who has injections regularly",
+    "Pregnancy and breastfeeding: the conversation is always allowed"
+  ],
+  "contra": {
+    "items": [
+      "There are no contraindications to the conversation. If there is an emergency sign, do not treat at all that day",
+      "Do not press, massage or heat an area with a worrying sign, not even \"to help\"",
+      "Do not diagnose, and do not reassure her that \"it is probably nothing\". Describe what you see, and send her"
+    ],
+    "why": "<b>Why:</b> any attempt to treat a sign like this in the salon wastes time in which a doctor could help. Your role is to recognise it and send her.",
+    "adapt": [
+      "A client who panics: speak calmly, and give her one clear task, to phone the clinic now",
+      "A client who cannot reach her clinic at once: A&E, or call 999",
+      "Any client with a change in vision: call 999 or go to A&E immediately. She does not drive or travel alone"
+    ]
+  },
+  "adjust": {
+    "intro": "The conversation is the same for everyone. What changes is how closely you check, depending on how long ago the injection was and on the type of product. Use the {{form:skin-assessment}} for the records. The [[Fitzpatrick scale]] matters here for spotting the signs: on darker skin, paleness and a bluish colour are harder to see.",
+    "who": {
+      "s": "An injection in the last few days, filler, darker skin (Fitzpatrick IV–VI) where a change of colour is hard to see, a client who is complaining of something.",
+      "m": "An injection a few weeks ago, with no complaint.",
+      "r": "Botulinum toxin a few weeks ago, with no complaint and no change."
+    },
+    "rows": [
+      [
+        "Looking at the area",
+        "In good light, comparing with the other side",
+        "In good light",
+        "A quick look"
+      ],
+      [
+        "Questions",
+        "All the questions: pain, colour, vision, heat",
+        "Pain, colour, vision",
+        "Whether anything has changed"
+      ],
+      [
+        "On darker skin",
+        "Ask the client whether the area feels hot, cold or numb to her, and whether the colour looks different to her. Do not touch",
+        "Ask whether the colour looks different to her",
+        "Ask whether anything has changed"
+      ],
+      [
+        "Signs sheet for the client",
+        "Yes, in her hand",
+        "Yes",
+        "If she does not have one yet"
+      ],
+      [
+        "Treatment on the same day",
+        "Only if there is no sign at all, and without touching the injected area until the end of the period she was given (14.13)",
+        "Only if there is no sign at all, and without touching the injected area until the end of the period she was given (14.13)",
+        "Only if there is no sign at all, and without touching the injected area until the end of the period she was given (14.13)"
+      ],
+      [
+        "Records",
+        "Full",
+        "Full",
+        "A line in the record"
+      ]
+    ],
+    "why": "<b>Why:</b> the risk is higher in the first few days and after filler. On darker skin a change of colour is less obvious, so you rely more on what the client feels and on comparing with the other side."
+  },
+  "prep": {
+    "cards": [
+      [
+        "In the treatment room",
+        "A sheet of the [[signs of a blocked blood vessel]] on the wall where it can be seen, with 999, NHS 111 (NHS 24 in Scotland) and the address of the nearest A&E written on it."
+      ],
+      [
+        "In the client's record",
+        "The name and phone number of the clinic that injected her, if she is willing to give them."
+      ]
+    ],
+    "why": "<b>Why:</b> in a moment of stress you do not hunt for numbers. When they are already written down, sending her takes a minute."
+  },
+  "equipment": [
+    "A sheet of the [[signs of a blocked blood vessel]] on the wall, and a copy for the client",
+    "Good light and a mirror",
+    "A [[zone chart]] in the record",
+    "999 and the address of the nearest A&E"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Opening questions",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. Ask: what was injected, where and when. Mark it on the chart in the {{form:skin-assessment}}.",
+      "why": "<b>Why:</b> without knowing where she was injected, you cannot know where to look.",
+      "check": "You have the type, the place and the date.",
+      "stop": "She does not know what was injected: ask her to find out from the clinic, and do not touch the area in the meantime."
+    },
+    {
+      "title": "Looking",
+      "text": "In good light, without touching, compare the area with the other side: colour, swelling, a lump.",
+      "why": "<b>Why compare:</b> a small change of colour only shows next to normal skin.",
+      "check": "The colour matches the other side, with no unusual swelling.",
+      "stop": "Paleness, a bluish colour or mottled skin: go straight to step 4."
+    },
+    {
+      "title": "Four questions",
+      "text": "Ask: is there pain in the area, and is it getting worse? Does the colour look different to you? Has anything changed in your vision? Does the area feel hot?",
+      "why": "<b>Why ask:</b> some of the signs only she can feel. Pain that is getting worse and a change in vision cannot be seen from the outside.",
+      "check": "The answer to all four questions is no.",
+      "stop": "Pain that is getting worse or a change in vision: step 4."
+    },
+    {
+      "title": "If there is a sign: send her",
+      "text": "Stop all treatment. Tell her calmly that this needs a doctor now. She phones the clinic that treated her and goes straight back to the injector; if they cannot be reached at once, A&E or call 999. A change in vision: call 999 or go to A&E immediately, and let the clinic know on the way. She does not drive on her own, and if there is no one to take her, call 999.",
+      "why": "<b>Why now:</b> a blocked blood vessel is treated by a doctor, in time. Every minute counts.",
+      "check": "The client is on her way to medical help, or the clinic has answered."
+    },
+    {
+      "title": "If there is no sign: teach her",
+      "text": "Give her the sheet and go through it with her: what to look out for in the next few days, and where to go.",
+      "why": "<b>Why teach her:</b> most signs appear at home, not in your salon.",
+      "check": "She repeats the signs back in her own words."
+    },
+    {
+      "title": "Records",
+      "text": "Write down: the date, what you saw, what you asked, what she answered, and if you sent her for medical help, at what time and where to.",
+      "why": "<b>Why:</b> if something happened, the records show that you recognised it and sent her in time.",
+      "check": "The records are complete, with the time."
+    }
+  ],
+  "after": {
+    "items": [
+      "Keep the sheet next to the phone",
+      "Over the next few days, check the area in the mirror morning and evening",
+      "Paleness, a bluish colour, mottled skin or pain that is getting worse: straight back to the clinic that injected her, or A&E or 999 if they cannot be reached at once. A change in vision: call 999 or go to A&E immediately",
+      "Do not massage, press or heat the area"
+    ],
+    "why": "<b>Why:</b> the signs can appear even a few days after the injection. The client needs to know them by heart."
+  },
+  "doctor": "Emergency, at once: paleness, bluish or mottled skin, strong pain that is getting worse. She goes straight back to the clinic that injected her, or to A&E or call 999 if the clinic cannot be reached at once. A change in vision: call 999 or go to A&E immediately. To the clinic that injected her, the same day: swelling, a lump, redness or heat that does not go away, and signs of infection. If the clinic cannot be reached and it is not life-threatening, call NHS 111 (NHS 24 in Scotland).",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "At every visit in the weeks after injections."
+      ],
+      [
+        "Records you must keep",
+        "What was injected and where, what you saw and asked, and if you sent her: the time, where to and what you said."
+      ]
+    ],
+    "why": "<b>Why:</b> if you had to send her, the exact time is the most important detail in the records."
+  },
+  "tip": "Practise the conversation once with a colleague. In a real moment it is hard to remember four questions, but it is easy to repeat something you have already said out loud.",
+  "glossary": [
+    [
+      "signs of a blocked blood vessel",
+      "Signs that an injected product has blocked a blood vessel (vascular occlusion): paleness, bluish or mottled skin, strong pain that is getting worse, a change in vision. A medical emergency."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "zone chart",
+      "A simple drawing of the face in the client's record, marking which areas were treated by a doctor and when, and so must not be touched."
+    ],
+    [
+      "mottled skin",
+      "Skin with uneven patches of red, purple or white, like a net. After an injection it is an emergency sign."
+    ]
+  ],
+  "purpose": "To recognise emergency signs after injections and send the client for medical help at once, and to teach her to recognise them herself.",
+  "sources": [
+    "Brazilian Society of Dermatology: serious complications after injections, blocked blood vessels, necrosis and blindness",
+    "A research review on care after injections: warning signs and sending the client straight back to the injector",
+    "Ministry of Health (Israel): injections are a medical procedure"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "15 minutes"
+    ],
+    [
+      "Depth",
+      "Conversation and check, no treatment"
+    ],
+    [
+      "Skin types",
+      "Every client after injections"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed"
+    ],
+    [
+      "Frequency",
+      "At every visit after injections"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Massaging a pale area \"to get the blood flowing\"",
+      "Do not touch it. Send her for medical help."
+    ],
+    [
+      "Saying \"it is probably nothing\"",
+      "Describe what you see, and send her."
+    ],
+    [
+      "Not asking about vision",
+      "The four questions, every time."
+    ],
+    [
+      "Records without the time",
+      "When she is sent for medical help, write down the time."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Have you had any injections recently? I would like to take a quick look at the area and ask a few questions. It is a standard part of how I work.\""
+    ],
+    [
+      "During",
+      "\"I can see a change of colour here that needs a doctor now. Let us phone your clinic together, from here.\""
+    ],
+    [
+      "After",
+      "\"This is the sheet with the signs. If one of them appears, do not wait until the morning. Phone the clinic straight away, and if you cannot reach them, go to A&E or call 999. Any change in your vision, call 999.\""
+    ]
+  ]
+}

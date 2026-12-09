@@ -1,0 +1,271 @@
+{
+  "id": "14-08-pre-summer-spot-prevention",
+  "chapter": 14,
+  "chapterTitle": "Before events, through the seasons and after procedures",
+  "number": "14.8",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Before summer: preventing dark spots",
+  "subtitle": "A treatment and a talk before summer: antioxidants, hydration and a sun protection plan. The aim is not to create new marks, not to erase old ones.",
+  "tags": [
+    "Depth: skin surface only",
+    "60 minutes",
+    "All skin types",
+    "Once a year, in spring"
+  ],
+  "what": {
+    "text": "A gentle facial with [[antioxidants]] such as vitamin C, followed by structured guidance on sun protection for the summer. The client leaves with a clear morning routine: antioxidant, moisturiser and sunscreen, and with an understanding of why it needs reapplying.",
+    "why": "<b>Why it works:</b> the sun's rays and visible light stimulate the pigment cells in the skin. For someone prone to dark spots or [[melasma]], every summer without protection adds more marks. Antioxidants help the skin cope with the damage, and sunscreen prevents most of it. It only works if it is done every day."
+  },
+  "suits": [
+    "Any client before summer",
+    "Skin prone to dark spots, melasma or marks after spots",
+    "Darker skin (Fitzpatrick IV–VI)",
+    "Pregnancy and breastfeeding, in the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "Sunburn: postpone the treatment, and in the meantime a cool compress and moisture",
+      "An infection, an open wound, an active herpes sore or an unexplained rash: do not treat the area, and refer her to her GP",
+      "A new mark, a mark that is changing, or a mark with an irregular border: do not treat it, and refer her to her GP before you start a plan",
+      "A known sensitivity to vitamin C: choose another antioxidant"
+    ],
+    "why": "<b>Why:</b> before any plan against dark spots you need to know that the mark is cosmetic. A mark that is changing is a question for a doctor, not for a serum.",
+    "adapt": [
+      "Pregnancy and breastfeeding: allowed, in the stricter column. No acids and no devices. A gentle antioxidant and a tinted sunscreen, because melasma is common in pregnancy",
+      "Rosacea: a mineral sunscreen, and no heat in the treatment",
+      "Melasma: no heat at all in the treatment, and no LED"
+    ]
+  },
+  "adjust": {
+    "intro": "How much protection and how much caution depends on the skin. Decide on the group by the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), melasma, a tendency to marks after spots, pregnancy and breastfeeding, sensitive skin.",
+      "m": "Fair to medium skin with a few sun spots.",
+      "r": "Fair skin with no tendency to marks, that has not burned yet this year."
+    },
+    "rows": [
+      [
+        "Heat in the treatment",
+        "None",
+        "A short lukewarm towel",
+        "A short warm towel"
+      ],
+      [
+        "Exfoliation in the treatment",
+        "None, or a gentle enzyme after testing",
+        "A gentle enzyme",
+        "A gentle enzyme"
+      ],
+      [
+        "Antioxidant",
+        "A low strength, as the manufacturer directs, after testing",
+        "As the manufacturer directs",
+        "As the manufacturer directs"
+      ],
+      [
+        "Sunscreen",
+        "SPF 30 or higher, broad-spectrum, tinted",
+        "SPF 30 or higher, broad-spectrum",
+        "SPF 30 or higher, broad-spectrum"
+      ],
+      [
+        "Reapplying outdoors",
+        "About every two hours, and after water and sweat",
+        "About every two hours, and after water and sweat",
+        "About every two hours, and after water and sweat"
+      ],
+      [
+        "Hat and shade",
+        "Always in the strongest hours",
+        "In the strongest hours",
+        "In the strongest hours"
+      ],
+      [
+        "Acid peel in summer",
+        "No",
+        "Gentle only, and not in the two weeks before a sunny holiday",
+        "Gentle only, and not in the two weeks before a sunny holiday"
+      ]
+    ],
+    "why": "<b>Why:</b> on darker skin and with melasma, visible light also triggers marks, and a tinted sunscreen contains pigments that block it. Heat triggers melasma, so in the stricter column there is no heat at all."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her to bring the sunscreen she uses now."
+      ],
+      [
+        "Before you start",
+        "Look at the marks under the lamp, and mark them on the {{form:skin-assessment}}."
+      ]
+    ],
+    "why": "<b>Why:</b> you choose the right sunscreen for her against what she already has at home. Sometimes the problem is not the cream but the amount or the reapplying."
+  },
+  "equipment": [
+    "A gentle cleanser and pads",
+    "A gentle enzyme exfoliant",
+    "An [[antioxidants]] serum",
+    "A calming or gentle brightening mask",
+    "A moisturiser",
+    "A few samples of sunscreen SPF 30 or higher, tinted and untinted",
+    "A camera, only with consent"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Talk, forms and assessment",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. Complete the {{form:skin-assessment}} together. Ask how much time she spends in the sun, whether a holiday is planned, and whether the marks darken in summer.",
+      "why": "<b>Why:</b> the answers decide how much protection she needs, not only which treatment.",
+      "check": "The marks are noted, and none of them looks suspicious.",
+      "stop": "A mark that is new, changing or has an irregular border: do not treat it, and refer her to her GP."
+    },
+    {
+      "title": "Cleansing and enzyme",
+      "text": "Cleanse. A gentle enzyme as in the table, with no heat in the stricter column. Remove thoroughly.",
+      "why": "<b>Why gentle:</b> before summer you do not thin the top layer. It is part of the skin's protection.",
+      "check": "The skin is smooth and not red.",
+      "stop": "Burning or redness: remove at once."
+    },
+    {
+      "title": "Antioxidant",
+      "text": "Apply an antioxidant serum as the manufacturer directs, and massage gently until absorbed.",
+      "why": "<b>Why in the morning at home:</b> in the treatment you show her how, because at home it goes on in the morning, under the sunscreen.",
+      "check": "The serum has absorbed, with no tingling.",
+      "stop": "Tingling that is getting stronger: remove it, and choose another antioxidant."
+    },
+    {
+      "title": "Mask and moisture",
+      "text": "A calming mask, then a moisturiser.",
+      "why": "<b>Why calming:</b> irritation triggers marks. A treatment before summer should leave the skin quiet.",
+      "check": "The skin is calm."
+    },
+    {
+      "title": "Sun protection guidance",
+      "text": "Apply sunscreen to the face, neck and ears, and show her how much. Explain: every morning, reapply about every two hours outdoors and after water and sweat, a hat and shade. In the stricter column: a tinted cream. The full protection routine is in 24.8.",
+      "why": "<b>Why show her:</b> most clients apply less than they need, and do not reapply.",
+      "check": "The client applies it herself, and knows when to reapply."
+    },
+    {
+      "title": "Records and a photo",
+      "text": "Note the marks, the products and the sunscreen chosen. A photo in the same lighting, only with consent.",
+      "why": "<b>Why:</b> at the end of summer you compare (14.9). Without a photo, nobody remembers what it looked like in spring.",
+      "check": "There are records and a photo."
+    }
+  ],
+  "after": {
+    "items": [
+      "Sunscreen every morning, even on a cloudy day and at home near a window",
+      "Reapply about every two hours outdoors, and after the sea, a pool or sweating",
+      "A wide-brimmed hat, and sun in the morning or evening",
+      "Antioxidant in the morning, before the sunscreen",
+      "No strong home peels in summer, and no sunbeds"
+    ],
+    "why": "<b>Why:</b> the treatment is a start. Daily protection is what lowers the chance of new marks in summer."
+  },
+  "doctor": "Refer her to her GP for: a mark or mole that is new, changing, bleeding or has an irregular border, a rough, scaly patch that does not go away, or sunburn with blisters over a large area.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Once a year in spring, followed by a visit at the end of summer (14.9)."
+      ],
+      [
+        "Records you must keep",
+        "A map of the marks, a photo in the same lighting only with written consent, and what was chosen for the morning routine."
+      ]
+    ],
+    "why": "<b>Why:</b> comparing spring and autumn shows you both whether the protection worked, without relying on memory."
+  },
+  "tip": "Do not sell this treatment as \"brightening\". Sell it as prevention. A client who understands that the aim is not to add new marks takes sunscreen seriously.",
+  "glossary": [
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and rarely burns."
+    ],
+    [
+      "PIH",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."
+    ],
+    [
+      "antioxidants",
+      "Ingredients such as vitamin C that help the skin cope with damage from sun and air pollution. They work as part of a daily routine, together with sunscreen."
+    ],
+    [
+      "melasma",
+      "Symmetrical brown patches on the cheeks, forehead and upper lip. Triggered by sun, visible light, heat and hormones, and they come back easily."
+    ]
+  ],
+  "purpose": "To prepare the skin for summer and build a protection routine that lowers the chance of new marks.",
+  "sources": [
+    "A research review of pigmentation and melasma: sun and visible light, sunscreen with iron oxides, hat and shade, avoiding heat and irritation",
+    "American Academy of Dermatology: sun protection and melasma",
+    "DermNet: melasma and post-inflammatory marks",
+    "Recurring patterns in the protocols of professional skincare brands: sun protection before and after acids (background research, no wording copied)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "60 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Once a year, in spring"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "A deep acid peel at the start of summer",
+      "In summer only a gentle peel, and not before a sunny holiday."
+    ],
+    [
+      "Recommending sunscreen without showing how much",
+      "Apply it together, so she sees the amount."
+    ],
+    [
+      "Treating a mark that has changed",
+      "A changing mark goes to a doctor before any plan."
+    ],
+    [
+      "Steam for a client with melasma",
+      "No heat at all."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"The aim is not to erase marks, but to lower the chance that the summer adds new ones.\""
+    ],
+    [
+      "During",
+      "\"This is a serum for your mornings, before sunscreen. If it stings, tell me.\""
+    ],
+    [
+      "After",
+      "\"Look how much cream I used. That is the amount for every morning, and outdoors you reapply about every two hours.\""
+    ]
+  ]
+}
