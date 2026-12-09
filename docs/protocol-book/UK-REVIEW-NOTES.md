@@ -224,3 +224,18 @@ All twelve are uk_scope `ok`, so none has a "UK prerequisites" paragraph.
 - Season rows ("autumn and winter only" and similar) are kept as written.
 - 7.12 sources cite PMC13636246 and PMC13504699. These were kept as written and not checked.
 - Shared strings are translated the same way across the batch. The step title "Consultation, consultation form and skin analysis" matches 7.13.
+
+# UK reviewer notes: protocols 7.13, 8.1, 8.2, 8.3, 8.4, 8.5, 8.6, 8.7, 8.8, 8.9, 8.10, 8.11
+
+- 7.13 (licence): the `tip` opens with a "UK prerequisites:" paragraph. It describes the treatment as spicules with a peel lasting several days, close to microneedling and superficial peels, and gives the proposed minimum age of 18. The tag has medium confidence in uk_scope.json, so please confirm the tier.
+- 8.1, 8.2, 8.4, 8.5, 8.6, 8.8 (ok, with a note about the optional acid step): the `tip` opens with a short "UK note:". It says to treat the optional acid solution step as a superficial peel, which England plans to license, with a proposed minimum age of 18, and that the scheme is not in force yet. 8.3, 8.7, 8.9, 8.10 and 8.11 have no acid step and no uk_scope note, so they have no UK paragraph.
+- 8.2: the same "UK note:" also says that a salicylic acid (BHA) home product should be a cosmetic with no more than 2% salicylic acid, because the tip recommends gentle BHA for home use.
+- 8.9, 8.10, 8.11 body text: the Hebrew says sterilising the tip is "the Ministry of Health rule for an instrument that touches broken skin". This is rendered as "the rule in the hygiene specification this book follows (1.16)". Please check this against UK guidance on decontaminating instruments.
+- Sources: "Ministry of Health uniform specification for cosmetic treatment businesses (Israel, 2021)" is kept in the 8.1–8.9 and 8.11 sources and marked (Israel). The 8.1 source "manufacturer instructions for use (including Hebrew)" is translated literally.
+- Level labels that are not one of the four fixed labels: 7.13 "מוסמכות יצרן" is rendered "Manufacturer-certified", and 8.1–8.9 and 8.11 "מתקדמות, עם הכשרה" are rendered "Advanced, with training". 7.10–7.12 use the same Hebrew level, so the labels need to be checked across the chapter.
+- Chapter titles that had no earlier English: chapter 7 "Enzyme, mechanical and herbal exfoliation" and chapter 8 "Devices: hydrodermabrasion, microdermabrasion, ultrasonic and dermaplaning". Other batches working on chapters 7 and 8 may have chosen different titles. Please make them consistent.
+- New glossary labels: spicules, hydrodermabrasion, pores, suction (vacuum), dehydrated skin, disinfection, sterilisation, petechiae, microdermabrasion. "visible capillaries" and "décolletage" follow earlier chapters.
+- 8.9: the crystals are "aluminium oxide or sodium bicarbonate" (the Hebrew says baking soda). Asthma or sensitivity to dust: a mask for the client, as the Hebrew says.
+- 8.5 contraindications (heart, kidney or thyroid disease, cancer, thrombosis) are translated as written. They match general lymphatic drainage cautions, but they have no UK citation.
+- Season rows are kept as written: 7.13 "Autumn and winter only" in the stricter column, and 8.8 "Autumn and winter, and only with daily SPF".
+- No Hebrew self-contradictions found. One small mismatch: 8.10's table gives a different interval for each column (3–4, 2–3 and 2 weeks), but the series card and the at-a-glance box say "every 2–3 weeks".

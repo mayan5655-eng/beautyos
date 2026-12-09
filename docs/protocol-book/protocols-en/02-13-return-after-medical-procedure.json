@@ -1,7 +1,7 @@
 {
   "id": "02-13-return-after-medical-procedure",
   "chapter": 2,
-  "chapterTitle": "Consultation and skin assessment",
+  "chapterTitle": "Consultation and skin analysis",
   "number": "2.13",
   "status": "draft-unverified",
   "lang": "en-GB",
@@ -45,19 +45,55 @@
       "r": "A small procedure far from the area you are treating, and the skin has fully healed."
     },
     "rows": [
-      ["Peel after botulinum toxin", "By the clinic's instructions, and at least until full healing", "By the clinic's instructions, and at least until full healing", "By the clinic's instructions, and at least until full healing"],
-      ["Peel after filler", "By the clinic's instructions, and at least until full healing", "By the clinic's instructions, and at least until full healing", "By the clinic's instructions, and at least until full healing"],
-      ["Massage, pressure and heat on an injected area", "No, until the clinic's instructions have run their course", "No, until the clinic's instructions have run their course", "No, until the clinic's instructions have run their course"],
-      ["Treatment after laser or IPL", "By the clinic's instructions, and at least until full healing, and calming treatment only", "By the clinic's instructions, and at least until full healing", "By the clinic's instructions, and at least until full healing"],
-      ["Peel or devices after facial surgery", "By the clinic's instructions, and at least until full healing", "By the clinic's instructions, and at least until full healing", "By the clinic's instructions, and at least until full healing"],
-      ["Sun protection after laser", "Strict, by the clinic's instructions", "Strict, by the clinic's instructions", "Strict, by the clinic's instructions"]
+      [
+        "Peel after botulinum toxin",
+        "By the clinic's instructions, and at least until full healing",
+        "By the clinic's instructions, and at least until full healing",
+        "By the clinic's instructions, and at least until full healing"
+      ],
+      [
+        "Peel after filler",
+        "By the clinic's instructions, and at least until full healing",
+        "By the clinic's instructions, and at least until full healing",
+        "By the clinic's instructions, and at least until full healing"
+      ],
+      [
+        "Massage, pressure and heat on an injected area",
+        "No, until the clinic's instructions have run their course",
+        "No, until the clinic's instructions have run their course",
+        "No, until the clinic's instructions have run their course"
+      ],
+      [
+        "Treatment after laser or IPL",
+        "By the clinic's instructions, and at least until full healing, and calming treatment only",
+        "By the clinic's instructions, and at least until full healing",
+        "By the clinic's instructions, and at least until full healing"
+      ],
+      [
+        "Peel or devices after facial surgery",
+        "By the clinic's instructions, and at least until full healing",
+        "By the clinic's instructions, and at least until full healing",
+        "By the clinic's instructions, and at least until full healing"
+      ],
+      [
+        "Sun protection after laser",
+        "Strict, by the clinic's instructions",
+        "Strict, by the clinic's instructions",
+        "Strict, by the clinic's instructions"
+      ]
     ],
     "why": "<b>Why:</b> skin after laser tends to mark in the sun, and darker skin even more so. Filler and botulinum toxin need time to settle, and early pressure or heat can move them. Whenever in doubt: wait longer."
   },
   "prep": {
     "cards": [
-      ["When booking", "Ask whether she has had treatment from a doctor in the last few months, and ask her to bring the aftercare sheet she was given."],
-      ["Before you start", "An updated {{form:general}}: what was done, where on the face, and on what date."]
+      [
+        "When booking",
+        "Ask whether she has had treatment from a doctor in the last few months, and ask her to bring the aftercare sheet she was given."
+      ],
+      [
+        "Before you start",
+        "An updated {{form:general}}: what was done, where on the face, and on what date."
+      ]
     ],
     "why": "<b>Why the aftercare sheet:</b> every clinic and every product is different. The instructions she was given are the most accurate information on what is allowed and when."
   },
@@ -128,18 +164,39 @@
   "doctor": "Refer at once, as an emergency, after an injection: paleness, bluish or mottled skin, strong pain that is getting worse, or a change in vision. Refer to the doctor who did the procedure: swelling, a lump or redness that does not go away, a burn, a blister or a new mark after laser, and signs of infection. A client who does not know what was done to her: she checks with the clinic before you treat the area.",
   "series": {
     "cards": [
-      ["When to return to the course", "After the clinic's instructions have run their course, and only when the skin has fully healed. The first treatment back is gentle."],
-      ["Records you must keep", "The procedure, the date, the areas on the chart, the clinic's instructions, what you decided, and a reminder for the off-limits area."]
+      [
+        "When to return to the course",
+        "After the clinic's instructions have run their course, and only when the skin has fully healed. The first treatment back is gentle."
+      ],
+      [
+        "Records you must keep",
+        "The procedure, the date, the areas on the chart, the clinic's instructions, what you decided, and a reminder for the off-limits area."
+      ]
     ],
     "why": "<b>Why:</b> if there is ever a problem in the area, your records show that you waited and checked, and that you did not touch what was off limits."
   },
   "tip": "Put a small sheet of the emergency signs after injections on the wall of your treatment room. On a busy day, with a client who had an injection three days ago, that is what will remind you to ask and to look.",
   "glossary": [
-    ["signs of a blocked blood vessel", "Signs that filler has blocked a blood vessel: paleness, bluish or mottled skin, pain that is getting worse, a change in vision. A medical emergency."],
-    ["Fitzpatrick scale", "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. On darker skin the risk of a mark after laser is higher."],
-    ["IPL", "Treatment with intense pulsed light, done at a clinic. The skin is sensitive to the sun afterwards."],
-    ["botulinum toxin", "A substance a doctor injects to relax muscles and soften wrinkles. Clients know it by the trade name Botox. Do not massage or press on the area in the period afterwards."],
-    ["filler", "A substance a doctor injects under the skin to fill wrinkles or add volume. Do not massage or press on the area in the period afterwards."]
+    [
+      "signs of a blocked blood vessel",
+      "Signs that filler has blocked a blood vessel: paleness, bluish or mottled skin, pain that is getting worse, a change in vision. A medical emergency."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. On darker skin the risk of a mark after laser is higher."
+    ],
+    [
+      "IPL",
+      "Treatment with intense pulsed light, done at a clinic. The skin is sensitive to the sun afterwards."
+    ],
+    [
+      "botulinum toxin",
+      "A substance a doctor injects to relax muscles and soften wrinkles. Clients know it by the trade name Botox. Do not massage or press on the area in the period afterwards."
+    ],
+    [
+      "filler",
+      "A substance a doctor injects under the skin to fill wrinkles or add volume. Do not massage or press on the area in the period afterwards."
+    ]
   ],
   "purpose": "To decide when and with which treatment a client comes back after a medical procedure, without harming the skin or the result.",
   "sources": [
@@ -150,22 +207,61 @@
   ],
   "reviewed": null,
   "glance": [
-    ["Time", "20 minutes"],
-    ["Depth", "Check before treatment"],
-    ["Skin types", "All"],
-    ["Pregnancy and breastfeeding", "Allowed. The treatment that follows goes by the pregnancy rules"],
-    ["Frequency", "After any medical procedure"],
-    ["Level", "Advanced"]
+    [
+      "Time",
+      "20 minutes"
+    ],
+    [
+      "Depth",
+      "Check before treatment"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed. The treatment that follows goes by the pregnancy rules"
+    ],
+    [
+      "Frequency",
+      "After any medical procedure"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
   ],
   "mistakes": [
-    ["Massaging the whole face because \"it has been a week since the injection\"", "Check what she was told, and do not touch the injected area until the end of the period."],
-    ["Guessing the waiting time", "Ask what the clinic told her, and work by that. When in doubt, wait longer."],
-    ["Not asking about procedures", "Ask at every visit. Clients do not always think it is relevant."],
-    ["Waiting until the next treatment with a worrying sign after an injection", "Emergency signs: to a doctor straight away."]
+    [
+      "Massaging the whole face because \"it has been a week since the injection\"",
+      "Check what she was told, and do not touch the injected area until the end of the period."
+    ],
+    [
+      "Guessing the waiting time",
+      "Ask what the clinic told her, and work by that. When in doubt, wait longer."
+    ],
+    [
+      "Not asking about procedures",
+      "Ask at every visit. Clients do not always think it is relevant."
+    ],
+    [
+      "Waiting until the next treatment with a worrying sign after an injection",
+      "Emergency signs: to a doctor straight away."
+    ]
   ],
   "say": [
-    ["Before", "\"Have you had anything done by a doctor in the last few months? Laser, an injection, a peel? What did they tell you about massage and sun?\""],
-    ["During", "\"I am not touching this area today. Everything else I can pamper.\""],
-    ["After", "\"If in the next few days the skin where you were injected turns pale, goes bluish, hurts more, or anything changes in your vision, go straight to the clinic.\""]
+    [
+      "Before",
+      "\"Have you had anything done by a doctor in the last few months? Laser, an injection, a peel? What did they tell you about massage and sun?\""
+    ],
+    [
+      "During",
+      "\"I am not touching this area today. Everything else I can pamper.\""
+    ],
+    [
+      "After",
+      "\"If in the next few days the skin where you were injected turns pale, goes bluish, hurts more, or anything changes in your vision, go straight to the clinic.\""
+    ]
   ]
 }

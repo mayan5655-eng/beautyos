@@ -70,3 +70,6 @@ neutral professional wording. The UK reviewer decides later whether to add UK so
 - Sun protection: "SPF 50" with a space in body text (a final pass normalises older files).
 - UK salicylic 2% note: put it at the start of `tip` as "UK note:", after any "UK prerequisites:" paragraph.
 - Season rows (months for peels): keep as written; the UK reviewer checks them.
+- Chapter titles: use exactly the value for the chapter in chapter-titles-en.json.
+- Level "מתקדמות, עם הכשרה": Advanced, with training.
+- Reusing an English string from another file: only when the Hebrew is identical AND the context is the same device or step (e.g. do not reuse "Preparing the steamer" for another device).
