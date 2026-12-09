@@ -1,0 +1,261 @@
+{
+  "id": "16-16-lift-lamination-patch-test",
+  "chapter": 16,
+  "chapterTitle": "Threading and brows",
+  "number": "16.16",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Patch test for lamination and lift products",
+  "subtitle": "Before a first brow lamination or lash lift: a test with the products themselves, following the manufacturer, usually 48 to 72 hours before.",
+  "tags": [
+    "Depth: a small spot on the skin",
+    "10 minutes, and a check after 48–72 hours",
+    "Everyone",
+    "Before the first treatment and with a new product"
+  ],
+  "what": {
+    "text": "Before a [[brow lamination]] or a [[lash lift]], test the products on the skin. Apply a little of each product the manufacturer says to test to a small spot behind the ear or in the crook of the elbow, and wait as the manufacturer directs, usually 48 to 72 hours. Any reaction: no treatment.",
+    "why": "<b>Why it works:</b> lamination and lift lotions break chemical bonds in the hair. They can irritate the skin and cause allergy. Near the eye a reaction like that is more serious and more frightening, so you test well away from it."
+  },
+  "suits": [
+    "Every client before a first lamination or lift",
+    "A client returning after a long break",
+    "Every change to a different range or manufacturer",
+    "A client with sensitive skin or allergies"
+  ],
+  "contra": {
+    "items": [
+      "A past reaction to perm, lamination or lift products: no test and no treatment",
+      "A severe reaction in the past to any cosmetic product around the eyes: no test in the salon. Refer her to a dermatologist to investigate",
+      "A rash or wound at the test site: choose another spot",
+      "Pregnancy and breastfeeding: no test, and no lamination or lift. Postpone until breastfeeding has finished, and in the meantime offer a tweezer tidy (16.6) or a gentle classic facial (3.1)"
+    ],
+    "why": "<b>Why:</b> a test is meant to find a sensitivity nobody knows about. In a client who has already reacted, the test only exposes her again.",
+    "adapt": [
+      "Darker skin: a reaction can look dark rather than red. Check by touch and by asking about itching",
+      "A client who is also having tint on the same day: a separate test for the tint (16.15), on a different spot",
+      "A range where the manufacturer says to test one product only: follow the manufacturer, and record what was tested"
+    ]
+  },
+  "adjust": {
+    "intro": "The test is the same for everyone. What changes is how long you wait within the manufacturer's window and when you repeat it. Decide from the {{form:brows-lashes}} and the [[Fitzpatrick scale]].",
+    "who": {
+      "s": "Many allergies, eczema, sensitive skin, darker skin (the reaction is less visible).",
+      "m": "A client with no history of allergy.",
+      "r": "A regular client on the same range, with no break."
+    },
+    "rows": [
+      [
+        "Waiting time",
+        "The long end of the manufacturer's window",
+        "Per the manufacturer, usually 48 hours",
+        "Per the manufacturer"
+      ],
+      [
+        "What to test",
+        "Every product the manufacturer names, each on its own spot",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Site",
+        "Behind the ear",
+        "Behind the ear or in the crook of the elbow",
+        "Behind the ear or in the crook of the elbow"
+      ],
+      [
+        "When to repeat it",
+        "After every break and with every new product",
+        "After a long break and with a new product",
+        "With a new product"
+      ],
+      [
+        "Slight itching with no mark",
+        "No treatment",
+        "No treatment today",
+        "No treatment today"
+      ]
+    ],
+    "why": "<b>Why:</b> on sensitive skin a delayed reaction can appear later. A longer wait within the manufacturer's window gives it time to show before the product reaches the eyelid."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Book two appointments: a short test, and the treatment itself after the waiting time."
+      ],
+      [
+        "What is tested",
+        "Read in the manufacturer's instructions which products to test, how much and for how long."
+      ]
+    ],
+    "why": "<b>Why follow the manufacturer:</b> every range has different ingredients, and the manufacturer knows which of them may irritate. What you test must be what will reach the hair."
+  },
+  "equipment": [
+    "The products that will be used in the treatment, from the same range",
+    "Disposable sticks, one for each product",
+    "Cotton wool and water to clean the site",
+    "Disposable gloves",
+    "The {{form:brows-lashes}} for the record"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "brows-lashes"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}}, the {{form:brows-lashes}} and the {{form:treatment-consent}}. Ask about reactions to hair products, perms, tint and cosmetics around the eyes, and about pregnancy.",
+      "why": "<b>Why also ask about hair dye:</b> a client who reacts to hair products is a sensitive client. In the stricter column, you wait longer.",
+      "check": "No reaction in the past, not pregnant.",
+      "stop": "A reaction in the past: no test and no treatment."
+    },
+    {
+      "title": "Cleaning and preparation",
+      "text": "Clean a small spot with water and dry it. If you are testing more than one product, mark a spot for each.",
+      "why": "<b>Why a spot for each product:</b> if there is a reaction, you know which product caused it.",
+      "check": "The spots are marked and clean."
+    },
+    {
+      "title": "Application",
+      "text": "Apply a tiny amount of each product with a separate stick, following the manufacturer. Leave it uncovered.",
+      "why": "<b>Why a separate stick:</b> each product stays clean on its own spot, and if there is a reaction, you know exactly which product it came from.",
+      "check": "Each product on its own spot."
+    },
+    {
+      "title": "Explaining the wait",
+      "text": "Tell her what to look for: itching, redness, swelling or a blister. If anything appears, wash it off with water and call you.",
+      "why": "<b>Why explain:</b> she is the one who sees the site during the wait.",
+      "check": "She knows what to look for."
+    },
+    {
+      "title": "Checking before the treatment",
+      "text": "At the start of the appointment, look at the site and touch it yourself, and ask about itching during the wait.",
+      "why": "<b>Why also ask:</b> itching that has passed leaves no mark, but it is a sign of sensitivity.",
+      "check": "The skin is completely clear and there was no itching.",
+      "stop": "Any mark or itching: no treatment today."
+    },
+    {
+      "title": "Records",
+      "text": "Record: date, time, range, which products were tested, site and result.",
+      "why": "<b>Why record the range:</b> a test is valid only for the range tested.",
+      "check": "The result is recorded."
+    }
+  ],
+  "after": {
+    "items": [
+      "Do not wash the test site until the time the manufacturer gives",
+      "Itching, redness or swelling: wash it off with water and call the salon",
+      "Swelling of the face or shortness of breath: call 999 immediately"
+    ],
+    "why": "<b>Why wash it off:</b> there is no reason to leave a product on the skin that is already irritating it."
+  },
+  "doctor": "Refer her to a doctor if: the test site is red, swollen, itchy or blistered, and especially if the reaction is spreading (her GP the same day, or NHS 111 (NHS 24 in Scotland)). A history of a severe reaction to products around the eyes: an investigation with a dermatologist. A [[severe allergic reaction]]: call 999 immediately.",
+  "series": {
+    "cards": [
+      [
+        "When to repeat it",
+        "Before the first treatment, after a long break, and every time you change range."
+      ],
+      [
+        "Records you must keep",
+        "Date, time, range, products tested, site and result."
+      ]
+    ],
+    "why": "<b>Why it matters:</b> if there is a reaction during treatment, the records show you tested the right products."
+  },
+  "tip": "UK note: lift and lamination lotions are usually thioglycolate-based. Where a product for the lashes contains hydrogen peroxide, GB rules allow no more than 2%, for professional use only. Follow the product's UK label, including its own patch test instructions. When you change supplier or range, write the date on the box and invite your regular clients for a new test before their appointment. It is also a good moment for a reminder and a booking.",
+  "glossary": [
+    [
+      "patch test",
+      "Applying a little of the mixed product to a small spot behind the ear or in the crook of the elbow, before the first treatment and after a long break. Wait as the manufacturer directs: for tint usually 48 hours, for lamination and lift usually 48 to 72."
+    ],
+    [
+      "brow lamination",
+      "A chemical perm for the brow: a first product softens the bonds inside the hair, the hairs are set in a new direction, and a second product fixes them."
+    ],
+    [
+      "lash lift",
+      "A chemical perm for the natural lash, over a silicone shield. The same principle as brow lamination."
+    ],
+    [
+      "delayed reaction",
+      "An allergic reaction that appears after hours or days: redness, swelling, itching or blisters. Brief stinging during application is usually irritation, not allergy."
+    ],
+    [
+      "severe allergic reaction",
+      "A fast, serious reaction: shortness of breath, swelling of the lips, tongue or throat, dizziness. This is an emergency: call 999 immediately."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest and burns quickly, type VI the darkest. The darker the skin, the more easily irritation leaves a mark."
+    ]
+  ],
+  "purpose": "To find a sensitivity to lamination and lift products before they reach the eyelid and the brow.",
+  "sources": [
+    "California cosmetology board guidance on lash lifting and lamination: patch test, contact lenses, eyewash, products for eye use only",
+    "Manufacturers' guides to lash lifting and lamination: the logic of processing times by hair type, shield size, aftercare (no numbers and no wording copied)",
+    "A manufacturer's instructions for brow lamination: patch test beforehand",
+    "DermNet NZ: PPD allergy, patch testing and its limits, black henna (limits of patch testing)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "10 minutes, and a check after 48–72 hours"
+    ],
+    [
+      "Depth",
+      "A small spot on the skin"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No"
+    ],
+    [
+      "Frequency",
+      "Before the first treatment and with a new product"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Testing only the step 1 lotion",
+      "Test everything the manufacturer names."
+    ],
+    [
+      "Two products on the same spot",
+      "A spot and a stick for each product."
+    ],
+    [
+      "A test on the day of the treatment",
+      "Per the manufacturer, usually 48 to 72 hours before."
+    ],
+    [
+      "Not recording the range",
+      "A test is valid only for the range tested."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Before a first lift I test the products on your skin. It takes a few minutes, and we have the result two days later.\""
+    ],
+    [
+      "During",
+      "\"Each spot is a different product, so we will know exactly if something irritates.\""
+    ],
+    [
+      "After",
+      "\"If the spot itches or goes red, wash it off and call me. If everything is clear, I will see you at your appointment.\""
+    ]
+  ]
+}

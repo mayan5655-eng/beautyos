@@ -1,0 +1,273 @@
+{
+  "id": "16-17-tint-lamination-reaction",
+  "chapter": 16,
+  "chapterTitle": "Threading and brows",
+  "number": "16.17",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Reaction to tint or lamination",
+  "subtitle": "When a reaction appears during the treatment or afterwards: stop, rinse, a cold compress, record and refer. In a severe reaction: call 999 immediately.",
+  "tags": [
+    "Depth: first aid",
+    "At once, until the situation is clear",
+    "Everyone",
+    "With every reaction"
+  ],
+  "what": {
+    "text": "A reaction to tint, henna or lamination products can be irritation (burning and stinging during application) or allergy (redness, swelling, itching and blisters, sometimes after hours or days). In both cases the first steps are the same: stop, remove and rinse, cool, record, and decide where to refer her.",
+    "why": "<b>Why it works:</b> the less time the substance stays on the skin, the smaller the reaction. Quick rinsing and cooling calm it, and clear records help the doctor understand what happened and help you decide what to do next time."
+  },
+  "suits": [
+    "Every client who shows signs of a reaction during tint, henna, lamination or a lift",
+    "A client who calls a day or two later with itching, redness or swelling",
+    "Every therapist in the salon: this is a procedure everyone knows"
+  ],
+  "contra": {
+    "items": [
+      "Do not put ointments, creams or \"soothing\" products of unknown content on the reaction",
+      "Do not give medicines and do not recommend a medicine",
+      "Do not carry on with the treatment \"because there is only a little left\""
+    ],
+    "why": "<b>Why:</b> any extra substance on irritated skin can make the reaction worse and confuse the diagnosis. Medicines are for a doctor or pharmacist.",
+    "adapt": [
+      "Product in the eye: rinse at once and go straight to the eye emergency procedure (17.16); she then goes to A&E",
+      "Darker skin: redness can look dark or purple. Rely on swelling, local heat and itching",
+      "A frightened client: speak slowly, explain every step, and stay with her",
+      "A pregnant or breastfeeding client with a reaction: the same first aid, and a referral to a doctor that same day"
+    ]
+  },
+  "adjust": {
+    "intro": "Here the table describes how severe the reaction is, not the skin type. Higher on the [[Fitzpatrick scale]] redness is less visible, so check by touch and by asking questions as well.",
+    "who": {
+      "s": "Severe reaction: difficulty breathing, swelling of the face, lips, tongue or throat, dizziness, swelling that spreads quickly over the face.",
+      "m": "Local reaction: redness, swelling, itching or blisters in the treatment area.",
+      "r": "Mild irritation: stinging or burning during application that passes quickly once the product is removed."
+    },
+    "rows": [
+      [
+        "First step",
+        "Call 999 immediately",
+        "Stop and remove",
+        "Stop and remove"
+      ],
+      [
+        "Rinsing",
+        "If possible without delaying the call for help",
+        "Plenty of lukewarm water",
+        "Lukewarm water"
+      ],
+      [
+        "Cooling",
+        "Only if it does not delay the call for help",
+        "A clean cold compress, no ice directly on the skin",
+        "A cold compress"
+      ],
+      [
+        "Position",
+        "Sitting up if breathing is difficult, near fresh air",
+        "Sitting comfortably",
+        "Sitting"
+      ],
+      [
+        "Referral",
+        "999",
+        "Her GP the same day, or NHS 111 (NHS 24 in Scotland)",
+        "A follow-up phone call after a few hours"
+      ],
+      [
+        "Future treatments",
+        "Never again with this product",
+        "Not with this product. An investigation with a dermatologist",
+        "After a conversation, in the stricter column for the treatment"
+      ]
+    ],
+    "why": "<b>Why:</b> a severe reaction is an emergency, not a cosmetic problem. There is no hesitation here: call 999 first. In a local reaction there is time to rinse and cool, but she still needs a doctor, because swelling around the eye can get worse within hours."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Every working day",
+        "On the trolley: [[sterile eyewash solution]], clean compresses, lukewarm water, a phone within reach."
+      ],
+      [
+        "In the salon",
+        "Everyone who works there knows the procedure, and a reaction record sheet is ready."
+      ]
+    ],
+    "why": "<b>Why have it ready:</b> during a reaction there is no time to search. Every minute the substance stays on the skin makes the reaction worse."
+  },
+  "equipment": [
+    "[[sterile eyewash solution]], sealed and in date",
+    "Lukewarm water and a clean bowl",
+    "Clean compresses",
+    "Cotton wool pads",
+    "Disposable gloves",
+    "A camera for the record (with consent)",
+    "A reaction record sheet",
+    "A phone within reach"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "brows-lashes",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Stop",
+      "text": "As soon as there is strong burning, itching or swelling, or the client says something is wrong: stop the treatment.",
+      "why": "<b>Why at once:</b> every second of contact adds to the reaction. The treatment can wait, the skin cannot.",
+      "check": "The treatment has stopped.",
+      "stop": "Difficulty breathing, swelling of the face, lips or throat, dizziness: call 999 now, before any other step. A client in a severe reaction who carries her own adrenaline auto-injector: call 999 and help her use her own auto-injector as the 999 call handler directs."
+    },
+    {
+      "title": "Remove and rinse",
+      "text": "Remove the product with damp pads, working outwards from the area, and rinse with plenty of lukewarm water. Do not rub.",
+      "why": "<b>Why outwards from the area:</b> that way you do not drag the substance into the eye or onto healthy skin.",
+      "check": "No product left on the skin.",
+      "stop": "Product in the eye: rinse at once following 17.16, and she goes to A&E."
+    },
+    {
+      "title": "Cool",
+      "text": "Place a clean cold compress on the area for a few minutes, with no ice directly on the skin.",
+      "why": "<b>Why no ice directly on the skin:</b> ice on irritated skin can cause further damage. A cold compress soothes without harm.",
+      "check": "The burning is easing."
+    },
+    {
+      "title": "Record",
+      "text": "Photograph the area (with consent), and record: which product, range and expiry date, the patch test result, when the reaction began, what it looked like and what you did.",
+      "why": "<b>Why photograph at once:</b> a reaction changes within hours. The doctor will want to see what it looked like at the start, and the record protects you too.",
+      "check": "The sheet is complete and the photos are saved."
+    },
+    {
+      "title": "Decide where she goes",
+      "text": "Following the table: 999, her GP or NHS 111 the same day, or a follow-up phone call. Give her the product name and the ingredients list to take to the doctor.",
+      "why": "<b>Why the ingredients list:</b> the doctor needs to know what was in the product to make a diagnosis and tell her what to avoid in future.",
+      "check": "There is a clear decision, and the client knows what to do."
+    },
+    {
+      "title": "Follow-up and flagging",
+      "text": "Call her after a few hours and the next day. After a local or severe reaction, flag her record: \"not with this product\". After mild irritation that passed quickly, record \"irritation, stricter column\".",
+      "why": "<b>Why flag it:</b> a year from now someone else in the salon may not remember. The flag on the record prevents a repeat reaction.",
+      "check": "The follow-up is done and the record is flagged."
+    }
+  ],
+  "after": {
+    "items": [
+      "Put nothing on the area without asking a doctor or pharmacist",
+      "A clean cold compress when it burns",
+      "No scratching",
+      "Swelling of the face, lips or throat, eyelid swelling that closes the eye, or difficulty breathing: call 999 immediately. A rash that is spreading or a reaction that is getting worse: NHS 111 (NHS 24 in Scotland) or her GP the same day",
+      "Do not come back for treatment with the same product"
+    ],
+    "why": "<b>Why not the same product again:</b> an allergy does not go away. The next reaction may be stronger."
+  },
+  "doctor": "Refer her the same day, to her GP or NHS 111 (NHS 24 in Scotland), if there is: swelling, redness or blisters in the treatment area that do not settle after rinsing and cooling, a rash that is spreading, or a reaction that is getting worse. Eyelid swelling. Product in the eye: rinse at once and go to A&E, especially with redness, pain, sensitivity to light or blurred vision. Swelling of the face, lips or throat, or difficulty breathing, a [[severe allergic reaction]]: call 999 immediately. After any allergic reaction, an investigation with a dermatologist before any tint or chemical product in future.",
+  "series": {
+    "cards": [
+      [
+        "After a reaction",
+        "After an allergic reaction, never the same product again. A different product only after an investigation with a dermatologist."
+      ],
+      [
+        "Records you must keep",
+        "Product, range and expiry, the test result, timing of the reaction, photos, what was done, where she was referred, follow-up."
+      ]
+    ],
+    "why": "<b>Why full records:</b> a reaction is the event most likely to lead to a complaint. Clear records show you acted correctly."
+  },
+  "tip": "Practise the procedure with everyone who works with you every few months, like a fire drill. When it really happens, your hands already know what to do.",
+  "glossary": [
+    [
+      "severe allergic reaction",
+      "A fast, serious reaction: shortness of breath, swelling of the lips, tongue or throat, dizziness. This is an emergency: call 999 immediately."
+    ],
+    [
+      "delayed reaction",
+      "An allergic reaction that appears after hours or days: redness, swelling, itching or blisters. Brief stinging during application is usually irritation, not allergy."
+    ],
+    [
+      "patch test",
+      "Applying a little of the mixed product to a small spot behind the ear or in the crook of the elbow and waiting as the manufacturer directs, usually 48 hours, before the first treatment and after a long break."
+    ],
+    [
+      "PPD (para-phenylenediamine)",
+      "An ingredient in dark oxidative tints that causes allergy. Anyone who develops an allergy to it stays allergic for life. Many people allergic to it also react to related dyes such as PTD (toluene-2,5-diamine). In lash tint it must not exceed 2% once mixed."
+    ],
+    [
+      "sterile eyewash solution",
+      "Sterile saline for rinsing the eyes. A sealed, in-date bottle is always on the trolley for every lash or brow treatment."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest and burns quickly, type VI the darkest. The darker the skin, the more easily irritation leaves a mark."
+    ]
+  ],
+  "purpose": "To act correctly and quickly in a reaction to tint or lamination: stop, limit the damage, record and refer.",
+  "sources": [
+    "DermNet NZ: PPD allergy, patch testing and its limits, black henna",
+    "NHS: hair dye allergy, patch testing and signs of a severe reaction",
+    "Lash product manufacturers' safety data sheets: first aid for eye contact",
+    "California cosmetology board guidance on lash lifting and lamination: patch test, contact lenses, eyewash, products for eye use only",
+    "US Food and Drug Administration, safety page on eye-area cosmetics: lash and brow tints and eye injuries, extensions and adhesives"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "At once, until the situation is clear"
+    ],
+    [
+      "Depth",
+      "First aid"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "The same first aid"
+    ],
+    [
+      "Frequency",
+      "With every reaction"
+    ],
+    [
+      "Level",
+      "Required for every therapist"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Carrying on because \"it is just a sting\"",
+      "Stop at every complaint, and check."
+    ],
+    [
+      "Putting on a soothing ointment from the drawer",
+      "Only water and a cold compress."
+    ],
+    [
+      "Not taking a photo",
+      "A photo at once, with consent."
+    ],
+    [
+      "Delaying the 999 call to rinse first",
+      "In a severe reaction, call first."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"If anything burns or itches during the treatment, tell me straight away. I will stop without asking questions.\""
+    ],
+    [
+      "During",
+      "\"I have stopped and taken everything off. Now lukewarm water and a cold compress. I am right here with you.\""
+    ],
+    [
+      "After",
+      "\"This is the product name and the ingredients. Take it to the doctor today. I will call you this evening to see how you are.\""
+    ]
+  ]
+}

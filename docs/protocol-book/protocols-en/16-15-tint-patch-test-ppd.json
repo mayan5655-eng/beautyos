@@ -1,0 +1,273 @@
+{
+  "id": "16-15-tint-patch-test-ppd",
+  "chapter": 16,
+  "chapterTitle": "Threading and brows",
+  "number": "16.15",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Patch test for tint (PPD)",
+  "subtitle": "For every new tint client and after a long break: a little of the mixture on a small spot, a 48-hour wait, and a check before tinting.",
+  "tags": [
+    "Depth: a small spot on the skin",
+    "10 minutes, and a check after 48 hours",
+    "Everyone",
+    "Before the first tint and after a break"
+  ],
+  "what": {
+    "text": "A [[patch test]] for tint means applying a little of the ready mixture, tint and [[developer]] in the same ratio as in the treatment, to a small spot behind the ear or in the crook of the elbow. Leave it as the manufacturer directs, usually 48 hours, and check it. Any reaction: no tint. In UK salons this is often called the allergy alert test.",
+    "why": "<b>Why it works:</b> allergy to [[PPD]] and its relatives is a [[delayed reaction]]: it appears after hours or days, not minutes. Only a two-day wait reveals it before the tint reaches the brow and the eyelid."
+  },
+  "suits": [
+    "Every client new to brow tint, lash tint or henna",
+    "A client returning after a long break",
+    "A client you are moving to a different product or range",
+    "A client who had an unclear reaction in the past, when there is no clear reason to give up tint"
+  ],
+  "contra": {
+    "items": [
+      "A past reaction to hair dye, lash or brow tint, or a [[black henna]] tattoo: no test and no tint. Refer her to a dermatologist if she wants it investigated",
+      "A severe reaction in the past (swelling of the face, blisters, shortness of breath): no test at all",
+      "A rash or wound at the test site: choose another spot that is clean and intact",
+      "Under 16: no tint, so no test"
+    ],
+    "why": "<b>Why:</b> a client who has already reacted to PPD is allergic for life. A test on her does not \"check\" anything, it only exposes her again and can trigger a reaction. A proper investigation is done by a dermatologist with formal allergy testing.",
+    "adapt": [
+      "Pregnancy and breastfeeding: no test and no tint. Do the test after breastfeeding has finished, close to the tint appointment, because there is no point exposing her to tint when you are not tinting",
+      "Darker skin: the reaction can look dark or purple rather than red. Check by touch and by asking about itching",
+      "A client planning for an event: the test at least two days before the tint, and a week is better"
+    ]
+  },
+  "adjust": {
+    "intro": "The test itself is the same for everyone. What changes with the group is when you repeat it. Decide from the history on the {{form:brows-lashes}} and from the [[Fitzpatrick scale]], because on darker skin the reaction looks different.",
+    "who": {
+      "s": "Many allergies, asthma, eczema, sensitive skin, darker skin (the reaction is less visible).",
+      "m": "A client with no history of allergy.",
+      "r": "A regular client who has tint with you regularly from the same range."
+    },
+    "rows": [
+      [
+        "When to do it",
+        "Before every tint, unless the manufacturer says otherwise",
+        "Before the first tint, after a long break, and with a new product",
+        "Before the first tint, after a long break, and with a new product"
+      ],
+      [
+        "Site",
+        "Behind the ear",
+        "Behind the ear or in the crook of the elbow",
+        "Behind the ear or in the crook of the elbow"
+      ],
+      [
+        "Waiting time",
+        "Per the manufacturer, at least 48 hours",
+        "Per the manufacturer, usually 48 hours",
+        "Per the manufacturer, usually 48 hours"
+      ],
+      [
+        "Checking",
+        "You look and feel it yourself",
+        "You look at it yourself",
+        "Ask and look"
+      ],
+      [
+        "Slight itching with no mark",
+        "No tint",
+        "No tint; record it and decide next time",
+        "No tint today"
+      ],
+      [
+        "Amount",
+        "A very small spot",
+        "A small spot",
+        "A small spot"
+      ]
+    ],
+    "why": "<b>Why:</b> there is no \"almost\" in a patch test. Any reaction, even a mild one, is a reason not to tint. And very frequent repeat tests can themselves cause sensitisation, so you do not repeat it without a reason."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking tint",
+        "Book two appointments: a short test, and the tint at least 48 hours later."
+      ],
+      [
+        "Explaining to the client",
+        "Explain that the test is not a sign that something is wrong with her, but a rule that applies to everyone."
+      ]
+    ],
+    "why": "<b>Why two appointments:</b> the wait cannot be shortened. A client who turns up for tint \"just today\" without an earlier test does not get tinted."
+  },
+  "equipment": [
+    "The tint and developer that will be used in the treatment, from the same range. For lashes, check the label: PPD no more than 2% after mixing (toluene-2,5-diamine 2%, or 3.6% as sulfate), hydrogen peroxide no more than 2%, professional use only, not under 16, with a 48-hour allergy alert test. For brows, use only a product labelled for brows",
+    "A disposable mixing dish and stick",
+    "Cotton wool and pads to clean the site",
+    "Disposable gloves",
+    "A sticker or a record with the date and time",
+    "The {{form:brows-lashes}} to record the result"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "brows-lashes"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}}, the {{form:brows-lashes}} and the {{form:treatment-consent}}. Ask about: a reaction to hair dye or to [[black henna]], known allergies, pregnancy.",
+      "why": "<b>Why ask before the test:</b> if there was a reaction in the past, there is no test at all. That is the most important decision in the whole process.",
+      "check": "No reaction in the past.",
+      "stop": "A reaction in the past: no test and no tint. Refer her to a dermatologist if she wants it investigated."
+    },
+    {
+      "title": "Cleaning the site",
+      "text": "Clean a small spot behind the ear or in the crook of the elbow with water, and dry it.",
+      "why": "<b>Why clean it:</b> oil, perfume or cream on the skin change how the mixture touches it and can cause a reaction that is not from the tint.",
+      "check": "The skin is clean, intact and dry."
+    },
+    {
+      "title": "Mixing and application",
+      "text": "Mix a tiny amount of tint and developer in the same ratio as in the treatment. Apply a small spot and leave it uncovered, with no plaster, as the manufacturer directs.",
+      "why": "<b>Why the same ratio and not tint alone:</b> the irritant substance is what the tint becomes after mixing. Tint alone does not test what will actually reach the brow.",
+      "check": "The spot is applied and uncovered."
+    },
+    {
+      "title": "Explaining the wait",
+      "text": "Tell her: do not wash the site until the time the manufacturer gives, and watch for itching, redness, swelling or a blister over the next hours and days. If anything appears, wash it off with water and call you.",
+      "why": "<b>Why wash it off if there is a reaction:</b> there is no reason to leave a substance on the skin that is already causing a reaction. Washing it off makes the reaction smaller.",
+      "check": "She knows what to look for."
+    },
+    {
+      "title": "Checking after 48 hours",
+      "text": "At the start of the tint appointment, look at the site yourself and feel it. Ask whether there was any itching during the wait.",
+      "why": "<b>Why check it yourself:</b> a client who very much wants the tint may play down a reaction. Your eyes and your touch are the check.",
+      "check": "The skin is completely clear and there was no itching.",
+      "stop": "Any redness, itching, swelling, dark mark or blister: no tint today."
+    },
+    {
+      "title": "Records",
+      "text": "Record on the {{form:brows-lashes}}: date, time, product, site and result.",
+      "why": "<b>Why record the product:</b> a test is valid only for the product tested. A different product, a new test.",
+      "check": "The result is recorded and signed."
+    }
+  ],
+  "after": {
+    "items": [
+      "Do not wash the test site until the time the manufacturer gives",
+      "Itching, redness, swelling or a blister: wash it off with water and call the salon",
+      "Swelling of the face or shortness of breath: call 999 immediately"
+    ],
+    "why": "<b>Why warn about a severe reaction:</b> it is rare, but it can happen even from a small test. A client who can recognise the signs gets help quickly."
+  },
+  "doctor": "Refer her to a doctor if: the test site is red, swollen, itchy or blistered, and especially if the reaction spreads beyond the spot (her GP the same day, or NHS 111 (NHS 24 in Scotland)). Any severe reaction in the past: an investigation with a dermatologist instead of a test in the salon. A [[severe allergic reaction]]: call 999 immediately.",
+  "series": {
+    "cards": [
+      [
+        "When to repeat it",
+        "Before the first tint, after a long break, and every time you change product or range."
+      ],
+      [
+        "Records you must keep",
+        "Date, time, product, site, who checked it, and the result."
+      ]
+    ],
+    "why": "<b>Why record who checked it:</b> if there is a reaction during treatment, the records show the test was done and checked by a professional."
+  },
+  "tip": "UK note: the GB limits for PPD, toluene-2,5-diamine and hydrogen peroxide are written for products intended for eyelashes. Lash tint is for eyelashes only; for brows, use only a product labelled for brows, and test with that same product. A negative test does not guarantee there will be no reaction. Tell the client so in one sentence, without frightening her: \"This lowers the risk, it does not take it away. If anything feels wrong, we will stop.\"",
+  "glossary": [
+    [
+      "patch test",
+      "Applying a little of the mixed product to a small spot behind the ear or in the crook of the elbow and waiting as the manufacturer directs, usually 48 hours, before the first treatment and after a long break."
+    ],
+    [
+      "PPD (para-phenylenediamine)",
+      "An ingredient in dark oxidative tints that causes allergy. Anyone who develops an allergy to it stays allergic for life. Many people allergic to it also react to related dyes such as PTD (toluene-2,5-diamine). In lash tint it must not exceed 2% once mixed."
+    ],
+    [
+      "developer",
+      "An oxidising lotion (hydrogen peroxide) mixed with the tint to activate it. The amount and ratio to tint follow the manufacturer. In lash products the hydrogen peroxide must not exceed 2%."
+    ],
+    [
+      "black henna",
+      "A temporary henna tattoo with PPD added to make it darker. It causes strong allergic reactions. Anyone who has reacted to it does not have lash or brow tints."
+    ],
+    [
+      "delayed reaction",
+      "An allergic reaction that appears after hours or days: redness, swelling, itching or blisters. Brief stinging during application is usually irritation, not allergy."
+    ],
+    [
+      "severe allergic reaction",
+      "A fast, serious reaction: shortness of breath, swelling of the lips, tongue or throat, dizziness. This is an emergency: call 999 immediately."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest and burns quickly, type VI the darkest. The darker the skin, the more easily irritation leaves a mark."
+    ]
+  ],
+  "purpose": "To find an allergy to tint before it reaches the brow or the lashes, and to record that the test was done.",
+  "sources": [
+    "DermNet NZ: PPD allergy, patch testing and its limits, black henna",
+    "NHS: hair dye allergy, patch testing and signs of a severe reaction",
+    "Lash and brow tint manufacturers' information sheets: warnings, minimum age, patch test window, shorter time after a lift (background research, no wording copied)",
+    "California cosmetology board guidance on lash lifting and lamination: patch test, contact lenses, eyewash, products for eye use only",
+    "Review on contact allergy: the context of PPD testing"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "10 minutes, and a check after 48 hours"
+    ],
+    [
+      "Depth",
+      "A small spot on the skin"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No. The test also waits until breastfeeding has finished"
+    ],
+    [
+      "Frequency",
+      "Before the first tint and after a break"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Tinting after a half-hour test",
+      "At least 48 hours, per the manufacturer."
+    ],
+    [
+      "Testing tint without developer",
+      "The same mixture, in the same ratio as in the treatment."
+    ],
+    [
+      "Testing a client who has already reacted",
+      "No test and no tint. Refer her to a dermatologist."
+    ],
+    [
+      "Relying on \"I didn't feel anything\"",
+      "Look and feel it yourself."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Every new client has a small tint test with me. It is a rule, not a suspicion.\""
+    ],
+    [
+      "During",
+      "\"If the spot itches or goes red over the next few days, wash it with water and call me.\""
+    ],
+    [
+      "After",
+      "\"The test is clear. That lowers the risk, and even today, if anything feels wrong, we will stop.\""
+    ]
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "id": "17-05-lash-relift",
+  "chapter": 17,
+  "chapterTitle": "Lashes",
+  "number": "17.5",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Lash re-lift",
+  "subtitle": "When the curl comes out weak: when you may correct it on the same day with a very short time following the manufacturer, and when you book an appointment for after the lashes are replaced.",
+  "tags": [
+    "Depth: the structure of the lash",
+    "20–40 minutes",
+    "Everyone",
+    "Only when there are no signs of over-processing"
+  ],
+  "what": {
+    "text": "Sometimes a lift comes out weak: the lashes opened less than expected, or some of them did not curl. There are two options: a correction on the same day, only when the manufacturer allows it and with a very short time, or a new appointment after the lashes are replaced. In most cases the new appointment is the safe choice.",
+    "why": "<b>Why it works:</b> a lash that has already had a softening lotion is weakened. More product on it works much faster than the first time. At the full time, or in a correction a few days later, it breaks or frizzes, and sometimes this only shows days later."
+  },
+  "suits": [
+    "A weak curl at the end of the lift, when the lashes are not frizzy and not brittle",
+    "Thick, resistant lashes that did not respond to the short time"
+  ],
+  "contra": {
+    "items": [
+      "Frizzy, dry or brittle lashes, or lashes that have partly broken: never process them again",
+      "An eye that was irritated in the first lift: no",
+      "The manufacturer does not allow a same-day correction: no, book an appointment",
+      "A correction a few days or weeks later, before the lashes have been replaced: no",
+      "Eye infection, a stye, or an eye that is red, swollen or watering, or active [[eyelid inflammation (blepharitis)]]: do not treat until the eye is healthy",
+      "Pregnancy and breastfeeding: no lash lift. Postpone until breastfeeding has finished, and offer a gentle classic facial (3.1) in the meantime"
+    ],
+    "why": "<b>Why:</b> repeat processing is the main cause of [[over-processing]]. A broken lash does not mend itself, it is only replaced. Lash tints and lifting products are among the riskiest products in the salon. The US Food and Drug Administration records serious eye injuries from lash and brow tints, and hair perming solutions near the eye have caused serious damage to sight. An eye that is already irritated will react more strongly.",
+    "adapt": [
+      "Only some of the lashes did not curl: a local correction on those lashes only, following the manufacturer",
+      "It is not clear whether the lashes have been weakened: no correction today",
+      "A client who asks for \"a little more\" even though the curl is reasonable: explain the risk and do not correct",
+      "A client who comes back after a few days with a curl that has dropped: no correction. Book an appointment for after the lashes are replaced"
+    ]
+  },
+  "adjust": {
+    "intro": "Here the table decides whether you correct at all. The group depends on the condition of the lashes after the first lift and on how sensitive the eye is. The [[Fitzpatrick scale]] changes only how you protect the skin here.",
+    "who": {
+      "s": "Fine, fair or tinted lashes, a sensitive eye, her first treatment with you.",
+      "m": "Medium lashes that showed no sign of weakening.",
+      "r": "Thick, resistant lashes that did not respond at all to the short time."
+    },
+    "rows": [
+      [
+        "Same-day correction",
+        "No. A new appointment after the lashes are replaced",
+        "Only if the manufacturer allows it, and only on lashes that did not curl",
+        "Only if the manufacturer allows it"
+      ],
+      [
+        "Correction time",
+        "None",
+        "Much less than the first time, per the manufacturer",
+        "Shortened, per the manufacturer"
+      ],
+      [
+        "Where to apply",
+        "None",
+        "Only on the lashes that need it",
+        "Only on the lashes that need it"
+      ],
+      [
+        "Shield",
+        "None",
+        "The same shield or one size smaller",
+        "One size smaller"
+      ],
+      [
+        "Tint on the same day",
+        "No",
+        "No",
+        "No"
+      ],
+      [
+        "At the next appointment",
+        "A slightly longer time or a smaller shield",
+        "Based on what you learned",
+        "Based on what you learned"
+      ]
+    ],
+    "why": "<b>Why:</b> with fine lashes the risk outweighs the benefit: a weak curl is corrected at the next appointment, while a broken lash takes weeks to be replaced. Thick lashes give more leeway, but there too the time is very short and only following the manufacturer."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before you decide",
+        "Read the manufacturer's instructions again for what they say about a same-day correction."
+      ],
+      [
+        "Check the lashes",
+        "A gentle touch: are they soft and flexible, or dry and brittle."
+      ]
+    ],
+    "why": "<b>Why read them again:</b> every range is different. Some manufacturers do not allow a same-day correction at all."
+  },
+  "equipment": [
+    "Lift equipment following 17.3",
+    "Shields in smaller sizes",
+    "A fine stick for a local correction",
+    "A [[sterile eyewash solution]], opened and ready for immediate use"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "brows-lashes"
+  ],
+  "steps": [
+    {
+      "title": "Assessment",
+      "text": "Look at the lashes after releasing them from the shield: how many did not curl, are they soft, are there frizzy tips. Ask the client about her eye. Go through the {{form:general}} and the {{form:brows-lashes}} with her again, and fill in the {{form:treatment-consent}} for the correction.",
+      "why": "<b>Why check by touch:</b> a weakened lash feels dry and stiff, even when it does not yet look broken.",
+      "check": "You know whether there is any sign of over-processing.",
+      "stop": "There is a sign, or the eye was irritated: no correction. Book an appointment."
+    },
+    {
+      "title": "Decision",
+      "text": "Following the table and the manufacturer. In most cases: explain to the client that it is better to wait, and record what to change next time.",
+      "why": "<b>Why waiting is usually best:</b> a weak curl does no harm. Broken lashes do.",
+      "check": "The decision is clear and the client understands."
+    },
+    {
+      "title": "Local correction, if decided",
+      "text": "The client closes her eyes. Place an under-eye shield again, stick on a silicone shield and arrange on it, with the adhesive or setting gel, only the lashes that did not curl. Apply a very thin layer to those lashes only, for the manufacturer's shortened time, and then the fixer following the manufacturer.",
+      "why": "<b>Why only on those:</b> the lashes that have already curled do not need more product. Every layer on them is damage.",
+      "check": "Only the lashes that need it got product.",
+      "stop": "Burning in the eye or tears: remove and rinse following 17.16."
+    },
+    {
+      "title": "Finish",
+      "text": "Release gently, clean, and she opens her eyes only when everything is clean.",
+      "why": "<b>Why especially gently:</b> a lash that has been processed twice is softer and more brittle than any other.",
+      "check": "The lashes are intact."
+    },
+    {
+      "title": "Records",
+      "text": "Record: what did not work, whether it was corrected, for how long, and what to change next time (time or shield).",
+      "why": "<b>Why record what to change:</b> a weak lift is information. At the next appointment you start from a better point.",
+      "check": "The records are complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "24 hours with no water on the lashes, no steam, no sauna, no swimming pool and no mascara",
+      "No rubbing",
+      "Burning, redness or blurred vision: rinse and call the salon straight away",
+      "Lashes that break over the next few days: do not pull them out, call the salon"
+    ],
+    "why": "<b>Why ask her to report breakage:</b> over-processing sometimes only shows after days. That is important information for the next appointment."
+  },
+  "doctor": "Refer to an eye doctor or A&E if: a product has got into the eye and, after rinsing, there is redness, pain, sensitivity to light, blurred vision or a feeling of something in the eye. Swelling of the eyelids, itching or blisters around the eye in the hours or days afterwards (to a doctor the same day, or NHS 111 (NHS 24 in Scotland)). Shortness of breath or swelling of the lips and throat: call 999 immediately.",
+  "series": {
+    "cards": [
+      [
+        "New appointment",
+        "Only after the lashes are replaced, about 4–6 weeks after the first lift."
+      ],
+      [
+        "Records you must keep",
+        "What did not work, whether and how it was corrected, any reaction, and what changes next time."
+      ]
+    ],
+    "why": "<b>Why not sooner:</b> a correction before the lashes are replaced damages the same lashes a second time."
+  },
+  "tip": "UK note: follow the lift product's UK label on whether a same-day correction is allowed; if a product for the lashes contains hydrogen peroxide, it may contain no more than 2%, for professional use only. Tell the client before the first lift that the first time you work carefully, and that if the curl comes out soft, you will correct it at the next appointment. A client who knows in advance does not ask for \"a little more\".",
+  "glossary": [
+    [
+      "lash lift",
+      "A chemical perm for the natural lash, over a silicone shield. The same principle as brow lamination."
+    ],
+    [
+      "over-processing",
+      "Leaving the product on too long. The hair becomes frizzy, dry or broken, and sometimes this only shows days or weeks later."
+    ],
+    [
+      "silicone shield",
+      "A small, curved pad stuck onto the eyelid in a lash lift. The lashes are arranged on it, and its size decides the curl."
+    ],
+    [
+      "lash cycle",
+      "Each lash grows, rests and falls out at its own pace, and a few lashes fall out naturally every day. An extension falls out together with the lash it is attached to."
+    ],
+    [
+      "sterile eyewash solution",
+      "Sterile saline for rinsing the eyes. A sealed, in-date bottle is always on the trolley for every lash or brow treatment."
+    ],
+    [
+      "eyelid inflammation (blepharitis)",
+      "Redness, itching and flaking on the rim of the eyelid, near the lash roots. A condition that an eye doctor diagnoses and treats."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest and burns quickly, type VI the darkest. The darker the skin, the more easily irritation leaves a mark."
+    ]
+  ],
+  "purpose": "To decide correctly what to do when a lift has come out weak, without breaking lashes.",
+  "sources": [
+    "A manufacturer's processing time guide: same-day correction only with a very short time, damage that shows later (no numbers)",
+    "Manufacturers' guides to lash lifting and lamination: the logic of processing times by hair type, shield size, aftercare (no numbers and no wording copied)",
+    "California cosmetology board guidance on lash lifting and lamination: patch test, contact lenses, eyewash, products for eye use only"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "20–40 minutes"
+    ],
+    [
+      "Depth",
+      "The structure of the lash"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No"
+    ],
+    [
+      "Frequency",
+      "Only when there are no signs of over-processing"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Repeating the whole lift at the same time",
+      "If at all, only the lashes that need it, with a very short time."
+    ],
+    [
+      "A correction three days later",
+      "Wait until the lashes are replaced."
+    ],
+    [
+      "Correcting lashes that feel dry",
+      "Do not process them again."
+    ],
+    [
+      "Tinting after a correction",
+      "Not on the same day."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"The curl has come out soft. We could correct just these lashes today with a short time, but the safest thing is to wait for your next appointment.\""
+    ],
+    [
+      "During",
+      "\"I am only touching the lashes that did not curl.\""
+    ],
+    [
+      "After",
+      "\"Next time I will choose a smaller shield. If a lash breaks over the next few days, let me know.\""
+    ]
+  ]
+}
