@@ -14,7 +14,7 @@
     "Every 2–4 weeks, 3–4 visits"
   ],
   "what": {
-    "text": "A programme of 3–4 visits. At each visit you map where the [[callus]] is, smooth away a measured layer, and leave a protective layer. Between visits the client applies a [[urea]] cream, and you explain pressure and shoes to her.",
+    "text": "A programme of 3–4 visits. At each visit you map where the [[hard skin (callus)]] is, smooth away a measured layer, and leave a protective layer. Between visits the client applies a [[urea]] cream, and you explain pressure and shoes to her.",
     "why": "<b>Why it works:</b> hard skin forms where the foot is pressed or rubbed again and again. Heavy removal in one go does not take away the pressure, and the skin builds up again. Gradual reduction together with cream and a change in pressure brings down the thickness and keeps the skin smooth over time."
   },
   "suits": [
@@ -30,7 +30,7 @@
       "A round, painful spot with a core (a [[corn]]): do not file, and refer her (see 20.15)",
       "Rough skin with small black dots (a [[viral wart]]): do not touch, and refer her",
       "A deep or bleeding crack in the hard skin: do not treat it, and refer her (see 20.5)",
-      "Diabetes, [[neuropathy]] (reduced sensation) or [[poor circulation]]: she does not go on a reduction programme. A gentle pedicure following 20.8 and a referral to a podiatrist"
+      "Diabetes, [[neuropathy (loss of sensation)]] or [[poor circulation]]: she does not go on a reduction programme. A gentle pedicure following 20.8 and a referral to a podiatrist"
     ],
     "why": "<b>Why:</b> with diabetes a wound often forms inside the hard skin, at the point of pressure, and a client with reduced sensation does not feel it. A dark spot inside the hard skin can be bleeding underneath, and filing over it opens a wound.",
     "adapt": [
@@ -195,8 +195,8 @@
   "tip": "At the third visit, put the first photo next to today's photo. A client who sees that her heel has changed keeps applying the cream. A client who does not see it, stops.",
   "glossary": [
     [
-      "callus",
-      "A thick, slightly yellow layer of dead skin where the foot is pressed or rubbed, such as the heel and the ball of the foot. Also called hard skin. In a cosmetic pedicure you smooth it with a file, you do not cut it."
+      "hard skin (callus)",
+      "A thick, slightly yellow layer of dead skin where the foot is pressed or rubbed, such as the heel and the ball of the foot. In a cosmetic pedicure you smooth it with a file, you do not cut it."
     ],
     [
       "urea",
@@ -215,7 +215,7 @@
       "A harmless growth on the skin caused by a virus, and contagious. On the foot it looks like rough skin, sometimes with small black dots, and it breaks the lines of the skin. Do not touch it, refer her."
     ],
     [
-      "neuropathy",
+      "neuropathy (loss of sensation)",
       "Nerve damage that reduces feeling in the feet. Common with diabetes. The client does not feel heat, a cut or pressure, so she can be injured without knowing."
     ],
     [

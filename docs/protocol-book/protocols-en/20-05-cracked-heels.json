@@ -28,7 +28,7 @@
       "A crack that bleeds, hurts, or is so deep you can see pink or red skin in it: this is a wound. Do not treat the heel, and refer her to her GP or an HCPC-registered [[podiatrist]]",
       "Even one deep crack in the heel when the rest are shallow: do not treat that heel at all, and refer her",
       "Redness, heat, swelling or discharge around a crack: suspected infection, refer her to her GP the same day, or NHS 111 (NHS 24 in Scotland) if she cannot be seen that day",
-      "Diabetes, [[neuropathy]] (reduced sensation) or [[poor circulation]] with cracks: do not treat the cracks, and refer her to a podiatrist",
+      "Diabetes, [[neuropathy (loss of sensation)]] or [[poor circulation]] with cracks: do not treat the cracks, and refer her to a podiatrist",
       "Cracks with peeling and itching over the whole sole or between the toes: suspected [[athlete's foot]], refer her to a pharmacist or her GP"
     ],
     "why": "<b>Why:</b> a deep crack is an opening in the skin, and bacteria from water and tools get in through it. For a client with diabetes, a crack in the heel is one of the conditions that needs prompt care from a health professional, so it does not turn into a wound.",
@@ -196,15 +196,15 @@
       "A tear in hard, dry skin at the rim of the heel. A shallow, dry crack is cosmetic. A deep, painful or bleeding crack is a wound, and you refer it."
     ],
     [
-      "callus",
-      "A thick, slightly yellow layer of dead skin where the foot is pressed or rubbed, such as the heel and the ball of the foot. Also called hard skin. In a cosmetic pedicure you smooth it with a file, you do not cut it."
+      "hard skin (callus)",
+      "A thick, slightly yellow layer of dead skin where the foot is pressed or rubbed, such as the heel and the ball of the foot. In a cosmetic pedicure you smooth it with a file, you do not cut it."
     ],
     [
       "podiatrist",
       "A health professional registered with the Health and Care Professions Council (HCPC) who treats problems of the foot: corns, ingrown toenails, fungal infection, wounds and the diabetic foot. In the UK \"podiatrist\" and \"chiropodist\" are protected titles. A beauty therapist never presents herself as either."
     ],
     [
-      "neuropathy",
+      "neuropathy (loss of sensation)",
       "Nerve damage that reduces feeling in the feet. Common with diabetes. The client does not feel heat, a cut or pressure, so she can be injured without knowing."
     ],
     [

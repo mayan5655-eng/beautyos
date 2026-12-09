@@ -30,7 +30,7 @@
       "A very thick, yellow or crumbling nail (suspected [[onychomycosis]], a fungal nail infection): do not file it with the e-file, because the dust spreads the fungus. Refer her to an HCPC-registered [[podiatrist]]",
       "A [[viral wart]] or a [[corn]]: do not file it, refer her (see 20.15)",
       "Peeling and itching between the toes: do not treat, and refer her to a pharmacist or her GP",
-      "Diabetes with [[neuropathy]] (reduced sensation), or poor circulation: no e-file on the skin. Gentle hand filing only, following 20.8"
+      "Diabetes with [[neuropathy (loss of sensation)]], or poor circulation: no e-file on the skin. Gentle hand filing only, following 20.8"
     ],
     "why": "<b>Why:</b> the e-file turns fast and wears skin away in seconds. A client who cannot feel well will not tell you it is hot or burning, and live skin is worn away before you see it. Dust from an infected nail flies into the air and onto the skin.",
     "adapt": [
@@ -207,8 +207,8 @@
       "The changeable head of the e-file that turns. For hard skin you use a single-use sanding cap on a mandrel. Each bit is chosen for the task and following the manufacturer."
     ],
     [
-      "callus",
-      "A thick, slightly yellow layer of dead skin where the foot is pressed or rubbed, such as the heel and the ball of the foot. Also called hard skin. In a cosmetic pedicure you smooth it with a file, you do not cut it."
+      "hard skin (callus)",
+      "A thick, slightly yellow layer of dead skin where the foot is pressed or rubbed, such as the heel and the ball of the foot. In a cosmetic pedicure you smooth it with a file, you do not cut it."
     ],
     [
       "onychomycosis",
@@ -227,7 +227,7 @@
       "A small, round patch of hard skin with a hard core in the centre that presses inwards and hurts. Usually on a toe, between the toes or under the ball of the foot. Treating it is a job for a podiatrist."
     ],
     [
-      "neuropathy",
+      "neuropathy (loss of sensation)",
       "Nerve damage that reduces feeling in the feet. Common with diabetes. The client does not feel heat, a cut or pressure, so she can be injured without knowing."
     ],
     [

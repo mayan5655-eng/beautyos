@@ -26,7 +26,7 @@
   "contra": {
     "items": [
       "Diabetes: no urea softening. A gentle pedicure following 20.8",
-      "[[neuropathy]] (reduced sensation) or [[poor circulation]] in the feet: do not treat, refer her to an HCPC-registered [[podiatrist]]",
+      "[[neuropathy (loss of sensation)]] or [[poor circulation]] in the feet: do not treat, refer her to an HCPC-registered [[podiatrist]]",
       "A bleeding crack, a wound, a blister or damaged skin on the heel: do not treat until it has closed (see 20.5)",
       "Infection, peeling and itching ([[athlete's foot]]), or redness and heat: do not treat, and refer her to her GP or a pharmacist",
       "A previous reaction to a urea product, or an allergy to an ingredient in the product: do not use it"
@@ -209,7 +209,7 @@
       "Covering the product with plastic or a sock after you apply it. The cover keeps the product moist and active, so it gets further into the thick skin."
     ],
     [
-      "neuropathy",
+      "neuropathy (loss of sensation)",
       "Nerve damage that reduces feeling in the feet. Common with diabetes. The client does not feel heat, a cut or pressure, so she can be injured without knowing."
     ],
     [
@@ -229,8 +229,8 @@
       "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin hard rubbing or a scratch more easily leaves a dark mark."
     ],
     [
-      "callus",
-      "A thick, slightly yellow layer of dead skin where the foot is pressed or rubbed, such as the heel and the ball of the foot. Also called hard skin. In a cosmetic pedicure you smooth it with a file, you do not cut it."
+      "hard skin (callus)",
+      "A thick, slightly yellow layer of dead skin where the foot is pressed or rubbed, such as the heel and the ball of the foot. In a cosmetic pedicure you smooth it with a file, you do not cut it."
     ],
     [
       "foot file",

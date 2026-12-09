@@ -1,0 +1,312 @@
+{
+  "id": "20-07-lactic-foot-peel",
+  "chapter": 20,
+  "chapterTitle": "Pedicure (cosmetic only, with podiatrist referrals)",
+  "number": "20.7",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Lactic acid foot peel",
+  "subtitle": "Lactic acid on the sole and heel of dry feet, as a soak or a professional peel, for the time the manufacturer gives. Not on bleeding cracks, not on damaged skin, and not in pregnancy or breastfeeding.",
+  "tags": [
+    "Depth: top layer of dead skin",
+    "50 minutes",
+    "Dry feet",
+    "Every 2–4 weeks"
+  ],
+  "what": {
+    "text": "[[lactic acid]] is a gentle fruit acid. On the foot it is used in two ways: a soak in water with a lactic product, or a professional peel that you apply to the sole and the heel for a set time and then rinse off or neutralise following the manufacturer. Then the dry, thick skin comes away with a gentle file.",
+    "why": "<b>Why it works:</b> the acid loosens the bonds between dead skin cells and draws moisture into the skin. The dry skin softens evenly, and less rubbing is needed. In this protocol, unlike urea (20.6), the focus is on general dryness of the whole sole rather than thick hard skin in one spot."
+  },
+  "suits": [
+    "A dry, rough, peeling sole, with no bleeding cracks",
+    "Light to moderate hard skin across the sole",
+    "A client who wants soft feet before summer or before an event",
+    "All skin tones, including darker skin ([[Fitzpatrick scale]] IV–VI)"
+  ],
+  "contra": {
+    "items": [
+      "A bleeding crack, a wound, a blister or damaged skin: do not treat (see 20.5)",
+      "Diabetes, [[neuropathy (loss of sensation)]] or [[poor circulation]]: no peel. A gentle pedicure following 20.8",
+      "Infection, redness and heat, or peeling and itching between the toes ([[athlete's foot]]): do not treat, and refer her",
+      "Legs shaved today or yesterday: do not apply acid to the lower leg or the ankle",
+      "A previous reaction to acids or to an ingredient in the product: do not use it",
+      "Pregnancy and breastfeeding: no acid peel, not on the sole and not as a soak. Postpone until after breastfeeding, and offer a classic pedicure (20.1) or a pregnancy pedicure (20.16)"
+    ],
+    "why": "<b>Why:</b> in pregnancy and breastfeeding this book's rule is strict: no acids at all. Acid on damaged skin goes in too deep and burns. With reduced sensation, the client will not feel it burning. Tiny shaving cuts absorb the acid and turn red.",
+    "adapt": [
+      "Thin or sensitive skin: a lactic soak instead of a peel, in the stricter column",
+      "Darker skin: suitable, but no acid on the top of the foot or the ankle, where a mark can be left"
+    ]
+  },
+  "adjust": {
+    "intro": "The adjustment here is the form (soak or peel), the time and where you apply it. Concentration and time always follow the manufacturer, and the concentration stays within the cosmetic limit and follows the manufacturer. Decide the group from the forms, the foot check and the [[Fitzpatrick scale]]. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Thin or sensitive skin, a first acid treatment, darker skin (Fitzpatrick IV–VI) on the top of the foot and the ankle.",
+      "m": "A dry sole in a healthy client who has had pedicures with no reaction.",
+      "r": "A dry, thick sole in a regular client who has had a lactic peel with no reaction."
+    },
+    "rows": [
+      [
+        "Form",
+        "Lactic soak only",
+        "Soak or peel",
+        "Professional peel"
+      ],
+      [
+        "Time",
+        "The low end of the manufacturer's range",
+        "Following the manufacturer",
+        "Following the manufacturer, at the top of the range"
+      ],
+      [
+        "Where",
+        "Sole and heel only",
+        "Sole, heel and sides of the foot",
+        "Sole, heel and sides of the foot"
+      ],
+      [
+        "First time",
+        "A test on a small area of the heel",
+        "The low end of the time",
+        "The low end of the time"
+      ],
+      [
+        "Filing afterwards",
+        "One gentle pass",
+        "Until the skin is smooth",
+        "Until the skin is smooth, leaving a layer"
+      ],
+      [
+        "Interval between treatments",
+        "4 weeks",
+        "3–4 weeks",
+        "2–3 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> thin or sensitive skin reacts to acid quickly, so you start with a gentle soak. On darker skin, acid on the thin skin of the top of the foot can leave a dark mark ([[PIH]]). The sole is thicker and tougher."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When she books",
+        "Ask her not to shave her legs beforehand, and ask about diabetes, pregnancy and cracks. In the UK, plan for clients aged 18 or over: by law in Scotland from 6 September 2027, proposed in England."
+      ],
+      [
+        "Before you start",
+        "Consultation form, nail form and peel form. Check the label, the concentration and the expiry date."
+      ]
+    ],
+    "why": "<b>Why the label:</b> foot products differ a great deal from one another. The time and how you stop the action are written there, not in your memory."
+  },
+  "equipment": [
+    "A lactic soak product or a professional lactic foot peel, following the manufacturer",
+    "A foot bath with a [[single-use foot bath liner]]",
+    "Gloves, a single-use brush or sponge, a small dish for a single portion",
+    "Ointment for protection, a timer",
+    "Neutraliser or water for rinsing, following the manufacturer",
+    "A fine [[foot file]] with single-use pads",
+    "A soothing foot cream, towels, disposable paper"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "peel"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the feet",
+      "text": "The client fills in the {{form:general}}, the {{form:nails}} and the {{form:peel}}, and signs the {{form:treatment-consent}}. If she is pregnant or breastfeeding: do not go on, and offer a classic pedicure (20.1). The client sits in the chair with her feet resting on a clean towel on the footrest. In good light, check the foot from above and below, the heel, between all the toes (spread them gently with your fingers), every nail, and the lower leg up to the knee.",
+      "why": "<b>Why check before the water:</b> after soaking the skin is white and soft, and a small wound, a crack or peeling between the toes is almost invisible. What you find now decides whether you treat, how, or whether you refer.",
+      "check": "The forms are complete and signed. There is no wound, bleeding crack, open blister, white peeling between the toes, thick or discoloured nail, red nail side, or shaving cuts on the lower leg.",
+      "stop": "You find something on the \"when not to treat\" list: do not start. Explain to the client what you saw and who to see, and write it on her record card."
+    },
+    {
+      "title": "Protection and choosing the form",
+      "text": "Put on gloves. Apply a thin layer of ointment between the toes, around the nails, and on any small dry crack. Choose a soak or a peel following the table.",
+      "why": "<b>Why ointment:</b> acid collects between the toes and in skin folds, and there the skin is thin and burns.",
+      "check": "The areas of thin skin are covered, and the form has been chosen to suit the group."
+    },
+    {
+      "title": "Lactic soak",
+      "text": "If you chose a soak: fill the lined foot bath with lukewarm water, add the lactic product following the manufacturer, and check the temperature. Both feet in the water for the time in the table, with a timer.",
+      "why": "<b>Why lukewarm:</b> hot water strengthens the action of the acid and widens blood vessels. On sensitive skin that is enough to cause redness.",
+      "check": "The feet are in the water, the timer is running, and the client is comfortable.",
+      "stop": "Strong tingling, burning or redness at the ankle: take the feet out and rinse with clean water."
+    },
+    {
+      "title": "Or: lactic peel",
+      "text": "If you chose a peel: dry the foot, put a portion into the small dish, and brush on an even layer from the heel to the ball of the foot, following the table. Set a timer and stay with the client.",
+      "why": "<b>Why stay with her:</b> you never leave a client alone during an acid peel. A reaction starts with a little tingling, and if you catch it early you remove the product before there is a burn.",
+      "check": "An even layer, and the client feels at most a light tingling.",
+      "stop": "Burning, spreading redness or white patches on the skin: neutralise or rinse at once, following the manufacturer."
+    },
+    {
+      "title": "Stopping the action",
+      "text": "When the timer goes: remove the peel and rinse with water or neutralise, following the manufacturer's instructions. For a soak: take the feet out and rinse with clean water. Dry well, including between the toes.",
+      "why": "<b>Why follow the manufacturer:</b> some products stop with water and some need a neutraliser. Stopping the wrong way leaves active acid on the skin.",
+      "check": "The skin is free of product, with no redness.",
+      "stop": "Redness or heat stays after rinsing: a cool compress, no filing today, and write it down."
+    },
+    {
+      "title": "Gentle smoothing",
+      "text": "A fine [[foot file]], with light pressure and long strokes, only on the sole and the heel. The softened skin comes away quickly, so check by touch every few strokes.",
+      "why": "<b>Why light pressure:</b> the acid has already done most of the work. Heavy filing afterwards reaches live skin.",
+      "check": "The sole is smooth and soft and an even colour.",
+      "stop": "The skin is pink or warm: stop."
+    },
+    {
+      "title": "Soothing moisture and nails",
+      "text": "A soothing foot cream on the sole and the heel, not between the toes. Then cut the nails straight across and polish following 20.1.",
+      "why": "<b>Why soothing:</b> after acid the skin is more sensitive for a few hours. A cream without a strong scent and without more acids prevents irritation.",
+      "check": "The skin is calm and soft."
+    },
+    {
+      "title": "After the client: foot bath, tools and log",
+      "text": "The liner from the foot bath goes into the bin, and you wipe and disinfect the foot bath following 20.19. Metal tools go into a closed container marked \"used\". Then clean them with soap, water and a brush, rinse, dry with disposable paper, and pass them on for [[high-level disinfection]] or [[sterilisation]] according to the type of contact. File, abrasive pads, orange stick and separators go into the bin, or to the client. The single-use dish and brush go into the bin.",
+      "why": "<b>Why clean first:</b> disinfectant does not get through skin residue. A tool that has not been cleaned is not really disinfected, even if it sat in the container. A tool that had blood on it goes for sterilisation in every case.",
+      "check": "The foot bath is dry and recorded in the [[cleaning log]], the used tools are in the closed container, and the station is ready for the next client."
+    }
+  ],
+  "after": {
+    "items": [
+      "Foot cream every evening, with no acids and no home exfoliant for a week",
+      "There may be gentle peeling for a few days. Do not pull it",
+      "Do not go into a swimming pool or the sea for two days if the skin is tingling",
+      "Burning, redness or a blister that does not pass: rinse with water and contact you"
+    ],
+    "why": "<b>Why:</b> after acid the new skin is thin and sensitive for a few days. Chlorinated or salt water and another exfoliant irritate it."
+  },
+  "doctor": "Refer her to her GP if you see: a blister, burning or redness that does not pass within 48 hours. A crack that opens and bleeds. Redness, heat or swelling that is getting worse (if it is urgent, NHS 111, NHS 24 in Scotland). Peeling with itching between the toes.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 2–4 weeks following the table, 3–4 treatments, then an ordinary pedicure and cream."
+      ],
+      [
+        "Records you must keep",
+        "Soak or peel, product name, concentration from the label, time, and how the skin reacted."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> this way you increase the time gradually, and if there is a reaction you know exactly what was used."
+  },
+  "tip": "UK prerequisites: England plans to bring this procedure into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. In Scotland, superficial peels, microneedling under 1.5 mm, radiofrequency and light treatments need a licence from 6 September 2027, and clients must be 18 or over. Wales and Northern Ireland have their own rules. Check the current position where you work before you offer it. Before summer, offer a course of three treatments, at the interval in the table, with cream at home in between. The client reaches sandal season with soft feet, and you never have to file hard at any treatment.",
+  "glossary": [
+    [
+      "lactic acid",
+      "A gentle fruit acid (AHA) that loosens the bonds between dead skin cells and moisturises. On the foot it is used to soften dry, thick skin. In this book: not in pregnancy or breastfeeding."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin hard rubbing or a scratch more easily leaves a dark mark."
+    ],
+    [
+      "PIH",
+      "A dark mark left after rubbing, an injury or irritation of the skin. Common on darker skin and can last for months, including on the top of the foot and the ankle."
+    ],
+    [
+      "neuropathy (loss of sensation)",
+      "Nerve damage that reduces feeling in the feet. Common with diabetes. The client does not feel heat, a cut or pressure, so she can be injured without knowing."
+    ],
+    [
+      "poor circulation",
+      "Blood reaching the feet slowly. Signs: cold, pale or bluish feet, thin, shiny skin, wounds that heal slowly. A small wound here heals badly."
+    ],
+    [
+      "athlete's foot",
+      "A fungal infection of the skin, mainly between the toes: white peeling, cracks, itching and sometimes a smell. It is contagious. Refer her to a pharmacist or her GP, and do not treat the area."
+    ],
+    [
+      "single-use foot bath liner",
+      "A plastic liner that lines the foot bath and is thrown away after every client. The water does not touch the bath itself."
+    ],
+    [
+      "foot file",
+      "A wide file with a handle for hard skin. Best used with single-use abrasive pads that stick onto a metal base and are changed for every client."
+    ],
+    [
+      "high-level disinfection",
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as toenail clippers and pushers. Clean the tool with soap, water and a brush before you disinfect it."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria, viruses and spores, in an autoclave or a dry heat oven. Required for every tool that has penetrated the skin or had blood on it. The tools are packed in a pouch with a date and a colour indicator."
+    ],
+    [
+      "cleaning log",
+      "A sheet or file where you record, after every client, when the foot bath was cleaned and disinfected, with what and by whom. In an inspection it shows the procedure is really carried out."
+    ]
+  ],
+  "purpose": "To soften a dry, rough sole with lactic acid, and smooth it gently without hard rubbing.",
+  "sources": [
+    "Reviews of lactic acid peels: very superficial depth, cosmetic limit, time following the manufacturer",
+    "Background research on foot peels: urea and lactic acid, excluding diabetes, circulation problems, bleeding cracks and infection",
+    "DermNet: diabetic foot ulcer, reduced sensation, ulcer inside hard skin, prompt treatment of cracks and athlete's foot",
+    "Ministry of Health uniform specification for item 1.4a (Israel; manicure and pedicure): foot baths, single-use liners, disinfection and sterilisation",
+    "General professional knowledge of pedicure technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "50 minutes"
+    ],
+    [
+      "Depth",
+      "Top layer of dead skin"
+    ],
+    [
+      "Skin types",
+      "Dry feet"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No. Postpone, and offer a classic pedicure"
+    ],
+    [
+      "Frequency",
+      "Every 2–4 weeks"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Putting acid on the top of the foot",
+      "Sole and heel only. The top of the foot is thin and prone to marks."
+    ],
+    [
+      "Leaving the client alone with the acid",
+      "Stay with her with a timer, and ask how she feels."
+    ],
+    [
+      "Stopping the action with a dry towel",
+      "Rinse or neutralise following the manufacturer."
+    ],
+    [
+      "An acid foot peel in pregnancy \"because it is only the sole\"",
+      "Not in pregnancy or breastfeeding. Postpone, and offer a classic pedicure or 20.16."
+    ],
+    [
+      "Filing hard after acid",
+      "Light pressure and check by touch. The skin is already soft."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This is a gentle acid that softens dry skin. You may feel a little tingling. If it burns, tell me straight away and we will rinse it off.\""
+    ],
+    [
+      "During",
+      "\"I am right here with a timer. We rinse it off in a moment.\""
+    ],
+    [
+      "After",
+      "\"A week with no exfoliating at home and no pulling at the skin. Your usual cream every evening.\""
+    ]
+  ]
+}

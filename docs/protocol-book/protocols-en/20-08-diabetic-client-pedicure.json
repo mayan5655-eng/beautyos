@@ -1,0 +1,332 @@
+{
+  "id": "20-08-diabetic-client-pedicure",
+  "chapter": 20,
+  "chapterTitle": "Pedicure (cosmetic only, with podiatrist referrals)",
+  "number": "20.8",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Gentle foot care for a client with diabetes",
+  "subtitle": "A client with diabetes who is under medical follow-up: gentle care of healthy skin and nails only. No cutting, lukewarm water and never hot, a thorough check, records, and a same-day referral for any finding.",
+  "tags": [
+    "Depth: dead skin and nail plate only",
+    "45 minutes",
+    "Diabetes under medical follow-up",
+    "Every 4–6 weeks"
+  ],
+  "what": {
+    "text": "A gentle cosmetic pedicure: a full check of the foot, a short lukewarm soak or none, cutting healthy nails straight across, light smoothing of dry skin only, thorough drying and cream. Every finding, however small, is written down and referred the same day to her GP, her diabetes team or an HCPC-registered [[podiatrist]].",
+    "why": "<b>Why this way:</b> many adults with diabetes develop reduced sensation over the years ([[neuropathy]]), and the blood flow to the feet is affected too. The client does not feel hot water, a cut or pressure, and a wound heals slowly. A wound on a diabetic foot often forms inside hard skin and does not hurt. So the aim here is care without any injury at all, and your eyes are an important part of the treatment."
+  },
+  "suits": [
+    "A client with diabetes who is under medical follow-up, with intact skin and healthy nails",
+    "A client who wants clean feet, nails cut and polish",
+    "A client who already sees a podiatrist, for care between her appointments there",
+    "All skin tones"
+  ],
+  "contra": {
+    "items": [
+      "Any wound, blister, crack, scratch, redness, heat, swelling or change of colour on the foot: do not treat, and refer her the same day to her GP, her diabetes team or a podiatrist",
+      "Hard skin with a dark spot or blood inside it: do not touch it, and refer her the same day",
+      "A thick, yellow, crumbling or ingrown nail: do not cut it, and refer her to a podiatrist",
+      "Peeling, cracks and itching between the toes ([[athlete's foot]]): refer her to her GP or her diabetes team, not just to a pharmacist",
+      "A history of a foot ulcer or an amputation, or diabetes that she says is not well controlled: do not treat in the salon. Her foot care belongs with a podiatrist"
+    ],
+    "why": "<b>Why:</b> for a person with diabetes, a small wound can turn into an ulcer or a serious infection. A case of severe necrotising infection after a pedicure has been documented in a client with poorly controlled diabetes. Athlete's foot and cracked heels in diabetes need prompt care from a health professional, to prevent a wound.",
+    "adapt": [
+      "Every client with diabetes is treated at least in the standard column",
+      "Blood-thinning medicines together with diabetes: no cutting at all, only filing the nail edge",
+      "Poor eyesight or difficulty reaching her feet: show her in a mirror what you saw, and suggest a family member checks her feet at home",
+      "Pregnancy and breastfeeding with diabetes: fine, in the stricter column and in a position following 20.16"
+    ]
+  },
+  "adjust": {
+    "intro": "In this protocol there is no \"standard\" column in the simple sense: even the standard group here is more careful than a classic pedicure. The group is decided by what the client tells you and by the check. The [[Fitzpatrick scale]] matters less here than sensation and circulation. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Reduced sensation, [[poor circulation]] (cold, pale feet, thin, shiny skin), blood-thinning medicines, older age, very dry skin or hard skin at pressure points.",
+      "m": "Diabetes she says is well controlled, good sensation, warm feet of a normal colour, intact skin.",
+      "r": "There is no less strict column in this protocol. Even a very healthy client with diabetes is treated as in the standard column."
+    },
+    "rows": [
+      [
+        "Water",
+        "No soaking. Clean with a lukewarm, damp towel",
+        "Lukewarm, checked with a thermometer, not on the client",
+        "As in the standard column"
+      ],
+      [
+        "Soaking",
+        "None",
+        "Very short",
+        "As in the standard column"
+      ],
+      [
+        "Cutting nails",
+        "Filing the edge only",
+        "Small straight cuts and filing",
+        "As in the standard column"
+      ],
+      [
+        "Work on the cuticle",
+        "None, oil only",
+        "Soft pushing back with an orange stick",
+        "As in the standard column"
+      ],
+      [
+        "Dry skin and hard skin",
+        "Cream only, no filing",
+        "A gentle pass with a file on thin, dry skin only",
+        "As in the standard column"
+      ],
+      [
+        "E-file, acid, callus softener, professional urea and paraffin wax",
+        "No",
+        "No",
+        "No"
+      ],
+      [
+        "Massage",
+        "Very soft stroking",
+        "Soft stroking on the foot",
+        "As in the standard column"
+      ]
+    ],
+    "why": "<b>Why:</b> a client with reduced sensation will not know if the water is hot, so you check with a thermometer and do not ask her. Any sharp tool, e-file, acid or heat is a risk of a wound she will not feel and that will heal slowly. Hard skin at pressure points belongs to a podiatrist."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When she books",
+        "Ask whether she is under medical follow-up, whether she has a regular podiatrist, and whether she has ever had a wound on her foot. If she has a wound now, do not book."
+      ],
+      [
+        "Before you start",
+        "Consultation form and nail form, with the questions about diabetes and circulation. Write down the name of her podiatrist, GP practice or diabetes team if she has one."
+      ]
+    ],
+    "why": "<b>Why the podiatrist's name:</b> when you find something, you will know where to refer her, and the client will go sooner when she has somewhere to go."
+  },
+  "equipment": [
+    "A water thermometer",
+    "A foot bath with a [[single-use foot bath liner]], or single-use damp towels",
+    "A good lamp and a small mirror",
+    "Sterilised toenail clippers, a new fine nail file, new orange sticks",
+    "A fine foot file with single-use pads",
+    "Foot cream without a strong scent, cuticle oil",
+    "Gloves, sterile gauze, a skin antiseptic, a plaster",
+    "A record card with a drawing of a foot"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Conversation and forms",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask in simple words: can you feel your feet the way you used to? Is there numbness or tingling? Are your feet cold? Have you ever had a wound that did not heal? When did you last see your GP, diabetes team or podiatrist?",
+      "why": "<b>Why ask and not just tick boxes:</b> reduced sensation develops slowly, and many clients do not notice it. Questions about numbness, cold and wounds bring it to light.",
+      "check": "The answers are written down, and you know which column you are working in.",
+      "stop": "The client tells you she has a wound now, or that her diabetes is not well controlled: do not treat, and refer her."
+    },
+    {
+      "title": "A full check of the foot",
+      "text": "The client sits with one foot on a towel on your knee, in good light. Check in a fixed order: the top of the foot, every nail, between every two toes, the ball of the foot, the sole, the heel, the sides, the ankle. Touch both feet with the back of your hand and compare the warmth. Look for red, bluish or white colour, swelling, dryness and cracks.",
+      "why": "<b>Why a fixed order:</b> this way you do not skip the places where a wound starts: between the toes and under hard skin. Comparing the two feet shows a change in warmth and colour.",
+      "check": "Every area has been checked on both feet, and there is nothing from the \"when not to treat\" list.",
+      "stop": "There is a finding: do not start. Show the client in the mirror, mark it on the drawing and refer her the same day."
+    },
+    {
+      "title": "Lukewarm water, checked with a thermometer",
+      "text": "In the standard column: fill the lined foot bath and check the water with a thermometer, not with the client's hand. A very short soak. In the stricter column: no foot bath, clean with a lukewarm, damp towel.",
+      "why": "<b>Why a thermometer:</b> a client with reduced sensation can say the water is pleasant when it is too hot, and be burnt without feeling it. A long soak also softens the skin too much, and soft skin tears.",
+      "check": "The water is lukewarm by the thermometer, and the time is short.",
+      "stop": "The thermometer shows the water is hot: cool it before the feet go in."
+    },
+    {
+      "title": "Thorough drying",
+      "text": "Take one foot out and dry it by patting, not rubbing. Separate every two toes and dry between them with the corner of a towel.",
+      "why": "<b>Why so thoroughly:</b> moisture between the toes softens the skin and encourages fungus and cracks, and that is exactly where a wound cannot be seen.",
+      "check": "The skin is completely dry, including between the toes."
+    },
+    {
+      "title": "Nails: straight and small",
+      "text": "In the standard column: cut straight across in very small cuts, leave the edge level with the tip of the toe, and smooth the point with a file. In the stricter column: only file the edge, with no clippers. Do not go into the sides.",
+      "why": "<b>Why small:</b> a big or deep cut at the corner can cut the skin at the side of the nail, and the client will not feel it. A cut like that on a diabetic foot can become infected.",
+      "check": "The edge is straight and smooth, and the skin around it is intact.",
+      "stop": "The nail is thick, yellow or ingrown: do not touch it, and refer her to a podiatrist."
+    },
+    {
+      "title": "Cuticle: soft pushing back, or oil only",
+      "text": "In the standard column: a drop of oil and soft pushing back with an orange stick, held almost flat. In the stricter column: oil only and a small massage with your thumb. Do not cut any skin at all.",
+      "why": "<b>Why no cuticle nippers:</b> every cut in the live skin around the nail is an opening for bacteria. With diabetes, that is a risk you do not take for the sake of appearance.",
+      "check": "The fold is intact and soft.",
+      "stop": "A spot of blood: press with sterile gauze, apply antiseptic, cover with a plaster, write it down, and ask the client to show it to her GP, her diabetes team or a podiatrist."
+    },
+    {
+      "title": "Dry skin: a little, or cream only",
+      "text": "In the standard column: one or two passes with a fine file on dry, thin skin on the heel, with very light pressure. Do not touch thick hard skin at pressure points. In the stricter column: no filing, cream only.",
+      "why": "<b>Why not hard skin at pressure points:</b> with diabetes, a wound often forms under hard skin at a pressure point, and does not hurt. Reducing it and checking what is underneath belong to a podiatrist.",
+      "check": "The skin is slightly smoother, with no redness at all.",
+      "stop": "You see a dark spot, blood or a hole in the hard skin: stop and refer her the same day."
+    },
+    {
+      "title": "Cream and stroking",
+      "text": "Foot cream on the sole, the heel and the top of the foot, not between the toes. Soft stroking from the toes to the ankle. Polish if the client wants it, in thin coats.",
+      "why": "<b>Why not between the toes:</b> cream between the toes leaves the skin damp and too soft, and it cracks and becomes infected.",
+      "check": "The skin is soft, dry between the toes, and the client is relaxed."
+    },
+    {
+      "title": "Records and referral",
+      "text": "On the foot drawing, write down what you saw, what you did and did not do, and what you advised. If there is a finding: write a note for the client saying what you saw and where, and advise her to see her GP, her diabetes team or a podiatrist the same day. Remind her to check her feet every day at home.",
+      "why": "<b>Why a note:</b> a client who arrives with a note can explain exactly what was found. It protects you too: there is a record that you saw it and referred her.",
+      "check": "The card is up to date, and the referral, if there is one, is written and handed over."
+    },
+    {
+      "title": "After the client: foot bath, tools and log",
+      "text": "The liner from the foot bath goes into the bin, and you wipe and disinfect the foot bath following 20.19. Metal tools go into a closed container marked \"used\". Then clean them with soap, water and a brush, rinse, dry with disposable paper, and pass them on for [[high-level disinfection]] or [[sterilisation]] according to the type of contact. File, abrasive pads, orange stick and separators go into the bin, or to the client.",
+      "why": "<b>Why clean first:</b> disinfectant does not get through skin residue. A tool that has not been cleaned is not really disinfected, even if it sat in the container. A tool that had blood on it goes for sterilisation in every case.",
+      "check": "The foot bath is dry and recorded in the [[cleaning log]], the used tools are in the closed container, and the station is ready for the next client."
+    }
+  ],
+  "after": {
+    "items": [
+      "Check your feet every day, including between the toes, with a mirror or with help from a family member",
+      "Do not walk barefoot, and check inside your shoes before you put them on",
+      "Do not cut hard skin, and do not use corn plasters or hard skin products",
+      "Dry well between the toes, and cream only on the sole and the heel",
+      "Any wound, blister, redness or change of colour: see your GP, your diabetes team or a podiatrist the same day, do not wait for your next appointment with me. Spreading redness, a fever or feeling very unwell: go to A&E or call 999"
+    ],
+    "why": "<b>Why:</b> the client does not always feel a wound, so her eyes take the place of feeling. Corn plasters contain acid, and can open a wound on a foot that cannot feel."
+  },
+  "doctor": "Refer her the same day to her GP, her diabetes team or an HCPC-registered [[podiatrist]] if you see: a wound, a blister, a crack or a scratch. Redness, heat, swelling, or a bluish, white or black colour in the skin. A dark spot, blood or a hole inside hard skin. A thick, yellow, crumbling or ingrown nail. Peeling and itching between the toes. A clear difference in warmth or colour between the two feet. If the redness is spreading, or she has a fever or feels very unwell: A&E or call 999.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 4–6 weeks, in agreement with her podiatrist if she has one. Every visit starts with a full check."
+      ],
+      [
+        "Records you must keep",
+        "A foot drawing at every visit, her answers about sensation and circulation, what was done and not done, every finding and every referral."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> you only see a slow change in the foot when you compare it with the previous visit. The written referral shows that you did what was needed."
+  },
+  "tip": "Do not advertise a \"medical pedicure\" or a \"diabetic pedicure\" (see 25.15). You give gentle cosmetic care. Do not copy the name of this protocol into your price list or your advertising either. In the UK, \"podiatrist\" and \"chiropodist\" are protected titles, so never use them for yourself or your service. Your great value to a client with diabetes is your professional eye: your regular check can catch a wound early, and send her in time to the people who treat it.",
+  "glossary": [
+    [
+      "podiatrist",
+      "A health professional registered with the Health and Care Professions Council (HCPC) who treats problems of the foot: corns, ingrown toenails, fungal infection, wounds and the diabetic foot. In the UK \"podiatrist\" and \"chiropodist\" are protected titles. A beauty therapist never presents herself as either."
+    ],
+    [
+      "neuropathy (loss of sensation)",
+      "Nerve damage that reduces feeling in the feet. Common with diabetes. The client does not feel heat, a cut or pressure, so she can be injured without knowing."
+    ],
+    [
+      "poor circulation",
+      "Blood reaching the feet slowly. Signs: cold, pale or bluish feet, thin, shiny skin, wounds that heal slowly. A small wound here heals badly."
+    ],
+    [
+      "athlete's foot",
+      "A fungal infection of the skin, mainly between the toes: white peeling, cracks, itching and sometimes a smell. It is contagious. Do not treat the area. For a client with diabetes, refer her to her GP or her diabetes team."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin hard rubbing or a scratch more easily leaves a dark mark."
+    ],
+    [
+      "hard skin (callus)",
+      "A thick, slightly yellow layer of dead skin where the foot is pressed or rubbed, such as the heel and the ball of the foot. In a cosmetic pedicure you smooth it with a file, you do not cut it."
+    ],
+    [
+      "single-use foot bath liner",
+      "A plastic liner that lines the foot bath and is thrown away after every client. The water does not touch the bath itself."
+    ],
+    [
+      "high-level disinfection",
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as toenail clippers and pushers. Clean the tool with soap, water and a brush before you disinfect it."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria, viruses and spores, in an autoclave or a dry heat oven. Required for every tool that has penetrated the skin or had blood on it. The tools are packed in a pouch with a date and a colour indicator."
+    ],
+    [
+      "cleaning log",
+      "A sheet or file where you record, after every client, when the foot bath was cleaned and disinfected, with what and by whom. In an inspection it shows the procedure is really carried out."
+    ]
+  ],
+  "purpose": "To care for healthy skin and nails in a client with diabetes without any injury, check the foot at every visit, and refer every finding the same day.",
+  "sources": [
+    "DermNet: diabetic foot ulcer, reduced sensation, ulcer inside hard skin, prompt treatment of cracks and athlete's foot",
+    "Case report: necrotising infection after a pedicure in a client with poorly controlled diabetes (PMC10510979)",
+    "DermNet and NHS: fungal nail infection, risk groups, and people with diabetes seeing a doctor",
+    "Regulation of Health Professions Law (Israel, 2008): podiatry as a regulated profession, and the Fifth Schedule (ingrown toenail, diabetic foot, corns)",
+    "Review of the legislation in Israel: no \"medical pedicure\" and no presenting oneself as a podiatrist (Israel)",
+    "Ministry of Health uniform specification for item 1.4a (Israel; manicure and pedicure): foot baths, single-use liners, disinfection and sterilisation",
+    "General professional knowledge of pedicure technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Dead skin and nail plate only"
+    ],
+    [
+      "Skin types",
+      "Diabetes under medical follow-up"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Fine, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Every 4–6 weeks"
+    ],
+    [
+      "Level",
+      "Experienced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Asking the client whether the water is hot",
+      "Check with a thermometer. She may not be able to feel it."
+    ],
+    [
+      "Smoothing thick hard skin at a pressure point",
+      "Do not touch it. There may be a wound underneath. That is for a podiatrist."
+    ],
+    [
+      "\"It is only a small wound, I will work around it\"",
+      "With a wound you do not treat, and you refer her the same day."
+    ],
+    [
+      "Skipping the check between the toes",
+      "Separate every two toes and check in good light."
+    ],
+    [
+      "Advertising a \"medical pedicure\"",
+      "This is cosmetic care. \"Podiatrist\" and \"chiropodist\" are protected titles in the UK, and \"medical\" promises care you do not give."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I am going to check your feet slowly, including between your toes. If I see anything, I will tell you and write down who to go to.\""
+    ],
+    [
+      "During",
+      "\"I do not cut any skin at all, and I checked the water with a thermometer.\""
+    ],
+    [
+      "After",
+      "\"Look at your feet every day, including between your toes. If there is a wound or redness, see your GP, your diabetes team or a podiatrist that same day, do not wait for me.\""
+    ]
+  ]
+}

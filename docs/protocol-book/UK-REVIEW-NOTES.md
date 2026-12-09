@@ -877,3 +877,55 @@ base (19.3) for every client. Builder gel usually does not soak off. Translated 
 - The Hebrew "building" (enhancements) translated as "enhancements" or "extensions" by context.
 - 19.16 chrome step: the Hebrew "top coat with no sticky layer" = "a no-wipe top coat (one with no sticky layer)".
 - Glossary entries identical in Hebrew to earlier files were copied verbatim from the earlier English file.
+
+## Batch 38 (19.24 to 20.8)
+
+Files (protocols-en/, all "lang": "en-GB", validate_en.py: 12 files, 0 problems):
+19-24-dust-vapour-control, 19-25-single-use-files-buffers, 19-26-acetone-monomer-storage-waste,
+19-27-nail-station-risk-survey, 20-01-classic-cosmetic-pedicure, 20-02-dry-pedicure, 20-03-efile-pedicure,
+20-04-callus-reduction-programme, 20-05-cracked-heels, 20-06-urea-heel-peel, 20-07-lactic-foot-peel,
+20-08-diabetic-client-pedicure.
+
+UK scope tags: all "ok" except 20.7 "licence" (low confidence). 20.6 "ok" (urea softening, not a peel).
+
+### UK adaptations
+- 20.7 (licence): `tip` opens with the verified "UK prerequisites:" paragraph word for word ("this procedure", "before you offer it"), then the original tip. The uk_scope note (proposed 18+) is in the "When she books" prep card: "In the UK, plan for clients aged 18 or over: by law in Scotland from 6 September 2027, proposed in England." The Hebrew says nothing about age, so this sentence is an addition. Reviewer: confirm a lactic foot soak counts as a superficial peel (tag confidence low).
+- Workplace terms, used only where the Hebrew has the same duty:
+  - 19.24 glossary "local extraction": added "UK health and safety guidance calls this local exhaust ventilation (LEV)". No LEV examination interval added: the Hebrew has none.
+  - 19.26: the list of products with an SDS for each is now "(the starting point for your COSHH risk assessment)". Leftover liquid: "not poured down the sink or any drain"; large amounts or old stock are "hazardous waste" and go "to a licensed waste carrier for hazardous waste" (the Hebrew says "follow the SDS"). Fire extinguisher "per the fire service's requirements for the business" became "as the fire safety rules for your premises require" (generic). Swallowed product: Israeli poison centre became NHS 111 (NHS 24 in Scotland), or 999 if life-threatening.
+  - 19.27: "risk survey" became "risk assessment". what.text adds "In the UK this is your workplace risk assessment, and the part that covers hazardous products is your COSHH risk assessment." Staff with symptoms see "her GP or an occupational health service". The thresholds for when a risk assessment must be written down (for example by number of employees) were not added. HSE is not cited anywhere: the sources are the Irish HSA and other EU bodies. The UK reviewer may want to add HSE nail-bar and COSHH guidance as UK sources.
+- 999: 19.24 (client short of breath, Israeli 101).
+- Referrals: GP, or NHS 111 (NHS 24 in Scotland) when urgent; athlete's foot: pharmacist or GP; foot problems: "her GP or an HCPC-registered podiatrist".
+- 20.8 diabetes: referrals go to "her GP, her diabetes team or an HCPC-registered podiatrist", the same day for any wound or infection sign. "Spreading redness, a fever or feeling very unwell: A&E or call 999" was added to `doctor` and to aftercare. Athlete's foot in diabetes: "her GP or her diabetes team, not just a pharmacist" (Hebrew: a doctor, not only a pharmacist). Protected titles: the glossary "podiatrist", the tip and the mistakes row say that podiatrist and chiropodist are protected titles in the UK and that the therapist never uses them. The Hebrew line that "medical" and "podiatric" are reserved for certificate holders became: "medical" promises care you do not give. This does not claim that "medical" is a protected word.
+- Israeli rules in body text became generic: "uniform specification (1.4a)" became "the hygiene specification this book follows (1.16)" (19.25, 19.26, 19.27, 20.1). The glossary "whirlpool foot spa" said "banned in businesses in Israel"; it now says "the hygiene specification this book follows (1.16) does not allow it". Podiatrist "certified by the Ministry of Health" became HCPC registration.
+- Israeli sources are kept and marked (Israel). That includes "Review of the legislation in Israel ... (Israel)" in 20.8.
+- "e-file" is used throughout, including "pedicure e-file" for the Hebrew "pedicure device". "Drill" does not appear.
+
+### New labels (checked with grep first; none existed when the batch started)
+callus is now "hard skin (callus)", plus podiatrist, ingrown toenail, corn, poor circulation, whirlpool foot spa,
+single-use foot bath liner, maceration, foot file, cleaning log, neuropathy (loss of sensation), urea, occlusion, heel fissure.
+Reused existing labels: onychomycosis (for the Hebrew "nail fungus" term), athlete's foot, viral wart, varicose veins, free edge, cuticle,
+nail fold, high-level disinfection, sterilisation, e-file bit, lactic acid, monomer, monomer vapour, local extraction, acetone,
+nitrile gloves, safety data sheet (SDS), EMA (ethyl methacrylate), MMA (methyl methacrylate), HEMA, allergy patch tests,
+Fitzpatrick scale, PIH.
+
+### Label clashes with parallel batches (20.9 to 20.17, written at the same time)
+- I switched to their "hard skin (callus)" and "neuropathy (loss of sensation)" (renamed from "callus" and "neuropathy").
+  20.8 what.why still links the bare [[neuropathy]], which passes the render rule.
+- I kept these differences, which a final pass should settle:
+  - "single-use foot bath liner" here, "disposable basin liner" there. This batch says "foot bath" throughout; the book uses "single-use".
+  - "onychomycosis" here (an existing label since 18.19), "nail fungus" there.
+  - Their "podiatrist" definition is similar (HCPC, protected titles).
+  - Their "cleaning log" says "basin"; this batch says "foot bath".
+
+### Hebrew points
+- HEBREW: 20.3 forbids the e-file only for "diabetes with neuropathy" or poor circulation, which implies it is fine for diabetes without neuropathy. But 20.8, the protocol for every client with diabetes, rules out the e-file in all columns ("E-file, acid, callus softener ... No"). 20.3 should say diabetes of any kind, following 20.8.
+- Not a contradiction, listed only so the reviewer knows the difference is deliberate: 20.1 sends athlete's foot to "a pharmacist or doctor", while 20.8 says "not only a pharmacist". 20.8 is the diabetes case.
+- 20.2 and 20.3 glossaries include "cleaning log" or "callus" entries that the body text never links. They were translated as they are (harmless).
+
+### For the UK reviewer
+- 20.6: the home urea "5–25%" is kept from the Hebrew; no UK limit was added.
+- 20.7: "concentration within the cosmetic limit" is kept generic, with no UK figure for lactic acid.
+- 20.8: the "A&E or 999" wording is an addition required by the brief. The Hebrew sends everything to a podiatrist or doctor the same day.
+- 19.26: should acetone-soaked pads in a closed bag go to "an outside bin" at the end of the day? This is kept as written. Whether UK commercial waste rules treat small amounts of solvent-soaked salon waste as hazardous waste is not settled here. Flag for the reviewer.
+- 19.24 and 19.27: a pregnant member of staff is told to talk to "her GP or an occupational health adviser" (Hebrew: an occupational physician). The UK duty for a new or expectant mother's risk assessment is not added, because the Hebrew does not cover it. The reviewer may want it.
