@@ -1,0 +1,285 @@
+{
+  "id": "12-02-sculpting-massage",
+  "chapter": 12,
+  "chapterTitle": "Facial massage techniques",
+  "number": "12.2",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Sculpting massage",
+  "subtitle": "A firm, lifting manual massage for the jawline, cheeks and neck, with no acids and no devices. It gives a defined, fresh look for a short time.",
+  "tags": [
+    "Depth: superficial muscles",
+    "20–30 minutes",
+    "Normal and thick skin",
+    "Course: 4–6 treatments"
+  ],
+  "what": {
+    "text": "Sculpting massage works on the facial muscles and not only on the skin. The hands knead and lift the tissue in firm upward movements, along the [[muscle fibres]], and release the chewing muscle in the jaw.",
+    "why": "<b>Why it works, and how far:</b> the massage relaxes tight muscles and brings blood flow, so the jaw looks defined and the face fresh. A small pilot study found a slight lift of the cheek tissue after daily massage. This is a small, temporary change, not a facelift, and that is how you explain it to the client."
+  },
+  "suits": [
+    "A client who wants a more defined jawline and a less puffy face",
+    "Someone who clenches her jaw or grinds her teeth and feels tension in the jaw",
+    "Normal, combination or thick skin that can take medium pressure",
+    "As an add-on to a facial for mature skin (13.12)"
+  ],
+  "contra": {
+    "items": [
+      "Skin infection, an open wound, an unexplained rash or an active cold sore (herpes): do not massage the area",
+      "A temperature, an acute illness or new swelling with no clear cause: postpone and refer her to be checked",
+      "An injection by a doctor in the area (Botox or filler) in the last few weeks: do not massage the area until the time the doctor gave the client",
+      "Surgery or an injury to the face in the last few months: do not massage the area. Massage after surgery belongs to the medical team",
+      "A mole or spot that has changed: do not work over it, and refer her to a doctor",
+      "Jaw pain, locking or painful clicking in the jaw joint: do not work on the jaw, and refer her to be checked"
+    ],
+    "why": "<b>Why:</b> massage adds pressure, warmth and blood flow. With an infection it spreads bacteria, after an injection it can move the product, and with unexplained swelling it hides a problem that needs checking. In sculpting massage the pressure is firmer, so the list is stricter.",
+    "adapt": [
+      "Inflamed acne or rosacea in a flare: skip the area, or a very light touch only, with no friction",
+      "Anticoagulants (blood thinners): light pressure only, because the skin bruises easily",
+      "Diabetes or reduced sensation: light pressure, and ask her how it feels throughout the massage, because she may not feel pressure that is too firm",
+      "Sensitive skin, rosacea or visible capillaries: no sculpting. Move to drainage (12.1) or a relaxing massage (12.3)",
+      "Pregnancy and breastfeeding: allowed, in the stricter column, with light pressure and semi-reclined"
+    ]
+  },
+  "adjust": {
+    "intro": "The massage itself is similar for everyone. What changes is how much you press, how much friction there is and for how long. Decide on the group by the [[Fitzpatrick scale]], the {{form:skin-assessment}} and what the client tells you. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Thin skin, darker skin (Fitzpatrick IV–VI) prone to marks, anticoagulants, diabetes, mature thin skin, pregnancy and breastfeeding. Sensitive skin, [[rosacea]] and visible capillaries are not suitable for this massage (move to 12.1 or 12.3).",
+      "m": "Normal to combination skin, Fitzpatrick II–III, with no particular sensitivity.",
+      "r": "Thick, firm skin that has already had this massage with no unusual reaction."
+    },
+    "rows": [
+      [
+        "Pressure",
+        "Light. On the chewing muscle medium is possible, except with anticoagulants",
+        "Medium",
+        "Medium to firm, by how it feels to her"
+      ],
+      [
+        "Kneading and pinching",
+        "None",
+        "Gentle, on the cheek and jaw",
+        "On the cheek and jaw"
+      ],
+      [
+        "Neck",
+        "Downward strokes only",
+        "Downward strokes only, with no pressure",
+        "Downward strokes only, with no pressure"
+      ],
+      [
+        "Slip",
+        "Plenty of oil, no friction",
+        "Oil or cream",
+        "Oil or cream"
+      ],
+      [
+        "Duration",
+        "15 minutes",
+        "20 minutes",
+        "20–30 minutes"
+      ],
+      [
+        "Interval",
+        "Once every two weeks",
+        "Once a week",
+        "Once a week"
+      ]
+    ],
+    "why": "<b>Why:</b> pressure and friction redden the skin. On darker skin this can leave a mark ([[PIH]]), and on thin skin or with anticoagulants it leaves bruises. In the stricter column you keep the shape of the massage and reduce the force."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask about injections in the face in the last few months, jaw pain and teeth grinding."
+      ],
+      [
+        "Before you start",
+        "Wash and warm your hands. Warm the oil between your palms, and do not pour it straight onto the face."
+      ]
+    ],
+    "why": "<b>Why ask about injections:</b> firm pressure on a recently injected area can move the product."
+  },
+  "equipment": [
+    "Cleanser and pads",
+    "Massage oil or cream with good slip",
+    "A towel and a hair band",
+    "Lukewarm towels for removal",
+    "Moisturiser and sunscreen"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. At a first treatment, complete the {{form:skin-assessment}}. Ask what she wants to see, and explain what a massage can give.",
+      "why": "<b>Why explain:</b> a client who expects a facelift will be disappointed. A client who expects a fresher, more defined look for a short time will come back.",
+      "check": "Expectations are clear and there are no contraindications.",
+      "stop": "A recent injection in the area, jaw pain or unexplained swelling."
+    },
+    {
+      "title": "Cleansing and warming",
+      "text": "Cleanse, apply oil and open with [[effleurage]] on the neck, jaw and cheeks, until the tissue is warm.",
+      "why": "<b>Why warm up:</b> a warm muscle releases faster and hurts less under the pressure that follows.",
+      "check": "The skin is warm and the hands glide."
+    },
+    {
+      "title": "Chewing muscle",
+      "text": "Find the chewing muscle (masseter) above the angle of the jaw: it hardens when the client closes her teeth. Slow circles with the pads of the fingers, and long presses on hard spots. The names and position are in the foundations chapter (1.5).",
+      "why": "<b>Why here:</b> the chewing muscle holds a lot of tension, especially in someone who clenches her jaw or grinds her teeth. Many clients feel a release the very first time.",
+      "check": "The muscle softens under the fingers.",
+      "stop": "Sharp pain or a painful click in the joint: leave the jaw."
+    },
+    {
+      "title": "The jawline",
+      "text": "From the chin to below the ear: the thumb above the jaw and the fingers below it, gliding with even pressure. At the end of each movement, a downward stroke on the side of the neck.",
+      "why": "<b>Why finish at the neck:</b> the massage also moves fluid, and this way it drains out and does not stay in the jaw.",
+      "check": "The movement is even, with no pulling of the skin."
+    },
+    {
+      "title": "Cheeks and cheekbone",
+      "text": "Along the smile muscle: from the corner of the mouth to the cheekbone, then under the cheekbone outwards to the temple. Gentle kneading of the cheek between the fingers in the standard column.",
+      "illustration": "face-passes.svg",
+      "why": "<b>Why along the muscle:</b> massage in the direction of the fibres releases the muscle instead of stretching it in every direction.",
+      "check": "The skin reddens slightly and evenly.",
+      "stop": "Patchy redness or small red dots: the pressure is too firm."
+    },
+    {
+      "title": "Forehead and brows",
+      "text": "Strokes from the brows upwards to the hairline, and light presses along the brow from the centre outwards. For focused work on forehead lines: 12.6.",
+      "why": "<b>Why at this stage:</b> after the jaw and cheeks you move up to the forehead with lighter pressure, and only then down to the neck and the close.",
+      "check": "The brows and forehead are relaxed."
+    },
+    {
+      "title": "Neck",
+      "text": "Downward strokes only, from the jaw to the collarbone. Do not press on the front of the neck or in the hollow beside the windpipe.",
+      "why": "<b>Why only strokes:</b> large blood vessels run through the neck (1.7). The neck muscle is thin, and a medical case report described a torn muscle after a firm massage with a hard tool.",
+      "check": "The client is comfortable, with no pressure on the throat.",
+      "stop": "Dizziness, a pulse you can feel under your fingers (a sign that you are on a blood vessel) or discomfort in the throat: leave the neck."
+    },
+    {
+      "title": "Closing",
+      "text": "Long effleurage over the whole face, remove excess oil with a lukewarm towel by pressing, then moisturiser and sunscreen.",
+      "why": "<b>Why press:</b> rubbing after a massage irritates skin that is already warm and red.",
+      "check": "The skin is pink and even, and the jaw is relaxed."
+    }
+  ],
+  "after": {
+    "items": [
+      "Drink water and rest a little if she feels tired or heavy",
+      "If there is oil left on the skin, leave it to absorb and do not rub it",
+      "Sunscreen in the morning as usual",
+      "Mild redness is a normal reaction, and usually goes the same day",
+      "No waxing or peeling on the face on the day of the treatment"
+    ],
+    "why": "<b>Why:</b> after a firm massage the skin is warm and a little sensitive. More irritation on the same day makes the redness last longer."
+  },
+  "doctor": "Refer her to a doctor if there is: jaw pain that does not go, jaw locking or painful clicking, a bruise that spreads or has not gone within a week, new swelling or a new lump in the neck.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "A course of 4–6 treatments, once a week, then once a month to maintain. The change is temporary, so it depends on keeping it up."
+      ],
+      [
+        "Records you must keep",
+        "The pressure, any areas you skipped and the skin's reaction. A front and side photo in the same lighting, only with written consent."
+      ]
+    ],
+    "why": "<b>Why record it:</b> photos from the same angle show the client the small change, and protect you if there is a complaint about a bruise."
+  },
+  "tip": "Teach the client one movement for home: releasing the chewing muscle with circles, a minute on each side, with cream. It helps her between treatments and connects her to the result. No hard tools at home.",
+  "glossary": [
+    [
+      "muscle fibres",
+      "The fine threads a muscle is made of. Their direction decides which way the muscle pulls and in which direction you massage."
+    ],
+    [
+      "effleurage",
+      "A long, continuous stroke with the palm or the fingers, with even pressure. It opens and closes almost every massage."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and tends to get marks after irritation."
+    ],
+    [
+      "rosacea",
+      "A chronic skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and friction."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation or friction. Common on darker skin, and it can last for months."
+    ]
+  ],
+  "purpose": "To relax the jaw and facial muscles and give a defined, fresh look, with manual massage only.",
+  "sources": [
+    "A small pilot CT study of facial self-massage (PMC9907650) and a case report of a neck muscle injury from massage with a hard wooden tool (PMC10901591)",
+    "A research review of facial massage techniques: lymphatic drainage, lifting massage, and the difference between them (background research, no wording copied)",
+    "Massage structure in the protocols of professional skincare brands: duration, order and fitting it into waiting time (background research, no wording copied)",
+    "The foundations chapter of this book: the muscles of facial expression (1.5), drainage pathways (1.6), blood vessels and danger zones (1.7)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "20–30 minutes"
+    ],
+    [
+      "Depth",
+      "Superficial muscles"
+    ],
+    [
+      "Skin types",
+      "Normal and thick, not sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "A course of 4–6, then once a month"
+    ],
+    [
+      "Level",
+      "Experienced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Promising a lift",
+      "Say \"a fresher, more defined look for a short time\". No research shows a lasting lift."
+    ],
+    [
+      "Pressing hard on the neck",
+      "On the neck, downward strokes only."
+    ],
+    [
+      "Working without enough oil",
+      "Good slip prevents pulling the skin and redness."
+    ],
+    [
+      "Doing sculpting on skin with rosacea",
+      "Move to light drainage (12.1)."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This massage is firmer than usual. On a scale of 0 to 10, if the pressure goes above 6, tell me and I will lighten it.\""
+    ],
+    [
+      "During",
+      "\"This is the chewing muscle. Many women clench it without noticing.\""
+    ],
+    [
+      "After",
+      "\"How does your jaw feel? To keep this feeling we do a course, and also the movement I taught you for home.\""
+    ]
+  ]
+}

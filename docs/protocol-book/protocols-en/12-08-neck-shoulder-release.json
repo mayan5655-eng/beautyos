@@ -1,0 +1,245 @@
+{
+  "id": "12-08-neck-shoulder-release",
+  "chapter": 12,
+  "chapterTitle": "Facial massage techniques",
+  "number": "12.8",
+  "facePlate": false,
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Neck and shoulder release",
+  "subtitle": "Five to ten minutes of massage for the back of the neck, the shoulders and the upper chest, within a facial. It releases the tension that keeps the face tight.",
+  "tags": [
+    "Depth: neck and shoulder muscles",
+    "5–10 minutes",
+    "All skin types",
+    "Within a treatment"
+  ],
+  "what": {
+    "text": "The massage works on the broad muscle between the neck and the shoulder (in the profession: [[trapezius]]), the base of the skull and the upper chest. The client lies on her back, and your hands work under her shoulders and neck.",
+    "why": "<b>Why it works:</b> tension in the shoulders and neck also pulls on the jaw and face. When the shoulders release, breathing slows and the face relaxes. This is a relaxation massage, not a treatment for pain."
+  },
+  "suits": [
+    "A client who works at a computer or holds tension in her shoulders",
+    "Any facial, at the start or during the mask",
+    "All skin types",
+    "Pregnancy and breastfeeding, in the stricter column, sitting or on her side"
+  ],
+  "contra": {
+    "items": [
+      "An injury, surgery or a slipped disc in the neck: do not massage the neck",
+      "Pain that spreads into the arm, numbness or weakness in the hand: do not massage, and refer her to be checked",
+      "A temperature, an acute illness, or a lump or swelling in the neck with no clear cause: refer her to be checked",
+      "Infection, a wound or a rash in the area: do not massage there"
+    ],
+    "why": "<b>Why:</b> blood vessels, nerves and vertebrae run through the neck. Pain that spreads or numbness can be a sign of pressure on a nerve, and massage may make it worse.",
+    "adapt": [
+      "Anticoagulants: light pressure only",
+      "Diabetes or reduced sensation: light pressure, and ask her how it feels",
+      "Osteoporosis or older age: light pressure, without turning or stretching the neck",
+      "Pregnancy and breastfeeding: allowed, in the stricter column. When breastfeeding the breasts are tender, so work only above the collarbone"
+    ]
+  },
+  "adjust": {
+    "intro": "The massage is similar for everyone. You change the pressure and the position. Decide on the group by age, health and what the client tells you, and by the [[Fitzpatrick scale]] for friction on the chest. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Older age, osteoporosis, anticoagulants, diabetes, thin or darker skin (Fitzpatrick IV–VI), pregnancy and breastfeeding.",
+      "m": "A healthy client with no neck problems.",
+      "r": "A client with firm muscles who has already had this massage with no unusual reaction."
+    },
+    "rows": [
+      [
+        "Pressure",
+        "Light",
+        "Medium",
+        "Medium to firm, by how it feels to her"
+      ],
+      [
+        "Position",
+        "On her back. In later pregnancy: semi-reclined or on her side",
+        "On her back",
+        "On her back"
+      ],
+      [
+        "Neck stretch",
+        "None",
+        "A gentle tilt of the head to the side, if it is comfortable for her",
+        "A gentle tilt of the head to the side, if it is comfortable for her"
+      ],
+      [
+        "Duration",
+        "5 minutes",
+        "5–10 minutes",
+        "10 minutes"
+      ],
+      [
+        "Oil",
+        "A little, with no friction on the chest",
+        "A little",
+        "As needed"
+      ]
+    ],
+    "why": "<b>Why no stretch in the stricter column:</b> in older age and with osteoporosis the vertebrae and ligaments are more vulnerable, and moving the head is not worth the risk."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before you start",
+        "Ask about neck pain, injuries, surgery and numbness in the hands."
+      ],
+      [
+        "Position",
+        "A small cushion under the knees. In later pregnancy, semi-reclined or lying on her side."
+      ]
+    ],
+    "why": "<b>Why a cushion under the knees:</b> it releases the lower back, and the client relaxes faster."
+  },
+  "equipment": [
+    "Massage oil or cream",
+    "A warm towel for the shoulders",
+    "A cushion for the knees"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. At a first treatment, complete the {{form:skin-assessment}}. Ask about the neck: pain, injury, numbness.",
+      "why": "<b>Why ask about numbness:</b> numbness in the hand can be a sign of pressure on a nerve in the neck. This is not a place for massage.",
+      "check": "No pain that spreads and no injury.",
+      "stop": "Numbness, weakness in the hand, or pain that spreads into the arm."
+    },
+    {
+      "title": "Upper chest and shoulders",
+      "text": "Oil on the upper chest and shoulders, strokes from the hollow between the collarbones outwards to the shoulders, above the collarbone only.",
+      "why": "<b>Why above the collarbone:</b> this is the area that opens when the shoulders release, and it is away from the breasts.",
+      "check": "The shoulders start to drop."
+    },
+    {
+      "title": "The trapezius",
+      "text": "Your hands slide under the shoulders, and knead the muscle between the neck and the shoulder between thumb and fingers.",
+      "why": "<b>Why here:</b> this is the muscle that tightens when sitting at a computer and under stress.",
+      "check": "The muscle softens.",
+      "stop": "Sharp pain or numbness: stop."
+    },
+    {
+      "title": "Back of the neck",
+      "text": "Your fingers glide from the base of the neck to the base of the skull, on both sides of the spine. Do not press on the vertebrae themselves or on the front of the neck. In the standard column you can tilt the head slowly to one side, only until she feels a light stretch, and bring it back to the middle. No turning and no pulling.",
+      "why": "<b>Why not the front:</b> large blood vessels run through the side and front of the neck (1.7).",
+      "check": "The movement is smooth and the head is relaxed.",
+      "stop": "Dizziness, numbness or pain: bring the head back to the middle and lift your hands."
+    },
+    {
+      "title": "Base of the skull",
+      "text": "Your fingers in the hollow under the skull, and the head rests on them with its own weight. Slow breaths.",
+      "why": "<b>Why the weight of the head:</b> the pressure is natural and pleasant, and you do not need to press.",
+      "check": "The client lets her head go completely."
+    },
+    {
+      "title": "Finish",
+      "text": "Long strokes from the neck out to the shoulders, and a warm towel over the shoulders for the rest of the treatment.",
+      "why": "<b>Why a towel:</b> warm shoulders stay relaxed.",
+      "check": "The shoulders are relaxed and she is calm."
+    }
+  ],
+  "after": {
+    "items": [
+      "Drink water",
+      "Get up slowly, by sitting up first",
+      "Pay attention to her posture at the computer: the screen at eye level"
+    ],
+    "why": "<b>Why:</b> after a neck release some clients feel slightly dizzy when they get up quickly. The tension comes back if her posture during the day does not change."
+  },
+  "doctor": "Refer her to a doctor if there is: neck pain that spreads into the arm, numbness or weakness in the hand, or a lump in the neck. Emergency, call 999 at once: a sudden, severe headache with a stiff neck or with a temperature.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Within every facial, or while waiting for the mask. Not during an acid peel: then you stay by the face, with the clock."
+      ],
+      [
+        "Records you must keep",
+        "Position, pressure and what the client told you about her neck."
+      ]
+    ],
+    "why": "<b>Why record it:</b> pain that comes back or gets worse from treatment to treatment is a reason to get it checked, and records show it."
+  },
+  "tip": "Start the facial with two minutes on the shoulders. A client whose shoulders have dropped starts the treatment relaxed, and her face is less tense through everything that follows.",
+  "glossary": [
+    [
+      "trapezius",
+      "The broad muscle between the neck, the shoulder and the upper back. It tightens with long periods of sitting and under stress."
+    ],
+    [
+      "osteoporosis",
+      "Thinning of the bones. The bones become more fragile, so you do not stretch or turn the neck."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and tends to get marks after irritation."
+    ]
+  ],
+  "purpose": "To release the shoulders and neck within a facial, so that the client and her face relax.",
+  "sources": [
+    "Including neck and shoulder massage in facials in the protocols of professional skincare brands (background research, no wording copied)",
+    "The foundations chapter of this book: blood vessels and danger zones (1.7)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "5–10 minutes"
+    ],
+    [
+      "Depth",
+      "Neck and shoulder muscles"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "At every treatment"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Pressing on the side of the neck",
+      "Only the back of the neck and the base of the skull."
+    ],
+    [
+      "Turning or pulling the head",
+      "No manipulation. Only a gentle tilt in the standard column."
+    ],
+    [
+      "Massaging pain that spreads into the hand",
+      "Refer her to be checked."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"We will start with your shoulders. Do you have any neck pain, an injury, or numbness in your hands?\""
+    ],
+    [
+      "During",
+      "\"Let your head be heavy in my hands.\""
+    ],
+    [
+      "After",
+      "\"Get up slowly. If you sit at a computer a lot, put the screen at eye level.\""
+    ]
+  ]
+}

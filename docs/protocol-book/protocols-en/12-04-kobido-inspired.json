@@ -1,0 +1,277 @@
+{
+  "id": "12-04-kobido-inspired",
+  "chapter": 12,
+  "chapterTitle": "Facial massage techniques",
+  "number": "12.4",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Rhythmic massage inspired by Kobido",
+  "subtitle": "A fast, rhythmic sequence of hand movements: tapping, alternating strokes and lifting movements. Inspired by the Japanese massage tradition, with no medical promises.",
+  "tags": [
+    "Depth: skin and superficial muscles",
+    "30–40 minutes",
+    "Normal and thick skin",
+    "Course: 4–6 treatments"
+  ],
+  "what": {
+    "text": "[[Kobido]] is the name of a Japanese facial massage tradition. What is described here is a massage inspired by it: a fast, rhythmic sequence of light tapping, alternating strokes with both hands and lifting movements, which go over the whole face in a fixed order.",
+    "why": "<b>What is known and what is not:</b> we found no clinical source on the technique itself. What is known about facial massage in general: it brings blood flow and relaxes muscles, and the skin looks fresh. So do not promise a \"lift\" or \"youth\". Present it as a relaxing, invigorating massage inspired by a tradition."
+  },
+  "suits": [
+    "A client who likes an energetic massage and not only strokes",
+    "Normal, combination or thick skin",
+    "Tired skin that needs refreshing",
+    "Pregnancy and breastfeeding: in the stricter column, at a medium pace and with no tapping at all"
+  ],
+  "contra": {
+    "items": [
+      "Skin infection, an open wound, an unexplained rash or an active cold sore (herpes): do not massage the area",
+      "A temperature, an acute illness or new swelling with no clear cause: postpone and refer her to be checked",
+      "An injection by a doctor in the area (Botox or filler) in the last few weeks: do not massage the area until the time the doctor gave the client",
+      "Surgery or an injury to the face in the last few months: do not massage the area. Massage after surgery belongs to the medical team",
+      "A mole or spot that has changed: do not work over it, and refer her to a doctor",
+      "Visible dilated capillaries or rosacea: do not do this massage"
+    ],
+    "why": "<b>Why:</b> massage adds pressure, warmth and blood flow. With an infection it spreads bacteria, after an injection it can move the product, and with unexplained swelling it hides a problem that needs checking. Tapping and a fast pace dilate capillaries and redden sensitive skin.",
+    "adapt": [
+      "Anticoagulants (blood thinners): light pressure only, because the skin bruises easily",
+      "Diabetes or reduced sensation: light pressure, and ask her how it feels throughout the massage, because she may not feel pressure that is too firm",
+      "Pregnancy and breastfeeding: allowed, in the stricter column. Semi-reclined or lying on her side, and go around any area that is not comfortable for her"
+    ]
+  },
+  "adjust": {
+    "intro": "The massage itself is similar for everyone. What changes is how much you press, how much friction there is and for how long. Decide on the group by the [[Fitzpatrick scale]], the {{form:skin-assessment}} and what the client tells you. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI) prone to marks, thin or mature skin, anticoagulants, diabetes, pregnancy and breastfeeding. Sensitive skin and rosacea are not suitable for this massage.",
+      "m": "Normal to combination skin, Fitzpatrick II–III, with no particular sensitivity.",
+      "r": "Thick, firm skin that has already had this massage with no unusual reaction."
+    },
+    "rows": [
+      [
+        "Pace",
+        "Medium, with no tapping",
+        "Fast",
+        "Fast"
+      ],
+      [
+        "Tapping",
+        "None",
+        "Light, with the pads of the fingers",
+        "Light to medium"
+      ],
+      [
+        "Pressure in lifting movements",
+        "Light",
+        "Medium",
+        "Medium"
+      ],
+      [
+        "Slip",
+        "Plenty of oil, no friction",
+        "Oil",
+        "Oil"
+      ],
+      [
+        "Duration",
+        "20 minutes",
+        "30 minutes",
+        "30–40 minutes"
+      ],
+      [
+        "Interval",
+        "Once every two weeks",
+        "Once a week",
+        "Once a week"
+      ]
+    ],
+    "why": "<b>Why:</b> a fast pace and tapping warm the skin and redden it. On darker skin repeated friction can leave a mark ([[PIH]]), and on thin skin bruises."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Explain that this is a rhythmic, invigorating massage, not a sleepy one. Some clients prefer 12.3."
+      ],
+      [
+        "Before you start",
+        "Warm hands, short nails, rings and bracelets off."
+      ]
+    ],
+    "why": "<b>Why short nails:</b> at a fast pace it is easy to scratch, and a small scratch on the face is an opening for infection and a mark."
+  },
+  "equipment": [
+    "Cleanser and pads",
+    "Massage oil with good slip",
+    "A towel and a hair band",
+    "Lukewarm towels for removal",
+    "Moisturiser and sunscreen"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. At a first treatment, complete the {{form:skin-assessment}}. Check for capillaries and rosacea under a magnifying lamp (a lamp with a magnifying glass).",
+      "why": "<b>Why check for capillaries:</b> this is the most common contraindication to this massage, and it cannot always be seen without magnification.",
+      "check": "There are no visible capillaries and no rosacea.",
+      "stop": "Rosacea, capillaries or skin that reddens quickly: move to 12.3."
+    },
+    {
+      "title": "Warming up",
+      "text": "Cleanse, apply oil, and slow strokes on the face and neck so that she gets used to the touch.",
+      "why": "<b>Why start slowly:</b> a sharp switch to a fast pace startles her and tightens the muscles.",
+      "check": "The client is used to the touch and the skin is warm."
+    },
+    {
+      "title": "Neck and jaw",
+      "text": "Alternating strokes with both hands from the chin to below the ear. On the neck only a slow downward stroke, with no tapping and no pressure, even within the fast pace (1.7).",
+      "why": "<b>Why finish at the neck:</b> as in every massage, the fluid needs a way out.",
+      "check": "The pace is even in both hands.",
+      "stop": "Dizziness or discomfort in the throat: leave the neck."
+    },
+    {
+      "title": "Cheeks",
+      "text": "Lifting movements from the corner of the mouth to the cheekbone, hands alternating at a fast pace. In the standard column, light tapping with the pads of the fingers on the cheeks.",
+      "illustration": "face-passes.svg",
+      "why": "<b>Why alternating hands:</b> this way the pace stays continuous without firm pressure, and the skin is not pulled in one direction.",
+      "check": "The skin reddens slightly and evenly.",
+      "stop": "Patchy redness, capillaries appearing, or she flinches: slow down or move to strokes."
+    },
+    {
+      "title": "Around the mouth and nose",
+      "text": "Small, fast circles around the lips and along the side of the nose, without pulling the skin.",
+      "why": "<b>Why without pulling:</b> the skin around the mouth is thin, and fast, repeated pulling irritates it.",
+      "check": "The skin is not pulled and does not go red in patches."
+    },
+    {
+      "title": "Eyes and forehead",
+      "text": "Around the eyes only a slow stroke with the ring finger, even within the fast pace. On the forehead, alternating movements from the brows upwards.",
+      "why": "<b>Why slow down near the eyes:</b> the skin there is the thinnest on the face, and tapping can hurt or injure the eye.",
+      "check": "The eyelids do not move.",
+      "stop": "Tears or discomfort in the eye: leave the area."
+    },
+    {
+      "title": "Slowing down and finishing",
+      "text": "Slow down gradually to long strokes, remove excess oil by pressing, then moisturiser and sunscreen.",
+      "why": "<b>Why slow down:</b> after a fast pace the body needs a few minutes to return to calm.",
+      "check": "The skin is pink and even, and the client is relaxed."
+    }
+  ],
+  "after": {
+    "items": [
+      "Drink water and rest a little if she feels tired or heavy",
+      "If there is oil left on the skin, leave it to absorb and do not rub it",
+      "Sunscreen in the morning as usual",
+      "Mild redness is a normal reaction, and usually goes the same day",
+      "No sauna and no peeling on the face on the day of the treatment"
+    ],
+    "why": "<b>Why:</b> the skin is warm and slightly irritated after a fast massage. More heat or a peel makes the redness last longer."
+  },
+  "doctor": "Refer her to a doctor if there are: small red dots or bruises that have not gone within a week, redness that lasts more than a day, or jaw or neck pain that does not go.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "A course of 4–6 treatments once a week, then once a month."
+      ],
+      [
+        "Records you must keep",
+        "The pace, tapping or not, the skin's reaction and any capillaries you saw. A photo in the same lighting, only with written consent."
+      ]
+    ],
+    "why": "<b>Why record it:</b> if capillaries or lasting redness start to appear, move to a gentler massage."
+  },
+  "tip": "You learn the pace outside the salon: practise the sequence on a training head or a colleague until it is automatic. During the treatment your attention needs to be on the skin, not on your memory.",
+  "glossary": [
+    [
+      "Kobido",
+      "The name of a Japanese facial massage tradition. The book describes a massage inspired by it, with no medical claims."
+    ],
+    [
+      "effleurage",
+      "A long, continuous stroke with the palm or the fingers, with even pressure. It opens and closes almost every massage."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and tends to get marks after irritation."
+    ],
+    [
+      "rosacea",
+      "A chronic skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and friction."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation or friction. Common on darker skin, and it can last for months."
+    ]
+  ],
+  "purpose": "To refresh the face and relax the muscles with a rhythmic manual massage, with no medical promises.",
+  "sources": [
+    "A research review of facial massage techniques: there is no open clinical source on Kobido, so it is described only as \"inspired by a tradition\"",
+    "A small pilot CT study of facial self-massage (PMC9907650) and a case report of a neck muscle injury from massage with a hard wooden tool (PMC10901591)",
+    "Massage structure in the protocols of professional skincare brands: duration, order and fitting it into waiting time (background research, no wording copied)",
+    "The foundations chapter of this book: the muscles of facial expression (1.5), drainage pathways (1.6), blood vessels and danger zones (1.7)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "30–40 minutes"
+    ],
+    [
+      "Depth",
+      "Skin and superficial muscles"
+    ],
+    [
+      "Skin types",
+      "Normal and thick, not sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "A course of 4–6"
+    ],
+    [
+      "Level",
+      "Experienced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Calling it a \"natural facelift\"",
+      "A relaxing, invigorating massage inspired by a tradition. No promises."
+    ],
+    [
+      "Tapping near the eyes",
+      "Near the eyes, only a slow stroke."
+    ],
+    [
+      "Doing it on skin with capillaries",
+      "Move to a relaxing massage (12.3) or drainage (12.1)."
+    ],
+    [
+      "Finishing at a fast pace",
+      "Slow down gradually before the end."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This is a fast, rhythmic massage, a little different from what you know. If the pace is not comfortable for you, I will slow down.\""
+    ],
+    [
+      "During",
+      "\"Now I am slowing down near your eyes, it is a delicate area.\""
+    ],
+    [
+      "After",
+      "\"Your face is a little pink, that usually goes the same day. No sauna today.\""
+    ]
+  ]
+}

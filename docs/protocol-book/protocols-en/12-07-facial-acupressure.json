@@ -1,0 +1,258 @@
+{
+  "id": "12-07-facial-acupressure",
+  "chapter": 12,
+  "chapterTitle": "Facial massage techniques",
+  "number": "12.7",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Facial pressure points (acupressure)",
+  "subtitle": "A block of about ten minutes of slow presses on fixed points on the face and head. For calm and releasing tension. It fits into any facial or stands on its own.",
+  "tags": [
+    "Depth: pressure on points",
+    "10 minutes",
+    "All skin types",
+    "At every treatment"
+  ],
+  "what": {
+    "text": "[[Acupressure]] is a slow, steady press with a finger on a point, without moving the skin. Here you work on points identified by anatomy: between the brows, along the brow bone, on the temples, under the cheekbone, on the chewing muscle and at the base of the skull.",
+    "why": "<b>What it gives:</b> slow pressure and slow breathing are calming, and tight muscles release. Do not attribute to the points any effect on organs or illnesses. This is a relaxation block, and that is how you present it."
+  },
+  "suits": [
+    "A tense client, with a clenched jaw or a frowning forehead",
+    "Any facial, before the mask or after removing it. During the mask, only the base of the skull",
+    "Sensitive skin, because there is no friction",
+    "Pregnancy and breastfeeding, in the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "Skin infection, an open wound, an unexplained rash or an active cold sore (herpes): do not massage the area",
+      "A temperature, an acute illness or new swelling with no clear cause: postpone and refer her to be checked",
+      "An injection by a doctor in the area (Botox or filler) in the last few weeks: do not massage the area until the time the doctor gave the client",
+      "Surgery or an injury to the face in the last few months: do not massage the area. Massage after surgery belongs to the medical team",
+      "A mole or spot that has changed: do not work over it, and refer her to a doctor"
+    ],
+    "why": "<b>Why:</b> massage adds pressure, warmth and blood flow. With an infection it spreads bacteria, after an injection it can move the product, and with unexplained swelling it hides a problem that needs checking.",
+    "adapt": [
+      "Inflamed acne or rosacea in a flare: skip the area, or a very light touch only, with no friction",
+      "Anticoagulants (blood thinners): light pressure only, because the skin bruises easily",
+      "Diabetes or reduced sensation: light pressure, and ask her how it feels throughout the massage, because she may not feel pressure that is too firm",
+      "Pregnancy and breastfeeding: allowed, in the stricter column. Light, short presses, semi-reclined, and skip any point that is not comfortable for her"
+    ]
+  },
+  "adjust": {
+    "intro": "The massage itself is similar for everyone. What changes is how much you press, how much friction there is and for how long. Decide on the group by the [[Fitzpatrick scale]], the {{form:skin-assessment}} and what the client tells you. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Thin or sensitive skin or [[rosacea]], darker skin (Fitzpatrick IV–VI) prone to marks, anticoagulants, diabetes, mature thin skin, pregnancy and breastfeeding.",
+      "m": "Normal to combination skin, Fitzpatrick II–III, with no particular sensitivity.",
+      "r": "Thick, firm skin that has already had this massage with no unusual reaction."
+    },
+    "rows": [
+      [
+        "Pressure",
+        "Light, just the presence of the finger",
+        "Light to medium",
+        "Medium, by what feels pleasant to her"
+      ],
+      [
+        "Length of each press",
+        "One breath",
+        "1–2 breaths",
+        "2–3 breaths"
+      ],
+      [
+        "Chewing muscle",
+        "A light press",
+        "A slow press",
+        "A slow press and circles"
+      ],
+      [
+        "Base of the skull",
+        "Stroking",
+        "A light press",
+        "A light press"
+      ],
+      [
+        "Length of the block",
+        "5–7 minutes",
+        "10 minutes",
+        "10 minutes"
+      ]
+    ],
+    "why": "<b>Why:</b> a long press on thin skin, or in someone who takes blood thinners, can leave a mark. In pregnancy the body is more sensitive to pressure, so you shorten the presses and ask."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before you start",
+        "Explain that this is pressure without movement, and ask her to breathe slowly. Ask about headaches and jaw pain."
+      ],
+      [
+        "Your hands",
+        "Short nails, warm hands. No oil is needed, but you can work over cream."
+      ]
+    ],
+    "why": "<b>Why short nails:</b> in a vertical press the nail touches first and leaves a mark."
+  },
+  "equipment": [
+    "A towel and a hair band",
+    "Moisturiser if you are working within a treatment"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. At a first treatment, complete the {{form:skin-assessment}}.",
+      "why": "<b>Why:</b> a recent injection in the forehead or jaw is a reason to skip the points there.",
+      "check": "There are no contraindications."
+    },
+    {
+      "title": "Breathing",
+      "text": "Your palms on her shoulders, and the client takes three slow breaths. Every press after this starts on an out-breath.",
+      "why": "<b>Why on the out-breath:</b> on the out-breath the muscles release, and the press feels pleasant and not intrusive.",
+      "check": "The client's breathing slows."
+    },
+    {
+      "title": "Forehead and brows",
+      "text": "A press between the brows, then three points along the brow bone from the centre outwards. The finger does not move during the press.",
+      "why": "<b>Why along the bone:</b> a press on bone is steady and pleasant. A press on the eyelid is not.",
+      "check": "The pressure is pleasant.",
+      "stop": "Pain or pressure in the eye: move the finger above the bone."
+    },
+    {
+      "title": "Temples",
+      "text": "The pads of the fingers on the temples, a soft press and very slow circles.",
+      "why": "<b>Why soft:</b> at the temple the skin is thin, and underneath is a muscle that tightens when chewing and under stress.",
+      "check": "The client is breathing slowly."
+    },
+    {
+      "title": "Cheekbone and jaw",
+      "text": "Points under the cheekbone, from the side of the nose outwards. Then a slow press on the chewing muscle above the angle of the jaw.",
+      "why": "<b>Why the jaw:</b> the chewing muscle holds a lot of tension, especially in someone who grinds her teeth.",
+      "check": "The muscle softens.",
+      "stop": "Pain in the jaw joint: leave it."
+    },
+    {
+      "title": "Base of the skull",
+      "text": "Your fingers under the head, in the hollow between the skull and the neck. The head rests on your fingers with its own weight.",
+      "why": "<b>Why the weight of the head:</b> this way the pressure is natural and even, without you pressing. Do not press on the side or front of the neck (1.7).",
+      "check": "The neck relaxes.",
+      "stop": "Dizziness or numbness: lift your fingers."
+    },
+    {
+      "title": "Finish",
+      "text": "Long strokes from the forehead to the temples and from the jaw to the neck, and hands on the shoulders for a last breath.",
+      "why": "<b>Why close with a stroke:</b> after pressure on single points, a long stroke connects everything and tells the client that the block is over.",
+      "check": "The client is relaxed and opens her eyes slowly."
+    }
+  ],
+  "after": {
+    "items": [
+      "Drink water and rest a little if she feels tired or heavy",
+      "Get up from the couch slowly",
+      "Practice at home: a slow press on the chewing muscle while breathing out, when she feels she is clenching her jaw"
+    ],
+    "why": "<b>Why practise:</b> pressing on the jaw is something the client can do on her own, and it keeps the feeling going between treatments."
+  },
+  "doctor": "Refer her to a doctor if there are: headaches that keep coming back, jaw pain with locking or painful clicking, or dizziness that comes back with pressure at the base of the skull. Emergency, call 999 at once: sudden numbness or weakness in the face, or a sudden, very severe headache.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Within every facial, before the mask or after removing it."
+      ],
+      [
+        "Records you must keep",
+        "Points she likes, points you skipped and why."
+      ]
+    ],
+    "why": "<b>Why record it:</b> next time you will start with the points she likes and skip what is not comfortable for her, without asking again."
+  },
+  "tip": "You do not need to remember the names of traditional points. It is enough to know the bones and muscles (1.5), and to feel where the muscle is hard under your finger. That is where you stop and breathe.",
+  "glossary": [
+    [
+      "Acupressure",
+      "A slow, steady press with a finger on a point, without moving the skin. In this book: for relaxation and releasing muscles only."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and tends to get marks after irritation."
+    ],
+    [
+      "rosacea",
+      "A chronic skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and friction."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation or friction. Common on darker skin, and it can last for months."
+    ]
+  ],
+  "purpose": "To calm and release tension in the face and jaw with a short block of presses that fits into any treatment.",
+  "sources": [
+    "The structure of a pressure block in facial massage in the protocols of professional skincare brands: opening with breathing, forehead, temples, cheeks and jaw (background research, no wording copied)",
+    "The foundations chapter of this book: the muscles of facial expression (1.5), drainage pathways (1.6), blood vessels and danger zones (1.7)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "10 minutes"
+    ],
+    [
+      "Depth",
+      "Pressure on points"
+    ],
+    [
+      "Skin types",
+      "All, including sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "At every treatment"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Attributing effects on organs to the points",
+      "Present it as relaxation and muscle release."
+    ],
+    [
+      "Pressing on the eyelid",
+      "Press on the bone above the eye."
+    ],
+    [
+      "Pressing on the side of the neck",
+      "Only at the base of the skull, with the weight of the head."
+    ],
+    [
+      "Moving the finger during the press",
+      "A steady press, then move on to the next point."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I will press on a few points without moving the skin. Breathe out when I press.\""
+    ],
+    [
+      "During",
+      "\"It is fine to feel a little tenderness in your jaw. If it hurts, tell me.\""
+    ],
+    [
+      "After",
+      "\"When you notice you are clenching your jaw, press here and breathe out slowly.\""
+    ]
+  ]
+}

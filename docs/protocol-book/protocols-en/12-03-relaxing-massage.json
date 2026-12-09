@@ -1,0 +1,256 @@
+{
+  "id": "12-03-relaxing-massage",
+  "chapter": 12,
+  "chapterTitle": "Facial massage techniques",
+  "number": "12.3",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Relaxing massage",
+  "subtitle": "Slow, long, warm strokes and a few light presses. The aim is calm: the client falls asleep, and the skin looks soft and fresh.",
+  "tags": [
+    "Depth: skin and superficial muscles",
+    "15–20 minutes",
+    "All skin types",
+    "At every treatment"
+  ],
+  "what": {
+    "text": "A massage built mainly from [[effleurage]]: long, slow strokes that do not leave the skin. You add a few light presses on the forehead, temples and jaw. This is the massage that suits almost every facial.",
+    "why": "<b>Why it works:</b> slow, steady, predictable touch is calming. The muscles release, blood flow rises a little, and the skin looks fresh. There is no treatment promise here, only calm and comfort."
+  },
+  "suits": [
+    "A tense or tired client",
+    "Any classic facial, after extractions and before the mask",
+    "Sensitive skin, with light pressure and no friction",
+    "Pregnancy and breastfeeding, in the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "Skin infection, an open wound, an unexplained rash or an active cold sore (herpes): do not massage the area",
+      "A temperature, an acute illness or new swelling with no clear cause: postpone and refer her to be checked",
+      "An injection by a doctor in the area (Botox or filler) in the last few weeks: do not massage the area until the time the doctor gave the client",
+      "Surgery or an injury to the face in the last few months: do not massage the area. Massage after surgery belongs to the medical team",
+      "A mole or spot that has changed: do not work over it, and refer her to a doctor"
+    ],
+    "why": "<b>Why:</b> massage adds pressure, warmth and blood flow. With an infection it spreads bacteria, after an injection it can move the product, and with unexplained swelling it hides a problem that needs checking.",
+    "adapt": [
+      "Inflamed acne or rosacea in a flare: skip the area, or a very light touch only, with no friction",
+      "Anticoagulants (blood thinners): light pressure only, because the skin bruises easily",
+      "Diabetes or reduced sensation: light pressure, and ask her how it feels throughout the massage, because she may not feel pressure that is too firm",
+      "Pregnancy and breastfeeding: allowed, in the stricter column. Semi-reclined or lying on her side, and go around any area that is not comfortable for her",
+      "After a lot of extractions: shorten the massage or skip the extraction area"
+    ]
+  },
+  "adjust": {
+    "intro": "The massage itself is similar for everyone. What changes is how much you press, how much friction there is and for how long. Decide on the group by the [[Fitzpatrick scale]], the {{form:skin-assessment}} and what the client tells you. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Thin or sensitive skin or [[rosacea]], darker skin (Fitzpatrick IV–VI) prone to marks, anticoagulants, diabetes, mature thin skin, pregnancy and breastfeeding.",
+      "m": "Normal to combination skin, Fitzpatrick II–III, with no particular sensitivity.",
+      "r": "Thick, firm skin that has already had this massage with no unusual reaction."
+    },
+    "rows": [
+      [
+        "Pressure",
+        "Light",
+        "Light to medium",
+        "Medium"
+      ],
+      [
+        "Oil or cream",
+        "A gentle, fragrance-free cream",
+        "According to skin type",
+        "According to skin type"
+      ],
+      [
+        "Presses",
+        "A few, short",
+        "On the forehead, temples and jaw",
+        "On the forehead, temples and jaw"
+      ],
+      [
+        "Scent",
+        "No essential oils",
+        "A gentle scent if she likes it",
+        "A gentle scent if she likes it"
+      ],
+      [
+        "Duration",
+        "10–15 minutes",
+        "15–20 minutes",
+        "15–20 minutes"
+      ]
+    ],
+    "why": "<b>Why:</b> essential oils and fragrance are among the common causes of irritation in sensitive skin. In pregnancy you leave them out, because not every essential oil has safety information for pregnancy."
+  },
+  "prep": {
+    "cards": [
+      [
+        "The room",
+        "Dim light, a pleasant temperature, a towel or blanket. Phone on silent."
+      ],
+      [
+        "Before you start",
+        "Ask whether she prefers quiet or conversation, and whether there is an area she does not like being touched."
+      ]
+    ],
+    "why": "<b>Why ask:</b> some clients relax best while talking, and some do not like touch on the neck or near the ears. One question saves tension."
+  },
+  "equipment": [
+    "Massage cream or oil by skin type",
+    "A warm towel for the shoulders",
+    "A cool or lukewarm compress to finish"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. At a first treatment, complete the {{form:skin-assessment}}.",
+      "why": "<b>Why even for a light massage:</b> a recent injection, an infection or unexplained swelling cannot always be seen.",
+      "check": "There are no contraindications.",
+      "stop": "Something on the \"when not to treat\" list applies."
+    },
+    {
+      "title": "Opening",
+      "text": "Warm hands on the shoulders and upper chest, and three slow breaths from the client. Then strokes from the collarbone out to the shoulders.",
+      "why": "<b>Why start at the shoulders:</b> a first touch away from the face is less startling, and lets her get used to your hands.",
+      "check": "The shoulders drop and her breathing slows."
+    },
+    {
+      "title": "Strokes over the whole face",
+      "text": "From the chin upwards, from the centre outwards, hand after hand, so that one hand is always on the skin.",
+      "illustration": "face-passes.svg",
+      "why": "<b>Why hand after hand:</b> unbroken touch calms the nervous system. A sudden break wakes it up.",
+      "check": "The client's breathing slows."
+    },
+    {
+      "title": "Light presses",
+      "text": "Short presses along the brow from the centre outwards, circles on the temples, and on the chewing muscle in the jaw. For a full block of presses: 12.7.",
+      "why": "<b>Why here:</b> the forehead, temples and jaw are where most people hold tension.",
+      "check": "The pressure is pleasant.",
+      "stop": "A headache that gets worse: lighten the pressure and leave the temples."
+    },
+    {
+      "title": "Ears and scalp",
+      "text": "A gentle stroke of the earlobes and a little of the scalp above the ear, if she likes it.",
+      "why": "<b>Why:</b> touch on the scalp and ears is very calming, and most clients remember it.",
+      "check": "She enjoys the touch. If not, skip it."
+    },
+    {
+      "title": "Finish",
+      "text": "Slow the movements down and leave your hands on the face for a few seconds before lifting them. A lukewarm compress to remove the oil.",
+      "why": "<b>Why slow down:</b> a sudden finish wipes out some of the calm.",
+      "check": "The client is relaxed and the skin is soft."
+    }
+  ],
+  "after": {
+    "items": [
+      "Drink water and rest a little if she feels tired or heavy",
+      "If there is oil left on the skin, leave it to absorb and do not rub it",
+      "Sunscreen in the morning as usual",
+      "Get up from the couch slowly, and sit for a moment before standing"
+    ],
+    "why": "<b>Why get up slowly:</b> after deep relaxation blood pressure can drop for a moment, and some clients feel dizzy when they get up quickly."
+  },
+  "doctor": "Refer her to a doctor if there is: new swelling or a lump you feel during the massage, or headaches that keep coming back. Emergency, stop and call 999 at once: a sudden, very severe headache, sudden numbness or weakness in the face, arm or hand, a drooping side of the mouth or difficulty speaking.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Part of every facial, or a massage treatment on its own once a week to once a month."
+      ],
+      [
+        "Records you must keep",
+        "The cream or oil you used, areas she does not like, and the skin's reaction."
+      ]
+    ],
+    "why": "<b>Why record it:</b> next time you will know what she likes without asking again, and you will spot it if a product irritated her skin."
+  },
+  "tip": "The pace matters more than the technique. Count in your head at the pace of a slow breath, and keep to it throughout the massage. A client remembers the feeling, not the names of the movements.",
+  "glossary": [
+    [
+      "effleurage",
+      "A long, continuous stroke with the palm or the fingers, with even pressure. It opens and closes almost every massage."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and tends to get marks after irritation."
+    ],
+    [
+      "rosacea",
+      "A chronic skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and friction."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation or friction. Common on darker skin, and it can last for months."
+    ]
+  ],
+  "purpose": "To relax the client and soften the skin with slow strokes and light presses.",
+  "sources": [
+    "Massage structure in the protocols of professional skincare brands: duration, order and fitting it into waiting time (background research, no wording copied)",
+    "A research review of facial massage techniques: lymphatic drainage, lifting massage, and the difference between them (background research, no wording copied)",
+    "The foundations chapter of this book: the muscles of facial expression (1.5), drainage pathways (1.6), blood vessels and danger zones (1.7)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "15–20 minutes"
+    ],
+    [
+      "Depth",
+      "Skin and superficial muscles"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "At every treatment"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Lifting your hands off the face between movements",
+      "One hand always stays on the skin."
+    ],
+    [
+      "Massaging after a lot of extractions in the same area",
+      "Skip the extraction area."
+    ],
+    [
+      "Essential oil on sensitive skin or in pregnancy",
+      "A fragrance-free cream."
+    ],
+    [
+      "Talking the whole time",
+      "Ask at the start what she prefers."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Now the relaxing part. If there is anywhere you do not like being touched, tell me.\""
+    ],
+    [
+      "During",
+      "\"You can close your eyes. If the pressure is not comfortable, tell me.\""
+    ],
+    [
+      "After",
+      "\"Get up slowly, and sit for a moment before you stand.\""
+    ]
+  ]
+}

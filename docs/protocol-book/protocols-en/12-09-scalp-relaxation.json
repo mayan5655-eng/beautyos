@@ -1,0 +1,245 @@
+{
+  "id": "12-09-scalp-relaxation",
+  "chapter": 12,
+  "chapterTitle": "Facial massage techniques",
+  "number": "12.9",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Scalp relaxation during waiting time",
+  "subtitle": "A short scalp massage that fills the waiting time for a mask or a peel. The client relaxes, and you stay close to the skin and see what is happening to it.",
+  "tags": [
+    "Depth: scalp",
+    "5–15 minutes",
+    "All skin types",
+    "During waiting time"
+  ],
+  "what": {
+    "text": "While the mask is working, your hands move to the scalp: presses with the pads of the fingers, small circles and a gentle pull of the hair from the roots. Work on dry hair, with no oil, unless the client asked for it.",
+    "why": "<b>Why during the waiting time:</b> professional skincare brands recommend using the mask time for a scalp, hand or shoulder massage. The client is not lying there alone, and you stay by the face and can see any redness or reaction."
+  },
+  "suits": [
+    "Any client during a mask",
+    "A tense client, or one with a tension headache",
+    "During an enzyme peel or a mask, when your eyes can stay on the skin",
+    "Pregnancy and breastfeeding, in the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "Wounds, a rash, seborrhoeic dermatitis or psoriasis in a flare on the scalp: do not massage there",
+      "Head lice: do not touch the hair and leave out the scalp massage. After the client, change the towel, the hair band and the couch cover",
+      "Recent surgery or injury to the head: do not massage",
+      "An active acid peel on the face: do not move to the scalp. Stay by the face with the clock and watch the skin"
+    ],
+    "why": "<b>Why:</b> touching a scalp that is broken or inflamed irritates it and passes on bacteria. And in an acid peel every second of watching matters, and you cannot watch when your hands are in the hair and the head is turning.",
+    "adapt": [
+      "Hair colour or straightening in the last few days: light pressure, no pulling of the hair",
+      "Hair loss: presses only, no pulling",
+      "Styled hair or a wig: ask first, and you can switch to a hand massage instead",
+      "Pregnancy and breastfeeding: allowed, in the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "The massage is the same for everyone. You change the pressure, the pulling and the time by the state of the scalp and hair and by what is happening on the face. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "A sensitive scalp, hair loss, recent colour or straightening, a mask that needs close watching, pregnancy and breastfeeding.",
+      "m": "A healthy scalp and hair, an ordinary mask.",
+      "r": "A client who likes firm pressure and has already had a scalp massage with no reaction."
+    },
+    "rows": [
+      [
+        "Pressure",
+        "Light",
+        "Medium",
+        "Medium to firm"
+      ],
+      [
+        "Pulling the hair",
+        "None",
+        "Gentle, from the roots",
+        "Gentle, from the roots"
+      ],
+      [
+        "Oil",
+        "None",
+        "None, unless she asked",
+        "On request"
+      ],
+      [
+        "Checking the face",
+        "Every minute",
+        "Every few minutes",
+        "Every few minutes"
+      ],
+      [
+        "Duration",
+        "5 minutes",
+        "As long as the mask",
+        "As long as the mask"
+      ]
+    ],
+    "why": "<b>Why check the face:</b> the scalp is only what fills the time. The real treatment is happening on the face, and if the mask irritates the skin you need to see it at once."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the mask",
+        "Ask whether she would like a scalp massage and whether it is fine to touch her hair. Some clients are going on to an event with styled hair."
+      ],
+      [
+        "Your hands",
+        "Wash your hands after applying the mask, so that no product gets into the hair."
+      ]
+    ],
+    "why": "<b>Why wash your hands:</b> traces of mask or peel on your fingers pass to the hair and scalp and can irritate it."
+  },
+  "equipment": [
+    "Timer",
+    "A towel for the hair",
+    "Scalp oil only on request"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Asking and consent",
+      "text": "Before the treatment the client fills in the {{form:general}} and signs the {{form:treatment-consent}}. Before the massage, ask whether she would like her hair touched.",
+      "why": "<b>Why ask:</b> hair is personal, and some clients do not want it touched.",
+      "check": "She would like it, and the scalp looks healthy.",
+      "stop": "Wounds, seborrhoeic dermatitis or head lice: leave it out."
+    },
+    {
+      "title": "Timer and a look",
+      "text": "Start a timer for the mask time per the manufacturer, and look at the face before you move to the scalp.",
+      "why": "<b>Why a timer:</b> the massage is pleasant, and it is easy to lose track of time. A mask that stays on too long can irritate.",
+      "check": "The timer is running, and the skin on the face is calm."
+    },
+    {
+      "title": "Presses",
+      "text": "The pads of the fingers spread over the scalp, press and release, from the forehead back to the nape of the neck.",
+      "why": "<b>Why pads and not nails:</b> nails scratch the scalp and leave marks.",
+      "check": "The client is breathing slowly."
+    },
+    {
+      "title": "Circles and pulling",
+      "text": "Small circles that move the skin of the scalp, then a soft hold of the hair near the roots and a gentle pull. In the stricter column, no pulling.",
+      "why": "<b>Why near the roots:</b> pulling from the ends hurts and breaks hair.",
+      "check": "It feels pleasant to her.",
+      "stop": "Pain or hair left in your hand: move to presses only."
+    },
+    {
+      "title": "Checking the face again",
+      "text": "Every few minutes, look at the face: patchy redness, itching or burning are a reason to remove the mask.",
+      "why": "<b>Why:</b> you are treating the face, not the scalp. A reaction to the mask needs to be caught in time.",
+      "check": "The skin is calm.",
+      "stop": "Burning, itching or patchy redness: remove the mask."
+    },
+    {
+      "title": "Finish",
+      "text": "A long stroke from the forehead backwards, hands on the shoulders, and wash your hands before removing the mask.",
+      "why": "<b>Why wash your hands:</b> so as not to pass oil or hairs from the scalp to the clean skin.",
+      "check": "No oil or hairs left on your hands."
+    }
+  ],
+  "after": {
+    "items": [
+      "Comb gently, without pulling",
+      "If the scalp is sensitive, wash the hair gently next time, without rubbing with the nails"
+    ],
+    "why": "<b>Why:</b> after presses and pulling the roots are a little tender, and firm combing straight afterwards hurts."
+  },
+  "doctor": "Refer her to a doctor if there is: sudden hair loss or bald patches, an itchy scalp with thick scales or sores, a lump on the scalp, or an area that has changed in colour or size.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "At every treatment with waiting time for a mask."
+      ],
+      [
+        "Records you must keep",
+        "Whether the client would like her hair touched, and what you saw on the scalp."
+      ]
+    ],
+    "why": "<b>Why record it:</b> a change on the scalp or hair loss that you see from treatment to treatment may be the first thing anyone notices."
+  },
+  "tip": "Do not leave the client alone during the mask. A scalp or hand massage during the waiting time is what clients remember, and it is also what lets you see a reaction on the skin in time.",
+  "glossary": [
+    [
+      "psoriasis",
+      "A chronic skin disease with thick red patches covered in silvery scales. On the scalp, do not massage during a flare."
+    ],
+    [
+      "seborrhoeic dermatitis",
+      "Yellowish, greasy scales with redness on the scalp, in the eyebrows or at the side of the nose. It is a skin condition treated by a doctor."
+    ],
+    [
+      "waiting time",
+      "The time a mask or peel works on the skin per the manufacturer. The beauty therapist stays by the client and watches."
+    ]
+  ],
+  "purpose": "To fill the waiting time with calming touch, without losing track of the skin.",
+  "sources": [
+    "Using the waiting time for a mask or peel for a scalp, hand or shoulder massage in the protocols of professional skincare brands (background research, no wording copied)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "5–15 minutes"
+    ],
+    [
+      "Depth",
+      "Scalp"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "At every treatment with a mask"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Moving to the scalp during an acid peel",
+      "With acid, stay by the face with the clock."
+    ],
+    [
+      "Passing product from the face to the hair",
+      "Wash your hands before and after the scalp."
+    ],
+    [
+      "Forgetting the timer",
+      "Start a timer before you begin."
+    ],
+    [
+      "Pulling the hair from the ends",
+      "Hold near the roots only."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"While the mask is working, would you like a scalp massage? Is it all right to touch your hair?\""
+    ],
+    [
+      "During",
+      "\"I am checking your skin every few minutes. If anything itches or burns, tell me.\""
+    ],
+    [
+      "After",
+      "\"Comb gently today, the roots are a little tender.\""
+    ]
+  ]
+}

@@ -326,3 +326,15 @@ All twelve are uk_scope `ok`, so none has a "UK prerequisites" paragraph.
 - Levels: "Intermediate, certified in LED" (10.1–10.7), "Advanced, certified in LED" (10.8), "Beginner, with training on the device" (10.9, 10.10). These are new labels. Check that they are consistent with the other chapters.
 - Hebrew inconsistency (10.2, 10.4): the column table puts retinol "only after the light" (standard and less strict columns), but the finishing step says retinol "only at home in the evening". Translated as written.
 - 10.5 mentions sunscreen through a car window ("every car journey"). It is fine for the UK, but sun exposure is lower than in Israel, so the reviewer may soften the emphasis.
+
+## Batch 23 (12.1 to 12.9)
+
+- All nine files are tagged `ok` in uk_scope.json (manual facial massage). They are translated only, with no "UK prerequisites:" paragraph.
+- Emergencies: Israeli 101 became "call 999" in 12.1 (lip, tongue or throat swelling, shortness of breath), 12.3, 12.6 and 12.7 (stroke signs: sudden numbness, weakness, drooping, severe headache) and 12.8 (sudden severe headache with a stiff neck or a temperature).
+- 12.1 pregnancy swelling (possible pre-eclampsia): the Hebrew says "to a doctor or the women's emergency room the same day". It became "her midwife or maternity unit the same day" (UK route). Reviewer: confirm this wording. It could also be phrased as urgent care via NHS 111.
+- 12.5 gua sha: in prep.why, the Israeli Ministry of Health uniform specification became "the hygiene specification this book follows (1.16)". In series.why, "the licensing authority's inspection" became "at an inspection". The source is kept as "Ministry of Health uniform specification (Israel, 2021)". UK note for the reviewer: under the hygiene specification the book follows, porous wooden tools are not shared between clients. No UK rule is claimed.
+- 12.4 Kobido: the text says "inspired by" throughout ("Rhythmic massage inspired by Kobido") and claims no link to any school or brand. The source line says no open clinical source exists. The glossary label is "Kobido".
+- New glossary labels (no earlier English file had them): Kobido, Gua sha, slip, Acupressure, trapezius, osteoporosis, psoriasis, waiting time. Labels reused exactly: lymphatic drainage, lymph nodes, Fitzpatrick scale, rosacea, muscle fibres, effleurage, petechiae, expression line, collagen, seborrhoeic dermatitis, PIH (post-inflammatory hyperpigmentation).
+- Muscle names follow the foundations-en 1.5 plain names: forehead muscle, brow-furrowing muscle, muscle of the bridge of the nose, chewing muscle (masseter).
+- Strings shared with earlier files were reused only where the Hebrew is identical. Two reused labels were fixed for these tables: "Few" became "A little" or "A few", and "interval" and "base of the skull" were capitalised.
+- No Hebrew contradictions found.
