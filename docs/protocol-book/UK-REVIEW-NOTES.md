@@ -280,3 +280,17 @@ All twelve are uk_scope `ok`, so none has a "UK prerequisites" paragraph.
 - 9.13 to 9.15: the contraindication "Under 18: the device manufacturers do not approve it" is the Hebrew source's own claim, not a UK rule.
 - SPF in the equipment and finishing steps is as written in the Hebrew: "SPF 30 or higher" for microcurrent and the eye area, "SPF 50" for face, jaw and neck RF.
 - The RF season rows ("Autumn and winter preferred") are kept as written.
+
+## UK reviewer notes: protocols 9.1–9.12 (galvanic, high frequency, microcurrent)
+
+- All 12 are tagged `ok` in uk_scope.json: translated only, no "UK prerequisites:" paragraph.
+- 9.3 (galvanic brightening): added a "UK note:" at the start of `tip` from the uk_scope note: cosmetic brightening serums only; hydroquinone not allowed in cosmetic skin products; prescription-strength skincare (hydroquinone, tretinoin) is amber tier in England's proposed scheme. Please confirm the wording.
+- Sources: the Israeli Ministry of Labour curriculum line is kept and marked "(Israel)" in 9.1 and 9.5–9.8. Italian Decreto 206/2015, German NiSV and a "California cosmetology board bulletin" (9.9–9.12) are kept as written; the reviewer may want to add UK sources.
+- Brand name "Botox" in the Hebrew (9.11, 9.12) rendered as "botulinum toxin (anti-wrinkle) injections"; "Roaccutane" dropped from the isotretinoin glossary entry (generic name only).
+- "Seek medical help" for palpitations, dizziness or weakness during treatment (9.8–9.10, 9.12) rendered with "(call 999 in an emergency)". 9.11 says "stop and refer to a doctor" for the same symptoms, as in the Hebrew.
+- Eye referrals (9.4, 9.10): Hebrew "eye doctor" rendered as "optician or eye specialist, or a GP" in 9.4 and "eye specialist" in 9.10; please check the preferred UK referral route.
+- "Under 18: device manufacturers do not approve it" (9.9–9.12) is a manufacturer claim from the Hebrew, not a UK rule.
+- 9.4 tells you not to finish on the positive pole near the eye, while 9.1's mistakes list says the positive pole is the last stage of every galvanic treatment that started on negative. 9.4 flags this as a deliberate exception.
+- 9.10: the adjustment table says no hold point on the brow in the stricter column, but the brow step tells you to hold at the manufacturer's point without mentioning the stricter column.
+- 9.12: the stop line in the massage step says "lower the intensity and add gel", while the tip says to bring the hands closer and add gel before lowering intensity. Minor.
+- 9.5: tags and table say "with every cleansing facial", the series card says "every 3–4 weeks". Compatible, but worth a look.

@@ -19,3 +19,5 @@
 - 8.23: subtitle and script say twenty minutes, tags and glance say 20-30 minutes.
 - 8.33: "one exfoliating device only" counts the ultrasonic scrubber as exfoliating, but the optional extractions step softens with the scrubber after exfoliation.
 - 8.32: a changed mole or spot is listed twice in contraindications.
+- 9.10: table says no brow hold point in the stricter column, but the brow step holds at the manufacturer point with no exception.
+- 9.12: massage stop line says lower intensity and add gel; the tip says move hands closer and add gel before lowering intensity.
