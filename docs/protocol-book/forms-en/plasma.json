@@ -51,7 +51,7 @@
       "section": "Declaration and signature"
     },
     {
-      "q": "I confirm that all the information I have given is true and complete, and that I will tell the therapist if anything changes before my next treatment.",
+      "q": "I confirm that all the information I have given is true and complete, and that I will tell the therapist if anything changes before my next treatment. I consent to this health information being kept as described in the consultation form.",
       "type": "choice",
       "options": [
         "I confirm"

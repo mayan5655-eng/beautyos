@@ -23,6 +23,9 @@ const EN = process.env.LANG_ED === 'en';
 const L = (he) => { if (!EN) return he; if (!(he in STR)) throw new Error(`strings-en.mjs: no English for "${he}"`); return STR[he]; };
 const SRC = (d) => (EN ? `${d}-en` : d); // protocols -> protocols-en, foundations -> foundations-en
 const OUT = EN ? path.join(DIR, 'out', 'en') : path.join(DIR, 'out');
+// English: protocols uk_scope.json tags "not-for-therapists" are left out of the UK edition (their protocols-en files stay)
+const EXCLUDED_EN = new Set(EN ? Object.entries(JSON.parse(readFileSync(path.join(DIR, 'uk_scope.json'), 'utf8')))
+  .filter(([k, v]) => k !== '_meta' && v && v.uk === 'not-for-therapists').map(([k]) => k) : []);
 mkdirSync(OUT, { recursive: true });
 const args = process.argv.slice(2);
 const png = args.includes('--png');
@@ -179,7 +182,8 @@ function formsPage() {
     return `<div class="fq">${n}. ${x.q}${a}${g}</div>`;
   };
   const head = '<div class="fhead"><img class="logo" alt="" hidden><div class="biz"><b class="bname"></b><br><span class="bphone"></span></div></div>';
-  const one = (f) => { let n = 0; return `<section class="form" id="${f.id}">${head}<h2>${f.title}</h2><div class="fmeta">${L('ממלאת:')} ${f.who} · ${L('מתי:')} ${f.when}</div>${f.intro ? `<p>${f.intro}</p>` : ''}${f.questions.map((x) => q(x, x.section ? 0 : ++n)).join('')}<div class="sign"><div>${EN ? L(/therapist/i.test(f.who) ? 'שם המטפלת' : 'שם הלקוחה') : `שם ${f.who === 'למטפלת' ? 'המטפלת' : 'הלקוחה'}`}</div><div>${L('חתימה ותאריך')}</div></div><div class="noprint" style="margin-top:10px"><button class="btn p" onclick="printOne('${f.id}')">${L('הדפסה / PDF')}</button> <a class="btn" href="#top">${L('כל הטפסים')}</a></div></section>`; };
+  // signature line label: a form's own "signLabel" (e.g. the parent or guardian on minor-consent), else the client or therapist
+  const one = (f) => { let n = 0; return `<section class="form" id="${f.id}">${head}<h2>${f.title}</h2><div class="fmeta">${L('ממלאת:')} ${f.who} · ${L('מתי:')} ${f.when}</div>${f.intro ? `<p>${f.intro}</p>` : ''}${f.questions.map((x) => q(x, x.section ? 0 : ++n)).join('')}<div class="sign"><div>${f.signLabel || (EN ? L(/therapist/i.test(f.who) ? 'שם המטפלת' : 'שם הלקוחה') : `שם ${f.who === 'למטפלת' ? 'המטפלת' : 'הלקוחה'}`)}</div><div>${L('חתימה ותאריך')}</div></div><div class="noprint" style="margin-top:10px"><button class="btn p" onclick="printOne('${f.id}')">${L('הדפסה / PDF')}</button> <a class="btn" href="#top">${L('כל הטפסים')}</a></div></section>`; };
   const hub = `<div class="hub" id="top"><div class="kick">${L('התנ״ך של הקוסמטיקאית · נספח')}</div><h1>${L('טפסים להדפסה')}</h1><div class="sub">${L('כל הטפסים במקום אחד. מוסיפים פעם אחת את הלוגו ושם העסק, והם מופיעים על כל טופס.')}</div>`
     + Object.values(FS).map((f) => `<a class="fl" href="#${f.id}"><span><b>${f.title}</b><small>${f.when}</small></span><span class="who">${f.who}</span></a>`).join('') + '</div>';
   const bar = `<div class="fbar"><div class="brand"><input type="text" id="bn" placeholder="${L('שם העסק')}"><input type="text" id="bp" placeholder="${L('טלפון / כתובת')}"><label class="btn">${L('הלוגו שלך')}<input type="file" id="lg" accept="image/*" hidden></label><button class="btn" id="lgx" hidden>${L('הסרת לוגו')}</button></div>
@@ -212,15 +216,17 @@ for (const f of readdirSync(path.join(DIR, SRC('foundations'))).filter((x) => x.
 const files = readdirSync(path.join(DIR, SRC('protocols'))).filter((f) => f.endsWith('.json')).sort();
 const done = [];
 let bad = 0;
+let skipped = 0;
 for (const f of files) {
   const p = JSON.parse(readFileSync(path.join(DIR, SRC('protocols'), f), 'utf8'));
   if (only.length && !only.includes(p.id)) continue;
+  if (EXCLUDED_EN.has(p.number)) { skipped++; continue; } // English: left out of the UK edition (file kept)
   const errs = EN ? validateEn(p) : validate(p);
   if (errs.length) { bad++; console.error(`✗ ${p.id}: ${errs.join('; ')}`); continue; }
   writeFileSync(path.join(OUT, `${p.id}.html`), page(p));
   done.push(p.id);
 }
-console.log(`${EN ? 'en-GB: ' : ''}rendered ${done.length} protocol(s)${bad ? `, ${bad} failed validation` : ''}`);
+console.log(`${EN ? 'en-GB: ' : ''}rendered ${done.length} protocol(s)${skipped ? `, ${skipped} left out (uk_scope.json: not-for-therapists)` : ''}${bad ? `, ${bad} failed validation` : ''}`);
 if (png && done.length) {
   const { chromium } = (await import('node:module')).createRequire(import.meta.url)('playwright');
   const b = await chromium.launch();

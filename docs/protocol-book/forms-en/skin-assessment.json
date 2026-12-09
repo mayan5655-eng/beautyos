@@ -5,7 +5,7 @@
   "title": "skin assessment form",
   "who": "Therapist",
   "when": "At the first treatment, and whenever the skin changes",
-  "intro": "Filled in by the therapist during the skin analysis, in daylight or strong white light, on clean, dry skin, with a magnifying lamp. It answers three questions: what is going on with the skin, can I treat it, and which column of the adjustment table to use (stricter or less strict).",
+  "intro": "Filled in by the therapist during the skin analysis, in daylight or strong white light, on clean, dry skin, with a magnifying lamp. It answers three questions: what is going on with the skin, can I treat it, and which column of the adjustment table to use (stricter or less strict). This record holds health information and is kept under the same UK GDPR terms as the consultation form.",
   "questions": [
     {
       "section": "1. What you see and feel"

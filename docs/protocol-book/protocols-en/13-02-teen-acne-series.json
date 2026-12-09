@@ -35,7 +35,7 @@
       "A girl under 16: a parent is in the salon throughout every visit",
       "Prescription acne cream or tablets: no peel and no extra active products. The series focuses on the routine, cleansing and moisture",
       "Darker skin or marks after spots: very few extractions, in the stricter column",
-      "Pregnancy: in the stricter column and see 13.15, with no acid and no 13.3"
+      "Pregnancy: in the stricter column and see 13.15, with no acid and no peel"
     ]
   },
   "adjust": {
@@ -54,9 +54,9 @@
       ],
       [
         "Exfoliation",
-        "None in the series. Acne medicine or pregnancy: no exfoliation at all. Darker skin: 13.3 in the stricter column, only after the series",
-        "Gentle gommage, or 13.3 from the second visit",
-        "Gentle gommage, or 13.3 from the second visit"
+        "None in the series. Acne medicine or pregnancy: no exfoliation at all. Darker skin: a very gentle gommage as in 13.1, only after the series",
+        "Gentle gommage as in 13.1, from the second visit",
+        "Gentle gommage as in 13.1, from the second visit"
       ],
       [
         "Mask",
@@ -178,7 +178,7 @@
     ],
     "why": "<b>Why record it:</b> the records are what shows an improvement, and also what helps the dermatologist if you refer her. They are also your protection when you treat a minor."
   },
-  "tip": "UK note: for a client under 16, you need a parent's written consent and a parent present at every visit. Do not rely on Gillick competence, which is about medical treatment, not beauty treatment. Any peel or acid step, LED or device treatment, including the teen peel (13.3) in the exfoliation row, needs the client to be 18 or over by law in Scotland from 6 September 2027, and 18+ is proposed in England. In Scotland from that date, leave those steps out for clients under 18 and keep to the gommage. Send a short message halfway between visits, to the teenager and the parent, or to the teenager with the parent's consent: \"How is the routine going?\". One question from you does more than another product.",
+  "tip": "UK note: for a client under 16, you need a parent's written consent and a parent present at every visit. Do not rely on Gillick competence, which is about medical treatment, not beauty treatment. Any peel or acid step, LED or device treatment needs the client to be 18 or over by law in Scotland from 6 September 2027, and 18+ is proposed in England. In Scotland from that date, leave those steps out for clients under 18 and keep to the gommage. Send a short message halfway between visits, to the teenager and the parent, or to the teenager with the parent's consent: \"How is the routine going?\". One question from you does more than another product.",
   "glossary": [
     [
       "comedones",

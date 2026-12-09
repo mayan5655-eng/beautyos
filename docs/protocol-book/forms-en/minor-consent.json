@@ -5,6 +5,7 @@
   "title": "parental consent form",
   "who": "Parent or guardian",
   "when": "For every client under 18",
+  "signLabel": "Parent or guardian's name",
   "intro": "Treating a client under 18 needs the written consent of a parent or guardian. If she is under 16, the parent or guardian also signs in person and stays with her for the whole treatment. Some treatments are for clients aged 18 or over only, so check the current rules where you work.",
   "questions": [
     {

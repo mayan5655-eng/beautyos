@@ -204,7 +204,7 @@
     },
     {
       "title": "Patch test",
-      "text": "Apply the course gel and serum to a small spot near the jawline. She checks the spot at home and lets you know. For plasma, you book a [[test spot]] (11.18) instead.",
+      "text": "Apply the course gel and serum to a small spot near the jawline. She checks the spot at home and lets you know. For plasma, you book a [[test spot]] instead.",
       "why": "<b>Why:</b> an allergic reaction on a small spot is far better than a reaction over the whole face after the product has gone in through open channels.",
       "check": "It is recorded which product was tested and where.",
       "stop": "Redness, itching or swelling on the spot: do not use that product."
