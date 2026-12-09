@@ -1,0 +1,251 @@
+{
+  "id": "17-13-lash-line-cleansing",
+  "chapter": 17,
+  "chapterTitle": "Lashes",
+  "number": "17.13",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Lash line cleansing",
+  "subtitle": "A short treatment for clients with extensions: clear debris, oil and skin cells from the base of the lashes, and teach a daily cleanse that reduces the build-up mites and inflammation thrive on.",
+  "tags": [
+    "Depth: the base of the lashes, no contact with the eye",
+    "15–20 minutes",
+    "Everyone",
+    "At every infill, and as needed"
+  ],
+  "what": {
+    "text": "Oil, make-up residue, skin cells and dust build up at the base of the lashes, especially in clients with extensions who are afraid to wash them. In a cleanse you clean the base with an oil-free cleanser and a soft brush, and teach the client to do it at home every day. This is not a treatment for inflammation: a red or itchy eyelid is referred to a doctor.",
+    "why": "<b>Why it works:</b> debris at the base of the lashes is food for [[demodex]], a tiny mite that lives in the lash follicles. When it multiplies it causes itching and inflammation on the rim of the eyelid. Daily cleansing prevents the build-up, and a review on extensions and dry eye named it as the main means of prevention."
+  },
+  "suits": [
+    "Every client with extensions, at every infill",
+    "A client who does not clean at home because she is worried about her extensions",
+    "A client with debris at the base of the lashes and no redness or itching",
+    "Pregnancy and breastfeeding: only after a conversation. The cleanse itself is gentle"
+  ],
+  "contra": {
+    "items": [
+      "An eyelid that is red, swollen or itchy, with flakes that do not come off, or with discharge: do not cleanse as a treatment. Refer her to a doctor",
+      "Eye infection, a stye, or an eye that is watering and red: no"
+    ],
+    "why": "<b>Why:</b> flakes and redness on the rim of the eyelid can be [[eyelid inflammation (blepharitis)]] or mites that need medical diagnosis and treatment. A cosmetic cleanse does not treat them, and rubbing an inflamed eyelid makes it worse.",
+    "adapt": [
+      "A client without extensions who asks for a cleanse: allowed, with the same gentleness",
+      "A sensitive eye: a fragrance-free, oil-free cleanser, a little water, and a very soft brush",
+      "A great deal of debris: cleanse today, and teach. If there is no improvement by the next appointment, consider a break from extensions (17.15)",
+      "Pregnancy and breastfeeding: only after a conversation. A fragrance-free cleanser, and a comfortable lying position"
+    ]
+  },
+  "adjust": {
+    "intro": "The group is decided by the condition of the eyelid and the sensitivity of the eye, from the {{form:brows-lashes}}. The [[Fitzpatrick scale]] matters for irritation of the thin skin around the eye.",
+    "who": {
+      "s": "A sensitive or dry eye, a lot of debris, darker skin around the eye, pregnancy and breastfeeding.",
+      "m": "A little debris, a normal eye.",
+      "r": "A client who cleans at home and only needs a refresh."
+    },
+    "rows": [
+      [
+        "Cleanser",
+        "Oil-free, fragrance-free, very gentle",
+        "Oil-free",
+        "Oil-free"
+      ],
+      [
+        "Brush",
+        "Very soft, disposable",
+        "Soft, disposable",
+        "Soft, disposable"
+      ],
+      [
+        "Pressure",
+        "Almost none",
+        "Light",
+        "Light"
+      ],
+      [
+        "Amount of water for rinsing",
+        "A little, with a pad",
+        "A little",
+        "A little"
+      ],
+      [
+        "Follow-up",
+        "At every infill",
+        "At every infill",
+        "At every infill"
+      ]
+    ],
+    "why": "<b>Why:</b> the skin on the rim of the eyelid is very thin. Rubbing and a fragranced product irritate it quickly, and in a sensitive eye that is enough for redness and tears."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "She arrives with no eye make-up."
+      ],
+      [
+        "Before",
+        "Look at the base of the lashes and the rim of the eyelid under a magnifying lamp."
+      ]
+    ],
+    "why": "<b>Why a magnifying lamp:</b> debris and flakes at the base of the lashes are almost invisible to the naked eye. Under the lamp you also see signs that call for a referral."
+  },
+  "equipment": [
+    "Oil-free, fragrance-free lash cleanser",
+    "Soft disposable cleansing brushes",
+    "Pads and clean water",
+    "A magnifying lamp",
+    "A magnifying mirror for the client",
+    "A brush for home, new and sealed, if you sell or give one",
+    "A bottle of [[sterile eyewash solution]], within reach and ready for immediate use"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "brows-lashes",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and checking",
+      "text": "The client fills in the {{form:general}}, the {{form:brows-lashes}} and the {{form:treatment-consent}}. Ask about itching, redness and watering. Look under the magnifying lamp.",
+      "why": "<b>Why ask about itching:</b> itching on the rim of the eyelid is an early sign of mites or inflammation, and then you refer her.",
+      "check": "There is debris, with no redness and no itching.",
+      "stop": "Redness, swelling, flakes that do not come off, or itching: do not cleanse as a treatment. Refer her to a doctor."
+    },
+    {
+      "title": "Cleansing",
+      "text": "The client takes out her lenses and closes her eyes. Put a little cleanser on the brush and clean the base of the lashes with small movements along the line and in the direction of the lashes, without rubbing.",
+      "why": "<b>Why in the direction of the lashes:</b> this way you do not tangle or pull the extensions, and you reach the base.",
+      "check": "The base is clean.",
+      "stop": "Burning or tears: stop and rinse following 17.16."
+    },
+    {
+      "title": "Rinsing and drying",
+      "text": "Remove the cleanser with a damp pad, from the base outwards. Pat dry gently, and comb the extensions.",
+      "why": "<b>Why dry:</b> moisture left at the base of the lashes is a good place for bacteria.",
+      "check": "The lashes are clean, dry and combed."
+    },
+    {
+      "title": "Teaching her for home",
+      "text": "Let her clean one eye herself in front of a mirror, and correct her. Explain: every evening, no oil, dry, and comb.",
+      "why": "<b>Why she cleans in front of you:</b> clients are afraid of damaging their extensions. When she sees it does no harm, she will do it at home.",
+      "check": "She cleans correctly."
+    }
+  ],
+  "after": {
+    "items": [
+      "Cleanse every evening with an oil-free cleanser",
+      "Comb every morning",
+      "No oil-based make-up remover and no rubbing",
+      "Itching, redness or flakes on the rim of the eyelid: call the salon and see a doctor"
+    ],
+    "why": "<b>Why every evening:</b> debris builds up every day. Cleansing once a week leaves it at the base of the lashes most of the time."
+  },
+  "doctor": "Refer to an eye doctor if there is: persistent itching on the rim of the eyelid, redness, flakes that do not come off with cleansing, discharge, a feeling of something in the eye, or lashes falling out in unusual numbers.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "At every infill, and as needed."
+      ],
+      [
+        "Records you must keep",
+        "Condition of the base of the lashes and the eyelid, whether there is improvement, what you taught."
+      ]
+    ],
+    "why": "<b>Why record improvement:</b> if there is no improvement despite cleansing, it is a sign to refer her or to take a break."
+  },
+  "tip": "Give every extensions client a cleansing brush with her first set, and tell her it is part of the treatment. A client who cleans at home arrives for her infill with a clean lash line, and the extensions last longer.",
+  "glossary": [
+    [
+      "demodex",
+      "A tiny mite that lives in the lash follicles. When the lash line is not kept clean it multiplies and causes itching and inflammation on the rim of the eyelid."
+    ],
+    [
+      "eyelid inflammation (blepharitis)",
+      "Redness, itching and flaking on the rim of the eyelid, near the lash roots. A condition that an eye doctor diagnoses and treats."
+    ],
+    [
+      "dry eye",
+      "An eye that does not make enough tears, or whose tears evaporate quickly. It feels gritty and burns. Extensions and adhesive can make it worse."
+    ],
+    [
+      "contact lenses",
+      "Lenses worn on the surface of the eye. Take them out before any chemical treatment or adhesive work near the eye, because product or vapour trapped underneath irritates the eye."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest and burns quickly, type VI the darkest. The darker the skin, the more easily irritation leaves a mark."
+    ],
+    [
+      "sterile eyewash solution",
+      "Sterile saline for rinsing the eyes. A sealed, in-date bottle is always on the trolley for every lash or brow treatment."
+    ]
+  ],
+  "purpose": "To keep the base of the lashes clean in clients who wear extensions, and to spot early the signs that need a doctor.",
+  "sources": [
+    "Review on lash extensions and dry eye: formaldehyde in adhesive, demodex and debris on the lash line",
+    "Amano and colleagues, 2012: 107 cases of eye complications from lash extensions (adhesive, remover, pads, removal under pressure)",
+    "Survey of side effects among users of artificial lashes: heaviness, watering, itching, lash loss"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "15–20 minutes"
+    ],
+    [
+      "Depth",
+      "The base of the lashes, no contact with the eye"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation"
+    ],
+    [
+      "Frequency",
+      "At every infill, and as needed"
+    ],
+    [
+      "Level",
+      "Beginner, after training"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Cleansing a red, itchy eyelid",
+      "Refer her to a doctor."
+    ],
+    [
+      "A product with oil",
+      "Oil-free cleanser only."
+    ],
+    [
+      "Rubbing to get the debris off",
+      "Small, gentle movements, and again at the next appointment."
+    ],
+    [
+      "Only cleansing, without teaching",
+      "She cleans one eye in front of you."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Look at the base of your lashes in the magnifying mirror. We will clean this, and then I will teach you to do it at home.\""
+    ],
+    [
+      "During",
+      "\"This does not harm the extensions. Small movements, in the direction of the lashes.\""
+    ],
+    [
+      "After",
+      "\"Every evening, with no oil, and a comb in the morning. If any itching starts, call me.\""
+    ]
+  ]
+}
