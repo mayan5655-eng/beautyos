@@ -84,3 +84,4 @@
 - HEBREW: 19.17 tip says "most clients do not leave gel because of the nail, but because their hands feel uncared for", which
 - HEBREW: 19.22 the stricter column says "removal: soaking only", but step 3 removes builder gel with an e-file down to the
 - HEBREW: 20.3 forbids the e-file only for "diabetes with neuropathy" or poor circulation, which implies it is fine for diabetes without neuropathy. But 20.8, the protocol for every client with diabetes, rules out the e-file in all columns ("E-file, acid, callus softener ... No"). 20.3 should say diabetes of any kind, following 20.8.
+- HEBREW: 20.11 is the men's pedicure, but step 3 and step 9 of the Hebrew refer to the client in the feminine ("לקוחה"), including "ready for the next client (f)". I wrote "he/him" for this client throughout. This is a gender slip in the Hebrew, not a content contradiction.

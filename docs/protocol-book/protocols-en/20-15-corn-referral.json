@@ -150,10 +150,10 @@
       "check": "The client understands what is causing her corn."
     },
     {
-      "title": "After the client: basin, tools and log",
-      "text": "The liner goes from the basin into the bin, and you wipe and disinfect the basin following 20.19. Metal tools go into a closed container marked \"used\". Then clean them with water, soap and a brush, rinse, dry with disposable paper, and pass them on for [[high-level disinfection]] or [[sterilisation]] according to the kind of contact. File, buffers, orange stick and toe separators go in the bin, or are given to the client. A file that touched an area with a suspected viral wart goes in the bin, and the metal tools go for sterilisation.",
+      "title": "After the client: foot bath, tools and log",
+      "text": "The liner goes from the foot bath into the bin, and you wipe and disinfect the foot bath following 20.19. Metal tools go into a closed container marked \"used\". Then clean them with water, soap and a brush, rinse, dry with disposable paper, and pass them on for [[high-level disinfection]] or [[sterilisation]] according to the kind of contact. File, buffers, orange stick and toe separators go in the bin, or are given to the client. A file that touched an area with a suspected viral wart goes in the bin, and the metal tools go for sterilisation.",
       "why": "<b>Why clean first:</b> disinfectant does not get through skin residue. A tool that has not been cleaned is not really disinfected, even if it sat in the container. A tool that has had blood on it goes for sterilisation in every case.",
-      "check": "The basin is dry and entered in the [[cleaning log]], the used tools are in the closed container, and the station is ready for the next client."
+      "check": "The foot bath is dry and entered in the [[cleaning log]], the used tools are in the closed container, and the station is ready for the next client."
     }
   ],
   "after": {
@@ -183,31 +183,31 @@
   "glossary": [
     [
       "corn",
-      "A small, round patch of hard skin with a hard core in the middle that presses inwards and hurts. Usually on a toe, between the toes or under the ball of the foot. Treating it is work for a podiatrist."
+      "A small, round patch of hard skin with a hard core in the centre that presses inwards and hurts. Usually on a toe, between the toes or under the ball of the foot. Treating it is a job for a podiatrist."
     ],
     [
       "hard skin (callus)",
-      "A thick, slightly yellow layer of dead skin in a place that is pressed or rubbed, such as the heel and the ball of the foot. In a cosmetic pedicure you smooth it with a file; you do not cut it."
+      "A thick, slightly yellow layer of dead skin where the foot is pressed or rubbed, such as the heel and the ball of the foot. In a cosmetic pedicure you smooth it with a file, you do not cut it."
     ],
     [
       "viral wart",
-      "A harmless growth on the skin caused by a virus, and contagious. On the foot it looks like rough skin, sometimes with small black dots, and it breaks the lines of the skin. Do not touch it; refer."
+      "A harmless growth on the skin caused by a virus, and contagious. On the foot it looks like rough skin, sometimes with small black dots, and it breaks the lines of the skin. Do not touch it, refer her."
     ],
     [
       "podiatrist",
-      "A health professional who treats foot problems: corns, ingrown nails, fungus, wounds and the diabetic foot. In the UK \"podiatrist\" and \"chiropodist\" are protected titles: only someone registered with the HCPC (Health and Care Professions Council) may use them. A beauty therapist never presents herself as one."
+      "A health professional registered with the Health and Care Professions Council (HCPC) who treats problems of the foot: corns, ingrown toenails, fungal infection, wounds and the diabetic foot. In the UK \"podiatrist\" and \"chiropodist\" are protected titles. A beauty therapist never presents herself as either."
     ],
     [
       "poor circulation",
-      "Blood reaching the feet slowly. Signs: cold, pale or bluish feet, thin shiny skin, wounds that heal slowly. A small wound here heals with difficulty."
+      "Blood reaching the feet slowly. Signs: cold, pale or bluish feet, thin, shiny skin, wounds that heal slowly. A small wound here heals badly."
     ],
     [
       "Fitzpatrick scale",
-      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin, hard rubbing or a scratch more easily leaves a dark mark."
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin hard rubbing or a scratch more easily leaves a dark mark."
     ],
     [
       "high-level disinfection",
-      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as nail clippers and a cuticle pusher. Before disinfecting, clean the tool with water, soap and a brush."
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as toenail clippers and pushers. Clean the tool with soap, water and a brush before you disinfect it."
     ],
     [
       "sterilisation",
@@ -215,16 +215,16 @@
     ],
     [
       "cleaning log",
-      "A sheet or file where you record, after every client, when the basin was cleaned and disinfected, with what and by whom. At an inspection it shows the procedure is really carried out."
+      "A sheet or file where you record, after every client, when the foot bath was cleaned and disinfected, with what and by whom. In an inspection it shows the procedure is really carried out."
     ]
   ],
   "purpose": "To recognise a corn and tell it apart from hard skin and a viral wart, to treat the rest of the foot without touching it, and to refer her to her GP or an HCPC-registered podiatrist.",
   "sources": [
     "Regulation of Health Professions Law, 2008 (Israel): podiatry is a regulated profession, and the fifth schedule (ingrown nail, diabetic foot, corns)",
-    "California Board of Barbering and Cosmetology: safe pedicure advice, hard skin is smoothed and not removed, no razor tools for hard skin (for comparison, not Israeli law)",
+    "California Board of Barbering and Cosmetology: safe pedicure advice, hard skin is smoothed and not removed, no razor tools for hard skin (for comparison, not UK law)",
     "DermNet: diabetic foot ulcer, loss of sensation, ulcers under hard skin, prompt treatment of cracks and athlete's foot",
     "Reviews of the spread of warts and infections after beauty treatments (PMID 26203322, PMID 33911422)",
-    "Ministry of Health uniform specification for item 1.4a (Israel; manicure and pedicure): foot basins, disposable liners, disinfection and sterilisation",
+    "Ministry of Health uniform specification for item 1.4a (Israel; manicure and pedicure): foot baths, disposable liners, disinfection and sterilisation",
     "General professional knowledge of pedicure technique (not verified in an open source, for review by a professional reviewer)"
   ],
   "reviewed": null,

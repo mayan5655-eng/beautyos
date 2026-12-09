@@ -99,7 +99,7 @@
     "why": "<b>Why the shoes:</b> where the shoe is worn and how tight it is at the end show why the nail is pressed and where blisters form."
   },
   "equipment": [
-    "A foot basin with a [[disposable basin liner]], or equipment for a dry pedicure",
+    "A foot bath with a [[single-use foot bath liner]], or equipment for a dry pedicure",
     "Sterilised nail clippers and cuticle pusher, new files and orange sticks",
     "A [[foot file]] with disposable pads",
     "A soft plaster or a gel pad to protect an intact blister",
@@ -128,7 +128,7 @@
     },
     {
       "title": "A short soak or cleansing",
-      "text": "A short soak in lukewarm water in a basin with a liner, or cleansing with a wipe. Dry well between the toes.",
+      "text": "A short soak in lukewarm water in a foot bath with a liner, or cleansing with a wipe. Dry well between the toes.",
       "why": "<b>Why short:</b> skin soaked in water tears under the file. And for a sportswoman the skin needs to stay strong for the next training session.",
       "check": "The skin is clean and dry between the toes."
     },
@@ -167,10 +167,10 @@
       "check": "The client knows what to do after training."
     },
     {
-      "title": "After the client: basin, tools and log",
-      "text": "The liner goes from the basin into the bin, and you wipe and disinfect the basin following 20.19. Metal tools go into a closed container marked \"used\". Then clean them with water, soap and a brush, rinse, dry with disposable paper, and pass them on for [[high-level disinfection]] or [[sterilisation]] according to the kind of contact. File, buffers, orange stick and toe separators go in the bin, or are given to the client.",
+      "title": "After the client: foot bath, tools and log",
+      "text": "The liner goes from the foot bath into the bin, and you wipe and disinfect the foot bath following 20.19. Metal tools go into a closed container marked \"used\". Then clean them with water, soap and a brush, rinse, dry with disposable paper, and pass them on for [[high-level disinfection]] or [[sterilisation]] according to the kind of contact. File, buffers, orange stick and toe separators go in the bin, or are given to the client.",
       "why": "<b>Why clean first:</b> disinfectant does not get through skin residue. A tool that has not been cleaned is not really disinfected, even if it sat in the container. A tool that has had blood on it goes for sterilisation in every case.",
-      "check": "The basin is dry and entered in the [[cleaning log]], the used tools are in the closed container, and the station is ready for the next client."
+      "check": "The foot bath is dry and entered in the [[cleaning log]], the used tools are in the closed container, and the station is ready for the next client."
     }
   ],
   "after": {
@@ -213,27 +213,27 @@
     ],
     [
       "podiatrist",
-      "A health professional who treats foot problems: corns, ingrown nails, fungus, wounds and the diabetic foot. In the UK \"podiatrist\" and \"chiropodist\" are protected titles: only someone registered with the HCPC (Health and Care Professions Council) may use them. A beauty therapist never presents herself as one."
+      "A health professional registered with the Health and Care Professions Council (HCPC) who treats problems of the foot: corns, ingrown toenails, fungal infection, wounds and the diabetic foot. In the UK \"podiatrist\" and \"chiropodist\" are protected titles. A beauty therapist never presents herself as either."
     ],
     [
       "Fitzpatrick scale",
-      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin, hard rubbing or a scratch more easily leaves a dark mark."
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin hard rubbing or a scratch more easily leaves a dark mark."
     ],
     [
       "PIH",
-      "A dark mark left after rubbing, injury or irritation of the skin. Common on darker skin and can last for months, on the top of the foot and the ankle too."
+      "A dark mark left after rubbing, an injury or irritation of the skin. Common on darker skin and can last for months, including on the top of the foot and the ankle."
     ],
     [
-      "disposable basin liner",
-      "A plastic bag that lines the foot basin and is thrown away after every client. The water never touches the basin itself."
+      "single-use foot bath liner",
+      "A plastic liner that lines the foot bath and is thrown away after every client. The water does not touch the bath itself."
     ],
     [
       "foot file",
-      "A wide file with a handle for hard skin. Best used with disposable abrasive pads that stick onto a metal base and are changed for every client."
+      "A wide file with a handle for hard skin. Best used with single-use abrasive pads that stick onto a metal base and are changed for every client."
     ],
     [
       "high-level disinfection",
-      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as nail clippers and a cuticle pusher. Before disinfecting, clean the tool with water, soap and a brush."
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as toenail clippers and pushers. Clean the tool with soap, water and a brush before you disinfect it."
     ],
     [
       "sterilisation",
@@ -241,14 +241,14 @@
     ],
     [
       "cleaning log",
-      "A sheet or file where you record, after every client, when the basin was cleaned and disinfected, with what and by whom. At an inspection it shows the procedure is really carried out."
+      "A sheet or file where you record, after every client, when the foot bath was cleaned and disinfected, with what and by whom. In an inspection it shows the procedure is really carried out."
     ]
   ],
   "purpose": "To keep a sportswoman's feet strong and clean: a short nail that is not pressed, hard skin smoothed but still protective, and a check for fungus and a dark nail.",
   "sources": [
     "DermNet and NHS: nail fungus, risk groups, and people with diabetes seeing a doctor",
-    "California Board of Barbering and Cosmetology: safe pedicure advice, hard skin is smoothed and not removed, no razor tools for hard skin (for comparison, not Israeli law)",
-    "Ministry of Health uniform specification for item 1.4a (Israel; manicure and pedicure): foot basins, disposable liners, disinfection and sterilisation",
+    "California Board of Barbering and Cosmetology: safe pedicure advice, hard skin is smoothed and not removed, no razor tools for hard skin (for comparison, not UK law)",
+    "Ministry of Health uniform specification for item 1.4a (Israel; manicure and pedicure): foot baths, disposable liners, disinfection and sterilisation",
     "General professional knowledge of pedicure technique (not verified in an open source, for review by a professional reviewer)"
   ],
   "reviewed": null,

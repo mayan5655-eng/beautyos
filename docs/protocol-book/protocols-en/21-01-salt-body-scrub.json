@@ -1,0 +1,296 @@
+{
+  "id": "21-01-salt-body-scrub",
+  "chapter": 21,
+  "chapterTitle": "Body: exfoliation, wraps, back treatments and body acne",
+  "number": "21.1",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Salt body scrub",
+  "subtitle": "A body scrub with salt grains and oil, for rough, dry skin. Not on skin that was recently shaved or waxed, and it ends with a rinse and moisturiser.",
+  "tags": [
+    "Depth: the top layer of the skin",
+    "45 minutes",
+    "Normal to thick skin",
+    "Every 3–4 weeks"
+  ],
+  "what": {
+    "text": "A [[mechanical exfoliation]] for the body: mix salt grains with oil and massage them in with circular movements. The salt removes dead cells, and the oil stays on the skin and softens it. After rinsing, apply moisturiser.",
+    "why": "<b>Why it works:</b> on the body, and especially on the legs, arms and back, dead cells build up and make the skin feel rough and look dull. A salt grain is fairly hard and sharp, so it removes them quickly. That same sharpness is why salt stings on broken or shaved skin."
+  },
+  "suits": [
+    "Dry, rough skin on the legs, arms and back",
+    "Preparation before a spray tan (a day or two before, not on the same day)",
+    "Thick skin on the knees and elbows",
+    "Fitzpatrick I–VI, with light pressure on darker skin",
+    "A pregnant client: only after a conversation, with light pressure, [[side-lying position]] and no heat"
+  ],
+  "contra": {
+    "items": [
+      "Shaving or waxing on the area in the last 48 hours: skip the area",
+      "Cuts, scratches, wounds or sunburn: do not treat the area",
+      "[[eczema]] or [[psoriasis]] in a flare, a rash or a skin infection",
+      "[[isotretinoin (e.g. Roaccutane)]] tablets (tablets for acne) now or in the last six months",
+      "An acid peel on the body in the last week",
+      "A mole or spot that has changed: do not scrub over it, and refer her to her GP"
+    ],
+    "why": "<b>Why:</b> salt on broken skin stings badly and irritates. Skin that has been shaved or waxed has already lost a layer, and more scrubbing removes too much and leaves redness and folliculitis.",
+    "adapt": [
+      "Sensitive skin: move to a sugar scrub (21.2), which has a gentler grain",
+      "Darker skin: light pressure only, because strong friction leaves a mark ([[PIH]])",
+      "Pregnancy and breastfeeding: only after a conversation, in the stricter column, with no heat and no long periods lying on her back",
+      "Varicose veins: do not scrub over them, pass over them with a light stroke only",
+      "Diabetes or reduced feeling in the feet: check the feet first, use light pressure, and on the feet move to sugar (21.2)"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide on the group by the [[Fitzpatrick scale]], the thickness of the skin and what came up in the {{form:body}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI) prone to marks from friction, thin, very dry or sensitive skin, a history of [[eczema]], a pregnant client, and a client having this treatment for the first time.",
+      "m": "Fair to medium skin (Fitzpatrick II–III), with no particular sensitivity.",
+      "r": "Thick, rough skin, for example on the knees, elbows and heels, that has already had the treatment with no unusual reaction."
+    },
+    "rows": [
+      [
+        "Grain",
+        "Very fine salt, or move to sugar",
+        "Fine to medium salt",
+        "Medium salt on thick areas"
+      ],
+      [
+        "Hand pressure",
+        "Light, gliding only",
+        "Medium",
+        "Medium, more on the knees and elbows"
+      ],
+      [
+        "Time on each area",
+        "One short pass",
+        "Two passes",
+        "Two passes, a third on thick areas"
+      ],
+      [
+        "Amount of oil in the mix",
+        "Plenty of oil, a little salt",
+        "Half and half, as the manufacturer says",
+        "As the manufacturer says"
+      ],
+      [
+        "Areas",
+        "No face, neck, chest or inner thighs. In pregnancy, no abdomen either",
+        "No face or chest",
+        "No face"
+      ],
+      [
+        "Interval between treatments",
+        "4 weeks",
+        "3–4 weeks",
+        "3 weeks"
+      ],
+      [
+        "After the treatment",
+        "No sun or sauna for 48 hours, protection on exposed areas",
+        "No sauna for 24 hours",
+        "No sauna for 24 hours"
+      ]
+    ],
+    "why": "<b>Why:</b> friction is an irritant. On darker skin, repeated irritation makes a mark that stays for months, and thin or sensitive skin goes red and burns. Thick skin on the knees and elbows tolerates more, and there you can add a pass."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her not to shave or wax for two days before, and to come without rich body cream on."
+      ],
+      [
+        "Before you start",
+        "Get a shower or warm towels ready for removal, and a warm room. Make sure the couch is covered with a disposable sheet."
+      ]
+    ],
+    "why": "<b>Why:</b> salt on shaved skin stings, and a cold room makes the client tense up instead of relaxing."
+  },
+  "equipment": [
+    "A ready-made salt and oil mix, or fine salt and a carrier oil",
+    "A separate bowl for each client and a spoon for portioning",
+    "A disposable sheet, disposable briefs, towels",
+    "A shower, or warm damp towels for removal",
+    "Body cream or oil for moisturising",
+    "Disposable gloves as needed"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "body",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and the {{form:body}}, and signs the {{form:treatment-consent}}. Ask about shaving, waxing and peels in the last few days.",
+      "why": "<b>Why every time:</b> medicines, blood pressure, pregnancy and the state of the skin change from one visit to the next. The answers here decide whether you treat and in which column.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the \"when not to treat\" list applies, or the client is not sure and does not want to answer: do not treat today."
+    },
+    {
+      "title": "Looking at the skin",
+      "text": "The client is in disposable briefs, covered with a towel. Uncover one area at a time and look: scratches, shaved areas, sunburn, varicose veins and moles.",
+      "why": "<b>Why before you touch:</b> on broken, burnt or flaring skin, every product stings and every bit of friction makes it worse. You only see it if you look first.",
+      "check": "The skin is intact, with no cuts, sunburn or rash.",
+      "stop": "A wound, an unexplained rash, a mole that has changed or an infection: skip the area, and if needed refer her to her GP."
+    },
+    {
+      "title": "Portioning a single dose",
+      "text": "With a clean spoon, take out of the tub what you need for one treatment, into a separate bowl. Do not put your hand in the tub.",
+      "why": "<b>Why:</b> a hand that has touched skin and goes into the tub passes bacteria on to every client after her.",
+      "check": "There is a portion in the bowl, and the tub is closed.",
+      "stop": "The mix has changed smell or colour: do not use it."
+    },
+    {
+      "title": "Scrubbing the legs",
+      "text": "Start at the feet and work up to the thigh, with circular movements. Pressure as the table says. Skip varicose veins and any shaved area.",
+      "why": "<b>Why from the bottom up:</b> this is the direction blood flows back to the heart, and the movement feels pleasant and does not drag the skin.",
+      "check": "The skin is slightly pink and smooth, and the client is comfortable.",
+      "stop": "Stinging, strong prickling or red patches: gently remove the scrub from the area and move on."
+    },
+    {
+      "title": "Arms, back and abdomen",
+      "text": "Continue to the arms, then the back. On the abdomen, very light pressure, moving clockwise. Do not touch the face, neck or chest. In pregnancy: skip the abdomen, and do the back with her lying on her side.",
+      "why": "<b>Why no face or chest:</b> the skin on the face, neck and chest is thin, and salt with a body-sized grain scratches it.",
+      "check": "Each area got the same treatment, without going over it again and again.",
+      "stop": "The client says it stings: stop on that area."
+    },
+    {
+      "title": "Removal",
+      "text": "The client showers in lukewarm water, without soap. Or remove it with warm damp towels, area by area.",
+      "why": "<b>Why no soap:</b> soap removes the layer of oil left behind, and that is exactly what softens the skin.",
+      "check": "No grains are left, especially in skin folds and between the toes.",
+      "stop": "The skin goes red in patches after the water: place a cool towel on it."
+    },
+    {
+      "title": "Moisturising and finishing",
+      "text": "Apply body cream or oil with long strokes. Explain what to do over the next few days.",
+      "why": "<b>Why:</b> after a scrub the skin loses water quickly. Moisturiser straight away seals the top layer.",
+      "check": "The skin is soft, not red, and the client knows what to do at home."
+    }
+  ],
+  "after": {
+    "items": [
+      "No shaving or waxing for 24 hours",
+      "No sauna, hot tub or chlorinated pool for 24 hours",
+      "Body cream in the evening and in the morning",
+      "On areas exposed to the sun: sunscreen",
+      "A spray tan: from tomorrow"
+    ],
+    "why": "<b>Why:</b> the skin is more exposed after we have removed a layer. Shaving, heat and chlorine sting it and can leave redness."
+  },
+  "doctor": "Refer her to her GP if you see: a mole or spot that has changed in colour, shape or size. A rash, blisters or itching that do not pass within 48 hours. Local heat, pus or pain that is getting worse in the area (if it is urgent, NHS 111, NHS 24 in Scotland).",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 3–4 weeks, or a day or two before a spray tan. At home: a gentle scrub once a week."
+      ],
+      [
+        "Records you must keep",
+        "Which areas, the grain size, the pressure and how the skin reacted. Areas you skipped, and why."
+      ]
+    ],
+    "why": "<b>Why record it:</b> next time you will know where the skin reacted, and start from there."
+  },
+  "tip": "Ask when the client shaves her legs, and book the scrub before the shave, not after it. A client who understands this order will come back with calmer skin.",
+  "glossary": [
+    [
+      "mechanical exfoliation",
+      "Removing dead cells by rubbing with grains, such as salt or sugar. The effect depends on the size of the grain and the pressure of the hand."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and rarely burns."
+    ],
+    [
+      "PIH",
+      "A dark mark left after irritation, friction, a spot or a treatment that was too strong. Common on darker skin, and it can stay for months."
+    ],
+    [
+      "eczema",
+      "A chronic inflammation of the skin with dryness, redness and itching. In a flare the skin is damaged, and you do not treat it."
+    ],
+    [
+      "psoriasis",
+      "A chronic skin disease with red, raised patches covered in silvery scales. In a flare, do not treat the area."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "Prescription tablets for severe acne. The skin becomes thin, dry and easily injured, so during treatment and for six months after it, no peels, no extractions and no waxing."
+    ],
+    [
+      "side-lying position",
+      "A position with a pillow between the knees, a pillow under the bump and a pillow under the head. This keeps pressure off the abdomen and the large blood vessels."
+    ]
+  ],
+  "purpose": "To remove dead cells from the body, smooth rough skin and leave it soft and ready for moisturiser.",
+  "sources": [
+    "Background research for the body chapter: body scrubs and wraps, contraindications, and no slimming or detox promises",
+    "Body protocols of professional skincare brands: the structure of a scrub and massage, and keeping away from shaved areas (background research, no wording copied)",
+    "DermNet: isotretinoin, no peels or waxing during treatment",
+    "Ministry of Health uniform specification for beauty businesses (Israel, item 1.4a): gloves and hygiene"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "The top layer of the skin"
+    ],
+    [
+      "Skin types",
+      "All, with light pressure on darker skin"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "A salt scrub the day after shaving",
+      "Ask about shaving at every appointment. If she has shaved, skip the area or move to sugar."
+    ],
+    [
+      "Scrubbing hard on darker skin",
+      "Light pressure, one pass. Strong friction leaves a mark."
+    ],
+    [
+      "Soap in the shower afterwards",
+      "Lukewarm water only, so that the oil stays on the skin."
+    ],
+    [
+      "Putting a hand in the large tub",
+      "A single portion in a bowl, with a clean spoon."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"We will start at your feet and work up. It should feel like a massage with grains. If anything stings, tell me and I will move to another area.\""
+    ],
+    [
+      "During",
+      "\"Now your arms and back. On your tummy I am very gentle.\""
+    ],
+    [
+      "After",
+      "\"No shaving and no sauna today or tomorrow. Body cream in the evening, and your skin will stay softer.\""
+    ]
+  ]
+}

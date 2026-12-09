@@ -929,3 +929,31 @@ Fitzpatrick scale, PIH.
 - 20.8: the "A&E or 999" wording is an addition required by the brief. The Hebrew sends everything to a podiatrist or doctor the same day.
 - 19.26: should acetone-soaked pads in a closed bag go to "an outside bin" at the end of the day? This is kept as written. Whether UK commercial waste rules treat small amounts of solvent-soaked salon waste as hazardous waste is not settled here. Flag for the reviewer.
 - 19.24 and 19.27: a pregnant member of staff is told to talk to "her GP or an occupational health adviser" (Hebrew: an occupational physician). The UK duty for a new or expectant mother's risk assessment is not added, because the Hebrew does not cover it. The reviewer may want it.
+
+## Batch 39 (20.9 to 20.19)
+
+Files: protocols-en/20-09 to 20-19 (11 files). All uk_scope tags are "ok", so there are no UK prerequisites paragraphs. validate_en.py: 11 files, 0 problems.
+
+Consistency with 20.1 to 20.8 (the other agent's batch)
+- After both batches existed I matched their labels: "single-use foot bath liner", "onychomycosis" (for the Hebrew "nail fungus"), "foot bath" (never "basin"), "hard skin (callus)", "corn", "ingrown toenail", "whirlpool foot spa", "podiatrist", "neuropathy (loss of sensation)", "poor circulation". Where the Hebrew glossary definition is word for word the same as in 20.1 to 20.8, I copied their English definition exactly.
+- New labels in this batch: "DVT (deep vein thrombosis)" (Hebrew: thrombosis, a clot in a vein), "blister", "bleeding under the nail", "surface disinfectant", "contact time". Existing labels reused: "paraffin wax", "oedema", "acrylates", "curing lamp", "free edge", "nail fold", "PIH", "Fitzpatrick scale".
+- 20.19 title is "Foot bath cleaning and log". The file name keeps "basin", as the Hebrew-side id does.
+
+UK adaptations (body text)
+- Wherever the Hebrew says to refer to a podiatrist, the text now says "her GP or an HCPC-registered podiatrist". The podiatrist glossary entry says "podiatrist" and "chiropodist" are protected titles.
+- 20.14 and 20.15: the Hebrew says Israeli law lists ingrown-nail treatment and corn removal among a certified podiatrist's activities. I replaced this with "this is podiatry work; protected titles; never offer it or present yourself as one". I did not claim that UK law reserves the procedure itself. The reviewer should confirm this framing.
+- 20.11, 20.18, 20.19: "forbidden in Israeli businesses under the uniform specification (1.4a)" (whirlpool spas, basin cleaning, grouping tools) became "the hygiene specification this book follows (1.16)". 20.19 "business licensing inspection (25.13)" became "an inspection (25.13)".
+- Suspected DVT (20.9, 20.12, 20.17): an urgent GP appointment or NHS 111 the same day, and 999 for breathlessness or chest pain. In 20.16 (pregnancy) it goes to her midwife or maternity unit straight away, with 999 if severe, breathless or with chest pain. Sudden swelling with a headache or blurred vision is handled the same way. The DVT glossary text in 20.16 is changed to match, so it is not identical to the text in 20.9 and 20.17, although the Hebrew is the same.
+- Infection signs (20.10 blister, 20.14 inflamed nail side, 20.15 corn, 20.18, 20.19): her GP, or NHS 111 (NHS 24 in Scotland) if urgent. Spreading redness, fever or feeling very unwell: A&E or 999. I added this escalation to the doctor/stop text; it is not in the Hebrew.
+- 20.10 and 20.11: athlete's foot is referred to "a pharmacist or her GP". This matches the UK, where pharmacies treat it.
+- Israeli sources are kept and marked (Israel). The California board entries keep "(for comparison, not Israeli law)", as 18.1 does. Reviewer: in the UK edition this wording may want to read "not UK law".
+- No isotretinoin, no drill or e-file wording issues. "e-file" is used in 20.11, 20.13 and 20.15.
+
+Points for the reviewer
+- 20.9 contra item 3: the Hebrew is "יבלת או יבלת עור". It literally repeats "corn/wart" and is ambiguous. I translated it as "a corn or a wart", which fits the cross-reference to 20.15.
+- 20.12 source "PMC13463912" and 20.13 sources "PMC13217139, PMC12539760" are kept as written. I did not verify these IDs.
+- 20.12: paraffin wax is described as cosmetic only, with no therapeutic claim. That is kept.
+- 20.16 Hebrew asks for a cushion under the RIGHT side so she tilts LEFT. This is kept and is consistent.
+- 20.17 tip contains "you can't" in quotes. The apostrophe is straight.
+- HEBREW: 20.11 is the men's pedicure, but step 3 and step 9 of the Hebrew refer to the client in the feminine ("לקוחה"), including "ready for the next client (f)". I wrote "he/him" for this client throughout. This is a gender slip in the Hebrew, not a content contradiction.
+- Coordinator: '(for comparison, not Israeli law)' changed to 'not UK law' in all English files.

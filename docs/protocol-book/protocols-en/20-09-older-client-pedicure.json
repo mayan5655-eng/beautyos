@@ -49,7 +49,7 @@
     "rows": [
       [
         "Chair and transfer",
-        "A steady chair with armrests, not low, close help, the basin put down only once she is seated",
+        "A steady chair with armrests, not low, close help, the foot bath put down only once she is seated",
         "A chair with armrests, a hand held out",
         "An ordinary chair, a hand available"
       ],
@@ -84,7 +84,7 @@
         "Slowly"
       ]
     ],
-    "why": "<b>Why:</b> thin skin tears under an ordinary file and bleeds from any scratch. With weak sensation the client will not tell you the water is too hot. Getting up quickly after sitting for a long time causes dizziness, and a wet floor next to the basin is slippery."
+    "why": "<b>Why:</b> thin skin tears under an ordinary file and bleeds from any scratch. With weak sensation the client will not tell you the water is too hot. Getting up quickly after sitting for a long time causes dizziness, and a wet floor next to the foot bath is slippery."
   },
   "prep": {
     "cards": [
@@ -102,7 +102,7 @@
   "equipment": [
     "A steady chair with armrests, at a height where her knees are at a right angle with her feet on the floor",
     "A non-slip mat next to the chair, dry towels for the floor",
-    "A water thermometer, a foot basin with a [[disposable basin liner]]",
+    "A water thermometer, a foot bath with a [[single-use foot bath liner]]",
     "A lamp and a small mirror",
     "Sterilised nail clippers and cuticle pusher, new fine files, orange sticks",
     "A rich foot cream, cuticle oil",
@@ -117,8 +117,8 @@
   "steps": [
     {
       "title": "A safe move into the chair",
-      "text": "The chair is close to the door, the way is clear, the mat is in place and the basin is not on the floor yet. The client comes close until the chair touches the backs of her knees, holds both armrests and sits down slowly. You stand beside her, one hand close to her back. Put the basin down only once she is sitting comfortably.",
-      "why": "<b>Why the basin goes last:</b> a basin on the floor is an obstacle, and spilt water makes the floor slippery. A fall in an older client can cause a fracture.",
+      "text": "The chair is close to the door, the way is clear, the mat is in place and the foot bath is not on the floor yet. The client comes close until the chair touches the backs of her knees, holds both armrests and sits down slowly. You stand beside her, one hand close to her back. Put the foot bath down only once she is sitting comfortably.",
+      "why": "<b>Why the foot bath goes last:</b> a foot bath on the floor is an obstacle, and spilt water makes the floor slippery. A fall in an older client can cause a fracture.",
       "check": "The client is sitting steadily, her back is supported and her feet are on the floor.",
       "stop": "The client sways, feels dizzy or cannot sit down by herself even with help: do not go on in the chair."
     },
@@ -163,16 +163,16 @@
     },
     {
       "title": "Getting up safely",
-      "text": "Take the basin away and dry the floor before she gets up. Help her put on socks and shoes while she is seated. She sits upright for a moment with her feet on the floor, and only then gets up slowly, hands on the armrests, with you beside her.",
+      "text": "Take the foot bath away and dry the floor before she gets up. Help her put on socks and shoes while she is seated. She sits upright for a moment with her feet on the floor, and only then gets up slowly, hands on the armrests, with you beside her.",
       "why": "<b>Why wait a moment:</b> getting up quickly after sitting for a long time causes dizziness. Cream on the sole is slippery without shoes.",
       "check": "The client is standing steadily, in her shoes, and the floor is dry.",
       "stop": "Dizziness: sit her down straight away, give her water to drink, and wait."
     },
     {
-      "title": "After the client: basin, tools and log",
-      "text": "The liner goes from the basin into the bin, and you wipe and disinfect the basin following 20.19. Metal tools go into a closed container marked \"used\". Then clean them with water, soap and a brush, rinse, dry with disposable paper, and pass them on for [[high-level disinfection]] or [[sterilisation]] according to the kind of contact. File, buffers, orange stick and toe separators go in the bin, or are given to the client.",
+      "title": "After the client: foot bath, tools and log",
+      "text": "The liner goes from the foot bath into the bin, and you wipe and disinfect the foot bath following 20.19. Metal tools go into a closed container marked \"used\". Then clean them with water, soap and a brush, rinse, dry with disposable paper, and pass them on for [[high-level disinfection]] or [[sterilisation]] according to the kind of contact. File, buffers, orange stick and toe separators go in the bin, or are given to the client.",
       "why": "<b>Why clean first:</b> disinfectant does not get through skin residue. A tool that has not been cleaned is not really disinfected, even if it sat in the container. A tool that has had blood on it goes for sterilisation in every case.",
-      "check": "The basin is dry and entered in the [[cleaning log]], the used tools are in the closed container, and the station is ready for the next client."
+      "check": "The foot bath is dry and entered in the [[cleaning log]], the used tools are in the closed container, and the station is ready for the next client."
     }
   ],
   "after": {
@@ -202,11 +202,11 @@
   "glossary": [
     [
       "podiatrist",
-      "A health professional who treats foot problems: corns, ingrown nails, fungus, wounds and the diabetic foot. In the UK \"podiatrist\" and \"chiropodist\" are protected titles: only someone registered with the HCPC (Health and Care Professions Council) may use them. A beauty therapist never presents herself as one."
+      "A health professional registered with the Health and Care Professions Council (HCPC) who treats problems of the foot: corns, ingrown toenails, fungal infection, wounds and the diabetic foot. In the UK \"podiatrist\" and \"chiropodist\" are protected titles. A beauty therapist never presents herself as either."
     ],
     [
       "poor circulation",
-      "Blood reaching the feet slowly. Signs: cold, pale or bluish feet, thin shiny skin, wounds that heal slowly. A small wound here heals with difficulty."
+      "Blood reaching the feet slowly. Signs: cold, pale or bluish feet, thin, shiny skin, wounds that heal slowly. A small wound here heals badly."
     ],
     [
       "DVT (deep vein thrombosis)",
@@ -214,19 +214,19 @@
     ],
     [
       "varicose veins",
-      "Widened, twisting veins in the legs, blue and raised under the skin. The blood flows slowly in them, and pressure or heat on them puts a strain on them."
+      "Widened, twisting veins on the legs, blue and raised under the skin. Blood flows slowly in them, and pressure or heat on them puts a strain on them."
     ],
     [
       "Fitzpatrick scale",
-      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin, hard rubbing or a scratch more easily leaves a dark mark."
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin hard rubbing or a scratch more easily leaves a dark mark."
     ],
     [
-      "disposable basin liner",
-      "A plastic bag that lines the foot basin and is thrown away after every client. The water never touches the basin itself."
+      "single-use foot bath liner",
+      "A plastic liner that lines the foot bath and is thrown away after every client. The water does not touch the bath itself."
     ],
     [
       "high-level disinfection",
-      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as nail clippers and a cuticle pusher. Before disinfecting, clean the tool with water, soap and a brush."
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as toenail clippers and pushers. Clean the tool with soap, water and a brush before you disinfect it."
     ],
     [
       "sterilisation",
@@ -234,14 +234,14 @@
     ],
     [
       "cleaning log",
-      "A sheet or file where you record, after every client, when the basin was cleaned and disinfected, with what and by whom. At an inspection it shows the procedure is really carried out."
+      "A sheet or file where you record, after every client, when the foot bath was cleaned and disinfected, with what and by whom. In an inspection it shows the procedure is really carried out."
     ]
   ],
   "purpose": "To give an older client a gentle, safe pedicure: a move into the chair with no fall, a check of sensation and circulation, no injury to thin skin, and referral of a thick nail.",
   "sources": [
     "DermNet and NHS: nail fungus, risk groups, and people with diabetes seeing a doctor",
     "DermNet: diabetic foot ulcer, loss of sensation, ulcers under hard skin, prompt treatment of cracks and athlete's foot",
-    "Ministry of Health uniform specification for item 1.4a (Israel; manicure and pedicure): foot basins, disposable liners, disinfection and sterilisation",
+    "Ministry of Health uniform specification for item 1.4a (Israel; manicure and pedicure): foot baths, disposable liners, disinfection and sterilisation",
     "General professional knowledge of pedicure technique (not verified in an open source, for review by a professional reviewer)"
   ],
   "reviewed": null,
@@ -273,8 +273,8 @@
   ],
   "mistakes": [
     [
-      "Putting the basin down before she sits",
-      "Seat her safely first, then the basin."
+      "Putting the foot bath down before she sits",
+      "Seat her safely first, then the foot bath."
     ],
     [
       "Cutting a thick nail by force",

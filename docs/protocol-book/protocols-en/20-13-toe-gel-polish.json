@@ -25,7 +25,7 @@
   ],
   "contra": {
     "items": [
-      "A thick, yellow, crumbling or lifted nail ([[nail fungus]]): do not coat it. Refer her (see 18.19)",
+      "A thick, yellow, crumbling or lifted nail ([[onychomycosis]]): do not coat it. Refer her (see 18.19)",
       "A red, painful side of the nail, or a wound next to the nail: do not coat it, and refer her to her GP or an HCPC-registered [[podiatrist]] (see 20.14)",
       "A known allergy to gel or acrylic, or itching and swelling after gel in the past: no gel (see 19.20)",
       "A green nail or an odd colour under old gel: remove it and refer her (see 18.20)"
@@ -193,20 +193,20 @@
       "The substances in gel that harden in the lamp. Gel that has not fully cured stays partly liquid, and its contact with the skin can cause an allergy that lasts for life."
     ],
     [
-      "nail fungus",
-      "A thick nail, yellow, white or grey, that crumbles or lifts, usually on the big toe. It is contagious. A beauty therapist does not diagnose or treat it, and does not coat it."
+      "onychomycosis",
+      "A fungal infection of the nail: thick, yellow, white or grey, crumbling or lifting, usually on the big toe. It is contagious. A beauty therapist does not diagnose it, treat it or coat it."
     ],
     [
       "podiatrist",
-      "A health professional who treats foot problems: corns, ingrown nails, fungus, wounds and the diabetic foot. In the UK \"podiatrist\" and \"chiropodist\" are protected titles: only someone registered with the HCPC (Health and Care Professions Council) may use them. A beauty therapist never presents herself as one."
+      "A health professional registered with the Health and Care Professions Council (HCPC) who treats problems of the foot: corns, ingrown toenails, fungal infection, wounds and the diabetic foot. In the UK \"podiatrist\" and \"chiropodist\" are protected titles. A beauty therapist never presents herself as either."
     ],
     [
       "Fitzpatrick scale",
-      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin, hard rubbing or a scratch more easily leaves a dark mark."
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin hard rubbing or a scratch more easily leaves a dark mark."
     ],
     [
       "high-level disinfection",
-      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as nail clippers and a cuticle pusher. Before disinfecting, clean the tool with water, soap and a brush."
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as toenail clippers and pushers. Clean the tool with soap, water and a brush before you disinfect it."
     ],
     [
       "sterilisation",
@@ -217,7 +217,7 @@
   "sources": [
     "Reviews of acrylate allergy from gel (PMC13217139, PMC12539760): full curing, no contact with the skin",
     "NHS and DermNet: nail fungus, risk groups, and people with diabetes seeing a doctor",
-    "Ministry of Health uniform specification for item 1.4a (Israel; manicure and pedicure): foot basins, disposable liners, disinfection and sterilisation",
+    "Ministry of Health uniform specification for item 1.4a (Israel; manicure and pedicure): foot baths, disposable liners, disinfection and sterilisation",
     "Health and Safety Authority (Ireland): contagious infections in nail services, gloves and dust",
     "General professional knowledge of pedicure technique (not verified in an open source, for review by a professional reviewer)"
   ],

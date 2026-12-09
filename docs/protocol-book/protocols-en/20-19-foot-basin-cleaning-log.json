@@ -1,0 +1,300 @@
+{
+  "id": "20-19-foot-basin-cleaning-log",
+  "chapter": 20,
+  "chapterTitle": "Pedicure (cosmetic only, with podiatrist referrals)",
+  "number": "20.19",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Foot bath cleaning and log",
+  "subtitle": "A procedure for every salon: how to clean, disinfect and dry a foot bath after every client, what to do at the end of the day, how to process pedicure tools, and what to write in the log. No whirlpool foot spas.",
+  "tags": [
+    "Depth: not relevant",
+    "10 minutes per client",
+    "Every salon",
+    "After every client"
+  ],
+  "what": {
+    "text": "A foot bath is where every client's foot sits in water. Under the hygiene specification this book follows (1.16), a [[whirlpool foot spa]] is not used in the salon, and a reusable foot bath is cleaned and disinfected after every client, or lined with a [[single-use foot bath liner]]. This procedure sets out the order of work, how to process the tools, and the [[cleaning log]].",
+    "why": "<b>Why it matters:</b> a study of whirlpool foot spas in salons in California found bacteria in 29 of 30 foot baths. The dirt built up behind the screen over the pipes, where ordinary cleaning does not reach, and one outbreak affected more than a hundred clients. A simple foot bath, cleaning before disinfecting, and a log that shows it was done are the protection."
+  },
+  "suits": [
+    "Every salon or beauty therapist who works with a foot bath",
+    "A new member of staff, as part of her training",
+    "Preparing for an inspection (see 25.13)",
+    "A mobile beauty therapist with a portable foot bath"
+  ],
+  "contra": {
+    "items": [
+      "A foot bath with jets, pipes or a whirlpool: do not use it for pedicures in the salon (the hygiene specification this book follows, 1.16)",
+      "A cracked foot bath, or one with deep scratches or rust: replace it. Dirt stays in cracks even after cleaning",
+      "A disposable liner that has torn or leaked: treat the foot bath as if it had not been lined, with full cleaning and disinfection",
+      "A disinfectant with no label, past its expiry date, or mixed with another product: do not use it"
+    ],
+    "why": "<b>Why:</b> dirt builds up in pipes and cracks where disinfectant cannot reach. Mixing cleaning and disinfecting products can release dangerous gases, and an expired product does not work.",
+    "adapt": [
+      "A client with suspected fungus, a wart or an infection, or blood in the water: full cleaning and disinfection even if there was a liner, following the stricter column",
+      "A portable foot bath for home visits: the same procedure, and a closed container for transport",
+      "A pregnant beauty therapist: the procedure is the same, with gloves and good ventilation while working with the disinfectant"
+    ]
+  },
+  "adjust": {
+    "intro": "In this procedure the \"groups\" are decided by what happened in the treatment, not by skin type. The [[Fitzpatrick scale]] is not relevant here. When in doubt whether something got into the water, work in the stricter column.",
+    "who": {
+      "s": "After a client with suspected fungus, a wart, an infection or a wound, after blood in the water, or when the liner tore.",
+      "m": "A foot bath with no liner, after a client with healthy feet.",
+      "r": "A foot bath with an intact disposable liner, after a client with healthy feet."
+    },
+    "rows": [
+      [
+        "The liner",
+        "In the bin, then full cleaning of the foot bath",
+        "None",
+        "In the bin carefully, without spilling"
+      ],
+      [
+        "Cleaning",
+        "Soap, the foot bath's own brush, the whole surface",
+        "Soap, the foot bath's own brush, the whole surface",
+        "Wiping the inside of the foot bath and checking there is no moisture"
+      ],
+      [
+        "Disinfection",
+        "Disinfectant following the label, full contact time. With blood: following the blood spill procedure (25.4)",
+        "Disinfectant following the label, full contact time",
+        "Wiping with disinfectant following the label"
+      ],
+      [
+        "Drying",
+        "Disposable paper, then air",
+        "Disposable paper",
+        "Disposable paper"
+      ],
+      [
+        "Tools",
+        "All metal tools for sterilisation",
+        "According to the kind of contact",
+        "According to the kind of contact"
+      ],
+      [
+        "Log",
+        "A full entry and a note of what happened",
+        "A full entry",
+        "An entry, including that there was a liner"
+      ]
+    ],
+    "why": "<b>Why:</b> an intact liner protects the foot bath, so wiping and checking is enough. With no liner, or when there was something contagious in the water, cleaning is what removes the dirt, and disinfection only works on a clean surface."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Once",
+        "Buy a brush kept only for the foot bath and a suitable surface disinfectant, and print a cleaning log for each foot bath."
+      ],
+      [
+        "Every morning",
+        "Check that there are liners, in-date disinfectant and paper. The foot bath is dry and clean from the evening before."
+      ]
+    ],
+    "why": "<b>Why a brush kept for the foot bath:</b> a brush that also cleans a sink or another surface carries dirt between them."
+  },
+  "equipment": [
+    "A simple, smooth foot bath, with no pipes and no jets",
+    "Disposable liners that fit the size of the foot bath",
+    "Soap or a cleaning product, and a brush kept only for the foot bath",
+    "A [[surface disinfectant]] following the specification and the label, and a timer",
+    "Disposable paper, disposable gloves, and safety glasses for working with the disinfectant",
+    "A closed container marked \"used\" for metal tools, a cleaning brush for tools",
+    "A steriliser or access to sterilisation, sterilisation pouches with an indicator",
+    "A cleaning log and a sterilisation log"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Before the client: forms and a ready foot bath",
+      "text": "Every pedicure client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Before she comes in: the foot bath is clean and dry, and entered in the log after the previous client. Line it with a new liner, fold the edges out over the rim, and fill it with water.",
+      "why": "<b>Why check the log:</b> a foot bath that looks clean has not necessarily been disinfected. The entry tells you it has, and a client who sees it is reassured.",
+      "check": "There is an entry for the previous client, and the liner covers the whole foot bath and the rim.",
+      "stop": "No entry: clean and disinfect first, even if it looks clean."
+    },
+    {
+      "title": "After the client: emptying",
+      "text": "Put on gloves. With a liner: gather the edges of the liner up, pour the water carefully into the designated sink or drain, and throw the liner away. With no liner: pour away the water and remove any skin residue or dirt with paper.",
+      "why": "<b>Why carefully:</b> water spilt on the floor or the rim spreads whatever was on the feet. And it is easy to slip on.",
+      "check": "The foot bath is empty, with no residue.",
+      "stop": "The liner tore or leaked: go on to full cleaning, following the stricter column."
+    },
+    {
+      "title": "Cleaning before disinfecting",
+      "text": "With an intact liner (the less strict column): wipe the inside of the foot bath and check there is no moisture or marks. In every other case: water and soap, and scrub the whole surface with the foot bath's own brush: bottom, sides, corners and rim. Rinse with clean water.",
+      "why": "<b>Why clean first:</b> disinfectant does not get through a layer of skin, grease and soap. Cleaning removes the dirt, and disinfection kills what is left.",
+      "check": "The foot bath looks and feels clean, with no slippery layer on the bottom."
+    },
+    {
+      "title": "Disinfecting for the full contact time",
+      "text": "Prepare the [[surface disinfectant]] exactly as the label and the specification say, with gloves and glasses. Fill or wet the whole inside of the foot bath and the rim. Set a timer for the [[contact time]] written on the label. The foot bath stays wet for the whole of that time. If there was blood, follow the blood spill procedure (25.4).",
+      "why": "<b>Why a timer:</b> the disinfectant only works if it stays wet on the surface for the whole time given on the label. The contact time is what is written on the label of your product, not a general number. Wiping too early leaves bacteria behind.",
+      "check": "The whole surface is wet, and the timer is running.",
+      "stop": "The product has no label, is past its expiry date, or was mixed with another product: pour it away and make up a fresh one."
+    },
+    {
+      "title": "Rinsing and drying",
+      "text": "At the end of the contact time: empty the foot bath, rinse with clean water if the label requires it, and dry with disposable paper. Leave the foot bath open to air-dry, upside down or on its side.",
+      "why": "<b>Why dry it:</b> in water standing at the bottom, bacteria and fungi multiply again. A dry foot bath stays clean.",
+      "check": "The foot bath is completely dry, with no drops in the corners."
+    },
+    {
+      "title": "The log entry",
+      "text": "In the foot bath's [[cleaning log]] write: date and time, whether there was a liner, what was done (cleaning, disinfection, the name of the product), and whether anything unusual happened (blood, a torn liner, a suspected infection). Initial it.",
+      "why": "<b>Why write it every time:</b> at an inspection and after a complaint, the log is the proof the procedure was really carried out. \"I always clean it\" is not enough.",
+      "check": "There is a signed line for this client."
+    },
+    {
+      "title": "Processing pedicure tools",
+      "text": "The metal tools go from the closed container to cleaning: rinse in cold water, take them apart if possible, scrub in hot water with soap and a brush, rinse and dry with paper. Then according to the kind of contact: a tool that touched skin that may not be intact, such as nail clippers and a cuticle pusher, goes through [[high-level disinfection]]. A tool that penetrated the skin or had blood on it goes through [[sterilisation]]. Tools for sterilisation are packed in a pouch with a date and an indicator.",
+      "why": "<b>Why according to the kind of contact:</b> the hygiene specification this book follows (1.16) groups tools by what they have touched. The deeper the contact, the higher the requirement. The detail is in 1.16 and protocol 25.2.",
+      "check": "The tools are clean, packed or in the disinfection process, and the sterilisation log is up to date.",
+      "stop": "A tool with residue after cleaning: clean it again before disinfection or sterilisation. A sterilisation pouch whose indicator has not changed colour: the tools do not count as sterilised."
+    },
+    {
+      "title": "End of the day",
+      "text": "After the last client: full cleaning and disinfection of every foot bath, even if every client had a liner. Dry them and store them in a dry, covered place. Disinfect the surface the foot bath stands on and the chair. Check that the log is complete, and order liners and disinfectant if needed.",
+      "why": "<b>Why even with liners:</b> water splashes over the rim, and a liner can leak without you seeing. Cleaning at the end of the day deals with anything that may have been missed.",
+      "check": "All the foot baths are dry and stored, and the day's log is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "For the client: do not shave the legs before a pedicure",
+      "For the client: if a lump, boil or wound appears on the lower leg after a pedicure, see her GP and tell the salon",
+      "For the team: every member of staff knows the procedure and signs it",
+      "For the salon owner: check the logs once a week"
+    ],
+    "why": "<b>Why:</b> shaving cuts are the opening for bacteria from the water. When a client reports an infection, the log is how you check what happened that day."
+  },
+  "doctor": "Refer to her GP any client who reports, after a pedicure, a lump, boil, spots of pus or a wound on the lower leg or foot (NHS 111, NHS 24 in Scotland, if it is urgent; redness that is spreading, a fever or feeling very unwell: A&E or 999). In that case check the log for that day, and report it following the adverse reaction procedure (25.17). A member of staff exposed to blood: follow the blood exposure incident procedure (25.6).",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "After every client, and at the end of every day. A check of the logs once a week."
+      ],
+      [
+        "Records you must keep",
+        "A cleaning log for each foot bath: date, time, liner yes or no, product, any unusual event and a signature. A sterilisation log for the tools."
+      ]
+    ],
+    "why": "<b>Why keep them:</b> at an inspection the logs show the procedure was carried out every day, and they let you look back when there is a complaint."
+  },
+  "tip": "Hang the log on the wall next to the foot bath, not in a drawer. When the client can see it, it reminds you to fill it in, and it also shows her, without a word, how you work.",
+  "glossary": [
+    [
+      "whirlpool foot spa",
+      "A foot bath with jets and pipes that swirl the water. The hygiene specification this book follows (1.16) does not allow it, because dirt and bacteria build up in the pipes and do not come out with cleaning."
+    ],
+    [
+      "single-use foot bath liner",
+      "A plastic liner that lines the foot bath and is thrown away after every client. The water does not touch the bath itself."
+    ],
+    [
+      "cleaning log",
+      "A sheet or file where you record, after every client, when the foot bath was cleaned and disinfected, with what and by whom. In an inspection it shows the procedure is really carried out."
+    ],
+    [
+      "surface disinfectant",
+      "A product that kills bacteria, fungi and viruses on surfaces. Use it at the concentration and for the time given on the label and in the specification, and never mix products."
+    ],
+    [
+      "contact time",
+      "How long the disinfectant needs to stay wet on the surface to work. It is written on the label. Wiping too early leaves bacteria behind."
+    ],
+    [
+      "high-level disinfection",
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as toenail clippers and pushers. Clean the tool with soap, water and a brush before you disinfect it."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria, viruses and spores, in an autoclave or a dry heat oven. Required for every tool that has penetrated the skin or had blood on it. The tools are packed in a pouch with a date and a colour indicator."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin hard rubbing or a scratch more easily leaves a dark mark."
+    ]
+  ],
+  "purpose": "To clean, disinfect, dry and record the foot bath and pedicure tools after every client, so that no client ever sits in another client's water.",
+  "sources": [
+    "Ministry of Health uniform specification for item 1.4a (Israel; manicure and pedicure): foot baths, disposable liners, disinfection and sterilisation",
+    "Business Licensing Regulations (proper sanitary conditions for non-medical businesses treating the human body) (Israel, 1992)",
+    "California Board of Barbering and Cosmetology: order of foot bath cleaning and the log (for comparison, not UK law)",
+    "Vugia et al., 2005: bacteria in 29 of 30 whirlpool foot spas, an outbreak at a salon with more than a hundred clients (from the study by Winthrop et al., 2002), leg shaving as a risk factor (PMC3320319)",
+    "Health and Safety Authority (Ireland): contagious infections in nail services, gloves and dust",
+    "General professional knowledge of pedicure technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "10 minutes per client"
+    ],
+    [
+      "Depth",
+      "Not relevant"
+    ],
+    [
+      "Skin types",
+      "Not relevant"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Not relevant"
+    ],
+    [
+      "Frequency",
+      "After every client"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Spraying disinfectant and wiping straight away",
+      "The foot bath stays wet for the whole contact time on the label, with a timer."
+    ],
+    [
+      "Disinfecting without cleaning first",
+      "Soap and a brush first. Disinfectant does not get through dirt."
+    ],
+    [
+      "Not cleaning at the end of the day because there were liners",
+      "Full cleaning and disinfection at the end of every day."
+    ],
+    [
+      "Mixing two cleaning products \"to make it stronger\"",
+      "One product, following the label. Mixing can release a dangerous gas."
+    ],
+    [
+      "Filling in the log at the end of the week from memory",
+      "Write it straight after every client."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"The foot bath was cleaned and disinfected after the last client, here is the entry. And now I am putting in a new liner just for you.\""
+    ],
+    [
+      "During",
+      "\"There are no pipes or jets here. That is on purpose, so everything can be cleaned.\""
+    ],
+    [
+      "After",
+      "\"If you see a lump or a wound on your leg in the next few weeks, see your GP and let me know, so I can check the records.\""
+    ]
+  ]
+}

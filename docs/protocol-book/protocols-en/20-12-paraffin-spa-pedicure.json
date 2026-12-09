@@ -101,7 +101,7 @@
     "A paraffin heater with temperature control, following the manufacturer",
     "Cosmetic paraffin wax, a disposable cup or small bowl for a single portion, a disposable brush or a bag for filling",
     "Plastic foot bags, clean bootees or towelling boots",
-    "All the classic pedicure equipment (20.1), including a [[disposable basin liner]]",
+    "All the classic pedicure equipment (20.1), including a [[single-use foot bath liner]]",
     "A rich foot cream, a cotton bud for the sensation check",
     "Gloves, towels and disposable paper"
   ],
@@ -167,10 +167,10 @@
       "check": "The polish is smooth and off the skin."
     },
     {
-      "title": "After the client: basin, tools and log",
-      "text": "The liner goes from the basin into the bin, and you wipe and disinfect the basin following 20.19. Metal tools go into a closed container marked \"used\". Then clean them with water, soap and a brush, rinse, dry with disposable paper, and pass them on for [[high-level disinfection]] or [[sterilisation]] according to the kind of contact. File, buffers, orange stick and toe separators go in the bin, or are given to the client. Cover the heater, and never put leftover paraffin back into it.",
+      "title": "After the client: foot bath, tools and log",
+      "text": "The liner goes from the foot bath into the bin, and you wipe and disinfect the foot bath following 20.19. Metal tools go into a closed container marked \"used\". Then clean them with water, soap and a brush, rinse, dry with disposable paper, and pass them on for [[high-level disinfection]] or [[sterilisation]] according to the kind of contact. File, buffers, orange stick and toe separators go in the bin, or are given to the client. Cover the heater, and never put leftover paraffin back into it.",
       "why": "<b>Why clean first:</b> disinfectant does not get through skin residue. A tool that has not been cleaned is not really disinfected, even if it sat in the container. A tool that has had blood on it goes for sterilisation in every case.",
-      "check": "The basin is dry and entered in the [[cleaning log]], the used tools are in the closed container, and the station is ready for the next client."
+      "check": "The foot bath is dry and entered in the [[cleaning log]], the used tools are in the closed container, and the station is ready for the next client."
     }
   ],
   "after": {
@@ -203,27 +203,27 @@
     ],
     [
       "neuropathy (loss of sensation)",
-      "Nerve damage that reduces sensation in the feet. Common with diabetes. The client does not feel heat, a cut or pressure, so she can be injured without knowing."
+      "Nerve damage that reduces feeling in the feet. Common with diabetes. The client does not feel heat, a cut or pressure, so she can be injured without knowing."
     ],
     [
       "poor circulation",
-      "Blood reaching the feet slowly. Signs: cold, pale or bluish feet, thin shiny skin, wounds that heal slowly. A small wound here heals with difficulty."
+      "Blood reaching the feet slowly. Signs: cold, pale or bluish feet, thin, shiny skin, wounds that heal slowly. A small wound here heals badly."
     ],
     [
       "varicose veins",
-      "Widened, twisting veins in the legs, blue and raised under the skin. The blood flows slowly in them, and pressure or heat on them puts a strain on them."
+      "Widened, twisting veins on the legs, blue and raised under the skin. Blood flows slowly in them, and pressure or heat on them puts a strain on them."
     ],
     [
       "Fitzpatrick scale",
-      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin, hard rubbing or a scratch more easily leaves a dark mark."
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin hard rubbing or a scratch more easily leaves a dark mark."
     ],
     [
-      "disposable basin liner",
-      "A plastic bag that lines the foot basin and is thrown away after every client. The water never touches the basin itself."
+      "single-use foot bath liner",
+      "A plastic liner that lines the foot bath and is thrown away after every client. The water does not touch the bath itself."
     ],
     [
       "high-level disinfection",
-      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as nail clippers and a cuticle pusher. Before disinfecting, clean the tool with water, soap and a brush."
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as toenail clippers and pushers. Clean the tool with soap, water and a brush before you disinfect it."
     ],
     [
       "sterilisation",
@@ -231,7 +231,7 @@
     ],
     [
       "cleaning log",
-      "A sheet or file where you record, after every client, when the basin was cleaned and disinfected, with what and by whom. At an inspection it shows the procedure is really carried out."
+      "A sheet or file where you record, after every client, when the foot bath was cleaned and disinfected, with what and by whom. In an inspection it shows the procedure is really carried out."
     ]
   ],
   "purpose": "To add to a classic pedicure a warm paraffin wrap that softens and calms, only after a sensation check and in a single portion.",
@@ -239,7 +239,7 @@
     "Meta-analysis of heat therapy including paraffin on the hands (PMC13463912), for comfort only and with no therapeutic claim",
     "Background research on paraffin for hands and feet: single portion, heat test on the wrist, excluding reduced sensation (general professional knowledge, not verified in an open source)",
     "DermNet: diabetic foot ulcer, loss of sensation, ulcers under hard skin, prompt treatment of cracks and athlete's foot",
-    "Ministry of Health uniform specification for item 1.4a (Israel; manicure and pedicure): foot basins, disposable liners, disinfection and sterilisation",
+    "Ministry of Health uniform specification for item 1.4a (Israel; manicure and pedicure): foot baths, disposable liners, disinfection and sterilisation",
     "General professional knowledge of pedicure technique (not verified in an open source, for review by a professional reviewer)"
   ],
   "reviewed": null,
