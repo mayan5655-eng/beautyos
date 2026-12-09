@@ -25,7 +25,7 @@
   ],
   "contra": {
     "items": [
-      "Swelling on one side, swelling with pain, local heat or a red eye: do not treat, and refer her to her GP the same day, or to NHS 111 (NHS 24 in Scotland)",
+      "Swelling on one side, swelling with pain, local heat or a red eye: do not treat, and refer her to her GP the same day, or to NHS 111",
       "Swelling of the lips or tongue, or difficulty breathing: an emergency. Call 999 at once",
       "An allergy to cold (cold urticaria), Raynaud's phenomenon or unusual sensitivity to cold: no cold, drainage only",
       "A facial injection in the last few days: do not touch the area, as she was told at the clinic (14.13)",
@@ -161,7 +161,7 @@
     ],
     "why": "<b>Why:</b> the treatment reduces puffiness for a few hours. What she does today and tonight decides whether it comes back tomorrow."
   },
-  "doctor": "Refer her to her GP for: swelling on one side, swelling with pain, heat or redness, a red or itchy eye, or puffiness that does not go down within a day or two. If it is urgent and she cannot get a GP appointment, she calls NHS 111 (NHS 24 in Scotland). Swelling of the lips or tongue, or difficulty breathing: an emergency, call 999 at once.",
+  "doctor": "Refer her to her GP for: swelling on one side, swelling with pain, heat or redness, a red or itchy eye, or puffiness that does not go down within a day or two. If it is urgent and she cannot get a GP appointment, she calls NHS 111. Swelling of the lips or tongue, or difficulty breathing: an emergency, call 999 at once.",
   "series": {
     "cards": [
       [

@@ -137,7 +137,7 @@
     },
     {
       "title": "Where to send her",
-      "text": "A referral sheet: what you saw and when. Her GP the same day, and if she cannot get an appointment, NHS 111 (NHS 24 in Scotland). Spreading redness, red streaks, a fever or pain in the hand: the same day without fail, through her GP or NHS 111 (NHS 24 in Scotland). If she feels very unwell: A&E or call 999.",
+      "text": "A referral sheet: what you saw and when. Her GP the same day, and if she cannot get an appointment, NHS 111. Spreading redness, red streaks, a fever or pain in the hand: the same day without fail, through her GP or NHS 111. If she feels very unwell: A&E or call 999.",
       "why": "<b>Why the same day:</b> an acute infection can spread to the hand and the tendons. Early treatment is shorter and simpler.",
       "check": "The client knows where she is going now."
     },
@@ -159,12 +159,12 @@
       "See her GP today",
       "Do not press, prick or try to drain it at home",
       "No polish, and no manicure until the infection has gone and the skin has closed",
-      "Red streaks, a fever or spreading pain: get urgent help straight away through NHS 111 (NHS 24 in Scotland), or A&E or 999 if she feels very unwell",
+      "Red streaks, a fever or spreading pain: get urgent help straight away through NHS 111, or A&E or 999 if she feels very unwell",
       "Once it has gone: do not cut or pull off skin, use oil instead"
     ],
     "why": "<b>Why:</b> an acute infection heals quickly with the right treatment, and spreads when you try to treat it yourself."
   },
-  "doctor": "Always refer her to her GP, the same day, or NHS 111 (NHS 24 in Scotland) if she cannot be seen that day. Without waiting, if there are red streaks on the hand, spreading redness, pain spreading into the hand, a fever, diabetes, a weak immune system or chemotherapy. If she feels very unwell: A&E or call 999. Painful blisters on the fingertip also go to her GP.",
+  "doctor": "Always refer her to her GP, the same day, or NHS 111 if she cannot be seen that day. Without waiting, if there are red streaks on the hand, spreading redness, pain spreading into the hand, a fever, diabetes, a weak immune system or chemotherapy. If she feels very unwell: A&E or call 999. Painful blisters on the fingertip also go to her GP.",
   "series": {
     "cards": [
       [
@@ -268,7 +268,7 @@
     ],
     [
       "After",
-      "\"Here is a sheet for the doctor. If red streaks appear or you get a fever, call NHS 111 (NHS 24 in Scotland) straight away, and if you feel very unwell, 999. Let me know how you get on, and we will book in once it has gone.\""
+      "\"Here is a sheet for the doctor. If red streaks appear or you get a fever, call NHS 111 straight away, and if you feel very unwell, 999. Let me know how you get on, and we will book in once it has gone.\""
     ]
   ]
 }

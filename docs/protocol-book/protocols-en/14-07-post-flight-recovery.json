@@ -25,7 +25,7 @@
   ],
   "contra": {
     "items": [
-      "One leg swollen, painful or warm after a long flight: do not treat, and send her for medical help the same day, to her GP or NHS 111 (NHS 24 in Scotland). Shortness of breath or chest pain: an emergency, call 999",
+      "One leg swollen, painful or warm after a long flight: do not treat, and send her for medical help the same day, to her GP or NHS 111. Shortness of breath or chest pain: an emergency, call 999",
       "An infection, an open wound, an active herpes sore or an unexplained rash: do not treat the area, and refer her to her GP",
       "Sunburn from the holiday: only a cool compress and moisture, no massage",
       "A temperature or acute illness, a blood clot in the past, or lymphoedema after cancer treatment: no drainage (12.1)"
@@ -164,7 +164,7 @@
     ],
     "why": "<b>Why:</b> the skin gets back into balance in a few days, as long as it is not dried out again by strong cleansing and hot water."
   },
-  "doctor": "Send her for medical help the same day, to her GP or NHS 111 (NHS 24 in Scotland), for one leg that is swollen, painful or warm after a flight. Shortness of breath or chest pain: an emergency, call 999. Refer her to her GP for: a rash or itching that does not go away, cracked skin that bleeds, or an infection or wound that does not heal.",
+  "doctor": "Send her for medical help the same day, to her GP or NHS 111, for one leg that is swollen, painful or warm after a flight. Shortness of breath or chest pain: an emergency, call 999. Refer her to her GP for: a rash or itching that does not go away, cracked skin that bleeds, or an infection or wound that does not heal.",
   "series": {
     "cards": [
       [

@@ -20,7 +20,7 @@
   "suits": [
     "Mild to moderate [[inflamed acne]]: red spots and whiteheads",
     "A client who cannot have, or does not want, acids at the moment",
-    "Teenagers with a parent's consent, and adults. Clients must be 18 or over by law in Scotland from 6 September 2027, and this is proposed in England, so check the current position where you work before treating anyone under 18",
+    "Teenagers with a parent's consent, and adults. In England, 18 or over is proposed under the planned licensing scheme, so check the current position before treating anyone under 18",
     "Darker skin, in the stricter column"
   ],
   "contra": {
@@ -31,7 +31,7 @@
       "Pregnancy and breastfeeding: no LED treatment. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
       "Active cancer or current cancer treatment: no light treatment",
       "A recent steroid (cortisone) injection in the area",
-      "Children: do not treat unless the manufacturer explicitly allows it. Under 18 only with a parent's consent. Clients must be 18 or over by law in Scotland from 6 September 2027, and this is proposed in England, so check the current position where you work",
+      "Children: do not treat unless the manufacturer explicitly allows it. Under 18 only with a parent's consent. In England, 18 or over is proposed under the planned licensing scheme, so check the current position",
       "An open wound, infection or active herpes in the area",
       "[[cysts]], deep lumps, or acne that leaves scars: refer to a dermatologist before any course"
     ],
@@ -203,7 +203,7 @@
     ],
     "why": "<b>Why record medicines every time:</b> partway through a course a client may be given antibiotics by a doctor, and that stops the light treatment."
   },
-  "tip": "UK prerequisites: England plans to bring this procedure into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. In Scotland, superficial peels, microneedling under 1.5 mm, radiofrequency and light treatments need a licence from 6 September 2027, and clients must be 18 or over. Wales and Northern Ireland have their own rules. Check the current position where you work before you offer it. Acne with scars or lumps, or acne that does not improve after a good course, is not a question of more light. Referring to a dermatologist in time is part of your professionalism, and the client will come back to you for the supporting treatments.",
+  "tip": "UK prerequisites: England plans to bring this procedure into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Many local councils, in London and elsewhere, already require a special treatment licence, so check with your local council before you offer it. Working in Scotland or Wales: check the local licensing rules there. Acne with scars or lumps, or acne that does not improve after a good course, is not a question of more light. Referring to a dermatologist in time is part of your professionalism, and the client will come back to you for the supporting treatments.",
   "glossary": [
     [
       "LED",

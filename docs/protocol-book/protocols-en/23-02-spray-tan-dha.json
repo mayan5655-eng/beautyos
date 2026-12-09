@@ -149,7 +149,7 @@
       "illustration": "face-protect.svg",
       "why": "<b>Why:</b> DHA is not meant for the eyes, eyelids or lips, and inhaled droplets reach the lungs. Holding the breath briefly and pads on the eyes cut out most of the exposure.",
       "check": "The eyes, lips and nose are protected, and the spray is short.",
-      "stop": "Product gets into the eye: rinse with clean running water. Stinging or redness that does not pass: refer her to her GP, or NHS 111 (NHS 24 in Scotland) if it is urgent."
+      "stop": "Product gets into the eye: rinse with clean running water. Stinging or redness that does not pass: refer her to her GP, or NHS 111 if it is urgent."
     },
     {
       "title": "Drying and checking",
@@ -181,7 +181,7 @@
     ],
     "why": "<b>Why pat dry:</b> rubbing with a towel removes the top layer, and the colour with it, in streaks."
   },
-  "doctor": "Refer her to her GP, or NHS 111 (NHS 24 in Scotland) if it is urgent, for an itchy rash, swelling or blisters that spread in the days after (suspected [[contact allergy]]), or a red or painful eye that does not settle after rinsing. Coughing, wheezing or difficulty breathing after spraying is an emergency: call 999.",
+  "doctor": "Refer her to her GP, or NHS 111 if it is urgent, for an itchy rash, swelling or blisters that spread in the days after (suspected [[contact allergy]]), or a red or painful eye that does not settle after rinsing. Coughing, wheezing or difficulty breathing after spraying is an emergency: call 999.",
   "series": {
     "cards": [
       [

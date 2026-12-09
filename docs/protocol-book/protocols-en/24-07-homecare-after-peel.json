@@ -26,7 +26,7 @@
   "contra": {
     "items": [
       "An open area, a blister, a scab, swelling or pain that is getting worse: no home treatment, and she phones you the same day",
-      "Signs of infection: local heat, pus, pain that is getting worse: refer her to her GP, or NHS 111 (NHS 24 in Scotland) if it is urgent",
+      "Signs of infection: local heat, pus, pain that is getting worse: refer her to her GP, or NHS 111 if it is urgent",
       "A cold sore that appears after the peel: refer her to her GP"
     ],
     "why": "<b>Why:</b> gentle peeling and mild redness are expected. A blister, a scab or an infection are not part of normal healing, and need to be seen.",
@@ -161,7 +161,7 @@
     ],
     "why": "<b>Why:</b> the result of the peel is decided in the two weeks after it. Most marks after a peel come from picking and from sun, not from the peel itself."
   },
-  "doctor": "Refer her to her GP, or NHS 111 (NHS 24 in Scotland) if it is urgent, for: signs of infection (local heat, pus, pain that is getting worse), a cold sore, blisters or scabs that do not heal, redness or swelling that does not go, and a new dark mark.",
+  "doctor": "Refer her to her GP, or NHS 111 if it is urgent, for: signs of infection (local heat, pus, pain that is getting worse), a cold sore, blisters or scabs that do not heal, redness or swelling that does not go, and a new dark mark.",
   "series": {
     "cards": [
       [

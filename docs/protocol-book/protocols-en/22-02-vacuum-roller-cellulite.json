@@ -27,7 +27,7 @@
     "items": [
       "Pregnancy and breastfeeding: no body device treatments. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
       "Active cancer, or recent chemotherapy or radiotherapy: no device treatment",
-      "[[DVT (deep vein thrombosis)]] now or in the past, or a suspected clot (one swollen, hot, painful calf): do not treat, and send her for an urgent GP appointment or to NHS 111 (NHS 24 in Scotland) the same day",
+      "[[DVT (deep vein thrombosis)]] now or in the past, or a suspected clot (one swollen, hot, painful calf): do not treat, and send her for an urgent GP appointment or to NHS 111 the same day",
       "Prominent [[varicose veins]], [[phlebitis]] or broken capillaries in the area: do not work over them",
       "Blood-thinning medicine or a clotting disorder: a risk of bruising",
       "Heart disease, heart failure, an irregular heartbeat or blood pressure that is not under control: the fluid that moves puts a load on the heart",
@@ -190,11 +190,11 @@
       "Drink water as usual and keep moving",
       "Body moisturiser every day",
       "A small bruise mark can appear on thin skin. Tell me about it at the next treatment",
-      "A swollen, hot, painful calf: an urgent GP appointment or NHS 111 (NHS 24 in Scotland) the same day"
+      "A swollen, hot, painful calf: an urgent GP appointment or NHS 111 the same day"
     ],
     "why": "<b>Why movement and moisturising:</b> the massage in the salon is only a small part of her week. Walking and moisturising at home carry on what we started."
   },
-  "doctor": "Large or painful bruises, a lump in the area or pain that is getting worse: refer her to her GP. One swollen, hot, painful calf (a suspected clot): an urgent GP appointment or NHS 111 (NHS 24 in Scotland) the same day. Breathlessness or chest pain: call 999. Symmetrical, painful swelling in the legs that does not go down and fits [[lipoedema]]: refer her to her GP for a diagnosis.",
+  "doctor": "Large or painful bruises, a lump in the area or pain that is getting worse: refer her to her GP. One swollen, hot, painful calf (a suspected clot): an urgent GP appointment or NHS 111 the same day. Breathlessness or chest pain: call 999. Symmetrical, painful swelling in the legs that does not go down and fits [[lipoedema]]: refer her to her GP for a diagnosis.",
   "series": {
     "cards": [
       [
@@ -232,7 +232,7 @@
     ],
     [
       "DVT (deep vein thrombosis)",
-      "A blood clot in a deep vein, usually in the leg. Signs: a swollen, painful, warm calf, usually in one leg. Pressure and movement can shift the clot, so do not treat, and send her for an urgent GP appointment or to NHS 111 (NHS 24 in Scotland) the same day. Breathlessness or chest pain: call 999."
+      "A blood clot in a deep vein, usually in the leg. Signs: a swollen, painful, warm calf, usually in one leg. Pressure and movement can shift the clot, so do not treat, and send her for an urgent GP appointment or to NHS 111 the same day. Breathlessness or chest pain: call 999."
     ],
     [
       "varicose veins",

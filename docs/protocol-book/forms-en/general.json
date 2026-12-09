@@ -70,7 +70,7 @@
     {
       "q": "Do you take blood thinners or aspirin regularly?",
       "type": "yesno",
-      "ifYes": "Risk of bruising. No needles and no plasma. Work gently in all other treatments."
+      "ifYes": "Risk of bruising. No needles. Work gently in all other treatments."
     },
     {
       "q": "Do you have any allergies? To what?",
@@ -87,12 +87,12 @@
     {
       "q": "Do you get recurring cold sores (herpes)?",
       "type": "yesno",
-      "ifYes": "When was the last outbreak? You can treat when there is no active sore. Before peels, needles or plasma around the mouth, suggest the client asks her GP about preventive treatment."
+      "ifYes": "When was the last outbreak? You can treat when there is no active sore. Before peels or needles around the mouth, suggest the client asks her GP about preventive treatment."
     },
     {
       "q": "Do you tend to get raised scars (keloids)?",
       "type": "yesno",
-      "ifYes": "No needles, no plasma and no strong peels."
+      "ifYes": "No needles and no strong peels."
     },
     {
       "q": "Do you have a skin condition?",

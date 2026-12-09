@@ -87,7 +87,7 @@
     "cards": [
       [
         "In the treatment room",
-        "A sheet of the [[signs of a blocked blood vessel]] on the wall where it can be seen, with 999, NHS 111 (NHS 24 in Scotland) and the address of the nearest A&E written on it."
+        "A sheet of the [[signs of a blocked blood vessel]] on the wall where it can be seen, with 999, NHS 111 and the address of the nearest A&E written on it."
       ],
       [
         "In the client's record",
@@ -158,7 +158,7 @@
     ],
     "why": "<b>Why:</b> the signs can appear even a few days after the injection. The client needs to know them by heart."
   },
-  "doctor": "Emergency, at once: paleness, bluish or mottled skin, strong pain that is getting worse. She goes straight back to the clinic that injected her, or to A&E or call 999 if the clinic cannot be reached at once. A change in vision: call 999 or go to A&E immediately. To the clinic that injected her, the same day: swelling, a lump, redness or heat that does not go away, and signs of infection. If the clinic cannot be reached and it is not life-threatening, call NHS 111 (NHS 24 in Scotland).",
+  "doctor": "Emergency, at once: paleness, bluish or mottled skin, strong pain that is getting worse. She goes straight back to the clinic that injected her, or to A&E or call 999 if the clinic cannot be reached at once. A change in vision: call 999 or go to A&E immediately. To the clinic that injected her, the same day: swelling, a lump, redness or heat that does not go away, and signs of infection. If the clinic cannot be reached and it is not life-threatening, call NHS 111.",
   "series": {
     "cards": [
       [

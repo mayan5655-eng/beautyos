@@ -1,5 +1,11 @@
 # UK edition (owner's decision: the UK is the first foreign market)
 
+> Market (9 Dec 2026): the English edition is sold in England only, so the text is England-first. Rules are written for
+> England (planned national licensing scheme with no start date; local council special treatment licences already apply in
+> many areas). Scotland and Wales get a one-line pointer ("Working in Scotland or Wales: check the local licensing rules
+> there.") only where licensing matters; Northern Ireland is mentioned only for the retinol limit. Plasma is not offered in
+> the English edition (protocols left out, form hidden with "hideInEn", chapter 11 retitled). Wording: TRANSLATION-GUIDE.md.
+
 Order of work:
 1. Finish and review the Hebrew book first. Translation starts per chapter once that chapter is reviewed, so nothing is
    translated twice.

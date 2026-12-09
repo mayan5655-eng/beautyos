@@ -33,7 +33,7 @@
     "why": "<b>Why the whole face:</b> in a facial, your hands, the tools and the products pass over the whole face. Touching the sore and then another area can carry the virus.",
     "adapt": [
       "A history of herpes with no active sore: treat, and ask again every time",
-      "Before peels, needles or plasma around the mouth: recommend that the client asks her doctor about preventive treatment. These medicines are prescription only",
+      "Before peels or needles around the mouth: recommend that the client asks her doctor about preventive treatment. These medicines are prescription only",
       "Sun triggers her herpes: be strict about a balm with sun protection, and do not book irritating treatments before a sunny holiday"
     ]
   },
@@ -133,7 +133,7 @@
     },
     {
       "title": "Before irritating treatments around the mouth",
-      "text": "If the plan includes a peel, needles or plasma around the mouth, recommend that the client asks her doctor about preventive treatment beforehand. Note in her record that you recommended it.",
+      "text": "If the plan includes a peel or needles around the mouth, recommend that the client asks her doctor about preventive treatment beforehand. Note in her record that you recommended it.",
       "why": "<b>Why a doctor:</b> treatments that irritate the skin around the mouth can trigger herpes in someone prone to it. The medicines that prevent this are prescription only, and only a doctor can give them.",
       "check": "The recommendation is noted in her record."
     },
@@ -154,7 +154,7 @@
     ],
     "why": "<b>Why:</b> the client is the one who feels the first tingle. When she knows it is a reason to postpone, she protects herself and other clients."
   },
-  "doctor": "Refer to a doctor: herpes near the eye or on the eyelid (at once), sores spreading over the face, very frequent outbreaks, a sore that has not healed within two weeks, a sore on the lip that does not look like ordinary herpes, and fever or weakness with the sores. Before peels, needles or plasma around the mouth: a consultation about preventive treatment.",
+  "doctor": "Refer to a doctor: herpes near the eye or on the eyelid (at once), sores spreading over the face, very frequent outbreaks, a sore that has not healed within two weeks, a sore on the lip that does not look like ordinary herpes, and fever or weakness with the sores. Before peels or needles around the mouth: a consultation about preventive treatment.",
   "series": {
     "cards": [
       [

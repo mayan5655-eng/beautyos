@@ -2,6 +2,7 @@
   "id": "plasma",
   "order": 7,
   "lang": "en-GB",
+  "hideInEn": true,
   "title": "plasma supplement",
   "who": "Client",
   "when": "Before every plasma treatment",

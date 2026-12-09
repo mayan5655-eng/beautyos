@@ -166,7 +166,7 @@
     ],
     "why": "<b>Why:</b> a burn from a device does not always show straight away. A change in the client's health can turn an allowed device into a forbidden one."
   },
-  "doctor": "The client feels severe pain, sees a blister, or the skin looks white or grey after a device: cool it with lukewarm water and refer her for medical advice (her GP, or NHS 111 (NHS 24 in Scotland) if it is urgent). Dizziness, an irregular pulse or a seizure during a device treatment: switch it off straight away and call 999. An electric shock to a client or a therapist: do not touch her until the power is off, and call 999.",
+  "doctor": "The client feels severe pain, sees a blister, or the skin looks white or grey after a device: cool it with lukewarm water and refer her for medical advice (her GP, or NHS 111 if it is urgent). Dizziness, an irregular pulse or a seizure during a device treatment: switch it off straight away and call 999. An electric shock to a client or a therapist: do not touch her until the power is off, and call 999.",
   "series": {
     "cards": [
       [

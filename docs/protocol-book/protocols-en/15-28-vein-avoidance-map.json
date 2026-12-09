@@ -25,7 +25,7 @@
   ],
   "contra": {
     "items": [
-      "A swollen, hot, red, painful calf: do not treat, and tell her to get an urgent GP appointment or call NHS 111 (NHS 24 in Scotland) today",
+      "A swollen, hot, red, painful calf: do not treat, and tell her to get an urgent GP appointment or call NHS 111 today",
       "A vein that is hard, red and painful to touch (an inflamed vein): do not treat that leg",
       "An open wound, or dark, hard skin over varicose veins: do not treat the area, and refer her to her GP",
       "Varicose veins over the whole leg, with no clear areas: no wax on that leg"
@@ -170,7 +170,7 @@
     ],
     "why": "<b>Why:</b> the follicles are open after removal. Heat, sweat and friction let bacteria into them, and that is usually what causes [[folliculitis]], not the wax itself."
   },
-  "doctor": "Refer her to her GP, or NHS 111 (NHS 24 in Scotland) if it is urgent, if any of these appear: spreading redness, pus, heat or large painful spots (possible infection). A blister after a burn that is more than a small spot. An itchy rash that spreads after the treatment (possible allergy to the wax). A lump or mole on the area that has changed. A painful, hot, swollen calf in one leg: an urgent GP appointment or NHS 111 (NHS 24 in Scotland) the same day, and with shortness of breath or chest pain call 999. A vein that has become hard, red and painful. A new vein, or varicose veins that are increasing quickly.",
+  "doctor": "Refer her to her GP, or NHS 111 if it is urgent, if any of these appear: spreading redness, pus, heat or large painful spots (possible infection). A blister after a burn that is more than a small spot. An itchy rash that spreads after the treatment (possible allergy to the wax). A lump or mole on the area that has changed. A painful, hot, swollen calf in one leg: an urgent GP appointment or NHS 111 the same day, and with shortness of breath or chest pain call 999. A vein that has become hard, red and painful. A new vein, or varicose veins that are increasing quickly.",
   "series": {
     "cards": [
       [

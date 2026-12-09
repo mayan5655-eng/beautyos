@@ -28,7 +28,7 @@
     "items": [
       "A reaction to sunscreen (redness, itching, a rash): switch to a mineral cream, and test it on the arm",
       "A rash that appears in the sun even with protection: refer her to her GP",
-      "Sunburn with blisters over a large area, a fever or chills: refer her to her GP, or NHS 111 (NHS 24 in Scotland) if it is urgent"
+      "Sunburn with blisters over a large area, a fever or chills: refer her to her GP, or NHS 111 if it is urgent"
     ],
     "why": "<b>Why:</b> a reaction to sunscreen is usually to a particular filter or to fragrance, and mineral filters are usually better tolerated. A rash from the sun itself needs a diagnosis.",
     "adapt": [
@@ -158,7 +158,7 @@
     ],
     "why": "<b>Why:</b> daily protection is the only thing in this book that suits every client, at every age and in every season. Every other plan rests on it."
   },
-  "doctor": "Refer her to her GP for: a new mark or mole, or one that is changing, bleeding or has an irregular edge. A rough, scaly patch that does not go. A rash that appears in the sun even with protection. For a burn with blisters over a large area, a fever or chills: her GP, or NHS 111 (NHS 24 in Scotland) if it is urgent.",
+  "doctor": "Refer her to her GP for: a new mark or mole, or one that is changing, bleeding or has an irregular edge. A rough, scaly patch that does not go. A rash that appears in the sun even with protection. For a burn with blisters over a large area, a fever or chills: her GP, or NHS 111 if it is urgent.",
   "series": {
     "cards": [
       [

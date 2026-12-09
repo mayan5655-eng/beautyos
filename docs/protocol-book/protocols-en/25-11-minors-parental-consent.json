@@ -26,7 +26,7 @@
     "items": [
       "A minor without a parent's written consent: do not treat. A conversation and explanation only",
       "Sunbeds under 18: not allowed by law, even with a parent's consent",
-      "Needles and plasma under 18: do not treat, even with a parent's consent",
+      "Needles under 18: do not treat, even with a parent's consent",
       "Under 16: chemical peels, devices, needles, and tinting, lifting or lamination of lashes and brows: do not treat"
     ],
     "why": "<b>Why:</b> an agreement made by a minor without consent may be set aside. The law forbids sunbed use under 18. A young girl's skin and eyes are too sensitive for active products.",
@@ -40,7 +40,7 @@
     "intro": "Here the columns are not set by skin tone. They are set by age and the type of treatment. When you are unsure of her age, ask for ID and work in the stricter column.",
     "who": {
       "s": "Under 16, any treatment.",
-      "m": "Age 16–17, an active treatment: waxing, tinting, a gentle peel, extractions. No needles and no plasma.",
+      "m": "Age 16–17, an active treatment: waxing, tinting, a gentle peel, extractions. No needles.",
       "r": "Age 16–17, a simple treatment: a gentle classic cleanse, a manicure, make-up."
     },
     "rows": [
@@ -172,7 +172,7 @@
     ],
     "why": "<b>Why:</b> if there is a dispute with a parent, the signed form shows what was explained and what was agreed."
   },
-  "tip": "UK note: there is no general age law for beauty treatments in England. Under 16, treat only with written consent from a parent or guardian and with a parent present; do not rely on Gillick competence, which is about medical treatment, not beauty treatment. Clients must be 18 or over by law in Scotland from 6 September 2027 for licensed procedures (such as superficial peels, microneedling, radiofrequency and light treatments), and 18+ is proposed in England. Sunbeds, tattooing and, in England, botulinum toxin and fillers are 18+ by law. Lash and brow tint products are labelled not for use under 16, and a patch test does not change that. When a girl comes for the first time with her mother, let her lead the conversation about her skin. When she feels listened to, she will come back, and she will listen to the aftercare too.",
+  "tip": "UK note: there is no general age law for beauty treatments in England. Under 16, treat only with written consent from a parent or guardian and with a parent present; do not rely on Gillick competence, which is about medical treatment, not beauty treatment. England's planned licensing scheme proposes 18 or over for licensed procedures (such as superficial peels, microneedling, radiofrequency and light treatments). Working in Scotland or Wales: check the local licensing rules there. Sunbeds, tattooing and, in England, botulinum toxin and fillers are 18+ by law. Lash and brow tint products are labelled not for use under 16, and a patch test does not change that. When a girl comes for the first time with her mother, let her lead the conversation about her skin. When she feels listened to, she will come back, and she will listen to the aftercare too.",
   "glossary": [
     [
       "minor",

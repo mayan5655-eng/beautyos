@@ -173,7 +173,7 @@
     ],
     "why": "<b>Why:</b> sweat and the friction of tight fabric block open pores again."
   },
-  "doctor": "Refer her to her GP or a dermatologist for: painful lumps, scars that are forming, widespread acne on the back and chest. Small, even bumps that itch and do not respond to acne treatments. Signs of infection after the treatment: local heat, pus and pain that is getting worse (if it is urgent, NHS 111 (NHS 24 in Scotland)). A mole that has changed.",
+  "doctor": "Refer her to her GP or a dermatologist for: painful lumps, scars that are forming, widespread acne on the back and chest. Small, even bumps that itch and do not respond to acne treatments. Signs of infection after the treatment: local heat, pus and pain that is getting worse (if it is urgent, NHS 111). A mole that has changed.",
   "series": {
     "cards": [
       [
@@ -187,7 +187,7 @@
     ],
     "why": "<b>Why a map:</b> on the back it is hard to remember what was where. A map shows whether there is improvement."
   },
-  "tip": "UK prerequisites: England plans to bring the AHA step in this treatment into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. In Scotland, superficial peels, microneedling under 1.5 mm, radiofrequency and light treatments need a licence from 6 September 2027, and clients must be 18 or over. Wales and Northern Ireland have their own rules. Check the current position where you work before you offer it. Photograph the back with consent and show it to the client. Most clients have never seen their own back close up, and that is the moment they understand why a home routine matters.",
+  "tip": "UK prerequisites: England plans to bring the AHA step in this treatment into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Many local councils, in London and elsewhere, already require a special treatment licence, so check with your local council before you offer it. Working in Scotland or Wales: check the local licensing rules there. Photograph the back with consent and show it to the client. Most clients have never seen their own back close up, and that is the moment they understand why a home routine matters.",
   "glossary": [
     [
       "comedones",

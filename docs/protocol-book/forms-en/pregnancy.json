@@ -35,7 +35,7 @@
       "ifYes": "Follow the restriction."
     },
     {
-      "q": "I understand that during pregnancy and breastfeeding only a gentle classic facial is offered: no acid peels, no devices, no needles or plasma, and no lash lift, lamination or tinting.",
+      "q": "I understand that during pregnancy and breastfeeding only a gentle classic facial is offered: no acid peels, no devices, no needles, and no lash lift, lamination or tinting.",
       "type": "choice",
       "options": [
         "I confirm"

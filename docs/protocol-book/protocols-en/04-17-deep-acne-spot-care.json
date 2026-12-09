@@ -53,7 +53,7 @@
   "contra": {
     "items": [
       "Many lumps, scars forming or acne that is spreading: do not treat the face, and refer to a dermatologist",
-      "Acne with a fever, joint pain or weakness: refer to a doctor urgently, or tell her to call NHS 111 (NHS 24 in Scotland)",
+      "Acne with a fever, joint pain or weakness: refer to a doctor urgently, or tell her to call NHS 111",
       "Suspected infection (spreading swelling, local heat, pus and pain that is getting worse): refer to a doctor",
       "An active herpes sore: postpone",
       "Allergy to sulphur or to the spot product: do not use it"
@@ -192,7 +192,7 @@
     ],
     "why": "<b>Why no piercing at home:</b> piercing a deep spot at home pushes bacteria deep in and leaves a scar."
   },
-  "doctor": "Acne with deep lumps ([[cysts]], [[nodules]]), scars forming, or acne that is not improving: refer to a dermatologist with a letter. Acne with a fever, joint pain or weakness: refer urgently (her GP, or NHS 111 (NHS 24 in Scotland)). Suspected infection (spreading swelling, local heat, pus, pain that is getting worse): refer to a doctor the same day, or NHS 111 (NHS 24 in Scotland).",
+  "doctor": "Acne with deep lumps ([[cysts]], [[nodules]]), scars forming, or acne that is not improving: refer to a dermatologist with a letter. Acne with a fever, joint pain or weakness: refer urgently (her GP, or NHS 111). Suspected infection (spreading swelling, local heat, pus, pain that is getting worse): refer to a doctor the same day, or NHS 111.",
   "series": {
     "cards": [
       [

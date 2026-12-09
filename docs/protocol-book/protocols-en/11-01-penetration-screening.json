@@ -1,13 +1,13 @@
 {
   "id": "11-01-penetration-screening",
   "chapter": 11,
-  "chapterTitle": "Microneedling, needle-free mesotherapy and plasma",
+  "chapterTitle": "Microneedling and needle-free mesotherapy",
   "number": "11.1",
   "status": "draft-unverified",
   "lang": "en-GB",
   "prerequisites": true,
   "title": "Suitability screening and prerequisites for penetrating treatments",
-  "subtitle": "A session with no needles and no device, before any microneedling, needle-free mesotherapy or plasma. You check yourself, your equipment and the client, and only then book a treatment.",
+  "subtitle": "A session with no needles and no device, before any microneedling or needle-free mesotherapy. You check yourself, your equipment and the client, and only then book a treatment.",
   "tags": [
     "No penetration: screening only",
     "30 minutes",
@@ -55,11 +55,11 @@
     "why": "<b>Why:</b> needles open thousands of tiny channels in the skin. This treatment sits in the grey area between beauty therapy and medicine, and what protects the client and you is training, sterile equipment, insurance and records. If one of them is missing, you do not start."
   },
   "what": {
-    "text": "Treatments that penetrate the skin ([[microneedling]], [[pen mesotherapy]], [[electroporation]] and [[plasma]]) sit in the grey area between beauty therapy and medicine. This session is a filter: you go through your own prerequisites, the client's health and her skin, and decide whether to treat, with which treatment and in which column of the adjustment table.",
+    "text": "Treatments that penetrate the skin ([[microneedling]], [[pen mesotherapy]] and [[electroporation]]) sit in the grey area between beauty therapy and medicine. This session is a filter: you go through your own prerequisites, the client's health and her skin, and decide whether to treat, with which treatment and in which column of the adjustment table. Treatment with [[plasma]] is not part of this edition: refer a client who asks about it to a doctor.",
     "why": "<b>Why a separate session:</b> once the client is lying on the couch with her skin already cleansed with antiseptic, it is hard for her and for you to say \"not today\". A calm conversation on another day leaves time for a [[patch test]], for preparing the skin and for a considered decision. A beauty therapist does not inject, and every treatment in this chapter is built without injection."
   },
   "suits": [
-    "Every client before a first course of microneedling, needle-free mesotherapy or plasma",
+    "Every client before a first course of microneedling or needle-free mesotherapy",
     "A regular client coming back after a break, a pregnancy, surgery or a new medicine",
     "A client who asks for \"a treatment like the doctor's\": this is the chance to explain what is possible and what is not",
     "Darker skin (IV–VI on the [[Fitzpatrick scale]]): this is where you decide on the stricter column and on the preparation"
@@ -67,12 +67,12 @@
   "contra": {
     "items": [
       "You are missing one of the prerequisites: do not book a penetrating treatment until it is sorted out",
-      "Pregnancy and breastfeeding: no needles, no [[electroporation]] and no plasma. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
-      "Blood thinners, a clotting problem, isotretinoin (e.g. Roaccutane) in the last six months: no needles and no plasma",
-      "A pacemaker or an implanted electronic device: no plasma and no electroporation",
+      "Pregnancy and breastfeeding: no needles and no [[electroporation]]. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Blood thinners, a clotting problem, isotretinoin (e.g. Roaccutane) in the last six months: no needles",
+      "A pacemaker or an implanted electronic device: no electroporation",
       "Uncontrolled diabetes, an autoimmune disease or cancer treatment: no penetrating treatment",
-      "A tendency to [[keloids]]: no needles and no plasma",
-      "A lesion or mole in the area that has not been diagnosed: do not work over it, and with plasma do not treat without a doctor's diagnosis"
+      "A tendency to [[keloids]]: no needles",
+      "A lesion or mole in the area that has not been diagnosed: do not work over it, and refer the client to a doctor to have it checked"
     ],
     "adapt": [
       "Darker skin (IV–VI on the [[Fitzpatrick scale]]) or a tendency to marks: the stricter column, with two weeks of preparation",
@@ -115,10 +115,10 @@
         "The manufacturer's lower end"
       ],
       [
-        "With plasma",
+        "Test spot before needling",
         "Only a [[test spot]] first",
-        "A test spot before the first treatment",
-        "A test spot before the first treatment"
+        "A test spot if you are unsure how the skin heals",
+        "Not usually needed"
       ],
       [
         "Season to start a course",
@@ -177,7 +177,7 @@
     },
     {
       "title": "Consultation and consultation form",
-      "text": "The client fills in the {{form:general}} and the {{form:needles}}. For plasma, the {{form:plasma}} as well. Go through every question together. Ask directly about pregnancy, breastfeeding, blood thinners, isotretinoin, a pacemaker, diabetes, [[herpes]] and keloids.",
+      "text": "The client fills in the {{form:general}} and the {{form:needles}}, and the {{form:photo-consent}} if you take photos. Go through every question together. Ask directly about pregnancy, breastfeeding, blood thinners, isotretinoin, a pacemaker, diabetes, [[herpes]] and keloids.",
       "why": "<b>Why out loud:</b> on paper it is easy to tick \"no\" without reading. When you ask, she remembers.",
       "check": "Every question is answered, and every \"yes\" gets a clear decision following the form.",
       "stop": "An answer that is on the \"when not to treat\" list: explain, and do not book."
@@ -204,7 +204,7 @@
     },
     {
       "title": "Patch test",
-      "text": "Apply the course gel and serum to a small spot near the jawline. She checks the spot at home and lets you know. For plasma, you book a [[test spot]] instead.",
+      "text": "Apply the course gel and serum to a small spot near the jawline. She checks the spot at home and lets you know. When you are unsure how her skin heals, also book a [[test spot]] with needles on a hidden area.",
       "why": "<b>Why:</b> an allergic reaction on a small spot is far better than a reaction over the whole face after the product has gone in through open channels.",
       "check": "It is recorded which product was tested and where.",
       "stop": "Redness, itching or swelling on the spot: do not use that product."
@@ -238,7 +238,7 @@
     ],
     [
       "Treating a lesion that has not been diagnosed",
-      "Mark it on the map and work around it. With plasma: only with a written diagnosis from a doctor."
+      "Mark it on the map, work around it and refer the client to a doctor to have it checked."
     ],
     [
       "Booking without a patch test",
@@ -268,7 +268,7 @@
     ],
     "why": "<b>Why:</b> skin that arrives prepared, not tanned and not irritated, responds better and heals faster."
   },
-  "doctor": "Refer to a doctor if you see: a mole or spot that has changed in colour, shape or size, or is bleeding. A lesion the client wants removed with plasma that has not been diagnosed. Inflamed acne with painful lumps, which may leave [[atrophic acne scars]]. Sudden or patchy hair loss. A heavy eyelid that blocks vision.",
+  "doctor": "Refer to a doctor if you see: a mole or spot that has changed in colour, shape or size, or is bleeding. A lesion the client wants removed that has not been diagnosed. Inflamed acne with painful lumps, which may leave [[atrophic acne scars]]. Sudden or patchy hair loss. A heavy eyelid that blocks vision.",
   "series": {
     "cards": [
       [
@@ -282,7 +282,7 @@
     ],
     "why": "<b>Why:</b> this file is your protection. If there is ever a complaint, it shows that you checked, explained and got consent."
   },
-  "tip": "UK prerequisites: England plans to bring this procedure into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. In Scotland, superficial peels, microneedling under 1.5 mm, radiofrequency and light treatments need a licence from 6 September 2027, and clients must be 18 or over. Wales and Northern Ireland have their own rules. Check the current position where you work before you offer it. UK note: keep needle depth under 1.5 mm; deeper needling, or needling with RF, is clinic-only in Scotland. Keep your certificates, insurance and the device registration in one folder in the treatment room. When a client asks whether you are qualified, show her. It builds more trust than any before and after photo.",
+  "tip": "UK prerequisites: England plans to bring this procedure into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Many local councils, in London and elsewhere, already require a special treatment licence, so check with your local council before you offer it. Working in Scotland or Wales: check the local licensing rules there. UK note: keep needle depth under 1.5 mm; needling combined with RF is expected to need medical oversight under England's proposals. Keep your certificates, insurance and the device registration in one folder in the treatment room. When a client asks whether you are qualified, show her. It builds more trust than any before and after photo.",
   "glossary": [
     [
       "certification",
@@ -342,7 +342,7 @@
     ],
     [
       "herpes",
-      "A cold sore on the lip. The virus lies dormant in the skin and can wake up after needles, heat, plasma or a peel."
+      "A cold sore on the lip. The virus lies dormant in the skin and can wake up after needles, heat or a peel."
     ],
     [
       "granuloma",

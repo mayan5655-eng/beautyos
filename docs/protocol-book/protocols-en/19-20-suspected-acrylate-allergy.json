@@ -54,7 +54,7 @@
     "items": [
       "No recoating with any gel, acrylic, polygel or superglue, not even a \"HEMA-free product\"",
       "No removal with an e-file: the dust lands on the irritated skin",
-      "Open blisters, pus or spreading redness: do not touch, and refer her to her GP the same day (or NHS 111 (NHS 24 in Scotland) if she cannot be seen that day)"
+      "Open blisters, pus or spreading redness: do not touch, and refer her to her GP the same day (or NHS 111 if she cannot be seen that day)"
     ],
     "why": "<b>Why:</b> every further exposure makes an allergic person's reaction stronger. Different acrylates can cause a cross-reaction, so changing brand does not solve it. Infection on top of eczema is already a medical matter.",
     "adapt": [
@@ -131,7 +131,7 @@
       "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask her to rest her hands on the towel, backs of the hands up, and check every finger in strong light: the colour of the plate, thickness, the [[nail fold]], wounds, and dry or cracked skin on the fingertips. Ask her to tell you when the itching started, where, and whether it also appears on her eyelids or face. Look at the fingertips, the folds and the plate under the gel.",
       "why": "<b>Why:</b> the nail form asks about any previous reaction to gel. Itching or cracks on the fingertips and on the eyelids are sometimes the first sign of allergy, and the client does not always connect them with her nails.",
       "check": "The forms are complete and signed, and the signs are written down by place.",
-      "stop": "Pus, local warmth, spreading redness or open blisters: do not remove anything today, and refer her to her GP the same day (or NHS 111 (NHS 24 in Scotland)). Swelling of the face, lips or throat, or difficulty breathing: call 999."
+      "stop": "Pus, local warmth, spreading redness or open blisters: do not remove anything today, and refer her to her GP the same day (or NHS 111). Swelling of the face, lips or throat, or difficulty breathing: call 999."
     },
     {
       "title": "Recognising the signs",
@@ -188,7 +188,7 @@
     ],
     "why": "<b>Why:</b> a sensitivity to acrylates does not go away. Avoidance is the treatment, and it has to include sources the client does not think of."
   },
-  "doctor": "Refer her to her GP soon for every suspicion; her GP may refer her to dermatology for [[allergy patch tests]]. Refer her to her GP the same day (or NHS 111 (NHS 24 in Scotland) if she cannot be seen that day) if there is: pus, local warmth or spreading redness, swollen eyelids, or open, painful blisters. Swelling of the face, lips or throat, or difficulty breathing: call 999. A nail that is coming away or thickening on several fingers.",
+  "doctor": "Refer her to her GP soon for every suspicion; her GP may refer her to dermatology for [[allergy patch tests]]. Refer her to her GP the same day (or NHS 111 if she cannot be seen that day) if there is: pus, local warmth or spreading redness, swollen eyelids, or open, painful blisters. Swelling of the face, lips or throat, or difficulty breathing: call 999. A nail that is coming away or thickening on several fingers.",
   "series": {
     "cards": [
       [

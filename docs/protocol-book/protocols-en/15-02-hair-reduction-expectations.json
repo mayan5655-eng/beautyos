@@ -30,7 +30,7 @@
     "why": "<b>Why:</b> the consultation does not touch the skin. What matters in it is not to make promises, and not to miss a sign that needs checking by a doctor.",
     "adapt": [
       "[[hirsutism]] that appeared suddenly, with acne, hair loss on the scalp or irregular periods: recommend she sees her GP",
-      "A client who wants laser or IPL: explain that it is done only with a suitable device, by someone trained on it, and that it is not part of this protocol. In the UK the rules differ by nation: in Scotland, laser and light treatments need a licence from 6 September 2027 and clients must be 18 or over; England plans a licensing scheme for non-surgical cosmetic procedures, with no start date yet. Check the current position where you work",
+      "A client who wants laser or IPL: explain that it is done only with a suitable device, by someone trained on it, and that it is not part of this protocol. England plans a licensing scheme for non-surgical cosmetic procedures, with no start date yet, and many local councils already require a special treatment licence, so check with your local council",
       "Pregnancy: changes in hair during pregnancy are common. Do not start a new course because of a change like this; wait for it to settle"
     ]
   },
@@ -127,7 +127,7 @@
     },
     {
       "title": "If she wants more",
-      "text": "Explain that long-term hair reduction is done by laser, with a suitable device and an operator trained on it, or by electrolysis with sterile needles. Say that these are separate treatments. In the UK, electrolysis needs registration with the local council in England (London boroughs license it separately) and a special procedure licence in Wales.",
+      "text": "Explain that long-term hair reduction is done by laser, with a suitable device and an operator trained on it, or by electrolysis with sterile needles. Say that these are separate treatments. In England, electrolysis needs registration with the local council (London boroughs license it separately).",
       "why": "<b>Why spell out the conditions:</b> a client who knows to ask about the device, the operator's training and the licence or registration chooses a safe place.",
       "check": "The client knows what to ask if she chooses laser or electrolysis."
     },

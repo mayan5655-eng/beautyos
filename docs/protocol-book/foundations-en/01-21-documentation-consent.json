@@ -13,7 +13,7 @@
       "items": [
         "{{form:general}}: before the first treatment, and updated once a year or whenever something changes.",
         "An add-on for the type of treatment, for example {{form:peel}} or {{form:devices}}: in addition to the general consultation form.",
-        "{{form:treatment-consent}}: before every new treatment, and at every treatment with needles, plasma or peels.",
+        "{{form:treatment-consent}}: before every new treatment, and at every treatment with needles or peels.",
         "{{form:photo-consent}}: before any photo, even a photo for the file only.",
         "{{form:minor-consent}}: for every client under 18. See protocol 25.11.",
         "{{form:pregnancy}}: when the client is pregnant, trying to conceive or breastfeeding."

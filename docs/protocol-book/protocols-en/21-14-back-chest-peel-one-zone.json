@@ -162,7 +162,7 @@
       "text": "Every minute, ask the client to rate the tingling from 0 to 10 (the scale in 1.2). Look at the skin. On darker skin, rely on the timer.",
       "why": "<b>Why:</b> what she feels comes before what you can see. White dots with BHA are crystals of the acid, not a sign that it needs more.",
       "check": "Slight, even tingling, within the manufacturer's time.",
-      "stop": "Ringing in the ears, nausea, dizziness or fast breathing: remove it at once, sit the client up and give her water. If it does not pass, she calls NHS 111 (NHS 24 in Scotland), or 999 if she is struggling to breathe."
+      "stop": "Ringing in the ears, nausea, dizziness or fast breathing: remove it at once, sit the client up and give her water. If it does not pass, she calls NHS 111, or 999 if she is struggling to breathe."
     },
     {
       "title": "Removal and calming",
@@ -181,7 +181,7 @@
     ],
     "why": "<b>Why:</b> the skin on the area is more sensitive for a few days. Sun and scrubbing are the main causes of marks after a peel."
   },
-  "doctor": "Refer her to her GP for: blisters, a wound or a burn after the treatment. Redness or stinging that does not pass within 48 hours. Acne that gets worse or leaves scars. Ringing in the ears, nausea or dizziness that does not pass: get medical help at once, NHS 111 (NHS 24 in Scotland), or 999 if she is struggling to breathe.",
+  "doctor": "Refer her to her GP for: blisters, a wound or a burn after the treatment. Redness or stinging that does not pass within 48 hours. Acne that gets worse or leaves scars. Ringing in the ears, nausea or dizziness that does not pass: get medical help at once, NHS 111, or 999 if she is struggling to breathe.",
   "series": {
     "cards": [
       [
@@ -195,7 +195,7 @@
     ],
     "why": "<b>Why record the area:</b> the map stops you treating two neighbouring areas in the same week by mistake."
   },
-  "tip": "UK prerequisites: England plans to bring this peel into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. In Scotland, superficial peels, microneedling under 1.5 mm, radiofrequency and light treatments need a licence from 6 September 2027, and clients must be 18 or over. Wales and Northern Ireland have their own rules. Check the current position where you work before you offer it. UK note: UK cosmetics may contain no more than 2% salicylic acid (most products). If you use a BHA product, it must stay within that, and its UK safety report should cover professional use. A strong BHA peel (e.g. 14–30%) is not a compliant cosmetic in the UK. If in doubt, use mandelic acid only. When a client asks for \"the whole back and chest, today\", explain simply that the acid is absorbed into the body, so you work one area at a time. Most clients value caution that is explained to them.",
+  "tip": "UK prerequisites: England plans to bring this peel into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Many local councils, in London and elsewhere, already require a special treatment licence, so check with your local council before you offer it. Working in Scotland or Wales: check the local licensing rules there. UK note: UK cosmetics may contain no more than 2% salicylic acid (most products). If you use a BHA product, it must stay within that, and its UK safety report should cover professional use. A strong BHA peel (e.g. 14–30%) is not a compliant cosmetic in the UK. If in doubt, use mandelic acid only. When a client asks for \"the whole back and chest, today\", explain simply that the acid is absorbed into the body, so you work one area at a time. Most clients value caution that is explained to them.",
   "glossary": [
     [
       "AHA (alpha hydroxy acids)",

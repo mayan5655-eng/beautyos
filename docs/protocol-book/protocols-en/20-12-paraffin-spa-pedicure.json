@@ -27,7 +27,7 @@
       "Reduced sensation in the feet ([[neuropathy (loss of sensation)]]), including with diabetes: no paraffin",
       "[[poor circulation]] or sensitivity to heat: no paraffin",
       "A wound, cut, rash, infection or broken skin: no paraffin and no pedicure on the area",
-      "Prominent [[varicose veins]] or a swollen, warm calf: no paraffin on the lower leg, and for a swollen, warm calf refer her straight away for an urgent GP appointment or to NHS 111 (NHS 24 in Scotland) the same day (999 if she is breathless or has chest pain)",
+      "Prominent [[varicose veins]] or a swollen, warm calf: no paraffin on the lower leg, and for a swollen, warm calf refer her straight away for an urgent GP appointment or to NHS 111 the same day (999 if she is breathless or has chest pain)",
       "A known allergy to paraffin or to added fragrance in it: no paraffin"
     ],
     "why": "<b>Why:</b> a client who does not feel well will not know the paraffin is too hot, and can be burnt. With poor circulation the skin does not disperse heat well. On broken or infected skin, the heat and the closed wrap encourage infection.",
@@ -181,7 +181,7 @@
     ],
     "why": "<b>Why:</b> the skin has already had heat, and more heat the same day can irritate it."
   },
-  "doctor": "Refer her to her GP if you see: a blister or burn after the paraffin. Redness that does not pass within a few hours. An itchy rash after the treatment (a possible allergy). A swollen, hot, painful calf: straight away, as an urgent GP appointment or through NHS 111 (NHS 24 in Scotland) the same day, and call 999 if she is breathless or has chest pain.",
+  "doctor": "Refer her to her GP if you see: a blister or burn after the paraffin. Redness that does not pass within a few hours. An itchy rash after the treatment (a possible allergy). A swollen, hot, painful calf: straight away, as an urgent GP appointment or through NHS 111 the same day, and call 999 if she is breathless or has chest pain.",
   "series": {
     "cards": [
       [

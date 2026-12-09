@@ -89,7 +89,7 @@
     "cards": [
       [
         "When she books",
-        "Ask her not to shave her legs beforehand, and ask about diabetes, pregnancy and cracks. In the UK, plan for clients aged 18 or over: by law in Scotland from 6 September 2027, proposed in England."
+        "Ask her not to shave her legs beforehand, and ask about diabetes, pregnancy and cracks. Plan for clients aged 18 or over, as England's planned licensing scheme proposes."
       ],
       [
         "Before you start",
@@ -177,7 +177,7 @@
     ],
     "why": "<b>Why:</b> after acid the new skin is thin and sensitive for a few days. Chlorinated or salt water and another exfoliant irritate it."
   },
-  "doctor": "Refer her to her GP if you see: a blister, burning or redness that does not pass within 48 hours. A crack that opens and bleeds. Redness, heat or swelling that is getting worse (if it is urgent, NHS 111 (NHS 24 in Scotland)). Peeling with itching between the toes.",
+  "doctor": "Refer her to her GP if you see: a blister, burning or redness that does not pass within 48 hours. A crack that opens and bleeds. Redness, heat or swelling that is getting worse (if it is urgent, NHS 111). Peeling with itching between the toes.",
   "series": {
     "cards": [
       [
@@ -191,7 +191,7 @@
     ],
     "why": "<b>Why keep records:</b> this way you increase the time gradually, and if there is a reaction you know exactly what was used."
   },
-  "tip": "UK prerequisites: England plans to bring this procedure into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. In Scotland, superficial peels, microneedling under 1.5 mm, radiofrequency and light treatments need a licence from 6 September 2027, and clients must be 18 or over. Wales and Northern Ireland have their own rules. Check the current position where you work before you offer it. Before summer, offer a course of three treatments, at the interval in the table, with cream at home in between. The client reaches sandal season with soft feet, and you never have to file hard at any treatment.",
+  "tip": "UK prerequisites: England plans to bring this procedure into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Many local councils, in London and elsewhere, already require a special treatment licence, so check with your local council before you offer it. Working in Scotland or Wales: check the local licensing rules there. Before summer, offer a course of three treatments, at the interval in the table, with cream at home in between. The client reaches sandal season with soft feet, and you never have to file hard at any treatment.",
   "glossary": [
     [
       "lactic acid",

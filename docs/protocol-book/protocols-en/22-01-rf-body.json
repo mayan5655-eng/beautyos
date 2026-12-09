@@ -32,7 +32,7 @@
       "Heart disease, heart failure, an irregular heartbeat or blood pressure that is not under control: do not pass current and heat through the body",
       "Active cancer, or recent chemotherapy or radiotherapy: no device treatment",
       "Reduced sensation in the area (for example diabetes with nerve damage): she will not feel if something is burning or pressing too hard",
-      "[[DVT (deep vein thrombosis)]] now or in the past, or a suspected clot (one swollen, hot, painful calf): do not treat, and send her for an urgent GP appointment or to NHS 111 (NHS 24 in Scotland) the same day",
+      "[[DVT (deep vein thrombosis)]] now or in the past, or a suspected clot (one swollen, hot, painful calf): do not treat, and send her for an urgent GP appointment or to NHS 111 the same day",
       "Prominent [[varicose veins]], [[phlebitis]] or broken capillaries in the area: do not work over them",
       "Blood-thinning medicine or a clotting disorder: a risk of bruising",
       "An open wound, infection, rash, active eczema or psoriasis, sunburn or herpes in the area",
@@ -209,7 +209,7 @@
     ],
     "why": "<b>Why no heat:</b> the skin has already been heated in the treatment. A sauna or a hot bath adds heat on top of heat, and on darker skin that raises the risk of a mark."
   },
-  "doctor": "A blister, a burn, a white or dark spot that remains, pain or swelling that is getting worse, or redness that has not passed within 48 hours: cool it, photograph it, record it and refer her to her GP. One swollen, hot, painful calf (a suspected clot): an urgent GP appointment or NHS 111 (NHS 24 in Scotland) the same day. Breathlessness or chest pain: call 999.",
+  "doctor": "A blister, a burn, a white or dark spot that remains, pain or swelling that is getting worse, or redness that has not passed within 48 hours: cool it, photograph it, record it and refer her to her GP. One swollen, hot, painful calf (a suspected clot): an urgent GP appointment or NHS 111 the same day. Breathlessness or chest pain: call 999.",
   "series": {
     "cards": [
       [
@@ -223,7 +223,7 @@
     ],
     "why": "<b>Records required at every treatment:</b> the settings you chose, the areas, and how the client described the warmth, in her own words."
   },
-  "tip": "UK prerequisites: under England's proposed licensing scheme this procedure is expected to need oversight by a named regulated prescriber, as well as a practitioner licence and licensed premises; the scheme has no start date yet. In Scotland, energy-based treatments such as radiofrequency need a licence from 6 September 2027, and clients must be 18 or over. Check the current position where you work before you offer it. When the client asks how many centimetres she will lose, answer honestly: none. The course improves the look of the skin and how it feels to the touch. A client who heard this beforehand comes back to you, and a client who was promised slimming does not come back to anyone.",
+  "tip": "UK prerequisites: under England's proposed licensing scheme this procedure is expected to need oversight by a named regulated prescriber, as well as a practitioner licence and licensed premises; the scheme has no start date yet. Many local councils, in London and elsewhere, already require a special treatment licence, so check with your local council before you offer it. Working in Scotland or Wales: check the local licensing rules there. When the client asks how many centimetres she will lose, answer honestly: none. The course improves the look of the skin and how it feels to the touch. A client who heard this beforehand comes back to you, and a client who was promised slimming does not come back to anyone.",
   "glossary": [
     [
       "RF",
@@ -255,7 +255,7 @@
     ],
     [
       "DVT (deep vein thrombosis)",
-      "A blood clot in a deep vein, usually in the leg. Signs: a swollen, painful, warm calf, usually in one leg. Pressure and movement can shift the clot, so do not treat, and send her for an urgent GP appointment or to NHS 111 (NHS 24 in Scotland) the same day. Breathlessness or chest pain: call 999."
+      "A blood clot in a deep vein, usually in the leg. Signs: a swollen, painful, warm calf, usually in one leg. Pressure and movement can shift the clot, so do not treat, and send her for an urgent GP appointment or to NHS 111 the same day. Breathlessness or chest pain: call 999."
     ],
     [
       "varicose veins",

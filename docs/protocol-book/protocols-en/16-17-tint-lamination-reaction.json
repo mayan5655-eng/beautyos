@@ -71,7 +71,7 @@
       [
         "Referral",
         "999",
-        "Her GP the same day, or NHS 111 (NHS 24 in Scotland)",
+        "Her GP the same day, or NHS 111",
         "A follow-up phone call after a few hours"
       ],
       [
@@ -141,7 +141,7 @@
     },
     {
       "title": "Decide where she goes",
-      "text": "Following the table: 999, her GP or NHS 111 (NHS 24 in Scotland) the same day, or a follow-up phone call. Give her the product name and the ingredients list to take to the doctor.",
+      "text": "Following the table: 999, her GP or NHS 111 the same day, or a follow-up phone call. Give her the product name and the ingredients list to take to the doctor.",
       "why": "<b>Why the ingredients list:</b> the doctor needs to know what was in the product to make a diagnosis and tell her what to avoid in future.",
       "check": "There is a clear decision, and the client knows what to do."
     },
@@ -157,12 +157,12 @@
       "Put nothing on the area without asking a doctor or pharmacist",
       "A clean cold compress when it burns",
       "No scratching",
-      "Swelling of the face, lips or throat, eyelid swelling that closes the eye, or difficulty breathing: call 999 immediately. A rash that is spreading or a reaction that is getting worse: NHS 111 (NHS 24 in Scotland) or her GP the same day",
+      "Swelling of the face, lips or throat, eyelid swelling that closes the eye, or difficulty breathing: call 999 immediately. A rash that is spreading or a reaction that is getting worse: NHS 111 or her GP the same day",
       "Do not come back for treatment with the same product"
     ],
     "why": "<b>Why not the same product again:</b> an allergy does not go away. The next reaction may be stronger."
   },
-  "doctor": "Refer her the same day, to her GP or NHS 111 (NHS 24 in Scotland), if there is: swelling, redness or blisters in the treatment area that do not settle after rinsing and cooling, a rash that is spreading, or a reaction that is getting worse. Eyelid swelling. Product in the eye: rinse at once and go to A&E, especially with redness, pain, sensitivity to light or blurred vision. Swelling of the face, lips or throat, or difficulty breathing, a [[severe allergic reaction]]: call 999 immediately. After any allergic reaction, an investigation with a dermatologist before any tint or chemical product in future.",
+  "doctor": "Refer her the same day, to her GP or NHS 111, if there is: swelling, redness or blisters in the treatment area that do not settle after rinsing and cooling, a rash that is spreading, or a reaction that is getting worse. Eyelid swelling. Product in the eye: rinse at once and go to A&E, especially with redness, pain, sensitivity to light or blurred vision. Swelling of the face, lips or throat, or difficulty breathing, a [[severe allergic reaction]]: call 999 immediately. After any allergic reaction, an investigation with a dermatologist before any tint or chemical product in future.",
   "series": {
     "cards": [
       [

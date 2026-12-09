@@ -26,7 +26,7 @@
   "contra": {
     "items": [
       "A wound, rash, infection or fungal infection on the skin of the hands: do not massage",
-      "Sudden swelling in the arm, a bluish colour or pain with no clear cause: do not massage, and refer for an urgent check (her GP, or NHS 111 (NHS 24 in Scotland))",
+      "Sudden swelling in the arm, a bluish colour or pain with no clear cause: do not massage, and refer for an urgent check (her GP, or NHS 111)",
       "A history of a blood clot in the arm or an inflamed vein: do not massage the arm",
       "A fever or acute illness: do not massage"
     ],
@@ -156,7 +156,7 @@
     ],
     "why": "<b>Why protect the hands:</b> the back of the hand is exposed to the sun all day, and that is where the first age spots appear."
   },
-  "doctor": "Refer to a doctor urgently (or NHS 111 (NHS 24 in Scotland)) for: sudden swelling in the arm, a bluish colour or unexplained pain. Refer to a doctor for: a wound, rash or fungal infection on the hands that does not clear up. A mole or spot on the hands or arms that has changed.",
+  "doctor": "Refer to a doctor urgently (or NHS 111) for: sudden swelling in the arm, a bluish colour or unexplained pain. Refer to a doctor for: a wound, rash or fungal infection on the hands that does not clear up. A mole or spot on the hands or arms that has changed.",
   "series": {
     "cards": [
       [

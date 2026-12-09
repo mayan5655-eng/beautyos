@@ -27,7 +27,7 @@
     "items": [
       "A crack that bleeds, hurts, or is so deep you can see pink or red skin in it: this is a wound. Do not treat the heel, and refer her to her GP or an HCPC-registered [[podiatrist]]",
       "Even one deep crack in the heel when the rest are shallow: do not treat that heel at all, and refer her",
-      "Redness, heat, swelling or discharge around a crack: suspected infection, refer her to her GP the same day, or NHS 111 (NHS 24 in Scotland) if she cannot be seen that day",
+      "Redness, heat, swelling or discharge around a crack: suspected infection, refer her to her GP the same day, or NHS 111 if she cannot be seen that day",
       "Diabetes, [[neuropathy (loss of sensation)]] or [[poor circulation]] with cracks: do not treat the cracks, and refer her to a podiatrist",
       "Cracks with peeling and itching over the whole sole or between the toes: suspected [[athlete's foot]], refer her to a pharmacist or her GP"
     ],
@@ -175,7 +175,7 @@
     ],
     "why": "<b>Why:</b> a shallow crack closes when the skin stays soft and is not stretched. Pulling and scratching open it again, and then it is already a wound."
   },
-  "doctor": "Refer her to her GP or an HCPC-registered [[podiatrist]] if you see: a crack that bleeds, hurts, or shows pink or red skin. Redness, heat, swelling or discharge around a crack (the same day, or NHS 111 (NHS 24 in Scotland) if she cannot be seen that day). Cracks in a client with diabetes or poor circulation. Peeling and itching over the whole sole. Cracks that do not improve after a few weeks of cream.",
+  "doctor": "Refer her to her GP or an HCPC-registered [[podiatrist]] if you see: a crack that bleeds, hurts, or shows pink or red skin. Redness, heat, swelling or discharge around a crack (the same day, or NHS 111 if she cannot be seen that day). Cracks in a client with diabetes or poor circulation. Peeling and itching over the whole sole. Cracks that do not improve after a few weeks of cream.",
   "series": {
     "cards": [
       [

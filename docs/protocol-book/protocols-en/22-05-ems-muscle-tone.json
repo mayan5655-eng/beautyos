@@ -31,7 +31,7 @@
       "Metal in the body in the treatment area (screws, plates, a joint replacement): the metal heats up and concentrates the energy",
       "Active cancer, or recent chemotherapy or radiotherapy: no device treatment",
       "Over the heart, the chest, the neck, the head or the thyroid gland: never place electrodes there",
-      "[[DVT (deep vein thrombosis)]] now or in the past, or a suspected clot (one swollen, hot, painful calf): do not treat, and send her for an urgent GP appointment or to NHS 111 (NHS 24 in Scotland) the same day",
+      "[[DVT (deep vein thrombosis)]] now or in the past, or a suspected clot (one swollen, hot, painful calf): do not treat, and send her for an urgent GP appointment or to NHS 111 the same day",
       "[[phlebitis]] or varicose veins in the area",
       "An open wound, infection, rash, active eczema or psoriasis, sunburn or herpes in the area",
       "A swollen or inflamed area, or surgery in the area that has not yet healed",
@@ -195,7 +195,7 @@
     ],
     "why": "<b>Why no hard workout:</b> the muscle has already worked. More work on the same day increases the ache afterwards and adds nothing to the result."
   },
-  "doctor": "Severe muscle pain that has not passed after two days, swelling, palpitations, dizziness that does not pass, or a burn under an electrode: refer her to her GP, or to NHS 111 (NHS 24 in Scotland) if it is urgent. Very dark urine after the treatment, with severe muscle pain: rare but urgent, she sees a doctor or goes to A&E the same day.",
+  "doctor": "Severe muscle pain that has not passed after two days, swelling, palpitations, dizziness that does not pass, or a burn under an electrode: refer her to her GP, or to NHS 111 if it is urgent. Very dark urine after the treatment, with severe muscle pain: rare but urgent, she sees a doctor or goes to A&E the same day.",
   "series": {
     "cards": [
       [
@@ -221,7 +221,7 @@
     ],
     [
       "DVT (deep vein thrombosis)",
-      "A blood clot in a deep vein, usually in the leg. Signs: a swollen, painful, warm calf, usually in one leg. Pressure and movement can shift the clot, so do not treat, and send her for an urgent GP appointment or to NHS 111 (NHS 24 in Scotland) the same day. Breathlessness or chest pain: call 999."
+      "A blood clot in a deep vein, usually in the leg. Signs: a swollen, painful, warm calf, usually in one leg. Pressure and movement can shift the clot, so do not treat, and send her for an urgent GP appointment or to NHS 111 the same day. Breathlessness or chest pain: call 999."
     ],
     [
       "phlebitis",

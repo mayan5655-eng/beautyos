@@ -26,7 +26,7 @@
   "contra": {
     "items": [
       "An active cold sore (herpes), an infection, an open wound or an unexplained rash: postpone",
-      "A temperature, bleeding that is getting heavier, pain or swelling in the leg, or pain and heat in the breast: do not treat, and send her for medical help. She contacts her midwife or GP the same day, or calls NHS 111 (NHS 24 in Scotland). Heavy bleeding: call 999",
+      "A temperature, bleeding that is getting heavier, pain or swelling in the leg, or pain and heat in the breast: do not treat, and send her for medical help. She contacts her midwife or GP the same day, or calls NHS 111. Heavy bleeding: call 999",
       "A mole or spot that has changed: do not touch it, and refer her to her GP"
     ],
     "why": "<b>Why:</b> in the weeks after the birth there are complications that need a doctor at once: infection, a blood clot, inflammation of the breast. These are not situations for a facial.",
@@ -159,7 +159,7 @@
     ],
     "why": "<b>Why a short routine:</b> a mum after the birth has no time. A three-step routine is a routine that actually happens."
   },
-  "doctor": "Send her for medical help at once if there is: a temperature, pain or swelling in the leg, pain and heat in the breast, or bleeding that is getting heavier. She contacts her midwife or GP the same day, or calls NHS 111 (NHS 24 in Scotland). Heavy bleeding: call 999. Also refer her to her GP for: hair loss that goes on for many months, marks that do not fade after breastfeeding, acne with lumps, or a mole or spot that has changed.",
+  "doctor": "Send her for medical help at once if there is: a temperature, pain or swelling in the leg, pain and heat in the breast, or bleeding that is getting heavier. She contacts her midwife or GP the same day, or calls NHS 111. Heavy bleeding: call 999. Also refer her to her GP for: hair loss that goes on for many months, marks that do not fade after breastfeeding, acne with lumps, or a mole or spot that has changed.",
   "series": {
     "cards": [
       [

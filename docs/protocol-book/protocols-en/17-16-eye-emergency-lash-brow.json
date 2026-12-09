@@ -43,7 +43,7 @@
     "who": {
       "s": "Severe eye pain, a sudden change in vision, she cannot open the eye, or a strong product such as lifting lotion in quantity: A&E straight away, or call 999.",
       "m": "Burning, redness and watering that do not pass after rinsing: A&E straight after rinsing.",
-      "r": "A mild sting that went away completely with rinsing, no redness: follow-up, and NHS 111 (NHS 24 in Scotland) the same day if a red, sore eye comes back."
+      "r": "A mild sting that went away completely with rinsing, no redness: follow-up, and NHS 111 the same day if a red, sore eye comes back."
     },
     "rows": [
       [
@@ -62,7 +62,7 @@
         "Where to send her",
         "Call 999, or A&E straight away",
         "A&E straight after rinsing",
-        "A follow-up call, and NHS 111 (NHS 24 in Scotland) the same day if there is a symptom"
+        "A follow-up call, and NHS 111 the same day if there is a symptom"
       ],
       [
         "What to take to the doctor",
@@ -157,11 +157,11 @@
       "Do not rub the eye",
       "No drops or ointments that a doctor has not given",
       "No contact lenses until the doctor says so",
-      "Pain that gets worse, blurred vision or sensitivity to light: A&E straight away, or call 999. A red, sore eye that is not getting worse: NHS 111 (NHS 24 in Scotland) the same day"
+      "Pain that gets worse, blurred vision or sensitivity to light: A&E straight away, or call 999. A red, sore eye that is not getting worse: NHS 111 the same day"
     ],
     "why": "<b>Why no lenses:</b> a lens on an irritated eye traps product and bacteria, and slows healing."
   },
-  "doctor": "Product in the eye that leaves redness, pain, watering, sensitivity to light, blurred vision or a feeling of something in the eye after rinsing: A&E straight after rinsing. Severe eye pain, a sudden change in vision, or she cannot open the eye: A&E straight away, or call 999. An allergic reaction with difficulty breathing, or swelling of the face, lips or throat (a severe allergic reaction): call 999 immediately. A red, sore eye in the following days that is not an emergency: NHS 111 (NHS 24 in Scotland) the same day.",
+  "doctor": "Product in the eye that leaves redness, pain, watering, sensitivity to light, blurred vision or a feeling of something in the eye after rinsing: A&E straight after rinsing. Severe eye pain, a sudden change in vision, or she cannot open the eye: A&E straight away, or call 999. An allergic reaction with difficulty breathing, or swelling of the face, lips or throat (a severe allergic reaction): call 999 immediately. A red, sore eye in the following days that is not an emergency: NHS 111 the same day.",
   "series": {
     "cards": [
       [

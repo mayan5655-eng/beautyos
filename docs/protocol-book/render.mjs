@@ -41,9 +41,10 @@ const ill = (f) => readFileSync(path.join(DIR, EN && existsSync(path.join(DIR, '
 // [[term]] -> dotted, explained term
 const FORMS = Object.fromEntries(readdirSync(path.join(DIR, 'forms')).filter((f) => f.endsWith('.json'))
   .map((f) => JSON.parse(readFileSync(path.join(DIR, 'forms', f), 'utf8'))).sort((a, b) => a.order - b.order).map((f) => [f.id, f]));
-// translated forms for the English edition (forms-en/<id>.json, same shape); none yet
+// translated forms for the English edition (forms-en/<id>.json, same shape). A form with "hideInEn": true is kept on
+// disk but left out of the English build (e.g. plasma: no plasma protocol is in the UK edition)
 const FORMS_EN = EN && existsSync(path.join(DIR, 'forms-en')) ? Object.fromEntries(readdirSync(path.join(DIR, 'forms-en')).filter((f) => f.endsWith('.json'))
-  .map((f) => JSON.parse(readFileSync(path.join(DIR, 'forms-en', f), 'utf8'))).sort((a, b) => a.order - b.order).map((f) => [f.id, f])) : {};
+  .map((f) => JSON.parse(readFileSync(path.join(DIR, 'forms-en', f), 'utf8'))).filter((f) => !f.hideInEn).sort((a, b) => a.order - b.order).map((f) => [f.id, f])) : {};
 // English: a translated form links to out/en/forms.html; otherwise a plain chip with the neutral English name (no Hebrew)
 const flinkEn = (id) => (FORMS_EN[id] ? `<a class="flink" href="forms.html#${id}">${FORMS_EN[id].title}</a>`
   : `<span class="flink nf">${hyphenate(FORM_NAMES[id] || `form: ${id.replace(/-/g, ' ')}`)}</span>`);
@@ -139,8 +140,9 @@ function heTwin(p) {
   if (!h || h.steps.length !== p.steps.length) return { ...p, steps: p.steps.map((s) => ({ illustration: s.illustration, title: '' })) };
   return h;
 }
-// English tip: the UK paragraphs the translation puts first (TRANSLATION-GUIDE.md) get a bold label and their own paragraph
-const ukTip = (h) => h.replace(/(before you offer it\.) (?=\S)/, '$1</p><p>').replace(/ (UK note:)/g, '</p><p>$1')
+// English tip: the UK paragraphs the translation puts first (TRANSLATION-GUIDE.md) get a bold label and their own paragraph;
+// the prerequisites paragraph ends at "before you offer ..." plus the optional one-line Scotland/Wales pointer
+const ukTip = (h) => h.replace(/^(UK prerequisites:.*?before you offer [^.<]*\.(?: Working in Scotland or Wales: check the local licensing rules there\.)?) (?=\S)/, '$1</p><p>').replace(/ (UK note:)/g, '</p><p>$1')
   .replace(/(UK prerequisites:|UK note:)/g, '<b>$1</b>');
 // English: no bidi isolation is needed, but a number range (24–48, IV–VI) is kept on one line
 const bidi = (s) => EN ? s.replace(/(\d+%?|\b[IVX]+)\s*–\s*(\d+%?|[IVX]+\b)/g, '<span class="nw">$1–$2</span>') : s.replace(/(\d+%?)\s*–\s*(\d+%?)/g, '<span dir="ltr" style="unicode-bidi:isolate">$1–$2</span>');

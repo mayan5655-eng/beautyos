@@ -28,7 +28,7 @@
       "Pregnancy and breastfeeding: no peel. Offer a gentle classic facial until breastfeeding has finished",
       "Allergy to aspirin or to salicylates: this is the same chemical family as salicylic acid",
       "Taking aspirin or medicines from the salicylate family regularly",
-      "Under 18 without a parent's consent. In the UK, 18 or over is required by law in Scotland from 6 September 2027 and proposed in England, so check the current position",
+      "Under 18 without a parent's consent. In England, 18 or over is proposed under the planned licensing scheme, so check the current position",
       "Isotretinoin tablets for acne in the last six months. They thin the skin a great deal",
       "An active herpes sore (cold sore on the lip): do not treat until it has fully healed. If the client gets recurring herpes, recommend she asks a doctor about prevention before a peel around the mouth, because the peel can trigger it",
       "Open wounds, sunburn, inflammation or infection in the area (fungal infection, impetigo, warts)",
@@ -185,7 +185,7 @@
     ],
     "why": "<b>What to expect:</b> in the first few days the skin is dry and peels a little, and sometimes \"brings out\" a few spots. This passes. The change is gradual and differs from client to client. Compare photos in the middle of the course and at the end."
   },
-  "doctor": "Ringing in the ears, nausea or dizziness (get medical help at once: NHS 111 (NHS 24 in Scotland), or 999 if she is struggling to breathe), a rash or swelling, blisters, crusting, or redness that does not pass within 48 hours. Record it, photograph it and refer.",
+  "doctor": "Ringing in the ears, nausea or dizziness (get medical help at once: NHS 111, or 999 if she is struggling to breathe), a rash or swelling, blisters, crusting, or redness that does not pass within 48 hours. Record it, photograph it and refer.",
   "series": {
     "cards": [
       [
@@ -199,7 +199,7 @@
     ],
     "why": "<b>Records you must keep:</b> product name, number of layers, time, whether crystals appeared, and dryness in the days after."
   },
-  "tip": "UK prerequisites: England plans to bring this peel into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. In Scotland, superficial peels, microneedling under 1.5 mm, radiofrequency and light treatments need a licence from 6 September 2027, and clients must be 18 or over. Wales and Northern Ireland have their own rules. Check the current position where you work before you offer it. The white that appears with a BHA alarms new therapists. Wipe gently with damp gauze: if it comes off, it is crystals. If the skin under it is white, the skin has been damaged, and you rinse at once.",
+  "tip": "UK prerequisites: England plans to bring this peel into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Many local councils, in London and elsewhere, already require a special treatment licence, so check with your local council before you offer it. Working in Scotland or Wales: check the local licensing rules there. The white that appears with a BHA alarms new therapists. Wipe gently with damp gauze: if it comes off, it is crystals. If the skin under it is white, the skin has been damaged, and you rinse at once.",
   "glossary": [
     [
       "salicylic acid",

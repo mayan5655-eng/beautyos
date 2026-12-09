@@ -26,7 +26,7 @@
   "contra": {
     "items": [
       "Acids, devices or needles during a treatment cycle, in the two weeks after embryo transfer, or whenever a pregnancy is possible: no, as in pregnancy",
-      "Severe abdominal pain, a swollen abdomen, shortness of breath or severe nausea: do not treat, and send her for medical help. She contacts her fertility clinic straight away, or calls NHS 111 (NHS 24 in Scotland). Shortness of breath: call 999",
+      "Severe abdominal pain, a swollen abdomen, shortness of breath or severe nausea: do not treat, and send her for medical help. She contacts her fertility clinic straight away, or calls NHS 111. Shortness of breath: call 999",
       "An active cold sore (herpes), an infection, an open wound or an unexplained rash: postpone"
     ],
     "why": "<b>Why:</b> pain and swelling in the abdomen with shortness of breath during fertility treatment can be an over-reaction to the hormone treatment, which needs a doctor at once.",
@@ -157,7 +157,7 @@
     ],
     "why": "<b>Why no retinol at home:</b> the same rule as in pregnancy, because a pregnancy is possible and not yet known."
   },
-  "doctor": "Send her for medical help at once if there is: severe abdominal pain, a swollen abdomen, shortness of breath or severe nausea during fertility treatment. She contacts her fertility clinic straight away, or calls NHS 111 (NHS 24 in Scotland). Shortness of breath: call 999. Also refer her to her GP for: a rash that does not go, acne with painful lumps, or a mole or spot that has changed.",
+  "doctor": "Send her for medical help at once if there is: severe abdominal pain, a swollen abdomen, shortness of breath or severe nausea during fertility treatment. She contacts her fertility clinic straight away, or calls NHS 111. Shortness of breath: call 999. Also refer her to her GP for: a rash that does not go, acne with painful lumps, or a mole or spot that has changed.",
   "series": {
     "cards": [
       [

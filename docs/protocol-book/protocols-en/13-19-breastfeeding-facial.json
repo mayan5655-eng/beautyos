@@ -25,7 +25,7 @@
   ],
   "contra": {
     "items": [
-      "Pain, heat and redness in the breast, or a temperature: do not treat, and send her to a doctor. She contacts her GP or midwife the same day, or calls NHS 111 (NHS 24 in Scotland)",
+      "Pain, heat and redness in the breast, or a temperature: do not treat, and send her to a doctor. She contacts her GP or midwife the same day, or calls NHS 111",
       "An active cold sore (herpes), an infection, an open wound or an unexplained rash: postpone",
       "A mole or spot that has changed: do not touch it, and refer her to her GP"
     ],
@@ -152,7 +152,7 @@
     ],
     "why": "<b>Why until she stops breastfeeding:</b> the rule does not change with the baby's age. When breastfeeding ends, return to active ingredients gradually (13.17)."
   },
-  "doctor": "Send her to a doctor at once if there is: pain, redness and heat in the breast, or a temperature. She contacts her GP or midwife the same day, or calls NHS 111 (NHS 24 in Scotland). Also refer her to her GP for: acne with painful lumps, a rash that does not go, or a mole or spot that has changed.",
+  "doctor": "Send her to a doctor at once if there is: pain, redness and heat in the breast, or a temperature. She contacts her GP or midwife the same day, or calls NHS 111. Also refer her to her GP for: acne with painful lumps, a rash that does not go, or a mole or spot that has changed.",
   "series": {
     "cards": [
       [

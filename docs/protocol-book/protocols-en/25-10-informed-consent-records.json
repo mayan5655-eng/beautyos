@@ -38,7 +38,7 @@
   "adjust": {
     "intro": "Here the columns are not set by skin tone. They are set by the risk of the treatment. When in doubt, work in the stricter column.",
     "who": {
-      "s": "Treatments with needles, plasma, peels or energy devices.",
+      "s": "Treatments with needles, peels or energy devices.",
       "m": "Other active treatments: waxing, tinting, lash lift, gentle devices.",
       "r": "Classic facial, massage, make-up."
     },

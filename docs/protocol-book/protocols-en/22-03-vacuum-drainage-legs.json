@@ -24,7 +24,7 @@
   ],
   "contra": {
     "items": [
-      "[[DVT (deep vein thrombosis)]] now or in the past, or a suspected clot (one swollen, hot, painful calf): do not treat, and send her for an urgent GP appointment or to NHS 111 (NHS 24 in Scotland) the same day",
+      "[[DVT (deep vein thrombosis)]] now or in the past, or a suspected clot (one swollen, hot, painful calf): do not treat, and send her for an urgent GP appointment or to NHS 111 the same day",
       "[[phlebitis]] or large, prominent [[varicose veins]]: do not work on that leg",
       "After vein treatment or surgery: do not treat the leg until the area has fully healed",
       "Heart disease, heart failure, an irregular heartbeat or blood pressure that is not under control: the fluid that moves puts a load on the heart",
@@ -137,7 +137,7 @@
       "text": "The client stands. Look at both legs from every side together: [[varicose veins]], capillaries, red streaks, a difference in size between the legs, skin that is warm or bluish. Touch the calves gently and compare them.",
       "why": "<b>Why standing:</b> when she lies down the veins empty and are less visible. Standing, you see what you need to work around.",
       "check": "Both legs are similar in size and colour, with no heat or pain.",
-      "stop": "One leg is swollen, hot, painful or red: do not treat. This is a suspected clot: send her for an urgent GP appointment or to NHS 111 (NHS 24 in Scotland) today."
+      "stop": "One leg is swollen, hot, painful or red: do not treat. This is a suspected clot: send her for an urgent GP appointment or to NHS 111 today."
     },
     {
       "title": "Checking the device",
@@ -180,11 +180,11 @@
       "Drink water as usual",
       "Raise your legs in the evening when you can",
       "Compression stockings, if they were recommended to you: carry on as usual",
-      "One swollen, hot, painful leg: an urgent GP appointment or NHS 111 (NHS 24 in Scotland) the same day"
+      "One swollen, hot, painful leg: an urgent GP appointment or NHS 111 the same day"
     ],
     "why": "<b>Why walking:</b> the calf muscle is the leg's pump. Every step carries on what the drainage started."
   },
-  "doctor": "One swollen, hot, red or painful leg (a suspected clot): an urgent GP appointment or NHS 111 (NHS 24 in Scotland) the same day. Shortness of breath or chest pain during or after the treatment: stop and call 999 at once. Swelling that has not gone down by the morning, swelling that keeps a dent when pressed, or symmetrical, painful swelling that fits [[lipoedema]]: refer her to her GP to find out why.",
+  "doctor": "One swollen, hot, red or painful leg (a suspected clot): an urgent GP appointment or NHS 111 the same day. Shortness of breath or chest pain during or after the treatment: stop and call 999 at once. Swelling that has not gone down by the morning, swelling that keeps a dent when pressed, or symmetrical, painful swelling that fits [[lipoedema]]: refer her to her GP to find out why.",
   "series": {
     "cards": [
       [
@@ -214,7 +214,7 @@
     ],
     [
       "DVT (deep vein thrombosis)",
-      "A blood clot in a deep vein, usually in the leg. Signs: a swollen, painful, warm calf, usually in one leg. Pressure and movement can shift the clot, so do not treat, and send her for an urgent GP appointment or to NHS 111 (NHS 24 in Scotland) the same day. Breathlessness or chest pain: call 999."
+      "A blood clot in a deep vein, usually in the leg. Signs: a swollen, painful, warm calf, usually in one leg. Pressure and movement can shift the clot, so do not treat, and send her for an urgent GP appointment or to NHS 111 the same day. Breathlessness or chest pain: call 999."
     ],
     [
       "varicose veins",
@@ -305,7 +305,7 @@
     ],
     [
       "After",
-      "\"Walk a little now, and put your feet up this evening. If one leg suddenly swells and hurts, do not wait: book an urgent GP appointment or call NHS 111 (NHS 24 in Scotland) the same day.\""
+      "\"Walk a little now, and put your feet up this evening. If one leg suddenly swells and hurts, do not wait: book an urgent GP appointment or call NHS 111 the same day.\""
     ]
   ]
 }

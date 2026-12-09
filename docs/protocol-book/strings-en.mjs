@@ -90,7 +90,7 @@ export const FORM_NAMES = {
   'treatment-consent': 'treatment consent form',
 };
 
-// The UK regulation wording (TRANSLATION-GUIDE.md) quotes Scotland's 1.5 mm microneedling threshold. That is a legal
+// The UK regulation wording (TRANSLATION-GUIDE.md) quotes the 1.5 mm microneedling depth ("keep needle depth under 1.5 mm"). That is a legal
 // limit, not a device setting, so the English validation reads the text without it.
 export const LEGAL_NUMBERS = /(under|below|over|deeper than) 1\.5 mm/g;
 

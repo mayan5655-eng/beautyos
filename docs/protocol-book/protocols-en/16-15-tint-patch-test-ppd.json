@@ -158,7 +158,7 @@
     ],
     "why": "<b>Why warn about a severe reaction:</b> it is rare, but it can happen even from a small test. A client who can recognise the signs gets help quickly."
   },
-  "doctor": "Refer her to a doctor if: the test site is red, swollen, itchy or blistered, and especially if the reaction spreads beyond the spot (her GP the same day, or NHS 111 (NHS 24 in Scotland)). Any severe reaction in the past: an investigation with a dermatologist instead of a test in the salon. A [[severe allergic reaction]]: call 999 immediately.",
+  "doctor": "Refer her to a doctor if: the test site is red, swollen, itchy or blistered, and especially if the reaction spreads beyond the spot (her GP the same day, or NHS 111). Any severe reaction in the past: an investigation with a dermatologist instead of a test in the salon. A [[severe allergic reaction]]: call 999 immediately.",
   "series": {
     "cards": [
       [

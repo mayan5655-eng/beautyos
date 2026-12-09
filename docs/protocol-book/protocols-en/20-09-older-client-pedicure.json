@@ -28,7 +28,7 @@
       "A wound, blister, bleeding crack, change of colour or new swelling on the foot: do not treat, and refer her to her GP",
       "A very thick, misshapen, yellow or crumbling nail: do not cut it, and refer her to her GP or an HCPC-registered podiatrist",
       "A red, painful side of the nail, a corn or a wart: do not touch, and refer her (see 20.14 and 20.15)",
-      "One swollen, hot, painful calf: do not massage, and refer her straight away for an urgent GP appointment or to NHS 111 (NHS 24 in Scotland) the same day; breathlessness or chest pain means 999 (a possible [[DVT (deep vein thrombosis)]])",
+      "One swollen, hot, painful calf: do not massage, and refer her straight away for an urgent GP appointment or to NHS 111 the same day; breathlessness or chest pain means 999 (a possible [[DVT (deep vein thrombosis)]])",
       "A client who cannot move into the chair safely even with help: do not treat her in the chair. A home visit, with her seated in her own armchair, is better"
     ],
     "why": "<b>Why:</b> in older skin a small wound heals slowly, and sometimes she does not feel it. A very thick nail needs the tools and training of a podiatrist, and trying to cut it with ordinary clippers cracks the nail or cuts the skin.",
@@ -184,7 +184,7 @@
     ],
     "why": "<b>Why:</b> older skin dries out quickly. Cream on the sole is slippery, and a fall is more dangerous than any dry skin."
   },
-  "doctor": "Refer her to her GP or an HCPC-registered [[podiatrist]] if you see: a thick, misshapen, yellow or crumbling nail. A wound, blister or crack. A cold, pale or bluish foot, or a clear difference between the two feet. A place where the client cannot feel a touch. New swelling. One swollen, hot, painful calf: straight away, as an urgent GP appointment or through NHS 111 (NHS 24 in Scotland) the same day, and call 999 if she is breathless or has chest pain.",
+  "doctor": "Refer her to her GP or an HCPC-registered [[podiatrist]] if you see: a thick, misshapen, yellow or crumbling nail. A wound, blister or crack. A cold, pale or bluish foot, or a clear difference between the two feet. A place where the client cannot feel a touch. New swelling. One swollen, hot, painful calf: straight away, as an urgent GP appointment or through NHS 111 the same day, and call 999 if she is breathless or has chest pain.",
   "series": {
     "cards": [
       [
@@ -210,7 +210,7 @@
     ],
     [
       "DVT (deep vein thrombosis)",
-      "A blood clot stuck in a vein in the leg. Signs: one calf that is swollen, warm, red and painful, or a hard red line along a vein. It is urgent: do not massage, and send her for an urgent GP appointment or to NHS 111 (NHS 24 in Scotland) the same day. Breathlessness or chest pain: call 999."
+      "A blood clot stuck in a vein in the leg. Signs: one calf that is swollen, warm, red and painful, or a hard red line along a vein. It is urgent: do not massage, and send her for an urgent GP appointment or to NHS 111 the same day. Breathlessness or chest pain: call 999."
     ],
     [
       "varicose veins",
