@@ -109,7 +109,7 @@
     "cards": [
       [
         "Before the treatment",
-        "SPF50 every morning and a gentle home acid, as [[preparation (priming)]]. No waxing or devices in the last two weeks."
+        "SPF 50 every morning and a gentle home acid, as [[preparation (priming)]]. No waxing or devices in the last two weeks."
       ],
       [
         "Layer map",
@@ -123,7 +123,7 @@
     "A separate brush for each bottle, labelled cups",
     "Cleanser, a degreasing product, petroleum jelly, eye pads, timer",
     "Neutralising solution from the same system, cold compresses",
-    "Calming cream, SPF50, printed layer map"
+    "Calming cream, SPF 50, printed layer map"
   ],
   "forms": [
     "general",
@@ -171,15 +171,15 @@
     },
     {
       "title": "Calming, protection and records",
-      "text": "A cold compress, calming cream and SPF50 on the face, neck and décolletage. Update the map: what was actually applied.",
-      "check": "SPF50 on the face, neck and décolletage, and the map has been updated with what was actually applied."
+      "text": "A cold compress, calming cream and SPF 50 on the face, neck and décolletage. Update the map: what was actually applied.",
+      "check": "SPF 50 on the face, neck and décolletage, and the map has been updated with what was actually applied."
     }
   ],
   "after": {
     "items": [
       "48–72 hours: no sauna, strenuous exercise, hot water or swimming pool",
       "No acids, retinol or waxing for 7 days, and until the peeling has finished",
-      "SPF50 on the face, neck and décolletage, and every two hours outdoors",
+      "SPF 50 on the face, neck and décolletage, and every two hours outdoors",
       "Do not peel the skin. Soft clothing over the décolletage"
     ],
     "why": "<b>What to expect:</b> pink for a few hours, and fine peeling for 2–4 days, sometimes uneven between areas. This is normal, because each area had a different treatment."
@@ -233,7 +233,7 @@
       "A body reaction to salicylic acid absorbed from too large an area: ringing in the ears, nausea, dizziness, fast breathing. Stop, rinse and get medical help."
     ],
     [
-      "SPF50",
+      "SPF 50",
       "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
     ],
     [
@@ -322,7 +322,7 @@
     ],
     [
       "Forgetting SPF on the neck and décolletage",
-      "SPF50 on every treated area."
+      "SPF 50 on every treated area."
     ]
   ],
   "say": [
@@ -336,7 +336,7 @@
     ],
     [
       "After",
-      "\"The peeling may be uneven between areas, and that is normal. Soft clothing over the décolletage, and SPF50 on the neck too.\""
+      "\"The peeling may be uneven between areas, and that is normal. Soft clothing over the décolletage, and SPF 50 on the neck too.\""
     ]
   ]
 }

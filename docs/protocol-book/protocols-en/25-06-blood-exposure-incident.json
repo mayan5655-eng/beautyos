@@ -51,7 +51,7 @@
       ],
       [
         "Medical advice",
-        "Urgently, the same day, ideally within an hour: A&E, occupational health or NHS 111",
+        "Urgently, the same day, ideally within an hour: A&E, occupational health or NHS 111 (NHS 24 in Scotland)",
         "If the bleeding does not stop or the cut is deep",
         "Not needed"
       ],
@@ -138,7 +138,7 @@
     },
     {
       "title": "If you are pricked or cut",
-      "text": "Take off the glove, encourage the wound to bleed, and wash it straight away with soap and running water. Do not scrub it and do not suck it. In the eye or mouth, rinse with water. Get urgent medical advice the same day, ideally within an hour and not at the end of the day: A&E, occupational health or NHS 111, and say that it is a needlestick injury or blood exposure from a used tool. Ask the client for contact details.",
+      "text": "Take off the glove, encourage the wound to bleed, and wash it straight away with soap and running water. Do not scrub it and do not suck it. In the eye or mouth, rinse with water. Get urgent medical advice the same day, ideally within an hour and not at the end of the day: A&E, occupational health or NHS 111 (NHS 24 in Scotland), and say that it is a needlestick injury or blood exposure from a used tool. Ask the client for contact details.",
       "why": "<b>Why:</b> a doctor assesses the risk from the tool and the incident. Treatment after exposure works best when it is started quickly, so the sooner, the more options there are.",
       "check": "The wound has been washed, and you are on your way to medical advice.",
       "stop": "There is no other therapist to finish the treatment: stop and rebook. Your health comes first."
@@ -165,7 +165,7 @@
     ],
     "why": "<b>Why:</b> a small cut closes quickly when it is not touched. Infection shows in the first few days, so the client needs to know what to look for."
   },
-  "doctor": "A prick or cut from a used tool, or a client's blood in your eye, mouth or a wound: get urgent medical advice the same day, ideally within an hour and not at the end of the day: A&E, occupational health or NHS 111. For the client: bleeding that does not stop with pressure, a deep or open cut, or signs of infection in the following days (redness that is spreading, heat, pus).",
+  "doctor": "A prick or cut from a used tool, or a client's blood in your eye, mouth or a wound: get urgent medical advice the same day, ideally within an hour and not at the end of the day: A&E, occupational health or NHS 111 (NHS 24 in Scotland). For the client: bleeding that does not stop with pressure, a deep or open cut, or signs of infection in the following days (redness that is spreading, heat, pus).",
   "series": {
     "cards": [
       [

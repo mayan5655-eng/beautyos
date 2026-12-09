@@ -141,14 +141,14 @@
       ],
       [
         "Before the treatment",
-        "A sterile single-use blade in a sealed pack, and a [[sharps container]] by the couch."
+        "A sterile single-use blade in a sealed pack, and a [[sharps bin]] by the couch."
       ]
     ],
     "why": "<b>Why:</b> waxing and threading also take off the top layer. The two together irritate too much. A blade opened in advance is no longer sterile."
   },
   "equipment": [
     "A clean, disinfected handle, sterile single-use blades in sealed packs",
-    "A [[sharps container]] by the couch",
+    "A [[sharps bin]] by the couch",
     "Gloves, cleanser, degreasing product, eye pads",
     "Sterile gauze, skin antiseptic",
     "Gentle professional enzyme, soft brush, timer, cool towels",
@@ -210,7 +210,7 @@
     },
     {
       "title": "Cleaning the device and records",
-      "text": "The blade goes straight into the [[sharps container]], without recapping and without cleaning. The handle is cleaned and has [[disinfection]] following the manufacturer. Record in the client file: the areas, the number of strokes per area, any nicks and what you did, the actual enzyme time, and how the skin reacted.",
+      "text": "The blade goes straight into the [[sharps bin]], without recapping and without cleaning. The handle is cleaned and has [[disinfection]] following the manufacturer. Record in the client file: the areas, the number of strokes per area, any nicks and what you did, the actual enzyme time, and how the skin reacted.",
       "why": "<b>Why straight away:</b> a used blade is sharp, contaminated waste. Under the hygiene specification this book follows (1.16), an instrument that has penetrated the skin is never reused.",
       "check": "Single-use items are in the bin, reusable parts have been cleaned, and the file is up to date."
     }
@@ -286,11 +286,11 @@
       "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
     ],
     [
-      "PIH",
+      "PIH (post-inflammatory hyperpigmentation)",
       "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
     ],
     [
-      "sharps container",
+      "sharps bin",
       "A rigid, closed box for sharp waste such as blades. Never throw a blade into an ordinary bin."
     ],
     [

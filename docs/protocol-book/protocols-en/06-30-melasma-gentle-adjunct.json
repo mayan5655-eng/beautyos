@@ -105,7 +105,7 @@
     "cards": [
       [
         "Before the course",
-        "Broad-spectrum SPF50 every morning and topped up every two hours outdoors, a wide-brimmed hat, and a gentle cosmetic brightener in the evening, as [[preparation (priming)]]."
+        "Broad-spectrum SPF 50 every morning and topped up every two hours outdoors, a wide-brimmed hat, and a gentle cosmetic brightener in the evening, as [[preparation (priming)]]."
       ],
       [
         "Check visit",
@@ -118,7 +118,7 @@
     "A gentle, ready-to-use professional product: PHA, a phytic blend, lactic or mandelic, up to 30% (according to the manufacturer's instructions)",
     "Gentle cleanser, a gentle degreasing product, eye pads, petroleum jelly",
     "Soft brush, timer, cold compresses (not frozen)",
-    "Calming cream, a gentle brightening serum, broad-spectrum SPF50"
+    "Calming cream, a gentle brightening serum, broad-spectrum SPF 50"
   ],
   "forms": [
     "general",
@@ -163,14 +163,14 @@
     },
     {
       "title": "Removal and cooling",
-      "text": "Remove according to the manufacturer ([[neutralising]] or rinsing) with cool water, then a cool compress, a gentle brightening serum, calming cream and SPF50.",
-      "check": "The skin is cool, and a gentle brightening serum, calming cream and SPF50 are on."
+      "text": "Remove according to the manufacturer ([[neutralising]] or rinsing) with cool water, then a cool compress, a gentle brightening serum, calming cream and SPF 50.",
+      "check": "The skin is cool, and a gentle brightening serum, calming cream and SPF 50 are on."
     }
   ],
   "after": {
     "items": [
       "A week: no sauna, steam, strenuous exercise, hot water, and as little time in a hot kitchen as possible",
-      "Broad-spectrum SPF50 every morning, topped up every two hours, a wide-brimmed hat",
+      "Broad-spectrum SPF 50 every morning, topped up every two hours, a wide-brimmed hat",
       "No acids or retinol for 7 days, then back to the home routine",
       "No scratching and no picking"
     ],
@@ -225,7 +225,7 @@
       "Stopping the acid working with an alkaline solution or with water, according to the manufacturer's instructions."
     ],
     [
-      "SPF50",
+      "SPF 50",
       "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
     ],
     [
@@ -324,7 +324,7 @@
     ],
     [
       "After",
-      "\"A week with no sauna, steam or hot water, and as little time in a hot kitchen as you can. SPF50 every morning and topped up every two hours.\""
+      "\"A week with no sauna, steam or hot water, and as little time in a hot kitchen as you can. SPF 50 every morning and topped up every two hours.\""
     ]
   ]
 }

@@ -14,7 +14,7 @@
     "Every working day"
   ],
   "what": {
-    "text": "A [[steriliser]] destroys all micro-organisms, including spores. In a salon you use an [[autoclave]] (pressurised steam) or a dry heat oven. The tools are packed in a sealed pouch with a date and a [[chemical indicator]]. Every cycle is recorded in a [[sterilisation log]].",
+    "text": "A [[steriliser]] destroys all micro-organisms, including spores. In a salon you use an [[autoclave]] (pressurised steam) or a dry heat oven. The tools are packed in a sealed pouch with a date and a [[sterilisation indicator]]. Every cycle is recorded in a [[sterilisation log]].",
     "why": "<b>Why it matters:</b> a pouch that looks sealed does not mean the cycle worked. An indicator that has changed colour, and a log with the temperature and time, show that the pouch went through the sterilisation conditions. The hygiene specification this book follows (1.16) requires both."
   },
   "suits": [
@@ -190,7 +190,7 @@
       "A steriliser that works with steam under pressure. It needs calibrating following the manufacturer and a log for every cycle."
     ],
     [
-      "chemical indicator",
+      "sterilisation indicator",
       "A mark on the pouch that changes colour after a correct cycle. If the colour has not changed, the pouch is not sterile."
     ],
     [

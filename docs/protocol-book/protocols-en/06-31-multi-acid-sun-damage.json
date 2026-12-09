@@ -106,7 +106,7 @@
     "cards": [
       [
         "Before the course",
-        "SPF50 every morning, a gentle home acid, and a low-strength home retinol twice a week ([[preparation (priming)]])."
+        "SPF 50 every morning, a gentle home acid, and a low-strength home retinol twice a week ([[preparation (priming)]])."
       ],
       [
         "Mapping the marks",
@@ -120,7 +120,7 @@
     "A finishing layer with retinol at a cosmetic concentration, from the same system (according to the manufacturer's instructions)",
     "Cleanser, a degreasing product, petroleum jelly, eye pads, brush, gloves, timer",
     "Neutralising solution if the manufacturer says so, cold compresses",
-    "SPF50, a home wash-off instruction sheet"
+    "SPF 50, a home wash-off instruction sheet"
   ],
   "forms": [
     "general",
@@ -163,9 +163,9 @@
     },
     {
       "title": "The retinol layer",
-      "text": "In the stricter column, skip this step at the first treatment. Wearing gloves, a thin layer according to the manufacturer. Not on the eyelids, not in the corners of the mouth and not on the sides of the nose. SPF50 over it and a sheet with the wash-off time.",
+      "text": "In the stricter column, skip this step at the first treatment. Wearing gloves, a thin layer according to the manufacturer. Not on the eyelids, not in the corners of the mouth and not on the sides of the nose. SPF 50 over it and a sheet with the wash-off time.",
       "why": "<b>Why only if the skin is calm:</b> retinol on skin that reacted strongly to the acid is too much for one day.",
-      "check": "The skin is calm. A thin retinol layer applied with gloves, SPF50 over it, and a sheet with the wash-off time.",
+      "check": "The skin is calm. A thin retinol layer applied with gloves, SPF 50 over it, and a sheet with the wash-off time.",
       "stop": "The skin reacted strongly to the acid: skip the retinol today. Stricter column, first treatment: no retinol."
     }
   ],
@@ -174,7 +174,7 @@
       "Wash off the retinol at the time written down",
       "48–72 hours: no sauna, strenuous exercise or hot water",
       "No acids or home retinol for 7 days, and until the peeling has finished",
-      "SPF50 every morning, and every two hours outdoors. A hat"
+      "SPF 50 every morning, and every two hours outdoors. A hat"
     ],
     "why": "<b>What to expect:</b> pink on the day of the treatment, and fine peeling on days 2–5, mainly around the mouth. For most clients the texture improves gradually over the course."
   },
@@ -223,7 +223,7 @@
       "Stopping the acid working with an alkaline solution or with water, according to the manufacturer's instructions."
     ],
     [
-      "SPF50",
+      "SPF 50",
       "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
     ],
     [
@@ -330,7 +330,7 @@
     ],
     [
       "After",
-      "\"Wash off the retinol at the time I wrote down. Some fine peeling around the mouth over the next few days is expected. SPF50 every morning and a hat.\""
+      "\"Wash off the retinol at the time I wrote down. Some fine peeling around the mouth over the next few days is expected. SPF 50 every morning and a hat.\""
     ]
   ]
 }

@@ -99,7 +99,7 @@
     "cards": [
       [
         "Two weeks before",
-        "A gentle cleanser instead of a strong foaming one, a light cream with a humectant, a light SPF50."
+        "A gentle cleanser instead of a strong foaming one, a light cream with a humectant, a light SPF 50."
       ],
       [
         "On the day",
@@ -112,7 +112,7 @@
     "A professional combined lactic acid and PHA product, or both separately from the same manufacturer, up to 30% (according to the manufacturer's instructions)",
     "Gentle cleanser, a gentle degreasing product, petroleum jelly, eye pads",
     "Brush, timer",
-    "Humectant serum, a hydrating mask, a light non-comedogenic cream, SPF50"
+    "Humectant serum, a hydrating mask, a light non-comedogenic cream, SPF 50"
   ],
   "forms": [
     "general",
@@ -156,9 +156,9 @@
     },
     {
       "title": "Removal and a hydrating finish",
-      "text": "Remove according to the manufacturer with cool water. On skin that is still damp: humectant serum, a hydrating mask, a light non-comedogenic cream and SPF50.",
+      "text": "Remove according to the manufacturer with cool water. On skin that is still damp: humectant serum, a hydrating mask, a light non-comedogenic cream and SPF 50.",
       "why": "<b>Why on damp skin:</b> a humectant needs water so it can hold it in the skin.",
-      "check": "The serum went on damp skin, and a light cream and SPF50 are on."
+      "check": "The serum went on damp skin, and a light cream and SPF 50 are on."
     }
   ],
   "after": {
@@ -166,7 +166,7 @@
       "A gentle cleanser only, morning and evening",
       "A light moisture-binding cream twice a day, even when the skin is shiny",
       "No acids, retinol or drying acne products for 5–7 days",
-      "A light SPF50 every morning"
+      "A light SPF 50 every morning"
     ],
     "why": "<b>What to expect:</b> for many clients the tight feeling eases as soon as the next day, and the shine goes down gradually once the skin is no longer \"making up\" for the dryness."
   },
@@ -199,15 +199,15 @@
       "Acids with a very large molecule, such as gluconolactone. They penetrate slowly, hardly irritate, and also bind moisture and protect against oxidation."
     ],
     [
-      "humectant",
-      "An ingredient that draws water in and holds it in the skin, such as glycerin, hyaluronic acid and lactic acid."
+      "humectants",
+      "Ingredients that draw water in and hold it in the skin, such as glycerin, hyaluronic acid and lactic acid."
     ],
     [
       "Fitzpatrick scale",
       "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
     ],
     [
-      "SPF50",
+      "SPF 50",
       "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
     ],
     [
@@ -306,7 +306,7 @@
     ],
     [
       "After",
-      "\"A gentle cleanser only and a light cream twice a day. No drying acne products for a few days, and SPF50.\""
+      "\"A gentle cleanser only and a light cream twice a day. No drying acne products for a few days, and SPF 50.\""
     ]
   ]
 }

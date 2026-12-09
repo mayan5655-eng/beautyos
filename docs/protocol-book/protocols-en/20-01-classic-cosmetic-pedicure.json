@@ -224,7 +224,7 @@
     ],
     "why": "<b>Why:</b> cream stops the hard skin drying out and cracking. Moisture between the toes encourages fungus. Cutting at home is the most common cause of a wound and infection on the foot."
   },
-  "doctor": "Refer her to her GP or an HCPC-registered [[podiatrist]] if you see: a wound, a bleeding crack or an open blister. The side of a nail red, swollen, painful or with pus. A thick, yellow or crumbling nail. Peeling and cracks between the toes. A corn or a painful spot inside hard skin. A dark mark on the skin or a new dark band in the nail. Redness, heat or swelling that is getting worse after the treatment (if it is urgent, NHS 111, NHS 24 in Scotland).",
+  "doctor": "Refer her to her GP or an HCPC-registered [[podiatrist]] if you see: a wound, a bleeding crack or an open blister. The side of a nail red, swollen, painful or with pus. A thick, yellow or crumbling nail. Peeling and cracks between the toes. A corn or a painful spot inside hard skin. A dark mark on the skin or a new dark band in the nail. Redness, heat or swelling that is getting worse after the treatment (if it is urgent, NHS 111 (NHS 24 in Scotland)).",
   "series": {
     "cards": [
       [
@@ -249,7 +249,7 @@
       "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin hard rubbing or a scratch more easily leaves a dark mark."
     ],
     [
-      "PIH",
+      "PIH (post-inflammatory hyperpigmentation)",
       "A dark mark left after rubbing, an injury or irritation of the skin. Common on darker skin and can last for months, including on the top of the foot and the ankle."
     ],
     [

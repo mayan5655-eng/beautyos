@@ -14,7 +14,7 @@
     "First treatment and whenever something changes"
   ],
   "what": {
-    "text": "[[Informed consent]] is more than a signature. The client hears what the treatment is, what to expect, what the risks are and what the alternatives are, and only then signs. The [[client file]] records every treatment: what was applied, with which device, the patch test, how the skin reacted, and photos taken with consent.",
+    "text": "Real [[informed consent]] is more than a signature. The client hears what the treatment is, what to expect, what the risks are and what the alternatives are, and only then signs. The [[client file]] records every treatment: what was applied, with which device, the patch test, how the skin reacted, and photos taken with consent.",
     "why": "<b>Why it matters:</b> in a complaint or a claim, what was not recorded counts as not having happened. The consultation form and the consent protect the client from an unsuitable treatment, and protect you from a claim that you did not explain."
   },
   "suits": [
@@ -180,7 +180,7 @@
   "tip": "UK note: client records hold personal data, and the health details on the consultation form are special category (health) data under UK GDPR. For a beauty salon this in practice means explicit, written consent: a clear, separate opt-in that names the health data and why you need it, which she can withdraw. Keep records secure and only as long as you need them. UK GDPR sets no fixed period, so set your own period for each kind of record, write down why, review it and delete. Use separate consent for photos in the file and photos for marketing. At the end of each treatment, before the client gets up, complete the file. After three clients you will no longer remember who had which mask.",
   "glossary": [
     [
-      "Informed consent",
+      "informed consent",
       "Consent given after a full explanation: what the treatment is, what to expect, what the risks are and what the alternatives are."
     ],
     [

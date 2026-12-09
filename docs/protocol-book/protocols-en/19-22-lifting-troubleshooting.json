@@ -190,7 +190,7 @@
     ],
     "why": "<b>Why:</b> a dated photo shows when and where the lifting starts, and that is the information usually missing."
   },
-  "doctor": "Refer her to her GP if you see: a red, hot, swollen and painful nail fold (the same day, or NHS 111, NHS 24 in Scotland, if she cannot be seen that day). A thick, yellow, green or crumbling nail. Itching, cracks or blisters on the fingertips or the eyelids after gel or acrylic (her GP can refer her to a dermatologist for [[allergy patch tests]]). A new dark band in the nail.",
+  "doctor": "Refer her to her GP if you see: a red, hot, swollen and painful nail fold (the same day, or NHS 111 (NHS 24 in Scotland) if she cannot be seen that day). A thick, yellow, green or crumbling nail. Itching, cracks or blisters on the fingertips or the eyelids after gel or acrylic (her GP can refer her to a dermatologist for [[allergy patch tests]]). A new dark band in the nail.",
   "series": {
     "cards": [
       [
@@ -235,7 +235,7 @@
       "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury next to the nail more easily leaves a dark mark."
     ],
     [
-      "PIH",
+      "PIH (post-inflammatory hyperpigmentation)",
       "A dark mark left after an injury, a burn or irritation of the skin. Common on darker skin and can last for months."
     ],
     [

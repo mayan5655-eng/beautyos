@@ -94,7 +94,7 @@
     "cards": [
       [
         "Before the treatment",
-        "A rich cream in the evening and SPF50 in the morning."
+        "A rich cream in the evening and SPF 50 in the morning."
       ],
       [
         "24–48 hours before",
@@ -107,7 +107,7 @@
     "A professional blend of fruit acids and wine acid that stays on the skin (according to the manufacturer's instructions)",
     "Gentle cleanser, a gentle degreasing product, eye pads",
     "Brush or gloves, timer",
-    "SPF50, a home wash-off instruction sheet"
+    "SPF 50, a home wash-off instruction sheet"
   ],
   "forms": [
     "general",
@@ -150,9 +150,9 @@
     },
     {
       "title": "Protection and instructions",
-      "text": "Do not remove the product. SPF50 over it, and a sheet with the wash-off time and how to wash it off.",
+      "text": "Do not remove the product. SPF 50 over it, and a sheet with the wash-off time and how to wash it off.",
       "why": "<b>Why a sheet:</b> a mature client has a lot on her mind. A written time stops the product being left on all night.",
-      "check": "SPF50 is over the product, and the client has a sheet with the wash-off time."
+      "check": "SPF 50 is over the product, and the client has a sheet with the wash-off time."
     }
   ],
   "after": {
@@ -197,7 +197,7 @@
       "Applying a little of the product to a small spot, usually near the jawline or behind the ear, and checking after 24–48 hours that there is no redness, itching or swelling."
     ],
     [
-      "SPF50",
+      "SPF 50",
       "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
     ],
     [
@@ -284,7 +284,7 @@
     ],
     [
       "After",
-      "\"Wash it off at the time I wrote down, with lukewarm water. Then a rich cream, and SPF50 every morning.\""
+      "\"Wash it off at the time I wrote down, with lukewarm water. Then a rich cream, and SPF 50 every morning.\""
     ]
   ]
 }

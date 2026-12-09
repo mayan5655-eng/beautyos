@@ -6,7 +6,7 @@
   "lang": "en-GB",
   "title": "Records and informed consent",
   "subtitle": "If it was not written down, as far as everyone is concerned it did not happen. Good records help you plan the next treatment, and protect you and the client if something goes wrong.",
-  "intro": "Every client has a file. The file holds three kinds of document. A consultation form that she fills in and signs, and updates when something changes. [[Informed consent]] to the treatment: she has had an explanation of the treatment, the risks and the alternatives, and has signed that she understood. And a record of every visit, which you write. All the forms are on the book's forms page, with your logo.",
+  "intro": "Every client has a file. The file holds three kinds of document. A consultation form that she fills in and signs, and updates when something changes. A record of [[informed consent]] to the treatment: she has had an explanation of the treatment, the risks and the alternatives, and has signed that she understood. And a record of every visit, which you write. All the forms are on the book's forms page, with your logo.",
   "sections": [
     {
       "title": "Which forms, and when",
@@ -67,7 +67,7 @@
   ],
   "glossary": [
     [
-      "Informed consent",
+      "informed consent",
       "The client has had an explanation of the treatment, the risks and the alternatives, has understood, and has signed. The explanation is what matters, not the signature."
     ],
     [

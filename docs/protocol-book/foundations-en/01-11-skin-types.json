@@ -6,7 +6,7 @@
   "lang": "en-GB",
   "title": "Skin types and skin conditions",
   "subtitle": "There is what the skin is, and there is what is happening to it now. The first hardly changes, the second changes every few weeks. When you confuse the two, you choose the wrong product.",
-  "intro": "[[Skin type]] is the basic characteristic: how much oil the skin produces. Normal, dry, oily or combination. It depends mainly on genetics and hormones, and changes slowly, for example with age. [[Skin condition]] is what is happening now: dehydrated, sensitive, with acne, with pigmentation. It depends on the season, products, medication and treatments. One client can have oily skin that is also dehydrated at the same time.",
+  "intro": "The [[skin type]] is the basic characteristic: how much oil the skin produces. Normal, dry, oily or combination. It depends mainly on genetics and hormones, and changes slowly, for example with age. The [[skin condition]] is what is happening now: dehydrated, sensitive, with acne, with pigmentation. It depends on the season, products, medication and treatments. One client can have oily skin that is also dehydrated at the same time.",
   "sections": [
     {
       "title": "The four skin types",
@@ -22,8 +22,8 @@
     {
       "title": "Dry or dehydrated: the most confusing difference",
       "items": [
-        "[[Dry]] skin lacks oil. This is a skin type. It needs products rich in lipids that strengthen the barrier.",
-        "[[Dehydrated]] skin lacks water. This is a temporary condition, and oily skin can be dehydrated too. It needs ingredients that draw in water, such as hyaluronic acid and glycerin, together with barrier protection.",
+        "Skin that is [[dry]] lacks oil. This is a skin type. It needs products rich in lipids that strengthen the barrier.",
+        "Skin that is [[dehydrated]] lacks water. This is a temporary condition, and oily skin can be dehydrated too. It needs ingredients that draw in water, such as hyaluronic acid and glycerin, together with barrier protection.",
         "Signs of dehydrated skin: a tight feeling after cleansing, fine lines that disappear when the skin is moisturised, and oily shine at the same time.",
         "A client with oily, dehydrated skin usually tries to dry the skin out even more. This makes it worse. See protocol 4.56."
       ],
@@ -32,7 +32,7 @@
     {
       "title": "Common skin conditions",
       "items": [
-        "[[Sensitive skin]]: stings, burns or itches from products or changes in temperature, with no visible disease. Linked to a weak barrier and sensitive nerves. See protocol 4.30.",
+        "Signs of [[sensitive skin]]: it stings, burns or itches from products or changes in temperature, with no visible disease. Linked to a weak barrier and sensitive nerves. See protocol 4.30.",
         "Acne: a disease of the follicle and the sebaceous gland, from blackheads to deep spots. See protocols 4.1 to 4.3.",
         "Rosacea: long-term redness in the centre of the face, sometimes with capillaries and spots. Flares with heat, sun and alcohol. See protocol 4.23.",
         "Pigmentation: after inflammation, from the sun, or [[melasma]], which is linked to hormones. See 1.12 and protocol 4.38.",
@@ -53,23 +53,23 @@
   ],
   "glossary": [
     [
-      "Skin type",
+      "skin type",
       "The basic characteristic of the skin by the amount of oil: normal, dry, oily or combination. It changes slowly."
     ],
     [
-      "Skin condition",
+      "skin condition",
       "What is happening in the skin now: dehydrated, sensitive, acne, pigmentation. It changes over time and sets the aim of the treatment."
     ],
     [
-      "Dry",
+      "dry skin",
       "Skin that lacks oil. This is a skin type, and you treat it with lipids that strengthen the barrier."
     ],
     [
-      "Dehydrated",
+      "dehydrated skin",
       "Skin that lacks water. This is a temporary condition, which can appear in oily skin too."
     ],
     [
-      "Sensitive skin",
+      "sensitive skin",
       "Skin that stings, burns or itches from things that should not bother it, with no visible disease."
     ],
     [

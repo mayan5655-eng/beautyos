@@ -108,7 +108,7 @@
     "A ready-to-use professional pumpkin enzyme mask with acids (according to the manufacturer's instructions)",
     "Gentle cleanser, a degreasing product, petroleum jelly, eye pads",
     "Mask brush, timer, cold compresses",
-    "A light, non-comedogenic cream, SPF50",
+    "A light, non-comedogenic cream, SPF 50",
     "A simple home routine sheet for the teenager"
   ],
   "forms": [
@@ -160,8 +160,8 @@
     },
     {
       "title": "Protection and guidance",
-      "text": "A light, non-comedogenic cream and SPF50. No extractions today. Go through the home routine sheet with the teenager.",
-      "check": "Light cream and SPF50, no extractions, and the teenager has been through the home routine sheet."
+      "text": "A light, non-comedogenic cream and SPF 50. No extractions today. Go through the home routine sheet with the teenager.",
+      "check": "Light cream and SPF 50, no extractions, and the teenager has been through the home routine sheet."
     }
   ],
   "after": {
@@ -210,7 +210,7 @@
       "Applying a little of the product to a small spot, usually near the jawline or behind the ear, and checking after 24–48 hours that there is no redness, itching or swelling."
     ],
     [
-      "SPF50",
+      "SPF 50",
       "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
     ],
     [

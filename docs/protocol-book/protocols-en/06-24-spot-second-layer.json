@@ -101,7 +101,7 @@
     "cards": [
       [
         "Before the treatment",
-        "SPF50 every morning and a gentle home acid, as [[preparation (priming)]]."
+        "SPF 50 every morning and a gentle home acid, as [[preparation (priming)]]."
       ],
       [
         "Marking",
@@ -114,7 +114,7 @@
     "One professional acid product, up to 30% (according to the manufacturer's instructions)",
     "A wide brush for the general layer, a fine brush or cotton bud for the spot layer",
     "Cleanser, a degreasing product, petroleum jelly, eye pads, timer",
-    "Cold compresses, calming cream, SPF50, marking sheet"
+    "Cold compresses, calming cream, SPF 50, marking sheet"
   ],
   "forms": [
     "general",
@@ -159,8 +159,8 @@
     },
     {
       "title": "Removal and protection",
-      "text": "Remove according to the manufacturer ([[neutralising]] or rinsing) from the whole face at once, then a cold compress, calming cream and SPF50.",
-      "check": "The peel has been removed from the whole face at once, and SPF50 is on."
+      "text": "Remove according to the manufacturer ([[neutralising]] or rinsing) from the whole face at once, then a cold compress, calming cream and SPF 50.",
+      "check": "The peel has been removed from the whole face at once, and SPF 50 is on."
     }
   ],
   "after": {
@@ -209,7 +209,7 @@
       "Stopping the acid working with an alkaline solution or with water, according to the manufacturer's instructions."
     ],
     [
-      "SPF50",
+      "SPF 50",
       "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
     ],
     [
@@ -296,7 +296,7 @@
     ],
     [
       "After",
-      "\"You may get peeling only on the areas we marked. That is normal. Do not pick, and SPF50 every morning.\""
+      "\"You may get peeling only on the areas we marked. That is normal. Do not pick, and SPF 50 every morning.\""
     ]
   ]
 }

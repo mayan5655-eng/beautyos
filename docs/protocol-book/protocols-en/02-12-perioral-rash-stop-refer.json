@@ -14,7 +14,7 @@
     "Whenever you see the signs"
   ],
   "what": {
-    "text": "[[Perioral dermatitis]] is a rash of small red spots, sometimes with flaking, around the mouth, nose or eyes. It looks like acne or dryness, so it is easy to get it wrong and treat it with a rich cream or a peel. It often appears after a steroid cream or after rich, [[occlusive]] creams, and it gets worse when more products are added. It is a doctor's diagnosis.",
+    "text": "The condition called [[perioral dermatitis]] is a rash of small red spots, sometimes with flaking, around the mouth, nose or eyes. It looks like acne or dryness, so it is easy to get it wrong and treat it with a rich cream or a peel. It often appears after a steroid cream or after rich, [[occlusive]] creams, and it gets worse when more products are added. It is a doctor's diagnosis.",
     "why": "<b>Why you stop:</b> medical treatment usually begins by stopping most of the products on the face, under a doctor's guidance. Every cream, mask or peel you add can make the rash worse. Your job here is to recognise it, not treat the area, and refer."
   },
   "suits": [
@@ -44,18 +44,49 @@
       "r": "There is no less strict column for an active rash: at this visit you work at least as in the standard column. This column only sets the return, after the doctor has diagnosed it and the rash has cleared completely."
     },
     "rows": [
-      ["Treatment on the rash area", "No", "No", "No, until it has cleared"],
-      ["The rest of the face at this visit", "No treatment at all, consultation only", "A gentle cleanse and a calming mask only", "A gentle cleanse and a calming mask only"],
-      ["Returning to treatments", "After the rash has cleared completely, a calming treatment only", "After it has cleared, a gentle treatment for sensitive skin", "After it has cleared, a normal treatment with no rich creams around the mouth"],
-      ["Creams around the mouth afterwards", "Very light, and only as the doctor directed", "Light, no thick layers", "Light"],
-      ["New products for home", "No, until a doctor has seen it", "No, until a doctor has seen it", "Only after it has cleared, and as the doctor said"]
+      [
+        "Treatment on the rash area",
+        "No",
+        "No",
+        "No, until it has cleared"
+      ],
+      [
+        "The rest of the face at this visit",
+        "No treatment at all, consultation only",
+        "A gentle cleanse and a calming mask only",
+        "A gentle cleanse and a calming mask only"
+      ],
+      [
+        "Returning to treatments",
+        "After the rash has cleared completely, a calming treatment only",
+        "After it has cleared, a gentle treatment for sensitive skin",
+        "After it has cleared, a normal treatment with no rich creams around the mouth"
+      ],
+      [
+        "Creams around the mouth afterwards",
+        "Very light, and only as the doctor directed",
+        "Light, no thick layers",
+        "Light"
+      ],
+      [
+        "New products for home",
+        "No, until a doctor has seen it",
+        "No, until a doctor has seen it",
+        "Only after it has cleared, and as the doctor said"
+      ]
     ],
     "why": "<b>Why:</b> the rash comes back easily when rich or irritating creams are brought back. On darker skin it can leave marks ([[PIH]]), so every return is slow."
   },
   "prep": {
     "cards": [
-      ["When you see the signs", "Stop before you apply anything to the area, even if the treatment has already started."],
-      ["Before the decision", "Ask about everything she applies to her face, including prescription creams, and mark it on the {{form:general}}."]
+      [
+        "When you see the signs",
+        "Stop before you apply anything to the area, even if the treatment has already started."
+      ],
+      [
+        "Before the decision",
+        "Ask about everything she applies to her face, including prescription creams, and mark it on the {{form:general}}."
+      ]
     ],
     "why": "<b>Why stop at once:</b> the moment you see the rash is the moment before you have added a product to it. Every extra layer makes it worse."
   },
@@ -124,17 +155,35 @@
   "doctor": "Every suspected rash around the mouth, nose or eyes is referred to a dermatologist for diagnosis. In particular: steroid use on the face, a rash that is spreading, signs of infection (yellow crust, pus, pain), or a rash around the eyes with eye symptoms.",
   "series": {
     "cards": [
-      ["Returning to treatments", "Only after the rash has cleared completely, according to the column, and with no rich creams around the mouth."],
-      ["Records you must keep", "The signs and location, the products she applies, steroid use, the referral, and what came back from the doctor."]
+      [
+        "Returning to treatments",
+        "Only after the rash has cleared completely, according to the column, and with no rich creams around the mouth."
+      ],
+      [
+        "Records you must keep",
+        "The signs and location, the products she applies, steroid use, the referral, and what came back from the doctor."
+      ]
     ],
     "why": "<b>Why with caution:</b> this rash tends to come back. One product that is too rich around the mouth can bring it back."
   },
   "tip": "If the client says \"It dries out, so I keep putting more and more cream on, and it only gets worse\", that is a strong sign. Stop there, and do not offer a richer cream.",
   "glossary": [
-    ["Perioral dermatitis", "A rash of small red spots around the mouth, nose or eyes, with no blackheads. It gets worse with creams and steroids. A doctor's diagnosis."],
-    ["occlusive", "Rich creams and ointments that form a layer on the skin and stop water evaporating. Good for dry skin, but they can make a rash around the mouth worse."],
-    ["Fitzpatrick scale", "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. I is the fairest, VI the darkest."],
-    ["PIH (post-inflammatory hyperpigmentation)", "A dark mark left after irritation or inflammation. Common on darker skin."]
+    [
+      "perioral dermatitis",
+      "A rash of small red spots around the mouth, nose or eyes, with no blackheads. It gets worse with creams and steroids. A doctor's diagnosis."
+    ],
+    [
+      "occlusive",
+      "Rich creams and ointments that form a layer on the skin and stop water evaporating. Good for dry skin, but they can make a rash around the mouth worse."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. I is the fairest, VI the darkest."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation or inflammation. Common on darker skin."
+    ]
   ],
   "purpose": "To recognise a rash around the mouth, avoid making it worse with products, and refer to a dermatologist.",
   "sources": [
@@ -143,22 +192,61 @@
   ],
   "reviewed": null,
   "glance": [
-    ["Time", "15–20 minutes"],
-    ["Depth", "No treatment on the area"],
-    ["Skin types", "All"],
-    ["Pregnancy and breastfeeding", "Allowed. The same referral"],
-    ["Frequency", "Whenever you see the signs"],
-    ["Level", "Beginner"]
+    [
+      "Time",
+      "15–20 minutes"
+    ],
+    [
+      "Depth",
+      "No treatment on the area"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed. The same referral"
+    ],
+    [
+      "Frequency",
+      "Whenever you see the signs"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
   ],
   "mistakes": [
-    ["Thinking it is dryness and giving a rich cream", "A rash that gets worse with cream is a sign to stop."],
-    ["Thinking it is acne and doing a peel", "No blackheads, around the mouth: refer."],
-    ["Recommending she stops the steroids", "Only the doctor decides how to stop."],
-    ["Giving a diagnosis", "Say \"a doctor needs to see this\", not the name of a condition."]
+    [
+      "Thinking it is dryness and giving a rich cream",
+      "A rash that gets worse with cream is a sign to stop."
+    ],
+    [
+      "Thinking it is acne and doing a peel",
+      "No blackheads, around the mouth: refer."
+    ],
+    [
+      "Recommending she stops the steroids",
+      "Only the doctor decides how to stop."
+    ],
+    [
+      "Giving a diagnosis",
+      "Say \"a doctor needs to see this\", not the name of a condition."
+    ]
   ],
   "say": [
-    ["Before", "\"Before we carry on, I would like to look at these spots around your mouth. How long have you had them? What do you put on them?\""],
-    ["During", "\"This looks like a kind of rash that gets worse with creams. So today I am not touching this area.\""],
-    ["After", "\"It would be worth having a dermatologist look at this. In the meantime, no new creams there. Once it has cleared, we will go back to your treatments.\""]
+    [
+      "Before",
+      "\"Before we carry on, I would like to look at these spots around your mouth. How long have you had them? What do you put on them?\""
+    ],
+    [
+      "During",
+      "\"This looks like a kind of rash that gets worse with creams. So today I am not touching this area.\""
+    ],
+    [
+      "After",
+      "\"It would be worth having a dermatologist look at this. In the meantime, no new creams there. Once it has cleared, we will go back to your treatments.\""
+    ]
   ]
 }

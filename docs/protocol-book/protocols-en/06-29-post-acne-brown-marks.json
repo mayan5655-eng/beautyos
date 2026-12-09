@@ -101,7 +101,7 @@
     "cards": [
       [
         "Before the course",
-        "SPF50 every morning and topped up at midday. In the evening a gentle cosmetic brightener or a home acid, as [[preparation (priming)]]. No squeezing spots."
+        "SPF 50 every morning and topped up at midday. In the evening a gentle cosmetic brightener or a home acid, as [[preparation (priming)]]. No squeezing spots."
       ],
       [
         "Starting photo",
@@ -114,7 +114,7 @@
     "A ready-to-use professional product: lactic, mandelic or a phytic blend, up to 30% (according to the manufacturer's instructions)",
     "Gentle cleanser, a degreasing product, petroleum jelly, eye pads",
     "Brush, timer, cold compresses",
-    "A gentle brightening serum, a non-comedogenic calming cream, SPF50"
+    "A gentle brightening serum, a non-comedogenic calming cream, SPF 50"
   ],
   "forms": [
     "general",
@@ -158,8 +158,8 @@
     },
     {
       "title": "Removal and protection",
-      "text": "Remove according to the manufacturer ([[neutralising]] or rinsing), then a gentle brightening serum, calming cream and SPF50. No extractions.",
-      "check": "A gentle brightening serum, calming cream and SPF50, and no extractions."
+      "text": "Remove according to the manufacturer ([[neutralising]] or rinsing), then a gentle brightening serum, calming cream and SPF 50. No extractions.",
+      "check": "A gentle brightening serum, calming cream and SPF 50, and no extractions."
     }
   ],
   "after": {
@@ -188,7 +188,7 @@
   "tip": "UK prerequisites: England plans to bring this peel into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. In Scotland, superficial peels, microneedling under 1.5 mm, radiofrequency and light treatments need a licence from 6 September 2027, and clients must be 18 or over. Wales and Northern Ireland have their own rules. Check the current position where you work before you offer it. Explain to the client that a mark after a spot fades on its own too, only slowly. The course can shorten that time, and SPF helps stop it darkening again. The right expectation keeps her on the course.",
   "glossary": [
     [
-      "PIH",
+      "PIH (post-inflammatory hyperpigmentation)",
       "A dark mark left after inflammation or irritation of the skin, for example after a spot or a peel that was too strong. Most common on darker skin."
     ],
     [
@@ -204,7 +204,7 @@
       "An acid with a large molecule, from seeds and grains. It is an antioxidant and brightens, and it appears in gentle blends that neutralise themselves."
     ],
     [
-      "PIE",
+      "PIE (post-inflammatory erythema)",
       "A red or purple mark left after a spot. These are small blood vessels, not pigment, so they are treated differently from a brown mark."
     ],
     [
@@ -220,7 +220,7 @@
       "Stopping the acid working with an alkaline solution or with water, according to the manufacturer's instructions."
     ],
     [
-      "SPF50",
+      "SPF 50",
       "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
     ],
     [
@@ -319,7 +319,7 @@
     ],
     [
       "After",
-      "\"SPF50 every morning, and every two hours outdoors. Do not squeeze spots, even new ones.\""
+      "\"SPF 50 every morning, and every two hours outdoors. Do not squeeze spots, even new ones.\""
     ]
   ]
 }

@@ -25,7 +25,7 @@
   ],
   "contra": {
     "items": [
-      "A suspected blood clot ([[DVT (deep vein thrombosis)]]): a swollen, hot, painful calf. Do not touch, and send her for an urgent GP appointment or to NHS 111 the same day",
+      "A suspected blood clot ([[DVT (deep vein thrombosis)]]): a swollen, hot, painful calf. Do not touch, and send her for an urgent GP appointment or to NHS 111 (NHS 24 in Scotland) the same day",
       "A temperature, an acute illness or a skin infection on the area",
       "Heart failure or kidney failure",
       "Active cancer, or chemotherapy or radiotherapy now",
@@ -150,7 +150,7 @@
       "text": "From the feet upwards, long strokes. Calves with pressure as the table says. Then the arms.",
       "why": "<b>Why upwards:</b> in the direction in which blood and lymph return.",
       "check": "The client is relaxed.",
-      "stop": "A swollen, hot or painful calf: do not continue on that leg, and send her for an urgent GP appointment or to NHS 111 the same day."
+      "stop": "A swollen, hot or painful calf: do not continue on that leg, and send her for an urgent GP appointment or to NHS 111 (NHS 24 in Scotland) the same day."
     },
     {
       "title": "Abdomen, upper chest and finishing",
@@ -195,7 +195,7 @@
     ],
     [
       "DVT (deep vein thrombosis)",
-      "A blood clot in a deep vein, usually in the leg. Signs: a swollen, painful, warm calf, usually in one leg. Massage can move it, so do not treat, and send her for an urgent GP appointment or to NHS 111 the same day. Breathlessness or chest pain: call 999."
+      "A blood clot in a deep vein, usually in the leg. Signs: a swollen, painful, warm calf, usually in one leg. Massage can move it, so do not treat, and send her for an urgent GP appointment or to NHS 111 (NHS 24 in Scotland) the same day. Breathlessness or chest pain: call 999."
     ],
     [
       "side-lying position",

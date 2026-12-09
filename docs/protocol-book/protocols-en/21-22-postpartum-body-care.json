@@ -27,7 +27,7 @@
   "contra": {
     "items": [
       "Bleeding that is getting heavier, a temperature, or a discharge that smells: do not treat. She contacts her midwife, health visitor or GP the same day. Heavy bleeding: call 999",
-      "A calf that is swollen, hot or painful: suspected [[DVT (deep vein thrombosis)]]. Do not touch it, and send her for an urgent GP appointment or to NHS 111 the same day. Breathlessness: call 999",
+      "A calf that is swollen, hot or painful: suspected [[DVT (deep vein thrombosis)]]. Do not touch it, and send her for an urgent GP appointment or to NHS 111 (NHS 24 in Scotland) the same day. Breathlessness: call 999",
       "A caesarean scar that is open, red, weeping or painful: do not touch the abdomen, and refer her to her midwife or GP",
       "A severe headache or blurred vision in the days after the birth: do not treat. She contacts her midwife or GP straight away, or calls 999 if it is severe",
       "A breast that is red, hot and painful, with a temperature: refer her to her midwife or GP the same day"
@@ -126,7 +126,7 @@
       "text": "Compare the two calves. After a caesarean, look at the scar without touching it: closed, dry, with no redness.",
       "why": "<b>Why look:</b> a scar that looks closed on the outside can be red or tender. That is a sign to wait.",
       "check": "The calves look alike, and the scar is quiet, or the abdomen is not being treated.",
-      "stop": "A swollen, painful calf: do not touch it, and send her for an urgent GP appointment or to NHS 111 the same day; breathlessness means 999. A red or weeping scar: do not touch the abdomen, and refer her to her midwife or GP."
+      "stop": "A swollen, painful calf: do not touch it, and send her for an urgent GP appointment or to NHS 111 (NHS 24 in Scotland) the same day; breathlessness means 999. A red or weeping scar: do not touch the abdomen, and refer her to her midwife or GP."
     },
     {
       "title": "Position",
@@ -165,7 +165,7 @@
     ],
     "why": "<b>Why:</b> the client is busy with the baby and forgets herself. A short reminder of the warning signs can matter."
   },
-  "doctor": "Call 999 at once for: breathlessness, chest pain or heavy bleeding. A calf that is swollen, hot and painful: an urgent GP appointment or NHS 111 the same day. She contacts her midwife, health visitor or GP the same day for: a temperature, bleeding that is getting heavier, a discharge that smells, a scar that is red or weeping, a red, painful breast with a temperature, a severe headache or blurred vision. A bulge in the middle of the abdomen: to a physiotherapist. A client who tells you about deep sadness, anxiety or thoughts of harming herself: suggest gently that she contacts her GP or health visitor today, or NHS 111 (NHS 24 in Scotland) if it is urgent. If she says she might act on those thoughts or cannot keep herself safe: call 999 or stay with her while she does. Samaritans are free on 116 123, day and night.",
+  "doctor": "Call 999 at once for: breathlessness, chest pain or heavy bleeding. A calf that is swollen, hot and painful: an urgent GP appointment or NHS 111 (NHS 24 in Scotland) the same day. She contacts her midwife, health visitor or GP the same day for: a temperature, bleeding that is getting heavier, a discharge that smells, a scar that is red or weeping, a red, painful breast with a temperature, a severe headache or blurred vision. A bulge in the middle of the abdomen: to a physiotherapist. A client who tells you about deep sadness, anxiety or thoughts of harming herself: suggest gently that she contacts her GP or health visitor today, or NHS 111 (NHS 24 in Scotland) if it is urgent. If she says she might act on those thoughts or cannot keep herself safe: call 999 or stay with her while she does. Samaritans are free on 116 123, day and night.",
   "series": {
     "cards": [
       [
@@ -187,7 +187,7 @@
     ],
     [
       "DVT (deep vein thrombosis)",
-      "A blood clot in a deep vein, usually in the leg. Signs: a swollen, painful, warm calf, usually in one leg. Massage can move it, so do not treat, and send her for an urgent GP appointment or to NHS 111 the same day. Breathlessness or chest pain: call 999."
+      "A blood clot in a deep vein, usually in the leg. Signs: a swollen, painful, warm calf, usually in one leg. Massage can move it, so do not treat, and send her for an urgent GP appointment or to NHS 111 (NHS 24 in Scotland) the same day. Breathlessness or chest pain: call 999."
     ],
     [
       "diastasis recti",

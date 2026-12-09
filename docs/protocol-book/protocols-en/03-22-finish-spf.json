@@ -52,8 +52,8 @@
       [
         "Sunscreen",
         "Mineral, and tinted if there is pigmentation",
-        "SPF30 or higher, broad spectrum",
-        "SPF30 or higher, oil-free"
+        "SPF 30 or higher, broad spectrum",
+        "SPF 30 or higher, oil-free"
       ],
       [
         "Moisturiser",
@@ -94,7 +94,7 @@
     "Serum chosen from the skin analysis",
     "Eye cream",
     "Moisturiser for the skin type",
-    "Broad-spectrum sunscreen SPF30 or higher (mineral for sensitive skin, tinted for pigmentation)",
+    "Broad-spectrum sunscreen SPF 30 or higher (mineral for sensitive skin, tinted for pigmentation)",
     "Moisturising lip balm, with sun protection"
   ],
   "forms": [

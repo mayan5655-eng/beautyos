@@ -34,7 +34,7 @@
       "An open wound, infection, rash or active herpes in the area: the current irritates and spreads it",
       "[[rosacea]] or prominent dilated capillaries: the heat and the spark increase redness",
       "[[isotretinoin]] (acne tablets) in the last six months: the skin is too thin and dry",
-      "A deep, painful lump ([[cysts]]) or severe, widespread [[inflammatory acne]]: do not treat, and refer to a dermatologist",
+      "A deep, painful lump ([[cysts]]) or severe, widespread [[inflamed acne]]: do not treat, and refer to a dermatologist",
       "A mole, a wart or a spot you cannot identify: do not touch it with the device"
     ],
     "why": "<b>Why:</b> electric current passes through the body, not only through the skin. It disrupts implanted devices, concentrates in metal, and can trigger a seizure in someone prone to them. In pregnancy you do no device treatment at all: there is no proof of harm, but there is no proof of safety either. High frequency also involves a spark and heat, so you do not work near products containing alcohol, which can catch fire. You do not use high frequency on a mole or a wart, because that is lesion removal, not a cosmetic treatment.",
@@ -214,7 +214,7 @@
       "A long-term skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. It reacts strongly to heat, friction and irritation."
     ],
     [
-      "isotretinoin",
+      "isotretinoin (e.g. Roaccutane)",
       "A prescription medicine for severe acne (e.g. Roaccutane). It thins the skin and slows healing for up to six months after stopping."
     ],
     [
@@ -222,7 +222,7 @@
       "Deep, painful lumps under the skin in severe acne. Do not squeeze them. They are for a dermatologist to treat."
     ],
     [
-      "inflammatory acne",
+      "inflamed acne",
       "Red, swollen or pus-filled spots, as opposed to blackheads and whiteheads only."
     ],
     [

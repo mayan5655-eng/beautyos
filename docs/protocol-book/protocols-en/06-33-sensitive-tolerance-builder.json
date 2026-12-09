@@ -106,7 +106,7 @@
     "cards": [
       [
         "Before stage 1",
-        "Two weeks of a calming routine: a gentle cleanser, a cream with [[skin lipids]], SPF50. No perfume and no acids."
+        "Two weeks of a calming routine: a gentle cleanser, a cream with [[skin lipids]], SPF 50. No perfume and no acids."
       ],
       [
         "Before every stage",
@@ -119,7 +119,7 @@
     "Three ready-to-use professional products: PHA, lactic and mandelic, the acids up to 30% (according to the manufacturer's instructions)",
     "Gentle cleanser, a gentle degreasing product, eye pads, petroleum jelly",
     "Soft brush, timer, cool compresses",
-    "Calming mask, a lipid-rich cream, SPF50",
+    "Calming mask, a lipid-rich cream, SPF 50",
     "A stage chart in the client's file"
   ],
   "forms": [
@@ -164,8 +164,8 @@
     },
     {
       "title": "Removal and a calming finish",
-      "text": "Remove according to the manufacturer with cool water, then a calming mask, a rich cream and SPF50.",
-      "check": "A calming mask, a rich cream and SPF50."
+      "text": "Remove according to the manufacturer with cool water, then a calming mask, a rich cream and SPF 50.",
+      "check": "A calming mask, a rich cream and SPF 50."
     }
   ],
   "after": {
@@ -173,7 +173,7 @@
       "A lipid-rich cream morning and evening",
       "48 hours: no sauna, hot water or strenuous exercise",
       "No acids or retinol for 5–7 days",
-      "SPF50 every morning. On day 2 the client sends you a message: how her skin feels"
+      "SPF 50 every morning. On day 2 the client sends you a message: how her skin feels"
     ],
     "why": "<b>What to expect:</b> at stage 1, almost nothing. At stages 2 and 3, slight pink for a few hours, and sometimes gentle peeling. Every stage that goes calmly is progress."
   },
@@ -222,7 +222,7 @@
       "Applying a little of the product to a small spot, usually near the jawline or behind the ear, and checking after 24–48 hours that there is no redness, itching or swelling."
     ],
     [
-      "SPF50",
+      "SPF 50",
       "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
     ],
     [
@@ -317,7 +317,7 @@
     ],
     [
       "After",
-      "\"A rich cream morning and evening, and SPF50. Send me a message on day 2 and tell me how your skin is.\""
+      "\"A rich cream morning and evening, and SPF 50. Send me a message on day 2 and tell me how your skin is.\""
     ]
   ]
 }

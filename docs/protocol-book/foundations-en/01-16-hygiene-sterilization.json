@@ -6,7 +6,7 @@
   "lang": "en-GB",
   "title": "Hygiene, disinfection and sterilisation",
   "subtitle": "Every tool is treated according to what it touches: intact skin, broken skin, or skin it has penetrated. The deeper the contact, the stronger the treatment of the tool. This is the rule that health-authority hygiene specifications for beauty salons are built on.",
-  "intro": "The hygiene rules in this chapter follow a health-authority specification for beauty salons. In the UK, the hygiene, registration and licensing requirements for your premises are set locally and differ from area to area, so check with your local authority what applies to you. Three words come up again and again. [[Cleaning]]: removing dirt and residue with water, detergent and scrubbing. [[Disinfection]]: destroying most bacteria and viruses. [[Sterilisation]]: destroying all micro-organisms, including spores (a resistant form of bacteria that survives disinfection). The order is always the same: cleaning first, and only then disinfection or sterilisation. The practical details are in chapter 25.",
+  "intro": "The hygiene rules in this chapter follow a health-authority specification for beauty salons. In the UK, the hygiene, registration and licensing requirements for your premises are set locally and differ from area to area, so check with your local authority what applies to you. Three words come up again and again: [[cleaning]], removing dirt and residue with water, detergent and scrubbing; [[disinfection]], destroying most bacteria and viruses; and [[sterilisation]], destroying all micro-organisms, including spores (a resistant form of bacteria that survives disinfection). The order is always the same: cleaning first, and only then disinfection or sterilisation. The practical details are in chapter 25.",
   "sections": [
     {
       "title": "The level of treatment for a tool by type of contact",
@@ -34,7 +34,7 @@
     {
       "title": "Sterilisation",
       "items": [
-        "Tools are packed in a sealed pouch with the date and a [[chemical indicator]]. If the indicator has not changed colour, the pouch is not sterile.",
+        "Tools are packed in a sealed pouch with the date and a [[sterilisation indicator]]. If the indicator has not changed colour, the pouch is not sterile.",
         "A pouch more than a month past its sterilisation date counts as non-sterile.",
         "Open the sterile pouch in front of the client and show her the date.",
         "The steriliser is calibrated following the manufacturer, and every cycle is recorded in a log. See protocol 25.3.",
@@ -78,11 +78,11 @@
   ],
   "glossary": [
     [
-      "Cleaning",
+      "cleaning",
       "Removing dirt, grease and residue with water, detergent and scrubbing. Always before disinfection or sterilisation."
     ],
     [
-      "Disinfection",
+      "disinfection",
       "Destroying most bacteria and viruses, but not all spores. Suitable for tools that do not penetrate the skin."
     ],
     [
@@ -90,11 +90,11 @@
       "Strong disinfection with heat or a chemical, for tools that touch broken skin without penetrating it."
     ],
     [
-      "Sterilisation",
+      "sterilisation",
       "Destroying all micro-organisms, including spores. Required for every tool that has penetrated the skin."
     ],
     [
-      "chemical indicator",
+      "sterilisation indicator",
       "A mark on the sterilisation pouch that changes colour when the cycle has worked."
     ],
     [

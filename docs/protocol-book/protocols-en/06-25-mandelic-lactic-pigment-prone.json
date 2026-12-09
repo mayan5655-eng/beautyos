@@ -106,7 +106,7 @@
     "cards": [
       [
         "Before the course",
-        "SPF50 every morning and topped up at midday. In the evening a gentle home product with lactic or mandelic acid, as [[preparation (priming)]]."
+        "SPF 50 every morning and topped up at midday. In the evening a gentle home product with lactic or mandelic acid, as [[preparation (priming)]]."
       ],
       [
         "A week before each treatment",
@@ -119,7 +119,7 @@
     "A professional combined mandelic and lactic acid product, up to 30% (according to the manufacturer's instructions)",
     "Gentle cleanser, a degreasing product, petroleum jelly, eye pads",
     "Brush, timer, hand fan, cold compresses",
-    "Calming cream, a gentle brightening serum, SPF50"
+    "Calming cream, a gentle brightening serum, SPF 50"
   ],
   "forms": [
     "general",
@@ -162,8 +162,8 @@
     },
     {
       "title": "Removal, calming and protection",
-      "text": "Remove according to the manufacturer ([[neutralising]] or rinsing) with cool water, then a cold compress, a gentle brightening serum, calming cream and SPF50.",
-      "check": "A cold compress, a gentle brightening serum, calming cream and SPF50."
+      "text": "Remove according to the manufacturer ([[neutralising]] or rinsing) with cool water, then a cold compress, a gentle brightening serum, calming cream and SPF 50.",
+      "check": "A cold compress, a gentle brightening serum, calming cream and SPF 50."
     }
   ],
   "after": {
@@ -204,7 +204,7 @@
       "The pigment that gives skin its colour. Irritated skin produces more melanin, and that is how marks form."
     ],
     [
-      "PIH",
+      "PIH (post-inflammatory hyperpigmentation)",
       "A dark mark left after inflammation or irritation of the skin, for example after a spot or a peel that was too strong. Most common on darker skin."
     ],
     [
@@ -224,7 +224,7 @@
       "Stopping the acid working with an alkaline solution or with water, according to the manufacturer's instructions."
     ],
     [
-      "SPF50",
+      "SPF 50",
       "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
     ],
     [
@@ -327,7 +327,7 @@
     ],
     [
       "After",
-      "\"If a mark darkens over the next week, message me straight away. SPF50 every morning and a wide-brimmed hat.\""
+      "\"If a mark darkens over the next week, message me straight away. SPF 50 every morning and a wide-brimmed hat.\""
     ]
   ]
 }

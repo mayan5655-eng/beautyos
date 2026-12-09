@@ -6,7 +6,7 @@
   "lang": "en-GB",
   "title": "Client consultation and skin assessment",
   "subtitle": "Before you choose a treatment, gather information in four ways: ask, look, touch and photograph. Every protocol in the book assumes you have done this.",
-  "intro": "The assessment starts with the questionnaire (the [[medical history]]) and ends with a decision: which column of the adjustment table the client belongs to, and what you treat today. At the first visit this takes time. At later visits you ask only what has changed. The assessment is recorded in the {{form:skin-assessment}}, and the questionnaire in the {{form:general}}.",
+  "intro": "The assessment starts with the questionnaire (the [[case history]]) and ends with a decision: which column of the adjustment table the client belongs to, and what you treat today. At the first visit this takes time. At later visits you ask only what has changed. The assessment is recorded in the {{form:skin-assessment}}, and the questionnaire in the {{form:general}}.",
   "sections": [
     {
       "title": "1. Ask",
@@ -36,7 +36,7 @@
       "title": "3. Touch",
       "items": [
         "With gloves or clean hands: skin thickness, smoothness, dryness, rough areas.",
-        "[[Turgor]]: pinch gently and check how quickly the skin springs back. Dehydrated or mature skin returns slowly.",
+        "To check [[turgor]], pinch gently and see how quickly the skin springs back. Dehydrated or mature skin returns slowly.",
         "Draw a fingernail tip or a stick gently along the arm: a red, raised line that appears quickly is a sign of high sensitivity.",
         "Ask whether there is any area with altered sensation or numbness. See 1.8."
       ],
@@ -66,7 +66,7 @@
   ],
   "glossary": [
     [
-      "medical history",
+      "case history",
       "Structured questions about health, medication, previous treatments and lifestyle. Without it you cannot know whether there is a contraindication."
     ],
     [
@@ -74,7 +74,7 @@
       "A lamp with a magnifying glass for looking at the skin close up."
     ],
     [
-      "Turgor",
+      "turgor",
       "The tension and fullness of the skin, checked by touch. Low turgor suggests dehydrated or ageing skin."
     ],
     [

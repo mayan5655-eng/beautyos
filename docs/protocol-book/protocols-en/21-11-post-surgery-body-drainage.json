@@ -29,7 +29,7 @@
       "An open incision, stitches, a drain, discharge or a scab: do not touch the area",
       "Heat, spreading redness, pain that is getting worse or a smell: a possible infection. Send her back to the surgeon",
       "A soft swelling that moves under the finger ([[seroma]]), or swelling that is getting worse or is on one side only: send her back to the surgeon",
-      "A swollen, hot, painful calf: a possible blood clot ([[DVT (deep vein thrombosis)]]). An urgent GP appointment or NHS 111 the same day. Shortness of breath or chest pain: call 999",
+      "A swollen, hot, painful calf: a possible blood clot ([[DVT (deep vein thrombosis)]]). An urgent GP appointment or NHS 111 (NHS 24 in Scotland) the same day. Shortness of breath or chest pain: call 999",
       "Heart or kidney failure, active cancer",
       "Pregnancy: do not treat, and refer her to a therapist who works with the surgeon"
     ],
@@ -126,7 +126,7 @@
       "text": "Without touching: incisions closed, colour, similar swelling on both sides, soft swellings. Ask about pain and breathing. Compare the two calves.",
       "why": "<b>Why every time:</b> infection, a seroma and a clot show up as swelling on one side, heat and pain that is getting worse. They can develop between one treatment and the next.",
       "check": "The incisions are closed, there is no heat, no soft swelling, and the calves look alike.",
-      "stop": "An open incision, heat, a soft swelling or swelling on one side: do not treat, and send her back to the surgeon. A swollen, hot, painful calf: an urgent GP appointment or NHS 111 the same day. Shortness of breath or chest pain: call 999."
+      "stop": "An open incision, heat, a soft swelling or swelling on one side: do not treat, and send her back to the surgeon. A swollen, hot, painful calf: an urgent GP appointment or NHS 111 (NHS 24 in Scotland) the same day. Shortness of breath or chest pain: call 999."
     },
     {
       "title": "Opening the nodes",
@@ -159,7 +159,7 @@
     "items": [
       "Compression garment, walking and drinking as the surgeon instructed",
       "Warning signs that mean contacting the surgeon: heat, redness, discharge, pain that is getting worse",
-      "A swollen, painful calf: an urgent GP appointment or NHS 111 the same day. Shortness of breath or chest pain: call 999",
+      "A swollen, painful calf: an urgent GP appointment or NHS 111 (NHS 24 in Scotland) the same day. Shortness of breath or chest pain: call 999",
       "No sauna, hot tub or sun on the scars until the surgeon tells the client it is fine"
     ],
     "why": "<b>Why:</b> in the weeks after surgery, being late to spot an infection or a clot is the big risk. The client needs to know the signs."
@@ -198,7 +198,7 @@
     ],
     [
       "DVT (deep vein thrombosis)",
-      "A blood clot in a deep vein, usually in the leg. Signs: a swollen, painful, warm calf, usually in one leg. Massage can move it, so do not treat, and send her for an urgent GP appointment or to NHS 111 the same day. Breathlessness or chest pain: call 999."
+      "A blood clot in a deep vein, usually in the leg. Signs: a swollen, painful, warm calf, usually in one leg. Massage can move it, so do not treat, and send her for an urgent GP appointment or to NHS 111 (NHS 24 in Scotland) the same day. Breathlessness or chest pain: call 999."
     ]
   ],
   "purpose": "To ease swelling after cosmetic surgery on the body, within the surgeon's clearance and under strict conditions, or to refer.",
@@ -263,7 +263,7 @@
     ],
     [
       "After",
-      "\"If there is heat, redness or pain that is getting worse, phone your surgeon. A hot, swollen, painful leg: an urgent GP appointment or NHS 111 today. Shortness of breath or chest pain: call 999.\""
+      "\"If there is heat, redness or pain that is getting worse, phone your surgeon. A hot, swollen, painful leg: an urgent GP appointment or NHS 111 (NHS 24 in Scotland) today. Shortness of breath or chest pain: call 999.\""
     ]
   ]
 }

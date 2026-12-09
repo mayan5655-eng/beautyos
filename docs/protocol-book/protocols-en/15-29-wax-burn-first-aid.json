@@ -33,7 +33,7 @@
     "why": "<b>Why:</b> ice damages skin that is already injured, and creams and home remedies hold in the heat and bring in bacteria. An unbroken blister is a natural cover that protects against infection.",
     "adapt": [
       "A small red burn with no blister: first aid here, and follow-up",
-      "A blister that is more than a small spot, or a burn in an intimate area or on the palm: first aid, then NHS 111 or her GP. A large, deep or facial burn, or a blistered area larger than her hand or on the hands, feet, arms, legs or genitals: first aid and A&E, or call 999",
+      "A blister that is more than a small spot, or a burn in an intimate area or on the palm: first aid, then NHS 111 (NHS 24 in Scotland) or her GP. A large, deep or facial burn, or a blistered area larger than her hand or on the hands, feet, arms, legs or genitals: first aid and A&E, or call 999",
       "Darker skin: after healing, strict sun protection, because the spot can leave a mark ([[PIH]])"
     ]
   },
@@ -59,9 +59,9 @@
       ],
       [
         "Referral",
-        "Any blister, or any burn in an intimate area, on the palm or over a joint: NHS 111 or her GP. Large, deep or facial burns, or blisters over an area larger than her hand or on the hands, feet, arms, legs or genitals: A&E or 999",
-        "A blister that is more than a small spot, or any burn in an intimate area, on the palm or over a joint: NHS 111 or her GP. Large, deep or facial burns, or blisters over an area larger than her hand or on the hands, feet, arms, legs or genitals: A&E or 999",
-        "A blister that is more than a small spot, or any burn in an intimate area, on the palm or over a joint: NHS 111 or her GP. Large, deep or facial burns, or blisters over an area larger than her hand or on the hands, feet, arms, legs or genitals: A&E or 999"
+        "Any blister, or any burn in an intimate area, on the palm or over a joint: NHS 111 (NHS 24 in Scotland) or her GP. Large, deep or facial burns, or blisters over an area larger than her hand or on the hands, feet, arms, legs or genitals: A&E or 999",
+        "A blister that is more than a small spot, or any burn in an intimate area, on the palm or over a joint: NHS 111 (NHS 24 in Scotland) or her GP. Large, deep or facial burns, or blisters over an area larger than her hand or on the hands, feet, arms, legs or genitals: A&E or 999",
+        "A blister that is more than a small spot, or any burn in an intimate area, on the palm or over a joint: NHS 111 (NHS 24 in Scotland) or her GP. Large, deep or facial burns, or blisters over an area larger than her hand or on the hands, feet, arms, legs or genitals: A&E or 999"
       ],
       [
         "Sun after healing",
@@ -132,7 +132,7 @@
     },
     {
       "title": "Decide on referral",
-      "text": "A large, deep or facial burn, or a blistered area larger than her hand or on the hands, feet, arms, legs or genitals: A&E, or call 999. A blister that is more than a small spot, a burn in an intimate area or on the palm, or pain that does not ease: NHS 111 or her GP the same day. A small burn with no blister: explanation and follow-up.",
+      "text": "A large, deep or facial burn, or a blistered area larger than her hand or on the hands, feet, arms, legs or genitals: A&E, or call 999. A blister that is more than a small spot, a burn in an intimate area or on the palm, or pain that does not ease: NHS 111 (NHS 24 in Scotland) or her GP the same day. A small burn with no blister: explanation and follow-up.",
       "why": "<b>Why these areas:</b> there a scar or an infection matters more, and the skin heals in harder conditions.",
       "check": "The decision is clear, and the client knows where to go."
     },
@@ -149,11 +149,11 @@
       "Do not burst a blister or peel the skin",
       "No sun, heat or friction until fully healed",
       "After healing, sunscreen on the spot every day",
-      "Call NHS 111 or see her GP if there are signs of infection"
+      "Call NHS 111 (NHS 24 in Scotland) or see her GP if there are signs of infection"
     ],
     "why": "<b>Why protect it afterwards:</b> skin that has been burnt or lifted is sensitive to the sun, and on darker skin especially, the spot can leave a mark that lasts for months."
   },
-  "doctor": "A&E, or call 999: a large or deep burn, a burn on the face, or a blistered area larger than the client's hand. NHS 111 (NHS 24 in Scotland) or her GP the same day: a blister that is more than a small spot, a burn in an intimate area, on the palm or over a joint, pain that does not ease after cooling, or wax stuck to a burn that will not come off. In the days afterwards, NHS 111 or her GP: spreading redness, pus, heat or a wound that is not healing.",
+  "doctor": "A&E, or call 999: a large or deep burn, a burn on the face, or a blistered area larger than the client's hand. NHS 111 (NHS 24 in Scotland) or her GP the same day: a blister that is more than a small spot, a burn in an intimate area, on the palm or over a joint, pain that does not ease after cooling, or wax stuck to a burn that will not come off. In the days afterwards, NHS 111 (NHS 24 in Scotland) or her GP: spreading redness, pus, heat or a wound that is not healing.",
   "series": {
     "cards": [
       [
@@ -174,7 +174,7 @@
       "When the wax takes off a layer of the skin itself, not only hair. The skin is left pink, shiny and sensitive, and sometimes moist. On darker skin it can leave a mark."
     ],
     [
-      "PIH",
+      "PIH (post-inflammatory hyperpigmentation)",
       "A dark mark left after irritation, inflammation or injury to the skin. Common on darker skin and can last for months."
     ],
     [
@@ -253,7 +253,7 @@
     ],
     [
       "After",
-      "\"I will phone you tomorrow to ask how it looks. If there is pus, heat or the pain gets worse, call NHS 111 or your GP straight away.\""
+      "\"I will phone you tomorrow to ask how it looks. If there is pus, heat or the pain gets worse, call NHS 111 (NHS 24 in Scotland) or your GP straight away.\""
     ]
   ]
 }

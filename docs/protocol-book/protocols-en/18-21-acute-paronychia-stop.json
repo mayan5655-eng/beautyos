@@ -137,7 +137,7 @@
     },
     {
       "title": "Where to send her",
-      "text": "A referral sheet: what you saw and when. Her GP the same day, and if she cannot get an appointment, NHS 111 (NHS 24 in Scotland). Spreading redness, red streaks, a fever or pain in the hand: the same day without fail, through her GP or NHS 111. If she feels very unwell: A&E or call 999.",
+      "text": "A referral sheet: what you saw and when. Her GP the same day, and if she cannot get an appointment, NHS 111 (NHS 24 in Scotland). Spreading redness, red streaks, a fever or pain in the hand: the same day without fail, through her GP or NHS 111 (NHS 24 in Scotland). If she feels very unwell: A&E or call 999.",
       "why": "<b>Why the same day:</b> an acute infection can spread to the hand and the tendons. Early treatment is shorter and simpler.",
       "check": "The client knows where she is going now."
     },
@@ -193,7 +193,7 @@
       "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury more easily leaves a dark mark."
     ],
     [
-      "PIH",
+      "PIH (post-inflammatory hyperpigmentation)",
       "A dark mark left after an injury to the skin or irritation. Common on darker skin and can last for months."
     ],
     [
@@ -268,7 +268,7 @@
     ],
     [
       "After",
-      "\"Here is a sheet for the doctor. If red streaks appear or you get a fever, call NHS 111 straight away, and if you feel very unwell, 999. Let me know how you get on, and we will book in once it has gone.\""
+      "\"Here is a sheet for the doctor. If red streaks appear or you get a fever, call NHS 111 (NHS 24 in Scotland) straight away, and if you feel very unwell, 999. Let me know how you get on, and we will book in once it has gone.\""
     ]
   ]
 }

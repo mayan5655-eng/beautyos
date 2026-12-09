@@ -26,7 +26,7 @@
     "items": [
       "A pacemaker, defibrillator or any device implanted in or worn on the body (insulin pump, nerve stimulator): the boot can press on it",
       "Heart disease, an irregular heartbeat, blood pressure that is not under control, or kidney or respiratory failure: the pressure moves fluid towards the heart",
-      "[[DVT (deep vein thrombosis)]] now or in the past, or a suspected clot (one swollen, hot, painful calf): do not treat, and send her for an urgent GP appointment or to NHS 111 the same day",
+      "[[DVT (deep vein thrombosis)]] now or in the past, or a suspected clot (one swollen, hot, painful calf): do not treat, and send her for an urgent GP appointment or to NHS 111 (NHS 24 in Scotland) the same day",
       "[[phlebitis]], large varicose veins, arterial disease in the legs, or recent vein treatment",
       "Reduced sensation in the legs: she will not feel if the pressure is too strong",
       "A temperature, an infection, or a wound, rash or lymph inflammation (a red streak moving up) on the leg",
@@ -132,7 +132,7 @@
       "text": "Standing: a difference in size between the legs, redness, heat, wounds, [[varicose veins]]. On the feet: wounds, cracks and sensation.",
       "why": "<b>Why:</b> the wrap and the boot cover everything. What you do not see now, you will not see until the end.",
       "check": "Both legs are similar, with no heat, redness or wounds.",
-      "stop": "One leg is swollen, hot or painful: do not treat, and send her for an urgent GP appointment or to NHS 111 today."
+      "stop": "One leg is swollen, hot or painful: do not treat, and send her for an urgent GP appointment or to NHS 111 (NHS 24 in Scotland) today."
     },
     {
       "title": "Checking the device",
@@ -182,11 +182,11 @@
       "The inches lost after the wrap come back within hours, and that is expected",
       "A short walk, not a long sit straight away",
       "A rash or itching in the days after: take a photo and let me know",
-      "One swollen, painful leg: an urgent GP appointment or NHS 111 the same day. Shortness of breath: call 999 at once"
+      "One swollen, painful leg: an urgent GP appointment or NHS 111 (NHS 24 in Scotland) the same day. Shortness of breath: call 999 at once"
     ],
     "why": "<b>Why mention the inches:</b> a client who measures herself in the evening and sees that everything has come back will think the treatment failed. When she knows beforehand, she enjoys the feeling and is not disappointed."
   },
-  "doctor": "Shortness of breath, chest pain, or difficulty breathing and swollen lips after a seaweed wrap: call 999 at once. One swollen, hot, painful leg (a suspected clot): an urgent GP appointment or NHS 111 (NHS 24 in Scotland) the same day. A rash, swelling or itching that spreads after a wrap: refer her to her GP the same day, or to NHS 111 if she cannot be seen.",
+  "doctor": "Shortness of breath, chest pain, or difficulty breathing and swollen lips after a seaweed wrap: call 999 at once. One swollen, hot, painful leg (a suspected clot): an urgent GP appointment or NHS 111 (NHS 24 in Scotland) the same day. A rash, swelling or itching that spreads after a wrap: refer her to her GP the same day, or to NHS 111 (NHS 24 in Scotland) if she cannot be seen.",
   "series": {
     "cards": [
       [
@@ -212,7 +212,7 @@
     ],
     [
       "DVT (deep vein thrombosis)",
-      "A blood clot in a deep vein, usually in the leg. Signs: a swollen, painful, warm calf, usually in one leg. Pressure and movement can shift the clot, so do not treat, and send her for an urgent GP appointment or to NHS 111 the same day. Breathlessness or chest pain: call 999."
+      "A blood clot in a deep vein, usually in the leg. Signs: a swollen, painful, warm calf, usually in one leg. Pressure and movement can shift the clot, so do not treat, and send her for an urgent GP appointment or to NHS 111 (NHS 24 in Scotland) the same day. Breathlessness or chest pain: call 999."
     ],
     [
       "varicose veins",

@@ -149,14 +149,14 @@
       ],
       [
         "Before the treatment",
-        "A sterile blade in a sealed pack and a [[sharps container]] by the couch."
+        "A sterile blade in a sealed pack and a [[sharps bin]] by the couch."
       ]
     ],
     "why": "<b>Why SPF beforehand too:</b> without daily protection, pigmentation comes back faster than the serum can fade it."
   },
   "equipment": [
     "A clean, disinfected handle, sterile single-use blades in sealed packs",
-    "A [[sharps container]] by the couch",
+    "A [[sharps bin]] by the couch",
     "Gloves, cleanser, degreasing product, eye pads",
     "Sterile gauze, skin antiseptic",
     "Gentle fragrance-free brightening serum, per the manufacturer",
@@ -212,7 +212,7 @@
     },
     {
       "title": "Cleaning the device and records",
-      "text": "The blade goes straight into the [[sharps container]], without recapping and without cleaning. The handle is cleaned and has [[disinfection]] following the manufacturer. Record in the client file: the areas, the number of strokes per area, any nicks and what you did, the serum you used, and how the skin reacted.",
+      "text": "The blade goes straight into the [[sharps bin]], without recapping and without cleaning. The handle is cleaned and has [[disinfection]] following the manufacturer. Record in the client file: the areas, the number of strokes per area, any nicks and what you did, the serum you used, and how the skin reacted.",
       "why": "<b>Why straight away:</b> a used blade is sharp, contaminated waste. Under the hygiene specification this book follows (1.16), an instrument that has penetrated the skin is never reused.",
       "check": "Single-use items are in the bin, reusable parts have been cleaned, and the file is up to date."
     }
@@ -276,7 +276,7 @@
       "Exfoliation with a sterile single-use blade that scrapes away dead cells and fine facial hair at a low angle."
     ],
     [
-      "PIH",
+      "PIH (post-inflammatory hyperpigmentation)",
       "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
     ],
     [
@@ -296,7 +296,7 @@
       "Applying a little of the product to a small, hidden area (behind the ear or near the jawline) and checking after 24–48 hours that there is no redness, itching or swelling."
     ],
     [
-      "sharps container",
+      "sharps bin",
       "A rigid, closed box for sharp waste such as blades. Never throw a blade into an ordinary bin."
     ],
     [

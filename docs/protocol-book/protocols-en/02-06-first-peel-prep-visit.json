@@ -46,19 +46,55 @@
       "r": "Thick, oily, fair skin that has already had a superficial peel with no reaction, before a very superficial peel."
     },
     "rows": [
-      ["Length of home preparation", "4 weeks", "Two weeks", "One week"],
-      ["Preparation routine", "Gentle cleansing, moisture, SPF 50. A gentle acid at home only if the skin is calm", "Gentle cleansing, moisture, SPF 50, a gentle acid at a low concentration", "Cleansing, moisture and SPF 50"],
-      ["Patch test with the product", "Required, read after 48 hours", "Required, read after 24–48 hours", "Required, at least 24 hours"],
-      ["Stopping retinoids", "Two weeks before", "5–7 days before", "5–7 days before"],
-      ["Waxing and hair removal cream on the face", "Not in the week before", "Not in the week before", "Not in the 72 hours before"],
-      ["The first peel", "A gentle acid, one layer, the shortest time", "One layer, the shortest time", "One layer, the shortest time"]
+      [
+        "Length of home preparation",
+        "4 weeks",
+        "Two weeks",
+        "One week"
+      ],
+      [
+        "Preparation routine",
+        "Gentle cleansing, moisture, SPF 50. A gentle acid at home only if the skin is calm",
+        "Gentle cleansing, moisture, SPF 50, a gentle acid at a low concentration",
+        "Cleansing, moisture and SPF 50"
+      ],
+      [
+        "Patch test with the product",
+        "Required, read after 48 hours",
+        "Required, read after 24–48 hours",
+        "Required, at least 24 hours"
+      ],
+      [
+        "Stopping retinoids",
+        "Two weeks before",
+        "5–7 days before",
+        "5–7 days before"
+      ],
+      [
+        "Waxing and hair removal cream on the face",
+        "Not in the week before",
+        "Not in the week before",
+        "Not in the 72 hours before"
+      ],
+      [
+        "The first peel",
+        "A gentle acid, one layer, the shortest time",
+        "One layer, the shortest time",
+        "One layer, the shortest time"
+      ]
     ],
     "why": "<b>Why:</b> on darker skin the main risk of a peel is a mark ([[PIH]]). Longer preparation with sun protection and stopping retinoids earlier lower it. The first peel starts at the low end in every column."
   },
   "prep": {
     "cards": [
-      ["When booking", "Ask her to bring all the products she applies, and to write down which treatments she has had in the last month and when."],
-      ["Before you start", "The {{form:general}} and the {{form:peel}} filled in. Fill in the {{form:skin-assessment}} together."]
+      [
+        "When booking",
+        "Ask her to bring all the products she applies, and to write down which treatments she has had in the last month and when."
+      ],
+      [
+        "Before you start",
+        "The {{form:general}} and the {{form:peel}} filled in. Fill in the {{form:skin-assessment}} together."
+      ]
     ],
     "why": "<b>Why see the products:</b> retinol, an acid or a \"brightening serum\" she did not think of as active ingredients changes the strength of the peel."
   },
@@ -137,20 +173,47 @@
   "doctor": "Refer to a doctor if there is an allergic reaction to the patch test, recurring cold sores that break out often, acne with deep lumps or scars, a suspicious mark, or a rash around the mouth or eyes that gets worse with creams. A client with recurring cold sores who wants a peel around the mouth: suggest she asks her doctor about preventive treatment.",
   "series": {
     "cards": [
-      ["Frequency", "One preparation visit before the first peel, and again before every switch to a new acid or a return after a long break."],
-      ["Records you must keep", "The peel questionnaire, the waiting times, the patch test result, the routine given, the date to stop retinol, and the signed consent."]
+      [
+        "Frequency",
+        "One preparation visit before the first peel, and again before every switch to a new acid or a return after a long break."
+      ],
+      [
+        "Records you must keep",
+        "The peel questionnaire, the waiting times, the patch test result, the routine given, the date to stop retinol, and the signed consent."
+      ]
     ],
     "why": "<b>Why keep records:</b> if a mark or irritation appears after the peel, the record shows what was checked and what the client was given."
   },
   "tip": "Send the client a message two days before the peel with three questions: Have you waxed? Have you been in the sun? Do you have a cold sore? If the answer to any of them is yes, postpone. Better to postpone over the phone than on the treatment couch.",
   "glossary": [
-    ["patch test", "Applying a little of the product to a hidden area and reading it after a set time, before you apply it to the whole face."],
-    ["priming", "Preparing the skin at home before a peel: gentle cleansing, moisture, sun protection, and sometimes a gentle acid at a low concentration."],
-    ["retinoids", "A family of vitamin A ingredients: retinol in cosmetics, and prescription medicines. They speed up skin renewal, so they are stopped before a peel."],
-    ["Fitzpatrick scale", "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. The higher the number, the higher the risk of a mark."],
-    ["rosacea", "A chronic skin condition with redness on the cheeks and nose and visible small blood vessels. The skin reacts strongly to irritation."],
-    ["PIH (post-inflammatory hyperpigmentation)", "A dark mark left after irritation, a spot or a peel that was too strong. Common on darker skin."],
-    ["PHA", "A very gentle acid with a large molecule. It penetrates the skin slowly, so it suits sensitive skin."]
+    [
+      "patch test",
+      "Applying a little of the product to a hidden area and reading it after a set time, before you apply it to the whole face."
+    ],
+    [
+      "preparation (priming)",
+      "Preparing the skin at home before a peel: gentle cleansing, moisture, sun protection, and sometimes a gentle acid at a low concentration."
+    ],
+    [
+      "retinoids",
+      "A family of vitamin A ingredients: retinol in cosmetics, and prescription medicines. They speed up skin renewal, so they are stopped before a peel."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. The higher the number, the higher the risk of a mark."
+    ],
+    [
+      "rosacea",
+      "A chronic skin condition with redness on the cheeks and nose and visible small blood vessels. The skin reacts strongly to irritation."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a peel that was too strong. Common on darker skin."
+    ],
+    [
+      "PHA (polyhydroxy acids)",
+      "A very gentle acid with a large molecule. It penetrates the skin slowly, so it suits sensitive skin."
+    ]
   ],
   "purpose": "To make sure peeling is allowed, prepare the skin at home, and test the product before the first peel.",
   "sources": [
@@ -160,22 +223,61 @@
   ],
   "reviewed": null,
   "glance": [
-    ["Time", "30 minutes"],
-    ["Depth", "No peel at this visit"],
-    ["Skin types", "All, with adjustments"],
-    ["Pregnancy and breastfeeding", "No. Postpone, and offer a classic facial"],
-    ["Frequency", "Before a first peel and before a new acid"],
-    ["Level", "Advanced"]
+    [
+      "Time",
+      "30 minutes"
+    ],
+    [
+      "Depth",
+      "No peel at this visit"
+    ],
+    [
+      "Skin types",
+      "All, with adjustments"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No. Postpone, and offer a classic facial"
+    ],
+    [
+      "Frequency",
+      "Before a first peel and before a new acid"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
   ],
   "mistakes": [
-    ["Booking a peel in the same week as waxing", "Check the waiting times, and book accordingly."],
-    ["Forgetting to ask about retinol at home", "Ask to see the products, and set a date to stop."],
-    ["A patch test with a different product", "Test exactly the product used for the peel."],
-    ["The same preparation for every client", "Darker skin and skin prone to marks get a longer preparation."]
+    [
+      "Booking a peel in the same week as waxing",
+      "Check the waiting times, and book accordingly."
+    ],
+    [
+      "Forgetting to ask about retinol at home",
+      "Ask to see the products, and set a date to stop."
+    ],
+    [
+      "A patch test with a different product",
+      "Test exactly the product used for the peel."
+    ],
+    [
+      "The same preparation for every client",
+      "Darker skin and skin prone to marks get a longer preparation."
+    ]
   ],
   "say": [
-    ["Before", "\"Before a first peel we prepare the skin. A few weeks of a simple routine and sunscreen, and the peel will go much more smoothly.\""],
-    ["During", "\"I have put a little of the product behind your ear. If you feel itching there or see redness, message me.\""],
-    ["After", "\"From today, sunscreen every morning. Stop the retinol on the date I wrote for you, and no facial waxing in the week before.\""]
+    [
+      "Before",
+      "\"Before a first peel we prepare the skin. A few weeks of a simple routine and sunscreen, and the peel will go much more smoothly.\""
+    ],
+    [
+      "During",
+      "\"I have put a little of the product behind your ear. If you feel itching there or see redness, message me.\""
+    ],
+    [
+      "After",
+      "\"From today, sunscreen every morning. Stop the retinol on the date I wrote for you, and no facial waxing in the week before.\""
+    ]
   ]
 }

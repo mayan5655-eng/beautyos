@@ -27,7 +27,7 @@
     "items": [
       "First trimester: postpone until the second trimester, and in the meantime offer a pregnancy-safe facial (13.13)",
       "A high-risk pregnancy: [[pre-eclampsia]], a problem with the placenta, bleeding, early contractions in the past or now. Do not treat, and offer a pregnancy-safe facial (13.13)",
-      "A calf that is swollen, hot or painful, especially in one leg: suspected [[DVT (deep vein thrombosis)]]. Do not touch it, and send her for an urgent GP appointment or to NHS 111 the same day. Breathlessness: call 999",
+      "A calf that is swollen, hot or painful, especially in one leg: suspected [[DVT (deep vein thrombosis)]]. Do not touch it, and send her for an urgent GP appointment or to NHS 111 (NHS 24 in Scotland) the same day. Breathlessness: call 999",
       "Bleeding, contractions, waters breaking or abdominal pain: do not treat. She contacts her midwife or maternity unit straight away, or calls 999 if it is severe",
       "A severe headache, blurred vision or sudden swelling of the face and hands: do not treat. She contacts her midwife or maternity unit straight away, or calls 999 if it is severe",
       "A temperature or an acute illness"
@@ -131,7 +131,7 @@
       "text": "Compare the two calves: size, warmth, pain. Ask about swelling in the face and hands.",
       "why": "<b>Why:</b> a clot in the leg and pre-eclampsia often show first as swelling. It takes a minute.",
       "check": "The calves look alike, with no warmth or pain.",
-      "stop": "One calf that is swollen, hot or painful: do not treat, and send her for an urgent GP appointment or to NHS 111 the same day. Sudden swelling of the face: she contacts her midwife or maternity unit straight away."
+      "stop": "One calf that is swollen, hot or painful: do not treat, and send her for an urgent GP appointment or to NHS 111 (NHS 24 in Scotland) the same day. Sudden swelling of the face: she contacts her midwife or maternity unit straight away."
     },
     {
       "title": "Position",
@@ -166,11 +166,11 @@
       "Drink water",
       "Get up slowly, by rolling onto her side",
       "No sauna, hot tub or hot bath",
-      "If sudden swelling, a severe headache, bleeding or contractions appear: she contacts her midwife or maternity unit straight away, or calls 999 if it is severe. Calf pain: an urgent GP appointment or NHS 111 the same day"
+      "If sudden swelling, a severe headache, bleeding or contractions appear: she contacts her midwife or maternity unit straight away, or calls 999 if it is severe. Calf pain: an urgent GP appointment or NHS 111 (NHS 24 in Scotland) the same day"
     ],
     "why": "<b>Why:</b> these signs are not linked to the massage, but the client needs to know them, and you can be the one who reminds her."
   },
-  "doctor": "Stop and send her for medical help at once if any of these appear: a severe headache, blurred vision, sudden swelling of the face or hands. Bleeding, contractions, waters breaking or abdominal pain. She contacts her midwife or maternity unit straight away, or calls 999 if it is severe. A calf that is swollen, hot or painful: an urgent GP appointment or NHS 111 the same day. Breathlessness: call 999.",
+  "doctor": "Stop and send her for medical help at once if any of these appear: a severe headache, blurred vision, sudden swelling of the face or hands. Bleeding, contractions, waters breaking or abdominal pain. She contacts her midwife or maternity unit straight away, or calls 999 if it is severe. A calf that is swollen, hot or painful: an urgent GP appointment or NHS 111 (NHS 24 in Scotland) the same day. Breathlessness: call 999.",
   "series": {
     "cards": [
       [
@@ -192,7 +192,7 @@
     ],
     [
       "DVT (deep vein thrombosis)",
-      "A blood clot in a deep vein, usually in the leg. Signs: a swollen, painful, warm calf, usually in one leg. Massage can move it, so do not treat, and send her for an urgent GP appointment or to NHS 111 the same day. Breathlessness or chest pain: call 999."
+      "A blood clot in a deep vein, usually in the leg. Signs: a swollen, painful, warm calf, usually in one leg. Massage can move it, so do not treat, and send her for an urgent GP appointment or to NHS 111 (NHS 24 in Scotland) the same day. Breathlessness or chest pain: call 999."
     ],
     [
       "pre-eclampsia",
@@ -261,7 +261,7 @@
     ],
     [
       "After",
-      "\"Get up slowly, by rolling onto your side. If you get sudden swelling or a severe headache, contact your midwife straight away. Pain in your leg: call NHS 111 the same day.\""
+      "\"Get up slowly, by rolling onto your side. If you get sudden swelling or a severe headache, contact your midwife straight away. Pain in your leg: call NHS 111 (NHS 24 in Scotland) the same day.\""
     ]
   ]
 }

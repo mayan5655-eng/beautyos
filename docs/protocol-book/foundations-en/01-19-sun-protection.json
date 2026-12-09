@@ -6,7 +6,7 @@
   "lang": "en-GB",
   "title": "Sun protection",
   "subtitle": "Sunscreen is the last step of every treatment in the book, in winter too. Without it, peels, brightening and pigmentation treatments can leave the skin darker than it was.",
-  "intro": "The sun gives off radiation you cannot see. [[UVB]] burns the skin and causes sunburn redness. [[UVA]] penetrates deeper, even through glass and on cloudy days, and contributes to pigmentation, lines and collagen loss. [[Visible light]], the ordinary light we see, also makes broad hormonal patches on the cheeks and forehead ([[melasma]]) and pigmentation on darker skin worse. Skin that has had an exfoliating treatment is more exposed to all of these, because the stratum corneum that protected it is thinner.",
+  "intro": "The sun gives off radiation you cannot see. [[UVB]] burns the skin and causes sunburn redness. [[UVA]] penetrates deeper, even through glass and on cloudy days, and contributes to pigmentation, lines and collagen loss. Even [[visible light]], the ordinary light we see, makes broad hormonal patches on the cheeks and forehead ([[melasma]]) and pigmentation on darker skin worse. Skin that has had an exfoliating treatment is more exposed to all of these, because the stratum corneum that protected it is thinner.",
   "sections": [
     {
       "title": "What to look for on the packaging",
@@ -61,7 +61,7 @@
       "Solar radiation that penetrates deep, even through glass. It causes pigmentation, lines and collagen loss."
     ],
     [
-      "Visible light",
+      "visible light",
       "The ordinary light the eye sees. It makes melasma and pigmentation worse, mainly on darker skin. A tinted cream blocks some of it."
     ],
     [

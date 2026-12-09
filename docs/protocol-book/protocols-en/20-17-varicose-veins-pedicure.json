@@ -25,7 +25,7 @@
   ],
   "contra": {
     "items": [
-      "A red, hard, hot, painful line along a vein, or one swollen, hot, painful calf: a possible [[DVT (deep vein thrombosis)]]. Do not treat, and refer her for an urgent GP appointment or to NHS 111 the same day; breathlessness or chest pain means 999",
+      "A red, hard, hot, painful line along a vein, or one swollen, hot, painful calf: a possible [[DVT (deep vein thrombosis)]]. Do not treat, and refer her for an urgent GP appointment or to NHS 111 (NHS 24 in Scotland) the same day; breathlessness or chest pain means 999",
       "An open wound near the ankle, or skin above the ankle that has darkened (brown or purple), hardened and become shiny, and is a different colour from the rest of the leg: do not treat the area, and refer her to her GP",
       "Itchy, red, flaking skin over the veins: do not apply products to the lower leg, and refer her to her GP",
       "Vein treatment in the last few weeks: the foot only. Do not treat the lower leg until the area has healed completely, with no wound, swelling or tenderness"
@@ -122,7 +122,7 @@
       "text": "The client is seated, with her lower legs bare up to the knee. Look at each lower leg from the front and the back, and mark on the record card where the prominent veins are. Touch both calves with the back of your hand and compare the warmth. Look at the skin above the ankle: colour, thickness, wounds.",
       "why": "<b>Why map them:</b> that way you know in advance where not to touch, and do not find a prominent vein in the middle of a massage stroke.",
       "check": "It is clear where the veins are, and both lower legs are equal in warmth and colour.",
-      "stop": "A red, hot line, one swollen, painful calf, or a wound above the ankle: do not go on, and refer her. For a hot, swollen, painful calf: an urgent GP appointment or NHS 111 the same day; breathlessness or chest pain: 999."
+      "stop": "A red, hot line, one swollen, painful calf, or a wound above the ankle: do not go on, and refer her. For a hot, swollen, painful calf: an urgent GP appointment or NHS 111 (NHS 24 in Scotland) the same day; breathlessness or chest pain: 999."
     },
     {
       "title": "Pedicure on the foot",
@@ -161,11 +161,11 @@
       "Put her feet up a few times a day",
       "Carry on with compression stockings as her doctor advised",
       "No hot-water bottle or heat pad on the lower legs",
-      "A red, painful line along a vein, or one swollen, hot calf: an urgent GP appointment or NHS 111 the same day; breathlessness or chest pain: 999"
+      "A red, painful line along a vein, or one swollen, hot calf: an urgent GP appointment or NHS 111 (NHS 24 in Scotland) the same day; breathlessness or chest pain: 999"
     ],
     "why": "<b>Why:</b> putting the feet up and compression stockings help the blood flow back. Direct heat widens the veins."
   },
-  "doctor": "Refer her straight away, for an urgent GP appointment or to NHS 111 the same day, if you see: a red, hard, hot, painful line along a vein. One swollen, hot, red or painful calf. Breathlessness or chest pain: call 999. Refer her to her GP if you see: a wound near the ankle, skin above the ankle that has darkened, hardened and become shiny, or itchy, flaking skin over the veins. And for the foot, as in any pedicure, to her GP or an HCPC-registered [[podiatrist]].",
+  "doctor": "Refer her straight away, for an urgent GP appointment or to NHS 111 (NHS 24 in Scotland) the same day, if you see: a red, hard, hot, painful line along a vein. One swollen, hot, red or painful calf. Breathlessness or chest pain: call 999. Refer her to her GP if you see: a wound near the ankle, skin above the ankle that has darkened, hardened and become shiny, or itchy, flaking skin over the veins. And for the foot, as in any pedicure, to her GP or an HCPC-registered [[podiatrist]].",
   "series": {
     "cards": [
       [
@@ -187,14 +187,14 @@
     ],
     [
       "DVT (deep vein thrombosis)",
-      "A blood clot stuck in a vein in the leg. Signs: one calf that is swollen, warm, red and painful, or a hard red line along a vein. It is urgent: do not massage, and send her for an urgent GP appointment or to NHS 111 the same day. Breathlessness or chest pain: call 999."
+      "A blood clot stuck in a vein in the leg. Signs: one calf that is swollen, warm, red and painful, or a hard red line along a vein. It is urgent: do not massage, and send her for an urgent GP appointment or to NHS 111 (NHS 24 in Scotland) the same day. Breathlessness or chest pain: call 999."
     ],
     [
       "Fitzpatrick scale",
       "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin hard rubbing or a scratch more easily leaves a dark mark."
     ],
     [
-      "PIH",
+      "PIH (post-inflammatory hyperpigmentation)",
       "A dark mark left after rubbing, an injury or irritation of the skin. Common on darker skin and can last for months, including on the top of the foot and the ankle."
     ],
     [

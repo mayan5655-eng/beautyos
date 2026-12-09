@@ -102,7 +102,7 @@
     "cards": [
       [
         "Before the course",
-        "SPF50 every morning. A client who is new to retinol starts at home with a low concentration twice a week."
+        "SPF 50 every morning. A client who is new to retinol starts at home with a low concentration twice a week."
       ],
       [
         "24–48 hours before",
@@ -115,7 +115,7 @@
     "A gentle professional acid product, up to 30% (according to the manufacturer's instructions)",
     "A professional finishing layer with retinol at a cosmetic concentration, from the same system (according to the manufacturer's instructions)",
     "Cleanser, a degreasing product, petroleum jelly, eye pads, brush, timer",
-    "Gloves, SPF50",
+    "Gloves, SPF 50",
     "A home wash-off instruction sheet"
   ],
   "forms": [
@@ -160,15 +160,15 @@
     },
     {
       "title": "Protection and instructions",
-      "text": "SPF50 over the layer. Give the client a sheet with the wash-off time and how to wash it off.",
-      "check": "SPF50 is over the layer, and the client has a sheet with the wash-off time."
+      "text": "SPF 50 over the layer. Give the client a sheet with the wash-off time and how to wash it off.",
+      "check": "SPF 50 is over the layer, and the client has a sheet with the wash-off time."
     }
   ],
   "after": {
     "items": [
       "Wash off the retinol at the time written down, with lukewarm water and a gentle cleanser",
       "Do not go back to home retinol for 5–7 days, and until the peeling has finished",
-      "SPF50 every morning, and every two hours outdoors. Avoid direct sun for two weeks",
+      "SPF 50 every morning, and every two hours outdoors. Avoid direct sun for two weeks",
       "48 hours: no sauna, strenuous exercise or hot water"
     ],
     "why": "<b>What to expect:</b> on days 2–5, fine peeling and dryness, mainly around the mouth and chin. This is expected with retinol. A simple moisturiser helps."
@@ -214,7 +214,7 @@
       "Applying a little of the product to a small spot, usually near the jawline or behind the ear, and checking after 24–48 hours that there is no redness, itching or swelling."
     ],
     [
-      "SPF50",
+      "SPF 50",
       "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
     ],
     [
@@ -317,7 +317,7 @@
     ],
     [
       "After",
-      "\"Over the next few days, dryness and fine peeling, mainly around the mouth, and that is expected. A simple moisturiser and SPF50 every morning.\""
+      "\"Over the next few days, dryness and fine peeling, mainly around the mouth, and that is expected. A simple moisturiser and SPF 50 every morning.\""
     ]
   ]
 }

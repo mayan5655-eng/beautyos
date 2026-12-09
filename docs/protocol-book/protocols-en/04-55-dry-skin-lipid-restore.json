@@ -7,7 +7,12 @@
   "lang": "en-GB",
   "title": "Dry skin: restoring lipids",
   "subtitle": "For dry, rough, flaky skin: an oil cleanse, a rich cream mask and an occlusive finish, to give the skin back the lipids it lacks.",
-  "tags": ["Depth: skin surface only", "55 minutes", "Dry, flaky skin", "Every 3–4 weeks"],
+  "tags": [
+    "Depth: skin surface only",
+    "55 minutes",
+    "Dry, flaky skin",
+    "Every 3–4 weeks"
+  ],
   "purpose": "To give dry skin back lipids and softness, reduce flaking and tightness, and give the client a routine that helps keep it that way.",
   "what": {
     "text": "[[dry skin]] lacks lipids (the skin's oils), not only water. Its top layer does not hold together well, so it is rough, flaky, dull, and sometimes itches and cracks. This can be the skin type she was born with, or the result of age, weather or medicines. The treatment is built on lipids: an oil cleanse, a gentle enzyme to remove flakes, a rich cream mask, and finally an [[occlusive cream]] that seals the skin.",
@@ -41,19 +46,55 @@
       "r": "Dry, thick skin with a lot of flaking that has already had this treatment."
     },
     "rows": [
-      ["Cleansing", "Oil only, removed with a damp towel", "Oil, then a cream cleanser", "Oil, then a cream cleanser"],
-      ["Warmth", "A lukewarm towel", "A warm towel", "A warm towel or steam from a distance"],
-      ["Exfoliation", "None", "Gentle enzyme, for a short time", "Gentle enzyme, full time per the manufacturer"],
-      ["Massage", "With oil, 10 minutes", "With oil, 15 minutes", "With oil, 15 minutes"],
-      ["Mask", "Rich cream", "Rich cream", "Rich cream, covered with a warm towel"],
-      ["Interval", "4 weeks", "3–4 weeks", "3 weeks"]
+      [
+        "Cleansing",
+        "Oil only, removed with a damp towel",
+        "Oil, then a cream cleanser",
+        "Oil, then a cream cleanser"
+      ],
+      [
+        "Warmth",
+        "A lukewarm towel",
+        "A warm towel",
+        "A warm towel or steam from a distance"
+      ],
+      [
+        "Exfoliation",
+        "None",
+        "Gentle enzyme, for a short time",
+        "Gentle enzyme, full time per the manufacturer"
+      ],
+      [
+        "Massage",
+        "With oil, 10 minutes",
+        "With oil, 15 minutes",
+        "With oil, 15 minutes"
+      ],
+      [
+        "Mask",
+        "Rich cream",
+        "Rich cream",
+        "Rich cream, covered with a warm towel"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "3–4 weeks",
+        "3 weeks"
+      ]
     ],
     "why": "<b>Why:</b> dry skin cracks and breaks quickly, and strong heat dries it further. On darker skin, irritating dry skin leaves a mark ([[PIH]])."
   },
   "prep": {
     "cards": [
-      ["When booking", "Ask her to come without make-up, and to tell you how she showers and what she washes her face with."],
-      ["Before you start", "Consultation form. Ask about medicines, the menopause and eczema."]
+      [
+        "When booking",
+        "Ask her to come without make-up, and to tell you how she showers and what she washes her face with."
+      ],
+      [
+        "Before you start",
+        "Consultation form. Ask about medicines, the menopause and eczema."
+      ]
     ],
     "why": "<b>Why ask how she showers:</b> a long, hot shower and soap on the face are the common causes of dryness that gets worse."
   },
@@ -67,7 +108,12 @@
     "Rich cream with ceramides, fatty acids and cholesterol, and an occlusive cream",
     "SPF 30 or higher sunscreen"
   ],
-  "forms": ["general", "treatment-consent", "skin-assessment", "pregnancy"],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
   "steps": [
     {
       "title": "Consultation and forms",
@@ -129,18 +175,39 @@
   "doctor": "Refer to a doctor if: there are deep cracks, wounds, weeping or crusting. Strong itching that wakes her at night. Thick white scales or well-defined red patches. Sudden dryness all over the body, or with tiredness and a change in weight. Dryness that does not improve after several weeks of a good routine.",
   "series": {
     "cards": [
-      ["Frequency", "Every 3–4 weeks, and closer together in winter."],
-      ["Records you must keep", "The skin map, the products, whether there was exfoliation and for how long, and what the client changed at home."]
+      [
+        "Frequency",
+        "Every 3–4 weeks, and closer together in winter."
+      ],
+      [
+        "Records you must keep",
+        "The skin map, the products, whether there was exfoliation and for how long, and what the client changed at home."
+      ]
     ],
     "why": "<b>Why record what she changed at home:</b> with dry skin, the change at home makes most of the difference. This way you will know what worked."
   },
   "tip": "Ask the client what she washes her face with in the morning. If the answer is soap or a foaming gel, your most important advice today is to change it. No mask will hold up against soap twice a day.",
   "glossary": [
-    ["dry skin", "Skin that lacks lipids. It is rough, flaky and dull, and sometimes itches and cracks."],
-    ["occlusive cream", "A cream that forms a sealing layer, such as butters or petroleum jelly, and stops water evaporating from the skin."],
-    ["ceramides", "Natural lipids found between the cells of the top layer of the skin that help it hold water."],
-    ["Fitzpatrick scale", "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest and burns quickly, type VI is the darkest."],
-    ["PIH (post-inflammatory hyperpigmentation)", "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."]
+    [
+      "dry skin",
+      "Skin that lacks lipids. It is rough, flaky and dull, and sometimes itches and cracks."
+    ],
+    [
+      "occlusive",
+      "A cream that forms a sealing layer, such as butters or petroleum jelly, and stops water evaporating from the skin."
+    ],
+    [
+      "ceramides",
+      "Natural lipids found between the cells of the top layer of the skin that help it hold water."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest and burns quickly, type VI is the darkest."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."
+    ]
   ],
   "sources": [
     "DermNet: dry skin, causes including medicines",
@@ -149,22 +216,61 @@
   ],
   "reviewed": null,
   "glance": [
-    ["Time", "55 minutes"],
-    ["Depth", "Skin surface only"],
-    ["Skin types", "Dry, all skin tones"],
-    ["Pregnancy and breastfeeding", "Allowed, in the stricter column"],
-    ["Frequency", "Every 3–4 weeks"],
-    ["Level", "Beginner"]
+    [
+      "Time",
+      "55 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Dry, all skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
   ],
   "mistakes": [
-    ["Gommage to remove flakes", "A gentle enzyme, no friction."],
-    ["A clay mask \"for cleansing\"", "On dry skin, a cream mask only."],
-    ["Recommending a foaming gel because \"it cleans well\"", "Oil or a cream cleanser."],
-    ["Exfoliating skin dried out by a medicine", "No exfoliation, only lipids and moisture."]
+    [
+      "Gommage to remove flakes",
+      "A gentle enzyme, no friction."
+    ],
+    [
+      "A clay mask \"for cleansing\"",
+      "On dry skin, a cream mask only."
+    ],
+    [
+      "Recommending a foaming gel because \"it cleans well\"",
+      "Oil or a cream cleanser."
+    ],
+    [
+      "Exfoliating skin dried out by a medicine",
+      "No exfoliation, only lipids and moisture."
+    ]
   ],
   "say": [
-    ["Before", "\"Your skin is short of oil. Today we will cleanse with oil and give back what it is missing.\""],
-    ["During", "\"The mask is very rich, your skin is soaking it up. If the towel feels too hot, tell me.\""],
-    ["After", "\"No soap on your face, a lukewarm shower, and cream within a few minutes of getting out.\""]
+    [
+      "Before",
+      "\"Your skin is short of oil. Today we will cleanse with oil and give back what it is missing.\""
+    ],
+    [
+      "During",
+      "\"The mask is very rich, your skin is soaking it up. If the towel feels too hot, tell me.\""
+    ],
+    [
+      "After",
+      "\"No soap on your face, a lukewarm shower, and cream within a few minutes of getting out.\""
+    ]
   ]
 }
