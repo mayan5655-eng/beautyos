@@ -1,0 +1,293 @@
+{
+  "id": "17-14-damaged-lash-set-correction",
+  "chapter": 17,
+  "chapterTitle": "Lashes",
+  "number": "17.14",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Correcting a damaged lash set",
+  "subtitle": "Heavy, twisted or stuck-together lashes: remove what is doing harm, separate the lashes again, and build a light set the natural lashes can carry.",
+  "tags": [
+    "Depth: on the lash, no contact with the eye",
+    "60–120 minutes",
+    "Everyone",
+    "As needed"
+  ],
+  "what": {
+    "text": "A damaged set is one where the extensions are too heavy for the lashes, are stuck to several lashes at once, sit tight against the eyelid, or are twisted. In a correction you do not cover the problem with more extensions. Remove what is doing harm with an [[adhesive remover]], separate lashes that have been stuck together, and only then decide whether to attach a light set again or to stop.",
+    "why": "<b>Why it works:</b> lashes stuck together do not fall out at their own time, and one of them is torn out early. Heavy extensions cause [[traction alopecia]]. Adhesive on the eyelid irritates the skin and the eye. Once you remove what is causing the problem, the lashes can grow and renew at their own pace again."
+  },
+  "suits": [
+    "A set attached somewhere else that looks heavy or stuck together",
+    "A client who complains of heaviness, pulling or pain at the base of the lashes",
+    "Lashes that are twisted or sticking out in every direction",
+    "Pregnancy and breastfeeding: only after a conversation, and following the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "Eye infection, a stye, or an eye that is red, swollen or watering, or active [[eyelid inflammation (blepharitis)]]: do not treat until the eye is healthy",
+      "Eye surgery or eye treatment that has not yet healed: no",
+      "Fresh [[permanent make-up]] on the lash line: not until it has fully healed",
+      "Pain in the eye, sensitivity to light, blurred vision or discharge: do not correct. Refer her to an eye doctor",
+      "Swelling or redness of the eyelid that looks like an allergy to the adhesive: do not attach again. Remove following 17.10 and refer her",
+      "Natural lashes that have thinned a great deal: do not attach again. Removal and a break (17.15)"
+    ],
+    "why": "<b>Why:</b> in a series of 107 patients with complications from lash extensions, most of the problems were adhesive or remover getting into the eye, and allergic eyelid inflammation from the adhesive. All the adhesives tested released formaldehyde. An eye that is already dry, irritated or unwell is harmed more quickly.",
+    "adapt": [
+      "Only one area is damaged: a local correction, and the rest stays until the infill",
+      "It is not clear which adhesive the set was attached with: an [[adhesive patch test]] with your adhesive before a new set (17.11)",
+      "A client who wants a heavy set again: explain what has happened to her lashes, and offer a light set or a light hybrid",
+      "Pregnancy and breastfeeding: only after a conversation, and following the stricter column. A well-ventilated room, lying with the head slightly raised, and breaks as needed. If she is hesitant, postpone and offer a gentle classic facial (3.1)"
+    ]
+  },
+  "adjust": {
+    "intro": "The group is decided by the condition of the natural lashes after removal, by the eye and from the {{form:brows-lashes}}. The [[Fitzpatrick scale]] matters for irritation of the skin around the eye.",
+    "who": {
+      "s": "Thinned lashes, bald areas, an irritated eyelid, pregnancy and breastfeeding.",
+      "m": "Healthy lashes under a damaged set.",
+      "r": "Thick lashes that were simply attached incorrectly."
+    },
+    "rows": [
+      [
+        "What to remove",
+        "Almost everything, leaving only a few sound extensions",
+        "Everything that is doing harm",
+        "Everything that is doing harm"
+      ],
+      [
+        "A new set today",
+        "No. A break (17.15)",
+        "Light, classic",
+        "By the lashes"
+      ],
+      [
+        "Weight",
+        "None",
+        "The lightest",
+        "Light"
+      ],
+      [
+        "Adhesive test",
+        "No attaching",
+        "If the adhesive is new to her",
+        "If the adhesive is new to her"
+      ],
+      [
+        "Follow-up",
+        "After a few weeks",
+        "At the infill",
+        "At the infill"
+      ]
+    ],
+    "why": "<b>Why:</b> lashes that have already weakened need time with no weight. A new set on them carries on the damage. On healthy lashes you can rebuild, but lightly, to see that they hold."
+  },
+  "prep": {
+    "cards": [
+      [
+        "In the consultation",
+        "What is bothering her, where and when the set was attached, which adhesive if known, and photos of her lashes before extensions if she has any."
+      ],
+      [
+        "Before removal",
+        "A photo of the set as it is."
+      ]
+    ],
+    "why": "<b>Why a photo before:</b> it records the condition of the set as it came to you, before you touched it."
+  },
+  "equipment": [
+    "A cream or gel [[adhesive remover]]",
+    "Sticks and fine tweezers after [[high-level disinfection]]",
+    "Gel pads",
+    "Oil-free cleanser",
+    "A magnifying lamp",
+    "Light extensions and [[cyanoacrylate adhesive]], if you are rebuilding",
+    "Good ventilation",
+    "[[sterile eyewash solution]]"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "brows-lashes",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, forms and checking",
+      "text": "The client fills in the {{form:general}}, the {{form:brows-lashes}} and the {{form:treatment-consent}}. Look under the lamp: lashes stuck together, adhesive on the eyelid, heavy extensions, bald areas.",
+      "why": "<b>Why check under the lamp:</b> lashes stuck together and adhesive at the base cannot be seen with the naked eye. Under the lamp you see exactly what needs to come off.",
+      "check": "You know what is doing harm, and where.",
+      "stop": "Pain in the eye, blurred vision or swelling: do not correct. Refer her."
+    },
+    {
+      "title": "Cleansing and pads",
+      "text": "The client takes out her lenses. Clean the lash line and place a [[gel pad]] on the skin.",
+      "why": "<b>Why clean before removal:</b> debris hides the adhesive points and makes it harder for the remover to work.",
+      "check": "The line is clean."
+    },
+    {
+      "title": "Removing what is doing harm",
+      "text": "Cream or gel remover on the base of the problem extensions only, wait as the manufacturer directs, and slide them off without pulling.",
+      "why": "<b>Why without pulling:</b> the lashes are already weakened. Pulling tears them out.",
+      "check": "The problem extensions are off.",
+      "stop": "Remover in the eye or burning: stop and rinse following 17.16."
+    },
+    {
+      "title": "Separating lashes",
+      "text": "Lashes stuck together: a little more remover at the point where they join, wait, and separate them gently with two pairs of tweezers.",
+      "why": "<b>Why patiently:</b> separating by force breaks both lashes.",
+      "check": "Every natural lash is on its own."
+    },
+    {
+      "title": "Deciding",
+      "text": "Look at the natural lashes after removal and decide following the table: a light set, a local correction, or a break.",
+      "why": "<b>Why only after removal:</b> only now can you see the real condition of the lashes.",
+      "check": "There is a decision, and the client understands it."
+    },
+    {
+      "title": "Rebuilding, if decided",
+      "text": "Only if your adhesive has already been tested on her. Otherwise do not build today: a patch test following 17.11, and the set at the next appointment. A light classic set following 17.6: isolation, a gap from the eyelid, a little adhesive, ventilation.",
+      "why": "<b>Why a light classic set:</b> at the infill it lets you see that the lashes are holding, before you add more.",
+      "check": "Every extension on one lash, with a gap from the eyelid."
+    }
+  ],
+  "after": {
+    "items": [
+      "Cleanse every evening with no oil (17.13)",
+      "No pulling and no rubbing",
+      "Itching, redness or swelling: call the salon",
+      "Pain in the eye or blurred vision: an eye doctor"
+    ],
+    "why": "<b>Why cleansing:</b> after a damaged set there is usually a lot of debris and old adhesive at the base. Daily cleansing removes them and keeps the line clean."
+  },
+  "doctor": "Refer to an eye doctor or A&E if there is: pain in the eye, sensitivity to light, blurred vision, redness that does not pass, discharge, or a feeling of something in the eye that does not go away. Swelling, itching and redness of the eyelids in the hours or days afterwards (suspected allergy to the adhesive): her GP the same day, or NHS 111 (NHS 24 in Scotland). Remove the extensions only if it can be done safely; otherwise refer her as she is.",
+  "series": {
+    "cards": [
+      [
+        "Follow-up",
+        "At the next infill, or after a few weeks if a break was decided."
+      ],
+      [
+        "Records you must keep",
+        "Photo before, what you found, what was removed, condition of the lashes, the decision, adhesive."
+      ]
+    ],
+    "why": "<b>Why a photo before:</b> if the client later claims her lashes were damaged at your salon, the photo shows what came in."
+  },
+  "tip": "Do not criticise whoever attached the previous set in front of the client. Explain what you see and why it harms the lashes. The client will understand for herself, and trust you more.",
+  "glossary": [
+    [
+      "adhesive remover",
+      "A cream or gel product that dissolves extension adhesive. It stays where it is applied, so it is safer near the eye than a liquid remover."
+    ],
+    [
+      "traction alopecia",
+      "Loss of natural lashes when the extension is too heavy or too long for the lash that carries it."
+    ],
+    [
+      "gel pad",
+      "A thin gel pad placed over the lower lashes while you work on the upper lashes. It must sit on the skin and not touch the eye itself."
+    ],
+    [
+      "lash isolation",
+      "Separating one natural lash from its neighbours before attaching, so that each lash grows and falls out on its own."
+    ],
+    [
+      "cyanoacrylate adhesive",
+      "The adhesive used for lash extensions. It cures with the moisture in the air and gives off vapour. The main suspect in allergy is the formaldehyde it releases."
+    ],
+    [
+      "high-level disinfection",
+      "The disinfection that the hygiene specification requires for tools that touch skin that may not be intact, such as tweezers. By heat or by a product, following the manufacturer. A tool that has touched blood goes for sterilisation."
+    ],
+    [
+      "eyelid inflammation (blepharitis)",
+      "Redness, itching and flaking on the rim of the eyelid, near the lash roots. A condition that an eye doctor diagnoses and treats."
+    ],
+    [
+      "contact lenses",
+      "Lenses worn on the surface of the eye. Take them out before any chemical treatment or adhesive work near the eye, because product or vapour trapped underneath irritates the eye."
+    ],
+    [
+      "sterile eyewash solution",
+      "Sterile saline for rinsing the eyes. A sealed, in-date bottle is always on the trolley for every lash or brow treatment."
+    ],
+    [
+      "permanent make-up",
+      "Pigment implanted into the skin with needles to draw a brow or a line. After every session the skin must heal completely before any treatment in the area."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest and burns quickly, type VI the darkest. The darker the skin, the more easily irritation leaves a mark."
+    ],
+    [
+      "adhesive patch test",
+      "Attaching a small number of extensions before a first set, and checking again at least two days later. A reaction to adhesive sometimes appears only after hours or days."
+    ]
+  ],
+  "purpose": "To remove from a damaged set whatever is harming the lashes and the eye, and to rebuild only when the lashes can carry it.",
+  "sources": [
+    "Amano and colleagues, 2012: 107 cases of eye complications from lash extensions (adhesive, remover, pads, removal under pressure)",
+    "Review on lash extensions and dry eye: formaldehyde in adhesive, demodex and debris on the lash line",
+    "Survey of side effects among users of artificial lashes: heaviness, watering, itching, lash loss (heaviness, lash loss)",
+    "Accepted professional knowledge not verified in an open source (flagged for professional review): separating stuck lashes with remover"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "60–120 minutes"
+    ],
+    [
+      "Depth",
+      "On the lash, no contact with the eye"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "As needed"
+    ],
+    [
+      "Level",
+      "Very advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Attaching more extensions on top of the damaged set",
+      "Remove what is doing harm first."
+    ],
+    [
+      "Separating lashes by force",
+      "Remover at the joining point, and two pairs of tweezers."
+    ],
+    [
+      "Building a full set on weakened lashes",
+      "A light set, or a break."
+    ],
+    [
+      "Criticising the previous therapist",
+      "Explain what you see, without blame."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I can see a few lashes here that have been stuck together. We will free them, and then see what your lashes can carry.\""
+    ],
+    [
+      "During",
+      "\"This dissolves the adhesive. There should be no pulling.\""
+    ],
+    [
+      "After",
+      "\"Today we have put on a light set. At the infill we will see how your lashes are holding, and decide whether to add more.\""
+    ]
+  ]
+}
