@@ -1,0 +1,314 @@
+{
+  "id": "08-22-ultrasonic-plus-enzyme",
+  "chapter": 8,
+  "chapterTitle": "Devices: hydrodermabrasion, microdermabrasion, ultrasonic and dermaplaning",
+  "number": "8.22",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Ultrasonic scrubber and enzyme",
+  "subtitle": "For sensitive, congested skin: first an enzyme that softens the top layer, then a gentle pass with the spatula. Less vibration is needed, so there is less irritation.",
+  "tags": [
+    "Depth: superficial",
+    "50 minutes",
+    "All skin tones",
+    "Every 3–4 weeks"
+  ],
+  "purpose": "To cleanse sensitive, congested skin gently, with enzyme softening before the device.",
+  "glance": [
+    [
+      "Time",
+      "50 minutes"
+    ],
+    [
+      "Depth",
+      "Superficial"
+    ],
+    [
+      "Skin types",
+      "Sensitive and congested"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Advanced, with training"
+    ]
+  ],
+  "what": {
+    "text": "An [[enzyme]] gently breaks down the dead cells and softens the skin surface. After it, an [[ultrasonic scrubber]] at low intensity loosens what has softened from the pores. Each stage is gentle, and together they do what a strong scrubber would do on its own.",
+    "why": "<b>Why in this order:</b> enzyme before vibration saves vibration. If you reverse the order, the vibration works on hard skin, and the enzyme goes into skin that is already irritated."
+  },
+  "suits": [
+    "Sensitive skin with blockages",
+    "Skin that goes red with an ordinary scrubber treatment",
+    "Combination skin with sensitive cheeks",
+    "All skin tones"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no device treatments. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "A pacemaker or other electronic implant, a metal implant in the area, epilepsy: do not use the device",
+      "Active cancer treatment",
+      "Active, inflamed acne, [[rosacea]] or many [[visible capillaries]]",
+      "Isotretinoin (Roaccutane) tablets for acne now or in the last six months: the skin is thin and injures easily",
+      "An active herpes sore (cold sore on the lip), an open wound, sunburn, a rash or an infection in the area",
+      "A peel, microdermabrasion or laser in the last two weeks, or prescription exfoliating products",
+      "Allergy to papaya, pineapple, kiwi, fig or latex: no enzyme stage"
+    ],
+    "why": "<b>Why:</b> the blade vibrates very fast. Near an electronic device or metal in the body, and on damaged or inflamed skin, the vibration is a risk or an irritant. In pregnancy and breastfeeding the skin reacts more strongly and is prone to pigmentation, and under this book's rules there are no device treatments then.",
+    "adapt": [
+      "A mole or spot that has changed, bleeds or does not heal: go around it, and if it has changed, refer to a doctor",
+      "Bony areas (bridge of the nose, cheekbones, forehead): a light, quick movement, with no pressure",
+      "Diabetes: work more gently, because sensation and healing are weaker. Uncontrolled diabetes: postpone",
+      "Calm [[rosacea]]: not this treatment. Choose an enzyme on its own (7.5)"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide which group the client belongs to by the [[Fitzpatrick scale]], the thickness of her skin, its sensitivity and what came up in the consultation. When in doubt, work in the stricter column. In every column, the exact device settings always follow the manufacturer's instructions and your training.",
+    "who": {
+      "s": "Sensitive, thin skin, Fitzpatrick IV–VI with marks.",
+      "m": "Combination skin with sensitive cheeks.",
+      "r": "Thick skin that has had the treatment with no reaction."
+    },
+    "rows": [
+      [
+        "No retinol or acids beforehand",
+        "7 days",
+        "5 days",
+        "3 days"
+      ],
+      [
+        "After a peel or microdermabrasion",
+        "30 days",
+        "2 weeks",
+        "2 weeks"
+      ],
+      [
+        "Intensity and mode",
+        "The manufacturer's lowest",
+        "Low to medium, per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Passes per area",
+        "One",
+        "1–2",
+        "2 in the T-zone"
+      ],
+      [
+        "Enzyme time",
+        "The manufacturer's shortest, no heat",
+        "The manufacturer's shortest, gentle warmth",
+        "Per the manufacturer"
+      ],
+      [
+        "When to stop",
+        "First pink",
+        "Light pink",
+        "Light pink"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "3–4 weeks",
+        "3 weeks"
+      ],
+      [
+        "After",
+        "No acids for 48 hours",
+        "No acids for 24 hours",
+        "No acids for 24 hours"
+      ]
+    ],
+    "why": "<b>Why:</b> repeated vibration and friction irritate thin or sensitive skin. On darker skin irritation can leave a mark ([[PIH]]). Some manufacturers ask for 30 days after a peel before vibration, and in the stricter column you respect that."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask about a pacemaker, metal implants and epilepsy, and about a peel or microdermabrasion in the last month."
+      ],
+      [
+        "Before every treatment",
+        "The blade has been cleaned and has gone through [[disinfection]] following the manufacturer, and the cable is intact."
+      ],
+      [
+        "Patch test",
+        "[[patch test]] for the enzyme, at the first treatment."
+      ]
+    ],
+    "why": "<b>Why disinfection:</b> the blade touches intact skin, so under the hygiene specification this book follows (1.16) it needs intermediate-level disinfection between clients."
+  },
+  "equipment": [
+    "Ultrasonic scrubber with a clean, disinfected blade",
+    "Toner in a spray bottle, or water, gauze to wipe the blade",
+    "Cleanser, eye pads",
+    "Gentle professional enzyme, brush, timer",
+    "Moisturiser, SPF 50"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "devices",
+    "peel"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and skin analysis",
+      "text": "The client fills in the {{form:general}}, the {{form:devices}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, you go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Ask about a pacemaker, metal implants and epilepsy, and about allergy to fruit and latex.",
+      "why": "<b>Why every time:</b> medication, pregnancy and recent treatments change from visit to visit. Most problems happen because nobody asked.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the list applies, or the client is not sure whether she is pregnant: do not treat today."
+    },
+    {
+      "title": "Protection and cleansing",
+      "text": "Contact lenses out, jewellery and earrings off, hair tied back. Damp pads over the eyes. Remove make-up and cleanse twice.",
+      "illustration": "face-protect.svg",
+      "why": "<b>Why:</b> the eyes are the easiest area to injure in a device treatment. Jewellery gets in the way of movement, and with electrical devices it also conducts.",
+      "check": "The eyes are covered, and the skin is clean with no make-up."
+    },
+    {
+      "title": "Enzyme",
+      "text": "Apply the enzyme in a thin layer, mainly on the congested areas. Time and warmth follow the column and the manufacturer. In the stricter column, no steam and no heat. Remove with lukewarm water.",
+      "illustration": "face-order.svg",
+      "why": "<b>Why by the clock:</b> with an enzyme you do not wait for redness. Stop when the time is up.",
+      "check": "The skin is soft, with almost no pink.",
+      "stop": "Tingling above 4 or itching: remove at once, and leave out the scrubber today."
+    },
+    {
+      "title": "Wet skin",
+      "text": "Spray the skin with toner or water, and keep it wet throughout the pass. Spray again when it starts to dry.",
+      "why": "<b>Why wet:</b> the scrubber works through the layer of water. On dry skin the blade only rubs and heats.",
+      "check": "The skin is shiny and wet."
+    },
+    {
+      "title": "Test on a small area",
+      "text": "Spray water near the jawline, and make one short pass there on the manufacturer's gentlest setting. Wait a moment and look.",
+      "why": "<b>Why:</b> this shows you how this skin reacts today, before you go over the whole face. \"Start low\" is a rule with every device.",
+      "check": "Light pink at most.",
+      "stop": "Red streaks, pinpoint bleeding, burning or pain: stop, and do not carry on with the same device today."
+    },
+    {
+      "title": "Cleansing pass with the blade",
+      "text": "One hand stretches the skin. The blade at a low angle, at the manufacturer's lowest intensity, slow upward strokes, mainly in the T-zone. On the cheeks one pass or none at all. Wipe the blade often.",
+      "illustration": "device-stretch.svg",
+      "why": "<b>Why no pressure:</b> the vibration does the work. Pressure adds friction and heat, and leaves red streaks.",
+      "check": "Dirt and fluid collect on the blade, and the skin is pink at most.",
+      "stop": "Red streaks, heat or tingling: move to another area and wet the skin again."
+    },
+    {
+      "title": "Finish and protection",
+      "text": "Calming mask, followed by a calming moisturiser and SPF 50. The client does not leave the salon without protection.",
+      "why": "<b>Why in winter too:</b> after exfoliation the protective layer is thinner, and sun in the first few days raises the risk of pigmentation.",
+      "check": "The skin is calm, pink at most, and protected. The client knows what to do at home."
+    },
+    {
+      "title": "Cleaning the device and records",
+      "text": "Clean the blade and put it through intermediate-level [[disinfection]] following the manufacturer, and wipe the handpiece and the cable. Record in the client file: the device and tip, the settings you chose, the areas, the number of passes and how the skin reacted.",
+      "why": "<b>Why:</b> anything that touched one client's skin does not pass to the next without cleaning, disinfection or sterilisation according to the type of instrument. The records are the starting point for the next treatment.",
+      "check": "Single-use items are in the bin, reusable parts have been cleaned, and the file is up to date."
+    }
+  ],
+  "mistakes": [
+    [
+      "Reversing the order",
+      "Enzyme first, then vibration."
+    ],
+    [
+      "Scrubber at the usual intensity after the enzyme",
+      "The skin is already soft. The low intensity is enough."
+    ],
+    [
+      "Going over sensitive cheeks",
+      "One pass, or skip them."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"First an enzyme mask that softens the skin, then cleansing with a vibrating spatula. Two gentle stages.\""
+    ],
+    [
+      "During",
+      "\"That is the buzzing. There is no pressure.\""
+    ],
+    [
+      "After",
+      "\"Two days with no heat, and three to five days with no retinol, acids or home exfoliation.\""
+    ]
+  ],
+  "after": {
+    "items": [
+      "24 hours: no heavy make-up, sauna, swimming pool or hard exercise",
+      "3–5 days: no retinol, acids or home exfoliation",
+      "SPF 50 every day, and every two hours outdoors",
+      "48 hours: no heat",
+      "A simple moisturiser twice a day"
+    ],
+    "why": "<b>What to expect:</b> light pinkness that fades within a few hours, and sometimes a feeling of tightness for up to three days. Peeling should not appear. If there is peeling, the treatment was too strong, and next time you lower the intensity."
+  },
+  "doctor": "Bruising, blisters, open sores, redness or swelling that does not go down after 48–72 hours, a new dark mark in the weeks after, or signs of infection (local heat, pus, pain that is getting worse): record it, photograph it and refer to a doctor. Itching, swelling or a spreading rash after the enzyme (suspected allergy) as well: refer to a doctor.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 3–4 weeks."
+      ],
+      [
+        "Step up slowly",
+        "Only one thing: a little more enzyme time, or a second pass on the T-zone."
+      ]
+    ],
+    "why": "<b>Records you must keep at every treatment:</b> the device, the tip or solutions, the settings you chose following the manufacturer, the number of passes and how the skin reacted."
+  },
+  "tip": "With sensitive, congested skin, the aim is not to clear everything today. Skin that leaves calm comes back in a month. Skin that leaves red does not come back.",
+  "glossary": [
+    [
+      "enzyme",
+      "A protein from a fruit or plant that breaks down the bonds between the dead cells in the top layer. It works gently, and gentle warmth increases its action."
+    ],
+    [
+      "ultrasonic scrubber",
+      "A device with a metal blade that vibrates very fast. On wet skin the vibration loosens dead cells and dirt, and on the flat side it helps infuse serum."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. The skin reacts strongly to heat, rubbing and suction."
+    ],
+    [
+      "visible capillaries",
+      "Small, dilated blood vessels that show through the skin as fine red lines. Suction, heat and rubbing make them worse."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "PIH",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."
+    ],
+    [
+      "disinfection",
+      "Killing most of the bacteria on an instrument with a suitable product or with heat. Suitable for instruments that touch intact skin."
+    ],
+    [
+      "patch test",
+      "Applying a little of the product to a small, hidden area (behind the ear or near the jawline) and checking after 24–48 hours that there is no redness, itching or swelling."
+    ]
+  ],
+  "sources": [
+    "Device guide from an international skincare company: ultrasonic scrubber, cleansing mode and infusion mode (background research)",
+    "Italian decree listing the devices permitted for beauty therapists (Italy, 2015) and a technical sheet for the scrubber",
+    "Ministry of Health uniform specification for cosmetic treatment businesses (Israel, 2021): disinfection, sterilisation, single-use items and products",
+    "General device safety template from manufacturers' public instructions for use (background research, no wording copied)",
+    "2025 scientific review of the enzymes papain and bromelain: heat, acidity and allergies (Applied Sciences)"
+  ],
+  "reviewed": null
+}

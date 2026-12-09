@@ -1,0 +1,313 @@
+{
+  "id": "08-26-peel-then-ultrasonic-infusion",
+  "chapter": 8,
+  "chapterTitle": "Devices: hydrodermabrasion, microdermabrasion, ultrasonic and dermaplaning",
+  "number": "8.26",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Peel followed by ultrasonic infusion",
+  "subtitle": "For dehydrated skin: a gentle peel, neutralising or complete removal, and only then ultrasonic infusion of a calming, hydrating serum. The skin now absorbs more than usual.",
+  "tags": [
+    "Depth: superficial",
+    "60 minutes",
+    "All skin tones",
+    "Every 3–4 weeks"
+  ],
+  "purpose": "To exfoliate dehydrated skin gently and give it back hydration straight after.",
+  "glance": [
+    [
+      "Time",
+      "60 minutes"
+    ],
+    [
+      "Depth",
+      "Superficial"
+    ],
+    [
+      "Skin types",
+      "Dehydrated, normal"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Experienced, with training"
+    ]
+  ],
+  "what": {
+    "text": "First a gentle peel following chapter 6 (lactic, mandelic or [[PHA]]), at the low end. After [[neutralising]] or complete removal, [[ultrasonic infusion]] of a calming, hydrating [[water-based serum]].",
+    "why": "<b>The rule:</b> after a peel the skin absorbs much more. That is good for a calming serum, and dangerous for anything else. So only a simple serum, with no fragrance, no acids and no strong active ingredients."
+  },
+  "suits": [
+    "Clients with [[dehydrated skin]] and a build-up of dead cells",
+    "Dull skin that dries out from peels",
+    "A client who has already had the peel on its own with no reaction",
+    "All skin tones. On darker skin PHA only, following the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no acid peels and no device treatments. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "A pacemaker or other electronic implant, a metal implant in the area, epilepsy: do not use the device",
+      "Active cancer treatment",
+      "Skin with [[rosacea]] or eczema, or a damaged [[skin barrier]]",
+      "Isotretinoin tablets for acne now or in the last six months: the skin is thin and injured easily",
+      "An active herpes sore (cold sore on the lip), an open wound, sunburn, a rash or an infection in the area",
+      "She has not yet had the peel on its own",
+      "Waxing in the area in the last week",
+      "A peel, microdermabrasion or laser in the last two weeks, or prescription exfoliating products"
+    ],
+    "why": "<b>Why:</b> the blade vibrates very fast. Near an electronic device or metal in the body, and on damaged or inflamed skin, the vibration is a risk or an irritant. In pregnancy and breastfeeding the skin reacts more strongly and tends to pigment, and under this book's rules no device treatments are done then. A peel and vibration together increase any reaction.",
+    "adapt": [
+      "A mole or spot that has changed, bleeds or does not heal: work around it, and if it has changed, refer to a doctor",
+      "Bony areas (bridge of the nose, cheekbones, forehead): light, quick movement with no pressure",
+      "Recurrent herpes: advise her to talk to a doctor about prevention before a treatment around the mouth",
+      "Fitzpatrick IV–VI: PHA only, and the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide which group the client belongs to by the [[Fitzpatrick scale]], the thickness of her skin, its sensitivity and what came up in the consultation. When in doubt, work in the stricter column. In every column, the exact device settings always follow the manufacturer's instructions and your training.",
+    "who": {
+      "s": "Fitzpatrick IV–VI, a tendency to pigment, thin skin, a client having the combination for the first time.",
+      "m": "Normal to dehydrated skin, Fitzpatrick II–III.",
+      "r": "Thick skin that has already had the combination with no reaction."
+    },
+    "rows": [
+      [
+        "No retinol or acids beforehand",
+        "7–14 days",
+        "7 days",
+        "5 days"
+      ],
+      [
+        "Patch test",
+        "For the acid and for the serum",
+        "At the first treatment",
+        "At the first treatment"
+      ],
+      [
+        "The peel",
+        "PHA only, the short time",
+        "Lactic or mandelic, the manufacturer's low end",
+        "Per the manufacturer, no more than on its own"
+      ],
+      [
+        "When to stop the peel",
+        "Stinging above 3, or pink",
+        "Even pink or the end of the time",
+        "Even pink or the end of the time"
+      ],
+      [
+        "Infusion",
+        "The lowest intensity, a short time",
+        "Low, per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "3–4 weeks",
+        "3 weeks"
+      ],
+      [
+        "Season",
+        "Autumn–winter",
+        "All year with SPF 50",
+        "All year with SPF 50"
+      ]
+    ],
+    "why": "<b>Why:</b> after a peel the protective layer is thin, and the vibration is felt more. On darker skin any extra irritation raises the risk of a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "A week before",
+        "No retinol and no acids. SPF 50 every morning."
+      ],
+      [
+        "Patch test",
+        "A [[patch test]] for the acid and for the serum."
+      ],
+      [
+        "Before every treatment",
+        "The blade has been cleaned and has had [[disinfection]], and the neutraliser or cold water is ready."
+      ]
+    ],
+    "why": "<b>Why:</b> if something reacts, you need to know what. Two separate tests save guesswork."
+  },
+  "equipment": [
+    "A gentle professional acid (PHA, lactic or mandelic), per the manufacturer",
+    "Neutraliser or cold water, timer, brush, petroleum jelly, eye pads",
+    "Ultrasonic scrubber with an infusion mode",
+    "Calming, hydrating water-based serum with no fragrance",
+    "Calming cream, SPF 50"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "devices",
+    "peel"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and skin analysis",
+      "text": "The client fills in the {{form:general}}, the {{form:devices}} and the {{form:peel}}. You fill in the {{form:skin-assessment}}, you go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Ask about a pacemaker, metal implants and epilepsy, and about previous peels.",
+      "why": "<b>Why every time:</b> medicines, pregnancy and recent treatments change from visit to visit. Most problems happen because nobody asked.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the list applies, or the client is not sure whether she is pregnant: no treatment today."
+    },
+    {
+      "title": "Cleansing, degreasing and protection",
+      "text": "Cleanse, degrease and dry. Pads over the eyes, petroleum jelly at the corners of the mouth, on the sides of the nose and at the corners of the eyes.",
+      "illustration": "face-protect.svg",
+      "check": "The skin is clean and dry, and the sensitive areas are covered."
+    },
+    {
+      "title": "Gentle exfoliation",
+      "text": "One layer with a brush, at the manufacturer's low end and following the column. Forehead, nose and chin, then the cheeks. Use a timer and look every minute.",
+      "illustration": "endpoint-scale.html",
+      "why": "<b>Why the low end:</b> the next step increases absorption. The peel does not need to be strong for the treatment to work.",
+      "check": "Even pink and tolerable stinging.",
+      "stop": "White patches, or burning above 5 on a scale of 0 to 10 as rated by the client: neutralise or rinse at once, and skip the infusion today."
+    },
+    {
+      "title": "Neutralising and complete removal",
+      "text": "Use [[neutralising]] or a cold water rinse following the manufacturer, until the stinging has gone completely. Pat dry.",
+      "why": "<b>Why all the way:</b> leftover acid that goes in with the vibration works deeper. Start infusion only on skin that no longer stings.",
+      "check": "The stinging has gone.",
+      "stop": "It still stings: rinse again, and no infusion if it does not settle."
+    },
+    {
+      "title": "Infusion with the flat side",
+      "text": "A generous layer of calming water-based serum. In infusion mode, at the lowest intensity, glide the flat side with slow movements. Add serum when it dries.",
+      "illustration": "device-stretch.svg",
+      "why": "<b>Why a simple serum:</b> right now the skin absorbs whatever you apply. A calming serum makes use of that; a strong active ingredient turns it into irritation.",
+      "check": "The skin is moisturised and calm.",
+      "stop": "Heat, new stinging or rising redness: stop."
+    },
+    {
+      "title": "Finish and protection",
+      "text": "Calming moisturiser and SPF 50. The client does not leave the salon without protection.",
+      "why": "<b>Why in winter too:</b> after exfoliation the protective layer is thinner, and sun in the first few days raises the risk of pigmentation.",
+      "check": "The skin is calm, pink at most, and protected. The client knows what to do at home."
+    },
+    {
+      "title": "Cleaning the device and records",
+      "text": "Clean the blade and carry out [[disinfection]] following the manufacturer. Record in the client file: the acid, the strength and the actual time, the device, the settings you chose, the areas and how the skin reacted.",
+      "why": "<b>Why:</b> anything that touched one client's skin does not pass to the next without cleaning, disinfection or sterilisation according to the type of instrument. The records are the starting point for the next treatment.",
+      "check": "Single-use items are in the bin, reusable parts have been cleaned, and the file is up to date."
+    }
+  ],
+  "mistakes": [
+    [
+      "Infusing before the stinging has gone",
+      "Neutralise completely first."
+    ],
+    [
+      "Infusing a serum with acid or strong vitamin C",
+      "Only a simple, calming serum."
+    ],
+    [
+      "Using the peel at her usual strength",
+      "The low end."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"First a gentle peel, and then we will work hydration into the skin with vibration. It calms what the peel has done.\""
+    ],
+    [
+      "During",
+      "\"From 0 to 10? Above 5 we rinse.\""
+    ],
+    [
+      "After",
+      "\"Five days with no acids or retinol, and sunscreen every morning.\""
+    ]
+  ],
+  "after": {
+    "items": [
+      "48 hours: no sauna, hot water or hard exercise",
+      "5–7 days: no acids, retinol or home peels",
+      "Moisturiser evening and morning",
+      "SPF 50 every morning"
+    ],
+    "why": "<b>What to expect:</b> soft, moist skin, light pinkness that fades by the evening. Light peeling is possible. Burning that lasts means that next time you split the treatment or use a milder acid."
+  },
+  "doctor": "Bruising, blisters, open sores, redness or swelling that does not go down after 48–72 hours, a new dark mark in the weeks after, or signs of infection (local heat, pus, pain that is getting worse): record it, take a photo and refer to a doctor. Blisters or white patches: refer to a doctor at once.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 3–4 weeks."
+      ],
+      [
+        "Build up slowly",
+        "Only the peel, and only following the rules in chapter 6. The infusion stays gentle."
+      ]
+    ],
+    "why": "<b>Records you must keep at every treatment:</b> the device, the tip or solutions, the settings you chose following the manufacturer, the number of passes and how the skin reacted."
+  },
+  "tip": "UK prerequisites: England plans to bring superficial chemical peels into its licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises. The scheme is not in force yet and has no start date, and a minimum client age of 18 has been proposed. Scotland, Wales and Northern Ireland have separate rules. Check the current position before you offer this treatment. If you are in doubt whether the skin is ready for infusion after the peel, it is not ready. A calming mask will do the job today.",
+  "glossary": [
+    [
+      "PHA",
+      "A family of gentle acids with a large molecule (such as gluconolactone). They exfoliate slowly and keep moisture in, but they are still acids."
+    ],
+    [
+      "neutralising",
+      "Stopping the action of the acid at the end of the peel, following the manufacturer: with a neutralising solution or by rinsing with water."
+    ],
+    [
+      "ultrasonic infusion",
+      "Infusing a water-based serum with ultrasonic vibration, through the flat side of the blade or a dedicated head. In the trade: sonophoresis."
+    ],
+    [
+      "water-based serum",
+      "A serum with no oils and no silicones. Only this kind is suitable for infusion with a device, because oil blocks the action."
+    ],
+    [
+      "dehydrated skin",
+      "Skin that lacks water, not oil. It feels tight and looks tired, even when it is oily. Different from dry skin, which lacks oil."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. The skin reacts strongly to heat, rubbing and suction."
+    ],
+    [
+      "skin barrier",
+      "The outer layer of the skin, which keeps moisture in and keeps irritants out. When it is damaged, the skin stings, reddens and dries out."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "PIH",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ],
+    [
+      "patch test",
+      "Applying a little of the product to a small, hidden area (behind the ear or near the jawline) and checking after 24–48 hours that there is no redness, itching or swelling."
+    ],
+    [
+      "disinfection",
+      "Killing most of the bacteria on an instrument with a suitable product or with heat. Suitable for instruments that touch intact skin."
+    ]
+  ],
+  "sources": [
+    "Device guide from an international skincare company: ultrasonic scrubber, cleansing mode and infusion mode (background research)",
+    "Italian decree listing the devices permitted for beauty therapists (2015) and a technical sheet for the scrubber",
+    "Ministry of Health uniform specification for cosmetic treatment businesses (Israel, 2021): disinfection, sterilisation, single-use items and products",
+    "General device safety template from manufacturers' public instructions for use (background research, no wording copied)",
+    "Summary of the rules for superficial peels from the dermatology literature: combining with mechanical exfoliation on the same day calls for a mild acid and a short time"
+  ],
+  "reviewed": null
+}

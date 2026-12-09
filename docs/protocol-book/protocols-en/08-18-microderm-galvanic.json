@@ -1,0 +1,327 @@
+{
+  "id": "08-18-microderm-galvanic",
+  "chapter": 8,
+  "chapterTitle": "Devices: hydrodermabrasion, microdermabrasion, ultrasonic and dermaplaning",
+  "number": "8.18",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Microdermabrasion and galvanic",
+  "subtitle": "For congested skin: gentle exfoliation with the device, softening blockages with galvanic current on the negative pole, extractions, and closing on the positive pole. Always finish on the positive pole.",
+  "tags": [
+    "Depth: superficial",
+    "60 minutes",
+    "Care on darker skin",
+    "Every 3–4 weeks"
+  ],
+  "purpose": "To soften and empty blockages in oily, congested skin, and to finish with calm skin.",
+  "glance": [
+    [
+      "Time",
+      "60 minutes"
+    ],
+    [
+      "Depth",
+      "Superficial"
+    ],
+    [
+      "Skin types",
+      "Oily, congested"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Advanced, with training"
+    ]
+  ],
+  "what": {
+    "text": "After a gentle [[microdermabrasion]] pass, a [[galvanic]] device passes a weak electric current. On the negative pole, with an alkaline solution (the opposite of acidic), it softens the oil in the blockages ([[desincrustation]]). After [[extractions]], the positive pole infuses a calming water-based product ([[iontophoresis]]) and brings the skin back into balance.",
+    "why": "<b>The rule:</b> after negative, always finish on positive. The negative pole leaves the skin alkaline and soft, and the positive pole brings it back into balance. Only water-based products, because oil blocks the current."
+  },
+  "suits": [
+    "Oily skin with many blackheads",
+    "Blocked pores in the T-zone",
+    "Thick skin where manual extractions are difficult",
+    "Skin with no prominent visible capillaries"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no device treatments. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Active acne with red or pus-filled spots",
+      "Active [[rosacea]] or prominent dilated [[visible capillaries]]",
+      "Isotretinoin (Roaccutane) tablets for acne now or in the last six months: the skin is thin and injures easily",
+      "An active herpes sore (cold sore on the lip), an open wound, sunburn, a rash or an infection in the area",
+      "Warts in the area: the device can spread them",
+      "A peel, laser, waxing or injections in the area in the last two weeks",
+      "A tendency to [[keloids]]",
+      "A pacemaker or other electronic implant, a metal implant in the area, epilepsy, heart disease or uncontrolled blood pressure: do not use current",
+      "Reduced sensation in the area (diabetes, a damaged nerve): no current",
+      "Active cancer treatment: no current",
+      "Many metal dental fillings or a metal bridge: the current can leave a metallic taste, so the stricter column only, or no galvanic",
+      "Surgery in the area in the last six months, or silicone implants in the face"
+    ],
+    "why": "<b>Why:</b> the device abrades and suctions. On damaged, inflamed or very thin skin it makes the problem worse. In pregnancy and breastfeeding the skin reacts more strongly and is prone to pigmentation, and under this book's rules there are no device treatments then. Electric current is not used near electronic devices in the body or near metal.",
+    "adapt": [
+      "Blood-thinning medication or a clotting disorder: gentle pressure and suction only, and record it",
+      "Diabetes: work more gently, because sensation and healing are weaker. Uncontrolled diabetes: postpone",
+      "A mole or spot that has changed, bleeds or does not heal: go around it, and if it has changed, refer to a doctor",
+      "[[visible capillaries]] in the area: do not pass current over them"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide which group the client belongs to by the [[Fitzpatrick scale]], the thickness of her skin, its sensitivity and what came up in the consultation. When in doubt, work in the stricter column. In every column, the exact device settings always follow the manufacturer's instructions and your training.",
+    "who": {
+      "s": "Thin skin, visible capillaries, Fitzpatrick IV–VI with marks, metal dental fillings.",
+      "m": "Normal oily skin.",
+      "r": "Thick, oily skin that has already had the treatment with no reaction."
+    },
+    "rows": [
+      [
+        "No retinol or acids beforehand",
+        "7 days",
+        "5 days",
+        "3 days"
+      ],
+      [
+        "Microdermabrasion",
+        "One pass, gentle tip",
+        "One pass",
+        "One pass, a second in the T-zone"
+      ],
+      [
+        "Galvanic current",
+        "The manufacturer's lowest",
+        "Low, following the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Time on the negative pole",
+        "The manufacturer's shortest, only on the blockages",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Extraction time",
+        "Up to 5 minutes",
+        "Up to 10 minutes",
+        "Up to 15 minutes"
+      ],
+      [
+        "Positive pole at the end",
+        "Always",
+        "Always",
+        "Always"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "3–4 weeks",
+        "3 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> three stages (abrasion, current and extractions) add up. On thin or darker skin each one adds irritation, so in the stricter column every stage is short. The exact settings always follow the manufacturer and your training."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask about a pacemaker, implants, metal in the mouth, heart disease and epilepsy."
+      ],
+      [
+        "Before the treatment",
+        "Jewellery off. The microdermabrasion tip has been through [[sterilisation]], the electrodes are clean, and the gauze for the passive electrode is damp."
+      ]
+    ],
+    "why": "<b>Why jewellery off:</b> metal conducts current and concentrates it in one spot."
+  },
+  "equipment": [
+    "Microdermabrasion device with a sterilised tip",
+    "Galvanic device with a [[passive electrode]] and an active electrode",
+    "The manufacturer's alkaline desincrustation solution and calming water-based product",
+    "Damp gauze, gloves, skin antiseptic",
+    "Calming mask, SPF 50"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "devices"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and skin analysis",
+      "text": "The client fills in the {{form:general}} and the {{form:devices}}. You complete the {{form:skin-assessment}}, you go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Ask directly about a pacemaker, metal implants, metal in the mouth, heart disease and epilepsy.",
+      "why": "<b>Why every time:</b> medication, pregnancy and recent treatments change from visit to visit. Most problems happen because nobody asked.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the list applies, or the client is not sure whether she is pregnant: do not treat today."
+    },
+    {
+      "title": "Protection and cleansing",
+      "text": "Contact lenses out, jewellery and earrings off, hair tied back. Damp pads over the eyes. Remove make-up and cleanse twice.",
+      "illustration": "face-protect.svg",
+      "why": "<b>Why:</b> the eyes are the easiest area to injure in a device treatment. Jewellery gets in the way of movement, and with electrical devices it also conducts.",
+      "check": "The eyes are covered, and the skin is clean with no make-up."
+    },
+    {
+      "title": "Gentle microdermabrasion",
+      "text": "After cleansing and drying, one gentle pass following the column, with stretching and a continuous movement. Mainly in the T-zone.",
+      "illustration": "device-stretch.svg",
+      "why": "<b>Why gentle:</b> current and an alkaline solution come after the abrasion. Abrasion that is too strong before them causes burning.",
+      "check": "Light pink at most.",
+      "stop": "Strong pink: leave out the galvanic today."
+    },
+    {
+      "title": "Setting up the circuit",
+      "text": "Wrap the passive electrode in damp gauze, and the client holds it in her hand (or place it under her shoulder). Apply the desincrustation solution to the blocked areas.",
+      "why": "<b>Why damp gauze:</b> it passes the current evenly and prevents a hot spot in the hand.",
+      "check": "The gauze is damp, and the client is holding it firmly."
+    },
+    {
+      "title": "Negative pole: softening",
+      "text": "Place the active electrode on the skin and only then switch on, at the manufacturer's lowest current. Glide in a continuous movement over the blocked areas, for the manufacturer's time. Keep asking how it feels.",
+      "why": "<b>Why place it first:</b> switching on in the air and then placing it on the skin gives a small \"jolt\". Place it, then switch on. At the end, switch off and only then lift.",
+      "check": "The client feels a light tingling at most, and perhaps a slight metallic taste.",
+      "stop": "Burning, pain or heat in one spot: lower the current or stop."
+    },
+    {
+      "title": "Extractions",
+      "text": "Switch off the current before you lift the electrode. Put on gloves, with gauze over your fingers. Gentle pressure, up to 2 attempts per pore, for the time in the column.",
+      "why": "<b>Why it is easy now:</b> the oil has softened. Whatever does not come out easily even now, do not force.",
+      "check": "The blockages come out with gentle pressure.",
+      "stop": "Blood or pain: leave the pore alone."
+    },
+    {
+      "title": "Positive pole: closing",
+      "text": "Apply the calming water-based product. With the current switched off, change to the positive pole following the manufacturer. Place the electrode on the skin and only then switch on, and glide over the whole treated area. Switch off before you lift.",
+      "why": "<b>Why always:</b> the negative pole leaves the skin alkaline and irritated. The positive pole balances and calms it.",
+      "check": "The skin is calmer than after the extractions."
+    },
+    {
+      "title": "Finish and protection",
+      "text": "Apply antiseptic gently, then a calming mask, followed by a calming moisturiser and SPF 50. The client does not leave the salon without protection.",
+      "why": "<b>Why in winter too:</b> after exfoliation the protective layer is thinner, and sun in the first few days raises the risk of pigmentation.",
+      "check": "The skin is calm, pink at most, and protected. The client knows what to do at home."
+    },
+    {
+      "title": "Cleaning the device and records",
+      "text": "Clean the tip and put it through [[sterilisation]] following the manufacturer's instructions, change the filter, and wipe the tube and the handpiece. Clean and disinfect the electrodes. Record in the client file: the device and tip, the settings you chose, the areas, the number of passes and how the skin reacted.",
+      "why": "<b>Why:</b> anything that touched one client's skin does not pass to the next without cleaning, disinfection or sterilisation according to the type of instrument. The records are the starting point for the next treatment.",
+      "check": "Single-use items are in the bin, reusable parts have been cleaned, and the file is up to date."
+    }
+  ],
+  "mistakes": [
+    [
+      "Finishing on the negative pole",
+      "Always finish on the positive pole."
+    ],
+    [
+      "Lifting an electrode while the current is on",
+      "Switch off, then lift."
+    ],
+    [
+      "A product with oil under the current",
+      "Only water-based products."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"We will use a very weak current that softens the blockages. You may notice a metallic taste in your mouth. That is fine.\""
+    ],
+    [
+      "During",
+      "\"Keep holding the rod in your hand the whole time, and if there is any burning, tell me.\""
+    ],
+    [
+      "After",
+      "\"A spot or two in the next few days is normal. Do not squeeze.\""
+    ]
+  ],
+  "after": {
+    "items": [
+      "24 hours: no heavy make-up, sauna, swimming pool or hard exercise",
+      "3–5 days: no retinol, acids or home exfoliation",
+      "SPF 50 every day, and every two hours outdoors",
+      "Do not squeeze spots",
+      "A simple moisturiser twice a day"
+    ],
+    "why": "<b>What to expect:</b> light pinkness that fades within a few hours, and sometimes a feeling of tightness for up to three days. Peeling should not appear. If there is peeling, the treatment was too strong, and next time you lower the intensity."
+  },
+  "doctor": "Bruising, blisters, open sores, redness or swelling that does not go down after 48–72 hours, a new dark mark in the weeks after, or signs of infection (local heat, pus, pain that is getting worse): record it, photograph it and refer to a doctor. A small burn from the current as well (a red, painful spot or a blister): cool it, record it and refer to a doctor.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 3–4 weeks."
+      ],
+      [
+        "Step up slowly",
+        "Change only one stage at each treatment, following the manufacturer's instructions and your training."
+      ]
+    ],
+    "why": "<b>Records you must keep at every treatment:</b> the device, the tip or solutions, the settings you chose following the manufacturer, the number of passes and how the skin reacted."
+  },
+  "tip": "Explain the metallic taste in advance. A client who did not know about it gets a fright, and a client who knew simply smiles.",
+  "glossary": [
+    [
+      "microdermabrasion",
+      "Mechanical device exfoliation: a rough tip or a stream of crystals abrades the skin surface, and suction collects the dead cells."
+    ],
+    [
+      "galvanic",
+      "A device that passes a weak direct electric current through the skin. One pole softens blockages, and the other pole helps infuse a water-based product and calms the skin."
+    ],
+    [
+      "desincrustation",
+      "Softening blockages in the pores with galvanic current on the negative pole and an alkaline solution. The oil in the blockage softens and comes out easily."
+    ],
+    [
+      "extractions",
+      "Emptying blockages from the pores with gentle pressure from fingers wrapped in gauze."
+    ],
+    [
+      "iontophoresis",
+      "Infusing a water-based product with a weak galvanic current."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. The skin reacts strongly to heat, rubbing and suction."
+    ],
+    [
+      "visible capillaries",
+      "Small, dilated blood vessels that show through the skin as fine red lines. Suction, heat and rubbing make them worse."
+    ],
+    [
+      "keloids",
+      "Scars that keep growing and are raised above the skin. A client who is prone to them must be careful of any injury to the skin."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria and viruses on an instrument, for example with heat and pressure (autoclave). Stronger than disinfection."
+    ],
+    [
+      "passive electrode",
+      "The rod or plate that the client holds (or that lies under her shoulder) in a galvanic treatment. It closes the electrical circuit."
+    ]
+  ],
+  "sources": [
+    "American Academy of Dermatology information on microdermabrasion",
+    "Study on the number of passes and the skin barrier in microdermabrasion (PMC13184425)",
+    "Device guide from an international skincare company: crossing passes and contraindications (background research)",
+    "Ministry of Health uniform specification for cosmetic treatment businesses (Israel, 2021): disinfection, sterilisation, single-use items and products",
+    "General device safety template from manufacturers' public instructions for use (background research, no wording copied)",
+    "Device guide from an international skincare company: galvanic, poles and electrical contraindications (background research)",
+    "Italian decree listing the devices permitted for beauty therapists (Italy, 2015)"
+  ],
+  "reviewed": null
+}

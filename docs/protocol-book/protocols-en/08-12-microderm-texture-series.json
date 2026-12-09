@@ -1,0 +1,322 @@
+{
+  "id": "08-12-microderm-texture-series",
+  "chapter": 8,
+  "chapterTitle": "Devices: hydrodermabrasion, microdermabrasion, ultrasonic and dermaplaning",
+  "number": "8.12",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Microdermabrasion course for texture",
+  "subtitle": "For superficial texture: a planned course of six treatments, with a second pass that crosses the first. Never more than two passes.",
+  "tags": [
+    "Depth: superficial",
+    "45 minutes",
+    "Care on darker skin",
+    "Course: 6 treatments"
+  ],
+  "purpose": "To improve superficial texture gradually over a course, recorded with photographs.",
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Superficial"
+    ],
+    [
+      "Skin types",
+      "Superficial texture"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "Every 2–3 weeks"
+    ],
+    [
+      "Level",
+      "Advanced, with training"
+    ]
+  ],
+  "what": {
+    "text": "A course of 6 [[microdermabrasion]] treatments. From the third treatment, if the skin has responded well and following the column, you add a second pass that crosses the first: the first across, the second lengthways. This makes the exfoliation more even.",
+    "why": "<b>Why not three passes:</b> research has shown that a third pass added no improvement and damaged the skin barrier. What improves texture is the course and consistency, not another pass."
+  },
+  "suits": [
+    "Uneven, rough texture",
+    "Visible pores",
+    "Thick, dull skin",
+    "A client who is willing to commit to the course and to SPF"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no device treatments. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Active acne with red or pus-filled spots",
+      "Active [[rosacea]] or prominent dilated [[visible capillaries]]",
+      "Isotretinoin (Roaccutane) tablets for acne now or in the last six months: the skin is thin and injures easily",
+      "An active herpes sore (cold sore on the lip), an open wound, sunburn, a rash or an infection in the area",
+      "Warts in the area: the device can spread them",
+      "A peel, laser, waxing or injections in the area in the last two weeks",
+      "A tendency to [[keloids]]"
+    ],
+    "why": "<b>Why:</b> the device abrades and suctions. On damaged, inflamed or very thin skin it makes the problem worse. In pregnancy and breastfeeding the skin reacts more strongly and is prone to pigmentation, and under this book's rules there are no device treatments then.",
+    "adapt": [
+      "Blood-thinning medication or a clotting disorder: gentle pressure and suction only, and record it",
+      "Diabetes: work more gently, because sensation and healing are weaker. Uncontrolled diabetes: postpone",
+      "A mole or spot that has changed, bleeds or does not heal: go around it, and if it has changed, refer to a doctor",
+      "Depressed scars: explain that this is not the right treatment, and refer to a dermatologist",
+      "Fitzpatrick IV–VI: stricter column, one pass throughout the course, with no crossing pass"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide which group the client belongs to by the [[Fitzpatrick scale]], the thickness of her skin, its sensitivity and what came up in the consultation. When in doubt, work in the stricter column. In every column, the exact device settings always follow the manufacturer's instructions and your training.",
+    "who": {
+      "s": "Thin skin, Fitzpatrick IV–VI or a tendency to marks, visible capillaries.",
+      "m": "Normal to combination skin.",
+      "r": "Thick, rough skin that has had the first treatments with no reaction."
+    },
+    "rows": [
+      [
+        "No retinol or acids beforehand",
+        "7 days",
+        "5 days",
+        "3 days"
+      ],
+      [
+        "Treatment tip",
+        "Always the gentlest",
+        "Gentle, and after 2 good treatments medium is possible",
+        "Medium, and coarse only on the forehead, nose and chin"
+      ],
+      [
+        "Suction strength",
+        "The manufacturer's lowest",
+        "Low to medium, per the manufacturer",
+        "Medium, per the manufacturer"
+      ],
+      [
+        "Number of passes",
+        "One throughout the course",
+        "One, and a crossing pass from treatment 3",
+        "2 (crossing pass) from treatment 3"
+      ],
+      [
+        "Under the eyes",
+        "Do not treat",
+        "Gentle tip and light pressure",
+        "Gentle tip and light pressure"
+      ],
+      [
+        "When to stop",
+        "First pink",
+        "Light, even pink",
+        "Light, even pink"
+      ],
+      [
+        "Interval between treatments",
+        "3–4 weeks",
+        "2–3 weeks",
+        "2 weeks"
+      ],
+      [
+        "Sun protection afterwards",
+        "SPF 50 and avoiding the sun for a week",
+        "SPF 50 every day",
+        "SPF 50 every day"
+      ]
+    ],
+    "why": "<b>Why:</b> in thin or sensitive skin the protective layer is thin and the blood vessels are close to the surface, so any abrasion and suction is felt more and can leave redness, pinpoint bleeding or a dark mark ([[PIH]]). Thick, oily skin is more resilient and responds well to deeper work."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the treatment",
+        "No retinol or acids, following the column (3–7 days), no home exfoliation for a week before, and no facial waxing in the two weeks before."
+      ],
+      [
+        "Before every treatment",
+        "The tip has been cleaned and has gone through [[sterilisation]] following the manufacturer's instructions, and the filter has been changed."
+      ]
+    ],
+    "why": "<b>Why sterilisation:</b> the tip touches skin that has been abraded, so it must be clean and sterile. This is the rule in the hygiene specification this book follows (1.16) for an instrument that touches broken skin."
+  },
+  "equipment": [
+    "Microdermabrasion device (diamond or crystal)",
+    "Sterilised tips, new filters",
+    "Cleanser, degreasing product, eye pads",
+    "Hydrating serum, calming mask, SPF 50",
+    "Camera, with the same lighting at every treatment"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "devices",
+    "photo-consent"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and skin analysis",
+      "text": "The client fills in the {{form:general}} and the {{form:devices}}. You complete the {{form:skin-assessment}}, you go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Take a \"before\" photo with the same lighting at every treatment, only with the {{form:photo-consent}}. At the first treatment, plan the dates for the whole course together.",
+      "why": "<b>Why every time:</b> medication, pregnancy and recent treatments change from visit to visit. Most problems happen because nobody asked.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the list applies, or the client is not sure whether she is pregnant: do not treat today."
+    },
+    {
+      "title": "Protection and cleansing",
+      "text": "Contact lenses out, jewellery and earrings off, hair tied back. Damp pads over the eyes. Remove make-up and cleanse twice.",
+      "illustration": "face-protect.svg",
+      "why": "<b>Why:</b> the eyes are the easiest area to injure in a device treatment. Jewellery gets in the way of movement, and with electrical devices it also conducts.",
+      "check": "The eyes are covered, and the skin is clean with no make-up."
+    },
+    {
+      "title": "Cleansing and drying completely",
+      "text": "Degrease and dry completely.",
+      "check": "The skin is completely dry."
+    },
+    {
+      "title": "Test on a small area",
+      "text": "Start on the gentlest setting the manufacturer recommends, and make one short pass near the jawline or by the ear. Wait a moment and look.",
+      "why": "<b>Why:</b> this shows you how this skin reacts today, before you go over the whole face. \"Start low\" is a rule with every device.",
+      "check": "Light pink at most.",
+      "stop": "Red streaks, pinpoint bleeding, burning or pain: stop, and do not carry on with the same device today."
+    },
+    {
+      "title": "Stretching the skin and the pass",
+      "text": "First pass: one hand stretches the skin, the tip flat, continuous strokes across the face, area by area. Lift at the end of each stroke.",
+      "illustration": "device-stretch.svg",
+      "why": "<b>Why stretch:</b> slack skin is drawn into the tip, which causes red streaks and small bruises. The slower the movement, the deeper the exfoliation, so keep a steady speed.",
+      "check": "The tip is flat, the movement is smooth, and the skin is taut.",
+      "stop": "The skin is drawn into the tip or a red streak appears: stretch more or lower the suction."
+    },
+    {
+      "title": "Second, crossing pass (only following the column)",
+      "text": "If the skin is light pink at most, and following the column, make a second pass lengthways, so that it crosses the first. Leave it out on the cheeks and on thin areas.",
+      "illustration": "face-passes.svg",
+      "why": "<b>Why crossing:</b> two directions cover the skin more evenly than two passes in the same direction.",
+      "check": "The pink stays light and even.",
+      "stop": "Strong pink after the first pass: no second pass today."
+    },
+    {
+      "title": "Check the skin after every pass",
+      "text": "Look at each area after every pass.",
+      "illustration": "endpoint-microderm.html",
+      "why": "<b>Rule:</b> light, even pink is the end point. Red streaks or small pinpoint bleeds ([[petechiae]]) are a sign that the pressure or suction is too strong.",
+      "check": "Light, even pink.",
+      "stop": "Red streaks, pinpoint bleeding or burning: stop in that area at once."
+    },
+    {
+      "title": "Nourish",
+      "text": "Wipe away any residue, then a hydrating serum and a calming mask.",
+      "check": "The skin is moisturised and calm."
+    },
+    {
+      "title": "Finish and protection",
+      "text": "Calming moisturiser and SPF 50. The client does not leave the salon without protection.",
+      "why": "<b>Why in winter too:</b> after exfoliation the protective layer is thinner, and sun in the first few days raises the risk of pigmentation.",
+      "check": "The skin is calm, pink at most, and protected. The client knows what to do at home."
+    },
+    {
+      "title": "Cleaning the device and records",
+      "text": "Clean the tip and put it through [[sterilisation]] following the manufacturer's instructions, change the filter, and wipe the tube and the handpiece. Take an \"after\" photo with the same lighting. Record in the client file: the device and tip, the settings you chose, the areas, the number of passes and how the skin reacted.",
+      "why": "<b>Why:</b> anything that touched one client's skin does not pass to the next without cleaning, disinfection or sterilisation according to the type of instrument. The records are the starting point for the next treatment.",
+      "check": "Single-use items are in the bin, reusable parts have been cleaned, and the file is up to date."
+    }
+  ],
+  "mistakes": [
+    [
+      "A third pass \"to speed things up\"",
+      "Two passes at most. The third damages the barrier."
+    ],
+    [
+      "Stopping the course halfway and starting again",
+      "A continuous course with regular intervals."
+    ],
+    [
+      "Not taking a photo",
+      "Without photographs, the gradual improvement cannot be seen."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This is a course. After one treatment your skin is smooth, but the change in texture builds up over six.\""
+    ],
+    [
+      "During",
+      "\"Now a second pass, in the other direction.\""
+    ],
+    [
+      "After",
+      "\"We will compare photos at the fourth treatment. In the meantime, sunscreen every morning.\""
+    ]
+  ],
+  "after": {
+    "items": [
+      "24 hours: no heavy make-up, sauna, swimming pool or hard exercise",
+      "3–5 days: no retinol, acids or home exfoliation",
+      "SPF 50 every day, and every two hours outdoors",
+      "A simple moisturiser twice a day"
+    ],
+    "why": "<b>What to expect:</b> light pinkness that fades within a few hours, and sometimes a feeling of tightness for up to three days. Peeling should not appear. If there is peeling, the treatment was too strong, and next time you lower the intensity."
+  },
+  "doctor": "Bruising, blisters, open sores, redness or swelling that does not go down after 48–72 hours, a new dark mark in the weeks after, or signs of infection (local heat, pus, pain that is getting worse): record it, photograph it and refer to a doctor.",
+  "series": {
+    "cards": [
+      [
+        "6 treatments",
+        "One every 2–3 weeks, then monthly maintenance."
+      ],
+      [
+        "Photos",
+        "At the first, fourth and last treatment, with the same lighting and from the same angle."
+      ]
+    ],
+    "why": "<b>Records you must keep at every treatment:</b> the device, the tip or solutions, the settings you chose following the manufacturer, the number of passes and how the skin reacted."
+  },
+  "tip": "Book all six appointments at the first treatment. A course booked one appointment at a time is often broken off halfway.",
+  "glossary": [
+    [
+      "microdermabrasion",
+      "Mechanical device exfoliation: a rough tip or a stream of crystals abrades the skin surface, and suction collects the dead cells."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. The skin reacts strongly to heat, rubbing and suction."
+    ],
+    [
+      "visible capillaries",
+      "Small, dilated blood vessels that show through the skin as fine red lines. Suction, heat and rubbing make them worse."
+    ],
+    [
+      "keloids",
+      "Scars that keep growing and are raised above the skin. A client who is prone to them must be careful of any injury to the skin."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "PIH",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria and viruses on an instrument, for example with heat and pressure (autoclave). Stronger than disinfection."
+    ],
+    [
+      "petechiae",
+      "Small red blood spots under the skin, from tiny blood vessels that have been damaged. In a device treatment this is a sign that the pressure or suction is too strong."
+    ]
+  ],
+  "sources": [
+    "American Academy of Dermatology information on microdermabrasion",
+    "Study on the number of passes and the skin barrier in microdermabrasion (PMC13184425)",
+    "Device guide from an international skincare company: crossing passes and contraindications (background research)",
+    "Ministry of Health uniform specification for cosmetic treatment businesses (Israel, 2021): disinfection, sterilisation, single-use items and products",
+    "General device safety template from manufacturers' public instructions for use (background research, no wording copied)"
+  ],
+  "reviewed": null
+}
