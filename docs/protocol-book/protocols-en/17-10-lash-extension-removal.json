@@ -1,0 +1,274 @@
+{
+  "id": "17-10-lash-extension-removal",
+  "chapter": 17,
+  "chapterTitle": "Lashes",
+  "number": "17.10",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Professional lash extension removal",
+  "subtitle": "For any reason: a cream or gel remover that stays where you put it, away from the surface of the eye, with no pulling and no pressure on the eyelid.",
+  "tags": [
+    "Depth: on the lash, no contact with the eye",
+    "20–40 minutes",
+    "Everyone",
+    "As needed"
+  ],
+  "what": {
+    "text": "In a professional removal you dissolve the adhesive with a cream or gel [[adhesive remover]], which stays where it is applied. Wait as the manufacturer directs and slide the extensions off the lash without pulling. A client who pulls them off herself loses natural lashes with them.",
+    "why": "<b>Why it works:</b> the remover softens the adhesive until the extension slides off by itself. A liquid remover runs into the eye, so cream or gel is preferred. In a series of complications, remover that got into the eye caused inflammation, and pressure on the eyelid during removal caused bleeding in the conjunctiva."
+  },
+  "suits": [
+    "A client who wants to stop or take a break (17.15)",
+    "A set that was attached incorrectly (17.14)",
+    "Mild itching or redness that started after attaching, when the eye itself is not painful",
+    "A client whose doctor has asked her to remove the extensions before eye treatment",
+    "Pregnancy and breastfeeding: only after a conversation"
+  ],
+  "contra": {
+    "items": [
+      "Pain in the eye, sensitivity to light, blurred vision or discharge: do not start a long removal. Refer her to an eye doctor or A&E now, and the doctor will decide",
+      "An eyelid so swollen that you cannot work on it without pressure: do not remove. Refer her",
+      "A liquid remover near the eye: do not use it"
+    ],
+    "why": "<b>Why:</b> when the eye itself shows signs of injury, every minute of work near the eye delays medical treatment. And pressure on a swollen eyelid makes it worse.",
+    "adapt": [
+      "Allergy to the adhesive with mild swelling of the eyelid: remove as quickly and gently as possible, then refer her to a doctor",
+      "A sensitive eye: cream remover, a small amount, and a pad that covers the lower lashes well",
+      "Extensions attached elsewhere with an unknown adhesive: a longer waiting time, following the remover manufacturer, and check each extension before sliding it off",
+      "Pregnancy and breastfeeding: only after a conversation. A ventilated room, lying with the head slightly raised, and cream or gel only"
+    ]
+  },
+  "adjust": {
+    "intro": "The group is decided by the condition of the eye and eyelid and by the reason for removal, from the {{form:brows-lashes}}. The [[Fitzpatrick scale]] matters for irritation of the skin around the eye.",
+    "who": {
+      "s": "An irritated or slightly swollen eyelid, suspected allergy to the adhesive, a sensitive eye, pregnancy and breastfeeding.",
+      "m": "A routine removal, a healthy eye.",
+      "r": "Removing a set you attached yourself, a healthy eye."
+    },
+    "rows": [
+      [
+        "Type of remover",
+        "Cream",
+        "Cream or gel",
+        "Cream or gel"
+      ],
+      [
+        "Amount",
+        "Minimal, on the base only",
+        "A little",
+        "A little"
+      ],
+      [
+        "Waiting time",
+        "Per the manufacturer, never shortened",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Pressure on the eyelid",
+        "None",
+        "None",
+        "None"
+      ],
+      [
+        "After removal",
+        "Gentle cleansing, and a referral if there is a reaction",
+        "Gentle cleansing",
+        "Gentle cleansing"
+      ]
+    ],
+    "why": "<b>Why:</b> on an irritated eyelid every extra product irritates more, so use a minimal amount. Pressure is never allowed, because the eye lies under the eyelid."
+  },
+  "prep": {
+    "cards": [
+      [
+        "In the consultation",
+        "Why she wants the extensions removed, whether there is pain, itching, redness or swelling, and when the set was attached."
+      ],
+      [
+        "Preparation",
+        "The client takes out her [[contact lenses]] and lies down. Good ventilation."
+      ]
+    ],
+    "why": "<b>Why ask about pain:</b> pain in the eye is a sign to refer her now, not to remove."
+  },
+  "equipment": [
+    "A cream or gel [[adhesive remover]], in date",
+    "Gel pads or under-eye pads",
+    "Fine sticks and disposable brushes",
+    "Tweezers after [[high-level disinfection]]",
+    "Oil-free lash cleanser",
+    "Damp pads",
+    "A bottle of [[sterile eyewash solution]], within reach and ready for immediate use"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "brows-lashes",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and checking",
+      "text": "The client fills in the {{form:general}}, the {{form:brows-lashes}} and the {{form:treatment-consent}}. Look at the eye and eyelid, and ask about pain, blurred vision and sensitivity to light.",
+      "why": "<b>Why check the eye first:</b> if there are signs of injury to the eye, removal waits for a doctor.",
+      "check": "The eye is not painful and vision is not blurred.",
+      "stop": "Pain, blurred vision, sensitivity to light or discharge: refer her now."
+    },
+    {
+      "title": "Pad under the eye",
+      "text": "With her eyes closed, place a [[gel pad]] that covers the lower lashes, on the skin and not on the eye.",
+      "why": "<b>Why cover well:</b> the pad catches any drop of remover that runs down, before it reaches the rim of the eye.",
+      "check": "The pad is in place and the client cannot feel it on her eye."
+    },
+    {
+      "title": "Remover on the base",
+      "text": "With a fine stick, apply cream or gel remover to the base of the extensions, from above, without reaching the rim of the eyelid. Work in small sections.",
+      "why": "<b>Why from above:</b> the remover stays on the adhesive points and is not smeared on the rim of the eyelid, and any excess collects on the pad and does not reach the rim of the eye.",
+      "check": "Remover on the base of the extensions only.",
+      "stop": "Tears, burning, or the eye opens: take the remover off and rinse following 17.16."
+    },
+    {
+      "title": "Waiting and sliding off",
+      "text": "Wait as the manufacturer directs. Slide each extension off with a stick or tweezers, from the base outwards. An extension that does not move: a little more remover and more waiting, not pulling.",
+      "why": "<b>Why not pull:</b> pulling tears out the natural lash and presses on the eyelid.",
+      "check": "All the extensions are off, and the natural lashes are intact."
+    },
+    {
+      "title": "Cleansing and finishing",
+      "text": "Clean the remaining remover off the lashes with damp pads and an oil-free cleanser, from the base outwards, over the pad. Remove the pad, and she opens her eyes.",
+      "why": "<b>Why clean well:</b> remover left on the lash irritates the eye in the hours afterwards.",
+      "check": "The lashes are clean and the eye is calm."
+    },
+    {
+      "title": "Records and advice",
+      "text": "Record the reason, the condition of the natural lashes, and whether she was referred. Recommend a break (17.15) if the lashes have thinned.",
+      "why": "<b>Why record the reason:</b> an allergy to the adhesive matters for any future extension treatment.",
+      "check": "The records are complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "Gentle cleansing of the lash line every day",
+      "No rubbing",
+      "Redness, itching or swelling that does not pass: see a doctor",
+      "If the reason was a reaction: no extensions again before it has been investigated"
+    ],
+    "why": "<b>Why cleanse even without extensions:</b> after a period with extensions, the base of the lashes needs a few days to recover. Cleansing helps."
+  },
+  "doctor": "Refer to an eye doctor or A&E if there is: pain in the eye, sensitivity to light, blurred vision, redness that does not pass, discharge, or a feeling of something in the eye that does not go away. Swelling, itching and redness of the eyelids in the hours or days afterwards (suspected allergy to the adhesive): her GP the same day, or NHS 111 (NHS 24 in Scotland). Remove the extensions only if it can be done safely and without irritating the eye; otherwise refer her as she is.",
+  "series": {
+    "cards": [
+      [
+        "After removal",
+        "If she wants extensions again: only when the eyelid and lashes are healthy. After a reaction, only after it has been investigated."
+      ],
+      [
+        "Records you must keep",
+        "Reason, remover, time, condition of the lashes and the eye, referral."
+      ]
+    ],
+    "why": "<b>Why the condition of the lashes:</b> it decides what you can offer next time."
+  },
+  "tip": "Offer professional removal free or for a token price to your clients who want to stop. A client who pulls them off herself comes back with gaps in her lash line, and a client whose extensions you removed gently comes back when she wants a new set.",
+  "glossary": [
+    [
+      "adhesive remover",
+      "A cream or gel product that dissolves extension adhesive. It stays where it is applied, so it is safer near the eye than a liquid remover."
+    ],
+    [
+      "gel pad",
+      "A thin gel pad placed over the lower lashes while you work on the upper lashes. It must sit on the skin and not touch the eye itself."
+    ],
+    [
+      "chemical eye irritation",
+      "Irritation and inflammation of the surface of the eye when adhesive, remover or another product gets into it. The signs: redness, pain, watering, sensitivity to light, blurred vision. This is for a doctor."
+    ],
+    [
+      "contact lenses",
+      "Lenses worn on the surface of the eye. Take them out before any chemical treatment or adhesive work near the eye, because product or vapour trapped underneath irritates the eye."
+    ],
+    [
+      "cyanoacrylate adhesive",
+      "The adhesive used for lash extensions. It cures with the moisture in the air and gives off vapour. The main suspect in allergy is the formaldehyde it releases."
+    ],
+    [
+      "high-level disinfection",
+      "The disinfection that the hygiene specification requires for tools that touch skin that may not be intact, such as tweezers. By heat or by a product, following the manufacturer. A tool that has touched blood goes for sterilisation."
+    ],
+    [
+      "sterile eyewash solution",
+      "Sterile saline for rinsing the eyes. A sealed, in-date bottle is always on the trolley for every lash or brow treatment."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest and burns quickly, type VI the darkest. The darker the skin, the more easily irritation leaves a mark."
+    ]
+  ],
+  "purpose": "To remove extensions without tearing out natural lashes, and without remover or pressure harming the eye.",
+  "sources": [
+    "Amano and colleagues, 2012: 107 cases of eye complications from lash extensions (adhesive, remover, pads, removal under pressure)",
+    "Review on lash extensions and dry eye: formaldehyde in adhesive, demodex and debris on the lash line",
+    "US Food and Drug Administration, safety page on eye-area cosmetics: lash and brow tints and eye injuries, extensions and adhesives",
+    "Accepted professional knowledge not verified in an open source (flagged for professional review): cream or gel remover is preferable to liquid near the eye"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "20–40 minutes"
+    ],
+    [
+      "Depth",
+      "On the lash, no contact with the eye"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation"
+    ],
+    [
+      "Frequency",
+      "As needed"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Liquid remover",
+      "Cream or gel only."
+    ],
+    [
+      "Pulling an extension that will not move",
+      "More remover and more waiting."
+    ],
+    [
+      "Pressing on the eyelid to steady it",
+      "Steady your hand on the forehead and the cheek, not on the eye."
+    ],
+    [
+      "Removing when the eye is painful",
+      "Refer her now."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Is your eye painful, or is your vision blurred? If so, a doctor comes first.\""
+    ],
+    [
+      "During",
+      "\"This is a cream that dissolves the adhesive. You should not feel any pulling.\""
+    ],
+    [
+      "After",
+      "\"All the extensions came off without pulling. A few weeks' break gives your lashes time to renew.\""
+    ]
+  ]
+}
