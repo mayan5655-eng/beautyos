@@ -1,0 +1,337 @@
+{
+  "id": "15-16-first-brazilian",
+  "chapter": 15,
+  "chapterTitle": "Waxing and sugaring",
+  "number": "15.16",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "First Brazilian",
+  "subtitle": "A client's first visit for hair removal in the intimate area. It includes setting expectations, preparing her for the pain and the positions, and a home care pack.",
+  "tags": [
+    "Depth: skin surface",
+    "45–60 minutes",
+    "All skin types, with care on darker skin",
+    "First time"
+  ],
+  "what": {
+    "text": "The first visit is longer than a regular Brazilian, because part of it is a conversation. Explain what will happen, how much it hurts, which positions there will be and how the skin will look over the next few days. The technique is that of 15.14. A client having her first wax ever, or with darker skin, is treated in the stricter column.",
+    "why": "<b>Why set expectations:</b> the first time, the skin is not yet used to the hair being pulled out, and hair that has been shaved for years comes out thick and strong. A client who knows this in advance does not lose heart and does not give up on the second appointment."
+  },
+  "suits": [
+    "A client who has never had hair removal in the intimate area",
+    "A client who has moved from shaving or hair removal cream",
+    "A client who is worried about pain",
+    "Darker skin, in the stricter column only"
+  ],
+  "contra": {
+    "items": [
+      "Broken, irritated or sunburnt skin, or a rash on the area: do not treat the area",
+      "Warts, [[molluscum]], a cold sore, spots with pus or a raised mole: skip the spot, and if they are spread out, do not treat",
+      "[[isotretinoin (e.g. Roaccutane)]] now or in the last six months, or prescription [[retinoids]] on the area: no wax (see 15.25 and 15.24)",
+      "Waxing on the same area in the last 24 hours, or an acid peel or microdermabrasion in the last few days: postpone until the skin is completely calm (see 15.24)",
+      "Chemotherapy, radiotherapy or treatment that suppresses the immune system: no waxing",
+      "Sores, blisters, warts or lumps in the pubic or genital area: do not treat, and refer her to her GP",
+      "Never apply wax to a [[mucous membrane]]"
+    ],
+    "why": "<b>Why:</b> wax grips the skin too, not only the hair. On thin, broken or irritated skin it takes off a whole layer of skin, and over warts or an infection it spreads them across the whole area.",
+    "adapt": [
+      "Darker skin or a tendency to marks: only [[hard wax]] with oil, no second pass, and care against marks (15.38)",
+      "Period: you can treat if the client prefers and is using a tampon or menstrual cup. The skin is more sensitive on these days, so work in the stricter column",
+      "Pregnancy, the pill or hormone treatment: the skin is more sensitive. Start with a small test spot and work in the stricter column",
+      "Diabetes, blood thinners, antibiotics or steroids recently: skin that is injured or bleeds easily. Small pieces and the stricter column (see 15.27)"
+    ]
+  },
+  "adjust": {
+    "intro": "First decide which group the client belongs to, by the [[Fitzpatrick scale]], the consultation form and what you see on the area. When in doubt, work in the stricter column. The first treatment always starts with care, in every column.",
+    "who": {
+      "s": "Darker skin ([[Fitzpatrick scale]] IV–VI), thin or sensitive skin, a tendency to marks or ingrown hairs, [[rosacea]] or [[capillaries]], pregnancy, and a client having her first wax.",
+      "m": "Fair to medium skin (Fitzpatrick II–III), with no particular sensitivity, who has been waxed before with no unusual reaction.",
+      "r": "Thick skin, a regular waxing client whose records you have, with no reaction at all in the past."
+    },
+    "rows": [
+      [
+        "Test beforehand",
+        "A small spot at the first treatment, and carry on only if the skin is calm",
+        "A small spot at the first treatment",
+        "Only if something has changed on the consultation form"
+      ],
+      [
+        "Wax temperature",
+        "At the low end of the manufacturer's range. Test on the wrist before every area",
+        "As the manufacturer says. Test on the wrist before you start",
+        "As the manufacturer says. Test on the wrist before you start"
+      ],
+      [
+        "Type of wax",
+        "Hard only",
+        "Hard only",
+        "Hard"
+      ],
+      [
+        "Piece size",
+        "Very narrow",
+        "Narrow",
+        "Narrow"
+      ],
+      [
+        "Going over the same spot again",
+        "No. Leftover hairs with tweezers",
+        "Once at most, with oil",
+        "Once at most, with oil"
+      ],
+      [
+        "Extent",
+        "On darker skin or a first wax ever: an extended bikini, and a full Brazilian at the next appointment",
+        "As agreed, without the back",
+        "As agreed"
+      ],
+      [
+        "Restrictions afterwards",
+        "Two days with no heat, exercise, swimming pool, sea or sex, and loose clothing",
+        "24 hours with no heat, exercise, swimming pool or sex",
+        "24 hours with no heat, exercise, swimming pool or sex"
+      ]
+    ],
+    "why": "<b>Why:</b> the skin in the pubic area is thin, warm and moist, and under constant friction. On darker skin any irritation here leaves a mark ([[PIH]]) that is very hard to shift, so the stricter column is almost always the starting point."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Send a message: no shaving for a few weeks, come after a shower, and consider not booking in the days before her period."
+      ],
+      [
+        "Before you start",
+        "A conversation of a few minutes while the client is still dressed. Answer every question before she undresses."
+      ]
+    ],
+    "why": "<b>Why not in the days before her period:</b> many women's skin is more sensitive then. For a first-time client it is better to meet the treatment when she is less sensitive."
+  },
+  "equipment": [
+    "Hard wax heated as the manufacturer says",
+    "Disposable spatulas, a new spatula for every dip",
+    "Disposable gloves (nitrile), several pairs",
+    "Skin antiseptic, pre-wax oil and a wax residue remover",
+    "Small scissors for trimming, disinfected tweezers",
+    "Disposable couch roll, a towel for covering, disposable knickers if the client wants them",
+    "A hand mirror, a cold compress and a fragrance-free soothing product",
+    "Home care pack: an instruction sheet and, if you give one, a fragrance-free soothing product"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "hair-removal",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and the {{form:hair-removal}}, and signs the {{form:treatment-consent}}. For a first Brazilian, go through every question on the hair-removal form together, do not just hand her the form.",
+      "why": "<b>Why every time:</b> medicines, creams and the condition of the skin change from visit to visit. A new retinoid or acne tablets turn a normal wax into skin lifting.",
+      "check": "The form is complete and signed, and there is nothing from the \"when not to treat\" list.",
+      "stop": "The client is starting an acne medicine, is using a prescription product on the area, or is not sure what she is taking: no wax today."
+    },
+    {
+      "title": "The conversation beforehand",
+      "text": "Explain while she is still dressed: what will be removed, which positions, how long, and that she can stop at any moment. Say honestly that the first time hurts more, and that the pain is brief and settles straight away when you press.",
+      "why": "<b>Why while she is dressed:</b> talking about positions when the client is already undressed feels like pressure. Dressed, she asks freely.",
+      "check": "The client knows what will happen and has asked what she wanted to."
+    },
+    {
+      "title": "Agreeing the line",
+      "text": "Show the client, with a mirror or a drawing, exactly what extent you will do today, and that the first time it is better to start small. Write it on her record card. Explain each position before you ask for it, and ask before every touch. The client can stop at any moment.",
+      "why": "<b>Why before and not during:</b> in an intimate area, clear agreement beforehand prevents awkwardness and complaints. Hair that has been removed does not come back the same day.",
+      "check": "The client has confirmed in her own words what is being removed, and her agreement is written down."
+    },
+    {
+      "title": "Gloves and trimming",
+      "text": "Wash your hands and put on new gloves. Trim long hair with scissors to a length of about one centimetre. Explain to her that this is part of the treatment, and why.",
+      "why": "<b>Why trim:</b> long hair tangles in the wax and is tugged before it is pulled out, and that is what hurts. At this length the wax wraps around it and takes it out cleanly.",
+      "check": "The hair is an even length, and the gloves are intact.",
+      "stop": "A glove has torn or touched a surface that is not clean: change it."
+    },
+    {
+      "title": "Cleansing and antisepsis",
+      "text": "Clean the area with [[skin antiseptic]] and wait for it to dry completely.",
+      "why": "<b>Why wait for it to dry:</b> the hygiene specification this book follows (1.16) calls for skin antisepsis before hair removal. On damp or oily skin the wax slides and does not grip the hair.",
+      "check": "The skin is clean and dry, with no cream, deodorant or sweat on it.",
+      "stop": "You see an open wound, a rash, warts or spots with pus: skip the spot, and if it is spread over the whole area, do not treat today."
+    },
+    {
+      "title": "Testing the wax temperature",
+      "text": "Dip a new spatula. Test first on the inside of your own wrist, then on a small spot on the client. The temperature as the manufacturer says. The first time, also test on the inner thigh before the area itself.",
+      "why": "<b>Why twice:</b> most waxing burns happen when the wax is too hot. Your wrist picks this up before the client is hurt, and the spot on her shows how her skin reacts.",
+      "check": "The wax is warm and pleasant, spreads easily and does not drip from the spatula.",
+      "stop": "The wax is too hot on your wrist or the client flinches: wait for it to cool and test again."
+    },
+    {
+      "title": "Removing slowly, with breathing",
+      "text": "As in 15.14, in the stricter column. Before every pull say \"deep breath\", and pull as she breathes out. Press straight after every pull.",
+      "why": "<b>Why breathing:</b> when she breathes out the muscles are relaxed and the client does not tense up. Pulling while she is tensed moves the skin and hurts more.",
+      "check": "The client is breathing and cooperating.",
+      "stop": "Crying, trembling or a request to stop: stop. Offer only to finish the side you have already started, so it looks even, and book the rest. If she does not want to, finish here."
+    },
+    {
+      "title": "Checking together",
+      "text": "Finish single hairs with disinfected tweezers. Give the client a hand mirror and check together that the line is as agreed.",
+      "why": "<b>Why check together:</b> the client sees the result before she gets dressed, and if something is missing you fix it straight away rather than in a complaint on the phone.",
+      "check": "The client has seen it and the line is as agreed."
+    },
+    {
+      "title": "Soothing",
+      "text": "Change your gloves. Remove residue with wax remover, put a cool compress on if the area is hot, and apply a fragrance-free soothing product.",
+      "why": "<b>Why fragrance-free:</b> the follicles are open after removal. Fragrance and alcohol get into them and sting, and sticky wax residue attracts dirt.",
+      "check": "The skin is free of residue and the redness is starting to settle.",
+      "stop": "A spot that is shiny, moist or especially sore: this is [[skin lifting]]. Do not touch it again, cool it and cover it, and write it down."
+    },
+    {
+      "title": "Home care pack and explanation",
+      "text": "Give her an instruction sheet for home (15.39) and go through it together: the first 24 hours, when to exfoliate, and what the warning signs are.",
+      "why": "<b>Why go through it together:</b> most reactions after a first Brazilian come from a swimming pool, exercise or tight clothing that same evening. A client who understands why sticks to it.",
+      "check": "The client knows what to do and what not to do, and when to contact you."
+    }
+  ],
+  "after": {
+    "items": [
+      "24 hours with no sauna, swimming pool, sea, hot bath or exercise that makes you sweat",
+      "Cotton underwear and loose clothing, with no friction",
+      "No sex for 24 hours",
+      "Do not scratch or touch the area. Wash with lukewarm water only",
+      "Gentle exfoliation only after a few days, and then regularly against ingrown hairs",
+      "Redness and small bumps in the first few hours are a normal reaction"
+    ],
+    "why": "<b>Why:</b> the pubic area is warm, moist and under friction all the time, and the follicles are open after removal. That is the combination that causes [[folliculitis]], so the first 24 hours matter most."
+  },
+  "doctor": "Refer her to her GP, or NHS 111 (NHS 24 in Scotland) if it is urgent, if any of these appear: spreading redness, pus, heat, or a painful lump that is getting bigger (possible abscess). A blister after a burn. An itchy rash that spreads. Sores, blisters or lumps in the genital area that you saw before or after the treatment.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Book the second appointment when the hair grows back. Many clients find it more bearable."
+      ],
+      [
+        "Records you must keep",
+        "At every treatment: the area, the type of wax, the temperature as the manufacturer says, how the skin reacted and what you recommended for home. What you explained, how she coped with the pain, and the extent you agreed."
+      ]
+    ],
+    "why": "<b>Why record the pain:</b> at the second appointment you will know whether to slow down or whether you can extend the area."
+  },
+  "tip": "Send a short message the next day: \"How is your skin this morning?\". A client after her first Brazilian does not always know whether what she sees is normal, and one question from you catches a problem early and builds trust.",
+  "glossary": [
+    [
+      "molluscum",
+      "Small skin-coloured bumps with a tiny dip in the middle, caused by a virus. They spread by touch, and wax or thread spreads them across the whole area."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "An oral medicine for severe acne. It dries and thins the skin all over the body, even where no change can be seen."
+    ],
+    [
+      "retinoids",
+      "Vitamin A ingredients that speed up skin renewal: retinol in cosmetics, and stronger prescription products. Skin using them is thinner, and wax can lift it."
+    ],
+    [
+      "mucous membrane",
+      "The moist, thin skin at the openings of the body, such as the inside of the lips or the opening of the vagina. There is no hair on it to treat, and wax never touches it."
+    ],
+    [
+      "hard wax",
+      "Wax that hardens on the skin and wraps around the hair. It grips the hair more than the skin, and is removed without a strip. Suits small, sensitive areas and short or thick hair."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ],
+    [
+      "capillaries",
+      "Very fine blood vessels that show through the skin as red or purple lines, on the face or legs."
+    ],
+    [
+      "PIH",
+      "A dark mark left after irritation, inflammation or injury to the skin. Common on darker skin and can last for months."
+    ],
+    [
+      "skin antiseptic",
+      "A product that removes bacteria from the surface of the skin before the treatment. Apply it and wait for it to dry completely before you start."
+    ],
+    [
+      "folliculitis",
+      "Inflammation at the opening of the hair follicle. It looks like small spots, red or white-headed, around the hairs. It usually appears a day or two after hair removal."
+    ],
+    [
+      "skin lifting",
+      "When the wax takes off a layer of the skin itself, not only hair. The skin is left pink, shiny and sensitive, and sometimes moist. On darker skin it can leave a mark."
+    ]
+  ],
+  "purpose": "For the client to leave her first Brazilian with no surprises, no bad reaction, and knowing what to do over the following days.",
+  "sources": [
+    "A professional guide to Brazilian waxing (background research only): gloves, trimming the hair, working from the outside in, positions and a final check",
+    "Professional manufacturers' waxing guides (background research only, no wording copied): hard versus soft wax, testing the temperature on the wrist, supporting the skin",
+    "California Board of Barbering and Cosmetology waxing safety guidance: contraindications, no double dipping, gloves",
+    "Ministry of Health uniform specification for item 1.4a (Israel, 2026): skin antisepsis before hair removal, single-use wax, sugar and strips, disinfecting waxing equipment, gloves",
+    "A survey of pubic hair removal methods and their complications (PMC6196448)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45–60 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface"
+    ],
+    [
+      "Skin types",
+      "All, with care on darker skin"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "The first time, then as in 15.14"
+    ],
+    [
+      "Level",
+      "Experienced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Explaining the positions when the client is already on the couch",
+      "Explain while she is still dressed."
+    ],
+    [
+      "Saying \"it does not hurt at all\"",
+      "Say honestly that the first time hurts more, and that it is brief."
+    ],
+    [
+      "Doing everything at the first visit on darker skin",
+      "Start small and extend at the next appointment."
+    ],
+    [
+      "Sending her home without written instructions",
+      "A home care sheet, and go through it together."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"The first time hurts more, but each pull takes a second and I press straight away. At any moment you can say stop.\""
+    ],
+    [
+      "During",
+      "\"Deep breath, and now breathe out. Perfect, that side is done.\""
+    ],
+    [
+      "After",
+      "\"This is the sheet for home. Tomorrow morning I will message you to ask how your skin is, and if anything looks unusual to you, message me and we will book a time for me to see it.\""
+    ]
+  ]
+}

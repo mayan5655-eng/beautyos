@@ -1,0 +1,336 @@
+{
+  "id": "15-15-hollywood",
+  "chapter": 15,
+  "chapterTitle": "Waxing and sugaring",
+  "number": "15.15",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Hollywood",
+  "subtitle": "Full removal of the hair in the pubic area, including the back, between the buttocks. It adds positions that need explanation, modesty and clear consent at every stage.",
+  "tags": [
+    "Depth: skin surface",
+    "45–60 minutes",
+    "All skin types, with care on darker skin",
+    "When the hair grows back"
+  ],
+  "what": {
+    "text": "A Hollywood is a Brazilian (15.14) plus the back area: the cleft between the buttocks and around the anus. For the back you change to a different position, and the client parts her buttock with her own hand to stretch the skin. Work with [[hard wax]] in small pieces.",
+    "why": "<b>Why a consent script:</b> the back area is the part clients are most embarrassed about. When they know in advance what you will ask and why, they cooperate and are not alarmed."
+  },
+  "suits": [
+    "A client who wants full removal at the front and the back",
+    "A client who has already had a Brazilian with no reaction",
+    "Darker skin, in the stricter column only",
+    "A client with hair in the back area that makes her uncomfortable"
+  ],
+  "contra": {
+    "items": [
+      "Broken, irritated or sunburnt skin, or a rash on the area: do not treat the area",
+      "Warts, [[molluscum]], a cold sore, spots with pus or a raised mole: skip the spot, and if they are spread out, do not treat",
+      "[[isotretinoin (e.g. Roaccutane)]] now or in the last six months, or prescription [[retinoids]] on the area: no wax (see 15.25 and 15.24)",
+      "Waxing on the same area in the last 24 hours, or an acid peel or microdermabrasion in the last few days: postpone until the skin is completely calm (see 15.24)",
+      "Chemotherapy, radiotherapy or treatment that suppresses the immune system: no waxing",
+      "Sores, blisters, warts or lumps in the pubic or genital area: do not treat, and refer her to her GP",
+      "Never apply wax to a [[mucous membrane]]",
+      "Prominent haemorrhoids, a fissure or a sore near the anus: do not work on the back area"
+    ],
+    "why": "<b>Why:</b> wax grips the skin too, not only the hair. On thin, broken or irritated skin it takes off a whole layer of skin, and over warts or an infection it spreads them across the whole area.",
+    "adapt": [
+      "Darker skin or a tendency to marks: only [[hard wax]] with oil, no second pass, and care against marks (15.38)",
+      "Period: you can treat if the client prefers and is using a tampon or menstrual cup. The skin is more sensitive on these days, so work in the stricter column",
+      "Pregnancy, the pill or hormone treatment: the skin is more sensitive. Start with a small test spot and work in the stricter column",
+      "Diabetes, blood thinners, antibiotics or steroids recently: skin that is injured or bleeds easily. Small pieces and the stricter column (see 15.27)"
+    ]
+  },
+  "adjust": {
+    "intro": "First decide which group the client belongs to, by the [[Fitzpatrick scale]], the consultation form and what you see on the area. When in doubt, work in the stricter column. The first treatment always starts with care, in every column.",
+    "who": {
+      "s": "Darker skin ([[Fitzpatrick scale]] IV–VI), thin or sensitive skin, a tendency to marks or ingrown hairs, [[rosacea]] or [[capillaries]], pregnancy, and a client having her first wax.",
+      "m": "Fair to medium skin (Fitzpatrick II–III), with no particular sensitivity, who has been waxed before with no unusual reaction.",
+      "r": "Thick skin, a regular waxing client whose records you have, with no reaction at all in the past."
+    },
+    "rows": [
+      [
+        "Test beforehand",
+        "A small spot at the first treatment, and carry on only if the skin is calm",
+        "A small spot at the first treatment",
+        "Only if something has changed on the consultation form"
+      ],
+      [
+        "Wax temperature",
+        "At the low end of the manufacturer's range. Test on the wrist before every area",
+        "As the manufacturer says. Test on the wrist before you start",
+        "As the manufacturer says. Test on the wrist before you start"
+      ],
+      [
+        "Type of wax",
+        "Hard only",
+        "Hard",
+        "Hard"
+      ],
+      [
+        "Piece size",
+        "Very narrow",
+        "Narrow",
+        "Narrow"
+      ],
+      [
+        "Going over the same spot again",
+        "No. Leftover hairs with tweezers",
+        "Once at most, with oil",
+        "Once at most, with oil"
+      ],
+      [
+        "The back area at the first treatment",
+        "Only after one Brazilian with no reaction",
+        "In the same treatment, at the end",
+        "In the same treatment"
+      ],
+      [
+        "Restrictions afterwards",
+        "Two days with no heat, exercise, swimming pool, sea or sex, and loose clothing",
+        "24 hours with no heat, exercise, swimming pool or sex",
+        "24 hours with no heat, exercise, swimming pool or sex"
+      ]
+    ],
+    "why": "<b>Why:</b> the skin in the pubic area is thin, warm and moist, and under constant friction. On darker skin any irritation here leaves a mark ([[PIH]]) that is very hard to shift, so the stricter column is almost always the starting point."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her to come after a shower and not to shave beforehand. Explain in a message beforehand that the treatment includes a position lying on her side."
+      ],
+      [
+        "Before you start",
+        "Go through the order together: the front, then the back. Cover whatever you are not working on, and make sure a towel is to hand."
+      ]
+    ],
+    "why": "<b>Why a message beforehand:</b> a client who only finds out about the position on the couch feels caught off guard. A message beforehand lets her decide calmly."
+  },
+  "equipment": [
+    "Hard wax heated as the manufacturer says",
+    "Disposable spatulas, a new spatula for every dip",
+    "Disposable gloves (nitrile), several pairs",
+    "Skin antiseptic, pre-wax oil and a wax residue remover",
+    "Small scissors for trimming, disinfected tweezers",
+    "Disposable couch roll, a towel for covering, disposable knickers if the client wants them",
+    "A hand mirror, a cold compress and a fragrance-free soothing product"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "hair-removal",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and the {{form:hair-removal}}, and signs the {{form:treatment-consent}}. Also ask about haemorrhoids, fissures or sores in the back area.",
+      "why": "<b>Why every time:</b> medicines, creams and the condition of the skin change from visit to visit. A new retinoid or acne tablets turn a normal wax into skin lifting.",
+      "check": "The form is complete and signed, and there is nothing from the \"when not to treat\" list.",
+      "stop": "The client is starting an acne medicine, is using a prescription product on the area, or is not sure what she is taking: no wax today."
+    },
+    {
+      "title": "Consent script",
+      "text": "Explain in simple words: \"At the end we will move to the back. You lie on your side with one knee to your chest, and part your buttock with your own hand to stretch the skin. I will tell you what I am doing at every stage.\" Ask whether that is all right, and write it down.",
+      "why": "<b>Why she stretches and not you:</b> this way she is in control of what happens to her body, and you get a good stretch. It is more respectful and safer.",
+      "check": "The client has agreed to every stage in her own words, and her consent is written down."
+    },
+    {
+      "title": "Gloves and trimming",
+      "text": "Wash your hands and put on new gloves. Trim long hair with scissors to a length of about one centimetre.",
+      "why": "<b>Why trim:</b> long hair tangles in the wax and is tugged before it is pulled out, and that is what hurts. At this length the wax wraps around it and takes it out cleanly.",
+      "check": "The hair is an even length, and the gloves are intact.",
+      "stop": "A glove has torn or touched a surface that is not clean: change it."
+    },
+    {
+      "title": "Cleansing and antisepsis",
+      "text": "Clean the front and back areas with [[skin antiseptic]] and wait for it to dry completely.",
+      "why": "<b>Why wait for it to dry:</b> the hygiene specification this book follows (1.16) calls for skin antisepsis before hair removal. On damp or oily skin the wax slides and does not grip the hair.",
+      "check": "The skin is clean and dry, with no cream, deodorant or sweat on it.",
+      "stop": "You see an open wound, a rash, warts or spots with pus: skip the spot, and if it is spread over the whole area, do not treat today."
+    },
+    {
+      "title": "Testing the wax temperature",
+      "text": "Dip a new spatula. Test first on the inside of your own wrist, then on a small spot on the client. The temperature as the manufacturer says.",
+      "why": "<b>Why twice:</b> most waxing burns happen when the wax is too hot. Your wrist picks this up before the client is hurt, and the spot on her shows how her skin reacts.",
+      "check": "The wax is warm and pleasant, spreads easily and does not drip from the spatula.",
+      "stop": "The wax is too hot on your wrist or the client flinches: wait for it to cool and test again."
+    },
+    {
+      "title": "Dipping correctly",
+      "text": "Every dip into the pot: a new spatula. A spatula that has touched skin goes in the bin, and wax that has been removed never goes back into the pot. Once you have touched the skin, your glove does not touch the pot.",
+      "why": "<b>Why so strict here:</b> [[double dipping]] carries bacteria from the pubic area into all the wax in the pot, and from there to the next client. The pot is where infection passes between clients.",
+      "check": "There is a bin beside the couch and enough spatulas for the whole treatment."
+    },
+    {
+      "title": "Front, then the back lying on her side",
+      "text": "First the front as in 15.14, in narrow pieces. Then change your gloves. The client lies on her side, upper knee to her chest, and parts her buttock with her hand. Small pieces in the cleft and along its edges: apply with the direction of growth, the client stretches with her hand, and pull fast and low against the direction of growth. Press straight away. Do not apply wax on the anus itself. When you have finished the back, throw away your gloves and put on a new pair before you touch the tweezers, the mirror or any product.",
+      "why": "<b>Why change gloves:</b> you do not carry bacteria from one area to another. The anus itself is a [[mucous membrane]] and wax on it causes a wound.",
+      "check": "The back area is clean, with no wax on the anus.",
+      "stop": "The client asks to stop, or you see a sore or fissure: stop at once."
+    },
+    {
+      "title": "Checking together",
+      "text": "Finish single hairs with disinfected tweezers. Give the client a hand mirror and check together that the line is as agreed. Check the back yourself and describe it to the client, unless she wants to see.",
+      "why": "<b>Why check together:</b> the client sees the result before she gets dressed, and if something is missing you fix it straight away rather than in a complaint on the phone.",
+      "check": "The client has seen it and the line is as agreed."
+    },
+    {
+      "title": "Soothing",
+      "text": "Remove residue with wax remover, put a cool compress on if the area is hot, and apply a fragrance-free soothing product.",
+      "why": "<b>Why fragrance-free:</b> the follicles are open after removal. Fragrance and alcohol get into them and sting, and sticky wax residue attracts dirt.",
+      "check": "The skin is free of residue and the redness is starting to settle.",
+      "stop": "A spot that is shiny, moist or especially sore: this is [[skin lifting]]. Do not touch it again, cool it and cover it, and write it down."
+    }
+  ],
+  "after": {
+    "items": [
+      "24 hours with no sauna, swimming pool, sea, hot bath or exercise that makes you sweat",
+      "Cotton underwear and loose clothing, with no friction",
+      "No sex for 24 hours",
+      "Do not scratch or touch the area. Wash with lukewarm water only",
+      "Gentle exfoliation only after a few days, and then regularly against ingrown hairs",
+      "Redness and small bumps in the first few hours are a normal reaction",
+      "Wipe gently after using the toilet, with soft paper"
+    ],
+    "why": "<b>Why:</b> the pubic area is warm, moist and under friction all the time, and the follicles are open after removal. That is the combination that causes [[folliculitis]], so the first 24 hours matter most."
+  },
+  "doctor": "Refer her to her GP, or NHS 111 (NHS 24 in Scotland) if it is urgent, if any of these appear: spreading redness, pus, heat, or a painful lump that is getting bigger (possible abscess). A blister after a burn. An itchy rash that spreads. Sores, blisters or lumps in the genital area that you saw before or after the treatment. Strong pain or bleeding from the anal area.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "When the hair has grown back to a length the wax can grip."
+      ],
+      [
+        "Records you must keep",
+        "At every treatment: the area, the type of wax, the temperature as the manufacturer says, how the skin reacted and what you recommended for home. Consent to the back position, and reactions in each area."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> at the next treatment you will know what the skin tolerated and what irritated it. If there is a complaint, the records are what protect you."
+  },
+  "tip": "Prepare a set sentence you say before the back position, the same sentence for every client. When the wording is fixed, it sounds professional rather than embarrassed, and you are not searching for words at the sensitive moment.",
+  "glossary": [
+    [
+      "hard wax",
+      "Wax that hardens on the skin and wraps around the hair. It grips the hair more than the skin, and is removed without a strip. Suits small, sensitive areas and short or thick hair."
+    ],
+    [
+      "molluscum",
+      "Small skin-coloured bumps with a tiny dip in the middle, caused by a virus. They spread by touch, and wax or thread spreads them across the whole area."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "An oral medicine for severe acne. It dries and thins the skin all over the body, even where no change can be seen."
+    ],
+    [
+      "retinoids",
+      "Vitamin A ingredients that speed up skin renewal: retinol in cosmetics, and stronger prescription products. Skin using them is thinner, and wax can lift it."
+    ],
+    [
+      "mucous membrane",
+      "The moist, thin skin at the openings of the body, such as the inside of the lips or the opening of the vagina. There is no hair on it to treat, and wax never touches it."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ],
+    [
+      "capillaries",
+      "Very fine blood vessels that show through the skin as red or purple lines, on the face or legs."
+    ],
+    [
+      "PIH",
+      "A dark mark left after irritation, inflammation or injury to the skin. Common on darker skin and can last for months."
+    ],
+    [
+      "skin antiseptic",
+      "A product that removes bacteria from the surface of the skin before the treatment. Apply it and wait for it to dry completely before you start."
+    ],
+    [
+      "double dipping",
+      "Putting a spatula that has already touched a client's skin back into the pot. Bacteria from the skin then pass into all the wax in the pot, so it is not allowed."
+    ],
+    [
+      "skin lifting",
+      "When the wax takes off a layer of the skin itself, not only hair. The skin is left pink, shiny and sensitive, and sometimes moist. On darker skin it can leave a mark."
+    ],
+    [
+      "folliculitis",
+      "Inflammation at the opening of the hair follicle. It looks like small spots, red or white-headed, around the hairs. It usually appears a day or two after hair removal."
+    ]
+  ],
+  "purpose": "To complete full removal in the back area as well, in the right position, with full hygiene and with respect for the client.",
+  "sources": [
+    "A professional guide to Brazilian waxing (background research only): gloves, trimming the hair, working from the outside in, positions and a final check",
+    "Professional manufacturers' waxing guides (background research only, no wording copied): hard versus soft wax, testing the temperature on the wrist, supporting the skin",
+    "California Board of Barbering and Cosmetology waxing safety guidance: contraindications, no double dipping, gloves",
+    "Ministry of Health uniform specification for item 1.4a (Israel, 2026): skin antisepsis before hair removal, single-use wax, sugar and strips, disinfecting waxing equipment, gloves",
+    "A survey of pubic hair removal methods and their complications (PMC6196448)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45–60 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface"
+    ],
+    [
+      "Skin types",
+      "All, with care on darker skin"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "When the hair grows back"
+    ],
+    [
+      "Level",
+      "Experienced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Surprising the client with the back position",
+      "Explain it in a message before the appointment and again before that stage."
+    ],
+    [
+      "Carrying on in the same gloves from the front to the back",
+      "Change gloves before the back area and after it."
+    ],
+    [
+      "Applying wax on the anus itself",
+      "Only in the cleft and along its edges, on skin that has hair."
+    ],
+    [
+      "Stretching the skin yourself without asking",
+      "The client stretches with her hand, and you guide her."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"At the end we will move to the back. You lie on your side and part your buttock with your own hand. I will tell you every step in advance.\""
+    ],
+    [
+      "During",
+      "\"Now your upper knee to your chest. Three more small pieces and we are done.\""
+    ],
+    [
+      "After",
+      "\"Today, wipe gently after the toilet, cotton knickers, and no exercise or swimming pool until tomorrow.\""
+    ]
+  ]
+}

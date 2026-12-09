@@ -501,3 +501,26 @@ All 12 files are tagged `ok` in uk_scope.json. Translated only, with no "UK prer
 - 15.7: "Men and women" is kept from the Hebrew, although the rest of the text uses "she".
 - HEBREW: 15.5 table row "Going over the same spot again" allows "once at most" in the standard and less strict columns. Step 3 "why" ("a second pass on facial skin means skin lifting") and mistake 4 ("each area once") forbid it. 15.7 has the same conflict (table vs step 6 check "every area has been done once"). The same row appears in 15.4 and 15.6. 15.3 says "No" in all columns.
 - 15.4 to 15.7 share the waxing template text with 15.3. The English reuses the 15.3 wording only where the Hebrew is identical and the context is the same.
+
+## Batch 28 (15.8 to 15.19)
+
+Files: protocols-en/15-08-half-leg.json to 15-19-men-chest-abdomen.json (12 files). All tagged `ok` in uk_scope.json (waxing, outside the proposed licensing scheme), so no "UK prerequisites:" paragraph was added. validate_en.py: 12 files, 0 problems.
+
+Method: strings whose Hebrew matched another protocols-en file exactly were reused from the earlier translation, with 15.1 to 15.7 preferred (the shared contraindications, step titles, temperature test, aftercare, glossary entries). New strings were translated by hand. Glossary labels were reused as they are: soft wax, hard wax, direction of growth, varicose veins, capillaries, skin support, skin antiseptic, pre-wax oil, skin lifting, folliculitis, molluscum, retinoids, isotretinoin (e.g. Roaccutane), Fitzpatrick scale, PIH, ingrown hair, shaving bumps (pseudofolliculitis). New labels: "mucous membrane" (15.12 to 15.17) and "double dipping" (15.12 to 15.17).
+
+UK adaptation:
+- Doctor sections: "Refer her (him) to her (his) GP, or NHS 111 (NHS 24 in Scotland) if it is urgent". 15.8 and 15.9: the Hebrew "a painful, warm, swollen calf on one side, especially with shortness of breath: refer to a doctor or the ER at once" became "medical help the same day, through her GP or NHS 111 (NHS 24 in Scotland). With shortness of breath or chest pain: an emergency, call 999." This matches the wording in 14.7 and 14.15. The step 2 stop line ("refer her for medical help straight away") was left generic.
+- Body text that cited the Israeli Ministry of Health specification now says "the hygiene specification this book follows (1.16)" (the cleansing step in every file, and the "after a shower" reason in 15.14). The Israeli source entries in `sources` stay, marked "(Israel)".
+- Isotretinoin is written as "isotretinoin (e.g. Roaccutane)" everywhere, including the new body-text mention in the men's step 1.
+- In the men's files (15.17 to 15.19) the shared doctor and contraindication lines were changed to "him/his".
+
+For the owner:
+- Under-18s and intimate waxing (15.12 bikini line, 15.13 extended bikini, 15.14 Brazilian, 15.15 Hollywood, 15.16 first Brazilian, 15.17 men's intimate): the Hebrew sets no age rule, and I did not add one. Waxing is generally unlicensed in the UK, so the 18+ rule for licensed procedures does not apply here. Please decide whether the UK edition needs a line on clients under 18 for intimate areas (for example a minimum age, or parental consent with a parent present, in line with 15.23). 15.16 (first Brazilian) is the most likely to be booked for a teenager.
+- 15.17 (men's intimate) relies on a salon "boundaries policy" with "no refund". A UK reviewer may want to check how a no-refund term sits with UK consumer law. I translated it as written.
+
+HEBREW: 15.17, 15.18 and 15.19 (men only) list the `pregnancy` form in `forms`, while the glance row says pregnancy is "not relevant (a treatment for men)". The form list was kept unchanged because forms must not change.
+HEBREW: 15.17 glossary "shaving bumps" defines them as bumps "on the beard and neck", although the protocol is about the pubic area. Translated as written.
+HEBREW: 15.17 glossary "mucous membrane" gives "the opening of the vagina" as an example in a men's protocol (it is the same entry as in 15.12). Translated as written.
+HEBREW: 15.8 and 15.9 adjust row "Going over the same spot again" says "once at most, with hard wax and oil" for the standard and less strict columns of a soft-wax strip protocol, while the type-of-wax row for 15.8 says soft only. Kept as written. It probably means that you finish with hard wax.
+HEBREW: 15.8 contraindications cover varicose veins and "an inflamed vein in the leg", but the doctor line only gives the one-sided swollen calf as urgent. Kept the same structure.
+- Step titles: "הרגעה" is "Soothing" (to match "soothing product" in 15.3), and "מיפוי" is "Mapping" (direction-of-growth mapping in 15.10 and 15.19). Other files use "Calming" and "Skin mapping" for these words in other contexts.

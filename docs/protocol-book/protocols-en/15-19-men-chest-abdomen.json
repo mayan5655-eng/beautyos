@@ -1,0 +1,325 @@
+{
+  "id": "15-19-men-chest-abdomen",
+  "chapter": 15,
+  "chapterTitle": "Waxing and sugaring",
+  "number": "15.19",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Men's chest and abdomen",
+  "subtitle": "Removing hair from the chest and abdomen for men, keeping a distance from the nipples, and explaining about hairs that grow back into the skin.",
+  "tags": [
+    "Depth: skin surface",
+    "30–40 minutes",
+    "All skin types",
+    "When the hair grows back"
+  ],
+  "what": {
+    "text": "On the chest the hair grows in several directions and meets in the middle, and on the abdomen it usually points towards the navel. [[soft wax]] suits the large areas, and [[hard wax]] the area around the nipples and short hair. Curly, coarse hair tends to grow back into the skin, so the home care advice is part of the treatment.",
+    "why": "<b>Why keep a distance from the nipples:</b> the skin around the nipple is very thin and sensitive. Wax that touches it causes sharp pain, bruising and sometimes a wound."
+  },
+  "suits": [
+    "A man with hair on his chest and abdomen",
+    "Athletes and anyone who shaves and gets irritation",
+    "Curly hair, in the stricter column",
+    "A client who also has his back done (15.18)"
+  ],
+  "contra": {
+    "items": [
+      "Broken, irritated or sunburnt skin, or a rash on the area: do not treat the area",
+      "Warts, [[molluscum]], a cold sore, spots with pus or a raised mole: skip the spot, and if they are spread out, do not treat",
+      "[[isotretinoin (e.g. Roaccutane)]] now or in the last six months, or prescription [[retinoids]] on the area: no wax (see 15.25 and 15.24)",
+      "Waxing on the same area in the last 24 hours, or an acid peel or microdermabrasion in the last few days: postpone until the skin is completely calm (see 15.24)",
+      "Chemotherapy, radiotherapy or treatment that suppresses the immune system: no waxing"
+    ],
+    "why": "<b>Why:</b> wax grips the skin too, not only the hair. On thin, broken or irritated skin it takes off a whole layer of skin, and over warts or an infection it spreads them across the whole area.",
+    "adapt": [
+      "Diabetes, blood thinners, antibiotics or steroids recently: skin that is injured or bleeds easily. Small pieces and the stricter column (see 15.27)"
+    ]
+  },
+  "adjust": {
+    "intro": "First decide which group the client belongs to, by the [[Fitzpatrick scale]], the consultation form and what you see on the area. When in doubt, work in the stricter column. The first treatment always starts with care.",
+    "who": {
+      "s": "Darker skin ([[Fitzpatrick scale]] IV–VI), curly, coarse hair with a tendency to [[shaving bumps (pseudofolliculitis)]] or marks, sensitive skin, and a client having his first wax.",
+      "m": "Fair to medium skin (Fitzpatrick II–III), with no particular sensitivity, who has been waxed before with no unusual reaction.",
+      "r": "Thick skin, a regular client whose records you have, with no reaction at all in the past."
+    },
+    "rows": [
+      [
+        "Test beforehand",
+        "A small spot at the first treatment, and carry on only if the skin is calm",
+        "A small spot at the first treatment",
+        "Only if something has changed on the consultation form"
+      ],
+      [
+        "Wax temperature",
+        "At the low end of the manufacturer's range. Test on the wrist before every area",
+        "As the manufacturer says. Test on the wrist before you start",
+        "As the manufacturer says. Test on the wrist before you start"
+      ],
+      [
+        "Type of wax",
+        "Soft in small pieces, and hard near the nipples",
+        "Soft, and hard near the nipples",
+        "Soft"
+      ],
+      [
+        "Piece size",
+        "Short",
+        "Palm-length",
+        "Long on the abdomen"
+      ],
+      [
+        "Going over the same spot again",
+        "No. Take out what is left with tweezers",
+        "Once at most, with hard wax and oil",
+        "Once at most"
+      ],
+      [
+        "Around the nipples",
+        "Do not wax. Trim with scissors",
+        "Hard wax at a clear distance",
+        "Hard wax at a clear distance"
+      ],
+      [
+        "Restrictions afterwards",
+        "Two days with no sun, heat, exercise or friction",
+        "24 hours with no sun, heat or friction",
+        "24 hours with no sun, heat or friction"
+      ]
+    ],
+    "why": "<b>Why:</b> every pull irritates the skin. On darker skin irritation leaves a mark ([[PIH]]), on thin skin it lifts the skin, and on sensitive skin it stays red for days. So start gently, and step up only after you have seen how the skin reacted."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask him not to shave beforehand, and to come after a shower with no lotion."
+      ],
+      [
+        "Before you start",
+        "The client is on his back. Map the directions of growth on the chest and abdomen, and make a note for yourself of the distance to keep from the nipples."
+      ]
+    ],
+    "why": "<b>Why map the chest:</b> on the chest the direction changes almost every few centimetres. Without a map, half the hairs snap."
+  },
+  "equipment": [
+    "Soft wax and strips, and hard wax",
+    "Disposable spatulas sized for the area, a new spatula for every dip",
+    "Skin antiseptic, pre-wax oil and a wax residue remover",
+    "Disposable gloves and disposable couch roll",
+    "Disinfected tweezers and small scissors",
+    "A cold compress and a fragrance-free soothing product",
+    "Scissors for trimming"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "hair-removal",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and the {{form:hair-removal}}, and signs the {{form:treatment-consent}}. Ask about medicines, acne creams and previous reactions.",
+      "why": "<b>Why every time:</b> men use acne creams or take tablets too. A retinoid or isotretinoin (e.g. Roaccutane) turns a normal wax into skin lifting.",
+      "check": "The form is complete and signed, and there is nothing from the \"when not to treat\" list.",
+      "stop": "The client is taking acne tablets or using a prescription product on the area: no wax today."
+    },
+    {
+      "title": "Mapping",
+      "text": "Look closely: in the middle of the chest the hair meets, at the sides it points outwards, and on the abdomen usually towards the navel. Divide it into zones.",
+      "why": "<b>Why zones:</b> a strip that covers two directions snaps hairs. A snapped hair is what leads to an [[ingrown hair]].",
+      "check": "Every zone is marked by direction."
+    },
+    {
+      "title": "Cleansing and antisepsis",
+      "text": "Wash your hands and put on disposable gloves. Clean the chest and abdomen with [[skin antiseptic]] and wait for it to dry completely. Trim long hair.",
+      "why": "<b>Why wait for it to dry:</b> the hygiene specification this book follows (1.16) calls for skin antisepsis before hair removal. On damp or oily skin the wax slides and does not grip the hair.",
+      "check": "The skin is clean and dry, with no cream, deodorant or sweat on it.",
+      "stop": "You see an open wound, a rash, warts or spots with pus: skip the spot, and if it is spread over the whole area, do not treat today."
+    },
+    {
+      "title": "Testing the wax temperature",
+      "text": "Dip a new spatula. Test first on the inside of your own wrist, then on a small spot on the client. The temperature as the manufacturer says.",
+      "why": "<b>Why twice:</b> most waxing burns happen when the wax is too hot. Your wrist picks this up before the client is hurt, and the spot on him shows how his skin reacts.",
+      "check": "The wax is warm and pleasant, spreads easily and does not drip from the spatula.",
+      "stop": "The wax is too hot on your wrist or the client flinches: wait for it to cool and test again."
+    },
+    {
+      "title": "Abdomen and the large areas of the chest",
+      "text": "Apply [[soft wax]] in a thin layer with the [[direction of growth]]. Lay a strip on it, smooth it down with your palm in the same direction and leave a free edge to grip. Stretch the skin below the strip ([[skin support]]) and pull fast, low and close to the skin, against the direction of growth. Press with your palm straight away. On the abdomen, ask the client to breathe out and tighten his stomach.",
+      "why": "<b>Why breathe out:</b> a relaxed abdomen creases, and breathing out with a slight tightening stretches the skin for the moment of the pull.",
+      "check": "The large areas are clean.",
+      "stop": "A shiny line or sharp pain: stop and cool it."
+    },
+    {
+      "title": "Around the nipples and the middle of the chest",
+      "text": "Hard wax in small pieces, at a clear distance from the nipple. Anything closer, trim with scissors.",
+      "why": "<b>Why scissors:</b> trimming close to the nipple does not hurt and does not put the skin at risk, and the result looks almost the same.",
+      "check": "The area is clean, and you did not touch the nipple."
+    },
+    {
+      "title": "Soothing",
+      "text": "Remove residue with wax remover, put a cool compress on if the chest and abdomen are hot, and apply a fragrance-free soothing product.",
+      "why": "<b>Why fragrance-free:</b> the follicles are open after removal. Fragrance and alcohol get into them and sting, and sticky wax residue attracts dirt.",
+      "check": "The skin is free of residue and the redness is starting to settle.",
+      "stop": "A spot that is shiny, moist or especially sore: this is [[skin lifting]]. Do not touch it again, cool it and cover it, and write it down."
+    },
+    {
+      "title": "Advice against ingrown hairs",
+      "text": "Explain: gentle exfoliation a few days later, no shaving between appointments, and no squeezing bumps.",
+      "why": "<b>Why no shaving between appointments:</b> shaving leaves a sharp tip that grows back into the skin, especially in curly hair.",
+      "check": "The client knows what to do at home."
+    }
+  ],
+  "after": {
+    "items": [
+      "A loose cotton T-shirt for 24 hours, with no tight clothing rubbing the chest",
+      "24 hours with no sun, sauna, swimming pool, hot bath or exercise that makes you sweat",
+      "Do not scratch or touch the area. If you must, only with clean hands",
+      "24 hours with no fragrance, alcohol-based deodorant or exfoliation on the area",
+      "Redness and small bumps in the first few hours are a normal reaction and settle on their own",
+      "Gentle exfoliation a few days later, against ingrown hairs"
+    ],
+    "why": "<b>Why:</b> the follicles are open after removal. Heat, sweat and friction let bacteria into them, and that is usually what causes [[folliculitis]], not the wax itself."
+  },
+  "doctor": "Refer him to his GP, or NHS 111 (NHS 24 in Scotland) if it is urgent, if any of these appear: spreading redness, pus, heat or large painful spots (possible infection). A blister after a burn that is bigger than a small spot. An itchy rash that spreads after the treatment (possible allergy to the wax). A lump or mole on the area that has changed.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "When the hair has grown back to a length the wax can grip."
+      ],
+      [
+        "Records you must keep",
+        "At every treatment: the area, the type of wax, the temperature as the manufacturer says, how the skin reacted and what you recommended for home. The map of directions, and whether there were ingrown hairs at the previous appointment."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> at the next treatment you will know what the skin tolerated and what irritated it. If there is a complaint, the records are what protect you."
+  },
+  "tip": "Many men come for chest waxing after years of shaving, with skin full of bumps. Tell them in advance that the first and second appointments will still show bumps. After that, with exfoliation and no shaving, for many it gradually improves.",
+  "glossary": [
+    [
+      "soft wax",
+      "A thin wax spread in a thin layer and removed with a fabric or paper strip. Suits large, flat areas with longer hair."
+    ],
+    [
+      "hard wax",
+      "Wax that hardens on the skin and wraps around the hair. It grips the hair more than the skin, and is removed without a strip. Suits small, sensitive areas and short or thick hair."
+    ],
+    [
+      "molluscum",
+      "Small skin-coloured bumps with a tiny dip in the middle, caused by a virus. They spread by touch, and wax or thread spreads them across the whole area."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "An oral medicine for severe acne. It dries and thins the skin all over the body, even where no change can be seen."
+    ],
+    [
+      "retinoids",
+      "Vitamin A ingredients that speed up skin renewal: retinol in cosmetics, and stronger prescription products. Skin using them is thinner, and wax can lift it."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "shaving bumps (pseudofolliculitis)",
+      "Red bumps on the beard and neck, when curly hairs grow back into the skin after a close shave."
+    ],
+    [
+      "PIH",
+      "A dark mark left after irritation, inflammation or injury to the skin. Common on darker skin and can last for months."
+    ],
+    [
+      "ingrown hair",
+      "A hair whose tip curls and grows back into the skin instead of coming out. It causes a red bump, sometimes with pus, and on darker skin a mark as well."
+    ],
+    [
+      "skin antiseptic",
+      "A product that removes bacteria from the surface of the skin before the treatment. Apply it and wait for it to dry completely before you start."
+    ],
+    [
+      "direction of growth",
+      "The direction the hairs lean as they come out of the skin. Check it before applying, because it decides which way you apply and which way you pull."
+    ],
+    [
+      "skin support",
+      "Holding the skin taut with both hands, on either side of the wax, just before the pull. Skin that is not supported is pulled along with the wax, which causes pain, bruising and skin lifting."
+    ],
+    [
+      "skin lifting",
+      "When the wax takes off a layer of the skin itself, not only hair. The skin is left pink, shiny and sensitive, and sometimes moist. On darker skin it can leave a mark."
+    ],
+    [
+      "folliculitis",
+      "Inflammation at the opening of the hair follicle. It looks like small spots, red or white-headed, around the hairs. It usually appears a day or two after hair removal."
+    ]
+  ],
+  "purpose": "To remove the hair on the chest and abdomen without harming the thin skin around the nipples, and to show the client how to prevent ingrown hairs.",
+  "sources": [
+    "Professional manufacturers' waxing guides (background research only, no wording copied): hard versus soft wax, testing the temperature on the wrist, supporting the skin",
+    "DermNet on shaving bumps, and the NHS on ingrown hairs",
+    "California Board of Barbering and Cosmetology waxing safety guidance: contraindications, no double dipping, gloves",
+    "Ministry of Health uniform specification for item 1.4a (Israel, 2026): skin antisepsis before hair removal, single-use wax, sugar and strips, disinfecting waxing equipment, gloves"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "30–40 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Not relevant (a treatment for men)"
+    ],
+    [
+      "Frequency",
+      "When the hair grows back"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Bringing a strip close to the nipple",
+      "Hard wax at a distance, and anything close is only trimmed."
+    ],
+    [
+      "One strip for the whole chest",
+      "Zones that follow the directions of growth."
+    ],
+    [
+      "Pulling on a relaxed abdomen",
+      "The client breathes out and tightens slightly, and you stretch."
+    ],
+    [
+      "Sending him off without advice on exfoliation",
+      "Explain gentle exfoliation and that he must not shave between appointments."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"On the chest the hair grows in several directions, so I work in sections. Near the nipples I only trim.\""
+    ],
+    [
+      "During",
+      "\"Breathe out now and tighten your stomach a little. Perfect.\""
+    ],
+    [
+      "After",
+      "\"In a few days, a gentle exfoliation in the shower, and no razor until the next appointment.\""
+    ]
+  ]
+}

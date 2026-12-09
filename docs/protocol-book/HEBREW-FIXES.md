@@ -40,3 +40,8 @@
 - HEBREW: the subtitle and the after list say "clinic or A&E" with no order. The UK edition puts the injector first, then A&E or 999, as the brief asks.
 - HEBREW: this is a consultation-only protocol (no treatment), but the table and the "who" groups are the waxing template (a test spot, a first treatment, home care). The text is translated as written.
 - HEBREW: 15.5 table row "Going over the same spot again" allows "once at most" in the standard and less strict columns. Step 3 "why" ("a second pass on facial skin means skin lifting") and mistake 4 ("each area once") forbid it. 15.7 has the same conflict (table vs step 6 check "every area has been done once"). The same row appears in 15.4 and 15.6. 15.3 says "No" in all columns.
+- HEBREW: 15.17, 15.18 and 15.19 (men only) list the `pregnancy` form in `forms`, while the glance row says pregnancy is "not relevant (a treatment for men)". The form list was kept unchanged because forms must not change.
+- HEBREW: 15.17 glossary "shaving bumps" defines them as bumps "on the beard and neck", although the protocol is about the pubic area. Translated as written.
+- HEBREW: 15.17 glossary "mucous membrane" gives "the opening of the vagina" as an example in a men's protocol (it is the same entry as in 15.12). Translated as written.
+- HEBREW: 15.8 and 15.9 adjust row "Going over the same spot again" says "once at most, with hard wax and oil" for the standard and less strict columns of a soft-wax strip protocol, while the type-of-wax row for 15.8 says soft only. Kept as written. It probably means that you finish with hard wax.
+- HEBREW: 15.8 contraindications cover varicose veins and "an inflamed vein in the leg", but the doctor line only gives the one-sided swollen calf as urgent. Kept the same structure.
