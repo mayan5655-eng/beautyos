@@ -395,3 +395,34 @@ validate_en.py: 11 files, 0 problems.
 - 13.16 aftercare "sunscreen even at home near a window" and 13.22 "in winter too": kept. UK sun exposure is lower than in Israel; the reviewer may soften the emphasis.
 
 - Coordinator: pregnancy warning symptoms now say 'straight away' instead of 'the same day' (NHS advice for bleeding or contractions).
+
+## Batch 24 (13.1 to 13.12)
+
+Files: protocols-en/13-01 to 13-12 (12 files). validate_en.py: 12 files, 0 problems. Format: indent=2, ensure_ascii=False, trailing newline, "lang": "en-GB" after "status".
+
+### Owner decisions needed (UK edition, teen protocols)
+- 13.1 teen first facial (uk_scope: ok). Added a "UK note:" at the start of `tip`: under 16 needs written parental consent and a parent present, no reliance on Gillick; any peel/acid, LED or device step is 18+ by law in Scotland from 6 September 2027 and 18+ is proposed in England; in Scotland from that date leave those steps out for under-18s; states that this treatment uses none of them. OWNER DECISION: keep this protocol for under-18s in the UK edition as written, or add an explicit age line to `suits`.
+- 13.2 teen acne series (uk_scope: ok, note "keep peels and LED out"). Same UK note, and it names the 13.3 teen peel in the exfoliation row as the step to leave out in Scotland from 6 Sep 2027. The table rows still offer 13.3 from the second visit (translated faithfully). OWNER DECISION: uk_scope says keep peels out of the UK edition entirely; either remove the 13.3 option from the rows (UK edition only) or keep it with the Scotland note.
+- 13.3 teen gentle peel (uk_scope: licence). Tip opens with the verified "UK prerequisites:" licence paragraph (verbatim, "this peel"), then a "UK note:" that under the Scottish licence it cannot be offered to under-18s from 6 September 2027 (offer 13.1 instead in Scotland), 18+ proposed in England, under-16 consent/parent present, no Gillick. OWNER DECISION: uk_scope suggests rewriting as enzyme-only or adults-only for the UK edition. A protocol whose whole audience is under 18 for a procedure that becomes adults-only in Scotland may be better left out of the UK edition or retitled. Unverified: whether an enzyme exfoliant counts as a "superficial peel" under SSI 2026/87; I did not claim it is exempt.
+- Salicylic 2% wording: no salicylic acid appears in any of the 12 Hebrew files, so no salicylic UK note was added.
+
+### Adaptations made
+- Israeli law in body text made generic: 13.1 step 1 why ("by law, a transaction with a minor without parental consent can be cancelled") became "a minor cannot give valid consent on her own, and treating without a parent's consent leaves you open to a complaint". 13.1 contra why "the law requires a parent's consent" became "a parent's consent is needed".
+- Israeli sources kept and marked: "Legal Capacity and Guardianship Law, 1962 (Israel)" in 13.1, 13.2, 13.3; "Ministry of Health uniform specification (Israel, 2021)" in 13.5. The "according to the uniform specification" source line in 13.1, 13.4, 13.6 is reused verbatim from existing protocols-en files (no "(Israel)" there either; a final pass may want to add it everywhere).
+- 13.11: Hebrew "MDA 101" became "call 999" (racing pulse, chest pressure, dizziness, shortness of breath during a flush).
+- 13.5 doctor: added "the same day, or call NHS 111 (NHS 24 in Scotland)" for suspected infection (spreading redness, high temperature, severe pain).
+- 13.12 (uk_scope: licence): tip opens with the verified licence paragraph, naming "the red light step in this treatment" (same pattern as other files). Equipment "approved for cosmetic use" (an Israeli registration idea) became "intended for cosmetic use".
+- Isotretinoin: every body mention is "[[isotretinoin]] (e.g. Roaccutane)", glossary label "isotretinoin (e.g. Roaccutane)".
+- Glossary labels reused from existing files: comedones, cysts, PIH, Fitzpatrick scale, rosacea, isotretinoin (e.g. Roaccutane), mandelic acid, enzyme exfoliant, patch test, shaving bumps (pseudofolliculitis), lymph nodes, cold burn, skin barrier, seborrhoeic dermatitis, hyaluronic acid, peptides, collagen, LED, light sensitivity, light patch test, melasma. New label: "hot flush" (13.11).
+- Levels: "מנוסות" = Experienced (13.3, 13.5, 13.12); "מתחילות" = Beginner.
+
+### For the UK reviewer
+- 13.12 `what.why` says studies show "a modest to noticeable improvement in wrinkles". It is therapist-facing, not advertising, but ASA upheld a 2026 ruling against "clinically proven to reduce wrinkles" for LED; do not lift this sentence into marketing.
+- 13.3 patch test site: behind the ear (this file) vs near the jawline (06-07). Translated as written.
+- 13.12 pregnancy row says "only after a talk"; the book rule of no devices in pregnancy is kept.
+
+### Hebrew contradictions
+HEBREW: 13.11 step "If a flush starts" says a racing pulse, chest pressure, dizziness or shortness of breath means stop and call an ambulance at once, but `doctor` lists "flushing with a racing pulse, dizziness or shortness of breath" as a routine referral. Translated both as written (999 in the step); the Hebrew should align `doctor` with the emergency rule.
+HEBREW: 13.4, 13.6, 13.7, 13.8 list the "pregnancy" form while their glance says pregnancy is "not relevant (a treatment for men)". Kept as in source (forms are never changed).
+HEBREW: 13.3 contra rules out any peel in pregnancy and breastfeeding, including the enzyme option, while 13.5, 13.9, 13.10 and 13.11 allow an enzyme in pregnancy "with care and after a talk". Possibly intended (13.3 is a peel series), but worth a line in the Hebrew.
+HEBREW: 13.9, 13.10 and 13.11 (mature skin, menopause, hot flushes) carry a pregnancy glance row "allowed in the stricter column, enzyme only with care". Harmless, but the row reads oddly for menopause protocols.

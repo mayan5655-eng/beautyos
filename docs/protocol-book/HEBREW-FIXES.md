@@ -28,3 +28,7 @@
 - HEBREW: 13.20 glance "Pregnancy and breastfeeding" reads literally "as in pregnancy, only after a conversation". Rendered "As in pregnancy, enzyme only after a conversation" to make the sense clear.
 - HEBREW: 13.21 lists the {{form:pregnancy}} form in "forms" but no step uses it. Left as is (forms list must not change).
 - HEBREW: 13.19 contra.adapt sends exfoliation to 13.17, while other files send the enzyme conversation to 13.14. Both are valid cross-references; kept.
+- HEBREW: 13.11 step "If a flush starts" says a racing pulse, chest pressure, dizziness or shortness of breath means stop and call an ambulance at once, but `doctor` lists "flushing with a racing pulse, dizziness or shortness of breath" as a routine referral. Translated both as written (999 in the step); the Hebrew should align `doctor` with the emergency rule.
+- HEBREW: 13.4, 13.6, 13.7, 13.8 list the "pregnancy" form while their glance says pregnancy is "not relevant (a treatment for men)". Kept as in source (forms are never changed).
+- HEBREW: 13.3 contra rules out any peel in pregnancy and breastfeeding, including the enzyme option, while 13.5, 13.9, 13.10 and 13.11 allow an enzyme in pregnancy "with care and after a talk". Possibly intended (13.3 is a peel series), but worth a line in the Hebrew.
+- HEBREW: 13.9, 13.10 and 13.11 (mature skin, menopause, hot flushes) carry a pregnancy glance row "allowed in the stricter column, enzyme only with care". Harmless, but the row reads oddly for menopause protocols.
