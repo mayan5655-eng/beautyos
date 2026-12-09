@@ -1,0 +1,86 @@
+{
+  "id": "01-07-vessels-danger-zones",
+  "chapter": 1,
+  "chapterTitle": "Professional foundations",
+  "group": "Inside the face",
+  "number": "1.7",
+  "lang": "en-GB",
+  "title": "Blood vessels and danger zones",
+  "subtitle": "Large blood vessels run close to the skin in the face and neck. In most places ordinary massage does them no harm, but there are a few areas where you do not press hard, do not heat and do not penetrate the skin.",
+  "intro": "Blood reaches the head through the two [[carotid arteries]], one on each side of the neck. Each one divides in two: an internal branch that supplies the brain and the eyes, and an external branch that supplies the face, the jaw and the scalp. From the external branch come the facial artery, which runs up from the jaw to the side of the nose, and the temporal artery. Blood returns through veins, among them the [[facial vein]], which drains into the large vein in the neck.",
+  "sections": [
+    {
+      "title": "The front and side of the neck",
+      "items": [
+        "On the side of the neck, below the angle of the jaw, runs the carotid artery. Where it divides there are [[blood pressure receptors]].",
+        "Strong, sustained pressure there can cause dizziness, a drop in pulse and fainting.",
+        "In this area work only with light stroking, with no pressing and no deep circles.",
+        "The front of the neck, over the windpipe and the thyroid gland: no pressure at all."
+      ],
+      "why": "<b>Why:</b> these receptors regulate blood pressure. Pressing on them \"tricks\" the body into thinking the pressure is high, and it lowers it."
+    },
+    {
+      "title": "The eyes",
+      "items": [
+        "Do not press on the eyeball itself, not even through a closed eyelid.",
+        "At the inner corner of the eye there are blood vessels connected to the vessels inside the eye socket. Work there gently and without heat.",
+        "Devices, needles, mechanical exfoliation and dermaplaning do not go near the eyelids, unless the manufacturer explicitly allows it and your training covers it. See protocol 17.16 for an eye emergency."
+      ],
+      "why": "<b>Why:</b> the skin around the eye is the thinnest on the face, and there are delicate structures beneath it. A small mistake here causes great harm."
+    },
+    {
+      "title": "The triangle between the nose and the corners of the mouth",
+      "items": [
+        "The veins in the area between the bridge of the nose and the corners of the mouth connect to deep veins inside the skull.",
+        "Do not squeeze an inflamed spot in this area, either on the nose or on the upper lip.",
+        "A painful, red, swollen spot there, especially with a raised temperature: refer to a doctor the same day, or tell her to call NHS 111."
+      ],
+      "why": "<b>Why:</b> squeezing an inflamed spot pushes bacteria inwards. In this area they can travel deep. It is rare, but dangerous enough not to take the risk."
+    },
+    {
+      "title": "After an injection by a doctor: emergency signs",
+      "items": [
+        "A client who has had dermal filler: do not work on the injected area at all. See protocols 14.13 and 14.14.",
+        "Skin that blanches, turns grey-blue or mottled, strong pain that is getting worse, or a change in vision: this is an emergency.",
+        "Stop everything and send her straight to the doctor who injected her, or to A&E.",
+        "Do not massage, do not heat and do not try to \"release\" the area."
+      ],
+      "why": "<b>Why:</b> filler can block a blood vessel. Without fast medical treatment the skin in the area can die, and in rare cases sight is affected. Every minute counts."
+    },
+    {
+      "title": "Small blood vessels in the skin",
+      "items": [
+        "Dilated capillaries on the cheeks and nose, [[couperose]], are small blood vessels you can see through the skin.",
+        "Heat, steam, suction and strong friction dilate them further. On them, work in the stricter column. See protocol 4.24.",
+        "Varicose veins and thread veins on the legs: in waxing and body massage, go around them. See protocol 15.28."
+      ],
+      "why": "<b>Why:</b> a capillary that has dilated does not go back to its size with a beauty treatment. What you can do is not make it worse."
+    }
+  ],
+  "glossary": [
+    [
+      "carotid arteries",
+      "The two large arteries on the sides of the neck that carry blood to the head. Each divides into an internal branch, to the brain and eyes, and an external branch, to the face."
+    ],
+    [
+      "facial vein",
+      "The vein that drains blood from the face into the large vein in the neck."
+    ],
+    [
+      "blood pressure receptors",
+      "Sensors in the wall of the carotid artery that regulate blood pressure. Pressing on them can cause dizziness and fainting."
+    ],
+    [
+      "couperose",
+      "Dilated capillaries visible through the skin, mainly on the cheeks and nose. Heat and pressure make them worse."
+    ]
+  ],
+  "sources": [
+    "OpenStax Anatomy & Physiology 2e textbook, section 20.5: the carotid arteries, branches of the external carotid to the face, the carotid sinus and pressure receptors, veins of the face and neck",
+    "The research file on facials: warning signs after fillers and immediate return to the injecting doctor (document from the Brazilian Society of Dermatology)",
+    "The link between the veins of the nasal triangle and the veins inside the skull, and the rule not to squeeze an inflamed spot there: general medical knowledge, with no source opened. Needs professional checking",
+    "Dizziness from pressing on the pressure receptors in the neck: inferred from the role of the receptors in OpenStax, with no dedicated source opened"
+  ],
+  "status": "draft-unverified",
+  "reviewed": null
+}

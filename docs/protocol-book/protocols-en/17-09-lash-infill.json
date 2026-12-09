@@ -1,0 +1,306 @@
+{
+  "id": "17-09-lash-infill",
+  "chapter": 17,
+  "chapterTitle": "Lashes",
+  "number": "17.9",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Lash infill",
+  "subtitle": "A return visit after two to three weeks: remove extensions that have grown away from the eyelid or come loose, clean the lash line, and attach to new lashes.",
+  "tags": [
+    "Depth: on the lash, no contact with the skin",
+    "45–75 minutes",
+    "Everyone",
+    "Every 2–3 weeks"
+  ],
+  "what": {
+    "text": "In an [[infill]] you do not simply add to what is there. First clean the lash line and check the eyelid. Then, with an [[adhesive remover]], take off extensions that have grown away from the eyelid, become twisted or are holding two lashes. Only then attach new extensions to lashes that have grown since the last visit.",
+    "why": "<b>Why it works:</b> each lash grows and falls out at its own pace. After a few weeks some extensions sit on lashes that have grown away from the eyelid and start to twist, and some have fallen out with their lash. New lashes have grown with no extension. The infill brings the line back into order and keeps the lashes healthy."
+  },
+  "suits": [
+    "A client who had a set with you two to three weeks ago",
+    "A client who had a set somewhere else: only if the set is in reasonable condition. Otherwise removal (17.10) and a new set",
+    "Pregnancy and breastfeeding: only after a conversation, and following the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "Eye infection, a stye, or an eye that is red, swollen or watering, or active [[eyelid inflammation (blepharitis)]]: do not treat until the eye is healthy",
+      "Eye surgery or eye treatment that has not yet healed: no",
+      "Fresh [[permanent make-up]] on the lash line: not until it has fully healed",
+      "A known allergy to cyanoacrylate adhesive, to formaldehyde or to extensions: no",
+      "[[dry eye]] that is treated with drops or is troublesome, or recurring [[eyelid inflammation (blepharitis)]]: no",
+      "Lashes that are being pulled out ([[trichotillomania]]) or lash loss during chemotherapy: do not attach extensions",
+      "Debris, flakes or redness at the base of the lashes: no infill until the eyelid is clean and calm. Cleansing (17.13), and referral if needed",
+      "Fewer than half the extensions are left, or the set was attached incorrectly: no infill. Removal and a new set, or a correction (17.14)"
+    ],
+    "why": "<b>Why:</b> in a series of 107 patients with complications from lash extensions, most of the problems were adhesive or remover getting into the eye, and allergic eyelid inflammation from the adhesive. All the adhesives tested released formaldehyde. An eye that is already dry, irritated or unwell is harmed more quickly. Debris at the base of the lashes is a home for [[demodex]] and for inflammation. New extensions on a base like that seal it in.",
+    "adapt": [
+      "Pregnancy and breastfeeding: only after a conversation, and following the stricter column. A well-ventilated room, lying with the head slightly raised, and breaks as needed. If she is hesitant, postpone and offer a gentle classic facial (3.1)",
+      "Natural lashes that have thinned since last time: make the weight lighter, and consider a break (17.15)",
+      "A client who does not clean her lashes at home: teach her again, and show her the debris in the mirror"
+    ]
+  },
+  "adjust": {
+    "intro": "At an infill, check the group again, from the {{form:brows-lashes}} and from what has happened to the lashes since. The [[Fitzpatrick scale]] matters only for irritation of the skin around the eye.",
+    "who": {
+      "s": "Lashes that have thinned, an eyelid that was irritated, a mild reaction since last time, pregnancy and breastfeeding.",
+      "m": "Healthy lashes, no reaction.",
+      "r": "Thick lashes, a regular client with no problems."
+    },
+    "rows": [
+      [
+        "Cleansing before",
+        "Thorough, and check again afterwards",
+        "Thorough",
+        "Thorough"
+      ],
+      [
+        "What to remove",
+        "Every extension that has grown out, twisted or is heavy",
+        "Extensions that have grown out or twisted",
+        "Extensions that have grown out or twisted"
+      ],
+      [
+        "Weight of new extensions",
+        "Lighter than the previous set",
+        "The same as the previous set",
+        "The same as the previous set"
+      ],
+      [
+        "Gap to the next infill",
+        "Two weeks, for a check",
+        "Two to three weeks",
+        "Three weeks"
+      ],
+      [
+        "When to suggest a break",
+        "Thinning that shows in the photo",
+        "Thinning that keeps coming back",
+        "As needed"
+      ]
+    ],
+    "why": "<b>Why:</b> lashes that have thinned need less weight, not more extensions. A short gap in the stricter column lets you see quickly whether the lighter set has helped."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "She arrives with no eye make-up, and tells you about any itching, redness or lash loss since last time."
+      ],
+      [
+        "Before attaching",
+        "A photo of the lash line, to compare with last time."
+      ]
+    ],
+    "why": "<b>Why a photo at every infill:</b> slow thinning does not show from one visit to the next. Comparing photos reveals it."
+  },
+  "equipment": [
+    "Oil-free lash cleanser and a soft cleansing brush",
+    "A cream or gel [[adhesive remover]], and fine applicator sticks",
+    "Extensions and [[cyanoacrylate adhesive]]",
+    "Gel pads",
+    "Tweezers after [[high-level disinfection]]",
+    "Good ventilation",
+    "[[sterile eyewash solution]]"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "brows-lashes",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and checking",
+      "text": "The client fills in the {{form:general}} and the {{form:brows-lashes}}, and signs the {{form:treatment-consent}}. Ask about itching, redness, lash loss and new medication. Look at the base of the lashes in good light.",
+      "why": "<b>Why ask about itching:</b> itching in the weeks after attaching can be the start of an allergy to the adhesive. Another infill will make it worse.",
+      "check": "No reaction, the eyelid is calm.",
+      "stop": "Itching, swelling or redness of the eyelid since the set: no infill. Refer her to a doctor and consider removal."
+    },
+    {
+      "title": "Cleansing",
+      "text": "The client removes her lenses. Clean the lash line with an oil-free cleanser and a soft brush, and dry it.",
+      "why": "<b>Why clean first:</b> debris, oil and skin cells at the base of the lashes stop the adhesive from gripping, and keep bacteria and mites close to the eye.",
+      "check": "The base is completely clean.",
+      "stop": "Flakes or debris that will not come off: no infill. Cleansing following 17.13, and a referral if there is redness."
+    },
+    {
+      "title": "Pads, and removing what has grown out",
+      "text": "The client closes her eyes. Place a [[gel pad]] on the skin, not on the eye. With a fine stick, apply cream or gel remover only to the base of the extensions that need to come off, wait as the manufacturer directs, and slide them off outwards without pulling.",
+      "why": "<b>Why without pulling:</b> pulling tears out the natural lash. In a series of complications, pressure during removal caused bleeding in the conjunctiva.",
+      "check": "The grown-out extensions are off, and the natural lashes are intact.",
+      "stop": "Remover reaching the eye, burning or tears: stop and rinse following 17.16."
+    },
+    {
+      "title": "Cleaning off remover",
+      "text": "Clean the remaining remover off the lashes as the manufacturer directs, and dry them.",
+      "why": "<b>Why:</b> remover left on the lash dissolves the new adhesive.",
+      "check": "The lashes are clean and dry."
+    },
+    {
+      "title": "Attaching",
+      "text": "Attach extensions to lashes that have grown and to lashes whose extension was removed, following the original set and the table. Each lash isolated, a small gap from the eyelid, with good ventilation.",
+      "why": "<b>Why follow the original set:</b> the look stays even, and you already know the weight on each lash.",
+      "check": "The line is full and even."
+    },
+    {
+      "title": "Checking and finishing",
+      "text": "Comb through and check that no lashes are joined. Remove the pads, and she opens her eyes. Photo and records.",
+      "why": "<b>Why a photo:</b> to compare at the next infill.",
+      "check": "Everything is separate and the eye is calm."
+    }
+  ],
+  "after": {
+    "items": [
+      "For the first hours, no water, steam or sauna on the lashes, following the manufacturer's instructions",
+      "Clean the lash line every day with an oil-free cleanser (17.13)",
+      "No oil-based make-up remover, no rubbing and no pulling out extensions",
+      "Redness, itching, swelling, pain or sensitivity to light: call the salon straight away",
+      "Infill every two to three weeks"
+    ],
+    "why": "<b>Why no water in the first hours:</b> the adhesive carries on curing for hours after the treatment. Water and steam weaken the bond, and also increase the release of vapour near the eye."
+  },
+  "doctor": "Refer to an eye doctor or A&E if there is: pain in the eye, sensitivity to light, blurred vision, redness that does not pass, discharge, or a feeling of something in the eye that does not go away. Swelling, itching and redness of the eyelids in the hours or days afterwards (suspected allergy to the adhesive): her GP the same day, or NHS 111. Remove the extensions only if it can be done safely and without irritating the eye; otherwise refer her as she is.",
+  "series": {
+    "cards": [
+      [
+        "Infill",
+        "Every two to three weeks. After longer than that, a new set is usually needed."
+      ],
+      [
+        "Records you must keep",
+        "Photo, what was removed, what was attached, adhesive, any reaction, the condition of the natural lashes and the eyelid."
+      ]
+    ],
+    "why": "<b>Why record the eyelid:</b> if flakes or redness appear, the record shows when it started."
+  },
+  "tip": "Show the client the base of her lashes in a magnifying mirror before you clean. Most clients who do not clean at home start the moment they see the debris.",
+  "glossary": [
+    [
+      "infill",
+      "A return appointment where you remove extensions that have grown away from the eyelid or come loose, clean, and attach new extensions to new lashes."
+    ],
+    [
+      "adhesive remover",
+      "A cream or gel product that dissolves extension adhesive. It stays where it is applied, so it is safer near the eye than a liquid remover."
+    ],
+    [
+      "cyanoacrylate adhesive",
+      "The adhesive used for lash extensions. It cures with the moisture in the air and gives off vapour. The main suspect in allergy is the formaldehyde it releases."
+    ],
+    [
+      "gel pad",
+      "A thin gel pad placed over the lower lashes while you work on the upper lashes. It must sit on the skin and not touch the eye itself."
+    ],
+    [
+      "lash isolation",
+      "Separating one natural lash from its neighbours before attaching, so that each lash grows and falls out on its own."
+    ],
+    [
+      "demodex",
+      "A tiny mite that lives in the lash follicles. When the lash line is not kept clean it multiplies and causes itching and inflammation on the rim of the eyelid."
+    ],
+    [
+      "eyelid inflammation (blepharitis)",
+      "Redness, itching and flaking on the rim of the eyelid, near the lash roots. A condition that an eye doctor diagnoses and treats."
+    ],
+    [
+      "dry eye",
+      "An eye that does not make enough tears, or whose tears evaporate quickly. It feels gritty and burns. Extensions and adhesive can make it worse."
+    ],
+    [
+      "trichotillomania",
+      "A recurring urge to pull out hair, including lashes and brows. A condition treated by mental health professionals. Extensions cannot be attached to a lash that has been pulled out."
+    ],
+    [
+      "formaldehyde",
+      "A substance released from lash adhesive as it cures. It irritates the eye and can cause allergy."
+    ],
+    [
+      "high-level disinfection",
+      "The disinfection that the hygiene specification requires for tools that touch skin that may not be intact, such as tweezers. By heat or by a product, following the manufacturer. A tool that has touched blood goes for sterilisation."
+    ],
+    [
+      "sterile eyewash solution",
+      "Sterile saline for rinsing the eyes. A sealed, in-date bottle is always on the trolley for every lash or brow treatment."
+    ],
+    [
+      "permanent make-up",
+      "Pigment implanted into the skin with needles to draw a brow or a line. After every session the skin must heal completely before any treatment in the area."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest and burns quickly, type VI the darkest. The darker the skin, the more easily irritation leaves a mark."
+    ],
+    [
+      "traction alopecia",
+      "Loss of natural lashes when the extension is too heavy or too long for the lash that carries it."
+    ]
+  ],
+  "purpose": "To refresh the set without overloading lashes that have grown, and to keep the lash line clean and healthy.",
+  "sources": [
+    "Amano and colleagues, 2012: 107 cases of eye complications from lash extensions (adhesive, remover, pads, removal under pressure)",
+    "Review on lash extensions and dry eye: formaldehyde in adhesive, demodex and debris on the lash line",
+    "Survey of side effects among users of artificial lashes: heaviness, watering, itching, lash loss",
+    "Accepted professional knowledge not verified in an open source (flagged for professional review): infill every two to three weeks, grown-out extensions are removed"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45–75 minutes"
+    ],
+    [
+      "Depth",
+      "On the lash, no contact with the skin"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Every 2–3 weeks"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Attaching to a lash line that is not clean",
+      "Thorough cleansing before every infill."
+    ],
+    [
+      "Pulling off grown-out extensions",
+      "Cream or gel remover, and slide them off outwards."
+    ],
+    [
+      "Ignoring itching since last time",
+      "Ask, and if there was itching, no infill."
+    ],
+    [
+      "Infilling a set that has mostly fallen out",
+      "Removal and a new set."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Have you had any itching or redness since last time? It matters before I add more adhesive.\""
+    ],
+    [
+      "During",
+      "\"I am taking off the extensions that have grown away from the eyelid. There is no pulling.\""
+    ],
+    [
+      "After",
+      "\"Look at the photo: this is how your lashes look today compared with last time. Keep cleaning them every evening.\""
+    ]
+  ]
+}

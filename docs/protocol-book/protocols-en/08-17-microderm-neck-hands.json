@@ -1,0 +1,313 @@
+{
+  "id": "08-17-microderm-neck-hands",
+  "chapter": 8,
+  "chapterTitle": "Devices: hydrodermabrasion, microdermabrasion, ultrasonic and dermaplaning",
+  "number": "8.17",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Microdermabrasion for the neck and hands",
+  "subtitle": "An add-on for thin areas: the neck and the backs of the hands. A gentle tip, lower suction and pressure than on the face, fewer passes, and strict SPF on the hands.",
+  "tags": [
+    "Depth: superficial",
+    "20–30 minutes (add-on)",
+    "Care on darker skin",
+    "Every 3–4 weeks"
+  ],
+  "purpose": "To smooth and refresh thin skin on the neck and hands, areas that give away age.",
+  "glance": [
+    [
+      "Time",
+      "20–30 minutes"
+    ],
+    [
+      "Depth",
+      "Superficial"
+    ],
+    [
+      "Skin types",
+      "Neck and hands"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Advanced, with training"
+    ]
+  ],
+  "what": {
+    "text": "The skin on the neck and the backs of the hands is thinner than on the face, with less fat, and with bones and tendons close to the surface. Gentle [[microdermabrasion]] smooths it, but with lower settings and a light movement over bones.",
+    "why": "<b>Why separately:</b> if you carry on from the face to the neck and hands at the same strength, the thin areas are the first to go red. Lower the settings before you move to them."
+  },
+  "suits": [
+    "Neck with rough texture",
+    "Dry, dull backs of the hands",
+    "Mild sun spots on the hands",
+    "An add-on to a facial"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no device treatments. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Active acne with red or pus-filled spots",
+      "Active [[rosacea]] or prominent dilated [[visible capillaries]]",
+      "Isotretinoin (e.g. Roaccutane) tablets for acne now or in the last six months: the skin is thin and injures easily",
+      "An active herpes sore (cold sore on the lip), an open wound, sunburn, a rash or an infection in the area",
+      "Warts in the area: the device can spread them",
+      "A peel, laser, waxing or injections in the area in the last two weeks",
+      "A tendency to [[keloids]]",
+      "Sores, cracks or eczema on the hands"
+    ],
+    "why": "<b>Why:</b> the device abrades and suctions. On damaged, inflamed or very thin skin it makes the problem worse. In pregnancy and breastfeeding the skin reacts more strongly and is prone to pigmentation, and under this book's rules there are no device treatments then.",
+    "adapt": [
+      "Blood-thinning medication or a clotting disorder: gentle pressure and suction only, and record it",
+      "Diabetes: work more gently, because sensation and healing are weaker. Uncontrolled diabetes: postpone",
+      "A mole or spot that has changed, bleeds or does not heal: go around it, and if it has changed, refer to a doctor",
+      "Front of the neck: a very light touch, with no pressure on the thyroid gland",
+      "Prominent veins on the hands: go around them"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide which group the client belongs to by the [[Fitzpatrick scale]], the thickness of her skin, its sensitivity and what came up in the consultation. When in doubt, work in the stricter column. In every column, the exact device settings always follow the manufacturer's instructions and your training.",
+    "who": {
+      "s": "Very thin skin, blood-thinning medication, Fitzpatrick IV–VI with marks, hands with prominent veins.",
+      "m": "Normal skin on the neck and hands.",
+      "r": "Thicker skin that has had the treatment with no reaction."
+    },
+    "rows": [
+      [
+        "No retinol or acids beforehand",
+        "7 days",
+        "5 days",
+        "3 days"
+      ],
+      [
+        "Treatment tip",
+        "The gentlest",
+        "The gentlest",
+        "Gentle"
+      ],
+      [
+        "Suction strength",
+        "The manufacturer's lowest",
+        "Low to medium, per the manufacturer",
+        "Medium, per the manufacturer"
+      ],
+      [
+        "Number of passes",
+        "One",
+        "One",
+        "1–2 on the backs of the hands"
+      ],
+      [
+        "Over bones and tendons",
+        "Do not pass over them",
+        "A light, quick movement",
+        "A light movement"
+      ],
+      [
+        "When to stop",
+        "First pink",
+        "Light, even pink",
+        "Light, even pink"
+      ],
+      [
+        "Interval between treatments",
+        "3–4 weeks",
+        "2–3 weeks",
+        "2 weeks"
+      ],
+      [
+        "Sun protection afterwards",
+        "SPF 50 and avoiding the sun for a week",
+        "SPF 50 every day",
+        "SPF 50 every day"
+      ]
+    ],
+    "why": "<b>Why:</b> in thin or sensitive skin the protective layer is thin and the blood vessels are close to the surface, so any abrasion and suction is felt more and can leave redness, pinpoint bleeding or a dark mark ([[PIH]]). Thick, oily skin is more resilient and responds well to deeper work."
+  },
+  "prep": {
+    "cards": [
+      [
+        "A week before",
+        "No retinol, acids or home exfoliation, and no facial waxing."
+      ],
+      [
+        "Before every treatment",
+        "The tip has been cleaned and has gone through [[sterilisation]] following the manufacturer's instructions, and the filter has been changed."
+      ]
+    ],
+    "why": "<b>Why sterilisation:</b> the tip touches skin that has been abraded, so it must be clean and sterile. This is the rule in the hygiene specification this book follows (1.16) for an instrument that touches broken skin."
+  },
+  "equipment": [
+    "Microdermabrasion device with a gentle tip",
+    "Sterilised tips, new filters",
+    "Cleanser, degreasing product",
+    "Rich hand cream, SPF 50"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "devices"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and skin analysis",
+      "text": "The client fills in the {{form:general}} and the {{form:devices}}. You complete the {{form:skin-assessment}}, you go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}.",
+      "why": "<b>Why every time:</b> medication, pregnancy and recent treatments change from visit to visit. Most problems happen because nobody asked.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the list applies, or the client is not sure whether she is pregnant: do not treat today."
+    },
+    {
+      "title": "Lowering the settings",
+      "text": "If you are carrying on from a facial, first lower the suction and change to the gentle tip, following the manufacturer.",
+      "why": "<b>Why first:</b> it is easy to forget in the middle of a treatment. Changing before you move down to the neck is a habit that saves red streaks.",
+      "check": "Settings lower than for the face."
+    },
+    {
+      "title": "Cleansing and drying",
+      "text": "Rings, bracelets, watch and necklace off. Cleanse and degrease the neck and the backs of the hands, and dry.",
+      "check": "The skin is dry."
+    },
+    {
+      "title": "Test on a small area",
+      "text": "Start on the gentlest setting the manufacturer recommends, and make one short pass on the back of the hand. Wait a moment and look.",
+      "why": "<b>Why:</b> this shows you how this skin reacts today, before you go over the whole area. \"Start low\" is a rule with every device.",
+      "check": "Light pink at most.",
+      "stop": "Red streaks, pinpoint bleeding, burning or pain: stop, and do not carry on with the same device today."
+    },
+    {
+      "title": "Stretching the skin and the pass",
+      "text": "Neck: the client tilts her head slightly to the side, and you draw upwards, one side at a time. Hands: the client's hand lies flat on a towel, you stretch the skin on the back of the hand and draw towards the fingers. Over knuckles and tendons, a light, quick movement.",
+      "illustration": "device-stretch.svg",
+      "why": "<b>Why stretch:</b> slack skin is drawn into the tip, which causes red streaks and small bruises. The slower the movement, the deeper the exfoliation, so keep a steady speed.",
+      "check": "The tip is flat, the movement is smooth, and the skin is taut.",
+      "stop": "The skin is drawn into the tip or a red streak appears: stretch more or lower the suction."
+    },
+    {
+      "title": "Check the skin after every pass",
+      "text": "One pass, and look after each area.",
+      "illustration": "endpoint-microderm.html",
+      "why": "<b>Rule:</b> light, even pink is the end point. Red streaks or small pinpoint bleeds ([[petechiae]]) are a sign that the pressure or suction is too strong.",
+      "check": "Light, even pink.",
+      "stop": "Red streaks, pinpoint bleeding or burning: stop in that area at once."
+    },
+    {
+      "title": "Nourish",
+      "text": "Moisturiser for the neck, rich hand cream for the hands.",
+      "check": "The skin is soft."
+    },
+    {
+      "title": "Finish and protection",
+      "text": "On the neck and the backs of the hands. Calming moisturiser and SPF 50. The client does not leave the salon without protection.",
+      "why": "<b>Why in winter too:</b> after exfoliation the protective layer is thinner, and sun in the first few days raises the risk of pigmentation.",
+      "check": "The skin is calm, pink at most, and protected. The client knows what to do at home."
+    },
+    {
+      "title": "Cleaning the device and records",
+      "text": "Clean the tip and put it through [[sterilisation]] following the manufacturer's instructions, change the filter, and wipe the tube and the handpiece. Record in the client file: the device and tip, the settings you chose, the areas, the number of passes and how the skin reacted.",
+      "why": "<b>Why:</b> anything that touched one client's skin does not pass to the next without cleaning, disinfection or sterilisation according to the type of instrument. The records are the starting point for the next treatment.",
+      "check": "Single-use items are in the bin, reusable parts have been cleaned, and the file is up to date."
+    }
+  ],
+  "mistakes": [
+    [
+      "Forgetting to lower the settings after the face",
+      "Change the tip and lower the suction before every thin area."
+    ],
+    [
+      "Pressure over the bones of the hand",
+      "A light, quick movement there."
+    ],
+    [
+      "Letting her go without SPF on her hands",
+      "The hands are in the sun all day."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"The skin here is thinner, so we will work more gently than on your face.\""
+    ],
+    [
+      "During",
+      "\"Leave your hand relaxed on the towel.\""
+    ],
+    [
+      "After",
+      "\"Sunscreen on your hands too, and reapply after every hand wash.\""
+    ]
+  ],
+  "after": {
+    "items": [
+      "24 hours: no heavy make-up, sauna, swimming pool or hard exercise",
+      "3–5 days: no retinol, acids or home exfoliation",
+      "SPF 50 every day, and every two hours outdoors",
+      "SPF 50 on the backs of the hands, and reapply after washing the hands",
+      "A simple moisturiser twice a day"
+    ],
+    "why": "<b>What to expect:</b> light pinkness that fades within a few hours, and sometimes a feeling of tightness for up to three days. Peeling should not appear. If there is peeling, the treatment was too strong, and next time you lower the intensity."
+  },
+  "doctor": "Bruising, blisters, open sores, redness or swelling that does not go down after 48–72 hours, a new dark mark in the weeks after, or signs of infection (local heat, pus, pain that is getting worse): record it, photograph it and refer to a doctor. A mark on the hands that grows or changes as well: refer to a doctor.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 3–4 weeks, together with a facial."
+      ],
+      [
+        "Step up slowly",
+        "Here you hardly step up at all. A second pass only on the backs of the hands, and only in the less strict column."
+      ]
+    ],
+    "why": "<b>Records you must keep at every treatment:</b> the device, the tip or solutions, the settings you chose following the manufacturer, the number of passes and how the skin reacted."
+  },
+  "tip": "Suggest cotton gloves over hand cream to sleep in on the night after. It helps the dry skin on the hands hold on to moisture on the first night.",
+  "glossary": [
+    [
+      "microdermabrasion",
+      "Mechanical device exfoliation: a rough tip or a stream of crystals abrades the skin surface, and suction collects the dead cells."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. The skin reacts strongly to heat, rubbing and suction."
+    ],
+    [
+      "visible capillaries",
+      "Small, dilated blood vessels that show through the skin as fine red lines. Suction, heat and rubbing make them worse."
+    ],
+    [
+      "keloids",
+      "Scars that keep growing and are raised above the skin. A client who is prone to them must be careful of any injury to the skin."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria and viruses on an instrument, for example with heat and pressure (autoclave). Stronger than disinfection."
+    ],
+    [
+      "petechiae",
+      "Small red blood spots under the skin, from tiny blood vessels that have been damaged. In a device treatment this is a sign that the pressure or suction is too strong."
+    ]
+  ],
+  "sources": [
+    "American Academy of Dermatology information on microdermabrasion",
+    "Study on the number of passes and the skin barrier in microdermabrasion (PMC13184425)",
+    "Device guide from an international skincare company: crossing passes and contraindications (background research)",
+    "Ministry of Health uniform specification for cosmetic treatment businesses (Israel, 2021): disinfection, sterilisation, single-use items and products",
+    "General device safety template from manufacturers' public instructions for use (background research, no wording copied)"
+  ],
+  "reviewed": null
+}

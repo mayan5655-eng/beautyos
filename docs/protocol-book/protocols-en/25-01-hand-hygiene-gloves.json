@@ -1,0 +1,271 @@
+{
+  "id": "25-01-hand-hygiene-gloves",
+  "chapter": 25,
+  "chapterTitle": "Business, hygiene and safety",
+  "number": "25.1",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Hand hygiene and gloves in every treatment",
+  "subtitle": "When to wash your hands, when to disinfect them and when to wear gloves. A fixed procedure for the whole team, in every treatment and with every client.",
+  "tags": [
+    "Work procedure",
+    "One to two minutes at every change of client",
+    "For all clients",
+    "In every treatment"
+  ],
+  "what": {
+    "text": "Your hands touch every client, every tool and every surface. That makes them the fastest way to pass on an infection. Washing with water and liquid soap removes dirt and bacteria. [[hand disinfection]] adds protection before a treatment that opens the skin. Disposable gloves keep you separate from blood and body fluids.",
+    "why": "<b>Why it matters:</b> the hygiene specification this book follows (1.16) requires hand washing before and after every client, and gloves in every treatment that penetrates the skin or touches broken skin. It is also what an inspector will check."
+  },
+  "suits": [
+    "Everyone on the team: beauty therapist, nail technician, trainee and cleaner",
+    "Every treatment, from a classic facial to extractions, waxing and manicure",
+    "Treatments in the client's home, with a portable washing kit (25.14)"
+  ],
+  "contra": {
+    "items": [
+      "An open wound or an uncovered cut on your hands: do not treat until it is covered with a waterproof plaster and a glove",
+      "An infectious illness of your own (flu with a fever, an infection of the skin on your hands): do not work",
+      "Rings, bracelets or a watch on your hands: take them off before you start"
+    ],
+    "why": "<b>Why:</b> the hygiene specification does not allow work during an infectious illness and does not allow jewellery on the hands. Under a ring, moisture and bacteria stay where washing does not reach.",
+    "adapt": [
+      "A latex allergy, yours or the client's: work only with nitrile or vinyl gloves",
+      "Dry, cracked skin on your hands from washing: hand cream at the end of the day, and check that the cracks are not open",
+      "Long or artificial nails on the therapist: shorten them, because they tear gloves and collect dirt"
+    ]
+  },
+  "adjust": {
+    "intro": "Here the columns are not decided by skin tone. They are decided by the risk level of the treatment: how likely it is to open the skin or bring contact with blood. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "[[skin penetration]] or a chance of blood: extractions with a needle, all waxing, removing hard skin with a blade or a file, a manicure with skin cutting.",
+      "m": "Possible contact with broken skin without penetration: extractions with the fingers, peels. If blood appears, move to the stricter column.",
+      "r": "Intact skin only: massage, masks, make-up, a classic facial without extractions."
+    },
+    "rows": [
+      [
+        "Hand washing",
+        "Before and after, and after every break",
+        "Before and after, and after every break",
+        "Before and after, and after every break"
+      ],
+      [
+        "Hand disinfection after washing",
+        "Always, and wait for it to dry",
+        "Before the step that touches broken skin",
+        "As needed"
+      ],
+      [
+        "Gloves",
+        "Required from the start, one pair per client",
+        "Required for the step that touches broken skin",
+        "Not required. Gloves if the client has a wound on her skin"
+      ],
+      [
+        "Changing gloves during the treatment",
+        "Every time you touch a phone, a pen or a drawer",
+        "Every time you touch a phone, a pen or a drawer",
+        "Not relevant"
+      ],
+      [
+        "Work clothes",
+        "Light-coloured, and a light-coloured disposable gown changed for every client",
+        "Clean, light-coloured work clothes",
+        "Clean, light-coloured work clothes"
+      ],
+      [
+        "The client",
+        "Washes or cleans the area before the treatment",
+        "Clean the area before the treatment",
+        "Clean the area before the treatment"
+      ]
+    ],
+    "why": "<b>Why:</b> the more the skin is opened, the deeper a single bacterium on the hand can get. The specification requires the disposable gown and gloves from the start in every treatment that penetrates the skin."
+  },
+  "prep": {
+    "cards": [
+      [
+        "At the start of the day",
+        "Short nails, no jewellery on the hands, cuts covered with a waterproof plaster."
+      ],
+      [
+        "At the sink",
+        "Liquid soap, paper towels, a pedal bin with a lid. Hot and cold running water."
+      ]
+    ],
+    "why": "<b>Why:</b> the hygiene specification requires a sink in the treatment room with hot water, liquid soap and paper towels. Bar soap is not allowed, because it stays wet and passes bacteria from one person to the next."
+  },
+  "equipment": [
+    "A hand-washing sink in the treatment room, with hot and cold water",
+    "Liquid soap in a dispenser (not bar soap) and disposable paper towels",
+    "A hand disinfectant",
+    "Disposable nitrile or vinyl gloves in several sizes",
+    "Light-coloured disposable gowns for treatments that penetrate the skin",
+    "A pedal bin with a lid and a bag"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Before the client comes in",
+      "text": "The client fills in the {{form:general}}, and for a new treatment the {{form:treatment-consent}} as well. Prepare all the tools and products in advance, so you do not open drawers with dirty hands.",
+      "why": "<b>Why:</b> every touch of a drawer or a bottle during the treatment carries bacteria from the client to the clean equipment.",
+      "check": "Everything you need is on the trolley, and the forms are complete.",
+      "stop": "A tool is missing halfway through: take off your gloves, wash your hands, fetch it, and put on a new pair."
+    },
+    {
+      "title": "Hand washing",
+      "text": "Running water and liquid soap. Rub the palms, the backs of the hands, between the fingers, the thumbs, the fingertips and the wrists. Rinse well.",
+      "why": "<b>Why:</b> the areas between the fingers and at the fingertips are the ones that get forgotten, and that is where most bacteria stay.",
+      "check": "Every part of the hand has been rubbed with soap.",
+      "stop": "No hot water or liquid soap: do not start a treatment that penetrates the skin until it is put right."
+    },
+    {
+      "title": "Drying",
+      "text": "Dry with a disposable paper towel, and turn off the tap with the towel, if it is an ordinary tap and not a touch-free one.",
+      "why": "<b>Why:</b> a shared cloth towel stays damp and puts bacteria back on clean hands.",
+      "check": "The hands are completely dry."
+    },
+    {
+      "title": "Hand disinfection before an invasive treatment",
+      "text": "In a treatment that penetrates the skin or touches broken skin: rub a hand disinfectant over dry hands, and wait for it to dry.",
+      "why": "<b>Why:</b> the specification requires hand disinfection before an invasive treatment. On wet hands the product is diluted and works less well.",
+      "check": "The product has dried completely before the gloves go on."
+    },
+    {
+      "title": "Putting on gloves",
+      "text": "A new pair for every client. Check there is no tear. In a treatment that penetrates the skin, wear a disposable gown as well.",
+      "why": "<b>Why:</b> a torn glove gives a feeling of safety without the protection.",
+      "check": "The gloves are intact and cover the wrists.",
+      "stop": "A glove tears or is pierced: stop, take them off, wash your hands and put on a new pair."
+    },
+    {
+      "title": "During the treatment",
+      "text": "Do not touch your phone, your face, your hair or the computer. If you have touched one, change your gloves.",
+      "why": "<b>Why:</b> the phone is one of the dirtiest objects in the room, and every touch carries its bacteria to the client.",
+      "check": "The gloves have touched only the client and the treatment tools.",
+      "stop": "There is contact with blood: carry on following the blood exposure procedure (25.6)."
+    },
+    {
+      "title": "Taking off gloves",
+      "text": "Take them off so the outside ends up inside, without touching your skin, and throw them in the bin with a lid. Then wash your hands again.",
+      "why": "<b>Why:</b> the outside of the glove is the dirty side. Washing after removal is a must, because a glove never seals completely.",
+      "check": "The hands were washed after the gloves came off."
+    },
+    {
+      "title": "Between clients and at breaks",
+      "text": "Wash your hands after every break, eating, the toilet, cleaning and contact with body fluids. Before the next client, start again from step 2.",
+      "why": "<b>Why:</b> this is the moment when it is easiest to skip, so this is where most repeat contamination happens.",
+      "check": "There is a wash between every two clients."
+    }
+  ],
+  "after": {
+    "items": [
+      "If the client notices redness, heat or pus in the area over the next few days, she calls you",
+      "If she has a wound or a skin infection, she tells you before the next appointment",
+      "She is welcome to ask how you disinfect and change gloves. A client who sees the procedure trusts you more"
+    ],
+    "why": "<b>Why:</b> being open about your hygiene procedure protects you: a client who saw hand washing and new gloves will not suspect you of an infection, and will report early if something is wrong."
+  },
+  "doctor": "The procedure itself does not need a doctor. Refer the client to her GP if signs of infection appear in the treated area: local heat, swelling, pus or pain that is getting worse. For yourself: if you are pricked by a used tool, get urgent medical advice the same day (25.6). A rash on your hands from the gloves or the washing that does not go: see your GP, and it is also a sign to check for a latex allergy.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "For every client, in every treatment, without exception."
+      ],
+      [
+        "Records and training",
+        "Every new member of staff has hygiene training, and a refresher once a year. Record who, when and what in a training log."
+      ]
+    ],
+    "why": "<b>Why:</b> the specification requires training for every new member of staff and a yearly refresher with a log. At an inspection, they ask to see the log."
+  },
+  "tip": "Put up a small sheet by the sink with the 5 moments for washing: before a client, before an invasive treatment, after contact with fluids, after taking off gloves, after a break. A new trainee learns it in a week.",
+  "glossary": [
+    [
+      "hand disinfection",
+      "Rubbing a disinfectant product over clean, dry hands. It adds protection before a treatment that opens the skin, and it does not replace washing when the hands are dirty."
+    ],
+    [
+      "skin penetration",
+      "Any entry into tissue: pricking, scratching, shaving, scraping, cutting or tearing. That is how the specification defines it, and every such treatment requires gloves and a gown."
+    ],
+    [
+      "nitrile gloves",
+      "Disposable gloves made of synthetic rubber. No latex, so they also suit someone who is allergic to latex."
+    ]
+  ],
+  "purpose": "To stop bacteria, viruses and fungi passing between clients, and between the client and you.",
+  "sources": [
+    "Ministry of Health uniform specification for licensing item 1.4a (Israel, 2026 edition): health chapter: the therapist's hygiene, a sink in the treatment room, gloves and a gown for skin penetration, yearly training",
+    "Business Licensing Regulations (proper sanitary conditions for non-medical businesses treating the human body) (Israel, 1992): no work during an infectious illness",
+    "Safety guidance for the beauty sector in Ireland and Italy: nitrile or vinyl preferred over latex (background research)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "1–2 minutes at every change"
+    ],
+    [
+      "Depth",
+      "Procedure, no skin treatment"
+    ],
+    [
+      "Skin types",
+      "For every client"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "The same procedure for everyone"
+    ],
+    [
+      "Frequency",
+      "Before and after every client"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Gloves instead of hand washing",
+      "Wash before the gloves and after them. A glove does not replace washing."
+    ],
+    [
+      "Answering the phone with gloves on",
+      "Take off the gloves, answer, wash and put on a new pair."
+    ],
+    [
+      "A wedding ring \"because it is always on\"",
+      "No jewellery on the hands while you work. You can keep it in a small box by the sink."
+    ],
+    [
+      "A cloth towel by the sink",
+      "Disposable paper towels only."
+    ],
+    [
+      "The same pair of gloves for two clients",
+      "One pair for one client, thrown away straight after the treatment."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I am washing my hands and putting on new gloves, as I do in every treatment.\""
+    ],
+    [
+      "During",
+      "\"One moment, I am changing gloves because I touched the drawer. It is part of the procedure.\""
+    ],
+    [
+      "After",
+      "\"If you see heat, swelling or pus in the area over the next few days, call me straight away.\""
+    ]
+  ]
+}

@@ -142,3 +142,24 @@ Invoked on request (e.g. "do an improvement pass on X"). The method:
    green light to patch it; wait for explicit sign-off, the same way "Ship
    the two headline bugs now" was a specific, scoped authorization, not a
    blanket one.
+
+## 7. Vercel build costs — learned from a real bill (9 Dec 2026)
+
+- Every push to any branch builds the **whole Kalmea app** on paid elastic
+  build machines (~3 min each), unless the ignore step skips it. Frequent
+  checkpoint pushes to two branches during the protocol-book translation
+  caused ~100 app builds in 3 days and doubled the monthly spend ($221 of a
+  $110 budget).
+- The fix lives in root `vercel.json`: `ignoreCommand` skips the app build
+  when a commit touches only `docs/` or `sites/`. Keep it. If a new non-app
+  folder is added (content, research, generated sites), add it to the
+  exclude list.
+- Before any long run of commits (translation loops, generated content,
+  batch jobs): batch the pushes (one per unit of work, one branch), and
+  check that the commits will not trigger app builds. Count builds with the
+  deployments API if unsure. Unexpected build spend counts as "costs money"
+  and needs her approval.
+- Cancel queued branch builds that are no longer needed
+  (`PATCH /v12/deployments/{id}/cancel`).
+- Never suggest a spend limit that pauses projects: it takes kalmea.app down
+  for her clients.

@@ -1,0 +1,95 @@
+{
+  "id": "01-21-documentation-consent",
+  "chapter": 1,
+  "chapterTitle": "Professional foundations",
+  "number": "1.21",
+  "lang": "en-GB",
+  "title": "Records and informed consent",
+  "subtitle": "If it was not written down, as far as everyone is concerned it did not happen. Good records help you plan the next treatment, and protect you and the client if something goes wrong.",
+  "intro": "Every client has a file. The file holds three kinds of document. A consultation form that she fills in and signs, and updates when something changes. A record of [[informed consent]] to the treatment: she has had an explanation of the treatment, the risks and the alternatives, and has signed that she understood. And a record of every visit, which you write. All the forms are on the book's forms page, with your logo.",
+  "sections": [
+    {
+      "title": "Which forms, and when",
+      "items": [
+        "{{form:general}}: before the first treatment, and updated once a year or whenever something changes.",
+        "An add-on for the type of treatment, for example {{form:peel}} or {{form:devices}}: in addition to the general consultation form.",
+        "{{form:treatment-consent}}: before every new treatment, and at every treatment with needles or peels.",
+        "{{form:photo-consent}}: before any photo, even a photo for the file only.",
+        "{{form:minor-consent}}: for every client under 18. See protocol 25.11.",
+        "{{form:pregnancy}}: when the client is pregnant, trying to conceive or breastfeeding."
+      ],
+      "why": "<b>Why a form for each treatment:</b> the risks of a peel are different from those of waxing. A client who signed a general explanation has not had an explanation of this treatment."
+    },
+    {
+      "title": "Informed consent: what it really is",
+      "items": [
+        "Before she signs, explain in plain words: what will be done, what she will feel, what to expect in the days afterwards, what the risks are, and what the alternatives are.",
+        "Give her time to ask questions. If she is in a hurry, it is better to postpone the treatment.",
+        "A minor: a parent or guardian signs. A client who does not understand English well: explain in a language she understands.",
+        "She may change her mind at any moment, even in the middle of the treatment.",
+        "A signature without an explanation is not worth much. The explanation is what matters."
+      ],
+      "why": "<b>Why:</b> if there is an unexpected reaction, the first question will be whether she knew it could happen. A real explanation, and a record of it, answer that question."
+    },
+    {
+      "title": "What to write at every visit",
+      "items": [
+        "The date, and what has changed on the consultation form. If nothing has changed, write \"no change\".",
+        "The condition of the skin today, and which column she belongs to (stricter, standard, less strict).",
+        "What was done: the product name, the concentration on the label, the contact time, the number of layers. For a device: the device name and the programme, following the manufacturer.",
+        "The highest number on the sensation scale (see 1.2), and how the skin looked at the end.",
+        "What the client was told and what she was given in writing to take away.",
+        "Any unusual reaction, what you did, and whether you referred her. See 1.22.",
+        "Patch test: what was tested, where, when it was read and the result. See 1.17."
+      ],
+      "why": "<b>Why in detail:</b> at the next treatment you need to know exactly where to carry on from. \"Standard peel\" means nothing a month later."
+    },
+    {
+      "title": "Photographs",
+      "items": [
+        "Only with signed consent, and only for the use she agreed to. A photo for the file is not a photo for Instagram.",
+        "The same lighting, the same background, the same distance and the same angles every time. See protocol 2.14.",
+        "Store them somewhere secure, not in the personal gallery on your phone.",
+        "A client who asks for her photos to be deleted: delete them, and record that they were deleted."
+      ],
+      "why": "<b>Why:</b> a photo of a face is personal data. Publishing it without consent damages trust and may be against the law."
+    },
+    {
+      "title": "Storage and privacy",
+      "items": [
+        "The file is kept in a locked place or in a password-protected system. Only you, and anyone working with you who treats her, can see it.",
+        "There is no single legal retention period for client files: keep them for as long as you need them for treatment, follow-up or defending a claim, and then delete them or remove identifying details. UK data protection law (UK GDPR) expects you not to keep personal data longer than you need it.",
+        "Do not share information about a client with anyone without her consent, not even with family members.",
+        "It is worth having your forms and consent wording checked once by a solicitor. See protocol 25.10."
+      ],
+      "why": "<b>Why:</b> a consultation form contains medical information. It needs the same care as any medical document."
+    }
+  ],
+  "glossary": [
+    [
+      "informed consent",
+      "The client has had an explanation of the treatment, the risks and the alternatives, has understood, and has signed. The explanation is what matters, not the signature."
+    ],
+    [
+      "consultation form",
+      "A form the client fills in about her health, medication and previous treatments. It is updated whenever something changes."
+    ],
+    [
+      "contact time",
+      "How long the product stays on the skin. One of the main things that sets the strength."
+    ],
+    [
+      "client file",
+      "All the documents for one client: consultation forms, consents, visit records and photos."
+    ]
+  ],
+  "sources": [
+    "The research file on Israel: recommendation of signed informed consent for every active treatment, recording patch tests and photos with consent; the Israeli Patient's Rights Act applies to medical treatment and not to beauty therapy (to be checked with a lawyer)",
+    "The Israeli uniform specification for business licensing item 1.4A, section 3.19: keeping records for five years (from the research file on Israel)",
+    "The Israeli Legal Capacity and Guardianship Law, 1962: parental consent for an act by a minor (from the research file on Israel)",
+    "The research file on facials: signed consent before every treatment and recording the product, the device and the reaction",
+    "Working answers to the legal questions (December 2026, not a signed legal opinion): there is no single retention period for a client file; data minimisation by purpose, and the Israeli Privacy Protection Law with Amendment 13"
+  ],
+  "status": "draft-unverified",
+  "reviewed": null
+}

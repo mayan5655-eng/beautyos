@@ -1,0 +1,358 @@
+{
+  "id": "22-01-rf-body",
+  "chapter": 22,
+  "chapterTitle": "Body devices and contouring",
+  "number": "22.1",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "RF for the body",
+  "subtitle": "Gentle heating of the skin with radio waves and suction, area by area, up to a pleasant warmth as the client reports it. For a gradual improvement in how firm the skin looks and in the look of cellulite, with no promise of slimming.",
+  "tags": [
+    "Depth: heating beneath the skin",
+    "45–60 minutes",
+    "Abdomen, thighs, buttocks, arms",
+    "Course"
+  ],
+  "what": {
+    "text": "A body [[RF]] device passes electrical energy through the skin and heats the [[dermis]]. Most body devices also have [[vacuum]], a gentle suction that lifts the skin and moves it. You divide the area into small squares, bring each square to a pleasant, even warmth, and move on to the next.",
+    "why": "<b>What is known:</b> the heat and suction improve the look of the skin and how firm it feels for a while. In research on devices for [[cellulite]] the results are mixed, and it is not known how long they last. Cosmetic RF does not remove fat and does not slim, and you tell the client this at the consultation. <b>Checking the limits:</b> the information here is for background only. The limits of the profession and the regulations where you work may change, or the authorities may interpret them differently. Before you carry it out, check the law, guidance from the authorities, your professional insurance policy and your recognised training to see whether you may carry out this treatment and under what conditions."
+  },
+  "suits": [
+    "Mild laxity in the look of the skin on the abdomen, thighs or arms",
+    "Mild to moderate cellulite in appearance, in a client who understands that the change is moderate",
+    "A client who is ready for a course and for habits at home (movement, moisturising)",
+    "Darker skin only in the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "A pacemaker, defibrillator or any electronic device implanted in or worn on the body (insulin pump, nerve stimulator): the current can disrupt how it works",
+      "Metal in the body in the treatment area (screws, plates, a joint replacement): the metal heats up and concentrates the energy",
+      "Epilepsy or a history of seizures: electrical stimulation can trigger a seizure",
+      "Pregnancy and breastfeeding: no body device treatments. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Heart disease, heart failure, an irregular heartbeat or blood pressure that is not under control: do not pass current and heat through the body",
+      "Active cancer, or recent chemotherapy or radiotherapy: no device treatment",
+      "Reduced sensation in the area (for example diabetes with nerve damage): she will not feel if something is burning or pressing too hard",
+      "[[DVT (deep vein thrombosis)]] now or in the past, or a suspected clot (one swollen, hot, painful calf): do not treat, and send her for an urgent GP appointment or to NHS 111 the same day",
+      "Prominent [[varicose veins]], [[phlebitis]] or broken capillaries in the area: do not work over them",
+      "Blood-thinning medicine or a clotting disorder: a risk of bruising",
+      "An open wound, infection, rash, active eczema or psoriasis, sunburn or herpes in the area",
+      "Fillers in the area in the last two weeks, or she does not know what was injected and when",
+      "Surgery in the area that has not fully healed. Drainage after cosmetic surgery: protocol 21.11",
+      "Under 18",
+      "[[isotretinoin (e.g. Roaccutane)]] (acne tablets) in the last six months: the skin is thin and heals slowly"
+    ],
+    "why": "<b>Why:</b> RF involves both current and heat. The current disrupts implanted devices and concentrates in metal, and the heat makes inflammation, damaged veins and injured skin worse. All of its safety rests on what the client feels, so a client who cannot feel properly in an area is not treated there. In pregnancy there is no device treatment at all: there is no proof of harm, but there is no proof of safety either.",
+    "adapt": [
+      "Darker skin ([[Fitzpatrick scale]] IV–VI): the stricter column. Built-up heat triggers a dark mark ([[PIH]])",
+      "Diabetes that is under control, with no loss of sensation: the stricter column, and check that she can feel warmth in the area before you start",
+      "A copper coil (IUD): not on the lower abdomen",
+      "First time on the device: the stricter column, and a test on a small area"
+    ]
+  },
+  "adjust": {
+    "intro": "With body RF the heat is the irritant, and the suction adds pressure. Decide on the group by the [[Fitzpatrick scale]], the thickness of the skin and the state of the veins in the legs. When in doubt, the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI) or skin prone to marks, thin skin, capillaries on the legs, diabetes under control, first time on the device.",
+      "m": "Fair to medium skin (Fitzpatrick I–III) that has already had RF with no reaction.",
+      "r": "Thick skin, fair to medium, that has had several treatments with no reaction at all."
+    },
+    "rows": [
+      [
+        "Intensity at the first treatment",
+        "The manufacturer's lowest",
+        "Low, per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Suction",
+        "The gentlest, or no suction if the manufacturer allows it",
+        "Gentle, per the manufacturer",
+        "Per the manufacturer and her comfort"
+      ],
+      [
+        "The warmth at which you stop",
+        "Gentle warmth, no more",
+        "Pleasant, even warmth",
+        "Pleasant, even warmth, no more"
+      ],
+      [
+        "Test on a small area",
+        "At every first treatment and at every change of setting",
+        "At the first treatment",
+        "At the first treatment"
+      ],
+      [
+        "Cooling afterwards",
+        "Cool towel, always",
+        "As needed",
+        "As needed"
+      ],
+      [
+        "Sun on the treated area",
+        "Autumn and winter preferred, area kept covered",
+        "SPF on an exposed area",
+        "SPF on an exposed area"
+      ],
+      [
+        "Interval in the course",
+        "Once a week, per the manufacturer",
+        "Once a week, per the manufacturer",
+        "Per the manufacturer"
+      ]
+    ],
+    "why": "<b>Why:</b> in darker skin heat stimulates the pigment cells, and a dark mark ([[PIH]]) can last for months. On thin skin and over capillaries the suction leaves marks. In every column you never go beyond \"warm and pleasant\", and the settings always follow the manufacturer and your training."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before you buy or operate a device",
+        "Check whether it is registered as a medical device ([[medical device registration]]). If it is, use it only for its intended purpose and under the conditions of its registration."
+      ],
+      [
+        "When booking",
+        "Ask about a pacemaker, metal in the body, clots and varicose veins, pregnancy, injections in the area and diabetes. Ask her not to put cream or oil on the area on the day of the treatment."
+      ]
+    ],
+    "why": "<b>Why no cream:</b> oil and silicone on the skin block the current unevenly, and where the current does pass, it concentrates."
+  },
+  "equipment": [
+    "Body RF device with a suction head the manufacturer approves for the body",
+    "The manufacturer's coupling gel or oil, depending on the head",
+    "Disposable briefs or the manufacturer's bodysuit",
+    "Towels, a cool towel, a gentle cleanser",
+    "Camera for photos in the same lighting and at the same distance, and a record form"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "body",
+    "devices"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and consent",
+      "text": "The client fills in the {{form:general}}, the {{form:body}} and the {{form:devices}}. You go through the \"when not to treat\" list together, question by question. Check her legs while she stands: varicose veins, capillaries, a swollen or red calf. The client signs the {{form:treatment-consent}}.",
+      "why": "<b>Why every time:</b> a clot, surgery, a pregnancy or a new medicine can appear between one treatment and the next. A regular client will not always mention it herself.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the list applies, she is pregnant or breastfeeding, or she is not sure and does not want to answer."
+    },
+    {
+      "title": "Setting expectations",
+      "text": "Explain simply: the heat and suction improve the look of the skin gradually, over a course. It does not remove fat, it does not slim and it does not get rid of cellulite. The result also depends on movement, weight and moisturising at home.",
+      "why": "<b>Why now:</b> a client who expects to slim will be disappointed even by an excellent treatment. What is said before the treatment is what she will measure it by afterwards.",
+      "check": "The client knows what the treatment can and cannot give, and has said it in her own words.",
+      "stop": "She expects to lose weight or inches: do not sell her a course, and explain again."
+    },
+    {
+      "title": "Before records",
+      "text": "Photograph the area while she stands, in the same lighting and at the same distance, only with written consent. Do a [[pinch test]] and write down what you see.",
+      "why": "<b>Why:</b> a moderate change cannot be seen in the mirror. Photos taken in the same conditions are the only way to show her, and you, what happened over the course.",
+      "check": "There are before photos and a note of the pinch test.",
+      "stop": "She does not consent to photos: record it in words only."
+    },
+    {
+      "title": "No metal",
+      "text": "The client takes off jewellery, piercings in the area and her watch, and you take off your rings. She wears disposable briefs or the bodysuit the manufacturer specifies.",
+      "why": "<b>Why:</b> metal near the area concentrates the current or the heat and can burn. The bodysuit keeps things hygienic and helps the head hold the skin properly.",
+      "check": "No jewellery in the treatment area, and the client is covered with dignity.",
+      "stop": "A piercing that does not come out: do not work in its area."
+    },
+    {
+      "title": "Checking the device",
+      "text": "Check that the cable, handle and suction head are intact, clean and disinfected, and that the intensity is at zero before you switch on. Choose the settings according to the manufacturer's instructions and your training, and at a first treatment start from the lowest.",
+      "why": "<b>Why intensity at zero:</b> switching on at high intensity when the head is already on the skin gives a jolt or sudden heat, and the client will be startled.",
+      "check": "The device is working properly and the intensity is at zero.",
+      "stop": "A torn cable, a cracked head, or a device that heats up or makes an unusual noise: do not use it."
+    },
+    {
+      "title": "Dividing into squares, and gel",
+      "text": "Divide the area in your mind into squares the size of your palm. Apply a thin layer of the manufacturer's [[coupling gel]] to the first square only.",
+      "why": "<b>Why squares:</b> a small area reaches an even warmth. When you work on too large an area, the heat spreads out and has no effect, or you try to make up for it with intensity.",
+      "check": "A thin, even layer, with no dry patches.",
+      "stop": "Itching or redness from the gel: remove it and do not continue."
+    },
+    {
+      "title": "Test on a small area",
+      "text": "At the lowest intensity and suction, work on one square and ask what she feels. Wait a moment and look at the skin.",
+      "why": "<b>Why:</b> this way you learn how her skin responds and how she describes heat, before you work on the whole area.",
+      "check": "Even pink, and the client describes a pleasant warmth.",
+      "stop": "A white patch, strong redness, burning, swelling or a dark suction mark: do not continue today."
+    },
+    {
+      "title": "Working square by square",
+      "text": "Place the head in full contact and only then switch on. Keep it moving the whole time, in the movements the manufacturer specifies, towards the [[lymph nodes]]: upwards on the legs, and on the abdomen towards the groin below the navel and towards the armpit above the navel, following the manufacturer's route. Ask every few moments: \"Pleasant, warm, or too hot?\" When the square reaches a pleasant, even warmth, move on to the next.",
+      "why": "<b>Why in motion and by what she feels:</b> a head that stays in one spot builds up heat there until it burns. No number tells you when it is enough: the client is the thermometer.",
+      "check": "Full contact, continuous movement, and the client answers \"pleasant\" or \"warm\".",
+      "stop": "\"Too hot\", a sharp prickle, a white patch or a dark suction mark: lift off the area at once and cool it."
+    },
+    {
+      "title": "Removing, cooling and moisturising",
+      "text": "Remove the gel with a damp towel. A cool towel following the table, then a simple moisturiser.",
+      "why": "<b>Why cooling:</b> heat keeps building up in the skin for a few minutes more. Cooling shortens the redness.",
+      "check": "The skin is evenly pink, with no spots and no suction marks.",
+      "stop": "A blister, a white spot or redness in the shape of the head: cool it, photograph it, record it and refer."
+    },
+    {
+      "title": "Cleaning the device and record keeping",
+      "text": "Switch the device off. Clean and disinfect the heads and cables according to the manufacturer's instructions, and put single-use items in the bin. Record on the client record: the areas, the intensity and suction you chose, how the client described the warmth in each area, and the skin's reaction.",
+      "why": "<b>Why record it:</b> at the next treatment you will know where to continue from, and if there is a complaint, the record protects you.",
+      "check": "The equipment is clean and ready for the next client, and the record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "Slight pinkness in the area for up to about an hour is expected",
+      "24 hours: no sauna, very hot bath or strenuous exercise",
+      "Drink water as usual, and keep up movement and moisturising at home",
+      "SPF on an area exposed to the sun",
+      "A blister, a mark or a painful spot: take a photo and call straight away"
+    ],
+    "why": "<b>Why no heat:</b> the skin has already been heated in the treatment. A sauna or a hot bath adds heat on top of heat, and on darker skin that raises the risk of a mark."
+  },
+  "doctor": "A blister, a burn, a white or dark spot that remains, pain or swelling that is getting worse, or redness that has not passed within 48 hours: cool it, photograph it, record it and refer her to her GP. One swollen, hot, painful calf (a suspected clot): an urgent GP appointment or NHS 111 the same day. Breathlessness or chest pain: call 999.",
+  "series": {
+    "cards": [
+      [
+        "Course",
+        "Usually once a week, with the number of treatments per the manufacturer. At the end of the course, photograph again in the same conditions and decide on maintenance together."
+      ],
+      [
+        "Step up slowly",
+        "Change only one thing at each treatment, intensity or suction, always per the manufacturer and your training."
+      ]
+    ],
+    "why": "<b>Records required at every treatment:</b> the settings you chose, the areas, and how the client described the warmth, in her own words."
+  },
+  "tip": "UK prerequisites: under England's proposed licensing scheme this procedure is expected to need oversight by a named regulated prescriber, as well as a practitioner licence and licensed premises; the scheme has no start date yet. Before you offer it, see Working in England (1.23) at the front of the book. When the client asks how many centimetres she will lose, answer honestly: none. The course improves the look of the skin and how it feels to the touch. A client who heard this beforehand comes back to you, and a client who was promised slimming does not come back to anyone.",
+  "glossary": [
+    [
+      "RF",
+      "Radiofrequency: electrical energy that heats the second layer of the skin without harming the skin surface."
+    ],
+    [
+      "dermis",
+      "The second layer of the skin, beneath the top layer. This is where the collagen, blood vessels and nerves are."
+    ],
+    [
+      "vacuum",
+      "Gentle suction from the device that lifts a fold of skin into the treatment head or between rollers and moves it."
+    ],
+    [
+      "cellulite",
+      "A dimpled look in the skin of the thighs, buttocks and abdomen, from fat pushing up into the layer of skin. Almost all women have it, and it is not a disease."
+    ],
+    [
+      "pinch test",
+      "Gather a fold of skin between your thumb and fingers and look at whether the dimples appear only when pinched or also when she simply stands. It helps record the starting point."
+    ],
+    [
+      "lymph nodes",
+      "Small filtering stations for lymph fluid. In the legs they are grouped behind the knee and in the groin, and for the arm in the armpit."
+    ],
+    [
+      "coupling gel",
+      "A gel supplied by the manufacturer so that the energy reaches the skin evenly, without hot spots."
+    ],
+    [
+      "DVT (deep vein thrombosis)",
+      "A blood clot in a deep vein, usually in the leg. Signs: a swollen, painful, warm calf, usually in one leg. Pressure and movement can shift the clot, so do not treat, and send her for an urgent GP appointment or to NHS 111 the same day. Breathlessness or chest pain: call 999."
+    ],
+    [
+      "varicose veins",
+      "Widened, raised, twisting veins on the legs. Do not press, apply suction or heat over them."
+    ],
+    [
+      "phlebitis",
+      "An inflamed vein near the surface: a red, hot, painful line along the leg. Refer her to her GP."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and rarely burns."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, heat or friction that was too strong. Common on darker skin and can last for months."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "A prescription medicine for severe acne. It thins the skin and slows healing for up to six months after stopping."
+    ],
+    [
+      "medical device registration",
+      "Official registration of a device as a medical device. A registered device is operated only for the purpose and under the conditions stated in its registration."
+    ]
+  ],
+  "purpose": "To gradually improve the look of the skin and how firm it looks on the body with gentle heating and suction, safely and with no promise of slimming.",
+  "sources": [
+    "Instructions for use from manufacturers of cosmetic RF devices: coupling gel, constant movement, heat by the client's report, contraindications",
+    "US Food and Drug Administration 510(k) summaries for body RF and vacuum devices",
+    "DermNet on cellulite, and a scientific review of cellulite treatments (PMC11214470): devices give mixed results",
+    "Ministry of Labour beauty therapy curriculum and practical exam guidelines (Israel): electrical devices, RF, vacuum and ultrasound",
+    "State Comptroller Report 69B (Israel, 2019) on the regulation of aesthetic treatments in Israel",
+    "California Board of Barbering and Cosmetology bulletin on devices in skin care: RF, EMS and fat reduction as procedures that may be medical",
+    "Trivedi et al. 2017, Dermatologic treatments in pregnancy and lactation (PMC5418954)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45–60 minutes"
+    ],
+    [
+      "Depth",
+      "Heating beneath the skin, with no harm to the skin surface"
+    ],
+    [
+      "Skin types",
+      "All, darker skin in the stricter column"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "Once a week, as a course"
+    ],
+    [
+      "Level",
+      "Advanced, certified for the device"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Working on the whole thigh at once",
+      "Small squares, each one up to a pleasant warmth."
+    ],
+    [
+      "Raising the intensity because she \"cannot feel anything\" on the body",
+      "Step up only per the manufacturer, and by one level per treatment."
+    ],
+    [
+      "Running the suction over varicose veins",
+      "Note them at the consultation and skip them."
+    ],
+    [
+      "Selling a course with numbers of centimetres",
+      "Describe an improvement in look and feel, and take photos to show it."
+    ],
+    [
+      "Forgetting to check the legs while she stands",
+      "Check for varicose veins and a swollen calf before every treatment."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"You will feel warmth that builds up slowly, and suction that feels like a massage. I will keep asking how the warmth is, and if it is too hot, tell me straight away.\""
+    ],
+    [
+      "During",
+      "\"Now we move on to the next square. How does it feel, pleasant or too hot?\""
+    ],
+    [
+      "After",
+      "\"Your skin is a little pink, and that passes within an hour. No sauna or hot bath today. We will carry on in a week, and take photos again at the end of the course.\""
+    ]
+  ]
+}

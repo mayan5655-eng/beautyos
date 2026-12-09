@@ -1,0 +1,267 @@
+{
+  "id": "21-08-aromatic-oil-body-massage",
+  "chapter": 21,
+  "chapterTitle": "Body: exfoliation, wraps, back treatments and body acne",
+  "number": "21.8",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Aromatic oil body massage",
+  "subtitle": "A calming body massage of 60 to 90 minutes, in a carrier oil with a little [[essential oils]]. In pregnancy only after a conversation, and with no essential oils.",
+  "tags": [
+    "Depth: muscles, light to medium pressure",
+    "60–90 minutes",
+    "All skin types",
+    "As needed"
+  ],
+  "what": {
+    "text": "A full body massage with long strokes and soft kneading, using a blend of [[carrier oil]] and a little essential oil that the client chose by its scent. The scent and the touch together are calming.",
+    "why": "<b>Why it works:</b> slow, steady touch relaxes the muscles and slows the breathing. A pleasant scent adds to the feeling. Essential oils are very strong, so a small amount in a carrier oil is enough. More than that is no more calming, and only raises the risk of irritation."
+  },
+  "suits": [
+    "Stress, tiredness and muscle tension",
+    "A client who loves scents and massage",
+    "Dry skin, which benefits from the oil",
+    "Fitzpatrick I–VI"
+  ],
+  "contra": {
+    "items": [
+      "A suspected blood clot ([[DVT (deep vein thrombosis)]]): a swollen, hot, painful calf. Do not touch, and send her for an urgent GP appointment or to NHS 111 the same day",
+      "A temperature, an acute illness or a skin infection on the area",
+      "Heart failure or kidney failure",
+      "Active cancer, or chemotherapy or radiotherapy now",
+      "An inflamed vein (a vein that is red, hot and painful along its length)",
+      "High blood pressure that is not controlled",
+      "An allergy to fragrances, or a previous reaction to an essential oil",
+      "Asthma that is triggered by scents: no essential oils",
+      "Wounds, a rash, sunburn or eczema in a flare: not on the area"
+    ],
+    "why": "<b>Why:</b> essential oils are absorbed through the skin and breathed in. On skin that reacts to fragrance they cause a rash, and with asthma the scent can trigger an attack. The massage itself carries the contraindications of any massage.",
+    "adapt": [
+      "Pregnancy and breastfeeding: only after a conversation. Carrier oil only, with no essential oils, and in pregnancy the [[side-lying position]] as in 21.21",
+      "Sensitive skin: test the blend on the inner arm beforehand, or use carrier oil only",
+      "Children and teenagers: carrier oil only",
+      "Nut allergy: a carrier oil that is not made from nuts"
+    ]
+  },
+  "adjust": {
+    "intro": "Adjusting here is mainly about the blend and the pressure. Decide by the {{form:body}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "Sensitive skin, asthma, pregnancy and breastfeeding, an older client, a first treatment.",
+      "m": "A healthy client who has already had an oil massage with no reaction.",
+      "r": "A client who knows the blend and likes medium pressure or more."
+    },
+    "rows": [
+      [
+        "Essential oils",
+        "None, carrier oil only",
+        "A little, as the manufacturer instructs",
+        "A little, as the manufacturer instructs"
+      ],
+      [
+        "Patch test",
+        "48 hours before (or the manufacturer's time, if longer), on the inner arm",
+        "At the first treatment, on the same day",
+        "When you change the blend"
+      ],
+      [
+        "Pressure",
+        "Light",
+        "Light to medium",
+        "Medium"
+      ],
+      [
+        "Duration",
+        "60 minutes",
+        "60–90 minutes",
+        "90 minutes"
+      ],
+      [
+        "Position",
+        "On her side, or on her back with pillows. In pregnancy, on her side only (21.21)",
+        "Back and front",
+        "Back and front"
+      ],
+      [
+        "Afterwards",
+        "Oil stays on until the evening, no sun",
+        "No sun on the same day",
+        "No sun on the same day"
+      ]
+    ],
+    "why": "<b>Why:</b> some essential oils, especially citrus ones, increase sensitivity to the sun. On sensitive skin and in pregnancy you leave them out, and keep the carrier oil and the touch."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask about asthma, fragrance allergy, pregnancy and breastfeeding."
+      ],
+      [
+        "Before you start",
+        "The client smells 2–3 blends and chooses one. Prepare one portion for the treatment, no more."
+      ]
+    ],
+    "why": "<b>Why one portion:</b> an opened blend oxidises, and oxidised oil irritates the skin."
+  },
+  "equipment": [
+    "Carrier oil in a pump bottle, with a version that is not made from nuts",
+    "Essential oils in dropper bottles, with the date of opening",
+    "A small bowl for the blend",
+    "A disposable sheet and disposable briefs, towels, pillows",
+    "A glass of water"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "body",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and the {{form:body}}, and signs the {{form:treatment-consent}}. Ask about asthma, allergy to fragrances and nuts, pregnancy and breastfeeding.",
+      "why": "<b>Why every time:</b> medicines, blood pressure, pregnancy and the state of the skin change from one visit to the next. The answers here decide whether you treat and in which column.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the \"when not to treat\" list applies, or the client is not sure and does not want to answer: do not treat today."
+    },
+    {
+      "title": "Choosing a scent and preparing the blend",
+      "text": "The client smells a few options and chooses one. Prepare a small blend as the manufacturer instructs, with a low amount of essential oil in the carrier oil.",
+      "why": "<b>Why a low amount:</b> concentrated essential oil irritates and can even burn the skin. In the right blend the scent comes through, and the skin does not react.",
+      "check": "The client likes the scent, and the blend is ready.",
+      "stop": "The scent makes her cough, gives her a headache or makes her feel sick: carrier oil only."
+    },
+    {
+      "title": "A small test",
+      "text": "At the first treatment, apply a little of the blend to the inner arm and wait a few minutes.",
+      "why": "<b>Why:</b> a quick reaction to fragrance appears within minutes. It is better to see it on a small spot.",
+      "check": "No redness or itching.",
+      "stop": "Redness or itching: rinse it off and move to carrier oil."
+    },
+    {
+      "title": "Back massage",
+      "text": "Long strokes along the back, then soft kneading of the shoulders and neck. Not on the spine itself.",
+      "why": "<b>Why start with the back:</b> most tension builds up in the shoulders. When they let go, the rest of the body relaxes faster.",
+      "check": "The breathing slows, and the muscles soften.",
+      "stop": "Sharp pain, numbness or discomfort: lighten the pressure."
+    },
+    {
+      "title": "Legs and arms",
+      "text": "From the feet upwards, long strokes. Calves with pressure as the table says. Then the arms.",
+      "why": "<b>Why upwards:</b> in the direction in which blood and lymph return.",
+      "check": "The client is relaxed.",
+      "stop": "A swollen, hot or painful calf: do not continue on that leg, and send her for an urgent GP appointment or to NHS 111 the same day."
+    },
+    {
+      "title": "Abdomen, upper chest and finishing",
+      "text": "On her back, with a pillow under the knees. Gentle clockwise strokes on the abdomen, then the shoulders and neck from the front. At the end, cover her and a minute of quiet. In pregnancy: stay in the side-lying position and skip the abdomen.",
+      "why": "<b>Why a pillow under the knees:</b> a pillow under the knees releases the lower back when lying on the back.",
+      "check": "The client is relaxed and steady when she gets up.",
+      "stop": "Dizziness, nausea or discomfort lying on her back: move to lying on her side."
+    }
+  ],
+  "after": {
+    "items": [
+      "Leave the oil on the skin for a few hours",
+      "No direct sun on the same day",
+      "Drink water",
+      "Itching or a rash in the evening: wash with water and a mild soap, and contact you"
+    ],
+    "why": "<b>Why no sun:</b> some essential oils increase sensitivity to the sun and can leave marks."
+  },
+  "doctor": "Refer her to her GP: a rash, blisters or itching that do not pass within 48 hours. Shortness of breath or wheezing after the treatment: call 999. A swollen, hot, painful calf: an urgent GP appointment or NHS 111 the same day.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "As needed, from once every two weeks to once a month."
+      ],
+      [
+        "Records you must keep",
+        "Which blend, in what amount, pressure, position and reaction."
+      ]
+    ],
+    "why": "<b>Why record it:</b> a reaction to an essential oil comes back. If there was one, it must be in her record."
+  },
+  "tip": "Do not sell an essential oil as a treatment for anything. It is a scent that calms. A client who gets a scent she loves and good touch will come back, without you promising her better sleep or a detox.",
+  "glossary": [
+    [
+      "essential oils",
+      "Concentrated scent extracts from plants. They are very strong, so always dilute them in a carrier oil and never put them straight on the skin."
+    ],
+    [
+      "carrier oil",
+      "A gentle plant oil, such as almond or jojoba, used to dilute essential oils and for the hands to glide on in a massage."
+    ],
+    [
+      "DVT (deep vein thrombosis)",
+      "A blood clot in a deep vein, usually in the leg. Signs: a swollen, painful, warm calf, usually in one leg. Massage can move it, so do not treat, and send her for an urgent GP appointment or to NHS 111 the same day. Breathlessness or chest pain: call 999."
+    ],
+    [
+      "side-lying position",
+      "A position with a pillow between the knees, a pillow under the bump and a pillow under the head. This keeps pressure off the abdomen and the large blood vessels."
+    ]
+  ],
+  "purpose": "To calm the body and the breathing with a slow massage and a scent the client chose, without irritating the skin.",
+  "sources": [
+    "The aromatherapy method of a professional skincare brand: a low concentration of essential oils in the blend (background research)",
+    "Spa menus of skincare brands: a body scrub of about half an hour, a massage of an hour, and a combined ritual (background research)",
+    "List of contraindications to massage: blood clot, temperature, heart and kidney failure, active cancer (accepted massage literature, not verified in a primary source)",
+    "A case report on massage in pregnancy: a 5 times higher risk of a blood clot, lying on the side, no deep work on the calves (PMC13537309)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "60–90 minutes"
+    ],
+    [
+      "Depth",
+      "Muscles, light to medium pressure"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, in the stricter column, no essential oils"
+    ],
+    [
+      "Frequency",
+      "As needed"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Adding more essential oil to make the scent stronger",
+      "Only as the manufacturer instructs. More than that irritates."
+    ],
+    [
+      "Essential oils in pregnancy",
+      "Carrier oil only."
+    ],
+    [
+      "A large blend for the week",
+      "One portion for each treatment."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Have a smell and choose what you like. If the scent bothers you halfway through, we will switch to an unscented oil.\""
+    ],
+    [
+      "During",
+      "\"Is the pressure all right? I can go lighter or firmer.\""
+    ],
+    [
+      "After",
+      "\"Leave the oil on your skin, and no direct sun today.\""
+    ]
+  ]
+}

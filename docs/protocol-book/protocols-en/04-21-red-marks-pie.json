@@ -1,0 +1,274 @@
+{
+  "id": "04-21-red-marks-pie",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.21",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Red marks after acne (PIE)",
+  "subtitle": "The spots have gone, and pink or red marks are left in their place. Cool and calm, with no heat and no rubbing, and red light can be added as the manufacturer directs.",
+  "tags": [
+    "Depth: skin surface only",
+    "45 minutes",
+    "All skin types",
+    "Every 2–4 weeks"
+  ],
+  "purpose": "To help the red marks fade faster, and above all not to add irritation that makes them last longer.",
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All, including sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Every 2–4 weeks"
+    ],
+    [
+      "Level",
+      "Intermediate, certified in LED"
+    ]
+  ],
+  "what": {
+    "text": "After a spot, a flat pink or red mark is sometimes left: small blood vessels that widened during the inflammation and have not yet gone back to their size. In the profession this is called [[PIE]]. It is not a scar and not pigment, and it fades with time. It is more common on fair skin. In the treatment: cooling, calming ingredients such as niacinamide and azelaic acid, and optionally [[red light]] as the manufacturer directs. No heat and no rubbing.",
+    "why": "<b>Why no heat:</b> the mark is widened blood vessels. Heat, steam and rubbing widen them further and make the mark last longer. Cold and calming ingredients help them settle. If the mark is brown and not red, it is a different kind of mark (4.22)."
+  },
+  "suits": [
+    "Flat pink or red marks where there were spots",
+    "Marks that turn white for a moment when gently pressed",
+    "Fair to medium skin, and sensitive skin too",
+    "A client whose acne is already under control"
+  ],
+  "contra": {
+    "items": [
+      "Active acne with many new spots: treat the acne first (4.2, 4.3)",
+      "Sunken or raised scars: this is not PIE. Scars are treated by a doctor",
+      "Constant redness in the centre of the face, not where spots were: suspected rosacea, work following 4.23",
+      "An active herpes sore, infection or open wound: postpone"
+    ],
+    "why": "<b>Why tell them apart:</b> only a flat red mark left after a spot responds to this treatment. A scar or rosacea needs a different approach.",
+    "adapt": [
+      "Red light: not in pregnancy and breastfeeding, not with epilepsy triggered by flashing light, and not with medicines that increase sensitivity to light",
+      "Isotretinoin tablets for acne now or in the last six months: cooling and calming only, no exfoliation and no red light (following 4.5)",
+      "Prescription acne cream or gel: no exfoliation",
+      "Darker skin (Fitzpatrick IV–VI): the stricter column, and check that the mark really is red and not brown"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group using the [[Fitzpatrick scale]] and how sensitive the skin is. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Sensitive skin, darker skin (Fitzpatrick IV–VI), pregnancy and breastfeeding, first treatment.",
+      "m": "Fitzpatrick I–III, no sensitivity.",
+      "r": "Thick skin that has already had this treatment with no reaction."
+    },
+    "rows": [
+      [
+        "Cleansing",
+        "One gentle cleanse",
+        "Gentle cleanse",
+        "Gentle double cleanse"
+      ],
+      [
+        "Warmth",
+        "None",
+        "None",
+        "None"
+      ],
+      [
+        "Exfoliation",
+        "None",
+        "Gentle enzyme, the shortest time",
+        "Gentle enzyme"
+      ],
+      [
+        "Cooling",
+        "Cool compresses",
+        "Cold compresses or cooling tools",
+        "Cold compresses or cooling tools"
+      ],
+      [
+        "Red light",
+        "Not in pregnancy and breastfeeding. Other clients: as the manufacturer directs and within your training",
+        "As the manufacturer directs and within your training",
+        "As the manufacturer directs and within your training"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "2–4 weeks",
+        "2 weeks"
+      ]
+    ],
+    "why": "<b>Why no heat in any column:</b> heat widens the blood vessels that make up the mark. Even brief steam makes it last longer."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask about medicines, because some increase sensitivity to light. Ask her to come without make-up if possible."
+      ],
+      [
+        "Before you start",
+        "The consultation form. Ask about pregnancy, epilepsy and migraines triggered by light, and when the marks appeared."
+      ]
+    ],
+    "why": "<b>Why ask when:</b> a mark a few weeks old fades faster than a mark a year old, and this sets expectations."
+  },
+  "equipment": [
+    "Gentle fragrance-free cleanser",
+    "Gentle enzyme exfoliant",
+    "Cold compresses, cooling tools (optional)",
+    "Niacinamide serum or cosmetic azelaic acid",
+    "Calming gel mask or alginate",
+    "Red light device and protective goggles (optional), as the manufacturer directs",
+    "Fragrance-free moisturiser, mineral sunscreen SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and press test",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}, and you complete the {{form:skin-assessment}}. Press gently on a mark with a clear glass slide or a finger: a red mark turns white for a moment. A brown mark does not change.",
+      "why": "<b>Why the test:</b> it tells a red mark from a brown one in a second, and they are treated differently.",
+      "check": "The marks turn white when pressed, are flat, and are where old spots were.",
+      "stop": "Scars, constant redness in the centre of the face, or a brown mark: switch to the right protocol."
+    },
+    {
+      "title": "Gentle cleansing",
+      "text": "Cleanse as in the table, with lukewarm to cool water, with fingertips.",
+      "why": "<b>Why lukewarm:</b> hot water makes the marks redder.",
+      "check": "The skin is clean and no redder."
+    },
+    {
+      "title": "Enzyme exfoliant (not in the stricter column)",
+      "text": "A gentle enzyme for the manufacturer's shortest time, with no warmth on top.",
+      "why": "<b>Why gentle:</b> removing dead cells helps the ingredients get in, but any irritation increases the redness.",
+      "check": "No new redness.",
+      "stop": "Burning: remove at once."
+    },
+    {
+      "title": "Cooling",
+      "text": "Compresses or cooling tools in short rounds over the marks and the whole face. Do not leave the cold on one place for long.",
+      "why": "<b>Why cold:</b> it temporarily narrows the blood vessels and calms the skin before the active ingredients.",
+      "check": "The marks are less noticeable.",
+      "stop": "The skin turns white or hurts from the cold: stop."
+    },
+    {
+      "title": "Calming serum",
+      "text": "Niacinamide or azelaic acid serum, pressed in, over the whole face.",
+      "why": "<b>Why these ingredients:</b> both calm inflammation and redness and are well tolerated, even on sensitive skin.",
+      "check": "No burning.",
+      "stop": "Burning that gets stronger: remove it."
+    },
+    {
+      "title": "Red light (optional)",
+      "text": "Protective goggles for the client and for you. Red light as the manufacturer directs and within your training. Not in pregnancy and breastfeeding, not with epilepsy, not with medicines that increase sensitivity to light. Do not leave the client alone next to a device that is switched on.",
+      "why": "<b>Why red light:</b> it is thought to support healing and calming of the skin, without heat. The evidence for marks after acne is still limited, so it is an add-on and not the main part.",
+      "check": "The goggles stay on the eyes the whole time.",
+      "stop": "Heat, discomfort or a headache: stop."
+    },
+    {
+      "title": "Mask and finish",
+      "text": "A calming gel mask or alginate, fragrance-free moisturiser and mineral sunscreen.",
+      "why": "<b>Why sunscreen:</b> sun increases redness and makes the marks last longer.",
+      "check": "The skin is calm and protected."
+    }
+  ],
+  "after": {
+    "items": [
+      "No hot water, sauna or hot bath on the face",
+      "No scrubbing and no strong home exfoliation",
+      "Do not squeeze new spots, because each one leaves a new mark",
+      "Niacinamide or azelaic acid at home",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why not squeeze:</b> most red marks come from spots that were squeezed. No squeezing, fewer new marks."
+  },
+  "doctor": "Refer to a dermatologist when there are sunken or raised scars, marks that have not faded after many months, constant redness in the centre of the face with thread veins or thickening of the nose, or acne that is still active. Laser treatment of blood vessels is done by a doctor.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 2–4 weeks, 4–6 treatments. Red marks fade slowly, over months, even without treatment."
+      ],
+      [
+        "Records you must keep",
+        "A photo in the same lighting at every treatment, only with written consent. If red light was used: which device, the settings you chose following the manufacturer, and how the skin reacted."
+      ]
+    ],
+    "why": "<b>Why a photo:</b> a red mark changes in intensity from day to day. Only comparing photos in the same lighting shows real change."
+  },
+  "tip": "The press test is your best tool with the client. When she sees the mark turn white, she understands that it is a blood vessel and not a permanent mark, and she easily accepts the explanation that it fades with time and does not need scrubbing.",
+  "glossary": [
+    [
+      "PIE (post-inflammatory erythema)",
+      "A flat pink or red mark left after a spot. Small blood vessels that are still widened. It turns white when pressed and fades with time."
+    ],
+    [
+      "red light",
+      "Light at a red wavelength that does not heat the skin, used to support healing and calming. Work as the manufacturer directs and within your training."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun."
+    ]
+  ],
+  "mistakes": [
+    [
+      "Treating a red mark like a brown one",
+      "Check by pressing. Red: cooling. Brown: brightening (4.22)."
+    ],
+    [
+      "Steam or a hot towel",
+      "No heat in this treatment."
+    ],
+    [
+      "A strong exfoliation to make it disappear",
+      "Strong exfoliation irritates and makes the redness last longer."
+    ],
+    [
+      "Red light without goggles",
+      "Protective goggles the whole time, for the client and for you."
+    ],
+    [
+      "Promising it will disappear quickly",
+      "Explain that it fades slowly, over months."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Look, when I press, the mark disappears for a moment. It is a small blood vessel, not a stain. It fades by itself, and we will help it along.\""
+    ],
+    [
+      "During",
+      "\"Now some cold, and then red light with goggles. It does not heat up.\""
+    ],
+    [
+      "After",
+      "\"No hot water on your face, no squeezing, and sunscreen every day. We will compare photos in a month.\""
+    ]
+  ],
+  "sources": [
+    "DermNet: acne, red marks and post-inflammatory marks",
+    "American Academy of Dermatology (AAD): red light, safety and uses",
+    "Reviews of light therapy for the skin: effectiveness and limitations",
+    "Professional literature on peels: PHA and azelaic acid for red marks without heat"
+  ],
+  "reviewed": null
+}

@@ -1,0 +1,279 @@
+{
+  "id": "04-22-brown-marks-pih",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.22",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Brown marks after acne (PIH)",
+  "subtitle": "The spots have gone and brown marks are left. Brighten with gentle cosmetic ingredients, without irritating, and teach sun protection, which is half the result.",
+  "tags": [
+    "Depth: skin surface only",
+    "50 minutes",
+    "All skin types",
+    "Every 3–4 weeks"
+  ],
+  "purpose": "To brighten brown marks left by spots, and prevent new marks from irritation and sun.",
+  "glance": [
+    [
+      "Time",
+      "50 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All, including sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Intermediate"
+    ]
+  ],
+  "what": {
+    "text": "A brown mark left after a spot is called [[PIH]]. The inflammation made the skin produce more pigment in that place. It is not a scar, and most marks fade with time if they are not irritated again. On darker skin they are more common and last longer. The treatment uses [[cosmetic brighteners]] such as azelaic acid, niacinamide, cosmetic tranexamic acid, arbutin, kojic acid and vitamin C, and the peel version is in 6.29.",
+    "why": "<b>Why gentleness and not force:</b> any irritation, including a strong peel, heat and rubbing, produces more pigment. Gentle brighteners slow pigment production, and sunscreen stops the sun darkening the mark again. This way the mark fades without a new one forming."
+  },
+  "suits": [
+    "Flat brown marks where there were spots",
+    "Darker skin (Fitzpatrick IV–VI) with marks after acne",
+    "A client whose acne is under control",
+    "Pregnancy and breastfeeding, after a conversation and with limited ingredients"
+  ],
+  "contra": {
+    "items": [
+      "Active acne with many new spots: treat the acne first",
+      "A mark that has changed in colour, shape or size, or is not related to a spot: do not treat, and refer for a check",
+      "Symmetrical patches on the cheeks, forehead and upper lip: suspected melasma, work following 4.38",
+      "An active herpes sore, infection, open wound or sunburn: postpone"
+    ],
+    "why": "<b>Why a changing mark matters:</b> a new or changing mark needs a doctor's check. Brighteners can mask it and delay a diagnosis.",
+    "adapt": [
+      "Pregnancy and breastfeeding: only after a conversation. Niacinamide only, with no azelaic acid, no acid peel, no retinol, no salicylic acid and no arbutin",
+      "Isotretinoin tablets for acne now or in the last six months: comfort treatment only, following 4.5",
+      "Prescription acne cream or gel: no exfoliation, following 4.4",
+      "Sensitive skin: the stricter column, one brightening ingredient at a time"
+    ]
+  },
+  "adjust": {
+    "intro": "Here every column protects against irritation. Decide the group using the [[Fitzpatrick scale]] and how dark and deep the marks are. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), sensitive skin, pregnancy and breastfeeding, first treatment.",
+      "m": "Fitzpatrick I–III, a few marks.",
+      "r": "Fair, thick skin with old marks that has already had this treatment with no reaction."
+    },
+    "rows": [
+      [
+        "Patch test",
+        "Always, 48 hours before (or the manufacturer's time, if longer)",
+        "At the first treatment",
+        "At the first treatment"
+      ],
+      [
+        "Home preparation",
+        "4 weeks of sunscreen and a gentle brightener. In pregnancy and breastfeeding: niacinamide only",
+        "2 weeks",
+        "2 weeks"
+      ],
+      [
+        "Warmth",
+        "None",
+        "None",
+        "A brief lukewarm towel"
+      ],
+      [
+        "Exfoliation",
+        "Gentle enzyme only",
+        "Enzyme",
+        "Enzyme"
+      ],
+      [
+        "Brighteners in the salon",
+        "One, azelaic acid or niacinamide. In pregnancy and breastfeeding: niacinamide only",
+        "Two together, as the manufacturer directs",
+        "Two or three together, as the manufacturer directs"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "3–4 weeks",
+        "3 weeks"
+      ],
+      [
+        "Season",
+        "Autumn and winter preferred",
+        "All year, with strict sun protection",
+        "All year, with strict sun protection"
+      ]
+    ],
+    "why": "<b>Why one ingredient in the stricter column:</b> on darker, sensitive skin, irritation from several ingredients together can create a new mark bigger than the one you set out to brighten."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "A patch test with the brightener on the jawline. Home preparation as in the table: tinted sunscreen every day, and a gentle brightener."
+      ],
+      [
+        "Before you start",
+        "The client signs the {{form:photo-consent}}, and you take a photo in the same lighting. Ask about pregnancy, the contraceptive pill, medicines and tanning."
+      ]
+    ],
+    "why": "<b>Why tinted sunscreen:</b> the iron oxides that give the tint also block visible light, which darkens marks on darker skin."
+  },
+  "equipment": [
+    "Gentle fragrance-free cleanser",
+    "Gentle enzyme exfoliant",
+    "Cool compresses",
+    "Brightening serums: azelaic acid, niacinamide, cosmetic tranexamic acid, arbutin, vitamin C, as the manufacturer directs",
+    "Brightening or calming mask",
+    "Fragrance-free moisturiser, tinted SPF 50 sunscreen"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "photo-consent",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, photo and check",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}, and you complete the {{form:skin-assessment}}. At the first treatment, the {{form:photo-consent}} and a photo. Check by pressing: a brown mark does not turn white. Mark each mark on the face diagram.",
+      "why": "<b>Why mark each one:</b> at the end of the course you compare mark by mark, and see fading that the eye does not notice.",
+      "check": "Flat marks where spots were, with no changing mark.",
+      "stop": "A mark that has changed, or symmetrical patches as in melasma: stop and refer, or change protocol."
+    },
+    {
+      "title": "Gentle cleansing",
+      "text": "A gentle cleanse with lukewarm water, with fingertips.",
+      "why": "<b>Why gentle:</b> rubbing is irritation, and irritation darkens.",
+      "check": "The skin is clean, with no redness."
+    },
+    {
+      "title": "Enzyme exfoliant",
+      "text": "Enzyme for the manufacturer's time, as in the table. No warmth on top, and in the less strict column at most a brief lukewarm towel before.",
+      "why": "<b>Why an enzyme:</b> it removes the top layer of cells, where some of the pigment sits, without the risk of an acid.",
+      "check": "No new redness.",
+      "stop": "Burning or redness: remove at once."
+    },
+    {
+      "title": "Cooling",
+      "text": "Cool compresses, several rounds.",
+      "why": "<b>Why:</b> you calm the skin before the brighteners, so it tolerates them well.",
+      "check": "The skin is calm."
+    },
+    {
+      "title": "Brighteners in layers",
+      "text": "One or more brightening serums as in the table, pressed in, in a thin layer. On the marks you can add an extra spot layer.",
+      "why": "<b>Why a spot layer:</b> the mark needs the brightener, and the skin around it needs less irritation.",
+      "check": "A slight tingle at most.",
+      "stop": "Burning, itching or redness: remove with cool water."
+    },
+    {
+      "title": "Mask",
+      "text": "A brightening or calming mask for the manufacturer's time.",
+      "why": "<b>Why:</b> the mask keeps the brighteners on the skin and adds moisture.",
+      "check": "No tingling.",
+      "stop": "Itching: remove it."
+    },
+    {
+      "title": "Protection and guidance",
+      "text": "Moisturiser and tinted SPF 50 sunscreen. Explain: sunscreen every morning and reapplied during the day, a hat, a brightener in the evening, and do not touch new spots.",
+      "why": "<b>Why this is half the result:</b> without protection, the sun darkens again what you have brightened, and the whole course is undone.",
+      "check": "She knows when and how to reapply sunscreen."
+    }
+  ],
+  "after": {
+    "items": [
+      "Tinted SPF 50 sunscreen every morning, and reapplied at midday",
+      "A hat and sunglasses, no tanning",
+      "Do not squeeze or peel",
+      "No heat or sauna for 48 hours",
+      "A brightener in the evening as instructed, without adding new products"
+    ],
+    "why": "<b>Why not squeeze:</b> every spot that is squeezed is a new mark lasting several months."
+  },
+  "doctor": "Refer for a check any mark that has changed in colour, shape or size, bleeds or does not heal. Refer to a dermatologist when there are scars, marks that do not fade after months of treatment and protection, or suspected melasma. Visible light and sun make marks worse on darker skin, and medical brightening treatments are done by a doctor.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 3–4 weeks, 4–6 treatments. Improvement is usually seen after about two months, and continues for months."
+      ],
+      [
+        "Records you must keep",
+        "A photo in the same lighting at every treatment, the diagram with the marks, which brighteners, and how the skin reacted."
+      ]
+    ],
+    "why": "<b>Why photos:</b> brightening is slow. Without photos the client feels nothing has happened and stops halfway."
+  },
+  "tip": "At the first treatment, ask her which sunscreen she has in her bag right now. If the answer is \"none\", that is the first thing to fix. Without it, there is no reason to start a course.",
+  "glossary": [
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A brown mark left after a spot or irritation, because the inflammation made the skin produce more pigment. Common and long-lasting on darker skin."
+    ],
+    [
+      "cosmetic brighteners",
+      "Ingredients that slow pigment production, such as azelaic acid, niacinamide, tranexamic acid, arbutin, kojic acid and vitamin C, at cosmetic strengths."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun."
+    ]
+  ],
+  "mistakes": [
+    [
+      "A strong peel to brighten quickly",
+      "A strong peel irritates and darkens. Gentle brighteners and protection."
+    ],
+    [
+      "Skipping the sunscreen",
+      "Without protection, the brightening is undone."
+    ],
+    [
+      "Several new brighteners at once on sensitive skin",
+      "One at a time."
+    ],
+    [
+      "Treating a mark that has changed",
+      "Refer for a check."
+    ],
+    [
+      "Confusing it with melasma",
+      "Symmetrical patches on the cheeks and forehead: 4.38."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"These marks fade slowly, over months. I will work gently, because any irritation darkens them. You do the most important part at home: sunscreen.\""
+    ],
+    [
+      "During",
+      "\"I am adding another layer only on the marks themselves.\""
+    ],
+    [
+      "After",
+      "\"Tinted sunscreen every morning and again at midday. And do not touch new spots, every one of them is a new mark.\""
+    ]
+  ],
+  "sources": [
+    "DermNet: post-inflammatory hyperpigmentation",
+    "American Academy of Dermatology (AAD): dark marks, visible light and protection",
+    "Reviews of cosmetic brighteners: azelaic acid, niacinamide, tranexamic acid, arbutin, kojic acid and vitamin C",
+    "Training manuals from professional skincare companies (background research, no wording copied)"
+  ],
+  "reviewed": null
+}

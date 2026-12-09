@@ -1,0 +1,288 @@
+{
+  "id": "15-28-vein-avoidance-map",
+  "chapter": 15,
+  "chapterTitle": "Waxing and sugaring",
+  "number": "15.28",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Avoidance map: varicose veins and capillaries",
+  "subtitle": "A working tool for legs with varicose veins and capillaries: before every wax, mark where you will not go, work around them, and update the map at every appointment.",
+  "tags": [
+    "Depth: skin surface",
+    "5–10 minutes plus the waxing time",
+    "All skin types",
+    "At every leg appointment"
+  ],
+  "what": {
+    "text": "[[varicose veins]] are widened, raised veins, and [[capillaries]] are fine blood vessels that show through the skin. Pulling wax over them presses and drags on the blood vessels, which causes bruising and pain. The map is a simple drawing of the legs, on which you mark where to skip.",
+    "why": "<b>Why a drawing and not memory:</b> once the wax is on the skin, you can no longer see the veins. A drawing made beforehand shows exactly where to stop, and also records that you checked."
+  },
+  "suits": [
+    "A client with varicose veins or capillaries on the legs",
+    "A pregnant client (15.26)",
+    "An older client, or one who stands a lot at work",
+    "Every new client having a leg wax"
+  ],
+  "contra": {
+    "items": [
+      "A swollen, hot, red, painful calf: do not treat, and tell her to get an urgent GP appointment or call NHS 111 today",
+      "A vein that is hard, red and painful to touch (an inflamed vein): do not treat that leg",
+      "An open wound, or dark, hard skin over varicose veins: do not treat the area, and refer her to her GP",
+      "Varicose veins over the whole leg, with no clear areas: no wax on that leg"
+    ],
+    "why": "<b>Why:</b> a swollen, hot, painful leg can be a blood clot in a vein. This is an urgent medical problem: do not wax, and send her for help straight away. If she is also short of breath or has chest pain, call 999.",
+    "adapt": [
+      "A few varicose veins or capillaries: treat, and skip them with a gap",
+      "Blood thinners: small pieces, no second pass, and check for bruising at the end",
+      "A lot of standing, pregnancy or age: check the map again at every appointment"
+    ]
+  },
+  "adjust": {
+    "intro": "First decide which group the client belongs to, by the [[Fitzpatrick scale]], the consultation form and what you see on the area. When in doubt, work in the stricter column. The first treatment always starts with care, in every column.",
+    "who": {
+      "s": "Darker skin ([[Fitzpatrick scale]] IV–VI), thin or sensitive skin, a tendency to marks or ingrown hairs, [[rosacea]] or [[capillaries]], pregnancy, and a client having her first wax.",
+      "m": "Fair to medium skin (Fitzpatrick II–III), with no particular sensitivity, who has been waxed before with no unusual reaction.",
+      "r": "Thick skin, a regular waxing client whose records you have, with no reaction at all in the past."
+    },
+    "rows": [
+      [
+        "Gap around a vein or capillary",
+        "Wide, and the hair inside it is left or trimmed",
+        "A clear gap",
+        "A clear gap"
+      ],
+      [
+        "Piece size next to the gap",
+        "Small, hard wax",
+        "Small",
+        "Usual size"
+      ],
+      [
+        "Wax on the clear area",
+        "Hard, or sugar",
+        "Soft, with strips",
+        "Soft, with strips"
+      ],
+      [
+        "Wax temperature",
+        "At the low end of the manufacturer's range. Test on the wrist before every area",
+        "As the manufacturer says. Test on the wrist before you start",
+        "As the manufacturer says. Test on the wrist before you start"
+      ],
+      [
+        "Updating the map",
+        "At every appointment",
+        "At every appointment",
+        "At every appointment, even with a regular client"
+      ],
+      [
+        "Restrictions afterwards",
+        "Two days with no sun, heat, exercise or friction",
+        "24 hours with no sun, heat or friction",
+        "24 hours with no sun, heat or friction"
+      ]
+    ],
+    "why": "<b>Why:</b> every pull irritates the skin. On darker skin irritation leaves a mark ([[PIH]]), on thin skin it lifts the skin, and on sensitive skin it stays red for days. So start gently, and step up only after you have seen how the skin reacted."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "For the first leg appointment, plan a few extra minutes for drawing the map."
+      ],
+      [
+        "Before you start",
+        "The client stands for a moment, because varicose veins show more when standing. Then she lies down, and you check again."
+      ]
+    ],
+    "why": "<b>Why standing:</b> lying down, the blood drains and the veins are less prominent. Standing, you see them clearly and mark them correctly."
+  },
+  "equipment": [
+    "A map sheet with outlines of the legs, front and back",
+    "A pen, and good lighting",
+    "Hard and soft wax, depending on the area",
+    "Gloves, skin antiseptic, a cold compress",
+    "Disposable spatulas, a new spatula for every dip, and disposable strips",
+    "Pre-wax oil and a wax residue remover"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "hair-removal",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and the {{form:hair-removal}}, and signs the {{form:treatment-consent}}. Ask about varicose veins, an inflamed vein in the past, blood thinners, and whether either leg hurts or swells.",
+      "why": "<b>Why every time:</b> medicines, creams and the condition of the skin change from visit to visit. A new retinoid or acne tablets turn a normal wax into skin lifting.",
+      "check": "The form is complete and signed, and there is nothing from the \"when not to treat\" list.",
+      "stop": "The client is starting an acne medicine, is using a prescription product on the area, or is not sure what she is taking: no wax today."
+    },
+    {
+      "title": "Checking while standing",
+      "text": "The client stands. Look at both legs from the front and the back, including behind the knee and the inner thigh.",
+      "why": "<b>Why the back too:</b> behind the knee and on the back of the calf there are often varicose veins, and the client cannot see them herself.",
+      "check": "You have seen the whole leg from every side.",
+      "stop": "One leg is swollen, hot and painful: stop, and send her for urgent medical help straight away."
+    },
+    {
+      "title": "Drawing the map",
+      "text": "Mark on the map sheet every prominent vein and every area of capillaries, with a gap line around them. Write the date.",
+      "why": "<b>Why a gap line:</b> wax spreads a little beyond the edge. The gap makes sure it does not reach the vein.",
+      "check": "The map is complete and dated."
+    },
+    {
+      "title": "Comparing with the last map",
+      "text": "If there is a map from an earlier appointment, compare them. Mark a new vein or an area that has grown in a different colour, and ask the client whether she has noticed it.",
+      "why": "<b>Why compare:</b> a quick change in the veins is something the client needs to know about, and it is worth her GP seeing it.",
+      "check": "The changes are marked, and the client knows about them."
+    },
+    {
+      "title": "Cleansing and antisepsis",
+      "text": "Wash your hands and put on disposable gloves. Clean the legs with [[skin antiseptic]] and wait for it to dry completely.",
+      "why": "<b>Why wait for it to dry:</b> the hygiene specification this book follows (1.16) calls for skin antisepsis before hair removal. On damp or oily skin the wax slides and does not grip the hair.",
+      "check": "The skin is clean and dry, with no cream, deodorant or sweat on it.",
+      "stop": "You see an open wound, a rash, warts or spots with pus: skip the spot, and if it is spread over the whole area, do not treat today."
+    },
+    {
+      "title": "Waxing around the map",
+      "text": "Work by the area (15.8 or 15.9), and close to the gap switch to small pieces of hard wax. Do not apply wax inside the gap. Hair there can be trimmed with scissors.",
+      "why": "<b>Why trim with scissors:</b> it does not press or pull on the blood vessels, and the hair inside the gap is less noticeable.",
+      "check": "All the clear area is smooth, and you have not gone over any marked vein.",
+      "stop": "Bruising close to a vein: stop, cool it and mark it on the map."
+    },
+    {
+      "title": "Soothing and checking together",
+      "text": "Remove residue with wax remover, put a cool compress on if the legs are hot, and apply a fragrance-free soothing product.",
+      "why": "<b>Why fragrance-free:</b> the follicles are open after removal. Fragrance and alcohol get into them and sting, and sticky wax residue attracts dirt.",
+      "check": "The skin is free of residue, the redness is starting to settle, and the client has seen the result.",
+      "stop": "A spot that is shiny, moist or especially sore: this is [[skin lifting]]. Do not touch it again, cool it and cover it, and write it down."
+    }
+  ],
+  "after": {
+    "items": [
+      "Avoid a hot bath and standing for long periods on the day of the treatment",
+      "24 hours with no sun, sauna, swimming pool, hot bath or exercise that makes you sweat",
+      "Do not scratch or touch the area. If you must, only with clean hands",
+      "24 hours with no fragrance, alcohol-based deodorant or exfoliation on the area",
+      "Redness and small bumps in the first few hours are a normal reaction and settle on their own"
+    ],
+    "why": "<b>Why:</b> the follicles are open after removal. Heat, sweat and friction let bacteria into them, and that is usually what causes [[folliculitis]], not the wax itself."
+  },
+  "doctor": "Refer her to her GP, or NHS 111 if it is urgent, if any of these appear: spreading redness, pus, heat or large painful spots (possible infection). A blister after a burn that is more than a small spot. An itchy rash that spreads after the treatment (possible allergy to the wax). A lump or mole on the area that has changed. A painful, hot, swollen calf in one leg: an urgent GP appointment or NHS 111 the same day, and with shortness of breath or chest pain call 999. A vein that has become hard, red and painful. A new vein, or varicose veins that are increasing quickly.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "At every leg appointment: check, compare with the map and update it."
+      ],
+      [
+        "Records you must keep",
+        "At every treatment: the area, the type of wax, the temperature as the manufacturer says, how the skin reacted and what you recommended for home. The map itself, dated, is kept with the record card."
+      ]
+    ],
+    "why": "<b>Why keep the map:</b> it shows that you checked, and what has changed from one appointment to the next."
+  },
+  "tip": "Photograph the drawn map and keep it in the client's digital record. Next time you can hold it next to the leg and compare in a second, instead of trying to remember.",
+  "glossary": [
+    [
+      "varicose veins",
+      "Widened, raised, twisting veins, usually on the legs, blue or purple in colour. Do not apply wax over them or pull over them."
+    ],
+    [
+      "capillaries",
+      "Very fine blood vessels that show through the skin as red or purple lines, on the face or legs."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, inflammation or injury to the skin. Common on darker skin and can last for months."
+    ],
+    [
+      "skin antiseptic",
+      "A product that removes bacteria from the surface of the skin before the treatment. Apply it and wait for it to dry completely before you start."
+    ],
+    [
+      "skin lifting",
+      "When the wax takes off a layer of the skin itself, not only hair. The skin is left pink, shiny and sensitive, and sometimes moist. On darker skin it can leave a mark."
+    ],
+    [
+      "folliculitis",
+      "Inflammation at the opening of the hair follicle. It looks like small spots, red or white-headed, around the hairs. It usually appears a day or two after hair removal."
+    ]
+  ],
+  "purpose": "To allow leg waxing for a client with varicose veins and capillaries, without going over prominent blood vessels.",
+  "sources": [
+    "California Board of Barbering and Cosmetology waxing safety guidance: contraindications, no double dipping, gloves",
+    "A case report on massage in pregnancy: lying on the side and care with the legs (PMC13537309)",
+    "Professional manufacturers' waxing guides (background research only, no wording copied): hard versus soft wax, testing the temperature on the wrist, supporting the skin",
+    "Ministry of Health uniform specification for item 1.4a (Israel, 2026): skin antisepsis before hair removal, single-use wax, sugar and strips, disinfecting waxing equipment, gloves"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "5–10 minutes plus the wax"
+    ],
+    [
+      "Depth",
+      "Skin surface"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "At every leg appointment"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Checking the veins only while she is lying down",
+      "Check standing first, then again lying down."
+    ],
+    [
+      "Relying on a map from six months ago",
+      "Check and update it at every appointment."
+    ],
+    [
+      "Applying a strip right up to the edge of the vein",
+      "Leave a gap, and use small pieces close to it."
+    ],
+    [
+      "Ignoring a new vein",
+      "Mark it, show the client and suggest she has it checked by her GP."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Could you stand up for a moment, please? I am marking the veins so I know where not to go.\""
+    ],
+    [
+      "During",
+      "\"There is a vein here, so I am just trimming the hair with scissors.\""
+    ],
+    [
+      "After",
+      "\"I noticed a new vein behind your knee. It would be good for your GP to have a look at it.\""
+    ]
+  ]
+}

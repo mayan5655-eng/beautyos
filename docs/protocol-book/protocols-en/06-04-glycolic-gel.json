@@ -1,0 +1,334 @@
+{
+  "id": "06-04-glycolic-gel",
+  "chapter": 6,
+  "chapterTitle": "Chemical peels",
+  "number": "6.4",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Glycolic gel peel for controlled penetration",
+  "subtitle": "Glycolic acid in a gel base: it penetrates slowly and evenly, does not run, and you can see exactly where you have applied it. Better control at the start.",
+  "tags": [
+    "Depth: very superficial",
+    "40–50 minutes",
+    "Fair to medium skin",
+    "Course: 4–6 treatments"
+  ],
+  "what": {
+    "text": "This is the same [[glycolic acid]], but in a thick gel instead of a liquid. The gel releases the acid into the skin more slowly, stays where you applied it, and does not run into the eyes or the creases of the nose.",
+    "why": "<b>In practice:</b> penetration is more even and there are no \"patches\" of burning where liquid has pooled. This particularly suits skin with different zones (oily in the centre, dry on the cheeks), and a therapist who is moving on to glycolic acid and wants better control."
+  },
+  "suits": [
+    "A first glycolic peel, before moving to a liquid product",
+    "Uneven skin: an oily T-zone and dry cheeks",
+    "Dull, rough skin",
+    "A client who finds it hard to lie still, or whose eyes water easily"
+  ],
+  "contra": {
+    "items": [
+      "[[rosacea]] or broken capillaries on the cheeks",
+      "Flaking and redness around the nose and eyebrows",
+      "Isotretinoin tablets for acne in the last six months. They thin the skin a great deal",
+      "An active herpes sore (cold sore on the lip): do not treat until it has fully healed. If the client gets recurring herpes, recommend she asks a doctor about prevention before a peel around the mouth, because the peel can trigger it",
+      "Open wounds, sunburn, inflammation or infection in the area (fungal infection, impetigo, warts)",
+      "Active eczema, psoriasis or dermatitis in the area",
+      "Waxing in the area in the last week, injections in the last week, or laser, a peel or microdermabrasion in the last two weeks",
+      "Vitamin A creams (retinol or a prescription cream) in the last week, and on darker skin in the last two weeks. They already exfoliate the skin by themselves",
+      "Skin that is tanned right now, or a sunny holiday in the next two weeks",
+      "Pregnancy and breastfeeding: no peel. Offer a gentle classic facial until breastfeeding has finished"
+    ],
+    "why": "<b>Why:</b> a gel slows the acid down, but it does not make it gentle. On damaged or inflamed skin it still penetrates too deeply."
+  },
+  "adjust": {
+    "intro": "Decide the group by the [[Fitzpatrick scale]], the thickness of the skin and what came up in the consultation. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Fitzpatrick IV–VI, thin or sensitive skin, a tendency to marks.",
+      "m": "Fitzpatrick I–III, normal or combination skin.",
+      "r": "Thick, oily skin, Fitzpatrick I–III, that has already had an acid peel with no reaction."
+    },
+    "rows": [
+      [
+        "Home preparation beforehand",
+        "4 weeks",
+        "2–3 weeks",
+        "2 weeks"
+      ],
+      [
+        "Patch test",
+        "Always, 48 hours before",
+        "At the first treatment",
+        "At the first treatment"
+      ],
+      [
+        "Stopping retinol beforehand",
+        "14 days",
+        "7 days",
+        "7 days"
+      ],
+      [
+        "First treatment",
+        "The manufacturer's lowest concentration and time",
+        "The manufacturer's lowest concentration and time",
+        "The manufacturer's lowest concentration and time"
+      ],
+      [
+        "Amount of gel",
+        "A very thin, even layer",
+        "A thin, even layer",
+        "A thin layer, and a little more on the T-zone"
+      ],
+      [
+        "Maximum time later on",
+        "The short end of the manufacturer's range",
+        "The middle of the manufacturer's range",
+        "The upper end of the manufacturer's range"
+      ],
+      [
+        "Endpoint",
+        "By the clock only",
+        "Time is up or even pink",
+        "Time is up or even pink"
+      ],
+      [
+        "Interval",
+        "3 weeks",
+        "2 weeks",
+        "2 weeks"
+      ],
+      [
+        "Season",
+        "Autumn and winter",
+        "Autumn and winter preferred",
+        "All year, with strict sun protection"
+      ],
+      [
+        "No heat or exercise afterwards",
+        "72 hours",
+        "48 hours",
+        "48 hours"
+      ]
+    ],
+    "why": "<b>Why work by the clock with a gel too:</b> the gel hides some of the pink, and it is harder to see what is happening under it. So the manufacturer's time is the limit, not the colour alone."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the treatment",
+        "SPF 50 every morning and a home fruit acid at a low concentration ([[preparation (priming)]]). How long for? According to the table."
+      ],
+      [
+        "48 hours before, or longer if the manufacturer says so",
+        "A little gel on a spot near the jawline (a [[patch test]]), at the first treatment."
+      ]
+    ],
+    "why": "<b>Why prepare:</b> skin that is used to a gentle acid at home reacts evenly, and the risk of marks drops."
+  },
+  "equipment": [
+    "Ready-to-use professional glycolic gel, up to 30% (according to the manufacturer's instructions)",
+    "The manufacturer's neutralising solution, open and ready",
+    "Cleanser, a degreasing product, petroleum jelly, eye pads",
+    "Flat brush or gloved fingers, small bowl, timer, hand fan",
+    "Damp gauze for removing the gel, cold compresses, calming cream, SPF 50"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "photo-consent"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, health questionnaire and photos",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Take a \"before\" photo in the same lighting at every treatment (with the {{form:photo-consent}}).",
+      "check": "The form is complete and signed, nothing on the \"when not to treat\" list applies, and the \"before\" photo has been taken.",
+      "stop": "Something on the \"when not to treat\" list applies: no peel today."
+    },
+    {
+      "title": "Cleansing and degreasing",
+      "text": "Cleanse twice, degrease and dry completely.",
+      "why": "<b>Why:</b> even a gel does not stick evenly to oily skin. The oil creates areas where the acid does not work, and others where it builds up.",
+      "check": "The skin is clean, oil-free and completely dry."
+    },
+    {
+      "title": "Protecting sensitive areas",
+      "text": "Petroleum jelly on the sides of the nose, the corners of the mouth, the inner corners of the eyes and the lip line. Damp pads over the eyes.",
+      "illustration": "face-protect.svg",
+      "check": "A thin layer of petroleum jelly on the sides of the nose, the corners of the mouth, the corners of the eyes and the lip line, and pads over the eyes."
+    },
+    {
+      "title": "Applying the gel",
+      "text": "Put a little gel in the bowl. With a flat brush, apply a thin layer you can see the skin through: forehead, nose and chin, then the cheeks. Do not massage or rub. Timer from the first stroke.",
+      "illustration": "face-order.svg",
+      "why": "<b>Why a thin layer:</b> a thick gel does not work harder, it only hides the skin. A see-through layer lets you see the pink.",
+      "check": "A thin, see-through layer you can see the skin through, with no massaging."
+    },
+    {
+      "title": "Follow-up",
+      "text": "Watch the skin through the gel and ask every minute about the stinging. The gel does not run, so you can concentrate on the face and not on wiping.",
+      "illustration": "endpoint-scale.html",
+      "why": "<b>Rule:</b> a white spot or stinging of 7 or above: remove and neutralise at once.",
+      "check": "The pink through the gel and the stinging score every minute.",
+      "stop": "A white spot or stinging of 7 or above: remove and neutralise at once."
+    },
+    {
+      "title": "Removal and neutralising",
+      "text": "In the manufacturer's order: usually you first remove most of the gel with damp gauze, then neutralise the whole face and rinse with cool water until there is no stinging.",
+      "why": "<b>Why remove it first:</b> a thick layer of gel stops the neutralising solution reaching the skin.",
+      "check": "Most of the gel was removed before neutralising, and there is no stinging after rinsing.",
+      "stop": "A white or grey area remains after neutralising: record it, photograph it and refer to a dermatologist."
+    },
+    {
+      "title": "Calming and protection",
+      "text": "Cold compress, calming cream and SPF 50.",
+      "check": "The skin is calm and SPF 50 is on."
+    }
+  ],
+  "after": {
+    "items": [
+      "48 hours: no sauna, strenuous exercise, very hot water or swimming pool",
+      "No retinol or home acids for 5–7 days, and until the peeling has finished",
+      "Two weeks: avoid the sun, SPF 50 every two hours outdoors",
+      "Do not peel or scratch"
+    ],
+    "why": "<b>What to expect:</b> slight pinkness for a few hours, and gentle peeling or none at all. The difference from a liquid: fewer hot \"spots\", and more evenness."
+  },
+  "doctor": "Blisters, burning that has not passed after 24 hours, a white or grey area that remains after neutralising, or a dark mark that gets stronger. Record it, photograph it and refer to a dermatologist.",
+  "series": {
+    "cards": [
+      [
+        "4–6 treatments",
+        "One every two weeks"
+      ],
+      [
+        "When to move to a liquid",
+        "Only after 2–3 good gel treatments, and at the first treatment with the liquid go back to the short time"
+      ]
+    ],
+    "why": "<b>Records you must keep:</b> type of base (gel or liquid), concentration, time, and how the skin reacted in each area."
+  },
+  "tip": "UK prerequisites: England plans to bring this peel into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Before you offer it, see Working in England (1.23) at the front of the book. Moving from a gel to a liquid is like moving to a new product, even at the same concentration. A liquid penetrates faster, so the first time you use it, go back to the shortest time.",
+  "glossary": [
+    [
+      "glycolic acid",
+      "The AHA with the smallest molecule. It penetrates quickly and works strongly, so it needs a fixed time and neutralising."
+    ],
+    [
+      "rosacea",
+      "A chronic skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. Very sensitive to heat, acids and rubbing. The diagnosis is a doctor's."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "preparation (priming)",
+      "A home routine for a few weeks before the treatment that gets the skin ready for acid and lowers the risk of pigmentation marks."
+    ],
+    [
+      "patch test",
+      "Applying a little product to a small spot, usually near the jawline or behind the ear, and checking after 48 hours (or the manufacturer's time, if longer) that there is no redness, itching or swelling."
+    ],
+    [
+      "SPF 50",
+      "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
+    ],
+    [
+      "neutralising",
+      "Stopping the acid working with an alkaline solution or with water, according to the manufacturer's instructions."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "A strong acne medicine taken as tablets. It thins the skin, so no peels for six months after it."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after inflammation or irritation of the skin, for example after a spot or a peel that was too strong. Most common on darker skin."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Sharad 2013, Glycolic acid peel therapy (PMC3875240)",
+      "url": "https://europepmc.org/article/PMC/PMC3875240"
+    },
+    {
+      "title": "IADVL, Standard guidelines of care for chemical peels",
+      "url": "https://ijdvl.com/standard-guidelines-of-care-for-chemical-peels/"
+    },
+    {
+      "title": "EU SCCNFP opinion on alpha-hydroxy acids (salon products up to 30%, pH 3.0)",
+      "url": "https://ec.europa.eu/health/archive/ph_risk/committees/sccp/documents/out121_en.pdf"
+    },
+    {
+      "title": "Khunger, Prevention of complications in chemical peeling (PMC3047741)",
+      "url": "https://europepmc.org/article/PMC/PMC3047741"
+    },
+    {
+      "title": "Dermalogica, Pro Power Peel training manual (contraindications, patch test, layers on neck and chest)",
+      "url": "https://education.dermalogica.co.uk/Content/docs/uk_pProPowerPeelTrainingManualp-07-01-2019.pdf"
+    },
+    {
+      "title": "Dermalogica, How to take care of your skin after a peel",
+      "url": "https://pro.dermalogica.com/wp-content/uploads/2021/02/how-to-take-care-of-your-skin-after-a-peel.pdf"
+    }
+  ],
+  "purpose": "To give a glycolic peel with better control: a gel that penetrates slowly and evenly and does not run.",
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "40–50 minutes"
+    ],
+    [
+      "Depth",
+      "Very superficial"
+    ],
+    [
+      "Skin types",
+      "Fair to medium"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No peel"
+    ],
+    [
+      "Frequency",
+      "Every two weeks, 4–6 treatments"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "A thick layer of gel \"so it works harder\"",
+      "A thin, see-through layer, so you can see the pink."
+    ],
+    [
+      "Massaging or rubbing the gel",
+      "Apply with a flat brush and do not touch it."
+    ],
+    [
+      "Neutralising through a thick layer of gel",
+      "Remove most of the gel with damp gauze first, and only then neutralise."
+    ],
+    [
+      "Moving to a liquid too early",
+      "Only after 2–3 good gel treatments, and with the liquid go back to the short time."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"The gel does not run, so you can lie comfortably. You will feel slight tingling, and that is normal.\""
+    ],
+    [
+      "During",
+      "\"How is the stinging now? If it gets stronger, tell me straight away.\""
+    ],
+    [
+      "After",
+      "\"Slight pinkness for a few hours. No retinol or acids at home for a few days, and SPF 50 every two hours outdoors.\""
+    ]
+  ]
+}

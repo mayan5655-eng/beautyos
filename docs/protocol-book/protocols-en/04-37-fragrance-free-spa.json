@@ -1,0 +1,173 @@
+{
+  "id": "04-37-fragrance-free-spa",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.37",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Fragrance-free spa facial",
+  "subtitle": "For a client with a fragrance allergy: a pampering, calming treatment in which no product, including the oil, the mask and the room itself, contains any scent.",
+  "tags": ["Depth: skin surface only", "60 minutes", "Fragrance allergy, sensitive skin", "Once a month"],
+  "purpose": "To give a client who is sensitive to fragrance the full spa experience, without exposing her to the substance that irritates her.",
+  "what": {
+    "text": "Fragrance allergy is one of the most common allergies to cosmetic products. It can show up as itching, redness, swelling or a rash, sometimes only a day or two after contact ([[contact allergy]]). In this treatment you choose every product in advance, check its ingredient list, and prepare the room too: no scent diffuser, no candles and no scented laundry.",
+    "why": "<b>Why it works:</b> when there is no exposure to fragrance, the chance of a reaction drops sharply, and the client can finally relax during a treatment without waiting for the itch. \"Unscented\" on a pack can still contain a masking fragrance, so look for a [[fragrance-free]] product and check the ingredient list."
+  },
+  "suits": [
+    "A client diagnosed with an allergy to fragrance or to essential oils",
+    "A client who reacts with itching or a rash after ordinary facials",
+    "Sensitive skin that wants a calming treatment rather than an active one",
+    "All skin tones, including darker skin ([[Fitzpatrick scale]] IV–VI)"
+  ],
+  "contra": {
+    "items": [
+      "An active rash, or swelling of the eyelids or lips on the day of the treatment: postpone, and if the swelling is new, refer to a doctor",
+      "Breathing difficulties from strong smells: make sure the room is free of scent before the client comes in, and if there is a reaction, stop",
+      "Skin infection, an open wound or an active herpes sore: postpone"
+    ],
+    "why": "<b>Why:</b> skin in an active allergic reaction also reacts to products it usually tolerates. Let the reaction pass first.",
+    "adapt": [
+      "A client who knows which specific ingredient she is allergic to: ask her for the name of the ingredient and check for it in every product",
+      "An allergy to certain preservatives as well: choose products in single-use portions or pump dispensers, and check the ingredients",
+      "Pregnancy and breastfeeding, rosacea, darker skin: follow the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group using the [[Fitzpatrick scale]] and how strong the allergy is, as you recorded it in the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Past reactions with swelling, allergy to several ingredients, rosacea, darker skin (Fitzpatrick IV–VI), pregnancy and breastfeeding.",
+      "m": "Fragrance allergy only, with a mild reaction in the past.",
+      "r": "Sensitivity to smell with no skin reaction, a client who has already had this treatment with no reaction."
+    },
+    "rows": [
+      ["Products", "Only products the client has already tolerated, or that were tested on the arm", "Fragrance-free products whose ingredient list has been checked", "Fragrance-free products"],
+      ["Warmth", "A short lukewarm towel", "A warm towel", "Steam from a distance, briefly"],
+      ["Exfoliation", "None", "Gentle fragrance-free gommage", "Gentle fragrance-free enzyme"],
+      ["Massage", "Light, 10 minutes", "10–15 minutes", "15 minutes"],
+      ["Mask", "Fragrance-free alginate", "Fragrance-free cream or gel", "By skin type, fragrance-free"],
+      ["Interval", "4–6 weeks", "4 weeks", "4 weeks"]
+    ],
+    "why": "<b>Why:</b> an allergy does not go away with time, and it can spread to related ingredients. Every new product is a new risk, so in the stricter column you work only with what has already been tested. On darker skin an allergic reaction can leave a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      ["A week before", "Ask the client for a list of products she has reacted to and, if she has them, the results of her allergy testing."],
+      ["On the day", "Air the room, switch off any scent diffuser and candles, and change to towels washed without scented fabric softener. You yourself wear no perfume and no scented hand cream."]
+    ],
+    "why": "<b>Why you too:</b> perfume on your hands or clothes touches the client's face throughout the treatment."
+  },
+  "equipment": [
+    "Fragrance-free cleanser and cleansing oil",
+    "Towels washed without scented fabric softener",
+    "Fragrance-free gommage or enzyme",
+    "Pure plant oil with no additives for massage (ask first about nut allergy, for example to almond oil) or a fragrance-free massage cream",
+    "Fragrance-free alginate, cream or gel mask",
+    "Fragrance-free moisturiser and sunscreen",
+    "Latex-free gloves if there is a sensitivity"
+  ],
+  "forms": ["general", "treatment-consent", "skin-assessment", "pregnancy"],
+  "steps": [
+    {
+      "title": "Consultation, forms and product check",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. Complete the {{form:skin-assessment}}. Go through the ingredient list of every product you will use together.",
+      "why": "<b>Why together:</b> the client knows her own body and sometimes the name of the ingredient that irritates her. She also sees that you are taking it seriously.",
+      "check": "Every product has been checked and none contains an ingredient the client has reacted to.",
+      "stop": "An active rash or swelling: postpone."
+    },
+    {
+      "title": "Double cleanse",
+      "text": "A fragrance-free cleansing oil, then a gentle cleanser. With your fingers and lukewarm water, removing with pressing movements.",
+      "why": "<b>Why:</b> the double cleanse also removes sunscreen and make-up that may contain fragrance, so the client starts with completely clean skin.",
+      "check": "The skin is clean and calm.",
+      "stop": "New redness: rinse with water and work out which product caused it."
+    },
+    {
+      "title": "Looking and recording",
+      "text": "Under the lamp, look at the skin and mark any redness that is already there on the form.",
+      "why": "<b>Why:</b> if redness appears later, you will know it is a new reaction and not something that was already there.",
+      "check": "The starting condition is recorded."
+    },
+    {
+      "title": "Gentle exfoliation following the table",
+      "text": "In the stricter column, skip it. Otherwise: a fragrance-free gommage or enzyme, following the manufacturer's instructions, for the shorter time.",
+      "why": "<b>Why short:</b> the aim here is pampering and calm, not exfoliation. Smoothing the skin is enough.",
+      "check": "The skin is smooth and not red.",
+      "stop": "Stinging or itching: remove at once."
+    },
+    {
+      "title": "Face, neck and shoulder massage",
+      "text": "A calming massage (see 12.3) with a fragrance-free oil or cream, for the length in the table. No essential oils, not even \"just a drop\".",
+      "why": "<b>Why no essential oils:</b> essential oils are exactly the substances that cause fragrance allergy. \"Natural\" does not mean it will not irritate.",
+      "check": "The client is at ease and the skin is not reddening.",
+      "stop": "Itching or redness during the massage: wipe off the oil and cool the skin."
+    },
+    {
+      "title": "Mask",
+      "text": "A fragrance-free mask following the table, avoiding the eye area. While the mask is on, massage the hands with a fragrance-free cream.",
+      "why": "<b>Why the hands fragrance-free too:</b> the client touches her face with her hands after the treatment.",
+      "check": "The mask is even and the client is calm.",
+      "stop": "Itching or tingling: remove at once."
+    },
+    {
+      "title": "Finish and protection",
+      "text": "Fragrance-free moisturiser and sunscreen. Before the client leaves, look at the skin again and compare it with your record from the start.",
+      "why": "<b>Why compare:</b> an early reaction is easy to miss. It is better to see it now than to hear about it tomorrow.",
+      "check": "There is no new redness."
+    },
+    {
+      "title": "A list for the client",
+      "text": "Write down for the client the names of the products you used that she tolerated. Ask her to let you know if a reaction appears in the next two days.",
+      "why": "<b>Why two days:</b> contact allergy sometimes appears only after a day or two.",
+      "check": "The client has the list and knows how to report back."
+    }
+  ],
+  "after": {
+    "items": [
+      "If itching, redness or swelling appears in the next two days, take a photo and let the salon know",
+      "Carry on only with fragrance-free products",
+      "Test any new product on the arm first, twice a day, for 7–10 days",
+      "Fragrance-free sunscreen every morning"
+    ],
+    "why": "<b>Why:</b> a delayed reaction tells you about an ingredient to take off the list next time."
+  },
+  "doctor": "Refer to a doctor if: there is swelling of the eyelids or lips, a spreading rash, blisters, or strong itching that does not settle within two days. Swelling of the tongue or throat, or any difficulty breathing: this is an emergency. Stop at once and call 999. A client with repeated reactions and no known cause: suggest allergy testing with a dermatologist.",
+  "series": {
+    "cards": [
+      ["Frequency", "Once a month, as a relaxation and maintenance treatment."],
+      ["Records you must keep", "The names of all the products the client tolerated and did not tolerate. This list goes with her to every treatment."]
+    ],
+    "why": "<b>Why a permanent list:</b> next time you will not need to check everything again, and you will not slip up because of a product you switched."
+  },
+  "tip": "Prepare a permanent tray of fragrance-free products you know, and keep it separate. That way you will not mix it up with a similar bottle from your regular line, and a sensitive client will know there is a safe place for her at your salon.",
+  "glossary": [
+    ["contact allergy", "An immune system reaction to a substance that touched the skin: itching, redness, swelling or a rash. It can appear a day or two after contact."],
+    ["fragrance-free", "A product with no added scent ingredient at all. Different from \"unscented\", which sometimes contains a substance that masks smell."],
+    ["Fitzpatrick scale", "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest."],
+    ["PIH (post-inflammatory hyperpigmentation)", "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."]
+  ],
+  "sources": [
+    "American Academy of Dermatology (AAD): fragrance-free versus \"unscented\" products, testing a product on the arm",
+    "DermNet: sensitive skin, fragrance as a common irritant",
+    "Ministry of Health uniform specification for beauty businesses (Israel): products in single-use portions or pump dispensers"
+  ],
+  "reviewed": null,
+  "glance": [
+    ["Time", "60 minutes"],
+    ["Depth", "Skin surface only"],
+    ["Skin types", "Fragrance allergy, sensitive"],
+    ["Pregnancy and breastfeeding", "Allowed, in the stricter column"],
+    ["Frequency", "Once a month"],
+    ["Level", "Beginner"]
+  ],
+  "mistakes": [
+    ["Trusting \"unscented\" on the pack", "Check the ingredient list of every product."],
+    ["A drop of essential oil \"for atmosphere\"", "No essential oils, not even in the room."],
+    ["Forgetting your own perfume and hand cream", "Come to this treatment with no perfume and no scented hand cream."],
+    ["Switching a product without checking", "A new product comes in only after a test on the arm."]
+  ],
+  "say": [
+    ["Before", "\"I have checked every product I will use, and none of them contains fragrance. The room and the towels are scent-free too.\""],
+    ["During", "\"If you feel any itching or heat at any moment, tell me straight away.\""],
+    ["After", "\"I have written down the products I used. If anything comes up tomorrow or the day after, take a photo and send it to me.\""]
+  ]
+}

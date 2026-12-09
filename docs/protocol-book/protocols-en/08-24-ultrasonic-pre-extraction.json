@@ -1,0 +1,315 @@
+{
+  "id": "08-24-ultrasonic-pre-extraction",
+  "chapter": 8,
+  "chapterTitle": "Devices: hydrodermabrasion, microdermabrasion, ultrasonic and dermaplaning",
+  "number": "8.24",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Ultrasonic softening before extractions",
+  "subtitle": "For blackheads: a pass with an ultrasonic scrubber that softens and loosens the blockages, followed by gentle manual extractions. Less pressure, less redness.",
+  "tags": [
+    "Depth: superficial",
+    "50 minutes",
+    "All skin tones",
+    "Every 3–4 weeks"
+  ],
+  "purpose": "To prepare the blockages so they come out easily and gently, using vibration instead of pressure.",
+  "glance": [
+    [
+      "Time",
+      "50 minutes"
+    ],
+    [
+      "Depth",
+      "Superficial"
+    ],
+    [
+      "Skin types",
+      "Congested, blackheads"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Advanced, with training"
+    ]
+  ],
+  "what": {
+    "text": "A pass with an [[ultrasonic scrubber]] on wet skin shakes the surface of the blockage and loosens its top part. After that, manual [[extractions]] need much less pressure. It is a step within a cleansing facial (3.1), similar to softening with an enzyme (7.4).",
+    "why": "<b>Why it works:</b> most of the damage in extractions comes from strong pressure on a hard blockage. Once the blockage is already loosened, it comes out with gentle pressure and without tearing the skin."
+  },
+  "suits": [
+    "Many blackheads on the nose and chin",
+    "Skin that reddens from extractions",
+    "Thick skin with hard blockages",
+    "All skin tones"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no device treatments. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "A pacemaker or other electronic implant, a metal implant in the area, epilepsy: do not use the device",
+      "Active cancer treatment",
+      "Active, inflamed acne, [[rosacea]] or many [[visible capillaries]]",
+      "Isotretinoin tablets for acne now or in the last six months: the skin is thin and injured easily",
+      "An active herpes sore (cold sore on the lip), an open wound, sunburn, a rash or an infection in the area",
+      "A peel, microdermabrasion or laser in the last two weeks, or prescription exfoliating products",
+      "Acne with [[cysts]] or painful lumps: do not extract, refer to a dermatologist"
+    ],
+    "why": "<b>Why:</b> the blade vibrates very fast. Near an electronic device or metal in the body, and on damaged or inflamed skin, the vibration is a risk or an irritant. In pregnancy and breastfeeding the skin reacts more strongly and tends to pigment, and under this book's rules no device treatments are done then.",
+    "adapt": [
+      "A mole or spot that has changed, bleeds or does not heal: work around it, and if it has changed, refer to a doctor",
+      "Bony areas (bridge of the nose, cheekbones, forehead): light, quick movement with no pressure",
+      "Diabetes: work more gently, because sensation and healing are weaker. Uncontrolled diabetes: postpone",
+      "Fitzpatrick IV–VI: few extractions and very gentle, because any pressure can leave a mark"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide which group the client belongs to by the [[Fitzpatrick scale]], the thickness of her skin, its sensitivity and what came up in the consultation. When in doubt, work in the stricter column. In every column, the exact device settings always follow the manufacturer's instructions and your training.",
+    "who": {
+      "s": "Thin skin, Fitzpatrick IV–VI, a tendency to marks after spots.",
+      "m": "Combination skin with blockages in the T-zone.",
+      "r": "Thick, oily skin with many blockages."
+    },
+    "rows": [
+      [
+        "No retinol or acids beforehand",
+        "7 days",
+        "5 days",
+        "3 days"
+      ],
+      [
+        "After a peel or microdermabrasion",
+        "30 days",
+        "2 weeks",
+        "2 weeks"
+      ],
+      [
+        "Intensity and mode",
+        "The manufacturer's lowest",
+        "Low to medium, per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Passes per area",
+        "One",
+        "1–2",
+        "2 in the T-zone"
+      ],
+      [
+        "Extraction time",
+        "Up to 5 minutes",
+        "Up to 10 minutes",
+        "Up to 15 minutes"
+      ],
+      [
+        "When to stop",
+        "First pink",
+        "Light pink",
+        "Light pink"
+      ],
+      [
+        "Interval",
+        "4–6 weeks",
+        "4 weeks",
+        "3–4 weeks"
+      ],
+      [
+        "After",
+        "No acids for 48 hours",
+        "No acids for 24 hours",
+        "No acids for 24 hours"
+      ]
+    ],
+    "why": "<b>Why:</b> repeated vibration and friction irritate thin or sensitive skin. On darker skin irritation can leave a mark ([[PIH]]). Some manufacturers ask for 30 days after a peel before using vibration, and the stricter column follows that."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask about a pacemaker, metal implants and epilepsy, and about a peel or microdermabrasion in the last month."
+      ],
+      [
+        "Before every treatment",
+        "The blade has been cleaned and has had [[disinfection]] following the manufacturer, and the cable is intact."
+      ]
+    ],
+    "why": "<b>Why disinfection:</b> the blade touches intact skin, so under the hygiene specification this book follows (1.16) it needs intermediate-level disinfection between clients."
+  },
+  "equipment": [
+    "Ultrasonic scrubber with a clean, disinfected blade",
+    "Toner in a spray bottle or water, gauze for wiping the blade",
+    "Cleanser, eye pads",
+    "Gloves, gauze, skin antiseptic, magnifying lamp",
+    "Calming mask",
+    "Moisturiser, SPF 50"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "devices"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and skin analysis",
+      "text": "The client fills in the {{form:general}} and the {{form:devices}}. You fill in the {{form:skin-assessment}}, you go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Ask directly about a pacemaker, metal implants and epilepsy.",
+      "why": "<b>Why every time:</b> medicines, pregnancy and recent treatments change from visit to visit. Most problems happen because nobody asked.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the list applies, or the client is not sure whether she is pregnant: no treatment today."
+    },
+    {
+      "title": "Protection and cleansing",
+      "text": "Contact lenses out, jewellery and earrings off, hair tied back. Damp pads over the eyes. Remove make-up and cleanse twice.",
+      "illustration": "face-protect.svg",
+      "why": "<b>Why:</b> the eyes are the easiest area to injure in a device treatment. Jewellery gets in the way of movement, and with electrical devices it also conducts.",
+      "check": "The eyes are covered, and the skin is clean with no make-up."
+    },
+    {
+      "title": "Wet skin",
+      "text": "Spray the skin with toner or water, and keep it wet throughout the pass. Spray again when it starts to dry.",
+      "why": "<b>Why wet:</b> the scrubber works through the layer of water. On dry skin the blade only rubs and heats.",
+      "check": "The skin is shiny and wet."
+    },
+    {
+      "title": "Test on a small area",
+      "text": "Wet the area, start on the gentlest setting the manufacturer recommends, and make one short pass near the jawline or by the ear. Wait a moment and look.",
+      "why": "<b>Why:</b> this shows you how this skin reacts today, before you go over the whole face. \"Start low\" is a rule with every device.",
+      "check": "Light pink at most.",
+      "stop": "Red streaks, pinpoint bleeding, burning or pain: stop, and do not carry on with the same device today."
+    },
+    {
+      "title": "Cleansing pass with the blade",
+      "text": "One hand stretches the skin. Hold the blade at a low angle and make slow strokes over the nose, chin and forehead, with the edge leading towards the blockages. Wipe the blade every few strokes and see what has come up.",
+      "illustration": "device-stretch.svg",
+      "why": "<b>Why no pressure:</b> the vibration does the work. Pressure adds friction and heat, and leaves red streaks.",
+      "check": "Dirt and fluid collect on the blade, and the skin is pink at most.",
+      "stop": "Red streaks, heat or tingling: move to another area and wet the skin."
+    },
+    {
+      "title": "Extractions",
+      "text": "Pat the skin dry. Gloves, gauze over the fingertips, gentle pressure on both sides of the pore. Up to 2 attempts per pore, and the extraction time follows the column.",
+      "why": "<b>Why not to persist:</b> even a loosened blockage tears under strong pressure. What does not come out today will come out at the next treatment.",
+      "check": "The blockages come out with gentle pressure.",
+      "stop": "Two attempts with no result, blood or pain: leave it."
+    },
+    {
+      "title": "Antiseptic and calming",
+      "text": "Apply antiseptic gently and put on a calming mask.",
+      "why": "<b>Why:</b> after extractions the pores are open. Antiseptic prevents inflammation.",
+      "check": "The redness is going down."
+    },
+    {
+      "title": "Finish and protection",
+      "text": "Calming moisturiser and SPF 50. The client does not leave the salon without protection.",
+      "why": "<b>Why in winter too:</b> after vibration, suction or extractions the skin is slightly irritated, and sun in the first few days raises the risk of pigmentation.",
+      "check": "The skin is calm, pink at most, and protected. The client knows what to do at home."
+    },
+    {
+      "title": "Cleaning the device and records",
+      "text": "Clean the blade and carry out intermediate-level [[disinfection]] following the manufacturer, and wipe the handpiece and cable. Record in the client file: the device and tip, the settings you chose, the areas, the number of passes and how the skin reacted.",
+      "why": "<b>Why:</b> anything that touched one client's skin does not pass to the next without cleaning, disinfection or sterilisation according to the type of instrument. The records are the starting point for the next treatment.",
+      "check": "Single-use items are in the bin, reusable parts have been cleaned, and the file is up to date."
+    }
+  ],
+  "mistakes": [
+    [
+      "Strong pressure \"because we have already softened\"",
+      "The same gentle pressure. More simply comes out."
+    ],
+    [
+      "A long pass in one spot",
+      "Strokes and movement."
+    ],
+    [
+      "Extracting on darker skin as you would on fair skin",
+      "Fewer, and more gently."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"First we will soften with vibration, and then the extractions will be much gentler.\""
+    ],
+    [
+      "During",
+      "\"A little pressure. If it hurts, tell me.\""
+    ],
+    [
+      "After",
+      "\"A spot or two in the next few days is normal. Do not squeeze.\""
+    ]
+  ],
+  "after": {
+    "items": [
+      "24 hours: no heavy make-up, sauna, swimming pool or hard exercise",
+      "No retinol, acids or home peels: for the number of days your beauty therapist wrote down for you",
+      "SPF 50 every day, and every two hours outdoors",
+      "Do not squeeze spots",
+      "A simple moisturiser twice a day"
+    ],
+    "why": "<b>What to expect:</b> light pinkness that fades within a few hours, and sometimes a feeling of tightness for up to three days. Peeling should not appear. If there is peeling, the treatment was too strong, and next time you lower the intensity."
+  },
+  "doctor": "Bruising, blisters, open sores, redness or swelling that does not go down after 48–72 hours, a new dark mark in the weeks after, or signs of infection (local heat, pus, pain that is getting worse): record it, photograph it and refer to a doctor. Painful lumps or acne that leaves scars: refer to a dermatologist as well.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 3–4 weeks, as part of a cleansing facial."
+      ],
+      [
+        "Records",
+        "Extraction time, the areas, and how the skin reacted."
+      ]
+    ],
+    "why": "<b>Records you must keep at every treatment:</b> the device, the tip or solutions, the settings you chose following the manufacturer, the number of passes and how the skin reacted."
+  },
+  "tip": "Show the client the blade after a stroke over her nose. It explains better than any words why she needs a professional cleanse.",
+  "glossary": [
+    [
+      "ultrasonic scrubber",
+      "A device with a metal blade that vibrates very fast. On wet skin the vibration loosens dead cells and dirt, and with the flat side it helps to push serum into the skin."
+    ],
+    [
+      "extractions",
+      "Emptying blockages from the pores with gentle pressure from fingertips wrapped in gauze."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. The skin reacts strongly to heat, rubbing and suction."
+    ],
+    [
+      "visible capillaries",
+      "Small, dilated blood vessels that show through the skin as fine red lines. Suction, heat and rubbing make them worse."
+    ],
+    [
+      "cysts",
+      "Deep, painful lumps under the skin in severe acne. Do not squeeze them. They are for a dermatologist to treat."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ],
+    [
+      "disinfection",
+      "Killing most of the bacteria on an instrument with a suitable product or with heat. Suitable for instruments that touch intact skin."
+    ]
+  ],
+  "sources": [
+    "Device guide from an international skincare company: ultrasonic scrubber, cleansing mode and infusion mode (background research)",
+    "Italian decree listing the devices permitted for beauty therapists (2015) and a technical sheet for the scrubber",
+    "Ministry of Health uniform specification for cosmetic treatment businesses (Israel, 2021): disinfection, sterilisation, single-use items and products",
+    "General device safety template from manufacturers' public instructions for use (background research, no wording copied)",
+    "Professional guide to facial cleansing and extractions: hygiene and extraction time"
+  ],
+  "reviewed": null
+}

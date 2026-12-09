@@ -1,0 +1,304 @@
+{
+  "id": "06-39-peel-series-planning",
+  "chapter": 6,
+  "chapterTitle": "Chemical peels",
+  "number": "6.39",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Planning a peel course (six treatments)",
+  "subtitle": "How to plan a course of six peel treatments: intervals, strength stages, when to stop, and maintenance every two to three months. For any goal and any acid.",
+  "tags": [
+    "Planning",
+    "20 minutes for the planning consultation",
+    "All skin tones",
+    "Course: 6 treatments + maintenance"
+  ],
+  "what": {
+    "text": "A single peel gives a refresh. A change you can see usually takes a course. The plan sets out in advance: which acid, how often, when to step up and in what order, what happens at home, and when to move on to [[maintenance treatment]]. The plan is written down, and the client gets a copy.",
+    "why": "<b>Why plan in advance:</b> without a plan, each treatment is decided by mood, and you step up too quickly. With a plan, you change one thing at a time, you know what caused each reaction, and the client sees where she is heading."
+  },
+  "suits": [
+    "Any client starting a peel course, for any goal",
+    "A client who has had single peels and seen no result",
+    "A therapist who wants a fixed structure for all her courses"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no peel. Offer a gentle classic facial until breastfeeding has finished",
+      "A client who cannot commit to daily sun protection: do not start a course",
+      "Summer, for brightening courses and on darker skin",
+      "Isotretinoin tablets for acne in the last six months. They thin the skin a great deal"
+    ],
+    "why": "<b>Why:</b> a course needs two to three months without a break. Each of these breaks the continuity or puts the skin at risk halfway through.",
+    "adapt": [
+      "A sunny holiday, a big event or surgery during the course: plan the dates around them, or postpone the start of the course"
+    ]
+  },
+  "adjust": {
+    "intro": "The column sets the pace of the whole course. Decide it by the [[Fitzpatrick scale]], the skin type and the reaction to the first treatment. When in doubt, work in the stricter column. One step back = return to the settings (time, concentration, layers) of the previous treatment on the course form.",
+    "who": {
+      "s": "Fitzpatrick IV–VI, sensitive or thin skin, a tendency to marks, or a strong reaction at the first treatment.",
+      "m": "Fitzpatrick I–III, normal skin, the first treatment went calmly.",
+      "r": "Thick, oily skin that has had a course before with no reaction."
+    },
+    "rows": [
+      [
+        "Home preparation beforehand",
+        "4 weeks",
+        "2–3 weeks",
+        "1–2 weeks"
+      ],
+      [
+        "Interval between treatments",
+        "3 weeks",
+        "2 weeks",
+        "2 weeks"
+      ],
+      [
+        "Treatments 1–2",
+        "The lowest concentration and time",
+        "The lowest concentration and time",
+        "The lowest concentration, time going up"
+      ],
+      [
+        "Treatments 3–4",
+        "Extend the time a little",
+        "Extend the time",
+        "Extend the time or add a layer"
+      ],
+      [
+        "Treatments 5–6",
+        "Stay where you are, or raise the concentration if all is calm",
+        "Raise the concentration, and go back to a short time",
+        "Raise the concentration, up to the manufacturer's upper range, and go back to the short time"
+      ],
+      [
+        "After an unusual reaction",
+        "Two steps back",
+        "One step back",
+        "One step back"
+      ],
+      [
+        "Photos",
+        "Treatments 1, 3, 6",
+        "Treatments 1, 3, 6",
+        "Treatments 1, 3, 6"
+      ],
+      [
+        "Maintenance",
+        "Every 3 months",
+        "Every 2–3 months",
+        "Every 2 months"
+      ],
+      [
+        "Season",
+        "Start in October–November",
+        "Autumn and winter",
+        "All year except brightening courses, with strict protection"
+      ]
+    ],
+    "why": "<b>Why time before concentration:</b> extending the time is a small step you can stop halfway through. Raising the concentration is a jump, like a new product, so when you raise the concentration you go back to the short time."
+  },
+  "prep": {
+    "cards": [
+      [
+        "The planning consultation",
+        "Together you set one main goal (spots, acne, texture), choose a suitable acid from this chapter, and book all six dates in advance."
+      ],
+      [
+        "The course form",
+        "One sheet with 6 rows: date, product, percentage, time, layers, reaction, decision for next time. It stays in the client file, and the client has a copy."
+      ]
+    ],
+    "why": "<b>Why one goal:</b> a course that tries to fix everything at once steps up too quickly. One goal = one clear choice."
+  },
+  "equipment": [
+    "The products chosen for the course, from the same manufacturer and the same range (according to the manufacturer's instructions)",
+    "A printed course form",
+    "A camera or phone with fixed lighting and a marked photo spot",
+    "Home preparation and maintenance products and SPF 50 for the client"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "photo-consent"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and photos",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. In the planning consultation you set a goal together, and check there is no reason not to start. Take a \"before\" photo in the same lighting at every treatment (with the {{form:photo-consent}}).",
+      "check": "The form is complete and signed, nothing on the \"when not to treat\" list applies, and the \"before\" photo has been taken. The goal is set and there is no reason not to start.",
+      "stop": "She cannot commit to daily sun protection: do not start a course."
+    },
+    {
+      "title": "Choosing the acid",
+      "text": "By the goal and the column: sensitive or darker skin starts with a slow acid (mandelic, lactic, PHA). Thick, oily skin can start with glycolic acid or a blend. When in doubt, choose the gentler one.",
+      "check": "The acid suits the goal and the column. When in doubt, the gentler one."
+    },
+    {
+      "title": "Writing the plan",
+      "text": "Fill in the six dates and the planned stage for each treatment, according to the table. Also write the date of the first maintenance treatment.",
+      "why": "<b>Why dates in advance:</b> a fixed interval matters for the result. A course spread over half a year starts again from scratch each time.",
+      "check": "The six dates, the stage for each treatment and the date of the maintenance treatment are written down."
+    },
+    {
+      "title": "Before every treatment: a decision",
+      "text": "Read the previous row and ask how the week went: pink, peeling, a mark. Decide: forward, stay, or back. Write it down before you open a bottle.",
+      "check": "The previous row has been read, and the decision is written down before you open a bottle.",
+      "stop": "There was an unusual reaction: go back as in the table."
+    },
+    {
+      "title": "The treatment itself",
+      "text": "According to the protocol for the chosen acid, including protection, order of application and monitoring.",
+      "illustration": "endpoint-scale.html",
+      "why": "<b>A rule for the whole course:</b> change one thing per treatment. Never time and concentration together.",
+      "check": "Work according to the protocol for the chosen acid.",
+      "stop": "Someone suggests changing time and concentration together: no. Change one thing per treatment."
+    },
+    {
+      "title": "Photos and comparison",
+      "text": "At treatments 1, 3 and 6, take photos in the same lighting, distance and angle, and show the client the comparison.",
+      "check": "Photos at treatments 1, 3 and 6, in the same lighting, distance and angle."
+    },
+    {
+      "title": "Finishing and the maintenance round",
+      "text": "At the sixth treatment, book the first maintenance treatment in the diary, and choose a gentler acid for it than the one used in the course.",
+      "check": "The first maintenance treatment is in the diary, with a gentler acid.",
+      "stop": "A problem that is getting worse after 3 treatments: stop the course and refer to a dermatologist."
+    }
+  ],
+  "after": {
+    "items": [
+      "Between treatments: SPF 50 every morning, and the home routine you agreed",
+      "On day 2–3 after each treatment, the client sends you a message: pink, peeling, a mark",
+      "No peels, waxing or device treatments elsewhere during the course",
+      "A change in medicines, pregnancy or a sunny holiday: let you know before the next treatment"
+    ],
+    "why": "<b>What to expect:</b> a gradual change, seen best by comparing the photos from treatments 1, 3 and 6. The pace differs from skin to skin, and the result lasts only with sun protection and maintenance."
+  },
+  "doctor": "A reaction that has not settled within 48 hours, blisters or crusting, a dark mark that keeps getting stronger between treatments, or a problem that is getting worse instead of better after 3 treatments. Stop the course, record it and refer to a dermatologist.",
+  "series": {
+    "cards": [
+      [
+        "6 treatments",
+        "Every 2–3 weeks, by column"
+      ],
+      [
+        "Maintenance",
+        "Every 2–3 months, with a gentler acid"
+      ]
+    ],
+    "why": "<b>Records you must keep:</b> the complete course form: every treatment, every decision and the reason for it, and photos 1, 3 and 6."
+  },
+  "tip": "UK prerequisites: England plans to bring superficial chemical peels into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Before you offer a peel course, see Working in England (1.23) at the front of the book. Print the course form for the client with a space to tick after each treatment. A client who sees she is at treatment 4 of 6 does not drop out halfway, and comes back for maintenance.",
+  "glossary": [
+    [
+      "maintenance treatment",
+      "A gentle treatment done between courses, to keep the result without overloading the skin."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "SPF 50",
+      "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
+    ],
+    [
+      "endpoint",
+      "The sign on the skin, or the time, that tells you the result has been reached and you stop. In a cosmetic peel it is gentle, even pink or the end of the manufacturer's time, whichever comes first."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "mesoestetic, mesopeel professional catalogue (layers, sessions, maintenance)",
+      "url": "https://cdn.shopify.com/s/files/1/1047/2716/files/KFPPEL0010_catalogo_mesopeel_PROF_EN_AF-compressed.pdf"
+    },
+    {
+      "title": "Sharad 2013, Glycolic acid peel therapy (PMC3875240)",
+      "url": "https://europepmc.org/article/PMC/PMC3875240"
+    },
+    {
+      "title": "Image Skincare, Peel protocols (order, gradual time, one layer on the neck)",
+      "url": "https://cdn.shopify.com/s/files/1/0104/2852/files/PEEL-PROTOCOLS-201009.pdf"
+    },
+    {
+      "title": "Castillo & Keri 2018, Chemical peels in the treatment of acne (PMC6053170)",
+      "url": "https://europepmc.org/article/PMC/PMC6053170"
+    },
+    {
+      "title": "IADVL, Standard guidelines of care for chemical peels",
+      "url": "https://ijdvl.com/standard-guidelines-of-care-for-chemical-peels/"
+    },
+    {
+      "title": "DermNet NZ, Chemical peels",
+      "url": "https://dermnetnz.org/topics/chemical-peels"
+    }
+  ],
+  "purpose": "To plan a course of six peel treatments and maintenance in advance, with fixed intervals and one step at a time.",
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "20 minutes for the planning consultation"
+    ],
+    [
+      "Depth",
+      "Depends on the chosen acid"
+    ],
+    [
+      "Skin types",
+      "All skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No peel"
+    ],
+    [
+      "Frequency",
+      "6 treatments every 2–3 weeks, then maintenance"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Booking dates one treatment at a time",
+      "Write all six dates in advance. A fixed interval matters for the result."
+    ],
+    [
+      "Changing time and concentration in the same treatment",
+      "One thing per treatment."
+    ],
+    [
+      "Deciding at the couch",
+      "Write the decision down before you open a bottle."
+    ],
+    [
+      "Not taking photos through the course",
+      "Take photos at treatments 1, 3 and 6 in the same conditions."
+    ],
+    [
+      "Ending a course without maintenance",
+      "Book the first maintenance treatment at the sixth treatment."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Let us write down all the dates together now. Sticking to them is part of the result.\""
+    ],
+    [
+      "During",
+      "\"Before each treatment I will ask how the week went, and we will decide from that whether to move forward.\""
+    ],
+    [
+      "After",
+      "\"Between treatments, SPF 50 every morning. If anything changes with your medicines, a pregnancy or a sunny holiday, let me know before the next treatment.\""
+    ]
+  ]
+}

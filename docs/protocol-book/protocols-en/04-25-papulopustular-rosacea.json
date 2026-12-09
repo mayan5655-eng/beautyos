@@ -1,0 +1,274 @@
+{
+  "id": "04-25-papulopustular-rosacea",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.25",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Rosacea with spots",
+  "subtitle": "Rosacea redness with red bumps and small spots, and no blackheads. This is not acne: no extractions and no acne products. Calm, cool and refer to a doctor.",
+  "tags": [
+    "Depth: skin surface only",
+    "35 minutes",
+    "Rosacea",
+    "Alongside medical treatment"
+  ],
+  "purpose": "To calm the skin without making the bumps worse, and to get the client to a doctor who can treat them.",
+  "glance": [
+    [
+      "Time",
+      "35 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Rosacea, sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Every 4 weeks"
+    ],
+    [
+      "Level",
+      "Intermediate"
+    ]
+  ],
+  "what": {
+    "text": "In some clients with [[rosacea]], [[papules]] and [[pustules]] appear: red bumps and small spots in the centre of the face. It looks like acne, but there are no [[comedones]], the skin burns and reacts to heat, and acne treatments make it worse. Rosacea with spots needs a doctor, who can give a topical treatment or tablets. Your role: a short, cool, calming treatment, without touching the bumps, and a referral.",
+    "why": "<b>Why not treat it like acne:</b> extractions, acids, drying clay and steam irritate the blood vessels and nerves that lie behind rosacea. The result is more redness and more bumps, not fewer."
+  },
+  "suits": [
+    "Red bumps and small spots in the centre of the face, on a background of redness",
+    "No blackheads and no blockages",
+    "Skin that burns and flushes easily",
+    "A client already on medical treatment for rosacea who wants a comfort treatment"
+  ],
+  "contra": {
+    "items": [
+      "Red, dry or burning eyes: refer to a doctor",
+      "Thickening of the skin of the nose: refer to a dermatologist",
+      "Steroids used on the face: refer to a doctor",
+      "Swelling, local heat and pain that is getting worse: suspected infection, refer",
+      "An active herpes sore: postpone"
+    ],
+    "why": "<b>Why steroids:</b> steroid creams on the face can cause a rash that looks like rosacea with spots, and make it worse when they are stopped. This needs a doctor.",
+    "adapt": [
+      "A client on medical treatment for rosacea: she carries on as usual. In the salon, only what is written here",
+      "Bumps around the mouth, nose or eyes that get worse with creams: suspected perioral dermatitis, refer to a doctor",
+      "Pregnancy and breastfeeding: allowed, in the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "Every column here is minimal. Decide using the [[Fitzpatrick scale]], the number of bumps and how much the skin burns. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Many bumps, burning, thin skin, pregnancy and breastfeeding, not yet on medical treatment.",
+      "m": "A few bumps, already on medical treatment.",
+      "r": "Isolated bumps, stable rosacea on medical treatment."
+    },
+    "rows": [
+      [
+        "Length",
+        "25–30 minutes",
+        "35 minutes",
+        "35–40 minutes"
+      ],
+      [
+        "Heat, exfoliation, extractions, clay",
+        "None",
+        "None",
+        "None"
+      ],
+      [
+        "Cleansing",
+        "One cleanse with cleansing milk, cool water",
+        "One gentle cleanse",
+        "One gentle cleanse"
+      ],
+      [
+        "Calming ingredient",
+        "Niacinamide or barrier ingredients",
+        "Cosmetic azelaic acid or niacinamide",
+        "Cosmetic azelaic acid or niacinamide"
+      ],
+      [
+        "Touch",
+        "None",
+        "Resting hands",
+        "Very light drainage outside the area of the bumps"
+      ],
+      [
+        "Interval",
+        "4–6 weeks",
+        "4 weeks",
+        "4 weeks"
+      ]
+    ],
+    "why": "<b>Why no extractions in any column:</b> rosacea bumps have no blockage to remove. Pressing only injures irritated skin, increases redness and leaves a mark."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask whether she is seeing a doctor and what she has been given. Ask her to bring her products."
+      ],
+      [
+        "Before you start",
+        "Consultation form. Ask about her eyes, steroids, and what makes her flush."
+      ]
+    ],
+    "why": "<b>Why ask about a doctor:</b> if she has not been examined yet, the referral is the main thing. If she has, you add to it."
+  },
+  "equipment": [
+    "Gentle fragrance-free cleansing milk",
+    "Cool compresses, thermal spring water",
+    "Serum with cosmetic azelaic acid or niacinamide",
+    "Cool gel mask or alginate",
+    "Fragrance-free moisturiser, mineral sunscreen SPF 30 or higher",
+    "Referral letter sheet"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and examination",
+      "text": "{{form:general}}, {{form:treatment-consent}} and {{form:skin-assessment}}. Look under the lamp: are there blackheads or small, closed white blockages (comedones)? If there are none, and there is redness in the background, it is probably rosacea. Check the eyes and nose, and ask about steroids.",
+      "why": "<b>Why look for blackheads:</b> this is the simplest difference between acne and rosacea with spots. Acne has blockages, rosacea does not.",
+      "check": "No irritated eyes, no steroids, no thickening on the nose.",
+      "stop": "Eyes, steroids, thickening on the nose or suspected infection: refer to a doctor and do not treat."
+    },
+    {
+      "title": "One cleanse",
+      "text": "Cleansing milk with your fingertips, with light pressing movements, removed with a soft pad and cool water.",
+      "why": "<b>Why pressing:</b> friction on the bumps irritates them and opens them.",
+      "check": "The skin is clean and the bumps are intact."
+    },
+    {
+      "title": "Cooling",
+      "text": "Cool compresses for a few rounds, followed by a mist of thermal water.",
+      "why": "<b>Why:</b> cooling reduces the feeling of heat and burning, and briefly constricts the blood vessels.",
+      "check": "The feeling of heat goes down.",
+      "stop": "She is too cold: stop."
+    },
+    {
+      "title": "Calming ingredient",
+      "text": "Serum following the table, pressed in, in a thin layer.",
+      "why": "<b>Why azelaic acid:</b> it is also used in medicine for rosacea with spots. At a cosmetic concentration it calms and is well tolerated. Slight stinging at first is expected.",
+      "check": "Slight stinging that passes.",
+      "stop": "Burning that gets stronger: remove with thermal water, and next time use niacinamide only."
+    },
+    {
+      "title": "Cool mask",
+      "text": "A cool gel mask or alginate for the manufacturer's time. Touch following the table, not on the bumps.",
+      "why": "<b>Why alginate:</b> it cools, calms and comes off in one piece without rubbing.",
+      "check": "The mask comes off whole.",
+      "stop": "Stinging: remove it."
+    },
+    {
+      "title": "Finish and letter",
+      "text": "Moisturiser and mineral sunscreen. If she is not on medical treatment: a short letter to a dermatologist with what you saw. Explain why this is not acne, and why she should not use over-the-counter acne products.",
+      "why": "<b>Why explain:</b> clients with rosacea often try drying, peeling acne products and make it worse.",
+      "check": "She leaves with a letter and an understanding."
+    }
+  ],
+  "after": {
+    "items": [
+      "Do not squeeze or touch the bumps",
+      "No over-the-counter acne products, no peeling products and no toner with alcohol",
+      "Lukewarm water, no sauna and no direct sun",
+      "Mineral sunscreen every morning",
+      "Book an appointment with a dermatologist"
+    ],
+    "why": "<b>Why no acne products:</b> they dry and irritate, and with rosacea that makes it worse."
+  },
+  "doctor": "Rosacea with spots needs a dermatologist: recommend it to every client, with a letter. Refer urgently (her GP, or NHS 111) when there is pain or redness in the eyes, rapid worsening or suspected infection. Thickening on the nose or steroid use: refer to a dermatologist. Bumps around the mouth and eyes that get worse with creams: refer.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 4 weeks, alongside the medical treatment. When the bumps settle, move to 4.23."
+      ],
+      [
+        "Records you must keep",
+        "The number of bumps, whether there are blackheads, whether a letter was given, what the doctor prescribed if she tells you, and the reaction."
+      ]
+    ],
+    "why": "<b>Why record that there are no blackheads:</b> this is what supports the decision not to treat it like acne."
+  },
+  "tip": "When a client is sure she has acne and asks for a deep cleanse, show her in the mirror that there is not a single blackhead. Then explain that this is rosacea, and that she needs a different treatment. Most clients feel relieved: at last someone explains why nothing has worked.",
+  "glossary": [
+    [
+      "rosacea",
+      "A chronic skin condition with redness in the centre of the face, flushing, visible capillaries and sometimes spots."
+    ],
+    [
+      "papules",
+      "Small red bumps with no head of pus."
+    ],
+    [
+      "pustules",
+      "Small spots with a head of pus."
+    ],
+    [
+      "comedones",
+      "Blocked pores (blackheads and whiteheads). Acne has them, rosacea does not."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun."
+    ]
+  ],
+  "mistakes": [
+    [
+      "Treating it like acne",
+      "Look for blackheads. None: rosacea."
+    ],
+    [
+      "Extractions on the pustules",
+      "Do not touch them."
+    ],
+    [
+      "Drying clay on the bumps",
+      "A cool, calming mask."
+    ],
+    [
+      "Steam to soften",
+      "No heat."
+    ],
+    [
+      "Sending her home without a letter",
+      "A letter to a dermatologist."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Look, you have no blackheads at all. This is not acne, it is rosacea with spots, and acne treatments only make it worse.\""
+    ],
+    [
+      "During",
+      "\"I am only cooling and calming. I am not touching the bumps.\""
+    ],
+    [
+      "After",
+      "\"I have written you a letter for a dermatologist. There is good treatment for this. Until then, no acne products and no hot water.\""
+    ]
+  ],
+  "sources": [
+    "Recent review on rosacea: classification by features, spots without comedones",
+    "American Academy of Dermatology (AAD): rosacea skincare",
+    "DermNet: perioral dermatitis and steroid-induced rosacea",
+    "French Ministry of Health: rosacea and medical treatments"
+  ],
+  "reviewed": null
+}

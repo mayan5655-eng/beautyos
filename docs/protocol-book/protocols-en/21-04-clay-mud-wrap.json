@@ -1,0 +1,281 @@
+{
+  "id": "21-04-clay-mud-wrap",
+  "chapter": 21,
+  "chapterTitle": "Body: exfoliation, wraps, back treatments and body acne",
+  "number": "21.4",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Clay or mud wrap",
+  "subtitle": "A body wrap with clay or mud for oily, congested skin, for example on the back. For clients at risk, work with no heat and no full wrap.",
+  "tags": [
+    "Depth: the skin surface only",
+    "60 minutes",
+    "Oily or combination skin",
+    "Every 3–4 weeks"
+  ],
+  "what": {
+    "text": "Apply clay or mud to the body, wrap for a short time and remove. The clay absorbs excess oil from the surface of the skin, and the skin feels clean and soft. The wrap can be warm, or at room temperature for clients at risk.",
+    "why": "<b>Why it works:</b> clay absorbs oil and dirt from the surface of the skin, and that is what gives the clean feeling. The wrap keeps it moist, so it does not dry out and crack too early. Any weight lost after a wrap is water, not fat, so do not promise slimming."
+  },
+  "suits": [
+    "Oily or congested skin on the back, shoulders and chest",
+    "A back with [[comedones]], as part of a back facial (21.12)",
+    "A client who wants her body to feel clean and fresh",
+    "Fitzpatrick I–VI"
+  ],
+  "contra": {
+    "items": [
+      "Cuts, wounds, an infection, sunburn or a rash on the area",
+      "Acne with painful lumps on the body: refer her to her GP",
+      "A temperature or an acute illness: postpone"
+    ],
+    "why": "<b>Why:</b> a warm wrap widens the blood vessels and raises body temperature. With a weak heart, unstable blood pressure or varicose veins, that is an unnecessary strain. A closed wrap on a client with claustrophobia can bring on a panic attack.",
+    "adapt": [
+      "Pregnancy and breastfeeding: only after a conversation. No heat, no full wrap, only on the back or legs, and lying on her side",
+      "Dry or sensitive skin: a gentle clay, a short time, and a rich moisturiser afterwards",
+      "Any client on the heart, blood pressure and varicose veins list: a wrap at room temperature, left open, with no heated blanket",
+      "Heart disease, heart failure or a pacemaker: no heat and no closed wrap",
+      "High blood pressure that is not controlled, or low blood pressure with dizziness: no heat",
+      "Prominent varicose veins or a history of a blood clot ([[DVT (deep vein thrombosis)]]): no heat on the legs",
+      "Claustrophobia: no closed wrap ([[occlusion]])"
+    ]
+  },
+  "adjust": {
+    "intro": "In a wrap, adjusting is mainly about heat, time and how closed the wrap is. Decide on the group by the {{form:body}} and the [[Fitzpatrick scale]]. When in doubt, the stricter column.",
+    "who": {
+      "s": "Anyone who answered yes to heart, blood pressure, varicose veins or claustrophobia, pregnancy, dry or sensitive skin, a first treatment.",
+      "m": "A healthy client with no sensitivity, who has already had a wrap with no reaction.",
+      "r": "Oily, thick skin, a client who knows wraps and feels well in them."
+    },
+    "rows": [
+      [
+        "Heat",
+        "No heat, room temperature",
+        "Warm, not hot",
+        "Warm, as is comfortable"
+      ],
+      [
+        "Closing the wrap",
+        "No wrap, only a towel on top",
+        "A loose wrap, arms out",
+        "A full wrap, head and arms out"
+      ],
+      [
+        "Wrap time",
+        "The manufacturer's low end",
+        "As the manufacturer says",
+        "As the manufacturer says"
+      ],
+      [
+        "Areas",
+        "Back or legs only",
+        "Back, legs and arms",
+        "The whole body except the chest and face"
+      ],
+      [
+        "Supervision",
+        "You stay in the room the whole time",
+        "Check every few minutes",
+        "Check every few minutes"
+      ],
+      [
+        "Interval between treatments",
+        "4 weeks",
+        "3–4 weeks",
+        "3 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> the risk in a wrap is not in the clay but in the heat and the closed wrap. So in the stricter column you give those up, and the clay still does its job on the skin."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her to eat a light meal beforehand, drink water, and not come straight from a workout."
+      ],
+      [
+        "Before you start",
+        "Prepare the couch with a wrap sheet, towels and drinking water. Test the temperature of the clay on your own wrist."
+      ]
+    ],
+    "why": "<b>Why:</b> in a warm wrap the body loses fluid. An empty stomach or a dehydrated body makes dizziness more likely when she gets up."
+  },
+  "equipment": [
+    "A professional body clay or mud",
+    "A wide brush or gloves, a bowl",
+    "A disposable wrap sheet, towels, a blanket",
+    "A shower, or warm damp towels for removal",
+    "Body cream",
+    "A glass of water, a timer"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "body",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and the {{form:body}}, and signs the {{form:treatment-consent}}. Go through heart, blood pressure, varicose veins and claustrophobia together, and decide on the column before you prepare the clay.",
+      "why": "<b>Why every time:</b> medicines, blood pressure, pregnancy and the state of the skin change from one visit to the next. The answers here decide whether you treat and in which column.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the \"when not to treat\" list applies, or the client is not sure and does not want to answer: do not treat today."
+    },
+    {
+      "title": "Looking at the skin",
+      "text": "The client is in disposable briefs, covered with a towel. Uncover one area at a time and look: wounds, painful lumps, varicose veins, sunburn and moles.",
+      "why": "<b>Why before you touch:</b> on broken, burnt or flaring skin, every product stings and every bit of friction makes it worse. You only see it if you look first.",
+      "check": "The skin is intact, with no cuts, sunburn or rash.",
+      "stop": "A wound, an unexplained rash, a mole that has changed or an infection: skip the area, and if needed refer her to her GP."
+    },
+    {
+      "title": "A short scrub (optional)",
+      "text": "If she has not just shaved, a short sugar scrub (21.2) on the areas you will wrap, then removal.",
+      "why": "<b>Why:</b> once dead cells are removed, the clay spreads evenly and sits less in clumps.",
+      "check": "The skin is clean and intact.",
+      "stop": "She has just shaved: leave out the scrub."
+    },
+    {
+      "title": "Applying the clay",
+      "text": "An even layer with a brush, area by area, with the client lying on the wrap sheet. Not on the chest, the face or the groin.",
+      "why": "<b>Why an even layer:</b> a thick layer dries slowly and cracks unevenly, and a thin layer dries too fast and pulls on the skin.",
+      "check": "The clay is at a pleasant temperature, and the layer is even.",
+      "stop": "Prickling, stinging or itching: remove it from the area."
+    },
+    {
+      "title": "Wrapping",
+      "text": "Wrap according to the column in the table. The head and arms are always out. A blanket only in the standard column and above.",
+      "why": "<b>Why arms out:</b> the client needs to be able to move and free herself. It lowers anxiety and lets her signal if she is not feeling well.",
+      "check": "The client is comfortable, breathing calmly, and knows she can stop.",
+      "stop": "Overheating, a pounding heart, dizziness, nausea or pressure in the chest: open the wrap at once."
+    },
+    {
+      "title": "Supervision",
+      "text": "Stay in the room or come back every few minutes. Ask how she feels and offer water. During this time you can massage her feet or scalp.",
+      "why": "<b>Why stay:</b> dizziness and overheating develop quietly. A relaxed client will not always call you in time.",
+      "check": "The client is relaxed and not sweating heavily.",
+      "stop": "Heavy sweating, paleness or weakness: open the wrap, take off the blanket and give her water."
+    },
+    {
+      "title": "Opening and removal",
+      "text": "Open the wrap; the client sits up slowly and showers in lukewarm water, or remove the clay with damp towels.",
+      "why": "<b>Why slowly:</b> after lying in the warmth, blood pressure drops, and getting up quickly can make her fall.",
+      "check": "The client is steady, and the clay has been removed.",
+      "stop": "Dizziness: back to lying down, legs slightly raised, and water."
+    },
+    {
+      "title": "Moisturising and finishing",
+      "text": "Body cream, and a light cream on an oily back. A glass of water before she leaves.",
+      "why": "<b>Why moisturiser even for oily skin:</b> clay dries the surface of the skin, and dry skin sometimes reacts with more oil.",
+      "check": "The skin is soft, and the client feels well and steady."
+    }
+  ],
+  "after": {
+    "items": [
+      "Drink water during the day",
+      "No sauna and no hard workout on the same day",
+      "If she feels dizzy on the way home: sit down and drink",
+      "A light body cream in the evening"
+    ],
+    "why": "<b>Why:</b> the wrap takes out a little fluid. A sauna or a workout straight after it adds strain on the body."
+  },
+  "doctor": "Refer her to her GP if you see: painful lumps under the skin on the back or chest, or acne that leaves scars. A rash, itching or swelling that do not pass within 48 hours. And during the treatment: chest pressure, shortness of breath or fainting means calling 999 at once.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 3–4 weeks, on its own or as part of a back facial."
+      ],
+      [
+        "Records you must keep",
+        "The column you chose and why, heat, how closed the wrap was, time, and how the client felt during and after."
+      ]
+    ],
+    "why": "<b>Why record it:</b> if the client felt dizzy, next time you start in the stricter column."
+  },
+  "tip": "When a client asks how many kilos a wrap takes off, answer honestly: what comes off is water, and it comes back when she drinks. That does not take anything away from the treatment. She gets clean skin and an hour of rest, and that is what you are selling.",
+  "glossary": [
+    [
+      "occlusion",
+      "Covering the skin with plastic film, foil or a blanket, so that heat and moisture stay in. The product penetrates better, but the body also heats up."
+    ],
+    [
+      "DVT (deep vein thrombosis)",
+      "A blood clot in a deep vein, usually in the leg. Signs: a swollen, painful, warm calf, usually in one leg. Massage can move it, so do not treat, and send her for an urgent GP appointment or to NHS 111 the same day. Breathlessness or chest pain: call 999."
+    ],
+    [
+      "comedones",
+      "Blocked pores. A blackhead is an open blockage that has turned dark from contact with the air. A whitehead is a closed blockage under the skin."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and rarely burns."
+    ]
+  ],
+  "purpose": "To absorb excess oil from body skin and give a feeling of cleanness and softness, without putting a heat strain on clients at risk.",
+  "sources": [
+    "Background research for the body chapter: body scrubs and wraps, contraindications, and no slimming or detox promises",
+    "Caution with heat wraps: heart, blood pressure, varicose veins, pregnancy and claustrophobia (accepted professional practice, not verified in a primary source)",
+    "DermNet: acne on the back and chest, and when it is medical"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "60 minutes"
+    ],
+    [
+      "Depth",
+      "The skin surface only"
+    ],
+    [
+      "Skin types",
+      "Oily or combination skin"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, in the stricter column, no heat"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Wrapping a client with uncontrolled blood pressure in a warm blanket",
+      "Ask beforehand, and choose the stricter column: no heat and no closed wrap."
+    ],
+    [
+      "Leaving the room for the wrap time",
+      "Stay in the room or come back every few minutes."
+    ],
+    [
+      "Promising inch loss",
+      "Explain that what comes off is water."
+    ],
+    [
+      "Getting the client up quickly",
+      "She sits up slowly, and has water before she stands."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Your arms will stay out, and if anything feels unpleasant, move your hand and I will open the wrap straight away.\""
+    ],
+    [
+      "During",
+      "\"How is the warmth? Would you like some water?\""
+    ],
+    [
+      "After",
+      "\"Sit for a moment before you get up. Drink plenty today, and no sauna or workout.\""
+    ]
+  ]
+}

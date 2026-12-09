@@ -1,0 +1,273 @@
+{
+  "id": "21-19-stretch-marks-red",
+  "chapter": 21,
+  "chapterTitle": "Body: exfoliation, wraps, back treatments and body acne",
+  "number": "21.19",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "New stretch marks (red)",
+  "subtitle": "Care for [[red stretch marks]]: moisture, gentle massage and cosmetic products, with honest expectations. At this stage the skin responds best, but the mark does not disappear.",
+  "tags": [
+    "Depth: skin surface only",
+    "40 minutes",
+    "All skin types, including sensitive",
+    "Every 2–4 weeks, with home care"
+  ],
+  "what": {
+    "text": "[[stretch marks]] form when the skin stretches fast: in pregnancy, at puberty, with a change in weight or with strength training. At first they are red or purple and slightly raised. In the treatment you apply a moisturising product with ingredients such as [[hyaluronic acid]] or [[centella]], and massage gently.",
+    "why": "<b>Why now:</b> new marks are still active, and the skin responds more at this stage than after they have turned white. In studies, hyaluronic acid and centella improved the look a little. Oils and butters mainly moisturise and give a base for the massage. None of them makes a mark disappear."
+  },
+  "suits": [
+    "Red or purple marks from the last few months",
+    "Pregnancy: allowed, in the stricter column, in the [[side-lying position]] and with no pressure on the abdomen",
+    "Teenagers who are still growing, with a parent's consent",
+    "After weight gain or loss, or strength training",
+    "Fitzpatrick I–VI"
+  ],
+  "contra": {
+    "items": [
+      "Many stretch marks that have appeared suddenly, with no pregnancy, growth spurt or change in weight: refer her to her GP to have it checked",
+      "Wounds, an infection, sunburn or a rash on the area",
+      "[[eczema]] in a flare on the area",
+      "A steroid cream used on the area for a long time: refer her to the doctor who prescribed it before you treat"
+    ],
+    "why": "<b>Why:</b> many marks that appear suddenly with no clear reason can be a sign of a hormonal problem or of too much steroid. That needs checking, not a cream.",
+    "adapt": [
+      "Pregnancy and breastfeeding: allowed, in the stricter column. In pregnancy only from the second trimester, and after checking the calves and asking the warning questions in 21.21. No retinoids and no essential oils, very light pressure, and only stroking on the abdomen",
+      "Sensitive skin: a fragrance-free product",
+      "Darker skin: the marks may be dark rather than red. The same treatment, and no friction"
+    ]
+  },
+  "adjust": {
+    "intro": "Here the adjustment is in the pressure, the products and the position. Decide by the {{form:body}} and the [[Fitzpatrick scale]]. When in doubt, the stricter column.",
+    "who": {
+      "s": "Pregnancy, sensitive skin, teenagers, marks that itch or are sensitive to touch.",
+      "m": "A client after a change in weight or after training, normal skin.",
+      "r": "New marks on thick skin, a client who has already had the treatment."
+    },
+    "rows": [
+      [
+        "Massage pressure",
+        "Very light stroking",
+        "Light",
+        "Light to medium, not on the mark itself"
+      ],
+      [
+        "Products",
+        "Fragrance-free moisture, hyaluronic acid or centella",
+        "Hyaluronic acid or centella",
+        "As you choose"
+      ],
+      [
+        "Body retinol",
+        "No",
+        "Only a cosmetic body product, not in pregnancy",
+        "Only a cosmetic body product"
+      ],
+      [
+        "Exfoliation",
+        "None",
+        "None on the marks",
+        "A gentle sugar scrub around them, not on them"
+      ],
+      [
+        "Position",
+        "In pregnancy: on her side, a pillow under the bump. Otherwise as the area needs",
+        "As the area needs",
+        "As the area needs"
+      ],
+      [
+        "Interval",
+        "Every 2–4 weeks",
+        "Every 2–4 weeks",
+        "Every two weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> a new mark is skin that has been stretched and damaged. Friction and strong pressure irritate it. Retinoids do not suit pregnancy, and for the body they have a low cosmetic limit in the EU."
+  },
+  "prep": {
+    "cards": [
+      [
+        "In the consultation",
+        "When the marks appeared, what was happening at the time, what she applies. A photo with consent."
+      ],
+      [
+        "Expectations",
+        "Say it now: the mark can look less noticeable, not disappear."
+      ]
+    ],
+    "why": "<b>Why ask when:</b> the answer separates a mark from pregnancy or growth from marks that appear for no reason and need a doctor."
+  },
+  "equipment": [
+    "A moisturising body product with hyaluronic acid or centella",
+    "A body oil or butter for massage, a fragrance-free version",
+    "A sheet and towels, pillows for lying on her side",
+    "A camera and a photo consent form"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "body",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and the {{form:body}}, and signs the {{form:treatment-consent}}. In pregnancy she also fills in the {{form:pregnancy}}. Ask when the marks appeared, and about steroid creams.",
+      "why": "<b>Why every time:</b> medicines, blood pressure, pregnancy and the state of the skin change from one visit to the next. The answers here decide whether you treat and in which column.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the \"when not to treat\" list applies, or the client is not sure and does not want to answer: do not treat today."
+    },
+    {
+      "title": "Looking and recording",
+      "text": "Look at the marks: colour, width, itching. A photo in the same lighting and at the same distance, with consent.",
+      "why": "<b>Why a photo:</b> the change is slow. Without a photo neither you nor the client will see it.",
+      "check": "Red or purple marks, with no wound.",
+      "stop": "Many marks that appeared suddenly for no reason: stop, and refer her to her GP."
+    },
+    {
+      "title": "Gentle cleansing",
+      "text": "A warm, damp towel on the area. No exfoliation on the marks.",
+      "why": "<b>Why no exfoliation:</b> a new mark is damaged skin. Scrubbing irritates it.",
+      "check": "The skin is clean and calm."
+    },
+    {
+      "title": "Application and massage",
+      "text": "Apply the product and massage around the marks in soft circles, with the pressure from the table. On the mark itself, only stroking.",
+      "why": "<b>Why around them:</b> the massage brings blood to the area and helps the product absorb, without stretching the mark.",
+      "check": "The skin is slightly pink and comfortable.",
+      "stop": "Itching, stinging or pain: lighten the pressure or stop."
+    },
+    {
+      "title": "A layer of moisture",
+      "text": "Oil or butter on top, left on the skin.",
+      "why": "<b>Why another layer:</b> the oil holds in the moisture of the product underneath.",
+      "check": "The skin is soft and moisturised."
+    },
+    {
+      "title": "Home plan",
+      "text": "Show the client how to massage herself for a minute or two, twice a day, with the product.",
+      "why": "<b>Why at home:</b> once every few weeks in the salon is not enough. Consistency at home is what changes the look.",
+      "check": "The client has done the massage in front of you."
+    }
+  ],
+  "after": {
+    "items": [
+      "Massage with the product twice a day",
+      "Sun protection on exposed marks",
+      "In pregnancy: no retinoids and no essential oils",
+      "No scratching. If it itches, a cool moisturiser"
+    ],
+    "why": "<b>Why protection:</b> sun on a new mark can darken it and leave it more noticeable."
+  },
+  "doctor": "Refer her to her GP for: many stretch marks that appear suddenly with no pregnancy, growth spurt or change in weight, especially with weight gain on the face and abdomen. Long-term use of a steroid cream on the area. A wound or infection on the mark.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 2–4 weeks, for 3–6 months, together with massage at home twice a day."
+      ],
+      [
+        "Records you must keep",
+        "A photo at every visit in the same lighting, the products, and what the client does at home."
+      ]
+    ],
+    "why": "<b>Why:</b> the change is slow, and photos are the only way to see it."
+  },
+  "tip": "UK note: Great Britain sets no limit on retinol in cosmetics; the EU and Northern Ireland limit face products to 0.3% retinol equivalent, and many UK products follow it. Tretinoin is prescription-only. A client who comes with red marks is usually afraid they will stay like that. Explaining that they fade with time even without treatment, and that care can help how they look along the way, reassures her more than any cream.",
+  "glossary": [
+    [
+      "stretch marks",
+      "Lines in the skin that form when it stretches fast: in pregnancy, at puberty, with weight gain or loss. At first red or purple, and over time white and sunken."
+    ],
+    [
+      "red stretch marks",
+      "The early stage: the line is red or purple, slightly raised and sometimes itchy. At this stage the skin still responds to care."
+    ],
+    [
+      "side-lying position",
+      "A position with a pillow between the knees, a pillow under the bump and a pillow under the head. This keeps pressure off the abdomen and the large blood vessels."
+    ],
+    [
+      "eczema",
+      "A chronic inflammation of the skin with dryness, redness and itching. In a flare the skin is damaged, and you do not treat it."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and rarely burns."
+    ],
+    [
+      "hyaluronic acid",
+      "A substance that occurs naturally in the skin and holds water. In a product it adds moisture to the top layer."
+    ],
+    [
+      "centella",
+      "A plant whose extract is found in products that calm and repair the skin."
+    ]
+  ],
+  "purpose": "To care for new stretch marks at the stage when the skin responds best, with moisture, gentle massage and honest expectations.",
+  "sources": [
+    "Review of stretch marks: red versus white, and what helps within cosmetic scope (PMC6615396)",
+    "EU Regulation 2024/996: the retinol limit in body products",
+    "Case report on massage in pregnancy: a 5 times higher risk of a blood clot, lying on the side, no deep work on the calves (PMC13537309)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "40 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All, including sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Every 2–4 weeks, with home care"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Promising the marks will disappear",
+      "Less noticeable, not gone."
+    ],
+    [
+      "Exfoliating a new mark",
+      "No exfoliation on the marks."
+    ],
+    [
+      "Retinol in pregnancy",
+      "Only moisture, hyaluronic acid or centella."
+    ],
+    [
+      "Ignoring marks that appeared suddenly for no reason",
+      "Ask when and why, and refer if there is no explanation."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"At the red stage the skin responds best. We will work on look and texture. The mark will not disappear. The aim is for it to look less noticeable.\""
+    ],
+    [
+      "During",
+      "\"This is how you massage at home, a minute or two, morning and evening.\""
+    ],
+    [
+      "After",
+      "\"Sunscreen on anything exposed, and no scratching.\""
+    ]
+  ]
+}

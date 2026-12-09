@@ -1,0 +1,289 @@
+{
+  "id": "19-17-nail-rehab-after-enhancements",
+  "chapter": 19,
+  "chapterTitle": "Gel, extensions, acrylic and removal",
+  "number": "19.17",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Nail rehab after years of gel or acrylic",
+  "subtitle": "A thin, soft, worn plate after years of coating: a break, shortening, oil and a protective coat that is not made of acrylates, until the new nail reaches the tip. It takes several months.",
+  "tags": [
+    "Depth: on the nail plate only",
+    "30 minutes per visit",
+    "All skin types",
+    "Every 1–2 weeks, for several months"
+  ],
+  "purpose": "To support a client after gel or acrylic removal until a large part of the plate has renewed, without a coating that takes her back to the starting point.",
+  "glance": [
+    [
+      "Time",
+      "30 minutes per visit"
+    ],
+    [
+      "Depth",
+      "On the nail plate only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "After a conversation, no gel"
+    ],
+    [
+      "Frequency",
+      "Every 1–2 weeks, for several months"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "what": {
+    "text": "Long use of gel, and above all removal by filing, leaves a thin, soft, peeling [[nail plate]]. The layers that were removed do not come back. What you do is let a new nail grow: you shorten it so the thin end does not tear, feed it with oil, and protect it with a regular strengthening polish instead of gel.",
+    "why": "<b>Why it works:</b> in reviews of gel polish, six months of use was enough to change the make-up of the plate and make it thinner. The damaged part does not repair itself, it grows out. Time is the treatment."
+  },
+  "suits": [
+    "A client after acrylic removal (19.10) or gel removal (19.2)",
+    "A thin, soft or peeling plate, or one with dips from filing",
+    "A client with repeated lifting who needs a break"
+  ],
+  "contra": {
+    "items": [
+      "Inflammation of the [[nail fold]] (red, hot, swollen, painful, perhaps pus): do not treat the finger, and refer her to her GP the same day (see 18.21)",
+      "A thick, yellow, green or crumbling nail: no coating, and refer her (see 18.19 and 18.20)",
+      "A cut, open wound or bleeding crack on the finger: do not work on the finger until it has closed",
+      "A nail that is coming away from its bed on several fingers, or hurts under light pressure: do not work on the plate, and refer her to her GP to find out why (see 18.18)"
+    ],
+    "why": "<b>Why:</b> an ordinary thin nail is a cosmetic problem. A nail that is coming away, changing colour or hurting can be a sign of infection, allergy or disease, and that is no longer rehab.",
+    "adapt": [
+      "A diagnosed allergy to acrylates: the same rehab, plus the guidance in 19.20. No gel, acrylic or superglue at all",
+      "Wet work: cotton gloves under rubber gloves, and oil before and after (see 18.15)",
+      "Pregnancy and breastfeeding: after a conversation. Rehab uses no gel and no acetone, so there is almost no vapour. A gentle polish remover, in a ventilated room"
+    ]
+  },
+  "adjust": {
+    "intro": "Rehab uses no hazardous products, but a thin plate is harmed by every touch. Before anything else, decide which group the client belongs to by the [[Fitzpatrick scale]], the form and what you see. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "A see-through or very pink plate, tender under pressure, peeling in several layers, darker skin (Fitzpatrick IV–VI), eczema on the hands.",
+      "m": "A thin, soft plate with no pain, fair to medium skin (Fitzpatrick II–III).",
+      "r": "A slightly soft plate that peels at the tip only."
+    },
+    "rows": [
+      [
+        "Length",
+        "Very short, to the fingertip",
+        "Short",
+        "Short to medium"
+      ],
+      [
+        "Filing",
+        "No buffer, only shaping the tip",
+        "A very soft buffer on a raised ridge only",
+        "A soft buffer on ridges"
+      ],
+      [
+        "Protective coat",
+        "None, or a thin coat of regular strengthening polish",
+        "Regular strengthening polish",
+        "Regular strengthening polish or coloured polish"
+      ],
+      [
+        "Gel or acrylic",
+        "No",
+        "Not during rehab",
+        "Not during rehab"
+      ],
+      [
+        "How often she visits",
+        "Every week",
+        "Every 1–2 weeks",
+        "Every 2 weeks"
+      ],
+      [
+        "How long",
+        "Until the new border reaches the tip",
+        "Until most of the plate is new",
+        "Until most of the plate is new"
+      ]
+    ],
+    "why": "<b>Why:</b> every pass of a buffer over a thin plate takes away more of the little that is left. A short tip does not catch or tear. Gel in the middle of rehab starts the whole cycle again: coating, removal, and a thin plate once more. On darker skin a scratch in the fold leaves a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "At the first visit",
+        "Photograph every nail from above and from the side in the same light, with consent, and mark on the plate the border of the new nail."
+      ],
+      [
+        "At home",
+        "Cuticle oil, hand cream, gloves for wet work, a regular strengthening polish that is not acrylate-based."
+      ]
+    ],
+    "why": "<b>Why:</b> the border between new and old is the only way to see progress. Without a photo, the client feels nothing is happening and asks for gel."
+  },
+  "equipment": [
+    "A gentle single-use file",
+    "A very soft single-use buffer",
+    "Cuticle oil and hand cream",
+    "Regular strengthening polish, formaldehyde-free if possible",
+    "A camera or phone for records",
+    "[[nitrile gloves]]"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask her to rest her hands on the towel, backs of the hands up, and check every finger in strong light: the colour of the plate, thickness, the [[nail fold]], wounds, and dry or cracked skin on the fingertips. Ask how many years she has used gel or acrylic and how she had it removed. Write the answers in her record.",
+      "why": "<b>Why:</b> the nail form asks about any previous reaction to gel. Itching or cracks on the fingertips and on the eyelids are sometimes the first sign of allergy, and the client does not always connect them with her nails.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "A red, swollen fold, or a thick, crumbling nail: do not go on, and refer her. A previous reaction to gel or acrylic: go on with rehab without any acrylate product, following 19.20."
+    },
+    {
+      "title": "Photographing and mapping",
+      "text": "Photograph every nail from above and from the side. Look in strong light and note for every finger: where the plate is thin (pink or see-through), where it peels, and where the nail that has grown since the last coating begins.",
+      "why": "<b>Why:</b> the new nail usually looks smoother and more opaque near the base. When it reaches the tip, rehab is finished.",
+      "check": "There is a photo and a map for every finger.",
+      "stop": "A white area that is spreading, a green or yellow colour, or pain: refer her following 18.18–18.20."
+    },
+    {
+      "title": "Shortening",
+      "text": "Shorten every nail with a gentle file, in one direction from the side to the centre, to the fingertip or close to it. A slightly rounded shape.",
+      "why": "<b>Why:</b> the tip is the oldest, thinnest part. When it is long, it catches and tears into the new nail.",
+      "check": "The tip is smooth and does not split."
+    },
+    {
+      "title": "Minimal smoothing",
+      "text": "Only if there is a peeling layer that catches: a very soft buffer, one pass in one direction, only on the raised layer. Do not file the rest of the plate.",
+      "why": "<b>Why:</b> the aim is that it does not catch, not that it is smooth. Every extra bit of filing is another layer missing.",
+      "check": "No layer catches on fabric.",
+      "stop": "Heat or tenderness: stop straight away."
+    },
+    {
+      "title": "Oil and massage",
+      "text": "A drop of oil on every fold and on the plate. Massage with your thumb in small circles over the base and along the sides, and show the client how to do it at home.",
+      "why": "<b>Why:</b> a worn plate loses oil and moisture and becomes brittle. Oil gives it back its flexibility, and massaging the fold keeps it soft and unbroken.",
+      "check": "The client has done the movement herself."
+    },
+    {
+      "title": "Protective coat",
+      "text": "If the client wants, a thin coat of regular strengthening polish, with no gel and no lamp. Remove it with a gentle acetone-free remover each time it is changed.",
+      "why": "<b>Why:</b> regular polish protects against water and wear without any need for removal by soaking or filing. A gentle remover dries the nail less than acetone.",
+      "check": "A thin, even coat."
+    },
+    {
+      "title": "Follow-up visits",
+      "text": "At every visit: a photo in the same light, shortening, oil, and checking how far the border of the new nail has moved. When most of the plate is new and unbroken, decide together what comes next: the natural nail, gel polish removed by soaking only, or thin builder gel.",
+      "why": "<b>Why:</b> the client sees the progress in the photos and is less tempted to go back to gel early.",
+      "check": "There is a series of photos and a written decision."
+    }
+  ],
+  "after": {
+    "items": [
+      "Cuticle oil twice a day, and massage of the fold",
+      "Hand cream after every wash",
+      "Gloves for washing up and cleaning",
+      "No biting, peeling or cutting off layers. A layer that catches: a gentle file in one direction",
+      "No gel, acrylic or press-on nails until the end of rehab"
+    ],
+    "why": "<b>Why:</b> rehab happens at home between visits. Without oil and gloves, the new nail wears down before it even reaches the tip."
+  },
+  "doctor": "Refer her to her GP if you see: a red, hot, swollen and painful nail fold (the same day, or NHS 111 if she cannot be seen that day). A thick, yellow, green or crumbling nail. Itching, cracks or blisters on the fingertips or the eyelids after gel or acrylic (her GP can refer her to a dermatologist for [[allergy patch tests]]). A new dark band in the nail.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 1–2 weeks, until the border of the new nail reaches the tip. A fingernail is fully replaced only after several months."
+      ],
+      [
+        "Records you must keep",
+        "Photos in the same light at every visit, a map of the thin areas, and what the client does at home."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> the photos are the proof that rehab works, and the point of comparison if the nail weakens again in future."
+  },
+  "tip": "Suggest the client chooses a regular polish colour she especially loves for the rehab period. When clients go back to gel early, it is usually not because of the nail, but because they feel their hands do not look cared for. A lovely colour keeps them on the plan.",
+  "glossary": [
+    [
+      "nail plate",
+      "The hard, see-through part of the nail. It is made of thin layers, and every layer that is buffed away or torn off is missing until the nail grows out."
+    ],
+    [
+      "nail fold",
+      "The skin that surrounds the base of the nail and its sides. Together with the cuticle it seals the root of the nail against water and bacteria."
+    ],
+    [
+      "onycholysis",
+      "The plate comes away from the skin underneath it and looks white and opaque. The part that has lifted does not stick down again, it has to grow out."
+    ],
+    [
+      "acrylates",
+      "Acrylates and methacrylates: the family of substances that gel, builder gel, acrylic and polygel are made from. Once cured they are relatively safe. While they are still liquid they can cause allergy."
+    ],
+    [
+      "nitrile gloves",
+      "Disposable gloves made of synthetic rubber. They stand up to nail products better than latex and do not cause latex allergy."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury next to the nail more easily leaves a dark mark."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after an injury, a burn or irritation of the skin. Common on darker skin and can last for months."
+    ],
+    [
+      "allergy patch tests",
+      "A test done by a dermatologist: patches with different substances are stuck on the back for a few days, to find out exactly which substance causes the allergy."
+    ]
+  ],
+  "sources": [
+    "Review on gel polish safety: damage to the plate, allergy to HEMA, under-curing and lamps (PMC13217139)",
+    "Systematic review of skin disease from nail products and how common HEMA is in products (PMC12539760)",
+    "DermNet: a nail lifting from its bed (onycholysis)",
+    "General professional knowledge of nail technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "mistakes": [
+    [
+      "Filing the whole plate so it looks smooth",
+      "Only a layer that catches, one pass."
+    ],
+    [
+      "Leaving length so it looks pretty",
+      "Short, to the fingertip, until the new nail arrives."
+    ],
+    [
+      "Gel polish \"just for an event\" in the middle of rehab",
+      "Regular polish for the event, and carry on with the plan."
+    ],
+    [
+      "Not photographing at the first visit",
+      "Photos and mapping before anything else."
+    ],
+    [
+      "Stopping when the client gets tired of it",
+      "Stop when most of the plate is new."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"The layers that were worn away do not come back. What we will do is let a new nail grow, and that takes a few months.\""
+    ],
+    [
+      "During",
+      "\"Can you see this line? Your new nail starts here. At every visit we will see it move forward.\""
+    ],
+    [
+      "After",
+      "\"Oil twice a day and gloves for the washing up. And if you fancy some colour, regular polish, no gel until we finish.\""
+    ]
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "reviewed": null
+}

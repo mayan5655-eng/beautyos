@@ -1,0 +1,286 @@
+{
+  "id": "16-10-brow-lamination-tint",
+  "chapter": 16,
+  "chapterTitle": "Threading and brows",
+  "number": "16.10",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Lamination and tint on the same day",
+  "subtitle": "Lamination followed by tint at the same appointment: hair takes up colour faster after lamination, so the tint time is shortened as the manufacturer says.",
+  "tags": [
+    "Depth: the structure and colour of the hair",
+    "60–75 minutes",
+    "Everyone, after two patch tests",
+    "About every 4–6 weeks"
+  ],
+  "what": {
+    "text": "This combines lamination (16.9) and tint (16.7) in one appointment. After lamination the hair is more open and takes up colour quickly, so the tint gets a shorter time than usual, following the manufacturer's instructions for processed hair.",
+    "why": "<b>Why it works:</b> the lamination product opens the outer layer of the hair. The tint gets in through it faster and comes out darker. If you give it the usual time, the brow comes out too dark and sometimes the hairs are weakened."
+  },
+  "suits": [
+    "A client having lamination who has fair brows",
+    "A client who has already had lamination and tint separately with no reaction",
+    "All skin types, after two negative patch tests"
+  ],
+  "contra": {
+    "items": [
+      "No [[patch test]] to the lamination products, or a positive one: no",
+      "A rash, wound, spots, sunburn or irritation in the brow area: no",
+      "An eye infection, a stye, a red or swollen eye, or an eye healing from surgery: no",
+      "Fresh [[permanent make-up]] in the brows, or wax or a peel on the area in the last few days: no",
+      "A past reaction to perming or lamination products: no",
+      "A past reaction to hair dye or a [[black henna]] tattoo: no tint. Lamination alone is possible",
+      "Under 16: do not tint. The tint products themselves say so, and the UK cosmetics rules for lash tints set the same age limit",
+      "Hair that is fine, broken or showed signs of [[over-processing]] after the lamination: no tint today",
+      "Pregnancy and breastfeeding: no lamination. Postpone until breastfeeding has finished, and in the meantime offer a tweezer tidy (16.6) or a gentle classic facial (3.1)"
+    ],
+    "why": "<b>Why:</b> lamination products open the bonds inside the hair. They are strong, they irritate damaged skin, and they can cause allergy. Use only products made for brows and lashes: hair perming solutions near the eye have caused serious eye injuries. The tint also contains [[PPD]] or related dyes, so there are two allergy risks in one appointment.",
+    "adapt": [
+      "A very first treatment: better to do lamination alone, and add tint next time",
+      "Fair or fine hair: the shortest time the manufacturer gives for processed hair",
+      "Retinol or acids around the brows: stop a few days before and after"
+    ]
+  },
+  "adjust": {
+    "intro": "Here there are two products and two tests. Decide the group by the hair, the [[Fitzpatrick scale]] and the {{form:brows-lashes}}. When in doubt, leave out the tint today.",
+    "who": {
+      "s": "Fine or fair hair, sensitive skin, first combined treatment.",
+      "m": "Medium hair, has had both before with no reaction.",
+      "r": "Thick, dark hair, a regular client for the combination."
+    },
+    "rows": [
+      [
+        "Patch tests",
+        "For both the tint and the lamination, as each manufacturer says: for the tint usually 48 hours before, for lamination usually 48 to 72",
+        "Both",
+        "Both the first time, after a long break and with a new product"
+      ],
+      [
+        "Tint time",
+        "The shortest for processed hair",
+        "Shortened as the manufacturer says",
+        "Shortened as the manufacturer says"
+      ],
+      [
+        "Shade",
+        "Lighter than you think",
+        "One shade lighter than usual",
+        "To match the hair"
+      ],
+      [
+        "When to leave out the tint",
+        "Any sign of over-processing or irritation",
+        "Broken hairs",
+        "Broken hairs"
+      ],
+      [
+        "Checking during the tint",
+        "Yes, early",
+        "Yes",
+        "Yes"
+      ],
+      [
+        "Gap before next time",
+        "When the hair has been replaced",
+        "When the hair has been replaced",
+        "When the hair has been replaced"
+      ]
+    ],
+    "why": "<b>Why:</b> after lamination tint takes quickly. On fine or fair hair the difference is especially big, and the brow can turn very dark in a short time. And every extra product on a hair that is already weakened raises the risk that it breaks."
+  },
+  "prep": {
+    "cards": [
+      [
+        "48 to 72 hours before",
+        "Two patch tests: for the tint (16.15) and for the lamination products (16.16). Each on a different spot, so it is clear which one caused a reaction if there is one."
+      ],
+      [
+        "At the appointment",
+        "As for lamination: no retinol, acids, exfoliation or brow wax in the days before."
+      ]
+    ],
+    "why": "<b>Why two spots:</b> if there is redness, you know exactly which product caused it. You may still be able to do one of them."
+  },
+  "equipment": [
+    "The lamination equipment following 16.9",
+    "The tint equipment following 16.7. Tint and developer for professional use, labelled for brows. Check the label: PPD no more than 2% after mixing (toluene-2,5-diamine 2%, or 3.6% as sulfate), hydrogen peroxide no more than 2%, professional use only, not under 16, with a 48-hour allergy alert test",
+    "Timer",
+    "A separate disposable dish and brush for each product",
+    "[[sterile eyewash solution]] on the trolley"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "brows-lashes"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and two tests",
+      "text": "The client fills in the {{form:general}}, the {{form:brows-lashes}} and the {{form:treatment-consent}}. Check both patch test sites, and ask about [[black henna]], hair dye, retinol and pregnancy.",
+      "why": "<b>Why two checks:</b> one negative and one positive does happen. Then you do only the one that passed.",
+      "check": "Both tests are negative.",
+      "stop": "One is positive: do only the other one, or nothing at all."
+    },
+    {
+      "title": "Lamination",
+      "text": "Carry out all the lamination steps following 16.9: hair assessment, protection, step 1, flexibility check, step 2.",
+      "why": "<b>Why lamination first:</b> that way the tint goes into a hair that is already in its new direction. It is also the order the manufacturers describe.",
+      "check": "The hairs are set and there are no signs of over-processing.",
+      "stop": "Frizzy or broken hairs: leave out the tint today."
+    },
+    {
+      "title": "Assessment before the tint",
+      "text": "Look at the hairs after the lamination. Choose a lighter shade than usual and a shortened time as the manufacturer says.",
+      "why": "<b>Why a lighter shade:</b> the hair will take up more. A shade that looks right in the bottle will come out darker.",
+      "check": "The shade and time are chosen and written down."
+    },
+    {
+      "title": "Tint with a shortened time",
+      "text": "Mix a small amount, apply to the hairs only, and set the timer for the shortened time. Remove a small section early to check.",
+      "why": "<b>Why check early:</b> on processed hair the shade arrives fast. Checking early prevents a brow that is too dark.",
+      "check": "The shade is right.",
+      "stop": "Burning, itching or tears: remove at once with water."
+    },
+    {
+      "title": "Removal and finishing",
+      "text": "Remove the tint with damp pads from the brow outwards. Apply a nourishing product if the range has one. Brush, and show the client the result in the mirror.",
+      "why": "<b>Why outwards:</b> that way the tint is not dragged towards the eye.",
+      "check": "No tint residue, and the brows are set."
+    },
+    {
+      "title": "Records",
+      "text": "Write down the lamination times, the tint shade and time, and the result.",
+      "why": "<b>Why:</b> next time you start from the same times and adjust by the result.",
+      "check": "The record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "24 hours with no water, steam, sauna, swimming pool or make-up on the brows",
+      "A few days with no retinol, acids, exfoliation or self-tan around the brows",
+      "Brush every morning in the new direction",
+      "Itching, redness or swelling: rinse with water and call the salon"
+    ],
+    "why": "<b>Why no water here too:</b> both the bonds in the hair and the colour settle in the first few hours."
+  },
+  "doctor": "Refer her to a doctor if there is: redness, swelling, itching or blisters on the brows or eyelids in the hours or days afterwards (to her GP the same day, or NHS 111). Product or tint that has got into the eye: rinse at once with plenty of water or eyewash and go to A&E. Shortness of breath or swelling of the lips and throat: call 999 immediately.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "About every 4–6 weeks, when the hair has been replaced."
+      ],
+      [
+        "Records you must keep",
+        "Both patch test results, the lamination times, the tint shade and time, the reaction."
+      ]
+    ],
+    "why": "<b>Why record both times:</b> if the brow came out too dark, you know to shorten the tint next time, not the lamination."
+  },
+  "tip": "UK note: brow lamination lotions are perming products (commonly thioglycolate-based). Use only a product labelled for brows or lashes and for professional use, and follow its UK label for timing and the patch test. If the fixer contains hydrogen peroxide, eyelash products may contain no more than 2%.\n\nIf you are unsure at the first treatment, do lamination only and book her for tint in a week. You will see how the hair reacted, and she gets a safer result.",
+  "glossary": [
+    [
+      "brow lamination",
+      "A chemical perm for the brow: a first product softens the bonds inside the hair, the hairs are set in a new direction, and a second product fixes them."
+    ],
+    [
+      "over-processing",
+      "Leaving the product on too long. The hair becomes frizzy, dry or broken, and sometimes this only shows days or weeks later."
+    ],
+    [
+      "patch test",
+      "Applying a little of the mixed product to a small spot behind the ear or in the crook of the elbow and waiting as the manufacturer directs, usually 48 hours, before the first treatment and after a long break."
+    ],
+    [
+      "PPD (para-phenylenediamine)",
+      "An ingredient in dark oxidative tints that causes allergy. Anyone who develops an allergy to it stays allergic for life. Many people allergic to it also react to related dyes such as PTD (toluene-2,5-diamine). In lash tint it must not exceed 2% once mixed."
+    ],
+    [
+      "black henna",
+      "A temporary henna tattoo with PPD added to make it darker. It causes strong allergic reactions. Anyone who has reacted to it does not have lash or brow tints."
+    ],
+    [
+      "oxidative tint",
+      "Tint that is mixed with developer just before application. The mixture penetrates the hair and changes its colour for a few weeks."
+    ],
+    [
+      "sterile eyewash solution",
+      "Sterile saline for rinsing the eyes. A sealed, in-date bottle is always on the trolley for every lash or brow treatment."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest and burns quickly, type VI the darkest. The darker the skin, the more easily irritation leaves a mark."
+    ],
+    [
+      "permanent make-up",
+      "Pigment implanted into the skin with needles to draw a brow or a line. After every session the skin must heal completely before any treatment in the area."
+    ]
+  ],
+  "purpose": "To do lamination and tint in one appointment without going too dark and without weakening the hairs.",
+  "sources": [
+    "Lash and brow tint manufacturers' information sheets: warnings, minimum age, patch test window, shorter time after a lift (background research, no wording copied)",
+    "Manufacturers' guides to lash lifting and lamination: the logic of processing times by hair type, shield size, aftercare (no numbers, no wording copied)",
+    "A manufacturer's lamination instructions: tint comes out darker after lamination",
+    "California cosmetology board guidance on lash lifting and lamination: patch test, contact lenses, eyewash, products for eye use only",
+    "DermNet NZ: PPD allergy, patch testing and its limits, black henna"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "60–75 minutes"
+    ],
+    [
+      "Depth",
+      "The structure and colour of the hair"
+    ],
+    [
+      "Skin types",
+      "All, after two patch tests"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No"
+    ],
+    [
+      "Frequency",
+      "About every 4–6 weeks"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "The usual tint time after lamination",
+      "A shortened time as the manufacturer says, and an early check."
+    ],
+    [
+      "A patch test for one product only",
+      "Two tests, on two spots."
+    ],
+    [
+      "Tinting hairs weakened by the lamination",
+      "Leave out the tint today."
+    ],
+    [
+      "The same dish for both products",
+      "A separate dish and brush for each one."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"After lamination the hair takes up colour fast, so I will choose a shade lighter than you would expect and check early.\""
+    ],
+    [
+      "During",
+      "\"I am taking off a small section to see the shade. We are nearly done.\""
+    ],
+    [
+      "After",
+      "\"No water or make-up on your brows until tomorrow, and in the morning brush them upwards.\""
+    ]
+  ]
+}

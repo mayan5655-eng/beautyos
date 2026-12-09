@@ -1,0 +1,306 @@
+{
+  "id": "15-26-waxing-pregnancy",
+  "chapter": 15,
+  "chapterTitle": "Waxing and sugaring",
+  "number": "15.26",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Waxing in pregnancy",
+  "subtitle": "Waxing a pregnant client, only after a conversation: a test spot, a comfortable and safe position, and a check of the leg veins before every treatment.",
+  "tags": [
+    "Depth: skin surface",
+    "Depends on the area",
+    "All skin types",
+    "When the hair grows back"
+  ],
+  "what": {
+    "text": "In pregnancy the skin is more sensitive and blood flow increases, so the same wax hurts more and causes more redness. New [[varicose veins]] sometimes appear on the legs. The treatment itself is as for the usual area, but in the stricter column, with a test spot and a position that suits the stage of pregnancy.",
+    "why": "<b>Why a conversation first:</b> in pregnancy, waxing is done only after a conversation. The conversation checks what has changed in the skin, the veins and the position, and decides what is suitable today."
+  },
+  "suits": [
+    "A pregnant client who was waxed before the pregnancy with no reaction",
+    "Legs, underarms, bikini line and face",
+    "A breastfeeding client, with the same adjustments",
+    "Darker skin, in the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "Broken, irritated or sunburnt skin, or a rash on the area: do not treat the area",
+      "Warts, [[molluscum]], a cold sore, spots with pus or a raised mole: skip the spot, and if they are spread out, do not treat",
+      "[[isotretinoin (e.g. Roaccutane)]] now or in the last six months, or prescription [[retinoids]] on the area: no wax (see 15.25 and 15.24)",
+      "Waxing on the same area in the last 24 hours, or an acid peel or microdermabrasion in the last few days: postpone until the skin is completely calm (see 15.24)",
+      "Chemotherapy, radiotherapy or treatment that suppresses the immune system: no waxing",
+      "[[varicose veins]], prominent veins or an inflamed vein in the leg: do not apply wax over them. See 15.28",
+      "A swollen, hot, painful calf, or sudden swelling in the legs: do not treat, and refer her straight away to her midwife or maternity unit"
+    ],
+    "why": "<b>Why:</b> wax grips the skin too, not only the hair. On thin, broken or irritated skin it takes off a whole layer of skin, and over warts or an infection it spreads them across the whole area.",
+    "adapt": [
+      "Brazilian and Hollywood: only if she had them before the pregnancy with no reaction, and in a position that is comfortable for her",
+      "Pregnancy, the pill or hormone treatment: the skin is more sensitive. Start with a small test spot and work in the stricter column",
+      "Diabetes, blood thinners, antibiotics or steroids recently: skin that is injured or bleeds easily. Small pieces and the stricter column (see 15.27)"
+    ]
+  },
+  "adjust": {
+    "intro": "First decide which group the client belongs to, by the [[Fitzpatrick scale]], the consultation form and what you see on the area. When in doubt, work in the stricter column. The first treatment always starts with care, in every column. In pregnancy and breastfeeding, always work in the stricter column, even with a long-standing client.",
+    "who": {
+      "s": "Darker skin ([[Fitzpatrick scale]] IV–VI), thin or sensitive skin, a tendency to marks or ingrown hairs, [[rosacea]] or [[capillaries]], pregnancy, and a client having her first wax.",
+      "m": "Fair to medium skin (Fitzpatrick II–III), with no particular sensitivity, who has been waxed before with no unusual reaction.",
+      "r": "Thick skin, a regular waxing client whose records you have, with no reaction at all in the past."
+    },
+    "rows": [
+      [
+        "Test beforehand",
+        "A small spot at the first treatment, and carry on only if the skin is calm",
+        "Not in pregnancy",
+        "Not in pregnancy"
+      ],
+      [
+        "Wax temperature",
+        "At the low end of the manufacturer's range. Test on the wrist before every area",
+        "Not in pregnancy",
+        "Not in pregnancy"
+      ],
+      [
+        "Type of wax",
+        "Hard, or sugar",
+        "Not in pregnancy",
+        "Not in pregnancy"
+      ],
+      [
+        "Piece size",
+        "Small",
+        "Not in pregnancy",
+        "Not in pregnancy"
+      ],
+      [
+        "Going over the same spot again",
+        "No. Take out what is left with tweezers",
+        "Not in pregnancy",
+        "Not in pregnancy"
+      ],
+      [
+        "Position",
+        "On her side, with a pillow between the knees",
+        "Not in pregnancy",
+        "Not in pregnancy"
+      ],
+      [
+        "Restrictions afterwards",
+        "Two days with no sun, heat, exercise or friction",
+        "Not in pregnancy",
+        "Not in pregnancy"
+      ]
+    ],
+    "why": "<b>Why only the stricter column:</b> in pregnancy the skin reacts more strongly and blood flow is greater, even in a long-standing client. What worked before the pregnancy does not guarantee the same reaction now."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "When booking, ask how many weeks pregnant she is, and ask her to come in comfortable clothes. Plan extra time for positioning and breaks."
+      ],
+      [
+        "Before you start",
+        "Fill in the {{form:pregnancy}} together. Check her legs and get pillows ready."
+      ]
+    ],
+    "why": "<b>Why extra time:</b> a pregnant client sometimes needs to turn over, sit up or go to the toilet. A rushed treatment is not a safe treatment."
+  },
+  "equipment": [
+    "Hard wax, and soft wax for the legs if suitable",
+    "Disposable spatulas sized for the area, a new spatula for every dip",
+    "Skin antiseptic, pre-wax oil and a wax residue remover",
+    "Disposable gloves and disposable couch roll",
+    "Disinfected tweezers and small scissors",
+    "A cold compress and a fragrance-free soothing product",
+    "Pillows to support her side and to go between the knees"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "hair-removal",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}}, the {{form:hair-removal}} and the {{form:pregnancy}}, and signs the {{form:treatment-consent}}. Ask how she feels today, and whether she has any pain or swelling in her legs.",
+      "why": "<b>Why ask about today:</b> in pregnancy things change from week to week. What was fine at the last appointment is not necessarily fine today.",
+      "check": "The forms are complete, and there is no sign from the \"when not to treat\" list.",
+      "stop": "Pain, heat and swelling in one leg, dizziness or abdominal pain: do not treat, and refer her straight away to her midwife or maternity unit, or call 999 if it is severe."
+    },
+    {
+      "title": "Checking the veins",
+      "text": "Check both legs in good light, including behind the knee. Mark new varicose veins and capillaries and skip them (15.28).",
+      "why": "<b>Why at every appointment:</b> in pregnancy, varicose veins can appear within weeks. A map from the last appointment is no longer enough.",
+      "check": "There is an up-to-date map of the places you skip."
+    },
+    {
+      "title": "Position",
+      "text": "In later pregnancy, do not leave her lying flat on her back for long. Work with her half sitting or on her side, with a pillow between the knees.",
+      "why": "<b>Why on her side:</b> in later pregnancy, lying on the back for a long time lets the heavy womb press on a large vein in the abdomen, which can cause dizziness and nausea. On her side or half sitting, the pressure eases. That is also why pregnancy massage is usually done lying on the side.",
+      "check": "The client is comfortable and can stay in the position."
+    },
+    {
+      "title": "Cleansing and antisepsis",
+      "text": "Wash your hands and put on disposable gloves. Clean the area with [[skin antiseptic]] and wait for it to dry completely.",
+      "why": "<b>Why wait for it to dry:</b> the hygiene specification this book follows (1.16) calls for skin antisepsis before hair removal. On damp or oily skin the wax slides and does not grip the hair.",
+      "check": "The skin is clean and dry, with no cream, deodorant or sweat on it.",
+      "stop": "You see an open wound, a rash, warts or spots with pus: skip the spot, and if it is spread over the whole area, do not treat today."
+    },
+    {
+      "title": "Testing the wax temperature",
+      "text": "Dip a new spatula. Test first on the inside of your own wrist, then on a small spot on the client. The temperature as the manufacturer says. In pregnancy, also do a small test spot on the area and wait a moment to see how the skin reacts before you carry on.",
+      "why": "<b>Why twice:</b> most waxing burns happen when the wax is too hot. Your wrist picks this up before the client is hurt, and the spot on her shows how her skin reacts.",
+      "check": "The wax is warm and pleasant, spreads easily and does not drip from the spatula.",
+      "stop": "The wax is too hot on your wrist or the client flinches: wait for it to cool and test again."
+    },
+    {
+      "title": "Removal in the stricter column",
+      "text": "Following the area (for example 15.7, 15.8 or 15.12), but in smaller pieces, with longer pressure after each pull and breaks when she needs them.",
+      "why": "<b>Why longer pressure:</b> skin in pregnancy reddens more quickly. Holding the pressure longer eases the pain and the redness.",
+      "check": "The area is clear, and the client coped well with the treatment.",
+      "stop": "Dizziness, nausea or pain: stop, help her sit up, and refer her to her midwife or maternity unit if it does not pass."
+    },
+    {
+      "title": "Soothing",
+      "text": "Remove residue with wax remover, put a cool compress on if the area is hot, and apply a simple soothing product, with no fragrance and no essential oils.",
+      "why": "<b>Why fragrance-free:</b> the follicles are open after removal. Fragrance and alcohol get into them and sting, and sticky wax residue attracts dirt.",
+      "check": "The skin is free of residue and the redness is starting to settle.",
+      "stop": "A spot that is shiny, moist or especially sore: this is [[skin lifting]]. Do not touch it again, cool it and cover it, and write it down."
+    }
+  ],
+  "after": {
+    "items": [
+      "Avoid standing for long periods and heat after a leg wax",
+      "24 hours with no sun, sauna, swimming pool, hot bath or exercise that makes you sweat",
+      "Do not scratch or touch the area. If you must, only with clean hands",
+      "24 hours with no fragrance, alcohol-based deodorant or exfoliation on the area",
+      "Redness and small bumps in the first few hours are a normal reaction and settle on their own"
+    ],
+    "why": "<b>Why:</b> the follicles are open after removal. Heat, sweat and friction let bacteria into them, and that is usually what causes [[folliculitis]], not the wax itself."
+  },
+  "doctor": "Refer her to her GP or midwife, or NHS 111 if it is urgent, if any of these appear: spreading redness, pus, heat or large painful spots (possible infection). A blister after a burn that is bigger than a small spot. An itchy rash that spreads after the treatment (possible allergy to the wax). A lump or mole on the area that has changed. A painful, hot, swollen calf in one leg: refer her straight away to her midwife or maternity unit, and with shortness of breath or chest pain call 999. Abdominal pain, bleeding or dizziness that does not pass: her midwife or maternity unit straight away, or 999 if it is severe.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "When the hair grows back, with a short conversation and a leg check at every appointment."
+      ],
+      [
+        "Records you must keep",
+        "At every treatment: the area, the type of wax, the temperature as the manufacturer says, how the skin reacted and what you recommended for home. The week of pregnancy, the vein map, the position and the result of the test spot."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> at the next treatment you will know what the skin tolerated and what irritated it. If there is a complaint, the records are what protect you."
+  },
+  "tip": "In the last trimester the client can no longer see her own bikini line. Give her a mirror and ask what she wants, and do not assume it is the same line as before the pregnancy.",
+  "glossary": [
+    [
+      "varicose veins",
+      "Widened, raised, twisting veins, usually on the legs, blue or purple in colour. Do not apply wax over them or pull over them."
+    ],
+    [
+      "molluscum",
+      "Small skin-coloured bumps with a tiny dip in the middle, caused by a virus. They spread by touch, and wax or thread spreads them across the whole area."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "An oral medicine for severe acne. It dries and thins the skin all over the body, even where no change can be seen."
+    ],
+    [
+      "retinoids",
+      "Vitamin A ingredients that speed up skin renewal: retinol in cosmetics, and stronger prescription products. Skin using them is thinner, and wax can lift it."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ],
+    [
+      "capillaries",
+      "Very fine blood vessels that show through the skin as red or purple lines, on the face or legs."
+    ],
+    [
+      "skin antiseptic",
+      "A product that removes bacteria from the surface of the skin before the treatment. Apply it and wait for it to dry completely before you start."
+    ],
+    [
+      "skin lifting",
+      "When the wax takes off a layer of the skin itself, not only hair. The skin is left pink, shiny and sensitive, and sometimes moist. On darker skin it can leave a mark."
+    ],
+    [
+      "folliculitis",
+      "Inflammation at the opening of the hair follicle. It looks like small spots, red or white-headed, around the hairs. It usually appears a day or two after hair removal."
+    ]
+  ],
+  "purpose": "To allow hair removal in pregnancy gently and safely, with adjustments for the sensitive skin, the position and the veins.",
+  "sources": [
+    "California Board of Barbering and Cosmetology waxing safety guidance: contraindications, no double dipping, gloves",
+    "A case report on massage in pregnancy: lying on the side and care with the legs (PMC13537309)",
+    "Professional manufacturers' waxing guides (background research only, no wording copied): hard versus soft wax, testing the temperature on the wrist, supporting the skin",
+    "Ministry of Health uniform specification for item 1.4a (Israel, 2026): skin antisepsis before hair removal, single-use wax, sugar and strips, disinfecting waxing equipment, gloves"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "Depends on the area, plus time for positioning"
+    ],
+    [
+      "Depth",
+      "Skin surface"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "When the hair grows back"
+    ],
+    [
+      "Level",
+      "Experienced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Working from the vein map made before the pregnancy",
+      "Check the legs again at every appointment."
+    ],
+    [
+      "Leaving her on her back for a long time",
+      "Half sitting or on her side, with pillows."
+    ],
+    [
+      "Working in the less strict column because she is a long-standing client",
+      "In pregnancy, only the stricter column."
+    ],
+    [
+      "Skipping the test spot",
+      "A small spot before each area, and wait to see how the skin reacts."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"How are you feeling today? Any pain or swelling in your legs? I will have a look at them before we start.\""
+    ],
+    [
+      "During",
+      "\"Lie on your side, it is more comfortable for you. If you need a break or the toilet, just say.\""
+    ],
+    [
+      "After",
+      "\"No standing for long and no very hot shower today. If one leg swells up and hurts, contact your midwife straight away.\""
+    ]
+  ]
+}

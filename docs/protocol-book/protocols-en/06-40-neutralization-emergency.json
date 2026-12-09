@@ -1,0 +1,301 @@
+{
+  "id": "06-40-neutralization-emergency",
+  "chapter": 6,
+  "chapterTitle": "Chemical peels",
+  "number": "6.40",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Neutralising and emergency response in a peel",
+  "subtitle": "What to do when a peel reacts too strongly: stop, neutralise or rinse, cool, record, and know when to get help. Practise it before it happens.",
+  "tags": [
+    "Emergency",
+    "Any peel",
+    "All skin tones",
+    "Practice: every six months"
+  ],
+  "what": {
+    "text": "An over-reaction in a peel is when the skin reacts more than expected: strong burning, uneven redness, white or grey spots ([[epidermolysis]]), or an allergic reaction. In most cases, stopping quickly, [[neutralising]] or rinsing, and cooling end the incident with no damage.",
+    "why": "<b>Why a separate protocol:</b> in a moment of stress there is no time to think. When you know the steps by heart and the kit is ready beside the couch, you act within seconds. The difference between a minor incident and an injury is usually the time that passed before you stopped."
+  },
+  "suits": [
+    "Every therapist who does chemical peels, at every treatment",
+    "Setting up an emergency kit beside the treatment couch",
+    "Regular practice for the team"
+  ],
+  "contra": {
+    "items": [
+      "There is no situation in which you do not stop. If in doubt, stop",
+      "Do not apply any active product (acid, retinol, vitamin C) to skin that has reacted",
+      "Do not pop blisters and do not peel the skin off",
+      "Do not leave the client alone, not even for a moment",
+      "Pregnancy and breastfeeding: no peel. Offer a gentle classic facial until breastfeeding has finished"
+    ],
+    "why": "<b>Why:</b> each of these turns a reaction you can stop into an injury that needs treatment."
+  },
+  "adjust": {
+    "intro": "In an emergency there is no \"less strict\" about stopping. The columns here decide how quickly you stop and what you do afterwards, by the [[Fitzpatrick scale]] and the skin type. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Fitzpatrick IV–VI, thin or sensitive skin, or a first treatment.",
+      "m": "Fitzpatrick I–III, normal skin.",
+      "r": "Thick, oily skin with a long history of peels with no reaction."
+    },
+    "rows": [
+      [
+        "Endpoint",
+        "Stinging above 5, or any uneven change in colour",
+        "Stinging above 7, or a white spot",
+        "Stinging above 7, or a white spot"
+      ],
+      [
+        "Cooling",
+        "15–20 minutes",
+        "10–15 minutes",
+        "10 minutes"
+      ],
+      [
+        "Follow-up call",
+        "After 4 hours and the next day",
+        "The next day",
+        "The next day"
+      ],
+      [
+        "Check visit",
+        "After 3–5 days, always",
+        "After 3–5 days if there is a sign",
+        "As needed"
+      ],
+      [
+        "Next peel",
+        "Only after full healing and at least 4 weeks, with a gentler acid",
+        "After healing and 3 weeks, one step back",
+        "After healing, one step back"
+      ]
+    ],
+    "why": "<b>Why close follow-up on darker skin:</b> on darker skin, a mark that starts after a reaction sometimes appears only after a few days. Catching it early and strict sun protection shorten it."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Emergency kit beside the couch",
+        "Open neutralising solution, a bowl of cool water and gauze, cold compresses, sterile eyewash, dry cotton buds, a barrier cream with no active ingredients, and an incident form."
+      ],
+      [
+        "Before every peel",
+        "Check the kit is complete and that the neutralising solution matches today's product."
+      ]
+    ],
+    "why": "<b>Why beside the couch:</b> a solution kept in a cupboard in the other room arrives a minute later. With glycolic acid, a minute is a long time."
+  },
+  "equipment": [
+    "The manufacturer's neutralising solution for each acid in use. A home-made solution (bicarbonate of soda) only if the manufacturer instructs it, and exactly according to their instructions.",
+    "A bowl of cool water, gauze, cold compresses",
+    "Sterile eyewash (saline), dry cotton buds",
+    "A simple barrier cream with no active ingredients, SPF 50",
+    "Incident form, a phone within reach"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "photo-consent"
+  ],
+  "steps": [
+    {
+      "title": "Before the peel: consultation form, photos and emergency kit",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Before every peel, check the emergency kit is complete, and that the client knows to tell you at once if anything burns. Take a \"before\" photo in the same lighting at every treatment (with the {{form:photo-consent}}).",
+      "check": "The form is complete and signed, nothing on the \"when not to treat\" list applies, and the \"before\" photo has been taken. The emergency kit is complete beside the couch.",
+      "stop": "The emergency kit is incomplete: do not start a peel."
+    },
+    {
+      "title": "Stop",
+      "text": "The moment there is a sign (stinging above the threshold, a white or grey spot, uneven redness, swelling): stop applying at once and calmly tell the client you are removing the product. At any point in the incident, if there is spreading swelling, difficulty breathing, a rash on the body or dizziness: call 999 at once, and only then carry on with the other steps.",
+      "illustration": "endpoint-scale.html",
+      "why": "<b>Why calmly:</b> a client who panics moves, touches her face and gets acid in her eyes.",
+      "check": "Application has stopped, and the client calmly knows what is happening."
+    },
+    {
+      "title": "Check first: is urgent medical help needed?",
+      "text": "Spreading swelling of the face or lips, a rash on the body, difficulty breathing, dizziness: call 999 at once. Ringing in the ears, nausea or fast breathing after salicylic acid ([[salicylism]]): rinse and get medical help.",
+      "check": "Breathing, swelling, a rash on the body and dizziness.",
+      "stop": "Difficulty breathing, spreading swelling, a rash on the body or dizziness: call 999 at once."
+    },
+    {
+      "title": "Neutralise or rinse, according to the acid",
+      "text": "Fruit acids (glycolic, lactic, mandelic): neutralising solution over the whole face, then cool water. BHA: rinse with cool water and a gentle cleanser, without neutralising. Enzymes and PHA: rinse with cool water. Carry on until there is no stinging.",
+      "why": "<b>Why the whole face:</b> an area that has not reacted yet has had the same acid.",
+      "check": "The whole face has been neutralised or rinsed according to the acid, until there is no stinging."
+    },
+    {
+      "title": "Acid in the eye",
+      "text": "Rinse at once, continuously and without stopping, with sterile eyewash or lukewarm running water, from the inner corner outwards, following the first aid guidance you were trained in. Blot tears with a dry bud, not a wet one. After acid in the eye, always refer to a doctor for a check, and at once if there is pain, blurred vision or redness that does not pass.",
+      "why": "<b>Why a dry bud:</b> a wet bud puts acid back into the eye.",
+      "check": "The eye has been rinsed from the inner corner outwards, and tears have been blotted with a dry bud.",
+      "stop": "Pain, blurred vision or redness that does not pass: to a doctor at once. Even with no signs, refer for a check after acid in the eye."
+    },
+    {
+      "title": "Cooling",
+      "text": "Cold compresses, not frozen, for the time in the table. Change them when they warm up.",
+      "check": "The compresses are cold, not frozen, and are changed when they warm up."
+    },
+    {
+      "title": "Protection",
+      "text": "A thin layer of barrier cream with no active ingredients, and SPF 50. No masks, serums or make-up.",
+      "check": "A thin layer of barrier cream with no active ingredients, and SPF 50."
+    },
+    {
+      "title": "Records and follow-up",
+      "text": "Fill in an incident form: time, product, percentage, time until you stopped, what you saw, what you did, and photos. Call the client as in the table.",
+      "why": "<b>Why at once:</b> an hour later you no longer remember the minutes exactly. The record protects the client and you.",
+      "check": "The incident form is complete with photos, and the follow-up call is booked."
+    }
+  ],
+  "after": {
+    "items": [
+      "72 hours: gentle cleanser and barrier cream only, no make-up if possible",
+      "No heat, strenuous exercise or sun. SPF 50 and a hat",
+      "No acids, retinol or peels until fully healed",
+      "Do not touch, do not peel the skin off and do not pop blisters. Send you a photo tomorrow"
+    ],
+    "why": "<b>What to expect:</b> after stopping quickly, most reactions settle within hours to a day. An area that turned white may peel or darken in the following days, which is why follow-up matters."
+  },
+  "doctor": "At once: difficulty breathing, spreading swelling, a rash on the body, acid in the eye (always for a check, and at once if there is pain or blurred vision), signs of salicylism. In the following days: blisters, crusting, weeping, a white or grey area that does not return to its normal colour, or redness that has not settled within 24–48 hours. Record it and refer to a dermatologist.",
+  "series": {
+    "cards": [
+      [
+        "After an incident",
+        "The next peel only after full healing, one step back or with a gentler acid"
+      ],
+      [
+        "Practice",
+        "Every six months, go through the steps and check the emergency kit"
+      ]
+    ],
+    "why": "<b>Records you must keep:</b> a complete incident form with photos, the follow-up calls, and what changed in the client's plan."
+  },
+  "tip": "UK prerequisites: England plans to bring superficial chemical peels into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Before you offer peels, see Working in England (1.23) at the front of the book. Always keep the bottle of neutralising solution in the same place, open, on the side of your dominant hand. In a moment of stress your hand goes to the usual place without thinking.",
+  "glossary": [
+    [
+      "epidermolysis",
+      "White or grey spots that appear when the acid has started to damage the layer of living cells. A sign to stop, neutralise and rinse at once."
+    ],
+    [
+      "neutralising",
+      "Stopping the acid working with an alkaline solution or with water, according to the manufacturer's instructions."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "salicylism",
+      "A reaction of the body to salicylic acid absorbed from too large an area: ringing in the ears, nausea, dizziness, fast breathing. Stop, rinse and get medical help."
+    ],
+    [
+      "SPF 50",
+      "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
+    ],
+    [
+      "endpoint",
+      "The sign on the skin, or the time, that tells you the result has been reached and you stop. In a cosmetic peel it is gentle, even pink or the end of the manufacturer's time, whichever comes first."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Khunger, Prevention of complications in chemical peeling (PMC3047741)",
+      "url": "https://europepmc.org/article/PMC/PMC3047741"
+    },
+    {
+      "title": "Sharad 2013, Glycolic acid peel therapy (PMC3875240)",
+      "url": "https://europepmc.org/article/PMC/PMC3875240"
+    },
+    {
+      "title": "IADVL, Standard guidelines of care for chemical peels",
+      "url": "https://ijdvl.com/standard-guidelines-of-care-for-chemical-peels/"
+    },
+    {
+      "title": "Arif 2015, Salicylic acid as a peeling agent (PMC4554394)",
+      "url": "https://europepmc.org/article/PMC/PMC4554394"
+    },
+    {
+      "title": "mesoestetic, mesopeel professional catalogue (layers, sessions, maintenance)",
+      "url": "https://cdn.shopify.com/s/files/1/1047/2716/files/KFPPEL0010_catalogo_mesopeel_PROF_EN_AF-compressed.pdf"
+    },
+    {
+      "title": "Dermalogica, Professional exfoliation guide (enzyme times, never leave the client alone)",
+      "url": "https://education.dermalogica.co.uk/Content/docs/uk_TheDermalogicaProfessionalExfoliationGuide-31-05-2017.pdf"
+    },
+    {
+      "title": "Dermalogica, Pro Power Peel training manual (contraindications, patch test, layers on neck and chest)",
+      "url": "https://education.dermalogica.co.uk/Content/docs/uk_pProPowerPeelTrainingManualp-07-01-2019.pdf"
+    },
+    {
+      "title": "Truchuelo et al. 2017, Chemical peeling: a useful tool (Actas Dermo-Sifiliográficas)",
+      "url": "https://www.actasdermo.org/es-chemical-peeling-a-useful-tool-articulo-S1578219017300513"
+    }
+  ],
+  "purpose": "To know exactly what to do when a peel reacts too strongly: stop, neutralise or rinse, cool, record, and get help when needed.",
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "Until the skin has settled"
+    ],
+    [
+      "Depth",
+      "Any peel"
+    ],
+    [
+      "Skin types",
+      "All skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No peel"
+    ],
+    [
+      "Frequency",
+      "Practice every six months"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Carrying on \"for one more moment\" when in doubt",
+      "If in doubt, stop."
+    ],
+    [
+      "Neutralising only the area that reacted",
+      "Neutralise or rinse the whole face."
+    ],
+    [
+      "Blotting tears with a wet bud",
+      "A dry bud only. A wet one puts acid back into the eye."
+    ],
+    [
+      "Leaving the client alone",
+      "Do not leave her alone, not even for a moment."
+    ],
+    [
+      "Writing it up an hour later",
+      "Fill in the incident form at once."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"If anything burns, even a little, tell me straight away. I am here the whole time.\""
+    ],
+    [
+      "During",
+      "\"I am removing the product now and cooling your skin. Keep your hands down and do not touch your face.\""
+    ],
+    [
+      "After",
+      "\"Three days of gentle cleanser and barrier cream only. Do not touch and do not peel the skin off, and send me a photo tomorrow.\""
+    ]
+  ]
+}

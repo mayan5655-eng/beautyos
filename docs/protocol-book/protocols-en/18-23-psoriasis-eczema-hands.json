@@ -1,0 +1,334 @@
+{
+  "id": "18-23-psoriasis-eczema-hands",
+  "chapter": 18,
+  "chapterTitle": "Manicure",
+  "number": "18.23",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Hands with psoriasis or eczema",
+  "subtitle": "A chronic skin condition on the hands: treat only when the skin is calm, with no injury at all, using fragrance-free products. Any scratch can set off a new flare in exactly that spot.",
+  "tags": [
+    "Depth: nail plate only",
+    "35 minutes",
+    "Sensitive skin, all skin tones",
+    "Every 3–4 weeks, only when the skin is calm"
+  ],
+  "what": {
+    "text": "With [[psoriasis]] and [[eczema]] the skin on the hands is dry, cracked or peeling, and sometimes the nails change too: small pits, lifting, thickening. A manicure here is gentle care of the plate and moisture for the skin, only during a calm period, without injuring and without irritating.",
+    "why": "<b>Why it works:</b> in psoriasis an injury to the skin can cause a new flare in exactly the place of the injury (the [[Koebner phenomenon]]). In eczema, fragrance, acetone and water irritate the skin. When you do not injure and do not irritate, the risk of a flare after the treatment is lower."
+  },
+  "suits": [
+    "A client with psoriasis or eczema on the hands, during a calm period",
+    "A client who is being treated by a dermatologist and wants tidy hands",
+    "Nail changes from psoriasis, when the skin around them is calm"
+  ],
+  "contra": {
+    "items": [
+      "An active flare: red, cracked, weeping or bleeding skin on the hands: do not treat, and postpone",
+      "Signs of infection on the skin or in the fold: refer her",
+      "[[cuticle nippers]], a sharp [[cuticle pusher]], an e-file or anything that could scratch: no",
+      "Gel and acrylic on damaged skin or nails: no",
+      "Green or yellow colour under the plate: no coating, and refer her (see 18.20)"
+    ],
+    "why": "<b>Why:</b> skin in a flare is open, and bacteria get in easily. In psoriasis any scratch can turn into a new patch. On a damaged nail a coating hides changes from the dermatologist.",
+    "adapt": [
+      "The client applies an ointment or medicine from her dermatologist: ask what it is and where, and do not apply any product over it without asking",
+      "The client is on a treatment that affects the immune system: ask, and work in the stricter column because of the risk of infection (see 18.25)",
+      "Pregnancy and breastfeeding: fine, fragrance-free products and good ventilation"
+    ]
+  },
+  "adjust": {
+    "intro": "With a chronic skin condition no column includes nippers, an e-file or a sharp tool. The columns only change how gentle the water, the pushing and the massage are. Decide by the state of the skin today, the form and the [[Fitzpatrick scale]]. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "A flare that ended only recently, damaged nails, a treatment that weakens the immune system, darker skin (Fitzpatrick IV–VI), pregnancy and breastfeeding.",
+      "m": "Calm skin, slightly dry, no cracks.",
+      "r": "Skin that has been calm for a long time, a client who has already had a gentle manicure with no flare."
+    },
+    "rows": [
+      [
+        "When to treat",
+        "Only when the skin is completely calm",
+        "When the skin is calm, slight dryness is fine",
+        "When the skin is calm"
+      ],
+      [
+        "Soak",
+        "None",
+        "None",
+        "Short, in lukewarm water, no soap"
+      ],
+      [
+        "Work on the cuticle",
+        "None, oil only",
+        "A very soft push with an orange stick",
+        "A soft push with an orange stick"
+      ],
+      [
+        "Nippers and e-file",
+        "None",
+        "None",
+        "None"
+      ],
+      [
+        "Remover",
+        "Acetone-free",
+        "Acetone-free",
+        "Acetone-free"
+      ],
+      [
+        "Products",
+        "Fragrance-free, as few ingredients as possible",
+        "Fragrance-free",
+        "Fragrance-free"
+      ],
+      [
+        "Massage",
+        "None, just apply the cream",
+        "Soft stroking",
+        "Soft stroking"
+      ]
+    ],
+    "why": "<b>Why:</b> skin that has only just calmed down is still sensitive, and a little irritation brings the flare back. On darker skin any irritation can leave a dark mark ([[PIH]]), and marks after psoriasis last a long time."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask how her skin is today. If there is a flare, postpone before she comes in. If it is calm, ask her to bring the list of ointments she uses."
+      ],
+      [
+        "Before you start",
+        "Check the ingredient list of every product you will use: no fragrance, no drying alcohol."
+      ]
+    ],
+    "why": "<b>Why:</b> a client with eczema sometimes reacts to a single ingredient. Better to find that out from the label than from her skin."
+  },
+  "equipment": [
+    "Acetone-free remover and soft pads",
+    "A very fine file and new orange sticks",
+    "A plain oil and a fragrance-free cream",
+    "Regular polish and base coat, only if the skin around is calm",
+    "Latex-free disposable gloves",
+    "A phone for records (with consent)"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask her to rest her hands on the towel, backs of the hands up, and check every finger in good light: the nail folds, the colour of the plate, thickness, lifting, wounds and warts. Look at all the skin on the hands: red, cracked, peeling, weeping. And at the nails: pits, lifting, thickening.",
+      "why": "<b>Why:</b> the nail form asks about gel allergy, fungus, diabetes and wet work. Every answer changes the treatment, and a close check picks up what the client has not noticed.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "You see a red, swollen fold, a thick crumbling nail, a wart or a wound: stop and move to the right protocol in this chapter."
+    },
+    {
+      "title": "Deciding: today or not",
+      "text": "If there is cracked, weeping or bleeding skin, or red, itchy skin: do not treat today. Explain and postpone. If the skin is calm: carry on.",
+      "why": "<b>Why decide at the start:</b> once you have started it is hard to stop. The decision is made before you touch a tool.",
+      "check": "The decision is recorded on the form with the reason.",
+      "stop": "There is a flare: do not go on to any step."
+    },
+    {
+      "title": "Preparing the station and hygiene",
+      "text": "Disinfect the work surface and lay out a clean towel and disposable paper. Wash your hands, and the client washes her hands at the basin. Metal tools come out of a closed container after [[high-level disinfection]]. Open a sterile pouch in front of the client and show her the date. A new file, [[buffer]] and orange stick.",
+      "why": "<b>Why:</b> under the hygiene specification this book follows (1.16), files, buffers and orange sticks are single-use, and nippers and scissors go through high-level disinfection between clients. That way fungi, warts and blood-borne viruses do not pass from client to client. The full detail is in 1.16.",
+      "check": "The surface is clean, the tools are ready within reach, and the single-use items are new.",
+      "stop": "A sterile pouch that is open, torn or undated, or whose [[sterilisation indicator]] has not changed colour: do not use it."
+    },
+    {
+      "title": "Removing polish",
+      "text": "Acetone-free remover on a soft pad, a short press and one slide. Wipe any residue off the skin straight away with lukewarm water.",
+      "why": "<b>Why acetone-free:</b> acetone is very drying, and skin with eczema cracks from it.",
+      "check": "The plate is clean and the skin is not red."
+    },
+    {
+      "title": "Shortening and shaping",
+      "text": "If the nail needs a lot taken off, cut first with nail clippers in a straight line. Hold the client's finger between your thumb and index finger, and hold the file at a slight angle under the [[free edge]]. File from the side towards the centre, in one direction, not back and forth. Very light pressure. A nail with psoriasis can be brittle or lifted.",
+      "why": "<b>Why in one direction:</b> filing back and forth separates the layers of the nail at the tip, and after a few days the tip peels.",
+      "check": "The shape is the same on all ten nails, and the edge is smooth when you run a finger over it.",
+      "stop": "The client feels heat or pain at the fingertip: stop filing that nail."
+    },
+    {
+      "title": "The nail",
+      "text": "Pits, lifting or thickening from psoriasis: do not file or smooth them. A lifted nail: see 18.18, with no cleaning underneath.",
+      "why": "<b>Why not file:</b> filing a diseased nail thins it and can injure the bed underneath.",
+      "check": "The plate has not been damaged anywhere."
+    },
+    {
+      "title": "Fold and skin",
+      "text": "Oil on the folds, and a very soft push with an orange stick only in the standard or less strict column, and only on what moves without pressure. No nippers and no sharp pusher.",
+      "why": "<b>Why so gentle:</b> in psoriasis even a small scratch can turn into a new patch within a few days.",
+      "check": "There is no scratch, redness or blood at all.",
+      "stop": "A scratch or blood appears: stop, put on a glove, press with sterile gauze, the tool goes for [[sterilisation]], record it, and ask the client to let you know if a new patch appears in that spot."
+    },
+    {
+      "title": "Moisturiser",
+      "text": "A fragrance-free cream over the whole hand, applied with soft stroking, including between the fingers.",
+      "why": "<b>Why:</b> chronically dry skin needs moisture to keep its barrier.",
+      "check": "The skin is soft, with no stinging."
+    },
+    {
+      "title": "Polish",
+      "text": "Clean the oil off the plate with a pad and remover. Polish only if the skin around is completely calm. A thin base coat, two thin coats of colour and a top coat. For each coat: a small drop near the base, one stroke down the centre and one on each side. Leave a thin, clean line next to the skin, and seal the tip with a light stroke along the edge.",
+      "why": "<b>Why thin coats and a line next to the skin:</b> a thick coat does not dry right through and peels. Polish that touches the skin lifts and pulls the whole coat with it.",
+      "check": "The coat is smooth, with no bubbles, and there is a clean, even line between the polish and the skin.",
+      "stop": "Polish gets onto the skin: clean it straight away with an orange stick dipped in remover, before the coat dries."
+    },
+    {
+      "title": "After the client: tools and station",
+      "text": "Metal tools go into a container marked \"used\". Clean them with water, soap and a brush, rinse, dry with disposable paper, and pass them on for [[high-level disinfection]] following the hygiene specification (1.16). A tool that has had blood on it goes for [[sterilisation]] or in the bin. File, buffer and orange stick in the bin. Disinfect the surface and the bowl.",
+      "why": "<b>Why clean first:</b> disinfectant does not get through skin residue and dirt. A tool that has not been cleaned is not really disinfected, even if it sat in the container.",
+      "check": "The tools are in a closed, clean container, the sterilisation log is up to date if tools were sterilised, and the station is ready for the next client."
+    }
+  ],
+  "after": {
+    "items": [
+      "Carry on with the ointments the dermatologist gave her, as usual",
+      "A fragrance-free cream after every wash",
+      "Gloves for all work with water and chemicals",
+      "Do not scratch, peel or pull off skin",
+      "A flare, or a scratch that has turned into a patch: let you and her dermatologist know"
+    ],
+    "why": "<b>Why:</b> the manicure adds care, but treatment of the condition stays with the dermatologist."
+  },
+  "doctor": "Refer her to her GP or her dermatologist if you see: a flare that does not settle, cracked and bleeding skin, signs of infection (local heat, pus, increasing pain), a new change in the nails, or a new patch that appeared after a scratch. A green or yellow nail: see 18.20.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 3–4 weeks, and only during a calm period. In a flare, postpone."
+      ],
+      [
+        "Records you must keep",
+        "The state of the skin and nails at every visit, the products you used, the ointments the client applies, and whether there was a reaction after the treatment."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> it is the only way to know which product suits her and which set off a flare."
+  },
+  "tip": "Ask the client what has irritated her skin in the past. People with a chronic skin condition know their skin well, and their list is worth more than any book.",
+  "glossary": [
+    [
+      "psoriasis",
+      "A chronic skin disease with red patches covered in silvery scales. It can also affect the nails: pits, lifting and thickening."
+    ],
+    [
+      "eczema",
+      "A chronic inflammation of the skin: dryness, itching, redness and cracks, and sometimes weeping skin. On the hands it is made worse by water, soap and chemicals."
+    ],
+    [
+      "Koebner phenomenon",
+      "A new psoriasis patch appearing in exactly the place where the skin was injured or scratched."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury more easily leaves a dark mark."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after an injury to the skin or irritation. Common on darker skin and can last for months."
+    ],
+    [
+      "high-level disinfection",
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as nippers and scissors. Clean the tool before you disinfect it."
+    ],
+    [
+      "free edge",
+      "The part of the nail that sticks out beyond the fingertip. This is the part you shorten and shape."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria, viruses and spores, in an autoclave or a dry heat oven. Required for every tool that has penetrated the skin or had blood on it."
+    ],
+    [
+      "cuticle nippers",
+      "Small, sharp nippers for trimming dead skin that is already detached. Not for cutting live skin."
+    ],
+    [
+      "cuticle pusher",
+      "A metal tool with a rounded, flat end for pushing back the skin, and at the other end a bevelled edge for lifting dead skin off the plate."
+    ],
+    [
+      "buffer",
+      "A soft, very smooth file for smoothing and shining the plate. Single-use only."
+    ],
+    [
+      "sterilisation indicator",
+      "A strip on the sterilisation pouch that changes colour once the pouch has been through sterilisation. If the colour has not changed, the tools in the pouch have not been sterilised."
+    ]
+  ],
+  "purpose": "Gentle care for hands with a chronic skin condition, only when the skin is calm and with no injury.",
+  "sources": [
+    "Systematic review of skin disease from nail cosmetics (PMC12539760)",
+    "Ministry of Health uniform specification for item 1.4a (Israel; non-medical body treatments, manicure and pedicure): hygiene, disinfection and sterilisation",
+    "Business Licensing Regulations (proper sanitary conditions for non-medical businesses treating the human body) (Israel, 1992)",
+    "Health and Safety Authority (Ireland): safety at the nail station, dust, gloves and blood-borne viruses",
+    "General professional knowledge of manicure technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "35 minutes"
+    ],
+    [
+      "Depth",
+      "Nail plate only"
+    ],
+    [
+      "Skin types",
+      "Sensitive skin, all skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Fine, fragrance-free products"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks, only when the skin is calm"
+    ],
+    [
+      "Level",
+      "Experienced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Treating because it is \"only a little red\"",
+      "In a flare, postpone. Decide before you touch a tool."
+    ],
+    [
+      "Nippers on dead skin in psoriasis",
+      "No nippers. A scratch can turn into a new patch."
+    ],
+    [
+      "Remover with acetone",
+      "Acetone-free only, and rinse straight away."
+    ],
+    [
+      "A scented cream because it is pleasant",
+      "Fragrance-free only."
+    ],
+    [
+      "Filing pits in the nail",
+      "Do not file a diseased nail."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"How is your skin today? If there is a flare, it is better to wait. I do not want to set it off.\""
+    ],
+    [
+      "During",
+      "\"I do not cut any skin. With psoriasis even a small scratch can turn into a patch.\""
+    ],
+    [
+      "After",
+      "\"Carry on with your dermatologist's ointments as usual. If a new patch appears where we worked, message me and your doctor.\""
+    ]
+  ]
+}

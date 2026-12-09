@@ -1,0 +1,345 @@
+{
+  "id": "09-03-galvanic-iontophoresis-brightening",
+  "chapter": 9,
+  "chapterTitle": "Devices: currents (galvanic, high frequency, microcurrent, RF)",
+  "number": "9.3",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Galvanic iontophoresis for brightening",
+  "subtitle": "A water-based brightening serum goes into the upper layers with the help of galvanic current, on the serum's pole. For uneven tone and superficial sun spots.",
+  "tags": [
+    "Depth: skin surface only",
+    "45–60 minutes",
+    "Uneven tone",
+    "Course"
+  ],
+  "what": {
+    "text": "This is the same method as in 9.2 ([[iontophoresis]]), with a brightening serum instead of a hydrating one. Such serums usually contain a stable form of vitamin C, niacinamide or tranexamic acid. Choose a water-based serum with a pole stated by the manufacturer, and pass a weak [[galvanic current]] on the same pole.",
+    "why": "<b>What is known:</b> reviews describe safe use of iontophoresis in cosmetics for pigmentation, and one controlled study found an improvement in pigmentation with a tranexamic acid serum and iontophoresis. The improvement is gradual and depends on sun protection. Without SPF every day, the marks come back."
+  },
+  "suits": [
+    "Uneven tone and dull skin",
+    "Superficial sun spots on the cheeks and forehead",
+    "Dark marks left after spots, once the skin has settled",
+    "All skin tones, including darker skin (in the stricter column)"
+  ],
+  "contra": {
+    "items": [
+      "A pacemaker, defibrillator or any implanted electronic device (insulin pump, nerve stimulator): the current can disrupt how it works. She has manual treatment only",
+      "Metal in the body in the treatment area (screws, plates or metal implants in the face and jaw, a fixed brace on the teeth): metal concentrates the current and can heat up and burn",
+      "Epilepsy or a history of seizures: electrical stimulation can trigger a seizure",
+      "Pregnancy and breastfeeding: no treatment with current. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Heart disease or uncontrolled high blood pressure: do not pass current through the body",
+      "Active cancer, or recent chemotherapy or radiotherapy: no device treatment",
+      "Reduced sensation in the area (for example diabetes with nerve damage): she will not feel if something is burning",
+      "An open wound, infection, rash or active herpes in the area: the current irritates and spreads it",
+      "Very sensitive or irritated skin, prominent dilated capillaries, active [[rosacea]] or [[oedema]] in the area: the current increases redness and swelling",
+      "Surgery in the area in the last six months, or a silicone implant in the area: the tissue is still healing",
+      "Thrombosis (a blood clot) or an inflamed vein: do not pass current through the body",
+      "[[isotretinoin]] (acne tablets) in the last six months: the skin is thin and injures easily",
+      "A known sensitivity to one of the serum's ingredients: check the list in advance",
+      "A fresh tan or sunburn: postpone until the skin has settled"
+    ],
+    "why": "<b>Why:</b> electric current passes through the body, not only through the skin. It disrupts implanted devices, concentrates in metal, and can trigger a seizure in someone prone to them. In pregnancy you do no device treatment at all: there is no proof of harm, but there is no proof of safety either.",
+    "adapt": [
+      "Metal fillings in the teeth: a metallic taste in the mouth is a familiar sensation with galvanic. Explain it beforehand, and if it is strong, lower the intensity",
+      "Darker skin ([[Fitzpatrick scale]] IV–VI) or a first time on the device: work in the stricter column",
+      "[[melasma]]: treat only in the stricter column, with no heat and no exfoliation on the same day, and explain that it is a condition that comes back and that the improvement is partial"
+    ]
+  },
+  "adjust": {
+    "intro": "With pigmentation, darker skin and skin prone to marks are the group that needs the most care, because every irritation adds a mark. Decide the group by the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), [[melasma]], skin that marks after every spot, thin or sensitive skin.",
+      "m": "Fair to medium skin (Fitzpatrick II–III) with sun spots and no sensitivity.",
+      "r": "Thick, fair to medium skin that has already had several treatments with no reaction."
+    },
+    "rows": [
+      [
+        "No retinol or acids beforehand",
+        "7 days",
+        "5 days",
+        "3 days"
+      ],
+      [
+        "Testing the serum on a small area",
+        "One or two days before, on a small spot near the jawline",
+        "At the start of the first treatment",
+        "At the start of the first treatment"
+      ],
+      [
+        "Intensity",
+        "The manufacturer's lowest",
+        "Low, up to a light tingle",
+        "Following the manufacturer, up to a light tingle"
+      ],
+      [
+        "Exfoliation in the same treatment",
+        "None",
+        "Gentle enzyme",
+        "Enzyme"
+      ],
+      [
+        "Interval between treatments",
+        "4 weeks",
+        "3–4 weeks",
+        "2–3 weeks"
+      ],
+      [
+        "Season",
+        "Autumn and winter are better",
+        "All year round with SPF",
+        "All year round with SPF"
+      ],
+      [
+        "Protection afterwards",
+        "SPF 50 and a hat, no direct sun, throughout the course",
+        "SPF 50 every day",
+        "SPF 50 every day"
+      ]
+    ],
+    "why": "<b>Why:</b> on darker skin and with melasma, irritation and heat stimulate the pigment cells, and the mark can get worse from the very treatment meant to brighten it ([[PIH]]). So you start as gently as possible and leave out exfoliation. The exact settings always follow the manufacturer and your training."
+  },
+  "prep": {
+    "cards": [
+      [
+        "A week before",
+        "No retinol or acids, following the table, no tanning and no facial waxing."
+      ],
+      [
+        "The serum",
+        "Water-based, intended for iontophoresis, with its pole marked. Read the ingredient list with the client."
+      ]
+    ],
+    "why": "<b>Why no tanning:</b> tanned skin is actively producing pigment, and any irritation during this period raises the risk of a new mark."
+  },
+  "equipment": [
+    "Galvanic device with a polarity switch, a passive electrode and an active electrode (roller or ball)",
+    "Water-based brightening serum intended for iontophoresis, with its pole marked",
+    "A calming water-based serum suitable for the positive pole, for finishing if the main serum is for the negative pole",
+    "Gauze, cotton pads, a small bowl of water, water-based cleanser",
+    "Calming mask, moisturiser, SPF 50",
+    "Camera or phone for photos in the same lighting"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "devices"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and consent",
+      "text": "The client fills in the {{form:general}} and the {{form:devices}}. You fill in the {{form:skin-assessment}} and go through the \"when not to treat\" list together, question by question: pacemaker, metal in the body, epilepsy, pregnancy and breastfeeding. The client signs the {{form:treatment-consent}}. Mark on the assessment form where the marks are, and number them so you can compare later.",
+      "why": "<b>Why every time:</b> a pacemaker, a pregnancy or an operation with screws can appear between one treatment and the next. A regular client will not always mention it herself.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "She has a pacemaker or an implanted device, she is pregnant or breastfeeding, or she is not sure whether she has metal in her body."
+    },
+    {
+      "title": "No metal",
+      "text": "The client takes off earrings, necklaces, piercings and hair clips, and you take off rings and your watch. Hair tied back with a headband.",
+      "why": "<b>Why:</b> metal draws the current towards it. An earring or ring near the area can heat up or give a small electric sting.",
+      "check": "Neither of you is wearing jewellery, and the hair is covered.",
+      "stop": "A piercing that will not come out: do not work in its area."
+    },
+    {
+      "title": "Cleansing and drying",
+      "text": "Remove make-up and cleanse with a water-based cleanser, with no oil. Remove all residue and pat dry gently.",
+      "why": "<b>Why no oil:</b> oil and silicone block the current. The work is uneven, and where the current does pass, it concentrates.",
+      "check": "The skin is completely clean, with no film of oil and no make-up residue.",
+      "stop": "After cleansing you find a wound, a rash or a mole that has changed: do not treat the area, and refer to a doctor."
+    },
+    {
+      "title": "Testing the serum",
+      "text": "Apply a little serum to a small spot near the jawline and wait a few minutes. In the stricter column the test is done one or two days before.",
+      "why": "<b>Why:</b> brightening ingredients can irritate. A reaction on a small spot is better than a reaction over the whole face, and that kind of irritation can leave a new mark.",
+      "check": "No redness, itching or burning.",
+      "stop": "There is a reaction: do not use this serum."
+    },
+    {
+      "title": "The passive electrode",
+      "text": "Wrap the handle that closes the electrical circuit (the [[passive electrode]]) in damp gauze. The client holds it in her hand throughout the treatment, or it lies under her shoulder, following the manufacturer.",
+      "why": "<b>Why damp:</b> dry gauze does not conduct current. Contact is lost, or the current concentrates in one spot on the hand and tingles.",
+      "check": "Contact is steady across the whole palm, and the gauze is damp.",
+      "stop": "The client feels heat or burning in her hand: lower the intensity and dampen the gauze again."
+    },
+    {
+      "title": "Checking the device",
+      "text": "Check that the cable and handle are intact, the electrodes are clean and disinfected, and the intensity is at zero before you switch on. Check that you know which switch sets the [[polarity]] and that it is in the right position. Choose the settings following the manufacturer's instructions and your training, and at the first treatment start from the lowest.",
+      "why": "<b>Why intensity at zero:</b> switching on at high intensity when the electrode is already on the skin gives a small electric shock, and the client will be startled and lose trust in the treatment.",
+      "check": "The device works properly and the intensity is at zero.",
+      "stop": "A damaged cable, a cracked electrode or a device that heats up: do not use it."
+    },
+    {
+      "title": "Iontophoresis",
+      "text": "Apply serum to one area at a time. Select the pole marked on the serum, place the roller, and only then raise the intensity slowly, up to a light tingle at most. Work over the whole face in a continuous movement, with a few extra passes over the marked areas, for the time the manufacturer recommends. Turn down to zero and only then lift off.",
+      "why": "<b>Why the whole face and not just the mark:</b> a sun spot is usually surrounded by skin that has also been damaged by the sun. Working only on the mark leaves a pale halo around it.",
+      "check": "A light, even tingle, and the skin is moist.",
+      "stop": "Burning or strong redness on the mark: turn down to zero and calm the skin."
+    },
+    {
+      "title": "If you worked on the negative pole: finish on the positive",
+      "text": "If the serum was marked for the negative pole, switch to the positive pole. Apply a thin layer of a calming water-based serum suitable for this pole, and glide at low intensity over the whole treated area, for a short time following the manufacturer. Turn down to zero and only then lift off.",
+      "why": "<b>Why:</b> the negative pole leaves the skin alkaline and irritated. The positive pole calms it and restores its acidity, as in 9.1.",
+      "check": "The skin is calm and the redness is fading.",
+      "stop": "Burning or a red patch in one spot: turn down to zero at once."
+    },
+    {
+      "title": "Calming mask",
+      "text": "A calming, hydrating mask, not a warming one, for the time the manufacturer recommends.",
+      "why": "<b>Why calming:</b> any irritation left after the treatment is a risk of a mark. A cooling, calming mask reduces the risk.",
+      "check": "The skin is calm and even in colour.",
+      "stop": "Burning: remove at once."
+    },
+    {
+      "title": "Finish: moisture and protection",
+      "text": "Moisturiser and SPF 50. Explain that without daily protection the treatment will not work.",
+      "why": "<b>Why SPF 50:</b> the sun creates new marks faster than any treatment can brighten them. Without protection every day, the course is wasted.",
+      "check": "The skin is calm, and the client knows what to do at home."
+    },
+    {
+      "title": "Cleaning the device and records",
+      "text": "Switch off the device. Clean and disinfect the roller, the passive electrode and the cables following the manufacturer's instructions. Write on the client's record card: the serum, the pole, the time, the settings you chose, how the skin reacted and the numbers of the marks treated.",
+      "why": "<b>Why keep records:</b> at the next treatment you will know where to carry on from, and if there is ever a complaint, your records protect you.",
+      "check": "The equipment is clean and ready for the next client, and the record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "SPF 50 every morning, reapplied every two hours outdoors",
+      "A wide-brimmed hat in the sun",
+      "For two days: no home exfoliation, acids or retinol",
+      "No sauna or very hot showers for two days",
+      "If the mark looks darker, take a photo and call"
+    ],
+    "why": "<b>Why heat is a problem:</b> heat stimulates the pigment cells, especially with melasma. A sauna or hot exercise in the first few days can undo the brightening."
+  },
+  "doctor": "A mark that is growing, changing shape or colour, bleeding or uneven: do not treat it, and refer to a dermatologist before any treatment. A mark that got worse after the treatment, a burn, a blister, or redness that has not passed within 48 hours. Record it, photograph it and refer.",
+  "series": {
+    "cards": [
+      [
+        "Course",
+        "Every 2–4 weeks following the table, and check progress in photos every few treatments. Decide whether to continue based on what you see."
+      ],
+      [
+        "Records you must keep",
+        "At every treatment: the serum, the pole, the time, the settings, and a photo in the same lighting and from the same angle."
+      ]
+    ],
+    "why": "<b>Why photos:</b> with pigmentation the change is slow, and the client does not see it in the mirror. A photo from the first treatment shows you both whether the course is working or the plan needs to change."
+  },
+  "tip": "UK note: use only cosmetic brightening serums for this treatment. Hydroquinone is banned in UK cosmetics, and tretinoin is prescription-only. Before you start a course, ask the client which sunscreen she uses and how much. Most marks that come back come from partial protection, and a two-minute conversation is worth more than another treatment.",
+  "glossary": [
+    [
+      "iontophoresis",
+      "Infusing a water-soluble active ingredient into the upper layers of the skin with galvanic current. The ingredient is pushed away from the pole with the same charge."
+    ],
+    [
+      "galvanic current",
+      "A very weak direct current that flows in one direction between two electrodes. Used to soften blockages and to infuse water-based products."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. It reacts strongly to heat, friction and irritation."
+    ],
+    [
+      "oedema",
+      "A build-up of fluid in the tissue that causes swelling."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "A prescription medicine for severe acne (e.g. Roaccutane). It thins the skin and slows healing for up to six months after stopping."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns. It helps predict the risk of marks."
+    ],
+    [
+      "melasma",
+      "Brown patches, usually symmetrical, on the cheeks, forehead and upper lip. Linked to hormones, sun and light, and made worse by heat and irritation."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ],
+    [
+      "passive electrode",
+      "A metal handle, wrapped in damp gauze, that the client holds in her hand or that lies under her shoulder. It closes the electrical circuit."
+    ],
+    [
+      "polarity",
+      "The direction of the galvanic current. On the negative pole (minus) the skin softens and opens. On the positive pole (plus) the skin calms, tightens and returns to its natural acidity."
+    ]
+  ],
+  "purpose": "To bring a water-based brightening serum into the skin with galvanic current, to gradually improve uneven tone, together with daily sun protection.",
+  "sources": [
+    "Operating manuals from galvanic device manufacturers: polarity, passive electrode, finishing on the positive pole (background research, no wording copied)",
+    "A review of iontophoresis in cosmetics (2023) and a controlled study of tranexamic acid with iontophoresis (PMC11344540)",
+    "A technical training booklet from a professional skincare brand on salon devices: electrical contraindications and order of work",
+    "American Academy of Dermatology on melasma (visible light can make it worse) and a review of LED on darker skin (PMC10309024)",
+    "Trivedi et al. 2017, Dermatologic treatments in pregnancy and lactation (PMC5418954), and a review of aesthetic treatments in pregnancy (PMC9364454)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45–60 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All skin tones, darker skin in the stricter column"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "Every 2–4 weeks"
+    ],
+    [
+      "Level",
+      "Advanced, with galvanic training"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Working only on the mark",
+      "Work over the whole face, and add passes over the mark."
+    ],
+    [
+      "Strong exfoliation on the same day on darker skin",
+      "In the stricter column, no exfoliation at all."
+    ],
+    [
+      "Promising the mark will disappear",
+      "Say \"we will improve it gradually\", and show photos."
+    ],
+    [
+      "Switching on when the electrode is already on the skin",
+      "Intensity at zero, place it on the skin, and only then raise it slowly."
+    ],
+    [
+      "A product with oil or alcohol",
+      "Only water-based products that the manufacturer approves for galvanic."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"We will work with a brightening serum and a device that helps it go in. The improvement is gradual, and we will take photos so we can see it.\""
+    ],
+    [
+      "During",
+      "\"You might feel a small tingle. If anything burns, tell me and I will turn it down.\""
+    ],
+    [
+      "After",
+      "\"Sunscreen every morning is half the treatment. Without it the marks come back.\""
+    ]
+  ]
+}

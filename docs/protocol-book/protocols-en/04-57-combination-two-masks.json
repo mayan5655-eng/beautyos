@@ -1,0 +1,183 @@
+{
+  "id": "04-57-combination-two-masks",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.57",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Combination skin: two masks and two strengths",
+  "subtitle": "For an oily T-zone and dry cheeks: each area gets its own exfoliation, extractions and mask, following a map you mark at the start of the treatment.",
+  "tags": ["Depth: skin surface only", "60 minutes", "Combination skin", "Every 3–4 weeks"],
+  "purpose": "To treat two skin types on the same face, without drying the cheeks and without leaving the T-zone congested.",
+  "what": {
+    "text": "[[combination skin]] is skin where the forehead, nose and chin (the [[T-zone]]) are oily, with visible pores and blackheads, and the cheeks are normal or dry. One treatment for the whole face always misses: either it dries the cheeks, or it is not enough for the T-zone. Here you mark a map and work at two strengths: exfoliation, extractions and a clay mask on the T-zone, and moisture and a nourishing mask on the cheeks. For a peel for combination skin see 6.22.",
+    "why": "<b>Why it works:</b> the T-zone has more oil glands, so it needs cleansing and oil control. The cheeks have fewer, and they need moisture and lipids. When each area gets what it needs, the face is more balanced at the end of the treatment."
+  },
+  "suits": [
+    "A shiny forehead, nose and chin, with pores and blackheads",
+    "Normal, dry or tight cheeks",
+    "A client who feels every product suits only half her face",
+    "All skin tones ([[Fitzpatrick scale]] I–VI)"
+  ],
+  "contra": {
+    "items": [
+      "Acne with deep, painful lumps or scars: refer to a dermatologist",
+      "Infection, an open wound or an active herpes sore: postpone",
+      "A mole or spot that has changed: do not touch it, and refer",
+      "Persistent redness on the cheeks with visible capillaries: this may be rosacea, not dry cheeks. Switch to 4.23"
+    ],
+    "why": "<b>Why rosacea:</b> red, dry cheeks sometimes look like the \"dry\" part of combination skin, but they need a completely different treatment, with no heat and no exfoliation.",
+    "adapt": [
+      "Sensitive cheeks: no exfoliation and no heat on the cheeks at all",
+      "Active spots on the T-zone: no extractions on inflamed spots, only on blackheads",
+      "Pregnancy and breastfeeding: follow the stricter column. Enzyme on the T-zone only after talking it through with the client, and if in doubt skip it",
+      "Darker skin: follow the stricter column",
+      "Prescription acne tablets (isotretinoin) now or in the last six months: no extractions and no exfoliation in either area. The skin is thin and is easily injured"
+    ]
+  },
+  "adjust": {
+    "intro": "This table has separate rows for the T-zone and the cheeks for warmth and exfoliation. Decide the group using the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Sensitive or red cheeks, darker skin (Fitzpatrick IV–VI), pregnancy and breastfeeding.",
+      "m": "Normal combination skin.",
+      "r": "A very oily, congested T-zone and normal cheeks, that has already had this treatment."
+    },
+    "rows": [
+      ["Warmth on the T-zone", "A lukewarm towel", "A warm towel", "Steam from a distance, briefly"],
+      ["Warmth on the cheeks", "None", "A lukewarm towel", "A warm towel"],
+      ["Exfoliation on the T-zone", "Gentle enzyme", "Enzyme or gommage", "Enzyme or gommage"],
+      ["Exfoliation on the cheeks", "None", "Gentle enzyme, for a short time", "Gentle enzyme"],
+      ["Extractions", "Up to 5 minutes, T-zone only", "Up to 10 minutes", "Up to 15 minutes"],
+      ["Masks", "Gentle clay on the T-zone, alginate on the cheeks", "Clay on the T-zone, cream or gel on the cheeks", "Clay on the T-zone, cream on the cheeks"],
+      ["Interval", "4 weeks", "3–4 weeks", "3 weeks"]
+    ],
+    "why": "<b>Why:</b> the same strength on both areas dries the cheeks. On darker skin extractions and exfoliation leave marks ([[PIH]]), so you shorten them on the T-zone too."
+  },
+  "prep": {
+    "cards": [
+      ["When booking", "Ask her to come without make-up, and not to exfoliate at home for two days before."],
+      ["Before you start", "Consultation form. Ask which products she uses on each area."]
+    ],
+    "why": "<b>Why by area:</b> sometimes the client applies a product for oily skin to the whole face, and her cheeks dry out from it."
+  },
+  "equipment": [
+    "Cleansing oil and a gentle gel cleanser",
+    "Enzyme exfoliant and gommage",
+    "Steamer or warm towels",
+    "Gloves, gauze and skin antiseptic",
+    "Clay mask, and a cream, gel or alginate mask",
+    "Two separate mask brushes",
+    "Niacinamide serum, hydrating serum, moisturiser and SPF 30 or higher sunscreen"
+  ],
+  "forms": ["general", "treatment-consent", "skin-assessment", "pregnancy"],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. You complete the {{form:skin-assessment}}.",
+      "why": "<b>Why:</b> with combination skin too you need to know about medicines, pregnancy and sensitivities. They change the strength in both areas.",
+      "check": "The form is signed and nothing on the \"when not to treat\" list applies.",
+      "stop": "Painful lumps, a spot that has changed or an infection: do not treat, and refer."
+    },
+    {
+      "title": "Double cleanse and map",
+      "text": "Cleansing oil followed by a gentle gel. Under the lamp, mark the edges of the T-zone and the condition of the cheeks on the map. The edge is slightly different on every client.",
+      "why": "<b>Why a map:</b> for some clients the inner part of the cheeks is oily too, and for others only the nose. The map decides where each mask goes.",
+      "check": "The map is clear, with the edge marked."
+    },
+    {
+      "title": "Exfoliation at two strengths",
+      "text": "On the T-zone: enzyme or gommage according to the table. On the cheeks: a gentle enzyme for a short time, or none, according to the table. Remove with lukewarm water.",
+      "why": "<b>Why two strengths:</b> what the T-zone needs makes the cheeks peel and go red.",
+      "check": "The T-zone is smooth and the cheeks are not red.",
+      "stop": "Redness on the cheeks: remove the product from them at once."
+    },
+    {
+      "title": "Warmth and extractions on the T-zone",
+      "text": "Warmth according to the table. Extractions only on the T-zone, only what comes out with gentle pressure, and for the time in the table. Disinfect afterwards.",
+      "why": "<b>Why only the T-zone:</b> the cheeks of combination skin usually have no blockages, and they are quickly injured.",
+      "check": "The blockages came out easily.",
+      "stop": "Blood or pain: leave the pore alone."
+    },
+    {
+      "title": "Serums by area",
+      "text": "Niacinamide on the T-zone, hydrating serum on the cheeks. Niacinamide can go on the whole face if the skin tolerates it.",
+      "why": "<b>Why:</b> niacinamide balances oil and calms. The hydrating serum gives the cheeks what they lack.",
+      "check": "The layers have absorbed."
+    },
+    {
+      "title": "Massage",
+      "text": "10 minutes. A full massage with cream on the cheeks, only a light stroke on the T-zone. Skip areas with fresh extractions.",
+      "why": "<b>Why less on the T-zone:</b> after extractions the pores are open, and a strong massage spreads bacteria.",
+      "check": "The client is relaxed and the T-zone is not reddening."
+    },
+    {
+      "title": "Two masks",
+      "text": "With one brush: clay on the T-zone following the map. With a second brush: a nourishing mask or alginate on the cheeks and neck. Remove the clay before it dries completely.",
+      "why": "<b>Why two brushes:</b> this way the clay does not reach the cheeks, and the nourishing mask does not reach the congested area.",
+      "check": "Each area has had its own mask, with the edge following the map.",
+      "stop": "Itching or burning: remove it."
+    },
+    {
+      "title": "Finishing and protection",
+      "text": "A light moisturiser, and on dry cheeks a richer layer. Sunscreen at the end.",
+      "why": "<b>Why two different layers:</b> the same principle as the masks: each area gets what it needs.",
+      "check": "The T-zone is matte and the cheeks are soft."
+    },
+    {
+      "title": "A routine by area",
+      "text": "Show the client how to apply products at home: one gentle cleanser for the whole face, a light cream for the whole face with a little extra on the cheeks, and clay once a week only on the T-zone.",
+      "why": "<b>Why:</b> most clients do not know that it is fine to use different products on different areas.",
+      "check": "The client knows what goes where."
+    }
+  ],
+  "after": {
+    "items": [
+      "No make-up on the T-zone until the evening",
+      "Clay at home only on the T-zone, no more than once a week",
+      "A light cream on the whole face, with a little extra on the dry cheeks",
+      "No sauna or home exfoliation for 48 hours",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why:</b> after extractions the pores stay open for a few hours, and on dry cheeks any further drying is felt."
+  },
+  "doctor": "Refer to a doctor if: there are painful lumps, scars or acne that is not improving. Persistent redness on the cheeks with visible capillaries and spots, which may be rosacea that needs a diagnosis. A rash around the mouth. A mole or spot that has changed.",
+  "series": {
+    "cards": [
+      ["Frequency", "Every 3–4 weeks. In summer the T-zone is oilier and you can bring treatments closer together, in winter the cheeks are drier."],
+      ["Records you must keep", "The map with the edge, the products on each area, extraction time and the skin's reaction."]
+    ],
+    "why": "<b>Why record the edge:</b> it changes with the seasons. With a map you can see the change and adjust."
+  },
+  "tip": "Prepare two small bowls and two brushes in advance, one for each mask. That way you do not get mixed up halfway through, and the client sees that the treatment really is tailored to her.",
+  "glossary": [
+    ["combination skin", "Skin where part of the face is oily, usually the T-zone, and part is normal or dry, usually the cheeks."],
+    ["T-zone", "The forehead, nose and chin. This area has more oil glands."],
+    ["Fitzpatrick scale", "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest and burns quickly, type VI is the darkest."],
+    ["PIH (post-inflammatory hyperpigmentation)", "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."]
+  ],
+  "sources": [
+    "DermNet and Vidal: oily and combination skin",
+    "American Academy of Dermatology (AAD): rosacea and redness on the cheeks",
+    "Published protocols from professional skincare companies: masks by zone and exfoliation at two strengths (background research, no wording copied)"
+  ],
+  "reviewed": null,
+  "glance": [
+    ["Time", "60 minutes"],
+    ["Depth", "Skin surface only"],
+    ["Skin types", "Combination"],
+    ["Pregnancy and breastfeeding", "Allowed, in the stricter column"],
+    ["Frequency", "Every 3–4 weeks"],
+    ["Level", "Beginner"]
+  ],
+  "mistakes": [
+    ["A clay mask over the whole face", "Clay only on the T-zone, following the map."],
+    ["The same exfoliation for both areas", "Two strengths, according to the table."],
+    ["Assuming red cheeks are \"dry\"", "Check whether it is rosacea."],
+    ["One brush for both masks", "Two brushes and two bowls."]
+  ],
+  "say": [
+    ["Before", "\"Your face has two skin types, so today each area gets its own treatment.\""],
+    ["During", "\"I have put clay in the middle of your face and a nourishing mask on your cheeks. It is on purpose, not a mix-up.\""],
+    ["After", "\"At home you can put different things on different areas. Clay only on the forehead, nose and chin.\""]
+  ]
+}

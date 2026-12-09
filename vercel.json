@@ -1,4 +1,11 @@
 {
+  "ignoreCommand": "git diff HEAD^ HEAD --quiet -- . ':(exclude)docs' ':(exclude)sites'",
+  "git": {
+    "deploymentEnabled": {
+      "feat/protocol-book": false,
+      "claude/protocol-book-integration-oq1wsu": false
+    }
+  },
   "regions": [
     "iad1"
   ],

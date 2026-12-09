@@ -1,0 +1,283 @@
+{
+  "id": "07-09-rotary-brush-cleansing",
+  "chapter": 7,
+  "chapterTitle": "Enzyme, mechanical and herbal exfoliation",
+  "number": "7.9",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Cleansing and exfoliation with a rotary brush",
+  "subtitle": "An electric rotating brush with cleanser, for normal or oily skin with no active acne. Choose the brush head to suit the skin type, and work at the lowest speed.",
+  "tags": [
+    "Depth: skin surface only",
+    "45 minutes",
+    "All skin tones",
+    "Every 2–4 weeks"
+  ],
+  "purpose": "To deep-cleanse and lightly exfoliate normal or oily skin, as a step within a facial.",
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Normal, combination, oily"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "Every 2–4 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "what": {
+    "text": "The brush rotates on wet skin with cleanser. The bristles remove oil, dirt and dead cells from the [[stratum corneum]] and clear the way for the next steps of the treatment.",
+    "why": "<b>Why it works:</b> the brush cleans thoroughly in a way that is hard to achieve by hand, especially in the T-zone and on the sides of the nose. But it is friction, so it is not for sensitive skin or inflamed acne."
+  },
+  "suits": [
+    "Normal or combination skin",
+    "Oily skin with visible pores",
+    "Dull skin that needs a thorough cleanse",
+    "A cleansing step before a mask or extractions"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: do not do this treatment. Postpone until breastfeeding has finished, and in the meantime offer a gentle classic facial (3.1)",
+      "Inflamed acne with red or pus-filled spots: the brush spreads bacteria",
+      "Sensitive skin, [[rosacea]] or many [[capillaries]]: the friction makes it worse",
+      "Isotretinoin tablets for acne now or in the last six months: the skin is thin and injured easily",
+      "An active herpes sore (cold sore on the lip), an open wound, sunburn, a rash or an infection in the area",
+      "A mole or spot that has changed, bleeds or does not heal: do not touch it, and refer to a doctor",
+      "Prescription exfoliating or acne products in the last week",
+      "Waxing in the area in the last 72 hours, or a peel, laser or microdermabrasion in the last two weeks"
+    ],
+    "why": "<b>Why:</b> a rotary brush is stronger friction than it looks. On inflamed, sensitive or thin skin it irritates and spreads.",
+    "adapt": [
+      "Blackheads with no inflammation: allowed, with a soft head",
+      "Darker skin (Fitzpatrick IV–VI): a soft head, low speed and a short time",
+      "Diabetes: work more gently, because sensation and healing are weaker. Uncontrolled diabetes: postpone"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide using the [[Fitzpatrick scale]], the thickness of the skin and how oily it is. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Thin or dry skin, Fitzpatrick IV–VI with marks, a client trying a brush for the first time.",
+      "m": "Normal or combination skin.",
+      "r": "Thick, oily skin that has already had a brush with no reaction."
+    },
+    "rows": [
+      [
+        "Brush head",
+        "The softest",
+        "Soft or medium",
+        "Medium, and only on the T-zone"
+      ],
+      [
+        "Speed",
+        "The manufacturer's lowest",
+        "Low",
+        "Per the manufacturer"
+      ],
+      [
+        "Time on each area",
+        "Short, one pass",
+        "Short",
+        "A little longer on the T-zone"
+      ],
+      [
+        "Cheeks",
+        "One pass, or skip them",
+        "One pass",
+        "One pass"
+      ],
+      [
+        "When to stop",
+        "First pink",
+        "First pink",
+        "First pink"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "3–4 weeks",
+        "2–3 weeks"
+      ],
+      [
+        "After",
+        "No acids for 48 hours",
+        "No acids for 24 hours",
+        "No acids for 24 hours"
+      ]
+    ],
+    "why": "<b>Why:</b> repeated friction on thin or darker skin irritates and can leave a mark ([[PIH]]). The exact speed and head settings always follow the manufacturer and your training."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before every treatment",
+        "A clean brush head that has been through [[disinfection]] following the manufacturer, or a new head."
+      ],
+      [
+        "When booking",
+        "No home exfoliation and no facial waxing for 72 hours before."
+      ]
+    ],
+    "why": "<b>Why disinfection:</b> the bristles collect skin cells and oil. A head that has not been disinfected carries bacteria to the next client."
+  },
+  "equipment": [
+    "Rotary brush device with several heads (soft, medium)",
+    "Clean, disinfected heads",
+    "Gentle foaming cleanser, water, sponges",
+    "Eye pads, towel",
+    "Mask to suit the skin type, moisturiser and SPF 50"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "devices"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and skin analysis",
+      "text": "The client fills in the {{form:general}}, the {{form:devices}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}.",
+      "why": "<b>Why every time:</b> medicines, pregnancy and recent treatments change from visit to visit. Most problems happen because nobody asked.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the list applies, or the client is not sure whether she is pregnant: no treatment today."
+    },
+    {
+      "title": "Preparation and protection",
+      "text": "Hair tied back, a towel around the neck, damp pads over the eyes. Remove make-up with a gentle cleanser.",
+      "illustration": "face-protect.svg",
+      "check": "The eyes are protected and the skin is free of make-up."
+    },
+    {
+      "title": "Test on a small area",
+      "text": "Wet the skin and the brush, apply cleanser, and make a short pass near the jawline at the lowest speed.",
+      "why": "<b>Why:</b> this shows you how this skin reacts to the head and the speed before you go over the whole face.",
+      "check": "The skin has not reddened.",
+      "stop": "It reddened at once: change to a softer head, or skip the brush today."
+    },
+    {
+      "title": "The pass",
+      "text": "The brush lies flat on the skin, with no pressure. Small, moving circles, from the centre outwards: forehead, nose and chin, then the cheeks and neck. Add water when the cleanser dries. Do not stay in one place.",
+      "illustration": "face-passes.svg",
+      "why": "<b>Why no pressure:</b> the brush does the work. Pressure bends the bristles and multiplies the friction several times over.",
+      "check": "An even lather, and the skin is damp the whole time.",
+      "stop": "Pink or stinging: move to the next area and do not come back."
+    },
+    {
+      "title": "Rinsing and mask",
+      "text": "Rinse well with lukewarm water using sponges. Continue with the treatment: a mask, gentle extractions or a serum.",
+      "check": "No cleanser is left."
+    },
+    {
+      "title": "Finishing and protection",
+      "text": "Calming moisturiser and SPF 50. The client does not leave the salon without sun protection.",
+      "why": "<b>Why in winter too:</b> after exfoliation the protective layer is thinner, and sun in the first days raises the risk of marks.",
+      "check": "The skin is calm, pink at most, and protected. The client knows what to do at home."
+    },
+    {
+      "title": "Cleaning the head",
+      "text": "Remove the head, rinse it, clean it and carry out [[disinfection]] following the manufacturer. Record in the client file the head and speed you chose and how the skin reacted.",
+      "why": "<b>Why:</b> a damp, dirty head is a good place for bacteria.",
+      "check": "The head is clean, dry and stored covered."
+    }
+  ],
+  "mistakes": [
+    [
+      "Pressing the brush into the skin",
+      "Lay it flat and let it do the work."
+    ],
+    [
+      "A brush on inflamed acne",
+      "Go around the area, or do not use it at all."
+    ],
+    [
+      "Letting the skin dry out",
+      "Keep adding water."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"We will start by cleansing with a soft brush. It feels like a little massage.\""
+    ],
+    [
+      "During",
+      "\"If it feels scratchy or hot, tell me and I will change to a softer head.\""
+    ],
+    [
+      "After",
+      "\"We have finished the cleanse. One day with no home exfoliation, and sunscreen.\""
+    ]
+  ],
+  "after": {
+    "items": [
+      "24–48 hours: no acids or home exfoliation",
+      "A simple moisturiser",
+      "Sunscreen every morning",
+      "Make-up is fine from the next day"
+    ],
+    "why": "<b>What to expect:</b> clean, smooth skin, and slight pink that passes within an hour. Redness that stays until the evening means a softer head next time."
+  },
+  "doctor": "Redness or burning that does not pass within 24–48 hours, many new pus-filled spots (suspected infection), or a rash: refer to a doctor.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 2–4 weeks, as part of a facial."
+      ],
+      [
+        "Records you must keep",
+        "The type of head, the speed you chose following the manufacturer, the areas and how the skin reacted."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> this tells you whether you can move to a different head, or need to go back to the soft one."
+  },
+  "tip": "Replace brush heads following the manufacturer, not by how they look. A head with bent, splayed bristles scratches the skin even when it looks clean.",
+  "glossary": [
+    [
+      "stratum corneum",
+      "The very top layer of the skin, made of flat, dead cells. The exfoliations in this chapter work on it only."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. The skin reacts strongly to heat, rubbing and suction."
+    ],
+    [
+      "capillaries",
+      "Small, dilated blood vessels that show through the skin as thin red lines. Suction, heat and rubbing make them worse."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ],
+    [
+      "disinfection",
+      "Killing most of the germs on a tool with a suitable product or with heat. Suitable for tools that touch intact skin."
+    ]
+  ],
+  "sources": [
+    "Professional exfoliation manual from an international skincare company: brush, gommage and contraindications for friction (background research, wording not copied)",
+    "Summary of the general rules for superficial exfoliation from the dermatology literature: care before and after, and intervals",
+    "General safety template for devices from manufacturers' instructions for use: device check, cleaning and disinfection (background research)",
+    "Ministry of Health uniform specification for cosmetic treatment businesses (Israel, 2021): disinfection levels for tools"
+  ],
+  "reviewed": null
+}

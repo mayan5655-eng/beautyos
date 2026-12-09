@@ -1,0 +1,317 @@
+{
+  "id": "20-05-cracked-heels",
+  "chapter": 20,
+  "chapterTitle": "Pedicure (cosmetic only, with podiatrist referrals)",
+  "number": "20.5",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Cracked heels",
+  "subtitle": "Dry, shallow cracks in the heel: smooth the edges of the hard skin around them, seal with a rich cream and teach home care. A deep, painful or bleeding crack is a wound, and you refer it.",
+  "tags": [
+    "Depth: dead skin only",
+    "45 minutes",
+    "Dry, thickened heel",
+    "Every 2–3 weeks at first"
+  ],
+  "what": {
+    "text": "A crack in the heel ([[heel fissure]]) forms when hard, dry skin at the rim of the heel cannot stretch as she walks, and tears. In the treatment you gently smooth the thick edges around the crack, without going into it, moisturise and seal with a rich cream or an ointment, and teach the client how to keep it up at home.",
+    "why": "<b>Why it works:</b> when the edges are less thick and more flexible, they are not pulled apart at every step, and the shallow crack closes by itself. Rich cream and ointment stop the skin drying out again."
+  },
+  "suits": [
+    "Dry, shallow cracks at the rim of the heel that do not bleed and do not hurt",
+    "A heel with dry hard skin that is starting to crack",
+    "A client who walks a lot in open shoes or barefoot",
+    "All skin tones, and a client who is pregnant or breastfeeding"
+  ],
+  "contra": {
+    "items": [
+      "A crack that bleeds, hurts, or is so deep you can see pink or red skin in it: this is a wound. Do not treat the heel, and refer her to her GP or an HCPC-registered [[podiatrist]]",
+      "Even one deep crack in the heel when the rest are shallow: do not treat that heel at all, and refer her",
+      "Redness, heat, swelling or discharge around a crack: suspected infection, refer her to her GP the same day, or NHS 111 if she cannot be seen that day",
+      "Diabetes, [[neuropathy (loss of sensation)]] or [[poor circulation]] with cracks: do not treat the cracks, and refer her to a podiatrist",
+      "Cracks with peeling and itching over the whole sole or between the toes: suspected [[athlete's foot]], refer her to a pharmacist or her GP"
+    ],
+    "why": "<b>Why:</b> a deep crack is an opening in the skin, and bacteria from water and tools get in through it. For a client with diabetes, a crack in the heel is one of the conditions that needs prompt care from a health professional, so it does not turn into a wound.",
+    "adapt": [
+      "Darker skin (Fitzpatrick IV–VI): gentle smoothing only, with no rubbing on the side edges of the heel",
+      "Pregnancy and breastfeeding: fine. In the stricter column if her feet are swollen"
+    ]
+  },
+  "adjust": {
+    "intro": "With cracks, the difference between the groups is how much you touch the edges and how fast. Decide the group from the forms, the heel check and the [[Fitzpatrick scale]]. When in doubt, work in the stricter column, and do not touch a crack that looks deep at all.",
+    "who": {
+      "s": "Many cracks, thin skin, blood-thinning medicines, darker skin (Fitzpatrick IV–VI), pregnancy, older age.",
+      "m": "A few shallow, dry cracks in a healthy client.",
+      "r": "A few shallow cracks in thick hard skin, in a regular client whose skin responds well."
+    },
+    "rows": [
+      [
+        "Softening",
+        "No soaking, cream or a gentle softener for a short time",
+        "A short soak or softener",
+        "A short soak or softener"
+      ],
+      [
+        "Smoothing the edges",
+        "One or two passes with a fine file",
+        "A fine file until the edges are smooth",
+        "A fine file, on the surrounding hard skin too"
+      ],
+      [
+        "E-file",
+        "None",
+        "Not next to the crack",
+        "Only on hard skin away from the crack"
+      ],
+      [
+        "Sealing",
+        "A rich ointment and a sock",
+        "A rich cream and a sock",
+        "A rich cream"
+      ],
+      [
+        "Interval at first",
+        "3 weeks",
+        "2–3 weeks",
+        "2 weeks"
+      ],
+      [
+        "Once the cracks have closed",
+        "Every 4–6 weeks",
+        "Every 4–6 weeks",
+        "Every 4–6 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> every pass of the file next to a crack stretches the edges. On thin or darker skin this can deepen the crack or leave a mark ([[PIH]]). The edges need to be smooth, not thin."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When she books",
+        "Ask whether there is blood or pain in the cracks. If there is, refer her before you book."
+      ],
+      [
+        "Before you start",
+        "Consultation form and nail form. Ask about diabetes, circulation and medicines."
+      ]
+    ],
+    "why": "<b>Why when she books:</b> a bleeding crack is not treated in a salon. It is better for the client to see a podiatrist first than to find this out in the chair."
+  },
+  "equipment": [
+    "A foot bath with a [[single-use foot bath liner]], or a professional softener with a wrap",
+    "A fine [[foot file]] with single-use pads",
+    "A torch or a good lamp for checking how deep the crack is",
+    "A rich heel cream, an ointment based on petroleum jelly, single-use cotton or plastic socks",
+    "Towels, disposable paper, gloves, sterile gauze and a skin antiseptic"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the feet",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. The client sits in the chair with her feet resting on a clean towel on the footrest. In good light, check the foot from above and below, the heel, between all the toes (spread them gently with your fingers), every nail, and the lower leg up to the knee.",
+      "why": "<b>Why check before the water:</b> after soaking the skin is white and soft, and a small wound, a crack or peeling between the toes is almost invisible. What you find now decides whether you treat, how, or whether you refer.",
+      "check": "The forms are complete and signed. There is no wound, bleeding crack, open blister, white peeling between the toes, thick or discoloured nail, red nail side, or shaving cuts on the lower leg.",
+      "stop": "You find something on the \"when not to treat\" list: do not start. Explain to the client what you saw and who to see, and write it on her record card."
+    },
+    {
+      "title": "Checking every crack",
+      "text": "Light the heel from close up. Open each crack gently between two fingers, without pulling. Look at the bottom: white or yellow and dry is a shallow crack. Pink, red, moist or bleeding is a deep crack. Ask whether it hurts.",
+      "why": "<b>Why open it gently:</b> from the outside all cracks look the same. Only the bottom shows whether there is live skin there, and then it is a wound.",
+      "check": "All the cracks are dry, with a white or yellow bottom, and do not hurt.",
+      "stop": "One crack is pink, red, moist, bleeding or painful: do not treat that heel. Explain and refer her to a podiatrist."
+    },
+    {
+      "title": "A short softening",
+      "text": "A short soak in lukewarm water in a foot bath with a liner, or a professional softener only on the hard skin around the cracks, with a wrap, following the manufacturer. Do not put softener into the cracks.",
+      "why": "<b>Why not inside the crack:</b> the softener is meant for dead skin. Inside a crack it can sting and irritate the skin at the bottom.",
+      "check": "The edges have softened slightly.",
+      "stop": "The client feels stinging inside a crack: rinse and dry."
+    },
+    {
+      "title": "Smoothing the edges of the crack",
+      "text": "Dry the heel. Your non-working hand holds the heel and pushes the skin slightly towards the crack, so the crack closes rather than opens. A fine [[foot file]] goes over the edges along the length of the crack, in short strokes with light pressure, not across it. Do not go into the crack.",
+      "why": "<b>Why along and not across:</b> a movement across it catches on the lip of the crack and pulls it outwards, like tearing paper. Along the crack, the lip rounds off and becomes smooth.",
+      "check": "The edges of the crack are smooth and flat, with no high, hard lip.",
+      "stop": "The crack opens, pink or blood appears: stop, press with sterile gauze, apply antiseptic and refer her."
+    },
+    {
+      "title": "Smoothing the hard skin on the rest of the heel",
+      "text": "On the surrounding hard skin, away from the cracks, carry on in long strokes following 20.1, and leave a protective layer.",
+      "why": "<b>Why around it too:</b> thick hard skin at the rim of the heel is what tears. When it is thinner and more flexible, it stretches as she walks instead of cracking.",
+      "check": "The whole heel feels smooth and is an even colour.",
+      "stop": "The skin is pink, warm or shiny: stop."
+    },
+    {
+      "title": "Sealing",
+      "text": "Wipe off the dust with a damp towel and dry. Apply a generous layer of rich cream over the whole heel and the edges, and on top of it, in the stricter column, a thin layer of ointment. Put on a single-use sock for a few minutes while you work on the nails.",
+      "why": "<b>Why seal:</b> cream brings in moisture, and ointment locks it into the skin. That way the edges stay soft, and do not dry out and tear again.",
+      "check": "The heel is shiny and soft, and the edges are flexible when you press on them."
+    },
+    {
+      "title": "Teaching a home routine",
+      "text": "Show the client on her own heel: after a shower, dry, apply a rich cream with a little ointment on top, and put on a cotton sock for sleep. Suggest shoes with a closed heel for this period.",
+      "why": "<b>Why a closed shoe:</b> in a shoe that is open at the back, the heel spreads sideways at every step, and the edges stretch and tear.",
+      "check": "The client repeats the routine back in her own words.",
+      "stop": "The client says the cracks bleed at home: refer her to a podiatrist and do not book a follow-up with you until they have closed."
+    },
+    {
+      "title": "After the client: foot bath, tools and log",
+      "text": "The liner from the foot bath goes into the bin, and you wipe and disinfect the foot bath following 20.19. Metal tools go into a closed container marked \"used\". Then clean them with soap, water and a brush, rinse, dry with disposable paper, and pass them on for [[high-level disinfection]] or [[sterilisation]] according to the type of contact. File, abrasive pads, orange stick and separators go into the bin, or to the client.",
+      "why": "<b>Why clean first:</b> disinfectant does not get through skin residue. A tool that has not been cleaned is not really disinfected, even if it sat in the container. A tool that had blood on it goes for sterilisation in every case.",
+      "check": "The foot bath is dry and recorded in the [[cleaning log]], the used tools are in the closed container, and the station is ready for the next client."
+    }
+  ],
+  "after": {
+    "items": [
+      "Rich cream and a little ointment on the heel every evening, with a cotton sock",
+      "Do not scratch, pull or cut skin from the cracks",
+      "Shoes closed at the back until the cracks have closed",
+      "A crack that starts to bleed, hurt or go red: see a podiatrist or her GP, do not wait for the next visit"
+    ],
+    "why": "<b>Why:</b> a shallow crack closes when the skin stays soft and is not stretched. Pulling and scratching open it again, and then it is already a wound."
+  },
+  "doctor": "Refer her to her GP or an HCPC-registered [[podiatrist]] if you see: a crack that bleeds, hurts, or shows pink or red skin. Redness, heat, swelling or discharge around a crack (the same day, or NHS 111 if she cannot be seen that day). Cracks in a client with diabetes or poor circulation. Peeling and itching over the whole sole. Cracks that do not improve after a few weeks of cream.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 2–3 weeks until the cracks have closed, then an ordinary pedicure every 4–6 weeks."
+      ],
+      [
+        "Records you must keep",
+        "How many cracks, where, depth in words (shallow or deep), and what you advised. Photos only with written consent."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> this way you can see whether the cracks are closing or getting deeper, and when to stop and refer."
+  },
+  "tip": "Many clients come in when a crack already hurts. Before summer, remind your regular clients to start a rich heel cream before they switch to sandals. Prevention here is easier than any treatment.",
+  "glossary": [
+    [
+      "heel fissure",
+      "A tear in hard, dry skin at the rim of the heel. A shallow, dry crack is cosmetic. A deep, painful or bleeding crack is a wound, and you refer it."
+    ],
+    [
+      "hard skin (callus)",
+      "A thick, slightly yellow layer of dead skin where the foot is pressed or rubbed, such as the heel and the ball of the foot. In a cosmetic pedicure you smooth it with a file, you do not cut it."
+    ],
+    [
+      "podiatrist",
+      "A health professional registered with the Health and Care Professions Council (HCPC) who treats problems of the foot: corns, ingrown toenails, fungal infection, wounds and the diabetic foot. In the UK \"podiatrist\" and \"chiropodist\" are protected titles. A beauty therapist never presents herself as either."
+    ],
+    [
+      "neuropathy (loss of sensation)",
+      "Nerve damage that reduces feeling in the feet. Common with diabetes. The client does not feel heat, a cut or pressure, so she can be injured without knowing."
+    ],
+    [
+      "poor circulation",
+      "Blood reaching the feet slowly. Signs: cold, pale or bluish feet, thin, shiny skin, wounds that heal slowly. A small wound here heals badly."
+    ],
+    [
+      "athlete's foot",
+      "A fungal infection of the skin, mainly between the toes: white peeling, cracks, itching and sometimes a smell. It is contagious. Refer her to a pharmacist or her GP, and do not treat the area."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin hard rubbing or a scratch more easily leaves a dark mark."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after rubbing, an injury or irritation of the skin. Common on darker skin and can last for months, including on the top of the foot and the ankle."
+    ],
+    [
+      "single-use foot bath liner",
+      "A plastic liner that lines the foot bath and is thrown away after every client. The water does not touch the bath itself."
+    ],
+    [
+      "foot file",
+      "A wide file with a handle for hard skin. Best used with single-use abrasive pads that stick onto a metal base and are changed for every client."
+    ],
+    [
+      "high-level disinfection",
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as toenail clippers and pushers. Clean the tool with soap, water and a brush before you disinfect it."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria, viruses and spores, in an autoclave or a dry heat oven. Required for every tool that has penetrated the skin or had blood on it. The tools are packed in a pouch with a date and a colour indicator."
+    ],
+    [
+      "cleaning log",
+      "A sheet or file where you record, after every client, when the foot bath was cleaned and disinfected, with what and by whom. In an inspection it shows the procedure is really carried out."
+    ]
+  ],
+  "purpose": "To smooth the edges of the hard skin around dry, shallow cracks in the heel, seal in moisture, and refer any crack that is already a wound.",
+  "sources": [
+    "DermNet: diabetic foot ulcer, reduced sensation, ulcer inside hard skin, prompt treatment of cracks and athlete's foot",
+    "California Board of Barbering and Cosmetology: advice on safe pedicures, smoothing rather than removing hard skin, ban on razor tools for hard skin (for comparison, not UK law)",
+    "Ministry of Health uniform specification for item 1.4a (Israel; manicure and pedicure): foot baths, single-use liners, disinfection and sterilisation",
+    "General professional knowledge of pedicure technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Dead skin only"
+    ],
+    [
+      "Skin types",
+      "Dry, thickened heel"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Fine, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Every 2–3 weeks at first"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Filing across the crack",
+      "File along it, and push the skin towards the crack so it closes."
+    ],
+    [
+      "Cleaning inside the crack with a tool",
+      "Do not go into the crack. It closes from the outside when the edges are soft."
+    ],
+    [
+      "Treating the heel when one of the cracks is pink or bleeding",
+      "A heel with a deep crack is not treated by you. Refer her."
+    ],
+    [
+      "Cream without sealing",
+      "A rich cream with ointment on top, and a sock for sleep."
+    ],
+    [
+      "Not asking about diabetes",
+      "Cracks in the heel in a client with diabetes go to a podiatrist."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I am checking every crack. If there is a deep one, it is already a wound, and I will refer you to a podiatrist before we treat it.\""
+    ],
+    [
+      "During",
+      "\"I am only smoothing the edges. I do not go inside the crack.\""
+    ],
+    [
+      "After",
+      "\"Cream every evening, a little ointment on top and a sock. And if a crack starts to bleed, go straight to a podiatrist.\""
+    ]
+  ]
+}

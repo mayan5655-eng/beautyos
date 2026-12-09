@@ -1,0 +1,304 @@
+{
+  "id": "06-19-phytic-brightening",
+  "chapter": 6,
+  "chapterTitle": "Chemical peels",
+  "number": "6.19",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Combined phytic peel for brightening",
+  "subtitle": "A gentle blend with phytic acid for brightening sensitive skin: several acids at low concentrations, and the product neutralises itself.",
+  "tags": [
+    "Depth: very superficial",
+    "40–45 minutes",
+    "All skin tones",
+    "Course: 4–5 treatments"
+  ],
+  "what": {
+    "text": "[[phytic acid]] is an acid with a large molecule that is an antioxidant and brightens. In professional blends it comes together with fruit acids such as glycolic, lactic and mandelic, each at a low concentration. The blend works gently and stops working by itself ([[self-neutralising]]).",
+    "why": "<b>Why this suits sensitive skin with marks:</b> on this kind of skin, irritation creates a new mark. A gentle blend that brightens without irritating is a way to treat a mark without creating another. According to professional recommendations, it is used twice a month, for 4–5 treatments."
+  },
+  "suits": [
+    "Uneven tone in sensitive skin",
+    "Mild marks after sun or after spots, on skin that reddens easily",
+    "Darker skin with a tendency to marks",
+    "A client who reacted badly to a stronger brightening peel"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no peel. Offer a gentle classic facial until breastfeeding has finished",
+      "Symmetrical patches on the cheeks, forehead or above the lip ([[melasma]]): switch to protocol 6.30",
+      "A mark that changes shape or colour, itches or bleeds: refer to a doctor",
+      "Isotretinoin tablets for acne in the last six months. They thin the skin a great deal",
+      "An active herpes sore (cold sore on the lip): do not treat until it has fully healed. If the client gets recurring cold sores, suggest she asks a doctor about prevention before a peel around the mouth, because the peel can trigger an outbreak",
+      "Open wounds, sunburn, inflammation or infection in the area (fungal infection, impetigo, warts)",
+      "Waxing in the area in the last week, injections in the last week, or laser, a peel or microdermabrasion in the last two weeks",
+      "Vitamin A creams (retinol or a prescription cream) in the last week, and on darker skin in the last two weeks. They already exfoliate the skin by themselves",
+      "Skin that is tanned right now, or a sunny holiday in the next two weeks"
+    ],
+    "why": "<b>Why:</b> even a gentle blend contains fruit acids. And you do not work on a mark when it is not yet clear what it is."
+  },
+  "adjust": {
+    "intro": "Decide the group by the [[Fitzpatrick scale]], the sensitivity of the skin and the tendency to marks. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Fitzpatrick IV–VI, or skin that reddens and is left with a mark after any irritation.",
+      "m": "Fitzpatrick II–III, slightly sensitive skin with mild marks.",
+      "r": "Fitzpatrick I–II, skin that is not sensitive, choosing the blend because of the marks."
+    },
+    "rows": [
+      [
+        "Home preparation beforehand",
+        "4 weeks",
+        "2–3 weeks",
+        "2 weeks"
+      ],
+      [
+        "Patch test",
+        "Always, 48 hours before",
+        "At the first treatment",
+        "At the first treatment"
+      ],
+      [
+        "Stopping retinol beforehand",
+        "14 days",
+        "7 days",
+        "7 days"
+      ],
+      [
+        "First treatment",
+        "One layer, the manufacturer's shortest time",
+        "One layer, the manufacturer's shortest time",
+        "One layer, the manufacturer's shortest time"
+      ],
+      [
+        "Layers later on",
+        "One",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Endpoint",
+        "By the clock, before any pink",
+        "End of the time or the first pink",
+        "End of the time or slight pink"
+      ],
+      [
+        "Interval",
+        "3 weeks",
+        "2 weeks",
+        "2 weeks"
+      ],
+      [
+        "Season",
+        "November to March only",
+        "Autumn and winter preferred",
+        "All year, with strict protection"
+      ]
+    ],
+    "why": "<b>Why you watch the clock even with a self-neutralising product:</b> \"self-neutralising\" means the acid weakens over time, not that it cannot irritate. On sensitive skin you still stop by the time and by the skin."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the course",
+        "SPF 50 every morning, reapplied at midday. In the evening, a gentle brightening home product as [[preparation (priming)]]."
+      ],
+      [
+        "Starting photo",
+        "In the same lighting and from the same distance, without make-up. Repeat it at treatment 3 and at the end."
+      ]
+    ],
+    "why": "<b>Why:</b> brightening is a slow process. Without a photo it is hard to show the client that she is making progress."
+  },
+  "equipment": [
+    "Professional blend with phytic acid and fruit acids, up to 30% total acids (according to the manufacturer's instructions)",
+    "Gentle cleanser, a degreasing product, petroleum jelly, eye pads",
+    "Brush or gauze, timer",
+    "Gentle brightening serum, calming cream, SPF 50"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "photo-consent"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and photos",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Ask when the marks appeared and what makes them worse. Symmetrical patches: switch to protocol 6.30. Take a \"before\" photo in the same lighting at every treatment (with the {{form:photo-consent}}).",
+      "check": "The form is complete and signed, nothing on the \"when not to treat\" list applies, and the \"before\" photo has been taken. The marks are not symmetrical.",
+      "stop": "Symmetrical patches (melasma): switch to protocol 6.30. A mark that changes shape, itches or bleeds: refer to a doctor."
+    },
+    {
+      "title": "Cleansing and degreasing",
+      "text": "Cleanse twice, degrease and pat dry.",
+      "check": "The skin is clean, oil-free and patted dry."
+    },
+    {
+      "title": "Protection",
+      "text": "Petroleum jelly on the sides of the nose, the corners of the mouth and the lip line, damp pads over the eyes.",
+      "illustration": "face-protect.svg",
+      "check": "Petroleum jelly on the sides of the nose, the corners of the mouth and the lip line, and pads over the eyes."
+    },
+    {
+      "title": "Application to the whole face",
+      "text": "One thin, even layer: forehead, nose and chin, then the cheeks. Do not add \"a little extra\" on the marks. Timer.",
+      "illustration": "face-order.svg",
+      "why": "<b>Why no extra on the mark:</b> on sensitive skin, extra product on the mark irritates it and leaves it darker.",
+      "check": "One thin, even layer on the whole face, with no extra on the marks."
+    },
+    {
+      "title": "Monitoring",
+      "text": "Expect gentle tingling. Watch the skin and the clock. Ask: \"How much does it sting, from 0 to 10?\"",
+      "illustration": "endpoint-scale.html",
+      "why": "<b>Rule:</b> pink that gets stronger or stinging above 6: remove, even if the product \"neutralises itself\".",
+      "check": "Gentle tingling, the skin and the clock.",
+      "stop": "Pink that gets stronger or stinging above 6: remove, even if the product neutralises itself."
+    },
+    {
+      "title": "Removal and protection",
+      "text": "Remove according to the manufacturer, rinse with cool water, then a gentle brightening serum, calming cream and SPF 50.",
+      "check": "Gentle brightening serum, calming cream and SPF 50."
+    }
+  ],
+  "after": {
+    "items": [
+      "SPF 50 every morning, and every two hours outdoors. A wide-brimmed hat",
+      "48 hours: no sauna, strenuous exercise or hot water",
+      "No acids or retinol for 5–7 days, then back to the home routine",
+      "No scratching and no picking"
+    ],
+    "why": "<b>What to expect:</b> almost no peeling. The change in tone, when it appears, is gradual and builds up over the course. Compare with photos."
+  },
+  "doctor": "A new mark that appeared after the treatment and has not lightened within two weeks, a mark that changes shape, a rash, or burning that has not passed within 24 hours. Record it, photograph it and refer to a dermatologist.",
+  "series": {
+    "cards": [
+      [
+        "4–5 treatments",
+        "Twice a month, in autumn and winter"
+      ],
+      [
+        "Home routine",
+        "A gentle brightener in the evening and SPF 50 in the morning, even after the course"
+      ]
+    ],
+    "why": "<b>Records you must keep:</b> product, time, reaction, and photos at treatments 1, 3 and 5."
+  },
+  "tip": "UK prerequisites: England plans to bring this peel into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Before you offer it, see Working in England (1.23) at the front of the book. On sensitive skin with marks, the right decision is sometimes to stop early. A mark that lightens slowly is better than a new mark created by an \"effective\" peel.",
+  "glossary": [
+    [
+      "phytic acid",
+      "An acid with a large molecule, from seeds and grains. It is an antioxidant and brightens, and it appears in gentle blends that neutralise themselves."
+    ],
+    [
+      "self-neutralising",
+      "A product that stops working by itself after a set time, without a neutralising solution. You still rinse or remove it according to the manufacturer."
+    ],
+    [
+      "melasma",
+      "Symmetrical brown patches on the cheeks, forehead or above the lip, linked to hormones and sun. They react badly to any irritation and come back easily, so they are treated only very gently."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "preparation (priming)",
+      "A home routine for a few weeks before the treatment that gets the skin ready for acid and lowers the risk of pigmentation marks."
+    ],
+    [
+      "SPF 50",
+      "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "A strong acne medicine taken as tablets. It thins the skin, so no peels for six months after it."
+    ],
+    [
+      "patch test",
+      "Applying a little of the product to a small spot, usually near the jawline or behind the ear, and checking after 48 hours (or the manufacturer's time, if longer) that there is no redness, itching or swelling."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Indian Pigmentary Expert Group, melasma consensus (PMC5724304)",
+      "url": "https://europepmc.org/article/PMC/PMC5724304"
+    },
+    {
+      "title": "Castillo & Keri 2018, Chemical peels in the treatment of acne (PMC6053170)",
+      "url": "https://europepmc.org/article/PMC/PMC6053170"
+    },
+    {
+      "title": "Khunger, Prevention of complications in chemical peeling (PMC3047741)",
+      "url": "https://europepmc.org/article/PMC/PMC3047741"
+    },
+    {
+      "title": "EU SCCNFP opinion on alpha-hydroxy acids (salon products up to 30%, pH 3.0)",
+      "url": "https://ec.europa.eu/health/archive/ph_risk/committees/sccp/documents/out121_en.pdf"
+    },
+    {
+      "title": "Dermalogica, How to take care of your skin after a peel",
+      "url": "https://pro.dermalogica.com/wp-content/uploads/2021/02/how-to-take-care-of-your-skin-after-a-peel.pdf"
+    }
+  ],
+  "purpose": "To even out tone and brighten mild marks on sensitive skin, with a gentle blend of acids at low concentrations.",
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "40–45 minutes"
+    ],
+    [
+      "Depth",
+      "Very superficial"
+    ],
+    [
+      "Skin types",
+      "All skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No peel"
+    ],
+    [
+      "Frequency",
+      "Twice a month, 4–5 treatments"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Adding \"a little extra\" on the marks",
+      "One even layer. Extra product on the mark irritates and darkens it."
+    ],
+    [
+      "Relying on the product neutralising itself",
+      "Pink that gets stronger or stinging above 6: remove in any case."
+    ],
+    [
+      "Treating melasma with this protocol",
+      "Symmetrical patches: switch to protocol 6.30."
+    ],
+    [
+      "Stopping the home routine at the end of the course",
+      "A gentle brightener in the evening and SPF 50 in the morning, even after the course."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This is a gentle blend. Your skin tone evens out gradually, over several treatments.\""
+    ],
+    [
+      "During",
+      "\"There should be gentle tingling. If it gets stronger, tell me.\""
+    ],
+    [
+      "After",
+      "\"SPF 50 every morning and a wide-brimmed hat. No scratching and no picking.\""
+    ]
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "id": "03-16-bubble-mask",
+  "chapter": 3,
+  "chapterTitle": "Classic facials (building blocks)",
+  "number": "3.16",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Self-foaming bubble mask",
+  "subtitle": "A mask that foams by itself on the skin and forms tiny bubbles. For dull, congested city skin: a clean, fresh feel, with no rubbing.",
+  "tags": [
+    "Depth: skin surface only",
+    "15–20 minutes",
+    "Dull, oily and combination skin",
+    "Within a treatment"
+  ],
+  "what": {
+    "text": "A mask you apply in a thin layer to clean, dry skin. After a short time it starts to foam by itself and forms tiny bubbles, with a tickling feeling and a soft crackling sound. You do not massage it. Leave it until the bubbles settle, following the manufacturer's instructions, and remove it with water.",
+    "why": "<b>Why it works:</b> the foam lifts traces of oil and dirt from the surface of the skin and leaves a clean feel. Skincare companies use it for dull, congested skin. The main result is freshness and the experience. It does not replace a deep cleanse or extractions."
+  },
+  "suits": [
+    "Dull, tired city skin",
+    "Oily or combination skin with congested pores",
+    "A client who enjoys a treatment that feels like an experience",
+    "Darker skin (types IV–VI on the [[Fitzpatrick scale]]) and pregnancy"
+  ],
+  "contra": {
+    "items": [
+      "An active herpes sore (cold sore on the lip): postpone until it has fully healed",
+      "Infected skin, an open wound or a rash you cannot identify: do not treat, and refer to a doctor",
+      "A mole or spot that has changed in shape, colour or size: do not touch it, and refer to a doctor",
+      "A known allergy to an ingredient in the mask: choose a different mask",
+      "Sensitive skin, [[rosacea]] or a damaged [[skin barrier]]: no. Use a calming mask instead (3.12)",
+      "Skin straight after a lot of extractions, a peel or a device: not in the same treatment"
+    ],
+    "why": "<b>Why:</b> the foam and the ingredients that create it act on the surface of the skin. On sensitive or open skin they irritate and sting.",
+    "adapt": [
+      "A new client, or skin that has not tried this mask: a [[patch test]] on a small area first",
+      "A client who is startled by sensations: explain the tickling and the sound beforehand"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group using the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin that tends to mark after irritation, thin skin, pregnancy and breastfeeding.",
+      "m": "Normal to oily skin, with no sensitivity.",
+      "r": "Thick, oily skin that has already had this mask."
+    },
+    "rows": [
+      [
+        "Patch test",
+        "Yes, beforehand",
+        "At the first treatment",
+        "No, if she has had it before"
+      ],
+      [
+        "Layer",
+        "Very thin",
+        "Thin",
+        "Thin"
+      ],
+      [
+        "Areas",
+        "The T-zone only",
+        "The whole face except the eyes",
+        "The whole face except the eyes"
+      ],
+      [
+        "Time",
+        "Following the manufacturer, at the lower end",
+        "Following the manufacturer",
+        "Following the manufacturer"
+      ],
+      [
+        "Afterwards",
+        "Calming mask",
+        "Moisture",
+        "Moisture"
+      ]
+    ],
+    "why": "<b>Why only the T-zone in the stricter column:</b> you start where the skin is thick and oily, and widen the area only once you see the skin tolerates the mask."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Beforehand",
+        "Read the manufacturer's instructions: the time, the amount and whether the skin should be dry or damp."
+      ],
+      [
+        "The client",
+        "Explain beforehand what she will feel and hear."
+      ]
+    ],
+    "why": "<b>Why explain:</b> crackling near the ears with no explanation is startling, and a startled client does not enjoy the treatment."
+  },
+  "equipment": [
+    "Professional bubble mask",
+    "Mask brush",
+    "Damp pads for the eyes",
+    "Sponges and lukewarm water",
+    "Toner, moisturiser and sunscreen",
+    "Timer"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, forms and skin analysis",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. At the first treatment you complete the {{form:skin-assessment}} together. Ask: is your skin sensitive? Any reactions to products? Any recent treatments?",
+      "why": "<b>Why:</b> most problems happen because nobody asked. Medication, pregnancy and sensitivities change, so you ask at every visit, not only the first.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Sensitive skin, rosacea, or skin that has had a peel or a lot of extractions today: a different mask."
+    },
+    {
+      "title": "Patch test (following the column)",
+      "text": "A little mask on a small area at the side of the jaw for a short time. Remove it and check.",
+      "why": "<b>Why:</b> professional sources recommend testing a new mask on a sensitive client before applying it to the whole face.",
+      "check": "No redness and no burning.",
+      "stop": "There is a reaction: a different mask today."
+    },
+    {
+      "title": "Applying a thin layer",
+      "text": "On clean skin (and dry, if the manufacturer asks for it), a thin layer with a brush. Keep well away from the eyes, the lashes and the nostrils, because the foam rises and spreads.",
+      "why": "<b>Why keep away:</b> the foam grows and spreads beyond where you applied it. If you applied it close to the eye, it will reach the eye.",
+      "check": "The layer is thin, with a gap left around the eyes and nostrils.",
+      "stop": "The client feels burning: remove at once."
+    },
+    {
+      "title": "Waiting and watching",
+      "text": "Do not massage. Watch the foam and wipe away with gauze any foam that moves towards the eyes or nostrils. Wait until the bubbles settle, following the manufacturer.",
+      "why": "<b>Why not massage:</b> massage bursts the bubbles and stops the mask working.",
+      "check": "The foam has settled, and the client is relaxed.",
+      "stop": "Stinging that gets stronger, burning or redness: remove it."
+    },
+    {
+      "title": "Removal",
+      "text": "Remove with lukewarm water and sponges until nothing is left. Then toner.",
+      "why": "<b>Why remove it all:</b> traces of the mask keep acting on the skin and can irritate.",
+      "check": "No foam is left along the hairline or in the ears.",
+      "stop": "The skin is red: a cool compress and a calming mask."
+    },
+    {
+      "title": "Finish",
+      "text": "Moisturiser and sunscreen (3.22).",
+      "why": "<b>Why moisturise:</b> the mask cleanses, and every cleanse takes away a little of the skin's lipids.",
+      "check": "The skin is fresh, calm and protected."
+    }
+  ],
+  "after": {
+    "items": [
+      "Aftercare follows the full treatment",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why:</b> the mask on its own needs no special restrictions, but the steps before it do."
+  },
+  "doctor": "Refer to a doctor if: a rash, swelling or burning has not settled within 48 hours. There is widespread inflamed acne. A mole or spot has changed.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "As an add-on to a treatment, not at every visit. It suits skin that looks dull."
+      ],
+      [
+        "Records you must keep",
+        "The product name, the areas, the time and the reaction."
+      ]
+    ],
+    "why": "<b>Why not at every visit:</b> this is a mask for freshness and the experience. If the skin needs a deep cleanse, it needs 3.1."
+  },
+  "tip": "Do not sell the mask as a \"deep cleanse\" or as \"oxygen for the skin\". Say what it really is: a refreshing mask that feels fun. The client will enjoy it, and she will not be disappointed.",
+  "glossary": [
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ],
+    [
+      "skin barrier",
+      "The top layer of the skin, which keeps water in and irritants out. When it is damaged the skin stings, reddens and dries out."
+    ],
+    [
+      "patch test",
+      "Applying a little of a product to a small, hidden area and checking for a reaction before using it on the whole face."
+    ]
+  ],
+  "purpose": "To give dull, congested skin a clean, fresh feel, and to make the treatment an experience the client remembers.",
+  "sources": [
+    "Public treatment guides from international professional skincare companies (structure and order of steps only, no wording copied)",
+    "A comparison of more than 15 openly published professional protocols: the classic treatment order and usual timings"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "15–20 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Dull, oily, combination"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed"
+    ],
+    [
+      "Frequency",
+      "As needed"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Applying it close to the eyes and nostrils",
+      "Leave a gap, because the foam spreads."
+    ],
+    [
+      "Massaging the mask",
+      "Do not touch it, only wipe away foam that moves towards the eyes."
+    ],
+    [
+      "Using it on sensitive skin or after a lot of extractions",
+      "A calming mask instead."
+    ],
+    [
+      "Promising \"oxygen\" or a deep cleanse",
+      "Describe it as a refreshing mask."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This mask foams by itself. You will feel a tickle and hear a little crackling. That is normal.\""
+    ],
+    [
+      "During",
+      "\"I am wiping away the foam that is getting close to your eyes. Carry on resting.\""
+    ],
+    [
+      "After",
+      "\"Your skin is fresh and clean. Next time, if you would like a deep cleanse, we will do a full treatment.\""
+    ]
+  ]
+}

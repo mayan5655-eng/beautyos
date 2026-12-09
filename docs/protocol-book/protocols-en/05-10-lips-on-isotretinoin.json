@@ -1,0 +1,244 @@
+{
+  "id": "05-10-lips-on-isotretinoin",
+  "chapter": 5,
+  "chapterTitle": "Eye and lip area",
+  "number": "5.10",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Lips during isotretinoin",
+  "subtitle": "A client taking an acne medicine (isotretinoin) whose lips are cracked: only an occlusive, hydration and protection. No peeling, no rubbing and no waxing. And guidance on what to do at home.",
+  "tags": [
+    "Occlusive only",
+    "15–20 minutes",
+    "All skin types",
+    "As needed, throughout the course of the medicine"
+  ],
+  "what": {
+    "text": "[[isotretinoin]] is a prescription medicine for severe acne. It greatly reduces the oil in the skin, so the lips dry out and crack in almost everyone who takes it, and the whole skin becomes thin and easily injured. In this treatment you do not exfoliate at all: soften with water, seal with a thick layer of [[occlusive]], and teach the client a home routine.",
+    "why": "<b>Why it works:</b> the lip cannot make enough oil while she is on the medicine, so it needs an outer layer to stop the water escaping. Any exfoliation, even gentle, removes the thin layer that is left and injures the lip. During the medicine and for six months afterwards, an occlusive is the whole treatment."
+  },
+  "suits": [
+    "A client taking isotretinoin now, with dry, cracked lips",
+    "A client who finished the medicine in the last six months",
+    "As an add-on to a gentle, calming facial for the same client",
+    "All skin types"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: do not do this protocol. The medicine must not be taken in pregnancy, and a pregnant client with dry lips has a gentle classic facial (3.1) and lip hydration (5.9)",
+      "Swollen lips, a yellow crust, pus or a sore that does not heal: do not treat, and refer to a doctor",
+      "Active herpes: postpone (5.11)",
+      "Peels, scrubs, facial waxing, abrasion and needles: no, during the medicine and for six months afterwards"
+    ],
+    "why": "<b>Why:</b> during the medicine the skin is thin and easily injured, and any peeling or waxing can tear it. Signs of infection on the lip need a doctor, not another layer of balm.",
+    "adapt": [
+      "Very severe dryness that makes eating or talking difficult: advise the client to tell the doctor who prescribed the medicine",
+      "Cracks at the corners of the mouth: occlusive on the corners too, and if they do not heal, refer",
+      "Dry, irritated facial skin: only a calming, hydrating facial, with no extractions and no peeling"
+    ]
+  },
+  "adjust": {
+    "intro": "In this protocol there is no exfoliation in any column, because the medicine itself demands the caution. The columns decide only how gentle the touch is and what else is allowed in the facial. Use the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "During the medicine, cracked or bleeding lips, irritated facial skin, darker skin (Fitzpatrick IV–VI).",
+      "m": "During the medicine, dry lips with no open cracks.",
+      "r": "Finished the medicine a few months ago, and the lips are almost back to normal. Still no exfoliation until six months have passed."
+    },
+    "rows": [
+      [
+        "Exfoliation",
+        "No",
+        "No",
+        "No, until six months after finishing the medicine"
+      ],
+      [
+        "Softening",
+        "A damp, lukewarm pad, with no rubbing",
+        "A damp, lukewarm pad",
+        "A damp, lukewarm pad"
+      ],
+      [
+        "Occlusive",
+        "A thick layer, left on as long as possible",
+        "A thick layer",
+        "A generous layer"
+      ],
+      [
+        "Lip massage",
+        "None",
+        "None",
+        "Patting only"
+      ],
+      [
+        "Facial alongside this",
+        "Calming only, no extractions",
+        "Calming and hydrating, no extractions or peeling",
+        "Calming and hydrating, no peeling or waxing"
+      ]
+    ],
+    "why": "<b>Why no exfoliation in any column:</b> the rule of six months with no peels, waxing or abrasion after the medicine applies to every skin type. On darker skin a small wound on the lip can also leave darkening."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask when she started the medicine and when she is due to finish, and ask her to bring her own balm."
+      ],
+      [
+        "Before you start",
+        "An up-to-date {{form:general}}, with the dates of the medicine. Write the expected finishing date in her record."
+      ]
+    ],
+    "why": "<b>Why the finishing date:</b> you count six months from it. Until then there are no peels, facial waxing, abrasion or needles, even when the skin already looks normal."
+  },
+  "equipment": [
+    "Soft pads and lukewarm water",
+    "Petroleum jelly or a thick occlusive ointment, fragrance-free",
+    "Lip balm with no fragrance and no menthol",
+    "Balm with SPF 30 or higher",
+    "Disposable gloves",
+    "Home routine sheet"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment"
+  ],
+  "steps": [
+    {
+      "title": "Questions and a look",
+      "text": "Ask about the medicine and the dates, about herpes, and what she puts on her lips. Look at: cracks, bleeding, the corners of the mouth, swelling, crust.",
+      "why": "<b>Why the corners of the mouth:</b> in people taking this medicine the corners crack a lot. A crack in the corner that does not heal can become infected.",
+      "check": "No swelling, crust or pus.",
+      "stop": "Swelling, a yellow crust, pus or a sore that does not heal: do not treat, and refer."
+    },
+    {
+      "title": "Softening",
+      "text": "Gloves. Place a damp, lukewarm pad on the lips for a few minutes. Do not rub and do not remove flakes.",
+      "why": "<b>Why not remove flakes:</b> under every flake on a lip like this there is very thin skin. Removing it, even gently, opens a wound.",
+      "check": "The lips are soft and damp."
+    },
+    {
+      "title": "Thick occlusive",
+      "text": "Apply a thick layer of petroleum jelly or occlusive ointment over the whole lip and the corners. Leave it on as long as possible, for example during a calming facial.",
+      "why": "<b>Why thick and long:</b> the lip needs time under the layer to recover. A thin layer for a moment is not enough.",
+      "check": "The lips and the corners are well covered."
+    },
+    {
+      "title": "Removing the excess and protection",
+      "text": "Remove only the excess with a light touch, and apply a balm with sun protection on top.",
+      "why": "<b>Why protection:</b> the medicine makes the skin more sensitive to the sun, and the lips burn more easily too.",
+      "check": "The lips are protected."
+    },
+    {
+      "title": "Home routine",
+      "text": "Give her a sheet: thick occlusive at night, fragrance-free balm whenever the lip feels dry, balm with sun protection outdoors, and no licking, peeling or biting. Add: until six months after finishing the medicine, no peels, scrubs, facial waxing or needles, not at home either.",
+      "why": "<b>Why in writing:</b> the six-months-after rule also applies to what she does at home and in other salons. With a sheet in her hand she will remember.",
+      "check": "The client knows what to do, what she must not do, and until when."
+    }
+  ],
+  "after": {
+    "items": [
+      "Thick occlusive at night, and fragrance-free balm several times a day",
+      "Balm with SPF 30 or higher outdoors, reapplied about every two hours",
+      "No licking, peeling or biting",
+      "No peels, scrubs, facial waxing or needles until six months after finishing the medicine",
+      "Dryness that makes eating or talking difficult: tell the doctor who prescribed the medicine"
+    ],
+    "why": "<b>Why:</b> the skin is thin and sensitive throughout the medicine and in the months after it. What looks like a gentle treatment can tear it."
+  },
+  "doctor": "Refer to a doctor: swollen lips, a yellow crust, pus or pain that gets worse (suspected infection), cracks at the corners that do not heal, and severe dryness that makes eating or talking difficult. Questions about the dose of the medicine or stopping it: only to the doctor who prescribed it. It is not for you to advise on the medicine itself.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "As needed during the medicine, or as an add-on to a calming facial. The home routine is what matters most."
+      ],
+      [
+        "Records you must keep",
+        "The medicine, the start and finishing dates, the condition of the lips, what was done, and the date from which peels and facial waxing are allowed again (six months after finishing)."
+      ]
+    ],
+    "why": "<b>Why a date:</b> in a few months the client will ask for a peel or waxing. The date in her record will tell you straight away whether it is allowed."
+  },
+  "tip": "Put a reminder in her record for the date six months after she finishes the medicine, and send the client a message when it arrives. It is a good moment to go back to a full treatment plan together, and she will remember that you thought of her.",
+  "glossary": [
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "A prescription medicine for severe acne (e.g. Roaccutane). It dries the lips a great deal and thins the skin. It must not be taken in pregnancy. During the course and for six months afterwards there are no peels, facial waxing, abrasion or needles."
+    ],
+    [
+      "occlusive",
+      "A product that forms a layer on the skin and stops water escaping, such as petroleum jelly. During isotretinoin it is the whole lip treatment."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. I is the fairest, VI the darkest."
+    ]
+  ],
+  "purpose": "To ease cracked lips during isotretinoin with an occlusive only, without injuring the skin.",
+  "sources": [
+    "American Academy of Dermatology: isotretinoin, dry lips, avoiding waxing and peels",
+    "Medical literature on procedures during isotretinoin (2017): any relaxation of the rules is for a doctor to decide, not a salon",
+    "American Academy of Dermatology: chapped lips, occlusive ointment, sun protection"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "15–20 minutes"
+    ],
+    [
+      "Depth",
+      "Occlusive only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No. Offer a classic facial and lip hydration (5.9)"
+    ],
+    [
+      "Frequency",
+      "As needed, throughout the medicine"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "\"Just a gentle enzyme exfoliation\"",
+      "During the medicine and for six months afterwards: no exfoliation at all."
+    ],
+    [
+      "Removing flakes with a pad",
+      "Soften and seal. Do not remove."
+    ],
+    [
+      "Upper lip waxing during the medicine",
+      "No facial waxing until six months after."
+    ],
+    [
+      "Advising on the dose of the medicine",
+      "Questions about the medicine go only to the prescribing doctor."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"When did you start the medicine, and when are you due to finish? That decides what I am allowed to do.\""
+    ],
+    [
+      "During",
+      "\"I am not exfoliating anything. Your lips are very thin right now, so I am only softening and sealing.\""
+    ],
+    [
+      "After",
+      "\"Thick petroleum jelly at night, balm with sun protection during the day, and no facial waxing or peels until six months after you finish. I have written the date down for you.\""
+    ]
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "plasma",
+  "order": 7,
+  "lang": "en-GB",
+  "hideInEn": true,
+  "title": "plasma supplement",
+  "who": "Client",
+  "when": "Before every plasma treatment",
+  "intro": "Plasma treatment is given only after a doctor has examined the lesion and confirmed it is benign.",
+  "questions": [
+    {
+      "section": "Doctor's confirmation"
+    },
+    {
+      "q": "I have a doctor's written confirmation that the lesion is benign",
+      "type": "choice",
+      "options": [
+        "Yes, attached",
+        "No"
+      ],
+      "rule": "If the answer is \"No\": do not treat."
+    },
+    {
+      "section": "Before plasma"
+    },
+    {
+      "q": "Do you have a pacemaker or a metal implant?",
+      "type": "yesno",
+      "ifYes": "Do not treat."
+    },
+    {
+      "q": "Do you take blood thinners, or do you have a clotting disorder?",
+      "type": "yesno",
+      "ifYes": "Do not treat with plasma."
+    },
+    {
+      "q": "Do you have diabetes?",
+      "type": "yesno",
+      "ifYes": "Slow healing. Ask whether any earlier wound or treatment in the area has fully healed. Do not treat an area that has not healed."
+    },
+    {
+      "q": "Have you ever been left with dark marks after a wound or a burn?",
+      "type": "yesno",
+      "ifYes": "High risk of dark marks. Use the stricter column, or consider not treating."
+    },
+    {
+      "q": "Can you stay out of the sun and leave the scabs alone for 7–10 days?",
+      "type": "yesno",
+      "ifYes": "If not, postpone the treatment."
+    },
+    {
+      "section": "Declaration and signature"
+    },
+    {
+      "q": "I confirm that all the information I have given is true and complete, and that I will tell the therapist if anything changes before my next treatment. I consent to this health information being kept as described in the consultation form.",
+      "type": "choice",
+      "options": [
+        "I confirm"
+      ]
+    }
+  ]
+}

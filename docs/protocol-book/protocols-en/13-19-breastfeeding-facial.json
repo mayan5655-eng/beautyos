@@ -1,0 +1,254 @@
+{
+  "id": "13-19-breastfeeding-facial",
+  "chapter": 13,
+  "chapterTitle": "Special client groups",
+  "number": "13.19",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Facial while breastfeeding",
+  "subtitle": "A full facial for a breastfeeding woman, with a conservative product list: what is allowed, what is not, and why. Manual treatment only, no acids and no devices.",
+  "tags": [
+    "Depth: skin surface only",
+    "60 minutes",
+    "All skin types",
+    "Every 4–6 weeks"
+  ],
+  "what": {
+    "text": "While breastfeeding, the same strict rule applies as in pregnancy. The treatment itself is a classic facial (3.1) in the stricter column. The difference is in the choice of products: you work from a conservative list, and leave out ingredients that do not have enough information behind them for breastfeeding.",
+    "why": "<b>Why a conservative list:</b> for most cosmetic ingredients there are no studies in breastfeeding women. Some professional sources list breastfeeding as a contraindication to peels. The book does not allow [[retinoids]] while breastfeeding. When there is no information, choose simple, familiar ingredients."
+  },
+  "suits": [
+    "A breastfeeding woman, at any stage of breastfeeding",
+    "Dry, tired skin, or skin with spots, during breastfeeding",
+    "A regular client who wants to keep having treatments while breastfeeding",
+    "All skin tones"
+  ],
+  "contra": {
+    "items": [
+      "Pain, heat and redness in the breast, or a temperature: do not treat, and send her to a doctor. She contacts her GP or midwife the same day, or calls NHS 111",
+      "An active cold sore (herpes), an infection, an open wound or an unexplained rash: postpone",
+      "A mole or spot that has changed: do not touch it, and refer her to her GP"
+    ],
+    "why": "<b>Why:</b> pain and heat in the breast can be an inflammation (mastitis) that needs medical treatment quickly. That comes before any facial.",
+    "adapt": [
+      "She wants exfoliation: a gentle gommage, and an enzyme only after a conversation (13.17)",
+      "Marks from the pregnancy: protection (13.16), and treat them after breastfeeding",
+      "Spots: follow 13.15, the same rules",
+      "Tender or full breasts: semi-reclined, no pressure on the chest, and the option of a break to feed or express"
+    ]
+  },
+  "adjust": {
+    "intro": "While breastfeeding every column is within the strict rule: manual treatment only, no acids and no devices. The table only changes heat, pressure and time. Decide on the column by the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Marks from the pregnancy, darker skin (Fitzpatrick IV–VI), sensitive skin, the first weeks after the birth.",
+      "m": "Skin with no particular sensitivity and no marks.",
+      "r": "Oily, thick skin that has already had treatments while breastfeeding with no unusual reaction."
+    },
+    "rows": [
+      [
+        "Heat",
+        "A short lukewarm towel",
+        "A lukewarm towel",
+        "A lukewarm towel"
+      ],
+      [
+        "Exfoliation",
+        "A very gentle gommage",
+        "A gentle gommage. An enzyme after a conversation",
+        "A gommage. An enzyme after a conversation"
+      ],
+      [
+        "Extractions",
+        "Few",
+        "Only what comes out with gentle pressure",
+        "Only what comes out with gentle pressure"
+      ],
+      [
+        "Products on the neck and chest",
+        "None",
+        "Only above the collarbone",
+        "Only above the collarbone"
+      ],
+      [
+        "Scents",
+        "No essential oils and no fragrance",
+        "No essential oils",
+        "No essential oils"
+      ]
+    ],
+    "why": "<b>Why not on the chest:</b> a product applied to the chest can reach the baby's mouth at the next feed. Stay above the collarbone. There is not enough information on essential oils while breastfeeding, so leave them out."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Plan a break in case she needs to feed or express. You can suggest she feeds just before the treatment."
+      ],
+      [
+        "The product list",
+        "Prepare the products from the conservative list in advance, and check the ingredients of any product you are not sure about."
+      ]
+    ],
+    "why": "<b>Why feed before:</b> a full breast hurts when lying down, and a mum who has just fed is free for a relaxed hour."
+  },
+  "equipment": [
+    "Allowed: gentle cleansers, a gentle gommage, an enzyme (after a conversation), hyaluronic acid, glycerin, ceramides, clay masks, alginate and cream masks, a tinted mineral sunscreen",
+    "Not while breastfeeding: retinol and retinoids, acid peels of any kind, essential oils, strongly scented products",
+    "Magnifying lamp, lukewarm towels, gloves, gauze and skin antiseptic",
+    "Support pillows"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and the {{form:pregnancy}} (marking breastfeeding), and signs the {{form:treatment-consent}}. Complete the {{form:skin-assessment}}. Ask what she uses at home.",
+      "why": "<b>Why what she uses at home:</b> many women go back to a retinol cream after the birth without thinking about breastfeeding.",
+      "check": "There are no signs of inflammation in the breast, and her products have been checked.",
+      "stop": "Pain and heat in the breast, or a temperature."
+    },
+    {
+      "title": "Position",
+      "text": "Semi-reclined, a pillow under the knees, no pressure on the chest. A towel above the collarbone only.",
+      "why": "<b>Why:</b> a breastfeeding breast is sensitive to pressure, and lying flat can hurt.",
+      "check": "She is comfortable."
+    },
+    {
+      "title": "Cleansing, assessment and softening",
+      "text": "Cleanse gently, look under the lamp, and use warmth as the table says.",
+      "why": "<b>Why as the table says:</b> marks from the pregnancy get worse with heat, so in the stricter column use only a lukewarm towel.",
+      "check": "The condition of the skin is clear."
+    },
+    {
+      "title": "Exfoliation and extractions",
+      "text": "Exfoliate as the table says and as you agreed together. Gentle extractions with gloves and gauze.",
+      "why": "<b>Why an enzyme only after a conversation:</b> that is the rule in pregnancy and breastfeeding. Without a conversation, a gentle gommage only.",
+      "check": "The skin is soft, and the blockages come out easily.",
+      "stop": "Blood or pain: leave it."
+    },
+    {
+      "title": "Massage",
+      "text": "A relaxing massage (12.3) with a fragrance-free cream, on the face, and as the table says on the neck and shoulders too, not on the chest.",
+      "illustration": "face-passes.svg",
+      "why": "<b>Why the shoulders:</b> feeding in a bent-over position tightens the shoulders and neck.",
+      "check": "She relaxes."
+    },
+    {
+      "title": "Mask and moisture",
+      "text": "A mask from the list, moisturiser and a tinted mineral sunscreen. Wipe away any product left on the chest.",
+      "why": "<b>Why wipe it:</b> so that no product reaches the baby at the next feed.",
+      "check": "The skin is calm, and there is no product on the chest."
+    }
+  ],
+  "after": {
+    "items": [
+      "Tinted sunscreen every morning",
+      "At home: no retinol and no acids until she stops breastfeeding",
+      "Do not apply facial products to the chest"
+    ],
+    "why": "<b>Why until she stops breastfeeding:</b> the rule does not change with the baby's age. When breastfeeding ends, return to active ingredients gradually (13.17)."
+  },
+  "doctor": "Send her to a doctor at once if there is: pain, redness and heat in the breast, or a temperature. She contacts her GP or midwife the same day, or calls NHS 111. Also refer her to her GP for: acne with painful lumps, a rash that does not go, or a mole or spot that has changed.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 4–6 weeks throughout breastfeeding."
+      ],
+      [
+        "Records you must keep",
+        "Breastfeeding, the products used in the treatment, and what you advised her to stop."
+      ]
+    ],
+    "why": "<b>Why record the products:</b> if a question comes up, you can show exactly what you used and that each one is from the conservative list."
+  },
+  "tip": "Keep the conservative list printed next to your workstation. When a breastfeeding client asks \"And what about this serum?\", you can check the ingredients instead of answering from memory.",
+  "glossary": [
+    [
+      "retinoids",
+      "Vitamin A derivatives, such as retinol and prescription medicines. In this book: not in pregnancy or breastfeeding."
+    ],
+    [
+      "alginate mask",
+      "A mask made from seaweed powder mixed with water. It sets into a flexible layer and comes off in one piece. Calming and hydrating."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and tends to get marks after irritation."
+    ],
+    [
+      "melasma",
+      "Symmetrical brown patches, usually on the cheeks, forehead and upper lip. Linked to hormones, sun and light, and made worse by heat and irritation. In pregnancy it is also called \"the mask of pregnancy\"."
+    ]
+  ],
+  "purpose": "To give a breastfeeding woman a full facial with conservative products only.",
+  "sources": [
+    "Trivedi et al. 2017, safety of cosmetic procedures in pregnancy and breastfeeding (PMC5418954)",
+    "The background research for the peels chapter: breastfeeding as a contraindication to peels for some manufacturers, and no retinoids while breastfeeding",
+    "The book's pregnancy rule (owner's decision): a classic facial is allowed. No acids, no devices and no needles. Enzyme only after a conversation",
+    "The structure of facials for special client groups in the protocols of professional skincare companies (background research, no wording copied)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "60 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed throughout breastfeeding. The column depends on the skin"
+    ],
+    [
+      "Frequency",
+      "Every 4–6 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Not checking what she uses at home",
+      "Go through her products at every first treatment."
+    ],
+    [
+      "Applying product to the chest",
+      "Only above the collarbone."
+    ],
+    [
+      "A scented massage oil",
+      "No essential oils."
+    ],
+    [
+      "An acid peel \"because the baby is older now\"",
+      "The rule applies until breastfeeding ends."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"While you are breastfeeding I work from a conservative list of products. If you need to feed halfway through, we will stop.\""
+    ],
+    [
+      "During",
+      "\"I am not putting anything on your chest, only above the collarbone.\""
+    ],
+    [
+      "After",
+      "\"At home, no retinol and no acids until you finish breastfeeding. After that we will bring them back gradually.\""
+    ]
+  ]
+}

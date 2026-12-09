@@ -1,0 +1,322 @@
+{
+  "id": "15-03-upper-lip",
+  "chapter": 15,
+  "chapterTitle": "Waxing and sugaring",
+  "number": "15.3",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Upper lip",
+  "subtitle": "Removing hair above the upper lip in two halves, with hard wax. A small area with thin skin, where one big pull causes bruising.",
+  "tags": [
+    "Depth: skin surface",
+    "10 minutes",
+    "All skin types",
+    "When the hair grows back"
+  ],
+  "what": {
+    "text": "The wax wraps around the short hairs above the lip and pulls them out from the root. Work in two halves, right and left, and sometimes a small third piece in the middle. [[hard wax]] is preferred because it grips the hair more than the thin skin.",
+    "why": "<b>Why in halves:</b> under the lip there are teeth and gums, and the skin does not stretch well. Pulling the whole upper lip at once pulls the skin with the wax, which causes bruising and sharp pain."
+  },
+  "suits": [
+    "Dark or fair hair above the upper lip",
+    "Normal, oily or combination skin",
+    "Darker skin, in the stricter column",
+    "A client coming back after sugaring or threading"
+  ],
+  "contra": {
+    "items": [
+      "Broken, irritated or sunburnt skin, or a rash on the area: do not treat the area",
+      "Warts, [[molluscum]], spots with pus or a raised mole: skip the spot, and if they are spread out, do not treat",
+      "[[isotretinoin (e.g. Roaccutane)]] now or in the last six months, or prescription [[retinoids]] on the area: no wax (see 15.25 and 15.24)",
+      "Waxing on the same area in the last 24 hours, or an acid peel or microdermabrasion in the last few days: postpone until the skin is completely calm (see 15.24)",
+      "Chemotherapy, radiotherapy or treatment that suppresses the immune system: no waxing",
+      "Retinol or an [[AHA (alpha hydroxy acids)]] on the face in the last few days: postpone, or switch to threading or shaving. See 15.24",
+      "An active cold sore (herpes) on the lip: postpone until it has fully healed"
+    ],
+    "why": "<b>Why:</b> wax grips the skin too, not only the hair. On thin, broken or irritated skin it takes off a whole layer of skin, and over warts or an infection it spreads them across the whole area.",
+    "adapt": [
+      "[[rosacea]] or [[capillaries]] on the cheeks: only [[hard wax]] in small pieces, or sugar (15.34)",
+      "Pregnancy and breastfeeding: only after a conversation, with a small test spot and in the stricter column (see 15.26). The pill or hormone treatment: the skin is more sensitive, start with a small test spot",
+      "Diabetes, blood thinners, antibiotics or steroids recently: skin that is injured or bleeds easily. Small pieces and the stricter column (see 15.27)"
+    ]
+  },
+  "adjust": {
+    "intro": "First decide which group the client belongs to, by the [[Fitzpatrick scale]], the consultation form and what you see on the area. When in doubt, work in the stricter column. The first treatment always starts with care, in every column.",
+    "who": {
+      "s": "Darker skin ([[Fitzpatrick scale]] IV–VI), thin or sensitive skin, a tendency to marks or ingrown hairs, [[rosacea]] or [[capillaries]], pregnancy, and a client having her first wax.",
+      "m": "Fair to medium skin (Fitzpatrick II–III), with no particular sensitivity, who has been waxed before with no unusual reaction.",
+      "r": "Thick skin, a regular waxing client whose records you have, with no reaction at all in the past."
+    },
+    "rows": [
+      [
+        "Test beforehand",
+        "A small spot at the first treatment, and carry on only if the skin is calm",
+        "A small spot at the first treatment",
+        "Only if something has changed on the consultation form"
+      ],
+      [
+        "Wax temperature",
+        "At the low end of the manufacturer's range. Test on the wrist before every area",
+        "As the manufacturer says. Test on the wrist before you start",
+        "As the manufacturer says. Test on the wrist before you start"
+      ],
+      [
+        "Type of wax",
+        "Hard only",
+        "Hard",
+        "Hard, or thin soft wax"
+      ],
+      [
+        "Piece size",
+        "Three small pieces",
+        "Two halves",
+        "Two halves"
+      ],
+      [
+        "Going over the same spot again",
+        "No. Take out what is left with tweezers",
+        "No. Take out what is left with tweezers",
+        "No. Take out what is left with tweezers"
+      ],
+      [
+        "Restrictions afterwards",
+        "Two days with no sun, heat, exercise or friction",
+        "24 hours with no sun, heat or friction",
+        "24 hours with no sun, heat or friction"
+      ]
+    ],
+    "why": "<b>Why:</b> every pull irritates the skin. On darker skin irritation leaves a mark ([[PIH]]), on thin skin it lifts the skin, and on sensitive skin it stays red for days. So start gently, and step up only after you have seen how the skin reacted."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her not to shave or pluck the upper lip in the weeks before, and to come with no make-up on the area."
+      ],
+      [
+        "Before you start",
+        "Ask about cold sores in the past. Look at the lip in good light and check the direction of growth on each side."
+      ]
+    ],
+    "why": "<b>Why ask about cold sores:</b> pulling near the lip can trigger a cold sore in someone prone to them. A client like this knows in advance and can prepare."
+  },
+  "equipment": [
+    "Hard wax heated as the manufacturer says",
+    "Disposable spatulas sized for the area, a new spatula for every dip",
+    "Skin antiseptic, pre-wax oil and a wax residue remover",
+    "Disposable gloves and disposable couch roll",
+    "Disinfected tweezers and small scissors",
+    "A cold compress and a fragrance-free soothing product",
+    "Narrow spatulas for a small area"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "hair-removal",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and the {{form:hair-removal}}, and signs the {{form:treatment-consent}}. Ask directly about retinol, acids and acne creams on the face.",
+      "why": "<b>Why every time:</b> medicines, creams and the condition of the skin change from visit to visit. A new retinoid or acne tablets turn a normal wax into skin lifting.",
+      "check": "The form is complete and signed, and there is nothing from the \"when not to treat\" list.",
+      "stop": "The client is starting an acne medicine, is using a prescription product on the area, or is not sure what she is taking: no wax today."
+    },
+    {
+      "title": "Cleansing and antisepsis",
+      "text": "Wash your hands and put on disposable gloves. Clean the area above the lip with [[skin antiseptic]] and wait for it to dry completely. Remove any trace of lipstick or cream.",
+      "why": "<b>Why wait for it to dry:</b> the hygiene specification this book follows (1.16) calls for skin antisepsis before hair removal. On damp or oily skin the wax slides and does not grip the hair.",
+      "check": "The skin is clean and dry, with no cream, make-up or sweat on it.",
+      "stop": "You see an open wound, a rash, warts or spots with pus: skip the spot, and if it is spread over the whole area, do not treat today."
+    },
+    {
+      "title": "Testing the wax temperature",
+      "text": "Dip a new spatula. Test first on the inside of your own wrist, then on a small spot on the client. The temperature as the manufacturer says.",
+      "why": "<b>Why twice:</b> most waxing burns happen when the wax is too hot. Your wrist picks this up before the client is hurt, and the spot on her shows how her skin reacts.",
+      "check": "The wax is warm and pleasant, spreads easily and does not drip from the spatula.",
+      "stop": "The wax is too hot on your wrist or the client flinches: wait for it to cool and test again."
+    },
+    {
+      "title": "First half",
+      "text": "Apply a very thin layer of [[pre-wax oil]]. Apply [[hard wax]] in the direction the manufacturer gives, usually with the [[direction of growth]], and leave a thick edge you can grip. Wait for it to harden while it is still flexible. Ask the client to stretch her lip down over her teeth. Hold the skin taut with one hand ([[skin support]]) and pull with the other hand, fast, low and parallel to the skin, against the direction of growth. Press on the spot with your palm straight away.",
+      "why": "<b>Why stretch over the teeth:</b> this gives a flat, firm surface under the skin, and the wax comes off without pulling the lip. Pulling upwards lifts the skin with the wax and snaps the hair instead of pulling it out. Pressing straight afterwards calms the feeling of pain.",
+      "check": "The half is smooth, and the skin is not shiny or moist.",
+      "stop": "The skin is shiny, moist or sore in one spot: stop on this side and cool it."
+    },
+    {
+      "title": "Second half and centre",
+      "text": "The same on the other side. If hairs are left in the middle under the nose, a small separate piece in their own direction of growth.",
+      "why": "<b>Why a separate piece in the middle:</b> the hairs in the middle grow in a different direction from both sides. One pull for all of them snaps some.",
+      "check": "Both sides are symmetrical and there are no snapped hairs.",
+      "stop": "The client reports a sharp pain in the lip or you see blood: stop and press with clean gauze."
+    },
+    {
+      "title": "Stray hairs",
+      "text": "Take out single hairs that are left with disinfected tweezers. Do not apply wax again on a spot you have already done.",
+      "why": "<b>Why tweezers:</b> a second pass on thin skin like the upper lip is the quickest way to [[skin lifting]].",
+      "check": "No visible hairs are left."
+    },
+    {
+      "title": "Soothing and checking together",
+      "text": "Remove residue with wax remover, put a cool compress on if the skin above the lip is hot, and apply a fragrance-free soothing product. No make-up on the area until the evening.",
+      "why": "<b>Why fragrance-free:</b> the follicles are open after removal. Fragrance and alcohol get into them and sting, and sticky wax residue attracts dirt.",
+      "check": "The skin is free of residue, the redness is starting to settle, and the client has seen the result.",
+      "stop": "A spot that is shiny, moist or especially sore: this is [[skin lifting]]. Do not touch it again, cool it and cover it, and write it down."
+    }
+  ],
+  "after": {
+    "items": [
+      "No make-up, or lipstick that goes over the lip line, until the evening",
+      "24 hours with no sun, sauna, swimming pool, hot bath or exercise that makes you sweat",
+      "Do not scratch or touch the area. If you must, only with clean hands",
+      "24 hours with no fragrance, alcohol toner or exfoliation on the area",
+      "Redness and small bumps in the first few hours are a normal reaction and settle on their own",
+      "If you are prone to cold sores, watch for tingling in the lip over the next few days"
+    ],
+    "why": "<b>Why:</b> the follicles are open after removal. Heat, sweat and friction let bacteria into them, and that is usually what causes [[folliculitis]], not the wax itself."
+  },
+  "doctor": "Refer her to her GP, or NHS 111 if it is urgent, if any of these appear: spreading redness, pus, heat or large painful spots (possible infection). A blister after a burn that is bigger than a small spot. An itchy rash that spreads after the treatment (possible allergy to the wax). A lump or mole on the area that has changed. A cold sore that appears and does not improve within a few days.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "When the hair has grown back to a length the wax can grip, usually every few weeks."
+      ],
+      [
+        "Records you must keep",
+        "At every treatment: the area, the type of wax, the temperature as the manufacturer says, how the skin reacted and what you recommended for home. How many pieces you did on each side."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> at the next treatment you will know what the skin tolerated and what irritated it. If there is a complaint, the records are what protect you."
+  },
+  "tip": "If the client laughs or talks at the moment of the pull, the lip moves and the wax pulls skin. Ask her to take a deep breath, and pull as she breathes out. It also lowers the feeling of pain for her.",
+  "glossary": [
+    [
+      "hard wax",
+      "Wax that hardens on the skin and wraps around the hair. It grips the hair more than the skin, and is removed without a strip. Suits small, sensitive areas and short or thick hair."
+    ],
+    [
+      "molluscum",
+      "Small skin-coloured bumps with a tiny dip in the middle, caused by a virus. They spread by touch, and wax or thread spreads them across the whole area."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "An oral medicine for severe acne. It dries and thins the skin all over the body, even where no change can be seen."
+    ],
+    [
+      "retinoids",
+      "Vitamin A ingredients that speed up skin renewal: retinol in cosmetics, and stronger prescription products. Skin using them is thinner, and wax can lift it."
+    ],
+    [
+      "AHA (alpha hydroxy acids)",
+      "Acids that loosen the glue between dead skin cells, such as glycolic, lactic and mandelic acid. After a peel with them the skin is thinner and more sensitive to wax."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ],
+    [
+      "capillaries",
+      "Very fine blood vessels that show through the skin as red or purple lines, on the face or legs."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, inflammation or injury to the skin. Common on darker skin and can last for months."
+    ],
+    [
+      "skin antiseptic",
+      "A product that removes bacteria from the surface of the skin before the treatment. Apply it and wait for it to dry completely before you start."
+    ],
+    [
+      "pre-wax oil",
+      "A very thin layer of oil applied before hard wax. It separates the wax from the skin and lowers the chance of skin lifting."
+    ],
+    [
+      "direction of growth",
+      "The direction the hairs lean as they come out of the skin. Check it before applying, because it decides which way you apply and which way you pull."
+    ],
+    [
+      "skin support",
+      "Holding the skin taut with both hands, on either side of the wax, just before the pull. Skin that is not supported is pulled along with the wax, which causes pain, bruising and skin lifting."
+    ],
+    [
+      "skin lifting",
+      "When the wax takes off a layer of the skin itself, not only hair. The skin is left pink, shiny and sensitive, and sometimes moist. On darker skin it can leave a mark."
+    ],
+    [
+      "folliculitis",
+      "Inflammation at the opening of the hair follicle. It looks like small spots, red or white-headed, around the hairs. It usually appears a day or two after hair removal."
+    ]
+  ],
+  "purpose": "To remove the hair above the upper lip with no bruising, no skin lifting and without touching the lip itself.",
+  "sources": [
+    "Professional manufacturers' waxing guides (background research only, no wording copied): hard versus soft wax, testing the temperature on the wrist, supporting the skin",
+    "California Board of Barbering and Cosmetology waxing safety guidance: contraindications, no double dipping, gloves",
+    "Ministry of Health uniform specification for item 1.4a (Israel, 2026): skin antisepsis before hair removal, single-use wax, sugar and strips, disinfecting waxing equipment, gloves",
+    "Medical papers on infections after waxing and threading: warts, molluscum and folliculitis (abstracts 26203322, 33911422)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "10 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "When the hair grows back"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Pulling the whole upper lip at once",
+      "Two halves, and a small separate piece in the middle."
+    ],
+    [
+      "Applying wax again on the same side because two hairs are left",
+      "Finish with tweezers, not a second layer."
+    ],
+    [
+      "Forgetting to ask about acne cream",
+      "Ask about every cream on the face, including one used only at night."
+    ],
+    [
+      "Pulling upwards, towards the nose",
+      "Pull low and parallel to the skin, against the direction of growth."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"We will do this in two halves. That way it is gentler on the skin and hurts less.\""
+    ],
+    [
+      "During",
+      "\"Stretch your lip down over your teeth and take a deep breath. As I pull, I will press straight away.\""
+    ],
+    [
+      "After",
+      "\"No make-up above the lip until the evening. If you feel the tingle of a cold sore, let me know.\""
+    ]
+  ]
+}

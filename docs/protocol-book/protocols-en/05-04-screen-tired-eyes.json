@@ -1,0 +1,252 @@
+{
+  "id": "05-04-screen-tired-eyes",
+  "chapter": 5,
+  "chapterTitle": "Eye and lip area",
+  "number": "5.4",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Ritual for screen-tired eyes",
+  "subtitle": "A relaxing treatment for tired eyes after a day in front of a screen: cooling, relaxing touches around the eye and a forehead and temple massage. No active ingredient anywhere near the lashes.",
+  "tags": [
+    "Depth: gentle touch",
+    "20–30 minutes",
+    "All skin types",
+    "As needed"
+  ],
+  "what": {
+    "text": "A short ritual whose aim is relaxation: cooling the closed eyes, gentle touches on the bone around the eye, and a massage of the forehead, temples and jaw, where tension builds up in someone who has been focusing her eyes for hours. You use no active ingredients, and you apply nothing near the lash line.",
+    "why": "<b>Why it works:</b> after hours of concentrating on a screen, the muscles around the eyes, in the forehead and in the jaw are tight. Cold and a slow touch relax them, and the feeling of \"heavy\" eyes eases. This is a treatment for feeling good, not a treatment of the eye itself."
+  },
+  "suits": [
+    "Tired eyes and tension in the forehead after working at a computer",
+    "As a relaxing add-on while the mask is on in a facial",
+    "Sensitive skin, because there are no active ingredients",
+    "A client who is pregnant (in the stricter column, in a comfortable position)"
+  ],
+  "contra": {
+    "items": [
+      "A red, painful eye, discharge or a stye: do not treat, and refer to a doctor",
+      "Blurred vision, double vision or a strong new headache: do not treat, and refer to a doctor",
+      "Recent eye surgery: do not treat the area",
+      "Sensitivity to cold (cold allergy, Raynaud's phenomenon): no cooling"
+    ],
+    "why": "<b>Why:</b> ordinary eye tiredness passes with rest. Pain, blurring or redness are symptoms of the eye itself, and they need an eye doctor, not relaxation.",
+    "adapt": [
+      "Contact lenses: take them out before the treatment",
+      "Botulinum toxin (Botox) in the forehead or at the corner of the eye: do not massage the area until the clinic's aftercare period is over (2.13)",
+      "Constant dryness in the eyes: treat, and recommend a check with an eye doctor or optometrist"
+    ]
+  },
+  "adjust": {
+    "intro": "There are no active ingredients here, so the difference between the columns is mainly in pressure and cold. Use the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Thin skin or visible capillaries, [[rosacea]], darker skin (Fitzpatrick IV–VI), pregnancy and breastfeeding, sensitive eyes.",
+      "m": "Normal skin with no sensitivity.",
+      "r": "Thick skin, a client who likes a deeper touch on the forehead and jaw."
+    },
+    "rows": [
+      [
+        "Cold on the eyes",
+        "Cool pads, not frozen",
+        "Cold pads or cold tools kept moving",
+        "Cold pads or cold tools kept moving"
+      ],
+      [
+        "Pressure around the eye",
+        "A touch only",
+        "Light",
+        "Light"
+      ],
+      [
+        "Pressure on the forehead, temples and jaw",
+        "Light",
+        "Medium",
+        "Medium to deep, as she finds pleasant"
+      ],
+      [
+        "Oil or cream",
+        "Fragrance-free, a little",
+        "Gentle massage cream",
+        "Massage cream or oil"
+      ],
+      [
+        "Eye cream to finish",
+        "Patted in, fragrance-free, away from the lashes",
+        "Patted in, away from the lashes",
+        "Patted in, away from the lashes"
+      ]
+    ],
+    "why": "<b>Why:</b> the skin around the eye is thin for everyone, so there it is always light. The forehead and jaw have larger muscles, and there you can go deeper depending on the skin and her comfort. On darker skin strong friction can leave darkening."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask the client to bring a lens case or her glasses."
+      ],
+      [
+        "Before you start",
+        "An updated {{form:general}}: questions about the eyes, headaches, injections in the forehead."
+      ]
+    ],
+    "why": "<b>Why ask about headaches:</b> a new, strong headache, or a headache with blurring, is not \"screen tiredness\"."
+  },
+  "equipment": [
+    "Chilled eye pads or cold tools, clean and disinfected",
+    "Gentle eye make-up remover and pads",
+    "Gentle fragrance-free massage cream",
+    "Moisturising eye cream",
+    "A small towel, a hair band, dimmed lighting"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Questions",
+      "text": "Ask what she feels: heaviness, dryness, tension in the forehead, a headache. And whether there is pain in the eye, blurring or double vision.",
+      "why": "<b>Why:</b> tiredness that passes with rest suits the ritual. Pain or blurring belong with an eye doctor.",
+      "check": "The complaint is tiredness and tension, with no pain in the eye and no blurring.",
+      "stop": "Pain in the eye, blurring, double vision or a red eye: do not treat, and refer."
+    },
+    {
+      "title": "Preparation and atmosphere",
+      "text": "Lenses out, lighting dimmed, the client lying comfortably. Remove eye make-up with gentle pressing, without rubbing.",
+      "why": "<b>Why dimmed lighting:</b> tired eyes are sensitive to light. A strong light overhead cancels half the relaxation.",
+      "check": "The client is relaxed, with her eyes closed."
+    },
+    {
+      "title": "Cooling",
+      "text": "Place cool pads over the closed eyes for a few minutes. In the other columns you can also roll cold tools under the eye, outwards, always moving.",
+      "why": "<b>Why cold:</b> cold soothes the eyes and reduces the feeling of heaviness and slight puffiness.",
+      "check": "The cold is pleasant, with no discomfort.",
+      "stop": "Discomfort or pain from the cold: remove."
+    },
+    {
+      "title": "Touches around the eye",
+      "text": "With the fingertips, press lightly and slowly along the brow bone, from the nose outwards, and along the bone under the eye. Not on the eyelid, not on the eyeball, and no product at all near the lashes.",
+      "why": "<b>Why no product:</b> product that travels into a tired eye stings and irritates, and cancels everything the treatment was trying to do.",
+      "check": "The pressing is on the bone only, and the eye feels no pressure.",
+      "stop": "Pressure on the eye or discomfort: lighten the touch."
+    },
+    {
+      "title": "Forehead, temples and jaw",
+      "text": "With a little massage cream: strokes from the brows up towards the hairline, slow circles on the temples, and a gentle massage of the chewing muscle at the angle of the jaw. Pressure following the column.",
+      "why": "<b>Why the jaw:</b> many people clench their teeth when they concentrate on a screen. Releasing the jaw and temples reduces tension that is felt around the eyes.",
+      "check": "The client is breathing slowly, and the muscles are releasing.",
+      "stop": "Pain in the jaw area, or an area of the forehead injected recently: skip it."
+    },
+    {
+      "title": "Finish",
+      "text": "Cool pads again for a minute, then a moisturising eye cream patted in, away from the lashes. Let the client sit up slowly.",
+      "why": "<b>Why sit up slowly:</b> after relaxing lying down, getting up quickly can cause slight dizziness.",
+      "check": "The client is calm, and her eyes feel lighter."
+    }
+  ],
+  "after": {
+    "items": [
+      "Short breaks from the screen during the day, looking into the distance",
+      "Blink deliberately when working at a screen, and do not rub the eyes",
+      "Cool pads from the fridge in the evening, for a few minutes",
+      "Dryness, burning or blurring that keeps coming back: get checked by an eye doctor or optometrist"
+    ],
+    "why": "<b>Why:</b> the ritual relaxes, but the habits in front of the screen decide how the eyes will feel tomorrow."
+  },
+  "doctor": "Refer to an eye doctor: pain in the eye, redness with discharge, blurring or double vision, strong sensitivity to light, and dryness or burning that comes back every day. A sudden, very severe headache, or a headache with blurring, weakness or confusion: do not treat, and send her straight to a doctor or to A&E.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "As needed, or as a 10-minute add-on while the mask is on in any facial."
+      ],
+      [
+        "Records you must keep",
+        "What the client described, whether there were symptoms in the eye, injections in the forehead, and how the skin reacted."
+      ]
+    ],
+    "why": "<b>Why record symptoms:</b> if the complaint changes from treatment to treatment, or pain appears, the records will show when it started."
+  },
+  "tip": "Offer the ritual as an add-on while the mask is working on the face. That way the mask time becomes the most pleasant part of the treatment, and the client feels she has had more.",
+  "glossary": [
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. On darker skin, strong friction can leave darkening."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose and visible capillaries. The skin reacts strongly to heat, cold and friction."
+    ],
+    [
+      "chewing muscle (masseter)",
+      "The muscle at the angle of the jaw that closes the mouth. It tightens in someone who clenches her teeth while concentrating."
+    ]
+  ],
+  "purpose": "To relax the eyes, forehead and jaw after hours in front of a screen, with no active ingredients near the eyes.",
+  "sources": [
+    "Professional literature on the eye area: thin skin, cold compresses, no products near the lashes",
+    "Public professional protocols: relaxing add-ons while the mask is on (background research, no wording copied)",
+    "Instructions from manufacturers of cold-therapy tools: contraindications and constant movement"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "20–30 minutes"
+    ],
+    [
+      "Depth",
+      "Gentle touch"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "As needed"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Applying serum or oil right up to the lashes",
+      "No product at all near the lashes."
+    ],
+    [
+      "Pressing on the eyelid",
+      "Work only on the bone around it."
+    ],
+    [
+      "Treating a painful or blurred eye",
+      "Refer to an eye doctor."
+    ],
+    [
+      "Forgetting the jaw",
+      "Screen tension sits in the jaw and temples too."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This is a relaxing treatment. There are no products near your eyes, only cold and touch. If anything is uncomfortable, tell me.\""
+    ],
+    [
+      "During",
+      "\"Try to let your jaw go, so your teeth are not touching.\""
+    ],
+    [
+      "After",
+      "\"Get up slowly. And at the computer, every so often, look into the distance and blink.\""
+    ]
+  ]
+}

@@ -1,0 +1,362 @@
+{
+  "id": "19-08-acrylic-full-set-ema",
+  "chapter": 19,
+  "chapterTitle": "Gel, extensions, acrylic and removal",
+  "number": "19.8",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Acrylic full set (EMA)",
+  "subtitle": "Hard-wearing length from a liquid and a powder that harden by themselves, with no lamp. EMA liquid only, never MMA, and local extraction that catches the vapour and dust before they reach you.",
+  "tags": [
+    "Depth: on the nail plate and the form or tip",
+    "90–120 minutes",
+    "All skin types",
+    "Infill every 2–3 weeks"
+  ],
+  "purpose": "To build a strong, balanced acrylic set in a safe product, without the liquid touching the skin and without breathing in the vapour and dust.",
+  "glance": [
+    [
+      "Time",
+      "90–120 minutes"
+    ],
+    [
+      "Depth",
+      "On the nail plate and the form or tip"
+    ],
+    [
+      "Skin types",
+      "All, darker skin in the stricter column"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No acrylic, regular polish or gel instead"
+    ],
+    [
+      "Frequency",
+      "Infill every 2–3 weeks"
+    ],
+    [
+      "Level",
+      "Experienced"
+    ]
+  ],
+  "what": {
+    "text": "Acrylic is built from two parts: a liquid ([[monomer]]) and a powder. When you mix them on the brush they form a soft bead, and within a few minutes it hardens by itself, with no lamp. You build length from it on a [[nail form]] or a [[nail tip]], and the structure over the whole nail.",
+    "why": "<b>Why it works:</b> cured acrylic is a very hard, hard-wearing material, so it suits clients who want length that lasts. The usual liquid is [[EMA]]. The risk from it is low when it does not touch the skin and cures right through, but it too can cause allergy."
+  },
+  "suits": [
+    "A client who wants hard-wearing length and does not get on with gel",
+    "Nails that break even with builder gel",
+    "A beauty therapist trained in acrylic, with a station that has local extraction"
+  ],
+  "contra": {
+    "items": [
+      "A known allergy to gel or acrylic, or a reaction in the past (itching, swelling, cracks or blisters around the nail or on the eyelids): no coating. Regular polish or nail care only, and continue following 19.20",
+      "Inflammation of the [[nail fold]] (red, hot, swollen, painful, perhaps pus), a cut or an open wound: do not treat the finger. Refer inflammation to her GP the same day (see 18.21)",
+      "A thick, yellow, green or crumbling nail: no coating, and refer her (see 18.19 and 18.20)",
+      "Asthma that gets worse with smells or dust: no acrylic. Offer gel with extraction",
+      "A nail lifting from its bed ([[onycholysis]]): do not build (see 18.18)"
+    ],
+    "why": "<b>Why:</b> dust from artificial nails is linked to asthma, wheezing and chest tightness, and acrylic vapour to headaches and nausea. For a client whose lungs are sensitive, the risk is not worth the length.",
+    "adapt": [
+      "Wet or physical work: short length only",
+      "Darker skin ([[Fitzpatrick scale]] IV–VI): a scratch or a heat burn in the fold can leave a dark mark ([[PIH]]). Work in the stricter column",
+      "Pregnancy and breastfeeding: no acrylic, because of the strong smell of [[monomer vapour]]. Offer regular polish, or gel with good ventilation after a conversation"
+    ]
+  },
+  "adjust": {
+    "intro": "Acrylic has two extra risks: vapour from the liquid and dust from filing. Before anything else, decide which group the client belongs to by the [[Fitzpatrick scale]], the form and what you see when you check her hands. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "A thin or soft nail, dry or cracked skin around the nail, a history of eczema or asthma, sensitivity to smells, darker skin (Fitzpatrick IV–VI), a client new to acrylic.",
+      "m": "A nail of normal thickness, fair to medium skin (Fitzpatrick II–III), no previous reaction.",
+      "r": "A strong nail in a regular client who has had acrylic with no reaction and no lifting."
+    },
+    "rows": [
+      [
+        "Length the first time",
+        "Very short",
+        "Short",
+        "Short to medium"
+      ],
+      [
+        "[[primer]]",
+        "Acid-free, following the manufacturer, a drop on the plate",
+        "Following the manufacturer, a drop on the plate",
+        "Following the manufacturer, a drop on the plate"
+      ],
+      [
+        "Amount of liquid in the bead",
+        "Fairly dry",
+        "Medium",
+        "Medium"
+      ],
+      [
+        "Distance from the skin",
+        "A wide clean gap",
+        "A thin clean gap",
+        "A thin clean gap"
+      ],
+      [
+        "Filing",
+        "A file by hand, and extraction",
+        "A file or a bit, extraction",
+        "A file or a bit, extraction"
+      ],
+      [
+        "Ventilation",
+        "Local extraction and a window",
+        "Local extraction",
+        "Local extraction"
+      ],
+      [
+        "Infill",
+        "Every 2 weeks",
+        "Every 2–3 weeks",
+        "Every 2–3 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> a wet bead leaves more liquid that has not bonded, and that is what irritates sensitive skin. An acid primer burns skin and eyes, so in the stricter group you choose a gentler primer following the manufacturer. With asthma the vapour is felt more. On darker skin a scratch in the fold leaves a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the first day",
+        "Hands-on training in acrylic, and practice on a practice finger until the bead comes out even every time."
+      ],
+      [
+        "Before every client",
+        "Local extraction running, a clean filter following the manufacturer, forms or tips, a liquid dish with a lid."
+      ]
+    ],
+    "why": "<b>Why:</b> an uneven bead is the most common problem with acrylic: either it runs onto the skin, or it is brittle. Only practice makes it steady."
+  },
+  "equipment": [
+    "[[EMA]] liquid in its original, labelled container",
+    "Acrylic powder from the same system",
+    "[[primer]] following the manufacturer",
+    "An acrylic brush and a small dappen dish with a lid for the liquid",
+    "Forms or tips",
+    "Single-use files and buffer, a pusher, an orange stick",
+    "[[local extraction]], safety glasses, [[nitrile gloves]]",
+    "A metal bin with a lid"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask her to rest her hands on the towel, backs of the hands up, and check every finger in strong light: the colour of the plate, thickness, the [[nail fold]], wounds, and dry or cracked skin on the fingertips. Ask about asthma, sensitivity to smells, and any previous reaction to acrylic or glue.",
+      "why": "<b>Why:</b> the nail form asks about any previous reaction to gel. Itching or cracks on the fingertips and on the eyelids are sometimes the first sign of allergy, and the client does not always connect them with her nails.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "There has been a previous reaction to gel or acrylic, a red, swollen fold, or a thick, crumbling nail: do not go on."
+    },
+    {
+      "title": "Preparing the station for acrylic",
+      "text": "Switch on the local extraction and rest the client's hands over it. Open a window if you can. Pour a little liquid into a small dish with a lid, and close the bottle straight away. Put on nitrile gloves, and you both put on safety glasses for the filing stage.",
+      "why": "<b>Why:</b> [[monomer vapour]] causes headaches, dizziness and nausea, and in a survey from Boston the vapour and dust spread through the whole salon when ventilation was poor. A surgical mask does not stop vapour or fine dust, so you catch them with extraction next to the hand.",
+      "check": "The extraction is running, the bottle is closed, and the small dish is covered when you are not working.",
+      "stop": "No local extraction and no window: do not work with acrylic."
+    },
+    {
+      "title": "Checking the liquid",
+      "text": "Check on the label or the [[safety data sheet (SDS)]] that the liquid is [[EMA]] and contains no [[MMA]]. A liquid without a clear label does not come into the station.",
+      "why": "<b>Why:</b> MMA is linked to damage and deformity of the nail and to skin inflammation. In California it is banned in salons, and an inspection in Germany found products with very high percentages of MMA. The hygiene specification this book follows (1.16) keeps every product in its original, labelled container.",
+      "check": "The label is legible, and the liquid is EMA-based.",
+      "stop": "An especially strong smell, no ingredients on the label, or the product has been decanted into another bottle: do not use it."
+    },
+    {
+      "title": "Preparing the plate",
+      "text": "Push back the cuticle with a flat pusher and remove only detached dead skin. Take off the shine with a soft buffer, brush and wipe with nail plate cleanser. Place a form (as in 19.6) or attach a tip (as in 19.7).",
+      "why": "<b>Why:</b> acrylic grips only a clean, matt plate. But a worn-down plate cannot hold a heavy structure, so you take off the shine and not a layer.",
+      "check": "The plate is matt and clean, and the form or tip sits with no gap."
+    },
+    {
+      "title": "Primer",
+      "text": "Touch the tip of the primer brush on the neck of the bottle until only a tiny drop is left. Apply it to the natural plate only, well away from the skin, and let it dry following the manufacturer.",
+      "why": "<b>Why:</b> some primers are acidic and burn skin and eyes. A tiny drop is enough, and any excess runs into the fold.",
+      "check": "The plate looks slightly white or shiny, and the skin is dry.",
+      "stop": "The client feels stinging: rinse with water at once."
+    },
+    {
+      "title": "First bead: the length",
+      "text": "Dip the brush in the liquid, wipe it on the edge of the dish until it is damp and not dripping, and touch its tip in the powder. A small, glossy bead forms. A good bead holds its shape when you place it, and does not run or crumble. Place the first bead on the form, right up against the natural tip. Press it with the belly of the brush and draw it forward to the length you agreed, and shape a thin, straight tip.",
+      "why": "<b>Why:</b> too much liquid leaves [[monomer]] in the bead that has not bonded. It runs onto the skin, irritates and raises the risk of allergy. Too little liquid leaves a dry, brittle bead.",
+      "check": "The new tip is an even thickness and continues the line of the nail."
+    },
+    {
+      "title": "Second bead: the apex",
+      "text": "A second bead in the middle of the nail, over the join between the natural nail and the length. Press and draw it to the sides and the tip, leaving it slightly thicker in the middle. That is the [[apex]].",
+      "why": "<b>Why:</b> this is where the nail bends, and this is where it needs the strength. Acrylic hardens quickly, so you place the apex straight away.",
+      "check": "From the side there is a gentle arch in the middle."
+    },
+    {
+      "title": "Third bead: next to the base",
+      "text": "A small, fairly dry bead next to the base. Place it a little away from the skin and draw it very thin towards the cuticle, leaving a clean gap. Blend the join into the apex.",
+      "why": "<b>Why:</b> next to the skin the product needs to be thinnest. A wet bead here runs into the fold, and acrylic on the skin means both irritation and lifting.",
+      "check": "A clean gap between the acrylic and the skin, and the area is paper-thin.",
+      "stop": "Liquid or acrylic has touched the skin: take it off at once with a stick before it hardens."
+    },
+    {
+      "title": "Checking it has hardened and removing the form",
+      "text": "Wait following the manufacturer, and tap gently with the handle of the brush. Hardened acrylic gives a clear click. Take the form off slowly to the sides.",
+      "why": "<b>Why:</b> filing before it has fully hardened drags the product and leaves holes and bubbles.",
+      "check": "The click is clear on every nail."
+    },
+    {
+      "title": "Filing and shaping",
+      "text": "The extraction is running and you are both wearing glasses. Hold a flat file and shape the sides first in a straight line, then the tip, and finally a long pass over the surface. A bit only with qualified training, in continuous movement. The client's hands stay over the extraction.",
+      "why": "<b>Why:</b> this is the stage that makes the most dust. When the hands are over the extraction, the dust is drawn down and does not rise to the face.",
+      "check": "From above, from the side and from the tip: a straight line and a continuous arch.",
+      "stop": "Heat under the file or the bit: stop and wait."
+    },
+    {
+      "title": "Finishing and tidying up",
+      "text": "Brush the dust towards the extraction. The client washes her hands and dries them well. Wipe each nail with nail plate cleanser, apply a top coat (cured following the manufacturer if it is a gel), and cuticle oil at the end. Liquid left in the dish does not go back into the bottle: soak it up with paper and throw it into the metal bin with a lid.",
+      "why": "<b>Why:</b> liquid that goes back into the bottle contaminates all of it. Paper soaked in liquid in an open bin goes on giving off vapour into the room.",
+      "check": "The bottle is closed, the dish is empty and covered, the bin is closed."
+    }
+  ],
+  "after": {
+    "items": [
+      "Cuticle oil every day",
+      "In the first week, until she is used to the length: do not open cans, stickers or lids with the nails",
+      "A break or lifting: do not glue it at home and do not peel it, book an appointment",
+      "Itching, redness or swelling around the nails or on the eyelids: contact you straight away",
+      "Removal only in the salon (19.10)"
+    ],
+    "why": "<b>Why:</b> acrylic is very strong, so when someone tries to peel it, the plate tears before the acrylic moves."
+  },
+  "doctor": "Refer her to her GP if you see: a red, hot, swollen and painful nail fold (the same day, or NHS 111 if she cannot be seen that day). A thick, yellow, green or crumbling nail. Itching, cracks or blisters on the fingertips or the eyelids after gel or acrylic (her GP can refer her to a dermatologist for [[allergy patch tests]]). A new dark band in the nail.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Infill every 2–3 weeks (19.9). A longer gap moves the apex to the tip and raises the risk of breaking."
+      ],
+      [
+        "Records you must keep",
+        "The name of the liquid and the powder, the primer, length, and whether liquid or acrylic touched the skin."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> if an allergy appears, you need to know exactly what was used. And if there was contact with the skin, it is a sign to practise the bead."
+  },
+  "tip": "Notice the smell in the salon at the end of the day. If you can smell acrylic from the door, the air is not changing enough. Check the extraction filter and where the client's hands sit over it (19.24).",
+  "glossary": [
+    [
+      "monomer",
+      "The liquid product that has not yet hardened. In gel it is inside the bottle, in acrylic it is the liquid in the dappen dish. Monomer on the skin is the main cause of allergy."
+    ],
+    [
+      "EMA (ethyl methacrylate)",
+      "The usual liquid for acrylic work. It hardens by reacting with the powder, with no lamp."
+    ],
+    [
+      "MMA (methyl methacrylate)",
+      "A cheap liquid linked to damage and deformity of the nail and to skin inflammation. In California it is banned in salons, and in Ireland it is not recommended. A very strong smell and a hard result that barely dissolves in acetone are signs to suspect it."
+    ],
+    [
+      "primer",
+      "A liquid that improves how well the product sticks to the plate. Some primers are acidic and burn skin and eyes, so you apply a small drop to the plate only."
+    ],
+    [
+      "monomer vapour",
+      "The strong smell that rises from acrylic liquid and from gels. It can cause headaches, dizziness and nausea, and stays in the air of the whole salon if there is no ventilation."
+    ],
+    [
+      "local extraction",
+      "An extractor that sits right at the station, under or next to the client's hands, and catches the dust and vapour before they rise into the air you breathe."
+    ],
+    [
+      "safety data sheet (SDS)",
+      "An information sheet the manufacturer provides for every hazardous product: what it contains, how to store it, what to do after a spill or contact with the skin or eyes, and what protection is needed."
+    ],
+    [
+      "nail form",
+      "A nail-shaped sticker placed under the free edge, on which you build the new length. You take it off after curing."
+    ],
+    [
+      "nail tip",
+      "A ready-made artificial nail made of plastic or soft gel. It is attached to the free edge or over the whole plate."
+    ],
+    [
+      "apex",
+      "The highest, thickest point in the structure of a built nail, roughly in its middle third. That is where the nail needs the most strength, because that is where it bends."
+    ],
+    [
+      "onycholysis",
+      "The plate comes away from the skin underneath it and looks white and opaque. The part that has lifted does not stick down again, it has to grow out."
+    ],
+    [
+      "nitrile gloves",
+      "Disposable gloves made of synthetic rubber. They stand up to nail products better than latex and do not cause latex allergy."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury next to the nail more easily leaves a dark mark."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after an injury, a burn or irritation of the skin. Common on darker skin and can last for months."
+    ],
+    [
+      "allergy patch tests",
+      "A test done by a dermatologist: patches with different substances are stuck on the back for a few days, to find out exactly which substance causes the allergy."
+    ],
+    [
+      "nail fold",
+      "The skin that surrounds the base of the nail and its sides. Together with the cuticle it seals the root of the nail against water and bacteria."
+    ]
+  ],
+  "sources": [
+    "US Food and Drug Administration: nail care products, MMA, EMA and primers",
+    "Health and Safety Authority (Ireland): safety at the nail station, dust, vapours, gloves and blood-borne viruses",
+    "French National Research and Safety Institute (INRS): ventilation, dust extraction and masks at the nail station",
+    "Spanish National Institute for Safety and Health at Work (INSST): chemicals in professional manicure and pedicure",
+    "Labour inspectorate of Hesse, Germany: findings from inspections of nail salons and the share of MMA in products",
+    "California Board of Barbering and Cosmetology: MMA ban and single-use items (for comparison, not UK law)",
+    "Survey of air quality in nail salons in Boston: ventilation, vapour and dust (PMC4008780)",
+    "Systematic review of skin disease from nail products and how common HEMA is in products (PMC12539760)",
+    "Business Licensing Regulations (proper sanitary conditions for non-medical businesses treating the human body) (Israel, 1992)",
+    "General professional knowledge of nail technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "mistakes": [
+    [
+      "Liquid with no label, or a decanted bottle",
+      "Only EMA in its original container."
+    ],
+    [
+      "A wet bead next to the cuticle",
+      "A fairly dry bead, and a clean gap from the skin."
+    ],
+    [
+      "A liquid dish left open for the whole treatment",
+      "A lid on the dish at every pause."
+    ],
+    [
+      "Relying on a surgical mask",
+      "Local extraction under the hands, and a window if possible."
+    ],
+    [
+      "Pouring leftover liquid back into the bottle",
+      "Soak it up with paper and throw it into a metal bin with a lid."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I only work with EMA liquid and with extraction that catches the dust and the smell. If the smell bothers you, tell me.\""
+    ],
+    [
+      "During",
+      "\"The product hardens by itself, with no lamp. I wait for it to harden completely before I file.\""
+    ],
+    [
+      "After",
+      "\"Acrylic is never peeled off at home, even if it lifts. Your nail would tear before the acrylic does.\""
+    ]
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails"
+  ],
+  "reviewed": null
+}

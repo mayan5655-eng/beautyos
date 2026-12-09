@@ -1,0 +1,91 @@
+{
+  "id": "01-06-lymph-drainage",
+  "chapter": 1,
+  "chapterTitle": "Professional foundations",
+  "group": "Inside the face",
+  "number": "1.6",
+  "lang": "en-GB",
+  "title": "Lymphatic drainage pathways and the nodes",
+  "subtitle": "Excess fluid in the face leaves through thin vessels to nodes in the neck. It has no pump, so slow, gentle movement in the right direction helps it along. This is the basis of every drainage massage.",
+  "intro": "There is fluid between the cells. Most of it returns to the blood, and the rest collects in thin vessels and is called [[lymph]]. These vessels carry the lymph through the [[lymph nodes]], which filter it, and in the end it empties into the large veins near the collarbone. Lymph has no heart to push it. It moves when the muscles contract, when you breathe and when you move, and small valves in the vessels stop it flowing back.",
+  "sections": [
+    {
+      "title": "The general direction in the face and neck",
+      "items": [
+        "Broadly, lymph in the face flows from the centre outwards and downwards: from the forehead, the eyes and the nose to the sides, and from there down.",
+        "The stations on the way: nodes in front of the ear, nodes under the jaw and under the chin.",
+        "From there the lymph runs down the side of the neck to the area above the collarbone, where it enters the veins.",
+        "The right side of the head drains into the right duct, and the left side into the large duct that drains most of the body. Both end near the collarbone."
+      ],
+      "why": "<b>Why direction matters:</b> movement against the flow does not help the fluid leave, and sometimes only moves it from place to place. Drainage massage always works towards the nodes."
+    },
+    {
+      "title": "How to work: slow, light, in the right order",
+      "items": [
+        "Start low down: first above the collarbone and on the neck, and only then move up to the face. That way you clear the way before you send fluid along it.",
+        "Very light pressure, about the weight of your hand resting on the skin. The vessels are superficial, and strong pressure closes them.",
+        "A slow, rhythmic movement that gently stretches the skin in the direction of flow and then releases.",
+        "No large amount of oil and no fast gliding. You want to move the skin, not slide over it.",
+        "Around the eyes: fingertips only, from the inner corner outwards. See protocol 5.1."
+      ],
+      "why": "<b>Why so light:</b> the lymph vessels lie close to the surface of the skin. Muscle massage pressure squashes them, and then the fluid does not move. Drainage and deep massage are two different techniques."
+    },
+    {
+      "title": "When not to do drainage",
+      "items": [
+        "Infection, a raised temperature or active inflammation in the area: do not send bacteria further along.",
+        "New swelling with no clear cause, a swollen and painful node, or a lump in the neck: refer for investigation.",
+        "A history of blood clots, or a swollen, painful leg on one side: refer to a doctor and do not treat.",
+        "After facial surgery: work only following the instructions the surgeon gave the client. See protocol 14.15.",
+        "An area recently injected by a doctor: do not work on it. See protocol 14.13.",
+        "Rosacea in a flare-up: only very light, brief touch. See protocol 4.27.",
+        "Heart or kidney failure, or cancer under active treatment: do not do drainage, and refer to a doctor."
+      ],
+      "why": "<b>Why:</b> drainage moves fluids in the body. When there is infection, a clot or an undiagnosed condition, moving them can do harm."
+    },
+    {
+      "title": "What to tell the client",
+      "items": [
+        "Drainage reduces puffiness for a while, for example in the morning or after a flight. It does not slim the face and does not remove \"toxins\".",
+        "You usually see a difference by the end of the treatment. It is temporary, and how long it lasts depends on the cause of the puffiness.",
+        "Puffiness that comes back every day with no clear reason is worth having checked by a doctor."
+      ],
+      "why": "<b>Why be honest:</b> a claim like \"detox\" is a promise with no basis. A client who understands what the treatment gives her comes back to you when she needs it."
+    },
+    {
+      "title": "Where the book uses this",
+      "items": [
+        "Protocol 12.1: lymphatic drainage massage for the face.",
+        "Protocols 14.5 and 14.7: morning puffiness and puffiness after a flight.",
+        "Protocol 8.5: hydrodermabrasion with drainage.",
+        "Protocol 21.10: lymphatic drainage for the body."
+      ]
+    }
+  ],
+  "glossary": [
+    [
+      "lymph",
+      "A clear fluid that collects from between the cells into thin vessels and finally returns to the blood. Lymph has no pump of its own."
+    ],
+    [
+      "lymph nodes",
+      "Small filtering stations along the lymph vessels. In the face and neck they sit in front of the ear, under the jaw, under the chin and along the neck."
+    ],
+    [
+      "lymphatic drainage",
+      "A slow, very light massage towards the nodes that helps excess fluid leave and reduces puffiness."
+    ],
+    [
+      "valves",
+      "Small doors inside the vessels that let lymph flow in one direction only."
+    ]
+  ],
+  "sources": [
+    "OpenStax Anatomy & Physiology 2e textbook, section 21.1: structure of the lymphatic system, valves, movement without a pump, drainage into the veins near the collarbone",
+    "The research file on facials: light, slow, rhythmic drainage massage towards the nodes, and contraindications to massage",
+    "The position of the nodes in the face, the detailed direction and the order of work (start at the neck): accepted professional knowledge, with no source opened. Needs professional checking",
+    "Heart or kidney failure and cancer under active treatment as contraindications to drainage: accepted professional knowledge in lymphatic drainage training, with no source opened. Needs professional checking"
+  ],
+  "status": "draft-unverified",
+  "reviewed": null
+}

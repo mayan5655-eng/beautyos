@@ -1,0 +1,97 @@
+{
+  "id": "01-01-how-to-use",
+  "chapter": 1,
+  "chapterTitle": "Professional foundations",
+  "number": "1.1",
+  "lang": "en-GB",
+  "title": "How to use this book",
+  "subtitle": "Every protocol in the book follows the same order. Once you know the order, you can find anything on any page, even in the middle of a treatment.",
+  "intro": "The book is divided into chapters by type of treatment. This chapter, Professional foundations, is the base: skin, anatomy, safety, hygiene and records. The protocols in the other chapters refer back to it by section number, for example \"see 1.17\" for the patch test. Read this chapter once from start to finish, and then come back to it whenever a protocol sends you here.",
+  "sections": [
+    {
+      "title": "The fixed order of every protocol",
+      "items": [
+        "Title and an at-a-glance line: time, depth, skin types, pregnancy and breastfeeding, frequency and level.",
+        "What it is and why it works: the explanation in plain language, followed by the professional term.",
+        "Who it suits, and when not to treat ([[contraindications]]). Under the list there is also \"treat, but with adjustments\".",
+        "The adjustment table by skin type: the stricter, standard and less strict columns.",
+        "Preparation, equipment, the forms for the treatment, and the steps themselves. Every step has \"what to check\" and \"stop if\".",
+        "Common mistakes, what to say to the client, aftercare, when to refer to a doctor, series and progress, and a professional tip.",
+        "The page glossary and the list of sources at the end."
+      ],
+      "why": "<b>Why a fixed order:</b> in the middle of a treatment there is no time to search. When every page is built the same way, your eye knows where to go. The order also makes you go through the contraindications before the steps, not after them."
+    },
+    {
+      "title": "The stricter, standard and less strict table",
+      "items": [
+        "Every protocol has a table with three columns. Every client belongs to one of them.",
+        "Stricter: darker skin (Fitzpatrick IV–VI, see 1.12), sensitive or thin skin, a tendency to pigmentation, pregnancy and breastfeeding, a first treatment.",
+        "Standard: fair to medium skin with no particular sensitivity.",
+        "Less strict: thick, oily skin that has already had the treatment with no reaction.",
+        "When you are not sure which group she belongs to, work in the stricter column.",
+        "The first treatment always starts at the low end, in every column."
+      ],
+      "why": "<b>Why:</b> the same treatment that suits one skin leaves a mark or a burn on another. It is easy to add intensity at the next treatment. It is very hard to correct a dark mark after a treatment that was too strong."
+    },
+    {
+      "title": "Terms, forms and numbers",
+      "items": [
+        "A word with a dotted line under it is a professional term. Its explanation is in the page glossary at the end of the page. In the digital book you tap it and get the explanation.",
+        "A form name in colour is a link. Tap it, add your logo and business name once, and print.",
+        "Concentrations and times are written as a range, and always \"following the manufacturer's instructions\". What the manufacturer has written for your product decides.",
+        "For devices, the book gives no intensity settings. Work to the manufacturer's instructions and to your own training.",
+        "\"Refer to a doctor\" means the client goes to be examined. It is not a request for permission. You make the decision whether to treat using the criteria on the page."
+      ],
+      "why": "<b>Why no device settings:</b> every device is built differently. A setting that suits one device can burn on another."
+    },
+    {
+      "title": "Pregnancy and breastfeeding: one rule for the whole book",
+      "items": [
+        "Allowed: a classic facial. Cleansing, gentle extractions, mask, massage, moisture and calming.",
+        "A manicure with ordinary nail polish: allowed, with good ventilation.",
+        "Only after a conversation, and with care: enzyme exfoliation, waxing, gel with good ventilation, paraffin wax, lash extensions. For lash extensions this means application only, with no lifting and no tint, and you take into account the smell of the adhesive and the long time lying down.",
+        "Not allowed: acid peels, retinoids, devices (current, RF, LED, ultrasound, microdermabrasion, hydrodermabrasion, nail drill), acrylic, needles, body devices, spray tanning, lash lift, lamination and tint.",
+        "In every treatment during pregnancy: no overheating, no long hot steam and no sauna. In late pregnancy she does not lie on her back for long: half sitting, or lying on her side with a pillow, with a break to change position when needed.",
+        "In every protocol, the \"Pregnancy and breastfeeding\" line in the at-a-glance box tells you which group it belongs to."
+      ],
+      "why": "<b>Why so strict:</b> in pregnancy the skin tends to pigment and reacts differently. Most treatments have not been tested on pregnant women. The book's decision is not to gamble."
+    },
+    {
+      "title": "What the book does not do",
+      "items": [
+        "There are no injections of any kind in this book. A beauty therapist does not inject.",
+        "There are no medium or deep peels, and no prescription medicines in treatment.",
+        "The book does not replace training on a device or the manufacturer's instructions.",
+        "At the end of each protocol you will find the sources it is based on. The book was written and checked by a beauty therapist.",
+        "The book gives theoretical information only. It does not replace recognised practical training, medical guidance or legal and regulatory advice.",
+        "Responsibility for choosing the treatment, checking that it suits the client (contraindications and medical history), using approved equipment and products, and carrying it out safely rests entirely with the treating beauty therapist.",
+        "Results vary from client to client, and the book does not promise a result."
+      ],
+      "why": "<b>Why:</b> anything beyond beauty therapy belongs with a doctor. When the boundary is clear, it is easy for you to tell the client \"that is done by a doctor\" with confidence."
+    }
+  ],
+  "glossary": [
+    [
+      "contraindications",
+      "Conditions in which you do not treat, or treat only with adjustments. Check them before every treatment. See 1.14."
+    ],
+    [
+      "protocol",
+      "A structured description of one treatment: who it is for, when not, how, and what comes after. They are all built in the same order."
+    ],
+    [
+      "the stricter column",
+      "The column in the adjustment table for skin that needs the most care. When in doubt, work in it."
+    ],
+    [
+      "page glossary",
+      "The list of professional terms that appear on the page, with a short explanation of each."
+    ]
+  ],
+  "sources": [
+    "The book's writing rules (STYLE), as approved",
+    "The book's pregnancy and breastfeeding rule, as decided by the book's owner"
+  ],
+  "status": "draft-unverified",
+  "reviewed": null
+}

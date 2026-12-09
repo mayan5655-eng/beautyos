@@ -1,0 +1,59 @@
+{
+  "id": "needles",
+  "order": 6,
+  "lang": "en-GB",
+  "title": "microneedling and mesotherapy supplement",
+  "who": "Client",
+  "when": "Before every needle treatment",
+  "intro": "This treatment goes into the skin. Before we start, please answer carefully.",
+  "questions": [
+    {
+      "section": "Before a needle treatment"
+    },
+    {
+      "q": "Do you have a blood clotting disorder, or do you take blood thinners?",
+      "type": "yesno",
+      "ifYes": "Do not treat with needles."
+    },
+    {
+      "q": "Do you have diabetes that is not well controlled?",
+      "type": "yesno",
+      "ifYes": "Slow healing and a risk of infection: do not treat with needles."
+    },
+    {
+      "q": "Do you have an autoimmune condition or a weakened immune system?",
+      "type": "yesno",
+      "ifYes": "Do not treat with needles. Choose a non-invasive treatment."
+    },
+    {
+      "q": "Do you have warts, a fungal infection or any infection in the area?",
+      "type": "yesno",
+      "ifYes": "Do not treat. Needles spread infection."
+    },
+    {
+      "q": "Are you allergic to lidocaine, to metals or to any ingredient in the product?",
+      "type": "yesno",
+      "ifYes": "Check the ingredients. If in doubt, do not treat."
+    },
+    {
+      "q": "Have you had a vaccination or dental treatment in the last week?",
+      "type": "yesno",
+      "ifYes": "Postpone by a week."
+    },
+    {
+      "q": "Are you afraid of needles, or do you tend to faint?",
+      "type": "yesno",
+      "ifYes": "Treat her lying down, with breaks."
+    },
+    {
+      "section": "Declaration and signature"
+    },
+    {
+      "q": "I confirm that all the information I have given is true and complete, and that I will tell the therapist if anything changes before my next treatment. I consent to this health information being kept as described in the consultation form.",
+      "type": "choice",
+      "options": [
+        "I confirm"
+      ]
+    }
+  ]
+}

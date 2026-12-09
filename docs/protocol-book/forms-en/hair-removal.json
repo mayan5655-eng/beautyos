@@ -1,0 +1,53 @@
+{
+  "id": "hair-removal",
+  "order": 8,
+  "lang": "en-GB",
+  "title": "waxing, sugaring and threading supplement",
+  "who": "Client",
+  "when": "Before the first treatment, and whenever her medicines change",
+  "questions": [
+    {
+      "section": "Before hair removal"
+    },
+    {
+      "q": "Do you use retinol, tretinoin (Retin-A) or acids on the area?",
+      "type": "yesno",
+      "ifYes": "No waxing on the area. Threading or shaving only."
+    },
+    {
+      "q": "Have you taken isotretinoin (e.g. Roaccutane) in the last six months?",
+      "type": "yesno",
+      "ifYes": "No waxing. Shaving only."
+    },
+    {
+      "q": "Do you have prominent veins (varicose veins) in the area?",
+      "type": "yesno",
+      "ifYes": "Do not work over the varicose veins."
+    },
+    {
+      "q": "Do you have sunburn, a wound or a wart in the area?",
+      "type": "yesno",
+      "ifYes": "Do not treat the area."
+    },
+    {
+      "q": "Do you have diabetes or a circulation problem?",
+      "type": "yesno",
+      "ifYes": "Work gently, with no hot wax on the legs."
+    },
+    {
+      "q": "Have you recently taken antibiotics or steroids?",
+      "type": "yesno",
+      "ifYes": "The skin may tear. Test on a small area first."
+    },
+    {
+      "section": "Declaration and signature"
+    },
+    {
+      "q": "I confirm that all the information I have given is true and complete, and that I will tell the therapist if anything changes before my next treatment. I consent to this health information being kept as described in the consultation form.",
+      "type": "choice",
+      "options": [
+        "I confirm"
+      ]
+    }
+  ]
+}

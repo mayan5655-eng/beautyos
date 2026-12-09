@@ -1,0 +1,324 @@
+{
+  "id": "06-12-beard-area",
+  "chapter": 6,
+  "chapterTitle": "Chemical peels",
+  "number": "6.12",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Peel for the beard area: congestion and shaving bumps",
+  "subtitle": "A peel for men with blocked pores or shaving bumps in the beard area. All the timing is built around shaving.",
+  "tags": [
+    "Depth: very superficial",
+    "40–45 minutes",
+    "All skin tones",
+    "Course: 4–6 treatments"
+  ],
+  "what": {
+    "text": "In the beard area a shaved hair can curl back into the skin and create a red bump ([[shaving bumps]]). On top of that, the skin there is oily and blocks easily. A [[mandelic acid]] peel, or a product with [[BHA]], exfoliates the layer over the hair opening and clears the pore, so the hair grows out instead of back in.",
+    "why": "<b>Why the timing matters:</b> shaving is itself a form of exfoliation. Freshly shaved skin takes the acid like broken skin. So he shaves at least 24 hours before, and does not shave straight after."
+  },
+  "suits": [
+    "Shaving bumps on the neck and along the jawline",
+    "Blackheads and blocked pores in the beard area",
+    "Recurring ingrown hairs",
+    "Darker skin and curly hair, where shaving bumps are especially common (mandelic)"
+  ],
+  "contra": {
+    "items": [
+      "Shaving less than 24 hours before the treatment",
+      "Pus, painful swelling or local heat (infection of the hair follicle): do not treat, refer to a doctor",
+      "Pregnancy and breastfeeding: no peel. Offer a gentle classic facial until breastfeeding has finished",
+      "Isotretinoin tablets for acne in the last six months. They thin the skin a great deal",
+      "An active herpes sore (cold sore on the lip): do not treat until it has fully healed. If the client gets recurring cold sores, suggest asking a doctor about prevention before a peel around the mouth, because the peel can trigger an outbreak",
+      "Open wounds, sunburn, inflammation or infection in the area (fungal infection, impetigo, warts)",
+      "Waxing in the area in the last week, injections in the last week, or laser, a peel or microdermabrasion in the last two weeks",
+      "Vitamin A creams (retinol or a prescription cream) in the last week, and on darker skin in the last two weeks. They already exfoliate the skin by themselves",
+      "A tendency to raised scars ([[keloids]])"
+    ],
+    "why": "<b>Why:</b> skin shaved today is exposed, and infected skin needs medical treatment. On skin that tends to raised scars, any irritation can leave a scar.",
+    "adapt": [
+      "Allergy to aspirin or taking aspirin regularly: treat with mandelic acid only, no BHA"
+    ]
+  },
+  "adjust": {
+    "intro": "Men's facial skin is usually thicker, but the beard area is irritated by daily shaving. Decide the group by the [[Fitzpatrick scale]] and the amount of irritation. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Fitzpatrick IV–VI, many red shaving bumps, a tendency to marks or scars.",
+      "m": "Fitzpatrick I–III, congestion and a few shaving bumps.",
+      "r": "Thick, oily skin, mainly blackheads, that has already had a peel with no reaction."
+    },
+    "rows": [
+      [
+        "Choice of acid",
+        "Mandelic only",
+        "Mandelic, or a product with BHA",
+        "A product with BHA, or a combined one"
+      ],
+      [
+        "Last shave beforehand",
+        "48 hours",
+        "24 hours",
+        "24 hours"
+      ],
+      [
+        "Stopping retinol beforehand",
+        "14 days",
+        "7 days",
+        "7 days"
+      ],
+      [
+        "First treatment",
+        "One layer, the manufacturer's shortest time",
+        "One layer, the manufacturer's shortest time",
+        "One layer, the manufacturer's shortest time"
+      ],
+      [
+        "Layers later on",
+        "One",
+        "Up to 2, per the manufacturer",
+        "Up to the manufacturer's maximum number"
+      ],
+      [
+        "Endpoint",
+        "By the clock",
+        "Time is up or even pink",
+        "Time is up or even pink"
+      ],
+      [
+        "Shaving afterwards",
+        "After 72 hours",
+        "After 48 hours",
+        "After 24–48 hours"
+      ],
+      [
+        "Interval",
+        "3 weeks",
+        "2 weeks",
+        "2 weeks"
+      ]
+    ],
+    "why": "<b>Why mandelic on darker skin:</b> it penetrates slowly and leaves fewer marks, and on darker skin shaving bumps leave marks very easily. Shaving too soon after a peel opens the skin again and undoes the healing."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the treatment",
+        "Last shave according to the table, with a new blade and in the direction of hair growth. SPF every morning."
+      ],
+      [
+        "48 hours before, or longer if the manufacturer says so",
+        "A [[patch test]] on the neck, at the first treatment."
+      ]
+    ],
+    "why": "<b>Why in the direction of growth:</b> shaving against the grain cuts the hair short below the skin surface, and from there it grows back in."
+  },
+  "equipment": [
+    "Ready-to-use professional mandelic product, up to 30%, or a ready-to-use professional [[BHA]] product within the concentration limits allowed in cosmetics (according to the manufacturer's instructions)",
+    "Cleanser, a degreasing product, petroleum jelly, eye pads",
+    "Brush, timer, hand fan, cold compresses",
+    "A calming cream that does not block pores, SPF 50"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "photo-consent"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and photos",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Ask when he last shaved, with what and in which direction. If less than 24 hours ago: postpone. Take a \"before\" photo in the same lighting at every treatment (with the {{form:photo-consent}}).",
+      "check": "The form is complete and signed, nothing on the \"when not to treat\" list applies, and the \"before\" photo has been taken. The last shave was at least 24 hours ago.",
+      "stop": "Shaved less than 24 hours ago: postpone. Pus, painful swelling or local heat: do not treat and refer to a doctor."
+    },
+    {
+      "title": "Cleansing and degreasing",
+      "text": "Cleanse twice, degrease and dry. Check by eye and by touch that there are no shaving nicks.",
+      "why": "<b>Why:</b> a tiny shaving nick is an opening through which the acid burns.",
+      "check": "The skin is clean and dry, and there are no shaving nicks.",
+      "stop": "There is a shaving nick: cover it with petroleum jelly."
+    },
+    {
+      "title": "Protection",
+      "text": "Petroleum jelly on the sides of the nose, the corners of the mouth, the lip line and any shaving nick. Damp pads over the eyes.",
+      "illustration": "face-protect.svg",
+      "check": "Petroleum jelly on the sides of the nose, the corners of the mouth, the lip line and any nick, and pads over the eyes."
+    },
+    {
+      "title": "Application",
+      "text": "A thin layer on the beard area and the neck, in the direction of hair growth. If you are treating the whole face: forehead, nose and chin, cheeks, then the neck. Timer from the first stroke.",
+      "illustration": "face-order.svg",
+      "check": "A thin layer in the direction of hair growth, and the timer is running."
+    },
+    {
+      "title": "Monitoring",
+      "text": "Ask and look. In the beard it is hard to see pink under the stubble, so the time decides.",
+      "illustration": "endpoint-scale.html",
+      "why": "<b>Rule:</b> stinging at 7 or above or white spots: rinse at once. With a BHA product, if the client reports ringing in the ears, nausea or dizziness ([[salicylism]]): stop, rinse at once and get medical help.",
+      "check": "The time decides, because pink is hard to see under the stubble.",
+      "stop": "Stinging at 7 or above, white spots, ringing in the ears, nausea or dizziness: rinse at once. With symptoms in the body, get medical help."
+    },
+    {
+      "title": "Removal and calming",
+      "text": "Remove according to the manufacturer ([[neutralising]] or rinsing), then a cold compress, calming cream and SPF.",
+      "check": "The skin is calm, and calming cream and SPF are on."
+    }
+  ],
+  "after": {
+    "items": [
+      "No shaving according to the table. After that, a new blade, shaving gel, and in the direction of growth",
+      "48 hours: no sauna, gym or very hot water",
+      "No aftershave with alcohol and no acids for 5–7 days",
+      "SPF every morning"
+    ],
+    "why": "<b>What to expect:</b> slight pink and dryness for 2–3 days. The change is gradual and differs from client to client. Compare photos in the middle of the course and at the end."
+  },
+  "doctor": "Pus, painful swelling or local heat (infection), lumps that harden, blisters, or burning that has not passed after 24 hours. Record it, photograph it and refer to a dermatologist.",
+  "series": {
+    "cards": [
+      [
+        "4–6 treatments",
+        "One every two weeks"
+      ],
+      [
+        "Shaving routine",
+        "Part of the treatment: a new blade, the direction of growth, and calming cream afterwards. Without it the bumps come back"
+      ]
+    ],
+    "why": "<b>Records you must keep:</b> acid, layers, time, when he last shaved, and the state of the shaving bumps."
+  },
+  "tip": "UK prerequisites: England plans to bring this peel into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Before you offer it, see Working in England (1.23) at the front of the book. UK note: UK cosmetics may contain no more than 2% salicylic acid (most products). If you use a BHA product, it must stay within that, and its UK safety report should cover professional use. A strong BHA peel (e.g. 14–30%) is not a compliant cosmetic in the UK. If in doubt, use mandelic acid only. Many men arrive \"freshly shaved for the treatment\". When you book the appointment, say clearly: \"Please do not shave from yesterday onwards.\" That one sentence saves you a postponed appointment.",
+  "glossary": [
+    [
+      "shaving bumps (pseudofolliculitis)",
+      "Small red bumps that form when a shaved hair curls back into the skin. Common in the beard and with curly hair."
+    ],
+    [
+      "mandelic acid",
+      "An AHA with a large molecule, originally from bitter almonds. It penetrates slowly and evenly, irritates less and works against acne bacteria."
+    ],
+    [
+      "BHA (salicylic acid)",
+      "An acid that dissolves in oil, so it gets inside the pores and clears them from within. It also calms inflammation. Not used in pregnancy or while breastfeeding."
+    ],
+    [
+      "keloids",
+      "Scars that keep growing and stand up above the skin. Anyone prone to them needs to be careful about any injury to the skin."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "patch test",
+      "Applying a little of the product to a small spot, usually near the jawline or behind the ear, and checking after 48 hours (or the manufacturer's time, if longer) that there is no redness, itching or swelling."
+    ],
+    [
+      "neutralising",
+      "Stopping the acid working with an alkaline solution or with water, according to the manufacturer's instructions."
+    ],
+    [
+      "SPF 50",
+      "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "A strong acne medicine taken as tablets. It thins the skin, so no peels for six months after it."
+    ],
+    [
+      "salicylism",
+      "A body reaction to salicylic acid absorbed from too large an area: ringing in the ears, nausea, dizziness, fast breathing. Stop, rinse and get medical help."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "EU SCCNFP opinion on alpha-hydroxy acids (salon products up to 30%, pH 3.0)",
+      "url": "https://ec.europa.eu/health/archive/ph_risk/committees/sccp/documents/out121_en.pdf"
+    },
+    {
+      "title": "Castillo & Keri 2018, Chemical peels in the treatment of acne (PMC6053170)",
+      "url": "https://europepmc.org/article/PMC/PMC6053170"
+    },
+    {
+      "title": "Arif 2015, Salicylic acid as a peeling agent (PMC4554394)",
+      "url": "https://europepmc.org/article/PMC/PMC4554394"
+    },
+    {
+      "title": "IADVL, Standard guidelines of care for chemical peels",
+      "url": "https://ijdvl.com/standard-guidelines-of-care-for-chemical-peels/"
+    },
+    {
+      "title": "Khunger, Prevention of complications in chemical peeling (PMC3047741)",
+      "url": "https://europepmc.org/article/PMC/PMC3047741"
+    },
+    {
+      "title": "Dermalogica, Pro Power Peel training manual (contraindications, patch test, layers on neck and chest)",
+      "url": "https://education.dermalogica.co.uk/Content/docs/uk_pProPowerPeelTrainingManualp-07-01-2019.pdf"
+    }
+  ],
+  "purpose": "To calm shaving bumps and blocked pores in the beard area, with timing built around shaving.",
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "40–45 minutes"
+    ],
+    [
+      "Depth",
+      "Very superficial"
+    ],
+    [
+      "Skin types",
+      "All skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No peel"
+    ],
+    [
+      "Frequency",
+      "Every two weeks, 4–6 treatments"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Treating straight after a fresh shave",
+      "Find out when he last shaved. Less than 24 hours: postpone."
+    ],
+    [
+      "Relying on the colour under the stubble",
+      "In the beard, stop by the clock."
+    ],
+    [
+      "Missing a tiny shaving nick",
+      "Check by eye and by touch, and cover every nick with petroleum jelly."
+    ],
+    [
+      "Forgetting the shaving routine",
+      "Explain: a new blade, shaving gel, in the direction of growth. Without it the bumps come back."
+    ],
+    [
+      "Treating an infected follicle",
+      "Pus, painful swelling or local heat: do not treat and refer to a doctor."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"When did you last shave? The timing of your shave matters for this treatment.\""
+    ],
+    [
+      "During",
+      "\"You will feel some tingling. If it gets very strong, tell me straight away and I will rinse it off.\""
+    ],
+    [
+      "After",
+      "\"No shaving until the time we agreed, and then a new blade and in the direction of growth. No aftershave with alcohol this week.\""
+    ]
+  ]
+}

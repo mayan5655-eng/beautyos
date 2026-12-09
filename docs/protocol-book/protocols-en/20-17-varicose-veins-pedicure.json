@@ -1,0 +1,291 @@
+{
+  "id": "20-17-varicose-veins-pedicure",
+  "chapter": 20,
+  "chapterTitle": "Pedicure (cosmetic only, with podiatrist referrals)",
+  "number": "20.17",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Pedicure for a client with varicose veins",
+  "subtitle": "A client with varicose veins or vein disease: an ordinary pedicure on the foot, lukewarm water, no exfoliation or pressure over the veins, and light massage only away from them, or no massage at all.",
+  "tags": [
+    "Depth: dead skin and nail plate only",
+    "45 minutes",
+    "All skin types",
+    "Every 4–6 weeks"
+  ],
+  "what": {
+    "text": "[[varicose veins]] are widened, twisting veins in the legs. The blood flows slowly in them, and the skin over them is sometimes thin and dry. The pedicure itself on the foot is almost the usual one. The difference is on the lower leg: no pressure, no rubbing and no heat over the veins, and massage only with light stroking away from them, or none.",
+    "why": "<b>Why it works like this:</b> pressure and friction on a widened vein irritate it and the thin skin over it. Heat widens blood vessels, and in veins that are already widened this adds strain. And when there is a sign of inflammation in a vein or a clot, massage is exactly what must not be done."
+  },
+  "suits": [
+    "A client with varicose veins or prominent veins on the lower legs, with no unusual pain",
+    "A client with small blue or purple thread veins on the lower leg",
+    "A client who has had treatment for varicose veins, once the area has healed",
+    "All skin tones"
+  ],
+  "contra": {
+    "items": [
+      "A red, hard, hot, painful line along a vein, or one swollen, hot, painful calf: a possible [[DVT (deep vein thrombosis)]]. Do not treat, and refer her for an urgent GP appointment or to NHS 111 the same day; breathlessness or chest pain means 999",
+      "An open wound near the ankle, or skin above the ankle that has darkened (brown or purple), hardened and become shiny, and is a different colour from the rest of the leg: do not treat the area, and refer her to her GP",
+      "Itchy, red, flaking skin over the veins: do not apply products to the lower leg, and refer her to her GP",
+      "Vein treatment in the last few weeks: the foot only. Do not treat the lower leg until the area has healed completely, with no wound, swelling or tenderness"
+    ],
+    "why": "<b>Why:</b> wounds near the ankle and skin changes over the veins heal slowly, and are not treated in the salon. A clot in a vein is urgent, and massage over it is dangerous.",
+    "adapt": [
+      "Compression stockings: the client takes them off for the treatment, and puts them back on at the end while seated. Give her time and help",
+      "Blood-thinning medicines: no cutting of skin, and gentle filing only",
+      "Pregnancy with varicose veins: follow 20.16, no calf massage"
+    ]
+  },
+  "adjust": {
+    "intro": "The adjustment here is mainly on the lower leg: how much you touch, with what pressure and with what heat. Decide the group by the forms, what you see on the lower legs and the [[Fitzpatrick scale]]. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Prominent, twisting varicose veins, thin or darkened skin above the ankle, blood-thinning medicines, swollen ankles, compression stockings.",
+      "m": "A few varicose veins or small thread veins, normal skin, no swelling.",
+      "r": "Small thread veins only, no prominent varicose veins."
+    },
+    "rows": [
+      [
+        "Water",
+        "Lukewarm, a short soak of the foot only",
+        "Lukewarm, up to the ankle",
+        "Lukewarm"
+      ],
+      [
+        "Exfoliation",
+        "Foot only, not the lower leg",
+        "Foot, and on the lower leg only away from the veins",
+        "Gentle, not over the veins"
+      ],
+      [
+        "Lower leg massage",
+        "None",
+        "Light stroking towards the knee, away from the veins",
+        "Light stroking towards the knee, not over the veins"
+      ],
+      [
+        "Foot massage",
+        "Soft stroking",
+        "Normal, medium",
+        "Normal"
+      ],
+      [
+        "Paraffin or heat",
+        "Not on the lower leg",
+        "Not on the lower leg",
+        "Not over the veins"
+      ],
+      [
+        "Position",
+        "Feet slightly raised on the footrest",
+        "Feet on the footrest",
+        "Normal"
+      ]
+    ],
+    "why": "<b>Why:</b> pressure, exfoliating grains and heat on widened veins irritate them and the skin. Light stroking towards the knee, away from them, helps the flow without adding strain. On darker skin, rubbing above the ankle leaves a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask whether she has varicose veins, compression stockings or recent vein treatment, and allow time for taking off compression stockings."
+      ],
+      [
+        "Before you start",
+        "The consultation form and the nail section. Ask about blood-thinning medicines, and about new pain or swelling in a leg."
+      ]
+    ],
+    "why": "<b>Why ask about new pain:</b> pain or swelling that has appeared in one leg in the last few days needs a medical check before the pedicure."
+  },
+  "equipment": [
+    "All the classic pedicure equipment (20.1), including a [[single-use foot bath liner]]",
+    "A footrest for raising the feet",
+    "A gentle massage cream or oil, with no warming or cooling ingredients",
+    "Gloves, sterile gauze, skin antiseptic and plasters"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the feet",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. The client sits in the chair with her feet resting on a clean towel on the footrest. In good light check the top and bottom of the foot, the heel, between all the toes (part them gently with your fingers), every nail, and the leg up to the knee.",
+      "why": "<b>Why check before the water:</b> after soaking the skin is white and soft, and a small wound, crack or peeling between the toes is almost invisible. What you find now decides whether you treat, how, or whether you refer.",
+      "check": "The forms are complete and signed. There is no wound, bleeding crack, open blister, white peeling between the toes, thick or discoloured nail, red side of a nail, or shaving cuts on the leg.",
+      "stop": "You find something on the \"when not to treat\" list: do not start. Explain to the client what you saw and who to see, and write it on her record card."
+    },
+    {
+      "title": "Mapping the veins",
+      "text": "The client is seated, with her lower legs bare up to the knee. Look at each lower leg from the front and the back, and mark on the record card where the prominent veins are. Touch both calves with the back of your hand and compare the warmth. Look at the skin above the ankle: colour, thickness, wounds.",
+      "why": "<b>Why map them:</b> that way you know in advance where not to touch, and do not find a prominent vein in the middle of a massage stroke.",
+      "check": "It is clear where the veins are, and both lower legs are equal in warmth and colour.",
+      "stop": "A red, hot line, one swollen, painful calf, or a wound above the ankle: do not go on, and refer her. For a hot, swollen, painful calf: an urgent GP appointment or NHS 111 the same day; breathlessness or chest pain: 999."
+    },
+    {
+      "title": "Pedicure on the foot",
+      "text": "Lukewarm water in the lined foot bath, following the table. Cutting straight across, pushing back the cuticle, smoothing hard skin and exfoliating the foot, as in 20.1. The feet are slightly raised on the footrest when they are not in the water.",
+      "why": "<b>Why lukewarm and raised:</b> hot water widens veins, and feet left hanging for a long time swell.",
+      "check": "The foot has been treated, and the client is comfortable."
+    },
+    {
+      "title": "Lower leg: stroking only, away from the veins",
+      "text": "In the standard and less strict columns: put cream on your palm, and stroke the lower leg in long, slow movements from the ankle to the knee, on the side with no prominent veins. Your palm is flat, with no pressure and no kneading. In the stricter column: only apply cream gently, with no massage.",
+      "why": "<b>Why towards the knee and with no pressure:</b> stroking in the direction the blood flows back to the heart is pleasant and helpful, and pressure on a widened vein irritates it.",
+      "check": "The movement is soft, and the client feels no pain.",
+      "stop": "Pain, tingling or discomfort in the lower leg: stop massaging the lower leg."
+    },
+    {
+      "title": "Foot massage",
+      "text": "Circles with your thumbs on the sole, a gentle pull on each toe, stroking the top of the foot up to the ankle. At the strength given in the table.",
+      "why": "<b>Why you can do more here:</b> the foot does not usually have widened veins, and massage there is calming and pleasant.",
+      "check": "The client is relaxed, and her feet are warm."
+    },
+    {
+      "title": "Polish, compression stockings and getting up",
+      "text": "Polish as needed. If the client wears compression stockings, wait for the polish to dry, and help her put them on while seated. She gets up slowly.",
+      "why": "<b>Why help with the stockings:</b> compression stockings are hard to put on, and pulling hard over fresh polish or skin with cream on it slips and smears.",
+      "check": "The stockings are in place, and the client is steady."
+    },
+    {
+      "title": "After the client: foot bath, tools and log",
+      "text": "The liner goes from the foot bath into the bin, and you wipe and disinfect the foot bath following 20.19. Metal tools go into a closed container marked \"used\". Then clean them with water, soap and a brush, rinse, dry with disposable paper, and pass them on for [[high-level disinfection]] or [[sterilisation]] according to the kind of contact. File, buffers, orange stick and toe separators go in the bin, or are given to the client.",
+      "why": "<b>Why clean first:</b> disinfectant does not get through skin residue. A tool that has not been cleaned is not really disinfected, even if it sat in the container. A tool that has had blood on it goes for sterilisation in every case.",
+      "check": "The foot bath is dry and entered in the [[cleaning log]], the used tools are in the closed container, and the station is ready for the next client."
+    }
+  ],
+  "after": {
+    "items": [
+      "Put her feet up a few times a day",
+      "Carry on with compression stockings as her doctor advised",
+      "No hot-water bottle or heat pad on the lower legs",
+      "A red, painful line along a vein, or one swollen, hot calf: an urgent GP appointment or NHS 111 the same day; breathlessness or chest pain: 999"
+    ],
+    "why": "<b>Why:</b> putting the feet up and compression stockings help the blood flow back. Direct heat widens the veins."
+  },
+  "doctor": "Refer her straight away, for an urgent GP appointment or to NHS 111 the same day, if you see: a red, hard, hot, painful line along a vein. One swollen, hot, red or painful calf. Breathlessness or chest pain: call 999. Refer her to her GP if you see: a wound near the ankle, skin above the ankle that has darkened, hardened and become shiny, or itchy, flaking skin over the veins. And for the foot, as in any pedicure, to her GP or an HCPC-registered [[podiatrist]].",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 4–6 weeks."
+      ],
+      [
+        "Records you must keep",
+        "The vein map, the strength of the massage and where, compression stockings, and changes in the skin from visit to visit."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> a change in the skin above the ankle develops slowly. Without comparing with the previous visit you do not see it."
+  },
+  "tip": "Let a client with varicose veins choose: light massage on the lower leg, or on the foot only. Many of them are used to being told \"you can't\", and appreciate a beauty therapist who explains what she can have and why.",
+  "glossary": [
+    [
+      "varicose veins",
+      "Widened, twisting veins on the legs, blue and raised under the skin. Blood flows slowly in them, and pressure or heat on them puts a strain on them."
+    ],
+    [
+      "DVT (deep vein thrombosis)",
+      "A blood clot stuck in a vein in the leg. Signs: one calf that is swollen, warm, red and painful, or a hard red line along a vein. It is urgent: do not massage, and send her for an urgent GP appointment or to NHS 111 the same day. Breathlessness or chest pain: call 999."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin hard rubbing or a scratch more easily leaves a dark mark."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after rubbing, an injury or irritation of the skin. Common on darker skin and can last for months, including on the top of the foot and the ankle."
+    ],
+    [
+      "podiatrist",
+      "A health professional registered with the Health and Care Professions Council (HCPC) who treats problems of the foot: corns, ingrown toenails, fungal infection, wounds and the diabetic foot. In the UK \"podiatrist\" and \"chiropodist\" are protected titles. A beauty therapist never presents herself as either."
+    ],
+    [
+      "single-use foot bath liner",
+      "A plastic liner that lines the foot bath and is thrown away after every client. The water does not touch the bath itself."
+    ],
+    [
+      "high-level disinfection",
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as toenail clippers and pushers. Clean the tool with soap, water and a brush before you disinfect it."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria, viruses and spores, in an autoclave or a dry heat oven. Required for every tool that has penetrated the skin or had blood on it. The tools are packed in a pouch with a date and a colour indicator."
+    ],
+    [
+      "cleaning log",
+      "A sheet or file where you record, after every client, when the foot bath was cleaned and disinfected, with what and by whom. In an inspection it shows the procedure is really carried out."
+    ]
+  ],
+  "purpose": "To give a full foot pedicure to a client with varicose veins, with no pressure, friction or heat on the veins, and to recognise signs that need referral.",
+  "sources": [
+    "Ministry of Health uniform specification for item 1.4a (Israel; manicure and pedicure): foot baths, disposable liners, disinfection and sterilisation",
+    "Background research on waxing legs with varicose veins: do not work over the veins",
+    "General knowledge of vein disease, phlebitis and blood clots (not verified in an open source, for review by a professional reviewer)",
+    "General professional knowledge of pedicure technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Dead skin and nail plate only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Fine, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Every 4–6 weeks"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Kneading and deep massage on the lower leg",
+      "Flat stroking towards the knee, away from the veins, or none."
+    ],
+    [
+      "A grainy exfoliant over the veins",
+      "Exfoliate the foot, and on the lower leg only away from the veins."
+    ],
+    [
+      "Hot water \"because it feels nice\"",
+      "Lukewarm, and a short soak."
+    ],
+    [
+      "Carrying on when there is a red, painful line",
+      "Stop and refer her straight away."
+    ],
+    [
+      "Forgetting the compression stockings at the end",
+      "Help her put them on while seated, once the polish has dried."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I will look at your lower legs to see where the veins are, and there I will not press or rub.\""
+    ],
+    [
+      "During",
+      "\"On the lower leg just light stroking, like this. If anything feels unpleasant, tell me and I will move to the foot only.\""
+    ],
+    [
+      "After",
+      "\"Put your feet up, carry on with the stockings, and no direct heat on your legs. If you get new pain and swelling in one leg, see your GP that day.\""
+    ]
+  ]
+}

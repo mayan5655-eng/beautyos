@@ -1,0 +1,293 @@
+{
+  "id": "08-33-signature-multi-device",
+  "chapter": 8,
+  "chapterTitle": "Devices: hydrodermabrasion, microdermabrasion, ultrasonic and dermaplaning",
+  "number": "8.33",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Multi-device signature treatment",
+  "subtitle": "For skin with several concerns: a combination of several devices in a fixed order, where the contraindications of every device add up. Only one exfoliating device per treatment.",
+  "tags": [
+    "Depth: superficial",
+    "75–90 minutes",
+    "Care on darker skin",
+    "Every 4 weeks"
+  ],
+  "purpose": "To build a personal treatment from several devices, in a safe, fixed order, without overloading the skin.",
+  "glance": [
+    [
+      "Time",
+      "75–90 minutes"
+    ],
+    [
+      "Depth",
+      "Superficial"
+    ],
+    [
+      "Skin types",
+      "Several concerns at once"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "Every 4 weeks"
+    ],
+    [
+      "Level",
+      "Experienced, with training on every device"
+    ]
+  ],
+  "what": {
+    "text": "A signature treatment combines devices from this chapter according to what the skin needs today. The order is fixed: cleansing, analysis, exfoliation with one device, softening and extractions if needed, infusion, calming and SPF. Each device is chosen from its own protocol in this chapter (protocols 8.1 to 8.32).",
+    "why": "<b>Two rules:</b> first, only one exfoliating device per treatment (hydrodermabrasion, microdermabrasion, scrubber, an [[oxygenation capsule]] following 8.19, or the blade), because exfoliation adds up. Second, the contraindications of all the devices in the treatment add up. If there is a contraindication to one of them, it comes out of the treatment."
+  },
+  "suits": [
+    "Skin with congestion, dullness and dryness together",
+    "A regular client whose skin you know",
+    "A treatment before an event (a few days before)",
+    "A client who has already had each of the devices on its own"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no device treatments. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "All the contraindications of every device in the treatment, together. Check each one following its own protocol",
+      "A pacemaker or other electronic implant, a metal implant in the area, epilepsy: no current or ultrasound devices",
+      "Isotretinoin tablets for acne now or in the last six months: the skin is thin and injured easily",
+      "An active herpes sore (cold sore on the lip), an open wound, sunburn, a rash or an infection in the area",
+      "A mole or spot that has changed, bleeds or does not heal: do not touch it, and refer to a doctor",
+      "Botulinum toxin or filler injections in the area in the last two weeks, or laser or a deep peel by a doctor less than a month ago",
+      "A new client, or one who has not yet had the devices on their own"
+    ],
+    "why": "<b>Why they add up:</b> every device adds its own risk. A treatment that combines three devices has to meet all the rules of all three. In pregnancy and breastfeeding the skin reacts more strongly and tends to pigment, and under this book's rules no device treatments are done then.",
+    "adapt": [
+      "Blood-thinning medicines: no suction and no blade. The other devices at the lowest intensity, and record it",
+      "Diabetes: work more gently, because sensation and healing are weaker. Uncontrolled diabetes: postpone",
+      "Fitzpatrick IV–VI: the stricter column, and a gentle exfoliating device only (hydrodermabrasion or capsule)"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide which group the client belongs to by the [[Fitzpatrick scale]], the thickness of her skin, its sensitivity and what came up in the consultation. When in doubt, work in the stricter column. In every column, the exact device settings always follow the manufacturer's instructions and your training.",
+    "who": {
+      "s": "Fitzpatrick IV–VI, thin or sensitive skin, a tendency to pigment, a client having the combination for the first time.",
+      "m": "Normal skin that has already had each device on its own.",
+      "r": "Thick skin that has already had the combination with no reaction."
+    },
+    "rows": [
+      [
+        "Number of devices",
+        "2",
+        "2–3",
+        "3–4"
+      ],
+      [
+        "Exfoliating device",
+        "One, the gentle one (hydrodermabrasion or capsule)",
+        "One",
+        "One"
+      ],
+      [
+        "Intensity on each device",
+        "The manufacturer's lowest",
+        "Less than she has in a single treatment",
+        "As in a single treatment, no more"
+      ],
+      [
+        "Acid as well",
+        "No",
+        "No",
+        "Only following 8.16 or 8.31"
+      ],
+      [
+        "When to stop the whole treatment",
+        "First pink",
+        "Light, even pink",
+        "Light, even pink"
+      ],
+      [
+        "Interval",
+        "4–6 weeks",
+        "4 weeks",
+        "4 weeks"
+      ],
+      [
+        "Season",
+        "Autumn–winter",
+        "All year, with SPF 50",
+        "All year, with SPF 50"
+      ]
+    ],
+    "why": "<b>Why less than in each single treatment:</b> devices add up, and each one increases the reaction to the next. On darker skin any extra irritation raises the risk of a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When planning",
+        "Write down the list of devices for the treatment in advance, and for each one check its own \"when not to treat\" list."
+      ],
+      [
+        "Before the treatment",
+        "Every device has been checked, and every tip is single-use, sterilised or disinfected, following its own protocol."
+      ]
+    ],
+    "why": "<b>Why write it down in advance:</b> in the middle of a long treatment it is easy to forget that one device does not suit the client. The written list stops that."
+  },
+  "equipment": [
+    "The devices you have chosen, each with its own tips and products",
+    "Cleanser, eye pads, magnifying lamp",
+    "Water-based serum for infusion, calming mask",
+    "Moisturiser, SPF 50",
+    "The written list of devices for the treatment"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "devices"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and skin analysis",
+      "text": "The client fills in the {{form:general}} and the {{form:devices}}. You fill in the {{form:skin-assessment}}, you go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Go through the contraindications of every device on the list.",
+      "why": "<b>Why every time:</b> medicines, pregnancy and recent treatments change from visit to visit. Most problems happen because nobody asked.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the list applies, or the client is not sure whether she is pregnant: no treatment today."
+    },
+    {
+      "title": "Protection and cleansing",
+      "text": "Contact lenses out, jewellery and earrings off, hair tied back. Damp pads over the eyes. Remove make-up and cleanse twice.",
+      "illustration": "face-protect.svg",
+      "why": "<b>Why:</b> the eyes are the easiest area to injure in a device treatment. Jewellery gets in the way of movement, and with electrical devices it also conducts.",
+      "check": "The eyes are covered, and the skin is clean with no make-up."
+    },
+    {
+      "title": "Analysis and choice",
+      "text": "Look at the skin under the lamp, and confirm or change the list: what the skin needs today, and what it will not tolerate.",
+      "why": "<b>Why now:</b> the skin changes from month to month. What you planned over the phone does not always match what you see.",
+      "check": "A final list, with one exfoliating device.",
+      "stop": "The skin is irritated or red today: a calming classic facial instead."
+    },
+    {
+      "title": "Exfoliation with one device",
+      "text": "Carry out the exfoliation step following its own protocol (for example 8.1, 8.10, 8.19 or 8.21), at the intensity in the column here, and always the lowest at the first combined treatment.",
+      "illustration": "device-stretch.svg",
+      "why": "<b>Why only one:</b> two exfoliating devices one after the other are like two peels on the same day.",
+      "check": "Light pink at most.",
+      "stop": "Strong pinkness already: skip the irritating steps, and move on to calming."
+    },
+    {
+      "title": "Extractions (if needed)",
+      "text": "Only if there are blockages. Soften first (scrubber 8.24, enzyme 7.4 or steam), then gentle pressure, up to 2 attempts.",
+      "check": "The blockages come out with gentle pressure.",
+      "stop": "Blood or pain: leave it."
+    },
+    {
+      "title": "Infusion",
+      "text": "Ultrasonic infusion (8.25) or galvanic infusion (chapter 9, following your training), with a calming, hydrating [[water-based serum]].",
+      "why": "<b>Why a calming serum:</b> after exfoliation and extractions the skin absorbs a lot. This is the time to calm, not to add a strong active ingredient.",
+      "check": "The skin is moisturised and calm.",
+      "stop": "Heat, tingling or rising redness: move on to calming."
+    },
+    {
+      "title": "Calming",
+      "text": "A calming mask or cooling, according to what the skin needs.",
+      "check": "The pinkness goes down."
+    },
+    {
+      "title": "Finish and protection",
+      "text": "Calming moisturiser and SPF 50. The client does not leave the salon without protection.",
+      "why": "<b>Why in winter too:</b> after exfoliation the protective layer is thinner, and sun in the first few days raises the risk of pigmentation.",
+      "check": "The skin is calm, pink at most, and protected. The client knows what to do at home."
+    },
+    {
+      "title": "Cleaning the device and records",
+      "text": "Each device is cleaned following its own protocol. Record in the client file: the device and tip, the settings you chose, the areas, the number of passes and how the skin reacted.",
+      "why": "<b>Why:</b> anything that touched one client's skin does not pass to the next without cleaning, disinfection or sterilisation according to the type of instrument. The records are the starting point for the next treatment.",
+      "check": "Single-use items are in the bin, reusable parts have been cleaned, and the file is up to date."
+    }
+  ],
+  "mistakes": [
+    [
+      "Two exfoliating devices in the same treatment",
+      "One only."
+    ],
+    [
+      "Checking contraindications for the first device only",
+      "For every device on the list."
+    ],
+    [
+      "Combining devices for a new client",
+      "Each device on its own first."
+    ],
+    [
+      "Single-treatment intensity on every device",
+      "In a combination, less."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Today I have built you a treatment from several devices, based on what your skin needs. If anything is unpleasant, tell me and we will skip it.\""
+    ],
+    [
+      "During",
+      "\"Now the calming part.\""
+    ],
+    [
+      "After",
+      "\"Your skin has had a lot today. For two days, only gentle products, and sunscreen.\""
+    ]
+  ],
+  "after": {
+    "items": [
+      "24 hours: no heavy make-up, sauna, swimming pool or hard exercise",
+      "3–5 days: no retinol, acids or home exfoliation",
+      "SPF 50 every day, and every two hours outdoors",
+      "48 hours: only gentle products",
+      "A simple moisturiser twice a day"
+    ],
+    "why": "<b>What to expect:</b> light pinkness that fades within a few hours, and sometimes a feeling of tightness for up to three days. Peeling should not appear. If there is peeling, the treatment was too strong, and next time you lower the intensity."
+  },
+  "doctor": "Bruising, blisters, open sores, redness or swelling that does not go down after 48–72 hours, a new dark mark in the weeks after, or signs of infection (local heat, pus, pain that is getting worse): record it, photograph it and refer to a doctor.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 4 weeks."
+      ],
+      [
+        "Records you must keep",
+        "Which devices, in what order, the settings you chose on each one, and how the skin reacted."
+      ]
+    ],
+    "why": "<b>Why record the order:</b> if there is a reaction, only the full list will tell you what caused it, and what to leave out next time."
+  },
+  "tip": "UK prerequisites: England plans to bring some parts of this treatment, such as ultrasonic infusion and any acid layer into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Each device step follows the UK note in its own protocol, and a single hybrid device that combines two or more technologies may fall into a higher-risk tier of the proposals. Before you offer this treatment, see Working in England (1.23) at the front of the book. A good signature treatment looks simple. If you are torn between three devices and four, choose three. The client remembers how her skin felt, not how many devices there were.",
+  "glossary": [
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ],
+    [
+      "water-based serum",
+      "A serum with no oils and no silicones. Only this kind is suitable for infusion with a device, because oil blocks the action."
+    ],
+    [
+      "oxygenation capsule",
+      "A single-use head containing an exfoliating ingredient that reacts with a special gel to create bubbles of carbon dioxide (CO2) on the skin, and exfoliates gently. Protocol 8.19."
+    ]
+  ],
+  "sources": [
+    "General device safety template and templates for each device family, from manufacturers' public instructions for use (background research)",
+    "User guide from a device manufacturer (Israel): building a treatment as a sequence by device type and area",
+    "Ministry of Health uniform specification for cosmetic treatment businesses (Israel, 2021): disinfection, sterilisation, single-use items and products",
+    "General device safety template from manufacturers' public instructions for use (background research, no wording copied)"
+  ],
+  "reviewed": null
+}

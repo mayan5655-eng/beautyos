@@ -1,0 +1,168 @@
+{
+  "id": "04-53-neck-decollete-renewal",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.53",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Neck and décolletage: renewal and firming",
+  "subtitle": "For lined, thin skin on the neck and chest: a full treatment devoted to this area, with gentle pressure, moisture, antioxidants and upward massage.",
+  "tags": ["Depth: skin surface only", "45 minutes", "Lined neck and décolletage", "Course every 2–4 weeks"],
+  "purpose": "To improve the moisture, texture and look of the skin on the neck and décolletage, an area that ages quickly and gets little care.",
+  "what": {
+    "text": "The skin on the neck and décolletage is thinner than facial skin, has fewer oil glands, and gets a lot of sun and almost never any sunscreen. So horizontal lines, thin skin that creases ([[crepey skin]]), pigmentation spots and visible capillaries appear early there. The treatment is a separate protocol for the area: cleansing, very gentle exfoliation, antioxidants and moisture, upward massage, and a mask. For extending a facial to the neck see 3.23, and for a peel on the neck see 6.36.",
+    "why": "<b>Why it works:</b> thin, dry skin creases more. Moisture and lipids plump it, antioxidants protect it from further damage, and the massage boosts blood flow. The improvement is in texture and moisture. Laxity of the neck muscles does not change with a cosmetic treatment."
+  },
+  "suits": [
+    "Horizontal lines on the neck, creasing skin on the décolletage",
+    "Sun spots and visible capillaries on the chest after years in the sun",
+    "Dry, thin skin on the neck that gets no care",
+    "All skin tones ([[Fitzpatrick scale]] I–VI)"
+  ],
+  "contra": {
+    "items": [
+      "A lump or swelling in the neck, the glands or the thyroid: do not massage, and refer to a doctor",
+      "A mole or mark that has changed, bleeds or does not heal: do not touch it, and refer",
+      "Infection, an open wound or a rash in the area: postpone",
+      "Surgery or radiotherapy in the neck or chest area: do not treat the area until healing is complete, and follow the guidance the client was given (see 2.13)"
+    ],
+    "why": "<b>Why:</b> the neck has glands, large blood vessels and the thyroid. A lump or swelling there needs a doctor, and massage over it can hide it or make it worse.",
+    "adapt": [
+      "Very thin skin or blood thinners: only the weight of your hand as pressure (see 4.34)",
+      "Sensitive skin or skin irritated by perfume: fragrance-free products. Many clients spray perfume exactly on the neck",
+      "Pregnancy and breastfeeding: allowed, in the stricter column. Enzyme only after talking it through with the client, and if in doubt skip it. A semi-reclined position, and when breastfeeding no products on the breast area"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group using the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. The skin on the neck is more sensitive than the same client's facial skin. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Very thin skin, darker skin (Fitzpatrick IV–VI), blood thinners, pregnancy and breastfeeding.",
+      "m": "Normal mature skin on the neck and décolletage.",
+      "r": "Relatively thick skin that has already had this treatment."
+    },
+    "rows": [
+      ["Exfoliation", "Gentle enzyme, for a short time", "Gentle enzyme", "Enzyme or a gentle gommage"],
+      ["Warmth", "None", "A warm towel", "A warm towel"],
+      ["Massage pressure", "The weight of the hand only", "Light", "Light to medium, not on the front of the neck"],
+      ["Mask", "Nourishing cream", "Cream or alginate", "Alginate or a firming mask"],
+      ["Interval", "3–4 weeks", "2–4 weeks", "2–3 weeks"],
+      ["Season", "Autumn and winter", "Autumn to spring", "All year with protection"]
+    ],
+    "why": "<b>Why:</b> neck skin is thin and easily damaged, and on darker skin irritation in the area leaves a mark ([[PIH]]). The front of the neck gets no pressure in any column."
+  },
+  "prep": {
+    "cards": [
+      ["When booking", "Ask her to wear a top that is easy to take off or open, and to come without perfume on her neck."],
+      ["Before you start", "Consultation form. Ask about the thyroid, surgery and radiotherapy in the area."]
+    ],
+    "why": "<b>Why no perfume:</b> perfume on skin that is being exfoliated and massaged irritates, and sometimes causes pigmentation marks in sunlight."
+  },
+  "equipment": [
+    "Gentle cleanser",
+    "Gentle enzyme exfoliant",
+    "Antioxidant serum and hydrating serum",
+    "Rich massage cream",
+    "Nourishing mask, alginate or firming mask",
+    "Large towels for covering",
+    "Rich moisturiser and SPF 30 or higher sunscreen"
+  ],
+  "forms": ["general", "treatment-consent", "skin-assessment", "pregnancy"],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. You complete the {{form:skin-assessment}} for the neck and décolletage. Look at all the skin in good light.",
+      "why": "<b>Why look at everything:</b> the chest gets a lot of sun and few checks. Sometimes you are the first person to see a changing mark there.",
+      "check": "No lump, suspicious mark, or area that has had surgery or radiotherapy.",
+      "stop": "A lump, swelling or changing mark: do not treat, and refer."
+    },
+    {
+      "title": "Covering and cleansing",
+      "text": "Cover what you are not treating with a towel. Gently cleanse the neck and décolletage, including the sides and behind the ears. Remove with pressing movements.",
+      "why": "<b>Why cover:</b> the client is more exposed than in a facial. Covering keeps her warm and comfortable.",
+      "check": "The area is clean and the client is covered and comfortable."
+    },
+    {
+      "title": "Gentle exfoliation",
+      "text": "A gentle enzyme according to the table and the manufacturer's instructions, for the short time. No exfoliating devices and no coarse grains.",
+      "why": "<b>Why gentler than the face:</b> the same product the face tolerates can irritate the neck, which is thinner.",
+      "check": "The skin is smooth, with no redness.",
+      "stop": "Redness or stinging: remove at once and cool."
+    },
+    {
+      "title": "Antioxidants and moisture",
+      "text": "Antioxidant serum, then hydrating serum, pressed in with the palms from bottom to top.",
+      "why": "<b>Why antioxidants:</b> the area has had sun for years, and antioxidants protect it from further damage.",
+      "check": "The layers have absorbed."
+    },
+    {
+      "title": "Upward massage",
+      "text": "10–15 minutes with a rich cream. On the décolletage: strokes from the centre towards the shoulders and armpits. On the neck: strokes upwards from the collarbone, only on the sides and the back. On the front of the neck only a very light stroke, with no pressure. On the jawline: lifts from the chin towards the ears. Finish with light strokes downwards from under the ear, along the side of the neck, to the collarbone.",
+      "why": "<b>Why no pressure on the front of the neck:</b> large blood vessels and the windpipe run there, and the thyroid is there. Pressure on this area is unpleasant and unsafe. <b>Why finish downwards:</b> lymph from the face and neck drains down the side of the neck to the collarbone (see 1.6). The last strokes follow its direction.",
+      "check": "The skin is warm and soft, and the client is relaxed.",
+      "stop": "Dizziness, discomfort or pain: stop."
+    },
+    {
+      "title": "Mask",
+      "text": "A mask according to the table on the neck and décolletage. While the mask is on, massage the scalp or hands.",
+      "why": "<b>Why:</b> the mask seals in the moisture and leaves the skin soft.",
+      "check": "The mask is even.",
+      "stop": "Itching or burning: remove it."
+    },
+    {
+      "title": "Finishing and protection",
+      "text": "Remove the mask, then a rich moisturiser and a generous layer of sunscreen on the neck, décolletage and ears.",
+      "why": "<b>Why protection here:</b> most clients put sunscreen only on the face. The neck and décolletage get all the sun.",
+      "check": "The whole area is protected."
+    }
+  ],
+  "after": {
+    "items": [
+      "Any cream she puts on her face, she carries on down to the neck and décolletage",
+      "Sunscreen on the neck and décolletage every morning",
+      "Perfume on clothes, not on the skin",
+      "Sleeping on her back if comfortable, and a pillow that is not too high",
+      "Watch out for looking down at the phone for long periods"
+    ],
+    "why": "<b>Why perfume on clothes:</b> perfume on skin exposed to the sun can cause pigmentation marks on the neck."
+  },
+  "doctor": "Refer to a doctor if: there is a lump, swelling or difficulty swallowing. A mark on the chest that changes, bleeds or does not heal. A rough, scaly patch that keeps coming back. A rash that spreads after the treatment.",
+  "series": {
+    "cards": [
+      ["Course", "6 treatments every 2–4 weeks, then maintenance, or as a regular extension of the facial (3.23)."],
+      ["Records you must keep", "The skin map, the products, the skin's reaction, and photos of the neck and décolletage in the same lighting, only with written consent."]
+    ],
+    "why": "<b>Why photos:</b> neck lines change slowly, and without a comparison the client will not see an improvement."
+  },
+  "tip": "At the end of every facial, carry on for two minutes with the cream down to the neck and décolletage and show the client. Many clients simply do not know that the neck needs the same care.",
+  "glossary": [
+    ["crepey skin", "Thin, dry skin that creases into many fine lines like crêpe paper, mainly on the neck, chest and under the eyes."],
+    ["Fitzpatrick scale", "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest and burns quickly, type VI is the darkest."],
+    ["PIH (post-inflammatory hyperpigmentation)", "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."]
+  ],
+  "sources": [
+    "American Academy of Dermatology (AAD): sun damage, protection and wrinkles",
+    "DermNet: sun damage and lesions that need a doctor",
+    "Published protocols from professional skincare companies for the neck and décolletage (background research, no wording copied)",
+    "Case report of neck muscle injury from massage with a hard tool (PMC10901591)"
+  ],
+  "reviewed": null,
+  "glance": [
+    ["Time", "45 minutes"],
+    ["Depth", "Skin surface only"],
+    ["Skin types", "All skin tones"],
+    ["Pregnancy and breastfeeding", "Allowed, in the stricter column"],
+    ["Frequency", "Every 2–4 weeks"],
+    ["Level", "Beginner"]
+  ],
+  "mistakes": [
+    ["Pressure on the front of the neck", "Only a very light stroke, and work on the sides and the back."],
+    ["Using the same exfoliant as on the face", "On the neck, a gentler and shorter exfoliation."],
+    ["Massaging over a lump in the neck", "A lump or swelling goes to a doctor."],
+    ["Forgetting sunscreen on the décolletage", "Sunscreen on the whole area, including the ears."]
+  ],
+  "say": [
+    ["Before", "\"The neck and chest get the most sun and the least care. Today the whole treatment is for them.\""],
+    ["During", "\"If anything feels uncomfortable on your neck, tell me and I will go lighter.\""],
+    ["After", "\"Any cream you put on your face, carry it on down to your neck and chest. Sunscreen too.\""]
+  ]
+}

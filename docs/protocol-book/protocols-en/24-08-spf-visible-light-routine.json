@@ -1,0 +1,264 @@
+{
+  "id": "24-08-spf-visible-light-routine",
+  "chapter": 24,
+  "chapterTitle": "Home care plans",
+  "number": "24.8",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "SPF and visible light protection routine",
+  "subtitle": "A sun protection routine for every client: which cream, how much, when to reapply, and when she also needs protection from visible light. The step every plan in this book rests on.",
+  "tags": [
+    "Depth: home routine",
+    "A 15-minute explanation",
+    "All skin types",
+    "Once, with a reminder at every visit"
+  ],
+  "what": {
+    "text": "Structured guidance on sunscreen. A [[broad spectrum]] cream with SPF 30 or higher every morning, in a generous layer on the face, neck and ears, and reapplied outdoors. For a client with dark marks, melasma or darker skin: a tinted cream, because the [[iron oxides]] in it also block [[visible light]]. And also: a hat, shade, and the hours when the sun is weaker.",
+    "why": "<b>Why it works:</b> the sun is the main cause of dark marks, wrinkles and skin cancer. UVB rays burn, UVA rays reach deeper and speed up skin ageing, and visible light sets off marks and melasma in skin prone to them. Sunscreen works only in a sufficient amount and when reapplied. Most clients apply less and reapply rarely."
+  },
+  "suits": [
+    "Every client, as part of every plan",
+    "A client with dark marks, melasma or after brightening treatments",
+    "A client using retinol or acids, or after a peel",
+    "Men, in whom skin cancer is more common and sun protection less usual",
+    "Pregnancy and breastfeeding: allowed and important, because melasma is common in pregnancy"
+  ],
+  "contra": {
+    "items": [
+      "A reaction to sunscreen (redness, itching, a rash): switch to a mineral cream, and test it on the arm",
+      "A rash that appears in the sun even with protection: refer her to her GP",
+      "Sunburn with blisters over a large area, a fever or chills: refer her to her GP, or NHS 111 if it is urgent"
+    ],
+    "why": "<b>Why:</b> a reaction to sunscreen is usually to a particular filter or to fragrance, and mineral filters are usually better tolerated. A rash from the sun itself needs a diagnosis.",
+    "adapt": [
+      "Sensitive skin or rosacea: a mineral cream (zinc oxide or titanium dioxide)",
+      "Oily or acne-prone skin: a light, oil-free cream",
+      "Darker skin: a tinted cream that matches her tone, so that it does not leave a white cast",
+      "Pregnancy and breastfeeding: allowed, preferably a tinted cream"
+    ]
+  },
+  "adjust": {
+    "intro": "Everyone needs protection. What changes is the type of cream and how strict to be. Set the column using the [[Fitzpatrick scale]] and {{form:skin-assessment}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "Melasma, a tendency to marks, darker skin (Fitzpatrick IV–VI) with marks, after a peel or laser, retinol, pregnancy.",
+      "m": "Fair to medium skin, indoor work, ordinary exposure.",
+      "r": "Skin with no tendency to marks, little exposure."
+    },
+    "rows": [
+      [
+        "Type of cream",
+        "Broad spectrum, SPF 30 or higher, tinted",
+        "Broad spectrum, SPF 30 or higher",
+        "Broad spectrum, SPF 30 or higher"
+      ],
+      [
+        "How much",
+        "A generous layer, the amount the manufacturer recommends",
+        "A generous layer, as the manufacturer says",
+        "A generous layer, as the manufacturer says"
+      ],
+      [
+        "Reapplying outdoors",
+        "About every two hours, and after water and sweat",
+        "About every two hours, and after water and sweat",
+        "About every two hours, and after water and sweat"
+      ],
+      [
+        "At home by a window",
+        "Yes",
+        "Yes, if she sits by a window",
+        "According to exposure"
+      ],
+      [
+        "Hat and shade",
+        "Always outdoors",
+        "In the strong hours",
+        "In the strong hours"
+      ],
+      [
+        "Lips",
+        "Lip balm with SPF 30 or higher, reapplied outdoors",
+        "Lip balm with SPF",
+        "Lip balm with SPF"
+      ]
+    ],
+    "why": "<b>Why:</b> with melasma and skin prone to marks, visible light also sets off pigment, and even short exposure by a window adds up. So there you choose a tinted cream, and are strict at home too."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her to bring the sunscreen she uses."
+      ],
+      [
+        "At the visit",
+        "Ask how much she is outdoors, where she sits at work, and whether she reapplies."
+      ]
+    ],
+    "why": "<b>Why:</b> her cream, and her daily routine, decide what needs to change. Sometimes all she needs is to add a reapplication at midday."
+  },
+  "equipment": [
+    "Several sunscreen samples: mineral, light, tinted and untinted",
+    "A mirror",
+    "A home routine card to print",
+    "Lip balm with SPF"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Forms and questions",
+      "text": "The client fills in {{form:general}} and signs {{form:treatment-consent}}. Fill in {{form:skin-assessment}} together: marks, sensitivity, sun exposure.",
+      "why": "<b>Why:</b> the answers decide which cream and how strict.",
+      "check": "It is clear which column she is in."
+    },
+    {
+      "title": "Her cream",
+      "text": "Look at the cream she brought: SPF 30 or higher? Broad spectrum? Suitable for her skin type?",
+      "why": "<b>Why:</b> a cream that feels unpleasant stays in the drawer. A cream that suits the skin gets applied every day.",
+      "check": "You know whether her cream is suitable."
+    },
+    {
+      "title": "How much",
+      "text": "Apply it together: a generous layer over the whole face, the neck, the ears and the hairline, in the amount the manufacturer recommends. She sees in the mirror how much that is.",
+      "why": "<b>Why show her:</b> most clients apply less than they need, and get lower protection than the pack says.",
+      "check": "She applies the same amount on her own."
+    },
+    {
+      "title": "When",
+      "text": "Every morning, as the last step before make-up. Outdoors, reapply about every two hours and after the sea, the pool and sweating. In the stricter column, at home by a window too.",
+      "why": "<b>Why reapply:</b> the cream comes off with sweat, touch and water, and loses effect over the day.",
+      "check": "There is a reapplication plan that fits her day."
+    },
+    {
+      "title": "Visible light",
+      "text": "For clients in the stricter column: a tinted cream. Explain that the tint is not only make-up, it is part of the protection.",
+      "why": "<b>Why:</b> the iron oxides in the tint block visible light, which sets off melasma and marks.",
+      "check": "She understands why it has to be a tinted cream."
+    },
+    {
+      "title": "Beyond the cream",
+      "text": "A wide-brimmed hat, sunglasses, shade, and morning or evening sun. Lip balm with SPF.",
+      "why": "<b>Why:</b> no cream protects completely. A hat and shade cut exposure even before the cream.",
+      "check": "The client has chosen what she will add."
+    }
+  ],
+  "after": {
+    "items": [
+      "Sunscreen every morning, all year round, even on a cloudy day",
+      "A generous layer: face, neck, ears",
+      "Reapply outdoors about every two hours, and after water and sweat",
+      "With dark marks or melasma: a tinted cream, and by a window too",
+      "A hat, shade and lip balm with SPF"
+    ],
+    "why": "<b>Why:</b> daily protection is the only thing in this book that suits every client, at every age and in every season. Every other plan rests on it."
+  },
+  "doctor": "Refer her to her GP for: a new mark or mole, or one that is changing, bleeding or has an irregular edge. A rough, scaly patch that does not go. A rash that appears in the sun even with protection. For a burn with blisters over a large area, a fever or chills: her GP, or NHS 111 if it is urgent.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Full guidance once, and a short reminder at every visit."
+      ],
+      [
+        "Records you must keep",
+        "Which cream was chosen and why, which column she is in, and what she added beyond the cream."
+      ]
+    ],
+    "why": "<b>Why:</b> when a mark comes back, the first thing you check is the protection. The records show what was recommended."
+  },
+  "tip": "Ask \"when did you last apply it?\", not \"do you wear sunscreen?\". The answer to the first question is almost always \"in the morning\", even at four in the afternoon after a day outdoors.",
+  "glossary": [
+    [
+      "broad spectrum",
+      "A sunscreen that protects both from UVB rays, which cause burning, and from UVA rays, which reach deeper and cause dark marks and ageing."
+    ],
+    [
+      "iron oxides",
+      "Pigments that give a sunscreen its tint. They also block some of the visible light that sets off dark marks and melasma."
+    ],
+    [
+      "visible light",
+      "The light the eye can see, from the sun and from other sources. In skin prone to marks and melasma it sets off pigment, even without burning."
+    ],
+    [
+      "melasma",
+      "Symmetrical brown patches on the cheeks, forehead and upper lip. Set off by sun, visible light, heat and hormones, and they come back easily."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ]
+  ],
+  "purpose": "To build for every client a sun protection routine she will actually follow: a suitable cream, the right amount and reapplication.",
+  "sources": [
+    "American Academy of Dermatology: sun protection, melasma and visible light, SPF for the lips and reapplying outdoors",
+    "Research review on pigmentation: sunscreen with iron oxides, hats and shade",
+    "DermNet: melasma",
+    "Recurring patterns in the protocols of professional skincare companies: daily protection and reapplication (background research, no wording copied)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "A 15-minute explanation"
+    ],
+    [
+      "Depth",
+      "Home routine"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed and important"
+    ],
+    [
+      "Frequency",
+      "Once, with a reminder at every visit"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Recommending SPF without showing how much",
+      "Apply it together in front of the mirror."
+    ],
+    [
+      "Not mentioning reapplication",
+      "About every two hours outdoors, and after water and sweat."
+    ],
+    [
+      "An untinted cream for a client with melasma",
+      "Tinted, because of visible light."
+    ],
+    [
+      "Giving up in winter",
+      "All year round."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Let us apply it together. Look how much that is. That is the amount for every morning.\""
+    ],
+    [
+      "During",
+      "\"The tint in the cream is not only make-up. It blocks the light that sets off your marks.\""
+    ],
+    [
+      "After",
+      "\"When did you last put it on today? If you are outdoors, reapply about every two hours.\""
+    ]
+  ]
+}

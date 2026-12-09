@@ -1,0 +1,180 @@
+{
+  "id": "01-05-muscles",
+  "chapter": 1,
+  "chapterTitle": "Professional foundations",
+  "group": "Inside the face",
+  "number": "1.5",
+  "lang": "en-GB",
+  "title": "The muscles of expression and the line each one creates",
+  "subtitle": "Every expression line is the \"memory\" of a muscle that contracts again and again in the same place. When you know the muscles, you know where to direct the massage, and what a beauty treatment can and cannot improve.",
+  "intro": "The muscles of expression (professionally: the [[mimetic muscles]]) are different from the other muscles of the body: they are attached to bone at one end and directly to the skin at the other. So when they contract, the skin moves with them and a fold forms. At a young age the fold disappears when the face relaxes. Over the years the skin loses [[collagen]] and elasticity, and the fold stays even at rest.",
+  "image": "anatomy-muscles.jpg",
+  "imageNote": "Illustration for explanation. The numbers mark the area of each muscle. Some muscles lie in layers, one beneath the other.",
+  "markers": [
+    {
+      "n": 1,
+      "x": 61,
+      "y": 28,
+      "name": "Forehead muscle",
+      "term": "Frontalis",
+      "does": "Raises the eyebrows, as in surprise.",
+      "line": "Horizontal lines across the forehead.",
+      "tip": "Movements from the bottom up, from the eyebrows to the hairline."
+    },
+    {
+      "n": 2,
+      "x": 46,
+      "y": 36.5,
+      "name": "Brow-furrowing muscle",
+      "term": "Corrugator",
+      "does": "Draws the eyebrows towards each other, as in anger or concentration.",
+      "line": "Vertical frown lines between the eyebrows (the \"11s\").",
+      "tip": "Gentle presses and movement from the centre outwards, along the eyebrow."
+    },
+    {
+      "n": 3,
+      "x": 50,
+      "y": 41,
+      "name": "Muscle of the bridge of the nose",
+      "term": "Procerus",
+      "does": "Pulls the centre of the eyebrows down.",
+      "line": "A horizontal line on the bridge of the nose, between the eyes.",
+      "tip": "Stroking from the bridge of the nose upwards, to the forehead."
+    },
+    {
+      "n": 4,
+      "x": 73,
+      "y": 44,
+      "name": "Ring muscle of the eye",
+      "term": "Orbicularis oculi",
+      "does": "Closes the eye and narrows it when smiling.",
+      "line": "Laughter lines at the corner of the eye (\"crow's feet\").",
+      "tip": "Very thin skin: only light stroking with the ring finger, without stretching."
+    },
+    {
+      "n": 5,
+      "x": 54.5,
+      "y": 50.5,
+      "name": "Nose muscle",
+      "term": "Nasalis",
+      "does": "Compresses the nose and flares the nostrils.",
+      "line": "\"Bunny lines\" on the sides of the nose when it is wrinkled.",
+      "tip": "A small area prone to visible capillaries: gentle massage, no friction."
+    },
+    {
+      "n": 6,
+      "x": 43,
+      "y": 54,
+      "name": "Upper lip raiser",
+      "term": "Levator labii superioris",
+      "does": "Raises the upper lip.",
+      "line": "Deepens the fold between the nose and the corner of the mouth.",
+      "tip": "Movements from the nose outwards, to the cheekbone."
+    },
+    {
+      "n": 7,
+      "x": 65,
+      "y": 55,
+      "name": "Zygomatic muscle (the smile muscle)",
+      "term": "Zygomaticus major",
+      "does": "Pulls the corner of the mouth up and to the side when smiling.",
+      "line": "The fold between the nose and the mouth, and lines on the cheek in a broad smile.",
+      "tip": "Along the muscle: from the corner of the mouth to the cheekbone, in an upward movement."
+    },
+    {
+      "n": 8,
+      "x": 58,
+      "y": 59.5,
+      "name": "Ring muscle of the mouth",
+      "term": "Orbicularis oris",
+      "does": "Closes and purses the lips, as when drinking through a straw.",
+      "line": "Small vertical lines above the upper lip.",
+      "tip": "Small circles around the lips, without pulling the skin."
+    },
+    {
+      "n": 9,
+      "x": 39,
+      "y": 66,
+      "name": "Mouth-corner depressor",
+      "term": "Depressor anguli oris",
+      "does": "Pulls the corners of the mouth down, as in sadness.",
+      "line": "Lines from the corner of the mouth down to the chin (\"marionette lines\").",
+      "tip": "Movement from the chin upwards, to the corner of the mouth."
+    },
+    {
+      "n": 10,
+      "x": 50,
+      "y": 69.5,
+      "name": "Chin muscle",
+      "term": "Mentalis",
+      "does": "Raises the chin and pushes out the lower lip.",
+      "line": "Dimpled skin on the chin (\"orange peel\") and a horizontal line under the lip.",
+      "tip": "Gentle presses and small circles in the centre of the chin."
+    },
+    {
+      "n": 11,
+      "x": 30,
+      "y": 60,
+      "name": "Chewing muscle",
+      "term": "Masseter",
+      "does": "Closes the jaw when chewing. It is not a muscle of expression, but it becomes very tense in a client who grinds her teeth.",
+      "line": "It does not create a line, but when it is tense the jaw looks wide and the face looks strained.",
+      "tip": "Slow circular presses on the jaw. Many clients feel the jaw release."
+    },
+    {
+      "n": 12,
+      "x": 63,
+      "y": 82,
+      "name": "Flat neck muscle",
+      "term": "Platysma",
+      "does": "A thin, wide muscle that pulls the jawline and the corners of the mouth down.",
+      "line": "Vertical bands on the neck and horizontal lines (\"necklace lines\").",
+      "tip": "Strokes from the neck downwards, towards the collarbone, to drain."
+    }
+  ],
+  "sections": [
+    {
+      "title": "What this means for treatment",
+      "items": [
+        "Massage relaxes tense muscles and brings blood to the area. The face looks calmer and fresher, but a deep line does not disappear with massage.",
+        "Massage a muscle along its fibres. That way it relaxes instead of being stretched in every direction.",
+        "In areas where the skin is very thin, such as around the eyes and lips, work with light pressure only.",
+        "An expression line that stays even at rest is linked to collagen loss. Here the collagen-building treatments from the relevant chapter of the book help, together with sun protection."
+      ],
+      "why": "<b>Why it matters:</b> the client will ask \"will this get rid of my line?\". When you understand where the line comes from, you can answer honestly, choose the right treatment, and not promise what massage cannot deliver."
+    },
+    {
+      "title": "When not to massage",
+      "items": [
+        "Inflamed skin, active acne or infection: massage spreads bacteria.",
+        "After an injection by a doctor in the area: do not massage the injected area. Wait at least as long as the doctor told the client, and over dermal filler do not work at all. See protocols 14.13 and 14.14.",
+        "New swelling, or pain in the jaw or neck with no clear cause: refer for investigation."
+      ],
+      "why": "<b>Why:</b> massage adds heat, pressure and blood flow. In these situations it makes things worse instead of helping."
+    }
+  ],
+  "glossary": [
+    [
+      "mimetic muscles",
+      "The professional name for the muscles of expression in the face. They are attached to the skin, so every movement they make moves the skin."
+    ],
+    [
+      "collagen",
+      "A protein that gives the skin firmness. The body produces less of it with age and with sun exposure."
+    ],
+    [
+      "expression lines",
+      "Lines formed by the repeated movement of a muscle. At first you see them only during movement, and later at rest too."
+    ],
+    [
+      "muscle fibres",
+      "The thin strands a muscle is made of. Their direction decides which way the muscle pulls."
+    ]
+  ],
+  "sources": [
+    "OpenStax Anatomy & Physiology 2e textbook, section 11.3: muscles of the head and face, including the muscles of expression and the masseter",
+    "The link between each muscle and its line, and the massage movements for each muscle: accepted professional knowledge, with no source opened. Needs professional checking"
+  ],
+  "status": "draft-unverified",
+  "reviewed": null
+}

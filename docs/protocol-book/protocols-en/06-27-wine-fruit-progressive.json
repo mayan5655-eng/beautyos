@@ -1,0 +1,290 @@
+{
+  "id": "06-27-wine-fruit-progressive",
+  "chapter": 6,
+  "chapterTitle": "Chemical peels",
+  "number": "6.27",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Progressive wine and fruit acid peel",
+  "subtitle": "A gentle blend of fruit acids and wine acid that stays on the skin. No visible peeling, for mature, dry skin that wants renewal without recovery days.",
+  "tags": [
+    "Depth: very superficial",
+    "40–45 minutes",
+    "All skin tones",
+    "Course: 4–6 treatments"
+  ],
+  "what": {
+    "text": "In a \"progressive\" peel, a blend of gentle fruit acids, such as [[tartaric acid]] from grapes, [[malic acid]] and lactic acid, removes only the very outermost layer. You apply one or two layers, and the product stays on the skin and is washed off at home according to the manufacturer.",
+    "why": "<b>Why it suits mature skin:</b> mature, dry skin does not always tolerate peeling, and a mature client does not always want days of peeling skin. Here there is no visible peeling, and the improvement in texture and radiance builds up from treatment to treatment."
+  },
+  "suits": [
+    "Mature, dry and dull skin",
+    "A client who does not want visible peeling",
+    "Thin skin that does not tolerate a strong acid",
+    "A busy client with no time for recovery"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no peel. Offer a gentle classic facial until breastfeeding has finished",
+      "Isotretinoin tablets for acne in the last six months. They thin the skin a great deal",
+      "An active herpes sore (cold sore on the lip): do not treat until it has fully healed. If the client gets recurring cold sores, suggest she asks a doctor about prevention before a peel around the mouth, because the peel can trigger an outbreak",
+      "Open wounds, sunburn, inflammation or infection in the area (fungal infection, impetigo, warts)",
+      "Active eczema, psoriasis or dermatitis in the area",
+      "Waxing in the area in the last week, injections in the last week, or laser, a peel or microdermabrasion in the last two weeks",
+      "Vitamin A creams (retinol or a prescription cream) in the last week, and on darker skin in the last two weeks. They already exfoliate the skin by themselves",
+      "Allergy to grapes or to another ingredient in the blend",
+      "Skin that is tanned right now, or a sunny holiday in the next two weeks"
+    ],
+    "why": "<b>Why:</b> even when there is no peeling, the acid stays on the skin for hours. On damaged or irritated skin that is too long."
+  },
+  "adjust": {
+    "intro": "Here the column mainly decides how long the product stays on the skin. Decide the group by the [[Fitzpatrick scale]], the thickness of the skin and what came up in the consultation. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Very thin or sensitive skin, or Fitzpatrick IV–VI.",
+      "m": "Dry mature skin, with no particular sensitivity.",
+      "r": "Thicker mature skin that has already had an acid peel with no reaction."
+    },
+    "rows": [
+      [
+        "Home preparation beforehand",
+        "2 weeks of a rich cream",
+        "One week",
+        "One week"
+      ],
+      [
+        "Patch test",
+        "Always, 48 hours before",
+        "At the first treatment",
+        "At the first treatment"
+      ],
+      [
+        "Stopping retinol beforehand",
+        "14 days",
+        "7 days",
+        "7 days"
+      ],
+      [
+        "Layers",
+        "One",
+        "One, then 2 later on",
+        "Up to 2"
+      ],
+      [
+        "Time until washing off at home",
+        "The manufacturer's shortest",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Endpoint",
+        "First pink: remove it in the salon",
+        "Soft pink: do not add a layer",
+        "Soft pink: do not add a layer"
+      ],
+      [
+        "Interval",
+        "3 weeks",
+        "2 weeks",
+        "2 weeks"
+      ]
+    ],
+    "why": "<b>Why in the stricter column you remove it in the salon:</b> on thin skin, pink already during the treatment means the next few hours will be too much. Better to remove it and finish with something calming."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the treatment",
+        "A rich cream in the evening and SPF 50 in the morning."
+      ],
+      [
+        "48 hours before, or longer if the manufacturer says so",
+        "A [[patch test]] near the jawline, at the first treatment."
+      ]
+    ],
+    "why": "<b>Why a test:</b> the product stays on the skin for hours, so an allergic reaction would last longer. Better to find it on a small spot."
+  },
+  "equipment": [
+    "A professional blend of fruit acids and wine acid that stays on the skin (according to the manufacturer's instructions)",
+    "Gentle cleanser, a gentle degreasing product, eye pads",
+    "Brush or gloves, timer",
+    "SPF 50, a home wash-off instruction sheet"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "photo-consent"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and photos",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Ask when the client plans to wash her face this evening, so you can set the wash-off time. Take a \"before\" photo in the same lighting at every treatment (with the {{form:photo-consent}}).",
+      "check": "The form is complete and signed, nothing on the \"when not to treat\" list applies, and the \"before\" photo has been taken. The evening wash-off time has been agreed with her.",
+      "stop": "Something on the \"when not to treat\" list applies: no peel today."
+    },
+    {
+      "title": "Gentle cleansing",
+      "text": "Cleanse with a gentle cleanser, degrease gently and pat dry.",
+      "check": "The skin is clean and dry, patted dry."
+    },
+    {
+      "title": "Protection",
+      "text": "Petroleum jelly in the corners of the mouth, on the sides of the nose and in the creases around the mouth. Damp pads over the eyes.",
+      "illustration": "face-protect.svg",
+      "check": "Petroleum jelly in the corners of the mouth, on the sides of the nose and in the creases around the mouth, and pads over the eyes."
+    },
+    {
+      "title": "First layer",
+      "text": "A thin layer, with a brush or gloved fingers: forehead, nose and chin, then the cheeks. Timer.",
+      "illustration": "face-order.svg",
+      "check": "A thin layer, in order."
+    },
+    {
+      "title": "Check and second layer",
+      "text": "Wait the manufacturer's time and look. Ask: \"How much does it sting, from 0 to 10?\". If there is no pink and the stinging is low, and only if the column allows it, apply a second layer.",
+      "illustration": "endpoint-scale.html",
+      "why": "<b>Rule:</b> soft pink: do not add a layer. Strong pink, heat or stinging above 6: remove it in the salon.",
+      "check": "No pink and low stinging before a second layer.",
+      "stop": "Soft pink: do not add a layer. Strong pink, heat or stinging above 6: remove it in the salon."
+    },
+    {
+      "title": "Protection and instructions",
+      "text": "Do not remove the product. SPF 50 over it, and a sheet with the wash-off time and how to wash it off.",
+      "why": "<b>Why a sheet:</b> a mature client has a lot on her mind. A written time stops the product being left on all night.",
+      "check": "SPF 50 is over the product, and the client has a sheet with the wash-off time."
+    }
+  ],
+  "after": {
+    "items": [
+      "Wash off at the time written down, with lukewarm water and a gentle cleanser",
+      "A rich cream after washing off, and morning and evening for the next two days",
+      "No acids or retinol for 3–5 days",
+      "SPF 50 every morning"
+    ],
+    "why": "<b>What to expect:</b> no visible peeling. The skin feels smooth and soft, and looks more radiant in the following days. The improvement builds up over the course."
+  },
+  "doctor": "Burning, redness or swelling that does not pass within 24 hours of washing off, or an itchy rash. Record it, photograph it and refer to a dermatologist.",
+  "series": {
+    "cards": [
+      [
+        "4–6 treatments",
+        "One every two weeks, then monthly maintenance"
+      ],
+      [
+        "Step up slowly",
+        "First a second layer, then a longer time until washing off, within the manufacturer's range"
+      ]
+    ],
+    "why": "<b>Records you must keep:</b> product, layers, the wash-off time you set, and how the client felt the next day."
+  },
+  "tip": "UK prerequisites: England plans to bring this peel into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Before you offer it, see Working in England (1.23) at the front of the book. In a peel that stays on the skin, the conversation at the end matters as much as the application. Ask the client to tell you out loud when she will wash it off. If she hesitates, send her the time in a message too.",
+  "glossary": [
+    [
+      "tartaric acid (wine acid)",
+      "An AHA from grapes. Gentle, and found mainly in fruit acid blends."
+    ],
+    [
+      "malic acid",
+      "An AHA from apples. Gentle, and found mainly in blends."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "patch test",
+      "Applying a little of the product to a small spot, usually near the jawline or behind the ear, and checking after 48 hours (or the manufacturer's time, if longer) that there is no redness, itching or swelling."
+    ],
+    [
+      "SPF 50",
+      "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "A strong acne medicine taken as tablets. It thins the skin, so no peels for six months after it."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Rhonda Allison, Progressive peel sheet (no visible peeling, stays on)",
+      "url": "https://cdn.shopify.com/s/files/1/0079/2828/3249/files/Perk_Me_Up_-_Progressive.pdf"
+    },
+    {
+      "title": "EU SCCNFP opinion on alpha-hydroxy acids (salon products up to 30%, pH 3.0)",
+      "url": "https://ec.europa.eu/health/archive/ph_risk/committees/sccp/documents/out121_en.pdf"
+    },
+    {
+      "title": "IADVL, Standard guidelines of care for chemical peels",
+      "url": "https://ijdvl.com/standard-guidelines-of-care-for-chemical-peels/"
+    },
+    {
+      "title": "Castillo & Keri 2018, Chemical peels in the treatment of acne (PMC6053170)",
+      "url": "https://europepmc.org/article/PMC/PMC6053170"
+    },
+    {
+      "title": "Dermalogica, How to take care of your skin after a peel",
+      "url": "https://pro.dermalogica.com/wp-content/uploads/2021/02/how-to-take-care-of-your-skin-after-a-peel.pdf"
+    }
+  ],
+  "purpose": "To renew mature, dry skin with a gentle blend that stays on the skin, with no visible peeling and no recovery days.",
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "40–45 minutes"
+    ],
+    [
+      "Depth",
+      "Very superficial"
+    ],
+    [
+      "Skin types",
+      "All skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No peel"
+    ],
+    [
+      "Frequency",
+      "Every two weeks, 4–6 treatments"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Adding a layer when there is already pink",
+      "Soft pink means you do not add a layer."
+    ],
+    [
+      "Giving wash-off instructions verbally",
+      "A written sheet with the wash-off time and how to wash it off."
+    ],
+    [
+      "Forgetting the creases around the mouth",
+      "On mature skin, protect them with petroleum jelly."
+    ],
+    [
+      "Not asking about grape allergy",
+      "Ask about every ingredient in the blend before the treatment."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"The product stays on your skin, and you wash it off at home. When do you usually wash your face in the evening?\""
+    ],
+    [
+      "During",
+      "\"If you feel heat or the stinging gets stronger, tell me and I will take it off.\""
+    ],
+    [
+      "After",
+      "\"Wash it off at the time I wrote down, with lukewarm water. Then a rich cream, and SPF 50 every morning.\""
+    ]
+  ]
+}

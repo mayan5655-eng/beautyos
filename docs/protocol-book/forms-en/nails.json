@@ -1,0 +1,48 @@
+{
+  "id": "nails",
+  "order": 10,
+  "lang": "en-GB",
+  "title": "nails supplement",
+  "who": "Client",
+  "when": "Before the first treatment",
+  "questions": [
+    {
+      "section": "Before a nail treatment"
+    },
+    {
+      "q": "Are you allergic to gel, acrylic or nail polish?",
+      "type": "yesno",
+      "ifYes": "No gel and no acrylic. Regular polish or nail care only."
+    },
+    {
+      "q": "Do you have a fungal infection, an infection, a wound or an ingrown nail?",
+      "type": "yesno",
+      "ifYes": "Do not treat that finger or toe. Pedicure: refer her to a podiatrist."
+    },
+    {
+      "q": "Do you have diabetes or a circulation problem in your feet?",
+      "type": "yesno",
+      "ifYes": "A gentle cosmetic pedicure only, with no sharp tools. Any wounds: refer her to a podiatrist."
+    },
+    {
+      "q": "Have you ever had a reaction (itching, swelling) after gel nails?",
+      "type": "yesno",
+      "ifYes": "Possible allergy. Stop using gel and refer her to a dermatologist."
+    },
+    {
+      "q": "Do you have your hands in water all day at work?",
+      "type": "yesno",
+      "ifYes": "Nails tend to lift. Recommend a strengthening overlay rather than long extensions."
+    },
+    {
+      "section": "Declaration and signature"
+    },
+    {
+      "q": "I confirm that all the information I have given is true and complete, and that I will tell the therapist if anything changes before my next treatment. I consent to this health information being kept as described in the consultation form.",
+      "type": "choice",
+      "options": [
+        "I confirm"
+      ]
+    }
+  ]
+}

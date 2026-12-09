@@ -1,0 +1,262 @@
+{
+  "id": "24-03-homecare-rosacea-sensitive",
+  "chapter": 24,
+  "chapterTitle": "Home care plans",
+  "number": "24.3",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Home care plan for rosacea and sensitive skin",
+  "subtitle": "A home routine for red, sensitive skin: few products, no fragrance, cleansing with the fingertips in lukewarm water, and mineral sunscreen every morning.",
+  "tags": [
+    "Depth: home routine",
+    "A 30-minute visit",
+    "Sensitive skin and rosacea",
+    "Follow-up every 4 weeks"
+  ],
+  "what": {
+    "text": "A minimal routine: a gentle cleanser, a moisturiser, and mineral sunscreen (zinc oxide or titanium dioxide). Every new product comes in only after a long [[patch test]]. A large part of the routine is what you take out: fragrance, alcohol, acids, scrubs and sponges.",
+    "why": "<b>Why it works:</b> with [[rosacea]] and sensitive skin, the nerves and blood vessels in the skin react strongly to small irritants. Every extra product is another chance of irritation. A short routine and familiar ingredients reduce the number of flare-ups. Mineral sun protection is usually better tolerated on skin like this."
+  },
+  "suits": [
+    "Calm rosacea, with redness and visible capillaries",
+    "Skin that burns, stings or reddens with many products",
+    "Skin that has had \"too much\" exfoliation and too many products",
+    "Pregnancy and breastfeeding: allowed, the routine itself is gentle"
+  ],
+  "contra": {
+    "items": [
+      "Rosacea with eye symptoms (burning, dryness, redness in the eye), thickening of the nose, or a flare-up with many spots: refer her to her GP",
+      "Steroid cream used on the face: refer her to her GP, and she does not stop it on her own",
+      "A rash of small bumps around the mouth, nose or eyes that gets worse with creams: refer her to her GP",
+      "Active eczema: refer her to her GP"
+    ],
+    "why": "<b>Why:</b> rosacea is a medical condition. Skincare has an important role in the routine, but eye symptoms, thickening or steroids need a doctor. A rash around the mouth looks like rosacea, but it gets worse with creams.",
+    "adapt": [
+      "Darker skin: redness is less visible. Ask the client whether her skin looks red to her, and what she feels",
+      "Sensitive skin without rosacea: the same routine, and you can bring in one targeted product (a calming serum for a specific concern, such as redness, beyond the cleanser, moisturiser and sun protection) after several quiet weeks",
+      "Pregnancy and breastfeeding: allowed, the same routine"
+    ]
+  },
+  "adjust": {
+    "intro": "How fast you bring in a new product depends on how reactive the skin is. Set the column using the [[Fitzpatrick scale]] and {{form:skin-assessment}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "Rosacea with frequent flare-ups, skin that burns with every product, darker skin where redness is hard to see.",
+      "m": "Calm rosacea, sensitive skin that reacts to only some products.",
+      "r": "Sensitive skin that has settled, with no flare-ups in recent months."
+    },
+    "rows": [
+      [
+        "Number of products",
+        "3: cleanser, moisturiser, sun protection",
+        "3–4",
+        "4, with one targeted product"
+      ],
+      [
+        "[[patch test]] for a new product",
+        "Once a day on the arm, 7–10 days",
+        "Once a day on the arm, 7–10 days",
+        "On the arm, a few days"
+      ],
+      [
+        "Water",
+        "Lukewarm or cool",
+        "Lukewarm",
+        "Lukewarm"
+      ],
+      [
+        "Sunscreen",
+        "Mineral, SPF 30 or higher",
+        "Mineral, SPF 30 or higher",
+        "SPF 30 or higher, preferably mineral"
+      ],
+      [
+        "Targeted product",
+        "None",
+        "Only after several quiet weeks",
+        "One, calming"
+      ],
+      [
+        "Heat: sauna, hot bath, hot drink",
+        "Avoid",
+        "Reduce",
+        "Be aware"
+      ]
+    ],
+    "why": "<b>Why:</b> on skin that reacts strongly, every extra product increases the chance of a flare-up. A test of a week or more on the arm picks up reactions that appear only after several applications."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her to bring all her products, and to note for a week what caused redness (she can use 2.11)."
+      ],
+      [
+        "At the visit",
+        "Go through the ingredients of every product."
+      ]
+    ],
+    "why": "<b>Why:</b> her list of triggers, and the ingredient lists of her products, show more than any look at her skin on a single day."
+  },
+  "equipment": [
+    "A magnifying lamp",
+    "A list of ingredients to avoid, to print",
+    "A [[home routine]] card to print",
+    "Samples for a patch test",
+    "A mineral sunscreen sample"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, forms and assessment",
+      "text": "The client fills in {{form:general}} and signs {{form:treatment-consent}}. Fill in {{form:skin-assessment}} together. Ask about her eyes, prescription creams, and what sets off the redness.",
+      "why": "<b>Why the eyes:</b> up to half of clients with rosacea feel something in their eyes. That needs a doctor.",
+      "check": "There are no signs that call for a referral.",
+      "stop": "Eye symptoms, thickening on the nose, steroids or a rash around the mouth: refer her to her GP."
+    },
+    {
+      "title": "Going through the ingredients",
+      "text": "Take out of the routine products with fragrance, alcohol, camphor, menthol, glycolic or lactic acid, urea, and strong foaming agents. Also toners, sponges, flannels and scrubs.",
+      "why": "<b>Why:</b> these are the ingredients and tools that irritate skin with rosacea the most.",
+      "check": "The products left are free of these ingredients."
+    },
+    {
+      "title": "A three-step routine",
+      "text": "Write it down: cleanse with the fingertips in lukewarm water, pat dry, moisturiser, and in the morning mineral sunscreen.",
+      "why": "<b>Why the fingertips:</b> a flannel and a sponge cause friction. Fingertips are enough.",
+      "check": "The routine is written, short and clear."
+    },
+    {
+      "title": "A new product, if at all",
+      "text": "Only according to the table. Before the face: a [[patch test]] on the inner arm, once a day, for 7–10 days.",
+      "why": "<b>Why so many days:</b> on sensitive skin, a reaction sometimes appears only after several applications.",
+      "check": "The client knows when she may move it to her face.",
+      "stop": "Redness, itching or burning on the arm: the product does not come in."
+    },
+    {
+      "title": "Triggers",
+      "text": "Go through her list together: sun, heat, cold, wind, alcohol, spicy food, hot drinks, exertion, stress. Choose two she can reduce.",
+      "why": "<b>Why two:</b> a list of ten things to avoid does not get done. Two does.",
+      "check": "There are two triggers she has chosen to reduce."
+    },
+    {
+      "title": "Follow-up",
+      "text": "Book a follow-up visit (24.1). In the salon, rosacea treatments as in chapter 4.",
+      "why": "<b>Why:</b> rosacea changes with the seasons. The routine needs to change with it.",
+      "check": "There is an appointment."
+    }
+  ],
+  "after": {
+    "items": [
+      "Cleanse with the fingertips, in lukewarm water, with no flannel or sponge",
+      "Moisturiser every day",
+      "Mineral sunscreen every morning, and a hat in the sun",
+      "No new product without a test on the arm",
+      "\"Unscented\" does not always mean \"fragrance-free\". Read the ingredients"
+    ],
+    "why": "<b>Why:</b> on sensitive skin, less is more. Every product added without a test can set her back weeks."
+  },
+  "doctor": "Refer her to her GP for: burning, dryness or redness in the eyes, thickening of the nose, a flare-up with many spots, steroid use on the face, a rash around the mouth, nose or eyes that gets worse with creams, and redness that does not improve with a gentle routine.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "A follow-up visit after 4 weeks, then as in 24.1."
+      ],
+      [
+        "Records you must keep",
+        "The list of products and ingredients taken out, the triggers she chose to reduce, patch test results, and photos in the same lighting only with written consent."
+      ]
+    ],
+    "why": "<b>Why:</b> on sensitive skin, the list of what does not suit her matters as much as the list of what does."
+  },
+  "tip": "Give her a printed list of ingredients to avoid, the size of a credit card. In the shop, in front of a shelf of twenty creams, that is what will help her choose.",
+  "glossary": [
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat, irritation and sun."
+    ],
+    [
+      "patch test",
+      "Applying a new product to a small area, such as the inner arm or behind the ear, for a few days before the face, to see whether the skin reacts."
+    ],
+    [
+      "home routine",
+      "A short written list of what the client applies, when and in what order. Here: cleansing, one active ingredient at most, moisturiser and sun protection."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ]
+  ],
+  "purpose": "To reduce the number of flare-ups in sensitive skin and rosacea, with a short routine and by avoiding irritants.",
+  "sources": [
+    "American Academy of Dermatology: rosacea, gentle cleansing, mineral sun protection, a 7–10 day patch test on the arm and ingredients to avoid",
+    "Research review on rosacea: classification by symptoms, triggers, eye involvement",
+    "DermNet: sensitive skin and perioral dermatitis",
+    "Health authorities in France and Brazil: rosacea and when to refer"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "A 30-minute visit"
+    ],
+    [
+      "Depth",
+      "Home routine"
+    ],
+    [
+      "Skin types",
+      "Sensitive and rosacea"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed"
+    ],
+    [
+      "Frequency",
+      "Follow-up every 4 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Adding a \"calming\" serum with plant extracts",
+      "Every new product has a 7–10 day test."
+    ],
+    [
+      "A flannel or sponge for cleansing",
+      "Fingertips only."
+    ],
+    [
+      "Believing the label \"unscented\"",
+      "Read the ingredients."
+    ],
+    [
+      "Treating red eyes as part of the rosacea",
+      "Refer her to her GP."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Today we will take out more than we add. Your skin needs fewer products, not more.\""
+    ],
+    [
+      "During",
+      "\"Every new product goes on your arm for a week first. If it is quiet there, it moves to your face.\""
+    ],
+    [
+      "After",
+      "\"Let us choose two things that bring on your redness, that you can cut down. No more than that.\""
+    ]
+  ]
+}

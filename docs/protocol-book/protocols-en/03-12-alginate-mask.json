@@ -1,0 +1,264 @@
+{
+  "id": "03-12-alginate-mask",
+  "chapter": 3,
+  "chapterTitle": "Classic facials (building blocks)",
+  "number": "3.12",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Alginate mask (rubber mask)",
+  "subtitle": "A mask made from seaweed powder that sets into a flexible layer: quick mixing, a thick layer over a serum, and removal in one piece. For hydration and calm.",
+  "tags": [
+    "Depth: skin surface only",
+    "20–25 minutes",
+    "All skin types",
+    "Within a treatment"
+  ],
+  "what": {
+    "text": "[[alginate]] is a powder extracted from seaweed. You mix it with water or with a liquid supplied by the manufacturer, and within a few minutes it sets into a flexible, rubbery layer. You apply it thickly over a serum, leave it on according to the manufacturer's instructions, and lift it off in one piece.",
+    "why": "<b>Why it works:</b> the layer seals the skin (in professional terms, an [[occlusive]] layer) and slows the evaporation of water, so the serum underneath is absorbed better. The mask also cools. That is why it is used for dehydrated skin, sensitive skin and after a peel or extractions."
+  },
+  "suits": [
+    "Dehydrated (lacking water) or tired skin",
+    "Sensitive skin and [[rosacea]], with a cool liquid",
+    "After extractions (3.11) or a peel",
+    "Darker skin (types IV–VI on the [[Fitzpatrick scale]]) and pregnancy"
+  ],
+  "contra": {
+    "items": [
+      "An active herpes sore (cold sore on the lip): postpone until it has fully healed",
+      "Infected skin, an open wound or a rash you cannot identify: do not treat, and refer to a doctor",
+      "A mole or spot that has changed in shape, colour or size: do not touch it, and refer to a doctor",
+      "A known allergy to an ingredient in the mask: choose a different mask",
+      "A known sensitivity to seaweed: do not use it"
+    ],
+    "why": "<b>Why:</b> the mask seals the skin. If there is an ingredient underneath that the client is sensitive to, it acts more strongly.",
+    "adapt": [
+      "A client who feels smothered or anxious when her face is covered: leave the mouth and nose completely open, or apply only up to the cheek line",
+      "Facial hair or thick brows: a thin layer of rich cream on the brows so the mask does not catch in the hairs",
+      "Pregnancy and breastfeeding: allowed. The serum underneath should be hydrating or calming only, with no retinoids and no acids, because the mask increases absorption"
+    ]
+  },
+  "adjust": {
+    "intro": "The mask is gentle, but the serum underneath and the temperature make a difference. Decide the group using the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Sensitive skin, rosacea, skin after extractions or a peel, pregnancy and breastfeeding.",
+      "m": "Most clients.",
+      "r": "Thick, oily skin that needs refreshing."
+    },
+    "rows": [
+      [
+        "Serum underneath",
+        "Calming or hydrating only",
+        "According to the skin analysis",
+        "According to the skin analysis"
+      ],
+      [
+        "Mixing liquid",
+        "Cool, following the manufacturer",
+        "Following the manufacturer",
+        "Following the manufacturer"
+      ],
+      [
+        "Coverage",
+        "The face, leaving out the eyes, mouth and nostrils",
+        "The whole face, leaving out the nostrils and mouth",
+        "The whole face, leaving out the nostrils and mouth"
+      ],
+      [
+        "Time",
+        "Following the manufacturer, at the lower end",
+        "Following the manufacturer",
+        "Following the manufacturer"
+      ],
+      [
+        "Removal",
+        "Slowly, in one piece, and any residue with a damp sponge, without rubbing",
+        "In one piece, and any residue with a damp sponge",
+        "In one piece, and any residue with a damp sponge"
+      ]
+    ],
+    "why": "<b>Why a gentle serum on sensitive skin:</b> the mask increases absorption of whatever is underneath. An active ingredient that is usually fine can irritate when it is sealed under the mask."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Beforehand",
+        "Read the manufacturer's instructions: the ratio of powder to liquid, the temperature and the time. Have a bowl, a spatula and measured liquid ready."
+      ],
+      [
+        "With the client",
+        "The skin is clean, the serum is applied and damp pads are over the eyes."
+      ]
+    ],
+    "why": "<b>Why beforehand:</b> from the moment you mix, you have only a few minutes before the mask starts to set. There is no time to look for tools."
+  },
+  "equipment": [
+    "Professional alginate powder",
+    "Mixing liquid as specified by the manufacturer, measured",
+    "Clean bowl and a wide spatula",
+    "Serum chosen from the skin analysis",
+    "Damp pads for the eyes",
+    "Rich cream for the brows if needed",
+    "Timer"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, forms and skin analysis",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. At the first treatment you complete the {{form:skin-assessment}} together. Ask: any sensitivity to seaweed? Are you uncomfortable when your face is covered?",
+      "why": "<b>Why:</b> most problems happen because nobody asked. Medication, pregnancy and sensitivities change, so you ask at every visit, not only the first.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the \"when not to treat\" list applies: do not start, and offer an alternative or another date."
+    },
+    {
+      "title": "Serum and protecting the hairs",
+      "text": "Apply a serum chosen from the skin analysis. A thin layer of rich cream on the brows and along the hairline if needed. Damp pads over the eyes.",
+      "why": "<b>Why cream on the brows:</b> alginate catches in the hairs, and then removal pulls them and hurts.",
+      "check": "The serum is on, the brows are protected and the eyes are covered.",
+      "stop": "The serum stings: remove it and switch to a calming one."
+    },
+    {
+      "title": "Quick mixing",
+      "text": "Pour the powder into the liquid, at the manufacturer's ratio, and mix quickly with the spatula to a smooth paste with no lumps.",
+      "why": "<b>Why quickly:</b> setting starts within a few minutes of mixing. A paste that has started to set in the bowl will not spread evenly.",
+      "check": "A smooth paste, with no lumps, runny enough to spread.",
+      "stop": "The paste is already setting in the bowl: throw it away and mix a fresh batch."
+    },
+    {
+      "title": "Applying a thick layer",
+      "text": "With the spatula, working upwards from the neck and chin, apply a thick, even layer. Leave the nostrils and mouth open. Make the edges of the mask thick and clean.",
+      "why": "<b>Why thick:</b> a thin layer tears on removal and stays on the skin in crumbs. <b>Why thick edges:</b> that is where you lift the mask from at the end.",
+      "check": "The layer is thick and even, and the client is breathing comfortably.",
+      "stop": "The client feels smothered: open up more of the mouth and nose area."
+    },
+    {
+      "title": "Waiting",
+      "text": "Set a timer following the manufacturer. Meanwhile you can massage the hands (3.24). Do not leave the client.",
+      "why": "<b>Why not to leave:</b> a client with her face covered cannot easily call you if something itches or makes her anxious.",
+      "check": "The mask has set into a flexible layer.",
+      "stop": "Itching or burning underneath: remove at once."
+    },
+    {
+      "title": "Removal in one piece",
+      "text": "Loosen the edges around the jaw and neck, and lift the mask upwards, slowly, in one piece. Wipe away any residue with a damp sponge.",
+      "why": "<b>Why upwards from the edges:</b> this way the mask comes away without pulling the skin and without leaving crumbs.",
+      "check": "The mask came off whole, and the skin is moist and calm.",
+      "stop": "The mask tears and stays on the skin: remove with a damp sponge and water, without rubbing."
+    },
+    {
+      "title": "Finish",
+      "text": "Massage whatever serum is left on the skin in with light strokes, and move on to the finishing layers (3.22).",
+      "why": "<b>Why:</b> the mask has made the skin more receptive. This is a good moment for the finishing layers.",
+      "check": "The skin is moist and ready for the finish."
+    }
+  ],
+  "after": {
+    "items": [
+      "Aftercare follows the full treatment",
+      "Moisturiser and sunscreen every morning"
+    ],
+    "why": "<b>Why:</b> the mask itself does not irritate, so it brings no special restrictions of its own."
+  },
+  "doctor": "Refer to a doctor if: a rash, swelling or itching has not settled within 48 hours of the mask. A mole or spot has changed. You suspect a skin infection.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "In any treatment where the skin needs hydration or calming."
+      ],
+      [
+        "Records you must keep",
+        "The type of mask, the serum underneath and the time."
+      ]
+    ],
+    "why": "<b>Why record the serum:</b> if there was a reaction, it almost always comes from the serum and not from the alginate."
+  },
+  "tip": "Practise the mixing before you do it on a client. An alginate mask that went on lumpy or tore on removal looks unprofessional, and the same mask lifted off in one piece is a moment clients remember.",
+  "glossary": [
+    [
+      "alginate",
+      "A powder extracted from seaweed. Mixed with water, it sets into a flexible, rubbery layer that is lifted off in one piece."
+    ],
+    [
+      "occlusive",
+      "A substance that forms a layer on the skin and slows the evaporation of water from it. The product underneath is absorbed better and the skin stays moist."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ]
+  ],
+  "purpose": "To give the skin hydration and calm, and to help the serum underneath penetrate better.",
+  "sources": [
+    "A comparison of more than 15 openly published professional protocols: the classic treatment order and usual timings",
+    "Public treatment guides from international professional skincare companies (structure and order of steps only, no wording copied)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "20–25 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed"
+    ],
+    [
+      "Frequency",
+      "Within a treatment"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Mixing slowly and applying a paste that has started to set",
+      "Mix quickly and apply straight away."
+    ],
+    [
+      "A thin layer",
+      "A thick layer, with thick edges for lifting."
+    ],
+    [
+      "Covering the nostrils",
+      "The nostrils and mouth always stay open."
+    ],
+    [
+      "Forgetting the brows",
+      "Rich cream on the brows first."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Now a mask that sets like rubber. It feels cool, and you will be able to breathe freely through your nose and mouth.\""
+    ],
+    [
+      "During",
+      "\"The mask is setting. If anything itches, raise your hand and I will take it off.\""
+    ],
+    [
+      "After",
+      "\"There, it came off in one piece. Look how moist your skin is.\""
+    ]
+  ]
+}

@@ -1,0 +1,328 @@
+{
+  "id": "20-11-mens-pedicure",
+  "chapter": 20,
+  "chapterTitle": "Pedicure (cosmetic only, with podiatrist referrals)",
+  "number": "20.11",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Men's pedicure",
+  "subtitle": "A male client: thicker hard skin, short, strong nails in a straight shape, a check for odour, peeling and fungus, and a natural finish with no polish.",
+  "tags": [
+    "Depth: dead skin and nail plate only",
+    "45 minutes",
+    "All skin types",
+    "Every 4–6 weeks"
+  ],
+  "what": {
+    "text": "A cosmetic pedicure for a man's feet: cutting thicker nails straight across, smoothing hard skin on the heel and the ball of the foot, a check for odour, peeling and fungus, and a massage. You finish with a natural buff or oil, and usually no polish.",
+    "why": "<b>Why it works like this:</b> a bigger, heavier foot carries more weight, and closed shoes worn for long hours keep it warm and damp. So hard skin tends to be thicker, and athlete's foot and odour are common. Many men come for their first pedicure after years, and then there is a lot to check."
+  },
+  "suits": [
+    "Any male client with healthy feet",
+    "Hard skin on the heel and the ball of the foot, nails that are slightly thick but healthy",
+    "A first-time client who has never had a pedicure",
+    "Men who work in work boots or on their feet",
+    "All skin tones"
+  ],
+  "contra": {
+    "items": [
+      "White peeling, cracks, itching and damp skin between the toes ([[athlete's foot]]): do not treat, and refer him to a pharmacist or his GP",
+      "A thick, yellow, crumbling or lifted nail ([[onychomycosis]]): do not cut it, and refer him (see 18.19)",
+      "A wound, bleeding crack or open blister: do not treat the area",
+      "A red, painful side of the nail, a [[corn]] or a [[viral wart]]: do not touch, and refer him to his GP or an HCPC-registered [[podiatrist]] (see 20.14 and 20.15)"
+    ],
+    "why": "<b>Why:</b> fungus on the skin and in the nail is contagious, and spreads through water, files and tools to the next clients. With a client who has never had treatment before, it is worth having a doctor diagnose it before you start.",
+    "adapt": [
+      "Diabetes: follow 20.8. Ask directly, because many men do not mention it on the form",
+      "Strong odour with no signs of fungus: treat, and explain about drying, socks and changing shoes",
+      "Hair on the lower leg: do not shave or remove it. When exfoliating and massaging, work in the direction of the hair"
+    ]
+  },
+  "adjust": {
+    "intro": "Men too include clients who need more care. Decide the group by the forms, the foot check and the [[Fitzpatrick scale]]. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Diabetes, weak sensation or circulation, blood-thinning medicines, darker skin (Fitzpatrick IV–VI) on the top of the foot, a first-time client after years with no treatment.",
+      "m": "A healthy client with medium hard skin.",
+      "r": "A healthy regular client with thick hard skin, who has had pedicures with no reaction."
+    },
+    "rows": [
+      [
+        "Soak",
+        "Short, or a dry pedicure",
+        "A few minutes",
+        "Until the hard skin softens"
+      ],
+      [
+        "Hard skin",
+        "A gentle pass, leave a layer",
+        "Until the skin is smooth",
+        "Until the skin is smooth, or an e-file following 20.3"
+      ],
+      [
+        "First time after years",
+        "Only part of the thickness, then continue following 20.4",
+        "Only part of the thickness",
+        "Only part of the thickness"
+      ],
+      [
+        "Nails",
+        "Small cuts and filing",
+        "Cutting straight across and filing",
+        "Cutting straight across and filing"
+      ],
+      [
+        "Massage",
+        "Soft, foot",
+        "Medium, foot and calf",
+        "Deeper on the foot and calf"
+      ],
+      [
+        "Gap between treatments",
+        "4–6 weeks",
+        "4–6 weeks",
+        "4 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> thick hard skin that has built up over years does not come off in one go without injury. On darker skin hard rubbing leaves a mark ([[PIH]]). With diabetes and poor circulation a small wound heals slowly."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Explain briefly what the treatment includes, and ask whether he wants clear polish, a buff or a natural finish."
+      ],
+      [
+        "Before you start",
+        "The consultation form and the nail section. Ask directly about diabetes, medicines and fungus."
+      ]
+    ],
+    "why": "<b>Why explain:</b> a first-time client does not know what to expect, and is sometimes embarrassed by the state of his feet. A calm explanation in advance helps him tell you what is bothering him."
+  },
+  "equipment": [
+    "A foot bath with a [[single-use foot bath liner]], mild soap",
+    "Strong toenail clippers and a cuticle pusher, sterilised",
+    "A [[foot file]] with disposable pads, a new nail file",
+    "A buffer for a natural shine, cuticle oil",
+    "An exfoliant and foot cream with no floral scent, or as requested",
+    "Gloves, sterile gauze and skin antiseptic"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the feet",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. The client sits in the chair with his feet resting on a clean towel on the footrest. In good light check the top and bottom of the foot, the heel, between all the toes (part them gently with your fingers), every nail, and the leg up to the knee. Smell discreetly between the toes: a strong smell with white peeling suggests athlete's foot.",
+      "why": "<b>Why check before the water:</b> after soaking the skin is white and soft, and a small wound, crack or peeling between the toes is almost invisible. What you find now decides whether you treat, how, or whether you refer.",
+      "check": "The forms are complete and signed. There is no wound, bleeding crack, open blister, white peeling between the toes, thick or discoloured nail, red side of a nail, or shaving cuts on the leg.",
+      "stop": "You find something on the \"when not to treat\" list: do not start. Explain to the client what you saw and who to see, and write it on his record card."
+    },
+    {
+      "title": "Checking for fungus and odour",
+      "text": "Part each pair of toes and look: white, soft skin, peeling, cracks, redness. Check the colour and thickness of every nail, especially the big toe. Ask whether it itches.",
+      "why": "<b>Why this is a separate step:</b> athlete's foot and nail fungus are more common in a foot that spends hours in a closed shoe. If you miss them, the tools and water pass them on.",
+      "check": "The skin between the toes is dry and intact, and the nails are of normal colour and thickness.",
+      "stop": "There are signs: do not treat the area, explain without embarrassing him, and refer him to a pharmacist or his GP."
+    },
+    {
+      "title": "Preparing the station and clean tools",
+      "text": "Fill the foot bath (an ordinary foot bath, not a [[whirlpool foot spa]]) after lining it with a new [[single-use foot bath liner]]. Wash your hands, with no rings or bracelets, and put on gloves. Open the pouch of sterilised tools in front of the client and show him the date. File, buffers, orange stick and toe separators come new out of their packaging.",
+      "why": "<b>Why in front of the client:</b> that way he sees the tools have been through [[sterilisation]] and were not used on another client. Under the hygiene specification this book follows (1.16), a reusable foot bath is cleaned and disinfected after every client, or lined with a disposable liner. The detail is in 1.16.",
+      "check": "The pouch is sealed and dated, and its indicator has changed colour. The single-use items are new.",
+      "stop": "The pouch is open, torn, undated or more than a month old, or the indicator has not changed colour: do not use those tools."
+    },
+    {
+      "title": "Soak",
+      "text": "Lukewarm water in the lined foot bath, for a few minutes following the table. Test the temperature on your own wrist.",
+      "why": "<b>Why not long:</b> when the hard skin is thick it is tempting to soak for a long time, but waterlogged skin tears under the file.",
+      "check": "The hard skin has softened a little."
+    },
+    {
+      "title": "Cutting a strong nail",
+      "text": "Hold the toe between your thumb and index finger. Strong toenail clippers, small straight cuts from side to side, not one single cut. Then file the edge in one direction.",
+      "why": "<b>Why small cuts:</b> a thick nail cut in one go cracks along its length, and the crack runs into the nail.",
+      "check": "The edge is straight and smooth, with no cracks.",
+      "stop": "The clippers will not go in, or the nail crumbles: leave it and refer him to a podiatrist."
+    },
+    {
+      "title": "Smoothing hard skin",
+      "text": "Dry the heel. A flat [[foot file]], long strokes in one direction with light pressure, and check by touch. With a first-time client after years, take off only part of the thickness, and suggest carrying on following 20.4.",
+      "why": "<b>Why not all of it:</b> hard skin that has built up over years is also protection. Removing it all at once causes injury, and the skin comes back thick.",
+      "check": "The skin is smooth to the touch and an even colour.",
+      "stop": "The skin is pink or warm, or there is a dark spot inside the hard skin: stop, and for a dark spot, refer him."
+    },
+    {
+      "title": "Cuticle and oil",
+      "text": "Push back with a rounded cuticle pusher held almost flat, and oil on each nail base. No cutting.",
+      "why": "<b>Why:</b> in men too the [[nail fold]] is the seal of the nail. An oiled cuticle looks tidy with no cutting.",
+      "check": "The plate is clean near the base, and the fold is intact."
+    },
+    {
+      "title": "Exfoliation, massage and a natural finish",
+      "text": "Exfoliate the foot and lower leg in the direction of the hair, rinse and dry between the toes. Massage at the strength given in the table. At the end, buff the plate with a gentle buffer, one or two passes, or apply a clear coat with a matt (not glossy) finish.",
+      "why": "<b>Why in the direction of the hair:</b> movement against the hair pulls hairs and irritates the follicles, and red spots appear.",
+      "check": "The skin is clean and soft, and the nails look tidy and natural."
+    },
+    {
+      "title": "After the client: foot bath, tools and log",
+      "text": "The liner goes from the foot bath into the bin, and you wipe and disinfect the foot bath following 20.19. Metal tools go into a closed container marked \"used\". Then clean them with water, soap and a brush, rinse, dry with disposable paper, and pass them on for [[high-level disinfection]] or [[sterilisation]] according to the kind of contact. File, buffers, orange stick and toe separators go in the bin, or are given to the client.",
+      "why": "<b>Why clean first:</b> disinfectant does not get through skin residue. A tool that has not been cleaned is not really disinfected, even if it sat in the container. A tool that has had blood on it goes for sterilisation in every case.",
+      "check": "The foot bath is dry and entered in the [[cleaning log]], the used tools are in the closed container, and the station is ready for the next client."
+    }
+  ],
+  "after": {
+    "items": [
+      "Dry between the toes after every shower",
+      "Cotton socks or sports socks, changed every day",
+      "Alternate between two pairs of shoes, so each pair dries out",
+      "Cream on the heels every evening",
+      "Itching, peeling between the toes or a nail that thickens: see a pharmacist or his GP"
+    ],
+    "why": "<b>Why:</b> odour and fungus grow in damp. A shoe that does not dry out from one day to the next stays damp inside."
+  },
+  "doctor": "Refer him to his GP or an HCPC-registered [[podiatrist]] if you see: a thick, yellow, crumbling or lifted nail. Peeling, cracks and itching between the toes. A wound, bleeding crack or blister. A red, painful side of the nail. A corn or a wart. A dark or painful spot inside hard skin.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 4–6 weeks. After the first visit, sometimes 2–3 closer visits to reduce hard skin (20.4)."
+      ],
+      [
+        "Records you must keep",
+        "The state of the skin between the toes, the colour and thickness of the nails, hard skin, and every referral."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> that way you see when a nail starts to thicken or change colour, and refer early."
+  },
+  "tip": "A first-time client almost always comes because someone else talked him into it. Explain what you are doing at each stage, without spa language. A client who understands why he needs to dry between his toes comes back.",
+  "glossary": [
+    [
+      "athlete's foot",
+      "A fungal infection of the skin, mainly between the toes: white peeling, cracks, itching and sometimes a smell. It is contagious. Refer her to a pharmacist or her GP, and do not treat the area."
+    ],
+    [
+      "onychomycosis",
+      "A fungal infection of the nail: thick, yellow, white or grey, crumbling or lifting, usually on the big toe. It is contagious. A beauty therapist does not diagnose it, treat it or coat it."
+    ],
+    [
+      "corn",
+      "A small, round patch of hard skin with a hard core in the centre that presses inwards and hurts. Usually on a toe, between the toes or under the ball of the foot. Treating it is a job for a podiatrist."
+    ],
+    [
+      "viral wart",
+      "A harmless growth on the skin caused by a virus, and contagious. On the foot it looks like rough skin, sometimes with small black dots, and it breaks the lines of the skin. Do not touch it, refer her."
+    ],
+    [
+      "podiatrist",
+      "A health professional registered with the Health and Care Professions Council (HCPC) who treats problems of the foot: corns, ingrown toenails, fungal infection, wounds and the diabetic foot. In the UK \"podiatrist\" and \"chiropodist\" are protected titles. A beauty therapist never presents herself as either."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin hard rubbing or a scratch more easily leaves a dark mark."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after rubbing, an injury or irritation of the skin. Common on darker skin and can last for months, including on the top of the foot and the ankle."
+    ],
+    [
+      "nail fold",
+      "The live skin that covers the base of the nail and its sides. It is the seal that protects the root of the nail, and you do not cut it."
+    ],
+    [
+      "whirlpool foot spa",
+      "A foot bath with jets and pipes that swirl the water. The hygiene specification this book follows (1.16) does not allow it, because dirt and bacteria build up in the pipes and do not come out with cleaning."
+    ],
+    [
+      "single-use foot bath liner",
+      "A plastic liner that lines the foot bath and is thrown away after every client. The water does not touch the bath itself."
+    ],
+    [
+      "foot file",
+      "A wide file with a handle for hard skin. Best used with single-use abrasive pads that stick onto a metal base and are changed for every client."
+    ],
+    [
+      "high-level disinfection",
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as toenail clippers and pushers. Clean the tool with soap, water and a brush before you disinfect it."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria, viruses and spores, in an autoclave or a dry heat oven. Required for every tool that has penetrated the skin or had blood on it. The tools are packed in a pouch with a date and a colour indicator."
+    ],
+    [
+      "cleaning log",
+      "A sheet or file where you record, after every client, when the foot bath was cleaned and disinfected, with what and by whom. In an inspection it shows the procedure is really carried out."
+    ]
+  ],
+  "purpose": "To care for a man's feet: hard skin smoothed gradually, short, straight nails, and a check for fungus and odour.",
+  "sources": [
+    "NHS and DermNet: nail fungus, risk groups, and people with diabetes seeing a doctor",
+    "California Board of Barbering and Cosmetology: safe pedicure advice, hard skin is smoothed and not removed, no razor tools for hard skin (for comparison, not UK law)",
+    "Ministry of Health uniform specification for item 1.4a (Israel; manicure and pedicure): foot baths, disposable liners, disinfection and sterilisation",
+    "General professional knowledge of pedicure technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Dead skin and nail plate only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Not relevant (a treatment for men)"
+    ],
+    [
+      "Frequency",
+      "Every 4–6 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Taking off all the hard skin on a first visit",
+      "Part of the thickness, then carry on with a plan over several visits."
+    ],
+    [
+      "One big cut on a thick nail",
+      "Small cuts from side to side, so it does not crack."
+    ],
+    [
+      "Ignoring odour and peeling between the toes",
+      "Check every gap. Athlete's foot is contagious."
+    ],
+    [
+      "Exfoliating against the direction of the hair",
+      "With the direction of the hair, so the follicles are not irritated."
+    ],
+    [
+      "Not asking about diabetes",
+      "Ask directly. It is not always ticked on the form."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"We will start with a quick check of your feet and nails, then water, cutting and smoothing the heels.\""
+    ],
+    [
+      "During",
+      "\"I take the hard skin off gradually. If I took it all off today, it would come back thicker.\""
+    ],
+    [
+      "After",
+      "\"Dry between your toes, change your socks every day, and alternate your shoes. That brings the odour down too.\""
+    ]
+  ]
+}

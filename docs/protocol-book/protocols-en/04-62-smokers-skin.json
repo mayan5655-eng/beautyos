@@ -1,0 +1,273 @@
+{
+  "id": "04-62-smokers-skin",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.62",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Smoker's skin",
+  "subtitle": "For the dull, greyish skin of a client who smokes: antioxidants, moisture and massage, and a short, respectful conversation about what smoking does to the skin.",
+  "tags": [
+    "Depth: skin surface only",
+    "55 minutes",
+    "Dull skin of a smoker",
+    "Every 3–4 weeks"
+  ],
+  "purpose": "To bring back colour, moisture and glow to a smoker's skin, and to give her clear information about the link between smoking and the skin, without preaching.",
+  "what": {
+    "text": "Smoking narrows the blood vessels in the skin, reduces the supply of oxygen and blood to it, and adds [[free radicals]] that damage collagen. What you see: greyish, dull, dry skin with fine lines around the lips ([[smoker's lines]]), and sometimes uneven tone. The treatment combines [[antioxidants]], moisture, a massage that brings blood to the skin, and a short conversation. It does not undo what smoking goes on doing, but it improves how the skin looks and feels.",
+    "why": "<b>Why it works:</b> massage brings blood to skin that has been getting little, and antioxidants neutralise some of the damage. Moisture fills fine lines. Beyond that, information from a professional she trusts can be part of what helps her change a habit, when she is ready."
+  },
+  "suits": [
+    "A client who smokes, or has recently stopped, with dull, greyish skin",
+    "Fine lines around the lips",
+    "Dry skin with uneven tone",
+    "All skin tones ([[Fitzpatrick scale]] I–VI)"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no. In pregnancy and breastfeeding this book works from the classic facial (3.1). This treatment is built on layers of active serums, and there is not enough information about combining them in pregnancy and breastfeeding. So offer a gentle classic facial with a moisturising mask instead (3.1). If the client smokes in pregnancy, suggest she speaks to her GP or midwife for support with stopping",
+      "A sore on the lip or in the mouth that has not healed, or a white or red patch on the lip that does not go away: do not treat the area, and refer to a doctor",
+      "A mole or spot that has changed: do not touch it, and refer",
+      "Infection, an open wound or an active herpes sore: postpone"
+    ],
+    "why": "<b>Why the lip:</b> in a smoker, a sore or patch on the lip that does not go away needs a doctor to check it, not a cosmetic treatment.",
+    "adapt": [
+      "Thin skin that injures easily: light pressure and no exfoliation (see 4.34)",
+      "A client who uses nicotine replacement or an e-cigarette: the same treatment, the same conversation",
+      "Darker skin: follow the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group using the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "Thin or sensitive skin, darker skin (Fitzpatrick IV–VI).",
+      "m": "Ordinary dull skin of a smoker.",
+      "r": "Thick, dull skin that has already had this treatment."
+    },
+    "rows": [
+      [
+        "Warmth",
+        "A lukewarm towel",
+        "A warm towel",
+        "A warm towel or steam from a distance"
+      ],
+      [
+        "Exfoliation",
+        "Gentle enzyme, briefly",
+        "Gentle enzyme",
+        "Enzyme"
+      ],
+      [
+        "Antioxidants",
+        "A gentle vitamin C derivative and vitamin E",
+        "Vitamins C and E",
+        "Vitamins C and E"
+      ],
+      [
+        "Massage",
+        "Light, 10 minutes",
+        "Medium, 15 minutes",
+        "Medium, 15 minutes"
+      ],
+      [
+        "Mask",
+        "Moisturising",
+        "Moisturising or brightening",
+        "Brightening"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "3–4 weeks",
+        "3 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> a smoker's skin heals more slowly, so do not rush to raise the intensity. On darker skin irritation leaves a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask the client to arrive without make-up. If possible, not to smoke in the hour before."
+      ],
+      [
+        "Before you start",
+        "Consultation form. Ask how long she has been smoking and whether she has tried to stop, in a matter-of-fact tone."
+      ]
+    ],
+    "why": "<b>Why a matter-of-fact tone:</b> a client who feels judged will stop coming. A client who feels understood will come back and listen."
+  },
+  "equipment": [
+    "Oil cleanser and gentle cleanser",
+    "Gentle enzyme exfoliant",
+    "Vitamin C serum (or a gentle derivative) and vitamin E serum",
+    "Hyaluronic hydrating serum",
+    "Massage cream",
+    "Moisturising mask or brightening mask",
+    "Moisturising lip balm with SPF, moisturiser and sunscreen SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. Complete the {{form:skin-assessment}}. Look at the lips and the skin around them in good light.",
+      "why": "<b>Why the lips:</b> in smokers, this is where both the lines and changes that need checking appear.",
+      "check": "There is no suspicious sore or patch on the lip, and nothing on the \"when not to treat\" list applies.",
+      "stop": "A sore or patch on the lip that does not go away: do not treat the area, and refer."
+    },
+    {
+      "title": "Double cleanse and mapping",
+      "text": "Oil cleanser followed by a gentle cleanser. Under the lamp: dullness, dryness, marks, lines around the mouth.",
+      "why": "<b>Why:</b> the mapping decides whether the mask will be moisturising or brightening, and what you show the client at the end.",
+      "check": "The map is recorded."
+    },
+    {
+      "title": "Gentle enzyme",
+      "text": "Warmth following the table, then a gentle enzyme following the manufacturer's instructions. Remove with lukewarm water.",
+      "why": "<b>Why an enzyme:</b> it removes the greyish layer of dead cells without friction, on skin that heals slowly.",
+      "check": "The skin is smooth and reflects light.",
+      "stop": "Tingling or redness: remove and cool."
+    },
+    {
+      "title": "Layers of antioxidants and moisture",
+      "text": "Vitamin C, wait for it to absorb, then vitamin E and a hydrating serum. Press each layer in with the palms, including around the mouth and on the neck.",
+      "why": "<b>Why several antioxidants:</b> smoking produces many free radicals, and each antioxidant deals with some of them.",
+      "check": "The layers have absorbed with no tingling.",
+      "stop": "Tingling from the vitamin C: wipe it off and switch to a gentle derivative."
+    },
+    {
+      "title": "Massage that brings blood to the skin",
+      "text": "Massage for the length and at the pressure in the table: circular movements, light kneading, gentle tapping with the fingertips on the cheeks, and gentle work around the lips from the centre outwards. Lymphatic strokes to finish.",
+      "why": "<b>Why tapping:</b> it brings blood to skin that gets little, and gives back its colour.",
+      "check": "The cheeks have gained colour, and the client is relaxed."
+    },
+    {
+      "title": "Mask and conversation",
+      "text": "A mask following the table. While it works, a short conversation: what smoking does to the skin, in a sentence or two, and one open question, for example \"Have you ever thought about stopping?\". If she wants, suggest she speaks to her GP or a local stop-smoking service, where support with stopping is available.",
+      "why": "<b>Why only one question:</b> preaching pushes people away. An open question leaves the decision with her, and information about where to get help is what is really useful.",
+      "check": "The conversation stayed short and respectful."
+    },
+    {
+      "title": "Finish and protection",
+      "text": "Remove the mask, then moisturiser, sunscreen and a moisturising lip balm with SPF.",
+      "why": "<b>Why the lips too:</b> a smoker's lips are dry and exposed to the sun. Protecting them is a small habit that makes a difference.",
+      "check": "The skin is moisturised and protected, and the lips are moist."
+    }
+  ],
+  "after": {
+    "items": [
+      "An antioxidant in the morning, with sunscreen over it",
+      "Moisturiser morning and evening, including around the mouth",
+      "A moisturising lip balm with SPF",
+      "Drinking enough water",
+      "No sauna and no home exfoliation for 48 hours"
+    ],
+    "why": "<b>Why an antioxidant in the morning:</b> during the day the skin meets both smoke and sun. The antioxidant works together with the sunscreen."
+  },
+  "doctor": "Refer to a doctor if: there is a sore on the lip or in the mouth that has not healed, or a white or red patch on the lip that does not go away. A mole or spot that has changed. A rough, scaly area that keeps coming back. The client wants to stop smoking: suggest she speaks to her GP or a local stop-smoking service for support.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 3–4 weeks."
+      ],
+      [
+        "Records you must keep",
+        "The map, the products, photos in the same lighting only with written consent, and whether the client mentioned a change in her smoking."
+      ]
+    ],
+    "why": "<b>Why record a change in smoking:</b> if she has stopped, you will see the improvement in her skin together over the months, and that encourages her."
+  },
+  "tip": "If a client tells you she has stopped smoking, offer to take a photo, and only with written consent keep it in her client file. After a few months, show her the difference. For many clients, seeing their skin change is the best reason to keep going.",
+  "glossary": [
+    [
+      "free radicals",
+      "Unstable molecules formed in the skin from smoke, sun and pollution that damage cells and collagen."
+    ],
+    [
+      "smoker's lines",
+      "Fine vertical lines around the lips, formed by the repeated movement of drawing on a cigarette and by damage to collagen."
+    ],
+    [
+      "antioxidants",
+      "Ingredients such as vitamin C and vitamin E that help protect the skin from damage by smoke, sun and pollution."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ]
+  ],
+  "sources": [
+    "Review of facials by skin condition: smoking as one of the causes of dull skin, treatment with antioxidants and a conversation about lifestyle",
+    "American Academy of Dermatology (AAD): sun damage and antioxidants",
+    "DermNet: changes on the lip that need a doctor"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "55 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No. Offer 3.1"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "A lecture on the harm of smoking",
+      "A sentence or two and one open question."
+    ],
+    [
+      "Promising that the treatment will \"undo\" the damage",
+      "Explain that it improves the look, and that smoking goes on having its effect."
+    ],
+    [
+      "Treating around a sore on the lip that does not go away",
+      "Refer to a doctor and skip the area."
+    ],
+    [
+      "Forgetting the lips",
+      "A moisturising lip balm with SPF at the end of every treatment."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Today we will bring back colour and moisture to your skin. It will get plenty of antioxidants and a massage.\""
+    ],
+    [
+      "During",
+      "\"Smoking reduces the blood that reaches the skin, which is why it looks greyish. Have you ever thought about stopping?\""
+    ],
+    [
+      "After",
+      "\"An antioxidant in the morning with sunscreen over it. And if you would like help stopping, your GP or a local stop-smoking service can support you.\""
+    ]
+  ]
+}

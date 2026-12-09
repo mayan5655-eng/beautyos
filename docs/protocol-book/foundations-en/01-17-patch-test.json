@@ -1,0 +1,79 @@
+{
+  "id": "01-17-patch-test",
+  "chapter": 1,
+  "chapterTitle": "Professional foundations",
+  "number": "1.17",
+  "lang": "en-GB",
+  "title": "Patch test",
+  "subtitle": "A small amount of the product on a hidden area, and a check after two days or as the manufacturer says. It does not guarantee there will be no reaction, but it catches most allergies before they appear all over the face.",
+  "intro": "There are two different tests, and it is important not to confuse them. A [[patch test]] checks for allergy: you apply a little of the product behind the ear or in the crook of the elbow, and wait. A [[test spot]] checks how the skin reacts to the treatment itself: you do the peel or the device on a small area of the face, before the whole face. An allergy can appear even after days, so the patch test is done in advance, at a separate visit, following the manufacturer's waiting time (for most tints at least two days before).",
+  "sections": [
+    {
+      "title": "When it is a must",
+      "items": [
+        "Before brow and lash tint, the first time and after a long break. See protocols 16.15 and 17.1.",
+        "Before a lash lift and brow lamination, following the manufacturer. See protocol 16.16.",
+        "Before lash extension adhesive on a new client. See protocol 17.11.",
+        "Before a first peel, an enzyme exfoliation, and every new product in a series. See protocol 2.4.",
+        "A client who mentions a reaction to a black henna tattoo or to hair dye: do not tint, and do not do a patch test with the tint either. The next reaction could be stronger. If she wants to know what she is sensitive to, refer her to a dermatologist."
+      ],
+      "why": "<b>Why tints in particular:</b> hair and brow tints contain substances that cause sensitisation, and a reaction near the eye can be severe. Once an allergy like this develops, it stays for life."
+    },
+    {
+      "title": "How to do it",
+      "items": [
+        "Clean the skin in the area: behind the ear, or in the inner crook of the elbow.",
+        "Apply a small amount of exactly the same product that will be used in the treatment. For tint: mix tint and developer as in the treatment.",
+        "Leave it as the manufacturer's instructions say. With most tints you wait 48 hours before reading it, and with some up to 72.",
+        "Ask the client not to wash the area, and to check it herself a few times a day. If itching or strong burning starts, she washes it off straight away and lets you know.",
+        "For very sensitive skin or rosacea, a new home product is tested for a few days in a row on the arm before it goes on the face."
+      ],
+      "why": "<b>Why wait two days:</b> an allergic reaction of this kind develops slowly. If you check after an hour, you miss most of them."
+    },
+    {
+      "title": "How to read the result",
+      "items": [
+        "Normal: no change, or very slight redness that disappeared within hours.",
+        "A reaction: redness, itching, swelling, small bumps or blisters. That is a \"no\". Do not treat with this product.",
+        "A strong reaction, swelling that spreads, or any reaction in the eyes: refer to a doctor. Swelling of the lips, tongue or eyes, or shortness of breath: call 999 straight away. See 1.22.",
+        "A normal test does not guarantee there will be no reaction. Tell the client this."
+      ],
+      "why": "<b>Why be honest:</b> an allergy can develop even after years of use with no problem. The client needs to know to come to you straight away if anything feels different."
+    },
+    {
+      "title": "How to record it",
+      "items": [
+        "In the client's file: the date, the product name and batch number, where the test was done, when it was read, and the result.",
+        "If you photographed the area, only with consent. See 1.21.",
+        "Repeat the test: when you change product or manufacturer, after a long break, or when the client tells you about a change in her health, for example pregnancy or a new medicine."
+      ],
+      "why": "<b>Why a batch number:</b> if there is a reaction in the future, you know exactly which product she was tested with."
+    }
+  ],
+  "glossary": [
+    [
+      "patch test",
+      "Applying a little product behind the ear or in the crook of the elbow and checking after the time the manufacturer sets (for most tints two to three days), to find an allergy before the treatment."
+    ],
+    [
+      "test spot",
+      "Carrying out the treatment itself on a small area of the face before the whole face, to see how the skin reacts to the strength."
+    ],
+    [
+      "allergic reaction",
+      "A reaction of the immune system to a substance: redness, itching, swelling, bumps. Sometimes it appears only after a day or two."
+    ],
+    [
+      "batch",
+      "The production number printed on the packaging. It lets you know exactly which product was used."
+    ]
+  ],
+  "sources": [
+    "The research file on brows, lashes and nails: patch testing for tints, position, waiting times, the limits of the test, black henna (DermNet, manufacturer information)",
+    "The research file on peels: patch test before a first peel, enzyme exfoliation and a new product",
+    "The research file on facials: testing a new product on the arm for a few days in a row on skin with rosacea (American Academy of Dermatology)",
+    "The research file on Israel, glossary of terms: patch test and test spot"
+  ],
+  "status": "draft-unverified",
+  "reviewed": null
+}

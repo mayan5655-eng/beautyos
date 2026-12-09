@@ -1,0 +1,1 @@
+(window.DD=window.DD||{})["tracking-11-nails"]={"css":".pg{width:182mm;height:268mm;display:flex;align-items:center;justify-content:center;break-after:page}.pg:last-child{break-after:auto}.pg img{max-width:100%;max-height:100%;display:block}","items":{"11-nails":"<div class=\"pg\"><img src=\"img/tracking/11-nails-1.jpg\" alt=\"\"></div>"}};

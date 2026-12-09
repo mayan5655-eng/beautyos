@@ -1,0 +1,58 @@
+{
+  "id": "peel",
+  "order": 4,
+  "lang": "en-GB",
+  "title": "peel supplement",
+  "who": "Client",
+  "when": "Before every peel, in addition to the consultation form",
+  "questions": [
+    {
+      "section": "Before a peel"
+    },
+    {
+      "q": "Have you used retinol, tretinoin (Retin-A) or acids in the last week?",
+      "type": "yesno",
+      "ifYes": "Postpone the treatment until the time in the adjustment table has passed."
+    },
+    {
+      "q": "Have you been in strong sun or had sunburn in the last two weeks?",
+      "type": "yesno",
+      "ifYes": "Postpone. Sunburnt or freshly tanned skin reacts with dark marks."
+    },
+    {
+      "q": "Are you planning a sunny holiday in the next two weeks?",
+      "type": "yesno",
+      "ifYes": "Postpone until after the holiday."
+    },
+    {
+      "q": "Have you had a peel, laser or facial waxing in the last two weeks?",
+      "type": "yesno",
+      "ifYes": "Postpone."
+    },
+    {
+      "q": "Are you allergic to aspirin?",
+      "type": "yesno",
+      "ifYes": "No salicylic acid."
+    },
+    {
+      "q": "Have you ever been left with dark marks after a spot, a burn or a treatment?",
+      "type": "yesno",
+      "ifYes": "Work in the stricter column, with full skin preparation."
+    },
+    {
+      "q": "Do you have a wound, irritation or inflammation on the treatment area right now?",
+      "type": "yesno",
+      "ifYes": "Do not treat the area."
+    },
+    {
+      "section": "Declaration and signature"
+    },
+    {
+      "q": "I confirm that all the information I have given is true and complete, and that I will tell the therapist if anything changes before my next treatment. I consent to this health information being kept as described in the consultation form.",
+      "type": "choice",
+      "options": [
+        "I confirm"
+      ]
+    }
+  ]
+}

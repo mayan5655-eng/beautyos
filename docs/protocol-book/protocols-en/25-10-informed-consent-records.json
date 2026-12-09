@@ -1,0 +1,270 @@
+{
+  "id": "25-10-informed-consent-records",
+  "chapter": 25,
+  "chapterTitle": "Business, hygiene and safety",
+  "number": "25.10",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Informed consent form and treatment records",
+  "subtitle": "What you explain before an active treatment, what the client signs, what you record in the file, and how you keep her sensitive information safe.",
+  "tags": [
+    "Work procedure",
+    "10–15 minutes",
+    "Every active treatment",
+    "First treatment and whenever something changes"
+  ],
+  "what": {
+    "text": "Real [[informed consent]] is more than a signature. The client hears what the treatment is, what to expect, what the risks are and what the alternatives are, and only then signs. The [[client file]] records every treatment: what was applied, with which device, the patch test, how the skin reacted, and photos taken with consent.",
+    "why": "<b>Why it matters:</b> in a complaint or a claim, what was not recorded counts as not having happened. The consultation form and the consent protect the client from an unsuitable treatment, and protect you from a claim that you did not explain."
+  },
+  "suits": [
+    "Every active treatment: peels, devices, waxing, lash tint and lift, needles",
+    "Every new client, and a regular client moving to a new treatment",
+    "Before and after photos, for the file or for publication"
+  ],
+  "contra": {
+    "items": [
+      "A client who refuses to sign or to answer the consultation form: do not start an active treatment",
+      "A client who does not understand the explanation (language, stress, the effect of alcohol): do not ask her to sign until she understands",
+      "A minor without a parent's written consent: do not treat (25.11)"
+    ],
+    "why": "<b>Why:</b> consent given without understanding is worth little, to the client or to you.",
+    "adapt": [
+      "A client who prefers another language: explain in a language she understands, and give her a form in her language where you have one",
+      "A client who agrees to photos for the file but not for publication: mark this on the photo form, and keep the photos in the file only",
+      "A client who asks to see or receive what is recorded about her: explain what is recorded, and take legal advice before you hand over documents"
+    ]
+  },
+  "adjust": {
+    "intro": "Here the columns are not set by skin tone. They are set by the risk of the treatment. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Treatments with needles, peels or energy devices.",
+      "m": "Other active treatments: waxing, tinting, lash lift, gentle devices.",
+      "r": "Classic facial, massage, make-up."
+    },
+    "rows": [
+      [
+        "Consent form",
+        "At every treatment",
+        "At the first of each type and whenever something changes",
+        "Consultation form only"
+      ],
+      [
+        "Patch test",
+        "Product, area, date, result",
+        "Record it when done",
+        "Not needed"
+      ],
+      [
+        "What you record",
+        "Products and batch, device, reaction",
+        "Products, device, reaction",
+        "Treatment and products"
+      ],
+      [
+        "Photos",
+        "Before and after, with the {{form:photo-consent}}",
+        "As needed, with the {{form:photo-consent}}",
+        "Not needed"
+      ],
+      [
+        "Updating the consultation form",
+        "Ask at every visit",
+        "Ask at every visit, a new form once a year",
+        "Ask at every visit, a new form once a year"
+      ],
+      [
+        "Aftercare",
+        "In writing, with a signature that she received it",
+        "In writing",
+        "In writing, a short sheet"
+      ]
+    ],
+    "why": "<b>Why:</b> the stronger the treatment, the higher the chance of a reaction, and the higher the chance that you will need to show what was explained and what was done."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the treatment",
+        "The forms are ready, printed or digital, with the business name."
+      ],
+      [
+        "Where you keep them",
+        "A locked place or a password-protected system. Only you, and whoever needs to treat her, can see them."
+      ]
+    ],
+    "why": "<b>Why:</b> the consultation form holds sensitive information: medicines, pregnancy, illnesses. A photo that identifies her is personal information. Data protection and data security law apply to a small business too. Keep the records at the level of security that applies to your business, and give access only to those who need it."
+  },
+  "equipment": [
+    "{{form:general}}, {{form:treatment-consent}} and {{form:photo-consent}}",
+    "Client file, printed or in a digital system",
+    "A locked cupboard or a password-protected system",
+    "A business phone or camera for record photos, not your personal phone",
+    "An aftercare sheet for each type of treatment"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "photo-consent",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation form",
+      "text": "The client fills in the {{form:general}} and any extra questions for this treatment. Tell her why you collect the information and who sees it. Go through every \"yes\" together.",
+      "why": "<b>Why:</b> the client does not always know what matters. Only when you go through it together do you find a medicine or a condition she forgot to tick.",
+      "check": "Every question is answered, and every \"yes\" has been checked.",
+      "stop": "Something from the list of contraindications applies: do not start this treatment."
+    },
+    {
+      "title": "Explanation",
+      "text": "Explain in plain words: what will be done, what the aim is, what to expect afterwards, what the risks are, and what the alternatives are. Ask whether she has any questions.",
+      "why": "<b>Why:</b> this is the \"informed\" part. Without an explanation the signature is only a formality.",
+      "check": "The client can say in her own words what will happen.",
+      "stop": "The client seems unsure or anxious: give her time, or postpone."
+    },
+    {
+      "title": "Signature",
+      "text": "The client reads and signs the {{form:treatment-consent}}. You sign and add the date.",
+      "why": "<b>Why:</b> the form reminds her that no result is promised, and that she can stop at any moment.",
+      "check": "The form is signed and dated."
+    },
+    {
+      "title": "Photos",
+      "text": "If you take photos, the client signs the {{form:photo-consent}}. Mark separately file only, or publication as well. The photos are kept in her file (2.14).",
+      "why": "<b>Why:</b> consent to photos for the file is not consent to publish them. A photo of the face identifies the client.",
+      "check": "The form shows exactly what she agreed to.",
+      "stop": "The client asks not to be photographed: do not take photos."
+    },
+    {
+      "title": "Records during the treatment",
+      "text": "Record in the file: the products and the [[batch]] number (the number printed on the packaging) for an active treatment, the device, the areas, the times, the patch test and how the skin reacted.",
+      "why": "<b>Why:</b> at the next treatment you will know what worked and what irritated. If there is a reaction, you will know what to report.",
+      "check": "The file is complete before the client leaves."
+    },
+    {
+      "title": "Aftercare",
+      "text": "Give written aftercare for the treatment, and record in the file that it was given.",
+      "why": "<b>Why:</b> the client forgets half of what was said out loud. A written sheet shows what you advised.",
+      "check": "The aftercare was given and recorded."
+    },
+    {
+      "title": "Storage",
+      "text": "The forms and the file are kept in a locked place or in a system with a strong password and suitable sign-in checks. Do not send a consultation form in a group chat or from a shared device, and do not keep consultation forms or photos on your personal phone or in an app where you have no control over the data.",
+      "why": "<b>Why:</b> medical information that leaks cannot be taken back. The law sets no single retention period for a beauty therapist's records. Keep them for as long as you need them for treatment, follow-up or defending a claim, and then delete them or remove the details that identify her.",
+      "check": "The documents are in a protected place."
+    }
+  ],
+  "after": {
+    "items": [
+      "The client knows she can tell you about any change in her health before the next treatment",
+      "She can ask for a photo to be removed at any time",
+      "She has written aftercare, and knows whom to call if something is not right"
+    ],
+    "why": "<b>Why:</b> consent is not a one-off. A change in her health, her medicines or a pregnancy changes what is allowed at the next treatment."
+  },
+  "doctor": "The procedure itself does not need a doctor. If the consultation form brings up a mole that has changed, an infection, severe acne, or a previous reaction that did not settle: record it, do not treat the area, and refer to a doctor. A reaction after treatment that does not settle: record it and refer (25.17).",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "A consultation form at the first treatment and once a year. Consent according to the column. A question about changes at every visit."
+      ],
+      [
+        "Records you must keep",
+        "Consultation form, consent, photo consent, treatment record and patch tests. Keep them for as long as they are needed, then delete them or remove the details that identify her."
+      ]
+    ],
+    "why": "<b>Why:</b> for sterilisation and monitoring records, the specification this book follows sets 5 years. Client records have no single period in law, so write a retention and deletion policy for the business and follow it."
+  },
+  "tip": "UK note: client records hold personal data, and the health details on the consultation form are special category (health) data under UK GDPR. For a beauty salon this in practice means explicit, written consent: a clear, separate opt-in that names the health data and why you need it, which she can withdraw. Keep records secure and only as long as you need them. UK GDPR sets no fixed period, so set your own period for each kind of record, write down why, review it and delete. Use separate consent for photos in the file and photos for marketing. At the end of each treatment, before the client gets up, complete the file. After three clients you will no longer remember who had which mask.",
+  "glossary": [
+    [
+      "informed consent",
+      "Consent given after a full explanation: what the treatment is, what to expect, what the risks are and what the alternatives are."
+    ],
+    [
+      "client file",
+      "The record of every treatment: products, device, areas, how the skin reacted, and photos taken with consent."
+    ],
+    [
+      "patch test",
+      "Applying a small amount of a product to a small area before a treatment, to see whether the skin reacts."
+    ],
+    [
+      "batch",
+      "The production number on the packaging. It identifies all the units made together, and lets you check whether the fault is in the product."
+    ]
+  ],
+  "purpose": "That the client understands and agrees before the treatment, and that there is a full, protected record of what was done.",
+  "sources": [
+    "Regulatory research (Israel): recommendation of signed consent for every active treatment, recording of patch tests, and photos with consent",
+    "Ministry of Labour beauty therapy curriculum (601) and practical exam guidelines (Israel): a signed consent form in the practical exam, an assessment form in Hebrew and Arabic",
+    "Intake lists from device and product manufacturers: signed consent and recording of products and batches (background research, no wording copied)",
+    "Ministry of Health uniform specification for licensing item 1.4a (Israel, 2026 edition): health chapter, keeping sterilisation and monitoring records for 5 years",
+    "Protection of Privacy Law, 1981, and Amendment 13 (in force from August 2025), and the Protection of Privacy (Data Security) Regulations, 2017 (Israel): working answers to the legal questions (December 2026), not a signed legal opinion. No single mandatory retention period for client records"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "10–15 minutes"
+    ],
+    [
+      "Depth",
+      "Procedure, no skin treatment"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "The same procedure for everyone"
+    ],
+    [
+      "Frequency",
+      "First treatment and whenever something changes"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Asking her to sign without explaining",
+      "Explanation and questions first, then the signature."
+    ],
+    [
+      "Not asking a regular client about changes",
+      "At every visit ask what has changed."
+    ],
+    [
+      "Taking photos on your personal phone",
+      "A business device, and photos in the file only."
+    ],
+    [
+      "Leaving consultation forms on the reception desk",
+      "In a locked place or a password-protected system."
+    ],
+    [
+      "Publishing a photo with consent for the file only",
+      "Publish only when publication is clearly ticked on the photo form."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Before we start, I will explain what we are doing and what can happen afterwards. Ask me anything you like.\""
+    ],
+    [
+      "During",
+      "\"I am writing in your file what I applied, so that next time we know exactly.\""
+    ],
+    [
+      "After",
+      "\"Here is your aftercare in writing. If anything changes in your health, tell me before the next treatment.\""
+    ]
+  ]
+}

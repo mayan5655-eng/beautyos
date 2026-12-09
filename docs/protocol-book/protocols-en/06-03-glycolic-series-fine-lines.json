@@ -1,0 +1,342 @@
+{
+  "id": "06-03-glycolic-series-fine-lines",
+  "chapter": 6,
+  "chapterTitle": "Chemical peels",
+  "number": "6.3",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Graduated glycolic course for fine lines",
+  "subtitle": "A course of six glycolic treatments for fine lines and texture. Progress is slow and planned: extend the time first, and only then raise the concentration.",
+  "tags": [
+    "Depth: very superficial",
+    "45 minutes per treatment",
+    "Fair to medium skin",
+    "Course: 6 treatments"
+  ],
+  "what": {
+    "text": "Fine lines and uneven texture do not disappear with one peel. Repeated treatments with [[glycolic acid]] smooth the skin surface and encourage renewal. The secret is not the strength of a single treatment but the plan: each treatment builds on the one before, and you change only one variable at a time.",
+    "why": "<b>Why time first and not concentration:</b> extending the time is a small, controlled step that you can stop halfway. Raising the concentration is a jump. When you change one thing, you know exactly what caused the reaction, good or bad."
+  },
+  "suits": [
+    "First fine lines on the forehead and at the sides of the eyes (not on the eyelid)",
+    "Uneven texture, \"tired\" skin with mild signs of sun damage",
+    "A client who has already had a first peel with no unusual reaction",
+    "A client ready to commit to a three-month course and daily sun protection"
+  ],
+  "contra": {
+    "items": [
+      "Deep wrinkles, sagging or scars: this is not the territory of a cosmetic peel. Explain honestly and refer to a doctor",
+      "[[rosacea]] or broken capillaries",
+      "Isotretinoin tablets for acne in the last six months. They thin the skin a great deal",
+      "An active herpes sore (cold sore on the lip): do not treat until it has fully healed. If the client gets recurring herpes, recommend she asks a doctor about prevention before a peel around the mouth, because the peel can trigger it",
+      "Open wounds, sunburn, inflammation or infection in the area (fungal infection, impetigo, warts)",
+      "Waxing in the area in the last week, injections in the last week, or laser, a peel or microdermabrasion in the last two weeks",
+      "Vitamin A creams (retinol or a prescription cream) in the last week, and on darker skin in the last two weeks. They already exfoliate the skin by themselves",
+      "Skin that is tanned right now, or a sunny holiday in the next two weeks",
+      "Active eczema, psoriasis or dermatitis in the area",
+      "Pregnancy and breastfeeding: no peel. Offer a gentle classic facial until breastfeeding has finished"
+    ],
+    "why": "<b>Why:</b> a course puts a load on the skin over time. Skin that arrives irritated at the first treatment will arrive damaged at the fourth. And also: promising a result the peel cannot give damages trust."
+  },
+  "adjust": {
+    "intro": "In a course, the column also sets the pace across all six treatments, not just the first. Decide the group by the [[Fitzpatrick scale]] and the reaction to the previous peel. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Fitzpatrick IV–VI, thin skin, mature dry skin, or a client who stayed red for more than a day after the previous treatment.",
+      "m": "Fitzpatrick I–III, normal skin, the previous treatment went smoothly.",
+      "r": "Thick, oily skin, Fitzpatrick I–III, with two previous treatments and no reaction."
+    },
+    "rows": [
+      [
+        "Home preparation before the course",
+        "4 weeks",
+        "2–3 weeks",
+        "2 weeks"
+      ],
+      [
+        "Patch test",
+        "Always, 48 hours before",
+        "At the first treatment and at every new concentration",
+        "At the first treatment and at every new concentration"
+      ],
+      [
+        "Stopping retinol before each treatment",
+        "14 days",
+        "7 days",
+        "7 days"
+      ],
+      [
+        "Treatments 1–2",
+        "Low concentration, the manufacturer's short time",
+        "Low concentration, the manufacturer's short time",
+        "Low concentration, the manufacturer's short time"
+      ],
+      [
+        "Treatments 3–4",
+        "Same concentration, still in the short part of the manufacturer's range",
+        "Same concentration, up to the middle of the manufacturer's range",
+        "Same concentration, up to the upper end of the manufacturer's range"
+      ],
+      [
+        "Treatments 5–6",
+        "Stay at the low concentration",
+        "A higher concentration only if all is well, and go back to the short time",
+        "A higher concentration up to 30%, and go back to the short time"
+      ],
+      [
+        "Endpoint",
+        "By the clock only",
+        "Time is up or even pink",
+        "Time is up or even pink"
+      ],
+      [
+        "Interval",
+        "3 weeks",
+        "2 weeks",
+        "2 weeks"
+      ],
+      [
+        "If there was an unusual reaction",
+        "Go back two steps",
+        "Go back one step",
+        "Go back one step"
+      ],
+      [
+        "Season",
+        "Start in October–November",
+        "Autumn and winter preferred",
+        "All year, with strict sun protection"
+      ]
+    ],
+    "why": "<b>Why go back to a short time when you raise the concentration:</b> a new concentration is like a first treatment with a new product. If you raise the concentration and stay at the long time, you are really changing two things at once."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the course",
+        "SPF 50 every morning and a home fruit acid at a low concentration ([[preparation (priming)]]). Take a starting photo in consistent lighting."
+      ],
+      [
+        "Before each treatment",
+        "Read the record of the previous treatment and ask how the days after went: how long the pinkness lasted, whether there was peeling, whether a mark appeared."
+      ],
+      [
+        "48 hours before, or longer if the manufacturer says so",
+        "A [[patch test]] near the jawline, at the first treatment and every time you move to a new concentration."
+      ]
+    ],
+    "why": "<b>Why ask about the days after:</b> what happened on day 3 matters more than what you saw in the salon. That is what decides whether you move forward or stay where you are."
+  },
+  "equipment": [
+    "Ready-to-use professional glycolic product, in two concentrations at most, up to 30% (according to the manufacturer's instructions)",
+    "The manufacturer's neutralising solution, open and ready",
+    "Cleanser, a degreasing product, petroleum jelly, eye pads, brush",
+    "Timer with seconds, hand fan, cold compresses",
+    "Calming cream, SPF 50, a printed course chart in the client's record"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "photo-consent"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, health questionnaire and photos",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. From treatment 2 onwards: update the form, and check in the records which stage of the course you are at. Take a \"before\" photo in the same lighting at every treatment (with the {{form:photo-consent}}).",
+      "check": "The form is complete and signed, nothing on the \"when not to treat\" list applies, and the \"before\" photo has been taken. From treatment 2 onwards the form has been updated.",
+      "stop": "Something on the \"when not to treat\" list applies: no peel today."
+    },
+    {
+      "title": "Decide today's stage",
+      "text": "According to the records and how the week after went: move up a step, stay, or go back. Write the decision down before you open the bottle.",
+      "why": "<b>Why beforehand:</b> a decision written in advance does not change under pressure from a client who wants it \"stronger\".",
+      "check": "Today's decision is written in the records before the bottle is opened.",
+      "stop": "There was an unusual reaction after the previous treatment: go back according to the table."
+    },
+    {
+      "title": "Cleansing, degreasing and protection",
+      "text": "Cleanse twice, degrease and dry. Petroleum jelly on the sides of the nose, the corners of the mouth, the inner corners of the eyes and the lip line, and pads over the eyes.",
+      "illustration": "face-protect.svg",
+      "check": "The skin is clean and dry, and there is petroleum jelly and pads on the sensitive areas."
+    },
+    {
+      "title": "Application",
+      "text": "A thin, quick layer: forehead, nose and chin, then the cheeks. On the lines at the sides of the eyes, apply carefully, up to the edge of the bone and not on the eyelid. Timer from the first stroke.",
+      "illustration": "face-order.svg",
+      "check": "A thin, quick layer, and at the sides of the eyes only up to the edge of the bone.",
+      "stop": "The acid is getting close to the eyelid: do not go any further towards the eye."
+    },
+    {
+      "title": "Monitoring and neutralising on time",
+      "text": "Watch the skin, ask about the stinging, and neutralise exactly at the planned time, or earlier if an even pink appears.",
+      "illustration": "endpoint-scale.html",
+      "why": "<b>Rule:</b> a white or grey spot, or stinging of 7 or above: neutralise at once, and note that at the next treatment you go back a step.",
+      "check": "The stinging score and the colour of the skin, against the planned time.",
+      "stop": "A white or grey spot, or stinging of 7 or above: neutralise at once and note that you go back a step."
+    },
+    {
+      "title": "Rinsing, calming and protection",
+      "text": "After neutralising, rinse with cool water, then a cold compress, calming cream and SPF 50.",
+      "check": "No stinging after rinsing, and SPF 50 is on."
+    },
+    {
+      "title": "Records and photos",
+      "text": "At treatments 3 and 6, take another photo in the same lighting and at the same angle as the starting photo.",
+      "why": "<b>Why:</b> with fine lines the change is gradual, and the client does not see it in the mirror. Only photos side by side show the progress.",
+      "check": "The photo was taken in the same lighting and at the same angle as the starting photo."
+    }
+  ],
+  "after": {
+    "items": [
+      "48 hours: no sauna, strenuous exercise or very hot water",
+      "No retinol or home acids for 5–7 days, and until the peeling has finished",
+      "Throughout the course: SPF 50 every morning, and every two hours outdoors",
+      "Send you a message on day 3: how the skin is, whether there is peeling or a mark"
+    ],
+    "why": "<b>What to expect:</b> pinkness for a few hours and gentle peeling on days 2–4, which gets slightly stronger as the course goes on. The change is gradual and differs from client to client. Compare photos in the middle of the course and at the end."
+  },
+  "doctor": "Redness that lasts more than 3–5 days, blisters, crusting, a dark mark that gets stronger between treatments, or many spots breaking out during the course. Stop the course, record it and refer to a dermatologist.",
+  "series": {
+    "cards": [
+      [
+        "6 treatments",
+        "One every two weeks (every 3 weeks in the stricter column), then maintenance every 2–3 months"
+      ],
+      [
+        "One step at a time",
+        "Time, then concentration. Go back after any unusual reaction"
+      ]
+    ],
+    "why": "<b>Records you must keep at every treatment:</b> the treatment number in the course, concentration, time in seconds, the decision (forward, stay or back) and the reason, and what the client reported on day 3."
+  },
+  "tip": "UK prerequisites: England plans to bring this peel into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Before you offer it, see Working in England (1.23) at the front of the book. Print the six-treatment plan for the client with space to tick off each one. When she sees that the next step is \"earned\" only after a calm week, she keeps up her sun protection much better.",
+  "glossary": [
+    [
+      "glycolic acid",
+      "The AHA with the smallest molecule. It penetrates quickly and works strongly, so it needs a fixed time and neutralising."
+    ],
+    [
+      "rosacea",
+      "A chronic skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. Very sensitive to heat, acids and rubbing. The diagnosis is a doctor's."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "preparation (priming)",
+      "A home routine for a few weeks before the treatment that gets the skin ready for acid and lowers the risk of pigmentation marks."
+    ],
+    [
+      "SPF 50",
+      "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
+    ],
+    [
+      "neutralising",
+      "Stopping the acid working with an alkaline solution or with water, according to the manufacturer's instructions."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "A strong acne medicine taken as tablets. It thins the skin, so no peels for six months after it."
+    ],
+    [
+      "patch test",
+      "Applying a little product to a small spot, usually near the jawline or behind the ear, and checking after 48 hours (or the manufacturer's time, if longer) that there is no redness, itching or swelling."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Sharad 2013, Glycolic acid peel therapy (PMC3875240)",
+      "url": "https://europepmc.org/article/PMC/PMC3875240"
+    },
+    {
+      "title": "IADVL, Standard guidelines of care for chemical peels",
+      "url": "https://ijdvl.com/standard-guidelines-of-care-for-chemical-peels/"
+    },
+    {
+      "title": "EU SCCNFP opinion on alpha-hydroxy acids (salon products up to 30%, pH 3.0)",
+      "url": "https://ec.europa.eu/health/archive/ph_risk/committees/sccp/documents/out121_en.pdf"
+    },
+    {
+      "title": "Image Skincare, Peel protocols (order, gradual time, one layer on the neck)",
+      "url": "https://cdn.shopify.com/s/files/1/0104/2852/files/PEEL-PROTOCOLS-201009.pdf"
+    },
+    {
+      "title": "mesoestetic, mesopeel professional catalogue (layers, sessions, maintenance)",
+      "url": "https://cdn.shopify.com/s/files/1/1047/2716/files/KFPPEL0010_catalogo_mesopeel_PROF_EN_AF-compressed.pdf"
+    },
+    {
+      "title": "Khunger, Prevention of complications in chemical peeling (PMC3047741)",
+      "url": "https://europepmc.org/article/PMC/PMC3047741"
+    },
+    {
+      "title": "Dermalogica, How to take care of your skin after a peel",
+      "url": "https://pro.dermalogica.com/wp-content/uploads/2021/02/how-to-take-care-of-your-skin-after-a-peel.pdf"
+    }
+  ],
+  "purpose": "To gradually improve texture and fine lines with a planned glycolic course that moves forward one step at a time.",
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45 minutes per treatment"
+    ],
+    [
+      "Depth",
+      "Very superficial"
+    ],
+    [
+      "Skin types",
+      "Fair to medium"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No peel"
+    ],
+    [
+      "Frequency",
+      "Every two weeks, 6 treatments"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Moving forward because the client wants it \"stronger\"",
+      "Write the decision down before you open the bottle, based on the records."
+    ],
+    [
+      "Raising time and concentration together",
+      "One step at a time: time first, and only then concentration."
+    ],
+    [
+      "Applying to the eyelid",
+      "At the sides of the eyes, apply only up to the edge of the bone."
+    ],
+    [
+      "Promising results on deep wrinkles",
+      "Explain honestly that deep wrinkles and sagging are not the territory of a cosmetic peel."
+    ],
+    [
+      "Not taking photos in the middle of the course",
+      "Take photos at treatments 3 and 6 in the same lighting and at the same angle."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"The change with this course is gradual. We will take photos in the middle and at the end, so you can see it.\""
+    ],
+    [
+      "During",
+      "\"How is the stinging now? I am neutralising exactly at the time we planned.\""
+    ],
+    [
+      "After",
+      "\"Gentle peeling over the next few days is normal. I would love a message on day 3, and SPF 50 every morning throughout the course.\""
+    ]
+  ]
+}

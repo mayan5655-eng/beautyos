@@ -1,0 +1,300 @@
+{
+  "id": "07-13-spicule-intensive",
+  "chapter": 7,
+  "chapterTitle": "Enzyme, mechanical and herbal exfoliation",
+  "number": "7.13",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Intensive spicule treatment",
+  "subtitle": "More spicules and a longer massage, for a peel that lasts a few days: for texture and superficial marks. Only after a light treatment (7.12) with no reaction, and only under the manufacturer's certification.",
+  "tags": [
+    "Depth: superficial",
+    "60 minutes",
+    "Care on darker skin",
+    "Course per the manufacturer"
+  ],
+  "purpose": "To improve texture and superficial marks after acne with a planned peel that lasts a few days.",
+  "glance": [
+    [
+      "Time",
+      "60 minutes"
+    ],
+    [
+      "Depth",
+      "Superficial"
+    ],
+    [
+      "Skin types",
+      "Thick skin, texture, marks"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "Per the manufacturer"
+    ],
+    [
+      "Level",
+      "Manufacturer-certified"
+    ]
+  ],
+  "what": {
+    "text": "The same principle as 7.12, with more [[spicules]] and a longer massage, as set out in the certification. The stimulation is stronger, and the skin peels for a few days. New skin is revealed underneath.",
+    "why": "<b>Note:</b> how deep spicules penetrate is less predictable than with microneedling, and the reaction varies from skin to skin. These are manufacturers' methods that require certification. Superficial marks can improve over a course. Depressed acne scars are not for this treatment; they are for a dermatologist or for the protocols in chapter 11. Only if you have completed the manufacturer's certification for this method, and only following its protocol. The dose, the massage time and the number of layers are set by the certification, not by this book."
+  },
+  "suits": [
+    "Uneven texture and visible pores",
+    "Superficial marks after acne that has settled",
+    "Thick skin that has already had 7.12 with no reaction",
+    "A client who can take a few days of peeling"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: do not do this treatment. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "[[rosacea]], eczema, or a damaged [[skin barrier]]",
+      "Active acne with red or pus-filled spots",
+      "Isotretinoin (e.g. Roaccutane) tablets for acne now or in the last six months: the skin is thin and injures easily",
+      "An active herpes sore (cold sore on the lip), an open wound, sunburn, a rash or an infection in the area",
+      "A mole or spot that has changed, bleeds or does not heal: do not touch it, and refer to a doctor",
+      "A peel, laser, microdermabrasion or waxing in the area in the last two weeks",
+      "A tendency to [[keloids]] (scars that grow and stand up)",
+      "She has not yet had a light treatment (7.12), or she reacted strongly to it",
+      "An event, a sunny holiday or the beach in the next two weeks"
+    ],
+    "why": "<b>Why:</b> a peel that lasts a few days opens the skin. Without first knowing how the skin reacts to the light treatment, you cannot predict how it will react to the strong one.",
+    "adapt": [
+      "Fitzpatrick IV–VI: only after a calm 7.12, in the stricter column and in autumn or winter",
+      "Recurrent herpes: advise her to talk to a doctor about prevention before a treatment around the mouth",
+      "Depressed scars: explain that this is not the right treatment, and refer to a dermatologist"
+    ]
+  },
+  "adjust": {
+    "intro": "Take care with darker skin here. Decide by the [[Fitzpatrick scale]], by the reaction to 7.12 and by the season. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Fitzpatrick IV–VI, a tendency to marks, thin skin, a first intensive treatment. A client who reacted to 7.12 more than expected goes back to 7.12.",
+      "m": "Fitzpatrick I–III, normal to thick skin, 7.12 went calmly.",
+      "r": "Thick, oily skin that has already had one intensive treatment with no unusual reaction."
+    },
+    "rows": [
+      [
+        "Home preparation beforehand",
+        "Two weeks: SPF 50 daily and no acids",
+        "1 week",
+        "1 week"
+      ],
+      [
+        "Patch test",
+        "Always, 48 hours before",
+        "At the first treatment",
+        "At the first treatment"
+      ],
+      [
+        "Stopping retinol",
+        "14 days",
+        "7 days",
+        "5–7 days"
+      ],
+      [
+        "First treatment",
+        "The manufacturer's lowest dose",
+        "The manufacturer's lowest dose",
+        "The manufacturer's lowest dose"
+      ],
+      [
+        "Later in the course",
+        "Increase slowly, only after a calm treatment",
+        "As set in the certification, one step at a time",
+        "As set in the certification"
+      ],
+      [
+        "When to stop",
+        "Tingling above 4, or even pinkness",
+        "Tingling above 5, or even pinkness",
+        "As set in the manufacturer's certification"
+      ],
+      [
+        "Interval",
+        "Per the manufacturer, and no less than 6 weeks",
+        "The manufacturer's minimum interval",
+        "The manufacturer's minimum interval"
+      ],
+      [
+        "Season",
+        "Autumn and winter only",
+        "Autumn and winter preferred",
+        "All year, with SPF 50"
+      ]
+    ],
+    "why": "<b>Why:</b> these treatments irritate the skin more than it looks. On darker skin any strong irritation can leave a mark ([[PIH]]) for months, so the stricter column has a longer preparation, a low dose, and treatment only in the season without strong sun."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Two weeks before",
+        "SPF 50 every morning, no acids and no retinol."
+      ],
+      [
+        "48 hours before",
+        "A [[patch test]] following the manufacturer's instructions."
+      ],
+      [
+        "On the day of the treatment",
+        "Check that she has no event and no sun in the next two weeks, and that she has the home kit."
+      ]
+    ],
+    "why": "<b>Why:</b> the peeling days are the risky part. She needs to be at home, in the shade, with the right products."
+  },
+  "equipment": [
+    "The manufacturer's spicule product you are certified in",
+    "Cleanser, degreasing product, eye pads, petroleum jelly",
+    "Disposable gloves",
+    "The manufacturer's home kit, mineral SPF 50",
+    "Camera, a valid certification certificate"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "photo-consent"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and skin analysis",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, you go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Take a \"before\" photo in the same lighting at every treatment, only with the {{form:photo-consent}}. Ask exactly when she last had a peel, laser, waxing or retinol, and when she will be in the sun in the coming weeks.",
+      "why": "<b>Why every time:</b> medication, pregnancy and recent treatments change from visit to visit. Most problems happen because nobody asked.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the list applies, or the client is not sure whether she is pregnant: do not treat today."
+    },
+    {
+      "title": "Cleansing and degreasing",
+      "text": "Double cleanse, gentle degreasing and drying completely, following the manufacturer's instructions.",
+      "why": "<b>Why:</b> traces of oil and cream change how the product takes in the skin, and then the result is uneven.",
+      "check": "The skin is clean, dry and free of residue."
+    },
+    {
+      "title": "Protection",
+      "text": "Pads over the eyes, and a little petroleum jelly at the corners of the mouth, on the sides of the nostrils and at the corners of the eyes.",
+      "illustration": "face-protect.svg",
+      "check": "The sensitive areas are covered."
+    },
+    {
+      "title": "Massage according to the stage of the course",
+      "text": "Put on gloves. Take the amount the certification sets for this stage. At the first intensive treatment, use the low end of the range. Massage following the order of areas and the time you were taught, and ask every minute.",
+      "why": "<b>Why one step at a time:</b> if you increase the amount and the time together and something goes wrong, you do not know what caused it.",
+      "check": "Rising tingling, even pinkness.",
+      "stop": "Tingling above the threshold for the column (stricter above 4, standard above 5), pain, or patchy redness: stop."
+    },
+    {
+      "title": "Serum following the manufacturer",
+      "text": "Only the serum the manufacturer sets for this stage.",
+      "why": "<b>Why:</b> absorption is very high now, and any other product can irritate.",
+      "check": "The serum has absorbed."
+    },
+    {
+      "title": "Check the skin",
+      "text": "Look at each area in good light, and compare with the \"before\" photo.",
+      "illustration": "endpoint-scale.html",
+      "why": "<b>Rule:</b> look for even pinkness and tingling that the client describes as bearable. White patches, blisters or sharp pain are a sign to stop at once.",
+      "check": "Even pinkness and bearable tingling.",
+      "stop": "Pain, burning above the threshold for the column (stricter above 4, standard above 5, on the sensation scale in 1.2), white patches or blisters: stop, remove following the manufacturer's instructions and cool the skin."
+    },
+    {
+      "title": "Finish following the manufacturer",
+      "text": "Finish only with the manufacturer's products or products the certification approves, and mineral SPF 50. Explain verbally and in writing what to expect in the coming days.",
+      "why": "<b>Why only its products:</b> after the treatment the skin absorbs far more than usual. Fragrance, acid or an essential oil absorbed now can cause strong irritation.",
+      "check": "The client knows what to apply, what not to apply, and from when."
+    }
+  ],
+  "mistakes": [
+    [
+      "Jumping straight to the intensive treatment",
+      "7.12 first, and only after a calm reaction."
+    ],
+    [
+      "Promising that depressed scars will disappear",
+      "This is for superficial marks and texture."
+    ],
+    [
+      "Not calling during the peeling days",
+      "A call on day two or three."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This treatment is stronger than the last one. Your skin will tingle for a few days and then peel. Do not peel it off by hand, and no sun.\""
+    ],
+    [
+      "During",
+      "\"From 0 to 10, how much is it tingling?\""
+    ],
+    [
+      "After",
+      "\"Only the products from the kit. Send me a photo on day three.\""
+    ]
+  ],
+  "after": {
+    "items": [
+      "48 hours: no sauna, hot water or hard exercise",
+      "Until a week after the peeling ends: no direct sun, and a hat and shade every time she goes out",
+      "Until the peeling ends: no acids, retinol, home exfoliation or waxing",
+      "Do not peel or scratch the skin",
+      "Only the products you gave her, and SPF 50 every morning and every two hours outdoors"
+    ],
+    "why": "<b>Why:</b> while it peels, the skin is exposed. Heat increases irritation, peeling by hand leaves marks, and sun on skin like this is the most common cause of a dark mark after treatment."
+  },
+  "doctor": "Blisters, open sores, strong swelling, discharge or pus, redness that gets worse after day three, dark marks that appear in the weeks after, or eye irritation that does not go away: record it, photograph it and refer to a doctor.",
+  "series": {
+    "cards": [
+      [
+        "Course",
+        "The number of treatments and the minimum interval follow the manufacturer. On darker skin, a longer interval."
+      ],
+      [
+        "Records you must keep",
+        "A photo in the same lighting, the amount and time as set in the certification, the actual peeling days and how the skin reacted."
+      ]
+    ],
+    "why": "<b>Why photograph:</b> the improvement in texture is gradual. Only comparing photos taken in the same lighting shows it."
+  },
+  "tip": "UK prerequisites: England plans to bring microneedling and superficial peels into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Spicules with a peel lasting several days are likely to be treated in the same way. Before you offer this treatment, see Working in England (1.23) at the front of the book. If the client tells you she reacted to 7.12 \"a little too much\", she is not ready for the intensive treatment. One more light treatment is not a waste, it is insurance.",
+  "glossary": [
+    [
+      "spicules",
+      "Natural microscopic silica needles from a marine sponge. They lodge in the top layer of the skin, stimulate it and increase the penetration of whatever is applied after them."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. The skin reacts strongly to heat, rubbing and suction."
+    ],
+    [
+      "skin barrier",
+      "The outer layer of the skin, which keeps moisture in and keeps irritants out. When it is damaged, the skin stings, reddens and dries out."
+    ],
+    [
+      "keloids",
+      "Scars that keep growing and stand up above the skin. Anyone prone to them needs to be careful about any injury to the skin."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."
+    ],
+    [
+      "patch test",
+      "Applying a little of the product to a small, hidden area (behind the ear or near the jawline) and checking after 48 hours (or the manufacturer's time, if longer) that there is no redness, itching or swelling."
+    ]
+  ],
+  "sources": [
+    "Laboratory study on marine sponge spicules and delivering substances into the skin (PMC13636246)",
+    "Small split-face trial with spicules (PMC13504699)",
+    "Summary of superficial peel principles from the dermatology literature: care before and after, and intervals"
+  ],
+  "reviewed": null
+}

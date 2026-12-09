@@ -1,0 +1,282 @@
+{
+  "id": "18-10-paraffin-hands",
+  "chapter": 18,
+  "chapterTitle": "Manicure",
+  "number": "18.10",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Paraffin wax treatment for the hands",
+  "subtitle": "Dry, rough hands: warm paraffin wax in a single portion that is thrown away after the client, after a heat test on your wrist and the client's, and only when she has good sensation in her hands.",
+  "tags": [
+    "Depth: skin surface only",
+    "25 minutes",
+    "All skin types",
+    "Every 2–4 weeks"
+  ],
+  "what": {
+    "text": "Wrap the hands in layers of warm paraffin wax (a soft wax that holds heat), with a bag and a towel over it. The heat and the wrap help the cream underneath to absorb, and the skin softens.",
+    "why": "<b>Why it works:</b> paraffin wax releases heat slowly and forms a closed layer, and the skin underneath softens. This is a beauty and comfort treatment, not a medical one."
+  },
+  "suits": [
+    "Dry, rough or slightly cracked hands with no wounds",
+    "Winter, or hands that work with chemicals and water",
+    "An add-on at the end of a manicure (18.1 or 18.9)",
+    "A client who enjoys warmth and comfort"
+  ],
+  "contra": {
+    "items": [
+      "A wound, cut, bleeding crack or rash on the hands: do not treat",
+      "Inflammation or infection in the skin or the nail fold: do not treat, and refer her",
+      "Weak sensation in the fingers (for example with diabetes) or poor circulation: no paraffin wax",
+      "Sensitivity to heat, or swelling in the hands: do not treat",
+      "A wart on the finger or next to the nail: work around it and refer her (see 18.24)",
+      "Active eczema or psoriasis on the hands, with cracked or weeping skin: postpone until the skin has calmed (see 18.23)"
+    ],
+    "why": "<b>Why:</b> someone who does not feel heat well will not say she is too hot, and the burn shows up after the treatment. On injured skin the heat and the wax irritate and let bacteria in. (The list of contraindications is accepted professional knowledge and has not been tested in open research.)",
+    "adapt": [
+      "Pregnancy and breastfeeding: only with care, after a conversation, with a careful heat test. In pregnancy the hands tend to swell, and if there is swelling, leave it out",
+      "Darker skin (Fitzpatrick IV–VI): fine, with a careful heat test. A mild burn can leave a dark mark",
+      "After a hand exfoliation in the same treatment: paraffin wax only if the skin is not red and not stinging"
+    ]
+  },
+  "adjust": {
+    "intro": "Paraffin wax is gentle, but it is hot, so every column starts with a heat test. Decide the group by the [[Fitzpatrick scale]], the form and the hand check. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), thin or sensitive skin, pregnancy and breastfeeding, a client having paraffin wax for the first time.",
+      "m": "Dry hands with intact skin and good sensation.",
+      "r": "Very dry hands, a regular client who has had paraffin wax before with no reaction."
+    },
+    "rows": [
+      [
+        "Heat test",
+        "On your wrist, then on the client's wrist, and wait for her answer",
+        "On your wrist and the client's",
+        "On your wrist and the client's"
+      ],
+      [
+        "Number of layers",
+        "Few, following the manufacturer",
+        "Following the manufacturer",
+        "Following the manufacturer"
+      ],
+      [
+        "Wrap time",
+        "At the short end of the manufacturer's range",
+        "Following the manufacturer",
+        "Following the manufacturer"
+      ],
+      [
+        "Towel over the top",
+        "A thin one, no extra heating",
+        "A regular towel",
+        "A warm towel"
+      ],
+      [
+        "Cream underneath",
+        "Gentle and fragrance-free",
+        "Nourishing",
+        "Nourishing, or oil"
+      ],
+      [
+        "Gap between treatments",
+        "3–4 weeks",
+        "2–3 weeks",
+        "1–2 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> on darker skin a mild burn can leave a dark mark ([[PIH]]), and thin skin burns faster. The first time, you do not yet know how the skin reacts to heat."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the day",
+        "Prepare the paraffin wax following the manufacturer's instructions. Work with a single portion: pour it into the client's own bag or bowl, and do not dip a hand into a shared bath."
+      ],
+      [
+        "Before you start",
+        "Check the form for diabetes, circulation and sensation. The client washes her hands, and you look for wounds."
+      ]
+    ],
+    "why": "<b>Why a single portion:</b> a bath that every client dips into is a place where bacteria pass from one to the next. A single portion is thrown away at the end."
+  },
+  "equipment": [
+    "A paraffin wax heater working to the manufacturer's instructions",
+    "Cosmetic paraffin wax",
+    "Single-use plastic bags or gloves",
+    "Clean towels or terry mitts",
+    "A nourishing hand cream",
+    "A clean stick or spoon for pouring"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask her to rest her hands on the towel, backs of the hands up, and check every finger in good light: the nail folds, the colour of the plate, thickness, lifting, wounds and warts. Ask her directly: do you feel heat and cold well in all your fingers?",
+      "why": "<b>Why:</b> the nail form asks about gel allergy, fungus, diabetes and wet work. Every answer changes the treatment, and a close check picks up what the client has not noticed.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "You see a red, swollen fold, a thick crumbling nail, a wart or a wound: stop and move to the right protocol in this chapter."
+    },
+    {
+      "title": "Preparing the station and hygiene",
+      "text": "Disinfect the work surface and lay out a clean towel and disposable paper. Wash your hands, and the client washes her hands at the basin. Metal tools come out of a closed container after [[high-level disinfection]]. Open a sterile pouch in front of the client and show her the date. A new file, buffer and orange stick.",
+      "why": "<b>Why:</b> under the hygiene specification this book follows (1.16), files, buffers and orange sticks are single-use, and nippers and scissors go through high-level disinfection between clients. That way fungi, warts and blood-borne viruses do not pass from client to client. The full detail is in 1.16.",
+      "check": "The surface is clean, the tools are ready within reach, and the single-use items are new.",
+      "stop": "A sterile pouch that is open, torn or undated, or whose indicator has not changed colour: do not use it."
+    },
+    {
+      "title": "Cream underneath",
+      "text": "Apply a thin layer of nourishing cream to the whole hand, including between the fingers and around the nails.",
+      "why": "<b>Why:</b> the paraffin wax seals the cream onto the skin, and the heat helps it absorb.",
+      "check": "The hand is evenly covered with a thin layer of cream."
+    },
+    {
+      "title": "A double heat test",
+      "text": "Pour a little paraffin wax into a single-use bowl. Dip a fingertip or put a drop on the inside of your own wrist. If it feels pleasant to you, touch the client's wrist and ask her. Wait for her answer.",
+      "why": "<b>Why twice:</b> the inside of the wrist is more sensitive than the palm, so it is a better test. The client feels it differently from you, and she is the one who will sit with the wax.",
+      "check": "You both feel a pleasant warmth, not heat.",
+      "stop": "One of you finds it hot: wait for it to cool and test again."
+    },
+    {
+      "title": "Layers of paraffin wax",
+      "text": "The client spreads her fingers a little. Dip the hand into the single portion of wax, or apply it with a single-use brush (or a brush that is cleaned and disinfected after every client), and lift it out. Wait for the layer to set a little and add layers following the manufacturer. In the stricter column, only a few layers.",
+      "why": "<b>Why fingers apart:</b> that way the wax reaches between the fingers too, and the layer does not crack when she moves.",
+      "check": "An even white layer over the whole hand.",
+      "stop": "The client says it is hot or stinging: remove it straight away."
+    },
+    {
+      "title": "Wrap and rest",
+      "text": "Put the hand into a single-use bag, with a towel or terry mitt over it. Time following the manufacturer. Meanwhile, work on the other hand.",
+      "why": "<b>Why wrap:</b> the wrap keeps the heat in, and without it the wax cools quickly.",
+      "check": "The hand is warm and comfortable."
+    },
+    {
+      "title": "Removal and massage",
+      "text": "Peel the wax off from the wrist towards the fingers, together with the bag, straight into the bin. Massage in the cream left on the skin.",
+      "why": "<b>Why into the bin:</b> paraffin wax that has touched skin does not go back into the heater, exactly like depilatory wax.",
+      "check": "The skin is soft, warm and not red.",
+      "stop": "Strong redness or a blister: a cool compress, record it, and refer her if it does not settle."
+    },
+    {
+      "title": "After the client",
+      "text": "Throw away the leftover wax and the bag. Towels go to the laundry. Wipe the outside of the heater and disinfect the surface.",
+      "why": "<b>Why:</b> the towel and bag are for one client, and the heater stays clean for the next client.",
+      "check": "There is no used paraffin wax left anywhere."
+    }
+  ],
+  "after": {
+    "items": [
+      "The skin is softer for a few hours. Hand cream in the evening keeps it that way",
+      "Gloves for washing up",
+      "Redness that does not pass, or a blister: contact you"
+    ],
+    "why": "<b>Why:</b> water and soap take off the nourishing layer, and gloves protect it. A blister after heat is a burn and needs to be seen."
+  },
+  "doctor": "Refer her to her GP if you see: a blister or burn that spreads after the treatment, redness that does not pass within 48 hours, signs of infection (local heat, pus, pain that gets worse), or sudden swelling in the hand. If it is urgent and she cannot see her GP: NHS 111.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 2–4 weeks, or as an add-on to every manicure in winter."
+      ],
+      [
+        "Records you must keep",
+        "The sensation question and what she answered, the heat test, the number of layers and the time, and how the skin looked at the end."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> the heat test and the sensation question are your protection if there was a reaction."
+  },
+  "tip": "If the client hesitates when you ask about the feeling in her fingers, stop and ask again. Hesitation is a sign she is not sure, and with paraffin wax you do not go on when you are not sure.",
+  "glossary": [
+    [
+      "paraffin wax",
+      "A soft wax that melts at a low heat and holds heat for a long time. In beauty therapy the hands are wrapped in it to soften the skin."
+    ],
+    [
+      "single portion",
+      "An amount of paraffin wax poured out separately for each client and thrown away at the end, instead of dipping a hand into a shared bath."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury more easily leaves a dark mark."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after an injury to the skin or irritation. Common on darker skin and can last for months."
+    ],
+    [
+      "high-level disinfection",
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as nippers and scissors. Clean the tool before you disinfect it."
+    ]
+  ],
+  "purpose": "To soften dry hands with a warm wrap, safely and in a single portion.",
+  "sources": [
+    "Ministry of Health uniform specification for item 1.4a (Israel; non-medical body treatments, manicure and pedicure): hygiene, disinfection and sterilisation",
+    "Business Licensing Regulations (proper sanitary conditions for non-medical businesses treating the human body) (Israel, 1992)",
+    "Meta-analysis on heat treatment for hand pain (PMC13463912): background only, no therapeutic claims",
+    "General professional knowledge of manicure technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "25 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All, with a heat test"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only with care, after a conversation"
+    ],
+    [
+      "Frequency",
+      "Every 2–4 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Dipping the hand into the shared bath",
+      "A single portion in a bag or a small bowl, thrown away at the end."
+    ],
+    [
+      "Testing the heat only on your own palm",
+      "The inside of the wrist, yours and then the client's."
+    ],
+    [
+      "Paraffin wax for a client with diabetes and weak sensation",
+      "No paraffin wax. She will not feel that it is too hot."
+    ],
+    [
+      "Putting used paraffin wax back into the heater",
+      "Anything that has touched skin goes in the bin."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Before the paraffin wax, an important question: do you feel heat and cold well in all your fingers?\""
+    ],
+    [
+      "During",
+      "\"I am touching your wrist with the wax. Pleasant, or too hot?\""
+    ],
+    [
+      "After",
+      "\"Your hands are soft now. Cream in the evening and gloves for washing up will help keep them that way.\""
+    ]
+  ]
+}

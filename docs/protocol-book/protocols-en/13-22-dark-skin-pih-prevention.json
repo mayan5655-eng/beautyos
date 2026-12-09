@@ -1,0 +1,285 @@
+{
+  "id": "13-22-dark-skin-pih-prevention",
+  "chapter": 13,
+  "chapterTitle": "Special client groups",
+  "number": "13.22",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Darker skin: a facial that prevents marks",
+  "subtitle": "A facial for skin at Fitzpatrick IV to VI, built on one principle: as little irritation as possible. Every step is adapted to cleanse and refresh without leaving a dark mark.",
+  "tags": [
+    "Depth: skin surface only",
+    "60 minutes",
+    "Fitzpatrick IV–VI",
+    "Every 4–6 weeks"
+  ],
+  "what": {
+    "text": "In darker skin the pigment cells are more active and react to any irritation by making pigment. A spot, pressure, heat or rubbing can leave a dark mark ([[PIH]]) for months. This treatment is a full facial in which every step is chosen so that it does not irritate: no steam, a gentle enzyme exfoliation, few extractions, and massage with plenty of slip.",
+    "why": "<b>Why it works:</b> marks in darker skin form from inflammation or injury. When you prevent the irritation, you prevent the mark. Many existing marks fade on their own if the skin is not injured again, with protection from the sun and from [[visible light]]."
+  },
+  "suits": [
+    "Skin at Fitzpatrick IV–VI",
+    "A client who is left with marks after spots, waxing or treatments",
+    "Mild acne with dark marks",
+    "A tendency to shaving bumps and ingrown hairs"
+  ],
+  "contra": {
+    "items": [
+      "An active cold sore (herpes), an infection, an open wound or an unexplained rash: postpone",
+      "Acne with painful lumps ([[cysts]]) or scars: no extractions, and refer her to a dermatologist through her GP",
+      "A tendency to thick, raised scars ([[keloids]]): no extractions and nothing at all that opens the skin",
+      "A mark that has changed or is not symmetrical, or a new dark spot on the palm, the sole of the foot or under a nail: refer her to her GP"
+    ],
+    "why": "<b>Why:</b> in darker skin any wound, even a small one, can leave a mark or a raised scar. And skin cancer in darker skin sometimes appears in unexpected places, such as the palms and the soles of the feet.",
+    "adapt": [
+      "Waxing or laser on the face in the last two weeks: no exfoliation",
+      "Brighteners at home (acids, retinol): no exfoliation in the treatment, so as not to double the irritation",
+      "Shaving bumps: follow 13.5",
+      "Pregnancy and breastfeeding: in the stricter column and following 13.13. An enzyme only after a conversation and a patch test (13.14), and no steam"
+    ]
+  },
+  "adjust": {
+    "intro": "Every column here is careful, because every client here is at risk of marks. What mainly changes is how many extractions and how much exfoliation. Decide on the column by the [[Fitzpatrick scale]], her history of marks and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Fitzpatrick V–VI, marks from previous treatments, a tendency to keloids, pregnancy and breastfeeding.",
+      "m": "Fitzpatrick IV, with no history of marks from treatments.",
+      "r": "Fitzpatrick IV, oily, thick skin that has already had treatments with no marks."
+    },
+    "rows": [
+      [
+        "Patch test",
+        "For every new product, 48 hours before",
+        "For every new product",
+        "For a new active product"
+      ],
+      [
+        "Heat",
+        "No steam. A short lukewarm towel",
+        "A lukewarm towel",
+        "Steam from a distance, for a short time"
+      ],
+      [
+        "Exfoliation",
+        "An enzyme for the shortest time",
+        "An enzyme",
+        "An enzyme or a gentle gommage"
+      ],
+      [
+        "Extractions",
+        "Only a few ripe blackheads, or none",
+        "Few, only with gentle pressure",
+        "Only what comes out with gentle pressure"
+      ],
+      [
+        "Massage",
+        "Plenty of slip, no friction",
+        "Plenty of slip",
+        "Good slip"
+      ],
+      [
+        "Interval",
+        "6 weeks",
+        "4–6 weeks",
+        "4 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> in darker skin a mark does not come from one high intensity, but from every small irritation adding up. Redness is harder to see on darker skin, so do not rely on colour: ask how it feels, and stop by the clock."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask about marks after previous treatments, raised scars, recent waxing and laser, and brighteners at home."
+      ],
+      [
+        "48 hours before, or longer if the manufacturer says so",
+        "A [[patch test]] near the jawline for every product that has not yet been tested on her."
+      ]
+    ],
+    "why": "<b>Why a test for every product:</b> even a small reaction in the test area can leave a mark. A small mark near the jaw is better than one across the whole cheek."
+  },
+  "equipment": [
+    "Gentle cleanser and oil cleanser",
+    "Enzyme exfoliant",
+    "Magnifying lamp",
+    "Lukewarm towels",
+    "Gloves, gauze and skin antiseptic",
+    "Massage oil or cream with good slip",
+    "Calming mask (niacinamide or other calming ingredients)",
+    "Moisturiser and a tinted mineral sunscreen in a shade that matches her skin"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. Complete the {{form:skin-assessment}}. Ask about previous marks and what caused them.",
+      "why": "<b>Why what caused them:</b> if a mark stayed after waxing, after a peel or after squeezing, that shows you exactly what to be careful of with her.",
+      "check": "The patch test is clear, and it is clear what to be careful of.",
+      "stop": "Cysts, raised scars, or a mark that has changed."
+    },
+    {
+      "title": "Cleansing",
+      "text": "A gentle double cleanse, with the fingers, pressing and not rubbing.",
+      "why": "<b>Why no rubbing:</b> friction is irritation, and in darker skin even a small irritation that repeats leaves a mark.",
+      "check": "The skin is clean."
+    },
+    {
+      "title": "Assessment",
+      "text": "Magnifying lamp: existing marks, spots, ingrown hairs. Ask where the skin feels sensitive, because redness is harder to see.",
+      "why": "<b>Why ask:</b> in darker skin the first sign of irritation is a feeling, not a colour.",
+      "check": "The condition of the skin is clear."
+    },
+    {
+      "title": "Gentle exfoliation",
+      "text": "An enzyme as the table says, for the shortest time at the first treatment. Stop by the clock.",
+      "why": "<b>Why by the clock:</b> pink, which on fair skin tells you to stop, is not always visible on darker skin.",
+      "check": "A slight tingle, or nothing at all.",
+      "stop": "Burning or heat in the skin: remove at once with cool water."
+    },
+    {
+      "title": "Softening and few extractions",
+      "text": "A lukewarm towel or steam as the table says, then a few extractions with gloves and gauze. Anything that does not come out easily stays.",
+      "why": "<b>Why few:</b> every press is irritation. A blackhead that stays will come out at the next treatment, but a mark that forms will stay for months.",
+      "check": "The blockages come out easily.",
+      "stop": "A second attempt with no result, blood or pain: leave it."
+    },
+    {
+      "title": "Massage with slip",
+      "text": "A relaxing massage (12.3) or drainage (12.1) with plenty of oil or cream, with no friction.",
+      "illustration": "face-passes.svg",
+      "why": "<b>Why plenty of slip:</b> without slip the hands pull the skin, and that is friction.",
+      "check": "The hands glide without pulling."
+    },
+    {
+      "title": "Mask, moisture and protection",
+      "text": "A calming mask, moisturiser and a tinted mineral sunscreen in a shade that matches her skin.",
+      "why": "<b>Why tinted:</b> visible light also makes marks worse, and the [[iron oxides]] in a tinted sunscreen block some of it. The right shade also solves the white cast that a mineral sunscreen leaves on darker skin.",
+      "check": "The skin is calm, with no white cast."
+    }
+  ],
+  "after": {
+    "items": [
+      "Tinted sunscreen every morning, in winter too",
+      "Do not squeeze spots and do not scratch",
+      "No home exfoliation for 48 hours",
+      "Brighteners at home: wait until the skin is completely calm"
+    ],
+    "why": "<b>Why protection in winter too:</b> existing marks fade only when the skin gets no more irritation, and the sun is an irritation every day."
+  },
+  "doctor": "Refer her to her GP if there is: a mark that has changed or is not symmetrical. A new dark spot on the palm, the sole of the foot or under a nail. A scar that grows and thickens after a small wound, acne with lumps, or marks that do not fade after a few months of protection and gentle care.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 4–6 weeks as the table says. Build up the intensity only after a treatment that left no mark."
+      ],
+      [
+        "Records you must keep",
+        "At every treatment: products, times, extractions, and a photo in the same lighting of the areas with marks, only with written consent."
+      ]
+    ],
+    "why": "<b>Why photos:</b> a new mark sometimes appears days after the treatment. Only comparing photos shows whether the previous treatment left something behind."
+  },
+  "tip": "UK note: Hydroquinone is banned in UK cosmetics. If a client with marks is using a skin-lightening product bought online or abroad, ask her to check the ingredients with her GP or a pharmacist. Do not rely on colour to tell whether the skin is irritated. Touch the cheek with the back of your hand: irritated skin is warmer. And ask. On darker skin, what the client feels and what your hand feels are more accurate than your eye.",
+  "glossary": [
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and tends to get marks after irritation."
+    ],
+    [
+      "cysts",
+      "Deep, painful lumps under the skin in severe acne. Do not press on them. They are for a dermatologist to treat."
+    ],
+    [
+      "keloids",
+      "A thick, raised scar that grows beyond the edges of the wound. More common on darker skin, and it can form even from a small wound."
+    ],
+    [
+      "patch test",
+      "Applying a little of the product to a small spot, 48 hours before the treatment (or the manufacturer's time, if longer), to check that there is no reaction."
+    ],
+    [
+      "visible light",
+      "The light the eye can see, beyond UV radiation. It too can make melasma worse, which is why a tinted sunscreen is recommended."
+    ],
+    [
+      "iron oxides",
+      "Pigments that give a sunscreen its tint. They also block some visible light, so they suit anyone prone to melasma."
+    ]
+  ],
+  "purpose": "To cleanse and refresh darker skin in a full facial, with the lowest possible risk of new marks.",
+  "sources": [
+    "DermNet and the American Academy of Dermatology on post-inflammatory marks (PIH): more common and longer-lasting on darker skin",
+    "American Academy of Dermatology and DermNet on melasma and marks: visible light, heat, irritation, protection with iron oxides",
+    "The background research for the peels chapter: darker skin is at risk of marks, stopping by the clock",
+    "Protocols from professional skincare companies for darker skin (background research, no wording copied)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "60 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Fitzpatrick IV–VI"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column. Enzyme only after a conversation"
+    ],
+    [
+      "Frequency",
+      "Every 4–6 weeks"
+    ],
+    [
+      "Level",
+      "Experienced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Waiting for pink before you stop",
+      "Stop by the clock and by what she feels."
+    ],
+    [
+      "Strong steam",
+      "A lukewarm towel, or steam from a distance only in the less strict column."
+    ],
+    [
+      "Insisting on a blackhead",
+      "A mark stays for months. The blackhead will come out next time."
+    ],
+    [
+      "A sunscreen that leaves a white cast",
+      "Mineral, tinted in a shade that matches her skin."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Your skin reacts to any irritation with a mark, so today everything is gentle. Tell me when anything feels hot or stings, because I cannot always see it.\""
+    ],
+    [
+      "During",
+      "\"I am leaving this one. Better it comes out next time than leaves a mark.\""
+    ],
+    [
+      "After",
+      "\"Tinted sunscreen every morning, in winter too, and do not touch your spots. That gives the marks you already have the best chance of fading.\""
+    ]
+  ]
+}

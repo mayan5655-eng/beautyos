@@ -1,0 +1,282 @@
+{
+  "id": "10-05-led-body-decollete-hands",
+  "chapter": 10,
+  "chapterTitle": "Devices: light (LED), oxygen and cold",
+  "number": "10.5",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "LED for the body: décolletage and hands",
+  "subtitle": "Red light on a décolletage and the backs of the hands that have had years of sun. How to position the panel, and why protective eyewear even when you are treating the hands.",
+  "tags": [
+    "Depth: light, no heat",
+    "20–30 minutes",
+    "Décolletage and hands",
+    "Course"
+  ],
+  "what": {
+    "text": "The same red [[LED]] light as in 10.2, on areas that are exposed to the sun like the face but get less care: the décolletage and the backs of the hands. The skin on the décolletage is thin, and on the hands the skin is thin with little fat beneath it.",
+    "why": "<b>What is known:</b> the evidence for red light on sun damage comes mainly from the face, and there is no reason to think the skin on the body responds differently. The change is gradual. Here too the basis is daily sun protection, because the hands and décolletage are exposed every day."
+  },
+  "suits": [
+    "A décolletage with fine lines, uneven texture and a dull tone from the sun",
+    "The backs of the hands with thin, tired skin",
+    "An add-on to a facial with light (10.2), in the same course"
+  ],
+  "contra": {
+    "items": [
+      "Taking a medicine or supplement that increases [[light sensitivity]] (tetracycline-type antibiotics, isotretinoin (e.g. Roaccutane), St John's wort and others): no light treatment",
+      "Known light sensitivity, an illness that gets worse in light, or a [[light patch test]] that left redness, itching or a mark",
+      "Epilepsy or seizures, in the client or in you: flickering light can trigger a seizure",
+      "Pregnancy and breastfeeding: no LED treatment. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Active cancer or current cancer treatment: no light treatment",
+      "A recent steroid (cortisone) injection in the area",
+      "Children: do not treat unless the manufacturer explicitly allows it. Under 18 only with a parent's consent. In England, 18 or over is proposed under the planned licensing scheme, so check the current position",
+      "An open wound, infection or active herpes in the area",
+      "A mole or mark on the décolletage or hands that has changed: no light treatment, refer to a doctor"
+    ],
+    "why": "<b>Why:</b> LED light does not heat or damage the skin, but the skin absorbs it. Some medicines and herbs make the skin sensitive to light, and the reaction can be redness or marks. Flickering light can trigger a seizure in someone prone to seizures, and that applies to you too. In pregnancy and breastfeeding the safety has not been tested, so you postpone.",
+    "adapt": [
+      "Fear of enclosed spaces or panic attacks: an open panel over the face, not a mask that encloses it",
+      "[[melasma]] or darker skin prone to marks: stricter column, and check at every treatment that the marks are not darkening",
+      "Retinol or a retinoid at home: not applied before the light, only afterwards or in the evening"
+    ]
+  },
+  "adjust": {
+    "intro": "On the décolletage the skin is thin and sensitive to the sun. Decide on the group by the [[Fitzpatrick scale]], any tendency to marks, and what you saw in the {{form:skin-assessment}} on these areas too. When in doubt, the stricter column.",
+    "who": {
+      "s": "Darker skin ([[Fitzpatrick scale]] IV–VI), [[melasma]] or a tendency to marks, sensitive skin, first time.",
+      "m": "Fair to medium skin (Fitzpatrick I–III), with no tendency to marks.",
+      "r": "A client who has already had a course with no reaction at all."
+    },
+    "rows": [
+      [
+        "[[light patch test]]",
+        "Before the course and with every new medicine",
+        "Before the course",
+        "Before the course"
+      ],
+      [
+        "Programme time",
+        "The manufacturer's shortest",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Areas in the same treatment",
+        "One area",
+        "Décolletage or hands, or both one after the other",
+        "Décolletage and hands one after the other"
+      ],
+      [
+        "Frequency in the course",
+        "At the bottom of the manufacturer's range",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Protection afterwards",
+        "SPF 50, and outdoors gloves and a high-necked top",
+        "SPF 30 or higher",
+        "SPF 30 or higher"
+      ]
+    ],
+    "why": "<b>Why:</b> marks on the décolletage and hands are deep and stubborn, and on skin prone to marks any visible light can deepen them. The exact settings always follow the manufacturer and your training."
+  },
+  "prep": {
+    "cards": [
+      [
+        "At the consultation",
+        "Ask about medicines, do a [[light patch test]], and look at moles and marks on the décolletage and hands."
+      ],
+      [
+        "For every treatment",
+        "No body cream or perfume on the areas that morning. Sunscreen as usual, and you remove it in the salon before the light. A top that is easy to open."
+      ]
+    ],
+    "why": "<b>Why no creams:</b> sunscreen and body cream reflect some of the light, and perfume on skin under the light can irritate."
+  },
+  "equipment": [
+    "LED panel with red light, that can be moved over the body",
+    "Protective eyewear for the client and for you",
+    "Gentle cleanser, towels",
+    "Body serum and moisturiser, SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "devices"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and consent",
+      "text": "The client fills in the {{form:general}} and the {{form:devices}}. You complete the {{form:skin-assessment}} and go through the \"when not to treat\" list together: medicines that increase light sensitivity, epilepsy, pregnancy and breastfeeding. The client signs the {{form:treatment-consent}}.",
+      "why": "<b>Why every time:</b> a new antibiotic or herbal supplement can make the skin sensitive to light, and the client does not always know that it matters.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "She is taking a medicine that increases light sensitivity, or she is pregnant or breastfeeding."
+    },
+    {
+      "title": "Light patch test",
+      "text": "At an earlier visit, do a [[light patch test]]: shine the light on a small area of the forearm for a few minutes, per the manufacturer, and the client checks it over the test period the manufacturer sets. Today, ask what she saw. Repeat the test with every new medicine.",
+      "why": "<b>Why in advance:</b> a reaction to light sometimes appears only after a while. A reaction on the forearm is a warning; a reaction on the whole face is a problem.",
+      "check": "No redness, itching or mark appeared within the test period the manufacturer sets.",
+      "stop": "Redness, itching or a mark appeared on the forearm: no light treatment. Offer a treatment without light."
+    },
+    {
+      "title": "Checking the skin",
+      "text": "Look at the décolletage and the backs of the hands in good light: moles, marks, wounds. Record them on the assessment form.",
+      "why": "<b>Why:</b> the décolletage and hands have many sun spots and moles, and the client does not always look at them. A change you notice is a reason to stop and refer.",
+      "check": "Everything is familiar and stable.",
+      "stop": "A mole or mark that has changed, is bleeding or is uneven: no light treatment, refer to a doctor."
+    },
+    {
+      "title": "Cleansing",
+      "text": "Cleanse the areas with a gentle cleanser and dry them. Cover with a towel whatever you are not treating.",
+      "why": "<b>Why cover:</b> this makes it clear what you are working on, and the client feels comfortable.",
+      "check": "The skin is clean and dry."
+    },
+    {
+      "title": "Positioning the panel",
+      "text": "Décolletage: the client lies down, with the panel above the chest and parallel to it, at the distance the manufacturer sets. Hands: the hands on a towel, backs of the hands facing up, the panel above them. Protective eyewear for both of you, even when you are only treating the hands.",
+      "why": "<b>Why eyewear for the hands too:</b> the light reflects off the skin and the towel in every direction, and the eyes are close to the panel even when it is not over the face.",
+      "check": "The panel is parallel to the skin at an even distance, and the eyewear is in place.",
+      "stop": "The client cannot lie comfortably in this position: change the position before you start."
+    },
+    {
+      "title": "The light",
+      "text": "Run the manufacturer's programme to the end, one area after the other.",
+      "why": "<b>Why one area after the other:</b> a panel that tries to cover both the décolletage and the hands at once is at an uneven distance from both.",
+      "check": "The client is comfortable.",
+      "stop": "Heat, burning or redness: switch off."
+    },
+    {
+      "title": "Finishing: moisture and protection",
+      "text": "Body serum and moisturiser, and SPF 30 or higher on the décolletage and hands.",
+      "why": "<b>Why here especially:</b> the hands and décolletage are exposed every day, and most women apply sun protection only to the face.",
+      "check": "The skin is calm, and the client knows what to do at home."
+    },
+    {
+      "title": "Cleaning the device and record keeping",
+      "text": "Switch the device off. Clean and disinfect the panel surface and the protective eyewear according to the manufacturer's instructions. Record on the client record: the colour, the programme, the time, and the skin's reaction.",
+      "why": "<b>Why record it:</b> at the next treatment you will know where to continue from, and if there is a complaint, the record protects you.",
+      "check": "The equipment is clean and ready for the next client, and the record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "No downtime",
+      "Sunscreen on the hands and décolletage every morning, reapplied after washing the hands",
+      "Gloves for housework with cleaning products",
+      "A mark that is darkening: take a photo and mention it"
+    ],
+    "why": "<b>Why reapply after washing:</b> hand washing removes the sunscreen. Unprotected hands catch the sun on every car journey."
+  },
+  "doctor": "A mole or mark that is growing, changing colour or shape, bleeding or not healing: refer to a dermatologist before any treatment. Also redness that does not pass, a rash, blisters or dark marks in places exposed to the light. A severe headache, a change in vision or a feeling of a seizure during the light: switch off and get medical help. Record it and refer to a doctor.",
+  "series": {
+    "cards": [
+      [
+        "Course",
+        "Several treatments a week for about four weeks, per the manufacturer, and it can go together with 10.2 for the face."
+      ],
+      [
+        "Records you must keep",
+        "Areas, programme, time, new medicines, the skin's reaction, and a photo of the décolletage and hands at the start and at the end."
+      ]
+    ],
+    "why": "<b>Why a photo of the hands:</b> the client sees her hands all day and does not notice the change. A comparison shows it to her."
+  },
+  "tip": "UK prerequisites: England plans to bring this procedure into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Before you offer it, see Working in England (1.23) at the front of the book. While the light is on the hands, explain to the client how to apply sunscreen to her hands: the backs of the hands, between the fingers and over the knuckles. This is the moment she is listening most.",
+  "glossary": [
+    [
+      "LED",
+      "Lamps that give out light of a single colour, with almost no heat. Each colour is taken up by the skin differently: blue for skin with spots, red for renewal and calming."
+    ],
+    [
+      "light sensitivity",
+      "A condition in which the skin reacts to light with redness, burning or marks. It can come from an illness, from medicines (tetracycline-type antibiotics, isotretinoin) or from herbal remedies such as St John's wort."
+    ],
+    [
+      "light patch test",
+      "Shine the light on a small area of the forearm for a few minutes and check. Redness, itching or a mark within the test period the manufacturer sets: do not treat."
+    ],
+    [
+      "melasma",
+      "Brown patches, usually symmetrical, on the cheeks, forehead and upper lip. Linked to hormones, sun and light, and made worse by heat and irritation."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns. It helps predict the risk of marks."
+    ]
+  ],
+  "purpose": "To gradually improve the look of sun damage on the décolletage and hands with red light, with the panel positioned correctly and the eyes protected.",
+  "sources": [
+    "Instructions for use from manufacturers of professional LED panels: light patch test, eye protection, course frequency",
+    "A review of LED light therapy for the skin (PMC11049838) and the American Academy of Dermatology page on red light",
+    "The American Academy of Dermatology on melasma (visible light can make it worse) and a review of LED on darker skin (PMC10309024)",
+    "A technical training booklet from a professional skincare brand on salon devices: electrical contraindications and order of work",
+    "Trivedi et al. 2017, Dermatologic treatments in pregnancy and lactation (PMC5418954), and a review of aesthetic treatments in pregnancy (PMC9364454)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "20–30 minutes"
+    ],
+    [
+      "Depth",
+      "Light, no heat and no damage to the skin"
+    ],
+    [
+      "Skin types",
+      "Décolletage and hands, all skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "Several times a week, about 4 weeks"
+    ],
+    [
+      "Level",
+      "Intermediate, certified in LED"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Skipping the eyewear because you are only treating the hands",
+      "Protective eyewear always, for both of you."
+    ],
+    [
+      "One panel over the décolletage and hands at once",
+      "One area after the other, at an even distance."
+    ],
+    [
+      "Shining light without looking at the moles",
+      "Check the skin before every course."
+    ],
+    [
+      "Shining light on skin with make-up or sunscreen on it",
+      "Completely clean skin before the panel."
+    ],
+    [
+      "Skipping the question about medicines",
+      "Ask at every treatment: a new antibiotic changes everything."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"We will do the décolletage first and then the hands. Glasses on even when it is only the hands, because the light reflects.\""
+    ],
+    [
+      "During",
+      "\"Now the hands. Backs of the hands facing up.\""
+    ],
+    [
+      "After",
+      "\"Sunscreen on your hands every morning, and again after washing them.\""
+    ]
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "id": "02-14-before-after-photos",
+  "chapter": 2,
+  "chapterTitle": "Consultation and skin analysis",
+  "number": "2.14",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Before and after photos",
+  "subtitle": "How to take photos you can compare: the same lighting, the same angles, the same distance, and written consent before every photo. And what you may do with the photos.",
+  "tags": [
+    "Photos only",
+    "5–10 minutes",
+    "All skin types",
+    "Start, middle and end of every course"
+  ],
+  "what": {
+    "text": "A fixed set of photos you take at every measuring point in a course: the full face from the front, from both sides, and a close-up of the area you are treating. The conditions are the same every time: the same lighting, the same background, the same distance and the same camera (in the profession this is called [[standardised photography]]). You take photos only after written [[informed consent]].",
+    "why": "<b>Why it works:</b> change in the skin is slow, and the eye gets used to it. A photo from the first day shows the client what has changed, and shows you what worked. When the conditions are the same, a difference in the photo is a difference in the skin, not in the lighting. And the photos protect you if there is ever a complaint."
+  },
+  "suits": [
+    "Every client at the start, middle and end of a course",
+    "A client with pigmentation, redness or acne, where change is slow",
+    "Before a treatment that could leave a mark, to record how the skin looked before",
+    "All skin types, including pregnancy and breastfeeding"
+  ],
+  "contra": {
+    "items": [
+      "The client has not signed consent to photos: do not take any",
+      "A minor: photograph only with a parent's written consent",
+      "The client asks you to stop or to delete: stop and delete"
+    ],
+    "why": "<b>Why:</b> a photo of a face is personal information. Without consent, even a photo for the file alone damages trust, and publishing without separate consent is not allowed.",
+    "adapt": [
+      "The client agrees to the file but not to publishing: take the photos and keep them in the file only",
+      "A client who feels self-conscious: photograph only the treated area, without the eyes",
+      "Darker skin: take extra care with even lighting, because pigmentation and redness look different in every light"
+    ]
+  },
+  "adjust": {
+    "intro": "The method is the same for everyone. The column decides how often you take photos and how many close-ups you need, depending on how hard the change is to see by eye. Use the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Pigmentation, melasma, redness or [[rosacea]], darker skin (Fitzpatrick IV–VI), treatments that could leave a mark.",
+      "m": "Acne, texture, pores, fine lines.",
+      "r": "Maintenance and hydration treatments, with no goal that needs measuring."
+    },
+    "rows": [
+      [
+        "When to take photos",
+        "At every treatment",
+        "At the start, every 2–3 treatments and at the end",
+        "At the start and at the end"
+      ],
+      [
+        "Which photos",
+        "Full face from 3 angles, and a close-up of every treated area",
+        "Full face from 3 angles, and a close-up of the main area",
+        "Full face from 3 angles"
+      ],
+      [
+        "When in the treatment",
+        "Before any warm cleansing, after a gentle cleanse and a wait",
+        "After a gentle cleanse and a wait",
+        "After a gentle cleanse"
+      ],
+      [
+        "A photo the next day too",
+        "After a new treatment, the client sends a photo in similar lighting",
+        "As needed",
+        "No"
+      ],
+      [
+        "Lighting and background",
+        "Fixed, with especially even lighting on darker skin, because pigmentation and redness look different in every light",
+        "Fixed for every photo",
+        "Fixed for every photo"
+      ]
+    ],
+    "why": "<b>Why:</b> with pigmentation and redness the change is small and slow, and warmth and touch change what you see. So you take photos before the skin warms up, and more often."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Once, in the salon",
+        "Choose a fixed corner: a wall or background in a plain, light colour, fixed white lighting from the front, and marks on the floor for where the chair goes and where you stand."
+      ],
+      [
+        "Before every photo",
+        "A signed {{form:photo-consent}}, and hair tied back. No make-up, jewellery or glasses."
+      ]
+    ],
+    "why": "<b>Why a fixed corner:</b> if you take photos in a different place every time, in a different light, the difference in the photo is the light. Marks on the floor save guesswork."
+  },
+  "equipment": [
+    "The same phone or camera every time, on a tripod or stand",
+    "A plain background in a light colour",
+    "Fixed white lighting, no flash, no changing window light",
+    "Marks on the floor for the chair and the camera",
+    "Headband, gentle cleanser and pads",
+    "A secure folder for each client"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "photo-consent",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consent",
+      "text": "Explain to the client why you take photos, who will see them and where they are kept. She signs the {{form:photo-consent}} and chooses: for the file only, or for publishing as well.",
+      "why": "<b>Why two options:</b> many clients agree to the file but not to social media. When the choice is clear, there is no awkwardness and no mistakes.",
+      "check": "There is a signature, and the choice is marked.",
+      "stop": "No signature: do not take photos."
+    },
+    {
+      "title": "Preparing the face",
+      "text": "Tie the hair back, remove make-up and jewellery, cleanse with a gentle cleanser and wait a few minutes. In the stricter column you take photos before any warmth.",
+      "why": "<b>Why wait:</b> cleansing and touch make the skin red for a few minutes. A photo straight after cleansing shows redness that is not really there.",
+      "check": "The skin is clean and dry, with no cream on it."
+    },
+    {
+      "title": "A fixed position",
+      "text": "The client sits on the mark, back straight, chin level, eyes open or closed (always the same), with a relaxed expression. The camera is on its own mark, at eye level.",
+      "why": "<b>Why a relaxed expression:</b> a smile or a frown changes lines and pores. To compare fine lines, you need the same expression every time.",
+      "check": "The head is straight and the face is in the centre of the photo."
+    },
+    {
+      "title": "Three angles",
+      "text": "Take a photo from the front, then turn the chair (not the head) to the right side and the left side, to the same angle every time. You can mark the angles on the floor.",
+      "why": "<b>Why turn the chair:</b> when only the head turns, the neck stretches and the skin on the cheek changes. Turning the chair keeps the same posture.",
+      "check": "There are three photos, and in all of them the face is in the centre and the same size."
+    },
+    {
+      "title": "Close-up",
+      "text": "Following the column, take a close-up of the area you are treating: a mark, an area of acne, redness. From the same distance every time, and with a fixed landmark in the photo, such as the corner of the eye or the side of the nose.",
+      "why": "<b>Why a landmark:</b> without a landmark, you cannot tell whether the mark has got smaller or the photo was simply taken from further away.",
+      "check": "The close-up is sharp, and the landmark is in the photo."
+    },
+    {
+      "title": "Checking and saving",
+      "text": "Look at the photos straight away: sharp, no shadow, no glare from the lighting. Save them in the client's secure folder, with her name and the date. Do not send them in group chats and do not keep them in the phone's general gallery.",
+      "why": "<b>Why a secure folder:</b> a photo of a face is personal information. A lost phone or a shared gallery exposes clients who did not agree to it.",
+      "check": "The photos are saved in the client's file, with the date.",
+      "stop": "The photo is blurred or has a shadow: take it again."
+    },
+    {
+      "title": "Comparing with the client",
+      "text": "In the middle and at the end of the course, show the client the photos side by side. Talk about what has changed and what has not yet. For publishing: only photos she agreed to publish, with no editing that changes the skin.",
+      "why": "<b>Why no editing:</b> an edited photo misleads other clients and damages your credibility. An honest comparison builds trust.",
+      "check": "The client has seen the comparison, and anything published follows her consent."
+    }
+  ],
+  "after": {
+    "items": [
+      "If you have been asked to send a photo from home: in daylight, facing a window, with no filter",
+      "You can ask at any time to see or delete the photos",
+      "Publishing only after separate written consent"
+    ],
+    "why": "<b>Why:</b> the client needs to know that her photos are under her control. That is what makes her agree to photos in the first place."
+  },
+  "doctor": "Photos do not replace a doctor, but they do show change. If the comparison shows a mark or a mole that has grown or changed colour or shape, refer to a dermatologist and send the photos with her (with her consent). The same applies when redness or acne gets worse between photos despite treatment.",
+  "series": {
+    "cards": [
+      [
+        "When to take photos",
+        "At the start of every course, at the measuring points for the column, and at the end. And always before a treatment that could leave a mark."
+      ],
+      [
+        "Records you must keep",
+        "The signed consent and her choice (file or publishing), the date of every photo, and any deletion requests."
+      ]
+    ],
+    "why": "<b>Why:</b> if a client ever claims that a treatment left a mark, a photo from before the treatment is your best protection."
+  },
+  "tip": "Take a photo of yourself once in the fixed corner, in the morning and in the evening. If the photos look different, you have a problem with window light. Fix it before you photograph clients.",
+  "glossary": [
+    [
+      "standardised photography",
+      "Photos taken in fixed conditions: the same lighting, background, distance, angle and camera every time, so they can be compared."
+    ],
+    [
+      "informed consent",
+      "Written consent given after the client has understood what is being photographed, why, who will see it and where it is kept. Publishing needs separate consent."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. On darker skin, lighting changes the look of pigmentation a great deal."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose and visible capillaries. The redness changes with warmth and touch."
+    ]
+  ],
+  "purpose": "To take photos in fixed conditions so you can measure progress, show the client, and protect yourself, only with her consent.",
+  "sources": [
+    "A professional glossary of terms: before and after photos in the same lighting and with consent",
+    "Insurance and consent recommendations for beauty businesses: photos with consent",
+    "General legal guidance on parental consent for minors",
+    "Published professional protocols: baseline photos at the start of a course (background research)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "5–10 minutes"
+    ],
+    [
+      "Depth",
+      "Photos only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed"
+    ],
+    [
+      "Frequency",
+      "Start, middle and end, by the column"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Taking photos by the window",
+      "Window light changes with the time of day. Use fixed white lighting."
+    ],
+    [
+      "Taking photos straight after cleansing or steam",
+      "Wait a few minutes, and in the stricter column take photos before any warmth."
+    ],
+    [
+      "Turning the head instead of the chair",
+      "Turn the chair, to the same marked angle."
+    ],
+    [
+      "Publishing a photo with consent for the file only",
+      "Publish only with separate consent to publishing."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I would like to photograph your skin today, so that in two months we can see whether and what has changed. The photos stay with me in your file, unless you agree otherwise.\""
+    ],
+    [
+      "During",
+      "\"Look straight ahead, relaxed face, no smile. Now I am turning the chair.\""
+    ],
+    [
+      "After",
+      "\"Look at the photo from the first time and the one from today. That is what your skin has done in these two months.\""
+    ]
+  ]
+}

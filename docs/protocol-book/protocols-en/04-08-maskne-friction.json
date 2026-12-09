@@ -1,0 +1,275 @@
+{
+  "id": "04-08-maskne-friction",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.8",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Acne from friction and face masks (maskne)",
+  "subtitle": "Spots where something presses or rubs: a face mask, a helmet strap, a phone, glasses. Strengthen the skin barrier, calm, and replace whatever is blocking the skin.",
+  "tags": [
+    "Depth: skin surface only",
+    "45 minutes",
+    "All skin types",
+    "Every 4 weeks"
+  ],
+  "purpose": "To calm spots caused by friction and heat, and to find the source together with the client so they do not come back.",
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All, including sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Every 4 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "what": {
+    "text": "[[acne mechanica]] forms when something presses, rubs and covers the skin for a long time: a face mask at work, a helmet strap, a phone against the cheek, glasses on the nose. Under the covering there is heat, sweat and moisture, and the skin weakens and becomes blocked. In the treatment: gentle cleansing, calming, strengthening the [[skin barrier]], and replacing the products and materials that block the skin.",
+    "why": "<b>Why it works:</b> when the skin barrier is strong, it stands up to friction better. And when you identify the source and change it, the spots stop coming back. Without changing the source, every treatment gives only a short break."
+  },
+  "suits": [
+    "Small spots in the mask area: chin, jaw, cheeks, bridge of the nose",
+    "Spots along the line of a helmet strap or sports equipment",
+    "Spots on the cheek where she holds her phone",
+    "Healthcare workers, kitchen and laboratory staff, and anyone who wears a face mask for hours"
+  ],
+  "contra": {
+    "items": [
+      "A rash around the mouth, nose or eyes that gets worse with creams: suspected perioral dermatitis. Do not treat, and refer to a doctor",
+      "Deep, painful lumps: refer to a dermatologist",
+      "An open wound from friction, or infection: postpone",
+      "An active herpes sore: postpone",
+      "Isotretinoin tablets for acne now or in the last six months: comfort treatment only, following 4.5"
+    ],
+    "why": "<b>Why:</b> a rash around the mouth looks like acne, but creams make it worse. It needs a medical diagnosis before anything is applied to it.",
+    "adapt": [
+      "A prescription acne cream or gel: no exfoliation and no extractions, follow 4.4 only",
+      "Sensitive skin irritated by the mask: stricter column, no exfoliation",
+      "Darker skin (Fitzpatrick IV–VI): stricter column",
+      "Pregnancy and breastfeeding: allowed in the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "In acne mechanica the skin is both blocked and irritated. Decide the group using the [[Fitzpatrick scale]] and how irritated the friction area is. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Skin that is sensitive or red from friction, darker skin (Fitzpatrick IV–VI), pregnancy and breastfeeding.",
+      "m": "Small spots with no irritation around them, Fitzpatrick I–III.",
+      "r": "Oily, thick skin, many small blockages in the mask area, no redness."
+    },
+    "rows": [
+      [
+        "Heat",
+        "No heat",
+        "A lukewarm towel",
+        "A lukewarm towel"
+      ],
+      [
+        "Exfoliation",
+        "None",
+        "A gentle enzyme",
+        "Enzyme or a cosmetic salicylic gel (no more than 2%)"
+      ],
+      [
+        "Extractions",
+        "None",
+        "Ripe blockages only, up to 5 minutes",
+        "Blockages only, up to 10 minutes"
+      ],
+      [
+        "Mask",
+        "Calming",
+        "Calming",
+        "Clay on the blockages only, then calming"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "4 weeks",
+        "3–4 weeks"
+      ]
+    ],
+    "why": "<b>Why no exfoliation in the stricter column:</b> the friction is already wearing the skin down every day. Exfoliation adds more wear, and on darker skin it ends in a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her to bring the mask or equipment she works with, and her face cream and sunscreen."
+      ],
+      [
+        "Before you start",
+        "Consultation form. Ask how many hours a day, what material, and when she changes or washes it."
+      ]
+    ],
+    "why": "<b>Why see the equipment:</b> you often find the source straight away: a synthetic mask, a tight strap, a heavy cream under the mask."
+  },
+  "equipment": [
+    "A gentle fragrance-free gel cleanser",
+    "A gentle enzyme exfoliant",
+    "Gloves, gauze, skin antiseptic",
+    "A calming mask, a clay mask",
+    "Niacinamide serum or a barrier serum with ceramides",
+    "A light non-comedogenic moisturiser, a light sunscreen SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and friction map",
+      "text": "{{form:general}}, {{form:treatment-consent}} and {{form:skin-assessment}}. Mark the line of the mask or equipment on the face map, and compare it with the spots.",
+      "why": "<b>Why a map:</b> when the spots sit exactly on the line, the cause is clear. When they do not, look for another cause.",
+      "check": "The spots match the friction area.",
+      "stop": "A rash around the mouth that gets worse with creams: do not treat, refer to a doctor."
+    },
+    {
+      "title": "Gentle cleansing",
+      "text": "A fragrance-free gel cleanser, with the fingertips. On the friction area, pressing movements only.",
+      "why": "<b>Why pressing:</b> the area is already worn. Any more friction irritates it.",
+      "check": "The skin is clean, with no stinging.",
+      "stop": "Stinging: cool water, and carry on without a cleanser."
+    },
+    {
+      "title": "Gentle exfoliation (not in the stricter column)",
+      "text": "Enzyme exfoliant for the short time the manufacturer sets, or a cosmetic salicylic gel in the less strict column. Not on red, worn skin.",
+      "why": "<b>Why:</b> it removes dead cells that close the pore openings under the mask.",
+      "check": "The skin is smooth with no new redness.",
+      "stop": "Stinging: remove at once."
+    },
+    {
+      "title": "A few extractions",
+      "text": "A lukewarm towel on the blockages following the table, then ripe blockages only, with gauze and gentle pressure. Leave the red spots alone.",
+      "why": "<b>Why only a few:</b> on worn skin every squeeze is one more injury.",
+      "check": "The blockages come out easily.",
+      "stop": "Blood or pain: leave it."
+    },
+    {
+      "title": "Antiseptic and calming",
+      "text": "A gentle skin antiseptic, a cool compress, and a calming mask over the whole face. In the less strict column, clay first on the blockages only.",
+      "why": "<b>Why calming:</b> the friction causes mild, constant inflammation. The mask brings it down.",
+      "check": "The skin is calmer.",
+      "stop": "Tingling: remove the mask."
+    },
+    {
+      "title": "Barrier serum and finish",
+      "text": "Niacinamide or ceramide serum, a light non-comedogenic moisturiser and a light sunscreen.",
+      "why": "<b>Why a light cream:</b> under a mask a heavy cream stays trapped and becomes blocking. A light cream protects without blocking.",
+      "check": "The skin is not shiny or sticky."
+    },
+    {
+      "title": "A plan for changes",
+      "text": "Go through the equipment and products together: a mask of breathable fabric washed after every day, or a disposable one that is changed. No make-up under the mask. Headphones for the phone. Clean straps. A light moisturiser before the mask, and gentle cleansing straight after.",
+      "why": "<b>Why change things:</b> without changing the source, the skin blocks again within days.",
+      "check": "She leaves with two clear changes, not ten."
+    }
+  ],
+  "after": {
+    "items": [
+      "Do not squeeze",
+      "No make-up under the mask",
+      "A clean mask every day, and a break from the mask when possible",
+      "Gentle cleansing straight after a working day or a workout",
+      "A light moisturiser before the mask, sunscreen in the morning"
+    ],
+    "why": "<b>Why moisturise before the mask:</b> a thin layer of moisturiser reduces how much the fabric wears the skin."
+  },
+  "doctor": "Refer to a doctor when there is a rash of small bumps around the mouth, nose or eyes that gets worse with creams (suspected [[perioral dermatitis]]), deep lumps, open wounds from friction, or signs of infection: local heat, pus, pain that is getting worse.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 4 weeks. After 2–3 treatments, check together whether there is improvement. If not, look for another cause."
+      ],
+      [
+        "Records you must keep",
+        "The friction map, what she changed, what you applied and how the skin reacted."
+      ]
+    ],
+    "why": "<b>Why record the change:</b> if the spots do not go down despite the change, it is a sign that the cause is something else, and she may need a doctor."
+  },
+  "tip": "UK note: UK cosmetics may contain no more than 2% salicylic acid (most products). If you use a BHA product here, it must stay within that, and its UK safety report should cover professional use. A strong BHA peel (e.g. 14–30%) is not a compliant cosmetic in the UK, so it has no place in this facial. If in doubt, use a non-BHA product. Ask her to take a photo of herself wearing the equipment. One photo of a helmet or mask on her face shows you straight away where the pressure is.",
+  "glossary": [
+    [
+      "acne mechanica",
+      "Spots caused by the pressure, friction and heat of something that stays on the skin for a long time."
+    ],
+    [
+      "skin barrier",
+      "The top layer of the skin, which keeps water in and stops irritants getting in."
+    ],
+    [
+      "perioral dermatitis",
+      "A rash of small bumps around the mouth, nose or eyes. Heavy creams and steroids make it worse. It needs a doctor."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation or a spot."
+    ]
+  ],
+  "mistakes": [
+    [
+      "Treating only the spots and not the source",
+      "Identify the source and change it."
+    ],
+    [
+      "Exfoliating skin worn down by the mask",
+      "Strengthen the barrier first, exfoliate later."
+    ],
+    [
+      "A heavy, rich cream under the mask",
+      "A light non-comedogenic moisturiser."
+    ],
+    [
+      "Confusing a rash around the mouth with acne",
+      "A rash that gets worse with creams: refer to a doctor."
+    ],
+    [
+      "Giving ten recommendations",
+      "Two or three that she will actually follow."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"The spots are exactly on the line of the mask. We will calm your skin, and then think together about what to change in your equipment.\""
+    ],
+    [
+      "During",
+      "\"I am not exfoliating today, your skin has already been rubbed enough by the mask.\""
+    ],
+    [
+      "After",
+      "\"A clean mask every day, no make-up under it, and a gentle wash when you get home. Tell me how it is going in a month.\""
+    ]
+  ],
+  "sources": [
+    "DermNet: acne, mechanical and blocking factors",
+    "DermNet: perioral dermatitis",
+    "American Academy of Dermatology (AAD): home care for acne"
+  ],
+  "reviewed": null
+}

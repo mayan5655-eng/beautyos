@@ -1,0 +1,292 @@
+{
+  "id": "07-06-enzyme-pha-barrier",
+  "chapter": 7,
+  "chapterTitle": "Enzyme, mechanical and herbal exfoliation",
+  "number": "7.6",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Enzyme and PHA for a damaged skin barrier",
+  "subtitle": "The gentlest two-step exfoliation, for skin that is recovering: first a short enzyme, then one layer of PHA. In pregnancy: the enzyme only.",
+  "tags": [
+    "Depth: very superficial",
+    "40 minutes",
+    "All skin tones",
+    "Every 2 weeks"
+  ],
+  "purpose": "To give recovering skin a gentle exfoliation that also holds moisture, without setting it back.",
+  "glance": [
+    [
+      "Time",
+      "40 minutes"
+    ],
+    [
+      "Depth",
+      "Very superficial"
+    ],
+    [
+      "Skin types",
+      "Recovering barrier"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, no PHA"
+    ],
+    [
+      "Frequency",
+      "Every 2 weeks"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "what": {
+    "text": "When the [[skin barrier]] is damaged (after too many peels, too much retinol or a harsh winter) the skin flakes and feels rough, but it is also sensitive. A short [[enzyme]] removes the dead cells, and a thin layer of a very gentle acid with a large molecule (in professional terms, a [[PHA]]) carries on exfoliating slowly while binding moisture at the same time.",
+    "why": "<b>Why two gentle steps:</b> each one on its own is very gentle, and together they give a little more without irritating. PHA is an acid with a large molecule, so it penetrates slowly and stays on the skin surface."
+  },
+  "suits": [
+    "Skin recovering after irritation, once it no longer stings with water",
+    "Dry, rough skin with gentle flaking",
+    "Sensitive skin that does not tolerate other acids (see also 6.16)",
+    "Gentle preparation before a course of peels"
+  ],
+  "contra": {
+    "items": [
+      "Skin that stings with water or a simple moisturiser: the barrier is too damaged. Repair it first, with no exfoliation at all",
+      "Allergy to papaya, pineapple, fig, kiwi or latex: do not use the enzyme. They share a [[cross-allergy]]",
+      "Isotretinoin tablets for acne now or in the last six months: the skin is thin and injured easily",
+      "An active herpes sore (cold sore on the lip), an open wound, sunburn, a rash or an infection in the area",
+      "A mole or spot that has changed, bleeds or does not heal: do not touch it, and refer to a doctor",
+      "Active eczema or dermatitis: calm it first, and refer to a doctor if it does not clear",
+      "Waxing in the area in the last 72 hours, or a peel, laser or microdermabrasion in the last two weeks"
+    ],
+    "why": "<b>Why:</b> even the gentlest exfoliation removes something. While the barrier is still broken, the skin needs only moisture and rest.",
+    "adapt": [
+      "Pregnancy and breastfeeding: only after a conversation, and only the enzyme step, without the PHA. Under this book's rules there are no acids in pregnancy",
+      "Retinol or acids at home: stop beforehand, following the table (5–7 days)",
+      "Fitzpatrick IV–VI: in the stricter column, because irritated skin tends to mark"
+    ]
+  },
+  "adjust": {
+    "intro": "Skin with a damaged barrier always starts in the stricter column. Use the [[Fitzpatrick scale]] as well. When in doubt, stay in the stricter column.",
+    "who": {
+      "s": "Every client at the first treatment, skin that is still flaking, Fitzpatrick IV–VI, pregnancy and breastfeeding (no PHA).",
+      "m": "Skin that has had one or two treatments with no reaction and feels better.",
+      "r": "Skin that has almost fully recovered. After one more treatment, move on to 6.16 or a standard enzyme."
+    },
+    "rows": [
+      [
+        "Home repair beforehand",
+        "2 weeks: gentle cleanser, barrier cream, SPF",
+        "1 week",
+        "1 week"
+      ],
+      [
+        "Patch test",
+        "For both products, 48 hours before",
+        "For every new product",
+        "For every new product"
+      ],
+      [
+        "Stopping retinol and acids",
+        "7 days",
+        "7 days",
+        "5 days"
+      ],
+      [
+        "Enzyme step",
+        "The manufacturer's shortest time, no warmth",
+        "The shortest time, gentle warmth",
+        "The middle of the range"
+      ],
+      [
+        "PHA step",
+        "Leave it out at the first treatment. Never in pregnancy or breastfeeding.",
+        "One layer, the shortest time",
+        "One layer, the middle of the range"
+      ],
+      [
+        "When to stop",
+        "Stinging above 2",
+        "Stinging above 3",
+        "Stinging above 4"
+      ],
+      [
+        "Interval",
+        "3 weeks",
+        "2 weeks",
+        "2 weeks"
+      ],
+      [
+        "After",
+        "Only barrier cream for 72 hours",
+        "No acids for 5 days",
+        "No acids for 3–5 days"
+      ]
+    ],
+    "why": "<b>Why no PHA at the first treatment:</b> you want to know how this skin reacts to one step before you add a second. If the enzyme on its own already causes a reaction, the skin is not ready yet."
+  },
+  "prep": {
+    "cards": [
+      [
+        "2 weeks before",
+        "Only a gentle cleanser, a cream that strengthens the barrier, and SPF. No acids, retinol, brushes or home exfoliation."
+      ],
+      [
+        "48 hours before",
+        "A [[patch test]] for the enzyme and for the PHA, each on a different side."
+      ]
+    ],
+    "why": "<b>Why two weeks:</b> that is the time the top layer needs to start recovering. If the skin still stings with water after two weeks, postpone."
+  },
+  "equipment": [
+    "Gentle enzyme and a ready-made professional PHA, following the manufacturer's instructions",
+    "Gentle soap-free cleanser, eye pads",
+    "Soft brush, timer, lukewarm towels",
+    "Calming mask, lipid-rich cream, mineral SPF 50"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and skin analysis",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Ask directly about allergy to fruit and to latex gloves. In pregnancy or breastfeeding, fill in the {{form:pregnancy}} together as well.",
+      "why": "<b>Why every time:</b> medicines, pregnancy and recent treatments change from visit to visit. Most problems happen because nobody asked.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the list applies, or the client is not sure whether she is pregnant: no treatment today."
+    },
+    {
+      "title": "Gentle cleanse",
+      "text": "Remove make-up and cleanse with a gentle cleanser and lukewarm water. Pat dry, without rubbing.",
+      "why": "<b>Why gently:</b> an enzyme works on clean skin, but rubbing beforehand already irritates the skin and increases the reaction.",
+      "check": "No traces of make-up or cream are left, and the skin is not red.",
+      "stop": "The skin is already reddening from the cleanse: move to the stricter column."
+    },
+    {
+      "title": "Protecting the eyes",
+      "text": "Damp pads over the eyes. On sensitive skin, a little petroleum jelly at the corners of the mouth and on the sides of the nose.",
+      "illustration": "face-protect.svg",
+      "why": "<b>Why:</b> enzyme in the eye stings and irritates. At the corners of the mouth and nose the skin is thin, and that is where the first stinging is felt.",
+      "check": "The pads cover the eyes, and the client is comfortable."
+    },
+    {
+      "title": "Application",
+      "text": "Apply the enzyme in a thin layer with a soft brush: forehead, nose and chin, then the cheeks. Timer.",
+      "illustration": "face-order.svg",
+      "why": "<b>Why in a fixed order:</b> you start on the areas that tolerate more and finish on the sensitive ones, so the time on the cheeks and around the mouth is the shortest.",
+      "check": "An even layer, away from the eyes and lips. The timer is running.",
+      "stop": "Immediate burning or itching: remove at once with lukewarm water."
+    },
+    {
+      "title": "Warmth and monitoring",
+      "text": "Warmth according to the column. No warmth at the first treatment. Check every minute.",
+      "why": "<b>Rule:</b> with an enzyme you stop by the clock, not by redness. There should be very little pink. Strong pink or rising stinging is a sign that the skin is more sensitive today than expected.",
+      "check": "The client feels at most a slight tingling, and the skin hardly changes colour.",
+      "stop": "Stinging above 2 (above 3 in the standard column, above 4 in the less strict column) on the 0–10 sensation scale (1.2), patchy redness, itching or swelling: remove at once."
+    },
+    {
+      "title": "Removal and the PHA layer",
+      "text": "Remove the enzyme with lukewarm water using damp sponges, several times, until no product is left, and pat dry. If the skin is calm and the column allows it, apply one thin layer of PHA, for the manufacturer's time. In pregnancy and breastfeeding, skip this step.",
+      "illustration": "endpoint-scale.html",
+      "why": "<b>Why only when the skin is calm:</b> if the enzyme has already brought up pink, the PHA will add to it. In that case, finish here.",
+      "check": "The skin is not red after the enzyme, and the client feels at most a slight tingling.",
+      "stop": "Pink, heat, or stinging above the column's limit: no PHA today."
+    },
+    {
+      "title": "Removal, mask and protection",
+      "text": "If the manufacturer says to remove the PHA, remove it with cool water. Then a calming mask, a lipid-rich cream and mineral SPF 50.",
+      "why": "<b>Why a rich cream:</b> it fills the gaps in the barrier and holds moisture while the skin recovers.",
+      "check": "The skin is soft, hydrated and calm."
+    }
+  ],
+  "mistakes": [
+    [
+      "Treating skin that still stings with water",
+      "Repair first, exfoliate later."
+    ],
+    [
+      "Adding PHA when there is already pink",
+      "Finish with the enzyme."
+    ],
+    [
+      "PHA in pregnancy or breastfeeding",
+      "Enzyme only, after a conversation."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Your skin is in the middle of recovering, so today we will do the gentlest exfoliation there is. The aim is for you to feel almost nothing.\""
+    ],
+    [
+      "During",
+      "\"Is there any stinging? If there is, we will stop here for today.\""
+    ],
+    [
+      "After",
+      "\"For three days, only this cream and a gentle cleanser. No acid at all.\""
+    ]
+  ],
+  "after": {
+    "items": [
+      "72 hours: only a gentle cleanser, barrier cream and SPF 50",
+      "According to the column (3–5 days): no acids, retinol or brushes",
+      "No very hot water on the face",
+      "If an ordinary cream starts to sting, she tells you"
+    ],
+    "why": "<b>What to expect:</b> soft, less rough skin, with no visible peeling. The improvement in the barrier builds up over several treatments, together with the home routine."
+  },
+  "doctor": "Burning, redness or swelling that does not settle within 24–48 hours, a spreading rash, or skin that does not recover after several weeks of a gentle routine (suspected eczema or dermatitis): refer to a dermatologist.",
+  "series": {
+    "cards": [
+      [
+        "A short course",
+        "2–4 treatments every 2–3 weeks, until the skin recovers. Then move on to PHA (6.16) or a standard enzyme."
+      ],
+      [
+        "Records you must keep",
+        "Whether there was a PHA step, the times, and what the skin felt. What she applies at home."
+      ]
+    ],
+    "why": "<b>Why a short course:</b> this is a bridging treatment. The aim is to get the skin back to standard treatments, not to stay here."
+  },
+  "tip": "UK prerequisites: England plans to bring the PHA step in this treatment into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. That step is likely to count as a superficial peel. Before you offer it, see Working in England (1.23) at the front of the book. Skin with a damaged barrier does not need more products, it needs fewer. The conversation about what to stop at home is worth more than the exfoliation itself.",
+  "glossary": [
+    [
+      "skin barrier",
+      "The outer layer of the skin, which keeps moisture in and keeps irritants out. When it is damaged, the skin stings, reddens and dries out."
+    ],
+    [
+      "enzyme",
+      "A protein from a fruit or plant that breaks down the bonds between the dead cells in the top layer. It works gently, and gentle warmth increases its action."
+    ],
+    [
+      "PHA (polyhydroxy acids)",
+      "A family of gentle acids with a large molecule (such as gluconolactone). They exfoliate slowly and keep moisture in, but they are still acids."
+    ],
+    [
+      "cross-allergy",
+      "When someone allergic to one substance also reacts to a similar one. For example, a latex allergy can come together with an allergy to pineapple, papaya, kiwi or fig."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "patch test",
+      "Applying a little of the product to a small, hidden area (behind the ear or near the jawline) and checking after 48 hours (or the manufacturer's time, if longer) that there is no redness, itching or swelling."
+    ]
+  ],
+  "sources": [
+    "Scientific review from 2025 on the enzymes papain, bromelain and ficin: heat, acidity and cross-allergies (Applied Sciences)",
+    "Professional exfoliation manual from an international skincare company: enzyme contact times and contraindications for exfoliation (background research, wording not copied)",
+    "Summary of the general rules for superficial peels from the dermatology literature: patch test, care before and after, intervals",
+    "Review article on PHAs: gentle exfoliation, hydration and antioxidants (PMC3047947)"
+  ],
+  "reviewed": null
+}

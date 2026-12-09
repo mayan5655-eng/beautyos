@@ -1,0 +1,45 @@
+{
+  "id": "self-tan",
+  "order": 12,
+  "lang": "en-GB",
+  "title": "spray tan supplement",
+  "who": "Client",
+  "when": "Before a spray tan",
+  "questions": [
+    {
+      "section": "Before a spray tan"
+    },
+    {
+      "q": "Do you have asthma or a breathing problem?",
+      "type": "yesno",
+      "ifYes": "Do not spray. Offer a hand-applied tan (23.3)."
+    },
+    {
+      "q": "Have you ever reacted to self-tan?",
+      "type": "yesno",
+      "ifYes": "Test on a small area first."
+    },
+    {
+      "q": "Are you pregnant?",
+      "type": "yesno",
+      "ifYes": "No spray tan and no hand-applied tan during pregnancy or breastfeeding. Postpone, and offer a classic facial (3.1) in the meantime."
+    },
+    {
+      "q": "I understand that a spray tan does not protect me from the sun, and that I still need sunscreen as usual.",
+      "type": "choice",
+      "options": [
+        "I confirm"
+      ]
+    },
+    {
+      "section": "Declaration and signature"
+    },
+    {
+      "q": "I confirm that all the information I have given is true and complete, and that I will tell the therapist if anything changes before my next treatment. I consent to this health information being kept as described in the consultation form.",
+      "type": "choice",
+      "options": [
+        "I confirm"
+      ]
+    }
+  ]
+}

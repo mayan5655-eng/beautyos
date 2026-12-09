@@ -1,0 +1,325 @@
+{
+  "id": "17-03-lash-lift",
+  "chapter": 17,
+  "chapterTitle": "Lashes",
+  "number": "17.3",
+  "facePlate": false,
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Lash lift",
+  "subtitle": "Straight or short lashes get a curl that lasts a few weeks: a shield chosen by lash length, and the time for each step set by the manufacturer and by lash thickness.",
+  "tags": [
+    "Depth: the structure of the lash",
+    "45–60 minutes",
+    "Everyone, after a patch test",
+    "About every 4–6 weeks"
+  ],
+  "what": {
+    "text": "In a [[lash lift]] you stick a [[silicone shield]] onto the eyelid, arrange the lashes on it, and apply a [[softening lotion (step 1)]] that opens the bonds in the lash. Then a [[fixer (step 2)]] closes them again in the curved shape. The curl lasts until the lashes are replaced.",
+    "why": "<b>Why it works:</b> the curl depends on the size of the shield and the time of each step. Short lashes need a small shield, long lashes a bigger one. A fine lash opens quickly, a thick lash slowly. When the two are matched, the lash curves nicely and does not frizz."
+  },
+  "suits": [
+    "Lashes that are straight or point downwards",
+    "Short lashes that look longer once lifted",
+    "A client who does not want extensions",
+    "All skin types, after a negative patch test"
+  ],
+  "contra": {
+    "items": [
+      "No [[patch test]] for the lift products, or a positive one: no",
+      "A past reaction to perm, lamination or lift products: no",
+      "Eye infection, a stye, or an eye that is red, swollen or watering, or active [[eyelid inflammation (blepharitis)]]: do not treat until the eye is healthy",
+      "Eye surgery or eye treatment that has not yet healed: no",
+      "Fresh [[permanent make-up]] on the lash line: not until it has fully healed",
+      "Broken or very sparse lashes, or a lift in the last few weeks: no, until the lashes are replaced",
+      "A client who cannot keep her eyes closed for the whole treatment: no",
+      "Pregnancy and breastfeeding: no lash lift. Postpone until breastfeeding has finished, and offer a gentle classic facial (3.1) in the meantime"
+    ],
+    "why": "<b>Why:</b> lash tints and lifting products are among the riskiest products in the salon. The US Food and Drug Administration records serious eye injuries from lash and brow tints, and hair perming solutions near the eye have caused serious damage to sight. An eye that is already irritated will react more strongly.",
+    "adapt": [
+      "Fine, fair, tinted or weak lashes: the manufacturer's shortest time and a bigger shield for a soft curl",
+      "Retinol around the eyes: stop a few days before",
+      "[[dry eye]]: only if the eye is not irritated today, and in the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "In a lift the group is decided mainly by the thickness and condition of the lashes, and by how sensitive the eye is on the {{form:brows-lashes}}. The [[Fitzpatrick scale]] decides how much to protect the skin.",
+    "who": {
+      "s": "Fine, fair, tinted or weak lashes, a sensitive or dry eye, darker skin around the eye, first treatment.",
+      "m": "Medium lashes, has had a lift before with no reaction.",
+      "r": "Thick, resistant lashes, after a first treatment that was not enough."
+    },
+    "rows": [
+      [
+        "Patch test",
+        "Always, 48 hours before",
+        "Always the first time",
+        "The first time and with a new product"
+      ],
+      [
+        "Shield size",
+        "Slightly bigger, for a soft curl",
+        "By lash length: the lash ends on the curve",
+        "By lash length"
+      ],
+      [
+        "Step 1 time",
+        "The manufacturer's shortest time",
+        "Per the manufacturer for a normal lash",
+        "The long end of the manufacturer's range, only after a first treatment"
+      ],
+      [
+        "Step 2 time",
+        "Per the manufacturer",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Amount of product",
+        "A thin layer, away from the base",
+        "A thin layer",
+        "A thin layer"
+      ],
+      [
+        "Tint on the same day",
+        "Not at the first treatment",
+        "With a shortened time (17.4)",
+        "With a shortened time (17.4)"
+      ],
+      [
+        "Interval",
+        "When the lashes have been replaced",
+        "About 4–6 weeks",
+        "About 4–6 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> a fine lash opens quickly. A time that suits a thick lash will cause [[over-processing]] in a fine one: frizzy or broken lashes, sometimes only after a few days. So always start with the short time and lengthen it only if the curl was not enough."
+  },
+  "prep": {
+    "cards": [
+      [
+        "48 hours before",
+        "A [[patch test]] following 16.16."
+      ],
+      [
+        "At the appointment",
+        "No mascara or eye make-up, no retinol around the eyes for a few days before, and glasses if she wears contact lenses."
+      ]
+    ],
+    "why": "<b>Why no mascara:</b> mascara residue and oil block the product, and the curl comes out uneven."
+  },
+  "equipment": [
+    "Lift products from the same range: step 1, step 2 and a nourishing product if there is one. Only products made and labelled for lashes, for professional use, never hair perming lotion",
+    "Silicone shields in several sizes",
+    "Lash adhesive or setting gel from the range",
+    "Under-eye shields",
+    "Disposable sticks and brushes, one for each product",
+    "Gentle eye cleanser",
+    "Cling film or a cover as the manufacturer says",
+    "Gloves, timer",
+    "A [[sterile eyewash solution]], opened and ready for immediate use"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "brows-lashes"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, forms and the patch test",
+      "text": "The client fills in the {{form:general}}, the {{form:brows-lashes}} and the {{form:treatment-consent}}. Ask about her eyes, lenses, retinol, any previous lift and pregnancy. Check the patch test site.",
+      "why": "<b>Why ask about a previous lift:</b> lashes that have been lifted and not yet replaced will frizz with another lift.",
+      "check": "The patch test is negative, the eye is healthy, she is not pregnant.",
+      "stop": "Something on the \"when not to treat\" list applies: do not start."
+    },
+    {
+      "title": "Preparing the eye",
+      "text": "The client removes her [[contact lenses]]. Clean make-up and oil from the lashes with a gentle eye cleanser. Explain the rules: eyes closed the whole time, no talking and no moving. Degrease the lashes following the manufacturer.",
+      "why": "<b>Why no talking:</b> when she talks the eyelids move and open slightly. That is enough for a product to slip into the eye.",
+      "check": "The lenses are out, the lashes are clean, and she understands the rules.",
+      "stop": "The eye is already red, watering or irritated: no treatment today."
+    },
+    {
+      "title": "Under-eye shield and choosing the silicone shield",
+      "text": "Place a shield over the lower lashes, without touching the eye. Measure the upper lashes against several shields and choose following the table: the lash should end on the curve, not stick out past it.",
+      "why": "<b>Why the lash ends on the curve:</b> a lash that sticks out past the shield comes out with a crimped tip or a sharp angle.",
+      "check": "The shield is chosen."
+    },
+    {
+      "title": "Sticking and arranging",
+      "text": "Stick the shield close to the lash line on the eyelid. Arrange the lashes one by one on the shield with the adhesive or setting gel, straight and separate.",
+      "why": "<b>Why one by one:</b> a lash left crossed or bent will keep that shape for weeks.",
+      "check": "All the lashes are arranged, and none is under the shield."
+    },
+    {
+      "title": "Step 1",
+      "text": "Apply a thin layer to the lashes only, slightly above the base, not on the skin and not on the tips. Cover as the manufacturer says and set a timer following the table.",
+      "why": "<b>Why not at the base:</b> the product spreads towards the base by itself. Applying it right up against the eyelid takes it onto the skin and into the eye.",
+      "check": "The product is on the lashes only.",
+      "stop": "Burning in the eye, tears, or the eye opens: remove at once and rinse following 17.16."
+    },
+    {
+      "title": "Removal and step 2",
+      "text": "Remove step 1 with a dry pad, without pulling the lashes. Apply the fixer in the same way, and wait as the manufacturer directs.",
+      "why": "<b>Why no pulling:</b> the lash is soft now. Pulling moves it out of place and changes the curl.",
+      "check": "The fixer is on and the time is running."
+    },
+    {
+      "title": "Removal and finish",
+      "text": "Remove the fixer, and apply a nourishing product if there is one. Release the lashes from the shield gently, remove the shields and clean. Only then does she open her eyes.",
+      "why": "<b>Why release them gently:</b> pulling them off the shield tears out soft lashes.",
+      "check": "The lashes are lifted and separate, the eye is calm.",
+      "stop": "Burning or redness in the eye: rinse following 17.16."
+    }
+  ],
+  "after": {
+    "items": [
+      "24 hours with no water on the lashes, no steam, no sauna and no swimming pool",
+      "24 hours with no mascara and no rubbing",
+      "Burning, redness or blurred vision: rinse with lukewarm water and call the salon straight away",
+      "Itching or swelling of the eyelids over the next few days: call the salon and see a doctor"
+    ],
+    "why": "<b>Why 24 hours dry:</b> the bonds in the lash are still settling. Water and steam in the first hours weaken the curl."
+  },
+  "doctor": "Refer to an eye doctor or A&E if: a product has got into the eye and, after rinsing, there is redness, pain, sensitivity to light, blurred vision or a feeling of something in the eye. Swelling of the eyelids, itching or blisters around the eye in the hours or days afterwards (to a doctor the same day, or NHS 111). Shortness of breath or swelling of the lips and throat: call 999 immediately.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "About every 4–6 weeks, depending on how fast the lashes are replaced."
+      ],
+      [
+        "Records you must keep",
+        "Patch test result, lash type, shield size, step times, result and any reaction."
+      ]
+    ],
+    "why": "<b>Why record the shield size:</b> next time you start from the same size and correct only what did not come out the way you both wanted."
+  },
+  "tip": "UK note: lash lift lotions are perming products (commonly thioglycolate-based). Use only a product labelled for lashes and for professional use, and follow its UK label for timing and the patch test. If a product for the lashes contains hydrogen peroxide, it may contain no more than 2%. Photograph the lashes from the side at the end. At the next appointment, compare with the photo and decide: a curl that is too strong means a bigger shield, a weak curl means a little more time or a smaller shield.",
+  "glossary": [
+    [
+      "lash lift",
+      "A chemical perm for the natural lash, over a silicone shield. The same principle as brow lamination."
+    ],
+    [
+      "silicone shield",
+      "A small, curved pad stuck onto the eyelid in a lash lift. The lashes are arranged on it, and its size decides the curl."
+    ],
+    [
+      "softening lotion (step 1)",
+      "The first product in lamination and lifting. It opens the bonds inside the hair so that it can be bent."
+    ],
+    [
+      "fixer (step 2)",
+      "The second product. It closes the bonds in the hair again in the new shape."
+    ],
+    [
+      "over-processing",
+      "Leaving the product on too long. The hair becomes frizzy, dry or broken, and sometimes this only shows days or weeks later."
+    ],
+    [
+      "patch test",
+      "Applying a little of the mixed product to a small spot behind the ear or in the crook of the elbow and waiting as the manufacturer directs, usually 48 hours, before the first treatment and after a long break."
+    ],
+    [
+      "under-eye shield",
+      "A gel or silicone strip, or a layer of barrier cream, placed on the skin under the lower lashes so the product does not reach the skin or the eye."
+    ],
+    [
+      "sterile eyewash solution",
+      "Sterile saline for rinsing the eyes. A sealed, in-date bottle is always on the trolley for every lash or brow treatment."
+    ],
+    [
+      "contact lenses",
+      "Lenses worn on the surface of the eye. Take them out before any chemical treatment or adhesive work near the eye, because product or vapour trapped underneath irritates the eye."
+    ],
+    [
+      "dry eye",
+      "An eye that does not make enough tears, or whose tears evaporate quickly. It feels gritty and burns. Extensions and adhesive can make it worse."
+    ],
+    [
+      "eyelid inflammation (blepharitis)",
+      "Redness, itching and flaking on the rim of the eyelid, near the lash roots. A condition that an eye doctor diagnoses and treats."
+    ],
+    [
+      "permanent make-up",
+      "Pigment implanted into the skin with needles to draw a brow or a line. After every session the skin must heal completely before any treatment in the area."
+    ],
+    [
+      "lash cycle",
+      "Each lash grows, rests and falls out at its own pace, and a few lashes fall out naturally every day. An extension falls out together with the lash it is attached to."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest and burns quickly, type VI the darkest. The darker the skin, the more easily irritation leaves a mark."
+    ]
+  ],
+  "purpose": "To lift natural lashes into a curl that suits their length, without damaging the lash and without any product reaching the eye.",
+  "sources": [
+    "California cosmetology board guidance on lash lifting and lamination: patch test, contact lenses, eyewash, products for eye use only",
+    "Manufacturers' guides to lash lifting and lamination: the logic of processing times by hair type, shield size, aftercare (no numbers and no wording copied)",
+    "A manufacturer's step-by-step guide to lash lifting: lenses, degreasing, shield size, aftercare",
+    "A manufacturer's processing time guide: the logic of timing by lash thickness (no numbers)",
+    "Lash product manufacturers' safety data sheets: first aid for eye contact",
+    "US Food and Drug Administration, safety page on eye-area cosmetics: lash and brow tints and eye injuries, extensions and adhesives"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45–60 minutes"
+    ],
+    [
+      "Depth",
+      "The structure of the lash"
+    ],
+    [
+      "Skin types",
+      "All, after a patch test"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No"
+    ],
+    [
+      "Frequency",
+      "About every 4–6 weeks"
+    ],
+    [
+      "Level",
+      "Advanced, with training"
+    ]
+  ],
+  "mistakes": [
+    [
+      "The same shield for every client",
+      "Choose by lash length."
+    ],
+    [
+      "Applying product right up against the eyelid",
+      "Slightly above the base; it spreads by itself."
+    ],
+    [
+      "A long time at the first treatment",
+      "The manufacturer's shortest time, and lengthen it next time if needed."
+    ],
+    [
+      "Forcing the lashes off the shield",
+      "Gently, with a little water or as the manufacturer says."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Your eyes will be closed for about three quarters of an hour. If anything stings, raise your hand and I will stop at once.\""
+    ],
+    [
+      "During",
+      "\"Now the first product. You should not feel anything, maybe a slight coolness.\""
+    ],
+    [
+      "After",
+      "\"Tomorrow, no water on your lashes and no mascara. If there is any burning or redness, rinse and call me.\""
+    ]
+  ]
+}

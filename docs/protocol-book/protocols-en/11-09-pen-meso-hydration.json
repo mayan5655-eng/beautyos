@@ -1,0 +1,382 @@
+{
+  "id": "11-09-pen-meso-hydration",
+  "chapter": 11,
+  "chapterTitle": "Microneedling and needle-free mesotherapy",
+  "number": "11.9",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "prerequisites": true,
+  "title": "Pen mesotherapy with a microneedling pen: hydration",
+  "subtitle": "A microneedling pen with a sterile [[hyaluronic acid]] serum labelled for use with needles, for dehydrated, dull skin. There is no syringe here and no injection.",
+  "tags": [
+    "Depth: cosmetic, up to even pink",
+    "50 minutes",
+    "Fair to medium, darker skin with care",
+    "Course: every 4 weeks"
+  ],
+  "glance": [
+    [
+      "Time",
+      "50 minutes"
+    ],
+    [
+      "Depth",
+      "Cosmetic, up to even pink"
+    ],
+    [
+      "Skin types",
+      "I–III, IV–VI in the stricter column"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No treatment, postpone"
+    ],
+    [
+      "Frequency",
+      "Every 4 weeks, as a course"
+    ],
+    [
+      "Level",
+      "Experienced, with certification"
+    ]
+  ],
+  "purpose": "To give dehydrated, dull skin back moisture and glow, with a microneedling pen and a sterile hydrating serum, at cosmetic depth.",
+  "prereq": {
+    "items": [
+      "[[certification]]: a certificate from a recognised microneedling course and a certificate for the specific device, kept in the business file",
+      "A device with valid [[medical device registration]], used only within its intended uses and limits",
+      "A sterile, single-use [[cartridge]] for every client, opened in front of her and thrown straight into the [[sharps bin]]",
+      "Professional liability insurance that names this treatment",
+      "Written consent before the course, a before photo, and records at every treatment: the [[batch number]] of the cartridge and the products, the areas, the end point and the skin's reaction",
+      "A business with the licences it needs, and skin-penetration hygiene: hand washing, gloves, a gown, skin antisepsis",
+      "No injection of any kind and no numbing cream. A beauty therapist does not inject",
+      "Check the limits: the information here is for background study, and the limits of the profession and its regulation may change or be interpreted differently by the authorities. Before you carry it out, check the law, guidance from the authorities, your professional insurance policy and your recognised training to see whether you may perform the treatment and under what conditions"
+    ],
+    "why": "<b>Why:</b> needles open thousands of tiny channels in the skin. This treatment sits in the grey area between beauty therapy and medicine, and what protects the client and you is training, sterile equipment, insurance and records. If one of them is missing, you do not start."
+  },
+  "what": {
+    "text": "[[pen mesotherapy]] is [[microneedling]] in which the glide layer is an active serum. Here it is a sterile [[hyaluronic acid]] serum, which holds water in the skin. The pen opens tiny channels, and the serum is absorbed through them better than when it is simply applied.",
+    "why": "<b>Why this is not injection:</b> there is no syringe here and no liquid pushed into the skin. The pen opens channels at cosmetic depth, and the serum is absorbed through them. Injection of any kind is a medical procedure, and a beauty therapist does not inject. The only thing allowed here is a sterile product that the manufacturer labels for use with needles."
+  },
+  "suits": [
+    "Dehydrated skin (lacking water) that looks dull and feels tight",
+    "Fine dehydration lines",
+    "Normal to combination skin with no active acne",
+    "A client who wants moisture and glow, not a dramatic change in texture"
+  ],
+  "contra": {
+    "items": [
+      "One of the prerequisites is missing (certification, a sterile cartridge, insurance, signed consent): do not treat",
+      "Pregnancy and breastfeeding: no needle treatment. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Blood thinners (including regular aspirin) or a clotting problem",
+      "Isotretinoin tablets (e.g. Roaccutane) for acne now or in the last six months",
+      "Uncontrolled diabetes, an autoimmune disease, treatment that suppresses the immune system, or chemotherapy or radiotherapy",
+      "Infection in the area: active [[herpes]], warts, a fungal infection or an open wound",
+      "Active acne with pus-filled spots or lumps in the area",
+      "Eczema, psoriasis, a rash or rosacea in a flare-up",
+      "A tendency to [[keloids]]",
+      "A mole, mark or lesion in the area that has not been diagnosed: do not work over it",
+      "Sunburn in the last 72 hours, or tanning planned in the next two weeks",
+      "Allergy to stainless steel or metals",
+      "A serum not labelled for use with needles: do not use it in this treatment"
+    ],
+    "adapt": [
+      "Darker skin (IV–VI on the [[Fitzpatrick scale]]) or a tendency to marks: the stricter column, with two weeks of preparation",
+      "A history of herpes: explain that needles can set it off, and advise her to speak to her own doctor about prevention before treatment around the mouth",
+      "A recent peel or retinol, laser or light treatment in the last three months, filler or Botox in the area: postpone until the time has passed, following the table and your training",
+      "A client who is afraid of needles: the same aim without needles in 11.14"
+    ],
+    "why": "<b>Why:</b> needles open the skin. With an infection they spread it, with a clotting problem the skin bleeds, with slow healing the channels stay open, and skin prone to scarring may heal with a scar."
+  },
+  "adjust": {
+    "intro": "Decide on the group by the [[Fitzpatrick scale]] and the reaction to previous treatments. In a hydrating treatment the end point is gentler than in texture treatments.",
+    "who": {
+      "s": "Fitzpatrick IV–VI, skin prone to marks ([[PIH]]), thin or sensitive skin, and a client having her first needle treatment.",
+      "m": "Fitzpatrick II–III with no particular sensitivity, who has already had needle treatment with no unusual reaction.",
+      "r": "Thick, oily skin, Fitzpatrick I–III, who has had several treatments with no unusual reaction at all."
+    },
+    "rows": [
+      [
+        "Preparation before the first treatment",
+        "Two weeks: SPF 50 every morning, no sun and no tanning",
+        "One week: SPF 50 every morning and no tanning",
+        "One week: SPF every morning"
+      ],
+      [
+        "Patch test",
+        "For the gel and the serum, 48 hours before (or the manufacturer's time, if longer)",
+        "For the gel and the serum at the first treatment",
+        "Only when you change a product"
+      ],
+      [
+        "Stopping retinol and acids",
+        "Two weeks before, 8 days after",
+        "8 days before and 8 days after",
+        "8 days before and 8 days after"
+      ],
+      [
+        "First treatment",
+        "The lowest setting your training allows",
+        "The low end of the settings, per the manufacturer",
+        "The low end of the settings, per the manufacturer"
+      ],
+      [
+        "When to increase",
+        "Only after 2 calm treatments, by one small step",
+        "After a calm treatment, by one step",
+        "After a calm treatment, within the manufacturer's range"
+      ],
+      [
+        "Passes",
+        "The manufacturer's minimum",
+        "Following your training",
+        "Following your training, with extra only on a thick area"
+      ],
+      [
+        "End point",
+        "Light pink",
+        "Even pink",
+        "Light, even redness"
+      ],
+      [
+        "Interval between treatments",
+        "4–6 weeks",
+        "4 weeks",
+        "Per the manufacturer and your training, usually 4 weeks"
+      ],
+      [
+        "Season",
+        "Autumn and winter only",
+        "Autumn and winter preferred",
+        "All year, with strict protection"
+      ],
+      [
+        "Restrictions afterwards",
+        "Two weeks with no direct sun, SPF 50 every day",
+        "Two weeks of SPF 50 and avoiding the sun",
+        "Two weeks of SPF 50"
+      ]
+    ],
+    "why": "<b>Why:</b> every tiny channel is a small injury, and darker skin responds to injury by making pigment. So in the stricter column you prepare the skin for longer, do less and wait longer between treatments. In every column, the device settings always follow the manufacturer and your training."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Prerequisites (required)",
+        "Certification: a certificate from a recognised microneedling course and a certificate for the specific device, kept in the business file. A device with valid medical device registration, used only within its intended uses and limits. A sterile, single-use cartridge for every client, opened in front of her and thrown straight into the sharps bin. Professional liability insurance that names this treatment. Full details in the screening (11.1)."
+      ],
+      [
+        "One week before",
+        "SPF every morning, no tanning, retinol and acids stopped following the table."
+      ],
+      [
+        "Patch test",
+        "For the serum, 48 hours before (or the manufacturer's time, if longer) the first treatment, in the stricter and standard columns."
+      ]
+    ],
+    "why": "<b>Why prepare:</b> tanned or irritated skin reacts to needles with marks and with redness that does not settle. Good preparation is half of the safety."
+  },
+  "equipment": [
+    "A registered microneedling pen, with a sterile, single-use [[cartridge]]",
+    "A sterile serum in a single-use dose that the manufacturer labels for use with needles",
+    "Skin antiseptic, sterile gauze, sterile saline",
+    "Gloves, a gown, a hair cover",
+    "A sterile cooling mask or the product the manufacturer approves for after needling",
+    "Mineral sunscreen",
+    "[[sharps bin]]"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "photo-consent",
+    "needles"
+  ],
+  "steps": [
+    {
+      "title": "Prerequisites, forms and consent",
+      "text": "Before the client comes in, check your certificates, your insurance and the sterile cartridge on the tray. The client fills in the {{form:general}} and the {{form:needles}}. You complete the {{form:skin-assessment}}. Go through the \"when not to treat\" list together, and she signs the {{form:treatment-consent}}. Take a \"before\" photo in the same lighting at every treatment, after the {{form:photo-consent}}. Ask directly about pregnancy and breastfeeding.",
+      "why": "<b>Why every time:</b> medicines, pregnancy and the state of the skin change between treatments. What was true last month is not necessarily true today.",
+      "check": "All the prerequisites are in place, the form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "One prerequisite is missing, there is a sign from the \"when not to treat\" list, or she is pregnant or breastfeeding: do not treat."
+    },
+    {
+      "title": "Setting up a sterile work area",
+      "text": "Wash your hands and put on a gown and gloves. Open the sterile cartridge in front of the client, and write the [[batch number]] in her file.",
+      "why": "<b>Why in front of her:</b> she sees that the packaging is sealed and new, and you can prove afterwards which cartridge was used on her.",
+      "check": "The packaging is intact, sealed and in date. The number is recorded.",
+      "stop": "Packaging that is open, torn or out of date: do not use it."
+    },
+    {
+      "title": "Double cleanse and antisepsis",
+      "text": "Remove make-up and sunscreen with a double cleanse, and dry. Apply skin antiseptic in two passes, and wait for it to dry. Do not apply numbing cream.",
+      "why": "<b>Why no numbing:</b> strong numbing creams are prescription medicines. Also, what the client feels is part of your control: sharp pain is a sign to stop.",
+      "check": "The skin is clean and dry, with no traces of oil or sunscreen.",
+      "stop": "A rash or burning appears from the antiseptic: stop and check."
+    },
+    {
+      "title": "The serum as the glide layer",
+      "text": "Open a single-use dose of [[hyaluronic acid]] serum in front of the client, and check that the packaging says it is sterile and intended for use with needles. Record the [[batch number]]. Apply a thin layer to one area at a time.",
+      "why": "<b>Why only what is labelled:</b> a serum meant for the skin surface (ordinary vitamin C, oils, \"exosomes\", creams with growth factors) can cause a [[granuloma]] when it goes deep. This is the most serious risk in these treatments, and it sometimes appears only weeks later.",
+      "check": "The packaging is sealed, in date, and labelled for use with needles.",
+      "stop": "There is no label, the packaging is open, or the client brought a serum from home: do not use it."
+    },
+    {
+      "title": "Working by area",
+      "text": "Skin stretched, the pen moving in straight lines, area after area. Add serum when the skin dries. Lift the pen before every change of direction, and change settings only when the pen is off the skin. Settings follow the manufacturer and your training.",
+      "illustration": "face-passes.svg",
+      "why": "<b>Why add serum:</b> dry skin drags on the pen and small tears form. A wet layer gives an even glide.",
+      "check": "The pen moves freely, and the skin is evenly pink.",
+      "stop": "The pen drags, flowing blood or sharp pain: stop and check."
+    },
+    {
+      "title": "The end point",
+      "text": "Look at the skin after every pass. What you are looking for: even pink. A hydrating treatment needs no more than that. Reach it and stop, even if there is time left.",
+      "why": "<b>Why stop in time:</b> another pass adds no result, only more injury. Flowing blood, an area turning white or sharp pain are signs that you have gone past the cosmetic limit.",
+      "check": "The redness is even over the whole area, with no flowing blood and no white areas.",
+      "stop": "An area turning white, bruising that spreads, bleeding that does not stop with light pressure, or sharp pain: stop at once."
+    },
+    {
+      "title": "Rinsing and calming",
+      "text": "Wipe gently with sterile saline. Apply a sterile cooling mask or the product the manufacturer approves for after needling, and no other product.",
+      "why": "<b>Why only what is approved:</b> the channels in the skin stay open for a few more hours. Anything you apply now goes deeper than usual, including fragrance and irritants.",
+      "check": "The skin cools and the redness starts to fade.",
+      "stop": "Raised lines, hives or spreading swelling appear: remove, cool and record it."
+    },
+    {
+      "title": "Protection, waste and records",
+      "text": "Mineral sunscreen following the manufacturer's instructions. The cartridge goes straight into the [[sharps bin]], and the pen is cleaned and disinfected per the manufacturer. Record in the file: batch number, areas, the end point and the skin's reaction, and explain the home instructions to the client (11.8).",
+      "why": "<b>Why keep records:</b> at the next treatment you will know where to carry on from, and if there is a reaction or a complaint, your records protect you.",
+      "check": "The client leaves with sunscreen on, the instructions in writing, and the file complete."
+    }
+  ],
+  "mistakes": [
+    [
+      "Using an ordinary serum because \"it is good quality\"",
+      "Only a sterile product labelled for use with needles."
+    ],
+    [
+      "Calling the treatment \"injected mesotherapy\"",
+      "There is no injection here. The pen opens channels and the serum is absorbed. That is also how you explain it to the client."
+    ],
+    [
+      "Opening a large bottle for several clients",
+      "A single-use dose for every client, opened in front of her."
+    ],
+    [
+      "Working up to strong redness \"so that more goes in\"",
+      "Even pink is enough. More redness means more injury, not more moisture."
+    ],
+    [
+      "Applying a home serum that evening",
+      "That evening, only a simple moisturiser. A home serum with no active ingredients comes back after two days, and retinol or acids only after 8 days."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This is a gentle needle treatment with a hydrating serum. There is no injection. You will feel a light prickling.\""
+    ],
+    [
+      "During",
+      "\"Your skin is drinking up the serum. When it dries, I add more.\""
+    ],
+    [
+      "After",
+      "\"Tomorrow your skin will be pink and a little tight, and in a few days it settles. No make-up for 24 hours.\""
+    ]
+  ],
+  "after": {
+    "items": [
+      "24 hours: no make-up and no active ingredients. Only a gentle cleanser, a simple moisturiser and SPF",
+      "48 hours (72 in the stricter column): no heat, sweating, sauna, steam room, swimming pool or hard exercise",
+      "8 days: no retinol, acids or peels",
+      "Two weeks: SPF 50 every day and avoiding direct sun",
+      "Change the pillowcase and clean the phone screen on the evening of the treatment",
+      "To be expected: redness and a feeling like mild sunburn for a day or two, then dryness and gentle peeling that pass within about a week. Details: 11.8"
+    ],
+    "why": "<b>Why:</b> the channels in the skin stay open for up to a day. Heat, sweat, make-up and active ingredients go deep and irritate, and sun on injured skin leaves marks."
+  },
+  "doctor": "Refer to a doctor if: there are signs of infection (local heat, pus, spreading redness or a temperature). Hard lumps appear weeks after the treatment ([[granuloma]]). Lines or [[tram lines]] remain. A wound has not closed within a week. A dark mark stays for more than a few weeks. [[herpes]] breaks out.",
+  "series": {
+    "cards": [
+      [
+        "Course",
+        "Several treatments about 4 weeks apart, per the manufacturer and your training, then maintenance as needed."
+      ],
+      [
+        "Records you must keep",
+        "The [[batch number]] of the cartridge and of the serum, the areas, the end point and the skin's reaction."
+      ]
+    ],
+    "why": "<b>Why record the serum batch:</b> if a reaction appears, even weeks later, you need to know exactly what went into the skin."
+  },
+  "tip": "UK prerequisites: England plans to bring this procedure into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Before you offer it, see Working in England (1.23) at the front of the book. UK note: keep needle depth under 1.5 mm; needling combined with RF is expected to need medical oversight under England's proposals. Before the treatment, touch the skin and ask whether it feels tight after washing. Dehydrated skin feels tight even when it is oily. This helps you explain to the client why she needs moisture even though she is \"oily\".",
+  "glossary": [
+    [
+      "hyaluronic acid",
+      "A substance that occurs naturally in the skin and holds water. When working with needles, only in a sterile product labelled for that."
+    ],
+    [
+      "certification",
+      "A certificate from a recognised course in the treatment and in the specific device. Keep a copy in the business file."
+    ],
+    [
+      "medical device registration",
+      "Official registration of a device as a medical device. A registered device comes with intended uses and limits of use, and you work only within them."
+    ],
+    [
+      "cartridge",
+      "The single-use part of the pen that holds the needles. Sterile, for one client only, and thrown straight into sharps waste."
+    ],
+    [
+      "sharps bin",
+      "A rigid, closed container for used needles, cartridges and tips, so that nobody gets a needlestick injury."
+    ],
+    [
+      "batch number",
+      "The production number printed on the packaging. Record it in the file, so that if there is a problem with a batch, you know who received it."
+    ],
+    [
+      "pen mesotherapy",
+      "Microneedling with a sterile serum that the manufacturer labels for use with needles. The pen opens channels and the serum is absorbed through them. There is no syringe and no injection."
+    ],
+    [
+      "microneedling",
+      "A treatment in which a pen with tiny needles makes controlled microscopic holes in the skin. The skin responds with a healing process that renews it."
+    ],
+    [
+      "herpes",
+      "A cold sore on the lip. The virus lies dormant in the skin and can wake up after needles, heat or a peel."
+    ],
+    [
+      "keloids",
+      "Scars that grow beyond the edge of the wound and stand out. A client who is prone to them does not have treatments that injure the skin."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ],
+    [
+      "granuloma",
+      "A hard lump under the skin, the body's reaction to a substance that went deep and was not meant to be there, such as an ordinary serum. It sometimes appears weeks after the treatment."
+    ],
+    [
+      "tram lines",
+      "Red lines or thin scars in stripes, from too much pressure or from working over prominent bone."
+    ]
+  ],
+  "sources": [
+    "Italian consensus on mesotherapy (2025): hygiene, consent and contraindications (PMC12250733)",
+    "FDA: information on microneedling devices, risks and clients who are not suitable (fda.gov)",
+    "American Academy of Dermatology (AAD): complications of microneedling and granulomas from serums",
+    "Toronto Public Health hygiene guidance for microneedling (BodySafe)",
+    "Instructions for use from a microneedling pen manufacturer for the European market, the non-medical version",
+    "Ministry of Health response (Israel, 2023): injections of any kind are a medical procedure"
+  ],
+  "reviewed": null
+}

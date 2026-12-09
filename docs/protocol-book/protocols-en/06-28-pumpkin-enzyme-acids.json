@@ -1,0 +1,307 @@
+{
+  "id": "06-28-pumpkin-enzyme-acids",
+  "chapter": 6,
+  "chapterTitle": "Chemical peels",
+  "number": "6.28",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Pumpkin enzyme with acids",
+  "subtitle": "A pumpkin enzyme mask combined with acids, for acne in teenagers and young women and the marks it leaves. A slight feeling of warmth is part of the treatment, burning is not.",
+  "tags": [
+    "Depth: very superficial",
+    "45 minutes",
+    "All skin tones",
+    "Course: 4–6 treatments"
+  ],
+  "what": {
+    "text": "The [[enzymes]] in pumpkin and other fruits break down the dead cells on the skin surface without rubbing. In this product they come together with fruit acids, and sometimes with a little [[BHA]]. Many such products create a slight [[warming sensation]] on the skin.",
+    "why": "<b>Why for young clients:</b> a teenager's skin with acne is usually oily but sensitive, and does not tolerate rubbing. The enzyme opens the way, and the acid clears the pores. <b>Note:</b> the evidence for enzymes is based on small studies, so do not promise a dramatic result."
+  },
+  "suits": [
+    "Mild acne in teenagers and young women, with blackheads and small spots",
+    "Fresh marks after spots",
+    "Oily skin that is sensitive to rubbing",
+    "An introductory treatment for a teenager, together with guidance on a home routine"
+  ],
+  "contra": {
+    "items": [
+      "The rule in this book: no acid peels under the age of 14. From 14 to 18: only with signed parental consent. In England, 18 or over is proposed under the planned licensing scheme, so check the current position before treating anyone under 18",
+      "Allergy to pumpkin, papaya, pineapple, fig, kiwi or latex: fruit enzymes can trigger a reaction",
+      "If the product contains BHA: allergy to aspirin",
+      "Severe acne with painful lumps or scars: refer to a dermatologist",
+      "Pregnancy and breastfeeding: no peel. Offer a gentle classic facial until breastfeeding has finished",
+      "Isotretinoin tablets for acne in the last six months. They thin the skin a great deal",
+      "An active herpes sore (cold sore on the lip): do not treat until it has fully healed. If the client gets recurring cold sores, suggest she asks a doctor about prevention before a peel around the mouth, because the peel can trigger an outbreak",
+      "Open wounds, sunburn, inflammation or infection in the area (fungal infection, impetigo, warts)",
+      "Waxing in the area in the last week, injections in the last week, or laser, a peel or microdermabrasion in the last two weeks",
+      "Vitamin A creams (retinol or a prescription cream) in the last week, and on darker skin in the last two weeks. They already exfoliate the skin by themselves"
+    ],
+    "why": "<b>Why:</b> enzymes are plant proteins, and a fruit allergy can show up on the skin too. And severe acne at a young age needs a doctor early, before scars are left."
+  },
+  "adjust": {
+    "intro": "At a young age the skin heals quickly, but many teenagers squeeze spots and leave marks. Decide the group by the [[Fitzpatrick scale]] and the amount of inflammation. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Fitzpatrick IV–VI, many red spots, marks after spots, or sensitive skin.",
+      "m": "Fitzpatrick I–III, mild acne.",
+      "r": "Oily, thick skin, mainly blackheads, that has already had a treatment like this with no reaction."
+    },
+    "rows": [
+      [
+        "Patch test",
+        "Always, 48 hours before",
+        "Always, 48 hours before (or the manufacturer's time, if longer)",
+        "With every new product"
+      ],
+      [
+        "Stopping retinol beforehand",
+        "14 days",
+        "7 days",
+        "7 days"
+      ],
+      [
+        "First treatment",
+        "The manufacturer's shortest time",
+        "The manufacturer's shortest time",
+        "The manufacturer's shortest time"
+      ],
+      [
+        "Extra heat",
+        "No hot towel and no steam",
+        "None, unless the manufacturer says so",
+        "Per the manufacturer"
+      ],
+      [
+        "Endpoint",
+        "By the clock, or warmth above 4",
+        "Time is up or warmth above 5",
+        "Time is up or warmth above 6"
+      ],
+      [
+        "Extractions",
+        "Not on the same day",
+        "Not on the same day",
+        "Not on the same day"
+      ],
+      [
+        "Interval",
+        "3 weeks",
+        "2 weeks",
+        "2 weeks"
+      ]
+    ],
+    "why": "<b>Why no extra heat:</b> heat boosts the enzyme's action, but there is acid here too. Extra heat boosts both, and on sensitive skin that is too much. Only as the manufacturer says."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the treatment",
+        "A gentle cleanser and SPF every morning. No squeezing spots and no scrubbing."
+      ],
+      [
+        "48 hours before, or longer if the manufacturer says so",
+        "A [[patch test]] near the jawline, always at the first treatment."
+      ]
+    ],
+    "why": "<b>Why a test is a must here:</b> an allergy to fruit enzymes is not always known. A young teenager also does not always know she is allergic to kiwi or latex."
+  },
+  "equipment": [
+    "A ready-to-use professional pumpkin enzyme mask with acids (according to the manufacturer's instructions)",
+    "Gentle cleanser, a degreasing product, petroleum jelly, eye pads",
+    "Mask brush, timer, cold compresses",
+    "A light, non-comedogenic cream, SPF 50",
+    "A simple home routine sheet for the teenager"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "photo-consent",
+    "minor-consent"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and photos",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Under 18: a parent fills in and approves the {{form:minor-consent}}. Ask about allergy to fruit and latex, and if the product contains BHA, about aspirin too. Take a \"before\" photo in the same lighting at every treatment (with the {{form:photo-consent}}).",
+      "check": "The form is complete and signed, nothing on the \"when not to treat\" list applies, and the \"before\" photo has been taken. Under 18 there is signed parental consent.",
+      "stop": "Under 14, no parental consent, allergy to fruit or latex, or severe acne with lumps: do not do this treatment, and refer to a dermatologist when needed."
+    },
+    {
+      "title": "Cleansing and degreasing",
+      "text": "Cleanse twice gently, without rubbing the spots. Degrease and dry.",
+      "check": "The skin is clean and dry, and the spots were not rubbed."
+    },
+    {
+      "title": "Protection",
+      "text": "Petroleum jelly on the sides of the nose, the corners of the mouth and the lip line, and on open spots. Damp pads over the eyes.",
+      "illustration": "face-protect.svg",
+      "why": "<b>Why near the eyes too:</b> enzymes irritate the eyes, and it is important that the mask does not reach them.",
+      "check": "Petroleum jelly on the sensitive areas and on open spots, and pads over the eyes."
+    },
+    {
+      "title": "Applying the mask",
+      "text": "An even layer with a brush: forehead, nose and chin, then the cheeks. Not close to the eyes. Timer.",
+      "illustration": "face-order.svg",
+      "check": "An even layer, away from the eyes, and the timer is running."
+    },
+    {
+      "title": "Monitoring the warmth",
+      "text": "Every minute or two ask: \"How warm is it, from 0 to 10?\". Pleasant warmth is normal. Stinging, burning or heat that rises quickly is not.",
+      "illustration": "endpoint-scale.html",
+      "why": "<b>Rule:</b> warmth above the limit in the table, burning or white spots: remove at once with cool water.",
+      "check": "The warmth score every minute or two, against the limit in the table.",
+      "stop": "Warmth above the limit in the table, burning or white spots: remove at once with cool water."
+    },
+    {
+      "title": "Thorough removal",
+      "text": "Rinse well with cool water until no trace of the mask is left, then a cold compress.",
+      "why": "<b>Why thorough:</b> leftover enzyme and acid in the creases of the nose keeps working even after the client has left.",
+      "check": "No trace of the mask is left, including in the creases of the nose."
+    },
+    {
+      "title": "Protection and guidance",
+      "text": "A light, non-comedogenic cream and SPF 50. No extractions today. Go through the home routine sheet with the teenager.",
+      "check": "Light cream and SPF 50, no extractions, and the teenager has been through the home routine sheet."
+    }
+  ],
+  "after": {
+    "items": [
+      "48 hours: no sauna, strenuous exercise or very hot water",
+      "Do not press or squeeze spots",
+      "No acids, retinol or home exfoliation for 5 days",
+      "SPF every morning, for school too"
+    ],
+    "why": "<b>What to expect:</b> slight pink for an hour or two. No peeling, or very gentle peeling. The change, when it comes, is gradual and builds up over the course. Compare with photos."
+  },
+  "doctor": "Swelling, a rash or itching (a sign of allergy), burning that does not pass within 24 hours, acne that gets much worse or turns into painful lumps, or scars forming. Record it, photograph it and refer to a dermatologist.",
+  "series": {
+    "cards": [
+      [
+        "4–6 treatments",
+        "One every two weeks, planned around the school holidays"
+      ],
+      [
+        "Home routine",
+        "A gentle cleanser, a light cream and SPF. Simple enough for a teenager to stick to"
+      ]
+    ],
+    "why": "<b>Records you must keep:</b> product, time, warmth score, number of spots, and the parental consent in the file."
+  },
+  "tip": "UK prerequisites: England plans to bring this peel into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Before you offer it, see Working in England (1.23) at the front of the book. UK note: UK cosmetics may contain no more than 2% salicylic acid (most products). If the product contains salicylic acid (BHA), it must stay within that, and its UK safety report should cover professional use. A strong BHA peel (e.g. 14–30%) is not a compliant cosmetic in the UK. If in doubt, choose a product without BHA. With teenagers, the guidance is half the treatment. Explain simply why not to squeeze spots, and make her feel that this is her skin and not only her mum's concern. A teenager who understands why will cooperate.",
+  "glossary": [
+    [
+      "enzymes (papain, bromelain)",
+      "Proteins from fruits such as papaya, pineapple and pumpkin that break down the dead cells on the skin surface without acid. They work better with warmth."
+    ],
+    [
+      "BHA (salicylic acid)",
+      "An acid that dissolves in oil, so it gets into the pores and clears them from the inside. It also calms inflammation. Not to be used in pregnancy or while breastfeeding."
+    ],
+    [
+      "warming sensation (warming peel)",
+      "Products with enzymes or ingredients that create a slight warmth on the skin. Moderate warmth is part of how they work, but burning is not."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "patch test",
+      "Applying a little of the product to a small spot, usually near the jawline or behind the ear, and checking after 48 hours (or the manufacturer's time, if longer) that there is no redness, itching or swelling."
+    ],
+    [
+      "SPF 50",
+      "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "A strong acne medicine taken as tablets. It thins the skin, so no peels for six months after it."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Applied Sciences 2025, review of bromelain, ficin and papain",
+      "url": "https://mdpi-res.com/d_attachment/applsci/applsci-15-02637/article_deploy/applsci-15-02637.pdf"
+    },
+    {
+      "title": "Dermalogica, Professional exfoliation guide (enzyme times, never leave the client alone)",
+      "url": "https://education.dermalogica.co.uk/Content/docs/uk_TheDermalogicaProfessionalExfoliationGuide-31-05-2017.pdf"
+    },
+    {
+      "title": "Castillo & Keri 2018, Chemical peels in the treatment of acne (PMC6053170)",
+      "url": "https://europepmc.org/article/PMC/PMC6053170"
+    },
+    {
+      "title": "EU SCCNFP opinion on alpha-hydroxy acids (salon products up to 30%, pH 3.0)",
+      "url": "https://ec.europa.eu/health/archive/ph_risk/committees/sccp/documents/out121_en.pdf"
+    },
+    {
+      "title": "Dermalogica, Pro Power Peel training manual (contraindications, patch test, layers on neck and chest)",
+      "url": "https://education.dermalogica.co.uk/Content/docs/uk_pProPowerPeelTrainingManualp-07-01-2019.pdf"
+    }
+  ],
+  "purpose": "To clear and calm mild acne in teenagers and young women, with an enzyme mask with acids and only slight warmth.",
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Very superficial"
+    ],
+    [
+      "Skin types",
+      "All skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No peel"
+    ],
+    [
+      "Frequency",
+      "Every two weeks, 4–6 treatments"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Confusing warmth with burning",
+      "Pleasant warmth is normal. Burning or heat that rises quickly: remove it."
+    ],
+    [
+      "Leaving residue in the creases of the nose",
+      "Rinse thoroughly until no trace is left."
+    ],
+    [
+      "Not asking about fruit and latex allergy",
+      "Ask every new client, because fruit enzymes can trigger a reaction."
+    ],
+    [
+      "Treating a teenager without parental consent",
+      "The rule in this book: no acid peels under 14. From 14 to 18 only with signed parental consent. In England, 18 or over is proposed under the planned licensing scheme, so check the current position before treating anyone under 18."
+    ],
+    [
+      "Giving a teenager a complicated routine",
+      "A gentle cleanser, a light cream and SPF. Simple enough for her to stick to."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"The mask warms up a little, and that is part of the treatment. Every minute or two I will ask you how warm it feels.\""
+    ],
+    [
+      "During",
+      "\"How warm is it now, from 0 to 10? If it burns and is not just warm, tell me straight away.\""
+    ],
+    [
+      "After",
+      "\"No squeezing spots. A gentle cleanser, a light cream and SPF every morning, for school too.\""
+    ]
+  ]
+}

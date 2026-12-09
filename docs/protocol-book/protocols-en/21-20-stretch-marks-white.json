@@ -1,0 +1,265 @@
+{
+  "id": "21-20-stretch-marks-white",
+  "chapter": 21,
+  "chapterTitle": "Body: exfoliation, wraps, back treatments and body acne",
+  "number": "21.20",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Old stretch marks (white)",
+  "subtitle": "Care for [[white stretch marks]]: gentle exfoliation around them, moisture and massage for texture and feel. Honest expectations: the texture can improve, the mark stays.",
+  "tags": [
+    "Depth: skin surface only",
+    "45 minutes",
+    "All skin types",
+    "Every 3–4 weeks, with home care"
+  ],
+  "what": {
+    "text": "An old mark is a pale, thin, slightly sunken line. Its colour will not change much now. You can improve its texture and that of the skin around it, so that the step between the mark and the skin is softer to the touch and to the eye. The treatment: gentle exfoliation, moisture and massage.",
+    "why": "<b>Why only texture:</b> in an old mark the fibres deep in the skin have already changed, and a cosmetic product does not reach there. What you can do is soften the skin surface, add moisture and give it a more even look. Devices, needles and strong peels for old marks belong to another field, and are not part of this protocol."
+  },
+  "suits": [
+    "White or pale marks, older than about a year",
+    "A client who understands that this is about texture, not making them disappear",
+    "After pregnancy, a growth spurt or a change in weight",
+    "Fitzpatrick I–VI"
+  ],
+  "contra": {
+    "items": [
+      "Many stretch marks that have appeared suddenly, with no pregnancy, growth spurt or change in weight: refer her to her GP to have it checked",
+      "Wounds, an infection, sunburn or a rash on the area",
+      "[[eczema]] in a flare on the area",
+      "[[isotretinoin (e.g. Roaccutane)]] tablets (tablets for acne) now or in the last six months: no exfoliation"
+    ],
+    "why": "<b>Why:</b> even a gentle exfoliation removes a layer. On damaged or flaring skin it irritates.",
+    "adapt": [
+      "Pregnancy and breastfeeding: allowed, in the stricter column. No acids and no retinoids: moisture, gentle massage and a gentle sugar scrub (21.2) around the marks",
+      "Darker skin: pale marks stand out more. No brightening acids around them, because brightening the surrounding skin only increases the contrast",
+      "A client who asks for needles or devices: explain that they are not part of this treatment, and that needling for stretch marks is outside the scope of this book"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide by the {{form:body}} and the [[Fitzpatrick scale]]. When in doubt, the stricter column.",
+    "who": {
+      "s": "Pregnancy and breastfeeding, sensitive skin, darker skin, a first treatment.",
+      "m": "Normal skin, old marks.",
+      "r": "Thick skin, a client who has already had a body exfoliation with no reaction."
+    },
+    "rows": [
+      [
+        "Exfoliation",
+        "A gentle sugar scrub, around the marks",
+        "Sugar, or a body enzyme",
+        "A gentle body AHA, following 21.3"
+      ],
+      [
+        "Massage pressure",
+        "Light",
+        "Medium",
+        "Medium, with gentle kneading of the skin"
+      ],
+      [
+        "Products",
+        "Fragrance-free moisture",
+        "Moisture with hyaluronic acid or centella",
+        "As you choose, retinol only as a cosmetic body product"
+      ],
+      [
+        "Body retinol",
+        "No",
+        "Only a cosmetic body product, not in pregnancy",
+        "Only a cosmetic body product"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "3–4 weeks",
+        "3 weeks"
+      ],
+      [
+        "Number of treatments",
+        "3, then a review",
+        "4–6",
+        "4–6"
+      ]
+    ],
+    "why": "<b>Why:</b> on an old mark a stronger treatment does not make it disappear, it only raises the risk of irritation and a mark around it. So even the less strict column stays in a gentle range."
+  },
+  "prep": {
+    "cards": [
+      [
+        "In the consultation",
+        "What bothers her: the colour, the dip, or the feel. Explain what can be improved."
+      ],
+      [
+        "Before you start",
+        "A photo in the same lighting and at the same distance, with consent."
+      ]
+    ],
+    "why": "<b>Why ask what bothers her:</b> if only the colour bothers her, the treatment may not give her what she wants. Better that she knows this beforehand."
+  },
+  "equipment": [
+    "A body sugar scrub, or a gentle body enzyme or AHA",
+    "A moisturising product with hyaluronic acid or centella",
+    "A body oil or butter",
+    "A sheet and towels, warm damp towels",
+    "A camera and a photo consent form"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "body",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and the {{form:body}}, and signs the {{form:treatment-consent}}. In pregnancy and while breastfeeding she also fills in the {{form:pregnancy}}. Ask what bothers her most about the marks.",
+      "why": "<b>Why every time:</b> medicines, blood pressure, pregnancy and the state of the skin change from one visit to the next. The answers here decide whether you treat and in which column.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the \"when not to treat\" list applies, or the client is not sure and does not want to answer: do not treat today."
+    },
+    {
+      "title": "Talking about expectations",
+      "text": "Explain: the aim is better texture and feel, and a softer step between the mark and the skin. The colour and the dip will mostly stay.",
+      "why": "<b>Why:</b> most disappointment with treatments for old marks comes from expecting them to disappear.",
+      "check": "The client understands and agrees.",
+      "stop": "She expects the marks to disappear: do not start a course."
+    },
+    {
+      "title": "Exfoliating around the marks",
+      "text": "As in the table. Focus on the skin around the marks, and pass gently over them.",
+      "why": "<b>Why around them:</b> the skin around the mark is thicker and smoother. Softening it reduces the step between it and the mark.",
+      "check": "The skin is smooth, with no unusual redness.",
+      "stop": "Stinging or redness: remove the product."
+    },
+    {
+      "title": "Moisture and massage",
+      "text": "Apply the product and massage with the pressure from the table, in circles and with gentle kneading of the skin.",
+      "why": "<b>Why kneading:</b> gently lifting and rolling the skin brings blood to it and softens it.",
+      "check": "The skin is slightly pink and soft.",
+      "stop": "Pain or small bruises (blue marks): lighten the pressure."
+    },
+    {
+      "title": "Finishing layer",
+      "text": "Oil or butter on top, left on the skin.",
+      "why": "<b>Why:</b> the oil locks in the moisture.",
+      "check": "The skin is soft."
+    },
+    {
+      "title": "Home plan",
+      "text": "A daily massage with the product, and a gentle sugar scrub once a week around the marks.",
+      "why": "<b>Why:</b> the texture only holds when she keeps going.",
+      "check": "The client knows what to do."
+    }
+  ],
+  "after": {
+    "items": [
+      "A massage with moisturiser every day",
+      "A gentle exfoliation at home once a week, not on the same day as shaving",
+      "Sun protection: a tan makes white marks stand out"
+    ],
+    "why": "<b>Why no tanning:</b> the white mark does not tan, and the skin around it does. A tan increases the contrast."
+  },
+  "doctor": "Refer her to her GP for: many new marks that appear for no reason. A wound or infection on the mark. A client who wants treatment to change the colour or the dip: explain that this is a medical field, and refer her to a dermatologist for advice.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "4–6 treatments every 3–4 weeks, then a review with the photos."
+      ],
+      [
+        "Records you must keep",
+        "A photo at every visit, the products, the exfoliation, and what the client does at home."
+      ]
+    ],
+    "why": "<b>Why a review:</b> if the texture has not improved after the course, do not keep selling it."
+  },
+  "tip": "UK note: if you use the AHA option in the less strict column (21.3), it counts as a superficial peel, so the UK prerequisites in 21.3 apply to that step. Great Britain sets no limit on retinol in cosmetics; the EU and Northern Ireland limit face products to 0.3% retinol equivalent, and many UK products follow it. Tretinoin is prescription-only. Suggest the client touches the mark before and after the treatment. With old marks, the improvement, when there is one, is felt by the hand before it is seen by the eye, and that is what keeps her on the home plan.",
+  "glossary": [
+    [
+      "stretch marks",
+      "Lines in the skin that form when it stretches fast: in pregnancy, at puberty, with weight gain or loss. At first red or purple, and over time white and sunken."
+    ],
+    [
+      "white stretch marks",
+      "The late stage: the line is paler than the skin, thin and slightly sunken. Care improves texture and feel, but does not make it disappear."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "Prescription tablets for severe acne. The skin becomes thin, dry and easily injured, so during treatment and for six months after it, no peels, no extractions and no waxing."
+    ],
+    [
+      "eczema",
+      "A chronic inflammation of the skin with dryness, redness and itching. In a flare the skin is damaged, and you do not treat it."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and rarely burns."
+    ],
+    [
+      "AHA (alpha hydroxy acids)",
+      "A group of acids that loosen the bond between dead skin cells in the top layer. Lactic and mandelic acid belong to this group."
+    ]
+  ],
+  "purpose": "To soften the texture of old stretch marks and the skin around them, with honest expectations.",
+  "sources": [
+    "Review of stretch marks: red versus white, and what helps within cosmetic scope (PMC6615396)",
+    "EU Regulation 2024/996: the retinol limit in body products",
+    "Background research for the body chapter: body scrubs and wraps, contraindications, and no slimming or detox promises"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, with no acids"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks, with home care"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Promising the marks will disappear or regain colour",
+      "Texture and feel, and that is all."
+    ],
+    [
+      "A strong exfoliation on the mark",
+      "A gentle exfoliation around it, stroking over it."
+    ],
+    [
+      "Brightening the surrounding skin on darker skin",
+      "Brightening increases the contrast."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"With old marks we will work on feel and texture. The colour will not change much. Is that all right with you?\""
+    ],
+    [
+      "During",
+      "\"Touch it now. Can you feel the difference?\""
+    ],
+    [
+      "After",
+      "\"A massage every day, and sun protection in summer. A tan makes the marks stand out.\""
+    ]
+  ]
+}

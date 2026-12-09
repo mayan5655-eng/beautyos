@@ -1,0 +1,280 @@
+{
+  "id": "04-31-atopic-prone-between-flares",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.31",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Atopic-prone skin between flare-ups",
+  "subtitle": "A client prone to eczema whose skin is calm at the moment. A short treatment, rich in lipids, with no actives and no fragrance. Only on intact skin, and never during a flare-up.",
+  "tags": [
+    "Depth: skin surface only",
+    "40 minutes",
+    "Calm atopic skin",
+    "Every 4–6 weeks"
+  ],
+  "purpose": "To give skin prone to eczema moisture and lipids during a calm period, without setting off a flare-up.",
+  "glance": [
+    [
+      "Time",
+      "40 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Calm atopic, dry"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Every 4–6 weeks"
+    ],
+    [
+      "Level",
+      "Intermediate"
+    ]
+  ],
+  "what": {
+    "text": "[[atopic dermatitis]] (atopic eczema) is a skin disease: the barrier is weak from birth, the skin is dry and itchy, and there are periods of [[flare-up]] with redness, itching and scaling. A doctor diagnoses and treats the disease. The beauty therapist works only in calm periods, on intact skin, with products rich in [[emollients]], with no fragrance and no actives. The treatment is short, because a long time on the couch, heat and sweat can also bring on itching.",
+    "why": "<b>Why only between flare-ups:</b> during a flare-up the skin is broken and inflamed, and even a gentle product can burn and make it worse. In a calm period, lipids and moisture strengthen the barrier and can help the calm last longer."
+  },
+  "suits": [
+    "A client with diagnosed atopic eczema whose skin is calm at the moment",
+    "Very dry skin that tends to itch in winter",
+    "A client with a history of eczema in childhood and sensitive skin today",
+    "Pregnancy and breastfeeding, in the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "A flare-up: redness, itching, scaling, cracks or weeping on the face. Do not treat, and refer to a doctor",
+      "Skin broken from scratching, cracks or crusting: do not treat the area",
+      "Suspected infection (yellow crusts, weeping, pain that is getting worse) or small clustered blisters: refer to a doctor straight away",
+      "An active herpes sore: do not treat, and refer to a doctor the same day (or NHS 111), because with eczema herpes can spread over a large area"
+    ],
+    "why": "<b>Why herpes is serious here:</b> on atopic skin the herpes virus can spread over a large area and cause a serious infection. This needs a doctor straight away.",
+    "adapt": [
+      "A prescription cream for eczema (including steroids): she carries on as her doctor said. In the salon, do not apply anything over it or instead of it",
+      "Asthma or sensitivity to smells: no steam, no essential oils, a well-ventilated room",
+      "Pregnancy and breastfeeding: allowed, in the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "Every column is short and has no actives. The difference is in the length, the touch and the testing. Decide using the [[Fitzpatrick scale]] and how long it has been since the last flare-up. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "A flare-up in the last month, very dry skin, darker skin (Fitzpatrick IV–VI), pregnancy and breastfeeding, a first treatment.",
+      "m": "Calm for a few months, moderate dryness.",
+      "r": "Calm for a long time, has had this treatment with no reaction."
+    },
+    "rows": [
+      [
+        "Test for each product",
+        "On the inner forearm for 7–10 days",
+        "On the inner forearm for 7–10 days",
+        "A square on the jawline 48 hours before"
+      ],
+      [
+        "Cleansing",
+        "Oil or milk, once, lukewarm water",
+        "Oil or milk, once",
+        "Oil or milk, once"
+      ],
+      [
+        "Exfoliation, heat, extractions",
+        "None",
+        "None",
+        "None"
+      ],
+      [
+        "Touch",
+        "Resting hands",
+        "A short, light massage with oil",
+        "Light massage with oil"
+      ],
+      [
+        "Length",
+        "30 minutes",
+        "40 minutes",
+        "40 minutes"
+      ],
+      [
+        "Interval",
+        "6 weeks",
+        "4–6 weeks",
+        "4 weeks"
+      ]
+    ],
+    "why": "<b>Why no heat and no long massage:</b> heat and sweat are common itch triggers in eczema. And on darker skin, eczema and irritation sometimes leave marks ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask when the last flare-up was. A test for each product, following the table. If there is a flare-up on the day of the appointment, postpone."
+      ],
+      [
+        "Before you start",
+        "Consultation form. Ask about prescription creams, allergies, asthma, and what sets off her flare-ups."
+      ]
+    ],
+    "why": "<b>Why postpone on a flare-up day:</b> no cosmetic treatment suits skin in a flare-up, and that is exactly when she needs a doctor."
+  },
+  "equipment": [
+    "Fragrance-free cleansing oil or cleansing milk",
+    "Thermal spring water, soft pads",
+    "Serum with ceramides, cholesterol and fatty acids",
+    "Rich cream mask or colloidal oatmeal mask",
+    "Very rich fragrance-free cream (emollient), lip balm",
+    "Mineral sunscreen SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and check",
+      "text": "{{form:general}}, {{form:treatment-consent}} and {{form:skin-assessment}}. Check the whole face, the eyelids and the neck: redness, scaling, cracks, scratch marks.",
+      "why": "<b>Why the eyelids and neck too:</b> in eczema these are common areas, and they flare first.",
+      "check": "The skin is intact and calm, with no signs of a flare-up.",
+      "stop": "A flare-up, broken skin, herpes or suspected infection: do not treat, and refer to a doctor."
+    },
+    {
+      "title": "Gentle cleanse",
+      "text": "Cleansing oil or milk with your fingertips, removed with a soft pad and lukewarm water, not hot.",
+      "why": "<b>Why oil:</b> it cleanses without stripping the lipids that atopic skin is already short of.",
+      "check": "The skin is not tight after cleansing.",
+      "stop": "Itching or burning: thermal water, and stop cleansing."
+    },
+    {
+      "title": "Moisture and lipids",
+      "text": "Thermal water, and straight after it a barrier serum with ceramides, cholesterol and fatty acids, pressed in.",
+      "why": "<b>Why straight away:</b> on damp skin the lipids go in better and lock the moisture in.",
+      "check": "No stinging.",
+      "stop": "Stinging or itching: remove with lukewarm water."
+    },
+    {
+      "title": "Touch",
+      "text": "Following the table: resting hands, or a short, light massage with fragrance-free oil. No essential oils.",
+      "why": "<b>Why no essential oils:</b> they are among the common triggers of reactions on atopic skin.",
+      "check": "The skin is not reddening or itching.",
+      "stop": "Itching: stop the touch."
+    },
+    {
+      "title": "Mask",
+      "text": "A rich cream mask or a colloidal oatmeal mask, for the manufacturer's time. Lip balm on the lips while the mask is on.",
+      "why": "<b>Why oatmeal:</b> colloidal oatmeal soothes itching and is widely used in skincare for atopic skin.",
+      "check": "No itching under the mask.",
+      "stop": "Itching: remove with lukewarm water."
+    },
+    {
+      "title": "Finish",
+      "text": "A generous layer of a very rich cream and mineral sunscreen.",
+      "why": "<b>Why generous:</b> atopic skin needs much more lipid than it seems. A thin layer is absorbed and gone.",
+      "check": "The skin is soft and not itching."
+    },
+    {
+      "title": "Home advice",
+      "text": "Rich cream twice a day and after every wash, on skin that is still damp. A short, lukewarm shower. No fragranced products. If itching or redness starts: go back to the treatment her doctor gave her and do not add new products.",
+      "why": "<b>Why cream after every wash:</b> water strips lipids, and atopic skin does not replace them by itself.",
+      "check": "She knows what to do when a flare-up starts."
+    }
+  ],
+  "after": {
+    "items": [
+      "Rich cream twice a day and after every wash",
+      "Lukewarm water, a short shower",
+      "No fragranced products, essential oils or new products for the next week",
+      "Mineral sunscreen every morning",
+      "Signs of a flare-up: back to her doctor's treatment, not to new products"
+    ],
+    "why": "<b>Why no new products in a flare-up:</b> any new product on flaring skin can burn or cause a reaction, and blur the picture for the doctor."
+  },
+  "doctor": "Refer to a doctor at every flare-up, and especially when there are yellow crusts, weeping, pain, fever, or small clustered blisters. In that case refer straight away, because it can be an infection. Also refer when the skin does not calm down with the routine, when the eyelids flare, or when the client has been using steroids on her face for a long time.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 4–6 weeks, only in calm periods. In winter you can shorten the interval a little, because the skin is drier."
+      ],
+      [
+        "Records you must keep",
+        "When the last flare-up was, the test results, the products applied, the reaction, and what she uses on prescription."
+      ]
+    ],
+    "why": "<b>Why record flare-ups:</b> if she flares again and again after a treatment, you need to find out what in the treatment is setting it off."
+  },
+  "tip": "Ask her what helps her in a flare-up. Clients with eczema have lived with this skin for years, and usually know better than you what is tolerated and what is not. Build the treatment on what she already knows.",
+  "glossary": [
+    [
+      "atopic dermatitis (atopic eczema)",
+      "A chronic skin disease with a weak barrier, dryness and itching, and periods of flare-up. A doctor diagnoses and treats it."
+    ],
+    [
+      "flare-up",
+      "A period when the eczema is active: redness, itching, scaling and sometimes weeping. No cosmetic treatment is done at this time."
+    ],
+    [
+      "emollients",
+      "Creams and ointments rich in lipids that soften the skin and strengthen the barrier."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after inflammation or irritation."
+    ]
+  ],
+  "mistakes": [
+    [
+      "Treating on a flare-up day because she is here anyway",
+      "Postpone and refer to a doctor."
+    ],
+    [
+      "Massage oil with essential oils",
+      "Oil with no fragrance and no essential oils."
+    ],
+    [
+      "A warm mask so the cream goes in",
+      "No heat."
+    ],
+    [
+      "Applying products over a prescription cream",
+      "Nothing over it and nothing instead of it."
+    ],
+    [
+      "Missing a herpes sore",
+      "Check and postpone, and with clustered blisters refer straight away."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Your skin is calm right now, and that is the right time. Today only lipids and moisture, with no actives at all.\""
+    ],
+    [
+      "During",
+      "\"If any itching starts, even a little, tell me and I will stop.\""
+    ],
+    [
+      "After",
+      "\"Rich cream after every wash. And if a flare-up starts, go back to your doctor's treatment, not to a new product.\""
+    ]
+  ],
+  "sources": [
+    "DermNet: atopic dermatitis, flare-ups and complications",
+    "DermNet: sensitive skin and triggers",
+    "American Academy of Dermatology (AAD): care for dry skin",
+    "Training guides from professional skincare companies: treatment for eczema-prone skin in a calm period (background research, no wording copied)"
+  ],
+  "reviewed": null
+}

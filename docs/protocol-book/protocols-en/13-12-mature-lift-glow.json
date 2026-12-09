@@ -1,0 +1,265 @@
+{
+  "id": "13-12-mature-lift-glow",
+  "chapter": 13,
+  "chapterTitle": "Special client groups",
+  "number": "13.12",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Lift and glow for mature skin",
+  "subtitle": "For mature skin that has lost firmness and glow: gentle exfoliation, a soft sculpting massage, red light and a hydrating mask. A fresher, more even look, with no promise of a lift.",
+  "tags": [
+    "Depth: skin surface and superficial muscles",
+    "60–75 minutes",
+    "Mature skin",
+    "Series: 6 treatments"
+  ],
+  "what": {
+    "text": "Three parts that work together: a soft sculpting massage (12.2) that relaxes and brings blood to the skin, red [[LED]] light that affects the activity of skin cells without heat, and layers of moisture that plump the skin. Before all of them, a gentle enzyme exfoliant.",
+    "why": "<b>What is known, and how far:</b> studies of red light show a modest to noticeable improvement in wrinkles, texture and redness, but the devices and doses differ and cannot always be compared. Massage gives a more defined look for a short time. No cream or cosmetic treatment truly lifts sagging skin, and that is how you explain it to the client."
+  },
+  "suits": [
+    "Dull mature skin, with fine lines and mild laxity",
+    "A client who wants a refreshing series before an event or at the change of season",
+    "Relatively sensitive skin, because red light does not heat or exfoliate",
+    "Pregnancy: only after a talk, and no LED. Massage and moisture only"
+  ],
+  "contra": {
+    "items": [
+      "Taking medicines that increase [[light sensitivity]], or a condition in which the skin reacts to light: no LED",
+      "Epilepsy triggered by flashing light: no LED",
+      "Active cancer treatment: no LED and no sculpting massage. Move to 13.21",
+      "An injection in the face in the last few weeks: do not massage the area until the time the doctor gave the client",
+      "A spot that has changed, an active herpes sore, an infection or an open wound: do not treat, and refer her as needed",
+      "LED or any device in pregnancy: no. After a talk, gentle massage and moisture only"
+    ],
+    "why": "<b>Why:</b> light on skin that is sensitive to light can cause a burn or a rash. In pregnancy the book rules out every device, even where the research on red light looks safe, because there is not enough information on pregnant women.",
+    "adapt": [
+      "[[melasma]] or a strong tendency to pigmentation marks: no LED, because visible light too can make melasma worse. Massage and moisture only",
+      "Retinol at home: do not apply it before the light, because light breaks it down",
+      "Anticoagulants or very thin skin: a very soft massage, with no kneading",
+      "Darker skin: in the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "The massage and moisture suit almost everyone. The LED needs checking. Decide on the group by the [[Fitzpatrick scale]], her medicines and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI) or a tendency to marks, very thin skin, anticoagulants, sensitive skin, pregnancy.",
+      "m": "Fair to medium mature skin, with no light sensitivity and no pigmentation marks.",
+      "r": "Thick, stable mature skin that has already had a series like this with no unusual reaction."
+    },
+    "rows": [
+      [
+        "Exfoliation",
+        "A short enzyme, or none. In pregnancy: none",
+        "Enzyme",
+        "Enzyme"
+      ],
+      [
+        "Massage",
+        "Soft, no kneading",
+        "Soft sculpting",
+        "Medium sculpting"
+      ],
+      [
+        "LED",
+        "Only after a [[light patch test]]. Not with melasma and not in pregnancy",
+        "As the manufacturer directs, for the short time at a first treatment",
+        "As the manufacturer directs"
+      ],
+      [
+        "Mask",
+        "Hydrating and calming",
+        "Hydrating",
+        "Hydrating or firming"
+      ],
+      [
+        "Interval",
+        "Once every two weeks",
+        "Once a week",
+        "Once a week"
+      ]
+    ],
+    "why": "<b>Why:</b> visible light can make pigmentation marks worse on darker skin and with melasma. Thin skin and anticoagulants do not tolerate pressure. All the device settings follow the manufacturer's instructions and your certification, and you always start from the lowest."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask about medicines (some increase light sensitivity), epilepsy, recent injections and pregnancy. Ask her not to apply retinol the evening before."
+      ],
+      [
+        "Before the LED",
+        "A [[light patch test]] as the manufacturer directs, at the first treatment."
+      ]
+    ],
+    "why": "<b>Why a test:</b> a reaction to light cannot always be predicted. A small area saves a reaction over the whole face."
+  },
+  "equipment": [
+    "A gentle cleanser and an enzyme exfoliant",
+    "A massage oil or cream",
+    "A professional LED device with red light, intended for cosmetic use",
+    "Protective eyewear for the client and for you",
+    "A hydrating serum and a hydrating mask",
+    "Moisturiser and sunscreen"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Talk and forms",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. At a first treatment, complete the {{form:skin-assessment}}. Ask about medicines, epilepsy, injections, pregnancy and melasma.",
+      "why": "<b>Why all the questions:</b> each of them takes away part of the treatment: the LED, the massage, or both.",
+      "check": "It is clear which parts are allowed for her.",
+      "stop": "Something on the \"when not to treat\" list, or a pregnancy that has not been talked through."
+    },
+    {
+      "title": "Cleansing and exfoliation",
+      "text": "Gentle cleansing, then an enzyme exfoliant as in the table. Remove with a lukewarm towel, using pressing movements.",
+      "why": "<b>Why exfoliate:</b> a dull layer of dead cells hides the glow and gets in the way of the products that follow.",
+      "check": "The skin is smooth.",
+      "stop": "Burning: remove it at once."
+    },
+    {
+      "title": "Soft sculpting massage",
+      "text": "A massage as in 12.2, at the strength in the table: the chewing muscle, the jawline, the cheeks and the forehead, finishing with downward strokes on the neck.",
+      "illustration": "face-passes.svg",
+      "why": "<b>Why soft:</b> in mature skin the tissue is less elastic. Firm pressure adds no lift and leaves marks.",
+      "check": "The skin takes on an even colour.",
+      "stop": "A bruise or red dots: lighten the pressure at once."
+    },
+    {
+      "title": "Red LED light",
+      "text": "Clean the oil off the face, put protective eyewear on the client and on yourself, and switch on as the manufacturer and your certification direct, for the short time at a first treatment. In pregnancy and with melasma, skip this step.",
+      "why": "<b>Why clean off the oil:</b> a layer of oil scatters the light. Protective eyewear always, because strong light at close range harms the eyes.",
+      "check": "The client is comfortable, and her eyes are protected.",
+      "stop": "Heat, burning, unusual redness or a headache: switch the device off."
+    },
+    {
+      "title": "Hydrating mask",
+      "text": "A hydrating serum, with a mask over it as in the table.",
+      "why": "<b>Why at the end:</b> after exfoliation and massage the skin takes up moisture well, and this is what gives the plump look.",
+      "check": "The layer is even, and the skin looks plump and moist."
+    },
+    {
+      "title": "Moisture and protection",
+      "text": "Moisturiser and sunscreen. Explain what to expect from the series and what not to expect.",
+      "why": "<b>Why explain again:</b> expecting a lift that will not come leads to disappointment. Expecting a fresh, even look is met.",
+      "check": "The skin is fresh and moist."
+    }
+  ],
+  "after": {
+    "items": [
+      "Sunscreen every morning",
+      "Retinol at home only in the evening, and not before the LED at the next treatment",
+      "There may be mild redness from the massage, which passes within an hour"
+    ],
+    "why": "<b>Why sun protection:</b> the series improves texture and glow, and sun without protection undoes this quickly."
+  },
+  "doctor": "Refer her to a doctor if there is redness, a rash or blisters after the light, a headache or a disturbance in vision after the treatment, bruises that do not fade, or a spot that has changed.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "A series of 6 treatments at the interval in the table, then once a month."
+      ],
+      [
+        "Records you must keep",
+        "At every treatment: the LED settings as the manufacturer directs, the time, the areas, the strength of the massage and how the skin reacted. A photo in the same lighting, only with written consent."
+      ]
+    ],
+    "why": "<b>Why record the device:</b> at the next treatment you increase only on the basis of what happened at the last one, and without records you cannot know what you did."
+  },
+  "tip": "UK prerequisites: England plans to bring the red light step in this treatment into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Before you offer it, see Working in England (1.23) at the front of the book. Take photos at the start and the end of the series in the same lighting and from the same angle, with no make-up. The change in glow and texture is subtle, and a client who sees it in the photos goes on to maintenance.",
+  "glossary": [
+    [
+      "LED",
+      "Lamps that give out light of a single colour, with almost no heat. Red light is considered calming and supports renewal. Settings as the manufacturer directs only."
+    ],
+    [
+      "light sensitivity",
+      "A condition in which the skin reacts to light with redness, burning or marks. It can come from an illness or from medicines."
+    ],
+    [
+      "light patch test",
+      "Shining the light on a small area before the first treatment, as the manufacturer directs, to see that the skin does not react."
+    ],
+    [
+      "melasma",
+      "Brown patches, usually symmetrical, on the cheeks, forehead and upper lip. Linked to hormones, sun and light, and made worse by heat and irritation. In pregnancy it is also called the \"mask of pregnancy\"."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and tends to get marks after irritation."
+    ]
+  ],
+  "purpose": "To give mature skin a fresher, more even and plumper look by combining massage, red light and moisture, without promising a lift.",
+  "sources": [
+    "A review of LED light therapy for the skin (PMC11049838) and the American Academy of Dermatology page on red light",
+    "A study of red light safety (PMC10309024) and the American Academy of Dermatology: visible light can make melasma worse",
+    "Training booklets from professional skincare brands: pregnancy as a contraindication for all electrical devices, also for a pregnant therapist (background research)",
+    "A small pilot study of facial massage (PMC9907650) and the American Academy of Dermatology page on skin laxity"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "60–75 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface and superficial muscles"
+    ],
+    [
+      "Skin types",
+      "Mature"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a talk, and no LED"
+    ],
+    [
+      "Frequency",
+      "A series of 6"
+    ],
+    [
+      "Level",
+      "Experienced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "LED in pregnancy \"because it is only light\"",
+      "No devices at all in pregnancy."
+    ],
+    [
+      "LED on melasma",
+      "Skip it. Visible light can make it worse."
+    ],
+    [
+      "Promising a lift",
+      "A fresher, more even, plumper look."
+    ],
+    [
+      "Working without protective eyewear",
+      "For the client and for you, at every treatment."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"The series will improve the glow and the texture. It does not truly lift sagging skin, and I would rather tell you that now.\""
+    ],
+    [
+      "During",
+      "\"Now the light. It does not heat. Your eyes are covered, tell me if anything is uncomfortable.\""
+    ],
+    [
+      "After",
+      "\"Sunscreen every morning, and retinol only in the evening. We will take photos again at the end of the series and compare.\""
+    ]
+  ]
+}

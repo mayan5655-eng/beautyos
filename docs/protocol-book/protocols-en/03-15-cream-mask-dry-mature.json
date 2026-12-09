@@ -1,0 +1,258 @@
+{
+  "id": "03-15-cream-mask-dry-mature",
+  "chapter": 3,
+  "chapterTitle": "Classic facials (building blocks)",
+  "number": "3.15",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Cream mask for dry and mature skin",
+  "subtitle": "A rich, nourishing mask at the end of the treatment, for dry, tight and mature skin. Remove it gently, without a hot towel, and leave a thin layer behind.",
+  "tags": [
+    "Depth: skin surface only",
+    "15–20 minutes",
+    "Dry and mature skin",
+    "Within a treatment"
+  ],
+  "what": {
+    "text": "A cream mask rich in nourishing lipids (such as plant butters, oils and ceramides). You apply a generous layer, leave it on according to the manufacturer's instructions, and remove the excess with lukewarm sponges. Whatever is left, you massage in.",
+    "why": "<b>Why it works:</b> dry skin lacks lipids, not only water. The lipids in the mask make up what is missing in the [[skin barrier]] and slow water loss. Mature skin produces less oil, so it feels tight and benefits especially from a mask like this."
+  },
+  "suits": [
+    "Dry skin: tight, rough, flakes easily",
+    "Mature skin and skin in the menopause",
+    "Sensitive, dry skin, with a fragrance-free mask",
+    "Winter, or after exposure to wind and cold",
+    "Darker skin (types IV–VI on the [[Fitzpatrick scale]]) and pregnancy"
+  ],
+  "contra": {
+    "items": [
+      "An active herpes sore (cold sore on the lip): postpone until it has fully healed",
+      "Infected skin, an open wound or a rash you cannot identify: do not treat, and refer to a doctor",
+      "A mole or spot that has changed in shape, colour or size: do not touch it, and refer to a doctor",
+      "A known allergy to an ingredient in the mask: choose a different mask"
+    ],
+    "why": "<b>Why:</b> a rich mask stays on the skin for a long time, and an ingredient the client is sensitive to has time to cause a reaction.",
+    "adapt": [
+      "Oily skin or skin prone to blockages: no rich mask over the whole face. Only on the dry areas (zoned mask, 3.13)",
+      "A rash around the mouth, nose or eyes that gets worse with creams: do not apply a rich mask in that area, and refer to a doctor"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group using the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Dry, sensitive skin, thin skin, [[rosacea]] with dryness, pregnancy and breastfeeding.",
+      "m": "Dry or mature skin with no sensitivity.",
+      "r": "Very dry, thick skin."
+    },
+    "rows": [
+      [
+        "Fragrance in the mask",
+        "None",
+        "Preferably none",
+        "Your choice"
+      ],
+      [
+        "Amount",
+        "A medium layer",
+        "Generous",
+        "Generous"
+      ],
+      [
+        "Warming the mask",
+        "No",
+        "Following the manufacturer",
+        "Following the manufacturer"
+      ],
+      [
+        "Removal",
+        "Lukewarm sponges, pressing",
+        "Lukewarm sponges",
+        "Lukewarm sponges, then massage in what is left"
+      ],
+      [
+        "Time",
+        "Following the manufacturer",
+        "Following the manufacturer",
+        "Following the manufacturer"
+      ]
+    ],
+    "why": "<b>Why no warmth on sensitive skin:</b> heat dilates blood vessels and increases redness. In rosacea it makes the skin worse, even when the skin is dry."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Beforehand",
+        "Have the mask, brush and lukewarm sponges ready. If the manufacturer recommends warming the mask, follow the instructions."
+      ],
+      [
+        "An older client",
+        "Make sure she is comfortable lying down: a pillow under the knees or the back of the neck."
+      ]
+    ],
+    "why": "<b>Why a pillow:</b> a client whose back is uncomfortable does not relax, and a calming mask needs a relaxed client."
+  },
+  "equipment": [
+    "Rich cream mask chosen from the skin analysis",
+    "Wide mask brush",
+    "Sponges and lukewarm water",
+    "Hydrating serum to go underneath, if suitable",
+    "Timer"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, forms and skin analysis",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. At the first treatment you complete the {{form:skin-assessment}} together. Ask: does your skin feel tight after a shower? Does it flake? Does anything sting?",
+      "why": "<b>Why:</b> most problems happen because nobody asked. Medication, pregnancy and sensitivities change, so you ask at every visit, not only the first.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the \"when not to treat\" list applies: do not start, and offer an alternative or another date."
+    },
+    {
+      "title": "A hydrating layer underneath",
+      "text": "On clean, slightly damp skin, a hydrating serum (such as [[hyaluronic acid]]) chosen from the skin analysis.",
+      "why": "<b>Why serum first:</b> the serum adds water, and the rich mask seals it into the skin. Dry skin needs both.",
+      "check": "The skin is moist and covered with serum.",
+      "stop": "The serum stings: remove it and switch to a calming one."
+    },
+    {
+      "title": "Application",
+      "text": "With a wide brush, a generous, even layer over the face, neck and décolletage. Not on the eyelids and not on the lips. Under the eyes only if the manufacturer allows it: a thin layer, and not close to the lashes.",
+      "illustration": "face-passes.svg",
+      "why": "<b>Why the neck too:</b> the skin there is thin and dries quickly, and it is often forgotten.",
+      "check": "The layer is even and the client is comfortable.",
+      "stop": "Itching or burning: remove at once."
+    },
+    {
+      "title": "Waiting",
+      "text": "Set a timer following the manufacturer. Meanwhile, a hand massage (3.24) or the neck and shoulders.",
+      "why": "<b>Why:</b> a cream mask does not dry on the skin, so this is a good time for calming touch.",
+      "check": "The mask has partly absorbed and the skin looks plumper.",
+      "stop": "Redness or stinging: remove it."
+    },
+    {
+      "title": "Gentle removal",
+      "text": "Remove the excess with lukewarm sponges, pressing and gliding lightly. No hot towel. Leave a thin layer and massage it in.",
+      "why": "<b>Why no hot towel:</b> heat and rubbing also remove the lipids the mask has just given, and irritate dry skin.",
+      "check": "The skin is soft and moist, without a thick greasy layer.",
+      "stop": "The skin reddens from the removal: stop wiping and leave what is left."
+    },
+    {
+      "title": "Finish",
+      "text": "Eye cream, a rich moisturiser and sunscreen (3.22).",
+      "why": "<b>Why protection for dry skin too:</b> sun dries the skin and speeds up ageing, which is exactly what the treatment set out to repair.",
+      "check": "The skin is moisturised and protected."
+    }
+  ],
+  "after": {
+    "items": [
+      "At home: lukewarm water, not hot, and a gentle cleanser that does not foam much",
+      "Moisturiser on skin that is still damp after cleansing, several times a day if needed",
+      "A humidifier at home in winter, if the room is dry",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why on damp skin:</b> the American Academy of Dermatology recommends applying moisturiser to damp skin, because it seals in the water on the skin."
+  },
+  "doctor": "Refer to a doctor if: there is dryness with cracks, an itchy rash or scaling that does not improve with good skincare (suspected eczema or psoriasis). A rash around the mouth, nose or eyes gets worse with creams. A mole or spot has changed.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "In every treatment for dry skin, and especially in winter."
+      ],
+      [
+        "Records you must keep",
+        "The mask, the serum underneath, and how the skin felt afterwards (soft, tight, red)."
+      ]
+    ],
+    "why": "<b>Why ask how it felt:</b> with dry skin, how it feels matters as much as how it looks. \"Less tight\" is a result."
+  },
+  "tip": "Ask an older client what she puts on at night. Often one mask a month does less than a rich night cream she starts using because of the treatment.",
+  "glossary": [
+    [
+      "skin barrier",
+      "The top layer of the skin, which keeps water in and irritants out. When it is damaged the skin stings, reddens and dries out."
+    ],
+    [
+      "hyaluronic acid",
+      "A humectant the skin makes itself. It holds a lot of water and gives the skin a plump, fresh look. It is not an exfoliating acid."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ]
+  ],
+  "purpose": "To give dry skin back its lipids and comfort, and to leave it soft and supple at the end of the treatment.",
+  "sources": [
+    "American Academy of Dermatology: dry skin and dry lips",
+    "Public treatment guides from international professional skincare companies (structure and order of steps only, no wording copied)",
+    "A comparison of more than 15 openly published professional protocols: the classic treatment order and usual timings"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "15–20 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Dry, mature"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed"
+    ],
+    [
+      "Frequency",
+      "Within a treatment"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Removing with a hot towel",
+      "Lukewarm sponges, and leave a thin layer."
+    ],
+    [
+      "A rich mask over the whole face on combination skin",
+      "Only on the dry areas."
+    ],
+    [
+      "Skipping the serum underneath",
+      "Dry skin needs both water and lipids."
+    ],
+    [
+      "Forgetting the neck",
+      "The mask carries on down the neck and décolletage."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Your skin is thirsty for lipids. I am going to put on a rich mask, and you can rest.\""
+    ],
+    [
+      "During",
+      "\"I am not washing all of it off. What is left will soak into your skin.\""
+    ],
+    [
+      "After",
+      "\"At home, moisturiser straight after the shower, while your skin is still damp.\""
+    ]
+  ]
+}

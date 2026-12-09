@@ -1,0 +1,297 @@
+{
+  "id": "15-35-ingrown-hair-treatment",
+  "chapter": 15,
+  "chapterTitle": "Waxing and sugaring",
+  "number": "15.35",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Treating ingrown hairs",
+  "subtitle": "A beauty treatment for hairs that have grown back into the skin after shaving or waxing: gentle exfoliation, warmth, and freeing only a hair whose loop is already above the skin. No digging.",
+  "tags": [
+    "Depth: skin surface",
+    "30–45 minutes",
+    "All skin types",
+    "A course as needed"
+  ],
+  "what": {
+    "text": "A hair that has been cut or broken comes out with a sharp tip, and sometimes it curls and grows back into the skin ([[ingrown hair]]). The skin reacts to it as it would to a splinter: a red bump, sometimes pus, and on darker skin a mark. The treatment softens the skin, exfoliates gently, and frees only hairs whose loop can already be seen above the skin.",
+    "why": "<b>Why no digging:</b> a hair that is still under the skin will come out on its own when the skin above it sheds. Digging opens a wound, lets bacteria in and leaves a mark ([[PIH]]) or a scar."
+  },
+  "suits": [
+    "Bumps after shaving or waxing on the legs, bikini line, underarms or beard",
+    "Thick, curly hair",
+    "Darker skin, in the stricter column",
+    "Men with [[shaving bumps (pseudofolliculitis)]]"
+  ],
+  "contra": {
+    "items": [
+      "A large, painful, warm bump, a lot of pus or spreading redness: do not touch it, and refer her to her GP",
+      "A tendency to raised scars (keloid): do not free hairs, only gentle exfoliation and guidance, and refer her",
+      "Open wounds on the area: do not treat",
+      "[[isotretinoin (e.g. Roaccutane)]] now or in the last six months, or prescription [[retinoids]] on the area: no exfoliation and no freeing of hairs"
+    ],
+    "why": "<b>Why:</b> a deep infection or an abscess is no longer a cosmetic ingrown hair. Touching it spreads the infection.",
+    "adapt": [
+      "Darker skin: no strong exfoliation, no squeezing, and mainly home care",
+      "The bikini area: for a suitable peel, see 15.36",
+      "Pregnancy: enzyme or gentle exfoliation only, no acids"
+    ]
+  },
+  "adjust": {
+    "intro": "First decide which group the client belongs to, by the [[Fitzpatrick scale]], the consultation form and what you see on the area. When in doubt, work in the stricter column. The first treatment always starts with care, in every column.",
+    "who": {
+      "s": "Darker skin ([[Fitzpatrick scale]] IV–VI), thin or sensitive skin, a tendency to marks or ingrown hairs, [[rosacea]] or [[capillaries]], pregnancy, and a client having her first wax.",
+      "m": "Fair to medium skin (Fitzpatrick II–III), with no particular sensitivity, who has been waxed before with no unusual reaction.",
+      "r": "Thick skin, a regular waxing client whose records you have, with no reaction at all in the past."
+    },
+    "rows": [
+      [
+        "Exfoliation in the treatment",
+        "Gommage or a gentle enzyme exfoliant",
+        "Enzyme",
+        "Enzyme, or a gentle acid as the manufacturer says"
+      ],
+      [
+        "Warm compress",
+        "Lukewarm and short",
+        "Warm",
+        "Warm"
+      ],
+      [
+        "Freeing hairs",
+        "Only a loop that clearly stands out, and just a few",
+        "Only a loop above the skin",
+        "Only a loop above the skin"
+      ],
+      [
+        "Number of hairs per treatment",
+        "A few",
+        "As many as are ready",
+        "As many as are ready"
+      ],
+      [
+        "Interval between treatments",
+        "At least two weeks",
+        "Two weeks",
+        "One to two weeks"
+      ],
+      [
+        "Restrictions afterwards",
+        "Two days with no shaving on the area, sun protection",
+        "Two days with no shaving on the area",
+        "One day with no shaving on the area"
+      ]
+    ],
+    "why": "<b>Why:</b> every pull irritates the skin. On darker skin irritation leaves a mark ([[PIH]]), on thin skin it lifts the skin, and on sensitive skin it stays red for days. So start gently, and step up only after you have seen how the skin reacted."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her not to shave the area for a few days beforehand, and not to try to get the hairs out herself."
+      ],
+      [
+        "Before you start",
+        "Look under a magnifying lamp and tell apart a trapped hair, a loop already above the skin, and an inflamed bump."
+      ]
+    ],
+    "why": "<b>Why tell them apart:</b> only a loop above the skin can be freed without a wound. Everything else gets exfoliation, warmth and time."
+  },
+  "equipment": [
+    "Magnifying lamp",
+    "An enzyme exfoliant or a gentle gommage",
+    "A warm compress and towels",
+    "Fine-tipped tweezers or a needle, sterilised or single-use",
+    "Gloves, skin antiseptic",
+    "A cold compress and a soothing product"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "hair-removal",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and the {{form:hair-removal}}, and signs the {{form:treatment-consent}}. Ask how she removes hair at home, and when.",
+      "why": "<b>Why every time:</b> medicines, creams and the condition of the skin change from visit to visit. A new retinoid or acne tablets turn a normal wax into skin lifting.",
+      "check": "The form is complete and signed, and there is nothing from the \"when not to treat\" list.",
+      "stop": "The client is starting an acne medicine, is using a prescription product on the area, or is not sure what she is taking: no exfoliation and no freeing of hairs today."
+    },
+    {
+      "title": "Assessment",
+      "text": "Under the lamp: hairs that show as a dark line under the skin, loops that have already come out, inflamed bumps, and marks.",
+      "why": "<b>Why write down the type:</b> it decides what you do in each spot, and at the next appointment you can see whether there is improvement.",
+      "check": "You know which hairs can be freed.",
+      "stop": "A large, painful, warm bump or a lot of pus: do not touch it, and refer her."
+    },
+    {
+      "title": "Cleansing and antisepsis",
+      "text": "Wash your hands and put on disposable gloves. Clean the area with [[skin antiseptic]] and wait for it to dry completely.",
+      "why": "<b>Why antisepsis:</b> before you put a tool under a loop, the skin must be clean, so that you do not push bacteria into the follicle.",
+      "check": "The skin is clean and dry, with no cream, deodorant or sweat on it.",
+      "stop": "You see an open wound, a rash, warts or spots with pus: skip the spot, and if it is spread over the whole area, do not treat today."
+    },
+    {
+      "title": "Gentle exfoliation",
+      "text": "Enzyme exfoliant or gommage, as in the table and as the manufacturer says.",
+      "why": "<b>Why exfoliate:</b> dead cells close the opening of the follicle and the hair gets trapped. Gentle exfoliation clears its way out.",
+      "check": "The skin is soft, with no burning.",
+      "stop": "Stinging: remove at once with lukewarm water."
+    },
+    {
+      "title": "Warmth",
+      "text": "A warm compress for a few minutes, as in the table.",
+      "why": "<b>Why warmth:</b> the skin softens and the loops stand out more, so they are easy to free with no pressure.",
+      "check": "The skin is soft and the loops can be seen."
+    },
+    {
+      "title": "Freeing the loops",
+      "text": "Only a hair whose loop is already above the skin: slide the tip of the sterilised tool under the loop and lift the end out. Do not pluck and do not dig.",
+      "why": "<b>Why not pluck:</b> the hair needs to grow outwards. Plucking leaves an empty follicle that blocks again, and digging makes a wound that leaves a mark.",
+      "check": "The end has come out with no blood.",
+      "stop": "You would have to press or dig to reach it: leave the hair."
+    },
+    {
+      "title": "Antiseptic and calming",
+      "text": "Apply antiseptic, a cold compress and a soothing product.",
+      "why": "<b>Why cold:</b> it brings down the redness and swelling around the bumps.",
+      "check": "The redness is going down."
+    },
+    {
+      "title": "Home care guidance",
+      "text": "Explain: gentle exfoliation regularly, moisturiser, no squeezing and no digging. If she shaves: a clean blade, in the direction of growth, not too close. If it keeps coming back, think about changing method (15.1).",
+      "why": "<b>Why change method:</b> according to DermNet and the NHS, when shaving causes ingrown hairs, changing method is one of the steps that helps.",
+      "check": "The client knows what to do at home."
+    }
+  ],
+  "after": {
+    "items": [
+      "No squeezing, no digging and no getting hairs out yourself",
+      "A warm compress at home on the bumps",
+      "Gentle exfoliation a few times a week, as recommended",
+      "Moisturise every day",
+      "Loose clothing over the area"
+    ],
+    "why": "<b>Why no squeezing:</b> most marks and scars come from trying to get the hair out yourself, not from the hair itself."
+  },
+  "doctor": "Refer her to her GP, or NHS 111 if it is urgent, if you see: a lot of pus, spreading redness or heat (possible infection). Deep, painful lumps. Scars or a tendency to raised scars. Bumps that do not improve despite treatment and guidance.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every one to two weeks as in the table, until there is improvement, then maintenance as needed."
+      ],
+      [
+        "Records you must keep",
+        "At every treatment: the area, the type of exfoliation, how many hairs were freed, how the skin reacted and what you recommended for home. The number of bumps in each area, and a photo in the same lighting, with consent."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> at the next treatment you will know what the skin tolerated and what irritated it. If there is a complaint, the records are what protect you."
+  },
+  "tip": "Ask how the client removes hair at home, and ask her to show you. Often the problem is an old blade or shaving against the direction of growth, and one change at home is worth more than any treatment in the salon.",
+  "glossary": [
+    [
+      "ingrown hair",
+      "A hair whose tip curls and grows back into the skin instead of coming out. It causes a red bump, sometimes with pus, and on darker skin a mark as well."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, inflammation or injury to the skin. Common on darker skin and can last for months."
+    ],
+    [
+      "shaving bumps (pseudofolliculitis)",
+      "Red bumps on the beard and neck, when curly hairs grow back into the skin after a close shave."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "An oral medicine for severe acne. It dries and thins the skin all over the body, even where no change can be seen."
+    ],
+    [
+      "retinoids",
+      "Vitamin A ingredients that speed up skin renewal: retinol in cosmetics, and stronger prescription products. Skin using them is thinner, and wax can lift it."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ],
+    [
+      "capillaries",
+      "Very fine blood vessels that show through the skin as red or purple lines, on the face or legs."
+    ],
+    [
+      "skin antiseptic",
+      "A product that removes bacteria from the surface of the skin before the treatment. Apply it and wait for it to dry completely before you start."
+    ]
+  ],
+  "purpose": "To ease ingrown hairs and prevent new ones, without opening a wound or leaving a mark.",
+  "sources": [
+    "DermNet on shaving bumps, and the NHS on ingrown hairs",
+    "Medical papers on infections after waxing and threading: warts, molluscum and folliculitis (abstracts 26203322, 33911422)",
+    "Professional manufacturers' waxing guides (background research only, no wording copied): hard versus soft wax, testing the temperature on the wrist, supporting the skin"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "30–45 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "A course as needed"
+    ],
+    [
+      "Level",
+      "Experienced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Digging for a trapped hair",
+      "Leave it. Exfoliation, warmth and time."
+    ],
+    [
+      "Plucking the hair once it has been freed",
+      "Just lift the end out and leave it to grow."
+    ],
+    [
+      "Touching a painful, warm bump",
+      "This is no longer an ingrown hair. Refer her to her GP."
+    ],
+    [
+      "Not asking how she shaves",
+      "Ask, and correct her habits at home."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Tell me how you remove hair at home and when. That is usually where it starts.\""
+    ],
+    [
+      "During",
+      "\"I am only freeing hairs that have already come out a little. The rest are better not dug out, they will come out on their own.\""
+    ],
+    [
+      "After",
+      "\"At home, a warm compress and gentle exfoliation, and no squeezing. If anything swells up and hurts, see your GP.\""
+    ]
+  ]
+}

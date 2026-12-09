@@ -1,0 +1,256 @@
+{
+  "id": "05-08-lip-renewal-three-steps",
+  "chapter": 5,
+  "chapterTitle": "Eye and lip area",
+  "number": "5.8",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Three-step lip renewal",
+  "subtitle": "Lips that are intact but dry, with fine lines: gentle exfoliation, a peptide serum and a balm with SPF. A regular care treatment, as an add-on or on its own. For cracked lips: 5.7.",
+  "tags": [
+    "Depth: lip surface only",
+    "20 minutes",
+    "All skin types",
+    "Once every two weeks to a month"
+  ],
+  "what": {
+    "text": "A three-step treatment for intact lips: gentle exfoliation of the dead cells (an enzyme, or a gentle [[PHA]] that the manufacturer has approved for the lips), a serum with [[peptides]] and humectants, and a balm that seals in moisture and protects from the sun. The difference from 5.7: here the lip is intact, and the aim is a smooth texture and a fresh look, not repairing cracks.",
+    "why": "<b>Why it works:</b> when you remove the dead layer, the serum reaches the lip and absorbs better. The balm stops the moisture escaping. The fine lines look less visible when the lip is full of water. The result is a care result and temporary, and is kept up at home."
+  },
+  "suits": [
+    "Intact, dry lips with an uneven texture",
+    "Fine lines on the lips themselves",
+    "Before an event, as an add-on within a facial",
+    "Sensitive skin, with fragrance-free products and in the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "Cracks, bleeding or a sore on the lip: do not use this protocol. Move to 5.7",
+      "An active cold sore ([[herpes]]), or a tingling that signals one is coming: postpone (5.11)",
+      "Lips that are inflamed or swollen, or a new mark on the lip: do not treat, and refer to a doctor",
+      "Isotretinoin: no exfoliation. Occlusive only (5.10)",
+      "Allergy to one of the ingredients (for example to papaya, pineapple or latex, for the enzyme): do not use it"
+    ],
+    "why": "<b>Why:</b> exfoliation, even gentle, suits only an intact lip. On a broken lip it stings and deepens the wound. Herpes spreads by touch.",
+    "adapt": [
+      "Pregnancy and breastfeeding: only after a conversation. No acid at all. A gentle enzyme only, or no exfoliation. Serum and balm are allowed",
+      "Filler in the lips: do not press or massage until the clinic's aftercare period is over (2.13)",
+      "Darker skin: very gentle exfoliation, no friction"
+    ]
+  },
+  "adjust": {
+    "intro": "In every column the exfoliation is gentle, on the lip only, and at the low end at the first treatment. Use the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Sensitive or allergic skin, lips that tend to crack, darker skin (Fitzpatrick IV–VI), a history of herpes, pregnancy and breastfeeding.",
+      "m": "Intact, dry lips with no sensitivity.",
+      "r": "Lips that have already had this treatment with no reaction."
+    },
+    "rows": [
+      [
+        "Type of exfoliation",
+        "Gentle enzyme only, or none",
+        "Enzyme or a gentle PHA that the manufacturer has approved for the lips",
+        "Enzyme or a gentle PHA that the manufacturer has approved for the lips"
+      ],
+      [
+        "Patch test",
+        "Behind the ear, read after 48 hours",
+        "Behind the ear, 48 hours (or the manufacturer's time, if longer)",
+        "With a new product, at least 48 hours (or the manufacturer's time, if longer)"
+      ],
+      [
+        "Exfoliation time",
+        "The manufacturer's shortest time",
+        "The shortest at the first treatment, then per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Massage with the serum",
+        "None. Patting",
+        "Light movements",
+        "Light movements"
+      ],
+      [
+        "Interval between treatments",
+        "One month",
+        "Two weeks to a month",
+        "Two weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> a sensitive lip cracks from exfoliation, and then you need 5.7. On darker skin, irritation of the lip can leave darkening. Start gently, and step up only if the lip has stayed intact."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask the client to arrive without lipstick, and to tell you about any injections in the lips."
+      ],
+      [
+        "Before you start",
+        "An updated {{form:general}}: herpes, allergies, injections, isotretinoin, and in pregnancy, a conversation about the options."
+      ]
+    ],
+    "why": "<b>Why ask about injections:</b> you do not massage or press a lip with fresh filler. You only apply gently."
+  },
+  "equipment": [
+    "Damp pads and lukewarm water",
+    "An enzyme exfoliant or a gentle PHA that the manufacturer has approved for the lips",
+    "A small brush or a cotton bud",
+    "Peptide lip serum with humectants",
+    "Fragrance-free lip balm, and a lip balm with SPF 30 or higher",
+    "Disposable gloves"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Questions and a look",
+      "text": "Ask about herpes, injections and lip products. Look: is the lip intact? Is there a crack, bleeding, swelling, a mark?",
+      "why": "<b>Why this is the gate:</b> this protocol is for an intact lip only. Any crack sends you to 5.7.",
+      "check": "The lip is intact, with no crack or sore.",
+      "stop": "A crack, bleeding, herpes or swelling: do not go on with this protocol."
+    },
+    {
+      "title": "Step 1: gentle exfoliation",
+      "text": "Gloves on. Soften with a damp, lukewarm pad for a minute. Apply a thin layer of the product to the lip only, not beyond the lip border. Leave on following the column and the manufacturer, and remove with a damp pad, pressing.",
+      "why": "<b>Why on the lip only:</b> the skin around the lip is thin and sensitive in a different way. A product that suits the lip can irritate the skin around it.",
+      "check": "A slight tingle at most, and the lip is smoother.",
+      "stop": "Burning or bleeding: remove at once with water, and move to sealing with an occlusive."
+    },
+    {
+      "title": "Step 2: serum",
+      "text": "Pat a peptide serum onto a slightly damp lip. Following the column, light movements with the finger from the centre to the corners. Leave it to absorb.",
+      "why": "<b>Why on a damp lip:</b> humectants draw in water, and on a damp lip they have something to draw in.",
+      "check": "The serum has absorbed, and the lip is soft.",
+      "stop": "Tingling from the serum: remove it and apply a plain balm."
+    },
+    {
+      "title": "Step 3: balm and sealing",
+      "text": "Apply a fragrance-free balm in a generous layer, and finish with a balm with SPF. In a facial, you can leave the balm on while you work on the rest of the face.",
+      "why": "<b>Why seal:</b> without an occlusive layer, the moisture from the serum evaporates within hours, and after exfoliation the lip becomes even drier.",
+      "check": "The lips are covered, soft and smooth."
+    },
+    {
+      "title": "Guidance for home",
+      "text": "Explain: balm during the day, a balm with SPF outdoors, no licking, and no home scrub over the next few days. If the lip starts to crack, stop exfoliating and use an occlusive only.",
+      "why": "<b>Why no scrub:</b> the lip has already been exfoliated. More exfoliation at home will crack it.",
+      "check": "The client knows what to do and what not to do."
+    }
+  ],
+  "after": {
+    "items": [
+      "Fragrance-free balm during the day, and a thick layer at night",
+      "A lip balm with SPF 30 or higher outdoors, reapplied about every two hours",
+      "No scrub or exfoliation at home until the next treatment",
+      "Do not lick the lips",
+      "A crack or burning: stop every product except an occlusive, and let the salon know"
+    ],
+    "why": "<b>Why:</b> after exfoliation the lip is softer and more sensitive. Sealing and protection keep the result and prevent cracks."
+  },
+  "doctor": "Refer to a dermatologist: lips that stay inflamed for a long time, cracks that have not healed within 2–3 weeks, swelling, a yellow crust, a sore or mark on the lip that has not healed or is changing, herpes that comes back often, and a reaction to a product that does not settle.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Once every two weeks to a month, following the column, or as an add-on in a facial."
+      ],
+      [
+        "Records you must keep",
+        "The condition of the lip, the exfoliating product and its time, the patch test, how the lip reacted, herpes and injections. A photo, with consent."
+      ]
+    ],
+    "why": "<b>Why record the time:</b> at the next treatment you will know whether you can lengthen it slightly, or whether the lip reacted and it is better to stay where you are."
+  },
+  "tip": "Offer the treatment as a short add-on within a facial: the exfoliation and serum before the mask, and the balm stays on the lips while the mask is on. The client leaves with smooth, cared-for lips, and that is the first thing she sees in the mirror.",
+  "glossary": [
+    [
+      "herpes",
+      "A virus that stays in the body and wakes up from time to time as small blisters on or around the lip. It spreads by contact."
+    ],
+    [
+      "PHA (polyhydroxy acids)",
+      "Especially gentle acids with a large molecule (such as gluconolactone). They penetrate slowly and irritate less than other acids."
+    ],
+    [
+      "peptides",
+      "Short chains of protein in skincare products. Used in products for the lips and for mature skin."
+    ],
+    [
+      "patch test",
+      "Applying a little of the product to a hidden area, and reading it after a set time, before use."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest, type VI is the darkest."
+    ]
+  ],
+  "purpose": "To renew the texture of intact, dry lips: gentle exfoliation, serum and sealing.",
+  "sources": [
+    "A professional skincare company's three-step lip protocol: exfoliation, peptide serum, balm (background research, no wording copied)",
+    "Review of sources on peels: gentle AHA, PHA or enzyme on the lip surface only",
+    "American Academy of Dermatology: lips, fragrance-free balm, sun protection and referral"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "20 minutes"
+    ],
+    [
+      "Depth",
+      "Lip surface only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, no acid"
+    ],
+    [
+      "Frequency",
+      "Once every two weeks to a month"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Using this protocol on a cracked lip",
+      "A crack or bleeding: 5.7, occlusive only."
+    ],
+    [
+      "Applying the exfoliant beyond the lip border",
+      "On the lip only, with a small brush."
+    ],
+    [
+      "Skipping the balm at the end",
+      "Without sealing, the lip ends up drier than at the start."
+    ],
+    [
+      "Exfoliating again after a week",
+      "Interval following the column, and no scrub at home."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This is a three-step care treatment for your lips. First a gentle exfoliation, then a serum, and finally a balm that seals it all in.\""
+    ],
+    [
+      "During",
+      "\"If anything burns, tell me and I will remove it.\""
+    ],
+    [
+      "After",
+      "\"Balm all day, with SPF when you are outdoors, and no scrub at home until next time.\""
+    ]
+  ]
+}

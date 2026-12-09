@@ -1,0 +1,355 @@
+{
+  "id": "15-21-buttocks",
+  "chapter": 15,
+  "chapterTitle": "Waxing and sugaring",
+  "number": "15.21",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Buttocks",
+  "subtitle": "Removing hair from the buttocks and the area behind, for women and men. The right position, gloves and strict hygiene are the heart of the treatment.",
+  "tags": [
+    "Depth: skin surface",
+    "20–30 minutes",
+    "All skin types",
+    "When the hair grows back"
+  ],
+  "what": {
+    "text": "On the buttocks themselves the area is fairly large and the hair is fine, so you can work with [[soft wax]] or hard wax. In the cleft between the buttocks the hair is thick and the skin is thin and folded, so there it is only [[hard wax]] in small pieces. When this is part of a Hollywood, the full technique is in 15.15.",
+    "why": "<b>Why hygiene matters so much here:</b> the area is close to the anus and carries gut bacteria. A glove or spatula that goes from this area to the pot or to another area carries them on."
+  },
+  "suits": [
+    "Hair on the buttocks that bothers her in a swimsuit",
+    "Hair in the cleft between the buttocks",
+    "Women and men",
+    "Darker skin, in the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "Broken, irritated or sunburnt skin, or a rash on the area: do not treat the area",
+      "Warts, [[molluscum]], a cold sore, spots with pus or a raised mole: skip the spot, and if they are spread out, do not treat",
+      "[[isotretinoin (e.g. Roaccutane)]] now or in the last six months, or prescription [[retinoids]] on the area: no wax (see 15.25 and 15.24)",
+      "Waxing on the same area in the last 24 hours, or an acid peel or microdermabrasion in the last few days: postpone until the skin is completely calm (see 15.24)",
+      "Chemotherapy, radiotherapy or treatment that suppresses the immune system: no waxing",
+      "Spots, an abscess or pain in the cleft: do not treat, and refer her to her GP",
+      "Prominent piles, a tear or a sore near the anus: do not work in the cleft"
+    ],
+    "why": "<b>Why:</b> wax grips the skin too, not only the hair. On thin, broken or irritated skin it takes off a whole layer of skin, and over warts or an infection it spreads them across the whole area.",
+    "adapt": [
+      "Pregnancy, the pill or hormone treatment: the skin is more sensitive. Start with a small test spot and work in the stricter column",
+      "Diabetes, blood thinners, antibiotics or steroids recently: skin that is injured or bleeds easily. Small pieces and the stricter column (see 15.27)"
+    ]
+  },
+  "adjust": {
+    "intro": "First decide which group the client belongs to, by the [[Fitzpatrick scale]], the consultation form and what you see on the area. When in doubt, work in the stricter column. The first treatment always starts with care, in every column.",
+    "who": {
+      "s": "Darker skin ([[Fitzpatrick scale]] IV–VI), thin or sensitive skin, a tendency to marks or ingrown hairs, [[rosacea]] or [[capillaries]], pregnancy, and a client having her first wax.",
+      "m": "Fair to medium skin (Fitzpatrick II–III), with no particular sensitivity, who has been waxed before with no unusual reaction.",
+      "r": "Thick skin, a regular waxing client whose records you have, with no reaction at all in the past."
+    },
+    "rows": [
+      [
+        "Test beforehand",
+        "A small spot at the first treatment, and carry on only if the skin is calm",
+        "A small spot at the first treatment",
+        "Only if something has changed on the consultation form"
+      ],
+      [
+        "Wax temperature",
+        "At the low end of the manufacturer's range. Test on the wrist before every area",
+        "As the manufacturer says. Test on the wrist before you start",
+        "As the manufacturer says. Test on the wrist before you start"
+      ],
+      [
+        "Type of wax",
+        "Hard only",
+        "Soft on the buttocks, hard in the cleft",
+        "Soft on the buttocks, hard in the cleft"
+      ],
+      [
+        "Piece size",
+        "Small",
+        "Medium on the buttocks, small in the cleft",
+        "Strips on the buttocks"
+      ],
+      [
+        "Going over the same spot again",
+        "No. Take out what is left with tweezers",
+        "Once at most, with hard wax and oil",
+        "Once at most"
+      ],
+      [
+        "Changing gloves",
+        "Before and after the cleft",
+        "Before and after the cleft",
+        "Before and after the cleft"
+      ],
+      [
+        "Restrictions afterwards",
+        "Two days with no sun, heat, exercise or friction",
+        "24 hours with no sun, heat or friction",
+        "24 hours with no sun, heat or friction"
+      ]
+    ],
+    "why": "<b>Why:</b> every pull irritates the skin. On darker skin irritation leaves a mark ([[PIH]]), on thin skin it lifts the skin, and on sensitive skin it stays red for days. So start gently, and step up only after you have seen how the skin reacted."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her to come after a shower, and not to shave beforehand. Explain in advance that part of the treatment is done lying on the front and part lying on the side."
+      ],
+      [
+        "Before you start",
+        "New disposable couch roll on the couch. A towel to cover whatever you are not working on."
+      ]
+    ],
+    "why": "<b>Why explain in advance:</b> clients often feel embarrassed about the area behind. An explanation in a message gives her time to decide calmly."
+  },
+  "equipment": [
+    "Hard wax heated as the manufacturer says",
+    "Disposable spatulas, a new spatula for every dip",
+    "Disposable gloves (nitrile), several pairs",
+    "Skin antiseptic, pre-wax oil and a wax residue remover",
+    "Small scissors for trimming, disinfected tweezers",
+    "Disposable couch roll, a towel for covering, disposable briefs if the client wants them",
+    "A hand mirror, a cold compress and a fragrance-free soothing product"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "hair-removal",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and the {{form:hair-removal}}, and signs the {{form:treatment-consent}}. Ask about spots, an abscess or pain in the cleft, and about piles.",
+      "why": "<b>Why every time:</b> medicines, creams and the condition of the skin change from visit to visit. A new retinoid or acne tablets turn a normal wax into skin lifting.",
+      "check": "The form is complete and signed, and there is nothing from the \"when not to treat\" list.",
+      "stop": "The client is starting an acne medicine, is using a prescription product on the area, or is not sure what she is taking: no wax today."
+    },
+    {
+      "title": "Agreeing what is removed",
+      "text": "Show the client, with a mirror or a drawing, exactly what you will remove: only the buttocks, or the cleft as well. Write it on the record card. Explain each position before you ask for it, and ask before each touch. The client can stop at any moment.",
+      "why": "<b>Why before and not during:</b> on an intimate area, clear agreement in advance prevents awkwardness and complaints. Hair that has been removed does not come back the same day.",
+      "check": "The client has confirmed in her own words what is being removed, and her agreement is written down."
+    },
+    {
+      "title": "Gloves and trimming",
+      "text": "Wash your hands and put on new gloves. Trim long hair with scissors to about one centimetre.",
+      "why": "<b>Why trim:</b> long hair tangles in the wax and is dragged before it comes out, and that is what hurts. At this length the wax wraps around it and takes it out cleanly.",
+      "check": "The hair is an even length, and the gloves are intact.",
+      "stop": "The glove has torn or touched a surface that is not clean: change it."
+    },
+    {
+      "title": "Cleansing and antisepsis",
+      "text": "Clean the buttocks and the cleft with [[skin antiseptic]] and wait for it to dry completely.",
+      "why": "<b>Why wait for it to dry:</b> the hygiene specification this book follows (1.16) calls for skin antisepsis before hair removal. On damp or oily skin the wax slides and does not grip the hair.",
+      "check": "The skin is clean and dry, with no cream, deodorant or sweat on it.",
+      "stop": "You see an open wound, a rash, warts or spots with pus: skip the spot, and if it is spread over the whole area, do not treat today."
+    },
+    {
+      "title": "Testing the wax temperature",
+      "text": "Dip a new spatula. Test first on the inside of your own wrist, then on a small spot on the client. The temperature as the manufacturer says.",
+      "why": "<b>Why twice:</b> most waxing burns happen when the wax is too hot. Your wrist picks this up before the client is hurt, and the spot on her shows how her skin reacts.",
+      "check": "The wax is warm and pleasant, spreads easily and does not drip from the spatula.",
+      "stop": "The wax is too hot on your wrist or the client flinches: wait for it to cool and test again."
+    },
+    {
+      "title": "Dipping correctly",
+      "text": "Every dip into the pot: a new spatula. A spatula that has touched skin goes in the bin, and wax that has been removed never goes back into the pot. Once you have touched skin, the glove does not touch the pot.",
+      "why": "<b>Why so strict here:</b> [[double dipping]] carries bacteria from the pubic area into all the wax in the pot, and from there to the next client. The pot is where infection passes between clients.",
+      "check": "There is a bin next to the couch and enough spatulas for the whole treatment."
+    },
+    {
+      "title": "Buttocks, lying on the front",
+      "text": "The client lies on her front. Apply [[soft wax]] in a thin layer with the [[direction of growth]]. Lay a strip on it, smooth it with your palm in the same direction and leave a free edge to grip. Hold the skin taut below the strip ([[skin support]]) and pull fast, low and close to the skin, against the direction of growth. Press straight away with your palm. In the stricter column: [[hard wax]] in small pieces with [[pre-wax oil]], no strips.",
+      "why": "<b>Why on the front:</b> lying on the front, the buttocks are relaxed and flat, and the skin stretches easily under your palm.",
+      "check": "The buttocks are smooth.",
+      "stop": "A strong red band or a shiny spot: stop and cool it."
+    },
+    {
+      "title": "The cleft, lying on the side",
+      "text": "Change gloves. The client lies on her side, top knee drawn up to the chest, and holds the buttock open with her hand. Hard wax in small pieces: apply it in the direction of growth, the client holds the skin taut with her hand, and pull fast and low against the direction of growth. Press straight away. Do not apply wax on the anus, which is a [[mucous membrane]].",
+      "why": "<b>Why change gloves:</b> so that what is in this area does not pass to the pot, the couch or another part of the body.",
+      "check": "The cleft is clear, with no wax on the anus.",
+      "stop": "The client asks to stop, or you see a sore or an abscess: stop."
+    },
+    {
+      "title": "Finishing and clearing up",
+      "text": "Disinfected tweezers for single hairs. Change gloves again, and everything that touched the area goes in the bin.",
+      "why": "<b>Why change the couch roll too:</b> under the hygiene specification this book follows (1.16), couch roll is single-use for each client. After working on the area behind, this matters twice as much.",
+      "check": "The gloves have been changed and there are no used spatulas next to the couch."
+    },
+    {
+      "title": "Soothing",
+      "text": "Remove residue with wax remover, put a cool compress on if the area is hot, and apply a fragrance-free soothing product. Once the client has got up, change the couch roll.",
+      "why": "<b>Why fragrance-free:</b> the follicles are open after removal. Fragrance and alcohol get into them and sting, and sticky wax residue attracts dirt.",
+      "check": "The skin is free of residue and the redness is starting to settle.",
+      "stop": "A spot that is shiny, moist or especially sore: this is [[skin lifting]]. Do not touch it again, cool it and cover it, and write it down."
+    }
+  ],
+  "after": {
+    "items": [
+      "24 hours with no sauna, swimming pool, sea, hot bath or exercise that makes you sweat",
+      "Cotton underwear and loose clothes, with no friction",
+      "Wipe gently after using the toilet, with soft paper",
+      "Do not sit for hours on a hot or hard surface on the day of the treatment",
+      "Do not scratch or touch. Rinse with lukewarm water only",
+      "Gentle exfoliation only after a few days, then regularly to prevent ingrown hairs",
+      "Redness and small bumps in the first few hours are a normal reaction"
+    ],
+    "why": "<b>Why:</b> between the buttocks there is heat, moisture and friction all the time, and the follicles are open after removal. That is the combination that causes [[folliculitis]], so the first 24 hours matter most."
+  },
+  "doctor": "Refer her to her GP, or NHS 111 if it is urgent, if any of these appear: spreading redness, pus, heat, or a painful lump that is growing (possible abscess). A blister after a burn. An itchy rash that spreads. Sores, blisters or bumps in the area that you saw before or after the treatment. A painful lump in the cleft.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "When the hair has grown back to a length the wax can grip."
+      ],
+      [
+        "Records you must keep",
+        "At every treatment: the area, the type of wax, the temperature as the manufacturer says, how the skin reacted and what you recommended for home. What was removed, and that gloves were changed before and after the cleft."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> at the next treatment you will know what the skin tolerated and what irritated it. If there is a complaint, the records are what protect you."
+  },
+  "tip": "Have everything you need for the cleft ready before you start: spatulas, new gloves and a bin close by. When you do not have to get up halfway through to look for something, there is no chance of touching something clean with a dirty glove.",
+  "glossary": [
+    [
+      "soft wax",
+      "A thin wax spread in a thin layer and removed with a fabric or paper strip. Suits large, flat areas with longer hair."
+    ],
+    [
+      "hard wax",
+      "Wax that hardens on the skin and wraps around the hair. It grips the hair more than the skin, and is removed without a strip. Suits small, sensitive areas and short or thick hair."
+    ],
+    [
+      "molluscum",
+      "Small skin-coloured bumps with a tiny dip in the middle, caused by a virus. They spread by touch, and wax or thread spreads them across the whole area."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "An oral medicine for severe acne. It dries and thins the skin all over the body, even where no change can be seen."
+    ],
+    [
+      "retinoids",
+      "Vitamin A ingredients that speed up skin renewal: retinol in cosmetics, and stronger prescription products. Skin using them is thinner, and wax can lift it."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ],
+    [
+      "capillaries",
+      "Very fine blood vessels that show through the skin as red or purple lines, on the face or legs."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, inflammation or injury to the skin. Common on darker skin and can last for months."
+    ],
+    [
+      "skin antiseptic",
+      "A product that removes bacteria from the surface of the skin before the treatment. Apply it and wait for it to dry completely before you start."
+    ],
+    [
+      "double dipping",
+      "Putting a spatula that has already touched a client's skin back into the pot. Bacteria from the skin then pass into all the wax in the pot, so it is not allowed."
+    ],
+    [
+      "direction of growth",
+      "The direction the hairs lean as they come out of the skin. Check it before applying, because it decides which way you apply and which way you pull."
+    ],
+    [
+      "skin support",
+      "Holding the skin taut with both hands, on either side of the wax, just before the pull. Skin that is not supported is pulled along with the wax, which causes pain, bruising and skin lifting."
+    ],
+    [
+      "mucous membrane",
+      "The moist, thin skin at the body's openings, such as the inside of the lips or the opening of the vagina. It has no hair to treat, and wax never touches it."
+    ],
+    [
+      "skin lifting",
+      "When the wax takes off a layer of the skin itself, not only hair. The skin is left pink, shiny and sensitive, and sometimes moist. On darker skin it can leave a mark."
+    ],
+    [
+      "folliculitis",
+      "Inflammation at the opening of the hair follicle. It looks like small spots, red or white-headed, around the hairs. It usually appears a day or two after hair removal."
+    ],
+    [
+      "pre-wax oil",
+      "A very thin layer of oil applied before hard wax. It separates the wax from the skin and lowers the chance of skin lifting."
+    ]
+  ],
+  "purpose": "To remove hair from the buttocks and the cleft between them, in a position that holds the skin taut, without carrying bacteria between areas.",
+  "sources": [
+    "A professional guide to Brazilian waxing (background research only): gloves, trimming the hair, working from the outside in, positions and a final check",
+    "Professional manufacturers' waxing guides (background research only, no wording copied): hard versus soft wax, testing the temperature on the wrist, supporting the skin",
+    "Ministry of Health uniform specification for item 1.4a (Israel, 2026): skin antisepsis before hair removal, single-use wax, sugar and strips, disinfecting waxing equipment, gloves",
+    "California Board of Barbering and Cosmetology waxing safety guidance: contraindications, no double dipping, gloves"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "20–30 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "When the hair grows back"
+    ],
+    [
+      "Level",
+      "Experienced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Working in the cleft in the same gloves as on the buttocks",
+      "Change gloves before and after the cleft."
+    ],
+    [
+      "A soft wax strip in the cleft",
+      "Only hard wax in small pieces."
+    ],
+    [
+      "Leaving the couch roll on the couch for the next client",
+      "New couch roll for every client, with no exceptions."
+    ],
+    [
+      "Working in the cleft while the client lies on her front",
+      "Move her onto her side, and she holds the buttock open."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"First on your front for the buttocks, then on your side for the part in the middle. I will tell you what to do each time.\""
+    ],
+    [
+      "During",
+      "\"Now onto your side, knee up towards your chest. Open a little with your hand, like this.\""
+    ],
+    [
+      "After",
+      "\"Today wipe gently, wear cotton underwear, and no exercise or swimming pool until tomorrow.\""
+    ]
+  ]
+}

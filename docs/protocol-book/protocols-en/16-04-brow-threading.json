@@ -1,0 +1,302 @@
+{
+  "id": "16-04-brow-threading",
+  "chapter": 16,
+  "chapterTitle": "Threading and brows",
+  "number": "16.4",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Brow threading",
+  "subtitle": "Precise brow shaping with cotton thread: new thread for every client, no contact with the mouth, and skin antisepsis before you start.",
+  "tags": [
+    "Depth: skin surface and follicle",
+    "15 minutes",
+    "Everyone, including with retinoids",
+    "When the hair grows back"
+  ],
+  "what": {
+    "text": "In [[threading]] a cotton thread is twisted so that the twist moves along the skin and catches several hairs together. The twist pulls them out from the root. There is no heat and no product on the skin, so thread also suits skin that is using retinoids.",
+    "why": "<b>Why it works:</b> the thread touches only the hair and the top layer, without sticking to the skin. It works in a straight, precise line, so it is easy to keep to the brow line with it."
+  },
+  "suits": [
+    "A precise brow line",
+    "A client with [[retinoids]] in her routine, when the skin is not thin and not cracked",
+    "All skin types, including darker skin ([[Fitzpatrick scale]] IV–VI), in one pass",
+    "Pregnancy and breastfeeding"
+  ],
+  "contra": {
+    "items": [
+      "A wound, rash, inflamed spot, sunburn or infection in the brow area: do not treat until the skin has healed",
+      "[[flat warts]] or [[molluscum]] in the area: do not work on them or next to them, and refer her to a doctor",
+      "A mole inside the brow: do not pass the thread over it and do not remove hairs growing from it",
+      "Scaling, broken hairs or bald patches in the brow: do not touch, and refer her to a doctor",
+      "[[permanent make-up]] in the brows that has not yet healed: do not treat the area (see 16.13)",
+      "Skin that is cracked, peeling or wounded from a retinoid: no thread on the area. Only tweezers, and only if the skin is intact",
+      "[[isotretinoin (e.g. Roaccutane)]] tablets now, or less than six months since the last tablet: no thread and no wax. Only tweezers for single hairs, and only when the skin is intact (see 15.25 and 16.6)"
+    ],
+    "why": "<b>Why:</b> hair removal opens the follicle. On wounded or infected skin it carries bacteria inside and spreads viruses along the line. In clinical studies, warts, molluscum and fungal infection spread on the face after threading and waxing. That is why the hygiene specification this book follows (1.16) calls for single-use thread.",
+    "adapt": [
+      "Darker skin, thin or sensitive skin: the stricter column",
+      "A client who flinches with pain: stretch more, work in smaller areas and stop for a breath"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group by the [[Fitzpatrick scale]] and the {{form:hair-removal}}. With thread, the difference between the columns is in the number of passes and how the skin is stretched.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), thin skin, retinoids, [[rosacea]].",
+      "m": "Fair to medium skin (Fitzpatrick II–III), no sensitivity.",
+      "r": "Thick skin and thick hair, a regular client with no reaction."
+    },
+    "rows": [
+      [
+        "Passes over the same spot",
+        "One",
+        "One, and tweezers for what is left",
+        "Up to two"
+      ],
+      [
+        "Stretching the skin",
+        "Firm, with the client helping",
+        "Firm",
+        "Standard"
+      ],
+      [
+        "First treatment",
+        "A little below the line",
+        "To the marked line",
+        "To the marked line"
+      ],
+      [
+        "Cooling afterwards",
+        "A cool compress for a few minutes",
+        "A short compress",
+        "As needed"
+      ],
+      [
+        "Soothing product afterwards",
+        "Gentle, fragrance-free and alcohol-free",
+        "Gentle",
+        "Gentle"
+      ],
+      [
+        "Sun afterwards",
+        "No direct sun for 48 hours",
+        "24 hours",
+        "24 hours"
+      ]
+    ],
+    "why": "<b>Why:</b> the thread rubs the skin slightly. Going over the same spot again increases the rubbing, and on darker skin that can leave a mark ([[PIH]]). Firm stretching reduces the rubbing and the pain."
+  },
+  "prep": {
+    "cards": [
+      [
+        "On the trolley",
+        "New cotton thread cut from a closed spool in front of the client, [[skin antiseptic]], tweezers after [[high-level disinfection]]."
+      ],
+      [
+        "Hands",
+        "Wash your hands, and wear gloves if there is damaged skin nearby or any chance of blood."
+      ]
+    ],
+    "why": "<b>Why cut it in front of her:</b> she sees that the thread is new. It is also the rule in the hygiene specification: one thread, one client, then into the bin."
+  },
+  "equipment": [
+    "A closed spool of cotton thread, new thread for every client",
+    "[[skin antiseptic]] and pads",
+    "Disposable brow brush and a marking pencil",
+    "[[slanted tweezers]] after high-level disinfection",
+    "A cool compress, gauze",
+    "A gentle soothing product",
+    "A mirror for the client"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "brows-lashes",
+    "hair-removal",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Conversation and forms",
+      "text": "The client fills in the {{form:general}}, the {{form:brows-lashes}}, the {{form:hair-removal}} and the {{form:treatment-consent}}. Ask about retinoids and isotretinoin, and check the skin: [[flat warts]], [[molluscum]], wounds.",
+      "why": "<b>Why check for warts before threading:</b> the thread drags a virus along the skin. One wart can turn into a row of warts.",
+      "check": "Nothing from the \"when not to treat\" list applies.",
+      "stop": "There are suspicious bumps in the area: do not work there, and refer her to a doctor."
+    },
+    {
+      "title": "Line and antisepsis",
+      "text": "Brush and mark following 16.1. Clean and apply skin antiseptic. Wait for it to dry.",
+      "why": "<b>Why wait for it to dry:</b> antiseptic works as it dries. And thread on wet skin slides and does not catch.",
+      "check": "The skin is dry and clean."
+    },
+    {
+      "title": "Preparing the thread, no mouth",
+      "text": "Cut new thread, tie a loop and twist it with your fingers. Never hold the thread in your teeth or mouth at any stage.",
+      "why": "<b>Why no mouth:</b> saliva on a thread that touches open skin carries bacteria and viruses from your mouth to her skin. There are hands-only methods, and you learn them in training.",
+      "check": "The thread is held in your hands only."
+    },
+    {
+      "title": "Stretching",
+      "text": "Ask the client to stretch the skin herself, for example by holding the eyelid down. You stretch from the other side.",
+      "why": "<b>Why stretch:</b> on taut skin the hair comes out with less pain and the thread does not pinch the skin.",
+      "check": "The skin is taut and flat."
+    },
+    {
+      "title": "Removal",
+      "text": "Place the twist flat against the skin and move it against the direction of growth, in small areas. Start under the arch, then between the brows and above the brow.",
+      "why": "<b>Why small areas:</b> that way the line stays under control, and the thread does not take hairs from inside the brow.",
+      "check": "The hairs come out and the line is kept.",
+      "stop": "Spots of blood, the skin goes very red, or the client is in distress: stop, cool the area and decide whether to carry on with tweezers."
+    },
+    {
+      "title": "Detail, cooling and finishing",
+      "text": "Single hairs with tweezers. A mirror for the client. A cool compress and a gentle soothing product. Throw the thread away.",
+      "why": "<b>Why throw it away at once:</b> a thread left on the trolley could be reused by mistake.",
+      "check": "The thread is in the bin, the skin is calm, she is happy."
+    }
+  ],
+  "after": {
+    "items": [
+      "24 hours with no make-up on the brows, no sauna, swimming pool or direct sun",
+      "Do not touch or scratch",
+      "Small red dots are normal and pass within hours",
+      "If new bumps appear in the coming weeks, come back to me"
+    ],
+    "why": "<b>Why ask her to come back about bumps:</b> it could be [[folliculitis]], warts or molluscum. Early is better, before it spreads."
+  },
+  "doctor": "Refer her to her GP if there are: new bumps, flat or shiny, in the area in the weeks afterwards. Spots with pus, swelling or redness that spreads. Scaling and broken hairs in the brow.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "When the hair grows back. With fast-growing hair it can be sooner, but not before the hair has fully come through."
+      ],
+      [
+        "Records you must keep",
+        "That new thread was used, the areas treated, the number of passes, the reaction."
+      ]
+    ],
+    "why": "<b>Why record that new thread was used:</b> if there is ever a claim of infection, the record shows you worked to the hygiene specification."
+  },
+  "tip": "Teach the client to hold the skin herself from the very first time. She controls the stretch, feels less pain, and the two of you work faster.",
+  "glossary": [
+    [
+      "threading",
+      "Hair removal with twisted cotton thread that catches several hairs together and pulls them out from the root. The thread is single-use for each client."
+    ],
+    [
+      "skin antiseptic",
+      "An antiseptic applied to the skin before hair removal and left to dry. That gives it time to work, as the hygiene specification requires."
+    ],
+    [
+      "high-level disinfection",
+      "The disinfection that the hygiene specification requires for tools that touch skin that may not be intact, such as tweezers. By heat or by a product, following the manufacturer. A tool that has touched blood goes for sterilisation."
+    ],
+    [
+      "slanted tweezers",
+      "Tweezers with a tip cut at an angle. They grip a single hair close to the root."
+    ],
+    [
+      "flat warts",
+      "Small, flat, skin-coloured bumps caused by a virus. They pass on through touch, thread and wax, and spread along the line."
+    ],
+    [
+      "molluscum",
+      "Small, smooth, shiny bumps with a dip in the middle, caused by a virus. They pass on through touch and thread, so you do not work on them."
+    ],
+    [
+      "retinoids",
+      "Vitamin A ingredients: retinol in cosmetics, and prescription creams. They thin the top layer of the skin, so wax or a chemical product can irritate it or lift it."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "A strong prescription medicine for acne. The skin becomes thin and fragile. During treatment and for six months after the last tablet, no wax and no thread."
+    ],
+    [
+      "folliculitis",
+      "Red spots or spots with pus around the hairs after removal. Usually from poor hygiene, heat or friction."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest and burns quickly, type VI the darkest. The darker the skin, the more easily irritation leaves a mark."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a cut, a burn or a strong pull. Common on darker skin and can last for months."
+    ],
+    [
+      "permanent make-up",
+      "Pigment implanted into the skin with needles to draw a brow or a line. After every session the skin must heal completely before any treatment in the area."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ]
+  ],
+  "purpose": "To shape the brow precisely with thread, without passing on infection and without irritating the skin.",
+  "sources": [
+    "Ministry of Health uniform specification for businesses offering non-medical body treatments (Israel, item 1.4a): single-use thread, disinfecting tools, skin antisepsis before hair removal",
+    "Clinical studies on the spread of warts, molluscum and fungal infection after threading and waxing on the face",
+    "US Food and Drug Administration, safety page on eye-area cosmetics: lash and brow tints and eye injuries, extensions and adhesives (the \"no saliva\" principle for eye products)",
+    "Accepted professional knowledge not verified in an open source (flagged for professional review): holding the thread without the mouth"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "15 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface and follicle"
+    ],
+    [
+      "Skin types",
+      "All, including with retinoids"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Yes"
+    ],
+    [
+      "Frequency",
+      "When the hair grows back"
+    ],
+    [
+      "Level",
+      "Intermediate, after threading training"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Holding the thread in your teeth",
+      "Hands only, with the method learned in training."
+    ],
+    [
+      "Using the same thread for two clients",
+      "One thread for one client, then into the bin."
+    ],
+    [
+      "Working over a wart or a bump",
+      "Work around it and refer her to a doctor."
+    ],
+    [
+      "Working on skin that is not stretched",
+      "The client stretches on one side and you on the other."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This is new thread; I am cutting it for you now. Hold the skin down here for me.\""
+    ],
+    [
+      "During",
+      "\"It stings for a moment with each pull. Would you like a short break?\""
+    ],
+    [
+      "After",
+      "\"If you see any small new bumps in the next few weeks, send me a photo.\""
+    ]
+  ]
+}

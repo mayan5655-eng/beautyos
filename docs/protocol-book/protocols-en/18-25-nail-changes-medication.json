@@ -1,0 +1,317 @@
+{
+  "id": "18-25-nail-changes-medication",
+  "chapter": 18,
+  "chapterTitle": "Manicure",
+  "number": "18.25",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Nail changes from medicines",
+  "subtitle": "Chemotherapy, acne tablets, antibiotics and other medicines change the nail and the skin: you check, record and work very gently. Any sign of infection is referred at once, and every instruction from her medical team is respected.",
+  "tags": [
+    "Depth: nail plate only",
+    "30 minutes",
+    "Sensitive skin, all skin tones",
+    "According to the client's condition"
+  ],
+  "what": {
+    "text": "Some medicines change the nail: it becomes brittle, changes colour, develops bands, or lifts. Some dry the skin a great deal, and some increase sensitivity to the sun ([[photosensitising medicine]]). Chemotherapy also weakens the immune system, and any small wound can become infected. Here the manicure is gentle care only, with no injury, and with checking and records.",
+    "why": "<b>Why it works:</b> you cannot change the effect of the medicine, but you can avoid adding to it: no injury, no drying, and no covering what the medical team needs to see. Well-cared-for nails help her feel better at a time when her body is not in her control."
+  },
+  "suits": [
+    "A client during or after chemotherapy",
+    "A client taking acne tablets such as isotretinoin (e.g. Roaccutane): dry skin and fragile nail folds",
+    "A client taking certain antibiotics or anti-inflammatories, with sensitivity to the sun",
+    "A client with a nail change that started after a new medicine"
+  ],
+  "contra": {
+    "items": [
+      "A sign of infection (a red, hot, swollen fold, pus, a raised temperature) in a client having chemotherapy: do not treat, and refer her to her medical team at once",
+      "[[cuticle nippers]], a sharp [[cuticle pusher]], an e-file or anything that could scratch: no",
+      "Gel, acrylic and artificial nails during chemotherapy: no",
+      "Her medical team has told her to avoid nail treatments: respect it and do not treat",
+      "Green or yellow colour under the plate: no coating, and refer her (see 18.20)"
+    ],
+    "why": "<b>Why:</b> during chemotherapy the immune system is weak, and a small wound can turn into a dangerous infection. A coating hides changes the medical team is watching. The medical team's instruction decides, because they know the whole picture.",
+    "adapt": [
+      "Isotretinoin (e.g. Roaccutane) and other acne tablets: the skin and the folds are dry and tear easily. Oil and a soft push only, no nippers",
+      "A medicine that increases sensitivity to the sun: the nail may lift in the sun (see 18.18). Sunscreen on the backs of the hands",
+      "Blood-thinning medicines: no cutting of skin, only a soft push",
+      "After surgery with removal of lymph nodes from the armpit, or long-term swelling of the arm (lymphoedema): on that hand no massage, no warm soak and no injury of any kind, and ask what her medical team said",
+      "Pregnancy and breastfeeding: the same routine, fragrance-free products"
+    ]
+  },
+  "adjust": {
+    "intro": "For a client taking medicines that change the skin and the nail, no column includes nippers, an e-file or a hard coating. Decide the group by her medicines, the form and the [[Fitzpatrick scale]]. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Chemotherapy now or recently, a weak immune system, blood-thinning medicines, diabetes, darker skin (Fitzpatrick IV–VI), pregnancy and breastfeeding.",
+      "m": "Acne tablets, antibiotics or anti-inflammatories, with unbroken skin.",
+      "r": "A few months after the end of treatment, with the nails growing out clean."
+    },
+    "rows": [
+      [
+        "Soak",
+        "None",
+        "Short, in lukewarm water",
+        "Short, in lukewarm water"
+      ],
+      [
+        "Work on the cuticle",
+        "None, oil only",
+        "A very soft push with an orange stick",
+        "A soft push with an orange stick"
+      ],
+      [
+        "Nippers and e-file",
+        "None",
+        "None",
+        "None"
+      ],
+      [
+        "Length",
+        "Short",
+        "Short",
+        "Short to medium"
+      ],
+      [
+        "Polish",
+        "None, or gentle regular polish if her medical team agrees",
+        "Regular polish",
+        "Regular polish"
+      ],
+      [
+        "Remover",
+        "Acetone-free",
+        "Acetone-free",
+        "Gentle"
+      ],
+      [
+        "Massage",
+        "Soft stroking, no pressure on the joints",
+        "Medium",
+        "Medium to deep"
+      ]
+    ],
+    "why": "<b>Why:</b> with chemotherapy and a weak immune system, infection is the main danger. Acne medicines dry the skin until it tears. On darker skin irritation can leave a dark mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask which medicines she is taking, and whether her medical team has given her any instructions about nails, polish or treatments. During chemotherapy also ask when her next treatment is."
+      ],
+      [
+        "Before you start",
+        "An especially clean station, sterilised tools from a pouch opened in front of her, and gloves for the whole treatment."
+      ]
+    ],
+    "why": "<b>Why:</b> her medical team knows her blood counts and the timing. What they have told her matters more than any protocol."
+  },
+  "equipment": [
+    "Sterilised tools in a sealed pouch",
+    "A very fine file and new orange sticks",
+    "Acetone-free remover and soft pads",
+    "A plain oil and a fragrance-free cream",
+    "Sunscreen for the backs of the hands",
+    "Disposable gloves for the whole treatment",
+    "A phone for records (with consent)"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask her to rest her hands on the towel, backs of the hands up, and check every finger in good light: the nail folds, the colour of the plate, thickness, lifting, wounds and warts. Write down her medicines, when she started them and what her medical team said. Look at the nails: colour, bands, lifting, brittleness.",
+      "why": "<b>Why:</b> the nail form asks about gel allergy, fungus, diabetes and wet work. Every answer changes the treatment, and a close check picks up what the client has not noticed.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "You see a red, swollen fold, a thick crumbling nail, a wart or a wound: stop and move to the right protocol in this chapter."
+    },
+    {
+      "title": "Checking and recording",
+      "text": "In strong light, nail by nail: bands across the nail, changes of colour, lifting, red folds. Take photos with her consent and write it down.",
+      "why": "<b>Why:</b> changes from medicines appear gradually. The records help the client tell her medical team what has changed and when.",
+      "check": "Every nail has a record.",
+      "stop": "A sign of infection: stop and refer her to her medical team at once."
+    },
+    {
+      "title": "A protected station",
+      "text": "Disinfect the surface, put on gloves, and open the pouch of sterilised tools in front of the client and show her the date.",
+      "why": "<b>Why sterilisation and not just disinfection:</b> with a weak immune system you want the highest level of safety, even for tools that are usually only disinfected.",
+      "check": "The pouch is intact, the [[sterilisation indicator]] has changed colour, and the tools are ready."
+    },
+    {
+      "title": "Gentle polish removal",
+      "text": "Acetone-free remover, a pad left on for a few seconds and one slide. No rubbing.",
+      "why": "<b>Why:</b> skin dried by medicines cracks from acetone and from rubbing.",
+      "check": "The plate is clean and the skin is not red."
+    },
+    {
+      "title": "Shortening and shaping",
+      "text": "If the nail needs a lot taken off, cut first with nail clippers in a straight line. Hold the client's finger between your thumb and index finger, and hold the file at a slight angle under the [[free edge]]. File from the side to the centre, in one direction, not back and forth. Minimal pressure. A nail affected by medicines can be brittle and split.",
+      "why": "<b>Why in one direction:</b> filing back and forth separates the layers of the nail at the tip, and after a few days the tip peels.",
+      "check": "The shape is the same on all ten nails, and the edge is smooth when you run a finger over it.",
+      "stop": "The client feels heat or pain at the fingertip: stop filing that nail."
+    },
+    {
+      "title": "Fold and skin",
+      "text": "Oil on every fold. In the standard and less strict columns, a soft push with an orange stick, only on skin that moves without pressure. No nippers and no lifting of dead skin.",
+      "why": "<b>Why no nippers:</b> every small wound is an opening for infection, and with a weak immune system infection spreads fast.",
+      "check": "No scratch and no blood at all.",
+      "stop": "A scratch or blood: press with sterile gauze, record it, and ask the client to tell her medical team if the area turns red."
+    },
+    {
+      "title": "Moisture and protection",
+      "text": "Fragrance-free cream with soft stroking. With a medicine that increases sensitivity to the sun: sunscreen on the backs of the hands and on the fingers.",
+      "why": "<b>Why protection:</b> such medicines can make the nail lift and the skin burn in the sun.",
+      "check": "The skin is soft and protected."
+    },
+    {
+      "title": "Polish",
+      "text": "Clean the oil off the plate with a pad and remover. Only if her medical team has not said otherwise: regular polish in a light colour: a thin base coat, two thin coats of colour and a top coat. For each coat: a small drop near the base, one stroke down the centre and one on each side. Leave a thin, clean line next to the skin, and seal the tip with a light stroke along the edge.",
+      "why": "<b>Why thin coats and a line next to the skin:</b> a thick coat does not dry right through and peels. Polish that touches the skin lifts and pulls the whole coat with it.",
+      "check": "The coat is smooth, with no bubbles, and there is a clean, even line between the polish and the skin.",
+      "stop": "Polish gets onto the skin: clean it straight away with an orange stick dipped in remover, before the coat dries."
+    },
+    {
+      "title": "After the client",
+      "text": "The tools go back for cleaning and [[sterilisation]]. The file and the orange stick in the bin. Disinfect the surface.",
+      "why": "<b>Why:</b> as with every client, with special attention to any tool that touched the skin.",
+      "check": "The sterilisation log is up to date."
+    }
+  ],
+  "after": {
+    "items": [
+      "Oil and fragrance-free cream several times a day",
+      "Gloves for all wet work and chemicals",
+      "Do not cut or pull off skin",
+      "Sunscreen on the hands if the medicine increases sensitivity to the sun",
+      "Redness, swelling, pain or a raised temperature: contact her medical team at once"
+    ],
+    "why": "<b>Why:</b> skin dried by medicines cracks, and a crack is an opening for infection. During chemotherapy any sign of infection is urgent."
+  },
+  "doctor": "Refer her at once to her medical team, or to her GP, if you see a sign of infection: a fold that is red, hot, swollen or has pus, or if the client tells you she has a raised temperature. If she is having chemotherapy, she uses the urgent contact number her medical team gave her; if she cannot reach anyone, NHS 111, or 999 if she is seriously unwell. Also refer her for a nail that has lifted or turned black, a new dark band, or any change that worries her, so that her medical team can decide.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "According to the client's condition and what her medical team said. During chemotherapy, plan the appointment around what she has heard from her medical team."
+      ],
+      [
+        "Records you must keep",
+        "Her medicines, the instructions she passed on, the state of each nail and photos with consent, whether there was a scratch, and that the tools were sterilised."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> the client can show her medical team the changes over time, and the records protect you."
+  },
+  "tip": "During chemotherapy the client sometimes just wants to feel normal for an hour. Ask what would feel good today. Sometimes it is only oil, cream and a chat, and that is a full treatment.",
+  "glossary": [
+    [
+      "photosensitising medicine",
+      "A medicine that makes the skin and the nail react more strongly to the sun. For example certain antibiotics, certain anti-inflammatories and acne tablets."
+    ],
+    [
+      "chemotherapy",
+      "Drug treatment for cancer. It often weakens the immune system, and changes the skin and the nails."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury more easily leaves a dark mark."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after an injury to the skin or irritation. Common on darker skin and can last for months."
+    ],
+    [
+      "free edge",
+      "The part of the nail that sticks out beyond the fingertip. This is the part you shorten and shape."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria, viruses and spores, in an autoclave or a dry heat oven. Required for every tool that has penetrated the skin or had blood on it."
+    ],
+    [
+      "cuticle nippers",
+      "Small, sharp nippers for trimming dead skin that is already detached. Not for cutting live skin."
+    ],
+    [
+      "cuticle pusher",
+      "A metal tool with a rounded, flat end for pushing back the skin, and at the other end a bevelled edge for lifting dead skin off the plate."
+    ],
+    [
+      "sterilisation indicator",
+      "A strip on the sterilisation pouch that changes colour once the pouch has been through sterilisation. If the colour has not changed, the tools in the pouch have not been sterilised."
+    ]
+  ],
+  "purpose": "Gentle, safe care for nails and skin that have changed because of medicines, with checking, records and referral in time.",
+  "sources": [
+    "DermNet: a nail lifting from its bed, causes and cosmetic care",
+    "Review on gel polish safety: damage to the plate, allergy and lamps (PMC13217139)",
+    "Systematic review of skin disease from nail cosmetics (PMC12539760)",
+    "Ministry of Health uniform specification for item 1.4a (Israel; non-medical body treatments, manicure and pedicure): hygiene, disinfection and sterilisation",
+    "Business Licensing Regulations (proper sanitary conditions for non-medical businesses treating the human body) (Israel, 1992)",
+    "DermNet: paronychia, acute and chronic",
+    "General professional knowledge of manicure technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "30 minutes"
+    ],
+    [
+      "Depth",
+      "Nail plate only"
+    ],
+    [
+      "Skin types",
+      "Sensitive skin, all skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Fine, fragrance-free products"
+    ],
+    [
+      "Frequency",
+      "According to the client's condition"
+    ],
+    [
+      "Level",
+      "Experienced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Nippers on skin dried by isotretinoin",
+      "Oil and a soft push only. The skin tears easily."
+    ],
+    [
+      "Gel during chemotherapy",
+      "No. Gentle regular polish only if her medical team has not said otherwise."
+    ],
+    [
+      "Recommending a supplement or ointment for the nail",
+      "Refer her to her medical team. Do not recommend medical products."
+    ],
+    [
+      "Not asking what her medical team said",
+      "Ask at every visit and write it down."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Tell me which medicines you are taking, and whether anyone has said anything to you about nails or polish. That decides what we do today.\""
+    ],
+    [
+      "During",
+      "\"I am working with sterilised tools and not cutting any skin. Right now the most important thing is not to make a wound.\""
+    ],
+    [
+      "After",
+      "\"If redness, swelling or a temperature appears around a nail, call your medical team straight away. Do not wait for the next visit.\""
+    ]
+  ]
+}

@@ -1,0 +1,350 @@
+{
+  "company": "Biofor",
+  "companyHe": "ביופור",
+  "website": "https://www.biofor.co.il/",
+  "identifiedConfidence": "high",
+  "identificationNote": "Biofor (ביופור) is an Israeli 'scientific cosmetics' company in Ramat Gan (5 Shoham St, Bursa complex), founded by Dr. Ronit Segev, selling only through authorized cosmeticians after a skin diagnosis (its 'GSE' personalisation method with Ampulite cream + ampoules). Official site biofor.co.il (Hebrew, English, Russian). All data below is from the English and Hebrew product pages listed in the site's products-sitemap. No pH is published for any product; concentrations are given only where the site states them.",
+  "checked": "2026-12-06",
+  "products": [
+    {
+      "name": "Bio Peel Glycolic",
+      "category": "peel-glycolic",
+      "use": "professional",
+      "actives": "Glycolic acid",
+      "concentration": "16% glycolic acid",
+      "ph": null,
+      "url": "https://www.biofor.co.il/products/bio-peel-glycolic/",
+      "note": "Hebrew name on site: ביופיל גליקוליק. 50 ml. Maker: for clinic use only; up to four layers per session; series of 3-4 treatments; can be layered with Bio Peel Lactic / Azo Peel; maker says usable up to Fitzpatrick 4-5 with customization."
+    },
+    {
+      "name": "Bio Peel Lactic",
+      "category": "peel-lactic",
+      "use": "professional",
+      "actives": "Lactic acid",
+      "concentration": "16% lactic acid",
+      "ph": null,
+      "url": "https://www.biofor.co.il/products/bio-peel-lactic/",
+      "note": "Hebrew name on site: ביופיל לקטיק. 50 ml. Maker: for clinic use only; up to four layers per session; positioned for sensitive / redness-prone skin."
+    },
+    {
+      "name": "Azo Peel",
+      "category": "peel-azelaic",
+      "use": "professional",
+      "actives": "Azelaic acid, lactic acid, salicylic acid",
+      "concentration": "20% azelaic acid (lactic and salicylic percentages not stated)",
+      "ph": null,
+      "url": "https://www.biofor.co.il/products/azo-peel/",
+      "note": "Hebrew name on site: אזו פיל. 50 ml. Maker: for clinic use only; acne, sebum imbalance, pigmentation; up to four layers; can be layered with AHA peels."
+    },
+    {
+      "name": "Multi Level",
+      "category": "peel-combination",
+      "use": "retail",
+      "actives": "Lactic acid, glycolic acid, phytic acid, salicylic acid, niacinamide, potassium azeloyl diglycinate (PAD), green tea, glycine, witch hazel, cucumber, aloe",
+      "concentration": null,
+      "ph": null,
+      "url": "https://www.biofor.co.il/products/multi-level/",
+      "note": "Hebrew name on site: מולטי לבל. Home-use dual-texture resurfacing pads (40 / 10 pads), leave-on; maker: 2-3 evenings per week, not for daily use. Not an in-clinic peel."
+    },
+    {
+      "name": "Bright",
+      "category": "peel-combination",
+      "use": "retail",
+      "actives": "Glycolic acid, lactic acid, salicylic acid, urea",
+      "concentration": null,
+      "ph": null,
+      "url": "https://www.biofor.co.il/products/bright-2/",
+      "note": "Hebrew name on site: ברייט. 30 ml home-use exfoliating product (leave-on), dispensed by the cosmetician after diagnosis; maker: post-acne marks, comedones, pores; for lighter skin up to Fitzpatrick 3.5 as a summer alternative to Renew."
+    },
+    {
+      "name": "Double Peel",
+      "category": "peel-brightening",
+      "use": "retail",
+      "actives": "Glycolic acid, lactic acid, salicylic acid, kojic acid, arbutin; also vitamin C, acetyl glucosamine, zinc, aloe",
+      "concentration": null,
+      "ph": null,
+      "url": "https://www.biofor.co.il/products/double-peel-2/",
+      "note": "Hebrew name on site: דאבל פיל. 30 ml home-use AHA+BHA brightening cream, evening only; despite the name it is not an in-clinic peel."
+    },
+    {
+      "name": "Lacto Feel",
+      "category": "peel-lactic",
+      "use": "retail",
+      "actives": "Lactic acid, salicylic acid",
+      "concentration": "10% lactic acid, 2% salicylic acid",
+      "ph": null,
+      "url": "https://www.biofor.co.il/products/lacto-feel-3/",
+      "note": "Hebrew name on site: לקטו פיל. 15 / 30 / 100 ml home-use renewal cream, once daily in the evening; maker positions it for mature, thin, sensitive and dark skin and post-peel maintenance. Not an in-clinic peel."
+    },
+    {
+      "name": "Lacto Feel+",
+      "category": "peel-brightening",
+      "use": "retail",
+      "actives": "Lactic acid, salicylic acid, kojic acid, arbutin",
+      "concentration": "10% lactic acid (salicylic percentage not stated)",
+      "ph": null,
+      "url": "https://www.biofor.co.il/products/lacto-feel-plus-2/",
+      "note": "Hebrew name on site: לקטו פיל +. 30 ml home-use renewal + brightening cream; maker: gentler than Lacto Feel, for sensitive / dark skin with pigmentation."
+    },
+    {
+      "name": "Renew",
+      "category": "peel-retinol",
+      "use": "retail",
+      "actives": "Granactive retinoid, retinol, alpha and beta hydroxy acids, recovery agents",
+      "concentration": null,
+      "ph": null,
+      "url": "https://www.biofor.co.il/products/renew/",
+      "note": "Hebrew name on site: רניו. 30 ml highly active home-use renewal product dispensed by the cosmetician; NOT an in-clinic retinol peel. Category mapped as the brand's retinoid renewal product."
+    },
+    {
+      "name": "Renew+",
+      "category": "peel-retinol",
+      "use": "retail",
+      "actives": "Granactive retinoid, retinol, alpha and beta hydroxy acids, restorative agents, kojic acid, arbutin",
+      "concentration": null,
+      "ph": null,
+      "url": "https://www.biofor.co.il/products/renew-plus/",
+      "note": "Hebrew name on site: רניו פלוס +. 30 ml home-use; Renew plus melanin inhibitors for pigmentation. NOT an in-clinic retinol peel."
+    },
+    {
+      "name": "Azelight+",
+      "category": "peel-azelaic",
+      "use": "retail",
+      "actives": "Azelaic acid, niacinamide, salicylic acid, zinc, anti-inflammatory agents",
+      "concentration": "20% azelaic acid",
+      "ph": null,
+      "url": "https://www.biofor.co.il/products/azelight-2/",
+      "note": "Hebrew name on site: אזלייט +. 30 ml leave-on home acne treatment (not an in-clinic peel); maker also cites benefit for pigmentation."
+    },
+    {
+      "name": "Azo Care",
+      "category": "peel-azelaic",
+      "use": "retail",
+      "actives": "Azelaic acid, niacinamide, zinc, soothing agents",
+      "concentration": "15% azelaic acid",
+      "ph": null,
+      "url": "https://www.biofor.co.il/products/azo-care-2/",
+      "note": "Hebrew name on site: אזו קייר. 30 ml leave-on home treatment for mild-moderate acne, sensitive skin, rosacea-type redness; maker: suitable for ages 8-13."
+    },
+    {
+      "name": "Azelight",
+      "category": "peel-azelaic",
+      "use": "retail",
+      "actives": "Azelaic acid, recovery agents",
+      "concentration": null,
+      "ph": null,
+      "url": "https://www.biofor.co.il/products/azelight-3/",
+      "note": "Hebrew name on site: אזלייט. 30 ml leave-on home treatment for acne incl. hormonal and back/shoulder acne; azelaic percentage not stated."
+    },
+    {
+      "name": "Skin Tone",
+      "category": "serum-brightening",
+      "use": "retail",
+      "actives": "Kojic acid, arbutin, tranexamic acid, antioxidants",
+      "concentration": null,
+      "ph": null,
+      "url": "https://www.biofor.co.il/products/skin-tone-2/",
+      "note": "Hebrew name on site: סקין טון. 30 ml active cream for hyperpigmentation; maker recommends use before/after microneedling, laser or peels to prevent post-treatment pigmentation; applied 20-30 min after the exfoliating product."
+    },
+    {
+      "name": "Spotless",
+      "category": "serum-brightening",
+      "use": "retail",
+      "actives": "Tranexamic acid, potassium azeloyl diglycinate (PAD), phenylethyl resorcinol, green tea extract",
+      "concentration": null,
+      "ph": null,
+      "url": "https://www.biofor.co.il/products/spotless/",
+      "note": "Hebrew name on site: ספוטלס. 30 ml serum for hyperpigmentation incl. hormonal melasma; maker: pre/post-procedure pigmentation prevention; Skin Tone may be layered on top."
+    },
+    {
+      "name": "Light Cream",
+      "category": "cream-moisturizer-light",
+      "use": "retail",
+      "actives": "Beta White, Tyrostat, Melanostatine-5 (melanin inhibitors)",
+      "concentration": null,
+      "ph": null,
+      "url": "https://www.biofor.co.il/products/light-cream-2/",
+      "note": "Hebrew name on site: לייט קרם. 50 ml lightweight moisturizer for normal to oily skin with brightening actives; complements Skin Tone. Maker does not use the word non-comedogenic."
+    },
+    {
+      "name": "Derma Peel",
+      "category": "toner",
+      "use": "retail",
+      "actives": "AHA, BHA, sulfur, echinacea, allantoin",
+      "concentration": null,
+      "ph": null,
+      "url": "https://www.biofor.co.il/products/derma-peel-2/",
+      "note": "Hebrew name on site: דרמפיל. 120 ml hydroxy-acid therapeutic toner for oily / acne-prone skin; maker says it also enhances professional treatments and prepares skin for Kure. Despite the name, it is a toner, not a peel."
+    },
+    {
+      "name": "Soapless Soap",
+      "category": "cleanser-gentle",
+      "use": "retail",
+      "actives": "Alpha and beta hydroxy acids, tea tree oil",
+      "concentration": null,
+      "ph": null,
+      "url": "https://www.biofor.co.il/products/soapless-soap-2/",
+      "note": "Hebrew name on site: אל-סבון. 100 / 250 ml soap-free cleanser; maker: gentle, all skin types incl. dry and mature; prepares skin for active products. Contains hydroxy acids."
+    },
+    {
+      "name": "Gentle Clean",
+      "category": "cleanser-gentle",
+      "use": "retail",
+      "actives": "Glycyrrhizin, aloe vera, allantoin, lactic acid",
+      "concentration": null,
+      "ph": null,
+      "url": "https://www.biofor.co.il/products/gentle-clean-3/",
+      "note": "Hebrew name on site: ג'נטל קלין. 160 / 270 ml micellar foaming cleanser, soap-free, no parabens or SLS (maker); for delicate, dry or sensitive skin."
+    },
+    {
+      "name": "Skin Brush",
+      "category": "mechanical-scrub",
+      "use": "retail",
+      "actives": "Silica particles (crystals); allantoin, bisabolol, jojoba oil, glycerin, hyaluronic acid, aloe, vitamin E",
+      "concentration": null,
+      "ph": null,
+      "url": "https://www.biofor.co.il/products/skin-brush/",
+      "note": "Hebrew name on site: סקין בראש. 50 / 100 ml crystal micro-dermabrasion scrub; maker: for pre-peel prep in the clinic or regular home use, 1-1.5 min, 2-3x/week for sensitive/normal skin."
+    },
+    {
+      "name": "Calming",
+      "category": "mask-calming",
+      "use": "professional",
+      "actives": "Zinc, calamine, calendula oil, hemp oil, neem oil, bisabolol, allantoin (Hebrew page adds tea tree, thymol, propolis, vitamin B5)",
+      "concentration": null,
+      "ph": null,
+      "url": "https://www.biofor.co.il/products/calming/",
+      "note": "Hebrew name on site: קאלמינג. Calming Mask, 50 / 250 ml. Maker: used in clinics after peels, IPL, waxing, microneedling, and also sold for home use; can be left on for hours or overnight."
+    },
+    {
+      "name": "K-Repair",
+      "category": "post-procedure",
+      "use": "professional",
+      "actives": "Vitamin K1, vitamin K2 (MK-7), bioflavonoids, dipotassium glycyrrhizate, panthenol, bisabolol, allantoin, sodium hyaluronate, phosphatidylcholine, PAD, ascorbyl tetraisopalmitate, tocopherol, green tea, aloe, Pseudoalteromonas ferment extract",
+      "concentration": null,
+      "ph": null,
+      "url": "https://www.biofor.co.il/products/k-repair/",
+      "note": "Hebrew name on site: קיי ריפייר. 30 / 15 ml 'Professional Skin Recovery Cream'; maker: after chemical peels, laser, IPL, plasma, fractional RF, microneedling; can be applied right after the procedure and through recovery."
+    },
+    {
+      "name": "Vitamin C Serum",
+      "category": "serum-vitamin-c",
+      "use": "retail",
+      "actives": "Ascorbyl tetraisopalmitate, sodium ascorbyl phosphate (two vitamin C derivatives), SOD, pentapeptide-3, green tea, squalane, hyaluronic acid, vitamin E",
+      "concentration": null,
+      "ph": null,
+      "url": "https://www.biofor.co.il/products/vitamin-c-serum-2/",
+      "note": "Hebrew name on site: סרום ויטמין סי. 30 ml; vitamin C percentage not stated ('therapeutic concentration' only). Sold via authorized clinics after diagnosis."
+    },
+    {
+      "name": "Pro – Lift",
+      "category": "serum-peptide",
+      "use": "retail",
+      "actives": "Matrixyl 3000, SYN-COLL (biomimetic peptides), ectoin, Aquaxyl, propanediol, tocopherols, vitamin C, bisabolol, allantoin, glycyrrhizin",
+      "concentration": null,
+      "ph": null,
+      "url": "https://www.biofor.co.il/products/pro-lift-2/",
+      "note": "Hebrew name on site: פרו-ליפט. 50 ml peptide serum; maker positions it alongside anti-aging treatments. Name written 'Pro – Lift' (EN) / 'Pro-Lift' (HE)."
+    },
+    {
+      "name": "Vita+ Serum",
+      "category": "serum-calming",
+      "use": "retail",
+      "actives": "Vitamins C and E, essential fatty acids, antioxidants, herbal extracts",
+      "concentration": null,
+      "ph": null,
+      "url": "https://www.biofor.co.il/products/vita-plus-serum/",
+      "note": "Hebrew name on site: סרום ויטה +. 30 ml; maker: calms and soothes during renewal / peeling processes and supports the barrier."
+    },
+    {
+      "name": "Spring Multi Vitamin",
+      "category": "massage-cream-or-oil",
+      "use": "professional",
+      "actives": "Sea buckthorn oil, jojoba oil, hyaluronic acid, grapeseed oil, vitamins B3, B5, E",
+      "concentration": null,
+      "ph": null,
+      "url": "https://www.biofor.co.il/products/spring-multi-vitamin/",
+      "note": "Hebrew name on site: סרום פנים וגוף ספרינג. 100 / 250 ml two-phase 'vitamin-rich massage serum' for face and body. Maker does not state clinic-only vs home; 'professional' here reflects its massage-medium role only."
+    },
+    {
+      "name": "Enrich Cream",
+      "category": "cream-moisturizer-light",
+      "use": "retail",
+      "actives": "Vitamin E, allantoin, squalane, hyaluronic acid",
+      "concentration": null,
+      "ph": null,
+      "url": "https://www.biofor.co.il/products/enrich-cream-2/",
+      "note": "Hebrew name on site: קרם אנריץ'. 50 ml fragrance-free, colourant-free; light texture for oily skin (Enrich Medium variant for normal skin); maker notes suitability for post-procedure care; jar version can be customized with actives (GSE method)."
+    },
+    {
+      "name": "Active Light",
+      "category": "cream-moisturizer-light",
+      "use": "retail",
+      "actives": "Biomimetic peptides, centella asiatica, Dunaliella algae, humectant complex",
+      "concentration": null,
+      "ph": null,
+      "url": "https://www.biofor.co.il/products/active-light-2/",
+      "note": "Hebrew name on site: אקטיב לייט. 50 ml active moisturizer for normal to oily skin; maker: good after peels to prevent dryness and visible peeling."
+    },
+    {
+      "name": "Skin Active",
+      "category": "cream-moisturizer-rich",
+      "use": "retail",
+      "actives": "Biomimetic peptides, centella asiatica, Dunaliella algae, humectant complex",
+      "concentration": null,
+      "ph": null,
+      "url": "https://www.biofor.co.il/products/skin-active/",
+      "note": "Hebrew name on site: סקין אקטיב. 50 ml richer twin of Active Light, for normal to dry skin; maker: post-peel recovery."
+    },
+    {
+      "name": "Hydro",
+      "category": "cream-moisturizer-light",
+      "use": "retail",
+      "actives": "Azelaic acid, salicylic acid, urea",
+      "concentration": "3% azelaic acid, 0.5% salicylic acid, 5% urea",
+      "ph": null,
+      "url": "https://www.biofor.co.il/products/hydro-2/",
+      "note": "Hebrew name on site: הידרו. 50 ml lightweight moisturizer for acne-prone / oily skin during and after acne treatment; maker: safe for extended sun exposure."
+    },
+    {
+      "name": "Kure",
+      "category": "cream-moisturizer-light",
+      "use": "retail",
+      "actives": "Niacinamide, potassium azeloyl diglycinate (PAD), salicylic acid, allantoin, dipotassium glycyrrhizate, green tea",
+      "concentration": null,
+      "ph": null,
+      "url": "https://www.biofor.co.il/products/kure/",
+      "note": "Hebrew name on site: קיור. 30 ml light-texture therapeutic cream for red / inflammatory acne that also acts as the moisturizer."
+    },
+    {
+      "name": "Firming Eye cream",
+      "category": "cream-eye",
+      "use": "retail",
+      "actives": "Biomimetic peptides, essential fatty acids, acetyl glucosamine",
+      "concentration": null,
+      "ph": null,
+      "url": "https://www.biofor.co.il/products/firming-2/",
+      "note": "Hebrew name on site: קרם עיניים פירמינג. 15 / 30 ml; pat on, morning and evening."
+    },
+    {
+      "name": "AMPULITE CREAM",
+      "category": "cream-moisturizer-rich",
+      "use": "retail",
+      "actives": "Shea butter, squalane, humectants, dipalmitoyl hydroxyproline",
+      "concentration": null,
+      "ph": null,
+      "url": "https://www.biofor.co.il/products/ampulite-cream-2/",
+      "note": "Hebrew name on site: קרם אמפולייט. 50 ml base cream of the brand's personalisation method: up to three ampoules are mixed in by the cosmetician. Maker does not grade its texture; 'rich' is based on its shea/squalane base."
+    },
+    {
+      "name": "Sun Brush",
+      "category": "spf-mineral",
+      "use": "retail",
+      "actives": "Titanium dioxide, iron oxide, aloe vera, chamomile",
+      "concentration": null,
+      "ph": null,
+      "url": "https://www.biofor.co.il/products/sun-brush/",
+      "note": "Hebrew name on site: סאן בראש. 5 g mineral powder sunscreen SPF 30 (Hebrew page) in a brush applicator; for reapplication over makeup; Hebrew page states water resistant up to 80 minutes."
+    }
+  ]
+}

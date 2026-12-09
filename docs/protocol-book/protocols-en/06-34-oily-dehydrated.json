@@ -1,0 +1,312 @@
+{
+  "id": "06-34-oily-dehydrated",
+  "chapter": 6,
+  "chapterTitle": "Chemical peels",
+  "number": "6.34",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Peel for oily, dehydrated skin",
+  "subtitle": "Oily skin that feels tight: lactic acid together with PHA, which exfoliate gently and put water back into the skin, without drying out the oil even more.",
+  "tags": [
+    "Depth: very superficial",
+    "45 minutes",
+    "All skin tones",
+    "Course: 4–6 treatments"
+  ],
+  "what": {
+    "text": "Skin that lacks water, not oil, is called [[dehydrated skin]]. Oily skin can be dehydrated: shiny but tight, with fine flakes and clogged pores. [[lactic acid]] and [[PHA]] both bind moisture (each is a [[humectant]]): they exfoliate the dead cells and also draw water into the top layer.",
+    "why": "<b>Why this is common:</b> many clients with oily skin dry it out on purpose, with strong cleansers and acne products. The skin responds with more oil and a feeling of tightness. A drying peel will make the cycle worse. A peel that puts moisture back can help break it."
+  },
+  "suits": [
+    "Shiny skin that feels tight after cleansing",
+    "Fine flakes on oily skin, mainly around the nose",
+    "A client who uses strong cleansers or drying acne products",
+    "Oily skin that reacted to a BHA peel with dryness"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no peel. Offer a gentle classic facial until breastfeeding has finished",
+      "Yellowish, greasy flakes with redness around the nose and eyebrows (professionally called [[seborrhoeic dermatitis]]): acids make it worse. Recommend a check with a dermatologist",
+      "Isotretinoin tablets for acne in the last six months. They thin the skin a great deal",
+      "An active herpes sore (cold sore on the lip): do not treat until it has fully healed. If the client gets recurring cold sores, suggest she asks a doctor about prevention before a peel around the mouth, because the peel can trigger an outbreak",
+      "Open wounds, sunburn, inflammation or infection in the area (fungal infection, impetigo, warts)",
+      "Waxing in the area in the last week, injections in the last week, or laser, a peel or microdermabrasion in the last two weeks",
+      "Vitamin A creams (retinol or a prescription cream) in the last week, and on darker skin in the last two weeks. They already exfoliate the skin by themselves",
+      "Skin that is tanned right now, or a sunny holiday in the next two weeks"
+    ],
+    "why": "<b>Why:</b> flakes on oily skin are not always dryness. Seborrhoeic dermatitis looks similar, and acids make it worse."
+  },
+  "adjust": {
+    "intro": "Decide the group by the [[Fitzpatrick scale]] and how tight and burning the skin is. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Tight, burning, reddened skin, or Fitzpatrick IV–VI.",
+      "m": "Shiny, tight skin, with no burning.",
+      "r": "Thick oily skin, tight only after cleansing."
+    },
+    "rows": [
+      [
+        "Two weeks before",
+        "A gentle cleanser instead of the strong one, a light moisture-binding cream",
+        "The same",
+        "The same"
+      ],
+      [
+        "Patch test",
+        "Always, 48 hours before",
+        "At the first treatment",
+        "At the first treatment"
+      ],
+      [
+        "Stopping retinol and drying acne products",
+        "14 days",
+        "7 days",
+        "7 days"
+      ],
+      [
+        "Degreasing",
+        "One gentle pass",
+        "One pass",
+        "One pass"
+      ],
+      [
+        "Product",
+        "PHA only at the first treatment",
+        "Lactic and PHA",
+        "Lactic and PHA"
+      ],
+      [
+        "Time at the first treatment",
+        "The manufacturer's shortest",
+        "The manufacturer's shortest",
+        "The manufacturer's shortest"
+      ],
+      [
+        "Endpoint",
+        "By the clock",
+        "The first pink or the end of the time",
+        "Soft pink or the end of the time"
+      ],
+      [
+        "Interval",
+        "3 weeks",
+        "2 weeks",
+        "2 weeks"
+      ]
+    ],
+    "why": "<b>Why change the cleanser first:</b> as long as the strong cleanser stays, it dries the skin out again every morning, and the peel cannot fix that."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Two weeks before",
+        "A gentle cleanser instead of a strong foaming one, a light cream with a humectant, a light SPF 50."
+      ],
+      [
+        "On the day",
+        "Ask: \"How does your skin feel now, an hour after cleansing this morning?\". Tight: still dehydrated."
+      ]
+    ],
+    "why": "<b>Why this question:</b> it tells you whether the new routine is already working, before you have even touched the skin."
+  },
+  "equipment": [
+    "A professional combined lactic acid and PHA product, or both separately from the same manufacturer, up to 30% (according to the manufacturer's instructions)",
+    "Gentle cleanser, a gentle degreasing product, petroleum jelly, eye pads",
+    "Brush, timer",
+    "Humectant serum, a hydrating mask, a light non-comedogenic cream, SPF 50"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "photo-consent"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and photos",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Ask which cleanser and which acne products she uses, and how often. Take a \"before\" photo in the same lighting at every treatment (with the {{form:photo-consent}}).",
+      "check": "The form is complete and signed, nothing on the \"when not to treat\" list applies, and the \"before\" photo has been taken. You know which cleanser and which acne products she uses.",
+      "stop": "Yellowish, greasy flakes with redness around the nose and eyebrows: no peel, and recommend a check with a dermatologist."
+    },
+    {
+      "title": "Gentle cleansing and measured degreasing",
+      "text": "Cleanse with a gentle cleanser, degrease with one pass only and pat dry.",
+      "why": "<b>Why only one pass:</b> it is enough for the acid to spread evenly. More than that also removes the little moisture that is left.",
+      "check": "Only one degreasing pass, and patting dry."
+    },
+    {
+      "title": "Protection",
+      "text": "Petroleum jelly on the sides of the nose, the corners of the mouth and the lip line. Damp pads over the eyes.",
+      "illustration": "face-protect.svg",
+      "check": "Petroleum jelly on the sides of the nose, the corners of the mouth and the lip line, and pads over the eyes."
+    },
+    {
+      "title": "Application",
+      "text": "One thin layer: forehead, nose and chin, then the cheeks. Timer.",
+      "illustration": "face-order.svg",
+      "check": "One thin layer, in order, and the timer is running."
+    },
+    {
+      "title": "Monitoring",
+      "text": "Ask about stinging and look. Dehydrated skin may sting earlier than expected.",
+      "illustration": "endpoint-scale.html",
+      "why": "<b>Rule:</b> stinging above 6 or pink that is getting stronger: remove it.",
+      "check": "Stinging earlier than expected, and the colour of the skin.",
+      "stop": "Stinging above 6 or pink that is getting stronger: remove it."
+    },
+    {
+      "title": "Removal and a hydrating finish",
+      "text": "Remove according to the manufacturer with cool water. On skin that is still damp: humectant serum, a hydrating mask, a light non-comedogenic cream and SPF 50.",
+      "why": "<b>Why on damp skin:</b> a humectant needs water so it can hold it in the skin.",
+      "check": "The serum went on damp skin, and a light cream and SPF 50 are on."
+    }
+  ],
+  "after": {
+    "items": [
+      "A gentle cleanser only, morning and evening",
+      "A light moisture-binding cream twice a day, even when the skin is shiny",
+      "No acids, retinol or drying acne products for 5–7 days",
+      "A light SPF 50 every morning"
+    ],
+    "why": "<b>What to expect:</b> for many clients the tight feeling eases as soon as the next day, and the shine goes down gradually once the skin is no longer \"making up\" for the dryness."
+  },
+  "doctor": "Burning or redness that does not pass within 24–48 hours, red greasy flakes that get worse, or a rash. Record it, photograph it and refer to a dermatologist.",
+  "series": {
+    "cards": [
+      [
+        "4–6 treatments",
+        "One every two weeks"
+      ],
+      [
+        "The home routine",
+        "A gentle cleanser and a moisture-binding cream. That is half the result"
+      ]
+    ],
+    "why": "<b>Records you must keep:</b> product, time, reaction, and the feeling of tightness as the client describes it at each visit."
+  },
+  "tip": "UK prerequisites: England plans to bring this peel into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Before you offer it, see Working in England (1.23) at the front of the book. Many clients with oily skin are afraid of cream. Explain that dehydrated skin produces more oil to protect itself, and that the right light cream can help reduce the shine.",
+  "glossary": [
+    [
+      "dehydrated skin",
+      "Skin that is short of water, not oil. Even oily skin can be dehydrated: shiny but tight and flaky."
+    ],
+    [
+      "lactic acid",
+      "A milk acid from the AHA group. Gentle, it binds moisture to the skin and slows down pigment production."
+    ],
+    [
+      "PHA (polyhydroxy acids)",
+      "Acids with a very large molecule, such as gluconolactone. They penetrate slowly, hardly irritate, and also bind moisture and protect against oxidation."
+    ],
+    [
+      "humectants",
+      "Ingredients that draw water in and hold it in the skin, such as glycerin, hyaluronic acid and lactic acid."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "SPF 50",
+      "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "A strong acne medicine taken as tablets. It thins the skin, so no peels for six months after it."
+    ],
+    [
+      "seborrhoeic dermatitis",
+      "A chronic skin inflammation with yellowish, greasy flakes and redness, mainly around the nose, in the eyebrows and on the scalp. It looks like dryness, but acids make it worse. The diagnosis is a doctor's."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "EU SCCNFP opinion on alpha-hydroxy acids (salon products up to 30%, pH 3.0)",
+      "url": "https://ec.europa.eu/health/archive/ph_risk/committees/sccp/documents/out121_en.pdf"
+    },
+    {
+      "title": "Kornhauser 2010, Hydroxy acids: PHA and bionic acids (PMC3047947)",
+      "url": "https://europepmc.org/article/PMC/PMC3047947"
+    },
+    {
+      "title": "Castillo & Keri 2018, Chemical peels in the treatment of acne (PMC6053170)",
+      "url": "https://europepmc.org/article/PMC/PMC6053170"
+    },
+    {
+      "title": "Rev Med Liège, superficial peels: contraindications and tests",
+      "url": "https://orbi.uliege.be/bitstream/2268/9373/1/COMMENT..JEUNESSE.pdf"
+    },
+    {
+      "title": "Khunger, Prevention of complications in chemical peeling (PMC3047741)",
+      "url": "https://europepmc.org/article/PMC/PMC3047741"
+    },
+    {
+      "title": "Dermalogica, How to take care of your skin after a peel",
+      "url": "https://pro.dermalogica.com/wp-content/uploads/2021/02/how-to-take-care-of-your-skin-after-a-peel.pdf"
+    }
+  ],
+  "purpose": "To exfoliate oily, dehydrated skin gently and put water back into it, without drying out the oil even more.",
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Very superficial"
+    ],
+    [
+      "Skin types",
+      "All skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No peel"
+    ],
+    [
+      "Frequency",
+      "Every two weeks, 4–6 treatments"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Degreasing hard because the skin is oily",
+      "One pass only. More than that also removes the moisture."
+    ],
+    [
+      "Thinking shiny skin does not need moisture",
+      "A light moisture-binding cream twice a day, even when the skin is shiny."
+    ],
+    [
+      "Carrying on with a strong cleanser at home",
+      "Switch to a gentle cleanser, and stop drying acne products before the treatment."
+    ],
+    [
+      "Humectant serum on dry skin",
+      "Apply it to damp skin."
+    ],
+    [
+      "Treating seborrhoeic dermatitis",
+      "Acids make it worse. Recommend a check with a dermatologist."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Your skin is oily but thirsty for water. The strong cleanser dries it out, and it makes up for it with more oil.\""
+    ],
+    [
+      "During",
+      "\"Dehydrated skin sometimes stings early. If it gets stronger, tell me.\""
+    ],
+    [
+      "After",
+      "\"A gentle cleanser only and a light cream twice a day. No drying acne products for a few days, and SPF 50.\""
+    ]
+  ]
+}

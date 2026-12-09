@@ -1,0 +1,61 @@
+{
+  "id": "brows-lashes",
+  "order": 9,
+  "lang": "en-GB",
+  "title": "brows and lashes supplement",
+  "who": "Client",
+  "when": "Before tinting, henna, a lash lift, lamination or lash extensions",
+  "questions": [
+    {
+      "section": "Before a brow or lash treatment"
+    },
+    {
+      "q": "Have you ever had a black henna tattoo?",
+      "type": "yesno",
+      "ifYes": "Risk of allergy to tint (PPD). A patch test is a must, and if in doubt, do not tint."
+    },
+    {
+      "q": "Have you ever reacted to hair dye?",
+      "type": "yesno",
+      "ifYes": "A patch test is a must."
+    },
+    {
+      "q": "Do you have an eye infection, dry eye or a stye?",
+      "type": "yesno",
+      "ifYes": "Do not treat until the eye is healthy."
+    },
+    {
+      "q": "Do you wear contact lenses?",
+      "type": "yesno",
+      "ifYes": "She takes them out before the treatment."
+    },
+    {
+      "q": "Have you had eye surgery or an eye treatment in the last six months?",
+      "type": "yesno",
+      "ifYes": "An eye that is still healing: do not treat until the area has fully healed."
+    },
+    {
+      "q": "Are you allergic to adhesives or formaldehyde?",
+      "type": "yesno",
+      "ifYes": "No lash extensions."
+    },
+    {
+      "section": "Patch test"
+    },
+    {
+      "q": "Date and result of the patch test",
+      "type": "text",
+      "placeholder": "Filled in by the therapist"
+    },
+    {
+      "section": "Declaration and signature"
+    },
+    {
+      "q": "I confirm that all the information I have given is true and complete, and that I will tell the therapist if anything changes before my next treatment. I consent to this health information being kept as described in the consultation form.",
+      "type": "choice",
+      "options": [
+        "I confirm"
+      ]
+    }
+  ]
+}

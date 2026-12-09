@@ -1,0 +1,328 @@
+{
+  "id": "11-23-plasma-healing-follow-up",
+  "chapter": 11,
+  "chapterTitle": "Microneedling, needle-free mesotherapy and plasma",
+  "number": "11.23",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "prerequisites": true,
+  "title": "Healing and follow-up after plasma",
+  "subtitle": "What happens at home and at the visits after [[plasma]]: [[scabs]], hygiene, sun and preventing marks, up to the check that decides whether another treatment is needed.",
+  "tags": [
+    "Depth: follow-up, no treatment",
+    "15–20 minutes",
+    "Every client who has had plasma",
+    "After every treatment"
+  ],
+  "glance": [
+    [
+      "Time",
+      "15–20 minutes per visit"
+    ],
+    [
+      "Depth",
+      "Follow-up, no treatment"
+    ],
+    [
+      "Skin types",
+      "Every client who has had plasma"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No plasma treatment in the first place"
+    ],
+    [
+      "Frequency",
+      "Day 3, after the scabs fall off, and after 4–6 weeks"
+    ],
+    [
+      "Level",
+      "Every therapist who offers plasma"
+    ]
+  ],
+  "purpose": "To guide the client from the day of the plasma treatment to the check after 4–6 weeks, so that the skin heals with no infection, no scar and no mark.",
+  "prereq": {
+    "items": [
+      "A written diagnosis from a doctor that the lesion is benign, for each lesion separately, before the treatment. No letter, no treatment",
+      "[[certification]]: a recognised [[plasma]] course and a certificate for the device, kept in the business file",
+      "A device with valid [[medical device registration]], used only within its intended uses and limits",
+      "A sterile, single-use tip for every client, thrown into the [[sharps bin]] at the end",
+      "Professional liability insurance that names plasma",
+      "Written consent that mentions scarring, a change in skin colour, long healing, and that no result is promised",
+      "Records: a before photo, the position of each lesion, a description of its size in words, and the reference of the doctor's letter",
+      "Eye protection for the client, and no numbing cream",
+      "Check the limits: the information here is for background study, and the limits of the profession and its regulation may change or be interpreted differently by the authorities. Before you carry it out, check the law, guidance from the authorities, your professional insurance policy and your recognised training to see whether you may perform the treatment and under what conditions"
+    ],
+    "why": "<b>Why a doctor's diagnosis:</b> [[melanoma]] can look exactly like a benign lesion. Plasma burns away the tissue the doctor needs to make a diagnosis, and then a cancer can be missed. This is the only place in the book where you need a letter from a doctor, and it is not a matter of judgement."
+  },
+  "what": {
+    "text": "After [[plasma]] the skin goes through several stages: swelling and redness in the first days, small [[scabs]] that usually fall off within one to two weeks, and pink, delicate skin that stays that way for a few weeks. At each stage there are things to do and things not to do. This protocol is the sheet the client takes home, plus your visits.",
+    "why": "<b>Why close follow-up:</b> the complications of plasma, scarring and marks, are decided in the weeks afterwards, not in the treatment itself. A scab pulled off, sun on pink skin or an infection left untreated leaves a permanent mark."
+  },
+  "suits": [
+    "Every client after plasma (11.18–11.22)",
+    "Darker skin or skin that tends to mark, where the sun after the treatment decides the result",
+    "A client after plasma on the eyelid, where the swelling is frightening",
+    "A client who is deciding whether to come back for another treatment"
+  ],
+  "contra": {
+    "items": [
+      "A plasma treatment done without a doctor's diagnosis of the lesion, or without the prerequisites: record it, follow it up, refer her to show the area to a doctor, and do not repeat the treatment",
+      "A client who cannot avoid the sun and look after the scabs for one to two weeks: no plasma treatment in the first place",
+      "Pregnancy and breastfeeding: no plasma treatment in the first place. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)"
+    ],
+    "adapt": [
+      "Darker skin or skin that tends to mark: close follow-up and especially strict sun protection",
+      "A history of herpes: watch for tingling or blisters, and let me know straight away",
+      "After plasma on the eyelid: a follow-up phone call on the very first day"
+    ],
+    "why": "<b>Why:</b> follow-up does not fix a treatment that should not have happened, but it does catch infection, scarring or a mark in time."
+  },
+  "adjust": {
+    "intro": "How long the care lasts and how close the follow-up is depend on the column set in 11.18 (the [[Fitzpatrick scale]] and the tendency to marks).",
+    "who": {
+      "s": "Fitzpatrick IV–VI or tanned skin, a tendency to marks ([[PIH]]), a lesion on the face, and a client having plasma for the first time.",
+      "m": "Fitzpatrick II–III, a lesion on the neck or body, with no tendency to marks.",
+      "r": "Fitzpatrick I–II, who has already had plasma and healed with no mark at all."
+    },
+    "rows": [
+      [
+        "Follow-up",
+        "A call on day 1, a visit on day 3, a visit when the scabs have fallen off",
+        "A message on day 3, a visit when the scabs have fallen off",
+        "A message on day 3"
+      ],
+      [
+        "Sun",
+        "No direct sun at all, SPF 50 and reapplied, a hat, for months",
+        "SPF 50 every day for months",
+        "SPF 50 every day for months"
+      ],
+      [
+        "Retinol and acids in the area",
+        "Only once the skin is no longer pink",
+        "Once the scabs have fallen off and the skin is calm",
+        "Once the scabs have fallen off"
+      ],
+      [
+        "Make-up on the area",
+        "Only after the scabs have fallen off by themselves",
+        "Only after the scabs have fallen off",
+        "Only after the scabs have fallen off"
+      ],
+      [
+        "Final check",
+        "After 6 weeks",
+        "After 4–6 weeks",
+        "After 4–6 weeks"
+      ],
+      [
+        "Another treatment",
+        "Only if there is no mark at all, and on skin that has completely healed",
+        "On skin that has healed, following your training",
+        "On skin that has healed, following your training"
+      ]
+    ],
+    "why": "<b>Why:</b> plasma is a controlled burn. Darker skin responds to a burn with a dark mark, and sometimes with a light mark that does not come back ([[hypopigmentation]]). So in the stricter column you start with a hidden [[test spot]] and wait to see how it healed. Settings always follow the manufacturer and your training."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Prerequisites (required)",
+        "A written diagnosis from a doctor that the lesion is benign, for each lesion separately, before the treatment. No letter, no treatment. Certification: a recognised plasma course and a certificate for the device, kept in the business file. A device with valid medical device registration, used only within its intended uses and limits. A sterile, single-use tip for every client, thrown into the sharps bin at the end. Full details in the screening (11.1)."
+      ],
+      [
+        "Before the treatment",
+        "Make sure she can avoid the sun and look after the scabs for one to two weeks, as in the {{form:plasma}} questionnaire."
+      ],
+      [
+        "Home kit",
+        "A gentle cleanser, a simple moisturiser, sunscreen, and the product the manufacturer recommends."
+      ]
+    ],
+    "why": "<b>Why a kit and a sheet:</b> a client who leaves with what she needs and with the dates in writing does not improvise at home, and that is what protects the scab and the skin."
+  },
+  "equipment": [
+    "The client's file, the lesion map and the before photos",
+    "A camera and consistent lighting",
+    "Gloves, sterile gauze",
+    "A printed instruction sheet with her dates",
+    "A home kit: a gentle cleanser, a simple moisturiser, sunscreen, and the product the manufacturer recommends"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "photo-consent",
+    "plasma"
+  ],
+  "steps": [
+    {
+      "title": "Checking that the prerequisites were met",
+      "text": "Before you explain, check the file: the doctor's letter for every lesion treated (not required for eyelid tightening, 11.22), the {{form:general}}, the {{form:plasma}}, the signed {{form:treatment-consent}}, the map in the {{form:skin-assessment}} and photos under the {{form:photo-consent}}. Record every lesion treated.",
+      "why": "<b>Why:</b> if the client calls with a problem, the file is what you will look at. And if a lesion comes back, the doctor will need it.",
+      "check": "The file is complete.",
+      "stop": "Records are missing: complete them now."
+    },
+    {
+      "title": "Days 0 to 3: swelling and warmth",
+      "text": "Explain: swelling, redness and local warmth, usually worse in the morning around the eye. A cold compress wrapped in cloth, the head raised at night, and the area clean and dry. A gentle rinse with saline only if the manufacturer recommends it.",
+      "why": "<b>Why dry:</b> constant moisture softens the dots and makes it harder for them to turn into a protective scab.",
+      "check": "She knows what to expect and what to do."
+    },
+    {
+      "title": "Day 2 to about day 10: scabs",
+      "text": "Small dark [[scabs]] form. Do not scratch them, pick them or put make-up on them. No exfoliation, sauna, swimming pool or heavy sweating until they have fallen off.",
+      "why": "<b>Why not pick:</b> the scab protects the skin that is rebuilding underneath. Pulling it off early leaves a dip or a mark, and that is the most common cause of scars after plasma.",
+      "check": "She understands why not to touch them."
+    },
+    {
+      "title": "After the scabs: pink skin",
+      "text": "The newly exposed skin is pink and delicate, and can stay that way for a few weeks, sometimes longer. A gentle moisturiser, and no retinol or acids on the area, following the column.",
+      "why": "<b>Why patience:</b> pink skin has not finished healing. Active ingredients on it irritate and increase the risk of a mark.",
+      "check": "She knows what to put on the pink skin and what not to, and until when."
+    },
+    {
+      "title": "Sun: for months",
+      "text": "SPF 50 every day on the area, for months. In the stricter column, no direct sun at all, a hat and sunglasses.",
+      "why": "<b>Why months:</b> plasma carries a high risk of colour changes. Healing skin makes pigment easily, and the sun is the main trigger of a dark mark.",
+      "check": "She has sunscreen and a routine."
+    },
+    {
+      "title": "Visit on day 3",
+      "text": "Look at each dot: an intact scab, redness around it, swelling. Ask about pain. In the standard and less strict columns, a photo in daylight is enough.",
+      "why": "<b>Why day 3:</b> this is when infection starts to show. Catching it early is the difference between an ointment from a doctor and a scar.",
+      "check": "Intact scabs, redness going down.",
+      "stop": "Pus, spreading redness, a temperature or pain that is getting worse: refer to a doctor the same day."
+    },
+    {
+      "title": "A check after 4–6 weeks",
+      "text": "Take photos in the same lighting and compare with the before photo. Check: has the lesion gone, is there a dark or light mark left, a dip or a scar. Decide: finish, another treatment on skin that has healed, or referral.",
+      "why": "<b>Why wait until now:</b> a dark mark sometimes appears only after the scab has fallen off. An early decision misses it.",
+      "check": "The decision is recorded with a photo.",
+      "stop": "A lesion that has come back or changed: to the doctor for a diagnosis, not for a repeat treatment. A mark or a scar: do not go on with plasma."
+    },
+    {
+      "title": "Recording in the file",
+      "text": "Record what you saw at each visit, the photos and the decision. If a mark remains, the client moves to the stricter column for any future treatment.",
+      "why": "<b>Why:</b> how she healed is the most important information for the next treatment, if there is one.",
+      "check": "The file is up to date."
+    }
+  ],
+  "mistakes": [
+    [
+      "Giving instructions only by word of mouth",
+      "A printed sheet with her dates."
+    ],
+    [
+      "Saying \"take the scab off when it gets loose\"",
+      "The scab falls off by itself. Do not touch it."
+    ],
+    [
+      "Skipping the check after 4–6 weeks",
+      "This is the visit where you see a mark or a scar."
+    ],
+    [
+      "Treating a lesion that has come back",
+      "Back to the doctor for a diagnosis."
+    ],
+    [
+      "Restarting retinol as soon as the scabs fall off on darker skin",
+      "In the stricter column, wait until the skin is no longer pink."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Healing is half the treatment. We will go through each stage together, and I will stay in touch with you.\""
+    ],
+    [
+      "During",
+      "\"Here is your sheet, with dates. Anything in red, you do not do until the date written next to it.\""
+    ],
+    [
+      "After",
+      "\"On day three we will see each other, or you can send me a photo. If there is pus, a temperature or pain that is getting worse, call me straight away.\""
+    ]
+  ],
+  "after": {
+    "items": [
+      "Days 0–3: swelling, redness and local warmth. A cold compress wrapped in cloth, and keep the area clean and dry",
+      "Day 2 to about day 10: small dark [[scabs]] form and fall off by themselves within one to two weeks. Do not scratch or pick them",
+      "Until the scabs fall off: no make-up over them, no exfoliation, sauna, swimming pool or heavy sweating",
+      "After the scabs fall off: the skin is pink and delicate. A gentle moisturiser. The redness can last a few weeks",
+      "All the time, for months: SPF 50 every day and no direct sun on the area",
+      "Call straight away if: pus, spreading redness, a temperature, pain that is getting worse, or, around the eye, pain or a change in vision"
+    ],
+    "why": "<b>Why not pick:</b> the scab is a natural dressing. Under it the skin rebuilds. A scab pulled off too early leaves a dip or a mark."
+  },
+  "doctor": "Refer to a doctor if: there are signs of infection (pus, spreading redness, a temperature). A wound is not covered by a scab and has not healed after about two weeks. A thick, raised or itchy scar forms. A light or dark mark remains. [[herpes]] breaks out. A treated lesion comes back, changes or bleeds: send her back to the doctor for a diagnosis, and do not treat it again.",
+  "series": {
+    "cards": [
+      [
+        "Visits",
+        "Day 3, after the scabs have fallen off, and after 4–6 weeks. In the stricter column, also a call on day 1."
+      ],
+      [
+        "Records you must keep",
+        "A photo at every visit in the same lighting, the state of each dot, and the decision at the end."
+      ]
+    ],
+    "why": "<b>Why a photo at every visit:</b> a small change in colour does not show up in memory. Only a comparison shows it in time."
+  },
+  "tip": "UK prerequisites: under England's proposed licensing scheme this procedure is expected to need oversight by a named regulated prescriber, as well as a practitioner licence and licensed premises; the scheme has no start date yet. Before you offer it, see Working in England (1.23) at the front of the book. Give the client a date rather than \"one to two weeks\": \"The scabs should fall off by the 20th of the month. If they have not, send me a photo.\" A clear date turns follow-up into a routine, not a question you forget to ask.",
+  "glossary": [
+    [
+      "plasma",
+      "A device that creates a tiny electrical arc above the skin without touching it. Each touch of the arc leaves a small charred dot that tightens the tissue."
+    ],
+    [
+      "scab (scabs)",
+      "A dark crust that forms on the treated spot and falls off by itself. The skin heals underneath it."
+    ],
+    [
+      "certification",
+      "A certificate from a recognised course in the treatment and in the specific device. Keep a copy in the business file."
+    ],
+    [
+      "medical device registration",
+      "Official registration of a device as a medical device. A registered device comes with intended uses and limits of use, and you work only within them."
+    ],
+    [
+      "sharps bin",
+      "A rigid, closed container for used needles, cartridges and tips, so that nobody gets a needlestick injury."
+    ],
+    [
+      "melanoma",
+      "A skin cancer that starts in the pigment cells. It can look like a harmless spot, which is why you never touch a lesion that has not been diagnosed."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ],
+    [
+      "hypopigmentation",
+      "A mark lighter than the surrounding skin, after damage to the pigment cells. Sometimes it is permanent."
+    ],
+    [
+      "test spot",
+      "Treatment of a small, hidden spot, to see how the skin heals before you treat a visible area."
+    ],
+    [
+      "herpes",
+      "A cold sore on the lip. The virus lies dormant in the skin and can wake up after needles, heat, plasma or a peel."
+    ]
+  ],
+  "sources": [
+    "A dermatologist's information page on healing, marks and scars after a plasma pen",
+    "An article on the plasma pen with FDA and Health Canada responses (a press source, use with care)",
+    "FDA warning letter to a manufacturer of a plasma pen (2022)",
+    "Pilot study: plasma on the skin of the upper eyelid (Europe PMC 28930794)",
+    "Ministry of Health uniform specification for cosmetic treatment businesses (Israel, licensing item 1.4a, 2021): hygiene in skin penetration"
+  ],
+  "reviewed": null
+}

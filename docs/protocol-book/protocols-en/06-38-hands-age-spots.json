@@ -1,0 +1,306 @@
+{
+  "id": "06-38-hands-age-spots",
+  "chapter": 6,
+  "chapterTitle": "Chemical peels",
+  "number": "6.38",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Peel for hands and age spots",
+  "subtitle": "Spots and texture on the backs of the hands: a gentle acid, followed by sun protection and gloves. Hands are exposed all day, so protection decides the result.",
+  "tags": [
+    "Depth: very superficial",
+    "30 minutes",
+    "All skin tones",
+    "Course: 4–6 treatments"
+  ],
+  "what": {
+    "text": "On the back of the hand the skin is thin, exposed to the sun every day (driving too), and washed with soap and water many times. Over the years [[sun spots (lentigines)]] appear and the skin becomes rough and thick (professionally called [[hyperkeratosis]]). A gentle peel with [[lactic acid]], low-strength glycolic acid or [[PHA]] aims to brighten and smooth.",
+    "why": "<b>The secret:</b> hands never get a rest from the sun. Without SPF on the hands, and without gloves for cleaning and gardening, the spots come back quickly. The peel is only half the treatment."
+  },
+  "suits": [
+    "Sun spots on the backs of the hands",
+    "Rough, dry skin on the backs of the hands",
+    "An add-on to a facial, when the hands \"give away\" the client's age",
+    "A client who is willing to apply SPF to her hands"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no peel. Offer a gentle classic facial until breastfeeding has finished",
+      "A spot that is raised, changing shape or colour, growing or bleeding: do not treat, refer for a check",
+      "A rough or scaly spot that does not go away, or bleeds easily: do not treat it, and refer to a dermatologist for a check",
+      "Cracks, sores or eczema on the hands",
+      "Sunburn, inflammation or infection on the back of the hand (fungal infection, impetigo, warts)",
+      "Working with cleaning products or water all day in the coming days with no way to wear gloves",
+      "Isotretinoin tablets for acne in the last six months. They thin the skin a great deal",
+      "Waxing in the area in the last week, injections in the last week, or laser, a peel or microdermabrasion in the last two weeks",
+      "Vitamin A creams (retinol or a prescription cream) in the last week, and on darker skin in the last two weeks. They already exfoliate the skin by themselves",
+      "Skin that is tanned right now, or a sunny holiday in the next two weeks"
+    ],
+    "why": "<b>Why:</b> cracked or irritated hands will not tolerate acid. And hands that go back to cleaning products tomorrow without protection will be damaged."
+  },
+  "adjust": {
+    "intro": "Decide the group by the [[Fitzpatrick scale]], the thickness of the skin on the hands and how dry it is. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Thin, translucent skin, prominent veins, very dry skin, or Fitzpatrick IV–VI.",
+      "m": "Normal skin, mild sun spots.",
+      "r": "Thick, rough skin that has already had a hand peel with no reaction."
+    },
+    "rows": [
+      [
+        "Acid",
+        "PHA or lactic",
+        "Lactic",
+        "Lactic or glycolic"
+      ],
+      [
+        "Home preparation beforehand",
+        "3 weeks",
+        "2 weeks",
+        "2 weeks"
+      ],
+      [
+        "Patch test",
+        "On the wrist, 48 hours before",
+        "At the first treatment",
+        "At the first treatment"
+      ],
+      [
+        "First treatment",
+        "The manufacturer's lowest concentration and time",
+        "The manufacturer's lowest concentration and time",
+        "The manufacturer's lowest concentration and time"
+      ],
+      [
+        "Layers",
+        "One",
+        "One",
+        "1–2, per the manufacturer"
+      ],
+      [
+        "Endpoint",
+        "By the clock",
+        "The first pink or the end of the time",
+        "Soft pink or the end of the time"
+      ],
+      [
+        "Interval",
+        "3 weeks",
+        "2 weeks",
+        "2 weeks"
+      ],
+      [
+        "Gloves afterwards",
+        "A week, for any contact with water and cleaning products",
+        "5 days",
+        "3–5 days"
+      ]
+    ],
+    "why": "<b>Why gloves:</b> soap and cleaning products on skin that has had acid sting and dry it out, and leave marks instead of lightening them."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the course",
+        "SPF 50 on the backs of the hands every morning and after every wash when out. A rich hand cream at night ([[preparation (priming)]])."
+      ],
+      [
+        "Skin mapping",
+        "Photograph the backs of both hands from the same distance and mark the spots."
+      ]
+    ],
+    "why": "<b>Why SPF after washing:</b> every hand wash removes it. A client who applies it only in the morning is protected only until her first wash."
+  },
+  "equipment": [
+    "Ready-to-use gentle professional product: PHA, lactic or low-strength glycolic, up to 30% (according to the manufacturer's instructions)",
+    "Gentle cleanser, a degreasing product, petroleum jelly",
+    "Brush, timer, towel",
+    "Cold compresses, calming hand cream, SPF 50"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "photo-consent"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and photos",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Check every spot on the backs of the hands and compare with the mapping. A spot that has changed: do not treat it, and refer. Take a \"before\" photo in the same lighting at every treatment (with the {{form:photo-consent}}).",
+      "check": "The form is complete and signed, nothing on the \"when not to treat\" list applies, and the \"before\" photo has been taken. Every spot on the backs of the hands has been checked against the mapping.",
+      "stop": "A spot that has changed, is raised, growing or bleeding: do not treat it, and refer for a check. Cracks, sores or eczema on the hands: no treatment today."
+    },
+    {
+      "title": "Preparing the hands",
+      "text": "Remove rings and watch. Wash with a gentle cleanser, degrease and dry. Petroleum jelly around the nails and between the fingers.",
+      "why": "<b>Why around the nails:</b> the skin there is often cracked, and acid stings it.",
+      "check": "No rings or watch, the hands are clean and dry, and there is petroleum jelly around the nails and between the fingers."
+    },
+    {
+      "title": "Application",
+      "text": "A thin layer on the back of the hand only, from the wrist to the knuckles. Not on the palm. Apply to one hand and start a timer for it, then the other with its own timer, and remove in the same order.",
+      "check": "A thin layer on the back of the hand only, from the wrist to the knuckles, a separate timer for each hand."
+    },
+    {
+      "title": "Monitoring",
+      "text": "Watch and ask about stinging. The hands lie flat on a towel.",
+      "illustration": "endpoint-scale.html",
+      "why": "<b>Rule:</b> even pink, stinging above 6 on a 0–10 scale (ask the client: 0 is no stinging, 10 is the strongest possible) or a white spot (the skin turns white in one place, professionally called [[whitening (frost)]]: a sign the acid has gone too deep): remove at once.",
+      "check": "The hands flat on a towel, and the stinging.",
+      "stop": "Even pink, stinging above 6 or a white spot: remove at once."
+    },
+    {
+      "title": "Removal and protection",
+      "text": "Remove according to the manufacturer ([[neutralising]] or rinsing) with cool water, then a cold compress, calming hand cream and SPF 50. Explain about gloves.",
+      "check": "Calming hand cream and SPF 50, and the client knows about the gloves."
+    }
+  ],
+  "after": {
+    "items": [
+      "Gloves for any contact with water, soap and cleaning products, as in the table",
+      "SPF 50 on the backs of the hands every morning and after every wash, including when driving",
+      "A rich hand cream twice a day",
+      "No hand acids or hand scrubs for 7 days"
+    ],
+    "why": "<b>What to expect:</b> slight pink for an hour or two, and gentle peeling on days 2–4. For most clients the spots lighten gradually over the course, provided there is sun protection."
+  },
+  "doctor": "Any spot that changes shape, colour or size, or bleeds. A rough or scaly spot that does not go away. Blisters, cracks that bleed, or burning that has not passed within 24 hours. Record it, photograph it and refer to a dermatologist.",
+  "series": {
+    "cards": [
+      [
+        "4–6 treatments",
+        "One every two weeks, in autumn and winter"
+      ],
+      [
+        "Keeping the result",
+        "SPF on the hands all year round, and gloves for cleaning"
+      ]
+    ],
+    "why": "<b>Records you must keep:</b> acid, time, reaction, and photos of both hands from the same distance."
+  },
+  "tip": "UK prerequisites: England plans to bring this peel into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Before you offer it, see Working in England (1.23) at the front of the book. Give the client a small SPF cream for her bag, not just a recommendation. Hands get sun on the steering wheel and in the car, and a client with a tube in her bag uses it.",
+  "glossary": [
+    [
+      "sun spots (lentigines)",
+      "Flat, well-defined brown marks in areas exposed to the sun: face, chest and the backs of the hands. Any mark that changes, itches or bleeds goes to a doctor."
+    ],
+    [
+      "hyperkeratosis",
+      "Thickening of the top layer of the skin. On the backs of the hands and the elbows the skin becomes thick, rough and dull."
+    ],
+    [
+      "lactic acid",
+      "A milk acid from the AHA group. Gentle, it binds moisture to the skin and slows down pigment production."
+    ],
+    [
+      "PHA (polyhydroxy acids)",
+      "Acids with a very large molecule, such as gluconolactone. They penetrate slowly, hardly irritate, and also bind moisture and protect against oxidation."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "preparation (priming)",
+      "A home routine for a few weeks before the treatment that gets the skin ready for acid and lowers the risk of pigmentation marks."
+    ],
+    [
+      "neutralising",
+      "Stopping the acid working with an alkaline solution or with water, according to the manufacturer's instructions."
+    ],
+    [
+      "SPF 50",
+      "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "A strong acne medicine taken as tablets. It thins the skin, so no peels for six months after it."
+    ],
+    [
+      "whitening (frost)",
+      "The skin turns white in one place during a peel: a sign the acid has gone too deep. In beauty therapy this is never the goal: you see white, you stop and remove the acid."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "DermNet NZ, Chemical peels",
+      "url": "https://dermnetnz.org/topics/chemical-peels"
+    },
+    {
+      "title": "Castillo & Keri 2018, Chemical peels in the treatment of acne (PMC6053170)",
+      "url": "https://europepmc.org/article/PMC/PMC6053170"
+    },
+    {
+      "title": "EU SCCNFP opinion on alpha-hydroxy acids (salon products up to 30%, pH 3.0)",
+      "url": "https://ec.europa.eu/health/archive/ph_risk/committees/sccp/documents/out121_en.pdf"
+    },
+    {
+      "title": "Image Skincare, General protocols (neck and décolleté)",
+      "url": "https://cdn.shopify.com/s/files/1/0104/2852/files/PROTOCOLS-210618.pdf"
+    },
+    {
+      "title": "Dermalogica, How to take care of your skin after a peel",
+      "url": "https://pro.dermalogica.com/wp-content/uploads/2021/02/how-to-take-care-of-your-skin-after-a-peel.pdf"
+    }
+  ],
+  "purpose": "To lighten spots and improve texture on the backs of the hands, with a gentle acid followed by sun protection and gloves.",
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "30 minutes"
+    ],
+    [
+      "Depth",
+      "Very superficial"
+    ],
+    [
+      "Skin types",
+      "All skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No peel"
+    ],
+    [
+      "Frequency",
+      "Every two weeks, 4–6 treatments"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Applying to the palm",
+      "Only on the back of the hand."
+    ],
+    [
+      "Forgetting the skin around the nails",
+      "Petroleum jelly around the nails and between the fingers. The skin there is often cracked."
+    ],
+    [
+      "Treating when she has no way to wear gloves",
+      "Working with water and cleaning products all day without gloves: postpone."
+    ],
+    [
+      "Forgetting SPF on the hands",
+      "SPF 50 on the backs of the hands every morning and after every wash, including when driving."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Your hands are exposed all day, so protecting them after the treatment matters as much as the treatment itself.\""
+    ],
+    [
+      "During",
+      "\"If the stinging gets strong, tell me and I will remove it.\""
+    ],
+    [
+      "After",
+      "\"Gloves for any contact with water and cleaning products, and SPF 50 on your hands after every wash.\""
+    ]
+  ]
+}

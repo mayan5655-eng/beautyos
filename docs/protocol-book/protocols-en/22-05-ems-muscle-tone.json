@@ -1,0 +1,307 @@
+{
+  "id": "22-05-ems-muscle-tone",
+  "chapter": 22,
+  "chapterTitle": "Body devices and contouring",
+  "number": "22.5",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "EMS for muscle tone",
+  "subtitle": "Electrodes on the skin that make the muscle contract and relax at a steady rhythm, for a cosmetic feeling of tone. No pacemaker, no pregnancy, and only as the manufacturer and your certification allow.",
+  "tags": [
+    "Depth: current to the muscle",
+    "30–40 minutes",
+    "All skin tones",
+    "Course"
+  ],
+  "what": {
+    "text": "With an [[EMS]] device you place one or more [[electrode]] pads on the muscle, and the current makes it contract and relax. The intensity rises slowly, up to a contraction the client can feel but that does not hurt. This is an add-on to exercise, not a substitute for a workout.",
+    "why": "<b>An important limit:</b> in some places in the world, stimulation that makes a muscle contract is considered outside the scope of beauty therapy. Where you work, check the device's registration and work within your training. In any case, do not promise slimming, new muscle or fat loss. What you can say: a feeling of the muscle working and a slight feeling of tone, over a course. <b>Checking the limits:</b> the information here is for background only. The limits of the profession and the regulations where you work may change, or the authorities may interpret them differently. Before you carry it out, check the law, guidance from the authorities, your professional insurance policy and your recognised training to see whether you may carry out this treatment and under what conditions."
+  },
+  "suits": [
+    "A healthy client who wants a feeling of tone in the abdomen, buttocks or thighs",
+    "A client who already exercises and wants an add-on, and understands that it does not replace a workout",
+    "All skin tones, because there is no heat"
+  ],
+  "contra": {
+    "items": [
+      "A pacemaker, defibrillator or any electronic device implanted in or worn on the body (insulin pump, nerve stimulator): the current can disrupt how it works",
+      "Pregnancy and breastfeeding: no body device treatments. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Epilepsy or a history of seizures: electrical stimulation can trigger a seizure",
+      "Heart disease, heart failure, an irregular heartbeat or blood pressure that is not under control: do not pass current through the body",
+      "Metal in the body in the treatment area (screws, plates, a joint replacement): the metal heats up and concentrates the energy",
+      "Active cancer, or recent chemotherapy or radiotherapy: no device treatment",
+      "Over the heart, the chest, the neck, the head or the thyroid gland: never place electrodes there",
+      "[[DVT (deep vein thrombosis)]] now or in the past, or a suspected clot (one swollen, hot, painful calf): do not treat, and send her for an urgent GP appointment or to NHS 111 the same day",
+      "[[phlebitis]] or varicose veins in the area",
+      "An open wound, infection, rash, active eczema or psoriasis, sunburn or herpes in the area",
+      "A swollen or inflamed area, or surgery in the area that has not yet healed",
+      "A hernia or abdominal surgery in the last six months: not on the abdomen",
+      "A coil (IUD): not on the lower abdomen",
+      "Reduced sensation in the area (for example diabetes with nerve damage): she will not feel if something is burning or pressing too hard",
+      "A temperature, an acute illness or an infection: postpone",
+      "Pain, numbness or swelling with no known cause: refer her to her GP to find out why",
+      "Under 18"
+    ],
+    "why": "<b>Why:</b> electrical current passes through the body. It disrupts implanted devices, can affect the heart rhythm when it is close to the chest, and can trigger a seizure in someone prone to them. A strong contraction on a muscle after surgery or over a clot is dangerous. A client who cannot feel properly will not be able to stop it in time.",
+    "adapt": [
+      "A client whose muscles are stiff after a workout: postpone that area to another day",
+      "First time on the device: the stricter column, one area only",
+      "Sensitive skin under the electrodes: vary where you place them, and check the skin afterwards"
+    ]
+  },
+  "adjust": {
+    "intro": "With EMS skin tone does not matter, because there is no heat. The group depends on fitness, sensitivity to current and experience with the device. When in doubt, the stricter column.",
+    "who": {
+      "s": "First time on the device, a client who does not exercise, an older client, blood pressure controlled with medicine, sensitive skin under the electrodes.",
+      "m": "An active client who has already had EMS with no reaction.",
+      "r": "A client who exercises regularly, after several treatments with no reaction at all."
+    },
+    "rows": [
+      [
+        "Intensity at the first treatment",
+        "The lowest she can feel",
+        "Low, per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Strength of contraction at which you stop",
+        "A slight contraction she can feel",
+        "A clear contraction that does not hurt",
+        "A clear contraction that does not hurt"
+      ],
+      [
+        "Number of areas",
+        "One area",
+        "Two, per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Duration",
+        "The shortest in the manufacturer's range",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Checking the skin under the electrodes",
+        "After every treatment",
+        "After every treatment",
+        "After every treatment"
+      ],
+      [
+        "Interval",
+        "At least one rest day for the muscle, per the manufacturer",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ]
+    ],
+    "why": "<b>Why:</b> a muscle that is not used to work stiffens and aches the next day. A contraction that is too strong the first time is the main reason clients do not come back. The settings always follow the manufacturer and your training."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before you buy or operate a device",
+        "Check whether it is registered as a medical device ([[medical device registration]]). If it is, use it only for its intended purpose and under the conditions of its registration."
+      ],
+      [
+        "When booking",
+        "Ask about a pacemaker, implanted devices, pregnancy, epilepsy, heart disease and surgery. Ask her not to put cream on the area."
+      ]
+    ],
+    "why": "<b>Why no cream:</b> cream under an electrode spoils the contact. The contact becomes partial, and the current concentrates in a small area and stings."
+  },
+  "equipment": [
+    "Body EMS device, with electrodes the manufacturer approves",
+    "Single-use or personal electrodes, or the manufacturer's conductive gel",
+    "Gentle cleanser and a towel to wipe the skin",
+    "Clock or timer"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "body",
+    "devices"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and consent",
+      "text": "The client fills in the {{form:general}}, the {{form:body}} and the {{form:devices}}. You go through the \"when not to treat\" list together, question by question. With EMS, ask out loud about a pacemaker and implanted devices, even if she has been asked before. The client signs the {{form:treatment-consent}}.",
+      "why": "<b>Why every time:</b> a clot, surgery, a pregnancy or a new medicine can appear between one treatment and the next. A regular client will not always mention it herself.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the list applies, she is pregnant or breastfeeding, or she is not sure and does not want to answer."
+    },
+    {
+      "title": "Setting expectations",
+      "text": "Say it simply: this works the muscle and gives a feeling of effort. It does not slim, it does not remove fat and it does not replace a workout.",
+      "why": "<b>Why now:</b> a client who expects to slim will be disappointed even by an excellent treatment. What is said before the treatment is what she will measure it by afterwards.",
+      "check": "The client knows what the treatment can and cannot give, and has said it in her own words.",
+      "stop": "She expects to lose weight or inches: do not sell her a course, and explain again."
+    },
+    {
+      "title": "No metal",
+      "text": "The client takes off jewellery, piercings in the area and her watch, and you take off your rings. She wears disposable briefs or the bodysuit the manufacturer specifies.",
+      "why": "<b>Why:</b> metal near the area concentrates the current or the heat and can burn. The bodysuit keeps things hygienic and helps the head hold the skin properly.",
+      "check": "No jewellery in the treatment area, and the client is covered with dignity.",
+      "stop": "A piercing that does not come out: do not work in its area."
+    },
+    {
+      "title": "Checking the device",
+      "text": "Check that the cable, handle and electrodes are intact, clean and disinfected, and that the intensity is at zero before you switch on. Choose the settings according to the manufacturer's instructions and your training, and at a first treatment start from the lowest.",
+      "why": "<b>Why intensity at zero:</b> switching on at high intensity when the electrodes are already on the skin gives a strong, sudden contraction, and the client will be startled.",
+      "check": "The device is working properly and the intensity is at zero.",
+      "stop": "A torn cable, a damaged electrode, or a device that heats up or makes an unusual noise: do not use it."
+    },
+    {
+      "title": "Cleansing the skin and placing the electrodes",
+      "text": "Cleanse and dry the area. Place the electrodes on the muscle following the manufacturer's map, in full contact, well away from the chest, neck and head. Never place one electrode on one side of the body and another on the other side so that the current passes through the chest.",
+      "why": "<b>Why full contact:</b> an electrode with partial contact concentrates the current in a small corner, which stings and can burn.",
+      "check": "All the electrodes are in full contact, where the manufacturer specifies.",
+      "stop": "A wound, rash or irritation where the electrode goes: move it, or do not work on the area."
+    },
+    {
+      "title": "Raising the intensity slowly",
+      "text": "Raise the intensity slowly, step by step, and ask what she feels. Stop at a contraction she can feel that does not hurt, following the column in the table. Do not change the programme or mode while the current is running. First bring it down to zero, change it, and raise it slowly again.",
+      "why": "<b>Why slowly:</b> sensitivity to current varies greatly from one woman to another. Raising it quickly reaches pain before you have time to stop.",
+      "check": "An even, comfortable contraction, and the client is calm.",
+      "stop": "Pain, a sharp sting, dizziness, palpitations or she feels unwell: bring it down to zero and remove the electrodes."
+    },
+    {
+      "title": "Watching during the treatment",
+      "text": "Stay with the client the whole time. Ask from time to time how it feels, and look at the skin around the electrodes.",
+      "why": "<b>Why not leave the room:</b> if an electrode moves or something feels wrong, she needs someone who will stop it at once.",
+      "check": "The client is relaxed, and the electrodes are in place.",
+      "stop": "An electrode has lifted: bring it down to zero, stick it back on, and only then carry on."
+    },
+    {
+      "title": "Finishing and checking the skin",
+      "text": "Bring it down to zero, switch off, and only then remove the electrodes. Check the skin underneath and wipe it.",
+      "why": "<b>Why switch off first:</b> removing an electrode while the current is running gives a sharp sting.",
+      "check": "Slight pinkness in the shape of the electrode that fades quickly is fine.",
+      "stop": "Strong redness, a blister or a burn mark: cool it, photograph it, record it and refer."
+    },
+    {
+      "title": "Cleaning the device and record keeping",
+      "text": "Switch the device off. Clean and disinfect the heads and cables according to the manufacturer's instructions, and put single-use items in the bin. Record on the client record: where the electrodes were, the intensity you chose, the duration, how the client felt and what you saw on the skin afterwards.",
+      "why": "<b>Why record it:</b> at the next treatment you will know where to continue from, and if there is a complaint, the record protects you.",
+      "check": "The equipment is clean and ready for the next client, and the record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "Slight pinkness where the electrodes were fades quickly",
+      "The muscles may be a little stiff the next day, as after a workout",
+      "Drink water as usual",
+      "No hard workout for the same muscle on the same day",
+      "Severe pain, swelling or a blister: call"
+    ],
+    "why": "<b>Why no hard workout:</b> the muscle has already worked. More work on the same day increases the ache afterwards and adds nothing to the result."
+  },
+  "doctor": "Severe muscle pain that has not passed after two days, swelling, palpitations, dizziness that does not pass, or a burn under an electrode: refer her to her GP, or to NHS 111 if it is urgent. Very dark urine after the treatment, with severe muscle pain: rare but urgent, she sees a doctor or goes to A&E the same day.",
+  "series": {
+    "cards": [
+      [
+        "Course",
+        "The number of treatments and the interval per the manufacturer, with a rest day for the muscle between treatments."
+      ],
+      [
+        "Step up slowly",
+        "Raise the intensity only if there was no ache the day after the previous treatment, and by one level."
+      ]
+    ],
+    "why": "<b>Records required at every treatment:</b> where the electrodes were, the intensity, how she felt during the treatment and how she felt the next day."
+  },
+  "tip": "At the second treatment, first ask how she felt the day after the first one. That answer decides today's intensity more than anything you saw during the treatment.",
+  "glossary": [
+    [
+      "EMS",
+      "Electrical muscle stimulation: a current that passes through electrodes on the skin and makes the muscle contract and relax at a steady rhythm."
+    ],
+    [
+      "electrode",
+      "The pad through which the current passes to the skin. It must be clean, intact and in full contact with the skin."
+    ],
+    [
+      "DVT (deep vein thrombosis)",
+      "A blood clot in a deep vein, usually in the leg. Signs: a swollen, painful, warm calf, usually in one leg. Pressure and movement can shift the clot, so do not treat, and send her for an urgent GP appointment or to NHS 111 the same day. Breathlessness or chest pain: call 999."
+    ],
+    [
+      "phlebitis",
+      "An inflamed vein near the surface: a red, hot, painful line along the leg. Refer her to her GP."
+    ],
+    [
+      "medical device registration",
+      "Official registration of a device as a medical device. A registered device is operated only for the purpose and under the conditions stated in its registration."
+    ]
+  ],
+  "purpose": "To give a cosmetic feeling of tone with electrical muscle stimulation, safely, after screening for electrical and heart risks, with no promise of slimming.",
+  "sources": [
+    "Guide from an Italian manufacturer of an EMS device with beauty programmes: contraindications and redness under the electrodes",
+    "Instructions from manufacturers of microcurrent and body current devices: pacemaker, epilepsy, implanted devices and pregnancy",
+    "California Board of Barbering and Cosmetology bulletin on devices in skin care: RF, EMS and fat reduction as procedures that may be medical",
+    "Ministry of Labour beauty therapy curriculum and practical exam guidelines (Israel): electrical devices, RF, vacuum and ultrasound",
+    "State Comptroller Report 69B (Israel, 2019) on the regulation of aesthetic treatments in Israel",
+    "Trivedi et al. 2017, Dermatologic treatments in pregnancy and lactation (PMC5418954)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "30–40 minutes"
+    ],
+    [
+      "Depth",
+      "Current to the muscle, no heat"
+    ],
+    [
+      "Skin types",
+      "All skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "Per the manufacturer, with a rest day"
+    ],
+    [
+      "Level",
+      "Advanced, certified for the device"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Raising the intensity until you \"can see it working\"",
+      "Stop at a contraction she can feel that does not hurt."
+    ],
+    [
+      "Placing electrodes so that the current crosses the chest",
+      "Each pair in the same area, following the manufacturer's map."
+    ],
+    [
+      "Leaving the room in the middle",
+      "Stay with the client the whole time."
+    ],
+    [
+      "Removing an electrode while the current is running",
+      "Bring it down to zero, switch off, then remove."
+    ],
+    [
+      "Presenting EMS as a substitute for the gym",
+      "An add-on to exercise, not instead of it."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"You will feel the muscle contract and relax. I will turn it up slowly, and you tell me where to stop.\""
+    ],
+    [
+      "During",
+      "\"Does it feel like effort or like pain? If it is pain, we turn it down.\""
+    ],
+    [
+      "After",
+      "\"Tomorrow the muscle may be a little stiff, as after a workout. Next time, tell me how you felt.\""
+    ]
+  ]
+}

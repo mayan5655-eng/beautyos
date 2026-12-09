@@ -1,0 +1,264 @@
+{
+  "id": "14-11-post-laser-recovery",
+  "chapter": 14,
+  "chapterTitle": "Before events, through the seasons and after procedures",
+  "number": "14.11",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Recovery after laser",
+  "subtitle": "A client after laser at a medical clinic: cooling, barrier repair and sun protection. No exfoliation at all, and only once the skin has healed according to what the treating clinic told her.",
+  "tags": [
+    "Depth: skin surface only",
+    "45 minutes",
+    "All skin types, with care",
+    "After laser, once the skin has healed"
+  ],
+  "what": {
+    "text": "A gentle cosmetic treatment around a laser treatment done at a clinic. What was done at the clinic is not in your hands, and nor are the healing times. Your role is to treat skin that has already healed: to cool, to calm, to strengthen the [[skin barrier]], and to teach the client to protect her skin from the sun in the weeks afterwards.",
+    "why": "<b>Why it works:</b> skin after laser is sensitive to heat, irritation and sun, and prone to marks, especially darker skin. A treatment that cools and adds lipids helps it recover. Exfoliation, heat and rubbing can set it back."
+  },
+  "suits": [
+    "A client whose skin has healed after laser, and whose treating clinic has told her a gentle facial is allowed",
+    "Skin that has stayed dry or sensitive after healing",
+    "A client who wants to know how to protect the result",
+    "Pregnancy and breastfeeding, in the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "The skin is still red, peeling, swollen, crusted or broken: do not treat the area until it has healed",
+      "The time the clinic gave her has not yet passed, or she does not know what she was told: do not treat the area until she has checked with the clinic",
+      "A burn, a blister or a new mark in the area: do not treat, and send her back to the clinic that did the treatment",
+      "Signs of infection: send her back to the treating clinic"
+    ],
+    "why": "<b>Why:</b> healing times after laser depend on the type of treatment and on the skin, and only the clinic knows that. Treating too early can harm the skin and the result.",
+    "adapt": [
+      "Darker skin: the stricter column, because the risk of a mark after laser is higher",
+      "After laser hair removal in another area: a normal facial is fine, as long as you do not touch the treated area",
+      "Pregnancy and breastfeeding: allowed, in the stricter column. No devices"
+    ]
+  },
+  "adjust": {
+    "intro": "The waiting time is set by the instructions the client received from the treating clinic. The table sets what you do once it is allowed. Decide on the group by the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, the stricter column, and with any doubt about timing: the longer wait. The full return check is in 2.13.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), skin that is still pink or sensitive, a tendency to marks, pregnancy and breastfeeding.",
+      "m": "Fair to medium skin that has fully healed.",
+      "r": "Laser on a small area well away from the area you treat, and skin that has fully healed."
+    },
+    "rows": [
+      [
+        "When to start",
+        "As the treating clinic told the client, and only after full healing. When in doubt, the longer wait",
+        "As the treating clinic told the client, and after full healing",
+        "As the treating clinic told the client, and after full healing"
+      ],
+      [
+        "Heat and steam",
+        "None",
+        "None",
+        "A short lukewarm towel"
+      ],
+      [
+        "Exfoliation, extractions and devices",
+        "None",
+        "None",
+        "None on the treated area"
+      ],
+      [
+        "Massage",
+        "Light strokes only",
+        "Gentle",
+        "Gentle"
+      ],
+      [
+        "Mask",
+        "Cool alginate or sheet mask",
+        "Cool alginate or sheet mask",
+        "Alginate, sheet or a calming cream"
+      ],
+      [
+        "Sun protection",
+        "Strict, 6–8 weeks or more, tinted",
+        "Strict, 6–8 weeks",
+        "Strict, 6–8 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> skin after laser darkens easily in the sun, and darker skin more so. Irritation of any kind adds to the risk of [[PIH]]. So in every column there is no exfoliation, and in the stricter column no heat either."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When she books",
+        "Ask when the laser was done, on which area, and what the clinic told her about treatments, make-up and sun. Ask her to bring the aftercare sheet."
+      ],
+      [
+        "Before you start",
+        "Look at the area under the lamp, and compare it with what she was told."
+      ]
+    ],
+    "why": "<b>Why:</b> the clinic's aftercare sheet is the most accurate information. It overrides the table when it is stricter."
+  },
+  "equipment": [
+    "A very gentle cleanser and soft pads",
+    "Cool compresses",
+    "A fragrance-free calming serum",
+    "An alginate mask or a sheet mask",
+    "A fragrance-free cream with [[skin lipids]]",
+    "Sunscreen SPF 30 or higher, broad-spectrum, tinted and untinted"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Talk, forms and assessment",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. Complete the {{form:skin-assessment}} together: when, where, and what she was told at the clinic.",
+      "why": "<b>Why:</b> the clinic manages the healing. You take its instructions and work within them.",
+      "check": "The time she was given has passed, and you have a date and an area.",
+      "stop": "She does not know what she was told, or the time has not passed: do not treat the area."
+    },
+    {
+      "title": "Looking at the skin",
+      "text": "Under the lamp, check the area: redness, peeling, crusting, swelling or a new mark.",
+      "why": "<b>Why even when the time has passed:</b> some skin heals more slowly. The skin tells you whether it is ready.",
+      "check": "The skin has healed: no crusting, peeling or swelling.",
+      "stop": "A burn, a blister, a new mark or a sign of infection: send her back to the treating clinic."
+    },
+    {
+      "title": "Gentle cleansing",
+      "text": "A very gentle cleanser, with lukewarm or cool water, pressing with a soft pad.",
+      "why": "<b>Why no rubbing:</b> the skin is still delicate, and friction reddens it.",
+      "check": "The skin is clean and calm."
+    },
+    {
+      "title": "Cooling and calming",
+      "text": "Cool compresses, then a calming serum.",
+      "why": "<b>Why cool:</b> heat irritates skin that has had laser. Cooling calms the redness.",
+      "check": "The skin is cool and comfortable.",
+      "stop": "Redness that is getting stronger: stop and record it."
+    },
+    {
+      "title": "Mask",
+      "text": "A cool mask as in the table, away from the eyes.",
+      "why": "<b>Why:</b> the mask adds water and cools, without putting pressure on the skin.",
+      "check": "The mask feels comfortable.",
+      "stop": "Itching or stinging: remove it."
+    },
+    {
+      "title": "Lipids and protection",
+      "text": "A cream with skin lipids, and sunscreen. Show her how much to apply and when to reapply.",
+      "why": "<b>Why this is the important part:</b> most marks after laser appear because of sun in the weeks afterwards.",
+      "check": "The skin is protected, and the client knows what to do."
+    }
+  ],
+  "after": {
+    "items": [
+      "Keep following the clinic's instructions exactly, even if they are stricter than yours",
+      "Sunscreen every morning, and reapply outdoors",
+      "Limit time in the sun during the day in the first weeks",
+      "No home peels, acids or retinol until the clinic says they are allowed",
+      "Make-up only when the clinic has said it is allowed"
+    ],
+    "why": "<b>Why:</b> what the clinic did builds the result. Sun and irritation in the weeks afterwards can spoil it."
+  },
+  "doctor": "Send her back to the clinic that did the laser for: a burn, a blister, a new mark, redness or swelling that does not go away, signs of infection (local heat, pus, pain that is getting worse), or a herpes sore that appears in the area. If it is urgent and she cannot reach the clinic, she calls NHS 111. Spreading redness with a temperature, or feeling very unwell: call 999 or go to A&E.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "A calming treatment every 3–4 weeks, between laser sessions, if the treating clinic has told her it is allowed."
+      ],
+      [
+        "Records you must keep",
+        "The date of the laser, the area, the clinic's instructions as the client reported them, what you did and why."
+      ]
+    ],
+    "why": "<b>Why:</b> the records show that you waited for the time she was given, and that you did not exfoliate skin that was still healing."
+  },
+  "tip": "Do not explain to the client what the laser did or how. That is the treating clinic's job. When she asks, tell her it is a question for the clinic, and come back to what is in your hands: moisture, calm and protection.",
+  "glossary": [
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and rarely burns."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."
+    ],
+    [
+      "skin barrier",
+      "The top layer of the skin, made of cells and lipids. It keeps water in and irritants out."
+    ],
+    [
+      "skin lipids",
+      "The lipids that hold the cells of the top layer together: ceramides, cholesterol and fatty acids. Products that contain them help the barrier recover."
+    ]
+  ],
+  "purpose": "To support skin that has healed after laser with cooling, lipids and sun protection, without irritating it.",
+  "sources": [
+    "American Academy of Dermatology: sun protection and limiting time in the sun in the weeks after laser",
+    "A research review of care after procedures: no exfoliation, cooling, barrier and protection",
+    "Recurring patterns in the protocols of professional skincare brands: waiting times after laser before treatments (background research, no wording copied)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All, with care"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "After laser, once the skin has healed"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "\"Removing the dead skin\" left after the laser",
+      "Do not exfoliate. The skin sheds it on its own."
+    ],
+    [
+      "Booking by the table without asking what the clinic said",
+      "The clinic's instruction comes first, and when in doubt choose the longer wait."
+    ],
+    [
+      "Steam on skin after laser",
+      "No heat."
+    ],
+    [
+      "Explaining the medical treatment to the client",
+      "Questions about the laser go to the clinic."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"What did the clinic tell you about treatments, make-up and sun? We will work by that.\""
+    ],
+    [
+      "During",
+      "\"Today only cooling and moisture. Nothing that exfoliates.\""
+    ],
+    [
+      "After",
+      "\"The most important thing now is sunscreen every morning and staying in the shade. That is how you protect what the clinic did for you.\""
+    ]
+  ]
+}

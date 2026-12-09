@@ -1,0 +1,310 @@
+{
+  "id": "09-12-microcurrent-gloves",
+  "chapter": 9,
+  "chapterTitle": "Devices: currents (galvanic, high frequency, microcurrent, RF)",
+  "number": "9.12",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Microcurrent with conductive gloves",
+  "subtitle": "Instead of probes, gloves that carry the current. You massage the whole face with lifting movements, and the current passes between your two hands.",
+  "tags": [
+    "Depth: skin surface only, no heat",
+    "30–40 minutes",
+    "Mild laxity, all skin tones",
+    "Course"
+  ],
+  "what": {
+    "text": "The gloves are connected to a [[microcurrent]] device, and each glove acts as an [[electrode]]. When you touch the skin with both hands, the current passes between them through the skin. The work feels like a lifting massage, along the same paths as in 9.9.",
+    "why": "<b>How it differs from probes:</b> the contact area is large, the movement is natural and pleasant, and it is easy to work on large areas. The current passes between the gloves and not through your body, because underneath them you wear nitrile gloves, which insulate."
+  },
+  "suits": [
+    "Mild laxity across the whole face",
+    "A client who loves massage and does not enjoy the feel of probes",
+    "Sensitive skin, in the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "A pacemaker, defibrillator or any implanted electronic device (insulin pump, nerve stimulator): the current can disrupt how it works. She has manual treatment only",
+      "Metal in the body in the treatment area (screws, plates or metal implants in the face and jaw, a fixed brace on the teeth): metal concentrates the current and can heat up and burn",
+      "Epilepsy or a history of seizures: electrical stimulation can trigger a seizure",
+      "Pregnancy and breastfeeding: no treatment with current. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Heart disease or uncontrolled high blood pressure: do not pass current through the body",
+      "Active cancer, or recent chemotherapy or radiotherapy: no device treatment",
+      "Reduced sensation in the area (for example diabetes with nerve damage): she will not feel if something is burning",
+      "An open wound, infection, rash or active herpes in the area: the current irritates and spreads it",
+      "Under 18: device manufacturers do not approve it",
+      "Thrombosis (a blood clot), an inflamed vein or a clotting disorder: do not pass current through the body",
+      "Surgery in the area that has not yet healed, or botulinum toxin (anti-wrinkle) injections or fillers in the area in the last two weeks: do not work on the area"
+    ],
+    "why": "<b>Why:</b> electric current passes through the body, not only through the skin. It disrupts implanted devices, concentrates in metal, and can trigger a seizure in someone prone to them. In pregnancy you do no device treatment at all: there is no proof of harm, but there is no proof of safety either. Microcurrent is very weak and barely felt, and that is exactly why it is easy to forget that it is a real electric current.",
+    "adapt": [
+      "Sensitive, thin or very mature skin: work in the stricter column",
+      "Metal fillings or crowns in the teeth: some clients feel a metallic taste or a tingle in their teeth. Lower the intensity"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group by the thickness of the skin, its sensitivity and experience with the device, based on the {{form:skin-assessment}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "Thin, sensitive or very mature skin, a client who feels every tingle, a first time on the device.",
+      "m": "Normal skin with mild laxity that has already had microcurrent with no reaction.",
+      "r": "Thick skin, a client who has had a course and feels comfortable with the device."
+    },
+    "rows": [
+      [
+        "Intensity at the first treatment",
+        "The manufacturer's lowest",
+        "Low, following the manufacturer",
+        "Following the manufacturer"
+      ],
+      [
+        "A visible muscle contraction",
+        "Not allowed",
+        "Not allowed",
+        "Not allowed"
+      ],
+      [
+        "Dampness of the gloves",
+        "Following the manufacturer, checked often",
+        "Following the manufacturer",
+        "Following the manufacturer"
+      ],
+      [
+        "Speed of movement",
+        "Very slow",
+        "Slow",
+        "Slow"
+      ],
+      [
+        "Neck",
+        "Only at the sides, one pass",
+        "At the sides, following the manufacturer",
+        "At the sides, following the manufacturer"
+      ],
+      [
+        "Interval in the course",
+        "Once a week",
+        "Once a week, following the manufacturer",
+        "Once a week, following the manufacturer"
+      ]
+    ],
+    "why": "<b>Why:</b> on thin skin the current is felt more, and tingling gets in the way of relaxation. In no column is there a visible muscle contraction: cosmetic microcurrent works below that threshold, and a contraction is a sign that the intensity is too high. The exact settings always follow the manufacturer and your training."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask about a pacemaker, metal, epilepsy, pregnancy and recent injections."
+      ],
+      [
+        "The gloves",
+        "Clean and dry from the previous treatment, and a pair of nitrile gloves in your size."
+      ]
+    ],
+    "why": "<b>Why nitrile underneath:</b> it insulates your hands from the current and keeps things hygienic, because the conductive gloves are not thrown away after each client."
+  },
+  "equipment": [
+    "Microcurrent device with conductive gloves",
+    "Nitrile gloves",
+    "Conductive gel or the product the manufacturer specifies for dampening the gloves",
+    "Oil-free cleanser, water-based serum",
+    "Moisturiser, SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "devices"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and consent",
+      "text": "The client fills in the {{form:general}} and the {{form:devices}}. You fill in the {{form:skin-assessment}} and go through the \"when not to treat\" list together, question by question: pacemaker, metal in the body, epilepsy, pregnancy and breastfeeding. The client signs the {{form:treatment-consent}}.",
+      "why": "<b>Why every time:</b> a pacemaker, a pregnancy or an operation with screws can appear between one treatment and the next. A regular client will not always mention it herself.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "She has a pacemaker or an implanted device, she is pregnant or breastfeeding, or she is not sure whether she has metal in her body."
+    },
+    {
+      "title": "No metal",
+      "text": "The client takes off earrings, necklaces, piercings and hair clips, and you take off rings and your watch. Hair tied back with a headband.",
+      "why": "<b>Why:</b> metal draws the current towards it. An earring or ring near the area can heat up or give a small electric sting.",
+      "check": "Neither of you is wearing jewellery, and the hair is covered.",
+      "stop": "A piercing that will not come out: do not work in its area."
+    },
+    {
+      "title": "Cleansing and drying",
+      "text": "Remove make-up and cleanse with a water-based cleanser, with no oil. Remove all residue and pat dry gently.",
+      "why": "<b>Why no oil:</b> oil and silicone block the current. The work is uneven, and where the current does pass, it concentrates.",
+      "check": "The skin is completely clean, with no film of oil and no make-up residue.",
+      "stop": "After cleansing you find a wound, a rash or a mole that has changed: do not treat the area, and refer to a doctor."
+    },
+    {
+      "title": "Water-based serum",
+      "text": "Apply a water-based serum to clean, dry skin, according to the skin type.",
+      "why": "<b>Why water-based:</b> the serum stays under the gel and helps conduct. An oily serum blocks the current.",
+      "check": "The serum has absorbed and there is no oily film.",
+      "stop": "Burning from the serum: remove it and change it."
+    },
+    {
+      "title": "Gloves",
+      "text": "Put on nitrile gloves, and the conductive gloves over them. Dampen them following the manufacturer's instructions.",
+      "why": "<b>Why in this order:</b> the nitrile insulates you from the current. A dry conductive glove does not carry the current evenly.",
+      "check": "The nitrile is intact, and the conductive gloves are evenly damp.",
+      "stop": "A hole in the nitrile: change it."
+    },
+    {
+      "title": "Checking the device",
+      "text": "Check that the cable and handle are intact, the electrodes are clean and disinfected, and the intensity is at zero before you switch on. Check that the conductive gloves are intact and clean and that the programme you chose is the facial one. Choose the settings following the manufacturer's instructions and your training, and at the first treatment start from the lowest.",
+      "why": "<b>Why intensity at zero:</b> switching on at high intensity when the electrode is already on the skin gives a small electric shock, and the client will be startled and lose trust in the treatment.",
+      "check": "The device works properly and the intensity is at zero.",
+      "stop": "A damaged cable, a cracked electrode or a device that heats up: do not use it."
+    },
+    {
+      "title": "Conductive gel",
+      "text": "Apply a thick layer of [[conductive gel]], like a mask, to one area at a time, just before you work on it.",
+      "why": "<b>Why thick and in sections:</b> the gel dries quickly. When it is dry the current does not pass evenly and the client feels stings.",
+      "check": "A thick, shiny layer under the gloves.",
+      "stop": "Tingling or a strong metallic taste: add gel before you raise or lower anything."
+    },
+    {
+      "title": "Lifting massage",
+      "text": "Place your hands as the manufacturer specifies, and only then switch on. In most systems they are close to each other on the same side. Glide slowly in the lifting direction, along the same paths as in 9.9. Neck: from the collarbone towards the back of the neck, at the sides only. Lower face: from the corner of the mouth towards the ear. Cheek: from the side of the nose along the cheekbone to the ear. Forehead: from the brow to the hairline. When you work side by side, finish one side and move to the other.",
+      "illustration": "face-passes.svg",
+      "why": "<b>Why follow the manufacturer:</b> the current passes between the gloves, and its path depends on the system. Some systems work one side at a time, and some work on both sides together. The manufacturer's instructions decide where your hands go.",
+      "check": "Your hands are where the manufacturer specifies, in full contact.",
+      "stop": "The muscle visibly contracts, or there is tingling or a strong metallic taste: lower the intensity and add gel."
+    },
+    {
+      "title": "Ending the current",
+      "text": "Switch off the current while both hands are still on the skin, and only then lift them.",
+      "why": "<b>Why:</b> breaking contact with one hand while the current is running gives a sharp tingle where the other hand is touching.",
+      "check": "The current is off before your hands leave the skin."
+    },
+    {
+      "title": "Massaging in the gel",
+      "text": "Massage the remaining gel into the skin with upward movements until it absorbs, or remove it with a damp pad.",
+      "why": "<b>Why:</b> the gel usually contains moisturising ingredients, and the massage ends the treatment with a pleasant feeling.",
+      "check": "The skin is moist and free of sticky residue."
+    },
+    {
+      "title": "Finish: moisture and protection",
+      "text": "Moisturiser and SPF 30 or higher.",
+      "why": "<b>Why protection:</b> after any device work the skin is a little more sensitive, and any sun mark in the next few days will stand out.",
+      "check": "The skin is calm, and the client knows what to do at home."
+    },
+    {
+      "title": "Cleaning the device and records",
+      "text": "Switch off the device. Clean and disinfect the conductive gloves (wash and disinfect them following the manufacturer, and let them air-dry) and the cables following the manufacturer's instructions. Write on the client's record card: the programme, the intensity you chose, the paths and how the skin reacted. The nitrile gloves go in the bin.",
+      "why": "<b>Why keep records:</b> at the next treatment you will know where to carry on from, and if there is ever a complaint, your records protect you.",
+      "check": "The equipment is clean and ready for the next client, and the record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "No downtime: she can wear make-up",
+      "Drink water",
+      "Sunscreen every morning",
+      "Keep the next appointment in the course"
+    ],
+    "why": "<b>Why the course:</b> a single treatment gives a short-lived refresh. A gentle improvement, if there is one, builds up only with treatments close together."
+  },
+  "doctor": "A burn or a red mark that remains where a glove worked: cool it, record it and refer to a doctor. Dizziness, palpitations or a feeling of weakness during the treatment: stop at once and get medical help (call 999 in an emergency, otherwise NHS 111). Redness, swelling or a rash that has not passed within 48 hours. Record it and refer to a doctor.",
+  "series": {
+    "cards": [
+      [
+        "Course",
+        "Once a week, with the number of treatments following the manufacturer. The plan is in 9.13."
+      ],
+      [
+        "Records you must keep",
+        "The programme, the intensity, the paths and how the skin reacted."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> with gloves it is easy to vary from one treatment to the next because the movement is free. Your records keep the work consistent."
+  },
+  "tip": "If the client feels a sudden tingle, usually one of the gloves has dried out or your hands have drifted apart. Before you lower the intensity, bring your hands closer and add gel.",
+  "glossary": [
+    [
+      "microcurrent",
+      "A very weak current, barely felt, that passes between two probes or two gloves. It is meant to improve the look of firmness and tone in the face without contracting the muscles."
+    ],
+    [
+      "electrode",
+      "The part of the device that carries the current to the skin: a ball, roller, pen, glass mushroom or treatment head."
+    ],
+    [
+      "conductive gel",
+      "A water-based gel that carries the current from the device to the skin. When it dries, the current cuts out and the client feels tingling."
+    ]
+  ],
+  "purpose": "To refresh the face and gently improve the look of laxity with a lifting massage using conductive microcurrent gloves.",
+  "sources": [
+    "User guide from a manufacturer of salon microcurrent and LED devices: probes, conductive gloves, hold points",
+    "Protocol card and user guide from a microcurrent device manufacturer: gliding paths and contraindications",
+    "A technical training booklet from a professional skincare brand on salon devices: electrical contraindications and order of work",
+    "California cosmetology board bulletin on devices in skin treatments: no visible muscle contraction",
+    "Trivedi et al. 2017, Dermatologic treatments in pregnancy and lactation (PMC5418954), and a review of aesthetic treatments in pregnancy (PMC9364454)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "30–40 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only, no heat"
+    ],
+    [
+      "Skin types",
+      "Mild laxity, all skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "Once a week in a course"
+    ],
+    [
+      "Level",
+      "Advanced, with microcurrent training"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Placing your hands without checking the instructions",
+      "Place your hands as the manufacturer specifies."
+    ],
+    [
+      "Lifting a hand while the current is running",
+      "Switch off first, then lift."
+    ],
+    [
+      "Conductive gloves with no nitrile underneath",
+      "Nitrile always, both for you and for hygiene."
+    ],
+    [
+      "Gel that has dried",
+      "Add gel to each area before you start on it. Sudden tingling is usually dry gel."
+    ],
+    [
+      "Raising the intensity until the muscle jumps",
+      "No visible contraction. If there is one, turn it down."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This will feel like a massage. If you feel tingling or a metallic taste, tell me.\""
+    ],
+    [
+      "During",
+      "\"Now the other side.\""
+    ],
+    [
+      "After",
+      "\"You can put make-up on. The change builds up, so let us keep to the appointments.\""
+    ]
+  ]
+}

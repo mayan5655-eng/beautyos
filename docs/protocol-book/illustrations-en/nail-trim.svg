@@ -1,0 +1,11 @@
+<svg viewBox="0 0 340 220" font-family="Heebo,sans-serif" font-size="12" fill="#1F3A30"><defs><marker id="ta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1F3A30"/></marker></defs>
+<path d="M100 215 L100 90 C100 40 130 16 170 16 C210 16 240 40 240 90 L240 215" fill="#F6E3DA" stroke="#2B4A3E" stroke-width="1.6"/>
+<path d="M118 150 L118 70 C118 42 140 28 170 28 C200 28 222 42 222 70 L222 150 C222 158 210 162 170 162 C130 162 118 158 118 150Z" fill="#FBEDE9" stroke="#2B4A3E" stroke-width="1.4"/>
+<path d="M108 176 C130 166 210 166 232 176" fill="none" stroke="#2B4A3E" stroke-width="1.4"/>
+<path d="M218 150 L232 134 L230 152" fill="#fff" stroke="#2B4A3E" stroke-width="1.2"/>
+<path d="M248 120 L234 138" stroke="#1F3A30" stroke-width="4" stroke-linecap="round"/>
+<path d="M282 100 L236 136" stroke="#1F3A30" stroke-width="1" fill="none" marker-end="url(#ta)"/>
+<text x="338" y="84" text-anchor="end" direction="ltr">Only dead skin</text><text x="338" y="99" text-anchor="end" direction="ltr">that has lifted</text>
+<path d="M70 190 L110 176" stroke="#C0574B" stroke-width="1" fill="none" marker-end="url(#ta)"/>
+<text x="94" y="200" text-anchor="end" direction="ltr" fill="#8a3a31">Do not cut</text><text x="94" y="215" text-anchor="end" direction="ltr" fill="#8a3a31">the living skin</text>
+</svg>

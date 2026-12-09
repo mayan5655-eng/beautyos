@@ -1,0 +1,256 @@
+{
+  "id": "05-11-cold-sore-history",
+  "chapter": 5,
+  "chapterTitle": "Eye and lip area",
+  "number": "5.11",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "History of cold sores on the lips: checking and postponing",
+  "subtitle": "A client with recurring cold sores: what to ask before every treatment, how to recognise herpes that is starting, when to postpone, and what to recommend before a peel or needles around the mouth.",
+  "tags": [
+    "Check before treatment",
+    "5–10 minutes",
+    "All skin types",
+    "Before every facial treatment"
+  ],
+  "what": {
+    "text": "[[herpes]] on the lip (a cold sore) is caused by a virus that stays in the body for life and wakes up from time to time. Before the outbreak there is usually tingling, itching or burning at the spot (in the profession this is called the [[prodrome]]), then small blisters, and then a crust. This protocol is a short check before every facial treatment: what to ask, what to look for, and when to postpone.",
+    "why": "<b>Why it works:</b> a herpes sore is contagious, and touch, a mask or a tool can carry it to another place on the face or to another client. And treatments that irritate the skin around the mouth, such as peels and needles, can trigger an outbreak in someone prone to it. A one-minute question before the treatment prevents both."
+  },
+  "suits": [
+    "Every client who ticked \"recurring herpes\" on the form",
+    "Before every facial treatment, especially around the mouth",
+    "Before peels, needles or devices around the mouth in someone prone to herpes",
+    "In pregnancy and breastfeeding too: the same check"
+  ],
+  "contra": {
+    "items": [
+      "Active herpes (blisters, an open sore or a crust): no facial treatment. Postpone until it has fully healed",
+      "Tingling, itching or burning on the lip that warns of an outbreak: postpone",
+      "Herpes near the eye, or sores spreading over the face: do not treat, and refer to a doctor at once",
+      "A sore on the lip that does not heal, or always comes back in the same place and does not look like ordinary herpes: refer to a doctor"
+    ],
+    "why": "<b>Why the whole face:</b> in a facial, your hands, the tools and the products pass over the whole face. Touching the sore and then another area can carry the virus.",
+    "adapt": [
+      "A history of herpes with no active sore: treat, and ask again every time",
+      "Before peels or needles around the mouth: recommend that the client asks her doctor about preventive treatment. These medicines are prescription only",
+      "Sun triggers her herpes: be strict about a balm with sun protection, and do not book irritating treatments before a sunny holiday"
+    ]
+  },
+  "adjust": {
+    "intro": "The difference between the columns is in how much irritation is allowed around the mouth for a client with recurring herpes. Active herpes means postponing in every column. Use the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Frequent outbreaks, an outbreak in the last month, herpes that has been triggered by a treatment before, darker skin (Fitzpatrick IV–VI) where a sore leaves a mark.",
+      "m": "Occasional outbreaks, none in recent months.",
+      "r": "One outbreak years ago, with no outbreaks since."
+    },
+    "rows": [
+      [
+        "Peels and needles around the mouth",
+        "Only after she has asked a doctor about preventive treatment",
+        "Only after she has asked a doctor about preventive treatment",
+        "Recommend she asks a doctor"
+      ],
+      [
+        "Ordinary facial",
+        "Allowed when there is no sore and no tingling",
+        "Allowed when there is no sore and no tingling",
+        "Allowed when there is no sore and no tingling"
+      ],
+      [
+        "After the sore has healed",
+        "Wait one more week before an irritating treatment in the area",
+        "After the crust has come off and the skin is intact",
+        "After the crust has come off and the skin is intact"
+      ],
+      [
+        "Tools and products",
+        "Single-use for the mouth area, no double-dipping",
+        "No double-dipping",
+        "No double-dipping"
+      ],
+      [
+        "Sun",
+        "Balm with sun protection outdoors, and no irritating treatment booked before a sunny holiday",
+        "Balm with sun protection outdoors, if sun triggers her herpes",
+        "Balm with sun protection outdoors, if sun triggers her herpes"
+      ]
+    ],
+    "why": "<b>Why:</b> a client who has frequent outbreaks reacts faster to irritation. On darker skin any sore, herpes included, can leave a mark ([[PIH]]). And the no-double-dipping rule applies to everyone, because the virus travels through the product."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask a client with recurring herpes to postpone herself if tingling or a sore appears, and to let you know in advance."
+      ],
+      [
+        "Before every treatment",
+        "Ask the herpes questions, even if the {{form:general}} already says \"yes\"."
+      ]
+    ],
+    "why": "<b>Why ask her to let you know:</b> a client who knows this is a reason to postpone will not turn up with a sore so as not to \"waste\" the appointment."
+  },
+  "equipment": [
+    "Good lighting and a magnifying lamp",
+    "Disposable gloves",
+    "Single-use cotton buds and spatulas for products",
+    "Balm in a single-use amount, not straight from the tube onto the lip",
+    "Client record with a field for herpes"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Three questions",
+      "text": "Before every treatment ask: when did you last have a sore? Do you have tingling, itching or burning on your lip right now? Does anything trigger an outbreak for you (sun, stress, illness, your period)?",
+      "why": "<b>Why every time:</b> the answer changes from week to week. What was true at the last appointment says nothing about today.",
+      "check": "No sore and no tingling.",
+      "stop": "There is tingling or a sore: postpone the facial treatment."
+    },
+    {
+      "title": "A look",
+      "text": "In good light, look at the lips, the corners, under the nose and on the chin: small blisters, a sore, a crust, local redness.",
+      "why": "<b>Why under the nose and on the chin too:</b> herpes does not always come out on the lip itself. And the client does not always notice a small blister.",
+      "check": "No sign at all.",
+      "stop": "There is a blister, a sore or a crust: no facial treatment."
+    },
+    {
+      "title": "If there is herpes: postpone",
+      "text": "Explain gently to the client that it is contagious, and that a treatment now could carry the virus to the rest of the face. Book a new appointment for after the sore has fully healed, the crust has come off and the skin is intact. Disinfect everything that touched the area.",
+      "why": "<b>Why gently:</b> clients are embarrassed about herpes. When you explain simply and book a new appointment straight away, she feels cared for and not turned away.",
+      "check": "There is a new appointment, and the tools have been disinfected."
+    },
+    {
+      "title": "If not: treat with care",
+      "text": "Treat according to the protocol you planned. Around the mouth: gloves, single-use cotton buds, balm in a single-use amount, and no double-dipping into the same product.",
+      "why": "<b>Why no double-dipping:</b> even with no visible sore, the virus can be on the skin. A cotton bud that touched the lip and went back into the jar carries it into the product.",
+      "check": "No tools reused between the area and the jar."
+    },
+    {
+      "title": "Before irritating treatments around the mouth",
+      "text": "If the plan includes a peel or needles around the mouth, recommend that the client asks her doctor about preventive treatment beforehand. Note in her record that you recommended it.",
+      "why": "<b>Why a doctor:</b> treatments that irritate the skin around the mouth can trigger herpes in someone prone to it. The medicines that prevent this are prescription only, and only a doctor can give them.",
+      "check": "The recommendation is noted in her record."
+    },
+    {
+      "title": "Recording",
+      "text": "Record: when the last outbreak was, what triggers it for her, whether a treatment was postponed, and whether you recommended asking a doctor.",
+      "why": "<b>Why:</b> if herpes breaks out after a treatment, the record shows that you asked and checked. And at the next treatment you will know what to ask.",
+      "check": "The record is up to date."
+    }
+  ],
+  "after": {
+    "items": [
+      "Let you know and postpone if tingling or a sore appears before the appointment",
+      "Balm with sun protection outdoors, if sun triggers her herpes",
+      "Do not touch the sore, and wash hands after every touch",
+      "Do not share balm, cups or towels during an outbreak",
+      "Before peels or needles around the mouth: ask a doctor about preventive treatment"
+    ],
+    "why": "<b>Why:</b> the client is the one who feels the first tingle. When she knows it is a reason to postpone, she protects herself and other clients."
+  },
+  "doctor": "Refer to a doctor: herpes near the eye or on the eyelid (at once), sores spreading over the face, very frequent outbreaks, a sore that has not healed within two weeks, a sore on the lip that does not look like ordinary herpes, and fever or weakness with the sores. Before peels or needles around the mouth: a consultation about preventive treatment.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "The questions before every facial treatment, at every visit."
+      ],
+      [
+        "Records you must keep",
+        "The last outbreak, what triggers it, postponed treatments, and the recommendation to ask a doctor before irritating treatments."
+      ]
+    ],
+    "why": "<b>Why at every visit:</b> herpes wakes up without warning. Only a question and a look on the day will catch it."
+  },
+  "tip": "Add one sentence to the appointment reminder message: \"If you have a cold sore or tingling on your lip, message me and we will find another time\". Clients turn up with a sore only when they are afraid of losing the appointment.",
+  "glossary": [
+    [
+      "herpes",
+      "A virus that stays in the body and wakes up from time to time as small blisters on or around the lip. It spreads by contact, especially when there are blisters."
+    ],
+    [
+      "prodrome",
+      "Tingling, itching or burning at the spot, hours to a day before the blisters appear. You already postpone at this stage."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. I is the fairest, VI the darkest."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after a sore or irritation. Common on darker skin."
+    ]
+  ],
+  "purpose": "To spot active or starting herpes before every treatment, postpone when needed, and prevent spreading and outbreaks.",
+  "sources": [
+    "American Academy of Dermatology: cold sores, self-care",
+    "DermNet: herpes simplex (background)",
+    "US Food and Drug Administration: herpes reactivation as a risk of microneedling",
+    "Review of the peel literature: active herpes is a contraindication, prescription preventive treatment before peels around the mouth"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "5–10 minutes"
+    ],
+    [
+      "Depth",
+      "Check before treatment"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed. The same check"
+    ],
+    [
+      "Frequency",
+      "Before every facial treatment"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Relying on the \"yes\" on last year's form",
+      "Ask the three questions at every visit."
+    ],
+    [
+      "Treating \"just the rest of the face\" when there is a sore",
+      "Postpone the whole facial treatment."
+    ],
+    [
+      "Double-dipping a cotton bud into the jar",
+      "A single-use cotton bud for each dip."
+    ],
+    [
+      "Recommending a medicine for herpes",
+      "Recommend she asks a doctor. The medicines are prescription only."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"When did you last have a cold sore? Do you have any tingling or itching on your lip right now?\""
+    ],
+    [
+      "During",
+      "\"It looks like a cold sore is starting. It is contagious, and I do not want to carry it to the rest of your face. Let us book for another week or two.\""
+    ],
+    [
+      "After",
+      "\"Before a peel around the mouth, it is worth asking your doctor about preventive treatment. And if you get tingling before the appointment, message me.\""
+    ]
+  ]
+}

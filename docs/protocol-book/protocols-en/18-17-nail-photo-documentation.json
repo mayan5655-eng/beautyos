@@ -1,0 +1,266 @@
+{
+  "id": "18-17-nail-photo-documentation",
+  "chapter": 18,
+  "chapterTitle": "Manicure",
+  "number": "18.17",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Photo documentation of the nail",
+  "subtitle": "A photo and notes before every treatment, in the same lighting and at the same angle, showing the state of the nail before you touched it. With written consent, and kept only in the client file.",
+  "tags": [
+    "Depth: no treatment",
+    "10 minutes",
+    "All skin types",
+    "Every new client and every change"
+  ],
+  "what": {
+    "text": "A short routine that goes with every manicure: the client signs a photo consent, you photograph both hands from above and close up in the same lighting and at the same angle, and record on the form what you see. At the next visit you photograph again the same way.",
+    "why": "<b>Why it works:</b> a change in the nail happens slowly, and after a few weeks nobody remembers how it looked. A dated photo shows the client her progress, helps the doctor if you referred her, and protects you if someone claims the treatment caused a problem."
+  },
+  "suits": [
+    "Every new client, before the first treatment",
+    "A client with a nail that has changed, before referral",
+    "Recovery courses (18.12, 18.13, 19.17)",
+    "Before and after a service in which the nail could be damaged"
+  ],
+  "contra": {
+    "items": [
+      "A client who does not agree to photos: do not photograph. Record in words only, and note on the form that she declined",
+      "Photo consent not signed: do not photograph",
+      "The face or identifying details in the photo: no, hands only"
+    ],
+    "why": "<b>Why:</b> a photo of the client's body is personal information. Without written consent you must not take it, and a photo that shows a face or a recognisable ring identifies her. Some clients do not want to be photographed for personal or religious reasons, and that is their right.",
+    "adapt": [
+      "A client who agrees to records but not to publication: keep the photos in the file only, and never on social media",
+      "A client who is pregnant, breastfeeding or a teenager: the same rules. For a teenager, the parent signs the {{form:minor-consent}} and the photo consent"
+    ]
+  },
+  "adjust": {
+    "intro": "Photo records do not harm the skin, but the level of detail changes. The more reason there is for concern, the more photos you take and the more carefully. Decide by the hand check and the [[Fitzpatrick scale]]. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "A nail that has changed, before referral to her GP, a client who complains of damage from a previous treatment, darker skin (Fitzpatrick IV–VI), where marks look different under different lighting.",
+      "m": "A new client with healthy nails.",
+      "r": "A regular client, with no changes since the last visit."
+    },
+    "rows": [
+      [
+        "What to photograph",
+        "Both hands from above, and a close-up from above and from the side of every change, with a ruler",
+        "Both hands from above and a close-up of every change",
+        "Both hands from above and a close-up of every change"
+      ],
+      [
+        "Lighting",
+        "The same lamp, no flash",
+        "The same lamp, no flash",
+        "The same lamp, no flash"
+      ],
+      [
+        "Background",
+        "A towel of a fixed colour",
+        "A towel of a fixed colour",
+        "A towel of a fixed colour"
+      ],
+      [
+        "When",
+        "Before and after every treatment",
+        "Before every treatment",
+        "At the first visit and at every change"
+      ],
+      [
+        "Keeping the result",
+        "Client file only",
+        "Client file only",
+        "Client file only"
+      ],
+      [
+        "Scale",
+        "A disposable paper ruler next to the finger",
+        "A paper ruler next to a change",
+        "As needed"
+      ]
+    ],
+    "why": "<b>Why:</b> when there is a change or a complaint, an inaccurate photo is not worth much. On darker skin a mark or redness ([[PIH]]) looks different in every light, so fixed lighting matters especially."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Once, at the station",
+        "Set up a fixed corner: the same lamp, a towel in a plain colour, and a place for the phone. Mark the spot so you can come back to it."
+      ],
+      [
+        "Before every client",
+        "Check that the photo consent is signed, and ask whether she also agrees to publication with no identifying details."
+      ]
+    ],
+    "why": "<b>Why a fixed corner:</b> photos taken in different light cannot be compared. The same corner makes every photo part of a series."
+  },
+  "equipment": [
+    "A phone or camera with a password-protected folder",
+    "A fixed lamp at the station",
+    "A plain-coloured towel for the background",
+    "A disposable paper ruler",
+    "A photo consent form and a record sheet"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "photo-consent",
+    "minor-consent",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Before any photo, the client signs the {{form:photo-consent}}. Ask her to rest her hands on the towel, backs of the hands up, and check every finger in good light: the nail folds, the colour of the plate, thickness, lifting, wounds and warts.",
+      "why": "<b>Why:</b> the nail form asks about gel allergy, fungus, diabetes and wet work. Every answer changes the treatment, and a close check picks up what the client has not noticed.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "You see a red, swollen fold, a thick crumbling nail, a wart or a wound: stop and move to the right protocol in this chapter."
+    },
+    {
+      "title": "Preparing the hands for the photo",
+      "text": "Remove old polish. The hands are clean and dry, with no oil and no cream. Take off rings and bracelets.",
+      "why": "<b>Why no oil:</b> oil adds shine and hides changes in colour and pits. A ring identifies the client and hides the finger.",
+      "check": "The plate is clean and matt, with no shine."
+    },
+    {
+      "title": "Photo from above",
+      "text": "The hand flat on the towel, fingers together, back of the hand up. The phone parallel to the table, above the centre of the hand, at the same height every time. No flash. One hand, then the other, and then both thumbs together.",
+      "why": "<b>Why the thumbs separately:</b> when the hand is flat the thumb is seen from the side, and half its plate cannot be seen. So you photograph the thumbs separately.",
+      "check": "All ten nails are sharp, and the same size in the photo."
+    },
+    {
+      "title": "A close-up of every change",
+      "text": "For every nail with something unusual: a paper ruler next to the finger, one photo from above and one from the side.",
+      "why": "<b>Why a ruler:</b> the ruler shows the real size, so you can see whether the mark or the lifted area has grown.",
+      "check": "The change is clear in the photo, and the ruler is readable."
+    },
+    {
+      "title": "Notes on the form",
+      "text": "Record the date, which photos were taken, and what you see in each nail in plain words: \"white area at the tip, about a third of the plate\". Record what the client told you too.",
+      "why": "<b>Why words as well:</b> a photo without an explanation does not say what you were looking for. The record links the photo to what you saw.",
+      "check": "Every photo has a line on the form."
+    },
+    {
+      "title": "Keeping the result",
+      "text": "Move the photos to the client's protected folder and delete them from the phone gallery. A photo for publication only if consent to publish is ticked, and even then with no identifying details.",
+      "why": "<b>Why delete from the gallery:</b> a gallery syncs to the cloud and gets opened in front of other people. A photo of a client is personal information.",
+      "check": "The photos are in the client file only."
+    },
+    {
+      "title": "After photo",
+      "text": "At the end of the treatment, in the same corner and at the same angle, one photo of each hand.",
+      "why": "<b>Why:</b> if there is a complaint, the photo shows how the client left the station.",
+      "check": "The photo matches the before photo in angle and light."
+    }
+  ],
+  "after": {
+    "items": [
+      "If the client wants a copy, send it to her directly and delete it from the message thread",
+      "The client can ask for the photos to be deleted at any time",
+      "A nail photographed because of a change: remind her to keep an eye on it and tell you at the next visit"
+    ],
+    "why": "<b>Why:</b> the photos are hers, and her consent can change."
+  },
+  "doctor": "When you refer her to her GP because of a change in the nail, you can give the client her series of photos in date order. Refer her if the photos show: a dark band that has widened, a lifted area that has grown, green or yellow colour, a nail that has thickened, or a fold that stays swollen from visit to visit.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "At the first visit, at every change, and before and after every recovery course."
+      ],
+      [
+        "Records you must keep",
+        "Signed photo consent, the date, the list of photos and notes for each nail. A refusal to be photographed is recorded too."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> the file is the proof that you checked before you treated."
+  },
+  "tip": "UK note: client photos are personal data under UK GDPR. Get written consent and store them securely. Photograph what looks normal too. On the very day a client says \"this nail was ruined at your salon\", an ordinary photo from three months earlier is all you will need.",
+  "glossary": [
+    [
+      "photo consent",
+      "A form on which the client agrees to photos for records, and separately to publication. Without it you do not take photos."
+    ],
+    [
+      "scale reference",
+      "A ruler or marked strip next to the area being photographed, which shows the real size."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury more easily leaves a dark mark."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after an injury to the skin or irritation. Common on darker skin and can last for months."
+    ]
+  ],
+  "purpose": "To record the state of the nail before treatment, consistently and with consent.",
+  "sources": [
+    "Ministry of Health uniform specification for item 1.4a (Israel; non-medical body treatments, manicure and pedicure): hygiene, disinfection and sterilisation",
+    "Business Licensing Regulations (proper sanitary conditions for non-medical businesses treating the human body) (Israel, 1992)",
+    "DermNet: a nail lifting from its bed, causes and cosmetic care",
+    "DermNet and NHS: fungal nail infection, signs and risk groups",
+    "General professional knowledge of manicure technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "10 minutes"
+    ],
+    [
+      "Depth",
+      "No treatment"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed"
+    ],
+    [
+      "Frequency",
+      "Every new client and every change"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Taking photos before the consent is signed",
+      "The form first, the phone afterwards."
+    ],
+    [
+      "Leaving photos in the ordinary gallery",
+      "A protected folder, and delete them from the gallery."
+    ],
+    [
+      "Flash and changing light",
+      "The same lamp, the same corner, no flash."
+    ],
+    [
+      "Photographing only when something is wrong",
+      "Photograph every new client, even when everything is normal."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I am photographing your hands for your file only, so we can keep track. No face, and nothing is published without your consent.\""
+    ],
+    [
+      "During",
+      "\"Put your hand flat, fingers together. One more of your thumbs.\""
+    ],
+    [
+      "After",
+      "\"The photos are in your file with me. If you want a copy, or want me to delete them, just say.\""
+    ]
+  ]
+}

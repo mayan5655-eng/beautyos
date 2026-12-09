@@ -1,0 +1,299 @@
+{
+  "id": "08-27-vacuum-extraction",
+  "chapter": 8,
+  "chapterTitle": "Devices: hydrodermabrasion, microdermabrasion, ultrasonic and dermaplaning",
+  "number": "8.27",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Vacuum extraction for congestion",
+  "subtitle": "For congested skin: a small glass head with gentle suction, on skin that has already been softened. Keep moving all the time, never stop in one place, and only for a few minutes.",
+  "tags": [
+    "Depth: superficial",
+    "45 minutes",
+    "All skin tones",
+    "Every 3–4 weeks"
+  ],
+  "purpose": "To help empty softened blockages, with less finger pressure.",
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Superficial"
+    ],
+    [
+      "Skin types",
+      "Congested, oily"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Advanced, with training"
+    ]
+  ],
+  "what": {
+    "text": "A [[suction (vacuum)]] device with small glass or plastic heads. Once the skin has been softened (steam, enzyme or [[desincrustation]]), you glide the head over congested areas. The suction draws out what has softened in the [[comedones]].",
+    "why": "<b>Why only on softened skin:</b> on a hard blockage the suction only pulls the skin and leaves a red ring. On a soft blockage it draws it out. The suction itself is short: some professional protocols set it at only 5–7 minutes."
+  },
+  "suits": [
+    "Blackheads on the nose, chin and forehead",
+    "Oily, thick skin",
+    "Skin that reddens from manual extractions",
+    "A step within a cleansing facial"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no device treatments. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Skin with [[rosacea]] or dilated [[capillaries]], or skin that bruises easily",
+      "Inflamed acne with red or pus-filled spots",
+      "Isotretinoin tablets for acne now or in the last six months: the skin is thin and injured easily",
+      "An active herpes sore (cold sore on the lip), an open wound, sunburn, a rash or an infection in the area",
+      "A mole or spot that has changed, bleeds or does not heal: do not touch it, and refer to a doctor",
+      "Botulinum toxin or filler injections in the area in the last two weeks, or laser or a deep peel by a doctor less than a month ago",
+      "Blood-thinning medicines or a clotting disorder: no suction. Extract gently by hand (3.9)",
+      "A peel, microdermabrasion or laser in the last two weeks, or prescription exfoliating products",
+      "Active cancer treatment"
+    ],
+    "why": "<b>Why:</b> suction pulls on the skin and the small blood vessels in it. On skin with capillaries, or thin or inflamed skin, it leaves marks and makes things worse. In pregnancy and breastfeeding the skin reacts more strongly and tends to pigment, and under this book's rules no device treatments are done then.",
+    "adapt": [
+      "Diabetes: work more gently, because sensation and healing are weaker. Uncontrolled diabetes: postpone",
+      "Fitzpatrick IV–VI: low suction and a short time, because a suction mark can leave a dark mark"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide which group the client belongs to by the [[Fitzpatrick scale]], the thickness of her skin, its sensitivity and what came up in the consultation. When in doubt, work in the stricter column. In every column, the exact device settings always follow the manufacturer's instructions and your training.",
+    "who": {
+      "s": "Thin skin, Fitzpatrick IV–VI with marks, a new client.",
+      "m": "Combination skin with blockages in the T-zone.",
+      "r": "Thick, oily skin that has already had vacuum extraction with no reaction."
+    },
+    "rows": [
+      [
+        "Softening beforehand",
+        "Enzyme with no heat, or a lukewarm towel",
+        "Steam from a distance, or enzyme",
+        "Steam or desincrustation"
+      ],
+      [
+        "Head",
+        "The smallest",
+        "Small",
+        "By area"
+      ],
+      [
+        "Suction strength",
+        "The manufacturer's lowest",
+        "Low, per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Total suction time",
+        "The manufacturer's shortest time",
+        "Up to 5–7 minutes",
+        "Up to 5–7 minutes"
+      ],
+      [
+        "Areas",
+        "Nose and chin only",
+        "T-zone",
+        "T-zone and congested areas on the cheeks"
+      ],
+      [
+        "When to stop",
+        "First pink ring",
+        "A pink ring that does not fade",
+        "A pink ring that does not fade"
+      ],
+      [
+        "Interval",
+        "4–6 weeks",
+        "4 weeks",
+        "3–4 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> suction on thin or darker skin leaves a round mark that can turn into pigmentation ([[PIH]]). Thick, oily skin is more resilient. The exact settings always follow the manufacturer and your training."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "No home peels and no facial waxing for 72 hours beforehand."
+      ],
+      [
+        "Before every treatment",
+        "The glass heads have been cleaned and have had [[disinfection]] following the manufacturer, and the filter in the device has been changed."
+      ]
+    ],
+    "why": "<b>Why disinfection:</b> the head touches the skin and the contents of the pores. A head that has not been disinfected passes on bacteria."
+  },
+  "equipment": [
+    "Vacuum device with glass or plastic heads in several sizes",
+    "Clean, disinfected heads, a new filter",
+    "Softening: steam, enzyme or desincrustation",
+    "Gloves, gauze, skin antiseptic",
+    "Calming mask, SPF 50"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "devices"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and skin analysis",
+      "text": "The client fills in the {{form:general}} and the {{form:devices}}. You complete the {{form:skin-assessment}}, you go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}.",
+      "why": "<b>Why every time:</b> medicines, pregnancy and recent treatments change from visit to visit. Most problems happen because nobody asked.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the list applies, or the client is not sure whether she is pregnant: no treatment today."
+    },
+    {
+      "title": "Protection and cleansing",
+      "text": "Contact lenses out, jewellery and earrings off, hair tied back. Damp pads over the eyes. Remove make-up and cleanse twice.",
+      "illustration": "face-protect.svg",
+      "why": "<b>Why:</b> the eyes are the easiest area to injure in a device treatment. Jewellery gets in the way of movement, and with electrical devices it also conducts.",
+      "check": "The eyes are covered, and the skin is clean with no make-up."
+    },
+    {
+      "title": "Softening",
+      "text": "Soften following the column: enzyme, steam or a towel. The skin should be soft and slightly moist.",
+      "why": "<b>Why:</b> without softening the suction does not draw anything out, it only reddens the skin.",
+      "check": "The skin is soft."
+    },
+    {
+      "title": "Test on a small area",
+      "text": "Start on the gentlest setting the manufacturer recommends, and make one short pass over the chin. Wait a moment and look.",
+      "why": "<b>Why:</b> this shows you how this skin reacts today, before you go over the whole face. \"Start low\" is a rule with every device.",
+      "check": "Light pink at most.",
+      "stop": "Red streaks, pinpoint bleeding, burning or pain: stop, and do not carry on with the same device today."
+    },
+    {
+      "title": "Suction on the move",
+      "text": "Cover the air hole on the handpiece with your finger only while you are moving. Glide the head slowly over a congested area, and release your finger before you lift. Do not stop in one place, and do not go back over a spot again and again. Time the total.",
+      "illustration": "device-stretch.svg",
+      "why": "<b>Why release before lifting:</b> lifting with the suction on pulls the skin all at once, and that is what leaves a mark.",
+      "check": "The head glides, and you can see material collecting inside it.",
+      "stop": "A red ring that does not fade within a minute, or pinpoint bleeding: stop in that area."
+    },
+    {
+      "title": "Antiseptic and calming",
+      "text": "Apply antiseptic gently and put on a calming mask.",
+      "why": "<b>Why:</b> the pores are open after suction.",
+      "check": "The redness is going down."
+    },
+    {
+      "title": "Finish and protection",
+      "text": "Calming moisturiser and SPF 50. The client does not leave the salon without protection.",
+      "why": "<b>Why in winter too:</b> after vibration, suction or extractions the skin is slightly irritated, and sun in the first few days raises the risk of pigmentation.",
+      "check": "The skin is calm, pink at most, and protected. The client knows what to do at home."
+    },
+    {
+      "title": "Cleaning the device and records",
+      "text": "The head is cleaned and has [[disinfection]] following the manufacturer. Change the filter following the manufacturer. Record in the client file: the device and head, the settings you chose, the areas, the number of passes and how the skin reacted.",
+      "why": "<b>Why:</b> anything that touched one client's skin does not pass to the next without cleaning, disinfection or sterilisation according to the type of instrument. The records are the starting point for the next treatment.",
+      "check": "Single-use items are in the bin, reusable parts have been cleaned, and the file is up to date."
+    }
+  ],
+  "mistakes": [
+    [
+      "Suction without softening",
+      "Soften first."
+    ],
+    [
+      "Stopping with the head in one place",
+      "Keep moving all the time."
+    ],
+    [
+      "Lifting with the suction on",
+      "Release first."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"We will gently draw out what has softened. You will feel a little pulling.\""
+    ],
+    [
+      "During",
+      "\"If the pulling is too strong, tell me.\""
+    ],
+    [
+      "After",
+      "\"A small pink ring may stay for an hour. Do not squeeze any spots.\""
+    ]
+  ],
+  "after": {
+    "items": [
+      "24 hours: no heavy make-up, sauna, swimming pool or hard exercise",
+      "No retinol, acids or home peels: for the number of days your beauty therapist wrote down for you",
+      "SPF 50 every day, and every two hours outdoors",
+      "Do not squeeze spots",
+      "A simple moisturiser twice a day"
+    ],
+    "why": "<b>What to expect:</b> light pinkness that fades within a few hours, and sometimes a feeling of tightness for up to three days. Peeling should not appear. If there is peeling, the treatment was too strong, and next time you lower the intensity."
+  },
+  "doctor": "Bruising, blisters, open sores, redness or swelling that does not go down after 48–72 hours, a new dark mark in the weeks after, or signs of infection (local heat, pus, pain that is getting worse): record it, photograph it and refer to a doctor.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 3–4 weeks, as part of a cleansing facial."
+      ],
+      [
+        "Records",
+        "The softening, the head, the total time, the areas and how the skin reacted."
+      ]
+    ],
+    "why": "<b>Records you must keep at every treatment:</b> the device, the tip or solutions, the settings you chose following the manufacturer, the number of passes and how the skin reacted."
+  },
+  "tip": "The air hole on the handpiece, which you close with your finger, is the most important tool here. Practise releasing it without thinking, before every lift.",
+  "glossary": [
+    [
+      "suction (vacuum)",
+      "A gentle pulling force the device applies through the tip. It collects cells and dirt and encourages blood flow. Too strong, it causes red streaks and small bruises."
+    ],
+    [
+      "desincrustation",
+      "Softening blockages in the pores with a galvanic current at the negative pole and an alkaline solution. The oil in the blockage softens and comes out easily."
+    ],
+    [
+      "comedones",
+      "Blocked pores: blackheads (open) or whiteheads (closed)."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. The skin reacts strongly to heat, rubbing and suction."
+    ],
+    [
+      "visible capillaries",
+      "Small, dilated blood vessels that show through the skin as fine red lines. Suction, heat and rubbing make them worse."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ],
+    [
+      "disinfection",
+      "Killing most of the bacteria on an instrument with a suitable product or with heat. Suitable for instruments that touch intact skin."
+    ]
+  ],
+  "sources": [
+    "Collected protocols from professional skincare companies: suction on softened skin, 5–7 minutes (background research)",
+    "Ministry of Health uniform specification for cosmetic treatment businesses (Israel, 2021): disinfection, sterilisation, single-use items and products",
+    "General device safety template from manufacturers' public instructions for use (background research, no wording copied)"
+  ],
+  "reviewed": null
+}

@@ -1,0 +1,292 @@
+{
+  "id": "02-01-first-consultation",
+  "chapter": 2,
+  "chapterTitle": "Consultation and skin analysis",
+  "number": "2.1",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "First consultation and health questionnaire",
+  "subtitle": "The first meeting with a new client: what to ask, what to check, and how to decide whether to treat, with which treatment and in which column. Every protocol in the book starts here.",
+  "tags": [
+    "No active treatment",
+    "30–45 minutes",
+    "All skin types",
+    "Once, an update question at every visit and a new form once a year"
+  ],
+  "what": {
+    "text": "A structured conversation with the client about her health, medicines, previous treatments and home routine (in the profession this is called taking a [[case history]]), followed by a look at the clean skin. By the end of the conversation you know three things: what is going on with the skin, whether you may treat, and which column of the adjustment table you will work in.",
+    "why": "<b>Why it works:</b> most problems in the salon, a burn, a mark or an allergic reaction, happen because nobody asked. One medicine, such as [[isotretinoin]], or a pregnancy changes the whole treatment plan. A good conversation also builds trust, and the client feels listened to."
+  },
+  "suits": [
+    "Every new client, before her first treatment in the salon",
+    "A regular client who has not been in for more than a year, or when something has changed (pregnancy, a new medicine, an illness)",
+    "A client who wants to start a course of active treatments (peels, devices)",
+    "A pregnant or breastfeeding client too: the conversation is allowed, and it decides what is allowed for her"
+  ],
+  "contra": {
+    "items": [
+      "There is no situation in which you skip the consultation. What is checked here is whether you treat after it",
+      "A client who refuses to answer the health questions or to sign: do not start an active treatment",
+      "A client under 18 without a parent's consent: do the conversation only, and book the treatment once you have written consent. Under 16: written parental consent and a parent present at the treatment; do not rely on Gillick competence, which is about medical treatment"
+    ],
+    "why": "<b>Why:</b> without full information you cannot know whether there is a [[contraindication]]. Treating without a signed form puts the client at risk and leaves you unprotected if there is a complaint.",
+    "adapt": [
+      "Pregnancy and breastfeeding: a gentle classic facial (3.1) is allowed. An enzyme peel, waxing, gel and lash extensions only with caution and after a conversation. Until breastfeeding has finished: no acids, no devices, no retinoids, and no tinting, lifting or lamination of lashes and brows",
+      "Several regular medicines, allergies or a skin condition: also fill in the extended allergy questionnaire (2.9) and work in the stricter column",
+      "A suspicious mole, an infection or severe acne: record it, do not touch the area and refer to a doctor. You may treat the rest of the face gently"
+    ]
+  },
+  "adjust": {
+    "intro": "You do not treat during the consultation itself, but this is where you set the column for all the treatments that follow. Use the [[Fitzpatrick scale]] and the third part of the {{form:skin-assessment}}. When in doubt, choose the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), thin or sensitive skin, [[rosacea]], marks left by spots in the past, pregnancy and breastfeeding, regular medicines or allergies.",
+      "m": "Fair to medium skin (Fitzpatrick II–III), healthy, with no particular sensitivity.",
+      "r": "Thick, oily skin with no sensitivity, that has already had similar treatments with no unusual reaction, and you have records of them."
+    },
+    "rows": [
+      [
+        "Length of the consultation",
+        "Full, including the extended allergy questionnaire",
+        "Full",
+        "Full. An experienced client also answers every question"
+      ],
+      [
+        "Patch test before an active product",
+        "Always, read after 48 hours",
+        "Always, read after 48 hours (or the manufacturer's time, if longer)",
+        "For every new product, read after at least 48 hours (or the manufacturer's time, if longer)"
+      ],
+      [
+        "First treatment",
+        "A gentle classic facial, with no acids and no devices",
+        "Classic, or an active treatment at the low end",
+        "An active treatment at the low end"
+      ],
+      [
+        "Time until the first active treatment",
+        "After one introductory treatment, and after weeks of preparation",
+        "After a patch test and a short preparation",
+        "After a patch test"
+      ],
+      [
+        "Updating the form",
+        "At every visit ask what has changed",
+        "At every visit ask what has changed, and a new form once a year",
+        "At every visit ask what has changed, and a new form once a year"
+      ]
+    ],
+    "why": "<b>Why:</b> on darker skin any irritation can leave a mark ([[PIH]]), and sensitive skin reacts more strongly. So you start gently and learn the skin before you increase the strength. The low end at the first treatment applies to every column."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When you book the appointment",
+        "Send the client the {{form:general}} to fill in beforehand, and ask her to bring a list of the medicines and products she uses."
+      ],
+      [
+        "On the day",
+        "Ask her to come without heavy make-up. If she arrives wearing make-up, cleanse before you look at the skin."
+      ]
+    ],
+    "why": "<b>Why beforehand:</b> at home she has time to think and check the names of medicines. A questionnaire filled in hurriedly at the door misses exactly the important details."
+  },
+  "equipment": [
+    "Consultation form and skin assessment form, printed or on a tablet",
+    "Magnifying lamp with strong white light",
+    "Gentle cleanser, pads and a towel",
+    "Pen, client record and treatment consent",
+    "The ingredient lists of the products you plan to use"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Welcome and goal",
+      "text": "Seat the client comfortably and ask what brought her in and what bothers her most about her skin. Write the goal down in her own words.",
+      "why": "<b>Why in her words:</b> that way you will know at the end of the course whether you reached what she wanted, and not only what you saw.",
+      "check": "There are one or two clear goals, not a list of ten things.",
+      "stop": "The goal is medical (deep scars, a growing lesion, severe acne): explain that this is for a doctor and refer."
+    },
+    {
+      "title": "Going through the consultation form together",
+      "text": "Read the {{form:general}} together and ask about every \"yes\" answer. Questions you must not skip: pregnancy, breastfeeding or trying to conceive. Regular medicines, blood thinners and isotretinoin in the last six months. A pacemaker. Recurring cold sores, a tendency to raised scars, and skin conditions. In pregnancy, breastfeeding or when trying to conceive, also fill in the {{form:pregnancy}} together.",
+      "why": "<b>Why ask out loud:</b> clients tick \"no\" quickly. When you ask \"do you take anything regularly, including the pill or something for your skin?\", details come up that were not written down.",
+      "check": "Every question has been answered, and every \"yes\" has details written next to it.",
+      "stop": "The client is not sure whether she is pregnant and does not want to check: do a gentle classic facial only."
+    },
+    {
+      "title": "Previous treatments and home routine",
+      "text": "Ask which treatments she has had and when: peels, laser, injections, waxing. Ask to see or hear what she applies morning and evening, including retinol and acids.",
+      "why": "<b>Why:</b> acid or retinol at home adds strength to every treatment in the salon. A recent medical treatment in the area needs a waiting period (2.13).",
+      "check": "There is a list of what she applies, and the dates of any treatments in the last month.",
+      "stop": "She has recently had laser, a medical peel or an injection in the area: go to protocol 2.13 before you book a treatment."
+    },
+    {
+      "title": "Gentle cleanse",
+      "text": "Remove make-up and cleanse with a gentle cleanser, without rubbing. Wait a few minutes for the skin to settle before you look.",
+      "why": "<b>Why wait:</b> straight after cleansing the skin is a little red from being touched. If you look at once, you will think it is more sensitive than it is.",
+      "check": "The skin is clean and dry, with no cream on it.",
+      "stop": "The cleanser stings or causes redness: rinse with water and note in the record that the skin is sensitive."
+    },
+    {
+      "title": "Looking at the skin with the assessment form",
+      "text": "In strong white light and with the magnifying lamp, fill in the first part of the {{form:skin-assessment}}: skin type, hydration, skin tone and how it reacts to the sun (phototype, on the Fitzpatrick scale), sensitivity, thickness, signs of ageing and the conditions you can see.",
+      "why": "<b>Why a form:</b> a form makes you check everything. Without one you look only at what the client pointed to and miss the rest.",
+      "check": "Every line in the first part is filled in.",
+      "stop": "You are unsure between two types on the Fitzpatrick scale: choose the higher one, because it puts you in the stricter column."
+    },
+    {
+      "title": "Stop signs",
+      "text": "Go through the second part of the assessment form: a mole with [[ABCDE]] signs, infection, severe acne, an active cold sore, sunburn, and any medicine or condition listed under \"when not to treat\" for the planned treatment.",
+      "why": "<b>Why separately:</b> it is easy to get carried away with the plan and forget to check whether treatment is allowed at all. This step is the brake.",
+      "check": "Every stop sign has been checked, and every \"yes\" is recorded with the decision.",
+      "stop": "A suspicious mole, an infection or acne with [[cysts]]: do not touch the area and refer to a doctor."
+    },
+    {
+      "title": "Decision and column",
+      "text": "Fill in the third part of the form: treat, treat with adjustments, postpone, or refer to a doctor. Choose a column (stricter, standard, less strict) and the right protocol.",
+      "why": "<b>Why write down the reason:</b> in six months you will not remember why you chose it. A written decision helps you and the colleague who covers for you.",
+      "check": "There is a decision, a column and a protocol, and the reason.",
+      "stop": "You are undecided: choose the stricter column and the gentler treatment."
+    },
+    {
+      "title": "Explanation, consent and plan",
+      "text": "Explain to the client in plain words what you will do, what she will feel, what may happen afterwards, and how many treatments are needed. She signs the {{form:treatment-consent}}. Give one or two recommendations for home.",
+      "why": "<b>Why written consent:</b> a client who knows in advance that slight redness is expected is not alarmed by it. The consent protects you both.",
+      "check": "The client can say in her own words what you will do and what she does at home.",
+      "stop": "She has expectations that cannot be met (\"it should disappear completely in one treatment\"): make this clear before she signs."
+    }
+  ],
+  "after": {
+    "items": [
+      "If the plan includes an active treatment: a patch test at least 48 hours before, or the manufacturer's time if longer (2.4)",
+      "She carries on with her usual routine, adding only the recommendation she was given",
+      "Sunscreen every morning, in winter too",
+      "She tells you before the next treatment if anything has changed: pregnancy, a medicine, a treatment with a doctor"
+    ],
+    "why": "<b>Why:</b> a form is only accurate for the day it was filled in. A new medicine or a pregnancy that starts between treatments changes what is allowed."
+  },
+  "doctor": "Refer to a dermatologist if you see: a mole or lesion with ABCDE signs, or one that has changed, bleeds or does not heal. Acne with deep lumps, cysts or scars forming now. Signs of infection. A rash around the mouth or eyes that gets worse with creams (2.12). Redness with eye symptoms. A client who describes a severe allergic reaction in the past (2.10).",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "A full consultation once. At every visit ask \"what has changed since last time?\", and once a year fill in a new form."
+      ],
+      [
+        "Records you must keep",
+        "The signed consultation form, the assessment form with the decision and the column, the treatment consent, and the home recommendations. Keep them in the client record."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> records are your memory, and the proof that you checked. If there is a complaint, what is not written down counts as not checked."
+  },
+  "tip": "End the conversation with the question \"Is there anything else that matters to you that I should know?\". Very often that is exactly where the important thing comes up: a treatment that left a mark, trying for a baby, or a fear of something.",
+  "glossary": [
+    [
+      "case history",
+      "A structured conversation with the client about her health, medicines, previous treatments and lifestyle. Without it you cannot know whether there is a contraindication."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "A prescription medicine for severe acne (e.g. Roaccutane). The skin becomes thin and is easily injured, so during the course and for six months afterwards there are no peels, facial waxing, abrasion or needles."
+    ],
+    [
+      "contraindication",
+      "A situation in which you do not treat, or treat only with adjustments, because the treatment could cause harm."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and rarely burns."
+    ],
+    [
+      "rosacea",
+      "A chronic skin condition with redness on the cheeks and nose, visible small blood vessels and sometimes spots. The skin reacts strongly to heat and irritation."
+    ],
+    [
+      "patch test",
+      "Applying a small amount of a product to a small, hidden area and reading it after a set time, to see whether there is a reaction before you apply it to the whole face."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."
+    ],
+    [
+      "ABCDE",
+      "Warning signs in a mole: asymmetry, an unclear border, several colours, a large diameter, or a recent change. Any one of them is a reason to refer to a doctor."
+    ],
+    [
+      "cysts",
+      "Painful, deep lumps under the skin in severe acne. Do not squeeze them. They need a dermatologist."
+    ]
+  ],
+  "purpose": "To get to know the client and her skin, find any reason not to treat, and choose a treatment and a column in the adjustment table.",
+  "sources": [
+    "Israeli Ministry of Health, uniform specification for beauty treatment businesses (2021): hygiene and products",
+    "Israeli Legal Capacity and Guardianship Law (1962): parental consent for minors",
+    "Intake lists and contraindications from professional skincare and device companies (background research, no wording copied)",
+    "American Academy of Dermatology and DermNet: signs that call for referral to a doctor"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "30–45 minutes"
+    ],
+    [
+      "Depth",
+      "No active treatment"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed. The consultation decides what is allowed after it"
+    ],
+    [
+      "Frequency",
+      "Once, an update at every visit and once a year"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Letting the client fill in the questionnaire alone and not going through it",
+      "Read it together and ask about every \"yes\" and every empty line."
+    ],
+    [
+      "Not asking what she applies at home",
+      "Retinol or acid at home changes the strength of every treatment in the salon."
+    ],
+    [
+      "Looking at the skin straight after cleansing",
+      "Wait a few minutes for the redness from touching to fade."
+    ],
+    [
+      "Promising a result",
+      "Explain what is reasonable to expect, how many treatments, and what depends on the home routine."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Before we start, a few questions about your health. This stays with me, and it is what keeps you safe during treatment.\""
+    ],
+    [
+      "During",
+      "\"Now I am looking at your skin close up. I am noting what I see, and then we will decide together what suits you.\""
+    ],
+    [
+      "After",
+      "\"This is our plan. If anything changes, a new medicine, a pregnancy, a treatment with a doctor, let me know before you come in.\""
+    ]
+  ]
+}

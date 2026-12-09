@@ -1,0 +1,262 @@
+{
+  "id": "25-14-home-visit-treatments",
+  "chapter": 25,
+  "chapterTitle": "Business, hygiene and safety",
+  "number": "25.14",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Treatments in the client's home: what is allowed",
+  "subtitle": "The hygiene specification this book follows allows only treatments that do not penetrate the skin in the client's home, under the same hygiene rules as in the salon. What to take, what not to do, and how to bring everything back clean.",
+  "tags": [
+    "Work procedure",
+    "15 minutes' preparation",
+    "Mobile beauty therapist",
+    "At every home visit"
+  ],
+  "what": {
+    "text": "The hygiene specification this book follows (1.16) says that treatments are given on the business premises. A [[non-penetrating treatment]] is also allowed in the client's home or in an institution, under the same rules. Under the specification, [[skin penetration]] includes pricking, scratching, shaving, scraping, cutting or tearing. Every treatment like that stays in the salon. A business licence is given for a defined place, not for every home, so before you start home visits, check with your local authority what your licence allows.",
+    "why": "<b>Why it matters:</b> at home there is no cleaning area, no fixed sharps container and no sink meant for you. So a treatment that opens the skin there puts the client at risk, and falls outside the conditions of the licence."
+  },
+  "suits": [
+    "An older client, a client with limited mobility, or after giving birth",
+    "A bride and her party on the day of the event",
+    "An institution: a care home, a hospital ward, a day centre",
+    "Treatments: a classic facial without extractions, massage, masks, make-up, a manicure without cutting the skin"
+  ],
+  "contra": {
+    "items": [
+      "Any treatment that penetrates the skin or could open it: extractions of any kind (manual too), microneedling, dermaplaning, cutting skin in a manicure, shaving, waxing, and filing away hard skin",
+      "A device that needs conditions the home does not have (unsafe electrics, water near the electrics, no stable surface): no",
+      "A client with an infection, an open wound or an infectious illness in the area: do not treat, and refer to a doctor"
+    ],
+    "why": "<b>Why:</b> the specification allows only treatments that do not penetrate the skin at home. A device on an unstable surface or near water is an electrical and falling risk.",
+    "adapt": [
+      "Waxing and filing away hard skin: under the specification's definition, scraping and tearing count as skin penetration, so they are never done in the client's home, with no exception. Offer her an appointment at the salon",
+      "A bed-bound client: work in a position comfortable for you both, and cover the bed with paper or a single-use sheet",
+      "In an institution: coordinate with the staff, and ask about medicines and medical conditions before the treatment"
+    ]
+  },
+  "adjust": {
+    "intro": "Here the columns are not set by skin tone. They are set by how close the treatment comes to injuring the skin. When in doubt, work in the stricter column, or move the treatment to the salon.",
+    "who": {
+      "s": "Treatments that could injure the skin without penetrating it: nail care without cutting the skin.",
+      "m": "A classic facial without extractions, masks, a gentle enzyme peel.",
+      "r": "Make-up, massage, a mask."
+    },
+    "rows": [
+      [
+        "Gloves",
+        "Required from the start",
+        "As needed",
+        "Not required"
+      ],
+      [
+        "Hand washing",
+        "At the client's sink with your own soap and paper towels, then hand sanitiser",
+        "At the client's sink with your own soap and paper towels",
+        "At the client's sink with your own soap and paper towels"
+      ],
+      [
+        "Tools",
+        "A sealed, disinfected kit, one for each client",
+        "A sealed, disinfected kit",
+        "Clean or single-use brushes and sponges"
+      ],
+      [
+        "Work surface",
+        "An impermeable single-use cover, and disinfection before and after",
+        "A single-use cover",
+        "A clean towel"
+      ],
+      [
+        "Used tools",
+        "A closed, labelled container, straight into the reprocessing chain at the salon",
+        "A closed, labelled container",
+        "A sealed bag"
+      ],
+      [
+        "Waste",
+        "In a sealed bag that goes back with you",
+        "In a sealed bag",
+        "In a sealed bag"
+      ]
+    ],
+    "why": "<b>Why:</b> at home you have no control over the surroundings, so anything that could injure the skin gets full protection from what you brought with you."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask which treatment, how many people, and where in the home there is a table, a sink and a socket. Agree the price and terms before you arrive. A sale agreed in the client's home may count as an off-premises contract, with special cancellation rules under consumer law."
+      ],
+      [
+        "Before you leave",
+        "Pack a sealed kit: clean tools, a container for used tools, gloves, soap and paper towels, disinfectant, bags, and a first aid kit."
+      ]
+    ],
+    "why": "<b>Why:</b> what you forgot at the salon you will not find in the client's home. A fixed kit and a list stop you using a tool that has not been disinfected."
+  },
+  "equipment": [
+    "A washable bag or case, with clean and dirty kept apart",
+    "A sealed, disinfected kit of tools for each client",
+    "A closed, labelled container for used tools",
+    "Liquid soap, paper towels and hand sanitiser",
+    "Single-use gloves",
+    "Surface disinfectant and single-use wipes",
+    "Single-use covers for the bed or chair",
+    "Sealable bags for waste and laundry",
+    "Clean towels in a sealed bag",
+    "A portable first aid and blood exposure kit (25.6): gauze, plasters, skin antiseptic, gloves"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Checking before you arrive",
+      "text": "The client fills in the {{form:general}} and the {{form:treatment-consent}}, possibly in advance by phone. Check that the treatment she asked for is allowed away from the business premises.",
+      "why": "<b>Why:</b> when you find out in her home that the treatment is not allowed there, it is hard to say no.",
+      "check": "The treatment is in an allowed column.",
+      "stop": "The treatment penetrates the skin: offer it at the salon."
+    },
+    {
+      "title": "Preparing the space",
+      "text": "Choose a stable, well-lit place near a socket and a sink. Disinfect the surface and cover it with a single-use cover.",
+      "why": "<b>Why:</b> in poor light and on an unstable surface it is easy to injure the skin or drop a tool.",
+      "check": "The surface is covered, stable and well lit.",
+      "stop": "There is no safe place to work: move the treatment to the salon."
+    },
+    {
+      "title": "Hand hygiene",
+      "text": "Wash your hands with the soap and paper towels you brought. Depending on the column, sanitise your hands and put on gloves.",
+      "why": "<b>Why:</b> the client's kitchen towel is used by the whole household.",
+      "check": "Hands are washed, and did not touch the household towel."
+    },
+    {
+      "title": "The treatment",
+      "text": "Open a sealed kit for the client. Work as in the salon, following the treatment's protocol, and leave out any step that penetrates the skin.",
+      "why": "<b>Why:</b> the rules are the same as in the salon. Only the place is different.",
+      "check": "No step penetrated the skin.",
+      "stop": "Blood was drawn by accident: stop and follow 25.6 with the portable kit."
+    },
+    {
+      "title": "Between clients in the same home",
+      "text": "Change the cover, disinfect the surface, wash your hands, and open a new kit.",
+      "why": "<b>Why:</b> a bride and her mother are two clients. One tool for both passes bacteria between them.",
+      "check": "Each client has her own kit."
+    },
+    {
+      "title": "Clearing up and going back",
+      "text": "Used tools into the closed container, waste into the bag that goes back with you, towels into a laundry bag. At the salon: the reprocessing chain (25.2) and laundry (25.5).",
+      "why": "<b>Why:</b> nothing from the treatment stays in the client's home, and the tools go through the same chain as in the salon.",
+      "check": "Nothing is left with the client."
+    }
+  ],
+  "after": {
+    "items": [
+      "The client gets the same aftercare as in the salon",
+      "If a reaction appears, she calls you and does not wait for the next visit"
+    ],
+    "why": "<b>Why:</b> after a home visit you do not see her the next day. The client needs to know exactly what is normal and when to call."
+  },
+  "doctor": "The same rules as in the salon: refer to a doctor when there is an infection, a wound or an unclear rash, a mole that has changed, or a reaction to treatment that does not settle within 48 hours. In an institution: tell the institution's medical staff about every finding.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "At every home visit: the same kit, the same procedure."
+      ],
+      [
+        "Records",
+        "The client file as usual, including the address where she was treated. Check that your insurance covers work away from your premises (25.12)."
+      ]
+    ],
+    "why": "<b>Why:</b> if there is a complaint about a home visit, you need to show what was done and where. Insurance that does not cover work away from your premises will not help at that moment."
+  },
+  "tip": "UK note: local licensing or registration may also cover mobile work, so check with your local authority whether yours covers treatments in clients' homes before you offer them. Prepare two fixed home visit kits, packed and ready on the shelf. When someone calls for a last-minute appointment, you take a ready kit instead of gathering tools in a rush.",
+  "glossary": [
+    [
+      "skin penetration",
+      "Any entry into the tissue: pricking, scratching, shaving, scraping, cutting or tearing. This is how the hygiene specification this book follows defines it."
+    ],
+    [
+      "non-penetrating treatment",
+      "A treatment that does not open the skin: cleansing, massage, a mask, make-up. Under the specification, only these are allowed away from the business premises."
+    ],
+    [
+      "sealed kit",
+      "A box of clean, disinfected tools for one client, opened only at her treatment."
+    ]
+  ],
+  "purpose": "To give treatments in the client's home without giving up on hygiene, and only the treatments the specification allows away from the business premises.",
+  "sources": [
+    "Ministry of Health uniform specification for licensing item 1.4a (Israel, 2026 edition): health chapter, section 3.4.8 on non-penetrating treatments away from the business, and the definition of skin penetration",
+    "Regulatory research (Israel): home visits only for treatments that do not penetrate the skin",
+    "Working answers to the legal questions (Israel, December 2026, not a signed legal opinion): a business licence for a defined place, insurance for work away from the business, and cancellation rules for off-premises sales under the Consumer Protection Law"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "15 minutes' preparation"
+    ],
+    [
+      "Depth",
+      "Only treatments that do not penetrate the skin"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "The same procedure for everyone"
+    ],
+    [
+      "Frequency",
+      "At every home visit"
+    ],
+    [
+      "Level",
+      "Experienced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "\"Just one small extraction\" at home",
+      "Anything that penetrates the skin stays in the salon."
+    ],
+    [
+      "Using the client's towel",
+      "Paper towels and soap you brought."
+    ],
+    [
+      "One kit for the bride and her whole party",
+      "A separate kit for each client."
+    ],
+    [
+      "Leaving waste in the household bin",
+      "The waste goes back with you in a sealed bag."
+    ],
+    [
+      "Not checking your insurance before home visits",
+      "Check cover for work away from your premises."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"At home I only do treatments that do not open the skin. Extractions and treatments with a blade are done at the salon.\""
+    ],
+    [
+      "During",
+      "\"I have opened a new kit just for you, and the tools go back with me to be sterilised.\""
+    ],
+    [
+      "After",
+      "\"If there is redness or anything unusual, call me. I will not see you tomorrow, so do not wait.\""
+    ]
+  ]
+}

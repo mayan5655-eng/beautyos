@@ -1,0 +1,260 @@
+{
+  "id": "24-01-homecare-follow-up-visit",
+  "chapter": 24,
+  "chapterTitle": "Home care plans",
+  "number": "24.1",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Follow-up visit for a home care plan",
+  "subtitle": "A short visit after a few weeks of a home routine: take photos, go through what she really does, and change one thing only.",
+  "tags": [
+    "Depth: check and conversation",
+    "30 minutes",
+    "All skin types",
+    "Every 4–8 weeks"
+  ],
+  "what": {
+    "text": "A follow-up visit that checks whether the [[home routine]] is working. Take photos in the same lighting as last time, go through every product together: how much, when and how the skin reacted, and look at the skin under the lamp. At the end, decide on one change, or on no change.",
+    "why": "<b>Why it works:</b> a home routine works slowly, over weeks and months. Without a follow-up visit the client stops too early, adds products on her own, or carries on with a product that irritates her. One change per visit lets you know what helped and what harmed."
+  },
+  "suits": [
+    "Every client with a home care plan (24.2 to 24.12)",
+    "A client who says the routine \"is not working\"",
+    "A client whose skin reacted to a product",
+    "Pregnancy and breastfeeding: allowed, and you check that every product in the routine is suitable for pregnancy"
+  ],
+  "contra": {
+    "items": [
+      "There are no contraindications to the visit itself",
+      "If you see a rash, an infection, a spot that has changed or acne with cysts: do not change the routine, and refer her to her GP",
+      "A client who has become pregnant: stop retinol and every retinoid, acids and home devices from today, and move to cleansing, moisturiser and sun protection"
+    ],
+    "why": "<b>Why:</b> a follow-up visit is also a chance to see something that was not there last time. When you see a medical sign, the decision is a referral, not a new product.",
+    "adapt": [
+      "A client who has done none of the routine: cut it down to two steps, and add nothing",
+      "A client whose skin reacted: go one step back, and do not replace it straight away with another product",
+      "Darker skin: check mainly for new marks after irritation"
+    ]
+  },
+  "adjust": {
+    "intro": "The pace of change depends on the skin. Set the column using the [[Fitzpatrick scale]] and {{form:skin-assessment}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), sensitive skin or rosacea, skin that reacted to a product, pregnancy and breastfeeding.",
+      "m": "Normal skin that keeps to the routine with no reactions.",
+      "r": "Thick, non-sensitive skin that has already been through several routines without a problem."
+    },
+    "rows": [
+      [
+        "Interval between visits",
+        "4 weeks",
+        "4–6 weeks",
+        "6–8 weeks"
+      ],
+      [
+        "Changes per visit",
+        "One, or none",
+        "One",
+        "One"
+      ],
+      [
+        "New product",
+        "Only after a [[patch test]]",
+        "After a patch test",
+        "After a short patch test"
+      ],
+      [
+        "Raising strength or frequency",
+        "Only after several completely quiet weeks",
+        "After two quiet weeks",
+        "After two quiet weeks"
+      ],
+      [
+        "When there is irritation",
+        "Stop the product",
+        "Lower the frequency or stop",
+        "Lower the frequency"
+      ],
+      [
+        "Photos",
+        "At every visit",
+        "At every visit",
+        "Every second visit"
+      ]
+    ],
+    "why": "<b>Why:</b> on sensitive skin and darker skin every unnecessary irritation costs dearly: redness or [[PIH]]. So there you change less and check more."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her to bring all the products she uses, including the ones she did not buy from you."
+      ],
+      [
+        "Before you start",
+        "Open her file and the photos from the last visit."
+      ]
+    ],
+    "why": "<b>Why:</b> clients do not remember product names. When the products are on the table, you see straight away what has been added and what is missing."
+  },
+  "equipment": [
+    "A camera and fixed lighting",
+    "A magnifying lamp",
+    "The client's file and previous photos",
+    "A blank home routine card to print",
+    "Samples for a patch test"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "photo-consent",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Forms and questions",
+      "text": "The client updates {{form:general}} and signs {{form:treatment-consent}}. Ask about pregnancy, new medicines, treatments with a doctor, and what has changed in her skin.",
+      "why": "<b>Why every time:</b> a new medicine or a pregnancy changes the whole routine.",
+      "check": "There is no medical change that means a product has to stop.",
+      "stop": "A new pregnancy: stop retinol and every retinoid, acids and home devices today."
+    },
+    {
+      "title": "Photos",
+      "text": "Take photos in the same lighting, at the same angle and without make-up, only with a signed {{form:photo-consent}}.",
+      "why": "<b>Why under the same conditions:</b> different lighting shows a change that did not happen, or hides one that did.",
+      "check": "The photos match the previous ones in their conditions."
+    },
+    {
+      "title": "Going through the products",
+      "text": "Go through every product on the table: when, how much, how many times a week, and how the skin feels after it.",
+      "why": "<b>Why every product:</b> most problems with a home routine are not the product, but the amount, the frequency or an extra product that crept in quietly.",
+      "check": "It is clear what she really does."
+    },
+    {
+      "title": "Looking at the skin",
+      "text": "Under the lamp, and fill in {{form:skin-assessment}}: what has improved, what has not, and whether there is irritation.",
+      "why": "<b>Why:</b> the client's feeling matters, but the skin shows things she has not noticed.",
+      "check": "There is a comparison with the previous visit.",
+      "stop": "A rash, an infection, a spot that has changed or cysts: refer her to her GP."
+    },
+    {
+      "title": "One change",
+      "text": "Decide on one change: add, remove, raise or lower the frequency. Follow the table. A new product only after a patch test.",
+      "why": "<b>Why one:</b> if you change two things and there is a reaction, you cannot tell which caused it.",
+      "check": "There is one decision, written down."
+    },
+    {
+      "title": "New card and appointment",
+      "text": "Print an updated routine card: morning and evening, and book the next visit according to the table.",
+      "why": "<b>Why a card:</b> what is said out loud is forgotten by the evening.",
+      "check": "The client leaves with a card and an appointment."
+    }
+  ],
+  "after": {
+    "items": [
+      "Follow the new card only",
+      "Do not add a product without asking",
+      "If the skin stings or reddens: stop the last product added and phone the salon",
+      "Bring all the products to the next visit too"
+    ],
+    "why": "<b>Why:</b> a home routine is a controlled experiment. It works only when there is one change at a time, and you both know what it is."
+  },
+  "doctor": "Refer her to her GP for: a rash or itching that does not go after stopping the product, acne with cysts or scars, a spot or mole that has changed, redness that does not settle, or a condition that does not improve after several months of a good routine.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 4–8 weeks according to the table. When the routine is stable, you can space the visits out."
+      ],
+      [
+        "Records you must keep",
+        "Photos in the same lighting only with written consent, a full product list, the change decided on and why."
+      ]
+    ],
+    "why": "<b>Why:</b> the records are what turn selling products into a professional plan. They show what worked, and what was taken out and why."
+  },
+  "tip": "This visit is where clients stay or leave. A client who sees the photos side by side, and hears why you changed only one thing, understands that there is a plan.",
+  "glossary": [
+    [
+      "home routine",
+      "A short written list of what the client applies, when and in what order. Here: cleansing, one active ingredient at most, moisturiser and sun protection."
+    ],
+    [
+      "patch test",
+      "Applying a new product to a small area, such as the inner arm or behind the ear, for a few days before the face, to see whether the skin reacts."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."
+    ]
+  ],
+  "purpose": "To check whether the home routine is working, and to change one thing in it at a time based on what you see.",
+  "sources": [
+    "Recurring patterns in the protocols of professional skincare companies: consultation, assessment and follow-up, and the importance of the home routine (background research, no wording copied)",
+    "American Academy of Dermatology: give a routine several weeks to months before deciding",
+    "Research review on sensitive skin: a patch test for a new product"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "30 minutes"
+    ],
+    [
+      "Depth",
+      "Check and conversation"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, with a product check"
+    ],
+    [
+      "Frequency",
+      "Every 4–8 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Changing three products in one visit",
+      "One change per visit."
+    ],
+    [
+      "Taking photos in different lighting",
+      "Same place, same lighting, same angle."
+    ],
+    [
+      "Asking only about the products she bought from you",
+      "Ask her to bring everything."
+    ],
+    [
+      "Adding a product instead of stopping the irritant",
+      "When there is irritation, stop first."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Show me what you put on, including what you did not buy from me. That way I see the full picture.\""
+    ],
+    [
+      "During",
+      "\"Let us put the photo from last time next to today's.\""
+    ],
+    [
+      "After",
+      "\"We are changing only one thing. If something reacts, we will know exactly what it was.\""
+    ]
+  ]
+}

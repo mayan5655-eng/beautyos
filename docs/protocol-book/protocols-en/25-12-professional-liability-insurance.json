@@ -1,0 +1,248 @@
+{
+  "id": "25-12-professional-liability-insurance",
+  "chapter": 25,
+  "chapterTitle": "Business, hygiene and safety",
+  "number": "25.12",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Professional liability insurance",
+  "subtitle": "What to check in the policy before you sign, which treatments and devices must be listed in it, and what to do when there is a complaint.",
+  "tags": [
+    "Business procedure",
+    "An hour a year",
+    "Every beauty therapist",
+    "At renewal and whenever something changes"
+  ],
+  "what": {
+    "text": "Courts have ordered therapists to pay compensation for burns. [[professional liability insurance]] covers a claim that your treatment caused harm. [[public liability]] insurance covers injury to people on your premises that is not related to treatment, for example a client who slips.",
+    "why": "<b>Why it matters:</b> a policy that does not list your treatments may not cover the very treatment in which the harm happened. A therapist who added a device and did not update her insurance finds this out only after the complaint."
+  },
+  "suits": [
+    "Every beauty therapist, employed or self-employed",
+    "A salon owner who employs therapists",
+    "A therapist adding a treatment, a device or home visits"
+  ],
+  "contra": {
+    "items": [
+      "A treatment not listed in the policy: it does not go on the menu until it is in the policy or in a written endorsement from the insurer",
+      "A policy that has expired: do not treat until it is renewed",
+      "A treatment outside the cosmetic scope, such as injections: never do it, and insurance does not make it acceptable"
+    ],
+    "why": "<b>Why:</b> insurance covers lawful activity that was declared. A treatment that was hidden, or that you are not allowed to carry out, will not be covered, even if you paid.",
+    "adapt": [
+      "Employed therapists: check whether the policy covers each of them by name, or all employees",
+      "Treatments in the client's home (25.14): make sure the policy covers work away from your premises",
+      "Courses, training or selling products: ask whether you need separate cover"
+    ]
+  },
+  "adjust": {
+    "intro": "Here the columns are not set by skin tone. They are set by the risk on your menu. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "A menu with needles, dermaplaning, peels or energy devices.",
+      "m": "A menu with active treatments: waxing, tinting, lash lift, gentle devices.",
+      "r": "A menu of classic facials, massage and make-up only."
+    },
+    "rows": [
+      [
+        "What you declare",
+        "Every treatment and every device by name",
+        "Every type of treatment",
+        "The types of treatment"
+      ],
+      [
+        "Checking the policy",
+        "At every renewal and with every new treatment or device",
+        "At every renewal and with every new treatment",
+        "At every renewal"
+      ],
+      [
+        "Documents the insurer may ask for",
+        "Training certificates, device records, consents, treatment records",
+        "Training certificates, consents, treatment records",
+        "Consultation forms"
+      ],
+      [
+        "Consent form",
+        "At every treatment (25.10)",
+        "At every new type of treatment",
+        "Consultation form"
+      ],
+      [
+        "Telling the insurer about an incident",
+        "Every unusual incident, as the policy requires",
+        "Every incident that could become a complaint",
+        "As the policy requires"
+      ]
+    ],
+    "why": "<b>Why:</b> the stronger the treatments, the greater the possible harm, and the more closely the insurer will check whether you followed your procedures."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before meeting a broker",
+        "A full list of the treatments and devices, who carries them out, and where (on your premises, in a client's home)."
+      ],
+      [
+        "Documents on file",
+        "Training certificates, device records (25.8), consent forms and a sample client file."
+      ]
+    ],
+    "why": "<b>Why:</b> a broker cannot ask about a treatment they do not know about. A full list is the only way to make sure everything is covered."
+  },
+  "equipment": [
+    "An up-to-date list of treatments and devices",
+    "Training certificates for every therapist",
+    "Device files with their records",
+    "Forms: {{form:general}} and {{form:treatment-consent}}",
+    "The current policy and its terms",
+    "Incident log"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "A full list",
+      "text": "Write down every treatment and every device on the menu, who carries it out and where. Check that every treatment comes with the forms it needs under 25.10: the {{form:general}} always, and the {{form:treatment-consent}} for an active treatment.",
+      "why": "<b>Why:</b> the policy is built on what you declared. What was not written down was not checked.",
+      "check": "There is no treatment on the menu missing from the list."
+    },
+    {
+      "title": "Questions for the broker",
+      "text": "Ask in writing: is every treatment and device on the list covered? Are there exclusions? Are employees covered? Is work away from the premises covered? What is the limit of cover and the excess?",
+      "why": "<b>Why:</b> exclusions are where the surprises are. A written answer is what counts.",
+      "check": "There is a written answer to every question.",
+      "stop": "The broker cannot answer about a particular treatment: it does not go on the menu until there is an answer."
+    },
+    {
+      "title": "Period and continuity",
+      "text": "Ask what happens with a complaint about a treatment done before the policy started, or a complaint that arrives after it ended (in the policy this usually appears as a \"retroactive date\" and a \"discovery period\"). Keep cover continuous, with no gaps.",
+      "why": "<b>Why:</b> a complaint can arrive months after the treatment. A gap in insurance can leave a period with no cover.",
+      "check": "There is no month without a policy in force."
+    },
+    {
+      "title": "Conditions in the policy",
+      "text": "Read what the insurer requires of you: training, forms, records, reporting within a set time. Build the requirements into the salon's procedures.",
+      "why": "<b>Why:</b> if you did not meet a condition, the insurer can refuse to cover you.",
+      "check": "Every condition in the policy is covered by a procedure."
+    },
+    {
+      "title": "Updating at every change",
+      "text": "A new treatment, a new device, a new employee or home visits: tell the broker before you start.",
+      "why": "<b>Why:</b> the cover is updated only when the broker knows.",
+      "check": "There is an endorsement or written confirmation from the insurer for the change."
+    },
+    {
+      "title": "When there is a complaint",
+      "text": "Listen to the client, record it (25.17), and notify the insurer as the terms require. Before you commit to any compensation or admit anything in writing, consult the insurer.",
+      "why": "<b>Why:</b> a verbal promise to the client can harm your cover. Consulting first protects your cover, and also any compensation the client may receive.",
+      "check": "The incident is recorded and the insurer has been told."
+    }
+  ],
+  "after": {
+    "items": [
+      "The client knows whom to contact if she has a complaint",
+      "A complaint gets an answer and a record, not silence"
+    ],
+    "why": "<b>Why:</b> a client who feels listened to comes to you first. A client who is ignored goes straight to a solicitor."
+  },
+  "doctor": "The insurance itself does not need a doctor. A client harmed by a treatment: refer her to a doctor according to the type of harm (a burn, a blister, an infection, a reaction that does not settle), and record it as in 25.17. Documents from the doctor go into the incident file.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "A check at every renewal, and at every change in treatments, devices or staff."
+      ],
+      [
+        "Records",
+        "The policy, correspondence with the broker, the list of treatments declared, and the incident log."
+      ]
+    ],
+    "why": "<b>Why:</b> when a complaint arrives, you need to show what was declared and when. Saved correspondence saves an argument."
+  },
+  "tip": "UK note: UK beauty therapists normally hold public and products liability insurance plus treatment (professional) liability insurance that lists the treatments they carry out. Once England's licensing scheme for non-surgical cosmetic procedures starts, insurers will expect the licence for the treatments it covers; the scheme has no start date yet. Send your broker your updated menu every year, even if nothing has changed. It takes five minutes and leaves a record that they knew exactly what you do.",
+  "glossary": [
+    [
+      "professional liability insurance",
+      "Insurance that covers a client's claim that your treatment caused her harm."
+    ],
+    [
+      "public liability",
+      "Insurance that covers injury to people on your premises that is not related to treatment, such as slipping or falling."
+    ],
+    [
+      "exclusion",
+      "A clause in the policy that takes certain cases or treatments out of the cover."
+    ]
+  ],
+  "purpose": "That you have real protection when a client is harmed, for every treatment you actually do.",
+  "sources": [
+    "Regulatory research (Israel): no legal requirement for insurance was found; professional liability and third-party insurance recommended",
+    "State Comptroller Report 69B (Israel, 2019): aesthetic treatments, court rulings ordering therapists to pay compensation for burns"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "An hour a year"
+    ],
+    [
+      "Depth",
+      "Procedure, no skin treatment"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "The same procedure for everyone"
+    ],
+    [
+      "Frequency",
+      "At renewal and at every change to the menu"
+    ],
+    [
+      "Level",
+      "Business owners"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Declaring \"facials\" without detail",
+      "Every treatment and device by name."
+    ],
+    [
+      "Adding a device and not updating",
+      "Tell the broker before the first client."
+    ],
+    [
+      "Promising a client compensation on the phone",
+      "Record it, and consult the insurer before you commit."
+    ],
+    [
+      "Assuming the salon's insurance also covers you",
+      "Check in writing who is covered by name."
+    ],
+    [
+      "Letting the policy lapse between renewals",
+      "A reminder a month before it expires."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I work with professional liability insurance, and every treatment I do is listed in it.\""
+    ],
+    [
+      "During",
+      "\"If anything is uncomfortable, tell me at once. I record every reaction.\""
+    ],
+    [
+      "After",
+      "\"I have heard you. I am writing down what happened, and I will come back to you with an answer.\""
+    ]
+  ]
+}

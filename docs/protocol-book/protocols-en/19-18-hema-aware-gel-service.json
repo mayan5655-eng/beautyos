@@ -1,0 +1,307 @@
+{
+  "id": "19-18-hema-aware-gel-service",
+  "chapter": 19,
+  "chapterTitle": "Gel, extensions, acrylic and removal",
+  "number": "19.18",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "A HEMA-aware gel service",
+  "subtitle": "For clients who want to lower the risk of allergy: choose a system by its ingredients list, cure in the lamp made for that system, and work with no contact with the skin at all. \"HEMA-free\" does not mean \"risk-free\".",
+  "tags": [
+    "Depth: on the nail plate only",
+    "60–75 minutes",
+    "All skin types",
+    "Every 2–3 weeks"
+  ],
+  "purpose": "To offer gel polish with a lower risk of allergy, through the choice of product, full curing and working with no contact with the skin.",
+  "glance": [
+    [
+      "Time",
+      "60–75 minutes"
+    ],
+    [
+      "Depth",
+      "On the nail plate only"
+    ],
+    [
+      "Skin types",
+      "All, darker skin in the stricter column"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "After a conversation, with good ventilation"
+    ],
+    [
+      "Frequency",
+      "Every 2–3 weeks"
+    ],
+    [
+      "Level",
+      "Experienced"
+    ]
+  ],
+  "what": {
+    "text": "Most people who have developed an allergy to gel are sensitive to a substance called [[HEMA]]. It is found in a large share of the products on the market. In this service you choose a system that has no HEMA, or fewer irritating [[acrylates]], going by the ingredients list and the [[safety data sheet]]. But the choice is only half of it: the other half is full curing and zero contact with the skin.",
+    "why": "<b>Why it works:</b> in a review of hundreds of gel products, HEMA appeared in more than half of them, and almost everyone diagnosed with a nail allergy reacted to it. A HEMA-free product removes part of the risk. But it is still made of other acrylates, and if it touches the skin or does not cure right through, it can cause allergy."
+  },
+  "suits": [
+    "A client who wants gel and asks about allergy",
+    "A client with sensitive skin or a history of eczema, with no allergy to acrylates",
+    "A technician who wants to reduce her own exposure"
+  ],
+  "contra": {
+    "items": [
+      "A known allergy to gel or acrylic, or a reaction in the past (itching, swelling, cracks or blisters around the nail or on the eyelids): no coating. Regular polish or nail care only, and continue following 19.20",
+      "Inflammation of the [[nail fold]] (red, hot, swollen, painful, perhaps pus): do not treat the finger, and refer her to her GP the same day (see 18.21)",
+      "A thick, yellow, green or crumbling nail: no coating, and refer her (see 18.19 and 18.20)",
+      "A cut, open wound or bleeding crack on the finger: do not work on the finger until it has closed"
+    ],
+    "why": "<b>Why:</b> for a client who is already allergic, a \"HEMA-free\" product is not a solution. An allergy to acrylates stays for life, and a cross-reaction to another acrylate is common. She does not have gel at all.",
+    "adapt": [
+      "A history of eczema that is calm at the moment: work in the stricter column and leave a wide gap from the skin",
+      "Medicines that increase sensitivity to the sun: sunscreen on the backs of the hands, or fingerless lamp gloves",
+      "Darker skin ([[Fitzpatrick scale]] IV–VI): a scratch or a heat burn in the fold can leave a dark mark ([[PIH]]). Work in the stricter column",
+      "Pregnancy and breastfeeding: only after a conversation. Extraction running and good ventilation, and check that the smell does not bother her. If she has nausea, switch to regular polish or postpone"
+    ]
+  },
+  "adjust": {
+    "intro": "This service is built on gel, so the same rules apply: how much you work on the plate and the fold. Before anything else, decide which group the client belongs to by the [[Fitzpatrick scale]], the form and what you see when you check her hands. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "A thin or soft nail, dry or cracked skin around the nail, a history of eczema, darker skin (Fitzpatrick IV–VI), a client new to this service, pregnancy and breastfeeding.",
+      "m": "A nail of normal thickness, fair to medium skin (Fitzpatrick II–III), no previous reaction.",
+      "r": "A strong nail in a regular client who has had gel with no reaction."
+    },
+    "rows": [
+      [
+        "Choosing the product",
+        "HEMA-free, going by the ingredients list",
+        "HEMA-free or reduced",
+        "HEMA-free or reduced, going by the ingredients list"
+      ],
+      [
+        "Lamp",
+        "Only the one for the same system",
+        "Only the one for the same system",
+        "Only the one for the same system"
+      ],
+      [
+        "Thickness of coats",
+        "Very thin",
+        "Thin",
+        "Thin"
+      ],
+      [
+        "Gap from the skin",
+        "A wide clean gap",
+        "A thin clean gap",
+        "A thin clean gap"
+      ],
+      [
+        "Checking the cure",
+        "Every nail, every coat",
+        "Every hand",
+        "Every hand"
+      ],
+      [
+        "Changing gloves",
+        "After every hand, and straight away on contact",
+        "Straight away on contact",
+        "Straight away on contact"
+      ]
+    ],
+    "why": "<b>Why:</b> a new gel behaves differently in thickness and curing time, so you check more. Contact with the skin is the main cause of allergy with any product. On darker skin a scratch in the fold leaves a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Choosing a system",
+        "Read the ingredients list and the safety data sheet for every layer: base, colour, top coat. Check that the manufacturer names a matching lamp."
+      ],
+      [
+        "Before every client",
+        "Products from the same system only, its own lamp, extraction running, plenty of nitrile gloves."
+      ]
+    ],
+    "why": "<b>Why:</b> one layer with HEMA is enough for the service not to be \"HEMA-free\". And a HEMA-free system in a different lamp can stay soft."
+  },
+  "equipment": [
+    "A gel system chosen by its ingredients list, every layer from the same system",
+    "A [[curing lamp]] that the manufacturer of the system has matched to it",
+    "A [[safety data sheet]] for every product",
+    "A single-use file and buffer, a cuticle pusher, an orange stick",
+    "Wrapped sticks for cleaning up",
+    "Plenty of [[nitrile gloves]], extraction, a bin with a lid"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask her to rest her hands on the towel, backs of the hands up, and check every finger in strong light: the colour of the plate, thickness, the [[nail fold]], wounds, and dry or cracked skin on the fingertips. Ask about eczema, sensitive skin, and any previous reaction to gel, acrylic, nail glue or lash adhesive.",
+      "why": "<b>Why:</b> the nail form asks about any previous reaction to gel. Itching or cracks on the fingertips and on the eyelids are sometimes the first sign of allergy, and the client does not always connect them with her nails.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "There has been a previous reaction to gel or acrylic, a red, swollen fold, or a thick, crumbling nail: do not go on."
+    },
+    {
+      "title": "Checking the labels",
+      "text": "Before the first client, read the ingredients list on every bottle. Look for the substance (HEMA, full name hydroxyethyl methacrylate), including inside long names. Note for every product whether it contains it or not.",
+      "why": "<b>Why:</b> HEMA sometimes appears under its full name or as part of a long ingredient name. Checking once, in writing, saves guessing in front of every client.",
+      "check": "There is a written list for every product in the system.",
+      "stop": "A product with no ingredients list: do not use it in this service."
+    },
+    {
+      "title": "Preparation without contact",
+      "text": "Nitrile gloves. Prepare the plate as in 19.1. From the moment you open a bottle: do not wipe the brush on your fingers, do not touch a nail that has not been cured yet, and change your glove straight away if gel touches it.",
+      "why": "<b>Why:</b> technicians are at especially high risk of developing an allergy to acrylates, usually through small, repeated contact on the fingers. A glove with gel on it no longer protects you.",
+      "check": "The gloves are clean, and there is no gel on any surface outside the nail."
+    },
+    {
+      "title": "Thin coats with a wide gap",
+      "text": "Base, colour and top coat, each one very thin, with a clean gap a little wider than usual next to the skin and at the sides. Clean up mistakes with a wrapped stick before the lamp.",
+      "why": "<b>Why:</b> a wide gap gives a safety margin. Even if the coat moves slightly before curing, it does not reach the skin.",
+      "check": "There is no gel on the skin at any nail.",
+      "stop": "Gel on the skin: clean it before curing and change your glove."
+    },
+    {
+      "title": "Full curing and checking",
+      "text": "Cure following the manufacturer's instructions, the hand flat in the centre of the lamp, and the thumbs separately, facing the lamp. After the last coat, check every hand: press gently on the side of the nail with an orange stick. Gel that has cured right through is hard and leaves no mark.",
+      "why": "<b>Why:</b> [[under-curing]] leaves [[monomer]] inside the coat. It comes out slowly onto the skin over the following days, and that is exactly what this service is meant to prevent.",
+      "check": "The coats are hard, with no mark from the stick.",
+      "stop": "The coat is soft after the manufacturer's time: check the lamp following 19.19 before the next client."
+    },
+    {
+      "title": "Wiping and tidying up",
+      "text": "If there is a [[sticky layer]], wipe it off with a pad, nail by nail, without touching the skin. Pads into the bin with a lid straight away. Take your gloves off without touching the outside, and wash your hands.",
+      "why": "<b>Why:</b> a pad with sticky layer on it lying on the table is contact waiting to happen.",
+      "check": "There are no loose pads on the table."
+    },
+    {
+      "title": "Records and explanation",
+      "text": "Write down the name of the system and the products. Explain to the client that the product lowers the risk and does not remove it, and that itching or redness around the nail or on the eyelids is a reason to contact you straight away.",
+      "why": "<b>Why:</b> a client who understands the signs comes back early, while there is still time to stop before the reaction gets worse.",
+      "check": "The client knows what to look out for."
+    }
+  ],
+  "after": {
+    "items": [
+      "Cuticle oil every day",
+      "Do not peel it off: book a removal by soaking (19.2)",
+      "Itching, redness, cracks on the fingertips or swollen eyelids: contact you straight away",
+      "Do not use home gel kits at the same time"
+    ],
+    "why": "<b>Why:</b> home kits usually come with weak lamps and thick coats. In reviews, changes to the plate were much more common in people who used gel at home."
+  },
+  "doctor": "Refer her to her GP if you see: a red, hot, swollen and painful nail fold (the same day, or NHS 111 if she cannot be seen that day). A thick, yellow, green or crumbling nail. Itching, cracks or blisters on the fingertips or the eyelids after gel or acrylic (her GP can refer her to a dermatologist for [[allergy patch tests]]). A new dark band in the nail.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 2–3 weeks, with removal by soaking."
+      ],
+      [
+        "Records you must keep",
+        "The name of the system and every product, whether gel touched the skin, and the result of the cure check."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> if an allergy does appear, the dermatologist will want to know exactly which substances were used."
+  },
+  "tip": "Do not advertise \"hypoallergenic gel\" or \"gel that does not cause allergy\". What you are offering is a choice of product and technique that lowers the risk. That is more accurate, and it also protects you from a complaint.",
+  "glossary": [
+    [
+      "HEMA",
+      "One of the most common monomers in gel. Most people who have developed an allergy to gel have been found to be sensitive to it."
+    ],
+    [
+      "acrylates",
+      "Acrylates and methacrylates: the family of substances that gel, builder gel, acrylic and polygel are made from. Once cured they are relatively safe. While they are still liquid they can cause allergy."
+    ],
+    [
+      "monomer",
+      "The liquid product that has not yet hardened. In gel it is inside the bottle, in acrylic it is the liquid in the dappen dish. Monomer on the skin is the main cause of allergy."
+    ],
+    [
+      "under-curing",
+      "A layer of gel that has not hardened right through, because it is too thick, the lamp does not match the gel or the time was too short. Liquid monomer is left in it, which irritates the skin and raises the risk of allergy."
+    ],
+    [
+      "sticky layer",
+      "A thin, sticky layer left on the surface of some gels after curing, also called the inhibition layer. In some systems you wipe it off at the end. It still contains uncured product, so you never touch it with your hand."
+    ],
+    [
+      "safety data sheet (SDS)",
+      "An information sheet the manufacturer provides for every hazardous product: what it contains, how to store it, what to do after a spill or contact with the skin or eyes, and what protection is needed."
+    ],
+    [
+      "curing lamp",
+      "A lamp that hardens gel with light. Every gel system is made for a particular lamp, and a lamp that does not match leaves the gel soft inside."
+    ],
+    [
+      "nitrile gloves",
+      "Disposable gloves made of synthetic rubber. They stand up to nail products better than latex and do not cause latex allergy."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury next to the nail more easily leaves a dark mark."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after an injury, a burn or irritation of the skin. Common on darker skin and can last for months."
+    ],
+    [
+      "allergy patch tests",
+      "A test done by a dermatologist: patches with different substances are stuck on the back for a few days, to find out exactly which substance causes the allergy."
+    ],
+    [
+      "nail fold",
+      "The skin that surrounds the base of the nail and its sides. Together with the cuticle it seals the root of the nail against water and bacteria."
+    ]
+  ],
+  "sources": [
+    "Review on gel polish safety: damage to the plate, allergy to HEMA, under-curing and lamps (PMC13217139)",
+    "Systematic review of skin disease from nail products and how common HEMA is in products (PMC12539760)",
+    "Guidance from the French labour ministry (DREETS Grand Est): reducing methacrylates, nitrile gloves and extraction",
+    "French National Research and Safety Institute (INRS): ventilation, dust extraction and masks at the nail station",
+    "General professional knowledge of nail technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "mistakes": [
+    [
+      "Promising the client there is no risk",
+      "Explain that the risk goes down, not away."
+    ],
+    [
+      "Only the base coat HEMA-free",
+      "Check every layer in the system."
+    ],
+    [
+      "A lamp from another system",
+      "The lamp the system's manufacturer names."
+    ],
+    [
+      "Offering the service to an allergic client",
+      "An allergic client does not have gel at all (19.20)."
+    ],
+    [
+      "Carrying on with a glove that gel has touched",
+      "Change it straight away."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I have chosen a system without the substance behind most gel allergies. It lowers the risk, but it does not remove it.\""
+    ],
+    [
+      "During",
+      "\"I am leaving a small gap from the skin and checking that every coat has hardened right through.\""
+    ],
+    [
+      "After",
+      "\"If you feel itching around the nail or on your eyelids, message me straight away. That way we stop early.\""
+    ]
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "reviewed": null
+}

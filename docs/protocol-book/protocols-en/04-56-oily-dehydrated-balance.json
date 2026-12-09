@@ -1,0 +1,272 @@
+{
+  "id": "04-56-oily-dehydrated-balance",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.56",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Oily but dehydrated skin: balance",
+  "subtitle": "For skin that is shiny and feels tight at the same time: oil control on the oily areas, and moisture over the whole face, without drying it further.",
+  "tags": [
+    "Depth: skin surface only",
+    "55 minutes",
+    "Oily, dehydrated skin",
+    "Every 3–4 weeks"
+  ],
+  "purpose": "To break the cycle of drying and oil, and give the skin back moisture without adding shine.",
+  "what": {
+    "text": "Many clients with oily skin cleanse it hard, use drying products and skip moisturiser. The skin stays oily, and at the same time feels tight, flakes in patches and looks dull. This is skin that is oily and [[dehydrated]] at the same time. In the treatment you cleanse gently, use [[niacinamide]] and a clay mask only on the oily area, and lay light moisture over the whole face. For a peel for this kind of skin see 6.34.",
+    "why": "<b>Why it works:</b> the amount of oil is set mainly by hormones, not by how much you cleanse. Harsh cleansing does not reduce oil over time, but it damages the barrier and dries the skin. When you give the skin back moisture in a light texture and calm it, it stops being tight and irritated, and oil is better controlled with suitable ingredients."
+  },
+  "suits": [
+    "Skin that is shiny in the T-zone and feels tight after washing",
+    "Oily skin that flakes in patches, mainly around the nose and chin",
+    "A client who uses anti-acne products and whose skin has dried out",
+    "All skin tones ([[Fitzpatrick scale]] I–VI)"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: allowed, in the stricter column only. No acids, no retinoids and no steam. Hyaluronic acid is a moisturising ingredient, not an exfoliating acid (13.14)",
+      "Acne with deep, painful lumps or scars: refer to a dermatologist",
+      "Infection, an open wound or an active herpes sore: postpone",
+      "A recurring rash with yellowish scales on the eyebrows and the sides of the nose: refer to a doctor",
+      "A rash around the mouth that gets worse with creams: refer (see 2.12)"
+    ],
+    "why": "<b>Why:</b> greasy scales on the sides of the nose and the eyebrows can be a skin condition that needs a diagnosis, not just dehydrated skin.",
+    "adapt": [
+      "A client on medical treatment for acne: do not change her treatment, only add moisture and calm (see 4.4)",
+      "Prescription acne tablets (isotretinoin) now or in the last six months: no extractions, no exfoliation and no clay. Only gentle cleansing, moisture and calming. The skin is thin and is easily injured",
+      "Sensitive skin: no steam and no enzyme",
+      "Pregnancy and breastfeeding, and darker skin: follow the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group using the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Skin that is flaking or irritated, medical treatment for acne, darker skin (Fitzpatrick IV–VI), pregnancy and breastfeeding.",
+      "m": "Oily, tight skin with no irritation.",
+      "r": "Oily, thick skin that has already had this treatment."
+    },
+    "rows": [
+      [
+        "Cleansing",
+        "One gentle cleanse",
+        "Gentle double cleanse",
+        "Double cleanse"
+      ],
+      [
+        "Warmth",
+        "No steam, a lukewarm towel",
+        "A warm towel",
+        "Steam from a distance, briefly"
+      ],
+      [
+        "Exfoliation",
+        "None",
+        "Gentle enzyme",
+        "Gentle enzyme"
+      ],
+      [
+        "Extractions",
+        "Only ripe blackheads. On isotretinoin tablets for acne: no extractions",
+        "Up to 10 minutes",
+        "Up to 15 minutes"
+      ],
+      [
+        "Clay",
+        "None, or a gentle clay on the T-zone for a short time",
+        "Clay on the T-zone",
+        "Clay on the T-zone"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "3–4 weeks",
+        "3 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> dehydrated, irritated skin does not tolerate clay and exfoliation the way normal oily skin does. On darker skin any irritation or extraction can leave a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her to photograph or bring her cleansing and skincare products, and to come without make-up."
+      ],
+      [
+        "Before you start",
+        "Consultation form. Ask about medical treatment for acne and products containing alcohol."
+      ]
+    ],
+    "why": "<b>Why the products:</b> you almost always find a harsh cleanser, a toner with alcohol or two anti-acne products used together."
+  },
+  "equipment": [
+    "Gentle gel cleanser and cleansing oil",
+    "Gentle enzyme exfoliant",
+    "Niacinamide serum and a light hyaluronic serum",
+    "Gentle clay mask for the T-zone, and a hydrating gel mask for the rest of the face",
+    "Light, non-comedogenic moisturiser",
+    "SPF 30 or higher sunscreen in a light texture",
+    "Gloves, gauze and skin antiseptic"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. You complete the {{form:skin-assessment}}. Go through her products and mark what is drying.",
+      "why": "<b>Why:</b> half the solution is to drop the product that dries her skin. Without that the treatment's effect ends the next day.",
+      "check": "There is a list of products, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Painful lumps or an unexplained rash: do not treat, and refer."
+    },
+    {
+      "title": "Gentle cleansing",
+      "text": "Cleansing oil if she is wearing make-up, then a gentle gel. Lukewarm water, removed with pressing movements.",
+      "why": "<b>Why oil for oily skin:</b> oil dissolves oil and make-up without drying. A harsh cleanser does the opposite.",
+      "check": "The skin is clean and not tight."
+    },
+    {
+      "title": "Mapping by zones",
+      "text": "Under the lamp: where it is oily, where it is flaking, where there are blockages. Mark the edge of the T-zone on the form.",
+      "why": "<b>Why an edge:</b> the map tells you exactly where to apply clay and where not to.",
+      "check": "The map is recorded."
+    },
+    {
+      "title": "Enzyme and extractions",
+      "text": "Enzyme according to the table and the manufacturer's instructions, warmth according to the table, and extractions only of what comes out with gentle pressure. Disinfect afterwards.",
+      "why": "<b>Why carefully:</b> dehydrated skin is easily injured by extractions, and every small wound is an opening for inflammation.",
+      "check": "The blockages came out easily, with no blood.",
+      "stop": "Blood or pain: leave the pore alone."
+    },
+    {
+      "title": "Niacinamide and moisture",
+      "text": "Niacinamide serum over the whole face, then a light hyaluronic serum.",
+      "why": "<b>Why both:</b> niacinamide helps balance oil and calm, and the hyaluronic serum gives back water without oil.",
+      "check": "The layers have absorbed without stinging."
+    },
+    {
+      "title": "Two masks",
+      "text": "A gentle clay only on the T-zone according to the table, and a hydrating gel mask on the cheeks, neck and around the mouth. Remove the clay before it dries completely.",
+      "why": "<b>Why not let the clay dry:</b> clay that has dried completely draws water out of the skin, and in dehydrated skin that is exactly what you are trying to stop.",
+      "check": "Each area has had its own mask.",
+      "stop": "Stinging or strong tightness: remove it."
+    },
+    {
+      "title": "Light finish",
+      "text": "A light moisturiser and a sunscreen in a light texture.",
+      "why": "<b>Why cream even for oily skin:</b> without cream the skin keeps drying out. A light, non-comedogenic texture gives moisture without shine.",
+      "check": "The skin is moist and matte, not tight."
+    }
+  ],
+  "after": {
+    "items": [
+      "A gentle cleanser twice a day, no more",
+      "No toner with alcohol and no drying products",
+      "A light moisturiser morning and evening, even when the skin is shiny",
+      "A clay mask at home only on the T-zone, no more than once a week",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why cream even when it is shiny:</b> oily, dehydrated skin needs water, not more drying. The shine goes down when the skin is not irritated."
+  },
+  "doctor": "Refer to a doctor if: there are painful lumps, scars or acne that is not improving. Recurring yellowish, greasy scales on the eyebrows, the sides of the nose and the scalp. A rash around the mouth. Sudden acne in adulthood with irregular periods or excess hair.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 3–4 weeks. After 2–3 treatments the skin is usually less tight."
+      ],
+      [
+        "Records you must keep",
+        "The skin map, the products dropped from the routine, the masks, and the skin's reaction."
+      ]
+    ],
+    "why": "<b>Why record what was dropped:</b> if the skin dries out again, the first thing you check is whether the product is back."
+  },
+  "tip": "A client with oily skin is afraid of cream. Let her touch her skin after the treatment and feel that it is neither oily nor tight. That is more convincing than any explanation.",
+  "glossary": [
+    [
+      "dehydrated skin",
+      "Skin that lacks water. It can also be oily: shiny on the outside and tight underneath."
+    ],
+    [
+      "niacinamide",
+      "A form of vitamin B3. A cosmetic ingredient that balances oil, calms and supports the skin barrier."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest and burns quickly, type VI is the darkest."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."
+    ]
+  ],
+  "sources": [
+    "Vidal (France) and DermNet: oily skin and acne, oil controlled by hormones, oily skin needs moisture",
+    "American Academy of Dermatology (AAD): avoid astringents and drying products",
+    "Published protocols from professional skincare companies: masks by zone (background research, no wording copied)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "55 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Oily and dehydrated"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Clay over the whole face",
+      "Clay only on the T-zone, hydrating gel on the rest."
+    ],
+    [
+      "Letting the clay dry completely",
+      "Remove it while it is still slightly damp."
+    ],
+    [
+      "Skipping cream \"because the skin is oily\"",
+      "A light, non-comedogenic cream."
+    ],
+    [
+      "Adding another anti-acne product",
+      "First drop what is drying the skin."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Your skin is oily and thirsty too. Today we will cleanse gently and give it back water, without adding shine.\""
+    ],
+    [
+      "During",
+      "\"I have put clay only where it is shiny, and a hydrating mask everywhere else.\""
+    ],
+    [
+      "After",
+      "\"Feel it, your skin is neither oily nor tight. It stays like this with a light cream and no drying products.\""
+    ]
+  ]
+}

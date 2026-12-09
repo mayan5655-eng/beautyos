@@ -123,6 +123,8 @@ const ImportChooser = dynamic(() => import("./ImportChooser"), { ssr: false });
 const ImportFromSystem = dynamic(() => import("./ImportFromSystem"), { ssr: false });
 // Kalmea Academy: renders nothing unless NEXT_PUBLIC_ACADEMY is on and she can open a course (app/AcademyNavEntry.jsx).
 const AcademyNavEntry = dynamic(() => import("./AcademyNavEntry"), { ssr: false });
+// The Protocol Book ("ספר הפרוטוקולים", /dashboard/protocols): renders nothing until its content is in (app/ProtocolBookNavEntry.jsx).
+const ProtocolBookNavEntry = dynamic(() => import("./ProtocolBookNavEntry"), { ssr: false });
 const ACADEMY_ON = academyEnabled();
 const WaitlistOfferSetting = dynamic(() => import("./WaitlistOfferSetting"), { ssr: false });
 const WaAutoMessagesSetting = dynamic(() => import("./WaAutoMessagesSetting"), { ssr: false });
@@ -12963,6 +12965,7 @@ ${MARKETING_FOOTER}`))}`;
  <span style={{fontSize:"var(--t-sm)",fontWeight:600}}>{tr("חיפוש")}</span>
  </button>
               {ACADEMY_ON&&!tillOnly&&<AcademyNavEntry variant="more" onOpen={()=>{setShowMoreSheet(false);router.push("/dashboard/academy");}}/>}
+              {!tillOnly&&<ProtocolBookNavEntry onOpen={()=>{setShowMoreSheet(false);router.push("/dashboard/protocols");}}/>}
               {ownerEntry}
  </div>
  </div>

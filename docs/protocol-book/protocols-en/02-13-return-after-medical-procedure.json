@@ -1,0 +1,267 @@
+{
+  "id": "02-13-return-after-medical-procedure",
+  "chapter": 2,
+  "chapterTitle": "Consultation and skin analysis",
+  "number": "2.13",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Returning to treatments after a medical procedure",
+  "subtitle": "A client who has had laser, an injection or surgery and wants to come back for treatments: what to check, how long to wait, which areas you do not touch, and which signs send her straight back to the clinic.",
+  "tags": [
+    "Check before treatment",
+    "20 minutes",
+    "All skin types",
+    "After any medical procedure"
+  ],
+  "what": {
+    "text": "A short visit in which you decide whether, when and with which treatment the client comes back. Ask what was done, where, when, and what aftercare instructions she was given by the clinic. Check in the table what is allowed after each type of procedure, look at the skin, and wait at least until the clinic's instructions have run their course and the skin has fully healed, whichever is later. After an injection, you also need to know the [[signs of a blocked blood vessel]], which are an emergency.",
+    "why": "<b>Why it works:</b> skin after laser is sensitive to the sun and to irritation. You do not massage or press on an area where filler has been injected, because pressure and heat can move it or spoil the result. Waiting the right amount of time protects the doctor's result and the client's skin."
+  },
+  "suits": [
+    "A client after laser, IPL, a medical peel (a strong peel done only by a doctor) or microneedling (tiny needle pricks) at a clinic",
+    "A client after an injection to soften wrinkles ([[botulinum toxin]], which clients call Botox) or filler",
+    "A client after facial surgery",
+    "A client who had a medical treatment and did not mention it until she was asked"
+  ],
+  "contra": {
+    "items": [
+      "The skin is still red, peeling, swollen or crusted: do not treat the area until it has fully healed",
+      "Paleness, bluish or mottled skin, strong pain that is getting worse, or a change in vision after an injection is an emergency. Do not treat, and send her straight to the clinic that did the injection or to A&E",
+      "Signs of infection in the area: refer to a doctor",
+      "Facial surgery in the last six months: no peel, devices or deep massage in the area"
+    ],
+    "why": "<b>Why:</b> skin that is still healing reacts strongly to any treatment. And the signs after an injection are those of a blocked blood vessel. In this situation every minute counts, and it needs a doctor straight away.",
+    "adapt": [
+      "After an injection: treat only the areas that were not injected, until the period in the clinic's instructions has ended",
+      "After laser: only calming treatment and moisture at first, no exfoliation, and strict sun protection",
+      "Darker skin after laser: the stricter column, because the risk of a mark is higher"
+    ]
+  },
+  "adjust": {
+    "intro": "The wait depends on the type of procedure and on the skin, so the table has no numbers: work by the clinic's instructions, and at least until full healing. Use the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), laser or a medical peel, surgery, skin that is still red or sensitive, a tendency to marks.",
+      "m": "Fair to medium skin after an injection or IPL that has healed with no problems.",
+      "r": "A small procedure far from the area you are treating, and the skin has fully healed."
+    },
+    "rows": [
+      [
+        "Peel after botulinum toxin",
+        "By the clinic's instructions, and at least until full healing",
+        "By the clinic's instructions, and at least until full healing",
+        "By the clinic's instructions, and at least until full healing"
+      ],
+      [
+        "Peel after filler",
+        "By the clinic's instructions, and at least until full healing",
+        "By the clinic's instructions, and at least until full healing",
+        "By the clinic's instructions, and at least until full healing"
+      ],
+      [
+        "Massage, pressure and heat on an injected area",
+        "No, until the clinic's instructions have run their course",
+        "No, until the clinic's instructions have run their course",
+        "No, until the clinic's instructions have run their course"
+      ],
+      [
+        "Treatment after laser or IPL",
+        "By the clinic's instructions, and at least until full healing, and calming treatment only",
+        "By the clinic's instructions, and at least until full healing",
+        "By the clinic's instructions, and at least until full healing"
+      ],
+      [
+        "Peel or devices after facial surgery",
+        "By the clinic's instructions, and at least until full healing",
+        "By the clinic's instructions, and at least until full healing",
+        "By the clinic's instructions, and at least until full healing"
+      ],
+      [
+        "Sun protection after laser",
+        "Strict, by the clinic's instructions",
+        "Strict, by the clinic's instructions",
+        "Strict, by the clinic's instructions"
+      ]
+    ],
+    "why": "<b>Why:</b> skin after laser tends to mark in the sun, and darker skin even more so. Filler and botulinum toxin need time to settle, and early pressure or heat can move them. Whenever in doubt: wait longer."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask whether she has had treatment from a doctor in the last few months, and ask her to bring the aftercare sheet she was given."
+      ],
+      [
+        "Before you start",
+        "An updated {{form:general}}: what was done, where on the face, and on what date."
+      ]
+    ],
+    "why": "<b>Why the aftercare sheet:</b> every clinic and every product is different. The instructions she was given are the most accurate information on what is allowed and when."
+  },
+  "equipment": [
+    "Consultation form and a face chart for marking areas",
+    "Magnifying lamp",
+    "The aftercare sheet the client was given by the clinic",
+    "A sheet of emergency signs after injections, on the wall of the room",
+    "Camera, only with consent"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "What was done, where and when",
+      "text": "Ask: which procedure, which areas of the face, on what date, and what she was told about massage, heat, sun and treatments. Mark the treated areas on the chart.",
+      "why": "<b>Why a chart:</b> after an injection the injected area is a \"do not touch\" area, while the rest of the face is sometimes allowed. A chart prevents a mistake during the treatment.",
+      "check": "You have the type, the date and the areas marked.",
+      "stop": "She does not know what was injected or where: do not treat the area until she has checked with the clinic."
+    },
+    {
+      "title": "Comparing with the clinic's instructions",
+      "text": "Compare the date with the clinic's instructions and with the table, and choose the later point: the end of the clinic's instructions, or full healing of the skin.",
+      "why": "<b>Why the later one:</b> the clinic knows the product and the technique, and the skin shows whether it has healed. When there is no written instruction, the client checks with the clinic before you treat the area.",
+      "check": "Enough time has passed for the treatment you planned.",
+      "stop": "Not enough time has passed: postpone the treatment, or choose a calming treatment on other areas."
+    },
+    {
+      "title": "Looking at the skin",
+      "text": "Under the lamp, check the treated area: redness, peeling, swelling, crusting, new marks, and after an injection also lumps or a change in colour.",
+      "why": "<b>Why even if the time is up:</b> the instructions say when it is possible, but the skin says whether it is ready. Some skin heals more slowly.",
+      "check": "The skin looks and feels normal, with no redness, peeling or swelling.",
+      "stop": "The skin has not healed yet: postpone and record it."
+    },
+    {
+      "title": "Emergency signs after an injection",
+      "text": "If the injection was in the last few days, check for: paleness, bluish or mottled skin, pain that is getting worse, or a change in vision. Explain to the client that if any of these appears, she goes straight to the clinic that did the injection or to A&E.",
+      "why": "<b>Why you need to know:</b> a blood vessel blocked by filler can damage the skin and even harm vision. It needs immediate medical treatment, and sometimes you are the first to see it.",
+      "check": "There are no signs at all. The client knows what to look for.",
+      "stop": "Even one of these signs is present. Stop everything and send her straight to the clinic that did the injection or to A&E."
+    },
+    {
+      "title": "Choosing the treatment",
+      "text": "Choose the treatment by the column: after laser, calming treatment and moisture, no exfoliation. After an injection, treat only the areas that were not injected, with no massage, pressure or heat on them. Record the decision in the {{form:skin-assessment}}.",
+      "why": "<b>Why a partial treatment:</b> the client does not have to wait with her whole face. You can gently treat what is allowed and protect what is not.",
+      "check": "The allowed and off-limits areas are clear, and the client knows them."
+    },
+    {
+      "title": "Records and a reminder",
+      "text": "Record: the procedure, the date, the areas, the clinic's instructions, what you decided and why. Add a reminder to her file of the date until which the area is not to be touched.",
+      "why": "<b>Why a reminder:</b> at the next treatment you will need to know straight away whether the area is still off limits.",
+      "check": "The records are complete and the reminder is in the file."
+    }
+  ],
+  "after": {
+    "items": [
+      "Keep following the clinic's instructions, even if they are stricter than yours",
+      "Sunscreen every morning, and after laser strict protection and avoiding the sun in the first few weeks",
+      "Do not massage or press on an injected area until the end of the period she was told",
+      "Paleness, bluish skin, pain that is getting worse or a change in vision after an injection: straight to the clinic or to A&E"
+    ],
+    "why": "<b>Why:</b> most problems after a procedure happen in the first few weeks, from heat, sun and pressure. The emergency signs do not wait for the next treatment."
+  },
+  "doctor": "Refer at once, as an emergency, after an injection: paleness, bluish or mottled skin, strong pain that is getting worse, or a change in vision. Refer to the doctor who did the procedure: swelling, a lump or redness that does not go away, a burn, a blister or a new mark after laser, and signs of infection. A client who does not know what was done to her: she checks with the clinic before you treat the area.",
+  "series": {
+    "cards": [
+      [
+        "When to return to the course",
+        "After the clinic's instructions have run their course, and only when the skin has fully healed. The first treatment back is gentle."
+      ],
+      [
+        "Records you must keep",
+        "The procedure, the date, the areas on the chart, the clinic's instructions, what you decided, and a reminder for the off-limits area."
+      ]
+    ],
+    "why": "<b>Why:</b> if there is ever a problem in the area, your records show that you waited and checked, and that you did not touch what was off limits."
+  },
+  "tip": "Put a small sheet of the emergency signs after injections on the wall of your treatment room. On a busy day, with a client who had an injection three days ago, that is what will remind you to ask and to look.",
+  "glossary": [
+    [
+      "signs of a blocked blood vessel",
+      "Signs that filler has blocked a blood vessel: paleness, bluish or mottled skin, pain that is getting worse, a change in vision. A medical emergency."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. On darker skin the risk of a mark after laser is higher."
+    ],
+    [
+      "IPL",
+      "Treatment with intense pulsed light, done at a clinic. The skin is sensitive to the sun afterwards."
+    ],
+    [
+      "botulinum toxin",
+      "A substance a doctor injects to relax muscles and soften wrinkles. Clients know it by the trade name Botox. Do not massage or press on the area in the period afterwards."
+    ],
+    [
+      "filler",
+      "A substance a doctor injects under the skin to fill wrinkles or add volume. Do not massage or press on the area in the period afterwards."
+    ]
+  ],
+  "purpose": "To decide when and with which treatment a client comes back after a medical procedure, without harming the skin or the result.",
+  "sources": [
+    "Contraindications and waiting times for peels from professional skincare companies (background research, no wording copied)",
+    "A review of sources on peels: waiting times after laser, injections and surgery",
+    "American Academy of Dermatology: sun protection after laser",
+    "Brazilian Society of Dermatology: complications after injections, signs of a blocked blood vessel"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "20 minutes"
+    ],
+    [
+      "Depth",
+      "Check before treatment"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed. The treatment that follows goes by the pregnancy rules"
+    ],
+    [
+      "Frequency",
+      "After any medical procedure"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Massaging the whole face because \"it has been a week since the injection\"",
+      "Check what she was told, and do not touch the injected area until the end of the period."
+    ],
+    [
+      "Guessing the waiting time",
+      "Ask what the clinic told her, and work by that. When in doubt, wait longer."
+    ],
+    [
+      "Not asking about procedures",
+      "Ask at every visit. Clients do not always think it is relevant."
+    ],
+    [
+      "Waiting until the next treatment with a worrying sign after an injection",
+      "Emergency signs: to a doctor straight away."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Have you had anything done by a doctor in the last few months? Laser, an injection, a peel? What did they tell you about massage and sun?\""
+    ],
+    [
+      "During",
+      "\"I am not touching this area today. Everything else I can pamper.\""
+    ],
+    [
+      "After",
+      "\"If in the next few days the skin where you were injected turns pale, goes bluish, hurts more, or anything changes in your vision, go straight to the clinic.\""
+    ]
+  ]
+}

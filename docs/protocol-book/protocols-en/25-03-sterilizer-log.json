@@ -1,0 +1,269 @@
+{
+  "id": "25-03-sterilizer-log",
+  "chapter": 25,
+  "chapterTitle": "Business, hygiene and safety",
+  "number": "25.3",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Running the steriliser and the log",
+  "subtitle": "How to pack, sterilise, check and record every cycle, so that every pouch opened in front of the client really is sterile.",
+  "tags": [
+    "Work procedure",
+    "A cycle following the manufacturer",
+    "A salon with a steriliser",
+    "Every working day"
+  ],
+  "what": {
+    "text": "A [[steriliser]] destroys all micro-organisms, including spores. In a salon you use an [[autoclave]] (pressurised steam) or a dry heat oven. The tools are packed in a sealed pouch with a date and a [[sterilisation indicator]]. Every cycle is recorded in a [[sterilisation log]].",
+    "why": "<b>Why it matters:</b> a pouch that looks sealed does not mean the cycle worked. An indicator that has changed colour, and a log with the temperature and time, show that the pouch went through the sterilisation conditions. The hygiene specification this book follows (1.16) requires both."
+  },
+  "suits": [
+    "A salon that has a steam or dry heat steriliser",
+    "Heat-resistant metal tools: tweezers, loops, clippers, scissors",
+    "A salon that does treatments that penetrate the skin, or where tools touch blood"
+  ],
+  "contra": {
+    "items": [
+      "A tool that has not been cleaned and dried first (25.2): it does not go into the steriliser",
+      "A steriliser that has not been calibrated following the manufacturer, or is showing a fault: do not use it",
+      "A plastic tool or a tool whose manufacturer does not allow heat sterilisation: do not sterilise it"
+    ],
+    "why": "<b>Why:</b> dirt on a tool protects the bacteria even from steam. A steriliser that is not calibrated may not reach the temperature, and there is no way to see that by eye.",
+    "adapt": [
+      "A pouch whose indicator has not changed colour: not sterile. Open it, repack and sterilise again",
+      "A pouch more than a month past its sterilisation date: not counted as sterile. Sterilise again",
+      "A pouch that is wet, torn or open: not sterile. Repack and sterilise again"
+    ]
+  },
+  "adjust": {
+    "intro": "Here the columns are not decided by skin tone. They are decided by how much the salon depends on the steriliser: how many tools penetrate the skin, and how many cycles a week.",
+    "who": {
+      "s": "Treatments that penetrate the skin on a regular basis, or tools that touch blood every day.",
+      "m": "Tools for broken skin, such as tweezers and clippers, that are sterilised when they have touched blood.",
+      "r": "Occasional use of the steriliser, a few cycles a week, and most sharp tools are single-use."
+    },
+    "rows": [
+      [
+        "Checking the indicator",
+        "On every pouch, before storage and again before opening",
+        "On every pouch, before storage and before opening",
+        "On every pouch, before storage and before opening"
+      ],
+      [
+        "Entry in the log",
+        "Every cycle, signed",
+        "Every cycle, signed",
+        "Every cycle, signed"
+      ],
+      [
+        "Calibrating and testing the steriliser",
+        "Following the manufacturer, with a reminder in the log",
+        "Following the manufacturer",
+        "Following the manufacturer"
+      ],
+      [
+        "Stock of sterile pouches",
+        "Enough for a full day plus a reserve",
+        "Enough for a full day",
+        "According to the bookings"
+      ],
+      [
+        "Pouch shelf life",
+        "A month from the sterilisation date",
+        "A month from the sterilisation date",
+        "A month from the sterilisation date"
+      ],
+      [
+        "Back-up if there is a fault",
+        "Sterile single-use tools in stock",
+        "Sterile single-use tools in stock",
+        "Postpone treatments that need a sterile tool"
+      ]
+    ],
+    "why": "<b>Why:</b> if you depend on the steriliser for every treatment, you cannot afford a day without sterile tools. The rules on the indicator and the shelf life are the same for everyone, because they decide whether a tool is sterile or not."
+  },
+  "prep": {
+    "cards": [
+      [
+        "At the start of the day",
+        "Check that the steriliser is clean, that there is no fault message, and that there is suitable water if the manufacturer requires it."
+      ],
+      [
+        "Before packing",
+        "The tools are completely clean and dry (25.2). Tools with hinges are open."
+      ]
+    ],
+    "why": "<b>Why:</b> a closed tool, such as closed scissors, leaves an area the steam does not reach. Unsuitable water leaves limescale in the steriliser and damages it."
+  },
+  "equipment": [
+    "A steam steriliser (autoclave) or a dry heat oven, with the manufacturer's instructions",
+    "Sterilisation pouches with a chemical indicator, or indicator labels",
+    "A pouch sealing machine or self-sealing pouches",
+    "A pen for writing the date on the pouch",
+    "A printed or digital sterilisation log",
+    "Heat-resistant gloves for taking out the tray",
+    "A closed, dry box for storing sterilised pouches"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Packing",
+      "text": "Put the clean, dry tools into a sterilisation pouch, hinges open, and do not overfill it. Seal it well.",
+      "why": "<b>Why:</b> an overfilled pouch does not let the steam reach all the tools.",
+      "check": "The pouch is sealed along its whole length, and the tools have not pierced it.",
+      "stop": "The pouch has torn: pack the tools in a new pouch."
+    },
+    {
+      "title": "Labelling",
+      "text": "Write the sterilisation date on the pouch. If there are several sterilisers or several sets, add the cycle number too.",
+      "why": "<b>Why:</b> without a date there is no way to know when a month has passed and the pouch no longer counts as sterile.",
+      "check": "The date is legible, on the side that does not touch the tool."
+    },
+    {
+      "title": "Loading and running",
+      "text": "Arrange the pouches following the manufacturer's instructions, without packing them tight. Choose the cycle the manufacturer sets for wrapped tools, and check that it meets the time and temperature table in the current edition of the hygiene specification this book follows (1.16).",
+      "why": "<b>Why:</b> the time counts only from the moment the steriliser reaches temperature. A cycle that is too short, or an overloaded steriliser, does not sterilise.",
+      "check": "The chosen cycle suits the tools and the manufacturer's instructions, and you have checked the table in the current edition of the specification.",
+      "stop": "The steriliser shows a fault or the cycle is interrupted: every pouch in the load counts as not sterile."
+    },
+    {
+      "title": "Taking out and drying",
+      "text": "Wait for the end of the cycle and full drying following the manufacturer. Take the pouches out with heat-resistant gloves.",
+      "why": "<b>Why:</b> a wet pouch soaks up bacteria from the hands and the surface, so it is not sterile.",
+      "check": "The pouches are completely dry.",
+      "stop": "A pouch is wet or torn: repack and sterilise again."
+    },
+    {
+      "title": "Checking the indicator",
+      "text": "Check on every pouch that the indicator has changed colour, following the manufacturer's key.",
+      "why": "<b>Why:</b> this is the only proof you can see that the pouch went through the conditions. The specification states that a pouch without a colour change is not sterile.",
+      "check": "All the indicators in the load have changed colour.",
+      "stop": "One indicator has not changed colour: the whole load goes back for sterilisation, and the steriliser is checked before the next use."
+    },
+    {
+      "title": "Entry in the log",
+      "text": "Record: date and time, the number of tools, the method, temperature, pressure (in an autoclave) and time, and who ran it. Also record calibration and service checks.",
+      "why": "<b>Why:</b> the specification requires this record. At an inspection or after a complaint, the log is what proves the cycle was done as required.",
+      "check": "The line is complete and signed."
+    },
+    {
+      "title": "Storage and opening in front of the client",
+      "text": "Keep the pouches in a closed, dry box. Before the treatment, check the date, the indicator and that the pouch is intact, and open it in front of the client.",
+      "why": "<b>Why:</b> the specification requires a sterile tool to be opened in front of the client and shown to her. It also builds trust.",
+      "check": "The pouch is intact, in date, and the indicator is correct.",
+      "stop": "A month has passed, or the pouch is damaged or wet: do not use it."
+    }
+  ],
+  "after": {
+    "items": [
+      "In a treatment with a sterile tool, the client sees the pouch being opened, and the date",
+      "If local heat, swelling or pus appears in the treated area, she calls you"
+    ],
+    "why": "<b>Why:</b> when the client has seen the pouch opened, it is clear to both of you which cycle the tool came from. If there is a complaint, you can go back to the log and check that cycle."
+  },
+  "doctor": "The procedure itself does not need a doctor. Refer a client to her GP when there are signs of infection after a treatment with a sterile tool. Get urgent medical advice for yourself the same day if you are pricked by a used tool while packing (25.6). If you suspect a cycle failed and tools from it have already been used on clients, record it and take advice from the supplier and the health authorities.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every working day when there are tools to sterilise. Calibration and tests on the manufacturer's schedule."
+      ],
+      [
+        "Records to keep",
+        "The sterilisation log, calibration certificates and service checks. Keep them for 5 years."
+      ]
+    ],
+    "why": "<b>Why:</b> the specification requires the sterilisation log and the calibration records to be kept for 5 years. Without records, at an inspection it counts as if you did not sterilise."
+  },
+  "tip": "Put an extra indicator strip in every load, with no tools, and at the end of the cycle stick it in the log next to that cycle's line. That way the log shows the result, not just what you set.",
+  "glossary": [
+    [
+      "steriliser",
+      "A machine that destroys all micro-organisms on tools, including spores. In a salon: pressurised steam or dry heat."
+    ],
+    [
+      "autoclave",
+      "A steriliser that works with steam under pressure. It needs calibrating following the manufacturer and a log for every cycle."
+    ],
+    [
+      "sterilisation indicator",
+      "A mark on the pouch that changes colour after a correct cycle. If the colour has not changed, the pouch is not sterile."
+    ],
+    [
+      "sterilisation log",
+      "A record of every cycle: date, time, number of tools, method, temperature, pressure (in an autoclave) and time. Kept for 5 years."
+    ]
+  ],
+  "purpose": "That every tool that has penetrated the skin goes back to the next client sterile, and that there is a record that proves it.",
+  "sources": [
+    "Ministry of Health uniform specification for licensing item 1.4a (Israel, 2026 edition): health chapter: appendix 3, packing, indicator, one-month shelf life, time and temperature pairs, log, calibration, keeping records for 5 years, opening in front of the client",
+    "Professional glossary of hygiene and sterilisation terms (Israel; background research)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "Following the manufacturer's cycle"
+    ],
+    [
+      "Depth",
+      "Procedure, no skin treatment"
+    ],
+    [
+      "Skin types",
+      "For every client"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "The same procedure for everyone"
+    ],
+    [
+      "Frequency",
+      "Every working day"
+    ],
+    [
+      "Level",
+      "Experienced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Sterilising a tool that was not cleaned",
+      "Full cleaning and drying before packing (25.2)."
+    ],
+    [
+      "Using a pouch without checking the indicator",
+      "Check every pouch before storage and again before opening."
+    ],
+    [
+      "Opening a pouch in advance and leaving it on the trolley",
+      "Open it in front of the client, at the moment of use."
+    ],
+    [
+      "Keeping pouches for months",
+      "After a month, sterilise again."
+    ],
+    [
+      "A log filled in at the end of the week from memory",
+      "Record straight after every cycle."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I am opening this tool now, in front of you. Here is the date, and here is the mark that changed in sterilisation.\""
+    ],
+    [
+      "During",
+      "\"This tool goes for sterilisation straight after you, and it does not go back to anyone before that.\""
+    ],
+    [
+      "After",
+      "\"If there is heat, swelling or pus in the area, call me, and I will check the sterilisation record too.\""
+    ]
+  ]
+}

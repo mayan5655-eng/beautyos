@@ -1,0 +1,317 @@
+{
+  "id": "19-07-tips-gel-overlay",
+  "chapter": 19,
+  "chapterTitle": "Gel, extensions, acrylic and removal",
+  "number": "19.7",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Tips with a gel overlay",
+  "subtitle": "The quick route to length: you attach a [[nail tip]] to the free edge and overlay it with gel. The secret is to blend the join between the tip and the nail on the tip itself, without filing the natural plate.",
+  "tags": [
+    "Depth: on the nail plate and the tip",
+    "75–90 minutes",
+    "All skin types",
+    "Infill every 3–4 weeks"
+  ],
+  "purpose": "To add length with a tip and a layer of gel, with a smooth join and a natural plate that has not been worn down.",
+  "glance": [
+    [
+      "Time",
+      "75–90 minutes"
+    ],
+    [
+      "Depth",
+      "On the nail plate and the tip"
+    ],
+    [
+      "Skin types",
+      "All, darker skin in the stricter column"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "After a conversation, with good ventilation"
+    ],
+    [
+      "Frequency",
+      "Infill every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "what": {
+    "text": "A tip is a ready-made artificial nail. You attach it to the free edge only, shorten it to the length she wants, and file away the step it leaves. Then you overlay the whole nail with builder gel to join everything into one structure.",
+    "why": "<b>Why it works:</b> the tip gives length and shape without building them from scratch, so the work is quick. But the step between the tip and the nail has to disappear, and many therapists make it disappear by filing the plate instead of the tip. That is what this protocol prevents."
+  },
+  "suits": [
+    "A client who wants length when you do not have time to build on a form",
+    "Nails with a short free edge but a healthy plate",
+    "A client who has already had builder gel with no reaction"
+  ],
+  "contra": {
+    "items": [
+      "A known allergy to gel or acrylic, or a reaction in the past (itching, swelling, cracks or blisters around the nail or on the eyelids): no coating. Regular polish or nail care only, and continue following 19.20",
+      "Inflammation of the [[nail fold]] (red, hot, swollen, painful, perhaps pus): do not treat the finger, and refer her to her GP the same day (see 18.21)",
+      "A thick, yellow, green or crumbling nail: no coating, and refer her (see 18.19 and 18.20)",
+      "A cut, open wound or bleeding crack on the finger: do not work on the finger until it has closed",
+      "A nail lifting from its bed ([[onycholysis]]): no tip (see 18.18)",
+      "A previous reaction to nail glue (itching, swelling or blisters): no tip and no overlay. Both the gel glue and the builder are acrylates. Regular polish or nail care only, and continue following 19.20"
+    ],
+    "why": "<b>Why:</b> a tip adds leverage at the end of the nail. On a nail that is coming away from its bed it lifts it further. [[cyanoacrylate adhesive]] is also an acrylate, and can cause allergy.",
+    "adapt": [
+      "Wet or physical work: a short tip only",
+      "Darker skin ([[Fitzpatrick scale]] IV–VI): a scratch or a heat burn in the fold can leave a dark mark ([[PIH]]). Work in the stricter column",
+      "Pregnancy and breastfeeding: only after a conversation. Extraction running and good ventilation, and check that the smell does not bother her. If she has nausea, switch to regular polish or postpone"
+    ]
+  },
+  "adjust": {
+    "intro": "Building uses more product and more filing, so the difference between the groups is bigger. Before anything else, decide which group the client belongs to by the [[Fitzpatrick scale]], the form and what you see when you check her hands. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "A thin or soft nail, dry or cracked skin around the nail, a history of eczema, darker skin (Fitzpatrick IV–VI), a client new to builder gel, pregnancy and breastfeeding.",
+      "m": "A nail of normal thickness, fair to medium skin (Fitzpatrick II–III), no previous reaction.",
+      "r": "A strong nail in a regular client who has had builder gel with no reaction and no lifting."
+    },
+    "rows": [
+      [
+        "Length",
+        "Very short",
+        "Short",
+        "Short to medium"
+      ],
+      [
+        "Area of attachment",
+        "The free edge only",
+        "The free edge only",
+        "The free edge only"
+      ],
+      [
+        "Blending the join",
+        "A file by hand, on the tip only",
+        "A file by hand, on the tip only",
+        "A file or a fine bit, on the tip only"
+      ],
+      [
+        "Taking the shine off the plate",
+        "A soft buffer, one pass",
+        "A buffer, one or two passes",
+        "A buffer, up to two passes"
+      ],
+      [
+        "Gel overlay",
+        "Thin",
+        "Medium",
+        "Medium"
+      ],
+      [
+        "Gap to the infill",
+        "3 weeks",
+        "3–4 weeks",
+        "3–4 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> the plate does not need to be thin for the join to look smooth. You take the step off the tip, and you only prepare the plate. On darker skin a scratch in the fold leaves a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Agree on length and shape, and ask about any previous reaction to glue."
+      ],
+      [
+        "Before every client",
+        "A tray of tips in every size, a matching lamp (19.19), extraction running."
+      ]
+    ],
+    "why": "<b>Why:</b> choosing a size for each finger takes time. When the tray is ready, the client does not sit with prepared hands that get dirty."
+  },
+  "equipment": [
+    "[[nail tip]]s in every size",
+    "Gel glue from the system or tip glue, following the manufacturer",
+    "A tip cutter",
+    "Base gel and builder gel from the same system",
+    "A matching [[curing lamp]]",
+    "Single-use files and buffer, a pusher, an orange stick",
+    "[[nitrile gloves]], extraction, safety glasses"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask her to rest her hands on the towel, backs of the hands up, and check every finger in strong light: the colour of the plate, thickness, the [[nail fold]], wounds, and dry or cracked skin on the fingertips. Ask directly about itching or swelling after nail glue in the past.",
+      "why": "<b>Why:</b> the nail form asks about any previous reaction to gel. Itching or cracks on the fingertips and on the eyelids are sometimes the first sign of allergy, and the client does not always connect them with her nails.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "There has been a previous reaction to gel or acrylic, a red, swollen fold, or a thick, crumbling nail: do not go on."
+    },
+    {
+      "title": "Preparing the station",
+      "text": "Switch on the extraction, put on nitrile gloves and take out a new file and buffer. Open each pot only while you work from it, and keep it in the shade, away from the lamp.",
+      "why": "<b>Why:</b> thick building gel starts to harden even in strong room light. An open pot next to the lamp hardens, and gives off vapour.",
+      "check": "The extraction is running and the product stays soft in the pot.",
+      "stop": "No extraction and no window: do not start."
+    },
+    {
+      "title": "Preparing the plate",
+      "text": "Push back the cuticle with a flat pusher and remove only detached dead skin. Take off the shine with a soft buffer and feather-light pressure, brush off the dust and wipe with nail plate cleanser. From here on, nobody touches the plate.",
+      "why": "<b>Why:</b> dead skin and oil on the plate are the common cause of [[lifting]]. But a strong structure does not need a worn-down plate: a matt, clean surface is enough.",
+      "check": "The plate is matt and clean, with no pink areas.",
+      "stop": "A spot of blood in the fold: do not build on that finger today."
+    },
+    {
+      "title": "Choosing a size",
+      "text": "Hold a tip against the end of each nail. The right size covers the tip exactly from side to side, without going over onto the skin at the sides. If there is no exact size, take the larger one and file the sides of the tip before you attach it.",
+      "why": "<b>Why:</b> a tip that is too small leaves an exposed side that breaks. A tip that is too large presses on the skin at the side and hurts.",
+      "check": "Each finger has a marked tip that sits from side to side without pressing."
+    },
+    {
+      "title": "Attaching",
+      "text": "Apply a thin layer of glue only in the well of the tip, the area that will sit on the free edge. Place the tip on the end of the nail at an angle, and lower it slowly towards the plate like a closing door. Press lightly without moving until it grips. If it is gel glue, cure following the manufacturer.",
+      "why": "<b>Why:</b> lowering it slowly at an angle pushes the air out. An air bubble under the tip is a weak point and a place for water. An artificial nail must sit with no gap at all.",
+      "check": "The tip is clear and even where it is attached, with no white patch of air.",
+      "stop": "Glue has touched the skin: do not pull. Lay a pad with acetone on it for a few seconds until the glue softens, and remove it gently."
+    },
+    {
+      "title": "Shortening and blending the join",
+      "text": "Cut the tip to the length she wants and shape the end. Lay the file flat on the tip only, and file the step in short strokes towards the end, until the join disappears. The file does not go onto the natural plate.",
+      "why": "<b>Why:</b> this is the moment when most plates are damaged. The step belongs to the tip, and that is where you take it off. The rest of the smoothing will come from the gel.",
+      "check": "With a finger you feel a smooth join, and the natural plate is still matt and not thin.",
+      "stop": "The client feels heat or tenderness at the base: the file has gone onto the plate. Stop."
+    },
+    {
+      "title": "Base and builder overlay",
+      "text": "Brush off the dust, wipe. A thin base coat over the whole nail and tip, cure. A bead of builder in the middle, over the join, and build the [[apex]] as in 19.4. Check from the side, turn the finger over for a moment, and cure. Cure following the manufacturer's instructions, hand flat in the centre of the lamp, and thumbs separately facing the lamp.",
+      "why": "<b>Why:</b> when the finger is upside down for a moment, gravity pulls the builder to the middle and builds the apex without more product. If the client feels burning in the lamp, it is a sign of a layer that is too thick.",
+      "check": "The tip and the nail look like one unit, and the apex is over the join.",
+      "stop": "The product runs onto the skin: clean it before the lamp."
+    },
+    {
+      "title": "Shaping and finishing",
+      "text": "Wipe off the [[sticky layer]] if there is one, smooth with a flat file, colour and top coat as she asks, cure, and cuticle oil.",
+      "why": "<b>Why:</b> a smooth finish seals the structure and leaves no edge to catch.",
+      "check": "The nail is smooth and glossy, and the skin is clean."
+    }
+  ],
+  "after": {
+    "items": [
+      "Cuticle oil every day",
+      "Do not use the nails as a tool",
+      "A tip that wobbles or shows a white patch: do not glue it at home, book an appointment",
+      "Itching, swelling or redness around the nails or on the eyelids: contact you straight away"
+    ],
+    "why": "<b>Why:</b> a white patch that spreads under the tip is air or water, and that is where lifting starts."
+  },
+  "doctor": "Refer her to her GP if you see: a red, hot, swollen and painful nail fold (the same day, or NHS 111 if she cannot be seen that day). A thick, yellow, green or crumbling nail. Itching, cracks or blisters on the fingertips or the eyelids after gel or acrylic (her GP can refer her to a dermatologist for [[allergy patch tests]]). A new dark band in the nail.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Infill and rebalance every 3–4 weeks (19.5). Later on she can move to building on forms."
+      ],
+      [
+        "Records you must keep",
+        "Tip size for each finger, the type of glue, and whether there was a skin reaction."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> if a reaction appears, the glue is one of the first suspects, and you need to know exactly which one it was."
+  },
+  "tip": "File the sides and the well of the tip before attaching it, while it is in your hand and not on the client. What is prepared in advance does not need filing next to the plate later.",
+  "glossary": [
+    [
+      "nail tip",
+      "A ready-made artificial nail made of plastic or soft gel. It is attached to the free edge or over the whole plate."
+    ],
+    [
+      "cyanoacrylate adhesive",
+      "A superglue that hardens on contact with moisture, used in some glue-on nail systems. It also belongs to the acrylate family and can cause allergy."
+    ],
+    [
+      "apex",
+      "The highest, thickest point in the structure of a built nail, roughly in its middle third. That is where the nail needs the most strength, because that is where it bends."
+    ],
+    [
+      "sticky layer",
+      "A thin, sticky layer left on the surface of some gels after curing, also called the inhibition layer. In some systems you wipe it off at the end. It still contains uncured product, so you never touch it with your hand."
+    ],
+    [
+      "curing lamp",
+      "A lamp that hardens gel with light. Every gel system is made for a particular lamp, and a lamp that does not match leaves the gel soft inside."
+    ],
+    [
+      "onycholysis",
+      "The plate comes away from the skin underneath it and looks white and opaque. The part that has lifted does not stick down again, it has to grow out."
+    ],
+    [
+      "nitrile gloves",
+      "Disposable gloves made of synthetic rubber. They stand up to nail products better than latex and do not cause latex allergy."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury next to the nail more easily leaves a dark mark."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after an injury, a burn or irritation of the skin. Common on darker skin and can last for months."
+    ],
+    [
+      "allergy patch tests",
+      "A test done by a dermatologist: patches with different substances are stuck on the back for a few days, to find out exactly which substance causes the allergy."
+    ],
+    [
+      "nail fold",
+      "The skin that surrounds the base of the nail and its sides. Together with the cuticle it seals the root of the nail against water and bacteria."
+    ],
+    [
+      "lifting",
+      "When gel or acrylic comes away from the natural nail, usually near the base or at the sides. Water and dirt get into the gap."
+    ]
+  ],
+  "sources": [
+    "Review on gel polish safety: damage to the plate, allergy to HEMA, under-curing and lamps (PMC13217139)",
+    "Systematic review of skin disease from nail products and how common HEMA is in products (PMC12539760)",
+    "Business Licensing Regulations (proper sanitary conditions for non-medical businesses treating the human body) (Israel, 1992)",
+    "Gel and acrylic manufacturers' guidance on use and removal (background research, no wording copied): a matching lamp, soaking, no peeling",
+    "General professional knowledge of nail technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "mistakes": [
+    [
+      "Filing the plate to make the step disappear",
+      "The step comes off the tip only."
+    ],
+    [
+      "A tip that is too small and leaves a side exposed",
+      "Take a larger size and file the sides in advance."
+    ],
+    [
+      "Placing the tip straight down rather than at an angle",
+      "Lower it slowly, like a door, to push the air out."
+    ],
+    [
+      "A large amount of glue",
+      "A thin layer in the well of the tip only."
+    ],
+    [
+      "Skipping the builder to save time",
+      "Without an overlay, the tip breaks at the join."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Have you ever had itching or swelling after nail glue? I need to know before we start.\""
+    ],
+    [
+      "During",
+      "\"I only file the join on the tip. Your own nail stays at its own thickness.\""
+    ],
+    [
+      "After",
+      "\"If a tip wobbles, do not glue it at home with superglue. Come in, it takes a few minutes.\""
+    ]
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "reviewed": null
+}

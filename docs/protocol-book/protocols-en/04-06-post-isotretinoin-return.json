@@ -1,0 +1,270 @@
+{
+  "id": "04-06-post-isotretinoin-return",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.6",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Gradual return to treatments after isotretinoin",
+  "subtitle": "At least six months have passed since the last tablet. Return to exfoliation and extractions gradually, in a course of four treatments, and at every stage check how the skin reacted.",
+  "tags": [
+    "Depth: skin surface only",
+    "45–60 minutes",
+    "After isotretinoin",
+    "Course: 4 treatments"
+  ],
+  "purpose": "To bring the skin back to normal treatments without taking it by surprise, and to find out in time if it is still vulnerable.",
+  "glance": [
+    [
+      "Time",
+      "45–60 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All, once the skin is no longer sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No. Postpone"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Intermediate"
+    ]
+  ],
+  "what": {
+    "text": "After [[isotretinoin]] the skin recovers slowly. Six months after the last tablet is the usual starting point for returning to exfoliation, but some skin needs longer. So you do not go back all at once: each treatment in the course adds one step, and only if the skin reacted well to the previous one.",
+    "why": "<b>Why gradually:</b> there is no way to know in advance when the skin has recovered. A small step and a check after every treatment are the safe way to find out. If the skin reacts strongly, you go back a step and nobody is injured."
+  },
+  "suits": [
+    "A client who finished isotretinoin six months ago or more",
+    "Skin that is no longer dry and cracked",
+    "A client who wants to go back to cleansing facials and exfoliation",
+    "The natural follow-on from 4.5"
+  ],
+  "contra": {
+    "items": [
+      "Less than six months since the last tablet: stay with the comfort treatment, following 4.5",
+      "Pregnancy and breastfeeding: do not do this course, because it includes acids. Postpone and offer a gentle classic facial (3.1)",
+      "Acne that has come back with lumps or scars: refer to a dermatologist before any exfoliation",
+      "An active herpes sore, infection, an open wound or sunburn: postpone"
+    ],
+    "why": "<b>Why:</b> skin that is still thin is injured by exfoliation that ordinary skin would get through safely. And acne that has come back at a severe grade needs a medical decision before anything else.",
+    "adapt": [
+      "The skin is still dry or peeling: wait another month or two",
+      "Darker skin (Fitzpatrick IV–VI): stricter column, one step at a time",
+      "Facial waxing: only after the second treatment in the course has passed with no reaction"
+    ]
+  },
+  "adjust": {
+    "intro": "The course is built in four stages. Decide the group using the [[Fitzpatrick scale]], how long it has been since the last tablet and how the skin looks today. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), skin that is still slightly dry, almost exactly six months since the last tablet.",
+      "m": "Fitzpatrick I–III, normal skin, more than six months.",
+      "r": "A year or more since the last tablet, thick, oily skin that has recovered."
+    },
+    "rows": [
+      [
+        "Treatment 1",
+        "Gentle classic facial with a short enzyme exfoliation, no extractions",
+        "Classic facial with enzyme exfoliation, no extractions",
+        "Classic facial with enzyme exfoliation and a few extractions"
+      ],
+      [
+        "Treatment 2",
+        "As 1, plus a few extractions",
+        "Gentle extractions",
+        "Normal extractions"
+      ],
+      [
+        "Treatment 3",
+        "A gentle acid (lactic or mandelic) at the lowest strength, one layer, a short time",
+        "A gentle acid, one layer",
+        "A gentle acid, one layer"
+      ],
+      [
+        "Treatment 4",
+        "Repeat 3",
+        "A second layer only if 3 passed quietly",
+        "Follow the usual protocol that suits her"
+      ],
+      [
+        "Patch test before acid",
+        "Always, 48 hours before",
+        "Always, 48 hours before (or the manufacturer's time, if longer)",
+        "Always, 48 hours before (or the manufacturer's time, if longer)"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "3–4 weeks",
+        "3 weeks"
+      ]
+    ],
+    "why": "<b>Why a patch test in every column:</b> her skin has changed since she last had an acid. What was safe before the medicine needs testing again. A strong reaction on darker skin leaves a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Find out the date of the last tablet and write it down. Before treatment 3: a patch test with the acid behind the ear or along the jawline."
+      ],
+      [
+        "Before you start",
+        "Consultation form. Ask whether the acne has come back, and whether she is currently applying anything on prescription."
+      ]
+    ],
+    "why": "<b>Why ask about prescriptions:</b> many clients move on to a topical retinoid for maintenance after the tablets. If so, follow 4.4 and do not exfoliate."
+  },
+  "equipment": [
+    "Gentle cleanser, enzyme exfoliant",
+    "Gloves, gauze, skin antiseptic",
+    "Lactic or mandelic acid at a low cosmetic strength, neutraliser following the manufacturer",
+    "Petroleum jelly to protect the corners of the eyes, the nostrils and the lips, a hand fan",
+    "Calming mask, barrier serum",
+    "Moisturiser and sunscreen SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel"
+  ],
+  "steps": [
+    {
+      "title": "Checking the timing and the previous reaction",
+      "text": "{{form:general}} and {{form:treatment-consent}}. Check that at least six months have passed. In the {{form:skin-assessment}}, write down how the skin reacted to the previous treatment in the course. For a treatment with acid, the {{form:peel}} as well.",
+      "why": "<b>Why check the previous reaction:</b> the next stage depends on it. Redness that lasted more than a day, peeling or stinging: repeat the same stage.",
+      "check": "Six months have passed, and the previous treatment went quietly.",
+      "stop": "Less than six months, or a strong reaction last time: do not move on."
+    },
+    {
+      "title": "Cleansing and enzyme exfoliation",
+      "text": "A gentle double cleanse. Enzyme exfoliant for the short time the manufacturer sets, and check the skin halfway through.",
+      "why": "<b>Why an enzyme first:</b> an enzyme removes only the dead cells and gives you a small test of how well the skin tolerates exfoliation.",
+      "check": "Light pink at most.",
+      "stop": "Stinging or patchy redness: remove it, and stay at this stage next time too."
+    },
+    {
+      "title": "Extractions (from treatment 2)",
+      "text": "Soften with a lukewarm towel, gentle extractions with gauze, up to 2 attempts per pore. Less than you would do on ordinary skin.",
+      "why": "<b>Why only a few:</b> the skin still heals more slowly than usual. A pore that has been squeezed too much can leave a mark.",
+      "check": "The blockages come out easily, with no blood.",
+      "stop": "Blood or pain: stop the extractions for this treatment."
+    },
+    {
+      "title": "Gentle acid (from treatment 3)",
+      "text": "Only if the patch test passed quietly. Protect the corners of the eyes, the nostrils and the lips with petroleum jelly. One layer of lactic or mandelic acid at the lowest strength, for the short time the manufacturer sets. Fan by hand. Neutralise or remove following the manufacturer.",
+      "why": "<b>Why the lowest strength:</b> the first acid treatment always starts low. This is how you see how the skin reacts without paying for a mistake.",
+      "check": "Light, even pink.",
+      "stop": "Strong stinging, uneven redness, or any spot where the skin turns white (whitening): remove at once with cold water."
+    },
+    {
+      "title": "Calming",
+      "text": "A cool compress, a calming mask and a barrier serum.",
+      "why": "<b>Why:</b> after acid or extractions, calming shortens the redness and puts moisture back.",
+      "check": "The redness goes down before the client leaves.",
+      "stop": "The redness does not go down after the mask: record it and do not move on next time."
+    },
+    {
+      "title": "Finish and planning the next step",
+      "text": "Moisturiser and sunscreen. Explain what to expect, and ask her to send you a message the next day saying how her skin looks.",
+      "why": "<b>Why a message the next day:</b> you cannot see a delayed reaction in the salon. It decides the next step.",
+      "check": "She knows what to expect and when to send the message."
+    }
+  ],
+  "after": {
+    "items": [
+      "Sunscreen every morning",
+      "No home exfoliation and no retinol for 5–7 days after a treatment with acid",
+      "No sauna or heat for 48 hours",
+      "Send a message the next day: redness, peeling, stinging",
+      "Facial waxing only after we have confirmed that the second stage passed quietly"
+    ],
+    "why": "<b>Why:</b> the reaction today and tomorrow is the only information you have about her new skin."
+  },
+  "doctor": "Refer to a dermatologist when the acne comes back with lumps ([[cysts]]) or scars, or when a reaction to the treatment has not settled within 48 hours. Suspected infection (pus, local heat, pain that is getting worse): refer.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Four treatments, every 3–4 weeks. After the fourth, move to the protocol that suits her skin condition today."
+      ],
+      [
+        "Records you must keep",
+        "The date of the last tablet, the stage in the course, strength and time if there was acid, the patch test result, and what she wrote the next day."
+      ]
+    ],
+    "why": "<b>Why record the stage:</b> if she changes therapist or comes back after a break, you know exactly where to carry on from."
+  },
+  "tip": "UK prerequisites: England plans to bring the acid layer in treatments 3 and 4 into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. That layer counts as a superficial chemical peel. Before you offer the acid stages, see Working in England (1.23) at the front of the book. Some clients are so delighted with their clear skin after the medicine that they want to \"catch up\" on everything they missed. This is when you keep the pace. Four graded treatments are a quicker route than one burn.",
+  "glossary": [
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "A prescription tablet for severe acne (e.g. Roaccutane). The skin stays thin and vulnerable even months after finishing it."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation or an injury. Common on darker skin."
+    ],
+    [
+      "cysts",
+      "Deep, painful lumps in severe acne. They are for a dermatologist to treat."
+    ]
+  ],
+  "mistakes": [
+    [
+      "Going back to exfoliation on the day six months have passed",
+      "Six months is the minimum, and you start with an enzyme, not an acid."
+    ],
+    [
+      "Skipping the patch test because she has had acids before",
+      "Her skin has changed. Test again."
+    ],
+    [
+      "Moving on despite a reaction last time",
+      "Repeat the same stage."
+    ],
+    [
+      "Missing a topical retinoid for maintenance",
+      "Ask at every treatment. If so, move to 4.4."
+    ],
+    [
+      "Facial waxing at the first treatment",
+      "Only after the second stage has passed quietly."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"We are going back slowly. Each time we will add one step, and if your skin says no, we will wait.\""
+    ],
+    [
+      "During",
+      "\"This is a gentle acid at a low strength. If there is strong tingling, tell me straight away.\""
+    ],
+    [
+      "After",
+      "\"Send me a message tomorrow with a photo of your skin. That will decide what we do next time.\""
+    ]
+  ],
+  "sources": [
+    "American Academy of Dermatology (AAD): treatments after isotretinoin",
+    "Professional guidance on treatments during and after isotretinoin (medical review)",
+    "Professional literature on superficial peels: patch testing and starting at a low strength",
+    "Training guides from professional skincare companies (background research, no wording copied)"
+  ],
+  "reviewed": null
+}

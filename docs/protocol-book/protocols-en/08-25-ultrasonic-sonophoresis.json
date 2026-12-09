@@ -1,0 +1,281 @@
+{
+  "id": "08-25-ultrasonic-sonophoresis",
+  "chapter": 8,
+  "chapterTitle": "Devices: hydrodermabrasion, microdermabrasion, ultrasonic and dermaplaning",
+  "number": "8.25",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Ultrasonic infusion (sonophoresis)",
+  "subtitle": "For dehydrated or mature skin: the flat side of the blade carries a water-based serum into the skin. Water-based serum only, no oils and no silicones.",
+  "tags": [
+    "Depth: superficial",
+    "30–45 minutes",
+    "All skin tones",
+    "Every 1–2 weeks"
+  ],
+  "purpose": "To help a hydrating or nourishing serum absorb better, without exfoliation.",
+  "glance": [
+    [
+      "Time",
+      "30–45 minutes"
+    ],
+    [
+      "Depth",
+      "Superficial"
+    ],
+    [
+      "Skin types",
+      "Dehydrated, mature, sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "Every 1–2 weeks"
+    ],
+    [
+      "Level",
+      "Advanced, with training"
+    ]
+  ],
+  "what": {
+    "text": "In [[ultrasonic infusion]] you move the flat side of the blade over a layer of [[water-based serum]]. The vibration briefly opens small gaps between the cells in the top layer, and the serum absorbs better.",
+    "why": "<b>Why water-based serum only:</b> oil, silicone and sunscreen block the vibration and do not travel with it. And there is no exfoliation here, so sensitive skin can have this treatment too."
+  },
+  "suits": [
+    "Tight, [[dehydrated skin]]",
+    "Mature skin that needs hydration",
+    "Sensitive skin that cannot take exfoliation",
+    "The finish of a facial"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no device treatments. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "A pacemaker or other electronic implant, a metal implant in the area, epilepsy: do not use the device",
+      "Active cancer treatment",
+      "An active herpes sore (cold sore on the lip), an open wound, sunburn, a rash or an infection in the area",
+      "Allergy to an ingredient in the serum"
+    ],
+    "why": "<b>Why:</b> the blade vibrates very fast. Near an electronic device or metal in the body, and on damaged or inflamed skin, the vibration is a risk or an irritant. In pregnancy and breastfeeding the skin reacts more strongly and tends to pigment, and under this book's rules no device treatments are done then.",
+    "adapt": [
+      "A mole or spot that has changed, bleeds or does not heal: work around it, and if it has changed, refer to a doctor",
+      "Bony areas (bridge of the nose, cheekbones, forehead): light, quick movement with no pressure",
+      "Diabetes: work more gently, because sensation and healing are weaker. Uncontrolled diabetes: postpone",
+      "Calm [[rosacea]]: low intensity, a short time, and a calming serum",
+      "Active acne: work around the spots"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide which group the client belongs to by the [[Fitzpatrick scale]], the thickness of her skin, its sensitivity and what came up in the consultation. When in doubt, work in the stricter column. In every column, the exact device settings always follow the manufacturer's instructions and your training.",
+    "who": {
+      "s": "Sensitive skin, calm rosacea, a new client.",
+      "m": "Ordinary dehydrated or mature skin.",
+      "r": "Thick skin that has already had this treatment with no reaction."
+    },
+    "rows": [
+      [
+        "Patch test for the serum",
+        "Always",
+        "With every new serum",
+        "With every new serum"
+      ],
+      [
+        "Intensity",
+        "The manufacturer's lowest",
+        "Low to medium, per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Time on each area",
+        "The manufacturer's shortest",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Over bone",
+        "Do not go over",
+        "Light, quick movement",
+        "Light movement"
+      ],
+      [
+        "When to stop",
+        "First warmth or tingling",
+        "Warmth or tingling",
+        "Warmth or tingling"
+      ],
+      [
+        "Interval",
+        "2 weeks",
+        "1–2 weeks",
+        "1 week"
+      ]
+    ],
+    "why": "<b>Why:</b> infusion involves no exfoliation, but there is vibration and warmth. Over bone and on sensitive skin they are felt more. The exact settings always follow the manufacturer and your training."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask about a pacemaker, metal implants and epilepsy, and about a peel or microdermabrasion in the last month."
+      ],
+      [
+        "Before every treatment",
+        "The blade has been cleaned and has had [[disinfection]] following the manufacturer, and the cable is intact."
+      ]
+    ],
+    "why": "<b>Why disinfection:</b> the blade touches intact skin, so under the hygiene specification this book follows (1.16) it needs intermediate-level disinfection between clients."
+  },
+  "equipment": [
+    "Ultrasonic scrubber with an infusion mode, a clean, disinfected blade",
+    "Water-based serum for the aim (hydration, calming, nourishment)",
+    "Cleanser, eye pads",
+    "Moisturiser, SPF 50"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "devices"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and skin analysis",
+      "text": "The client fills in the {{form:general}} and the {{form:devices}}. You fill in the {{form:skin-assessment}}, you go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Ask directly about a pacemaker, metal implants and epilepsy.",
+      "why": "<b>Why every time:</b> medicines, pregnancy and recent treatments change from visit to visit. Most problems happen because nobody asked.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the list applies, or the client is not sure whether she is pregnant: no treatment today."
+    },
+    {
+      "title": "Protection and cleansing",
+      "text": "Contact lenses out, jewellery and earrings off, hair tied back. Damp pads over the eyes. Remove make-up and cleanse twice.",
+      "illustration": "face-protect.svg",
+      "why": "<b>Why:</b> the eyes are the easiest area to injure in a device treatment. Jewellery gets in the way of movement, and with electrical devices it also conducts.",
+      "check": "The eyes are covered, and the skin is clean with no make-up."
+    },
+    {
+      "title": "Drying and preparation",
+      "text": "Pat the skin dry. If the treatment comes after exfoliation, make sure there is no oil left on the skin.",
+      "check": "The skin is clean."
+    },
+    {
+      "title": "Test on a small area",
+      "text": "Apply a little serum near the jawline, start on the gentlest setting of the infusion mode, and make one short pass. Wait a moment and look.",
+      "why": "<b>Why:</b> this shows you how this skin reacts today, before you go over the whole face. \"Start low\" is a rule with every device.",
+      "check": "Light pink at most.",
+      "stop": "Red streaks, pinpoint bleeding, burning or pain: stop, and do not carry on with the same device today."
+    },
+    {
+      "title": "Serum",
+      "text": "Apply a generous layer of water-based serum to one area.",
+      "why": "<b>Why one area:</b> a water-based serum evaporates. If you apply it to the whole face, it is dry before you get there.",
+      "check": "The layer is wet."
+    },
+    {
+      "title": "Infusion with the flat side",
+      "text": "Switch to infusion mode following the manufacturer. Place the flat side of the blade on the skin and, with slow, smooth movements, \"spread\" the serum like butter on bread. Add serum when it dries. Not on the eyelids and not over the eyeball.",
+      "illustration": "device-stretch.svg",
+      "why": "<b>Why continuous movement:</b> in one spot the vibration heats a point. With movement it spreads out.",
+      "check": "The serum absorbs and the skin is moist.",
+      "stop": "A hot spot or tingling: add serum, move on, or lower the intensity."
+    },
+    {
+      "title": "Finish and protection",
+      "text": "Calming moisturiser and SPF 50. The client does not leave the salon without protection.",
+      "why": "<b>Why in winter too:</b> after vibration the skin is slightly irritated, and sun in the first few days raises the risk of pigmentation.",
+      "check": "The skin is calm, pink at most, and protected. The client knows what to do at home."
+    },
+    {
+      "title": "Cleaning the device and records",
+      "text": "Clean the blade and carry out intermediate-level [[disinfection]] following the manufacturer, and wipe the handpiece and cable. Record in the client file: the device and tip, the settings you chose, the areas, the number of passes and how the skin reacted.",
+      "why": "<b>Why:</b> anything that touched one client's skin does not pass to the next without cleaning, disinfection or sterilisation according to the type of instrument. The records are the starting point for the next treatment.",
+      "check": "Single-use items are in the bin, reusable parts have been cleaned, and the file is up to date."
+    }
+  ],
+  "mistakes": [
+    [
+      "Infusing a serum with oil or silicone",
+      "Water-based serum only."
+    ],
+    [
+      "Infusing sunscreen",
+      "SPF only at the end, once you have finished."
+    ],
+    [
+      "Working on serum that has dried",
+      "Add more serum."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This is the pleasant part: a gentle vibration that helps the serum go in.\""
+    ],
+    [
+      "During",
+      "\"You will feel a little warmth. If it gets hot, tell me.\""
+    ],
+    [
+      "After",
+      "\"Your skin has had hydration. Moisturiser this evening, and sunscreen tomorrow.\""
+    ]
+  ],
+  "after": {
+    "items": [
+      "24 hours: no sauna",
+      "Moisturiser evening and morning",
+      "SPF 50 every morning",
+      "Make-up is fine the next day"
+    ],
+    "why": "<b>What to expect:</b> soft, moist skin with no redness and no peeling. Redness that stays means the intensity was too high."
+  },
+  "doctor": "Bruising, blisters, open sores, redness or swelling that does not go down after 48–72 hours, a new dark mark in the weeks after, or signs of infection (local heat, pus, pain that is getting worse): record it, take a photo and refer to a doctor. A rash or itching after the serum (suspected allergy): refer to a doctor too.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 1–2 weeks in a course, or as the finish of every facial."
+      ],
+      [
+        "Records",
+        "The serum, the areas, the settings you chose and how the skin reacted."
+      ]
+    ],
+    "why": "<b>Records you must keep at every treatment:</b> the device, the tip or solutions, the settings you chose following the manufacturer, the number of passes and how the skin reacted."
+  },
+  "tip": "UK prerequisites: England plans to bring this treatment into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Ultrasonic infusion of serum may count as no-needle mesotherapy under the proposals. Before you offer it, see Working in England (1.23) at the front of the book. Check the serum's ingredient list: if it contains oil or silicone (silicone usually appears as dimethicone), the serum is not suitable for infusion. Keep it for the end of the treatment.",
+  "glossary": [
+    [
+      "ultrasonic infusion",
+      "Infusing a water-based serum with ultrasonic vibration, through the flat side of the blade or a dedicated head. In the trade: sonophoresis."
+    ],
+    [
+      "water-based serum",
+      "A serum with no oils and no silicones. Only this kind is suitable for infusion with a device, because oil blocks the action."
+    ],
+    [
+      "dehydrated skin",
+      "Skin that lacks water, not oil. It feels tight and looks tired, even when it is oily. Different from dry skin, which lacks oil."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. The skin reacts strongly to heat, rubbing and suction."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "disinfection",
+      "Killing most of the bacteria on an instrument with a suitable product or with heat. Suitable for instruments that touch intact skin."
+    ]
+  ],
+  "sources": [
+    "Device guide from an international skincare company: ultrasonic scrubber, cleansing mode and infusion mode (background research)",
+    "Italian decree listing the devices permitted for beauty therapists (2015) and a technical sheet for the scrubber",
+    "Ministry of Health uniform specification for cosmetic treatment businesses (Israel, 2021): disinfection, sterilisation, single-use items and products",
+    "General device safety template from manufacturers' public instructions for use (background research, no wording copied)"
+  ],
+  "reviewed": null
+}

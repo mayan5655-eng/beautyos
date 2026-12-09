@@ -1,0 +1,297 @@
+{
+  "id": "07-12-spicule-light",
+  "chapter": 7,
+  "chapterTitle": "Enzyme, mechanical and herbal exfoliation",
+  "number": "7.12",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Light spicules (bio-microneedling)",
+  "subtitle": "Natural microscopic needles from a marine sponge, in a small amount, for dull skin and texture. Tingling for a day or two and light peeling at most. Only with the manufacturer's certification.",
+  "tags": [
+    "Depth: superficial",
+    "45 minutes",
+    "Care on darker skin",
+    "Per the manufacturer"
+  ],
+  "purpose": "To refresh dull skin and improve texture through gentle stimulation of the top layer and better absorption of serum.",
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Superficial"
+    ],
+    [
+      "Skin types",
+      "Dull, texture, not sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "Per the manufacturer"
+    ],
+    [
+      "Level",
+      "Manufacturer-certified"
+    ]
+  ],
+  "what": {
+    "text": "Tiny silica needles from a marine sponge (in professional terms, [[spicules]]), in a cream or serum. When massaged in, they lodge in the [[stratum corneum]] and stay there for a day or two. They stimulate the skin to renew, and open a path for the serum applied after them.",
+    "why": "<b>Note:</b> the penetration depth of spicules is less predictable than microneedling, and the response varies from skin to skin. These are manufacturers' methods that require certification. Only if you have completed the manufacturer's certification for this method, and only following its protocol. The dose, massage time and number of layers are set in the certification training, not in this book."
+  },
+  "suits": [
+    "Dull skin that does not respond to an enzyme or a gentle acid",
+    "Uneven texture and pores",
+    "Normal to thick skin",
+    "A client who is prepared for a day or two of tingling"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: do not do this treatment. Postpone until breastfeeding has finished, and in the meantime offer a gentle classic facial (3.1)",
+      "Skin with [[rosacea]] or eczema, or a damaged [[skin barrier]]",
+      "Active acne with red or pus-filled spots",
+      "Isotretinoin tablets for acne now or in the last six months: the skin is thin and injured easily",
+      "An active herpes sore (cold sore on the lip), an open wound, sunburn, a rash or an infection in the area",
+      "A mole or spot that has changed, bleeds or does not heal: do not touch it, and refer to a doctor",
+      "A peel, laser, microdermabrasion or waxing in the area in the last two weeks",
+      "A tendency to [[keloids]] (scars that grow and become raised)",
+      "Very sensitive skin, or allergy to the product's ingredients"
+    ],
+    "why": "<b>Why:</b> the spicules stay in the skin and stimulate it for a day or two. On inflamed, damaged or very sensitive skin, this stimulation makes things worse.",
+    "adapt": [
+      "Fitzpatrick IV–VI: allowed with care, in the stricter column and in autumn and winter",
+      "Recurring cold sores: recommend she asks a doctor about prevention before treatment around the mouth",
+      "Thin or mature skin: the lowest amount and a short massage time"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide using the [[Fitzpatrick scale]] and the thickness and sensitivity of the skin. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Fitzpatrick IV–VI, a tendency to marks, thin or mature skin, a client having spicules for the first time.",
+      "m": "Fitzpatrick I–III, normal skin.",
+      "r": "Thick, oily skin that has already had this treatment with no reaction."
+    },
+    "rows": [
+      [
+        "Home preparation beforehand",
+        "2 weeks: SPF 50 daily and no acids",
+        "1 week",
+        "1 week"
+      ],
+      [
+        "Patch test",
+        "Always, 48 hours before",
+        "At the first treatment",
+        "At the first treatment"
+      ],
+      [
+        "Stopping retinol",
+        "14 days",
+        "7 days",
+        "5–7 days"
+      ],
+      [
+        "First treatment",
+        "The manufacturer's lowest dose",
+        "The manufacturer's lowest dose",
+        "The manufacturer's lowest dose"
+      ],
+      [
+        "Later in the course",
+        "Stay at the low amount",
+        "Go up only following the certification",
+        "Following the certification, still at the \"light\" amount"
+      ],
+      [
+        "When to stop",
+        "Stinging above 4, or even pink",
+        "Stinging above 5, or even pink",
+        "Following the manufacturer's certification"
+      ],
+      [
+        "Interval",
+        "The manufacturer's minimum interval, plus a week",
+        "The manufacturer's minimum interval",
+        "The manufacturer's minimum interval"
+      ],
+      [
+        "Season",
+        "Autumn and winter only",
+        "Autumn and winter preferred",
+        "All year, with SPF 50"
+      ]
+    ],
+    "why": "<b>Why:</b> these treatments stimulate the skin more than it looks. On darker skin any strong irritation can leave a mark ([[PIH]]) for months, so the stricter column has longer preparation, a low dose, and only a season without strong sun."
+  },
+  "prep": {
+    "cards": [
+      [
+        "1–2 weeks before",
+        "SPF 50 every morning, no acids and no retinol, according to the column."
+      ],
+      [
+        "48 hours before",
+        "A [[patch test]] following the manufacturer."
+      ]
+    ],
+    "why": "<b>Why:</b> spicules increase the absorption of everything on the skin. Skin that arrives with traces of acid or retinol will react too strongly."
+  },
+  "equipment": [
+    "The manufacturer's spicule product that you are certified in",
+    "Cleanser, a degreasing product, eye pads, petroleum jelly",
+    "Disposable gloves",
+    "The manufacturer's finishing serum and cream, mineral SPF 50",
+    "A valid certificate of certification"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and skin analysis",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Ask exactly when she last had a peel, laser, waxing or retinol, and when she will be in the sun in the coming weeks.",
+      "why": "<b>Why every time:</b> medicines, pregnancy and recent treatments change from visit to visit. Most problems happen because nobody asked.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the list applies, or the client is not sure whether she is pregnant: no treatment today."
+    },
+    {
+      "title": "Cleansing and degreasing",
+      "text": "Double cleanse, degrease gently and dry completely, following the manufacturer.",
+      "why": "<b>Why:</b> traces of oil and cream change the way the product grips the skin, and then the result is uneven.",
+      "check": "The skin is clean, dry and free of residue."
+    },
+    {
+      "title": "Protection",
+      "text": "Pads over the eyes, and a little petroleum jelly at the corners of the mouth, on the sides of the nose and at the corners of the eyes.",
+      "illustration": "face-protect.svg",
+      "check": "The sensitive areas are covered."
+    },
+    {
+      "title": "Massaging in the spicules",
+      "text": "Put on gloves. Take the low amount the certification sets, and massage in the order of areas and for the time you were taught, away from the eyes and lips. Ask every minute.",
+      "why": "<b>Why gloves:</b> the spicules lodge in your fingers too, and pass from them to the eyes.",
+      "check": "Stinging that gradually builds, gentle pink.",
+      "stop": "Stinging above the column's limit (above 4 in the stricter column, above 5 in the standard column), or patchy redness: stop in that area."
+    },
+    {
+      "title": "Serum following the manufacturer",
+      "text": "Apply the serum the manufacturer specifies for this step, and only that one.",
+      "why": "<b>Why only that one:</b> the spicules have opened a path for everything you apply now. A product that has not been tested for this step can irritate a great deal.",
+      "check": "The serum is absorbed, and the stinging is tolerable."
+    },
+    {
+      "title": "Checking the skin",
+      "text": "Look at the skin in good light, and ask about the stinging.",
+      "illustration": "endpoint-scale.html",
+      "why": "<b>Rule:</b> look for even pink and stinging that the client describes as tolerable. White patches, blisters or sharp pain are a sign to stop at once.",
+      "check": "Even pink and tolerable stinging.",
+      "stop": "Pain, burning above the column's limit (above 4 in the stricter column, above 5 in the standard column, on the sensation scale in 1.2), white patches or blisters: stop, remove following the manufacturer, and cool."
+    },
+    {
+      "title": "Finishing following the manufacturer",
+      "text": "Finish only with the manufacturer's products or products the certification approves, and mineral SPF 50. Explain verbally and in writing what to expect over the next few days.",
+      "why": "<b>Why only its products:</b> after the treatment the skin absorbs much more than usual. Fragrance, acid or an essential oil absorbed now can irritate a great deal.",
+      "check": "The client knows what to apply, what not to, and from when."
+    }
+  ],
+  "mistakes": [
+    [
+      "Applying a product that is not the manufacturer's after the spicules",
+      "Only a serum and cream that the certification approves."
+    ],
+    [
+      "Working without gloves",
+      "Gloves always, and do not touch the eyes."
+    ],
+    [
+      "Sending her home without explaining the stinging",
+      "Explain that the stinging will continue for a day or two, and that this is expected."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"It feels like a massage with very fine sand. The stinging will last a day or two, and that is expected.\""
+    ],
+    [
+      "During",
+      "\"From 0 to 10, how much does it sting?\""
+    ],
+    [
+      "After",
+      "\"Do not rub your face and do not touch your eyes with your fingers today. Only the products I gave you.\""
+    ]
+  ],
+  "after": {
+    "items": [
+      "48 hours: no sauna, hot water, strenuous exercise or direct sun",
+      "5–7 days: no acids, retinol, home exfoliation or waxing",
+      "Do not peel or scratch the skin",
+      "Only the products you gave her, and SPF 50 every morning and every two hours outdoors"
+    ],
+    "why": "<b>Why:</b> while it is peeling, the skin is exposed. Heat increases irritation, peeling by hand leaves marks, and sun on this skin is the most common cause of a dark mark after treatment."
+  },
+  "doctor": "Strong swelling, blisters, pus-filled spots, redness or burning that does not settle within 48–72 hours, or eye irritation that does not pass: record it and refer to a doctor.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "The manufacturer's minimum interval. In the stricter column, add a week."
+      ],
+      [
+        "Records you must keep",
+        "The product and batch number, the amount and time following the certification, the actual days of stinging and how the skin reacted."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> the response to spicules varies a great deal between clients. Only your records tell you whether to step up."
+  },
+  "tip": "UK prerequisites: England plans to bring microneedling and superficial peels into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Spicule treatments (bio-microneedling) are likely to be treated in the same way. Before you offer this treatment, see Working in England (1.23) at the front of the book. After the treatment, wash your hands well even after the gloves and before you touch your own eyes. Spicules on the fingers are the most common complaint from therapists.",
+  "glossary": [
+    [
+      "spicules",
+      "Natural microscopic silica needles from a marine sponge. They lodge in the top layer of the skin, stimulate it and increase the penetration of whatever is applied after them."
+    ],
+    [
+      "stratum corneum",
+      "The very top layer of the skin, made of flat, dead cells. The exfoliations in this chapter work on it only."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. The skin reacts strongly to heat, rubbing and suction."
+    ],
+    [
+      "skin barrier",
+      "The outer layer of the skin, which keeps moisture in and keeps irritants out. When it is damaged, the skin stings, reddens and dries out."
+    ],
+    [
+      "keloids",
+      "Scars that keep growing and are raised above the skin. A client who is prone to them must be careful of any injury to the skin."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ],
+    [
+      "patch test",
+      "Applying a little of the product to a small, hidden area (behind the ear or near the jawline) and checking after 48 hours (or the manufacturer's time, if longer) that there is no redness, itching or swelling."
+    ]
+  ],
+  "sources": [
+    "Laboratory study on marine sponge spicules and delivering substances into the skin (PMC13636246)",
+    "Small split-face trial with spicules (PMC13504699)",
+    "Summary of the general rules for superficial exfoliation from the dermatology literature: care before and after, and intervals"
+  ],
+  "reviewed": null
+}

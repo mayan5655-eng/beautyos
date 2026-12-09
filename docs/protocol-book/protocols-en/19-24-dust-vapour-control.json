@@ -1,0 +1,273 @@
+{
+  "id": "19-24-dust-vapour-control",
+  "chapter": 19,
+  "chapterTitle": "Gel, extensions, acrylic and removal",
+  "number": "19.24",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Controlling dust and vapour at the station",
+  "subtitle": "How a nail station stays clear of dust and vapour: a less hazardous product, local extraction next to the hands, a filter changed on time, ventilation for the whole room, and closed bottles.",
+  "tags": [
+    "Depth: setting up the station",
+    "Every day",
+    "All skin types",
+    "Daily and weekly check"
+  ],
+  "purpose": "To reduce the amount of dust and vapour that the nail technician, the client and everyone else in the salon breathe in.",
+  "glance": [
+    [
+      "Time",
+      "Every day"
+    ],
+    [
+      "Depth",
+      "Setting up the station"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Fine, with good ventilation"
+    ],
+    [
+      "Frequency",
+      "Daily and weekly check"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "what": {
+    "text": "Filing gel and acrylic makes fine dust, and liquids such as monomer and acetone give off vapour. Dust from artificial nails is linked to asthma, wheezing and chest tightness, and [[monomer vapour]] to headaches, dizziness and nausea. The protection is built in a fixed order: first the product, then extraction at the source, then ventilation, and only at the end personal protection.",
+    "why": "<b>Why it works:</b> in a survey in Boston, in most salons the air did not change enough, and the vapour and dust spread evenly through the whole salon, not only at the station. That means the client sitting while her nails dry and the receptionist breathe them in too. Extraction next to the hand catches them before they spread."
+  },
+  "suits": [
+    "Every nail station",
+    "A salon that works with acrylic, polygel or e-file filing",
+    "A small salon with no window at the station"
+  ],
+  "contra": {
+    "items": [
+      "Local extraction not working or a blocked filter: no filing and no acrylic work until it is repaired",
+      "No ventilation in the room at all: work only on natural nails and with regular polish",
+      "A strong smell of monomer or acetone that does not go away: stop, ventilate and find out where it is coming from"
+    ],
+    "why": "<b>Why:</b> without extraction and without ventilation, every service adds more dust and vapour to the air, and they stay in the room all day.",
+    "adapt": [
+      "A client or a member of staff with asthma: a station with working extraction, away from other stations, and no acrylic if the asthma is getting worse",
+      "Children in the salon: they do not sit next to a station where filing is done",
+      "Pregnancy and breastfeeding: a client has no acrylic (see 19.8). A member of staff may work with good extraction and ventilation; it is better to choose gel over acrylic and to file less. It is a good idea for her to talk about the exposure with her GP or an occupational health adviser"
+    ]
+  },
+  "adjust": {
+    "intro": "This table is about the people in the room: who is more sensitive to dust and vapour. The principles are the same for every skin type on the [[Fitzpatrick scale]]. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "A client, member of staff or child with asthma or sensitivity to smells, pregnancy and breastfeeding, acrylic work.",
+      "m": "A salon that works with gel and e-file filing, with no particular sensitivity.",
+      "r": "A station that works only on natural nails and with regular polish."
+    },
+    "rows": [
+      [
+        "Choice of product",
+        "No acrylic if possible; if acrylic, EMA liquid only",
+        "EMA liquid only, low-vapour gel",
+        "Polish without ingredients known to be harmful"
+      ],
+      [
+        "Local extraction",
+        "For every service",
+        "For all filing and all work with liquid",
+        "For filing"
+      ],
+      [
+        "General ventilation",
+        "Window and ventilation system open all day",
+        "Open while working",
+        "Open while working"
+      ],
+      [
+        "Bottles",
+        "Closed at once, a small amount at the station",
+        "Closed at once",
+        "Closed at once"
+      ],
+      [
+        "Personal protection",
+        "Glasses, and a mask for gases and particles if the extraction is not enough",
+        "Glasses when filing",
+        "Glasses when filing with an e-file"
+      ],
+      [
+        "Cleaning away dust",
+        "A damp cloth after every client",
+        "A damp cloth at the end of every client",
+        "A damp cloth at the end of the day"
+      ]
+    ],
+    "why": "<b>Why:</b> this order of protection appears in guidance from Ireland, France, Spain, Italy and Germany: first a safer product, then capture at the source, then ventilation, and finally personal protection. A surgical mask is not on the list, because it does not stop vapour or fine dust."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Every morning",
+        "Switch on the extraction and listen to the airflow, open a window or the ventilation, and check that the grille of the extraction is not blocked."
+      ],
+      [
+        "Every week",
+        "Check the filter following the manufacturer and change it on time. Write down the date."
+      ]
+    ],
+    "why": "<b>Why:</b> a blocked filter sounds like working extraction but draws almost nothing. Only a check following the manufacturer shows it."
+  },
+  "equipment": [
+    "[[local extraction]] at every station: a downdraught table or an extractor next to the hands",
+    "Replacement filters following the manufacturer",
+    "A window or a general ventilation system",
+    "Closed pump bottles and small dishes with lids",
+    "Safety glasses, and a mask for gases and particles as a back-up",
+    "Damp cloths for cleaning away dust",
+    "A bin with a lid",
+    "A filter change log"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "For every client: she fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask about asthma, sensitivity to smells and pregnancy, so you can choose the station and the service.",
+      "why": "<b>Why:</b> the forms tell you in advance who needs extra care: asthma, pregnancy, broken skin or infection.",
+      "check": "The forms are complete, and you know which group in the table the client belongs to."
+    },
+    {
+      "title": "Where the station sits",
+      "text": "The station with the extraction sits near a window or a ventilation opening, not in a closed corner. Your chair is placed so that your head is not over the client's hands but a little to the side. Stations where filing is done are away from the waiting area.",
+      "why": "<b>Why:</b> the Spanish institute for safety at work found that a technician who sits between the work and the extraction breathes in what the extraction was meant to catch.",
+      "check": "The airflow goes from the hands to the extraction, not past your face."
+    },
+    {
+      "title": "Daily extraction check",
+      "text": "Switch on the extraction and hold a piece of thin paper over the grille. The paper should be drawn down. Check that there is no towel or product on the grille.",
+      "why": "<b>Why:</b> a grille blocked by a towel is the most common reason for extraction that does not work. A ten-second check in the morning shows it.",
+      "check": "The paper is clearly drawn down.",
+      "stop": "The paper barely moves: check the filter and look for a blockage before the first client."
+    },
+    {
+      "title": "Where the hands sit while you work",
+      "text": "Ask the client to rest her hand on the grille or just in front of it, palm down. File so that the dust falls towards the grille. The liquid dishes and the bottles stand next to the extraction.",
+      "why": "<b>Why:</b> extraction only catches what is close to it. A hand raised above the grille sends the dust straight to the face.",
+      "check": "The dust disappears into the grille and does not build up on the table."
+    },
+    {
+      "title": "Closed bottles and dishes",
+      "text": "Open a bottle only to dip, and close it again. Acrylic liquid in a small dish with a lid, covered at every pause. Acetone in a pump bottle. Only enough at the station for that day.",
+      "why": "<b>Why:</b> an open bottle evaporates all the time, even when you are not working with it.",
+      "check": "No bottle is open unless it is in use."
+    },
+    {
+      "title": "Cleaning away dust",
+      "text": "At the end of every client, wipe the table with a damp cloth. Do not shake out a towel and do not blow dust away. Pads, files and cloths go into the bin with a lid.",
+      "why": "<b>Why:</b> shaking and blowing lift the dust to exactly the height you breathe at. A damp cloth catches it.",
+      "check": "The table is clear of white residue."
+    },
+    {
+      "title": "Filters and the log",
+      "text": "Check and change filters following the extraction manufacturer's instructions, wearing gloves, and put the old filter in a closed bag in the bin. Write the date in the log.",
+      "why": "<b>Why:</b> the French institute for safety at work stresses maintaining the filter following the manufacturer. A full filter sends dust back into the room.",
+      "check": "The last date in the log is within the manufacturer's interval."
+    }
+  ],
+  "after": {
+    "items": [
+      "For a client with asthma: if she felt chest tightness or coughed during the treatment, she tells you, and you consider a service without filing",
+      "For you: go out for some fresh air between clients",
+      "For the salon: air it at the end of the day before you close"
+    ],
+    "why": "<b>Why:</b> vapour left in a closed room all night is waiting for you in the morning."
+  },
+  "doctor": "See a GP if there is: a cough, wheezing or chest tightness that comes on at work and gets better on holiday. Headaches, dizziness or nausea that come back on working days. Eye irritation that does not go away. A client who is short of breath during the treatment: stop, take her out into fresh air, and if she has an inhaler, she uses it. If it does not pass within minutes, call 999.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Extraction check every morning, filter check every week, change following the manufacturer."
+      ],
+      [
+        "Records you must keep",
+        "A filter and maintenance log, and complaints from clients or staff about smell, breathing or headaches."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> repeated complaints about smell or headaches are the first sign that the ventilation is not enough."
+  },
+  "tip": "Stand at the salon entrance in the morning after a full working day, before you open a window. What you smell there is what clients smell when they walk in, and what you breathe all day.",
+  "glossary": [
+    [
+      "monomer vapour",
+      "The strong smell that rises from acrylic liquid and from gels. It can cause headaches, dizziness and nausea, and stays in the air of the whole salon if there is no ventilation."
+    ],
+    [
+      "local extraction",
+      "An extractor that sits right at the station, under or next to the client's hands, and catches the dust and vapour before they rise into the air you breathe. UK health and safety guidance calls this local exhaust ventilation (LEV)."
+    ],
+    [
+      "EMA (ethyl methacrylate)",
+      "The usual liquid for acrylic work. It hardens by reacting with the powder, with no lamp."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury next to the nail more easily leaves a dark mark."
+    ]
+  ],
+  "sources": [
+    "Health and Safety Authority (Ireland): safety at the nail station, dust, vapours, gloves and blood-borne viruses",
+    "French National Research and Safety Institute (INRS): ventilation, dust extraction and masks at the nail station",
+    "Spanish National Institute for Safety and Health at Work (INSST): chemicals in professional manicure and pedicure",
+    "Survey of air quality in nail salons in Boston: ventilation, vapour and dust (PMC4008780)",
+    "Italian safety guidance for the beauty sector (PuntoSicuro/INAIL): local extraction, gloves and single-use items",
+    "French labour ministry guidance (DREETS Grand Est): reducing methacrylates, nitrile gloves and extraction",
+    "Labour inspectorate of Hesse, Germany: findings from inspections of nail salons and the share of MMA in products"
+  ],
+  "mistakes": [
+    [
+      "Relying on a surgical mask",
+      "Extraction next to the hand, and a mask for gases and particles as a back-up."
+    ],
+    [
+      "A towel on the extraction grille",
+      "The grille is always clear, and the hand is over it."
+    ],
+    [
+      "A filter changed \"when someone remembers\"",
+      "Following the manufacturer, with the date in the log."
+    ],
+    [
+      "Shaking dust off the table",
+      "A damp cloth at the end of every client."
+    ],
+    [
+      "Bottles open all day",
+      "Open to dip, then close."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Rest your hand here on the grille. The extraction catches the dust before it rises.\""
+    ],
+    [
+      "During",
+      "\"If the smell bothers you, tell me and I will open the window wider.\""
+    ],
+    [
+      "After",
+      "\"I wipe the table with a damp cloth, so the dust does not fly about.\""
+    ]
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "reviewed": null
+}

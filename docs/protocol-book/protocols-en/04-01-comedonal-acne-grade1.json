@@ -1,0 +1,295 @@
+{
+  "id": "04-01-comedonal-acne-grade1",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.1",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Comedonal acne (grade 1)",
+  "subtitle": "Blackheads and whiteheads with no red spots. Soften, exfoliate gently and extract only what is ripe. What will not come out is left for next time.",
+  "tags": [
+    "Depth: skin surface only",
+    "60 minutes",
+    "Oily and combination skin",
+    "Course: every 3–4 weeks"
+  ],
+  "purpose": "To open blocked pores without creating inflammation, and to teach the client a routine that prevents new blockages.",
+  "glance": [
+    [
+      "Time",
+      "60 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Oily and combination, not sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "what": {
+    "text": "In grade 1 acne there are only [[comedones]]: blackheads (an open blockage) and whiteheads (a closed blockage), with no red spots. The wall of the pore produces too many cells, the oil gets trapped with them, and the opening becomes blocked. You soften the blockage with gentle warmth and a softening gel ([[desincrustation]]), exfoliate gently, and extract only ripe blockages.",
+    "why": "<b>Why it works:</b> a soft blockage comes out with little pressure, and little pressure does not tear the pore wall. When you extract only what is ripe, there is no inflammation after the treatment and no marks. The black colour of a blackhead is pigment that has oxidised, not dirt, so scrubbing does not help."
+  },
+  "suits": [
+    "Blackheads and whiteheads on the forehead, nose and chin, with no red spots",
+    "Oily or combination skin with visible pores",
+    "Teenagers and young women at the start of acne (under 18 with a parent's consent)",
+    "A client who has had treatment 3.1 and wants a treatment more focused on blockages"
+  ],
+  "contra": {
+    "items": [
+      "Many red spots or painful lumps: this is not grade 1. Move to 4.2 or 4.3, and for lumps refer to a dermatologist",
+      "Isotretinoin tablets for acne now or in the last six months: comfort treatment only, following 4.5",
+      "An active herpes sore: postpone until it has fully healed",
+      "Infection, an open wound or a rash you cannot identify: do not treat, and refer to a doctor",
+      "Fresh sunburn: postpone until the skin has settled"
+    ],
+    "why": "<b>Why:</b> extractions open the skin. On skin that is infected, broken or thinned by medication they spread bacteria and leave scars.",
+    "adapt": [
+      "A prescription acne cream or gel (a retinoid, benzoyl peroxide): no exfoliation and no extractions, follow 4.4 only",
+      "Darker skin (Fitzpatrick IV–VI): stricter column. Aggressive extraction leaves a dark mark for months",
+      "Pregnancy and breastfeeding: allowed in the stricter column, with a gentle enzyme exfoliant or gommage only, no salicylic acid"
+    ]
+  },
+  "adjust": {
+    "intro": "In grade 1 the risk is not the acne but the therapist's hand. Decide the group using the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), skin that tends to mark after a spot, pregnancy and breastfeeding, a teenager at her first treatment.",
+      "m": "Fair to medium skin (Fitzpatrick I–III), oily, with no sensitivity.",
+      "r": "Thick, very oily skin with many blackheads that has already had extractions with no reaction."
+    },
+    "rows": [
+      [
+        "Softening",
+        "Softening gel and a lukewarm towel, no steam",
+        "Softening gel and steam from a distance, for a short time",
+        "Softening gel and steam as needed"
+      ],
+      [
+        "Exfoliation within the treatment",
+        "Enzyme or gommage only",
+        "Enzyme or a cosmetic salicylic gel (no more than 2%)",
+        "Enzyme or a cosmetic salicylic gel (no more than 2%)"
+      ],
+      [
+        "Extractions",
+        "Only ripe blackheads",
+        "Blackheads and whiteheads that come out easily",
+        "Thorough, up to 2 attempts per pore"
+      ],
+      [
+        "Extraction time",
+        "Up to 5 minutes",
+        "Up to 10 minutes",
+        "Up to 15 minutes"
+      ],
+      [
+        "Mask",
+        "Clay on the T-zone only, then a calming mask",
+        "Clay on the oily areas",
+        "Clay on the oily areas"
+      ],
+      [
+        "Interval between treatments",
+        "4 weeks",
+        "3–4 weeks",
+        "3 weeks"
+      ],
+      [
+        "After the treatment",
+        "48 hours with no heat, no make-up until the evening",
+        "24–48 hours with no heat",
+        "24 hours with no heat"
+      ]
+    ],
+    "why": "<b>Why:</b> every squeeze is a small injury. On darker skin a small injury is enough for a dark mark ([[PIH]]) that lasts for months, so there you extract less and wait for the blockages to ripen over the next treatments."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask the client not to squeeze her skin herself for a week before, and not to have facial waxing in the two days before."
+      ],
+      [
+        "Before you start",
+        "Consultation form. Ask about isotretinoin, prescription creams, pregnancy and products with acids at home."
+      ]
+    ],
+    "why": "<b>Why:</b> squeezing at home leaves open wounds, and a prescription cream thins the skin. Both change the plan."
+  },
+  "equipment": [
+    "Oil cleanser and a gentle gel cleanser",
+    "Softening gel (desincrustation), following the manufacturer",
+    "Enzyme exfoliant or gentle gommage",
+    "Magnifying lamp, disposable gloves, gauze, skin antiseptic",
+    "Clay mask and calming mask",
+    "Niacinamide serum, a light non-comedogenic moisturiser and sunscreen SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, forms and mapping",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. Complete the {{form:skin-assessment}} together and mark on the face map where there are blackheads, where there are whiteheads, and whether there are one or more red spots.",
+      "why": "<b>Why map:</b> if there are more than a few red spots, this is already grade 2 and the plan changes. The map also shows her at the next treatment what has improved.",
+      "check": "No large number of red spots, no lumps, no isotretinoin.",
+      "stop": "There are painful lumps or scars: do not extract, and refer to a dermatologist."
+    },
+    {
+      "title": "Double cleanse",
+      "text": "Oil cleanser on dry skin, a short massage and removal, then a gentle gel cleanser. Remove with damp pads, without rubbing.",
+      "why": "<b>Why oil on oily skin:</b> oil dissolves sebum and make-up better than water. It does not block, because you remove it completely with the second cleanse.",
+      "check": "The skin is clean, with nothing left on the jawline or the nose.",
+      "stop": "The cleanser stings: rinse with lukewarm water and switch to a gentler cleanser."
+    },
+    {
+      "title": "Gentle exfoliation",
+      "text": "Enzyme exfoliant or gommage following the table, for the time the manufacturer sets. In the standard column you can use one layer of a cosmetic salicylic gel, not in pregnancy.",
+      "why": "<b>Why:</b> the dead cells over the pore opening are the lid of the blockage. When you remove them, the blockage comes out with less pressure.",
+      "check": "The skin is smooth and not red.",
+      "stop": "Stinging or patchy redness: remove at once with lukewarm water."
+    },
+    {
+      "title": "Softening",
+      "text": "Apply softening gel to the blocked areas only. Over it: a lukewarm towel or steam from a distance, following the column. Leave on according to the manufacturer's instructions.",
+      "why": "<b>Why only on the blockages:</b> the softening gel is an alkaline product (the opposite of acidic), and it softens healthy skin too. There is no reason to irritate clear cheeks.",
+      "check": "With gentle finger pressure, the blockages feel softer.",
+      "stop": "The client says she is too hot: move the steam further away or take off the towel."
+    },
+    {
+      "title": "Selective extractions",
+      "text": "Fingertips wrapped in gauze, gentle pressure on both sides of the pore, downwards and inwards. Only a blockage that comes out easily. After 2 attempts, leave it. Do not pierce the skin with any tool.",
+      "why": "<b>Why selective:</b> a blockage that is not ripe will not come out, and pressure will only push it deeper and start inflammation. It will ripen and come out at the next treatment.",
+      "check": "The blockage comes out whole, and the skin around it is not scratched.",
+      "stop": "Blood, pain, or two squeezes with no result: leave the pore alone."
+    },
+    {
+      "title": "Antiseptic and calming",
+      "text": "Wipe with a gentle skin antiseptic and place a cool compress on the areas you worked on.",
+      "why": "<b>Why:</b> an open pore is a way in for bacteria. Antiseptic prevents a new spot, and cold brings down the redness.",
+      "check": "The redness starts to fade.",
+      "stop": "A bleeding point: press with clean gauze, apply antiseptic and record it."
+    },
+    {
+      "title": "Mask",
+      "text": "Clay on the oily areas until it starts to dry, then remove with lukewarm water. In the stricter column: clay on the T-zone only, followed by a calming mask over the whole face.",
+      "why": "<b>Why not wait for the clay to crack:</b> clay that has dried completely draws water out of the skin and leaves it tight and irritated.",
+      "check": "The clay is still slightly damp when you remove it.",
+      "stop": "Strong tingling or itching: remove at once."
+    },
+    {
+      "title": "Finish and homecare advice",
+      "text": "Niacinamide serum, a light non-comedogenic moisturiser and sunscreen. Explain a simple routine: gentle cleansing twice a day, a salicylic acid product for home as needed (a cosmetic with no more than 2%), moisturiser and sunscreen.",
+      "why": "<b>Why moisturise oily skin too:</b> oily skin that is dried out becomes more irritated and forms more blockages. A light moisturiser also helps the skin tolerate acne products.",
+      "check": "The client knows what to apply in the morning and in the evening, and what not to do."
+    }
+  ],
+  "after": {
+    "items": [
+      "Do not squeeze and do not touch. Squeezing at home leaves marks and scars",
+      "No make-up until the evening, and after that only non-comedogenic products",
+      "No sauna, swimming pool or home exfoliation for 24–48 hours, following the column",
+      "There may be 1–2 spots in the first few days, usually from a blockage that had already started. More than that, or pain and heat: call the salon",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why:</b> the pores that were opened close within a few hours. During that time heat, sweat and make-up block them again."
+  },
+  "doctor": "Refer to a dermatologist when there are painful lumps under the skin ([[cysts]]), scars forming, or acne that has not improved after several months of the right routine. Acne that appears suddenly at an older age together with irregular periods or excess hair needs a medical check. Also refer to a doctor if you suspect infection after the treatment: local heat, pus and pain that is getting worse.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 3–4 weeks, 3–6 treatments, then monthly maintenance (4.20). The results of a home routine show after several weeks to months."
+      ],
+      [
+        "Records you must keep",
+        "The face map with where the blockages are, extraction time, the products and the reaction. A photo in the same lighting, only with written consent."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> in grade 1 improvement is slow. Without the map it is hard for you and for her to see progress, and she may give up on the routine."
+  },
+  "tip": "UK note: UK cosmetics may contain no more than 2% salicylic acid (most products). Any BHA product you use in the salon or recommend for home must stay within that, and its UK safety report should cover professional use. A strong BHA peel (e.g. 14–30%) is not a compliant cosmetic in the UK, so it has no place in this facial. If in doubt, use a non-BHA product. Ask where the blockages are densest. On the forehead it is often hair products or a fringe, on the chin it is a hand that touches. Changing one habit does more than one more extraction.",
+  "glossary": [
+    [
+      "comedones",
+      "Blocked pores. A blackhead is an open blockage that has darkened because the pigment in it has oxidised. A whitehead is a closed blockage under the skin."
+    ],
+    [
+      "desincrustation (softening gel)",
+      "An alkaline product (the opposite of acidic) that softens the hardened sebum inside the pore before extractions."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest, type VI is the darkest."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation or a spot. Common on darker skin and can last for months."
+    ],
+    [
+      "cysts",
+      "Deep, painful lumps under the skin in severe acne. Do not press on them. They are for a dermatologist to treat."
+    ]
+  ],
+  "mistakes": [
+    [
+      "Persisting with a whitehead that will not open",
+      "Two attempts, then leave it. At the next treatment it will be softer."
+    ],
+    [
+      "Scrubbing blackheads",
+      "The black is pigment, not dirt. Soften and extract gently, do not scrub."
+    ],
+    [
+      "Drying oily skin with an alcohol toner",
+      "An alcohol-free toner and a light moisturiser. Drying irritates and makes it worse."
+    ],
+    [
+      "Leaving clay on until it cracks",
+      "Remove it when it starts to dry."
+    ],
+    [
+      "Missing red spots when mapping",
+      "Count them. More than a few spots: move to 4.2."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"We will soften the blockages and take out only what is ready to come out. Whatever does not come out today will come out next time, without injuring your skin.\""
+    ],
+    [
+      "During",
+      "\"Now the extractions, you will feel a little pressure. If it hurts, tell me and I will stop.\""
+    ],
+    [
+      "After",
+      "\"At home, no squeezing, even if you really want to. Gentle cleansing, a light moisturiser and sunscreen, and in a month we will look together at what has changed.\""
+    ]
+  ],
+  "sources": [
+    "DermNet: acne, grades of severity and comedones",
+    "American Academy of Dermatology (AAD): home care for acne",
+    "Israeli Ministry of Health, uniform specification: hygiene in extractions",
+    "Training guides from professional skincare companies (background research, no wording copied)"
+  ],
+  "reviewed": null
+}

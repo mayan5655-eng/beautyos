@@ -1,0 +1,268 @@
+{
+  "id": "04-20-post-acne-maintenance",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.20",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Monthly maintenance facial after acne",
+  "subtitle": "The skin has cleared. Now the aim is for it to stay clear: a gentle cleanse, removing what has built up, a mask, and an organised check of the home routine.",
+  "tags": [
+    "Depth: skin surface only",
+    "50 minutes",
+    "All skin types",
+    "Once a month"
+  ],
+  "purpose": "To prevent acne coming back, catch blockages early, and make sure the home routine still suits the skin.",
+  "glance": [
+    [
+      "Time",
+      "50 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All, including sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Once a month"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "what": {
+    "text": "Acne is a condition that tends to come back. Even after the skin is clear, the pores keep producing small blockages, and a home routine wears down over time. In the maintenance facial you cleanse, remove what has built up over the month, calm the skin, and go through the [[routine check]] together: what she applies, what she has stopped, and what she has started without asking.",
+    "why": "<b>Why it works:</b> a small blockage removed today is a spot that will not appear in two weeks. And the monthly check catches the moment the client stopped her sunscreen or started a product that blocks pores, before the acne comes back."
+  },
+  "suits": [
+    "A client who has finished an acne course (4.1, 4.2, 4.19) and whose skin is clear",
+    "A client who has finished medical treatment for acne, at least six months after the last isotretinoin tablet (acne tablets)",
+    "Oily or combination skin that tends to block",
+    "Every skin tone, including sensitive skin"
+  ],
+  "contra": {
+    "items": [
+      "The acne has come back with many spots: go back to the right protocol (4.2 or 4.3)",
+      "Deep lumps or scarring: refer to a dermatologist",
+      "Isotretinoin tablets for acne now or in the last six months: comfort treatment only, following 4.5",
+      "An active herpes sore, infection, open wound or sunburn: postpone"
+    ],
+    "why": "<b>Why:</b> a maintenance treatment is meant for clear skin. When the acne comes back, it needs the protocol that treats it.",
+    "adapt": [
+      "A prescription topical retinoid for maintenance: no exfoliation and no extractions, following 4.4",
+      "Darker skin (Fitzpatrick IV–VI): the stricter column",
+      "Pregnancy and breastfeeding: allowed in the stricter column, with no salicylic acid and no devices"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group using the [[Fitzpatrick scale]] and how many blockages have built up since the last treatment. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), old acne marks, sensitive skin, pregnancy and breastfeeding.",
+      "m": "Fitzpatrick I–III, few blockages.",
+      "r": "Oily, thick skin where blockages build up quickly."
+    },
+    "rows": [
+      [
+        "Warmth",
+        "Lukewarm towel",
+        "Steam from a distance, briefly",
+        "Steam as needed"
+      ],
+      [
+        "Exfoliation",
+        "Enzyme",
+        "Enzyme",
+        "Enzyme or cosmetic salicylic gel"
+      ],
+      [
+        "Extractions",
+        "Only what is ripe, up to 5 minutes",
+        "Up to 10 minutes",
+        "Up to 10 minutes"
+      ],
+      [
+        "Mask",
+        "Calming",
+        "By skin type",
+        "Clay on the T-zone"
+      ],
+      [
+        "Massage",
+        "Light",
+        "Medium",
+        "Medium"
+      ],
+      [
+        "Interval",
+        "4–6 weeks",
+        "4 weeks",
+        "3–4 weeks"
+      ]
+    ],
+    "why": "<b>Why still take care with darker skin:</b> even on clear skin, hard squeezing leaves a mark ([[PIH]]) that takes months to fade. Maintenance should not create new marks."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her to bring all the products she uses, or a photo of them."
+      ],
+      [
+        "Before you start",
+        "The consultation form. Ask about changes: medicines, the contraceptive pill, pregnancy, stress, the season."
+      ]
+    ],
+    "why": "<b>Why all the products:</b> in the routine check you want to see what is really on the shelf, not what she remembers."
+  },
+  "equipment": [
+    "Gentle cleanser and oil cleanser",
+    "Enzyme exfoliant, softening gel",
+    "Gloves, gauze, skin antiseptic",
+    "Clay mask and calming mask",
+    "Niacinamide serum, light moisturiser, sunscreen SPF 30 or higher",
+    "Printed routine card"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and comparison",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. On the {{form:skin-assessment}}, compare with the diagram from the last treatment: how many blockages, and whether there are new spots and where.",
+      "why": "<b>Why compare:</b> a small change from month to month is an early warning. Three new spots in the same place are a clue to the cause.",
+      "check": "The skin is clear or has a few blockages.",
+      "stop": "Many new spots: switch to the right acne protocol."
+    },
+    {
+      "title": "Cleansing and exfoliation",
+      "text": "Double cleanse and exfoliation as in the table.",
+      "why": "<b>Why exfoliate clear skin too:</b> it prevents dead cells building up over the pore openings.",
+      "check": "The skin is smooth.",
+      "stop": "Burning: remove it."
+    },
+    {
+      "title": "Softening and extractions",
+      "text": "Softening gel and warmth as in the table, gentle extraction of what is ripe, up to 2 attempts. Then antiseptic.",
+      "why": "<b>Why only what is ripe:</b> on skin that has cleared there is no reason to go looking. What is ripe comes out, what is not waits for next time.",
+      "check": "The blockages came out easily.",
+      "stop": "Blood or pain: leave it."
+    },
+    {
+      "title": "Mask and massage",
+      "text": "A mask as in the table, and during or after the mask a facial massage at the pressure in the table.",
+      "why": "<b>Why massage now:</b> on skin with no active inflammation massage is safe, brings blood to the surface, and gives the client the experience of a treatment and not only a cleanse.",
+      "check": "The client is relaxed.",
+      "stop": "Redness or a spot in an area: skip that area."
+    },
+    {
+      "title": "Finish",
+      "text": "Niacinamide, light moisturiser and sunscreen.",
+      "why": "<b>Why:</b> these are the three parts of the routine that keeps the skin clear.",
+      "check": "The skin is calm."
+    },
+    {
+      "title": "Routine check",
+      "text": "Go through the products she brought. Three questions: what have you stopped? What have you started? What do you do when a spot appears? Update the routine card, and take out anything that blocks pores, is fragranced or is drying. Do not take out a prescription product: if it is drying, she tells the doctor who prescribed it.",
+      "why": "<b>Why three questions:</b> they catch most of the reasons acne comes back: stopping sunscreen, a new product that blocks pores, and squeezing at home.",
+      "check": "The card is up to date, and she knows what has changed."
+    }
+  ],
+  "after": {
+    "items": [
+      "Do not squeeze",
+      "No heavy make-up until the evening",
+      "No sauna or heat for 24 hours",
+      "Keep to the routine on the card, and ask before adding a new product",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why ask before a new product:</b> one product that blocks pores is enough to bring blockages back within a few weeks."
+  },
+  "doctor": "Refer to a dermatologist when the acne comes back with lumps ([[cysts]]) or scarring, or comes back strongly despite a correct routine. Acne that suddenly comes back with irregular periods or excess hair needs investigating. A spot that has changed in colour, shape or size: refer.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Once a month, and every 4–6 weeks for sensitive or darker skin."
+      ],
+      [
+        "Records you must keep",
+        "The comparison diagram, what was extracted, and what changed in the routine. Every three months: a photo in the same lighting, only with written consent."
+      ]
+    ],
+    "why": "<b>Why a photo every three months:</b> you only see slow change when you compare photos."
+  },
+  "tip": "Let the client choose the mask in the maintenance facial. After months of acne treatments with restrictions, this small choice turns the treatment into something she looks forward to, and she keeps coming.",
+  "glossary": [
+    [
+      "routine check",
+      "An organised review of the products the client uses at home: what she has stopped, what she has started, and what needs to go."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation or squeezing."
+    ],
+    [
+      "cysts",
+      "Painful, deep lumps in severe acne. They are for a dermatologist to treat."
+    ]
+  ],
+  "mistakes": [
+    [
+      "Forcing out blockages because something has to come out",
+      "Remove only what is ripe."
+    ],
+    [
+      "Skipping the routine check",
+      "It is the part that prevents the acne coming back."
+    ],
+    [
+      "Adding products at every treatment",
+      "First take out what is doing harm."
+    ],
+    [
+      "Continuing maintenance when the acne has come back",
+      "Go back to the acne protocol."
+    ],
+    [
+      "Skipping the diagram",
+      "Without a comparison you do not see an early return."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Your skin is clear, now we keep it that way. We will remove what has built up this month and go through what you are using together.\""
+    ],
+    [
+      "During",
+      "\"Today we can have a longer massage, there is no inflammation in the skin.\""
+    ],
+    [
+      "After",
+      "\"Before you buy a new product, send me a photo. That way we avoid the one product that brings it all back.\""
+    ]
+  ],
+  "sources": [
+    "DermNet: acne as a chronic condition and preventing relapse",
+    "American Academy of Dermatology (AAD): home routine for acne",
+    "Training manuals from professional skincare companies: maintenance treatments and home plans (background research, no wording copied)"
+  ],
+  "reviewed": null
+}

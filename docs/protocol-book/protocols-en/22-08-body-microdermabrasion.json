@@ -1,0 +1,321 @@
+{
+  "id": "22-08-body-microdermabrasion",
+  "chapter": 22,
+  "chapterTitle": "Body devices and contouring",
+  "number": "22.8",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Body microdermabrasion",
+  "subtitle": "Mechanical exfoliation with a body head and suction, for rough elbows, knees and arms. One or two passes on stretched skin, away from veins, moles and thin areas.",
+  "tags": [
+    "Depth: top layer only",
+    "30–45 minutes",
+    "All skin tones, darker skin in the stricter column",
+    "Course"
+  ],
+  "what": {
+    "text": "In [[microdermabrasion]] a diamond tip or a stream of crystals exfoliates the [[stratum corneum]], and suction removes what has been exfoliated. On the body you use a large body head and work on thick, rough areas: elbows, knees, the outer arms and [[keratosis pilaris]]. For the face see chapter 8; here it is the body only.",
+    "why": "<b>Why it works:</b> the skin on the elbows and knees is thick and builds up dead cells, so it looks grey and rough. Controlled mechanical exfoliation removes this layer, and moisturiser applied afterwards is absorbed better. It exfoliates only the top layer, so the result lasts only with moisturising at home."
+  },
+  "suits": [
+    "Thick, rough, grey elbows and knees",
+    "Rough bumps on the arms and thighs ([[keratosis pilaris]])",
+    "Dull body skin before an event, when there is at least a week until the event",
+    "Darker skin only in the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no body device treatments. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "An open wound, infection, rash, active eczema or psoriasis, sunburn or herpes in the area, or inflamed acne in the area",
+      "[[varicose veins]], broken capillaries or [[phlebitis]] in the area: do not go over them",
+      "Blood-thinning medicine or a clotting disorder: a risk of bruising",
+      "[[isotretinoin (e.g. Roaccutane)]] (acne tablets) in the last six months, or prescription retinoids on the area",
+      "Diabetes that is not under control, or diabetes with wounds that heal slowly",
+      "Waxing, shaving or an acid peel on the area in the last two days",
+      "A fresh tan or self-tan on the area",
+      "A mole, lesion or spot that has changed: do not go over it, and refer her to her GP",
+      "A tendency to raised scars (keloids)",
+      "An infectious blood-borne disease (such as viral hepatitis) or a weakened immune system",
+      "Under 18"
+    ],
+    "why": "<b>Why:</b> the device abrades and applies suction. On damaged, inflamed or thin skin it opens a wound. Over veins and capillaries the suction breaks blood vessels. And skin that has just been waxed or had acid is skin that has already been exfoliated, and another layer opens it up.",
+    "adapt": [
+      "Darker skin ([[Fitzpatrick scale]] IV–VI): the stricter column. Rubbing and friction trigger a dark mark ([[PIH]])",
+      "Diabetes under control: the stricter column, and check the skin beforehand (wounds, cracks)",
+      "Dark elbows and knees: explain that the darkness will not go away, and that the aim is a smoother texture"
+    ]
+  },
+  "adjust": {
+    "intro": "On most of the body the skin is thick, but in areas such as the inner arm it is very thin. Decide on the group by the [[Fitzpatrick scale]], the thickness of the skin in the area and what came up in the {{form:devices}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI) or skin prone to marks, thin skin, diabetes under control, irritated keratosis pilaris, first time.",
+      "m": "Fair to medium skin (Fitzpatrick I–III), thick elbows and knees.",
+      "r": "Very thick skin on the knees and elbows that has had microdermabrasion with no reaction."
+    },
+    "rows": [
+      [
+        "Head or crystals",
+        "The manufacturer's gentlest body head",
+        "Body head, per the manufacturer",
+        "Body head, per the manufacturer"
+      ],
+      [
+        "Suction at the first treatment",
+        "The lowest",
+        "Low, per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Passes",
+        "One pass",
+        "One to two",
+        "Two, the second at right angles to the first"
+      ],
+      [
+        "Endpoint",
+        "Very slight pinkness",
+        "Even pinkness",
+        "Even pinkness, no more"
+      ],
+      [
+        "Inner arm",
+        "Skip",
+        "Gentle head, one pass",
+        "Gentle head, one pass"
+      ],
+      [
+        "Behind the knee",
+        "Skip",
+        "Skip",
+        "Skip"
+      ],
+      [
+        "Sun and season",
+        "Autumn and winter preferred, area kept covered",
+        "SPF on an exposed area",
+        "SPF on an exposed area"
+      ],
+      [
+        "Interval in the course",
+        "Two weeks",
+        "One to two weeks",
+        "One to two weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> on darker skin strong friction leaves a dark mark that lasts for months. On thin skin a second pass opens the skin. So in the stricter column it is one pass, and you stop at slight pinkness. The settings always follow the manufacturer and your training."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her not to wax, shave or exfoliate the area for two days beforehand, and not to come with a fresh tan or self-tan."
+      ],
+      [
+        "Before you start",
+        "Go through the {{form:devices}} and the {{form:body}} together, and check the area in good light: wounds, moles, veins."
+      ]
+    ],
+    "why": "<b>Why no waxing beforehand:</b> waxing also removes a layer of cells. Exfoliating again in the same week damages the skin."
+  },
+  "equipment": [
+    "Microdermabrasion device with a body head the manufacturer approves",
+    "Gentle body cleanser and a towel for drying",
+    "Filters and single-use or disinfected heads, per the manufacturer",
+    "Body moisturiser, preferably with urea or lactic acid at a cosmetic strength",
+    "Disposable gloves"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "body",
+    "devices"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and consent",
+      "text": "The client fills in the {{form:general}}, the {{form:body}} and the {{form:devices}}. You go through the \"when not to treat\" list together, question by question. Also ask about waxing, shaving, exfoliation and self-tan on the area in the last few days. The client signs the {{form:treatment-consent}}.",
+      "why": "<b>Why every time:</b> a clot, surgery, a pregnancy or a new medicine can appear between one treatment and the next. A regular client will not always mention it herself.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the list applies, she is pregnant or breastfeeding, or she is not sure and does not want to answer."
+    },
+    {
+      "title": "Checking the area",
+      "text": "In good light: wounds, cracks, moles, [[varicose veins]] and capillaries. Make a mental note of what you will work around.",
+      "why": "<b>Why now:</b> once the device is on the skin it is hard to see a small mole or fine capillaries.",
+      "check": "There is a clear map of where you work and what you work around.",
+      "stop": "A mole that has changed, a wound or a rash: do not work on the area, and refer as needed."
+    },
+    {
+      "title": "Cleansing and drying",
+      "text": "Cleanse the area with a gentle cleanser and dry it thoroughly, as the manufacturer specifies for your head.",
+      "why": "<b>Why dry:</b> a diamond head on wet or oily skin glides unevenly, and works one part of the area harder than another.",
+      "check": "The skin is clean and dry.",
+      "stop": "The skin is irritated after cleansing: do not continue."
+    },
+    {
+      "title": "Checking the device",
+      "text": "Check that the cable, handle, body head and filter are intact, clean and disinfected, and that the intensity is at zero before you switch on. Choose the settings according to the manufacturer's instructions and your training, and at a first treatment start from the lowest.",
+      "why": "<b>Why intensity at zero:</b> switching on at high suction when the head is already on the skin gives a strong, sudden pull, and the client will be startled.",
+      "check": "The device is working properly and the intensity is at zero.",
+      "stop": "A torn cable, a cracked head, or a device that heats up or makes an unusual noise: do not use it."
+    },
+    {
+      "title": "First pass on stretched skin",
+      "text": "One hand stretches the skin, and the head moves in parallel lines with a continuous, even movement, in straight lines. Lift off at the end of each line. Never stop in one spot. On the elbow and knee, the client bends slightly so that the skin is stretched.",
+      "illustration": "device-stretch.svg",
+      "why": "<b>Why stretched:</b> lax skin is drawn into the head by the suction, and that leaves a mark. A head that stays in one spot exfoliates too much there.",
+      "check": "Slight, even pinkness in the area.",
+      "stop": "Small blood spots, patchy redness or pain: stop on that area."
+    },
+    {
+      "title": "Second pass, only as the table says",
+      "text": "In the standard or less strict column, and only if the skin is evenly pink after the first pass, go over it again at right angles to the first direction. In the stricter column there is no second pass.",
+      "why": "<b>Why at right angles:</b> this covers the whole area evenly, without going back over the same line.",
+      "check": "Even pink, not red.",
+      "stop": "The redness builds quickly: skip the second pass."
+    },
+    {
+      "title": "Moisturising",
+      "text": "Wipe off any residue with a damp towel, and apply body moisturiser. On an area exposed to the sun, add sunscreen.",
+      "why": "<b>Why moisturise straight away:</b> after exfoliation the skin loses water faster. Moisturising now prevents a tight, itchy feeling.",
+      "check": "The skin is soft, slightly pink and calm.",
+      "stop": "The cream stings: rinse it off and apply a simple cream with no active ingredients."
+    },
+    {
+      "title": "Cleaning the device and record keeping",
+      "text": "Switch the device off. Clean and disinfect the heads and cables according to the manufacturer's instructions, and put single-use items in the bin. Record on the client record: the areas, the head, the suction, the number of passes, and how the skin responded.",
+      "why": "<b>Why record it:</b> at the next treatment you will know where to continue from, and if there is a complaint, the record protects you.",
+      "check": "The equipment is clean and ready for the next client, and the record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "Slight pinkness for up to a day or two is expected",
+      "Three days: no exfoliation, acids, waxing or self-tan on the area",
+      "Moisturiser twice a day",
+      "Sunscreen on an exposed area, and no sunbathing for two weeks",
+      "Do not scratch or pick"
+    ],
+    "why": "<b>Why no tanning:</b> freshly exfoliated skin is more sensitive to the sun, and on darker skin, sun after exfoliation is the main cause of marks."
+  },
+  "doctor": "An open wound, a blister, pus, spreading redness or pain that is getting worse: refer her to her GP, or to NHS 111 if it is urgent. A dark mark that appears and has not faded after a few weeks: refer her to her GP. Very itchy bumps that do not improve: this may not be [[keratosis pilaris]], so refer her to her GP or a dermatologist.",
+  "series": {
+    "cards": [
+      [
+        "Course",
+        "Every one to two weeks following the table, as a short course, then moisturising at home and maintenance as needed."
+      ],
+      [
+        "At home",
+        "A cream with urea or lactic acid at a cosmetic strength between treatments (see 21.16 and 21.15)."
+      ]
+    ],
+    "why": "<b>Records required:</b> the head, the suction, the number of passes, the areas you worked around and the skin's reaction."
+  },
+  "tip": "Show the client how to apply cream to the elbow while it is bent, not straight. When it is bent the skin stretches and the cream gets into the creases, which is exactly where the roughness builds up.",
+  "glossary": [
+    [
+      "microdermabrasion",
+      "Mechanical exfoliation of the top layer of the skin with a diamond tip or crystals, with suction that removes what has been exfoliated."
+    ],
+    [
+      "stratum corneum",
+      "The top layer of the skin: flat, dead cells that are replaced all the time. When they build up, the skin looks rough and dull."
+    ],
+    [
+      "keratosis pilaris",
+      "Small, rough bumps on the arms and thighs, from plugs of keratin in the hair openings. It is harmless and not contagious."
+    ],
+    [
+      "varicose veins",
+      "Widened, raised, twisting veins on the legs. Do not press, apply suction or heat over them."
+    ],
+    [
+      "phlebitis",
+      "An inflamed vein near the surface: a red, hot, painful line along the leg. Refer her to her GP."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "A prescription medicine for severe acne. It thins the skin and slows healing for up to six months after stopping."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and rarely burns."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, heat or friction that was too strong. Common on darker skin and can last for months."
+    ]
+  ],
+  "purpose": "To smooth rough elbows, knees and arms with controlled mechanical exfoliation, without harming thin skin, veins or darker skin.",
+  "sources": [
+    "Instructions from microdermabrasion manufacturers: contraindications, stretched skin, a head that never stops, a second pass at right angles, and an endpoint of even pinkness",
+    "NSW Health (New South Wales, Australia) fact sheet on microdermabrasion (2026): single-use heads, not on damaged skin",
+    "DermNet on isotretinoin: no exfoliation during treatment and after it",
+    "Ministry of Health uniform specification for beauty treatment businesses (Israel), item 1.4a: hygiene, disinfection and single-use equipment",
+    "Trivedi et al. 2017, Dermatologic treatments in pregnancy and lactation (PMC5418954)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "30–45 minutes"
+    ],
+    [
+      "Depth",
+      "Top layer only"
+    ],
+    [
+      "Skin types",
+      "All skin tones, darker skin in the stricter column"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "Every one to two weeks, as a course"
+    ],
+    [
+      "Level",
+      "Certified for the device"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Going over the inner arm as you would the elbow",
+      "Thin skin: a gentle head and one pass, or skip it."
+    ],
+    [
+      "Working on a straight knee",
+      "The client bends slightly, and the skin is stretched."
+    ],
+    [
+      "A second pass on darker skin",
+      "In the stricter column, one pass only."
+    ],
+    [
+      "Promising that dark elbows will lighten",
+      "The aim is a smooth texture, not colour."
+    ],
+    [
+      "Sending her home without moisturiser",
+      "Without cream at home the roughness comes back quickly."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"You will feel something like gentle sanding with suction. If it stings or hurts, tell me.\""
+    ],
+    [
+      "During",
+      "\"Bend your knee a little, that stretches the skin and I can work more gently.\""
+    ],
+    [
+      "After",
+      "\"Cream twice a day, including when your elbow is bent. Three days with no exfoliation and no self-tan here.\""
+    ]
+  ]
+}

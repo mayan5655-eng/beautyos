@@ -1,0 +1,291 @@
+{
+  "id": "04-18-extended-oil-balance",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.18",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Extended oil-balancing facial",
+  "subtitle": "For very oily, congested skin. Four core steps in every treatment, and four more that you choose according to what the skin needs today. Up to an hour and forty minutes.",
+  "tags": [
+    "Depth: skin surface only",
+    "70–100 minutes",
+    "Oily skin",
+    "Every 3–4 weeks"
+  ],
+  "purpose": "To deep-cleanse very oily skin in one long treatment, and adapt it each time to the condition of the skin without changing the base.",
+  "glance": [
+    [
+      "Time",
+      "70–100 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Very oily, not sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "what": {
+    "text": "The treatment is built from modules. Four [[core steps]]: cleansing, exfoliation, a balancing serum and a finishing cream with sun protection. And four [[optional steps]]: softening and extractions, an active mask under a cover, a targeted serum, and eye care. At each treatment you decide from the assessment which optional steps go in. This is the long version of 4.15.",
+    "why": "<b>Why modules:</b> very oily skin changes from month to month, with the season, hormones and stress. A fixed base keeps the result, and the choice lets you treat what is there today, without adding steps the skin does not need."
+  },
+  "suits": [
+    "Very oily, shiny skin with large pores and many blockages",
+    "Thick skin that does not respond to a standard one-hour treatment",
+    "Men with oily skin and a blocked beard area (shave at least 24 hours before)",
+    "A client who wants a long, pampering treatment once a month"
+  ],
+  "contra": {
+    "items": [
+      "Active acne with many inflamed spots: not suitable. Work following 4.2 or 4.3",
+      "Deep lumps or scarring: refer to a dermatologist",
+      "Isotretinoin tablets for acne now or in the last six months, or a prescription acne cream or gel: no",
+      "An active herpes sore, infection, open wound or sunburn: postpone",
+      "Sensitive skin or rosacea: not suitable"
+    ],
+    "why": "<b>Why not with active acne:</b> a long treatment with heat, extractions and a mask under a cover heats and irritates the skin. With inflamed spots it spreads bacteria.",
+    "adapt": [
+      "Pregnancy and breastfeeding: only after a conversation. The four core steps with an enzyme exfoliant, and of the optional steps only softening with a lukewarm towel and gentle extractions. No salicylic acid, no azelaic acid, no devices and no cover",
+      "Darker skin (Fitzpatrick IV–VI): the stricter column",
+      "Facial waxing: not in the same week"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group using the [[Fitzpatrick scale]] and how thick the skin is. The optional steps are decided afresh at each treatment. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), pregnancy and breastfeeding, first treatment, oily but dehydrated skin.",
+      "m": "Fitzpatrick I–III, oily skin with blockages.",
+      "r": "Very oily, thick skin that has already had this treatment with no reaction."
+    },
+    "rows": [
+      [
+        "Exfoliation (core)",
+        "Enzyme",
+        "Enzyme",
+        "Enzyme, or cosmetic salicylic gel (in the UK no more than 2% in a face product)"
+      ],
+      [
+        "Warmth (optional)",
+        "Lukewarm towel (3.7)",
+        "Steam from a distance, briefly, following 3.6",
+        "Steam following 3.6"
+      ],
+      [
+        "Extractions (optional)",
+        "Up to 10 minutes",
+        "Up to 15 minutes",
+        "Up to 15 minutes"
+      ],
+      [
+        "Active mask (optional)",
+        "Calming mask, no cover",
+        "Purifying gel mask under a cover, a short time",
+        "Purifying gel mask under a cover, as the manufacturer directs"
+      ],
+      [
+        "Targeted serum (optional)",
+        "Niacinamide or azelaic acid. In pregnancy and breastfeeding: niacinamide only",
+        "Niacinamide, azelaic acid",
+        "Niacinamide, azelaic acid or cosmetic salicylic"
+      ],
+      [
+        "Total length",
+        "Up to 70 minutes",
+        "Up to 90 minutes",
+        "Up to 100 minutes"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "3–4 weeks",
+        "3 weeks"
+      ]
+    ],
+    "why": "<b>Why the treatment is shorter in the stricter column:</b> every extra step is another small irritation. On darker skin they add up to a mark ([[PIH]]), so you keep to the core steps and a few optional ones."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Explain that this is a long treatment. Ask her not to squeeze for a week before and not to have facial waxing."
+      ],
+      [
+        "Before you start",
+        "The consultation form. Ask about medicines, pregnancy, and what has changed in her skin since last time."
+      ]
+    ],
+    "why": "<b>Why ask what has changed:</b> it decides today's optional steps."
+  },
+  "equipment": [
+    "Oil cleanser and gel cleanser",
+    "Enzyme exfoliant, softening gel, steamer or towels",
+    "Gloves, gauze, skin antiseptic, magnifying lamp",
+    "Purifying gel mask, cling film, calming mask",
+    "Balancing serum (niacinamide), targeted serum, light eye gel",
+    "Light moisturising gel, light sunscreen SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and choosing the steps",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}, and you complete the {{form:skin-assessment}}. After the assessment, mark on the record card which of the four optional steps go in today, and tell the client roughly how long it will take.",
+      "why": "<b>Why mark it in advance:</b> a long treatment without a plan stretches by itself. When the choice is written down, it is also on record for next time.",
+      "check": "No large number of inflamed spots, and there is a written plan.",
+      "stop": "Active acne, lumps or rosacea: not suitable, switch to the right protocol."
+    },
+    {
+      "title": "Core 1: double cleanse",
+      "text": "An oil cleanser, then a gel cleanser. Remove with damp pads.",
+      "why": "<b>Why double:</b> on very oily skin a single cleanse leaves a layer of oil that blocks everything that comes after it.",
+      "check": "The skin is clean and not shiny."
+    },
+    {
+      "title": "Core 2: exfoliation",
+      "text": "Exfoliation as in the table, for the manufacturer's time. In pregnancy and breastfeeding, do not use salicylic gel.",
+      "why": "<b>Why it is a core step:</b> in oily skin the dead cells stick to the oil and close the pores. Without this step, nothing else gets in.",
+      "check": "The skin is smooth.",
+      "stop": "Burning or patchy redness: remove at once."
+    },
+    {
+      "title": "Optional: softening and extractions",
+      "text": "Softening gel, warmth as in the table, extractions with gauze, up to 2 attempts per pore, then antiseptic.",
+      "why": "<b>Why optional and not core:</b> when there are not many blockages, extractions only irritate. Extract when there is something to extract.",
+      "check": "The blockages come out easily.",
+      "stop": "Blood or pain: leave it."
+    },
+    {
+      "title": "Optional: active mask",
+      "text": "A purifying gel mask on the oily areas, with cling film over it for the time in the table. In the stricter column: a calming mask with no cover. Then a short calming mask over the whole face.",
+      "why": "<b>Why a cover:</b> the cover keeps in moisture and gentle warmth, and the mask softens what is left in the pores. On darker skin this warmth is unnecessary.",
+      "check": "The cover does not cover the nose and mouth.",
+      "stop": "She is too hot, stinging or redness: remove the cover."
+    },
+    {
+      "title": "Core 3: balancing serum, and optional: targeted serum",
+      "text": "Niacinamide serum over the whole face. If chosen: a targeted serum as in the table on areas with blockages or marks.",
+      "why": "<b>Why niacinamide is a core step:</b> it helps balance oil and strengthens the skin barrier, and almost everyone tolerates it.",
+      "check": "The serum absorbs with no burning."
+    },
+    {
+      "title": "Optional: eyes",
+      "text": "A light, cool eye gel, with light tapping from the inner corner outwards.",
+      "why": "<b>Why here:</b> in a long treatment the client lies down for a long time, and the area gets puffy. A cool gel refreshes it.",
+      "check": "The gel does not get into the eyes."
+    },
+    {
+      "title": "Core 4: moisture and protection",
+      "text": "Light moisturising gel and light sunscreen. Explain a basic home routine and what to do in the coming week.",
+      "why": "<b>Why it is a core step for oily skin too:</b> light moisture stops the skin reacting to cleansing with more oil, and sunscreen protects skin that has been exfoliated.",
+      "check": "She knows what to apply and which steps were done today."
+    }
+  ],
+  "after": {
+    "items": [
+      "No heavy make-up until the evening",
+      "No sauna or sweaty exercise for 24–48 hours",
+      "Do not squeeze",
+      "Cleanse twice a day, light moisturising gel",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why:</b> after a long treatment with extractions, the pores are open and the skin is sensitive to heat and friction for a few hours."
+  },
+  "doctor": "Refer to a dermatologist when there are deep lumps ([[cysts]]), scarring, or very oily skin that has appeared suddenly with acne, irregular periods or excess hair. Redness or burning that has not passed within 48 hours, or suspected infection: refer.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 3–4 weeks. When the skin is balanced, you can move to the shorter 4.15."
+      ],
+      [
+        "Records you must keep",
+        "Which optional steps were done, the extraction time, the cover time, the products and the reaction."
+      ]
+    ],
+    "why": "<b>Why record the steps:</b> at the next treatment you see what worked and what can be dropped."
+  },
+  "tip": "With very oily skin it is tempting to do everything every time. In practice, the best treatments are the ones where you chose two of the four optional steps and did them slowly. Longer does not always mean better.",
+  "glossary": [
+    [
+      "core steps",
+      "Four steps done at every treatment: cleansing, exfoliation, balancing serum, moisture and protection."
+    ],
+    [
+      "optional steps",
+      "Four steps chosen according to the assessment: softening and extractions, active mask, targeted serum, eyes."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation."
+    ],
+    [
+      "cysts",
+      "Painful, deep lumps in severe acne. They are for a dermatologist to treat."
+    ]
+  ],
+  "mistakes": [
+    [
+      "Doing all eight steps every time",
+      "Choose according to what the skin needs today."
+    ],
+    [
+      "A warm cover on darker skin",
+      "In the stricter column, no cover."
+    ],
+    [
+      "Skipping moisture because the skin is oily",
+      "A light moisturising gel is a core step."
+    ],
+    [
+      "A long treatment on active acne",
+      "Not suitable. 4.2 or 4.3."
+    ],
+    [
+      "Not telling the client how long it will take",
+      "Say in advance how long today will take."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Today there are four fixed steps, and I have chosen two more based on what I saw in your skin. We will finish in about an hour and a half.\""
+    ],
+    [
+      "During",
+      "\"Now a mask under cling film. If it is hot or uncomfortable, tell me and I will take it off.\""
+    ],
+    [
+      "After",
+      "\"No exercise and no heavy make-up today. At home, cleanse twice a day and use a moisturising gel, no more.\""
+    ]
+  ],
+  "sources": [
+    "Modular professional protocol for oily skin: four core steps and four optional steps (background research, no wording copied)",
+    "Training manuals from professional skincare companies: softening, extractions and a mask under a cover",
+    "DermNet: oily skin and acne"
+  ],
+  "reviewed": null
+}

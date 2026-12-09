@@ -1,0 +1,273 @@
+{
+  "id": "14-09-post-summer-reset",
+  "chapter": 14,
+  "chapterTitle": "Before events, through the seasons and after procedures",
+  "number": "14.9",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "After summer: resetting tone and hydration",
+  "subtitle": "Dull, dry, uneven skin after summer: a gentle peel, hydration and cosmetic brighteners. Start only when the tan has faded and the skin is not burned.",
+  "tags": [
+    "Depth: skin surface only",
+    "60 minutes",
+    "Most skin types",
+    "A series in autumn"
+  ],
+  "what": {
+    "text": "An autumn treatment that brings back radiance and hydration. You remove dead cells with a gentle peel, hydrate, and bring in [[cosmetic brighteners]] such as niacinamide, vitamin C and azelaic acid. It is also the time to compare with the spring photos and check for new marks.",
+    "why": "<b>Why it works:</b> after a summer of sun, sea and air conditioning, the top layer thickens and dries, and the skin looks dull. A gentle peel removes it, and hydration puts water back. Cosmetic brighteners work slowly, over weeks and months, so you start in autumn and not before a holiday."
+  },
+  "suits": [
+    "Dull, dry skin after summer, once the tan has faded",
+    "Marks that darkened over the summer, after they have been checked",
+    "A client who had 14.8 in spring",
+    "Darker skin, in the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "A fresh tan or sunburn: postpone until the tan has faded. A peel on tanned skin irritates and leaves marks",
+      "A mark that is new, changing, bleeding or has an irregular border: do not treat it, and refer her to her GP",
+      "A rough, scaly patch that does not go away: refer her to her GP",
+      "An infection, an open wound, an active herpes sore or an unexplained rash: do not treat the area, and refer her to her GP",
+      "Isotretinoin (e.g. Roaccutane) now or in the last six months: no peel"
+    ],
+    "why": "<b>Why:</b> at the end of summer you see marks that were not there in spring. Most are cosmetic, but a mark that is changing needs a doctor's eye before any brightening treatment.",
+    "adapt": [
+      "Pregnancy and breastfeeding: only after a conversation. No acids and no devices. A gentle enzyme only after a conversation and testing, followed by moisture and a gentle brightener such as niacinamide",
+      "Melasma: no heat, and only gentle brighteners",
+      "Sensitive skin: an enzyme instead of an acid"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide on the group by the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, the stricter column. The first treatment in autumn always starts at the gentle end.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), melasma, a tendency to marks after spots, sensitive skin, pregnancy and breastfeeding.",
+      "m": "Fair to medium skin with sun spots, with no sensitivity.",
+      "r": "Thick, oily skin that has had a gentle peel with you with no reaction."
+    },
+    "rows": [
+      [
+        "How long after tanning",
+        "Only when the tan has completely faded",
+        "When the tan has faded, and at least two weeks after strong sun",
+        "When the tan has faded, and at least two weeks after strong sun"
+      ],
+      [
+        "Peel",
+        "A gentle enzyme",
+        "An enzyme or a gentle acid (lactic or mandelic), after testing. In pregnancy and breastfeeding: enzyme only, after a conversation",
+        "A gentle acid she already knows"
+      ],
+      [
+        "Heat",
+        "None",
+        "A short lukewarm towel",
+        "A short warm towel"
+      ],
+      [
+        "Brightener",
+        "Niacinamide or azelaic acid at a cosmetic strength. In pregnancy and breastfeeding: niacinamide only",
+        "By the type of mark",
+        "By the type of mark"
+      ],
+      [
+        "Number of treatments",
+        "3–4, every 3–4 weeks",
+        "3–4, every 3–4 weeks",
+        "3–4, every 3 weeks"
+      ],
+      [
+        "Sun protection",
+        "Every morning, tinted",
+        "Every morning",
+        "Every morning"
+      ]
+    ],
+    "why": "<b>Why:</b> skin that is still tanned reacts to a peel with marks, especially darker skin, where irritation leaves [[PIH]]. A gentle acid with a large molecule, or an enzyme, works more slowly and with less irritation."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask when she was last in strong sun, and whether the tan is still visible."
+      ],
+      [
+        "A week before",
+        "The client stops home peels and scrubs. Retinol as you agreed in 2.8."
+      ]
+    ],
+    "why": "<b>Why:</b> skin that is tanned or has been exfoliated at home does not have a salon peel in the same week."
+  },
+  "equipment": [
+    "A gentle cleanser and pads",
+    "An enzyme exfoliant or a gentle acid, and a neutraliser as the manufacturer directs",
+    "A serum with [[cosmetic brighteners]]",
+    "A calming mask and a hydrating mask",
+    "A moisturiser and sunscreen SPF 30 or higher, tinted and untinted",
+    "A camera and fixed lighting"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Talk, forms and assessment",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. Complete the {{form:skin-assessment}} together, and compare with the spring photos if there are any.",
+      "why": "<b>Why compare:</b> a mark that was not there in spring, or has grown, needs attention before you brighten it.",
+      "check": "The tan has faded, and there is no suspicious mark.",
+      "stop": "A fresh tan, a burn or a changing mark: not today. Refer her to her GP if needed."
+    },
+    {
+      "title": "Cleansing",
+      "text": "A gentle [[double cleanse]], removed without rubbing.",
+      "why": "<b>Why:</b> water-resistant sunscreen and summer make-up leave layers that block the peel.",
+      "check": "The skin is completely clean."
+    },
+    {
+      "title": "Gentle peel",
+      "text": "A peel as in the table, starting with the shortest time. Neutralise an acid as the manufacturer directs. For details see chapters 6 and 7.",
+      "why": "<b>Why start short:</b> after summer it is hard to know how thin or irritated the skin is. Start low and go up at the next treatment.",
+      "check": "Slight, even redness at most.",
+      "stop": "Strong burning, whitening of the skin ([[frost]]) or patchy redness in some places: remove or neutralise at once."
+    },
+    {
+      "title": "Brightener and moisture",
+      "text": "A brightening serum as in the table, with a hydrating mask over it.",
+      "why": "<b>Why together:</b> a brightener on dry skin irritates. With moisture it is better tolerated.",
+      "check": "The skin is soft and does not sting.",
+      "stop": "Tingling that is getting stronger: remove the serum."
+    },
+    {
+      "title": "Finish and protection",
+      "text": "A moisturiser and sunscreen. In the stricter column, tinted.",
+      "why": "<b>Why in autumn too:</b> the sun can still be strong in autumn, and skin after a peel is more sensitive to it.",
+      "check": "The skin is protected."
+    },
+    {
+      "title": "Plan and photo",
+      "text": "Book 3–4 treatments as in the table, and one brightener for home (24.4). A photo in the same lighting, only with consent.",
+      "why": "<b>Why a series:</b> brighteners work slowly. One treatment brings back radiance. A change in tone, if there is one, shows only after a series.",
+      "check": "There is a plan and a photo."
+    }
+  ],
+  "after": {
+    "items": [
+      "No home peel or scrub for a few days",
+      "Retinol only when the skin is completely calm, according to her timetable",
+      "Sunscreen every morning",
+      "One brightener at home, as advised",
+      "Gentle flaking over the next few days: do not peel it off with your fingers"
+    ],
+    "why": "<b>Why:</b> autumn is a good time for brightening because the sun is weaker. But in autumn too, without protection every morning, the marks come back."
+  },
+  "doctor": "Refer her to her GP for: a mark or mole that is new, changing, bleeding or has an irregular border, a rough, scaly patch that does not go away, or marks that do not improve after a series, or get worse.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "3–4 treatments, every 3–4 weeks, in autumn. After that, maintenance once every month or two."
+      ],
+      [
+        "Records you must keep",
+        "A map of the marks, the type of peel and the time, the brightener, the skin's reaction, and a photo in the same lighting only with written consent."
+      ]
+    ],
+    "why": "<b>Why:</b> with brightening the change is slow, and photos are the only way to show it."
+  },
+  "tip": "UK prerequisites: England plans to bring the acid step of this treatment into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Before you offer the acid step, see Working in England (1.23) at the front of the book. UK note: hydroquinone is banned in UK cosmetics. If a client brings a skin-lightening product bought online or abroad, ask her to check it with her GP or a pharmacist before she uses it. Take photos in the same place, at the same time of day and in the same lighting every time. A photo by a morning window and a photo under an evening bulb will show a change that did not happen.",
+  "glossary": [
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and rarely burns."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."
+    ],
+    [
+      "cosmetic brighteners",
+      "Ingredients that reduce pigment production in the skin at a cosmetic strength, such as niacinamide, vitamin C and azelaic acid. They work slowly and only with sun protection."
+    ],
+    [
+      "melasma",
+      "Symmetrical brown patches on the cheeks, forehead and upper lip. Triggered by sun, visible light, heat and hormones, and they come back easily."
+    ],
+    [
+      "double cleanse",
+      "Cleansing in two stages: first an oil cleanser that dissolves make-up and sunscreen, then a water-based cleanser."
+    ],
+    [
+      "whitening (frost)",
+      "Whitening of the skin during a peel. A sign that the product has gone deeper than planned, so you remove or neutralise it at once."
+    ]
+  ],
+  "purpose": "To bring back radiance, hydration and an even tone after summer, without irritating skin that is still affected by the sun.",
+  "sources": [
+    "A research review of pigmentation: cosmetic brighteners, avoiding heat and irritation, expecting a result after about two months",
+    "A research review of peels: waiting two weeks after tanning, gentle acids for darker skin",
+    "Recurring patterns in the protocols of professional skincare brands: sun protection before and after acids (background research, no wording copied)",
+    "American Academy of Dermatology: dark spots and melasma"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "60 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Most skin types"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, no acids"
+    ],
+    [
+      "Frequency",
+      "A series of 3–4 in autumn"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "A peel on skin that is still tanned",
+      "Wait for the tan to fade."
+    ],
+    [
+      "Brightening a mark that appeared in summer without checking it",
+      "A new or changing mark goes to a doctor first."
+    ],
+    [
+      "A strong acid at the very first treatment",
+      "Start with an enzyme or a gentle acid, at the shortest time."
+    ],
+    [
+      "Stopping sunscreen in September",
+      "Protection every morning, all year round."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"We will compare with the photos from spring, and check that there is no new mark that a doctor should see.\""
+    ],
+    [
+      "During",
+      "\"This is a gentle peel. A little tingling is fine, burning is not. Tell me.\""
+    ],
+    [
+      "After",
+      "\"Brighteners work slowly. If there is a change, you see it only after a few treatments, and only with protection every morning.\""
+    ]
+  ]
+}

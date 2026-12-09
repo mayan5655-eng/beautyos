@@ -1,0 +1,316 @@
+{
+  "id": "06-37-decollete-sun-spots",
+  "chapter": 6,
+  "chapterTitle": "Chemical peels",
+  "number": "6.37",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Décolleté peel for sun spots",
+  "subtitle": "Sun spots and texture on the décolleté: one layer, a gentle acid, and strict sun protection. An area that gets a lot of sun and scars easily.",
+  "tags": [
+    "Depth: very superficial",
+    "30–40 minutes",
+    "All skin tones",
+    "Course: 4–6 treatments"
+  ],
+  "what": {
+    "text": "The décolleté gets almost as much sun as the face, but far less protection. That is why [[sun spots (lentigines)]], uneven tone and rough texture appear there. The skin here is thin, and according to the professional literature it scars more readily than the face. A gentle single-layer peel aims to improve texture and tone with the care that thin skin needs.",
+    "why": "<b>Why one layer and a gentle acid:</b> as on the neck, the peel manufacturers' rule for the décolleté is fewer layers and less time than on the face. <b>Why protection is half the treatment:</b> a décolleté that goes back into the sun unprotected brings the spots back within weeks."
+  },
+  "suits": [
+    "Sun spots on the décolleté",
+    "Rough texture and a \"mottled\" tone on the décolleté",
+    "An add-on to a brightening facial",
+    "A client who is willing to apply SPF to her décolleté too"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no peel. Offer a gentle classic facial until breastfeeding has finished",
+      "A mark that is raised, changing shape or colour, bleeding or not healing: do not treat, refer to a doctor to have it checked",
+      "A tendency to raised scars ([[keloids]]): on the décolleté this is common and especially risky",
+      "A rash, active acne or irritation from a bra in the area",
+      "Isotretinoin tablets for acne in the last six months. They thin the skin a great deal",
+      "Open wounds, sunburn, inflammation or infection in the area (fungal infection, impetigo, warts)",
+      "Waxing in the area in the last week, injections in the last week, or laser, a peel or microdermabrasion in the last two weeks",
+      "Vitamin A creams (retinol or a prescription cream) in the last week, and on darker skin in the last two weeks. They already exfoliate the skin by themselves",
+      "Skin that is tanned right now, or a sunny holiday in the next two weeks"
+    ],
+    "why": "<b>Why:</b> raised scars are more common on the décolleté than on the face, and lesions that have been exposed to the sun need checking. Each of these is a reason not to start."
+  },
+  "adjust": {
+    "intro": "On the décolleté every column is more cautious than on the face. Decide the group by the [[Fitzpatrick scale]], a tendency to scarring and the number of spots. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Fitzpatrick IV–VI, a tendency to marks after irritation, thin skin. A tendency to raised scars (keloids): do not treat.",
+      "m": "Fitzpatrick I–III, sun spots, no tendency to scarring.",
+      "r": "Relatively thick skin that has already had a décolleté peel with no reaction."
+    },
+    "rows": [
+      [
+        "Acid",
+        "PHA or mandelic",
+        "Lactic or mandelic",
+        "Lactic, or a [[brightening blend]]"
+      ],
+      [
+        "Home preparation beforehand",
+        "4 weeks",
+        "2–3 weeks",
+        "2 weeks"
+      ],
+      [
+        "Patch test",
+        "On the décolleté, 48 hours before",
+        "At the first treatment",
+        "At the first treatment"
+      ],
+      [
+        "Stopping retinol beforehand",
+        "14 days",
+        "7 days",
+        "7 days"
+      ],
+      [
+        "Layers",
+        "One",
+        "One",
+        "One"
+      ],
+      [
+        "Time",
+        "The manufacturer's shortest",
+        "The manufacturer's shortest",
+        "Up to the middle of the range"
+      ],
+      [
+        "Endpoint",
+        "By the clock, before any pink",
+        "The first pink or the end of the time",
+        "Gentle pink or the end of the time"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "3 weeks",
+        "2–3 weeks"
+      ],
+      [
+        "Season",
+        "November to March only",
+        "Autumn and winter",
+        "Autumn and winter"
+      ]
+    ],
+    "why": "<b>Why only in winter:</b> on the décolleté it is hard to avoid the sun in summer: open clothing, the beach and the pool. A course in summer is almost always wasted, and carries a risk of a mark."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the course",
+        "SPF 50 on the décolleté every morning, a top that covers it in the sun, and a gentle home brightener ([[preparation (priming)]])."
+      ],
+      [
+        "Skin mapping",
+        "Photograph the décolleté and mark the spots. Any spot that looks different from the rest: refer for a check before the course."
+      ]
+    ],
+    "why": "<b>Why mapping:</b> a spot on the décolleté that is changing could be something a doctor needs to see. Noticing it is your job."
+  },
+  "equipment": [
+    "Ready-to-use gentle professional product: PHA, lactic, mandelic or a brightening blend (a professional product that combines a gentle acid with an ingredient that slows pigment production, according to the manufacturer), up to 30% (according to the manufacturer's instructions)",
+    "Gentle cleanser, a degreasing product",
+    "Wide brush, a separate timer",
+    "Towel to cover the chest and clothing, cold compresses, calming cream, SPF 50"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "photo-consent"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and photos",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Check the décolleté in good light and compare it with the mapping sheet. A spot that has changed: do not treat it, and refer. Take a \"before\" photo in the same lighting at every treatment (with the {{form:photo-consent}}).",
+      "check": "The form is complete and signed, nothing on the \"when not to treat\" list applies, and the \"before\" photo has been taken. The décolleté has been checked in good light against the mapping sheet.",
+      "stop": "A spot that has changed, is raised, bleeding or not healing: do not treat it, and refer to a doctor."
+    },
+    {
+      "title": "Position and covering",
+      "text": "The client lies down, her bra off or moved aside, and a towel covers the chest. The treatment area runs from the edge of the neck down to the neckline.",
+      "why": "<b>Why remove the bra:</b> a strap touching the skin after acid rubs it all day long.",
+      "check": "The bra is off or moved aside, and a towel covers the chest."
+    },
+    {
+      "title": "Cleansing and degreasing",
+      "text": "Cleanse gently, degrease with a single pass and pat dry.",
+      "check": "A single degreasing pass, and patted dry."
+    },
+    {
+      "title": "Application: one layer",
+      "text": "With a wide brush, a thin, even layer, from the centre outwards. Not on the nipples, not on marked lesions. A separate timer.",
+      "check": "One thin layer from the centre outwards, not on the nipples and not on marked lesions. A separate timer."
+    },
+    {
+      "title": "Monitoring",
+      "text": "Watch and ask about stinging. On the chest, pink appears quickly.",
+      "illustration": "endpoint-scale.html",
+      "why": "<b>Rule:</b> the first pink, stinging above 5 on a 0–10 scale (ask the client: 0 is no stinging, 10 is the strongest possible) or a white spot (the skin turns white in one place, professionally called [[whitening (frost)]]: a sign the acid has gone too deep): remove at once.",
+      "check": "On the chest, pink appears quickly. Watch and ask.",
+      "stop": "The first pink, stinging above 5 or a white spot: remove at once."
+    },
+    {
+      "title": "Removal and protection",
+      "text": "Remove according to the manufacturer ([[neutralising]] or rinsing) with cool water, then a cold compress, calming cream and SPF 50. A soft, loose top.",
+      "check": "SPF 50, and the client is in a soft, loose top."
+    }
+  ],
+  "after": {
+    "items": [
+      "SPF 50 on the décolleté every morning, and a top that covers it in the sun",
+      "48 hours: no sauna, strenuous exercise, hot water or tight clothing",
+      "No acids, retinol or perfume on the décolleté for 7 days",
+      "No picking and no scratching"
+    ],
+    "why": "<b>What to expect:</b> slight pink for a few hours, and gentle peeling or none at all. For most clients the spots lighten gradually over the course, provided there is sun protection."
+  },
+  "doctor": "Any spot that changes shape, colour or size, or bleeds. Blisters, crusting, burning that has not passed within 24 hours, or an area that thickens and becomes raised. Record it, photograph it and refer to a dermatologist.",
+  "series": {
+    "cards": [
+      [
+        "4–6 treatments",
+        "One every 3 weeks, in winter"
+      ],
+      [
+        "Keeping the result",
+        "SPF 50 on the décolleté all year round"
+      ]
+    ],
+    "why": "<b>Records you must keep:</b> acid, time, reaction, the mapping sheet and photos in the same lighting."
+  },
+  "tip": "UK prerequisites: England plans to bring this peel into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Before you offer it, see Working in England (1.23) at the front of the book. Most clients apply SPF to the face and forget the décolleté. Suggest they apply it down to the bra line as part of their morning routine. That is what will keep the result.",
+  "glossary": [
+    [
+      "sun spots (lentigines)",
+      "Flat, well-defined brown marks in areas exposed to the sun: face, chest and the backs of the hands. Any mark that changes, itches or bleeds goes to a doctor."
+    ],
+    [
+      "keloids",
+      "Scars that keep growing and stand up above the skin. Anyone prone to them needs to be careful about any injury to the skin."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "preparation (priming)",
+      "A home routine for a few weeks before the treatment that gets the skin ready for acid and lowers the risk of pigmentation marks."
+    ],
+    [
+      "neutralising",
+      "Stopping the acid working with an alkaline solution or with water, according to the manufacturer's instructions."
+    ],
+    [
+      "SPF 50",
+      "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "A strong acne medicine taken as tablets. It thins the skin, so no peels for six months after it."
+    ],
+    [
+      "brightening blend",
+      "A professional peel product that combines a gentle acid with an ingredient that slows pigment production. The formula and time are according to the manufacturer."
+    ],
+    [
+      "whitening (frost)",
+      "The skin turns white in one place during a peel: a sign the acid has gone too deep. In beauty therapy this is never the goal: you see white, you stop and remove the acid."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Castillo & Keri 2018, Chemical peels in the treatment of acne (PMC6053170)",
+      "url": "https://europepmc.org/article/PMC/PMC6053170"
+    },
+    {
+      "title": "Dermalogica, Pro Power Peel training manual (contraindications, patch test, layers on neck and chest)",
+      "url": "https://education.dermalogica.co.uk/Content/docs/uk_pProPowerPeelTrainingManualp-07-01-2019.pdf"
+    },
+    {
+      "title": "Image Skincare, General protocols (neck and décolleté)",
+      "url": "https://cdn.shopify.com/s/files/1/0104/2852/files/PROTOCOLS-210618.pdf"
+    },
+    {
+      "title": "Indian Pigmentary Expert Group, melasma consensus (PMC5724304)",
+      "url": "https://europepmc.org/article/PMC/PMC5724304"
+    },
+    {
+      "title": "EU SCCNFP opinion on alpha-hydroxy acids (salon products up to 30%, pH 3.0)",
+      "url": "https://ec.europa.eu/health/archive/ph_risk/committees/sccp/documents/out121_en.pdf"
+    }
+  ],
+  "purpose": "To lighten sun spots and improve texture on the décolleté, with one gentle layer and strict sun protection.",
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "30–40 minutes"
+    ],
+    [
+      "Depth",
+      "Very superficial"
+    ],
+    [
+      "Skin types",
+      "All skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No peel"
+    ],
+    [
+      "Frequency",
+      "Every 3 weeks, 4–6 treatments"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Treating with the bra still on",
+      "Take it off or move it aside. A strap rubs the skin all day."
+    ],
+    [
+      "Treating a mark that has changed",
+      "A spot that has changed: do not treat it, and refer to a doctor."
+    ],
+    [
+      "An extra layer on the décolleté",
+      "One layer. The skin here scars easily."
+    ],
+    [
+      "Forgetting SPF on the décolleté",
+      "SPF 50 on the décolleté every morning, all year round."
+    ],
+    [
+      "Waiting for strong pink",
+      "On the chest, pink appears quickly. Stop at the first pink."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I will ask you to take off your bra, so the strap does not rub your skin after the treatment.\""
+    ],
+    [
+      "During",
+      "\"The skin on the chest reacts quickly. If you feel stinging, tell me straight away.\""
+    ],
+    [
+      "After",
+      "\"Two days with no tight clothing. SPF 50 on your décolleté every morning, and a top that covers it in the sun.\""
+    ]
+  ]
+}

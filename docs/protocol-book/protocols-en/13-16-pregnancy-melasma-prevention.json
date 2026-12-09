@@ -1,0 +1,260 @@
+{
+  "id": "13-16-pregnancy-melasma-prevention",
+  "chapter": 13,
+  "chapterTitle": "Special client groups",
+  "number": "13.16",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Preventing pregnancy marks (melasma)",
+  "subtitle": "A guidance session for a pregnant woman who is prone to marks: how to protect against sun and visible light, what makes it worse, and what waits until after breastfeeding. No brighteners and no exfoliation.",
+  "tags": [
+    "Depth: guidance and a gentle treatment",
+    "30–45 minutes",
+    "All skin types",
+    "Once, with a reminder at every treatment"
+  ],
+  "what": {
+    "text": "[[melasma]] in pregnancy (also called \"the mask of pregnancy\") is brown patches on the cheeks, forehead and upper lip. It is linked to hormones, sun, [[visible light]] and heat. In pregnancy it is not treated with brightening ingredients. What you can do is prevent it, and that is what this session does.",
+    "why": "<b>Why it matters:</b> melasma appears in a large share of pregnant women, mainly in the second half. In some women it fades after the birth, and in others it stays or comes back in the next pregnancy. Daily protection from sun and visible light, avoiding heat and irritation, and gentle products are what reduce the chance that it appears or gets worse."
+  },
+  "suits": [
+    "A pregnant woman, in any trimester",
+    "A client who had melasma in a previous pregnancy or from the pill",
+    "Skin that tans easily, darker skin (types IV–VI on the [[Fitzpatrick scale]])",
+    "A client who is already seeing the first marks in pregnancy"
+  ],
+  "contra": {
+    "items": [
+      "A mark that has changed in shape, colour or size, a mark that is not symmetrical or a mark that bleeds: do not treat, and refer her to her GP",
+      "An active cold sore (herpes), an infection or an unexplained rash: postpone the treatment part",
+      "A high-risk pregnancy, or any symptom on the warning list: pain or swelling in the calf, a severe headache with blurred vision, bleeding, contractions, or sudden swelling of the face and hands: do not treat. With symptoms, she contacts her midwife or maternity unit straight away, or call 999 if it is severe"
+    ],
+    "why": "<b>Why:</b> not every mark in pregnancy is melasma. A mark that is not symmetrical, or one that is changing, needs a doctor's diagnosis. Melasma itself is a medical diagnosis, and when in doubt, refer (2.3).",
+    "adapt": [
+      "She also wants a facial: 13.13 in the stricter column, with no steam",
+      "She wants brighteners or exfoliation: not in pregnancy or while breastfeeding. Plan together for after breastfeeding",
+      "She works outdoors or near heat (a kitchen, an oven): extended guidance on protection and cooling"
+    ]
+  },
+  "adjust": {
+    "intro": "In pregnancy every column is already within the book's strict rule: manual treatment only, no acids and no devices. The table only changes how much heat, pressure and time. Decide on the column by the stage of pregnancy, the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Later months, prone to [[melasma]] or marks, darker skin (Fitzpatrick IV–VI), sensitive skin, a high-risk pregnancy.",
+      "m": "A pregnancy with no complications, skin with no particular sensitivity and no marks.",
+      "r": "Oily, thick skin, a pregnancy with no complications, a client who has already had treatments in pregnancy with no unusual reaction."
+    },
+    "rows": [
+      [
+        "Sunscreen",
+        "Broad-spectrum, tinted, every morning and reapplied outdoors",
+        "Broad-spectrum, tinted, every morning",
+        "Broad-spectrum, tinted, every morning"
+      ],
+      [
+        "Heat in the treatment",
+        "None",
+        "None",
+        "None"
+      ],
+      [
+        "Products",
+        "Fragrance-free, as few ingredients as possible",
+        "Fragrance-free",
+        "Gentle"
+      ],
+      [
+        "Follow-up visit",
+        "Every 4 weeks, to check the marks",
+        "Every 4–6 weeks",
+        "At the next treatment"
+      ],
+      [
+        "Photos of the marks",
+        "At every visit",
+        "At every visit",
+        "Once a trimester"
+      ]
+    ],
+    "why": "<b>Why tinted:</b> an ordinary sunscreen blocks UV, but visible light also makes melasma worse. The [[iron oxides]] in a tinted sunscreen block some of it too. Heat, even from a hot towel, makes melasma worse, so leave it out."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the session",
+        "Ask her to bring her sunscreen and the products she uses."
+      ],
+      [
+        "A place for photos",
+        "A fixed spot with the same lighting, so you can compare marks from visit to visit."
+      ]
+    ],
+    "why": "<b>Why her own sunscreen:</b> many women use a sunscreen with no tint, or apply too little. Only when you see it can you correct it."
+  },
+  "equipment": [
+    "Magnifying lamp",
+    "Camera and fixed lighting",
+    "Samples of tinted mineral sunscreens",
+    "A written guidance card",
+    "Gentle cleanser, calming mask and fragrance-free moisturiser, for the treatment part"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and the {{form:pregnancy}}, and signs the {{form:treatment-consent}}. Complete the {{form:skin-assessment}}. Ask about previous melasma, the pill in the past, outdoor work and exposure to heat.",
+      "why": "<b>Why previous melasma:</b> a woman who has had melasma before is at high risk of it coming back in pregnancy.",
+      "check": "Her level of risk is clear.",
+      "stop": "A mark that is not symmetrical, is changing or bleeds: refer."
+    },
+    {
+      "title": "Looking and recording",
+      "text": "Cleanse gently, look under the lamp, and take photos from the front and the sides in the same lighting, only with written consent.",
+      "why": "<b>Why photograph now:</b> at the next visit you can both see whether marks are appearing or getting worse, without relying on memory.",
+      "check": "You have baseline photos."
+    },
+    {
+      "title": "Protection: what and how",
+      "text": "Show her a broad-spectrum tinted sunscreen. Explain how much to apply (a layer that covers the whole face, not dots), to reapply outdoors, and to use a wide-brimmed hat and shade.",
+      "why": "<b>Why the amount:</b> most women apply too little, and the real protection is much lower than what is written on the product.",
+      "check": "She applies it properly in front of the mirror."
+    },
+    {
+      "title": "What makes it worse",
+      "text": "Go through the triggers: sun, strong light, heat (sauna, kitchen, oven, a very hot shower on the face), scented products, and rubbing or irritating the skin.",
+      "why": "<b>Why heat too:</b> melasma reacts to heat, not only to sun. Many women do not know this.",
+      "check": "She knows what to avoid."
+    },
+    {
+      "title": "What not to do now",
+      "text": "Explain that in pregnancy and while breastfeeding, active brighteners are not used and marks are not treated with exfoliation. Niacinamide at a cosmetic strength is allowed, as in the rest of the book. After breastfeeding a treatment can be planned, and if the marks do not fade, she can see a doctor.",
+      "why": "<b>Why say it:</b> otherwise she will look for solutions online and apply things that do not suit pregnancy.",
+      "check": "She understands that the plan for now is prevention."
+    },
+    {
+      "title": "A short treatment part",
+      "text": "A calming, cool mask, a fragrance-free moisturiser and a tinted sunscreen. No heat.",
+      "why": "<b>Why cool:</b> cold calms rather than irritates, and suits skin that is prone to marks.",
+      "check": "The skin is calm."
+    },
+    {
+      "title": "If something feels wrong",
+      "text": "If the client reports pain or swelling in the calf, a severe headache with blurred vision, bleeding, contractions, or sudden swelling of the face and hands: stop the treatment and send her for medical help at once. She contacts her midwife or maternity unit straight away, or call 999 if it is severe.",
+      "why": "<b>Why:</b> these are signs linked to the pregnancy, not to the skin, and some of them are urgent. This is not the time to finish the mask.",
+      "check": "None of the symptoms is present, and she feels well."
+    }
+  ],
+  "after": {
+    "items": [
+      "Broad-spectrum tinted sunscreen every morning, even at home near a window",
+      "Reapply sunscreen when outdoors",
+      "A wide-brimmed hat and shade",
+      "Avoid heat on the face: sauna, steam, oven",
+      "No active brighteners and no exfoliation until after breastfeeding. Niacinamide is allowed"
+    ],
+    "why": "<b>Why near a window too:</b> some of the radiation and visible light passes through glass."
+  },
+  "doctor": "Stop at once and send her for medical help if any of these appear: pain or swelling in the calf, a severe headache with blurred vision, bleeding, contractions, or sudden swelling of the face and hands. She contacts her midwife or maternity unit straight away, or call 999 if it is severe. Also refer her to her GP for: a mole or spot that has changed, an itchy rash that is spreading, or acne with painful lumps. And also: a mark that is not symmetrical, a mark that changes or bleeds, or marks that have not faded months after the birth and breastfeeding.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "One session, and a short check of the marks at every treatment throughout the pregnancy. After breastfeeding: plan a treatment for the marks following 4.38 and 4.39."
+      ],
+      [
+        "Records you must keep",
+        "Photos in the same lighting at every visit, previous melasma, and the sunscreen you recommended."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> marks appear slowly. Only comparing photos shows whether the protection is working."
+  },
+  "tip": "Ask her to apply her sunscreen in front of you. Most women apply too thin a layer and miss the upper lip and the hairline, exactly the places melasma likes.",
+  "glossary": [
+    [
+      "melasma",
+      "Symmetrical brown patches, usually on the cheeks, forehead and upper lip. Linked to hormones, sun and light, and made worse by heat and irritation. In pregnancy it is also called \"the mask of pregnancy\"."
+    ],
+    [
+      "visible light",
+      "The light the eye can see, beyond UV radiation. It too can make melasma worse, which is why a tinted sunscreen is recommended."
+    ],
+    [
+      "iron oxides",
+      "Pigments that give a sunscreen its tint. They also block some visible light, so they suit anyone prone to melasma."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and tends to get marks after irritation."
+    ]
+  ],
+  "purpose": "To reduce the chance of pregnancy marks through guidance on protection from sun, light and heat, without active ingredients.",
+  "sources": [
+    "American Academy of Dermatology and DermNet on melasma and marks: visible light, heat, irritation, protection with iron oxides",
+    "DermNet on skin changes in pregnancy, and a review of aesthetic treatments in pregnancy (PMC9364454): pigment, melasma, blood vessels and healing",
+    "Trivedi et al. 2017, safety of cosmetic procedures in pregnancy and breastfeeding (PMC5418954)",
+    "The book's pregnancy rule (owner's decision): a classic facial is allowed. No acids, no devices and no needles. Enzyme only after a conversation"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "30–45 minutes"
+    ],
+    [
+      "Depth",
+      "Guidance and a gentle treatment"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed throughout pregnancy. The column depends on the stage of pregnancy and the skin"
+    ],
+    [
+      "Frequency",
+      "Once, with a reminder at every treatment"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Offering a \"natural\" brightener in pregnancy",
+      "In pregnancy and while breastfeeding, prevention only."
+    ],
+    [
+      "Recommending a sunscreen with no tint",
+      "Tinted, to block visible light too."
+    ],
+    [
+      "A hot towel in the treatment",
+      "No heat."
+    ],
+    [
+      "Calling every mark \"melasma\"",
+      "A mark that is not symmetrical or is changing: refer."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"In pregnancy the skin is prone to marks. We cannot treat them now, but we can really reduce the chance that they appear.\""
+    ],
+    [
+      "During",
+      "\"Apply it in front of me. A little more, on the upper lip and the hairline too.\""
+    ],
+    [
+      "After",
+      "\"Tinted sunscreen every morning, even at home, and keep heat away from your face. After breastfeeding we will plan a treatment if you need one.\""
+    ]
+  ]
+}

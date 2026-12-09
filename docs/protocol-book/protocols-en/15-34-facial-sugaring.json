@@ -1,0 +1,316 @@
+{
+  "id": "15-34-facial-sugaring",
+  "chapter": 15,
+  "chapterTitle": "Waxing and sugaring",
+  "number": "15.34",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Sugaring for the face",
+  "subtitle": "Removing facial hair with a gentle sugar paste for sensitive skin. Before you start, check for retinoids and acids, as with wax.",
+  "tags": [
+    "Depth: skin surface",
+    "10–30 minutes",
+    "All skin types, good for sensitive skin",
+    "When the hair grows back"
+  ],
+  "what": {
+    "text": "On the face the hair is fine and the skin is thin. A soft [[sugar paste]] works in small sections on the upper lip, chin, cheeks and sideburns. It suits skin with [[rosacea]] or [[capillaries]], because it is warm rather than hot and residue comes off with water. But on skin where [[retinoids]] are used, even sugar lifts the skin.",
+    "why": "<b>Why the check does not change:</b> sugar is gentle on normal skin, but skin thinned by retinoids or acids loses a layer even with a gentle pull. The method does not replace the questions."
+  },
+  "suits": [
+    "Facial hair on sensitive skin",
+    "Rosacea and capillaries on the cheeks",
+    "A client who reacts to wax on her face",
+    "A client allergic to [[colophony]]"
+  ],
+  "contra": {
+    "items": [
+      "Broken, irritated or sunburnt skin, or a rash on the area: do not treat the area",
+      "Warts, [[molluscum]], spots with pus or a raised mole: skip the spot, and if they are spread out, do not treat",
+      "[[isotretinoin (e.g. Roaccutane)]] now or in the last six months, or prescription [[retinoids]] on the area: no sugaring (see 15.25 and 15.24)",
+      "An acid peel or microdermabrasion on the area in the last week, or waxing on the same area in the last 24 hours: postpone (see 15.24)",
+      "Chemotherapy, radiotherapy or treatment that suppresses the immune system: no waxing",
+      "Retinol or an [[AHA (alpha hydroxy acids)]] on the face in the last few days: postpone, as in 15.24",
+      "An active cold sore: postpone until it has healed"
+    ],
+    "why": "<b>Why:</b> wax grips the skin too, not only the hair. On thin, broken or irritated skin it takes off a whole layer of skin, and over warts or an infection it spreads them across the whole area.",
+    "adapt": [
+      "Pregnancy, the pill or hormone treatment: the skin is more sensitive. Start with a small test spot and work in the stricter column",
+      "Diabetes, blood thinners, antibiotics or steroids recently: skin that is injured or bleeds easily. Small pieces and the stricter column (see 15.27)"
+    ]
+  },
+  "adjust": {
+    "intro": "First decide which group the client belongs to, by the [[Fitzpatrick scale]], the consultation form and what you see on the area. When in doubt, work in the stricter column. The first treatment always starts with care, in every column.",
+    "who": {
+      "s": "Darker skin ([[Fitzpatrick scale]] IV–VI), thin or sensitive skin, a tendency to marks or ingrown hairs, [[rosacea]] or [[capillaries]], pregnancy, and a client having her first wax.",
+      "m": "Fair to medium skin (Fitzpatrick II–III), with no particular sensitivity, who has been waxed before with no unusual reaction.",
+      "r": "Thick skin, a regular waxing client whose records you have, with no reaction at all in the past."
+    },
+    "rows": [
+      [
+        "Test beforehand",
+        "A small spot at the first treatment, and carry on only if the skin is calm",
+        "A small spot at the first treatment",
+        "Only if something has changed on the consultation form"
+      ],
+      [
+        "Paste temperature",
+        "At the low end of the manufacturer's range, test on the wrist",
+        "As the manufacturer says, test on the wrist",
+        "As the manufacturer says, test on the wrist"
+      ],
+      [
+        "Section size",
+        "Very small",
+        "Small",
+        "Small"
+      ],
+      [
+        "Number of applications on the same section",
+        "As few as possible, and what is left with tweezers",
+        "As few as possible, as the manufacturer says",
+        "As few as possible, as the manufacturer says"
+      ],
+      [
+        "Areas at the first treatment",
+        "One area",
+        "Two or three",
+        "Up to three areas"
+      ],
+      [
+        "Restrictions afterwards",
+        "Two days with no sun, heat, exercise or friction",
+        "24 hours with no sun, heat or friction",
+        "24 hours with no sun, heat or friction"
+      ]
+    ],
+    "why": "<b>Why:</b> sugar grips living skin less than wax does, but it still pulls. On darker skin any irritation can leave a mark ([[PIH]]), and on skin thinned by retinoids even sugar lifts the skin. So take the same care as with wax."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her to stop retinol and acids beforehand, as in 15.24, and to come with no make-up on."
+      ],
+      [
+        "Before you start",
+        "Go through the list of creams she uses. Tie her hair back with a headband."
+      ]
+    ],
+    "why": "<b>Why no make-up:</b> make-up and oil leave a layer that the sugar slides over."
+  },
+  "equipment": [
+    "Soft sugar paste for the face, heated as the manufacturer says",
+    "A clean tool for taking out a portion, and a disposable surface",
+    "Disposable gloves",
+    "Skin antiseptic and powder as the manufacturer says",
+    "Lukewarm water, disinfected tweezers",
+    "A fragrance-free soothing product and sunscreen"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "hair-removal",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and the {{form:hair-removal}}, and signs the {{form:treatment-consent}}. Ask by name about retinol, prescription retinoids, acids and salon peels.",
+      "why": "<b>Why every time:</b> medicines, creams and the condition of the skin change from visit to visit. A new retinoid or acne tablets turn a normal wax into skin lifting.",
+      "check": "The form is complete and signed, and there is nothing from the \"when not to treat\" list.",
+      "stop": "The client is starting an acne medicine, is using a prescription product on the area, or is not sure what she is taking: no sugar today."
+    },
+    {
+      "title": "Cleansing and antisepsis",
+      "text": "Wash your hands and put on disposable gloves. Clean the face with [[skin antiseptic]] and wait for it to dry completely.",
+      "why": "<b>Why wait for it to dry:</b> the hygiene specification this book follows (1.16) calls for skin antisepsis before hair removal. On damp or oily skin the paste slides and does not grip the hair.",
+      "check": "The skin is clean and dry, with no cream, deodorant or sweat on it.",
+      "stop": "You see an open wound, a rash, warts or spots with pus: skip the spot, and if it is spread over the whole area, do not treat today."
+    },
+    {
+      "title": "Personal portion",
+      "text": "Put on gloves. With a clean tool, take from the pot a portion of [[sugar paste]] big enough for the whole treatment, and put it to one side on a disposable surface. Close what is left in the pot.",
+      "why": "<b>Why a personal portion:</b> with sugar you work with your hands, and the paste touches the skin again and again. If it goes back into the pot, everything that was on the client's skin passes to the next client.",
+      "check": "There is a personal portion to one side, and the pot is closed.",
+      "stop": "The portion runs out halfway: take a new portion with a clean tool and new gloves. Do not go back into the pot with the gloves from the treatment."
+    },
+    {
+      "title": "Testing temperature and texture",
+      "text": "Sugar paste is worked warm, as the manufacturer says. Test first on the inside of your own wrist, then on a small spot on the client. Knead the paste between your fingers until it is pliable and does not run.",
+      "why": "<b>Why with sugar too:</b> paste that has been overheated can burn like wax. And paste that is too soft smears and does not grip the hair.",
+      "check": "The paste is warm, pliable and does not stick to the gloves.",
+      "stop": "Too hot on the wrist: wait for it to cool. Sticking to the gloves: add talc, or change to a firmer paste as the manufacturer says."
+    },
+    {
+      "title": "Applying and removing by hand",
+      "text": "Spread the paste with your thumb or fingers, several times over the same section, so that it gets in around the hairs. The direction of application and removal is as the manufacturer says: usually you apply against the [[direction of growth]] and remove with a fast, low movement in the direction of growth, while stretching the skin with your other hand. On the upper lip, two halves, and on the cheeks small sections, well away from the eyes.",
+      "why": "<b>Why in the direction of growth:</b> the hair comes out in the direction it grows, so it breaks less. This is one of the reasons sugar suits sensitive skin and hair that tends to grow back into the skin.",
+      "check": "The hairs come out with the root, and the skin is not shiny.",
+      "stop": "The hairs break instead of coming out: check the texture and the direction. Shiny skin: stop on that area."
+    },
+    {
+      "title": "Residue",
+      "text": "Residue with lukewarm water. Single hairs with disinfected tweezers. Throw away the whole portion.",
+      "why": "<b>Why tweezers and not another application:</b> on the face every extra application raises the chance of [[skin lifting]], especially on the cheeks.",
+      "check": "The face is clean, with no shiny spots."
+    },
+    {
+      "title": "Soothing and checking together",
+      "text": "Put on a cool compress if the skin on the face is hot, and apply a fragrance-free soothing product. Sunscreen at the end.",
+      "why": "<b>Why fragrance-free:</b> the follicles are open after removal. Fragrance and alcohol get into them and sting.",
+      "check": "The skin is clean, the redness is starting to settle, and the client has seen the result.",
+      "stop": "A spot that is shiny, moist or especially sore: this is [[skin lifting]]. Do not touch it again, cool it and cover it, and write it down."
+    }
+  ],
+  "after": {
+    "items": [
+      "No make-up until the evening, and sunscreen every morning",
+      "24 hours with no sun, sauna, swimming pool, hot bath or exercise that makes you sweat",
+      "Do not scratch or touch the area. If you must, only with clean hands",
+      "24 hours with no fragrance, alcohol-based deodorant or exfoliation on the area",
+      "Redness and small bumps in the first few hours are a normal reaction and settle on their own",
+      "Go back to retinol and acids only when the skin is completely calm"
+    ],
+    "why": "<b>Why:</b> the follicles are open after removal. Heat, sweat and friction let bacteria into them, and that is usually what causes [[folliculitis]], not the wax itself."
+  },
+  "doctor": "Refer her to her GP, or NHS 111 if it is urgent, if any of these appear: spreading redness, pus, heat or large painful spots (possible infection). A blister after a burn that is bigger than a small spot. An itchy rash that spreads after the treatment (possible allergy to the paste). A lump or mole on the area that has changed.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "When the hair grows back."
+      ],
+      [
+        "Records you must keep",
+        "At every treatment: the area, the type of paste, the temperature as the manufacturer says, how the skin reacted and what you recommended for home. The areas, the number of applications, and whether she stopped retinoids and when."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> at the next treatment you will know what the skin tolerated and what irritated it. If there is a complaint, the records are what protect you."
+  },
+  "tip": "On cheeks with capillaries, press with your palm straight after every pull and wait a moment before the next section. Capillaries react to a run of irritation, and a second's pause brings down the redness at the end of the treatment.",
+  "glossary": [
+    [
+      "sugar paste",
+      "A mixture of sugar, water and lemon cooked into a paste. It grips hair and dead cells more than living skin, and is removed in the direction of growth."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ],
+    [
+      "capillaries",
+      "Very fine blood vessels that show through the skin as red or purple lines, on the face or legs."
+    ],
+    [
+      "retinoids",
+      "Vitamin A ingredients that speed up skin renewal: retinol in cosmetics, and stronger prescription products. Skin using them is thinner, and wax can lift it."
+    ],
+    [
+      "colophony",
+      "A tree resin found in many types of wax. In some people it causes a contact allergy: itching, redness and a rash on the spot."
+    ],
+    [
+      "molluscum",
+      "Small skin-coloured bumps with a tiny dip in the middle, caused by a virus. They spread by touch, and wax or thread spreads them across the whole area."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "An oral medicine for severe acne. It dries and thins the skin all over the body, even where no change can be seen."
+    ],
+    [
+      "AHA (alpha hydroxy acids)",
+      "Acids that loosen the glue between dead skin cells, such as glycolic, lactic and mandelic acid. After a peel with them the skin is thinner and more sensitive to wax."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, inflammation or injury to the skin. Common on darker skin and can last for months."
+    ],
+    [
+      "skin antiseptic",
+      "A product that removes bacteria from the surface of the skin before the treatment. Apply it and wait for it to dry completely before you start."
+    ],
+    [
+      "direction of growth",
+      "The direction the hairs lean as they come out of the skin. Check it before applying, because it decides which way you apply and which way you pull."
+    ],
+    [
+      "skin lifting",
+      "When the wax takes off a layer of the skin itself, not only hair. The skin is left pink, shiny and sensitive, and sometimes moist. On darker skin it can leave a mark."
+    ],
+    [
+      "folliculitis",
+      "Inflammation at the opening of the hair follicle. It looks like small spots, red or white-headed, around the hairs. It usually appears a day or two after hair removal."
+    ]
+  ],
+  "purpose": "To remove facial hair gently on sensitive or red skin, without lifting the skin.",
+  "sources": [
+    "A survey of pubic hair removal methods, including sugaring and waxing, and their complications (PMC6196448)",
+    "California Board of Barbering and Cosmetology waxing safety guidance: contraindications, no double dipping, gloves",
+    "DermNet on isotretinoin: shaving instead of waxing during treatment",
+    "Ministry of Health uniform specification for item 1.4a (Israel, 2026): skin antisepsis before hair removal, single-use wax, sugar and strips, disinfecting waxing equipment, gloves"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "10–30 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface"
+    ],
+    [
+      "Skin types",
+      "All, good for sensitive skin"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "When the hair grows back"
+    ],
+    [
+      "Level",
+      "Experienced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Assuming sugar is safe on skin using retinol",
+      "The same questions and the same stop as with wax."
+    ],
+    [
+      "Going over the cheek several times",
+      "As few applications as possible, as the manufacturer says. In the stricter column, the fewest."
+    ],
+    [
+      "Getting close to the eye",
+      "Small sections, well clear of the eye."
+    ],
+    [
+      "Letting her go without sunscreen",
+      "Sunscreen is the last step."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Do you use retinol or acids on your face? It matters with sugar too.\""
+    ],
+    [
+      "During",
+      "\"Small sections, and I press after each one so the skin settles.\""
+    ],
+    [
+      "After",
+      "\"No make-up today, and sunscreen tomorrow morning. Go back to retinol only when the skin is calm.\""
+    ]
+  ]
+}

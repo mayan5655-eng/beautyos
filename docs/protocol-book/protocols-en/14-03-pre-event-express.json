@@ -1,0 +1,270 @@
+{
+  "id": "14-03-pre-event-express",
+  "chapter": 14,
+  "chapterTitle": "Before events, through the seasons and after procedures",
+  "number": "14.3",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Pre-event express with no downtime",
+  "subtitle": "A short treatment for an event this week: a gentle enzyme, a hydrogel mask and LED light, with no extractions. A treatment built so that it leaves no marks.",
+  "tags": [
+    "Depth: skin surface only",
+    "40 minutes",
+    "All skin types, after testing",
+    "Before an event"
+  ],
+  "what": {
+    "text": "An express treatment in three parts. A gentle [[enzyme exfoliant]] removes dead cells and brings back radiance. A [[hydrogel]] mask cools and hydrates. LED light finishes the treatment, only for a client who has already had LED or a light patch test. There are no extractions and no heat, so the risk of redness that lingers is low.",
+    "why": "<b>Why it works:</b> the dead cells in the top layer scatter light, and the skin looks dull. The enzyme breaks them down gently, without the rubbing of a scrub or the acidity of a peel. The mask adds water, and the skin looks smoother the same day."
+  },
+  "suits": [
+    "A client with an event this week, even two days before",
+    "Dull or tired skin",
+    "Sensitive skin that does not tolerate extractions",
+    "A regular client who has already had these parts with you"
+  ],
+  "contra": {
+    "items": [
+      "An infection, an open wound, an active herpes sore or an unexplained rash: do not treat the area, and refer her to her GP",
+      "LED: epilepsy, light sensitivity, medicines that increase sensitivity to the sun, or redness that lasted after the patch test: no LED",
+      "A known allergy to pineapple or papaya: no enzyme from that fruit",
+      "Fresh sunburn: only a cool mask"
+    ],
+    "why": "<b>Why:</b> a fruit enzyme may cause a reaction in someone allergic to the fruit. Light may cause a reaction in someone sensitive to light or taking a medicine that increases sensitivity. Before an event you do not take a risk like that.",
+    "adapt": [
+      "Pregnancy and breastfeeding: only after a conversation. No LED at all. A gentle enzyme only after a conversation and a patch test behind the ear (see 2.4), and if in doubt, leave it out and do cleansing and a mask only",
+      "Melasma: no LED at all, because even visible light can make it worse. A tendency to marks without melasma: no blue LED",
+      "A client who uses retinol at home: she does not apply it on the day of the treatment before she comes"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide on the group by the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, the stricter column. In every column the first treatment starts with the short time.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), sensitive skin or rosacea, melasma, pregnancy and breastfeeding, a client who has not had an enzyme or LED.",
+      "m": "Fair to medium skin that has had an enzyme with no reaction.",
+      "r": "Thick, oily skin that has had all the parts with you."
+    },
+    "rows": [
+      [
+        "Enzyme",
+        "Gentle, the manufacturer's shortest time, after testing",
+        "As the manufacturer directs",
+        "As the manufacturer directs"
+      ],
+      [
+        "Heat during the enzyme",
+        "None",
+        "None, or a lukewarm towel",
+        "A warm towel, if the manufacturer says so"
+      ],
+      [
+        "LED",
+        "Only if she has been tested. None with melasma or in pregnancy",
+        "A calming programme, as the manufacturer directs",
+        "By the aim for the skin, as the manufacturer directs"
+      ],
+      [
+        "Extractions",
+        "None",
+        "None",
+        "None"
+      ],
+      [
+        "Mask",
+        "Calming hydrogel",
+        "Hydrogel by skin type",
+        "Hydrogel by skin type"
+      ],
+      [
+        "How many days before the event",
+        "3–7 days",
+        "2–7 days",
+        "2–7 days"
+      ]
+    ],
+    "why": "<b>Why:</b> even a gentle enzyme can redden sensitive skin, and on darker skin redness may leave [[PIH]]. So in the stricter column you start with the short time, use no heat, and bring the treatment forward."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask whether she has had LED or an enzyme before, and if not, book a short patch test a few days before (2.5)."
+      ],
+      [
+        "Before you start",
+        "Remove all make-up. Minerals in make-up block light."
+      ]
+    ],
+    "why": "<b>Why:</b> before an event there is no time to discover light sensitivity across the whole face. A small test in a hidden area, along the jawline (2.5), shows it in advance."
+  },
+  "equipment": [
+    "A gentle cleanser and pads",
+    "An [[enzyme exfoliant]] and a brush",
+    "A [[hydrogel]] mask",
+    "An LED device and protective eyewear for the client and for you",
+    "A calming toner",
+    "A moisturiser and sunscreen SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Talk, forms and assessment",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. Complete the {{form:skin-assessment}} together. Ask about epilepsy, medicines, pregnancy and fruit allergies.",
+      "why": "<b>Why:</b> the three parts of the treatment depend on three different questions. If you do not ask, you find out halfway through.",
+      "check": "There is no reason to drop any part, or it is already clear which part is dropped.",
+      "stop": "A reason from the \"when not to treat\" list applies: leave out that part or the whole treatment."
+    },
+    {
+      "title": "Cleansing",
+      "text": "Cleanse and remove all make-up, including mascara. Remove with a damp pad, without rubbing.",
+      "why": "<b>Why all of it:</b> make-up left on the skin blocks the enzyme and the light.",
+      "check": "The skin is completely clean."
+    },
+    {
+      "title": "Enzyme",
+      "text": "Apply a thin layer with a brush, away from the eyes and lips. In the stricter column, no heat. Leave it on as the manufacturer directs, starting with the shortest time.",
+      "why": "<b>Why away from the eyes:</b> the skin there is thin, and enzyme that gets into the eye stings.",
+      "check": "Slight tingling at most.",
+      "stop": "Burning, or patchy redness in some places: remove at once with lukewarm water."
+    },
+    {
+      "title": "Removal",
+      "text": "Remove the enzyme thoroughly with damp pads and check the skin.",
+      "why": "<b>Why thoroughly:</b> enzyme left on the skin keeps working, even under the mask.",
+      "check": "No residue is left, and the skin is not red."
+    },
+    {
+      "title": "LED",
+      "text": "Only if it is allowed after the first step. Protective eyewear for both of you, and run a programme as the manufacturer directs and within your training. Do not leave the client alone with a device that is switched on.",
+      "why": "<b>Why eyewear:</b> strong light in front of the eye is unpleasant and may cause harm. Protection is a must in every programme.",
+      "check": "The client is relaxed, and the skin is not warming up.",
+      "stop": "A headache, discomfort, or redness that is getting stronger: stop."
+    },
+    {
+      "title": "Hydrogel mask",
+      "text": "Place the mask and smooth it onto the skin. Leave it on as the manufacturer directs.",
+      "why": "<b>Why hydrogel:</b> it cools and holds moisture without drying on the face, and it suits sensitive skin too.",
+      "check": "The mask lies close to the skin and feels comfortable.",
+      "stop": "Itching or stinging: remove it."
+    },
+    {
+      "title": "Finish: moisture and protection",
+      "text": "Massage the remaining gel into the skin, then apply a moisturiser and sunscreen.",
+      "why": "<b>Why protection:</b> after an enzyme the skin is more sensitive to the sun for a few days.",
+      "check": "The skin is fresh and not red."
+    }
+  ],
+  "after": {
+    "items": [
+      "Make-up is fine today, if the skin is not red",
+      "No home peel or scrub until after the event",
+      "No retinol on the evening of the treatment. Go back to it when the skin is completely calm",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why:</b> the skin has had a gentle exfoliation. Another exfoliation at home before the event may already irritate it."
+  },
+  "doctor": "Refer her to her GP for: a rash or swelling after the enzyme that does not go within 48 hours, a reaction to light that does not calm down, an active herpes sore, or a spot that has changed.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "A single treatment before an event. A client who likes it can come back every 3–4 weeks."
+      ],
+      [
+        "Records you must keep",
+        "Which enzyme and for how long, which LED programme by its programme name, and how the skin reacted."
+      ]
+    ],
+    "why": "<b>Why:</b> next time you will know where to start and what her skin tolerates."
+  },
+  "tip": "UK prerequisites: England plans to bring the LED step of this treatment into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Before you offer the LED step, see Working in England (1.23) at the front of the book. A client who phones the day before an event and has not had an enzyme or LED with you: see her, but only for gentle cleansing and a hydrogel mask. That is enough for fresh skin, and it carries the lowest risk.",
+  "glossary": [
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and rarely burns."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."
+    ],
+    [
+      "enzyme exfoliant",
+      "An exfoliant with enzymes from fruit such as papaya and pineapple, which break down dead cells in the top layer. Gentler than an acid or a scrub."
+    ],
+    [
+      "hydrogel mask",
+      "A mask in the form of a flexible, cool gel that lies on the face and holds moisture in the skin."
+    ]
+  ],
+  "purpose": "To give the skin radiance and hydration before an event that is coming soon, with no extractions and a low risk of marks.",
+  "sources": [
+    "A research review of enzyme exfoliation: papain, bromelain and pumpkin, and times as the manufacturer directs",
+    "A research review of LED devices: protective eyewear, a patch test on the arm, contraindications, retinol after the light and not before",
+    "American Academy of Dermatology: visible light and melasma",
+    "Recurring patterns in the protocols of professional skincare brands: an express treatment (background research, no wording copied)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "40 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All, after testing"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, no LED"
+    ],
+    [
+      "Frequency",
+      "Before an event"
+    ],
+    [
+      "Level",
+      "Intermediate, certified in LED"
+    ]
+  ],
+  "mistakes": [
+    [
+      "A first-ever LED treatment the day before an event",
+      "LED only after a patch test, or for a client who has already had it."
+    ],
+    [
+      "\"Just one small extraction\"",
+      "This treatment has no extractions at all."
+    ],
+    [
+      "Leaving mineral make-up on before the light",
+      "Cleanse everything off, including mascara."
+    ],
+    [
+      "LED for a client with melasma",
+      "With melasma, no LED at all. In the stricter column, LED only after a patch test."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This treatment has no squeezing. In most cases you can wear make-up today.\""
+    ],
+    [
+      "During",
+      "\"Now eyewear and light. It is not hot. If anything is unpleasant, tell me and I will stop.\""
+    ],
+    [
+      "After",
+      "\"Until the event, no scrub and no peel at home. Just moisture and protection.\""
+    ]
+  ]
+}
