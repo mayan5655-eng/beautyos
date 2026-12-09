@@ -45,18 +45,49 @@
       "r": "Thick, oily skin, in a client who has already used active ingredients without irritation."
     },
     "rows": [
-      ["Preparing the barrier beforehand", "Two weeks of moisture and calming", "One week of moisture", "No special preparation, if the skin is calm"],
-      ["Patch test", "On the arm for a few days, then a spot on the jawline", "On the arm for a few days", "Behind the ear, at least 24 hours"],
-      ["Starting", "Very low concentration, a few evenings a week, possibly over a moisturiser", "Low concentration, a few evenings a week", "Low concentration, a few evenings a week"],
-      ["Stepping up", "Only after several completely calm weeks", "After two calm weeks", "After two calm weeks"],
-      ["Stopping before a peel in the salon", "Two weeks", "5–7 days", "5–7 days"]
+      [
+        "Preparing the barrier beforehand",
+        "Two weeks of moisture and calming",
+        "One week of moisture",
+        "No special preparation, if the skin is calm"
+      ],
+      [
+        "Patch test",
+        "On the arm for a few days, then a spot on the jawline",
+        "On the arm for a few days",
+        "Behind the ear, at least 24 hours"
+      ],
+      [
+        "Starting",
+        "Very low concentration, a few evenings a week, possibly over a moisturiser",
+        "Low concentration, a few evenings a week",
+        "Low concentration, a few evenings a week"
+      ],
+      [
+        "Stepping up",
+        "Only after several completely calm weeks",
+        "After two calm weeks",
+        "After two calm weeks"
+      ],
+      [
+        "Stopping before a peel in the salon",
+        "Two weeks",
+        "5–7 days",
+        "5–7 days"
+      ]
     ],
     "why": "<b>Why:</b> irritation from retinol on darker skin can leave a mark ([[PIH]]), and on sensitive skin turn into inflammation. A low cosmetic concentration and a slow step-up prevent this. Everyone starts at the low end."
   },
   "prep": {
     "cards": [
-      ["When booking", "Ask her to bring all the products she uses, including what she has bought and not started."],
-      ["Before you start", "The {{form:general}} filled in, with attention to pregnancy, planning a pregnancy and medicines for the skin."]
+      [
+        "When booking",
+        "Ask her to bring all the products she uses, including what she has bought and not started."
+      ],
+      [
+        "Before you start",
+        "The {{form:general}} filled in, with attention to pregnancy, planning a pregnancy and medicines for the skin."
+      ]
     ],
     "why": "<b>Why see all the products:</b> retinol together with an acid or a home exfoliant on the same evening is a recipe for irritation."
   },
@@ -102,7 +133,7 @@
     },
     {
       "title": "Start plan",
-      "text": "Write a calendar: which evenings, how much, and where not to apply it (the creases beside the nose, the corners of the mouth and close to the eyes). Recommend starting with a few evenings a week and stepping up only when the skin has been calm for two weeks. A low cosmetic concentration, according to the manufacturer's instructions. In the EU and Northern Ireland, face products are limited to 0.3% retinol equivalent; check the current rules in Great Britain.",
+      "text": "Write a calendar: which evenings, how much, and where not to apply it (the creases beside the nose, the corners of the mouth and close to the eyes). Recommend starting with a few evenings a week and stepping up only when the skin has been calm for two weeks. A low cosmetic concentration, according to the manufacturer's instructions. Great Britain sets no limit on retinol in cosmetics; the EU and Northern Ireland limit face products to 0.3% retinol equivalent, and many UK products follow it. Tretinoin is prescription-only.",
       "why": "<b>Why gradually:</b> in the first weeks the skin is adjusting, and slight dryness and gentle flaking are expected. Stepping up quickly turns them into irritation that forces her to stop.",
       "check": "There is a written calendar, and the client knows when to step up and when to step back."
     },
@@ -132,20 +163,47 @@
   "doctor": "Refer to a dermatologist if swelling, blisters or a spreading rash appear after retinol, irritation that does not pass a few days after she stopped, or severe acne that cosmetic retinol is not meant to treat. A client using a prescription retinoid: questions about the dose and combining products go only to the prescribing doctor.",
   "series": {
     "cards": [
-      ["Follow-up", "A follow-up visit after about 4 weeks: how the skin is reacting, whether she can step up, and whether to slow down."],
-      ["Records you must keep", "That the client is on a retinol routine, the concentration and frequency, the date she started, the reactions, and the dates to stop before treatments."]
+      [
+        "Follow-up",
+        "A follow-up visit after about 4 weeks: how the skin is reacting, whether she can step up, and whether to slow down."
+      ],
+      [
+        "Records you must keep",
+        "That the client is on a retinol routine, the concentration and frequency, the date she started, the reactions, and the dates to stop before treatments."
+      ]
     ],
     "why": "<b>Why keep records:</b> at every salon treatment you will need to know whether she is on retinol and when she stopped. It changes the strength."
   },
   "tip": "Ask the client to note on the calendar at home how her skin felt each morning after retinol: fine, dry, stinging. At the follow-up visit you will see the pattern together, and it is easier to decide whether to step up or slow down.",
   "glossary": [
-    ["retinol", "A cosmetic vitamin A ingredient that speeds up skin renewal. At first it dries and irritates. Not in pregnancy or breastfeeding."],
-    ["retinoids", "The whole family of vitamin A ingredients: retinol in cosmetics, and prescription medicines such as tretinoin (retinoic acid). They are stopped before peels and waxing."],
-    ["skin barrier", "The outer layer that stops water loss and keeps out irritants. A damaged barrier stings with every product, so you strengthen it before retinol."],
-    ["patch test", "Applying a little of the product to a hidden area and reading it after a set time, before you apply it to the face."],
-    ["Fitzpatrick scale", "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. I is the fairest, VI the darkest."],
-    ["rosacea", "A chronic skin condition with redness on the cheeks and nose and visible small blood vessels. The skin reacts strongly to irritation."],
-    ["PIH (post-inflammatory hyperpigmentation)", "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin."]
+    [
+      "retinol",
+      "A cosmetic vitamin A ingredient that speeds up skin renewal. At first it dries and irritates. Not in pregnancy or breastfeeding."
+    ],
+    [
+      "retinoids",
+      "The whole family of vitamin A ingredients: retinol in cosmetics, and prescription medicines such as tretinoin (retinoic acid). They are stopped before peels and waxing."
+    ],
+    [
+      "skin barrier",
+      "The outer layer that stops water loss and keeps out irritants. A damaged barrier stings with every product, so you strengthen it before retinol."
+    ],
+    [
+      "patch test",
+      "Applying a little of the product to a hidden area and reading it after a set time, before you apply it to the face."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. I is the fairest, VI the darkest."
+    ],
+    [
+      "rosacea",
+      "A chronic skin condition with redness on the cheeks and nose and visible small blood vessels. The skin reacts strongly to irritation."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin."
+    ]
   ],
   "purpose": "To make sure the client may start retinol, prepare the skin, and build a slow start that prevents irritation.",
   "sources": [
@@ -155,22 +213,61 @@
   ],
   "reviewed": null,
   "glance": [
-    ["Time", "30 minutes"],
-    ["Depth", "Home routine"],
-    ["Skin types", "All, with adjustments"],
-    ["Pregnancy and breastfeeding", "No. Postpone, and offer a classic facial"],
-    ["Frequency", "One visit and a follow-up after a month"],
-    ["Level", "Advanced"]
+    [
+      "Time",
+      "30 minutes"
+    ],
+    [
+      "Depth",
+      "Home routine"
+    ],
+    [
+      "Skin types",
+      "All, with adjustments"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No. Postpone, and offer a classic facial"
+    ],
+    [
+      "Frequency",
+      "One visit and a follow-up after a month"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
   ],
   "mistakes": [
-    ["Starting retinol every evening from the first day", "A few evenings a week, stepping up only when the skin is calm."],
-    ["Forgetting to ask about planning a pregnancy", "Ask directly. Planning a pregnancy is also a reason not to start."],
-    ["Retinol and acid on the same evening", "Keep them apart. At first only retinol, moisture and sun protection."],
-    ["Not noting in the record that she is on retinol", "Mark it, and stop it before peels and facial waxing."]
+    [
+      "Starting retinol every evening from the first day",
+      "A few evenings a week, stepping up only when the skin is calm."
+    ],
+    [
+      "Forgetting to ask about planning a pregnancy",
+      "Ask directly. Planning a pregnancy is also a reason not to start."
+    ],
+    [
+      "Retinol and acid on the same evening",
+      "Keep them apart. At first only retinol, moisture and sun protection."
+    ],
+    [
+      "Not noting in the record that she is on retinol",
+      "Mark it, and stop it before peels and facial waxing."
+    ]
   ],
   "say": [
-    ["Before", "\"Retinol needs time, and only sticking with it gives it a chance to work. So we will start slowly, so your skin does not get upset and you do not have to stop.\""],
-    ["During", "\"In the first few weeks a little dryness and flaking is fine. Stinging or redness is a sign to slow down, not to stop completely.\""],
-    ["After", "\"Evenings only, sunscreen every morning, and before every treatment with me, tell me you are on retinol.\""]
+    [
+      "Before",
+      "\"Retinol needs time, and only sticking with it gives it a chance to work. So we will start slowly, so your skin does not get upset and you do not have to stop.\""
+    ],
+    [
+      "During",
+      "\"In the first few weeks a little dryness and flaking is fine. Stinging or redness is a sign to slow down, not to stop completely.\""
+    ],
+    [
+      "After",
+      "\"Evenings only, sunscreen every morning, and before every treatment with me, tell me you are on retinol.\""
+    ]
   ]
 }

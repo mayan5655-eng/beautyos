@@ -28,7 +28,7 @@
       "Pregnancy and breastfeeding: no peel. Offer a gentle classic facial until breastfeeding has finished",
       "Allergy to aspirin or to salicylates: this is the same chemical family as salicylic acid",
       "Taking aspirin or medicines from the salicylate family regularly",
-      "Under 18 without a parent's consent. In England a minimum age of 18 has been proposed for licensed procedures, so check the current position",
+      "Under 18 without a parent's consent. In the UK, 18 or over is required by law in Scotland from 6 September 2027 and proposed in England, so check the current position",
       "Isotretinoin tablets for acne in the last six months. They thin the skin a great deal",
       "An active herpes sore (cold sore on the lip): do not treat until it has fully healed. If the client gets recurring herpes, recommend she asks a doctor about prevention before a peel around the mouth, because the peel can trigger it",
       "Open wounds, sunburn, inflammation or infection in the area (fungal infection, impetigo, warts)",
@@ -118,7 +118,7 @@
     "why": "<b>Why a test:</b> the client does not always know she is allergic to salicylates. A test on a small spot reveals it before the acid is on the whole face."
   },
   "equipment": [
-    "Ready-to-use professional [[BHA]] product, within the concentration limits permitted in cosmetics (according to the manufacturer's instructions). In GB cosmetics law salicylic acid in face products is capped at 2%: use only a product whose UK safety report covers professional use, or choose a non-BHA acid",
+    "Ready-to-use professional [[BHA]] product, within the concentration limits permitted in cosmetics (according to the manufacturer's instructions). UK cosmetics may contain no more than 2% salicylic acid (most products): use only a product whose UK safety report covers professional use, or choose a non-BHA acid",
     "Cleanser, a degreasing product, petroleum jelly, eye pads",
     "Brush or gauze, timer, hand fan",
     "Gentle cleanser for rinsing off the crystals, cold compresses",
@@ -185,7 +185,7 @@
     ],
     "why": "<b>What to expect:</b> in the first few days the skin is dry and peels a little, and sometimes \"brings out\" a few spots. This passes. The change is gradual and differs from client to client. Compare photos in the middle of the course and at the end."
   },
-  "doctor": "Ringing in the ears, nausea or dizziness (get medical help at once), a rash or swelling, blisters, crusting, or redness that does not pass within 48 hours. Record it, photograph it and refer.",
+  "doctor": "Ringing in the ears, nausea or dizziness (get medical help at once: NHS 111 (NHS 24 in Scotland), or 999 if she is struggling to breathe), a rash or swelling, blisters, crusting, or redness that does not pass within 48 hours. Record it, photograph it and refer.",
   "series": {
     "cards": [
       [
@@ -199,7 +199,7 @@
     ],
     "why": "<b>Records you must keep:</b> product name, number of layers, time, whether crystals appeared, and dryness in the days after."
   },
-  "tip": "UK prerequisites: England plans to bring superficial chemical peels into its licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises. The scheme is not in force yet and has no start date, and a minimum client age of 18 has been proposed. Scotland, Wales and Northern Ireland have separate rules. Check the current position before you offer this peel. The white that appears with a BHA alarms new therapists. Wipe gently with damp gauze: if it comes off, it is crystals. If the skin under it is white, the skin has been damaged, and you rinse at once.",
+  "tip": "UK prerequisites: England plans to bring this peel into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. In Scotland, superficial peels, microneedling under 1.5 mm, radiofrequency and light treatments need a licence from 6 September 2027, and clients must be 18 or over. Wales and Northern Ireland have their own rules. Check the current position where you work before you offer it. The white that appears with a BHA alarms new therapists. Wipe gently with damp gauze: if it comes off, it is crystals. If the skin under it is white, the skin has been damaged, and you rinse at once.",
   "glossary": [
     [
       "salicylic acid",
@@ -238,7 +238,7 @@
       "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
     ],
     [
-      "isotretinoin (Roaccutane)",
+      "isotretinoin (e.g. Roaccutane)",
       "A strong acne medicine taken as tablets. It thins the skin, so no peels for six months after it."
     ]
   ],

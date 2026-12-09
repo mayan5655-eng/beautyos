@@ -7,7 +7,12 @@
   "lang": "en-GB",
   "title": "Repairing sun damage (photoageing)",
   "subtitle": "For skin that has had a lot of sun: fine lines, rough texture, pigmentation and visible capillaries. Antioxidants, gentle exfoliation and red light, and a check of every rough area.",
-  "tags": ["Depth: skin surface only", "60 minutes", "Sun-damaged skin, not sensitive", "Course, every 2–4 weeks"],
+  "tags": [
+    "Depth: skin surface only",
+    "60 minutes",
+    "Sun-damaged skin, not sensitive",
+    "Course, every 2–4 weeks"
+  ],
   "purpose": "To improve texture, radiance and evenness in sun-damaged skin, and to recognise signs that need a doctor before you treat them.",
   "what": {
     "text": "Sun damage ([[photoageing]]) is what years of radiation do to the skin: fine lines and wrinkles, rough texture, pigmentation, visible capillaries, loose skin, and sometimes large blackheads on the cheeks. The treatment combines three things: gentle exfoliation that smooths the texture, [[antioxidants]] that protect against further damage, and red light from an [[LED device]], which studies show can slightly improve fine lines, texture and pigmentation.",
@@ -41,19 +46,55 @@
       "r": "Thick, rough skin that has had this treatment with you with no reaction."
     },
     "rows": [
-      ["Exfoliation", "Gentle enzyme, short time", "Enzyme, or a gentle acid peel from chapter 6 if tolerated in the past", "Enzyme or a gentle acid, full time following the manufacturer"],
-      ["Warmth", "None", "A warm towel", "A warm towel"],
-      ["Red light", "Not in pregnancy. Otherwise following the manufacturer and your training, starting with the shortest time", "Following the manufacturer and your training", "Following the manufacturer and your training"],
-      ["Massage", "Light", "Medium", "Medium"],
-      ["Interval", "4 weeks", "2–4 weeks", "2–3 weeks"],
-      ["Season", "Autumn and winter", "Autumn to spring", "All year, with full protection"]
+      [
+        "Exfoliation",
+        "Gentle enzyme, short time",
+        "Enzyme, or a gentle acid peel from chapter 6 if tolerated in the past",
+        "Enzyme or a gentle acid, full time following the manufacturer"
+      ],
+      [
+        "Warmth",
+        "None",
+        "A warm towel",
+        "A warm towel"
+      ],
+      [
+        "Red light",
+        "Not in pregnancy. Otherwise following the manufacturer and your training, starting with the shortest time",
+        "Following the manufacturer and your training",
+        "Following the manufacturer and your training"
+      ],
+      [
+        "Massage",
+        "Light",
+        "Medium",
+        "Medium"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "2–4 weeks",
+        "2–3 weeks"
+      ],
+      [
+        "Season",
+        "Autumn and winter",
+        "Autumn to spring",
+        "All year, with full protection"
+      ]
     ],
     "why": "<b>Why:</b> on darker skin exfoliation easily leaves a mark ([[PIH]]). On thin skin you start with a little, because it injures quickly. The light itself is gentle, but you start with the shortest time, as with anything new."
   },
   "prep": {
     "cards": [
-      ["A week before", "No scrubs or acids at home. Stop retinol 3 days before."],
-      ["On the day", "No make-up. Ask about new medication, especially medicines that increase sensitivity to the sun."]
+      [
+        "A week before",
+        "No scrubs or acids at home. Stop retinol 3 days before."
+      ],
+      [
+        "On the day",
+        "No make-up. Ask about new medication, especially medicines that increase sensitivity to the sun."
+      ]
     ],
     "why": "<b>Why ask about medication:</b> some antibiotics and other common medicines increase sensitivity to light, and then you skip the light stage."
   },
@@ -66,7 +107,12 @@
     "Moisturiser and sunscreen SPF 30 or higher",
     "Magnifying lamp"
   ],
-  "forms": ["general", "treatment-consent", "skin-assessment", "pregnancy"],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
   "steps": [
     {
       "title": "Consultation and forms",
@@ -129,18 +175,39 @@
   "doctor": "Refer to a doctor if: there is a rough, scaly area that keeps coming back and does not go away. A spot that is changing, bleeding, not healing or has irregular edges. A sore that does not close. A shiny or pearly bump. A client with a lot of sun damage: recommend a regular skin check with a doctor.",
   "series": {
     "cards": [
-      ["Course", "6 treatments every 2–4 weeks following the table, then maintenance every one or two months."],
-      ["Records you must keep", "The map, which exfoliation and for how long, whether there was light and, if not, why you skipped it, how the skin reacted, and photos only with written consent."]
+      [
+        "Course",
+        "6 treatments every 2–4 weeks following the table, then maintenance every one or two months."
+      ],
+      [
+        "Records you must keep",
+        "The map, which exfoliation and for how long, whether there was light and, if not, why you skipped it, how the skin reacted, and photos only with written consent."
+      ]
     ],
     "why": "<b>Why record why you skipped:</b> at the next treatment you will know whether the reason still applies, for example a medicine she has finished."
   },
-  "tip": "UK prerequisites: England plans to bring superficial chemical peels and LED light treatments, such as the acid and red light stages here, into its licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises. The scheme is not in force yet and has no start date, and a minimum client age of 18 has been proposed. Scotland, Wales and Northern Ireland have separate rules. Check the current position before you offer the acid and light stages. A client with sun damage usually comes because of the wrinkles. You see all of her skin. If there is an area that does not look right to you, tell her simply that you do not want to touch it before a doctor has seen it. Most clients appreciate that.",
+  "tip": "UK prerequisites: England plans to bring the acid and red light stages of this treatment into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. In Scotland, superficial peels, microneedling under 1.5 mm, radiofrequency and light treatments need a licence from 6 September 2027, and clients must be 18 or over. Wales and Northern Ireland have their own rules. Check the current position where you work before you offer them. A client with sun damage usually comes because of the wrinkles. You see all of her skin. If there is an area that does not look right to you, tell her simply that you do not want to touch it before a doctor has seen it. Most clients appreciate that.",
   "glossary": [
-    ["photoageing", "The changes the sun makes to the skin over the years: wrinkles, rough texture, pigmentation, capillaries and loss of firmness. American texts spell it photoaging."],
-    ["antioxidants", "Ingredients such as vitamin C and vitamin E that help protect the skin from the damage that sun and pollution cause."],
-    ["LED device", "A device that shines light of a particular colour on the skin without heat. Red light is used for renewal, blue light for acne."],
-    ["Fitzpatrick scale", "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest."],
-    ["PIH (post-inflammatory hyperpigmentation)", "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."]
+    [
+      "photoageing",
+      "The changes the sun makes to the skin over the years: wrinkles, rough texture, pigmentation, capillaries and loss of firmness. American texts spell it photoaging."
+    ],
+    [
+      "antioxidants",
+      "Ingredients such as vitamin C and vitamin E that help protect the skin from the damage that sun and pollution cause."
+    ],
+    [
+      "LED device",
+      "A device that shines light of a particular colour on the skin without heat. Red light is used for renewal, blue light for acne."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ]
   ],
   "sources": [
     "American Academy of Dermatology (AAD): red light, improvement in fine lines, pigmentation and texture in studies",
@@ -150,22 +217,61 @@
   ],
   "reviewed": null,
   "glance": [
-    ["Time", "60 minutes"],
-    ["Depth", "Skin surface only"],
-    ["Skin types", "Sun-damaged, not sensitive"],
-    ["Pregnancy and breastfeeding", "Only after a conversation, no light and no acids"],
-    ["Frequency", "Every 2–4 weeks"],
-    ["Level", "Advanced"]
+    [
+      "Time",
+      "60 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Sun-damaged, not sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, no light and no acids"
+    ],
+    [
+      "Frequency",
+      "Every 2–4 weeks"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
   ],
   "mistakes": [
-    ["Exfoliating a rough area that keeps coming back", "Such an area goes to a doctor, not to exfoliation."],
-    ["Light without protective goggles", "Goggles for you and the client, at every treatment."],
-    ["Retinol on the skin before the light", "Retinol irritates, and with exfoliation the skin is more irritated. No retinol before or after."],
-    ["Treating only the face", "Antioxidants and protection on the neck and décolleté too."]
+    [
+      "Exfoliating a rough area that keeps coming back",
+      "Such an area goes to a doctor, not to exfoliation."
+    ],
+    [
+      "Light without protective goggles",
+      "Goggles for you and the client, at every treatment."
+    ],
+    [
+      "Retinol on the skin before the light",
+      "Retinol irritates, and with exfoliation the skin is more irritated. No retinol before or after."
+    ],
+    [
+      "Treating only the face",
+      "Antioxidants and protection on the neck and décolleté too."
+    ]
   ],
   "say": [
-    ["Before", "\"I will go over all of your skin closely, including your ears and lip. The sun has left its marks, and I want to see all of them.\""],
-    ["During", "\"Now red light. It is not hot and it does not hurt. The goggles stay on the whole time.\""],
-    ["After", "\"What decides the result is the sunscreen every morning, on your neck and your hands too.\""]
+    [
+      "Before",
+      "\"I will go over all of your skin closely, including your ears and lip. The sun has left its marks, and I want to see all of them.\""
+    ],
+    [
+      "During",
+      "\"Now red light. It is not hot and it does not hurt. The goggles stay on the whole time.\""
+    ],
+    [
+      "After",
+      "\"What decides the result is the sunscreen every morning, on your neck and your hands too.\""
+    ]
   ]
 }

@@ -34,7 +34,7 @@
       "Open wounds, sunburn, inflammation or infection in the area (fungal infection, impetigo, warts)",
       "Waxing in the area in the last week, injections in the last week, or laser, a peel or microdermabrasion in the last two weeks",
       "Vitamin A creams (retinol or a prescription cream) in the last week, and on darker skin in the last two weeks. They already exfoliate the skin by themselves",
-      "Under 18 without a parent's consent. In England a minimum age of 18 has been proposed for licensed procedures, so check the current position"
+      "Under 18 without a parent's consent. In the UK, 18 or over is required by law in Scotland from 6 September 2027 and proposed in England, so check the current position"
     ],
     "why": "<b>Why:</b> severe acne needs medical treatment, and a peel only delays it. Skin on acne medicines is already exfoliated and irritated.",
     "adapt": [
@@ -120,7 +120,7 @@
     "why": "<b>Why no grains:</b> a grainy scrub spreads bacteria and irritates spots. The acid does the work without friction."
   },
   "equipment": [
-    "Ready-to-use professional combined salicylic and mandelic product, within the limits permitted in cosmetics (according to the manufacturer's instructions). In GB cosmetics law salicylic acid in face products is capped at 2%: use only a product whose UK safety report covers professional use, or choose a non-BHA acid such as mandelic acid alone",
+    "Ready-to-use professional combined salicylic and mandelic product, within the limits permitted in cosmetics (according to the manufacturer's instructions). UK cosmetics may contain no more than 2% salicylic acid (most products): use only a product whose UK safety report covers professional use, or choose a non-BHA acid such as mandelic acid alone",
     "Cleanser, a degreasing product, petroleum jelly, eye pads",
     "Brush, cotton buds, timer, hand fan",
     "Gentle cleanser for rinsing, cold compresses",
@@ -201,7 +201,7 @@
     ],
     "why": "<b>Records you must keep:</b> product, layers, time, the number of active spots, and new marks."
   },
-  "tip": "UK prerequisites: England plans to bring superficial chemical peels into its licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises. The scheme is not in force yet and has no start date, and a minimum client age of 18 has been proposed. Scotland, Wales and Northern Ireland have separate rules. Check the current position before you offer this peel. With acne, the most important measure is not how many spots have gone but how many marks did not form. A calm course with no extractions and no strong pink will leave cleaner skin than an \"aggressive\" one.",
+  "tip": "UK prerequisites: England plans to bring this peel into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. In Scotland, superficial peels, microneedling under 1.5 mm, radiofrequency and light treatments need a licence from 6 September 2027, and clients must be 18 or over. Wales and Northern Ireland have their own rules. Check the current position where you work before you offer it. With acne, the most important measure is not how many spots have gone but how many marks did not form. A calm course with no extractions and no strong pink will leave cleaner skin than an \"aggressive\" one.",
   "glossary": [
     [
       "salicylic acid",
@@ -240,7 +240,7 @@
       "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
     ],
     [
-      "isotretinoin (Roaccutane)",
+      "isotretinoin (e.g. Roaccutane)",
       "A strong acne medicine taken as tablets. It thins the skin, so no peels for six months after it."
     ]
   ],

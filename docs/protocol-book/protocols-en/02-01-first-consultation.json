@@ -27,7 +27,7 @@
     "items": [
       "There is no situation in which you skip the consultation. What is checked here is whether you treat after it",
       "A client who refuses to answer the health questions or to sign: do not start an active treatment",
-      "A client under 18 without a parent's consent: do the conversation only, and book the treatment once you have written consent"
+      "A client under 18 without a parent's consent: do the conversation only, and book the treatment once you have written consent. Under 16: written parental consent and a parent present at the treatment; do not rely on Gillick competence, which is about medical treatment"
     ],
     "why": "<b>Why:</b> without full information you cannot know whether there is a [[contraindication]]. Treating without a signed form puts the client at risk and leaves you unprotected if there is a complaint.",
     "adapt": [
@@ -44,18 +44,49 @@
       "r": "Thick, oily skin with no sensitivity, that has already had similar treatments with no unusual reaction, and you have records of them."
     },
     "rows": [
-      ["Length of the consultation", "Full, including the extended allergy questionnaire", "Full", "Full. An experienced client also answers every question"],
-      ["Patch test before an active product", "Always, read after 48 hours", "Always, read after 24–48 hours", "For every new product, read after at least 24 hours"],
-      ["First treatment", "A gentle classic facial, with no acids and no devices", "Classic, or an active treatment at the low end", "An active treatment at the low end"],
-      ["Time until the first active treatment", "After one introductory treatment, and after weeks of preparation", "After a patch test and a short preparation", "After a patch test"],
-      ["Updating the form", "At every visit ask what has changed", "At every visit ask what has changed, and a new form once a year", "At every visit ask what has changed, and a new form once a year"]
+      [
+        "Length of the consultation",
+        "Full, including the extended allergy questionnaire",
+        "Full",
+        "Full. An experienced client also answers every question"
+      ],
+      [
+        "Patch test before an active product",
+        "Always, read after 48 hours",
+        "Always, read after 24–48 hours",
+        "For every new product, read after at least 24 hours"
+      ],
+      [
+        "First treatment",
+        "A gentle classic facial, with no acids and no devices",
+        "Classic, or an active treatment at the low end",
+        "An active treatment at the low end"
+      ],
+      [
+        "Time until the first active treatment",
+        "After one introductory treatment, and after weeks of preparation",
+        "After a patch test and a short preparation",
+        "After a patch test"
+      ],
+      [
+        "Updating the form",
+        "At every visit ask what has changed",
+        "At every visit ask what has changed, and a new form once a year",
+        "At every visit ask what has changed, and a new form once a year"
+      ]
     ],
     "why": "<b>Why:</b> on darker skin any irritation can leave a mark ([[PIH]]), and sensitive skin reacts more strongly. So you start gently and learn the skin before you increase the strength. The low end at the first treatment applies to every column."
   },
   "prep": {
     "cards": [
-      ["When you book the appointment", "Send the client the {{form:general}} to fill in beforehand, and ask her to bring a list of the medicines and products she uses."],
-      ["On the day", "Ask her to come without heavy make-up. If she arrives wearing make-up, cleanse before you look at the skin."]
+      [
+        "When you book the appointment",
+        "Send the client the {{form:general}} to fill in beforehand, and ask her to bring a list of the medicines and products she uses."
+      ],
+      [
+        "On the day",
+        "Ask her to come without heavy make-up. If she arrives wearing make-up, cleanse before you look at the skin."
+      ]
     ],
     "why": "<b>Why beforehand:</b> at home she has time to think and check the names of medicines. A questionnaire filled in hurriedly at the door misses exactly the important details."
   },
@@ -142,22 +173,55 @@
   "doctor": "Refer to a dermatologist if you see: a mole or lesion with ABCDE signs, or one that has changed, bleeds or does not heal. Acne with deep lumps, cysts or scars forming now. Signs of infection. A rash around the mouth or eyes that gets worse with creams (2.12). Redness with eye symptoms. A client who describes a severe allergic reaction in the past (2.10).",
   "series": {
     "cards": [
-      ["Frequency", "A full consultation once. At every visit ask \"what has changed since last time?\", and once a year fill in a new form."],
-      ["Records you must keep", "The signed consultation form, the assessment form with the decision and the column, the treatment consent, and the home recommendations. Keep them in the client record."]
+      [
+        "Frequency",
+        "A full consultation once. At every visit ask \"what has changed since last time?\", and once a year fill in a new form."
+      ],
+      [
+        "Records you must keep",
+        "The signed consultation form, the assessment form with the decision and the column, the treatment consent, and the home recommendations. Keep them in the client record."
+      ]
     ],
     "why": "<b>Why keep records:</b> records are your memory, and the proof that you checked. If there is a complaint, what is not written down counts as not checked."
   },
   "tip": "End the conversation with the question \"Is there anything else that matters to you that I should know?\". Very often that is exactly where the important thing comes up: a treatment that left a mark, trying for a baby, or a fear of something.",
   "glossary": [
-    ["case history", "A structured conversation with the client about her health, medicines, previous treatments and lifestyle. Without it you cannot know whether there is a contraindication."],
-    ["isotretinoin", "A prescription medicine for severe acne (Roaccutane). The skin becomes thin and is easily injured, so during the course and for six months afterwards there are no peels, facial waxing, abrasion or needles."],
-    ["contraindication", "A situation in which you do not treat, or treat only with adjustments, because the treatment could cause harm."],
-    ["Fitzpatrick scale", "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and rarely burns."],
-    ["rosacea", "A chronic skin condition with redness on the cheeks and nose, visible small blood vessels and sometimes spots. The skin reacts strongly to heat and irritation."],
-    ["patch test", "Applying a small amount of a product to a small, hidden area and reading it after a set time, to see whether there is a reaction before you apply it to the whole face."],
-    ["PIH (post-inflammatory hyperpigmentation)", "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."],
-    ["ABCDE", "Warning signs in a mole: asymmetry, an unclear border, several colours, a large diameter, or a recent change. Any one of them is a reason to refer to a doctor."],
-    ["cysts", "Painful, deep lumps under the skin in severe acne. Do not squeeze them. They need a dermatologist."]
+    [
+      "case history",
+      "A structured conversation with the client about her health, medicines, previous treatments and lifestyle. Without it you cannot know whether there is a contraindication."
+    ],
+    [
+      "isotretinoin",
+      "A prescription medicine for severe acne (e.g. Roaccutane). The skin becomes thin and is easily injured, so during the course and for six months afterwards there are no peels, facial waxing, abrasion or needles."
+    ],
+    [
+      "contraindication",
+      "A situation in which you do not treat, or treat only with adjustments, because the treatment could cause harm."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and rarely burns."
+    ],
+    [
+      "rosacea",
+      "A chronic skin condition with redness on the cheeks and nose, visible small blood vessels and sometimes spots. The skin reacts strongly to heat and irritation."
+    ],
+    [
+      "patch test",
+      "Applying a small amount of a product to a small, hidden area and reading it after a set time, to see whether there is a reaction before you apply it to the whole face."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."
+    ],
+    [
+      "ABCDE",
+      "Warning signs in a mole: asymmetry, an unclear border, several colours, a large diameter, or a recent change. Any one of them is a reason to refer to a doctor."
+    ],
+    [
+      "cysts",
+      "Painful, deep lumps under the skin in severe acne. Do not squeeze them. They need a dermatologist."
+    ]
   ],
   "purpose": "To get to know the client and her skin, find any reason not to treat, and choose a treatment and a column in the adjustment table.",
   "sources": [
@@ -168,22 +232,61 @@
   ],
   "reviewed": null,
   "glance": [
-    ["Time", "30–45 minutes"],
-    ["Depth", "No active treatment"],
-    ["Skin types", "All"],
-    ["Pregnancy and breastfeeding", "Allowed. The consultation decides what is allowed after it"],
-    ["Frequency", "Once, an update at every visit and once a year"],
-    ["Level", "Beginner"]
+    [
+      "Time",
+      "30–45 minutes"
+    ],
+    [
+      "Depth",
+      "No active treatment"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed. The consultation decides what is allowed after it"
+    ],
+    [
+      "Frequency",
+      "Once, an update at every visit and once a year"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
   ],
   "mistakes": [
-    ["Letting the client fill in the questionnaire alone and not going through it", "Read it together and ask about every \"yes\" and every empty line."],
-    ["Not asking what she applies at home", "Retinol or acid at home changes the strength of every treatment in the salon."],
-    ["Looking at the skin straight after cleansing", "Wait a few minutes for the redness from touching to fade."],
-    ["Promising a result", "Explain what is reasonable to expect, how many treatments, and what depends on the home routine."]
+    [
+      "Letting the client fill in the questionnaire alone and not going through it",
+      "Read it together and ask about every \"yes\" and every empty line."
+    ],
+    [
+      "Not asking what she applies at home",
+      "Retinol or acid at home changes the strength of every treatment in the salon."
+    ],
+    [
+      "Looking at the skin straight after cleansing",
+      "Wait a few minutes for the redness from touching to fade."
+    ],
+    [
+      "Promising a result",
+      "Explain what is reasonable to expect, how many treatments, and what depends on the home routine."
+    ]
   ],
   "say": [
-    ["Before", "\"Before we start, a few questions about your health. This stays with me, and it is what keeps you safe during treatment.\""],
-    ["During", "\"Now I am looking at your skin close up. I am noting what I see, and then we will decide together what suits you.\""],
-    ["After", "\"This is our plan. If anything changes, a new medicine, a pregnancy, a treatment with a doctor, let me know before you come in.\""]
+    [
+      "Before",
+      "\"Before we start, a few questions about your health. This stays with me, and it is what keeps you safe during treatment.\""
+    ],
+    [
+      "During",
+      "\"Now I am looking at your skin close up. I am noting what I see, and then we will decide together what suits you.\""
+    ],
+    [
+      "After",
+      "\"This is our plan. If anything changes, a new medicine, a pregnancy, a treatment with a doctor, let me know before you come in.\""
+    ]
   ]
 }

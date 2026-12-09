@@ -7,7 +7,12 @@
   "lang": "en-GB",
   "title": "Rescue for over-exfoliated skin",
   "subtitle": "The skin burns, stings and looks shiny after acids, retinol or scrubbing. Stop everything, calm the skin, and build a gradual return plan with the client.",
-  "tags": ["Depth: skin surface only", "45 minutes", "Sensitive, irritated skin", "One visit plus a review"],
+  "tags": [
+    "Depth: skin surface only",
+    "45 minutes",
+    "Sensitive, irritated skin",
+    "One visit plus a review"
+  ],
   "purpose": "To stop the irritation, give the skin back comfort and lipids, and give the client a clear plan of what to stop and when to go back.",
   "what": {
     "text": "Over-exfoliation happens when the skin gets more acids, retinol, scrubbing or brushing than it can take. The protective top layer is damaged (the [[skin barrier]]): water escapes from it quickly, and every product gets in and burns. In this treatment you add no actives at all. Cleanse once, cool, calm, replace lipids and give the skin time.",
@@ -29,7 +34,7 @@
     "why": "<b>Why:</b> skin injured to the point of blisters or weeping needs a diagnosis and sometimes medical treatment. A cosmetic treatment on it brings in bacteria and delays healing.",
     "adapt": [
       "The client is applying a prescription product (a retinoid or an acid from a dermatologist): do not tell her to stop a medicine. Calm the skin, and ask her to tell the prescribing doctor that her skin is irritated",
-      "Isotretinoin (Roaccutane) tablets now or in the last six months: this treatment is suitable, only with no exfoliation of any kind and no heat",
+      "Isotretinoin (e.g. Roaccutane) tablets now or in the last six months: this treatment is suitable, only with no exfoliation of any kind and no heat",
       "Darker skin, rosacea, pregnancy and breastfeeding: work in the stricter column"
     ]
   },
@@ -41,20 +46,61 @@
       "r": "Mild irritation that started only a few days ago, in one area only, on thick skin."
     },
     "rows": [
-      ["Cleansing", "One gentle cleanse, with the fingers only", "One gentle cleanse", "One gentle cleanse"],
-      ["Water", "Lukewarm to cool", "Lukewarm", "Lukewarm"],
-      ["Cooling", "Cool compresses over the whole face", "Compresses on the red areas", "As the client prefers"],
-      ["Touch and hands", "Resting hands only, no gliding", "Very light gliding", "Light lymphatic strokes"],
-      ["Mask", "Alginate or cool gel", "Alginate or cool gel", "Calming cream mask"],
-      ["Return to an active", "Only after a review at which the skin is completely quiet, one active at the lowest strength", "After the review, one active, twice a week", "After the review, one active, gradually"],
-      ["Review visit", "After one week", "After 1–2 weeks", "After two weeks"]
+      [
+        "Cleansing",
+        "One gentle cleanse, with the fingers only",
+        "One gentle cleanse",
+        "One gentle cleanse"
+      ],
+      [
+        "Water",
+        "Lukewarm to cool",
+        "Lukewarm",
+        "Lukewarm"
+      ],
+      [
+        "Cooling",
+        "Cool compresses over the whole face",
+        "Compresses on the red areas",
+        "As the client prefers"
+      ],
+      [
+        "Touch and hands",
+        "Resting hands only, no gliding",
+        "Very light gliding",
+        "Light lymphatic strokes"
+      ],
+      [
+        "Mask",
+        "Alginate or cool gel",
+        "Alginate or cool gel",
+        "Calming cream mask"
+      ],
+      [
+        "Return to an active",
+        "Only after a review at which the skin is completely quiet, one active at the lowest strength",
+        "After the review, one active, twice a week",
+        "After the review, one active, gradually"
+      ],
+      [
+        "Review visit",
+        "After one week",
+        "After 1–2 weeks",
+        "After two weeks"
+      ]
     ],
     "why": "<b>Why:</b> every bit of friction and heat adds irritation to skin that is already burning. On darker skin, irritation that goes on leaves a dark mark ([[PIH]]) that can last for months, so there you take more care and wait longer."
   },
   "prep": {
     "cards": [
-      ["When booking", "Ask the client to bring all the products she applies, or photograph them, and to arrive without make-up."],
-      ["Before you start", "The client fills in a consultation form. Write down what she applied, how often, and when the stinging started."]
+      [
+        "When booking",
+        "Ask the client to bring all the products she applies, or photograph them, and to arrive without make-up."
+      ],
+      [
+        "Before you start",
+        "The client fills in a consultation form. Write down what she applied, how often, and when the stinging started."
+      ]
     ],
     "why": "<b>Why the products:</b> you almost always find two or three acids or retinol products that the client did not realise were doubling up, for example an acid toner, a serum and a night cream."
   },
@@ -67,7 +113,12 @@
     "Mineral sunscreen (zinc oxide or titanium dioxide) SPF 30 or higher",
     "Disposable gloves, printed home plan sheet"
   ],
-  "forms": ["general", "treatment-consent", "skin-assessment", "pregnancy"],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
   "steps": [
     {
       "title": "Consultation and finding the cause",
@@ -152,19 +203,43 @@
   "doctor": "Refer to a doctor if there are: blisters, crusting, weeping or an open wound. A rash around the mouth, nose or eyes that gets worse with creams. Irritation that has not improved after two weeks of stopping everything. Swollen eyelids, strong itching or a spreading rash, which can point to an allergy and not only to over-exfoliation.",
   "series": {
     "cards": [
-      ["Review visit", "After 1–2 weeks, following the table. Compare with the map from the first visit. If the skin still stings, carry on with the stop plan and book another review."],
-      ["Gradual return", "One active at a time, at the lowest strength, twice a week. Add another only after several weeks with no stinging. Peels in the salon come back only after this (see 6.41)."],
-      ["Records you must keep", "The list of products that caused the irritation, the map, what you applied in the treatment and how the skin reacted. A photo in the same lighting, only with written consent."]
+      [
+        "Review visit",
+        "After 1–2 weeks, following the table. Compare with the map from the first visit. If the skin still stings, carry on with the stop plan and book another review."
+      ],
+      [
+        "Gradual return",
+        "One active at a time, at the lowest strength, twice a week. Add another only after several weeks with no stinging. Peels in the salon come back only after this (see 6.41)."
+      ],
+      [
+        "Records you must keep",
+        "The list of products that caused the irritation, the map, what you applied in the treatment and how the skin reacted. A photo in the same lighting, only with written consent."
+      ]
     ],
     "why": "<b>Why record the products:</b> if the client comes back with the same complaint, you will know at once what has crept back into her routine."
   },
   "tip": "Before you add anything, look for what to take away. In most cases the answer is fewer products, not a new one. A client who leaves you with three products instead of eight and with quiet skin will come back to you.",
   "glossary": [
-    ["skin barrier", "The top layer of the skin: tough cells with lipids between them. It keeps water in and irritants out."],
-    ["ceramides", "Natural lipids found between the cells of the top layer. In a barrier cream they help the skin rebuild itself."],
-    ["perioral dermatitis", "A rash of small red bumps around the mouth, nose or eyes, which often gets worse with heavy creams or steroid creams. It needs a doctor."],
-    ["Fitzpatrick scale", "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest."],
-    ["PIH (post-inflammatory hyperpigmentation)", "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."]
+    [
+      "skin barrier",
+      "The top layer of the skin: tough cells with lipids between them. It keeps water in and irritants out."
+    ],
+    [
+      "ceramides",
+      "Natural lipids found between the cells of the top layer. In a barrier cream they help the skin rebuild itself."
+    ],
+    [
+      "perioral dermatitis",
+      "A rash of small red bumps around the mouth, nose or eyes, which often gets worse with heavy creams or steroid creams. It needs a doctor."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ]
   ],
   "sources": [
     "DermNet: sensitive skin, perioral dermatitis, post-inflammatory pigmentation",
@@ -173,23 +248,65 @@
   ],
   "reviewed": null,
   "glance": [
-    ["Time", "45 minutes"],
-    ["Depth", "Skin surface only"],
-    ["Skin types", "Irritated skin of any type"],
-    ["Pregnancy and breastfeeding", "Allowed, in the stricter column"],
-    ["Frequency", "One visit plus a review"],
-    ["Level", "Advanced"]
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Irritated skin of any type"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "One visit plus a review"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
   ],
   "mistakes": [
-    ["Giving a new \"calming\" product and leaving the acid in place", "First stop everything that exfoliates. Without that, no product will help."],
-    ["A \"gentle\" enzyme exfoliation to remove the flaking", "No exfoliation at all, not even gentle. The flaking skin will come away by itself."],
-    ["Steam or a hot towel at the start of the treatment", "Only cool compresses. Heat increases the burning."],
-    ["Bringing all the products back together after a week", "One active at a time, so you know what the skin tolerates and what it does not."],
-    ["Telling the client to stop a medicine from her doctor", "Do not touch medical treatment. Ask her to tell the prescribing doctor."]
+    [
+      "Giving a new \"calming\" product and leaving the acid in place",
+      "First stop everything that exfoliates. Without that, no product will help."
+    ],
+    [
+      "A \"gentle\" enzyme exfoliation to remove the flaking",
+      "No exfoliation at all, not even gentle. The flaking skin will come away by itself."
+    ],
+    [
+      "Steam or a hot towel at the start of the treatment",
+      "Only cool compresses. Heat increases the burning."
+    ],
+    [
+      "Bringing all the products back together after a week",
+      "One active at a time, so you know what the skin tolerates and what it does not."
+    ],
+    [
+      "Telling the client to stop a medicine from her doctor",
+      "Do not touch medical treatment. Ask her to tell the prescribing doctor."
+    ]
   ],
   "say": [
-    ["Before", "\"Your skin has had too many exfoliating products, and the layer that protects it is damaged. Today we will not add any actives, we will only calm it.\""],
-    ["During", "\"Now a cool compress and a mask. If anything stings, tell me straight away and I will take it off.\""],
-    ["After", "\"Until the review, only three products: cleanser, barrier cream and sunscreen. I know it is not much, but it is exactly what your skin needs right now.\""]
+    [
+      "Before",
+      "\"Your skin has had too many exfoliating products, and the layer that protects it is damaged. Today we will not add any actives, we will only calm it.\""
+    ],
+    [
+      "During",
+      "\"Now a cool compress and a mask. If anything stings, tell me straight away and I will take it off.\""
+    ],
+    [
+      "After",
+      "\"Until the review, only three products: cleanser, barrier cream and sunscreen. I know it is not much, but it is exactly what your skin needs right now.\""
+    ]
   ]
 }

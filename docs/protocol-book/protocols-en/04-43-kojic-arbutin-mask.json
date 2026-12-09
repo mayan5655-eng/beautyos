@@ -7,7 +7,12 @@
   "lang": "en-GB",
   "title": "Kojic and arbutin mask for sun spots",
   "subtitle": "For sun spots on skin that is not sensitive: a brightening booster of kojic acid and arbutin mixed into an enzyme mask, for exfoliation and brightening in one step.",
-  "tags": ["Depth: skin surface only", "50 minutes", "Sun spots, non-sensitive skin", "Course, every 3–4 weeks"],
+  "tags": [
+    "Depth: skin surface only",
+    "50 minutes",
+    "Sun spots, non-sensitive skin",
+    "Course, every 3–4 weeks"
+  ],
   "purpose": "To lighten sun spots on skin that tolerates active ingredients, using a mask that combines gentle enzyme exfoliation with brighteners.",
   "what": {
     "text": "Two brightening ingredients, [[kojic acid]] and [[arbutin]], slow pigment production in the skin. In this treatment they come as a [[booster]]: a small concentrate that you mix into an enzyme mask a moment before applying it. The mask removes dead cells, and the brighteners work on the newly exposed skin. This is a treatment for lightening well-defined sun spots. Melasma has a separate protocol (4.38), and for a kojic and lactic peel see 6.20.",
@@ -29,7 +34,7 @@
     ],
     "why": "<b>Why not for sensitive skin:</b> kojic acid is known as an ingredient that can irritate and sometimes cause allergy. Together with an enzyme it is more than sensitive skin tolerates.",
     "adapt": [
-      "A prescription retinoid or isotretinoin (Roaccutane) in the last six months: do not do this treatment",
+      "A prescription retinoid or isotretinoin (e.g. Roaccutane) in the last six months: do not do this treatment",
       "Darker skin: follow the stricter column, with a tolerance test a week before"
     ]
   },
@@ -41,19 +46,55 @@
       "r": "Fair, thick skin that has already had this mask with no redness."
     },
     "rows": [
-      ["Tolerance test", "A week before, on the jawline", "At the start of the treatment, on the jawline", "At the start of the treatment"],
-      ["Amount of booster", "The lowest dose following the manufacturer", "Following the manufacturer", "Following the manufacturer"],
-      ["Mask time", "The shortest time following the manufacturer", "About 10 minutes or following the manufacturer", "Following the manufacturer"],
-      ["Warmth", "None", "Lukewarm towel", "Warm towel"],
-      ["Interval", "4 weeks", "3–4 weeks", "3 weeks"],
-      ["Season", "Winter only", "Autumn to spring", "Autumn to spring"]
+      [
+        "Tolerance test",
+        "A week before, on the jawline",
+        "At the start of the treatment, on the jawline",
+        "At the start of the treatment"
+      ],
+      [
+        "Amount of booster",
+        "The lowest dose following the manufacturer",
+        "Following the manufacturer",
+        "Following the manufacturer"
+      ],
+      [
+        "Mask time",
+        "The shortest time following the manufacturer",
+        "About 10 minutes or following the manufacturer",
+        "Following the manufacturer"
+      ],
+      [
+        "Warmth",
+        "None",
+        "Lukewarm towel",
+        "Warm towel"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "3–4 weeks",
+        "3 weeks"
+      ],
+      [
+        "Season",
+        "Winter only",
+        "Autumn to spring",
+        "Autumn to spring"
+      ]
     ],
     "why": "<b>Why:</b> on darker skin irritation can leave a new mark ([[PIH]]) that is worse than the spot you came to lighten. Start with the lowest amount and time in each column."
   },
   "prep": {
     "cards": [
-      ["A week before", "No retinol, acids or scrubs at home. Sunscreen every morning."],
-      ["On the day", "No make-up. Photograph the spots in the same lighting, only with written consent."]
+      [
+        "A week before",
+        "No retinol, acids or scrubs at home. Sunscreen every morning."
+      ],
+      [
+        "On the day",
+        "No make-up. Photograph the spots in the same lighting, only with written consent."
+      ]
     ],
     "why": "<b>Why a week without retinol and acids:</b> skin that has already been exfoliated reacts more strongly to the enzyme and the brighteners."
   },
@@ -66,7 +107,11 @@
     "Towels and cool water for removal",
     "Calming serum, moisturiser and sunscreen SPF 30 or higher"
   ],
-  "forms": ["general", "treatment-consent", "skin-assessment"],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment"
+  ],
   "steps": [
     {
       "title": "Consultation and forms",
@@ -137,18 +182,39 @@
   "doctor": "Refer to a doctor if: there is a spot that is changing, bleeding, irregular or rough. Redness, swelling or a rash that does not settle within 48 hours. Blisters or crusting. A new dark mark that appeared after the treatment and is not fading.",
   "series": {
     "cards": [
-      ["Course", "4–6 treatments every 3–4 weeks, in the seasons without strong sun."],
-      ["Records you must keep", "The amount of booster, the mask time, how the skin reacted, and photos in the same lighting, only with written consent."]
+      [
+        "Course",
+        "4–6 treatments every 3–4 weeks, in the seasons without strong sun."
+      ],
+      [
+        "Records you must keep",
+        "The amount of booster, the mask time, how the skin reacted, and photos in the same lighting, only with written consent."
+      ]
     ],
     "why": "<b>Why record amount and time:</b> that way you build up gradually at the next treatment, and step back straight away if the skin reacted."
   },
-  "tip": "If the client says her skin \"tolerates everything\", check anyway. Many clients who feel that way are already using three acids at home, and their skin is closer to its limit than they think.",
+  "tip": "UK note: kojic acid is limited to 1% in UK cosmetics, in face and hand products only, so choose a product within that limit. If the client says her skin \"tolerates everything\", check anyway. Many clients who feel that way are already using three acids at home, and their skin is closer to its limit than they think.",
   "glossary": [
-    ["kojic acid", "A brightening ingredient that slows pigment production. It can irritate sensitive skin and sometimes cause allergy."],
-    ["arbutin", "A plant-derived brightening ingredient that slows pigment production. Relatively gentle."],
-    ["booster", "A small concentrate of an active ingredient that you mix into a mask or cleanser to add to what it does."],
-    ["Fitzpatrick scale", "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest."],
-    ["PIH (post-inflammatory hyperpigmentation)", "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."]
+    [
+      "kojic acid",
+      "A brightening ingredient that slows pigment production. It can irritate sensitive skin and sometimes cause allergy."
+    ],
+    [
+      "arbutin",
+      "A plant-derived brightening ingredient that slows pigment production. Relatively gentle."
+    ],
+    [
+      "booster",
+      "A small concentrate of an active ingredient that you mix into a mask or cleanser to add to what it does."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ]
   ],
   "sources": [
     "Public protocols from a professional skincare company: brightening booster in an enzyme mask, about 10 minutes (background research, no wording copied)",
@@ -157,22 +223,61 @@
   ],
   "reviewed": null,
   "glance": [
-    ["Time", "50 minutes"],
-    ["Depth", "Skin surface only"],
-    ["Skin types", "Not sensitive"],
-    ["Pregnancy and breastfeeding", "No. Offer 13.16"],
-    ["Frequency", "Every 3–4 weeks"],
-    ["Level", "Advanced"]
+    [
+      "Time",
+      "50 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Not sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No. Offer 13.16"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
   ],
   "mistakes": [
-    ["Mixing the mask in advance", "Mix it a moment before applying."],
-    ["Leaving the room during the mask", "Stay and check every few minutes."],
-    ["Doing this treatment on sensitive skin because \"she has pigmentation\"", "There are gentler treatments for sensitive skin: 4.40 or 4.41."],
-    ["Applying only on the spot", "Over the whole face, so that the tone lightens evenly."]
+    [
+      "Mixing the mask in advance",
+      "Mix it a moment before applying."
+    ],
+    [
+      "Leaving the room during the mask",
+      "Stay and check every few minutes."
+    ],
+    [
+      "Doing this treatment on sensitive skin because \"she has pigmentation\"",
+      "There are gentler treatments for sensitive skin: 4.40 or 4.41."
+    ],
+    [
+      "Applying only on the spot",
+      "Over the whole face, so that the tone lightens evenly."
+    ]
   ],
   "say": [
-    ["Before", "\"This mask both exfoliates gently and brightens. You will feel a slight tingling, and that is fine. If it gets stronger, tell me.\""],
-    ["During", "\"I am right here beside you the whole time. What do you feel now?\""],
-    ["After", "\"A few days without retinol and acids, and sunscreen every morning. If the skin flakes a little, do not peel it.\""]
+    [
+      "Before",
+      "\"This mask both exfoliates gently and brightens. You will feel a slight tingling, and that is fine. If it gets stronger, tell me.\""
+    ],
+    [
+      "During",
+      "\"I am right here beside you the whole time. What do you feel now?\""
+    ],
+    [
+      "After",
+      "\"A few days without retinol and acids, and sunscreen every morning. If the skin flakes a little, do not peel it.\""
+    ]
   ]
 }

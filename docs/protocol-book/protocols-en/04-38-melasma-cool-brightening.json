@@ -7,7 +7,12 @@
   "lang": "en-GB",
   "title": "Melasma: cool brightening without heat",
   "subtitle": "For melasma that has already been diagnosed: zero heat at every stage, cold masks, cosmetic brighteners only, and protection that also blocks visible light.",
-  "tags": ["Depth: skin surface only", "50 minutes", "Melasma, all skin tones", "Course, every 3–4 weeks"],
+  "tags": [
+    "Depth: skin surface only",
+    "50 minutes",
+    "Melasma, all skin tones",
+    "Course, every 3–4 weeks"
+  ],
   "purpose": "To brighten melasma patches gradually without triggering them, and to teach the client the daily protection that holds the result.",
   "what": {
     "text": "In [[melasma]], symmetrical brown patches appear on the forehead, cheeks, nose, above the upper lip and along the jawline. Melasma appears mainly in women, is triggered by sun, visible light, hormones (pregnancy, the contraceptive pill) and heat, and tends to come back. There is no cure for it, but it can be controlled. The treatment here is cool from start to finish: cleansing with cool water, cold tools, a cosmetic brightening serum, a cold mask, and a tinted sunscreen to finish.",
@@ -42,20 +47,61 @@
       "r": "Fair skin (Fitzpatrick I–II) that has already had this treatment with you with no worsening."
     },
     "rows": [
-      ["Heat", "None at all", "None at all", "None at all"],
-      ["Cooling", "Cold tools and compresses", "Cold tools", "Cold tools"],
-      ["Exfoliation", "None", "None", "A gentle, short enzyme, only if the skin has tolerated it"],
-      ["Brightening serum", "One layer, one brightener", "One layer", "Up to 2 layers following the manufacturer's instructions"],
-      ["Mask", "Cold alginate", "Cold alginate or gel", "Cold alginate"],
-      ["Interval", "4 weeks", "3–4 weeks", "3 weeks"],
-      ["Season", "A course only in the winter months", "Winter preferred", "Spring too, with full protection"]
+      [
+        "Heat",
+        "None at all",
+        "None at all",
+        "None at all"
+      ],
+      [
+        "Cooling",
+        "Cold tools and compresses",
+        "Cold tools",
+        "Cold tools"
+      ],
+      [
+        "Exfoliation",
+        "None",
+        "None",
+        "A gentle, short enzyme, only if the skin has tolerated it"
+      ],
+      [
+        "Brightening serum",
+        "One layer, one brightener",
+        "One layer",
+        "Up to 2 layers following the manufacturer's instructions"
+      ],
+      [
+        "Mask",
+        "Cold alginate",
+        "Cold alginate or gel",
+        "Cold alginate"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "3–4 weeks",
+        "3 weeks"
+      ],
+      [
+        "Season",
+        "A course only in the winter months",
+        "Winter preferred",
+        "Spring too, with full protection"
+      ]
     ],
     "why": "<b>Why:</b> in melasma heat itself triggers pigment, so there is no heat in any column. On darker skin any irritation also adds a post-inflammatory mark ([[PIH]]) on top of the melasma."
   },
   "prep": {
     "cards": [
-      ["Two weeks before", "Ask the client to start a tinted sunscreen every morning, and to stop scrubs and acids at home."],
-      ["On the day", "She arrives without make-up. Take photos before the treatment in the same lighting and from the same angle, only with written consent."]
+      [
+        "Two weeks before",
+        "Ask the client to start a tinted sunscreen every morning, and to stop scrubs and acids at home."
+      ],
+      [
+        "On the day",
+        "She arrives without make-up. Take photos before the treatment in the same lighting and from the same angle, only with written consent."
+      ]
     ],
     "why": "<b>Why start protection beforehand:</b> without daily protection every brightening treatment is wasted. If the client cannot keep it up for these two weeks, this is the time to talk about it."
   },
@@ -69,7 +115,13 @@
     "Tinted mineral sunscreen, SPF 30 or higher",
     "Camera or phone for records, consistent lighting"
   ],
-  "forms": ["general", "treatment-consent", "skin-assessment", "photo-consent", "pregnancy"],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "photo-consent",
+    "pregnancy"
+  ],
   "steps": [
     {
       "title": "Consultation, forms and photos",
@@ -139,20 +191,47 @@
   "doctor": "Refer to a doctor if: there is a patch that is not symmetrical, raised, rough, changes shape or colour, or bleeds. The melasma is getting worse despite protection and a gentle routine over several months. Patches appeared suddenly together with a change in medication or hormones. The client wants medical treatment for the patches: such treatments are for a dermatologist, not the salon.",
   "series": {
     "cards": [
-      ["Course", "4–6 treatments every 3–4 weeks, preferably in the winter months. After that, move to monthly maintenance (4.39)."],
-      ["Expectations", "A visible change after about two months. Melasma does not go away for good, and keeping the result is lifelong."],
-      ["Records you must keep", "Photos in the same lighting, from the same angle and at the same distance at every third treatment, only with written consent. Products and layers."]
+      [
+        "Course",
+        "4–6 treatments every 3–4 weeks, preferably in the winter months. After that, move to monthly maintenance (4.39)."
+      ],
+      [
+        "Expectations",
+        "A visible change after about two months. Melasma does not go away for good, and keeping the result is lifelong."
+      ],
+      [
+        "Records you must keep",
+        "Photos in the same lighting, from the same angle and at the same distance at every third treatment, only with written consent. Products and layers."
+      ]
     ],
     "why": "<b>Why talk about expectations:</b> a client who expects a cure will be disappointed and move on to a warm or strong treatment that will make the melasma worse."
   },
-  "tip": "UK note: brighten only with cosmetic ingredients. Hydroquinone has no place in any skin product used in the salon, and under England's proposed licensing scheme prescription-strength skincare (vitamin A acid, hydroquinone) is expected to need medical oversight. The scheme is not in force yet, so check the current position. With melasma, your success is measured by what the client does at home. Spend five minutes at every treatment checking how she applies her sunscreen. In most cases she applies too little.",
+  "tip": "UK note: brighten only with cosmetic ingredients. Hydroquinone is banned in UK cosmetics, and tretinoin (vitamin A acid) is prescription-only, so neither has a place in the salon. With melasma, your success is measured by what the client does at home. Spend five minutes at every treatment checking how she applies her sunscreen. In most cases she applies too little.",
   "glossary": [
-    ["melasma", "Symmetrical brown patches on the face triggered by sun, light, hormones and heat. Long-term and tends to come back."],
-    ["cosmetic brighteners", "Ingredients that slow pigment production in the skin, such as niacinamide, azelaic acid, tranexamic acid, arbutin, kojic acid and vitamin C, at cosmetic strengths."],
-    ["niacinamide", "A form of vitamin B3. A cosmetic ingredient that calms the skin and helps even out skin tone."],
-    ["visible light", "The light the eye can see. It too, and not only the sun's invisible radiation, makes melasma worse. Tinted sunscreens block some of it."],
-    ["Fitzpatrick scale", "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest."],
-    ["PIH (post-inflammatory hyperpigmentation)", "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."]
+    [
+      "melasma",
+      "Symmetrical brown patches on the face triggered by sun, light, hormones and heat. Long-term and tends to come back."
+    ],
+    [
+      "cosmetic brighteners",
+      "Ingredients that slow pigment production in the skin, such as niacinamide, azelaic acid, tranexamic acid, arbutin, kojic acid and vitamin C, at cosmetic strengths."
+    ],
+    [
+      "niacinamide",
+      "A form of vitamin B3. A cosmetic ingredient that calms the skin and helps even out skin tone."
+    ],
+    [
+      "visible light",
+      "The light the eye can see. It too, and not only the sun's invisible radiation, makes melasma worse. Tinted sunscreens block some of it."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ]
   ],
   "sources": [
     "DermNet: melasma and post-inflammatory marks",
@@ -163,23 +242,65 @@
   ],
   "reviewed": null,
   "glance": [
-    ["Time", "50 minutes"],
-    ["Depth", "Skin surface only"],
-    ["Skin types", "All tones"],
-    ["Pregnancy and breastfeeding", "Only after a conversation, in the stricter column"],
-    ["Frequency", "Every 3–4 weeks"],
-    ["Level", "Advanced"]
+    [
+      "Time",
+      "50 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
   ],
   "mistakes": [
-    ["Steam or a hot towel \"just for a moment\"", "No heat at any stage. Even the water is cool."],
-    ["Strong exfoliation to \"remove the patch\"", "Strong exfoliation irritates, and irritation makes melasma worse."],
-    ["Applying brightener only on the patch", "Over the whole face, so that no ring forms."],
-    ["Blue LED or a light device", "Do not use light on melasma. Visible light makes it worse."],
-    ["Promising the patches will disappear", "Explain that this is control, not a cure, and that it takes months."]
+    [
+      "Steam or a hot towel \"just for a moment\"",
+      "No heat at any stage. Even the water is cool."
+    ],
+    [
+      "Strong exfoliation to \"remove the patch\"",
+      "Strong exfoliation irritates, and irritation makes melasma worse."
+    ],
+    [
+      "Applying brightener only on the patch",
+      "Over the whole face, so that no ring forms."
+    ],
+    [
+      "Blue LED or a light device",
+      "Do not use light on melasma. Visible light makes it worse."
+    ],
+    [
+      "Promising the patches will disappear",
+      "Explain that this is control, not a cure, and that it takes months."
+    ]
   ],
   "say": [
-    ["Before", "\"Melasma reacts to heat, sun and light. So today everything is cool, and we will not do anything that warms the skin.\""],
-    ["During", "\"The tools are cold, it should feel refreshing. If it hurts, tell me and I will move them.\""],
-    ["After", "\"The tinted sunscreen is the most important part of the treatment. Every morning, even when you are at home, and in winter too.\""]
+    [
+      "Before",
+      "\"Melasma reacts to heat, sun and light. So today everything is cool, and we will not do anything that warms the skin.\""
+    ],
+    [
+      "During",
+      "\"The tools are cold, it should feel refreshing. If it hurts, tell me and I will move them.\""
+    ],
+    [
+      "After",
+      "\"The tinted sunscreen is the most important part of the treatment. Every morning, even when you are at home, and in winter too.\""
+    ]
   ]
 }

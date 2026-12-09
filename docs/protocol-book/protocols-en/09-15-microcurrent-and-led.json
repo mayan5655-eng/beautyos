@@ -206,7 +206,7 @@
     ],
     "why": "<b>Why watch for marks:</b> on skin prone to marks, even gentle light can deepen a mark. When you catch it early, you change the plan."
   },
-  "doctor": "A burn or a red mark that stays where the probe was held: cool it, record it and refer to a doctor. Dizziness, palpitations or feeling faint during the treatment: stop at once and get medical help. Redness, swelling or a rash that has not passed within 48 hours: record it and refer to a doctor. The same for redness that does not pass after the light, or a rash on the areas exposed to the light.",
+  "doctor": "A burn or a red mark that stays where the probe was held: cool it, record it and refer to a doctor. Dizziness, palpitations or feeling faint during the treatment: stop at once and get medical help (call 999 in an emergency, otherwise NHS 111 (NHS 24 in Scotland)). Redness, swelling or a rash that has not passed within 48 hours: record it and refer to a doctor. The same for redness that does not pass after the light, or a rash on the areas exposed to the light.",
   "series": {
     "cards": [
       [
@@ -220,7 +220,7 @@
     ],
     "why": "<b>Why record medicines:</b> a new medicine in the middle of the course can make the skin sensitive to light. Ask at every treatment."
   },
-  "tip": "UK prerequisites: England plans to bring LED light treatments, such as the red light stage here, into its licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises. The scheme is not in force yet and has no start date, and a minimum client age of 18 has been proposed. Scotland, Wales and Northern Ireland have separate rules. Check the current position before you offer this treatment. If you are in doubt about one of the devices, do not give up on the whole treatment. Do the device that is safe, and add the other once the doubt is resolved.",
+  "tip": "UK prerequisites: England plans to bring the red light stage of this treatment into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. In Scotland, superficial peels, microneedling under 1.5 mm, radiofrequency and light treatments need a licence from 6 September 2027, and clients must be 18 or over. Wales and Northern Ireland have their own rules. Check the current position where you work before you offer it. If you are in doubt about one of the devices, do not give up on the whole treatment. Do the device that is safe, and add the other once the doubt is resolved.",
   "glossary": [
     [
       "microcurrent",
@@ -232,7 +232,7 @@
     ],
     [
       "light sensitivity",
-      "A condition in which the skin reacts to light with redness, burning or marks. It can come from an illness, from medicines (tetracycline-type antibiotics, isotretinoin) or from herbal remedies such as St John's wort."
+      "A condition in which the skin reacts to light with redness, burning or marks. It can come from an illness, from medicines (tetracycline-type antibiotics, isotretinoin (e.g. Roaccutane)) or from herbal remedies such as St John's wort."
     ],
     [
       "light patch test",

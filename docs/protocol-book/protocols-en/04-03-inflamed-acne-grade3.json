@@ -53,7 +53,7 @@
   "contra": {
     "items": [
       "Deep, painful lumps or active scarring: do not treat the face. Refer to a dermatologist the same day",
-      "Acne with a fever or joint pain: refer to a doctor urgently",
+      "Acne with a fever or joint pain: refer to a doctor urgently, or tell her to call NHS 111 (NHS 24 in Scotland)",
       "An active herpes sore or suspected infection (pus with local heat and pain that is getting worse): do not treat, and refer to a doctor",
       "Fresh sunburn: postpone"
     ],
@@ -212,7 +212,7 @@
     ],
     "why": "<b>Why:</b> in active inflammation every irritation adds to it. The only thing that shortens the way is medical treatment."
   },
-  "doctor": "At grade 3, recommend that every client sees a dermatologist, with the referral letter. Refer urgently when there are deep lumps ([[cysts]]), scars forming, acne with a fever or joint pain, or rapid worsening. Acne that appears suddenly in adulthood with irregular periods or excess hair needs a medical check.",
+  "doctor": "At grade 3, recommend that every client sees a dermatologist, with the referral letter. Refer urgently (her GP, or NHS 111 (NHS 24 in Scotland)) when there are deep lumps ([[cysts]]), scars forming, acne with a fever or joint pain, or rapid worsening. Acne that appears suddenly in adulthood with irregular periods or excess hair needs a medical check.",
   "series": {
     "cards": [
       [
