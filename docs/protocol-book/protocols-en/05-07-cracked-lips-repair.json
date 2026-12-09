@@ -1,0 +1,263 @@
+{
+  "id": "05-07-cracked-lips-repair",
+  "chapter": 5,
+  "chapterTitle": "Eye and lip area",
+  "number": "5.7",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Repairing cracked lips",
+  "subtitle": "Dry, cracked lips: a gentle enzyme only when the lip is intact, a thick occlusive balm, and guidance on sun protection and the habits that dry the lips. And when it is no longer just dry lips.",
+  "tags": [
+    "Depth: lip surface only",
+    "20–30 minutes",
+    "All skin types",
+    "As needed, and a daily routine"
+  ],
+  "what": {
+    "text": "Dry lips lose water quickly, because they have no oil glands like the rest of the skin. When they dry out they flake and crack. In the treatment you soften the flakes, and only if the lip is intact, remove them gently with an [[enzyme exfoliant]]. Then you seal in moisture with a thick layer of an [[occlusive]], such as petroleum jelly, and teach the client what to do at home.",
+    "why": "<b>Why it works:</b> a thick occlusive layer stops water escaping, and the lip heals underneath it. Gently removing dry flakes helps the balm reach the lip. But on a cracked, broken lip any exfoliation irritates, so there you only seal."
+  },
+  "suits": [
+    "Dry, flaking or slightly cracked lips",
+    "Lips dried out in winter, by wind or after sun",
+    "A client who licks or picks at her lips",
+    "Sensitive skin, with fragrance-free products"
+  ],
+  "contra": {
+    "items": [
+      "An active cold sore ([[herpes]]), or tingling and burning on the lip that signal one is coming: do not treat, and postpone (5.11)",
+      "Lips that are inflamed, swollen, or with a yellow crust or pus: do not treat, and refer to a doctor",
+      "Deep, bleeding cracks: no exfoliation. Seal only, and if they do not heal, refer",
+      "A sore on the lip that has not healed, or a new mark on the lip: do not treat, and refer to a doctor",
+      "Isotretinoin: not this protocol. Protocol 5.10, occlusive only"
+    ],
+    "why": "<b>Why:</b> an enzyme on a broken lip stings and deepens the crack. Herpes spreads by touch. And a lip that does not heal with good care is a sign of something that needs a doctor.",
+    "adapt": [
+      "Pregnancy and breastfeeding: occlusive, moisture and protection are always allowed. A gentle enzyme only after a conversation, only when the lip is intact, and for the manufacturer's shortest time. This is the only exception in the stricter column",
+      "Allergy to papaya, pineapple or latex: no enzyme exfoliation. Soften with water and balm only",
+      "A balm that tingles or burns: stop using it. It is sometimes the cause of the dryness"
+    ]
+  },
+  "adjust": {
+    "intro": "The lips are sensitive in every column. The column decides whether you use an enzyme exfoliant and how much. Use the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Deeply cracked or bleeding lips, sensitive or allergic skin, darker skin (Fitzpatrick IV–VI) that tends to darken on the lips, pregnancy and breastfeeding.",
+      "m": "Dry, flaking lips with no open cracks.",
+      "r": "Lips that are only dry and have already had this treatment with no reaction."
+    },
+    "rows": [
+      [
+        "Exfoliation",
+        "None. Softening with water and balm only",
+        "Gentle enzyme, only if the lip is intact",
+        "Gentle enzyme"
+      ],
+      [
+        "Patch test of the enzyme",
+        "Not relevant",
+        "Behind the ear, 24–48 hours",
+        "Behind the ear, at least 24 hours"
+      ],
+      [
+        "Enzyme time",
+        "Not relevant",
+        "The manufacturer's shortest time",
+        "Per the manufacturer"
+      ],
+      [
+        "Removing flakes",
+        "Do not remove them. Only what falls away by itself",
+        "Only what comes away without effort, with a damp pad",
+        "Only what comes away without effort"
+      ],
+      [
+        "Follow-up",
+        "After two weeks, if not improved: to a doctor",
+        "Two weeks",
+        "One to two weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> on a cracked lip any removal opens the crack again. On darker skin, irritation of the lip can leave darkening. An occlusive is the basis for everyone, and exfoliation is only an extra."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask the client to arrive without lipstick, and to bring the balm she uses."
+      ],
+      [
+        "Before you start",
+        "An updated {{form:general}}: herpes, allergies (papaya, pineapple, latex), skin medication, and isotretinoin."
+      ]
+    ],
+    "why": "<b>Why her own balm:</b> a balm with fragrance, menthol or an ingredient that tingles can itself be the cause of the dry lips."
+  },
+  "equipment": [
+    "Damp pads and lukewarm water",
+    "A gentle enzyme exfoliant, suitable for the lips according to the manufacturer",
+    "A small brush or a cotton bud",
+    "Petroleum jelly or a thick occlusive ointment, fragrance-free",
+    "Fragrance-free lip balm, and a lip balm with SPF 30 or higher",
+    "Disposable gloves",
+    "Clean (sterile) gauze for slight bleeding"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Questions and a look",
+      "text": "Ask how long the lips have been dry, what she applies, whether a balm makes them tingle, whether she licks or picks them, and whether there is a tingling that signals herpes. Look: flakes, cracks, bleeding, swelling, crust, a mark.",
+      "why": "<b>Why how long:</b> lips that have not improved after 2–3 weeks of good care need a doctor, not another balm.",
+      "check": "The lips are dry, with no swelling, crust or a sore that has not healed.",
+      "stop": "Herpes, swelling, a yellow crust, or a sore that has not healed: do not treat, and refer."
+    },
+    {
+      "title": "Softening",
+      "text": "Gloves on. Place a damp, lukewarm pad on the lips for a few minutes.",
+      "why": "<b>Why soften:</b> soft flakes come away without effort. Dry flakes get torn off and tear the lip underneath.",
+      "check": "The flakes look soft."
+    },
+    {
+      "title": "Enzyme exfoliation, only on an intact lip",
+      "text": "Following the column, and only if there is no open crack: apply a thin layer of enzyme to the lips with a brush, not beyond the lip border. Leave on following the manufacturer's instructions, and remove with a damp pad, pressing.",
+      "why": "<b>Why an enzyme and not a scrub:</b> an enzyme breaks down the flakes without friction. A scrub on a dry lip tears new cracks.",
+      "check": "A slight tingle at most.",
+      "stop": "Burning, or the lip has started to bleed: remove at once with water and move to the occlusive."
+    },
+    {
+      "title": "Removing flakes",
+      "text": "With a damp pad, remove only what comes away without effort. What stays attached, leave.",
+      "why": "<b>Why not pull:</b> a flake that is still attached is still protecting the skin underneath. Pulling opens a small wound.",
+      "check": "The lip is smoother, with no bleeding.",
+      "stop": "Bleeding: press gently with clean gauze and seal with the occlusive."
+    },
+    {
+      "title": "Sealing with an occlusive",
+      "text": "Apply a thick layer of petroleum jelly or an occlusive ointment to the lips, including the corners. Leave it on for a few minutes while you work on the rest of the face.",
+      "why": "<b>Why thick:</b> a thick layer stops water escaping, and the lip recovers underneath it. This is the most important part of the treatment.",
+      "check": "The lips are well covered."
+    },
+    {
+      "title": "Protection and guidance",
+      "text": "Remove the excess, and apply a lip balm with SPF. Explain what to do at home, and what not to do.",
+      "why": "<b>Why protection:</b> the lips burn in the sun like the rest of the skin, and sun dries them.",
+      "check": "The client knows what to apply, when, and what to stop."
+    }
+  ],
+  "after": {
+    "items": [
+      "A thick layer of petroleum jelly or occlusive ointment in the evening, and a fragrance-free balm during the day",
+      "A lip balm with SPF 30 or higher outdoors, reapplied about every two hours",
+      "Do not lick, pick or bite the lips",
+      "Stop any lip product that tingles or burns",
+      "No improvement within 2–3 weeks: see a dermatologist"
+    ],
+    "why": "<b>Why no licking:</b> saliva evaporates quickly and takes the moisture with it. The more you lick, the drier the lips get."
+  },
+  "doctor": "Refer to a dermatologist: lips that have not improved within 2–3 weeks of good care, ongoing inflammation of the lips, or cracks at the corners that do not heal. Also refer swelling or a yellow crust, a sore or mark on the lip that has not healed or is changing, and herpes that comes back often.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "As needed, or as an add-on in a facial. The daily routine at home matters more than the treatment."
+      ],
+      [
+        "Records you must keep",
+        "The condition of the lips, whether there was exfoliation and with which product, herpes, allergies, and what was recommended for home. A photo, with consent."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> if the lips have not improved after two weeks, the records show it, and you know it is time to refer."
+  },
+  "tip": "Ask the client which balm she is \"hooked on\". A balm she applies every hour, that she feels her lips dry out without, and that tingles a little, is sometimes the problem itself. A fragrance-free, menthol-free replacement solves a lot.",
+  "glossary": [
+    [
+      "herpes (cold sore)",
+      "A virus that stays in the body and wakes up from time to time as small blisters on or around the lip. It spreads by contact."
+    ],
+    [
+      "enzyme exfoliant",
+      "Exfoliation in which fruit enzymes (such as papaya and pineapple) break down dead cells, without friction and without acid. Not suitable for anyone allergic to papaya, pineapple or latex."
+    ],
+    [
+      "occlusive",
+      "A product that forms a layer on the skin and stops water escaping, such as petroleum jelly. The basis of caring for cracked lips."
+    ],
+    [
+      "patch test",
+      "Applying a little of the product to a hidden area, and reading it after a set time, before use."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest, type VI is the darkest."
+    ]
+  ],
+  "purpose": "To bring back moisture and wholeness to dry, cracked lips, without opening the cracks.",
+  "sources": [
+    "American Academy of Dermatology: chapped lips, stopping products that tingle, occlusive ointment, SPF 30 reapplied every two hours, referral after 2–3 weeks",
+    "DermNet: chronic inflammation of the lips (cheilitis)",
+    "Review of sources on peels: a gentle enzyme on the lip surface only, allergy to papaya, pineapple and latex"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "20–30 minutes"
+    ],
+    [
+      "Depth",
+      "Lip surface only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation. Occlusive allowed"
+    ],
+    [
+      "Frequency",
+      "As needed, and a daily routine"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Exfoliating a cracked lip",
+      "On an open crack: occlusive only."
+    ],
+    [
+      "Pulling a flake that is still attached",
+      "Remove only what comes away without effort."
+    ],
+    [
+      "Recommending a menthol balm \"that feels fresh\"",
+      "A balm without fragrance and without menthol."
+    ],
+    [
+      "Treating lips that are not improving for months",
+      "After 2–3 weeks with no improvement: to a doctor."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Do you have a tingling on your lip like before a cold sore? And your balm, does it tingle a little when you put it on?\""
+    ],
+    [
+      "During",
+      "\"Today I am only softening and sealing. I do not exfoliate over an open crack.\""
+    ],
+    [
+      "After",
+      "\"Petroleum jelly at night, a balm with SPF during the day, and no licking. If it is not better in two weeks, see a dermatologist.\""
+    ]
+  ]
+}

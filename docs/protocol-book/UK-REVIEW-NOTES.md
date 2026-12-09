@@ -144,3 +144,17 @@ All twelve are uk_scope `ok`, so none has a "UK prerequisites" paragraph.
 - 4.56, 4.57, 4.58: the source "Vidal" (a French drug and health reference) is kept and marked "(France)" in 4.56, as the Hebrew does.
 - Uncertain terms: "occlusive mask" and "occlusive cream" are used for the Hebrew sealing mask and cream. The Hebrew contrasts "dry" with "dehydrated" skin, and this is kept.
 - HEBREW (inconsistent across protocols): on pregnancy and breastfeeding, 4.47 (layered hyaluronic acid with an occlusive mask) and 4.55 allow treatment in the stricter column. 4.51, 4.52, 4.54 and 4.56 rule it out because "there is not enough information" on layering hyaluronic acid, antioxidants or active serums. 4.54's mistakes list even says do not treat in pregnancy because "it is only moisture", while 4.47 does almost the same treatment and allows it. All are translated as written.
+
+## UK reviewer notes: 4.59, 4.60, 4.61, 4.62, 5.1, 5.2, 5.3, 5.4, 5.5, 5.6, 5.7, 5.8
+
+- Chapter 5 title: "Eye and lip area" was chosen as the English chapterTitle (no earlier English rendering existed); 5.9 from another batch uses the same.
+- 4.61 (licence): "UK prerequisites:" paragraph added to the tip. The acid step is described as a superficial chemical peel; the treatment itself is a hydration facial plus that step. Proposed 18+ reflected.
+- 5.5 (licence): "UK prerequisites:" paragraph added. The uk_scope note says to keep eye-area acid strictly outside the orbital rim; the Hebrew body says "never inside the orbital rim unless the manufacturer explicitly says so". Body translated as written; the tip adds "In this edition, keep eye-area acid strictly outside the orbital rim, even where a manufacturer allows closer use." Please confirm whether the body text should also drop the manufacturer exception.
+- 5.5: the "say" line uses a 1 to 10 sensation scale, whereas the book's scale (1.2) is 0 to 10. Translated as written ("from one to ten").
+- 5.8 is tagged ok, but it includes an optional gentle PHA (acid) exfoliation on the lips. Please check whether a lip PHA step could fall under the superficial-peel heading of the proposed licensing scheme.
+- 4.62: Israeli bodies replaced with UK-neutral wording: "Tipat Halav nurse" (Israeli mother-and-baby clinic) became "GP or midwife"; "the health fund (kupat holim)" became "her GP or a local stop-smoking service". Please confirm the stop-smoking wording suits UK practice.
+- 5.7: the stricter column says "no exfoliation" and "patch test: not relevant", but the pregnancy adaptation allows a gentle enzyme as an exception within that column. The text itself calls it an exception, so this is not a hard contradiction, but a pregnant client who has the enzyme would still need a patch test.
+- Botox: rendered as "botulinum toxin (Botox)" on first mention in 5.3, 5.4 and 5.5, then "botulinum toxin", following the existing files.
+- "Optometrist" in 5.4 comes from the Hebrew. 5.1 and 5.2 say "eye doctor" only, as in the Hebrew.
+- Sources: "hydradermabrasion (PMC10983707)" in 4.59 and 4.60 keeps the spelling used in earlier files. No Israeli sources in this batch.
+- Glossary labels added in this batch: Pores, Dull skin, Dehydrated skin, gentle acid, free radicals, smoker's lines, expression lines, humectants, orbital rim, neutraliser, orbicularis oris, herpes (cold sore), chewing muscle (masseter), pigmentation.

@@ -8,3 +8,5 @@
 - 4.40: the reason given for no tranexamic serum in pregnancy is "it is an acid": weak reasoning, worth rewording.
 - 4.40, 4.41, 4.43, 4.46: text requires written photo consent, but the forms list has no photo-consent form.
 - Pregnancy rule for layered hydration differs between protocols: 4.47 and 4.55 allow it in the stricter column, 4.51, 4.52, 4.54 and 4.56 forbid it ("not enough information"); 4.54 even warns against the reasoning 4.47 uses. Needs one book-wide rule.
+- 5.5: the "say" line uses a 1-10 sensation scale; the book scale (1.2) is 0-10.
+- 5.7: stricter column says "no exfoliation, patch test not relevant", but the pregnancy note allows a gentle enzyme as the only exception there, so the patch-test row would skip a pregnant client who gets the enzyme.

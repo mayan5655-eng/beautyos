@@ -1,0 +1,249 @@
+{
+  "id": "05-09-lip-hydration-fuller-look",
+  "chapter": 5,
+  "chapterTitle": "Eye and lip area",
+  "number": "5.9",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Hydration for fuller-looking lips",
+  "subtitle": "Dehydrated lips that look thin: layers of hydration, gentle massage and sealing, so the lips look fuller and softer. No needles, no injections, and no promises of volume.",
+  "tags": [
+    "Depth: lip surface only",
+    "20 minutes",
+    "All skin types",
+    "As needed, or before an event"
+  ],
+  "what": {
+    "text": "A dehydrated lip shrinks and looks thin and lined. When you fill it with water it looks fuller. In this treatment you apply layer after layer of [[humectants]] (such as hyaluronic acid and glycerin) to a damp lip, massage gently to bring blood to the area, and seal with a balm. There is no peeling, no needles and no injection here.",
+    "why": "<b>Why it works:</b> a lip full of water looks smoother and fuller, and the massage adds temporary colour from the blood flow. The result is temporary and lasts as long as the lip stays hydrated. Real volume is a doctor's treatment, and you tell the client this beforehand."
+  },
+  "suits": [
+    "Dehydrated lips that look thin and lined",
+    "Before an event or a photo shoot",
+    "A client who wants a fuller look without injections",
+    "Sensitive skin, and a client who is pregnant (in the stricter column)"
+  ],
+  "contra": {
+    "items": [
+      "An active cold sore ([[herpes]]), or the tingling that warns one is coming: postpone (5.11)",
+      "Cracked or bleeding lips: repair first (5.7)",
+      "Lips that are inflamed, swollen or crusted, or a new mark on the lip: do not treat, and refer to a doctor",
+      "Known allergy to one of the ingredients: do not use it"
+    ],
+    "why": "<b>Why:</b> massage over herpes spreads it. And an injured lip needs to heal first, not to be filled.",
+    "adapt": [
+      "Lip filler: no massage and no pressure until the end of the clinic's instructions (2.13). Only layers of hydration, patted on",
+      "\"Plumping\" products that sting or burn: do not use them. Stinging is irritation",
+      "Isotretinoin: occlusive balm only, no massage (5.10)"
+    ]
+  },
+  "adjust": {
+    "intro": "There is no peeling and there are no strong ingredients here, so the difference between the columns is mainly in the massage and in testing new products. Use the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Sensitive or allergic skin, lips that tend to crack, a history of herpes, pregnancy and breastfeeding, darker skin (Fitzpatrick IV–VI).",
+      "m": "Dry lips with no sensitivity.",
+      "r": "Lips that have already had this treatment with no reaction."
+    },
+    "rows": [
+      [
+        "Patch test for a new product",
+        "Behind the ear, read after 48 hours",
+        "Behind the ear, 24–48 hours",
+        "Behind the ear, at least 24 hours"
+      ],
+      [
+        "Number of layers",
+        "2, fragrance-free",
+        "2–3",
+        "2–3"
+      ],
+      [
+        "Massage",
+        "Patting only",
+        "Light presses and small movements",
+        "Presses and small movements"
+      ],
+      [
+        "Products that sting",
+        "No",
+        "No",
+        "No"
+      ],
+      [
+        "Lip filler",
+        "No massage until the end of the clinic's instructions (2.13). Hydration patted on only",
+        "As in the stricter column",
+        "As in the stricter column"
+      ]
+    ],
+    "why": "<b>Why no stinging for anyone:</b> products that plump with a sting do it through irritation. The lip looks fuller for a moment, but it is irritated, and on darker skin irritation can leave darkening."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her to come without lipstick, and to tell you about any lip injections and herpes."
+      ],
+      [
+        "Before you start",
+        "An up-to-date {{form:general}}: herpes, allergies, injections, isotretinoin."
+      ]
+    ],
+    "why": "<b>Why ask about injections:</b> a client who had filler last week does not need lip massage, and may not need the treatment at all."
+  },
+  "equipment": [
+    "Damp pads and lukewarm water in a spray bottle",
+    "Lip serum with hyaluronic acid or glycerin",
+    "Hydrogel lip mask, if you have one",
+    "Fragrance-free lip balm, and a balm with SPF 30 or higher",
+    "Disposable gloves"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Questions, a look and expectations",
+      "text": "Ask about herpes, injections and products. Look: is the lip intact? Explain what the treatment will do: hydration and a fuller look for a while, not volume.",
+      "why": "<b>Why expectations first:</b> a client who expects the result of an injection will be disappointed even by an excellent treatment. One sentence beforehand saves that.",
+      "check": "The lip is intact, and the client understands what the result will be.",
+      "stop": "Herpes, cracks or swelling: do not continue with this protocol."
+    },
+    {
+      "title": "First layer",
+      "text": "Gloves. Spray lukewarm water or place a damp pad, and straight away pat a hydrating serum over the whole lip.",
+      "why": "<b>Why on a damp lip:</b> a humectant draws in water. On a dry lip it can draw water out of the lip itself and dry it.",
+      "check": "The serum has absorbed."
+    },
+    {
+      "title": "Gentle massage",
+      "text": "According to the column: light presses along the lip from the centre to the corners, and small movements with the fingertip. A few minutes.",
+      "why": "<b>Why massage:</b> it brings blood to the lip, which gains colour and a fresh look for a while.",
+      "check": "The lip gains colour, with no pain.",
+      "stop": "Pain, or a lip with fresh filler: stop the massage."
+    },
+    {
+      "title": "More layers",
+      "text": "Spray a little water again and apply a second layer of serum. According to the column, a third layer or a lip mask as the manufacturer directs.",
+      "why": "<b>Why several thin layers:</b> each thin layer absorbs better than one thick layer, and the lip fills gradually.",
+      "check": "The lip is soft and looks fuller."
+    },
+    {
+      "title": "Sealing and protection",
+      "text": "A generous layer of fragrance-free balm, and finally a balm with sun protection. Explain what to do at home so the look lasts.",
+      "why": "<b>Why seal:</b> without an occlusive layer, the water that went in evaporates within hours and the full look disappears.",
+      "check": "The lips are soft, full and protected."
+    }
+  ],
+  "after": {
+    "items": [
+      "Hydrating serum on a damp lip, with balm over it, morning and evening",
+      "Balm with SPF 30 or higher outdoors, reapplied about every two hours",
+      "Drink water, and do not lick the lips",
+      "Skip \"plumping\" products that sting",
+      "The full look is temporary and is kept with hydration"
+    ],
+    "why": "<b>Why:</b> the look depends on how much water there is in the lip. Licking, sun and irritating products dry it out."
+  },
+  "doctor": "Refer to a doctor: lips inflamed for a long time, unexplained swelling, a yellow crust, a sore or a mark that does not heal, herpes that comes back often. After a lip injection: paleness, a bluish colour, pain that gets worse or a change in vision is an emergency. Stop at once, do not massage, and send the client straight to the clinic that did the injection, and if there is no answer, to A&E (2.13). A client who wants volume: injection is done by a doctor.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "As needed, before an event, or as an add-on to any facial."
+      ],
+      [
+        "Records you must keep",
+        "The condition of the lip, injections and herpes, the products, how the lip reacted, and what was explained about expectations."
+      ]
+    ],
+    "why": "<b>Why record expectations:</b> if the client says she expected volume, the record will show what was explained to her."
+  },
+  "tip": "Photograph the lips (with consent) before and after in the same light. The difference in hydration and texture shows straight away in the photo, and it helps the client understand that what she received is healthy, soft lips, not \"less than an injection\".",
+  "glossary": [
+    [
+      "herpes (cold sore)",
+      "A virus that stays in the body and wakes up from time to time as small blisters on or around the lip. It spreads by contact."
+    ],
+    [
+      "humectants",
+      "Ingredients that draw water into the skin and hold it there, such as hyaluronic acid and glycerin. They work best on damp skin or a damp lip."
+    ],
+    [
+      "patch test",
+      "Applying a little of the product to a hidden area and reading it after a set time, before use."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. I is the fairest, VI the darkest."
+    ]
+  ],
+  "purpose": "To fill dehydrated lips with hydration so they look fuller and softer, without needles.",
+  "sources": [
+    "Professional literature on lips: adding layers of hydration without needles",
+    "American Academy of Dermatology: lips, stopping products that sting, licking, sun protection",
+    "Brazilian Society of Dermatology: signs of complications after injection"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "20 minutes"
+    ],
+    [
+      "Depth",
+      "Lip surface only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "As needed"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Promising volume",
+      "Explain: hydration and a fuller look for a while."
+    ],
+    [
+      "Serum on a dry lip",
+      "Water first, then serum."
+    ],
+    [
+      "A \"plumping\" product that stings",
+      "Stinging is irritation. Leave it out."
+    ],
+    [
+      "Massaging a lip with fresh filler",
+      "Ask, and no massage until the end of the instructions."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"The treatment fills your lips with water, so they will look fuller and softer. It is not volume like an injection, and it is temporary.\""
+    ],
+    [
+      "During",
+      "\"Now another layer. Each one sinks in, then the next.\""
+    ],
+    [
+      "After",
+      "\"Balm with sun protection when you are outdoors, plenty of water, and no licking. That way it will last.\""
+    ]
+  ]
+}
