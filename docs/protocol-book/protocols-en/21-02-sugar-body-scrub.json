@@ -1,0 +1,269 @@
+{
+  "id": "21-02-sugar-body-scrub",
+  "chapter": 21,
+  "chapterTitle": "Body: exfoliation, wraps, back treatments and body acne",
+  "number": "21.2",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Sugar body scrub",
+  "subtitle": "A gentle body scrub with sugar and oil, for sensitive or dry skin. The grain is rounder and dissolves in water, so it is more forgiving than salt.",
+  "tags": [
+    "Depth: the top layer of the skin",
+    "45 minutes",
+    "All skin types, including sensitive",
+    "Every 3–4 weeks"
+  ],
+  "what": {
+    "text": "A gentle [[mechanical exfoliation]]: sugar grains with oil or butter, worked in with soft circular movements. The grain starts to dissolve in the moisture of the skin, so it gets gentler the longer you massage.",
+    "why": "<b>Why it suits sensitive skin:</b> a sugar grain is rounder than a salt grain and dissolves in water. It removes dead cells without scratching, and during removal it almost disappears. This is the first body scrub for skin that is new to treatments."
+  },
+  "suits": [
+    "Sensitive, thin or dry skin",
+    "A client whose skin stings after a salt scrub",
+    "Darker skin prone to marks from friction",
+    "Preparation for a spray tan",
+    "Pregnancy and breastfeeding: only after a conversation, in the [[side-lying position]] and with no heat"
+  ],
+  "contra": {
+    "items": [
+      "Cuts, wounds, sunburn or an infection on the area",
+      "[[eczema]] or [[psoriasis]] in a flare",
+      "[[isotretinoin (e.g. Roaccutane)]] tablets (tablets for acne) now or in the last six months",
+      "A mole or spot that has changed: do not scrub over it, and refer her to her GP"
+    ],
+    "why": "<b>Why:</b> even a gentle scrub removes a layer. On damaged or flaring skin it irritates and slows healing.",
+    "adapt": [
+      "Shaving or waxing in the last 24 hours: skip the area, and use light pressure on the rest of the body",
+      "Skin prone to eczema, between flares: one pass, fragrance-free oil",
+      "Diabetes: the same treatment, but check the feet carefully and do not scrub a wound or a crack",
+      "Pregnancy and breastfeeding: only after a conversation, in the stricter column, with no essential oils"
+    ]
+  },
+  "adjust": {
+    "intro": "Even on the most sensitive skin, the first treatment is done with light pressure. Decide on the group by the [[Fitzpatrick scale]] and the {{form:body}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "Very thin or sensitive skin, a history of [[eczema]], darker skin (Fitzpatrick IV–VI), pregnancy, a first treatment.",
+      "m": "Normal or dry skin, Fitzpatrick II–III.",
+      "r": "Thick, rough skin that has already had a body scrub with no reaction."
+    },
+    "rows": [
+      [
+        "Grain",
+        "Fine sugar, with plenty of oil",
+        "Fine to medium sugar",
+        "Medium sugar"
+      ],
+      [
+        "Hand pressure",
+        "A light glide",
+        "Light to medium",
+        "Medium"
+      ],
+      [
+        "Passes",
+        "One",
+        "One to two",
+        "Two"
+      ],
+      [
+        "Product",
+        "No fragrance and no essential oils",
+        "Your choice",
+        "Your choice"
+      ],
+      [
+        "Shaved area",
+        "Not in the same week",
+        "Not in the last 24 hours",
+        "Not in the last 24 hours"
+      ],
+      [
+        "Interval between treatments",
+        "4 weeks",
+        "3–4 weeks",
+        "3 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> sensitive skin reacts to fragrance and friction, not only to the grain. In the stricter column you take away both at once, and leave the grain with plenty of oil so it glides."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her not to shave the day before, and to tell you if she has ever reacted to creams or fragrances."
+      ],
+      [
+        "Before you start",
+        "A warm room, warm towels for removal, and a fragrance-free product ready in case the skin is sensitive."
+      ]
+    ],
+    "why": "<b>Why:</b> a reaction to fragrance is one of the most common reasons for redness after a body treatment."
+  },
+  "equipment": [
+    "A sugar and oil or butter mix, with a fragrance-free version",
+    "A separate bowl for each client and a spoon for portioning",
+    "A disposable sheet and disposable briefs, towels",
+    "A shower or warm damp towels",
+    "Fragrance-free body cream"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "body",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and the {{form:body}}, and signs the {{form:treatment-consent}}. Ask about reactions to fragrances and about shaving and waxing.",
+      "why": "<b>Why every time:</b> medicines, blood pressure, pregnancy and the state of the skin change from one visit to the next. The answers here decide whether you treat and in which column.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the \"when not to treat\" list applies, or the client is not sure and does not want to answer: do not treat today."
+    },
+    {
+      "title": "Looking at the skin",
+      "text": "The client is in disposable briefs, covered with a towel. Uncover one area at a time and look: dryness, cracks, shaved areas, eczema, varicose veins and moles.",
+      "why": "<b>Why before you touch:</b> on broken, burnt or flaring skin, every product stings and every bit of friction makes it worse. You only see it if you look first.",
+      "check": "The skin is intact, with no cuts, sunburn or rash.",
+      "stop": "A wound, an unexplained rash, a mole that has changed or an infection: skip the area, and if needed refer her to her GP."
+    },
+    {
+      "title": "Portioning and preparing",
+      "text": "A single portion in a bowl. If the skin is very dry, add oil to the mix until it glides easily.",
+      "why": "<b>Why more oil:</b> more oil softens the grain and reduces friction. On dry skin it is the difference between a pleasant scrub and burning skin.",
+      "check": "The mix glides and does not drag on the skin.",
+      "stop": "The mix has changed smell or colour: do not use it."
+    },
+    {
+      "title": "Scrubbing",
+      "text": "Legs, arms, back and abdomen, in that order. In pregnancy: skip the abdomen, and do the back with her lying on her side. Soft circular movements, one pass on each area, and a second pass only in the standard column and above.",
+      "why": "<b>Why one pass:</b> on sensitive skin the reaction only appears after a few minutes. One pass lets you see it before you add more.",
+      "check": "The skin is slightly pink, not red, and the client is relaxed.",
+      "stop": "Itching, stinging or red patches: stop and remove with lukewarm water."
+    },
+    {
+      "title": "Removal",
+      "text": "A lukewarm shower without soap, or warm damp towels. Sugar melts in water, so a gentle pass is enough.",
+      "why": "<b>Why lukewarm:</b> water that is too hot dries and reddens sensitive skin.",
+      "check": "The skin is free of grains and feels slightly oily.",
+      "stop": "Redness that does not go down: a cool towel and rest."
+    },
+    {
+      "title": "Moisturising",
+      "text": "Fragrance-free body cream, with long strokes.",
+      "why": "<b>Why fragrance-free:</b> after a scrub the skin takes in more, and even a mild fragrance can sting.",
+      "check": "The skin is soft and calm."
+    }
+  ],
+  "after": {
+    "items": [
+      "No shaving or waxing for 24 hours",
+      "A lukewarm shower, not a hot one, this evening",
+      "Fragrance-free body cream twice a day",
+      "If there is itching or redness that does not pass within a day: contact you"
+    ],
+    "why": "<b>Why:</b> on sensitive skin the reaction can appear in the evening. Moisturiser and lukewarm water calm it."
+  },
+  "doctor": "Refer her to her GP if you see: a rash, blisters or itching that do not pass within 48 hours. Eczema that flares after the treatment. A mole or spot that has changed. Signs of infection: local heat, pus and pain that is getting worse (if it is urgent, NHS 111, NHS 24 in Scotland).",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 3–4 weeks. At home, a gentle sugar scrub once a week, not on the same day as shaving."
+      ],
+      [
+        "Records you must keep",
+        "Which mix, with or without fragrance, how many passes and how the skin reacted."
+      ]
+    ],
+    "why": "<b>Why record it:</b> on sensitive skin, the product that worked is the most important information for the next visit."
+  },
+  "tip": "A client with sensitive skin usually comes to you after something has already burnt her. Start with the fragrance-free product, and let her smell the scented version only at the second visit, once you have seen that the skin stays calm.",
+  "glossary": [
+    [
+      "mechanical exfoliation",
+      "Removing dead cells by rubbing with grains, such as salt or sugar. The effect depends on the size of the grain and the pressure of the hand."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and rarely burns."
+    ],
+    [
+      "eczema",
+      "A chronic inflammation of the skin with dryness, redness and itching. In a flare the skin is damaged, and you do not treat it."
+    ],
+    [
+      "psoriasis",
+      "A chronic skin disease with red, raised patches covered in silvery scales. In a flare, do not treat the area."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "Prescription tablets for severe acne. The skin becomes thin, dry and easily injured, so during treatment and for six months after it, no peels, no extractions and no waxing."
+    ],
+    [
+      "side-lying position",
+      "A position with a pillow between the knees, a pillow under the bump and a pillow under the head. This keeps pressure off the abdomen and the large blood vessels."
+    ]
+  ],
+  "purpose": "To smooth and soften sensitive or dry body skin, with a scrub that irritates as little as possible.",
+  "sources": [
+    "Background research for the body chapter: body scrubs and wraps, contraindications, and no slimming or detox promises",
+    "Body protocols of professional skincare brands: the structure of a scrub and massage, and keeping away from shaved areas (background research, no wording copied)",
+    "DermNet: isotretinoin, no peels or waxing during treatment"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "The top layer of the skin"
+    ],
+    [
+      "Skin types",
+      "All, including sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "A scented product for sensitive skin",
+      "A fragrance-free version at the first treatment."
+    ],
+    [
+      "Two passes the very first time",
+      "One pass, and wait to see how the skin reacts."
+    ],
+    [
+      "Hot water for removal",
+      "Lukewarm, and no soap."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This scrub is gentle, the sugar melts as I work. Tell me if anything itches or stings.\""
+    ],
+    [
+      "During",
+      "\"How does that feel? I am doing one pass on each area.\""
+    ],
+    [
+      "After",
+      "\"This evening, a lukewarm shower and a fragrance-free cream. If anything itches tomorrow, message me.\""
+    ]
+  ]
+}
