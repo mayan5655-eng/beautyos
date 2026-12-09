@@ -119,8 +119,7 @@
   "forms": [
     "general",
     "treatment-consent",
-    "hair-removal",
-    "pregnancy"
+    "hair-removal"
   ],
   "steps": [
     {

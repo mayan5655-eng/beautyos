@@ -110,8 +110,7 @@
   "forms": [
     "general",
     "treatment-consent",
-    "brows-lashes",
-    "pregnancy"
+    "brows-lashes"
   ],
   "steps": [
     {

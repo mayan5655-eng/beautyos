@@ -14,7 +14,7 @@
     "Before every new device"
   ],
   "what": {
-    "text": "Before the first device treatment, go through the device questionnaire and test the device on a small, hidden area at the gentlest setting. With a light device (such as [[LED]]) you check whether the skin reacts to light. With a suction device (such as [[vacuum]] for extractions or cleansing) you check whether red marks or broken capillaries are left.",
+    "text": "Before the first device treatment, go through the device questionnaire and test the device on a small, hidden area at the gentlest setting. With a light device (such as [[LED]]) you check whether the skin reacts to light. With a suction device (such as [[vacuum]] for extractions or cleansing) you check whether red marks or broken capillaries are left. This is a test spot (1.17): it checks how the skin responds to the device, not an allergy. A product applied in the treatment, such as a gel or conductive medium, has a patch test as in 2.4. In both tests the last reading is after 48 hours.",
     "why": "<b>Why it works:</b> every device reacts differently on every skin. Medicines that make the skin sensitive to the sun, fragile capillaries or blood thinners change the reaction. A small test shows this on an area the size of a coin, not on the whole face."
   },
   "suits": [
@@ -48,12 +48,12 @@
     },
     "rows": [
       ["Setting for the test", "The gentlest, for a short time", "The gentlest", "The gentlest"],
-      ["Test area", "Behind the ear or under the jawline", "The jawline or the outer cheek", "The jawline"],
-      ["Reading", "Immediately, and again after 24–72 hours", "Immediately, and again the next day", "Immediately, and ask the next day"],
+      ["Test area", "Under the jawline", "The jawline or the outer cheek", "The jawline"],
+      ["Reading", "Immediately, and again after 48–72 hours", "Immediately, and again after 48 hours", "Immediately, and again after 48 hours"],
       ["First treatment", "Gentle setting, one area, a short time", "Gentle setting, the whole face", "Gentle setting, the whole face"],
       ["Stepping up", "Only after 2 treatments with no reaction", "After a treatment with no reaction, a small step", "After a treatment with no reaction"]
     ],
-    "why": "<b>Why:</b> on darker skin heat and irritation leave a mark ([[PIH]]). With visible capillaries and blood thinners, suction leaves marks and bruises. So you read again after a day or two, not only straight away."
+    "why": "<b>Why:</b> on darker skin heat and irritation leave a mark ([[PIH]]). With visible capillaries and blood thinners, suction leaves marks and bruises. So you read again after 48 hours, not only straight away."
   },
   "prep": {
     "cards": [
@@ -121,7 +121,7 @@
     },
     {
       "title": "Recording and decision",
-      "text": "Write in the client record: the device, the exact setting you worked at as it appears on the device, the area, and the reaction straight away and the next day. After a normal reading, book a first treatment at a gentle setting, according to the column.",
+      "text": "Write in the client record: the device, the exact setting you worked at as it appears on the device, the area, and the reaction straight away and after 48 hours. After a normal reading, book a first treatment at a gentle setting, according to the column.",
       "why": "<b>Why record the setting:</b> at the next treatment you will know where to start, and what has already gone well.",
       "check": "The record is complete, and there is a date for the first treatment."
     }
@@ -139,7 +139,7 @@
   "series": {
     "cards": [
       ["When to repeat the test", "Before every new device, after changing a head or device, and after a new medicine."],
-      ["Records you must keep", "The device questionnaire, the device and the single-use parts, the exact setting, the area, the reaction straight away and the next day, and a photo with consent."]
+      ["Records you must keep", "The device questionnaire, the device and the single-use parts, the exact setting, the area, the reaction straight away and after 48 hours, and a photo with consent."]
     ],
     "why": "<b>Why:</b> a new medicine that makes the skin sensitive to light can turn a device that was safe into a risk."
   },

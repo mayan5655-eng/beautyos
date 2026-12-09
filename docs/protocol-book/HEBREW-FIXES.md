@@ -108,3 +108,155 @@
 - HEBREW: 25.6 says to see a doctor "within hours, not at the end of the day", 25.1 to 25.5 say "immediately", and the 25.6 glossary and mistakes say "the same day". The English unifies all of these as "urgently, the same day, ideally within an hour".
 - HEBREW: 24.10 calls the live skin at the nail base "or ha-tsiporen" and says not to cut it. Chapter 18 uses "kefel ha-tsiporen" (nail fold) for this and "cuticle" for dead skin that is removed. The terms are inconsistent across chapters.
 - HEBREW: 25.2 and 25.5 define "clinical waste" as sharp items only. But 25.2's stricter column also sends blood-contaminated tools to "clinical waste", and 25.5 puts blood-stained gauze in an ordinary sealed bag. Translated as written. A UK reviewer should check how non-sharp blood-stained waste is classed.
+
+## Book-wide consistency pass (owner-approved rules 1 to 5), Dec 2026
+
+Applied to the Hebrew source and the English twin in protocols-en/ (same change, British English). Format: number (id) field: before → after.
+
+
+### Rule 1. One pregnancy and breastfeeding rule per active ingredient
+
+Book rule used (1.14, 1.18): in pregnancy and breastfeeding no retinoids or retinol (also when planning a pregnancy), no salicylic acid at any strength or area (spot and toner included), no azelaic, kojic, tranexamic or any other acid, no arbutin, never hydroquinone (medical only). Niacinamide is allowed; vitamin C only as a gentle derivative after a conversation (4.42). Where a stricter-column cell named a banned ingredient, a pregnancy clause was added to the cell instead of removing the option for other clients in that column.
+
+- 4.12 (04-12-flare-day-express) adjust/rows/1/1: "אזלאית או ניאצינמיד" → "אזלאית או ניאצינמיד. בהריון ובהנקה: ניאצינמיד בלבד"
+- 4.14 (04-14-azelaic-acne-redness) adjust/rows/4/1: "סרום, שכבה דקה" → "סרום, שכבה דקה. בהריון ובהנקה: בלי אזלאית, ניאצינמיד במקומה"
+- 4.14 (04-14-azelaic-acne-redness) glance/3/1: "מותר, בעמודה המחמירה" → "מותר, בעמודה המחמירה, עם ניאצינמיד במקום אזלאית"
+- 4.17 (04-17-deep-acne-spot-care) adjust/rows/2/1: "אזלאית" → "אזלאית. בהריון ובהנקה: בלי חומר נקודתי"
+- 4.18 (04-18-extended-oil-balance) adjust/rows/4/1: "ניאצינמיד או אזלאית" → "ניאצינמיד או אזלאית. בהריון ובהנקה: ניאצינמיד בלבד"
+- 4.18 (04-18-extended-oil-balance) contra/adapt/0: "בלי חומצה סליצילית, בלי מכשירים ובלי כיסוי" → "בלי חומצה סליצילית, בלי אזלאית, בלי מכשירים ובלי כיסוי"
+- 4.22 (04-22-brown-marks-pih) adjust/rows/1/1: "4 שבועות של קרם הגנה ומבהיר עדין" → "4 שבועות של קרם הגנה ומבהיר עדין. בהריון ובהנקה: ניאצינמיד בלבד"
+- 4.22 (04-22-brown-marks-pih) adjust/rows/4/1: "אחד, אזלאית או ניאצינמיד" → "אחד, אזלאית או ניאצינמיד. בהריון ובהנקה: ניאצינמיד בלבד"
+- 4.38 (04-38-melasma-cool-brightening) adjust/rows/1/1: "כלים קרים וקומפרסים" → "כלים קרים וקומפרסים. בהריון ובהנקה: קומפרסים קרירים בלבד"
+- 4.38 (04-38-melasma-cool-brightening) adjust/rows/3/1: "שכבה אחת, מבהיר אחד" → "שכבה אחת, מבהיר אחד. בהריון ובהנקה: בלי סרום מבהיר"
+- 4.39 (04-39-melasma-monthly-maintenance) adjust/rows/2/1: "שכבה אחת" → "שכבה אחת. בהריון ובהנקה: בלי סרום מבהיר"
+- 4.41 (04-41-sun-spots-brightening) adjust/rows/2/1: "שכבה אחת" → "שכבה אחת. בהריון ובהנקה: בלי סרום מבהיר"
+- 4.41 (04-41-sun-spots-brightening) adjust/rows/3/1: "מבהירה עדינה או אלגינט" → "מבהירה עדינה או אלגינט. בהריון ובהנקה: אלגינט בלבד"
+- 4.13 (04-13-salicylic-gel-oily) contra/why: "<b>למה הריון:</b> חומצה סליצילית נספגת דרך העור, ובהריון נמנעים ממנה על שטח גדול. אלרגיה לאספירין יכולה להופיע גם בעור." → "<b>למה הריון:</b> חומצה סליצילית נספגת דרך העור. בהריון ובהנקה הספר לא משתמש בה בשום ריכוז ובשום שטח, גם לא נקודתית. אלרגיה לאספירין יכולה להופיע גם בעור."
+- 13.15 (13-15-pregnancy-acne) what/why: "חומצה סליצילית על שטח גדול נספגת בגוף, ולכן לא עושים פילינג סליצילי בהריון." → "חומצה סליצילית נספגת דרך העור, ולכן בהריון ובהנקה לא משתמשים בה בשום ריכוז, גם לא בטונר ולא נקודתית."
+- 13.15 (13-15-pregnancy-acne) prep/cards/1/1: "עוברים על המוצרים ומחפשים רטינול, רטינואידים וחומצה סליצילית. מה שמופיע שם, היא בודקת עם הרופא שמלווה את ההריון." → "עוברים על המוצרים ומחפשים רטינול, רטינואידים וחומצה סליצילית. רטינול או חומצה סליצילית במוצר קוסמטי: היא מפסיקה עד אחרי ההנקה. רטינואיד במרשם: היא בודקת עם הרופא שמלווה את ההריון."
+- 13.15 (13-15-pregnancy-acne) glossary/2/1: "אסורים בהריון." → "אסורים בהריון ובהנקה."
+- 13.16 (13-16-pregnancy-melasma-prevention) steps/4/text: "מסבירים שבהריון ובהנקה לא משתמשים במבהירים ולא עושים קילוף לכתמים. אחרי ההנקה אפשר לתכנן טיפול, ואם הכתמים לא עוברים, לפנות לרופא." → "מסבירים שבהריון ובהנקה לא משתמשים במבהירים פעילים ולא עושים קילוף לכתמים. ניאצינמיד בריכוז קוסמטי מותר, כמו בשאר הספר. אחרי ההנקה אפשר לתכנן טיפול, ואם הכתמים לא עוברים, לפנות לרופא."
+- 13.16 (13-16-pregnancy-melasma-prevention) after/items/4: "בלי מבהירים וקילוף עד אחרי ההנקה" → "בלי מבהירים פעילים וקילוף עד אחרי ההנקה. ניאצינמיד מותר"
+- 4.50 (04-50-cosmetic-retinoid-renewal) contra/adapt/1: "לקוחה שמתכננת הריון: מסבירים שמפסיקים רטינואידים כשמתחילים לנסות" → "לקוחה שמתכננת הריון: לא מתחילים ולא ממשיכים רטינואיד, כמו בהריון. מציעים טיפול פנים קלאסי עדין (3.1)"
+- 6.9 (06-09-bha-congestion) glossary/0/1: "אסורה בהריון ובאלרגיה לאספירין." → "אסורה בהריון, בהנקה ובאלרגיה לאספירין."
+- 6.9 (06-09-bha-congestion) glossary/1/1: "אסורה בהריון." → "אסורה בהריון ובהנקה."
+- 6.10 (06-10-bha-mandelic-acne) glossary/0/1: "אסורה בהריון ובאלרגיה לאספירין." → "אסורה בהריון, בהנקה ובאלרגיה לאספירין."
+- 6.10 (06-10-bha-mandelic-acne) glossary/1/1: "אסורה בהריון." → "אסורה בהריון ובהנקה."
+- 6.11 (06-11-bha-t-zone) glossary/1/1: "אסורה בהריון." → "אסורה בהריון ובהנקה."
+- 6.12 (06-12-beard-area) glossary/2/1: "אסורה בהריון." → "אסורה בהריון ובהנקה."
+- 6.22 (06-22-aha-bha-combination-skin) glossary/1/1: "אסורה בהריון." → "אסורה בהריון ובהנקה."
+- 6.23 (06-23-triple-layered) glossary/1/1: "אסורה בהריון." → "אסורה בהריון ובהנקה."
+- 6.28 (06-28-pumpkin-enzyme-acids) glossary/1/1: "אסורה בהריון." → "אסורה בהריון ובהנקה."
+- 6.42 (06-42-salicylic-bha-professional) glossary/0/1: "אסורה בהריון ובאלרגיה לאספירין." → "אסורה בהריון, בהנקה ובאלרגיה לאספירין."
+- 15.36 (15-36-bikini-ingrown-peel) glossary/1/1: "אבל לא בהריון ולא על שטחים גדולים." → "אבל לא בהריון ובהנקה, ולא על שטחים גדולים."
+
+### Rule 2. Text wins over the adjustment table
+
+Where the protocol text and its own table disagreed, the table cell was changed to match the text.
+
+- 5.7 (05-07-cracked-lips-repair) adjust/rows/1/1: "לא רלוונטי" → "לא רלוונטי. אנזים בהריון ובהנקה: מאחורי האוזן, 24–48 שעות"
+- 6.29 (06-29-post-acne-brown-marks) adjust/rows/7/2: "עדיף סתיו וחורף" → "סתיו וחורף"
+- 6.29 (06-29-post-acne-brown-marks) adjust/rows/7/3: "כל השנה, עם הגנה קפדנית" → "סתיו וחורף, עם הגנה קפדנית"
+- 8.10 (08-10-microderm-diamond) adjust/rows/5/1: "3–4 שבועות" → "3 שבועות"
+- 8.19 (08-19-capsule-co2-gel) adjust/rows/6/1: "בלי חום וחומצות 48 שעות" → "בלי חום 48 שעות. בלי רטינול, חומצות ופילינג ביתי 5 ימים"
+- 8.19 (08-19-capsule-co2-gel) adjust/rows/6/2: "בלי חומצות 24 שעות" → "בלי רטינול, חומצות ופילינג ביתי 3–5 ימים"
+- 8.19 (08-19-capsule-co2-gel) adjust/rows/6/3: "בלי חומצות 24 שעות" → "בלי רטינול, חומצות ופילינג ביתי 3 ימים"
+- 8.19 (08-19-capsule-co2-gel) say/2/1: ""העור ורוד וזוהר. קרם הגנה ובלי חומצות מחר."" → ""העור ורוד וזוהר. קרם הגנה, ושלושה עד חמישה ימים בלי רטינול וחומצות.""
+- 8.20 (08-20-capsule-plus-ultrasound) adjust/rows/7/1: "בלי חום וחומצות 48 שעות" → "בלי חום 48 שעות. בלי רטינול, חומצות ופילינג ביתי 5 ימים"
+- 8.20 (08-20-capsule-plus-ultrasound) adjust/rows/7/2: "בלי חומצות 24 שעות" → "בלי רטינול, חומצות ופילינג ביתי 3–5 ימים"
+- 8.20 (08-20-capsule-plus-ultrasound) adjust/rows/7/3: "בלי חומצות 24 שעות" → "בלי רטינול, חומצות ופילינג ביתי 3 ימים"
+- 8.21 (08-21-ultrasonic-scrubber-deep) adjust/rows/6/1: "בלי חומצות 48 שעות" → "בלי רטינול, חומצות ופילינג ביתי 5 ימים"
+- 8.21 (08-21-ultrasonic-scrubber-deep) adjust/rows/6/2: "בלי חומצות 24 שעות" → "בלי רטינול, חומצות ופילינג ביתי 3–5 ימים"
+- 8.21 (08-21-ultrasonic-scrubber-deep) adjust/rows/6/3: "בלי חומצות 24 שעות" → "בלי רטינול, חומצות ופילינג ביתי 3 ימים"
+- 8.22 (08-22-ultrasonic-plus-enzyme) adjust/rows/7/1: "בלי חומצות 48 שעות" → "בלי רטינול, חומצות ופילינג ביתי 5 ימים"
+- 8.22 (08-22-ultrasonic-plus-enzyme) adjust/rows/7/2: "בלי חומצות 24 שעות" → "בלי רטינול, חומצות ופילינג ביתי 3–5 ימים"
+- 8.22 (08-22-ultrasonic-plus-enzyme) adjust/rows/7/3: "בלי חומצות 24 שעות" → "בלי רטינול, חומצות ופילינג ביתי 3 ימים"
+- 8.23 (08-23-ultrasonic-express-clay) adjust/rows/7/1: "בלי חומצות 48 שעות" → "בלי רטינול, חומצות ופילינג ביתי 5 ימים"
+- 8.23 (08-23-ultrasonic-express-clay) adjust/rows/7/2: "בלי חומצות 24 שעות" → "בלי רטינול, חומצות ופילינג ביתי 3–5 ימים"
+- 8.23 (08-23-ultrasonic-express-clay) adjust/rows/7/3: "בלי חומצות 24 שעות" → "בלי רטינול, חומצות ופילינג ביתי 3 ימים"
+- 9.10 (09-10-microcurrent-eyes-brows) adjust/rows/3/1: "בלי, רק החלקה" → "לפי היצרן, לרגע קצר ובעדינות"
+- 10.2 (10-02-red-nir-led-renewal) adjust/rows/3/2: "אחרי האור בלבד" → "רק בבית בערב"
+- 10.2 (10-02-red-nir-led-renewal) adjust/rows/3/3: "אחרי האור בלבד" → "רק בבית בערב"
+- 10.2 (10-02-red-nir-led-renewal) mistakes/2/1: "רטינול רק אחרי האור." → "רטינול רק אחרי האור, בבית בערב."
+- 10.4 (10-04-led-add-on) adjust/rows/4/2: "אחרי האור" → "בבית בערב"
+- 10.4 (10-04-led-add-on) adjust/rows/4/3: "אחרי האור" → "בבית בערב"
+- 10.4 (10-04-led-add-on) mistakes/2/1: "רטינול רק אחרי האור." → "רטינול רק אחרי האור, בבית בערב."
+- 15.5 (15-05-full-face) adjust/rows/4/2: "פעם אחת לכל היותר, בשעווה קשה ועם שמן" → "אין. מה שנשאר מוציאים בפינצטה"
+- 15.5 (15-05-full-face) adjust/rows/4/3: "פעם אחת לכל היותר" → "אין. מה שנשאר מוציאים בפינצטה"
+- 15.7 (15-07-underarm) adjust/rows/4/2: "פעם אחת לכל היותר, בשעווה קשה ועם שמן" → "אין. מה שנשאר מוציאים בפינצטה"
+- 15.7 (15-07-underarm) adjust/rows/4/3: "פעם אחת לכל היותר" → "אין. מה שנשאר מוציאים בפינצטה"
+- 15.38 (15-38-pigmentation-prevention) adjust/rows/2/2: "אין, אם אפשר" → "אין. שאריות בפינצטה"
+- 15.38 (15-38-pigmentation-prevention) adjust/rows/2/3: "פעם אחת לכל היותר" → "אין. שאריות בפינצטה"
+- 15.38 (15-38-pigmentation-prevention) adjust/rows/3/3: "עדיף לא" → "לא"
+- 15.39 (15-39-brazilian-home-care) adjust/rows/4/3: "עדיף לא" → "לא"
+- 16.15 (16-15-tint-patch-test-ppd) adjust/rows/3/2: "את מסתכלת בעצמך" → "את מסתכלת וממששת בעצמך"
+- 16.15 (16-15-tint-patch-test-ppd) adjust/rows/3/3: "שואלות ומסתכלות" → "שואלות, ואת מסתכלת וממששת בעצמך"
+- 17.14 (17-14-damaged-lash-set-correction) adjust/rows/1/1: "לא. הפסקה (17.15)" → "לא. הפסקה (17.15). בהריון ובהנקה עם ריסים בריאים: סט קלאסי קל, אחרי שיחה"
+- 18.1 (18-01-classic-wet-manicure) adjust/rows/6/1: "3–4 שבועות" → "3 שבועות"
+- 18.1 (18-01-classic-wet-manicure) adjust/rows/6/3: "1–2 שבועות" → "2 שבועות"
+- 18.2 (18-02-dry-manicure) adjust/rows/6/3: "1–2 שבועות" → "2 שבועות"
+- 18.9 (18-09-spa-manicure-massage) adjust/rows/6/2: "2–3 שבועות" → "3–4 שבועות"
+- 18.9 (18-09-spa-manicure-massage) adjust/rows/6/3: "1–2 שבועות" → "3 שבועות"
+- 19.22 (19-22-lifting-troubleshooting) adjust/rows/0/1: "השריה בלבד" → "השריה, ובילדר במכשיר עד הבסיס (19.3) בעדינות רבה"
+- 21.15 (21-15-keratosis-pilaris-smoothing) adjust/rows/2/1: "בלי" → "בלי. בהריון ובהנקה: פילינג סוכר עדין (21.2), אחרי שיחה"
+- 24.6 (24-06-homecare-dry-dehydrated) adjust/rows/4/1: "בלי" → "בלי. בהריון ובהנקה, על עור שלם: אנזים עדין לעיתים רחוקות, אחרי שיחה"
+
+### Rule 3. No pregnancy form in men's protocols
+
+'pregnancy' removed from `forms` in men-only protocols whose glance says pregnancy is not relevant. None of them had a {{form:pregnancy}} token in the text. 13.5 (shaving irritation) keeps the form because it also covers women.
+
+- 13.4 (13-04-men-deep-cleansing) forms: removed "pregnancy"
+- 13.6 (13-06-men-express) forms: removed "pregnancy"
+- 13.7 (13-07-men-anti-fatigue) forms: removed "pregnancy"
+- 13.8 (13-08-beard-skin-care) forms: removed "pregnancy"
+- 15.17 (15-17-men-bikini-brazilian) forms: removed "pregnancy"
+- 15.18 (15-18-men-back) forms: removed "pregnancy"
+- 15.19 (15-19-men-chest-abdomen) forms: removed "pregnancy"
+- 15.20 (15-20-men-nape-shoulders) forms: removed "pregnancy"
+- 16.12 (16-12-mens-brows) forms: removed "pregnancy"
+- 18.6 (18-06-mens-manicure) forms: removed "pregnancy"
+- 20.11 (20-11-mens-pedicure) forms: removed "pregnancy"
+
+### Rule 4. Level set by the hardest step
+
+Level raised to match the hardest step (glance row 'רמה'). Same change in the English twin.
+
+- 17.15 (17-15-lash-break-plan) glance/L: "מתחילות" → "מתקדמות"
+- 14.3 (14-03-pre-event-express) glance/L: "מתחילות" → "בינוניות, מוסמכות ל-LED"
+- 4.21 (04-21-red-marks-pie) glance/L: "מתחילות" → "בינוניות, מוסמכות ל-LED"
+- 13.18 (13-18-postpartum-care) glance/L: "מתחילות" → "מנוסות"
+- 21.16 (21-16-knees-elbows-smoothing) glance/L: "מתחילות" → "מנוסות"
+
+### Rule 5. One patch-test rule for 2.4 and 2.5
+
+Shared rule, aligned with 1.17: a product patch test sits behind the ear or in the inner elbow crease and is read after 48 hours (or the manufacturer's time if longer) in every column. A device check is a test spot (1.17) on the jawline, read straight away and again after 48 hours. Products used with a device are patch tested per 2.4. Pregnancy: patch test only for products allowed in pregnancy (2.4); no device test (2.5).
+
+- 2.4 (02-04-patch-test-new-series) what/text: "מאחורי האוזן או בצד הפנימי של הזרוע. מחכים את הזמן שהיצרן כותב, ובודקים אם יש תגובה." → "מאחורי האוזן או בקפל הפנימי של המרפק (1.17). קוראים אחרי 48 שעות, או אחרי הזמן שהיצרן כותב אם הוא ארוך יותר. מכשיר נבדק בבדיקת נקודה לפי 2.5, עם אותה קריאה אחרי 48 שעות."
+- 2.4 (02-04-patch-test-new-series) glance/0/1: "15 דקות, קריאה אחרי 24–48 שעות" → "15 דקות, קריאה אחרי 48 שעות"
+- 2.4 (02-04-patch-test-new-series) adjust/intro: "הבדיקה זהה, אבל העמודה קובעת כמה זמן מחכים," → "הבדיקה זהה והקריאה תמיד אחרי 48 שעות לפחות, אבל העמודה קובעת כמה זמן מראש בודקים,"
+- 2.4 (02-04-patch-test-new-series) adjust/rows/0/2: "24–48 שעות לפני לפחות" → "48 שעות לפני לפחות"
+- 2.4 (02-04-patch-test-new-series) adjust/rows/0/3: "24 שעות לפני לפחות" → "48 שעות לפני לפחות"
+- 2.4 (02-04-patch-test-new-series) adjust/rows/1/2: "24–48 שעות" → "48 שעות, או לפי היצרן אם ארוך יותר"
+- 2.4 (02-04-patch-test-new-series) adjust/rows/1/3: "24 שעות לפחות" → "48 שעות, או לפי היצרן אם ארוך יותר"
+- 2.4 (02-04-patch-test-new-series) adjust/rows/2/2: "מאחורי האוזן או בצד הפנימי של הזרוע" → "מאחורי האוזן או בקפל הפנימי של המרפק"
+- 2.4 (02-04-patch-test-new-series) steps/1/text: "מנקים את האזור מאחורי האוזן או בצד הפנימי של הזרוע במנקה עדין ומייבשים." → "מנקים את האזור מאחורי האוזן או בקפל הפנימי של המרפק במנקה עדין ומייבשים."
+- 2.5 (02-05-device-test-visit) what/text: "בודקים אם נשארים סימנים אדומים או נימים." → "בודקים אם נשארים סימנים אדומים או נימים. זו בדיקת נקודה (1.17): היא בודקת איך העור מגיב למכשיר, לא אלרגיה. תכשיר שמורחים בטיפול, כמו ג'ל או מוליך, נבדק במבחן רגישות לפי 2.4. בשתי הבדיקות הקריאה האחרונה היא אחרי 48 שעות."
+- 2.5 (02-05-device-test-visit) adjust/rows/1/1: "מאחורי האוזן או מתחת לקו הלסת" → "מתחת לקו הלסת"
+- 2.5 (02-05-device-test-visit) adjust/rows/2/1: "מיד, ושוב אחרי 24–72 שעות" → "מיד, ושוב אחרי 48–72 שעות"
+- 2.5 (02-05-device-test-visit) adjust/rows/2/2: "מיד, ושוב למחרת" → "מיד, ושוב אחרי 48 שעות"
+- 2.5 (02-05-device-test-visit) adjust/rows/2/3: "מיד, ושואלים למחרת" → "מיד, ושוב אחרי 48 שעות"
+- 2.5 (02-05-device-test-visit) adjust/why: "לכן קוראים גם אחרי יום או יומיים, ולא רק מיד." → "לכן קוראים שוב אחרי 48 שעות, ולא רק מיד."
+- 2.5 (02-05-device-test-visit) steps/6/text: "והתגובה מיד ולמחרת." → "והתגובה מיד ואחרי 48 שעות."
+- 2.5 (02-05-device-test-visit) series/cards/1/1: "התגובה מיד ולמחרת," → "התגובה מיד ואחרי 48 שעות,"
+- 14.3 (14-03-pre-event-express) prep/why: "מאחורי האוזן או בקו הלסת (2.5)" → "בקו הלסת (2.5)"
+
+### Left for the owner (not changed)
+
+- Layered hydration in pregnancy: 4.47 and 4.55 allow it in the stricter column, 4.51, 4.52, 4.54 and 4.56 exclude it ("not enough information on the combination"). Hyaluronic acid itself is allowed everywhere (1.14 "moisture", 3.19, 13.14), so the ingredient rule is consistent; the difference is a protocol-level choice. 4.54's mistake row ("treating in pregnancy because it is only moisture") still contradicts 13.14. Suggest: allow all six in the stricter column, as 1.14 does.
+- Niacinamide and vitamin C: the pass treats niacinamide as allowed in pregnancy and breastfeeding (it is the book's alternative in 4.3, 4.7, 4.12, 4.14, 14.9, 24.2, 24.4) and vitamin C as a gentle derivative after a conversation (4.42, 24.4). 13.16 now says "no active brighteners, niacinamide allowed". Please confirm; 1.18 could state it once.
+- 17.15: contra.adapt[0] allows a tint after a patch test for very weakened lashes, while the stricter column and mistakes[1] say mascara only. Text disagrees with text, so not changed.
+- 15.4 and 15.6 keep "once at most" for a second pass in the standard and less strict columns (no text in those two protocols contradicts it). 15.3, 15.5 and 15.7 now say "No". Owner may want one rule for all facial waxing.
+- 15.8, 15.9 (hard wax for residue vs soft-wax-only row), 15.23 and 15.26 (table intro vs rows), 15.27 (contra "only trimming" vs what.why allowing gentle shaving), 16.15 (repeat test before every tint vs adjust.why), 25.2 and 25.14: table vs table or text vs text, so outside rule 2. Not changed.
+- Patch-test timing outside 2.4 and 2.5: many tables still say 24 or 24–48 hours (for example 5.7, 4.22, 21.15). 2.4 now says 48 hours in every column, as 1.17 does. A follow-up pass could align them.
+- 14.6 (minors, not men) still lists the pregnancy form. 24.4 stays "Advanced" (home pigment plan, same as 24.5); looks intended.
+- Level check (rule 4) was a scan of Beginner protocols whose steps point to a harder protocol or use LED, devices or acids; the five changes above are the clear cases. 20.11 and 24.11 only refer onward to 20.4 and 20.8 and were left.

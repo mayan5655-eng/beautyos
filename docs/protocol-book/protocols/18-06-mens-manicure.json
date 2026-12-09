@@ -116,8 +116,7 @@
   "forms": [
     "general",
     "treatment-consent",
-    "nails",
-    "pregnancy"
+    "nails"
   ],
   "steps": [
     {

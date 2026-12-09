@@ -14,7 +14,7 @@
     "Before every new active product"
   ],
   "what": {
-    "text": "A [[patch test]] means applying a little of the product you plan to use, exactly as it will be used in the treatment, to a small hidden area: behind the ear or on the inner arm. You wait the time the manufacturer states, and check whether there is a reaction.",
+    "text": "A [[patch test]] means applying a little of the product you plan to use, exactly as it will be used in the treatment, to a small hidden area: behind the ear or in the inner crook of the elbow (1.17). You read it after 48 hours, or after the manufacturer's time if that is longer. A device is checked with a test spot as in 2.5, with the same reading after 48 hours.",
     "why": "<b>Why it works:</b> an allergic reaction usually appears late, after hours and up to two days. If it appears on a small area behind the ear, you have saved the client a swollen face. A negative test does not guarantee there will be no reaction, so the first treatment still starts at the low end."
   },
   "suits": [
@@ -37,16 +37,16 @@
     ]
   },
   "adjust": {
-    "intro": "The test is the same, but the column decides how long you wait, how many times you test and what you do after a negative result. The column follows the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "intro": "The test is the same and the reading is always after at least 48 hours, but the column decides how far ahead you test, how many times you test and what you do after a negative result. The column follows the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
     "who": {
       "s": "Very sensitive skin or [[rosacea]], darker skin (Fitzpatrick IV–VI), known allergies, a mild reaction to a product in the past.",
       "m": "Fair to medium skin (Fitzpatrick II–III), with no known sensitivity.",
       "r": "Resilient skin that has already had products from the same family with no reaction at all."
     },
     "rows": [
-      ["How long before the treatment", "A few days to a week before", "At least 24–48 hours before", "At least 24 hours before"],
-      ["Reading time", "48 hours, and ask again before the treatment", "24–48 hours", "At least 24 hours"],
-      ["Test site", "Behind the ear, and also a small spot on the jawline", "Behind the ear or on the inner arm", "Behind the ear"],
+      ["How long before the treatment", "A few days to a week before", "At least 48 hours before", "At least 48 hours before"],
+      ["Reading time", "48 hours, and ask again before the treatment", "48 hours, or the manufacturer's time if longer", "48 hours, or the manufacturer's time if longer"],
+      ["Test site", "Behind the ear, and also a small spot on the jawline", "Behind the ear or in the inner crook of the elbow", "Behind the ear"],
       ["Home product", "Daily application on the arm for 7–10 days", "Application on the arm for a few days", "One test before starting"],
       ["First treatment after a negative test", "The low end, a small area first", "The low end", "The low end"],
       ["Repeat test", "At every change of product and after every break", "At a change of product or after a long break", "At a change of product family"]
@@ -83,7 +83,7 @@
     },
     {
       "title": "Cleansing the area",
-      "text": "Cleanse the area behind the ear or on the inner arm with a gentle cleanser and dry it.",
+      "text": "Cleanse the area behind the ear or in the inner crook of the elbow with a gentle cleanser and dry it.",
       "why": "<b>Why there:</b> the skin there is as thin as on the face, but hidden. If there is a reaction, it will not show and will not bother her day to day.",
       "check": "The skin in the area is intact, clean and dry.",
       "stop": "There is a wound, a rash or irritation in the area: choose the other side."
@@ -155,7 +155,7 @@
   ],
   "reviewed": null,
   "glance": [
-    ["Time", "15 minutes, reading after 24–48 hours"],
+    ["Time", "15 minutes, reading after 48 hours"],
     ["Depth", "A small, hidden area"],
     ["Skin types", "All"],
     ["Pregnancy and breastfeeding", "Allowed, for products that are allowed in pregnancy"],
