@@ -1380,27 +1380,27 @@
   "confidence": "medium"
  },
  "11.18": {
-  "uk": "medical",
+  "uk": "not-for-therapists",
   "why": "Plasma (fibroblast/ablation): amber tier, medical oversight by a named prescriber.",
-  "note": "Not restricted today. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "note": "Left out of the UK edition by the owner, 9 Dec 2026: lesion removal with plasma is medical work in the UK.",
   "confidence": "high"
  },
  "11.19": {
-  "uk": "medical",
+  "uk": "not-for-therapists",
   "why": "Plasma removal of skin lesions: amber tier (plasma ablation / electrocautery), and lesions need a medical diagnosis first.",
-  "note": "Not restricted today. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "note": "Left out of the UK edition by the owner, 9 Dec 2026: lesion removal with plasma is medical work in the UK.",
   "confidence": "medium"
  },
  "11.20": {
-  "uk": "medical",
+  "uk": "not-for-therapists",
   "why": "Plasma removal of skin lesions: amber tier (plasma ablation / electrocautery), and lesions need a medical diagnosis first.",
-  "note": "Not restricted today. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "note": "Left out of the UK edition by the owner, 9 Dec 2026: lesion removal with plasma is medical work in the UK.",
   "confidence": "medium"
  },
  "11.21": {
-  "uk": "medical",
+  "uk": "not-for-therapists",
   "why": "Plasma removal of skin lesions: amber tier (plasma ablation / electrocautery), and lesions need a medical diagnosis first.",
-  "note": "Not restricted today. Proposed 18+ minimum age for licensed procedures (2023 proposal).",
+  "note": "Left out of the UK edition by the owner, 9 Dec 2026: lesion removal with plasma is medical work in the UK.",
   "confidence": "medium"
  },
  "11.22": {
@@ -1410,9 +1410,9 @@
   "confidence": "medium"
  },
  "11.23": {
-  "uk": "medical",
+  "uk": "not-for-therapists",
   "why": "Recovery and follow-up after plasma; goes with the amber-tier plasma protocols.",
-  "note": "Aftercare itself is low risk; tag keeps it with the plasma block.",
+  "note": "Left out of the UK edition by the owner, 9 Dec 2026: lesion removal with plasma is medical work in the UK.",
   "confidence": "medium"
  },
  "12.1": {
@@ -1473,9 +1473,9 @@
   "confidence": "medium"
  },
  "13.3": {
-  "uk": "licence",
+  "uk": "not-for-therapists",
   "why": "Mandelic/enzyme peel for teenage acne: superficial peel (green tier).",
-  "note": "UK problem: the 2023 proposal restricts licensed procedures to 18+ unless approved by a doctor; rewrite as enzyme-only or adults-only for the UK edition.",
+  "note": "Left out of the UK edition by the owner, 9 Dec 2026 (18+ for peels in Scotland from 6 Sep 2027, proposed in England). Teenagers get 13.1.",
   "confidence": "medium"
  },
  "13.4": {
@@ -2537,9 +2537,9 @@
   "confidence": "medium"
  },
  "22.4": {
-  "uk": "medical",
+  "uk": "ok",
   "why": "Ultrasonic cavitation for body contouring: not named, but HIFU and cryolipolysis (fat-targeting) are amber; likely amber.",
-  "note": "Not restricted today. Never claim fat loss (ASA/CAP advertising rules).",
+  "note": "Retagged ok by the owner, 9 Dec 2026: cavitation is not named in the UK licensing plans. Never claim fat loss (CAP Code).",
   "confidence": "low"
  },
  "22.5": {
