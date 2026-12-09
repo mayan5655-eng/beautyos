@@ -265,3 +265,18 @@ All twelve are uk_scope `ok`, so none has a "UK prerequisites" paragraph.
 - 8.25 tip: the Hebrew says silicone shows up "in the English ingredient list" as dimethicone. This is now "silicone usually appears as dimethicone".
 - Possible inconsistency in the Hebrew (8.33): the "one exfoliating device only" rule lists the ultrasonic scrubber as an exfoliating device, but the optional extractions step softens with the scrubber (8.24) after the exfoliation step. Translated as written.
 - 8.32: the contraindications list "a mole or spot that has changed" and also "a pigmented mark that has changed, grown or bleeds". The near-duplicate is in the Hebrew and is translated as written.
+
+# UK reviewer notes: 9.13, 9.14, 9.15, 9.16, 9.17, 9.18, 9.19
+
+- 9.13, 9.14 (uk: ok): translated only, no UK prerequisites paragraph.
+- 9.15 (uk: licence): "UK prerequisites:" paragraph added at the start of `tip`, naming the red LED stage as the part expected to be licensed. The proposed 18+ age matches the existing "Under 18" contraindication.
+- 9.16 to 9.19 (uk: medical): "UK prerequisites:" paragraph added at the start of `tip` (amber tier: oversight by a named regulated prescriber, plus practitioner licence and premises, not in force, 18+ proposed, devolved nations separate). Please check the wording. Earlier batches had no "medical" example to copy.
+- 9.18: the tip also says that the prescriber-only consultation covers laser and IPL on the eyelid or within the orbital rim, and that RF is not named in it (from the uk_scope.json note). Recheck after the consultation closes (13 Jan 2027).
+- 9.16 to 9.19: the Hebrew prep card and glossary refer to the Israeli medical device register (AMAR, Ministry of Health). In the body text this is now generic: "check whether it is registered as a medical device ([[medical device registration]])", with a matching glossary entry. You may want to name the MHRA or UKCA/CE marking here. I did not add it.
+- 9.16 to 9.19 sources: the Ministry of Health uniform specification (2021), the Medical Equipment Law (2012) and the Ministry of Labour curriculum are kept and marked "(Israel)", following the Sources rule.
+- Isotretinoin glossary: the Hebrew names the brand Roaccutane. I dropped it and used the generic name only, worded as in 9.1.
+- 9.15: the Hebrew lists hypericum as a photosensitiser. It is translated as "St John's wort".
+- 9.18 `doctor`: "refer to an eye doctor or a GP". Check whether the UK edition should point urgent eye symptoms to A&E or an eye casualty service instead.
+- 9.13 to 9.15: the contraindication "Under 18: the device manufacturers do not approve it" is the Hebrew source's own claim, not a UK rule.
+- SPF in the equipment and finishing steps is as written in the Hebrew: "SPF 30 or higher" for microcurrent and the eye area, "SPF 50" for face, jaw and neck RF.
+- The RF season rows ("Autumn and winter preferred") are kept as written.

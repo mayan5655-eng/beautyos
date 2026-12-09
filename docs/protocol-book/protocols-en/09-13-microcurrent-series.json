@@ -1,0 +1,296 @@
+{
+  "id": "09-13-microcurrent-series",
+  "chapter": 9,
+  "chapterTitle": "Devices: currents (galvanic, high frequency, microcurrent, RF)",
+  "number": "9.13",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Microcurrent course and maintenance",
+  "subtitle": "How to plan a course: a clear goal, a starting photo, closely spaced treatments, a midway check and maintenance. The treatment itself follows 9.9 to 9.12.",
+  "tags": [
+    "Depth: skin surface, no heat",
+    "60 minutes at the first appointment",
+    "Mild laxity, all skin tones",
+    "Course and maintenance"
+  ],
+  "what": {
+    "text": "With [[microcurrent]], a single treatment gives a short-lived refresh, and the change you can see comes from a course of closely spaced treatments followed by maintenance. This protocol describes the first appointment of a course: a conversation about the goal, a starting photo in fixed conditions, planning the dates, and the first treatment in the stricter column.",
+    "why": "<b>Why plan:</b> a client who does not know what to expect stops after two treatments, because she does not see a change in the mirror. Photos in the same conditions and a written plan show both of you what is really happening."
+  },
+  "suits": [
+    "A client who wants to improve mild laxity over time, without heat or peeling",
+    "A client who has already enjoyed treatment 9.9 and wants to continue",
+    "A client with an event some time away (two months or more)"
+  ],
+  "contra": {
+    "items": [
+      "A pacemaker, defibrillator or any implanted electronic device (insulin pump, nerve stimulator): the current can disrupt how it works. She has manual treatment only",
+      "Metal in the body in the treatment area (screws, plates or metal implants in the face and jaw, fixed orthodontic braces): metal concentrates the current and can heat up and burn",
+      "Epilepsy or a history of seizures: electrical stimulation can trigger a seizure",
+      "Pregnancy and breastfeeding: no treatment with current. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Heart disease or high blood pressure that is not under control: no current through the body",
+      "Active cancer, or recent chemotherapy or radiotherapy: no device treatment",
+      "Reduced sensation in the area (for example diabetes with nerve damage): she will not feel if something is burning",
+      "An open wound, infection, rash or active herpes in the area: the current irritates and spreads it",
+      "Under 18: the device manufacturers do not approve it",
+      "Thrombosis (a blood clot), an inflamed vein or a clotting disorder: no current through the body",
+      "Surgery in the area that has not yet healed, or botulinum toxin or filler injections in the area in the last two weeks: do not work on the area"
+    ],
+    "why": "<b>Why:</b> electrical current passes through the body, not only through the skin. It disrupts implanted devices, concentrates in metal, and can trigger a seizure in someone prone to them. In pregnancy there is no device treatment at all, even though there is no proof of harm, because there is no proof of safety either. Microcurrent is very weak and hardly felt, and precisely because of that it is easy to forget that it is an electrical current like any other.",
+    "adapt": [
+      "Very sensitive, thin or mature skin: work in the stricter column",
+      "Metal fillings or crowns: some clients notice a metallic taste or tingling in the teeth. Lower the intensity",
+      "A client who expects the result of a facelift: explain what microcurrent does and does not do before you start a course"
+    ]
+  },
+  "adjust": {
+    "intro": "The course is built around the skin and the client. Decide on the group by the thickness of the skin, its sensitivity, the [[Fitzpatrick scale]] and her experience, using the {{form:skin-assessment}}. At the first treatment of every course, work in the stricter column.",
+    "who": {
+      "s": "Thin, sensitive or very mature skin, a client who feels every tingle, first time on the device.",
+      "m": "Normal skin with mild laxity that has already had microcurrent with no reaction.",
+      "r": "Thick skin, a client who has already had a course and is comfortable with the device."
+    },
+    "rows": [
+      [
+        "Intensity at the first treatment",
+        "The manufacturer's lowest",
+        "Low, per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Visible muscle contraction",
+        "Not allowed",
+        "Not allowed",
+        "Not allowed"
+      ],
+      [
+        "First treatment",
+        "The gentlest, with no holds",
+        "Stricter column",
+        "Stricter column"
+      ],
+      [
+        "Pace of the course",
+        "Once a week",
+        "Once a week, per the manufacturer",
+        "Once a week, per the manufacturer"
+      ],
+      [
+        "Changes between treatments",
+        "One thing at a time",
+        "One thing at a time",
+        "One thing at a time"
+      ],
+      [
+        "Photos",
+        "Start, middle and end",
+        "Start, middle and end",
+        "Start, middle and end"
+      ],
+      [
+        "Maintenance",
+        "According to the photos",
+        "According to the photos",
+        "According to the photos"
+      ]
+    ],
+    "why": "<b>Why:</b> in thin skin the current is felt more and tingling gets in the way of relaxation. No column allows visible muscle contraction: cosmetic microcurrent works below that threshold, and a contraction is a sign that the intensity is too high. The exact settings always follow the manufacturer and your training. Changing one thing at a time (intensity, repetitions or holds) lets you know what caused a reaction, if there was one."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her to set aside time for a longer first appointment, and to arrive without make-up."
+      ],
+      [
+        "The photo corner",
+        "The same wall, the same lighting, the same distance and the same camera for the whole course. Mark the spot on the floor."
+      ]
+    ],
+    "why": "<b>Why a fixed corner:</b> a change in light or angle shows an \"improvement\" or a \"deterioration\" that did not happen. Only identical conditions allow a fair comparison."
+  },
+  "equipment": [
+    "Microcurrent device with probes or gloves",
+    "Conductive gel, oil-free cleanser, water-based serum",
+    "Camera or phone on a tripod, fixed lighting",
+    "Course planning sheet in the client record",
+    "Moisturiser, SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "devices",
+    "photo-consent"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and consent",
+      "text": "The client fills in the {{form:general}} and the {{form:devices}}. You complete the {{form:skin-assessment}} and go through the \"when not to treat\" list together, question by question: pacemaker, metal in the body, epilepsy, pregnancy and breastfeeding. The client signs the {{form:treatment-consent}}.",
+      "why": "<b>Why every time:</b> a pacemaker, a pregnancy or surgery with screws can appear between one treatment and the next. A regular client will not always mention it herself.",
+      "check": "The form is complete and signed, the client has signed the {{form:photo-consent}}, and nothing on the \"when not to treat\" list applies.",
+      "stop": "She has a pacemaker or an implanted device, she is pregnant or breastfeeding, or she is not sure about metal in the body."
+    },
+    {
+      "title": "Talking about the goal",
+      "text": "Ask what bothers her most, look in the mirror together, and explain what the course can give: a refresh and a gentle improvement that builds up. Write down the goal in her own words.",
+      "why": "<b>Why in her own words:</b> midway through the course you come back to that sentence and ask whether anything has changed. That is a better measure than a general impression.",
+      "check": "The goal is realistic and agreed.",
+      "stop": "She expects the result of surgery or an injection: do not start a course until the expectation is clear."
+    },
+    {
+      "title": "Starting photo",
+      "text": "Remove make-up and cleanse with an oil-free cleanser, dry, and photograph in the photo corner: front, both sides at an angle, and both profiles. Eyes on a fixed point, relaxed expression.",
+      "why": "<b>Why after cleansing:</b> make-up and oil change how the light reflects. The same skin condition throughout the course.",
+      "check": "Five sharp photos, in the same conditions."
+    },
+    {
+      "title": "Planning the dates",
+      "text": "Book all the appointments of the course together, once a week and in the number the manufacturer recommends, and mark on the record the midway treatment and the final treatment, when you photograph again.",
+      "why": "<b>Why everything in advance:</b> in a course the gap between treatments matters, and a postponed appointment slows progress.",
+      "check": "All the appointments are in the diary, and the client has them in writing."
+    },
+    {
+      "title": "No metal",
+      "text": "The client takes off earrings, necklaces, piercings and hair clips, and you take off rings and your watch. Hair tied back with a headband.",
+      "why": "<b>Why:</b> metal attracts the current. An earring or ring near the area can heat up or give an electrical sting.",
+      "check": "No jewellery on the client or on you, and the hair is covered.",
+      "stop": "A piercing that does not come out: do not work in its area."
+    },
+    {
+      "title": "The first treatment",
+      "text": "Carry out a treatment following 9.9 (or 9.12 with gloves), in the stricter column: low intensity, no [[hold point]], and the neck at the sides only.",
+      "why": "<b>Why the gentlest:</b> at the first treatment you learn how the skin and the client respond. Step up only from the second treatment, and one thing at a time.",
+      "check": "The client is relaxed, with no tingling and no visible muscle contraction.",
+      "stop": "Visible muscle contraction, tingling, dizziness: lower the intensity or stop."
+    },
+    {
+      "title": "Midway check",
+      "text": "At the treatment you marked as midway, photograph again in the same conditions and compare with the starting photos together with the client. Go back to the goal you wrote down.",
+      "why": "<b>Why midway:</b> if there is no change at all, it is better to know now and change the plan, not at the end of the course.",
+      "check": "There is a photo comparison, and a decision whether to carry on as before or to change."
+    },
+    {
+      "title": "Finishing and maintenance",
+      "text": "At the last treatment, photograph again and build a maintenance plan together. Set the interval according to the photos: when the change starts to fade, shorten it.",
+      "why": "<b>Why according to the photos:</b> the change lasts a different length of time for each client. A fixed interval for everyone is a guess.",
+      "check": "There is a written maintenance plan."
+    },
+    {
+      "title": "Cleaning the device and record keeping",
+      "text": "Switch the device off. Clean and disinfect the probes or gloves and the cables according to the manufacturer's instructions. Record on the client record: the goal, the photos, the course dates, and for each treatment: programme, intensity, what you changed and the skin's reaction.",
+      "why": "<b>Why record it:</b> at the next treatment you will know where to continue from, and if there is a complaint, the record protects you.",
+      "check": "The equipment is clean and ready for the next client, and the record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "No downtime",
+      "Sunscreen every morning",
+      "Keep every appointment in the course",
+      "Arrive for the photo treatments without make-up"
+    ],
+    "why": "<b>Why not to skip:</b> microcurrent works cumulatively, and closely spaced treatments keep the continuity."
+  },
+  "doctor": "A burn or a red mark that stays where the probe was held: cool it, record it and refer to a doctor. Dizziness, palpitations or feeling faint during the treatment: stop at once and get medical help. Redness, swelling or a rash that has not passed within 48 hours: record it and refer to a doctor.",
+  "series": {
+    "cards": [
+      [
+        "The course",
+        "Once a week, with the number of treatments per the manufacturer. Photos at the start, middle and end."
+      ],
+      [
+        "Records you must keep",
+        "At every treatment: the programme, the intensity, what you changed since last time, and the skin's reaction. Photos are kept only with written consent."
+      ]
+    ],
+    "why": "<b>Why record what you changed:</b> if there was a reaction, you will know exactly what caused it and can go back one step."
+  },
+  "tip": "Send the client her starting photo and her midway photo side by side, only if she has agreed to it. A client who sees a change with her own eyes continues the course to the end.",
+  "glossary": [
+    [
+      "microcurrent",
+      "A very weak current, hardly felt, that passes between two probes or two gloves. It aims to improve the look of firmness and tone in the face without contracting the muscles."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns. It helps predict the risk of marks."
+    ],
+    [
+      "hold point",
+      "A spot where you hold the probes still for a moment, according to the manufacturer's instructions, instead of gliding."
+    ]
+  ],
+  "purpose": "To plan a microcurrent course with a goal, progress photos and maintenance, so that the change is built up and measured.",
+  "sources": [
+    "Protocol card and user manual from a microcurrent device manufacturer: gliding routes and contraindications",
+    "User guide from a manufacturer of salon microcurrent and LED devices: probes, conductive gloves, hold points",
+    "A technical training booklet from a professional skincare brand on salon devices: electrical contraindications and order of work",
+    "Collected protocols from professional skincare brands (background research, no wording copied)",
+    "California Board of Barbering and Cosmetology bulletin on devices in skin care: no visible muscle contraction",
+    "Trivedi et al. 2017, Dermatologic treatments in pregnancy and lactation (PMC5418954), and a review of aesthetic treatments in pregnancy (PMC9364454)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "60 minutes at the first appointment"
+    ],
+    [
+      "Depth",
+      "Skin surface, no heat"
+    ],
+    [
+      "Skin types",
+      "Mild laxity, all skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "Once a week, then maintenance"
+    ],
+    [
+      "Level",
+      "Advanced, with microcurrent training"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Photographing in a different place each time",
+      "A fixed corner, fixed lighting, a fixed distance."
+    ],
+    [
+      "Changing several things in the same treatment",
+      "One thing at a time."
+    ],
+    [
+      "Starting a course with an unrealistic expectation",
+      "Explain what the treatment gives before the first appointment."
+    ],
+    [
+      "Setting the same maintenance for everyone",
+      "Follow the client's own photos."
+    ],
+    [
+      "Skipping the pacemaker question with a regular client",
+      "Ask at every treatment. Things change."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"We will take photos now, midway and at the end, in the same place and the same light, so we can see exactly what has changed.\""
+    ],
+    [
+      "During",
+      "\"Today I am starting as gently as possible. From next time we will adjust according to how your skin responded.\""
+    ],
+    [
+      "After",
+      "\"The change builds up. All the appointments are already in the diary, and if one needs moving, we will try to move it by as few days as possible.\""
+    ]
+  ]
+}

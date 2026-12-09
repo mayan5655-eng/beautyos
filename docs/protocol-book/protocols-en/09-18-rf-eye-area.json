@@ -1,0 +1,341 @@
+{
+  "id": "09-18-rf-eye-area",
+  "chapter": 9,
+  "chapterTitle": "Devices: currents (galvanic, high frequency, microcurrent, RF)",
+  "number": "9.18",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "RF for the eye area",
+  "subtitle": "Very gentle heating with a small electrode, only on the bone around the eye. Only with a device the manufacturer explicitly approves for the eye area.",
+  "tags": [
+    "Depth: heating beneath the surface",
+    "20–30 minutes",
+    "Eye area, darker skin in the stricter column",
+    "Course"
+  ],
+  "what": {
+    "text": "This is [[RF]] in its gentlest form: a small electrode the manufacturer approves for the eye area, low intensity, and work only on the [[orbital bone]] and at the corner of the eye. The skin here is the thinnest on the face, so you aim for gentle warmth only.",
+    "why": "<b>What is known:</b> the heat may slightly improve the look of [[fine lines]] and laxity around the eye, gradually and over a course. The risk here is higher than on the rest of the face because of the thin skin and the closeness to the eye. A device that is not approved for this area does not go into it."
+  },
+  "suits": [
+    "[[fine lines]] at the corner of the eye",
+    "Mild laxity of the skin under the eye, by working on the bone",
+    "A client who has already had RF on the face with no reaction"
+  ],
+  "contra": {
+    "items": [
+      "A pacemaker, defibrillator or any implanted electronic device (insulin pump, nerve stimulator): the current can disrupt how it works. She has manual treatment only",
+      "Metal in the body in the treatment area (screws, plates or metal implants in the face and jaw, fixed orthodontic braces): metal concentrates the current and can heat up and burn",
+      "Epilepsy or a history of seizures: electrical stimulation can trigger a seizure",
+      "Pregnancy and breastfeeding: no treatment with current. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Heart disease or high blood pressure that is not under control: no current through the body",
+      "Active cancer, or recent chemotherapy or radiotherapy: no device treatment",
+      "Reduced sensation in the area (for example diabetes with nerve damage): she will not feel if something is burning",
+      "An open wound, infection, rash or active herpes in the area: the current irritates and spreads it",
+      "Under 18, or [[isotretinoin]] (acne tablets) in the last six months: no heating. After isotretinoin the skin is fragile and heals slowly, and under 18 the manufacturers do not approve it",
+      "Fillers or thread lifts in the area, or she does not know what was injected and when: do not heat the area",
+      "Active autoimmune disease, vascular disease or uncontrolled diabetes: healing and sensation are impaired",
+      "Irritated skin, active [[rosacea]], prominent broken capillaries, sunburn or a fresh tan: heat makes it worse",
+      "Allergy to glycerin or another ingredient in the gel: ask the manufacturer for the ingredient list",
+      "The device or the electrode is not approved by the manufacturer for the eye area: do not work in the area",
+      "A red eye, an infection, a stye, or eye or eyelid surgery in the last six months: do not work around the eye. Heat makes inflammation worse and gets in the way of healing. With an infection, refer to an eye doctor",
+      "Filler under the eye: do not heat the area"
+    ],
+    "why": "<b>Why:</b> electrical current passes through the body, not only through the skin. It disrupts implanted devices, concentrates in metal, and can trigger a seizure in someone prone to them. In pregnancy there is no device treatment at all, even though there is no proof of harm, because there is no proof of safety either. RF also involves heat, and all of its safety rests on what the client feels. A client who cannot feel properly in the area, or who has foreign material under the skin, cannot report dangerous heat in time.",
+    "adapt": [
+      "Darker skin ([[Fitzpatrick scale]] IV–VI): treat in the stricter column. Built-up heat triggers dark marks ([[PIH]])",
+      "A few metal fillings: work per the manufacturer, and if the client feels heat in her teeth, move away. Metal implants and bridges count as metal in the area",
+      "First time on the device: stricter column, and a test on a small area",
+      "Contact lenses: take them out before the treatment",
+      "Very thin skin or an older client: stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "Around the eye every client starts cautiously, even one who is in the less strict column for the face. Decide on the group by the [[Fitzpatrick scale]], the thickness of the skin and age, using the {{form:skin-assessment}}.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI) or skin prone to marks, thin skin, an older client with very thin skin, first time on the device.",
+      "m": "Fair to medium skin (Fitzpatrick I–III) with mild laxity that has already had RF with no reaction.",
+      "r": "Thick skin, fair to medium, that has had several treatments with no reaction at all."
+    },
+    "rows": [
+      [
+        "Intensity at the first treatment",
+        "The manufacturer's lowest",
+        "Low, per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "The warmth at which you stop",
+        "Gentle warmth, no more",
+        "Pleasant, even warmth",
+        "Pleasant, even warmth, no more"
+      ],
+      [
+        "Test on a small area",
+        "At every first treatment and at every change",
+        "At the first treatment",
+        "At the first treatment"
+      ],
+      [
+        "Cooling afterwards",
+        "Cool compress, always",
+        "As needed",
+        "As needed"
+      ],
+      [
+        "Season",
+        "Autumn and winter preferred",
+        "All year with SPF",
+        "All year with SPF"
+      ],
+      [
+        "Under the eye",
+        "On the bone only, a gentle pass",
+        "On the bone only",
+        "On the bone only"
+      ],
+      [
+        "Eyelid",
+        "Do not touch",
+        "Do not touch",
+        "Do not touch"
+      ],
+      [
+        "Interval in the course",
+        "Once a week, per the manufacturer",
+        "Once a week, per the manufacturer",
+        "Once a week, per the manufacturer"
+      ]
+    ],
+    "why": "<b>Why:</b> in darker skin heat stimulates the pigment cells, and a dark mark ([[PIH]]) can last for months. In thin skin the heat reaches the surface faster. So in the stricter column you stop at gentle warmth and always cool. In every column you never go beyond \"warm and pleasant\". The exact settings always follow the manufacturer and your training. Around the eye even fair skin heats up very quickly, so even in the less strict column you stop at a pleasant warmth only."
+  },
+  "prep": {
+    "cards": [
+      [
+        "The device",
+        "Check in the manufacturer's instructions that the device and the electrode are approved for the eye area. If it is a medical device, also check its registration ([[medical device registration]])."
+      ],
+      [
+        "When booking",
+        "Ask about a pacemaker, metal, epilepsy, pregnancy, eye surgery and injections under the eye. Ask her to come without contact lenses and without eye make-up."
+      ]
+    ],
+    "why": "<b>Why approval for the area:</b> a large electrode or a face-level intensity near the eye can heat beyond what the thin skin tolerates. The manufacturer's approval is the first condition."
+  },
+  "equipment": [
+    "RF device with a small electrode approved for the eye area",
+    "The manufacturer's coupling gel",
+    "Gentle eye make-up remover, damp pads",
+    "Small cool compress, eye cream, SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "devices"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and consent",
+      "text": "The client fills in the {{form:general}} and the {{form:devices}}. You complete the {{form:skin-assessment}} and go through the \"when not to treat\" list together, question by question: pacemaker, metal in the body, epilepsy, pregnancy and breastfeeding. The client signs the {{form:treatment-consent}}.",
+      "why": "<b>Why every time:</b> a pacemaker, a pregnancy or surgery with screws can appear between one treatment and the next. A regular client will not always mention it herself.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "She has a pacemaker or an implanted device, she is pregnant or breastfeeding, or she is not sure about metal in the body."
+    },
+    {
+      "title": "No metal",
+      "text": "The client takes off earrings, necklaces, piercings and hair clips, and you take off rings and your watch. Hair tied back with a headband. Contact lenses out.",
+      "why": "<b>Why:</b> metal attracts the current. An earring or ring near the area can heat up or give an electrical sting.",
+      "check": "No jewellery on the client or on you, and the hair is covered.",
+      "stop": "A piercing that does not come out: do not work in its area."
+    },
+    {
+      "title": "Removing eye make-up",
+      "text": "Remove eye make-up with a damp pad, pressing and sweeping outwards, without rubbing. Dry.",
+      "why": "<b>Why without rubbing:</b> the skin here stretches and reddens easily, and irritated skin heats up faster.",
+      "check": "No traces of make-up.",
+      "stop": "The eye is red, watering or swollen: do not work near the eye today."
+    },
+    {
+      "title": "Checking the device",
+      "text": "Check that the cable and handle are intact, that the electrode is clean and disinfected with no scratch or crack, that the intensity is at zero before you switch on, and that the manufacturer's gel is to hand. Choose the settings according to the manufacturer's instructions and your training, and at a first treatment start from the lowest.",
+      "why": "<b>Why intensity at zero:</b> switching on at high intensity when the electrode is already on the skin gives a small electric shock, and the client will be startled and lose trust in the treatment.",
+      "check": "The device is working properly, the intensity is at zero.",
+      "stop": "A torn cable, a cracked electrode or a device that heats up: do not use it."
+    },
+    {
+      "title": "Coupling gel and closed eyes",
+      "text": "The client closes her eyes. Apply a thin layer of [[coupling gel]] only on the bone under the eye and at the corner, well away from the lashes.",
+      "why": "<b>Why thin and away from the lashes:</b> gel that runs into the eye irritates it, and the electrode should work only where there is gel.",
+      "check": "The gel is on the bone only.",
+      "stop": "Gel gets into the eye: rinse with clean water and stop."
+    },
+    {
+      "title": "Test on a small area",
+      "text": "At the lowest intensity, work on a small area on the cheekbone at the outer corner of the eye, and ask what she feels. Wait a moment and look at the skin.",
+      "why": "<b>Why:</b> this way you learn how her skin responds and how she describes heat, before you work around the eye.",
+      "check": "Even pink, and the client describes a pleasant warmth.",
+      "stop": "A white patch, strong redness, burning or swelling: do not continue today."
+    },
+    {
+      "title": "Working in constant motion",
+      "text": "Place the electrode in full contact and only then switch on. Keep it moving the whole time, in the movements the manufacturer specifies, and never stop in one spot. Work only on the [[orbital bone]]: under the eye from the nose towards the temple, and at the corner of the eye in small movements. Not on the eyelid and not on the lashes. Around the eye gentle warmth comes very quickly, so ask almost all the time. Ask every few moments: \"Pleasant, warm, or too hot?\" When the area reaches a pleasant, even warmth, move on to the next area. Switch off or lower per the manufacturer before you lift off.",
+      "why": "<b>Why in motion and by what she feels:</b> an electrode that stays in one spot builds up heat there until it burns. No number tells you when it is enough: the client is the thermometer, so you keep asking.",
+      "check": "Full contact, continuous movement, and the client answers \"pleasant\" or \"warm\".",
+      "stop": "\"Too hot\", a sharp prickle, or a white patch or strong redness: lift off the area at once and cool it."
+    },
+    {
+      "title": "Removing and cooling",
+      "text": "Remove the gel with damp pads, and place a cool compress following the table.",
+      "why": "<b>Why cooling:</b> heat keeps building up in the skin for a few minutes more. Cooling reduces the redness and shortens it.",
+      "check": "The skin is evenly pink, with no spots.",
+      "stop": "A white spot, a blister or redness in the shape of the electrode: cool it, record it and refer."
+    },
+    {
+      "title": "Finishing: moisture and protection",
+      "text": "Eye cream patted in with the ring finger, and sunscreen.",
+      "why": "<b>Why the ring finger:</b> it is the weakest finger on the hand, and its pressure is the gentlest for thin skin.",
+      "check": "The skin is calm, and the client knows what to do at home."
+    },
+    {
+      "title": "Cleaning the device and record keeping",
+      "text": "Switch the device off. Clean and disinfect the electrode and the cable according to the manufacturer's instructions. Record on the client record: the electrode, the intensity you chose, how she described the warmth on each side, and the skin's reaction.",
+      "why": "<b>Why record it:</b> at the next treatment you will know where to continue from, and if there is a complaint, the record protects you.",
+      "check": "The equipment is clean and ready for the next client, and the record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "Pinkness or slight swelling passes within an hour or two",
+      "No eye make-up or contact lenses until tomorrow",
+      "Do not rub the eyes",
+      "24 hours: no sauna or very hot shower",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why:</b> the skin around the eye responds to heat with slight swelling. More heat and rubbing make it last longer."
+  },
+  "doctor": "A red, painful or watering eye, blurred vision, swelling that has not gone down within 24 hours, or a blister, burn or mark that remains around the eye. Refer to an eye doctor or a GP, and record it.",
+  "series": {
+    "cards": [
+      [
+        "Course",
+        "Usually once a week, with the number of treatments per the manufacturer. Records as in 9.19."
+      ],
+      [
+        "Photo",
+        "Eyes open and looking straight ahead, in the same lighting, at the start and at the end."
+      ]
+    ],
+    "why": "<b>Why record how she described the warmth:</b> with RF no number tells you when it is enough. What the client felt in each area is the starting point for the next treatment."
+  },
+  "tip": "UK prerequisites: under England's proposed licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), radiofrequency treatments are expected to need medical oversight by a named regulated prescriber, as well as a practitioner licence and licensed premises. The scheme is not in force yet and has no start date, and a minimum client age of 18 has been proposed. A separate consultation on limiting high-risk procedures to prescribers covers laser and IPL on the eyelid or within the orbital rim; RF is not named in it. Scotland, Wales and Northern Ireland have separate rules. Check the current position before you offer this treatment. If your device does not come with an electrode approved for the eyes, do not improvise. Offer the client microcurrent for the eyes (9.10) or the galvanic eye pen (9.4), which suit the area.",
+  "glossary": [
+    [
+      "RF",
+      "Radiofrequency: electrical energy that heats the second layer of the skin. The heat encourages collagen to contract and rebuild."
+    ],
+    [
+      "orbital bone",
+      "The bone that surrounds the eye. You work only on it, never on the eyelid itself."
+    ],
+    [
+      "fine lines",
+      "Fine, shallow lines in the skin, mainly around the eyes."
+    ],
+    [
+      "isotretinoin",
+      "A prescription medicine for severe acne. It thins the skin and slows healing for up to six months after stopping."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. It reacts strongly to heat, friction and irritation."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns. It helps predict the risk of marks."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ],
+    [
+      "medical device registration",
+      "Official registration of a device as a medical device. A registered device is operated only for the purpose and under the conditions stated in its registration."
+    ],
+    [
+      "coupling gel",
+      "A gel supplied by the manufacturer so that the energy reaches the skin evenly, without hot spots."
+    ]
+  ],
+  "purpose": "To gently improve the look of fine lines and laxity around the eye with low-level RF heating, only on the bone and only with a device approved for the area.",
+  "sources": [
+    "Instructions for use from manufacturers of cosmetic RF devices: coupling gel, constant movement, heat by the client's report",
+    "A review of non-invasive RF for skin rejuvenation (PMC4631236) and the American Academy of Dermatology page on skin laxity",
+    "A technical training booklet from a professional skincare brand on salon devices: electrical contraindications and order of work",
+    "Ministry of Health uniform specification for beauty treatment businesses (Israel, 2021) and the Medical Equipment Law (Israel, 2012)",
+    "Trivedi et al. 2017, Dermatologic treatments in pregnancy and lactation (PMC5418954), and a review of aesthetic treatments in pregnancy (PMC9364454)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "20–30 minutes"
+    ],
+    [
+      "Depth",
+      "Heating beneath the surface"
+    ],
+    [
+      "Skin types",
+      "Eye area, darker skin in the stricter column"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "Once a week, as a course"
+    ],
+    [
+      "Level",
+      "Advanced, with RF training"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Using the face electrode near the eye",
+      "Only an electrode the manufacturer approves for the eye area."
+    ],
+    [
+      "Working on the eyelid",
+      "Only on the orbital bone."
+    ],
+    [
+      "Leaving contact lenses in",
+      "Take them out before the treatment."
+    ],
+    [
+      "Stopping the electrode on one spot",
+      "Constant movement, the whole time."
+    ],
+    [
+      "Waiting for the client to say on her own that it is hot",
+      "Ask every few moments."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Close your eyes and keep them closed. The warmth comes up quickly here, so I will ask a lot. If it is too hot, tell me straight away.\""
+    ],
+    [
+      "During",
+      "\"How is it now?\""
+    ],
+    [
+      "After",
+      "\"No eye make-up and no lenses until tomorrow, and no rubbing.\""
+    ]
+  ]
+}

@@ -1,0 +1,327 @@
+{
+  "id": "09-15-microcurrent-and-led",
+  "chapter": 9,
+  "chapterTitle": "Devices: currents (galvanic, high frequency, microcurrent, RF)",
+  "number": "9.15",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Microcurrent and LED",
+  "subtitle": "Two devices in sequence for ageing skin: microcurrent on the lifting routes first, then red light. Each device adds its own list of contraindications.",
+  "tags": [
+    "Depth: skin surface, no heat",
+    "60–75 minutes",
+    "Ageing skin, all skin tones",
+    "Course"
+  ],
+  "what": {
+    "text": "The treatment starts with [[microcurrent]] as in 9.9. After the gel is removed, an [[LED]] panel with red light is placed over the face, following the manufacturer's programme. Both devices are gentle and leave no downtime.",
+    "why": "<b>What is known:</b> red light has moderate evidence for improving the look of fine lines and sun damage, over a course. Microcurrent gives a refreshed, lifted look. The combination is convenient for the client, but each device also adds its own risks, so the screening is combined."
+  },
+  "suits": [
+    "Mature skin with fine lines and mild laxity",
+    "Tired, dull skin",
+    "A client who has already had each of the devices separately with no reaction",
+    "Sensitive skin, in the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "A pacemaker, defibrillator or any implanted electronic device (insulin pump, nerve stimulator): the current can disrupt how it works. She has manual treatment only",
+      "Metal in the body in the treatment area (screws, plates or metal implants in the face and jaw, fixed orthodontic braces): metal concentrates the current and can heat up and burn",
+      "Epilepsy or a history of seizures: electrical stimulation can trigger a seizure",
+      "Pregnancy and breastfeeding: neither of the two devices. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Heart disease or high blood pressure that is not under control: no current through the body",
+      "Active cancer, or recent chemotherapy or radiotherapy: no device treatment",
+      "Reduced sensation in the area (for example diabetes with nerve damage): she will not feel if something is burning",
+      "An open wound, infection, rash or active herpes in the area: the current irritates and spreads it",
+      "Under 18: the device manufacturers do not approve it",
+      "Thrombosis (a blood clot), an inflamed vein or a clotting disorder: no current through the body",
+      "Surgery in the area that has not yet healed, or botulinum toxin or filler injections in the area in the last two weeks: do not work on the area",
+      "Taking a medicine that increases [[light sensitivity]] (for example tetracycline-type antibiotics, isotretinoin, St John's wort): leave out the LED",
+      "Known light sensitivity, or a [[light patch test]] that left redness: leave out the LED"
+    ],
+    "why": "<b>Why:</b> electrical current passes through the body, not only through the skin. It disrupts implanted devices, concentrates in metal, and can trigger a seizure in someone prone to them. In pregnancy there is no device treatment at all, even though there is no proof of harm, because there is no proof of safety either. Microcurrent is very weak and hardly felt, and precisely because of that it is easy to forget that it is an electrical current like any other. Light has its own list: medicines that increase light sensitivity, and epilepsy that reacts to flickering. If only the LED is ruled out, do microcurrent only. If microcurrent is ruled out because of pregnancy, breastfeeding or epilepsy, the LED is ruled out too. In other cases you can consider LED alone (10.2).",
+    "adapt": [
+      "Very sensitive, thin or mature skin: work in the stricter column",
+      "Metal fillings or crowns: some clients notice a metallic taste or tingling in the teeth. Lower the intensity",
+      "Fear of enclosed spaces: work with an open panel, not a mask that encloses the face",
+      "[[melasma]] or darker skin prone to marks: LED in the stricter column, and check at every treatment that the marks are not darkening"
+    ]
+  },
+  "adjust": {
+    "intro": "The group is decided by whichever device is the more sensitive one for this client. Check skin thickness, sensitivity, the [[Fitzpatrick scale]] and a tendency to marks, using the {{form:skin-assessment}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "Thin or sensitive skin, darker skin (Fitzpatrick IV–VI) or melasma, first time with one of the devices.",
+      "m": "Normal mature skin that has already had each device separately with no reaction.",
+      "r": "Thick skin that has had the combination several times with no reaction."
+    },
+    "rows": [
+      [
+        "Intensity at the first treatment",
+        "The manufacturer's lowest",
+        "Low, per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Visible muscle contraction",
+        "Not allowed",
+        "Not allowed",
+        "Not allowed"
+      ],
+      [
+        "[[light patch test]]",
+        "Before the first treatment, and at any change in medication",
+        "Before the first treatment",
+        "Before the first treatment"
+      ],
+      [
+        "LED time",
+        "The shortest in the programme",
+        "Per the manufacturer's programme",
+        "Per the manufacturer's programme"
+      ],
+      [
+        "Retinol",
+        "At home only, in the evening",
+        "After the LED only",
+        "After the LED only"
+      ],
+      [
+        "Interval in the course",
+        "Once a week",
+        "Once a week, per the manufacturer",
+        "Once a week, per the manufacturer"
+      ]
+    ],
+    "why": "<b>Why:</b> in thin skin the current is felt more and tingling gets in the way of relaxation. No column allows visible muscle contraction: cosmetic microcurrent works below that threshold, and a contraction is a sign that the intensity is too high. The exact settings always follow the manufacturer and your training. With light, on darker skin and with melasma, visible light can deepen marks, so you start with the shortest time. Retinol breaks down in light, so it always comes after the LED."
+  },
+  "prep": {
+    "cards": [
+      [
+        "At the first treatment",
+        "Do a [[light patch test]] on the forearm at the start of the appointment, or at an earlier appointment."
+      ],
+      [
+        "Before the treatment",
+        "No retinol or acids on the face in the days before, per the manufacturer, and no new product in the week before."
+      ]
+    ],
+    "why": "<b>Why the test:</b> a reaction to light on a small patch of skin on the forearm is far better than a reaction over the whole face."
+  },
+  "equipment": [
+    "Microcurrent device with probes",
+    "LED panel with red light",
+    "Protective eyewear for the client and for you",
+    "Conductive gel, oil-free cleanser, water-based serum suitable for LED",
+    "Damp pads, moisturiser, SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "devices"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and consent",
+      "text": "The client fills in the {{form:general}} and the {{form:devices}}. You complete the {{form:skin-assessment}} and go through the \"when not to treat\" list for both devices together: pacemaker, metal in the body, epilepsy, medicines that increase light sensitivity, pregnancy and breastfeeding. The client signs the {{form:treatment-consent}}.",
+      "why": "<b>Why together:</b> each device adds its own list of contraindications. If there is a reason not to use one of them, leave it out and do only the other.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Pregnancy, breastfeeding or epilepsy: neither device. Another reason that rules out one device: leave out only that one."
+    },
+    {
+      "title": "No metal",
+      "text": "The client takes off earrings, necklaces, piercings and hair clips, and you take off rings and your watch. Hair tied back with a headband.",
+      "why": "<b>Why:</b> metal attracts the current. An earring or ring near the area can heat up or give an electrical sting.",
+      "check": "No jewellery on the client or on you, and the hair is covered.",
+      "stop": "A piercing that does not come out: do not work in its area."
+    },
+    {
+      "title": "Cleansing and drying",
+      "text": "Remove make-up and cleanse with a water-based, oil-free cleanser. Remove every trace and pat dry gently.",
+      "why": "<b>Why oil-free:</b> oil and silicone block the current. The work comes out uneven, and where the current does pass, it concentrates.",
+      "check": "The skin is completely clean, with no film of oil and no traces of make-up.",
+      "stop": "After cleansing you find a wound, a rash or a mole that has changed: do not treat the area, and refer to a doctor."
+    },
+    {
+      "title": "Water-based serum",
+      "text": "Apply a water-based serum to clean, dry skin, according to the skin type.",
+      "why": "<b>Why water-based:</b> the serum stays under the gel and helps conduct. An oily serum blocks the current.",
+      "check": "The serum has absorbed and there is no oily film.",
+      "stop": "Stinging from the serum: remove it and change it."
+    },
+    {
+      "title": "Checking the device",
+      "text": "Check that the cable and handle are intact, that the electrodes are clean and disinfected, and that the intensity is at zero before you switch on. Check that the probes are clean and that the programme you chose is the one for the face. Choose the settings according to the manufacturer's instructions and your training, and at a first treatment start from the lowest.",
+      "why": "<b>Why intensity at zero:</b> switching on at high intensity when the electrode is already on the skin gives a small electric shock, and the client will be startled and lose trust in the treatment.",
+      "check": "The device is working properly, the intensity is at zero.",
+      "stop": "A torn cable, a cracked electrode or a device that heats up: do not use it."
+    },
+    {
+      "title": "Conductive gel",
+      "text": "Apply a thick layer of [[conductive gel]], like a mask, to one area at a time, just before you work on it.",
+      "why": "<b>Why thick and in sections:</b> the gel dries quickly. When it is dry the current does not pass evenly and the client feels stinging.",
+      "check": "A thick, glossy layer under the probes.",
+      "stop": "Tingling or a strong metallic taste: add gel before you raise or lower anything."
+    },
+    {
+      "title": "Microcurrent on the lifting routes",
+      "text": "Place the probes and only then switch on. Glide slowly along the routes of 9.9: Neck: from the collarbone towards the back of the neck, at the sides only. Lower face: from the corner of the mouth towards the ear. Cheek: from beside the nose along the cheekbone to the ear. Forehead: from the brow to the hairline.",
+      "illustration": "face-passes.svg",
+      "why": "<b>Why microcurrent first:</b> it needs gel, and the LED needs clean skin. In this order you remove the gel once, in the middle.",
+      "check": "Full contact, and the client feels almost nothing.",
+      "stop": "Visible muscle contraction, tingling, or the client sees flashes of light behind her closed eyes: lower the intensity."
+    },
+    {
+      "title": "Removing the gel",
+      "text": "Massage briefly and remove all the gel with damp pads. Dry.",
+      "why": "<b>Why remove it:</b> a thick layer of gel scatters and reflects some of the light, and the skin receives less of it.",
+      "check": "The skin is clean and dry."
+    },
+    {
+      "title": "Red LED",
+      "text": "Protective eyewear for the client and for you. Place the panel close to the face, per the manufacturer, and choose the red light programme. Stay in the room for the whole programme.",
+      "why": "<b>Why eyewear for both of you:</b> the light is strong enough to dazzle, even through closed eyelids, and it reflects all around the room.",
+      "check": "The eyewear is in place, and the client is comfortable.",
+      "stop": "Heat, burning, a headache or feeling unwell: switch the panel off."
+    },
+    {
+      "title": "Finishing: moisture and protection",
+      "text": "After the light, apply serum. Retinol, if it suits her, only at this stage. Moisturiser and SPF 30 or higher.",
+      "why": "<b>Why retinol after:</b> retinol breaks down in light. Under the panel it loses some of its activity, and some brands warn against it before LED.",
+      "check": "The skin is calm, and the client knows what to do at home."
+    },
+    {
+      "title": "Cleaning the device and record keeping",
+      "text": "Switch the device off. Clean and disinfect the probes, the cables, the panel surface and the eyewear according to the manufacturer's instructions. Record on the client record: the microcurrent programme, the intensity, the LED programme, the time, and the skin's reaction.",
+      "why": "<b>Why record it:</b> at the next treatment you will know where to continue from, and if there is a complaint, the record protects you.",
+      "check": "The equipment is clean and ready for the next client, and the record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "No downtime: make-up can go on",
+      "A slight pinkness after the light is expected and passes quickly",
+      "Sunscreen every morning",
+      "A mark that darkens or redness that does not pass: take a photo and call"
+    ],
+    "why": "<b>Why watch for marks:</b> on skin prone to marks, even gentle light can deepen a mark. When you catch it early, you change the plan."
+  },
+  "doctor": "A burn or a red mark that stays where the probe was held: cool it, record it and refer to a doctor. Dizziness, palpitations or feeling faint during the treatment: stop at once and get medical help. Redness, swelling or a rash that has not passed within 48 hours: record it and refer to a doctor. The same for redness that does not pass after the light, or a rash on the areas exposed to the light.",
+  "series": {
+    "cards": [
+      [
+        "Course",
+        "Once a week, with the number of treatments per the manufacturer. Planning as in 9.13."
+      ],
+      [
+        "Records you must keep",
+        "At every treatment: both devices, the programmes, the intensity, the light time, and the skin's reaction. New medicines are recorded."
+      ]
+    ],
+    "why": "<b>Why record medicines:</b> a new medicine in the middle of the course can make the skin sensitive to light. Ask at every treatment."
+  },
+  "tip": "UK prerequisites: England plans to bring LED light treatments, such as the red light stage here, into its licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises. The scheme is not in force yet and has no start date, and a minimum client age of 18 has been proposed. Scotland, Wales and Northern Ireland have separate rules. Check the current position before you offer this treatment. If you are in doubt about one of the devices, do not give up on the whole treatment. Do the device that is safe, and add the other once the doubt is resolved.",
+  "glossary": [
+    [
+      "microcurrent",
+      "A very weak current, hardly felt, that passes between two probes or two gloves. It aims to improve the look of firmness and tone in the face without contracting the muscles."
+    ],
+    [
+      "LED",
+      "Lamps that give out light of a single colour, with almost no heat. Each colour is taken up by the skin differently: blue for skin with spots, red for renewal and calming."
+    ],
+    [
+      "light sensitivity",
+      "A condition in which the skin reacts to light with redness, burning or marks. It can come from an illness, from medicines (tetracycline-type antibiotics, isotretinoin) or from herbal remedies such as St John's wort."
+    ],
+    [
+      "light patch test",
+      "Shine the light on a small area of the forearm, per the manufacturer, and check. Redness that does not pass: no LED treatment."
+    ],
+    [
+      "melasma",
+      "Brown patches, usually symmetrical, on the cheeks, forehead and upper lip. Linked to hormones, sun and light, and made worse by heat and irritation."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns. It helps predict the risk of marks."
+    ],
+    [
+      "conductive gel",
+      "A water-based gel that carries the current from the device to the skin. When it dries, the current is interrupted and the client feels tingling."
+    ]
+  ],
+  "purpose": "To combine microcurrent and red light in the same treatment for ageing skin, with screening for the contraindications of both devices.",
+  "sources": [
+    "Protocol card and user manual from a microcurrent device manufacturer: gliding routes and contraindications",
+    "User guide from a manufacturer of salon microcurrent and LED devices: probes, conductive gloves, hold points",
+    "A review of LED light therapy for the skin (PMC11049838) and the American Academy of Dermatology page on red light",
+    "Instructions for use from manufacturers of professional LED panels: light patch test, eye protection, course frequency",
+    "The American Academy of Dermatology on melasma (visible light can make it worse) and a review of LED on darker skin (PMC10309024)",
+    "A technical training booklet from a professional skincare brand on salon devices: electrical contraindications and order of work",
+    "Trivedi et al. 2017, Dermatologic treatments in pregnancy and lactation (PMC5418954), and a review of aesthetic treatments in pregnancy (PMC9364454)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "60–75 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface, no heat"
+    ],
+    [
+      "Skin types",
+      "Ageing skin, all skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "Once a week, as a course"
+    ],
+    [
+      "Level",
+      "Advanced, with microcurrent training"
+    ]
+  ],
+  "mistakes": [
+    [
+      "LED over a layer of gel",
+      "Remove the gel completely before the light."
+    ],
+    [
+      "Retinol before the light",
+      "Retinol only after the LED."
+    ],
+    [
+      "Checking only the microcurrent list",
+      "Both lists, at every treatment."
+    ],
+    [
+      "Leaving the room during the LED",
+      "Stay with the client until the end."
+    ],
+    [
+      "Raising the intensity until the muscle jumps",
+      "No visible contraction. If there is one, lower it."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"First microcurrent, which you will hardly feel, and then red light with goggles on. If anything is uncomfortable, tell me.\""
+    ],
+    [
+      "During",
+      "\"Now the light. I am right here beside you.\""
+    ],
+    [
+      "After",
+      "\"You can put make-up on. If you start a new medicine before the next treatment, let me know.\""
+    ]
+  ]
+}

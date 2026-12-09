@@ -1,0 +1,315 @@
+{
+  "id": "09-04-galvanic-eye-pen",
+  "chapter": 9,
+  "chapterTitle": "Devices: currents (galvanic, high frequency, microcurrent, RF)",
+  "number": "9.4",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Galvanic pen for the eye contour",
+  "subtitle": "A small pen-shaped electrode and a tiny amount of water-based eye serum, for fine lines around the eye. Work only on the bone, never on the eyelid.",
+  "tags": [
+    "Depth: skin surface only",
+    "15–20 minutes as an add-on",
+    "Eye area",
+    "Every 2–4 weeks"
+  ],
+  "what": {
+    "text": "This is [[iontophoresis]] on a small scale: instead of a roller, a pen with a narrow tip or a clamp holding a piece of cotton wool soaked in water-based eye serum. You glide it along the [[orbital bone]], with a weak galvanic current, on the pole the manufacturer states on the serum.",
+    "why": "<b>Why a pen:</b> the skin around the eye is several times thinner than on the cheek, and the eyes are close. A small electrode and a small amount of serum give precise control, without the serum running into the eye. The improvement in the look of [[fine lines]] is mild and temporary, mainly from moisture."
+  },
+  "suits": [
+    "[[fine lines]] and small lines at the corner of the eye",
+    "Dry, tight skin under the eye",
+    "An add-on at the end of treatment 9.2 or 9.3, or after a classic facial"
+  ],
+  "contra": {
+    "items": [
+      "A pacemaker, defibrillator or any implanted electronic device (insulin pump, nerve stimulator): the current can disrupt how it works. She has manual treatment only",
+      "Metal in the body in the treatment area (screws, plates or metal implants in the face and jaw, a fixed brace on the teeth): metal concentrates the current and can heat up and burn",
+      "Epilepsy or a history of seizures: electrical stimulation can trigger a seizure",
+      "Pregnancy and breastfeeding: no treatment with current. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Heart disease or uncontrolled high blood pressure: do not pass current through the body",
+      "Active cancer, or recent chemotherapy or radiotherapy: no device treatment",
+      "Reduced sensation in the area (for example diabetes with nerve damage): she will not feel if something is burning",
+      "An open wound, infection, rash or active herpes in the area: the current irritates and spreads it",
+      "Very sensitive or irritated skin, prominent dilated capillaries, active [[rosacea]] or [[oedema]] in the area: the current increases redness and swelling",
+      "Surgery in the area in the last six months, or a silicone implant in the area: the tissue is still healing",
+      "Thrombosis (a blood clot) or an inflamed vein: do not pass current through the body",
+      "[[isotretinoin]] (acne tablets) in the last six months: the skin is thin and injures easily",
+      "Eye inflammation, a red or watering eye, or a stye (a lump on the eyelid): do not work near the eye",
+      "Eye or eyelid surgery in the last six months"
+    ],
+    "why": "<b>Why:</b> electric current passes through the body, not only through the skin. It disrupts implanted devices, concentrates in metal, and can trigger a seizure in someone prone to them. In pregnancy you do no device treatment at all: there is no proof of harm, but there is no proof of safety either. Around the eye the skin is thin and the eye is sensitive, so even slight irritation is felt strongly.",
+    "adapt": [
+      "Metal fillings in the teeth: a metallic taste in the mouth is a familiar sensation with galvanic. Explain it beforehand",
+      "Very thin skin or an older client: the stricter column",
+      "Contact lenses: take them out before the treatment, and if there is irritation, put them back in only the next day"
+    ]
+  },
+  "adjust": {
+    "intro": "Around the eye everyone starts with caution. Decide the group by the thickness of the skin, age, the [[Fitzpatrick scale]] and what came up in the {{form:skin-assessment}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "Very thin skin, an older client, darker skin (Fitzpatrick IV–VI) prone to dark marks under the eye, a first time on the device.",
+      "m": "Normal skin that has already had facial galvanic with no reaction.",
+      "r": "Relatively thick skin that has had this treatment with no reaction at all."
+    },
+    "rows": [
+      [
+        "Amount of serum",
+        "A drop on the cotton wool on each side",
+        "A little, just enough to moisten the tip",
+        "A little, just enough to moisten the tip"
+      ],
+      [
+        "Intensity",
+        "The manufacturer's lowest",
+        "Very low, following the manufacturer",
+        "Low, following the manufacturer"
+      ],
+      [
+        "Under the eye",
+        "Only on the bone, one pass",
+        "On the bone, 1–2 passes",
+        "On the bone, 1–2 passes"
+      ],
+      [
+        "Time on each side",
+        "The manufacturer's low end",
+        "Within the manufacturer's range",
+        "Within the manufacturer's range"
+      ],
+      [
+        "Interval between treatments",
+        "4 weeks",
+        "3–4 weeks",
+        "2–3 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> the skin around the eye is very thin, and most of the current passes close to the surface. On darker skin, irritation under the eye leaves a dark mark ([[PIH]]) that is very hard to treat. The exact settings always follow the manufacturer and your training."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask about a pacemaker, metal in the body, epilepsy, pregnancy and eye surgery. Ask her to arrive without eye make-up if possible, and without contact lenses."
+      ],
+      [
+        "The serum",
+        "A water-based eye serum, intended for iontophoresis, with its pole marked."
+      ]
+    ],
+    "why": "<b>Why no lenses:</b> if a drop of serum reaches the eye, it gets trapped under the lens and irritates far more."
+  },
+  "equipment": [
+    "Galvanic device with a pen or clamp for the eye area and a passive electrode",
+    "Small pieces of cotton wool, gauze, a small bowl of water",
+    "Water-based eye serum with its pole marked",
+    "Gentle eye make-up remover, eye pads",
+    "Eye cream and sunscreen"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "devices"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and consent",
+      "text": "The client fills in the {{form:general}} and the {{form:devices}}. You fill in the {{form:skin-assessment}} and go through the \"when not to treat\" list together, question by question: pacemaker, metal in the body, epilepsy, pregnancy and breastfeeding. The client signs the {{form:treatment-consent}}.",
+      "why": "<b>Why every time:</b> a pacemaker, a pregnancy or an operation with screws can appear between one treatment and the next. A regular client will not always mention it herself.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "She has a pacemaker or an implanted device, she is pregnant or breastfeeding, or she is not sure whether she has metal in her body."
+    },
+    {
+      "title": "No metal",
+      "text": "The client takes off earrings, necklaces, piercings and hair clips, and you take off rings and your watch. Hair tied back with a headband. Contact lenses out.",
+      "why": "<b>Why:</b> metal draws the current towards it. An earring or ring near the area can heat up or give a small electric sting.",
+      "check": "Neither of you is wearing jewellery, and the hair is covered.",
+      "stop": "A piercing that will not come out: do not work in its area."
+    },
+    {
+      "title": "Removing eye make-up",
+      "text": "Remove eye make-up with a damp pad, pressing and gliding outwards, without rubbing. Pat dry gently.",
+      "why": "<b>Why no rubbing:</b> the skin here stretches easily and reddens, so it is already irritated before the current starts.",
+      "check": "No make-up or mascara is left.",
+      "stop": "The eye is red, watering or swollen: do not work in the eye area today."
+    },
+    {
+      "title": "The passive electrode",
+      "text": "Wrap the handle that closes the electrical circuit (the [[passive electrode]]) in damp gauze. The client holds it in her hand throughout the treatment, or it lies under her shoulder, following the manufacturer.",
+      "why": "<b>Why damp:</b> dry gauze does not conduct current. Contact is lost, or the current concentrates in one spot on the hand and tingles.",
+      "check": "Contact is steady across the whole palm, and the gauze is damp.",
+      "stop": "The client feels heat or burning in her hand: lower the intensity and dampen the gauze again."
+    },
+    {
+      "title": "Checking the device",
+      "text": "Check that the cable and handle are intact, the electrodes are clean and disinfected, and the intensity is at zero before you switch on. Check that you know which switch sets the [[polarity]] and that it is in the right position. Choose the settings following the manufacturer's instructions and your training, and at the first treatment start from the lowest.",
+      "why": "<b>Why intensity at zero:</b> switching on at high intensity when the electrode is already on the skin gives a small electric shock, and the client will be startled and lose trust in the treatment.",
+      "check": "The device works properly and the intensity is at zero.",
+      "stop": "A damaged cable, a cracked electrode or a device that heats up: do not use it."
+    },
+    {
+      "title": "Preparing the pen",
+      "text": "Wrap the tip of the pen in a fresh piece of cotton wool and moisten it with serum, only until it is damp and not dripping. The client closes her eyes.",
+      "why": "<b>Why so little:</b> soaked cotton wool drips, and the serum runs into the eye. A damp tip is enough.",
+      "check": "The cotton wool is damp, not dripping. The eyes are closed.",
+      "stop": "A drop has got into the eye: rinse with clean water and stop."
+    },
+    {
+      "title": "Passes along the orbital bone",
+      "text": "Select the pole marked on the serum. Place the pen on the bone under the eye, near the nose, and only then raise the intensity slowly. Glide slowly along the bone to the outer corner of the eye. There, make a few short lines from the corner outwards, towards the temple, on the bone and not on the eyelid. At the end, turn down to zero and lift off. Move to the other side.",
+      "why": "<b>Why only on the bone:</b> the eyelid itself is too thin, and the eye is underneath. The bone gives support, and the pen does not press on the eyeball. <b>An exception:</b> in 9.2 and 9.3 you finish with a short pass on the positive pole when the serum is marked for the negative pole. In the eye area you do not finish on the positive pole, so as not to prolong contact.",
+      "check": "The pen stays on the bone the whole time, and the client is relaxed.",
+      "stop": "The client sees flashes, feels burning in the eye, or the skin reddens strongly: turn down to zero at once."
+    },
+    {
+      "title": "Finish: moisture and protection",
+      "text": "Wipe off any residue with a damp pad, pat in eye cream with your ring finger, and apply sunscreen.",
+      "why": "<b>Why the ring finger:</b> it is the weakest finger on the hand, so its pressure is the gentlest for the thin skin around the eye.",
+      "check": "The skin is calm, and the client knows what to do at home."
+    },
+    {
+      "title": "Cleaning the device and records",
+      "text": "Switch off the device. Clean and disinfect the pen tip, the passive electrode and the cables following the manufacturer's instructions. Write on the client's record card: the serum, the pole, the time on each side, the settings you chose and how the skin reacted. The cotton wool goes in the bin.",
+      "why": "<b>Why keep records:</b> at the next treatment you will know where to carry on from, and if there is ever a complaint, your records protect you.",
+      "check": "The equipment is clean and ready for the next client, and the record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "No eye make-up until the next morning",
+      "Contact lenses only if the eye is not irritated",
+      "Do not rub the eyes",
+      "Eye cream morning and evening, and sunscreen"
+    ],
+    "why": "<b>Why:</b> the skin around the eye reacts quickly, and even slight redness shows on it. Make-up and rubbing in the first few hours make it worse."
+  },
+  "doctor": "A red, painful or watering eye after the treatment, blurred vision, swelling of the eyelid that has not gone down within 24 hours, a burn or a blister. Refer to an optician or eye specialist, or to a GP, and record it.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "As an add-on to a facial, every 2–4 weeks following the table."
+      ],
+      [
+        "Records you must keep",
+        "The serum, the pole, the time on each side, the settings you chose, and a photo of the eye area in the same lighting."
+      ]
+    ],
+    "why": "<b>Why a photo:</b> fine lines change slowly and depend on sleep and hydration. Comparing in the same lighting is the only way to see a real change."
+  },
+  "tip": "Around the eye the current is felt more than on the rest of the face, even at low intensity. Listen to how the client feels, not to the device display.",
+  "glossary": [
+    [
+      "iontophoresis",
+      "Infusing a water-soluble active ingredient into the upper layers of the skin with galvanic current. The ingredient is pushed away from the pole with the same charge."
+    ],
+    [
+      "orbital bone",
+      "The bone that surrounds the eye. Work only on it, never on the eyelid itself."
+    ],
+    [
+      "fine lines",
+      "Thin, shallow lines in the skin, mainly around the eyes."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. It reacts strongly to heat, friction and irritation."
+    ],
+    [
+      "oedema",
+      "A build-up of fluid in the tissue that causes swelling."
+    ],
+    [
+      "isotretinoin",
+      "A prescription medicine for severe acne. It thins the skin and slows healing for up to six months after stopping."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns. It helps predict the risk of marks."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ],
+    [
+      "passive electrode",
+      "A metal handle, wrapped in damp gauze, that the client holds in her hand or that lies under her shoulder. It closes the electrical circuit."
+    ],
+    [
+      "polarity",
+      "The direction of the galvanic current. On the negative pole (minus) the skin softens and opens. On the positive pole (plus) the skin calms, tightens and returns to its natural acidity."
+    ]
+  ],
+  "purpose": "To improve the look of fine lines around the eye with an eye serum and a galvanic pen, working only on the orbital bone.",
+  "sources": [
+    "Operating manuals from galvanic device manufacturers: polarity, passive electrode, finishing on the positive pole (background research, no wording copied)",
+    "A technical training booklet from a professional skincare brand on salon devices: electrical contraindications and order of work",
+    "A review of iontophoresis in cosmetics (2023) and a controlled study of tranexamic acid with iontophoresis (PMC11344540)",
+    "Trivedi et al. 2017, Dermatologic treatments in pregnancy and lactation (PMC5418954), and a review of aesthetic treatments in pregnancy (PMC9364454)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "15–20 minutes as an add-on"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All, thin skin in the stricter column"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "Every 2–4 weeks"
+    ],
+    [
+      "Level",
+      "Advanced, with galvanic training"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Soaked cotton wool that drips",
+      "Damp only. If it drips, squeeze it out before you start."
+    ],
+    [
+      "Working on the eyelid",
+      "Only on the orbital bone, under the eye and at the corner."
+    ],
+    [
+      "Leaving contact lenses in",
+      "Take them out before any work near the eye."
+    ],
+    [
+      "Switching on when the electrode is already on the skin",
+      "Intensity at zero, place it on the skin, and only then raise it slowly."
+    ],
+    [
+      "Lifting the electrode while the current is running",
+      "Turn down to zero, and only then lift off."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Close your eyes and keep them closed until I tell you. If anything burns or you see flashes, tell me straight away.\""
+    ],
+    [
+      "During",
+      "\"Now the other side. Is everything all right?\""
+    ],
+    [
+      "After",
+      "\"No eye make-up until tomorrow, and no rubbing. Eye cream morning and evening.\""
+    ]
+  ]
+}

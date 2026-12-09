@@ -1,0 +1,299 @@
+{
+  "id": "09-06-high-frequency-after-extractions",
+  "chapter": 9,
+  "chapterTitle": "Devices: currents (galvanic, high frequency, microcurrent, RF)",
+  "number": "9.6",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "High frequency after extractions",
+  "subtitle": "A short pass with a glass electrode over the areas where you did extractions, to dry and calm them before the mask.",
+  "tags": [
+    "Depth: skin surface only",
+    "3–5 minutes as a stage",
+    "Congested skin",
+    "In every cleansing facial"
+  ],
+  "what": {
+    "text": "The device has a handle and gas-filled glass electrodes. When the current passes through the glass, the gas glows violet or orange, and mild warmth and [[ozone]] form on the skin (the professional term is [[high frequency]]). Here you work only on the places where you removed blockages, with a short, direct pass on the clean skin, straight after disinfecting.",
+    "why": "<b>Why it is done:</b> after extractions the pores are open and the skin is red. The mild warmth and the ozone are considered antiseptic and dry the area, and many therapists see fewer spots in the days afterwards. The research evidence is limited, so this is an addition to disinfecting, not a replacement for it."
+  },
+  "suits": [
+    "Every cleansing facial with extractions (3.1, 9.1)",
+    "Oily or combination skin with [[comedones]]",
+    "Areas where several whiteheads came out"
+  ],
+  "contra": {
+    "items": [
+      "A pacemaker, defibrillator or any implanted electronic device (insulin pump, nerve stimulator): the current can disrupt how it works. She has manual treatment only",
+      "Metal in the body in the treatment area (screws, plates or metal implants in the face and jaw, a fixed brace on the teeth): metal concentrates the current and can heat up and burn",
+      "Epilepsy or a history of seizures: electrical stimulation can trigger a seizure",
+      "Pregnancy and breastfeeding: no treatment with current. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Heart disease or uncontrolled high blood pressure: do not pass current through the body",
+      "Active cancer, or recent chemotherapy or radiotherapy: no device treatment",
+      "Reduced sensation in the area (for example diabetes with nerve damage): she will not feel if something is burning",
+      "An open wound, infection, rash or active herpes in the area: the current irritates and spreads it",
+      "[[rosacea]] or prominent dilated capillaries: the heat and the spark increase redness",
+      "[[isotretinoin]] (acne tablets) in the last six months: the skin is too thin and dry",
+      "A scratch, bleeding or broken skin after the extractions: do not pass over the area"
+    ],
+    "why": "<b>Why:</b> electric current passes through the body, not only through the skin. It disrupts implanted devices, concentrates in metal, and can trigger a seizure in someone prone to them. In pregnancy you do no device treatment at all: there is no proof of harm, but there is no proof of safety either. High frequency also involves a spark and heat, so you do not work near products containing alcohol, which can catch fire.",
+    "adapt": [
+      "Asthma made worse by strong smells: ventilate well, work for a short time, and stop if there is coughing or shortness of breath. [[ozone]] irritates the airways",
+      "Darker skin ([[Fitzpatrick scale]] IV–VI) or a first time on the device: work in the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "This is a short stage, but it comes after extractions, when the skin is already irritated. Decide the group by the [[Fitzpatrick scale]], the thickness of the skin and how red it is after the extractions. When in doubt, the stricter column.",
+    "who": {
+      "s": "Darker skin ([[Fitzpatrick scale]] IV–VI), thin skin, skin that is oily and dehydrated at the same time, or a first time on the device.",
+      "m": "Oily or combination skin that has already had high frequency with no reaction.",
+      "r": "Thick, very oily skin that has had several treatments with no reaction at all."
+    },
+    "rows": [
+      [
+        "Intensity",
+        "The manufacturer's lowest",
+        "Low, following the manufacturer",
+        "Low to medium, following the manufacturer"
+      ],
+      [
+        "Time",
+        "A very short pass",
+        "Short, following the manufacturer",
+        "Short, following the manufacturer"
+      ],
+      [
+        "Areas",
+        "Only the extraction points",
+        "The extraction points and around them",
+        "The whole area where you did extractions"
+      ],
+      [
+        "When the skin is very red",
+        "Skip this stage",
+        "Shorten it",
+        "Shorten it"
+      ],
+      [
+        "Afterwards",
+        "Cool compress and calming mask",
+        "Mask for the skin type",
+        "Mask for the skin type"
+      ]
+    ],
+    "why": "<b>Why:</b> after extractions the skin is already red, and any extra heat increases the redness. On darker skin this raises the risk of a mark ([[PIH]]), so sometimes it is better to leave the stage out. The exact settings always follow the manufacturer and your training."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the treatment",
+        "Decide in advance whether this stage suits the client, and ask about a pacemaker, metal in the body, epilepsy and pregnancy."
+      ],
+      [
+        "On the trolley",
+        "The electrode is already attached and checked before the extractions, and the antiseptic is alcohol-free."
+      ]
+    ],
+    "why": "<b>Why in advance:</b> after extractions every minute with open skin matters. You do not stop halfway to look for an electrode."
+  },
+  "equipment": [
+    "High-frequency device with a small mushroom-shaped or spoon-shaped glass electrode (flat, rounded tip)",
+    "Alcohol-free skin antiseptic",
+    "Gauze, gloves",
+    "Cool compress, calming mask, moisturiser, SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "devices"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and consent",
+      "text": "The client fills in the {{form:general}} and the {{form:devices}}. You fill in the {{form:skin-assessment}} and go through the \"when not to treat\" list together, question by question: pacemaker, metal in the body, epilepsy, pregnancy and breastfeeding. The client signs the {{form:treatment-consent}}.",
+      "why": "<b>Why every time:</b> a pacemaker, a pregnancy or an operation with screws can appear between one treatment and the next. A regular client will not always mention it herself.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "She has a pacemaker or an implanted device, she is pregnant or breastfeeding, or she is not sure whether she has metal in her body."
+    },
+    {
+      "title": "No metal",
+      "text": "The client takes off earrings, necklaces, piercings and hair clips, and you take off rings and your watch. Hair tied back with a headband. She does not touch any metal part of the couch or chair.",
+      "why": "<b>Why:</b> metal draws the current towards it. An earring or ring near the area can heat up or give a small electric sting.",
+      "check": "Neither of you is wearing jewellery, and the hair is covered.",
+      "stop": "A piercing that will not come out: do not work in its area."
+    },
+    {
+      "title": "Cleansing, softening and extractions",
+      "text": "Cleanse, soften and do extractions following protocol 3.1 or 9.1. After the extractions, disinfect with an alcohol-free product and wait for the skin to dry.",
+      "why": "<b>Why wait for it to dry:</b> skin wet with a product spreads the current, and a product containing alcohol near a spark can catch fire.",
+      "check": "The skin is disinfected and dry.",
+      "stop": "There is bleeding or a scratch: press with gauze, and do not pass the device over the area."
+    },
+    {
+      "title": "Checking the device",
+      "text": "Check that the cable and handle are intact, the electrodes are clean and disinfected, and the intensity is at zero before you switch on. Check that the glass electrode is intact, with no crack, and that it sits fully in the handle. Choose the settings following the manufacturer's instructions and your training, and at the first treatment start from the lowest.",
+      "why": "<b>Why intensity at zero:</b> switching on at high intensity when the electrode is already on the skin gives a small electric shock, and the client will be startled and lose trust in the treatment.",
+      "check": "The device works properly and the intensity is at zero.",
+      "stop": "A damaged cable, a cracked electrode or a device that heats up: do not use it."
+    },
+    {
+      "title": "Switching on",
+      "text": "Put a finger on the glass, place the electrode on the skin, take your finger off, and only then slowly raise the intensity to a level the client finds comfortable.",
+      "why": "<b>Why in this order:</b> this way there is no startling spark when the glass reaches the skin.",
+      "check": "The glass glows and the client is relaxed.",
+      "stop": "A sting or a startle: turn down to zero and start again."
+    },
+    {
+      "title": "A short pass over the areas",
+      "text": "Glide in small circles only over the areas where you did extractions, one short pass over each area. At the end, turn the intensity down to zero and only then lift the electrode.",
+      "why": "<b>Why short:</b> the skin is already irritated from the extractions. The aim is to dry and calm, not to add heat.",
+      "check": "The red points are not getting worse, and the skin looks dry and clean.",
+      "stop": "The redness spreads or the client feels burning: stop."
+    },
+    {
+      "title": "Cooling and calming",
+      "text": "A cool compress on the area, followed by a calming mask for the skin type.",
+      "why": "<b>Why cold:</b> cold constricts the blood vessels and reduces the redness from the extractions and the heat.",
+      "check": "The redness is fading.",
+      "stop": "Burning under the mask: remove at once."
+    },
+    {
+      "title": "Finish: moisture and protection",
+      "text": "Remove any product residue, and apply a calming serum, moisturiser and sunscreen SPF 30 or higher.",
+      "why": "<b>Why protection:</b> after any device work the skin is a little more sensitive, and any sun mark in the next few days will stand out.",
+      "check": "The skin is calm, and the client knows what to do at home."
+    },
+    {
+      "title": "Cleaning the device and records",
+      "text": "Switch off the device. Clean and disinfect the glass electrodes (wipe them with alcohol and wait for them to dry, never while they are on the client) and the handle following the manufacturer's instructions. Write on the client's record card: which electrode, the areas, the time, the settings you chose and how the skin reacted.",
+      "why": "<b>Why keep records:</b> at the next treatment you will know where to carry on from, and if there is ever a complaint, your records protect you.",
+      "check": "The equipment is clean and ready for the next client, and the record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "Do not touch or squeeze the areas",
+      "No make-up until the evening",
+      "No sauna, swimming pool or home exfoliation for 48 hours",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why:</b> the pores stay open for a few more hours. Make-up, heat and sweat block them again or let bacteria in."
+  },
+  "doctor": "A burn, a blister or a mark that remains after the treatment. Redness or burning that has not passed within 48 hours. A spot that turns into a deep, painful lump, or signs of infection: local heat, pus and pain that is getting worse. A mole or a wart: do not treat them with the device, and refer to a doctor.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "In every cleansing facial with extractions, following the decision in the table."
+      ],
+      [
+        "Records you must keep",
+        "Whether you did the stage, for how long, the settings you chose, and whether there were fewer spots in the days afterwards (ask at the next treatment)."
+      ]
+    ],
+    "why": "<b>Why ask at the next treatment:</b> this way you will know whether this stage helps this particular client, and not just because \"that is how it is done\"."
+  },
+  "tip": "The high-frequency stage does not fix rough extractions. If there are many red points after the extractions, the problem is the pressure and the number of attempts, and that is what needs to change.",
+  "glossary": [
+    [
+      "ozone",
+      "A gas created by the high-frequency spark, with a sharp, easily recognised smell. Considered antiseptic. Ventilate the room after the treatment."
+    ],
+    [
+      "high frequency",
+      "A fast alternating current that passes through a gas-filled glass electrode. It warms slightly, dries oil on the surface of the skin and creates ozone."
+    ],
+    [
+      "comedones",
+      "Blocked pores: blackheads (open) or whiteheads (closed)."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. It reacts strongly to heat, friction and irritation."
+    ],
+    [
+      "isotretinoin",
+      "A prescription medicine for severe acne. It thins the skin and slows healing for up to six months after stopping."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns. It helps predict the risk of marks."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ]
+  ],
+  "purpose": "To dry and calm the areas where extractions were done, with a short high-frequency pass after disinfecting.",
+  "sources": [
+    "Operating manuals from high-frequency device manufacturers: glass electrodes, direct and indirect methods, sparking (background research, no wording copied)",
+    "A technical training booklet from a professional skincare brand on salon devices: electrical contraindications and order of work",
+    "Collected protocols from professional skincare brands (background research, no wording copied)",
+    "Ministry of Labour beauty therapy curriculum and practical exam guidelines (Israel): electrical devices",
+    "Trivedi et al. 2017, Dermatologic treatments in pregnancy and lactation (PMC5418954), and a review of aesthetic treatments in pregnancy (PMC9364454)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "3–5 minutes as a stage"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Congested skin"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "In every cleansing facial"
+    ],
+    [
+      "Level",
+      "Advanced, with high-frequency training"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Passing over bleeding or a scratch",
+      "Press with gauze and skip that point."
+    ],
+    [
+      "Going on longer to \"disinfect more\"",
+      "A short pass is enough. Extra heat only increases redness."
+    ],
+    [
+      "A toner containing alcohol before high frequency",
+      "Only water-based products, or dry gauze. Alcohol near a spark can catch fire."
+    ],
+    [
+      "Switching on at intensity with the electrode in the air",
+      "Finger on the glass, on the skin, finger off, and only then intensity."
+    ],
+    [
+      "Carrying on with a cracked electrode",
+      "A cracked electrode goes out of use at once."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Now a short pass with a device that dries and calms the places we cleaned. You will hear a buzzing and feel a little warmth.\""
+    ],
+    [
+      "During",
+      "\"That is the smell of the device, it goes quickly.\""
+    ],
+    [
+      "After",
+      "\"Do not touch your face today, and no make-up until the evening.\""
+    ]
+  ]
+}

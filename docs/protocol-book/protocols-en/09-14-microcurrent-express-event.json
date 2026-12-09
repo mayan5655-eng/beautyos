@@ -1,0 +1,296 @@
+{
+  "id": "09-14-microcurrent-express-event",
+  "chapter": 9,
+  "chapterTitle": "Devices: currents (galvanic, high frequency, microcurrent, RF)",
+  "number": "9.14",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Express microcurrent before an event",
+  "subtitle": "A short lifting pass over the main routes, with no extractions, no exfoliation and no new product. A refresh before an event, usually with no redness and no downtime.",
+  "tags": [
+    "Depth: skin surface, no heat",
+    "25–30 minutes",
+    "Before an event",
+    "One or two days before"
+  ],
+  "what": {
+    "text": "A short version of 9.9: cleansing, a hydrating serum, [[microcurrent]] on the main routes (jaw, cheek, brow), and a finish that prepares the skin for make-up. Do nothing that could cause redness, peeling or a spot.",
+    "why": "<b>Why it suits the days before an event:</b> microcurrent usually leaves no redness, and clients mostly describe a fresher-looking face. The effect is short-lived and varies from client to client. Extractions, exfoliation or a new product right before an event risk redness and spots."
+  },
+  "suits": [
+    "A client before a wedding, a photo shoot or an important evening",
+    "A client who has already had microcurrent and knows her skin responds well",
+    "A tired face after a busy period"
+  ],
+  "contra": {
+    "items": [
+      "A pacemaker, defibrillator or any implanted electronic device (insulin pump, nerve stimulator): the current can disrupt how it works. She has manual treatment only",
+      "Metal in the body in the treatment area (screws, plates or metal implants in the face and jaw, fixed orthodontic braces): metal concentrates the current and can heat up and burn",
+      "Epilepsy or a history of seizures: electrical stimulation can trigger a seizure",
+      "Pregnancy and breastfeeding: no treatment with current. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Heart disease or high blood pressure that is not under control: no current through the body",
+      "Active cancer, or recent chemotherapy or radiotherapy: no device treatment",
+      "Reduced sensation in the area (for example diabetes with nerve damage): she will not feel if something is burning",
+      "An open wound, infection, rash or active herpes in the area: the current irritates and spreads it",
+      "Under 18: the device manufacturers do not approve it",
+      "Thrombosis (a blood clot), an inflamed vein or a clotting disorder: no current through the body",
+      "Surgery in the area that has not yet healed, or botulinum toxin or filler injections in the area in the last two weeks: do not work on the area"
+    ],
+    "why": "<b>Why:</b> electrical current passes through the body, not only through the skin. It disrupts implanted devices, concentrates in metal, and can trigger a seizure in someone prone to them. In pregnancy there is no device treatment at all, even though there is no proof of harm, because there is no proof of safety either. Microcurrent is very weak and hardly felt, and precisely because of that it is easy to forget that it is an electrical current like any other.",
+    "adapt": [
+      "Very sensitive, thin or mature skin: work in the stricter column",
+      "Metal fillings or crowns: some clients notice a metallic taste or tingling in the teeth. Lower the intensity",
+      "First time on the device: not before an event. Do a trial treatment at least a week earlier, so you know how the skin responds"
+    ]
+  },
+  "adjust": {
+    "intro": "Before an event every column is more cautious than usual. Decide on the group by the thickness of the skin, its sensitivity and what happened at previous treatments, using the {{form:skin-assessment}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "Thin, sensitive or very mature skin, a client who feels every tingle.",
+      "m": "Normal skin with mild laxity that has already had microcurrent with no reaction.",
+      "r": "Thick skin, a client who has already had a course and is comfortable with the device."
+    },
+    "rows": [
+      [
+        "Intensity at the first treatment",
+        "The manufacturer's lowest",
+        "Low, per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Visible muscle contraction",
+        "Not allowed",
+        "Not allowed",
+        "Not allowed"
+      ],
+      [
+        "Routes",
+        "Jaw and cheek",
+        "Jaw, cheek and brow",
+        "Jaw, cheek, brow and forehead"
+      ],
+      [
+        "[[hold point]]",
+        "None",
+        "Only if she has had one before with no reaction",
+        "As at previous treatments"
+      ],
+      [
+        "Products",
+        "Only what you already know on her skin",
+        "Only what you already know",
+        "Only what you already know"
+      ],
+      [
+        "When",
+        "Two days before",
+        "One or two days before",
+        "One or two days before"
+      ]
+    ],
+    "why": "<b>Why:</b> in thin skin the current is felt more and tingling gets in the way of relaxation. No column allows visible muscle contraction: cosmetic microcurrent works below that threshold, and a contraction is a sign that the intensity is too high. The exact settings always follow the manufacturer and your training. Before an event you try nothing new: no new intensity, no new product and no hold she has not had before."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask when the event is, whether she has had microcurrent before, and when she last had a peel, waxing or injections."
+      ],
+      [
+        "A week before",
+        "No exfoliation, facial waxing or new product at home. Injections in the area: at least two weeks before."
+      ]
+    ],
+    "why": "<b>Why a week:</b> exfoliation, waxing and injections sometimes leave redness or a bruise for a few days. If she has had them in the last week, leave that area out."
+  },
+  "equipment": [
+    "Microcurrent device with probes",
+    "Conductive gel, oil-free cleanser, water-based hydrating serum",
+    "Cool compress",
+    "Light moisturiser that works under make-up, SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "devices"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and consent",
+      "text": "The client fills in the {{form:general}} and the {{form:devices}}. You complete the {{form:skin-assessment}} and go through the \"when not to treat\" list together, question by question: pacemaker, metal in the body, epilepsy, pregnancy and breastfeeding. The client signs the {{form:treatment-consent}}. Ask when the event is, and what she has had done on her face in the last week.",
+      "why": "<b>Why every time:</b> a pacemaker, a pregnancy or surgery with screws can appear between one treatment and the next. A regular client will not always mention it herself.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "She has a pacemaker or an implanted device, she is pregnant or breastfeeding, or she is not sure about metal in the body."
+    },
+    {
+      "title": "No metal",
+      "text": "The client takes off earrings, necklaces, piercings and hair clips, and you take off rings and your watch. Hair tied back with a headband.",
+      "why": "<b>Why:</b> metal attracts the current. An earring or ring near the area can heat up or give an electrical sting.",
+      "check": "No jewellery on the client or on you, and the hair is covered.",
+      "stop": "A piercing that does not come out: do not work in its area."
+    },
+    {
+      "title": "Cleansing and drying",
+      "text": "Remove make-up and cleanse with a water-based, oil-free cleanser. Remove every trace and pat dry gently.",
+      "why": "<b>Why oil-free:</b> oil and silicone block the current. The work comes out uneven, and where the current does pass, it concentrates.",
+      "check": "The skin is completely clean, with no film of oil and no traces of make-up.",
+      "stop": "After cleansing you find a wound, a rash or a mole that has changed: do not treat the area, and refer to a doctor."
+    },
+    {
+      "title": "Water-based serum",
+      "text": "Apply a water-based serum to clean, dry skin, according to the skin type.",
+      "why": "<b>Why water-based:</b> the serum stays under the gel and helps conduct. An oily serum blocks the current.",
+      "check": "The serum has absorbed and there is no oily film.",
+      "stop": "Stinging from the serum: remove it and change it."
+    },
+    {
+      "title": "Checking the device",
+      "text": "Check that the cable and handle are intact, that the electrodes are clean and disinfected, and that the intensity is at zero before you switch on. Check that the probes are clean and that the programme you chose is the one for the face. Choose the settings according to the manufacturer's instructions and your training, and at a first treatment start from the lowest.",
+      "why": "<b>Why intensity at zero:</b> switching on at high intensity when the electrode is already on the skin gives a small electric shock, and the client will be startled and lose trust in the treatment.",
+      "check": "The device is working properly, the intensity is at zero.",
+      "stop": "A torn cable, a cracked electrode or a device that heats up: do not use it."
+    },
+    {
+      "title": "Conductive gel",
+      "text": "Apply a thick layer of [[conductive gel]], like a mask, to one area at a time, just before you work on it.",
+      "why": "<b>Why thick and in sections:</b> the gel dries quickly. When it is dry the current does not pass evenly and the client feels stinging.",
+      "check": "A thick, glossy layer under the probes.",
+      "stop": "Tingling or a strong metallic taste: add gel before you raise or lower anything."
+    },
+    {
+      "title": "A short lifting pass",
+      "text": "Place the probes and only then switch on. Glide slowly along the routes in the table only: the jawline from the chin to the ear, the cheek from beside the nose along the cheekbone, and the brow towards the hairline. A few repetitions per the manufacturer, one side and then the other.",
+      "why": "<b>Why only the main routes:</b> they give the most refresh in a short time, and there is no reason to work on other areas when the goal is simply to look good for the event.",
+      "check": "The client feels almost nothing, and the skin is not red.",
+      "stop": "Visible muscle contraction, tingling or redness: lower the intensity or stop."
+    },
+    {
+      "title": "Cooling",
+      "text": "Massage in the remaining gel and place a cool compress on the face for a few minutes.",
+      "why": "<b>Why cold:</b> cold constricts blood vessels and reduces swelling for a while, and leaves the skin calm before make-up.",
+      "check": "The skin is calm and even."
+    },
+    {
+      "title": "Finishing: moisture and protection",
+      "text": "A light moisturiser that works under make-up, and SPF 30 or higher.",
+      "why": "<b>Why light:</b> a cream that is too rich makes make-up slide. A light cream the skin already knows is the safest base.",
+      "check": "The skin is calm, and the client knows what to do at home."
+    },
+    {
+      "title": "Cleaning the device and record keeping",
+      "text": "Switch the device off. Clean and disinfect the probes or gloves and the cables according to the manufacturer's instructions. Record on the client record: the programme, the intensity you chose, areas, number of repetitions and the skin's reaction.",
+      "why": "<b>Why record it:</b> at the next treatment you will know where to continue from, and if there is a complaint, the record protects you.",
+      "check": "The equipment is clean and ready for the next client, and the record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "Make-up can go on straight away",
+      "Do not try any new product until after the event",
+      "Drink water and sleep well",
+      "Sunscreen in the morning"
+    ],
+    "why": "<b>Why no new product:</b> a new product two days before an event is the common reason for a rash or spots at exactly the wrong time."
+  },
+  "doctor": "A burn or a red mark that stays where the probe was held: cool it, record it and refer to a doctor. Dizziness, palpitations or feeling faint during the treatment: stop at once and get medical help. Redness, swelling or a rash that has not passed within 48 hours: record it and refer to a doctor.",
+  "series": {
+    "cards": [
+      [
+        "Timing",
+        "One or two days before the event, following the table. A client who wants a change that lasts longer starts a course (9.13) two months before."
+      ],
+      [
+        "Records you must keep",
+        "The date, the event, the routes, the intensity and the skin's reaction."
+      ]
+    ],
+    "why": "<b>Why record the event:</b> when she comes back before her next event, you will know exactly what you did and what worked."
+  },
+  "tip": "A client who asks for \"something strong\" three days before her wedding needs to hear no. Before an event, what is safe and familiar wins, not what is strongest.",
+  "glossary": [
+    [
+      "microcurrent",
+      "A very weak current, hardly felt, that passes between two probes or two gloves. It aims to improve the look of firmness and tone in the face without contracting the muscles."
+    ],
+    [
+      "hold point",
+      "A spot where you hold the probes still for a moment, according to the manufacturer's instructions, instead of gliding."
+    ],
+    [
+      "conductive gel",
+      "A water-based gel that carries the current from the device to the skin. When it dries, the current is interrupted and the client feels tingling."
+    ]
+  ],
+  "purpose": "To give a refresh before an event with a short microcurrent pass, with no extractions and no exfoliation, to lower the risk of redness.",
+  "sources": [
+    "Protocol card and user manual from a microcurrent device manufacturer: gliding routes and contraindications",
+    "A technical training booklet from a professional skincare brand on salon devices: electrical contraindications and order of work",
+    "Collected protocols from professional skincare brands (background research, no wording copied)",
+    "California Board of Barbering and Cosmetology bulletin on devices in skin care: no visible muscle contraction",
+    "Trivedi et al. 2017, Dermatologic treatments in pregnancy and lactation (PMC5418954), and a review of aesthetic treatments in pregnancy (PMC9364454)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "25–30 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface, no heat"
+    ],
+    [
+      "Skin types",
+      "All skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "One or two days before an event"
+    ],
+    [
+      "Level",
+      "Advanced, with microcurrent training"
+    ]
+  ],
+  "mistakes": [
+    [
+      "A first ever device treatment right before the event",
+      "A trial at least a week earlier."
+    ],
+    [
+      "Adding extractions or exfoliation \"while you are here\"",
+      "Before an event, only what does not cause redness."
+    ],
+    [
+      "A new product on the skin",
+      "Only what you already know on her skin."
+    ],
+    [
+      "Raising the intensity until the muscle jumps",
+      "No visible contraction. If there is one, lower it."
+    ],
+    [
+      "Skipping the pacemaker question with a regular client",
+      "Ask at every treatment. Things change."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Today, only things your skin already knows. No extractions and no exfoliation, so you will not go red.\""
+    ],
+    [
+      "During",
+      "\"This is a short pass, and then we cool the skin.\""
+    ],
+    [
+      "After",
+      "\"You can put your make-up on now. Just no new products until after the event.\""
+    ]
+  ]
+}

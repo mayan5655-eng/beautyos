@@ -1,0 +1,319 @@
+{
+  "id": "09-05-high-frequency-oily-skin",
+  "chapter": 9,
+  "chapterTitle": "Devices: currents (galvanic, high frequency, microcurrent, RF)",
+  "number": "9.5",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Direct high frequency for oily skin",
+  "subtitle": "A glass electrode in small circular movements over the whole face, through a thin layer of gauze, until the skin looks matt and calm.",
+  "tags": [
+    "Depth: skin surface only",
+    "10–15 minutes as a stage",
+    "Oily and combination skin",
+    "With every cleansing facial"
+  ],
+  "what": {
+    "text": "The device has a handle and gas-filled glass electrodes. When the current passes through the glass, the gas glows violet or orange, and mild warmth and [[ozone]] form on the skin (the professional term is [[high frequency]]). In the direct method the therapist glides the electrode over the face, and in this treatment you do it over a thin layer of gauze, so tiny, even sparks form.",
+    "why": "<b>What is known:</b> the warmth slightly dries the oil on the surface of the skin, and the skin looks matt after the treatment. Ozone is considered antiseptic, but the evidence for this is limited. This is a supporting stage in a treatment for oily skin, not a treatment in its own right."
+  },
+  "suits": [
+    "Oily or combination skin with shine in the T-zone",
+    "Visible pores and [[comedones]], after cleansing",
+    "Oily skin that reacts badly to steam",
+    "Men and women with thick, oily skin"
+  ],
+  "contra": {
+    "items": [
+      "A pacemaker, defibrillator or any implanted electronic device (insulin pump, nerve stimulator): the current can disrupt how it works. She has manual treatment only",
+      "Metal in the body in the treatment area (screws, plates or metal implants in the face and jaw, a fixed brace on the teeth): metal concentrates the current and can heat up and burn",
+      "Epilepsy or a history of seizures: electrical stimulation can trigger a seizure",
+      "Pregnancy and breastfeeding: no treatment with current. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Heart disease or uncontrolled high blood pressure: do not pass current through the body",
+      "Active cancer, or recent chemotherapy or radiotherapy: no device treatment",
+      "Reduced sensation in the area (for example diabetes with nerve damage): she will not feel if something is burning",
+      "An open wound, infection, rash or active herpes in the area: the current irritates and spreads it",
+      "[[rosacea]] or prominent dilated capillaries: the heat and the spark increase redness",
+      "[[isotretinoin]] (acne tablets) in the last six months: the skin is too thin and dry",
+      "Very dry or irritated skin: the heat dries it even more"
+    ],
+    "why": "<b>Why:</b> electric current passes through the body, not only through the skin. It disrupts implanted devices, concentrates in metal, and can trigger a seizure in someone prone to them. In pregnancy you do no device treatment at all: there is no proof of harm, but there is no proof of safety either. High frequency also involves a spark and heat, so you do not work near products containing alcohol, which can catch fire.",
+    "adapt": [
+      "Asthma made worse by strong smells: ventilate well, work for a short time, and stop if there is coughing or shortness of breath. [[ozone]] irritates the airways",
+      "Darker skin ([[Fitzpatrick scale]] IV–VI) or a first time on the device: work in the stricter column",
+      "Scattered inflamed spots: pass over them gently through the gauze, with no pressure, and do not work on [[cysts]]"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group by how oily the skin is, its thickness, the [[Fitzpatrick scale]] and what you saw in the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin ([[Fitzpatrick scale]] IV–VI), thin skin, skin that is oily and dehydrated at the same time, or a first time on the device.",
+      "m": "Oily or combination skin that has already had high frequency with no reaction.",
+      "r": "Thick, very oily skin that has had several treatments with no reaction at all."
+    },
+    "rows": [
+      [
+        "Intensity at the first treatment",
+        "The manufacturer's lowest",
+        "Low, following the manufacturer",
+        "Low, following the manufacturer"
+      ],
+      [
+        "Raising the intensity",
+        "Only by sensation, no strong sparks",
+        "Up to a pleasant warmth",
+        "Up to a pleasant warmth, following the manufacturer"
+      ],
+      [
+        "Time over the whole face",
+        "The manufacturer's low end",
+        "Within the manufacturer's range",
+        "Within the manufacturer's range"
+      ],
+      [
+        "Areas",
+        "The T-zone only",
+        "The T-zone and oily cheeks",
+        "All oily areas"
+      ],
+      [
+        "Moisture afterwards",
+        "Always a light moisturiser",
+        "Hydrating gel",
+        "Light hydrating gel"
+      ],
+      [
+        "Interval between treatments",
+        "Every 4 weeks, with a cleansing facial",
+        "With every cleansing facial",
+        "With every cleansing facial"
+      ]
+    ],
+    "why": "<b>Why:</b> on thin or dehydrated skin the heat dries it too quickly, and the skin reacts with more oil and redness. On darker skin irritation and heat can leave a mark ([[PIH]]). The exact settings always follow the manufacturer and your training."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before every treatment",
+        "Ask about a pacemaker, metal in the body, epilepsy and pregnancy. Check that there is no open toner containing alcohol in the room."
+      ],
+      [
+        "The room",
+        "Good ventilation. The couch is covered with a towel, and the client's hands rest on it, not on metal."
+      ]
+    ],
+    "why": "<b>Why ventilation:</b> the spark creates [[ozone]]. In small amounts it is harmless, but in a closed room the smell builds up and irritates the airways of both of you."
+  },
+  "equipment": [
+    "High-frequency device with a mushroom electrode for large areas",
+    "Thin clean gauze, the size of the face",
+    "Water-based cleanser, alcohol-free toner",
+    "Light hydrating gel or moisturiser, SPF 30 or higher",
+    "Alcohol for cleaning the electrodes (only after the treatment)"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "devices"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and consent",
+      "text": "The client fills in the {{form:general}} and the {{form:devices}}. You fill in the {{form:skin-assessment}} and go through the \"when not to treat\" list together, question by question: pacemaker, metal in the body, epilepsy, pregnancy and breastfeeding. The client signs the {{form:treatment-consent}}.",
+      "why": "<b>Why every time:</b> a pacemaker, a pregnancy or an operation with screws can appear between one treatment and the next. A regular client will not always mention it herself.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "She has a pacemaker or an implanted device, she is pregnant or breastfeeding, or she is not sure whether she has metal in her body."
+    },
+    {
+      "title": "No metal",
+      "text": "The client takes off earrings, necklaces, piercings and hair clips, and you take off rings and your watch. Hair tied back with a headband. She does not touch any metal part of the couch or chair.",
+      "why": "<b>Why:</b> metal draws the current towards it. An earring or ring near the area can heat up or give a small electric sting.",
+      "check": "Neither of you is wearing jewellery, and the hair is covered.",
+      "stop": "A piercing that will not come out: do not work in its area."
+    },
+    {
+      "title": "Cleansing and drying",
+      "text": "Remove make-up and cleanse with a water-based cleanser, with no oil. Remove all residue and pat dry gently.",
+      "why": "<b>Why no oil:</b> oil and silicone block the current. The work is uneven, and where the current does pass, it concentrates.",
+      "check": "The skin is completely clean, with no film of oil and no make-up residue.",
+      "stop": "After cleansing you find a wound, a rash or a mole that has changed: do not treat the area, and refer to a doctor."
+    },
+    {
+      "title": "Checking the device",
+      "text": "Check that the cable and handle are intact, the electrodes are clean and disinfected, and the intensity is at zero before you switch on. Check that the glass electrode is intact, with no crack, and that it sits fully in the handle. Choose the settings following the manufacturer's instructions and your training, and at the first treatment start from the lowest.",
+      "why": "<b>Why intensity at zero:</b> switching on at high intensity when the electrode is already on the skin gives a small electric shock, and the client will be startled and lose trust in the treatment.",
+      "check": "The device works properly and the intensity is at zero.",
+      "stop": "A damaged cable, a cracked electrode or a device that heats up: do not use it."
+    },
+    {
+      "title": "Gauze on the face",
+      "text": "Lay a thin, dry layer of gauze over the face, leaving the nose and mouth uncovered. The skin underneath is completely dry.",
+      "why": "<b>Why gauze:</b> the electrode glides over it easily, and the small gap between the glass and the skin creates tiny, even sparks, with no ointment or cream.",
+      "check": "The gauze lies flat, and the client breathes comfortably.",
+      "stop": "The client feels stifled or pressured: shorten the gauze, or work without it on a thin water-based gel."
+    },
+    {
+      "title": "Switching on",
+      "text": "Put a finger on the glass, and place the electrode on the gauze on the face (or on the gel, if you are working without gauze). Take your finger off, and only then slowly raise the intensity to a level the client finds comfortable.",
+      "why": "<b>Why in this order:</b> an electrode switched on in the air and then brought to the skin fires a strong, startling spark. Your finger on the glass drains the current until there is contact.",
+      "check": "The glass glows, and the client feels a gentle warmth.",
+      "stop": "The client is startled or feels a sting: turn down to zero and start again in the right order."
+    },
+    {
+      "title": "Circular movements",
+      "text": "Glide the electrode in small, continuous circles, from the neck upwards: jawline, cheeks, chin, nose and forehead. Do not stop on one spot. At the end, turn the intensity down to zero and only then lift the electrode.",
+      "why": "<b>Why keep moving:</b> a spark that stays on one spot heats it until it burns. Continuous movement spreads the heat.",
+      "check": "The warmth is pleasant and even, and the skin starts to look matt.",
+      "stop": "Burning, a distinct red patch, or a smell of singed hair: turn down to zero at once."
+    },
+    {
+      "title": "Checking the result",
+      "text": "Remove the gauze and look at the skin in good light. The aim is a matt, even look, not a red one.",
+      "why": "<b>The rule:</b> strong redness or skin that looks dried out is a sign that the work was too long or too strong. Next time, shorten it.",
+      "check": "The skin is matt, slightly pink at most.",
+      "stop": "Strong redness or patches: calm with a cool compress and record it."
+    },
+    {
+      "title": "Finish: moisture and protection",
+      "text": "A light hydrating gel or a moisturiser, following the table, and SPF 30 or higher.",
+      "why": "<b>Why moisture on oily skin too:</b> skin that dries out produces more oil to protect itself. Light moisture keeps the balance.",
+      "check": "The skin is calm, and the client knows what to do at home."
+    },
+    {
+      "title": "Cleaning the device and records",
+      "text": "Switch off the device. Clean and disinfect the glass electrodes (wipe them with alcohol and wait for them to dry, never while they are on the client) and the handle following the manufacturer's instructions. Write on the client's record card: which electrode, the areas, the time, the settings you chose and how the skin reacted.",
+      "why": "<b>Why keep records:</b> at the next treatment you will know where to carry on from, and if there is ever a complaint, your records protect you.",
+      "check": "The equipment is clean and ready for the next client, and the record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "Any slight pinkness passes within an hour or two",
+      "A light moisturiser morning and evening",
+      "For two days: no home exfoliation or acids",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why moisture:</b> high frequency dries the surface of the skin. Oily skin that dries out can react with more oil, and light moisture prevents this."
+  },
+  "doctor": "A burn, a blister or a mark that remains after the treatment. Redness or burning that has not passed within 48 hours. A spot that turns into a deep, painful lump, or signs of infection: local heat, pus and pain that is getting worse. A mole or a wart: do not treat them with the device, and refer to a doctor.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "As a stage within a cleansing facial for oily skin, every 3–4 weeks."
+      ],
+      [
+        "Records you must keep",
+        "The electrode, the time, the areas, the settings you chose and how the skin looked at the end."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> with oily skin it is easy to overdo it because \"it can take it\". Your records show whether the skin stays balanced from one treatment to the next."
+  },
+  "tip": "If the client complains that her skin is oilier a few days after the treatment, it is usually a sign that the skin has dried out, not that the treatment was too weak. Shorten the time and add moisture, and do not raise the intensity.",
+  "glossary": [
+    [
+      "ozone",
+      "A gas created by the high-frequency spark, with a sharp, easily recognised smell. Considered antiseptic. Ventilate the room after the treatment."
+    ],
+    [
+      "high frequency",
+      "A fast alternating current that passes through a gas-filled glass electrode. It warms slightly, dries oil on the surface of the skin and creates ozone."
+    ],
+    [
+      "comedones",
+      "Blocked pores: blackheads (open) or whiteheads (closed)."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. It reacts strongly to heat, friction and irritation."
+    ],
+    [
+      "isotretinoin",
+      "A prescription medicine for severe acne. It thins the skin and slows healing for up to six months after stopping."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns. It helps predict the risk of marks."
+    ],
+    [
+      "cysts",
+      "Deep, painful lumps under the skin in severe acne. Do not squeeze them. They are for a dermatologist to treat."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ]
+  ],
+  "purpose": "To reduce shine on oily skin and give it a matt, calm look, as a stage within a cleansing facial.",
+  "sources": [
+    "Operating manuals from high-frequency device manufacturers: glass electrodes, direct and indirect methods, sparking (background research, no wording copied)",
+    "A technical training booklet from a professional skincare brand on salon devices: electrical contraindications and order of work",
+    "Italian regulations on the list of devices permitted for beauty therapists (Decreto 206/2015)",
+    "Ministry of Labour beauty therapy curriculum and practical exam guidelines (Israel): electrical devices",
+    "Trivedi et al. 2017, Dermatologic treatments in pregnancy and lactation (PMC5418954), and a review of aesthetic treatments in pregnancy (PMC9364454)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "10–15 minutes as a stage"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Oily, combination"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "With a cleansing facial"
+    ],
+    [
+      "Level",
+      "Advanced, with high-frequency training"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Staying on one spot",
+      "Small, continuous circles all the time."
+    ],
+    [
+      "A toner containing alcohol before high frequency",
+      "Only water-based products, or dry gauze. Alcohol near a spark can catch fire."
+    ],
+    [
+      "Switching on at intensity with the electrode in the air",
+      "Finger on the glass, on the skin, finger off, and only then intensity."
+    ],
+    [
+      "A client touching the metal frame of the couch",
+      "Before you start, check that her hands are on a towel and not on metal."
+    ],
+    [
+      "Raising the intensity because \"the skin is oily\"",
+      "Intensity by how the client feels, always following the manufacturer."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"You will hear a buzzing and smell something sharp, like after a storm. That is normal. You will feel a little warmth. If anything stings or burns, tell me.\""
+    ],
+    [
+      "During",
+      "\"Keep your hands on the towel, not on the couch.\""
+    ],
+    [
+      "After",
+      "\"Your skin is matt now. A light moisturiser at home even though it is oily, and sunscreen in the morning.\""
+    ]
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "id": "09-11-microcurrent-jaw-neck",
+  "chapter": 9,
+  "chapterTitle": "Devices: currents (galvanic, high frequency, microcurrent, RF)",
+  "number": "9.11",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Microcurrent for the jawline and neck",
+  "subtitle": "Paths along the jawline and at the sides of the neck, avoiding the midline of the neck and the thyroid area. For definition of the jawline.",
+  "tags": [
+    "Depth: skin surface only, no heat",
+    "25–35 minutes",
+    "Jawline and neck",
+    "Course"
+  ],
+  "what": {
+    "text": "The same [[microcurrent]] as in 9.9, focused on the lower face and neck. You glide along the jawbone from the chin to below the ear, and on the neck only at the sides, from the collarbone towards the back of the neck. The front of the neck, where the [[thyroid gland]] lies, is not treated.",
+    "why": "<b>Why not the midline:</b> device manufacturers leave this area out of every programme. The gland and the structures at the front of the neck do not receive current. The change in the jawline is gentle and temporary, and builds up over a course."
+  },
+  "suits": [
+    "A jawline that has started to lose definition",
+    "Mild laxity at the sides of the neck",
+    "A continuation of treatment 9.9 when the client wants a focus on the lower face"
+  ],
+  "contra": {
+    "items": [
+      "A pacemaker, defibrillator or any implanted electronic device (insulin pump, nerve stimulator): the current can disrupt how it works. She has manual treatment only",
+      "Metal in the body in the treatment area (screws, plates or metal implants in the face and jaw, a fixed brace on the teeth): metal concentrates the current and can heat up and burn",
+      "Epilepsy or a history of seizures: electrical stimulation can trigger a seizure",
+      "Pregnancy and breastfeeding: no treatment with current. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Heart disease or uncontrolled high blood pressure: do not pass current through the body",
+      "Active cancer, or recent chemotherapy or radiotherapy: no device treatment",
+      "Reduced sensation in the area (for example diabetes with nerve damage): she will not feel if something is burning",
+      "An open wound, infection, rash or active herpes in the area: the current irritates and spreads it",
+      "Under 18: device manufacturers do not approve it",
+      "Thrombosis (a blood clot), an inflamed vein or a clotting disorder: do not pass current through the body",
+      "Surgery in the area that has not yet healed, or botulinum toxin (anti-wrinkle) injections or fillers in the area in the last two weeks: do not work on the area",
+      "A lump, swelling or pain in the neck that you cannot explain: do not work on the neck, and refer to a doctor"
+    ],
+    "why": "<b>Why:</b> electric current passes through the body, not only through the skin. It disrupts implanted devices, concentrates in metal, and can trigger a seizure in someone prone to them. In pregnancy you do no device treatment at all: there is no proof of harm, but there is no proof of safety either. Microcurrent is very weak and barely felt, and that is exactly why it is easy to forget that it is a real electric current.",
+    "adapt": [
+      "Sensitive, thin or very mature skin: work in the stricter column",
+      "Metal fillings or crowns in the teeth: some clients feel a metallic taste or a tingle in their teeth. Lower the intensity",
+      "Past thyroid surgery: work only on the jawline, not on the neck"
+    ]
+  },
+  "adjust": {
+    "intro": "The skin on the neck is thinner than on the face. Decide the group by the thickness of the skin on the neck, age and how the client feels, based on the {{form:skin-assessment}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "Thin, sensitive or very mature skin, a client who feels every tingle, a first time on the device.",
+      "m": "Normal skin with mild laxity that has already had microcurrent with no reaction.",
+      "r": "Thick skin, a client who has had a course and feels comfortable with the device."
+    },
+    "rows": [
+      [
+        "Intensity at the first treatment",
+        "The manufacturer's lowest",
+        "Low, following the manufacturer",
+        "Following the manufacturer"
+      ],
+      [
+        "A visible muscle contraction",
+        "Not allowed",
+        "Not allowed",
+        "Not allowed"
+      ],
+      [
+        "Neck",
+        "Only at the sides, one pass",
+        "At the sides, following the manufacturer",
+        "At the sides, following the manufacturer"
+      ],
+      [
+        "The midline and the thyroid gland",
+        "Do not touch",
+        "Do not touch",
+        "Do not touch"
+      ],
+      [
+        "Repetitions on the jawline",
+        "The manufacturer's fewest",
+        "Following the manufacturer",
+        "Following the manufacturer"
+      ],
+      [
+        "Interval in the course",
+        "Once a week",
+        "Once a week, following the manufacturer",
+        "Once a week, following the manufacturer"
+      ]
+    ],
+    "why": "<b>Why:</b> on thin skin the current is felt more, and tingling gets in the way of relaxation. In no column is there a visible muscle contraction: cosmetic microcurrent works below that threshold, and a contraction is a sign that the intensity is too high. The exact settings always follow the manufacturer and your training."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask about a pacemaker, metal, epilepsy, pregnancy, neck and thyroid surgery, and injections in the jaw."
+      ],
+      [
+        "On the couch",
+        "The neck uncovered, necklaces off, hair tied up high."
+      ]
+    ],
+    "why": "<b>Why ask about neck surgery:</b> after thyroid surgery, the whole area comes out of the programme."
+  },
+  "equipment": [
+    "Microcurrent device with two probes",
+    "Water-based conductive gel",
+    "Oil-free cleanser, water-based serum for the face and neck",
+    "Damp pads for removal, moisturiser, SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "devices"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and consent",
+      "text": "The client fills in the {{form:general}} and the {{form:devices}}. You fill in the {{form:skin-assessment}} and go through the \"when not to treat\" list together, question by question: pacemaker, metal in the body, epilepsy, pregnancy and breastfeeding. The client signs the {{form:treatment-consent}}.",
+      "why": "<b>Why every time:</b> a pacemaker, a pregnancy or an operation with screws can appear between one treatment and the next. A regular client will not always mention it herself.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "She has a pacemaker or an implanted device, she is pregnant or breastfeeding, or she is not sure whether she has metal in her body."
+    },
+    {
+      "title": "No metal",
+      "text": "The client takes off earrings, necklaces, piercings and hair clips, and you take off rings and your watch. Hair tied back with a headband.",
+      "why": "<b>Why:</b> metal draws the current towards it. An earring or ring near the area can heat up or give a small electric sting.",
+      "check": "Neither of you is wearing jewellery, and the hair is covered.",
+      "stop": "A piercing that will not come out: do not work in its area."
+    },
+    {
+      "title": "Cleansing the face and neck",
+      "text": "Cleanse the lower face and the neck with an oil-free cleanser, remove the residue and pat dry. Apply a water-based serum.",
+      "why": "<b>Why the neck too:</b> body cream, perfume and oil residue on the neck block the current and irritate.",
+      "check": "The skin is clean and dry, with no oil.",
+      "stop": "A lump or swelling in the neck: do not work on the neck, and refer."
+    },
+    {
+      "title": "Checking the device",
+      "text": "Check that the cable and handle are intact, the electrodes are clean and disinfected, and the intensity is at zero before you switch on. Check that the probes are clean and that the programme you chose is suitable for the face and neck, following the manufacturer. Choose the settings following the manufacturer's instructions and your training, and at the first treatment start from the lowest.",
+      "why": "<b>Why intensity at zero:</b> switching on at high intensity when the electrode is already on the skin gives a small electric shock, and the client will be startled and lose trust in the treatment.",
+      "check": "The device works properly and the intensity is at zero.",
+      "stop": "A damaged cable, a cracked electrode or a device that heats up: do not use it."
+    },
+    {
+      "title": "Marking the midline for yourself",
+      "text": "Before the gel, look and feel where the Adam's apple and the front of the neck are. All the work on the neck stays at the sides, behind the muscle that runs from the collarbone up to behind the ear.",
+      "why": "<b>Why before the gel:</b> once the neck is covered in gel, it is hard to see the line. If you know in advance where the boundary is, you do not cross it.",
+      "check": "You are clear where the no-go area starts and ends."
+    },
+    {
+      "title": "Conductive gel",
+      "text": "Apply a thick layer of [[conductive gel]], like a mask, to one area at a time, just before you work on it.",
+      "why": "<b>Why thick and in sections:</b> the gel dries quickly. When it is dry the current does not pass evenly and the client feels stings.",
+      "check": "A thick, shiny layer under the probes.",
+      "stop": "Tingling or a strong metallic taste: add gel before you raise or lower anything."
+    },
+    {
+      "title": "The jawline",
+      "text": "Place the probes and only then switch on. Glide slowly along the jawbone, from the chin to below the ear, with a few repetitions following the manufacturer. One side and then the other.",
+      "why": "<b>Why on the bone:</b> the bone gives the probes a stable base, and the path repeats precisely at every treatment.",
+      "check": "Both probes in full contact the whole way.",
+      "stop": "The muscle visibly contracts, or there is tingling in the teeth: lower the intensity."
+    },
+    {
+      "title": "The sides of the neck",
+      "text": "On the side of the neck, glide from the collarbone towards the back of the neck, following the table. Do not move onto the front.",
+      "why": "<b>Why only at the sides:</b> the [[thyroid gland]] and sensitive structures lie at the front, and manufacturers leave it out of every programme.",
+      "check": "The probes are on the side of the neck only.",
+      "stop": "The client feels pressure in her throat, palpitations or dizziness: switch off at once."
+    },
+    {
+      "title": "Massaging in the gel",
+      "text": "Massage the remaining gel into the skin with upward movements until it absorbs, or remove it with a damp pad.",
+      "why": "<b>Why:</b> the gel usually contains moisturising ingredients, and the massage ends the treatment with a pleasant feeling.",
+      "check": "The skin is moist and free of sticky residue."
+    },
+    {
+      "title": "Finish: moisture and protection",
+      "text": "Moisturiser for the face and neck and SPF 30 or higher, on the neck too.",
+      "why": "<b>Why SPF on the neck:</b> the neck is exposed to the sun just like the face, and most clients forget it.",
+      "check": "The skin is calm, and the client knows what to do at home."
+    },
+    {
+      "title": "Cleaning the device and records",
+      "text": "Switch off the device. Clean and disinfect the probes and cables following the manufacturer's instructions. Write on the client's record card: the programme, the intensity you chose, the areas, the number of repetitions and how the skin reacted.",
+      "why": "<b>Why keep records:</b> at the next treatment you will know where to carry on from, and if there is ever a complaint, your records protect you.",
+      "check": "The equipment is clean and ready for the next client, and the record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "No downtime",
+      "Sunscreen on the neck too, every morning",
+      "Keep the next appointment in the course"
+    ],
+    "why": "<b>Why:</b> the neck ages from the sun just like the face. The course gives a gentle improvement, and protection keeps it."
+  },
+  "doctor": "A new lump in the neck, swelling or pain in the throat, difficulty swallowing, palpitations or dizziness during the treatment: stop and refer to a doctor. Also refer to a doctor when a red mark remains where a probe stood, or a rash has not passed within 48 hours.",
+  "series": {
+    "cards": [
+      [
+        "Course",
+        "Once a week, with the number of treatments following the manufacturer. It can be combined with 9.9 in the same treatment. The plan is in 9.13."
+      ],
+      [
+        "Records you must keep",
+        "The programme, the intensity, the paths, and a profile photo in the same lighting and the same head position."
+      ]
+    ],
+    "why": "<b>Why a profile:</b> the jawline shows best from the side. In a photo from the front the change is barely visible."
+  },
+  "tip": "In a profile photo the client lowers or raises her chin without noticing, and that changes the jawline more than any treatment. Ask her to look at a fixed point on the wall at eye level.",
+  "glossary": [
+    [
+      "microcurrent",
+      "A very weak current, barely felt, that passes between two probes or two gloves. It is meant to improve the look of firmness and tone in the face without contracting the muscles."
+    ],
+    [
+      "thyroid gland",
+      "A gland at the front of the neck, below the Adam's apple. Do not pass current or heat over it."
+    ],
+    [
+      "conductive gel",
+      "A water-based gel that carries the current from the device to the skin. When it dries, the current cuts out and the client feels tingling."
+    ]
+  ],
+  "purpose": "To gently improve the definition of the jawline and the look of the sides of the neck with microcurrent, without touching the midline and the thyroid area.",
+  "sources": [
+    "Protocol card and user guide from a microcurrent device manufacturer: gliding paths and contraindications",
+    "A technical training booklet from a professional skincare brand on salon devices: electrical contraindications and order of work",
+    "California cosmetology board bulletin on devices in skin treatments: no visible muscle contraction",
+    "Trivedi et al. 2017, Dermatologic treatments in pregnancy and lactation (PMC5418954), and a review of aesthetic treatments in pregnancy (PMC9364454)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "25–35 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only, no heat"
+    ],
+    [
+      "Skin types",
+      "All skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "Once a week in a course"
+    ],
+    [
+      "Level",
+      "Advanced, with microcurrent training"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Gliding over the midline of the neck",
+      "Only at the sides. Mark the boundary for yourself before the gel."
+    ],
+    [
+      "A profile photo at a different angle every time",
+      "The same position, the same lighting, eyes on a fixed point."
+    ],
+    [
+      "Gel that has dried",
+      "Add gel to each area before you start on it. Sudden tingling is usually dry gel."
+    ],
+    [
+      "Raising the intensity until the muscle jumps",
+      "No visible contraction. If there is one, turn it down."
+    ],
+    [
+      "Oil or an oily serum under the gel",
+      "Only a water-based serum. Oil blocks the current."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I am working on the jawline and the sides of the neck, not the front. If you feel anything in your throat, tell me straight away.\""
+    ],
+    [
+      "During",
+      "\"Now the other side.\""
+    ],
+    [
+      "After",
+      "\"Sunscreen on your neck too, every morning.\""
+    ]
+  ]
+}

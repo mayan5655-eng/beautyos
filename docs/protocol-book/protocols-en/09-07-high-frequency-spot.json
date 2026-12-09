@@ -1,0 +1,308 @@
+{
+  "id": "09-07-high-frequency-spot",
+  "chapter": 9,
+  "chapterTitle": "Devices: currents (galvanic, high frequency, microcurrent, RF)",
+  "number": "9.7",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Spot high frequency for a single spot",
+  "subtitle": "A short spark from a small electrode on a single spot only. Not over the whole face, not on a deep lump, and not on a mole.",
+  "tags": [
+    "Depth: skin surface only",
+    "2–5 minutes as a stage",
+    "A single spot",
+    "As needed"
+  ],
+  "what": {
+    "text": "The device has a handle and gas-filled glass electrodes. When the current passes through the glass, the gas glows violet or orange, and mild warmth and [[ozone]] form on the skin (the professional term is [[high frequency]]). In this method you lift the glass a tiny distance from the skin, so a small spark jumps across ([[sparking]]), and you hold it over the spot for a brief moment only.",
+    "why": "<b>What is known:</b> the heat and the ozone dry the head of the spot, and many therapists describe it looking smaller and less red the same day. There is no strong research evidence for this. It does not treat the acne itself, only the spot in front of you."
+  },
+  "suits": [
+    "A single superficial spot with a white or red head, at the end of a cleansing facial",
+    "A few individual spots, not a widespread breakout",
+    "A spot before an event, as part of a treatment (9.14 or 3.1)"
+  ],
+  "contra": {
+    "items": [
+      "A pacemaker, defibrillator or any implanted electronic device (insulin pump, nerve stimulator): the current can disrupt how it works. She has manual treatment only",
+      "Metal in the body in the treatment area (screws, plates or metal implants in the face and jaw, a fixed brace on the teeth): metal concentrates the current and can heat up and burn",
+      "Epilepsy or a history of seizures: electrical stimulation can trigger a seizure",
+      "Pregnancy and breastfeeding: no treatment with current. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Heart disease or uncontrolled high blood pressure: do not pass current through the body",
+      "Active cancer, or recent chemotherapy or radiotherapy: no device treatment",
+      "Reduced sensation in the area (for example diabetes with nerve damage): she will not feel if something is burning",
+      "An open wound, infection, rash or active herpes in the area: the current irritates and spreads it",
+      "[[rosacea]] or prominent dilated capillaries: the heat and the spark increase redness",
+      "[[isotretinoin]] (acne tablets) in the last six months: the skin is too thin and dry",
+      "A deep, painful lump ([[cysts]]) or severe, widespread [[inflammatory acne]]: do not treat, and refer to a dermatologist",
+      "A mole, a wart or a spot you cannot identify: do not touch it with the device"
+    ],
+    "why": "<b>Why:</b> electric current passes through the body, not only through the skin. It disrupts implanted devices, concentrates in metal, and can trigger a seizure in someone prone to them. In pregnancy you do no device treatment at all: there is no proof of harm, but there is no proof of safety either. High frequency also involves a spark and heat, so you do not work near products containing alcohol, which can catch fire. You do not use high frequency on a mole or a wart, because that is lesion removal, not a cosmetic treatment.",
+    "adapt": [
+      "Asthma made worse by strong smells: ventilate well, work for a short time, and stop if there is coughing or shortness of breath. [[ozone]] irritates the airways",
+      "Darker skin ([[Fitzpatrick scale]] IV–VI) or a first time on the device: work in the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "The spark is stronger than the usual method, so the group matters especially here. Decide by the [[Fitzpatrick scale]] and the client's tendency to mark after spots. When in doubt, the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), skin that marks after every spot, thin skin, a first time.",
+      "m": "Fair to medium skin with no tendency to mark.",
+      "r": "Thick, oily skin that has already had sparking with no mark."
+    },
+    "rows": [
+      [
+        "Intensity",
+        "The manufacturer's lowest",
+        "Low, following the manufacturer",
+        "Following the manufacturer"
+      ],
+      [
+        "Time on each spot",
+        "A very brief touch, once",
+        "Short, following the manufacturer",
+        "Short, following the manufacturer"
+      ],
+      [
+        "Number of spots",
+        "Very few, only the prominent ones",
+        "Few, following your training",
+        "Few, following your training"
+      ],
+      [
+        "A red spot with no head",
+        "No sparking",
+        "A brief touch",
+        "A brief touch"
+      ],
+      [
+        "Afterwards",
+        "Cool compress and calming mask",
+        "Calming mask",
+        "Mask for the skin type"
+      ]
+    ],
+    "why": "<b>Why:</b> on darker skin every spot already risks a mark, and concentrated heat adds to the risk ([[PIH]]). So you shorten the time, limit the number, and leave out spots with no head. The exact settings always follow the manufacturer and your training."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before",
+        "Look at the spot in good light and decide: a superficial spot is suitable, a deep lump is not."
+      ],
+      [
+        "Equipment",
+        "A sparking electrode (fine tip), checked and intact. No open toner containing alcohol in the room."
+      ]
+    ],
+    "why": "<b>Why look first:</b> what looks like a spot can be a deep lump, a mole or a wart. In those cases the spark does not help and can do harm."
+  },
+  "equipment": [
+    "High-frequency device with a sparking electrode (fine tip)",
+    "Magnifying lamp",
+    "Alcohol-free antiseptic, gauze, gloves",
+    "Cool compress, calming mask, moisturiser, SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "devices"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and consent",
+      "text": "The client fills in the {{form:general}} and the {{form:devices}}. You fill in the {{form:skin-assessment}} and go through the \"when not to treat\" list together, question by question: pacemaker, metal in the body, epilepsy, pregnancy and breastfeeding. The client signs the {{form:treatment-consent}}.",
+      "why": "<b>Why every time:</b> a pacemaker, a pregnancy or an operation with screws can appear between one treatment and the next. A regular client will not always mention it herself.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "She has a pacemaker or an implanted device, she is pregnant or breastfeeding, or she is not sure whether she has metal in her body."
+    },
+    {
+      "title": "No metal",
+      "text": "The client takes off earrings, necklaces, piercings and hair clips, and you take off rings and your watch. Hair tied back with a headband. She does not touch any metal part of the couch or chair.",
+      "why": "<b>Why:</b> metal draws the current towards it. An earring or ring near the area can heat up or give a small electric sting.",
+      "check": "Neither of you is wearing jewellery, and the hair is covered.",
+      "stop": "A piercing that will not come out: do not work in its area."
+    },
+    {
+      "title": "Cleansing and drying",
+      "text": "Remove make-up and cleanse with a water-based cleanser, with no oil. Remove all residue and pat dry gently.",
+      "why": "<b>Why no oil:</b> oil and silicone block the current. The work is uneven, and where the current does pass, it concentrates.",
+      "check": "The skin is completely clean, with no film of oil and no make-up residue.",
+      "stop": "After cleansing you find a wound, a rash or a mole that has changed: do not treat the area, and refer to a doctor."
+    },
+    {
+      "title": "Choosing the spots",
+      "text": "Check under the magnifying lamp. Mark on the form the superficial spots that are suitable, following the table.",
+      "why": "<b>Why choose:</b> sparking every red patch on the face is already a general treatment at high intensity. Choose only what is genuinely suitable.",
+      "check": "The spots are superficial and individual.",
+      "stop": "A deep, painful lump, a mole, a wart or an unclear spot: do not touch it, and refer."
+    },
+    {
+      "title": "Checking the device",
+      "text": "Check that the cable and handle are intact, the electrodes are clean and disinfected, and the intensity is at zero before you switch on. Check that the glass electrode is intact, with no crack, and that it sits fully in the handle. Choose the settings following the manufacturer's instructions and your training, and at the first treatment start from the lowest.",
+      "why": "<b>Why intensity at zero:</b> switching on at high intensity when the electrode is already on the skin gives a small electric shock, and the client will be startled and lose trust in the treatment.",
+      "check": "The device works properly and the intensity is at zero.",
+      "stop": "A damaged cable, a cracked electrode or a device that heats up: do not use it."
+    },
+    {
+      "title": "A short spark",
+      "text": "Switch on in order: finger on the glass, tip on the skin, finger off, intensity. Over the spot, lift the tip a tiny distance so a spark jumps across, for a short time only. Bring it back into contact before you move to the next spot. At the end, turn the intensity down to zero and only then lift the electrode.",
+      "why": "<b>Why short:</b> the spark concentrates a lot of heat on a small point. A moment too long leaves a small burn, and on darker skin a mark.",
+      "check": "The head of the spot looks drier, with no redness around it.",
+      "stop": "The surrounding skin reddens, turns white or hurts: stop."
+    },
+    {
+      "title": "Calming",
+      "text": "A cool compress on the area, followed by a calming mask.",
+      "why": "<b>Why:</b> the cold reduces the redness around the spot and calms the skin after the heat.",
+      "check": "The redness is fading.",
+      "stop": "Burning under the mask: remove at once."
+    },
+    {
+      "title": "Finish: moisture and protection",
+      "text": "Remove any product residue, and apply a calming serum, moisturiser and sunscreen SPF 30 or higher.",
+      "why": "<b>Why protection:</b> after any device work the skin is a little more sensitive, and any sun mark in the next few days will stand out.",
+      "check": "The skin is calm, and the client knows what to do at home."
+    },
+    {
+      "title": "Cleaning the device and records",
+      "text": "Switch off the device. Clean and disinfect the glass electrodes (wipe them with alcohol and wait for them to dry, never while they are on the client) and the handle following the manufacturer's instructions. Write on the client's record card: which electrode, the areas, the time, the settings you chose and how the skin reacted.",
+      "why": "<b>Why keep records:</b> at the next treatment you will know where to carry on from, and if there is ever a complaint, your records protect you.",
+      "check": "The equipment is clean and ready for the next client, and the record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "Do not touch or squeeze the spots",
+      "The head may dry into a small crust: do not pick it",
+      "No heavy make-up on the area until tomorrow",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why not to pick:</b> the crust protects the skin underneath. Picking it off leaves a mark or a small scar."
+  },
+  "doctor": "A deep, painful lump, many spots that keep coming back, acne that leaves scars, or sudden acne in an adult woman with irregular periods or excess hair: refer to a dermatologist. Also a burn, a blister, or a mark that remains after the sparking.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "As needed, as part of a treatment. Not as a regular acne treatment."
+      ],
+      [
+        "Records you must keep",
+        "How many spots, where, the settings you chose, and how the area looks at the next treatment."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> if you see the spots coming back in the same places every time, that is a sign to treat the cause: regular cleansing, home care, or referral to a doctor."
+  },
+  "tip": "The client will want you to go over every spot. Limiting the number of spots is not being stingy: it is what stops her leaving with dark marks all over her face instead of a few spots.",
+  "glossary": [
+    [
+      "ozone",
+      "A gas created by the high-frequency spark, with a sharp, easily recognised smell. Considered antiseptic. Ventilate the room after the treatment."
+    ],
+    [
+      "high frequency",
+      "A fast alternating current that passes through a gas-filled glass electrode. It warms slightly, dries oil on the surface of the skin and creates ozone."
+    ],
+    [
+      "sparking",
+      "Lifting the glass electrode a tiny distance from the skin, so a small spark jumps across. Used on a single spot, for a very short time."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. It reacts strongly to heat, friction and irritation."
+    ],
+    [
+      "isotretinoin",
+      "A prescription medicine for severe acne. It thins the skin and slows healing for up to six months after stopping."
+    ],
+    [
+      "cysts",
+      "Deep, painful lumps under the skin in severe acne. Do not squeeze them. They are for a dermatologist to treat."
+    ],
+    [
+      "inflammatory acne",
+      "Red, swollen or pus-filled spots, as opposed to blackheads and whiteheads only."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns. It helps predict the risk of marks."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ]
+  ],
+  "purpose": "To dry and calm a single superficial spot with a short spark, without harming the skin around it.",
+  "sources": [
+    "Operating manuals from high-frequency device manufacturers: glass electrodes, direct and indirect methods, sparking (background research, no wording copied)",
+    "A technical training booklet from a professional skincare brand on salon devices: electrical contraindications and order of work",
+    "DermNet and the American Academy of Dermatology: grades of acne and when to refer to a dermatologist",
+    "Ministry of Labour beauty therapy curriculum and practical exam guidelines (Israel): electrical devices",
+    "Trivedi et al. 2017, Dermatologic treatments in pregnancy and lactation (PMC5418954), and a review of aesthetic treatments in pregnancy (PMC9364454)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "2–5 minutes as a stage"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "A single spot, all skin types"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "As needed"
+    ],
+    [
+      "Level",
+      "Advanced, with high-frequency training"
+    ]
+  ],
+  "mistakes": [
+    [
+      "A long spark on a stubborn spot",
+      "A brief touch, once. Whatever has not changed, leave."
+    ],
+    [
+      "Sparking a deep lump",
+      "A deep, painful lump goes to a dermatologist."
+    ],
+    [
+      "Touching a mole or a wart",
+      "Do not touch a spot you cannot identify."
+    ],
+    [
+      "A toner containing alcohol before high frequency",
+      "Only water-based products, or dry gauze. Alcohol near a spark can catch fire."
+    ],
+    [
+      "Switching on at intensity with the electrode in the air",
+      "Finger on the glass, on the skin, finger off, and only then intensity."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I will touch only these spots with the device. You will feel a small spark, like static electricity.\""
+    ],
+    [
+      "During",
+      "\"One more, and we are done.\""
+    ],
+    [
+      "After",
+      "\"If a small crust forms, do not pick it. It will fall off by itself.\""
+    ]
+  ]
+}

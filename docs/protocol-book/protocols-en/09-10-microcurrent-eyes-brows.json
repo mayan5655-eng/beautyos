@@ -1,0 +1,300 @@
+{
+  "id": "09-10-microcurrent-eyes-brows",
+  "chapter": 9,
+  "chapterTitle": "Devices: currents (galvanic, high frequency, microcurrent, RF)",
+  "number": "9.10",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Microcurrent for the eyes and brows",
+  "subtitle": "Work on the brow and the bone beneath it to improve the look of a heavy upper eyelid, without touching the eyelid itself. Short glides and hold points.",
+  "tags": [
+    "Depth: skin surface only, no heat",
+    "20–30 minutes",
+    "Brow and eye area",
+    "Course"
+  ],
+  "what": {
+    "text": "This is the same [[microcurrent]] as in 9.9, with small probes and work only around the eye: along the brow and on the [[orbital bone]]. On the brow you lift towards the hairline and hold the probes still for a moment at a few points (the professional term is a [[hold point]]). The eyelid itself is not treated.",
+    "why": "<b>Why not on the eyelid:</b> the skin there is the thinnest on the body, and the eye is underneath. The look of a heavy upper eyelid improves through the brow and the forehead above it. The change is gentle and temporary, and builds up over a course."
+  },
+  "suits": [
+    "A brow that has dropped slightly and an upper eyelid that looks heavy",
+    "Fine lines at the corner of the eye",
+    "Tired skin around the eyes",
+    "An add-on to treatment 9.9 or to a facial"
+  ],
+  "contra": {
+    "items": [
+      "A pacemaker, defibrillator or any implanted electronic device (insulin pump, nerve stimulator): the current can disrupt how it works. She has manual treatment only",
+      "Metal in the body in the treatment area (screws, plates or metal implants in the face and jaw, a fixed brace on the teeth): metal concentrates the current and can heat up and burn",
+      "Epilepsy or a history of seizures: electrical stimulation can trigger a seizure",
+      "Pregnancy and breastfeeding: no treatment with current. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Heart disease or uncontrolled high blood pressure: do not pass current through the body",
+      "Active cancer, or recent chemotherapy or radiotherapy: no device treatment",
+      "Reduced sensation in the area (for example diabetes with nerve damage): she will not feel if something is burning",
+      "An open wound, infection, rash or active herpes in the area: the current irritates and spreads it",
+      "Under 18: device manufacturers do not approve it",
+      "Thrombosis (a blood clot), an inflamed vein or a clotting disorder: do not pass current through the body",
+      "Surgery in the area that has not yet healed, or fillers or muscle-relaxing injections in the area in the last two weeks: do not work on the area",
+      "A red or watering eye, inflammation or a stye (a lump on the eyelid): do not work near the eye",
+      "Eye or eyelid surgery in the last six months",
+      "Thread lifts in the face, especially gold threads: do not work on the area",
+      "Facial nerve palsy (Bell's palsy) or sudden weakness on one side of the face: do not treat, and refer to a doctor",
+      "An eyelid that has drooped on one side, a droop that appeared suddenly, or an eyelid that covers the pupil: do not treat, and refer to an eye specialist"
+    ],
+    "why": "<b>Why:</b> electric current passes through the body, not only through the skin. It disrupts implanted devices, concentrates in metal, and can trigger a seizure in someone prone to them. In pregnancy you do no device treatment at all: there is no proof of harm, but there is no proof of safety either. Microcurrent is very weak and barely felt, and that is exactly why it is easy to forget that it is a real electric current.",
+    "adapt": [
+      "Sensitive, thin or very mature skin: work in the stricter column",
+      "Metal fillings or crowns in the teeth: some clients feel a metallic taste or a tingle in their teeth. Lower the intensity",
+      "Contact lenses: take them out before the treatment",
+      "A lash lift or brow tint in the same week: work gently and do not hold on the brow"
+    ]
+  },
+  "adjust": {
+    "intro": "Around the eye everyone starts with caution. Decide the group by the thickness of the skin, age and how the client feels, based on the {{form:skin-assessment}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "Thin, sensitive or very mature skin, a client who feels every tingle, a first time on the device.",
+      "m": "Normal skin with mild laxity that has already had microcurrent with no reaction.",
+      "r": "Thick skin, a client who has had a course and feels comfortable with the device."
+    },
+    "rows": [
+      [
+        "Intensity at the first treatment",
+        "The manufacturer's lowest",
+        "Low, following the manufacturer",
+        "Following the manufacturer"
+      ],
+      [
+        "A visible muscle contraction",
+        "Not allowed",
+        "Not allowed",
+        "Not allowed"
+      ],
+      [
+        "Under the eye",
+        "Do not work there",
+        "Only on the bone, a gentle glide",
+        "Only on the bone, a gentle glide"
+      ],
+      [
+        "[[hold point]] on the brow",
+        "None, gliding only",
+        "Following the manufacturer",
+        "Following the manufacturer"
+      ],
+      [
+        "Amount of gel near the eye",
+        "Thin, away from the lashes",
+        "Thin, away from the lashes",
+        "Thin, away from the lashes"
+      ],
+      [
+        "Interval in the course",
+        "Once a week",
+        "Once a week, following the manufacturer",
+        "Once a week, following the manufacturer"
+      ]
+    ],
+    "why": "<b>Why:</b> on thin skin the current is felt more, and tingling gets in the way of relaxation. In no column is there a visible muscle contraction: cosmetic microcurrent works below that threshold, and a contraction is a sign that the intensity is too high. The exact settings always follow the manufacturer and your training. Near the eye there is also a risk of gel running in, so the gel is thin in every column."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask about a pacemaker, metal, epilepsy, pregnancy, eye surgery and injections around the eye. Ask her to arrive without contact lenses."
+      ],
+      [
+        "Equipment",
+        "Small, clean probes for the eye area. Damp pads for removing gel near the lashes."
+      ]
+    ],
+    "why": "<b>Why no lenses:</b> if gel or serum reaches the eye, it gets trapped under the lens and irritates."
+  },
+  "equipment": [
+    "Microcurrent device with small probes for the eye area",
+    "Water-based conductive gel",
+    "Gentle eye make-up remover, damp pads",
+    "Water-based eye serum, eye cream, SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "devices"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and consent",
+      "text": "The client fills in the {{form:general}} and the {{form:devices}}. You fill in the {{form:skin-assessment}} and go through the \"when not to treat\" list together, question by question: pacemaker, metal in the body, epilepsy, pregnancy and breastfeeding. The client signs the {{form:treatment-consent}}.",
+      "why": "<b>Why every time:</b> a pacemaker, a pregnancy or an operation with screws can appear between one treatment and the next. A regular client will not always mention it herself.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "She has a pacemaker or an implanted device, she is pregnant or breastfeeding, or she is not sure whether she has metal in her body."
+    },
+    {
+      "title": "No metal",
+      "text": "The client takes off earrings, necklaces, piercings and hair clips, and you take off rings and your watch. Hair tied back with a headband. Contact lenses out.",
+      "why": "<b>Why:</b> metal draws the current towards it. An earring or ring near the area can heat up or give a small electric sting.",
+      "check": "Neither of you is wearing jewellery, and the hair is covered.",
+      "stop": "A piercing that will not come out: do not work in its area."
+    },
+    {
+      "title": "Removing eye make-up",
+      "text": "Remove eye and brow make-up with a damp pad, pressing and gliding outwards, and pat dry gently. Apply a little water-based eye serum.",
+      "why": "<b>Why:</b> mascara and pencil residue block the current and get into the eye when the gel mixes with them.",
+      "check": "The brows and lashes are clean.",
+      "stop": "The eye is red, watering or swollen: do not work near the eye today."
+    },
+    {
+      "title": "Checking the device",
+      "text": "Check that the cable and handle are intact, the electrodes are clean and disinfected, and the intensity is at zero before you switch on. Check that the probes are clean and that the programme you chose is the facial one. Choose the settings following the manufacturer's instructions and your training, and at the first treatment start from the lowest.",
+      "why": "<b>Why intensity at zero:</b> switching on at high intensity when the electrode is already on the skin gives a small electric shock, and the client will be startled and lose trust in the treatment.",
+      "check": "The device works properly and the intensity is at zero.",
+      "stop": "A damaged cable, a cracked electrode or a device that heats up: do not use it."
+    },
+    {
+      "title": "A thin layer of gel",
+      "text": "Apply [[conductive gel]] to the brow and the bone beneath it, in a thin layer, away from the lashes. The client closes her eyes.",
+      "why": "<b>Why thin here:</b> near the eye, thick gel runs into the lashes and the eye. Add a little at a time instead of one thick layer.",
+      "check": "The gel does not touch the lashes.",
+      "stop": "Gel has got into the eye: rinse with clean water and stop."
+    },
+    {
+      "title": "The brow",
+      "text": "Place the probes and only then switch on. Glide slowly along the brow, from the inner end to the tail, and from there upwards towards the hairline. At the [[hold point]] the manufacturer marks at the tail of the brow, hold for a moment and lift gently. One side and then the other.",
+      "why": "<b>Why through the brow:</b> the look of the upper eyelid depends on the height of the brow and the forehead above it, so you work there and not on the eyelid. The change, if there is one, is gentle and temporary.",
+      "check": "The probes are on the brow and the bone, not on the eyelid.",
+      "stop": "The client sees flashes of light, or the brow visibly contracts: lower the intensity."
+    },
+    {
+      "title": "Under the eye, on the bone only",
+      "text": "In the standard and less strict columns: a gentle glide on the [[orbital bone]] under the eye, from the nose towards the temple. Do not press and do not go onto the lower eyelid. In the stricter column, skip it.",
+      "why": "<b>Why on the bone:</b> the bone supports the probe, so it does not press on the eye.",
+      "check": "The probe stays on the bone.",
+      "stop": "Tingling, tears or flashes: stop in that area."
+    },
+    {
+      "title": "Removal and moisture",
+      "text": "Remove the gel with a damp pad from the outside inwards, without pulling the skin. Pat in eye cream with your ring finger, and apply sunscreen.",
+      "why": "<b>Why no pulling:</b> the skin here stretches easily, and repeated pulling is one of the causes of fine lines.",
+      "check": "No gel is left in the lashes, and the eyes are not irritated."
+    },
+    {
+      "title": "Cleaning the device and records",
+      "text": "Switch off the device. Clean and disinfect the probes and cables following the manufacturer's instructions. Write on the client's record card: the programme, the intensity you chose, the areas, the number of repetitions and how the skin reacted.",
+      "why": "<b>Why keep records:</b> at the next treatment you will know where to carry on from, and if there is ever a complaint, your records protect you.",
+      "check": "The equipment is clean and ready for the next client, and the record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "She can wear make-up, but eye make-up only if the eye is not irritated",
+      "Do not rub the eyes",
+      "Eye cream morning and evening, and sunscreen"
+    ],
+    "why": "<b>Why:</b> the eye area reacts quickly to irritation. Rubbing and mascara on an irritated eye make the redness last longer."
+  },
+  "doctor": "A red, painful or watering eye that has not settled within a few hours, blurred vision, or swelling of the eyelid that has not gone down within 24 hours: refer to an eye specialist. An eyelid drooping on one side or a sudden droop: refer to an eye specialist. Also dizziness or weakness during the treatment: stop and get medical help (call 999 in an emergency).",
+  "series": {
+    "cards": [
+      [
+        "Course",
+        "With 9.9 or on its own, once a week, with the number of treatments following the manufacturer. The plan is in 9.13."
+      ],
+      [
+        "Records you must keep",
+        "The programme, the intensity, the hold points, and a photo with the eyes open in the same lighting."
+      ]
+    ],
+    "why": "<b>Why a photo with the eyes open:</b> this shows the height of the brow and the upper eyelid the way the client sees them in the mirror."
+  },
+  "tip": "Photograph the client looking straight ahead, without raising her brows. Clients raise their brows without realising in front of the camera, and then there is no comparison.",
+  "glossary": [
+    [
+      "microcurrent",
+      "A very weak current, barely felt, that passes between two probes or two gloves. It is meant to improve the look of firmness and tone in the face without contracting the muscles."
+    ],
+    [
+      "orbital bone",
+      "The bone that surrounds the eye. Work only on it, never on the eyelid itself."
+    ],
+    [
+      "hold point",
+      "A place where you hold the probes still for a moment, following the manufacturer's instructions, instead of gliding."
+    ],
+    [
+      "conductive gel",
+      "A water-based gel that carries the current from the device to the skin. When it dries, the current cuts out and the client feels tingling."
+    ]
+  ],
+  "purpose": "To gently improve the look of the brow and upper eyelid with microcurrent work on the brow and the orbital bone, without touching the eyelid.",
+  "sources": [
+    "Protocol card and user guide from a microcurrent device manufacturer: gliding paths and contraindications",
+    "User guide from a manufacturer of salon microcurrent and LED devices: probes, conductive gloves, hold points",
+    "A technical training booklet from a professional skincare brand on salon devices: electrical contraindications and order of work",
+    "California cosmetology board bulletin on devices in skin treatments: no visible muscle contraction",
+    "Trivedi et al. 2017, Dermatologic treatments in pregnancy and lactation (PMC5418954), and a review of aesthetic treatments in pregnancy (PMC9364454)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "20–30 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only, no heat"
+    ],
+    [
+      "Skin types",
+      "All, thin skin in the stricter column"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "Once a week in a course"
+    ],
+    [
+      "Level",
+      "Advanced, with microcurrent training"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Working on the eyelid",
+      "Only on the brow and the bone."
+    ],
+    [
+      "Thick gel near the lashes",
+      "A thin layer, adding a little at a time."
+    ],
+    [
+      "Raising the intensity until the muscle jumps",
+      "No visible contraction. If there is one, turn it down."
+    ],
+    [
+      "Oil or an oily serum under the gel",
+      "Only a water-based serum. Oil blocks the current."
+    ],
+    [
+      "Skipping the pacemaker question with a regular client",
+      "Ask at every treatment. Things change."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Close your eyes and keep them closed. If you see a flash of light or feel tingling, tell me.\""
+    ],
+    [
+      "During",
+      "\"Now the other side.\""
+    ],
+    [
+      "After",
+      "\"Do not rub your eyes today. Eye cream morning and evening.\""
+    ]
+  ]
+}

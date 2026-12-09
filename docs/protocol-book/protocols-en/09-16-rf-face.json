@@ -1,0 +1,329 @@
+{
+  "id": "09-16-rf-face",
+  "chapter": 9,
+  "chapterTitle": "Devices: currents (galvanic, high frequency, microcurrent, RF)",
+  "number": "9.16",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Cosmetic RF for the face",
+  "subtitle": "Gentle heating of the layer beneath the skin surface with radio waves, with an electrode that keeps moving the whole time, up to a pleasant warmth as the client reports it. For mild laxity.",
+  "tags": [
+    "Depth: heating beneath the surface",
+    "45–60 minutes",
+    "Mild laxity, darker skin in the stricter column",
+    "Course"
+  ],
+  "what": {
+    "text": "An [[RF]] device passes electrical energy through the skin, and it heats the [[dermis]], the layer beneath the skin surface. The heat makes [[collagen]] contract slightly and encourages the skin to build new collagen over time. You work over gel, with an electrode that keeps moving the whole time.",
+    "why": "<b>What is known:</b> the improvement in elasticity and in the look of laxity is moderate and gradual, and builds up over a course. This is not the result of surgery. The main risk is a burn, so the whole protocol is built around constant movement and the client's feedback."
+  },
+  "suits": [
+    "Mild, early laxity in the cheeks and along the jawline",
+    "Skin that has started to lose elasticity, without deep folds",
+    "A client who is ready for a course and understands that the change is moderate",
+    "Darker skin only in the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "A pacemaker, defibrillator or any implanted electronic device (insulin pump, nerve stimulator): the current can disrupt how it works. She has manual treatment only",
+      "Metal in the body in the treatment area (screws, plates or metal implants in the face and jaw, fixed orthodontic braces): metal concentrates the current and can heat up and burn",
+      "Epilepsy or a history of seizures: electrical stimulation can trigger a seizure",
+      "Pregnancy and breastfeeding: no treatment with current. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Heart disease or high blood pressure that is not under control: no current through the body",
+      "Active cancer, or recent chemotherapy or radiotherapy: no device treatment",
+      "Reduced sensation in the area (for example diabetes with nerve damage): she will not feel if something is burning",
+      "An open wound, infection, rash or active herpes in the area: the current irritates and spreads it",
+      "Under 18, or [[isotretinoin]] (acne tablets) in the last six months: no heating. After isotretinoin the skin is fragile and heals slowly, and under 18 the manufacturers do not approve it",
+      "Fillers or thread lifts in the area, or she does not know what was injected and when: do not heat the area",
+      "Active autoimmune disease, vascular disease or uncontrolled diabetes: healing and sensation are impaired",
+      "Irritated skin, active [[rosacea]], prominent broken capillaries, sunburn or a fresh tan: heat makes it worse",
+      "Allergy to glycerin or another ingredient in the gel: ask the manufacturer for the ingredient list"
+    ],
+    "why": "<b>Why:</b> electrical current passes through the body, not only through the skin. It disrupts implanted devices, concentrates in metal, and can trigger a seizure in someone prone to them. In pregnancy there is no device treatment at all, even though there is no proof of harm, because there is no proof of safety either. RF also involves heat, and all of its safety rests on what the client feels. A client who cannot feel properly in the area, or who has foreign material under the skin, cannot report dangerous heat in time.",
+    "adapt": [
+      "Darker skin ([[Fitzpatrick scale]] IV–VI): treat in the stricter column. Built-up heat triggers dark marks ([[PIH]])",
+      "A few metal fillings: work per the manufacturer, and if the client feels heat in her teeth, move away. Metal implants and bridges count as metal in the area",
+      "First time on the device: stricter column, and a test on a small area"
+    ]
+  },
+  "adjust": {
+    "intro": "With RF skin tone matters especially, because the heat is the irritant. Decide on the group by the [[Fitzpatrick scale]], the thickness of the skin and the {{form:skin-assessment}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI) or skin prone to marks, thin skin, an older client with very thin skin, first time on the device.",
+      "m": "Fair to medium skin (Fitzpatrick I–III) with mild laxity that has already had RF with no reaction.",
+      "r": "Thick skin, fair to medium, that has had several treatments with no reaction at all."
+    },
+    "rows": [
+      [
+        "Intensity at the first treatment",
+        "The manufacturer's lowest",
+        "Low, per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "The warmth at which you stop",
+        "Gentle warmth, no more",
+        "Pleasant, even warmth",
+        "Pleasant, even warmth, no more"
+      ],
+      [
+        "Test on a small area",
+        "At every first treatment and at every change",
+        "At the first treatment",
+        "At the first treatment"
+      ],
+      [
+        "Cooling afterwards",
+        "Cool compress, always",
+        "As needed",
+        "As needed"
+      ],
+      [
+        "Season",
+        "Autumn and winter preferred",
+        "All year with SPF",
+        "All year with SPF"
+      ],
+      [
+        "Interval in the course",
+        "Once a week, per the manufacturer",
+        "Once a week, per the manufacturer",
+        "Once a week, per the manufacturer"
+      ]
+    ],
+    "why": "<b>Why:</b> in darker skin heat stimulates the pigment cells, and a dark mark ([[PIH]]) can last for months. In thin skin the heat reaches the surface faster. So in the stricter column you stop at gentle warmth and always cool. In every column you never go beyond \"warm and pleasant\". The exact settings always follow the manufacturer and your training."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before you buy or operate a device",
+        "Check whether it is registered as a medical device ([[medical device registration]]). If it is, use it only for its intended purpose and under the conditions of its registration, including who may operate it. Only RF that works on top of the skin and does not penetrate it."
+      ],
+      [
+        "When booking",
+        "Ask about a pacemaker, metal in the body and in the teeth, epilepsy, pregnancy, injections and threads, and diabetes."
+      ]
+    ],
+    "why": "<b>Why check the registration:</b> many RF devices are registered as medical equipment. Operating one outside the terms of its registration exposes you to liability, even if the treatment went well."
+  },
+  "equipment": [
+    "Cosmetic RF device for the face, with the electrode the manufacturer approves for the face",
+    "The manufacturer's coupling gel",
+    "Cleanser, damp pads, towels",
+    "Cool compress, calming serum, moisturiser, SPF 50"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "devices"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and consent",
+      "text": "The client fills in the {{form:general}} and the {{form:devices}}. You complete the {{form:skin-assessment}} and go through the \"when not to treat\" list together, question by question: pacemaker, metal in the body, epilepsy, pregnancy and breastfeeding. The client signs the {{form:treatment-consent}}.",
+      "why": "<b>Why every time:</b> a pacemaker, a pregnancy or surgery with screws can appear between one treatment and the next. A regular client will not always mention it herself.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "She has a pacemaker or an implanted device, she is pregnant or breastfeeding, or she is not sure about metal in the body."
+    },
+    {
+      "title": "No metal",
+      "text": "The client takes off earrings, necklaces, piercings and hair clips, and you take off rings and your watch. Hair tied back with a headband.",
+      "why": "<b>Why:</b> metal attracts the current. An earring or ring near the area can heat up or give an electrical sting.",
+      "check": "No jewellery on the client or on you, and the hair is covered.",
+      "stop": "A piercing that does not come out: do not work in its area."
+    },
+    {
+      "title": "Cleansing and drying",
+      "text": "Remove make-up and cleanse with a water-based, oil-free cleanser. Remove every trace and pat dry gently.",
+      "why": "<b>Why oil-free:</b> oil and silicone block the current. The work comes out uneven, and where the current does pass, it concentrates.",
+      "check": "The skin is completely clean, with no film of oil and no traces of make-up.",
+      "stop": "After cleansing you find a wound, a rash or a mole that has changed: do not treat the area, and refer to a doctor."
+    },
+    {
+      "title": "Checking the device",
+      "text": "Check that the cable and handle are intact, that the electrode is clean and disinfected with no scratch or crack, that the intensity is at zero before you switch on, and that the manufacturer's gel is to hand. Choose the settings according to the manufacturer's instructions and your training, and at a first treatment start from the lowest.",
+      "why": "<b>Why intensity at zero:</b> switching on at high intensity when the electrode is already on the skin gives a small electric shock, and the client will be startled and lose trust in the treatment.",
+      "check": "The device is working properly, the intensity is at zero.",
+      "stop": "A torn cable, a cracked electrode or a device that heats up: do not use it."
+    },
+    {
+      "title": "Coupling gel",
+      "text": "Apply a thin, even layer of the manufacturer's [[coupling gel]] to the area you are about to work on.",
+      "why": "<b>Why the manufacturer's gel:</b> it is designed to carry the energy evenly. Another gel, or a patch with no gel, creates hot spots.",
+      "check": "A thin, even layer, with no dry patches.",
+      "stop": "Itching or redness from the gel: remove it and do not continue."
+    },
+    {
+      "title": "Test on a small area",
+      "text": "At the lowest intensity, work on a small area near the jawline and ask what she feels. Wait a moment and look at the skin.",
+      "why": "<b>Why:</b> this way you learn how her skin responds and how she describes heat, before you work on the whole face.",
+      "check": "Even pink, and the client describes a pleasant warmth.",
+      "stop": "A white patch, strong redness, burning or swelling: do not continue today."
+    },
+    {
+      "title": "Working in constant motion",
+      "text": "Place the electrode in full contact and only then switch on. Keep it moving the whole time, in the movements the manufacturer specifies, and never stop in one spot. Work in small areas, from the centre outwards and from the bottom upwards: chin, jawline, cheek, forehead. Not on the eyelids, not on the lips and not on the gland at the front of the neck. Ask every few moments: \"Pleasant, warm, or too hot?\" When the area reaches a pleasant, even warmth, move on to the next area. Switch off or lower per the manufacturer before you lift off.",
+      "why": "<b>Why in motion and by what she feels:</b> an electrode that stays in one spot builds up heat there until it burns. No number tells you when it is enough: the client is the thermometer, so you keep asking.",
+      "check": "Full contact, continuous movement, and the client answers \"pleasant\" or \"warm\".",
+      "stop": "\"Too hot\", a sharp prickle, or a white patch or strong redness: lift off the area at once and cool it.",
+      "illustration": "face-passes.svg"
+    },
+    {
+      "title": "Removing and cooling",
+      "text": "Remove the gel with damp pads, and place a cool compress following the table.",
+      "why": "<b>Why cooling:</b> heat keeps building up in the skin for a few minutes more. Cooling reduces the redness and shortens it.",
+      "check": "The skin is evenly pink, with no spots.",
+      "stop": "A white spot, a blister or redness in the shape of the electrode: cool it, record it and refer."
+    },
+    {
+      "title": "Finishing: moisture and protection",
+      "text": "Calming serum, moisturiser and SPF 50.",
+      "why": "<b>Why SPF 50:</b> after heating, the skin is more sensitive to the sun, and on darker skin, sun on heated skin is a recipe for a mark.",
+      "check": "The skin is calm, and the client knows what to do at home."
+    },
+    {
+      "title": "Cleaning the device and record keeping",
+      "text": "Switch the device off. Clean and disinfect the electrode and the cable according to the manufacturer's instructions. Record on the client record: the areas, the intensity you chose, how the client described the warmth in each area, and the skin's reaction.",
+      "why": "<b>Why record it:</b> at the next treatment you will know where to continue from, and if there is a complaint, the record protects you.",
+      "check": "The equipment is clean and ready for the next client, and the record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "Slight pinkness for up to about an hour is expected",
+      "24 hours: no sauna, very hot shower or strenuous exercise",
+      "Two days: no retinol, acids or home exfoliation",
+      "SPF 50 every morning",
+      "A mark, a blister or a painful spot: take a photo and call straight away"
+    ],
+    "why": "<b>Why no heat:</b> the skin has already been heated in the treatment. Sauna and exercise add heat on top of heat, and on darker skin that raises the risk of a mark."
+  },
+  "doctor": "A blister, a burn, a white or dark spot that remains, pain or swelling that is getting worse, or redness that has not passed within 48 hours. A small dip in the skin or a change in the shape of the area in the following days. Cool it, photograph it, record it and refer to a doctor.",
+  "series": {
+    "cards": [
+      [
+        "Course",
+        "Usually once a week, with the number of treatments per the manufacturer. Then maintenance. Planning and records as in 9.19."
+      ],
+      [
+        "Step up slowly",
+        "Change only one thing at each treatment, always per the manufacturer and your training."
+      ]
+    ],
+    "why": "<b>Why record how she described the warmth:</b> with RF no number tells you when it is enough. What the client felt in each area is the starting point for the next treatment."
+  },
+  "tip": "UK prerequisites: under England's proposed licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), radiofrequency treatments are expected to need medical oversight by a named regulated prescriber, as well as a practitioner licence and licensed premises. The scheme is not in force yet and has no start date, and a minimum client age of 18 has been proposed. Scotland, Wales and Northern Ireland have separate rules. Check the current position before you offer this treatment. A client who is too polite will not tell you she is too hot. At the first treatment, give her a fixed word for stopping (\"stop\"), and tell her she is not being a nuisance when she says it.",
+  "glossary": [
+    [
+      "RF",
+      "Radiofrequency: electrical energy that heats the second layer of the skin. The heat encourages collagen to contract and rebuild."
+    ],
+    [
+      "dermis",
+      "The second layer of the skin, beneath the top layer. This is where the collagen, blood vessels and nerves are."
+    ],
+    [
+      "collagen",
+      "A protein that gives the skin firmness and elasticity. With age and sun, the body makes less of it."
+    ],
+    [
+      "isotretinoin",
+      "A prescription medicine for severe acne. It thins the skin and slows healing for up to six months after stopping."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. It reacts strongly to heat, friction and irritation."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns. It helps predict the risk of marks."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ],
+    [
+      "medical device registration",
+      "Official registration of a device as a medical device. A registered device is operated only for the purpose and under the conditions stated in its registration."
+    ],
+    [
+      "coupling gel",
+      "A gel supplied by the manufacturer so that the energy reaches the skin evenly, without hot spots."
+    ]
+  ],
+  "purpose": "To gradually improve the look of mild laxity in the face with gentle cosmetic RF heating, over a course.",
+  "sources": [
+    "A review of non-invasive RF for skin rejuvenation (PMC4631236) and the American Academy of Dermatology page on skin laxity",
+    "Instructions for use from manufacturers of cosmetic RF devices: coupling gel, constant movement, heat by the client's report",
+    "A technical training booklet from a professional skincare brand on salon devices: electrical contraindications and order of work",
+    "Italian regulations on the list of devices permitted for beauty therapists (Decreto 206/2015)",
+    "German regulations on the cosmetic use of energy devices (NiSV)",
+    "Ministry of Health uniform specification for beauty treatment businesses (Israel, 2021) and the Medical Equipment Law (Israel, 2012)",
+    "Ministry of Labour beauty therapy curriculum and practical exam guidelines (Israel): electrical devices",
+    "Trivedi et al. 2017, Dermatologic treatments in pregnancy and lactation (PMC5418954), and a review of aesthetic treatments in pregnancy (PMC9364454)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45–60 minutes"
+    ],
+    [
+      "Depth",
+      "Heating beneath the surface"
+    ],
+    [
+      "Skin types",
+      "Mild laxity, darker skin in the stricter column"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "Once a week, as a course"
+    ],
+    [
+      "Level",
+      "Advanced, with RF training"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Stopping the electrode on one spot",
+      "Constant movement, the whole time."
+    ],
+    [
+      "Waiting for the client to say on her own that it is hot",
+      "Ask every few moments."
+    ],
+    [
+      "Gel that has dried out or is not the manufacturer's",
+      "A thin, even layer of the manufacturer's gel, topped up when needed."
+    ],
+    [
+      "Raising the intensity because \"she cannot feel anything\"",
+      "Step up only per the manufacturer, and by one level per treatment."
+    ],
+    [
+      "Treating over filler when you do not know when it was injected",
+      "If you do not know, do not heat the area."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"You will feel warmth that builds up slowly. I will keep asking: pleasant, warm, or too hot. If it is too hot, tell me straight away, you are not being a nuisance.\""
+    ],
+    [
+      "During",
+      "\"How is the warmth now?\""
+    ],
+    [
+      "After",
+      "\"Your skin is a little pink, and that passes within an hour. No sauna or exercise today, and sunscreen every morning.\""
+    ]
+  ]
+}
