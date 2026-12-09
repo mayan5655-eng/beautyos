@@ -61,3 +61,18 @@ Recheck after 13 Jan 2027:
   RF and plasma in amber, where cavitation and EMS land (22.4, 22.5), whether ultrasonic infusion and spicules count.
 - The minimum age for licensed procedures (13.3, 13.1, 13.2, 14.6, 25.11).
 - GB cosmetics annex: whether GB adopted the EU retinol 0.3% RE limit (not verified), and current salicylic/PPD entries.
+
+## Pilot (9 Dec 2026)
+Owner said "start". Three protocols translated to `protocols-en/` (3.1, 6.7, 17.1): same JSON shape, `"lang": "en-GB"`,
+no Hebrew left, markup and glossary links intact, UK adaptations listed in the session report (999 / A&E, petroleum jelly,
+consultation form, 6.7 UK prerequisites note in `tip`, 17.1 PPD/H2O2 2% limits). Open points for a UK reviewer: current GB
+annex for lash tint limits, "Level: Beginner" vs UK Level 2/3, salon vs clinic, Roaccutane brand name. The Hebrew 17.1 has an
+eyewash contradiction (equipment "open" vs glossary "sealed") to fix at source.
+
+Cost estimate for the rest (owner approval needed before any paid run):
+- Measured: one protocol is about 2,300 English words. Whole book: about 1.2 million English words (512 protocols, 22 foundations,
+  chapters, forms, tracking, book and web labels).
+- Machine translation through the Claude API, Opus 5.5 batch (half price), translate plus a second checking pass: roughly
+  100 to 150 USD. Inside Claude Code sessions instead: no API bill, but it uses her plan and takes several sessions.
+- Human review is the big cost: a full professional edit of 1.2M words is in the order of thousands of pounds (rough, not quoted).
+  Cheaper route: a UK Level 3 beauty therapist reviews the 108 licence/medical protocols and a sample of the rest.

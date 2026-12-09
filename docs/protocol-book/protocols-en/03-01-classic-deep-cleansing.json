@@ -1,0 +1,347 @@
+{
+  "id": "03-01-classic-deep-cleansing",
+  "chapter": 3,
+  "chapterTitle": "Classic facials",
+  "number": "3.1",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Classic deep-cleansing facial",
+  "subtitle": "The master template for every facial in the book: cleansing, softening, extractions, massage, mask and moisture. It suits almost every client, and it is the one full facial that is allowed in pregnancy and breastfeeding, following the stricter column.",
+  "tags": [
+    "Depth: skin surface only",
+    "60 minutes",
+    "All skin types",
+    "Once a month"
+  ],
+  "what": {
+    "text": "A deep cleanse clears dirt, make-up, excess oil and [[comedones]] (blocked pores) from the skin. You soften the skin with gentle warmth, ease out the blockages gently, and give the skin back moisture and calm with massage and a mask.",
+    "why": "<b>Why it works:</b> the skin replaces its top layer roughly once a month. A professional cleanse once a month removes what the skin cannot clear by itself, and massage brings blood to the surface and relaxes the muscles, so the skin looks fresh straight away."
+  },
+  "suits": [
+    "All skin types, including darker skin (types IV–VI on the [[Fitzpatrick scale]])",
+    "Oily or combination skin with blackheads and visible pores",
+    "Dry, tired skin, with the products adjusted",
+    "A client who is pregnant or breastfeeding (gently, following the adjustments below)",
+    "A new client: this is the best first treatment for getting to know her skin"
+  ],
+  "contra": {
+    "items": [
+      "An active herpes sore (cold sore on the lip): postpone until it has fully healed",
+      "Infected skin, an open wound or a rash you cannot identify: do not treat, and refer to a doctor",
+      "Fresh sunburn: postpone until the skin has settled",
+      "A mole or spot that has changed in shape, colour or size: do not touch it, and refer to a doctor"
+    ],
+    "why": "<b>Why:</b> extractions and massage open the skin and move bacteria from one area to another. On broken, infected or very thin skin this spreads the problem instead of solving it.",
+    "adapt": [
+      "Prescription acne tablets (isotretinoin) now or in the last six months: gentle treatment only, no extractions and no exfoliation. The skin is thin and injures easily",
+      "Severe inflamed acne with [[cysts]]: no extractions and no massage, only gentle cleansing and calming, and referral to a dermatologist",
+      "Pregnancy and breastfeeding, darker skin, sensitive skin or rosacea: work in the stricter column of the adjustment table"
+    ]
+  },
+  "adjust": {
+    "intro": "The classic facial is gentle, but even here some skin needs more care. First decide which group the client belongs to, using the [[Fitzpatrick scale]] and what you see in the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), thin or sensitive skin, [[rosacea]], skin that tends to mark after a spot, pregnancy and breastfeeding.",
+      "m": "Fair to medium skin (Fitzpatrick I–III) with no particular sensitivity.",
+      "r": "Thick, oily skin with many blackheads that has already had a deep cleanse with no unusual reaction."
+    },
+    "rows": [
+      [
+        "Steam or warmth",
+        "No steam. A lukewarm towel only, briefly",
+        "Steam from a distance, for a short time",
+        "Normal steam, as needed"
+      ],
+      [
+        "Extractions",
+        "Few, only ripe blackheads, with very gentle pressure",
+        "Only what comes out with gentle pressure",
+        "Thorough, up to 2 attempts per pore"
+      ],
+      [
+        "Extraction time",
+        "Up to 5 minutes",
+        "Up to 10 minutes",
+        "Up to 15 minutes"
+      ],
+      [
+        "Gentle exfoliation within the treatment",
+        "Gentle gommage only, no acid",
+        "Gommage or enzyme",
+        "Gommage or enzyme"
+      ],
+      [
+        "Massage pressure",
+        "Very light, no friction",
+        "Medium",
+        "Medium to deep"
+      ],
+      [
+        "Mask",
+        "Calming or alginate",
+        "By skin type",
+        "Oil-absorbing or purifying"
+      ],
+      [
+        "Interval between treatments",
+        "4–6 weeks",
+        "4 weeks",
+        "3–4 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> heat, pressure and friction all irritate the skin. On darker skin irritation can leave a dark mark ([[PIH]]), and on sensitive skin or rosacea it increases redness and visible capillaries. In pregnancy the skin is more sensitive and prone to pigmentation, so you work in the stricter column."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask the client to arrive without heavy make-up if possible, and not to have facial waxing in the two days before."
+      ],
+      [
+        "Before you start",
+        "The client fills in a consultation form. Go through it together and ask about pregnancy, medication and sensitivities."
+      ]
+    ],
+    "why": "<b>Why:</b> fresh waxing leaves the skin exposed, and some medicines (such as isotretinoin) change the whole treatment."
+  },
+  "equipment": [
+    "Gentle cleanser and an oil cleanser to remove make-up",
+    "Cotton pads, sponges or small warm towels",
+    "Balancing toner for the skin type",
+    "Magnifying lamp",
+    "Steamer or hot towels",
+    "Disposable gloves, gauze, skin antiseptic",
+    "Massage oil or cream, a mask for the skin type, mask brush",
+    "Serum, moisturiser and sunscreen SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "skin-assessment",
+    "treatment-consent",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, forms and skin analysis",
+      "text": "The client fills in the {{form:general}}. At the first treatment you complete the {{form:skin-assessment}} together, and in pregnancy the {{form:pregnancy}} as well. Check for anything on the \"when not to treat\" list.",
+      "why": "<b>Why:</b> most problems in facials happen because nobody asked. Two minutes of questions save a burn, a mark or an allergic reaction.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the \"when not to treat\" list applies: do not start. The client is not sure whether she is pregnant: work in the stricter column."
+    },
+    {
+      "title": "Preparing the client",
+      "text": "Hair tied back with a headband, a towel over the neck and chest. Wash your hands and put on gloves.",
+      "why": "<b>Why gloves:</b> extractions open the skin, and gloves protect both the client and you from bacteria.",
+      "check": "The hair is covered, the gloves are intact and the equipment is ready within reach.",
+      "stop": "A glove has torn: change it before you carry on."
+    },
+    {
+      "title": "First cleanse",
+      "text": "Remove make-up and cleanse with small circular movements from the bottom up, from the chin to the forehead. If she is wearing make-up, start with an oil cleanser and follow with a water-based cleanser ([[double cleanse]]).",
+      "photo": [
+        "facial-cleanse.jpg",
+        "Cleansing with gentle circular movements, working upwards"
+      ],
+      "why": "<b>Why double:</b> oil dissolves make-up and sebum, and a water-based cleanser removes what is left. One cleanse is not enough for skin wearing make-up.",
+      "check": "All the make-up comes off, including the lashes and the jawline.",
+      "stop": "The skin stings or reddens from the cleanser: rinse with water and switch to a gentler cleanser."
+    },
+    {
+      "title": "Removal and toner",
+      "text": "Remove the cleanser with damp pads or sponges, without rubbing. Apply a toner that suits the skin type.",
+      "photo": [
+        "facial-remove.jpg",
+        "Removing with a damp pad, pressing and gliding, without rubbing"
+      ],
+      "why": "<b>Why no rubbing:</b> rubbing irritates the skin before you have even started, and sensitive skin flushes straight away.",
+      "check": "No cleanser is left on the temples, the nose or under the chin.",
+      "stop": "The skin flushes from rubbing: switch to pressing instead of gliding."
+    },
+    {
+      "title": "Analysis under the lamp",
+      "text": "Look at the clean skin through the magnifying lamp: blackheads, whiteheads, [[milia]], capillaries, pigmentation and dryness. Mark them on the analysis form.",
+      "why": "<b>Why now:</b> you only see the true condition on clean skin. What you see here decides which mask, how much extraction and which massage.",
+      "check": "Which skin type, where the blockages are, capillaries, pigmentation or dryness.",
+      "stop": "You see a mole that has changed, an open wound or an unexplained rash: do not treat the area, and refer to a doctor."
+    },
+    {
+      "title": "Gentle exfoliation",
+      "text": "Gommage (a cream that rolls off and lifts dead cells) or a gentle enzyme exfoliant, following the table. In pregnancy: gentle gommage only.",
+      "why": "<b>Why:</b> removing dead cells softens the pore openings, so extractions will be easier and gentler.",
+      "check": "The skin feels smooth to the touch, with no redness.",
+      "stop": "Stinging or redness appears: remove at once with lukewarm water."
+    },
+    {
+      "title": "Softening with warmth",
+      "text": "Steam or a warm towel, according to the column in the table. Test the heat on the inside of your own wrist before it goes on the face.",
+      "why": "<b>Why:</b> warmth softens the blockage inside the pore. Strong heat, though, dilates capillaries and irritates sensitive skin, so in the stricter column you leave out steam.",
+      "check": "The warmth feels pleasant to the client, and the skin has softened.",
+      "stop": "The client says it is too hot, or the skin reddens in patches: move the steamer further away or stop."
+    },
+    {
+      "title": "Extractions",
+      "text": "Wrap your fingertips in gauze and press gently on both sides of the pore, downwards and inwards. Only what comes out easily. Whatever has not come out after 2 attempts, leave.",
+      "why": "<b>Why not to persist:</b> strong pressure tears the pore wall from the inside. The result is inflammation, a new spot and, on darker skin, a mark that lasts for months.",
+      "check": "The blockage comes out whole with gentle pressure.",
+      "stop": "Two attempts with no result, blood, or the client flinches in pain: leave the pore alone."
+    },
+    {
+      "title": "Antiseptic and calming",
+      "text": "Wipe with a gentle skin antiseptic and apply a cool compress or a calming toner.",
+      "why": "<b>Why:</b> after extractions the pores are open. Antiseptic prevents infection, and cold tightens and calms the redness.",
+      "check": "The redness starts to fade.",
+      "stop": "There is a bleeding point or a scratch: press with clean gauze, apply antiseptic and record it."
+    },
+    {
+      "title": "Facial massage",
+      "text": "10–15 minutes with massage oil or cream. Work from the centre outwards and from the bottom up, and finish with light strokes towards the lymph nodes by the ear and in the neck. Pressure follows the table. You know the muscles from the foundations chapter (1.5).",
+      "why": "<b>Why:</b> massage brings blood to the skin, drains fluid and relaxes the muscles of expression. The skin looks fresher and less puffy. Do not massage inflamed skin, because it spreads bacteria.",
+      "check": "The muscles release and the client is relaxed.",
+      "stop": "Pain, discomfort, or inflamed acne in the area: skip that area."
+    },
+    {
+      "title": "Mask",
+      "text": "Apply an even layer with a brush, avoiding the area around the eyes and lips. Leave on according to the manufacturer's instructions.",
+      "photo": [
+        "facial-mask.jpg",
+        "Applying the mask with a brush in an even layer, away from the eyes"
+      ],
+      "why": "<b>Why a brush:</b> an even layer works equally across the whole face, and the brush keeps the product clean.",
+      "check": "The layer is even, and well away from the eyes and lips.",
+      "stop": "Itching, stinging or strong tingling: remove at once."
+    },
+    {
+      "title": "Finish: serum, moisture and protection",
+      "text": "Remove the mask, then apply serum, a moisturiser for the skin type and sunscreen.",
+      "photo": [
+        "facial-moisturize.jpg",
+        "Moisturiser in upward movements, then sunscreen to finish"
+      ],
+      "why": "<b>Why protection in winter too:</b> after cleansing and exfoliation the skin is more sensitive to the sun, and UV exposure in the first few days raises the risk of pigmentation.",
+      "check": "The skin is calm, moisturised and protected. The client knows what to do at home."
+    }
+  ],
+  "after": {
+    "items": [
+      "No make-up until the evening, and if she must, only light mineral make-up",
+      "There may be slight redness or 1–2 spots in the first few days. This is the skin pushing out what had already started before the treatment",
+      "Do not squeeze or touch the spots",
+      "No sauna, swimming pool or home exfoliation for 48 hours",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why:</b> after extractions the pores stay open for a few hours. Make-up, heat and sweat block them again or let bacteria in."
+  },
+  "doctor": "Refer to a doctor if you see: a mole or spot that has changed in colour, shape or size, or is bleeding. Painful lumps under the skin ([[cysts]]) or acne that is leaving scars. A rash, swelling or sore that has not settled within 48 hours of the treatment. Suspected infection: local heat, pus and pain that is getting worse.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Once a month, because that is roughly how long the skin takes to replace its top layer. For very oily skin, every 3–4 weeks is possible."
+      ],
+      [
+        "Records you must keep",
+        "At every treatment: what you saw in the skin, which products, how long the extractions took and how the skin reacted. A before and after photo in the same lighting, only with written consent."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> at the next treatment you will know what worked and what irritated, and if there is ever a complaint, your records protect you."
+  },
+  "tip": "Ask the client what bothers her most about her skin and what she does at home. The cleanse in the salon lasts an hour, but what she applies every evening decides the result. One clear recommendation for home is worth more than ten products.",
+  "glossary": [
+    [
+      "comedones",
+      "Blocked pores. A blackhead is an open blockage that has darkened as it oxidises in the air. A whitehead is a closed blockage under the skin."
+    ],
+    [
+      "double cleanse",
+      "Cleansing in two stages: first an oil cleanser that dissolves make-up and sebum, then a water-based cleanser."
+    ],
+    [
+      "milia",
+      "Small hard white bumps under the skin, mostly around the eyes. Do not try to squeeze them out."
+    ],
+    [
+      "cysts",
+      "Deep, painful lumps under the skin in severe acne. Do not squeeze them. They are for a dermatologist to treat."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ]
+  ],
+  "purpose": "To cleanse the skin deeply, clear blocked pores gently, and give the skin back moisture and calm.",
+  "sources": [
+    "Collected protocols from professional skincare companies (background research, no wording copied)",
+    "Professional literature for beauty therapists on facial cleansing and extractions"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "60 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Once a month"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Strong steam on sensitive or darker skin",
+      "A short lukewarm towel instead of steam, following the stricter column."
+    ],
+    [
+      "Persisting with a blackhead that will not come out",
+      "Two attempts, then leave it. It will come out at the next treatment."
+    ],
+    [
+      "Massaging skin with inflamed acne",
+      "Skip the area, because massage spreads bacteria."
+    ],
+    [
+      "Skipping the consultation form for a regular client",
+      "Ask every time: medication, pregnancy and sensitivities change."
+    ],
+    [
+      "Letting a client leave without sunscreen",
+      "Sunscreen is the last step of every treatment, in winter too."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"We will start by cleansing and looking at your skin. During extractions you will feel a little pressure. If anything is uncomfortable, tell me and I will stop.\""
+    ],
+    [
+      "During",
+      "\"Now the massage and mask, this is the relaxing part. You can close your eyes.\""
+    ],
+    [
+      "After",
+      "\"No make-up and no sauna today. If a spot or two comes up, that is your skin clearing itself. Do not squeeze, and put sunscreen on every morning.\""
+    ]
+  ]
+}

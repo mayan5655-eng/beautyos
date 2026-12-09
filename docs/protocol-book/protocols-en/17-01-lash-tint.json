@@ -1,0 +1,303 @@
+{
+  "id": "17-01-lash-tint",
+  "chapter": 17,
+  "chapterTitle": "Lashes",
+  "number": "17.1",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Lash tint",
+  "subtitle": "Colour for fair lashes: a patch test 48 hours before, a shield under the eye, eyes closed the whole time, and timing per the manufacturer.",
+  "tags": [
+    "Depth: the lash hair",
+    "20–30 minutes",
+    "Everyone, after a patch test",
+    "When the colour fades"
+  ],
+  "what": {
+    "text": "Lash tint is an [[oxidative tint]]: it is mixed with [[developer]] just before application and applied to the upper lashes with the eyes closed. An [[under-eye shield]] goes beneath the lashes so the tint does not reach the skin or the eye. The colour lasts until the lashes are replaced by new growth.",
+    "why": "<b>Why it works:</b> fair lashes are almost invisible, especially at the tips. Once they are tinted, the full length shows and the eye looks defined without mascara."
+  },
+  "suits": [
+    "Fair lashes, or lashes with fair tips",
+    "A client who does not want to wear mascara, for example on holiday or for swimming",
+    "All skin types, after a negative patch test",
+    "A client aged 16 or over"
+  ],
+  "contra": {
+    "items": [
+      "A past reaction to hair dye, lash or brow tint, or a [[black henna]] tattoo: do not tint, not even after a test",
+      "No [[patch test]] done 48 hours before, or any sign of a reaction to it: do not tint",
+      "Under 16: no. The tint products themselves say so, and the UK cosmetics rules for lash tints set the same age limit",
+      "Eye infection, a stye, or an eye that is red, swollen or watering, or active [[eyelid inflammation (blepharitis)]]: do not treat until the eye is healthy",
+      "Eye surgery or eye treatment that has not yet healed: no",
+      "Fresh [[permanent make-up]] on the lash line: not until it has fully healed",
+      "Pregnancy and breastfeeding: no lash tint. Postpone until breastfeeding has finished, and offer a gentle classic facial (3.1) in the meantime",
+      "A client who cannot keep her eyes closed or blinks a lot: do not tint"
+    ],
+    "why": "<b>Why:</b> lash tints and lifting products are among the riskiest products in the salon. The US Food and Drug Administration records serious eye injuries from lash and brow tints, and hair perming solutions near the eye have caused serious damage to sight. An eye that is already irritated will react more strongly. And the tint contains [[PPD]] or related dyes, which cause a lifelong allergy.",
+    "adapt": [
+      "A client with [[dry eye]] or a sensitive eye: only if it is not irritated today, following the stricter column",
+      "Retinol around the eyes: stop a few days before"
+    ]
+  },
+  "adjust": {
+    "intro": "First, a negative patch test. Then decide the group from the {{form:brows-lashes}}, the sensitivity of the eye and the [[Fitzpatrick scale]]: on darker skin, irritation around the eye easily leaves a mark.",
+    "who": {
+      "s": "Sensitive or dry eyes, allergies, thin skin around the eye, darker skin prone to marks, first treatment.",
+      "m": "A healthy eye, has had a lash tint before with no reaction.",
+      "r": "Thick lashes that are dark at the base and hard to tint, a regular client with no reaction."
+    },
+    "rows": [
+      [
+        "Patch test",
+        "Always, 48 hours before",
+        "Always, 48 hours before",
+        "Always, 48 hours before, as the tint packaging states"
+      ],
+      [
+        "Amount of tint",
+        "Very little, an almost dry brush",
+        "A little",
+        "A little"
+      ],
+      [
+        "Development time",
+        "The manufacturer's shortest time for lashes",
+        "Per the manufacturer for lashes",
+        "Per the manufacturer, never past the maximum"
+      ],
+      [
+        "Under-eye shield",
+        "Shield plus a layer of barrier cream on the skin",
+        "Shield",
+        "Shield"
+      ],
+      [
+        "Shade at the first treatment",
+        "A lighter shade",
+        "To match the lashes",
+        "To match the lashes"
+      ],
+      [
+        "Retinol around the eyes",
+        "Stop a few days before and after",
+        "A few days before",
+        "A few days before"
+      ]
+    ],
+    "why": "<b>Why:</b> the less tint on the brush, the smaller the chance of a drop running into the eye. In a sensitive eye even a small amount of vapour or tint brings on tears, and tears draw tint into the eye."
+  },
+  "prep": {
+    "cards": [
+      [
+        "48 hours before",
+        "A [[patch test]] following 16.15, with the same tint and developer that will be used in the treatment."
+      ],
+      [
+        "When booking",
+        "The client arrives without mascara or eye make-up, and brings glasses if she wears [[contact lenses]]."
+      ]
+    ],
+    "why": "<b>Why no mascara:</b> mascara and oil on the lashes block the tint, and removing them in the salon irritates the eye before you have even started."
+  },
+  "equipment": [
+    "Lash tint and developer from the same range, in date, for professional use. Check the label: no more than 2% PPD (or toluene-2,5-diamine) once mixed, and no more than 2% hydrogen peroxide",
+    "Disposable under-eye shields",
+    "Barrier cream for the skin",
+    "Disposable brushes and applicators, a disposable mixing dish",
+    "Cotton pads and water",
+    "Gentle eye make-up cleanser",
+    "Disposable gloves, timer",
+    "A bottle of [[sterile eyewash solution]], within reach and ready for immediate use"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "brows-lashes"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, forms and the patch test result",
+      "text": "The client fills in the {{form:general}}, the {{form:brows-lashes}} and the {{form:treatment-consent}}. Ask about [[black henna]], hair dye, her eyes, contact lenses and pregnancy. Check the patch test site.",
+      "why": "<b>Why ask about the eyes:</b> an eye that is irritated today will water, and tears draw tint into it.",
+      "check": "The patch test is negative, the eye is healthy, she is not pregnant.",
+      "stop": "Something on the \"when not to treat\" list applies: do not tint."
+    },
+    {
+      "title": "Preparing the eye",
+      "text": "The client removes her [[contact lenses]]. Clean make-up and oil from the lashes with a gentle eye cleanser. Explain the rules: eyes closed the whole time, no talking and no moving.",
+      "why": "<b>Why no talking:</b> when she talks the eyelids move and open slightly. That is enough for a product to slip into the eye.",
+      "check": "The lenses are out, the lashes are clean, and she understands the rules.",
+      "stop": "The eye is already red, watering or irritated: no treatment today."
+    },
+    {
+      "title": "Under-eye shield",
+      "text": "The client closes her eyes. Place the shield on the lower eyelid, under the lower lashes and close to the lash line, without touching the eye. With the eye closed, the upper lashes rest on it. Apply barrier cream to the skin around it, following the table.",
+      "why": "<b>Why close, but not on the eye:</b> a shield that touches the eye irritates it and brings on tears. A shield placed too far away leaves skin exposed to the tint.",
+      "check": "The shield lies flat and the client cannot feel it on her eye.",
+      "stop": "She can feel the shield on her eye or starts to water: reposition it before any tint goes on."
+    },
+    {
+      "title": "Mixing and application",
+      "text": "Mix a small amount. Apply with an almost dry brush to the upper lashes, from base to tip, without reaching the rim of the eyelid. The lashes rest on the shield.",
+      "why": "<b>Why an almost dry brush:</b> excess tint runs down towards the eyelid and into the eye. A little tint is enough to colour the lash.",
+      "check": "Tint on the lashes only, eyes closed.",
+      "stop": "Stinging in the eye, tears, or the eye opens: remove at once and rinse following 17.16."
+    },
+    {
+      "title": "Timing",
+      "text": "Set a timer for the time the manufacturer gives for lashes. Stay with the client the whole time and remind her not to open her eyes.",
+      "why": "<b>Why stay with her:</b> if she opens an eye or feels burning, you need to be there within a second.",
+      "check": "The time is up and the eyes stayed closed."
+    },
+    {
+      "title": "Removal",
+      "text": "Remove with a damp pad, moving from base to tip and downwards over the shield, again and again with a clean pad until no tint is left. Only then take off the shield and clean the skin. She opens her eyes only at the very end.",
+      "why": "<b>Why over the shield:</b> all the tint collects on the shield and is not dragged into the eye. Opening the eyes before all the tint is off is the most dangerous moment.",
+      "check": "No tint on the lashes, on the skin or in the corners of the eye.",
+      "stop": "Burning or redness in the eye after opening: rinse following 17.16."
+    }
+  ],
+  "after": {
+    "items": [
+      "24 hours without rubbing the eyes and without oil-based make-up remover",
+      "Burning, redness, watering or blurred vision: rinse with lukewarm water and call the salon straight away",
+      "Swelling, itching or redness of the eyelids over the next few days: call the salon and see a doctor",
+      "The colour fades gradually as the lashes are replaced"
+    ],
+    "why": "<b>Why warn about the following days:</b> an allergy to tint can appear a day or two later, as swelling of the eyelids. A client who knows how to recognise it seeks help quickly."
+  },
+  "doctor": "Refer to an eye doctor or A&E if: a product has got into the eye and, after rinsing, there is redness, pain, sensitivity to light, blurred vision or a feeling of something in the eye. Swelling of the eyelids, itching or blisters around the eye in the hours or days afterwards (to a doctor the same day). Shortness of breath or swelling of the lips and throat: call 999 immediately.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "When the colour fades and the lashes are replaced, usually every few weeks."
+      ],
+      [
+        "Records you must keep",
+        "Date and result of the patch test, product and shade, time, reaction."
+      ]
+    ],
+    "why": "<b>Why record the product:</b> new product, new patch test."
+  },
+  "tip": "Always remove the tint before you take off the shield. Most problems in lash tinting happen at the moment the client opens her eyes while there is still tint in a corner.",
+  "glossary": [
+    [
+      "oxidative tint",
+      "Tint that is mixed with developer just before application. The mixture penetrates the hair and changes its colour for a few weeks."
+    ],
+    [
+      "developer",
+      "An oxidising lotion (hydrogen peroxide) mixed with the tint to activate it. The amount and ratio to tint follow the manufacturer. In lash products the hydrogen peroxide must not exceed 2%."
+    ],
+    [
+      "under-eye shield",
+      "A gel or silicone strip, or a layer of barrier cream, placed on the skin under the lower lashes so the product does not reach the skin or the eye."
+    ],
+    [
+      "patch test",
+      "Applying a little of the mixed product to a small spot behind the ear or in the crook of the elbow and waiting as the manufacturer directs, usually 48 hours, before the first treatment and after a long break."
+    ],
+    [
+      "PPD (para-phenylenediamine)",
+      "An ingredient in dark oxidative tints that causes allergy. Anyone who develops an allergy to it stays allergic for life. Many people allergic to it also react to related dyes such as PTD (toluene-2,5-diamine). In lash tint it must not exceed 2% once mixed."
+    ],
+    [
+      "black henna",
+      "A temporary henna tattoo with PPD added to make it darker. It causes strong allergic reactions. Anyone who has reacted to it does not have lash or brow tints."
+    ],
+    [
+      "sterile eyewash solution",
+      "Sterile saline for rinsing the eyes. A sealed, in-date bottle is always on the trolley for every lash or brow treatment."
+    ],
+    [
+      "contact lenses",
+      "Lenses worn on the surface of the eye. Take them out before any chemical treatment or adhesive work near the eye, because product or vapour trapped underneath irritates the eye."
+    ],
+    [
+      "eyelid inflammation (blepharitis)",
+      "Redness, itching and flaking on the rim of the eyelid, near the lash roots. A condition that an eye doctor diagnoses and treats."
+    ],
+    [
+      "dry eye",
+      "An eye that does not make enough tears, or whose tears evaporate quickly. It feels gritty and burns. Extensions and adhesive can make it worse."
+    ],
+    [
+      "permanent make-up",
+      "Pigment implanted into the skin with needles to draw a brow or a line. After every session the skin must heal completely before any treatment in the area."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest and burns quickly, type VI the darkest. The darker the skin, the more easily irritation leaves a mark."
+    ]
+  ],
+  "purpose": "To tint the lashes without a single drop of tint reaching the eye, and only after a negative patch test.",
+  "sources": [
+    "US Food and Drug Administration, safety page on eye-area cosmetics: lash and brow tints and eye injuries, extensions and adhesives",
+    "California cosmetology board guidance on lash lifting and lamination: patch test, contact lenses, eyewash, products for eye use only",
+    "Lash and brow tint manufacturers' information sheets: warnings, minimum age, patch test window, shorter time after a lift (background research, no wording copied)",
+    "Lash product manufacturers' safety data sheets: first aid for eye contact",
+    "DermNet NZ: PPD allergy, patch testing and its limits, black henna",
+    "NHS: hair dye allergy, patch testing and signs of a severe reaction"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "20–30 minutes"
+    ],
+    [
+      "Depth",
+      "The lash hair"
+    ],
+    [
+      "Skin types",
+      "All, after a patch test"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No"
+    ],
+    [
+      "Frequency",
+      "When the colour fades"
+    ],
+    [
+      "Level",
+      "Intermediate"
+    ]
+  ],
+  "mistakes": [
+    [
+      "A brush loaded with tint",
+      "An almost dry brush, and a little tint."
+    ],
+    [
+      "Taking off the shield before the tint is removed",
+      "Remove the tint over the shield first, then the shield, and only then does she open her eyes."
+    ],
+    [
+      "Leaving the room during development",
+      "Stay with her the whole time."
+    ],
+    [
+      "Tinting with lenses in",
+      "Lenses out before anything else."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"From now until I tell you, keep your eyes closed and try not to talk. If anything stings, raise your hand and I will stop.\""
+    ],
+    [
+      "During",
+      "\"A few more minutes. Can you feel anything in your eye? Just raise your hand.\""
+    ],
+    [
+      "After",
+      "\"No rubbing and no oily make-up remover today. If your eye goes red or burns, rinse it with water and call me.\""
+    ]
+  ]
+}
