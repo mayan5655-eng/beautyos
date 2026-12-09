@@ -1,0 +1,164 @@
+{
+  "id": "02-12-perioral-rash-stop-refer",
+  "chapter": 2,
+  "chapterTitle": "Consultation and skin analysis",
+  "number": "2.12",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Suspected rash around the mouth: stop and refer",
+  "subtitle": "Small red spots around the mouth, nose or eyes that get worse with creams: how to recognise it, why you do not treat, and how to refer to a dermatologist.",
+  "tags": [
+    "No treatment on the area",
+    "15–20 minutes",
+    "All skin types",
+    "Whenever you see the signs"
+  ],
+  "what": {
+    "text": "[[Perioral dermatitis]] is a rash of small red spots, sometimes with flaking, around the mouth, nose or eyes. It looks like acne or dryness, so it is easy to get it wrong and treat it with a rich cream or a peel. It often appears after a steroid cream or after rich, [[occlusive]] creams, and it gets worse when more products are added. It is a doctor's diagnosis.",
+    "why": "<b>Why you stop:</b> medical treatment usually begins by stopping most of the products on the face, under a doctor's guidance. Every cream, mask or peel you add can make the rash worse. Your job here is to recognise it, not treat the area, and refer."
+  },
+  "suits": [
+    "A client with small spots around the mouth, in the creases beside the nose or around the eyes",
+    "A client who says the rash gets worse the more cream she applies",
+    "A client who has used a steroid cream on her face",
+    "A pregnant or breastfeeding client with the same signs: the same referral"
+  ],
+  "contra": {
+    "items": [
+      "Suspected rash around the mouth: do not treat the area. No creams, masks, peels, extractions or devices on it",
+      "A steroid cream on the face: do not treat with active ingredients at all, and refer",
+      "An open wound, a yellow crust or suspected infection in the area: refer to a doctor"
+    ],
+    "why": "<b>Why:</b> what usually helps dry skin or acne, a rich cream or an acid, is exactly what makes this rash worse.",
+    "adapt": [
+      "The rest of the face is clear and calm: a gentle cleanse and a calming mask are possible on the rest only, away from the area",
+      "After the doctor has diagnosed it and the rash has cleared: come back slowly, in the stricter column, and with no rich creams around the mouth",
+      "Do not stop a steroid cream without asking the doctor. Refer, and the doctor decides how to stop it"
+    ]
+  },
+  "adjust": {
+    "intro": "The rash area is not treated in any column. The columns decide what you do on the rest of the face at this visit and when you return once the rash has cleared. Use the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "An active rash, steroid use on the face, darker skin (Fitzpatrick IV–VI), sensitive skin, pregnancy.",
+      "m": "A mild, local rash, with no steroids.",
+      "r": "There is no less strict column for an active rash: at this visit you work at least as in the standard column. This column only sets the return, after the doctor has diagnosed it and the rash has cleared completely."
+    },
+    "rows": [
+      ["Treatment on the rash area", "No", "No", "No, until it has cleared"],
+      ["The rest of the face at this visit", "No treatment at all, consultation only", "A gentle cleanse and a calming mask only", "A gentle cleanse and a calming mask only"],
+      ["Returning to treatments", "After the rash has cleared completely, a calming treatment only", "After it has cleared, a gentle treatment for sensitive skin", "After it has cleared, a normal treatment with no rich creams around the mouth"],
+      ["Creams around the mouth afterwards", "Very light, and only as the doctor directed", "Light, no thick layers", "Light"],
+      ["New products for home", "No, until a doctor has seen it", "No, until a doctor has seen it", "Only after it has cleared, and as the doctor said"]
+    ],
+    "why": "<b>Why:</b> the rash comes back easily when rich or irritating creams are brought back. On darker skin it can leave marks ([[PIH]]), so every return is slow."
+  },
+  "prep": {
+    "cards": [
+      ["When you see the signs", "Stop before you apply anything to the area, even if the treatment has already started."],
+      ["Before the decision", "Ask about everything she applies to her face, including prescription creams, and mark it on the {{form:general}}."]
+    ],
+    "why": "<b>Why stop at once:</b> the moment you see the rash is the moment before you have added a product to it. Every extra layer makes it worse."
+  },
+  "equipment": [
+    "Magnifying lamp",
+    "Camera, only with consent",
+    "Gentle cleanser and lukewarm water",
+    "A simple calming mask for the rest of the face",
+    "A referral note for a dermatologist"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Recognising the signs",
+      "text": "Under the lamp look for: small red spots, sometimes with flaking or a little pus, around the mouth, in the creases beside the nose, or around the eyes. No blackheads. Very often there is a thin strip of clear skin right along the edge of the lip.",
+      "why": "<b>Why no blackheads matters:</b> acne starts with blockages (blackheads and whiteheads). A rash around the mouth does not. This is one of the signs that tell them apart.",
+      "check": "The signs fit the description, and are marked on the form.",
+      "stop": "You see the signs: do not apply any product to the area."
+    },
+    {
+      "title": "Questions",
+      "text": "Ask: When did it start? What do you apply there? Have you used a steroid (cortisone) cream on your face, even a little, even a long time ago? Does it get worse when you apply more cream? Is there itching or burning?",
+      "why": "<b>Why steroids:</b> a steroid cream on the face is one of the common causes of this rash. It calms it for a short time, and when it is stopped the rash comes back stronger.",
+      "check": "There are answers, and every cream is written down.",
+      "stop": "She is using steroids: do not treat with active ingredients at all, and refer."
+    },
+    {
+      "title": "Explaining gently",
+      "text": "Tell the client that this looks like a rash a dermatologist needs to see, and that is why you are not treating the area today. Do not give a diagnosis and do not recommend a cream.",
+      "why": "<b>Why not diagnose:</b> several conditions look similar. The diagnosis is the doctor's, and the treatment depends on it.",
+      "check": "The client understands why you are stopping, and is not alarmed."
+    },
+    {
+      "title": "Add nothing",
+      "text": "Do not apply cream, a mask, oil or sunscreen to the area. If the rest of the face is calm and the column allows it, a gentle cleanse and a calming mask are possible on the rest only, away from the area.",
+      "why": "<b>Why not even sunscreen:</b> with this rash even sunscreens and rich products can make it worse. What she may apply is for the doctor to say.",
+      "check": "The area stays free of products."
+    },
+    {
+      "title": "Referral",
+      "text": "Give a short note for a dermatologist: what you saw, where, when it started, and what she applies. Advise her not to start new creams on her own until she has seen a doctor, and not to stop steroids without asking the doctor.",
+      "why": "<b>Why not stop on her own:</b> stopping steroids suddenly can make the rash worse for a while. The doctor will decide how.",
+      "check": "She has a note, and she knows what to do and what not to do."
+    },
+    {
+      "title": "Recording",
+      "text": "Write in the record: the signs, the location, what she applies, that she was referred, and that the area was not treated. Take photos only with consent. Arrange for her to come back after the doctor has seen it and the rash has cleared.",
+      "why": "<b>Why keep records:</b> if she comes back with a rash, you can compare. And if there are questions, there is proof that you stopped and referred.",
+      "check": "The record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "Do not apply new creams to the area until a doctor has seen it",
+      "Do not stop a steroid cream without asking the doctor",
+      "Do not squeeze the spots and do not scrub",
+      "Come back for treatment after the rash has cleared, with what the doctor said"
+    ],
+    "why": "<b>Why:</b> the rash reacts to every addition. What helps it is less, not more, and under a doctor's guidance."
+  },
+  "doctor": "Every suspected rash around the mouth, nose or eyes is referred to a dermatologist for diagnosis. In particular: steroid use on the face, a rash that is spreading, signs of infection (yellow crust, pus, pain), or a rash around the eyes with eye symptoms.",
+  "series": {
+    "cards": [
+      ["Returning to treatments", "Only after the rash has cleared completely, according to the column, and with no rich creams around the mouth."],
+      ["Records you must keep", "The signs and location, the products she applies, steroid use, the referral, and what came back from the doctor."]
+    ],
+    "why": "<b>Why with caution:</b> this rash tends to come back. One product that is too rich around the mouth can bring it back."
+  },
+  "tip": "If the client says \"It dries out, so I keep putting more and more cream on, and it only gets worse\", that is a strong sign. Stop there, and do not offer a richer cream.",
+  "glossary": [
+    ["Perioral dermatitis", "A rash of small red spots around the mouth, nose or eyes, with no blackheads. It gets worse with creams and steroids. A doctor's diagnosis."],
+    ["occlusive", "Rich creams and ointments that form a layer on the skin and stop water evaporating. Good for dry skin, but they can make a rash around the mouth worse."],
+    ["Fitzpatrick scale", "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. I is the fairest, VI the darkest."],
+    ["PIH (post-inflammatory hyperpigmentation)", "A dark mark left after irritation or inflammation. Common on darker skin."]
+  ],
+  "purpose": "To recognise a rash around the mouth, avoid making it worse with products, and refer to a dermatologist.",
+  "sources": [
+    "DermNet: perioral and periorbital dermatitis, link to steroids and occlusive creams, stopping products under a doctor's guidance",
+    "DermNet: sensitive skin and atopic skin, differential diagnosis"
+  ],
+  "reviewed": null,
+  "glance": [
+    ["Time", "15–20 minutes"],
+    ["Depth", "No treatment on the area"],
+    ["Skin types", "All"],
+    ["Pregnancy and breastfeeding", "Allowed. The same referral"],
+    ["Frequency", "Whenever you see the signs"],
+    ["Level", "Beginner"]
+  ],
+  "mistakes": [
+    ["Thinking it is dryness and giving a rich cream", "A rash that gets worse with cream is a sign to stop."],
+    ["Thinking it is acne and doing a peel", "No blackheads, around the mouth: refer."],
+    ["Recommending she stops the steroids", "Only the doctor decides how to stop."],
+    ["Giving a diagnosis", "Say \"a doctor needs to see this\", not the name of a condition."]
+  ],
+  "say": [
+    ["Before", "\"Before we carry on, I would like to look at these spots around your mouth. How long have you had them? What do you put on them?\""],
+    ["During", "\"This looks like a kind of rash that gets worse with creams. So today I am not touching this area.\""],
+    ["After", "\"It would be worth having a dermatologist look at this. In the meantime, no new creams there. Once it has cleared, we will go back to your treatments.\""]
+  ]
+}

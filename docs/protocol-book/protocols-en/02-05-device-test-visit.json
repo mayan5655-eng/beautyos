@@ -1,0 +1,180 @@
+{
+  "id": "02-05-device-test-visit",
+  "chapter": 2,
+  "chapterTitle": "Consultation and skin analysis",
+  "number": "2.5",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Patch test for devices",
+  "subtitle": "A first visit before a device treatment: the device questionnaire, a short test of light or suction on a small area, and reading the reaction before you start a course.",
+  "tags": [
+    "Small test area",
+    "20–30 minutes",
+    "All skin types, with adjustments",
+    "Before every new device"
+  ],
+  "what": {
+    "text": "Before the first device treatment, go through the device questionnaire and test the device on a small, hidden area at the gentlest setting. With a light device (such as [[LED]]) you check whether the skin reacts to light. With a suction device (such as [[vacuum]] for extractions or cleansing) you check whether red marks or broken capillaries are left.",
+    "why": "<b>Why it works:</b> every device reacts differently on every skin. Medicines that make the skin sensitive to the sun, fragile capillaries or blood thinners change the reaction. A small test shows this on an area the size of a coin, not on the whole face."
+  },
+  "suits": [
+    "Every client before a first device treatment in the salon",
+    "A client who has had a treatment with a different device before, but not with you",
+    "Skin with visible capillaries, thin skin, or skin that bruises easily",
+    "A client who takes regular medicines"
+  ],
+  "contra": {
+    "items": [
+      "A pacemaker, defibrillator or electronic implant: do not test and do not treat with an electrical device. Offer a manual treatment",
+      "Epilepsy: do not test and do not treat with light or current devices",
+      "Pregnancy and breastfeeding: the conversation is allowed, but no device test and no device treatment. Offer a gentle classic facial (3.1)",
+      "Infection, an active cold sore, an open wound or a suspicious lesion in the area: do not treat the area",
+      "Cancer under treatment: do not treat with devices"
+    ],
+    "why": "<b>Why:</b> current, light and suction affect more than the skin. In a client with a pacemaker, epilepsy or a pregnancy, the risk does not depend on the strength, so you do not test at all.",
+    "adapt": [
+      "Medicines that make the skin sensitive to light: do not test a light device until you have checked the medicine. A suction device is possible",
+      "Visible capillaries, rosacea, blood thinners or a tendency to bruise: no suction on the area. Choose cleansing and extractions without suction",
+      "Diabetes or reduced sensation: work slowly and keep asking, because she does not always feel heat or pressure",
+      "A metal implant in the area: do not pass current over it"
+    ]
+  },
+  "adjust": {
+    "intro": "The test always starts at the gentlest setting, according to the manufacturer's instructions and your training, and no column gives numbers here. The column decides how long you wait for the reading and how slowly you progress. Use the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), visible capillaries or [[rosacea]], thin skin, blood thinners, medicines that make the skin sensitive to light, diabetes.",
+      "m": "Fair to medium skin (Fitzpatrick II–III), healthy, with no known sensitivity.",
+      "r": "Thick skin with no visible capillaries, that has already had a treatment with the same type of device with no reaction."
+    },
+    "rows": [
+      ["Setting for the test", "The gentlest, for a short time", "The gentlest", "The gentlest"],
+      ["Test area", "Behind the ear or under the jawline", "The jawline or the outer cheek", "The jawline"],
+      ["Reading", "Immediately, and again after 24–72 hours", "Immediately, and again the next day", "Immediately, and ask the next day"],
+      ["First treatment", "Gentle setting, one area, a short time", "Gentle setting, the whole face", "Gentle setting, the whole face"],
+      ["Stepping up", "Only after 2 treatments with no reaction", "After a treatment with no reaction, a small step", "After a treatment with no reaction"]
+    ],
+    "why": "<b>Why:</b> on darker skin heat and irritation leave a mark ([[PIH]]). With visible capillaries and blood thinners, suction leaves marks and bruises. So you read again after a day or two, not only straight away."
+  },
+  "prep": {
+    "cards": [
+      ["When booking", "Ask her to come without make-up, to remove jewellery and facial piercings, and to bring a list of her medicines."],
+      ["Before you start", "The {{form:general}} and the {{form:devices}} filled in and signed. Contact lenses come out."]
+    ],
+    "why": "<b>Why no jewellery:</b> metal conducts current and heat, and jewellery close to the area can cause a burn."
+  },
+  "equipment": [
+    "The device planned for the course, clean and disinfected, with new single-use parts",
+    "Protective eyewear for the client and for you with a light device",
+    "Gentle cleanser, pads, gel or conductive medium according to the manufacturer",
+    "A cool compress",
+    "Client record, a clock and your training certificate for the device"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "devices",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Device questionnaire",
+      "text": "Go through the {{form:general}} and the {{form:devices}} together: pacemaker, implants, epilepsy, pregnancy, diabetes, blood thinners, medicines that make the skin sensitive to light, cold sores, and recent treatments on the area.",
+      "why": "<b>Why separately:</b> device questions do not always appear on the general form, and they answer whether the client may be connected to the device at all.",
+      "check": "Nothing on the \"do not treat\" list applies.",
+      "stop": "Pacemaker, epilepsy (with light or current), pregnancy or breastfeeding: do not test. Offer a manual treatment."
+    },
+    {
+      "title": "Checking the device",
+      "text": "Before the client lies down: check that the cables are not damaged, that the parts are clean and disinfected, and that the single-use parts are new. Make sure the device is on the gentlest setting.",
+      "why": "<b>Why:</b> most device burns happen because of a fault or a setting left over from the previous client.",
+      "check": "The device works properly, is clean, and is on the lowest setting.",
+      "stop": "A damaged cable or a cracked part: do not use it."
+    },
+    {
+      "title": "Preparing the area",
+      "text": "Cleanse the test area and dry it. With a light device: protective eyewear for you both. With suction: apply oil or gel according to the manufacturer, so the head glides.",
+      "why": "<b>Why eyewear for you too:</b> strong light harms the eyes even when you do not look straight at it.",
+      "check": "The area is clean, and the eyes are protected.",
+      "stop": "There is a wound or irritation in the area: choose another area."
+    },
+    {
+      "title": "Light test",
+      "text": "Use the light device on the test area at the gentle setting, for a short time according to the manufacturer. Keep asking what she feels. Do not leave the client while the device is on.",
+      "why": "<b>Why ask:</b> unusual heat or tingling is the first sign of sensitivity to light, long before you see anything.",
+      "check": "Pleasant warmth or nothing, with no tingling.",
+      "stop": "Burning, strong heat, pain, or the skin turning white: stop at once and cool the area."
+    },
+    {
+      "title": "Suction test",
+      "text": "Pass the suction head at the gentlest setting over a small area, in a continuous movement, without stopping in one place. Look at the skin straight afterwards.",
+      "why": "<b>Why keep moving:</b> stopping in one place concentrates the suction and creates a round mark or a small bruise.",
+      "check": "Slight redness that passes within minutes.",
+      "stop": "Small red dots, a bluish mark or capillaries appearing: stop. Do not use suction on her."
+    },
+    {
+      "title": "Calming and first reading",
+      "text": "Place a cool compress on the area. After a few minutes look again and write down what you saw. Explain to the client what to look for at home.",
+      "why": "<b>Why a second reading:</b> some reactions, such as a dark mark or a bruise, appear only after hours or days.",
+      "check": "The redness is going down. No blister, swelling or mark.",
+      "stop": "A blister or a burn: cool it, record it and refer to a doctor."
+    },
+    {
+      "title": "Recording and decision",
+      "text": "Write in the client record: the device, the exact setting you worked at as it appears on the device, the area, and the reaction straight away and the next day. After a normal reading, book a first treatment at a gentle setting, according to the column.",
+      "why": "<b>Why record the setting:</b> at the next treatment you will know where to start, and what has already gone well.",
+      "check": "The record is complete, and there is a date for the first treatment."
+    }
+  ],
+  "after": {
+    "items": [
+      "Slight redness usually passes within hours",
+      "Take a photo and let you know if a dark mark, a bruise, a blister or swelling appears",
+      "Sunscreen every morning",
+      "No sauna or heat on the area that day"
+    ],
+    "why": "<b>Why:</b> redness that lasts more than a day or two, a blister or a mark after a device is a sign that the skin reacted strongly. That changes the whole plan."
+  },
+  "doctor": "Refer to a doctor after a burn, a blister, swelling or an unexpected change of colour after a device. Redness or swelling that does not pass within 72 hours. Signs of infection. A client with an illness, medicine or implant that you are not sure is compatible with the device: do not treat with the device, and suggest she asks the doctor who treats her.",
+  "series": {
+    "cards": [
+      ["When to repeat the test", "Before every new device, after changing a head or device, and after a new medicine."],
+      ["Records you must keep", "The device questionnaire, the device and the single-use parts, the exact setting, the area, the reaction straight away and the next day, and a photo with consent."]
+    ],
+    "why": "<b>Why:</b> a new medicine that makes the skin sensitive to light can turn a device that was safe into a risk."
+  },
+  "tip": "At every visit ask \"Have you started taking anything new?\" before you switch on a light device. A week of antibiotics, which the client does not think of as a regular medicine, can be enough to change the reaction.",
+  "glossary": [
+    ["LED", "A device that shines light of different colours on the skin, without strong heat. Always with protective eyewear."],
+    ["vacuum", "Suction: a head that gently draws up the skin, for cleansing or extractions. It can leave marks on skin with visible capillaries."],
+    ["Fitzpatrick scale", "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. I is the fairest, VI the darkest."],
+    ["rosacea", "A chronic skin condition with redness on the cheeks and nose and visible small blood vessels. The skin reacts strongly to heat and irritation."],
+    ["PIH (post-inflammatory hyperpigmentation)", "A dark mark left after irritation, heat or a treatment that was too strong. Common on darker skin."]
+  ],
+  "purpose": "To check on a small area how the skin reacts to the device, and to find any reason not to connect the client to the device at all.",
+  "sources": [
+    "Instructions for use from professional device manufacturers: preliminary test, starting at a low setting, signs to stop (background research)",
+    "Contraindications for electrical devices from skincare company training manuals and the Italian decree on beauty devices",
+    "Israeli Ministry of Health, uniform specification for beauty treatment businesses (2021): devices and disinfection"
+  ],
+  "reviewed": null,
+  "glance": [
+    ["Time", "20–30 minutes"],
+    ["Depth", "Small test area"],
+    ["Skin types", "All, with adjustments"],
+    ["Pregnancy and breastfeeding", "Conversation only. No test and no device"],
+    ["Frequency", "Before every new device"],
+    ["Level", "Advanced"]
+  ],
+  "mistakes": [
+    ["Testing on the middle of the cheek", "Test on a hidden area, such as the jawline or behind the ear."],
+    ["Starting from the setting left by the previous client", "Always reset to the gentlest setting."],
+    ["Reading only straight afterwards", "Some reactions appear the next day. Ask and look again."],
+    ["Leaving the room while the device is on", "Never leave a client connected to a device, not even for a minute."]
+  ],
+  "say": [
+    ["Before", "\"Before we start a course, I want to see how your skin reacts to the device. We will test a small area, at the lowest strength.\""],
+    ["During", "\"Tell me straight away if you feel strong heat, tingling or pain. I will stop the moment you say.\""],
+    ["After", "\"If tomorrow you see a mark, a bruise or a blister on this area, take a photo and send it to me before the treatment.\""]
+  ]
+}
