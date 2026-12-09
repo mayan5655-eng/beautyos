@@ -104,3 +104,7 @@
 - HEBREW: 24.6 puts pregnancy and breastfeeding in the stricter column, where home exfoliation is "none", but the adapt line and the glance say a home enzyme exfoliant is allowed after a conversation. Translated as written.
 - HEBREW: 24.4 gives level "Advanced" for a home care plan visit, while the other plans in chapter 24 except 24.5 are "Beginner". Possibly intended (pigment and melasma), but worth a check.
 - HEBREW: 25.14 contra says waxing and filing away hard skin are never done in the client's home, but the adapt line and the
+- HEBREW: 25.6 tells the therapist not to squeeze ("lo sochtim") a needlestick wound, while NHS first aid says to encourage it to bleed. Replaced with the NHS-style wording in the brief. The Hebrew should be checked.
+- HEBREW: 25.6 says to see a doctor "within hours, not at the end of the day", 25.1 to 25.5 say "immediately", and the 25.6 glossary and mistakes say "the same day". The English unifies all of these as "urgently, the same day, ideally within an hour".
+- HEBREW: 24.10 calls the live skin at the nail base "or ha-tsiporen" and says not to cut it. Chapter 18 uses "kefel ha-tsiporen" (nail fold) for this and "cuticle" for dead skin that is removed. The terms are inconsistent across chapters.
+- HEBREW: 25.2 and 25.5 define "clinical waste" as sharp items only. But 25.2's stricter column also sends blood-contaminated tools to "clinical waste", and 25.5 puts blood-stained gauze in an ordinary sealed bag. Translated as written. A UK reviewer should check how non-sharp blood-stained waste is classed.
