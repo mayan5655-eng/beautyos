@@ -1,0 +1,302 @@
+{
+  "id": "06-24-spot-second-layer",
+  "chapter": 6,
+  "chapterTitle": "Chemical peels",
+  "number": "6.24",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Spot second layer on target areas",
+  "subtitle": "One gentle layer over the whole face, and a second layer only on the target areas: marks, a congested area or local texture. Strength only where it is needed.",
+  "tags": [
+    "Depth: very superficial",
+    "45 minutes",
+    "All skin tones",
+    "Course: 4–6 treatments"
+  ],
+  "what": {
+    "text": "A face usually has a few problem areas and a few areas that are fine. Instead of raising the strength over the whole face, you apply one gentle layer over everything, and a second layer, with the same product, only on the target area. This is called a [[spot peel]].",
+    "why": "<b>In practice:</b> on a single mark, an extra layer on it alone lightens it more than the skin around it, and the contrast between them gets smaller. On a congested area, it works harder without drying out the rest of the face."
+  },
+  "suits": [
+    "Single, well-defined marks, for example after spots",
+    "A congested chin or nose, with the rest of the face fine",
+    "Rough texture in one area (the forehead, for example)",
+    "A client who has had an even peel and got an uneven result"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no peel. Offer a gentle classic facial until breastfeeding has finished",
+      "Symmetrical patches ([[melasma]]): do not work on them with a spot layer. Protocol 6.30",
+      "A mark that is changing, itching or bleeding: to a doctor",
+      "If the product contains BHA: allergy to aspirin",
+      "Isotretinoin tablets for acne in the last six months. They thin the skin a great deal",
+      "An active herpes sore (cold sore on the lip): do not treat until it has fully healed. If the client gets recurring cold sores, suggest she asks a doctor about prevention before a peel around the mouth, because the peel can trigger an outbreak",
+      "Open wounds, sunburn, inflammation or infection in the area (fungal infection, impetigo, warts)",
+      "Waxing in the area in the last week, injections in the last week, or laser, a peel or microdermabrasion in the last two weeks",
+      "Vitamin A creams (retinol or a prescription cream) in the last week, and on darker skin in the last two weeks. They already exfoliate the skin by themselves",
+      "Skin that is tanned right now, or a sunny holiday in the next two weeks"
+    ],
+    "why": "<b>Why not on melasma:</b> a hormonal patch responds to irritation by darkening, and an extra layer on it can make it worse and leave a dark halo around it."
+  },
+  "adjust": {
+    "intro": "The risk in a spot peel is a \"halo\": a light or dark ring around the area. Decide the group by the [[Fitzpatrick scale]] and the tendency to marks. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Fitzpatrick IV–VI, or a tendency to marks after irritation.",
+      "m": "Fitzpatrick I–III, marks or local congestion.",
+      "r": "Thick, oily skin, a very congested area, that has already had a peel with no reaction."
+    },
+    "rows": [
+      [
+        "Product",
+        "Mandelic or lactic",
+        "Lactic, mandelic or glycolic",
+        "According to the target"
+      ],
+      [
+        "Home preparation beforehand",
+        "4 weeks",
+        "2–3 weeks",
+        "2 weeks"
+      ],
+      [
+        "Stopping retinol beforehand",
+        "14 days",
+        "7 days",
+        "7 days"
+      ],
+      [
+        "First treatment",
+        "One layer over everything, no spot layer",
+        "One layer, and a short spot layer",
+        "One layer, and a short spot layer"
+      ],
+      [
+        "The spot layer later on",
+        "Only after 2 calm treatments",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Edges",
+        "Blur the edges with a clean brush",
+        "Blur",
+        "Blur"
+      ],
+      [
+        "Endpoint",
+        "By the clock",
+        "Even pink on the target area",
+        "Even pink on the target area"
+      ],
+      [
+        "Interval",
+        "3 weeks",
+        "2 weeks",
+        "2 weeks"
+      ]
+    ],
+    "why": "<b>Why blur the edges:</b> a sharp line of second layer creates a sharp line in the result. Soft edges give a natural transition."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the treatment",
+        "SPF50 every morning and a gentle home acid, as [[preparation (priming)]]."
+      ],
+      [
+        "Marking",
+        "At the start of the treatment, photograph the target areas and mark them on a sheet, so that the same areas get the layer next time too."
+      ]
+    ],
+    "why": "<b>Why a sheet:</b> a mark that was marked at treatment 1 needs to get the layer at treatment 4 too, and not a neighbouring mark that looks similar."
+  },
+  "equipment": [
+    "One professional acid product, up to 30% (according to the manufacturer's instructions)",
+    "A wide brush for the general layer, a fine brush or cotton bud for the spot layer",
+    "Cleanser, a degreasing product, petroleum jelly, eye pads, timer",
+    "Cold compresses, calming cream, SPF50, marking sheet"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "photo-consent"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and photos",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Mark the target areas on a sheet together and photograph them close up. Take a \"before\" photo in the same lighting at every treatment (with the {{form:photo-consent}}).",
+      "check": "The form is complete and signed, nothing on the \"when not to treat\" list applies, and the \"before\" photo has been taken. The target areas are marked on the sheet and photographed close up.",
+      "stop": "Symmetrical patches (melasma): do not work on them with a spot layer. A mark that is changing, itching or bleeding: refer to a doctor."
+    },
+    {
+      "title": "Cleansing, degreasing and protection",
+      "text": "Cleanse twice, degrease and dry. Petroleum jelly on the sides of the nose, the corners of the mouth and the lip line, pads over the eyes.",
+      "illustration": "face-protect.svg",
+      "check": "The skin is clean and dry, and there is petroleum jelly and pads on the sensitive areas."
+    },
+    {
+      "title": "General layer",
+      "text": "One thin layer over the whole face: forehead, nose and chin, then the cheeks. Timer.",
+      "illustration": "face-order.svg",
+      "check": "One thin layer over the whole face, and the timer is running."
+    },
+    {
+      "title": "Spot layer",
+      "text": "After the manufacturer's time and a check of the skin: with a fine brush or cotton bud, an extra layer only on the target areas. Blur the edges with a clean, dry brush.",
+      "why": "<b>Why only after a check:</b> if the general layer has already given even pink on the target area, it does not need any more.",
+      "check": "A spot layer only on the target areas, with the edges blurred.",
+      "stop": "The target area is already evenly pink: do not add a layer."
+    },
+    {
+      "title": "Monitoring",
+      "text": "Look at the target areas and the rest of the face separately. Ask: \"How much does it sting, from 0 to 10?\".",
+      "illustration": "endpoint-scale.html",
+      "why": "<b>Rule:</b> a white spot (the skin turns white in one place, a sign that the acid has gone too deep) or stinging above 7 on the target area: remove the whole peel at once.",
+      "check": "The target areas and the rest of the face, each one separately.",
+      "stop": "A white spot or stinging above 7 on the target area: remove the whole peel at once."
+    },
+    {
+      "title": "Removal and protection",
+      "text": "Remove according to the manufacturer ([[neutralising]] or rinsing) from the whole face at once, then a cold compress, calming cream and SPF50.",
+      "check": "The peel has been removed from the whole face at once, and SPF50 is on."
+    }
+  ],
+  "after": {
+    "items": [
+      "48 hours: no sauna, strenuous exercise or hot water",
+      "Peeling on the target areas only is normal: do not pick",
+      "No acids or retinol for 5–7 days",
+      "SPF 50 every morning"
+    ],
+    "why": "<b>What to expect:</b> the target areas are a little pinker and may peel within two or three days, and the rest of the face stays calm."
+  },
+  "doctor": "A dark halo around the target area that does not lighten within two weeks, blisters, crusting, or burning that does not pass within 24 hours. Record it, photograph it and refer to a dermatologist.",
+  "series": {
+    "cards": [
+      [
+        "4–6 treatments",
+        "One every two weeks"
+      ],
+      [
+        "Target areas",
+        "An area that has improved comes off the list and stays with the general layer only"
+      ]
+    ],
+    "why": "<b>Records you must keep:</b> the marking sheet, the time of each layer, and a close-up photo of each target area."
+  },
+  "tip": "UK prerequisites: England plans to bring superficial chemical peels into its licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises. The scheme is not in force yet and has no start date, and a minimum client age of 18 has been proposed. Scotland, Wales and Northern Ireland have separate rules. Check the current position before you offer this peel. UK note: if the product contains salicylic acid (BHA), it should be a cosmetic with no more than 2% salicylic acid in a face product, and its UK safety report should cover professional use. A 20–30% BHA peel is not a compliant cosmetic. If in doubt, use mandelic or lactic acid. In a spot peel, photograph the target area close up, but the whole face as well. A mark that has lightened is a success only if no ring has formed around it.",
+  "glossary": [
+    [
+      "spot peel",
+      "Applying acid only to a mark or a small area, not to the whole face. It reduces the difference between the mark and the skin around it."
+    ],
+    [
+      "melasma",
+      "Symmetrical brown patches on the cheeks, forehead or above the lip, linked to hormones and sun. They react badly to any irritation and come back easily, so they are treated only very gently."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "preparation (priming)",
+      "A home routine for a few weeks before the treatment that gets the skin ready for acid and lowers the risk of pigmentation marks."
+    ],
+    [
+      "neutralising",
+      "Stopping the acid working with an alkaline solution or with water, according to the manufacturer's instructions."
+    ],
+    [
+      "SPF50",
+      "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
+    ],
+    [
+      "isotretinoin (Roaccutane)",
+      "A strong acne medicine taken as tablets. It thins the skin, so no peels for six months after it."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Indian Pigmentary Expert Group, melasma consensus (PMC5724304)",
+      "url": "https://europepmc.org/article/PMC/PMC5724304"
+    },
+    {
+      "title": "SR Cosmetics (Israel), professional protocols 2025 (acne series, pinpoint layer)",
+      "url": "https://img.skininc.com/files/base/allured/all/document/2025/06/SR_Professional_Protocols_2025.6841cd1977e34.pdf"
+    },
+    {
+      "title": "Castillo & Keri 2018, Chemical peels in the treatment of acne (PMC6053170)",
+      "url": "https://europepmc.org/article/PMC/PMC6053170"
+    },
+    {
+      "title": "EU SCCNFP opinion on alpha-hydroxy acids (salon products up to 30%, pH 3.0)",
+      "url": "https://ec.europa.eu/health/archive/ph_risk/committees/sccp/documents/out121_en.pdf"
+    },
+    {
+      "title": "Khunger, Prevention of complications in chemical peeling (PMC3047741)",
+      "url": "https://europepmc.org/article/PMC/PMC3047741"
+    }
+  ],
+  "purpose": "To give one gentle layer to the whole face and extra strength only on the target areas: marks, congestion or local texture.",
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Very superficial"
+    ],
+    [
+      "Skin types",
+      "All skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No peel"
+    ],
+    [
+      "Frequency",
+      "Every two weeks, 4–6 treatments"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "A spot layer without checking first",
+      "Check the skin after the general layer. Even pink: do not add more."
+    ],
+    [
+      "Leaving sharp edges",
+      "Blur the edges with a clean, dry brush, so that no halo forms."
+    ],
+    [
+      "A spot layer on melasma",
+      "Symmetrical patches: protocol 6.30."
+    ],
+    [
+      "Carrying on working on an area that has improved",
+      "An area that has improved comes off the list."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Let us mark together the areas that bother you. Only they will get an extra layer.\""
+    ],
+    [
+      "During",
+      "\"The areas we marked may sting more. If it goes up, tell me.\""
+    ],
+    [
+      "After",
+      "\"You may get peeling only on the areas we marked. That is normal. Do not pick, and SPF50 every morning.\""
+    ]
+  ]
+}
