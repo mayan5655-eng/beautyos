@@ -37,7 +37,7 @@ Read UK-EDITION.md and STYLE.md first. The pilot files in `protocols-en/` (03-01
 | צמר גפן | cotton wool |
 | איפור | make-up |
 | גלאנס: זמן / עומק / סוגי עור / הריון והנקה / תדירות / רמה | Time / Depth / Skin types / Pregnancy and breastfeeding / Frequency / Level |
-| רמה: מתחילה / בינונית / מתקדמת | Beginner / Intermediate / Advanced |
+| רמה: מתחילה / בינונית / מתקדמת / מנוסות | Beginner / Intermediate / Advanced / Experienced |
 | מד"א | call 999 |
 | חדר מיון | A&E |
 | רופא עור | dermatologist; רופא משפחה: GP |
