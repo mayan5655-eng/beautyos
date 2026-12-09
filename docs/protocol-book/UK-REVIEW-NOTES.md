@@ -999,3 +999,42 @@ HEBREW: 21.7 suits says pregnancy is "after the first trimester", but adapt and 
 HEBREW: 21.11, the Hebrew contra item lumps "a swollen, hot, painful calf, or shortness of breath" together as "medical help at once". I split them into the UK routes (same-day GP or NHS 111, or 999).
 HEBREW: 21.12 contra sends suspected Malassezia to "a doctor", while the doctor field sends the same signs to "a dermatologist". I used "her GP" in contra and "her GP or a dermatologist" in doctor.
 HEBREW: 21.3 contra lists "pregnancy and breastfeeding: no acid" as a contraindication item, and also lists it in adapt. This is consistent, just duplicated.
+
+## Batch 41 (21.13 to 21.22)
+
+Files: protocols-en/21-13 to 21-22 (10 files). validate_en.py: 10 files, 0 problems.
+
+UK tags applied (uk_scope.json):
+- 21.13 ok. Tip opens with "UK note:": the salon AHA / 21.14 peel option counts as a superficial peel (21.14 prerequisites apply to that step); GB 2% salicylic wording for the home BHA cleanser; strong BHA peel not a compliant cosmetic.
+- 21.14 licence. Standard licence paragraph ("this peel"), then "UK note:" salicylic 2%, strong BHA peel (14–30%) not compliant, use mandelic only if in doubt.
+- 21.15 licence. Paragraph names "the lactic acid step" (the urea-only option is not a peel). Suits row: under 18 needs parent's consent, and for the acid step 18+ by law in Scotland from 6 Sep 2027, proposed in England.
+- 21.16 licence. Paragraph names "the lactic acid step".
+- 21.17 licence. Whole treatment is a peel ("this peel").
+- 21.18 licence. Paragraph names "the BHA version"; "UK note:" salicylic 2% wording, enzyme only if in doubt.
+- 21.19 ok. "UK note:" retinol (GB no limit, EU/NI 0.3% face, tretinoin prescription-only), because the table allows body retinol.
+- 21.20 ok. "UK note:" the AHA option in the less strict column (21.3) is a superficial peel, so 21.3 prerequisites apply to that step; retinol wording as above.
+- 21.21, 21.22 ok, translate only, with UK referral wording.
+
+Referral wording:
+- 21.21: warning signs (bleeding, contractions, waters breaking, abdominal pain, severe headache, blurred vision, sudden swelling) -> "She contacts her midwife or maternity unit straight away, or calls 999 if it is severe". Hot, swollen calf -> urgent GP appointment or NHS 111 the same day; breathlessness -> 999. Hebrew "doctor or A&E" in after/say replaced accordingly.
+- 21.22: midwife, health visitor or GP (same day); heavy bleeding, breathlessness or chest pain -> 999. Calf -> urgent GP / NHS 111 same day. Low mood / thoughts of self-harm: Hebrew "family doctor or Tipat Halav (Israeli well-baby clinic)" -> "her GP or health visitor today, or NHS 111 (NHS 24 in Scotland) if it is urgent". Reviewer: consider adding Samaritans / 999 for immediate risk; I did not add it.
+- 21.14, 21.18 salicylism ("refer to a doctor if it does not pass") -> NHS 111 (NHS 24 in Scotland), or 999 if struggling to breathe (same as 06-09).
+- Everything else: GP, or dermatologist where the Hebrew says dermatologist.
+
+Glossary labels:
+- Reused exactly: BHA (salicylic acid), AHA (alpha hydroxy acids), mandelic acid, lactic acid, salicylism, isotretinoin (e.g. Roaccutane), comedones, Fitzpatrick scale, PIH, eczema, psoriasis, keratosis pilaris, enzyme exfoliant, folliculitis, seborrhoeic dermatitis, hyaluronic acid, side-lying position, DVT (deep vein thrombosis) (the urgent GP / NHS 111 wording).
+- New: yeast folliculitis (Malassezia), urea, friction darkening, acanthosis nigricans, stretch marks, red stretch marks, white stretch marks, centella, pre-eclampsia, caesarean section, diastasis recti.
+
+Other decisions:
+- Product rules: no hydroquinone or kojic acid in these 10 Hebrew files, so no note for them.
+- 21.19/21.20: the Hebrew "low cosmetic limit for retinol on the body" comes from EU Regulation 2024/996. Body text now says "in the EU"; table rows say "only a cosmetic body product". GB has no limit. Source kept as EU Regulation 2024/996.
+- 21.22 title: "Postnatal body care" (UK usage). "The check after the birth" -> "postnatal check".
+- No Israeli sources in this batch, so nothing is marked "(Israel)".
+- 21.21: the Hebrew contra says to offer a pregnancy-safe facial (13.13) for a high-risk pregnancy. Kept, but the reviewer may prefer "only with her midwife's agreement".
+
+HEBREW: 21.14 step "Watching" rates tingling from 0 to 10 (scale 1.2), but the "say" line during the treatment says "from one to ten". I translated both as written.
+HEBREW: 21.15 puts pregnancy in the stricter column, where mechanical exfoliation is "None", but the adapt list offers pregnant and breastfeeding clients a gentle sugar scrub (21.2).
+HEBREW: 21.18 standard and less strict columns put BHA on the whole scalp. 21.14 (and the salicylic source 21.18 itself cites) limit body BHA to one area per treatment because of salicylism. Should the scalp also be limited by area?
+HEBREW: 21.16 is "Beginner" (מתחילות), but the sister acid treatments 21.15 and 21.17 are "Experienced". In the UK it is tagged licence like the others.
+HEBREW: 21.13 standard and less strict columns use an AHA or the 21.14 peel in the salon, but the protocol is tagged ok. I handled it with a step-specific UK note, not a licence paragraph.
+- Coordinator: 21.22 doctor field now adds 999 for immediate risk and Samaritans 116 123.

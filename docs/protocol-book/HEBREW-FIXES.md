@@ -90,3 +90,8 @@
 - HEBREW: 21.11, the Hebrew contra item lumps "a swollen, hot, painful calf, or shortness of breath" together as "medical help at once". I split them into the UK routes (same-day GP or NHS 111, or 999).
 - HEBREW: 21.12 contra sends suspected Malassezia to "a doctor", while the doctor field sends the same signs to "a dermatologist". I used "her GP" in contra and "her GP or a dermatologist" in doctor.
 - HEBREW: 21.3 contra lists "pregnancy and breastfeeding: no acid" as a contraindication item, and also lists it in adapt. This is consistent, just duplicated.
+- HEBREW: 21.14 step "Watching" rates tingling from 0 to 10 (scale 1.2), but the "say" line during the treatment says "from one to ten". I translated both as written.
+- HEBREW: 21.15 puts pregnancy in the stricter column, where mechanical exfoliation is "None", but the adapt list offers pregnant and breastfeeding clients a gentle sugar scrub (21.2).
+- HEBREW: 21.18 standard and less strict columns put BHA on the whole scalp. 21.14 (and the salicylic source 21.18 itself cites) limit body BHA to one area per treatment because of salicylism. Should the scalp also be limited by area?
+- HEBREW: 21.16 is "Beginner" (מתחילות), but the sister acid treatments 21.15 and 21.17 are "Experienced". In the UK it is tagged licence like the others.
+- HEBREW: 21.13 standard and less strict columns use an AHA or the 21.14 peel in the salon, but the protocol is tagged ok. I handled it with a step-specific UK note, not a licence paragraph.
