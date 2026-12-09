@@ -1,0 +1,344 @@
+{
+  "id": "11-17-needle-free-meso-scalp",
+  "chapter": 11,
+  "chapterTitle": "Microneedling, needle-free mesotherapy and plasma",
+  "number": "11.17",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "prerequisites": true,
+  "title": "Needle-free mesotherapy for the scalp",
+  "subtitle": "A cosmetic [[scalp tonic]] delivered with [[electroporation]], for scalp care or for a client who does not want needles. Also as maintenance between courses of 11.7.",
+  "tags": [
+    "Depth: no penetration",
+    "40 minutes",
+    "All skin tones",
+    "Course or maintenance"
+  ],
+  "glance": [
+    [
+      "Time",
+      "40 minutes"
+    ],
+    [
+      "Depth",
+      "No penetration, scalp"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No treatment, postpone"
+    ],
+    [
+      "Frequency",
+      "Per the manufacturer"
+    ],
+    [
+      "Level",
+      "Experienced, with certification"
+    ]
+  ],
+  "purpose": "To care for the scalp and improve absorption of the cosmetic tonic, with no needles and no downtime.",
+  "prereq": {
+    "items": [
+      "[[certification]]: a certificate from a recognised course in [[electroporation]] and in the specific device, kept in the business file",
+      "A device with valid [[medical device registration]], used only within its intended uses",
+      "There are no needles in this treatment. A device that adds a needle head is a different treatment, with a sterile, single-use cartridge, and you work following 11.9",
+      "A water-based cosmetic product that the device manufacturer approves, in single-use packaging opened in front of the client",
+      "Professional liability insurance that names the treatment",
+      "Written consent before the course, and records at every treatment: the product and its [[batch number]], the areas and the skin's reaction",
+      "No injection of any kind. A beauty therapist does not inject",
+      "Check the limits: the information here is for background study, and the limits of the profession and its regulation may change or be interpreted differently by the authorities. Before you carry it out, check the law, guidance from the authorities, your professional insurance policy and your recognised training to see whether you may perform the treatment and under what conditions"
+    ],
+    "why": "<b>Why, even without needles:</b> the device takes a product through the skin using electricity. It is still a treatment in the grey area, with all the contraindications of electrical devices, so the same prerequisites apply."
+  },
+  "what": {
+    "text": "The same principle as on the face: short electrical pulses help the [[scalp tonic]] go in, without injuring the skin. Suits a sensitive scalp, a client who does not want needles, and the gaps between courses of scalp microneedling (11.7).",
+    "why": "<b>Why a cosmetic tonic only:</b> hair-loss products such as minoxidil are medicines, not cosmetics. Even without needles, you do not deliver a medicine. This is scalp care, not hair-loss treatment."
+  },
+  "suits": [
+    "A dry, tired or sensitive scalp",
+    "Gradual, stable thinning, as care only",
+    "A client who does not want needles",
+    "Maintenance between courses of 11.7"
+  ],
+  "contra": {
+    "items": [
+      "One of the prerequisites is missing (certification, a registered device, insurance, signed consent): do not treat",
+      "Pregnancy and breastfeeding: no treatment with an electrical device. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "A pacemaker, a defibrillator or any electronic implant",
+      "Epilepsy",
+      "A metal implant or a metal bridge in the treatment area",
+      "Heart disease, or cancer treatment now",
+      "Infection, active [[herpes]], an open wound or a rash in the area",
+      "Reduced sensation in the area (for example with diabetes): she will not feel if something is wrong",
+      "Sudden hair loss, loss in round patches, or loss with itching, pain or redness on the scalp: refer her for a check and do not treat",
+      "Psoriasis or dermatitis with inflamed scaling on the scalp",
+      "Minoxidil or any prescription product: it is not delivered in this treatment"
+    ],
+    "adapt": [
+      "Sensitive skin: the manufacturer's lowest intensity, and a [[patch test]] for the product",
+      "Retinol or a home peel: stop before the treatment, following the column in the table",
+      "After a peel or microneedling: not in the same week, unless the device manufacturer allows it",
+      "Coloured or chemically straightened hair: not in the same week"
+    ],
+    "why": "<b>Why:</b> these are the contraindications of every electrical device in the salon. The current can affect a pacemaker, concentrate around metal and irritate damaged skin."
+  },
+  "adjust": {
+    "intro": "On the scalp the column is set by how sensitive it is. A scalp that itches or reddens easily: the stricter column.",
+    "who": {
+      "s": "Sensitive or easily irritated skin, visible capillaries, Fitzpatrick IV–VI with a tendency to marks, and a first treatment with the device.",
+      "m": "Normal skin, Fitzpatrick I–III, with no particular sensitivity.",
+      "r": "Thick, oily skin that has already had the treatment with no reaction at all."
+    },
+    "rows": [
+      [
+        "Preparation",
+        "One week with no strong styling products, colour or chemical treatment",
+        "No special preparation",
+        "No special preparation"
+      ],
+      [
+        "Patch test",
+        "For the product, 24–48 hours before",
+        "For the product at the first treatment",
+        "Only when you change a product"
+      ],
+      [
+        "Retinol and acids at home",
+        "Stop a few days before, until the skin is completely calm",
+        "Not the evening before and not the evening of the treatment",
+        "Not the evening of the treatment"
+      ],
+      [
+        "First treatment",
+        "The manufacturer's lowest intensity",
+        "The manufacturer's lower end",
+        "The manufacturer's lower end"
+      ],
+      [
+        "When to increase",
+        "Only if the skin stayed calm after 2 treatments",
+        "After a calm treatment, by one step",
+        "Within the manufacturer's range"
+      ],
+      [
+        "End point",
+        "Very light pink, or no change",
+        "Light, even pink",
+        "Light, even pink"
+      ],
+      [
+        "Interval between treatments",
+        "The long end of what the manufacturer recommends",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Season",
+        "All year, with SPF",
+        "All year",
+        "All year"
+      ],
+      [
+        "Restrictions afterwards",
+        "One day with no heat, hairspray or gel, and one week with no colour",
+        "One day with no heat or styling products",
+        "One evening with no heat or styling products"
+      ]
+    ],
+    "why": "<b>Why:</b> electroporation does not injure the skin, so it is the safest choice for darker skin or skin prone to marks. The sensitivity is mainly to the ingredients in the product and to the current, so in the stricter column you test the product and start at the lowest intensity. Settings always follow the manufacturer and your training."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Prerequisites (required)",
+        "Certification: a certificate from a recognised course in electroporation and in the specific device, kept in the business file. A device with valid medical device registration, used only within its intended uses. There are no needles in this treatment. A device that adds a needle head is a different treatment, with a sterile, single-use cartridge, and you work following 11.9. A water-based cosmetic product that the device manufacturer approves, in single-use packaging opened in front of the client. Full details in the screening (11.1)."
+      ],
+      [
+        "On the day of the treatment",
+        "Hair washed the evening before, with no gel, hairspray or oil. No metal hairpins."
+      ]
+    ],
+    "why": "<b>Why:</b> an electrical device on irritated skin, or after a peel, feels stronger and irritates more. Calm skin takes the treatment better."
+  },
+  "equipment": [
+    "A registered [[electroporation]] device, with an [[electrode]] or comb that the manufacturer allows for the scalp",
+    "A water-based cosmetic [[scalp tonic]], in a single-use dose",
+    "A tail comb and plastic clips",
+    "Towels, a disinfectant for the electrode"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "photo-consent",
+    "devices"
+  ],
+  "steps": [
+    {
+      "title": "Prerequisites, forms and consent",
+      "text": "Before the client comes in, check your certificates, your insurance and the single-use product on the tray. The client fills in the {{form:general}} and the {{form:devices}}. Go through the \"when not to treat\" list together, and she signs the {{form:treatment-consent}}. Take a \"before\" photo in the same lighting at every treatment, after the {{form:photo-consent}}. Ask directly about a pacemaker, metal implants and epilepsy. Ask directly about pregnancy and breastfeeding.",
+      "why": "<b>Why every time:</b> medicines, pregnancy and the state of the skin change between treatments. What was true last month is not necessarily true today.",
+      "check": "All the prerequisites are in place, the form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "One prerequisite is missing, there is a sign from the \"when not to treat\" list, or she is pregnant or breastfeeding: do not treat."
+    },
+    {
+      "title": "Removing jewellery and checking the device",
+      "text": "The client takes off earrings, necklaces and hairpins. Check that the cables and the electrode are intact and clean, and that the device is calibrated per the manufacturer.",
+      "why": "<b>Why jewellery:</b> metal close to the treatment area concentrates the current and can cause a burn.",
+      "check": "No metal in the area, and the device is working properly.",
+      "stop": "A damaged cable or a device that has not been checked: do not use it."
+    },
+    {
+      "title": "Checking the scalp",
+      "text": "Before the product, part the hair into sections and check: scaling, redness, sores, bald patches and moles.",
+      "why": "<b>Why:</b> this is where you find hair loss that needs a check, or an irritated scalp that is not suitable for treatment today.",
+      "check": "A calm scalp.",
+      "stop": "A bald patch, inflammation or sores: stop and refer."
+    },
+    {
+      "title": "Preparing the scalp",
+      "text": "The hair was washed the evening before. Comb it, make sure there is no gel or hairspray residue, and part it into sections.",
+      "why": "<b>Why a clean scalp:</b> styling residue and oil do not conduct, and they irritate.",
+      "check": "The scalp is clean and calm.",
+      "stop": "Itching, stinging or redness already at this stage: do not treat today."
+    },
+    {
+      "title": "Opening the product",
+      "text": "Open a single-use dose of water-based cosmetic [[scalp tonic]] in front of the client, one that the device manufacturer approves for use with it. Record the [[batch number]].",
+      "why": "<b>Why only what the manufacturer approves:</b> the device is designed to work with a conductive product. Oil, a rich cream or a product with alcohol does not conduct properly and may irritate.",
+      "check": "The product suits the device and is in date.",
+      "stop": "The device manufacturer has not approved the product: do not use it."
+    },
+    {
+      "title": "Working with the electrode",
+      "text": "Apply the product to one area. Move the [[electrode]] in continuous contact with the skin, slowly and evenly. Part the hair into sections and work on the exposed scalp along each section, with the head that the manufacturer allows for the scalp. Settings follow the manufacturer and your training. Do not leave the client alone with a device that is switched on.",
+      "why": "<b>Why continuous contact:</b> when the electrode lifts and comes back, the current \"jumps\" and the client feels a sharp prickle. Continuous contact gives an even, pleasant sensation.",
+      "check": "Contact is continuous, with a pleasant feeling of slight tingling or slight warmth.",
+      "stop": "A strong metallic taste, sharp prickling, stinging or pain: turn it down or stop."
+    },
+    {
+      "title": "The end point",
+      "text": "Watch the skin throughout the treatment. What you are looking for: no change, or light pink.",
+      "why": "<b>Why light pink is enough:</b> the treatment does not injure the skin. Strong redness means irritation, from the current or from the product.",
+      "check": "The skin shows no change or is light pink, and the client is relaxed.",
+      "stop": "Patchy redness, streaks, hives or stinging: stop and remove the product with water."
+    },
+    {
+      "title": "Finishing",
+      "text": "Do not rinse off the tonic. Remove any excess from the forehead and the nape with a towel, and comb gently.",
+      "why": "<b>Why not rinse:</b> the home instruction is to leave the tonic on the scalp until the next hair wash, so you do not remove it here either. Excess on the forehead can drip into the eyes.",
+      "check": "The scalp is calm."
+    },
+    {
+      "title": "Cleaning the electrode and records",
+      "text": "Clean and disinfect the electrode per the manufacturer. Record in the file: the product and the batch number, the areas, and how the skin reacted.",
+      "why": "<b>Why keep records:</b> at the next treatment you will know where to carry on from, and if there is a reaction or a complaint, your records protect you.",
+      "check": "The client leaves with the instructions in writing, and the file is complete."
+    }
+  ],
+  "mistakes": [
+    [
+      "Treating any hair loss",
+      "Hair loss that is sudden, patchy or with inflammation: a check first."
+    ],
+    [
+      "Metal hairpins in the hair",
+      "Plastic clips only."
+    ],
+    [
+      "Delivering a medical product",
+      "A cosmetic tonic only."
+    ],
+    [
+      "Working through the hair",
+      "Sections, and work on the exposed scalp."
+    ],
+    [
+      "Leaving the client alone with the device",
+      "Do not leave the room."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This is scalp care, with no needles. You will feel slight tingling.\""
+    ],
+    [
+      "During",
+      "\"I am going section by section. If anything feels too warm, tell me.\""
+    ],
+    [
+      "After",
+      "\"You can wash your hair tomorrow. No colour and no hairspray today.\""
+    ]
+  ],
+  "after": {
+    "items": [
+      "Do not wash your hair this evening, so that the tonic stays on",
+      "Today: no gel, hairspray or hair oil",
+      "One week with no colour or chemical treatment",
+      "To be expected: a fresh scalp, sometimes slightly pink for a few hours"
+    ],
+    "why": "<b>Why:</b> there are no wounds in the skin, so the restrictions are light. But the product is absorbed deeper than usual, and heat or acids the same evening irritate."
+  },
+  "doctor": "Refer to a doctor, and do not treat, when there is: sudden hair loss, loss in patches, after giving birth or an illness, or with itching, pain and inflamed scaling. And after a treatment: a rash, stinging or a painful spot on the scalp that does not pass within 48 hours.",
+  "series": {
+    "cards": [
+      [
+        "Course",
+        "A course per the manufacturer, or maintenance between courses of 11.7."
+      ],
+      [
+        "Records you must keep",
+        "The tonic and its [[batch number]], the thinning areas, and photos from above in the same lighting."
+      ]
+    ],
+    "why": "<b>Why photos from above:</b> that way you see in time if the thinning is getting worse, and then refer her for a check. Compare the same parting in the same lighting."
+  },
+  "tip": "UK prerequisites: England plans to bring this procedure into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. In Scotland, superficial peels, microneedling under 1.5 mm, radiofrequency and light treatments need a licence from 6 September 2027, and clients must be 18 or over. Wales and Northern Ireland have their own rules. Check the current position where you work before you offer it. Combine this treatment with a short scalp massage at the end, with no pressure on the areas you worked on. The client remembers the treatment as pleasant, and that is what keeps her on a long course.",
+  "glossary": [
+    [
+      "scalp tonic",
+      "A cosmetic product for the scalp, for example with peptides and amino acids. Not a medicine. Hair-loss products such as minoxidil are medicines."
+    ],
+    [
+      "electroporation",
+      "A device that sends short electrical pulses that open tiny passages in the skin for a moment, so that serum goes in without needles. Also called needle-free mesotherapy."
+    ],
+    [
+      "certification",
+      "A certificate from a recognised course in the treatment and in the specific device. Keep a copy in the business file."
+    ],
+    [
+      "medical device registration",
+      "Official registration of a device as a medical device. A registered device comes with intended uses and limits of use, and you work only within them."
+    ],
+    [
+      "batch number",
+      "The production number printed on the packaging. Record it in the file, so that if there is a problem with a batch, you know who received it."
+    ],
+    [
+      "herpes",
+      "A cold sore on the lip. The virus lies dormant in the skin and can wake up after needles, heat, plasma or a peel."
+    ],
+    [
+      "patch test",
+      "Applying the product to a small spot near the jawline 24–48 hours before the treatment, to see that there is no reaction."
+    ],
+    [
+      "electrode",
+      "The part of the device that touches the skin and delivers the pulses."
+    ]
+  ],
+  "sources": [
+    "A professional article on electroporation (Professional Beauty) and reviews of the mechanism",
+    "A training booklet from a professional skincare company on devices: electrical contraindications",
+    "Review of mesotherapy treatments for hair: hair-loss products are prescription-only (PMC13323846)",
+    "Systematic review: microneedling for hair loss (PMC8776974)",
+    "Ministry of Health response (Israel, 2023): injections of any kind are a medical procedure"
+  ],
+  "reviewed": null
+}

@@ -1,0 +1,359 @@
+{
+  "id": "11-15-needle-free-meso-brightening",
+  "chapter": 11,
+  "chapterTitle": "Microneedling, needle-free mesotherapy and plasma",
+  "number": "11.15",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "prerequisites": true,
+  "title": "Needle-free mesotherapy for brightening",
+  "subtitle": "A cosmetic brightening serum delivered with [[electroporation]], for darker skin or skin that tends to mark. Of the brightening treatments in this chapter, this one carries the lowest risk of [[PIH]].",
+  "tags": [
+    "Depth: no penetration",
+    "45 minutes",
+    "All skin tones, suits darker skin",
+    "Course"
+  ],
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "No penetration, skin surface"
+    ],
+    [
+      "Skin types",
+      "All, preferred for darker skin"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No treatment, postpone"
+    ],
+    [
+      "Frequency",
+      "Per the manufacturer, in a course"
+    ],
+    [
+      "Level",
+      "Experienced, with certification"
+    ]
+  ],
+  "purpose": "To even out tone and lighten marks without injuring the skin, so as not to trigger new marks on skin that tends to them.",
+  "prereq": {
+    "items": [
+      "[[certification]]: a certificate from a recognised course in [[electroporation]] and in the specific device, kept in the business file",
+      "A device with valid [[medical device registration]], used only within its intended uses",
+      "There are no needles in this treatment. A device that adds a needle head is a different treatment, with a sterile, single-use cartridge, and you work following 11.9",
+      "A water-based cosmetic product that the device manufacturer approves, in single-use packaging opened in front of the client",
+      "Professional liability insurance that names the treatment",
+      "Written consent before the course, and records at every treatment: the product and its [[batch number]], the areas and the skin's reaction",
+      "No injection of any kind. A beauty therapist does not inject",
+      "Check the limits: the information here is for background study, and the limits of the profession and its regulation may change or be interpreted differently by the authorities. Before you carry it out, check the law, guidance from the authorities, your professional insurance policy and your recognised training to see whether you may perform the treatment and under what conditions"
+    ],
+    "why": "<b>Why, even without needles:</b> the device takes a product through the skin using electricity. It is still a treatment in the grey area, with all the contraindications of electrical devices, so the same prerequisites apply."
+  },
+  "what": {
+    "text": "On darker skin or skin that tends to mark, any injury can leave a new mark ([[PIH]]). [[electroporation]] takes a cosmetic brightening serum into the skin without injuring it, so it is the safe route for this skin.",
+    "why": "<b>Why this is the lowest risk:</b> there are no open channels, no healing inflammation and no irritation that wakes up the pigment cells. What is left to watch is irritation from the product, so you test it beforehand."
+  },
+  "suits": [
+    "Darker skin (Fitzpatrick IV–VI) with marks or uneven tone",
+    "Dark marks after acne ([[PIH]])",
+    "Skin that reacted to a previous treatment with a mark",
+    "A client who is not suitable for needles"
+  ],
+  "contra": {
+    "items": [
+      "One of the prerequisites is missing (certification, a registered device, insurance, signed consent): do not treat",
+      "Pregnancy and breastfeeding: no treatment with an electrical device. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "A pacemaker, a defibrillator or any electronic implant",
+      "Epilepsy",
+      "A metal implant or a metal bridge in the treatment area",
+      "Heart disease, or cancer treatment now",
+      "Infection, active [[herpes]], an open wound or a rash in the area",
+      "Reduced sensation in the area (for example with diabetes): she will not feel if something is wrong",
+      "A mark that has changed, is raised, is bleeding or is unclear: refer to a doctor and do not treat",
+      "A serum with hydroquinone, tranexamic acid as a medicine, or any prescription product: it does not go into this treatment"
+    ],
+    "adapt": [
+      "Filler or Botox in the area recently, or sunburn: postpone following your training and the device manufacturer's instructions",
+      "Sensitive skin: the manufacturer's lowest intensity, and a [[patch test]] for the product",
+      "Retinol or a home peel: stop before the treatment, following the column in the table",
+      "After a peel or microneedling: not in the same week, unless the device manufacturer allows it",
+      "[[melasma]]: suitable, in the stricter column, with an explanation that melasma comes back with sun and hormones"
+    ],
+    "why": "<b>Why:</b> these are the contraindications of every electrical device in the salon. The current can affect a pacemaker, concentrate around metal and irritate damaged skin."
+  },
+  "adjust": {
+    "intro": "Choose the group by how sensitive the skin is and the tendency to marks. Here the stricter column is the default for the first treatment, because the clients who come for this treatment tend to mark.",
+    "who": {
+      "s": "Sensitive or easily irritated skin, visible capillaries, Fitzpatrick IV–VI with a tendency to marks, and a first treatment with the device.",
+      "m": "Normal skin, Fitzpatrick I–III, with no particular sensitivity.",
+      "r": "Thick, oily skin that has already had the treatment with no reaction at all."
+    },
+    "rows": [
+      [
+        "Preparation",
+        "One week of SPF and gentle products only",
+        "No special preparation",
+        "No special preparation"
+      ],
+      [
+        "Patch test",
+        "For the product, 24–48 hours before",
+        "For the product at the first treatment",
+        "Only when you change a product"
+      ],
+      [
+        "Retinol and acids at home",
+        "Stop a few days before, until the skin is completely calm",
+        "Not the evening before and not the evening of the treatment",
+        "Not the evening of the treatment"
+      ],
+      [
+        "First treatment",
+        "The manufacturer's lowest intensity",
+        "The manufacturer's lower end",
+        "The manufacturer's lower end"
+      ],
+      [
+        "When to increase",
+        "Only if the skin stayed calm after 2 treatments",
+        "After a calm treatment, by one step",
+        "Within the manufacturer's range"
+      ],
+      [
+        "End point",
+        "Very light pink, or no change",
+        "Light, even pink",
+        "Light, even pink"
+      ],
+      [
+        "Interval between treatments",
+        "The long end of what the manufacturer recommends",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Season",
+        "All year, with SPF",
+        "All year",
+        "All year"
+      ],
+      [
+        "Restrictions afterwards",
+        "One day with no heat, heavy make-up or acids",
+        "One day with no heat or acids",
+        "One evening with no heat or acids"
+      ],
+      [
+        "Sun protection",
+        "SPF 50 every morning and reapplied, a hat",
+        "SPF 50 every morning",
+        "SPF 50 every morning"
+      ]
+    ],
+    "why": "<b>Why:</b> electroporation does not injure the skin, so it is the safest choice for darker skin or skin prone to marks. The sensitivity is mainly to the ingredients in the product and to the current, so in the stricter column you test the product and start at the lowest intensity. Settings always follow the manufacturer and your training."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Prerequisites (required)",
+        "Certification: a certificate from a recognised course in electroporation and in the specific device, kept in the business file. A device with valid medical device registration, used only within its intended uses. There are no needles in this treatment. A device that adds a needle head is a different treatment, with a sterile, single-use cartridge, and you work following 11.9. A water-based cosmetic product that the device manufacturer approves, in single-use packaging opened in front of the client. Full details in the screening (11.1)."
+      ],
+      [
+        "One week before",
+        "SPF 50 every morning, no tanning."
+      ],
+      [
+        "Patch test",
+        "For the brightening serum, 24–48 hours before, near the jawline."
+      ]
+    ],
+    "why": "<b>Why:</b> an electrical device on irritated skin, or after a peel, feels stronger and irritates more. Calm skin takes the treatment better."
+  },
+  "equipment": [
+    "A registered [[electroporation]] device, with a clean, disinfected [[electrode]]",
+    "A gentle cleanser, an enzyme exfoliant or gommage",
+    "Damp towels",
+    "A calming mask, a moisturiser, sunscreen",
+    "A disinfectant for the electrode, per the manufacturer",
+    "A water-based cosmetic brightening serum, in a single-use dose, approved by the device manufacturer"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "photo-consent",
+    "devices"
+  ],
+  "steps": [
+    {
+      "title": "Prerequisites, forms and consent",
+      "text": "Before the client comes in, check your certificates, your insurance and the single-use product on the tray. The client fills in the {{form:general}} and the {{form:devices}}. You complete the {{form:skin-assessment}}. Go through the \"when not to treat\" list together, and she signs the {{form:treatment-consent}}. Take a \"before\" photo in the same lighting at every treatment, after the {{form:photo-consent}}. Ask directly about a pacemaker, metal implants and epilepsy. Ask directly about pregnancy and breastfeeding.",
+      "why": "<b>Why every time:</b> medicines, pregnancy and the state of the skin change between treatments. What was true last month is not necessarily true today.",
+      "check": "All the prerequisites are in place, the form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "One prerequisite is missing, there is a sign from the \"when not to treat\" list, or she is pregnant or breastfeeding: do not treat."
+    },
+    {
+      "title": "Removing jewellery and checking the device",
+      "text": "The client takes off earrings, necklaces and hairpins. Check that the cables and the electrode are intact and clean, and that the device is calibrated per the manufacturer.",
+      "why": "<b>Why jewellery:</b> metal close to the treatment area concentrates the current and can cause a burn.",
+      "check": "No metal in the area, and the device is working properly.",
+      "stop": "A damaged cable or a device that has not been checked: do not use it."
+    },
+    {
+      "title": "Cleansing and a gentle exfoliation",
+      "text": "Double cleanse and dry. A gentle enzyme exfoliant or gommage, following the column. No acid peel and no scraping of the top layer of skin with a blade ([[dermaplaning]]) in the same treatment, unless the device manufacturer allows it.",
+      "why": "<b>Why no strong exfoliation:</b> current and product on freshly exfoliated skin feel like stinging, and irritate.",
+      "check": "The skin is clean and calm.",
+      "stop": "Redness or stinging already at this stage: skip the exfoliation, and carry on only if the skin calms down."
+    },
+    {
+      "title": "Opening the product",
+      "text": "Open a single-use dose of water-based cosmetic brightening serum in front of the client, one that the device manufacturer approves for use with it. Record the [[batch number]].",
+      "why": "<b>Why only what the manufacturer approves:</b> the device is designed to work with a conductive product. Oil, a rich cream or a product with alcohol does not conduct properly and may irritate.",
+      "check": "The product suits the device and is in date.",
+      "stop": "The device manufacturer has not approved the product: do not use it."
+    },
+    {
+      "title": "Working with the electrode",
+      "text": "Apply the product to one area. Move the [[electrode]] in continuous contact with the skin, slowly and evenly. Work evenly over the whole face, not only on the marks. Settings follow the manufacturer and your training. Do not leave the client alone with a device that is switched on.",
+      "why": "<b>Why continuous contact:</b> when the electrode lifts and comes back, the current \"jumps\" and the client feels a sharp prickle. Continuous contact gives an even, pleasant sensation.",
+      "check": "Contact is continuous, with a pleasant feeling of slight tingling or slight warmth.",
+      "stop": "A strong metallic taste, sharp prickling, stinging or pain: turn it down or stop."
+    },
+    {
+      "title": "The end point",
+      "text": "Watch the skin throughout the treatment. What you are looking for: no change, or very light pink.",
+      "why": "<b>Why light pink is enough:</b> the treatment does not injure the skin. Strong redness means irritation, from the current or from the product.",
+      "check": "The skin shows no change or is very light pink, and the client is relaxed.",
+      "stop": "Patchy redness, streaks, hives or stinging: stop and remove the product with water."
+    },
+    {
+      "title": "Removing residue and a mask",
+      "text": "Remove the product residue with a damp towel, and apply a calming mask to suit the skin type.",
+      "why": "<b>Why:</b> the mask calms the skin and locks in hydration, and lets you see that the skin has settled before the client leaves.",
+      "check": "The skin is calm."
+    },
+    {
+      "title": "Protection, waste and records",
+      "text": "Sunscreen. Clean and disinfect the electrode per the manufacturer. Record in the file: the product and the batch number, the areas, and how the skin reacted.",
+      "why": "<b>Why keep records:</b> at the next treatment you will know where to carry on from, and if there is a reaction or a complaint, your records protect you.",
+      "check": "The client leaves with sunscreen on, the instructions in writing, and the file complete."
+    }
+  ],
+  "mistakes": [
+    [
+      "Working hard on the marks",
+      "The same work over the whole face, at the low intensity."
+    ],
+    [
+      "Skipping the patch test",
+      "On skin that tends to mark, even irritation from a product leaves a mark."
+    ],
+    [
+      "Promising that the marks will disappear",
+      "Explain that any change, if there is one, is gradual and depends on sun protection."
+    ],
+    [
+      "A serum with a prescription ingredient",
+      "Only a cosmetic product."
+    ],
+    [
+      "Leaving the client alone with the device",
+      "Do not leave the room."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I chose a treatment without needles for you, because your skin reacts to injury with marks. There is no injury here.\""
+    ],
+    [
+      "During",
+      "\"You will feel slight tingling. If it gets too warm, I will turn it down.\""
+    ],
+    [
+      "After",
+      "\"The sun decides the result. Sunscreen every morning and reapplied at midday, in winter too.\""
+    ]
+  ],
+  "after": {
+    "items": [
+      "This evening: no acids, retinol or home peels",
+      "One day: no sauna and no hard exercise",
+      "Light make-up is fine from tomorrow morning",
+      "SPF 50 every morning and reapplied at midday, a wide-brimmed hat",
+      "To be expected: no redness, or light pink that passes within hours"
+    ],
+    "why": "<b>Why:</b> there are no wounds in the skin, so the restrictions are light. But the product is absorbed deeper than usual, and heat or acids the same evening irritate."
+  },
+  "doctor": "Refer to a doctor if: a rash, hives or swelling appear and do not pass within 48 hours. There is a sign of a burn (a blister, a painful spot). [[herpes]] breaks out. The client reports palpitations, dizziness or an unusual feeling during the treatment. Also: a mark that gets worse during the course.",
+  "series": {
+    "cards": [
+      [
+        "Course",
+        "A course of several treatments per the manufacturer, assessed with photos. It can be done all year round, with protection."
+      ],
+      [
+        "Records you must keep",
+        "The product and its [[batch number]], a photo in the same lighting, and every new mark with its date."
+      ]
+    ],
+    "why": "<b>Why photos:</b> brightening is slow. Without a comparison, the client will not see the change and will give up halfway."
+  },
+  "tip": "UK prerequisites: England plans to bring this procedure into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. In Scotland, superficial peels, microneedling under 1.5 mm, radiofrequency and light treatments need a licence from 6 September 2027, and clients must be 18 or over. Wales and Northern Ireland have their own rules. Check the current position where you work before you offer it. UK note: hydroquinone is banned in UK cosmetics. When a client with darker skin asks for microneedling for marks, explain that the needles may create exactly what she wants to get rid of. Most clients prefer the safe route once you explain why.",
+  "glossary": [
+    [
+      "electroporation",
+      "A device that sends short electrical pulses that open tiny passages in the skin for a moment, so that serum goes in without needles. Also called needle-free mesotherapy."
+    ],
+    [
+      "PIH",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ],
+    [
+      "certification",
+      "A certificate from a recognised course in the treatment and in the specific device. Keep a copy in the business file."
+    ],
+    [
+      "medical device registration",
+      "Official registration of a device as a medical device. A registered device comes with intended uses and limits of use, and you work only within them."
+    ],
+    [
+      "batch number",
+      "The production number printed on the packaging. Record it in the file, so that if there is a problem with a batch, you know who received it."
+    ],
+    [
+      "herpes",
+      "A cold sore on the lip. The virus lies dormant in the skin and can wake up after needles, heat, plasma or a peel."
+    ],
+    [
+      "patch test",
+      "Applying the product to a small spot near the jawline 24–48 hours before the treatment, to see that there is no reaction."
+    ],
+    [
+      "melasma",
+      "Symmetrical brown patches on the cheeks, forehead and upper lip, linked to hormones and sun. They get worse with heat and irritation."
+    ],
+    [
+      "electrode",
+      "The part of the device that touches the skin and delivers the pulses."
+    ],
+    [
+      "dermaplaning",
+      "Exfoliation with a sterile, single-use blade that scrapes off dead cells and vellus hair at a low angle."
+    ]
+  ],
+  "sources": [
+    "A professional article on electroporation (Professional Beauty) and reviews of the mechanism",
+    "A training booklet from a professional skincare company on devices: electrical contraindications",
+    "FDA: information on microneedling devices, risks and clients who are not suitable (fda.gov)",
+    "American Academy of Dermatology (AAD): complications of microneedling and granulomas from serums",
+    "Ministry of Health response (Israel, 2023): injections of any kind are a medical procedure"
+  ],
+  "reviewed": null
+}

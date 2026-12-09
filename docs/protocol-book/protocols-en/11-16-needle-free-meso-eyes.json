@@ -1,0 +1,367 @@
+{
+  "id": "11-16-needle-free-meso-eyes",
+  "chapter": 11,
+  "chapterTitle": "Microneedling, needle-free mesotherapy and plasma",
+  "number": "11.16",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "prerequisites": true,
+  "title": "Needle-free mesotherapy for the eye area",
+  "subtitle": "A cosmetic eye serum delivered with [[electroporation]], for puffiness and brown circles, followed by a cold compress. You work on the bone below and beside the eye, not on the eyelid.",
+  "tags": [
+    "Depth: no penetration",
+    "30 minutes",
+    "All skin tones",
+    "Course"
+  ],
+  "glance": [
+    [
+      "Time",
+      "30 minutes"
+    ],
+    [
+      "Depth",
+      "No penetration, skin surface"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No treatment, postpone"
+    ],
+    [
+      "Frequency",
+      "Per the manufacturer, in a course"
+    ],
+    [
+      "Level",
+      "Experienced, with certification"
+    ]
+  ],
+  "purpose": "To reduce puffiness and freshen brown circles under the eyes, with gentle work on the bone and without touching the eyelid.",
+  "prereq": {
+    "items": [
+      "[[certification]]: a certificate from a recognised course in [[electroporation]] and in the specific device, kept in the business file",
+      "A device with valid [[medical device registration]], used only within its intended uses",
+      "There are no needles in this treatment. A device that adds a needle head is a different treatment, with a sterile, single-use cartridge, and you work following 11.9",
+      "A water-based cosmetic product that the device manufacturer approves, in single-use packaging opened in front of the client",
+      "Professional liability insurance that names the treatment",
+      "Written consent before the course, and records at every treatment: the product and its [[batch number]], the areas and the skin's reaction",
+      "No injection of any kind. A beauty therapist does not inject",
+      "Check the limits: the information here is for background study, and the limits of the profession and its regulation may change or be interpreted differently by the authorities. Before you carry it out, check the law, guidance from the authorities, your professional insurance policy and your recognised training to see whether you may perform the treatment and under what conditions"
+    ],
+    "why": "<b>Why, even without needles:</b> the device takes a product through the skin using electricity. It is still a treatment in the grey area, with all the contraindications of electrical devices, so the same prerequisites apply."
+  },
+  "what": {
+    "text": "Under the eyes the skin is thin, and fluid collects there easily. [[electroporation]] with a cosmetic eye serum, followed by a cold compress, freshens the area and reduces puffiness for a while. Brown circles from pigment lighten slowly. Blue circles from blood vessels, and a deep hollow, do not change with this treatment.",
+    "why": "<b>Why on the bone and not on the eyelid:</b> electrical devices are not used on the eyelid, because the eye lies directly beneath it. On the bony edge of the [[orbital rim]], below the eye and to the side, there is bone between the device and the eye, and that is where you work, gently, and only with a head that the manufacturer allows for the eye area."
+  },
+  "suits": [
+    "Mild puffiness under the eyes, mainly in the morning",
+    "Brown circles from pigment",
+    "Dry, thin skin under the eyes",
+    "A client who wants an eye treatment without needles"
+  ],
+  "contra": {
+    "items": [
+      "One of the prerequisites is missing (certification, a registered device, insurance, signed consent): do not treat",
+      "Pregnancy and breastfeeding: no treatment with an electrical device. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "A pacemaker, a defibrillator or any electronic implant",
+      "Epilepsy",
+      "A metal implant or a metal bridge in the treatment area",
+      "Heart disease, or cancer treatment now",
+      "Infection, active [[herpes]], an open wound or a rash in the area",
+      "Reduced sensation in the area (for example with diabetes): she will not feel if something is wrong",
+      "The device has no head that the manufacturer allows for the eye area: do not treat this area",
+      "Sudden puffiness, puffiness around one eye, or puffiness with redness and itching: refer to a doctor",
+      "An eye infection, or eye surgery or laser eye surgery recently",
+      "Contact lenses: take them out first"
+    ],
+    "adapt": [
+      "Filler or Botox in the area recently, or sunburn: postpone following your training and the device manufacturer's instructions",
+      "Sensitive skin: the manufacturer's lowest intensity, and a [[patch test]] for the product",
+      "Retinol or a home peel: stop before the treatment, following the column in the table",
+      "After a peel or microneedling: not in the same week, unless the device manufacturer allows it",
+      "Blue circles or a deep hollow: explain that the treatment will not change them, and treat only if she understands"
+    ],
+    "why": "<b>Why:</b> these are the contraindications of every electrical device in the salon. The current can affect a pacemaker, concentrate around metal and irritate damaged skin."
+  },
+  "adjust": {
+    "intro": "In the eye area every client starts in the stricter column at the first treatment. The skin here is thinner than anywhere else.",
+    "who": {
+      "s": "Sensitive or easily irritated skin, visible capillaries, Fitzpatrick IV–VI with a tendency to marks, and a first treatment with the device.",
+      "m": "Normal skin, Fitzpatrick I–III, with no particular sensitivity.",
+      "r": "Thick, oily skin that has already had the treatment with no reaction at all."
+    },
+    "rows": [
+      [
+        "Preparation",
+        "One week of SPF and gentle products only",
+        "No special preparation",
+        "No special preparation"
+      ],
+      [
+        "Patch test",
+        "For the product, 24–48 hours before",
+        "For the product at the first treatment",
+        "Only when you change a product"
+      ],
+      [
+        "Retinol and acids at home",
+        "Stop a few days before, until the skin is completely calm",
+        "Not the evening before and not the evening of the treatment",
+        "Not the evening of the treatment"
+      ],
+      [
+        "First treatment",
+        "The manufacturer's lowest intensity",
+        "The manufacturer's lower end",
+        "The manufacturer's lower end"
+      ],
+      [
+        "When to increase",
+        "Only if the skin stayed calm after 2 treatments",
+        "After a calm treatment, by one step",
+        "Within the manufacturer's range"
+      ],
+      [
+        "End point",
+        "Very light pink, or no change",
+        "Light, even pink",
+        "Light, even pink"
+      ],
+      [
+        "Interval between treatments",
+        "The long end of what the manufacturer recommends",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Season",
+        "All year, with SPF",
+        "All year",
+        "All year"
+      ],
+      [
+        "Restrictions afterwards",
+        "One day with no heat, heavy make-up or acids",
+        "One day with no heat or acids",
+        "One evening with no heat or acids"
+      ],
+      [
+        "Working boundary",
+        "On the bone only, well away from the lash line",
+        "On the bone only",
+        "On the bone only"
+      ],
+      [
+        "Cold compress afterwards",
+        "Always",
+        "Always",
+        "Always"
+      ]
+    ],
+    "why": "<b>Why:</b> electroporation does not injure the skin, so it is the safest choice for darker skin or skin prone to marks. The sensitivity is mainly to the ingredients in the product and to the current, so in the stricter column you test the product and start at the lowest intensity. Settings always follow the manufacturer and your training."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Prerequisites (required)",
+        "Certification: a certificate from a recognised course in electroporation and in the specific device, kept in the business file. A device with valid medical device registration, used only within its intended uses. There are no needles in this treatment. A device that adds a needle head is a different treatment, with a sterile, single-use cartridge, and you work following 11.9. A water-based cosmetic product that the device manufacturer approves, in single-use packaging opened in front of the client. Full details in the screening (11.1)."
+      ],
+      [
+        "On the day of the treatment",
+        "No eye make-up and no contact lenses."
+      ],
+      [
+        "Patch test",
+        "For the eye serum, 24–48 hours before, near the jawline."
+      ]
+    ],
+    "why": "<b>Why:</b> an electrical device on irritated skin, or after a peel, feels stronger and irritates more. Calm skin takes the treatment better."
+  },
+  "equipment": [
+    "A registered [[electroporation]] device, with a clean, disinfected [[electrode]]",
+    "A gentle cleanser and eye make-up remover",
+    "Damp towels",
+    "A moisturiser, sunscreen",
+    "A disinfectant for the electrode, per the manufacturer",
+    "A dedicated head for the eye area, if the manufacturer allows it",
+    "A water-based cosmetic eye serum, in a single-use dose",
+    "Eye pads, a cold compress wrapped in cloth"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "photo-consent",
+    "devices"
+  ],
+  "steps": [
+    {
+      "title": "Prerequisites, forms and consent",
+      "text": "Before the client comes in, check your certificates, your insurance and the single-use product on the tray. The client fills in the {{form:general}} and the {{form:devices}}. You complete the {{form:skin-assessment}}. Go through the \"when not to treat\" list together, and she signs the {{form:treatment-consent}}. Take a \"before\" photo in the same lighting at every treatment, after the {{form:photo-consent}}. Ask directly about a pacemaker, metal implants and epilepsy. Ask directly about pregnancy and breastfeeding.",
+      "why": "<b>Why every time:</b> medicines, pregnancy and the state of the skin change between treatments. What was true last month is not necessarily true today.",
+      "check": "All the prerequisites are in place, the form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "One prerequisite is missing, there is a sign from the \"when not to treat\" list, or she is pregnant or breastfeeding: do not treat."
+    },
+    {
+      "title": "Removing jewellery and checking the device",
+      "text": "The client takes off earrings, necklaces and hairpins. Check that the cables and the electrode are intact and clean, and that the device is calibrated per the manufacturer.",
+      "why": "<b>Why jewellery:</b> metal close to the treatment area concentrates the current and can cause a burn.",
+      "check": "No metal in the area, and the device is working properly.",
+      "stop": "A damaged cable or a device that has not been checked: do not use it."
+    },
+    {
+      "title": "Cleansing",
+      "text": "Remove eye make-up with a gentle remover, double cleanse and dry. No exfoliation in the eye area.",
+      "why": "<b>Why no exfoliation:</b> the skin under the eye is thin, and current on freshly exfoliated skin feels like stinging.",
+      "check": "The skin is clean and calm.",
+      "stop": "Redness or stinging already at this stage: do not treat today."
+    },
+    {
+      "title": "Opening the product",
+      "text": "Open a single-use dose of water-based cosmetic eye serum in front of the client, one that the device manufacturer approves for use with it. Record the [[batch number]].",
+      "why": "<b>Why only what the manufacturer approves:</b> the device is designed to work with a conductive product. Oil, a rich cream or a product with alcohol does not conduct properly and may irritate.",
+      "check": "The product suits the device and is in date.",
+      "stop": "The device manufacturer has not approved the product: do not use it."
+    },
+    {
+      "title": "Working with the electrode",
+      "text": "Apply the product to one area. Move the [[electrode]] in continuous contact with the skin, slowly and evenly. With the dedicated eye-area head: on the bone below the eye and at the outer side, moving from the inner side towards the temple. The client keeps her eyes closed the whole time. Do not go onto the eyelid and do not come close to the lash line. Settings follow the manufacturer and your training. Do not leave the client alone with a device that is switched on.",
+      "why": "<b>Why continuous contact:</b> when the electrode lifts and comes back, the current \"jumps\" and the client feels a sharp prickle. Continuous contact gives an even, pleasant sensation.",
+      "check": "Contact is continuous, with a pleasant feeling of slight tingling or slight warmth.",
+      "stop": "A strong metallic taste, sharp prickling, stinging or pain: turn it down or stop."
+    },
+    {
+      "title": "The end point",
+      "text": "Watch the skin throughout the treatment. What you are looking for: no change, or very light pink.",
+      "why": "<b>Why light pink is enough:</b> the treatment does not injure the skin. Strong redness means irritation, from the current or from the product.",
+      "check": "The skin shows no change or is very light pink, and the client is relaxed.",
+      "stop": "Patchy redness, streaks, hives or stinging: stop and remove the product with water."
+    },
+    {
+      "title": "Removing residue",
+      "text": "Remove the product residue with a damp towel, gently and without pulling the skin.",
+      "why": "<b>Why before the compress:</b> a compress on a layer of conductive serum stays sticky, and on clean skin you can see better that the skin has settled.",
+      "check": "The skin is clean and calm."
+    },
+    {
+      "title": "Cold compress",
+      "text": "A cold compress wrapped in cloth under the eyes, for a few minutes. The client lies with her head slightly raised.",
+      "why": "<b>Why:</b> cold narrows the blood vessels and speeds up the reduction in puffiness. It is half of the immediate result of the treatment.",
+      "check": "The puffiness has gone down and the skin is calm.",
+      "stop": "The client complains of pain or that it is too cold: add a layer of cloth."
+    },
+    {
+      "title": "Protection, waste and records",
+      "text": "Sunscreen. Clean and disinfect the electrode per the manufacturer. Record in the file: the product and the batch number, the areas, and how the skin reacted.",
+      "why": "<b>Why keep records:</b> at the next treatment you will know where to carry on from, and if there is a reaction or a complaint, your records protect you.",
+      "check": "The client leaves with sunscreen on, the instructions in writing, and the file complete."
+    }
+  ],
+  "mistakes": [
+    [
+      "Working on the eyelid",
+      "On the bone only, below and to the side."
+    ],
+    [
+      "An ordinary face head under the eye",
+      "Only a head that the manufacturer allows for the eye area; otherwise you do not treat there."
+    ],
+    [
+      "Promising that blue circles will disappear",
+      "Explain what type of circles she has and what will change."
+    ],
+    [
+      "Forgetting the compress",
+      "It is part of the treatment."
+    ],
+    [
+      "Working with contact lenses in",
+      "Take them out first."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Keep your eyes closed the whole time. I am working on the bone, not on the eyelid.\""
+    ],
+    [
+      "During",
+      "\"If you feel anything inside your eye, or a strong metallic taste, tell me straight away.\""
+    ],
+    [
+      "After",
+      "\"At home, a chilled spoon or a compress in the morning, and a high pillow at night. That keeps the result.\""
+    ]
+  ],
+  "after": {
+    "items": [
+      "This evening: no eye cream with active ingredients",
+      "In the morning: a cold compress for a few minutes if there is puffiness",
+      "Sleep with the head slightly raised",
+      "Sunscreen and sunglasses",
+      "To be expected: fresher, less puffy skin, usually for a few days"
+    ],
+    "why": "<b>Why:</b> there are no wounds in the skin, so the restrictions are light. But the product is absorbed deeper than usual, and heat or acids the same evening irritate."
+  },
+  "doctor": "Refer to a doctor straight away if: there is pain in the eye, a change in vision, redness in the white of the eye or a discharge. Afterwards: puffiness that increases instead of going down, puffiness around one eye, or a rash around the eyes.",
+  "series": {
+    "cards": [
+      [
+        "Course",
+        "A course of several treatments per the manufacturer, then maintenance. It can be done at the end of a facial."
+      ],
+      [
+        "Records you must keep",
+        "The product and its [[batch number]], the type of circles (brown, blue, hollow), and a morning photo in the same lighting if possible."
+      ]
+    ],
+    "why": "<b>Why record the type of circles:</b> it decides what you tell her to expect. A client with blue circles needs to hear in advance that they will not change."
+  },
+  "tip": "UK prerequisites: England plans to bring this procedure into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. In Scotland, superficial peels, microneedling under 1.5 mm, radiofrequency and light treatments need a licence from 6 September 2027, and clients must be 18 or over. Wales and Northern Ireland have their own rules. Check the current position where you work before you offer it. Before the treatment, gently stretch the skin under the eye. If the circle lightens, it is mainly blood vessels. If it stays brown, it is pigment. Two seconds that decide what you tell her to expect.",
+  "glossary": [
+    [
+      "electroporation",
+      "A device that sends short electrical pulses that open tiny passages in the skin for a moment, so that serum goes in without needles. Also called needle-free mesotherapy."
+    ],
+    [
+      "certification",
+      "A certificate from a recognised course in the treatment and in the specific device. Keep a copy in the business file."
+    ],
+    [
+      "medical device registration",
+      "Official registration of a device as a medical device. A registered device comes with intended uses and limits of use, and you work only within them."
+    ],
+    [
+      "batch number",
+      "The production number printed on the packaging. Record it in the file, so that if there is a problem with a batch, you know who received it."
+    ],
+    [
+      "orbital rim",
+      "The bone that surrounds the eye. In this treatment you work only on the edge of the bone that you can feel with a finger, below the eye and to the side, not inside the socket and not on the eyelid."
+    ],
+    [
+      "herpes",
+      "A cold sore on the lip. The virus lies dormant in the skin and can wake up after needles, heat, plasma or a peel."
+    ],
+    [
+      "patch test",
+      "Applying the product to a small spot near the jawline 24–48 hours before the treatment, to see that there is no reaction."
+    ],
+    [
+      "electrode",
+      "The part of the device that touches the skin and delivers the pulses."
+    ]
+  ],
+  "sources": [
+    "A professional article on electroporation (Professional Beauty) and reviews of the mechanism",
+    "A training booklet from a professional skincare company on devices: electrical contraindications",
+    "Italian consensus on mesotherapy (2025): hygiene, consent and contraindications (PMC12250733)",
+    "Ministry of Health response (Israel, 2023): injections of any kind are a medical procedure"
+  ],
+  "reviewed": null
+}

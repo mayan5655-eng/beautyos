@@ -1,0 +1,390 @@
+{
+  "id": "11-13-stamp-micro-infusion-glow",
+  "chapter": 11,
+  "chapterTitle": "Microneedling, needle-free mesotherapy and plasma",
+  "number": "11.13",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "prerequisites": true,
+  "title": "Micro-infusion with a stamp for glow",
+  "subtitle": "Very superficial [[micro-infusion]] with a stamp, for glow and fine lines, followed by a step that strengthens the [[skin barrier]].",
+  "tags": [
+    "Depth: very superficial",
+    "50 minutes",
+    "Fair to medium, darker skin with care",
+    "Course: every 4 weeks"
+  ],
+  "glance": [
+    [
+      "Time",
+      "50 minutes"
+    ],
+    [
+      "Depth",
+      "Very superficial"
+    ],
+    [
+      "Skin types",
+      "I–III, IV–VI in the stricter column"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No treatment, postpone"
+    ],
+    [
+      "Frequency",
+      "Every 4 weeks"
+    ],
+    [
+      "Level",
+      "Experienced, with certification"
+    ]
+  ],
+  "purpose": "To give the skin glow and soften fine lines with very superficial work, and to finish by strengthening the skin barrier so that it heals quickly.",
+  "prereq": {
+    "items": [
+      "[[certification]]: a certificate from a recognised microneedling course and a certificate for the specific device, kept in the business file",
+      "A device with valid [[medical device registration]], used only within its intended uses and limits",
+      "[[stamp head]]: sterile and single-use for every client, opened in front of her and thrown straight into the [[sharps bin]]",
+      "Professional liability insurance that names this treatment",
+      "Written consent before the course, a before photo, and records at every treatment: the [[batch number]] of the stamp head and the products, the areas, the end point and the skin's reaction",
+      "A business with the licences it needs, and skin-penetration hygiene: hand washing, gloves, a gown, skin antisepsis",
+      "No injection of any kind and no numbing cream. A beauty therapist does not inject",
+      "Check the limits: the information here is for background study, and the limits of the profession and its regulation may change or be interpreted differently by the authorities. Before you carry it out, check the law, guidance from the authorities, your professional insurance policy and your recognised training to see whether you may perform the treatment and under what conditions"
+    ],
+    "why": "<b>Why:</b> needles open thousands of tiny channels in the skin. This treatment sits in the grey area between beauty therapy and medicine, and what protects the client and you is training, sterile equipment, insurance and records. If one of them is missing, you do not start."
+  },
+  "what": {
+    "text": "In [[micro-infusion]] you stamp the skin with a stamp of very short needles, dipped in a sterile serum labelled for use with needles. The work is more superficial than ordinary microneedling. It is followed by a step that strengthens the [[skin barrier]]: a calming mask and a cream that restores lipids to the skin.",
+    "why": "<b>Why the barrier step:</b> even superficial work opens the top layer. Strengthening it straight away shortens the redness and prevents dryness. That is also why this treatment suits a regular course. There is no injection here."
+  },
+  "suits": [
+    "Dull skin that needs glow",
+    "Fine lines and dryness",
+    "A client who wants a needle treatment with as little redness as possible",
+    "Normal to dry skin"
+  ],
+  "contra": {
+    "items": [
+      "One of the prerequisites is missing (certification, a sterile stamp head, insurance, signed consent): do not treat",
+      "Pregnancy and breastfeeding: no needle treatment. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Blood thinners (including regular aspirin) or a clotting problem",
+      "Isotretinoin tablets (e.g. Roaccutane) for acne now or in the last six months",
+      "Uncontrolled diabetes, an autoimmune disease, treatment that suppresses the immune system, or chemotherapy or radiotherapy",
+      "Infection in the area: active [[herpes]], warts, a fungal infection or an open wound",
+      "Active acne with pus-filled spots or lumps in the area",
+      "Eczema, psoriasis, a rash or rosacea in a flare-up",
+      "A tendency to [[keloids]]",
+      "A mole, mark or lesion in the area that has not been diagnosed: do not work over it",
+      "Sunburn in the last 72 hours, or tanning planned in the next two weeks",
+      "Allergy to stainless steel or metals",
+      "A stamp with a fixed head that is cleaned and reused: no. Only a sterile, single-use head"
+    ],
+    "adapt": [
+      "Darker skin (IV–VI on the [[Fitzpatrick scale]]) or a tendency to marks: the stricter column, with two weeks of preparation",
+      "A history of herpes: explain that needles can set it off, and advise her to speak to her own doctor about prevention before treatment around the mouth",
+      "A recent peel or retinol, laser or light treatment in the last three months, filler or Botox in the area: postpone until the time has passed, following the table and your training",
+      "A client with an event in a week: suitable, but not in the 72 hours before it"
+    ],
+    "why": "<b>Why:</b> needles open the skin. With an infection they spread it, with a clotting problem the skin bleeds, with slow healing the channels stay open, and skin prone to scarring may heal with a scar."
+  },
+  "adjust": {
+    "intro": "Choose the group by the [[Fitzpatrick scale]] and by how dry the skin is. With very dry skin, work in the stricter column, because the barrier is already weak.",
+    "who": {
+      "s": "Fitzpatrick IV–VI, skin prone to marks ([[PIH]]), thin or sensitive skin, and a client having her first needle treatment.",
+      "m": "Fitzpatrick II–III with no particular sensitivity, who has already had needle treatment with no unusual reaction.",
+      "r": "Thick, oily skin, Fitzpatrick I–III, who has had several treatments with no unusual reaction at all."
+    },
+    "rows": [
+      [
+        "Preparation before the first treatment",
+        "Two weeks: SPF 50 every morning, no sun and no tanning",
+        "One week: SPF 50 every morning and no tanning",
+        "One week: SPF every morning"
+      ],
+      [
+        "Patch test",
+        "For the gel and the serum, 24–48 hours before",
+        "For the gel and the serum at the first treatment",
+        "Only when you change a product"
+      ],
+      [
+        "Stopping retinol and acids",
+        "Two weeks before, 8 days after",
+        "8 days before and 8 days after",
+        "8 days before and 8 days after"
+      ],
+      [
+        "First treatment",
+        "The lowest setting your training allows",
+        "The low end of the settings, per the manufacturer",
+        "The low end of the settings, per the manufacturer"
+      ],
+      [
+        "When to increase",
+        "Only after 2 calm treatments, by one small step",
+        "After a calm treatment, by one step",
+        "After a calm treatment, within the manufacturer's range"
+      ],
+      [
+        "Passes",
+        "The manufacturer's minimum",
+        "Following your training",
+        "Following your training, with extra only on a thick area"
+      ],
+      [
+        "End point",
+        "Very light pink",
+        "Light pink",
+        "Light, even pink"
+      ],
+      [
+        "Interval between treatments",
+        "4–6 weeks",
+        "4 weeks",
+        "Per the manufacturer and your training, usually 4 weeks"
+      ],
+      [
+        "Season",
+        "Autumn and winter only",
+        "Autumn and winter preferred",
+        "All year, with strict protection"
+      ],
+      [
+        "Restrictions afterwards",
+        "Two weeks with no direct sun, SPF 50 every day",
+        "Two weeks of SPF 50 and avoiding the sun",
+        "Two weeks of SPF 50"
+      ],
+      [
+        "The barrier step",
+        "Always, plus a calming mask",
+        "Always",
+        "Always"
+      ]
+    ],
+    "why": "<b>Why:</b> every tiny channel is a small injury, and darker skin responds to injury by making pigment. So in the stricter column you prepare the skin for longer, do less and wait longer between treatments. In every column, the device settings always follow the manufacturer and your training."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Prerequisites (required)",
+        "Certification: a certificate from a recognised microneedling course and a certificate for the specific device, kept in the business file. A device with valid medical device registration, used only within its intended uses and limits. A sterile, single-use stamp head for every client, opened in front of her and thrown straight into the sharps bin. Professional liability insurance that names this treatment. Full details in the screening (11.1)."
+      ],
+      [
+        "One week before",
+        "SPF, no tanning, and stopping retinol and acids following the table."
+      ],
+      [
+        "Patch test",
+        "For the serum and the barrier cream, 24–48 hours before the first treatment."
+      ]
+    ],
+    "why": "<b>Why prepare:</b> tanned or irritated skin reacts to needles with marks and with redness that does not settle. Good preparation is half of the safety."
+  },
+  "equipment": [
+    "A registered stamp with a sterile, single-use head",
+    "A sterile serum in a single-use dose, labelled for use with needles",
+    "A calming mask, and a fragrance-free cream that strengthens the skin barrier",
+    "Skin antiseptic, sterile gauze, sterile saline",
+    "Gloves, a gown",
+    "Mineral sunscreen",
+    "[[sharps bin]]"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "photo-consent",
+    "needles"
+  ],
+  "steps": [
+    {
+      "title": "Prerequisites, forms and consent",
+      "text": "Before the client comes in, check your certificates, your insurance and the sterile stamp head on the tray. The client fills in the {{form:general}} and the {{form:needles}}. You complete the {{form:skin-assessment}}. Go through the \"when not to treat\" list together, and she signs the {{form:treatment-consent}}. Take a \"before\" photo in the same lighting at every treatment, after the {{form:photo-consent}}. Ask directly about pregnancy and breastfeeding.",
+      "why": "<b>Why every time:</b> medicines, pregnancy and the state of the skin change between treatments. What was true last month is not necessarily true today.",
+      "check": "All the prerequisites are in place, the form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "One prerequisite is missing, there is a sign from the \"when not to treat\" list, or she is pregnant or breastfeeding: do not treat."
+    },
+    {
+      "title": "Setting up a sterile work area",
+      "text": "Wash your hands and put on a gown and gloves. Open the sterile stamp head in front of the client, and write the [[batch number]] in her file.",
+      "why": "<b>Why in front of her:</b> she sees that the packaging is sealed and new, and you can prove afterwards which stamp head was used on her.",
+      "check": "The packaging is intact, sealed and in date. The number is recorded.",
+      "stop": "Packaging that is open, torn or out of date: do not use it."
+    },
+    {
+      "title": "Double cleanse and antisepsis",
+      "text": "Remove make-up and sunscreen with a double cleanse, and dry. Apply skin antiseptic in two passes, and wait for it to dry. Do not apply numbing cream.",
+      "why": "<b>Why no numbing:</b> strong numbing creams are prescription medicines. Also, what the client feels is part of your control: sharp pain is a sign to stop.",
+      "check": "The skin is clean and dry, with no traces of oil or sunscreen.",
+      "stop": "A rash or burning appears from the antiseptic: stop and check."
+    },
+    {
+      "title": "The serum as the glide layer",
+      "text": "Open a single-use dose of sterile serum in front of the client, and check that the packaging says it is sterile and intended for use with needles. Record the [[batch number]]. Apply a thin layer to one area at a time.",
+      "why": "<b>Why only what is labelled:</b> a serum meant for the skin surface (ordinary vitamin C, oils, \"exosomes\", creams with growth factors) can cause a [[granuloma]] when it goes deep. This is the most serious risk in these treatments, and it sometimes appears only weeks later.",
+      "check": "The packaging is sealed, in date, and labelled for use with needles.",
+      "stop": "There is no label, the packaging is open, or the client brought a serum from home: do not use it."
+    },
+    {
+      "title": "Stamping by area",
+      "text": "Dip the stamp in the serum and stamp gently, point next to point, without dragging. Area after area, with the skin stretched. Do not stamp the same spot twice in the same pass. Pressure and the number of passes follow the manufacturer and your training.",
+      "illustration": "face-passes.svg",
+      "why": "<b>Why no dragging:</b> a stamp that is dragged tears the skin instead of piercing it, and leaves scratches.",
+      "check": "Even points, and the skin is light pink.",
+      "stop": "Scratches, flowing blood or sharp pain: stop."
+    },
+    {
+      "title": "The end point",
+      "text": "Look at the skin after every pass. What you are looking for: light, even pink. Reach it and stop, even if there is time left.",
+      "why": "<b>Why stop in time:</b> another pass adds no result, only more injury. Flowing blood, an area turning white or sharp pain are signs that you have gone past the cosmetic limit.",
+      "check": "The redness is even over the whole area, with no flowing blood and no white areas.",
+      "stop": "An area turning white, bruising that spreads, bleeding that does not stop with light pressure, or sharp pain: stop at once."
+    },
+    {
+      "title": "Rinsing and calming",
+      "text": "Wipe gently with sterile saline. Apply a sterile cooling mask or the product the manufacturer approves for after needling, and no other product.",
+      "why": "<b>Why only what is approved:</b> the channels in the skin stay open for a few more hours. Anything you apply now goes deeper than usual, including fragrance and irritants.",
+      "check": "The skin cools and the redness starts to fade.",
+      "stop": "Raised lines, hives or spreading swelling appear: remove, cool and record it."
+    },
+    {
+      "title": "Strengthening the barrier",
+      "text": "Remove the mask and apply a layer of cream that restores lipids to the skin, with no fragrance and no active ingredients.",
+      "why": "<b>Why:</b> this is the step that makes the difference between a treatment that leaves the client feeling dry and tight for two days and one she leaves with soft, comfortable skin.",
+      "check": "The skin is soft and not tight.",
+      "stop": "Stinging from the cream: remove it with water and cool the skin."
+    },
+    {
+      "title": "Protection, waste and records",
+      "text": "Mineral sunscreen following the manufacturer's instructions. The stamp head goes straight into the [[sharps bin]], and the stamp handle is cleaned and disinfected per the manufacturer. Record in the file: batch number, areas, the end point and the skin's reaction, and explain the home instructions to the client (11.8).",
+      "why": "<b>Why keep records:</b> at the next treatment you will know where to carry on from, and if there is a reaction or a complaint, your records protect you.",
+      "check": "The client leaves with sunscreen on, the instructions in writing, and the file complete."
+    }
+  ],
+  "mistakes": [
+    [
+      "Dragging the stamp",
+      "Stamp straight down, without dragging."
+    ],
+    [
+      "Skipping the barrier step",
+      "It is part of the treatment, not an extra."
+    ],
+    [
+      "A reusable stamp head",
+      "A sterile, single-use head for every client."
+    ],
+    [
+      "An ordinary serum in the stamp",
+      "Only a sterile product labelled for use with needles."
+    ],
+    [
+      "Booking the day before an event",
+      "Not in the 72 hours before."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This is a very superficial needle treatment, with a stamp. You will feel small taps.\""
+    ],
+    [
+      "During",
+      "\"Now the calming step: your skin gets its protective layer back.\""
+    ],
+    [
+      "After",
+      "\"Light pink tomorrow, which usually passes within a day or two. Tonight, just a simple moisturiser.\""
+    ]
+  ],
+  "after": {
+    "items": [
+      "24 hours: no make-up and no active ingredients. Only a gentle cleanser, a simple moisturiser and sunscreen",
+      "48 hours (72 in the stricter column): no heat, sweating, sauna, steam room, swimming pool or hard exercise",
+      "8 days: no retinol, acids or peels",
+      "Two weeks: SPF 50 every day and avoiding direct sun",
+      "Change the pillowcase and clean the phone screen on the evening of the treatment",
+      "To be expected: redness and a feeling like mild sunburn for a day or two, then dryness and gentle peeling that pass within about a week. Details: 11.8"
+    ],
+    "why": "<b>Why:</b> the channels in the skin stay open for up to a day. Heat, sweat, make-up and active ingredients go deep and irritate, and sun on injured skin leaves marks."
+  },
+  "doctor": "Refer to a doctor if: there are signs of infection (local heat, pus, spreading redness or a temperature). Hard lumps appear weeks after the treatment ([[granuloma]]). Lines or [[tram lines]] remain. A wound has not closed within a week. A dark mark stays for more than a few weeks. [[herpes]] breaks out.",
+  "series": {
+    "cards": [
+      [
+        "Course",
+        "Several treatments about 4 weeks apart, then maintenance. Per the manufacturer and your training."
+      ],
+      [
+        "Records you must keep",
+        "The [[batch number]] of the stamp head and of the serum, the end point, and how long the redness lasted, as she reports it."
+      ]
+    ],
+    "why": "<b>Why ask how long she was red:</b> if the redness lasted more than a day, her barrier is weak, and the next treatment will be gentler."
+  },
+  "tip": "UK prerequisites: England plans to bring this procedure into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. In Scotland, superficial peels, microneedling under 1.5 mm, radiofrequency and light treatments need a licence from 6 September 2027, and clients must be 18 or over. Wales and Northern Ireland have their own rules. Check the current position where you work before you offer it. UK note: keep needle depth under 1.5 mm; deeper needling, or needling with RF, is clinic-only in Scotland. For a glow course, ask the client when her next event is, and plan backwards: the last treatment one to two weeks before it. That way she arrives with skin that has healed and looks its best.",
+  "glossary": [
+    [
+      "micro-infusion",
+      "Very superficial delivery of a serum with a stamp or a pen with short needles, followed by strengthening of the skin barrier."
+    ],
+    [
+      "skin barrier",
+      "The top layer that keeps moisture in and irritants out. After needling it is open for a short time."
+    ],
+    [
+      "certification",
+      "A certificate from a recognised course in the treatment and in the specific device. Keep a copy in the business file."
+    ],
+    [
+      "medical device registration",
+      "Official registration of a device as a medical device. A registered device comes with intended uses and limits of use, and you work only within them."
+    ],
+    [
+      "stamp head",
+      "The single-use part of the stamp that holds the needles. Sterile, for one client only, and thrown straight into sharps waste."
+    ],
+    [
+      "sharps bin",
+      "A rigid, closed container for used needles, cartridges and tips, so that nobody gets a needlestick injury."
+    ],
+    [
+      "batch number",
+      "The production number printed on the packaging. Record it in the file, so that if there is a problem with a batch, you know who received it."
+    ],
+    [
+      "herpes",
+      "A cold sore on the lip. The virus lies dormant in the skin and can wake up after needles, heat, plasma or a peel."
+    ],
+    [
+      "keloids",
+      "Scars that grow beyond the edge of the wound and stand out. A client who is prone to them does not have treatments that injure the skin."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "PIH",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ],
+    [
+      "granuloma",
+      "A hard lump under the skin, the body's reaction to a substance that went deep and was not meant to be there, such as an ordinary serum. It sometimes appears weeks after the treatment."
+    ],
+    [
+      "tram lines",
+      "Red lines or thin scars in stripes, from too much pressure or from working over prominent bone."
+    ]
+  ],
+  "sources": [
+    "Micro-infusion and nano-infusion protocols from professional skincare companies (background research, no wording copied)",
+    "Aftercare protocols for after needling from professional skincare companies (background research, no wording copied)",
+    "FDA: information on microneedling devices, risks and clients who are not suitable (fda.gov)",
+    "American Academy of Dermatology (AAD): complications of microneedling and granulomas from serums",
+    "Toronto Public Health hygiene guidance for microneedling (BodySafe)"
+  ],
+  "reviewed": null
+}
