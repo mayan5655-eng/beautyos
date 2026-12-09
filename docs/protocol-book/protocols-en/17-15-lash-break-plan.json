@@ -1,0 +1,261 @@
+{
+  "id": "17-15-lash-break-plan",
+  "chapter": 17,
+  "chapterTitle": "Lashes",
+  "number": "17.15",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Lash break plan",
+  "subtitle": "Natural lashes thinned by extensions: professional removal, a few weeks without extensions, cleansing and care, and a gentle alternative while she waits.",
+  "tags": [
+    "Depth: no extensions",
+    "20–30 minutes per visit",
+    "Everyone",
+    "A visit every few weeks"
+  ],
+  "what": {
+    "text": "When the natural lashes under the extensions thin out, break or fall out more than usual, the answer is a break. Remove the extensions professionally (17.10), let the lashes renew with no weight on them, cleanse and care for them, and offer a gentle alternative such as a [[lash lift]] (17.3) or a tint (17.1), when there are no contraindications.",
+    "why": "<b>Why it works:</b> every lash has its own [[lash cycle]]. Lashes weakened by [[traction alopecia]] are replaced by new lashes only if nothing is attached to them again. A break of a few weeks gives the line time to fill in again."
+  },
+  "suits": [
+    "Natural lashes that have thinned or are breaking under extensions",
+    "A client who wants to go back to her natural lashes",
+    "A client after a reaction to adhesive: removal, a referral to have it investigated, and a break plan in the meantime",
+    "Pregnancy and breastfeeding: the break and the cleansing are allowed. A lift or tint as an alternative is not, until breastfeeding has finished"
+  ],
+  "contra": {
+    "items": [
+      "Sudden lash loss, in patches, or also in the brows and hair: not a cosmetic plan. Refer her to a doctor",
+      "Redness, flakes or itching on the rim of the eyelid: refer her to a doctor before any alternative",
+      "A lift or tint as the alternative: only when every condition of 17.1 and 17.3 is met, including patch tests",
+      "A lift or tint as the alternative during pregnancy and breastfeeding: no, until breastfeeding has finished"
+    ],
+    "why": "<b>Why:</b> lash loss that is not linked to extensions can be a sign of a medical problem. And a chemical alternative on weakened lashes or an irritated eyelid adds yet more load.",
+    "adapt": [
+      "Very weakened lashes: no lift at all in the early period. Only a tint, and only after a patch test, or mascara",
+      "A client who needs to look like she \"has lashes\" for an event: a gentle mascara that comes off without rubbing. After a reaction to adhesive, no stuck-on lashes of any kind",
+      "A lash serum she has bought: ask to see the ingredients. An ingredient close to lash growth medicines (the ingredient name often contains \"prost\", as in medicines of the [[prostaglandin analogue]] type): refer her to a doctor before she uses it",
+      "Pregnancy and breastfeeding: the break, cleansing and a gentle mascara are allowed"
+    ]
+  },
+  "adjust": {
+    "intro": "The group is decided by how much the lashes have weakened and by the condition of the eyelid, from the {{form:brows-lashes}}. The [[Fitzpatrick scale]] matters only if you choose a chemical alternative.",
+    "who": {
+      "s": "Very sparse lashes, bald areas, a sensitive eyelid, pregnancy and breastfeeding.",
+      "m": "Moderate thinning.",
+      "r": "Mild thinning, thick lashes."
+    },
+    "rows": [
+      [
+        "Length of the break",
+        "Until the line fills in, at least a few months",
+        "A few weeks to two months",
+        "A few weeks"
+      ],
+      [
+        "Alternative",
+        "Gentle mascara only",
+        "A tint after a patch test, or a lift after a few weeks",
+        "A lift or a tint, if the conditions are met"
+      ],
+      [
+        "Follow-up visits",
+        "Every few weeks, with a photo",
+        "Every few weeks",
+        "At the end"
+      ],
+      [
+        "Going back to extensions",
+        "Only a light classic set, if at all",
+        "A light set",
+        "By the lashes"
+      ],
+      [
+        "Daily cleansing",
+        "Yes",
+        "Yes",
+        "Yes"
+      ]
+    ],
+    "why": "<b>Why:</b> a weakened lash needs to be replaced, not just rested. The greater the damage, the more cycles are needed, so more time and fewer chemicals in the meantime."
+  },
+  "prep": {
+    "cards": [
+      [
+        "At the first visit",
+        "Professional removal (17.10), and a photo of the natural lashes in the same lighting you will use later."
+      ],
+      [
+        "In the consultation",
+        "What you think caused the thinning, and what the client wants in the end."
+      ]
+    ],
+    "why": "<b>Why a photo:</b> slow growth does not show from day to day. Photos show her the change."
+  },
+  "equipment": [
+    "A cream or gel [[adhesive remover]]",
+    "Oil-free lash cleanser and soft brushes",
+    "A camera and fixed lighting",
+    "A magnifying mirror",
+    "A follow-up card"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "brows-lashes"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}}, the {{form:brows-lashes}} and the {{form:treatment-consent}}. Ask when the thinning began, whether she is also losing hair from her brows or head, and about the eyelid.",
+      "why": "<b>Why ask about brows and hair:</b> widespread loss is not traction alopecia. It is a reason to refer her.",
+      "check": "The thinning is linked to extensions.",
+      "stop": "Widespread, sudden or patchy loss: refer her to a doctor."
+    },
+    {
+      "title": "Removal",
+      "text": "Remove all the extensions following 17.10.",
+      "why": "<b>Why all of them:</b> even a few single extensions carry on adding load and leaving adhesive at the base.",
+      "check": "All the extensions are off."
+    },
+    {
+      "title": "Cleansing and a photo",
+      "text": "Cleanse the lash line (17.13) and take a photo.",
+      "why": "<b>Why cleanse now:</b> old adhesive and debris at the base irritate the follicles. A clean line is the starting point.",
+      "check": "The line is clean and photographed."
+    },
+    {
+      "title": "Plan and alternative",
+      "text": "Agree together the length of the break, following the table, and the alternative. Teach daily cleansing and a mascara that comes off gently.",
+      "why": "<b>Why an alternative:</b> a client who feels she has \"no lashes\" goes back to extensions too early. A good alternative keeps the break going.",
+      "check": "There is a written plan."
+    },
+    {
+      "title": "Follow-up",
+      "text": "At every visit: a photo in the same lighting, a comparison, and a check of the eyelid.",
+      "why": "<b>Why the same lighting:</b> only then is the comparison fair.",
+      "check": "You can see the line filling in.",
+      "stop": "No improvement at all after a few months: refer her to a doctor."
+    }
+  ],
+  "after": {
+    "items": [
+      "Cleanse the lash line every evening with no oil",
+      "No rubbing and no oil-based remover",
+      "Only a mascara that comes off with lukewarm water, without rubbing",
+      "No going back to extensions before the visit where we decide together"
+    ],
+    "why": "<b>Why no rubbing:</b> weak lashes are pulled out by rubbing. Every lash that stays until the end of its cycle is a lash you do not have to wait for."
+  },
+  "doctor": "Refer her to a doctor if there is: sudden lash loss, in patches, or together with loss from the brows, the scalp or the body. Redness, flakes or itching on the rim of the eyelid. No filling in at all after a few months without extensions.",
+  "series": {
+    "cards": [
+      [
+        "Length",
+        "Following the table, until the line fills in."
+      ],
+      [
+        "Records you must keep",
+        "Photos at every visit, the condition of the eyelid, the alternative chosen, the decision on going back."
+      ]
+    ],
+    "why": "<b>Why record the decision on going back:</b> if she goes back to extensions, the record says what weight to start with."
+  },
+  "tip": "Sell the break as a treatment, not as a break from treatment: follow-up visits, cleansing, a lift or tint when suitable. The client stays with you, and her lashes get time to renew.",
+  "glossary": [
+    [
+      "lash cycle",
+      "Each lash grows, rests and falls out at its own pace, and a few lashes fall out naturally every day. An extension falls out together with the lash it is attached to."
+    ],
+    [
+      "traction alopecia",
+      "Loss of natural lashes when the extension is too heavy or too long for the lash that carries it."
+    ],
+    [
+      "lash lift",
+      "A chemical perm for the natural lash, over a silicone shield. The same principle as brow lamination."
+    ],
+    [
+      "adhesive remover",
+      "A cream or gel product that dissolves extension adhesive. It stays where it is applied, so it is safer near the eye than a liquid remover."
+    ],
+    [
+      "eyelid inflammation (blepharitis)",
+      "Redness, itching and flaking on the rim of the eyelid, near the lash roots. A condition that an eye doctor diagnoses and treats."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest and burns quickly, type VI the darkest. The darker the skin, the more easily irritation leaves a mark."
+    ],
+    [
+      "prostaglandin analogue",
+      "A substance similar to a natural substance in the body, used in eye medicines. One of its side effects is lash growth, so related ingredients appear in some lash serums. It can cause redness and irritation of the eye, so it is a matter for a doctor."
+    ]
+  ],
+  "purpose": "To give natural lashes weakened by extensions time to renew, and to spot in time lash loss that is not caused by extensions.",
+  "sources": [
+    "Review on lash extensions and dry eye: formaldehyde in adhesive, demodex and debris on the lash line",
+    "Survey of side effects among users of artificial lashes: heaviness, watering, itching, lash loss (lash loss)",
+    "Amano and colleagues, 2012: 107 cases of eye complications from lash extensions (adhesive, remover, pads, removal under pressure)",
+    "Accepted professional knowledge not verified in an open source (flagged for professional review): length of the break and alternatives"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "20–30 minutes per visit"
+    ],
+    [
+      "Depth",
+      "No extensions"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "The break is allowed, a lift and tint are not"
+    ],
+    [
+      "Frequency",
+      "A visit every few weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Leaving a few extensions \"so it does not look empty\"",
+      "Remove them all."
+    ],
+    [
+      "A lift straight away on weakened lashes",
+      "Wait, and in the stricter column, mascara only."
+    ],
+    [
+      "Ignoring loss from the brows",
+      "Ask, and refer her."
+    ],
+    [
+      "Not taking photos",
+      "A photo at every visit, in the same lighting."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Your lashes need a few weeks with no weight on them. We will take everything off, and I will be with you along the way and we will track it in photos.\""
+    ],
+    [
+      "During",
+      "\"Look at the photo from a month ago. Can you see the new lashes at the corner?\""
+    ],
+    [
+      "After",
+      "\"Cleanse every evening, and use a mascara that comes off with water. No rubbing.\""
+    ]
+  ]
+}
