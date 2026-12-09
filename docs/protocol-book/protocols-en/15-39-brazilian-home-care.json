@@ -1,0 +1,260 @@
+{
+  "id": "15-39-brazilian-home-care",
+  "chapter": 15,
+  "chapterTitle": "Waxing and sugaring",
+  "number": "15.39",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Home care pack after a Brazilian",
+  "subtitle": "What every client gets after hair removal in the intimate area: the 24-hour rules, when to start exfoliating, and a list of warning signs that mean she should get in touch.",
+  "tags": [
+    "Depth: guidance",
+    "5–10 minutes at the end of the treatment",
+    "All skin types",
+    "With every Brazilian"
+  ],
+  "what": {
+    "text": "After a Brazilian the follicles in the pubic area are open, and the area is warm, moist and under friction all the time. The guidance is split into three periods: the first 24 hours, the days after, and the time until the next appointment. At the end there is a short list of signs that mean she should contact you or a doctor.",
+    "why": "<b>Why a written sheet:</b> at the end of an intimate treatment the client wants to get dressed and go, and does not remember explanations. A sheet she takes home works in the evening too, when the questions start."
+  },
+  "suits": [
+    "Every client after a Brazilian, a Hollywood, an extended bikini or sugaring on the area",
+    "A client having her first Brazilian (15.16)",
+    "A client who has had folliculitis or ingrown hairs before",
+    "Men after intimate hair removal (15.17)"
+  ],
+  "contra": {
+    "items": [
+      "There is no situation in which you skip aftercare guidance after an intimate treatment"
+    ],
+    "why": "<b>Why no exceptions:</b> a regular client forgets too, and what happens in the first 24 hours decides whether there will be inflammation.",
+    "adapt": [
+      "Darker skin or a tendency to marks: add the guidance from 15.38",
+      "Folliculitis in the past: add the plan from 15.37",
+      "A client who has had a peel on the area: no exfoliation at home until the skin has completely calmed down"
+    ]
+  },
+  "adjust": {
+    "intro": "The guidance is the same for everyone at its core, but in the stricter column you add time and follow-up. Use the [[Fitzpatrick scale]] and what you saw during the treatment.",
+    "who": {
+      "s": "Darker skin ([[Fitzpatrick scale]] IV–VI), thin or sensitive skin, a tendency to marks or ingrown hairs, [[rosacea]] or [[capillaries]], pregnancy, and a client having her first wax.",
+      "m": "Fair to medium skin (Fitzpatrick II–III), with no particular sensitivity, who has been waxed before with no unusual reaction.",
+      "r": "Thick skin, a regular waxing client whose records you have, with no reaction at all in the past."
+    },
+    "rows": [
+      [
+        "First restrictions",
+        "Two days with no heat, exercise, swimming pool, sea or sex",
+        "24 hours with no heat, exercise, swimming pool, sea or sex",
+        "24 hours with no heat, exercise, swimming pool, sea or sex"
+      ],
+      [
+        "Starting exfoliation at home",
+        "After a few days, very gently",
+        "After a few days",
+        "After a few days"
+      ],
+      [
+        "Exfoliation frequency",
+        "Once or twice a week",
+        "About twice a week",
+        "About twice a week"
+      ],
+      [
+        "Monitoring",
+        "A message the next day",
+        "A message the next day after a first Brazilian",
+        "As needed"
+      ],
+      [
+        "Shaving between appointments",
+        "No",
+        "No",
+        "Better not"
+      ]
+    ],
+    "why": "<b>Why:</b> on darker skin any inflammation or ingrown hair in this area leaves a mark ([[PIH]]). A longer rest period and early follow-up catch a problem before it turns into a mark."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Prepare a printed aftercare sheet in advance, with your logo and phone number."
+      ],
+      [
+        "Before you start",
+        "At the end of the treatment, when the client is already dressed, go through the sheet together."
+      ]
+    ],
+    "why": "<b>Why when she is dressed:</b> lying down she is thinking about her situation, not the instructions. Dressed and relaxed, she listens."
+  },
+  "equipment": [
+    "A printed aftercare sheet with your logo and phone number",
+    "A fragrance-free soothing product, if you give or sell one",
+    "A gentle exfoliating mitt, or a recommendation for a gentle exfoliant for home"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "hair-removal",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Before the guidance",
+      "text": "During the treatment itself the client filled in the {{form:general}} and the {{form:hair-removal}} and signed the {{form:treatment-consent}}. Write down what was done and how the skin reacted, so you can tailor the guidance.",
+      "why": "<b>Why tailor it:</b> a client whose skin reacted strongly needs stricter instructions than a client who came through with no redness.",
+      "check": "You know what to emphasise for her."
+    },
+    {
+      "title": "The first 24 hours",
+      "text": "Go through it together: no sauna, swimming pool, sea, hot bath or exercise. No sex. Cotton underwear and loose clothing. No touching and no scratching. Wash with lukewarm water only.",
+      "why": "<b>Why 24 hours in particular:</b> this is when the follicles are most open. Heat, sweat and friction during this time are the main cause of [[folliculitis]].",
+      "check": "The client can repeat the instructions in her own words."
+    },
+    {
+      "title": "The days after",
+      "text": "After a few days, start gentle exfoliation, and then do it regularly. Moisturise every day. No shaving between appointments.",
+      "why": "<b>Why exfoliate:</b> it stops the new hairs getting trapped under the skin ([[ingrown hair]]). Before a few days have passed, it will only irritate open skin.",
+      "check": "The client knows when to start and how."
+    },
+    {
+      "title": "Warning signs",
+      "text": "Explain: small bumps and mild redness on the first day are normal. She should contact you if there are a lot of spots, and see her GP, or NHS 111 (NHS 24 in Scotland) if it is urgent, if there is pus, spreading redness, heat, a painful lump that is getting bigger, or a blister.",
+      "why": "<b>Why tell them apart:</b> a client who does not know what is normal panics at every bump, or the opposite, ignores an infection.",
+      "check": "The client knows what is normal and when to get in touch."
+    },
+    {
+      "title": "The next appointment",
+      "text": "Book the next appointment for when the hair has grown back to a length that can be gripped, based on what you saw at her previous appointments.",
+      "why": "<b>Why not too early:</b> hair that is too short does not get gripped, breaks, and comes back as an ingrown hair.",
+      "check": "There is an appointment, and the client knows why it is on that date."
+    },
+    {
+      "title": "Records",
+      "text": "Write on her record card that the guidance was given and which sheet was handed over.",
+      "why": "<b>Why keep records:</b> if there is inflammation and a complaint, the record shows the client was given clear instructions.",
+      "check": "The guidance is recorded."
+    }
+  ],
+  "after": {
+    "items": [
+      "24 hours with no sauna, swimming pool, sea, hot bath or exercise that makes you sweat",
+      "Cotton underwear and loose clothing, with no friction",
+      "No sex for 24 hours",
+      "Do not scratch or touch the area. Wash with lukewarm water only",
+      "Gentle exfoliation only after a few days, and then regularly against ingrown hairs",
+      "Redness and small bumps in the first few hours are a normal reaction",
+      "See your GP, or NHS 111 (NHS 24 in Scotland) if it is urgent: pus, spreading redness, heat, a painful lump that is getting bigger, or a blister"
+    ],
+    "why": "<b>Why:</b> the pubic area is warm, moist and under friction all the time, and the follicles are open after removal. That is the combination that causes [[folliculitis]], so the first 24 hours matter most."
+  },
+  "doctor": "Refer her to her GP, or NHS 111 (NHS 24 in Scotland) if it is urgent, if any of these appear: spreading redness, pus, heat, or a painful lump that is getting bigger (possible abscess). A blister after a burn. An itchy rash that spreads. Sores, blisters or lumps in the genital area that you saw before or after the treatment.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "With every intimate treatment, for a regular client too."
+      ],
+      [
+        "Records you must keep",
+        "At every treatment: the area, the type of wax, the temperature as the manufacturer says, how the skin reacted and what you recommended for home. That the guidance was given, and any reactions since last time."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> at the next treatment you will know what the skin tolerated and what irritated it. If there is a complaint, the records are what protect you."
+  },
+  "tip": "Save the sheet as a ready-made message on your phone too, and send it to the client straight after the appointment. A paper sheet stays in her bag, but a message on her phone gets opened in the evening when she is wondering whether she can go to the swimming pool.",
+  "glossary": [
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ],
+    [
+      "capillaries",
+      "Very fine blood vessels that show through the skin as red or purple lines, on the face or legs."
+    ],
+    [
+      "PIH",
+      "A dark mark left after irritation, inflammation or injury to the skin. Common on darker skin and can last for months."
+    ],
+    [
+      "folliculitis",
+      "Inflammation at the opening of the hair follicle. It looks like small spots, red or white-headed, around the hairs. It usually appears a day or two after hair removal."
+    ],
+    [
+      "ingrown hair",
+      "A hair whose tip curls and grows back into the skin instead of coming out. It causes a red bump, sometimes with pus, and on darker skin a mark as well."
+    ]
+  ],
+  "purpose": "That every client leaves with clear instructions that lower the chance of inflammation, ingrown hairs and marks, and knows when to get in touch.",
+  "sources": [
+    "A professional guide to Brazilian waxing (background research only): gloves, trimming the hair, working from the outside in, positions and a final check",
+    "NHS on ingrown hairs: no digging, gentle exfoliation, when to get help",
+    "Medical papers on infections after waxing and threading: warts, molluscum and folliculitis (abstracts 26203322, 33911422)",
+    "A survey of pubic hair removal methods and their complications (PMC6196448)",
+    "Ministry of Health uniform specification for item 1.4a (Israel, 2026): skin antisepsis before hair removal, single-use wax, sugar and strips, disinfecting waxing equipment, gloves"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "5–10 minutes at the end of the treatment"
+    ],
+    [
+      "Depth",
+      "Guidance"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "With every intimate treatment"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Handing over a sheet without going through it",
+      "Go through it together, when the client is dressed."
+    ],
+    [
+      "Recommending exfoliation as early as the next day",
+      "Start only after a few days."
+    ],
+    [
+      "Saying \"if anything is wrong, call me\" without going into detail",
+      "A clear list of what is normal and what is a warning sign."
+    ],
+    [
+      "Booking the next appointment too early",
+      "When the hair has grown back to a length that can be gripped."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Before you go, two minutes on this sheet. This is what lowers the chance of spots.\""
+    ],
+    [
+      "During",
+      "\"Until this time tomorrow: no swimming pool, no exercise, no sex, and cotton underwear. In a few days you start gentle exfoliation.\""
+    ],
+    [
+      "After",
+      "\"Small bumps today are normal. Pus, heat or a lump that is getting bigger, see your GP. And I will send you the sheet as a message too.\""
+    ]
+  ]
+}

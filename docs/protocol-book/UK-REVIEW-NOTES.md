@@ -557,3 +557,27 @@ HEBREW: 15.27 contra.items[5] says legs are "only trimming". adjust.rows[5] and 
 HEBREW: 15.31 adjust.rows[3] says "as few applications as possible on the same strip". steps[4] tells you to spread the paste several times over the same strip. Clarify that one is about spreading and the other is about removal passes.
 
 - Coordinator: 15.29 A&E list aligned with NHS burns advice (blistering burns on the hands, feet, arms, legs or genitals go to A&E). Lines that still route an intimate-area blister to NHS 111 should be reconciled by the UK reviewer.
+
+## Batch 30 (15.32 to 15.39)
+
+Files: protocols-en/15-32 to 15-39 (8 files). validate_en.py: 8 files, 0 problems. Chapter title "Waxing and sugaring".
+
+UK tags (uk_scope.json)
+- 15.32, 15.33, 15.34, 15.35, 15.37, 15.38, 15.39: ok, translated only.
+- 15.36 (bikini peel for ingrown hairs): licence. Tip opens with the verified "UK prerequisites:" wording, naming the part it covers: "this peel (the acid application and neutralising steps)", plus "It counts as a superficial chemical peel". Then "UK note:" with the GB 2% salicylic wording, the uk_scope note (UK safety report must cover professional use; strong 14–30% BHA peel not compliant), and "If in doubt, use mandelic acid instead" (the protocol already offers mandelic as the alternative, so no new product invented).
+- No hydroquinone or kojic acid appears in any of the 8 files, so no product flags were needed. Mandelic "up to 30%" (15.36) is left as written: I know of no UK cap for mandelic acid and did not invent one. Reviewer may want to confirm.
+
+Wording decisions
+- All "refer to a doctor" lines use "her GP, or NHS 111 (NHS 24 in Scotland) if it is urgent". Client-facing lines (15.35 say, 15.39 after list and say) use "see your GP".
+- 15.36 doctor line: the Hebrew says salicylic toxicity signs (ringing in the ears, nausea, dizziness, fast breathing) need help "immediately". Rendered as "rinse the area and call NHS 111 (NHS 24 in Scotland), or 999 if she is seriously unwell". Reviewer: confirm this triage level.
+- "Ministry of Health uniform specification" kept only in sources, marked "(Israel, 2026)". In body text it is "the hygiene specification this book follows (1.16)" (15.32 to 15.38) and "the hygiene specification" in 15.33 prep.
+- New glossary label: "colophony" (15.32, 15.33, 15.34). It already existed in 02-09; grep found no other spelling. All other labels reuse existing ones exactly (isotretinoin (e.g. Roaccutane), sugar paste, skin lifting, AHA (alpha hydroxy acids), shaving bumps (pseudofolliculitis), ingrown hair, mucous membrane, etc.).
+- Strings identical to already-translated Hebrew in chapter 15 were reused verbatim, except where context differed: "Stray hairs" -> "Residue" (sugar residue step), "the wax slides" -> "the gel/paste slides" in the antisepsis why of the sugar files, "a length the wax can grip" -> "the paste can grip" in 15.33, and lower-case reused labels capitalised in equipment lists.
+- 15.33 and 15.34 cite a pubic-hair survey (PMC6196448) with the added words "including sugaring and waxing" as in the Hebrew; 15.34 is a facial protocol citing a pubic-area survey. Left as written.
+- 15.37 and 15.39 tips suggest messaging the client the day after: kept (book content, not a product feature).
+
+Hebrew contradictions
+- HEBREW: 15.38 and 15.39 table row "Shaving between appointments" says "Better not" in the less strict column, but both files' aftercare and home-care steps say flatly "No shaving between appointments", and 15.38 lists "Agreeing to shaving between appointments" as a mistake.
+- HEBREW: 15.32 antisepsis "why" (copied from the wax protocols) says the wax slides on damp skin; this protocol uses sugar gel. Translated as "gel"; same in 15.33/15.34 ("paste").
+- HEBREW: 15.32, 15.34 and 15.37/15.38 contra "why" and several glossary entries (skin lifting, skin support) talk about wax although the protocol is sugaring; left as the shared wording because the point applies to both.
+- HEBREW: 15.36 contra says postpone after shaving/waxing "in the last few days", while the stricter column says "not in the week before". Not strictly a contradiction (column-dependent), but the reviewer may want one rule.
