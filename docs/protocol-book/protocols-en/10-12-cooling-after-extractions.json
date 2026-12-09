@@ -1,0 +1,266 @@
+{
+  "id": "10-12-cooling-after-extractions",
+  "chapter": 10,
+  "chapterTitle": "Devices: light (LED), oxygen and cold",
+  "number": "10.12",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Cooling to calm the skin after extractions",
+  "subtitle": "Short, controlled cooling on the areas where you did extractions, after disinfecting. Single-use cold gauze, or tools that have had high-level disinfection.",
+  "tags": [
+    "Depth: skin surface",
+    "5–10 minutes as a step",
+    "Redness after extractions",
+    "In every cleansing treatment"
+  ],
+  "what": {
+    "text": "After extractions the skin is red, and at some points it is open. Disinfect following 3.11, and only then cool: single-use cold gauze, or cold tools that have been disinfected to the level suitable for broken skin, moving and for a short time.",
+    "why": "<b>Why it works:</b> cold constricts blood vessels, and the redness and swelling around the extraction points go down quickly. This step replaces heat and steam at the end of the cleanse, and it suits sensitive skin especially well."
+  },
+  "suits": [
+    "Any cleansing treatment with extractions (3.1, 3.9)",
+    "Skin that turns red easily after extractions",
+    "Sensitive skin or skin prone to redness",
+    "A client who goes straight back to work after the treatment"
+  ],
+  "contra": {
+    "items": [
+      "[[Raynaud's phenomenon]]: the cold constricts the blood vessels too much",
+      "[[cold urticaria]], or a known rash from cold",
+      "Cryoglobulinaemia (proteins in the blood that react to cold)",
+      "Reduced sensation in the area: she will not feel that it is too cold",
+      "An open wound not caused by the extractions, infection or active herpes in the area",
+      "Filler or botulinum toxin injections in the area in the last two weeks: do not chill it or press on it"
+    ],
+    "why": "<b>Why:</b> cold constricts blood vessels. For most clients this brings down puffiness and redness. But in someone whose blood vessels react to cold abnormally, or who has poor sensation in the area, it can cause a [[cold burn]], a rash or a change in colour.",
+    "adapt": [
+      "Pregnancy and breastfeeding: allowed in the stricter column, with cold gauze only and no tools. It is gentler than the extractions, which are allowed in pregnancy (3.9)",
+      "[[rosacea]] that flares in the cold: very brief contact, and check the reaction. If it turns red, stop",
+      "Very dry or sensitive skin: always with a layer of serum or gel under the tool, and brief contact"
+    ]
+  },
+  "adjust": {
+    "intro": "The skin is already irritated by the extractions. Decide on the group by sensitivity, any tendency to redness and how the skin reacts to cold, following the {{form:skin-assessment}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "Pregnancy and breastfeeding, thin, dry or sensitive skin, rosacea, a client who feels the cold easily, first time.",
+      "m": "Normal, combination or oily skin, with no sensitivity to cold.",
+      "r": "Thick skin that has already had the treatment with no reaction."
+    },
+    "rows": [
+      [
+        "What you cool with",
+        "Single-use cold gauze",
+        "Cold gauze or tools with high-level disinfection",
+        "Cold gauze or tools with high-level disinfection"
+      ],
+      [
+        "Contact time on each area",
+        "Very brief",
+        "Brief",
+        "Brief"
+      ],
+      [
+        "Cold",
+        "Chilled, not frozen",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "On open points",
+        "Gauze only",
+        "Gauze only",
+        "Gauze only"
+      ],
+      [
+        "Testing the cold",
+        "On your own wrist before every placement, and check the skin's reaction after the first touch",
+        "On your own wrist before every placement",
+        "On your own wrist before every placement"
+      ]
+    ],
+    "why": "<b>Why gauze on open points:</b> a tool that touches broken skin needs high-level disinfection under the hygiene specification this book follows (1.16). Single-use gauze solves this. Thin, dry skin loses heat faster and is harmed by cold sooner. On sensitive skin and with rosacea, prolonged cold can actually cause redness. In every column the tools keep moving, because cold that stays on one spot is what causes a cold burn. There is no liquid nitrogen or freezing gas here: those are devices outside the scope of this book. How to chill the tools and for how long: follow the manufacturer's instructions and your training."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the treatment",
+        "Cold water in the fridge and sealed single-use gauze, wetted only at the moment of use. Or tools that have had high-level disinfection and are chilled per the manufacturer."
+      ],
+      [
+        "In the consultation",
+        "Ask about Raynaud's, a rash from cold, and injections in the last two weeks."
+      ]
+    ],
+    "why": "<b>Why high-level disinfection:</b> after extractions there are open points in the skin. A tool that goes from one client to the next without suitable disinfection carries bacteria."
+  },
+  "equipment": [
+    "Single-use gauze and cold water, or cold tools after high-level disinfection",
+    "Alcohol-free skin disinfectant",
+    "Gloves",
+    "Calming mask, moisturiser, SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "devices",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and consent",
+      "text": "The client fills in the {{form:general}} and the {{form:devices}}. You complete the {{form:skin-assessment}} and go through the \"when not to treat\" list together: sensitivity to cold and fingers that turn white in the cold. In pregnancy or breastfeeding, also fill in the {{form:pregnancy}}, and work in the stricter column. The client signs the {{form:treatment-consent}}.",
+      "why": "<b>Why:</b> a client whose fingers turn white in the cold, or who gets a rash from cold, can have a strong reaction to a cold tool on the face too.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Her fingers turn white in the cold, or she gets a rash from cold."
+    },
+    {
+      "title": "Extractions and disinfection",
+      "text": "Do the extractions following 3.9 and disinfect following 3.11. Wait for the product to dry.",
+      "why": "<b>Why disinfect first:</b> cold calms but does not disinfect. If you cool before disinfecting, you cover bacteria with a cold, damp layer.",
+      "check": "All the areas are disinfected.",
+      "stop": "A point that is bleeding: press with sterile gauze until it stops."
+    },
+    {
+      "title": "Checking the tools",
+      "text": "If you are working with tools: they are stored as the manufacturer specifies and have had high-level disinfection, because after extractions the skin is broken. Before you place one on the face, test the cold on your own wrist.",
+      "why": "<b>Why on your wrist:</b> a tool that sticks to the skin, or that makes the skin go white under it, is too cold. Better to find that out on yourself.",
+      "check": "Cold and pleasant, not sticking and not painful.",
+      "stop": "The tool sticks to the skin or burns with cold: wait for it to warm up a little."
+    },
+    {
+      "title": "Brief cooling",
+      "text": "On the extraction points: cold gauze, with light pressure and for a short time, then move on to the next spot. On the intact areas around them you can use a cold tool, moving, following the table. A point that is bleeding or open: press with sterile gauze, and do not cool it with a tool.",
+      "why": "<b>Why brief:</b> the aim is to bring down redness, not to cool the skin deeply. Prolonged cold on irritated skin can actually make it redder.",
+      "check": "The redness is going down, and the client feels relief.",
+      "stop": "The skin goes white, hurts or gets redder: stop and wait for it to warm up by itself."
+    },
+    {
+      "title": "Calming mask",
+      "text": "A calming mask suited to the skin type, for the time the manufacturer recommends.",
+      "why": "<b>Why now:</b> the skin is calm and cool, and the mask carries on calming it without heat.",
+      "check": "The layer is even.",
+      "stop": "Burning: remove it at once."
+    },
+    {
+      "title": "Finishing: moisture and protection",
+      "text": "Remove what is left of the product, and apply a calming serum, moisturiser and sunscreen, SPF 30 or higher.",
+      "why": "<b>Why protection:</b> after extractions the skin is irritated, and any sun mark in the coming days will stand out.",
+      "check": "The skin is calm, and the client knows what to do at home."
+    },
+    {
+      "title": "Cleaning and record keeping",
+      "text": "If you used tools, clean them and give them high-level disinfection per the manufacturer, because they touched broken skin. The gauze goes in the bin. Record on the client record: the areas, what you cooled with, and the skin's reaction.",
+      "why": "<b>Why record it:</b> at the next treatment you will know where to continue from, and if there is a complaint, the record protects you.",
+      "check": "The equipment is clean and ready for the next client, and the record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "Do not touch or squeeze the areas",
+      "No make-up until the evening",
+      "No sauna, swimming pool or home exfoliation for 48 hours",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why:</b> the extraction points stay sensitive and open to bacteria for a few hours. The cooling calmed the redness, but it did not close them."
+  },
+  "doctor": "Skin that stays white, grey or numb after it has warmed up, blisters, an itchy rash or swelling, or a change in colour that does not pass within 48 hours. Warm the area gently (not with hot water), record it and refer to a doctor. Also signs of infection at the extraction points: pus, local heat, pain that is getting worse.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "In every cleansing treatment with extractions."
+      ],
+      [
+        "Records you must keep",
+        "The areas, gauze or tools, and the skin's reaction."
+      ]
+    ],
+    "why": "<b>Why record it:</b> if a client's redness does not go down even with cooling, the extractions themselves need to change."
+  },
+  "tip": "If you have only one pair of tools and no way to give them high-level disinfection between clients, use only cold gauze after extractions. It is simple, cheap and safe.",
+  "glossary": [
+    [
+      "Raynaud's phenomenon",
+      "A condition in which the fingers, and sometimes the nose and ears, go white or blue in the cold, because the blood vessels constrict too much."
+    ],
+    [
+      "cold urticaria",
+      "An itchy rash and swelling that appear on skin exposed to cold."
+    ],
+    [
+      "cold burn",
+      "Damage to the skin from prolonged contact with something very cold. The skin goes white and hurts, and afterwards it may turn red and blister."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. It reacts strongly to heat, friction and irritation."
+    ]
+  ],
+  "purpose": "To calm redness and swelling after extractions with short, controlled cooling, after disinfection and without passing on bacteria.",
+  "sources": [
+    "The American Academy of Dermatology and a professional article on ice for the face: puffiness, cold burn, never in one place",
+    "Ministry of Health uniform specification for beauty treatment businesses (Israel, 2021) and the Medical Equipment Law (Israel, 2012)",
+    "Collected protocols from professional skincare brands (background research, no wording copied)",
+    "Trivedi et al. 2017, Dermatologic treatments in pregnancy and lactation (PMC5418954), and a review of aesthetic treatments in pregnancy (PMC9364454)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "5–10 minutes as a step"
+    ],
+    [
+      "Depth",
+      "Skin surface"
+    ],
+    [
+      "Skin types",
+      "All, sensitive too"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Yes, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "In every cleansing treatment"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Cooling before disinfecting",
+      "Disinfect first, then cool."
+    ],
+    [
+      "A tool that touched open skin without high-level disinfection",
+      "On open points, single-use gauze only."
+    ],
+    [
+      "Leaving a cold tool on one spot",
+      "Continuous movement the whole time."
+    ],
+    [
+      "A tool straight from the freezer onto the skin",
+      "Test on your wrist. If it sticks, it is too cold."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"After the extractions I will cool the skin a little. It brings the redness down.\""
+    ],
+    [
+      "During",
+      "\"Too cold? Tell me.\""
+    ],
+    [
+      "After",
+      "\"Do not touch your face today, and no make-up until the evening.\""
+    ]
+  ]
+}

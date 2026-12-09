@@ -30,12 +30,12 @@
       "Active herpes, wounds, sunburn, infection or warts in the area",
       "Blood-thinning medicines: risk of small bruises",
       "A peel, laser or waxing in the area in the last two weeks",
-      "Taking a medicine or supplement that increases [[light sensitivity]] (tetracycline-type antibiotics, isotretinoin, St John's wort and others): no light treatment",
+      "Taking a medicine or supplement that increases [[light sensitivity]] (tetracycline-type antibiotics, isotretinoin (e.g. Roaccutane), St John's wort and others): no light treatment",
       "Known light sensitivity, an illness that gets worse in light, or a [[light patch test]] that left redness, itching or a mark",
       "Epilepsy or seizures, in the client or in you: flickering light can trigger a seizure",
       "Active cancer or current cancer treatment: no light treatment",
       "A recent steroid (cortisone) injection in the area",
-      "Children: do not treat unless the manufacturer explicitly allows it. Under 18 only with a parent's consent. In England a minimum age of 18 has been proposed for licensed procedures, so check the current position",
+      "Children: do not treat unless the manufacturer explicitly allows it. Under 18 only with a parent's consent. Clients must be 18 or over by law in Scotland from 6 September 2027, and this is proposed in England, so check the current position where you work",
       "A tendency to scars that grow and are raised ([[keloids]]): no microdermabrasion. Red light on its own is possible (10.2)"
     ],
     "why": "<b>Why:</b> anything that rules out the microdermabrasion or the light rules out the whole combination. If only the light is ruled out, do the microdermabrasion on its own and calm the skin with a cold compress. Some medicines and herbs make the skin sensitive to light, and flickering can trigger a seizure, in you too. In pregnancy and breastfeeding the safety has not been tested, so you postpone.",
@@ -189,7 +189,7 @@
     ],
     "why": "<b>Why record both:</b> if there is a reaction, you need to know whether it came from the abrasion or from the light. Change only one thing at each treatment."
   },
-  "tip": "UK prerequisites: England plans to bring LED light treatments into its licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises. The scheme is not in force yet and has no start date, and a minimum client age of 18 has been proposed. Scotland, Wales and Northern Ireland have separate rules. Check the current position before you offer this treatment. If the client wants \"more\", add more treatments to the course, not more strength in the same treatment. When you combine two devices, gentle and frequent works better than strong and rare.",
+  "tip": "UK prerequisites: England plans to bring this procedure into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. In Scotland, superficial peels, microneedling under 1.5 mm, radiofrequency and light treatments need a licence from 6 September 2027, and clients must be 18 or over. Wales and Northern Ireland have their own rules. Check the current position where you work before you offer it. If the client wants \"more\", add more treatments to the course, not more strength in the same treatment. When you combine two devices, gentle and frequent works better than strong and rare.",
   "glossary": [
     [
       "microdermabrasion",

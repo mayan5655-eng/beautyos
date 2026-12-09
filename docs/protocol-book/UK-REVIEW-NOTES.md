@@ -312,3 +312,17 @@ All twelve are uk_scope `ok`, so none has a "UK prerequisites" paragraph.
 - 11.7: minoxidil is called a medicine (as in the Hebrew); in the UK topical minoxidil is a pharmacy medicine, so the wording still holds.
 - New chapter 11 glossary labels chosen (no earlier English files in chapter 11): certification, medical device registration, cartridge, sharps bin, batch number, pen mesotherapy, electroporation, plasma, test spot, granuloma, atrophic acne scars, even redness, sterile glide gel, tram lines, scalp tonic, skin barrier, nano-needling, orbital rim. Other chapter 11 batches should match these.
 - No Hebrew contradictions found.
+
+# UK reviewer notes: 10.1–10.12 (LED, oxygen, cold)
+
+- 10.1–10.8 (licence): tip opens with the verified "UK prerequisites" wording (England scheme, Scotland licence for light treatments from 6 Sep 2027, 18+). 10.7 also has a "UK note" on salicylic acid (2% cap; a 20–30% BHA peel is not a compliant cosmetic in the UK, so use a compliant professional product or mandelic).
+- Under-18 lines (contra "Children...", and 10.1 suits "Teenagers with a parent's consent") are kept as in the Hebrew, with "18 or over by law in Scotland from 6 September 2027, proposed in England" added. Please decide whether teenagers should be removed from 10.1 "suits" for the UK.
+- First mention of isotretinoin in the light-sensitivity contra line is "isotretinoin (e.g. Roaccutane)". The glossary entry for isotretinoin (10.6–10.8) says "known as Roaccutane", as in the Hebrew.
+- 10.9 and 10.10 (oxygen spray): the body text cited the Israeli Ministry of Health specification for single-dose serum. Changed to "the hygiene specification this book follows (1.16)". Source lines keep "(Israel)".
+- 10.12: high-level disinfection of tools on broken skin was attributed to the Israeli specification in the body text. Changed to the same neutral wording (1.16). The UK reviewer may want to add the UK infection-control reference.
+- 10.9 and 10.10 emergency line: "shortness of breath or swelling of the face and lips" (possible anaphylaxis) is translated as "stop and call 999". The Hebrew says "seek medical help at once".
+- LED files, emergency during light (severe headache, vision change, feeling of a seizure): kept as "get medical help", as in the Hebrew.
+- 10.11 and 10.12 (cryo tools, ok): no UK paragraph. They are chilled tools only. Liquid nitrogen and freezing gas are excluded in the text. "Cryotherapy" (freezing the skin) is amber in England's proposed lists.
+- Levels: "Intermediate, certified in LED" (10.1–10.7), "Advanced, certified in LED" (10.8), "Beginner, with training on the device" (10.9, 10.10). These are new labels. Check that they are consistent with the other chapters.
+- Hebrew inconsistency (10.2, 10.4): the column table puts retinol "only after the light" (standard and less strict columns), but the finishing step says retinol "only at home in the evening". Translated as written.
+- 10.5 mentions sunscreen through a car window ("every car journey"). It is fine for the UK, but sun exposure is lower than in Israel, so the reviewer may soften the emphasis.

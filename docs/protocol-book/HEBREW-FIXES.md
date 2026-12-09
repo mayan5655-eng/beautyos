@@ -21,3 +21,5 @@
 - 8.32: a changed mole or spot is listed twice in contraindications.
 - 9.10: table says no brow hold point in the stricter column, but the brow step holds at the manufacturer point with no exception.
 - 9.12: massage stop line says lower intensity and add gel; the tip says move hands closer and add gel before lowering intensity.
+
+- 10.2, 10.4: the table says retinol "only after the light" (standard and less strict columns), but the finishing step says retinol "only at home in the evening". Pick one.
