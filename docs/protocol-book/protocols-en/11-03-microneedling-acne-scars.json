@@ -1,0 +1,388 @@
+{
+  "id": "11-03-microneedling-acne-scars",
+  "chapter": 11,
+  "chapterTitle": "Microneedling, needle-free mesotherapy and plasma",
+  "number": "11.3",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "prerequisites": true,
+  "title": "Microneedling for atrophic acne scars",
+  "subtitle": "A well-spaced course for soft depressions left after acne, once the acne is no longer active. Narrow, deep depressions are referred to a doctor.",
+  "tags": [
+    "Depth: cosmetic, following your training",
+    "60–75 minutes",
+    "Fair to medium, darker skin with care",
+    "Course: every 4–6 weeks"
+  ],
+  "glance": [
+    [
+      "Time",
+      "60–75 minutes"
+    ],
+    [
+      "Depth",
+      "Cosmetic, following your training"
+    ],
+    [
+      "Skin types",
+      "I–III, IV–VI in the stricter column"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No treatment, postpone"
+    ],
+    [
+      "Frequency",
+      "Every 4–6 weeks, as a course"
+    ],
+    [
+      "Level",
+      "Experienced, with certification"
+    ]
+  ],
+  "purpose": "To soften the look of soft, rounded [[atrophic acne scars]], with a well-spaced course, once the acne has settled.",
+  "prereq": {
+    "items": [
+      "[[certification]]: a certificate from a recognised microneedling course and a certificate for the specific device, kept in the business file",
+      "A device with valid [[medical device registration]], used only within its intended uses and limits",
+      "A sterile, single-use [[cartridge]] for every client, opened in front of her and thrown straight into the [[sharps bin]]",
+      "Professional liability insurance that names this treatment",
+      "Written consent before the course, a before photo, and records at every treatment: the [[batch number]] of the cartridge and the products, the areas, the end point and the skin's reaction",
+      "A business with the licences it needs, and skin-penetration hygiene: hand washing, gloves, a gown, skin antisepsis",
+      "No injection of any kind and no numbing cream. A beauty therapist does not inject",
+      "Check the limits: the information here is for background study, and the limits of the profession and its regulation may change or be interpreted differently by the authorities. Before you carry it out, check the law, guidance from the authorities, your professional insurance policy and your recognised training to see whether you may perform the treatment and under what conditions"
+    ],
+    "why": "<b>Why:</b> needles open thousands of tiny channels in the skin. This treatment sits in the grey area between beauty therapy and medicine, and what protects the client and you is training, sterile equipment, insurance and records. If one of them is missing, you do not start."
+  },
+  "what": {
+    "text": "[[atrophic acne scars]] form when deep inflammation has destroyed tissue under the skin. [[microneedling]] stimulates the skin to build new tissue, and the soft depressions become less noticeable over a course. With scars you work a little more on the scarred area, only within what your training covers.",
+    "why": "<b>Why it works, and how far:</b> research reviews show that microneedling improves acne scars, with less recovery time and fewer marks than some lasers. But the studies were mostly carried out by doctors, at medical depth. At cosmetic depth the improvement is moderate, and you explain this to the client in advance."
+  },
+  "suits": [
+    "Soft, rounded depressions on the cheeks or temples that flatten when you stretch the skin",
+    "Acne that has not been active for at least a few months",
+    "A client who expects gradual improvement, not disappearance",
+    "Someone who has not taken isotretinoin in the last six months"
+  ],
+  "contra": {
+    "items": [
+      "One of the prerequisites is missing (certification, a sterile cartridge, insurance, signed consent): do not treat",
+      "Pregnancy and breastfeeding: no needle treatment. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Blood thinners (including regular aspirin) or a clotting problem",
+      "Isotretinoin tablets (e.g. Roaccutane) for acne now or in the last six months",
+      "Uncontrolled diabetes, an autoimmune disease, treatment that suppresses the immune system, or chemotherapy or radiotherapy",
+      "Infection in the area: active [[herpes]], warts, a fungal infection or an open wound",
+      "Eczema, psoriasis, a rash or rosacea in a flare-up",
+      "A tendency to [[keloids]]",
+      "A mole, mark or lesion in the area that has not been diagnosed: do not work over it",
+      "Sunburn in the last 72 hours, or tanning planned in the next two weeks",
+      "Allergy to stainless steel or metals",
+      "Active acne in the area, even mild: treat the acne first (chapter 4)",
+      "Narrow, deep scars like a puncture, or scars with sharp, deep walls: refer to a doctor"
+    ],
+    "adapt": [
+      "Darker skin (IV–VI on the [[Fitzpatrick scale]]) or a tendency to marks: the stricter column, with two weeks of preparation",
+      "A history of herpes: explain that needles can set it off, and advise her to speak to her own doctor about prevention before treatment around the mouth",
+      "A recent peel or retinol, laser or light treatment in the last three months, filler or Botox in the area: postpone until the time has passed, following the table and your training",
+      "Darker skin with scars: the stricter column, and explain to the client in advance that the course will be longer"
+    ],
+    "why": "<b>Why:</b> needles open the skin. With an infection they spread it, with a clotting problem the skin bleeds, with slow healing the channels stay open, and skin prone to scarring may heal with a scar."
+  },
+  "adjust": {
+    "intro": "Decide on the group by the [[Fitzpatrick scale]] and the history of marks after acne. A client whose acne left dark marks ([[PIH]]) belongs in the stricter column even if her skin is fair.",
+    "who": {
+      "s": "Fitzpatrick IV–VI, skin prone to marks ([[PIH]]), thin or sensitive skin, and a client having her first needle treatment.",
+      "m": "Fitzpatrick II–III with no particular sensitivity, who has already had needle treatment with no unusual reaction.",
+      "r": "Thick, oily skin, Fitzpatrick I–III, who has had several treatments with no unusual reaction at all."
+    },
+    "rows": [
+      [
+        "Preparation before the first treatment",
+        "Two weeks: SPF 50 every morning, no sun and no tanning",
+        "One week: SPF 50 every morning and no tanning",
+        "One week: SPF every morning"
+      ],
+      [
+        "Patch test",
+        "For the gel and the serum, 24–48 hours before",
+        "For the gel and the serum at the first treatment",
+        "Only when you change a product"
+      ],
+      [
+        "Stopping retinol and acids",
+        "Two weeks before, 8 days after",
+        "8 days before and 8 days after",
+        "8 days before and 8 days after"
+      ],
+      [
+        "First treatment",
+        "The lowest setting your training allows",
+        "The low end of the settings, per the manufacturer",
+        "The low end of the settings, per the manufacturer"
+      ],
+      [
+        "When to increase",
+        "Only after 2 calm treatments, by one small step",
+        "After a calm treatment, by one step",
+        "After a calm treatment, within the manufacturer's range"
+      ],
+      [
+        "Passes",
+        "The manufacturer's minimum",
+        "Following your training",
+        "Following your training, with extra only on a thick area"
+      ],
+      [
+        "End point",
+        "Even pink, on the scars too",
+        "Even redness, slightly more on the scars",
+        "Even, moderate redness, slightly more on the scars"
+      ],
+      [
+        "Interval between treatments",
+        "6 weeks",
+        "4–6 weeks",
+        "4 weeks"
+      ],
+      [
+        "Season",
+        "Autumn and winter only",
+        "Autumn and winter preferred",
+        "All year, with strict protection"
+      ],
+      [
+        "Restrictions afterwards",
+        "Two weeks with no direct sun, SPF 50 every day",
+        "Two weeks of SPF 50 and avoiding the sun",
+        "Two weeks of SPF 50"
+      ]
+    ],
+    "why": "<b>Why:</b> every tiny channel is a small injury, and darker skin responds to injury by making pigment. So in the stricter column you prepare the skin for longer, do less and wait longer between treatments. In every column, the device settings always follow the manufacturer and your training."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Prerequisites (required)",
+        "Certification: a certificate from a recognised microneedling course and a certificate for the specific device, kept in the business file. A device with valid medical device registration, used only within its intended uses and limits. A sterile, single-use cartridge for every client, opened in front of her and thrown straight into the sharps bin. Professional liability insurance that names this treatment. Full details in the screening (11.1)."
+      ],
+      [
+        "Before the course",
+        "Photograph the scars in side lighting, which shows the depressions. The same lighting at every treatment."
+      ],
+      [
+        "On the day of the treatment",
+        "No new spots in the area. If there are any, work around them or postpone."
+      ]
+    ],
+    "why": "<b>Why prepare:</b> tanned or irritated skin reacts to needles with marks and with redness that does not settle. Good preparation is half of the safety."
+  },
+  "equipment": [
+    "A registered microneedling pen, with a sterile, single-use [[cartridge]]",
+    "[[sterile glide gel]] labelled for use with needles",
+    "Skin antiseptic, sterile gauze, sterile saline",
+    "Gloves, a gown, a hair cover",
+    "A sterile cooling mask or the product the manufacturer approves for after needling",
+    "Mineral sunscreen",
+    "[[sharps bin]]",
+    "A side lamp for photographing scars"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "photo-consent",
+    "needles"
+  ],
+  "steps": [
+    {
+      "title": "Prerequisites, forms and consent",
+      "text": "Before the client comes in, check your certificates, your insurance and the sterile cartridge on the tray. The client fills in the {{form:general}} and the {{form:needles}}. You complete the {{form:skin-assessment}}. Go through the \"when not to treat\" list together, and she signs the {{form:treatment-consent}}. Take a \"before\" photo in the same lighting at every treatment, after the {{form:photo-consent}}. Ask directly about pregnancy and breastfeeding.",
+      "why": "<b>Why every time:</b> medicines, pregnancy and the state of the skin change between treatments. What was true last month is not necessarily true today.",
+      "check": "All the prerequisites are in place, the form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "One prerequisite is missing, there is a sign from the \"when not to treat\" list, or she is pregnant or breastfeeding: do not treat."
+    },
+    {
+      "title": "Setting up a sterile work area",
+      "text": "Wash your hands and put on a gown and gloves. Open the sterile cartridge in front of the client, and write the [[batch number]] in her file.",
+      "why": "<b>Why in front of her:</b> she sees that the packaging is sealed and new, and you can prove afterwards which cartridge was used on her.",
+      "check": "The packaging is intact, sealed and in date. The number is recorded.",
+      "stop": "Packaging that is open, torn or out of date: do not use it."
+    },
+    {
+      "title": "Double cleanse and antisepsis",
+      "text": "Remove make-up and sunscreen with a double cleanse, and dry. Apply skin antiseptic in two passes, and wait for it to dry. Do not apply numbing cream.",
+      "why": "<b>Why no numbing:</b> strong numbing creams are prescription medicines. Also, what the client feels is part of your control: sharp pain is a sign to stop.",
+      "check": "The skin is clean and dry, with no traces of oil or sunscreen.",
+      "stop": "A rash or burning appears from the antiseptic: stop and check."
+    },
+    {
+      "title": "Glide layer",
+      "text": "Apply a thin layer of [[sterile glide gel]] that the manufacturer labels for use with needles, one area at a time so that it does not dry out.",
+      "why": "<b>Why only a product labelled for needles:</b> an ordinary serum, oil, vitamin C or \"exosomes\" meant for the skin surface can go deep and cause a [[granuloma]], a lump that appears weeks later.",
+      "check": "The packaging says the product is sterile and intended for use with needles.",
+      "stop": "There is no such label on the packaging: do not use that product with needles."
+    },
+    {
+      "title": "Working over the face, then on the scars",
+      "text": "First work over the whole area evenly, area by area, with the skin stretched. Then add focused work on the depressions, per the manufacturer and your training: stretch the scar between two fingers and work in several directions. Lift the pen before every change of direction. Do not work over active spots.",
+      "illustration": "face-passes.svg",
+      "why": "<b>Why over the whole face too:</b> if you treat only the scars, the border between the treated and untreated area looks like a patch. Even work followed by a small addition gives a smooth transition.",
+      "check": "The scars flatten under your fingers, and the redness is even, with slightly more over the scarred area.",
+      "stop": "An active spot in the area, flowing blood, or sharp pain: stop in that area."
+    },
+    {
+      "title": "The end point",
+      "text": "Look at the skin after every pass. What you are looking for: [[even redness]] over the whole area, and slightly more over the depressions. Reach it and stop, even if there is time left.",
+      "why": "<b>Why stop in time:</b> another pass adds no result, only more injury. Flowing blood, an area turning white or sharp pain are signs that you have gone past the cosmetic limit.",
+      "check": "The redness is even over the whole area, with no flowing blood and no white areas.",
+      "stop": "An area turning white, bruising that spreads, bleeding that does not stop with light pressure, or sharp pain: stop at once."
+    },
+    {
+      "title": "Rinsing and calming",
+      "text": "Wipe gently with sterile saline. Apply a sterile cooling mask or the product the manufacturer approves for after needling, and no other product.",
+      "why": "<b>Why only what is approved:</b> the channels in the skin stay open for a few more hours. Anything you apply now goes deeper than usual, including fragrance and irritants.",
+      "check": "The skin cools and the redness starts to fade.",
+      "stop": "Raised lines, hives or spreading swelling appear: remove, cool and record it."
+    },
+    {
+      "title": "Protection, waste and records",
+      "text": "Mineral sunscreen following the manufacturer's instructions. The cartridge goes straight into the [[sharps bin]], and the pen is cleaned and disinfected per the manufacturer. Record in the file: batch number, areas, the end point and the skin's reaction, and explain the home instructions to the client (11.8).",
+      "why": "<b>Why keep records:</b> at the next treatment you will know where to carry on from, and if there is a reaction or a complaint, your records protect you.",
+      "check": "The client leaves with sunscreen on, the instructions in writing, and the file complete."
+    }
+  ],
+  "mistakes": [
+    [
+      "Treating scars while there is still active acne",
+      "Settle the acne first, and start only after a few calm months."
+    ],
+    [
+      "Promising that the scars will disappear",
+      "Explain that the change, if any, is gradual, and compare with the photos from the first treatment."
+    ],
+    [
+      "Working only on the scars",
+      "The whole area evenly, then extra on the depressions."
+    ],
+    [
+      "Treating narrow, deep scars",
+      "These are for a doctor. At cosmetic depth they do not improve."
+    ],
+    [
+      "Shortening the intervals to finish faster",
+      "At least 4 weeks. The skin builds tissue slowly."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"We will work in a course. After every treatment we will take photos in the same lighting, because the change is gradual and you will not see it in the mirror day to day.\""
+    ],
+    [
+      "During",
+      "\"Now I am adding a little on the depressions. You will feel more prickling there, that is fine. If it feels sharp, tell me.\""
+    ],
+    [
+      "After",
+      "\"The scars look redder today, and that will pass. If a spot comes up, do not squeeze it, and message me.\""
+    ]
+  ],
+  "after": {
+    "items": [
+      "24 hours: no make-up and no active ingredients. Only a gentle cleanser, a simple moisturiser and SPF",
+      "48 hours (72 in the stricter column): no heat, sweating, sauna, steam room, swimming pool or hard exercise",
+      "8 days: no retinol, acids or peels",
+      "Two weeks: SPF 50 every day and avoiding direct sun",
+      "Change the pillowcase and clean the phone screen on the evening of the treatment",
+      "To be expected: redness and a feeling like mild sunburn for a day or two, then dryness and gentle peeling that pass within about a week. Details: 11.8",
+      "A new spot in the area: do not squeeze, and let you know"
+    ],
+    "why": "<b>Why:</b> the channels in the skin stay open for up to a day. Heat, sweat, make-up and active ingredients go deep and irritate, and sun on injured skin leaves marks."
+  },
+  "doctor": "Refer to a doctor if: there are signs of infection (local heat, pus, spreading redness or a temperature). Hard lumps appear weeks after the treatment ([[granuloma]]). Lines or [[tram lines]] remain. A wound has not closed within a week. A dark mark stays for more than a few weeks. [[herpes]] breaks out. Also: a breakout of inflamed acne during the course, or scars that thicken and stand out.",
+  "series": {
+    "cards": [
+      [
+        "Course",
+        "Several treatments 4–6 weeks apart, per the manufacturer and your training. Judge the result from the photos, not the mirror."
+      ],
+      [
+        "Records you must keep",
+        "At every treatment: the [[batch number]] of the cartridge, the scar map, the areas that had extra work, the end point, and a photo in side lighting."
+      ]
+    ],
+    "why": "<b>Why photos in side lighting:</b> a depression only shows when it casts a shadow. In direct lighting the improvement does not show, and the client may give up halfway."
+  },
+  "tip": "UK prerequisites: England plans to bring this procedure into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. In Scotland, superficial peels, microneedling under 1.5 mm, radiofrequency and light treatments need a licence from 6 September 2027, and clients must be 18 or over. Wales and Northern Ireland have their own rules. Check the current position where you work before you offer it. UK note: keep needle depth under 1.5 mm; deeper needling, or needling with RF, is clinic-only in Scotland. Before you start, stretch the scar between two fingers. A scar that almost disappears when stretched is a good candidate. A scar that still looks like a hole when stretched belongs with a doctor.",
+  "glossary": [
+    [
+      "atrophic acne scars",
+      "Depressions in the skin left after acne. Some are soft and rounded, some have sharp walls like a box, and some are narrow and deep like a puncture."
+    ],
+    [
+      "certification",
+      "A certificate from a recognised course in the treatment and in the specific device. Keep a copy in the business file."
+    ],
+    [
+      "medical device registration",
+      "Official registration of a device as a medical device. A registered device comes with intended uses and limits of use, and you work only within them."
+    ],
+    [
+      "cartridge",
+      "The single-use part of the pen that holds the needles. Sterile, for one client only, and thrown straight into sharps waste."
+    ],
+    [
+      "sharps bin",
+      "A rigid, closed container for used needles, cartridges and tips, so that nobody gets a needlestick injury."
+    ],
+    [
+      "batch number",
+      "The production number printed on the packaging. Record it in the file, so that if there is a problem with a batch, you know who received it."
+    ],
+    [
+      "microneedling",
+      "A treatment in which a pen with tiny needles makes controlled microscopic holes in the skin. The skin responds with a healing process that renews it."
+    ],
+    [
+      "herpes",
+      "A cold sore on the lip. The virus lies dormant in the skin and can wake up after needles, heat, plasma or a peel."
+    ],
+    [
+      "keloids",
+      "Scars that grow beyond the edge of the wound and stand out. A client who is prone to them does not have treatments that injure the skin."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "PIH",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ],
+    [
+      "sterile glide gel",
+      "A clear, sterile gel that the manufacturer labels for use with needles. It reduces friction, and it is allowed to enter the tiny channels."
+    ],
+    [
+      "granuloma",
+      "A hard lump under the skin, the body's reaction to a substance that went deep and was not meant to be there, such as an ordinary serum. It sometimes appears weeks after the treatment."
+    ],
+    [
+      "even redness",
+      "The end point of cosmetic microneedling: the skin is evenly pink or red over the whole area, with no flowing blood and no white area."
+    ],
+    [
+      "tram lines",
+      "Red lines or thin scars in stripes, from too much pressure or from working over prominent bone."
+    ]
+  ],
+  "sources": [
+    "Systematic review: microneedling for acne scars compared with laser and peels (PMC8450803)",
+    "FDA: information on microneedling devices, risks and clients who are not suitable (fda.gov)",
+    "American Academy of Dermatology (AAD): complications of microneedling and granulomas from serums",
+    "Instructions for use from a microneedling pen manufacturer for the European market, the non-medical version",
+    "Systematic reviews of microneedling safety (Europe PMC 34448760, 33584968)",
+    "Toronto Public Health hygiene guidance for microneedling (BodySafe)"
+  ],
+  "reviewed": null
+}

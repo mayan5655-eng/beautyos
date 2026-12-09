@@ -1,0 +1,323 @@
+{
+  "id": "10-07-peel-then-acne-led",
+  "chapter": 10,
+  "chapterTitle": "Devices: light (LED), oxygen and cold",
+  "number": "10.7",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Peel followed by LED for acne",
+  "subtitle": "A mandelic or BHA peel for skin with spots, followed by blue light. No retinoid on the same day. On darker skin, mandelic only and in the stricter column.",
+  "tags": [
+    "Depth: superficial peel and light",
+    "45–60 minutes",
+    "Mild to moderate acne",
+    "Following the peel course"
+  ],
+  "what": {
+    "text": "Two acne treatments in the same visit: a peel that suits skin with spots, [[mandelic acid]] (6.7) or [[BHA]] (6.42), followed by blue [[LED]] on the clean skin, after neutralising or rinsing per the manufacturer.",
+    "why": "<b>Why the combination:</b> the acid opens blockages and reduces oil, and the blue light acts on acne bacteria. Each works differently, so they complement each other. The price of the combination: two irritations on the same day, so each of them is gentler."
+  },
+  "suits": [
+    "Mild to moderate [[inflamed acne]] with [[comedones]]",
+    "Oily skin that has already had the peel on its own with no reaction",
+    "Darker skin: mandelic acid only, and in the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no peel and no LED. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "[[isotretinoin]] (acne tablets) in the last six months: the skin is too thin for a peel",
+      "An active herpes sore, an open wound, sunburn, infection or active skin inflammation in the area",
+      "Waxing or injections in the area in the last week, or laser, a peel or microdermabrasion in the last two weeks",
+      "Retinol or an ointment with vitamin A in the last week, and on darker skin in the last two weeks",
+      "Allergy to aspirin or salicylates, or taking them regularly: no BHA, choose mandelic",
+      "[[cysts]], deep lumps or acne that leaves scars: refer to a dermatologist",
+      "Taking a medicine or supplement that increases [[light sensitivity]] (tetracycline-type antibiotics, isotretinoin, St John's wort and others): no light treatment",
+      "Known light sensitivity, an illness that gets worse in light, or a [[light patch test]] that left redness, itching or a mark",
+      "Epilepsy or seizures, in the client or in you: flickering light can trigger a seizure",
+      "Active cancer or current cancer treatment: no light treatment",
+      "A recent steroid (cortisone) injection in the area",
+      "Children: do not treat unless the manufacturer explicitly allows it. Under 18 only with a parent's consent. In England a minimum age of 18 has been proposed for licensed procedures, so check the current position"
+    ],
+    "why": "<b>Why:</b> anything that rules out the peel or the light rules out the whole combination. If only the light is ruled out, do the peel on its own and calm the skin with a cold compress. Some medicines and herbs make the skin sensitive to light, and flickering can trigger a seizure, in you too. In pregnancy and breastfeeding the safety has not been tested, so you postpone.",
+    "adapt": [
+      "Fear of enclosed spaces or panic attacks: an open panel over the face, not a mask that encloses it",
+      "[[melasma]] or darker skin prone to marks: stricter column, and check at every treatment that the marks are not darkening",
+      "A retinoid at home or on prescription: stop it following the peel protocol, and in any case not on the day of the treatment",
+      "Tetracycline-type antibiotics for acne: do the peel only, without light"
+    ]
+  },
+  "adjust": {
+    "intro": "With acne, on darker skin and on skin that tends to mark after spots, the risk of a mark is at its highest. Decide on the group by the [[Fitzpatrick scale]], any tendency to marks and the {{form:skin-assessment}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "Darker skin ([[Fitzpatrick scale]] IV–VI), [[melasma]] or a tendency to marks, sensitive skin, first time.",
+      "m": "Fair to medium skin (Fitzpatrick I–III), with no tendency to marks.",
+      "r": "A client who has already had a course with no reaction at all."
+    },
+    "rows": [
+      [
+        "The acid",
+        "Mandelic only",
+        "Mandelic or BHA",
+        "Mandelic or BHA"
+      ],
+      [
+        "The peel",
+        "One layer, on the gentle side",
+        "Following the peel protocol",
+        "Following the peel protocol"
+      ],
+      [
+        "Light programme time",
+        "The manufacturer's shortest",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Extractions on the same day",
+        "None",
+        "Only ripe whiteheads",
+        "Only ripe whiteheads"
+      ],
+      [
+        "Protection afterwards",
+        "Mineral SPF 50 and no sun for a week",
+        "SPF 50 every day",
+        "SPF 50 every day"
+      ]
+    ],
+    "why": "<b>Why mandelic on darker skin:</b> the molecule is large and penetrates slowly, so it irritates less and suits skin that tends to mark ([[PIH]]). Blue light is visible light, and on this kind of skin you start with the short time. The exact settings always follow the manufacturer and your training."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the course",
+        "The peel preparation as in 6.7 or 6.42, a [[light patch test]] at an earlier visit, and a question about every acne medicine."
+      ],
+      [
+        "Before every treatment",
+        "No retinoid, following the peel protocol. Ask about new antibiotics."
+      ]
+    ],
+    "why": "<b>Why ask about antibiotics:</b> tetracycline-type antibiotics are very common for acne, and they increase light sensitivity."
+  },
+  "equipment": [
+    "A mandelic or BHA peel kit following chapter 6, and a neutralising solution if the manufacturer requires one",
+    "LED panel with blue light, protective eyewear for both of you",
+    "Cold compresses, water for rinsing",
+    "Non-comedogenic moisturiser, SPF 50"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "devices",
+    "peel"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and consent",
+      "text": "The client fills in the {{form:general}} and the {{form:devices}}. You complete the {{form:skin-assessment}} and go through the \"when not to treat\" list together: medicines that increase light sensitivity, epilepsy, pregnancy and breastfeeding. The client signs the {{form:treatment-consent}}. For the peel, also fill in the {{form:peel}}. Ask in particular about antibiotics, retinoids and aspirin allergy.",
+      "why": "<b>Why every time:</b> a new antibiotic or herbal supplement can make the skin sensitive to light, and the client does not always know that it matters.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "She is taking a medicine that increases light sensitivity, or she is pregnant or breastfeeding."
+    },
+    {
+      "title": "Light patch test",
+      "text": "At an earlier visit, do a [[light patch test]]: shine the light on a small area of the forearm for a few minutes, per the manufacturer, and the client checks it over the test period the manufacturer sets. Today, ask what she saw. Repeat the test with every new medicine.",
+      "why": "<b>Why in advance:</b> a reaction to light sometimes appears only after a while. A reaction on the forearm is a warning; a reaction on the whole face is a problem.",
+      "check": "No redness, itching or mark appeared within the test period the manufacturer sets.",
+      "stop": "Redness, itching or a mark appeared on the forearm: no light treatment. Offer a treatment without light."
+    },
+    {
+      "title": "The peel, following its own protocol",
+      "text": "Carry out the peel following 6.7 (mandelic) or 6.42 (BHA): cleansing and degreasing, protecting sensitive areas, application, watching the skin, neutralising or rinsing per the manufacturer. In a treatment that ends with light, the peel stays at the gentle end of its range.",
+      "why": "<b>Why the gentle end:</b> when you combine two treatments on the same day, each of them stays gentler than it would be on its own. The skin gets two irritations, not one.",
+      "stop": "A white or grey spot, strong burning or uneven redness: neutralise at once, cool the skin, and do not go on to the light.",
+      "check": "The acid has been removed per the manufacturer ([[neutralising]] or rinsing), and the skin is dry."
+    },
+    {
+      "title": "Extractions, only if suitable",
+      "text": "In the standard and less strict columns you can gently extract a few ripe whiteheads and disinfect with an alcohol-free product. In the stricter column, skip this step.",
+      "why": "<b>Why only a few:</b> after a peel the skin is thinner and is easily broken. Every extra extraction is a third irritation on the same day.",
+      "check": "Only what comes out with gentle pressure.",
+      "stop": "Blood, pain or a deep lump: do not touch it."
+    },
+    {
+      "title": "Protective eyewear and panel",
+      "text": "Protective eyewear for the client and for you. Place the panel as close to the skin as possible, at the distance the manufacturer sets, and choose the manufacturer's blue light programme. Stay in the room for the whole programme.",
+      "why": "<b>Why eyewear for both of you:</b> the light is strong enough to dazzle, even through closed eyelids, and it reflects all around the room. A client is never left alone with a device that is running.",
+      "check": "The eyewear fits closely, the panel is stable, and the client is comfortable.",
+      "stop": "Heat, burning, a headache, dizziness or feeling unwell: switch the panel off."
+    },
+    {
+      "title": "Blue light",
+      "text": "Run the blue light programme to the end.",
+      "why": "<b>Why blue:</b> it is the colour with evidence for acting on acne bacteria, and it comes after the acid has opened the blockages.",
+      "check": "The skin is not heating up and the redness is not getting stronger.",
+      "stop": "Burning that is getting stronger, heat or a headache: switch off and cool the skin."
+    },
+    {
+      "title": "Finishing: moisture and protection",
+      "text": "Non-comedogenic moisturiser and SPF 50. No retinoid, no acids and no acne treatment on the skin today.",
+      "why": "<b>Why no retinoid:</b> after a peel and light, the skin has had enough for one day. A retinoid the same evening adds peeling and irritation, and on darker skin a risk of a mark.",
+      "check": "The skin is calm, and the client knows what to do at home."
+    },
+    {
+      "title": "Cleaning the device and record keeping",
+      "text": "Switch the device off. Clean and disinfect the panel surface and the protective eyewear according to the manufacturer's instructions. Record on the client record: the colour, the programme, the time, and the skin's reaction.",
+      "why": "<b>Why record it:</b> at the next treatment you will know where to continue from, and if there is a complaint, the record protects you.",
+      "check": "The equipment is clean and ready for the next client, and the record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "The peel aftercare from chapter 6",
+      "No retinoid or acne treatments until tomorrow evening at least, or following the peel protocol",
+      "Do not squeeze spots",
+      "SPF 50 every morning",
+      "If a doctor prescribes a new medicine, tell you before the next treatment"
+    ],
+    "why": "<b>Why wait with home care:</b> a peel and a retinoid on the same day are the common cause of burning and heavy peeling after acne treatments."
+  },
+  "doctor": "[[cysts]], acne that leaves scars, acne with a fever or joint pain, or sudden acne in an adult woman with irregular periods or excess hair: refer to a dermatologist. Also blisters, crusting, a mark that remains, or redness that does not pass within 48 hours.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Following the peel course in chapter 6. Between peel treatments, blue light on its own is possible (10.1)."
+      ],
+      [
+        "Records you must keep",
+        "The acid, the time, the neutralising, extractions, the light programme, the skin's reaction, and a photo with a spot count."
+      ]
+    ],
+    "why": "<b>Why count:</b> acne comes in waves. A count and a photo over time show whether the combination works."
+  },
+  "tip": "UK prerequisites: England plans to bring this procedure into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. In Scotland, superficial peels, microneedling under 1.5 mm, radiofrequency and light treatments need a licence from 6 September 2027, and clients must be 18 or over. Wales and Northern Ireland have their own rules. Check the current position where you work before you offer it. UK note: UK cosmetics may contain no more than 2% salicylic acid (most products). A strong BHA peel (20–30%) is not a compliant cosmetic in the UK, so use only a compliant product whose UK safety report covers professional use, or choose mandelic acid. For a client with acne, the combination in the salon works only when home is calm: gentle cleansing, one acne treatment, moisture and protection. When she applies five strong products at home, every treatment with you will sting.",
+  "glossary": [
+    [
+      "mandelic acid",
+      "An acid from fruit (bitter almonds) with a large molecule, which penetrates slowly and so is relatively gentle. It suits skin with spots and darker skin."
+    ],
+    [
+      "BHA (salicylic acid)",
+      "Salicylic acid: an acid that dissolves in oil and gets inside the pore. It suits oily skin and spots."
+    ],
+    [
+      "LED",
+      "Lamps that give out light of a single colour, with almost no heat. Each colour is taken up by the skin differently: blue for skin with spots, red for renewal and calming."
+    ],
+    [
+      "inflamed acne",
+      "Red, swollen or pus-filled spots, as opposed to blackheads and whiteheads alone."
+    ],
+    [
+      "comedones",
+      "Blocked pores: blackheads (open) or whiteheads (closed)."
+    ],
+    [
+      "isotretinoin",
+      "A prescription medicine for severe acne (known as Roaccutane). It thins the skin and slows healing for up to six months after stopping."
+    ],
+    [
+      "cysts",
+      "Deep, painful lumps under the skin in severe acne. Do not squeeze them. They are for a dermatologist to treat."
+    ],
+    [
+      "light sensitivity",
+      "A condition in which the skin reacts to light with redness, burning or marks. It can come from an illness, from medicines (tetracycline-type antibiotics, isotretinoin) or from herbal remedies such as St John's wort."
+    ],
+    [
+      "light patch test",
+      "Shine the light on a small area of the forearm for a few minutes and check. Redness, itching or a mark within the test period the manufacturer sets: do not treat."
+    ],
+    [
+      "melasma",
+      "Brown patches, usually symmetrical, on the cheeks, forehead and upper lip. Linked to hormones, sun and light, and made worse by heat and irritation."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns. It helps predict the risk of marks."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ],
+    [
+      "neutralising",
+      "Stopping the acid working with an alkaline solution or by rinsing, according to the peel manufacturer's instructions."
+    ]
+  ],
+  "purpose": "To treat mild to moderate acne with a mandelic or BHA peel followed by blue light, with no retinoid on the same day and with care on darker skin.",
+  "sources": [
+    "Background research for the peels chapter: a peel followed by LED, and a peel on the same day as a device (PMC3047741)",
+    "A review of LED light therapy for the skin (PMC11049838) and the American Academy of Dermatology page on red light",
+    "Instructions for use from manufacturers of professional LED panels: light patch test, eye protection, course frequency",
+    "The American Academy of Dermatology on melasma (visible light can make it worse) and a review of LED on darker skin (PMC10309024)",
+    "DermNet and the American Academy of Dermatology: acne grades and when to refer to a dermatologist",
+    "Trivedi et al. 2017, Dermatologic treatments in pregnancy and lactation (PMC5418954), and a review of aesthetic treatments in pregnancy (PMC9364454)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45–60 minutes"
+    ],
+    [
+      "Depth",
+      "Superficial peel, then light with no heat"
+    ],
+    [
+      "Skin types",
+      "Mild to moderate acne, darker skin in the stricter column"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "Following the peel course"
+    ],
+    [
+      "Level",
+      "Intermediate, certified in LED"
+    ]
+  ],
+  "mistakes": [
+    [
+      "BHA for a client with an aspirin allergy",
+      "Ask, and choose mandelic."
+    ],
+    [
+      "A retinoid the same evening",
+      "Wait, following the peel protocol."
+    ],
+    [
+      "Giving light to a client who takes antibiotics for acne",
+      "Peel only, without light."
+    ],
+    [
+      "BHA on darker skin in the stricter column",
+      "Mandelic only."
+    ],
+    [
+      "Eyewear for the client only",
+      "Protective eyewear for you too."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"First a peel for the spots, then blue light with no heat.\""
+    ],
+    [
+      "During",
+      "\"Now the light. Put the glasses on.\""
+    ],
+    [
+      "After",
+      "\"Until tomorrow evening, no acne treatments at home. Just moisturiser and sunscreen.\""
+    ]
+  ]
+}

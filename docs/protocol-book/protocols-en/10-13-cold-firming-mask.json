@@ -1,0 +1,280 @@
+{
+  "id": "10-13-cold-firming-mask",
+  "chapter": 10,
+  "chapterTitle": "Devices: light (LED), oxygen and cold",
+  "number": "10.13",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Cold mask for a tightened feel",
+  "subtitle": "After massage, two cold layers: a chilled gel with an alginate mask mixed with cold water on top. A tightened, fresh feel for slack, tired skin, for a few hours.",
+  "tags": [
+    "Depth: skin surface only",
+    "25–35 minutes as a step",
+    "Slack, tired skin",
+    "As needed"
+  ],
+  "what": {
+    "text": "This is the finishing step of a facial with massage. After the massage you apply a chilled gel, and on top of it an [[alginate mask]] mixed with cold water (as in 3.12). Together the two layers hold the cold for longer.",
+    "why": "<b>What is known:</b> after massage the blood vessels are dilated and the skin is warm. Cold constricts them, and the client feels her skin tightened and fresh. This is a temporary feeling that lasts a few hours, not real firming, and you tell her so."
+  },
+  "suits": [
+    "Tired skin that looks \"dropped\" at the end of the day",
+    "A finish for a treatment with a long massage",
+    "Before an event the same evening",
+    "Sensitive skin, in the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "[[Raynaud's phenomenon]]: cold constricts the blood vessels too strongly",
+      "[[cold urticaria]], or a known rash from cold",
+      "Cryoglobulinaemia (proteins in the blood that react to cold)",
+      "Reduced sensation in the area: she will not feel that it is too cold",
+      "An open wound, infection or active herpes in the area",
+      "Filler or Botox injected in the area in the last two weeks: do not cool it and do not press on it"
+    ],
+    "why": "<b>Why:</b> cold constricts blood vessels. For most clients this reduces puffiness and redness. But for someone whose blood vessels react to cold abnormally, or who has poor sensation in the area, it can cause a [[cold burn]], a rash or a change in colour.",
+    "adapt": [
+      "Pregnancy and breastfeeding: allowed in the stricter column: a lightly chilled gel, cool water for the alginate and a blanket, as in the classic facial (3.1)",
+      "[[rosacea]] that flares in the cold: very brief contact, and check the reaction. If the skin reddens, stop",
+      "Very dry or sensitive skin: a lightly chilled gel, cool water and a short time",
+      "Fear of enclosed spaces: cold gel only, no alginate"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide on the group by skin thickness, sensitivity and the reaction to cold, using the {{form:skin-assessment}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "Pregnancy and breastfeeding, thin, dry or sensitive skin, rosacea, a client who feels the cold easily, first time.",
+      "m": "Normal, combination or oily skin, with no sensitivity to cold.",
+      "r": "Thick skin that has already had this treatment with no reaction."
+    },
+    "rows": [
+      [
+        "First layer",
+        "Calming gel, lightly chilled",
+        "Chilled gel, per the manufacturer",
+        "Chilled gel, per the manufacturer"
+      ],
+      [
+        "Water for the alginate",
+        "Cool",
+        "Cold, per the manufacturer",
+        "Cold, per the manufacturer"
+      ],
+      [
+        "Mask time",
+        "The manufacturer's lower end",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Blanket",
+        "Always",
+        "As needed",
+        "As needed"
+      ],
+      [
+        "Checking the cold",
+        "On your own wrist before applying, and check the skin's reaction after the first contact",
+        "On your own wrist before applying",
+        "On your own wrist before applying"
+      ]
+    ],
+    "why": "<b>Why:</b> on sensitive skin and rosacea, strong, prolonged cold can cause redness instead of calming. A client who is cold tenses up, and the \"tightened\" feeling turns into discomfort. The exact settings always follow the manufacturer and your training."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the treatment",
+        "The gel in the fridge per the manufacturer, cold water ready, alginate powder, a clean bowl and spatula."
+      ],
+      [
+        "In the consultation",
+        "Ask about Raynaud's, a rash from cold, and whether she finds it hard to have her face covered."
+      ]
+    ],
+    "why": "<b>Why ask about covering the face:</b> alginate sets and covers most of the face. A client who panics at this will feel she is suffocating, and you will have to remove it halfway through."
+  },
+  "equipment": [
+    "Cooling gel, chilled per the manufacturer",
+    "Alginate powder, cold water, a bowl and spatula",
+    "Damp pads for the eyes, a towel for the hair along the forehead",
+    "Massage oil or cream",
+    "Moisturiser, SPF 30 or higher, a blanket"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "devices",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and consent",
+      "text": "The client fills in the {{form:general}} and the {{form:devices}}. You complete the {{form:skin-assessment}} and go through the \"when not to treat\" list together: sensitivity to cold and fingers that turn white in the cold. In pregnancy or breastfeeding you also complete the {{form:pregnancy}}, and you work in the stricter column. The client signs the {{form:treatment-consent}}.",
+      "why": "<b>Why:</b> someone whose fingers turn white in the cold, or who gets a rash from cold, can react strongly to a cold gel and mask on the face as well.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Her fingers turn white in the cold, or she gets a rash from cold."
+    },
+    {
+      "title": "Cleansing and massage",
+      "text": "Cleanse, and give a facial massage following 3.1: from the centre outwards and from the bottom up, finishing with strokes towards the lymph nodes by the ears and in the neck. Remove what is left of the massage oil.",
+      "why": "<b>Why remove the oil:</b> alginate does not stick to oily skin, and the mask falls apart when you remove it.",
+      "check": "The skin is warm and relaxed, with no film of oil.",
+      "stop": "Pain or inflamed acne: skip the area in the massage."
+    },
+    {
+      "title": "Preparing for the alginate",
+      "text": "Damp pads over the eyes, and a towel or band protecting the hair along the forehead and at the sides. The nostrils and mouth stay open.",
+      "why": "<b>Why protect the hair:</b> alginate caught in hairs hurts on removal.",
+      "check": "The hair is covered and the nostrils are clear."
+    },
+    {
+      "title": "First layer: cold gel",
+      "text": "Apply the chilled gel in an even layer over the face and neck. Check the cold on your own wrist first.",
+      "why": "<b>Why gel first:</b> it gives the first cold, and it is a smooth layer for the alginate to sit on and come off easily.",
+      "check": "The layer is even, and the client feels a pleasant cold.",
+      "stop": "The skin turns white or itches: remove it and let the skin warm slowly at room temperature."
+    },
+    {
+      "title": "Second layer: alginate with cold water",
+      "text": "Mix the powder with cold water per the manufacturer, quickly, until the mixture is smooth. Apply with the spatula in a thick, even layer from the neck upwards, leaving the nostrils and mouth clear. Leave it on for the time the manufacturer recommends.",
+      "why": "<b>Why fast and thick:</b> alginate starts to set within minutes. A thin layer tears on removal, and a thick layer holds the cold for longer.",
+      "check": "The layer is thick and even, and she is breathing freely.",
+      "stop": "The client feels she is suffocating, is very cold or uncomfortable: remove at once."
+    },
+    {
+      "title": "Removing in one piece",
+      "text": "Loosen the edges of the mask along the jawline and peel upwards, in one piece. Remove what is left of the gel with a damp pad.",
+      "why": "<b>Why from the bottom up:</b> this way the mask is not dragged over the eyes, and the skin is not pulled downwards.",
+      "check": "No residue in the brows or along the hairline."
+    },
+    {
+      "title": "Finish: moisture and protection",
+      "text": "Moisturiser and SPF 30 or higher. The skin warms up by itself, with no hot towel.",
+      "why": "<b>Why no heat:</b> warming quickly undoes the constriction of the blood vessels, and the fresh feeling disappears at once.",
+      "check": "The skin is calm, and the client knows what to do at home."
+    },
+    {
+      "title": "Cleaning and records",
+      "text": "Wash and disinfect the bowl and spatula. The mask and pads go in the bin. Write on the client card: the gel, the mask, the time and the skin's reaction.",
+      "why": "<b>Why keep records:</b> at the next treatment you will know where to carry on from, and if there is ever a complaint, your records protect you.",
+      "check": "The equipment is clean and ready for the next client, and the record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "Make-up is fine",
+      "The tightened feeling lasts a few hours",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>What to expect:</b> fresh skin, less puffy and pleasant to the touch, for a few hours. This is a temporary feeling, and you do not promise firming that lasts."
+  },
+  "doctor": "Skin that stays white, grey or numb after it has warmed up, blisters, an itchy rash or swelling, or a change in colour that does not pass within 48 hours. Warm the skin gently (not with hot water), record it and refer to a doctor.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "As the finishing step of a facial with massage, as needed."
+      ],
+      [
+        "Records you must keep",
+        "The gel, the type of alginate, the time and the skin's reaction."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> if a client reacted to a particular alginate, you will know to switch it next time."
+  },
+  "tip": "Get the cold water and the powder ready before you finish the massage. Alginate does not wait, and if you only start mixing after the massage, the skin will already have cooled down by itself and the client will be left waiting.",
+  "glossary": [
+    [
+      "alginate mask",
+      "A mask made from seaweed powder mixed with water. It sets into a flexible layer and comes off in one piece."
+    ],
+    [
+      "Raynaud's phenomenon",
+      "A condition in which the fingers, and sometimes the nose and ears, turn white or blue in the cold, because the blood vessels constrict too strongly."
+    ],
+    [
+      "cold urticaria",
+      "An itchy rash and swelling that appear on skin exposed to cold."
+    ],
+    [
+      "cold burn",
+      "Damage to the skin from prolonged contact with something very cold. The skin turns white and hurts, and later it may redden and blister."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. It reacts strongly to heat, friction and irritation."
+    ]
+  ],
+  "purpose": "To finish a treatment with massage with two cold layers that give the skin a tightened, fresh feel for a few hours.",
+  "sources": [
+    "Collected protocols from professional skincare companies (background research, no wording copied)",
+    "American Academy of Dermatology and a professional article on ice for the face: puffiness, cold burns, never in one place",
+    "Ministry of Health uniform specification for beauty treatment businesses (Israel, 2021) and the Medical Equipment Law (Israel, 2012)",
+    "Trivedi et al. 2017, Dermatologic treatments in pregnancy and lactation (PMC5418954), and a review of aesthetic treatments in pregnancy (PMC9364454)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "25–35 minutes as a step"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All, sensitive skin too in the stricter column"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Yes, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "As needed"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Alginate over leftover oil",
+      "Remove the oil after the massage."
+    ],
+    [
+      "Covering the nostrils",
+      "The nostrils and mouth are always left open."
+    ],
+    [
+      "Promising firming that lasts",
+      "Say a tightened, fresh feel for a few hours."
+    ],
+    [
+      "Gel straight from the freezer onto the skin",
+      "Gel from the fridge only, and check it on your wrist."
+    ],
+    [
+      "Skipping the question about Raynaud's and a rash from cold",
+      "Ask every new client."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"At the end of the massage I will put on two cold masks. The second one sets like rubber, and your nose and mouth will stay open.\""
+    ],
+    [
+      "During",
+      "\"How is the cold? If you are cold, I will cover you with a blanket.\""
+    ],
+    [
+      "After",
+      "\"Your skin will feel tightened and fresh for a few hours. You can wear make-up.\""
+    ]
+  ]
+}

@@ -1,0 +1,366 @@
+{
+  "id": "11-01-penetration-screening",
+  "chapter": 11,
+  "chapterTitle": "Microneedling, needle-free mesotherapy and plasma",
+  "number": "11.1",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "prerequisites": true,
+  "title": "Suitability screening and prerequisites for penetrating treatments",
+  "subtitle": "A session with no needles and no device, before any microneedling, needle-free mesotherapy or plasma. You check yourself, your equipment and the client, and only then book a treatment.",
+  "tags": [
+    "No penetration: screening only",
+    "30 minutes",
+    "All skin types",
+    "Before every course"
+  ],
+  "glance": [
+    [
+      "Time",
+      "30 minutes"
+    ],
+    [
+      "Depth",
+      "No penetration, consultation and screening"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No treatment, postpone"
+    ],
+    [
+      "Frequency",
+      "Before every course"
+    ],
+    [
+      "Level",
+      "Required for every therapist"
+    ]
+  ],
+  "purpose": "To make sure before any penetrating treatment that you have the training, the equipment and the insurance, that the client is suitable, and that she understands and agrees in writing.",
+  "prereq": {
+    "items": [
+      "[[certification]]: a certificate from a recognised microneedling course and a certificate for the specific device, kept in the business file",
+      "A device with valid [[medical device registration]], used only within its intended uses and limits",
+      "A sterile, single-use [[cartridge]] for every client, opened in front of her and thrown straight into the [[sharps bin]]",
+      "Professional liability insurance that names this treatment",
+      "Written consent before the course, a before photo, and records at every treatment: the [[batch number]] of the cartridge and the products, the areas, the end point and the skin's reaction",
+      "A business with the licences it needs, and skin-penetration hygiene: hand washing, gloves, a gown, skin antisepsis",
+      "No injection of any kind and no numbing cream. A beauty therapist does not inject",
+      "Check the limits: the information here is for background study, and the limits of the profession and its regulation may change or be interpreted differently by the authorities. Before you carry it out, check the law, guidance from the authorities, your professional insurance policy and your recognised training to see whether you may perform the treatment and under what conditions"
+    ],
+    "why": "<b>Why:</b> needles open thousands of tiny channels in the skin. This treatment sits in the grey area between beauty therapy and medicine, and what protects the client and you is training, sterile equipment, insurance and records. If one of them is missing, you do not start."
+  },
+  "what": {
+    "text": "Treatments that penetrate the skin ([[microneedling]], [[pen mesotherapy]], [[electroporation]] and [[plasma]]) sit in the grey area between beauty therapy and medicine. This session is a filter: you go through your own prerequisites, the client's health and her skin, and decide whether to treat, with which treatment and in which column of the adjustment table.",
+    "why": "<b>Why a separate session:</b> once the client is lying on the couch with her skin already cleansed with antiseptic, it is hard for her and for you to say \"not today\". A calm conversation on another day leaves time for a [[patch test]], for preparing the skin and for a considered decision. A beauty therapist does not inject, and every treatment in this chapter is built without injection."
+  },
+  "suits": [
+    "Every client before a first course of microneedling, needle-free mesotherapy or plasma",
+    "A regular client coming back after a break, a pregnancy, surgery or a new medicine",
+    "A client who asks for \"a treatment like the doctor's\": this is the chance to explain what is possible and what is not",
+    "Darker skin (IV–VI on the [[Fitzpatrick scale]]): this is where you decide on the stricter column and on the preparation"
+  ],
+  "contra": {
+    "items": [
+      "You are missing one of the prerequisites: do not book a penetrating treatment until it is sorted out",
+      "Pregnancy and breastfeeding: no needles, no [[electroporation]] and no plasma. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Blood thinners, a clotting problem, isotretinoin (e.g. Roaccutane) in the last six months: no needles and no plasma",
+      "A pacemaker or an implanted electronic device: no plasma and no electroporation",
+      "Uncontrolled diabetes, an autoimmune disease or cancer treatment: no penetrating treatment",
+      "A tendency to [[keloids]]: no needles and no plasma",
+      "A lesion or mole in the area that has not been diagnosed: do not work over it, and with plasma do not treat without a doctor's diagnosis"
+    ],
+    "adapt": [
+      "Darker skin (IV–VI on the [[Fitzpatrick scale]]) or a tendency to marks: the stricter column, with two weeks of preparation",
+      "A history of herpes: explain that needles can set it off, and advise her to speak to her own doctor about prevention before treatment around the mouth",
+      "Fear of needles: offer [[electroporation]] (11.14 to 11.17) instead of needles",
+      "A request to treat deep depressions, stretch marks or sudden hair loss: explain what lies within beauty therapy and refer the rest"
+    ],
+    "why": "<b>Why here:</b> every contraindication you find in this session saves a last-minute cancellation or, worse, a treatment that should never have happened."
+  },
+  "adjust": {
+    "intro": "In this session you decide which group the client belongs to, using the [[Fitzpatrick scale]], what you see in the {{form:skin-assessment}} and her history of marks and scars. The column you decide on here carries through the whole course. When in doubt, the stricter column.",
+    "who": {
+      "s": "Fitzpatrick IV–VI, skin prone to marks ([[PIH]]), thin or sensitive skin, and a client having her first needle treatment.",
+      "m": "Fitzpatrick II–III with no particular sensitivity, who has already had needle treatment with no unusual reaction.",
+      "r": "Thick, oily skin, Fitzpatrick I–III, who has had several treatments with no unusual reaction at all."
+    },
+    "rows": [
+      [
+        "Preparation time before the first treatment",
+        "Two weeks",
+        "One week",
+        "One week"
+      ],
+      [
+        "Patch test",
+        "For every product, 24–48 hours before",
+        "For every new product",
+        "Only when you change a product"
+      ],
+      [
+        "Stopping retinol and acids",
+        "Two weeks before",
+        "8 days before",
+        "8 days before"
+      ],
+      [
+        "First treatment",
+        "One area, the lowest setting",
+        "The manufacturer's lower end",
+        "The manufacturer's lower end"
+      ],
+      [
+        "With plasma",
+        "Only a [[test spot]] first",
+        "A test spot before the first treatment",
+        "A test spot before the first treatment"
+      ],
+      [
+        "Season to start a course",
+        "Autumn and winter",
+        "Autumn and winter preferred",
+        "All year with protection"
+      ],
+      [
+        "Alternative treatment when in doubt",
+        "Electroporation without needles",
+        "A shorter course",
+        "As needed"
+      ]
+    ],
+    "why": "<b>Why:</b> every tiny channel is a small injury, and darker skin responds to injury by making pigment. So in the stricter column you prepare the skin for longer, do less and wait longer between treatments. In every column, the device settings always follow the manufacturer and your training."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Your prerequisites",
+        "Certification: a certificate from a recognised course in the chosen treatment and a certificate for the specific device, kept in the business file. A device with valid medical device registration, used only within its intended uses and limits. A sterile, single-use cartridge or tip for every client, opened in front of her and thrown straight into the sharps bin. Professional liability insurance that names the treatment."
+      ],
+      [
+        "When booking",
+        "Ask the client to bring a list of all her medicines and the products she applies, and to arrive without make-up."
+      ],
+      [
+        "After the session",
+        "The decision, the column and the date go in the file. Check again on the morning of the treatment."
+      ]
+    ],
+    "why": "<b>Why a list of medicines:</b> clients forget. A blood thinner, isotretinoin or a prescription retinoid changes the whole decision, and they show up clearly on a list."
+  },
+  "equipment": [
+    "Your certificates and insurance policy, in a file within reach",
+    "Forms, printed or on a tablet",
+    "Magnifying lamp and fixed lighting for photos",
+    "A camera on a tripod, in the same place every time",
+    "The course products for a patch test, and gauze"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "photo-consent",
+    "needles",
+    "plasma"
+  ],
+  "steps": [
+    {
+      "title": "Self-check before the client arrives",
+      "text": "Go through the list of prerequisites: valid [[certification]], a device with [[medical device registration]], a sterile, single-use [[cartridge]] or tip in stock, insurance that names the treatment, a [[sharps bin]].",
+      "why": "<b>Why start with you:</b> if something is missing on your side, there is no point checking the client. Everything else rests on this.",
+      "check": "Every item is in place and valid.",
+      "stop": "One item is missing: do not book a penetrating treatment, and offer a different treatment in the meantime."
+    },
+    {
+      "title": "Consultation and consultation form",
+      "text": "The client fills in the {{form:general}} and the {{form:needles}}. For plasma, the {{form:plasma}} as well. Go through every question together. Ask directly about pregnancy, breastfeeding, blood thinners, isotretinoin, a pacemaker, diabetes, [[herpes]] and keloids.",
+      "why": "<b>Why out loud:</b> on paper it is easy to tick \"no\" without reading. When you ask, she remembers.",
+      "check": "Every question is answered, and every \"yes\" gets a clear decision following the form.",
+      "stop": "An answer that is on the \"when not to treat\" list: explain, and do not book."
+    },
+    {
+      "title": "Skin analysis",
+      "text": "Complete the {{form:skin-assessment}}: skin type, [[Fitzpatrick scale]], marks, capillaries, active acne, scars, lesions. Mark on the map every mole or lesion you will not work over.",
+      "why": "<b>Why a map:</b> during the treatment itself the skin is covered in gel and red. A lesion that was not marked in advance is easy to miss.",
+      "check": "There is a complete map and a decision on the column in the table.",
+      "stop": "A lesion that has changed, is bleeding or looks suspicious: refer to a doctor and do not treat the area."
+    },
+    {
+      "title": "What is within scope and what is not",
+      "text": "Explain what the treatment can and cannot do. Deep, narrow depressions, stretch marks, sudden hair loss and a heavy eyelid are outside beauty therapy. There is no injection of any kind in this chapter.",
+      "why": "<b>Why say it now:</b> unrealistic expectations are the most common reason for disappointment and complaints. A client who understands the limit is happier with the result.",
+      "check": "The client can explain in her own words what she will get.",
+      "stop": "She is looking for the result of surgery or injections: refer to a doctor and do not start a course."
+    },
+    {
+      "title": "Before photo",
+      "text": "Photograph in the same lighting, at the same distance and from the same angle: front and both sides. Only after the {{form:photo-consent}}.",
+      "why": "<b>Why the same lighting:</b> this is the only way to compare treatments. A photo in different lighting \"shows\" a change that did not happen.",
+      "check": "Three sharp photos, without make-up."
+    },
+    {
+      "title": "Patch test",
+      "text": "Apply the course gel and serum to a small spot near the jawline. She checks the spot at home and lets you know. For plasma, you book a [[test spot]] (11.18) instead.",
+      "why": "<b>Why:</b> an allergic reaction on a small spot is far better than a reaction over the whole face after the product has gone in through open channels.",
+      "check": "It is recorded which product was tested and where.",
+      "stop": "Redness, itching or swelling on the spot: do not use that product."
+    },
+    {
+      "title": "Home preparation instructions",
+      "text": "Give them in writing: when to stop retinol and acids, following the column, SPF 50 every morning, no tanning, and to tell you about any new medicine or illness.",
+      "why": "<b>Why in writing:</b> the client leaves with a lot of information. One clear sheet prevents mistakes.",
+      "check": "She knows what to do and when."
+    },
+    {
+      "title": "Consent and records",
+      "text": "The client signs the {{form:treatment-consent}} for the chosen treatment. Record in the file: the treatment, the column in the table, the date of the [[patch test]] and the date of the first treatment.",
+      "why": "<b>Why now and not on the morning of the treatment:</b> consent signed after a calm conversation is real consent. A signature at the last minute protects you both less.",
+      "check": "The file is complete and the form is signed.",
+      "stop": "She hesitates or is not sure: give her time, and do not book."
+    }
+  ],
+  "mistakes": [
+    [
+      "Skipping the session for a regular client",
+      "Check before every course. Medicines, pregnancy and the state of the skin change."
+    ],
+    [
+      "Promising a doctor's result",
+      "Say what the cosmetic treatment does, and refer anything beyond it."
+    ],
+    [
+      "Using an ordinary serum with needles",
+      "Only a sterile product labelled for use with needles, otherwise a [[granuloma]]."
+    ],
+    [
+      "Treating a lesion that has not been diagnosed",
+      "Mark it on the map and work around it. With plasma: only with a written diagnosis from a doctor."
+    ],
+    [
+      "Booking without a patch test",
+      "Test every new product before the first treatment."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Today we will just talk and check. I want to make sure the treatment suits you and that you know exactly what to expect.\""
+    ],
+    [
+      "During",
+      "\"This treatment opens the skin, so I ask a lot of questions. Every answer changes how I will work.\""
+    ],
+    [
+      "After",
+      "\"You have a preparation sheet. If anything changes before the treatment, a medicine, a temperature or a cold sore, message me and we will postpone.\""
+    ]
+  ],
+  "after": {
+    "items": [
+      "Follow the preparation sheet: stop retinol and acids on the dates given",
+      "SPF 50 every morning, no tanning and no sunbeds",
+      "Check the [[patch test]] spot and report any reaction",
+      "Tell you about any new medicine, illness, temperature or cold sore before the treatment"
+    ],
+    "why": "<b>Why:</b> skin that arrives prepared, not tanned and not irritated, responds better and heals faster."
+  },
+  "doctor": "Refer to a doctor if you see: a mole or spot that has changed in colour, shape or size, or is bleeding. A lesion the client wants removed with plasma that has not been diagnosed. Inflamed acne with painful lumps, which may leave [[atrophic acne scars]]. Sudden or patchy hair loss. A heavy eyelid that blocks vision.",
+  "series": {
+    "cards": [
+      [
+        "When to repeat the screening",
+        "Before every new course, and whenever her health or medicines change."
+      ],
+      [
+        "Records you must keep",
+        "Your prerequisites, the consultation form, the skin map, the column in the table, the patch test and the signed consent."
+      ]
+    ],
+    "why": "<b>Why:</b> this file is your protection. If there is ever a complaint, it shows that you checked, explained and got consent."
+  },
+  "tip": "UK prerequisites: England plans to bring this procedure into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. In Scotland, superficial peels, microneedling under 1.5 mm, radiofrequency and light treatments need a licence from 6 September 2027, and clients must be 18 or over. Wales and Northern Ireland have their own rules. Check the current position where you work before you offer it. UK note: keep needle depth under 1.5 mm; deeper needling, or needling with RF, is clinic-only in Scotland. Keep your certificates, insurance and the device registration in one folder in the treatment room. When a client asks whether you are qualified, show her. It builds more trust than any before and after photo.",
+  "glossary": [
+    [
+      "certification",
+      "A certificate from a recognised course in the treatment and in the specific device. Keep a copy in the business file."
+    ],
+    [
+      "medical device registration",
+      "Official registration of a device as a medical device. A registered device comes with intended uses and limits of use, and you work only within them."
+    ],
+    [
+      "cartridge",
+      "The single-use part of the pen that holds the needles. Sterile, for one client only, and thrown straight into sharps waste."
+    ],
+    [
+      "sharps bin",
+      "A rigid, closed container for used needles, cartridges and tips, so that nobody gets a needlestick injury."
+    ],
+    [
+      "batch number",
+      "The production number printed on the packaging. Record it in the file, so that if there is a problem with a batch, you know who received it."
+    ],
+    [
+      "microneedling",
+      "A treatment in which a pen with tiny needles makes controlled microscopic holes in the skin. The skin responds with a healing process that renews it."
+    ],
+    [
+      "pen mesotherapy",
+      "Microneedling with a sterile serum that the manufacturer labels for use with needles. The pen opens channels and the serum is absorbed through them. There is no syringe and no injection."
+    ],
+    [
+      "electroporation",
+      "A device that sends short electrical pulses that open tiny passages in the skin for a moment, so that serum goes in without needles. Also called needle-free mesotherapy."
+    ],
+    [
+      "plasma",
+      "A device that creates a tiny electrical arc above the skin without touching it. Each touch of the arc leaves a small charred dot that tightens the tissue."
+    ],
+    [
+      "patch test",
+      "Applying the product to a small spot near the jawline 24–48 hours before the treatment, to see that there is no reaction."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "keloids",
+      "Scars that grow beyond the edge of the wound and stand out. A client who is prone to them does not have treatments that injure the skin."
+    ],
+    [
+      "PIH",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ],
+    [
+      "test spot",
+      "Treatment of a small, hidden spot, to see how the skin heals before you treat a visible area."
+    ],
+    [
+      "herpes",
+      "A cold sore on the lip. The virus lies dormant in the skin and can wake up after needles, heat, plasma or a peel."
+    ],
+    [
+      "granuloma",
+      "A hard lump under the skin, the body's reaction to a substance that went deep and was not meant to be there, such as an ordinary serum. It sometimes appears weeks after the treatment."
+    ],
+    [
+      "atrophic acne scars",
+      "Depressions in the skin left after acne. Some are soft and rounded, some have sharp walls like a box, and some are narrow and deep like a puncture."
+    ]
+  ],
+  "sources": [
+    "Ministry of Health uniform specification for cosmetic treatment businesses (Israel, licensing item 1.4a, 2021): hygiene in skin penetration",
+    "Ministry of Health response (Israel, 2023): injections of any kind are a medical procedure",
+    "State Comptroller (Israel), Report 69B (2019): regulating aesthetic treatments",
+    "FDA: information on microneedling devices, risks and clients who are not suitable (fda.gov)",
+    "Toronto Public Health hygiene guidance for microneedling (BodySafe)",
+    "FDA warning letter to a manufacturer of a plasma pen (2022)",
+    "A documented case: a melanoma that looked like a seborrhoeic keratosis (PMC9557143)"
+  ],
+  "reviewed": null
+}

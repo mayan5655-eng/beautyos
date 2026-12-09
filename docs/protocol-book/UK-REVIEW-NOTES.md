@@ -294,3 +294,21 @@ All twelve are uk_scope `ok`, so none has a "UK prerequisites" paragraph.
 - 9.10: the adjustment table says no hold point on the brow in the stricter column, but the brow step tells you to hold at the manufacturer's point without mentioning the stricter column.
 - 9.12: the stop line in the massage step says "lower the intensity and add gel", while the tip says to bring the hands closer and add gel before lowering intensity. Minor.
 - 9.5: tags and table say "with every cleansing facial", the series card says "every 3–4 weeks". Compatible, but worth a look.
+
+# UK reviewer notes: 10.13, 11.1 to 11.11
+
+- 10.13 (ok): translated only. Sources keep the Israeli Ministry of Health specification and Medical Equipment Law, marked (Israel).
+- 11.1 to 11.7, 11.9 to 11.11 (licence): `tip` opens with the verified 9 Dec 2026 "UK prerequisites:" wording, then "UK note: keep needle depth under 1.5 mm; deeper needling, or needling with RF, is clinic-only in Scotland."
+- 11.10: the UK note also says "Hydroquinone is banned in UK cosmetics." (the Hebrew already excludes hydroquinone from the treatment).
+- 11.1 covers plasma (amber per uk_scope) but is tagged licence, so it got the licence wording only. Reviewer may want a plasma/prescriber line here.
+- 11.8 (ok, aftercare): no UK paragraph added; it belongs with the licence-tagged microneedling protocols.
+- Israeli body "AMAR" (Ministry of Health medical devices division) replaced in body text and glossary by the generic "medical device registration" (same label and definition style as 9.16). Reviewer: UK equivalent is MHRA registration/UKCA or CE marking, not stated in the text.
+- 11.1 prereq "Check the limits" paragraph: "regulation in Israel" made generic ("the limits of the profession and its regulation").
+- 11.1 prereq "A licensed business": kept generic ("a business with the licences it needs"); UK local-authority skin-piercing registration not added.
+- 11.1 sources: Israeli MoH specification (licensing item 1.4a), MoH 2023 response on injections, State Comptroller report 69B kept and marked (Israel).
+- Age: the Hebrew of these files gives no age limit; the 18+ point appears only through the UK prerequisites paragraph.
+- Isotretinoin given as "isotretinoin (e.g. Roaccutane)" at first mention in 11.1 and 11.2.
+- 11.11 eye step: "refer to a doctor at once" for persistent eye burning, pain or blurred vision rendered as "urgent medical care at once (A&E)".
+- 11.7: minoxidil is called a medicine (as in the Hebrew); in the UK topical minoxidil is a pharmacy medicine, so the wording still holds.
+- New chapter 11 glossary labels chosen (no earlier English files in chapter 11): certification, medical device registration, cartridge, sharps bin, batch number, pen mesotherapy, electroporation, plasma, test spot, granuloma, atrophic acne scars, even redness, sterile glide gel, tram lines, scalp tonic, skin barrier, nano-needling, orbital rim. Other chapter 11 batches should match these.
+- No Hebrew contradictions found.

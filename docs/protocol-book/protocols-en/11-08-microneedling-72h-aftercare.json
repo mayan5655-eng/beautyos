@@ -1,0 +1,327 @@
+{
+  "id": "11-08-microneedling-72h-aftercare",
+  "chapter": 11,
+  "chapterTitle": "Microneedling, needle-free mesotherapy and plasma",
+  "number": "11.8",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "prerequisites": true,
+  "title": "72-hour plan after microneedling",
+  "subtitle": "What the client does and does not do in the first three days after needling: heat, products, sun and hygiene. A short visit or a call on the third day.",
+  "tags": [
+    "Depth: follow-up, no penetration",
+    "15 minutes of explanation",
+    "Everyone who has had needling",
+    "After every treatment"
+  ],
+  "glance": [
+    [
+      "Time",
+      "15 minutes of explanation, and follow-up on day 3"
+    ],
+    [
+      "Depth",
+      "Follow-up, no penetration"
+    ],
+    [
+      "Skin types",
+      "Everyone who has had needling"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No needle treatment in the first place"
+    ],
+    [
+      "Frequency",
+      "After every needle treatment"
+    ],
+    [
+      "Level",
+      "All therapists"
+    ]
+  ],
+  "purpose": "To go through the first 72 hours after needling with the client, so that the skin heals with no infection, no marks and no irritation.",
+  "prereq": {
+    "items": [
+      "[[certification]]: a certificate from a recognised microneedling course and a certificate for the specific device, kept in the business file",
+      "A device with valid [[medical device registration]], used only within its intended uses and limits",
+      "A sterile, single-use [[cartridge]] for every client, opened in front of her and thrown straight into the [[sharps bin]]",
+      "Professional liability insurance that names this treatment",
+      "Written consent before the course, a before photo, and records at every treatment: the [[batch number]] of the cartridge and the products, the areas, the end point and the skin's reaction",
+      "A business with the licences it needs, and skin-penetration hygiene: hand washing, gloves, a gown, skin antisepsis",
+      "No injection of any kind and no numbing cream. A beauty therapist does not inject",
+      "Check the limits: the information here is for background study, and the limits of the profession and its regulation may change or be interpreted differently by the authorities. Before you carry it out, check the law, guidance from the authorities, your professional insurance policy and your recognised training to see whether you may perform the treatment and under what conditions"
+    ],
+    "why": "<b>Why:</b> needles open thousands of tiny channels in the skin. This treatment sits in the grey area between beauty therapy and medicine, and what protects the client and you is training, sterile equipment, insurance and records. If one of them is missing, you do not start."
+  },
+  "what": {
+    "text": "After [[microneedling]] the skin is full of tiny channels that close gradually, usually within a day. In the first few days the [[skin barrier]] is weak: it loses moisture, substances get in easily, and it is sensitive to sun and heat. This plan is the sheet the client takes home, and what you check on the third day.",
+    "why": "<b>Why this is the most important protocol in the course:</b> most complications after needling do not happen in the salon. They happen at home: make-up on open skin, a fragranced serum, exercise, sun. A client who understands why will follow it."
+  },
+  "suits": [
+    "Every client after microneedling (11.2 to 11.7) or [[pen mesotherapy]] (11.9 to 11.13)",
+    "A client at her first needle treatment, who does not know what to expect",
+    "Darker skin or skin prone to marks, where the sun in these days decides the result"
+  ],
+  "contra": {
+    "items": [
+      "A client who cannot keep to the instructions in the 72 hours afterwards (an event, a sunny holiday, competitive training): no needle treatment this week",
+      "Pregnancy and breastfeeding: no needle treatment in the first place. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)"
+    ],
+    "adapt": [
+      "Darker skin or skin prone to marks: especially strict sun protection, for two weeks",
+      "Very dry skin: more of a simple moisturiser, with no active ingredients",
+      "A history of herpes: explain that she should watch for tingling on the lip and tell you at once"
+    ],
+    "why": "<b>Why not treat before an event:</b> redness and peeling are to be expected. A client who has to look perfect in two days will put make-up on open skin."
+  },
+  "adjust": {
+    "intro": "The same plan for everyone, but how long and how strictly she protects the skin depends on the column decided at the treatment ([[Fitzpatrick scale]] and the history of marks).",
+    "who": {
+      "s": "Fitzpatrick IV–VI, skin prone to marks ([[PIH]]), thin or sensitive skin, and a client having her first needle treatment.",
+      "m": "Fitzpatrick II–III with no particular sensitivity, who has already had needle treatment with no unusual reaction.",
+      "r": "Thick, oily skin, Fitzpatrick I–III, who has had several treatments with no unusual reaction at all."
+    },
+    "rows": [
+      [
+        "No make-up",
+        "24–48 hours",
+        "24 hours",
+        "24 hours"
+      ],
+      [
+        "No heat, sweating, sauna or swimming pool",
+        "72 hours",
+        "48 hours",
+        "48 hours"
+      ],
+      [
+        "No retinol, acids or peels",
+        "At least 8 days",
+        "8 days",
+        "8 days"
+      ],
+      [
+        "Sun protection",
+        "Two weeks with no direct sun, SPF 50 and reapplying",
+        "Two weeks of SPF 50",
+        "Two weeks of SPF 50"
+      ],
+      [
+        "Follow-up",
+        "A call on day 1 and a visit on day 3",
+        "A call on day 3",
+        "A message on day 3"
+      ],
+      [
+        "Moisturiser",
+        "Simple, fragrance-free, 3 times a day",
+        "Simple, fragrance-free, twice a day",
+        "Simple, fragrance-free"
+      ]
+    ],
+    "why": "<b>Why the differences:</b> on darker skin any irritation in the first few days can turn into a mark ([[PIH]]) that lasts for months. So the care period there is longer and the follow-up closer."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Prerequisites (required)",
+        "Certification: a certificate from a recognised microneedling course and a certificate for the specific device, kept in the business file. A device with valid medical device registration, used only within its intended uses and limits. A sterile, single-use cartridge for every client, opened in front of her and thrown straight into the sharps bin. Professional liability insurance that names this treatment. Full details in the screening (11.1)."
+      ],
+      [
+        "Before the treatment",
+        "Make sure she has no event, flight for a sunny holiday or competition in the 72 hours afterwards."
+      ],
+      [
+        "Home kit",
+        "A gentle cleanser, a simple fragrance-free moisturiser and a mineral sunscreen. If she does not have them, recommend them before the treatment."
+      ]
+    ],
+    "why": "<b>Why a ready kit:</b> a client who goes home without a suitable product will apply whatever she has, and that is usually a serum with active ingredients."
+  },
+  "equipment": [
+    "A printed instruction sheet with her dates",
+    "A gentle cleanser, a simple moisturiser and a mineral sunscreen (to recommend)",
+    "A phone or diary for the follow-up reminder"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "photo-consent",
+    "needles"
+  ],
+  "steps": [
+    {
+      "title": "Checking that the prerequisites were met",
+      "text": "Before you explain, check in the file that the treatment was recorded: [[batch number]], areas, the end point, and that the client signed the {{form:treatment-consent}} and the {{form:needles}}. The consultation form ({{form:general}}), the {{form:skin-assessment}} and the {{form:photo-consent}} are in the file.",
+      "why": "<b>Why:</b> if she calls tomorrow with a reaction, the file is the first thing you will look at.",
+      "check": "The file is complete.",
+      "stop": "Records are missing: complete them now, while the treatment is fresh in your memory."
+    },
+    {
+      "title": "Hours 0 to 24: open skin",
+      "text": "Explain: the channels are open. Only lukewarm water, a gentle cleanser, a simple moisturiser and sunscreen. No make-up, no serums, no touching the face with her hands. A clean pillowcase, a clean phone screen.",
+      "why": "<b>Why:</b> anything that touches the skin now goes deep. A serum with fragrance or an active ingredient can cause irritation, and dirt from the hands can cause infection.",
+      "check": "She knows exactly what to apply this evening."
+    },
+    {
+      "title": "Days 1 to 3: redness and dryness",
+      "text": "Explain what to expect: redness like mild sunburn, a feeling of warmth and tightness, then dryness. 48 hours with no heat, steam room, hard exercise or swimming pool. In the stricter column, 72 hours.",
+      "why": "<b>Why no heat:</b> heat dilates blood vessels and increases redness and swelling. Sweat on open skin irritates and invites bacteria.",
+      "check": "She can tell the difference between what is expected and what is worrying."
+    },
+    {
+      "title": "Days 3 to 8: peeling and a gradual return",
+      "text": "Dryness and gentle peeling that pass within about a week. No picking and no rubbing. Make-up comes back after 24–48 hours, following the column, and retinol, acids and peels only after 8 days.",
+      "why": "<b>Why no picking:</b> the skin underneath is not ready yet. Peeling it off by force leaves a red, vulnerable area, and on darker skin a mark.",
+      "check": "She knows when each product comes back."
+    },
+    {
+      "title": "Sun: two weeks",
+      "text": "SPF 50 every morning, reapplied when she goes out. In the stricter column, no direct sun at all. A wide-brimmed hat.",
+      "why": "<b>Why two weeks:</b> healing skin makes pigment easily. The sun in these two weeks is the main cause of marks after needling.",
+      "check": "She has sunscreen at home."
+    },
+    {
+      "title": "Signs that mean she must call",
+      "text": "Write on her sheet: local heat that is getting worse, pus, redness that spreads after the second day, tingling or blisters on the lip, hard lumps, a wound that does not close. With any of these she calls you at once.",
+      "why": "<b>Why in writing:</b> at home, with a red face, it is hard to tell what is expected from what is worrying. A clear list prevents both panic and neglect.",
+      "check": "She knows how to reach you."
+    },
+    {
+      "title": "Follow-up on the third day",
+      "text": "Send a message or call. Ask: how red, whether there is peeling, pain, spots or anything unusual. Ask for a photo in daylight. In the stricter column, invite her in for a short visit.",
+      "why": "<b>Why on the third day:</b> most of the expected redness has already gone down. Anything that is still red, hot or painful needs attention.",
+      "check": "The redness is going down, and the skin is dry or peeling slightly.",
+      "stop": "Redness that is getting worse, heat, pus or blisters: refer to a doctor the same day."
+    },
+    {
+      "title": "Recording in the file",
+      "text": "Record what she reported on day 3, and whether anything was unusual. This decides the setting and the column at the next treatment.",
+      "why": "<b>Why:</b> the reaction in the days afterwards is the best information you have about her skin.",
+      "check": "The record is in the file before the next treatment."
+    }
+  ],
+  "mistakes": [
+    [
+      "Giving instructions only by word of mouth",
+      "A printed sheet with her dates."
+    ],
+    [
+      "Recommending a \"calming\" serum with extracts",
+      "In the first few days, only a simple fragrance-free moisturiser."
+    ],
+    [
+      "Not asking about an event or a holiday",
+      "Ask before you book, and do not treat before an event."
+    ],
+    [
+      "Waiting for her to call",
+      "You start the follow-up on the third day."
+    ],
+    [
+      "Bringing retinol back after two days",
+      "At least 8 days, and longer for sensitive skin."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Before we book, do you have an event or a holiday in the next three days? If so, we will postpone.\""
+    ],
+    [
+      "During",
+      "\"Here is your sheet. The 'allowed' column is what you can do now, and the 'waiting' column is what waits for the date written next to it. Let us go through it together.\""
+    ],
+    [
+      "After",
+      "\"On the third day I will send you a message. Take a photo of your face in daylight and send it to me. If anything looks odd to you before then, call me.\""
+    ]
+  ],
+  "after": {
+    "items": [
+      "24 hours: no make-up and no active ingredients. Only a gentle cleanser, a simple moisturiser and SPF",
+      "48 hours (72 in the stricter column): no heat, sweating, sauna, steam room, swimming pool or hard exercise",
+      "8 days: no retinol, acids or peels",
+      "Two weeks: SPF 50 every day and avoiding direct sun",
+      "Change the pillowcase and clean the phone screen on the evening of the treatment",
+      "Call at once if: local heat that is getting worse, pus, redness that spreads after the second day, tingling or blisters on the lip, a hard lump"
+    ],
+    "why": "<b>Why:</b> the channels usually close within a day, but the skin needs about a week to get back to itself. Care in these days is what makes the difference between a good result and a mark."
+  },
+  "doctor": "Refer to a doctor the same day if: there are signs of infection (local heat that is getting worse, pus, spreading redness, a temperature). [[herpes]] breaks out. Hives or swelling appear outside the area. Later: hard lumps that appear weeks afterwards ([[granuloma]]), a wound that has not closed within a week, or a mark that stays for more than a few weeks.",
+  "series": {
+    "cards": [
+      [
+        "At every treatment",
+        "This plan is given after every needle treatment, to regular clients too."
+      ],
+      [
+        "Records you must keep",
+        "What she reported on day 3, a photo if she sent one, and anything unusual. Update the column in the table based on this."
+      ]
+    ],
+    "why": "<b>Why for regular clients too:</b> regular clients start to take it lightly. That is exactly when they go back to exercise on the first day or apply retinol on the third."
+  },
+  "tip": "Prepare one sheet with two columns, \"allowed\" and \"waiting\", with dates instead of \"after 8 days\". A client does not count days, but she reads a date on the fridge.",
+  "glossary": [
+    [
+      "certification",
+      "A certificate from a recognised course in the treatment and in the specific device. Keep a copy in the business file."
+    ],
+    [
+      "medical device registration",
+      "Official registration of a device as a medical device. A registered device comes with intended uses and limits of use, and you work only within them."
+    ],
+    [
+      "cartridge",
+      "The single-use part of the pen that holds the needles. Sterile, for one client only, and thrown straight into sharps waste."
+    ],
+    [
+      "sharps bin",
+      "A rigid, closed container for used needles, cartridges and tips, so that nobody gets a needlestick injury."
+    ],
+    [
+      "batch number",
+      "The production number printed on the packaging. Record it in the file, so that if there is a problem with a batch, you know who received it."
+    ],
+    [
+      "microneedling",
+      "A treatment in which a pen with tiny needles makes controlled microscopic holes in the skin. The skin responds with a healing process that renews it."
+    ],
+    [
+      "skin barrier",
+      "The top layer that keeps moisture in and irritants out. After needling it is open for a short time."
+    ],
+    [
+      "pen mesotherapy",
+      "Microneedling with a sterile serum that the manufacturer labels for use with needles. The pen opens channels and the serum is absorbed through them. There is no syringe and no injection."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "PIH",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ],
+    [
+      "herpes",
+      "A cold sore on the lip. The virus lies dormant in the skin and can wake up after needles, heat, plasma or a peel."
+    ],
+    [
+      "granuloma",
+      "A hard lump under the skin, the body's reaction to a substance that went deep and was not meant to be there, such as an ordinary serum. It sometimes appears weeks after the treatment."
+    ]
+  ],
+  "sources": [
+    "Instructions for use from a microneedling pen manufacturer for the European market, the non-medical version",
+    "FDA: information on microneedling devices, risks and clients who are not suitable (fda.gov)",
+    "Systematic reviews of microneedling safety (Europe PMC 34448760, 33584968)",
+    "Aftercare protocols for after needling from professional skincare companies (background research, no wording copied)",
+    "Toronto Public Health hygiene guidance for microneedling (BodySafe)",
+    "American Academy of Dermatology (AAD): complications of microneedling and granulomas from serums"
+  ],
+  "reviewed": null
+}
