@@ -1,0 +1,291 @@
+{
+  "id": "10-03-led-calming",
+  "chapter": 10,
+  "chapterTitle": "Devices: light (LED), oxygen and cold",
+  "number": "10.3",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "LED for calming",
+  "subtitle": "Red light, and yellow-orange light too on devices that have it, for skin that is red after a treatment or for skin with settled rosacea. Only after you have checked what is causing the redness.",
+  "tags": [
+    "Depth: light, no heat",
+    "15–25 minutes",
+    "Redness and sensitive skin",
+    "As needed or as a course"
+  ],
+  "what": {
+    "text": "Red [[LED]] light, and sometimes yellow-orange (amber), is shone on red or irritated skin, with no heat and no touch. It fits at the end of a treatment that has left redness, or as a short treatment for skin with settled [[rosacea]].",
+    "why": "<b>What is known:</b> red light has evidence for faster recovery of the skin after treatments. The evidence for yellow-orange light is weaker. The big advantage here is that there is no heat and no friction, the two things that red skin and rosacea cannot tolerate."
+  },
+  "suits": [
+    "Redness after extractions, a gentle peel or a device treatment",
+    "Settled [[rosacea]], with no flare-up",
+    "Sensitive skin that reacts to every treatment"
+  ],
+  "contra": {
+    "items": [
+      "Taking a medicine or supplement that increases [[light sensitivity]] (tetracycline-type antibiotics, isotretinoin (e.g. Roaccutane), St John's wort and others): no light treatment",
+      "Known light sensitivity, an illness that gets worse in light, or a [[light patch test]] that left redness, itching or a mark",
+      "Epilepsy or seizures, in the client or in you: flickering light can trigger a seizure",
+      "Pregnancy and breastfeeding: no LED treatment. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Active cancer or current cancer treatment: no light treatment",
+      "A recent steroid (cortisone) injection in the area",
+      "Children: do not treat unless the manufacturer explicitly allows it. Under 18 only with a parent's consent. Clients must be 18 or over by law in Scotland from 6 September 2027, and this is proposed in England, so check the current position where you work",
+      "An open wound, infection or active herpes in the area",
+      "Redness with no clear cause, a rash, or redness with burning that is getting worse: no light treatment, find out first",
+      "Rosacea with red or burning eyes, or thickening on the nose: refer to a doctor"
+    ],
+    "why": "<b>Why:</b> LED light does not heat or damage the skin, but the skin absorbs it. Some medicines and herbs make the skin sensitive to light, and the reaction can be redness or marks. Flickering light can trigger a seizure in someone prone to seizures, and that applies to you too. In pregnancy and breastfeeding the safety has not been tested, so you postpone. Light does not treat an allergic reaction or an infection, and it can hide them.",
+    "adapt": [
+      "Fear of enclosed spaces or panic attacks: an open panel over the face, not a mask that encloses it",
+      "[[melasma]] or darker skin prone to marks: stricter column, and check at every treatment that the marks are not darkening",
+      "Retinol or a retinoid at home: not applied before the light, only afterwards or in the evening"
+    ]
+  },
+  "adjust": {
+    "intro": "Here the skin is already irritated, so everyone starts carefully. Decide on the group by the [[Fitzpatrick scale]], the sensitivity and what caused the redness, following the {{form:skin-assessment}}.",
+    "who": {
+      "s": "Rosacea, darker skin (Fitzpatrick IV–VI) or melasma, skin that reacts to everything.",
+      "m": "Mild redness after a treatment, on skin with no particular sensitivity.",
+      "r": "A client who has already had this treatment several times with no reaction."
+    },
+    "rows": [
+      [
+        "[[light patch test]]",
+        "Before the first time and with every new medicine",
+        "Before the first time",
+        "Before the first time"
+      ],
+      [
+        "Programme time",
+        "The manufacturer's shortest",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Panel distance",
+        "The furthest the manufacturer allows",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Cooling",
+        "Cool compress before the light",
+        "As needed",
+        "As needed"
+      ],
+      [
+        "Frequency",
+        "After treatments that cause redness, or a course per the manufacturer",
+        "As needed",
+        "As needed"
+      ]
+    ],
+    "why": "<b>Why:</b> with sensitive skin and rosacea, even light that does not heat can feel warm on skin that is already red. On darker skin every irritation adds to the risk of a mark ([[PIH]]). The exact settings always follow the manufacturer and your training."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before",
+        "Understand what caused the redness: a treatment you have just done, rosacea, or something unclear."
+      ],
+      [
+        "Equipment",
+        "A clean panel, protective eyewear, a cool compress, a fragrance-free calming cream."
+      ]
+    ],
+    "why": "<b>Why find out:</b> light calms redness from irritation. Redness from an allergy, an infection or a rash needs something else, and sometimes a doctor."
+  },
+  "equipment": [
+    "LED panel with red light (and yellow-orange, if the device has it)",
+    "Protective eyewear for the client and for you",
+    "Cool compress",
+    "Fragrance-free calming cream, mineral SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "devices"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and consent",
+      "text": "The client fills in the {{form:general}} and the {{form:devices}}. You complete the {{form:skin-assessment}} and go through the \"when not to treat\" list together: medicines that increase light sensitivity, epilepsy, pregnancy and breastfeeding. The client signs the {{form:treatment-consent}}.",
+      "why": "<b>Why every time:</b> a new antibiotic or herbal supplement can make the skin sensitive to light, and the client does not always know that it matters.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "She is taking a medicine that increases light sensitivity, or she is pregnant or breastfeeding."
+    },
+    {
+      "title": "What is causing the redness",
+      "text": "Look at the skin: even redness after a treatment, rosacea redness in the centre of the face, or something else (itchy patches, blisters, swelling).",
+      "why": "<b>Why:</b> this treatment suits irritation and settled rosacea. An allergic reaction, an infection or a rash is not treated with light.",
+      "check": "The redness is explained and expected.",
+      "stop": "Itching, blisters, swelling or redness that is spreading: no light treatment. Calm the skin, and refer if it does not pass."
+    },
+    {
+      "title": "Light patch test",
+      "text": "At an earlier visit, do a [[light patch test]]: shine the light on a small area of the forearm for a few minutes, per the manufacturer, and the client checks it over the test period the manufacturer sets. Today, ask what she saw. Repeat the test with every new medicine.",
+      "why": "<b>Why in advance:</b> a reaction to light sometimes appears only after a while. A reaction on the forearm is a warning; a reaction on the whole face is a problem.",
+      "check": "No redness, itching or mark appeared within the test period the manufacturer sets.",
+      "stop": "Redness, itching or a mark appeared on the forearm: no light treatment. Offer a treatment without light."
+    },
+    {
+      "title": "Gentle cooling",
+      "text": "Remove products gently, without rubbing, and in the stricter column place a cool compress for a few minutes. Pat dry.",
+      "why": "<b>Why no rubbing:</b> red skin reacts to every bit of friction with more redness.",
+      "check": "The skin is clean and dry."
+    },
+    {
+      "title": "Protective eyewear and panel",
+      "text": "Protective eyewear for the client and for you. Place the panel at the distance the manufacturer sets, and in the stricter column at the furthest distance, and choose the manufacturer's programme for the colour you chose. Stay in the room for the whole programme.",
+      "why": "<b>Why eyewear for both of you:</b> the light is strong enough to dazzle, even through closed eyelids, and it reflects all around the room. A client is never left alone with a device that is running.",
+      "check": "The eyewear fits closely, the panel is stable, and the client is comfortable.",
+      "stop": "Heat, burning, a headache, dizziness or feeling unwell: switch the panel off."
+    },
+    {
+      "title": "The light",
+      "text": "Run the red light programme, or the red and yellow-orange programme, to the end. Ask from time to time how she feels.",
+      "why": "<b>Why ask:</b> skin with rosacea feels heat quickly. If the client says she feels warm, move the panel further away.",
+      "check": "The redness is not getting stronger.",
+      "stop": "A feeling of heat, burning or redness that is getting stronger: switch off and cool the skin."
+    },
+    {
+      "title": "Finishing: moisture and protection",
+      "text": "Fragrance-free calming cream and mineral SPF 30 or higher.",
+      "why": "<b>Why mineral:</b> mineral sun filters irritate sensitive skin and skin with rosacea less.",
+      "check": "The skin is calm, and the client knows what to do at home."
+    },
+    {
+      "title": "Cleaning the device and record keeping",
+      "text": "Switch the device off. Clean and disinfect the panel surface and the protective eyewear according to the manufacturer's instructions. Record on the client record: the colour, the programme, the time, and the skin's reaction.",
+      "why": "<b>Why record it:</b> at the next treatment you will know where to continue from, and if there is a complaint, the record protects you.",
+      "check": "The equipment is clean and ready for the next client, and the record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "No very hot water, sauna or spicy food today",
+      "Fragrance-free calming cream",
+      "Mineral sunscreen every morning",
+      "Redness that has not gone down by tomorrow: take a photo and call"
+    ],
+    "why": "<b>Why no heat:</b> heat, sun and spicy food are the common triggers of rosacea. After a treatment the skin reacts to them even more."
+  },
+  "doctor": "Rosacea with red, burning or dry eyes, thickening on the nose, spots that flare up, or rosacea that does not settle with gentle care: refer to a dermatologist. Also a rash, blisters or redness that does not pass within 48 hours.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "After treatments that leave redness, or a course for rosacea per the manufacturer."
+      ],
+      [
+        "Records you must keep",
+        "What caused the redness, the programme, time, distance and the skin's reaction. With rosacea, a photo too."
+      ]
+    ],
+    "why": "<b>Why record the cause:</b> if the same treatment makes the client red every time, perhaps the treatment itself needs to change, not just the calming afterwards."
+  },
+  "tip": "UK prerequisites: England plans to bring this procedure into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. In Scotland, superficial peels, microneedling under 1.5 mm, radiofrequency and light treatments need a licence from 6 September 2027, and clients must be 18 or over. Wales and Northern Ireland have their own rules. Check the current position where you work before you offer it. A client with rosacea remembers what felt hot more than what helped. Ask her at the end what was pleasant and what was not, and write it down. Next time she will feel that you remember her.",
+  "glossary": [
+    [
+      "LED",
+      "Lamps that give out light of a single colour, with almost no heat. Each colour is taken up by the skin differently: blue for skin with spots, red for renewal and calming."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. It reacts strongly to heat, friction and irritation."
+    ],
+    [
+      "light sensitivity",
+      "A condition in which the skin reacts to light with redness, burning or marks. It can come from an illness, from medicines (tetracycline-type antibiotics, isotretinoin) or from herbal remedies such as St John's wort."
+    ],
+    [
+      "light patch test",
+      "Shine the light on a small area of the forearm for a few minutes and check. Redness, itching or a mark within the test period the manufacturer sets: do not treat."
+    ],
+    [
+      "melasma",
+      "Brown patches, usually symmetrical, on the cheeks, forehead and upper lip. Linked to hormones, sun and light, and made worse by heat and irritation."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns. It helps predict the risk of marks."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ]
+  ],
+  "purpose": "To calm redness after a treatment, or in skin with settled rosacea, with gentle light, without heat and without friction.",
+  "sources": [
+    "A review of LED light therapy for the skin (PMC11049838) and the American Academy of Dermatology page on red light",
+    "Instructions for use from manufacturers of professional LED panels: light patch test, eye protection, course frequency",
+    "The American Academy of Dermatology on rosacea: triggers, heat, cold and gentle treatment",
+    "A technical training booklet from a professional skincare brand on salon devices: electrical contraindications and order of work",
+    "Trivedi et al. 2017, Dermatologic treatments in pregnancy and lactation (PMC5418954), and a review of aesthetic treatments in pregnancy (PMC9364454)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "15–25 minutes"
+    ],
+    [
+      "Depth",
+      "Light, no heat and no damage to the skin"
+    ],
+    [
+      "Skin types",
+      "Sensitive and red skin, all skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "As needed or as a course"
+    ],
+    [
+      "Level",
+      "Intermediate, certified in LED"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Shining light on redness with no clear cause",
+      "First understand what it comes from. A rash or an allergy is not treated with light."
+    ],
+    [
+      "The panel too close to skin with rosacea",
+      "In the stricter column, at the furthest distance."
+    ],
+    [
+      "Skipping the question about medicines",
+      "Ask at every treatment: a new antibiotic changes everything."
+    ],
+    [
+      "Leaving the room during the programme",
+      "Stay with the client until the end."
+    ],
+    [
+      "Eyewear for the client only",
+      "Protective eyewear for you too."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This is light with no heat, and it helps the skin calm down. If you do feel warm, tell me and I will move it further away.\""
+    ],
+    [
+      "During",
+      "\"A few more minutes.\""
+    ],
+    [
+      "After",
+      "\"No very hot water and no spicy food today. Calming cream and mineral sunscreen.\""
+    ]
+  ]
+}
