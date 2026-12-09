@@ -1,0 +1,331 @@
+{
+  "id": "06-35-thick-dull-skin",
+  "chapter": 6,
+  "chapterTitle": "Chemical peels",
+  "number": "6.35",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Peel for thick, dull skin",
+  "subtitle": "Thick, grey, dull skin, for example a smoker's skin or skin after years without care: a course of glycolic or lactic acid that aims to bring back its glow.",
+  "tags": [
+    "Depth: very superficial",
+    "45 minutes",
+    "All skin tones, darker skin with caution",
+    "Course: 6 treatments"
+  ],
+  "what": {
+    "text": "In thick, dull skin the layer of dead cells (the [[stratum corneum]]) builds up and reflects less light, so the skin looks grey. A course of [[glycolic acid]] or [[lactic acid]] removes the excess layer by layer, and the skin usually looks brighter and smoother.",
+    "why": "<b>Why a course:</b> a thick layer does not come off all at once, and it should not. A course of gentle treatments removes it gradually, without exposing skin that is not ready. <b>A smoker:</b> smoking damages the skin over time. The peel improves how the skin looks, but not the cause. Tell her this gently."
+  },
+  "suits": [
+    "Grey, dull, thick skin",
+    "The skin of a smoker or former smoker",
+    "Skin that has had no care for years",
+    "Oily, thick skin with visible pores"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no peel. Offer a gentle classic facial until breastfeeding has finished",
+      "Broken capillaries or [[rosacea]]: no glycolic acid",
+      "A lesion or mark that is changing, rough or not healing: refer to a doctor to have it checked",
+      "Isotretinoin tablets for acne in the last six months. They thin the skin a great deal",
+      "An active herpes sore (cold sore on the lip): do not treat until it has fully healed. If the client gets recurring cold sores, suggest she asks a doctor about prevention before a peel around the mouth, because the peel can trigger an outbreak",
+      "Open wounds, sunburn, inflammation or infection in the area (fungal infection, impetigo, warts)",
+      "Waxing in the area in the last week, injections in the last week, or laser, a peel or microdermabrasion in the last two weeks",
+      "Vitamin A creams (retinol or a prescription cream) in the last week, and on darker skin in the last two weeks. They already exfoliate the skin by themselves",
+      "Skin that is tanned right now, or a sunny holiday in the next two weeks"
+    ],
+    "why": "<b>Why check lesions:</b> on skin that has not been looked at for years, this may be the first time anyone has looked at it closely. A suspicious lesion goes to a doctor before any peel."
+  },
+  "adjust": {
+    "intro": "Thick skin looks resilient, but the [[Fitzpatrick scale]] and sensitivity still decide. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Fitzpatrick IV–VI, or skin that is thick but dry and sensitive.",
+      "m": "Fitzpatrick I–III, thick and dull skin.",
+      "r": "Very thick and oily skin, Fitzpatrick I–III, that has had a peel with no reaction."
+    },
+    "rows": [
+      [
+        "Acid",
+        "Lactic",
+        "Lactic or glycolic",
+        "Glycolic"
+      ],
+      [
+        "Home preparation beforehand",
+        "3–4 weeks",
+        "2 weeks",
+        "2 weeks"
+      ],
+      [
+        "Patch test",
+        "Always, 48 hours before",
+        "At the first treatment",
+        "At the first treatment"
+      ],
+      [
+        "Stopping retinol beforehand",
+        "14 days",
+        "7 days",
+        "7 days"
+      ],
+      [
+        "First treatment",
+        "The manufacturer's lowest concentration and time",
+        "The manufacturer's lowest concentration and time",
+        "The manufacturer's lowest concentration and time"
+      ],
+      [
+        "When to step up",
+        "After 2 calm treatments",
+        "After one calm treatment",
+        "After one calm treatment, up to 30%"
+      ],
+      [
+        "Layers",
+        "One",
+        "One",
+        "1–2, per the manufacturer"
+      ],
+      [
+        "Endpoint",
+        "By the clock",
+        "Time is up or even pink",
+        "Time is up or even pink"
+      ],
+      [
+        "Interval",
+        "3 weeks",
+        "2 weeks",
+        "2 weeks"
+      ]
+    ],
+    "why": "<b>Why not jump ahead on thick skin:</b> thick skin slows the acid down in the first treatments. Once the thick layer comes off, the same acid penetrates faster. So step up slowly even when the skin looks \"strong\"."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the course",
+        "SPF 50 every morning, and a low-strength home acid every other evening ([[preparation (priming)]])."
+      ],
+      [
+        "Starting photo",
+        "In daylight, without make-up. On dull skin the change is in the glow, and the photo is what shows it."
+      ]
+    ],
+    "why": "<b>Why prepare thick skin too:</b> preparation starts removing the thick layer at home, so the acid spreads evenly in the salon."
+  },
+  "equipment": [
+    "Ready-to-use professional glycolic or lactic product, up to 30% (according to the manufacturer's instructions)",
+    "Neutralising solution (for glycolic acid), ready and open",
+    "Cleanser, a degreasing product, petroleum jelly, eye pads, brush, timer",
+    "Cold compresses, antioxidant serum, cream, SPF 50"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "photo-consent"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and photos",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Ask about smoking and hours spent in the sun. Look at every mark and lesion, and note anything that needs checking. Take a \"before\" photo in the same lighting at every treatment (with the {{form:photo-consent}}).",
+      "check": "The form is complete and signed, nothing on the \"when not to treat\" list applies, and the \"before\" photo has been taken. Every mark and lesion has been looked at, and anything that needs checking has been noted.",
+      "stop": "A lesion or mark that is changing, rough or not healing: do not treat it, and refer to a doctor. Rosacea or broken capillaries: no glycolic acid."
+    },
+    {
+      "title": "Cleansing and degreasing",
+      "text": "Cleanse twice, degrease thoroughly and dry.",
+      "why": "<b>Why thoroughly:</b> on thick, oily skin a layer of oil stays even after cleansing and stops the acid spreading evenly.",
+      "check": "The oil has been removed thoroughly and the skin is dry."
+    },
+    {
+      "title": "Protection",
+      "text": "Petroleum jelly on the sides of the nose, the corners of the mouth, the inner corners of the eyes and the lip line, and on the lines around the mouth. Damp pads over the eyes.",
+      "illustration": "face-protect.svg",
+      "check": "Petroleum jelly on the sensitive areas and on the lines around the mouth, and pads over the eyes."
+    },
+    {
+      "title": "Application",
+      "text": "One thin layer: forehead, nose and chin, then the cheeks. Timer from the first stroke.",
+      "illustration": "face-order.svg",
+      "check": "One thin layer, in order. The timer runs from the first stroke."
+    },
+    {
+      "title": "Monitoring",
+      "text": "On thick skin the pink appears late. Do not go beyond the manufacturer's time to \"see something\".",
+      "illustration": "endpoint-scale.html",
+      "why": "<b>Rule:</b> a white spot (the skin turns white in one place, professionally called [[whitening (frost)]]: a sign the acid has gone too deep) or stinging above 7 on a 0–10 scale (ask the client: 0 is no stinging, 10 is the strongest possible): neutralise and rinse at once.",
+      "check": "The manufacturer's time, even if you cannot see pink yet.",
+      "stop": "A white spot or stinging above 7: neutralise and rinse at once."
+    },
+    {
+      "title": "Neutralising and removal",
+      "text": "Glycolic acid: [[neutralising]] according to the manufacturer, and rinsing with cool water. Lactic acid: remove according to the manufacturer.",
+      "check": "Glycolic acid has been neutralised, and the skin has been rinsed with cool water."
+    },
+    {
+      "title": "Finish",
+      "text": "Cold compress, antioxidant serum, cream and SPF 50.",
+      "check": "Antioxidant serum, cream and SPF 50."
+    }
+  ],
+  "after": {
+    "items": [
+      "48 hours: no sauna, strenuous exercise or hot water",
+      "No acids or retinol for 5–7 days, and until the peeling has finished",
+      "SPF 50 every morning, and every two hours outdoors",
+      "Do not peel the skin off"
+    ],
+    "why": "<b>What to expect:</b> in the first treatments there is almost no peeling. Later in the course, fine peeling on days 2–4. For most clients the glow returns gradually, and the change shows when you compare photos across the course."
+  },
+  "doctor": "A lesion that changes shape, colour or size, is rough or does not heal. Blisters, a white area that stays, or redness that has not passed within 48 hours. Record it, photograph it and refer to a dermatologist.",
+  "series": {
+    "cards": [
+      [
+        "6 treatments",
+        "One every two weeks"
+      ],
+      [
+        "Step up slowly",
+        "Time first, then concentration, and only after a calm treatment"
+      ]
+    ],
+    "why": "<b>Records you must keep:</b> acid, percentage, time, reaction, and photos at treatments 1, 3 and 6."
+  },
+  "tip": "UK prerequisites: England plans to bring superficial chemical peels into its licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises. The scheme is not in force yet and has no start date, and a minimum client age of 18 has been proposed. Scotland, Wales and Northern Ireland have separate rules. Check the current position before you offer this peel. With a client who smokes, do not lecture. Show her the before and after photos, and remind her gently that her skin is responding well. Sometimes that is what tips the decision.",
+  "glossary": [
+    [
+      "stratum corneum",
+      "The outermost layer of the skin, made of dead cells. A cosmetic peel works only on this layer."
+    ],
+    [
+      "glycolic acid",
+      "The AHA with the smallest molecule. It penetrates quickly and works strongly, so it needs a fixed time and neutralising."
+    ],
+    [
+      "lactic acid",
+      "A milk acid from the AHA group. Gentle, it binds moisture to the skin and slows down pigment production."
+    ],
+    [
+      "rosacea",
+      "A chronic skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. Very sensitive to heat, acids and rubbing. A doctor's diagnosis."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "preparation (priming)",
+      "A home routine for a few weeks before the treatment that gets the skin ready for acid and lowers the risk of pigmentation marks."
+    ],
+    [
+      "neutralising",
+      "Stopping the acid working with an alkaline solution or with water, according to the manufacturer's instructions."
+    ],
+    [
+      "SPF 50",
+      "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
+    ],
+    [
+      "isotretinoin (Roaccutane)",
+      "A strong acne medicine taken as tablets. It thins the skin, so no peels for six months after it."
+    ],
+    [
+      "whitening (frost)",
+      "The skin turns white in one place during a peel: a sign the acid has gone too deep. In beauty therapy this is never the goal: you see white, you stop and remove the acid."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Sharad 2013, Glycolic acid peel therapy (PMC3875240)",
+      "url": "https://europepmc.org/article/PMC/PMC3875240"
+    },
+    {
+      "title": "EU SCCNFP opinion on alpha-hydroxy acids (salon products up to 30%, pH 3.0)",
+      "url": "https://ec.europa.eu/health/archive/ph_risk/committees/sccp/documents/out121_en.pdf"
+    },
+    {
+      "title": "Castillo & Keri 2018, Chemical peels in the treatment of acne (PMC6053170)",
+      "url": "https://europepmc.org/article/PMC/PMC6053170"
+    },
+    {
+      "title": "IADVL, Standard guidelines of care for chemical peels",
+      "url": "https://ijdvl.com/standard-guidelines-of-care-for-chemical-peels/"
+    },
+    {
+      "title": "Khunger, Prevention of complications in chemical peeling (PMC3047741)",
+      "url": "https://europepmc.org/article/PMC/PMC3047741"
+    },
+    {
+      "title": "Dermalogica, How to take care of your skin after a peel",
+      "url": "https://pro.dermalogica.com/wp-content/uploads/2021/02/how-to-take-care-of-your-skin-after-a-peel.pdf"
+    }
+  ],
+  "purpose": "To bring the glow back to thick, grey, dull skin with a glycolic or lactic course that steps up slowly.",
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Very superficial"
+    ],
+    [
+      "Skin types",
+      "All skin tones. Darker skin in the stricter column"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No peel"
+    ],
+    [
+      "Frequency",
+      "Every two weeks, 6 treatments"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Extending the time \"to see something\"",
+      "On thick skin the pink appears late. Do not go beyond the manufacturer's time."
+    ],
+    [
+      "Rushing the degreasing",
+      "A layer of oil left on the skin stops the acid spreading evenly. Degrease thoroughly."
+    ],
+    [
+      "Glycolic acid on skin with broken capillaries",
+      "Rosacea or broken capillaries: no glycolic acid."
+    ],
+    [
+      "Raising time and concentration together",
+      "Time first, then concentration, and only after a calm treatment."
+    ],
+    [
+      "Missing a rough lesion",
+      "Check every mark and lesion at every treatment."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"In the first treatments you will hardly see any peeling. The glow comes back gradually.\""
+    ],
+    [
+      "During",
+      "\"If the stinging is strong, tell me. I will not extend the time even if your skin is not pink yet.\""
+    ],
+    [
+      "After",
+      "\"Do not peel the skin off, and SPF 50 every morning and every two hours outdoors. We will compare photos after a few treatments.\""
+    ]
+  ]
+}

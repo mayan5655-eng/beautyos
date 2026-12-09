@@ -1,0 +1,330 @@
+{
+  "id": "06-30-melasma-gentle-adjunct",
+  "chapter": 6,
+  "chapterTitle": "Chemical peels",
+  "number": "6.30",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Gentle supporting peel for melasma",
+  "subtitle": "Symmetrical hormonal patches: gentle products only, always starting in the stricter column, with a modest aim of improving and maintaining, not removing.",
+  "tags": [
+    "Depth: very superficial",
+    "40–45 minutes",
+    "All skin tones",
+    "Course: 4–5 treatments"
+  ],
+  "what": {
+    "text": "Symmetrical brown patches on the cheeks, forehead, above the lip or on the chin are called [[melasma]]. They are linked to hormones and sun, and get worse with any irritation and heat. A gentle peel with [[lactic acid]], [[mandelic acid]], [[PHA]] or a [[phytic acid]] blend can improve the tone, when it is part of a routine of strict sun protection.",
+    "why": "<b>The rule here:</b> melasma does not disappear and tends to come back. Any treatment that is too strong can darken it. So always work in the stricter column, stop before any pink, and set a modest aim. If the client is being treated by a dermatologist with prescription creams, the peel is not done while she is using them."
+  },
+  "suits": [
+    "Symmetrical, stable brown patches that have not got worse in recent months",
+    "A client who already protects from the sun every day and wants more improvement",
+    "Maintaining an improved tone in winter"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no peel. Offer a gentle classic facial until breastfeeding has finished",
+      "Melasma that has appeared or got worse in recent months, or after giving birth: wait until it is stable",
+      "Currently using a prescription lightening cream or a prescription retinoid: do not treat while she is using it. Do not advise stopping a doctor's treatment for the sake of a peel",
+      "Summer, or expected exposure to sun and heat (beach, sauna, a hot kitchen)",
+      "A patch that is not symmetrical, raised, or changing: to a doctor for a check",
+      "Isotretinoin tablets for acne in the last six months. They thin the skin a great deal",
+      "An active herpes sore (cold sore on the lip): do not treat until it has fully healed. If the client gets recurring cold sores, suggest she asks a doctor about prevention before a peel around the mouth, because the peel can trigger an outbreak",
+      "Open wounds, sunburn, inflammation or infection in the area (fungal infection, impetigo, warts)",
+      "Vitamin A creams (retinol or a prescription cream) in the last week, and on darker skin in the last two weeks. They already exfoliate the skin by themselves"
+    ],
+    "why": "<b>Why:</b> melasma reacts to heat, sun, hormones and irritation. When one of them is active, any peel only adds fuel to the fire."
+  },
+  "adjust": {
+    "intro": "With melasma there is no less strict column. Every client starts in the stricter column, and moves to the standard one only after 2 calm treatments, according to the [[Fitzpatrick scale]] and how stable the melasma is. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Fitzpatrick IV–VI, or melasma that has got worse in the last year, or any client at the first treatment.",
+      "m": "Fitzpatrick II–III, melasma stable for over a year, after 2 calm treatments with this protocol.",
+      "r": "There is no less strict column for melasma. Stay in the stricter or the standard column."
+    },
+    "rows": [
+      [
+        "Acid",
+        "PHA or a phytic blend",
+        "Lactic, mandelic or phytic",
+        "Not relevant"
+      ],
+      [
+        "Home preparation beforehand",
+        "4–6 weeks",
+        "4 weeks",
+        "Not relevant"
+      ],
+      [
+        "Patch test",
+        "Always, 48 hours before",
+        "Always, 48 hours before",
+        "Not relevant"
+      ],
+      [
+        "Stopping retinol beforehand",
+        "14 days",
+        "14 days",
+        "Not relevant"
+      ],
+      [
+        "Treatment",
+        "The manufacturer's shortest time, one layer",
+        "Up to the middle of the range, one layer",
+        "Not relevant"
+      ],
+      [
+        "Endpoint",
+        "By the clock, before any pink",
+        "By the clock, before any pink",
+        "Not relevant"
+      ],
+      [
+        "Interval",
+        "3–4 weeks",
+        "3 weeks",
+        "Not relevant"
+      ],
+      [
+        "Season",
+        "November to February only",
+        "November to March",
+        "Not relevant"
+      ],
+      [
+        "Heat afterwards",
+        "A week with no sauna, steam, strenuous exercise or hot kitchen",
+        "5 days",
+        "Not relevant"
+      ]
+    ],
+    "why": "<b>Why there is no less strict column:</b> with melasma, a patch that has darkened after a treatment takes months to go back. There is no client for whom that risk is worth a faster result."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the course",
+        "Broad-spectrum SPF50 every morning and topped up every two hours outdoors, a wide-brimmed hat, and a gentle cosmetic brightener in the evening, as [[preparation (priming)]]."
+      ],
+      [
+        "Check visit",
+        "At the end of the preparation, check whether the melasma is stable and the skin is calm, and take photos in the same lighting."
+      ]
+    ],
+    "why": "<b>Why sun protection comes first:</b> with melasma, daily protection is the main treatment. The peel only adds to it."
+  },
+  "equipment": [
+    "A gentle, ready-to-use professional product: PHA, a phytic blend, lactic or mandelic, up to 30% (according to the manufacturer's instructions)",
+    "Gentle cleanser, a gentle degreasing product, eye pads, petroleum jelly",
+    "Soft brush, timer, cold compresses (not frozen)",
+    "Calming cream, a gentle brightening serum, broad-spectrum SPF50"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "photo-consent"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and photos",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Ask when the melasma appeared, whether it has got worse recently, about the pill, pregnancy and giving birth, and about prescription creams. Any yes to a recent change or a prescription cream: no treatment today. Take a \"before\" photo in the same lighting at every treatment (with the {{form:photo-consent}}).",
+      "check": "The form is complete and signed, nothing on the \"when not to treat\" list applies, and the \"before\" photo has been taken. The melasma is stable, and there is no prescription lightening cream or prescription retinoid.",
+      "stop": "Melasma that has appeared or got worse recently, a prescription cream, or a non-symmetrical patch that is changing: no treatment today, and for a changing patch refer to a doctor."
+    },
+    {
+      "title": "Cleansing with lukewarm water",
+      "text": "Cleanse with a gentle cleanser and lukewarm water, not hot. Degrease gently and pat dry.",
+      "why": "<b>Why not warm:</b> heat alone is enough to stir up melasma.",
+      "check": "Cleansing with lukewarm water, not hot, and patting dry."
+    },
+    {
+      "title": "Protection",
+      "text": "Petroleum jelly on the sides of the nose, the corners of the mouth and the lip line. Damp pads over the eyes.",
+      "illustration": "face-protect.svg",
+      "check": "Petroleum jelly on the sides of the nose, the corners of the mouth and the lip line, and pads over the eyes."
+    },
+    {
+      "title": "Even application over the whole face",
+      "text": "One thin layer: forehead, nose and chin, then the cheeks. Do not add a layer on the patches. Timer.",
+      "illustration": "face-order.svg",
+      "why": "<b>Why not on the patch:</b> a spot layer on melasma irritates it and leaves a dark halo.",
+      "check": "One thin layer over the whole face, with no extra layer on the patches."
+    },
+    {
+      "title": "Monitoring",
+      "text": "By the clock only. Ask every minute: \"How much does it sting, from 0 to 10?\", and about heat too.",
+      "illustration": "endpoint-scale.html",
+      "why": "<b>Rule:</b> pink, heat or stinging above 4: remove at once and cool down.",
+      "check": "The clock, and heat and stinging every minute.",
+      "stop": "Pink, heat or stinging above 4: remove at once and cool down."
+    },
+    {
+      "title": "Removal and cooling",
+      "text": "Remove according to the manufacturer ([[neutralising]] or rinsing) with cool water, then a cool compress, a gentle brightening serum, calming cream and SPF50.",
+      "check": "The skin is cool, and a gentle brightening serum, calming cream and SPF50 are on."
+    }
+  ],
+  "after": {
+    "items": [
+      "A week: no sauna, steam, strenuous exercise, hot water, and as little time in a hot kitchen as possible",
+      "Broad-spectrum SPF50 every morning, topped up every two hours, a wide-brimmed hat",
+      "No acids or retinol for 7 days, then back to the home routine",
+      "No scratching and no picking"
+    ],
+    "why": "<b>What to expect:</b> no peeling. A gradual, modest improvement in tone. Melasma may come back in summer, and that is not a failure of the treatment: it is its nature."
+  },
+  "doctor": "Melasma that darkens after a treatment and does not return to its previous tone within two weeks, a new non-symmetrical patch or a patch that is changing, or burning that does not pass within 24 hours. Record it, photograph it and refer to a dermatologist.",
+  "series": {
+    "cards": [
+      [
+        "4–5 treatments",
+        "One every 3–4 weeks, in winter only"
+      ],
+      [
+        "In summer",
+        "Stop peels. Carry on with SPF and a home brightener"
+      ]
+    ],
+    "why": "<b>Records you must keep:</b> product, time, reaction, and a photo in the same lighting at every treatment. Melasma changes slowly, and only photos will show it."
+  },
+  "tip": "UK prerequisites: England plans to bring superficial chemical peels into its licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises. The scheme is not in force yet and has no start date, and a minimum client age of 18 has been proposed. Scotland, Wales and Northern Ireland have separate rules. Check the current position before you offer this peel. With melasma, the right message is \"we will try to improve it, and keep it there\", not \"we will get rid of it\". A client who understands this stays with you for years. A client who was promised it would disappear leaves after the first summer.",
+  "glossary": [
+    [
+      "melasma",
+      "Symmetrical brown patches on the cheeks, forehead or above the lip, linked to hormones and sun. They react badly to any irritation and come back easily, so they are treated only very gently."
+    ],
+    [
+      "lactic acid",
+      "A milk acid from the AHA group. Gentle, it binds moisture to the skin and slows down pigment production."
+    ],
+    [
+      "mandelic acid",
+      "An AHA with a large molecule, originally from bitter almonds. It penetrates slowly and evenly, irritates less and works against acne bacteria."
+    ],
+    [
+      "PHA (polyhydroxy acids)",
+      "Acids with a very large molecule, such as gluconolactone. They penetrate slowly, hardly irritate, and also bind moisture and protect against oxidation."
+    ],
+    [
+      "phytic acid",
+      "An acid with a large molecule, from seeds and grains. It is an antioxidant and brightens, and it appears in gentle blends that neutralise themselves."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "preparation (priming)",
+      "A home routine for a few weeks before the treatment that gets the skin ready for acid and lowers the risk of pigmentation marks."
+    ],
+    [
+      "neutralising",
+      "Stopping the acid working with an alkaline solution or with water, according to the manufacturer's instructions."
+    ],
+    [
+      "SPF50",
+      "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
+    ],
+    [
+      "isotretinoin (Roaccutane)",
+      "A strong acne medicine taken as tablets. It thins the skin, so no peels for six months after it."
+    ],
+    [
+      "patch test",
+      "Applying a little of the product to a small spot, usually near the jawline or behind the ear, and checking after 24–48 hours that there is no redness, itching or swelling."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "EU SCCNFP opinion on alpha-hydroxy acids (salon products up to 30%, pH 3.0)",
+      "url": "https://ec.europa.eu/health/archive/ph_risk/committees/sccp/documents/out121_en.pdf"
+    },
+    {
+      "title": "Indian Pigmentary Expert Group, melasma consensus (PMC5724304)",
+      "url": "https://europepmc.org/article/PMC/PMC5724304"
+    },
+    {
+      "title": "Castillo & Keri 2018, Chemical peels in the treatment of acne (PMC6053170)",
+      "url": "https://europepmc.org/article/PMC/PMC6053170"
+    },
+    {
+      "title": "2026 scoping review: chemical peels in skin of color (PMC13266789)",
+      "url": "https://europepmc.org/article/PMC/PMC13266789"
+    },
+    {
+      "title": "Dermalogica, pigment programme trade brochure (prep rules, timing by Fitzpatrick)",
+      "url": "https://pro.dermalogica.ca/wp-content/uploads/2024/08/Melanopro-Trade-Brochure-1100198031-manual-format-Smaller-1.pdf"
+    },
+    {
+      "title": "Khunger, Prevention of complications in chemical peeling (PMC3047741)",
+      "url": "https://europepmc.org/article/PMC/PMC3047741"
+    }
+  ],
+  "purpose": "To improve and maintain, modestly, the tone of stable melasma, with gentle products only and at a slow pace.",
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "40–45 minutes"
+    ],
+    [
+      "Depth",
+      "Very superficial"
+    ],
+    [
+      "Skin types",
+      "All skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No peel"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks, in winter only"
+    ],
+    [
+      "Level",
+      "Experienced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Promising the melasma will disappear",
+      "The aim is improvement and maintenance. Melasma may come back in summer, and you say so from the start."
+    ],
+    [
+      "Hot water or steam",
+      "Only lukewarm and cool water. Heat alone stirs up melasma."
+    ],
+    [
+      "An extra layer on the patches",
+      "One even layer. A spot layer leaves a dark halo."
+    ],
+    [
+      "Treating in summer",
+      "In summer, stop peels and carry on with SPF and a home brightener."
+    ],
+    [
+      "Treating melasma that has recently got worse",
+      "Wait until it is stable."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Our aim is modest: to improve it and keep it there. Melasma can come back in summer, and that is not your failure or the treatment's.\""
+    ],
+    [
+      "During",
+      "\"If you feel any heat, even slight, tell me straight away and I will cool it down.\""
+    ],
+    [
+      "After",
+      "\"A week with no sauna, steam or hot water, and as little time in a hot kitchen as you can. SPF50 every morning and topped up every two hours.\""
+    ]
+  ]
+}

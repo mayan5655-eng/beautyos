@@ -1,0 +1,311 @@
+{
+  "id": "06-32-pha-rosacea-couperose",
+  "chapter": 6,
+  "chapterTitle": "Chemical peels",
+  "number": "6.32",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "PHA peel for rosacea and couperose",
+  "subtitle": "For settled rosacea and broken capillaries: PHA only, everything cool, no friction and no heat. When the skin is in a flare-up, do not treat.",
+  "tags": [
+    "Depth: very superficial",
+    "35–40 minutes",
+    "All skin tones",
+    "Course: 4–6 treatments"
+  ],
+  "what": {
+    "text": "In [[rosacea]] and [[couperose]], the blood vessels in the face react to heat, rubbing and acids by widening and turning red. [[PHA]], such as [[gluconolactone]], is the gentlest acid: a large molecule that hardly penetrates, exfoliates gently, and also binds moisture and protects against oxidation.",
+    "why": "<b>The professional truth:</b> the evidence for peels in rosacea is thin. So the aim is modest: smoother, more hydrated skin, without making the redness worse. Everything in this treatment is cool: water, towels and mask."
+  },
+  "suits": [
+    "Settled rosacea: constant redness, with no spots, no burning and no flare-up right now",
+    "Broken capillaries on the cheeks and the sides of the nose",
+    "Skin that reddens easily and is dry",
+    "A client whom every other acid has turned red"
+  ],
+  "contra": {
+    "items": [
+      "A flare-up right now: a red, hot face, spots, burning or swelling. Postpone until the skin has calmed down",
+      "Red, dry or burning eyes together with the rosacea, or skin that is thickening on the nose: refer to a dermatologist",
+      "Glycolic, BHA, devices, steam or firm massage: not on this skin",
+      "Pregnancy and breastfeeding: no peel. Offer a gentle classic facial until breastfeeding has finished",
+      "Isotretinoin tablets for acne in the last six months. They thin the skin a great deal",
+      "An active herpes sore (cold sore on the lip): do not treat until it has fully healed. If the client gets recurring cold sores, suggest she asks a doctor about prevention before a peel around the mouth, because the peel can trigger an outbreak",
+      "Open wounds, sunburn, inflammation or infection in the area (fungal infection, impetigo, warts)",
+      "Vitamin A creams (retinol or a prescription cream) in the last week, and on darker skin in the last two weeks. They already exfoliate the skin by themselves"
+    ],
+    "why": "<b>Why:</b> in a flare-up, any treatment increases the inflammation. And when the eyes are involved or the skin is thickening, it is already beyond beauty therapy."
+  },
+  "adjust": {
+    "intro": "Here you decide the group by how active the redness is, not only by the [[Fitzpatrick scale]]. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Rosacea with flare-ups in recent months, skin that burns with creams, or many capillaries.",
+      "m": "Rosacea that has been settled for several months, mild redness.",
+      "r": "Couperose only, no rosacea, skin that does not burn."
+    },
+    "rows": [
+      [
+        "Home preparation beforehand",
+        "4 weeks of a calming routine only",
+        "2 weeks",
+        "2 weeks"
+      ],
+      [
+        "Patch test",
+        "Always, 48 hours before",
+        "Always, 48 hours before",
+        "At the first treatment"
+      ],
+      [
+        "Stopping retinol and acids beforehand",
+        "14 days",
+        "7 days",
+        "7 days"
+      ],
+      [
+        "First treatment",
+        "The manufacturer's shortest time, on the forehead and chin only",
+        "The manufacturer's shortest time",
+        "The manufacturer's shortest time"
+      ],
+      [
+        "Cheeks and capillaries",
+        "Only from the second treatment",
+        "A thin layer",
+        "A thin layer"
+      ],
+      [
+        "Endpoint",
+        "By the clock, or any increase in redness",
+        "By the clock",
+        "By the clock"
+      ],
+      [
+        "Temperature",
+        "Cool water, cool compresses, a cold mask",
+        "Cool",
+        "Cool"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "3 weeks",
+        "2–3 weeks"
+      ],
+      [
+        "Season",
+        "Autumn and winter, not in a heatwave",
+        "Not in a heatwave",
+        "Not in a heatwave"
+      ]
+    ],
+    "why": "<b>Why the stricter column starts without the cheeks:</b> the cheeks are the centre of rosacea. A first treatment on the forehead and chin shows how the skin reacts, without risking the most sensitive area."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the treatment",
+        "A gentle cleanser, a calming cream and a mineral SPF. No acids, perfume, alcohol or hot water on the face."
+      ],
+      [
+        "On the day",
+        "Look before anything else: is the redness as usual, or more? More: postpone."
+      ]
+    ],
+    "why": "<b>Why check every time:</b> rosacea changes from week to week, with the weather, stress and food. The decision is made on today's skin."
+  },
+  "equipment": [
+    "Ready-to-use professional PHA product (according to the manufacturer's instructions)",
+    "A gentle soap-free cleanser, eye pads",
+    "A very soft brush, timer",
+    "Cool water, cool compresses, a chilled calming mask",
+    "Calming cream, mineral SPF 50"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "photo-consent"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and photos",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Ask what triggers a flare-up for her (heat, sun, alcohol, spicy food, stress), and whether her eyes burn. Take a \"before\" photo in the same lighting at every treatment (with the {{form:photo-consent}}).",
+      "check": "The form is complete and signed, nothing on the \"when not to treat\" list applies, and the \"before\" photo has been taken. You know what triggers her flare-ups, and her eyes do not burn.",
+      "stop": "A flare-up right now: postpone. Red or burning eyes, or skin thickening on the nose: refer to a dermatologist."
+    },
+    {
+      "title": "Cool cleanse",
+      "text": "Cleanse with a gentle cleanser and cool water, without rubbing. Pat dry gently. Do not degrease with an alcohol-based product.",
+      "why": "<b>Why no alcohol:</b> it dries and irritates, and on this skin that alone is enough to cause redness.",
+      "check": "Cleansing with cool water, no rubbing and no alcohol-based product."
+    },
+    {
+      "title": "Protection",
+      "text": "Damp pads over the eyes, and a little petroleum jelly at the corners of the mouth and on the sides of the nose, where there are many capillaries.",
+      "illustration": "face-protect.svg",
+      "check": "Pads over the eyes, and a little petroleum jelly at the corners of the mouth and on the sides of the nose."
+    },
+    {
+      "title": "Application without friction",
+      "text": "A thin layer with a soft brush, with dabs rather than repeated strokes: forehead, nose and chin, then the cheeks (according to the column). Timer.",
+      "illustration": "face-order.svg",
+      "why": "<b>Why dabs:</b> stroking the brush over the same place again and again is friction, and friction widens capillaries.",
+      "check": "A thin layer applied with dabs, no repeated strokes, according to the column."
+    },
+    {
+      "title": "Monitoring",
+      "text": "Every minute, compare with the colour at the start of the treatment. Ask about heat.",
+      "illustration": "endpoint-scale.html",
+      "why": "<b>Rule:</b> any increase in redness, heat or stinging above 3: remove at once with cool water.",
+      "check": "The colour against the starting photo, every minute, and heat.",
+      "stop": "Any increase in redness, heat or stinging above 3: remove at once with cool water."
+    },
+    {
+      "title": "Removal and cooling",
+      "text": "Remove according to the manufacturer with cool water, a cold calming mask for a few minutes, calming cream and a mineral SPF.",
+      "check": "A cold mask, calming cream and a mineral SPF."
+    }
+  ],
+  "after": {
+    "items": [
+      "72 hours: no sauna, strenuous exercise, hot water, alcohol or spicy food",
+      "Calming cream morning and evening",
+      "No acids or retinol for 7 days",
+      "Mineral SPF50 every morning, a hat, and keeping away from heat"
+    ],
+    "why": "<b>What to expect:</b> the colour goes back to its usual level within an hour. No peeling. The aim: smoother, more hydrated skin over the course, without making the redness worse. If there was a flare-up in the following days, go back to the stricter column at the next treatment."
+  },
+  "doctor": "A flare-up that does not calm down within 24–48 hours, many new spots, swelling, or red and burning eyes. Record it, photograph it and refer to a dermatologist.",
+  "series": {
+    "cards": [
+      [
+        "4–6 treatments",
+        "One every 2–4 weeks, according to the column"
+      ],
+      [
+        "Do not move on to another acid",
+        "On this skin, stay with PHA. Change only the time, and slowly"
+      ]
+    ],
+    "why": "<b>Records you must keep:</b> a photo at the start and end of the treatment, time, and what happened in the days after."
+  },
+  "tip": "UK prerequisites: England plans to bring superficial chemical peels into its licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises. The scheme is not in force yet and has no start date, and a minimum client age of 18 has been proposed. Scotland, Wales and Northern Ireland have separate rules. Check the current position before you offer this peel. On skin with rosacea, a successful treatment is one where the photo at the end looks like the photo at the start. Success is measured over the course, not on the day of the treatment.",
+  "glossary": [
+    [
+      "rosacea",
+      "A chronic skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. Very sensitive to heat, acids and rubbing. The diagnosis is a doctor's."
+    ],
+    [
+      "couperose",
+      "Widened capillaries that look like thin red lines, mainly on the cheeks and the sides of the nose. Heat, suction and rubbing make them worse."
+    ],
+    [
+      "PHA (polyhydroxy acids)",
+      "Acids with a very large molecule, such as gluconolactone. They penetrate slowly, hardly irritate, and also bind moisture and protect against oxidation."
+    ],
+    [
+      "gluconolactone",
+      "The most common PHA. It exfoliates gently, binds moisture and suits sensitive skin."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "SPF50",
+      "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
+    ],
+    [
+      "isotretinoin (Roaccutane)",
+      "A strong acne medicine taken as tablets. It thins the skin, so no peels for six months after it."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Kornhauser 2010, Hydroxy acids: PHA and bionic acids (PMC3047947)",
+      "url": "https://europepmc.org/article/PMC/PMC3047947"
+    },
+    {
+      "title": "PTA heute 2021, How chemical peels work (rosacea and couperose caution)",
+      "url": "https://www.ptaheute.de/aktuelles/2021/11/04/wie-chemische-peelings-funktionieren"
+    },
+    {
+      "title": "Castillo & Keri 2018, Chemical peels in the treatment of acne (PMC6053170)",
+      "url": "https://europepmc.org/article/PMC/PMC6053170"
+    },
+    {
+      "title": "Khunger, Prevention of complications in chemical peeling (PMC3047741)",
+      "url": "https://europepmc.org/article/PMC/PMC3047741"
+    },
+    {
+      "title": "Dermalogica, Pro Power Peel training manual (contraindications, patch test, layers on neck and chest)",
+      "url": "https://education.dermalogica.co.uk/Content/docs/uk_pProPowerPeelTrainingManualp-07-01-2019.pdf"
+    }
+  ],
+  "purpose": "To renew skin with settled rosacea and capillaries gently, with PHA only, kept cool and without friction.",
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "35–40 minutes"
+    ],
+    [
+      "Depth",
+      "Very superficial"
+    ],
+    [
+      "Skin types",
+      "All skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No peel"
+    ],
+    [
+      "Frequency",
+      "Every 2–4 weeks, 4–6 treatments"
+    ],
+    [
+      "Level",
+      "Experienced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Repeated brush strokes",
+      "Apply with dabs. A repeated stroke is friction."
+    ],
+    [
+      "Degreasing with an alcohol-based product",
+      "A gentle cleanser and cool water only."
+    ],
+    [
+      "Treating during a flare-up",
+      "Postpone until the skin has calmed down."
+    ],
+    [
+      "Moving on to a stronger acid",
+      "On this skin, stay with PHA and change only the time."
+    ],
+    [
+      "Ignoring burning eyes",
+      "Red or burning eyes: refer to a dermatologist."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"What triggers redness for you? And do your eyes burn or feel dry?\""
+    ],
+    [
+      "During",
+      "\"If you feel any heat, even a little, tell me straight away.\""
+    ],
+    [
+      "After",
+      "\"Three days with no heat, alcohol or spicy food. Calming cream morning and evening, and mineral SPF50.\""
+    ]
+  ]
+}

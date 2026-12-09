@@ -1,0 +1,323 @@
+{
+  "id": "06-33-sensitive-tolerance-builder",
+  "chapter": 6,
+  "chapterTitle": "Chemical peels",
+  "number": "6.33",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Tolerance builder for sensitive skin: PHA, lactic, mandelic",
+  "subtitle": "For reactive skin that still wants the results of a peel: three stages, from PHA, to lactic, to mandelic. Each stage only after the previous one has gone calmly.",
+  "tags": [
+    "Depth: very superficial",
+    "40 minutes",
+    "All skin tones",
+    "Course: 6 treatments in three stages"
+  ],
+  "what": {
+    "text": "Reactive skin reacts to acids because its [[skin barrier]] is weak. Instead of giving up on peels, you build tolerance gradually: start with [[PHA]], the gentlest. When the skin has taken it calmly, move on to [[lactic acid]], which also binds moisture. And only at the end to [[mandelic acid]], which exfoliates a little more.",
+    "why": "<b>Why in this order:</b> all three acids are gentle, but to different degrees. Each stage teaches you something about the skin, and teaches the skin to adapt. If there is a reaction, go back one stage, rather than starting from zero."
+  },
+  "suits": [
+    "Skin that reddens or burns with most acids",
+    "A client who reacted badly to a peel in the past and wants to try again",
+    "Dry, sensitive skin with texture or mild marks",
+    "A patient client who is willing to progress slowly"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no peel. Offer a gentle classic facial until breastfeeding has finished",
+      "Skin that burns even with water or a simple cream: repair the barrier first, and only then stage 1",
+      "Active eczema, or rosacea in a flare-up",
+      "Isotretinoin tablets for acne in the last six months. They thin the skin a great deal",
+      "An active herpes sore (cold sore on the lip): do not treat until it has fully healed. If the client gets recurring cold sores, suggest she asks a doctor about prevention before a peel around the mouth, because the peel can trigger an outbreak",
+      "Open wounds, sunburn, inflammation or infection in the area (fungal infection, impetigo, warts)",
+      "Waxing in the area in the last week, injections in the last week, or laser, a peel or microdermabrasion in the last two weeks",
+      "Vitamin A creams (retinol or a prescription cream) in the last week, and on darker skin in the last two weeks. They already exfoliate the skin by themselves",
+      "Skin that is tanned right now, or a sunny holiday in the next two weeks"
+    ],
+    "why": "<b>Why:</b> building tolerance starts from calm skin. Skin with active irritation does not build tolerance, it only reacts."
+  },
+  "adjust": {
+    "intro": "Here the column decides how long you stay at each stage. Decide the group by the [[Fitzpatrick scale]] and how strong past reactions were. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Strong reactions in the past (burning, swelling, a mark), or Fitzpatrick IV–VI.",
+      "m": "Redness that passes within a day after acids.",
+      "r": "Mild sensitivity, mainly to glycolic acid."
+    },
+    "rows": [
+      [
+        "Stage 1: PHA",
+        "3 treatments",
+        "2 treatments",
+        "1–2 treatments"
+      ],
+      [
+        "Stage 2: lactic",
+        "2 treatments, the low concentration",
+        "2 treatments",
+        "2 treatments"
+      ],
+      [
+        "Stage 3: mandelic",
+        "Only if stage 2 went calmly",
+        "2 treatments",
+        "2 treatments"
+      ],
+      [
+        "Patch test",
+        "Before every new stage, 48 hours",
+        "Before every new stage",
+        "Before every new stage"
+      ],
+      [
+        "Stopping retinol beforehand",
+        "14 days",
+        "7 days",
+        "7 days"
+      ],
+      [
+        "Time at the first treatment of each stage",
+        "The manufacturer's shortest",
+        "The manufacturer's shortest",
+        "The manufacturer's shortest"
+      ],
+      [
+        "Endpoint",
+        "By the clock",
+        "By the clock, or first pink",
+        "Soft pink or the end of the time"
+      ],
+      [
+        "Interval",
+        "3 weeks",
+        "2–3 weeks",
+        "2 weeks"
+      ],
+      [
+        "After a reaction",
+        "One stage back, and two treatments at it",
+        "One stage back",
+        "One stage back"
+      ]
+    ],
+    "why": "<b>Why a test before every stage:</b> each stage is a new acid. Even if the PHA went very well, the lactic is a different product with different ingredients. <b>A reaction at stage 1:</b> stop acids and move to two weeks of a calming routine."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before stage 1",
+        "Two weeks of a calming routine: a gentle cleanser, a cream with [[skin lipids]], SPF50. No perfume and no acids."
+      ],
+      [
+        "Before every stage",
+        "A [[patch test]] for the new product, 48 hours before."
+      ]
+    ],
+    "why": "<b>Why a calming routine first:</b> a barrier that has had two weeks of lipids and moisture tolerates acid much better."
+  },
+  "equipment": [
+    "Three ready-to-use professional products: PHA, lactic and mandelic, the acids up to 30% (according to the manufacturer's instructions)",
+    "Gentle cleanser, a gentle degreasing product, eye pads, petroleum jelly",
+    "Soft brush, timer, cool compresses",
+    "Calming mask, a lipid-rich cream, SPF50",
+    "A stage chart in the client's file"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "photo-consent"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and photos",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Build the stage chart together, and explain that the pace depends on her skin, not on the calendar. Take a \"before\" photo in the same lighting at every treatment (with the {{form:photo-consent}}).",
+      "check": "The form is complete and signed, nothing on the \"when not to treat\" list applies, and the \"before\" photo has been taken. The stage chart has been built with her.",
+      "stop": "The skin burns even with water or a simple cream, active eczema or rosacea in a flare-up: no treatment today."
+    },
+    {
+      "title": "Check which stage the client is at",
+      "text": "According to the chart and what happened after the previous treatment: move up a stage, stay, or go back. Write it down before you start.",
+      "check": "Today's stage is written down before you start.",
+      "stop": "A reaction was still there the day after the previous treatment: go back one stage."
+    },
+    {
+      "title": "Gentle cleansing and protection",
+      "text": "Cleanse with lukewarm water and a gentle cleanser, degrease gently and pat dry. Petroleum jelly at the corners of the mouth and on the sides of the nose, pads over the eyes.",
+      "illustration": "face-protect.svg",
+      "check": "Gentle cleansing with lukewarm water, patted dry, and petroleum jelly and pads in place."
+    },
+    {
+      "title": "Application",
+      "text": "One thin layer with a soft brush: forehead, nose and chin, then the cheeks. Timer.",
+      "illustration": "face-order.svg",
+      "check": "One thin layer with a soft brush, and the timer is running."
+    },
+    {
+      "title": "Monitoring",
+      "text": "Ask about stinging and heat every minute. At the first treatment of each new stage, a short time.",
+      "illustration": "endpoint-scale.html",
+      "why": "<b>Rule:</b> stinging above 5, heat or pink that is getting stronger: remove it. If the skin calms down by the end of the day, stay at this stage next time. If a reaction is still there the next day, go back one stage.",
+      "check": "Stinging and heat every minute. At a new stage, a short time.",
+      "stop": "Stinging above 5, heat or pink that is getting stronger: remove it. If the skin calms down by the end of the day, stay at this stage next time. If a reaction is still there the next day, go back one stage."
+    },
+    {
+      "title": "Removal and a calming finish",
+      "text": "Remove according to the manufacturer with cool water, then a calming mask, a rich cream and SPF50.",
+      "check": "A calming mask, a rich cream and SPF50."
+    }
+  ],
+  "after": {
+    "items": [
+      "A lipid-rich cream morning and evening",
+      "48 hours: no sauna, hot water or strenuous exercise",
+      "No acids or retinol for 5–7 days",
+      "SPF50 every morning. On day 2 the client sends you a message: how her skin feels"
+    ],
+    "why": "<b>What to expect:</b> at stage 1, almost nothing. At stages 2 and 3, slight pink for a few hours, and sometimes gentle peeling. Every stage that goes calmly is progress."
+  },
+  "doctor": "Swelling, an itchy rash, burning or redness that does not calm down within 24–48 hours, or blisters. Record it, photograph it and refer to a dermatologist.",
+  "series": {
+    "cards": [
+      [
+        "About 6 treatments",
+        "In three stages, at the skin's pace"
+      ],
+      [
+        "After the course",
+        "Choose the last stage that went calmly for monthly maintenance"
+      ]
+    ],
+    "why": "<b>Records you must keep:</b> stage, product, time, reaction, and what the client reported on day 2. Without this you cannot decide on the next stage."
+  },
+  "tip": "UK prerequisites: England plans to bring superficial chemical peels into its licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises. The scheme is not in force yet and has no start date, and a minimum client age of 18 has been proposed. Scotland, Wales and Northern Ireland have separate rules. Check the current position before you offer this peel. A sensitive client needs to hear \"we are staying at this stage\" without feeling she has failed. Present it as part of the plan from the start, and she will trust you even when the pace is slow.",
+  "glossary": [
+    [
+      "skin barrier",
+      "The top layer of the skin and the lipids in it. It keeps moisture in and irritants out. When it is damaged the skin is sensitive, dry and stings."
+    ],
+    [
+      "PHA (polyhydroxy acids)",
+      "Acids with a very large molecule, such as gluconolactone. They penetrate slowly, hardly irritate, and also bind moisture and protect against oxidation."
+    ],
+    [
+      "lactic acid",
+      "A milk acid from the AHA group. Gentle, it binds moisture to the skin and slows down pigment production."
+    ],
+    [
+      "mandelic acid",
+      "An AHA with a large molecule, originally from bitter almonds. It penetrates slowly and evenly, irritates less and works against acne bacteria."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "skin lipids",
+      "The fats that hold the cells of the top layer together, like mortar between bricks. Without them water escapes and the skin stings."
+    ],
+    [
+      "patch test",
+      "Applying a little of the product to a small spot, usually near the jawline or behind the ear, and checking after 24–48 hours that there is no redness, itching or swelling."
+    ],
+    [
+      "SPF50",
+      "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
+    ],
+    [
+      "isotretinoin (Roaccutane)",
+      "A strong acne medicine taken as tablets. It thins the skin, so no peels for six months after it."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "EU SCCNFP opinion on alpha-hydroxy acids (salon products up to 30%, pH 3.0)",
+      "url": "https://ec.europa.eu/health/archive/ph_risk/committees/sccp/documents/out121_en.pdf"
+    },
+    {
+      "title": "Kornhauser 2010, Hydroxy acids: PHA and bionic acids (PMC3047947)",
+      "url": "https://europepmc.org/article/PMC/PMC3047947"
+    },
+    {
+      "title": "Castillo & Keri 2018, Chemical peels in the treatment of acne (PMC6053170)",
+      "url": "https://europepmc.org/article/PMC/PMC6053170"
+    },
+    {
+      "title": "Indian Pigmentary Expert Group, melasma consensus (PMC5724304)",
+      "url": "https://europepmc.org/article/PMC/PMC5724304"
+    },
+    {
+      "title": "Khunger, Prevention of complications in chemical peeling (PMC3047741)",
+      "url": "https://europepmc.org/article/PMC/PMC3047741"
+    },
+    {
+      "title": "Dermalogica, Pro Power Peel training manual (contraindications, patch test, layers on neck and chest)",
+      "url": "https://education.dermalogica.co.uk/Content/docs/uk_pProPowerPeelTrainingManualp-07-01-2019.pdf"
+    }
+  ],
+  "purpose": "To build sensitive skin's tolerance to acids slowly, in three stages: PHA, lactic, then mandelic.",
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "40 minutes"
+    ],
+    [
+      "Depth",
+      "Very superficial"
+    ],
+    [
+      "Skin types",
+      "All skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No peel"
+    ],
+    [
+      "Frequency",
+      "6 treatments in three stages"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Moving on by the calendar",
+      "Move on only when the previous stage went calmly."
+    ],
+    [
+      "Skipping the patch test at a new stage",
+      "A patch test before every new stage."
+    ],
+    [
+      "A long time at the first treatment of a stage",
+      "At the first treatment of each stage: the manufacturer's shortest time."
+    ],
+    [
+      "Carrying on at the same stage after a reaction",
+      "Go back one stage."
+    ],
+    [
+      "Starting when the barrier is damaged",
+      "Skin that burns with water or cream: repair it first."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"We will move on as your skin allows, not by a timetable. Every stage that goes calmly is progress.\""
+    ],
+    [
+      "During",
+      "\"If there is heat or the stinging goes up, tell me. Better to stop early.\""
+    ],
+    [
+      "After",
+      "\"A rich cream morning and evening, and SPF50. Send me a message on day 2 and tell me how your skin is.\""
+    ]
+  ]
+}

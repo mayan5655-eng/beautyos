@@ -1,0 +1,323 @@
+{
+  "id": "06-26-retinol-seal",
+  "chapter": 6,
+  "chapterTitle": "Chemical peels",
+  "number": "6.26",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Cosmetic retinol finishing layer (seal)",
+  "subtitle": "After a gentle acid peel, you apply a layer of retinol at a cosmetic concentration and leave it on the skin. Retinol only, never retinoic acid.",
+  "tags": [
+    "Depth: very superficial",
+    "50 minutes",
+    "All skin tones, darker skin with care",
+    "Course: 4–6 treatments"
+  ],
+  "what": {
+    "text": "The form of vitamin A allowed in cosmetics is [[retinol]]. It speeds up skin renewal and improves texture and fine lines. Here it comes as a [[finishing layer (seal)]]: you apply it after a gentle acid peel, and it carries on working on the skin for several hours.",
+    "why": "<b>The limit:</b> only retinol at a cosmetic concentration, in a professional product made for this. In Europe, retinol in a face product is limited to 0.3% (expressed as retinol). By contrast, [[retinoic acid]] is a prescription medicine and is banned in cosmetics. Retinol peels at concentrations of several per cent belong to doctors."
+  },
+  "suits": [
+    "Uneven texture and fine lines",
+    "Dull skin with mild signs of sun damage",
+    "A client who already uses retinol at home without irritation",
+    "Oily to normal skin, Fitzpatrick I–III"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no peel. Offer a gentle classic facial until breastfeeding has finished",
+      "Planning a pregnancy in the coming months: vitamin A is not part of the treatment",
+      "Prescription retinoids or isotretinoin tablets for acne, now or in the last six months",
+      "Expected exposure to strong sun in the next two weeks",
+      "An active herpes sore (cold sore on the lip): do not treat until it has fully healed. If the client gets recurring cold sores, suggest she asks a doctor about prevention before a peel around the mouth, because the peel can trigger an outbreak",
+      "Open wounds, sunburn, inflammation or infection in the area (fungal infection, impetigo, warts)",
+      "Active eczema, psoriasis or dermatitis in the area",
+      "[[rosacea]] or skin that burns with creams",
+      "Waxing in the area in the last week, injections in the last week, or laser, a peel or microdermabrasion in the last two weeks",
+      "Skin that is tanned right now",
+      "LED treatment in the same session, unless the manufacturer approves the combination"
+    ],
+    "why": "<b>Why:</b> vitamin A is not suitable in pregnancy or when planning a pregnancy. Combined with a prescription retinoid, the skin gets too much. And retinol makes the skin more sensitive to the sun."
+  },
+  "adjust": {
+    "intro": "The key question: is the skin already used to retinol. Decide the group by the [[Fitzpatrick scale]] and retinol use at home. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Has never used retinol, dry or sensitive skin, or Fitzpatrick IV–VI.",
+      "m": "Uses retinol at home twice a week without irritation.",
+      "r": "Uses retinol at home almost every evening without irritation, oily and thick skin."
+    },
+    "rows": [
+      [
+        "Retinol at home beforehand",
+        "4 weeks, twice a week",
+        "Her existing routine",
+        "Her existing routine"
+      ],
+      [
+        "Stopping home retinol beforehand",
+        "7 days",
+        "5 days",
+        "3–5 days"
+      ],
+      [
+        "Patch test",
+        "For the acid and the retinol, 48 hours before",
+        "At the first treatment",
+        "At the first treatment"
+      ],
+      [
+        "The acid peel underneath",
+        "PHA or lactic, short time",
+        "Lactic or mandelic",
+        "According to the target, short time"
+      ],
+      [
+        "The retinol layer",
+        "Very thin, not on the neck",
+        "Thin, per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Time until washing off at home",
+        "The manufacturer's shortest",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "3 weeks",
+        "2–3 weeks"
+      ],
+      [
+        "Season",
+        "Autumn and winter only",
+        "Autumn and winter",
+        "Autumn and winter preferred"
+      ]
+    ],
+    "why": "<b>Why a gentle acid underneath:</b> the acid opens the way for the retinol. An acid that is too strong under a layer that stays on the skin for hours gives too much irritation."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the course",
+        "SPF50 every morning. A client who is new to retinol starts at home with a low concentration twice a week."
+      ],
+      [
+        "24–48 hours before",
+        "A [[patch test]] for the acid and for the retinol layer, on two separate spots."
+      ]
+    ],
+    "why": "<b>Why get used to retinol beforehand:</b> skin that has never met vitamin A reacts to it with dryness and peeling. Better for that to happen at home with a small amount than after a treatment."
+  },
+  "equipment": [
+    "A gentle professional acid product, up to 30% (according to the manufacturer's instructions)",
+    "A professional finishing layer with retinol at a cosmetic concentration, from the same system (according to the manufacturer's instructions)",
+    "Cleanser, a degreasing product, petroleum jelly, eye pads, brush, timer",
+    "Gloves, SPF50",
+    "A home wash-off instruction sheet"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "photo-consent"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and photos",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Ask directly about pregnancy, breastfeeding and pregnancy plans, and about prescription retinoids. Any yes: do not treat. Take a \"before\" photo in the same lighting at every treatment (with the {{form:photo-consent}}).",
+      "check": "The form is complete and signed, nothing on the \"when not to treat\" list applies, and the \"before\" photo has been taken. No pregnancy, breastfeeding, pregnancy plans or prescription retinoids.",
+      "stop": "Any yes to pregnancy, breastfeeding, pregnancy plans or prescription retinoids: do not treat."
+    },
+    {
+      "title": "Cleansing, degreasing and protection",
+      "text": "Cleanse, degrease and dry. Petroleum jelly on the sides of the nose, the corners of the mouth and the lip line, pads over the eyes.",
+      "illustration": "face-protect.svg",
+      "check": "The skin is clean and dry, and there is petroleum jelly and pads on the sensitive areas."
+    },
+    {
+      "title": "The acid peel",
+      "text": "One thin layer: forehead, nose and chin, then the cheeks. For the short time in the table.",
+      "illustration": "face-order.svg",
+      "check": "One thin layer, for the short time in the table."
+    },
+    {
+      "title": "Monitoring and removal",
+      "text": "Look and ask: \"How much does it sting, from 0 to 10?\". Stop at the time or at soft pink, and remove according to the manufacturer. Dry well.",
+      "illustration": "endpoint-scale.html",
+      "why": "<b>Rule:</b> if the acid gave strong pink or stinging above 6, do not apply retinol today. Finish with calming cream.",
+      "check": "Soft pink at most, and the skin is well dried after removal.",
+      "stop": "Strong pink or stinging above 6: no retinol today, finish with calming cream."
+    },
+    {
+      "title": "The retinol layer",
+      "text": "Wearing gloves, apply a thin, even layer to the face, according to the manufacturer. Not on the eyelids, not in the corners of the mouth and not on the sides of the nose.",
+      "why": "<b>Why not there:</b> the skin there is thin and retinol collects in the creases, which is where dryness and cracking appear.",
+      "check": "A thin, even layer, applied with gloves, not on the eyelids, the corners of the mouth or the sides of the nose."
+    },
+    {
+      "title": "Protection and instructions",
+      "text": "SPF50 over the layer. Give the client a sheet with the wash-off time and how to wash it off.",
+      "check": "SPF50 is over the layer, and the client has a sheet with the wash-off time."
+    }
+  ],
+  "after": {
+    "items": [
+      "Wash off the retinol at the time written down, with lukewarm water and a gentle cleanser",
+      "Do not go back to home retinol for 5–7 days, and until the peeling has finished",
+      "SPF50 every morning, and every two hours outdoors. Avoid direct sun for two weeks",
+      "48 hours: no sauna, strenuous exercise or hot water"
+    ],
+    "why": "<b>What to expect:</b> on days 2–5, fine peeling and dryness, mainly around the mouth and chin. This is expected with retinol. A simple moisturiser helps."
+  },
+  "doctor": "Redness, burning or swelling that does not pass within 48 hours, peeling with cracks that bleed, blisters, or a rash. Record it, photograph it and refer to a dermatologist.",
+  "series": {
+    "cards": [
+      [
+        "4–6 treatments",
+        "One every 3 weeks, in autumn and winter"
+      ],
+      [
+        "Step up slowly",
+        "First a longer time until washing off, within the manufacturer's range. The acid underneath stays gentle"
+      ]
+    ],
+    "why": "<b>Records you must keep:</b> acid and time, the retinol product, the wash-off time you set, and peeling in the days after."
+  },
+  "tip": "UK prerequisites: England plans to bring superficial chemical peels into its licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises. The scheme is not in force yet and has no start date, and a minimum client age of 18 has been proposed. Scotland, Wales and Northern Ireland have separate rules. Check the current position before you offer this peel. UK note: in the EU and Northern Ireland, cosmetic face products are limited to 0.3% retinol equivalent (retinol and retinyl esters); check the current rules in Great Britain before choosing a professional product. Retinoic acid (tretinoin) is prescription-only and has no place in this treatment. The peeling from retinol comes on days 2–5, not in the salon. Tell the client this beforehand, otherwise she will think something has gone wrong and stop the course.",
+  "glossary": [
+    [
+      "retinol",
+      "A form of vitamin A allowed in cosmetics. It speeds up skin renewal. In Europe it is limited to a low concentration on the face. Not to be used in pregnancy or breastfeeding."
+    ],
+    [
+      "finishing layer (seal)",
+      "A product applied at the end of the treatment and left on the skin, so that it keeps working at home. It is washed off according to the manufacturer's instructions."
+    ],
+    [
+      "retinoic acid (tretinoin)",
+      "A form of vitamin A that is a prescription-only medicine. It is banned in cosmetics, so it is not used in the salon."
+    ],
+    [
+      "rosacea",
+      "A chronic skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. Very sensitive to heat, acids and rubbing. The diagnosis is a doctor's."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "patch test",
+      "Applying a little of the product to a small spot, usually near the jawline or behind the ear, and checking after 24–48 hours that there is no redness, itching or swelling."
+    ],
+    [
+      "SPF50",
+      "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
+    ],
+    [
+      "isotretinoin (Roaccutane)",
+      "A strong acne medicine taken as tablets. It thins the skin, so no peels for six months after it."
+    ],
+    [
+      "retinoids",
+      "A general name for vitamin A derivatives, both cosmetic (retinol) and prescription medicines. They speed up renewal and make the skin more sensitive."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "EU Regulation 2024/996: retinol limits in cosmetics",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R0996"
+    },
+    {
+      "title": "AGES (Austria), specific ingredients in cosmetics: peels and retinoic acid",
+      "url": "https://www.ages.at/mensch/kosmetik/spezifische-inhaltsstoffe-in-kosmetik"
+    },
+    {
+      "title": "mesoestetic, mesopeel professional catalogue (layers, sessions, maintenance)",
+      "url": "https://cdn.shopify.com/s/files/1/1047/2716/files/KFPPEL0010_catalogo_mesopeel_PROF_EN_AF-compressed.pdf"
+    },
+    {
+      "title": "Surgical & Cosmetic Dermatology 2013, chemical peels review (PT)",
+      "url": "https://docs.bvsalud.org/biblioref/2016/10/2286/2013_58.pdf"
+    },
+    {
+      "title": "Retinol 4% / 10% peel trial (PMC12088482)",
+      "url": "https://europepmc.org/article/PMC/PMC12088482"
+    },
+    {
+      "title": "Dermalogica, Pro Power Peel training manual (contraindications, patch test, layers on neck and chest)",
+      "url": "https://education.dermalogica.co.uk/Content/docs/uk_pProPowerPeelTrainingManualp-07-01-2019.pdf"
+    },
+    {
+      "title": "Rhonda Allison, Progressive peel sheet (no visible peeling, stays on)",
+      "url": "https://cdn.shopify.com/s/files/1/0079/2828/3249/files/Perk_Me_Up_-_Progressive.pdf"
+    }
+  ],
+  "purpose": "To improve texture and fine lines with a gentle acid peel and a cosmetic retinol layer that stays on the skin.",
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "50 minutes"
+    ],
+    [
+      "Depth",
+      "Very superficial"
+    ],
+    [
+      "Skin types",
+      "All skin tones. Darker skin in the stricter column"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No peel"
+    ],
+    [
+      "Frequency",
+      "Every 3 weeks, 4–6 treatments"
+    ],
+    [
+      "Level",
+      "Experienced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Confusing retinol with retinoic acid",
+      "Retinol at a cosmetic concentration only, never retinoic acid."
+    ],
+    [
+      "Applying retinol after an acid that gave strong pink",
+      "Strong pink or stinging above 6: skip the retinol today."
+    ],
+    [
+      "Applying it in the corners of the mouth and on the sides of the nose",
+      "There the retinol collects in the creases and dries the skin. Skip them."
+    ],
+    [
+      "Not asking about pregnancy plans",
+      "Ask directly. Vitamin A is not part of the treatment when she is planning a pregnancy."
+    ],
+    [
+      "Giving wash-off instructions verbally",
+      "A sheet with the wash-off time and how to wash it off."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Are you pregnant, breastfeeding or planning a pregnancy in the coming months? With retinol I have to ask.\""
+    ],
+    [
+      "During",
+      "\"Now the retinol layer. It stays on your skin, and you wash it off at home at the time I have written down for you.\""
+    ],
+    [
+      "After",
+      "\"Over the next few days, dryness and fine peeling, mainly around the mouth, and that is expected. A simple moisturiser and SPF50 every morning.\""
+    ]
+  ]
+}

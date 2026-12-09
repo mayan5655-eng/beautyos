@@ -1,0 +1,276 @@
+{
+  "id": "06-41-post-peel-follow-up",
+  "chapter": 6,
+  "chapterTitle": "Chemical peels",
+  "number": "6.41",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Follow-up and calming visit after a peel",
+  "subtitle": "A short visit 3–7 days after a peel: check how the skin is healing, calm it and give it back its lipids. No acids, no extractions and no heat.",
+  "tags": [
+    "Monitoring",
+    "30 minutes",
+    "All skin tones",
+    "Day 3–7 after a peel"
+  ],
+  "what": {
+    "text": "In the days after a peel, the [[skin barrier]] rebuilds itself. A short follow-up visit lets you see the healing with your own eyes, care for the skin gently with [[skin lipids]] and calming ingredients, and catch early any sign that needs attention.",
+    "why": "<b>Why a visit and not just a message:</b> in a phone photo it is hard to see a mark that is starting, uneven peeling or an area that has not healed. And a client who comes in for a follow-up visit feels looked after, and stays for the course."
+  },
+  "suits": [
+    "After every client's first peel",
+    "After a peel on darker, sensitive or mark-prone skin",
+    "After any treatment with a stronger reaction than expected",
+    "A client who feels tightness or dryness in the days after"
+  ],
+  "contra": {
+    "items": [
+      "Blisters, weeping, wet crusting or signs of infection: do not treat, refer to a dermatologist",
+      "Acids, peels, scrubs, extractions, steam, devices and firm massage: not at this visit",
+      "Masks or serums with active ingredients (retinol, acidic vitamin C, acids)",
+      "Pregnancy and breastfeeding: no peel. Offer a gentle classic facial until breastfeeding has finished"
+    ],
+    "why": "<b>Why:</b> the skin is still in the middle of healing. Any irritation now makes it longer and raises the risk of a mark."
+  },
+  "adjust": {
+    "intro": "The column decides when the visit is and what you check. Decide it by the [[Fitzpatrick scale]] and by the strength of the peel that was done. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Fitzpatrick IV–VI, sensitive skin, a first peel, or a strong reaction at the treatment.",
+      "m": "Fitzpatrick I–III, a standard peel that went calmly.",
+      "r": "A regular client in a course, with no reactions."
+    },
+    "rows": [
+      [
+        "When the visit is",
+        "Day 3–4, and again on day 7 if needed",
+        "Day 5–7",
+        "Only if there is a reason"
+      ],
+      [
+        "Touch",
+        "Light touches only, no massage",
+        "Very light massage",
+        "Light massage"
+      ],
+      [
+        "Temperature",
+        "Cool mask",
+        "Mask at room temperature",
+        "Mask at room temperature"
+      ],
+      [
+        "Remaining peeling",
+        "Do not touch",
+        "Do not touch",
+        "Do not touch"
+      ],
+      [
+        "What you check",
+        "A mark starting, an uneven area, dryness",
+        "Peeling and dryness",
+        "Dryness"
+      ],
+      [
+        "Decision on the next treatment",
+        "Write it down: forward, stay or back",
+        "Write it down",
+        "Write it down"
+      ]
+    ],
+    "why": "<b>Why you do not touch the peeling:</b> the skin under the peeling is not ready yet. Removing it exposes skin that is too young to the air and the sun."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the visit",
+        "Read the peel records: what was done, what you saw, and what the client reported."
+      ],
+      [
+        "The client arrives",
+        "Without make-up if possible, and with SPF on from the morning."
+      ]
+    ],
+    "why": "<b>Why no make-up:</b> make-up hides exactly what you came to check."
+  },
+  "equipment": [
+    "A very gentle cleanser or alcohol-free toner",
+    "A calming mask with no active ingredients, or a damp sheet mask",
+    "A lipid-rich cream (ceramides, fatty acids), water spray",
+    "Mineral SPF 50, camera, record form"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "photo-consent"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and photos",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Update the form together and ask: how have the days been? Burning, itching, peeling, a mark? What have you applied at home? Take a \"before\" photo in the same lighting at every treatment (with the {{form:photo-consent}}).",
+      "check": "The form is complete and signed, nothing on the \"when not to treat\" list applies, and the \"before\" photo has been taken. The form has been updated, and you know what happened in the days after.",
+      "stop": "Blisters, weeping, wet crusting or signs of infection: do not treat, and refer to a dermatologist."
+    },
+    {
+      "title": "Look and photograph",
+      "text": "In good light: peeling (even or not), redness, dryness, a mark starting. Photograph in the same lighting as at the treatment.",
+      "why": "<b>Why photograph:</b> a mark that is starting is easy to miss by eye. In a photo next to the treatment photo it stands out.",
+      "check": "Peeling, redness, dryness and a mark starting, photographed in the same lighting as at the treatment.",
+      "stop": "A mark starting, or a white or grey area that has not returned to its normal colour: record it and refer to a dermatologist."
+    },
+    {
+      "title": "Very gentle cleansing",
+      "text": "Gentle cleanser or toner with light touches, no rubbing. Pat dry.",
+      "check": "Cleansing with light touches, no rubbing, and patted dry."
+    },
+    {
+      "title": "Calming mask",
+      "text": "A calming mask with no active ingredients, according to the column, 10–15 minutes. Use this time to explain what you saw.",
+      "check": "A calming mask with no active ingredients, according to the column."
+    },
+    {
+      "title": "Restoring lipids",
+      "text": "A lipid-rich cream, with light touches or a very light massage, according to the column. Without pulling the skin.",
+      "why": "<b>Why lipids:</b> after a peel, the barrier loses lipids quickly. Putting them back shortens the feeling of tightness and the healing.",
+      "check": "Rich cream with light touches or a very light massage, without pulling the skin."
+    },
+    {
+      "title": "Protection, decision and records",
+      "text": "Mineral SPF 50. Write down what you saw and the decision for the next treatment.",
+      "check": "Mineral SPF 50, and the decision for the next treatment is written down."
+    }
+  ],
+  "after": {
+    "items": [
+      "Carry on with a gentle cleanser and a rich cream until the peeling has finished",
+      "No acids, retinol or home exfoliation until fully healed",
+      "SPF 50 every morning, and every two hours outdoors",
+      "Do not peel the skin off. A mark that is darkening: the client sends you a photo"
+    ],
+    "why": "<b>What to expect:</b> for most clients the skin feels calm and less tight the same day, and the peeling finishes by itself over the next few days."
+  },
+  "doctor": "Blisters, weeping, wet crusting, local heat or pain that is getting worse (suspected infection), a white or grey area that has not returned to its normal colour, or redness that is still strong on day 7. Record it, photograph it and refer to a dermatologist.",
+  "series": {
+    "cards": [
+      [
+        "When",
+        "After the first peel, and after any treatment with a reaction"
+      ],
+      [
+        "In a course",
+        "It can be built in as a fixed part of the course price"
+      ]
+    ],
+    "why": "<b>Records you must keep:</b> a photo, what you saw, what you did, and the decision for the next treatment."
+  },
+  "tip": "The follow-up visit is where you learn the most about the client's skin. What you see on day 4 tells you more about the next treatment than what you saw during the peel.",
+  "glossary": [
+    [
+      "skin barrier",
+      "The top layer of the skin and the lipids in it. It keeps moisture in and irritants out. When it is damaged the skin is sensitive, dry and stings."
+    ],
+    [
+      "skin lipids",
+      "The fats that hold the cells of the top layer together, like mortar between bricks. Without them water escapes and the skin stings."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "SPF 50",
+      "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
+    ],
+    [
+      "PIH",
+      "A dark mark left after inflammation or irritation of the skin, for example after a spot or a peel that was too strong. Most common on darker skin."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Dermalogica, How to take care of your skin after a peel",
+      "url": "https://pro.dermalogica.com/wp-content/uploads/2021/02/how-to-take-care-of-your-skin-after-a-peel.pdf"
+    },
+    {
+      "title": "Rhonda Allison, Important peel guidelines (client pre and post rules)",
+      "url": "https://cdn.shopify.com/s/files/1/0079/2828/3249/files/Important_Peel_Guidelines_Reminders.pdf"
+    },
+    {
+      "title": "Khunger, Prevention of complications in chemical peeling (PMC3047741)",
+      "url": "https://europepmc.org/article/PMC/PMC3047741"
+    },
+    {
+      "title": "DermNet NZ, Chemical peels",
+      "url": "https://dermnetnz.org/topics/chemical-peels"
+    },
+    {
+      "title": "Dermalogica, Pro Power Peel training manual (contraindications, patch test, layers on neck and chest)",
+      "url": "https://education.dermalogica.co.uk/Content/docs/uk_pProPowerPeelTrainingManualp-07-01-2019.pdf"
+    }
+  ],
+  "purpose": "To check how the skin is healing a few days after a peel, calm it and give it back its lipids.",
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "30 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface, calming only"
+    ],
+    [
+      "Skin types",
+      "All skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No peel"
+    ],
+    [
+      "Frequency",
+      "Day 3–7 after a peel"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Peeling off the remaining flakes",
+      "Do not touch the peeling, in any column."
+    ],
+    [
+      "Adding \"a little something active\"",
+      "At this visit, no acids, retinol or acidic vitamin C."
+    ],
+    [
+      "Not taking a photo",
+      "A mark that is starting is easy to miss by eye, and stands out in a photo next to the treatment photo."
+    ],
+    [
+      "A normal massage",
+      "Only light touches or a very light massage, according to the column."
+    ],
+    [
+      "Not writing down a decision for the next treatment",
+      "Write down what you saw and whether you move forward, stay or go back."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Tell me how the days have been: burning, itching, peeling, a mark? And what have you applied at home?\""
+    ],
+    [
+      "During",
+      "\"This is a calming mask only, with no active ingredients at all. You can relax.\""
+    ],
+    [
+      "After",
+      "\"Carry on with a gentle cleanser and a rich cream until the peeling has finished. If a mark gets darker, send me a photo.\""
+    ]
+  ]
+}

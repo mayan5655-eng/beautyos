@@ -1,0 +1,318 @@
+{
+  "id": "06-36-neck-single-layer",
+  "chapter": 6,
+  "chapterTitle": "Chemical peels",
+  "number": "6.36",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Single-layer neck peel",
+  "subtitle": "A peel for texture and tone on the neck: one layer only, a shorter time than on the face, and a gentle product. The skin here is thin and scars easily.",
+  "tags": [
+    "Depth: very superficial",
+    "30 minutes (or an add-on to a facial)",
+    "All skin tones",
+    "Course: 4–6 treatments"
+  ],
+  "what": {
+    "text": "The skin on the neck is thinner than on the face, has fewer oil glands and heals more slowly. So it reacts to acid faster and more strongly, and after damage it tends to leave a scar or a mark. A gentle peel, such as [[lactic acid]], [[mandelic acid]] or [[PHA]], in one layer and for a short time, aims to improve texture and tone with the care that thin skin needs.",
+    "why": "<b>The fixed rule:</b> on the neck always one layer, and a shorter time than on the face, even when the face gets more. This rule comes up again and again with professional peel manufacturers."
+  },
+  "suits": [
+    "Uneven texture and fine lines on the neck",
+    "Uneven tone on the neck that does not match the face",
+    "An add-on to a facial peel, so the neck does not lag behind",
+    "Mild sun spots on the side of the neck"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no peel. Offer a gentle classic facial until breastfeeding has finished",
+      "A glycolic or strong BHA peel: not on the neck. Gentle acids only",
+      "Irritation from perfume or jewellery, eczema on the neck",
+      "A tendency to raised scars ([[keloids]])",
+      "Moles or lesions on the neck that are changing: refer to a doctor to have them checked",
+      "Isotretinoin tablets for acne in the last six months. They thin the skin a great deal",
+      "If the neck is done together with a facial peel and there is an active herpes sore (cold sore on the lip): do not treat until it has fully healed",
+      "Open wounds, sunburn, inflammation or infection in the area (fungal infection, impetigo, warts)",
+      "Waxing in the area in the last week, injections in the last week, or laser, a peel or microdermabrasion in the last two weeks",
+      "Vitamin A creams (retinol or a prescription cream) in the last week, and on darker skin in the last two weeks. They already exfoliate the skin by themselves",
+      "Skin that is tanned right now, or a sunny holiday in the next two weeks"
+    ],
+    "why": "<b>Why:</b> the neck reacts more strongly than the face, and damage there stays visible for a long time. Anything that weakens the skin here is a reason to postpone."
+  },
+  "adjust": {
+    "intro": "On the neck every column is more cautious than on the face. Decide the group by the [[Fitzpatrick scale]] and by how the neck reacted to previous treatments. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Fitzpatrick IV–VI, very thin skin, or a tendency to marks after irritation. A tendency to raised scars (keloids): do not treat.",
+      "m": "Fitzpatrick I–III, normal neck skin.",
+      "r": "Relatively thick neck skin that has already had a peel with no reaction."
+    },
+    "rows": [
+      [
+        "Acid",
+        "PHA or mandelic",
+        "Lactic or mandelic",
+        "Lactic or mandelic"
+      ],
+      [
+        "Patch test",
+        "On the side of the neck, 48 hours before",
+        "On the side of the neck, at the first treatment",
+        "On the side of the neck, at the first treatment"
+      ],
+      [
+        "Stopping retinol beforehand",
+        "14 days",
+        "7 days",
+        "7 days"
+      ],
+      [
+        "Layers",
+        "One",
+        "One",
+        "One"
+      ],
+      [
+        "Time",
+        "The manufacturer's shortest, and stop before any pink",
+        "The manufacturer's shortest",
+        "Up to the middle of the manufacturer's range"
+      ],
+      [
+        "Endpoint",
+        "By the clock, before any pink",
+        "By the clock, or the first pink",
+        "By the clock, or the first pink"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "3 weeks",
+        "2–3 weeks"
+      ],
+      [
+        "Season",
+        "Autumn and winter",
+        "Autumn and winter",
+        "Autumn and winter preferred"
+      ]
+    ],
+    "why": "<b>Why only one layer even in the less strict column:</b> the thickness of neck skin does not vary much between clients. Even a \"thick\" neck is thinner than an ordinary face."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the treatment",
+        "SPF 50 on the neck every morning, not only on the face. No perfume on the neck for a week before."
+      ],
+      [
+        "Patch test",
+        "A [[patch test]] on the side of the neck, below the ear: in the stricter column 48 hours before, in the other columns at the start of the first treatment."
+      ]
+    ],
+    "why": "<b>Why no perfume:</b> perfume on the neck irritates and increases sensitivity to the sun, and on skin that has had acid it can leave a mark."
+  },
+  "equipment": [
+    "Ready-to-use gentle professional product: PHA, lactic or mandelic, up to 30% (according to the manufacturer's instructions)",
+    "Gentle cleanser, a gentle degreasing product",
+    "Brush, a separate timer for the neck",
+    "Towel to cover clothing, cold compresses, calming cream, SPF 50"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "photo-consent"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and photos",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Ask about perfume, jewellery and irritation on the neck. Check moles and lesions. Take a \"before\" photo in the same lighting at every treatment (with the {{form:photo-consent}}).",
+      "check": "The form is complete and signed, nothing on the \"when not to treat\" list applies, and the \"before\" photo has been taken. There is no irritation from perfume or jewellery, and the moles have been checked.",
+      "stop": "A mole or lesion on the neck that is changing: do not treat it, and refer to a doctor. Eczema or irritation: no treatment today."
+    },
+    {
+      "title": "Position and access",
+      "text": "The client lies with her chin raised slightly. Remove jewellery and cover clothing with a towel.",
+      "why": "<b>Why the chin is raised:</b> acid pools in the creases of the neck. Skin that is stretched out gives an even application.",
+      "check": "The chin is raised slightly, there is no jewellery, and clothing is covered."
+    },
+    {
+      "title": "Cleansing and degreasing",
+      "text": "Cleanse gently, degrease with a single pass and pat dry.",
+      "check": "A single degreasing pass, and patted dry."
+    },
+    {
+      "title": "Application: one layer",
+      "text": "If this is together with a facial peel: the neck always comes last, with a separate timer. Apply from the bottom upwards, one thin layer, and not into deep creases.",
+      "illustration": "face-order.svg",
+      "why": "<b>Why a separate timer:</b> if the neck gets the face's time, it gets too much.",
+      "check": "One thin layer from the bottom upwards, not into deep creases, with a separate timer."
+    },
+    {
+      "title": "Monitoring",
+      "text": "Watch the neck the whole time and ask about stinging.",
+      "illustration": "endpoint-scale.html",
+      "why": "<b>Rule:</b> on the neck you stop early. The first pink, stinging above 5 on a 0–10 scale (ask the client: 0 is no stinging, 10 is the strongest possible) or a white spot (the skin turns white in one place, professionally called [[whitening (frost)]]: a sign the acid has gone too deep): remove at once.",
+      "check": "The neck the whole time, and the stinging score.",
+      "stop": "The first pink, stinging above 5 or a white spot: remove at once."
+    },
+    {
+      "title": "Removal and protection",
+      "text": "Remove according to the manufacturer ([[neutralising]] or rinsing) with cool water, then a cold compress, calming cream and SPF 50.",
+      "check": "Cold compress, calming cream and SPF 50."
+    }
+  ],
+  "after": {
+    "items": [
+      "48 hours: no sauna, strenuous exercise, hot water, perfume or tight collars",
+      "No acids or retinol on the neck for 7 days",
+      "SPF 50 on the neck every morning, and every two hours outdoors",
+      "No picking and no scratching"
+    ],
+    "why": "<b>What to expect:</b> slight pink that passes within hours, with no peeling or very gentle peeling. The texture improves slowly, over the course."
+  },
+  "doctor": "Blisters, crusting, burning that has not passed within 24 hours, a dark mark that keeps getting stronger, or an area that thickens or becomes raised. Record it, photograph it and refer to a dermatologist.",
+  "series": {
+    "cards": [
+      [
+        "4–6 treatments",
+        "One every 3 weeks, on its own or together with the face"
+      ],
+      [
+        "Even when the face steps up",
+        "The neck stays at one layer and a short time"
+      ]
+    ],
+    "why": "<b>Records you must keep:</b> acid, time on the neck separately from the face, and reaction."
+  },
+  "tip": "UK prerequisites: England plans to bring superficial chemical peels into its licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises. The scheme is not in force yet and has no start date, and a minimum client age of 18 has been proposed. Scotland, Wales and Northern Ireland have separate rules. Check the current position before you offer this peel. When you do the face and neck in the same treatment, run two timers in two colours. The common mistake on the neck is not the acid, but one clock for two areas.",
+  "glossary": [
+    [
+      "lactic acid",
+      "A milk acid from the AHA group. Gentle, it binds moisture to the skin and slows down pigment production."
+    ],
+    [
+      "mandelic acid",
+      "An AHA with a large molecule, originally from bitter almonds. It penetrates slowly and evenly, irritates less and works against acne bacteria."
+    ],
+    [
+      "PHA (polyhydroxy acids)",
+      "Acids with a very large molecule, such as gluconolactone. They penetrate slowly, hardly irritate, and also bind moisture and protect against oxidation."
+    ],
+    [
+      "keloids",
+      "Scars that keep growing and stand up above the skin. Anyone prone to them needs to be careful about any injury to the skin."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "patch test",
+      "Applying a little of the product to a small spot, usually near the jawline or behind the ear, and checking after 24–48 hours that there is no redness, itching or swelling."
+    ],
+    [
+      "neutralising",
+      "Stopping the acid working with an alkaline solution or with water, according to the manufacturer's instructions."
+    ],
+    [
+      "SPF 50",
+      "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
+    ],
+    [
+      "isotretinoin (Roaccutane)",
+      "A strong acne medicine taken as tablets. It thins the skin, so no peels for six months after it."
+    ],
+    [
+      "whitening (frost)",
+      "The skin turns white in one place during a peel: a sign the acid has gone too deep. In beauty therapy this is never the goal: you see white, you stop and remove the acid."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Image Skincare, Peel protocols (order, gradual time, one layer on the neck)",
+      "url": "https://cdn.shopify.com/s/files/1/0104/2852/files/PEEL-PROTOCOLS-201009.pdf"
+    },
+    {
+      "title": "Image Skincare, General protocols (neck and décolleté)",
+      "url": "https://cdn.shopify.com/s/files/1/0104/2852/files/PROTOCOLS-210618.pdf"
+    },
+    {
+      "title": "Dermalogica, Pro Power Peel training manual (contraindications, patch test, layers on neck and chest)",
+      "url": "https://education.dermalogica.co.uk/Content/docs/uk_pProPowerPeelTrainingManualp-07-01-2019.pdf"
+    },
+    {
+      "title": "Castillo & Keri 2018, Chemical peels in the treatment of acne (PMC6053170)",
+      "url": "https://europepmc.org/article/PMC/PMC6053170"
+    },
+    {
+      "title": "EU SCCNFP opinion on alpha-hydroxy acids (salon products up to 30%, pH 3.0)",
+      "url": "https://ec.europa.eu/health/archive/ph_risk/committees/sccp/documents/out121_en.pdf"
+    }
+  ],
+  "purpose": "To improve texture and tone on the neck with one gentle layer, for a shorter time than on the face.",
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "30 minutes, or an add-on to a facial"
+    ],
+    [
+      "Depth",
+      "Very superficial"
+    ],
+    [
+      "Skin types",
+      "All skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No peel"
+    ],
+    [
+      "Frequency",
+      "Every 3 weeks, 4–6 treatments"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Giving the neck the face's time",
+      "A separate timer for the neck, and the neck always comes last."
+    ],
+    [
+      "A second layer on the neck",
+      "Only one layer on the neck, even when the face steps up."
+    ],
+    [
+      "Applying into deep creases",
+      "The chin is raised, and you do not apply into the creases."
+    ],
+    [
+      "Glycolic acid or strong BHA on the neck",
+      "Gentle acids only."
+    ],
+    [
+      "Leaving jewellery on",
+      "Remove jewellery and cover clothing."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"The skin on the neck is thin, so we will work gently and for a shorter time than on the face.\""
+    ],
+    [
+      "During",
+      "\"If you feel stinging on your neck, tell me straight away. Here we stop early.\""
+    ],
+    [
+      "After",
+      "\"Two days with no perfume on your neck and no tight collar. SPF 50 on your neck too, every morning.\""
+    ]
+  ]
+}
