@@ -1,0 +1,294 @@
+{
+  "id": "08-29-dermaplaning-classic",
+  "chapter": 8,
+  "chapterTitle": "Devices: hydrodermabrasion, microdermabrasion, ultrasonic and dermaplaning",
+  "number": "8.29",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Classic dermaplaning",
+  "subtitle": "A sterile single-use blade held at a low, steady angle that scrapes away dead cells and fine facial hair. The skin comes out smooth, and make-up sits well on it.",
+  "tags": [
+    "Depth: superficial",
+    "45 minutes",
+    "All skin tones",
+    "Every 4 weeks"
+  ],
+  "purpose": "To smooth the skin and remove fine facial hair, for glow and a smooth base for make-up.",
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Superficial"
+    ],
+    [
+      "Skin types",
+      "Dull, fine facial hair"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "Every 4 weeks"
+    ],
+    [
+      "Level",
+      "Advanced, with training"
+    ]
+  ],
+  "what": {
+    "text": "In [[dermaplaning]] you scrape the surface of the skin with a sterile blade with a rounded tip. The blade removes dead cells and [[vellus hair]]. A laboratory study showed that it removes the top layer and also part of the living layer beneath it, and that whatever you apply afterwards penetrates much more.",
+    "why": "<b>What this means in practice:</b> the skin is smooth and glowing straight away. But it is also more exposed than it looks, so after the blade you apply only gentle products with no fragrance. Under the hygiene specification this book follows (1.16), scraping with a blade counts as skin penetration: in the salon only, with gloves and a sterile single-use blade."
+  },
+  "suits": [
+    "Dull skin with dead cells",
+    "Fine facial hair that gets in the way of make-up",
+    "Uneven texture",
+    "Before an event (a few days before)"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no dermaplaning. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Inflamed acne, eczema or dermatitis in the area",
+      "Isotretinoin tablets for acne now or in the last six months: the skin is thin and injured easily",
+      "An active herpes sore (cold sore on the lip), an open wound, sunburn, a rash or an infection in the area",
+      "A mole or spot that has changed, bleeds or does not heal: do not treat, refer to a doctor",
+      "Uncontrolled diabetes",
+      "Blood-thinning medicines: a small nick will bleed more",
+      "Retinol in the last 5 days, or waxing, threading or sugaring in the last week",
+      "Skin with [[rosacea]], or very sensitive skin"
+    ],
+    "why": "<b>Why:</b> the blade scrapes away the top layer and sometimes a little beneath it. On skin that is inflamed, thin or bleeds easily, it causes injury. Under the hygiene specification this book follows (1.16), scraping with a blade counts as skin penetration. In pregnancy and breastfeeding the skin reacts more strongly and tends to pigment, and under this book's rules no device treatments are done then.",
+    "adapt": [
+      "Fitzpatrick IV–VI: allowed, in the stricter column",
+      "Dark, coarse facial hair: the blade is not suitable for it, work around it or refer for hair removal",
+      "Recurrent herpes: advise her to talk to a doctor about prevention before a treatment around the mouth"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide which group the client belongs to by the [[Fitzpatrick scale]], the thickness of her skin, its sensitivity and what came up in the consultation. When in doubt, work in the stricter column. The angle and technique always follow your training.",
+    "who": {
+      "s": "Thin skin, Fitzpatrick IV–VI with marks, a client new to the blade.",
+      "m": "Normal or combination skin.",
+      "r": "Thick skin that has already had dermaplaning with no reaction."
+    },
+    "rows": [
+      [
+        "No retinol or acids beforehand",
+        "7 days",
+        "5 days",
+        "5 days"
+      ],
+      [
+        "Waxing or threading beforehand",
+        "2 weeks",
+        "1–2 weeks",
+        "1 week"
+      ],
+      [
+        "Areas",
+        "Cheeks and jawline only",
+        "The whole face except the eyes and lips",
+        "The whole face except the eyes and lips"
+      ],
+      [
+        "Strokes per area",
+        "One pass",
+        "One pass, and a second only where hair is left",
+        "Up to 2"
+      ],
+      [
+        "When to stop",
+        "First pink",
+        "First pink",
+        "First pink"
+      ],
+      [
+        "Interval",
+        "4–6 weeks",
+        "4 weeks",
+        "4 weeks"
+      ],
+      [
+        "After",
+        "No acids for 72 hours",
+        "No acids for 48 hours",
+        "No acids for 48 hours"
+      ]
+    ],
+    "why": "<b>Why:</b> the blade takes off more than it seems, and whatever you apply afterwards penetrates much more. On thin or darker skin this means a higher risk of irritation and of a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "1–2 weeks before",
+        "No facial waxing, threading or sugaring. No retinol for 5–7 days following the column in the adjustment table, and no home peels for 3–5 days."
+      ],
+      [
+        "Before the treatment",
+        "A sterile single-use blade in a sealed pack, and a [[sharps container]] by the couch."
+      ]
+    ],
+    "why": "<b>Why:</b> waxing and threading also take off the top layer. The two together irritate too much. A blade opened in advance is no longer sterile."
+  },
+  "equipment": [
+    "A clean, disinfected handle, sterile single-use blades in sealed packs",
+    "A [[sharps container]] by the couch",
+    "Gloves, cleanser, degreasing product, eye pads",
+    "Sterile gauze, skin antiseptic",
+    "Fragrance-free calming serum, SPF 50"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "devices"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and skin analysis",
+      "text": "The client fills in the {{form:general}} and the {{form:devices}}. You fill in the {{form:skin-assessment}}, you go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Ask exactly when she last had waxing, threading, retinol and peels.",
+      "why": "<b>Why every time:</b> medicines, pregnancy and recent treatments change from visit to visit. Most problems happen because nobody asked.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the list applies, or the client is not sure whether she is pregnant: no treatment today."
+    },
+    {
+      "title": "Protection and cleansing",
+      "text": "Contact lenses out, jewellery and earrings off, hair tied back. Damp pads over the eyes. Remove make-up and cleanse twice.",
+      "illustration": "face-protect.svg",
+      "why": "<b>Why:</b> the eyes are the easiest area to injure in a device treatment. Jewellery gets in the way of movement, and with electrical devices it also conducts.",
+      "check": "The eyes are covered, and the skin is clean with no make-up."
+    },
+    {
+      "title": "Degreasing and drying completely",
+      "text": "Degrease and dry completely. If the manufacturer recommends it, a drop of a thin glide oil. The client lies still, without talking.",
+      "why": "<b>Why dry:</b> on damp or oily skin the blade glides unevenly. A client who talks moves her cheeks, and that is the moment nicks happen.",
+      "check": "The skin is dry and clean, and the client is relaxed and quiet."
+    },
+    {
+      "title": "Scraping with the blade",
+      "text": "Put on gloves and fit a new blade to the handle. One hand stretches the skin well. Hold the blade at a low, steady angle, following your training, and make short strokes in the opposite direction to the stretching hand, as you learnt in training, area by area, with a small overlap. Work around moles, bumps, spots and coarse hair.",
+      "illustration": "device-stretch.svg",
+      "why": "<b>Why a low, steady angle:</b> a high angle turns the blade into a knife that cuts. Good stretching is what prevents a nick.",
+      "check": "Fine hair and dead cells collect on the blade, and the skin is smooth.",
+      "stop": "A nick, bleeding, or the client moves: stop at once. A nick: press with clean gauze, apply antiseptic and record it."
+    },
+    {
+      "title": "Checking the skin",
+      "text": "Run your hand over the area: smooth? Look: pink? Check that there are no nicks.",
+      "why": "<b>Why not another pass:</b> the blade takes off more than it seems. A second pass over the whole face is the quickest route to irritation.",
+      "check": "The skin is smooth, pink at most.",
+      "stop": "Strong pinkness or burning: finish, and apply a cool compress."
+    },
+    {
+      "title": "Finish and protection",
+      "text": "Fragrance-free calming serum, followed by calming moisturiser and SPF 50. The client does not leave the salon without protection.",
+      "why": "<b>Why in winter too:</b> after exfoliation the protective layer is thinner, and sun in the first few days raises the risk of pigmentation.",
+      "check": "The skin is calm, pink at most, and protected. The client knows what to do at home."
+    },
+    {
+      "title": "Cleaning the device and records",
+      "text": "The blade goes straight into the [[sharps container]], without recapping and without cleaning. The handle is cleaned and has [[disinfection]] following the manufacturer. Record in the client file: the areas, the number of strokes per area, any nicks and what you did, and how the skin reacted.",
+      "why": "<b>Why straight away:</b> a used blade is sharp, contaminated waste. Under the hygiene specification this book follows (1.16), an instrument that has penetrated the skin is never reused.",
+      "check": "Single-use items are in the bin, reusable parts have been cleaned, and the file is up to date."
+    }
+  ],
+  "mistakes": [
+    [
+      "A high angle",
+      "A low, steady angle, following your training."
+    ],
+    [
+      "Weak stretching",
+      "Good stretching prevents nicks."
+    ],
+    [
+      "Recapping the blade",
+      "Straight into the [[sharps container]]."
+    ],
+    [
+      "Acid or retinol the same evening",
+      "Only gentle products with no fragrance."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"You will feel something like gentle scraping. It is important that you do not talk or move your face while I use the blade.\""
+    ],
+    [
+      "During",
+      "\"One more area. Are you all right?\""
+    ],
+    [
+      "After",
+      "\"The hair will grow back just as it was. No acids for a few days, as I wrote down for you, and sunscreen every morning.\""
+    ]
+  ],
+  "after": {
+    "items": [
+      "24 hours: no heavy make-up, sauna, swimming pool or hard exercise",
+      "No retinol, acids or home peels: for the number of days your beauty therapist wrote down for you",
+      "SPF 50 every day, and every two hours outdoors",
+      "48 hours: only gentle products with no fragrance, because the skin absorbs more",
+      "A simple moisturiser twice a day"
+    ],
+    "why": "<b>What to expect:</b> light pinkness that fades within a few hours, and sometimes a feeling of tightness for up to three days. Peeling should not appear. If there is peeling, the treatment was too strong, and next time you lower the intensity."
+  },
+  "doctor": "Bruising, blisters, open sores, redness or swelling that does not go down after 48–72 hours, a new dark mark in the weeks after, or signs of infection (local heat, pus, pain that is getting worse): record it, take a photo and refer to a doctor. A nick that does not stop bleeding with pressure, or small spots around the hair follicles (folliculitis) that do not settle: refer to a doctor too.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 4 weeks, a course of 3–6 treatments."
+      ],
+      [
+        "Records",
+        "Areas, number of strokes, any nicks (and what you did), and how the skin reacted."
+      ]
+    ],
+    "why": "<b>Records you must keep at every treatment:</b> the device, the tip or solutions, the settings you chose following the manufacturer, the number of passes and how the skin reacted."
+  },
+  "tip": "Ask the client not to talk while you use the blade, and tell her why. A client who understands she is protecting herself is happy to stay quiet.",
+  "glossary": [
+    [
+      "dermaplaning",
+      "Exfoliation with a sterile single-use blade that scrapes away dead cells and fine facial hair at a low angle."
+    ],
+    [
+      "vellus hair",
+      "Fine, light, short hair that covers the face. Also called peach fuzz."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. The skin reacts strongly to heat, rubbing and suction."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "PIH",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ],
+    [
+      "sharps container",
+      "A rigid, closed box for sharp waste such as blades. Never throw a blade into an ordinary bin."
+    ],
+    [
+      "disinfection",
+      "Killing most of the bacteria on an instrument with a suitable product or with heat. Suitable for instruments that touch intact skin."
+    ]
+  ],
+  "sources": [
+    "California Board of Barbering and Cosmetology notice on dermaplaning (2022): preparation, hygiene and blade disposal",
+    "Dermaplaning guide from an international skincare company (background research, no wording copied)",
+    "Laboratory study on removal of the top layer and on product penetration after dermaplaning",
+    "Ministry of Health uniform specification (Israel, 2021): scraping and shaving count as skin penetration"
+  ],
+  "reviewed": null
+}

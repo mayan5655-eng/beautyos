@@ -15,3 +15,5 @@
 - 6.41: a follow-up visit with no acid still lists "pregnancy and breastfeeding: no peel" in contraindications and the glance box.
 - Chapter 7 pregnancy rules are uneven: enzymes (7.1-7.5, 7.7) allowed after a conversation, standalone roll-off gommage (7.8) not (although gommage inside 3.1 is), brush, herbal and spicules (7.9-7.12) postponed.
 - 8.10: table intervals by column are 3-4, 2-3 and 2 weeks, but the series card and glance say every 2-3 weeks.
+- 8.19-8.23: acids after treatment disagree: table "After" row says 24 h (48 h stricter), aftercare says 3-5 days, "say" lines say tomorrow (8.19) vs three to five days (8.21, 8.22).
+- 8.23: subtitle and script say twenty minutes, tags and glance say 20-30 minutes.

@@ -239,3 +239,17 @@ All twelve are uk_scope `ok`, so none has a "UK prerequisites" paragraph.
 - 8.5 contraindications (heart, kidney or thyroid disease, cancer, thrombosis) are translated as written. They match general lymphatic drainage cautions, but they have no UK citation.
 - Season rows are kept as written: 7.13 "Autumn and winter only" in the stricter column, and 8.8 "Autumn and winter, and only with daily SPF".
 - No Hebrew self-contradictions found. One small mismatch: 8.10's table gives a different interval for each column (3–4, 2–3 and 2 weeks), but the series card and the at-a-glance box say "every 2–3 weeks".
+
+# UK reviewer notes: protocols 8.12–8.23
+
+- 8.16 (microdermabrasion plus gentle acid, uk_scope `licence`): `tip` opens with "UK prerequisites:" (superficial chemical peels, including the acid stage of this combined treatment, proposed for England's licensing scheme; not in force, no start date; 18+ proposed; devolved nations differ).
+- 8.20 (capsule plus ultrasound, `ok` with a low-confidence note): `tip` opens with a "UK note:" that the 2023 proposals describe ultrasound used to push product into the skin as no-needle mesotherapy (on the proposed licensing list), so check the current position if the ultrasound stage is used to infuse a product. The protocol's purpose line does mention serum absorption; please confirm the scope tag.
+- 8.21 `prep.why` (same string reused in 8.22 and 8.23 via the same Hebrew): the Hebrew cites the Israeli Ministry of Health for intermediate-level disinfection of the scrubber blade. Body text now reads "under the hygiene specification this book follows (1.16)". The Israeli source stays in `sources`, marked (Israel).
+- 8.19 and 8.20 sources: "User guide from a manufacturer (Israel)" for the capsule and gel device is kept and marked (Israel), not named.
+- 8.18 and 8.21–8.23 sources: the Italian decree on devices permitted for beauty therapists (2015) is kept, marked (Italy). It is not a UK rule.
+- 8.19–8.23: Hebrew inconsistency on acids after treatment. The adjustment table's "After" row says no acids for 24 hours (48 in the stricter column), while the aftercare list says no retinol, acids or home exfoliation for 3–5 days (8.19 and 8.20 "say" also says "no acids tomorrow"; 8.21 and 8.22 say three to five days). Translated as written; please pick one rule.
+- 8.23: subtitle and script say a twenty-minute treatment; tags and the at-a-glance time say 20–30 minutes. Translated as written.
+- 8.13 and 8.16 keep the Hebrew season row ("Autumn to winter only" etc.) as written, per the guide.
+- 8.13 `steps.0` asks whether marks followed pregnancy or "the contraceptive pill"; 8.13 refers melasma to a dermatologist (no UK route added).
+- 8.18: metal dental fillings or a bridge are treated as "stricter column only, or no galvanic", while heart disease, uncontrolled blood pressure and epilepsy are "no current". These are the book's own conservative rules, not cited regulations.
+- New glossary labels in this batch: water-based serum (8.15), galvanic, iontophoresis, passive electrode (8.18), capsule (8.19, 8.20), ultrasonic scrubber (8.21–8.23). Spatula is used for the scrubber blade in client-facing lines, matching chapter 8 usage.
