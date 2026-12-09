@@ -57,7 +57,7 @@ const minis = (cards) => `<div class="grid2">${cards.map(([a, b]) => `<div class
 const LV = { s: L('מחמיר'), m: L('רגיל'), r: L('פחות מחמיר') };
 const adjust = (a, risk) => `<p>${t(a.intro)}</p>${risk ? '' : ill('fitz-scale.html')}<div class="grp">${['s', 'm', 'r'].map((k) => `<div class="${k}"><b>${LV[k]}:</b> ${t(a.who[k])}</div>`).join('')}</div>`
   + `<table class="adj"><tr><th class="p"></th>${['s', 'm', 'r'].map((k) => `<th class="${k}">${LV[k]}</th>`).join('')}</tr>`
-  + a.rows.map(([p, ...v]) => `<tr><td class="p">${EN ? t(p) : p}</td>${v.map((x, i) => `<td class="${'smr'[i]}">${t(EN ? hyphenate(x) : x)}</td>`).join('')}</tr>`).join('')
+  + a.rows.map(([p, ...v]) => `<tr><td class="p">${t(p)}</td>${v.map((x, i) => `<td class="${'smr'[i]}">${t(EN ? hyphenate(x) : x)}</td>`).join('')}</tr>`).join('')
   + `</table>${why(a.why)}`;
 
 // Safety and style checks (STYLE.md).
