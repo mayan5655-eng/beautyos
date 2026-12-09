@@ -710,3 +710,35 @@ e-file (for "makhshir maniqur"; never "drill"), bit, collet, sanding band, dust 
 HEBREW: 18.1, 18.2 and 18.9: the adjust table's "less strict" column gives a 1–2 week gap between treatments, but the series card says every 2–3 weeks (18.2: every 2–4 weeks). I translated both as written.
 HEBREW: 18.12 lists "pregnancy and breastfeeding" in the stricter group without saying why (no products in this protocol depend on pregnancy). I translated it as written.
 HEBREW: 18.7 limits gel/acrylic to 16+ as "book policy", but its contra list says written consent is legally required under 18. In the UK edition the legal part is gone (see above), so the two ages now both read as policy.
+
+## Batch 35 (18.13 to 18.24)
+
+All 12 files are tagged `ok` in uk_scope.json, so there are no UK prerequisites paragraphs. validate_en.py: 12 files, 0 problems.
+
+Consistency with 18.1 to 18.12
+- Strings whose Hebrew is identical to a string in 18.1 to 18.8 (the shared steps, glossary entries, glance labels and Israeli sources) reuse the English from those files word for word.
+- Glossary labels follow 18.1: nail fold, cuticle, nail plate, nail matrix, free edge, high-level disinfection, sterilisation, paronychia, onycholysis, Fitzpatrick scale, PIH. For ניפר I used "cuticle nippers" (the 18.1 label). 18.2 uses "Nippers" for the same Hebrew; someone should pick one of the two.
+- New labels: ridges, nail peeling, cuticle pusher, buffer, sterilisation indicator, photo consent, scale reference, nail bed, onychomycosis, athlete's foot, green nail, pus, eczema, Koebner phenomenon, viral wart. psoriasis was already used in 12.9. The existing label "chemical indicator" (foundations) means the same thing as "sterilisation indicator"; a final pass could merge the two.
+- The translation-memory reuse gave some wrong short cell values, which I corrected: "Fine" for עדין (remover) is now "Gentle", and "Very brief" for קצר מאוד (nail length) is now "Very short".
+
+UK adaptations
+- Every "refer to a doctor" is now "her GP", or "her GP or a dermatologist" where the Hebrew names a dermatologist. In 18.23 the Hebrew names only a dermatologist; I wrote "her GP or her dermatologist" because in the UK a dermatologist is usually reached through the GP.
+- Wherever a same-day referral appears for a red, hot or pus-filled fold, I added "(or NHS 111, NHS 24 in Scotland, if she cannot be seen that day)", worded as in 18.1. This covers 18.15, 18.19, 18.20 and 18.22.
+- 18.21 acute paronychia: same day through her GP, or NHS 111 (NHS 24 in Scotland). Spreading redness, red streaks, a fever or pain in the hand: the same day without fail. Feeling very unwell: A&E or 999. The Hebrew says "מוקד רפואה דחופה" (urgent care centre); I replaced it with NHS 111. This appears in steps/4, after/items/3, doctor and say.
+- Pharmacist: added "In the UK, pharmacists can treat mild fungal nail infection" in 18.19 (steps/6 and doctor), where the Hebrew names a רוקח. In 18.24, where the Hebrew also names a pharmacist for warts, I added "In the UK, pharmacists can advise on and treat common warts" (steps/7 and doctor). Please check that the wart wording is acceptable.
+- 18.17 photo documentation: the Hebrew discusses consent and storage, so I added at the start of `tip`: "UK note: client photos are personal data under UK GDPR. Get written consent and store them securely."
+- Israeli hygiene rule in body text: "לפי המפרט האחיד" (18.19 and 18.24 steps/7, 18.21 steps/5) and "המפרט האחיד של משרד הבריאות (1.4א)" (all station steps) became "under the hygiene specification this book follows (1.16)".
+- Israeli sources were kept and marked: "Ministry of Health uniform specification for item 1.4a (Israel; ...)", "Business Licensing Regulations ... (Israel, 1992)", and the new "Regulation of Health Professions Law (Israel, 2008): podiatry as a regulated profession" (18.19, 18.24). The UK reviewer may want to add HCPC registration of podiatrists as a UK source.
+- Isotretinoin is not named anywhere in this batch. 18.18 says only "acne medicines", which I kept as written.
+- In 18.15, "ספריות" (hairdressers) and "גננות" (nursery staff) are UK-neutral job names.
+
+Reviewer checks
+- 18.13 contra/adapt/1: "nail hardener: only one approved for use". The Hebrew does not say who approves it. Formaldehyde in UK nail hardeners has its own limits (Cosmetics Regulation). I did not add them because they are not verified here. Worth a UK note later.
+- 18.17: "photo consent" is a glossary label and is also the {{form:photo-consent}} token; the form title comes from the token.
+- 18.20 sources: the only DermNet source is about onycholysis, and there is no source specifically for green nail (Pseudomonas). The reviewer may want to add one.
+- 18.19 glance "Fine on the healthy nails" and 18.17 glance "Allowed": both follow how 18.1 to 18.12 render מותר.
+
+HEBREW: 18.24 step 9 title and text ("כלים אחרי ציפורן חשודה", "tools after a suspect nail") are copied from 18.19 and describe a suspect nail in the warts protocol. Translated as written ("Tools after a suspect nail"). The Hebrew should say "the wart area".
+HEBREW: 18.24 step 5 ("ערכה נפרדת") is also copied from 18.19 and talks about "the suspect area" while the rest of the protocol says "the wart". Translated as written.
+HEBREW: 18.24 what/text sends the wart "to a doctor or pharmacist", but glossary/0/1 and steps/7/why say that removing a wart is a medical treatment. This is a minor tension; translated as written.
+HEBREW: 18.21 contra/adapt/0 and steps/0/stop say "refer immediately" for red streaks and a fever, but steps/4 sends her first to the family doctor and then to urgent care. The UK text uses the brief's routing (same day through GP/NHS 111, A&E/999 if very unwell) in all of these places.

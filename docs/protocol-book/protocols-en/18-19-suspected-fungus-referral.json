@@ -1,0 +1,296 @@
+{
+  "id": "18-19-suspected-fungus-referral",
+  "chapter": 18,
+  "chapterTitle": "Manicure",
+  "number": "18.19",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Suspected fungus: referral and adapting the treatment",
+  "subtitle": "A thick, yellow or grey, crumbling nail: you do not diagnose and you do not treat. No coating, work with separate tools that go for sterilisation, and refer her to her GP, a pharmacist or a podiatrist.",
+  "tags": [
+    "Depth: no treatment on the suspect nail",
+    "20 minutes",
+    "All skin types",
+    "Until she is being treated"
+  ],
+  "what": {
+    "text": "Fungus in the nail (the professional term is [[onychomycosis]]) makes the nail thicken, change colour to yellow, white, grey or greenish, crumble and lift. It is common in the big toe and in older age. You do not diagnose it and you do not treat it. Your job: recognise that it is suspect, not make it worse, not pass it on, and refer her.",
+    "why": "<b>Why it works:</b> fungus in the nail is an infection, and its treatment is medical. Shared tools, filing and polish on top pass it to other fingers and other clients. Early referral saves months."
+  },
+  "suits": [
+    "A thick, yellow, grey or white nail that is crumbling or lifted",
+    "A client with athlete's foot (fungus between the toes) and a change in the nail",
+    "Groups in which it is more common: older age, diabetes, a weak immune system, athletes"
+  ],
+  "contra": {
+    "items": [
+      "Polish, gel, acrylic or any coating on the suspect nail: no",
+      "Filing, buffing or thinning the suspect nail: no",
+      "Diabetes or a weak immune system with a suspect nail: do not treat the foot or the finger, and refer her to her GP, not to self-treatment",
+      "Pain, swelling or pus: refer her to her GP the same day"
+    ],
+    "why": "<b>Why:</b> a coating seals in the darkness and moisture that fungus likes, and hides the nail from the doctor. Filing scatters dust carrying the fungus. With diabetes an infection in the foot can turn into a dangerous wound.",
+    "adapt": [
+      "The other nails are healthy: you can do a manicure or pedicure on them, with a separate kit, and before the suspect nail",
+      "The client is already having medical treatment: carry on with no coating, and ask her what she was told about polish",
+      "Pregnancy and breastfeeding: the same. No coating, and refer her"
+    ]
+  },
+  "adjust": {
+    "intro": "With suspected fungus no column includes treatment of the nail itself. The columns only decide what you do on the other nails and how. Decide her group by the form, the check and the [[Fitzpatrick scale]]. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Diabetes, a weak immune system, older age, several suspect nails, pain.",
+      "m": "One suspect nail in a healthy client.",
+      "r": "A client who has already been diagnosed and is being treated, and the nail is starting to grow out clear."
+    },
+    "rows": [
+      [
+        "Work on the suspect nail",
+        "None",
+        "None",
+        "None"
+      ],
+      [
+        "Healthy fingers",
+        "Only after the doctor has seen her",
+        "With a separate kit, before the suspect nail",
+        "With a separate kit, before the suspect nail"
+      ],
+      [
+        "Shortening the suspect nail",
+        "None",
+        "None",
+        "A straight clip of the tip with a tool that goes for sterilisation, only if it catches"
+      ],
+      [
+        "Coating",
+        "None",
+        "None on the suspect nail",
+        "None on the suspect nail"
+      ],
+      [
+        "Tools",
+        "Sterilisation or the bin",
+        "Sterilisation or the bin",
+        "Sterilisation or the bin"
+      ],
+      [
+        "Monitoring",
+        "After the doctor",
+        "Every 4 weeks",
+        "Every 4 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> with diabetes and a weak immune system an infection spreads fast, so you do not touch the foot until the doctor has seen it. On darker skin work especially gently around the nail, because irritation can leave a dark mark ([[PIH]]). What does not change in any column: no coating, and the tools go for sterilisation."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "If the client mentions a thick or yellow nail, explain in advance that there will be no polish on that nail, so she is not surprised."
+      ],
+      [
+        "Before you start",
+        "Prepare a separate kit and a marked container for tools that will be sterilised."
+      ]
+    ],
+    "why": "<b>Why:</b> preparing in advance prevents the moment when you touch the suspect nail with the tool you use on all the rest."
+  },
+  "equipment": [
+    "Two tool kits: a regular one and a separate one for the suspect area",
+    "A marked container for tools going for sterilisation",
+    "New files and orange sticks",
+    "Disposable gloves, changed after the suspect nail",
+    "A phone for records (with consent) and a record sheet",
+    "A printed referral sheet with a simple explanation"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask her to rest her hands on the towel, backs of the hands up, and check every finger in good light: the nail folds, the colour of the plate, thickness, lifting, wounds and warts. Ask about diabetes, any current medical treatment, fungus between the toes, and whether anyone else at home has it.",
+      "why": "<b>Why:</b> the nail form asks about gel allergy, fungus, diabetes and wet work. Every answer changes the treatment, and a close check picks up what the client has not noticed.",
+      "check": "The forms are complete and signed, and the finding is recorded.",
+      "stop": "You see a red, swollen fold, a thick crumbling nail, a wart or a wound: stop and move to the right protocol in this chapter."
+    },
+    {
+      "title": "Preparing the station and hygiene",
+      "text": "Disinfect the work surface and lay out a clean towel and disposable paper. Wash your hands, and the client washes her hands at the basin. Metal tools come out of a closed container after [[high-level disinfection]]. Open a sterile pouch in front of the client and show her the date. A new file, [[buffer]] and orange stick.",
+      "why": "<b>Why:</b> under the hygiene specification this book follows (1.16), files, buffers and orange sticks are single-use, and [[cuticle nippers]] and scissors go through high-level disinfection between clients. That way fungi, warts and blood-borne viruses do not pass from client to client. The full detail is in 1.16.",
+      "check": "The surface is clean, the tools are ready within reach, and the single-use items are new.",
+      "stop": "A sterile pouch that is open, torn or undated, or whose [[sterilisation indicator]] has not changed colour: do not use it."
+    },
+    {
+      "title": "Recognising without diagnosing",
+      "text": "Look at the nail in strong light: thickness, colour, crumbling under the tip, lifting. Photograph it with consent. Do not say \"you have fungus\". Say \"the nail looks different, and it is worth having it checked\".",
+      "why": "<b>Why not diagnose:</b> psoriasis, a knock or an allergy can look like this too. Diagnosis is a doctor's job, and the wrong word can lead the client to treat herself for something else.",
+      "check": "There is a photo and a description on the form, and the client has heard that it needs checking."
+    },
+    {
+      "title": "A separate kit",
+      "text": "Prepare a separate kit for the suspect area in advance: a new file and orange stick, and a metal tool that goes straight for sterilisation afterwards. Work on all the healthy fingers first, and only at the end, if at all, on the suspect area.",
+      "why": "<b>Why at the end:</b> that way the tools do not carry anything from the suspect area to the same client's healthy fingers.",
+      "check": "Two separate kits on the table, with the suspect one marked."
+    },
+    {
+      "title": "The healthy fingers",
+      "text": "If there is no diabetes and no pain: a regular manicure on the healthy fingers with the regular kit, and then change your gloves.",
+      "why": "<b>Why this order:</b> healthy first, then suspect. That way you do not pass anything to fingers that have not been infected.",
+      "check": "The healthy fingers have been treated, and the gloves have been changed."
+    },
+    {
+      "title": "The suspect nail",
+      "text": "No coating, no filing and no thinning. In the less strict column only, if the tip catches on clothes: one straight clip with a tool from the separate kit. Nothing beyond that.",
+      "why": "<b>Why almost nothing:</b> every bit of filing scatters dust carrying the fungus, and every coating seals in moisture and hides the nail from the doctor.",
+      "check": "The nail is still uncovered, and no regular tool has touched it.",
+      "stop": "Pain, swelling or pus: stop and refer her the same day."
+    },
+    {
+      "title": "Referral in writing",
+      "text": "Give the client a short sheet: what you saw, on which nails, since when (as she tells it), and a question for the doctor. To her GP, a pharmacist or a podiatrist. In the UK, pharmacists can treat mild fungal nail infection. With diabetes or a weak immune system: to her GP, not to self-treatment from the pharmacy.",
+      "why": "<b>Why in writing:</b> the client will forget half of what you said. A sheet in her hand reaches the doctor.",
+      "check": "The client knows where to go and why, and she has the sheet."
+    },
+    {
+      "title": "Tools after a suspect nail",
+      "text": "Every metal tool that touched the suspect nail or skin goes into a separate, marked container, is cleaned and goes for [[sterilisation]], or in the bin. File, buffer and orange stick go in the bin straight away. The towel goes to the wash, and the surface is disinfected.",
+      "why": "<b>Why sterilisation and not just disinfection:</b> under the hygiene specification this book follows (1.16), a tool that has touched diseased skin, a diseased nail or body fluids is sterilised or thrown away. Fungi and warts survive weak disinfection and pass to the next client.",
+      "check": "The marked container has gone for sterilisation, the sterilisation log is up to date, and no single-use item is left."
+    }
+  ],
+  "after": {
+    "items": [
+      "Get it checked, and do not cover the nail with polish in the meantime",
+      "Dry the fingers well, and on the feet between the toes too",
+      "Do not share clippers, files or towels with others at home",
+      "Clean socks every day and aired shoes, if it is the foot",
+      "Tell you what the doctor said, so you can plan the next treatments"
+    ],
+    "why": "<b>Why:</b> fungus likes darkness and moisture, and passes through shared tools and towels."
+  },
+  "doctor": "Always refer, at any suspicion: to her GP, a dermatologist, a pharmacist or a podiatrist. In the UK, pharmacists can treat mild fungal nail infection. With diabetes, a weak immune system, pain, swelling or pus: to her GP, and with pain or pus the same day (or NHS 111, NHS 24 in Scotland, if she cannot be seen that day).",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "A check at every visit until the nail has grown out clear. This takes months."
+      ],
+      [
+        "Records you must keep",
+        "A photo and description, the date of the referral and where to, what the client said about her medical treatment, and that the tools were sterilised."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> the record shows that you recognised it, referred her and did not pass it on."
+  },
+  "tip": "Talk about it without alarm and without shame. Fungus in the nail is very common. A client who feels embarrassed will not come back, and then she will not get to the doctor either.",
+  "glossary": [
+    [
+      "onychomycosis",
+      "A fungal infection of the nail. The nail thickens, changes colour, crumbles and lifts. Diagnosis and treatment are for a doctor."
+    ],
+    [
+      "athlete's foot",
+      "Fungus on the skin of the foot, mainly between the toes: itching, peeling and cracks. Often appears together with fungus in the nail."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury more easily leaves a dark mark."
+    ],
+    [
+      "PIH",
+      "A dark mark left after an injury to the skin or irritation. Common on darker skin and can last for months."
+    ],
+    [
+      "high-level disinfection",
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as nippers and scissors. Clean the tool before you disinfect it."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria, viruses and spores, in an autoclave or a dry heat oven. Required for every tool that has penetrated the skin or had blood on it."
+    ],
+    [
+      "cuticle nippers",
+      "Small, sharp nippers for trimming dead skin that is already detached. Not for cutting live skin."
+    ],
+    [
+      "buffer",
+      "A soft, very smooth file for smoothing and shining the plate. Single-use only."
+    ],
+    [
+      "sterilisation indicator",
+      "A strip on the sterilisation pouch that changes colour once the pouch has been through sterilisation. If the colour has not changed, the tools in the pouch have not been sterilised."
+    ]
+  ],
+  "purpose": "To recognise a suspect nail, not make it worse or pass it on, and refer her for a check.",
+  "sources": [
+    "DermNet and NHS: fungal nail infection, signs and risk groups",
+    "Ministry of Health uniform specification for item 1.4a (Israel; non-medical body treatments, manicure and pedicure): hygiene, disinfection and sterilisation",
+    "Business Licensing Regulations (proper sanitary conditions for non-medical businesses treating the human body) (Israel, 1992)",
+    "Regulation of Health Professions Law (Israel, 2008): podiatry as a regulated profession",
+    "Health and Safety Authority (Ireland): safety at the nail station, dust, gloves and blood-borne viruses"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "20 minutes"
+    ],
+    [
+      "Depth",
+      "No treatment on the suspect nail"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Fine on the healthy nails"
+    ],
+    [
+      "Frequency",
+      "Until she is being treated"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Telling the client she has fungus",
+      "\"It looks different, it is worth having it checked.\" You do not diagnose."
+    ],
+    [
+      "Gel to hide the colour",
+      "No coating of any kind on the suspect nail."
+    ],
+    [
+      "Thinning the thick nail with an e-file",
+      "No filing. The dust spreads the fungus."
+    ],
+    [
+      "Disinfecting the tool as usual",
+      "A tool that touched a suspect nail goes for sterilisation or in the bin."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This nail looks different from the others. I cannot tell what it is, so today I will not put polish on it.\""
+    ],
+    [
+      "During",
+      "\"I am working on it with separate tools. That is my routine when something looks unusual.\""
+    ],
+    [
+      "After",
+      "\"Here is a sheet with what I saw. Take it to your GP or a pharmacist, and tell me what they said.\""
+    ]
+  ]
+}

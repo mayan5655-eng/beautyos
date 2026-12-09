@@ -1,0 +1,302 @@
+{
+  "id": "18-24-warts-hands-feet",
+  "chapter": 18,
+  "chapterTitle": "Manicure",
+  "number": "18.24",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Warts on the hands and feet",
+  "subtitle": "A viral wart on a finger, next to the nail or on the foot: work around it and do not touch it, cover it, work with separate tools that go for sterilisation, and refer her. Do not remove, file or cut it.",
+  "tags": [
+    "Depth: no treatment on the wart",
+    "According to the treatment",
+    "All skin types",
+    "Until the wart has been treated"
+  ],
+  "what": {
+    "text": "A [[viral wart]] is a small, rough growth on the skin caused by a virus. It passes by touch, through tools, files and towels, and sometimes spreads in a line along a scratch. The manicure or pedicure is done around it only, and the wart itself goes to a doctor or pharmacist for treatment.",
+    "why": "<b>Why it works:</b> the virus is in the wart and in the skin around it. When you do not touch it, cover it and use separate tools, it does not pass to other fingers, to other clients or to you. A study found warts that spread in a line after hair removal treatments with unclean tools."
+  },
+  "suits": [
+    "A wart on a finger, next to the nail or under it",
+    "A wart on the foot (in a pedicure, see chapter 20)",
+    "A client who is already being treated for a wart and wants a manicure or pedicure"
+  ],
+  "contra": {
+    "items": [
+      "A file, buffing, cutting, scraping or an e-file on the wart: no",
+      "A [[cuticle pusher]] or [[cuticle nippers]] in a fold that has a wart: no",
+      "A wart around or under the nail: do not work on that nail at all",
+      "Many warts, or a wart that bleeds, changes colour or grows fast: refer her and do not treat the area"
+    ],
+    "why": "<b>Why:</b> filing and scratching spread the virus, and it gets into any small wound in the skin around it. A wart next to the nail can spread to the fold. A lesion that bleeds or changes fast needs a doctor to check what it is.",
+    "adapt": [
+      "Diabetes or a weak immune system: do not treat the foot or the finger with the wart, and refer her to her GP, not to self-treatment",
+      "A teenager or a child: the same procedure, and explain to the parent",
+      "Pregnancy and breastfeeding: the same procedure. The client asks her GP or pharmacist about treating the wart"
+    ]
+  },
+  "adjust": {
+    "intro": "With a wart no column touches it. The columns decide what you do on the rest of the hands. Decide by the number of warts and where they are, the form and the [[Fitzpatrick scale]]. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Several warts, a wart around or under the nail, diabetes, a weak immune system.",
+      "m": "One wart on a finger, away from the nail.",
+      "r": "One small wart that is already being treated and is covered."
+    },
+    "rows": [
+      [
+        "The wart",
+        "Do not touch",
+        "Do not touch",
+        "Do not touch"
+      ],
+      [
+        "The finger with the wart",
+        "Not treated at all",
+        "Not treated at all",
+        "Shortening the nail only, with a separate tool, if the wart is away from it"
+      ],
+      [
+        "The other fingers",
+        "Postpone until the doctor has seen her",
+        "With the regular kit, before the wart",
+        "With the regular kit, before the wart"
+      ],
+      [
+        "Cover",
+        "A plaster on the wart for the whole treatment",
+        "A plaster on the wart",
+        "A plaster on the wart"
+      ],
+      [
+        "Tools that touched the area",
+        "Sterilisation or the bin",
+        "Sterilisation or the bin",
+        "Sterilisation or the bin"
+      ],
+      [
+        "Soak",
+        "None",
+        "None near the wart",
+        "None near the wart"
+      ]
+    ],
+    "why": "<b>Why:</b> a wart next to the nail is close to the fold, and many warts show that the virus is already spreading. With diabetes and a weak immune system treatment is medical only. On darker skin work especially gently in the area, because irritation can leave a dark mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "If the client mentions a wart, explain in advance that you do not work on it, and that you may skip that whole finger today."
+      ],
+      [
+        "Before you start",
+        "Two tool kits, plasters, and a marked container for tools going for sterilisation."
+      ]
+    ],
+    "why": "<b>Why:</b> a separate kit prepared in advance is what prevents touching it by mistake."
+  },
+  "equipment": [
+    "Two tool kits: a regular one and a separate one",
+    "Disposable plasters",
+    "A marked container for tools going for sterilisation",
+    "New files and orange sticks",
+    "Disposable gloves, changed after the area",
+    "A referral sheet"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask her to rest her hands on the towel, backs of the hands up, and check every finger in good light: the nail folds, the colour of the plate, thickness, lifting, wounds and warts. Ask how long she has had the wart, whether it is being treated, and whether she has other warts on her body.",
+      "why": "<b>Why:</b> the nail form asks about gel allergy, fungus, diabetes and wet work. Every answer changes the treatment, and a close check picks up what the client has not noticed.",
+      "check": "The forms are complete and signed, and the finding is recorded.",
+      "stop": "You see a red, swollen fold, a thick crumbling nail, a wart or a wound: stop and move to the right protocol in this chapter."
+    },
+    {
+      "title": "Recognising and recording",
+      "text": "Look in strong light: a rough growth, sometimes with small black dots. Record its position, size and number, and photograph it with consent. Do not say \"this is definitely a wart\". Say \"this looks like a wart, and it is worth having it checked\".",
+      "why": "<b>Why not diagnose:</b> other lesions can look similar, and some of them need a doctor to check them.",
+      "check": "There is a record and a photo.",
+      "stop": "The lesion bleeds, changes colour or grows fast: refer her and do not treat the area."
+    },
+    {
+      "title": "Preparing the station and hygiene",
+      "text": "Disinfect the work surface and lay out a clean towel and disposable paper. Wash your hands, and the client washes her hands at the basin. Metal tools come out of a closed container after [[high-level disinfection]]. Open a sterile pouch in front of the client and show her the date. A new file, [[buffer]] and orange stick.",
+      "why": "<b>Why:</b> under the hygiene specification this book follows (1.16), files, buffers and orange sticks are single-use, and nippers and scissors go through high-level disinfection between clients. That way fungi, warts and blood-borne viruses do not pass from client to client. The full detail is in 1.16.",
+      "check": "The surface is clean, the tools are ready within reach, and the single-use items are new.",
+      "stop": "A sterile pouch that is open, torn or undated, or whose [[sterilisation indicator]] has not changed colour: do not use it."
+    },
+    {
+      "title": "Covering the wart",
+      "text": "Put on gloves and stick a disposable plaster over the wart, without touching it with your fingers.",
+      "why": "<b>Why a plaster:</b> the plaster prevents accidental contact between the wart and the tools, the towel and your hand throughout the treatment.",
+      "check": "The wart is completely covered."
+    },
+    {
+      "title": "A separate kit",
+      "text": "Prepare a separate kit for the suspect area in advance: a new file and orange stick, and a metal tool that goes straight for sterilisation afterwards. Work on all the healthy fingers first, and only at the end, if at all, on the suspect area.",
+      "why": "<b>Why at the end:</b> that way the tools do not carry anything from the suspect area to the same client's healthy fingers.",
+      "check": "Two separate kits on the table, with the suspect one marked."
+    },
+    {
+      "title": "The other fingers",
+      "text": "A regular manicure or pedicure on the healthy fingers, with the regular kit, and before the wart area. Then change your gloves.",
+      "why": "<b>Why this order:</b> healthy first, then the suspect area. That way the virus does not pass to the healthy fingers.",
+      "check": "The healthy fingers have been treated, and the gloves have been changed."
+    },
+    {
+      "title": "The finger with the wart",
+      "text": "If the wart is away from the nail and you are in the less strict column: a straight clip of the nail with a tool from the separate kit, with no file and no work on the fold. Otherwise: do not touch that finger.",
+      "why": "<b>Why almost nothing:</b> any scratch near the wart is an opening for the virus to spread.",
+      "check": "No tool has touched the wart or the skin around it."
+    },
+    {
+      "title": "Where to send her",
+      "text": "A short sheet for her GP, a dermatologist or a pharmacist. In the UK, pharmacists can advise on and treat common warts. With diabetes or a weak immune system: her GP only. Ask her not to scratch or pick at the wart at home.",
+      "why": "<b>Why:</b> removing a wart is a medical treatment, and with diabetes self-treatment on the foot is dangerous.",
+      "check": "The client knows where to go."
+    },
+    {
+      "title": "Tools after a suspect nail",
+      "text": "Every metal tool that touched the suspect nail or skin goes into a separate, marked container, is cleaned and goes for [[sterilisation]], or in the bin. File, buffer and orange stick go in the bin straight away. The towel goes to the wash, and the surface is disinfected.",
+      "why": "<b>Why sterilisation and not just disinfection:</b> under the hygiene specification this book follows (1.16), a tool that has touched diseased skin, a diseased nail or body fluids is sterilised or thrown away. Fungi and warts survive weak disinfection and pass to the next client.",
+      "check": "The marked container has gone for sterilisation, the sterilisation log is up to date, and no single-use item is left."
+    }
+  ],
+  "after": {
+    "items": [
+      "Do not scratch, pick or bite the wart",
+      "Do not share files, clippers or towels",
+      "On the feet: flip-flops in public showers and at the pool",
+      "See her GP or a pharmacist with the sheet",
+      "Tell you once the wart has been treated, so you can work on that finger again"
+    ],
+    "why": "<b>Why:</b> the virus passes by touch and through shared items, and gets into any small wound."
+  },
+  "doctor": "Refer her to her GP, a dermatologist or a pharmacist for any wart. In the UK, pharmacists can advise on and treat common warts. Her GP only if she has diabetes or a weak immune system, a wart around or under the nail, many warts, or a lesion that bleeds, changes colour or grows fast.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Check and cover at every visit, until the wart has been treated and the skin is clear."
+      ],
+      [
+        "Records you must keep",
+        "The position, size and number of warts, a photo, the date of the referral, and that the tools from the area were sterilised."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> this is how you see whether a new wart has appeared, and prove that the tools were dealt with."
+  },
+  "tip": "Always keep plasters at the station, even if you have no client with a wart today. The moment you see one, cover it before you think about anything else, and your tools will stay clean.",
+  "glossary": [
+    [
+      "viral wart",
+      "A small, rough growth on the skin caused by a virus. It passes by touch and through shared tools. Removing it is a medical treatment."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury more easily leaves a dark mark."
+    ],
+    [
+      "PIH",
+      "A dark mark left after an injury to the skin or irritation. Common on darker skin and can last for months."
+    ],
+    [
+      "high-level disinfection",
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as nippers and scissors. Clean the tool before you disinfect it."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria, viruses and spores, in an autoclave or a dry heat oven. Required for every tool that has penetrated the skin or had blood on it."
+    ],
+    [
+      "cuticle nippers",
+      "Small, sharp nippers for trimming dead skin that is already detached. Not for cutting live skin."
+    ],
+    [
+      "cuticle pusher",
+      "A metal tool with a rounded, flat end for pushing back the skin, and at the other end a bevelled edge for lifting dead skin off the plate."
+    ],
+    [
+      "buffer",
+      "A soft, very smooth file for smoothing and shining the plate. Single-use only."
+    ],
+    [
+      "sterilisation indicator",
+      "A strip on the sterilisation pouch that changes colour once the pouch has been through sterilisation. If the colour has not changed, the tools in the pouch have not been sterilised."
+    ]
+  ],
+  "purpose": "To work around a wart without touching it, without passing on the virus, and to refer her for treatment.",
+  "sources": [
+    "Study on the spread of warts after hair removal treatments and unclean tools (PMID 26203322, abstract)",
+    "Case series from a dermatology clinic: infections after treatments in beauty salons (PMID 33911422, abstract)",
+    "Ministry of Health uniform specification for item 1.4a (Israel; non-medical body treatments, manicure and pedicure): hygiene, disinfection and sterilisation",
+    "Business Licensing Regulations (proper sanitary conditions for non-medical businesses treating the human body) (Israel, 1992)",
+    "Regulation of Health Professions Law (Israel, 2008): podiatry as a regulated profession"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "According to the treatment"
+    ],
+    [
+      "Depth",
+      "No treatment on the wart"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Fine on the healthy fingers"
+    ],
+    [
+      "Frequency",
+      "Until the wart has been treated"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Filing the wart so it looks smaller",
+      "Do not touch the wart with any tool."
+    ],
+    [
+      "Working on the whole hand with the same file",
+      "A separate kit, and the wart area last."
+    ],
+    [
+      "Disinfecting the tool as usual",
+      "A tool from the area goes for sterilisation or in the bin."
+    ],
+    [
+      "Forgetting to cover it",
+      "A plaster before anything else."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"You have something here that looks like a wart. I am not touching it, and I will cover it with a plaster for the whole treatment.\""
+    ],
+    [
+      "During",
+      "\"On this finger I work with separate tools, so it does not pass to your other fingers.\""
+    ],
+    [
+      "After",
+      "\"Take this sheet to your GP or a pharmacist, and in the meantime, no scratching. Once it has been treated, we will work on this finger again.\""
+    ]
+  ]
+}

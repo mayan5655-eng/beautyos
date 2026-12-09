@@ -72,3 +72,7 @@
 - HEBREW: 18.1, 18.2 and 18.9: the adjust table's "less strict" column gives a 1–2 week gap between treatments, but the series card says every 2–3 weeks (18.2: every 2–4 weeks). I translated both as written.
 - HEBREW: 18.12 lists "pregnancy and breastfeeding" in the stricter group without saying why (no products in this protocol depend on pregnancy). I translated it as written.
 - HEBREW: 18.7 limits gel/acrylic to 16+ as "book policy", but its contra list says written consent is legally required under 18. In the UK edition the legal part is gone (see above), so the two ages now both read as policy.
+- HEBREW: 18.24 step 9 title and text ("כלים אחרי ציפורן חשודה", "tools after a suspect nail") are copied from 18.19 and describe a suspect nail in the warts protocol. Translated as written ("Tools after a suspect nail"). The Hebrew should say "the wart area".
+- HEBREW: 18.24 step 5 ("ערכה נפרדת") is also copied from 18.19 and talks about "the suspect area" while the rest of the protocol says "the wart". Translated as written.
+- HEBREW: 18.24 what/text sends the wart "to a doctor or pharmacist", but glossary/0/1 and steps/7/why say that removing a wart is a medical treatment. This is a minor tension; translated as written.
+- HEBREW: 18.21 contra/adapt/0 and steps/0/stop say "refer immediately" for red streaks and a fever, but steps/4 sends her first to the family doctor and then to urgent care. The UK text uses the brief's routing (same day through GP/NHS 111, A&E/999 if very unwell) in all of these places.
