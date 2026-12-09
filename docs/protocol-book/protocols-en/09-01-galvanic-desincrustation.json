@@ -1,0 +1,344 @@
+{
+  "id": "09-01-galvanic-desincrustation",
+  "chapter": 9,
+  "chapterTitle": "Devices: currents (galvanic, high frequency, microcurrent, RF)",
+  "number": "9.1",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Classic galvanic desincrustation",
+  "subtitle": "A weak current and an alkaline solution soften the oil that blocks the pores, so extractions are easier and gentler. Always finish on the positive pole.",
+  "tags": [
+    "Depth: skin surface only",
+    "50–60 minutes",
+    "Oily and combination skin",
+    "Every 2–4 weeks"
+  ],
+  "what": {
+    "text": "You apply an alkaline solution supplied by the manufacturer to the skin and pass a weak [[galvanic current]] over it on the negative pole. Together they soften the oil inside the pores, so it is easier to remove (the professional term is [[desincrustation]]). After the extractions you switch to the positive pole, which calms the skin and restores its acidity.",
+    "why": "<b>Why it works:</b> oil that has hardened in a pore does not come out with gentle pressure. Once it softens, extractions are shorter and do less damage to the pore wall. The negative pole leaves the skin alkaline and irritated, so finishing on the positive pole is part of the treatment, not an extra."
+  },
+  "suits": [
+    "Oily or combination skin with blackheads and blocked pores",
+    "Thick skin with open and closed [[comedones]], mainly in the T-zone",
+    "A softening stage before extractions in a deep-cleansing facial (3.1), instead of strong steam",
+    "Darker skin with blockages, in the stricter column: softening is better than strong pressure during extractions"
+  ],
+  "contra": {
+    "items": [
+      "A pacemaker, defibrillator or any implanted electronic device (insulin pump, nerve stimulator): the current can disrupt how it works. She has manual treatment only",
+      "Metal in the body in the treatment area (screws, plates or metal implants in the face and jaw, a fixed brace on the teeth): metal concentrates the current and can heat up and burn",
+      "Epilepsy or a history of seizures: electrical stimulation can trigger a seizure",
+      "Pregnancy and breastfeeding: no treatment with current. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Heart disease or uncontrolled high blood pressure: do not pass current through the body",
+      "Active cancer, or recent chemotherapy or radiotherapy: no device treatment",
+      "Reduced sensation in the area (for example diabetes with nerve damage): she will not feel if something is burning",
+      "An open wound, infection, rash or active herpes in the area: the current irritates and spreads it",
+      "Very sensitive or irritated skin, prominent dilated capillaries, active [[rosacea]] or [[oedema]] in the area: the current and the solution increase redness and swelling",
+      "Surgery in the area in the last six months, or a silicone implant in the area: the tissue is still healing",
+      "Thrombosis (a blood clot) or an inflamed vein: do not pass current through the body",
+      "[[isotretinoin]] (acne tablets) in the last six months: the skin is thin and injures easily"
+    ],
+    "why": "<b>Why:</b> electric current passes through the body, not only through the skin. It disrupts implanted devices, concentrates in metal, and can trigger a seizure in someone prone to them. In pregnancy you do no device treatment at all: there is no proof of harm, but there is no proof of safety either.",
+    "adapt": [
+      "Metal fillings in the teeth: a metallic taste in the mouth is a familiar sensation with galvanic. Explain it beforehand, and if it is strong, lower the intensity",
+      "Darker skin ([[Fitzpatrick scale]] IV–VI) or a first time on the device: work in the stricter column",
+      "Scattered inflamed spots: do not pass the electrode over them, work only on areas with blackheads"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide which group the client belongs to by the thickness of her skin, how oily it is, the [[Fitzpatrick scale]] and what came up in the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Thin or dry skin, darker skin ([[Fitzpatrick scale]] IV–VI), an older client, or a first time on the device.",
+      "m": "Normal or combination skin that has already had galvanic treatment with no unusual reaction.",
+      "r": "Thick, oily skin that has had several galvanic treatments with no reaction at all."
+    },
+    "rows": [
+      [
+        "No retinol or acids beforehand",
+        "7 days",
+        "5 days",
+        "3 days"
+      ],
+      [
+        "Intensity at the first treatment",
+        "The manufacturer's lowest",
+        "Low, following the manufacturer",
+        "Low, following the manufacturer"
+      ],
+      [
+        "Raising the intensity",
+        "Only until the client feels something",
+        "Up to a light tingle",
+        "Up to a light tingle and no more"
+      ],
+      [
+        "Time on the negative pole",
+        "The low end of the range, only on the nose and chin",
+        "Within the manufacturer's range, in the T-zone",
+        "Within the manufacturer's range, on all blocked areas"
+      ],
+      [
+        "Extractions afterwards",
+        "Few, only what comes out at once",
+        "Up to 2 attempts per pore",
+        "Up to 2 attempts per pore"
+      ],
+      [
+        "Interval between treatments",
+        "4 weeks",
+        "3–4 weeks",
+        "2–3 weeks"
+      ],
+      [
+        "Protection afterwards",
+        "SPF 50 and avoiding the sun for two days",
+        "SPF 30 or higher every day",
+        "SPF 30 or higher every day"
+      ]
+    ],
+    "why": "<b>Why:</b> on thin or dry skin the current is felt more, and the alkaline solution dries the skin. On darker skin any irritation, even a mild one, can leave a dark mark ([[PIH]]). Thick, oily skin tolerates longer work. The exact settings always follow the manufacturer and your training."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask about a pacemaker, operations with screws or plates, epilepsy and pregnancy. Ask her not to apply retinol or acids, following the table."
+      ],
+      [
+        "Before the client comes in",
+        "The cables are intact, the electrodes are disinfected, and you have gauze, desincrustation solution and a serum for the positive pole."
+      ]
+    ],
+    "why": "<b>Why in advance:</b> a client with a pacemaker needs to know before she arrives that she will have a manual treatment. It is better to change the plan on the phone than on the couch."
+  },
+  "equipment": [
+    "Galvanic device with a polarity switch, a passive electrode and active electrodes (ball, roller or tweezers)",
+    "Gauze and cotton pads, a small bowl of water",
+    "The manufacturer's desincrustation solution (alkaline, water-based)",
+    "A calming water-based serum suitable for the positive pole",
+    "Water-based cleanser, gloves, skin antiseptic",
+    "Balancing or calming mask, light moisturiser, SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "devices"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and consent",
+      "text": "The client fills in the {{form:general}} and the {{form:devices}}. You fill in the {{form:skin-assessment}} and go through the \"when not to treat\" list together, question by question: pacemaker, metal in the body, epilepsy, pregnancy and breastfeeding. The client signs the {{form:treatment-consent}}.",
+      "why": "<b>Why every time:</b> a pacemaker, a pregnancy or an operation with screws can appear between one treatment and the next. A regular client will not always mention it herself.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "She has a pacemaker or an implanted device, she is pregnant or breastfeeding, or she is not sure whether she has metal in her body."
+    },
+    {
+      "title": "No metal",
+      "text": "The client takes off earrings, necklaces, piercings and hair clips, and you take off rings and your watch. Hair tied back with a headband.",
+      "why": "<b>Why:</b> metal draws the current towards it. An earring or ring near the area can heat up or give a small electric sting.",
+      "check": "Neither of you is wearing jewellery, and the hair is covered.",
+      "stop": "A piercing that will not come out: do not work in its area."
+    },
+    {
+      "title": "Cleansing and drying",
+      "text": "Remove make-up and cleanse with a water-based cleanser, with no oil. Remove all residue and pat dry gently.",
+      "why": "<b>Why no oil:</b> oil and silicone block the current. The work is uneven, and where the current does pass, it concentrates.",
+      "check": "The skin is completely clean, with no film of oil and no make-up residue.",
+      "stop": "After cleansing you find a wound, a rash or a mole that has changed: do not treat the area, and refer to a doctor."
+    },
+    {
+      "title": "The passive electrode",
+      "text": "Wrap the handle that closes the electrical circuit (the [[passive electrode]]) in damp gauze. The client holds it in her hand throughout the treatment, or it lies under her shoulder, following the manufacturer.",
+      "why": "<b>Why damp:</b> dry gauze does not conduct current. Contact is lost, or the current concentrates in one spot on the hand and tingles.",
+      "check": "Contact is steady across the whole palm, and the gauze is damp.",
+      "stop": "The client feels heat or burning in her hand: lower the intensity and dampen the gauze again."
+    },
+    {
+      "title": "Checking the device",
+      "text": "Check that the cable and handle are intact, the electrodes are clean and disinfected, and the intensity is at zero before you switch on. Check that you know which switch sets the [[polarity]] and that it is in the right position. Choose the settings following the manufacturer's instructions and your training, and at the first treatment start from the lowest.",
+      "why": "<b>Why intensity at zero:</b> switching on at high intensity when the electrode is already on the skin gives a small electric shock, and the client will be startled and lose trust in the treatment.",
+      "check": "The device works properly and the intensity is at zero.",
+      "stop": "A damaged cable, a cracked electrode or a device that heats up: do not use it."
+    },
+    {
+      "title": "Alkaline solution",
+      "text": "Apply a thin layer of the desincrustation solution to the T-zone and the blocked areas. You can also moisten the cotton on the active electrode with it.",
+      "why": "<b>Why thin:</b> the solution conducts. A thick layer runs into the eyes and down the neck and spreads the current to places you did not intend.",
+      "check": "The solution is only on the blocked areas, away from the eyes.",
+      "stop": "Burning as soon as it goes on: remove with water and do not carry on."
+    },
+    {
+      "title": "Negative pole: softening",
+      "text": "Select the negative pole. Place the active electrode on the skin, and only then slowly raise the intensity until the client feels a light tingle. Glide in small, continuous movements over the T-zone, for the time the manufacturer recommends. At the end, turn down to zero and only then lift off.",
+      "why": "<b>Why keep moving:</b> galvanic current that stays on one spot builds up there and can burn. Continuous movement spreads it over the whole area.",
+      "check": "A light, even tingle, and the skin is evenly pink.",
+      "stop": "Burning, pain, or a strong white or red patch in one spot: turn down to zero at once."
+    },
+    {
+      "title": "Extractions",
+      "text": "Wipe off the solution with a damp pad, and do extractions with gauze as in protocol 3.1. The blockages usually come out with less pressure than without softening.",
+      "why": "<b>Why not to persist even now:</b> softening helps, but strong pressure still tears the pore wall and leaves a spot or a mark.",
+      "check": "The blockage comes out whole with gentle pressure.",
+      "stop": "Two attempts with no result, blood, or the client flinches: leave the pore alone."
+    },
+    {
+      "title": "Positive pole: the essential finish",
+      "text": "Switch to the positive pole. Apply a calming serum suitable for this pole, and glide at low intensity over the whole treated area. Turn down to zero and only then lift off.",
+      "why": "<b>Why essential:</b> the negative pole and the alkaline solution leave the skin alkaline, open and irritated. The positive pole calms it and restores its natural acidity. Without this stage the redness lasts longer.",
+      "check": "The redness starts to fade.",
+      "stop": "Burning: lower the intensity, and if it does not pass, stop."
+    },
+    {
+      "title": "Finish: moisture and protection",
+      "text": "A calming or balancing mask for the skin type, followed by a light moisturiser and SPF 30 or higher.",
+      "why": "<b>Why protection:</b> after any device work the skin is a little more sensitive, and any sun mark in the next few days will stand out.",
+      "check": "The skin is calm, and the client knows what to do at home."
+    },
+    {
+      "title": "Cleaning the device and records",
+      "text": "Switch off the device. Clean and disinfect the active electrode, the passive electrode and the cables following the manufacturer's instructions. Write on the client's record card: the pole at each stage, the time, the areas, the settings you chose and how the skin reacted.",
+      "why": "<b>Why keep records:</b> at the next treatment you will know where to carry on from, and if there is ever a complaint, your records protect you.",
+      "check": "The equipment is clean and ready for the next client, and the record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "Slight pinkness for a few hours is expected",
+      "For two days: no home exfoliation, acids or retinol",
+      "No heavy make-up until the evening",
+      "Do not touch or squeeze spots",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why:</b> after softening and extractions the pores are open and the skin is slightly irritated. Acids and heavy make-up in the first few days irritate it further."
+  },
+  "doctor": "A burn, a blister, or a white or dark mark that remains after the treatment. Redness, swelling or burning that has not passed within 48 hours. Signs of infection: local heat, pus, pain that is getting worse. A mole that has changed in colour, shape or size. Record it, photograph it and refer to a doctor.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "As part of a cleansing facial, every 2–4 weeks, following the table."
+      ],
+      [
+        "Records you must keep",
+        "At every treatment: the pole at each stage, the time, the areas, the settings you chose, what came out in the extractions and how the skin reacted."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> when you know what happened last time, you change only one thing at a time and see what worked."
+  },
+  "tip": "Most unpleasant tingling with galvanic comes from gauze that has dried out or solution that has run out, not from high intensity. Before you raise the intensity, check the contact.",
+  "glossary": [
+    [
+      "galvanic current",
+      "A very weak direct current that flows in one direction between two electrodes. Used to soften blockages and to infuse water-based products."
+    ],
+    [
+      "desincrustation",
+      "Softening oil and blockages in the pores with galvanic current on the negative pole and an alkaline solution, before extractions."
+    ],
+    [
+      "comedones",
+      "Blocked pores: blackheads (open) or whiteheads (closed)."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. It reacts strongly to heat, friction and irritation."
+    ],
+    [
+      "oedema",
+      "A build-up of fluid in the tissue that causes swelling."
+    ],
+    [
+      "isotretinoin",
+      "A prescription medicine for severe acne. It thins the skin and slows healing for up to six months after stopping."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns. It helps predict the risk of marks."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ],
+    [
+      "passive electrode",
+      "A metal handle, wrapped in damp gauze, that the client holds in her hand or that lies under her shoulder. It closes the electrical circuit."
+    ],
+    [
+      "polarity",
+      "The direction of the galvanic current. On the negative pole (minus) the skin softens and opens. On the positive pole (plus) the skin calms, tightens and returns to its natural acidity."
+    ]
+  ],
+  "purpose": "To soften the oil that blocks the pores so extractions are easy and gentle, and to close the skin on the positive pole.",
+  "sources": [
+    "Operating manuals from galvanic device manufacturers: polarity, passive electrode, finishing on the positive pole (background research, no wording copied)",
+    "A technical training booklet from a professional skincare brand on salon devices: electrical contraindications and order of work",
+    "Collected protocols from professional skincare brands (background research, no wording copied)",
+    "Italian regulations on the list of devices permitted for beauty therapists (Decreto 206/2015)",
+    "Ministry of Labour beauty therapy curriculum and practical exam guidelines (Israel): electrical devices",
+    "Trivedi et al. 2017, Dermatologic treatments in pregnancy and lactation (PMC5418954), and a review of aesthetic treatments in pregnancy (PMC9364454)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "50–60 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Oily, combination, thick"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "Every 2–4 weeks"
+    ],
+    [
+      "Level",
+      "Advanced, with galvanic training"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Forgetting to finish on the positive pole",
+      "The positive pole is the last stage of every galvanic treatment that started on the negative."
+    ],
+    [
+      "Staying on one spot",
+      "Continuous movement all the time, even while you are talking to the client."
+    ],
+    [
+      "Switching on when the electrode is already on the skin",
+      "Intensity at zero, place it on the skin, and only then raise it slowly."
+    ],
+    [
+      "Lifting the electrode while the current is running",
+      "Turn down to zero, and only then lift off."
+    ],
+    [
+      "A product with oil or alcohol",
+      "Only water-based products that the manufacturer approves for galvanic."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"You will feel a small tingle, and maybe a metallic taste in your mouth. That is normal. If anything burns, tell me straight away and I will turn it down.\""
+    ],
+    [
+      "During",
+      "\"Now I am softening the blockages, so they will be easier to remove afterwards.\""
+    ],
+    [
+      "After",
+      "\"Your skin is a little pink and that will pass in the next few hours. Two days without acids or retinol, and sunscreen every morning.\""
+    ]
+  ]
+}
