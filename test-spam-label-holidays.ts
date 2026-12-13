@@ -23,9 +23,9 @@ ok('spam law: a message with the removal footer opens with "פרסומת", once'
 
 ok('spam law: applied where messages leave (server sender and the app\'s wa.me links)', () => {
   const wa = raw('lib/whatsapp.js');
-  assert.ok(/export async function sendWhatsApp\(phone, message, options = \{\}\) \{[\s\S]{0,200}message = withAdLabel\(message\);/.test(wa), 'first thing in sendWhatsApp, before it is logged or queued');
+  assert.ok(/export async function sendWhatsApp\(phone, message, options = \{\}\) \{[\s\S]{0,900}message = withAdLabel\(message, promoLang\);\s*\/\/ First check, before even the phone format/.test(wa), 'first thing in sendWhatsApp, before it is logged or queued (the Arabic lookup only for promotional text)');
   const app = raw('app/beautyos.jsx');
-  assert.ok(app.includes('encodeURIComponent(withAdLabel(msg))'), 'waMsg (single and group sends)');
+  assert.ok(app.includes('encodeURIComponent(withAdLabel(msg, getActiveLang()))'), 'waMsg (single and group sends), in the business language');
   assert.ok(app.includes('encodeURIComponent(withAdLabel(`שלום'), 'the gap-fill compose links');
 });
 

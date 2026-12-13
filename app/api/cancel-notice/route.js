@@ -16,6 +16,7 @@ import { createClient as createServerClient } from "../../../lib/supabase/server
 import { requireActiveTenant } from "../../../lib/planGuard";
 import { sendWhatsApp } from "../../../lib/whatsapp";
 import { cancelNoticeText } from "../../../lib/cancelNotice.js";
+import { langOfSettings } from "../../../lib/i18n/core.ts";
 import { fmtApptTime } from "../../../lib/apptTime";
 
 const admin = createClient(
@@ -57,8 +58,9 @@ export async function POST(request) {
     }
     if (!phone) return Response.json({ success: false, error: "אין ללקוחה מספר טלפון" }, { status: 400 });
 
-    const { data: st } = await admin.from("settings").select("business_name, therapist_name").eq("tenant_id", tenantId).maybeSingle();
+    const { data: st } = await admin.from("settings").select("business_name, therapist_name, branding").eq("tenant_id", tenantId).maybeSingle();
     const msg = cancelNoticeText({
+      lang: langOfSettings(st),
       clientName: appt.name,
       service: appt.service,
       date: appt.date,

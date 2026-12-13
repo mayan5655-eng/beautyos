@@ -20,6 +20,7 @@ import { APP_URL } from "../../../lib/appUrl";
 import { startMinute } from "../../../lib/apptTime";
 import { waMsgLink } from "../../../lib/whatsappLink";
 import { rebookMessageText } from "../../../lib/rebookMessage.js";
+import { langOfSettings } from "../../../lib/i18n/core.ts";
 
 const admin = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_URL,
@@ -69,6 +70,7 @@ export async function POST(request) {
     const brand = st?.branding && typeof st.branding === "object" ? st.branding : {};
     const { confirmUrl, cancelUrl } = confirmLinks(APP_URL, appt.id, { date: appt.date });
     const text = rebookMessageText({
+      lang: langOfSettings(st),
       name: appt.name,
       businessName: st?.business_name || "",
       service: appt.service,

@@ -19,6 +19,13 @@ import { sendWhatsApp } from "../../../lib/whatsapp";
 import { toWhatsAppNumber } from "../../../lib/phone";
 import { greet, lines, hebrewDate } from "../../../lib/messages.js";
 import { docNameHe, PAYMENT_NOTICE_HE } from "../../../lib/legalReceipts/policy.js";
+import { langOfSettings } from "../../../lib/i18n/core.ts";
+import { greetFor, dateFor } from "../../../lib/clientMessages.ts";
+
+// The payment confirmation for a business that chose Arabic (settings.branding.language). The method is stored in Hebrew; the
+// usual ones are named in Arabic, anything else is shown as she typed it. The tax document itself stays as the provider issued it.
+const METHOD_AR = { "מזומן": "نقدًا", "אשראי": "بطاقة ائتمان", "כרטיס אשראי": "بطاقة ائتمان", "ביט": "Bit", "פייבוקס": "PayBox", "העברה": "تحويل بنكي", "העברה בנקאית": "تحويل بنكي", "חבילה": "باقة", "צ'ק": "شيك" };
+const DOC_AR = { receipt: "إيصال", tax_invoice_receipt: "فاتورة ضريبية وإيصال" };
 
 const supabase = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_URL,
@@ -99,9 +106,10 @@ export async function POST(request) {
     // Business name from THIS tenant's settings (never trust the client).
     const { data: settingsRows } = await supabase
       .from("settings")
-      .select("business_name")
+      .select("business_name, branding")
       .eq("tenant_id", tenantId)
       .limit(1);
+    const lang = langOfSettings(settingsRows && settingsRows[0]);
     const businessName =
       (settingsRows && settingsRows[0]?.business_name) || "העסק";
 
@@ -124,7 +132,24 @@ export async function POST(request) {
       ? `${docNameHe(legal.legal_doc_type)}${legal.legal_doc_number ? " מספר " + legal.legal_doc_number : ""} מ${businessName}`
       : `${PAYMENT_NOTICE_HE} מ${businessName}`;
 
-    const msg = lines(
+    const method = payment_method || "מזומן";
+    const msg = lang === "ar" ? lines(
+      greetFor(client_name, "ar"),
+      legal
+        ? `${DOC_AR[legal.legal_doc_type] || DOC_AR.receipt}${legal.legal_doc_number ? " رقم " + legal.legal_doc_number : ""} من ${(settingsRows && settingsRows[0]?.business_name) || "المصلحة"}`
+        : `تأكيد دفع من ${(settingsRows && settingsRows[0]?.business_name) || "المصلحة"}`,
+      "",
+      `المبلغ: ₪${amount}`,
+      `الدفع: ${METHOD_AR[method] || method}${payments_text ? ` (${String(payments_text).slice(0, 120)})` : ""}`,
+      Number(tip) > 0 ? `إكرامية: ₪${Number(tip)}` : null,
+      date ? dateFor(date, "ar") : null,
+      "",
+      legal ? "المستند:" : null,
+      legal ? legal.legal_doc_url : null,
+      legal ? "" : "(تأكيد دفع، وليس مستندًا ضريبيًا)",
+      "",
+      "شكرًا، ونراك قريبًا."
+    ) : lines(
       greet(client_name),
       title,
       "",

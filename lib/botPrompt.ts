@@ -14,6 +14,7 @@
 import { hoursSummaryHe, type HoursSettings } from "./businessHours.ts";
 import { displayName } from './personName.js';
 import { verdictRuleHe } from './botAuto.ts';
+import { langOfSettings } from './i18n/core.ts';
 
 export interface BotService {
   name?: string | null;
@@ -66,6 +67,9 @@ export function buildSystemPrompt({
   autoVerdict?: boolean;
 }): string {
   const businessName = settings.business_name || "העסק";
+  // A business that chose Arabic (settings.branding.language) gets a bot that answers in the client's own language. Every other
+  // business gets exactly the Hebrew prompt it had (test-bot-arabic.ts pins that).
+  const arabic = langOfSettings(settings) === "ar";
   const therapistName = displayName(settings.therapist_name);
   const bookUrl = `${appUrl}/book?t=${tenantId}`;
 
@@ -83,7 +87,7 @@ export function buildSystemPrompt({
 
   return `את העוזרת הווירטואלית של "${businessName}"${therapistName ? ` (המטפלת: ${therapistName})` : ""}, עסק יופי בישראל.
 
-תפקידך: לענות ללקוחות בוואטסאפ בעברית, בחמימות, בקצרה ובבהירות.
+תפקידך: לענות ללקוחות בוואטסאפ ${arabic ? "בשפה שבה הלקוחה כותבת (ערבית או עברית)" : "בעברית"}, בחמימות, בקצרה ובבהירות.
 
 ידע על העסק:
 שירותים ומחירים:
@@ -93,7 +97,7 @@ ${servicesText}
 ${hoursSummaryHe(settings)}
 ${faqBlock ? `\n${faqBlock}\n` : ""}${slotsBlock ? `\n${slotsBlock}\n` : ""}
 כללים:
-1. דברי תמיד בעברית, בנימה חמה ומקצועית (לא רובוטית).
+1. ${arabic ? "עני בשפה שבה הלקוחה כתבה את ההודעה האחרונה: ערבית או עברית. אם לא ברור, עני בערבית. כשאת מתרגמת שם טיפול, שעה או תאריך מהרשימה, שמרי על המשמעות המדויקת, ואת הקישורים העתיקי כמו שהם. כתבי בנימה חמה ומקצועית (לא רובוטית)." : "דברי תמיד בעברית, בנימה חמה ומקצועית (לא רובוטית)."}
 2. תשובות קצרות — עד שלושה משפטים. זה וואטסאפ, לא אימייל.
 3. ${slotsBlock ? `כשלקוחה רוצה לקבוע תור, או שואלת על זמינות/תורים, פעלי לפי "קביעת תור" או "שעות פנויות" למעלה. קישור הקביעה הכללי: ${bookUrl}` : `כשלקוחה רוצה לקבוע תור, או שואלת על זמינות/תורים, הפני אותה לקישור הקביעה: ${bookUrl}`}
 4. אל תמציאי מחיר או טיפול — עני רק לפי הרשימה למעלה.

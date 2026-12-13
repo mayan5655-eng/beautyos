@@ -99,6 +99,8 @@ export const CM = {
   reminderOn: { he: 'תזכורת לתור שלך ב{biz}:', ar: 'تذكير بموعدك في {biz}:', en: 'A reminder of your appointment at {biz}:' },
   confirmAsk: { he: 'מגיעה? אפשר לאשר כאן:', ar: 'هل ستأتين؟ يمكنك التأكيد هنا:', en: 'Coming? You can confirm here:' },
   cancelAsk: { he: 'צריכה לבטל? כאן:', ar: 'تحتاجين إلى الإلغاء؟ هنا:', en: 'Need to cancel? Here:' },
+  reminderIsToday: { he: 'תזכורת לתור שלך ב{biz} היום.', ar: 'تذكير بموعدك اليوم في {biz}.', en: 'A reminder of your appointment today at {biz}.' },
+  reminderIsTomorrow: { he: 'תזכורת לתור שלך ב{biz} מחר.', ar: 'تذكير بموعدك غدًا في {biz}.', en: 'A reminder of your appointment tomorrow at {biz}.' },
 } as const;
 
 export const say = (key: keyof typeof CM, lang: Lang, vars?: Record<string, string | number>): string => pick(CM[key], lang, vars);

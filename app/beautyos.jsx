@@ -601,7 +601,7 @@ function waMsg(phone, msg) {
   const clean = phone.replace(/\D/g,"");
   const intl = clean.startsWith("0") ? "972" + clean.slice(1) : clean;
   // A promotional message opens with "פרסומת" (lib/marketingConsent.js withAdLabel); anything else is unchanged.
-  return `https://wa.me/${intl}?text=${encodeURIComponent(withAdLabel(msg))}`;
+  return `https://wa.me/${intl}?text=${encodeURIComponent(withAdLabel(msg, getActiveLang()))}`;
 }
 // The browser has no signing secret and must never be given one, so the signed
 // links are minted by /api/confirm/link, which checks the session and that the
@@ -743,6 +743,28 @@ function waConfirmLink(phone, name, service, date, time, links, extra = {}) {
   const businessName = (extra.businessName || "").trim();
   const address = (extra.address || "").trim();
   const arrivalNote = (extra.arrivalNote || "").trim();
+  // A business that chose Arabic or English (her app follows that language): the client gets it in that language, built from the
+  // same pieces as the automatic reminder (lib/clientMessages.ts). Hebrew is the message below, unchanged.
+  const lang = getActiveLang();
+  if (lang !== "he") {
+    const dw = dayWordFor(date);
+    return waMsg(phone, msgLines(
+      cmGreetFor(name, lang, "✦"),
+      cmSay(dw === " היום" ? "reminderIsToday" : dw === " מחר" ? "reminderIsTomorrow" : "reminder", lang, { biz: businessName || cmSay("business", lang) }),
+      "",
+      service,
+      `${cmDateFor(date, lang)}, ${time}`,
+      address ? "" : null,
+      address ? `${address}` : null,
+      address ? msgMapsLink(address) : null,
+      arrivalNote ? "" : null,
+      arrivalNote || null,
+      "",
+      cmSay("toConfirm", lang, { url: confirmUrl }),
+      cmMoveLineFor(links.rescheduleUrl, extra.branding, lang),
+      cmSay("cancelHere", lang, { url: cancelUrl })
+    ));
+  }
   return waMsg(
     phone,
     msgLines(
@@ -770,10 +792,28 @@ function waBirthday(phone, name, businessName, automations) {
 }
 
 function waReview(phone, name) {
-  return waMsg(phone, `שלום ${name}! \nתודה שביקרת אצלנו!\nנשמח מאוד אם תשאירי לנו ביקורת \nזה לוקח רק דקה ועוזר לנו מאוד! `);
+  // In the business's language (her app follows it); the Hebrew is the text it always was.
+  return waMsg(phone, pick({
+    he: `שלום ${name}! \nתודה שביקרת אצלנו!\nנשמח מאוד אם תשאירי לנו ביקורת \nזה לוקח רק דקה ועוזר לנו מאוד! `,
+    ar: `مرحبا ${name}\nشكرًا على زيارتك.\nيسعدنا كثيرًا أن تكتبي لنا رأيك.\nيأخذ ذلك دقيقة فقط ويساعدنا كثيرًا.`,
+    en: `Hi ${name}\nThank you for visiting us.\nWe would love it if you left us a review.\nIt takes a minute and helps us a lot.`,
+  }, getActiveLang()));
 }
 
 function waPayment(phone, name, amount, service, method, businessPhone) {
+  const lang = getActiveLang();
+  if (lang !== "he") {
+    // The method names stay as people know them (Bit, PayBox); the rest in the business's language.
+    let line = "";
+    if (method==="ביט"&&businessPhone) line=`\nBit: ${businessPhone}`;
+    else if (method==="פייבוקס") line=`\nPayBox`;
+    else if (method==="העברה") line=pick({ he: "", ar: "\nتحويل بنكي", en: "\nBank transfer" }, lang);
+    return waMsg(phone, pick({
+      he: "",
+      ar: `مرحبا ${name}\nشكرًا على زيارتك.\nللدفع مقابل ${service}:\nالمبلغ: ₪${amount}${line}\n\nشكرًا جزيلًا`,
+      en: `Hi ${name}\nThank you for your visit.\nPayment for ${service}:\nAmount: ₪${amount}${line}\n\nThank you`,
+    }, lang));
+  }
   let payLine = "";
   if (method==="ביט"&&businessPhone) payLine=`\nביט: ${businessPhone}`;
   else if (method==="פייבוקס") payLine=`\nפייבוקס`;
@@ -805,7 +845,8 @@ const emptyClient = {name:"",phone:"",birthday:"",skinType:"",allergies:"",medic
 // skintype: the table has both, and the rest of the app writes camelCase.
 import { parseImportGrid, detectHeaderRow, buildServiceRows, buildImportRows, buildApptRows, withServiceDefaults, countExistingServices, IMPORT_SPEC, importPhoneKey } from "@/lib/importMapping";
 import { vcardImportText, isVcardFile, VCARD_ACCEPT } from "@/lib/vcard";
-import { LANGS, LANG_LABELS, langOfSettings, speechLangOf } from "@/lib/i18n/core";
+import { LANGS, LANG_LABELS, langOfSettings, speechLangOf, pick } from "@/lib/i18n/core";
+import { say as cmSay, greetFor as cmGreetFor, dateFor as cmDateFor, moveLineFor as cmMoveLineFor } from "@/lib/clientMessages";
 import { applyOwnerLang, cachedOwnerLang, devLangOverride } from "@/lib/i18n/ownerLang";
 import { tr, trv, uiDir, getActiveLang } from "@/lib/i18n/tr";
 import { academyEnabled } from "@/lib/academy";

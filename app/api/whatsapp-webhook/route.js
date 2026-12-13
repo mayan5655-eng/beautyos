@@ -28,7 +28,7 @@ import { botAutoEnabled, botAutoOn, parseVerdict, decideBotAutoSend } from "@/li
 import { ACTIVE_OR_NULL } from "@/lib/serviceActive";
 import { hit } from "@/lib/rateLimit";
 import { isAuthorizedWebhook, webhookUnauthorized } from "../../../lib/webhookAuth";
-import { optOutFields, isOptOutReply } from "../../../lib/marketingConsent";
+import { optOutFields, isOptOutReply, optOutAckText } from "../../../lib/marketingConsent";
 import { phoneVariants } from "../../../lib/clientData";
 import { mapGreenApiDeliveryStatus } from "../../../lib/greenApi/deliveryStatus.ts";
 
@@ -189,7 +189,7 @@ async function generateReply({ message, clientName, tenantId, history = [] }) {
 
 // Records "הסר" for one business: her client cards and leads with this phone stop getting marketing. With ack, a short "removed"
 // message goes back once (not again if she was already removed).
-async function recordOptOut(tenantId, senderChatId, senderName, ack) {
+async function recordOptOut(tenantId, senderChatId, senderName, ack, text = "") {
   try {
     const variants = phoneVariants(senderToPhone(senderChatId));
     if (!variants.length) return;
@@ -205,7 +205,7 @@ async function recordOptOut(tenantId, senderChatId, senderName, ack) {
     const { error: leadErr } = await supabase.from("leads").update(optOutFields()).eq("tenant_id", tenantId).in("phone", variants);
     if (leadErr && !/marketing_opted_out_at|schema cache|does not exist/i.test(leadErr.message || "")) console.error("[whatsapp-webhook] lead opt-out not recorded:", leadErr.message);
     if (ack && ((cards || []).length === 0 || fresh.length > 0)) {
-      await sendWhatsApp(senderToPhone(senderChatId), "הוסרת מרשימת ההודעות. מעכשיו לא יישלחו אלייך הודעות שיווק. תזכורות לתורים ימשיכו להגיע.", { name: senderName || "לקוחה", type: "marketing_optout_ack", tenantId });
+      await sendWhatsApp(senderToPhone(senderChatId), optOutAckText(text), { name: senderName || "לקוחה", type: "marketing_optout_ack", tenantId });
     }
   } catch (e) { console.error("[whatsapp-webhook] opt-out failed:", e?.message); }
 }
@@ -290,7 +290,7 @@ export async function POST(request) {
     }
     if (!tenantId && centralTenants.length > 1 && isOptOutReply(text)) {
       for (const t of centralTenants) await recordOptOut(t, senderChatId, senderName, false);
-      await sendWhatsApp(senderToPhone(senderChatId), "הוסרת מרשימת ההודעות. מעכשיו לא יישלחו אלייך הודעות שיווק. תזכורות לתורים ימשיכו להגיע.", { name: senderName || "לקוחה", type: "marketing_optout_ack", tenantId: centralTenants[0] });
+      await sendWhatsApp(senderToPhone(senderChatId), optOutAckText(text), { name: senderName || "לקוחה", type: "marketing_optout_ack", tenantId: centralTenants[0] });
       return Response.json({ ok: true, optOut: true, tenants: centralTenants.length });
     }
 
@@ -307,7 +307,7 @@ export async function POST(request) {
       // The same cap as the bot below: a loop of "הסר" must not become a loop of lookups and acknowledgements.
       const optBurst = hit(`wa-optout:${tenantId}:${senderToPhone(senderChatId) || senderChatId}`, { limit: 5, windowMs: 10 * 60_000 });
       if (!optBurst.ok) return Response.json({ ok: true, optOut: "rate-limited" });
-      await recordOptOut(tenantId, senderChatId, senderName, true);
+      await recordOptOut(tenantId, senderChatId, senderName, true, text);
       return Response.json({ ok: true, optOut: true });
     }
 

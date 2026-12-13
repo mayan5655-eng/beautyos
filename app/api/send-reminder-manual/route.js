@@ -22,6 +22,8 @@ import { sendWhatsApp } from "../../../lib/whatsapp";
 import { confirmLinks } from "../../../lib/confirmToken";
 import { startMinute } from "../../../lib/apptTime";
 import { greet, lines, hebrewDate, timeRange, durationHe, mapsLink, moveLine } from "../../../lib/messages.js";
+import { langOfSettings } from "../../../lib/i18n/core.ts";
+import { say, greetFor, dateFor, durationFor, moveLineFor } from "../../../lib/clientMessages.ts";
 import { isPersonal } from "../../../lib/calendarKind";
 import { isMissingColumnError } from "../../../lib/pgError";
 import { markReminderHandled } from "../../../lib/reminders/handled.js";
@@ -147,7 +149,27 @@ export async function POST(request) {
     const todayIL = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Jerusalem" }).format(new Date());
     const dayDiff = Math.round((Date.parse(String(appt.date).slice(0, 10)) - Date.parse(todayIL)) / 86_400_000);
     const dayWord = dayDiff === 0 ? " היום" : dayDiff === 1 ? " מחר" : "";
-    const message = lines(
+    // A business that chose Arabic (or English) sends this in its language, built like the cron's (lib/clientMessages.ts). Hebrew
+    // is the message below, unchanged.
+    const lang = langOfSettings(settingsRow);
+    const bizName = settingsRow?.business_name || say("business", lang);
+    const durationClient = durationFor(appt.duration, lang);
+    const message = lang !== "he" ? lines(
+      greetFor(appt.name, lang, "✦"),
+      say(dayDiff === 0 ? "reminderIsToday" : dayDiff === 1 ? "reminderIsTomorrow" : "reminder", lang, { biz: bizName }),
+      "",
+      durationClient ? `${appt.service} · ${durationClient}` : appt.service,
+      `${dateFor(appt.date, lang)}, ${timeRange(startMinute(appt), appt.duration)}`,
+      address ? "" : null,
+      address ? `📍 ${address}` : null,
+      address ? mapsLink(address) : null,
+      arrivalNote ? "" : null,
+      arrivalNote || null,
+      "",
+      say("toConfirm", lang, { url: confirmLink }),
+      moveLineFor(moveLink, brandJson, lang),
+      say("cancelHere", lang, { url: cancelLink })
+    ) : lines(
       greet(appt.name),
       `תזכורת לתור שלך ב${businessName}${dayWord}.`,
       "",

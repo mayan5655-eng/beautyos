@@ -41,9 +41,24 @@ const SENSITIVE = [
   'לבטל', 'ביטול', 'מבטלת', 'להזיז', 'לדחות', 'לשנות את התור', 'להחליף תור',
 ];
 
+// The same subjects in Arabic, for businesses that chose Arabic. Written in the normalised spelling sensitiveMessage compares in
+// (no diacritics, every alef form as ا, final ى as ي). A false match only sends the answer to her queue, so the list leans wide;
+// short roots that sit inside everyday words (ألم inside الموعد, حمل inside تحميل) are left out on purpose.
+const SENSITIVE_AR = [
+  'حامل', 'الحمل', 'رضاعة', 'ترضع', 'مرضعة', 'دواء', 'ادوية', 'روكتان', 'روكيتان', 'اكيوتان', 'مضاد حيوي', 'كورتيزون', 'حساسية', 'حساسة',
+  'وجع', 'يوجع', 'بيوجع', 'بوجعني', 'حرق', 'يحرق', 'حكة', 'بحك', 'احمرار', 'طفح', 'حبوب حمرا', 'تورم', 'انتفاخ', 'منفوخ', 'التهاب', 'جرح', 'نزيف', 'صديد',
+  'سرطان', 'كيماوي', 'سكري', 'مرض', 'طبيب', 'دكتور',
+  'شكوى', 'مش راضية', 'غير راضية', 'زعلانة', 'استرجاع', 'استرداد', 'ترجيع المصاري', 'تعويض', 'محامي',
+  'الغاء', 'الغي', 'بلغي', 'تاجيل', 'اجل الموعد', 'تغيير الموعد', 'اغير الموعد', 'غير الموعد', 'نقل الموعد',
+];
+
+const normAr = (t: string) => t.replace(/[\u064B-\u065F\u0670\u0640]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي');
+
 export function sensitiveMessage(text: string | null | undefined): boolean {
   const t = String(text || '').replace(/[֑-ׇ]/g, '');
-  return SENSITIVE.some((w) => t.includes(w));
+  if (SENSITIVE.some((w) => t.includes(w))) return true;
+  const a = normAr(t);
+  return SENSITIVE_AR.some((w) => a.includes(w));
 }
 
 /**
