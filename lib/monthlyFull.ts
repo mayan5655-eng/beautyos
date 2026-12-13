@@ -74,7 +74,7 @@ export function monthBounds(m: MonthRef): { from: string; to: string } {
   return { from: `${m.year}-${p(m.month + 1)}-01`, to: `${m.year}-${p(m.month + 1)}-${p(daysInMonth(m.year, m.month))}` };
 }
 
-export type FullAppt = { id?: unknown; client_id?: unknown; date?: unknown; confirmation_status?: unknown; kind?: unknown };
+export type FullAppt = { id?: unknown; client_id?: unknown; date?: unknown; confirmation_status?: unknown; kind?: unknown; source?: unknown };
 export type FullClient = { id?: unknown; name?: unknown; phone?: unknown; status?: unknown };
 export type LedgerRow = { kind?: unknown; amount?: unknown; created_at?: unknown };
 
@@ -116,6 +116,9 @@ export type MonthFull = {
   lapsed: { count: number; minDays: number; clients: { id: string; name: string; phone: string; lastVisit: string; days: number }[] };
   products: { income: number; units: number } | null;
   vouchers: { soldCount: number; soldAmount: number; redeemedCount: number | null; redeemedAmount: number | null } | null;
+  /** Bookings made through the WhatsApp bot's links this month (appointments.source = 'bot', lib/botSlots.ts), and what their paid
+   *  receipts brought in (net, like everything here). Null when there was none: the line is never shown as a zero. */
+  bot: { bookings: number; income: number } | null;
   headline: string;
 };
 
@@ -192,6 +195,21 @@ export function buildMonthFull(i: {
     .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'he')).slice(0, 3)
     .map(([name, v]) => ({ name, income: Math.round(net(v)) }));
 
+  // What the WhatsApp bot brought: bookings made through its links whose day is in this month (up to today), not cancelled
+  // and not a no-show, and the money on the receipts tied to them. Only what the link proves; a receipt with no appointment
+  // id is not guessed onto the bot.
+  const botIds = new Set<string>();
+  for (const a of i.appointments || []) {
+    if (a.source !== 'bot' || !isVisit(a) || a.kind === 'personal') continue;
+    const d = apptDay(a);
+    if (d && d.n <= today.n && inMonth(d, m, days) && a.id != null) botIds.add(String(a.id));
+  }
+  let bot: MonthFull['bot'] = null;
+  if (botIds.size) {
+    const paid = cur.filter((r) => botIds.has(String((r as { appointment_id?: unknown }).appointment_id ?? '')));
+    bot = { bookings: botIds.size, income: Math.round(net(sum(paid))) };
+  }
+
   // Average per visit: what a paid treatment brought in, on average (voucher and products-only sales are not visits).
   const visitReceipts = cur.filter((r) => !notAVisit(r) && (Number(r.amount) || 0) > 0);
   const avgPerVisit = visitReceipts.length ? Math.round(net(sum(visitReceipts)) / visitReceipts.length) : null;
@@ -253,7 +271,7 @@ export function buildMonthFull(i: {
     prevIsPartial: isCurrent, netOfVat, hasData, income,
     visits: compareMonths(visits, prevVisits), newClients, returningClients, noShows, avgPerVisit, top,
     lapsed: { count: lapsedAll.length, minDays: lapsedMin, clients: lapsedAll.slice(0, LAPSED_SHOWN) },
-    products, vouchers, headline,
+    products, vouchers, bot, headline,
   };
 }
 
@@ -262,6 +280,7 @@ export function monthlyNotice(r: MonthFull): { title: string; body: string } | n
   if (!r.hasData) return null;
   const parts = [`ב${r.monthName} הכנסת ${nis(r.income.cur)}${r.netOfVat ? ' (לפני מע"מ)' : ''}, ${r.visits.cur === 1 ? 'ביקור אחד' : `${r.visits.cur} ביקורים`}.`];
   if (r.top[0]) parts.push(`הטיפול שהכניס הכי הרבה: ${r.top[0].name}.`);
+  if (r.bot) parts.push(r.bot.bookings === 1 ? 'בוט הווטסאפ הביא תור אחד.' : `בוט הווטסאפ הביא ${r.bot.bookings} תורים.`);
   if (r.lapsed.count > 0) parts.push(r.lapsed.count === 1 ? `לקוחה אחת לא חזרה כבר יותר מ-${r.lapsed.minDays} ימים.` : `${r.lapsed.count} לקוחות לא חזרו כבר יותר מ-${r.lapsed.minDays} ימים.`);
   parts.push('הדוח המלא מחכה לך 🌸');
   return { title: `הדוח החודשי שלך: ${r.monthName}`, body: parts.join(' ') };

@@ -3381,5 +3381,8 @@
   "ראש השנה": "Rosh Hashanah",
   "שבועות": "Shavuot",
   "שנה חדשה טובה": "Happy New Year",
-  "שנה טובה ומתוקה": "A good and sweet year"
+  "שנה טובה ומתוקה": "A good and sweet year",
+  "{0} תורים נקבעו דרך הבוט": "{0} bookings made through the bot",
+  "ושולמו עליהם {0}": "and {0} was paid for them",
+  "תור אחד נקבע דרך הבוט": "One booking made through the bot"
 }

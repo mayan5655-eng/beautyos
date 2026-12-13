@@ -53,9 +53,11 @@ export async function loadMonthFull(db: Db, tenantId: string, settings: MonthlyS
   const showProducts = productsVisible(settings as never);
 
   const [rc, ap, cl] = await Promise.all([
-    readAllRows(db, 'receipts', { columns: 'id, amount, created_at, service, items', filter: (q: any) => byTenant(q).gte('created_at', since).lt('created_at', until) }), // eslint-disable-line @typescript-eslint/no-explicit-any
+    // appointment_id ties a payment to a booking the bot made (MonthFull.bot); optional, like kind and source below.
+    readDroppingMissing(db, 'receipts', { columns: 'id, amount, created_at, service, items, appointment_id', filter: (q: any) => byTenant(q).gte('created_at', since).lt('created_at', until) }, ['appointment_id']), // eslint-disable-line @typescript-eslint/no-explicit-any
     // All of her appointments: first visits, "has she come back" and "is something booked ahead" need the whole history.
-    readDroppingMissing(db, 'appointments', { columns: 'id, client_id, date, confirmation_status, kind', filter: byTenant }, ['kind']),
+    // source: where a booking came from (add_booking_source.sql); 'bot' feeds the bot line.
+    readDroppingMissing(db, 'appointments', { columns: 'id, client_id, date, confirmation_status, kind, source', filter: byTenant }, ['kind', 'source']),
     // '*': an archived card (status) is not on every schema version, so no column list can name it safely.
     readAllRows(db, 'clients', { columns: '*', filter: byTenant }),
   ]);

@@ -130,6 +130,15 @@ export default function MonthlyScreen() {
                     )}
                   </section>
 
+                  {r.bot && (
+                    <section aria-label={tr("בוט הווטסאפ")} data-testid="monthly-bot" style={{ ...card, marginTop: 14 }}>
+                      <h2 style={h2}>{tr("בוט הווטסאפ")}</h2>
+                      <p style={{ fontSize: 'var(--t-sm)', color: 'var(--ink)', margin: '8px 0 0' }}>
+                        {r.bot.bookings === 1 ? tr("תור אחד נקבע דרך הבוט") : tr("{0} תורים נקבעו דרך הבוט", [r.bot.bookings])}
+                        {r.bot.income > 0 ? `, ${tr("ושולמו עליהם {0}", [money(r.bot.income)])}` : ''}
+                      </p>
+                    </section>
+                  )}
                   {(r.products || r.vouchers) && (
                     <section aria-label={tr("מוצרים ושוברים")} data-testid="monthly-extras" style={{ ...card, marginTop: 14, display: 'flex', flexDirection: 'column', gap: 6 }}>
                       {r.products && (
