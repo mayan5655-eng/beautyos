@@ -3243,5 +3243,8 @@
  "הפכה ללקוחה": "Became a client",
  "לקוחות נוספות לא ברשימה: הן לא הסכימו לקבל עדכונים ומבצעים, או ביקשו הסרה.": "more clients aren't on the list: they didn't agree to receive updates and offers, or asked to be removed.",
  "ממתין לחתימה": "Awaiting signature",
- "אין סריקות עדיין. סריקה חדשה נמצאת למעלה, תחת \"עוד פעולות\".": "No scans yet. A new scan is above, under \"More actions\"."
+ "אין סריקות עדיין. סריקה חדשה נמצאת למעלה, תחת \"עוד פעולות\".": "No scans yet. A new scan is above, under \"More actions\".",
+ "הבוט שולח לבד תשובות פשוטות": "The bot sends simple answers by itself",
+ "כרגע כל תשובה של הבוט מחכה לך כטיוטה, ואת שולחת אותה בעצמך.": "Right now every bot answer waits for you as a draft, and you send it yourself.",
+ "שעות, מחירים, טיפולים מהרשימה, התשובות שכתבת ושעות פנויות ביומן נשלחים מיד. שאלות על העור, בריאות, הריון, תלונות וביטולים מחכים לך כטיוטה.": "Hours, prices, treatments from your list, your own answers and free times in the calendar go out right away. Questions about skin, health, pregnancy, complaints and cancellations wait for you as a draft."
 }
