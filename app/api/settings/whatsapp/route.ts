@@ -28,7 +28,7 @@ import { botAccessFor } from '@/lib/botAccess';
 import { readCredentials, writeToken, clearToken } from '@/lib/greenApi/credentials';
 import {
   botConnectBase, cleanInstanceId, cleanApiToken, cleanApiUrl, instanceState, pointWebhook, webhookSettings, CONNECT_MSG,
-  DEFAULT_GREEN_API_URL, pairingPhone, pairingCode, qrCode, partnerEnabled, partnerCreateInstance, partnerDeleteInstance, LINK_MSG,
+  DEFAULT_GREEN_API_URL, pairingPhone, pairingCode, qrCode, partnerEnabled, partnerCreateInstance, partnerDeleteInstance, partnerInstanceIds, LINK_MSG,
 } from '@/lib/greenApi/connect';
 
 export const dynamic = 'force-dynamic';
@@ -156,9 +156,11 @@ export async function DELETE() {
   const cred = await readCredentials(t.tenantId);
   if (cred) {
     const apiUrl = cred.apiUrl || DEFAULT_GREEN_API_URL;
-    // A partner instance is Kalmea's and billed daily: log out and delete it. GreenAPI refuses to delete one that is not ours
-    // (her own account's instance), and then we only stop its webhook. Removing the mapping below is what matters either way.
-    const deleted = partnerEnabled(process.env) && await partnerDeleteInstance(process.env, apiUrl, cred.idInstance, cred.apiToken);
+    // A partner instance is Kalmea's and billed daily: log out and delete it. Only an instance the partner account owns
+    // (partnerInstanceIds); her own account's instance is never logged out, it only stops sending to us. Removing the mapping below
+    // is what matters either way.
+    const ours = partnerEnabled(process.env) ? await partnerInstanceIds(process.env) : null;
+    const deleted = !!ours && ours.has(String(cred.idInstance)) && await partnerDeleteInstance(process.env, apiUrl, cred.idInstance, cred.apiToken);
     if (!deleted) await pointWebhook(apiUrl, cred.idInstance, cred.apiToken, { webhookUrl: '', webhookUrlToken: '' });
   }
 

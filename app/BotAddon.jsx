@@ -52,7 +52,7 @@ export default function BotAddon({ pc, onChange }) {
       const { ok, status, j } = await call('POST', { requestId: rid });
       if (ok) {
         setConfirm(false);
-        setSt((s) => ({ ...s, view: 'active', periodEnd: j.periodEnd }));
+        setSt((s) => ({ ...s, view: 'active', periodEnd: j.periodEnd, releaseOn: null }));
         setMsg({ text: j.charged ? tr('הבוט הופעל. עכשיו מחברים למטה את מספר הווטסאפ של העסק') : tr('המנוי לבוט ממשיך'), bad: false });
         onChange && onChange();
         return;
@@ -121,6 +121,7 @@ export default function BotAddon({ pc, onChange }) {
       {st.view === 'canceled' && (
         <div>
           <p style={text}>{tr('המנוי לבוט בוטל. הבוט ימשיך לענות עד {0}, ולא תחויבי יותר.', [end])}</p>
+          {st.releaseOn && <p style={text}>{tr('אם המנוי לא יחודש, החיבור לווטסאפ יוסר ב-{0}.', [dateHe(st.releaseOn)])}</p>}
           <button type="button" disabled={busy} onClick={buyResume} style={primary}>{tr('המשך המנוי לבוט')}</button>
         </div>
       )}
@@ -128,6 +129,7 @@ export default function BotAddon({ pc, onChange }) {
       {st.view === 'lapsed' && (
         <div>
           <p style={{ ...text, color: 'var(--danger)' }}>{tr('החיוב החודשי לבוט לא עבר, והבוט הפסיק לענות ללקוחות.')}</p>
+          {st.releaseOn && <p style={text}>{tr('אם הבוט לא יופעל מחדש, החיבור לווטסאפ יוסר ב-{0}. אחר כך אפשר יהיה לחבר שוב.', [dateHe(st.releaseOn)])}</p>}
           {st.card
             ? (!confirm && <button type="button" disabled={busy} onClick={openConfirm} style={primary}>{tr('הפעלה מחדש ב-{0} לחודש', [priceHe(price)])}</button>)
             : <p style={text}>{tr('כדי להפעיל את הבוט צריך כרטיס שמור במנוי שלך. אפשר להוסיף אותו במסך המנוי.')}</p>}
@@ -145,7 +147,7 @@ export default function BotAddon({ pc, onChange }) {
     try {
       const { ok, j } = await call('POST', { requestId: newRequestId() });
       if (!ok) { setMsg({ text: j && j.error ? tr(j.error) : tr('החיוב לא הצליח, נסי שוב'), bad: true }); return; }
-      setSt((s) => ({ ...s, view: 'active', periodEnd: j.periodEnd }));
+      setSt((s) => ({ ...s, view: 'active', periodEnd: j.periodEnd, releaseOn: null }));
       setMsg({ text: tr('המנוי לבוט ממשיך'), bad: false });
     } catch {
       setMsg({ text: tr('משהו השתבש. כדאי לנסות שוב'), bad: true });

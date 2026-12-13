@@ -8,6 +8,8 @@ import { israelDate, nextMonthDate, botAddonPaid, botAddonExpired, botAddonView,
 import { buyBotAddon, cancelBotAddon, renewBotAddons, type Deps, type PaymentRecord } from './lib/billing/service.ts';
 import { botConnectEnabled } from './lib/greenApi/connect.ts';
 import { botAccessFor } from './lib/botAccess.ts';
+import { addDays, releaseDateOf, releaseDue, releaseUnpaidBotInstances, RELEASE_AFTER_DAYS } from './lib/botRelease.ts';
+import { partnerInstanceIds } from './lib/greenApi/connect.ts';
 
 const raw = (p: string) => readFileSync(p, 'utf8');
 const T = '22222222-3333-4444-5555-666666666666';
@@ -189,5 +191,57 @@ assert.match(raw('app/api/settings/whatsapp/route.ts'), /botAccessFor\(/);
 const sql = raw('supabase/migrations/add_bot_addon_2026-12-13.sql');
 assert.match(sql, /create table if not exists public\.billing_recurring_addons/);
 assert.match(sql, /enable row level security/);
+
+// ── releasing an unpaid connection a week after the bot stopped (owner 2026-12-13: "כן") ──
+assert.equal(RELEASE_AFTER_DAYS, 7);
+assert.equal(addDays('2026-12-28', 7), '2027-01-04');
+assert.equal(addDays('2026-12-13', -7), '2026-12-06');
+assert.equal(releaseDateOf(row('lapsed', '2026-12-06')), '2026-12-13');
+assert.equal(releaseDue(row('lapsed', '2026-12-06'), today), true);
+assert.equal(releaseDue(row('lapsed', '2026-12-07'), today), false, 'six days: not yet');
+assert.equal(releaseDue(row('canceled', '2026-12-01'), today), true);
+assert.equal(releaseDue(row('canceled', '2027-01-01'), today), false, 'a canceled month still paid');
+assert.equal(releaseDue(row('active', '2026-12-01'), today), false, 'an active row waits for its renewal');
+assert.equal(releaseDue(null, today), false);
+{
+  const PE = { GREENAPI_PARTNER_TOKEN: 'gac.p' };
+  const urls: string[] = [];
+  const gf = (owned: unknown, del = true) => (async (url: string) => {
+    urls.push(String(url));
+    if (String(url).includes('/getInstances/')) return new Response(JSON.stringify(owned), { status: 200 });
+    if (String(url).includes('/deleteInstanceAccount/')) return new Response(JSON.stringify({ deleteInstanceAccount: del }), { status: 200 });
+    return new Response('{}', { status: 200 }); // logout
+  }) as unknown as typeof fetch;
+  assert.deepEqual([...(await partnerInstanceIds(PE, gf([{ idInstance: 1101000001 }, { idInstance: 1101000002, deleted: true }])))!], ['1101000001']);
+  assert.equal(await partnerInstanceIds({}, gf([])), null);
+  assert.equal(await partnerInstanceIds(PE, gf({ code: 401 })), null, 'an error is not an empty list');
+
+  const A = 'aaaaaaaa-0000-0000-0000-000000000001', B = 'bbbbbbbb-0000-0000-0000-000000000002', C = 'cccccccc-0000-0000-0000-000000000003';
+  const forgotten: string[] = [];
+  const deps = {
+    listStopped: async () => [{ ...row('lapsed', '2026-12-01'), tenant_id: A }, { ...row('canceled', '2026-12-05'), tenant_id: B }, { ...row('lapsed', '2026-12-10'), tenant_id: C }],
+    readCredentials: async (t: string) => ({ [A]: { idInstance: '1101000001', apiToken: 'a'.repeat(30) }, [B]: { idInstance: '7103999999', apiToken: 'b'.repeat(30) }, [C]: { idInstance: '1101000003', apiToken: 'c'.repeat(30) } } as any)[t],
+    forget: async (t: string) => { forgotten.push(t); return true; },
+  };
+  urls.length = 0;
+  const r = await releaseUnpaidBotInstances(deps, PE, { now: NOW, fetch: gf([{ idInstance: 1101000001 }, { idInstance: 1101000003 }]) });
+  assert.deepEqual(r, { checked: 2, released: 1, notOurs: 1, failed: 0 });
+  assert.deepEqual(forgotten, [A], 'only the partner instance unpaid for a week');
+  assert.ok(!urls.some((u) => u.includes('waInstance7103999999')), 'her own account\'s instance is never logged out');
+  assert.ok(!urls.some((u) => u.includes('1101000003')), 'C stopped only 3 days ago');
+  // partner mode off, or the owned list unreadable: nothing is deleted
+  assert.equal((await releaseUnpaidBotInstances(deps, {}, { now: NOW, fetch: gf([]) })).skipped, 'partner-off');
+  forgotten.length = 0;
+  assert.equal((await releaseUnpaidBotInstances(deps, PE, { now: NOW, fetch: gf({ code: 500 }) })).skipped, 'owned-list-unreadable');
+  assert.deepEqual(forgotten, []);
+  // GreenAPI refuses the delete: settings are kept, it is counted as failed (and alerted by the cron)
+  const r2 = await releaseUnpaidBotInstances(deps, PE, { now: NOW, fetch: gf([{ idInstance: 1101000001 }], false) });
+  assert.deepEqual(r2, { checked: 2, released: 0, notOurs: 1, failed: 1 });
+  assert.deepEqual(forgotten, []);
+}
+const due = raw('app/api/billing/charge-due/route.ts');
+assert.ok(due.indexOf('renewBotAddons(') < due.indexOf('releaseUnpaidBotInstances('), 'renew first, then release');
+assert.match(raw('app/api/settings/whatsapp/route.ts'), /ours\.has\(String\(cred\.idInstance\)\) && await partnerDeleteInstance/);
+assert.match(raw('app/BotAddon.jsx'), /st\.releaseOn &&/);
 
 console.log('ok - bot add-on');

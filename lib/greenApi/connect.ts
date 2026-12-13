@@ -206,6 +206,29 @@ export async function partnerCreateInstance(env: Env, name: string, settings: Re
   }
 }
 
+/**
+ * The instances Kalmea's partner account owns (GET getInstances), as a set of ids, or null when it cannot be read. Only these may be
+ * logged out or deleted: an instance in HER own GreenAPI account is hers, and logging it out would unlink her WhatsApp elsewhere too.
+ */
+export async function partnerInstanceIds(env: Env, f: Fetch = fetch): Promise<Set<string> | null> {
+  const token = String(env.GREENAPI_PARTNER_TOKEN || '').trim();
+  if (!token) return null;
+  try {
+    const r = await f(`${partnerBase(env)}/partner/getInstances/${token}`, { method: 'GET', signal: AbortSignal.timeout(15_000) });
+    const j = await r.json().catch(() => null) as unknown;
+    const list = Array.isArray(j) ? j : (j && typeof j === 'object' && Array.isArray((j as { instances?: unknown }).instances) ? (j as { instances: unknown[] }).instances : null);
+    if (!r.ok || !list) return null;
+    const ids = new Set<string>();
+    for (const x of list) {
+      const id = cleanInstanceId((x as { idInstance?: unknown })?.idInstance);
+      if (id && (x as { deleted?: unknown }).deleted !== true) ids.add(id);
+    }
+    return ids;
+  } catch {
+    return null;
+  }
+}
+
 /** Log her phone out of the instance, then delete it (deleting alone leaves the linked device). True when GreenAPI confirms. */
 export async function partnerDeleteInstance(env: Env, apiUrl: string, id: string, instanceToken: string, f: Fetch = fetch): Promise<boolean> {
   const token = String(env.GREENAPI_PARTNER_TOKEN || '').trim();

@@ -1,7 +1,8 @@
 // app/api/billing/bot/route.ts
 //
 // The WhatsApp bot as a paid monthly add-on (lib/pricing.ts BOT_ADDON, 149 ₪), for HER business only (the tenant comes from her session):
-//   GET    -> { success, offer, price, view, periodEnd, card }   view: 'offer' | 'active' | 'canceled' | 'lapsed' (lib/botAddon.ts)
+//   GET    -> { success, offer, price, view, periodEnd, card, releaseOn }   view: 'offer' | 'active' | 'canceled' | 'lapsed' (lib/botAddon.ts);
+//          releaseOn: the day an unpaid connection Kalmea opened is released (lib/botRelease.ts), or null
 //   POST   { requestId } -> turn it on: the first month is charged now to the card saved for her subscription (lib/billing/service.ts
 //          buyBotAddon), then once a month by the daily billing run until she cancels
 //   DELETE -> cancel: nothing more is charged, the bot works until the paid month ends
@@ -16,6 +17,8 @@ import { supabaseBillingRepo } from '@/lib/billing/repo';
 import { BOT_ADDON } from '@/lib/pricing';
 import { botAccessFor } from '@/lib/botAccess';
 import { botAddonView } from '@/lib/botAddon';
+import { releaseDateOf } from '@/lib/botRelease';
+import { partnerEnabled } from '@/lib/greenApi/connect';
 import { checkIpLimit, checkTenantLimit } from '@/lib/rateLimit';
 import { admin, billing, caller, callerIsOwner, NOT_OWNER_HE } from '../_shared';
 
@@ -59,9 +62,15 @@ export async function GET(req: Request) {
   if ('res' in g) return g.res;
   const { data: sub } = await g.db.from('billing_subscriptions').select('status, card_last4').eq('tenant_id', g.c.tenantId).maybeSingle();
   const card = sub && sub.card_last4 && sub.status !== 'canceled' ? { last4: String(sub.card_last4) } : null;
+  const view = botAddonView(g.access.row, g.access.today);
+  // While the bot is canceled or stopped and Kalmea opened her connection (partner mode): the day it will be released (lib/botRelease.ts).
+  let releaseOn: string | null = null;
+  if (g.access.row && (view === 'canceled' || view === 'lapsed') && partnerEnabled(process.env)) {
+    const { data: st } = await g.db.from('settings').select('green_api_instance').eq('tenant_id', g.c.tenantId).maybeSingle();
+    if (st && st.green_api_instance) releaseOn = releaseDateOf(g.access.row);
+  }
   return NextResponse.json({
-    success: true, offer: true, price: BOT_ADDON.price,
-    view: botAddonView(g.access.row, g.access.today), periodEnd: g.access.row?.current_period_end || null, card,
+    success: true, offer: true, price: BOT_ADDON.price, view, periodEnd: g.access.row?.current_period_end || null, card, releaseOn,
   });
 }
 

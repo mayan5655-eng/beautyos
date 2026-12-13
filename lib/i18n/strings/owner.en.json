@@ -3343,5 +3343,7 @@
   "חברת האשראי לא אישרה את החיוב, ולא חויבת. כדאי לעדכן כרטיס ולנסות שוב.": "The card company didn't approve the charge, and you weren't charged. Update the card and try again.",
   "אנחנו מחכות לאישור מחברת האשראי. אם החיוב עבר, הבוט יופעל ונעדכן אותך.": "Waiting for the card company. If the charge went through, the bot turns on and we'll let you know.",
   "החיוב הקודם עוד בטיפול. אין צורך ללחוץ שוב.": "The previous charge is still being processed. No need to tap again.",
-  "הבוט עוד לא זמין לרכישה. כתבי לנו ונסדר את זה.": "The bot can't be bought yet. Write to us and we'll sort it out."
+  "הבוט עוד לא זמין לרכישה. כתבי לנו ונסדר את זה.": "The bot can't be bought yet. Write to us and we'll sort it out.",
+  "אם המנוי לא יחודש, החיבור לווטסאפ יוסר ב-{0}.": "If the subscription isn't renewed, the WhatsApp connection is removed on {0}.",
+  "אם הבוט לא יופעל מחדש, החיבור לווטסאפ יוסר ב-{0}. אחר כך אפשר יהיה לחבר שוב.": "If the bot isn't turned back on, the WhatsApp connection is removed on {0}. You can connect again afterwards."
 }
