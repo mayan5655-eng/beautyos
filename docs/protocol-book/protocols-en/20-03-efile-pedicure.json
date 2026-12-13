@@ -1,0 +1,330 @@
+{
+  "id": "20-03-efile-pedicure",
+  "chapter": 20,
+  "chapterTitle": "Pedicure (cosmetic only, with podiatrist referrals)",
+  "number": "20.3",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "E-file pedicure",
+  "subtitle": "Smoothing hard skin and working on the nail with a rotating pedicure e-file. One rule: the e-file touches only dead skin and the nail plate, never live skin.",
+  "tags": [
+    "Depth: dead skin and nail plate only",
+    "60 minutes",
+    "Dry, thickened skin",
+    "Every 4–6 weeks"
+  ],
+  "what": {
+    "text": "A pedicure e-file is a small motor with a handpiece that turns an [[e-file bit]]. On hard skin you work with a single-use sanding cap, and on the plate with a fine bit for smoothing the edge and the sides. Speed and pressure follow the manufacturer and your training. Most of the work is done on dry skin.",
+    "why": "<b>Why it works:</b> the rotating bit smooths thick skin in thin, even layers, with no cutting, and you control the depth better than with a long session of hand filing. But the e-file also heats and wears skin away quickly, so it needs constant movement and light pressure."
+  },
+  "suits": [
+    "Dry, thick hard skin on the heel, the ball of the foot and the side of the big toe",
+    "A client who has started a callus reduction programme (see 20.4)",
+    "Smoothing the edge of a slightly thick, healthy nail before polish",
+    "A beauty therapist who has been trained on her own e-file",
+    "All skin tones, in the stricter column for darker skin"
+  ],
+  "contra": {
+    "items": [
+      "A wound, a bleeding crack, a blister or damaged skin in the area: do not use the e-file on it",
+      "A very thick, yellow or crumbling nail (suspected [[onychomycosis]], a fungal nail infection): do not file it with the e-file, because the dust spreads the fungus. Refer her to an HCPC-registered [[podiatrist]]",
+      "A [[viral wart]] or a [[corn]]: do not file it, refer her (see 20.15)",
+      "Peeling and itching between the toes: do not treat, and refer her to a pharmacist or her GP",
+      "Diabetes with [[neuropathy (loss of sensation)]], or poor circulation: no e-file on the skin. Gentle hand filing only, following 20.8"
+    ],
+    "why": "<b>Why:</b> the e-file turns fast and wears skin away in seconds. A client who cannot feel well will not tell you it is hot or burning, and live skin is worn away before you see it. Dust from an infected nail flies into the air and onto the skin.",
+    "adapt": [
+      "Blood-thinning medicines or thin skin: the e-file only on thick, raised hard skin, with very light pressure",
+      "Darker skin (Fitzpatrick IV–VI): leave a thicker layer of hard skin and avoid the top of the foot",
+      "Pregnancy: no e-file. Work with hand filing following 20.1 or 20.16. Breastfeeding: fine, in a comfortable position and with dust extraction at the station"
+    ]
+  },
+  "adjust": {
+    "intro": "With an e-file you adjust the type of bit, the pressure and how long you stay in one place. Speed always follows the manufacturer and your training. Decide the group from the forms, the foot check and the [[Fitzpatrick scale]]. When in doubt, work in the stricter column, or by hand.",
+    "who": {
+      "s": "Blood-thinning medicines, thin skin, darker skin (Fitzpatrick IV–VI), a client who feels heat quickly, a first time with the e-file, breastfeeding.",
+      "m": "Dry, moderate hard skin in a healthy client.",
+      "r": "Thick hard skin in a regular client who has had e-file work with no reaction."
+    },
+    "rows": [
+      [
+        "Bit",
+        "A fine sanding cap only",
+        "A fine to medium sanding cap",
+        "Medium to reduce thickness, fine to finish"
+      ],
+      [
+        "Speed",
+        "The low end of the manufacturer's range",
+        "Following the manufacturer and your training",
+        "Following the manufacturer and your training"
+      ],
+      [
+        "Pressure",
+        "The weight of the handpiece only",
+        "Light",
+        "Light to medium, in constant movement"
+      ],
+      [
+        "Time in one place",
+        "One pass, then check by touch",
+        "A few passes, then check",
+        "A few passes, then check"
+      ],
+      [
+        "How much hard skin to leave",
+        "A clear protective layer",
+        "A thin layer",
+        "A thin layer, reduced over several visits"
+      ],
+      [
+        "Work on the plate",
+        "None, hand filing only",
+        "Smoothing the edge only",
+        "Smoothing the edge and the sides"
+      ]
+    ],
+    "why": "<b>Why:</b> heat from friction is the danger of the e-file. Thin skin and darker skin react to heat with a small burn or a mark ([[PIH]]). The first time, you do not yet know how the client's skin reacts."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the client",
+        "Check the e-file: cable intact, handpiece clean, bit disinfected and suitable. A new sanding cap out of its packaging. Dust extraction running."
+      ],
+      [
+        "Before you start",
+        "Consultation form and nail form. Ask about diabetes, sensation, blood-thinning medicines and fungal infection."
+      ]
+    ],
+    "why": "<b>Why:</b> a worn or unbalanced bit jumps on the skin. Skin and nail dust is breathed in and lands on the client and on you."
+  },
+  "equipment": [
+    "A pedicure e-file with a handpiece, following the manufacturer, and training on it",
+    "Mandrels for sanding caps, and single-use sanding caps in several grits",
+    "A fine bit for smoothing the nail edge, disinfected or sterilised according to the type of contact (see 19.23)",
+    "Dust extraction at the station, a suitable mask and safety glasses for you",
+    "Wipes for cleaning the foot, clean towels and disposable paper",
+    "Sterilised clippers and pusher, new orange sticks and separators",
+    "Foot cream, base coat, polish and top coat",
+    "Disposable gloves, sterile gauze and a skin antiseptic"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the feet",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. The client sits in the chair with her feet resting on a clean towel on the footrest. In good light, check the foot from above and below, the heel, between all the toes (spread them gently with your fingers), every nail, and the lower leg up to the knee. In the hard skin, look for dark spots or pain when you press.",
+      "why": "<b>Why check before the e-file:</b> after filing the skin is covered in powder, and a dark spot, a crack or peeling between the toes is almost invisible. What you find now decides whether you treat, how, or whether you refer.",
+      "check": "The forms are complete and signed. There is no wound, bleeding crack, open blister, white peeling between the toes, thick or discoloured nail, red nail side, or shaving cuts on the lower leg.",
+      "stop": "You find something on the \"when not to treat\" list: do not start. Explain to the client what you saw and who to see, and write it on her record card."
+    },
+    {
+      "title": "Preparing the station and the e-file",
+      "text": "Disinfect the surface and lay down disposable paper. Fit a new sanding cap on the mandrel in front of the client. Switch on the dust extraction, put on a mask and safety glasses, and put on gloves. Clean the foot with a wipe and dry it.",
+      "why": "<b>Why a new sanding cap for every client:</b> a sanding surface is porous and cannot really be disinfected. Whatever stays in it passes to the next client.",
+      "check": "The cap sits firmly on the mandrel, the extraction is working, and the skin is dry.",
+      "stop": "The cap moves or wobbles when the e-file turns: change it before you touch the skin."
+    },
+    {
+      "title": "Holding correctly",
+      "text": "The client rests her foot on a support or on a towel on your knee. Your non-working hand holds the foot from above and stretches the skin of the heel slightly. Hold the handpiece like a pen, close to the bit, with your little finger resting on the client's foot.",
+      "why": "<b>Why rest your hand:</b> a point of support stops the bit jumping when the client moves. Stretched skin is worn evenly and does not catch on the bit.",
+      "check": "Your hand is steady, and the skin in the working area is slightly stretched.",
+      "stop": "The client is ticklish and moves: stop, explain, and hold the foot more firmly."
+    },
+    {
+      "title": "Smoothing the hard skin",
+      "text": "Switch on at the speed the manufacturer gives. Lay the cap flat on the hard skin, with light pressure, and keep it moving in long strokes along the heel or the ball of the foot. Do not stay in one place. After a few passes, stop the e-file, wipe away the dust and check with your palm.",
+      "why": "<b>Why not stop in one place:</b> a bit that stays still heats the skin in seconds and wears down to live skin. Movement spreads the heat.",
+      "check": "A white powder comes away, and the skin feels smooth and is an even colour with the area around it. A thin, protective layer is left.",
+      "stop": "The client feels heat or burning, or the skin is pink or shiny: stop in that area at once. The hard skin does not have to be finished today, carry on at the next visit."
+    },
+    {
+      "title": "The edges of the big toe and the side of the ball of the foot",
+      "text": "On the side of the big toe and the side of the ball of the foot, change to a small, fine cap. Move along the side, not towards the nail. Do not use the e-file between the toes.",
+      "why": "<b>Why not between the toes:</b> the skin there is thin and damp, and the bit catches in it easily. Soft hard skin between the toes can be a [[corn]], which is for a podiatrist.",
+      "check": "The side is smooth, and there is no redness on the skin next to the nail.",
+      "stop": "A hard, round spot that hurts when pressed: stop, do not file, and refer her."
+    },
+    {
+      "title": "Cutting and smoothing the nail edge",
+      "text": "Cut straight across in several small cuts. If the edge is slightly thick, smooth it with the fine bit at low speed, moving from the side to the centre, on the free edge only.",
+      "why": "<b>Why only the edge:</b> filing the surface of the plate thins the nail. A very thick nail is for a podiatrist, not for an e-file in a salon.",
+      "check": "The edge is straight and smooth, and the plate has not been worn down.",
+      "stop": "The plate heats up or the client feels pressure under the nail: stop."
+    },
+    {
+      "title": "Pushing back the cuticle by hand",
+      "text": "Push back the cuticle with a rounded pusher or an orange stick, almost flat on the plate, from the centre to the sides. Do not use the e-file on the [[nail fold]].",
+      "why": "<b>Why not with the e-file:</b> a rotating bit next to live skin opens the seal of the nail. In a pedicure, where the foot lives in a damp shoe, that is a way in for infection.",
+      "check": "The fold is intact, and the plate is clean near the base.",
+      "stop": "A spot of blood: press with sterile gauze, apply antiseptic, and the bit goes for [[sterilisation]]."
+    },
+    {
+      "title": "Removing dust, cream and polish",
+      "text": "Wipe the dust off the foot with a damp towel, including between the toes, and dry it. Foot cream on the sole and the heel. Wipe the plate and apply polish in thin coats.",
+      "why": "<b>Why wipe first:</b> skin dust that is left sticks to the cream and the polish, and itches.",
+      "check": "The skin is clean, soft and smooth, and there is no polish on the skin."
+    },
+    {
+      "title": "After the client: e-file, tools and log",
+      "text": "The sanding cap goes into the bin. The mandrel and the bits come off the e-file, are cleaned with a brush and soap, and go through [[high-level disinfection]] or [[sterilisation]] according to the type of contact and following 19.23. The handpiece is wiped with a disinfectant the manufacturer allows. The other tools are handled as in the classic pedicure.",
+      "why": "<b>Why take it apart:</b> skin dust and blood get stuck in the grooves of the bit and the mandrel. Only taking them apart and cleaning them gets it out.",
+      "check": "All the bits are being processed, the handpiece is clean, and the extraction filter is in order."
+    }
+  ],
+  "after": {
+    "items": [
+      "Foot cream every evening on the areas that were smoothed",
+      "Do not cut or scrape the hard skin at home",
+      "Heat, redness or pain in the smoothed area in the two days after: contact you",
+      "Comfortable shoes, because repeated pressure builds the hard skin up again"
+    ],
+    "why": "<b>Why:</b> after smoothing, the skin is thinner and dries out quickly. Pain or heat after the e-file is a sign that you came too close to live skin, and you need to know."
+  },
+  "doctor": "Refer her to her GP or an HCPC-registered [[podiatrist]] if you see: a very thick, yellow or crumbling nail. A wart or a painful spot inside the hard skin. A dark spot or blood inside the hard skin. A wound, a bleeding crack or a blister. A burn, redness or pain that does not pass within 48 hours.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 4–6 weeks. For thick hard skin, a programme of several visits following 20.4 instead of everything at once."
+      ],
+      [
+        "Records you must keep",
+        "Which bits, on which areas, how much hard skin was left, and whether there was heat or a scratch."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> this way you know which bit and which pressure suit her skin, and you do not start again from scratch at every visit."
+  },
+  "tip": "Practise on a training surface before your first client. Listen to the sound of the e-file: when it changes, the bit is pressing too hard. And always stop the e-file before you check by touch.",
+  "glossary": [
+    [
+      "e-file bit",
+      "The changeable head of the e-file that turns. For hard skin you use a single-use sanding cap on a mandrel. Each bit is chosen for the task and following the manufacturer."
+    ],
+    [
+      "hard skin (callus)",
+      "A thick, slightly yellow layer of dead skin where the foot is pressed or rubbed, such as the heel and the ball of the foot. In a cosmetic pedicure you smooth it with a file, you do not cut it."
+    ],
+    [
+      "onychomycosis",
+      "A fungal infection of the nail: thick, yellow, white or grey, crumbling or lifting, usually on the big toe. It is contagious. A beauty therapist does not diagnose it, treat it or coat it."
+    ],
+    [
+      "podiatrist",
+      "A health professional registered with the Health and Care Professions Council (HCPC) who treats problems of the foot: corns, ingrown toenails, fungal infection, wounds and the diabetic foot. In the UK \"podiatrist\" and \"chiropodist\" are protected titles. A beauty therapist never presents herself as either."
+    ],
+    [
+      "viral wart",
+      "A harmless growth on the skin caused by a virus, and contagious. On the foot it looks like rough skin, sometimes with small black dots, and it breaks the lines of the skin. Do not touch it, refer her."
+    ],
+    [
+      "corn",
+      "A small, round patch of hard skin with a hard core in the centre that presses inwards and hurts. Usually on a toe, between the toes or under the ball of the foot. Treating it is a job for a podiatrist."
+    ],
+    [
+      "neuropathy (loss of sensation)",
+      "Nerve damage that reduces feeling in the feet. Common with diabetes. The client does not feel heat, a cut or pressure, so she can be injured without knowing."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin hard rubbing or a scratch more easily leaves a dark mark."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after rubbing, an injury or irritation of the skin. Common on darker skin and can last for months, including on the top of the foot and the ankle."
+    ],
+    [
+      "nail fold",
+      "The live skin that covers the base of the nail and its sides. It is the seal that protects the root of the nail, and you do not cut it."
+    ],
+    [
+      "high-level disinfection",
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as toenail clippers and pushers. Clean the tool with soap, water and a brush before you disinfect it."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria, viruses and spores, in an autoclave or a dry heat oven. Required for every tool that has penetrated the skin or had blood on it. The tools are packed in a pouch with a date and a colour indicator."
+    ],
+    [
+      "cleaning log",
+      "A sheet or file where you record, after every client, when the foot bath was cleaned and disinfected, with what and by whom. In an inspection it shows the procedure is really carried out."
+    ]
+  ],
+  "purpose": "To smooth dry, thick hard skin with an e-file, in thin layers, without touching live skin and without heating the skin.",
+  "sources": [
+    "Ministry of Health uniform specification for item 1.4a (Israel; manicure and pedicure): foot baths, single-use liners, disinfection and sterilisation",
+    "California Board of Barbering and Cosmetology: advice on safe pedicures, smoothing rather than removing hard skin, ban on razor tools for hard skin (for comparison, not UK law)",
+    "Health and Safety Authority (Ireland): contagious infections in nail treatments, gloves and dust",
+    "Background research on the safety of nail e-files: constant movement, light pressure, not on live skin, dust control (the workplace safety agencies of Ireland and France)",
+    "DermNet: diabetic foot ulcer, reduced sensation, ulcer inside hard skin, prompt treatment of cracks and athlete's foot",
+    "General professional knowledge of pedicure technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "60 minutes"
+    ],
+    [
+      "Depth",
+      "Dead skin and nail plate only"
+    ],
+    [
+      "Skin types",
+      "Dry, thickened skin"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Not in pregnancy, hand filing instead. Breastfeeding in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Every 4–6 weeks"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Leaving the bit in one place on the heel",
+      "Constant movement along the heel, and stop to check by touch."
+    ],
+    [
+      "Using the same sanding cap on several clients",
+      "A new cap for every client, fitted in front of her."
+    ],
+    [
+      "Using the e-file on a thick, yellow nail",
+      "Do not file it. Fungal dust flies into the air. Refer her."
+    ],
+    [
+      "Checking by touch while the e-file is still turning",
+      "Stop the e-file, and only then put your hand on the skin."
+    ],
+    [
+      "Working with no extraction and no mask",
+      "Extraction at the station, a mask and glasses for every treatment."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I use the e-file only on the hard skin. You will feel a light vibration. If it gets hot or burns, tell me and I will stop at once.\""
+    ],
+    [
+      "During",
+      "\"I am stopping to check by hand. We will take off the rest of the hard skin next time, not all of it today.\""
+    ],
+    [
+      "After",
+      "\"Cream on your heel every evening. If anything is hot or sore tomorrow, send me a message.\""
+    ]
+  ]
+}

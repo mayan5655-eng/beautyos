@@ -1,0 +1,275 @@
+{
+  "id": "04-27-rosacea-lymphatic",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.27",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Gentle lymphatic drainage for rosacea",
+  "subtitle": "Red, slightly puffy skin, usually in the morning or after a flare-up. Very light, slow touch at a steady rhythm that moves fluid towards the lymph nodes. No rubbing, no pressure and no heat.",
+  "tags": [
+    "Depth: skin surface only",
+    "40 minutes",
+    "Rosacea, puffy skin",
+    "Every 2–4 weeks"
+  ],
+  "purpose": "To reduce puffiness and a feeling of heaviness in the face of a client with rosacea, without making the skin flush.",
+  "glance": [
+    [
+      "Time",
+      "40 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Rosacea, sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Every 2–4 weeks"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "what": {
+    "text": "In [[rosacea]] the blood vessels dilate, and fluid leaks out of them into the tissue. The result is a slightly puffy face, mainly on the cheeks and under the eyes. [[lymphatic drainage]] is very light, slow touch at a steady rhythm that moves the fluid towards the [[lymph nodes]] near the ears and in the neck. It is different from ordinary massage: no pressure on the muscle, no friction and no heat.",
+    "why": "<b>Why it suits rosacea:</b> ordinary massage warms and reddens. Light drainage moves fluid with almost no effect on the blood flow in the skin, so it reduces puffiness without setting off the redness."
+  },
+  "suits": [
+    "A slightly puffy, red face, mainly in the morning",
+    "Stable rosacea, after a flare-up has calmed down",
+    "A client with rosacea who wants a calming, pleasant treatment",
+    "Pregnancy and breastfeeding, in the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "An active flare-up with heat and burning: move to 4.26",
+      "Fever, illness, infection or unexplained swelling: do not treat",
+      "A history of blood clots, or a heart or kidney problem that causes swelling: no drainage, and refer to a doctor to look into the swelling",
+      "Swollen, painful glands in the neck: do not treat, and refer to a doctor",
+      "An active herpes sore, many spots or an open wound: postpone",
+      "Active cancer, or after removal or radiotherapy of lymph nodes in the head and neck: no drainage, and refer to her treating doctor"
+    ],
+    "why": "<b>Why unexplained swelling:</b> swelling in the face can be a sign of a medical problem. Drainage is not suitable until you know the cause.",
+    "adapt": [
+      "Recent filler or botulinum toxin: do not drain over the injected area, and ask the client what she was told about touch and massage after the injection (see 2.13)",
+      "A thyroid problem: only after a conversation, and in the stricter column",
+      "Pregnancy and breastfeeding: allowed in the stricter column, lying comfortably on her side or half sitting up"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide using the [[Fitzpatrick scale]], how strong the redness is and how much the skin reacts to touch. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Marked redness, thin skin, after a recent flare-up, pregnancy and breastfeeding.",
+      "m": "Mild redness, moderate puffiness.",
+      "r": "Quiet, stable rosacea, a client who has already had drainage with no reaction."
+    },
+    "rows": [
+      [
+        "Length of drainage",
+        "10 minutes",
+        "15 minutes",
+        "15–20 minutes"
+      ],
+      [
+        "Pressure",
+        "The weight of the hand only",
+        "The weight of the hand only",
+        "The weight of the hand only"
+      ],
+      [
+        "Slip medium",
+        "A little fragrance-free cream",
+        "A little fragrance-free oil or cream",
+        "A little fragrance-free oil or cream"
+      ],
+      [
+        "Areas",
+        "Neck and cheeks",
+        "Neck, cheeks, forehead",
+        "The whole face, including under the eyes"
+      ],
+      [
+        "Mask to finish",
+        "Cool alginate",
+        "Cool gel",
+        "Cool gel"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "2–4 weeks",
+        "2 weeks"
+      ]
+    ],
+    "why": "<b>Why the pressure is the same in every column:</b> lymph flows just under the skin, and strong pressure closes the small vessels instead of opening them. Correct drainage is always light."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask when the puffiness is most noticeable, and whether it is new or long-standing."
+      ],
+      [
+        "Before you start",
+        "Consultation form. Ask about her heart, kidneys, blood clots, thyroid, recent injections and medication."
+      ]
+    ],
+    "why": "<b>Why all the questions:</b> facial swelling linked to the heart, the kidneys or the thyroid is a matter for a doctor, not for drainage."
+  },
+  "equipment": [
+    "Gentle fragrance-free cleansing milk",
+    "Fragrance-free cream or oil for slip, a small amount",
+    "Cool compresses",
+    "Cool gel mask or alginate",
+    "Fragrance-free moisturiser, mineral sunscreen"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and check",
+      "text": "{{form:general}}, {{form:treatment-consent}} and {{form:skin-assessment}}. Check that there is no flare-up, no fever, no painful glands in the neck and no new, unexplained swelling.",
+      "why": "<b>Why:</b> drainage suits the puffiness of rosacea, not swelling caused by illness.",
+      "check": "Mild, familiar puffiness, with no fever and no painful glands.",
+      "stop": "New, unexplained swelling, fever, painful glands, or a history of blood clots: do not treat, and refer."
+    },
+    {
+      "title": "Gentle cleanse",
+      "text": "Cleansing milk with your fingertips, removed with a soft pad and cool water.",
+      "why": "<b>Why cool:</b> hot water dilates the blood vessels and increases puffiness.",
+      "check": "The skin is clean and no redder."
+    },
+    {
+      "title": "Opening at the neck",
+      "text": "Start low down: very light, slow circles above the collarbone and at the sides of the neck, a few repetitions in each place. The weight of the hand only.",
+      "why": "<b>Why start at the neck:</b> fluid from the face drains down to the nodes in the neck. When you clear the way there first, the fluid from the face has somewhere to go.",
+      "check": "The skin does not redden.",
+      "stop": "Redness or pain: stop."
+    },
+    {
+      "title": "Draining the face",
+      "text": "From the centre outwards: from the chin to the ear, from the nose and cheeks to the ear, from the forehead to the temples, and from there down to the neck. Slow movement, flat fingers, gently stretching the skin and releasing. No gliding back and forth.",
+      "why": "<b>Why stretch and release:</b> the light stretch of the skin is what moves the lymph. Gliding back and forth is already friction.",
+      "check": "The client is relaxed, and the skin is not flushing.",
+      "stop": "The skin reddens or warms up: stop, apply a cool compress, and shorten the session."
+    },
+    {
+      "title": "Under the eyes (only in the less strict column)",
+      "text": "Very light touches with the ring finger, from the inner corner outwards to the temple. Not on the eyelid and not close to the lashes.",
+      "why": "<b>Why the ring finger:</b> it is the weakest finger, and it is hard to press hard on thin skin with it.",
+      "check": "No dragging of the skin.",
+      "stop": "Watering eyes or discomfort: stop."
+    },
+    {
+      "title": "Cooling and mask",
+      "text": "A cool compress, followed by a cool gel mask or alginate.",
+      "why": "<b>Why cold at the end:</b> it constricts the blood vessels after the touch and holds the result.",
+      "check": "The face is less puffy."
+    },
+    {
+      "title": "Finish and home advice",
+      "text": "Moisturiser and mineral sunscreen. You can teach her two simple movements for the morning: the neck first, then from the cheek to the ear, with cream, using only the weight of her hand.",
+      "why": "<b>Why teach her:</b> the puffiness is most noticeable in the morning. Two minutes at home do more than a treatment once a month.",
+      "check": "She knows the direction and the pressure."
+    }
+  ],
+  "after": {
+    "items": [
+      "Drink water as usual",
+      "No sauna, hot bath or hard exercise on the day of the treatment",
+      "Two minutes of light drainage in the morning, as you showed her",
+      "A slightly higher pillow at night, if she finds it comfortable",
+      "Mineral sunscreen every morning"
+    ],
+    "why": "<b>Why a higher pillow:</b> lying flat, fluid collects in the face, so the puffiness is more noticeable in the morning."
+  },
+  "doctor": "Refer to a doctor when there is new, unexplained swelling, swelling on one side, swollen and painful glands, or swelling together with shortness of breath or swollen legs. Rosacea with eye signs or thickening on the nose: refer.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 2–4 weeks, or a short course of 3 treatments two weeks apart when the puffiness is marked."
+      ],
+      [
+        "Records you must keep",
+        "The areas treated, the length and the reaction. A photo in the same lighting and at the same time of day, only with written consent."
+      ]
+    ],
+    "why": "<b>Why the same time of day:</b> puffiness changes during the day. A fair comparison is only possible at the same time."
+  },
+  "tip": "Practise the pressure on yourself: rest your hand on your forearm and move the skin without it reddening at all. That is the pressure. Most therapists doing drainage for the first time press several times harder than they need to.",
+  "glossary": [
+    [
+      "rosacea",
+      "A chronic skin condition with redness in the centre of the face, flushing, visible capillaries and sometimes puffiness."
+    ],
+    [
+      "lymphatic drainage",
+      "Very light, slow touch at a steady rhythm that moves fluid collected in the tissue towards the lymph nodes."
+    ],
+    [
+      "lymph nodes",
+      "Small stations in the body that fluid from the tissues drains into. In the face they sit near the ears, under the jaw and in the neck."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun."
+    ]
+  ],
+  "mistakes": [
+    [
+      "Pressing as in a massage",
+      "The weight of the hand only."
+    ],
+    [
+      "Starting on the face",
+      "Start at the neck, to clear the way."
+    ],
+    [
+      "Gliding back and forth",
+      "Stretch, release and move on in one direction."
+    ],
+    [
+      "Draining new swelling without asking",
+      "Ask about the heart, kidneys and clots, and refer when needed."
+    ],
+    [
+      "Fragranced oil",
+      "Fragrance-free."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This is a very light touch, almost a stroke. It moves the fluid that causes the puffiness, without warming your skin.\""
+    ],
+    [
+      "During",
+      "\"If you feel heat rising in your face, tell me and I will slow down.\""
+    ],
+    [
+      "After",
+      "\"In the morning, two minutes: first the neck, then from the cheek to the ear, without pressing. It can help with the morning puffiness.\""
+    ]
+  ],
+  "sources": [
+    "Reviews on facial lymphatic drainage",
+    "American Academy of Dermatology (AAD): rosacea skincare",
+    "Training guides from professional skincare companies (background research, no wording copied)"
+  ],
+  "reviewed": null
+}

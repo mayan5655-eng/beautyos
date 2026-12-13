@@ -1,0 +1,285 @@
+{
+  "id": "08-28-lipomassage-face",
+  "chapter": 8,
+  "chapterTitle": "Devices: hydrodermabrasion, microdermabrasion, ultrasonic and dermaplaning",
+  "number": "8.28",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Mechanical vacuum massage for the face",
+  "subtitle": "For tone and glow: mechanical massage with a gentle suction head, with movements following the direction of drainage. One intensive month, then a maintenance treatment once a month.",
+  "tags": [
+    "Depth: superficial",
+    "30–45 minutes",
+    "All skin tones",
+    "Twice a week, for a month"
+  ],
+  "purpose": "To refresh the skin, reduce puffiness and give a more awake, glowing look, with gentle mechanical massage.",
+  "glance": [
+    [
+      "Time",
+      "30–45 minutes"
+    ],
+    [
+      "Depth",
+      "Superficial"
+    ],
+    [
+      "Skin types",
+      "Tired, puffy, slightly lax"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "Twice a week, for a month"
+    ],
+    [
+      "Level",
+      "Advanced, with training"
+    ]
+  ],
+  "what": {
+    "text": "In [[mechanical vacuum massage]] a head with gentle suction lifts a small fold of skin and rolls it as it moves. This brings blood to the skin, moves fluid towards the lymph nodes ([[lymphatic drainage]]), and massages the upper layers of the skin.",
+    "why": "<b>To be honest:</b> the skin usually looks more awake and the puffiness goes down for a while. It is not a \"lift\" and it does not tighten lax skin, and the results of massage only last with maintenance. Do not promise any change in the structure of the face."
+  },
+  "suits": [
+    "A tired, puffy face",
+    "Dull skin that needs better circulation",
+    "Mild laxity, as part of a routine",
+    "A client who enjoys massage and is ready for a course"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no device treatments. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Skin with [[rosacea]] or dilated [[capillaries]], or skin that bruises easily",
+      "Inflamed acne with red or pus-filled spots",
+      "Isotretinoin tablets for acne now or in the last six months: the skin is thin and injured easily",
+      "An active herpes sore (cold sore on the lip), an open wound, sunburn, a rash or an infection in the area",
+      "A mole or spot that has changed, bleeds or does not heal: do not touch it, and refer to a doctor",
+      "Botulinum toxin or filler injections in the area in the last two weeks, or laser or a deep peel by a doctor less than a month ago",
+      "A malignant illness, an infection or an inflammatory flare-up",
+      "An organ transplant, kidney failure or a clotting disorder",
+      "Blood-thinning medicines: do not treat, because the suction can leave bruises",
+      "Facial plastic surgery that has not yet fully healed"
+    ],
+    "why": "<b>Why:</b> suction pulls on the skin and the small blood vessels in it. On skin with capillaries, or thin or inflamed skin, it leaves marks and makes things worse. In pregnancy and breastfeeding the skin reacts more strongly and tends to pigment, and under this book's rules no device treatments are done then.",
+    "adapt": [
+      "Filler, threads or fat grafting in the area: work around the area",
+      "Diabetes: work more gently, because sensation and healing are weaker. Uncontrolled diabetes: postpone"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide which group the client belongs to by the [[Fitzpatrick scale]], the thickness of her skin, its sensitivity and what came up in the consultation. When in doubt, work in the stricter column. In every column, the exact device settings always follow the manufacturer's instructions and your training.",
+    "who": {
+      "s": "Thin skin, a few capillaries, Fitzpatrick IV–VI with marks, a new client.",
+      "m": "Normal skin.",
+      "r": "Thick skin that has already had a course with no reaction."
+    },
+    "rows": [
+      [
+        "Suction strength",
+        "The manufacturer's lowest",
+        "Low, per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "First treatment",
+        "Gentle settings, a short time",
+        "Gentle settings",
+        "Gentle settings"
+      ],
+      [
+        "Direction of the movements",
+        "Following the manufacturer's drainage map",
+        "Following the manufacturer's drainage map",
+        "Following the manufacturer's drainage map"
+      ],
+      [
+        "Areas",
+        "Leave out the cheeks if there are capillaries",
+        "The whole face except the eyes",
+        "Face and neck"
+      ],
+      [
+        "When to stop",
+        "First pink",
+        "Light pink",
+        "Light pink"
+      ],
+      [
+        "Frequency",
+        "Once a week",
+        "Twice a week",
+        "Twice a week"
+      ],
+      [
+        "After the month",
+        "Monthly maintenance",
+        "Monthly maintenance",
+        "Monthly maintenance"
+      ]
+    ],
+    "why": "<b>Why:</b> repeated suction and contact on thin skin leave redness and sometimes pinpoint bleeding. Always start on the gentle settings, even on thick skin."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Book all the appointments for the month in advance."
+      ],
+      [
+        "Before every treatment",
+        "The treatment head has been cleaned and has had [[disinfection]], and if there is a single-use cover for the head, a new cover."
+      ]
+    ],
+    "why": "<b>Why book in advance:</b> the method relies on a close course, and long gaps between treatments break the continuity."
+  },
+  "equipment": [
+    "Mechanical vacuum massage device with a facial head",
+    "Clean, disinfected head, single-use covers if the manufacturer requires them",
+    "Cleanser, eye pads",
+    "Serum or glide oil per the manufacturer",
+    "Moisturiser, SPF 50"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "devices"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and skin analysis",
+      "text": "The client fills in the {{form:general}} and the {{form:devices}}. You fill in the {{form:skin-assessment}}, you go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Ask about filler, threads or facial surgery, and about blood-thinning medicines.",
+      "why": "<b>Why every time:</b> medicines, pregnancy and recent treatments change from visit to visit. Most problems happen because nobody asked.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the list applies, or the client is not sure whether she is pregnant: no treatment today."
+    },
+    {
+      "title": "Protection and cleansing",
+      "text": "Contact lenses out, jewellery and earrings off, hair tied back. Damp pads over the eyes. Remove make-up and cleanse twice.",
+      "illustration": "face-protect.svg",
+      "why": "<b>Why:</b> the eyes are the easiest area to injure in a device treatment. Jewellery gets in the way of movement, and with electrical devices it also conducts.",
+      "check": "The eyes are covered, and the skin is clean with no make-up."
+    },
+    {
+      "title": "Looking and feeling",
+      "text": "Look and feel: where there is puffiness, where the skin is thin, where there are capillaries. Make a mental note of the areas to work around.",
+      "check": "You know which areas to work around."
+    },
+    {
+      "title": "Test on a small area",
+      "text": "Start on the gentlest setting the manufacturer recommends, and make one short pass along the jawline. Wait a moment and look.",
+      "why": "<b>Why:</b> this shows you how this skin reacts today, before you go over the whole face. \"Start low\" is a rule with every device.",
+      "check": "Light pink at most.",
+      "stop": "Red streaks, pinpoint bleeding, burning or pain: stop, and do not carry on with the same device today."
+    },
+    {
+      "title": "Movements following the drainage map",
+      "text": "On the gentle settings, glide the head with slow, steady movements following the drainage map you learnt from the manufacturer, usually from the centre outwards and towards the neck. Your other hand steadies the skin. Do not work on the eyelids.",
+      "illustration": "face-passes.svg",
+      "why": "<b>Why follow the map:</b> lymph flows in set directions. Movement against the direction does not drain, it only moves fluid from place to place.",
+      "check": "The skin turns gently pink, and the client is relaxed.",
+      "stop": "Pain, pinpoint bleeding or patchy redness: stop in that area."
+    },
+    {
+      "title": "Finish and protection",
+      "text": "Calming moisturiser and SPF 50. The client does not leave the salon without protection.",
+      "why": "<b>Why in winter too:</b> after suction and massage the skin is slightly irritated, and sun in the first few days raises the risk of pigmentation.",
+      "check": "The skin is calm, pink at most, and protected. The client knows what to do at home."
+    },
+    {
+      "title": "Cleaning the device and records",
+      "text": "Clean the head and carry out [[disinfection]] following the manufacturer, and throw away the single-use cover if there was one. Record in the client file: the device and head, the settings you chose, the areas, the number of passes and how the skin reacted.",
+      "why": "<b>Why:</b> anything that touched one client's skin does not pass to the next without cleaning, disinfection or sterilisation according to the type of instrument. The records are the starting point for the next treatment.",
+      "check": "Single-use items are in the bin, reusable parts have been cleaned, and the file is up to date."
+    }
+  ],
+  "mistakes": [
+    [
+      "Promising a lift or tightening",
+      "Explain that it is a massage to refresh the skin and reduce puffiness, with no promise of a result."
+    ],
+    [
+      "Starting at high intensity on thick skin",
+      "Always start gently."
+    ],
+    [
+      "A course with long gaps",
+      "Twice a week in the first month."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This is a massage with a device. You will feel gentle pulling and rolling.\""
+    ],
+    [
+      "During",
+      "\"If it pulls hard, tell me.\""
+    ],
+    [
+      "After",
+      "\"Drink some water. See you in a few days.\""
+    ]
+  ],
+  "after": {
+    "items": [
+      "24 hours: no heavy make-up, sauna, swimming pool or hard exercise",
+      "3–5 days: no retinol, acids or home exfoliation",
+      "SPF 50 every day, and every two hours outdoors",
+      "Drink water and do not sleep on your face tonight, if possible",
+      "A simple moisturiser twice a day"
+    ],
+    "why": "<b>What to expect:</b> light pinkness that fades within a few hours, and sometimes a feeling of tightness for up to three days. Peeling should not appear. If there is peeling, the treatment was too strong, and next time you lower the intensity."
+  },
+  "doctor": "Bruising, blisters, open sores, redness or swelling that does not go down after 48–72 hours, a new dark mark in the weeks after, or signs of infection (local heat, pus, pain that is getting worse): record it, take a photo and refer to a doctor. Puffiness that comes back every day or on one side only: refer to a doctor to have it checked.",
+  "series": {
+    "cards": [
+      [
+        "Intensive month",
+        "Twice a week for about 4 weeks, following the column."
+      ],
+      [
+        "Maintenance",
+        "After that, once a month."
+      ]
+    ],
+    "why": "<b>Records you must keep at every treatment:</b> the device, the tip or solutions, the settings you chose following the manufacturer, the number of passes and how the skin reacted."
+  },
+  "tip": "Photograph the client on the morning of the first treatment and on the morning of the last one in the month, at the same time of day. Puffiness changes during the day, and comparing different times of day is misleading.",
+  "glossary": [
+    [
+      "mechanical vacuum massage",
+      "Mechanical massage with a device: a head with suction lifts the skin into a small fold, and rollers or movement roll it. It brings blood to the skin and drains fluid. On the market it is also known by manufacturers' trade names."
+    ],
+    [
+      "lymphatic drainage",
+      "Gentle movements that move the fluid that collects under the skin (lymph) towards the lymph nodes, and reduce puffiness."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. The skin reacts strongly to heat, rubbing and suction."
+    ],
+    [
+      "visible capillaries",
+      "Small, dilated blood vessels that show through the skin as fine red lines. Suction, heat and rubbing make them worse."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "disinfection",
+      "Killing most of the bacteria on an instrument with a suitable product or with heat. Suitable for instruments that touch intact skin."
+    ]
+  ],
+  "sources": [
+    "Template for mechanical vacuum massage devices: contraindications, movement following the direction of drainage, and an intensive course then maintenance (background research from manufacturers)",
+    "Ministry of Health uniform specification for cosmetic treatment businesses (Israel, 2021): disinfection, sterilisation, single-use items and products",
+    "General device safety template from manufacturers' public instructions for use (background research, no wording copied)"
+  ],
+  "reviewed": null
+}

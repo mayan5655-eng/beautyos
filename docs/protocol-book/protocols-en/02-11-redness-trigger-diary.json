@@ -1,0 +1,176 @@
+{
+  "id": "02-11-redness-trigger-diary",
+  "chapter": 2,
+  "chapterTitle": "Consultation and skin analysis",
+  "number": "2.11",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Redness consultation: trigger diary and product check",
+  "subtitle": "A client who flushes easily: work out together what makes it worse for her, go through her products, and build a gentle, simple routine before any treatment.",
+  "tags": [
+    "Consultation and home routine",
+    "40 minutes",
+    "Red and sensitive skin",
+    "A visit and a follow-up visit"
+  ],
+  "what": {
+    "text": "A consultation visit for a client with redness, flushing or a burning feeling. Record the redness, go through every product she applies, and give her a [[trigger diary]]: a few weeks in which she writes down when her skin went red and what came before it. The follow-up visit shows what makes it worse for her. When [[rosacea]] is suspected, also recommend a diagnosis by a dermatologist.",
+    "why": "<b>Why it works:</b> the things that make redness worse are different for everyone: sun, heat, a hot drink, alcohol, spicy food, exertion, stress, and products. Avoiding all of them is impossible. The diary shows what really affects her, and the simple routine reduces the everyday irritation."
+  },
+  "suits": [
+    "A client who flushes easily or whose skin is red on the cheeks and nose",
+    "A client for whom products sting, even gentle ones",
+    "A client with visible capillaries who wants to understand what to do at home",
+    "Before any course for a client with red skin, and in pregnancy"
+  ],
+  "contra": {
+    "items": [
+      "There is no situation in which you skip the consultation. What is checked here is whether and when you treat",
+      "Eye symptoms (burning, dryness, redness in the eye): refer to a doctor",
+      "Thickening of the skin on the nose, or many pus-filled spots: refer to a dermatologist",
+      "Using a steroid cream on the face: refer to a doctor, and do not treat with active ingredients"
+    ],
+    "why": "<b>Why:</b> these are signs that the rosacea has gone beyond skincare, or that something else is causing the redness. Steroids on the face can cause redness and make it worse.",
+    "adapt": [
+      "Darker skin: redness is less visible. Ask \"Does your skin look red to you?\" and listen to how it feels",
+      "Pregnancy: flushing and hot flushes are more common. Gentle skincare only, in the stricter column",
+      "Using a prescription cream for rosacea: she carries on as the doctor directed, and you add only moisture and sun protection"
+    ]
+  },
+  "adjust": {
+    "intro": "The consultation is the same for everyone, but the column decides how long you wait with active treatments and how you test a new product. Use the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Rosacea or suspected rosacea, many visible capillaries, stinging from products, thin skin, darker skin where redness does not show, pregnancy.",
+      "m": "Occasional flushing with no stinging and few visible capillaries.",
+      "r": "Slight redness that passes, after exertion or heat only, on thick skin."
+    },
+    "rows": [
+      ["Patch test for a new home product", "Daily application on the arm for 7–10 days", "Application on the arm for a few days", "Behind the ear, at least 48 hours (or the manufacturer's time, if longer)"],
+      ["How many products in the routine", "3: cleanser, moisturiser, mineral sunscreen", "3–4", "According to skin type"],
+      ["Heat and water", "Cool or lukewarm water only", "Lukewarm water", "Lukewarm water"],
+      ["Salon treatment", "Calming treatment only, with no steam, rubbing or acids", "A gentle treatment for sensitive skin", "Treatment according to skin type, with no strong steam"],
+      ["When to start an active ingredient", "After the follow-up visit, and only if the skin is calm", "After the follow-up visit", "After a patch test"]
+    ],
+    "why": "<b>Why:</b> on red skin every irritation adds redness, and the capillaries widen with heat. A long daily test on the arm picks up cumulative irritation that a single test misses."
+  },
+  "prep": {
+    "cards": [
+      ["When booking", "Ask her to bring every product she applies to her face, including sunscreen, make-up and wipes."],
+      ["Before you start", "The {{form:general}} filled in, with attention to medicines, prescription creams and skin conditions."]
+    ],
+    "why": "<b>Why all the products:</b> very often the culprit is a product she does not even think about, such as a wipe or a toner with alcohol."
+  },
+  "equipment": [
+    "Magnifying lamp, face chart and a camera in a fixed position",
+    "A very gentle cleanser, cool water, soft pads",
+    "A cool compress",
+    "A list of irritating ingredients for comparison",
+    "A printed trigger diary sheet"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "photo-consent",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Conversation: when the skin goes red",
+      "text": "Ask when the redness appears, how long it lasts, whether there is burning or tingling, and what she has already noticed makes it worse. On darker skin: \"Does your skin look red to you? Does it feel hot?\"",
+      "why": "<b>Why in her words:</b> she lives with her skin every day. Very often she already knows half the answer, she just has not joined the dots.",
+      "check": "There is a description of the redness and of what she already knows.",
+      "stop": "Eye symptoms, thickening on the nose or a steroid cream on the face: refer to a doctor."
+    },
+    {
+      "title": "Going through the products",
+      "text": "Read the ingredient list of every product she brought. Mark ingredients that irritate red skin: alcohol, camphor, fragrance, menthol, glycolic and lactic acid, a strong foaming agent (SLS) and urea. Also scrubs, brushes and wipes.",
+      "why": "<b>Why fragrance:</b> \"unscented\" does not always mean fragrance-free. Only the ingredient list shows it. Products are the most common cause of irritation in sensitive skin.",
+      "check": "Every product is marked: keep, replace, or stop."
+    },
+    {
+      "title": "Looking at the skin gently",
+      "text": "Cleanse with cool water and a gentle cleanser, without rubbing. Wait a few minutes, look under the lamp and mark the redness, capillaries and spots on the chart. Take photos, only after a signed {{form:photo-consent}}.",
+      "why": "<b>Why wait:</b> touch alone makes this kind of skin go red. If you look at once, you see the reaction to cleansing and not the skin.",
+      "check": "The redness and capillaries are marked and photographed.",
+      "stop": "Spots without blackheads, with persistent redness: suspected rosacea. Recommend a diagnosis by a dermatologist."
+    },
+    {
+      "title": "A simple routine",
+      "text": "Build a routine of few products: a gentle cleanser applied with the fingertips and lukewarm water, a fragrance-free moisturiser, and a mineral sunscreen (zinc or titanium) SPF 30 or higher every morning.",
+      "why": "<b>Why mineral:</b> mineral sun filters irritate sensitive skin less. And fewer products mean fewer chances of irritation.",
+      "check": "The routine is written down, and has no more than 3–4 products.",
+      "stop": "She is not willing to give up a product that irritates: explain, and record that you recommended stopping it."
+    },
+    {
+      "title": "Trigger diary",
+      "text": "Give her a diary sheet for a few weeks: every time her skin goes red, she writes the time, what she ate or drank, where she was (sun, heat, wind, cold), exertion, stress, and what she applied. Sun, heat, a hot drink, alcohol, spicy food, exercise and stress are the usual suspects.",
+      "why": "<b>Why a diary:</b> she does not need to avoid the whole list. The diary shows what makes it worse for her, and she gives up only what really makes a difference.",
+      "check": "The client knows what to write down and when."
+    },
+    {
+      "title": "Testing a new product",
+      "text": "She tests every new product on the inner arm first, according to the column, and only then on the face. Introduce one new product at a time.",
+      "why": "<b>Why one at a time:</b> if you introduce three and something irritates, you do not know which one.",
+      "check": "The client knows how to test a product by herself."
+    },
+    {
+      "title": "Follow-up visit",
+      "text": "After a few weeks go through the diary and the photos together. Mark the triggers that keep coming up, and decide what next: a calming treatment in the salon, an updated routine, or a referral to a doctor if there is no improvement.",
+      "why": "<b>Why together:</b> the client sees with her own eyes what makes it worse. That is more convincing than any explanation from you.",
+      "check": "There is a list of her triggers, and a plan.",
+      "stop": "The redness has not improved despite a gentle routine: refer to a dermatologist."
+    }
+  ],
+  "after": {
+    "items": [
+      "Lukewarm or cool water, cleansing with the fingertips, no rough towel",
+      "Mineral sunscreen every morning, a hat and shade",
+      "No scrubs, facial brushes or facial wipes",
+      "Fill in the diary every day her skin goes red",
+      "Test every new product on the arm first"
+    ],
+    "why": "<b>Why:</b> on red skin the small everyday irritation builds up. Reducing it alone makes a big difference, even before any treatment."
+  },
+  "doctor": "Refer to a doctor: eye symptoms, thickening of the skin on the nose, many pus-filled spots, redness that does not improve despite a gentle routine, a steroid cream used on the face, and a rash around the mouth or eyes (2.12). Capillaries she wants removed: laser treatment is done by a doctor.",
+  "series": {
+    "cards": [
+      ["Frequency", "A consultation visit, a follow-up visit after a few weeks, and an update every season, because sun and cold change the picture."],
+      ["Records you must keep", "The chart and photos (with consent), the products stopped and replaced, the routine given, and the triggers from the diary."]
+    ],
+    "why": "<b>Why keep records:</b> at every treatment you will know what irritates her, and which salon products you must not open."
+  },
+  "tip": "Ask the client to take a photo of her face on her phone when her skin goes red, and add it to the diary. A photo with a date and time is worth more than a description, and it shows you what happens between treatments.",
+  "glossary": [
+    ["trigger diary", "A sheet on which the client writes down every time her skin goes red, and what came before: food, drink, heat, sun, exertion, stress and products."],
+    ["rosacea", "A chronic skin condition with redness on the cheeks and nose, flushing, visible small blood vessels and sometimes spots without blackheads. A doctor's diagnosis."],
+    ["patch test", "Applying a little of the product to a hidden area and reading it after a set time. On red skin: daily application on the arm for several days."],
+    ["Fitzpatrick scale", "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. On darker skin redness is less visible."]
+  ],
+  "purpose": "To understand what makes the client's redness worse, reduce everyday irritation, and decide when to treat and when to refer.",
+  "sources": [
+    "American Academy of Dermatology: skincare in rosacea, irritating ingredients, testing on the arm for 7–10 days, mineral sun protection",
+    "Medical reviews of rosacea (2025) and the French Ministry of Health: symptoms, triggers, redness on darker skin",
+    "Brazilian Society of Dermatology: avoiding aggressive treatments in rosacea"
+  ],
+  "reviewed": null,
+  "glance": [
+    ["Time", "40 minutes, and a follow-up"],
+    ["Depth", "Consultation and home routine"],
+    ["Skin types", "Red and sensitive skin"],
+    ["Pregnancy and breastfeeding", "Allowed, in the stricter column"],
+    ["Frequency", "A visit, a follow-up, and an update every season"],
+    ["Level", "Advanced"]
+  ],
+  "mistakes": [
+    ["Giving a long list of things she \"must not\" do", "A trigger diary, and she gives up only what makes it worse for her."],
+    ["Adding several new calming products at once", "One product at a time, after a test on the arm."],
+    ["Relying on your eyes on darker skin", "Ask about heat, burning and tingling."],
+    ["Treating \"capillaries\" in the salon", "Capillaries to be removed: to a doctor. In the salon you only calm and protect."]
+  ],
+  "say": [
+    ["Before", "\"Let us work out together what makes it worse for you. It is different for everyone, and there is no point giving up everything.\""],
+    ["During", "\"This toner has alcohol in it, and this cream has fragrance. Those are the two things I would stop first.\""],
+    ["After", "\"Every time your skin goes red, write down in the diary what happened before. In a few weeks we will look together and see what keeps coming up.\""]
+  ]
+}

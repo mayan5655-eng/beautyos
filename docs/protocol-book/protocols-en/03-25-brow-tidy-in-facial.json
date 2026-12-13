@@ -1,0 +1,267 @@
+{
+  "id": "03-25-brow-tidy-in-facial",
+  "chapter": 3,
+  "chapterTitle": "Classic facials (building blocks)",
+  "number": "3.25",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Brow tidy within the facial",
+  "subtitle": "A short add-on in a fixed time at the end of the treatment: removing stray hairs with tweezers, without changing the shape of the brow.",
+  "tags": [
+    "Depth: skin surface only",
+    "5 minutes",
+    "All skin types",
+    "At the end of a facial"
+  ],
+  "what": {
+    "text": "A tidy is not a reshape. With tweezers you remove only stray hairs that have grown outside the brow line: under the arch, between the brows, and above them if they are clearly out of place. The shape stays as it is. A reshape, waxing or threading are separate treatments.",
+    "why": "<b>Why it works:</b> skincare companies and salons in Europe include a short brow tidy in a facial, with a fixed time budget of a few minutes. At the end of the treatment the skin is clean and calm, and the client leaves with a tidy face."
+  },
+  "suits": [
+    "A client whose brows are already shaped and only need tidying",
+    "A regular client between brow treatments",
+    "All skin types, including darker skin (types IV–VI on the [[Fitzpatrick scale]])",
+    "Pregnancy and breastfeeding"
+  ],
+  "contra": {
+    "items": [
+      "A wound, rash, infection or inflamed spots in the brow area: no",
+      "Brows with scaling, broken hairs or bald patches: do not touch, and refer to a doctor",
+      "Permanent make-up in the brows that has not yet healed: no",
+      "A mole inside the brow: do not pluck hairs growing out of it"
+    ],
+    "why": "<b>Why:</b> plucking opens the follicle. On infected or broken skin it carries bacteria into it. Scaling and broken hairs in the brow can be a fungal infection that needs a diagnosis.",
+    "adapt": [
+      "[[isotretinoin]] tablets or a strong retinol: tweezers only, gently, no wax, because the skin is thin and tears",
+      "A client who wants a new shape: not within the facial. Book a separate brow treatment"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide from the {{form:brows-lashes}} and the {{form:skin-assessment}}. On the [[Fitzpatrick scale]] the main difference is the risk of a mark after irritation.",
+    "who": {
+      "s": "Darker skin that tends to mark, thin skin, retinol or isotretinoin, pregnancy and breastfeeding (the skin is more sensitive).",
+      "m": "Most clients.",
+      "r": "A regular client with thick skin and coarse hairs."
+    },
+    "rows": [
+      [
+        "How many hairs",
+        "Only the clearly stray ones",
+        "Single hairs outside the line",
+        "Single hairs outside the line"
+      ],
+      [
+        "Stretching the skin",
+        "Always, gently",
+        "Always",
+        "Always"
+      ],
+      [
+        "Afterwards",
+        "Cool compress and antiseptic",
+        "Antiseptic",
+        "Antiseptic"
+      ],
+      [
+        "Time",
+        "Up to 5 minutes",
+        "Up to 5 minutes",
+        "Up to 5 minutes"
+      ],
+      [
+        "Tool",
+        "Tweezers only, gently, no wax",
+        "Tweezers",
+        "Tweezers"
+      ]
+    ],
+    "why": "<b>Why always stretch:</b> taut skin is not pulled along with the hair. This reduces pain and prevents redness that can leave a mark ([[PIH]]) on darker skin."
+  },
+  "prep": {
+    "cards": [
+      [
+        "The tools",
+        "Tweezers that have been cleaned and given [[high-level disinfection]] since the previous client, and kept covered."
+      ],
+      [
+        "At the start of the treatment",
+        "Ask whether she would like a brow tidy at the end, and exactly what: only tidying, no change of shape."
+      ]
+    ],
+    "why": "<b>Why high-level disinfection:</b> the hygiene specification this book follows (1.16) requires it for tweezers, because they touch an open follicle. If there was a drop of blood, the tweezers go for sterilisation."
+  },
+  "equipment": [
+    "Disinfected [[slanted tweezers]]",
+    "A disposable brow brush",
+    "Skin antiseptic",
+    "Gauze, a cool compress",
+    "A mirror for the client"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "brows-lashes",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "At the start of the treatment the client also fills in the {{form:brows-lashes}}. Ask about retinol, isotretinoin and permanent make-up in the brows. Agree together on what you will do: only stray hairs.",
+      "why": "<b>Why agree in advance:</b> a plucked hair does not grow back tomorrow. If you have not agreed what comes off, she may leave with a brow she did not want.",
+      "check": "There is clear agreement, and the form is complete.",
+      "stop": "She wants a change of shape: book a separate brow treatment."
+    },
+    {
+      "title": "When in the treatment",
+      "text": "After removing the mask and before the finishing layers. Wipe the brow area clean of any oil and cream, and apply antiseptic.",
+      "why": "<b>Why before the creams:</b> tweezers slip on an oily hair. And on skin with a rich cream the antiseptic does not work well.",
+      "check": "The area is clean, dry and disinfected.",
+      "stop": "Redness or spots in the brow area: skip it today."
+    },
+    {
+      "title": "Look and mark",
+      "text": "Brush the brows upwards. Look at the existing line ([[brow mapping]]: start, arch and end), and identify only the hairs that grow outside it.",
+      "why": "<b>Why brush first:</b> a hair that looks stray can be part of the brow that is simply lying the wrong way.",
+      "check": "You know which hairs are coming off.",
+      "stop": "You are not sure whether a hair belongs to the brow: leave it."
+    },
+    {
+      "title": "Plucking",
+      "text": "Stretch the skin with two fingers. Grip each hair close to the root and pull quickly in the direction of growth. Start under the arch, then between the brows.",
+      "why": "<b>Why in the direction of growth:</b> the hair comes out whole and with less pain. Against the direction it breaks and stays inside the skin.",
+      "check": "The hairs come out whole, and the line is kept.",
+      "stop": "A drop of blood: press with gauze and send the tweezers for sterilisation. If you need to carry on, use only another pair of disinfected tweezers."
+    },
+    {
+      "title": "Mirror and approval",
+      "text": "Give her a mirror halfway through and at the end. She approves before you carry on.",
+      "why": "<b>Why halfway:</b> it is easy to stop. Once a hair is off, you cannot put it back.",
+      "check": "She is happy with her brows."
+    },
+    {
+      "title": "Antiseptic and calming",
+      "text": "A gentle antiseptic on the area, and a cool compress following the column. Then the finishing layers (3.22), with no rich cream on the brows.",
+      "why": "<b>Why no rich cream:</b> the follicles are open. A heavy cream can block them and cause small spots.",
+      "check": "The area is calm. The tweezers have gone for cleaning and disinfection."
+    }
+  ],
+  "after": {
+    "items": [
+      "Do not touch the brows or put make-up on them until the evening",
+      "No direct sun, sauna or swimming pool for 24 hours",
+      "Small red dots are normal and fade within hours"
+    ],
+    "why": "<b>Why no make-up:</b> the follicles are open, and make-up and heat can cause small spots in the area."
+  },
+  "doctor": "Refer to a doctor if you see: scaling, broken hairs or bald patches in the brows. Spots with pus, swelling or redness that have not cleared within 48 hours. A mole in the brow that has changed.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "At every facial, as needed."
+      ],
+      [
+        "Records you must keep",
+        "What was agreed, which areas were tidied, and the reaction."
+      ]
+    ],
+    "why": "<b>Why record what was agreed:</b> if the client later says the brow has changed, there is a record."
+  },
+  "tip": "When you are unsure about a hair, leave it. A brow that is slightly too full does not bother any client. A brow that has been over-plucked is a complaint that lasts two months.",
+  "glossary": [
+    [
+      "slanted tweezers",
+      "Tweezers with an angled tip. They grip a single hair close to the root and let you pull in the direction of growth."
+    ],
+    [
+      "brow mapping",
+      "Marking three points: where the brow starts, where the arch is and where it ends, using lines from the side of the nose."
+    ],
+    [
+      "high-level disinfection",
+      "The disinfection that the hygiene specification requires for tools that touch broken skin (such as tweezers and a comedone extractor). Product and contact time follow the manufacturer's instructions."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "A strong prescription medicine for acne. The skin becomes thin, dry and easily injured, even months after stopping."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ]
+  ],
+  "purpose": "To leave the brows tidy at the end of the treatment, in a short, fixed time, with no risk of a shape the client did not want.",
+  "sources": [
+    "Professional literature on brow shaping, tweezer hygiene and infection risks",
+    "Israeli Ministry of Health, uniform specification for beauty salons: disinfecting tools, single-use items and sharps waste",
+    "Public treatment guides from international professional skincare companies (structure and order of steps only, no wording copied)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "5 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed"
+    ],
+    [
+      "Frequency",
+      "At the end of a facial"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Changing the shape of the brow without being asked",
+      "Only stray hairs. A change of shape is a separate treatment."
+    ],
+    [
+      "Plucking after cream and oil",
+      "Clean and disinfect first, and only then pluck."
+    ],
+    [
+      "Pulling against the direction of growth",
+      "Always in the direction of growth, close to the root."
+    ],
+    [
+      "Tweezers not disinfected between clients",
+      "High-level disinfection after every client, and sterilisation if there was blood."
+    ],
+    [
+      "Not showing a mirror until the end",
+      "A mirror halfway through and at the end."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Would you like me to tidy the stray hairs around your brows at the end? Without changing the shape.\""
+    ],
+    [
+      "During",
+      "\"Have a look in the mirror. Shall we carry on like this?\""
+    ],
+    [
+      "After",
+      "\"No make-up on your brows today. The little red dots will fade within a few hours.\""
+    ]
+  ]
+}

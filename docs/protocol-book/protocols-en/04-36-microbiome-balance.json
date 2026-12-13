@@ -1,0 +1,175 @@
+{
+  "id": "04-36-microbiome-balance",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.36",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Microbiome balancing facial",
+  "subtitle": "For reactive or unbalanced skin: cleansing that does not strip the skin, prebiotic and probiotic ingredients, and a routine that stops over-disinfecting the face.",
+  "tags": ["Depth: skin surface only", "50 minutes", "Reactive or unbalanced skin", "Course of 3, every 3–4 weeks"],
+  "purpose": "To give the skin back a stable environment: fewer products that strip it, more ingredients that support the good bacteria on it and the barrier.",
+  "what": {
+    "text": "Billions of tiny bacteria and fungi live on the skin. Most of them protect it (the [[microbiome]]). Harsh cleansing, soap, alcohol and antibacterial products applied every day upset this balance. The skin becomes reactive, dries out and flares up. In the treatment you cleanse with a gentle cleanser that does not change the skin's acidity, and apply ingredients that support the good bacteria: [[prebiotics]] and products of inactivated bacteria ([[probiotics]] in cosmetics).",
+    "why": "<b>Why it works:</b> the skin keeps itself slightly acidic, and the beneficial bacteria do better in that environment. Gentle cleansing preserves the acidity, and prebiotic and probiotic ingredients strengthen the barrier and calm the skin. Research in this field is still young, so do not promise a precise result: what you actually see is less reactive skin once you stop stripping it."
+  },
+  "suits": [
+    "Skin that reacts to many products after a period of harsh cleansers or antibacterial products",
+    "Skin that is oily and dehydrated at the same time, prone to scattered spots",
+    "A client who washes her face many times a day or uses alcohol",
+    "All skin tones, including darker skin ([[Fitzpatrick scale]] IV–VI). For oily skin with acne see also 4.15"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no. The treatment is gentle, but there is not enough information on prebiotic, probiotic and enzyme ingredients in cosmetics during pregnancy and breastfeeding. Offer a gentle classic facial (3.1) instead",
+      "Skin infection, an open wound or an active herpes sore: postpone",
+      "A rash around the mouth, nose or eyes that gets worse with creams: refer to a doctor (see 2.12)",
+      "Acne with deep painful lumps: refer to a dermatologist"
+    ],
+    "why": "<b>Why:</b> in an infection a bacterium, virus or fungus has taken over, and that needs medical treatment, not cosmetic balancing. A rash around the mouth needs a diagnosis before any product.",
+    "adapt": [
+      "Rosacea or very sensitive skin: a single cleanse, no enzyme, and a tolerance test for every product",
+      "A client on medical treatment for acne: do not change her treatment, only adjust the cleansing and hydration (see 4.4)",
+      "Darker skin: follow the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group using the [[Fitzpatrick scale]] and how reactive the skin is in the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Skin that stings from many products, rosacea, darker skin (Fitzpatrick IV–VI).",
+      "m": "Unbalanced skin, oily and dehydrated, with no stinging.",
+      "r": "Thick, oily skin that responded well to the first treatment."
+    },
+    "rows": [
+      ["Cleansing", "A single gentle cleanse", "Gentle double cleanse", "Gentle double cleanse"],
+      ["Warmth", "None", "Lukewarm towel", "Warm towel"],
+      ["Exfoliation", "None", "Gentle enzyme, short", "Gentle enzyme"],
+      ["Extractions", "None", "Only ripe blackheads", "Up to 10 minutes, gently"],
+      ["Mask", "Calming gel with prebiotics", "Mask with prebiotics and probiotics", "Gentle clay on the T-zone, gel elsewhere"],
+      ["Interval", "4 weeks", "3–4 weeks", "3 weeks"]
+    ],
+    "why": "<b>Why:</b> reactive skin needs less irritation above all. On darker skin any irritation can leave a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      ["When booking", "Ask the client to photograph all her cleansing products, including wipes and hand sanitiser gel that she uses on her face."],
+      ["Before you start", "Consultation form. Ask how many times a day she washes her face and with what."]
+    ],
+    "why": "<b>Why:</b> in most cases the problem is not what is missing but what is cleansing too much."
+  },
+  "equipment": [
+    "Gentle cleanser with an acidity close to the skin's, with no soap and no harsh foaming agents",
+    "Oil cleanser to remove make-up",
+    "Gentle enzyme exfoliant",
+    "Serum with prebiotics or products of inactivated bacteria",
+    "Calming mask with prebiotics and probiotics, and a gentle clay for the T-zone",
+    "Moisturiser with barrier ingredients, sunscreen SPF 30 or higher",
+    "Gloves, gauze, skin antiseptic for after extractions only"
+  ],
+  "forms": ["general", "treatment-consent", "skin-assessment"],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. Ask about pregnancy and breastfeeding. Complete the {{form:skin-assessment}} and go through all her cleansing products.",
+      "why": "<b>Why ask about pregnancy:</b> this treatment is not suitable in pregnancy and breastfeeding. If the answer is yes, switch to a gentle classic facial.",
+      "check": "The form is signed, she is not pregnant or breastfeeding, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Pregnancy or breastfeeding: switch to 3.1. Infection or a rash around the mouth: do not treat, and refer."
+    },
+    {
+      "title": "Cleansing that does not strip",
+      "text": "An oil cleanser if she is wearing make-up, then a gentle cleanser with your fingers and lukewarm water. Remove with pressing movements. In the stricter column, a single cleanse.",
+      "why": "<b>Why gentle:</b> soap and strongly foaming cleansers make the skin less acidic for a while and strip oils from it. That is exactly what we want to stop.",
+      "check": "The skin is clean and does not feel tight after cleansing.",
+      "stop": "A tight feeling or tingling: rinse with water and switch to a gentler cleanser."
+    },
+    {
+      "title": "Mapping",
+      "text": "Under the lamp: oily areas, flaking areas, scattered spots, redness. Mark them on the form.",
+      "why": "<b>Why:</b> unbalanced skin looks different in each area. The map decides where clay goes and where gel goes.",
+      "check": "The mapping is recorded."
+    },
+    {
+      "title": "Enzyme and extractions following the table",
+      "text": "A gentle enzyme following the manufacturer's instructions, for the shorter time. Extractions only as the table allows, followed by antiseptic on the extraction area only.",
+      "why": "<b>Why antiseptic only there:</b> after an extraction the pore is open and needs disinfecting. The whole face does not, and unnecessary disinfecting is part of the problem.",
+      "check": "The skin is smooth and not red.",
+      "stop": "Stinging from the enzyme: remove at once with lukewarm water."
+    },
+    {
+      "title": "Prebiotic and probiotic serum",
+      "text": "Serum pressed in with your palms, with light lymphatic strokes towards the ears and neck.",
+      "why": "<b>Why now:</b> after a gentle cleanse the skin is ready to take in the ingredients, and the light strokes spread the serum without friction.",
+      "check": "The serum absorbs with no tingling.",
+      "stop": "Tingling: wipe off with water and switch to a simple hydrating serum."
+    },
+    {
+      "title": "Mask by area",
+      "text": "Following the table: a calming gel on the cheeks, and a gentle clay on the T-zone only on oily skin. Leave on according to the manufacturer's instructions. Remove the clay before it dries completely.",
+      "why": "<b>Why not let the clay dry:</b> clay that has dried completely draws water from the skin and leaves it tight.",
+      "check": "Each area has had its own mask.",
+      "stop": "Itching or stinging: remove at once."
+    },
+    {
+      "title": "Finish and protection",
+      "text": "Moisturiser with barrier ingredients and sunscreen.",
+      "why": "<b>Why barrier ingredients:</b> an intact barrier is the home of the good bacteria. Without it the balance does not hold.",
+      "check": "The skin is moisturised and calm."
+    },
+    {
+      "title": "A simple home routine",
+      "text": "Agree with the client: cleanse in the evening, and in the morning water or a gentle cleanse only. No wipes, no hand sanitiser gel on the face, no toner with alcohol. A clean, separate face towel.",
+      "why": "<b>Why so simple:</b> the biggest change comes from stopping over-cleansing, not from a new product.",
+      "check": "The client knows what she is stopping."
+    }
+  ],
+  "after": {
+    "items": [
+      "Cleanse once or twice a day, no more",
+      "No soap, alcohol, wipes or hand sanitiser gel on the face",
+      "A clean, separate face towel, and a pillowcase changed often",
+      "Do not squeeze spots",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why:</b> the balance returns gradually, over weeks. Every bout of over-cleansing sets it back."
+  },
+  "doctor": "Refer to a doctor if: there is suspected infection (pus, pain that is getting worse, local heat). A rash around the mouth, nose or eyes. Painful lumps or acne that is leaving scars. The skin has not calmed after a few weeks of a gentle routine. An itchy, flaky rash in the eyebrows or at the sides of the nose that keeps coming back.",
+  "series": {
+    "cards": [
+      ["Course", "3 treatments, every 3–4 weeks, then maintenance as needed."],
+      ["Records you must keep", "The mapping, the cleansing products the client stopped using, what you applied in the treatment and how the skin reacted."]
+    ],
+    "why": "<b>Why a course:</b> a change in the balance takes weeks. One treatment shows a direction, a course shows whether it holds."
+  },
+  "tip": "The question \"How many times a day do you wash your face, and with what?\" is worth more than any product. A client who goes from cleansing four times a day to twice sometimes sees a change even before the second treatment.",
+  "glossary": [
+    ["microbiome", "All the tiny bacteria and fungi that live on the skin. Most are beneficial and protect it from harmful bacteria."],
+    ["prebiotics", "Ingredients that act as food for the good bacteria on the skin and help them become established."],
+    ["probiotics", "In cosmetics: usually products or fragments of inactivated bacteria, not live bacteria. Intended to calm the skin and support the barrier."],
+    ["Fitzpatrick scale", "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest."],
+    ["PIH (post-inflammatory hyperpigmentation)", "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."]
+  ],
+  "sources": [
+    "Public guides and treatment pages from European skincare companies: microbiome facial, cleansing at neutral acidity (background research, no wording copied)",
+    "DermNet: sensitive skin, acne and perioral dermatitis"
+  ],
+  "reviewed": null,
+  "glance": [
+    ["Time", "50 minutes"],
+    ["Depth", "Skin surface only"],
+    ["Skin types", "Reactive, unbalanced"],
+    ["Pregnancy and breastfeeding", "No. Offer 3.1"],
+    ["Frequency", "Course of 3"],
+    ["Level", "Beginner"]
+  ],
+  "mistakes": [
+    ["Disinfecting the whole face \"to be on the safe side\"", "Apply antiseptic only after extractions and only on the extraction area."],
+    ["Adding a probiotic product and keeping the soap", "First stop what is stripping the skin, then add."],
+    ["Promising a precise \"bacterial balance\"", "Explain that the aim is less reactive skin, and that it takes weeks."],
+    ["Treating in pregnancy because the ingredients are \"natural\"", "In pregnancy and breastfeeding, switch to a gentle classic facial (3.1)."]
+  ],
+  "say": [
+    ["Before", "\"Your skin is being over-cleansed, and that is why it reacts. Today we will cleanse gently and give it back what it is missing.\""],
+    ["During", "\"Now a calming mask. I have put a different mask on the oily area, so each area gets what it needs.\""],
+    ["After", "\"In the morning, water is enough. No wipes and no hand sanitiser gel on your face. We will meet again in three weeks and see.\""]
+  ]
+}

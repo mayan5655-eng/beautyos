@@ -1,0 +1,262 @@
+{
+  "id": "21-18-scalp-exfoliation",
+  "chapter": 21,
+  "chapterTitle": "Body: exfoliation, wraps, back treatments and body acne",
+  "number": "21.18",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Scalp exfoliation",
+  "subtitle": "A gentle exfoliation for a flaky or oily scalp, with an [[enzyme exfoliant]] or a low-strength BHA, in a product made for the scalp. Not in pregnancy or while breastfeeding.",
+  "tags": [
+    "Depth: the top layer of the skin",
+    "40 minutes",
+    "Oily or flaky scalp",
+    "Every 3–4 weeks"
+  ],
+  "what": {
+    "text": "You apply a special scalp product along partings in the hair, leave it on as the manufacturer says and rinse it off. It breaks down flakes and oil that have built up around the hair roots. After rinsing, the scalp feels clean and light.",
+    "why": "<b>Why it works:</b> the skin on the scalp renews itself too, but the hair stops the flakes falling away, and the oil sticks them together. An enzyme or BHA breaks them down without the scrubbing that damages the hair. BHA dissolves in oil, so it suits an oily scalp."
+  },
+  "suits": [
+    "An oily scalp with build-up",
+    "Light, dry flakes",
+    "A heavy feeling in the scalp",
+    "All hair types"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no. Postpone until after breastfeeding. In the meantime offer a gentle classic facial (3.1), or a scalp massage with no product (12.9)",
+      "Allergy to aspirin: no BHA",
+      "Wounds, scabs, scratches or an infection on the scalp",
+      "Thick red patches with silvery scales: suspected [[psoriasis]]. Refer her to her GP",
+      "Greasy, yellowish flakes with redness ([[seborrhoeic dermatitis]]) in a flare: refer her to her GP",
+      "Sudden hair loss, round bald patches, or a bald area with flakes: refer her to her GP",
+      "Hair colour, straightening or a perm in the last week or the coming week"
+    ],
+    "why": "<b>Why:</b> a scalp with wounds or in a flare is harmed by any acid. Sudden hair loss and bald patches are a medical sign, not a cosmetic one. Colour and straightening products already irritate the scalp, and two irritants together sting.",
+    "adapt": [
+      "Sensitive or dry scalp: enzyme only",
+      "Coloured hair: plan it so the exfoliation is at least a week away from the colour",
+      "Light flakes that keep coming back: explain that this is a condition that comes back, and that a suitable hair-washing routine matters more than the treatment"
+    ]
+  },
+  "adjust": {
+    "intro": "On the scalp you cannot see redness well, so you rely on how it feels and on the timer. Decide by the {{form:peel}} and the state of the scalp. When in doubt, the stricter column.",
+    "who": {
+      "s": "A sensitive or dry scalp, coloured or straightened hair, a first treatment.",
+      "m": "An oily scalp with no sensitivity.",
+      "r": "An oily scalp with build-up that has already had the treatment with no reaction."
+    },
+    "rows": [
+      [
+        "Product",
+        "Scalp enzyme",
+        "Scalp enzyme or BHA",
+        "Scalp BHA"
+      ],
+      [
+        "Patch test",
+        "Behind the ear, 48 hours before (or the manufacturer's time, if longer)",
+        "At the first treatment",
+        "When you change product"
+      ],
+      [
+        "Area",
+        "One area, for example the crown",
+        "The whole scalp, as the manufacturer says",
+        "The whole scalp, as the manufacturer says"
+      ],
+      [
+        "Time",
+        "The manufacturer's low end",
+        "As the manufacturer says",
+        "As the manufacturer says"
+      ],
+      [
+        "Massage while waiting",
+        "Light stroking only",
+        "Gentle massage",
+        "Gentle massage"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "3–4 weeks",
+        "3 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> the hair hides the skin, and on a sensitive scalp a reaction only shows once it is already stinging. So the stricter column starts with an enzyme and a small area."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When she books",
+        "Ask when she last had colour, straightening or a perm, and when the next ones are planned. No hair washing the day before."
+      ],
+      [
+        "Before you start",
+        "A towel over the shoulders, a comb for sectioning, and the backwash basin ready."
+      ]
+    ],
+    "why": "<b>Why no washing the day before:</b> a little natural oil protects the scalp, and you can see the build-up better."
+  },
+  "equipment": [
+    "A professional enzyme or BHA exfoliant made for the scalp",
+    "A tail comb, a small brush or a nozzle bottle",
+    "A backwash basin, a gentle shampoo",
+    "Towels, a timer",
+    "A magnifying lamp"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "body",
+    "peel"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}}, the {{form:body}} and the {{form:peel}}, and signs the {{form:treatment-consent}}. Ask about pregnancy and breastfeeding, aspirin allergy, colour and straightening, and hair loss.",
+      "why": "<b>Why every time:</b> medicines, blood pressure, pregnancy and the state of the skin change from one visit to the next. The answers here decide whether you treat and in which column.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the \"when not to treat\" list applies, or the client is not sure and does not want to answer: do not treat today."
+    },
+    {
+      "title": "Looking at the scalp",
+      "text": "Part the hair into sections and look under the lamp: flakes, oil, redness, wounds, thick patches, bald patches.",
+      "why": "<b>Why:</b> the scalp is hard to see. If you do not section the hair, you miss a wound or a patch of psoriasis.",
+      "check": "The scalp is intact, with build-up or light flakes.",
+      "stop": "A wound, a thick patch with silvery scales, a bald patch or hair loss: do not treat, and refer."
+    },
+    {
+      "title": "Application along the partings",
+      "text": "Make a parting every few centimetres and apply to the skin, not the hair. Start the timer at the first stroke. Keep away from the forehead and eyes.",
+      "why": "<b>Why on the skin:</b> the product works on the skin of the scalp. On the hair it is wasted and dries the hair.",
+      "check": "The product is on the scalp, and none is running onto the forehead.",
+      "stop": "Stinging, or a drop near the eye: rinse at once with plenty of water."
+    },
+    {
+      "title": "Waiting",
+      "text": "As the manufacturer says. While you wait, gentle massage as in the table. Ask how it feels.",
+      "why": "<b>Why ask:</b> on the scalp you cannot see redness through the hair. How it feels is the sign.",
+      "check": "Slight tingling or a fresh feeling.",
+      "stop": "Strong stinging, or with BHA ringing in the ears, nausea or dizziness: rinse at once, sit the client up and give her water. If it does not pass, she calls NHS 111, or 999 if she is struggling to breathe."
+    },
+    {
+      "title": "Rinsing and washing",
+      "text": "Rinse well with lukewarm water, and wash with a gentle shampoo.",
+      "why": "<b>Why lukewarm:</b> hot water on the scalp after an exfoliation irritates it.",
+      "check": "No product is left, and the scalp is calm."
+    },
+    {
+      "title": "Advice for home",
+      "text": "Hair washing to suit the scalp type, a gentle shampoo, and a home scalp exfoliant only as you advise.",
+      "why": "<b>Why:</b> the build-up comes back within weeks. Suitable hair washing slows it down.",
+      "check": "The client knows what to do until the next visit."
+    }
+  ],
+  "after": {
+    "items": [
+      "No colour, straightening or perm for a week",
+      "No strong sun on the scalp for two days, a hat if needed",
+      "A gentle shampoo and lukewarm water",
+      "Itching or stinging that does not pass: contact you"
+    ],
+    "why": "<b>Why:</b> the scalp is sensitive for a few days after an exfoliation, and colour and straightening products irritate it."
+  },
+  "doctor": "Refer her to her GP for: sudden hair loss, round bald patches, thick patches with silvery scales, yellowish flakes with redness that flare, wounds or scabs on the scalp, or strong itching that does not pass. Ringing in the ears, nausea or dizziness after BHA that does not pass: NHS 111, or 999 if she is struggling to breathe.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 3–4 weeks, with a hair-washing routine in between."
+      ],
+      [
+        "Records you must keep",
+        "What you saw on the scalp, product, time, reaction, and when her next colour is."
+      ]
+    ],
+    "why": "<b>Why the next colour:</b> the record helps you avoid booking an exfoliation in the week before or after colouring."
+  },
+  "tip": "UK prerequisites: England plans to bring the BHA version of this treatment into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Before you offer it, see Working in England (1.23) at the front of the book. UK note: UK cosmetics may contain no more than 2% salicylic acid (most products). If you use a BHA scalp product, it must stay within that, and its UK safety report should cover professional use. A strong BHA peel (e.g. 14–30%) is not a compliant cosmetic in the UK. If in doubt, use an enzyme only. Work with the client's hairdresser. When the hairdresser knows when the exfoliation is and when the colour is, it is easy to plan, and she may even send you clients with an oily scalp.",
+  "glossary": [
+    [
+      "enzyme exfoliant",
+      "An exfoliant in which enzymes from fruit, such as papaya or pineapple, break down the dead cells. No acid and no scrubbing."
+    ],
+    [
+      "BHA (salicylic acid)",
+      "An acid that dissolves in oil, so it gets into the pore and clears blockages. On the body you use it only on a small area."
+    ],
+    [
+      "psoriasis",
+      "A chronic skin disease with red, raised patches covered in silvery scales. In a flare, do not treat the area."
+    ],
+    [
+      "seborrhoeic dermatitis",
+      "Greasy, yellowish flakes with redness on the scalp, the eyebrows and the sides of the nose. A chronic condition that flares and settles."
+    ]
+  ],
+  "purpose": "To clear build-up from an oily or flaky scalp, with a gentle product made for the scalp.",
+  "sources": [
+    "Background research for the peels chapter: notes by body area (back, underarms, knees and elbows, scalp)",
+    "Cosmetic limits for acids in professional and ready-made products (EU regulations and FDA, background research for the peels chapter)",
+    "Professional literature on salicylic peels: one area per treatment on the body, and signs of salicylism",
+    "This book's pregnancy and breastfeeding policy: what is allowed, what only after a conversation and what is postponed"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "40 minutes"
+    ],
+    [
+      "Depth",
+      "The top layer of the skin"
+    ],
+    [
+      "Skin types",
+      "Oily or flaky scalp"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Experienced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Applying to the hair and not the scalp",
+      "Section the hair and apply to the skin."
+    ],
+    [
+      "Treating psoriasis on the scalp",
+      "Thick patches with silvery scales: refer."
+    ],
+    [
+      "An exfoliation in the same week as colour",
+      "At least a week on either side."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"When did you last colour your hair? We need a week on either side.\""
+    ],
+    [
+      "During",
+      "\"This should feel fresh, maybe a slight tingle. If it stings, tell me and we will rinse.\""
+    ],
+    [
+      "After",
+      "\"A week with no colour and no straightening. A gentle shampoo and lukewarm water.\""
+    ]
+  ]
+}

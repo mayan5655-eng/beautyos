@@ -1,0 +1,281 @@
+{
+  "id": "15-36-bikini-ingrown-peel",
+  "chapter": 15,
+  "chapterTitle": "Waxing and sugaring",
+  "number": "15.36",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Bikini peel for ingrown hairs",
+  "subtitle": "A gentle peel for the bikini area when ingrown hairs keep coming back: low-strength mandelic acid or salicylic acid (BHA) in a professional product, with no shaving beforehand.",
+  "tags": [
+    "Depth: skin surface",
+    "30 minutes",
+    "All skin types, with care on darker skin",
+    "A course, every two weeks"
+  ],
+  "what": {
+    "text": "[[mandelic acid]] is an AHA with a large molecule that goes in slowly and irritates less, so it suits darker skin and a sensitive area. [[salicylic acid]] gets into the opening of the follicle and clears it. Both exfoliate the layer that traps the hair. Work on one area at a time, at low strength and as the manufacturer instructs.",
+    "why": "<b>Why it works:</b> an ingrown hair gets trapped because dead cells close the opening of the follicle. Gentle, ongoing chemical exfoliation opens it, and the hair grows out instead of back in."
+  },
+  "suits": [
+    "Ingrown hairs that keep coming back on the bikini line",
+    "Dark marks after ingrown hairs",
+    "Darker skin, in the stricter column only and with mandelic",
+    "A client who has the area waxed or sugared regularly"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no. Postpone the peel until after breastfeeding. In the meantime a warm compress and moisturiser at home, and if she wants a treatment, a gentle classic facial (3.1)",
+      "Shaving, waxing or sugaring on the area in the last few days: postpone",
+      "Sores, active inflammation, herpes or warts on the area: do not treat, and refer her to her GP",
+      "Aspirin allergy: no salicylic acid",
+      "[[isotretinoin (e.g. Roaccutane)]] now or in the last six months, or a prescription retinoid on the area: no"
+    ],
+    "why": "<b>Why:</b> acid on skin that has just been shaved or waxed goes in too deep and burns. In pregnancy the book's rule is no acid peels at all.",
+    "adapt": [
+      "Darker skin: mandelic only, at the low end and for a short time. A patch test first",
+      "Sensitive skin: a patch test, and start with the shortest time the manufacturer gives"
+    ]
+  },
+  "adjust": {
+    "intro": "First decide which group the client belongs to, by the [[Fitzpatrick scale]], the consultation form and what you see on the area. When in doubt, work in the stricter column. The first treatment always starts with care, in every column.",
+    "who": {
+      "s": "Darker skin ([[Fitzpatrick scale]] IV–VI), thin or sensitive skin, a tendency to marks, [[rosacea]] or [[capillaries]], and a client having her first peel. (Pregnancy and breastfeeding: do not treat, see 'When not to treat'.)",
+      "m": "Fair to medium skin (Fitzpatrick II–III), with no particular sensitivity, who has been waxed before with no unusual reaction.",
+      "r": "Thick skin, a regular waxing client whose records you have, with no reaction at all in the past."
+    },
+    "rows": [
+      [
+        "Product",
+        "Mandelic only",
+        "Mandelic or a professional BHA",
+        "Mandelic or a professional BHA"
+      ],
+      [
+        "Strength",
+        "The manufacturer's lowest",
+        "Low, as the manufacturer says. Mandelic no higher than 30%",
+        "As the manufacturer says, within the cosmetic range"
+      ],
+      [
+        "Patch test",
+        "Always, read after 48 hours",
+        "Always",
+        "For every new product"
+      ],
+      [
+        "Time on the skin",
+        "The manufacturer's shortest",
+        "As the manufacturer says, starting with the shortest",
+        "Per the manufacturer"
+      ],
+      [
+        "Interval between treatments",
+        "At least two weeks",
+        "Two weeks",
+        "Two weeks"
+      ],
+      [
+        "Shaving or waxing beforehand",
+        "Not in the week before",
+        "Not in the days before",
+        "Not in the days before"
+      ]
+    ],
+    "why": "<b>Why:</b> on darker skin any irritation in the bikini area leaves a mark ([[PIH]]) that is hard to shift, so mandelic only and at the low end. In every column the first treatment starts at the lowest strength and the shortest time."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her not to shave, wax or sugar the area in the days before. Before a first treatment, do a patch test at an earlier visit."
+      ],
+      [
+        "Before you start",
+        "Check that the skin is intact, with no shaving cuts. Protect the skin folds and the edges of the mucous membrane with a layer of petroleum jelly."
+      ]
+    ],
+    "why": "<b>Why petroleum jelly:</b> acid collects in folds and openings and burns there. A protective layer stops it."
+  },
+  "equipment": [
+    "Mandelic acid or a professional BHA product for the body, as the manufacturer says",
+    "A cleanser and degreaser as the manufacturer says",
+    "Petroleum jelly to protect the folds",
+    "A brush or pads, a disposable cup",
+    "A timer",
+    "Neutraliser as the manufacturer says, cold water",
+    "Gloves, a soothing product and moisturiser"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "hair-removal",
+    "peel"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}}, the {{form:hair-removal}} and the {{form:peel}}, and signs the {{form:treatment-consent}}. Ask about pregnancy and breastfeeding, aspirin allergy, and when she last removed hair on the area.",
+      "why": "<b>Why ask about hair removal:</b> skin shaved yesterday looks fine, but it has tiny cuts the acid gets in through.",
+      "check": "The forms are complete, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Pregnancy or breastfeeding, shaving in the last few days, or an aspirin allergy with a BHA product: no treatment today."
+    },
+    {
+      "title": "Checking and protecting",
+      "text": "Check the area under the lamp: sores, cuts, inflammation. Apply petroleum jelly to the groin crease and the edges of the [[mucous membrane]].",
+      "why": "<b>Why protect the folds:</b> the skin there is thin and moist, and the acid collects and burns.",
+      "check": "The skin is intact and the folds are protected.",
+      "stop": "Cuts, sores or inflammation: do not treat."
+    },
+    {
+      "title": "Cleansing",
+      "text": "Cleanse and degrease as the manufacturer says, and dry.",
+      "why": "<b>Why degrease:</b> oil on the skin makes the acid go in unevenly, strongly in one place and weakly in another.",
+      "check": "The skin is clean and dry."
+    },
+    {
+      "title": "Application",
+      "text": "One thin, even application on one area, as the manufacturer says. Start the timer, and begin with the short time.",
+      "why": "<b>Why one area:</b> salicylic acid over a large area of the body can be absorbed in a harmful amount. With mandelic too, one area lets you stay in control.",
+      "check": "The layer is even, and the time is measured.",
+      "stop": "Strong burning, skin that suddenly turns white (frosting) or pain: neutralise or rinse straight away, as the manufacturer says."
+    },
+    {
+      "title": "Neutralising or rinsing",
+      "text": "At the end of the time, neutralise or rinse as the manufacturer says, and cool with cold water.",
+      "why": "<b>Why follow the manufacturer:</b> every product has its own way of finishing. Neutralising the wrong way leaves active acid on the skin.",
+      "check": "The skin is calm, with no burning."
+    },
+    {
+      "title": "Soothing and guidance",
+      "text": "A soothing product and moisturiser. Explain what to do until the next peel, and when she can go back to waxing.",
+      "why": "<b>Why fit it around waxing:</b> wax on skin that has had a peel in the last week lifts it.",
+      "check": "The client knows when she can remove hair again."
+    }
+  ],
+  "after": {
+    "items": [
+      "A week with no waxing, sugaring or shaving on the area",
+      "48 hours with no sauna, swimming pool, sea or exercise that makes you sweat",
+      "Loose cotton clothing",
+      "A moisturiser twice a day",
+      "No picking and no scratching"
+    ],
+    "why": "<b>Why a week with no hair removal:</b> the book's peel research found a recommendation not to wax for a week after a peel. The skin needs time to rebuild its top layer."
+  },
+  "doctor": "Refer her to her GP, or NHS 111 if it is urgent, if any of these appear: blisters, a burn or a sore after the peel, redness or burning that has not passed within a day or two, signs of infection. After salicylic acid: ringing in the ears, nausea, dizziness or fast breathing, straight away: rinse the area and call NHS 111, or 999 if she is seriously unwell.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "A course every two weeks, as the manufacturer says, and review after a few treatments."
+      ],
+      [
+        "Records you must keep",
+        "At every treatment: the area, the product, the strength, the time on the skin, how the skin reacted and what you recommended for home, and a photo in the same lighting, with consent."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> at the next treatment you will know what the skin tolerated and what irritated it. If there is a complaint, the records are what protect you."
+  },
+  "tip": "UK prerequisites: England plans to bring this peel (the acid application and neutralising steps) into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. It counts as a superficial chemical peel. Before you offer it, see Working in England (1.23) at the front of the book. UK note: UK cosmetics may contain no more than 2% salicylic acid (most products). Any BHA product you use here must stay within that, and its UK safety report should cover professional use. A strong BHA peel (e.g. 14–30%) is not a compliant cosmetic in the UK. If in doubt, use mandelic acid instead. Time the peel with the waxing appointments: a peel halfway between two appointments. That way the skin always gets a week's rest before the next hair removal, and the exfoliation works just as the hair starts to grow.",
+  "glossary": [
+    [
+      "mandelic acid",
+      "An AHA with a large molecule that goes into the skin slowly, so it irritates less. Suits darker skin and skin that tends to mark."
+    ],
+    [
+      "salicylic acid",
+      "An acid that dissolves in oil and gets into the opening of the follicle (its professional name is BHA). Useful for ingrown hairs, but not in pregnancy or while breastfeeding, and not on large areas."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "An oral medicine for severe acne. It dries and thins the skin all over the body, even where no change can be seen."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ],
+    [
+      "capillaries",
+      "Very fine blood vessels that show through the skin as red or purple lines, on the face or legs."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, inflammation or injury to the skin. Common on darker skin and can last for months."
+    ],
+    [
+      "mucous membrane",
+      "The moist, thin skin at the openings of the body, such as the inside of the lips or the opening of the vagina. There is no hair on it to treat, and wax never touches it."
+    ]
+  ],
+  "purpose": "To reduce ingrown hairs and marks on the bikini line with gentle chemical exfoliation, without irritating the thin skin of the area.",
+  "sources": [
+    "The book's peel research: mandelic acid and salicylic acid at cosmetic strength, a 2% ceiling for salicylic acid in a ready-to-use product in the EU",
+    "The book's peel research: mandelic acid up to 30% at cosmetic strength, one area per treatment with salicylic acid on the body, and the signs of poisoning",
+    "DermNet on shaving bumps, and the NHS on ingrown hairs",
+    "The book's peel research: no acid peels in pregnancy or while breastfeeding"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "30 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface"
+    ],
+    [
+      "Skin types",
+      "All, with care on darker skin"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No. Postpone until after breastfeeding"
+    ],
+    [
+      "Frequency",
+      "A course, every two weeks"
+    ],
+    [
+      "Level",
+      "Experienced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Peeling skin that was shaved yesterday",
+      "No shaving in the days before, and check there are no cuts."
+    ],
+    [
+      "Applying to the whole area and the thighs at once",
+      "One area per treatment."
+    ],
+    [
+      "Forgetting the folds",
+      "Petroleum jelly on the groin crease and the edges of the mucous membrane."
+    ],
+    [
+      "Waxing two days after the peel",
+      "A week with no hair removal on the area."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"When did you last remove hair here? If it was in the last few days, we will wait.\""
+    ],
+    [
+      "During",
+      "\"This will tingle a little. If it starts to burn, tell me straight away and I will take it off.\""
+    ],
+    [
+      "After",
+      "\"A week with no waxing and no shaving here, and moisturiser twice a day. The next peel is in two weeks.\""
+    ]
+  ]
+}

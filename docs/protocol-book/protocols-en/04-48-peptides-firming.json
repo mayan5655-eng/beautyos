@@ -1,0 +1,168 @@
+{
+  "id": "04-48-peptides-firming",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.48",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Peptides for firmness",
+  "subtitle": "For skin that has lost firmness: a peptide serum, a lifting massage by hand and a firming mask, with honest expectations of what a cosmetic treatment can give.",
+  "tags": ["Depth: skin surface only", "60 minutes", "Mature skin that has lost firmness", "Course every 2–4 weeks"],
+  "purpose": "To give mature skin the feel and look of firmer, fresher skin with peptides, massage and a mask, without promising a lift.",
+  "what": {
+    "text": "With age the skin makes less [[collagen]] and [[elastin]], and in the menopause this speeds up. The skin becomes softer, the jawline less defined and the cheeks drop a little. In the treatment you apply a [[peptides]] serum, give a sculpting massage by hand that boosts blood flow and relaxes tense muscles, and finish with a firming mask.",
+    "why": "<b>Why it works:</b> peptides are cosmetic ingredients designed to support the skin, and good hydration plumps it. The massage improves circulation and gives the face a fresh, lifted look for a few hours. No cream truly lifts sagging skin, and a dramatic result is a medical matter. What the treatment gives is skin that is well cared for, fuller and fresher."
+  },
+  "suits": [
+    "Mature skin that has lost firmness, a soft jawline, cheeks that have dropped a little",
+    "Skin in the menopause: thinner, drier and less elastic",
+    "A client who wants an anti-ageing treatment without devices",
+    "All skin tones ([[Fitzpatrick scale]] I–VI)"
+  ],
+  "contra": {
+    "items": [
+      "Facial injections in the last two weeks: do not massage the injected areas (see 14.13)",
+      "Warning signs after an injection (white or purplish skin, strong pain that is getting worse, a change in vision): stop at once and send her urgently to the practitioner who injected (see 14.14)",
+      "Infection, an open wound, an active herpes sore or a fever: postpone",
+      "A mole or spot that has changed: do not touch it, and refer to a doctor"
+    ],
+    "why": "<b>Why:</b> a lifting massage moves the tissues. After an injection it can move the product, and when there are warning signs every minute counts.",
+    "adapt": [
+      "Thin, fragile skin: a light massage with no pulling (see 4.34)",
+      "Rosacea: no heat, and only light pressure in the massage",
+      "Pregnancy and breastfeeding: allowed, in the stricter column. A semi-reclined position, gentle massage"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group using the [[Fitzpatrick scale]], the {{form:skin-assessment}} and the thickness of the skin. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Thin skin, rosacea, blood thinners, darker skin (Fitzpatrick IV–VI), pregnancy and breastfeeding.",
+      "m": "Normal mature skin.",
+      "r": "Thick, full skin that has tolerated a medium to deep massage before."
+    },
+    "rows": [
+      ["Warmth", "No steam", "A warm towel", "A warm towel"],
+      ["Exfoliation", "Gentle enzyme or none", "Gentle enzyme", "Enzyme or a gentle gommage"],
+      ["Massage pressure", "Light, no pulling", "Medium", "Medium to deep"],
+      ["Massage length", "10 minutes", "15 minutes", "15–20 minutes"],
+      ["Mask", "Nourishing cream", "Firming mask", "Firming mask or alginate"],
+      ["Interval", "3–4 weeks", "2–4 weeks", "2–3 weeks"]
+    ],
+    "why": "<b>Why:</b> a strong massage and pulling on thin skin, or on a client taking blood thinners, leave bruises. On darker skin strong friction can leave a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      ["When booking", "Ask about facial injections and when she had them. Ask her to come without make-up."],
+      ["Before you start", "Consultation form. Ask what she hopes to see, and agree realistic expectations."]
+    ],
+    "why": "<b>Why expectations:</b> a client who expects a lift like after surgery will be disappointed even by an excellent treatment."
+  },
+  "equipment": [
+    "Cleansing oil and a gentle cream cleanser",
+    "Gentle enzyme exfoliant",
+    "Peptide serum",
+    "Massage oil or cream",
+    "Firming mask, cream mask or alginate",
+    "Eye cream, moisturiser and SPF 30 or higher sunscreen"
+  ],
+  "forms": ["general", "treatment-consent", "skin-assessment", "pregnancy"],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. You complete the {{form:skin-assessment}}. Ask about injections: where and when. Mark the areas you will not massage on the face map.",
+      "why": "<b>Why a map:</b> in the middle of a massage it is easy to forget where she was injected. What is marked is not forgotten.",
+      "check": "You know what was injected and where, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Warning signs after an injection: stop and send her urgently to the practitioner who injected."
+    },
+    {
+      "title": "Double cleanse",
+      "text": "Cleansing oil followed by a gentle cream cleanser, including the neck and décolletage.",
+      "why": "<b>Why the neck too:</b> firmness shows in the jawline and neck as much as in the cheeks.",
+      "check": "The skin is clean and not tight."
+    },
+    {
+      "title": "Gentle exfoliation",
+      "text": "An enzyme or a gentle gommage according to the table and the manufacturer's instructions.",
+      "why": "<b>Why:</b> mature skin renews slowly. Gentle exfoliation removes dead cells and helps the peptides absorb.",
+      "check": "The skin is smooth.",
+      "stop": "Redness: remove and cool."
+    },
+    {
+      "title": "Peptide serum",
+      "text": "Peptide serum on the face, neck and décolletage, pressed in and stroked upwards.",
+      "why": "<b>Why before the massage:</b> the massage helps the serum spread and absorb, and the skin takes it in while it is warm and the circulation is flowing.",
+      "check": "The serum has spread over the whole area."
+    },
+    {
+      "title": "Sculpting massage",
+      "text": "Length and pressure according to the table. Start on the neck and décolletage, move to the jawline, cheeks, temples and forehead: kneading, lifts and presses along the muscles, from bottom to top and from the centre outwards (see 12.2). Finish with lymphatic strokes towards the ears and neck. No hard tools.",
+      "why": "<b>Why no hard tools and no great force:</b> too much pressure and regular use of a hard tool can damage the tissues and muscles. Your hands feel the skin and adjust the pressure.",
+      "check": "The face is warm and soft, and the client is relaxed.",
+      "stop": "Pain, a bruise or an injected area: lighten the pressure or skip it."
+    },
+    {
+      "title": "Firming mask",
+      "text": "A mask according to the table on the face and neck, avoiding the eye area. While the mask is on, massage the hands or scalp.",
+      "why": "<b>Why:</b> the mask cools and gives a tightening feel after the massage, and keeps the moisture in.",
+      "check": "The mask is even.",
+      "stop": "Itching or burning: remove it."
+    },
+    {
+      "title": "Finishing",
+      "text": "Remove the mask, pat in eye cream, apply moisturiser with upward movements, and sunscreen.",
+      "why": "<b>Why protection:</b> the sun is one of the main causes of collagen loss. Without protection the treatment is swimming against the tide.",
+      "check": "The skin is moist, fresh and protected."
+    }
+  ],
+  "after": {
+    "items": [
+      "Peptide serum at home morning or evening, per the manufacturer",
+      "Sunscreen every morning, including the neck",
+      "Enough sleep and enough to drink help her general wellbeing, even if they do not change the skin by themselves",
+      "No massage with hard tools at home, and no strong pressure"
+    ],
+    "why": "<b>Why:</b> what builds up in the skin takes time, and only happens with consistency. A salon treatment every few weeks does not replace home care."
+  },
+  "doctor": "Refer to a doctor if: there are warning signs after an injection (white or purplish skin, pain that is getting worse, a change in vision): urgently to the practitioner who injected. Sudden drooping on one side of the face, weakness or difficulty speaking: this is an emergency. Stop and call 999 at once. The client wants a significant lift: explain that this belongs to the medical field.",
+  "series": {
+    "cards": [
+      ["Course", "6 treatments every 2–4 weeks, then monthly maintenance."],
+      ["Records you must keep", "Injected areas and dates, massage pressure, the products, and photos from the front and the side in the same lighting, only with written consent."]
+    ],
+    "why": "<b>Why photos from the side:</b> a change in the jawline can only be seen from the side. From the front it barely shows."
+  },
+  "tip": "The biggest change the client feels after the treatment is the release in her jaw and forehead. Give the massage its full time. The face looks soft and open, and that is what she will see in the mirror.",
+  "glossary": [
+    ["collagen", "A protein that builds the middle layer of the skin and gives it strength. Age and sun reduce it."],
+    ["elastin", "A protein that gives the skin its elasticity, the ability to spring back after stretching."],
+    ["peptides", "Short chains of amino acids. In cosmetics they are ingredients designed to support the skin and its firm appearance."],
+    ["Fitzpatrick scale", "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest and burns quickly, type VI is the darkest."],
+    ["PIH (post-inflammatory hyperpigmentation)", "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."]
+  ],
+  "sources": [
+    "American Academy of Dermatology (AAD): sagging skin, no cream lifts, immediate results are temporary",
+    "Review of skin changes in the menopause (PMC7859014)",
+    "Pilot study of facial massage (PMC9907650) and a case report of muscle injury from massage with a hard tool (PMC10901591)",
+    "Published protocols from professional skincare companies: peptides, firming mask and lifting massage (background research, no wording copied)"
+  ],
+  "reviewed": null,
+  "glance": [
+    ["Time", "60 minutes"],
+    ["Depth", "Skin surface only"],
+    ["Skin types", "Mature, all skin tones"],
+    ["Pregnancy and breastfeeding", "Allowed, in the stricter column"],
+    ["Frequency", "Every 2–4 weeks"],
+    ["Level", "Experienced"]
+  ],
+  "mistakes": [
+    ["Promising a lift", "Explain that the result is fuller, fresher skin, not a lift."],
+    ["Massaging a recently injected area", "Mark it on the face map and skip it."],
+    ["A strong massage with a hard stone or wooden tool", "Use your hands, with pressure the skin can tolerate."],
+    ["Massaging only the face", "The neck and jawline are part of firmness."]
+  ],
+  "say": [
+    ["Before", "\"This treatment will bring back fullness and freshness to your skin. It does not lift like a medical procedure, and I want that to be clear.\""],
+    ["During", "\"Now the massage. If the pressure is too strong, tell me.\""],
+    ["After", "\"The serum every day and sunscreen every morning, on your neck too. Keeping it up at home is what holds the result.\""]
+  ]
+}

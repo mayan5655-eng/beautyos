@@ -1,0 +1,99 @@
+{
+  "id": "01-14-contraindications-medications",
+  "chapter": 1,
+  "chapterTitle": "Professional foundations",
+  "number": "1.14",
+  "lang": "en-GB",
+  "title": "Contraindications and medication",
+  "subtitle": "A general list of conditions and medicines that change the decision whether to treat. Every protocol lists its own contraindications. Here is the explanation of why each one exists.",
+  "intro": "A [[contraindication]] is a condition in which a treatment could do harm. There are two kinds. An [[absolute contraindication]]: do not treat at all, or not in that area. A [[relative contraindication]]: treat, but with adjustments: a gentler treatment, a different area, or the stricter column. The decision is yours, using the criteria in the protocol. When there is a sign of something beyond beauty therapy, refer to a doctor (see 1.15). Ask about all of these in the {{form:general}} and in the add-ons for each type of treatment.",
+  "sections": [
+    {
+      "title": "Medicines that change the skin",
+      "items": [
+        "For clients on [[isotretinoin]] (acne tablets), during the course and for six months afterwards: no waxing, no peels, no mechanical exfoliation, no scraping the skin with a blade (dermaplaning) and no needles. The skin is thin, flakes and is easily injured. See protocols 4.5 and 4.6.",
+        "Prescription retinoids on the skin: stop them before a peel or waxing for the time given in the protocol. On Fitzpatrick IV–VI or irritated skin, longer. If the skin is already red and flaking from them, postpone.",
+        "Blood thinners: a tendency to bleeding and bruising. No needles, gentle extractions only, waxing with care.",
+        "Medicines that increase sensitivity to the sun, for example some antibiotics: no peels and no light treatments until she has finished the course, and strict sun protection.",
+        "Steroids on the face over a long time: the skin is thin and reactive. Treat gently and refer if there is a rash around the mouth.",
+        "Cosmetic retinol at home: stop a few days before a peel or waxing, following the protocol."
+      ],
+      "why": "<b>Why:</b> these medicines change the thickness of the skin, the speed of healing or the reaction to sun. An ordinary treatment on such skin can cause a burn, a wound or a mark."
+    },
+    {
+      "title": "Medical conditions",
+      "items": [
+        "A pacemaker, an implanted defibrillator or another electrical implant: no electrical devices at all. Manual treatment only.",
+        "Epilepsy: no electrical devices and no flashing light.",
+        "Metal in the treatment area, such as implants or plates: no current and no RF in the area.",
+        "Diabetes: sensation is reduced and healing is slow. No heat. When diabetes is not well controlled: no needles. In pedicures: special care, see protocol 20.8.",
+        "A disease that weakens the immune system, or chemotherapy or radiotherapy: only a gentle comfort treatment. See protocol 13.21.",
+        "A tendency to raised scars: no treatments that wound the skin.",
+        "Cancer under treatment, a previous blood clot: no electrical devices and no lymphatic drainage."
+      ],
+      "why": "<b>Why:</b> current can disrupt an implanted device. Heat and needles are dangerous when the body does not feel properly or does not heal well. These are the rules shared by all the professional sources."
+    },
+    {
+      "title": "Skin conditions in the treatment area",
+      "items": [
+        "Active herpes: do not touch the area until it has healed. A client with recurrent herpes who wants a peel around the mouth: recommend she talks to a doctor first about prevention. See protocol 5.11.",
+        "Infection, an open wound, sunburn or a fresh tan: do not treat the area.",
+        "Eczema, psoriasis or active dermatitis: do not exfoliate or massage the area.",
+        "Warts, fungal infection: do not touch, and refer to a doctor.",
+        "A mole or lesion that is changing: do not treat over it, and refer. See 1.15."
+      ],
+      "why": "<b>Why:</b> treating damaged skin spreads the infection, deepens the wound or aggravates the inflammation."
+    },
+    {
+      "title": "Pregnancy and breastfeeding",
+      "items": [
+        "Allowed: a classic facial. Cleansing, gentle extractions, mask, massage, moisture and calming.",
+        "A manicure with ordinary nail polish: allowed, with good ventilation.",
+        "Only after a conversation, and with care: enzyme exfoliation, waxing, gel with good ventilation, paraffin wax, lash extensions.",
+        "Not allowed: acid peels, retinoids and retinol, all devices (including a nail drill), acrylic, needles, body devices, spray tanning, lash lift, lamination, and brow and lash tint.",
+        "Fill in the {{form:pregnancy}}. See protocol 13.13."
+      ],
+      "why": "<b>Why:</b> in pregnancy the skin is more sensitive and prone to pigmentation, and most ingredients and devices have not been tested in pregnancy. The book chooses the careful path."
+    },
+    {
+      "title": "Recent treatments with a doctor or at another salon",
+      "items": [
+        "Recent laser, peel or machine skin abrasion (microdermabrasion): do not exfoliate again until the skin has fully healed, and follow what the doctor told the client.",
+        "A recent injection: do not massage the injected area. Wait at least as long as the doctor told the client and until the skin has fully healed. With dermal filler, do not work on the injected area at all. See protocols 14.13 and 14.14.",
+        "Facial surgery: work only after full healing, and following what the surgeon told the client. See protocol 2.13.",
+        "Waxing in the last few days: do not exfoliate the area."
+      ],
+      "why": "<b>Why:</b> skin that has been treated is still healing. Another treatment on top of it adds up, and what was gentle becomes too strong."
+    }
+  ],
+  "glossary": [
+    [
+      "contraindication",
+      "A condition in which a treatment could do harm, so you do not treat or you treat with adjustments."
+    ],
+    [
+      "absolute contraindication",
+      "Do not treat at all, or not in that area. For example: a client with a pacemaker does not have a treatment with an electrical device."
+    ],
+    [
+      "relative contraindication",
+      "Treat with a change: a gentler treatment, a different area or the stricter column."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "A prescription tablet for severe acne (e.g. Roaccutane). It dries and thins the skin. During the course and for six months afterwards, no peels and no waxing."
+    ],
+    [
+      "retinoids",
+      "A family of substances from vitamin A. Some are cosmetic (retinol), and some are prescription medicines that thin the skin."
+    ]
+  ],
+  "sources": [
+    "The research file on facials: the standard list of questions and contraindications, and contraindications to electrical devices",
+    "The research file on peels: the general list of contraindications, retinoid stopping times, isotretinoin six months, herpes",
+    "The book's pregnancy and breastfeeding rule, as decided by the book's owner",
+    "The division into absolute and relative contraindications: the research file on Israel, glossary of terms"
+  ],
+  "status": "draft-unverified",
+  "reviewed": null
+}

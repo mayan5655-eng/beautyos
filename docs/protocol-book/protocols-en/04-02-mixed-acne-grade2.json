@@ -1,0 +1,296 @@
+{
+  "id": "04-02-mixed-acne-grade2",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.2",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Mixed acne (grade 2)",
+  "subtitle": "Blockages together with a few red spots. Divide the face into zones: in a clear zone you extract blockages, in an inflamed zone you only calm.",
+  "tags": [
+    "Depth: skin surface only",
+    "60 minutes",
+    "Oily and combination skin",
+    "Course: every 3–4 weeks"
+  ],
+  "purpose": "To clear blockages without making the spots worse, and to calm the inflamed zones in the same treatment.",
+  "glance": [
+    [
+      "Time",
+      "60 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Oily and combination, not sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Intermediate"
+    ]
+  ],
+  "what": {
+    "text": "In grade 2 there are [[comedones]] and also a few [[papules]] and [[pustules]]: red spots, some with a head of pus. The same treatment does not suit both. So you map the face into zones, and in each zone you do only what suits it.",
+    "why": "<b>Why by zone:</b> extractions, heat and massage help a blockage but spread bacteria in an inflamed spot. When you separate them, you get cleansing in one place and calming in another, without paying for it with a mark or a new spot."
+  },
+  "suits": [
+    "Blackheads and whiteheads together with a few red spots",
+    "Acne concentrated in one zone (chin, forehead) while the rest is fairly clear",
+    "Teenagers and young women (under 18 with a parent's consent)",
+    "A follow-on from 4.1 when spots have appeared"
+  ],
+  "contra": {
+    "items": [
+      "Painful lumps under the skin or scars forming: do not extract, and refer to a dermatologist",
+      "Spots over most of the face: this is grade 3. Follow 4.3",
+      "Isotretinoin tablets for acne now or in the last six months: comfort treatment only, following 4.5",
+      "An active herpes sore, infection or an open wound: postpone and refer to a doctor as needed",
+      "Fresh sunburn: postpone until the skin has settled"
+    ],
+    "why": "<b>Why:</b> deep acne and widespread acne need medical treatment. Extractions in them do not clear anything, they deepen the inflammation.",
+    "adapt": [
+      "A prescription acne cream or gel: no exfoliation and no extractions, follow 4.4 only",
+      "Darker skin (Fitzpatrick IV–VI): stricter column, because every spot that is squeezed leaves a mark",
+      "Pregnancy and breastfeeding: allowed in the stricter column, with no salicylic acid and no devices"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group using the [[Fitzpatrick scale]], the number of spots and the tendency to mark. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), old marks from spots, pregnancy and breastfeeding, thin skin.",
+      "m": "Fitzpatrick I–III, oily skin, few spots.",
+      "r": "Thick, oily skin with many blockages and few spots, that has already had extractions with no reaction."
+    },
+    "rows": [
+      [
+        "Heat",
+        "No steam. A lukewarm towel on the clear zone only",
+        "Steam from a distance, briefly, only after you have covered the inflamed zone",
+        "Short steam as needed, not on the spots"
+      ],
+      [
+        "Exfoliation",
+        "Enzyme only",
+        "Enzyme, or a cosmetic salicylic gel (no more than 2%) on the clear zone",
+        "A cosmetic salicylic gel (no more than 2%) on the clear zone"
+      ],
+      [
+        "Extractions in the clear zone",
+        "Only ripe blackheads, up to 5 minutes",
+        "Up to 10 minutes",
+        "Up to 15 minutes"
+      ],
+      [
+        "A pustule with a ripe white head",
+        "Do not touch",
+        "Do not touch",
+        "Do not touch"
+      ],
+      [
+        "Massage",
+        "Clear zones only, soft",
+        "Clear zones only",
+        "Clear zones only"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "3–4 weeks",
+        "3 weeks"
+      ]
+    ],
+    "why": "<b>Why you do not touch a pustule even when it looks ripe:</b> the inflammation sits deeper than you can see. Squeezing pushes part of it inwards, and on darker skin the mark ([[PIH]]) lasts longer than the spot itself."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her not to squeeze for a week before, and to bring the products she uses at home, or a photo of them."
+      ],
+      [
+        "Before you start",
+        "Consultation form. Ask about acne medication, the contraceptive pill, and when in the month the spots get worse."
+      ]
+    ],
+    "why": "<b>Why see the products:</b> a lot of grade 2 acne gets worse because of a heavy cream, a drying toner or three active products at once."
+  },
+  "equipment": [
+    "Gentle gel cleanser and oil cleanser",
+    "Enzyme exfoliant, softening gel",
+    "Gloves, gauze, skin antiseptic, magnifying lamp",
+    "Clay mask for the clear zones and a calming mask for the inflamed zones",
+    "Niacinamide serum or a cosmetic azelaic acid",
+    "A light non-comedogenic moisturiser and sunscreen SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, forms and zone mapping",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. In the {{form:skin-assessment}}, mark two colours on the face map: a clear zone with blockages, and an inflamed zone with spots.",
+      "why": "<b>Why two colours:</b> the map decides every step that follows. Without a map, your hand moves from zone to zone and carries bacteria.",
+      "check": "The map is clear, there are few spots and no lumps.",
+      "stop": "There are lumps or spots over most of the face: move to 4.3 and refer to a dermatologist."
+    },
+    {
+      "title": "Cleansing",
+      "text": "Double cleanse. In the inflamed zone, work with light presses, with no circular movements.",
+      "why": "<b>Why no circles over the spots:</b> friction irritates inflammation and opens spots that have a head.",
+      "check": "The skin is clean and the spots have not opened.",
+      "stop": "A spot has opened: wipe with antiseptic and carry on without touching it."
+    },
+    {
+      "title": "Exfoliation in the clear zone",
+      "text": "Enzyme exfoliant or a cosmetic salicylic gel following the table, only on the areas with blockages. In pregnancy and breastfeeding: no salicylic gel.",
+      "why": "<b>Why only there:</b> on an open spot the product stings and irritates. The inflamed zone gets a different treatment later.",
+      "check": "The skin in the clear zone is smooth, with no new redness.",
+      "stop": "Stinging: remove at once with lukewarm water."
+    },
+    {
+      "title": "Softening and extractions in the clear zone",
+      "text": "Softening gel on the blockages only, heat following the table. Extractions with gauze, gentle pressure from both sides, up to 2 attempts. Change the gauze when you move between zones.",
+      "why": "<b>Why change the gauze:</b> gauze that has touched a spot carries bacteria into a clean pore that has just been opened.",
+      "check": "The blockages come out easily, with no blood.",
+      "stop": "Blood, pain or resistance: leave it."
+    },
+    {
+      "title": "Antiseptic",
+      "text": "A gentle skin antiseptic on all the areas you worked on, then a cool compress.",
+      "why": "<b>Why cool:</b> cold narrows the blood vessels and calms the redness from the extractions and the spots.",
+      "check": "The redness is going down.",
+      "stop": "A bleeding point: press with clean gauze and record it."
+    },
+    {
+      "title": "Two masks",
+      "text": "Clay on the clear zone, and at the same time a calming mask on the inflamed zone: a gel, or a powder mask you mix with water that sets into soft rubber (alginate). Remove the clay when it starts to dry.",
+      "why": "<b>Why two:</b> clay dries and irritates an open spot, and a calming mask alone is not enough for an oily zone. Each zone gets what it needs.",
+      "check": "There is no clay on the spots.",
+      "stop": "Strong tingling: remove the mask from that zone."
+    },
+    {
+      "title": "A short massage on the clear zones",
+      "text": "A soft massage of a few minutes on the forehead, cheeks and neck, leaving the inflamed zone aside. If most of the face is inflamed, skip it and massage only the shoulders and scalp.",
+      "why": "<b>Why not on the spots:</b> massage brings blood and spreads bacteria, and in an inflamed zone that makes things worse.",
+      "check": "The client is relaxed, and you have not touched the inflamed zone.",
+      "stop": "Discomfort or pain: stop."
+    },
+    {
+      "title": "Finish and advice",
+      "text": "Niacinamide or azelaic serum, a light moisturiser and sunscreen. Look at the products she brought and take out of the routine anything heavy, fragranced or drying.",
+      "why": "<b>Why take out rather than add:</b> often the problem is too many products. A short routine she actually follows is better than a long one she gives up on.",
+      "check": "The routine is written down for her on a sheet: morning and evening."
+    }
+  ],
+  "after": {
+    "items": [
+      "Do not squeeze, even a spot with a white head",
+      "No make-up until the evening, and after that only non-comedogenic products",
+      "No sauna and no sweaty workout on the day of the treatment",
+      "Change the pillowcase twice a week and clean the phone screen",
+      "Sunscreen every morning, because sun darkens the marks spots leave behind"
+    ],
+    "why": "<b>Why:</b> most of the marks left after grade 2 acne come from squeezing at home and from sun, not from the acne itself."
+  },
+  "doctor": "Refer to a dermatologist when there are painful lumps ([[cysts]]), scars, acne that gets worse despite the right routine for several months, or acne with a fever and joint pain. Acne that appears suddenly in adulthood together with irregular periods or excess hair needs investigating. Suspected infection after the treatment: refer.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 3–4 weeks. When the spots have gone, move to 4.1 or to monthly maintenance (4.20)."
+      ],
+      [
+        "Records you must keep",
+        "The two-colour map, the number of spots, extraction time and products. A photo only with written consent."
+      ]
+    ],
+    "why": "<b>Why count spots:</b> a number is the only way to know whether there is improvement or worsening, and when you need to refer."
+  },
+  "tip": "UK note: UK cosmetics may contain no more than 2% salicylic acid (most products). Any BHA product you use here must stay within that, and its UK safety report should cover professional use. A strong BHA peel (e.g. 14–30%) is not a compliant cosmetic in the UK, so it has no place in this facial. If in doubt, use a non-BHA product. Give the client her map at the end of the treatment. When she sees that the spots are always in the same place, it is easier to find the cause: the side she sleeps on, a hand on the chin, the phone.",
+  "glossary": [
+    [
+      "comedones",
+      "Blocked pores: blackheads (open) and whiteheads (closed)."
+    ],
+    [
+      "papules",
+      "Red, raised spots with no head of pus. The inflammation in them is fairly deep."
+    ],
+    [
+      "pustules",
+      "Spots with a white or yellow head of pus. Do not squeeze them."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after a spot or irritation. Common on darker skin."
+    ],
+    [
+      "cysts",
+      "Deep, painful lumps in severe acne. They are for a dermatologist to treat."
+    ],
+    [
+      "alginate",
+      "A powder mask you mix with water. It sets on the face into a layer of soft rubber, and comes off in one piece."
+    ]
+  ],
+  "mistakes": [
+    [
+      "Squeezing a pustule because it looks ready",
+      "Do not touch it. It usually dries up by itself."
+    ],
+    [
+      "Moving from zone to zone with the same gauze",
+      "Fresh gauze at every change of zone."
+    ],
+    [
+      "Clay over the whole face",
+      "Clay only on the clear, oily zone."
+    ],
+    [
+      "Steam over the whole face",
+      "Heat only on the clear zone, and in the stricter column no steam at all."
+    ],
+    [
+      "Adding another active product to the routine",
+      "First take away what irritates, and only then add."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"We will divide your face into two zones. On the chin we will calm, and on the nose and forehead we will cleanse. That way we will not make the spots worse.\""
+    ],
+    [
+      "During",
+      "\"I am not pressing on the red spots. They need calming, not squeezing.\""
+    ],
+    [
+      "After",
+      "\"If a spot comes up, do not squeeze it. Put something cold on it and leave it. In a month we will see together what has changed.\""
+    ]
+  ],
+  "sources": [
+    "DermNet: acne, types of lesion and grades of severity",
+    "American Academy of Dermatology (AAD): home care for acne",
+    "Training guides from professional skincare companies: zone mapping (background research, no wording copied)"
+  ],
+  "reviewed": null
+}

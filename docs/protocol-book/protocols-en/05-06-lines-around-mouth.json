@@ -1,0 +1,261 @@
+{
+  "id": "05-06-lines-around-mouth",
+  "chapter": 5,
+  "chapterTitle": "Eye and lip area",
+  "number": "5.6",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Smoothing lines around the mouth",
+  "subtitle": "Fine lines above the upper lip and at the corners of the mouth: targeted layers of moisture and a massage of the muscle around the mouth. The skin can look fuller and smoother, and the fine lines less visible for a while.",
+  "tags": [
+    "Depth: skin surface only",
+    "30 minutes",
+    "All skin types",
+    "Once every one to two weeks"
+  ],
+  "what": {
+    "text": "The fine lines around the mouth form from repeated movement of the muscle that circles the mouth (the [[orbicularis oris]]): talking, drinking through a straw, pursing the lips. They deepen when the skin is dehydrated and loses elasticity with age and sun. In the treatment you relax the muscle with a gentle massage, fill the skin with moisture in layers, and seal it in.",
+    "why": "<b>Why it works:</b> skin full of water looks smoother, and the fine lines look less visible. Massage brings blood to the area and relaxes the tight muscle. The result is mainly moisture, and it is temporary. Deep lines do not disappear with a cosmetic treatment."
+  },
+  "suits": [
+    "Fine lines above the upper lip and at the corners of the mouth",
+    "Dry, mature skin around the mouth",
+    "As an add-on within a facial, while the mask is on",
+    "Sensitive skin, and a client who is pregnant (in the stricter column)"
+  ],
+  "contra": {
+    "items": [
+      "An active cold sore ([[herpes]]) on or around the lip: postpone until it has fully healed (5.11)",
+      "Small red spots around the mouth that get worse with creams: do not treat, and refer (2.12)",
+      "Bleeding cracks at the corners of the mouth that do not heal: do not treat, and refer to a doctor",
+      "A wound, infection or a rash you cannot identify in the area: do not treat"
+    ],
+    "why": "<b>Why:</b> massage and products on a herpes sore spread it. And a rash around the mouth gets worse precisely with rich creams, like the ones used in this treatment.",
+    "adapt": [
+      "Filler in the lips or around the mouth: do not massage or press until the clinic's aftercare period is over (2.13). Moisture only",
+      "A history of herpes: ask when the last outbreak was. When there is no active sore, treat (5.11)",
+      "Darker skin: no friction, patting only"
+    ]
+  },
+  "adjust": {
+    "intro": "In every column you use no warmth and no acids in this treatment. The column decides how much massage and which products. Use the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), skin that is sensitive or allergic to products, a past tendency to a rash around the mouth, pregnancy and breastfeeding.",
+      "m": "Normal to dry skin with no sensitivity.",
+      "r": "Thicker skin that has already had this treatment with no reaction."
+    },
+    "rows": [
+      [
+        "Products",
+        "Few ingredients, fragrance-free, a light layer",
+        "Hydrating serum, peptide serum, cream",
+        "Hydrating serum, peptide serum, cream"
+      ],
+      [
+        "Massage",
+        "Patting and light pressing",
+        "Pressing and small circular movements",
+        "Pressing and circular movements, medium pressure"
+      ],
+      [
+        "Rich cream to finish",
+        "A thin layer only",
+        "A normal layer",
+        "A normal layer"
+      ],
+      [
+        "Interval between treatments",
+        "Two weeks",
+        "One to two weeks",
+        "One week"
+      ],
+      [
+        "Warmth and acids",
+        "No",
+        "No",
+        "No"
+      ]
+    ],
+    "why": "<b>Why a thin layer in the stricter column:</b> a client who has had a rash around the mouth can develop it again from a cream that is too rich. On darker skin friction leaves darkening ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask the client to arrive without lipstick, and to tell you about any injections in the lips or around the mouth."
+      ],
+      [
+        "Before you start",
+        "An updated {{form:general}}: herpes, allergies, injections, and past rashes around the mouth."
+      ]
+    ],
+    "why": "<b>Why ask about past rashes:</b> a client who has had a rash around the mouth needs a treatment in light layers, otherwise the rash may come back."
+  },
+  "equipment": [
+    "Gentle make-up remover and pads",
+    "Hydrating serum with hyaluronic acid or glycerin",
+    "Serum with [[peptides]]",
+    "Moisturiser or balm",
+    "A sheet or hydrogel mask for the mouth area, if you have one",
+    "Lip balm and sunscreen"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Questions and a look",
+      "text": "Ask about herpes and when the last outbreak was, injections and past rashes. Look at the lines at rest and in movement: when she purses her lips, and when she is relaxed.",
+      "why": "<b>Why at rest and in movement:</b> lines that show only when the lips are pursed respond well to moisture. Lines that stay at rest are deeper, and the change will be small.",
+      "check": "There is no active herpes sore, no rash, and the lines are described.",
+      "stop": "An active herpes sore or a rash around the mouth: do not treat."
+    },
+    {
+      "title": "Gentle cleansing",
+      "text": "Remove lipstick and make-up, and cleanse the area gently. Pat dry.",
+      "why": "<b>Why gently:</b> the skin above the lip is thin and stretches with every movement. Rubbing irritates it before you have even started.",
+      "check": "The area is clean and dry."
+    },
+    {
+      "title": "Massaging the muscle",
+      "text": "Following the column: light pressing along the upper lip, from the centre to the corners, and small circular movements at the corners of the mouth and below the lower lip. A few minutes, with a little serum for glide.",
+      "why": "<b>Why:</b> the muscle around the mouth works all day. Massage relaxes it and brings blood to the area, and the skin looks fresher.",
+      "check": "The fingers do not pull the skin.",
+      "stop": "Pain, or an area injected recently: skip that area."
+    },
+    {
+      "title": "Layers of moisture",
+      "text": "Spray cool water, and straight away pat in a hydrating serum. Once it has absorbed, a layer of peptide serum. If you have a mask for the mouth area, apply it following the manufacturer.",
+      "why": "<b>Why in layers:</b> a humectant draws water into damp skin, and the next layer works on full skin. Each thin layer absorbs better than one thick layer.",
+      "check": "Each layer absorbs before the next."
+    },
+    {
+      "title": "Sealing",
+      "text": "Apply moisturiser or balm to the area above the lip and at the corners, following the column. Balm on the lips themselves.",
+      "why": "<b>Why seal:</b> without a layer that prevents evaporation, the water that went in comes out within hours.",
+      "check": "The skin is soft, and the fine lines are less visible."
+    },
+    {
+      "title": "Protection and explanation",
+      "text": "Sunscreen on the face and a lip balm with SPF on the lips. Explain what to do at home and what makes the lines worse.",
+      "why": "<b>Why protection:</b> sun damages the skin's elasticity, and the skin above the lip is exposed to it all day.",
+      "check": "The client knows what to apply and when."
+    }
+  ],
+  "after": {
+    "items": [
+      "Moisturiser on the area above the lip morning and evening, and balm on the lips",
+      "Sunscreen every morning, and a lip balm with SPF outdoors",
+      "Do not lick the lips",
+      "Drink from a glass instead of a straw, when possible",
+      "The result is temporary, and is kept up with moisture at home"
+    ],
+    "why": "<b>Why no straw:</b> pursing the lips around a straw is exactly the movement that creates the lines. Licking dries the lips and the skin around them."
+  },
+  "doctor": "Refer to a doctor: small spots around the mouth that get worse with creams (2.12), cracks at the corners of the mouth that have not healed within 2–3 weeks, lips that stay inflamed for a long time, herpes that breaks out often, and a reaction to a product that does not settle. A client who wants treatment for deep lines: injections and laser are done by a doctor.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Once every one to two weeks, following the column, or as an add-on in every facial."
+      ],
+      [
+        "Records you must keep",
+        "The lines at rest and in movement, herpes and injections, the products, how the skin reacted, and a photo in the same lighting, with consent."
+      ]
+    ],
+    "why": "<b>Why record herpes:</b> before every treatment around the mouth you need to know when the last outbreak was."
+  },
+  "tip": "Ask the client to purse her lips in front of a mirror before and after the treatment. She sees the change in the fine lines for herself, and also understands that the deep lines belong to a different conversation.",
+  "glossary": [
+    [
+      "herpes",
+      "A virus that stays in the body and wakes up from time to time as small blisters on or around the lip. It spreads by contact."
+    ],
+    [
+      "orbicularis oris",
+      "The round muscle that circles the lips. It closes and purses them when talking, drinking and kissing."
+    ],
+    [
+      "peptides",
+      "Short chains of protein in skincare products. Used in products for mature skin."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest, type VI is the darkest."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation or friction. Common on darker skin."
+    ]
+  ],
+  "purpose": "To relax the muscle around the mouth and fill the skin with moisture, so that the fine lines look less visible.",
+  "sources": [
+    "Professional literature on wrinkles: expression lines, the immediate and temporary result of moisture",
+    "American Academy of Dermatology: lips, licking, balm and sun protection",
+    "DermNet: perioral dermatitis and occlusive creams",
+    "Public professional protocols for the lips and mouth area (background research, no wording copied)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "30 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Once every one to two weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Treating when there is a herpes sore",
+      "Ask and look. An active herpes sore: postpone."
+    ],
+    [
+      "A thick layer of rich cream on a client who has had a rash",
+      "In the stricter column a thin layer only, and for a client who has had a rash around the mouth: a light cream instead of a rich one."
+    ],
+    [
+      "Massaging an area with fresh filler",
+      "Ask, and do not massage until the aftercare period is over."
+    ],
+    [
+      "Promising the lines will disappear",
+      "Explain that this is moisture, and the result is temporary."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Have you had a sore on your lip recently? Or an injection in the area? I need to know before I touch it.\""
+    ],
+    [
+      "During",
+      "\"Now a few layers of moisture. Each one absorbs, then the next.\""
+    ],
+    [
+      "After",
+      "\"Cream above the lip morning and evening, a balm with SPF, and try to use a straw less.\""
+    ]
+  ]
+}

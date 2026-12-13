@@ -1,0 +1,286 @@
+{
+  "id": "10-10-oxygen-mature-dull",
+  "chapter": 10,
+  "chapterTitle": "Devices: light (LED), oxygen and cold",
+  "number": "10.10",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Oxygen treatment for ageing, dull skin",
+  "subtitle": "A sprayed serum with antioxidants, a foaming mask and a short massage. For mature skin that has lost its glow. The aim is a fresh look, not repair.",
+  "tags": [
+    "Depth: skin surface",
+    "45–60 minutes",
+    "Mature, dull skin",
+    "As needed"
+  ],
+  "what": {
+    "text": "The same [[oxygen spray]] device as in 10.9, with a serum containing [[antioxidants]] such as vitamin C or E. Then a foaming mask left on until the bubbles settle (as in 3.16), and finally a short massage and a rich cream.",
+    "why": "<b>What is known:</b> as in 10.9, the glow comes from the serum, the mask and the massage, not from the oxygen. With mature skin that is enough for the client to feel and look refreshed. Antioxidants work over time, so they continue at home."
+  },
+  "suits": [
+    "Mature skin that is dull and tired",
+    "Skin with mild sun damage that looks grey",
+    "A client who wants a pampering treatment with no downtime",
+    "All skin tones"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no device treatment. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Active herpes, an open wound, infection or a rash in the area",
+      "Known sensitivity to an ingredient in the serum or mask: read the ingredient list",
+      "Fresh sunburn",
+      "Known sensitivity to vitamin C or another ingredient in the foaming mask"
+    ],
+    "why": "<b>Why:</b> the device itself is gentle, but it spreads the serum over the whole face and helps it in well. Sensitivity to one ingredient is enough for a reaction over the whole face, and on broken or infected skin the stream of air spreads bacteria.",
+    "adapt": [
+      "Asthma or sensitivity to scents: do not aim the stream towards the nose and mouth, and stop if she coughs",
+      "Sensitive skin or [[rosacea]]: a fragrance-free calming serum, a gentle stream per the manufacturer, and no warming mask"
+    ]
+  },
+  "adjust": {
+    "intro": "Mature skin is thinner and dries out quickly. Decide on the group by sensitivity, the [[Fitzpatrick scale]] and what came up in the {{form:skin-assessment}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "Sensitive skin or rosacea, darker skin prone to marks ([[Fitzpatrick scale]] IV–VI), first time.",
+      "m": "Normal, dry or dehydrated skin, with no particular sensitivity.",
+      "r": "Thick or oily, dehydrated skin that has already had the treatment with no reaction."
+    },
+    "rows": [
+      [
+        "Serum",
+        "Gentle antioxidants, fragrance-free",
+        "Antioxidants",
+        "Antioxidants"
+      ],
+      [
+        "Stream strength",
+        "The manufacturer's lowest",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Foaming mask",
+        "None. A calming gel instead",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Massage",
+        "Light stroking",
+        "Gentle massage",
+        "Normal massage"
+      ],
+      [
+        "Serum and mask test",
+        "On a small area beforehand",
+        "At the first treatment",
+        "At the first treatment"
+      ]
+    ],
+    "why": "<b>Why:</b> vitamin C and foaming masks can tingle on thin or sensitive skin. On darker skin every irritation adds to the risk of a mark ([[PIH]]). The exact settings always follow the manufacturer and your training."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask about pregnancy, sensitivities, and products with vitamin C that have made her skin tingle in the past."
+      ],
+      [
+        "Before the client comes in",
+        "A clean nozzle, serum and mask in single doses, massage oil or cream."
+      ]
+    ],
+    "why": "<b>Why ask about vitamin C:</b> a client who has reacted to a serum like this at home will react here too. Swap it in advance."
+  },
+  "equipment": [
+    "Oxygen spray device with a clean nozzle",
+    "Serum with antioxidants, in a single-treatment dose",
+    "Foaming mask or calming gel",
+    "Gentle cleanser, eye pads, massage cream",
+    "Rich moisturiser, SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "devices"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and consent",
+      "text": "The client fills in the {{form:general}} and the {{form:devices}}. You complete the {{form:skin-assessment}} and go through the \"when not to treat\" list together: pregnancy and breastfeeding, sensitivity to the serum ingredients, herpes or infection. The client signs the {{form:treatment-consent}}.",
+      "why": "<b>Why:</b> the device itself is gentle, but the serum is absorbed well, so sensitivity to one ingredient is enough for a reaction.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "She is pregnant or breastfeeding, or she has reacted in the past to one of the serum ingredients."
+    },
+    {
+      "title": "Cleansing",
+      "text": "Cleanse gently, remove and pat dry.",
+      "why": "<b>Why gently:</b> mature skin loses moisture quickly, and every bit of rubbing adds dryness.",
+      "check": "The skin is clean."
+    },
+    {
+      "title": "Serum and mask test",
+      "text": "Apply a little serum and a little mask to two small spots near the jawline, and wait a few minutes.",
+      "why": "<b>Why two:</b> two new products, two possible reactions. This way you know what caused it, if there was one.",
+      "check": "No redness or strong tingling.",
+      "stop": "There is a reaction: change the product she reacted to."
+    },
+    {
+      "title": "Checking the device and the serum",
+      "text": "Check that the nozzle is clean and disinfected per the manufacturer. Pour the serum into a single dose for this treatment, and do not return leftovers to the bottle. Choose the stream strength according to the manufacturer's instructions and your training, and at a first treatment start from the lowest.",
+      "why": "<b>Why a single dose:</b> under the hygiene specification this book follows (1.16), a product taken out of its container does not go back into it. That way bacteria do not pass between clients.",
+      "check": "The nozzle is clean, the dose is ready, the stream is on low.",
+      "stop": "The nozzle is blocked or dripping: do not use it until it has been cleaned."
+    },
+    {
+      "title": "Protecting the eyes",
+      "text": "Place damp pads over the eyes. The client closes her eyes and breathes normally.",
+      "why": "<b>Why:</b> a serum mist in the eye irritates, and a stream of air on an open eye dries it.",
+      "check": "The pads cover the eyes."
+    },
+    {
+      "title": "Spraying the serum",
+      "text": "Move the nozzle continuously from the centre outwards, at the distance the manufacturer sets: forehead, cheeks, chin, neck and décolletage. Not on the nose, mouth or eyes.",
+      "why": "<b>Why the neck and décolletage too:</b> on mature skin the tiredness shows there as much as on the face, and they get less care.",
+      "check": "An even, glossy layer.",
+      "stop": "Coughing, burning or discomfort: stop."
+    },
+    {
+      "title": "Foaming mask",
+      "text": "Apply a thin layer and leave it per the manufacturer, until the foaming settles, without massaging it. In the stricter column, a calming gel instead.",
+      "why": "<b>Why not massage it:</b> the mask works while it is foaming. Massaging breaks the bubbles and irritates.",
+      "check": "The foaming is even and the client feels a slight tingle at most.",
+      "stop": "Strong tingling or burning: remove it at once."
+    },
+    {
+      "title": "Removal and a short massage",
+      "text": "Remove the mask with damp pads, and massage for a few minutes with a rich cream, from the centre outwards and from the bottom upwards, following the table.",
+      "why": "<b>Why massage:</b> it brings blood to the skin, and the skin looks pink and fresh. With mature skin this is a large part of the glow you see at the end.",
+      "check": "The skin is pink and calm."
+    },
+    {
+      "title": "Finishing: moisture and protection",
+      "text": "Rich moisturiser and SPF 30 or higher.",
+      "why": "<b>Why protection:</b> antioxidants help the skin against sun damage, but they do not replace sunscreen. Without daily protection, the serum at home will not be enough.",
+      "check": "The skin is calm, and the client knows what to do at home."
+    },
+    {
+      "title": "Cleaning the device and record keeping",
+      "text": "Switch the device off. Clean and disinfect the nozzle and the tubing according to the manufacturer's instructions. Record on the client record: the serum, the stream strength you chose, the mask and the skin's reaction. Leftover serum goes in the bin.",
+      "why": "<b>Why record it:</b> at the next treatment you will know where to continue from, and if there is a complaint, the record protects you.",
+      "check": "The equipment is clean and ready for the next client, and the record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "No downtime: make-up is fine",
+      "A serum with antioxidants in the morning, under the sunscreen",
+      "Rich moisturiser in the evening",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why in the morning:</b> antioxidants help protect the skin through the day, together with the sunscreen."
+  },
+  "doctor": "A rash, swelling, itching or burning that does not pass within 48 hours, or signs of infection: record the serum and the reaction, and refer to a doctor. Shortness of breath, or swelling of the face and lips that does not pass at once: stop and call 999.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "As needed, for example once a month with a facial, or before an event."
+      ],
+      [
+        "Records you must keep",
+        "The serum, the stream strength, the mask, how long the massage lasted and the skin's reaction."
+      ]
+    ],
+    "why": "<b>Why record it:</b> a client who enjoyed a particular treatment will ask for \"exactly the same thing\". The record lets you give it to her."
+  },
+  "tip": "With mature skin, the minutes of massage at the end do more for the glow than any device. Do not cut them short to fit in more spraying.",
+  "glossary": [
+    [
+      "oxygen spray",
+      "A device that sprays a serum onto the skin in a pressurised stream of air. It is marketed as an oxygen treatment, but what actually works is the serum and the moisture."
+    ],
+    [
+      "antioxidants",
+      "Substances such as vitamin C and vitamin E that help protect the skin from sun damage and air pollution."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. It reacts strongly to heat, friction and irritation."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns. It helps predict the risk of marks."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ]
+  ],
+  "purpose": "To give mature, dull skin a fresh, glowing look with an antioxidant serum, a mask and massage, with no downtime.",
+  "sources": [
+    "Collected protocols from professional skincare brands (background research, no wording copied)",
+    "A systematic review of oxygen facials (2011): little data, and the glow comes from the serum and the moisture",
+    "Ministry of Health uniform specification for beauty treatment businesses (Israel, 2021) and the Medical Equipment Law (Israel, 2012)",
+    "Trivedi et al. 2017, Dermatologic treatments in pregnancy and lactation (PMC5418954), and a review of aesthetic treatments in pregnancy (PMC9364454)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45–60 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface"
+    ],
+    [
+      "Skin types",
+      "Mature and dull, all skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "As needed"
+    ],
+    [
+      "Level",
+      "Beginner, with training on the device"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Massaging a foaming mask",
+      "Leave it on until the foaming settles."
+    ],
+    [
+      "Promising firming or \"rejuvenation\"",
+      "Say refreshed and glowing."
+    ],
+    [
+      "Pouring leftover serum back into the bottle",
+      "One dose per client."
+    ],
+    [
+      "Cutting the massage short",
+      "The massage is part of the result."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"We will spray a serum with vitamins, then a foaming mask and a massage. It is all gentle.\""
+    ],
+    [
+      "During",
+      "\"The mask tingles a little while it foams. If it is strong, tell me.\""
+    ],
+    [
+      "After",
+      "\"In the morning a vitamin C serum under your sunscreen, and in the evening a rich cream.\""
+    ]
+  ]
+}

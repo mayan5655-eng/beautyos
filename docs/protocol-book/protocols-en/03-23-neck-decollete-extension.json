@@ -1,0 +1,262 @@
+{
+  "id": "03-23-neck-decollete-extension",
+  "chapter": 3,
+  "chapterTitle": "Classic facials (building blocks)",
+  "number": "3.23",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Extending the treatment to the neck and décolletage",
+  "subtitle": "An add-on to any facial: you carry the cleanse, massage, mask and sun protection on to the neck and [[décolletage]], with a gentleness that suits thinner skin.",
+  "tags": [
+    "Depth: skin surface only",
+    "10–15 minutes",
+    "All skin types",
+    "Within a treatment"
+  ],
+  "what": {
+    "text": "The skin on the neck and décolletage is thinner than facial skin, has fewer oil glands and gets a lot of sun. At every stage of the treatment you carry on down to it: cleansing, a gentler exfoliation, massage with downward strokes towards the collarbone, a mask and sunscreen.",
+    "why": "<b>Why it works:</b> skincare companies include the neck and décolletage in their full treatments, because that is where sun spots and lines appear that the client sees in the mirror every day. The downward strokes direct fluid towards the [[lymph nodes]] above the collarbone."
+  },
+  "suits": [
+    "Mature skin, with lines or laxity on the neck",
+    "Skin with sun spots on the upper chest",
+    "Any client who wants a more complete treatment",
+    "Darker skin (types IV–VI on the [[Fitzpatrick scale]]) and pregnancy, following the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "An active herpes sore (cold sore on the lip): postpone until it has fully healed",
+      "Infected skin, an open wound or a rash you cannot identify: do not treat, and refer to a doctor",
+      "A mole or spot that has changed in shape, colour or size: do not touch it, and refer to a doctor",
+      "Recent surgery, injections or medical treatment on the neck: do not touch the area until the skin has fully healed, with no swelling, no tenderness and no fresh marks. When in doubt, do not treat the area",
+      "A lump or swelling on the neck with no known cause: do not touch it, and refer to a doctor"
+    ],
+    "why": "<b>Why:</b> large blood vessels, the windpipe and the thyroid gland are all in the neck. Unexplained swelling needs to be checked, and you do not massage an area that has had a procedure.",
+    "adapt": [
+      "Thin, dry skin on the neck: a gentler exfoliation than on the face, or none",
+      "A client who does not want to be touched on the chest: the neck only",
+      "Pregnancy: allowed, following the stricter column, in a comfortable position",
+      "Lymph nodes removed from the armpit, or long-term swelling in the arm: on the upper chest do not glide towards the armpit on that side, only a light stroke in place"
+    ]
+  },
+  "adjust": {
+    "intro": "The neck and décolletage are more sensitive to irritation than the face. Decide the group using the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), thin and dry skin, a tendency to pigmentation marks, pregnancy and breastfeeding.",
+      "m": "Fair to medium skin (Fitzpatrick I–III).",
+      "r": "Thick skin that has already had a neck treatment with no reaction."
+    },
+    "rows": [
+      [
+        "Exfoliation",
+        "None, or a gentle cream exfoliant that rolls off (gommage)",
+        "Gentler than on the face",
+        "As on the face, for a shorter time"
+      ],
+      [
+        "Extractions",
+        "None",
+        "Only on the upper chest if there are blockages, a few",
+        "On the upper chest, a few"
+      ],
+      [
+        "Massage",
+        "Light downward strokes only",
+        "Strokes and gentle massage",
+        "Strokes and gentle massage"
+      ],
+      [
+        "Front of the throat",
+        "Do not touch",
+        "No pressure",
+        "No pressure"
+      ],
+      [
+        "Mask",
+        "Calming or hydrating",
+        "As on the face",
+        "As on the face"
+      ]
+    ],
+    "why": "<b>Why a gentler exfoliation:</b> on thin skin with fewer oil glands, the same product that suits the face penetrates further and irritates more."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Position",
+        "A towel folded down low, below the neckline, and bra straps lowered with her consent."
+      ],
+      [
+        "Amount",
+        "Prepare twice the amount of product, because the area is twice as large."
+      ]
+    ],
+    "why": "<b>Why with consent:</b> lowering straps and touching the chest need clear consent, even if she has already agreed to a facial."
+  },
+  "equipment": [
+    "The same products as the facial, in a larger amount",
+    "A gentle exfoliant for thin skin",
+    "An extra towel",
+    "Sunscreen SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, forms and skin analysis",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. At the first treatment you complete the {{form:skin-assessment}} together. Ask: any recent surgery, injections or medical treatment on the neck? Are you comfortable with touch on the upper chest?",
+      "why": "<b>Why:</b> most problems happen because nobody asked. Medication, pregnancy and sensitivities change, so you ask at every visit, not only the first.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Swelling or a lump on the neck, or a recent procedure: do not touch the area."
+    },
+    {
+      "title": "Looking at the area",
+      "text": "Check the neck and décolletage: moles, sun spots, dryness, capillaries. Record them on a sketch.",
+      "why": "<b>Why:</b> the upper chest has a lot of moles and sun spots. What is not checked is not recorded, and is not noticed when it changes.",
+      "check": "The area is recorded.",
+      "stop": "A mole that has changed: do not touch it, and refer."
+    },
+    {
+      "title": "Cleansing and exfoliation",
+      "text": "The same cleanser as on the face, carrying on with wide movements from the jawline to below the collarbones. Exfoliation following the column. Extractions, if any, only on the upper chest and following the column.",
+      "why": "<b>Why a gentler exfoliation:</b> the skin here is thin, and it reddens faster than facial skin.",
+      "check": "The area is clean, with no redness.",
+      "stop": "Redness: remove at once with lukewarm water."
+    },
+    {
+      "title": "Massage in a downward direction",
+      "text": "Strokes from the jaw downwards, along the sides of the neck, to the collarbone. On the upper chest: from the centre outwards towards the armpits. On the front of the throat: in the stricter column, do not touch. Otherwise, only a light glide, with no pressure.",
+      "why": "<b>Why downwards:</b> fluid in the neck drains to the nodes above the collarbone. <b>Why no pressure on the throat:</b> that is where the windpipe and the thyroid gland are.",
+      "check": "Soft, slow movements.",
+      "stop": "Pain, discomfort, or the client coughs: stop."
+    },
+    {
+      "title": "Mask",
+      "text": "Carry the facial mask on to the neck and décolletage, or use a gentler mask following the column.",
+      "why": "<b>Why:</b> the same hydration and care the face received, without leaving a sharp line at the jaw.",
+      "check": "The layer is even down to the décolletage.",
+      "stop": "Itching or burning: remove it."
+    },
+    {
+      "title": "Finish and sun protection",
+      "text": "Moisturiser and sunscreen down to below the collarbones, as in 3.22.",
+      "why": "<b>Why sun protection here:</b> the décolletage is almost as exposed to the sun as the face, and gets far less protection.",
+      "check": "The area is protected."
+    }
+  ],
+  "after": {
+    "items": [
+      "Sunscreen on the neck and décolletage too, every morning",
+      "The same moisturiser as the face carries on down to the neck",
+      "No perfume directly on the skin of the neck for 48 hours after exfoliation"
+    ],
+    "why": "<b>Why no perfume:</b> alcohol-based perfume on exfoliated skin stings and can leave a mark in the sun."
+  },
+  "doctor": "Refer to a doctor if: a mole or spot on the neck or chest has changed. There is a lump or swelling on the neck, above the collarbone or in the armpit. A rash or redness has not settled within 48 hours.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "In every facial, as an add-on."
+      ],
+      [
+        "Records you must keep",
+        "Moles and spots on a sketch, the products, and the reaction."
+      ]
+    ],
+    "why": "<b>Why sketch the moles:</b> a change in a mole is only noticed when there is something to compare it with."
+  },
+  "tip": "Most clients apply cream only down to the jaw. At the end of the treatment, take her hands, apply the cream with her down to the collarbone, and say \"from here to here, every morning\". That she will remember.",
+  "glossary": [
+    [
+      "décolletage",
+      "The skin of the upper chest, from below the collarbones down to the neckline. Thin skin that gets a lot of sun."
+    ],
+    [
+      "lymph nodes",
+      "Small stations that filter lymph fluid. In the face and neck they are by the ear, under the jaw, along the neck and above the collarbone."
+    ],
+    [
+      "gommage",
+      "A gentle cream exfoliant that you apply, let dry slightly and roll off the skin with your fingers. It removes dead cells without grains."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "effleurage",
+      "A long, soft, continuous massage stroke with an open hand. It opens and closes every massage and spreads the product."
+    ]
+  ],
+  "purpose": "Not to stop at the jawline: to treat the neck and upper chest, which show age and sun as much as the face does.",
+  "sources": [
+    "Public treatment guides from international professional skincare companies (structure and order of steps only, no wording copied)",
+    "A comparison of more than 15 openly published professional protocols: the classic treatment order and usual timings",
+    "Professional literature and small studies on facial massage and lymphatic drainage",
+    "Contraindication lists from device manufacturers and skincare companies (swelling, blood clots, varicose veins)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "10–15 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Every treatment"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "The same exfoliation as on the face, for the same time",
+      "Gentler or shorter."
+    ],
+    [
+      "Pressure on the front of the throat",
+      "Only a light glide, with no pressure."
+    ],
+    [
+      "Massaging upwards on the neck",
+      "Downwards, towards the collarbone."
+    ],
+    [
+      "Not checking the moles on the chest",
+      "Check and sketch them at every treatment."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I will carry the treatment on to your neck and upper chest. Is it all right if I lower your straps?\""
+    ],
+    [
+      "During",
+      "\"On the neck I work downwards and gently. The skin here is thinner.\""
+    ],
+    [
+      "After",
+      "\"Sunscreen from here to here, every morning.\""
+    ]
+  ]
+}

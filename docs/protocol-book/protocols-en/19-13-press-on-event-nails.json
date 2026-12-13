@@ -1,0 +1,286 @@
+{
+  "id": "19-13-press-on-event-nails",
+  "chapter": 19,
+  "chapterTitle": "Gel, extensions, acrylic and removal",
+  "number": "19.13",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Press-on nails for an event",
+  "subtitle": "A ready-made set stuck on in the salon for one event: gentle adhesive tabs that come off by soaking in water, and a clear warning about allergy to superglue.",
+  "tags": [
+    "Depth: on the nail plate only",
+    "30–45 minutes",
+    "All skin types",
+    "For one event"
+  ],
+  "purpose": "To stick on a ready-made set for a short event, so it lasts the day and comes off without tearing the plate.",
+  "glance": [
+    [
+      "Time",
+      "30–45 minutes"
+    ],
+    [
+      "Depth",
+      "On the nail plate only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "After a conversation, adhesive tabs only"
+    ],
+    [
+      "Frequency",
+      "For one event"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "what": {
+    "text": "Press-on nails are a ready-made set of [[nail tip]]s in the shape and colour she wants. You stick them on the natural nail with double-sided adhesive tabs or with glue. Tabs hold for a short time and come off easily. Glue holds for longer, but is harder to remove and can cause allergy.",
+    "why": "<b>Why it works:</b> for an event of a day or a weekend, a tab is enough and needs no solvent to remove. [[cyanoacrylate adhesive]] is an acrylate, and a client who is sensitive to acrylates can react to it too."
+  },
+  "suits": [
+    "A one-off event: a wedding, a photo shoot, an evening out",
+    "A client who does not want gel or extensions",
+    "A client who has not tried artificial nails yet"
+  ],
+  "contra": {
+    "items": [
+      "Inflammation of the [[nail fold]] (red, hot, swollen, painful, perhaps pus): do not treat the finger, and refer her to her GP the same day (see 18.21)",
+      "A thick, yellow, green or crumbling nail: no coating, and refer her (see 18.19 and 18.20)",
+      "A cut, open wound or bleeding crack on the finger: do not work on the finger until it has closed",
+      "A known allergy to acrylates, to nail glue ([[cyanoacrylate adhesive]]) or to lash adhesive: do not stick nails on, not even with tabs, because the adhesive on some tabs contains acrylate and the label does not always say so. Continue following 19.20",
+      "A nail lifting from its bed ([[onycholysis]]): do not stick a nail on (see 18.18)"
+    ],
+    "why": "<b>Why:</b> a stuck-on nail seals the plate. Over an infection or a lifted nail it traps moisture, and glue on broken skin is absorbed faster.",
+    "adapt": [
+      "Cracked skin around the nail: tabs only, no liquid glue",
+      "Under 16: no stuck-on nails, by this book's policy (see 18.7). Polish stickers only, with written parental consent on the minors form and a parent present. From 16 to 18: written parental consent",
+      "Pregnancy and breastfeeding: only after a conversation, and adhesive tabs only, no liquid glue. Extraction running and good ventilation, and check that the smell does not bother her. If she has nausea, switch to regular polish or postpone"
+    ]
+  },
+  "adjust": {
+    "intro": "The service is light, but the glue is the sensitive part. Before anything else, decide which group the client belongs to by the [[Fitzpatrick scale]], the form and what you see when you check her hands. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "A thin or soft nail, dry or cracked skin around the nail, a history of eczema, darker skin (Fitzpatrick IV–VI), a client new to this service, pregnancy and breastfeeding.",
+      "m": "A nail of normal thickness, fair to medium skin (Fitzpatrick II–III), no previous reaction.",
+      "r": "A strong nail in a regular client who has had gel with no reaction."
+    },
+    "rows": [
+      [
+        "How the nails are stuck on",
+        "Tabs only",
+        "Tabs, or a thin layer of glue",
+        "Tabs or glue"
+      ],
+      [
+        "Preparing the plate",
+        "Removing the oil only",
+        "A soft buffer, one pass, and cleaning",
+        "A soft buffer, one pass, and cleaning"
+      ],
+      [
+        "Length",
+        "Short",
+        "Short to medium",
+        "As requested"
+      ],
+      [
+        "How long to leave them on",
+        "A day or two",
+        "Up to a few days",
+        "Up to a week"
+      ],
+      [
+        "Removal",
+        "Warm water and oil, lifting from the side",
+        "Warm water and oil, or soaking to suit the glue",
+        "To suit the glue"
+      ]
+    ],
+    "why": "<b>Why:</b> a tab does not get into the skin and comes off without solvent. Liquid glue running into the fold is the main exposure. On darker skin a scratch in the fold leaves a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask about any previous reaction to nail glue, lash adhesive or superglue."
+      ],
+      [
+        "Before every client",
+        "A set in suitable sizes, tabs, and glue with a clear label."
+      ]
+    ],
+    "why": "<b>Why:</b> an allergy to acrylates carries over between products. A client who reacted to lash adhesive can react to nail glue too."
+  },
+  "equipment": [
+    "A set of press-on nails in different sizes",
+    "Double-sided adhesive tabs for nails",
+    "Nail glue with an ingredients label",
+    "A single-use buffer and file, an orange stick",
+    "Nail plate cleanser and lint-free pads",
+    "[[nitrile gloves]]"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask her to rest her hands on the towel, backs of the hands up, and check every finger in strong light: the colour of the plate, thickness, the [[nail fold]], wounds, and dry or cracked skin on the fingertips. Ask directly about any reaction to nail glue, lash adhesive or superglue, and also fill in the {{form:minor-consent}} if the client is under 18.",
+      "why": "<b>Why:</b> the nail form asks about any previous reaction to gel. Itching or cracks on the fingertips and on the eyelids are sometimes the first sign of allergy, and the client does not always connect them with her nails.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "There has been a previous reaction to gel, acrylic or glue, a red, swollen fold, or a thick, crumbling nail: do not go on."
+    },
+    {
+      "title": "Preparing the plate",
+      "text": "Gently push back the cuticle with an orange stick. Pass a soft buffer over the plate once, only to take the shine off, and wipe with cleanser. From here on, the client does not touch her nails.",
+      "why": "<b>Why:</b> oil on the plate shortens how long the tab holds. But for a short event there is no need to file any more.",
+      "check": "The plate is clean and matt."
+    },
+    {
+      "title": "Matching the sizes",
+      "text": "Hold a nail against each finger. The right size covers the plate from side to side without touching the skin. Lay the set out in finger order.",
+      "why": "<b>Why:</b> a nail that sits on the skin at the sides lifts there and presses.",
+      "check": "Every finger has a nail set aside for it."
+    },
+    {
+      "title": "Sticking on with a tab",
+      "text": "Peel the backing off one side of the tab and place it on the plate, away from the skin. Peel off the top backing. Place the nail a little above the cuticle, at an angle, and press from the base to the tip. Hold the pressure for a few seconds, and press on the sides too.",
+      "why": "<b>Why:</b> pressing from the base to the tip pushes the air out. Air under the nail shortens how long it holds and lets water in.",
+      "check": "The nail does not move when you press on the end."
+    },
+    {
+      "title": "If you use glue",
+      "text": "A small drop of glue only inside the artificial nail, not on the plate. The same placing movement from the base to the tip, and press until it grips. Wipe off any glue that reaches the skin straight away.",
+      "why": "<b>Why:</b> superglue hardens in seconds. On the skin it irritates, and in a sensitive client this is the moment the allergy starts.",
+      "check": "The skin around the nail is free of glue.",
+      "stop": "Itching, burning or redness already now: take that nail off and do not use glue."
+    },
+    {
+      "title": "Shortening and shaping",
+      "text": "If needed, shorten and shape only the artificial nail with a gentle file, in one direction.",
+      "why": "<b>Why:</b> a file that goes onto the natural plate underneath adds nothing to how well it holds.",
+      "check": "The set is even in length and shape."
+    },
+    {
+      "title": "Explaining the removal",
+      "text": "Show the client how to take them off: soak the hands in warm water with a little soap or oil, and lift gently from the side with an orange stick. Whatever does not move, soak for longer. With glue, removal is done by you.",
+      "why": "<b>Why:</b> a client who pulls off a stuck-on nail tears a layer off the plate. A one-minute explanation prevents it.",
+      "check": "The client knows how to remove them or has an appointment."
+    }
+  ],
+  "after": {
+    "items": [
+      "Take them off after the event, and do not forget the set on your nails",
+      "Do not pull or peel: soak and lift gently",
+      "Cuticle oil after removal",
+      "Itching, swelling or blisters around the nails or on the eyelids: take them off and contact you"
+    ],
+    "why": "<b>Why:</b> a set left on for weeks lifts, and water that gets in underneath can turn into a green mark."
+  },
+  "doctor": "Refer her to her GP if you see: a red, hot, swollen and painful nail fold (the same day, or NHS 111 if she cannot be seen that day). A thick, yellow, green or crumbling nail. Itching, cracks or blisters on the fingertips or the eyelids after gel or acrylic (her GP can refer her to a dermatologist for [[allergy patch tests]]). A new dark band in the nail.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "For an event. A set every week in a row dries the plate out, and a break in between is better."
+      ],
+      [
+        "Records you must keep",
+        "How the nails were stuck on, the name of the glue, and whether there was a reaction."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> if the client comes back with itching, you will know straight away whether glue was used and which one."
+  },
+  "tip": "Put two tabs and a spare nail in the size of her index finger in the client's bag. That is the nail that breaks most often, and replacing it at home with a tab saves her reaching for superglue from the corner shop.",
+  "glossary": [
+    [
+      "nail tip",
+      "A ready-made artificial nail made of plastic or soft gel. It is attached to the free edge or over the whole plate."
+    ],
+    [
+      "cyanoacrylate adhesive",
+      "A superglue that hardens on contact with moisture, used in some glue-on nail systems. It also belongs to the acrylate family and can cause allergy."
+    ],
+    [
+      "acrylates",
+      "Acrylates and methacrylates: the family of substances that gel, builder gel, acrylic and polygel are made from. Once cured they are relatively safe. While they are still liquid they can cause allergy."
+    ],
+    [
+      "onycholysis",
+      "The plate comes away from the skin underneath it and looks white and opaque. The part that has lifted does not stick down again, it has to grow out."
+    ],
+    [
+      "nitrile gloves",
+      "Disposable gloves made of synthetic rubber. They stand up to nail products better than latex and do not cause latex allergy."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury next to the nail more easily leaves a dark mark."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after an injury, a burn or irritation of the skin. Common on darker skin and can last for months."
+    ],
+    [
+      "allergy patch tests",
+      "A test done by a dermatologist: patches with different substances are stuck on the back for a few days, to find out exactly which substance causes the allergy."
+    ],
+    [
+      "nail fold",
+      "The skin that surrounds the base of the nail and its sides. Together with the cuticle it seals the root of the nail against water and bacteria."
+    ]
+  ],
+  "sources": [
+    "Review on gel polish safety: damage to the plate, allergy to HEMA, under-curing and lamps (PMC13217139)",
+    "Systematic review of skin disease from nail products and how common HEMA is in products (PMC12539760)",
+    "General professional knowledge of nail technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "mistakes": [
+    [
+      "Superglue for every client by default",
+      "Tabs for a short event, glue only when needed and there has been no reaction before."
+    ],
+    [
+      "Not asking about lash adhesive",
+      "Ask about every adhesive, because the allergy carries over between products."
+    ],
+    [
+      "Glue on the plate and not in the nail",
+      "A small drop inside the artificial nail."
+    ],
+    [
+      "Filing the plate as if for extensions",
+      "A soft buffer, once, and that is all."
+    ],
+    [
+      "Letting her go without explaining removal",
+      "Show her how to soak and lift from the side."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Have you ever had itching or swelling from nail glue or lash adhesive?\""
+    ],
+    [
+      "During",
+      "\"I am sticking them on with tabs. They suit an event and come off gently in warm water.\""
+    ],
+    [
+      "After",
+      "\"After the event, warm water with a little oil, and lift from the side. No pulling.\""
+    ]
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "minor-consent",
+    "pregnancy"
+  ],
+  "reviewed": null
+}

@@ -1,0 +1,296 @@
+{
+  "id": "20-16-pregnancy-pedicure",
+  "chapter": 20,
+  "chapterTitle": "Pedicure (cosmetic only, with podiatrist referrals)",
+  "number": "20.16",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Pedicure in pregnancy",
+  "subtitle": "A pregnant client: a comfortable half-sitting position, breaks, a watch on swelling, and light massage on the foot only, with no deep calf massage. Sudden swelling is referred to her midwife or maternity unit.",
+  "tags": [
+    "Depth: dead skin and nail plate only",
+    "50 minutes",
+    "All skin types",
+    "Every 4–6 weeks"
+  ],
+  "what": {
+    "text": "A classic cosmetic pedicure (20.1) adapted to a pregnant body. Later in pregnancy the client can no longer reach her feet easily, and a pedicure is real help. The difference is in the position, the breaks, checking for [[oedema]] before you start, and gentle massage on the foot only.",
+    "why": "<b>Why it works like this:</b> in pregnancy the amount of fluid in the body rises, and the growing womb presses on the veins that bring blood back from the legs. So slight swelling at the ankles is common, and the risk of a blood clot in a vein is higher than usual. Lying on her back in late pregnancy can cause dizziness. All of this decides how she sits, for how long, and how you massage."
+  },
+  "suits": [
+    "A client at any stage of pregnancy, and also after the birth and while breastfeeding",
+    "A client who can no longer reach her feet by herself",
+    "Slight, steady swelling at the ankles, with no pain",
+    "All skin tones"
+  ],
+  "contra": {
+    "items": [
+      "Sudden swelling of the face, hands or feet, especially with a headache or blurred vision: do not treat, and refer her to her midwife or maternity unit straight away, or call 999 if it is severe",
+      "One swollen, hot, red or painful calf: a possible [[DVT (deep vein thrombosis)]]. Do not massage, do not treat, and refer her to her midwife or maternity unit straight away; call 999 if she is breathless or has chest pain",
+      "A wound, bleeding crack, athlete's foot or an inflamed ingrown toenail: do not treat the area, and refer her, as in any pedicure",
+      "Dizziness, weakness or strong nausea at the start of the treatment: stop, sit her upright and give her something to drink"
+    ],
+    "why": "<b>Why:</b> sudden swelling with a headache can be a sign of a blood pressure problem in pregnancy, and a clot in a vein is urgent. Massage over a calf with a clot is dangerous. You do not diagnose, but you see feet close up and can send her on in time.",
+    "adapt": [
+      "Gestational diabetes: follow 20.8",
+      "[[varicose veins]] that appeared in pregnancy: no calf massage at all (see 20.17)",
+      "Gel on the toes: only with care and after a conversation, with good ventilation (see 20.13)",
+      "An acid foot peel (20.7): not in pregnancy or while breastfeeding. Softening hard skin with urea following 20.6, in the stricter column",
+      "In the first weeks after the birth: no calf massage, as in the stricter column, because the risk of a clot is still high"
+    ]
+  },
+  "adjust": {
+    "intro": "In pregnancy you work in the stricter or the standard column, depending on the stage of pregnancy and the swelling. The less strict column is only for breastfeeding, a few months after the birth. The [[Fitzpatrick scale]] matters less here, but in pregnancy the skin is more prone to dark patches, so no hard rubbing on the top of the foot. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Third trimester, swollen ankles, varicose veins, gestational diabetes, nausea or dizziness, a high-risk pregnancy according to the client.",
+      "m": "First or second trimester, no swelling and no complaints.",
+      "r": "Breastfeeding, a few months after the birth, no swelling and no varicose veins."
+    },
+    "rows": [
+      [
+        "Position",
+        "Half sitting, a cushion behind her back, tilted slightly to the left",
+        "Half sitting, back supported",
+        "Sitting normally"
+      ],
+      [
+        "Breaks",
+        "About every quarter of an hour, and on request",
+        "On request",
+        "On request"
+      ],
+      [
+        "Water",
+        "Lukewarm, a short soak",
+        "Lukewarm, a short soak",
+        "Lukewarm"
+      ],
+      [
+        "Massage",
+        "Soft stroking on the foot only",
+        "Stroking and soft circles on the foot",
+        "Foot, light stroking on the calf towards the knee"
+      ],
+      [
+        "Calf",
+        "No massage",
+        "No massage",
+        "Light stroking only, no pressure"
+      ],
+      [
+        "Scents",
+        "No essential oils and no strong perfume",
+        "Lightly scented products",
+        "Lightly scented products"
+      ]
+    ],
+    "why": "<b>Why:</b> lying on her back in late pregnancy presses on the large blood vessels and can cause dizziness. Pressure on the calves is not suitable when the risk of a clot is high. A strong smell brings on nausea."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask how many weeks pregnant she is, and allow extra time for breaks. Suggest she comes in comfortable clothes."
+      ],
+      [
+        "Before you start",
+        "The consultation form, the nail section and the pregnancy section. Ask about swelling, headaches, gestational diabetes and varicose veins."
+      ]
+    ],
+    "why": "<b>Why ask about headaches:</b> a headache with sudden swelling is a sign her midwife needs to see. The question takes a second."
+  },
+  "equipment": [
+    "A chair that tilts back to half sitting, cushions for her back and side",
+    "A footrest at a comfortable height, so her feet are not left hanging",
+    "A glass of water, and a toilet close by",
+    "All the classic pedicure equipment (20.1), including a [[single-use foot bath liner]]",
+    "Lightly scented or unscented products",
+    "Gloves, sterile gauze and skin antiseptic"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Conversation and forms",
+      "text": "The client fills in the {{form:general}}, the {{form:nails}} and the {{form:pregnancy}}, and signs the {{form:treatment-consent}}. Ask how many weeks pregnant she is, whether there is swelling, whether it appeared just now or has been there for a while, and whether she has had headaches or blurred vision in the last few days.",
+      "why": "<b>Why ask about new swelling:</b> slight swelling that has been there for weeks is common in pregnancy. Swelling that appeared suddenly, especially in the face and hands, is a reason to see her midwife, not to have a pedicure.",
+      "check": "The answers are written down, and it is clear which column you are working in.",
+      "stop": "Sudden swelling with a headache or blurred vision: do not start, and refer her to her midwife or maternity unit straight away, or call 999 if it is severe."
+    },
+    {
+      "title": "A comfortable position",
+      "text": "Tilt the chair back to half sitting, with a cushion behind her back, and in the third trimester a small cushion under her right side so her body tilts slightly to the left. Her feet on the footrest, not hanging. Ask whether she is comfortable, and wait a minute.",
+      "why": "<b>Why not lying flat:</b> in late pregnancy lying on her back presses on the large blood vessels and can cause dizziness and nausea. Hanging feet increase swelling.",
+      "check": "The client is leaning back comfortably, breathing normally, and her feet are supported.",
+      "stop": "Dizziness, weakness or shortness of breath: sit her upright, give her water, and wait for it to pass."
+    },
+    {
+      "title": "Checking the feet and the swelling",
+      "text": "Check the feet as in a classic pedicure. Look at both ankles and both calves and compare: size, colour, warmth. Press gently with your thumb on the ankle for a few seconds: a small dent that stays is [[oedema]].",
+      "why": "<b>Why compare:</b> swelling that is equal in both legs is common in pregnancy. One leg that is more swollen, warmer or more painful than the other is a sign that needs a medical check.",
+      "check": "Any swelling is equal in both legs and painless, and the skin is a normal colour.",
+      "stop": "One leg is swollen, hot, red or painful: do not go on, and refer her to her midwife or maternity unit straight away; call 999 if she is breathless or has chest pain."
+    },
+    {
+      "title": "Classic pedicure, with breaks",
+      "text": "A short soak in lukewarm water, cutting straight across, pushing back the cuticle and smoothing hard skin, following 20.1. Ask from time to time whether she needs a break for the toilet, to change position or to drink.",
+      "why": "<b>Why breaks:</b> sitting for a long time in the same position increases swelling and discomfort, and in pregnancy she needs the toilet often.",
+      "check": "The client is comfortable throughout the treatment."
+    },
+    {
+      "title": "Light foot massage",
+      "text": "A lightly scented cream. Soft strokes from the toes to the ankle, and soft circles with your thumbs on the sole. No strong pressure in the arch or at the ankle. Do not massage the calf, following the table.",
+      "why": "<b>Why not the calf:</b> deep pressure on the calves is not suitable in pregnancy, when the risk of a clot in a vein is higher than usual. Light stroking on the foot is calming and pleasant, and that is enough.",
+      "check": "The client is relaxed, her feet are warm.",
+      "stop": "Pain in the calf or ankle during the massage: stop and check again as in the previous step."
+    },
+    {
+      "title": "Polish and getting up",
+      "text": "Ordinary polish, or gel only after a conversation and with good ventilation. At the end bring the chair back to sitting, wait a moment, and the client gets up slowly with a hand held out to her.",
+      "why": "<b>Why slowly:</b> after sitting for a long time in pregnancy, getting up quickly causes dizziness.",
+      "check": "The client is standing steadily."
+    },
+    {
+      "title": "After the client: foot bath, tools and log",
+      "text": "The liner goes from the foot bath into the bin, and you wipe and disinfect the foot bath following 20.19. Metal tools go into a closed container marked \"used\". Then clean them with water, soap and a brush, rinse, dry with disposable paper, and pass them on for [[high-level disinfection]] or [[sterilisation]] according to the kind of contact. File, buffers, orange stick and toe separators go in the bin, or are given to the client.",
+      "why": "<b>Why clean first:</b> disinfectant does not get through skin residue. A tool that has not been cleaned is not really disinfected, even if it sat in the container. A tool that has had blood on it goes for sterilisation in every case.",
+      "check": "The foot bath is dry and entered in the [[cleaning log]], the used tools are in the closed container, and the station is ready for the next client."
+    }
+  ],
+  "after": {
+    "items": [
+      "Put her feet up a few times a day, and do not sit with her legs crossed for long",
+      "Comfortable, wide shoes, because the feet can get bigger in pregnancy",
+      "Sudden swelling in the face or hands, a bad headache or blurred vision: contact her midwife or maternity unit straight away, or call 999 if it is severe",
+      "One swollen, hot or painful calf: contact her midwife or maternity unit straight away; 999 if she is breathless or has chest pain"
+    ],
+    "why": "<b>Why:</b> putting her feet up helps the fluid drain back. The last two signs need to be seen by a midwife or doctor the same day."
+  },
+  "doctor": "Refer her to her midwife or maternity unit straight away, or call 999 if it is severe, if you see: sudden swelling of the face, hands or feet, especially with a headache or blurred vision. One swollen, hot, red or painful calf (999 if she is breathless or has chest pain). Refer her to her GP or an HCPC-registered [[podiatrist]], as in any pedicure, for: a wound, an inflamed ingrown toenail, athlete's foot or a thick nail.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 4–6 weeks. In late pregnancy many clients ask for one treatment before the birth and one after."
+      ],
+      [
+        "Records you must keep",
+        "Weeks of pregnancy, swelling and on which leg, position, what was done in the massage, and every referral."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> that way you see whether the swelling changes from visit to visit, and what suited the client."
+  },
+  "tip": "Offer a client in her third trimester the first appointment of the morning. Her feet are less swollen, she is less tired, and you are not rushing. And put a glass of water within reach before she asks.",
+  "glossary": [
+    [
+      "oedema",
+      "Swelling from fluid that builds up in the tissue, mainly at the ankles. Pressing with a finger leaves a small dent for a few seconds."
+    ],
+    [
+      "DVT (deep vein thrombosis)",
+      "A blood clot stuck in a vein in the leg. Signs: one calf that is swollen, warm, red and painful, or a hard red line along a vein. It is urgent: do not massage, and refer her straight away. In pregnancy, to her midwife or maternity unit; breathlessness or chest pain: call 999."
+    ],
+    [
+      "varicose veins",
+      "Widened, twisting veins on the legs, blue and raised under the skin. Blood flows slowly in them, and pressure or heat on them puts a strain on them."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin hard rubbing or a scratch more easily leaves a dark mark."
+    ],
+    [
+      "podiatrist",
+      "A health professional registered with the Health and Care Professions Council (HCPC) who treats problems of the foot: corns, ingrown toenails, fungal infection, wounds and the diabetic foot. In the UK \"podiatrist\" and \"chiropodist\" are protected titles. A beauty therapist never presents herself as either."
+    ],
+    [
+      "single-use foot bath liner",
+      "A plastic liner that lines the foot bath and is thrown away after every client. The water does not touch the bath itself."
+    ],
+    [
+      "high-level disinfection",
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as toenail clippers and pushers. Clean the tool with soap, water and a brush before you disinfect it."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria, viruses and spores, in an autoclave or a dry heat oven. Required for every tool that has penetrated the skin or had blood on it. The tools are packed in a pouch with a date and a colour indicator."
+    ],
+    [
+      "cleaning log",
+      "A sheet or file where you record, after every client, when the foot bath was cleaned and disinfected, with what and by whom. In an inspection it shows the procedure is really carried out."
+    ]
+  ],
+  "purpose": "To give a pregnant client a comfortable, safe pedicure: the right position, breaks, light massage on the foot only, and attention to swelling that needs referral.",
+  "sources": [
+    "Ministry of Health uniform specification for item 1.4a (Israel; manicure and pedicure): foot baths, disposable liners, disinfection and sterilisation",
+    "The book's rules for pregnancy and breastfeeding (STYLE.md): cosmetic pedicure is fine, gel only with care and after a conversation, with good ventilation",
+    "General knowledge of pregnancy: pressure of the womb on the veins, dizziness when lying on the back, warning signs of sudden swelling and a blood clot (not verified in an open source, for review by a professional reviewer)",
+    "General professional knowledge of pedicure technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "50 minutes"
+    ],
+    [
+      "Depth",
+      "Dead skin and nail plate only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Fine. Pregnancy in the stricter or standard column depending on the stage, breastfeeding in the less strict column too"
+    ],
+    [
+      "Frequency",
+      "Every 4–6 weeks"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Laying the client flat on her back in the third trimester",
+      "Half sitting, tilted slightly to the left."
+    ],
+    [
+      "Deep kneading massage on the calves",
+      "Soft stroking on the foot. Do not massage the calf."
+    ],
+    [
+      "Not comparing the two legs",
+      "Compare size, colour and warmth. One leg different: refer her to her midwife."
+    ],
+    [
+      "Massage oil with a strong scent",
+      "Lightly scented products, no essential oils."
+    ],
+    [
+      "Working straight through with no breaks",
+      "Ask about a break from time to time, with a toilet close by."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"We will have you half sitting, with a cushion. If you need the toilet or want to change position, just say.\""
+    ],
+    [
+      "During",
+      "\"I am massaging only your foot, gently. In pregnancy I do not massage the calf.\""
+    ],
+    [
+      "After",
+      "\"Put your feet up a few times a day. And if you get sudden swelling or a bad headache, call your midwife straight away.\""
+    ]
+  ]
+}

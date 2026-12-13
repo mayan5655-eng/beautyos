@@ -1,0 +1,81 @@
+{
+  "id": "01-23-working-in-england",
+  "chapter": 1,
+  "chapterTitle": "Professional foundations",
+  "number": "1.23",
+  "lang": "en-GB",
+  "enOnly": true,
+  "title": "Working in England: licences at a glance",
+  "subtitle": "The licences and product limits that apply to the treatments in this book when you work in England, in one place. Each protocol's \"UK prerequisites\" note points here and adds only what is specific to that treatment.",
+  "intro": "This page is written for England. Licensing is changing: a national scheme is planned but has no start date, and many local councils already license some treatments. So read this page as a map of what to check, not as legal advice, and check with your local council before you offer a treatment. Last checked 9 December 2026. Recheck after 13 January 2027.",
+  "sections": [
+    {
+      "title": "The national licensing scheme (planned)",
+      "items": [
+        "The Health and Care Act 2022 lets the government bring non-surgical cosmetic procedures into a [[licensing scheme]]. It is planned to need a practitioner licence and licensed premises, both from the local authority.",
+        "The scheme is not in force yet and has no start date. The final list of which procedure sits in which tier has not been published.",
+        "A separate consultation proposes that a short list of high-risk procedures may only be done by a regulated prescriber (a doctor, dentist, independent prescribing nurse, midwife or pharmacist) working for a CQC-registered provider. It closes at 11:59pm on 13 January 2027, and Parliament is planned to consider it in spring 2027.",
+        "None of the beauty procedures in this book is on that prescriber-only list as drafted. A medium or deep peel that reaches the dermis would be, and this book does not teach one.",
+        "Until the scheme starts, the protocols say which treatments are expected to come under it. Keep your training certificates, insurance and records ready, because you will need them to apply."
+      ],
+      "why": "<b>Why it matters now:</b> when the scheme starts, you will need a licence for each procedure it covers. Salons that already keep training records, insurance and treatment records will find the application much easier."
+    },
+    {
+      "title": "Local council licences (in force today)",
+      "items": [
+        "In London, boroughs issue a [[special treatment licence]] under the London Local Authorities Act 1991. Each borough decides which treatments need one, so the same treatment can need a licence in one borough and not in the next.",
+        "Outside London, councils that have adopted the Local Government (Miscellaneous Provisions) Act 1982 require registration for tattooing, semi-permanent make-up, cosmetic piercing and electrolysis. Some councils have local rules for other treatments as well.",
+        "Before you offer a treatment, ask your local council in writing whether it needs a licence or registration, and keep the reply.",
+        "A licence or registration is usually for both you and the premises. A new address, a new treatment or a mobile service can need a new one."
+      ]
+    },
+    {
+      "title": "Age",
+      "items": [
+        "The planned scheme proposes that clients for licensed procedures are 18 or over. The age is not final.",
+        "Botulinum toxin and injected fillers are 18+ by law in England. Parental consent is no defence.",
+        "Lash and brow tint products are labelled not for use on anyone under 16.",
+        "This book's rule for clients under 16: only with written consent from a parent, and with the parent present."
+      ]
+    },
+    {
+      "title": "Product limits in Great Britain",
+      "items": [
+        "Salicylic acid: no more than 2% in most cosmetic products. A strong BHA peel is not a compliant cosmetic in the UK.",
+        "Retinol: Great Britain sets no limit in cosmetics. The EU and Northern Ireland limit face products to 0.3% retinol equivalent, and many UK products follow it. Tretinoin is prescription-only.",
+        "Hydroquinone is banned in UK cosmetics.",
+        "Kojic acid: no more than 1%, and only in face and hand products.",
+        "Lash tint: PPD no more than 2% after mixing (toluene-2,5-diamine 2%, or 3.6% as sulfate), hydrogen peroxide no more than 2%, professional use only, not under 16, with a 48-hour allergy alert test.",
+        "Brows: use only a product labelled for brows. The GB limits above are written for eyelash products.",
+        "Microneedling: keep needle depth under 1.5 mm. Needling combined with RF is expected to need medical oversight."
+      ],
+      "why": "<b>Why check the label:</b> the limit is on the product, and the responsible person named on the label must have a UK safety assessment for the way you use it. A product bought abroad may not meet these limits."
+    },
+    {
+      "title": "Scotland and Wales",
+      "items": [
+        "Working in Scotland or Wales: check the local licensing rules there."
+      ]
+    }
+  ],
+  "glossary": [
+    [
+      "licensing scheme",
+      "The planned national system in England under which a practitioner and the premises both need a licence from the local authority for certain non-surgical cosmetic procedures."
+    ],
+    [
+      "special treatment licence",
+      "A licence from a London borough for certain treatments at certain premises. Each borough sets its own list."
+    ]
+  ],
+  "sources": [
+    "Health and Care Act 2022, section 180, and the Department of Health and Social Care consultation response on licensing non-surgical cosmetic procedures in England (updated 7 August 2025)",
+    "Department of Health and Social Care consultation, Restrictions on the performance of high-risk cosmetic and wellbeing procedures in England (published 21 October 2026, closes 13 January 2027)",
+    "London Local Authorities Act 1991 and Local Government (Miscellaneous Provisions) Act 1982, as applied by local councils",
+    "Botulinum Toxin and Cosmetic Fillers (Children) Act 2021",
+    "Regulation 1223/2009 as it applies in Great Britain, Annexes II and III (salicylic acid, hydroquinone, tretinoin, kojic acid, PPD, toluene-2,5-diamine, hydrogen peroxide)",
+    "The book's UK regulation check of 9 December 2026 (research/uk-regulation-2026-12.md). Not legal advice. Needs professional checking"
+  ],
+  "status": "draft-unverified",
+  "reviewed": null
+}

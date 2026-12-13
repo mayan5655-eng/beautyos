@@ -1,0 +1,340 @@
+{
+  "id": "18-02-dry-manicure",
+  "chapter": 18,
+  "chapterTitle": "Manicure",
+  "number": "18.2",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Dry manicure",
+  "subtitle": "A manicure without water, before gel polish or regular polish. The plate stays dry, and the dead skin is softened with cuticle softener instead of a soak.",
+  "tags": [
+    "Depth: nail plate and dead skin only",
+    "35 minutes",
+    "All skin types",
+    "Before every polish"
+  ],
+  "what": {
+    "text": "You work on a completely dry nail. Cuticle softener softens the dead skin, you push back the [[nail fold]] and lift the [[cuticle]] off the plate without dipping the fingers in water.",
+    "why": "<b>Why it works:</b> the [[nail plate]] absorbs water and swells, and when it dries it shrinks under the coating. On a dry plate polish and gel stick better and lift less. (This is accepted professional knowledge, not tested in open research.)"
+  },
+  "suits": [
+    "A client having gel polish (protocol 19.1) or regular polish after the manicure",
+    "A client who is in a hurry or is not comfortable with water",
+    "Healthy natural nails",
+    "All skin tones",
+    "A client who is pregnant or breastfeeding, with good ventilation"
+  ],
+  "contra": {
+    "items": [
+      "Inflammation of the nail fold (red, hot, swollen, painful, perhaps pus): do not treat the finger, and refer her to her GP the same day (see 18.21)",
+      "A cut, open wound or bleeding crack on the fingers: do not work on the area until it has closed",
+      "A thick, yellow or grey, crumbling nail: no coating, separate tools, and refer her (see 18.19)",
+      "A wart on the finger or next to the nail: work around it and refer her (see 18.24)",
+      "Small, painful blisters on the fingertip: do not touch, and refer her to her GP",
+      "A new dark band in the nail, or a mark on the skin of the hand that has changed in shape, colour or size: do not treat over it, and refer her to her GP"
+    ],
+    "why": "<b>Why:</b> the cuticle and the nail fold are the seal that stops water and bacteria reaching the root of the nail. When the seal is injured or infected, manicure tools carry bacteria, fungi and warts from finger to finger and from client to client.",
+    "adapt": [
+      "Diabetes, weak sensation in the fingers or poor circulation: no nippers and no hot water, work in the stricter column",
+      "Blood-thinning medicines: the skin bleeds easily. No cutting, only a soft push with an orange stick",
+      "Very dry, cracked skin around the nail: a wet manicure (18.1) or an oil treatment (18.11) is better, because without water the skin will not soften enough",
+      "Pregnancy and breastfeeding: the manicure itself is fine. If you go on to gel, only with care, after a conversation and with good ventilation (see 19.1). Polish and remover without a strong smell if she has nausea"
+    ]
+  },
+  "adjust": {
+    "intro": "A manicure looks simple, but the nail fold is easily injured. Before anything else, decide which group the client belongs to by the [[Fitzpatrick scale]], the form and what you see when you check her hands. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Thin skin or skin that injures easily (older age, blood-thinning medicines), diabetes or weak sensation in the fingers, eczema or psoriasis on the hands, darker skin (Fitzpatrick IV–VI), pregnancy and breastfeeding.",
+      "m": "Healthy hands, fair to medium skin (Fitzpatrick II–III), no known sensitivity.",
+      "r": "Thick, dry skin around the nail and strong nails, in a regular client who has had manicures with no reaction."
+    },
+    "rows": [
+      [
+        "Cuticle softener",
+        "A small amount, a short time, remove it early",
+        "Following the manufacturer's instructions",
+        "Following the manufacturer's instructions"
+      ],
+      [
+        "Work on the cuticle",
+        "A soft push with an orange stick only",
+        "A push with a rounded cuticle pusher, and lifting dead skin off the plate",
+        "A push and thorough lifting of dead skin off the plate"
+      ],
+      [
+        "Nippers",
+        "None",
+        "Only dead skin that is already detached and hanging",
+        "Only detached dead skin, at the sides too"
+      ],
+      [
+        "Filing",
+        "A fine file, a little, in one direction",
+        "A fine file in one direction",
+        "A medium file to shorten, a fine one to finish"
+      ],
+      [
+        "Buffer",
+        "None, or one light pass",
+        "One or two passes",
+        "Up to two passes, only on prominent ridges"
+      ],
+      [
+        "Preparing for the coating",
+        "Removing oil only, no buffer",
+        "Removing oil and a light pass with the buffer",
+        "Removing oil and a light pass with the buffer"
+      ],
+      [
+        "Gap between treatments",
+        "3–4 weeks",
+        "2–3 weeks",
+        "2 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> thin skin and blood-thinning medicines bleed from any scratch. With diabetes a wound heals slowly and infects easily, and sometimes the client does not feel it. With eczema and psoriasis a small injury sets off a new flare in that spot. On darker skin a scratch next to the nail can leave a dark mark ([[PIH]]). In pregnancy good ventilation matters because of the fumes from polish and remover."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Check whether she has old gel on. If so, remove it following 19.2 and start the manicure only after removal."
+      ],
+      [
+        "Before you start",
+        "The client washes her hands and dries them well. No hand cream before the treatment."
+      ]
+    ],
+    "why": "<b>Why no cream:</b> cream leaves a greasy layer on the plate, and the coating does not stick to it."
+  },
+  "equipment": [
+    "A clean towel and disposable paper",
+    "Polish remover, lint-free pads",
+    "A new fine file and buffer, new orange sticks",
+    "A metal cuticle pusher and nippers after high-level disinfection",
+    "Cuticle softener (gel or liquid)",
+    "A clean dust brush",
+    "Cuticle oil to finish",
+    "Disposable gloves and sterile gauze"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask her to rest her hands on the towel, backs of the hands up, and check every finger in good light: the nail folds, the colour of the plate, thickness, lifting, wounds and warts.",
+      "why": "<b>Why:</b> the nail form asks about gel allergy, fungus, diabetes and wet work. Every answer changes the treatment, and a close check picks up what the client has not noticed.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "You see a red, swollen fold, a thick crumbling nail, a wart or a wound: stop and move to the right protocol in this chapter."
+    },
+    {
+      "title": "Preparing the station and hygiene",
+      "text": "Disinfect the work surface and lay out a clean towel and disposable paper. Wash your hands, and the client washes her hands at the basin. Metal tools come out of a closed container after [[high-level disinfection]]. Open a sterile pouch in front of the client and show her the date. A new file, buffer and orange stick.",
+      "why": "<b>Why:</b> under the hygiene specification this book follows (1.16), files, buffers and orange sticks are single-use, and nippers and scissors go through high-level disinfection between clients. That way fungi, warts and blood-borne viruses do not pass from client to client. The full detail is in 1.16.",
+      "check": "The surface is clean, the tools are ready within reach, and the single-use items are new.",
+      "stop": "A sterile pouch that is open, torn or undated, or whose indicator has not changed colour: do not use it."
+    },
+    {
+      "title": "Removing old polish",
+      "text": "Lay a pad soaked in remover on the nail, press for a few seconds and slide from the base to the tip in one movement. In the corners and along the sides, go over with an orange stick wrapped in cotton wool.",
+      "why": "<b>Why press and not rub:</b> pressing gives the remover time to dissolve the polish. Rubbing smears the colour onto the skin and dries out the fold.",
+      "check": "The plate is completely clean, at the sides and the tip too. Now you can see the real nail.",
+      "stop": "Under the polish there is green or yellow colour, or a lifted nail: stop and move to protocol 18.18, 18.19 or 18.20."
+    },
+    {
+      "title": "Shortening and shaping",
+      "text": "If the nail needs a lot taken off, cut first with nail clippers in a straight line. Hold the client's finger between your thumb and index finger, and hold the file at a slight angle under the [[free edge]]. File from the side towards the centre, in one direction, not back and forth.",
+      "why": "<b>Why in one direction:</b> filing back and forth separates the layers of the nail at the tip, and after a few days the tip peels.",
+      "check": "The shape is the same on all ten nails, and the edge is smooth when you run a finger over it.",
+      "stop": "The client feels heat or pain at the fingertip: stop filing that nail."
+    },
+    {
+      "title": "Cuticle softener",
+      "text": "Apply a small drop of cuticle softener to the base of 2–3 nails only, and wait as the manufacturer instructs. Not on the whole hand at once.",
+      "why": "<b>Why in small groups:</b> softener left on the skin for too long dries and irritates the fold. This way each nail gets exactly the same time.",
+      "check": "The dead skin looks soft and slightly raised from the plate.",
+      "stop": "Stinging or redness: wipe it off straight away with a damp pad."
+    },
+    {
+      "title": "Pushing back the skin",
+      "text": "Once the softener has worked for the manufacturer's time, hold a metal cuticle pusher with a rounded end like a pencil, almost flat on the plate, and push the skin back in small movements from the centre out to the sides. Do not press on the [[nail fold]] itself.",
+      "why": "<b>Why almost flat:</b> an upright tip digs into the plate and leaves a groove, or goes under the fold and opens the seal that protects the [[nail matrix]].",
+      "check": "The fold moves back easily, and you can see a thin, clear strip of dead skin on the plate.",
+      "stop": "The client feels stinging or pain, or the skin goes red: stop pushing."
+    },
+    {
+      "title": "Lifting dead skin off the plate",
+      "text": "With the bevelled end of the pusher (the side made for scraping, not cutting), or the tip of an orange stick, gently scrape the [[cuticle]] off the plate in short movements towards the tip of the nail. The dead skin comes off like a thin, clear film.",
+      "why": "<b>Why only from the plate:</b> the cuticle is dead skin stuck to the plate, and it is fine to remove it. The fold above it is live skin, and any cut in it opens a way in for infection.",
+      "check": "The plate is smooth and clean near the base, and the fold is whole and soft.",
+      "stop": "A spot of blood appears: stop, put on a glove, press with sterile gauze, and the tool goes for [[sterilisation]]."
+    },
+    {
+      "title": "Trimming hanging dead skin",
+      "text": "Only if there is a piece of dead skin that is already detached and hanging at the side of the nail. Hold the [[cuticle nippers]] with the blades parallel to the skin, take only the detached part and cut in one touch. Do not pull, and do not cut a continuous line around the nail.",
+      "why": "<b>Why not cut live skin:</b> a cut in the live fold is the shortest route to [[paronychia]], an infection of the nail fold. Skin that has been cut also thickens and comes back harder.",
+      "check": "The edge that is left is smooth, with no raised lip that will tear again.",
+      "stop": "The skin is not fully detached, or the client flinches: leave it and apply oil instead."
+    },
+    {
+      "title": "Cleaning off residue",
+      "text": "Wipe each nail with a damp pad and then a dry pad, and brush dust off the edges and sides.",
+      "why": "<b>Why:</b> softener residue and dust under the coating are the common cause of lifting in the first few days.",
+      "check": "The plate is clean and dry, with no dust in the corners."
+    },
+    {
+      "title": "Finishing or moving on to the coating",
+      "text": "If you are going on to gel polish: move to 19.1 with no oil. If it is regular polish: polish following the polish step in 18.1. If there is no polish: a drop of oil on each fold and hand cream.",
+      "why": "<b>Why no oil before gel:</b> oil on the plate stops the gel from bonding. Apply oil only at the end, over the finished coating.",
+      "check": "The client knows what the next step is, and the plate is ready for it."
+    },
+    {
+      "title": "After the client: tools and station",
+      "text": "Metal tools go into a container marked \"used\". Clean them with water, soap and a brush, rinse, dry with disposable paper, and pass them on for [[high-level disinfection]] following the hygiene specification (1.16). A tool that has had blood on it goes for [[sterilisation]] or in the bin. File, buffer and orange stick in the bin. Disinfect the surface.",
+      "why": "<b>Why clean first:</b> disinfectant does not get through skin residue and dirt. A tool that has not been cleaned is not really disinfected, even if it sat in the container.",
+      "check": "The tools are in a closed, clean container, the sterilisation log is up to date if tools were sterilised, and the station is ready for the next client."
+    }
+  ],
+  "after": {
+    "items": [
+      "Cuticle oil once or twice a day, especially before bed",
+      "Gloves for washing up and for cleaning with chemicals",
+      "Do not pull off dead skin: trim it with clean clippers or leave it for the next treatment",
+      "Cuticle oil only once the polish is dry or after the gel, not before",
+      "Redness or pain in the fold in the next two days: contact you straight away"
+    ],
+    "why": "<b>Why:</b> dry skin cracks, and a crack in the fold is an opening for bacteria. Pulling off skin also pulls live skin and opens a small wound you cannot see."
+  },
+  "doctor": "Refer her to her GP if you see: a red, hot, swollen and painful nail fold (the same day, or NHS 111 if she cannot be seen that day). Painful blisters on the fingertip. A thick, yellow or crumbling nail, or a nail that lifts for no clear reason. A new dark band in the nail, or a mark on the skin of the hand that has changed. A wound or redness that does not pass within 48 hours of the treatment.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "At every change of polish or gel, usually every 2–4 weeks."
+      ],
+      [
+        "Records you must keep",
+        "The state of the folds and the plate, which cuticle softener you used and for how long, and whether there was lifting last time."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> lifting that keeps coming back on the same nails shows what needs to change in the preparation."
+  },
+  "tip": "In a dry manicure, patience with the cuticle softener does the work. If the skin does not move when you push, wait a moment longer or add a drop; do not press harder.",
+  "glossary": [
+    [
+      "nail fold",
+      "The live skin that covers the base of the nail and its sides. It is the seal that protects the nail matrix, and you do not cut it."
+    ],
+    [
+      "cuticle",
+      "A thin, clear layer of dead skin that sticks to the nail plate near the base. This is what you lift and remove gently."
+    ],
+    [
+      "nail plate",
+      "The hard part of the nail, the part you put polish on."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury more easily leaves a dark mark."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after an injury to the skin or irritation. Common on darker skin and can last for months."
+    ],
+    [
+      "high-level disinfection",
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as nippers and scissors. Clean the tool before you disinfect it."
+    ],
+    [
+      "free edge",
+      "The part of the nail that sticks out beyond the fingertip. This is the part you shorten and shape."
+    ],
+    [
+      "nail matrix",
+      "The area under the fold where the nail is formed. Damage to it leaves a flaw that grows out with the nail for months."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria, viruses and spores, in an autoclave or a dry heat oven. Required for every tool that has penetrated the skin or had blood on it."
+    ],
+    [
+      "cuticle nippers",
+      "Small, sharp nippers for trimming dead skin that is already detached. Not for cutting live skin."
+    ],
+    [
+      "paronychia",
+      "Infection of the nail fold. Acute: red, swollen and painful within hours. Chronic: swelling that lasts for weeks and the cuticle disappears, mostly on hands that do wet work."
+    ]
+  ],
+  "purpose": "To prepare a clean, dry nail for the coating, with no water and no cutting of live skin.",
+  "sources": [
+    "Ministry of Health uniform specification for item 1.4a (Israel; non-medical body treatments, manicure and pedicure): hygiene, disinfection and sterilisation",
+    "Business Licensing Regulations (proper sanitary conditions for non-medical businesses treating the human body) (Israel, 1992)",
+    "DermNet: paronychia, acute and chronic",
+    "Gel polish and manicure equipment manufacturers' guidance (background research, no wording copied): do not cut live skin, work according to the manufacturer",
+    "General professional knowledge of manicure technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "35 minutes"
+    ],
+    [
+      "Depth",
+      "Nail plate and dead skin only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Fine, with good ventilation"
+    ],
+    [
+      "Frequency",
+      "At every polish change"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Softener on all ten nails at once",
+      "2–3 nails at a time, so the softener does not stay on too long."
+    ],
+    [
+      "Oil before the gel",
+      "Oil only at the end. It stops the gel from sticking."
+    ],
+    [
+      "Leaving dust in the corners",
+      "A brush, then a damp pad and a dry one on every nail."
+    ],
+    [
+      "Pressing hard when the skin does not move",
+      "Wait for the softener. Hard pressure injures the fold."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Today we work without water, so the gel sticks well and lasts longer.\""
+    ],
+    [
+      "During",
+      "\"What I am putting on now softens the dead skin. If it stings, tell me.\""
+    ],
+    [
+      "After",
+      "\"Oil on the base of the nail every evening, but only once the polish is completely dry.\""
+    ]
+  ]
+}

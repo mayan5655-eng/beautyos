@@ -1,0 +1,274 @@
+{
+  "id": "18-21-acute-paronychia-stop",
+  "chapter": 18,
+  "chapterTitle": "Manicure",
+  "number": "18.21",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Acute infection of the nail fold: stop and refer",
+  "subtitle": "A red, hot, swollen and painful nail fold that developed over hours or days: do not touch the finger, do not press and do not drain. Refer her to her GP the same day.",
+  "tags": [
+    "Depth: no treatment",
+    "10 minutes",
+    "All skin types",
+    "Once, referral the same day"
+  ],
+  "what": {
+    "text": "Acute [[paronychia]] is an infection of the fold that develops fast, usually after a small wound: cutting skin, pulling it off, biting or an aggressive manicure. The fold is red, swollen, hot and throbbing, and sometimes you can see pus under the skin. There is no cosmetic treatment here. There is stopping, explaining and referring.",
+    "why": "<b>Why you stop:</b> an acute infection can spread to the hand and the tendons if it is not treated. It needs a doctor, and sometimes treatment that only a doctor can give. Any pressure, draining or manicure tool makes it worse."
+  },
+  "suits": [
+    "Any client who arrives with a red, hot, swollen and painful fold",
+    "A client who tells you about throbbing pain in a finger after a manicure or pulling off skin",
+    "Also a client who came for a completely different treatment, when you see it"
+  ],
+  "contra": {
+    "items": [
+      "A manicure, polish, gel or any tool on the infected finger: no",
+      "Pressing, pricking or draining pus: never",
+      "Soaking, or a warm mask on the finger: no",
+      "Small, painful blisters on the fingertip: do not touch, it may be a viral infection, and refer her"
+    ],
+    "why": "<b>Why:</b> draining and opening skin are medical procedures. Pressing pushes the infection deeper. Warm water and tools carry bacteria to other fingers and to the station.",
+    "adapt": [
+      "Diabetes, a weak immune system, or pain spreading into the hand, red streaks on the hand, a fever: medical help straight away, do not wait",
+      "The other fingers are healthy: postpone the whole treatment, on the other hand too, until she has seen a doctor",
+      "Pregnancy and breastfeeding: the same. Stop and refer her"
+    ]
+  },
+  "adjust": {
+    "intro": "With an acute infection no column treats the finger. The columns only decide how urgent it is and what happens to the rest of the treatment. Decide by the form, the check and the [[Fitzpatrick scale]]. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Diabetes, a weak immune system, chemotherapy, spreading pain, red streaks, a fever, darker skin (Fitzpatrick IV–VI).",
+      "m": "An infection in one finger in a healthy client.",
+      "r": "There is no less strict column for an infection. Even in a completely healthy client you do not touch the finger."
+    },
+    "rows": [
+      [
+        "The infected finger",
+        "Do not touch",
+        "Do not touch",
+        "Do not touch"
+      ],
+      [
+        "The same hand",
+        "Do not treat",
+        "Do not treat",
+        "Do not treat"
+      ],
+      [
+        "The other hand",
+        "Postpone",
+        "Postpone",
+        "Postpone"
+      ],
+      [
+        "Referral",
+        "At once",
+        "The same day",
+        "The same day"
+      ],
+      [
+        "Back to treatment",
+        "After the medical treatment has finished, the infection has gone and the skin has closed",
+        "After the infection has gone and the skin has closed",
+        "After the infection has gone and the skin has closed"
+      ],
+      [
+        "Tools that touched it",
+        "Sterilisation or the bin",
+        "Sterilisation or the bin",
+        "Sterilisation or the bin"
+      ]
+    ],
+    "why": "<b>Why:</b> with diabetes, a weak immune system and chemotherapy an infection spreads fast and can be dangerous. On darker skin an infection can leave a dark mark ([[PIH]]) even after it has gone."
+  },
+  "prep": {
+    "cards": [
+      [
+        "On the phone",
+        "A client who mentions a red, painful finger before her appointment: refer her to her GP and postpone the appointment, without waiting for her to come in."
+      ],
+      [
+        "At the station",
+        "If you only see it once she is already sitting down: stop before you touch any tool."
+      ]
+    ],
+    "why": "<b>Why on the phone:</b> every hour matters, and coming to the station only delays the doctor."
+  },
+  "equipment": [
+    "Disposable gloves",
+    "A phone for records (with consent)",
+    "A printed referral sheet",
+    "Surface disinfectant"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "If you see a red, swollen fold before the forms, do not wait for them: ask since when, whether it hurts or throbs, whether there was cutting or biting, whether she has a fever, and whether she has diabetes.",
+      "why": "<b>Why:</b> with an acute infection every hour matters. These answers decide how fast you refer her, and they go on the referral sheet.",
+      "check": "You know since when, how much it hurts, and whether she has diabetes or a fever.",
+      "stop": "Red streaks, a fever or pain in the hand: refer her straight away."
+    },
+    {
+      "title": "Stop",
+      "text": "Do not open a tool kit. Put on gloves, and look without touching: redness, swelling, pus under the skin, red streaks towards the hand.",
+      "why": "<b>Why without touching:</b> any touch hurts her, and pressure can push the infection deeper.",
+      "check": "You know which fingers are involved and whether there are signs of spreading.",
+      "stop": "Red streaks, pain in the hand or a fever: refer her straight away, not in a few hours."
+    },
+    {
+      "title": "Records",
+      "text": "Photograph it with consent and record: which finger, what you see, since when (as she tells it), and what happened before (a manicure, cutting, biting).",
+      "why": "<b>Why:</b> if the infection started after a treatment, with you or somewhere else, the record matters to her and to you.",
+      "check": "There is a photo and a record."
+    },
+    {
+      "title": "Explaining without frightening her",
+      "text": "Say it in plain words: the finger looks infected, it needs a doctor today, and there is no manicure until it has gone. Do not name a medicine and do not recommend an ointment.",
+      "why": "<b>Why no medicine recommendation:</b> choosing a treatment for an infection is a doctor's decision. Your recommendation could delay it.",
+      "check": "The client understands that she needs a doctor today."
+    },
+    {
+      "title": "Where to send her",
+      "text": "A referral sheet: what you saw and when. Her GP the same day, and if she cannot get an appointment, NHS 111. Spreading redness, red streaks, a fever or pain in the hand: the same day without fail, through her GP or NHS 111. If she feels very unwell: A&E or call 999.",
+      "why": "<b>Why the same day:</b> an acute infection can spread to the hand and the tendons. Early treatment is shorter and simpler.",
+      "check": "The client knows where she is going now."
+    },
+    {
+      "title": "Station and tools",
+      "text": "Disinfect the surface where the hand rested. If any tool touched the finger, it goes for [[sterilisation]] or in the bin. Change your gloves and wash your hands.",
+      "why": "<b>Why:</b> under the hygiene specification this book follows (1.16), a tool that has touched diseased skin or body fluids is sterilised or thrown away.",
+      "check": "The surface is disinfected and no used tool is left out."
+    },
+    {
+      "title": "Arranging a follow-up",
+      "text": "Ask her to let you know what the doctor said. Book a new appointment only once the infection has gone and the skin has closed.",
+      "why": "<b>Why:</b> a manicure on a fold that is still healing opens it again.",
+      "check": "There is a date for a follow-up call, not for a treatment."
+    }
+  ],
+  "after": {
+    "items": [
+      "See her GP today",
+      "Do not press, prick or try to drain it at home",
+      "No polish, and no manicure until the infection has gone and the skin has closed",
+      "Red streaks, a fever or spreading pain: get urgent help straight away through NHS 111, or A&E or 999 if she feels very unwell",
+      "Once it has gone: do not cut or pull off skin, use oil instead"
+    ],
+    "why": "<b>Why:</b> an acute infection heals quickly with the right treatment, and spreads when you try to treat it yourself."
+  },
+  "doctor": "Always refer her to her GP, the same day, or NHS 111 if she cannot be seen that day. Without waiting, if there are red streaks on the hand, spreading redness, pain spreading into the hand, a fever, diabetes, a weak immune system or chemotherapy. If she feels very unwell: A&E or call 999. Painful blisters on the fingertip also go to her GP.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "No course. Return to manicure only once the infection has gone and the skin has closed, and then a gentle manicure with no [[cuticle nippers]] on that finger."
+      ],
+      [
+        "Records you must keep",
+        "A photo, a description, what came before the infection, the time of the referral and where to, and what the client told you afterwards."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> the record shows that you recognised it, stopped and referred her in time."
+  },
+  "tip": "If the infection appeared after a treatment with you, do not get defensive. Record it, refer her, and phone the next day to ask how she is. Then honestly review the nippers step and the sterilisation at your station.",
+  "glossary": [
+    [
+      "pus",
+      "A yellowish or white fluid that builds up in an infection. Do not press it or drain it. That is medical treatment."
+    ],
+    [
+      "paronychia",
+      "Infection of the nail fold. Acute: red, swollen and painful within hours. Chronic: swelling that lasts for weeks and the cuticle disappears, mostly on hands that do wet work."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury more easily leaves a dark mark."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after an injury to the skin or irritation. Common on darker skin and can last for months."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria, viruses and spores, in an autoclave or a dry heat oven. Required for every tool that has penetrated the skin or had blood on it."
+    ],
+    [
+      "cuticle nippers",
+      "Small, sharp nippers for trimming dead skin that is already detached. Not for cutting live skin."
+    ]
+  ],
+  "purpose": "To recognise an acute infection of the fold, stop any treatment on the finger and refer her to her GP the same day.",
+  "sources": [
+    "DermNet: paronychia, acute and chronic",
+    "Case report of nail fold infection and nail shedding after an e-file manicure that removed all the skin (PMID 36407651, abstract)",
+    "Ministry of Health uniform specification for item 1.4a (Israel; non-medical body treatments, manicure and pedicure): hygiene, disinfection and sterilisation",
+    "Business Licensing Regulations (proper sanitary conditions for non-medical businesses treating the human body) (Israel, 1992)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "10 minutes"
+    ],
+    [
+      "Depth",
+      "No treatment"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "The same procedure: stop and refer"
+    ],
+    [
+      "Frequency",
+      "Once, referral the same day"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Pressing to get the pus out",
+      "Never. It is medical, and pressing makes it worse."
+    ],
+    [
+      "Recommending an ointment from the pharmacy",
+      "Refer her to her GP. The doctor decides on the treatment."
+    ],
+    [
+      "Doing a manicure on the rest of the hand",
+      "The hand with the infection is not treated at all."
+    ],
+    [
+      "Soaking in warm water to ease it",
+      "The finger is not treated, not even with water."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Before I touch anything, I can see this finger is red and swollen. Does it hurt? Since when?\""
+    ],
+    [
+      "During",
+      "\"This looks like an infection, and it needs a doctor today. I am not doing a manicure on it, so as not to make it worse.\""
+    ],
+    [
+      "After",
+      "\"Here is a sheet for the doctor. If red streaks appear or you get a fever, call NHS 111 straight away, and if you feel very unwell, 999. Let me know how you get on, and we will book in once it has gone.\""
+    ]
+  ]
+}

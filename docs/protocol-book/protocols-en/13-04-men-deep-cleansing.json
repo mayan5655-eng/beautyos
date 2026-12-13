@@ -1,0 +1,278 @@
+{
+  "id": "13-04-men-deep-cleansing",
+  "chapter": 13,
+  "chapterTitle": "Special client groups",
+  "number": "13.4",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Deep cleansing facial for men",
+  "subtitle": "A cleansing treatment for oily, congested male skin that takes shaving and the beard into account. The same structure as the classic facial (3.1), with changes to the direction of work, the heat and the products.",
+  "tags": [
+    "Depth: skin surface only",
+    "60 minutes",
+    "Oily and combination skin",
+    "Once a month"
+  ],
+  "what": {
+    "text": "Male skin is thicker and produces more oil, so it usually has more [[comedones]] and visible pores. The treatment includes a double cleanse, softening with heat, extractions, a mask and moisture, and in the beard area you work in the direction of hair growth.",
+    "why": "<b>Why the changes:</b> shaving leaves tiny scratches you cannot see, and skin shaved that morning stings from products and heat. In a beard the hairs hide the skin, and working against the direction of growth pulls the hairs and irritates the follicles."
+  },
+  "suits": [
+    "A man with oily or combination skin, blackheads and visible pores",
+    "A man coming for a facial for the first time",
+    "Skin with a full or partial beard",
+    "All skin tones, including darker skin ([[Fitzpatrick scale]] IV–VI)"
+  ],
+  "contra": {
+    "items": [
+      "An active herpes sore, an infection, an open wound or an unexplained rash: postpone and refer him to a doctor",
+      "Painful lumps ([[cysts]]) or acne that leaves scars: no extractions, and refer him to a dermatologist",
+      "Many inflamed follicles in the beard area, with pus and pain: do not treat the area, and refer him",
+      "A mole or spot that has changed: do not touch it, and refer him to a doctor"
+    ],
+    "why": "<b>Why:</b> extractions and massage open the skin and move bacteria around. With infected follicles this spreads the infection over the whole beard area.",
+    "adapt": [
+      "Shaved this morning: no gommage and no active product on the shaved area, only gentle cleansing",
+      "Shaving bumps and ingrown hairs: see 13.5",
+      "[[isotretinoin]] (e.g. Roaccutane) tablets for acne now or in the last six months: no exfoliation and no extractions",
+      "Darker or sensitive skin, or rosacea: in the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "Male skin is usually more resilient, but here too some skin needs care. Decide on the group by the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), a tendency to shaving bumps or marks, sensitive skin or [[rosacea]], shaved that morning.",
+      "m": "Fair to medium skin (Fitzpatrick II–III), oily or combination.",
+      "r": "Thick, oily skin with a lot of blackheads that has already had a cleansing facial with no unusual reaction."
+    },
+    "rows": [
+      [
+        "Steam or heat",
+        "A short lukewarm towel, no steam",
+        "Steam from a distance, for a short time",
+        "Steam as needed"
+      ],
+      [
+        "Exfoliation in the treatment",
+        "A gentle enzyme exfoliant, not on skin shaved today",
+        "Gommage or enzyme exfoliant",
+        "Gommage or enzyme exfoliant"
+      ],
+      [
+        "Extractions",
+        "A few, ripe blackheads only",
+        "Only what comes out with gentle pressure",
+        "Thorough, up to 2 attempts per pore"
+      ],
+      [
+        "Extraction time",
+        "Up to 5 minutes",
+        "Up to 10 minutes",
+        "Up to 15 minutes"
+      ],
+      [
+        "Mask",
+        "Calming",
+        "Clay on the oily areas",
+        "Clay or purifying"
+      ],
+      [
+        "Interval between treatments",
+        "4–6 weeks",
+        "4 weeks",
+        "3–4 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> on darker skin and in the beard area, irritation leaves a mark ([[PIH]]) and shaving bumps. Skin shaved today has already been rubbed, so you do not add another round of rubbing."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask him not to shave on the morning of the treatment. Better to shave the evening before, or the day after the treatment."
+      ],
+      [
+        "Before you start",
+        "Ask how he shaves (razor or electric shaver), how often, and whether he gets spots after shaving."
+      ]
+    ],
+    "why": "<b>Why not shave in the morning:</b> shaving leaves tiny scratches, and products and heat on them sting and irritate."
+  },
+  "equipment": [
+    "A gel cleanser for oily skin and an oil cleanser to remove sunscreen",
+    "A gommage or enzyme exfoliant",
+    "A magnifying lamp",
+    "A steamer or hot towels",
+    "Gloves, gauze and a skin antiseptic",
+    "A clay mask and a calming mask",
+    "A light moisturiser and sunscreen"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment"
+  ],
+  "steps": [
+    {
+      "title": "Talk and forms",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. At a first treatment, complete the {{form:skin-assessment}}. Ask about shaving, medicines and what he applies at home.",
+      "why": "<b>Why ask about home:</b> many men wash their face with body soap. It dries and irritates, and the skin responds with more oil.",
+      "check": "Nothing on the \"when not to treat\" list applies.",
+      "stop": "Many inflamed follicles, cysts or an unexplained rash."
+    },
+    {
+      "title": "Double cleanse",
+      "text": "An oil cleanser to remove sunscreen and oil, then a gel cleanser. In the beard area work in the direction of hair growth, with your fingers and no sponge.",
+      "why": "<b>Why in the direction of growth:</b> against it, the hairs are pulled and the follicles are irritated.",
+      "check": "The face is clean, including the beard line and the neck."
+    },
+    {
+      "title": "Assessment under the lamp",
+      "text": "Look at the nose, forehead, chin and neck. In the beard, part the hairs with your fingers and look at the skin underneath.",
+      "why": "<b>Why under the beard:</b> dryness, flakes and inflamed follicles that cannot be seen from outside hide there. For care of the skin under the beard: 13.8.",
+      "check": "Skin type, blockages, shaving bumps.",
+      "stop": "A spot that has changed, or many inflamed follicles."
+    },
+    {
+      "title": "Exfoliation and heat",
+      "text": "Exfoliation as in the table, only on skin not shaved today. Then steam or a hot towel.",
+      "why": "<b>Why exfoliate first:</b> removing the dead cells softens the pore openings, and extractions are easier.",
+      "check": "The skin is soft.",
+      "stop": "Burning: remove with lukewarm water."
+    },
+    {
+      "title": "Extractions",
+      "text": "Gloves and gauze, gentle pressure from both sides of the pore. The nose and chin usually have the most. In the beard area, do not extract a spot around a hair.",
+      "why": "<b>Why not around a hair:</b> a spot with a hair in the middle is usually an ingrown hair or an inflamed follicle, and squeezing spreads the inflammation.",
+      "check": "The blockage comes out whole.",
+      "stop": "Two attempts, blood or pain: leave it."
+    },
+    {
+      "title": "Antiseptic and mask",
+      "text": "A gentle antiseptic, and a mask as in the table. Clay only on the oily areas, not inside the beard.",
+      "why": "<b>Why not in the beard:</b> clay dries between the hairs, is hard to remove and pulls the hairs.",
+      "check": "The mask is on bare skin only, not in the beard."
+    },
+    {
+      "title": "Moisture and protection",
+      "text": "A light moisturiser and sunscreen. Explain a short routine to him: a face cleanser (not body soap), moisturiser, sunscreen. For a shortened routine for a busy man: 13.6.",
+      "why": "<b>Why moisture for oily skin too:</b> oily skin that is dried out by soap responds with more oil. Light moisture balances it.",
+      "check": "The skin is calm and the client knows what to do at home."
+    }
+  ],
+  "after": {
+    "items": [
+      "No shaving today. The next shave is tomorrow, with a new blade",
+      "No sauna, swimming pool or hard workout until tomorrow",
+      "There may be a spot or two in the next few days. Do not squeeze",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why no shaving today:</b> after extractions the skin is open and sensitive. A blade on it irritates and causes spots and stinging."
+  },
+  "doctor": "Refer him to a doctor if there are painful lumps ([[cysts]]) or scars, inflamed follicles with pus that do not clear, a spot that has changed in colour, shape or size, or a rash and swelling that do not pass within 48 hours.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Once a month. For very oily skin, every 3–4 weeks."
+      ],
+      [
+        "Records you must keep",
+        "How he shaves, what you saw on the skin, how long the extractions took and how the skin reacted. A photo in the same lighting, only with written consent."
+      ]
+    ],
+    "why": "<b>Why record shaving:</b> if shaving bumps appear, the cause is usually the shaving method, and you will need to know what changed."
+  },
+  "tip": "Many men do not come back because they did not understand what was done to them. At the end of the treatment, show him his nose and chin in the mirror, and give him three products with simple names. What is clear to him, he does.",
+  "glossary": [
+    [
+      "comedones",
+      "Blocked pores. A blackhead is an open blockage that has darkened as it oxidises in the air. A whitehead is a closed blockage under the skin."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and tends to get marks after irritation."
+    ],
+    [
+      "rosacea",
+      "A chronic skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ],
+    [
+      "cysts",
+      "Deep, painful lumps under the skin in severe acne. Do not squeeze them. They are for a dermatologist to treat."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "A prescription medicine for severe acne. It thins the skin and slows healing, even six months after stopping it."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."
+    ]
+  ],
+  "purpose": "To deep-cleanse oily, congested male skin without irritating the shaving and beard area.",
+  "sources": [
+    "A review of male skin: thicker skin, more oil, shaving and moisture (abstract, 22913441), and hygiene guidance for shaving with acne (Vidal)",
+    "The building blocks of a facial: double cleanse, steam, extractions and hygiene according to the uniform specification (background research for chapter 3)",
+    "The structure of facials for special client groups in the protocols of professional skincare brands (background research, no wording copied)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "60 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Oily and combination. Sensitive: in the stricter column"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Not relevant (a treatment for men)"
+    ],
+    [
+      "Frequency",
+      "Once a month"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Gommage on skin shaved this morning",
+      "On an area shaved today: no exfoliation at all, only gentle cleansing."
+    ],
+    [
+      "Squeezing a spot with a hair in the middle",
+      "It is an ingrown hair. See 13.5."
+    ],
+    [
+      "Clay inside the beard",
+      "Clay on bare skin only."
+    ],
+    [
+      "A six-product routine",
+      "Three products, with simple names."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"We are going to do a deep cleanse. During the extractions you will feel a little pressure. If anything is uncomfortable, tell me.\""
+    ],
+    [
+      "During",
+      "\"In the beard area I work in the direction of the hair, so as not to irritate it.\""
+    ],
+    [
+      "After",
+      "\"No shaving today. At home: a face cleanser, not soap, moisturiser, and sunscreen in the morning.\""
+    ]
+  ]
+}

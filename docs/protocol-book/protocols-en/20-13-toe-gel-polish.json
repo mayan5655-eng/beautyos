@@ -1,0 +1,287 @@
+{
+  "id": "20-13-toe-gel-polish",
+  "chapter": 20,
+  "chapterTitle": "Pedicure (cosmetic only, with podiatrist referrals)",
+  "number": "20.13",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Gel polish on the toes",
+  "subtitle": "Gel polish on healthy toenails: dry preparation, thin coats that do not touch the skin, and full curing of every toe in the lamp made for that system. A nail that may have fungus is not coated.",
+  "tags": [
+    "Depth: nail plate only",
+    "60 minutes",
+    "All skin types",
+    "Every 4–6 weeks"
+  ],
+  "what": {
+    "text": "Gel polish is polish that hardens in a [[curing lamp]]. On the toes you work after a dry pedicure (20.2), apply thin coats, leave a clean line next to the skin, and cure every coat completely. Toes are harder to fit under the lamp than fingers, so pay attention to the position.",
+    "why": "<b>Why it works:</b> fully cured gel is hard-wearing and glossy for weeks. But gel that has not fully cured leaves liquid [[acrylates]] (HEMA and similar), and repeated contact of these with the skin is the main cause of gel allergy, which lasts for life."
+  },
+  "suits": [
+    "Healthy toenails, before summer, a holiday or an event",
+    "A client whose ordinary polish does not last on her toes",
+    "All skin tones",
+    "A client who is pregnant or breastfeeding, only after a conversation and with good ventilation"
+  ],
+  "contra": {
+    "items": [
+      "A thick, yellow, crumbling or lifted nail ([[onychomycosis]]): do not coat it. Refer her (see 18.19)",
+      "A red, painful side of the nail, or a wound next to the nail: do not coat it, and refer her to her GP or an HCPC-registered [[podiatrist]] (see 20.14)",
+      "A known allergy to gel or acrylic, or itching and swelling after gel in the past: no gel (see 19.20)",
+      "A green nail or an odd colour under old gel: remove it and refer her (see 18.20)"
+    ],
+    "why": "<b>Why:</b> gel seals the nail. Under it fungus and bacteria go on growing out of sight, and on the toes, in a warm shoe, this happens faster. Gel allergy only gets stronger with every exposure.",
+    "adapt": [
+      "Diabetes or reduced sensation: gel only on a healthy nail, removing the shine with one gentle pass only, no e-file, and a check at every visit following 20.8",
+      "A thin nail, or one worn down by previous gel: a break and rehab (see 19.17)",
+      "Pregnancy and breastfeeding: only with care and after a conversation. Good ventilation in the room, and nothing with a strong smell if she has nausea"
+    ]
+  },
+  "adjust": {
+    "intro": "With gel the adjustment is how much you prepare the plate and how long the gel stays on. Curing time always follows the manufacturer and the lamp of that system. Decide the group by the forms, the nail check and the [[Fitzpatrick scale]] of the skin around the nails. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "A thin nail, sensitive skin around the nail, diabetes, pregnancy, a first gel.",
+      "m": "Healthy nails of normal thickness that have had gel before with no reaction.",
+      "r": "Healthy, strong nails on a regular gel client."
+    },
+    "rows": [
+      [
+        "Preparing the plate",
+        "Removing the shine with a gentle buffer, one pass",
+        "Gently removing the shine",
+        "Gently removing the shine"
+      ],
+      [
+        "Work on the cuticle",
+        "A push with an orange stick only",
+        "A push and lifting dead skin",
+        "A push and lifting dead skin"
+      ],
+      [
+        "Coats",
+        "Base and one thin colour coat",
+        "Base, two colour coats and top coat",
+        "Base, two colour coats and top coat"
+      ],
+      [
+        "Curing",
+        "Following the manufacturer, each toe separately",
+        "Following the manufacturer",
+        "Following the manufacturer"
+      ],
+      [
+        "How long the gel stays on",
+        "Up to 3–4 weeks",
+        "Up to 4–6 weeks",
+        "Up to 6 weeks"
+      ],
+      [
+        "Removal",
+        "Soak-off only",
+        "Soak-off",
+        "Soak-off or with an e-file following 19.3"
+      ]
+    ],
+    "why": "<b>Why:</b> every preparation of the plate takes a thin layer off it. On a thin nail, and with diabetes where any injury is more dangerous, prepare very little. Gel that stays on for a long time hides changes in the nail."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her to come in flip-flops, and ask whether she has old gel on. Remove old gel following 19.2 first."
+      ],
+      [
+        "Before you start",
+        "The consultation form and the nail section, with the question about reactions to gel. Check that the lamp matches the system (see 19.19)."
+      ]
+    ],
+    "why": "<b>Why flip-flops:</b> a closed shoe presses on the gel in the first days and can crack it at the tip."
+  },
+  "equipment": [
+    "Equipment for a dry pedicure (20.2)",
+    "One gel system: base, colour and top coat, with the [[curing lamp]] the manufacturer made for it",
+    "A new gentle buffer, nail plate cleanser, lint-free pads",
+    "Disposable toe separators, new orange sticks",
+    "Nitrile gloves, extraction or good ventilation at the station",
+    "Cuticle oil"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the feet",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask again whether she has ever had itching, swelling or a rash after gel. The client sits in the chair with her feet resting on a clean towel on the footrest. In good light check the top and bottom of the foot, the heel, between all the toes (part them gently with your fingers), every nail, and the leg up to the knee. Look closely at the colour and thickness of every plate, and at the plate under old gel once it has been removed.",
+      "why": "<b>Why check before anything else:</b> a small wound, crack or peeling between the toes is easy to miss once the work has started. What you find now decides whether you treat, how, or whether you refer.",
+      "check": "The forms are complete and signed. There is no wound, bleeding crack, open blister, white peeling between the toes, thick or discoloured nail, red side of a nail, or shaving cuts on the leg.",
+      "stop": "You find something on the \"when not to treat\" list: do not start. Explain to the client what you saw and who to see, and write it on her record card."
+    },
+    {
+      "title": "Dry pedicure",
+      "text": "Carry out a dry pedicure following 20.2: no soak, cutting straight across, pushing back the cuticle and smoothing hard skin. The plate stays dry.",
+      "why": "<b>Why dry:</b> a plate that has absorbed water swells and then shrinks, and the gel lifts off it. On the toes the shoe presses too, so adhesion matters even more.",
+      "check": "The plates are dry, clean and short."
+    },
+    {
+      "title": "Preparing the plate",
+      "text": "A gentle buffer, one or two passes along the plate, only to take off the shine. Brush away the dust and wipe with nail plate cleanser on a lint-free pad. From now on do not touch the plate with your fingers.",
+      "why": "<b>Why only the shine:</b> deep buffing thins the nail for months. For the gel to stick, a matt surface free of grease is enough.",
+      "check": "The plate is evenly matt, with no clear or thin area.",
+      "stop": "The client feels heat from the buffer, or the plate is thin: stop."
+    },
+    {
+      "title": "Position under the lamp",
+      "text": "Toe separators between the toes. The client rests her foot flat on a towel, and the lamp sits over the toes so that every nail is inside it and not at the edge. A big toe that does not fit in with the rest: cure it separately, with the lamp tilted towards it.",
+      "why": "<b>Why this matters on the toes:</b> toes are short and rounded, and the little toe hides at the side. A nail at the edge of the lamp or in shadow gets less light, and is left with uncured gel under the top layer.",
+      "check": "Every nail can be seen inside the lamp when you look from the side."
+    },
+    {
+      "title": "Base and thin colour coats",
+      "text": "A thin base coat: a small drop in the centre, drawn towards the base without touching the skin, then to the sides and the tip. Leave a thin, clean line next to the skin. Seal the tip with a stroke along the edge. Cure following the manufacturer. Then thin colour coats in the same way, curing after each coat.",
+      "why": "<b>Why a clean line and a thin coat:</b> gel that touches the skin cures on it and stays in contact, and that is the route to allergy. A thick coat does not cure right through at the bottom.",
+      "check": "The coats are thin and even, and there is no gel on the skin.",
+      "stop": "Gel has touched the skin: clean it off with an orange stick before curing. It has already cured on the skin: do not go on with that nail until it has been removed."
+    },
+    {
+      "title": "Top coat and cleansing",
+      "text": "A top coat, fully cured following the manufacturer. If the system leaves a sticky layer, wipe it off with cleanser on a pad, a separate pad for each nail. Oil on the cuticles.",
+      "why": "<b>Why a separate pad:</b> the sticky layer is uncured gel. One pad for all the nails smears it onto the skin around them.",
+      "check": "The nails are hard, glossy and not sticky.",
+      "stop": "The client feels strong heat or burning in the lamp: take the foot out for a few seconds and put it back. This happens with a coat that is too thick."
+    },
+    {
+      "title": "After the client: tools and station",
+      "text": "Metal tools go into a closed container marked \"used\". Then clean them with water, soap and a brush, rinse, dry with disposable paper, and pass them on for [[high-level disinfection]] or [[sterilisation]] according to the kind of contact. File, buffer, pads, orange stick and toe separators go in the bin, or are given to the client. Change gloves that have touched gel.",
+      "why": "<b>Why clean first:</b> disinfectant does not get through skin residue. A tool that has not been cleaned is not really disinfected, even if it sat in the container. A tool that has had blood on it goes for sterilisation in every case.",
+      "check": "The used tools are in the closed container, and the station is ready for the next client."
+    }
+  ],
+  "after": {
+    "items": [
+      "Flip-flops or open shoes on the first day",
+      "Do not peel or pull off the gel. Removal only with you",
+      "Come back for removal or a change by the time given in the table",
+      "Itching, swelling or a rash around the nails, or anywhere else: contact you straight away"
+    ],
+    "why": "<b>Why:</b> peeling pulls layers of the nail away with it. Gel left on for months hides fungus and changes. Itching after gel can be the start of an allergy."
+  },
+  "doctor": "Refer her to her GP if you see: itching, swelling or a rash around the nail, on the fingers or on the face after gel (a possible allergy, see 19.20). A green, yellow or lifted nail under the gel. A red, painful side of the nail. A thick or crumbling nail.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "A change or removal by the time given in the table, and every few times a short break to check the nail."
+      ],
+      [
+        "Records you must keep",
+        "The name of the system and the lamp, the number of coats, the state of the plate beforehand, and any reaction."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> if an allergy appears, you will need to know exactly which system and which coats were used."
+  },
+  "tip": "After the final cure, look at every toe from the side in strong light. Gel that has not cured under the top layer shows as a wrinkle or a small ripple. Better to catch it now than to discover an allergy in six months.",
+  "glossary": [
+    [
+      "curing lamp",
+      "A UV or LED lamp that hardens gel. Every gel system cures properly only in the lamp the manufacturer made for it."
+    ],
+    [
+      "acrylates",
+      "The substances in gel that harden in the lamp. Gel that has not fully cured stays partly liquid, and its contact with the skin can cause an allergy that lasts for life."
+    ],
+    [
+      "onychomycosis",
+      "A fungal infection of the nail: thick, yellow, white or grey, crumbling or lifting, usually on the big toe. It is contagious. A beauty therapist does not diagnose it, treat it or coat it."
+    ],
+    [
+      "podiatrist",
+      "A health professional registered with the Health and Care Professions Council (HCPC) who treats problems of the foot: corns, ingrown toenails, fungal infection, wounds and the diabetic foot. In the UK \"podiatrist\" and \"chiropodist\" are protected titles. A beauty therapist never presents herself as either."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin hard rubbing or a scratch more easily leaves a dark mark."
+    ],
+    [
+      "high-level disinfection",
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as toenail clippers and pushers. Clean the tool with soap, water and a brush before you disinfect it."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria, viruses and spores, in an autoclave or a dry heat oven. Required for every tool that has penetrated the skin or had blood on it. The tools are packed in a pouch with a date and a colour indicator."
+    ]
+  ],
+  "purpose": "To coat healthy toenails in gel polish that lasts for weeks, with no gel on the skin and full curing of every toe.",
+  "sources": [
+    "Reviews of acrylate allergy from gel (PMC13217139, PMC12539760): full curing, no contact with the skin",
+    "NHS and DermNet: nail fungus, risk groups, and people with diabetes seeing a doctor",
+    "Ministry of Health uniform specification for item 1.4a (Israel; manicure and pedicure): foot baths, disposable liners, disinfection and sterilisation",
+    "Health and Safety Authority (Ireland): contagious infections in nail services, gloves and dust",
+    "General professional knowledge of pedicure technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "60 minutes"
+    ],
+    [
+      "Depth",
+      "Nail plate only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "With care, after a conversation"
+    ],
+    [
+      "Frequency",
+      "Every 4–6 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Soaking before gel",
+      "A dry pedicure. A waterlogged plate lifts."
+    ],
+    [
+      "Curing the whole foot together with the big toe at the edge of the lamp",
+      "Every nail inside the lamp, and the big toe separately if needed."
+    ],
+    [
+      "A thick coat to save on coats",
+      "Thin coats. A thick one does not cure at the bottom."
+    ],
+    [
+      "Coating a yellow, thick nail",
+      "Do not coat it. Refer her."
+    ],
+    [
+      "A lamp from another system",
+      "Each system with the lamp the manufacturer made for it."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"We will prepare without water, so the gel lasts. Keep your foot flat and still under the lamp.\""
+    ],
+    [
+      "During",
+      "\"If it gets very hot in the lamp, take your foot out for a moment and tell me.\""
+    ],
+    [
+      "After",
+      "\"Flip-flops today. Do not peel it, and if anything itches around the nail, message me straight away.\""
+    ]
+  ]
+}

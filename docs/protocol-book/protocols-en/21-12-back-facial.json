@@ -1,0 +1,284 @@
+{
+  "id": "21-12-back-facial",
+  "chapter": 21,
+  "chapterTitle": "Body: exfoliation, wraps, back treatments and body acne",
+  "number": "21.12",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Back facial",
+  "subtitle": "A deep-cleansing treatment for a congested back, following the same logic as a facial: cleanse, gentle exfoliation, softening, extraction of open [[comedones]] only, mask and moisturiser.",
+  "tags": [
+    "Depth: the skin surface only",
+    "60 minutes",
+    "Oily or congested skin",
+    "Every 3–4 weeks"
+  ],
+  "what": {
+    "text": "The back gets what the face gets in a deep-cleansing facial: cleansing, a gentle exfoliation, softening with gentle warmth, extraction of blackheads only, an absorbing mask and moisturiser. The client lies on her front, and the whole back is in front of you.",
+    "why": "<b>Why it works:</b> the back has many oil glands, and the skin is thick. The client cannot reach it herself, so blockages build up. A professional cleanse reaches the places she cannot. Closed whiteheads and inflamed spots are not extracted, because pressing on them on the back leaves marks and scars."
+  },
+  "suits": [
+    "A back with blackheads and blocked pores",
+    "Before an event in an open-backed dress",
+    "Sportswomen and anyone who sweats a lot",
+    "Fitzpatrick I–VI, with few extractions on darker skin",
+    "Mild congestion only. Inflamed acne on the back: 21.13"
+  ],
+  "contra": {
+    "items": [
+      "Deep, painful lumps, scars that are forming, or widespread acne on the back and chest: moderate or severe acne. Refer her to her GP or a dermatologist",
+      "Small bumps, all the same size, that itch and have no blackheads: suspected [[yeast folliculitis (Malassezia)]]. Refer her to her GP",
+      "[[isotretinoin (e.g. Roaccutane)]] tablets (tablets for acne) now or in the last six months: no exfoliation and no extractions",
+      "An infection, an open wound, sunburn or an unexplained rash on the area",
+      "A mole or spot that has changed: do not touch it, and refer her to her GP"
+    ],
+    "why": "<b>Why:</b> deep acne on the back leaves scars that do not go away, and yeast folliculitis does not respond to acne treatments at all. Both need a doctor. Pressing on inflamed skin spreads the inflammation.",
+    "adapt": [
+      "Pregnancy and breastfeeding: only after a conversation. No acid and no steam, gommage or enzyme only, and in pregnancy lying on her side or sitting",
+      "Darker skin: few extractions, only ripe blackheads, because pressure leaves a mark ([[PIH]])",
+      "A hairy back: discuss hair removal separately, not on the same day"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide on the group by the [[Fitzpatrick scale]] and by how inflamed the back is. When in doubt, the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), marks left by spots, sensitive skin, pregnancy, a first treatment.",
+      "m": "Fitzpatrick II–III, blackheads without much inflammation.",
+      "r": "Thick, oily skin with many blackheads, that has already had a back facial with no reaction."
+    },
+    "rows": [
+      [
+        "Exfoliation",
+        "Gommage or enzyme",
+        "Enzyme, or a gentle body AHA",
+        "Enzyme or a gentle body AHA"
+      ],
+      [
+        "Heat",
+        "Lukewarm towels only",
+        "Warm towels",
+        "Hot towels or steam from a distance"
+      ],
+      [
+        "Extractions",
+        "Only ripe blackheads, a few",
+        "Blackheads that come out with gentle pressure",
+        "Thorough, up to 2 attempts per pore"
+      ],
+      [
+        "Extraction time",
+        "Up to 10 minutes",
+        "Up to 15 minutes",
+        "Up to 20 minutes"
+      ],
+      [
+        "Mask",
+        "Soothing",
+        "Clay on the oily areas",
+        "Clay"
+      ],
+      [
+        "Interval",
+        "4–6 weeks",
+        "4 weeks",
+        "3–4 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> every squeeze is a small injury. On darker skin it leaves a mark that stays for months, and on the back such marks bother the client more than the blackheads themselves."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "No home exfoliants on the back for 3 days before, no waxing or shaving on the back for two days before, and come in comfortable clothes."
+      ],
+      [
+        "Before you start",
+        "The couch with a face hole or a pillow, towels, gauze and gloves ready."
+      ]
+    ],
+    "why": "<b>Why:</b> an exfoliant or waxing close to the treatment adds irritation on top of irritation."
+  },
+  "equipment": [
+    "A body cleanser for oily skin",
+    "Gommage, an enzyme exfoliant or a gentle body AHA",
+    "Hot towels, a magnifying lamp",
+    "Gloves, gauze, a skin antiseptic",
+    "A clay mask or a soothing mask, a wide brush",
+    "A light body cream"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "body",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and the {{form:body}}, and signs the {{form:treatment-consent}}. Ask about acne medicines, an itchy back, and the products she applies.",
+      "why": "<b>Why every time:</b> medicines, blood pressure, pregnancy and the state of the skin change from one visit to the next. The answers here decide whether you treat and in which column.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the \"when not to treat\" list applies, or the client is not sure and does not want to answer: do not treat today."
+    },
+    {
+      "title": "Cleansing and skin analysis",
+      "text": "Cleanse the whole back and dry it. Look under the lamp: blackheads, whiteheads, inflamed spots, lumps, marks, and small, even bumps.",
+      "why": "<b>Why now:</b> only on clean skin can you see what is really there, and decide what to extract and what not to.",
+      "check": "You have a clear picture of the back, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Lumps, scars, or even bumps that itch: do not go on to extractions, and refer her to her GP."
+    },
+    {
+      "title": "Exfoliation",
+      "text": "As the table says. Roll off a gommage, leave an enzyme on as the manufacturer says, and leave an AHA on for the manufacturer's time and then remove it.",
+      "why": "<b>Why:</b> removing the dead cells softens the pore openings, and extraction is easier.",
+      "check": "The skin is smooth, with no unusual redness.",
+      "stop": "Stinging: remove with water and move on to the next step."
+    },
+    {
+      "title": "Softening",
+      "text": "Warm towels on the back, as the table says. Test the warmth on your own wrist.",
+      "why": "<b>Why:</b> warmth softens the blockage. In the stricter column, lukewarm towels are enough.",
+      "check": "The skin is soft and the client is comfortable.",
+      "stop": "It is too hot for her: remove them at once."
+    },
+    {
+      "title": "Extractions",
+      "text": "With gloves, using gauze-wrapped fingertips, gentle pressure on both sides of the pore. Open blackheads only. Leave whatever does not come out after 2 attempts.",
+      "why": "<b>Why open ones only:</b> a closed whitehead or an inflamed spot only comes out with firm pressure, and on the back that ends in a mark or a scar.",
+      "check": "The blockage comes out whole with gentle pressure.",
+      "stop": "Blood, pain, or the pore does not open: leave it."
+    },
+    {
+      "title": "Antiseptic and mask",
+      "text": "Apply antiseptic, then the mask as the table says. While the mask is on you can massage her hands or scalp.",
+      "why": "<b>Why antiseptic first:</b> after extractions the pores are open to bacteria.",
+      "check": "The mask is even.",
+      "stop": "Strong prickling: remove it."
+    },
+    {
+      "title": "Finishing",
+      "text": "Remove the mask, apply a light cream, and explain the home routine.",
+      "why": "<b>Why cream even on an oily back:</b> skin dried by clay sometimes reacts with more oil.",
+      "check": "The skin is calm, and the client knows what to do at home."
+    }
+  ],
+  "after": {
+    "items": [
+      "No workout and no sauna for 24 hours",
+      "A clean, soft top, not a tight one",
+      "From the next day: a shower straight after every workout",
+      "Do not squeeze and do not scratch",
+      "If her back itches in the next few days: tell you"
+    ],
+    "why": "<b>Why:</b> sweat and the friction of tight fabric block open pores again."
+  },
+  "doctor": "Refer her to her GP or a dermatologist for: painful lumps, scars that are forming, widespread acne on the back and chest. Small, even bumps that itch and do not respond to acne treatments. Signs of infection after the treatment: local heat, pus and pain that is getting worse (if it is urgent, NHS 111). A mole that has changed.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 3–4 weeks, together with a home routine (21.13)."
+      ],
+      [
+        "Records you must keep",
+        "A map of the back: where the blackheads, spots and marks are. What you extracted, for how long, and the reaction. A photo with consent."
+      ]
+    ],
+    "why": "<b>Why a map:</b> on the back it is hard to remember what was where. A map shows whether there is improvement."
+  },
+  "tip": "UK prerequisites: England plans to bring the AHA step in this treatment into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Before you offer it, see Working in England (1.23) at the front of the book. Photograph the back with consent and show it to the client. Most clients have never seen their own back close up, and that is the moment they understand why a home routine matters.",
+  "glossary": [
+    [
+      "comedones",
+      "Blocked pores. A blackhead is an open blockage that has turned dark from contact with the air. A whitehead is a closed blockage under the skin."
+    ],
+    [
+      "yeast folliculitis (Malassezia)",
+      "Inflammation of the hair follicles caused by a yeast that lives on the skin. It looks like acne on the back and chest, but the bumps are small, all the same size, itchy and have no blackheads. It needs treatment from a doctor."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "Prescription tablets for severe acne. The skin becomes thin, dry and easily injured, so during treatment and for six months after it, no peels, no extractions and no waxing."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, friction, a spot or a treatment that was too strong. Common on darker skin, and it can stay for months."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and rarely burns."
+    ],
+    [
+      "AHA (alpha hydroxy acids)",
+      "A group of acids that loosen the bond between dead skin cells in the top layer. Lactic and mandelic acid belong to this group."
+    ]
+  ],
+  "purpose": "To cleanse a congested back, extract blackheads gently and leave the skin on the back calm.",
+  "sources": [
+    "DermNet: acne on the back and chest, and when it is medical",
+    "DermNet: Malassezia folliculitis on the back and chest",
+    "DermNet: isotretinoin, no peels or waxing during treatment",
+    "Body protocols of professional skincare brands: the structure of a scrub and massage, and keeping away from shaved areas (background research, no wording copied)",
+    "Ministry of Health uniform specification for beauty businesses (Israel, item 1.4a): gloves and hygiene"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "60 minutes"
+    ],
+    [
+      "Depth",
+      "The skin surface only"
+    ],
+    [
+      "Skin types",
+      "Oily or congested skin"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, no acid"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Experienced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Squeezing inflamed spots on the back",
+      "Open blackheads only."
+    ],
+    [
+      "Treating \"acne\" that itches",
+      "Even bumps that itch: refer her, it is probably not acne."
+    ],
+    [
+      "Strong heat on darker skin",
+      "Lukewarm towels, few extractions."
+    ],
+    [
+      "Sending her home without a home routine",
+      "A clear recommendation to shower after a workout, and one product."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I will cleanse, check under the lamp and extract blackheads only. I do not squeeze red spots, that leaves marks.\""
+    ],
+    [
+      "During",
+      "\"Now the mask, you can rest.\""
+    ],
+    [
+      "After",
+      "\"No workout and no sauna today. From now on, a shower straight after sport, and a clean top.\""
+    ]
+  ]
+}

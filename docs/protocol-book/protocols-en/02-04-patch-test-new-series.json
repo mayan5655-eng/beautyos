@@ -1,0 +1,176 @@
+{
+  "id": "02-04-patch-test-new-series",
+  "chapter": 2,
+  "chapterTitle": "Consultation and skin analysis",
+  "number": "2.4",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Patch test before a new course",
+  "subtitle": "Before a new active product or a new course: apply a small amount to a hidden area, wait, and read the result. How to do it, when to read it, and what to do with the answer.",
+  "tags": [
+    "Short visit",
+    "15 minutes + reading",
+    "All skin types",
+    "Before every new active product"
+  ],
+  "what": {
+    "text": "A [[patch test]] means applying a little of the product you plan to use, exactly as it will be used in the treatment, to a small hidden area: behind the ear or in the inner crook of the elbow (1.17). You read it after 48 hours, or after the manufacturer's time if that is longer. A device is checked with a test spot as in 2.5, with the same reading after 48 hours.",
+    "why": "<b>Why it works:</b> an allergic reaction usually appears late, after hours and up to two days. If it appears on a small area behind the ear, you have saved the client a swollen face. A negative test does not guarantee there will be no reaction, so the first treatment still starts at the low end."
+  },
+  "suits": [
+    "Sensitive skin, or a client with known allergies to cosmetics",
+    "A client starting an active product she has not had from you before (acid, enzyme, cosmetic retinol)",
+    "Before a first peel and before an enzyme peel",
+    "Changing manufacturer or product in the middle of a course, or coming back after a long break",
+    "A pregnant client: test only products that are allowed for her, such as a mask or an enzyme after a conversation"
+  ],
+  "contra": {
+    "items": [
+      "A severe allergic reaction in the past (facial swelling, blisters, difficulty breathing): do not test in the salon. Protocol 2.10",
+      "A known allergy to one of the ingredients: do not test and do not use the product",
+      "The test area is broken, irritated or has a rash: choose another area or postpone"
+    ],
+    "why": "<b>Why:</b> in someone who has already reacted severely, even a small amount can cause a strong reaction, and repeated tests can increase the sensitivity. That is for a dermatologist to test, not the salon.",
+    "adapt": [
+      "Rosacea or very sensitive skin: for a home product, daily application on the arm for 7–10 days before starting on the face",
+      "Darker skin: read subtle signs too, because redness is less visible. Ask the client what she felt"
+    ]
+  },
+  "adjust": {
+    "intro": "The test is the same and the reading is always after at least 48 hours, but the column decides how far ahead you test, how many times you test and what you do after a negative result. The column follows the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Very sensitive skin or [[rosacea]], darker skin (Fitzpatrick IV–VI), known allergies, a mild reaction to a product in the past.",
+      "m": "Fair to medium skin (Fitzpatrick II–III), with no known sensitivity.",
+      "r": "Resilient skin that has already had products from the same family with no reaction at all."
+    },
+    "rows": [
+      ["How long before the treatment", "A few days to a week before", "At least 48 hours before", "At least 48 hours before"],
+      ["Reading time", "48 hours, and ask again before the treatment", "48 hours, or the manufacturer's time if longer", "48 hours, or the manufacturer's time if longer"],
+      ["Test site", "Behind the ear, and also a small spot on the jawline", "Behind the ear or in the inner crook of the elbow", "Behind the ear"],
+      ["Home product", "Daily application on the arm for 7–10 days", "Application on the arm for a few days", "One test before starting"],
+      ["First treatment after a negative test", "The low end, a small area first", "The low end", "The low end"],
+      ["Repeat test", "At every change of product and after every break", "At a change of product or after a long break", "At a change of product family"]
+    ],
+    "why": "<b>Why:</b> on sensitive skin the reaction sometimes builds up and appears only after several applications, so you test over several days. On darker skin even slight irritation can leave a mark ([[PIH]]). The low end at the first treatment in every column."
+  },
+  "prep": {
+    "cards": [
+      ["When booking", "Book the test a few days before the treatment, so there is a reading before you start."],
+      ["Before the test", "An up-to-date {{form:general}}, and check the product's ingredient list for anything on her allergy list."]
+    ],
+    "why": "<b>Why check the ingredients first:</b> if the allergen is already known, the test is unnecessary and even dangerous. Choose a different product."
+  },
+  "equipment": [
+    "The product planned for the treatment, at the same concentration and in the same preparation",
+    "Single-use cotton buds or a small applicator",
+    "Gentle cleanser and a pad",
+    "A small sticker to mark the spot (do not cover the product unless the manufacturer asks you to)",
+    "Record form or the client record, and a clock"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Checking the ingredients",
+      "text": "Compare the product's ingredient list with the allergies in the {{form:general}}. Ask whether she has ever reacted to a similar product.",
+      "why": "<b>Why:</b> an allergy to aspirin is linked to salicylic acid. An allergy to latex, papaya or pineapple is linked to certain enzymes. What is already known is not tested on the skin.",
+      "check": "None of the ingredients matches her allergies.",
+      "stop": "There is an ingredient she is allergic to, or a severe reaction in the past: do not test. 2.10."
+    },
+    {
+      "title": "Cleansing the area",
+      "text": "Cleanse the area behind the ear or in the inner crook of the elbow with a gentle cleanser and dry it.",
+      "why": "<b>Why there:</b> the skin there is as thin as on the face, but hidden. If there is a reaction, it will not show and will not bother her day to day.",
+      "check": "The skin in the area is intact, clean and dry.",
+      "stop": "There is a wound, a rash or irritation in the area: choose the other side."
+    },
+    {
+      "title": "Application",
+      "text": "Apply a small amount of the product, exactly as it will be used in the treatment, to a small spot. Leave it on according to the manufacturer's instructions: some products are removed after a few minutes and some are left on.",
+      "why": "<b>Why exactly the same product:</b> a test of a different product, or at a different concentration, tells you nothing about what will happen in the treatment.",
+      "check": "The spot is noted in the record, with the time and date.",
+      "stop": "Strong stinging in the first few minutes: rinse with water and record it."
+    },
+    {
+      "title": "Explaining to the client",
+      "text": "Explain: do not wash the spot if the manufacturer said to leave it, watch for itching, redness, swelling or a blister, and take a photo and tell you straight away if anything appears.",
+      "why": "<b>Why her:</b> the important reading happens at home, hours later. If she does not know what to look for, the test is not worth much.",
+      "check": "The client knows what to look for and how to let you know."
+    },
+    {
+      "title": "Reading",
+      "text": "Before the treatment, look at the spot and ask what she felt. Slight tingling in the first few minutes that passed is usually irritation. Redness, swelling or a blister that appeared hours later is a sign of allergy.",
+      "why": "<b>Why the difference matters:</b> irritation depends on the amount and the time, and you can sometimes work more gently. An allergy does not go away: it reacts to a small amount too, and next time as well.",
+      "check": "There is no sign at all on the spot, and the client felt nothing apart from slight tingling that passed.",
+      "stop": "Redness, swelling, itching or a blister: do not use this product. Record it in the file as an allergy."
+    },
+    {
+      "title": "Recording and decision",
+      "text": "Write in the record: product name, date, site, reading time and result. With a negative result (no reaction at all) start the treatment at the low end. With a positive result (a reaction appeared) do not use the product, and choose a different family of products.",
+      "why": "<b>Why record a negative result too:</b> if there is a reaction after all, the record shows that you tested. And in a year you will know what has already been tested.",
+      "check": "The result is written in the record, and the decision is clear."
+    },
+    {
+      "title": "The first treatment after the test",
+      "text": "Even after a negative test, start at the low end: a short time, one layer. In the stricter column, apply first to a small area of the face, wait a few minutes, and only then to the rest.",
+      "why": "<b>Why still with caution:</b> facial skin is more sensitive than the skin behind the ear, and the test does not catch every reaction.",
+      "check": "The skin reacts as you expected, with no unusual stinging.",
+      "stop": "Strong stinging, redness appearing in uneven patches, or swelling: remove at once, calm the skin and record it."
+    }
+  ],
+  "after": {
+    "items": [
+      "Do not rub or scratch the test spot",
+      "Tell you straight away if itching, redness, swelling or a blister appears, and take a photo",
+      "If a reaction appears: rinse with lukewarm water and do not apply any new product to it",
+      "Difficulty breathing or swelling of the lips or eyes: call 999 at once"
+    ],
+    "why": "<b>Why:</b> an allergic reaction sometimes develops after hours. The client is your eyes at home."
+  },
+  "doctor": "Refer to a dermatologist a client who reacted to the test with redness, swelling or a blister, to find out exactly what she is allergic to. A reaction that does not settle within two days, spreads beyond the test spot, or reaches the eyes. Difficulty breathing, or swelling of the lips, tongue or eyes: call 999 at once.",
+  "series": {
+    "cards": [
+      ["When to repeat the test", "For every new product, at a change of manufacturer, and after a long break. In the stricter column at every change."],
+      ["Records you must keep", "Product name and batch number if there is one, date and time, site, reading time, result and what the client described."]
+    ],
+    "why": "<b>Why:</b> sensitivity can develop over time, even to a product the client has had before without a problem."
+  },
+  "tip": "Tell the client in advance that even a negative test does not guarantee one hundred per cent that there will be no reaction. It does not frighten her; it shows her you are a professional, and explains why you still start gently after the test.",
+  "glossary": [
+    ["patch test", "Applying a small amount of the product to a hidden area and reading it after a set time, before you apply it to the whole face."],
+    ["Fitzpatrick scale", "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. I is the fairest, VI the darkest."],
+    ["rosacea", "A chronic skin condition with redness on the cheeks and nose, visible small blood vessels and sometimes spots. The skin reacts strongly to irritation."],
+    ["PIH (post-inflammatory hyperpigmentation)", "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin."]
+  ],
+  "purpose": "To pick up a reaction to a new product on a small, hidden area, before you apply it to the whole face.",
+  "sources": [
+    "Review of sources on peels: patch test 24–48 hours before, behind the ear",
+    "DermNet: PPD allergy, the limits of the patch test, irritation versus allergy",
+    "American Academy of Dermatology: testing a new product on the arm for 7–10 days in rosacea",
+    "Contraindications from skincare companies: allergy to salicylates, latex, papaya and pineapple (background research)"
+  ],
+  "reviewed": null,
+  "glance": [
+    ["Time", "15 minutes, reading after 48 hours"],
+    ["Depth", "A small, hidden area"],
+    ["Skin types", "All"],
+    ["Pregnancy and breastfeeding", "Allowed, for products that are allowed in pregnancy"],
+    ["Frequency", "Before every new active product"],
+    ["Level", "Beginner"]
+  ],
+  "mistakes": [
+    ["Testing a different product or a different concentration", "Test exactly what will be used in the treatment."],
+    ["Reading the test after 10 minutes", "Allergy appears after hours. Read according to the table."],
+    ["Testing a client who has already reacted severely", "Do not test in the salon. Refer to a dermatologist (2.10)."],
+    ["Working strongly because \"the test was fine\"", "A negative test is no guarantee. Start at the low end."]
+  ],
+  "say": [
+    ["Before", "\"I am putting a little of the product behind your ear. If over the next few days you feel itching or see redness or swelling, take a photo and message me.\""],
+    ["During", "\"A little tingling in the first few minutes is fine. What matters is what happens after a few hours.\""],
+    ["After", "\"The test went well, so we will start, but gently. A good test does not guarantee everything, so we will build up gradually.\""]
+  ]
+}

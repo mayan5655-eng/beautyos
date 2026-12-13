@@ -1,0 +1,112 @@
+{
+  "id": "01-03-skin-anatomy",
+  "chapter": 1,
+  "chapterTitle": "Professional foundations",
+  "number": "1.3",
+  "lang": "en-GB",
+  "title": "Anatomy of the skin",
+  "subtitle": "The skin is built from three layers, and within it are hair follicles, oil glands and sweat glands. Every treatment in the book touches one of them. When you understand the structure, you understand why a treatment works, and why it sometimes does harm.",
+  "intro": "The top layer, the one you see and touch, is called the [[epidermis]]. Beneath it is the [[dermis]], a thick layer with collagen, blood vessels and nerves. Under both of them is a layer of fat that attaches the skin to the muscles and bones. Running through the skin are the [[hair follicle]], the [[sebaceous gland]] that produces oil, and sweat glands.",
+  "figure": "skin-cross-section",
+  "figureNote": "Schematic illustration, not to scale. Structures follow OpenStax Anatomy & Physiology 2e (sections 5.1 and 5.2). Needs professional checking before printing.",
+  "sections": [
+    {
+      "title": "The epidermis: a factory that works from the bottom up",
+      "items": [
+        "At the bottom of the epidermis there is a layer of cells that divide all the time. The new cells are pushed upwards.",
+        "On the way they fill with a tough protein called keratin, become flat, and finally die.",
+        "At the top a [[stratum corneum]] remains: a few dozen rows of dead cells with lipids between them. It is completely replaced roughly every four weeks.",
+        "The bottom layer also holds the [[melanocytes]], the cells that produce pigment and pass it to the cells around them.",
+        "The epidermis has no blood vessels. It is fed by the dermis beneath it."
+      ],
+      "why": "<b>Why it matters for treatment:</b> superficial peels and microdermabrasion work in the stratum corneum. When they stay there, the skin replaces what was removed within days. When they reach the lower layers, there is a risk of a mark and a scar. This is why a beauty treatment stays in the epidermis."
+    },
+    {
+      "title": "The skin barrier",
+      "items": [
+        "The stratum corneum is built like a wall: the dead cells are the bricks, and the lipids between them are the mortar.",
+        "This wall keeps water in and stops bacteria and irritants getting in. It is called the [[skin barrier]].",
+        "On the surface of the skin there is also a thin, slightly acidic layer that protects against bacteria.",
+        "Harsh soap, hot water, over-exfoliation and sun all damage the barrier. The skin becomes tight, red and stinging.",
+        "A damaged barrier is the time to repair, not to exfoliate. See protocol 4.29."
+      ],
+      "why": "<b>Why:</b> an active ingredient penetrates deeper through a damaged barrier. The same acid that is usually gentle will burn. So before every exfoliating treatment, check whether the skin is tight, flaking or stinging."
+    },
+    {
+      "title": "The dermis: collagen, blood and nerves",
+      "items": [
+        "The dermis is much thicker than the epidermis. It is made mainly of [[collagen]] fibres, which give strength, and elastin fibres, which give elasticity.",
+        "The fibres are produced by cells called fibroblasts. With age and sun they produce less, and the skin becomes thinner and less elastic.",
+        "Blood vessels, nerves and touch receptors run through the dermis. So a pinpoint of blood or a sharp pain is a sign that you have reached the dermis.",
+        "The upper part of the dermis is wavy and fits into the epidermis like the teeth of a zip. This is how the two layers are held firmly together."
+      ],
+      "why": "<b>Why:</b> a treatment that reaches the dermis, such as a medium peel, belongs with a doctor. In England, a peel that reaches the dermis is on the proposed prescriber-only list (consultation closes 13 January 2027). When the client asks \"why is it stronger at the doctor's?\", this is the answer."
+    },
+    {
+      "title": "Follicle, sebaceous gland and sweat gland",
+      "items": [
+        "The [[hair follicle]] is a pocket of the epidermis that goes deep into the dermis. The hair forms at the bottom of it.",
+        "Most follicles have a [[sebaceous gland]] attached. It secretes [[sebum]], an oil that softens the skin and holds in water. Hormones switch it on, so in childhood it is barely active, and at puberty it wakes up.",
+        "When dead cells and sebum block the opening of the follicle, a comedone forms. This is the basis of acne. See protocols 4.1 and 3.9.",
+        "Ordinary sweat glands are found all over the body, with many on the forehead, the palms and the feet. They cool the body.",
+        "In the armpits and groin there is another type of sweat gland, which empties into the follicle. Its sweat smells when bacteria break it down."
+      ],
+      "why": "<b>Why it matters:</b> once you understand that the comedone sits inside a follicle, you understand why you soften before extracting, and why strong pressure pushes the contents into the dermis and causes inflammation."
+    },
+    {
+      "title": "The fat layer under the skin",
+      "items": [
+        "Under the dermis there is a layer of fat and soft tissue. It insulates against heat loss, stores energy and cushions.",
+        "With age this fat shrinks and shifts, and that is part of what makes the face hollow and drop. See 1.9.",
+        "No cream reaches this layer, and no beauty treatment changes it in the face."
+      ],
+      "why": "<b>Why you need to know:</b> so you can answer honestly when a client asks whether a treatment will \"fill\" hollow cheeks. The answer is no."
+    }
+  ],
+  "glossary": [
+    [
+      "epidermis",
+      "The top layer of the skin. New cells and pigment are made here. It has no blood vessels."
+    ],
+    [
+      "dermis",
+      "The layer under the epidermis, with collagen, elastin, blood vessels and nerves. A treatment that reaches it belongs with a doctor."
+    ],
+    [
+      "stratum corneum",
+      "The outermost layer, dead cells with lipids between them. Superficial peels work in it."
+    ],
+    [
+      "melanocytes",
+      "The cells that produce melanin, the pigment that gives skin its colour. When they are stimulated by heat, sun or inflammation, they produce more."
+    ],
+    [
+      "skin barrier",
+      "The stratum corneum and the lipids in it. It keeps water in and harmful substances out."
+    ],
+    [
+      "collagen",
+      "A protein in the dermis that gives the skin strength and firmness. The amount falls with age and sun."
+    ],
+    [
+      "hair follicle",
+      "The pocket in the skin that the hair grows from. The sebaceous gland empties into it."
+    ],
+    [
+      "sebaceous gland",
+      "A gland that produces sebum. Most are attached to hair follicles. Hormones decide how active it is."
+    ],
+    [
+      "sebum",
+      "The skin's natural oil. It softens and holds in water. Too much of it blocks pores."
+    ]
+  ],
+  "sources": [
+    "OpenStax Anatomy & Physiology 2e textbook, section 5.1: layers of the skin",
+    "OpenStax Anatomy & Physiology 2e textbook, section 5.2: accessory structures of the skin (hair, glands)",
+    "OpenStax Anatomy & Physiology 2e textbook, section 5.3: functions of the skin and changes with age",
+    "Israeli State Comptroller report 69B (2019): peels that reach the dermis are for doctors only (from the research file on Israel)"
+  ],
+  "status": "draft-unverified",
+  "reviewed": null
+}

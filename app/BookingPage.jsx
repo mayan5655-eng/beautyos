@@ -311,6 +311,9 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
   const [appointments, setAppointments] = useState([]);
   const [loading, setLoading] = useState(!initialSettings);
   const goServicesOnLoad = useRef(false);
+  // ?date=YYYY-MM-DD&time=HH:MM with ?service=: a time the WhatsApp bot offered (lib/botSlots.ts). Selected for her only if it is
+  // still free by the page's own rules; otherwise she lands on that treatment and picks again. Read once, used once.
+  const prefillSlot = useRef(null);
   // Declared up here with the other hooks (an effect after the early returns breaks React #310).
   // Arrived from her page's "קביעת תור אונליין" (?go=services): jump to the treatments once they are on screen.
   useEffect(() => {
@@ -467,6 +470,11 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
       const ph = params.get("phone");
       if (nm) setName(nm);
       if (ph) setPhone(ph);
+      const pd = params.get("date"), pt = params.get("time");
+      if (svc && pd && /^\d{4}-\d{2}-\d{2}$/.test(pd)) {
+        const tm = /^(\d{2}):(\d{2})$/.exec(pt || "");
+        prefillSlot.current = { date: pd, start: tm ? Number(tm[1]) * 60 + Number(tm[2]) : null };
+      }
     } catch {}
     if (!t) {
       // No tenant in the URL - we cannot safely show any business's data.
@@ -706,6 +714,23 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
   // a grid still loading.
   const visibleSlots = allSlots.filter((m) => !tooSoon(m));
   const everySlotTaken = visibleSlots.length > 0 && visibleSlots.every(slotTaken);
+
+  // The bot's time (prefillSlot above): first the day, once the diary is in; then, on the next render, the time on that day.
+  const prefillDayStr = prefillSlot.current && !selectedDate && step === 2 && selectedService && !availabilityPending
+    ? prefillSlot.current.date : null;
+  const prefillDay = prefillDayStr ? availableDays.find((d) => formatDate(d) === prefillDayStr) || null : null;
+  useEffect(() => {
+    if (!prefillDayStr) return;
+    if (prefillDay) setSelectedDate(prefillDay);
+    else prefillSlot.current = null; // that day is no longer offered: she picks a day herself
+  }, [prefillDayStr, prefillDay]);
+  const prefillStart = prefillSlot.current && selectedDateStr && prefillSlot.current.date === selectedDateStr ? prefillSlot.current.start : null;
+  const prefillOk = prefillStart !== null && visibleSlots.includes(prefillStart) && !slotTaken(prefillStart);
+  useEffect(() => {
+    if (prefillStart === null) return;
+    if (prefillOk) setSelectedStart(prefillStart);
+    prefillSlot.current = null;
+  }, [prefillStart, prefillOk]);
 
   const handleConfirm = async () => {
     setErrorMsg("");

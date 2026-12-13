@@ -1,0 +1,10 @@
+<svg viewBox="0 0 340 200" font-family="Heebo,sans-serif" font-size="12" fill="#1F3A30"><defs><marker id="ga" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1F3A30"/></marker></defs>
+<path d="M10 150 L250 150 L250 200 L10 200Z" fill="#F6E3DA" stroke="#2B4A3E" stroke-width="1.2"/>
+<path d="M40 150 L270 150 Q282 150 282 144 L282 140 L40 140Z" fill="#fff" stroke="#2B4A3E" stroke-width="1"/>
+<path d="M48 140 L274 140 Q284 140 284 134 L282 140" fill="none"/>
+<path d="M48 140 L48 136 L276 136 Q286 136 286 142" fill="#DCE4D5" stroke="#2B4A3E" stroke-width=".8"/>
+<path d="M50 136 L50 128 L278 128 Q290 128 290 140 L286 142 Q286 136 276 136 L50 136Z" fill="#E9A9A1" stroke="#2B4A3E" stroke-width=".8"/>
+<path d="M52 128 L52 122 L280 122 Q294 122 294 140 L290 140 Q290 128 278 128 L52 128Z" fill="#fff" stroke="#2B4A3E" stroke-width="1"/>
+<g stroke="#1F3A30" stroke-width="1" fill="none" marker-end="url(#ga)"><path d="M150 40 L150 120"/><path d="M110 62 L110 128"/><path d="M70 84 L70 134"/><path d="M320 100 L292 132"/><path d="M46 110 L48 134"/></g>
+<g direction="ltr" text-anchor="middle"><text x="150" y="34">Top coat</text><text x="110" y="56">Colour, two thin coats</text><text x="70" y="78">Base</text><text x="290" y="92">Cap the edge</text><text x="52" y="104">Gap from skin</text></g>
+</svg>

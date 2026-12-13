@@ -123,6 +123,8 @@ const ImportChooser = dynamic(() => import("./ImportChooser"), { ssr: false });
 const ImportFromSystem = dynamic(() => import("./ImportFromSystem"), { ssr: false });
 // Kalmea Academy: renders nothing unless NEXT_PUBLIC_ACADEMY is on and she can open a course (app/AcademyNavEntry.jsx).
 const AcademyNavEntry = dynamic(() => import("./AcademyNavEntry"), { ssr: false });
+// The Protocol Book ("ספר הפרוטוקולים", /dashboard/protocols): renders nothing until its content is in (app/ProtocolBookNavEntry.jsx).
+const ProtocolBookNavEntry = dynamic(() => import("./ProtocolBookNavEntry"), { ssr: false });
 const ACADEMY_ON = academyEnabled();
 const WaitlistOfferSetting = dynamic(() => import("./WaitlistOfferSetting"), { ssr: false });
 const WaAutoMessagesSetting = dynamic(() => import("./WaAutoMessagesSetting"), { ssr: false });
@@ -12963,6 +12965,7 @@ ${MARKETING_FOOTER}`))}`;
  <span style={{fontSize:"var(--t-sm)",fontWeight:600}}>{tr("חיפוש")}</span>
  </button>
               {ACADEMY_ON&&!tillOnly&&<AcademyNavEntry variant="more" onOpen={()=>{setShowMoreSheet(false);router.push("/dashboard/academy");}}/>}
+              {!tillOnly&&<ProtocolBookNavEntry onOpen={()=>{setShowMoreSheet(false);router.push("/dashboard/protocols");}}/>}
               {ownerEntry}
  </div>
  </div>
@@ -13680,6 +13683,12 @@ ${MARKETING_FOOTER}`))}`;
  <button onClick={()=>setEditSettings({...editSettings,bot_mode:"after_hours"})} style={{flex:1,padding:"9px 0",borderRadius:"var(--r-sm)",fontSize:"var(--t-xs)",fontWeight:600,cursor:"pointer",fontFamily:"inherit",border:editSettings.bot_mode==="after_hours"?`2px solid ${pc}`:"1px solid var(--line)",background:editSettings.bot_mode==="after_hours"?pcTint:"var(--surface)",color:pc}}>{tr("רק מחוץ לשעות העבודה")}</button>
  </div>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",marginTop:6}}>{editSettings.bot_mode==="after_hours"?tr("הבוט יענה רק כשאת לא בשעות/ימי העבודה. בשאר הזמן את עונה בעצמך."):tr("הבוט יענה לכל הודעה נכנסת, בכל שעה.")}</p>
+ {/* Stage 2 (lib/botAuto.ts): shown only when the pilot allows it for her business AND the platform sends by itself (otherwise nothing would go out and the copy would promise it). Off until she turns it on. */}
+ {deployFlags.botAuto&&deployFlags.autoSend&&(()=>{const autoOn=autos.bot_auto===true;return(
+ <div style={{marginTop:12}}>
+ <AutoToggleRow pc={pc} label={tr("הבוט שולח לבד תשובות פשוטות")} on={autoOn} onChange={()=>setAutos({...autos,bot_auto:!autoOn})} />
+ <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",marginTop:6,lineHeight:1.5}}>{autoOn?tr("שעות, מחירים, טיפולים מהרשימה, התשובות שכתבת ושעות פנויות ביומן נשלחים מיד. שאלות על העור, בריאות, הריון, תלונות וביטולים מחכים לך כטיוטה."):tr("כרגע כל תשובה של הבוט מחכה לך כטיוטה, ואת שולחת אותה בעצמך.")}</p>
+ </div>)})()}
  </div>
  )}
  </div>

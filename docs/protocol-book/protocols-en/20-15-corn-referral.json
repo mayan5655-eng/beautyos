@@ -1,0 +1,293 @@
+{
+  "id": "20-15-corn-referral",
+  "chapter": 20,
+  "chapterTitle": "Pedicure (cosmetic only, with podiatrist referrals)",
+  "number": "20.15",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Corns: referral",
+  "subtitle": "How to recognise a corn, and what to do when you find one in the middle of a pedicure: do not cut it, do not file into it and do not put an acid plaster on it. Carry on with the rest of the foot and refer her to her GP or an HCPC-registered podiatrist.",
+  "tags": [
+    "Depth: the corn is not touched",
+    "45 minutes",
+    "All skin types",
+    "As for the usual pedicure"
+  ],
+  "what": {
+    "text": "A [[corn]] is a small, round patch of hard skin with a hard core in the middle that presses inwards and usually hurts. It appears on the tops of the toes, between the toes, at the side of the little toe or under the ball of the foot. This protocol teaches you to tell it apart from ordinary [[hard skin (callus)]] and from a [[viral wart]], to treat the rest of the foot, and to refer.",
+    "why": "<b>Why refer:</b> removing a corn means treating the skin down into its deeper layers, and that is work for a [[podiatrist]]. In the UK \"podiatrist\" and \"chiropodist\" are protected titles, so a beauty therapist never presents herself as one. Acid corn plasters are not for you either: the acid cannot tell the corn from the healthy skin around it, and can open a wound. What you do instead: recognise it, do not make it worse, and send her to the right place."
+  },
+  "suits": [
+    "Any pedicure client with a hard, painful spot on the toes or the foot",
+    "A client who asks you to \"get the corn out\"",
+    "All skin tones, and a client who is pregnant or breastfeeding"
+  ],
+  "contra": {
+    "items": [
+      "A corn: do not cut it, do not file into it, do not smooth it with an e-file, and do not apply or stick acid on it",
+      "A corn with redness, heat, discharge or a dark mark in the centre: do not touch the area, and refer her the same day",
+      "Diabetes or poor circulation with a corn: do not touch the area, and refer her to her GP or an HCPC-registered podiatrist within the week",
+      "Rough skin with small black dots that the skin lines do not run through (a viral wart): do not touch, use separate tools, and refer her (see 18.24)"
+    ],
+    "why": "<b>Why:</b> under a corn the pressure goes deep, and in a client with diabetes that is exactly where wounds form that she does not feel. Filing into the core reaches live skin quickly. A viral wart is contagious, and filing over it spreads it.",
+    "adapt": [
+      "A corn between the toes: dry there especially well, and do not put in a toe separator that presses on it",
+      "The client is already being treated by a podiatrist: carry on with the pedicure, and work around the spot",
+      "Pregnancy and breastfeeding: fine, as for an ordinary pedicure, without touching the corn"
+    ]
+  },
+  "adjust": {
+    "intro": "There is no adjustment for the corn itself: in every column you do not touch it. The adjustment is how close you go to it during the rest of the pedicure. Decide the group by the forms, the foot check and the [[Fitzpatrick scale]]. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Diabetes, [[poor circulation]], a corn with redness or a dark mark, a corn between the toes, darker skin (Fitzpatrick IV–VI).",
+      "m": "One quiet corn, in a healthy client.",
+      "r": "A corn already being treated by a podiatrist, in a healthy client."
+    },
+    "rows": [
+      [
+        "The corn itself",
+        "Do not touch",
+        "Do not touch",
+        "Do not touch"
+      ],
+      [
+        "Hard skin around it",
+        "Do not touch, keep a clear distance",
+        "Do not touch around it",
+        "Gentle smoothing of hard skin well away from it"
+      ],
+      [
+        "Soak",
+        "Short or none",
+        "Short",
+        "Short"
+      ],
+      [
+        "Toe separators",
+        "None, if the corn is between the toes",
+        "Soft ones, not touching the corn",
+        "Soft ones"
+      ],
+      [
+        "Referral",
+        "To her GP or an HCPC-registered podiatrist, within the week, or the same day if there are signs of inflammation",
+        "To her GP or an HCPC-registered podiatrist",
+        "Carry on with her own podiatrist"
+      ],
+      [
+        "Massage",
+        "No pressure on the area",
+        "No pressure on the area",
+        "No pressure on the area"
+      ]
+    ],
+    "why": "<b>Why:</b> pressure, friction and abrasives on the corn hurt and drive it deeper. With diabetes and poor circulation the risk of a wound under the corn is higher, so the referral is quicker."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "If the client mentions a \"corn\", explain in advance that you do not remove corns, and that the pedicure will include a check and a referral."
+      ],
+      [
+        "Before you start",
+        "The consultation form and the nail section. Ask about diabetes and circulation, and whether she has used corn plasters."
+      ]
+    ],
+    "why": "<b>Why ask about plasters:</b> an acid plaster leaves white, soft and sometimes broken skin. If you do not know she used one, you may file skin that is already damaged."
+  },
+  "equipment": [
+    "Equipment for a classic (20.1) or dry (20.2) pedicure",
+    "A good lamp and a magnifying glass",
+    "An ordinary plaster for temporary cover if the client asks",
+    "A referral note or a card with the name of the practice you recommend",
+    "Separate tools, if a viral wart is suspected"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the feet",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. The client sits in the chair with her feet resting on a clean towel on the footrest. In good light check the top and bottom of the foot, the heel, between all the toes (part them gently with your fingers), every nail, and the leg up to the knee. Check every hard spot you find as in the next step.",
+      "why": "<b>Why check before the water:</b> after soaking the skin is white and soft, and a small wound, crack or peeling between the toes is almost invisible. What you find now decides whether you treat, how, or whether you refer.",
+      "check": "The forms are complete and signed. There is no wound, bleeding crack, open blister, white peeling between the toes, thick or discoloured nail, red side of a nail, or shaving cuts on the leg.",
+      "stop": "You find something on the \"when not to treat\" list: do not start. Explain to the client what you saw and who to see, and write it on her record card."
+    },
+    {
+      "title": "Telling them apart: hard skin, a corn or a viral wart",
+      "text": "Look through the magnifying glass. Ordinary hard skin: wide and flat, with no clear centre, usually not painful. A corn: small and round, with a clear-yellowish centre as hard as a seed, painful when you press straight down on it. A viral wart: rough, the skin lines go round it and not through it, sometimes small black dots, more painful when you squeeze it from the sides.",
+      "why": "<b>Why tell them apart:</b> ordinary hard skin you smooth. A corn you refer to her GP or a podiatrist. A viral wart is contagious and needs separate tools. If you are not sure, treat the spot as a corn and do not touch it.",
+      "check": "It is clear to you what kind of spot this is, or you are treating it as a corn.",
+      "stop": "Redness, heat, discharge or a dark mark in the centre of the spot: do not go on in the area, and refer her the same day."
+    },
+    {
+      "title": "Marking and covering",
+      "text": "Mark the spot on the foot diagram on the record card. If the corn is between the toes or somewhere your tools will pass close to, cover it with an ordinary plaster for the length of the treatment, so you do not touch it by mistake.",
+      "why": "<b>Why cover it:</b> in the middle of a pedicure your hands work in a flow. A cover helps you not to run the file over the corn.",
+      "check": "The corn is marked, and covered if needed."
+    },
+    {
+      "title": "Pedicure on the rest of the foot",
+      "text": "Carry on with the usual pedicure (20.1 or 20.2): nails, cuticles, and hard skin in other areas. Do not file around the corn, following the table. If a viral wart is suspected, use a separate file for that area, and do not take it back to the rest of the foot.",
+      "why": "<b>Why a separate file:</b> the wart virus passes on the file from area to area and from client to client. A file that has touched such an area goes in the bin.",
+      "check": "The rest of the foot has been treated, and the corn has not touched the tools."
+    },
+    {
+      "title": "Conversation and referral",
+      "text": "Explain to the client what you saw, in simple words: \"This is a pressure spot with a core, and a podiatrist removes that\". Ask her not to cut it at home and not to stick acid plasters on it until a podiatrist or her GP has seen it. Write down for her on a note where the spot is and what you saw.",
+      "why": "<b>Why a note:</b> the client reaches the podiatrist with a clear description, and you have a record that you referred her.",
+      "check": "The client knows why you are not removing it, and where she is going.",
+      "stop": "The client insists you \"just take a bit off\": explain again, do not touch it, and record that you refused."
+    },
+    {
+      "title": "Pressure and shoes",
+      "text": "Show the client where the corn is and ask which shoe presses there. Recommend shoes with more room for the toes. Suitable pads and insoles are a matter for the podiatrist.",
+      "why": "<b>Why:</b> a corn forms from repeated pressure on one spot. Unless the pressure changes it comes back, even after removal.",
+      "check": "The client understands what is causing her corn."
+    },
+    {
+      "title": "After the client: foot bath, tools and log",
+      "text": "The liner goes from the foot bath into the bin, and you wipe and disinfect the foot bath following 20.19. Metal tools go into a closed container marked \"used\". Then clean them with water, soap and a brush, rinse, dry with disposable paper, and pass them on for [[high-level disinfection]] or [[sterilisation]] according to the kind of contact. File, buffers, orange stick and toe separators go in the bin, or are given to the client. A file that touched an area with a suspected viral wart goes in the bin, and the metal tools go for sterilisation.",
+      "why": "<b>Why clean first:</b> disinfectant does not get through skin residue. A tool that has not been cleaned is not really disinfected, even if it sat in the container. A tool that has had blood on it goes for sterilisation in every case.",
+      "check": "The foot bath is dry and entered in the [[cleaning log]], the used tools are in the closed container, and the station is ready for the next client."
+    }
+  ],
+  "after": {
+    "items": [
+      "Do not cut or shave the corn at home",
+      "Do not use corn plasters or products with acid until a podiatrist or her GP has seen it",
+      "Shoes with room for the toes",
+      "Redness, heat, discharge or pain that gets worse: see her GP or a podiatrist the same day"
+    ],
+    "why": "<b>Why:</b> cutting at home and acid plasters are a common cause of wounds on the foot, and with diabetes this is especially dangerous."
+  },
+  "doctor": "Refer every corn to her GP or an HCPC-registered [[podiatrist]]. The same day, to her GP or a podiatrist, if there is: redness, heat, discharge, a dark mark or blood in the centre, strong pain, or a corn in a client with diabetes or poor circulation. Signs of infection when she cannot be seen that day: NHS 111; redness that is spreading, a fever or feeling very unwell: A&E or 999. A viral wart: to her GP or a podiatrist.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "The pedicure carries on as usual. At every visit check the spot, and ask whether the client has seen a podiatrist."
+      ],
+      [
+        "Records you must keep",
+        "Where the corn is on the diagram, what it looked like, what you explained, that you referred her, and whether the client asked for it to be removed and you refused."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> if there is a complaint, or the corn gets worse, the records show that you recognised it, did not touch it and referred her."
+  },
+  "tip": "Find one or two HCPC-registered podiatrists in your area and get to know them. When you tell a client \"go to a podiatrist\" she does not always go. When you give her a name and a number, she is more likely to. And sometimes the podiatrist will send clients to you for foot care too.",
+  "glossary": [
+    [
+      "corn",
+      "A small, round patch of hard skin with a hard core in the centre that presses inwards and hurts. Usually on a toe, between the toes or under the ball of the foot. Treating it is a job for a podiatrist."
+    ],
+    [
+      "hard skin (callus)",
+      "A thick, slightly yellow layer of dead skin where the foot is pressed or rubbed, such as the heel and the ball of the foot. In a cosmetic pedicure you smooth it with a file, you do not cut it."
+    ],
+    [
+      "viral wart",
+      "A harmless growth on the skin caused by a virus, and contagious. On the foot it looks like rough skin, sometimes with small black dots, and it breaks the lines of the skin. Do not touch it, refer her."
+    ],
+    [
+      "podiatrist",
+      "A health professional registered with the Health and Care Professions Council (HCPC) who treats problems of the foot: corns, ingrown toenails, fungal infection, wounds and the diabetic foot. In the UK \"podiatrist\" and \"chiropodist\" are protected titles. A beauty therapist never presents herself as either."
+    ],
+    [
+      "poor circulation",
+      "Blood reaching the feet slowly. Signs: cold, pale or bluish feet, thin, shiny skin, wounds that heal slowly. A small wound here heals badly."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin hard rubbing or a scratch more easily leaves a dark mark."
+    ],
+    [
+      "high-level disinfection",
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as toenail clippers and pushers. Clean the tool with soap, water and a brush before you disinfect it."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria, viruses and spores, in an autoclave or a dry heat oven. Required for every tool that has penetrated the skin or had blood on it. The tools are packed in a pouch with a date and a colour indicator."
+    ],
+    [
+      "cleaning log",
+      "A sheet or file where you record, after every client, when the foot bath was cleaned and disinfected, with what and by whom. In an inspection it shows the procedure is really carried out."
+    ]
+  ],
+  "purpose": "To recognise a corn and tell it apart from hard skin and a viral wart, to treat the rest of the foot without touching it, and to refer her to her GP or an HCPC-registered podiatrist.",
+  "sources": [
+    "Regulation of Health Professions Law, 2008 (Israel): podiatry is a regulated profession, and the fifth schedule (ingrown nail, diabetic foot, corns)",
+    "California Board of Barbering and Cosmetology: safe pedicure advice, hard skin is smoothed and not removed, no razor tools for hard skin (for comparison, not UK law)",
+    "DermNet: diabetic foot ulcer, loss of sensation, ulcers under hard skin, prompt treatment of cracks and athlete's foot",
+    "Reviews of the spread of warts and infections after beauty treatments (PMID 26203322, PMID 33911422)",
+    "Ministry of Health uniform specification for item 1.4a (Israel; manicure and pedicure): foot baths, disposable liners, disinfection and sterilisation",
+    "General professional knowledge of pedicure technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "The corn is not touched"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Fine"
+    ],
+    [
+      "Frequency",
+      "As for the usual pedicure"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "\"Just smoothing\" the corn a little",
+      "Do not touch it at all, in any column."
+    ],
+    [
+      "Recommending an acid plaster from the chemist",
+      "Do not recommend it. That is for a podiatrist or her GP."
+    ],
+    [
+      "Mistaking a viral wart for hard skin",
+      "Skin lines that go round it and black dots: a viral wart, separate tools."
+    ],
+    [
+      "Using the same file next to a viral wart and on the rest of the foot",
+      "A separate file for the area, then in the bin."
+    ],
+    [
+      "Referring with no name and no note",
+      "A note with what you saw, and the name of a podiatrist in the area."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"You have a hard spot here with a core. I do not remove corns, because that is a podiatrist's job. We will do everything else today.\""
+    ],
+    [
+      "During",
+      "\"I am covering the spot so I do not touch it by mistake.\""
+    ],
+    [
+      "After",
+      "\"I have written down what I saw. Please do not cut it or put plasters on it until a podiatrist has seen it.\""
+    ]
+  ]
+}

@@ -1,0 +1,285 @@
+{
+  "id": "17-02-lower-lash-tint",
+  "chapter": 17,
+  "chapterTitle": "Lashes",
+  "number": "17.2",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Lower lash tint",
+  "subtitle": "The lower lashes are closer to the eye than any other area: a very small amount of tint, an almost dry brush, and work only while the eyes are closed.",
+  "tags": [
+    "Depth: the lash hair",
+    "10–15 extra minutes",
+    "Everyone, after a patch test",
+    "Together with the upper lashes"
+  ],
+  "what": {
+    "text": "Lower lash tint is usually done together with the upper lashes (17.1). The lower lashes are short and fine and sit right on the rim of the eye. So you use a tiny amount of tint, and work only while the eye is closed and the lashes are lying on the shield.",
+    "why": "<b>Why it works:</b> fair lower lashes disappear, and the eye looks less open. A soft tint on them completes the upper lashes. But here the difference between a drop on the lash and a drop in the eye is a matter of millimetres, so the amount and the control are everything."
+  },
+  "suits": [
+    "A client having her upper lashes tinted who has fair lower lashes",
+    "A healthy eye that is not watering and not sensitive",
+    "A client who can keep her eyes closed without fluttering",
+    "Aged 16 or over, after a negative patch test"
+  ],
+  "contra": {
+    "items": [
+      "A past reaction to hair dye, lash or brow tint, or a [[black henna]] tattoo: do not tint, not even after a test",
+      "No [[patch test]] done 48 hours before, or any sign of a reaction to it: do not tint",
+      "Under 16: no. The tint products themselves say so, and the UK cosmetics rules for lash tints set the same age limit",
+      "Eye infection, a stye, or an eye that is red, swollen or watering, or active [[eyelid inflammation (blepharitis)]]: do not treat until the eye is healthy",
+      "Eye surgery or eye treatment that has not yet healed: no",
+      "Fresh [[permanent make-up]] on the lash line: not until it has fully healed",
+      "An eye that waters easily, [[dry eye]], or a client who flutters her eyelids: do not tint the lower lashes",
+      "Pregnancy and breastfeeding: no lash tint. Postpone until breastfeeding has finished, and offer a gentle classic facial (3.1) in the meantime"
+    ],
+    "why": "<b>Why:</b> lash tints and lifting products are among the riskiest products in the salon. The US Food and Drug Administration records serious eye injuries from lash and brow tints, and hair perming solutions near the eye have caused serious damage to sight. An eye that is already irritated will react more strongly. On the lower lashes, tears flow exactly through the place where the tint sits.",
+    "adapt": [
+      "Very short lower lashes that do not reach the shield: do not tint them. Better to leave them than to get close to the eye",
+      "A client who wants only the upper lashes the first time: excellent. Lower lashes next time, once you have both seen how the eye reacted",
+      "Darker skin around the eye: a shield and barrier cream, because irritation here leaves a mark"
+    ]
+  },
+  "adjust": {
+    "intro": "Here the group is decided mainly by the eye: whether it waters, is sensitive or is dry. The [[Fitzpatrick scale]] decides how much to protect the skin under the eye.",
+    "who": {
+      "s": "A sensitive eye that waters easily or is dry, short lower lashes, darker skin around the eye, first treatment.",
+      "m": "A healthy eye, has had a lash tint before with no reaction.",
+      "r": "A regular client who has had her lower lashes tinted with you before with no reaction."
+    },
+    "rows": [
+      [
+        "Whether to tint",
+        "Only if the upper lashes have gone well before",
+        "Yes, if the lashes reach the shield",
+        "Yes"
+      ],
+      [
+        "Amount of tint",
+        "Tiny, an almost dry brush",
+        "Tiny",
+        "A little"
+      ],
+      [
+        "Development time",
+        "The manufacturer's shortest time",
+        "Per the manufacturer",
+        "Per the manufacturer, never past the maximum"
+      ],
+      [
+        "Shield position",
+        "Under the lower lashes, with barrier cream",
+        "Under the lower lashes",
+        "Under the lower lashes"
+      ],
+      [
+        "Shade",
+        "Lighter than the upper lashes",
+        "Slightly lighter than the upper lashes",
+        "To match the lashes"
+      ]
+    ],
+    "why": "<b>Why:</b> an eye that waters draws the tint from the lower lashes inwards. A tiny amount and a short time limit what can run. A slightly lighter shade on the lower lashes also looks more natural."
+  },
+  "prep": {
+    "cards": [
+      [
+        "48 hours before",
+        "A [[patch test]] following 16.15."
+      ],
+      [
+        "At the appointment",
+        "No eye make-up, and glasses if she wears contact lenses."
+      ],
+      [
+        "When booking",
+        "Ask whether her eyes water in the wind or in bright light."
+      ]
+    ],
+    "why": "<b>Why ask about watering:</b> a client whose eyes water in the wind or in bright light will water here too. That is a sign to leave out the lower lashes."
+  },
+  "equipment": [
+    "Lash tint equipment following 17.1. Check the tint label: PPD no more than 2% after mixing (toluene-2,5-diamine 2%, or 3.6% as sulfate), hydrogen peroxide no more than 2%, professional use only, not under 16, with a 48-hour allergy alert test",
+    "Thin shields that fit the lower lash line",
+    "An extra-fine disposable brush",
+    "Fine cotton buds",
+    "A [[sterile eyewash solution]], opened and ready for immediate use"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "brows-lashes"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}}, the {{form:brows-lashes}} and the {{form:treatment-consent}}. Ask whether her eyes water easily, and check the patch test site.",
+      "why": "<b>Why ask about watering:</b> it is the fact that decides whether you tint the lower lashes at all.",
+      "check": "The patch test is negative and the eye does not tend to water.",
+      "stop": "The eye is watering or red: upper lashes only, or nothing at all."
+    },
+    {
+      "title": "Preparing the eye",
+      "text": "The client removes her [[contact lenses]]. Clean make-up and oil from the lashes with a gentle eye cleanser. Explain the rules: eyes closed the whole time, no talking and no moving.",
+      "why": "<b>Why no talking:</b> when she talks the eyelids move and open slightly. That is enough for a product to slip into the eye.",
+      "check": "The lenses are out, the lashes are clean, and she understands the rules.",
+      "stop": "The eye is already red, watering or irritated: no treatment today."
+    },
+    {
+      "title": "Shield and lash placement",
+      "text": "With the eyes closed, place a thin shield under the lower lash line. With a clean stick, arrange the lower lashes so they lie on the shield.",
+      "why": "<b>Why they must lie on the shield:</b> that way the tint goes onto the lash and the shield, not onto the rim of the eye.",
+      "check": "The lashes are on the shield, the eye is closed.",
+      "stop": "The lashes are too short to reach the shield: leave out the lower lashes."
+    },
+    {
+      "title": "A tiny application",
+      "text": "Apply to the lower lashes with the fine, almost dry brush, from the middle outwards and then the inner corner. Do not go near the rim of the eyelid.",
+      "why": "<b>Why from the middle:</b> the inner corner is closest to the tear duct. You reach it last and with the least tint.",
+      "check": "Tint on the lashes only.",
+      "stop": "Tears, burning, or the eye opens: remove at once and rinse following 17.16."
+    },
+    {
+      "title": "Timing and removal",
+      "text": "Set a timer following the table. Remove with a damp pad and bud over the shield until no tint is left. Take off the shield, clean, and only then does she open her eyes.",
+      "why": "<b>Why a bud:</b> a large pad does not reach the corners, and that is where tint stays and gets into the eye when she opens it.",
+      "check": "No tint in the corners or on the lash line."
+    }
+  ],
+  "after": {
+    "items": [
+      "24 hours without rubbing and without oil-based make-up remover",
+      "Burning, redness or blurred vision: rinse with lukewarm water and call the salon straight away",
+      "Swelling or itching of the lower eyelid over the next few days: call the salon and see a doctor"
+    ],
+    "why": "<b>Why no rubbing:</b> rubbing takes off tint and irritates the thin skin under the eye."
+  },
+  "doctor": "Refer to an eye doctor or A&E if: a product has got into the eye and, after rinsing, there is redness, pain, sensitivity to light, blurred vision or a feeling of something in the eye. Swelling of the eyelids, itching or blisters around the eye in the hours or days afterwards (to a doctor the same day, or NHS 111). Shortness of breath or swelling of the lips and throat: call 999 immediately.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Together with the upper lashes, when the colour fades."
+      ],
+      [
+        "Records you must keep",
+        "Whether you tinted the lower lashes, shade, time, and how the eye reacted."
+      ]
+    ],
+    "why": "<b>Why record how the eye reacted:</b> if it watered, leave out the lower lashes next time."
+  },
+  "tip": "Lower lashes you did not tint will not bother anyone. Tint that gets into the eye can damage it. When in doubt, upper lashes only.",
+  "glossary": [
+    [
+      "under-eye shield",
+      "A gel or silicone strip, or a layer of barrier cream, placed on the skin under the lower lashes so the product does not reach the skin or the eye."
+    ],
+    [
+      "oxidative tint",
+      "Tint that is mixed with developer just before application. The mixture penetrates the hair and changes its colour for a few weeks."
+    ],
+    [
+      "patch test",
+      "Applying a little of the mixed product to a small spot behind the ear or in the crook of the elbow and waiting as the manufacturer directs, usually 48 hours, before the first treatment and after a long break."
+    ],
+    [
+      "PPD (para-phenylenediamine)",
+      "An ingredient in dark oxidative tints that causes allergy. Anyone who develops an allergy to it stays allergic for life. Many people allergic to it also react to related dyes such as PTD (toluene-2,5-diamine). In lash tint it must not exceed 2% once mixed."
+    ],
+    [
+      "black henna",
+      "A temporary henna tattoo with PPD added to make it darker. It causes strong allergic reactions. Anyone who has reacted to it does not have lash or brow tints."
+    ],
+    [
+      "sterile eyewash solution",
+      "Sterile saline for rinsing the eyes. A sealed, in-date bottle is always on the trolley for every lash or brow treatment."
+    ],
+    [
+      "contact lenses",
+      "Lenses worn on the surface of the eye. Take them out before any chemical treatment or adhesive work near the eye, because product or vapour trapped underneath irritates the eye."
+    ],
+    [
+      "dry eye",
+      "An eye that does not make enough tears, or whose tears evaporate quickly. It feels gritty and burns. Extensions and adhesive can make it worse."
+    ],
+    [
+      "eyelid inflammation (blepharitis)",
+      "Redness, itching and flaking on the rim of the eyelid, near the lash roots. A condition that an eye doctor diagnoses and treats."
+    ],
+    [
+      "permanent make-up",
+      "Pigment implanted into the skin with needles to draw a brow or a line. After every session the skin must heal completely before any treatment in the area."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest and burns quickly, type VI the darkest. The darker the skin, the more easily irritation leaves a mark."
+    ]
+  ],
+  "purpose": "To tint the lower lashes only when it is safe, with a tiny amount and full control.",
+  "sources": [
+    "US Food and Drug Administration, safety page on eye-area cosmetics: lash and brow tints and eye injuries, extensions and adhesives",
+    "California cosmetology board guidance on lash lifting and lamination: patch test, contact lenses, eyewash, products for eye use only",
+    "Lash and brow tint manufacturers' information sheets: warnings, minimum age, patch test window, shorter time after a lift (background research, no wording copied)",
+    "Lash product manufacturers' safety data sheets: first aid for eye contact"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "10–15 extra minutes"
+    ],
+    [
+      "Depth",
+      "The lash hair"
+    ],
+    [
+      "Skin types",
+      "All, after a patch test"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No"
+    ],
+    [
+      "Frequency",
+      "Together with the upper lashes"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Asking the client to look up with her eyes open",
+      "Work only while the eyes are closed."
+    ],
+    [
+      "Starting at the inner corner",
+      "From the middle outwards, and the corner last."
+    ],
+    [
+      "Tinting lashes that do not reach the shield",
+      "Leave them out."
+    ],
+    [
+      "A large pad in the corners",
+      "A fine, damp bud."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Do your eyes water easily? If they do, today we will tint only the upper lashes.\""
+    ],
+    [
+      "During",
+      "\"I am working close to your eye. Just keep your eyes closed, and if anything stings, raise your hand.\""
+    ],
+    [
+      "After",
+      "\"Everything is clean. If it burns this evening, rinse with lukewarm water and call me.\""
+    ]
+  ]
+}

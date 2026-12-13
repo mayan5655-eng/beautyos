@@ -1,0 +1,200 @@
+{
+  "id": "02-02-first-facial-skin-mapping",
+  "chapter": 2,
+  "chapterTitle": "Consultation and skin analysis",
+  "number": "2.2",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "First facial with skin mapping",
+  "subtitle": "The introductory treatment for a new client: an extended analysis by area of the face, gentle products only, and a baseline photo that the whole course is compared with.",
+  "tags": [
+    "Depth: skin surface only",
+    "75 minutes",
+    "All skin types",
+    "Once, at the start"
+  ],
+  "what": {
+    "text": "A classic facial in which much of the time goes on analysis. You divide the face into areas (forehead, nose, cheeks, chin, jawline, around the eyes, neck) and check each area separately, once before cleansing and once after. This is called [[skin mapping]]. Only gentle products are used in the treatment, and you take a baseline photo.",
+    "why": "<b>Why it works:</b> skin has different areas: an oily forehead and dry cheeks, a chin with spots and sensitive cheeks. When you map by area, you choose a mask and a treatment for each area. Gentle products at the first treatment show how the skin reacts, without risk."
+  },
+  "suits": [
+    "Every new client, after the consultation (2.1) or at the same visit",
+    "A client whose facial skin is \"confused\": partly oily, partly dry",
+    "A client planning a course who wants to see progress in photos",
+    "Darker skin, sensitive skin, and a pregnant or breastfeeding client (in the stricter column)"
+  ],
+  "contra": {
+    "items": [
+      "An active cold sore: postpone until it has fully healed",
+      "A skin infection, an open wound or an unexplained rash: do not treat, and refer to a doctor",
+      "Fresh sunburn: postpone until the skin has calmed down",
+      "A mole that has changed: do not touch it, and refer to a doctor"
+    ],
+    "why": "<b>Why:</b> even a gentle treatment involves touch, heat and extractions. On broken or infected skin they spread the problem.",
+    "adapt": [
+      "Isotretinoin now or in the last six months: no exfoliation and no extractions, only cleansing, a calming mask and moisture",
+      "Acne with deep lumps: no extractions and no massage on the area, and refer to a dermatologist",
+      "Pregnancy and breastfeeding, darker skin, sensitive skin or rosacea: follow the stricter column",
+      "A client who has not signed photo consent: treat, just without photos"
+    ]
+  },
+  "adjust": {
+    "intro": "The mapping is the same for everyone. What changes is how far you go in the treatment itself. You set the column using the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), thin or sensitive skin, [[rosacea]], marks left by spots, pregnancy and breastfeeding.",
+      "m": "Fair to medium skin (Fitzpatrick II–III), with no particular sensitivity.",
+      "r": "Thick, oily skin that has already had facials with no unusual reaction."
+    },
+    "rows": [
+      ["Exfoliation during the treatment", "Gentle gommage only, no acid", "Gommage or a gentle enzyme exfoliant", "Gommage or enzyme exfoliant"],
+      ["Heat", "No steam. A short lukewarm towel", "Steam from a distance, for a short time", "Steam as needed"],
+      ["Extractions", "Only ripe blackheads, a few", "Only what comes out with gentle pressure", "Only what comes out with gentle pressure, up to 2 attempts"],
+      ["Patch test for a new product", "Before the treatment, read after 48 hours", "Before the treatment, read after 48 hours (or the manufacturer's time, if longer)", "Before the treatment, read after at least 48 hours (or the manufacturer's time, if longer)"],
+      ["Photos", "Full face and a close-up of every problem area", "Full face and close-ups as needed", "Full face"],
+      ["Next treatment", "After 4–6 weeks", "After 4 weeks", "After 3–4 weeks"]
+    ],
+    "why": "<b>Why:</b> at the first treatment you do not yet know how the skin reacts. On darker skin irritation can leave a mark ([[PIH]]), and on sensitive skin redness that stays. The low end in every column."
+  },
+  "prep": {
+    "cards": [
+      ["When booking", "Ask her to come wearing her usual make-up, and to bring the products she uses."],
+      ["Before you start", "The {{form:general}} filled in and signed, the {{form:treatment-consent}}, and if you are taking photos, the {{form:photo-consent}} too."]
+    ],
+    "why": "<b>Why with make-up:</b> the first mapping is done with the make-up on. You see how she covers, where the make-up collects in lines and what bothers her."
+  },
+  "equipment": [
+    "Oil cleanser and a gentle water-based cleanser, pads and sponges",
+    "Magnifying lamp, assessment form and a face chart for marking areas",
+    "A phone or camera in a fixed position, a plain background and fixed lighting",
+    "Gommage or a gentle enzyme exfoliant",
+    "Gloves, gauze and a skin antiseptic",
+    "At least two masks (calming and balancing), brushes",
+    "Serum, moisturiser and sunscreen SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "photo-consent",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Forms and a short conversation",
+      "text": "Go through the {{form:general}}. If there has been no consultation, do it now following 2.1. Explain that today is an introductory treatment: plenty of checking, gentle products.",
+      "why": "<b>Why say it beforehand:</b> a client expecting a \"strong peel\" will be disappointed. When she knows it is an introductory treatment, she understands why you work gently.",
+      "check": "The form is signed and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the \"when not to treat\" list applies: postpone, or switch to a calming treatment only."
+    },
+    {
+      "title": "First mapping, with make-up",
+      "text": "Before cleansing, look area by area: where the make-up collects, where the skin is shiny, where it is flaking. Ask about sleep, sun, smoking and what she does when her skin breaks out. Mark it on the chart.",
+      "why": "<b>Why twice:</b> with make-up you see the skin as she lives with it every day. After cleansing you see the skin itself. Comparing the two shows what the make-up hides and what it makes worse.",
+      "check": "Every area on the chart has a note, even if it is \"normal\".",
+      "stop": "You see a rash or a wound under the make-up: mark it and do not work on that area."
+    },
+    {
+      "title": "Double cleanse",
+      "text": "An oil cleanser that dissolves make-up, followed by a gentle water-based cleanser ([[double cleanse]]). Remove with damp pads without rubbing, and wait a few minutes.",
+      "why": "<b>Why wait:</b> the touch of cleansing causes slight redness. If you map straight away, the skin looks more sensitive than it is.",
+      "check": "No make-up is left on the lashes, the jawline or the temples.",
+      "stop": "The cleanser stings: rinse with water and note that the skin is sensitive."
+    },
+    {
+      "title": "Second mapping, on clean skin",
+      "text": "Under the lamp, go area by area and fill in the {{form:skin-assessment}}: skin type, hydration, sensitivity, thickness, [[comedones]], spots, marks, small blood vessels and lines. Mark on the chart where each one is.",
+      "why": "<b>Why by area:</b> \"combination skin\" is not an answer. An oily forehead with comedones and dry cheeks with small blood vessels need a different treatment in each area.",
+      "check": "The assessment form is complete, and every finding is marked in its place on the chart.",
+      "stop": "A suspicious mole, an infection or acne with [[cysts]]: do not touch the area, and refer to a doctor."
+    },
+    {
+      "title": "Baseline photos",
+      "text": "Only if she has signed the {{form:photo-consent}}. Full face from the front and from both sides, in the same lighting, against the same background and from the same distance. Close-ups of the problem areas as set out in the table. How to take the photos: 2.14.",
+      "why": "<b>Why now:</b> this is the photo you will compare with in two months. A photo taken after exfoliation or heat no longer shows the starting point.",
+      "check": "The photos are sharp, in the same lighting, and saved in the client record.",
+      "stop": "The client hesitates: do not take photos. You can take them at the next treatment."
+    },
+    {
+      "title": "Gentle exfoliation and softening",
+      "text": "Gommage or a gentle enzyme exfoliant according to the column, then gentle heat as set out in the table. Test the heat on your own wrist.",
+      "why": "<b>Why gentle:</b> at the first treatment you are learning the skin. A strong reaction today will frighten the client and teach you less.",
+      "check": "The skin is smooth, with no unusual redness.",
+      "stop": "Stinging, or redness appearing in uneven patches: remove with lukewarm water and skip the heat."
+    },
+    {
+      "title": "A few extractions",
+      "text": "Only comedones that come out with gentle pressure, with fingers wrapped in gauze. At the first treatment less is better. What does not come out stays for the next treatment.",
+      "why": "<b>Why only a few:</b> extractions are the part that leaves the most marks. At the first treatment you do not yet know how the skin heals.",
+      "check": "The comedone comes out whole with gentle pressure.",
+      "stop": "Two attempts with no result, blood or pain: leave it."
+    },
+    {
+      "title": "Masks by area",
+      "text": "Apply a different mask to each area according to the mapping: for example a balancing one on the forehead and nose, and a calming or hydrating one on the cheeks. Light massage while the mask works, avoiding inflamed areas.",
+      "why": "<b>Why several masks:</b> this way the client sees at the very first treatment that the mapping was worth it, and every area gets what it needs.",
+      "check": "Every area has had the mask marked for it.",
+      "stop": "Itching or stinging under a mask: remove it from that area at once."
+    },
+    {
+      "title": "Finishing and plan",
+      "text": "Serum, moisturiser and sunscreen. Show the client the chart, explain what you found and what the plan is, and fill in the decision and the column on the assessment form.",
+      "why": "<b>Why show the chart:</b> when the client sees the map of her skin, she understands why each treatment in the course is different and why the home routine matters.",
+      "check": "The decision, the column and the plan are written down, and the client knows what to do at home."
+    }
+  ],
+  "after": {
+    "items": [
+      "No make-up until the evening, and if she must, only light mineral make-up",
+      "Slight redness or one or two spots in the first few days are possible",
+      "No sauna, swimming pool or home exfoliation for 48 hours",
+      "Sunscreen every morning",
+      "Notice how the skin feels over the next few days and mention it at the next treatment"
+    ],
+    "why": "<b>Why:</b> after extractions the skin has tiny openings that have not closed yet, and bacteria from make-up, a swimming pool or sweat get into them easily. What the client tells you about the days afterwards is part of the mapping, and helps you choose the next treatment."
+  },
+  "doctor": "Refer to a doctor if you see: a mole or lesion that has changed, bleeds or does not heal. Acne with deep lumps, cysts or scars forming now. A rash around the mouth or eyes that gets worse with creams. Signs of infection. Persistent redness with eye symptoms or thickening of the nose. A reaction that does not pass within 48 hours.",
+  "series": {
+    "cards": [
+      ["Frequency", "Once, at the start. Repeat the mapping about every 3 months, or when the skin changes (season, pregnancy, a medicine)."],
+      ["Records you must keep", "The area chart, the assessment form, the products used and how the skin reacted, and the baseline photos (only with written consent)."]
+    ],
+    "why": "<b>Why repeat the mapping:</b> skin changes with the season, with age and with treatments. Repeat mapping shows you and the client what has improved and what needs to change."
+  },
+  "tip": "Write on the chart what is good about the skin too, not only the problems. \"Small pores on the cheeks, even tone on the forehead\". A client who also hears a genuine compliment trusts your analysis more.",
+  "glossary": [
+    ["skin mapping", "Checking the skin by area of the face, each area separately, and marking the findings on a chart. Done before and after cleansing."],
+    ["double cleanse", "Cleansing in two stages: first an oil cleanser that dissolves make-up and oil, then a water-based cleanser."],
+    ["comedones", "Blocked pores. A blackhead is an open blockage, a whitehead is a closed blockage under the skin."],
+    ["cysts", "Painful, deep lumps under the skin in severe acne. Do not squeeze them. They need a dermatologist."],
+    ["Fitzpatrick scale", "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. I is the fairest, VI the darkest."],
+    ["rosacea", "A chronic skin condition with redness on the cheeks and nose, visible small blood vessels and sometimes spots."],
+    ["patch test", "Applying a small amount of a product to a small, hidden area and reading it after a set time, before you apply it to the whole face."],
+    ["PIH (post-inflammatory hyperpigmentation)", "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin."]
+  ],
+  "purpose": "To get to know the skin area by area, see how it reacts to gentle products, and keep a starting point in photos.",
+  "sources": [
+    "Skin mapping and analysis methods of professional skincare companies: mapping before and after cleansing (background research, no wording copied)",
+    "Structure of the classic facial, based on publicly available professional protocols",
+    "Israeli Ministry of Health, uniform specification for beauty treatment businesses (2021)"
+  ],
+  "reviewed": null,
+  "glance": [
+    ["Time", "75 minutes"],
+    ["Depth", "Skin surface only"],
+    ["Skin types", "All"],
+    ["Pregnancy and breastfeeding", "Allowed, in the stricter column"],
+    ["Frequency", "Once, repeat mapping every 3 months"],
+    ["Level", "Beginner"]
+  ],
+  "mistakes": [
+    ["Mapping only after cleansing", "Map with the make-up on as well. You see what she hides and how she lives with her skin."],
+    ["Trying to impress at the first treatment", "Gentle products only. Today's reaction teaches you about the whole course."],
+    ["Taking photos in whatever light the room has", "Fixed lighting, background and distance, otherwise you cannot compare."],
+    ["Writing \"combination skin\" and moving on", "Mark what is in each area, and choose a mask for each area."]
+  ],
+  "say": [
+    ["Before", "\"Today I am getting to know your skin. We will check each area, take a starting photo if you like, and work gently.\""],
+    ["During", "\"Here on the forehead there are more blocked pores, and on the cheeks the skin is drier. So each area gets a different mask.\""],
+    ["After", "\"This is the map of your skin. At the next treatment we will compare with it. Notice how your skin feels over the next few days and tell me.\""]
+  ]
+}

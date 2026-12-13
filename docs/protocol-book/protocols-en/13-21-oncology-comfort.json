@@ -1,0 +1,269 @@
+{
+  "id": "13-21-oncology-comfort",
+  "chapter": 13,
+  "chapterTitle": "Special client groups",
+  "number": "13.21",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Comfort facial during and after cancer treatment",
+  "subtitle": "A short, gentle facial for a client having cancer treatment or after it: no fragrance and no devices, and during treatment also no exfoliation and no extractions. The aim is comfort and moisture, not correction.",
+  "tags": [
+    "Depth: skin surface only",
+    "30–45 minutes",
+    "Sensitive, dry skin",
+    "Whenever suits her"
+  ],
+  "what": {
+    "text": "Cancer treatments (chemotherapy, radiotherapy, targeted or biological treatments) change the skin: it becomes very dry, thin and sensitive, sometimes with an acne-like rash or changes in colour. Immunity can also drop. The treatment here is very gentle cleansing, moisture, a calming mask and soft touch, with nothing that opens the skin.",
+    "why": "<b>Why it is done this way:</b> professional skincare companies that have built protocols for clients going through cancer treatment work exactly like this: gentle cleansing, a calming mask, moisture and mineral protection, and massage only if her health allows. When immunity is low, any break in the skin is a risk of infection, so there are no extractions and no exfoliation. This is comfort care only. It does not treat the illness or the side effects of her treatment."
+  },
+  "suits": [
+    "A client having chemotherapy, radiotherapy or a targeted or biological treatment",
+    "A client who has finished treatment, in the months afterwards",
+    "Very dry, sensitive, flaking or itchy skin from the treatment",
+    "A client who needs an hour of comfort and calm touch"
+  ],
+  "contra": {
+    "items": [
+      "A temperature, or days when her oncology team has told her that her immunity is low: postpone. With a temperature during treatment, she contacts her oncology team straight away, as they have told her to",
+      "Skin in an area being treated with radiotherapy now, or that has not yet healed from radiotherapy: do not touch it",
+      "An open wound, an infection, a new rash or an active cold sore (herpes): do not treat the area, and refer her to her oncology team",
+      "A central line or port in the chest or arm: do not touch it and do not put weight on it"
+    ],
+    "why": "<b>Why:</b> when immunity is low, even a small scratch can turn into an infection. Skin treated with radiotherapy is very vulnerable, and any friction or product on it can make the damage worse.",
+    "adapt": [
+      "Lymph nodes removed from the neck or armpit: no massage and no pressure on that side of the neck or on that arm, because of the risk of [[lymphoedema]] (lasting swelling in the arm or neck)",
+      "A low blood count or a tendency to bleed, as her oncology team has said: very light touch, no pressure and no extractions",
+      "Nausea: no scents at all, a short treatment, and the option of stopping",
+      "Hair loss and a sensitive scalp: no scalp massage unless she asks for it, and then very light touch",
+      "If her oncology team has given her guidance on skin care: work by it"
+    ]
+  },
+  "adjust": {
+    "intro": "Every column here is gentle. They change with the stage: during treatment, just after it, or months later. When in doubt, work in the stricter column. The [[Fitzpatrick scale]] matters here too, because some treatments change the colour of the skin.",
+    "who": {
+      "s": "During active treatment, low immunity, radiotherapy to the face or neck, a rash from the treatment.",
+      "m": "Recently finished treatment, the skin is dry and sensitive.",
+      "r": "Months after finishing treatment, the skin has settled."
+    },
+    "rows": [
+      [
+        "Cleansing",
+        "A very gentle cream cleanser, once, pressing",
+        "A gentle cream cleanser",
+        "A gentle cleanser"
+      ],
+      [
+        "Exfoliation",
+        "None",
+        "None",
+        "A gentle enzyme, only once the skin has settled"
+      ],
+      [
+        "Extractions",
+        "None",
+        "None",
+        "Only a single ripe blackhead"
+      ],
+      [
+        "Face massage",
+        "Very light touch, or none",
+        "Soft",
+        "Soft"
+      ],
+      [
+        "Scents",
+        "None at all",
+        "None",
+        "Fragrance-free"
+      ],
+      [
+        "Duration",
+        "30 minutes",
+        "30–45 minutes",
+        "45 minutes"
+      ]
+    ],
+    "why": "<b>Why no exfoliation during treatment:</b> the skin is already thin and flaking from the treatment. More exfoliation opens it to infection and irritation. Once the skin settles, return gradually."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask what stage she is at, whether she has had radiotherapy and where, whether lymph nodes were removed, whether her oncology team has given her guidance on her skin, and whether she has been told her blood count is low."
+      ],
+      [
+        "On the day of the treatment",
+        "Ask how she is feeling today. If she has a temperature or unusual weakness, postpone without asking twice."
+      ]
+    ],
+    "why": "<b>Why ask about lymph nodes:</b> on the side where lymph nodes were removed there is a risk of lymphoedema, and massage or pressure there can trigger it."
+  },
+  "equipment": [
+    "Disposable gloves",
+    "Gentle fragrance-free cream cleanser",
+    "Soft, lukewarm towels, disposable or washed hot",
+    "Fragrance-free calming mask (gel or cream)",
+    "Rich fragrance-free moisturiser",
+    "Mineral sunscreen",
+    "Support pillows and a blanket"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. Complete the {{form:skin-assessment}}. Record the stage of treatment, the areas treated with radiotherapy, the side where lymph nodes were removed, and any guidance from her oncology team.",
+      "why": "<b>Why record everything:</b> her condition changes from treatment to treatment, and at every visit you need to know what has changed.",
+      "check": "No temperature, no open wound, and it is clear which areas you do not touch.",
+      "stop": "A temperature, low immunity, a new rash or a wound."
+    },
+    {
+      "title": "Hygiene",
+      "text": "Wash your hands, wear gloves for the whole treatment, and use clean towels.",
+      "why": "<b>Why gloves for the whole treatment:</b> her immunity may be low, and on any given day you cannot know how low.",
+      "check": "Everything is clean and ready."
+    },
+    {
+      "title": "Position",
+      "text": "Semi-reclined, with pillows and a blanket. Put nothing on the port or central line.",
+      "why": "<b>Why a blanket:</b> during treatment many clients feel cold, even in a warm room.",
+      "check": "She is comfortable and warm."
+    },
+    {
+      "title": "Gentle cleansing",
+      "text": "A cream cleanser, pressed on, with no rubbing. Do not touch an area treated with radiotherapy.",
+      "why": "<b>Why pressing:</b> thin, dry skin cracks with any friction.",
+      "check": "The skin is clean and not red.",
+      "stop": "Burning or redness: remove with lukewarm water."
+    },
+    {
+      "title": "Calming mask",
+      "text": "A fragrance-free gel or cream mask, for the time the manufacturer gives. While the mask is on, if she would like it, soft touch on the hands, but not on the arm on the side where lymph nodes were removed.",
+      "why": "<b>Why touch on the hands:</b> many clients at this time say they miss touch more than any treatment.",
+      "check": "She is calm.",
+      "stop": "Nausea or weakness: remove the mask and stop."
+    },
+    {
+      "title": "Moisture and light massage",
+      "text": "A rich moisturiser with very soft movements, as the table says. No pressure on the side of the neck where lymph nodes were removed.",
+      "illustration": "face-passes.svg",
+      "why": "<b>Why soft:</b> the aim is comfort and moisture. A firm massage adds nothing here.",
+      "check": "The skin is soft and moist."
+    },
+    {
+      "title": "Protection and finishing",
+      "text": "Mineral sunscreen. Help her get up slowly, and check that she is not dizzy.",
+      "why": "<b>Why mineral:</b> some treatments increase sensitivity to the sun, and mineral protection irritates sensitive skin less.",
+      "check": "She gets up without dizziness."
+    }
+  ],
+  "after": {
+    "items": [
+      "A rich fragrance-free moisturiser, several times a day",
+      "Mineral sunscreen, a hat and shade",
+      "No products with fragrance, alcohol or acids",
+      "Any new rash, wound or change in the skin: tell her oncology team"
+    ],
+    "why": "<b>Why tell the team:</b> changes in the skin can be a side effect of the treatment, and her oncology team needs to know about them."
+  },
+  "doctor": "Refer her to her oncology team if there is: an acne-like rash or a new rash, a wound that does not heal, redness or blisters in an area treated with radiotherapy, swelling in the arm or neck (suspected lymphoedema), signs of infection, or a temperature. With a temperature during treatment she contacts her oncology team straight away. These are effects of the medical treatment and are not for cosmetic treatment. Emergency (for example difficulty breathing, or she collapses): call 999.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Whatever suits her and the stage she is at. Many clients come between treatment cycles, when they feel better."
+      ],
+      [
+        "Records you must keep",
+        "At every visit: the stage of treatment, the areas you do not touch, the products, and how the skin reacted."
+      ]
+    ],
+    "why": "<b>Why record it at every visit:</b> the situation changes quickly, and the records help you avoid touching an area you must not by mistake."
+  },
+  "tip": "Before the treatment, ask her what she wants from this hour. Some want to talk, some want complete quiet, and some just want someone to look after them without questions about the illness. Let her choose.",
+  "glossary": [
+    [
+      "lymphoedema",
+      "Lasting swelling in the arm, hand or neck after lymph nodes are removed or after radiotherapy. It needs medical treatment, so do not massage on that side."
+    ],
+    [
+      "port",
+      "A small device under the skin, usually in the chest, through which she receives treatment into a vein. Do not touch it and do not press on it."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and tends to get marks after irritation."
+    ]
+  ],
+  "purpose": "To give a client during or after cancer treatment an hour of comfort, moisture and calm touch, with the lowest possible risk to the skin.",
+  "sources": [
+    "Protocols from professional skincare companies for clients going through cancer treatment: gentle cleansing, a calming mask, moisture and mineral protection, massage depending on health (background research, no wording copied)",
+    "DermNet on dry skin: medicines that cause dryness, including biological treatments",
+    "Background research on lymphatic massage: lymphoedema after cancer treatment is a matter for medical treatment",
+    "The structure of facials for special client groups in the protocols of professional skincare companies (background research, no wording copied)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "30–45 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Sensitive and dry"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Whenever suits her"
+    ],
+    [
+      "Level",
+      "Experienced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "A \"little\" exfoliation for skin that is flaking",
+      "During treatment, no exfoliation at all."
+    ],
+    [
+      "Massage on the side where lymph nodes were removed",
+      "Ask beforehand and mark it in her record."
+    ],
+    [
+      "A cream with a light scent",
+      "No scent at all. Even a light scent can trigger nausea."
+    ],
+    [
+      "Trying to treat a rash from her cancer treatment",
+      "Refer her to her oncology team."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Today is only comfort and moisture, with nothing that irritates. What would you like from this hour?\""
+    ],
+    [
+      "During",
+      "\"If anything is unpleasant, a smell or a touch, tell me and we will stop.\""
+    ],
+    [
+      "After",
+      "\"Moisturiser several times a day, and sun protection. And any change in your skin, tell your oncology team.\""
+    ]
+  ]
+}

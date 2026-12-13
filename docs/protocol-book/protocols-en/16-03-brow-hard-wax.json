@@ -1,0 +1,326 @@
+{
+  "id": "16-03-brow-hard-wax",
+  "chapter": 16,
+  "chapterTitle": "Threading and brows",
+  "number": "16.3",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Brows with hard wax",
+  "subtitle": "Brow shaping with hard wax in small pieces: a retinoid check beforehand, testing the temperature twice, and firm skin support during the pull.",
+  "tags": [
+    "Depth: skin surface and follicle",
+    "15–20 minutes",
+    "Everyone with adjustments, no retinoids",
+    "When the hair grows back"
+  ],
+  "what": {
+    "text": "[[hard wax]] hardens around the hairs and is pulled off without a strip. It grips the hair more than the skin, so it is the wax that suits brows. Work in small pieces, each on a small area, and hold the skin taut during the pull.",
+    "why": "<b>Why it works:</b> when the skin is taut and the pull is fast and low, the hair comes out from the root and the skin stays in place. A small piece gives precise control of the line and stops a big piece from taking hairs from inside the brow."
+  },
+  "suits": [
+    "Lots of fine hair under the arch and above the brow",
+    "A client who has had facial waxing before with no reaction",
+    "Fair to medium skin ([[Fitzpatrick scale]] I–III). On darker skin only in the stricter column and after a small test",
+    "Pregnancy and breastfeeding: only with care and after a conversation, in the stricter column. The skin is more sensitive, so start on a small area"
+  ],
+  "contra": {
+    "items": [
+      "A wound, rash, inflamed spot, sunburn or infection in the brow area: do not treat until the skin has healed",
+      "[[flat warts]] or [[molluscum]] in the area: do not work on them or next to them, and refer her to a doctor",
+      "A mole inside the brow: do not remove hairs growing from it and do not apply wax over it",
+      "Scaling, broken hairs or bald patches in the brow: do not touch, and refer her to a doctor",
+      "[[permanent make-up]] in the brows that has not yet healed: do not treat the area (see 16.13)",
+      "[[retinoids]] (retinol or a prescription cream) on the area in the last few days: no wax",
+      "[[isotretinoin (e.g. Roaccutane)]] tablets during treatment: no wax and no thread. After the last tablet, wait at least six months (accepted practice). In the meantime only tweezers for single hairs, when the skin is intact (16.6)",
+      "Acids, a peel, [[microdermabrasion]] or [[dermaplaning]] on the face in the last few days: no wax",
+      "An area waxed in the last 24 hours, or sunburn: no"
+    ],
+    "why": "<b>Why:</b> wax also grips the top layer of the skin. When that layer is thin, because of a retinoid, isotretinoin or a peel, it tears off with the wax and leaves an open wound that can leave a mark.",
+    "adapt": [
+      "A retinoid or a recent peel: switch to tweezers (16.6), or to thread (16.4) only if the skin is intact, not thin and not cracked. Isotretinoin: tweezers only (16.6)",
+      "Darker skin, [[rosacea]], pregnancy and breastfeeding: the stricter column",
+      "A known allergy to rosin (colophony) or fragrance: ask about the wax ingredients and do a small test first"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group by the [[Fitzpatrick scale]], the {{form:hair-removal}} and the {{form:brows-lashes}}. With wax, the difference between the columns is mostly in temperature, number of passes and cooling.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), sensitive or thin skin, rosacea, pregnancy and breastfeeding, first treatment.",
+      "m": "Fair to medium skin (Fitzpatrick II–III), has had facial waxing before with no reaction.",
+      "r": "Thick skin and thick hair, a regular client with no reactions."
+    },
+    "rows": [
+      [
+        "First treatment",
+        "A small area under the arch only, and watch the reaction",
+        "To the marked line, small pieces",
+        "To the marked line"
+      ],
+      [
+        "Wax temperature",
+        "At the low warm end the manufacturer allows",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Passes over the same spot",
+        "One only",
+        "One, and tweezers for what is left",
+        "Up to two, with protective oil"
+      ],
+      [
+        "Piece size",
+        "Very small",
+        "Small",
+        "Small"
+      ],
+      [
+        "Cooling afterwards",
+        "A cool compress for a few minutes",
+        "Pressing with the hand and a short compress",
+        "Pressing with the hand"
+      ],
+      [
+        "Test for a new wax",
+        "A small test first",
+        "As needed",
+        "As needed"
+      ],
+      [
+        "Sun afterwards",
+        "No direct sun for 48 hours, and sun protection",
+        "24 hours",
+        "24 hours"
+      ]
+    ],
+    "why": "<b>Why:</b> on darker skin, heat and repeated pulling are the main causes of a mark ([[PIH]]). On sensitive skin and in pregnancy the skin reacts more strongly. So in the stricter column you work less hot, once only, and test on a small area first."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "No retinol on the brow area in the days before, no peels and no acids. If she is taking isotretinoin: book her for tweezers only."
+      ],
+      [
+        "Before she arrives",
+        "The wax is heated as the manufacturer says. Enough disposable spatulas for a new spatula with every dip."
+      ]
+    ],
+    "why": "<b>Why a new spatula with every dip:</b> a spatula that has touched the skin and is dipped again puts bacteria and skin cells into the pot, and they pass to the next client. Wax that has touched a client never goes back into the pot."
+  },
+  "equipment": [
+    "Facial [[hard wax]] in a heater whose temperature has been checked",
+    "Small disposable spatulas",
+    "[[skin antiseptic]] and pads",
+    "Pre-wax oil",
+    "A product for removing wax residue",
+    "[[slanted tweezers]] after [[high-level disinfection]]",
+    "A cool compress, gauze",
+    "Disposable gloves",
+    "Disposable couch roll"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "brows-lashes",
+    "hair-removal",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and the retinoid check",
+      "text": "The client fills in the {{form:general}}, the {{form:brows-lashes}}, the {{form:hair-removal}} and the {{form:treatment-consent}}. Ask directly about retinol, acne creams, isotretinoin, acids, a peel or a device treatment in the last few weeks.",
+      "why": "<b>Why ask directly:</b> clients do not think of their night cream as a \"medicine\". The question \"Do you put anything on before bed?\" finds the retinol.",
+      "check": "No retinoid, no isotretinoin and no recent peel.",
+      "stop": "One of them applies: no wax. Switch to thread or tweezers."
+    },
+    {
+      "title": "Line, cleansing and antisepsis",
+      "text": "Brush and mark following 16.1. Clean, apply [[skin antiseptic]] and wait for it to dry. A very thin layer of pre-wax oil.",
+      "why": "<b>Why oil:</b> the oil makes a thin barrier between the wax and the skin. The wax grips the hair and less of the skin.",
+      "check": "The skin is dry, the oil very thin."
+    },
+    {
+      "title": "Testing the temperature twice",
+      "text": "Dip a new spatula. Test the temperature on the inside of your own wrist, then touch a small spot next to her brow and ask.",
+      "why": "<b>Why twice:</b> wax that has got too hot causes a burn. The skin on your wrist does not feel like the thin skin next to her eye.",
+      "check": "The temperature is comfortable for her.",
+      "stop": "Too hot: wait for it to cool, and do not apply."
+    },
+    {
+      "title": "Applying in small pieces",
+      "text": "Apply a layer in the direction of growth on a small area, with a slightly thicker edge at the end so there is something to grip. Do not go near the hairs of the line.",
+      "why": "<b>Why a thick edge:</b> the edge gives grip, and the wax comes off in one piece without breaking on the skin.",
+      "check": "The piece is small and inside the area outside the line."
+    },
+    {
+      "title": "Support and pull",
+      "text": "When the wax has hardened, stretch the skin with two fingers on one side. Pull fast, low and close to the skin, against the direction of growth. Press on the spot with your hand straight away.",
+      "why": "<b>Why firm support:</b> skin that is not held is pulled along with the wax. Next to the eye the skin is thin, and a pull without support causes a small bruise or lifting.",
+      "check": "The hairs are out and the skin is intact.",
+      "stop": "The skin is shiny, moist or bleeding: do not go over the spot again. Cool it, apply antiseptic and record it."
+    },
+    {
+      "title": "Stray hairs and cooling",
+      "text": "Stray hairs with tweezers. Remove wax residue with the right product, and put on a cool compress following the table.",
+      "why": "<b>Why no more wax:</b> a second pass on skin that has already been pulled raises the risk of lifting and a mark. Tweezers for a single hair are gentler.",
+      "check": "No wax residue, and the skin is calm."
+    },
+    {
+      "title": "Mirror and records",
+      "text": "A mirror for the client, small corrections with tweezers, and a note in her records.",
+      "why": "<b>Why record the reaction:</b> if the skin went redder than usual, next time you start in the stricter column.",
+      "check": "She is happy and the record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "24 hours with no make-up on the brows, no sauna or swimming pool, no direct sun and no sweating from exercise",
+      "Two days with no retinol, acids or exfoliation on the area",
+      "Do not scratch or pick",
+      "If there is redness: a clean cool compress, not ice directly on the skin"
+    ],
+    "why": "<b>Why no sun:</b> after waxing the skin is irritated. Sun on irritated skin raises the risk of a mark, especially on darker skin."
+  },
+  "doctor": "Refer her to her GP, or NHS 111 if it is urgent, if there is: a burn with a blister bigger than a small spot. An open wound that does not heal within a few days. Pus, swelling or redness that spreads, or a fever. New bumps in the area in the weeks afterwards.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "When the hair grows back. Waxing too early snaps short hairs instead of pulling them out."
+      ],
+      [
+        "Records you must keep",
+        "The retinoids and medicines you asked about, the wax temperature, the number of passes, the skin's reaction."
+      ]
+    ],
+    "why": "<b>Why write down her answer about retinoids:</b> if there is lifting, the record shows that you asked and what she answered."
+  },
+  "tip": "If you are not sure the skin is ready for wax, do thread or tweezers today. The wax can wait until next time. Lifting next to the brow shows for weeks.",
+  "glossary": [
+    [
+      "hard wax",
+      "Wax that hardens on the hair and is pulled off without a strip. It grips the hair more than the skin, so it suits small areas such as the brows."
+    ],
+    [
+      "skin antiseptic",
+      "An antiseptic applied to the skin before hair removal and left to dry. That gives it time to work, as the hygiene specification requires."
+    ],
+    [
+      "retinoids",
+      "Vitamin A ingredients: retinol in cosmetics, and prescription creams. They thin the top layer of the skin, so wax or a chemical product can irritate it or lift it."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "A strong prescription medicine for acne. The skin becomes thin and fragile. During treatment and for six months after the last tablet, no wax and no thread."
+    ],
+    [
+      "high-level disinfection",
+      "The disinfection that the hygiene specification requires for tools that touch skin that may not be intact, such as tweezers. By heat or by a product, following the manufacturer. A tool that has touched blood goes for sterilisation."
+    ],
+    [
+      "slanted tweezers",
+      "Tweezers with a tip cut at an angle. They grip a single hair close to the root."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest and burns quickly, type VI the darkest. The darker the skin, the more easily irritation leaves a mark."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a cut, a burn or a strong pull. Common on darker skin and can last for months."
+    ],
+    [
+      "flat warts",
+      "Small, flat, skin-coloured bumps caused by a virus. They pass on through touch, thread and wax, and spread along the line."
+    ],
+    [
+      "molluscum",
+      "Small, smooth, shiny bumps with a dip in the middle, caused by a virus. They pass on through touch and thread, so you do not work on them."
+    ],
+    [
+      "permanent make-up",
+      "Pigment implanted into the skin with needles to draw a brow or a line. After every session the skin must heal completely before any treatment in the area."
+    ],
+    [
+      "microdermabrasion",
+      "Mechanical abrasion of the top layer of the skin with a device."
+    ],
+    [
+      "dermaplaning",
+      "Gentle scraping of the top layer of the skin and the vellus hair with a blade."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ]
+  ],
+  "purpose": "To shape the brow with hard wax without lifting the skin, without a burn and without damaging the line.",
+  "sources": [
+    "A manufacturer's professional waxing guide: hard wax for the face, testing the temperature on the wrist, small areas, supporting the skin (background research, no wording copied)",
+    "California Board of Barbering and Cosmetology waxing safety guidance: contraindications, no double dipping, gloves",
+    "Ministry of Health uniform specification for businesses offering non-medical body treatments (Israel, item 1.4a): single-use thread, disinfecting tools, skin antisepsis before hair removal",
+    "DermNet NZ: isotretinoin (\"shave rather than wax\" during treatment)",
+    "Clinical studies on the spread of warts, molluscum and fungal infection after threading and waxing on the face",
+    "Accepted professional knowledge not verified in an open source (flagged for professional review): waiting six months after isotretinoin before waxing"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "15–20 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface and follicle"
+    ],
+    [
+      "Skin types",
+      "All with adjustments, no retinoids"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "With care, after a conversation"
+    ],
+    [
+      "Frequency",
+      "When the hair grows back"
+    ],
+    [
+      "Level",
+      "Intermediate"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Forgetting to ask about retinol",
+      "A standard question at every wax, even for a long-standing client."
+    ],
+    [
+      "A piece that is too big",
+      "A small area, so the line stays under control."
+    ],
+    [
+      "Pulling upwards, away from the skin",
+      "A low pull, close to the skin, with support."
+    ],
+    [
+      "A second pass on skin that has gone red",
+      "The rest with tweezers."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Do you put anything on your face at night? Retinol, a cream for spots? That decides whether we wax today.\""
+    ],
+    [
+      "During",
+      "\"I am testing the temperature on a small spot. Does it feel hot?\""
+    ],
+    [
+      "After",
+      "\"No retinol on the area for two days, and no sun or sauna until tomorrow.\""
+    ]
+  ]
+}

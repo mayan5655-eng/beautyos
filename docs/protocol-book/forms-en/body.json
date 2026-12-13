@@ -1,0 +1,53 @@
+{
+  "id": "body",
+  "order": 11,
+  "lang": "en-GB",
+  "title": "body and massage supplement",
+  "who": "Client",
+  "when": "Before body treatments, massage and wraps",
+  "questions": [
+    {
+      "section": "Before a body treatment"
+    },
+    {
+      "q": "Have you ever had a deep vein thrombosis (DVT) or blood clots?",
+      "type": "yesno",
+      "ifYes": "No massage on the legs. Work on the upper body only."
+    },
+    {
+      "q": "Have you had surgery in the last six months?",
+      "type": "yesno",
+      "ifYes": "Ask when the surgery was and whether the area has fully healed. Do not treat an area that has not healed."
+    },
+    {
+      "q": "Do you have high blood pressure or a heart condition?",
+      "type": "yesno",
+      "ifYes": "No heat and no hot wraps."
+    },
+    {
+      "q": "Do you suffer from claustrophobia?",
+      "type": "yesno",
+      "ifYes": "No closed wrap."
+    },
+    {
+      "q": "Are you allergic to iodine or seafood?",
+      "type": "yesno",
+      "ifYes": "No seaweed wrap."
+    },
+    {
+      "q": "Do you have varicose veins or swelling in your legs?",
+      "type": "yesno",
+      "ifYes": "No deep massage over the varicose veins."
+    },
+    {
+      "section": "Declaration and signature"
+    },
+    {
+      "q": "I confirm that all the information I have given is true and complete, and that I will tell the therapist if anything changes before my next treatment. I consent to this health information being kept as described in the consultation form.",
+      "type": "choice",
+      "options": [
+        "I confirm"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,350 @@
+{
+  "company": "KB Pure",
+  "companyHe": "KB Pure (the website writes the brand only in Latin letters; 'קייביפיור' is the phonetic Hebrew rendering)",
+  "website": "https://kb-pure.co.il/",
+  "identifiedConfidence": "high",
+  "identificationNote": "'קייביפיור' is the phonetic Hebrew spelling of 'KB Pure'. The official Hebrew site kb-pure.co.il describes itself as Israeli derma-cosmetics for acne, pigmentation, ageing and sensitive skin, for home use and the clinic, with courses and certificates for cosmeticians. kb-pure.com is an unbuilt placeholder WordPress site. Third-party pages (a supplier directory, a Mizrahi-Tefahot clinic page) also describe KB-Pure as an Israeli professional derma-cosmetic maker selling via cosmeticians, alongside Hava Zingboim products. Use='professional' = products in the site category 'תכשירים לטיפול בקליניקה'; use='retail' = the home-care series (acne, pigmentation, anti-ageing, young skin, repair & calming), which are dispensed/recommended by cosmeticians.",
+  "checked": "2026-12-06",
+  "products": [
+    {
+      "name": "GLYCOPURE ACTIVE",
+      "category": "peel-combination",
+      "use": "professional",
+      "actives": "Glycolic acid, lactic acid, salicylic acid, phytic acid, urea",
+      "concentration": "32% total AHA+BHA active (maker states a combined figure only; no per-acid breakdown)",
+      "ph": null,
+      "url": "https://kb-pure.co.il/product/glycopure-active/",
+      "note": "Maker's anti-ageing / intensive renewal peel; layers set by protocol; maker states Fitzpatrick 1-4 only."
+    },
+    {
+      "name": "FIX PURE PEEL",
+      "category": "peel-combination",
+      "use": "professional",
+      "actives": "Lactic acid, salicylic acid, urea, glycerin, panthenol",
+      "concentration": null,
+      "ph": null,
+      "url": "https://kb-pure.co.il/product/fix-pure-peel/",
+      "note": "AHA+BHA keratolytic peel for acne, extraction-prep and inflammation protocols; one or two layers per protocol."
+    },
+    {
+      "name": "PHYTO PEEL",
+      "category": "peel-brightening",
+      "use": "professional",
+      "actives": "Phytic acid, kojic acid, glycolic acid, lactic acid, panthenol",
+      "concentration": null,
+      "ph": null,
+      "url": "https://kb-pure.co.il/product/phyto-peel/",
+      "note": "Brightening/renewal peel; maker says suitable for all skin tones, layers per protocol."
+    },
+    {
+      "name": "MELANIE – PEEL SERUM",
+      "category": "peel-retinol",
+      "use": "professional",
+      "actives": "Retinol, bakuchiol, mandelic acid, oleyl adapalenate, trifarotenyl caprylate, retinyl palmitate",
+      "concentration": null,
+      "ph": null,
+      "url": "https://kb-pure.co.il/product/melanie-peel-serum/",
+      "note": "Professional-use-only retinol peel serum for anti-ageing and pigmentation incl. melasma; requires pre-treatment skin prep and post-care per maker."
+    },
+    {
+      "name": "MULTI-NEEDS EXFO ASAI",
+      "category": "enzyme-peel",
+      "use": "professional",
+      "actives": "Papain, hydrolyzed sponge micro-particles, mandelic acid, salicylic acid, succinic acid, gluconolactone",
+      "concentration": null,
+      "ph": null,
+      "url": "https://kb-pure.co.il/product/multi-needs-exfo-asai/",
+      "note": "Combined enzymatic + acid + mechanical (sponge spicule-type particles) powder, mixed with COOL GEL MASSAGE; aimed at post-acne marks/texture."
+    },
+    {
+      "name": "SPIRULINA POWDER",
+      "category": "enzyme-peel",
+      "use": "professional",
+      "actives": "Papain, bromelain, hydrolyzed sponge micro-particles, mandelic acid, salicylic acid, succinic acid, gluconolactone, spirulina extract, camu camu",
+      "concentration": null,
+      "ph": null,
+      "url": "https://kb-pure.co.il/product/spirulina-powder/",
+      "note": "Combined enzymatic + acid + mechanical powder peel for texture smoothing."
+    },
+    {
+      "name": "COOL GEL MASSAGE",
+      "category": "massage-cream-or-oil",
+      "use": "professional",
+      "actives": "Glycerin, panthenol, allantoin, Centella asiatica extract, menthol",
+      "concentration": null,
+      "ph": null,
+      "url": "https://kb-pure.co.il/product/cool-gel-massage/",
+      "note": "Oil-free cooling massage gel; also used as gel mask and as the mixing medium for EXFO ASAI."
+    },
+    {
+      "name": "VICTORIA – HEATING MASK",
+      "category": "mask-hydrating",
+      "use": "professional",
+      "actives": "Vanillyl butyl ether (warming), glycerin, lactic acid, zeolite, dragon fruit extract",
+      "concentration": null,
+      "ph": null,
+      "url": "https://kb-pure.co.il/product/victoria-heating-mask/",
+      "note": "Warming massage mask for the finishing stage of anti-ageing/hydration treatments; contains lactic acid (no % stated)."
+    },
+    {
+      "name": "ELIZABETH – WHITENING & RICH MOIST CARE",
+      "category": "mask-hydrating",
+      "use": "professional",
+      "actives": "Alpha-arbutin, kojic acid, ascorbyl tetraisopalmitate, sea buckthorn oil, jojoba oil",
+      "concentration": null,
+      "ph": null,
+      "url": "https://kb-pure.co.il/product/elizabeth-whitening-and-rich-moist-care/",
+      "note": "Rich brightening + moisture mask for professional brightening treatments and finishing after drying treatments; for dry/oil-poor skin."
+    },
+    {
+      "name": "SKIN RELAXER MASK 250ML",
+      "category": "mask-calming",
+      "use": "professional",
+      "actives": "Calamine, zinc oxide, camphor, babassu oil, squalane, biosaccharide gum-1, sea whip extract",
+      "concentration": null,
+      "ph": null,
+      "url": "https://kb-pure.co.il/product/skin-relaxer-mask-250ml/",
+      "note": "Clinic size; rich calming finishing mask for redness, dryness and irritation after treatments."
+    },
+    {
+      "name": "SKIN RELAXER PEEL OFF MASK",
+      "category": "mask-alginate",
+      "use": "professional",
+      "actives": "Algin, green tea extract, montmorillonite, Laminaria digitata, methyl diisopropyl propionamide (cooling agent)",
+      "concentration": null,
+      "ph": null,
+      "url": "https://kb-pure.co.il/product/skin-relaxer-peel-off-mask/",
+      "note": "Cooling alginate peel-off mask, applied over other masks via gauze as the final layer."
+    },
+    {
+      "name": "LACTO BIONIC FOAM CLEANSER",
+      "category": "cleanser-gentle",
+      "use": "retail",
+      "actives": "Lactobionic acid, gluconolactone, lactic acid, urea, glycerin, honey, panthenol, aloe vera, green tea",
+      "concentration": null,
+      "ph": null,
+      "url": "https://kb-pure.co.il/product/lacto-bionic-foam-cleanser/",
+      "note": "PHA/AHA cleansing mousse from the anti-ageing line; maker says suitable for sensitive, hyperaemic skin, seborrhoea and rosacea."
+    },
+    {
+      "name": "TEA TREE SOAP",
+      "category": "cleanser-gentle",
+      "use": "retail",
+      "actives": "Tea tree leaf oil, gentle cleansing complex, polyquaternium-10",
+      "concentration": null,
+      "ph": null,
+      "url": "https://kb-pure.co.il/product/tea-tree-soap/",
+      "note": "Maker's default daily cleanser for all skin types (product page title also reads PURE TEA TREE SOAP)."
+    },
+    {
+      "name": "PINK BERRY SCRUB",
+      "category": "mechanical-scrub",
+      "use": "retail",
+      "actives": "Hydrated silica (scrub granules), zeolite, lactic acid, glycerin",
+      "concentration": null,
+      "ph": null,
+      "url": "https://kb-pure.co.il/product/pink-berry-scrub/",
+      "note": "Gentle home granule scrub, 3-4 times a week; maker says also usable on body areas; not on injured skin or before full post-procedure healing."
+    },
+    {
+      "name": "HYALURONIC+",
+      "category": "serum-hyaluronic",
+      "use": "retail",
+      "actives": "Sodium hyaluronate, glycerin, panthenol, vitamin E, dimethicone, cyclopentasiloxane",
+      "concentration": null,
+      "ph": null,
+      "url": "https://kb-pure.co.il/product/hyaluronic/",
+      "note": "Light hydrating serum for all skin types; may be the only moisturiser in oily/combination skin."
+    },
+    {
+      "name": "HYALURONIC+ SPARKELING",
+      "category": "serum-hyaluronic",
+      "use": "retail",
+      "actives": "Sodium hyaluronate, glycerin, squalane, panthenol, tocopherol, mineral shimmer (mica)",
+      "concentration": null,
+      "ph": null,
+      "url": "https://kb-pure.co.il/product/hyaluronic-sparkeling/",
+      "note": "Shimmer edition of HYALURONIC+ (spelling 'SPARKELING' is the maker's)."
+    },
+    {
+      "name": "PINK SILK B12",
+      "category": "serum-hyaluronic",
+      "use": "retail",
+      "actives": "Vitamin B12 (cyanocobalamin), sodium hyaluronate, panthenol, Houttuynia cordata extract, papaya extract, vitamin E",
+      "concentration": null,
+      "ph": null,
+      "url": "https://kb-pure.co.il/product/pink-silk-b12/",
+      "note": "Hydrating/barrier-support serum; also calming (heartleaf)."
+    },
+    {
+      "name": "TIROSINOL SERUM",
+      "category": "serum-brightening",
+      "use": "retail",
+      "actives": "4-Butylresorcinol, undecylenoyl phenylalanine, alpha-arbutin, kojic acid, niacinamide, tetrapeptide-30",
+      "concentration": null,
+      "ph": null,
+      "url": "https://kb-pure.co.il/product/tirosinol-serum/",
+      "note": "Maker's strongest melanin suppressor; for hormonal, solar, PIH pigmentation; all skin tones."
+    },
+    {
+      "name": "ANTIROSINE BOOSTER",
+      "category": "serum-brightening",
+      "use": "retail",
+      "actives": "Niacinamide, alpha-arbutin, kojic acid, 4-butylresorcinol, potassium azeloyl diglycinate, panthenol",
+      "concentration": null,
+      "ph": null,
+      "url": "https://kb-pure.co.il/product/antirosine-booster/",
+      "note": "Spot-application booster for stubborn spots; format (serum vs. other) not stated explicitly by maker."
+    },
+    {
+      "name": "ANTIROSINE CREAM",
+      "category": "serum-brightening",
+      "use": "retail",
+      "actives": "Alpha-arbutin, 4-butylresorcinol, kojic dipalmitate, potassium azeloyl diglycinate, undecylenoyl phenylalanine, panthenol",
+      "concentration": null,
+      "ph": null,
+      "url": "https://kb-pure.co.il/product/antirosine-cream/",
+      "note": "Cream format, mapped to brightening by function: melanin suppressor for PIH prevention, maintaining brightening results and pre-procedure prep."
+    },
+    {
+      "name": "SKIN REVIVE SERUM",
+      "category": "post-procedure",
+      "use": "retail",
+      "actives": "Lactobionic acid, copper lysinate/prolinate, copper gluconate, Centella asiatica extract, rosehip oil, panthenol",
+      "concentration": null,
+      "ph": null,
+      "url": "https://kb-pure.co.il/product/skin-revive-serum/",
+      "note": "Scar/texture repair serum; maker recommends it after treatments that stimulate skin regeneration. Mapping to post-procedure is based on that line; maker does not name specific devices."
+    },
+    {
+      "name": "TIGER GRASS",
+      "category": "post-procedure",
+      "use": "retail",
+      "actives": "Centella asiatica complex, urea, panthenol, sweet almond oil, vitamin E",
+      "concentration": null,
+      "ph": null,
+      "url": "https://kb-pure.co.il/product/tiger-grass/",
+      "note": "Rich repair cream for face and body; maker names it a complementary product after in-clinic procedures and for severe dryness/cracks."
+    },
+    {
+      "name": "BIO RECOVER",
+      "category": "cream-moisturizer-rich",
+      "use": "retail",
+      "actives": "Peptide complex, dipeptide diaminobutyroyl benzylamide diacetate, sodium hyaluronate, superoxide dismutase, squalane, marula/moringa/babassu oils",
+      "concentration": null,
+      "ph": null,
+      "url": "https://kb-pure.co.il/product/bio-recover/",
+      "note": "Repair, moisture and anti-ageing cream for mature, dry, sensitive or red skin; maker says not for very oily/active acne skin; usable around eyes."
+    },
+    {
+      "name": "GOLD CREAM",
+      "category": "cream-moisturizer-rich",
+      "use": "retail",
+      "actives": "Squalane, sodium hyaluronate, glycerin, N-prolyl palmitoyl tripeptide-56 acetate, palmitoyl tetrapeptide-7, ribose, panthenol, allantoin, vitamin E, naringenin",
+      "concentration": null,
+      "ph": null,
+      "url": "https://kb-pure.co.il/product/gold-cream/",
+      "note": "Rich anti-ageing moisturiser for dry, oil-poor skin."
+    },
+    {
+      "name": "GOLD MEDIUM CREAM",
+      "category": "cream-moisturizer-light",
+      "use": "retail",
+      "actives": "Squalane, sodium hyaluronate, glycerin, N-prolyl palmitoyl tripeptide-56 acetate, palmitoyl tetrapeptide-7, ribose, panthenol, allantoin, vitamin E, naringenin",
+      "concentration": null,
+      "ph": null,
+      "url": "https://kb-pure.co.il/product/gold-medium-cream/",
+      "note": "Lighter texture of GOLD CREAM for normal/combination/oily skin; maker does not use the word non-comedogenic."
+    },
+    {
+      "name": "PURE CREAM",
+      "category": "cream-moisturizer-light",
+      "use": "retail",
+      "actives": "Oligopeptide-10, rice ferment filtrate (sake), squalane, babassu seed oil, marula seed oil, Salix purpurea bark extract",
+      "concentration": null,
+      "ph": null,
+      "url": "https://kb-pure.co.il/product/pure-cream/",
+      "note": "Repair moisturiser for acne/oily skin; maker states it does not weigh down oily skin or clog pores; used during retinoid/acid treatment."
+    },
+    {
+      "name": "SIMPLY PURE FOR DRY SKIN",
+      "category": "cream-moisturizer-rich",
+      "use": "retail",
+      "actives": "Glycerin, vitamin E, plant oils and lipids incl. shea butter, lecithin, botanical extracts",
+      "concentration": null,
+      "ph": null,
+      "url": "https://kb-pure.co.il/product/simply-pure-for-dry-skin/",
+      "note": "Daily moisturiser, 'young skin' line, for dry/oil-poor skin."
+    },
+    {
+      "name": "SIMPLY PURE FOR OILY SKIN",
+      "category": "cream-moisturizer-light",
+      "use": "retail",
+      "actives": "Glycerin, vitamin E, grape seed oil, jojoba oil, caprylic/capric triglyceride, lecithin, botanical extracts",
+      "concentration": null,
+      "ph": null,
+      "url": "https://kb-pure.co.il/product/simply-pure-for-oily-skin/",
+      "note": "Light daily moisturiser for normal/combination/oily skin; non-comedogenic not explicitly claimed."
+    },
+    {
+      "name": "MULTI-NEEDS EYE CREAM",
+      "category": "cream-eye",
+      "use": "retail",
+      "actives": "Albizia julibrissin bark extract, darutoside, palmitoyl tripeptide-38, palmitoyl tripeptide-1, quinoa seed extract, glycerin, jojoba oil, vitamin E",
+      "concentration": null,
+      "ph": null,
+      "url": "https://kb-pure.co.il/product/multi-needs-eye-cream/",
+      "note": "Eye contour cream for lines, dark circles and puffiness."
+    },
+    {
+      "name": "ULTRA PROTECTOR SPF50",
+      "category": "spf-chemical",
+      "use": "retail",
+      "actives": "Zinc oxide + ethylhexyl methoxycinnamate, octocrylene, ethylhexyl salicylate, butyl methoxydibenzoylmethane, benzophenone-3; sodium hyaluronate, vitamin E, shea butter",
+      "concentration": null,
+      "ph": null,
+      "url": "https://kb-pure.co.il/product/ultra-protector-spf50/",
+      "note": "Hybrid filter system (mineral + chemical) — mapped to spf-chemical because it contains organic filters; untinted."
+    },
+    {
+      "name": "MULTI-NEEDS PROTECTOR SPF50",
+      "category": "spf-chemical",
+      "use": "retail",
+      "actives": "Titanium dioxide, zinc oxide + ethylhexyl methoxycinnamate, octocrylene, ethylhexyl salicylate, butyl methoxydibenzoylmethane, benzophenone-3; iron oxides, sodium hyaluronate",
+      "concentration": null,
+      "ph": null,
+      "url": "https://kb-pure.co.il/product/multi-needs-protector-spf50/",
+      "note": "Tinted (universal demi-make-up shade) hybrid SPF50; mapped to spf-chemical because it contains organic filters."
+    },
+    {
+      "name": "SKIN RELAXER MASK",
+      "category": "mask-calming",
+      "use": "retail",
+      "actives": "Calamine, zinc oxide, camphor, babassu oil, squalane, biosaccharide gum-1",
+      "concentration": null,
+      "ph": null,
+      "url": "https://kb-pure.co.il/product/skin-relaxer-mask/",
+      "note": "Home leave-on (no rinse) calming mask for face and body; maker lists use after sun, hair removal and cosmetic treatments."
+    },
+    {
+      "name": "SKIN RELAXER SPRAY",
+      "category": "wax-after-care",
+      "use": "retail",
+      "actives": "Panthenol, urea, allantoin, xylitylglucoside/xylitol/anhydroxylitol, sodium palmitoyl proline, naringenin",
+      "concentration": null,
+      "ph": null,
+      "url": "https://kb-pure.co.il/product/skin-relaxer-spray/",
+      "note": "Calming hydrating mist; maker lists use after hair removal and sun exposure. General calming mist, not a dedicated post-wax product."
+    },
+    {
+      "name": "ELIZABETH MASK",
+      "category": "mask-hydrating",
+      "use": "retail",
+      "actives": "Alpha-arbutin, kojic acid, ascorbyl tetraisopalmitate, sea buckthorn oil, jojoba seed oil, Aquaxyl complex",
+      "concentration": null,
+      "ph": null,
+      "url": "https://kb-pure.co.il/product/elizabeth-mask/",
+      "note": "Home leave-on moisturising mask with brightening actives, for face/neck/décolleté; maker says not for oily problem skin."
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "id": "18-20-green-nail-under-coating",
+  "chapter": 18,
+  "chapterTitle": "Manicure",
+  "number": "18.20",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Green nail or a change of colour under a coating",
+  "subtitle": "Under gel or polish you find green, greenish-black or yellow colour: remove the coating gently, dry the nail, do not recoat it, and refer her. Tools go for sterilisation.",
+  "tags": [
+    "Depth: coating removal only",
+    "30 minutes",
+    "All skin types",
+    "Until the nail has grown out clear"
+  ],
+  "what": {
+    "text": "Green colour under a coating is usually a sign of bacteria growing in a damp space between the plate and the coating, or under a lifted nail ([[onycholysis]]). Remove all the coating so the area can dry, do not recoat, and refer her to her GP, who will decide whether treatment is needed.",
+    "why": "<b>Why it works:</b> the bacteria need moisture and darkness. A coating that has lifted seals in exactly that. When the coating comes off and the nail stays dry and short, the area stops developing, and the doctor can see the nail."
+  },
+  "suits": [
+    "A green, greenish-black or yellow mark found when removing gel, acrylic or polish",
+    "A coating that has lifted, with water getting in underneath",
+    "A lifted nail with a change of colour"
+  ],
+  "contra": {
+    "items": [
+      "A new coating of any kind on the nail: not until the doctor has seen it and the colour has grown out",
+      "Digging, scraping or filing the mark: no",
+      "Pain, swelling, heat or pus around the nail: refer her to her GP the same day",
+      "Removing the coating by force, peeling it or pulling it off: no"
+    ],
+    "why": "<b>Why:</b> scraping and filing open up the plate and spread the bacteria. A new coating brings back the damp space. Pulling off gel tears layers from the plate and makes the space bigger.",
+    "adapt": [
+      "Gel or acrylic: soak-off removal following 19.2 or 19.10, with a separate kit for the green nail",
+      "Several nails with colour, or wet work: refer her, and treat both hands in the stricter column",
+      "Pregnancy and breastfeeding: the same. Remove, do not recoat, and refer her"
+    ]
+  },
+  "adjust": {
+    "intro": "With a green nail no column coats it. The columns decide how you remove the coating and what you do on the other nails. Decide her group by the check, the form and the [[Fitzpatrick scale]]. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Several coloured nails, pain, diabetes, a weak immune system, wet work.",
+      "m": "One nail with a mark, no pain.",
+      "r": "A small mark that has already been treated, and the nail is growing out clear."
+    },
+    "rows": [
+      [
+        "The other nails",
+        "No coating until the doctor has seen her",
+        "Regular polish on healthy nails, with a separate kit",
+        "Her choice on healthy nails, with a separate kit"
+      ],
+      [
+        "Removing the coating from the green nail",
+        "Soaking only, no file",
+        "Soaking, and a fine file only on the top layer of the coating",
+        "Soaking, and a fine file only on the top layer of the coating"
+      ],
+      [
+        "Length",
+        "Very short",
+        "Short",
+        "Short"
+      ],
+      [
+        "Cleaning underneath",
+        "None",
+        "None",
+        "None"
+      ],
+      [
+        "Tools",
+        "Sterilisation or the bin",
+        "Sterilisation or the bin",
+        "Sterilisation or the bin"
+      ],
+      [
+        "Monitoring",
+        "After the doctor",
+        "Every 2–4 weeks",
+        "Every 2–4 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> with several nails or wet work the problem is wider, so you wait for the doctor before any coating. On darker skin work especially gently around the nail, because irritation can leave a dark mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When you find it",
+        "Stop the planned treatment and explain to the client what you see and why you are not carrying on as usual."
+      ],
+      [
+        "Before removal",
+        "A separate kit for the green nail, a marked container for tools going for sterilisation, gloves."
+      ]
+    ],
+    "why": "<b>Why:</b> a client who came for gel and leaves without it needs to understand why, or she will have it done somewhere else."
+  },
+  "equipment": [
+    "A soak-off gel removal kit (19.2) or regular remover",
+    "A separate kit for the green nail and a marked container for sterilisation",
+    "A new file and orange stick",
+    "Disposable gloves",
+    "Dry pads",
+    "A phone for records (with consent) and a referral sheet"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask her to rest her hands on the towel, backs of the hands up, and check every finger in good light: the nail folds, the colour of the plate, thickness, lifting, wounds and warts. Ask how long the coating has been on, whether it has lifted, and whether she has been doing wet work.",
+      "why": "<b>Why:</b> the nail form asks about gel allergy, fungus, diabetes and wet work. Every answer changes the treatment, and a close check picks up what the client has not noticed.",
+      "check": "The forms are complete and signed, and the finding is recorded.",
+      "stop": "You see a red, swollen fold, a thick crumbling nail, a wart or a wound: stop and move to the right protocol in this chapter."
+    },
+    {
+      "title": "Preparing the station and hygiene",
+      "text": "Disinfect the work surface and lay out a clean towel and disposable paper. Wash your hands, and the client washes her hands at the basin. Metal tools come out of a closed container after [[high-level disinfection]]. Open a sterile pouch in front of the client and show her the date. A new file, [[buffer]] and orange stick.",
+      "why": "<b>Why:</b> under the hygiene specification this book follows (1.16), files, buffers and orange sticks are single-use, and [[cuticle nippers]] and scissors go through high-level disinfection between clients. That way fungi, warts and blood-borne viruses do not pass from client to client. The full detail is in 1.16.",
+      "check": "The surface is clean, the tools are ready within reach, and the single-use items are new.",
+      "stop": "A sterile pouch that is open, torn or undated, or whose [[sterilisation indicator]] has not changed colour: do not use it."
+    },
+    {
+      "title": "Stopping and recording",
+      "text": "As soon as you see colour, stop. Photograph it with consent and record: which nail, what colour, where the mark is, and whether the coating has lifted.",
+      "why": "<b>Why record it now:</b> after removal the colour looks different, and only the first photo shows what was under the coating.",
+      "check": "There is a photo and a record before you touch anything else."
+    },
+    {
+      "title": "A separate kit",
+      "text": "Prepare a separate kit for the suspect area in advance: a new file and orange stick, and a metal tool that goes straight for sterilisation afterwards. Work on all the healthy fingers first, and only at the end, if at all, on the suspect area.",
+      "why": "<b>Why at the end:</b> that way the tools do not carry anything from the suspect area to the same client's healthy fingers.",
+      "check": "Two separate kits on the table, with the suspect one marked."
+    },
+    {
+      "title": "Removing the coating",
+      "text": "Gel or acrylic: soak off following 19.2 or 19.10. The softened coating comes off with a gentle push. Polish: remover on a pad, press and slide. Do not peel, pull or file the mark.",
+      "why": "<b>Why soak:</b> soaking softens the coating, so it comes off without tearing layers from the plate and without spreading what is underneath.",
+      "check": "All the coating has come off, and the plate is not damaged.",
+      "stop": "Pain or fluid under the nail: stop and refer her the same day."
+    },
+    {
+      "title": "Shortening and drying",
+      "text": "Clip it short in a straight line with a tool from the separate kit. Dry the nail from the outside with a dry pad. Do not clean underneath and do not scrape the colour.",
+      "why": "<b>Why dry it:</b> the bacteria need moisture. A short, dry nail stops being a comfortable place for them.",
+      "check": "The nail is short, dry and uncovered."
+    },
+    {
+      "title": "Where to send her",
+      "text": "A short sheet for the client: what you saw, how long the coating had been on, and a question for her GP or a dermatologist. Explain that in the meantime there is no coating on the nail.",
+      "why": "<b>Why a doctor:</b> the doctor will decide whether treatment is needed and what kind. That is not a beauty therapist's job.",
+      "check": "The client knows where to go, and she has the sheet."
+    },
+    {
+      "title": "Tools after a suspect nail",
+      "text": "Every metal tool that touched the suspect nail or skin goes into a separate, marked container, is cleaned and goes for [[sterilisation]], or in the bin. File, buffer and orange stick go in the bin straight away. The towel goes to the wash, and the surface is disinfected.",
+      "why": "<b>Why sterilisation and not just disinfection:</b> under the hygiene specification this book follows (1.16), a tool that has touched diseased skin, a diseased nail or body fluids is sterilised or thrown away. Fungi and warts survive weak disinfection and pass to the next client.",
+      "check": "The marked container has gone for sterilisation, the sterilisation log is up to date, and no single-use item is left."
+    }
+  ],
+  "after": {
+    "items": [
+      "No polish, gel or artificial nail on the nail until the doctor has seen it and the colour has grown out",
+      "Keep it short and dry, and gloves for all wet work",
+      "Do not scrape the colour and do not clean underneath",
+      "Pain, swelling or pus: see her GP the same day",
+      "The colour grows out with the nail, it does not disappear straight away"
+    ],
+    "why": "<b>Why:</b> dryness and air stop the bacteria, and any coating or water brings them back."
+  },
+  "doctor": "Refer her to her GP for any change of colour to green, greenish-black, yellow or brown under a coating or under the nail. The same day (or NHS 111 if she cannot be seen that day) if there is pain, swelling, heat or pus, or if the client has diabetes or a weak immune system.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Follow-up every 2–4 weeks until the nail has grown out clear. A coating only after the doctor has seen it and the area has grown out."
+      ],
+      [
+        "Records you must keep",
+        "Photos before and after removal, the date of the referral, what the doctor said (as the client tells it), and that the tools were sterilised."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> if the client claims your coating caused it, the records show when it was found and what you did."
+  },
+  "tip": "Most green nails start with a coating that lifted and the client carried on with it for another two weeks. When you hear \"it has lifted a bit at the tip\", book her in for a repair straight away, not at her next appointment.",
+  "glossary": [
+    [
+      "green nail",
+      "A change of colour to green or greenish-black under the nail or under a coating, usually from bacteria growing in moisture. Diagnosis and treatment are for a doctor."
+    ],
+    [
+      "onycholysis",
+      "A nail that has lifted from its bed. The lifted part is white and opaque. It does not stick back down, it only grows out."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury more easily leaves a dark mark."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after an injury to the skin or irritation. Common on darker skin and can last for months."
+    ],
+    [
+      "high-level disinfection",
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as nippers and scissors. Clean the tool before you disinfect it."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria, viruses and spores, in an autoclave or a dry heat oven. Required for every tool that has penetrated the skin or had blood on it."
+    ],
+    [
+      "cuticle nippers",
+      "Small, sharp nippers for trimming dead skin that is already detached. Not for cutting live skin."
+    ],
+    [
+      "buffer",
+      "A soft, very smooth file for smoothing and shining the plate. Single-use only."
+    ],
+    [
+      "sterilisation indicator",
+      "A strip on the sterilisation pouch that changes colour once the pouch has been through sterilisation. If the colour has not changed, the tools in the pouch have not been sterilised."
+    ]
+  ],
+  "purpose": "To remove a coating from a nail that has changed colour, dry it, not pass anything on, and refer her.",
+  "sources": [
+    "DermNet: a nail lifting from its bed, causes and cosmetic care",
+    "Ministry of Health uniform specification for item 1.4a (Israel; non-medical body treatments, manicure and pedicure): hygiene, disinfection and sterilisation",
+    "Business Licensing Regulations (proper sanitary conditions for non-medical businesses treating the human body) (Israel, 1992)",
+    "Review on gel polish safety: damage to the plate, allergy and lamps (PMC13217139)",
+    "Gel polish and manicure equipment manufacturers' guidance (background research, no wording copied): do not cut live skin, work according to the manufacturer"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "30 minutes"
+    ],
+    [
+      "Depth",
+      "Coating removal only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Fine, with no new coating"
+    ],
+    [
+      "Frequency",
+      "Until the nail has grown out clear"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Filing the mark to make it disappear",
+      "Do not touch the mark. Remove the coating, shorten and dry."
+    ],
+    [
+      "Recoating because \"it is only a mark\"",
+      "No coating until the doctor has seen it."
+    ],
+    [
+      "Pulling off lifted gel",
+      "Soak off following 19.2, never pull."
+    ],
+    [
+      "Disinfecting the tool as usual",
+      "The tool goes for sterilisation or in the bin."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Under the gel there is a colour that should not be there. Today I am taking the gel off and not putting new gel on.\""
+    ],
+    [
+      "During",
+      "\"I am working on this nail with separate tools. I do that every time something looks unusual.\""
+    ],
+    [
+      "After",
+      "\"Short, dry and no polish. Take this sheet to your GP, and we will go back to gel only once a doctor has seen it and the colour has grown out.\""
+    ]
+  ]
+}

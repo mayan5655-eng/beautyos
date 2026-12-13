@@ -1,0 +1,325 @@
+{
+  "id": "20-04-callus-reduction-programme",
+  "chapter": 20,
+  "chapterTitle": "Pedicure (cosmetic only, with podiatrist referrals)",
+  "number": "20.4",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Callus reduction programme",
+  "subtitle": "Thick hard skin is reduced over several visits, not in one go: mapping, measured smoothing, urea cream at home and a change of shoes. That way the skin does not build up again thicker.",
+  "tags": [
+    "Depth: dead skin only",
+    "50 minutes",
+    "Thick hard skin",
+    "Every 2–4 weeks, 3–4 visits"
+  ],
+  "what": {
+    "text": "A programme of 3–4 visits. At each visit you map where the [[hard skin (callus)]] is, smooth away a measured layer, and leave a protective layer. Between visits the client applies a [[urea]] cream, and you explain pressure and shoes to her.",
+    "why": "<b>Why it works:</b> hard skin forms where the foot is pressed or rubbed again and again. Heavy removal in one go does not take away the pressure, and the skin builds up again. Gradual reduction together with cream and a change in pressure brings down the thickness and keeps the skin smooth over time."
+  },
+  "suits": [
+    "Thick hard skin on the heel, the ball of the foot or the side of the big toe",
+    "A client who is willing to come for several visits and apply cream at home",
+    "Hard skin that comes back quickly after an ordinary pedicure",
+    "All skin tones, in the stricter column for darker skin",
+    "A client who is pregnant or breastfeeding"
+  ],
+  "contra": {
+    "items": [
+      "A dark spot, blood or a hole inside the hard skin: do not file, and refer her to her GP or an HCPC-registered [[podiatrist]] the same day",
+      "A round, painful spot with a core (a [[corn]]): do not file, and refer her (see 20.15)",
+      "Rough skin with small black dots (a [[viral wart]]): do not touch, and refer her",
+      "A deep or bleeding crack in the hard skin: do not treat it, and refer her (see 20.5)",
+      "Diabetes, [[neuropathy (loss of sensation)]] or [[poor circulation]]: she does not go on a reduction programme. A gentle pedicure following 20.8 and a referral to a podiatrist"
+    ],
+    "why": "<b>Why:</b> with diabetes a wound often forms inside the hard skin, at the point of pressure, and a client with reduced sensation does not feel it. A dark spot inside the hard skin can be bleeding underneath, and filing over it opens a wound.",
+    "adapt": [
+      "Hard skin that hurts when walking, or has an unusual shape: work gently and suggest she has it checked by a podiatrist",
+      "Darker skin (Fitzpatrick IV–VI): slower reduction, and no rubbing on the top of the foot",
+      "Pregnancy and breastfeeding: fine. An acid-free softener going by the ingredient list, or a moisturising cream. Urea cream at the low concentration and with no acids"
+    ]
+  },
+  "adjust": {
+    "intro": "Here the adjustment is mainly the pace: how much you take off at each visit and how long between visits. Decide the group from the forms, the foot check and the [[Fitzpatrick scale]]. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Blood-thinning medicines, thin skin, darker skin (Fitzpatrick IV–VI), hard skin that hurts, pregnancy, a client whose skin has reacted with redness in the past.",
+      "m": "Thick hard skin with no pain, in a healthy client.",
+      "r": "Very thick hard skin in a healthy regular client who has had a previous reduction with no reaction."
+    },
+    "rows": [
+      [
+        "How much to take off per visit",
+        "A little, the top layer only",
+        "Until the skin feels smooth",
+        "Until the skin is smooth, leaving a protective layer"
+      ],
+      [
+        "Softening first",
+        "Softener for the short end of the manufacturer's range",
+        "A short soak or softener",
+        "Softener following the manufacturer"
+      ],
+      [
+        "Tool",
+        "A fine hand file",
+        "A hand file or an e-file (20.3)",
+        "An e-file, or a medium file then a fine one"
+      ],
+      [
+        "Urea cream at home",
+        "Low concentration, once a day",
+        "Once a day",
+        "Once or twice a day"
+      ],
+      [
+        "Interval between visits",
+        "3–4 weeks",
+        "2–3 weeks",
+        "2 weeks"
+      ],
+      [
+        "Number of visits",
+        "3–4, at a slow pace",
+        "3–4",
+        "3"
+      ]
+    ],
+    "why": "<b>Why:</b> thin or darker skin reacts to repeated rubbing with redness, pain or a mark ([[PIH]]). A slow pace lets the skin adjust. Even in the less strict column you leave a layer, because it is the foot's protection."
+  },
+  "prep": {
+    "cards": [
+      [
+        "At the first visit",
+        "Ask the client to bring the shoes she walks in most, and to tell you about standing at work or sport."
+      ],
+      [
+        "Before every visit",
+        "An updated consultation form and nail form. Ask whether she has been applying the cream, and whether anything hurt between visits."
+      ]
+    ],
+    "why": "<b>Why the shoes:</b> where the sole is worn shows where the pressure is. Without changing the pressure, the hard skin will come back even after a good reduction."
+  },
+  "equipment": [
+    "A record card with a drawing of a foot, or photos with consent",
+    "A foot bath with a single-use liner, or a professional callus softener with a wrap",
+    "A [[foot file]] with single-use pads, or an e-file with single-use sanding caps",
+    "Urea cream for home, at a suitable concentration following the manufacturer",
+    "Foot cream, towels and disposable paper",
+    "Gloves, sterile gauze and a skin antiseptic"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the feet",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. At the first visit, explain that this is a programme of several visits. The client sits in the chair with her feet resting on a clean towel on the footrest. In good light, check the foot from above and below, the heel, between all the toes (spread them gently with your fingers), every nail, and the lower leg up to the knee. Press gently with your thumb on every area of hard skin and ask whether it hurts.",
+      "why": "<b>Why check before the water:</b> after soaking the skin is white and soft, and a small wound, a crack or peeling between the toes is almost invisible. What you find now decides whether you treat, how, or whether you refer.",
+      "check": "The forms are complete and signed. There is no wound, bleeding crack, open blister, white peeling between the toes, thick or discoloured nail, red nail side, or shaving cuts on the lower leg.",
+      "stop": "You find something on the \"when not to treat\" list: do not start. Explain to the client what you saw and who to see, and write it on her record card."
+    },
+    {
+      "title": "Mapping the hard skin",
+      "text": "Mark every area of hard skin on the drawing of the foot on the card: heel, ball of the foot, side of the big toe, side of the little toe. For each area, write the thickness in words (thin, medium, thick), the colour, and whether there is pain. With written consent, photograph the sole in the same light and at the same angle.",
+      "why": "<b>Why map:</b> it is the only way to see that the programme is working. Where the hard skin is also tells you where the pressure is: a thick ball of the foot from heeled shoes, the side of the big toe from narrow shoes.",
+      "check": "There is a marked drawing for each foot, and a photo if the client agreed.",
+      "stop": "An area with a dark spot, a hole or sharp pain: mark it, do not treat it, and refer her."
+    },
+    {
+      "title": "Softening",
+      "text": "A short soak in a foot bath with a [[single-use foot bath liner]], or a professional softener only on the hard skin with a plastic wrap, following the manufacturer. Meanwhile, work on the nails as in the classic pedicure (20.1).",
+      "why": "<b>Why soften:</b> dry hard skin is very hard to file, and there is a temptation to press hard. Softened, it comes away in thin layers with light pressure.",
+      "check": "The hard skin is slightly whitish and feels softer.",
+      "stop": "Burning from the softener: remove it with a damp towel."
+    },
+    {
+      "title": "Measured reduction",
+      "text": "Your non-working hand holds the foot and stretches the skin slightly. A file or an e-file on the thickest area, in long strokes in one direction with light pressure. After every few passes, stop and compare by touch with the skin around it. Stop when the skin is smooth, even if it is still thick.",
+      "why": "<b>Why stop when it is smooth:</b> the goal at one visit is smooth skin with no hard edges, not thin skin. You bring the thickness down slowly, at the next visits and with the cream.",
+      "check": "The skin feels smooth, is an even colour, and there is no sharp step between the treated area and the untreated area.",
+      "stop": "The skin is pink, warm or shiny, or the client feels pain: stop in that area, even if you have not finished."
+    },
+    {
+      "title": "Showing her the urea cream",
+      "text": "Apply a small amount of [[urea]] cream to the client's heel in front of her, only on the hard skin. Show her how much, where, and not between the toes. Suggest she applies it in the evening and puts on a cotton sock.",
+      "why": "<b>Why show her:</b> most clients apply it to the whole foot or between the toes, and then the skin there softens too much and gets irritated. Urea at a low to medium concentration moisturises and softens dry, thick skin.",
+      "check": "The client knows by herself where and how much to apply.",
+      "stop": "The client mentions stinging from creams in the past: suggest the low concentration, and check at the next visit."
+    },
+    {
+      "title": "Talking about pressure and shoes",
+      "text": "Show the client on the drawing where the hard skin is, and link it to her shoes: where the sole is worn, whether the shoe is narrow, whether the heel is high. Suggest a shoe that is wider at the toes, and socks that do not wrinkle.",
+      "why": "<b>Why this is part of the treatment:</b> the file takes off what has already built up. Only less pressure stops the skin building up again. Advice on insoles is for a podiatrist, not for you.",
+      "check": "The client understands why hard skin forms on her feet.",
+      "stop": "A client with deformed toes, pain when walking or heavy pressure in one place: suggest she has it checked by a [[podiatrist]]."
+    },
+    {
+      "title": "Cream, polish and records",
+      "text": "Foot cream, and polish if she wants it. Update the drawing with what was smoothed today and what is left, and book the next visit following the table.",
+      "why": "<b>Why write down what is left:</b> at the next visit you start from the same point, not from a guess.",
+      "check": "The card is up to date, and there is a date for the next visit."
+    },
+    {
+      "title": "After the client: foot bath, tools and log",
+      "text": "The liner from the foot bath goes into the bin, and you wipe and disinfect the foot bath following 20.19. Metal tools go into a closed container marked \"used\". Then clean them with soap, water and a brush, rinse, dry with disposable paper, and pass them on for [[high-level disinfection]] or [[sterilisation]] according to the type of contact. File, abrasive pads, orange stick and separators go into the bin, or to the client.",
+      "why": "<b>Why clean first:</b> disinfectant does not get through skin residue. A tool that has not been cleaned is not really disinfected, even if it sat in the container. A tool that had blood on it goes for sterilisation in every case.",
+      "check": "The foot bath is dry and recorded in the [[cleaning log]], the used tools are in the closed container, and the station is ready for the next client."
+    }
+  ],
+  "after": {
+    "items": [
+      "Urea cream on the hard skin every evening, not between the toes",
+      "Do not cut or scrape it, and do not use plasters or acid products for hard skin",
+      "Wear shoes that are wide at the toes and change wrinkled socks",
+      "Pain, redness or a dark spot in the hard skin: contact you before the next visit"
+    ],
+    "why": "<b>Why:</b> the cream works every day, the file only once every few weeks. Cutting at home opens a wound inside thick skin, and a wound like that easily becomes infected."
+  },
+  "doctor": "Refer her to her GP or an HCPC-registered [[podiatrist]] if you see: a dark spot, blood or a hole inside the hard skin. A round, painful spot with a core. Hard skin that hurts when walking or comes back very fast despite the programme. Deformed toes or heavy pressure in one place. A deep or bleeding crack. Redness, heat or pain after the treatment that does not pass.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "3–4 visits, every 2–4 weeks following the table. After that, an ordinary pedicure every 4–6 weeks to maintain it."
+      ],
+      [
+        "Records you must keep",
+        "A drawing or photo at every visit, the thickness in words for each area, what was smoothed, and whether the client applied the cream."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> the records show the client her progress, and show you when to stop and refer."
+  },
+  "tip": "At the third visit, put the first photo next to today's photo. A client who sees that her heel has changed keeps applying the cream. A client who does not see it, stops.",
+  "glossary": [
+    [
+      "hard skin (callus)",
+      "A thick, slightly yellow layer of dead skin where the foot is pressed or rubbed, such as the heel and the ball of the foot. In a cosmetic pedicure you smooth it with a file, you do not cut it."
+    ],
+    [
+      "urea",
+      "A moisturising substance the skin already knows. At a low concentration it moisturises, and at a higher concentration it also softens and loosens thick, dry skin."
+    ],
+    [
+      "podiatrist",
+      "A health professional registered with the Health and Care Professions Council (HCPC) who treats problems of the foot: corns, ingrown toenails, fungal infection, wounds and the diabetic foot. In the UK \"podiatrist\" and \"chiropodist\" are protected titles. A beauty therapist never presents herself as either."
+    ],
+    [
+      "corn",
+      "A small, round patch of hard skin with a hard core in the centre that presses inwards and hurts. Usually on a toe, between the toes or under the ball of the foot. Treating it is a job for a podiatrist."
+    ],
+    [
+      "viral wart",
+      "A harmless growth on the skin caused by a virus, and contagious. On the foot it looks like rough skin, sometimes with small black dots, and it breaks the lines of the skin. Do not touch it, refer her."
+    ],
+    [
+      "neuropathy (loss of sensation)",
+      "Nerve damage that reduces feeling in the feet. Common with diabetes. The client does not feel heat, a cut or pressure, so she can be injured without knowing."
+    ],
+    [
+      "poor circulation",
+      "Blood reaching the feet slowly. Signs: cold, pale or bluish feet, thin, shiny skin, wounds that heal slowly. A small wound here heals badly."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin hard rubbing or a scratch more easily leaves a dark mark."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after rubbing, an injury or irritation of the skin. Common on darker skin and can last for months, including on the top of the foot and the ankle."
+    ],
+    [
+      "single-use foot bath liner",
+      "A plastic liner that lines the foot bath and is thrown away after every client. The water does not touch the bath itself."
+    ],
+    [
+      "foot file",
+      "A wide file with a handle for hard skin. Best used with single-use abrasive pads that stick onto a metal base and are changed for every client."
+    ],
+    [
+      "high-level disinfection",
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as toenail clippers and pushers. Clean the tool with soap, water and a brush before you disinfect it."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria, viruses and spores, in an autoclave or a dry heat oven. Required for every tool that has penetrated the skin or had blood on it. The tools are packed in a pouch with a date and a colour indicator."
+    ],
+    [
+      "cleaning log",
+      "A sheet or file where you record, after every client, when the foot bath was cleaned and disinfected, with what and by whom. In an inspection it shows the procedure is really carried out."
+    ]
+  ],
+  "purpose": "To reduce thick hard skin gradually, over several visits, and stop it coming back thick with cream at home and less pressure.",
+  "sources": [
+    "California Board of Barbering and Cosmetology: advice on safe pedicures, smoothing rather than removing hard skin, ban on razor tools for hard skin (for comparison, not UK law)",
+    "DermNet: diabetic foot ulcer, reduced sensation, ulcer inside hard skin, prompt treatment of cracks and athlete's foot",
+    "Review of urea in dermatology (PMC8611129): concentrations for dryness of the foot and thickened skin",
+    "Ministry of Health uniform specification for item 1.4a (Israel; manicure and pedicure): foot baths, single-use liners, disinfection and sterilisation",
+    "General professional knowledge of pedicure technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "50 minutes"
+    ],
+    [
+      "Depth",
+      "Dead skin only"
+    ],
+    [
+      "Skin types",
+      "Thick hard skin"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Fine, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Every 2–4 weeks"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Taking off all the thickness at the first visit",
+      "Smooth until the skin is smooth, and bring the thickness down over several visits."
+    ],
+    [
+      "Not asking about shoes and work",
+      "Where the hard skin is reveals the pressure. Without changing it, the hard skin comes back."
+    ],
+    [
+      "Giving urea cream without showing how",
+      "Show her on the heel: how much, where, and not between the toes."
+    ],
+    [
+      "Filing over a dark spot inside the hard skin",
+      "Stop and refer her. It can be blood or a wound underneath."
+    ],
+    [
+      "Starting a programme for a client with diabetes",
+      "A gentle pedicure following 20.8, and the hard skin is for a podiatrist."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Hard skin builds up from pressure. We will take it down over a few sessions, because if we take it all off today it will come back thicker.\""
+    ],
+    [
+      "During",
+      "\"I am leaving a thin layer on purpose, it protects you when you walk.\""
+    ],
+    [
+      "After",
+      "\"Cream only on the heel every evening, and a cotton sock. Next time we will carry on from the same place.\""
+    ]
+  ]
+}

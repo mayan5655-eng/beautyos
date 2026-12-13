@@ -1,0 +1,294 @@
+{
+  "id": "04-04-prescription-topical-support",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.4",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Supporting a client on prescription acne creams",
+  "subtitle": "The client applies a prescription acne cream or gel, and her skin is dry, peeling and stinging. No exfoliation and no squeezing. Strengthen the barrier and help her stay on her treatment.",
+  "tags": [
+    "Depth: skin surface only",
+    "45 minutes",
+    "Skin under medical treatment",
+    "Every 4 weeks"
+  ],
+  "purpose": "To ease the dryness and stinging the medicine causes, so the client does not stop her medical treatment halfway.",
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All, including sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Every 4 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "what": {
+    "text": "Prescription acne products, such as a topical [[retinoid]] or [[benzoyl peroxide]], work. But in the first weeks they dry, peel and sting, and many clients stop because of it. Here the skin is already being exfoliated by the medicine. Your role: gentle cleansing, moisture, replacing the lipids of the [[skin barrier]], and calming.",
+    "why": "<b>Why it works:</b> the skin peels because the barrier is weakened. When you give it back moisture and lipids, the stinging goes down and the client can carry on with her medical treatment. A daily moisturiser helps the skin tolerate acne products."
+  },
+  "suits": [
+    "A client applying a prescription retinoid (tretinoin, adapalene) or benzoyl peroxide",
+    "A client on a topical antibiotic for acne",
+    "Skin that is dry, peeling or stinging from an acne medicine",
+    "Every skin tone, including sensitive skin"
+  ],
+  "contra": {
+    "items": [
+      "Isotretinoin tablets for acne now or in the last six months: this is a different protocol, follow 4.5",
+      "Deep lumps or scars forming: send her back to her doctor",
+      "A rash, swelling or very strong stinging from the medicine: do not treat, and send her to the doctor who prescribed it",
+      "An active herpes sore, infection or an open wound: postpone"
+    ],
+    "why": "<b>Why:</b> a strong reaction to a medicine is a matter for the doctor who prescribed it. A beauty treatment in the middle of it can blur the picture.",
+    "adapt": [
+      "Exfoliation, gommage, extractions, waxing and devices: not while she is on the medicine. Return to them only two weeks after she has stopped, as her doctor directs",
+      "Darker skin (Fitzpatrick IV–VI): stricter column, because irritated skin darkens easily",
+      "Pregnancy and breastfeeding: allowed in the stricter column. Retinoids are not used in pregnancy: ask whether she has stopped, and if she is still applying it, refer her to the doctor who prescribed it"
+    ]
+  },
+  "adjust": {
+    "intro": "Every client here has irritated skin, so even the less strict column is gentle. Decide using the [[Fitzpatrick scale]] and how much the skin is peeling. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Marked peeling and stinging, darker skin (Fitzpatrick IV–VI), the first weeks on the medicine, pregnancy and breastfeeding.",
+      "m": "Moderate dryness, already several months on the medicine.",
+      "r": "Skin that has got used to the medicine, only slight dryness."
+    },
+    "rows": [
+      [
+        "Cleansing",
+        "One cleanse with a milk or cream",
+        "One gentle cleanse",
+        "One gentle cleanse"
+      ],
+      [
+        "Exfoliation",
+        "None",
+        "None",
+        "None"
+      ],
+      [
+        "Extractions",
+        "None",
+        "None",
+        "None"
+      ],
+      [
+        "Heat",
+        "None, cool water",
+        "A lukewarm towel",
+        "A lukewarm towel"
+      ],
+      [
+        "Massage",
+        "Light effleurage only",
+        "Light massage with a rich cream",
+        "Light massage with a rich cream"
+      ],
+      [
+        "Mask",
+        "Cool alginate or a calming cream",
+        "A rich cream mask",
+        "A cream mask or a hydrating gel"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "4 weeks",
+        "3–4 weeks"
+      ]
+    ],
+    "why": "<b>Why there is no exfoliation in any column:</b> the medicine is already exfoliating. More exfoliation strips what is left of the barrier, and the skin burns or darkens ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her to bring the name of the medicine, or a photo of the packaging, and to tell you how long she has been using it."
+      ],
+      [
+        "Before you start",
+        "Consultation form. Ask where it stings most, whether there is a rash, and whether she is thinking of stopping the medicine."
+      ]
+    ],
+    "why": "<b>Why ask whether she wants to stop:</b> this is exactly the moment when you can help her carry on. The decision to stop or change is her doctor's."
+  },
+  "equipment": [
+    "A fragrance-free cleansing milk or cream",
+    "Small lukewarm and cool towels",
+    "Thermal water spray or an alcohol-free toner",
+    "A serum with ceramides, cholesterol and fatty acids, or niacinamide",
+    "A rich cream mask, or a powder mask you mix with water that sets into soft rubber (alginate)",
+    "A rich fragrance-free moisturiser, lip balm, a mineral sunscreen SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "{{form:general}}, {{form:treatment-consent}} and {{form:skin-assessment}}. Write down the name of the medicine, since when and how often she applies it.",
+      "why": "<b>Why record the medicine:</b> you ask again at every treatment. If she has stopped or switched, the plan changes.",
+      "check": "No isotretinoin, no strong rash, no lumps.",
+      "stop": "A rash, swelling or severe stinging: do not treat, and send her to the doctor who prescribed it."
+    },
+    {
+      "title": "One gentle cleanse",
+      "text": "A cleansing milk or cream with the fingertips, removed with a soft, damp pad. No brush and no sponge.",
+      "why": "<b>Why only one:</b> every cleanse removes lipids from the skin. Here you need to leave as much as possible.",
+      "check": "The skin is clean and does not feel tight.",
+      "stop": "Stinging: remove with cool water."
+    },
+    {
+      "title": "Calming",
+      "text": "Thermal water spray or an alcohol-free toner, followed by a lukewarm or cool towel following the table.",
+      "why": "<b>Why:</b> irritated skin stings even from warm water. A comfortable temperature calms the skin before you add products.",
+      "check": "The client feels the stinging going down.",
+      "stop": "Tingling from the toner: switch to water only."
+    },
+    {
+      "title": "Dry flakes",
+      "text": "On prominent flakes, apply a layer of rich cream for a few minutes, and remove by pressing with a damp pad. Do not peel them off and do not scratch.",
+      "why": "<b>Why not peel them off:</b> under a flake there is young, thin skin. Pulling exposes it and leaves a small wound.",
+      "check": "The flakes have softened.",
+      "stop": "Raw red skin appears under a flake: leave it."
+    },
+    {
+      "title": "Barrier serum",
+      "text": "A serum with ceramides, cholesterol and fatty acids, or niacinamide, pressed in.",
+      "why": "<b>Why this combination:</b> these are the lipids the barrier is built from. When you put them back, the skin loses less water.",
+      "check": "The serum absorbs with no stinging.",
+      "stop": "Stinging: remove it and switch to cream only."
+    },
+    {
+      "title": "Light massage and mask",
+      "text": "A short, light massage with a rich cream, following the table, and a cream mask or alginate. While the mask is on, lip balm on the lips.",
+      "why": "<b>Why a light massage:</b> touch calms and spreads the cream, but strong friction on peeling skin injures it.",
+      "check": "The client is relaxed, and the skin looks less tight.",
+      "stop": "Discomfort or redness: stop the massage."
+    },
+    {
+      "title": "Finish and home routine",
+      "text": "A rich moisturiser and a mineral sunscreen. Explain: she carries on with the medicine exactly as the doctor said. Moisturiser morning and evening, and sunscreen every day.",
+      "why": "<b>Why sunscreen:</b> retinoids increase sensitivity to the sun, and irritated skin burns and darkens faster.",
+      "check": "She knows what to apply and when, and she does not change her medical treatment by herself."
+    }
+  ],
+  "after": {
+    "items": [
+      "Carry on with the medicine as the doctor said",
+      "Moisturiser twice a day, even on oily skin",
+      "No home exfoliation, no scrubbing and no hot water on the face",
+      "Sunscreen every morning",
+      "Stinging that does not go away, or a rash: contact the doctor who prescribed it"
+    ],
+    "why": "<b>Why:</b> the stinging of the first weeks usually goes down as the skin gets used to it. Moisture helps her through that period."
+  },
+  "doctor": "Send her to the doctor who prescribed the medicine when there is a rash, swelling, strong stinging that does not go down, or the acne gets worse after several months. Refer to a dermatologist when deep lumps ([[cysts]]) or scars appear. What to prescribe, stop or change is the doctor's decision.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 4 weeks for as long as she is on the medicine. Once she has finished and two weeks have passed without it, she can go back to treatments following 4.1 or 4.2."
+      ],
+      [
+        "Records you must keep",
+        "The name of the medicine and the date, where it stings, what you applied and how the skin reacted."
+      ]
+    ],
+    "why": "<b>Why record the medicine:</b> when she comes back for exfoliation in future, you will need to know exactly when she stopped."
+  },
+  "tip": "Many clients stop a retinoid in the very first month because of the peeling. If you help her through that month, you are really helping the medical treatment succeed. That is worth more than any peel.",
+  "glossary": [
+    [
+      "retinoids",
+      "Substances from the vitamin A family that speed up cell turnover. On prescription they are strong and drying."
+    ],
+    [
+      "benzoyl peroxide",
+      "An ingredient that acts against acne bacteria. It dries the skin, and can bleach fabrics and towels."
+    ],
+    [
+      "skin barrier",
+      "The top layer of the skin, which keeps water in and stops irritants getting in. It is built from cells and lipids."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation. Common on darker skin."
+    ],
+    [
+      "cysts",
+      "Deep, painful lumps in severe acne. They are for a dermatologist to treat."
+    ],
+    [
+      "alginate",
+      "A powder mask you mix with water. It sets on the face into a layer of soft rubber, and comes off in one piece."
+    ]
+  ],
+  "mistakes": [
+    [
+      "Peeling off flakes in the salon",
+      "Soften them with cream and leave them."
+    ],
+    [
+      "Suggesting she stops the medicine",
+      "The doctor manages the medicine. You help her carry on."
+    ],
+    [
+      "Gommage to smooth the skin",
+      "No exfoliation of any kind while she is on the medicine."
+    ],
+    [
+      "A toner with alcohol for oily skin",
+      "An alcohol-free toner or thermal water."
+    ],
+    [
+      "Skipping moisturiser because the skin is oily",
+      "A light moisturiser twice a day helps the skin tolerate the medicine."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Today we will not exfoliate or press on anything. Your medicine is already doing the work, and I will make sure your skin is comfortable.\""
+    ],
+    [
+      "During",
+      "\"This is a rich cream that gives back the lipids the medicine takes away. Tell me if anything stings.\""
+    ],
+    [
+      "After",
+      "\"Carry on with your medicine exactly as the doctor said. Moisturiser morning and evening, and sunscreen every day.\""
+    ]
+  ],
+  "sources": [
+    "DermNet: medical treatments for acne",
+    "French Society of Dermatology: a daily moisturiser helps the skin tolerate acne treatments",
+    "Training guides from professional skincare companies: contraindications to exfoliation while on a prescription product (background research, no wording copied)"
+  ],
+  "reviewed": null
+}

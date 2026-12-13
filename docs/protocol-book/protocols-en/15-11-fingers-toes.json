@@ -1,0 +1,310 @@
+{
+  "id": "15-11-fingers-toes",
+  "chapter": 15,
+  "chapterTitle": "Waxing and sugaring",
+  "number": "15.11",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Fingers and toes",
+  "subtitle": "Removing hair above the joints of the fingers and toes, in tiny pieces of hard wax and well away from the fold of skin next to the nail.",
+  "tags": [
+    "Depth: skin surface",
+    "10–15 minutes",
+    "All skin types",
+    "When the hair grows back"
+  ],
+  "what": {
+    "text": "On the fingers there are a few hairs above each joint, on skin that moves and creases. Work with [[hard wax]] in tiny pieces, one for each joint, and keep away from the fold of skin that protects the base of the nail.",
+    "why": "<b>Why keep away from the nail:</b> the fold of skin at the base of the nail is a barrier that keeps bacteria out. Wax that sticks to it and is pulled can open it, and that is where an infection around the nail starts."
+  },
+  "suits": [
+    "Hair above the finger joints",
+    "Hair on the toes and the top of the foot",
+    "An add-on to waxing the arms (15.10) or legs (15.9)",
+    "Darker skin, in the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "Broken, irritated or sunburnt skin, or a rash on the area: do not treat the area",
+      "Warts, [[molluscum]], a cold sore, spots with pus or a raised mole: skip the spot, and if they are spread out, do not treat",
+      "[[isotretinoin (e.g. Roaccutane)]] now or in the last six months, or prescription [[retinoids]] on the area: no wax (see 15.25 and 15.24)",
+      "Waxing on the same area in the last 24 hours, or an acid peel or microdermabrasion in the last few days: postpone until the skin is completely calm (see 15.24)",
+      "Chemotherapy, radiotherapy or treatment that suppresses the immune system: no waxing",
+      "An infection around the nail, fungal infection, warts or wounds on the fingers or toes: do not treat that finger or toe",
+      "Diabetes with reduced feeling or circulation in the feet: no waxing on the toes. See 15.27"
+    ],
+    "why": "<b>Why:</b> wax grips the skin too, not only the hair. On thin, broken or irritated skin it takes off a whole layer of skin, and over warts or an infection it spreads them across the whole area.",
+    "adapt": [
+      "Pregnancy and breastfeeding: only after a conversation, with a small test spot and in the stricter column (see 15.26). The pill or hormone treatment: the skin is more sensitive, start with a small test spot",
+      "Diabetes, blood thinners, antibiotics or steroids recently: skin that is injured or bleeds easily. Small pieces and the stricter column (see 15.27)"
+    ]
+  },
+  "adjust": {
+    "intro": "First decide which group the client belongs to, by the [[Fitzpatrick scale]], the consultation form and what you see on the area. When in doubt, work in the stricter column. The first treatment always starts with care, in every column.",
+    "who": {
+      "s": "Darker skin ([[Fitzpatrick scale]] IV–VI), thin or sensitive skin, a tendency to marks or ingrown hairs, [[rosacea]] or [[capillaries]], pregnancy, and a client having her first wax.",
+      "m": "Fair to medium skin (Fitzpatrick II–III), with no particular sensitivity, who has been waxed before with no unusual reaction.",
+      "r": "Thick skin, a regular waxing client whose records you have, with no reaction at all in the past."
+    },
+    "rows": [
+      [
+        "Test beforehand",
+        "A small spot at the first treatment, and carry on only if the skin is calm",
+        "A small spot at the first treatment",
+        "Only if something has changed on the consultation form"
+      ],
+      [
+        "Wax temperature",
+        "At the low end of the manufacturer's range. Test on the wrist before every area",
+        "As the manufacturer says. Test on the wrist before you start",
+        "As the manufacturer says. Test on the wrist before you start"
+      ],
+      [
+        "Type of wax",
+        "Hard only",
+        "Hard",
+        "Hard"
+      ],
+      [
+        "Piece size",
+        "Tiny, one for each joint",
+        "Tiny",
+        "Small"
+      ],
+      [
+        "Going over the same spot again",
+        "No. Take out what is left with tweezers",
+        "Once at most, with hard wax and oil",
+        "Once at most"
+      ],
+      [
+        "Distance from the base of the nail",
+        "A clear distance, and anything close only with tweezers",
+        "A clear distance",
+        "A clear distance"
+      ],
+      [
+        "Restrictions afterwards",
+        "Two days with no sun, heat, exercise or friction",
+        "24 hours with no sun, heat or friction",
+        "24 hours with no sun, heat or friction"
+      ]
+    ],
+    "why": "<b>Why:</b> every pull irritates the skin. On darker skin irritation leaves a mark ([[PIH]]), on thin skin it lifts the skin, and on sensitive skin it stays red for days. So start gently, and step up only after you have seen how the skin reacted."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "If she has fresh gel polish or a nail repair on the same day, plan around it: wax before the polish, not after."
+      ],
+      [
+        "Before you start",
+        "Check every finger and toe: the skin around the nail, wounds, warts. Take off her rings."
+      ]
+    ],
+    "why": "<b>Why check every finger:</b> a small wart on a finger looks like hard skin. Wax on it spreads it to other fingers."
+  },
+  "equipment": [
+    "Hard wax heated as the manufacturer says",
+    "Disposable spatulas sized for the area, a new spatula for every dip",
+    "Skin antiseptic, pre-wax oil and a wax residue remover",
+    "Disposable gloves and disposable couch roll",
+    "Disinfected tweezers and small scissors",
+    "A cold compress and a fragrance-free soothing product",
+    "Very thin spatulas for a tiny area"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "hair-removal",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and the {{form:hair-removal}}, and signs the {{form:treatment-consent}}. Ask about diabetes, feeling in her feet and fungal nail infection.",
+      "why": "<b>Why every time:</b> medicines, creams and the condition of the skin change from visit to visit. A new retinoid or acne tablets turn a normal wax into skin lifting.",
+      "check": "The form is complete and signed, and there is nothing from the \"when not to treat\" list.",
+      "stop": "The client is starting an acne medicine, is using a prescription product on the area, or is not sure what she is taking: no wax today."
+    },
+    {
+      "title": "Checking the fingers and toes",
+      "text": "Go over every finger and toe in good light. Make a note for yourself of every one you will skip.",
+      "why": "<b>Why:</b> on the fingers and toes you are the first to see an infection around the nail, fungal infection and warts. Each of them is a reason to skip.",
+      "check": "You know which fingers and toes you are working on.",
+      "stop": "An infection with pus, spreading redness, or a wound on the foot of a client with diabetes: do not treat, and refer her."
+    },
+    {
+      "title": "Cleansing and antisepsis",
+      "text": "Wash your hands and put on disposable gloves. Clean the fingers or toes and the back of the hand or top of the foot with [[skin antiseptic]] and wait for it to dry completely.",
+      "why": "<b>Why wait for it to dry:</b> the hygiene specification this book follows (1.16) calls for skin antisepsis before hair removal. On damp or oily skin the wax slides and does not grip the hair.",
+      "check": "The skin is clean and dry, with no cream, nail polish or sweat on it.",
+      "stop": "You see an open wound, a rash, warts or spots with pus: skip the spot, and if it is spread over the whole area, do not treat today."
+    },
+    {
+      "title": "Testing the wax temperature",
+      "text": "Dip a new spatula. Test first on the inside of your own wrist, then on a small spot on the client. The temperature as the manufacturer says.",
+      "why": "<b>Why twice:</b> most waxing burns happen when the wax is too hot. Your wrist picks this up before the client is hurt, and the spot on her shows how her skin reacts.",
+      "check": "The wax is warm and pleasant, spreads easily and does not drip from the spatula.",
+      "stop": "The wax is too hot on your wrist or the client flinches: wait for it to cool and test again."
+    },
+    {
+      "title": "One piece for each joint",
+      "text": "A thin spatula and a small layer above the joint only, with a thick edge to grip. The finger is straight, and you stretch the skin on both sides. Pull low and against the direction of growth.",
+      "why": "<b>Why a straight finger:</b> a bent joint creases the skin over it. A straight finger gives a smooth surface, and the wax grips hair, not creases.",
+      "check": "Every joint is clean, and there is no wax near the nail.",
+      "stop": "Wax has touched the fold of skin next to the nail: do not pull. Dissolve it with oil and clean it off."
+    },
+    {
+      "title": "Stray hairs",
+      "text": "Take out single hairs near the nail with disinfected tweezers only.",
+      "why": "<b>Why tweezers:</b> near the nail there is no safe place for wax. Tweezers are precise and do not touch the skin.",
+      "check": "No noticeable hairs are left."
+    },
+    {
+      "title": "Soothing and checking together",
+      "text": "Remove residue with wax remover, put a cool compress on if the fingers or toes are hot, and apply a fragrance-free soothing product.",
+      "why": "<b>Why fragrance-free:</b> the follicles are open after removal. Fragrance and alcohol get into them and sting, and sticky wax residue attracts dirt.",
+      "check": "The skin is free of residue, the redness is starting to settle, and the client has seen the result.",
+      "stop": "A spot that is shiny, moist or especially sore: this is [[skin lifting]]. Do not touch it again, cool it and cover it, and write it down."
+    }
+  ],
+  "after": {
+    "items": [
+      "Do not cut or push back the skin next to the nail for the next few days",
+      "24 hours with no sun, sauna, swimming pool, hot bath or exercise that makes you sweat",
+      "Do not scratch or touch the area. If you must, only with clean hands",
+      "24 hours with no fragrance, alcohol hand gel or exfoliation on the area",
+      "Redness and small bumps in the first few hours are a normal reaction and settle on their own"
+    ],
+    "why": "<b>Why:</b> the follicles are open after removal. Heat, sweat and friction let bacteria into them, and that is usually what causes [[folliculitis]], not the wax itself."
+  },
+  "doctor": "Refer her to her GP, or NHS 111 if it is urgent, if any of these appear: spreading redness, pus, heat or large painful spots (possible infection). A blister after a burn that is bigger than a small spot. An itchy rash that spreads after the treatment (possible allergy to the wax). A lump or mole on the area that has changed. Redness, swelling or pus around the nail. A wound on the foot of a client with diabetes, even if it does not hurt.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "When the hair grows back. Easy to book together with arm or leg waxing."
+      ],
+      [
+        "Records you must keep",
+        "At every treatment: the area, the type of wax, the temperature as the manufacturer says, how the skin reacted and what you recommended for home. Fingers or toes you skipped and why."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> at the next treatment you will know what the skin tolerated and what irritated it. If there is a complaint, the records are what protect you."
+  },
+  "tip": "When you are also doing a manicure, waxing comes first. Wax after a manicure meets skin around the nail that has already been pushed back and cut, and that is exactly the skin you must not open.",
+  "glossary": [
+    [
+      "hard wax",
+      "Wax that hardens on the skin and wraps around the hair. It grips the hair more than the skin, and is removed without a strip. Suits small, sensitive areas and short or thick hair."
+    ],
+    [
+      "molluscum",
+      "Small skin-coloured bumps with a tiny dip in the middle, caused by a virus. They spread by touch, and wax or thread spreads them across the whole area."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "An oral medicine for severe acne. It dries and thins the skin all over the body, even where no change can be seen."
+    ],
+    [
+      "retinoids",
+      "Vitamin A ingredients that speed up skin renewal: retinol in cosmetics, and stronger prescription products. Skin using them is thinner, and wax can lift it."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ],
+    [
+      "capillaries",
+      "Very fine blood vessels that show through the skin as red or purple lines, on the face or legs."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, inflammation or injury to the skin. Common on darker skin and can last for months."
+    ],
+    [
+      "skin antiseptic",
+      "A product that removes bacteria from the surface of the skin before the treatment. Apply it and wait for it to dry completely before you start."
+    ],
+    [
+      "skin lifting",
+      "When the wax takes off a layer of the skin itself, not only hair. The skin is left pink, shiny and sensitive, and sometimes moist. On darker skin it can leave a mark."
+    ],
+    [
+      "folliculitis",
+      "Inflammation at the opening of the hair follicle. It looks like small spots, red or white-headed, around the hairs. It usually appears a day or two after hair removal."
+    ]
+  ],
+  "purpose": "To remove hair from the fingers and toes without harming the skin next to the nail and without injuring the joints.",
+  "sources": [
+    "Professional manufacturers' waxing guides (background research only, no wording copied): hard versus soft wax, testing the temperature on the wrist, supporting the skin",
+    "California Board of Barbering and Cosmetology waxing safety guidance: contraindications, no double dipping, gloves",
+    "DermNet on the diabetic foot: reduced feeling and wounds that do not hurt",
+    "Ministry of Health uniform specification for item 1.4a (Israel, 2026): skin antisepsis before hair removal, single-use wax, sugar and strips, disinfecting waxing equipment, gloves"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "10–15 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "When the hair grows back"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "One piece for the whole finger",
+      "A tiny piece above each joint separately."
+    ],
+    [
+      "Bringing the wax close to the base of the nail",
+      "A clear distance, and anything close only with tweezers."
+    ],
+    [
+      "Waxing after a manicure in the same appointment",
+      "Wax first, manicure afterwards."
+    ],
+    [
+      "Removing hair from the toes of a client with diabetes",
+      "Check feeling and skin, and usually skip it."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Straighten your fingers and let me check them for a moment.\""
+    ],
+    [
+      "During",
+      "\"A small piece on each joint. Near the nail I use tweezers.\""
+    ],
+    [
+      "After",
+      "\"For the next few days, do not push back or cut the skin next to the nail.\""
+    ]
+  ]
+}

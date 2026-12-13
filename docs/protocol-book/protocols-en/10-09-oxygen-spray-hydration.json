@@ -1,0 +1,280 @@
+{
+  "id": "10-09-oxygen-spray-hydration",
+  "chapter": 10,
+  "chapterTitle": "Devices: light (LED), oxygen and cold",
+  "number": "10.9",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Oxygen spray for hydration",
+  "subtitle": "A device that sprays a hydrating serum onto the skin in a fine stream of air. A pleasant, refreshing hydration treatment for dehydrated skin.",
+  "tags": [
+    "Depth: skin surface",
+    "30–45 minutes",
+    "Dehydrated skin",
+    "As needed"
+  ],
+  "what": {
+    "text": "An [[oxygen spray]] device sprays a serum onto the skin, usually with [[hyaluronic acid]], in a fine stream of air under pressure. The mist covers the face in an even layer, and it feels cool and pleasant.",
+    "why": "<b>What is known:</b> a systematic review found very little data on oxygen facials. Dermatologists put the glow seen after the treatment down to the serum and the moisture, not to the oxygen. This is not medical oxygen and not a pressure chamber treatment, so do not promise the client anything beyond moisture and glow."
+  },
+  "suits": [
+    "Dehydrated skin that feels tight and looks dull",
+    "A client who wants a pleasant, refreshing treatment without firm touch",
+    "Sensitive skin, with a calming serum",
+    "Before an event, because there is no redness"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no device treatment. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Active herpes, an open wound, infection or a rash in the area",
+      "Known sensitivity to an ingredient in the serum or mask: read the ingredient list",
+      "Fresh sunburn"
+    ],
+    "why": "<b>Why:</b> the device itself is gentle, but it spreads the serum over the whole face and helps it in well. Sensitivity to one ingredient is enough for a reaction over the whole face, and on broken or infected skin the stream of air spreads bacteria.",
+    "adapt": [
+      "Asthma or sensitivity to scents: do not aim the stream towards the nose and mouth, and stop if she coughs",
+      "Sensitive skin or [[rosacea]]: a fragrance-free calming serum, a gentle stream per the manufacturer, and no warming mask"
+    ]
+  },
+  "adjust": {
+    "intro": "The treatment is gentle, and the adjustment is mainly in the choice of serum and the strength of the stream. Decide on the group by sensitivity, the [[Fitzpatrick scale]] and what came up in the {{form:skin-assessment}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "Sensitive skin or rosacea, darker skin prone to marks ([[Fitzpatrick scale]] IV–VI), first time.",
+      "m": "Normal, dry or dehydrated skin, with no particular sensitivity.",
+      "r": "Thick or oily, dehydrated skin that has already had the treatment with no reaction."
+    },
+    "rows": [
+      [
+        "Serum",
+        "Calming, fragrance-free",
+        "Hydrating, by skin type",
+        "Hydrating, by skin type"
+      ],
+      [
+        "Stream strength",
+        "The manufacturer's lowest",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Exfoliation before",
+        "None",
+        "Gentle enzyme",
+        "Enzyme or gommage"
+      ],
+      [
+        "Mask afterwards",
+        "Calming gel",
+        "Alginate or hydrating gel",
+        "By skin type"
+      ],
+      [
+        "Serum test",
+        "On a small area beforehand",
+        "At the first treatment",
+        "At the first treatment"
+      ]
+    ],
+    "why": "<b>Why:</b> with sensitive skin the problem is not the device but the ingredients. A fragrance-free serum and a test on a small area prevent a reaction over the whole face. The exact settings always follow the manufacturer and your training."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask about pregnancy, sensitivity to products and herpes. Ask her to come without make-up if possible."
+      ],
+      [
+        "Before the client comes in",
+        "The nozzle is clean, the serums are ready in single doses, eye pads."
+      ]
+    ],
+    "why": "<b>Why ask about sensitivities:</b> the whole treatment rests on the serum. If it contains an ingredient she reacts to, the device will only spread it better."
+  },
+  "equipment": [
+    "Oxygen spray device with a clean nozzle",
+    "Hydrating serum or calming serum, in single-treatment doses",
+    "Gentle cleanser, enzyme exfoliant, eye pads",
+    "Alginate mask or hydrating gel, moisturiser, SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "devices"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and consent",
+      "text": "The client fills in the {{form:general}} and the {{form:devices}}. You complete the {{form:skin-assessment}} and go through the \"when not to treat\" list together: pregnancy and breastfeeding, sensitivity to the serum ingredients, herpes or infection. The client signs the {{form:treatment-consent}}.",
+      "why": "<b>Why:</b> the device itself is gentle, but the serum is absorbed well, so sensitivity to one ingredient is enough for a reaction.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "She is pregnant or breastfeeding, or she has reacted in the past to one of the serum ingredients."
+    },
+    {
+      "title": "Cleansing and gentle exfoliation",
+      "text": "Cleanse and dry. In the standard and less strict columns, a short enzyme exfoliation or gommage, removed thoroughly.",
+      "why": "<b>Why exfoliate:</b> a thick layer of dead cells holds back the serum. On sensitive skin you leave it out, because there the protective layer matters more.",
+      "check": "The skin is clean and smooth.",
+      "stop": "Burning or redness: remove with lukewarm water and move on to a calming serum."
+    },
+    {
+      "title": "Serum test",
+      "text": "Apply a little serum to a small spot near the jawline and wait a few minutes.",
+      "why": "<b>Why:</b> a reaction on a small spot is better than a reaction over the whole face.",
+      "check": "No redness or itching.",
+      "stop": "There is a reaction: change the serum."
+    },
+    {
+      "title": "Checking the device and the serum",
+      "text": "Check that the nozzle is clean and disinfected per the manufacturer. Pour the serum into a single dose for this treatment, and do not return leftovers to the bottle. Choose the stream strength according to the manufacturer's instructions and your training, and at a first treatment start from the lowest.",
+      "why": "<b>Why a single dose:</b> under the hygiene specification this book follows (1.16), a product taken out of its container does not go back into it. That way bacteria do not pass between clients.",
+      "check": "The nozzle is clean, the dose is ready, the stream is on low.",
+      "stop": "The nozzle is blocked or dripping: do not use it until it has been cleaned."
+    },
+    {
+      "title": "Protecting the eyes",
+      "text": "Place damp pads over the eyes. The client closes her eyes and breathes normally.",
+      "why": "<b>Why:</b> a serum mist in the eye irritates, and a stream of air on an open eye dries it.",
+      "check": "The pads cover the eyes."
+    },
+    {
+      "title": "Spraying",
+      "text": "Hold the nozzle at the distance the manufacturer sets, and move it continuously over the face, from the centre outwards: forehead, cheeks, chin, neck. Do not aim at the nose, mouth or eyes.",
+      "why": "<b>Why in motion:</b> a stream that stays on one spot dries it out and feels cold and unpleasant. Continuous movement gives an even layer.",
+      "check": "The skin is glossy and evenly moist, and the client is relaxed.",
+      "stop": "Coughing, discomfort breathing or burning: stop."
+    },
+    {
+      "title": "Hydrating mask",
+      "text": "A mask following the table, avoiding the eye and lip area, for the time the manufacturer recommends. An [[alginate mask]] following 3.12 is an option.",
+      "why": "<b>Why a mask:</b> it seals the serum under a layer and stops the water from evaporating.",
+      "check": "The layer is even.",
+      "stop": "Itching or burning: remove it at once."
+    },
+    {
+      "title": "Finishing: moisture and protection",
+      "text": "Moisturiser and SPF 30 or higher.",
+      "why": "<b>Why protection:</b> after any device work the skin is a little more sensitive, and any sun mark in the coming days will stand out.",
+      "check": "The skin is calm, and the client knows what to do at home."
+    },
+    {
+      "title": "Cleaning the device and record keeping",
+      "text": "Switch the device off. Clean and disinfect the nozzle and the tubing according to the manufacturer's instructions. Record on the client record: the serum, the stream strength you chose, the mask and the skin's reaction. Leftover serum goes in the bin.",
+      "why": "<b>Why record it:</b> at the next treatment you will know where to continue from, and if there is a complaint, the record protects you.",
+      "check": "The equipment is clean and ready for the next client, and the record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "No downtime: make-up is fine",
+      "Moisturiser morning and evening",
+      "Drink water",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why at home:</b> the moisture from the treatment lasts a few days. Without regular moisturiser the skin goes back to how it was."
+  },
+  "doctor": "A rash, swelling, itching or burning that does not pass within 48 hours, or signs of infection: record the serum and the reaction, and refer to a doctor. Shortness of breath, or swelling of the face and lips that does not pass at once: stop and call 999.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "As needed, for example with a monthly facial, in winter or before an event."
+      ],
+      [
+        "Records you must keep",
+        "The serum, the stream strength, the mask and the skin's reaction."
+      ]
+    ],
+    "why": "<b>Why record the serum:</b> if she reacts once, you will know exactly which product it was."
+  },
+  "tip": "When a client asks whether \"the oxygen goes into the skin\", answer simply: what works here is the serum and the moisture, and the device spreads them nicely and pleasantly. A client who gets an honest answer trusts you in other things too.",
+  "glossary": [
+    [
+      "oxygen spray",
+      "A device that sprays a serum onto the skin in a pressurised stream of air. It is marketed as an oxygen treatment, but what actually works is the serum and the moisture."
+    ],
+    [
+      "hyaluronic acid",
+      "A substance found naturally in the skin that holds water. In a serum it gives instant moisture and a plumper look."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. It reacts strongly to heat, friction and irritation."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns. It helps predict the risk of marks."
+    ],
+    [
+      "alginate mask",
+      "A mask made from seaweed powder mixed with water. It sets into a flexible layer and comes off in one piece."
+    ]
+  ],
+  "purpose": "To give dehydrated skin moisture and glow with a gentle spray of serum.",
+  "sources": [
+    "A systematic review of oxygen facials (2011): little data, and the glow comes from the serum and the moisture",
+    "Collected protocols from professional skincare brands (background research, no wording copied)",
+    "Ministry of Health uniform specification for beauty treatment businesses (Israel, 2021) and the Medical Equipment Law (Israel, 2012)",
+    "Italian regulations on the list of devices permitted for beauty therapists (Decreto 206/2015)",
+    "Trivedi et al. 2017, Dermatologic treatments in pregnancy and lactation (PMC5418954), and a review of aesthetic treatments in pregnancy (PMC9364454)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "30–45 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface"
+    ],
+    [
+      "Skin types",
+      "Dehydrated, sensitive too"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "As needed"
+    ],
+    [
+      "Level",
+      "Beginner, with training on the device"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Promising \"oxygenation\" or healing of the skin",
+      "Say moisture and glow, and that is all."
+    ],
+    [
+      "Pouring leftover serum back into the bottle",
+      "One dose per client, and the leftovers go in the bin."
+    ],
+    [
+      "Aiming the stream at the nose and mouth",
+      "From the centre outwards, away from the nose, mouth and eyes."
+    ],
+    [
+      "Staying on one spot",
+      "Continuous movement."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This is a mist of hydrating serum. It will feel cool and pleasant. Keep your eyes closed.\""
+    ],
+    [
+      "During",
+      "\"Now a mask, you can rest.\""
+    ],
+    [
+      "After",
+      "\"Your skin has had plenty of moisture. To make it last, moisturiser morning and evening.\""
+    ]
+  ]
+}

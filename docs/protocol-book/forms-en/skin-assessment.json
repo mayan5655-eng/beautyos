@@ -1,0 +1,187 @@
+{
+  "id": "skin-assessment",
+  "order": 2,
+  "lang": "en-GB",
+  "title": "skin assessment form",
+  "who": "Therapist",
+  "when": "At the first treatment, and whenever the skin changes",
+  "intro": "Filled in by the therapist during the skin analysis, in daylight or strong white light, on clean, dry skin, with a magnifying lamp. It answers three questions: what is going on with the skin, can I treat it, and which column of the adjustment table to use (stricter or less strict). This record holds health information and is kept under the same UK GDPR terms as the consultation form.",
+  "questions": [
+    {
+      "section": "1. What you see and feel"
+    },
+    {
+      "q": "Skin type (after cleansing, with no cream)",
+      "type": "choice",
+      "options": [
+        "Normal",
+        "Dry: tight, no shine",
+        "Oily: shiny all over the face",
+        "Combination: shiny on the forehead, nose and chin"
+      ]
+    },
+    {
+      "q": "Hydration (a gentle pinch on the cheek)",
+      "type": "choice",
+      "options": [
+        "Springs back quickly: well hydrated",
+        "Fine creases when pinched: dehydrated"
+      ]
+    },
+    {
+      "q": "Fitzpatrick scale skin type (ask: what happens to your skin in the sun without protection?)",
+      "type": "choice",
+      "options": [
+        "I: always burns, never tans",
+        "II: burns easily, tans a little",
+        "III: sometimes burns, tans gradually",
+        "IV: rarely burns, tans easily",
+        "V: brown skin, tans deeply",
+        "VI: very dark skin"
+      ]
+    },
+    {
+      "q": "Sensitivity (draw a fingertip gently across the cheek and wait a minute)",
+      "type": "choice",
+      "options": [
+        "No redness: not sensitive",
+        "Reddens and fades quickly: mildly sensitive",
+        "A red line that stays, or stinging: very sensitive"
+      ]
+    },
+    {
+      "q": "Skin thickness",
+      "type": "choice",
+      "options": [
+        "Thin: capillaries visible, skin translucent",
+        "Medium",
+        "Thick: large pores, coarse texture"
+      ]
+    },
+    {
+      "q": "Signs of ageing (Glogau scale)",
+      "type": "choice",
+      "options": [
+        "I: no lines",
+        "II: lines only with movement",
+        "III: lines at rest as well",
+        "IV: lines all over the face"
+      ]
+    },
+    {
+      "q": "Conditions found",
+      "type": "multi",
+      "options": [
+        "Blackheads and whiteheads",
+        "Red spots",
+        "Pustules",
+        "Marks after acne",
+        "Scars",
+        "Sun spots",
+        "Melasma (symmetrical patches on the cheeks, forehead or upper lip)",
+        "Persistent redness or broken capillaries",
+        "Dryness and flaking",
+        "Lines and wrinkles",
+        "Loss of firmness",
+        "Other",
+        "None"
+      ],
+      "other": "Other",
+      "none": "None"
+    },
+    {
+      "q": "Areas to treat",
+      "type": "multi",
+      "options": [
+        "Forehead",
+        "Nose",
+        "Cheeks",
+        "Chin",
+        "Jawline",
+        "Around the eyes",
+        "Neck",
+        "Décolletage"
+      ]
+    },
+    {
+      "section": "2. Can I treat? (stop signs)"
+    },
+    {
+      "q": "A mole or lesion with any ABCDE sign: asymmetrical, irregular border, several colours, diameter over 6 mm, or recently changed",
+      "type": "yesno",
+      "ifYes": "Do not touch the lesion. Work around it, and refer her to a dermatologist to have it checked."
+    },
+    {
+      "q": "Signs of infection: local heat, swelling, pus, a yellow (honey-coloured) crust, or a sore that has not healed",
+      "type": "yesno",
+      "ifYes": "Do not treat the area. Refer her to her GP."
+    },
+    {
+      "q": "Severe acne: deep, painful lumps, cysts, or scars forming now",
+      "type": "yesno",
+      "ifYes": "Soothing and gentle cleansing only. Refer her to a dermatologist for acne treatment."
+    },
+    {
+      "q": "Active cold sore (herpes), fungal infection, warts or an unexplained rash",
+      "type": "yesno",
+      "ifYes": "Do not treat the area until it has cleared."
+    },
+    {
+      "q": "Sunburn, peeling skin, or skin that has had a strong treatment in the last two weeks",
+      "type": "yesno",
+      "ifYes": "Postpone. The skin needs to heal first."
+    },
+    {
+      "q": "The consultation form shows a medicine or condition listed under \"When not to treat\" in the protocol",
+      "type": "yesno",
+      "ifYes": "Do not use this protocol. Choose a suitable gentle protocol, or postpone."
+    },
+    {
+      "section": "3. The decision"
+    },
+    {
+      "q": "Decision",
+      "type": "choice",
+      "options": [
+        "Treat as the protocol says",
+        "Treat with adjustments (stricter column or a gentler protocol)",
+        "Postpone the treatment",
+        "Do not treat, and refer her to a doctor"
+      ]
+    },
+    {
+      "q": "Column in the adjustment table",
+      "type": "choice",
+      "options": [
+        "Stricter",
+        "Standard",
+        "Less strict"
+      ],
+      "rule": "If in any doubt: stricter. Fitzpatrick IV or above, thin or very sensitive skin, or a history of dark marks: stricter."
+    },
+    {
+      "q": "Protocol chosen",
+      "type": "text"
+    },
+    {
+      "q": "Why I chose it, and what was explained to the client",
+      "type": "longtext"
+    },
+    {
+      "q": "Home care routine recommended",
+      "type": "longtext"
+    },
+    {
+      "q": "Were \"before\" photos taken?",
+      "type": "choice",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "q": "Therapist's name and date",
+      "type": "text"
+    }
+  ]
+}

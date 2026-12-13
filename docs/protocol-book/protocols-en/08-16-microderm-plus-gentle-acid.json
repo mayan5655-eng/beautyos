@@ -1,0 +1,347 @@
+{
+  "id": "08-16-microderm-plus-gentle-acid",
+  "chapter": 8,
+  "chapterTitle": "Devices: hydrodermabrasion, microdermabrasion, ultrasonic and dermaplaning",
+  "number": "8.16",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Microdermabrasion and a gentle acid on the same day",
+  "subtitle": "For ageing, dull skin: mechanical exfoliation first, then a gentle acid at reduced strength and for a reduced time. Microdermabrasion increases penetration, so the acid is weaker than usual.",
+  "tags": [
+    "Depth: superficial",
+    "60 minutes",
+    "Care on darker skin",
+    "Every 3–4 weeks"
+  ],
+  "purpose": "To improve glow and texture in thick, ageing skin, with a careful combination of mechanical and chemical exfoliation.",
+  "glance": [
+    [
+      "Time",
+      "60 minutes"
+    ],
+    [
+      "Depth",
+      "Superficial"
+    ],
+    [
+      "Skin types",
+      "Thick, ageing, dull"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Experienced, with training"
+    ]
+  ],
+  "what": {
+    "text": "First, [[microdermabrasion]] removes the dead cells on the skin surface, and then a gentle acid (lactic, mandelic or [[PHA]]) works on clean, even skin. But skin absorbs much more after microdermabrasion, so the acid must be weaker and shorter than usual.",
+    "why": "<b>The rule:</b> two exfoliations on the same day add up to more than the sum of their parts. When the protective layer is already thin, the same acid works more strongly. So reducing the strength and the time is not a recommendation, it is a must."
+  },
+  "suits": [
+    "Thick, ageing skin that does not respond to either treatment on its own",
+    "Dull skin with uneven texture",
+    "A client who has already had each of the treatments on its own with no reaction",
+    "Fair to medium skin"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no device treatments. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Active acne with red or pus-filled spots",
+      "Active [[rosacea]] or prominent dilated [[visible capillaries]]",
+      "Isotretinoin (e.g. Roaccutane) tablets for acne now or in the last six months: the skin is thin and injures easily",
+      "An active herpes sore (cold sore on the lip), an open wound, sunburn, a rash or an infection in the area",
+      "Warts in the area: the device can spread them",
+      "A peel, laser, waxing or injections in the area in the last two weeks",
+      "A tendency to [[keloids]]",
+      "She has not yet had microdermabrasion or a peel on its own: first each one separately",
+      "Sensitive, thin or irritated skin"
+    ],
+    "why": "<b>Why:</b> the device abrades and suctions. On damaged, inflamed or very thin skin it makes the problem worse. In pregnancy and breastfeeding the skin reacts more strongly and is prone to pigmentation, and under this book's rules there are no device treatments then. Combining treatments on the same day increases every reaction.",
+    "adapt": [
+      "Blood-thinning medication or a clotting disorder: gentle pressure and suction only, and record it",
+      "Diabetes: work more gently, because sensation and healing are weaker. Uncontrolled diabetes: postpone",
+      "A mole or spot that has changed, bleeds or does not heal: go around it, and if it has changed, refer to a doctor",
+      "Fitzpatrick IV–VI: stricter column, and it is better to split the treatment over two separate days",
+      "Recurrent herpes: advise her to talk to a doctor about prevention before a treatment around the mouth"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide which group the client belongs to by the [[Fitzpatrick scale]], the thickness of her skin, its sensitivity and what came up in the consultation. When in doubt, work in the stricter column. In every column, the exact device settings always follow the manufacturer's instructions and your training.",
+    "who": {
+      "s": "Fitzpatrick IV–VI, a tendency to marks, a client combining the two for the first time.",
+      "m": "Normal to thick skin, Fitzpatrick II–III.",
+      "r": "Thick, oily skin that has already had the combination with no reaction."
+    },
+    "rows": [
+      [
+        "No retinol or acids beforehand",
+        "14 days",
+        "7 days",
+        "5 days"
+      ],
+      [
+        "Patch test for the acid",
+        "Always",
+        "At the first treatment",
+        "At the first treatment"
+      ],
+      [
+        "Microdermabrasion",
+        "One pass, gentle tip",
+        "One pass",
+        "1–2 passes"
+      ],
+      [
+        "The acid",
+        "PHA only, or split over two days",
+        "Lactic or mandelic, the manufacturer's lowest concentration",
+        "The manufacturer's low to medium concentration"
+      ],
+      [
+        "Acid time",
+        "The manufacturer's shortest, and less",
+        "The manufacturer's shortest",
+        "Less than her usual"
+      ],
+      [
+        "When to stop",
+        "Tingling above 3, or pink",
+        "Even pink or the end of the time",
+        "Even pink or the end of the time"
+      ],
+      [
+        "Interval",
+        "4–6 weeks",
+        "3–4 weeks",
+        "3 weeks"
+      ],
+      [
+        "Season",
+        "Autumn and winter only",
+        "Autumn and winter preferred",
+        "All year with SPF 50"
+      ]
+    ],
+    "why": "<b>Why:</b> after microdermabrasion, acid penetrates faster and deeper. On darker skin this raises the risk of a mark ([[PIH]]), and on thin skin the risk of strong irritation. So every column is reduced from the usual."
+  },
+  "prep": {
+    "cards": [
+      [
+        "1–2 weeks before",
+        "No retinol or acids, following the column. SPF 50 every morning."
+      ],
+      [
+        "Patch test",
+        "[[patch test]] for the acid."
+      ],
+      [
+        "Before every treatment",
+        "The microdermabrasion tip has been through [[sterilisation]], and the [[neutralising]] solution or cold water is ready."
+      ]
+    ],
+    "why": "<b>Why a long preparation:</b> skin that arrives with no traces of retinol or acid reacts more predictably to the combination."
+  },
+  "equipment": [
+    "Microdermabrasion device with a sterilised tip",
+    "Gentle professional acid (lactic, mandelic or PHA), following the manufacturer",
+    "Neutraliser or cold water, small fan, timer",
+    "Eye pads, petroleum jelly, brush",
+    "Calming mask, SPF 50"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "devices",
+    "peel"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and skin analysis",
+      "text": "The client fills in the {{form:general}}, the {{form:devices}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}.",
+      "why": "<b>Why every time:</b> medication, pregnancy and recent treatments change from visit to visit. Most problems happen because nobody asked.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the list applies, or the client is not sure whether she is pregnant: do not treat today."
+    },
+    {
+      "title": "Protection and cleansing",
+      "text": "Contact lenses out, jewellery and earrings off, hair tied back. Damp pads over the eyes. Remove make-up and cleanse twice.",
+      "illustration": "face-protect.svg",
+      "why": "<b>Why:</b> the eyes are the easiest area to injure in a device treatment. Jewellery gets in the way of movement, and with electrical devices it also conducts.",
+      "check": "The eyes are covered, and the skin is clean with no make-up."
+    },
+    {
+      "title": "Cleansing and drying completely",
+      "text": "Degrease and dry.",
+      "check": "The skin is dry."
+    },
+    {
+      "title": "Test on a small area",
+      "text": "Start on the gentlest setting the manufacturer recommends, and make one short pass near the jawline or by the ear. Wait a moment and look.",
+      "why": "<b>Why:</b> this shows you how this skin reacts today, before you go over the whole face. \"Start low\" is a rule with every device.",
+      "check": "Light pink at most.",
+      "stop": "Red streaks, pinpoint bleeding, burning or pain: stop, and do not carry on with the same device today."
+    },
+    {
+      "title": "Stretching the skin and the pass",
+      "text": "One hand stretches the skin, and the other moves the tip in a smooth, even movement, flat and in full contact with the skin. Lift at the end of each stroke. Do not stop in one place and do not go over the same spot again and again.",
+      "illustration": "device-stretch.svg",
+      "why": "<b>Why stretch:</b> slack skin is drawn into the tip, which causes red streaks and small bruises. The slower the movement, the deeper the exfoliation, so keep a steady speed.",
+      "check": "The tip is flat, the movement is smooth, and the skin is taut.",
+      "stop": "The skin is drawn into the tip or a red streak appears: stretch more or lower the suction."
+    },
+    {
+      "title": "Check the skin after every pass",
+      "text": "One pass, following the column. If there is strong pink already after the microdermabrasion, do not go on to the acid today.",
+      "illustration": "endpoint-microderm.html",
+      "why": "<b>Rule:</b> light, even pink is the end point. Red streaks or small pinpoint bleeds ([[petechiae]]) are a sign that the pressure or suction is too strong.",
+      "check": "Light, even pink.",
+      "stop": "Red streaks, pinpoint bleeding or burning: stop in that area at once."
+    },
+    {
+      "title": "Protection before the acid",
+      "text": "Gently wipe away any residue. A little petroleum jelly at the corners of the mouth, the sides of the nostrils and the corners of the eyes, and pads over the eyes.",
+      "illustration": "face-protect.svg",
+      "check": "The sensitive areas are covered."
+    },
+    {
+      "title": "Acid at reduced strength",
+      "text": "One thin layer with a brush, at the concentration and for the time in the column, always less than her usual acid treatment. Forehead, nose and chin, then the cheeks. Start the timer from the first stroke. Every minute, look and ask how much it tingles from 0 to 10 (1.2).",
+      "illustration": "endpoint-scale.html",
+      "why": "<b>Why one layer:</b> the skin has already been exfoliated. An extra layer after microdermabrasion is where chemical burns happen.",
+      "check": "Even pink and tolerable stinging.",
+      "stop": "White patches, burning above 5 (in the stricter column above 3), or redness in patches: neutralise or rinse at once."
+    },
+    {
+      "title": "Neutralising and removal",
+      "text": "[[neutralising]] or rinsing with cold water following the manufacturer, until the tingling has gone. A calming mask.",
+      "check": "The tingling has gone and the skin is calm."
+    },
+    {
+      "title": "Finish and protection",
+      "text": "Calming moisturiser and SPF 50. The client does not leave the salon without protection.",
+      "why": "<b>Why in winter too:</b> after exfoliation the protective layer is thinner, and sun in the first few days raises the risk of pigmentation.",
+      "check": "The skin is calm, pink at most, and protected. The client knows what to do at home."
+    },
+    {
+      "title": "Cleaning the device and records",
+      "text": "Clean the tip and put it through [[sterilisation]] following the manufacturer's instructions, change the filter, and wipe the tube and the handpiece. Record in the client file: the device and tip, the settings you chose, the areas, the number of passes and how the skin reacted.",
+      "why": "<b>Why:</b> anything that touched one client's skin does not pass to the next without cleaning, disinfection or sterilisation according to the type of instrument. The records are the starting point for the next treatment.",
+      "check": "Single-use items are in the bin, reusable parts have been cleaned, and the file is up to date."
+    }
+  ],
+  "mistakes": [
+    [
+      "Using the usual acid and time",
+      "After microdermabrasion, always less."
+    ],
+    [
+      "Combining for a client who has not had each treatment on its own",
+      "First each one separately."
+    ],
+    [
+      "Going on to the acid when the skin is already pink",
+      "Finish with the microdermabrasion."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Today there are two stages: first exfoliation with the device, then a gentle acid. The acid will tingle more than usual, so tell me.\""
+    ],
+    [
+      "During",
+      "\"From 0 to 10? Above 5 we rinse it off.\""
+    ],
+    [
+      "After",
+      "\"A week with no acids or retinol. Sunscreen every two hours outdoors.\""
+    ]
+  ],
+  "after": {
+    "items": [
+      "48 hours: no sauna, hot water or hard exercise",
+      "5–7 days: no acids, retinol, home exfoliation or waxing",
+      "Do not pick at skin that is peeling",
+      "SPF 50 every morning, and every two hours outdoors"
+    ],
+    "why": "<b>What to expect:</b> pink until the evening, and perhaps gentle peeling for two to three days. Heavy peeling or burning that lasts means that next time you split the treatment over two days."
+  },
+  "doctor": "Bruising, blisters, open sores, redness or swelling that does not go down after 48–72 hours, a new dark mark in the weeks after, or signs of infection (local heat, pus, pain that is getting worse): record it, photograph it and refer to a doctor. Blisters or white patches that remain as well: refer to a doctor at once.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 3–4 weeks, no more than 4–6 treatments in a course."
+      ],
+      [
+        "Step up slowly",
+        "Change only one side: either the microdermabrasion or the acid. Never both in the same treatment."
+      ]
+    ],
+    "why": "<b>Records you must keep:</b> the tip and passes, the acid, the actual concentration and time, and how the skin reacted. In a combination, the records are what show which part caused a reaction."
+  },
+  "tip": "UK prerequisites: England plans to bring the acid stage of this combined treatment into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Before you offer it, see Working in England (1.23) at the front of the book. If you are unsure whether to combine, split it: microdermabrasion today, acid in two weeks. The combination saves an appointment, but it does not always spare the skin.",
+  "glossary": [
+    [
+      "microdermabrasion",
+      "Mechanical device exfoliation: a rough tip or a stream of crystals abrades the skin surface, and suction collects the dead cells."
+    ],
+    [
+      "PHA (polyhydroxy acids)",
+      "A family of gentle acids with a large molecule (such as gluconolactone). They exfoliate slowly and keep moisture in, but they are still acids."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. The skin reacts strongly to heat, rubbing and suction."
+    ],
+    [
+      "visible capillaries",
+      "Small, dilated blood vessels that show through the skin as fine red lines. Suction, heat and rubbing make them worse."
+    ],
+    [
+      "keloids",
+      "Scars that keep growing and are raised above the skin. A client who is prone to them must be careful of any injury to the skin."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."
+    ],
+    [
+      "patch test",
+      "Applying a little of the product to a small, hidden area (behind the ear or near the jawline) and checking after 48 hours (or the manufacturer's time, if longer) that there is no redness, itching or swelling."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria and viruses on an instrument, for example with heat and pressure (autoclave). Stronger than disinfection."
+    ],
+    [
+      "neutralising",
+      "Stopping the acid working at the end of the peel, following the manufacturer: with a neutralising solution or by rinsing with water."
+    ],
+    [
+      "petechiae",
+      "Small red blood spots under the skin, from tiny blood vessels that have been damaged. In a device treatment this is a sign that the pressure or suction is too strong."
+    ]
+  ],
+  "sources": [
+    "American Academy of Dermatology information on microdermabrasion",
+    "Study on the number of passes and the skin barrier in microdermabrasion (PMC13184425)",
+    "Device guide from an international skincare company: crossing passes and contraindications (background research)",
+    "Ministry of Health uniform specification for cosmetic treatment businesses (Israel, 2021): disinfection, sterilisation, single-use items and products",
+    "General device safety template from manufacturers' public instructions for use (background research, no wording copied)",
+    "Summary of superficial peel principles from the dermatology literature: combining with mechanical exfoliation on the same day requires a weak acid and a short time"
+  ],
+  "reviewed": null
+}

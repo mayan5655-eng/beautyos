@@ -1,0 +1,280 @@
+{
+  "id": "19-14-silk-fibre-crack-repair",
+  "chapter": 19,
+  "chapterTitle": "Gel, extensions, acrylic and removal",
+  "number": "19.14",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Repairing a cracked nail with silk or fibre",
+  "subtitle": "One nail has cracked and the rest are fine: you steady the crack with a thin piece of [[silk]] and a layer of gel or adhesive, and let the nail grow until the crack can be cut off.",
+  "tags": [
+    "Depth: on the nail plate only",
+    "15–20 minutes",
+    "All skin types",
+    "As needed"
+  ],
+  "purpose": "To steady a crack in one natural nail so it does not tear deeper, without a full set and without harming the nail bed.",
+  "glance": [
+    [
+      "Time",
+      "15–20 minutes"
+    ],
+    [
+      "Depth",
+      "On the nail plate only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "After a conversation, base gel and no adhesive"
+    ],
+    [
+      "Frequency",
+      "As needed"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "what": {
+    "text": "A crack in a nail opens every time the nail bends, and grows longer towards the skin. You lay a very thin piece of silk or fibre mesh over it and fix it with a thin layer of gel or adhesive. The mesh holds both sides of the crack together, like a bandage.",
+    "why": "<b>Why it works:</b> the crack does not heal. It only stops growing longer, and grows out with the nail until it can be cut off. So the repair needs to hold for a few weeks, not for ever."
+  },
+  "suits": [
+    "A crack in the free edge (the white part), in one or two nails",
+    "A client without gel who does not want a full set",
+    "A gel client who has cracked one nail between appointments"
+  ],
+  "contra": {
+    "items": [
+      "A known allergy to gel or acrylic, or a reaction in the past (itching, swelling, cracks or blisters around the nail or on the eyelids): no coating. Regular polish or nail care only, and continue following 19.20",
+      "Inflammation of the [[nail fold]] (red, hot, swollen, painful, perhaps pus): do not treat the finger, and refer her to her GP the same day (see 18.21)",
+      "A thick, yellow, green or crumbling nail: no coating, and refer her (see 18.19 and 18.20)",
+      "A cut, open wound or bleeding crack on the finger: do not work on the finger until it has closed",
+      "A crack that runs into the pink area, bleeds or hurts: do not cover it. Clean, disinfect, cover with a plaster and wait for it to close",
+      "Blood or fluid under the nail after a knock: do not repair it, and refer her to her GP if there is severe pain or swelling"
+    ],
+    "why": "<b>Why:</b> a crack that has reached living skin is a wound. Covering it with gel or adhesive seals bacteria inside.",
+    "adapt": [
+      "Allergy to acrylates: no gel and no superglue ([[cyanoacrylate adhesive]]). Only cutting the nail short and waiting (see 19.20)",
+      "Pregnancy and breastfeeding: only after a conversation. Repair with base gel and no adhesive. Extraction running and good ventilation, and check that the smell does not bother her. If she has nausea, switch to regular polish or postpone"
+    ]
+  },
+  "adjust": {
+    "intro": "The repair is small, but it is done on a nail that is already weak. Before anything else, decide which group the client belongs to by the [[Fitzpatrick scale]], the form and where the crack is. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "A thin or soft nail, dry or cracked skin around the nail, a history of eczema, darker skin (Fitzpatrick IV–VI), a client new to this service, pregnancy and breastfeeding.",
+      "m": "A nail of normal thickness, fair to medium skin (Fitzpatrick II–III), no previous reaction.",
+      "r": "A strong nail in a regular client who has had gel with no reaction."
+    },
+    "rows": [
+      [
+        "Preparing around the crack",
+        "Removing the oil only",
+        "A soft buffer, one pass",
+        "A soft buffer, one pass"
+      ],
+      [
+        "What fixes the mesh",
+        "Thin gel, no superglue",
+        "Gel or adhesive following the manufacturer",
+        "Gel or adhesive following the manufacturer"
+      ],
+      [
+        "Size of the mesh",
+        "A little larger than the crack, away from the skin",
+        "A little larger than the crack",
+        "A little larger than the crack"
+      ],
+      [
+        "Length after the repair",
+        "Shorten as much as possible",
+        "Shorten a little",
+        "As needed"
+      ],
+      [
+        "Checking again",
+        "After a week",
+        "After 2 weeks",
+        "At the next visit"
+      ]
+    ],
+    "why": "<b>Why:</b> a short nail bends less, and the crack opens less. Superglue is an acrylate that runs quickly, so in the stricter column you work with gel, which hardens only in the lamp. On darker skin a scratch in the fold leaves a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "On the phone",
+        "Ask her not to glue it at home with superglue and not to cut the crack deep. A plaster until she comes in."
+      ],
+      [
+        "Before every client",
+        "Silk or fibre mesh, small clean scissors, base gel and a matching lamp."
+      ]
+    ],
+    "why": "<b>Why:</b> household glue inside an open crack seals water and dirt into it, and afterwards it is hard to see how deep the crack is."
+  },
+  "equipment": [
+    "[[silk]] or fibre repair mesh",
+    "Small disinfected scissors",
+    "Base gel or repair adhesive following the manufacturer",
+    "A [[curing lamp]] if you work with gel",
+    "A single-use buffer and gentle file, an orange stick",
+    "[[nitrile gloves]], plasters"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask her to rest her hands on the towel, backs of the hands up, and check every finger in strong light: the colour of the plate, thickness, the [[nail fold]], wounds, and dry or cracked skin on the fingertips. Look at the crack closely in strong light: where it starts, how far it reaches, and whether there is blood or redness.",
+      "why": "<b>Why:</b> the nail form asks about any previous reaction to gel. Itching or cracks on the fingertips and on the eyelids are sometimes the first sign of allergy, and the client does not always connect them with her nails.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "There has been a previous reaction to gel or acrylic, a red, swollen fold, or a thick, crumbling nail: do not go on."
+    },
+    {
+      "title": "Deciding how deep the crack is",
+      "text": "Look at the crack in strong light, and through a magnifier if you have one, from above and from the end, without bending the nail. If it stays in the white part, go on. If it goes into the pink part, stop.",
+      "why": "<b>Why:</b> in the pink part the plate sits on living skin. There a crack is already a wound and not a cosmetic problem.",
+      "check": "The whole crack is in the white part, with no blood and no pain.",
+      "stop": "Blood, severe pain or redness around it: do not repair it. Disinfect and cover with a plaster. If the crack goes deep into the nail bed, or warmth, swelling or pus appear, refer her to her GP."
+    },
+    {
+      "title": "Shortening",
+      "text": "Shorten the nail as far as the client agrees, with a file in one direction, without rocking the crack. If the crack is right at the end, shortening sometimes removes it completely.",
+      "why": "<b>Why:</b> every millimetre of length is a lever on the crack. A short nail bends less.",
+      "check": "The end is smooth, and the crack did not open while you filed."
+    },
+    {
+      "title": "Preparing around the crack",
+      "text": "A soft buffer, one pass, over the area of the crack only, to take the shine off. Brush off and wipe with cleanser. Cut a piece of mesh a little larger than the crack on every side, and round off its corners.",
+      "why": "<b>Why:</b> sharp corners on the mesh lift and catch. A slightly larger piece of mesh also holds the healthy plate around the crack.",
+      "check": "The mesh covers the crack with a margin, and is away from the skin."
+    },
+    {
+      "title": "Laying the mesh",
+      "text": "A very thin layer of base gel over the area of the crack. Lay the mesh with an orange stick, and press it into the gel from the centre outwards until it is see-through and lies flat. Cure following the manufacturer. With repair adhesive: lay it the same way, and set it following the manufacturer.",
+      "why": "<b>Why:</b> mesh soaked in product becomes part of the layer. Mesh that stays dry and white does not hold.",
+      "check": "The mesh is see-through and flat, with no raised edges.",
+      "stop": "Product has run onto the skin: clean it before curing."
+    },
+    {
+      "title": "Sealing layer and smoothing",
+      "text": "Another thin layer over the whole mesh, and cure. Smooth the edges of the mesh with a soft buffer until you cannot feel them, without reaching the mesh itself. If the client wants, polish or gel polish over the whole nail.",
+      "why": "<b>Why:</b> edges you can feel catch on clothes and hair, and the repair peels off.",
+      "check": "You cannot feel the repair with your finger, and the crack does not show through the mesh."
+    }
+  ],
+  "after": {
+    "items": [
+      "Do not use this nail as a tool until the crack has grown out",
+      "Gloves for washing up and cleaning",
+      "Do not glue it at home with superglue if the repair moves: come back to you",
+      "Pain, redness or swelling around the nail: contact you straight away"
+    ],
+    "why": "<b>Why:</b> the repair holds the crack, but it does not give the nail its strength back. The crack goes only when it has grown to the end and is cut off."
+  },
+  "doctor": "Refer her to her GP if you see: a red, hot, swollen and painful nail fold (the same day, or NHS 111 if she cannot be seen that day). A thick, yellow, green or crumbling nail. Itching, cracks or blisters on the fingertips or the eyelids after gel or acrylic (her GP can refer her to a dermatologist for [[allergy patch tests]]). A new dark band in the nail. A crack that goes deep into the nail bed and bleeds, or signs of infection around it.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "A check every 2 weeks until the crack reaches the end and is cut off."
+      ],
+      [
+        "Records you must keep",
+        "Where the crack is, how deep it is, what it was repaired with, and a photo with consent."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> cracks that keep coming back in the same nail can point to a repeated knock or a problem with the nail, and it is worth asking about them."
+  },
+  "tip": "Ask how the nail cracked. A keyboard, a box, opening a can. One crack is an accident, but a crack that keeps coming back in the same finger means a habit or the length has to change, and no repair will replace that.",
+  "glossary": [
+    [
+      "silk or fibre wrap",
+      "A very thin mesh of silk or fibreglass that you lay over a crack and fix with adhesive or gel to strengthen it."
+    ],
+    [
+      "curing lamp",
+      "A lamp that hardens gel with light. Every gel system is made for a particular lamp, and a lamp that does not match leaves the gel soft inside."
+    ],
+    [
+      "cyanoacrylate adhesive",
+      "A superglue that hardens on contact with moisture, used in some glue-on nail systems. It also belongs to the acrylate family and can cause allergy."
+    ],
+    [
+      "acrylates",
+      "Acrylates and methacrylates: the family of substances that gel, builder gel, acrylic and polygel are made from. Once cured they are relatively safe. While they are still liquid they can cause allergy."
+    ],
+    [
+      "nitrile gloves",
+      "Disposable gloves made of synthetic rubber. They stand up to nail products better than latex and do not cause latex allergy."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury next to the nail more easily leaves a dark mark."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after an injury, a burn or irritation of the skin. Common on darker skin and can last for months."
+    ],
+    [
+      "allergy patch tests",
+      "A test done by a dermatologist: patches with different substances are stuck on the back for a few days, to find out exactly which substance causes the allergy."
+    ],
+    [
+      "nail fold",
+      "The skin that surrounds the base of the nail and its sides. Together with the cuticle it seals the root of the nail against water and bacteria."
+    ]
+  ],
+  "sources": [
+    "Review on gel polish safety: damage to the plate, allergy to HEMA, under-curing and lamps (PMC13217139)",
+    "Gel and acrylic manufacturers' guidance on use and removal (background research, no wording copied): a matching lamp, soaking, no peeling",
+    "General professional knowledge of nail technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "mistakes": [
+    [
+      "Covering a crack that reaches the pink part",
+      "Check the depth in strong light, without bending, before every repair."
+    ],
+    [
+      "Leaving the full length",
+      "Shorten it to take the lever off the crack."
+    ],
+    [
+      "Dry mesh that has not soaked through",
+      "Press it into the gel until it is see-through."
+    ],
+    [
+      "Sharp corners on the mesh",
+      "Round off the corners before you lay it."
+    ],
+    [
+      "Superglue on a sensitive client",
+      "Thin gel that hardens in the lamp, or shortening only."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I am checking how far the crack goes. If it reaches the skin, we do not seal it, we let it heal.\""
+    ],
+    [
+      "During",
+      "\"I am laying a thin mesh that will hold both sides together, like a small bandage.\""
+    ],
+    [
+      "After",
+      "\"The crack will not disappear, it will grow out. In the meantime, do not open things with this nail, and we will check it in 2 weeks.\""
+    ]
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "reviewed": null
+}

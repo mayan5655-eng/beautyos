@@ -1,0 +1,100 @@
+{
+  "id": "01-20-treatment-series",
+  "chapter": 1,
+  "chapterTitle": "Professional foundations",
+  "number": "1.20",
+  "lang": "en-GB",
+  "title": "Planning a course of treatments",
+  "subtitle": "Most active treatments work as a course, not in one go. The course is built from a gentle start, a gradual increase, and maintenance. And it also has a point at which you stop.",
+  "intro": "The skin renews itself slowly. The stratum corneum is replaced roughly every four weeks, and collagen builds up even more slowly. So one treatment gives a refresh, and a course can give a change. A good [[treatment course]] sets in advance how many treatments, at what [[interval]], how you increase the strength, and when you check whether it is working. The course is written in the client's file, and she knows in advance what to expect.",
+  "sections": [
+    {
+      "title": "Intervals",
+      "items": [
+        "The interval is the time the skin needs to heal fully from the previous treatment. Do not treat again on skin that is still flaking, red or sensitive.",
+        "Superficial peel: at least two weeks between treatments. A typical course is 3–6 treatments two to three weeks apart. See protocol 6.39.",
+        "Mature skin, darker skin and sensitive skin heal more slowly: a longer interval, following the stricter column.",
+        "Classic facial: usually once a month, roughly at the pace of skin renewal.",
+        "Every protocol gives its own interval. That interval decides."
+      ],
+      "why": "<b>Why not shorten it:</b> a treatment on skin that has not healed adds to the previous one. That is how a gentle treatment becomes too strong, and on darker skin it ends in a mark."
+    },
+    {
+      "title": "Two treatments on the same day, or one after the other",
+      "items": [
+        "Two exfoliating treatments are not done on the same area on the same day: acid, microdermabrasion, dermaplaning, spicules or mechanical exfoliation.",
+        "Waxing, threading or shaving in an area: no acid, device or exfoliation on it the same day. Take the interval from the contraindications of the protocol that comes second.",
+        "Before you combine, check the contraindications and the aftercare in both protocols. What is not allowed in one is not allowed in the combination.",
+        "When planning a course, record every treatment with its date in the file, so you can see the intervals at a glance. See 1.21."
+      ],
+      "why": "<b>Why:</b> every exfoliating or hair removal treatment weakens the skin's protective layer for a while. A second treatment on the same skin goes deeper than it is designed to."
+    },
+    {
+      "title": "Gradual increase",
+      "items": [
+        "The first treatment is always at the low end: low concentration, short time, one layer, low intensity.",
+        "Increase only if the previous treatment went without an unusual reaction, and the skin has fully healed.",
+        "Change one parameter at a time: either time, or concentration, or number of layers. Not all of them together.",
+        "If there was a reaction, go back one step at the next treatment, or stop.",
+        "At every treatment, record exactly what was done and what the reaction was. See 1.21."
+      ],
+      "why": "<b>Why one parameter:</b> if you change two and there is a reaction, you cannot tell which caused it. When you change one, you know exactly where to go back to."
+    },
+    {
+      "title": "Preparation before and maintenance after",
+      "items": [
+        "Before a course of peels, especially on skin prone to pigmentation: a few weeks of preparatory home care and sun protection. See protocols 2.6 and 2.7.",
+        "At the end of the course, move on to [[maintenance]]. After a course of peels: one treatment every two to three months, see protocol 6.18. For other treatments: according to the type of treatment and the condition of the skin. See protocol 4.20.",
+        "Home care carries on all the time. Without it the result does not last. See chapter 24 and protocol 24.1."
+      ],
+      "why": "<b>Why:</b> prepared skin reacts more evenly and predictably. And maintenance keeps what has been achieved instead of starting again every year."
+    },
+    {
+      "title": "When to check whether it is working",
+      "items": [
+        "Halfway through the course and at the end: a photo in the same lighting and at the same angle as at the start. See protocol 2.14.",
+        "Ask the client what she feels and sees, and compare with the photo.",
+        "Some changes are slow. With pigmentation, for example, if there is a change, it usually shows only after about two months.",
+        "If there is no change at all after half the course, change the plan rather than carrying on out of habit."
+      ],
+      "why": "<b>Why a photo:</b> gradual change is hard to see by eye, both for the client and for you. The photo shows whether the course is working."
+    },
+    {
+      "title": "When to stop",
+      "items": [
+        "A reaction that does not settle between treatments, a new mark, or skin that becomes more sensitive from one treatment to the next.",
+        "The client has become pregnant or is breastfeeding: stop acids, retinoids and devices, and move to a classic facial. Enzyme exfoliation, waxing, gel with good ventilation and lash extensions: only after a conversation, and with care. See 1.14.",
+        "She has started a new medicine, for example isotretinoin: stop and reassess following 1.14.",
+        "A sign has appeared that needs referral. See 1.15.",
+        "The client's goal is beyond what a beauty treatment can give. Tell her so honestly."
+      ],
+      "why": "<b>Why this is part of the plan:</b> a course is not a commitment to carry on at any cost. A client who has seen you stop in time trusts you more."
+    }
+  ],
+  "glossary": [
+    [
+      "treatment course",
+      "A number of treatments planned in advance, at a fixed interval and with a gradual increase in strength."
+    ],
+    [
+      "interval",
+      "The time between one treatment and the next. It must be long enough for the skin to heal fully."
+    ],
+    [
+      "maintenance",
+      "Treatments at a longer interval after the course, to keep the result."
+    ],
+    [
+      "parameter",
+      "Anything that sets the strength of the treatment: concentration, time, number of layers, device intensity."
+    ]
+  ],
+  "sources": [
+    "OpenStax Anatomy & Physiology 2e textbook, section 5.1: the stratum corneum is replaced roughly every four weeks",
+    "The research file on peels: at least two weeks between superficial peels, courses of 3–6 treatments, maintenance every two to three months, preparing the skin beforehand",
+    "The research file on facials: mature skin heals slowly and needs longer intervals, results in melasma show after about two months",
+    "The rule of changing one parameter at a time: professional practice, with no source opened"
+  ],
+  "status": "draft-unverified",
+  "reviewed": null
+}

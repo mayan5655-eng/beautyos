@@ -1,0 +1,332 @@
+{
+  "id": "06-20-kojic-lactic-sun-spots",
+  "chapter": 6,
+  "chapterTitle": "Chemical peels",
+  "number": "6.20",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Kojic and lactic peel for sun spots",
+  "subtitle": "Lactic acid together with kojic acid for sun spots and dullness: the acid exfoliates, and the kojic acid slows pigment production.",
+  "tags": [
+    "Depth: very superficial",
+    "45 minutes",
+    "All skin tones",
+    "Course: 4–6 treatments"
+  ],
+  "what": {
+    "text": "[[sun spots (lentigines)]] are pigment that has built up in areas exposed to the sun. [[lactic acid]] exfoliates the top layer, which holds some of the pigment, and [[kojic acid]] slows [[tyrosinase]], the enzyme that makes [[melanin]]. This way you treat both the existing pigment and the production of new pigment.",
+    "why": "<b>In practice:</b> combining a fruit acid with an ingredient that inhibits pigment works better than either alone. In professional products kojic acid usually appears at a concentration of 1–4%. The result is slow, and depends entirely on sun protection."
+  },
+  "suits": [
+    "Flat, well-defined sun spots on the face",
+    "Dull skin with a \"muddy\" tone after years of sun",
+    "Uneven tone after the summer, once the tan has already faded",
+    "A client who is ready for SPF 50 every day"
+  ],
+  "contra": {
+    "items": [
+      "A mark that is raised, changes shape or colour, grows, itches or bleeds: do not treat, refer to a dermatologist to have it checked",
+      "Symmetrical patches ([[melasma]]): switch to protocol 6.30",
+      "Skin that is still tanned: wait for the tan to fade",
+      "Pregnancy and breastfeeding: no peel. Offer a gentle classic facial until breastfeeding has finished",
+      "Isotretinoin tablets for acne in the last six months. They thin the skin a great deal",
+      "An active herpes sore (cold sore on the lip): do not treat until it has fully healed. If the client gets recurring cold sores, suggest she asks a doctor about prevention before a peel around the mouth, because the peel can trigger an outbreak",
+      "Open wounds, sunburn, inflammation or infection in the area (fungal infection, impetigo, warts)",
+      "Waxing in the area in the last week, injections in the last week, or laser, a peel or microdermabrasion in the last two weeks",
+      "Vitamin A creams (retinol or a prescription cream) in the last week, and on darker skin in the last two weeks. They already exfoliate the skin by themselves"
+    ],
+    "why": "<b>Why:</b> not every brown mark is a sun spot. A mark that changes must be checked by a doctor before any treatment. And tanned skin produces pigment with every irritation.",
+    "adapt": [
+      "Medicines that increase sensitivity to the sun (some acne antibiotics, for example): ask what she takes, work in the stricter column and be strict about SPF 50"
+    ]
+  },
+  "adjust": {
+    "intro": "With sun spots, the base tone of the skin decides how risky irritation is. Decide the group by the [[Fitzpatrick scale]] and the tendency to marks. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Fitzpatrick IV–VI, or a client who has been left with marks after spots or treatments.",
+      "m": "Fitzpatrick II–III, clear sun spots, no marks after irritation.",
+      "r": "Fitzpatrick I–II, thick skin that has already had a peel with no mark."
+    },
+    "rows": [
+      [
+        "Home preparation beforehand",
+        "4 weeks",
+        "2–3 weeks",
+        "2 weeks"
+      ],
+      [
+        "Patch test",
+        "Always, 48 hours before",
+        "At the first treatment",
+        "At the first treatment"
+      ],
+      [
+        "Stopping retinol beforehand",
+        "14 days",
+        "7 days",
+        "7 days"
+      ],
+      [
+        "First treatment",
+        "The manufacturer's lowest concentration and time",
+        "The manufacturer's lowest concentration and time",
+        "The manufacturer's lowest concentration and time"
+      ],
+      [
+        "Endpoint",
+        "By the clock, before pink",
+        "The first pink or the end of the time",
+        "Gentle, even pink or the end of the time"
+      ],
+      [
+        "Interval",
+        "3 weeks",
+        "2 weeks",
+        "2 weeks"
+      ],
+      [
+        "Season",
+        "November to March only",
+        "Autumn and winter",
+        "Autumn and winter"
+      ],
+      [
+        "Sun afterwards",
+        "3 weeks with no direct exposure",
+        "2–3 weeks",
+        "2 weeks"
+      ]
+    ],
+    "why": "<b>Why only in winter, even in the less strict column:</b> sun spots come back very quickly in strong summer sun, even with protection. A course in summer is usually wasted work."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the course",
+        "SPF 50 every morning, reapplied at midday, a wide-brimmed hat, and a gentle brightening home product in the evening as [[preparation (priming)]]."
+      ],
+      [
+        "Mapping the marks",
+        "Photograph every mark and mark it on a sheet. A mark that looks different from the rest: do not treat it, refer it for a check."
+      ]
+    ],
+    "why": "<b>Why map them:</b> this way you see whether a new mark has appeared or an existing one has changed, and both are reasons to stop."
+  },
+  "equipment": [
+    "Professional product of lactic acid with kojic acid, up to 30% acid (according to the manufacturer's instructions)",
+    "Cleanser, a degreasing product, petroleum jelly, eye pads",
+    "Brush, timer, hand fan",
+    "Gentle brightening serum, calming cream, SPF 50",
+    "A mark-mapping sheet and a camera"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "photo-consent"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and photos",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Go through the mark-mapping sheet together. Any mark that has changed since last time: do not treat it, and refer. Take a \"before\" photo in the same lighting at every treatment (with the {{form:photo-consent}}).",
+      "check": "The form is complete and signed, nothing on the \"when not to treat\" list applies, and the \"before\" photo has been taken. You have gone through the mark-mapping sheet together.",
+      "stop": "A mark that has changed since last time, is raised, grows, itches or bleeds: do not treat it and refer to a dermatologist."
+    },
+    {
+      "title": "Cleansing and degreasing",
+      "text": "Cleanse twice, degrease and dry.",
+      "check": "The skin is clean, oil-free and dry."
+    },
+    {
+      "title": "Protection",
+      "text": "Petroleum jelly on the sides of the nose, the corners of the mouth and the lip line, and on any mark marked \"do not treat\". Damp pads over the eyes.",
+      "illustration": "face-protect.svg",
+      "check": "Petroleum jelly on the sides of the nose, the corners of the mouth, the lip line and on any mark marked \"do not treat\"."
+    },
+    {
+      "title": "Application",
+      "text": "A thin layer on the whole face: forehead, nose and chin, then the cheeks. Timer.",
+      "illustration": "face-order.svg",
+      "why": "<b>Why the whole face:</b> sun spots are scattered, and the skin between the spots has been exposed to the sun too. An even treatment gives an even tone.",
+      "check": "A thin layer on the whole face, not only on the spots. The timer is running."
+    },
+    {
+      "title": "Monitoring",
+      "text": "Ask and look. On darker skin, stop by the clock.",
+      "illustration": "endpoint-scale.html",
+      "why": "<b>Rule:</b> the aim of the treatment is brightening, not peeling. Strong pink increases the risk of a new mark.",
+      "check": "The stinging and the skin. On darker skin, stop by the clock.",
+      "stop": "Strong pink: stop. The aim is brightening, not peeling."
+    },
+    {
+      "title": "Removal and protection",
+      "text": "Remove according to the manufacturer ([[neutralising]] or rinsing) with cool water, then a gentle brightening serum, calming cream and SPF 50.",
+      "check": "Gentle brightening serum, calming cream and SPF 50."
+    }
+  ],
+  "after": {
+    "items": [
+      "SPF 50 every morning, reapplied every two hours outdoors, a wide-brimmed hat and sunglasses",
+      "48 hours: no sauna, strenuous exercise or hot water",
+      "No acids or retinol for 5–7 days, then back to the home brightener",
+      "No picking and no scratching"
+    ],
+    "why": "<b>What to expect:</b> gentle peeling or none. The change, when it appears, is gradual and builds up over the course. Compare with photos. Long-standing sun spots do not always disappear completely, and it is important to say so beforehand."
+  },
+  "doctor": "Any mark that changes shape, colour or size, itches or bleeds. A new mark that appeared after the treatment and is not lightening. Blisters or burning that has not passed within 24 hours. Record it, photograph it and refer to a dermatologist.",
+  "series": {
+    "cards": [
+      [
+        "4–6 treatments",
+        "One every two weeks, in autumn and winter"
+      ],
+      [
+        "Keeping the result",
+        "SPF 50 all year round and a home brightener. Maintenance every 2–3 months"
+      ]
+    ],
+    "why": "<b>Records you must keep:</b> product, time, reaction, an updated mapping sheet and photos in the same lighting."
+  },
+  "tip": "UK prerequisites: England plans to bring this peel into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Before you offer it, see Working in England (1.23) at the front of the book. UK note: kojic acid is limited to 1% in UK cosmetics, in face and hand products only, so choose a product within that limit. The mark-mapping sheet is not only a tool for the result. It is also your safeguard: a therapist who spots a mark that has changed and sends it for a check in time has done the most important thing in the treatment.",
+  "glossary": [
+    [
+      "sun spots (lentigines)",
+      "Flat, well-defined brown marks in areas exposed to the sun: face, chest and the backs of the hands. Any mark that changes, itches or bleeds goes to a doctor."
+    ],
+    [
+      "lactic acid",
+      "Milk acid from the AHA group. Gentle, it binds moisture to the skin and slows pigment production."
+    ],
+    [
+      "kojic acid",
+      "A brightening ingredient that comes from fungi. It slows the enzyme that makes pigment, so it helps with sun spots."
+    ],
+    [
+      "tyrosinase",
+      "The enzyme in the skin that makes melanin. Brightening ingredients such as kojic acid and lactic acid slow it down."
+    ],
+    [
+      "melanin",
+      "The pigment that gives skin its colour. Irritated skin produces more melanin, and that is how marks form."
+    ],
+    [
+      "melasma",
+      "Symmetrical brown patches on the cheeks, forehead or above the lip, linked to hormones and sun. They react badly to any irritation and come back easily, so they are treated only very gently."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "preparation (priming)",
+      "A home routine for a few weeks before the treatment that gets the skin ready for acid and lowers the risk of pigmentation marks."
+    ],
+    [
+      "neutralising",
+      "Stopping the acid working with an alkaline solution or with water, according to the manufacturer's instructions."
+    ],
+    [
+      "SPF 50",
+      "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "A strong acne medicine taken as tablets. It thins the skin, so no peels for six months after it."
+    ],
+    [
+      "patch test",
+      "Applying a little of the product to a small spot, usually near the jawline or behind the ear, and checking after 48 hours (or the manufacturer's time, if longer) that there is no redness, itching or swelling."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Castillo & Keri 2018, Chemical peels in the treatment of acne (PMC6053170)",
+      "url": "https://europepmc.org/article/PMC/PMC6053170"
+    },
+    {
+      "title": "Indian Pigmentary Expert Group, melasma consensus (PMC5724304)",
+      "url": "https://europepmc.org/article/PMC/PMC5724304"
+    },
+    {
+      "title": "Truchuelo et al. 2017, Chemical peeling: a useful tool (Actas Dermo-Sifiliográficas)",
+      "url": "https://www.actasdermo.org/es-chemical-peeling-a-useful-tool-articulo-S1578219017300513"
+    },
+    {
+      "title": "EU SCCNFP opinion on alpha-hydroxy acids (salon products up to 30%, pH 3.0)",
+      "url": "https://ec.europa.eu/health/archive/ph_risk/committees/sccp/documents/out121_en.pdf"
+    },
+    {
+      "title": "DermNet NZ, Chemical peels",
+      "url": "https://dermnetnz.org/topics/chemical-peels"
+    },
+    {
+      "title": "Dermalogica, How to take care of your skin after a peel",
+      "url": "https://pro.dermalogica.com/wp-content/uploads/2021/02/how-to-take-care-of-your-skin-after-a-peel.pdf"
+    }
+  ],
+  "purpose": "To brighten sun spots and dullness: the acid exfoliates, and the kojic acid slows pigment production.",
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Very superficial"
+    ],
+    [
+      "Skin types",
+      "All skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No peel"
+    ],
+    [
+      "Frequency",
+      "Every two weeks, 4–6 treatments"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Treating a mark that has changed",
+      "Any mark that has changed since last time: cover it with petroleum jelly and refer to a dermatologist."
+    ],
+    [
+      "Promising the spots will disappear",
+      "Say beforehand that long-standing sun spots do not always disappear completely."
+    ],
+    [
+      "Treating skin that is still tanned",
+      "Wait for the tan to fade."
+    ],
+    [
+      "Applying only to the spots",
+      "Apply to the whole face, to get an even tone."
+    ],
+    [
+      "Giving up SPF 50 between treatments",
+      "SPF 50 all year round. Without it the spots come back."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Sun spots lighten gradually, and sometimes they do not disappear completely. Sun protection is part of the treatment.\""
+    ],
+    [
+      "During",
+      "\"If the stinging gets stronger, tell me. We are not looking for redness.\""
+    ],
+    [
+      "After",
+      "\"SPF 50 every morning, reapplied every two hours outdoors, a hat and sunglasses.\""
+    ]
+  ]
+}

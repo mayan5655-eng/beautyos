@@ -1,0 +1,79 @@
+{
+  "id": "01-10-bones-support",
+  "chapter": 1,
+  "chapterTitle": "Professional foundations",
+  "group": "Inside the face",
+  "number": "1.10",
+  "lang": "en-GB",
+  "title": "The bones and supporting structures",
+  "subtitle": "The skeleton is the frame that the muscles, fat and skin rest on. When you know the bones, you know where to anchor your hands in massage, where the nerves pass, and why the jaw is sensitive in some clients.",
+  "intro": "The face has 14 bones. Most come in pairs, one on each side. Under your fingers you will feel the [[frontal bone]] and the small nasal bones that form the bridge of the nose. At the sides is the [[cheekbone]], and its arch continues towards the ear. The upper jaw holds the upper teeth. The [[lower jaw]] is the only bone in the skull that moves. Around the eye is the [[eye socket]], a round hollow built from seven bones.",
+  "sections": [
+    {
+      "title": "Bones as anchor points in massage",
+      "items": [
+        "The brow bone, the cheekbone and the jawline are natural \"tracks\". Glide along them, and do not press directly on them.",
+        "You feel the cheekbone as a ridge below the eye, which continues as an arch back towards the ear. Lifting massage works beneath it, upwards. See protocol 12.2.",
+        "On the rim of the eye socket, do not press inwards. Work on the bone itself with stroking, not on the eye.",
+        "Pressing on a bone hardly moves any tissue, and it also hurts. The work is in the soft tissue above and around it."
+      ],
+      "why": "<b>Why:</b> bone under the skin is very close to the surface. Strong pressure on it hurts and gives no result."
+    },
+    {
+      "title": "The holes in the bone where nerves pass",
+      "items": [
+        "In the middle of the brow bone, below the eye and in the lower jaw there are small holes in the bone. The sensory nerves to the forehead, cheek and chin come out through them.",
+        "At these points the client feels pressure more strongly. Press slowly and gently. See 1.8."
+      ],
+      "why": "<b>Why:</b> when you know where these points are, you are not surprised when the client reacts, and you know to ease off in advance."
+    },
+    {
+      "title": "The jaw joint",
+      "items": [
+        "The lower jaw joins the skull at a joint just in front of the ear. You can feel it when the mouth opens and closes.",
+        "The large chewing muscle runs from the arch of the cheekbone to the jaw. Another muscle at the temple helps it. See 1.5.",
+        "A client who grinds her teeth or clenches her jaw often feels relief from slow massage on the muscle. See protocols 12.2 and 12.7.",
+        "Pain in the joint, clicking with pain, or a jaw that locks: do not press on the joint itself, and suggest she has it checked by a dentist or a doctor."
+      ],
+      "why": "<b>Why:</b> a tight muscle releases with massage. A damaged joint does not, and pressure on it can make the pain worse."
+    },
+    {
+      "title": "Ligaments and supporting structures",
+      "items": [
+        "Between the skin and the bone there are strong fibres that tie the soft tissues to the bone, a kind of anchor. They keep each layer in place.",
+        "With age these anchors weaken, and the bone beneath them changes slightly. The tissues above them move down. See 1.9.",
+        "Massage does not strengthen these anchors or \"shorten\" them. It works on the muscles, the circulation and the puffiness."
+      ],
+      "why": "<b>Why you need to know:</b> this explains to the client why the face changes with age even when the skin itself is well cared for."
+    }
+  ],
+  "glossary": [
+    [
+      "frontal bone",
+      "The bone that forms the forehead and the upper part of the eye socket."
+    ],
+    [
+      "cheekbone",
+      "The prominent bone in the cheek. Its arch continues towards the ear, and the chewing muscle starts from it."
+    ],
+    [
+      "lower jaw",
+      "The only bone in the skull that moves. It joins the skull at the joint in front of the ear."
+    ],
+    [
+      "eye socket",
+      "The hollow in the skull that holds the eye and its muscles. Seven bones build its walls."
+    ],
+    [
+      "jaw joint",
+      "The joint in front of the ear, where the lower jaw meets the skull. It lets the mouth open and close."
+    ]
+  ],
+  "sources": [
+    "OpenStax Anatomy & Physiology 2e textbook, section 7.2: the 14 facial bones, the frontal bone, the nasal bones, the cheekbone and its arch, the jaws, the jaw joint, the eye socket and the openings through which the sensory nerves pass",
+    "OpenStax Anatomy & Physiology 2e textbook, section 11.3: the masseter and the temporalis",
+    "The retaining ligaments of the face and the change in bone with age: accepted anatomical knowledge, with no source opened (OpenStax does not describe them). Needs professional checking"
+  ],
+  "status": "draft-unverified",
+  "reviewed": null
+}

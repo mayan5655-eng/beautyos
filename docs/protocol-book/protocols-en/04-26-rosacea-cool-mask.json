@@ -1,0 +1,269 @@
+{
+  "id": "04-26-rosacea-cool-mask",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.26",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Cool mask for a rosacea flare-up",
+  "subtitle": "The client arrives on a flare-up day: a hot, red, burning face. The fewest possible steps: cleansing, cooling, a cold alginate mask, moisture and protection. Twenty-five minutes, and the aim is for the skin to leave calmer.",
+  "tags": [
+    "Depth: skin surface only",
+    "25 minutes",
+    "Rosacea in a flare-up",
+    "As needed"
+  ],
+  "purpose": "To bring down heat, redness and burning in a flare-up, without adding any irritation.",
+  "glance": [
+    [
+      "Time",
+      "25 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Rosacea, sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "As needed"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "what": {
+    "text": "In a [[flare-up]] of [[rosacea]] the skin is hot, red, sometimes swollen, and every product stings. This is not the time for a full treatment. What helps is cold and very little touch: one gentle cleanse, cool compresses, a cold [[alginate mask]], and a thin layer of moisture and protection. The basic rosacea treatment is in 4.23, and this is its emergency version.",
+    "why": "<b>Why so little:</b> in a flare-up the skin barrier is damaged and the nerves react to everything. Every extra product is another risk of burning. Cold constricts the blood vessels and calms the burning feeling, and alginate holds the cold and the moisture without friction."
+  },
+  "suits": [
+    "A rosacea flare-up: a hot, red, burning face",
+    "Flushing that does not pass after sun, heat or a new product",
+    "A client with rosacea before an event, when the skin is reacting",
+    "Every skin tone, including darker skin, where the redness is less visible"
+  ],
+  "contra": {
+    "items": [
+      "Swelling of the lips or face, or difficulty breathing: a possible allergic reaction. Do not treat, and get urgent medical help straight away (call 999)",
+      "Blisters or a spreading rash: do not treat, and refer to a doctor",
+      "Red, swollen or painful eyes: refer to a doctor",
+      "Sunburn with blisters: refer to a doctor",
+      "Suspected infection (local heat, pus, pain that is getting worse): refer",
+      "Allergy to seaweed or to the mask ingredients: a different mask"
+    ],
+    "why": "<b>Why tell them apart:</b> a rosacea flare-up and an acute allergic reaction can look similar at first. An allergic reaction with swelling needs medical treatment, not a mask.",
+    "adapt": [
+      "Cold: most clients calm down with cold, but in some strong cold sets off flushing. Ask, and start with cool",
+      "A new product caused the flare-up: do not apply it again, and write down its name",
+      "Pregnancy and breastfeeding: allowed, in the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "There is an adjustment here too, mainly in how cold you go. Decide using the [[Fitzpatrick scale]] and how strong the flare-up is. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "A strong flare-up with burning, a client whom strong cold makes flush, pregnancy and breastfeeding.",
+      "m": "A moderate flare-up, cold tolerated.",
+      "r": "A mild flare-up, a client who knows this treatment and calms down with it."
+    },
+    "rows": [
+      [
+        "Cleansing",
+        "Thermal water only, no cleanser",
+        "Gentle cleansing milk, once",
+        "Gentle cleansing milk, once"
+      ],
+      [
+        "Compresses",
+        "Cool",
+        "Cold",
+        "Cold"
+      ],
+      [
+        "Alginate",
+        "Mixed with cool water",
+        "Mixed with cold water",
+        "Mixed with cold water"
+      ],
+      [
+        "Serum under the mask",
+        "None",
+        "A thin layer of a barrier ingredient, if tolerated",
+        "A thin layer of a barrier ingredient"
+      ],
+      [
+        "Touch",
+        "None",
+        "None",
+        "Resting hands only"
+      ],
+      [
+        "Length",
+        "20 minutes",
+        "25 minutes",
+        "25–30 minutes"
+      ]
+    ],
+    "why": "<b>Why no touch in the stricter column:</b> in a strong flare-up even resting hands add heat. The cold does the work."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask what happened: sun, heat, a new product, food, stress. Ask her to bring the product if she suspects it."
+      ],
+      [
+        "Before you start",
+        "A short consultation form. Check that there is no major swelling, no blisters and no difficulty breathing."
+      ]
+    ],
+    "why": "<b>Why find out what happened:</b> if it is a product, she needs to stop it straight away. If it is sun, the advice is different."
+  },
+  "equipment": [
+    "Thermal spring water, gentle fragrance-free cleansing milk",
+    "Compresses, a bowl of cold water",
+    "Alginate powder, bowl and spatula, cold water, eye pads",
+    "A gentle barrier ingredient (ceramides or low-strength niacinamide)",
+    "Fragrance-free moisturiser, mineral sunscreen"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Quick check",
+      "text": "{{form:general}} and {{form:treatment-consent}}. At a first treatment, the {{form:skin-assessment}} too. Look at the face, the eyes and the lips, and ask about her breathing.",
+      "why": "<b>Why this first:</b> swollen lips or difficulty breathing are an emergency, not a flare-up.",
+      "check": "Redness and heat with no major swelling and no blisters.",
+      "stop": "Swelling of the lips or face, or difficulty breathing: do not treat, and get urgent medical help straight away (call 999). Blisters: do not treat, and refer to a doctor."
+    },
+    {
+      "title": "Minimal cleansing",
+      "text": "Following the table: thermal water only, or one gentle cleansing milk. Remove by pressing with a soft pad.",
+      "why": "<b>Why minimal:</b> every cleanse takes away a little more of the damaged barrier.",
+      "check": "The skin is clean of any traces of what caused the flare-up.",
+      "stop": "Stinging from the cleanser: thermal water only."
+    },
+    {
+      "title": "Compresses",
+      "text": "Compresses following the table, for a few rounds, changed when they warm up.",
+      "why": "<b>Why rounds:</b> a compress warms up quickly on hot skin. Changing it keeps the cold.",
+      "check": "The burning feeling goes down.",
+      "stop": "The cold makes her flush more: switch to cool."
+    },
+    {
+      "title": "Alginate mask",
+      "text": "Pads over the eyes. If the table allows, a thin layer of a barrier ingredient. Then mix the alginate powder with water following the table, and apply a thick, even layer with a spatula, quickly, before it sets. Remove in one piece at the manufacturer's time.",
+      "why": "<b>Why quickly:</b> alginate sets within minutes. Slow application leaves an uneven layer that does not come off in one piece, and then you have to rub.",
+      "check": "The mask is even, not over the eyes, the nostrils and mouth are clear, and it comes off whole.",
+      "stop": "Itching or stinging under the mask: remove it."
+    },
+    {
+      "title": "Moisture and protection",
+      "text": "A thin layer of fragrance-free moisturiser, and mineral sunscreen.",
+      "why": "<b>Why a thin layer:</b> in a flare-up even a cream that is too rich can warm the skin. A little, and gentle.",
+      "check": "The skin is less red than at the start."
+    },
+    {
+      "title": "Plan for the next few days",
+      "text": "Explain: for two or three days, only gentle cleansing, moisture and protection. No new products. A cool compress when the face feels hot. And if a product caused this, she stops using it.",
+      "why": "<b>Why only three products:</b> after a flare-up the skin needs a few days to recover. Every extra product makes that longer.",
+      "check": "She knows what to do until the skin calms down."
+    }
+  ],
+  "after": {
+    "items": [
+      "For two or three days: only gentle cleansing, moisture and protection",
+      "A cool compress when the face feels hot",
+      "No hot water, sauna, direct sun or alcohol",
+      "Stop the product that caused the flare-up, if there is one",
+      "If it has not calmed down within two days: see a doctor"
+    ],
+    "why": "<b>Why two days:</b> an ordinary flare-up usually calms down within days with a gentle routine. If it does not, it is no longer an ordinary flare-up."
+  },
+  "doctor": "Swelling of the lips or face, or difficulty breathing: get urgent medical help straight away (call 999). Refer to a doctor when there are blisters, when the flare-up has not calmed down within 48 hours, when there are eye signs, many spots, sunburn with blisters, or suspected infection.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "As needed. Repeated flare-ups call for a regular plan following 4.23 and a check with a doctor."
+      ],
+      [
+        "Records you must keep",
+        "What caused the flare-up according to the client, the product name if there is one, what you applied, and how the skin looked when she left."
+      ]
+    ],
+    "why": "<b>Why record the cause:</b> her list of triggers is built from these visits."
+  },
+  "tip": "On every working day keep a small stock of alginate powder, and a bottle of water in the fridge. A flare-up gives no warning, and a client who got quick help on a bad day remembers it.",
+  "glossary": [
+    [
+      "flare-up",
+      "A sudden worsening of rosacea: the skin is hot, red, burning and sometimes swollen, and calms down within days."
+    ],
+    [
+      "rosacea",
+      "A chronic skin condition with redness in the centre of the face, flushing and sensitivity."
+    ],
+    [
+      "alginate mask",
+      "A seaweed mask mixed with water. It sets into a flexible layer, holds cold and moisture, and comes off in one piece."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun."
+    ]
+  ],
+  "mistakes": [
+    [
+      "A full treatment because she is here anyway",
+      "The fewest possible steps."
+    ],
+    [
+      "A new calming product during a flare-up",
+      "Only products the skin already knows."
+    ],
+    [
+      "Mistaking an allergic reaction for a flare-up",
+      "Check for swelling and breathing."
+    ],
+    [
+      "Alginate that set before you applied it",
+      "Mix and apply quickly."
+    ],
+    [
+      "Strong cold for a client whom cold makes flush",
+      "Ask, and start with cool."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Today we will only cool. No deep cleansing, no new products. Your skin needs quiet.\""
+    ],
+    [
+      "During",
+      "\"The mask will set and feel cool. Try not to talk for a few minutes, so it does not crack.\""
+    ],
+    [
+      "After",
+      "\"For two days, only three products: cleanser, moisturiser, sunscreen. If it has not calmed down by then, see a doctor.\""
+    ]
+  ],
+  "sources": [
+    "American Academy of Dermatology (AAD): rosacea skincare and triggers",
+    "Training guides from professional skincare companies: alginate masks, setting times and removal (background research, no wording copied)",
+    "Literature on skin cooling: risks of strong cold"
+  ],
+  "reviewed": null
+}

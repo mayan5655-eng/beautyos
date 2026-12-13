@@ -1,0 +1,89 @@
+{
+  "id": "01-19-sun-protection",
+  "chapter": 1,
+  "chapterTitle": "Professional foundations",
+  "number": "1.19",
+  "lang": "en-GB",
+  "title": "Sun protection",
+  "subtitle": "Sunscreen is the last step of every treatment in the book, in winter too. Without it, peels, brightening and pigmentation treatments can leave the skin darker than it was.",
+  "intro": "The sun gives off radiation you cannot see. [[UVB]] burns the skin and causes sunburn redness. [[UVA]] penetrates deeper, even through glass and on cloudy days, and contributes to pigmentation, lines and collagen loss. Even [[visible light]], the ordinary light we see, makes broad hormonal patches on the cheeks and forehead ([[melasma]]) and pigmentation on darker skin worse. Skin that has had an exfoliating treatment is more exposed to all of these, because the stratum corneum that protected it is thinner.",
+  "sections": [
+    {
+      "title": "What to look for on the packaging",
+      "items": [
+        "[[SPF]] 30 or higher for everyday use. After a peel or a brightening treatment: a higher factor, 50 or above.",
+        "\"Broad spectrum\" or a UVA logo: protects against UVA too, not only against burning.",
+        "For sensitive skin and after treatment: a mineral filter, zinc oxide or titanium dioxide. It is less irritating.",
+        "For a client with melasma or pigmentation: a tinted sunscreen. The pigment that gives the tint also blocks some visible light.",
+        "Fragrance-free, especially for sensitive skin and rosacea."
+      ],
+      "why": "<b>Why broad spectrum:</b> SPF measures only protection against burning. A client can avoid burning and still build up pigmentation from UVA and visible light."
+    },
+    {
+      "title": "How to use it",
+      "items": [
+        "A generous layer in the morning, on the face, neck, ears and décolletage. A layer that is too thin gives less protection than the label says.",
+        "Outdoors: reapply about every two hours, and after swimming or sweating.",
+        "Sunscreen is one part. A wide-brimmed hat, shade and sunglasses complete it.",
+        "In winter too, and indoors by a window, for a client with pigmentation.",
+        "Lips: a lip balm with SPF, reapplied outdoors."
+      ],
+      "why": "<b>Why the amount matters:</b> the factor on the packaging is measured with a thick layer. Most people apply less, and get much weaker protection."
+    },
+    {
+      "title": "What to tell the client after every treatment",
+      "items": [
+        "After a classic treatment: \"Sunscreen every morning, even when you're not going out.\"",
+        "After a peel or an exfoliating device: \"For the next two to three weeks, no direct sun, no sea and no swimming pool in the hottest hours, and a high factor every morning.\" See protocol 24.7.",
+        "A client with melasma: \"Protection is part of the treatment. Without it the patches tend to come back.\" See protocol 4.39.",
+        "A client who is sunburnt or freshly tanned does not have an exfoliating treatment. Postpone.",
+        "A structured plan for a protection routine: see protocols 3.22 and 24.8."
+      ],
+      "why": "<b>Why every time:</b> the client hears a lot of instructions. The sun needs repeating, because that is what decides whether the result lasts."
+    },
+    {
+      "title": "Questions that keep coming up",
+      "items": [
+        "\"But I need vitamin D\": the skin makes vitamin D from the sun, and if there is a concern about deficiency, that is a question for her GP. It is not a reason to give up protecting the face after a treatment.",
+        "\"My day cream has SPF in it\": that is enough only if the factor is high enough and she applies a generous amount.",
+        "\"Sunscreen blocks my pores\": there are non-comedogenic products, in gel or fluid form. Choose by skin type (see 1.11)."
+      ],
+      "why": "<b>Why prepare answers:</b> a client whose objection has not been answered simply will not apply it."
+    }
+  ],
+  "glossary": [
+    [
+      "UVB",
+      "Solar radiation that causes burning and redness. SPF measures protection against it."
+    ],
+    [
+      "UVA",
+      "Solar radiation that penetrates deep, even through glass. It causes pigmentation, lines and collagen loss."
+    ],
+    [
+      "visible light",
+      "The ordinary light the eye sees. It makes melasma and pigmentation worse, mainly on darker skin. A tinted cream blocks some of it."
+    ],
+    [
+      "melasma",
+      "Broad brown patches, usually similar on both sides of the face, linked to hormones and sun. They tend to come back."
+    ],
+    [
+      "SPF",
+      "Sun protection factor against burning (UVB). It does not measure protection against UVA."
+    ],
+    [
+      "mineral filter",
+      "Zinc oxide or titanium dioxide. It blocks radiation on the surface of the skin, and is usually less irritating."
+    ]
+  ],
+  "sources": [
+    "The research file on facials: broad spectrum, SPF 30 or higher, mineral filter for sensitive skin, tinted cream for visible light in melasma, lip balm with SPF and reapplication (American Academy of Dermatology)",
+    "The research file on peels: SPF 50 or higher and avoiding sun in the weeks after a peel",
+    "The research file on Israel, glossary of terms: SPF, UVA, mineral versus chemical filter",
+    "OpenStax Anatomy & Physiology 2e textbook, sections 5.1 and 5.3: melanin protects against UV, the sun causes lines and DNA damage, vitamin D production in the skin",
+    "The generous layer, and reapplying every two hours on the face (not only on the lips): accepted knowledge, with no source opened for the face"
+  ],
+  "status": "draft-unverified",
+  "reviewed": null
+}

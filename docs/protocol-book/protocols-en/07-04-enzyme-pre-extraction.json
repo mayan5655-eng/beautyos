@@ -1,0 +1,321 @@
+{
+  "id": "07-04-enzyme-pre-extraction",
+  "chapter": 7,
+  "chapterTitle": "Enzyme, mechanical and herbal exfoliation",
+  "number": "7.4",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Enzyme softening before extractions",
+  "subtitle": "A step within a deep cleansing facial: an enzyme under steam softens the blockages, so extractions become easier and gentler. Not after acid.",
+  "tags": [
+    "Depth: very superficial",
+    "60 minutes (including the cleanse)",
+    "All skin tones",
+    "Once a month"
+  ],
+  "purpose": "To soften the skin and the blockages before extractions, so you clear more with less pressure.",
+  "glance": [
+    [
+      "Time",
+      "60 minutes"
+    ],
+    [
+      "Depth",
+      "Very superficial"
+    ],
+    [
+      "Skin types",
+      "Congested, combination, oily"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation"
+    ],
+    [
+      "Frequency",
+      "Once a month"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "what": {
+    "text": "An [[enzyme]] breaks down the dead cells that close the opening of the pore, and the steam softens the blockage itself. After a few minutes the [[comedones]] come out with gentle pressure, without tearing the skin. This is a step within the classic deep cleansing facial (3.1), not a separate treatment.",
+    "why": "<b>Why it works:</b> most of the damage from extractions comes from strong pressure on a hard blockage. Good softening lowers the pressure needed, so there is less redness, fewer spots afterwards and fewer marks."
+  },
+  "suits": [
+    "Congested skin with blackheads and whiteheads",
+    "An oily T-zone and blocked pores",
+    "Skin that tends to redden from extractions",
+    "Any deep cleansing facial following 3.1"
+  ],
+  "contra": {
+    "items": [
+      "Allergy to papaya, pineapple, fig, kiwi or latex: do not use the enzyme. They share a [[cross-allergy]]",
+      "Acid in the same treatment before the enzyme: do not combine them. The two together thin the skin too much before extractions",
+      "Isotretinoin tablets for acne now or in the last six months: the skin is thin and injured easily",
+      "An active herpes sore (cold sore on the lip), an open wound, sunburn, a rash or an infection in the area",
+      "A mole or spot that has changed, bleeds or does not heal: do not touch it, and refer to a doctor",
+      "Acne with [[cysts]] or painful lumps: do not extract, refer to a dermatologist"
+    ],
+    "why": "<b>Why:</b> after acid the skin is already sensitive, and extractions on that skin raise the risk of marks and inflammation.",
+    "adapt": [
+      "Pregnancy and breastfeeding: only after a conversation. No steam, only a lukewarm towel, and the manufacturer's shortest time",
+      "Darker skin (Fitzpatrick IV–VI): few, gentle extractions, because any pressure can leave a mark",
+      "Skin with [[rosacea]] or [[capillaries]]: no steam, a lukewarm towel only"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide using the [[Fitzpatrick scale]], the amount of congestion and how sensitive the skin is. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Fitzpatrick IV–VI, sensitive skin or skin with capillaries, a tendency to marks after spots, pregnancy and breastfeeding.",
+      "m": "Combination skin with blockages in the T-zone.",
+      "r": "Thick, oily skin with a lot of congestion that has already had a deep cleanse with no reaction."
+    },
+    "rows": [
+      [
+        "Patch test",
+        "Always, 48 hours before (or the manufacturer's time, if longer)",
+        "At the first treatment and with every new product",
+        "At the first treatment and with every new product"
+      ],
+      [
+        "Stopping retinol and acids beforehand",
+        "5–7 days",
+        "3 days",
+        "48 hours"
+      ],
+      [
+        "Warmth under the enzyme",
+        "A lukewarm towel, no steam",
+        "Steam from a distance",
+        "Steam per the manufacturer"
+      ],
+      [
+        "Extraction time afterwards",
+        "Up to 5 minutes",
+        "Up to 10 minutes",
+        "Up to 15 minutes"
+      ],
+      [
+        "First treatment",
+        "The manufacturer's shortest time",
+        "The manufacturer's shortest time",
+        "The manufacturer's shortest time"
+      ],
+      [
+        "Later in the course",
+        "Stay at the shortest time",
+        "The middle of the manufacturer's range",
+        "Up to the top of the manufacturer's range"
+      ],
+      [
+        "When to stop",
+        "Time is up, or stinging above 3",
+        "Time is up, or stinging above 4",
+        "Time is up, or stinging above 4"
+      ],
+      [
+        "Interval between treatments",
+        "4–6 weeks",
+        "4 weeks",
+        "3–4 weeks"
+      ],
+      [
+        "After the treatment",
+        "No heat and no acids for 48 hours",
+        "No heat for 24 hours",
+        "No heat for 24 hours"
+      ]
+    ],
+    "why": "<b>Why:</b> heat and friction increase both the action of the enzyme and the irritation from extractions. On darker skin irritation leaves a mark ([[PIH]]), so the stricter column uses less heat and fewer extractions."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "No home exfoliation and no facial waxing for 72 hours before."
+      ],
+      [
+        "At the first treatment",
+        "A [[patch test]] for the enzyme 48 hours before."
+      ]
+    ],
+    "why": "<b>Why:</b> skin that has already been exfoliated at home reacts more strongly to the enzyme and extractions together."
+  },
+  "equipment": [
+    "Professional softening enzyme, following the manufacturer's instructions",
+    "Gentle cleanser, sponges or pads, calming toner",
+    "Eye pads, petroleum jelly, soft brush, timer",
+    "Warm towels or a steamer",
+    "Calming mask, moisturiser, SPF 50",
+    "Gloves, gauze, skin antiseptic, magnifying lamp"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and skin analysis",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Ask directly about allergy to fruit and to latex gloves. In pregnancy or breastfeeding, fill in the {{form:pregnancy}} together as well.",
+      "why": "<b>Why every time:</b> medicines, pregnancy and recent treatments change from visit to visit. Most problems happen because nobody asked.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the list applies, or the client is not sure whether she is pregnant: no treatment today."
+    },
+    {
+      "title": "Gentle cleanse",
+      "text": "Double cleanse: first remove make-up, then cleanse again with a gentle cleanser and lukewarm water. Pat dry, without rubbing, and check the skin under the magnifying lamp.",
+      "why": "<b>Why gently:</b> an enzyme works on clean skin, but rubbing beforehand already irritates the skin and increases the reaction.",
+      "check": "No traces of make-up or cream are left, and the skin is not red.",
+      "stop": "The skin is already reddening from the cleanse: move to the stricter column."
+    },
+    {
+      "title": "Protecting the eyes",
+      "text": "Damp pads over the eyes. On sensitive skin, a little petroleum jelly at the corners of the mouth and on the sides of the nose.",
+      "illustration": "face-protect.svg",
+      "why": "<b>Why:</b> enzyme in the eye stings and irritates. At the corners of the mouth and nose the skin is thin, and that is where the first stinging is felt.",
+      "check": "The pads cover the eyes, and the client is comfortable."
+    },
+    {
+      "title": "Application",
+      "text": "Apply the enzyme in a thin layer, mainly on the congested areas. Start the timer.",
+      "illustration": "face-order.svg",
+      "why": "<b>Why in a fixed order:</b> you start on the areas that tolerate more and finish on the sensitive ones, so the time on the cheeks and around the mouth is the shortest.",
+      "check": "An even layer, away from the eyes and lips. The timer is running.",
+      "stop": "Immediate burning or itching: remove at once with lukewarm water."
+    },
+    {
+      "title": "Warmth and monitoring",
+      "text": "Steam from a distance or a towel, according to the column. The time under steam follows the manufacturer's instructions. Check every minute or two.",
+      "why": "<b>Rule:</b> with an enzyme you stop by the clock, not by redness. There should be very little pink. Strong pink or rising stinging is a sign that the skin is more sensitive today than expected.",
+      "check": "The client feels at most a slight tingling, and the skin hardly changes colour.",
+      "stop": "Stinging above 4 (above 3 in the stricter column) on the 0–10 sensation scale (1.2), patchy redness, itching or swelling: remove at once."
+    },
+    {
+      "title": "Thorough removal",
+      "text": "Remove with lukewarm water using damp sponges or pads, several times, until no product is left. Finish with a calming toner.",
+      "why": "<b>Why thoroughly:</b> enzyme left on the skin keeps working even after the client has gone.",
+      "check": "The skin is clean, soft and calm.",
+      "stop": "Redness remains: a cool compress for a few minutes, and in the stricter column skip extractions today."
+    },
+    {
+      "title": "Extractions",
+      "text": "After removing the enzyme, put on gloves and wrap your fingertips in gauze. Press gently on both sides of the pore. Only what comes out easily, and up to 2 attempts per pore. Extraction time follows the table.",
+      "why": "<b>Why not to persist:</b> even softened skin tears under strong pressure. What does not come out today will come out at the next treatment.",
+      "check": "The blockage comes out whole with gentle pressure.",
+      "stop": "Two attempts with no result, blood, or pain: leave the pore."
+    },
+    {
+      "title": "Antiseptic, calming and protection",
+      "text": "Apply antiseptic gently, then a calming mask, moisturiser and SPF 50.",
+      "why": "<b>Why:</b> after extractions the pores are open. Antiseptic prevents inflammation, and a calming mask reduces redness.",
+      "check": "The redness is going down and the skin is protected."
+    }
+  ],
+  "mistakes": [
+    [
+      "Putting an enzyme on after acid to \"boost\" it",
+      "An enzyme instead of acid, not as well as acid."
+    ],
+    [
+      "Persisting with every blackhead",
+      "Two attempts, then leave it."
+    ],
+    [
+      "Strong steam on skin with capillaries",
+      "A lukewarm towel, following the stricter column."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"We will put on an enzyme that softens the skin, so the extractions are gentler.\""
+    ],
+    [
+      "During",
+      "\"Now a little pressure. If it hurts, tell me and we will move to another area.\""
+    ],
+    [
+      "After",
+      "\"No make-up and no sauna today. A spot or two over the next few days is normal. Do not squeeze.\""
+    ]
+  ],
+  "after": {
+    "items": [
+      "Today: no make-up, and if she must, only light mineral make-up",
+      "48 hours: no sauna, swimming pool or home exfoliation",
+      "Do not touch or squeeze spots",
+      "SPF 50 every morning"
+    ],
+    "why": "<b>What to expect:</b> slight redness for a few hours, and sometimes a spot or two in the first days. That is the skin pushing out blockages that started before the treatment."
+  },
+  "doctor": "Refer to a doctor if swelling, a rash or itching appears and spreads (suspected allergy), if redness or burning does not settle within 24–48 hours, or if there are sores or blisters. If she has difficulty breathing or swelling of the lips and eyelids: call 999 at once. Painful, deep lumps ([[cysts]]) or acne that leaves scars: refer to a dermatologist as well.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "A deep cleansing facial once a month, following the interval in the table (3–6 weeks). There is no close-set course here: extractions need time to heal."
+      ],
+      [
+        "Step up slowly",
+        "The enzyme stays the same enzyme. What changes over time is the amount of congestion, and so the extraction time."
+      ],
+      [
+        "Records you must keep",
+        "The product and batch number, the actual time, the warmth you chose, and how the skin reacted."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> an enzyme is gentle, so it is easy to forget what you did. At the next treatment you will know exactly where to continue from."
+  },
+  "tip": "When the softening is good, extractions are shorter and gentler. If you find yourself pressing hard, the problem is the softening, not your hands.",
+  "glossary": [
+    [
+      "enzyme",
+      "A protein from a fruit or plant that breaks down the bonds between the dead cells in the top layer. It works gently, and gentle warmth increases its action."
+    ],
+    [
+      "comedones",
+      "Blocked pores: blackheads (open) or whiteheads (closed)."
+    ],
+    [
+      "cross-allergy",
+      "When someone allergic to one substance also reacts to a similar one. For example, a latex allergy can come together with an allergy to pineapple, papaya, kiwi or fig."
+    ],
+    [
+      "cysts",
+      "Deep, painful lumps under the skin in severe acne. Do not squeeze them. They are for a dermatologist to treat."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. The skin reacts strongly to heat, rubbing and suction."
+    ],
+    [
+      "capillaries",
+      "Small, dilated blood vessels that show through the skin as thin red lines. Suction, heat and rubbing make them worse."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ],
+    [
+      "patch test",
+      "Applying a little of the product to a small, hidden area (behind the ear or near the jawline) and checking after 48 hours (or the manufacturer's time, if longer) that there is no redness, itching or swelling."
+    ]
+  ],
+  "sources": [
+    "Scientific review from 2025 on the enzymes papain, bromelain and ficin: heat, acidity and cross-allergies (Applied Sciences)",
+    "Professional exfoliation manual from an international skincare company: enzyme contact times and contraindications for exfoliation (background research, wording not copied)",
+    "Summary of the general rules for superficial peels from the dermatology literature: patch test, care before and after, intervals",
+    "Professional guide to facial cleansing and extractions: softening, hygiene and extraction time (background research, wording not copied)"
+  ],
+  "reviewed": null
+}

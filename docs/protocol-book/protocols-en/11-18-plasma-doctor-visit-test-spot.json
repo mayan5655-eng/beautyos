@@ -1,0 +1,381 @@
+{
+  "id": "11-18-plasma-doctor-visit-test-spot",
+  "chapter": 11,
+  "chapterTitle": "Microneedling, needle-free mesotherapy and plasma",
+  "number": "11.18",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "prerequisites": true,
+  "title": "Plasma: a doctor's diagnosis and a test spot",
+  "subtitle": "The visit before every [[plasma]] course: you make sure there is a doctor's diagnosis that the lesion is benign, and you treat a hidden [[test spot]] to see how the skin heals.",
+  "tags": [
+    "Depth: test spot only",
+    "30 minutes",
+    "All skin tones, darker skin with care",
+    "Before every course"
+  ],
+  "glance": [
+    [
+      "Time",
+      "30 minutes"
+    ],
+    [
+      "Depth",
+      "One test spot"
+    ],
+    [
+      "Skin types",
+      "I–III, IV–VI in the stricter column"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No treatment, postpone"
+    ],
+    [
+      "Frequency",
+      "Before every course"
+    ],
+    [
+      "Level",
+      "Experienced, with certification"
+    ]
+  ],
+  "purpose": "To make sure every lesion has been diagnosed as benign by a doctor, and to check on a hidden spot how the client's skin heals from plasma, before you touch a visible area.",
+  "prereq": {
+    "items": [
+      "A written diagnosis from a doctor that the lesion is benign, for each lesion separately, before the treatment. No letter, no treatment",
+      "[[certification]]: a recognised [[plasma]] course and a certificate for the device, kept in the business file",
+      "A device with valid [[medical device registration]], used only within its intended uses and limits",
+      "A sterile, single-use tip for every client, thrown into the [[sharps bin]] at the end",
+      "Professional liability insurance that names plasma",
+      "Written consent that mentions scarring, a change in skin colour, long healing, and that no result is promised",
+      "Records: a before photo, the position of each lesion, a description of its size in words, and the reference of the doctor's letter",
+      "Eye protection for the client, and no numbing cream",
+      "Check the limits: the information here is for background study, and the limits of the profession and its regulation may change or be interpreted differently by the authorities. Before you carry it out, check the law, guidance from the authorities, your professional insurance policy and your recognised training to see whether you may perform the treatment and under what conditions"
+    ],
+    "why": "<b>Why a doctor's diagnosis:</b> [[melanoma]] can look exactly like a benign lesion. Plasma burns away the tissue the doctor needs to make a diagnosis, and then a cancer can be missed. This is the only place in the book where you need a letter from a doctor, and it is not a matter of judgement."
+  },
+  "what": {
+    "text": "[[plasma]] burns whatever it touches, and does not tell a lesion from healthy skin. So before every course you do two things: check that there is a doctor's letter saying the lesion is benign, and treat a small, hidden [[test spot]]. Only once it has healed do you decide whether to go on.",
+    "why": "<b>Why both steps:</b> the letter protects against a [[melanoma]] that looks like a harmless lesion. The test spot protects against a mark or a scar on the face: if her skin reacts with a dark or a light mark, it is better to find out somewhere nobody can see."
+  },
+  "suits": [
+    "Every client before a first plasma course",
+    "A client with darker skin (Fitzpatrick IV–VI) or skin that has been tanned, who tends to mark",
+    "A client coming back after a lesion was sent back to the doctor",
+    "A client who has brought a new doctor's letter for further lesions"
+  ],
+  "contra": {
+    "items": [
+      "There is no doctor's letter saying the lesion is benign, or the lesion has changed since the diagnosis: do not treat",
+      "One of the other prerequisites is missing (certification, a sterile tip, insurance, signed consent)",
+      "Pregnancy and breastfeeding: no plasma treatment. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "A mole, a dark spot or any lesion that has not been diagnosed",
+      "A pacemaker or an electronic implant, or a metal implant in the area",
+      "Blood thinners or a clotting problem",
+      "Isotretinoin tablets (e.g. Roaccutane) for acne now or in the last six months",
+      "A tendency to [[keloids]] or raised scars",
+      "[[melasma]] or dark marks in the area",
+      "Vitiligo or psoriasis",
+      "Infection or active [[herpes]] in the area",
+      "Uncontrolled diabetes, slow healing, or an autoimmune disease",
+      "A fresh tan or planned sun exposure"
+    ],
+    "adapt": [
+      "Darker skin ([[Fitzpatrick scale]] IV–VI): a high risk of a dark or light mark. A [[test spot]] first only, and wait for full healing, following the steps here",
+      "Recurring herpes and a lesion close to the lips: advise her to speak to her own doctor about prevention before the treatment",
+      "Retinol, a peel or laser in the area recently: postpone until the skin is completely calm"
+    ],
+    "why": "<b>Why:</b> plasma burns whatever it touches, without telling a lesion from healthy skin. On skin that tends to scar, to mark or to heal slowly, the damage can be bigger than the lesion itself."
+  },
+  "adjust": {
+    "intro": "This visit sets the column for the whole course, by the [[Fitzpatrick scale]], the history of marks and scars, and how the [[test spot]] healed.",
+    "who": {
+      "s": "Fitzpatrick IV–VI or tanned skin, a tendency to marks ([[PIH]]), a lesion on the face, and a client having plasma for the first time.",
+      "m": "Fitzpatrick II–III, a lesion on the neck or body, with no tendency to marks.",
+      "r": "Fitzpatrick I–II, who has already had plasma and healed with no mark at all."
+    },
+    "rows": [
+      [
+        "Preparation",
+        "Two weeks: SPF 50 every morning and no tanning",
+        "Two weeks with no tanning, SPF every morning",
+        "Two weeks with no tanning"
+      ],
+      [
+        "test spot",
+        "Required, and wait for full healing before the visible area",
+        "Recommended at the first treatment",
+        "Not required if she has already healed from plasma with no reaction"
+      ],
+      [
+        "Retinol and acids in the area",
+        "Stop before, and do not restart until the skin has completely healed",
+        "Stop before, per the manufacturer",
+        "Stop before, per the manufacturer"
+      ],
+      [
+        "First treatment",
+        "A test spot or one lesion, the lowest setting",
+        "A few lesions, the low end of the manufacturer's range",
+        "The manufacturer's lower end"
+      ],
+      [
+        "Working on the lesion",
+        "Short, light touches of the arc, without the tip touching the skin, one layer, stop early",
+        "Following your training",
+        "Following your training"
+      ],
+      [
+        "End point",
+        "The lesion starts to dry. Better to come back than to go deeper",
+        "The lesion dries or lifts evenly",
+        "As in the standard column"
+      ],
+      [
+        "Check before the next treatment",
+        "After 6 weeks, only on skin that has healed",
+        "After 4–6 weeks",
+        "After 4–6 weeks"
+      ],
+      [
+        "Season",
+        "Autumn and winter only",
+        "Autumn and winter preferred",
+        "All year, if she can avoid the sun"
+      ],
+      [
+        "Restrictions afterwards",
+        "No direct sun, SPF 50 every day for months",
+        "SPF 50 every day for months",
+        "SPF 50 every day for months"
+      ]
+    ],
+    "why": "<b>Why:</b> plasma is a controlled burn. Darker skin responds to a burn with a dark mark, and sometimes with a light mark that does not come back ([[hypopigmentation]]). So in the stricter column you start with a hidden [[test spot]] and wait to see how it healed. Settings always follow the manufacturer and your training."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Prerequisites (required)",
+        "A written diagnosis from a doctor that the lesion is benign, for each lesion separately, before the treatment. No letter, no treatment. Certification: a recognised plasma course and a certificate for the device, kept in the business file. A device with valid medical device registration, used only within its intended uses and limits. A sterile, single-use tip for every client, thrown into the sharps bin at the end. Full details in the screening (11.1)."
+      ],
+      [
+        "Before the visit",
+        "Ask the client to bring the original doctor's letter, with a date and a description of each lesion."
+      ],
+      [
+        "Two weeks before",
+        "SPF every morning and no tanning."
+      ]
+    ],
+    "why": "<b>Why no tanning:</b> tanned skin is full of active pigment. A controlled burn on skin like that is the recipe for a mark that stays for months."
+  },
+  "equipment": [
+    "A registered [[plasma]] device, with a sterile, single-use tip",
+    "The doctor's letter, and a printed lesion map",
+    "Cleanser, a degreaser and skin antiseptic",
+    "Eye protection for the client",
+    "Gloves, sterile gauze",
+    "A cold compress wrapped in cloth",
+    "The product the manufacturer recommends for after plasma",
+    "A camera and consistent lighting",
+    "[[sharps bin]]"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "photo-consent",
+    "plasma"
+  ],
+  "steps": [
+    {
+      "title": "Prerequisites, forms and consent",
+      "text": "Before the client comes in, check the doctor's letter, your certificates, your insurance and the sterile tip on the tray. The client fills in the {{form:general}} and the {{form:plasma}}. You complete the {{form:skin-assessment}}. Go through the \"when not to treat\" list together, and she signs the {{form:treatment-consent}}. Take a \"before\" photo in the same lighting at every treatment, after the {{form:photo-consent}}. Ask directly about pregnancy and breastfeeding.",
+      "why": "<b>Why every time:</b> medicines, pregnancy and the state of the skin change between treatments. What was true last month is not necessarily true today.",
+      "check": "All the prerequisites are in place, the form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "One prerequisite is missing, there is a sign from the \"when not to treat\" list, or she is pregnant or breastfeeding: do not treat."
+    },
+    {
+      "title": "The doctor's letter against the lesion",
+      "text": "Read the doctor's letter and match each lesion in the letter to a lesion on the skin: position, colour, size in words. A lesion that is not in the letter is not treated. Check that the letter is signed, with a date and the doctor's name.",
+      "why": "<b>Why match one to one:</b> a letter that says \"skin tags on the neck\" does not cover a dark spot that has appeared next to them. Every lesion needs its own diagnosis.",
+      "check": "Every lesion you treat appears in the letter, and has not changed since.",
+      "stop": "A lesion that is not in the letter, or that has changed, grown, bled or got worse since the diagnosis: do not touch it, and send her back to the doctor."
+    },
+    {
+      "title": "Photos and a map",
+      "text": "Photograph each lesion close up and from further away, in the same lighting, with the {{form:photo-consent}}. On the map in the {{form:skin-assessment}}, mark the position of each lesion and the reference of the doctor's letter.",
+      "why": "<b>Why:</b> after plasma the lesion is gone. Only the photo and the map show what was there, and if it comes back, the doctor will need them.",
+      "check": "There is a photo and a position for every lesion."
+    },
+    {
+      "title": "Choosing the test spot",
+      "text": "Choose one small lesion that appears in the letter, in a hidden place: behind the ear, on the neck below the hairline, or on the body. If there is no such lesion, choose the least visible lesion on the list.",
+      "why": "<b>Why hidden:</b> if a mark or a dip is left, it will not be on the face.",
+      "check": "The spot is hidden and appears in the letter."
+    },
+    {
+      "title": "Cleansing, degreasing and antisepsis",
+      "text": "Cleanse, degrease and apply antiseptic to the area, and wait until it is completely dry. Do not apply numbing cream. Eye protection for the client, even when you work on the neck.",
+      "why": "<b>Why completely dry:</b> the electrical arc behaves differently on damp skin, and an antiseptic with alcohol that has not evaporated could catch fire. As for numbing: strong numbing creams are prescription medicines.",
+      "check": "The skin is dry and clean, and the eye protection is on.",
+      "stop": "There is a wound, infection or rash in the area: do not treat today."
+    },
+    {
+      "title": "Treating the test spot",
+      "text": "At the lowest setting your training allows, short, light touches of the arc, without the tip touching the skin, one layer. Settings follow the manufacturer and your training.",
+      "why": "<b>Why the lowest:</b> the aim here is not to remove the lesion in one go, but to see how the skin responds to a small burn.",
+      "check": "A small, even dark dot, and the skin around it intact.",
+      "stop": "The skin around it turns white, a blister, or strong pain: stop at once and cool."
+    },
+    {
+      "title": "Do not wipe, cool",
+      "text": "Do not wipe the dark dots. Cool with a cold compress wrapped in cloth, and apply the product the manufacturer recommends for after plasma.",
+      "why": "<b>Why not wipe:</b> the dots are the start of the scab. Wiping opens the wound and invites infection.",
+      "check": "The dots are intact, and the skin is cooling.",
+      "stop": "Marked swelling or pain that is getting worse: keep cooling and record it."
+    },
+    {
+      "title": "Booking a healing visit",
+      "text": "Book a visit for after the scab has fallen off and the skin has healed, in 4–6 weeks. In the stricter column, after 6 weeks. At the visit, look at the spot in the same lighting and compare it with the photo.",
+      "why": "<b>Why wait:</b> a dark mark after plasma sometimes appears only after the scab has fallen off. An early decision misses it.",
+      "check": "A date is booked, and the client knows why."
+    },
+    {
+      "title": "The decision at the healing visit",
+      "text": "The spot has healed with no mark, dip or scar: you can start a course (11.19–11.22), following the column. A dark mark, a light mark or a scar remains: do not go on with plasma, and explain why.",
+      "why": "<b>Why give it up:</b> what happened on the hidden spot will happen on the face too, only visibly.",
+      "check": "The decision is recorded in the file with a photo.",
+      "stop": "Any mark, dip or scar: do not go on."
+    },
+    {
+      "title": "Protection, waste and records",
+      "text": "The tip goes straight into the [[sharps bin]]. Record in the file every lesion treated, and take an \"after\" photo. Explain the home instructions to the client (11.23) and give them to her in writing.",
+      "why": "<b>Why keep records:</b> at the next treatment you will know where to carry on from, and if there is a reaction or a complaint, your records protect you.",
+      "check": "The client leaves with sunscreen on, the instructions in writing, and the file complete."
+    }
+  ],
+  "mistakes": [
+    [
+      "Accepting a general \"benign lesions\" letter",
+      "Every lesion is described in the letter and matched one to one."
+    ],
+    [
+      "Skipping the test spot because \"the skin is fair\"",
+      "Fair skin can also react with a mark. At the first treatment: a test spot."
+    ],
+    [
+      "Deciding after a week",
+      "Wait for full healing, 4–6 weeks."
+    ],
+    [
+      "Choosing a spot on the face",
+      "Behind the ear, on the neck below the hairline, or on the body."
+    ],
+    [
+      "Going on despite a mark on the spot",
+      "A mark on the test spot: do not go on with plasma."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Today we will treat just one small, hidden spot. It is the test for your skin before we treat your face.\""
+    ],
+    [
+      "During",
+      "\"You will feel brief heat and a prickle, and smell a slight burning smell. That is normal.\""
+    ],
+    [
+      "After",
+      "\"A small scab will form. Do not touch it. In six weeks we will look at it together and decide.\""
+    ]
+  ],
+  "after": {
+    "items": [
+      "The spot will darken and form a small [[scab]]. Do not touch it, scratch it or pick it",
+      "Until the scabs fall off: no make-up over them, no exfoliation, sauna, swimming pool or heavy sweating",
+      "All the time, for months: SPF 50 every day and no direct sun on the area",
+      "Photograph the spot once a week and send the photo, and come to the healing visit"
+    ],
+    "why": "<b>Why not pick:</b> the scab is a natural dressing. Under it the skin rebuilds. A scab pulled off too early leaves a dip or a mark."
+  },
+  "doctor": "Refer to a doctor if: there are signs of infection (pus, spreading redness, a temperature). A wound is not covered by a scab and has not healed after about two weeks. A thick, raised or itchy scar forms. A light or dark mark remains. [[herpes]] breaks out. A treated lesion comes back, changes or bleeds: send her back to the doctor for a diagnosis, and do not treat it again.",
+  "series": {
+    "cards": [
+      [
+        "When",
+        "Before every first course, and again if a new lesion appears that was not in the letter."
+      ],
+      [
+        "Records you must keep",
+        "The doctor's letter (a copy), the lesion map, photos of the test spot before and after healing, and the decision."
+      ]
+    ],
+    "why": "<b>Why a copy of the letter:</b> it is your protection. If there is a question in the future, you need to show that the lesion was diagnosed before you touched it."
+  },
+  "tip": "UK prerequisites: under England's proposed licensing scheme this procedure is expected to need oversight by a named regulated prescriber, as well as a practitioner licence and licensed premises; the scheme has no start date yet. Before you offer it, see Working in England (1.23) at the front of the book. Prepare a short letter for clients to take to their doctor, asking for a description of each lesion and its position. Doctors write a better letter when they know exactly what is needed, and the client does not come back to you with a general letter.",
+  "glossary": [
+    [
+      "plasma",
+      "A device that creates a tiny electrical arc above the skin without touching it. Each touch of the arc leaves a small charred dot that tightens the tissue."
+    ],
+    [
+      "test spot",
+      "Treatment of a small, hidden spot, to see how the skin heals before you treat a visible area."
+    ],
+    [
+      "certification",
+      "A certificate from a recognised course in the treatment and in the specific device. Keep a copy in the business file."
+    ],
+    [
+      "medical device registration",
+      "Official registration of a device as a medical device. A registered device comes with intended uses and limits of use, and you work only within them."
+    ],
+    [
+      "sharps bin",
+      "A rigid, closed container for used needles, cartridges and tips, so that nobody gets a needlestick injury."
+    ],
+    [
+      "melanoma",
+      "A skin cancer that starts in the pigment cells. It can look like a harmless spot, which is why you never touch a lesion that has not been diagnosed."
+    ],
+    [
+      "keloids",
+      "Scars that grow beyond the edge of the wound and stand out. A client who is prone to them does not have treatments that injure the skin."
+    ],
+    [
+      "melasma",
+      "Symmetrical brown patches on the cheeks, forehead and upper lip, linked to hormones and sun. They get worse with heat and irritation."
+    ],
+    [
+      "herpes",
+      "A cold sore on the lip. The virus lies dormant in the skin and can wake up after needles, heat, plasma or a peel."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ],
+    [
+      "hypopigmentation",
+      "A mark lighter than the surrounding skin, after damage to the pigment cells. Sometimes it is permanent."
+    ],
+    [
+      "scab (scabs)",
+      "A dark crust that forms on the treated spot and falls off by itself. The skin heals underneath it."
+    ]
+  ],
+  "sources": [
+    "A documented case: a melanoma that looked like a seborrhoeic keratosis (PMC9557143)",
+    "FDA warning letter to a manufacturer of a plasma pen (2022)",
+    "A dermatologist's information page on healing, marks and scars after a plasma pen",
+    "An article on the plasma pen with FDA and Health Canada responses (a press source, use with care)",
+    "Ministry of Health uniform specification for cosmetic treatment businesses (Israel, licensing item 1.4a, 2021): hygiene in skin penetration"
+  ],
+  "reviewed": null
+}

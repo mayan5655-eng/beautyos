@@ -1,0 +1,350 @@
+{
+  "id": "18-09-spa-manicure-massage",
+  "chapter": 18,
+  "chapterTitle": "Manicure",
+  "number": "18.9",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Spa manicure with massage",
+  "subtitle": "A full manicure with a hand exfoliation, a mask and a long massage. A relaxing treatment, but heat, exfoliation and massage stop wherever the skin is damaged.",
+  "tags": [
+    "Depth: skin surface only",
+    "60 minutes",
+    "All skin types",
+    "Every 3–4 weeks"
+  ],
+  "what": {
+    "text": "Add three stages to the classic manicure: a gentle exfoliation for the back of the hand, a nourishing mask, and a long hand and forearm massage. The work on the nail stays as in 18.1.",
+    "why": "<b>Why it works:</b> the exfoliation takes dead cells off the back of the hand, and the mask and cream absorb better into smooth skin. The massage warms and relaxes the hands, and that is most of the experience of the treatment."
+  },
+  "suits": [
+    "A client who wants time to relax",
+    "Dry, rough hands",
+    "A gift, a birthday or before an event",
+    "All skin tones",
+    "A client who is pregnant or breastfeeding, with no essential oils"
+  ],
+  "contra": {
+    "items": [
+      "Inflammation of the nail fold (red, hot, swollen, painful, perhaps pus): do not treat the finger, and refer her to her GP the same day (see 18.21)",
+      "A cut, open wound or bleeding crack on the fingers: do not work on the area until it has closed",
+      "A thick, yellow or grey, crumbling nail: no coating, separate tools, and refer her (see 18.19)",
+      "A wart on the finger or next to the nail: work around it and refer her (see 18.24)",
+      "Small, painful blisters on the fingertip: do not touch, and refer her to her GP",
+      "Active eczema or psoriasis on the hands, with cracked or weeping skin: postpone until the skin has calmed (see 18.23)",
+      "A new dark band in the nail, or a mark on the skin of the hand that has changed in shape, colour or size: do not treat over it, and refer her to her GP",
+      "A rash, sunburn or bruise on the hands: no exfoliation and no massage on the area"
+    ],
+    "why": "<b>Why:</b> the cuticle and the nail fold are the seal that stops water and bacteria reaching the root of the nail. When the seal is injured or infected, manicure tools carry bacteria, fungi and warts from finger to finger and from client to client. Exfoliation and massage on damaged skin irritate it and spread bacteria.",
+    "adapt": [
+      "Diabetes, weak sensation in the fingers or poor circulation: no nippers, no hot water and no warm mask, work in the stricter column",
+      "Blood-thinning medicines: the skin bleeds easily. No cutting, only a soft push with an orange stick. Massage with soft stroking only",
+      "Pregnancy and breastfeeding: fine, with no essential oils and no strong scents, sitting comfortably",
+      "Sensitivity to smells or fragrance: fragrance-free products"
+    ]
+  },
+  "adjust": {
+    "intro": "A manicure looks simple, but the nail fold is easily injured. Before anything else, decide which group the client belongs to by the [[Fitzpatrick scale]], the form and what you see when you check her hands. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Thin skin or skin that injures easily (older age, blood-thinning medicines), diabetes or weak sensation in the fingers, eczema or psoriasis on the hands, darker skin (Fitzpatrick IV–VI), pregnancy and breastfeeding.",
+      "m": "Healthy hands, fair to medium skin (Fitzpatrick II–III), no known sensitivity.",
+      "r": "Thick, dry skin around the nail and strong nails, in a regular client who has had manicures with no reaction."
+    },
+    "rows": [
+      [
+        "Soak",
+        "Short, in lukewarm water, or no soak",
+        "A few minutes in lukewarm water",
+        "Until the skin softens"
+      ],
+      [
+        "Work on the cuticle",
+        "A soft push with an orange stick only",
+        "A push with a rounded cuticle pusher, and lifting dead skin off the plate",
+        "A push and thorough lifting of dead skin off the plate"
+      ],
+      [
+        "Nippers",
+        "None",
+        "Only dead skin that is already detached and hanging",
+        "Only detached dead skin, at the sides too"
+      ],
+      [
+        "Hand exfoliation",
+        "None, or a very gentle exfoliating cream",
+        "A gentle scrub with small grains",
+        "A grain scrub, medium pressure"
+      ],
+      [
+        "Mask",
+        "Cool or at room temperature",
+        "According to skin type",
+        "A warming mask following the manufacturer"
+      ],
+      [
+        "Massage",
+        "Soft stroking, no pressure on the joints",
+        "Medium",
+        "Medium to deep"
+      ],
+      [
+        "Gap between treatments",
+        "3–4 weeks",
+        "3–4 weeks",
+        "3 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> thin skin and blood-thinning medicines bleed from any scratch. With diabetes a wound heals slowly and infects easily, and sometimes the client does not feel it. With eczema and psoriasis a small injury sets off a new flare in that spot. On darker skin a scratch next to the nail can leave a dark mark ([[PIH]]). In pregnancy good ventilation matters because of the fumes from polish and remover."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask about sensitivity to smells, pregnancy and wounds on the hands, and book a time without pressure."
+      ],
+      [
+        "Before you start",
+        "The consultation form and the nail section. A cushion for the arm, a warm towel ready, quiet music."
+      ]
+    ],
+    "why": "<b>Why:</b> a smell the client cannot bear spoils the treatment, and in pregnancy it is better to leave out essential oils."
+  },
+  "equipment": [
+    "All the classic manicure equipment (18.1)",
+    "A gentle hand exfoliator",
+    "A nourishing hand mask",
+    "Warm towels and single-use plastic bags or gloves",
+    "Fragrance-free massage cream or oil as needed",
+    "A support cushion for the arm"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask her to rest her hands on the towel, backs of the hands up, and check every finger in good light: the nail folds, the colour of the plate, thickness, lifting, wounds and warts.",
+      "why": "<b>Why:</b> the nail form asks about gel allergy, fungus, diabetes and wet work. Every answer changes the treatment, and a close check picks up what the client has not noticed.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "You see a red, swollen fold, a thick crumbling nail, a wart or a wound: stop and move to the right protocol in this chapter."
+    },
+    {
+      "title": "Preparing the station and hygiene",
+      "text": "Disinfect the work surface and lay out a clean towel and disposable paper. Wash your hands, and the client washes her hands at the basin. Metal tools come out of a closed container after [[high-level disinfection]]. Open a sterile pouch in front of the client and show her the date. A new file, buffer and orange stick.",
+      "why": "<b>Why:</b> under the hygiene specification this book follows (1.16), files, buffers and orange sticks are single-use, and nippers and scissors go through high-level disinfection between clients. That way fungi, warts and blood-borne viruses do not pass from client to client. The full detail is in 1.16.",
+      "check": "The surface is clean, the tools are ready within reach, and the single-use items are new.",
+      "stop": "A sterile pouch that is open, torn or undated, or whose indicator has not changed colour: do not use it."
+    },
+    {
+      "title": "Removing old polish",
+      "text": "Lay a pad soaked in remover on the nail, press for a few seconds and slide from the base to the tip in one movement. In the corners and along the sides, go over with an orange stick wrapped in cotton wool.",
+      "why": "<b>Why press and not rub:</b> pressing gives the remover time to dissolve the polish. Rubbing smears the colour onto the skin and dries out the fold.",
+      "check": "The plate is completely clean, at the sides and the tip too. Now you can see the real nail.",
+      "stop": "Under the polish there is green or yellow colour, or a lifted nail: stop and move to protocol 18.18, 18.19 or 18.20."
+    },
+    {
+      "title": "Shortening and shaping",
+      "text": "If the nail needs a lot taken off, cut first with nail clippers in a straight line. Hold the client's finger between your thumb and index finger, and hold the file at a slight angle under the [[free edge]]. File from the side towards the centre, in one direction, not back and forth.",
+      "why": "<b>Why in one direction:</b> filing back and forth separates the layers of the nail at the tip, and after a few days the tip peels.",
+      "check": "The shape is the same on all ten nails, and the edge is smooth when you run a finger over it.",
+      "stop": "The client feels heat or pain at the fingertip: stop filing that nail."
+    },
+    {
+      "title": "A short soak",
+      "text": "A bowl with a disposable liner and lukewarm water. The fingertips in the water for a few minutes.",
+      "why": "<b>Why short:</b> a long soak swells the plate, and polish sticks to it less well.",
+      "check": "The skin around the nail is soft."
+    },
+    {
+      "title": "Pushing back the skin",
+      "text": "Dry the finger and apply a little cuticle softener at the base. Hold a metal cuticle pusher with a rounded end, or an orange stick, like a pencil, almost flat on the plate, and push the skin back in small movements from the centre out to the sides. Do not press on the [[nail fold]] itself.",
+      "why": "<b>Why almost flat:</b> an upright tip digs into the plate and leaves a groove, or goes under the fold and opens the seal that protects the [[nail matrix]].",
+      "check": "The fold moves back easily, and you can see a thin, clear strip of dead skin on the plate.",
+      "stop": "The client feels stinging or pain, or the skin goes red: stop pushing."
+    },
+    {
+      "title": "Lifting dead skin off the plate",
+      "text": "With the bevelled end of the pusher (the side made for scraping, not cutting), or the tip of an orange stick, gently scrape the [[cuticle]] off the plate in short movements towards the tip of the nail. The dead skin comes off like a thin, clear film.",
+      "why": "<b>Why only from the plate:</b> the cuticle is dead skin stuck to the plate, and it is fine to remove it. The fold above it is live skin, and any cut in it opens a way in for infection.",
+      "check": "The plate is smooth and clean near the base, and the fold is whole and soft.",
+      "stop": "A spot of blood appears: stop, put on a glove, press with sterile gauze, and the tool goes for [[sterilisation]]."
+    },
+    {
+      "title": "Trimming hanging dead skin",
+      "text": "Only if there is a piece of dead skin that is already detached and hanging at the side of the nail. Hold the [[cuticle nippers]] with the blades parallel to the skin, take only the detached part and cut in one touch. Do not pull, and do not cut a continuous line around the nail.",
+      "why": "<b>Why not cut live skin:</b> a cut in the live fold is the shortest route to [[paronychia]], an infection of the nail fold. Skin that has been cut also thickens and comes back harder.",
+      "check": "The edge that is left is smooth, with no raised lip that will tear again.",
+      "stop": "The skin is not fully detached, or the client flinches: leave it and apply oil instead."
+    },
+    {
+      "title": "Hand exfoliation",
+      "text": "Apply the exfoliator to the back of the hand and the fingers, and massage in small circles from the fingers towards the wrist, one to two minutes for each hand. Not on the palm and not on a damaged area. Remove with a damp towel.",
+      "why": "<b>Why only on the back of the hand:</b> the palm is thick and does not need exfoliating. Damaged or irritated skin gets scratched by the grains.",
+      "check": "The skin is smooth to the touch and slightly pink, with no scratches.",
+      "stop": "Stinging or strong redness: remove it straight away with lukewarm water."
+    },
+    {
+      "title": "Mask and wrap",
+      "text": "An even layer of mask on the back of the hand and the fingers, hands in a single-use plastic bag or glove, and a warm towel over them. Time following the manufacturer's instructions.",
+      "why": "<b>Why wrap:</b> the wrap keeps in the warmth and moisture, and the mask absorbs better.",
+      "check": "The towel is warm and pleasant, not hot.",
+      "stop": "The client says she is hot, or the skin itches: remove it."
+    },
+    {
+      "title": "Hand and forearm massage",
+      "text": "Remove the mask, apply massage cream, and work for 10–15 minutes: long strokes from the fingers to the elbow, thumb circles in the palm, soft presses between the bones on the back of the hand, and a gentle pull of each finger. At the end, light strokes towards the elbow.",
+      "why": "<b>Why towards the elbow:</b> that way fluids flow back towards the body, and the hand feels light. Pressure on a painful joint does not relax, it hurts.",
+      "check": "The muscles are soft, the hands are warm and the client is relaxed.",
+      "stop": "Pain, swelling in the arm or a damaged area: skip it."
+    },
+    {
+      "title": "Polish",
+      "text": "Clean the oil off the plate with a pad and remover. Regular polish: a thin base coat, two thin coats of colour and a top coat. For each coat: a small drop near the base, one stroke down the centre and one on each side. Leave a thin, clean line next to the skin, and seal the tip with a light stroke along the edge.",
+      "why": "<b>Why thin coats and a line next to the skin:</b> a thick coat does not dry right through and peels. Polish that touches the skin lifts and pulls the whole coat with it.",
+      "check": "The coat is smooth, with no bubbles, and there is a clean, even line between the polish and the skin.",
+      "stop": "Polish gets onto the skin: clean it straight away with an orange stick dipped in remover, before the coat dries."
+    },
+    {
+      "title": "After the client: tools and station",
+      "text": "Metal tools go into a container marked \"used\". Clean them with water, soap and a brush, rinse, dry with disposable paper, and pass them on for [[high-level disinfection]] following the hygiene specification (1.16). A tool that has had blood on it goes for [[sterilisation]] or in the bin. File, buffer and orange stick in the bin. Disinfect the surface and the bowl.",
+      "why": "<b>Why clean first:</b> disinfectant does not get through skin residue and dirt. A tool that has not been cleaned is not really disinfected, even if it sat in the container.",
+      "check": "The tools are in a closed, clean container, the sterilisation log is up to date if tools were sterilised, and the station is ready for the next client."
+    }
+  ],
+  "after": {
+    "items": [
+      "Cuticle oil once or twice a day, especially before bed",
+      "Gloves for washing up and for cleaning with chemicals",
+      "Do not pull off dead skin: trim it with clean clippers or leave it for the next treatment",
+      "Hand cream in the evening, because after exfoliation the skin dries out faster",
+      "No hand exfoliation at home for the next two days"
+    ],
+    "why": "<b>Why:</b> after exfoliation the skin is a little more sensitive. Exfoliating again too soon irritates it."
+  },
+  "doctor": "Refer her to her GP if you see: a red, hot, swollen and painful nail fold (the same day, or NHS 111 if she cannot be seen that day). Painful blisters on the fingertip. A thick, yellow or crumbling nail, or a nail that lifts for no clear reason. A new dark band in the nail, or a mark on the skin of the hand that has changed. A wound or redness that does not pass within 48 hours of the treatment.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 3–4 weeks. Hand exfoliation no more often than that."
+      ],
+      [
+        "Records you must keep",
+        "The products you used, sensitivity to smells, how the skin reacted to the exfoliation and the mask, and areas you skipped."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> a spa client comes back for the same feeling. The records let you repeat it, and avoid whatever irritated."
+  },
+  "tip": "Keep the massage for the end, after all the sharp work is behind you. A client who falls asleep in the massage and then wakes up to a pusher next to her skin does not stay relaxed.",
+  "glossary": [
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury more easily leaves a dark mark."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after an injury to the skin or irritation. Common on darker skin and can last for months."
+    ],
+    [
+      "high-level disinfection",
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as nippers and scissors. Clean the tool before you disinfect it."
+    ],
+    [
+      "free edge",
+      "The part of the nail that sticks out beyond the fingertip. This is the part you shorten and shape."
+    ],
+    [
+      "nail fold",
+      "The live skin that covers the base of the nail and its sides. It is the seal that protects the nail matrix, and you do not cut it."
+    ],
+    [
+      "nail matrix",
+      "The area under the fold where the nail is formed. Damage to it leaves a flaw that grows out with the nail for months."
+    ],
+    [
+      "cuticle",
+      "A thin, clear layer of dead skin that sticks to the nail plate near the base. This is what you lift and remove gently."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria, viruses and spores, in an autoclave or a dry heat oven. Required for every tool that has penetrated the skin or had blood on it."
+    ],
+    [
+      "cuticle nippers",
+      "Small, sharp nippers for trimming dead skin that is already detached. Not for cutting live skin."
+    ],
+    [
+      "paronychia",
+      "Infection of the nail fold. Acute: red, swollen and painful within hours. Chronic: swelling that lasts for weeks and the cuticle disappears, mostly on hands that do wet work."
+    ]
+  ],
+  "purpose": "A full manicure with exfoliation, a mask and massage, for soft hands and relaxation.",
+  "sources": [
+    "Ministry of Health uniform specification for item 1.4a (Israel; non-medical body treatments, manicure and pedicure): hygiene, disinfection and sterilisation",
+    "Business Licensing Regulations (proper sanitary conditions for non-medical businesses treating the human body) (Israel, 1992)",
+    "DermNet: paronychia, acute and chronic",
+    "General professional knowledge of manicure technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "60 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Fine, with no essential oils"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Exfoliating damaged or irritated skin",
+      "Skip the area. Grains scratch damaged skin."
+    ],
+    [
+      "A towel that is too hot over the wrap",
+      "Test it on your own wrist first."
+    ],
+    [
+      "Massage before the work on the folds",
+      "Massage at the end, after the sharp tools."
+    ],
+    [
+      "Essential oil in pregnancy",
+      "Products with no scent and no essential oils."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This is an hour-long treatment, and most of it is quiet. If anything is too hot or presses, tell me.\""
+    ],
+    [
+      "During",
+      "\"Now the mask needs a few minutes. You can close your eyes.\""
+    ],
+    [
+      "After",
+      "\"Your hands are a little sensitive from the exfoliation, so no scrubbing at home for the next few days, just cream.\""
+    ]
+  ]
+}

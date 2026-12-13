@@ -1,0 +1,265 @@
+{
+  "id": "24-06-homecare-dry-dehydrated",
+  "chapter": 24,
+  "chapterTitle": "Home care plans",
+  "number": "24.6",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Home care plan for dry and dehydrated skin",
+  "subtitle": "A home routine for dry or dehydrated skin: gentle cleansing, moisture in layers, lipids that lock it in, and small changes in the shower and at home.",
+  "tags": [
+    "Depth: home routine",
+    "A 30-minute visit",
+    "Dry and dehydrated skin",
+    "Follow-up every 4–6 weeks"
+  ],
+  "what": {
+    "text": "First tell them apart: [[dry skin]] lacks lipids, and [[dehydrated skin]] lacks water. Usually there is a mix. The routine is built in layers: a gentle cleanser, a serum with [[humectants]] on slightly damp skin, and a cream with [[barrier lipids]] on top. And also, what happens outside the bottles: lukewarm water, a short shower and a humidifier.",
+    "why": "<b>Why it works:</b> humectants draw water into the top layer. Lipids on top of them stop the water evaporating and repair the [[skin barrier]]. Hot water and a harsh cleanser strip the lipids out, so the change at home matters as much as the cream."
+  },
+  "suits": [
+    "Dry, rough, flaking or itchy skin",
+    "Dehydrated skin: tight with fine lines, even when it is oily",
+    "Skin in the menopause",
+    "Pregnancy and breastfeeding: allowed"
+  ],
+  "contra": {
+    "items": [
+      "An itchy rash, cracked skin that bleeds, or suspected eczema: refer her to her GP",
+      "Dryness that started with a new medicine: refer her back to the doctor who prescribed it, and she does not stop it on her own",
+      "Dryness with thick scales that do not go, or strong itching all over the body: refer her to her GP"
+    ],
+    "why": "<b>Why:</b> dryness can also be a sign of a skin disease or a side effect of a medicine. A skincare routine helps, but it does not replace an examination when there is a medical cause.",
+    "adapt": [
+      "Oily, dehydrated skin: a hydrating serum and a gel or light cream, with no heavy oil",
+      "Very dry skin: a rich cream, and a thicker layer at night",
+      "Pregnancy and breastfeeding: allowed. The same routine, and a home enzyme exfoliant only after a conversation"
+    ]
+  },
+  "adjust": {
+    "intro": "The difference between the columns is how much lipid you add, and how gentle the cleanser is. Set the column using the [[Fitzpatrick scale]] and {{form:skin-assessment}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "Very dry, cracked or itchy skin, sensitive skin, skin in the menopause, pregnancy and breastfeeding.",
+      "m": "Normal skin that dries out, mainly in winter.",
+      "r": "Oily, dehydrated skin."
+    },
+    "rows": [
+      [
+        "Cleanser",
+        "Cream or oil, no foam",
+        "Gentle, a little foam",
+        "Gentle gel"
+      ],
+      [
+        "Morning cleanse",
+        "Lukewarm water only",
+        "Gentle cleanser or water",
+        "Gentle cleanser"
+      ],
+      [
+        "Hydrating serum",
+        "On damp skin, one or two layers",
+        "On damp skin",
+        "On damp skin"
+      ],
+      [
+        "Cream",
+        "Rich, with barrier lipids",
+        "With barrier lipids",
+        "Light, gel-cream"
+      ],
+      [
+        "Home exfoliation",
+        "None. In pregnancy and breastfeeding, on intact skin: a gentle enzyme now and then, after a conversation",
+        "Gentle enzyme, occasionally",
+        "Gentle enzyme, occasionally"
+      ],
+      [
+        "Shower",
+        "Lukewarm and short",
+        "Lukewarm and short",
+        "Lukewarm"
+      ]
+    ],
+    "why": "<b>Why:</b> in very dry skin the barrier is damaged, and every cleanse strips out more lipids. So there you cleanse less and add more lipids. Oily, dehydrated skin needs water, not oil."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her to bring all her products, and to notice how she showers: for how long and how hot."
+      ],
+      [
+        "At the visit",
+        "Ask about new medicines."
+      ]
+    ],
+    "why": "<b>Why:</b> sometimes the dryness starts in the shower or with a medicine, not in the skin."
+  },
+  "equipment": [
+    "A magnifying lamp",
+    "A home routine card to print",
+    "Samples for a patch test"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, forms and assessment",
+      "text": "The client fills in {{form:general}} and signs {{form:treatment-consent}}. Fill in {{form:skin-assessment}} together, and tell dry from dehydrated.",
+      "why": "<b>Why tell them apart:</b> dry skin needs lipids, dehydrated skin needs water. The routine is different.",
+      "check": "It is clear which type it is, or which mix.",
+      "stop": "A rash, bleeding cracks or dryness from a new medicine: refer her on."
+    },
+    {
+      "title": "Cleansing",
+      "text": "Choose a cleanser according to the table. Explain: lukewarm water, with the fingertips, and pat dry.",
+      "why": "<b>Why lukewarm:</b> hot water dissolves the skin's lipids.",
+      "check": "The client knows what to use and how."
+    },
+    {
+      "title": "Layers",
+      "text": "A hydrating serum on slightly damp skin, straight after cleansing, and a cream on top according to the table.",
+      "why": "<b>Why on damp skin:</b> the serum draws in the water still on the skin, and the cream seals it in.",
+      "check": "The order is clear: water, serum, cream."
+    },
+    {
+      "title": "What comes out",
+      "text": "Take out scrubs, toners with alcohol and cleansers with a lot of foam.",
+      "why": "<b>Why:</b> each of them strips more lipids from skin that is already short of them.",
+      "check": "The shelf is sorted."
+    },
+    {
+      "title": "At home",
+      "text": "A short, lukewarm shower, cream within a few minutes of it, and a humidifier in the bedroom when the air is dry. Sunscreen in the morning.",
+      "why": "<b>Why:</b> most dryness is created by the shower and the air at home. Cream alone does not fix that.",
+      "check": "The client has chosen what she will change at home."
+    },
+    {
+      "title": "Follow-up",
+      "text": "Book a follow-up (24.1). In the salon, hydrating and barrier treatments as in chapter 3 and 14.10.",
+      "why": "<b>Why:</b> a barrier recovers over weeks. At follow-up you see whether she needs less or more lipid.",
+      "check": "There is an appointment."
+    }
+  ],
+  "after": {
+    "items": [
+      "Lukewarm water, a short shower",
+      "Cream straight after cleansing, on slightly damp skin",
+      "Another layer of cream during the day, when the skin feels tight",
+      "A humidifier in the bedroom",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why:</b> a rebuilt barrier holds water by itself. Until that happens, the cream and the changes at home do the work."
+  },
+  "doctor": "Refer her to her GP for: an itchy rash or suspected eczema, cracked skin that bleeds, dryness that started with a new medicine, thick scales that do not go, and strong itching all over the body.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Follow-up after 4–6 weeks, then as in 24.1."
+      ],
+      [
+        "Records you must keep",
+        "The type of dryness, the products chosen and what was taken out, and the changes at home she chose."
+      ]
+    ],
+    "why": "<b>Why:</b> when the skin improves, you can drop a layer. The records show what was added and what is no longer needed."
+  },
+  "tip": "Ask how long it is between her shower and her cream. For many clients it is half an hour, and the skin is already dry. \"Cream before you get dressed\" is the sentence that changes the most.",
+  "glossary": [
+    [
+      "humectants",
+      "Ingredients that draw in water and hold it in the top layer of the skin, such as hyaluronic acid and glycerin."
+    ],
+    [
+      "barrier lipids",
+      "The lipids that hold the cells of the top layer of skin together: ceramides, cholesterol and fatty acids. Products that contain them help the barrier recover."
+    ],
+    [
+      "skin barrier",
+      "The top layer of the skin, made of cells and lipids. It keeps water in and irritants out."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "dry skin",
+      "Skin that lacks lipids. It is rough, flaky and sometimes itchy."
+    ],
+    [
+      "dehydrated skin",
+      "Skin that lacks water. It feels tight and has fine lines, even when it is oily."
+    ]
+  ],
+  "purpose": "To give the skin back water and lipids with a layered home routine, and to change the habits at home that dry it out.",
+  "sources": [
+    "American Academy of Dermatology: dry skin, lukewarm water, a gentle cleanser, cream on damp skin and a humidifier",
+    "DermNet: dry skin, causes including medicines",
+    "Research review on dry and dehydrated skin: humectants and barrier lipids"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "A 30-minute visit"
+    ],
+    [
+      "Depth",
+      "Home routine"
+    ],
+    [
+      "Skin types",
+      "Dry and dehydrated"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, home enzyme only after a conversation"
+    ],
+    [
+      "Frequency",
+      "Follow-up every 4–6 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Heavy oil for oily, dehydrated skin",
+      "It needs water: a serum and a light cream."
+    ],
+    [
+      "Recommending a cream without asking about the shower",
+      "A short, lukewarm shower is part of the routine."
+    ],
+    [
+      "Exfoliating skin that is flaking from dehydration",
+      "Do not exfoliate. Add lipids."
+    ],
+    [
+      "Treating dryness that started with a medicine without referring",
+      "Refer her back to the doctor who prescribed the medicine."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Your skin needs both water and lipids. First a serum on damp skin, then a cream that seals it in.\""
+    ],
+    [
+      "During",
+      "\"A long hot shower takes out what we are trying to put in.\""
+    ],
+    [
+      "After",
+      "\"Cream within a few minutes of the shower, before you get dressed. That is the step that changes the most.\""
+    ]
+  ]
+}

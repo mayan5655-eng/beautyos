@@ -1,0 +1,345 @@
+{
+  "id": "11-07-microneedling-scalp",
+  "chapter": 11,
+  "chapterTitle": "Microneedling and needle-free mesotherapy",
+  "number": "11.7",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "prerequisites": true,
+  "title": "Microneedling for the scalp",
+  "subtitle": "Scalp care for gradual hair thinning, with a cosmetic [[scalp tonic]] only. Hair loss that is sudden, patchy or itchy is referred for a check.",
+  "tags": [
+    "Depth: cosmetic, scalp",
+    "45 minutes",
+    "All skin tones",
+    "Course: every 4 weeks"
+  ],
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Cosmetic, scalp"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No treatment, postpone"
+    ],
+    [
+      "Frequency",
+      "Every 4 weeks"
+    ],
+    [
+      "Level",
+      "Experienced, with certification"
+    ]
+  ],
+  "purpose": "To care for a scalp with gradual hair thinning using microneedling and a cosmetic tonic, after making sure there is no medical cause that needs checking.",
+  "prereq": {
+    "items": [
+      "[[certification]]: a certificate from a recognised microneedling course and a certificate for the specific device, kept in the business file",
+      "A device with valid [[medical device registration]], used only within its intended uses and limits",
+      "A sterile, single-use [[cartridge]] for every client, opened in front of her and thrown straight into the [[sharps bin]]",
+      "Professional liability insurance that names this treatment",
+      "Written consent before the course, a before photo, and records at every treatment: the [[batch number]] of the cartridge and the products, the areas, the end point and the skin's reaction",
+      "A business with the licences it needs, and skin-penetration hygiene: hand washing, gloves, a gown, skin antisepsis",
+      "No injection of any kind and no numbing cream. A beauty therapist does not inject",
+      "Check the limits: the information here is for background study, and the limits of the profession and its regulation may change or be interpreted differently by the authorities. Before you carry it out, check the law, guidance from the authorities, your professional insurance policy and your recognised training to see whether you may perform the treatment and under what conditions"
+    ],
+    "why": "<b>Why:</b> needles open thousands of tiny channels in the skin. This treatment sits in the grey area between beauty therapy and medicine, and what protects the client and you is training, sterile equipment, insurance and records. If one of them is missing, you do not start."
+  },
+  "what": {
+    "text": "[[microneedling]] on the scalp stimulates the skin and helps a [[scalp tonic]] absorb. Studies on hair loss have mostly tested microneedling alongside medical treatment, not as a treatment on its own. In the salon this is scalp care: a cosmetic tonic only, with no medicines.",
+    "why": "<b>Why a cosmetic tonic only:</b> the products proven for hair loss, such as minoxidil, are medicines. Through open channels they go in at an amount nobody has tested. In the salon you use only a sterile cosmetic tonic labelled for use with needles."
+  },
+  "suits": [
+    "Gradual, even thinning over time, with no bald patches",
+    "A healthy scalp, with no inflamed scaling or sores",
+    "A client who has already had the cause of the thinning checked, or whose thinning is known and stable",
+    "A client who is being treated by a doctor and wants scalp care as well"
+  ],
+  "contra": {
+    "items": [
+      "One of the prerequisites is missing (certification, a sterile cartridge, insurance, signed consent): do not treat",
+      "Pregnancy and breastfeeding: no needle treatment. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Hair loss that is sudden, in round patches, after an illness, or with itching, pain or redness on the scalp: do not treat, and refer for a check",
+      "Blood thinners (including regular aspirin) or a clotting problem",
+      "Isotretinoin tablets (e.g. Roaccutane) for acne now or in the last six months",
+      "Uncontrolled diabetes, an autoimmune disease, treatment that suppresses the immune system, or chemotherapy or radiotherapy",
+      "Infection in the area: active [[herpes]], warts, a fungal infection or an open wound",
+      "Active acne with pus-filled spots or lumps in the area",
+      "Eczema, psoriasis, a rash or rosacea in a flare-up",
+      "A tendency to [[keloids]]",
+      "Psoriasis or seborrhoeic dermatitis on the scalp with inflamed scaling",
+      "A mole or lesion on the scalp that has not been diagnosed: do not work over it",
+      "Minoxidil or any other medicine: never put into the skin during the treatment, even if the client brings it"
+    ],
+    "adapt": [
+      "A client who uses a medical product on her scalp: advise her to ask her doctor when to stop and when to restart it around the treatment, and do not mix it into the treatment",
+      "Coloured or chemically straightened hair: not in the same week as the treatment",
+      "Fear of needles or a tendency to faint: treat lying down, with breaks"
+    ],
+    "why": "<b>Why a check for sudden hair loss:</b> hair loss can be a sign of iron deficiency, a thyroid problem, inflammation or illness. A cosmetic treatment may delay a diagnosis the client needs."
+  },
+  "adjust": {
+    "intro": "On the scalp the risk of marks is lower, because the hair covers it and the sun reaches it less. What decides the column is how sensitive the scalp is and what you saw in the consultation. When in doubt, the stricter column.",
+    "who": {
+      "s": "A sensitive or itchy scalp, thinning in an area exposed to the sun, first treatment.",
+      "m": "A normal scalp that has already had one treatment with no reaction.",
+      "r": "A thick, oily scalp that has had several treatments with no reaction."
+    },
+    "rows": [
+      [
+        "Preparation",
+        "One week with no colouring, straightening or harsh anti-dandruff shampoo",
+        "One week with no colouring or straightening",
+        "No colouring in the week of the treatment"
+      ],
+      [
+        "Patch test",
+        "For the tonic, 48 hours before (or the manufacturer's time, if longer), behind the ear",
+        "For the tonic at the first treatment",
+        "Only when you change the tonic"
+      ],
+      [
+        "First treatment",
+        "The lowest setting your training allows",
+        "The manufacturer's lower end",
+        "The manufacturer's lower end"
+      ],
+      [
+        "When to increase",
+        "Only after 2 calm treatments",
+        "After a calm treatment, by one step",
+        "Within the manufacturer's range"
+      ],
+      [
+        "End point",
+        "Light pink",
+        "Even pink",
+        "Even pink"
+      ],
+      [
+        "Interval between treatments",
+        "4–6 weeks",
+        "4 weeks",
+        "3–4 weeks"
+      ],
+      [
+        "Sun afterwards",
+        "A hat for two weeks, especially where hair is thin",
+        "A hat for one week",
+        "A hat for a few days"
+      ],
+      [
+        "Washing the hair afterwards",
+        "Per the manufacturer, and not before 24 hours",
+        "Per the manufacturer, and not before 24 hours",
+        "Per the manufacturer, and not before 24 hours"
+      ]
+    ],
+    "why": "<b>Why no hair washing for a day:</b> the channels in the scalp are open, and shampoo, hot water and rubbing carry substances and bacteria into them. In the studies on scalp treatments with needles, they waited 24 hours. The settings always follow the manufacturer and your training."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Prerequisites (required)",
+        "Certification: a certificate from a recognised microneedling course and a certificate for the specific device, kept in the business file. A device with valid medical device registration, used only within its intended uses and limits. A sterile, single-use cartridge for every client, opened in front of her and thrown straight into the sharps bin. Professional liability insurance that names this treatment. Full details in the screening (11.1)."
+      ],
+      [
+        "On the day of the treatment",
+        "She arrives with hair washed the evening before, with no gel, spray or oil."
+      ],
+      [
+        "An important question",
+        "When the thinning started, whether it was gradual or sudden, and whether she has been checked by a doctor."
+      ]
+    ],
+    "why": "<b>Why hair washed the evening before:</b> styling products leave a film that holds dirt and oil. A clean scalp takes antiseptic better."
+  },
+  "equipment": [
+    "A registered microneedling pen, with a sterile, single-use [[cartridge]]",
+    "A sterile [[scalp tonic]] labelled for use with needles",
+    "A tail comb, clips for sectioning the hair",
+    "Skin antiseptic, sterile gauze",
+    "Gloves, a gown",
+    "[[sharps bin]]"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "photo-consent",
+    "needles"
+  ],
+  "steps": [
+    {
+      "title": "Prerequisites, forms and consent",
+      "text": "Before the client comes in, check your certificates, your insurance and the sterile cartridge on the tray. The client fills in the {{form:general}} and the {{form:needles}}. Go through the \"when not to treat\" list together, and she signs the {{form:treatment-consent}}. Take a \"before\" photo in the same lighting at every treatment, after the {{form:photo-consent}}. In the photos: the centre parting and both sides, from above, in the same lighting. Ask directly about pregnancy and breastfeeding.",
+      "why": "<b>Why every time:</b> medicines, pregnancy and the state of the skin change between treatments. What was true last month is not necessarily true today.",
+      "check": "All the prerequisites are in place, the form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "One prerequisite is missing, there is a sign from the \"when not to treat\" list, or she is pregnant or breastfeeding: do not treat."
+    },
+    {
+      "title": "Checking the scalp",
+      "text": "Section the hair into partings and check: scaling, redness, sores, bald patches and moles. Ask when the thinning started and how.",
+      "why": "<b>Why:</b> this is where you find the signs that need a doctor's check. A scalp that is red, peeling or has a round bald patch does not have needles.",
+      "check": "A calm scalp, with even, gradual thinning.",
+      "stop": "A bald patch, inflammation, sores or sudden hair loss: stop and refer for a check."
+    },
+    {
+      "title": "Setting up a sterile work area",
+      "text": "Wash your hands and put on a gown and gloves. Open the sterile cartridge in front of the client, and write the [[batch number]] in her file.",
+      "why": "<b>Why in front of her:</b> she sees that the packaging is sealed and new, and you can prove afterwards which cartridge was used on her.",
+      "check": "The packaging is intact, sealed and in date. The number is recorded.",
+      "stop": "Packaging that is open, torn or out of date: do not use it."
+    },
+    {
+      "title": "Sectioning and antisepsis",
+      "text": "Section the hair into partings at equal spacing across the thinning area. Apply antiseptic to the exposed scalp in each parting in two passes, and wait for it to dry. No numbing cream.",
+      "why": "<b>Why partings:</b> this is the only way the pen touches the scalp and not the hair, and the whole area gets even work.",
+      "check": "The partings are straight and the scalp in them is dry and cleansed with antiseptic.",
+      "stop": "There is a sore or lesion in a parting: skip it."
+    },
+    {
+      "title": "Tonic and working along the partings",
+      "text": "Apply a sterile [[scalp tonic]] along the parting, and move the pen in straight lines along it, following the manufacturer's settings and your training. Lift the pen at the end of each parting. If the pen catches in the hair, stop and sort it out.",
+      "why": "<b>Why not over the hair:</b> hair that winds around the needles is pulled from the root and hurts, and it also contaminates the cartridge.",
+      "check": "The scalp in the partings is pink and even.",
+      "stop": "Flowing blood, sharp pain or hair caught: stop and check."
+    },
+    {
+      "title": "The end point",
+      "text": "Look at the skin after every pass. What you are looking for: even pink in the partings, with no flowing blood. Reach it and stop, even if there is time left.",
+      "why": "<b>Why stop in time:</b> another pass adds no result, only more injury. Flowing blood, an area turning white or sharp pain are signs that you have gone past the cosmetic limit.",
+      "check": "The redness is even over the whole area, with no flowing blood and no white areas.",
+      "stop": "An area turning white, bruising that spreads, bleeding that does not stop with light pressure, or sharp pain: stop at once."
+    },
+    {
+      "title": "Finishing without washing",
+      "text": "Apply a last layer of the tonic, without massaging. Do not wash the hair and do not blow-dry with hot air.",
+      "why": "<b>Why no massage:</b> rubbing over open channels irritates and carries bacteria in from the hair.",
+      "check": "The scalp is calm, and the client knows when she may wash her hair."
+    },
+    {
+      "title": "Protection, waste and records",
+      "text": "Mineral sunscreen following the manufacturer's instructions. The cartridge goes straight into the [[sharps bin]], and the pen is cleaned and disinfected per the manufacturer. Record in the file: batch number, areas, the end point and the skin's reaction, and explain the home instructions to the client (11.8).",
+      "why": "<b>Why keep records:</b> at the next treatment you will know where to carry on from, and if there is a reaction or a complaint, your records protect you.",
+      "check": "The client leaves with sunscreen on, the instructions in writing, and the file complete."
+    }
+  ],
+  "mistakes": [
+    [
+      "Treating any hair loss",
+      "Hair loss that is sudden, patchy or with inflammation: a check first."
+    ],
+    [
+      "Putting in minoxidil that the client brought",
+      "A medicine does not go into the treatment. Only a cosmetic [[scalp tonic]] labelled for needles."
+    ],
+    [
+      "Working through the hair",
+      "Section into partings, and work on the exposed scalp."
+    ],
+    [
+      "Washing the hair that evening",
+      "Not before 24 hours, and per the manufacturer."
+    ],
+    [
+      "Promising new hair",
+      "Present the treatment as scalp care, and explain that thinning has causes only a doctor can diagnose."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This is care for your scalp, not a medicine for hair loss. If the hair loss is sudden or itchy, see a doctor first.\""
+    ],
+    [
+      "During",
+      "\"I am working parting by parting. If anything catches in your hair, tell me.\""
+    ],
+    [
+      "After",
+      "\"No hair washing until tomorrow, no tight hat and no gym. No colouring for a week.\""
+    ]
+  ],
+  "after": {
+    "items": [
+      "24 hours with no hair washing, per the manufacturer",
+      "24 hours with no sweating, gym, sauna or swimming pool",
+      "One week with no colouring, straightening or chemical treatment",
+      "A hat in direct sun",
+      "Do not scratch or comb hard over the area",
+      "To be expected: light redness and a feeling of warmth for one day"
+    ],
+    "why": "<b>Why:</b> in the studies on scalp treatments with needles, the rare complications were infection, an abscess and even a scar where hair does not grow. Cleanliness and rest in the first day reduce that risk."
+  },
+  "doctor": "Refer to a doctor before any treatment: hair loss that is sudden, in round patches, after giving birth or an illness, or with itching, pain, inflamed scaling or redness. After treatment: spreading redness, pus, pain or a lump that is getting worse, or an area where the hair stops growing.",
+  "series": {
+    "cards": [
+      [
+        "Course",
+        "Treatments about 4 weeks apart over a few months, per the manufacturer and your training. Judge from the photos."
+      ],
+      [
+        "Records you must keep",
+        "The [[batch number]] of the cartridge and the tonic, the areas of thinning, the end point, and photos from above in the same lighting."
+      ]
+    ],
+    "why": "<b>Why a few months:</b> the hair growth cycle is long. A change, if there is one, shows only after months."
+  },
+  "tip": "UK prerequisites: England plans to bring this procedure into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Before you offer it, see Working in England (1.23) at the front of the book. UK note: keep needle depth under 1.5 mm; needling combined with RF is expected to need medical oversight under England's proposals. Ask how the thinning started before you even look. \"Suddenly\" and \"all at once\" are the words that tell you to stop and refer. \"Slowly, for a few years now\" is the answer you can start working with.",
+  "glossary": [
+    [
+      "scalp tonic",
+      "A cosmetic product for the scalp, for example with peptides and amino acids. Not a medicine. Products for hair loss such as minoxidil are medicines."
+    ],
+    [
+      "certification",
+      "A certificate from a recognised course in the treatment and in the specific device. Keep a copy in the business file."
+    ],
+    [
+      "medical device registration",
+      "Official registration of a device as a medical device. A registered device comes with intended uses and limits of use, and you work only within them."
+    ],
+    [
+      "cartridge",
+      "The single-use part of the pen that holds the needles. Sterile, for one client only, and thrown straight into sharps waste."
+    ],
+    [
+      "sharps bin",
+      "A rigid, closed container for used needles, cartridges and tips, so that nobody gets a needlestick injury."
+    ],
+    [
+      "batch number",
+      "The production number printed on the packaging. Record it in the file, so that if there is a problem with a batch, you know who received it."
+    ],
+    [
+      "microneedling",
+      "A treatment in which a pen with tiny needles makes controlled microscopic holes in the skin. The skin responds with a healing process that renews it."
+    ],
+    [
+      "herpes",
+      "A cold sore on the lip. The virus lies dormant in the skin and can wake up after needles, heat or a peel."
+    ],
+    [
+      "keloids",
+      "Scars that grow beyond the edge of the wound and stand out. A client who is prone to them does not have treatments that injure the skin."
+    ]
+  ],
+  "sources": [
+    "Systematic review: microneedling for hair loss (PMC8776974)",
+    "A review of mesotherapy treatments for hair: products for hair loss are medicines (PMC13323846)",
+    "FDA: information on microneedling devices, risks and clients who are not suitable (fda.gov)",
+    "Toronto Public Health hygiene guidance for microneedling (BodySafe)",
+    "Instructions for use from a microneedling pen manufacturer for the European market, the non-medical version",
+    "Ministry of Health uniform specification for cosmetic treatment businesses (Israel, licensing item 1.4a, 2021): hygiene in skin penetration"
+  ],
+  "reviewed": null
+}

@@ -1,0 +1,279 @@
+{
+  "id": "04-15-clay-probiotic-oily",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.15",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Clay and probiotics to balance oily skin",
+  "subtitle": "Oily, congested skin, with a very oily T-zone and less oily cheeks. Absorbent clay in the centre of the face, and a mask with prebiotics and probiotics on the cheeks, so you do not dry out what does not need it.",
+  "tags": [
+    "Depth: skin surface only",
+    "50 minutes",
+    "Oily and combination skin",
+    "Every 3–4 weeks"
+  ],
+  "purpose": "To reduce oil and blockages in the centre of the face, and keep the cheeks calm and balanced.",
+  "glance": [
+    [
+      "Time",
+      "50 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Oily and combination, not sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "what": {
+    "text": "In oily skin, the T-zone produces the most oil, and the cheeks often less. Clay absorbs oil and clears pores, but on normal cheeks it is drying. So you divide the face: clay in the centre, and on the cheeks a mask with [[prebiotics and probiotics]], ingredients that support the skin's [[microbiome]]. This is a short version of 4.18.",
+    "why": "<b>Why not clay everywhere:</b> skin that is dried out sometimes reacts with more oil and more irritation. When each area gets what it needs, the skin stays balanced and does not feel tight."
+  },
+  "suits": [
+    "Oily skin with visible pores and a shiny T-zone",
+    "Combination skin: an oily T-zone and normal cheeks",
+    "Small blockages without many spots",
+    "A client who feels her oily skin is also tight after cleansing"
+  ],
+  "contra": {
+    "items": [
+      "Many inflamed spots: work following 4.2 or 4.3",
+      "Deep lumps or scarring: refer to a dermatologist",
+      "An active herpes sore, infection, open wound or sunburn: postpone",
+      "Isotretinoin tablets for acne now or in the last six months: comfort treatment only, following 4.5"
+    ],
+    "why": "<b>Why:</b> inflamed spots need a calming treatment, not a deep cleanse, and severe acne needs a doctor.",
+    "adapt": [
+      "Prescription acne cream or gel: no exfoliation and no extractions, following 4.4",
+      "Darker skin (Fitzpatrick IV–VI): the stricter column",
+      "Pregnancy and breastfeeding: allowed in the stricter column, with no acids and no devices"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group using the [[Fitzpatrick scale]] and how oily the cheeks are. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), dry or irritated cheeks, pregnancy and breastfeeding.",
+      "m": "Fitzpatrick I–III, an oily T-zone and normal cheeks.",
+      "r": "Very oily skin over the whole face, thick, with no sensitivity."
+    },
+    "rows": [
+      [
+        "Warmth",
+        "Lukewarm towel",
+        "Steam from a distance, briefly",
+        "Steam as needed"
+      ],
+      [
+        "Exfoliation",
+        "Gentle enzyme",
+        "Enzyme",
+        "Enzyme or cosmetic salicylic gel"
+      ],
+      [
+        "Extractions",
+        "Up to 5 minutes",
+        "Up to 10 minutes",
+        "Up to 15 minutes"
+      ],
+      [
+        "Clay",
+        "Nose, forehead and chin only, a short time",
+        "T-zone",
+        "T-zone and oily areas of the cheeks"
+      ],
+      [
+        "Probiotic mask",
+        "Everywhere else, including cheeks and neck",
+        "Cheeks and neck",
+        "Cheeks and neck"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "3–4 weeks",
+        "3 weeks"
+      ]
+    ],
+    "why": "<b>Why short clay in the stricter column:</b> darker skin that is dried out and irritated is prone to marks ([[PIH]]). It is enough to absorb the oil, not to dry the skin."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her to come without heavy make-up and to tell you what she uses morning and evening."
+      ],
+      [
+        "Before you start",
+        "The consultation form. Ask about products with alcohol, home exfoliation and how often she cleanses."
+      ]
+    ],
+    "why": "<b>Why how often she cleanses:</b> many clients with oily skin cleanse three or four times a day, and so irritate the skin."
+  },
+  "equipment": [
+    "Gentle gel cleanser, oil cleanser",
+    "Enzyme exfoliant",
+    "Softening gel, gloves, gauze, skin antiseptic",
+    "Clay mask (kaolin or bentonite), water mist",
+    "Mask with prebiotics and probiotics, two brushes",
+    "Niacinamide serum, light moisturising gel, light sunscreen SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and zone mapping",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}, and you complete the {{form:skin-assessment}}. Press blotting paper on the forehead, nose, chin and cheeks, and mark where it is oiliest.",
+      "why": "<b>Why blotting paper:</b> it is hard to tell by eye. The paper shows exactly where the oil is, and that sets the edge of the clay.",
+      "check": "You have a map of the oily area and the normal area.",
+      "stop": "Many inflamed spots: switch to 4.2 or 4.3."
+    },
+    {
+      "title": "Double cleanse",
+      "text": "An oil cleanser, then a gentle gel cleanser. Remove with damp pads.",
+      "why": "<b>Why oil:</b> oil dissolves oil. It does not add oil to the skin, because the second cleanse removes it.",
+      "check": "The skin is clean and not tight."
+    },
+    {
+      "title": "Exfoliation and softening",
+      "text": "Enzyme exfoliant as in the table, then softening gel on the blockages and warmth as in the table.",
+      "why": "<b>Why an enzyme:</b> it removes dead cells with no friction, and gets the blockages ready for extraction.",
+      "check": "The skin is smooth, with no redness.",
+      "stop": "Burning: remove at once."
+    },
+    {
+      "title": "Extractions",
+      "text": "Gentle extractions with gauze, only ripe blockages, up to 2 attempts. Then antiseptic.",
+      "why": "<b>Why:</b> blocked pores are part of oily skin. Remove what is ripe and leave the rest.",
+      "check": "The blockages came out easily.",
+      "stop": "Blood or pain: leave it."
+    },
+    {
+      "title": "Two masks",
+      "text": "Clay with one brush on the T-zone, following the map. The probiotic mask with a second brush on the cheeks and neck. Mist the clay with water if it dries quickly, and remove it when it starts to dry.",
+      "why": "<b>Why two brushes:</b> so the clay does not reach the cheeks. And misting stops the clay drawing too much water from the skin.",
+      "check": "The edge between the masks matches the map.",
+      "stop": "Stinging or itching: remove the mask from that area."
+    },
+    {
+      "title": "Short massage",
+      "text": "After removing the masks, a light massage for a few minutes with a light gel or serum, not an oil.",
+      "why": "<b>Why short and light:</b> massage brings blood to the surface and relaxes, but after extractions you do not massage hard, so you do not irritate the open pores.",
+      "check": "The client is relaxed.",
+      "stop": "Redness: stop."
+    },
+    {
+      "title": "Finish and home routine",
+      "text": "Niacinamide serum, light moisturising gel and light sunscreen. At home: cleanse twice a day and no more, niacinamide, moisturising gel, clay once a week on the T-zone only.",
+      "why": "<b>Why niacinamide:</b> it helps balance oil, calms and strengthens the skin barrier, and is well tolerated.",
+      "check": "She knows not to cleanse more than twice a day."
+    }
+  ],
+  "after": {
+    "items": [
+      "Cleanse twice a day, no more",
+      "No toner with alcohol",
+      "Clay at home on the T-zone only, once a week",
+      "No heavy make-up until the evening",
+      "Light sunscreen every morning"
+    ],
+    "why": "<b>Why no more than twice:</b> over-cleansing strips the protective oils, and the skin reacts with irritation and more oil."
+  },
+  "doctor": "Refer to a dermatologist when there are deep lumps ([[cysts]]), scarring, or very oily skin that has appeared suddenly together with acne, irregular periods or excess hair. Suspected infection after the treatment: refer.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 3–4 weeks. If there are many blockages, start with the extended version (4.18)."
+      ],
+      [
+        "Records you must keep",
+        "The oil map, where the edge between the masks ran, and what changed from treatment to treatment."
+      ]
+    ],
+    "why": "<b>Why record the edge:</b> as the skin becomes balanced, the clay area gets smaller. That is the sign the treatment is working."
+  },
+  "tip": "Give her the blotting paper to take home. When she checks for herself in a month and sees less oil on the paper, she understands that the routine works better than any explanation from you.",
+  "glossary": [
+    [
+      "prebiotics and probiotics",
+      "Ingredients that feed, or contain parts of, good bacteria, and support the balance of the bacteria living on the skin."
+    ],
+    [
+      "microbiome",
+      "All the bacteria and other micro-organisms that live naturally on the skin. When they are balanced, the skin is calmer."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation."
+    ],
+    [
+      "cysts",
+      "Painful, deep lumps in severe acne. They are for a dermatologist to treat."
+    ]
+  ],
+  "mistakes": [
+    [
+      "Clay over the whole face",
+      "Clay following the map, probiotics on the rest."
+    ],
+    [
+      "Leaving clay on until it cracks",
+      "Mist it, and remove it when it starts to dry."
+    ],
+    [
+      "Recommending a drying toner",
+      "No alcohol."
+    ],
+    [
+      "Skipping moisture because the skin is oily",
+      "A light moisturising gel."
+    ],
+    [
+      "The same brush for both masks",
+      "Two brushes."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Your skin is oily in the centre and less so on the cheeks. We will put clay only where it is needed, and on the cheeks something that balances and does not dry.\""
+    ],
+    [
+      "During",
+      "\"I am misting the clay so it does not dry out too much. That is on purpose.\""
+    ],
+    [
+      "After",
+      "\"Cleanse twice a day, no more. And clay at home only on your nose, forehead and chin.\""
+    ]
+  ],
+  "sources": [
+    "DermNet: oily skin and acne",
+    "Training manuals from professional skincare companies: zoned masks, clay and probiotics (background research, no wording copied)",
+    "Professional literature on oily skin and over-cleansing"
+  ],
+  "reviewed": null
+}

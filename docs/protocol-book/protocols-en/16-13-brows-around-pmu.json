@@ -1,0 +1,269 @@
+{
+  "id": "16-13-brows-around-pmu",
+  "chapter": 16,
+  "chapterTitle": "Threading and brows",
+  "number": "16.13",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Brows around permanent make-up",
+  "subtitle": "A client with permanent make-up on her brows: treat only once the skin has fully healed, remove hair only outside the pigment, and no chemical products on fresh pigment.",
+  "tags": [
+    "Depth: skin surface and follicle",
+    "15 minutes",
+    "Everyone, after full healing",
+    "When the hair grows back"
+  ],
+  "what": {
+    "text": "[[permanent make-up]] on the brows is pigment implanted into the skin with needles. After every session the skin must heal completely. Once it has healed, you can tidy the hairs outside the drawn brow, gently and without damaging the pigment. Tint, henna and lamination on the brow: only once the skin has fully healed, and following what her permanent make-up artist told her.",
+    "why": "<b>Why it works:</b> skin that has been needled is wounded skin until it closes. Wax, thread or a chemical product on that skin opens it again, lets bacteria in, and can lift pigment out or change its colour."
+  },
+  "suits": [
+    "A client with permanent make-up on her brows that has fully healed",
+    "A client who wants to keep a clean line around the drawn brow",
+    "All skin types"
+  ],
+  "contra": {
+    "items": [
+      "Permanent make-up that has not yet healed: there is a scab, flaking, redness or tenderness. Do not touch the area, not even with tweezers",
+      "A top-up session for the permanent make-up booked in the next few days: do not treat before it, so the skin is not irritated",
+      "Redness, swelling, pus or bumps inside the permanent make-up: do not treat, and refer her to a doctor",
+      "A rash, wound or infection in the area: no"
+    ],
+    "why": "<b>Why:</b> the skin over fresh pigment is still open. Every pull or chemical product on it raises the risk of infection and of damage to the colour. And a reaction inside the pigment, such as bumps or swelling, may be a reaction to the pigment itself that needs a diagnosis.",
+    "adapt": [
+      "It is not clear when the last session was: do not treat today",
+      "Wax near the permanent make-up: hard wax only, and only outside the pigment. Inside it or right next to it, tweezers only",
+      "Tint, henna or lamination: only after full healing and in line with what the permanent make-up artist told the client, and not during pregnancy or breastfeeding. All the rules of 16.7 to 16.10 apply here as well"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group from the [[Fitzpatrick scale]], the {{form:brows-lashes}} and, above all, how long it has been since the last permanent make-up session.",
+    "who": {
+      "s": "Permanent make-up that healed recently, darker skin prone to marks, sensitive skin.",
+      "m": "Older permanent make-up that healed long ago, skin with no sensitivity.",
+      "r": "Old, faded permanent make-up, a regular client with no reaction."
+    },
+    "rows": [
+      [
+        "Method in and around the pigment",
+        "Tweezers only",
+        "Tweezers",
+        "Tweezers"
+      ],
+      [
+        "Method well away from the pigment",
+        "Tweezers or thread",
+        "Thread or hard wax",
+        "According to the hair"
+      ],
+      [
+        "Chemical products on the brow",
+        "Not during this period",
+        "After full healing and a patch test",
+        "After full healing and a patch test"
+      ],
+      [
+        "Passes over the same spot",
+        "Once",
+        "Once",
+        "Up to twice outside the pigment"
+      ],
+      [
+        "Cooling afterwards",
+        "A cool compress",
+        "A short compress",
+        "As needed"
+      ],
+      [
+        "Sun afterwards",
+        "No direct sun, and sunscreen",
+        "Sunscreen",
+        "Sunscreen"
+      ]
+    ],
+    "why": "<b>Why:</b> pigment that healed recently is still sensitive to irritation and to the sun. Repeated irritation can make the pigment come out patchy and, on darker skin, leave a dark mark ([[PIH]]) around it as well."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask when her last permanent make-up session was, and when the next top-up is."
+      ],
+      [
+        "In the chair",
+        "Look at the skin in good light: scab, flaking, redness or bumps."
+      ]
+    ],
+    "why": "<b>Why ask about the next top-up:</b> if it is only a few days away, it is better not to irritate the skin now. The permanent make-up artist will be working on calm skin."
+  },
+  "equipment": [
+    "[[slanted tweezers]] after [[high-level disinfection]]",
+    "New thread, or [[hard wax]] with a new spatula for every dip, for areas well away from the pigment",
+    "A gentle [[skin antiseptic]] and pads",
+    "Disposable brow brush",
+    "Magnifying lamp",
+    "A cool compress",
+    "A mirror"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "brows-lashes",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}}, the {{form:brows-lashes}} and the {{form:treatment-consent}}. Ask when her last session was and what her permanent make-up artist told her.",
+      "why": "<b>Why ask what she was told:</b> the permanent make-up artist knows which pigment she used and what the skin has been through. You respect her instructions instead of guessing.",
+      "check": "The last session was long enough ago and the skin has healed.",
+      "stop": "There is a scab, flaking or redness, or she does not know when it was: do not treat today."
+    },
+    {
+      "title": "Checking the skin",
+      "text": "Look at the brow in good light and under magnification. Look for bumps, swelling or redness inside the pigment.",
+      "why": "<b>Why look for bumps:</b> a reaction to pigment can appear months or even years later. It is not your job to treat it, only to spot it and refer her.",
+      "check": "The skin is intact and calm.",
+      "stop": "Bumps or swelling inside the pigment: do not treat, and refer her to a doctor."
+    },
+    {
+      "title": "Marking what comes off",
+      "text": "Brush the brows and mark the hairs outside the drawn brow. Whatever is inside the pigment stays, unless she wants otherwise.",
+      "why": "<b>Why leave the hairs inside the pigment:</b> natural hairs over the drawing are what make it look real.",
+      "check": "You both know what comes off."
+    },
+    {
+      "title": "Gentle removal",
+      "text": "Apply antiseptic. Near the pigment: tweezers only, with the skin held taut. Well away from it: following the table.",
+      "why": "<b>Why tweezers near the pigment:</b> wax and thread pull and rub the skin. Tweezers touch only the hair.",
+      "check": "The hairs are off and the pigment is undamaged.",
+      "stop": "Blood or strong redness in the pigment area: stop and cool."
+    },
+    {
+      "title": "Mirror and finish",
+      "text": "Mirror, a cool compress following the table, and records.",
+      "why": "<b>Why record the date of the permanent make-up:</b> next time you know at once whether you may treat.",
+      "check": "She is happy and the records are complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "24 hours with no sauna, no swimming pool and no direct sun",
+      "Sunscreen on the brows when going out in the sun",
+      "No scratching",
+      "Do not book tint, henna or lamination without first checking that the skin has fully healed"
+    ],
+    "why": "<b>Why sunscreen:</b> the sun fades pigment and can change its shade. After a treatment the skin is more sensitive."
+  },
+  "doctor": "Refer her to her GP if there are: bumps, swelling or redness inside the permanent make-up, even months after it was done. Pus, local heat or pain that is getting worse. An itchy rash in the shape of the drawn brow.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "When the hair grows back, and only when the skin has fully healed from the last session."
+      ],
+      [
+        "Records you must keep",
+        "Date of the last permanent make-up session, the state of the skin, what was removed, any reaction."
+      ]
+    ],
+    "why": "<b>Why the session date:</b> it is the first fact that decides whether you treat today."
+  },
+  "tip": "UK note: the permanent make-up itself is not part of this protocol. In England, semi-permanent make-up needs registration with the local council where the council has adopted those rules. Questions about the pigment go to the practitioner who did it. Build links with the permanent make-up artists in your area. When you know which pigment and which method they use, it is easy to agree with the client when she comes to you and when she goes to them.",
+  "glossary": [
+    [
+      "permanent make-up",
+      "Pigment implanted into the skin with needles to draw a brow or a line. After every session the skin must heal completely before any treatment in the area."
+    ],
+    [
+      "slanted tweezers",
+      "Tweezers with a tip cut at an angle. They grip a single hair close to the root."
+    ],
+    [
+      "high-level disinfection",
+      "The disinfection that the hygiene specification requires for tools that touch skin that may not be intact, such as tweezers. By heat or by a product, following the manufacturer. A tool that has touched blood goes for sterilisation."
+    ],
+    [
+      "hard wax",
+      "Wax that hardens on the hair and is pulled off without a strip. It grips the hair more than the skin, so it suits small areas such as the brows."
+    ],
+    [
+      "skin antiseptic",
+      "An antiseptic applied to the skin before hair removal and left to dry. That gives it time to work, as the hygiene specification requires."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest and burns quickly, type VI the darkest. The darker the skin, the more easily irritation leaves a mark."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a cut, a burn or a strong pull. Common on darker skin and can last for months."
+    ]
+  ],
+  "purpose": "To tidy the hair around permanent make-up without damaging the pigment and without irritating skin that is still healing.",
+  "sources": [
+    "Clinical review of reactions to tattoos and permanent make-up",
+    "US Food and Drug Administration, safety page on eye-area cosmetics: lash and brow tints and eye injuries, extensions and adhesives (do not work on fresh permanent make-up in the eye area)",
+    "California cosmetology board guidance on lash lifting and lamination: patch test, contact lenses, eyewash, products for eye use only",
+    "Ministry of Health uniform specification for businesses offering non-medical body treatments (Israel, item 1.4a): single-use thread, disinfecting tools, skin antisepsis before hair removal"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "15 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface and follicle"
+    ],
+    [
+      "Skin types",
+      "All, after full healing"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Yes"
+    ],
+    [
+      "Frequency",
+      "When the hair grows back"
+    ],
+    [
+      "Level",
+      "Intermediate"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Treating when she \"roughly\" remembers when she had it done",
+      "Not clear: not today."
+    ],
+    [
+      "Wax right up against the pigment",
+      "Tweezers near the pigment, wax only well away from it."
+    ],
+    [
+      "Removing hairs inside the drawing",
+      "They are what make it look natural."
+    ],
+    [
+      "Tint on permanent make-up that is still healing",
+      "Only after full healing and a patch test."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"When did you last have your permanent make-up done, and what were you told not to do?\""
+    ],
+    [
+      "During",
+      "\"Near the drawing I only use tweezers, so it does not get damaged.\""
+    ],
+    [
+      "After",
+      "\"In the sun, put sunscreen on your brows too. It keeps their colour.\""
+    ]
+  ]
+}

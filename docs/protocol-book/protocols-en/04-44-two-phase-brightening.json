@@ -1,0 +1,277 @@
+{
+  "id": "04-44-two-phase-brightening",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.44",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Two-phase brightening programme: salon and home",
+  "subtitle": "For stubborn pigmentation on skin that is not sensitive: a professional brightening mask in the salon, followed by weeks of a home brightening cream following a written plan.",
+  "tags": [
+    "Depth: skin surface only",
+    "60 minutes plus follow-up",
+    "Stubborn pigmentation, non-sensitive skin",
+    "Once a season"
+  ],
+  "purpose": "To lighten pigmentation that has not responded to gentle treatments, in one programme that starts in the salon and continues at home, with close preparation and follow-up.",
+  "what": {
+    "text": "The programme has two phases. In the first phase you apply a professional brightening mask in the salon that contains brighteners and exfoliating ingredients. Following the manufacturer's instructions, it stays on the skin for a number of hours set by skin type, and the client washes it off at home. In the second phase the client applies a home brightening cream for several weeks, following a plan she has had from you. Gentle [[peeling]] is expected in the first few days.",
+    "why": "<b>Why it works:</b> stubborn pigmentation does not lighten from one treatment. The mask in the salon gives a strong push, and the cream at home keeps slowing pigment production every day for weeks. This combination only works when the preparation is right, the sun protection is complete, and the client keeps it up at home."
+  },
+  "suits": [
+    "Stubborn sun spots or [[PIH]] that did not improve with a gentle brightening course",
+    "Normal, combination or oily skin that tolerates active ingredients",
+    "A client who can commit to weeks of a home routine and full protection",
+    "Fair to medium skin ([[Fitzpatrick scale]] I–III). Darker skin only following the stricter column and the manufacturer's instructions"
+  ],
+  "contra": {
+    "items": [
+      "Do not treat sensitive skin, rosacea, a damaged barrier or active eczema",
+      "Do not treat a client taking isotretinoin (e.g. Roaccutane) tablets now or in the last six months",
+      "Pregnancy and breastfeeding: no. An exfoliating mask that stays on the skin for hours and a brightening cream for weeks are not suitable in pregnancy and breastfeeding. Offer 13.16",
+      "A spot that is changing, bleeding or irregular: do not treat it, and refer to a doctor",
+      "Sunburn in the last two weeks, a tan, infection, an open wound or an active herpes sore: postpone",
+      "A client who cannot avoid the sun in the coming weeks (a holiday, outdoor work): postpone to another season"
+    ],
+    "why": "<b>Why so many conditions:</b> the mask stays on the skin for hours, and the cream carries on for weeks. If the skin is not suitable or the client is in the sun, the result can be a mark darker than the one we started with.",
+    "adapt": [
+      "Melasma: not in this programme. Switch to 4.38",
+      "Darker skin: follow the stricter column and the manufacturer's timing table"
+    ]
+  },
+  "adjust": {
+    "intro": "In this programme the difference between the columns is large, because the mask stays on the skin for hours. Decide the group using the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), skin that has reacted to active ingredients in the past, a first programme.",
+      "m": "Fair to medium skin (Fitzpatrick II–III) that has had brightening treatments with you with no reaction.",
+      "r": "Fair, thick skin that has already been through the programme once with no unusual reaction."
+    },
+    "rows": [
+      [
+        "Preparation beforehand",
+        "Two weeks",
+        "One to two weeks",
+        "One week"
+      ],
+      [
+        "Tolerance test",
+        "A week before, for every product",
+        "At least 48 hours before (or the manufacturer's time, if longer)",
+        "At least 48 hours before (or the manufacturer's time, if longer)"
+      ],
+      [
+        "Mask time on the skin",
+        "The shortest time in the manufacturer's table",
+        "Following the manufacturer's table for the skin type",
+        "Following the manufacturer's table"
+      ],
+      [
+        "Home cream",
+        "A gradual start, every other evening",
+        "Following the manufacturer",
+        "Following the manufacturer"
+      ],
+      [
+        "Follow-up visit",
+        "After a week, and again after a month",
+        "After one to two weeks",
+        "After two weeks"
+      ],
+      [
+        "Season",
+        "Winter only",
+        "Autumn or winter",
+        "Autumn to spring"
+      ]
+    ],
+    "why": "<b>Why:</b> on darker skin, a mask left on too long leaves a new mark that is hard to lighten. Always start with the shortest time in the manufacturer's table and increase it in the next programme."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Two weeks before",
+        "No new products. Sunscreen every morning. No laser or light treatments, and no sunburn."
+      ],
+      [
+        "A week before",
+        "Stop cosmetic retinol, acids and scrubs. She does not stop a product a doctor prescribed for her face on her own: she asks the doctor whether she can do the programme now. No facial waxing this week either."
+      ],
+      [
+        "On the day",
+        "No make-up. A before photo in the same lighting, and she has time to stay with you after the application."
+      ]
+    ],
+    "why": "<b>Why all the preparation:</b> retinol, acids and waxing thin the top layer. A mask that stays on such skin for hours penetrates too far and causes a burn or a mark."
+  },
+  "equipment": [
+    "Gentle cleanser and a degreasing preparation product following the manufacturer",
+    "Professional leave-on brightening mask",
+    "Barrier cream for the corners of the eyes, the nostrils and the lips",
+    "Brush, small bowl and disposable spatula",
+    "Home kit: gentle cleanser, home brightening cream, calming cream and tinted sunscreen",
+    "A written home plan sheet with dates",
+    "Camera and consistent lighting"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "photo-consent"
+  ],
+  "steps": [
+    {
+      "title": "Preparation visit",
+      "text": "One or two weeks before (following the table): the client fills in the {{form:general}}, you complete the {{form:skin-assessment}}, and do a tolerance test for every product on the jawline. Give her a preparation sheet (see 2.7).",
+      "why": "<b>Why a separate visit:</b> this is where you discover sensitivity, medication or a planned holiday before you commit to a programme that cannot be stopped halfway.",
+      "check": "No sensitivity in the test, and the client understands the preparation.",
+      "stop": "A reaction in the tolerance test, isotretinoin, or a sunny holiday coming up: do not start."
+    },
+    {
+      "title": "On the day: forms and photos",
+      "text": "The client signs the {{form:treatment-consent}} and the {{form:photo-consent}}. Check that the preparation was done: no retinol or acids, no waxing, no sunburn. Take photos.",
+      "why": "<b>Why ask again:</b> if the preparation was not done, the mask will be too strong. It is better to postpone by a week than to treat a burn.",
+      "check": "The preparation was done and the photos were taken.",
+      "stop": "The preparation was not done, or there is redness: postpone."
+    },
+    {
+      "title": "Cleansing, preparation and protection",
+      "text": "Gentle cleanser, then the preparation product following the manufacturer. A thin barrier cream at the corners of the eyes, the nostrils and the lips.",
+      "why": "<b>Why a preparation product:</b> oil on the skin makes the mask absorb unevenly, so some patches lighten and some do not.",
+      "illustration": "face-protect.svg",
+      "check": "The skin is clean and dry, and the sensitive areas are protected."
+    },
+    {
+      "title": "Applying the mask",
+      "text": "Apply an even layer with a brush over the whole face following the manufacturer's instructions, avoiding the eye area. Write down the time.",
+      "why": "<b>Why write down the time:</b> the time on the skin is what sets the strength. The client needs to know exactly when to wash it off.",
+      "illustration": "face-order.svg",
+      "check": "The layer is even and the time is recorded.",
+      "stop": "Strong burning or redness in the first few minutes: remove at once and rinse with cool water."
+    },
+    {
+      "title": "Observation before she leaves",
+      "text": "The client stays with you after the application for the time the manufacturer recommends. Check the skin and ask what she feels.",
+      "why": "<b>Why wait:</b> if the skin reacts strongly, it usually happens in this time. It is better for it to happen with you than on the way home.",
+      "check": "A mild, steady sensation, with no redness that is getting stronger.",
+      "stop": "Burning that gets stronger: wash off, calm the skin and record it."
+    },
+    {
+      "title": "Instructions for the home phase",
+      "text": "Give her the written sheet: what time to wash off and with what, what to apply in the first few days, when to start the brightening cream and how often, and when the follow-up visit is. It also says what to do if strong burning, swelling or blisters appear before the set time: wash off at once with lukewarm water and phone you. Go through the sheet with her line by line.",
+      "why": "<b>Why line by line:</b> half the result depends on the weeks at home. A client who did not understand the sheet will apply too much or stop too early.",
+      "check": "The client explains to you in her own words what she is doing tonight and tomorrow."
+    },
+    {
+      "title": "Follow-up visit",
+      "text": "Following the table: look at the skin, compare with the photos, check that the peeling has finished and that the client is applying correctly. Adjust how often she uses the home cream.",
+      "why": "<b>Why follow up:</b> it lets you catch irritation early, before it turns into a mark, and make sure the home routine is really happening.",
+      "check": "The skin is calm and the cream is being applied following the plan.",
+      "stop": "Persistent redness or a new dark mark: stop the cream and switch to calming (4.32)."
+    }
+  ],
+  "after": {
+    "items": [
+      "Wash off the mask at the set time, not later",
+      "If strong burning, swelling or blisters appear at home before the set time: wash off at once with lukewarm water and phone the salon",
+      "Gentle peeling in the first few days, up to about a week: do not peel it off, only calming cream",
+      "No retinol, acids or scrubs until the skin stops peeling",
+      "Tinted sunscreen every morning, a hat and shade, and reapply when outdoors",
+      "No sauna, strenuous exercise or direct sun in the first week",
+      "The home brightening cream exactly as the sheet says"
+    ],
+    "why": "<b>Why:</b> after the mask the skin is exposed and sensitive to sun and irritation, and that is exactly when new marks form."
+  },
+  "doctor": "Refer to a doctor if: there are blisters, crusting, discharge, or strong burning that does not go away. Swelling or a rash that is spreading. A new dark mark that appears after the programme and does not fade. A spot that is changing, bleeding or irregular.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "One programme a season, in the months without strong sun. Between programmes, gentle maintenance (4.41)."
+      ],
+      [
+        "Records you must keep",
+        "The preparation done, the tolerance test results, the time of application and of washing off, how the skin reacted, and photos in the same lighting, only with written consent."
+      ]
+    ],
+    "why": "<b>Why record times:</b> if the skin reacted, you will know exactly how long the mask was on it, and shorten it next time."
+  },
+  "tip": "Before you offer the programme, ask what she has in her diary in the coming weeks. A wedding, a beach holiday or outdoor work is a good reason to postpone. A client who is peeling on the day of her event will not come back.",
+  "glossary": [
+    [
+      "peeling",
+      "Fine flakes coming off the skin in the days after a treatment. It is part of the process, and you do not peel them off by hand."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest."
+    ]
+  ],
+  "sources": [
+    "Public guide from a professional skincare company to a two-phase brightening programme: preparation, mask time by skin type, 4–6 weeks of home cream, peeling on days 1–6, observation after application (background research, no wording copied)",
+    "Review of the treatment of pigmentation (PMC11840225)",
+    "American Academy of Dermatology (AAD): dark spots and sun protection"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "60 minutes plus follow-up"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Not sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No. Offer 13.16"
+    ],
+    [
+      "Frequency",
+      "Once a season"
+    ],
+    [
+      "Level",
+      "Experienced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Skipping the preparation visit",
+      "The tolerance test and the preparation sheet are part of the treatment."
+    ],
+    [
+      "Leaving the mask on \"a bit longer\" because the pigmentation is stubborn",
+      "Exactly following the manufacturer's table, and the shortest time in a first programme."
+    ],
+    [
+      "Giving a brightening cream without a written sheet",
+      "A sheet with dates and times, and you go through it together."
+    ],
+    [
+      "A programme before a beach holiday",
+      "Postpone to a season without sun."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This is a programme of several weeks, not a single treatment. The part in the salon is the start, and the part at home is what will do the brightening.\""
+    ],
+    [
+      "During",
+      "\"Stay with me a little longer after the application. If anything burns, tell me straight away.\""
+    ],
+    [
+      "After",
+      "\"Tonight, wash it off at the time I wrote down. For a few days your skin will peel a little, do not pick at it. And sunscreen every morning.\""
+    ]
+  ]
+}

@@ -1,0 +1,280 @@
+{
+  "id": "12-05-gua-sha",
+  "chapter": 12,
+  "chapterTitle": "Facial massage techniques",
+  "number": "12.5",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Gua sha for contouring and drainage",
+  "subtitle": "A stone or flat tool glided over the skin, with light pressure and plenty of oil. For puffiness and the jawline. On the face you work far more gently than with gua sha on the body.",
+  "tags": [
+    "Depth: touch on the skin",
+    "20–30 minutes",
+    "All skin types",
+    "Course: 4–6 treatments"
+  ],
+  "what": {
+    "text": "In Chinese tradition, [[gua sha]] means scraping the body with a tool. On the face a gentle version is used: a smooth, flat tool glides over a layer of oil, almost lying on the skin, from the centre outwards and down to the neck.",
+    "why": "<b>What is known:</b> there are few studies of gua sha on the face, and a 2023 review says there is not enough evidence for anti-ageing claims. What you can say: less puffiness and a fresh look for a short time."
+  },
+  "suits": [
+    "A puffy face and a jawline she wants to define",
+    "Sensitive skin, because the tool works with light pressure and plenty of slip",
+    "A client who wants to learn a safe home routine",
+    "Pregnancy and breastfeeding, in the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "Infection, an open wound, a rash, an active cold sore (herpes), inflamed acne or rosacea in a flare in the area: do not use the tool",
+      "A temperature, an acute illness or new swelling with no clear cause: postpone and refer her to be checked",
+      "An injection by a doctor in the area in the last few weeks, or facial surgery in the last few months: do not work on the area",
+      "Anticoagulants, a tendency to bruise or fragile capillaries: no gua sha, move to manual drainage (12.1)",
+      "A mole or spot that has changed: do not work over it, and refer her to a doctor"
+    ],
+    "why": "<b>Why:</b> massage adds pressure, warmth and blood flow. With an infection it spreads bacteria, after an injection it can move the product, and with unexplained swelling it hides a problem that needs checking. The pressure of a tool on the face can cause [[petechiae]] and bruising, and on skin with fragile capillaries this happens even with light pressure.",
+    "adapt": [
+      "Sensitive skin or calm rosacea: very light pressure, plenty of oil, and few passes over each area",
+      "Diabetes or reduced sensation: light pressure, and ask her how it feels throughout the treatment",
+      "Pregnancy and breastfeeding: allowed, in the stricter column, semi-reclined"
+    ]
+  },
+  "adjust": {
+    "intro": "The massage itself is similar for everyone. What changes is how much you press, how much friction there is and for how long. Decide on the group by the [[Fitzpatrick scale]], the {{form:skin-assessment}} and what the client tells you. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Thin or sensitive skin or calm rosacea, darker skin (Fitzpatrick IV–VI) prone to marks, mature skin, diabetes, pregnancy and breastfeeding.",
+      "m": "Normal to combination skin, Fitzpatrick II–III, with no particular sensitivity.",
+      "r": "Thick, firm skin that has already had this massage with no unusual reaction."
+    },
+    "rows": [
+      [
+        "Pressure",
+        "The weight of the tool only",
+        "Light",
+        "Light to medium, no more"
+      ],
+      [
+        "Angle of the tool",
+        "Lying almost flat",
+        "Lying almost flat",
+        "Lying almost flat"
+      ],
+      [
+        "Passes per line",
+        "A few",
+        "Several passes",
+        "Several passes"
+      ],
+      [
+        "Neck",
+        "Only a downward stroke",
+        "A light downward glide",
+        "A light downward glide"
+      ],
+      [
+        "Duration",
+        "15 minutes",
+        "20 minutes",
+        "20–30 minutes"
+      ],
+      [
+        "Interval",
+        "Once every two weeks",
+        "Once a week",
+        "Once a week"
+      ]
+    ],
+    "why": "<b>Why:</b> the aim on the face is to glide, not to redden. Small red dots ([[petechiae]]) are a sign that the pressure is too firm, in any column. On darker skin even light, repeated friction can leave a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "The tool",
+        "A smooth tool with no cracks and no chips. Cleaned and disinfected after the previous client according to the manufacturer's instructions."
+      ],
+      [
+        "When booking",
+        "Ask about anticoagulants, recent injections and a tendency to bruise."
+      ]
+    ],
+    "why": "<b>Why no cracks:</b> a crack scratches the skin and holds dirt. Under the hygiene specification this book follows (1.16), a tool that touches intact skin is cleaned and disinfected between clients, and a porous wooden tool is not used from one client to the next at all."
+  },
+  "equipment": [
+    "A smooth gua sha tool (stone or metal) with no cracks",
+    "Facial oil with good slip",
+    "Cleaning and disinfecting products for tools, per the specification",
+    "A towel and a hair band",
+    "Lukewarm towels, moisturiser and sunscreen"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. At a first treatment, complete the {{form:skin-assessment}}. Check for capillaries and ask about anticoagulants.",
+      "why": "<b>Why:</b> in someone who takes blood thinners, even a tool with light pressure leaves bruises.",
+      "check": "No anticoagulants and no fragile capillaries in the area.",
+      "stop": "Anticoagulants, fragile capillaries or inflamed acne: do not use the tool."
+    },
+    {
+      "title": "Oil and opening with the hands",
+      "text": "Apply a generous layer of oil to the face and neck, and open with downward hand strokes on the neck. From here every pass goes in one direction only: at the end of the pass lift the tool and go back to the start, do not glide back and forth.",
+      "why": "<b>Why plenty of oil:</b> without slip the tool pulls the skin, and that irritates and reddens it.",
+      "check": "The tool glides without catching."
+    },
+    {
+      "title": "Neck",
+      "text": "The tool lies almost flat and glides from the jaw downwards to the collarbone, on the side of the neck only. Not on the front of the neck.",
+      "why": "<b>Why gently:</b> large blood vessels run through the neck (1.7), and a medical case report described a torn neck muscle after a firm massage with a hard wooden tool.",
+      "check": "The client is comfortable.",
+      "stop": "Discomfort in the throat or dizziness: leave the neck."
+    },
+    {
+      "title": "The jawline",
+      "text": "From the chin to below the ear, along the jaw. The curved notch in the tool wraps around the jawline, and the tool almost lies on the skin. At the end of each pass, continue down the side of the neck.",
+      "why": "<b>Why finish at the neck:</b> the fluid needs a way out of the face.",
+      "check": "The skin is pink and even.",
+      "stop": "Small red dots: stop in that area."
+    },
+    {
+      "title": "Cheeks",
+      "text": "From the side of the nose outwards, under the cheekbone, to in front of the ear. One hand steadies the skin from the other side.",
+      "illustration": "face-passes.svg",
+      "why": "<b>Why steady it:</b> without steadying, the skin is pulled along with the tool, which irritates and stretches it.",
+      "check": "The tool glides and the skin is not pulled.",
+      "stop": "Petechiae or patchy redness: lighten the pressure or leave the area."
+    },
+    {
+      "title": "Under the eyes and forehead",
+      "text": "Under the eye, only the weight of the tool, from the inner corner outwards, on the bone and not on the eyelid. On the forehead, from the brows upwards and from the centre to the temples.",
+      "why": "<b>Why only the weight of the tool:</b> the skin under the eye is very thin, and the capillaries there break easily.",
+      "check": "The eyelid does not move.",
+      "stop": "Any discomfort in the eye: leave the area."
+    },
+    {
+      "title": "Finishing and cleaning the tool",
+      "text": "Remove excess oil by pressing, then moisturiser and sunscreen. Clean and disinfect the tool at once per the specification, and dry it.",
+      "why": "<b>Why at once:</b> oil that dries on the tool is hard to clean and holds bacteria.",
+      "check": "The skin is calm, and the tool is clean and dry."
+    }
+  ],
+  "after": {
+    "items": [
+      "Drink water and rest a little if she feels tired or heavy",
+      "If there is oil left on the skin, leave it to absorb and do not rub it",
+      "Sunscreen in the morning as usual",
+      "Gua sha at home: only with light pressure, with oil, on clean skin, and with a tool she cleans after every use"
+    ],
+    "why": "<b>Why teach her for home:</b> many clients do gua sha from videos, too firmly and without oil. Short guidance prevents bruises."
+  },
+  "doctor": "Refer her to a doctor if there are: bruises or red dots that appear even with very light pressure (this can be a sign of a clotting problem), a mark that has not gone within a week, or pain and swelling after the treatment.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "A course of 4–6 treatments once a week, and a short home routine with light pressure."
+      ],
+      [
+        "Records you must keep",
+        "The tool, the pressure, any areas you skipped and any petechiae that appeared. Cleaning and disinfecting the tool per the specification."
+      ]
+    ],
+    "why": "<b>Why record the tool:</b> at an inspection you are asked how you clean and disinfect tools, and orderly records show that it was done."
+  },
+  "tip": "If petechiae appear, the technique is wrong. On the face the work is right when the skin stays pink and even, with no red dots. Hold the tool almost lying on the skin, and let the oil do the work.",
+  "glossary": [
+    [
+      "gua sha",
+      "A Chinese tradition of gliding a flat tool over the skin. On the face a gentle version is used, with light pressure and oil."
+    ],
+    [
+      "petechiae",
+      "Small red dots under the skin, from bleeding of tiny capillaries. A sign that the pressure is too firm."
+    ],
+    [
+      "slip",
+      "A layer of oil or cream that lets the hands or a tool move over the skin without pulling and without rubbing."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and tends to get marks after irritation."
+    ],
+    [
+      "rosacea",
+      "A chronic skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and friction."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation or friction. Common on darker skin, and it can last for months."
+    ]
+  ],
+  "purpose": "To reduce puffiness and define the jawline with a gentle glide of a tool, without leaving marks.",
+  "sources": [
+    "A small randomised study (2025) comparing gua sha with a facial roller, and a review of the evidence for facial gua sha and the risk of bruising",
+    "A small pilot CT study of facial self-massage (PMC9907650) and a case report of a neck muscle injury from massage with a hard wooden tool (PMC10901591)",
+    "Ministry of Health uniform specification (Israel, 2021): cleaning and disinfecting tools that touch intact skin",
+    "The foundations chapter of this book: the muscles of facial expression (1.5), drainage pathways (1.6), blood vessels and danger zones (1.7)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "20–30 minutes"
+    ],
+    [
+      "Depth",
+      "Touch on the skin"
+    ],
+    [
+      "Skin types",
+      "All, including sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "A course of 4–6"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Working as in gua sha on the back, until the skin goes red",
+      "On the face, light pressure, with no redness."
+    ],
+    [
+      "Too little oil",
+      "A generous layer, and add more when the tool catches."
+    ],
+    [
+      "A tool with a crack",
+      "Replace it. A crack scratches and holds dirt."
+    ],
+    [
+      "Gua sha for a client on blood thinners",
+      "Manual drainage instead (12.1)."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"The tool glides over oil, you will feel a stroke and not scraping. If anything presses, tell me.\""
+    ],
+    [
+      "During",
+      "\"Under your eyes I only rest the tool, without pressing.\""
+    ],
+    [
+      "After",
+      "\"If you do gua sha at home, only with oil, with light pressure, and clean the tool every time.\""
+    ]
+  ]
+}

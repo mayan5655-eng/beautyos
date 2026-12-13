@@ -1,0 +1,273 @@
+{
+  "id": "04-30-reactive-minimal",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.30",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Minimal facial for reactive skin",
+  "subtitle": "A client who reacts to many products: burning, itching, reddening. Only four products in the whole treatment, all fragrance-free with few ingredients, and every product tested in advance.",
+  "tags": [
+    "Depth: skin surface only",
+    "40 minutes",
+    "Reactive skin",
+    "Every 4 weeks"
+  ],
+  "purpose": "To give skin that reacts to everything a treatment it can tolerate, and to find out which products are safe for it.",
+  "glance": [
+    [
+      "Time",
+      "40 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Reactive, sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Every 4 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "what": {
+    "text": "[[reactive skin]] responds with burning, stinging, itching or redness to things that should not bother it, often with nothing visible to the eye. It is linked to a weak barrier and sensitive nerve endings. The most common cause is skincare products, especially fragrance, preservatives and acids. So the rule here is simple: four products only, each with [[few ingredients]], no fragrance, and each one tested in advance. This is the natural next step after 4.29.",
+    "why": "<b>Why four products:</b> every product is another list of ingredients, and another chance of a reaction. When there are only four and one of them reacts, you know straight away which. In a treatment with ten products there is no way to tell."
+  },
+  "suits": [
+    "A client who says \"every product burns me\"",
+    "Skin that burns, stings or itches for no visible reason",
+    "A client who has reacted to a facial in the past",
+    "Every skin tone, pregnancy and breastfeeding"
+  ],
+  "contra": {
+    "items": [
+      "A rash, swelling or strong itching right now: do not treat, and refer to a doctor",
+      "Suspected allergy to a specific ingredient (a reaction with a rash that keeps coming back with the same product): refer to a doctor for allergy testing",
+      "A rash around the mouth, nose or eyes that gets worse with creams: refer to a doctor",
+      "An active herpes sore, infection or an open wound: postpone"
+    ],
+    "why": "<b>Why allergy testing:</b> reactive skin and allergy are not the same thing. A true allergy is diagnosed by a doctor, and then you know exactly what to avoid.",
+    "adapt": [
+      "Skin with a badly damaged barrier: 4.29 first",
+      "A client on medical treatment for her skin: she carries on as usual, and in the salon only the four products",
+      "Pregnancy and breastfeeding: allowed, in the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "Every column uses four products only. The difference is in the testing, the touch and the length. Decide using the [[Fitzpatrick scale]] and how strong her reactions are. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Strong reactions in the past, redness or burning now, darker skin (Fitzpatrick IV–VI), pregnancy and breastfeeding.",
+      "m": "Burning and stinging from products, with no rash.",
+      "r": "Mild reactions, has already had this treatment with no reaction."
+    },
+    "rows": [
+      [
+        "Test for each product",
+        "On the inner forearm for 7–10 days, then a small square on the jawline",
+        "On the inner forearm for 7–10 days",
+        "A square on the jawline 48 hours before"
+      ],
+      [
+        "Number of products",
+        "4",
+        "4",
+        "4"
+      ],
+      [
+        "Warmth",
+        "None",
+        "None",
+        "Lukewarm towel"
+      ],
+      [
+        "Touch",
+        "Resting hands",
+        "A short, light massage",
+        "Light massage"
+      ],
+      [
+        "Length",
+        "30 minutes",
+        "40 minutes",
+        "40 minutes"
+      ],
+      [
+        "Interval",
+        "4–6 weeks",
+        "4 weeks",
+        "4 weeks"
+      ]
+    ],
+    "why": "<b>Why the long test in the stricter column:</b> with reactive skin some reactions appear only after several days of repeated use. A one-day test misses them, and on darker skin a late reaction can leave a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "A test for all four products, following the table. Ask her to bring a list of products she has reacted to."
+      ],
+      [
+        "Before you start",
+        "Consultation form. Check the test results and ask what she felt over those days."
+      ]
+    ],
+    "why": "<b>Why a list of reactions:</b> when you compare the ingredients in the products she reacted to, you sometimes find an ingredient they share."
+  },
+  "equipment": [
+    "Four products only, all fragrance-free with few ingredients:",
+    "1. Cleansing milk or thermal spring water",
+    "2. One calming mask or serum (for example oat or low-strength niacinamide)",
+    "3. A simple moisturiser",
+    "4. Mineral sunscreen",
+    "Soft pads, cool compresses, water"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and test results",
+      "text": "{{form:general}}, {{form:treatment-consent}} and {{form:skin-assessment}}. Check the test area and ask what she felt. A product that reacted does not go into the treatment.",
+      "why": "<b>Why not swap on the spot:</b> an untested substitute is exactly what this treatment is meant to avoid.",
+      "check": "All four products have passed a test.",
+      "stop": "A rash now: do not treat, and refer to a doctor. A product that reacted and has no tested alternative: skip that step today."
+    },
+    {
+      "title": "Product 1: cleansing",
+      "text": "Cleansing milk with your fingertips, or thermal water only in the stricter column. Remove with a soft pad and cool water.",
+      "why": "<b>Why cool water:</b> hot water irritates sensitive nerve endings and causes burning.",
+      "check": "No burning.",
+      "stop": "Burning: cool water only."
+    },
+    {
+      "title": "Cooling",
+      "text": "Cool compresses, for a few rounds. Water only, which does not count as a product.",
+      "why": "<b>Why:</b> cooling calms the sensation before you apply the next product.",
+      "check": "The burning feeling goes down."
+    },
+    {
+      "title": "Product 2: calming",
+      "text": "A calming mask or serum for the manufacturer's time. Touch following the table.",
+      "why": "<b>Why only one:</b> if there is a reaction, it is clear what caused it.",
+      "check": "No stinging.",
+      "stop": "Stinging, itching or redness: remove with cool water and write it down."
+    },
+    {
+      "title": "Product 3: moisture",
+      "text": "A simple moisturiser pressed in with the palms.",
+      "why": "<b>Why simple:</b> a cream with few ingredients protects the barrier without adding more substances for the skin to deal with.",
+      "check": "The skin is soft and not burning."
+    },
+    {
+      "title": "Product 4: protection",
+      "text": "Mineral sunscreen.",
+      "why": "<b>Why mineral:</b> mineral filters cause less burning and fewer reactions than some chemical filters.",
+      "check": "No burning."
+    },
+    {
+      "title": "List of safe products",
+      "text": "Write down for her the four products that passed, and explain: a new product at home only one at a time, after a test on the inner forearm for 7–10 days, and only if it is fragrance-free. Not \"unscented\", but \"fragrance-free\".",
+      "why": "<b>Why the difference:</b> an \"unscented\" product can contain an ingredient that masks smell. \"Fragrance-free\" means no fragrance has been added.",
+      "check": "She leaves with a list and knows how to test a new product."
+    }
+  ],
+  "after": {
+    "items": [
+      "Only the products on the list",
+      "A new product: one at a time, with a test on the inner forearm for 7–10 days",
+      "Lukewarm water, no towel that rubs",
+      "Mineral sunscreen every morning",
+      "A reaction with a rash or swelling: stop and see a doctor"
+    ],
+    "why": "<b>Why one at a time:</b> if she reacts to two new products together, there is no way to tell which."
+  },
+  "doctor": "Refer to a doctor when there is a rash, swelling, blisters or strong itching, reactions that keep coming back with the same product (for allergy testing), a rash around the mouth and eyes, or burning that does not improve after a few weeks of a minimal routine. Reactive skin with no visible cause that is getting worse: refer for investigation.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 4 weeks. At each treatment you can swap one product for a new one that has passed a test, so the list grows safely."
+      ],
+      [
+        "Records you must keep",
+        "The name of each product and its ingredients, the test result, the reaction in the treatment, and her list of safe products."
+      ]
+    ],
+    "why": "<b>Why a list:</b> this is the most important list she has. It saves her and you reactions at every treatment that follows."
+  },
+  "tip": "Keep a fixed kit of four minimal products in the salon, and keep a photo of each one's ingredients list. When a reactive client arrives, you are not starting from scratch.",
+  "glossary": [
+    [
+      "reactive skin",
+      "Skin that responds with burning, stinging, itching or redness to irritants that should not bother it, often with no visible sign."
+    ],
+    [
+      "few ingredients (minimal product)",
+      "A product with a short ingredients list, no fragrance and no unnecessary extras. Fewer ingredients, less chance of a reaction."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation."
+    ]
+  ],
+  "mistakes": [
+    [
+      "Adding a fifth product \"just this once\"",
+      "Four. There is no fifth."
+    ],
+    [
+      "Swapping a product that reacted for one that has not been tested",
+      "Skip that step today."
+    ],
+    [
+      "Relying on \"unscented\"",
+      "Look for \"fragrance-free\"."
+    ],
+    [
+      "A test lasting a few minutes",
+      "7–10 days on the inner forearm."
+    ],
+    [
+      "Diagnosing an allergy yourself",
+      "Repeated reactions: refer for testing."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Today only four products, and all of them have been tested on your skin. If anything reacts, we will know exactly what.\""
+    ],
+    [
+      "During",
+      "\"If you feel any stinging, even a little, tell me. I am writing everything down.\""
+    ],
+    [
+      "After",
+      "\"This is your list. A new product only one at a time, and only after a week on your arm.\""
+    ]
+  ],
+  "sources": [
+    "DermNet: sensitive skin, causes and prevalence",
+    "American Academy of Dermatology (AAD): testing products on the arm, fragrance-free",
+    "Reviews on sensitive skin and skincare products as a main cause"
+  ],
+  "reviewed": null
+}

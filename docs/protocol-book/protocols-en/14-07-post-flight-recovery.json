@@ -1,0 +1,273 @@
+{
+  "id": "14-07-post-flight-recovery",
+  "chapter": 14,
+  "chapterTitle": "Before events, through the seasons and after procedures",
+  "number": "14.7",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Post-flight recovery",
+  "subtitle": "Dry, tight, puffy skin after a flight: put water back in layers, add lipids, and reduce puffiness with gentle drainage. A soft treatment, with no exfoliation at all.",
+  "tags": [
+    "Depth: skin surface only",
+    "50 minutes",
+    "All skin types",
+    "As needed"
+  ],
+  "what": {
+    "text": "After hours in dry air the skin loses water, feels tight and looks dull, and sometimes puffy too. In the treatment you put water back with [[humectants]], lock it in with lipids, and reduce puffiness with light drainage. There is no exfoliation and no extractions, because the skin is more sensitive than usual right now.",
+    "why": "<b>Why it works:</b> skin that has lost water is [[dehydrated]]: short of water, even if it has oil. Humectants draw water into the top layer, and lipids on top stop it evaporating. Sitting for a long time makes fluid build up, and a slow, light touch helps it flow."
+  },
+  "suits": [
+    "A client back from a flight, on the day or two after",
+    "Cabin crew, as a regular treatment",
+    "Dehydrated skin, oily skin included",
+    "Sensitive skin, and pregnancy and breastfeeding in the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "One leg swollen, painful or warm after a long flight: do not treat, and send her for medical help the same day, to her GP or NHS 111. Shortness of breath or chest pain: an emergency, call 999",
+      "An infection, an open wound, an active herpes sore or an unexplained rash: do not treat the area, and refer her to her GP",
+      "Sunburn from the holiday: only a cool compress and moisture, no massage",
+      "A temperature or acute illness, a blood clot in the past, or lymphoedema after cancer treatment: no drainage (12.1)"
+    ],
+    "why": "<b>Why:</b> after a long flight a blood clot can form in the leg. That is an urgent medical problem, and massage does not go near it. Everything else in this treatment is gentle enough.",
+    "adapt": [
+      "Rosacea: no heat and no steam, and a very light touch",
+      "Oily, dehydrated skin: light gel moisture, no heavy cream",
+      "Pregnancy and breastfeeding: allowed, in the stricter column. Light drainage on the face only and a comfortable position"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide on the group by the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "Sensitive or thin skin, rosacea, very dry and cracked skin, pregnancy and breastfeeding.",
+      "m": "Normal or combination skin that has become dehydrated.",
+      "r": "Oily, thick skin that knows your treatments."
+    },
+    "rows": [
+      [
+        "Heat or steam",
+        "None",
+        "A short lukewarm towel",
+        "A short warm towel"
+      ],
+      [
+        "Cleansing",
+        "A gentle cream cleanser, one cleanse",
+        "A gentle [[double cleanse]]",
+        "Double cleanse"
+      ],
+      [
+        "Layers of hydration",
+        "2 layers of serum, then a rich cream",
+        "2–3 layers of serum, then a cream",
+        "2–3 layers of serum, then a hydrating gel"
+      ],
+      [
+        "Drainage",
+        "A feather-light touch",
+        "Light",
+        "Light"
+      ],
+      [
+        "Mask",
+        "A rich cream or alginate",
+        "Alginate or a sheet mask",
+        "A sheet mask or a gel"
+      ],
+      [
+        "Exfoliation and extractions",
+        "None",
+        "None",
+        "None"
+      ]
+    ],
+    "why": "<b>Why:</b> dry, sensitive skin loses lipids, not only water. So in the stricter column you add a rich cream and give up all heat. Oily skin gets the same water without a heavy layer on top."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When she phones",
+        "Ask how long the flight was, and whether a leg is swollen or painful."
+      ],
+      [
+        "Before you start",
+        "Ask what she applied during and after the flight. Sometimes the skin reacts to a product from the airport shop."
+      ]
+    ],
+    "why": "<b>Why:</b> the question about the leg is about safety. The question about products sometimes explains irritation that looks like dryness."
+  },
+  "equipment": [
+    "A gentle cream cleanser",
+    "Soft pads and sponges",
+    "An alcohol-free calming toner",
+    "A serum with [[humectants]]",
+    "A cream with [[skin lipids]]",
+    "An alginate mask or a sheet mask",
+    "Chilled tools",
+    "Sunscreen SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Talk, forms and assessment",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. Complete the {{form:skin-assessment}} together, and tell dry skin apart from dehydrated skin.",
+      "why": "<b>Why tell them apart:</b> dry skin needs lipids, dehydrated skin needs water. Most skin after a flight needs both, but in different proportions.",
+      "check": "Nothing on the \"when not to treat\" list applies.",
+      "stop": "A swollen, painful leg: do not treat, and send her for medical help the same day. Shortness of breath or chest pain: an emergency, call 999."
+    },
+    {
+      "title": "Gentle cleansing",
+      "text": "Cleanse as in the table, with lukewarm water, without rubbing.",
+      "why": "<b>Why lukewarm:</b> hot water strips more lipids from skin that is already dry.",
+      "check": "The skin is clean and does not feel tight after cleansing."
+    },
+    {
+      "title": "Layers of hydration",
+      "text": "A calming toner, then a hydrating serum in thin layers. Each layer sinks in before the next.",
+      "why": "<b>Why layers:</b> dehydrated skin takes in several thin layers better than one thick one.",
+      "check": "The skin is soft and looks plumper."
+    },
+    {
+      "title": "Gentle drainage",
+      "text": "Light [[lymphatic drainage]]: from the centre outwards, to the front of the ear and along the neck. You can use chilled tools in continuous movement under the eyes. Routes in 12.1.",
+      "why": "<b>Why:</b> after sitting for a long time fluid builds up in the face. A slow, light touch helps it flow.",
+      "check": "The puffiness has gone down a little, and the skin is not red.",
+      "stop": "Redness or discomfort: lighten the touch or stop."
+    },
+    {
+      "title": "Mask",
+      "text": "A mask as in the table, away from the eyes. Leave it on as the manufacturer directs.",
+      "why": "<b>Why:</b> the mask holds the water in the skin and makes the layers last longer.",
+      "check": "The mask feels comfortable.",
+      "stop": "Itching or stinging: remove it."
+    },
+    {
+      "title": "Sealing and protection",
+      "text": "A cream with [[skin lipids]] chosen for the skin type, and sunscreen.",
+      "why": "<b>Why seal:</b> without a layer of lipids, the water you put in evaporates within hours.",
+      "check": "The skin is soft, hydrated and comfortable."
+    }
+  ],
+  "after": {
+    "items": [
+      "Drink water over the next few days",
+      "Gentle cleansing with lukewarm water, no scrub",
+      "Moisturiser morning and evening, on slightly damp skin",
+      "On the next flight: a rich moisturiser before boarding, and avoid heavy make-up",
+      "Sunscreen every morning, at the destination too"
+    ],
+    "why": "<b>Why:</b> the skin gets back into balance in a few days, as long as it is not dried out again by strong cleansing and hot water."
+  },
+  "doctor": "Send her for medical help the same day, to her GP or NHS 111, for one leg that is swollen, painful or warm after a flight. Shortness of breath or chest pain: an emergency, call 999. Refer her to her GP for: a rash or itching that does not go away, cracked skin that bleeds, or an infection or wound that does not heal.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "As needed. For cabin crew: once a month, as part of a routine."
+      ],
+      [
+        "Records you must keep",
+        "The state of the skin on arrival, the products, and what you gave her for the next flight."
+      ]
+    ],
+    "why": "<b>Why:</b> for someone who flies a lot, the records show whether the skin is getting drier over time and whether the home routine needs to change."
+  },
+  "tip": "For cabin crew and frequent flyers, give a small card for the hand luggage: a rich moisturiser, water, and no heavy make-up on the flight. That is worth more than a treatment after every landing.",
+  "glossary": [
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and rarely burns."
+    ],
+    [
+      "lymphatic drainage",
+      "A slow, very light massage, with rhythmic movements towards the lymph nodes in the neck and in front of the ear. It reduces puffiness for a while."
+    ],
+    [
+      "humectants",
+      "Ingredients that draw in water and hold it in the top layer of the skin, such as hyaluronic acid and glycerin."
+    ],
+    [
+      "skin lipids",
+      "The lipids that hold the cells of the top layer together: ceramides, cholesterol and fatty acids. Products that contain them help the barrier recover."
+    ],
+    [
+      "dehydrated skin",
+      "Skin that is short of water. It feels tight and has fine lines, even when it is oily. Different from dry skin, which is short of lipids."
+    ],
+    [
+      "double cleanse",
+      "Cleansing in two stages: first an oil cleanser that dissolves make-up and sunscreen, then a water-based cleanser."
+    ]
+  ],
+  "purpose": "To give the skin back water and lipids after a flight, and to reduce puffiness, with no irritation at all.",
+  "sources": [
+    "A research review of dry and dehydrated skin: humectants, barrier lipids and lukewarm water",
+    "American Academy of Dermatology: caring for dry skin",
+    "A research review of lymphatic drainage: contraindications, including a suspected blood clot"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "50 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "As needed"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "A peel \"to remove the dead skin\" after a flight",
+      "The skin is sensitive now. Only water and lipids."
+    ],
+    [
+      "Hydration with no sealing layer",
+      "Serum, then cream, always."
+    ],
+    [
+      "Massaging a client who complains of a painful leg",
+      "Send her for medical help, do not treat."
+    ],
+    [
+      "A light gel for very dry skin",
+      "Dry skin needs lipids too, not only water."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Your skin lost water on the flight. Today we put it back, and seal it in.\""
+    ],
+    [
+      "During",
+      "\"This is a very light touch, for the puffiness. You can close your eyes.\""
+    ],
+    [
+      "After",
+      "\"On the next flight: a rich cream before you board, and no heavy make-up. That can help your skin get through the flight with less dryness.\""
+    ]
+  ]
+}

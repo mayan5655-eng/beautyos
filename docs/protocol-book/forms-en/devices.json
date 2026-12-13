@@ -1,0 +1,58 @@
+{
+  "id": "devices",
+  "order": 5,
+  "lang": "en-GB",
+  "title": "devices supplement",
+  "who": "Client",
+  "when": "Before a device treatment (electrical current, RF, LED, suction, ultrasound, microdermabrasion)",
+  "questions": [
+    {
+      "section": "Before a device treatment"
+    },
+    {
+      "q": "Do you have a pacemaker, a defibrillator or an insulin pump?",
+      "type": "yesno",
+      "ifYes": "No electrical current devices and no RF."
+    },
+    {
+      "q": "Do you have metal implants, screws or a dental bridge in the area?",
+      "type": "yesno",
+      "ifYes": "No electrical current and no RF on the area."
+    },
+    {
+      "q": "Do you have epilepsy?",
+      "type": "yesno",
+      "ifYes": "No flashing LED, no electrical current and no RF."
+    },
+    {
+      "q": "Have you had fillers, threads or Botox in the last month?",
+      "type": "yesno",
+      "ifYes": "Check the protocol. Usually postpone."
+    },
+    {
+      "q": "Are you taking any medicine that makes you sensitive to the sun or to light?",
+      "type": "yesno",
+      "ifYes": "No LED or light treatments while she is taking it."
+    },
+    {
+      "q": "Do you have active cancer, or are you having cancer treatment?",
+      "type": "yesno",
+      "ifYes": "Gentle, soothing treatments only, with no electrical current devices, heat or RF."
+    },
+    {
+      "q": "Do you have broken capillaries or rosacea?",
+      "type": "yesno",
+      "ifYes": "No suction and no heat on the area."
+    },
+    {
+      "section": "Declaration and signature"
+    },
+    {
+      "q": "I confirm that all the information I have given is true and complete, and that I will tell the therapist if anything changes before my next treatment. I consent to this health information being kept as described in the consultation form.",
+      "type": "choice",
+      "options": [
+        "I confirm"
+      ]
+    }
+  ]
+}

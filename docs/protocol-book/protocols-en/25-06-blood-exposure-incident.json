@@ -1,0 +1,271 @@
+{
+  "id": "25-06-blood-exposure-incident",
+  "chapter": 25,
+  "chapterTitle": "Business, hygiene and safety",
+  "number": "25.6",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Blood exposure incident during a treatment",
+  "subtitle": "What to do when there is bleeding in a treatment, and when you are pricked or cut by a used tool. A fixed order: stop, apply pressure, cover, deal with the tools and record it.",
+  "tags": [
+    "Emergency procedure",
+    "5–10 minutes",
+    "Every treatment",
+    "For every incident"
+  ],
+  "what": {
+    "text": "In any treatment with a blade, a needle, clippers or wax, there can be bleeding, even with a careful therapist. A small cut on the client is dealt with by pressure and a covering. A [[needlestick injury]] to you is a different incident: the client's blood gets into your body. Then you get urgent medical advice the same day.",
+    "why": "<b>Why it matters:</b> viruses such as hepatitis are carried in blood. What decides the risk is how quickly you react, and whether the tool and the surface were dealt with correctly after the incident."
+  },
+  "suits": [
+    "Every treatment with a blade, needle, lancet, clippers, scissors or wax",
+    "Everyone on the team, including a cleaner pricked by waste",
+    "A treatment in the client's home (25.14), with a portable emergency kit"
+  ],
+  "contra": {
+    "items": [
+      "Stopping bleeding with a solid alum block: not allowed. Use disposable material",
+      "Dealing with blood without gloves: no. Gloves first",
+      "Carrying on in the same area when the bleeding has not stopped: do not carry on in that area"
+    ],
+    "why": "<b>Why:</b> the hygiene specification this book follows (1.16) does not allow a solid alum block, because it touches one client's blood and goes back to the next. Gloves are your only protection from the blood.",
+    "adapt": [
+      "A client who takes an anticoagulant (blood thinner): apply pressure for longer, and in later treatments work with more care or leave out cutting steps",
+      "A client who faints at the sight of blood: lie her down, raise her legs, and do not leave her alone",
+      "Blood on the client's clothes: do not clean it while she is wearing them. Give her a clean towel and explain"
+    ]
+  },
+  "adjust": {
+    "intro": "Here the columns are not decided by skin tone. They are decided by the type of incident. When it is not clear whether the therapist was exposed, work in the stricter column.",
+    "who": {
+      "s": "You are pricked or cut by a used tool, or a client's blood gets into your eye, mouth or a wound.",
+      "m": "A cut or clear bleeding on the client, which does not stop straight away.",
+      "r": "A small spot of blood on the client, which stops with brief pressure."
+    },
+    "rows": [
+      [
+        "First aid",
+        "Encourage the wound to bleed, and wash it straight away with soap and running water. In the eye or mouth: rinse with water. Do not scrub it and do not suck it",
+        "Direct pressure with sterile gauze until the bleeding stops",
+        "Brief pressure with sterile gauze"
+      ],
+      [
+        "Medical advice",
+        "Urgently, the same day, ideally within an hour: A&E, occupational health or NHS 111",
+        "If the bleeding does not stop or the cut is deep",
+        "Not needed"
+      ],
+      [
+        "Carrying on with the treatment",
+        "Stop. Another therapist carries on, or book a new appointment",
+        "Not in that area",
+        "Carry on with care once the bleeding has stopped"
+      ],
+      [
+        "The tool",
+        "Into the rigid container for sterilisation, or into clinical waste",
+        "For sterilisation or disposal",
+        "For sterilisation or disposal"
+      ],
+      [
+        "Records",
+        "In the incident log, with the client's details and the tool",
+        "In the incident log and on the client's card",
+        "On the client's card"
+      ],
+      [
+        "Insurance",
+        "Tell your insurer as your policy requires (25.12)",
+        "As your policy requires",
+        "Not needed"
+      ]
+    ],
+    "why": "<b>Why:</b> a prick from a used tool is direct exposure to another person's blood. Only a doctor can assess the risk and decide what to do, and treatment after exposure works best when it is started quickly. That is why it is urgent, the same day."
+  },
+  "prep": {
+    "cards": [
+      [
+        "An emergency kit by every work station",
+        "Gloves, sterile gauze, plasters, a bag, disinfectant for spills, and the incident sheet."
+      ],
+      [
+        "Before the treatment",
+        "Ask on the consultation form about anticoagulants and bleeding. That way you know in advance who to expect bleeding from."
+      ]
+    ],
+    "why": "<b>Why:</b> a ready kit saves minutes of searching. A client who takes an anticoagulant bleeds for longer, and it is worth knowing that before the blade."
+  },
+  "equipment": [
+    "Disposable gloves",
+    "Individually packed sterile gauze",
+    "Plasters",
+    "A skin disinfectant",
+    "A rigid sharps bin and a container for tools going for sterilisation",
+    "A spill kit (25.4)",
+    "An incident log"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Stop",
+      "text": "Stop the treatment and put the tool straight into the rigid container. Before the treatment the client filled in the {{form:general}} and the {{form:treatment-consent}}, and there you can see whether she takes an anticoagulant.",
+      "why": "<b>Why:</b> a tool left in your hand while you deal with the blood is the most common cause of a second prick.",
+      "check": "The tool is in the container, and your hands are free.",
+      "stop": "You have been pricked or cut, or blood got into your eye or mouth: go straight to step 5, and only after that deal with the client or ask another therapist to."
+    },
+    {
+      "title": "Gloves",
+      "text": "If you are not wearing gloves, put on a new pair. If a glove has torn, change it.",
+      "why": "<b>Why:</b> an intact glove keeps you separate from the blood.",
+      "check": "Intact gloves on both hands."
+    },
+    {
+      "title": "Pressure on the bleeding",
+      "text": "Press with sterile gauze directly on the spot until the bleeding stops. Do not use a solid alum block.",
+      "why": "<b>Why:</b> direct pressure is the simplest, safest way to stop surface bleeding.",
+      "check": "The bleeding has stopped.",
+      "stop": "The bleeding does not stop after prolonged pressure, or the cut is deep and open: refer her to her GP or A&E."
+    },
+    {
+      "title": "Disinfecting and covering",
+      "text": "Disinfect gently and cover with a plaster. Explain to the client what happened.",
+      "why": "<b>Why:</b> a covering protects the cut from infection and prevents contact with blood later.",
+      "check": "The cut is covered, and the client is calm and knows what happened."
+    },
+    {
+      "title": "If you are pricked or cut",
+      "text": "Take off the glove, encourage the wound to bleed, and wash it straight away with soap and running water. Do not scrub it and do not suck it. In the eye or mouth, rinse with water. Get urgent medical advice the same day, ideally within an hour and not at the end of the day: A&E, occupational health or NHS 111, and say that it is a needlestick injury or blood exposure from a used tool. Ask the client for contact details.",
+      "why": "<b>Why:</b> a doctor assesses the risk from the tool and the incident. Treatment after exposure works best when it is started quickly, so the sooner, the more options there are.",
+      "check": "The wound has been washed, and you are on your way to medical advice.",
+      "stop": "There is no other therapist to finish the treatment: stop and rebook. Your health comes first."
+    },
+    {
+      "title": "Tools and surface",
+      "text": "Every tool that touched blood is sterilised or thrown away (25.2). The surface is disinfected following the spill procedure (25.4).",
+      "why": "<b>Why:</b> a tool that touched blood and goes back into use without sterilisation is how a virus passes to the next client.",
+      "check": "There is no blood on tools or surfaces."
+    },
+    {
+      "title": "Records",
+      "text": "Record in the incident log: date and time, the client, the treatment, the tool, what happened and what was done. For a needlestick injury to a therapist, also the medical advice she got.",
+      "why": "<b>Why:</b> the record protects you after a complaint and with your insurer, and shows at an inspection that the procedure was carried out.",
+      "check": "The record is complete on the same day."
+    }
+  ],
+  "after": {
+    "items": [
+      "Do not touch the cut and do not take off the plaster today",
+      "Keep the area clean and dry until tomorrow",
+      "Redness that is spreading, heat, swelling or pus: come back to you and see her GP",
+      "No make-up and no active products on the cut until it has closed"
+    ],
+    "why": "<b>Why:</b> a small cut closes quickly when it is not touched. Infection shows in the first few days, so the client needs to know what to look for."
+  },
+  "doctor": "A prick or cut from a used tool, or a client's blood in your eye, mouth or a wound: get urgent medical advice the same day, ideally within an hour and not at the end of the day: A&E, occupational health or NHS 111. For the client: bleeding that does not stop with pressure, a deep or open cut, or signs of infection in the following days (redness that is spreading, heat, pus).",
+  "series": {
+    "cards": [
+      [
+        "After the incident",
+        "Check what caused it: a blunt tool, the angle, a client who moved, an anticoagulant. Correct the procedure."
+      ],
+      [
+        "Records to keep",
+        "The incident log and the client's card. For a needlestick injury to a therapist, the medical documents as well."
+      ],
+      [
+        "Hepatitis B vaccination",
+        "Everyone who works with blades, needles or lancets checks her hepatitis B vaccination with her GP, and keeps the record."
+      ]
+    ],
+    "why": "<b>Why:</b> one incident is a one-off. Two incidents with the same cause are a procedure that needs changing."
+  },
+  "tip": "Once a year, practise a needlestick incident with the team: where the kit is, who finishes the client's treatment, and where you go for medical advice. In the real moment there is no time to think.",
+  "glossary": [
+    [
+      "needlestick injury",
+      "An injury to the therapist's skin from a tool that has already touched a client. It needs urgent medical advice the same day."
+    ],
+    [
+      "alum block",
+      "A mineral block for stopping bleeding. The hygiene specification does not allow it in solid form, because it goes from one client to the next."
+    ],
+    [
+      "incident log",
+      "A record of every unusual incident in the business: what happened, to whom, and what was done."
+    ]
+  ],
+  "purpose": "To stop bleeding safely, to protect you and the client from viruses carried in blood, and to record what happened.",
+  "sources": [
+    "Business Licensing Regulations (proper sanitary conditions for non-medical businesses treating the human body) (Israel, 1992): solid alum block not allowed, gloves and disposable material for stopping bleeding",
+    "Ministry of Health uniform specification for licensing item 1.4a (Israel, 2026 edition): health chapter: tools that touched blood, blood spills, clinical waste",
+    "Professional glossary: blood exposure and needlestick injury (Israel; background research)",
+    "Review of safety practice in the nail sector: blood incidents in manicure (background research)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "5–10 minutes"
+    ],
+    [
+      "Depth",
+      "Emergency procedure"
+    ],
+    [
+      "Skin types",
+      "For every client"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "The same procedure for everyone"
+    ],
+    [
+      "Frequency",
+      "For every incident"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Sucking a pricked finger",
+      "Encourage it to bleed, wash it with soap and running water, and get urgent medical advice."
+    ],
+    [
+      "\"It is only a small prick, no need for a doctor\"",
+      "Every prick from a used tool means urgent medical advice the same day."
+    ],
+    [
+      "An alum block to stop bleeding",
+      "Sterile gauze and pressure."
+    ],
+    [
+      "Carrying on in an area that is bleeding",
+      "Move to another area or finish."
+    ],
+    [
+      "Not recording it because \"nothing happened\"",
+      "Record every incident on the same day."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"If a drop of blood appears, I stop and deal with it straight away. It happens sometimes, and I have a procedure.\""
+    ],
+    [
+      "During",
+      "\"There is a small spot of blood. I am pressing on it and covering it, and then we will carry on in another area.\""
+    ],
+    [
+      "After",
+      "\"Do not touch the plaster today. If there is redness that is spreading or pus, call me and see your GP.\""
+    ]
+  ]
+}

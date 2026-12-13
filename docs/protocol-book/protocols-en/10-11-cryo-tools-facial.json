@@ -1,0 +1,276 @@
+{
+  "id": "10-11-cryo-tools-facial",
+  "chapter": 10,
+  "chapterTitle": "Devices: light (LED), oxygen and cold",
+  "number": "10.11",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Facial with chilled tools (Cryo)",
+  "subtitle": "Chilled globes and plates glided over the face on a layer of serum, always moving. For puffiness and redness. No liquid nitrogen and no freezing gas.",
+  "tags": [
+    "Depth: skin surface",
+    "20–30 minutes",
+    "Puffiness and redness",
+    "As needed"
+  ],
+  "what": {
+    "text": "Glass or metal tools, shaped as globes or plates, chilled per the manufacturer. You glide them over the face on a layer of serum, in movements towards the ears and the neck, and never stop in one place.",
+    "why": "<b>What is known:</b> cold constricts blood vessels, so puffiness and redness go down for a while. The effect is temporary, and there is no proof that cold improves wrinkles or glow over time. The main risk is a [[cold burn]] from a tool that stays in one place."
+  },
+  "suits": [
+    "A puffy face in the morning or after a flight",
+    "Mild redness after a treatment",
+    "A refreshing finish to any facial",
+    "Sensitive skin, in the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "[[Raynaud's phenomenon]]: the cold constricts the blood vessels too much",
+      "[[cold urticaria]], or a known rash from cold",
+      "Cryoglobulinaemia (proteins in the blood that react to cold)",
+      "Reduced sensation in the area: she will not feel that it is too cold",
+      "An open wound, infection or active herpes in the area",
+      "Filler or botulinum toxin injections in the area in the last two weeks: do not chill it or press on it"
+    ],
+    "why": "<b>Why:</b> cold constricts blood vessels. For most clients this brings down puffiness and redness. But in someone whose blood vessels react to cold abnormally, or who has poor sensation in the area, it can cause a [[cold burn]], a rash or a change in colour.",
+    "adapt": [
+      "Pregnancy and breastfeeding: allowed, in the stricter column: brief contact and always moving. Chilled tools are not an electrical device, and they are like a step in a classic facial (3.1)",
+      "[[rosacea]] that flares in the cold: very brief contact, and check the reaction. If it turns red, stop",
+      "Very dry or sensitive skin: always with a layer of serum or gel under the tool, and brief contact"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide on the group by the thickness of the skin, its sensitivity and how the client reacts to cold, following the {{form:skin-assessment}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "Pregnancy and breastfeeding, thin, dry or sensitive skin, rosacea, a client who feels the cold easily, first time.",
+      "m": "Normal, combination or oily skin, with no sensitivity to cold.",
+      "r": "Thick skin that has already had the treatment with no reaction."
+    },
+    "rows": [
+      [
+        "Layer under the tool",
+        "Generous serum or gel",
+        "Serum or gel",
+        "Serum or gel"
+      ],
+      [
+        "Contact time on each area",
+        "Very brief, and always moving",
+        "Brief, always moving",
+        "Brief, always moving"
+      ],
+      [
+        "How cold the tools are",
+        "Chilled, not frozen",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Test on a small area",
+        "At every treatment",
+        "At the first treatment",
+        "At the first treatment"
+      ],
+      [
+        "Under the eyes",
+        "A small tool, light and brief contact",
+        "Light contact",
+        "Light contact"
+      ]
+    ],
+    "why": "<b>Why:</b> thin, dry skin loses heat faster and is harmed by cold sooner. On sensitive skin and with rosacea, prolonged cold can actually cause redness. In every column the tools keep moving, because cold that stays on one spot is what causes a cold burn. There is no liquid nitrogen or freezing gas here: those are devices outside the scope of this book. How to chill the tools and for how long: follow the manufacturer's instructions and your training."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the treatment",
+        "The tools are chilled per the manufacturer, clean and disinfected. Ask about fingers that turn white in the cold and about a rash from cold."
+      ],
+      [
+        "Equipment",
+        "A generous amount of serum or gel, and a blanket, because cold on the face cools the whole body."
+      ]
+    ],
+    "why": "<b>Why a blanket:</b> a client who is cold tenses up and does not relax, and then the treatment is not pleasant either."
+  },
+  "equipment": [
+    "Cooling globes or plates, chilled per the manufacturer",
+    "Disinfectant for tools that touch intact skin",
+    "A generous amount of hydrating serum or gel",
+    "Gentle cleanser, blanket",
+    "Moisturiser, SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "devices",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and consent",
+      "text": "The client fills in the {{form:general}} and the {{form:devices}}. You complete the {{form:skin-assessment}} and go through the \"when not to treat\" list together: sensitivity to cold and fingers that turn white in the cold. In pregnancy or breastfeeding, also fill in the {{form:pregnancy}}, and work in the stricter column. The client signs the {{form:treatment-consent}}.",
+      "why": "<b>Why:</b> a client whose fingers turn white in the cold, or who gets a rash from cold, can have a strong reaction to a cold tool on the face too.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Her fingers turn white in the cold, or she gets a rash from cold."
+    },
+    {
+      "title": "Cleansing",
+      "text": "Cleanse and remove make-up, and pat dry.",
+      "why": "<b>Why:</b> the tools glide on serum, and make-up that mixes into it gets spread over the whole face.",
+      "check": "The skin is clean.",
+      "stop": "A wound, herpes or a rash: do not work on the area."
+    },
+    {
+      "title": "Checking the tools",
+      "text": "The tools are stored as the manufacturer specifies, and disinfected to the level suitable for a tool that touches intact skin. Before you place one on the face, test the cold on your own wrist.",
+      "why": "<b>Why on your wrist:</b> a tool that sticks to the skin, or that makes the skin go white under it, is too cold. Better to find that out on yourself.",
+      "check": "Cold and pleasant, not sticking and not painful.",
+      "stop": "The tool sticks to the skin or burns with cold: wait for it to warm up a little."
+    },
+    {
+      "title": "A layer of serum",
+      "text": "Apply a generous layer of serum or hydrating gel to the whole face and neck.",
+      "why": "<b>Why generous:</b> the serum is what lets the tool glide, and it separates the cold from the skin. On dry skin the tool drags and sticks.",
+      "check": "The skin is glossy and moist."
+    },
+    {
+      "title": "Test on a small area",
+      "text": "Glide the tool a few times over the cheek, look at the skin and ask what she feels.",
+      "why": "<b>Why:</b> this shows whether the skin reacts by going white or red before you work on the whole face.",
+      "check": "Slight pinkness or no change, and the client feels a pleasant cold.",
+      "stop": "The skin goes white, turns red in patches or itches: stop."
+    },
+    {
+      "title": "Glides towards the lymph nodes",
+      "text": "Glide the tools slowly and without stopping, from the centre outwards: forehead to the temples, under the eyes to the temples with light contact, cheeks to the ears, chin along the jawline, and from there down the sides of the neck. When a tool warms up, swap to the other one.",
+      "why": "<b>Why towards the ears and the neck:</b> that is where the lymph nodes of the face are, and the fluid that causes puffiness drains towards them.",
+      "check": "The tools keep moving the whole time, and the skin is pink and cool.",
+      "stop": "The skin goes white, hurts or goes numb: lift off the area and wait for it to warm up by itself."
+    },
+    {
+      "title": "Finishing: moisture and protection",
+      "text": "Massage in the remaining serum, apply moisturiser and SPF 30 or higher. The skin warms up by itself, with no hot towel.",
+      "why": "<b>Why no heat:</b> warming skin quickly after it has been chilled opens the blood vessels all at once, and the redness comes back.",
+      "check": "The skin is calm, and the client knows what to do at home."
+    },
+    {
+      "title": "Cleaning the tools and record keeping",
+      "text": "Rinse the tools, disinfect them per the manufacturer and dry them before putting them back to chill. Record on the client record: the tools, the areas and the skin's reaction.",
+      "why": "<b>Why record it:</b> at the next treatment you will know where to continue from, and if there is a complaint, the record protects you.",
+      "check": "The equipment is clean and ready for the next client, and the record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "No downtime: make-up is fine",
+      "The skin will return to its normal warmth within a few minutes",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>What to expect:</b> a less puffy, less red face for a few hours. It is a temporary effect, and you do not promise more than that."
+  },
+  "doctor": "Skin that stays white, grey or numb after it has warmed up, blisters, an itchy rash or swelling, or a change in colour that does not pass within 48 hours. Warm the area gently (not with hot water), record it and refer to a doctor.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "As needed, as a finish to a facial or as a short treatment on its own."
+      ],
+      [
+        "Records you must keep",
+        "The tools, the areas and the skin's reaction."
+      ]
+    ],
+    "why": "<b>Why record the reaction:</b> a client whose skin turned red from the cold once needs briefer contact or a different treatment next time."
+  },
+  "tip": "Work with two pairs of tools: one on the face and one chilling. When the first pair warms up, swap, and the movement never stops.",
+  "glossary": [
+    [
+      "cold burn",
+      "Damage to the skin from prolonged contact with something very cold. The skin goes white and hurts, and afterwards it may turn red and blister."
+    ],
+    [
+      "Raynaud's phenomenon",
+      "A condition in which the fingers, and sometimes the nose and ears, go white or blue in the cold, because the blood vessels constrict too much."
+    ],
+    [
+      "cold urticaria",
+      "An itchy rash and swelling that appear on skin exposed to cold."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. It reacts strongly to heat, friction and irritation."
+    ]
+  ],
+  "purpose": "To bring down puffiness and redness for a while with chilled tools glided over the face, without causing a cold burn.",
+  "sources": [
+    "The American Academy of Dermatology and a professional article on ice for the face: puffiness, cold burn, never in one place",
+    "A technical training booklet from a professional skincare brand on salon devices: electrical contraindications and order of work",
+    "Ministry of Health uniform specification for beauty treatment businesses (Israel, 2021) and the Medical Equipment Law (Israel, 2012)",
+    "Trivedi et al. 2017, Dermatologic treatments in pregnancy and lactation (PMC5418954), and a review of aesthetic treatments in pregnancy (PMC9364454)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "20–30 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface"
+    ],
+    [
+      "Skin types",
+      "All, sensitive too in the stricter column"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Yes, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "As needed"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Leaving a cold tool on one spot",
+      "Continuous movement the whole time."
+    ],
+    [
+      "A tool straight from the freezer onto the skin",
+      "Test on your wrist. If it sticks, it is too cold."
+    ],
+    [
+      "A tool on dry skin with no layer",
+      "Always serum or gel underneath."
+    ],
+    [
+      "Skipping the question about Raynaud's and a rash from cold",
+      "Ask every new client."
+    ],
+    [
+      "Warming with a hot towel at the end",
+      "The skin warms up by itself."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This will be cold and pleasant. If anything is too cold or hurts, tell me and I will move it.\""
+    ],
+    [
+      "During",
+      "\"I am swapping to the other pair, they are colder.\""
+    ],
+    [
+      "After",
+      "\"The puffiness has gone down for a few hours. You can wear make-up.\""
+    ]
+  ]
+}

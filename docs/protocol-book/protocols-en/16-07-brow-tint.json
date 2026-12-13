@@ -1,0 +1,287 @@
+{
+  "id": "16-07-brow-tint",
+  "chapter": 16,
+  "chapterTitle": "Threading and brows",
+  "number": "16.7",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Brow tint",
+  "subtitle": "Colour for fair or sparse brows: a patch test 48 hours before, protection for the skin, and timing per the manufacturer and the hair.",
+  "tags": [
+    "Depth: the hair and the skin surface",
+    "20 minutes",
+    "Everyone, after a patch test",
+    "When the colour fades"
+  ],
+  "what": {
+    "text": "Brow [[oxidative tint]] is mixed with [[developer]] just before application. The mixture gets into the hair and darkens it. The colour stays in the hair until it falls out or fades, so it lasts a few weeks.",
+    "why": "<b>Why it works:</b> a fair brow looks sparse even when there is hair in it. Once the hairs have colour, the whole brow shows, and the face gets a frame without daily make-up."
+  },
+  "suits": [
+    "Brows that are fair, grey or look sparse",
+    "A client who fills in her brows with pencil every day",
+    "All skin types, after a negative patch test",
+    "A client aged 16 or over"
+  ],
+  "contra": {
+    "items": [
+      "A past reaction to hair dye, lash or brow tint, or a [[black henna]] tattoo: do not tint, not even after a test",
+      "No [[patch test]] done, or one that showed redness, itching, swelling or a blister: do not tint",
+      "A rash, wound or irritation on the face, especially around the brows and eyes: no",
+      "An eye infection, a stye, a red or swollen eye, or an eye still healing from surgery: no",
+      "Under 16: do not tint. The tint products themselves say so, and the UK cosmetics rules for lash tints set the same age limit",
+      "Fresh [[permanent make-up]] in the brows: do not tint until it has fully healed (16.13)",
+      "Pregnancy and breastfeeding: do not tint. Postpone until breastfeeding has finished, and in the meantime offer a tweezer tidy (16.6) or a gentle classic facial (3.1)"
+    ],
+    "why": "<b>Why:</b> [[oxidative tint]] contains [[PPD]] or related dyes. Anyone who has developed an allergy to it stays allergic for life, and the next reaction can be stronger: swelling of the eyelids and face, and rarely shortness of breath. Next to the eye the risk is double: an allergy in the skin and also injury to the eye itself.",
+    "adapt": [
+      "Sensitive skin, asthma or many allergies: a patch test even if she has had a tint elsewhere",
+      "Retinol or acids around the brows: stop a few days before, so the skin is not irritated",
+      "A client who has had lamination the same day: following 16.10, with a shorter time"
+    ]
+  },
+  "adjust": {
+    "intro": "First of all: a negative patch test. Then decide the group by the [[Fitzpatrick scale]] and the {{form:brows-lashes}}. On darker skin the tint stains the skin less, but irritation can still leave a mark.",
+    "who": {
+      "s": "Sensitive or easily irritated skin, many allergies, grey or very fine hair, first treatment.",
+      "m": "Normal skin, medium hair, has had a tint before with no reaction.",
+      "r": "Thick, dark hair that is hard to tint, a regular client with no reaction."
+    },
+    "rows": [
+      [
+        "Patch test",
+        "Always, 48 hours before",
+        "Always, 48 hours before",
+        "Always the first time and after a long break"
+      ],
+      [
+        "Shade at the first treatment",
+        "Lighter than you think",
+        "To match the hair colour",
+        "To match the hair colour"
+      ],
+      [
+        "Development time",
+        "The manufacturer's shortest time",
+        "Per the manufacturer and the hair",
+        "Per the manufacturer, never past the maximum"
+      ],
+      [
+        "Protecting the skin",
+        "A thick layer of barrier cream around the brow",
+        "A layer of barrier cream",
+        "A layer of barrier cream"
+      ],
+      [
+        "Retinol around the brows",
+        "Stop a few days before and after",
+        "Stop a few days before",
+        "Stop a few days before"
+      ],
+      [
+        "Checking halfway through",
+        "Remove a small section and check",
+        "Remove a small section",
+        "As needed"
+      ]
+    ],
+    "why": "<b>Why:</b> tint that is too dark on a fair brow looks drawn on. It is easy to add colour next time and very hard to take it off. And every minute past the instructions does not darken much more, but it irritates the skin."
+  },
+  "prep": {
+    "cards": [
+      [
+        "48 hours before",
+        "A [[patch test]] following 16.15: a little of the mixture behind the ear or in the crook of the elbow. Check the result before tinting."
+      ],
+      [
+        "At the appointment",
+        "Ask her to come without brow make-up, and to stop retinol around the brows a few days before."
+      ]
+    ],
+    "why": "<b>Why 48 hours:</b> an allergy to tint is a [[delayed reaction]]. It appears after hours and up to two days, and you do not see it in the minutes of the treatment."
+  },
+  "equipment": [
+    "Brow tint and developer from the same range, in date, for professional use. Use only a product labelled for brows. Check the label: PPD no more than 2% after mixing (toluene-2,5-diamine 2%, or 3.6% as sulfate), hydrogen peroxide no more than 2%, professional use only, not under 16, with a 48-hour allergy alert test",
+    "Disposable mixing dish and brush",
+    "Barrier cream for the skin",
+    "Cotton wool pads and water",
+    "Disposable gloves",
+    "Timer",
+    "[[sterile eyewash solution]] on the trolley",
+    "Disposable brow brush"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "brows-lashes"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and the patch test result",
+      "text": "The client fills in the {{form:general}}, the {{form:brows-lashes}} and the {{form:treatment-consent}}. Ask about any reaction to hair dye, [[black henna]] and pregnancy. Check the patch test site.",
+      "why": "<b>Why ask about black henna:</b> a black henna tattoo from a holiday is the common cause of PPD allergy. Most clients do not link it to a brow tint.",
+      "check": "The test is negative, no past reaction, not pregnant.",
+      "stop": "One of them applies: no tint today."
+    },
+    {
+      "title": "Cleansing and protection",
+      "text": "Clean oil and make-up off the brows. Apply barrier cream to the skin around the brow, without touching the hairs.",
+      "why": "<b>Why barrier cream:</b> it stops the tint getting into the skin and leaving a stain, and reduces contact between the skin and the tint.",
+      "check": "The cream is around the brow, and the hairs are free of it."
+    },
+    {
+      "title": "Mixing",
+      "text": "Mix only a small amount in a disposable dish, at the manufacturer's ratio. Mix just before application.",
+      "why": "<b>Why a little, and just before:</b> the mixture starts working at once. What is left over is not kept and not used for another client.",
+      "check": "The mixture is even and ready."
+    },
+    {
+      "title": "Application",
+      "text": "Apply with the brush from the tail towards the start, or as the manufacturer says, in an even layer on the hairs. Keep away from the eye. The client keeps her eyes closed and does not touch her face until removal.",
+      "why": "<b>Why from the tail:</b> at the tail the hair is usually finer and lighter and needs more time. The start stays soft and natural. <b>Why eyes closed:</b> a drop that runs or splashes does not go straight into the eye.",
+      "check": "The tint is on the hairs only.",
+      "stop": "Strong stinging, burning or tears: remove at once with water."
+    },
+    {
+      "title": "Timing and checking",
+      "text": "Set a timer for the manufacturer's time and the hair type. Halfway through, remove a small section and check the shade.",
+      "why": "<b>Why a timer and not your eye:</b> the shade in the mixture does not look like the shade on the hair. Only removing a small section shows the result.",
+      "check": "The shade is right, and the time has not gone past the maximum.",
+      "stop": "The client complains of itching or burning: remove at once."
+    },
+    {
+      "title": "Removal and finishing",
+      "text": "Remove with damp pads, moving from the brow outwards, until no tint is left. Clean stains off the skin with the product the manufacturer recommends. A mirror for the client.",
+      "why": "<b>Why outwards:</b> that way the tint is not dragged towards the eye.",
+      "check": "No residue on the skin, and the client is happy."
+    }
+  ],
+  "after": {
+    "items": [
+      "24 hours with no rubbing, no oil-based make-up remover and no exfoliation on the brows",
+      "If itching, redness or swelling appears in the next few days: rinse with water, call the salon, and see a doctor",
+      "The colour fades gradually with sun, oil and washing"
+    ],
+    "why": "<b>Why warn about a reaction in advance:</b> an allergic reaction can appear a day or two later. If she knows how to recognise it, she seeks help quickly."
+  },
+  "doctor": "Refer her to a doctor if there is: redness, swelling, itching or blisters on the brow area or eyelids in the hours or days afterwards (to her GP the same day, or NHS 111). Swelling of the eyelids and face. Tint that has got into the eye: rinse at once with plenty of water or eyewash and go to A&E. Shortness of breath or swelling of the lips and throat: call 999 immediately.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "When the colour fades, usually every few weeks. Do not tint again before the skin is completely calm."
+      ],
+      [
+        "Records you must keep",
+        "Date and result of the patch test, shade, mixing ratio, development time, reaction. A new patch test after a long break or a change of range."
+      ]
+    ],
+    "why": "<b>Why record the shade and time:</b> next time you get the same result. And any change of range or product is a reason for a new patch test."
+  },
+  "tip": "When you are torn between two shades, choose the lighter one. The client will come back for a top-up. A brow that is too dark means two weeks of comments from everyone who sees her.",
+  "glossary": [
+    [
+      "oxidative tint",
+      "Tint that is mixed with developer just before application. The mixture penetrates the hair and changes its colour for a few weeks."
+    ],
+    [
+      "developer",
+      "An oxidising lotion (hydrogen peroxide) mixed with the tint to activate it. The amount and ratio to tint follow the manufacturer. In lash products the hydrogen peroxide must not exceed 2%."
+    ],
+    [
+      "PPD (para-phenylenediamine)",
+      "An ingredient in dark oxidative tints that causes allergy. Anyone who develops an allergy to it stays allergic for life. Many people allergic to it also react to related dyes such as PTD (toluene-2,5-diamine). In lash tint it must not exceed 2% once mixed."
+    ],
+    [
+      "black henna",
+      "A temporary henna tattoo with PPD added to make it darker. It causes strong allergic reactions. Anyone who has reacted to it does not have lash or brow tints."
+    ],
+    [
+      "patch test",
+      "Applying a little of the mixed product to a small spot behind the ear or in the crook of the elbow and waiting as the manufacturer directs, usually 48 hours, before the first treatment and after a long break."
+    ],
+    [
+      "delayed reaction",
+      "An allergic reaction that appears after hours or days: redness, swelling, itching or blisters. Brief stinging during application is usually irritation, not allergy."
+    ],
+    [
+      "sterile eyewash solution",
+      "Sterile saline for rinsing the eyes. A sealed, in-date bottle is always on the trolley for every lash or brow treatment."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest and burns quickly, type VI the darkest. The darker the skin, the more easily irritation leaves a mark."
+    ],
+    [
+      "permanent make-up",
+      "Pigment implanted into the skin with needles to draw a brow or a line. After every session the skin must heal completely before any treatment in the area."
+    ]
+  ],
+  "purpose": "To give the brows a colour that suits the face, only after a negative patch test, and without harming the skin or the eye.",
+  "sources": [
+    "DermNet NZ: PPD allergy, patch testing and its limits, black henna",
+    "NHS: hair dye allergy, patch testing and signs of a severe reaction",
+    "Lash and brow tint manufacturers' information sheets: warnings, minimum age, patch test window, shorter time after a lift (background research, no wording copied)",
+    "US Food and Drug Administration, safety page on eye-area cosmetics: lash and brow tints and eye injuries, extensions and adhesives",
+    "California cosmetology board guidance on lash lifting and lamination: patch test, contact lenses, eyewash, products for eye use only (eyewash on the trolley)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "20 minutes"
+    ],
+    [
+      "Depth",
+      "The hair and the skin surface"
+    ],
+    [
+      "Skin types",
+      "All, after a patch test"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No"
+    ],
+    [
+      "Frequency",
+      "When the colour fades"
+    ],
+    [
+      "Level",
+      "Intermediate"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Tinting without a test because she \"has had it done elsewhere\"",
+      "A patch test with you, with your product, 48 hours before."
+    ],
+    [
+      "Mixing a lot and keeping it for others",
+      "A small amount, just before, and what is left goes in the bin."
+    ],
+    [
+      "Leaving it longer so it comes out darker",
+      "Never go past the manufacturer's maximum. A darker shade next time."
+    ],
+    [
+      "Not asking about black henna",
+      "Ask every new client, in these words."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Have you ever had a black henna tattoo, or a reaction to hair dye? It makes a difference to whether we can tint.\""
+    ],
+    [
+      "During",
+      "\"If you feel burning or strong stinging, tell me straight away and I will take it off.\""
+    ],
+    [
+      "After",
+      "\"If there is any itching or swelling around your brows in the next few days, rinse with water and call me.\""
+    ]
+  ]
+}

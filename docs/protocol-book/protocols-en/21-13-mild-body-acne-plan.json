@@ -1,0 +1,264 @@
+{
+  "id": "21-13-mild-body-acne-plan",
+  "chapter": 21,
+  "chapterTitle": "Body: exfoliation, wraps, back treatments and body acne",
+  "number": "21.13",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "A plan for mild acne on the back and chest",
+  "subtitle": "A plan over a few months for mild acne on the back and chest: a clear home routine, a salon treatment every few weeks, and follow-up. Moderate or severe acne is referred to a dermatologist.",
+  "tags": [
+    "Depth: skin surface only",
+    "45 minutes per visit",
+    "Oily skin with mild acne",
+    "Every 4 weeks, for 3 months"
+  ],
+  "what": {
+    "text": "Mild acne on the back and chest means a few blackheads and a small number of small spots, with no lumps and no scars. The plan puts most of the work at home: a shower after sweating, a suitable cleanser, breathable clothes. In the salon you check, cleanse following 21.12 and update the routine.",
+    "why": "<b>Why a plan and not just a treatment:</b> body acne renews itself every day from sweat, friction and oil. One treatment a month cannot compete with that. A simple routine the client does every day changes more, and the visits check whether it is working."
+  },
+  "suits": [
+    "Blackheads and a few small spots on the back and chest",
+    "Sportswomen and anyone who sweats a lot",
+    "Fitzpatrick I–VI",
+    "Teenagers, with a parent's consent"
+  ],
+  "contra": {
+    "items": [
+      "Deep, painful lumps, scars that are forming, or widespread acne on the back and chest: this is moderate or severe acne. Refer her to a dermatologist",
+      "Small bumps, all the same size, that itch and have no blackheads: suspected [[yeast folliculitis (Malassezia)]]. Refer her to her GP",
+      "[[isotretinoin (e.g. Roaccutane)]] tablets (tablets for acne) now or in the last six months: no peel and no extractions",
+      "An infection, an open wound, sunburn or an unexplained rash on the area",
+      "A mole or spot that has changed: do not touch it, and refer her to her GP"
+    ],
+    "why": "<b>Why:</b> moderate and severe body acne leaves scars and needs early medical treatment. A delay of a few months on a cosmetic plan can cost scars for life.",
+    "adapt": [
+      "Pregnancy and breastfeeding: only after a conversation. No acids (BHA or AHA) and no retinoids, at home or in the salon. Only gentle cleansing and moisture, and in the salon follow 21.12 without the acid",
+      "A prescription cream or gel on the body: do not add active products at home, and only cleansing and moisture in the salon",
+      "Darker skin: sun protection from the first day, and no squeezing spots, so that no marks are left",
+      "A teenager under 18: a parent's consent"
+    ]
+  },
+  "adjust": {
+    "intro": "In this plan the adjustment is mainly in the home routine and the pace. Decide by the [[Fitzpatrick scale]] and by the {{form:body}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "Darker skin or skin prone to marks, sensitive skin, pregnancy, a prescription product.",
+      "m": "Fitzpatrick II–III, blackheads and a few spots.",
+      "r": "Thick, oily skin, with no sensitivity, that has already used an active cleanser."
+    },
+    "rows": [
+      [
+        "Cleansing at home",
+        "A gentle body cleanser",
+        "A cleanser with BHA at a cosmetic strength, a few times a week",
+        "A cleanser with BHA at a cosmetic strength, every day"
+      ],
+      [
+        "Exfoliation in the salon",
+        "Enzyme or gommage",
+        "Enzyme or a gentle body AHA",
+        "Following 21.14, one area"
+      ],
+      [
+        "Extractions",
+        "A few, only ripe ones",
+        "Following 21.12",
+        "Following 21.12"
+      ],
+      [
+        "Marks",
+        "Sun protection from the first day",
+        "Protection on exposed areas",
+        "Protection on exposed areas"
+      ],
+      [
+        "Visits",
+        "Every 4–6 weeks",
+        "Every 4 weeks",
+        "Every 3–4 weeks"
+      ],
+      [
+        "When to refer",
+        "No improvement after 3 months, or it gets worse",
+        "No improvement after 3 months",
+        "No improvement after 3 months"
+      ]
+    ],
+    "why": "<b>Why wait 3 months:</b> the skin needs several renewal cycles before you see a change. If after 3 months of the right routine there is no improvement, it is no longer within your scope."
+  },
+  "prep": {
+    "cards": [
+      [
+        "At the first visit",
+        "A map of the back and chest, a photo with consent, and a list of what she does today: soap, sport, clothes."
+      ],
+      [
+        "The home routine",
+        "Written on a sheet, 3 steps at most, with the times of day."
+      ]
+    ],
+    "why": "<b>Why 3 steps:</b> a client sticks to a short routine. A long list is dropped after a week."
+  },
+  "equipment": [
+    "A magnifying lamp and a back and chest chart",
+    "A camera, a photo consent form",
+    "A gentle body cleanser and a cleanser with BHA at a cosmetic strength (to recommend for home)",
+    "Back cleansing equipment following 21.12"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "body",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and the {{form:body}}, and signs the {{form:treatment-consent}}. Ask about medicines, prescription products, sport, sweating, clothes and pregnancy.",
+      "why": "<b>Why every time:</b> medicines, blood pressure, pregnancy and the state of the skin change from one visit to the next. The answers here decide whether you treat and in which column.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the \"when not to treat\" list applies, or the client is not sure and does not want to answer: do not treat today."
+    },
+    {
+      "title": "Assessment and sorting",
+      "text": "Under the lamp: blackheads, small spots, lumps, scars, marks. And small, uniform bumps that itch. Mark them on the map.",
+      "why": "<b>Why sort:</b> only mild acne stays with you. Everything else is referred now, not after 3 months.",
+      "check": "The acne is mild: a few small spots, with no lumps and no scars.",
+      "stop": "Lumps, scars, many spots, or uniform bumps that itch: refer her to her GP or a dermatologist."
+    },
+    {
+      "title": "Home routine",
+      "text": "Build a 3-step routine together: a shower straight after sweating, the cleanser from the table, left on for a minute before rinsing, and a light cream. Breathable, clean sports clothes.",
+      "why": "<b>Why a minute:</b> a cleanser with an active ingredient needs a short contact time to work. Rinsing it straight off wastes it.",
+      "check": "The client can repeat the routine in her own words.",
+      "stop": "The client uses a prescription product: do not add an active one."
+    },
+    {
+      "title": "Salon treatment",
+      "text": "A back cleanse following 21.12, with exfoliation as in the table. On the chest: cleansing, enzyme and a mask, with no extractions.",
+      "why": "<b>Why no extractions on the chest:</b> the skin on the chest is thin and more prone to scarring than the back.",
+      "check": "The skin is calm at the end.",
+      "stop": "An unusual reaction: stop and record it."
+    },
+    {
+      "title": "Follow-up",
+      "text": "At every visit: a map and a photo in the same lighting, and one question: which parts of the routine is she really doing.",
+      "why": "<b>Why ask:</b> without knowing what she does, you cannot tell whether the plan is not working or is not being followed.",
+      "check": "There is an improvement since the last visit, or the routine has been updated.",
+      "stop": "It gets worse, or there is no improvement after 3 months: refer her to a dermatologist."
+    }
+  ],
+  "after": {
+    "items": [
+      "A shower straight after sport or sweating",
+      "An active cleanser as in the routine, a minute before rinsing",
+      "Breathable, clean clothes and a clean towel",
+      "No squeezing and no scratching",
+      "Sun protection on exposed areas"
+    ],
+    "why": "<b>Why:</b> sweat left on the skin and friction from clothes block the pores. Squeezing turns a small spot into a mark."
+  },
+  "doctor": "Refer her to a dermatologist for: painful lumps, scars, acne that is spreading, acne that gets worse, or no improvement after 3 months of the right routine. Small, uniform bumps that itch and do not respond to treatment: suspected yeast folliculitis, so refer her to her GP.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "A visit every 4 weeks, for 3 months. Then maintenance every 6–8 weeks."
+      ],
+      [
+        "Records you must keep",
+        "A map and a photo at every visit, the home routine you gave, and what the client actually does."
+      ]
+    ],
+    "why": "<b>Why:</b> the decision whether to refer after 3 months rests on these records."
+  },
+  "tip": "UK note: if you use an AHA or the 21.14 peel in the salon (standard and less strict columns), it counts as a superficial peel, so the UK prerequisites in 21.14 apply to that step. UK cosmetics may contain no more than 2% salicylic acid (most products), so any BHA cleanser you recommend for home must stay within that. A strong BHA peel (e.g. 14–30%) is not a compliant cosmetic in the UK. Set the date of the 3-month check in advance, and tell the client at the start that if there is no improvement, you will refer her. A client who has heard this in advance does not feel she has been given up on.",
+  "glossary": [
+    [
+      "BHA (salicylic acid)",
+      "An acid that dissolves in oil, so it gets into the pore and clears blockages. On the body you use it only on a small area."
+    ],
+    [
+      "yeast folliculitis (Malassezia)",
+      "Inflammation of the hair follicles caused by a yeast that lives on the skin. It looks like acne on the back and chest, but the bumps are small, all the same size, itchy and have no blackheads. It needs treatment from a doctor."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "Prescription tablets for severe acne. The skin becomes thin, dry and easily injured, so during treatment and for six months after it, no peels, no extractions and no waxing."
+    ],
+    [
+      "comedones",
+      "Blocked pores. A blackhead is an open blockage that has darkened as it oxidises in the air. A whitehead is a closed blockage under the skin."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and rarely burns."
+    ],
+    [
+      "AHA (alpha hydroxy acids)",
+      "A group of acids that loosen the bond between dead skin cells in the top layer. Lactic and mandelic acid belong to this group."
+    ]
+  ],
+  "purpose": "To improve mild acne on the back and chest with a home routine and follow-up, and to refer in time what is outside cosmetic scope.",
+  "sources": [
+    "DermNet: acne on the back and chest, and when it is medical",
+    "DermNet: Malassezia folliculitis on the back and chest",
+    "DermNet: isotretinoin, no peels or waxing during treatment",
+    "Cosmetic limits for acids in professional and ready-made products (EU regulations and FDA, background research for the peels chapter)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45 minutes per visit"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Oily skin with mild acne"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, no acids"
+    ],
+    [
+      "Frequency",
+      "Every 4 weeks, for 3 months"
+    ],
+    [
+      "Level",
+      "Experienced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Carrying on for months with acne that does not improve",
+      "A check after 3 months, and if there is no improvement, refer."
+    ],
+    [
+      "A routine of 7 products",
+      "3 steps, written on a sheet."
+    ],
+    [
+      "Adding an acid for a client using a prescription cream",
+      "Cleansing and moisture only."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Most of the work will be at home, and I will check in with you every month. If there is no improvement after 3 months, I will send you to a dermatologist.\""
+    ],
+    [
+      "During",
+      "\"This is the map of your back today. Next time we will compare.\""
+    ],
+    [
+      "After",
+      "\"A shower straight after a workout, the cleanser on your skin for a minute, and clean clothes. Those are the three things.\""
+    ]
+  ]
+}

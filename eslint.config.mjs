@@ -13,6 +13,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Generated static site (protocol book web edition), built by docs/protocol-book/gen_web.mjs
+    "sites/**",
   ]),
   // The design system, enforced: inline styles read the tokens in
   // app/globals.css and never a raw font size, radius or shadow.

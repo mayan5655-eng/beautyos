@@ -1,0 +1,258 @@
+{
+  "id": "24-11-homecare-feet",
+  "chapter": 24,
+  "chapterTitle": "Home care plans",
+  "number": "24.11",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Foot care at home",
+  "subtitle": "A routine for the feet between pedicures: a cream that softens hard skin, gentle filing, suitable shoes, and checking. No blades and no cutting corns at home.",
+  "tags": [
+    "Depth: home routine",
+    "A 15-minute explanation",
+    "All feet",
+    "A check at every pedicure"
+  ],
+  "what": {
+    "text": "Guidance for home. Hard skin and cracked heels ([[heel fissure]]) are treated with a softening cream, for example with [[urea]], and with gentle, gradual filing, never with a blade or scissors. Add comfortable shoes, clean socks, and drying between the toes. A client with diabetes has extra rules.",
+    "why": "<b>Why it works:</b> hard skin forms where there is pressure and friction. When it is cut away, it comes back faster, and there is a risk of a wound and infection. A softening cream and gentle filing keep it thin. Cracks in the heel close when the skin is soft and supple."
+  },
+  "suits": [
+    "Hard skin on the heels and the ball of the foot",
+    "Cracked heels that are not bleeding",
+    "A regular pedicure client",
+    "A client with diabetes under medical follow-up, with the extra rules",
+    "Pregnancy and breastfeeding: allowed"
+  ],
+  "contra": {
+    "items": [
+      "Deep, painful or bleeding cracks: refer her to her GP or a podiatrist",
+      "Diabetes with a wound, a change of colour, reduced sensation or a crack in the heel: refer her to her GP or a podiatrist straight away, and no treatment at home",
+      "An inflamed ingrown toenail, fungus between the toes or in the nail, a corn with a core that presses inwards, or a viral wart: refer her",
+      "A wound that does not heal, or swelling and heat in the foot: refer her to her GP"
+    ],
+    "why": "<b>Why:</b> in a client with diabetes, a small wound on the foot can turn into an ulcer that does not hurt and does not heal. A deep crack or fungus is a way in for infection. These are areas for a GP and a podiatrist.",
+    "adapt": [
+      "Diabetes under follow-up: no strong filing, no hot water, check the feet every day with a mirror, and no cream between the toes",
+      "Sportswomen: socks that wick away moisture, and shoes in the right size",
+      "Pregnancy and breastfeeding: allowed. If it is hard to reach the feet, help from a family member"
+    ]
+  },
+  "adjust": {
+    "intro": "Everyone gets the same principles. The difference is in how hard to file and in the checking, according to the {{form:nails}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "Diabetes, reduced circulation or sensation, older age, thin skin, a history of wounds.",
+      "m": "Moderate hard skin, no medical problem.",
+      "r": "Thick, hard skin, no medical problem, already familiar with the routine."
+    },
+    "rows": [
+      [
+        "Softening cream",
+        "Gentle, following the manufacturer, not between the toes",
+        "With urea, following the manufacturer",
+        "With urea, following the manufacturer"
+      ],
+      [
+        "Filing",
+        "Only as her GP or podiatrist has told her",
+        "A gentle file, once or twice a week",
+        "A gentle file, several times a week"
+      ],
+      [
+        "Soaking",
+        "No long soaks. Lukewarm water only, and check the temperature with the elbow or a thermometer",
+        "Lukewarm, short",
+        "Lukewarm, short"
+      ],
+      [
+        "Checking",
+        "Every day, including the sole (the underside of the foot), with a mirror",
+        "Once a week",
+        "Once a week"
+      ],
+      [
+        "Drying between the toes",
+        "Always, gently",
+        "Always",
+        "Always"
+      ],
+      [
+        "Shoes",
+        "Closed, comfortable, check inside before putting them on",
+        "Comfortable, in the right size",
+        "Comfortable, in the right size"
+      ]
+    ],
+    "why": "<b>Why:</b> when sensation in the foot is reduced, the client does not feel a wound or water that is too hot. That is why the check is daily there, and filing only follows medical advice."
+  },
+  "prep": {
+    "cards": [
+      [
+        "During the pedicure",
+        "Look at the hard skin, the cracks, the nails and between the toes, and record them in the {{form:nails}}."
+      ],
+      [
+        "Ask",
+        "About diabetes, circulation, sensation, and which shoes she wears most of the day."
+      ]
+    ],
+    "why": "<b>Why:</b> diabetes changes the whole routine. And the shoe, more than any cream, decides where the hard skin forms."
+  },
+  "equipment": [
+    "A softening foot cream, for example with [[urea]]",
+    "A gentle foot file to show her",
+    "A small mirror for checking",
+    "A printable home routine card"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Forms and a look",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. Record the state of the skin and nails together in the {{form:nails}}.",
+      "why": "<b>Why:</b> a medical problem in the foot is not treated at home.",
+      "check": "There is no deep crack, wound, fungus or other sign for referral.",
+      "stop": "There is such a sign, or diabetes with a change in the foot: refer her to her GP or a podiatrist."
+    },
+    {
+      "title": "Cream",
+      "text": "Explain: softening cream every evening on the heels and the hard areas, following the manufacturer. Not between the toes. Cotton socks afterwards, if she finds that comfortable.",
+      "why": "<b>Why not between the toes:</b> moisture between the toes invites fungus.",
+      "check": "She knows where and when."
+    },
+    {
+      "title": "Filing",
+      "text": "Show her gentle filing with a file, on dry skin or after a shower following the manufacturer, in a few strokes. Not until the skin is pink or tender. No blades, razors or scissors.",
+      "why": "<b>Why gently:</b> hard skin is removed gradually. Taking it all off at once makes a wound, and the skin comes back thicker.",
+      "check": "She files gently."
+    },
+    {
+      "title": "Drying and checking",
+      "text": "After a shower: dry between the toes. Check the foot as the table says, including the sole, with a mirror.",
+      "why": "<b>Why a mirror:</b> most people cannot see the underside of the foot. A wound you do not see does not get treated.",
+      "check": "She knows what to look for."
+    },
+    {
+      "title": "Shoes",
+      "text": "Talk about the shoe: size, width, heel. Clean socks every day.",
+      "why": "<b>Why:</b> hard skin forms where the shoe presses. Without changing the shoe, it will come back.",
+      "check": "She knows what to check in a shoe."
+    },
+    {
+      "title": "Diabetes",
+      "text": "For a client with diabetes: all the rules in the stricter column, no home treatment of a crack, corn or nail, and pedicures only following 20.8.",
+      "why": "<b>Why:</b> on a diabetic foot, a small home treatment can turn into a wound that does not heal.",
+      "check": "The client knows what is not done at home."
+    }
+  ],
+  "after": {
+    "items": [
+      "Softening cream every evening on the heels, not between the toes",
+      "Gentle filing with a file, not with a blade or scissors",
+      "Dry between the toes",
+      "Clean socks and shoes in the right size",
+      "A bleeding crack, a wound, swelling or a change of colour: see her GP or a podiatrist",
+      "With diabetes: check with a mirror every day"
+    ],
+    "why": "<b>Why:</b> hard skin comes back if it is not cared for at home. A short, regular routine keeps the heels soft until the next pedicure."
+  },
+  "doctor": "Refer her to her GP or a podiatrist for: deep, painful or bleeding cracks, a wound that does not heal, an inflamed ingrown toenail, fungus, a corn with a core or a viral wart, swelling and heat in the foot. In a client with diabetes: any wound, crack, change of colour or reduced sensation, straight away.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Guidance once, and a short check at every pedicure."
+      ],
+      [
+        "Records to keep",
+        "The state of the skin and nails, diabetes or circulation, the advice given and any referrals."
+      ]
+    ],
+    "why": "<b>Why:</b> for a client with diabetes, the record shows that you checked, explained and referred in time."
+  },
+  "tip": "Ask the client to bring the shoes she wears most. When you see the wear on the sole, you understand at once why the hard skin is where it is.",
+  "glossary": [
+    [
+      "heel fissure",
+      "Cracks in the thick, dry skin of the heel. Shallow cracks are treated with cream. Deep or bleeding cracks are referred."
+    ],
+    [
+      "urea",
+      "A substance that softens hard skin and holds water in it. Found in foot creams at different strengths, following the manufacturer."
+    ],
+    [
+      "podiatrist",
+      "A health professional who treats problems of the foot: corns, ingrown toenails and the diabetic foot."
+    ]
+  ],
+  "purpose": "To keep the skin soft and the heels intact between pedicures, without risky home treatment.",
+  "sources": [
+    "Research review on pedicure: hard skin is smoothed, not removed, no sharp tools, referral for bleeding cracks",
+    "DermNet: the diabetic foot, reduced sensation and ulcers inside hard skin",
+    "California Board of Barbering and Cosmetology: guidance for safe pedicures",
+    "NHS and DermNet: fungal nail infection"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "A 15-minute explanation"
+    ],
+    [
+      "Depth",
+      "Home routine"
+    ],
+    [
+      "Skin types",
+      "All feet"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed"
+    ],
+    [
+      "Frequency",
+      "A check at every pedicure"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Recommending a blade for hard skin",
+      "A gentle file, gradually."
+    ],
+    [
+      "Cream between the toes",
+      "Only on the heels and the hard areas."
+    ],
+    [
+      "Not asking about diabetes",
+      "Ask at every visit."
+    ],
+    [
+      "Treating a bleeding crack at home",
+      "Refer her."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"We do not take hard skin off all at once. A little each time, and cream every evening.\""
+    ],
+    [
+      "During",
+      "\"After the shower, dry well between the toes. That is where fungus starts.\""
+    ],
+    [
+      "After",
+      "\"Next time, bring the shoes you wear most. We will see where they press.\""
+    ]
+  ]
+}

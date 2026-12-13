@@ -1,0 +1,166 @@
+{
+  "id": "02-10-no-patch-test-refer",
+  "chapter": 2,
+  "chapterTitle": "Consultation and skin analysis",
+  "number": "2.10",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "When not to patch test, and to refer to a doctor",
+  "subtitle": "A client who has had a severe allergic reaction: why you do not test in the salon, how to refer to a dermatologist, and what you can offer her in the meantime.",
+  "tags": [
+    "No test in the salon",
+    "15–20 minutes",
+    "All skin types",
+    "Whenever a severe reaction comes up"
+  ],
+  "what": {
+    "text": "Some clients must not have a substance tested in the salon: anyone who has had a severe reaction to a substance or to a family of substances. For example swelling of the eyelids, face or neck, blisters, or difficulty breathing. For them you do not do a [[patch test]], you do not use the substance or its family, and you refer to a dermatologist for investigation (in the profession: [[allergy patch tests]]).",
+    "why": "<b>Why it works:</b> in someone who is already sensitive, even a small amount behind the ear can cause a strong reaction. Repeated tests can increase the sensitivity. A dermatologist tests under controlled conditions and finds out exactly which substance she is allergic to, and that helps you choose an alternative."
+  },
+  "suits": [
+    "A client who had a severe reaction to hair dye, brow or lash tint, or black henna",
+    "A client who swelled up or got blisters after a treatment elsewhere",
+    "A client who reacted to a patch test in your salon",
+    "A client with recurring reactions to an unknown cause"
+  ],
+  "contra": {
+    "items": [
+      "A severe reaction in the past to a substance or its family: do not test, and do not use the substance or its family",
+      "A reaction that is still active (redness, swelling, a rash): do not treat the area until it has passed, and refer to a doctor",
+      "Difficulty breathing or swelling of the lips, tongue or eyes right now: call 999 at once"
+    ],
+    "why": "<b>Why:</b> a repeat allergic reaction is often stronger than the last one. The test itself is an exposure, so in a very sensitive client it is already a risk.",
+    "adapt": [
+      "Treatments that do not involve the substance or its family are allowed, with products whose ingredients have been checked",
+      "Allergy to oxidative tint: brow shaping without tint is possible, and make-up she chooses herself",
+      "After investigation by a dermatologist: choose according to what was found, and keep the finding in the record"
+    ]
+  },
+  "adjust": {
+    "intro": "There is no column in which the problem substance is tested. The columns decide how you handle the other treatments for such a client. Use the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "A severe reaction in the past (facial swelling, blisters, difficulty breathing), several allergies, atopic skin.",
+      "m": "A clear local reaction to one known substance, which did not spread.",
+      "r": "There is no less strict column in this protocol. A client with a severe reaction in the past works in the stricter column, and a client with a local reaction to one substance in the standard column."
+    },
+    "rows": [
+      ["Testing the substance that caused the reaction", "No", "No", "No"],
+      ["Substances from the same family", "No, not even \"alternatives\"", "No, until investigated by a dermatologist", "No, until investigated by a dermatologist"],
+      ["Other products in the treatment", "Few ingredients, no fragrance, and a patch test for every new one", "A patch test for every new one", "A patch test for every new one"],
+      ["First treatment after the investigation", "A small area first, the low end", "The low end", "The low end"],
+      ["A reaction during treatment", "Stop at once and rinse with lukewarm water. Difficulty breathing or swelling of the lips: call 999", "As in the stricter column", "As in the stricter column"]
+    ],
+    "why": "<b>Why:</b> a large share of clients allergic to PPD also react to the \"alternatives\" sold as safer. So you do not try an alternative from the same family without investigation by a doctor."
+  },
+  "prep": {
+    "cards": [
+      ["When the client tells you", "Listen to the whole story before you say anything: what the substance was, what happened, after how long, what the doctor said."],
+      ["Before you start", "The {{form:general}} with the allergy question in detail, and the extended allergy questionnaire (2.9)."]
+    ],
+    "why": "<b>Why listen first:</b> a client who has had a severe reaction is sometimes anxious, and sometimes plays down what happened so she can have the treatment. Accurate details are the basis for the decision."
+  },
+  "equipment": [
+    "Consultation form and extended allergy questionnaire",
+    "Ingredient lists of the products in the salon",
+    "A short referral letter for a dermatologist",
+    "The emergency number 999 displayed in the room",
+    "A prominent marking for the client record"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Hearing the story",
+      "text": "Ask: Which substance did you react to? What did you see: local itching and redness, or swelling, blisters and difficulty breathing? After how long? How long did it last? Did you see a doctor, and what did they say?",
+      "why": "<b>Why all the details:</b> slight local irritation that passed within an hour is very different from swelling of the whole face. The decision depends on it.",
+      "check": "There is a full description, with the substance and the reaction.",
+      "stop": "The reaction was severe: do not test. Carry on with the next steps."
+    },
+    {
+      "title": "No test",
+      "text": "Explain to the client that you will not patch test this substance or substances from the same family, even if she asks to \"just try\".",
+      "why": "<b>Why not \"just try\":</b> the test is an exposure to the same substance. In someone already sensitive, the reaction can be stronger than the last one, and it is out of your control.",
+      "check": "The client understands why, and does not feel turned away.",
+      "stop": "She insists: do not treat with the substance. The decision is yours, not hers."
+    },
+    {
+      "title": "Referral to a dermatologist",
+      "text": "Recommend that she sees a dermatologist for allergy investigation. Give her a short note: the substance, the reaction, and when. Ask her to come back with what was found.",
+      "why": "<b>Why investigate:</b> a dermatologist tests under controlled conditions and finds out exactly which substance she is allergic to. That opens up options for her, rather than only closing them.",
+      "check": "She has a note, and she knows why she is going."
+    },
+    {
+      "title": "Marking the record",
+      "text": "Write in a prominent place in the record: the substance, the family of substances, the reaction, \"do not test in the salon\" and the date. Check the ingredient lists of the products you use.",
+      "why": "<b>Why prominently:</b> on a busy day, or when a colleague covers for you, the warning needs to be the first thing anyone sees.",
+      "check": "The record is marked, and the products she must not have are known."
+    },
+    {
+      "title": "What you can offer",
+      "text": "Build the client a plan without the substance: treatments that do not involve it, with products whose ingredients have been checked, and a patch test for every other new product following 2.4.",
+      "why": "<b>Why:</b> an allergy to tint or adhesive does not close the whole salon to her. A client who leaves with a plan comes back, and a client who leaves with only a \"no\" goes somewhere else that may not ask.",
+      "check": "There is a written plan, without the substance and its family."
+    },
+    {
+      "title": "If a reaction starts during a treatment",
+      "text": "Stop at once, remove the product with lukewarm water, and do not apply any new product. Swelling of the lips, tongue or eyes, or difficulty breathing: call 999 at once and do not leave the client alone.",
+      "why": "<b>Why at once:</b> a severe reaction develops within minutes. Every minute of waiting, or an attempt to \"calm it with a cream\", delays help.",
+      "check": "You know where the phone is and what the number is, before it happens.",
+      "stop": "Any sign of difficulty breathing: call 999."
+    }
+  ],
+  "after": {
+    "items": [
+      "See a dermatologist for allergy investigation, and come back with what was found",
+      "Do not try \"alternatives\" from the same family of substances on her own",
+      "Tell every salon and every therapist about the allergy",
+      "With a reaction at home: rinse with lukewarm water, do not apply any new product, and with difficulty breathing call 999 at once"
+    ],
+    "why": "<b>Why:</b> a client who knows exactly what she is allergic to protects herself outside your salon too."
+  },
+  "doctor": "Every client with a severe reaction in the past is referred to a dermatologist for allergy investigation. A reaction that is still active, spreading or does not pass within two days: to a doctor. Swelling of the lips, tongue, eyes or neck, or difficulty breathing: an emergency, call 999.",
+  "series": {
+    "cards": [
+      ["Follow-up", "When the client comes back from the investigation, update the record and rebuild the list of allowed products."],
+      ["Records you must keep", "The substance and its family, a description of the reaction, \"do not test in the salon\", the referral and date, and what came back from the doctor."]
+    ],
+    "why": "<b>Why:</b> the record shows that you recognised a risk and acted correctly. Without it, another therapist might test her again."
+  },
+  "tip": "When you refuse to test, give one clear reason and an alternative plan. \"I will not test, because for you the test itself is dangerous. But we can shape your brows without tint, and here is what else we will do.\" A client who is given an alternative does not feel rejected.",
+  "glossary": [
+    ["patch test", "Applying a little of the product to a hidden area in the salon and reading it after a set time. It is not done on anyone who has already reacted severely."],
+    ["allergy patch tests", "Allergy investigation with a dermatologist: patches with different substances on the back, read after a few days. They show exactly which substance causes the allergy."],
+    ["Fitzpatrick scale", "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. I is the fairest, VI the darkest."],
+    ["PPD (para-phenylenediamine)", "A dye in hair, brow and lash tints and in black henna. Allergy to it is lifelong, and often extends to similar substances."]
+  ],
+  "purpose": "To recognise a client who must not have a substance tested, refer her for investigation, and offer her a safe treatment without the substance.",
+  "sources": [
+    "DermNet: PPD allergy, cross-reaction to alternatives, the limits of the patch test and the risk of repeated testing",
+    "NHS: hair dyes and black henna",
+    "Guidance from the California board for beauty professionals on lash and brow treatments (background research)"
+  ],
+  "reviewed": null,
+  "glance": [
+    ["Time", "15–20 minutes"],
+    ["Depth", "No test in the salon"],
+    ["Skin types", "All"],
+    ["Pregnancy and breastfeeding", "Allowed"],
+    ["Frequency", "Whenever a severe reaction comes up"],
+    ["Level", "Beginner"]
+  ],
+  "mistakes": [
+    ["\"We will test behind the ear, just a small spot\"", "For a client who reacted severely, do not test at all."],
+    ["Offering \"PPD-free tint\" as the answer", "A large share of allergic clients also react to the alternatives. Only after investigation."],
+    ["Writing the allergy in a small note", "A prominent marking in the record, with \"do not test in the salon\"."],
+    ["Sending the client home with only a refusal", "Always with a referral and an alternative plan."]
+  ],
+  "say": [
+    ["Before", "\"Tell me exactly what happened then: what you saw, after how long, and what the doctor said.\""],
+    ["During", "\"I will not test this product, not even on a small spot. For you, the test itself could cause a reaction.\""],
+    ["After", "\"It would be worth seeing a dermatologist for allergy testing. Come back to me with the results, and in the meantime there are lots of treatments we can do without this product.\""]
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "id": "16-14-brows-alopecia",
+  "chapter": 16,
+  "chapterTitle": "Threading and brows",
+  "number": "16.14",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Brows with hair loss (alopecia)",
+  "subtitle": "A client with medical hair loss in her brows: you do not treat the hair loss. Camouflage gently, teach her to fill in, and refer her to a doctor when the hair loss is new or sudden.",
+  "tags": [
+    "Depth: no removal, camouflage only",
+    "30 minutes",
+    "Everyone",
+    "As needed"
+  ],
+  "what": {
+    "text": "[[alopecia]] is hair loss with a medical cause. It can appear in round patches, across the whole brow, or after chemotherapy. The beauty therapist does not treat the hair loss itself. Your role is to camouflage it: filling in with pencil or powder, a shape that suits the hair that is left, and sometimes a referral to a permanent make-up artist, when the skin is intact and the hair loss is stable.",
+    "why": "<b>Why it works:</b> brows frame the face and give it expression. When they fall out, the face looks different, and many clients feel that everyone can see it. Good camouflage gives back the frame without touching the follicles."
+  },
+  "suits": [
+    "A client with a diagnosis of alopecia who wants camouflage",
+    "A client after chemotherapy, when the skin is intact",
+    "A client whose brows have thinned with age",
+    "All skin types, pregnancy and breastfeeding"
+  ],
+  "contra": {
+    "items": [
+      "New or sudden hair loss, or hair loss in round patches, that has not been checked: do not shape and do not remove. Refer her to a doctor before anything else",
+      "Scaling, redness or broken hairs in the brow: refer her to a doctor",
+      "Damaged skin, a wound or a rash in the area: no",
+      "Any hair removal from inside a brow that is losing hair: no"
+    ],
+    "why": "<b>Why:</b> hair loss in the brows can be a sign of a medical problem, such as alopecia, a thyroid problem or a fungal infection. An early diagnosis matters. And every hair left in a brow like this is precious, so you do not pluck.",
+    "adapt": [
+      "During chemotherapy: only filling in with make-up, and teaching. No tint, henna or lamination, and no removal. The skin is sensitive and infections are more dangerous",
+      "A client who wants tint on the hairs that are left: only when the skin is intact, after a patch test, with a product labelled for brows, and following 16.7. No tint during pregnancy or breastfeeding, only filling in with make-up",
+      "A client who wants permanent make-up: refer her to a qualified practitioner, and let that practitioner talk to the client about what her doctor said"
+    ]
+  },
+  "adjust": {
+    "intro": "There is no removal here, so the table is about how gentle the camouflage needs to be. Decide from the state of the skin, the [[Fitzpatrick scale]] and the {{form:brows-lashes}}.",
+    "who": {
+      "s": "Chemotherapy or active medical treatment, sensitive or dry skin, active hair loss.",
+      "m": "Stable alopecia that has been checked, normal skin.",
+      "r": "Thinning with age, normal skin."
+    },
+    "rows": [
+      [
+        "Products",
+        "Fragrance-free, products she already knows",
+        "Gentle",
+        "Standard"
+      ],
+      [
+        "Tools",
+        "Disposable only",
+        "Disposable or her own",
+        "Disposable or her own"
+      ],
+      [
+        "Hair removal",
+        "No",
+        "Not inside the brow",
+        "Not inside the brow"
+      ],
+      [
+        "Tint on the hairs that are left",
+        "No",
+        "After a patch test",
+        "After a patch test"
+      ],
+      [
+        "Pressure while filling in",
+        "A very light touch",
+        "Light",
+        "Normal"
+      ],
+      [
+        "Follow-up",
+        "Whatever she needs",
+        "A few times a year",
+        "As needed"
+      ]
+    ],
+    "why": "<b>Why:</b> during active medical treatment the skin may be thin and dry, and the body defends itself less well against infection. Any scratch can turn into a problem. So in the stricter column, only gentle make-up and disposable tools."
+  },
+  "prep": {
+    "cards": [
+      [
+        "In conversation",
+        "Ask gently: when the hair loss started, whether it has been checked, and what the doctor said. Do not guess a diagnosis."
+      ],
+      [
+        "What she brings",
+        "Her own make-up products, and a photo of her brows from before the hair loss, if she has one and wants to show it."
+      ]
+    ],
+    "why": "<b>Why a photo from before:</b> it shows her natural shape. Camouflage that brings back that shape looks the most natural."
+  },
+  "equipment": [
+    "Brow pencils in several shades, sharpened before every client",
+    "Brow powder and a disposable angled brush",
+    "Disposable brow brush",
+    "A flexible stencil if needed",
+    "Gentle fragrance-free wipes",
+    "A mirror"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "brows-lashes",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}}, the {{form:brows-lashes}} and the {{form:treatment-consent}}. Ask when the hair loss started and whether it has been checked.",
+      "why": "<b>Why ask whether it has been checked:</b> hair loss that has not been checked is a referral first. You can teach her to fill in on the same day, but not instead of the doctor.",
+      "check": "The hair loss has been checked, or the client has been referred.",
+      "stop": "New, sudden hair loss that has not been checked: explain, and refer her to a doctor before anything else."
+    },
+    {
+      "title": "Mapping without removal",
+      "text": "Mark a line by the face (16.1) and by the photo from before the hair loss. The hairs that are left are part of the line.",
+      "why": "<b>Why follow the photo:</b> her original line is familiar to her and to the people around her. A completely new line will feel strange to her.",
+      "check": "The line is marked and agreed."
+    },
+    {
+      "title": "Choosing the shade",
+      "text": "Choose a shade slightly lighter than her hair colour, or than her roots if she colours her hair. Test it on the back of the hand, then on the brow.",
+      "why": "<b>Why slightly lighter:</b> a brow that is too dark on skin with no hair looks drawn on. A slightly lighter shade blends in and looks natural.",
+      "check": "The shade is chosen."
+    },
+    {
+      "title": "Filling in with hair strokes",
+      "text": "Draw short, fine strokes in the direction of growth, from the start of the brow to the tail. Softest at the start, slightly more defined at the arch and the tail.",
+      "why": "<b>Why short strokes:</b> a continuous line looks like a drawing. Short strokes imitate real hairs.",
+      "check": "The brow looks natural close up and from a distance."
+    },
+    {
+      "title": "Teaching",
+      "text": "Let her do the other side herself, and correct her. Write down the shades and the order for her.",
+      "why": "<b>Why she does one side:</b> you are not there every morning. When she has done it once in front of you, she leaves with confidence.",
+      "check": "She fills in on her own."
+    }
+  ],
+  "after": {
+    "items": [
+      "No plucking, not even a single hair from the brow",
+      "Remove the make-up gently, without rubbing",
+      "Go back to the doctor if the hair loss gets worse or changes",
+      "Send you a photo if she has a question about the shape"
+    ],
+    "why": "<b>Why no rubbing:</b> rubbing pulls out hairs that are already weak. Gentle removal keeps what is there."
+  },
+  "doctor": "Refer her to her GP if there is: new or sudden hair loss in the brows, or hair loss in round patches. Hair loss in the brows together with hair loss on the scalp, the lashes or the body. Hair loss with tiredness, a change in weight or sensitivity to cold. Scaling, redness or broken hairs in the brow.",
+  "series": {
+    "cards": [
+      [
+        "Follow-up",
+        "A few times a year to update the shape and shade, or when things change."
+      ],
+      [
+        "Records you must keep",
+        "Whether the hair loss has been checked, what the doctor told her (in her words), shades, shape, photos with consent."
+      ]
+    ],
+    "why": "<b>Why record it in her words:</b> you do not diagnose. You record what she told you, and that is what belongs in a beauty therapist's records."
+  },
+  "tip": "Ask her at the start of the appointment whether she wants to talk about the hair loss or not. Some clients want to tell you, and some only want brows. Both answers are fine.",
+  "glossary": [
+    [
+      "alopecia",
+      "Hair loss with a medical cause, sometimes in round patches. A doctor diagnoses and treats the hair loss. The beauty therapist only camouflages it."
+    ],
+    [
+      "brow mapping",
+      "Marking three points by the proportions of the face: where the brow starts, where the arch is highest and where the brow ends."
+    ],
+    [
+      "patch test",
+      "Applying a little of the mixed product to a small spot behind the ear or in the crook of the elbow and waiting as the manufacturer directs, usually 48 hours, before the first treatment and after a long break."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest and burns quickly, type VI the darkest. The darker the skin, the more easily irritation leaves a mark."
+    ],
+    [
+      "permanent make-up",
+      "Pigment implanted into the skin with needles to draw a brow or a line. After every session the skin must heal completely before any treatment in the area."
+    ]
+  ],
+  "purpose": "To give the brow back its frame with gentle camouflage, without touching the hair loss itself and without delaying a referral to a doctor.",
+  "sources": [
+    "Accepted professional knowledge not verified in an open source (flagged for professional review): cosmetic camouflage and hair loss during chemotherapy",
+    "Professional literature on brow hair loss: signs that need a medical check",
+    "DermNet NZ: PPD allergy, patch testing and its limits, black henna (patch test before tint)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "30 minutes"
+    ],
+    [
+      "Depth",
+      "No removal, camouflage only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Yes"
+    ],
+    [
+      "Frequency",
+      "As needed"
+    ],
+    [
+      "Level",
+      "Intermediate"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Guessing a diagnosis",
+      "Ask what the doctor said, and refer her if it has not been checked."
+    ],
+    [
+      "Plucking a single hair \"to tidy up\"",
+      "In a brow that is losing hair, you do not pluck."
+    ],
+    [
+      "A shade that is too dark",
+      "Slightly lighter than her hair colour."
+    ],
+    [
+      "Doing everything for her",
+      "She does one side in front of you."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Would you like to tell me about the hair loss, or shall we focus on your brows? Either is fine.\""
+    ],
+    [
+      "During",
+      "\"Now it is your turn, on the other side. Short strokes, like hairs.\""
+    ],
+    [
+      "After",
+      "\"If you feel the hair loss is changing, go back to your doctor. And I am here for the shape of your brows.\""
+    ]
+  ]
+}

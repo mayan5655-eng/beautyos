@@ -1,0 +1,186 @@
+{
+  "id": "04-35-stressed-skin",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.35",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Stressed skin",
+  "subtitle": "For skin that reacts to stressful times with redness, spots and dryness: calming ingredients, breathing, and pressure points that slow everything down.",
+  "tags": ["Depth: skin surface only", "60 minutes", "All skin types", "Every 3–4 weeks"],
+  "purpose": "To calm skin that reacts to stress, and to give the client an hour in which her whole body comes down from the pressure.",
+  "what": {
+    "text": "Many clients say their skin \"goes haywire\" before an exam, during a busy spell at work or after nights without sleep: redness, spots, dryness and dull skin. The treatment has two parts. One part is for the skin: a gentle cleanse, ingredients that calm inflammation such as [[niacinamide]], and a calming mask. The other part is for the body: an opening ritual with breathing, and massage with [[pressure points]] on the face, neck and shoulders.",
+    "why": "<b>Why it works:</b> stress affects the skin through hormones and through the nerves in the skin, so stressed skin tends towards inflammation and sensitivity. A treatment does not remove the cause, but it calms the skin, and slow breathing with steady touch brings the body out of a state of alert. The aim is calmer skin and a client who understands what makes it worse."
+  },
+  "suits": [
+    "Skin that flares up in stressful times: redness, scattered spots, dryness",
+    "A client who mentions poor sleep, a clenched jaw or tight shoulders",
+    "Dull, tired skin with no defined skin problem",
+    "All skin types, including darker skin ([[Fitzpatrick scale]] IV–VI)"
+  ],
+  "contra": {
+    "items": [
+      "Acne with deep painful lumps ([[cysts]]): no massage over the area, and refer to a dermatologist",
+      "Skin infection, an open wound or an active herpes sore: postpone",
+      "Fever, illness or unexplained swelling in the neck: postpone",
+      "Facial injections in the last two weeks: do not press on the injected areas (see 14.13)"
+    ],
+    "why": "<b>Why:</b> massage and pressure move fluid and bring blood to the area. With an infection or deep inflammation this spreads the problem, and after injections pressure can move the product.",
+    "adapt": [
+      "Rosacea or sensitive skin: pressure points on the neck and shoulders only, and only stroking on the face",
+      "Active spots: skip them during the massage",
+      "Pregnancy and breastfeeding: a semi-reclined position or lying on her side, gentle touch only, no firm pressure and no essential oils"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group using the [[Fitzpatrick scale]] and what you see in the {{form:skin-assessment}}. On a particularly stressful day the skin reacts more strongly, so when in doubt, work in the stricter column.",
+    "who": {
+      "s": "Skin that is red or irritated on the day of the treatment, rosacea, darker skin (Fitzpatrick IV–VI), pregnancy and breastfeeding.",
+      "m": "Normal skin with scattered spots or dullness.",
+      "r": "Thick, oily skin with no sensitivity that has already had this treatment."
+    },
+    "rows": [
+      ["Warmth", "No steam, a short lukewarm towel", "A warm towel", "Steam from a distance, briefly"],
+      ["Exfoliation", "None", "Gentle enzyme", "Gentle enzyme"],
+      ["Extractions", "None", "Only ripe blackheads", "Up to 10 minutes, gently"],
+      ["Pressure points", "Neck and shoulders, light pressure", "Face, neck and shoulders, medium pressure", "Face, neck and shoulders, medium pressure"],
+      ["Mask", "Cool gel or alginate", "Calming, by skin type", "Calming, or oil-absorbing on the T-zone"],
+      ["Interval", "4 weeks", "3–4 weeks", "3 weeks"]
+    ],
+    "why": "<b>Why:</b> skin that reacts to stress is already irritated. Heat and exfoliation add more irritation, and on darker skin irritation leaves a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      ["When booking", "Offer a quiet hour with no phone in the room. Ask her to arrive with time to spare, not in a rush."],
+      ["Before you start", "Consultation form. Ask gently what has been happening lately and what makes her skin worse."]
+    ],
+    "why": "<b>Why ask:</b> when the client makes the link between the period she is going through and her skin herself, she understands why home care matters even when there are no spots."
+  },
+  "equipment": [
+    "Gentle cleanser and an oil cleanser",
+    "Warm and cool towels",
+    "Gentle enzyme exfoliant",
+    "Calming serum with niacinamide",
+    "Fragrance-free massage oil or massage cream",
+    "Calming mask: gel, alginate or cream",
+    "Moisturiser and sunscreen SPF 30 or higher",
+    "Gloves, gauze, skin antiseptic"
+  ],
+  "forms": ["general", "treatment-consent", "skin-assessment", "pregnancy"],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. Complete the {{form:skin-assessment}} together and ask about sleep, medication, and what her skin has been doing lately.",
+      "why": "<b>Why:</b> new medicines and hormonal changes can look like stressed skin. If there are painful lumps, or sudden acne with changes in her periods, that is a matter for a doctor.",
+      "check": "The form is signed and nothing on the \"when not to treat\" list applies.",
+      "stop": "Deep painful lumps, fever or unexplained swelling: do not treat, and refer."
+    },
+    {
+      "title": "Opening ritual and breathing",
+      "text": "The client lies comfortably. Place your palms flat on the décolleté, and with each of her out-breaths press lightly, three times. Then stroke slowly towards the armpits and the back of the neck (see 3.20).",
+      "why": "<b>Why:</b> slow breathing with steady touch tells the body it can relax. A client who relaxes in the first minute experiences the whole treatment differently.",
+      "check": "The client's breathing slows and her shoulders drop.",
+      "stop": "The client is not comfortable being touched on the décolleté: start at the shoulders."
+    },
+    {
+      "title": "Double cleanse",
+      "text": "An oil cleanser to remove make-up, then a gentle cleanser for the skin type. With your fingers and lukewarm water, removing with pressing movements.",
+      "why": "<b>Why double:</b> the oil dissolves make-up and sunscreen, and the second cleanser removes what is left without drying the skin.",
+      "check": "The make-up is off and the skin does not feel tight.",
+      "stop": "The skin reddens from the cleanser: rinse and switch to a gentler cleanser."
+    },
+    {
+      "title": "Mapping",
+      "text": "Under the lamp: where there is redness, spots, dryness and blockages. Mark them on the analysis form.",
+      "why": "<b>Why:</b> stressed skin changes from one treatment to the next. Mapping shows you and her whether there is a pattern, for example spots on the chin in every stressful period.",
+      "check": "The mapping is recorded.",
+      "stop": "A mole that has changed or an unclear sore: do not touch it, and refer."
+    },
+    {
+      "title": "Enzyme and extractions following the table",
+      "text": "A gentle enzyme exfoliant following the manufacturer's instructions; in the stricter column, skip it. Extractions only as the table allows and only what comes out with gentle pressure, followed by antiseptic.",
+      "why": "<b>Why so little:</b> stressed skin reacts with inflammation. Lots of extractions today means new spots tomorrow.",
+      "check": "The skin is smooth and not red.",
+      "stop": "Stinging from the enzyme or blood during an extraction: remove, apply antiseptic and stop."
+    },
+    {
+      "title": "Calming serum",
+      "text": "A serum with niacinamide or another calming ingredient, pressed in with your palms.",
+      "why": "<b>Why niacinamide:</b> a cosmetic ingredient that calms redness and helps the skin barrier. It is well tolerated by most skin types.",
+      "check": "The serum absorbs with no tingling.",
+      "stop": "Tingling: wipe off with water and switch to a simple hydrating serum."
+    },
+    {
+      "title": "Massage and pressure points",
+      "text": "10–15 minutes. Start with the shoulders and neck, then move to the jaw, cheeks, temples and forehead. At each point press slowly with the pad of your finger as the client breathes out, then release slowly (see 12.7 and 12.8). Pressure follows the table.",
+      "why": "<b>Why the jaw and temples:</b> that is where most stressed clients hold tension. Releasing them is felt straight away, and the face looks softer too.",
+      "check": "The jaw releases and the client breathes deeply.",
+      "stop": "Pain, dizziness or discomfort: lighten the pressure or stop."
+    },
+    {
+      "title": "Calming mask",
+      "text": "A mask following the table, applied with a brush, avoiding the eye area. While the mask is on, massage the hands or scalp.",
+      "why": "<b>Why massage during the mask:</b> the time is not wasted, and the client stays relaxed.",
+      "check": "The client is at ease and the mask is even.",
+      "stop": "Itching or stinging: remove at once."
+    },
+    {
+      "title": "Finish and a calm departure",
+      "text": "Remove the mask, then apply moisturiser and sunscreen. Help the client sit up slowly, and give her a glass of water and a minute before she stands (see 3.21).",
+      "why": "<b>Why slowly:</b> after an hour of relaxation her blood pressure may drop. Getting up quickly causes dizziness.",
+      "check": "The client is steady and knows what to do at home."
+    }
+  ],
+  "after": {
+    "items": [
+      "No new products in the coming week",
+      "A short routine: gentle cleanser, calming serum, moisturiser and sunscreen",
+      "Do not touch the face or squeeze spots, even when stressed",
+      "Two minutes of slow breathing before sleep, with the night cream",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why a short routine:</b> in a stressful period it is easy to give up on a long routine. A four-product routine is one that lasts."
+  },
+  "doctor": "Refer to a doctor if: there are painful lumps under the skin or acne that is leaving scars. Acne that appeared suddenly in adulthood together with irregular periods or excess hair. A rash that does not go away. If the client talks about severe emotional distress, ongoing lack of sleep or anxiety attacks, gently suggest she sees her GP.",
+  "series": {
+    "cards": [
+      ["Frequency", "Every 3–4 weeks, and in a particularly stressful period an extra, shorter treatment is possible."],
+      ["Records you must keep", "The mapping, what has been happening lately (in general terms), which products, and how the skin reacted."]
+    ],
+    "why": "<b>Why:</b> after a few treatments you see the client's pattern, and you can plan a treatment before the difficult period and not only after it."
+  },
+  "tip": "Do not turn the treatment into a conversation about her problems. Ask once at the start, and from then on let her be quiet. Sometimes the silence is the most important part of the treatment.",
+  "glossary": [
+    ["niacinamide", "A form of vitamin B3. A cosmetic ingredient that calms redness, balances oil and supports the skin barrier."],
+    ["pressure points", "Fixed points on the face, neck and shoulders that you press slowly and then release. Based on the acupressure tradition, with no medical claims."],
+    ["cysts", "Deep, painful lumps under the skin in severe acne. Do not squeeze them. They are for a dermatologist to treat."],
+    ["Fitzpatrick scale", "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest."],
+    ["PIH (post-inflammatory hyperpigmentation)", "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."]
+  ],
+  "sources": [
+    "DermNet: sensitive skin and acne, aggravating factors",
+    "Public training guides from professional skincare companies: opening ritual with breathing and pressure-point massage (background research, no wording copied)",
+    "Public material on an Israeli skincare line for stressed skin (Israel, idea only)"
+  ],
+  "reviewed": null,
+  "glance": [
+    ["Time", "60 minutes"],
+    ["Depth", "Skin surface only"],
+    ["Skin types", "All"],
+    ["Pregnancy and breastfeeding", "Allowed, in the stricter column"],
+    ["Frequency", "Every 3–4 weeks"],
+    ["Level", "Beginner"]
+  ],
+  "mistakes": [
+    ["Lots of extractions because \"there are so many spots\"", "Stressed skin reacts with inflammation. Few extractions, lots of calming."],
+    ["Firm pressure to \"release\" tension", "Slow, medium pressure at most. Pain makes the muscle contract."],
+    ["A scented \"relaxing\" massage oil", "Fragrance-free oil. Fragrance irritates skin that is already irritated."],
+    ["Getting the client off the couch quickly", "Sit her up slowly, with water and a minute of rest."]
+  ],
+  "say": [
+    ["Before", "\"We will start with a few breaths. There is no rush, this hour is yours.\""],
+    ["During", "\"If the pressure is too strong, tell me. It should feel good, not hurt.\""],
+    ["After", "\"At a time like this, a short routine you do every evening is better than a long one you give up on.\""]
+  ]
+}

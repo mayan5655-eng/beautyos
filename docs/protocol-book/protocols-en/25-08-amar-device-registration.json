@@ -1,0 +1,258 @@
+{
+  "id": "25-08-amar-device-registration",
+  "chapter": 25,
+  "chapterTitle": "Business, hygiene and safety",
+  "number": "25.8",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Checking a device's medical device registration (Israel)",
+  "subtitle": "Before buying and every year: is the device a [[medical device]], is it on the Israeli medical device registration (AMAR) register, what is it registered for, and who is allowed to operate it.",
+  "tags": [
+    "Business procedure",
+    "30–60 minutes per device",
+    "Every device",
+    "Before buying and once a year"
+  ],
+  "what": {
+    "text": "Some of the devices sold to salons are classed as a [[medical device]]. The Israeli hygiene specification this book follows (1.16) states: if there is a medical device in the business, it must have Israeli [[medical device registration]] (AMAR) with the Israeli Ministry of Health. It is used only for its [[intended use]] and within the conditions of the registration, including any limit on who may operate it.",
+    "why": "<b>Why it matters:</b> in Israel, a device that is not registered, or a device used beyond its intended use, can breach the conditions of the business licence. If a client is injured, that is the first question that will be asked. Israel's State Comptroller has in the past found cases of burns from devices in salons, and court rulings against therapists."
+  },
+  "suits": [
+    "Every device that works with energy: light, laser, IPL, RF, ultrasound, current",
+    "A new device before buying it, and a second-hand device that comes to you",
+    "A salon owner who employs therapists to work on a device"
+  ],
+  "contra": {
+    "items": [
+      "A device where the supplier cannot say whether it is a medical device and shows no certificate: do not buy it and do not operate it",
+      "Use outside the registered intended use (a different area, aim or strength): no",
+      "An operator limit in the registration that you do not meet: do not operate it"
+    ],
+    "why": "<b>Why:</b> the specification allows a medical device in a salon only in line with its registration and its conditions. Outside them, the responsibility is entirely yours.",
+    "adapt": [
+      "A laser hair removal device: the specification requires the AMAR registration certificate to be kept in the business. A certificate for which you have applied for renewal and are waiting for approval counts as valid, and you keep the proof of application in the file",
+      "A device that is not classed as a medical device: ask the supplier for written confirmation, and keep it in the device file",
+      "It is not clear whether the Israeli medical device law and its regulations already apply to your device: check with the Israeli Ministry of Health, and do not rely on the supplier alone"
+    ]
+  },
+  "adjust": {
+    "intro": "Here the columns are not decided by skin tone. They are decided by how likely it is that the device is a medical device. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Light and energy devices: laser, IPL, RF, focused ultrasound, needling devices.",
+      "m": "Devices taught in the training curriculum: galvanic, high frequency, ultrasonic, microdermabrasion, LED. The status depends on the model.",
+      "r": "Simple aids: steamer, magnifying lamp, wax heater."
+    },
+    "rows": [
+      [
+        "What to ask the supplier for",
+        "The AMAR registration certificate, the intended use and the registration conditions",
+        "A registration certificate, or written confirmation that the model is not a medical device",
+        "The manufacturer's instructions and an electrical safety mark"
+      ],
+      [
+        "Where to keep it",
+        "A copy in the business, available for inspection",
+        "In the device file",
+        "In the device file"
+      ],
+      [
+        "Checking the operator limit",
+        "Required, for every therapist",
+        "If there is a registration",
+        "Not relevant"
+      ],
+      [
+        "Comparing with the treatment menu",
+        "Every treatment on the menu against the intended use",
+        "Every treatment on the menu against the instructions",
+        "Not needed"
+      ],
+      [
+        "Checking again",
+        "Once a year and before expiry",
+        "Once a year",
+        "When buying"
+      ],
+      [
+        "Second-hand device",
+        "Make sure the registration belongs to the model and is valid",
+        "Ask for the instructions and confirmation",
+        "Check the cables and that it works properly (25.7)"
+      ]
+    ],
+    "why": "<b>Why:</b> with light and energy devices the possible harm is greater, and so is the chance that they are medical devices. That is why every detail of the registration is checked there."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before meeting a supplier",
+        "A list of the treatments you want to do with the device, and who on the team will do them."
+      ],
+      [
+        "Device file",
+        "A folder for every device: the manufacturer's instructions, the registration certificate or confirmation, the invoice, servicing."
+      ]
+    ],
+    "why": "<b>Why:</b> a supplier sells a device, and you sell a treatment. Only when you put the two lists side by side do you see whether the treatment you are planning is allowed with the device."
+  },
+  "equipment": [
+    "A list of every device in the business: name, model, serial number, supplier",
+    "AMAR registration certificates or written confirmations from the supplier",
+    "The manufacturer's instructions in English",
+    "Every therapist's training certificates for every device",
+    "A device file for every device"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "devices",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "List of devices",
+      "text": "Record every device: name, model, serial number and supplier.",
+      "why": "<b>Why:</b> you cannot check a registration without knowing exactly which model you have.",
+      "check": "Every device is on the list with a serial number."
+    },
+    {
+      "title": "A question for the supplier",
+      "text": "Ask in writing: is this model a medical device? If it is, ask for the AMAR registration certificate.",
+      "why": "<b>Why:</b> a written answer commits the supplier. An answer on the phone is worth nothing at an inspection.",
+      "check": "There is a written answer.",
+      "stop": "The supplier is evasive or does not answer: do not buy."
+    },
+    {
+      "title": "Reading the registration",
+      "text": "Read on the certificate the expiry date, the intended use (what the device is registered for), and the registration conditions, including who may operate it.",
+      "why": "<b>Why:</b> a device can be registered, but only for one intended use, or only for operation by a particular professional.",
+      "check": "The expiry date is in the future, and the intended use is clear.",
+      "stop": "There is an operator limit you do not meet: do not operate it."
+    },
+    {
+      "title": "Checking with the Israeli Ministry of Health",
+      "text": "Check the registration yourself with the Israeli Ministry of Health, or by contacting it, and not only from a document from the supplier. Find the current way to check on the Ministry's website.",
+      "why": "<b>Why:</b> an old document, or one for a different model, looks exactly like a valid one.",
+      "check": "The details from the supplier match the registration.",
+      "stop": "There is a mismatch: do not operate it until it is cleared up."
+    },
+    {
+      "title": "Comparing with the menu",
+      "text": "Go through every treatment on the menu that uses the device, and check that it is within the intended use and within the manufacturer's instructions.",
+      "why": "<b>Why:</b> use outside the intended use is unauthorised use, even if the device itself is registered.",
+      "check": "Every treatment on the menu is allowed with the device.",
+      "stop": "A treatment is not in the intended use: take it off the menu."
+    },
+    {
+      "title": "File and reminder",
+      "text": "Keep a copy in the business, and put a reminder in the diary to check again once a year and before the expiry date.",
+      "why": "<b>Why:</b> a registration can expire. A device that was registered when you bought it is not necessarily registered today.",
+      "check": "The file is complete, and the reminder is in the diary."
+    }
+  ],
+  "after": {
+    "items": [
+      "The client can ask whether the device is registered and approved, and gets a clear answer",
+      "After a device treatment she gets written aftercare following the protocol for that treatment"
+    ],
+    "why": "<b>Why:</b> clients ask more and more about the device. A clear answer and a document to hand build trust."
+  },
+  "doctor": "The check itself does not need a doctor. Medical problems, such as deep scars, skin diseases or lesions, are not treated with a device in the salon, and you refer her to her GP. A client injured by a device (a burn, a blister, a mark): refer her for medical advice, and record it following 25.17.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Before buying, then once a year and before every expiry date."
+      ],
+      [
+        "Records",
+        "A device file with the certificate, the intended use, the instructions, training and servicing. Keep it for as long as the device is in the business, and for 5 years after."
+      ]
+    ],
+    "why": "<b>Why:</b> if there is a complaint about a device you have since sold, you will need to prove it was registered while you worked with it."
+  },
+  "tip": "UK note: in the UK, medical devices are regulated by the MHRA and carry UKCA or CE marking. Check that the device is marked and registered for its intended use, and keep the manufacturer's documents.\n\nBefore you buy a device, ask the supplier for the registration certificate and the intended use at the very first meeting. A serious supplier sends them straight away.",
+  "glossary": [
+    [
+      "medical device",
+      "A device that the law defines as a device for medical use. In Israel, if there is one in a salon, it must be registered with AMAR."
+    ],
+    [
+      "medical device registration",
+      "In Israel: the Ministry of Health register of medical devices and equipment (AMAR). A medical device is registered on it with an intended use and conditions."
+    ],
+    [
+      "intended use",
+      "The aim and the use the device is registered for. Any other use is outside the intended use."
+    ]
+  ],
+  "purpose": "To make sure every device in the business is allowed to be used, and that you use it only for what it is registered for.",
+  "sources": [
+    "Ministry of Health uniform specification for licensing item 1.4a (Israel, 2026 edition): health chapter: section 3.4.7 on medical devices and AMAR registration, and section 3.6.1 on laser hair removal devices",
+    "State Comptroller report 69B (Israel, 2019): aesthetic treatments: burns from devices in salons and the liability of therapists",
+    "Research review of facials and devices: the status of each model depends on its registration (background research)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "30–60 minutes per device"
+    ],
+    [
+      "Depth",
+      "Procedure, no skin treatment"
+    ],
+    [
+      "Skin types",
+      "For every client"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "The same procedure for everyone"
+    ],
+    [
+      "Frequency",
+      "Before buying and once a year"
+    ],
+    [
+      "Level",
+      "Business owners"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Relying on a verbal \"the device is approved\"",
+      "A written certificate, and a check with the Israeli Ministry of Health."
+    ],
+    [
+      "Checking only when buying",
+      "Check again once a year and before the expiry date."
+    ],
+    [
+      "Adding a treatment to the menu because \"the device can do it\"",
+      "Every new treatment is checked against the intended use."
+    ],
+    [
+      "Letting a new therapist operate it without checking the operator limit",
+      "Check in the registration who may operate it."
+    ],
+    [
+      "Buying a second-hand device without documents",
+      "No certificate and matching model, no purchase."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I have checked the status of the device and its documents, and I use it only for what it is intended for. I can show you, if you like.\""
+    ],
+    [
+      "During",
+      "\"I work following the manufacturer's instructions and start at a low strength.\""
+    ],
+    [
+      "After",
+      "\"You have your aftercare in writing. If anything does not seem right to you, call me.\""
+    ]
+  ]
+}

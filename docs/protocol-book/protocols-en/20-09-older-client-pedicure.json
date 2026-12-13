@@ -1,0 +1,310 @@
+{
+  "id": "20-09-older-client-pedicure",
+  "chapter": 20,
+  "chapterTitle": "Pedicure (cosmetic only, with podiatrist referrals)",
+  "number": "20.9",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Pedicure for older clients",
+  "subtitle": "A client aged seventy or over: a safe move into the chair, a simple check of sensation and circulation, thin skin that injures easily, and thick nails that are referred to a podiatrist.",
+  "tags": [
+    "Depth: dead skin and nail plate only",
+    "50 minutes",
+    "Thin, dry skin",
+    "Every 4–6 weeks"
+  ],
+  "what": {
+    "text": "A gentle cosmetic pedicure adapted to an older body. You start by seating her safely and doing a simple check of sensation and circulation, work with lukewarm water and light pressure, and cut only nails that ordinary nail clippers go into easily. A very thick or misshapen nail is referred to her GP or an HCPC-registered [[podiatrist]].",
+    "why": "<b>Why it works like this:</b> with age the skin becomes thin and dry, injures easily and heals slowly. Sensation and circulation drop in some clients, and nail fungus is more common in older age. And a fall on the way into or out of the chair is more dangerous than anything else in the treatment."
+  },
+  "suits": [
+    "A client aged seventy or over who can sit in the chair safely",
+    "A client who can no longer reach her own feet easily",
+    "Dry, thin skin, light hard skin, normal nails that need shortening",
+    "All skin tones"
+  ],
+  "contra": {
+    "items": [
+      "A wound, blister, bleeding crack, change of colour or new swelling on the foot: do not treat, and refer her to her GP",
+      "A very thick, misshapen, yellow or crumbling nail: do not cut it, and refer her to her GP or an HCPC-registered podiatrist",
+      "A red, painful side of the nail, a corn or a wart: do not touch, and refer her (see 20.14 and 20.15)",
+      "One swollen, hot, painful calf: do not massage, and refer her straight away for an urgent GP appointment or to NHS 111 the same day; breathlessness or chest pain means 999 (a possible [[DVT (deep vein thrombosis)]])",
+      "A client who cannot move into the chair safely even with help: do not treat her in the chair. A home visit, with her seated in her own armchair, is better"
+    ],
+    "why": "<b>Why:</b> in older skin a small wound heals slowly, and sometimes she does not feel it. A very thick nail needs the tools and training of a podiatrist, and trying to cut it with ordinary clippers cracks the nail or cuts the skin.",
+    "adapt": [
+      "Diabetes: follow 20.8",
+      "Blood-thinning medicines: no cutting of skin and no cuticle nippers. Gentle filing of the nail tip only",
+      "[[varicose veins]]: no massage over the veins (see 20.17)",
+      "Reduced sight or hearing: speak face to face and slowly, and show her before you touch"
+    ]
+  },
+  "adjust": {
+    "intro": "With an older client the group is decided mainly by sensation, circulation, medicines and steadiness, and less by the [[Fitzpatrick scale]]. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Weak sensation, [[poor circulation]], blood-thinning medicines, very thin skin with signs of bruising, difficulty walking or standing, diabetes.",
+      "m": "An independent client, good sensation, warm feet of normal colour, dry but intact skin.",
+      "r": "An active, independent client, relatively thick skin, who has had pedicures with you with no reaction."
+    },
+    "rows": [
+      [
+        "Chair and transfer",
+        "A steady chair with armrests, not low, close help, the foot bath put down only once she is seated",
+        "A chair with armrests, a hand held out",
+        "An ordinary chair, a hand available"
+      ],
+      [
+        "Water",
+        "No soak, a damp lukewarm towel",
+        "Lukewarm, checked with a thermometer, a short soak",
+        "Lukewarm, a short soak"
+      ],
+      [
+        "Nails",
+        "Filing the tip only",
+        "Small straight cuts and filing",
+        "Cutting straight across and filing"
+      ],
+      [
+        "Hard skin",
+        "Cream only",
+        "A gentle pass with a foot file",
+        "Gentle smoothing until the skin is smooth"
+      ],
+      [
+        "Massage",
+        "Soft stroking on the foot",
+        "Stroking on the foot and ankle",
+        "Medium to soft massage on the foot and calf"
+      ],
+      [
+        "Getting up",
+        "Slowly, in two stages, with help",
+        "Slowly, with a hand",
+        "Slowly"
+      ]
+    ],
+    "why": "<b>Why:</b> thin skin tears under an ordinary file and bleeds from any scratch. With weak sensation the client will not tell you the water is too hot. Getting up quickly after sitting for a long time causes dizziness, and a wet floor next to the foot bath is slippery."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask whether she walks with a stick or a walking frame and whether someone is coming with her, and allow extra time."
+      ],
+      [
+        "Before you start",
+        "The consultation form and the nail section. A list of her medicines, especially blood thinners and diabetes medicines. If writing is hard for her, fill it in together."
+      ]
+    ],
+    "why": "<b>Why extra time:</b> moving into the chair, taking off socks and talking slowly all take time. When you rush, people fall or get hurt."
+  },
+  "equipment": [
+    "A steady chair with armrests, at a height where her knees are at a right angle with her feet on the floor",
+    "A non-slip mat next to the chair, dry towels for the floor",
+    "A water thermometer, a foot bath with a [[single-use foot bath liner]]",
+    "A lamp and a small mirror",
+    "Sterilised nail clippers and cuticle pusher, new fine files, orange sticks",
+    "A rich foot cream, cuticle oil",
+    "Gloves, sterile gauze, skin antiseptic, plasters"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "A safe move into the chair",
+      "text": "The chair is close to the door, the way is clear, the mat is in place and the foot bath is not on the floor yet. The client comes close until the chair touches the backs of her knees, holds both armrests and sits down slowly. You stand beside her, one hand close to her back. Put the foot bath down only once she is sitting comfortably.",
+      "why": "<b>Why the foot bath goes last:</b> a foot bath on the floor is an obstacle, and spilt water makes the floor slippery. A fall in an older client can cause a fracture.",
+      "check": "The client is sitting steadily, her back is supported and her feet are on the floor.",
+      "stop": "The client sways, feels dizzy or cannot sit down by herself even with help: do not go on in the chair."
+    },
+    {
+      "title": "Conversation, forms and questions",
+      "text": "Fill in the {{form:general}} and the {{form:nails}} together, and the client signs the {{form:treatment-consent}}. Sit facing her and speak slowly and clearly. Ask about blood-thinning medicines, diabetes, numbness in the feet, cold feet and pain when walking.",
+      "why": "<b>Why face to face:</b> a client with reduced hearing reads your lips in part. Short questions in simple words get more accurate answers.",
+      "check": "The answers are written down, and it is clear which column you are working in."
+    },
+    {
+      "title": "A simple check of sensation and circulation",
+      "text": "The client closes her eyes. Touch the pad of each toe and the heel with the tip of a cotton bud, and ask \"Where did I touch?\". Then touch both feet with the back of your hand and compare the warmth. Look at the colour, the ankles and the skin.",
+      "why": "<b>Why this is not a diagnosis:</b> it is a simple check that shows you how to work, not a medical test. If the client does not feel a touch, or one foot is cold or pale, work in the stricter column and suggest she has it checked by her GP.",
+      "check": "The client feels every touch, and both feet are warm and a similar colour.",
+      "stop": "She cannot feel a touch in one place or more, or a foot is cold, bluish or swollen: stricter column, record it and suggest a check-up. A swollen, warm calf: do not treat, and refer her straight away."
+    },
+    {
+      "title": "Checking the skin and nails",
+      "text": "In good light, with her foot on a towel on your knee. Check every nail, between the toes, the sole and the heel, and look for signs of bruising or very thin skin. Check whether the clippers go easily under the tip of each nail.",
+      "why": "<b>Why test the clippers:</b> a very thick nail that the clippers cannot get into will crack or tear. That is work for a podiatrist, with the right tools.",
+      "check": "The skin is intact, and the nails are of normal thickness.",
+      "stop": "A thick, misshapen or yellow nail: leave it and refer her. A wound or bleeding crack: do not treat."
+    },
+    {
+      "title": "Lukewarm water or a towel",
+      "text": "In the standard column: lukewarm water checked with the thermometer, and a short soak. In the stricter column: a damp, lukewarm towel round each foot, then drying. Pat dry, thoroughly, between the toes.",
+      "why": "<b>Why pat:</b> rubbing with a towel tears thin, fragile skin. Patting dries it with no friction.",
+      "check": "The skin is completely dry, with no redness."
+    },
+    {
+      "title": "Nails, carefully",
+      "text": "Hold the toe gently, without bending the joint. Cut straight across in small cuts, or in the stricter column only file the tip. A soft push of the cuticle with an orange stick and oil.",
+      "why": "<b>Why not bend the toe:</b> older joints are stiff, sometimes with arthritis. Bending them by force hurts.",
+      "check": "The edge is straight and smooth, and the skin around it is intact.",
+      "stop": "A spot of blood: press with sterile gauze for longer than usual, apply antiseptic and a plaster, and record it. The tool goes for sterilisation."
+    },
+    {
+      "title": "Dry skin and cream",
+      "text": "In the standard column: a gentle pass with a foot file over hard skin on the heel, with very light pressure. In the stricter column: cream only. Rich cream on the sole, the heel and the top of the foot, not between the toes. Soft stroking from the toes to the ankle.",
+      "why": "<b>Why so little:</b> in older skin the protective layer is thin. The margin between dead skin and live skin is small, and cream does more here than the file.",
+      "check": "The skin is soft, with no redness."
+    },
+    {
+      "title": "Getting up safely",
+      "text": "Take the foot bath away and dry the floor before she gets up. Help her put on socks and shoes while she is seated. She sits upright for a moment with her feet on the floor, and only then gets up slowly, hands on the armrests, with you beside her.",
+      "why": "<b>Why wait a moment:</b> getting up quickly after sitting for a long time causes dizziness. Cream on the sole is slippery without shoes.",
+      "check": "The client is standing steadily, in her shoes, and the floor is dry.",
+      "stop": "Dizziness: sit her down straight away, give her water to drink, and wait."
+    },
+    {
+      "title": "After the client: foot bath, tools and log",
+      "text": "The liner goes from the foot bath into the bin, and you wipe and disinfect the foot bath following 20.19. Metal tools go into a closed container marked \"used\". Then clean them with water, soap and a brush, rinse, dry with disposable paper, and pass them on for [[high-level disinfection]] or [[sterilisation]] according to the kind of contact. File, buffers, orange stick and toe separators go in the bin, or are given to the client.",
+      "why": "<b>Why clean first:</b> disinfectant does not get through skin residue. A tool that has not been cleaned is not really disinfected, even if it sat in the container. A tool that has had blood on it goes for sterilisation in every case.",
+      "check": "The foot bath is dry and entered in the [[cleaning log]], the used tools are in the closed container, and the station is ready for the next client."
+    }
+  ],
+  "after": {
+    "items": [
+      "Foot cream every evening, not between the toes",
+      "Do not walk barefoot at home after putting cream on",
+      "Do not cut hard skin and do not cut a thick nail yourself",
+      "A wound, redness, swelling or change of colour on the foot: see her GP, and let you know"
+    ],
+    "why": "<b>Why:</b> older skin dries out quickly. Cream on the sole is slippery, and a fall is more dangerous than any dry skin."
+  },
+  "doctor": "Refer her to her GP or an HCPC-registered [[podiatrist]] if you see: a thick, misshapen, yellow or crumbling nail. A wound, blister or crack. A cold, pale or bluish foot, or a clear difference between the two feet. A place where the client cannot feel a touch. New swelling. One swollen, hot, painful calf: straight away, as an urgent GP appointment or through NHS 111 the same day, and call 999 if she is breathless or has chest pain.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 4–6 weeks. If her nails are thick and treated by a podiatrist, coordinate with each other."
+      ],
+      [
+        "Records you must keep",
+        "The sensation and circulation check at every visit, medicines, what was cut and what was referred, and any scratch."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> loss of sensation and circulation develops slowly. Comparing visits is what shows it."
+  },
+  "tip": "If the client comes with someone, explain to them too what you saw and what to check at home. With older clients it is often a daughter or a carer who checks the feet between visits.",
+  "glossary": [
+    [
+      "podiatrist",
+      "A health professional registered with the Health and Care Professions Council (HCPC) who treats problems of the foot: corns, ingrown toenails, fungal infection, wounds and the diabetic foot. In the UK \"podiatrist\" and \"chiropodist\" are protected titles. A beauty therapist never presents herself as either."
+    ],
+    [
+      "poor circulation",
+      "Blood reaching the feet slowly. Signs: cold, pale or bluish feet, thin, shiny skin, wounds that heal slowly. A small wound here heals badly."
+    ],
+    [
+      "DVT (deep vein thrombosis)",
+      "A blood clot stuck in a vein in the leg. Signs: one calf that is swollen, warm, red and painful, or a hard red line along a vein. It is urgent: do not massage, and send her for an urgent GP appointment or to NHS 111 the same day. Breathlessness or chest pain: call 999."
+    ],
+    [
+      "varicose veins",
+      "Widened, twisting veins on the legs, blue and raised under the skin. Blood flows slowly in them, and pressure or heat on them puts a strain on them."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin hard rubbing or a scratch more easily leaves a dark mark."
+    ],
+    [
+      "single-use foot bath liner",
+      "A plastic liner that lines the foot bath and is thrown away after every client. The water does not touch the bath itself."
+    ],
+    [
+      "high-level disinfection",
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as toenail clippers and pushers. Clean the tool with soap, water and a brush before you disinfect it."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria, viruses and spores, in an autoclave or a dry heat oven. Required for every tool that has penetrated the skin or had blood on it. The tools are packed in a pouch with a date and a colour indicator."
+    ],
+    [
+      "cleaning log",
+      "A sheet or file where you record, after every client, when the foot bath was cleaned and disinfected, with what and by whom. In an inspection it shows the procedure is really carried out."
+    ]
+  ],
+  "purpose": "To give an older client a gentle, safe pedicure: a move into the chair with no fall, a check of sensation and circulation, no injury to thin skin, and referral of a thick nail.",
+  "sources": [
+    "DermNet and NHS: nail fungus, risk groups, and people with diabetes seeing a doctor",
+    "DermNet: diabetic foot ulcer, loss of sensation, ulcers under hard skin, prompt treatment of cracks and athlete's foot",
+    "Ministry of Health uniform specification for item 1.4a (Israel; manicure and pedicure): foot baths, disposable liners, disinfection and sterilisation",
+    "General professional knowledge of pedicure technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "50 minutes"
+    ],
+    [
+      "Depth",
+      "Dead skin and nail plate only"
+    ],
+    [
+      "Skin types",
+      "Thin, dry skin"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Fine"
+    ],
+    [
+      "Frequency",
+      "Every 4–6 weeks"
+    ],
+    [
+      "Level",
+      "Experienced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Putting the foot bath down before she sits",
+      "Seat her safely first, then the foot bath."
+    ],
+    [
+      "Cutting a thick nail by force",
+      "If the clippers do not go in easily, leave it and refer her to a podiatrist."
+    ],
+    [
+      "Rubbing with the towel",
+      "Pat. Thin skin tears with friction."
+    ],
+    [
+      "Letting her stand up straight after cream, barefoot",
+      "Shoes on while seated, a dry floor, and getting up slowly."
+    ],
+    [
+      "Talking to her from the floor while you bend down",
+      "Sit facing her for questions, and show her before you touch."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Take your time. Sit down slowly, hands on the armrests. I am right here.\""
+    ],
+    [
+      "During",
+      "\"Now close your eyes and tell me where I am touching. It helps me know how to work.\""
+    ],
+    [
+      "After",
+      "\"We will put your socks and shoes on while you sit, and only then stand up, slowly. Your feet have cream on them now.\""
+    ]
+  ]
+}

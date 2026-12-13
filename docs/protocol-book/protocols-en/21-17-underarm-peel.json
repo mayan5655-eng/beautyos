@@ -1,0 +1,261 @@
+{
+  "id": "21-17-underarm-peel",
+  "chapter": 21,
+  "chapterTitle": "Body: exfoliation, wraps, back treatments and body acne",
+  "number": "21.17",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Underarm peel",
+  "subtitle": "A gentle peel for rough or uneven underarm skin, with [[mandelic acid]] or lactic acid. Not close to shaving or waxing. Not in pregnancy or while breastfeeding.",
+  "tags": [
+    "Depth: the top layer of the skin",
+    "30 minutes",
+    "All, darker skin in the stricter column",
+    "Every 3–4 weeks, as a course"
+  ],
+  "what": {
+    "text": "The skin in the underarm is thin, rubs, is shaved often and meets deodorant every day. All of this leaves it rough and sometimes darker. A gentle peel smooths it, and over a course brightens it a little. You choose a gentle acid because the skin here is sensitive.",
+    "why": "<b>Why it works:</b> mandelic and lactic acid release dead cells without scrubbing, and mandelic acid penetrates slowly and irritates less. Underarm darkening comes mainly from friction and shaving, so part of the treatment is a change in habits."
+  },
+  "suits": [
+    "Rough or uneven underarm skin",
+    "Slight darkening from friction and shaving",
+    "Mild ingrown hairs",
+    "Fitzpatrick I–VI"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no. Postpone until after breastfeeding. In the meantime offer a gentle classic facial (3.1)",
+      "Shaving or waxing in the last 72 hours",
+      "Wounds, an infection, active [[folliculitis]] or a rash on the area",
+      "A lump in the underarm, or pain: do not treat, and refer her to her GP",
+      "Dark, thick, velvety skin in the underarm and on the back of the neck: suspected [[acanthosis nigricans]]. Refer her to her GP to have it checked",
+      "[[isotretinoin (e.g. Roaccutane)]] tablets (tablets for acne) now or in the last six months"
+    ],
+    "why": "<b>Why:</b> shaving and waxing remove a layer, and the acid after them stings and leaves a mark. A lump in the underarm may be a swollen gland or something else, and only a doctor can check it. Velvety dark skin can be linked to hormones or insulin.",
+    "adapt": [
+      "Darker skin: mandelic acid at the low end, a patch test and two weeks of preparation",
+      "Sensitive skin: mandelic acid at the low end, as in the stricter column",
+      "Ingrown hairs: work around them, without digging"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide by the [[Fitzpatrick scale]] and the {{form:peel}}. The strength and time are the manufacturer's, with a ready-made body product. When in doubt, the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), sensitive skin, darkening, a first treatment.",
+      "m": "Fitzpatrick II–III, rough skin.",
+      "r": "Skin that has already had the treatment with no reaction."
+    },
+    "rows": [
+      [
+        "Acid",
+        "Mandelic",
+        "Mandelic or lactic",
+        "Mandelic or lactic"
+      ],
+      [
+        "Gap from shaving or waxing",
+        "5 days before and after",
+        "72 hours before and after",
+        "72 hours before and after"
+      ],
+      [
+        "Patch test",
+        "48 hours before (or the manufacturer's time, if longer)",
+        "At the first treatment",
+        "When you change product"
+      ],
+      [
+        "First treatment",
+        "The manufacturer's low end",
+        "The low end",
+        "The low end"
+      ],
+      [
+        "Endpoint",
+        "Slight tingling only",
+        "Light pink",
+        "Light pink"
+      ],
+      [
+        "Interval between treatments",
+        "4 weeks",
+        "3–4 weeks",
+        "3 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> underarm skin is thin and rubs, and on darker skin any irritation can deepen the darkening the client came to improve. So here even the less strict column stays gentle."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When she books",
+        "No shaving or waxing for 72 hours before. No deodorant on the day of the treatment."
+      ],
+      [
+        "Before you start",
+        "A small towel, and a check that there is no lump."
+      ]
+    ],
+    "why": "<b>Why no deodorant:</b> deodorant left on the skin interferes with the acid and can sting."
+  },
+  "equipment": [
+    "A ready-made professional body peel: mandelic or lactic",
+    "A gentle cleanser, pads, a small brush",
+    "Neutraliser or water, as the manufacturer instructs",
+    "A timer, cold towels",
+    "A fragrance-free soothing cream"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "body",
+    "peel"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}}, the {{form:body}} and the {{form:peel}}, and signs the {{form:treatment-consent}}. Ask when she last shaved or waxed, about pregnancy and breastfeeding, and about lumps or pain.",
+      "why": "<b>Why every time:</b> medicines, blood pressure, pregnancy and the state of the skin change from one visit to the next. The answers here decide whether you treat and in which column.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the \"when not to treat\" list applies, or the client is not sure and does not want to answer: do not treat today."
+    },
+    {
+      "title": "Looking, with a light touch",
+      "text": "The client has her arm raised. Look at the skin and ask about lumps. Do not search for lumps with deep pressure: that is not your role.",
+      "why": "<b>Why ask:</b> a lump in the underarm needs a doctor, and a client who has felt something will say so if you ask.",
+      "check": "The skin is intact, with no lump and no inflammation.",
+      "stop": "A lump, pain or inflammation: do not treat, and refer."
+    },
+    {
+      "title": "Cleansing",
+      "text": "Clean off any deodorant and oil, and dry well.",
+      "why": "<b>Why:</b> deodorant and water left on the skin change how the acid works.",
+      "check": "The skin is clean and dry."
+    },
+    {
+      "title": "Application and timer",
+      "text": "A thin, even layer with a small brush. Start the timer at the first stroke. The arm stays raised.",
+      "why": "<b>Why the arm stays raised:</b> when the arm comes down, the skin folds, and the acid collects in the fold.",
+      "check": "The layer is even, with nothing collecting in the folds.",
+      "stop": "Strong stinging: remove it at once."
+    },
+    {
+      "title": "Removal and calming",
+      "text": "As the manufacturer instructs. A cold towel, and a fragrance-free soothing cream.",
+      "why": "<b>Why fragrance-free:</b> skin after a peel takes in more, and fragrance in the underarm irritates.",
+      "check": "The tingling has settled."
+    }
+  ],
+  "after": {
+    "items": [
+      "No shaving or waxing for 72 hours, as in the table",
+      "No deodorant today, and tomorrow a gentle, alcohol-free deodorant",
+      "Loose clothing",
+      "At home: shave in the direction of hair growth. Shave or wax only at least 72 hours after the peel, and 5 days on darker skin"
+    ],
+    "why": "<b>Why:</b> shaving, alcohol and friction on skin after a peel leave redness and a mark."
+  },
+  "doctor": "Refer her to her GP for: a lump in the underarm, pain or swelling. Dark, thick, velvety skin in the underarm or on the back of the neck. Folliculitis that keeps coming back with pus. Redness or stinging after the treatment that does not pass within 48 hours.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "A course of 4–6 treatments every 3–4 weeks, planned around her hair removal."
+      ],
+      [
+        "Records you must keep",
+        "When she shaved, acid, time, reaction, and a photo in the same lighting, with consent."
+      ]
+    ],
+    "why": "<b>Why plan them together:</b> a peel and hair removal in the same week is the combination behind most reactions here."
+  },
+  "tip": "UK prerequisites: England plans to bring this peel into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Before you offer it, see Working in England (1.23) at the front of the book. Book the peel halfway between two hair removal appointments, and put both in the client's diary. That way she does not have to remember, and you do not have to cancel.",
+  "glossary": [
+    [
+      "AHA (alpha hydroxy acids)",
+      "A group of acids that loosen the bond between dead skin cells in the top layer. Lactic and mandelic acid belong to this group."
+    ],
+    [
+      "mandelic acid",
+      "An AHA with a large molecule that penetrates slowly. It irritates less, so it suits darker skin and skin with acne."
+    ],
+    [
+      "folliculitis",
+      "Small red bumps around a hair, sometimes with a spot of pus. Caused by friction, shaving or bacteria."
+    ],
+    [
+      "acanthosis nigricans",
+      "Dark, thick, velvety skin in the underarms, on the back of the neck or in the groin. It is sometimes linked to insulin and hormones, so refer her to her GP to have it checked."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "Prescription tablets for severe acne. The skin becomes thin, dry and easily injured, so during treatment and for six months after it, no peels, no extractions and no waxing."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and rarely burns."
+    ]
+  ],
+  "purpose": "To smooth rough underarm skin and brighten it a little, with a gentle peel planned around hair removal.",
+  "sources": [
+    "Background research for the peels chapter: notes by body area (back, underarms, knees and elbows, scalp)",
+    "Cosmetic limits for acids in professional and ready-made products (EU regulations and FDA, background research for the peels chapter)",
+    "This book's pregnancy and breastfeeding policy: what is allowed, what only after a conversation and what is postponed"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "30 minutes"
+    ],
+    [
+      "Depth",
+      "The top layer of the skin"
+    ],
+    [
+      "Skin types",
+      "All, darker skin in the stricter column"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks, as a course"
+    ],
+    [
+      "Level",
+      "Experienced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "A peel the day after shaving",
+      "At least 72 hours, and five days on darker skin."
+    ],
+    [
+      "Letting the arm come down halfway through",
+      "The arm stays raised until removal."
+    ],
+    [
+      "Ignoring a lump",
+      "Ask, and if there is one, refer."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"When did you last shave? The peel needs at least three days after shaving.\""
+    ],
+    [
+      "During",
+      "\"Keep your arm up until I remove it.\""
+    ],
+    [
+      "After",
+      "\"No deodorant today, and three days with no shaving.\""
+    ]
+  ]
+}

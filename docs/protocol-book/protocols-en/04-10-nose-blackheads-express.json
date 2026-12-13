@@ -1,0 +1,273 @@
+{
+  "id": "04-10-nose-blackheads-express",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.10",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Targeted treatment for blackheads on the nose",
+  "subtitle": "A twenty-minute express treatment for the nose only: softening, gentle extraction, clay and calming. It suits as an add-on to another treatment or on its own, between full facials.",
+  "tags": [
+    "Depth: skin surface only",
+    "20 minutes",
+    "Oily and combination skin",
+    "Every 3–4 weeks"
+  ],
+  "purpose": "To clear blackheads on the nose in a short time, without irritating the skin and without dilating capillaries.",
+  "glance": [
+    [
+      "Time",
+      "20 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Oily and combination, not sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "what": {
+    "text": "The nose has many oil glands and large pores, so blackheads (open [[comedones]]) build up there more. They are black because the pigment in the blockage has oxidised in the air. You also need to tell them apart from [[sebaceous filaments]]: greyish dots that always come back and do not need extracting. The treatment is short: cleansing, softening, extracting real blackheads, clay and calming.",
+    "why": "<b>Why a short treatment works:</b> on the nose the skin is fairly thick and the blockages are close to the surface. Good softening lets you extract them quickly and with little pressure. What you do not want is repeated squeezing of sebaceous filaments, which only irritates and dilates capillaries."
+  },
+  "suits": [
+    "Blackheads on the nose and the sides of the nose",
+    "An add-on to a hydrating or massage treatment, when there is no time for a full cleansing facial",
+    "A client between full cleansing facials",
+    "Men and women, oily or combination skin"
+  ],
+  "contra": {
+    "items": [
+      "Visible capillaries on the nose or rosacea: no extractions on the nose. Follow 4.23 or 4.24",
+      "Red spots on the nose: do not touch them",
+      "An active herpes sore, infection or an open wound: postpone",
+      "Isotretinoin tablets for acne now or in the last six months: comfort treatment only, following 4.5"
+    ],
+    "why": "<b>Why capillaries:</b> pressure and heat on a nose with capillaries dilate them further, and that does not reverse without laser treatment from a doctor.",
+    "adapt": [
+      "A prescription acne cream: no extractions, follow 4.4 only",
+      "Darker skin (Fitzpatrick IV–VI): stricter column",
+      "Pregnancy and breastfeeding: allowed in the stricter column, with no devices"
+    ]
+  },
+  "adjust": {
+    "intro": "Even in twenty minutes, skin differs. Decide using the [[Fitzpatrick scale]] and how thick the skin on the nose is. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), thin skin, pregnancy and breastfeeding, a first treatment.",
+      "m": "Fitzpatrick I–III, combination skin.",
+      "r": "A thick, oily nose with many blackheads that has had extractions before."
+    },
+    "rows": [
+      [
+        "Softening",
+        "Softening gel and a lukewarm towel",
+        "Softening gel and steam from a distance, briefly",
+        "Softening gel and steam"
+      ],
+      [
+        "Ultrasonic spatula",
+        "No",
+        "Possible, following the manufacturer and your training",
+        "Possible, following the manufacturer and your training"
+      ],
+      [
+        "Extraction time",
+        "Up to 5 minutes",
+        "Up to 7 minutes",
+        "Up to 10 minutes"
+      ],
+      [
+        "Attempts per pore",
+        "1",
+        "2",
+        "2"
+      ],
+      [
+        "Clay",
+        "Briefly, followed by a calming mask",
+        "Until it starts to dry",
+        "Until it starts to dry"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "3–4 weeks",
+        "3 weeks"
+      ]
+    ],
+    "why": "<b>Why fewer attempts in the stricter column:</b> on a darker nose every hard squeeze leaves a mark ([[PIH]]) in the middle of the face, in the most visible place."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her not to use nose strips or a home suction device for a week before."
+      ],
+      [
+        "Before you start",
+        "A short consultation: isotretinoin, prescription creams, pregnancy, capillaries on the nose."
+      ]
+    ],
+    "why": "<b>Why no strips:</b> they tear off the top of the blockage and irritate the skin, and make it hard to see what is really blocked."
+  },
+  "equipment": [
+    "A gentle gel cleanser",
+    "Softening gel following the manufacturer, a lukewarm towel or a steamer",
+    "A metal spatula that vibrates and loosens oil from the skin surface (ultrasonic spatula). Optional, following the manufacturer and your training",
+    "Magnifying lamp, gloves, gauze, skin antiseptic",
+    "A small clay mask, a calming mask",
+    "A light hydrating gel and sunscreen"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "A short check",
+      "text": "{{form:general}} and {{form:treatment-consent}}. At the first treatment, the {{form:skin-assessment}} as well. Look at the nose under the lamp: blackheads, sebaceous filaments, capillaries.",
+      "why": "<b>Why tell them apart:</b> a blackhead is raised and dark and comes out as a whole plug. A sebaceous filament is flat, greyish, and comes back within days. You do not extract it.",
+      "check": "There are real blackheads, and no capillaries.",
+      "stop": "Capillaries or rosacea: no extractions on the nose."
+    },
+    {
+      "title": "Cleansing",
+      "text": "Gel cleanser on the nose and the area around it, removed with a damp pad.",
+      "why": "<b>Why:</b> oil and make-up on the face block the softening gel.",
+      "check": "The nose is clean and not shiny.",
+      "stop": "Stinging: lukewarm water."
+    },
+    {
+      "title": "Softening",
+      "text": "Softening gel on the nose only, with heat over it following the table, for the time the manufacturer sets. In the standard and less strict columns you can go over the nose with an ultrasonic spatula on the cleansing setting, following the manufacturer and your training. Not in pregnancy.",
+      "why": "<b>Why soften:</b> a soft blockage comes out with a little pressure, and that is the whole difference between a calm nose and a red one.",
+      "check": "The blockages look softer under the lamp.",
+      "stop": "She is too hot, or there is patchy redness: reduce the heat."
+    },
+    {
+      "title": "Extractions",
+      "text": "Fingertips in gauze, gentle pressure on both sides of the pore. On the sides of the nose, stretch the skin slightly. Number of attempts and time following the table.",
+      "why": "<b>Why stretch on the sides:</b> the skin there folds, and without stretching the pressure goes sideways and nothing comes out.",
+      "check": "The blockage comes out whole.",
+      "stop": "Blood, pain, or a pore that will not open: leave it."
+    },
+    {
+      "title": "Antiseptic and clay",
+      "text": "A gentle skin antiseptic, followed by clay on the nose only, following the table. Remove with lukewarm water.",
+      "why": "<b>Why clay:</b> it absorbs oil from the pore openings that have just been cleared and feels tightening.",
+      "check": "The clay is still slightly damp when you remove it.",
+      "stop": "Tingling: remove."
+    },
+    {
+      "title": "Calming and finish",
+      "text": "A cool compress or a calming mask for a few minutes, a light hydrating gel and sunscreen.",
+      "why": "<b>Why cool:</b> it narrows the blood vessels after the squeezing, so the nose does not stay red.",
+      "check": "The redness goes down before she leaves."
+    }
+  ],
+  "after": {
+    "items": [
+      "Do not touch and do not squeeze",
+      "No nose strips and no home suction devices",
+      "No make-up on the nose until the evening",
+      "A gel or toner with salicylic acid (a cosmetic with no more than 2%) at home twice a week, if it suits her. Not in pregnancy or breastfeeding",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why no home suction:</b> suction devices dilate capillaries and leave marks, and they do not remove more than good softening does."
+  },
+  "doctor": "Refer to a doctor when there are visible capillaries or thickening of the skin on the nose (a sign of advanced rosacea), a spot that has changed in colour, shape or size, or a sore that has not healed. Suspected infection after the treatment: refer.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 3–4 weeks. If there are blockages in other places too, a full treatment following 4.1 is better."
+      ],
+      [
+        "Records you must keep",
+        "How long the extractions took, whether the spatula was used, how the nose reacted."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> if the nose reddens every time, you need to check whether capillaries are starting."
+  },
+  "tip": "Show her in a hand mirror the difference between a blackhead and a sebaceous filament. Most clients squeeze sebaceous filaments at home endlessly. Once they understand it is a normal structure of the nose, they stop injuring it.",
+  "glossary": [
+    [
+      "comedones",
+      "Blocked pores. A blackhead is an open blockage in which the pigment has oxidised."
+    ],
+    [
+      "sebaceous filaments",
+      "Flat, greyish dots in the pores of the nose. They are oil filling a normal pore, not a blockage. They come back within days."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation or a hard squeeze."
+    ],
+    [
+      "ultrasonic spatula",
+      "A metal spatula that vibrates and loosens oil from the skin surface. Use it following the manufacturer and your training."
+    ]
+  ],
+  "mistakes": [
+    [
+      "Extracting sebaceous filaments",
+      "Leave them. They are part of the nose."
+    ],
+    [
+      "Strong steam close to the nose",
+      "From a distance, briefly, and in the stricter column no steam."
+    ],
+    [
+      "Working on a nose with capillaries",
+      "No extractions, refer to the rosacea protocol."
+    ],
+    [
+      "Pressing with the nails",
+      "Only fingertips wrapped in gauze."
+    ],
+    [
+      "Going back to the same pore again and again",
+      "Number of attempts following the table, then leave it."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I will take out the real blackheads. The little grey dots are a normal part of the nose, and we leave those.\""
+    ],
+    [
+      "During",
+      "\"Two more minutes of extractions and I am finished. Tell me if it hurts.\""
+    ],
+    [
+      "After",
+      "\"At home, no strips and no suction. A salicylic gel twice a week will keep your nose clearer.\""
+    ]
+  ],
+  "sources": [
+    "DermNet: comedones and their types",
+    "Training guides from professional skincare companies: softening and extractions (background research, no wording copied)",
+    "Israeli Ministry of Health, uniform specification: hygiene in extractions"
+  ],
+  "reviewed": null
+}

@@ -1,0 +1,340 @@
+{
+  "company": "Hava Zingboim",
+  "companyHe": "חוה זינגבוים",
+  "website": "https://havazingboim.co.il",
+  "identifiedConfidence": "high",
+  "identificationNote": "Israeli professional skincare brand founded by cosmetician Hava Zingboim, who also runs a cosmetics school and the PME advanced course for cosmeticians. Official Hebrew store havazingboim.co.il, US store us.havazingboim.com. The spelling given is the brand's own Hebrew spelling. The public site lists only home-use (retail) products. Some are sold only through PME-certified cosmeticians. No in-clinic (professional backbar) products, peels or pH values are published there; those seem to sit behind the cosmeticians' login area, which was not accessed.",
+  "checked": "2026-12-06",
+  "products": [
+    {
+      "name": "Purifying Cleansing Gel / ג׳ל ניקוי מטהר",
+      "category": "cleanser-gentle",
+      "use": "retail",
+      "actives": "Niacinamide, potassium azeloyl diglycinate, panthenol, tea tree oil, allantoin, sodium hyaluronate, camellia extract, aloe vera",
+      "concentration": null,
+      "ph": null,
+      "url": "https://havazingboim.co.il/products/purifying-cleansing-gel",
+      "note": "Gel cleanser for acne-prone skin; maker says it cleanses without drying or irritating and protects the barrier."
+    },
+    {
+      "name": "Moisturizing Cleansing Gel / ג׳ל ניקוי לחותי",
+      "category": "cleanser-gentle",
+      "use": "retail",
+      "actives": "Niacinamide, allantoin, panthenol, sodium hyaluronate, aloe vera, chamomile extract, magnesium aluminum silicate",
+      "concentration": null,
+      "ph": null,
+      "url": "https://havazingboim.co.il/products/moisturizing-cleansing-gel",
+      "note": "Hydrating gel cleanser; maker says it keeps the barrier intact and supports skin pH and microbiome."
+    },
+    {
+      "name": "Foaming Cleanser / סבון קצף עדין",
+      "category": "cleanser-gentle",
+      "use": "retail",
+      "actives": "Niacinamide, panthenol, green tea, sodium hyaluronate, aloe vera, chamomile extract, orange peel oil",
+      "concentration": null,
+      "ph": null,
+      "url": "https://havazingboim.co.il/products/foaming-gel",
+      "note": "Foam for sensitive, irritated or dry skin; maker states free of alcohol, parabens and SLS (INCI lists sodium coceth sulfate)."
+    },
+    {
+      "name": "Active Treatment Lotion / מי פנים אקטיב טיפוליים לעור בעייתי",
+      "category": "toner",
+      "use": "retail",
+      "actives": "Mandelic acid, azelaic acid, malic acid, glycolic acid, salicylic acid, phytic acid (INCI also lists gluconolactone)",
+      "concentration": null,
+      "ph": null,
+      "url": "https://havazingboim.co.il/products/active-treatment-lotion",
+      "note": "Multi-acid treatment toner for acne and oily skin. Alcohol-based (SD Alcohol 40 is first ingredient). Acid percentages not stated. Home-use; the official site sells it only through a PME-certified cosmetician (no online checkout)."
+    },
+    {
+      "name": "Glyco Active Home Solution / גליקו אקטיב הום סולושן",
+      "category": "peel-combination",
+      "use": "retail",
+      "actives": "Glycolic acid, salicylic acid, resveratrol (INCI also lists glyoxylic acid, ascorbic acid)",
+      "concentration": "10% AHA + BHA complex (total, as stated by maker; split per acid not stated)",
+      "ph": null,
+      "url": "https://havazingboim.co.il/products/glyco-active-home-solution",
+      "note": "Home-use liquid peel, not an in-clinic peel. Alcohol-based. pH not stated."
+    },
+    {
+      "name": "Azel X Cream / קרם אזל אקס",
+      "category": "serum-brightening",
+      "use": "retail",
+      "actives": "Azelaic acid, caprylic/capric triglyceride, porphyridium extract, allantoin (INCI also lists kojic acid, magnesium ascorbyl phosphate, licorice root extract)",
+      "concentration": "22% azelaic acid",
+      "ph": null,
+      "url": "https://havazingboim.co.il/products/azel-x-cream",
+      "note": "Leave-on cream (no cream-brightening key, mapped here). For pigmentation, post-acne marks and texture; maker says start 2-3 evenings a week and build up. Home-use; the official site sells it only through a PME-certified cosmetician (no online checkout)."
+    },
+    {
+      "name": "White & Bright Cream / קרם וויט אנד ברייט",
+      "category": "serum-brightening",
+      "use": "retail",
+      "actives": "Nonapeptide-1, palmitoyl hexapeptide-19, phenylethyl resorcinol, magnesium ascorbyl phosphate, oxothiazolidinecarboxylic acid, octadecenedioic acid, resveratrol, tetrapeptide-38",
+      "concentration": null,
+      "ph": null,
+      "url": "https://havazingboim.co.il/products/white-bright-cream",
+      "note": "Leave-on brightening cream for existing spots. Maker says suitable in pregnancy/breastfeeding with a doctor's consultation. Home-use; the official site sells it only through a PME-certified cosmetician (no online checkout)."
+    },
+    {
+      "name": "Anti Pigmnet Cream / קרם אנטי פיגמנט",
+      "category": "serum-brightening",
+      "use": "retail",
+      "actives": "Lactic acid, licorice extract, kojic acid (INCI also lists glycolic acid, salicylic acid)",
+      "concentration": null,
+      "ph": null,
+      "url": "https://havazingboim.co.il/products/anti-pigmnet-cream",
+      "note": "Light leave-on cream to prevent new pigmentation; maker suggests pairing with Azel X Cream. Maker's spelling 'Pigmnet' kept as written. Home-use; the official site sells it only through a PME-certified cosmetician (no online checkout)."
+    },
+    {
+      "name": "Advanced Biom XL Serum / סרום אדבנסד ביום אקסל",
+      "category": "serum-hyaluronic",
+      "use": "retail",
+      "actives": "Hyaluronic acid (high molecular weight), Lactobacillus ferment lysate (probiotic), Pseudoalteromonas ferment extract",
+      "concentration": null,
+      "ph": null,
+      "url": "https://havazingboim.co.il/products/advanced-biom-xl-serum",
+      "note": "Oil-free HA serum, also positioned against pollution and blue light; maker recommends it under a moisturizer."
+    },
+    {
+      "name": "Anti Pollution Serum / סרום אנטי פולושן",
+      "category": "serum-hyaluronic",
+      "use": "retail",
+      "actives": "Hyaluronic acid, Lactobacillus ferment lysate, Pseudoalteromonas ferment extract",
+      "concentration": null,
+      "ph": null,
+      "url": "https://havazingboim.co.il/products/anti-pollution-serum",
+      "note": "Hydrating mist spray; can be reapplied during the day without touching the skin."
+    },
+    {
+      "name": "Prophecy Serum / סרום פרופסי",
+      "category": "serum-hyaluronic",
+      "use": "retail",
+      "actives": "Sodium hyaluronate, shea butter, squalane, niacinamide, ascorbyl tetraisopalmitate, centella exosome, bisabolol, allantoin, tocopheryl acetate",
+      "concentration": null,
+      "ph": null,
+      "url": "https://havazingboim.co.il/products/prophecy-serum",
+      "note": "Hydrating serum the maker calls a 'biostimulator'. Mapped to hyaluronic as the lead hydrator; also has niacinamide and vitamin C ester."
+    },
+    {
+      "name": "N.Bio Peptide Serum / סרום נ. ביו פפטיד",
+      "category": "serum-peptide",
+      "use": "retail",
+      "actives": "Palmitoyl tripeptide-5, hexapeptide-10, ascorbyl tetraisopalmitate, hyaluronic acid",
+      "concentration": null,
+      "ph": null,
+      "url": "https://havazingboim.co.il/products/n-bio-peptide-serum",
+      "note": "Emulsion serum with neuro-peptides for firmness and lines."
+    },
+    {
+      "name": "Remicronized Serum / סרום פנים רימייקרונייזד",
+      "category": "serum-peptide",
+      "use": "retail",
+      "actives": "Micronized fibrillar collagen (HZMT technology), palmitoyl tripeptide-56, palmitoyl tripeptide-38, palmitoyl tripeptide-1, soy polymer and fatty acids",
+      "concentration": null,
+      "ph": null,
+      "url": "https://havazingboim.co.il/products/remicronized-serum",
+      "note": "Firming serum. HZMT is the maker's own micronization technology; penetration claims are the maker's."
+    },
+    {
+      "name": "Intense Barrier Serum / סרום אינטנס ברייר",
+      "category": "serum-calming",
+      "use": "retail",
+      "actives": "Silybum marianum ethyl ester, Pseudoalteromonas ferment extract, chicory root extract (prebiotic)",
+      "concentration": null,
+      "ph": null,
+      "url": "https://havazingboim.co.il/products/intense-barrier-serum",
+      "note": "Barrier-support serum for dry, redness-prone skin."
+    },
+    {
+      "name": "Moisturizer Plus / מויסטורייזר פלוס",
+      "category": "cream-moisturizer-light",
+      "use": "retail",
+      "actives": "Caprylic/capric triglyceride, tocopheryl acetate, hyaluronic acid, grape seed extract (resveratrol)",
+      "concentration": null,
+      "ph": null,
+      "url": "https://havazingboim.co.il/products/moisturizer-plus",
+      "note": "Maker calls it a light, oil-free moisturizer. Maker does not claim non-comedogenic, and INCI lists mineral oil."
+    },
+    {
+      "name": "Moist Cream For Oily Skin / קרם לחות לעור שמן גרין לאב 23",
+      "category": "cream-moisturizer-light",
+      "use": "retail",
+      "actives": "Chlorophyll-rich green extract (wheatgrass, spinach, parsley, lemongrass) with 23 vitamins, minerals and trace elements",
+      "concentration": null,
+      "ph": null,
+      "url": "https://havazingboim.co.il/products/moist-cream-for-oily-skin",
+      "note": "Light, fast-absorbing, oil-free, vegan (maker's claims). Non-comedogenic not claimed."
+    },
+    {
+      "name": "Prophecy Light / קרם פרופסי לייט",
+      "category": "cream-moisturizer-light",
+      "use": "retail",
+      "actives": "Micronized crosslinked hyaluronic acid (maker's patented molecule, IL patent 319490), micronized hyaluronic acid, caprylic/capric triglyceride, centella exosome, panthenol, tocopheryl acetate",
+      "concentration": null,
+      "ph": null,
+      "url": "https://havazingboim.co.il/products/prophecy-light",
+      "note": "Light-texture version of the Prophecy cream. Non-comedogenic not claimed."
+    },
+    {
+      "name": "Moist Cream For Dry Skin / קרם לחות לעור יבש גרין לאב 23",
+      "category": "cream-moisturizer-rich",
+      "use": "retail",
+      "actives": "Chlorophyll-rich green extract (wheatgrass, spinach, parsley, lemongrass) with 23 vitamins, minerals and trace elements",
+      "concentration": null,
+      "ph": null,
+      "url": "https://havazingboim.co.il/products/moist-cream-for-dry-skin",
+      "note": "Thick, vegan moisturizer for dryness and redness."
+    },
+    {
+      "name": "Prophecy Rich Cream / קרם פרופסי ריץ'",
+      "category": "cream-moisturizer-rich",
+      "use": "retail",
+      "actives": "Micronized crosslinked hyaluronic acid (patented), micronized hyaluronic acid, caprylic/capric triglyceride, centella exosome, panthenol, tocopheryl acetate, niacinamide",
+      "concentration": null,
+      "ph": null,
+      "url": "https://havazingboim.co.il/products/prophecy-rich-cream",
+      "note": "Thick version of the Prophecy cream for dry skin."
+    },
+    {
+      "name": "Derma Fill Cream / קרם דרמה פיל",
+      "category": "cream-moisturizer-rich",
+      "use": "retail",
+      "actives": "Encapsulated hyaluronic acid, oligopeptide, tripeptide-1, palmitoyl pentapeptide-4, trifluoroacetyl tripeptide-2, palmitoyl tripeptide-28, palmitoyl tripeptide-8, hexapeptide-10, palmitoyl tripeptide-5",
+      "concentration": null,
+      "ph": null,
+      "url": "https://havazingboim.co.il/products/derma-fill-cream",
+      "note": "Thick peptide cream for firmness and fine lines."
+    },
+    {
+      "name": "Bio Moist Cream / קרם ביו מויסט",
+      "category": "cream-barrier",
+      "use": "retail",
+      "actives": "Urea, sodium lactate, grape seed oil, safflower seed oil, hyaluronic acid, kinetin",
+      "concentration": null,
+      "ph": null,
+      "url": "https://havazingboim.co.il/products/bio-moist-cream",
+      "note": "Extra-thick cream the maker says mimics the skin's natural lipids; for extreme dryness. Note: the INCI shown on the page starts with glycolic acid and lists bakuchiol and retinyl palmitate, which do not match the actives list; check the pack before use on sensitised skin."
+    },
+    {
+      "name": "Age Protection Cream / קרם אייג' פרוטקשן",
+      "category": "cream-barrier",
+      "use": "retail",
+      "actives": "Caprylic/capric triglyceride, sodium lactate, urea, tocopheryl acetate, hyaluronic acid, evening primrose oil, porphyridium extract, shea butter",
+      "concentration": null,
+      "ph": null,
+      "url": "https://havazingboim.co.il/products/age-protection-cream",
+      "note": "Moisturizer the maker positions for barrier repair and antioxidant protection."
+    },
+    {
+      "name": "Remicronized Eye Cream / קרם עיניים רימייקרונייזד",
+      "category": "cream-eye",
+      "use": "retail",
+      "actives": "Micronized fibrillar collagen, micronized hyaluronic acid, caprylic/capric triglyceride, vitamin E, castor oil, lecithin, encapsulated caffeine",
+      "concentration": null,
+      "ph": null,
+      "url": "https://havazingboim.co.il/products/remicronized-eye-cream",
+      "note": "Firming eye cream, HZMT technology."
+    },
+    {
+      "name": "Line Control Eye Cream / קרם עיניים ליין קונטרול",
+      "category": "cream-eye",
+      "use": "retail",
+      "actives": "Alpha-lipoic acid, vitamin E, avocado oil, hyaluronic acid (INCI also lists copper tripeptide-1)",
+      "concentration": null,
+      "ph": null,
+      "url": "https://havazingboim.co.il/products/line-control-eye-cream",
+      "note": "Light eye cream for the eyelid area."
+    },
+    {
+      "name": "Prophecy Eye Cream / קרם עיניים פרופסי",
+      "category": "cream-eye",
+      "use": "retail",
+      "actives": "Micronized hyaluronic acid, encapsulated hyaluronic acid, hyaluronic acid, Commiphora mukul, palmitoyl glycine, echinacea",
+      "concentration": null,
+      "ph": null,
+      "url": "https://havazingboim.co.il/products/prophecy-eye-cream",
+      "note": "Pink-tinted eye cream to even tone and reduce look of dark circles."
+    },
+    {
+      "name": "Clarifying Mask For Oily Skin / מסכה מטהרת",
+      "category": "mask-clay",
+      "use": "retail",
+      "actives": "Zinc, urea, chlorphenesin, hydroxydecanoic acid, chaste tree (Vitex) extract (INCI lists kaolin and zinc oxide)",
+      "concentration": null,
+      "ph": null,
+      "url": "https://havazingboim.co.il/products/clarifying-mask-for-oily-skin",
+      "note": "Semi-drying balancing and calming mask for oily skin. Home-use; the official site sells it only through a PME-certified cosmetician (no online checkout)."
+    },
+    {
+      "name": "Purifying Mask / מסכת פיוריפיינג",
+      "category": "mask-clay",
+      "use": "retail",
+      "actives": "Sarcosine, tea tree oil, salicylic acid, azelaic acid (as potassium azeloyl diglycinate in INCI); INCI lists kaolin and zinc oxide",
+      "concentration": null,
+      "ph": null,
+      "url": "https://havazingboim.co.il/products/purifying-mask",
+      "note": "Thin semi-drying mask for comedones, milia and small bumps; acid percentages not stated. Home-use; the official site sells it only through a PME-certified cosmetician (no online checkout)."
+    },
+    {
+      "name": "Hydra Mask Vitamin E / מסכת ויטמין E",
+      "category": "mask-calming",
+      "use": "retail",
+      "actives": "Sweet almond oil, tocopheryl acetate, shea butter, cinnamic acid",
+      "concentration": null,
+      "ph": null,
+      "url": "https://havazingboim.co.il/products/hydra-mask-vitamin-e",
+      "note": "Calming, hydrating mask for red, sensitive skin."
+    },
+    {
+      "name": "Remicronized Mask / מסכת פנים רימייקרונייזד",
+      "category": "mask-hydrating",
+      "use": "retail",
+      "actives": "Micronized hyaluronic acid, micronized fibrillar collagen, niacinamide, vitamin E, cocoa butter",
+      "concentration": null,
+      "ph": null,
+      "url": "https://havazingboim.co.il/products/remicronized-mask",
+      "note": "Rich hydrating mask that absorbs into the skin."
+    },
+    {
+      "name": "Extra C Mask / מסכת אקסטרה סי",
+      "category": "mask-hydrating",
+      "use": "retail",
+      "actives": "Magnesium ascorbyl phosphate, tocopheryl acetate, aloe vera, sodium lactate, porphyridium extract",
+      "concentration": null,
+      "ph": null,
+      "url": "https://havazingboim.co.il/products/extra-c-mask",
+      "note": "Leave-on vitamin C mask (no rinse needed); maker says it hydrates and supports brightening."
+    },
+    {
+      "name": "Bright & Protect Mineral SPF 50 / ברייט & פרוטקט מינרלי SPF 50",
+      "category": "spf-mineral",
+      "use": "retail",
+      "actives": "Zinc oxide, niacinamide, Bifida ferment lysate, hyaluronic acid, ceramides, panthenol",
+      "concentration": null,
+      "ph": null,
+      "url": "https://havazingboim.co.il/products/bright-protect-mineral-spf-50",
+      "note": "SPF 50; zinc oxide is the only UV filter in the INCI shown. Maker also claims blue-light and pollution protection."
+    },
+    {
+      "name": "Bright & Protect Mineral SPF 50 Demi Make Up / ברייט & פרוטקט דמי מייקאפ מינרלי SPF50",
+      "category": "spf-mineral",
+      "use": "retail",
+      "actives": "Zinc oxide, niacinamide, Bifida ferment lysate, hyaluronic acid, ceramides, panthenol",
+      "concentration": null,
+      "ph": null,
+      "url": "https://havazingboim.co.il/products/bright-protect-mineral-spf-50-demi-make-up",
+      "note": "Tinted version of Bright & Protect (iron oxides in INCI)."
+    },
+    {
+      "name": "Silky Filter Clear SPF50 / סילקי פילטר SPF50",
+      "category": "spf-chemical",
+      "use": "retail",
+      "actives": "Octocrylene, ethylhexyl methoxycinnamate, ceramides, glycerin, carnosine, tocopheryl acetate (INCI also lists diethylamino hydroxybenzoyl hexyl benzoate, ethylhexyl salicylate)",
+      "concentration": null,
+      "ph": null,
+      "url": "https://havazingboim.co.il/products/silky-filter-clear-spf50",
+      "note": "Clear oil-free primer-style gel with a matte finish."
+    }
+  ]
+}

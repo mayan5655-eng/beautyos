@@ -1,0 +1,292 @@
+{
+  "id": "15-37-folliculitis-prevention",
+  "chapter": 15,
+  "chapterTitle": "Waxing and sugaring",
+  "number": "15.37",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Preventing folliculitis after hair removal",
+  "subtitle": "A plan for a client who gets spots after every hair removal: hygiene at the station, the right home care and loose clothing. Spots with pus or lumps: refer her to her GP.",
+  "tags": [
+    "Depth: skin surface",
+    "20 minutes plus the hair removal time",
+    "All skin types",
+    "At every appointment"
+  ],
+  "what": {
+    "text": "[[folliculitis]] after hair removal looks like small spots around the hairs, a day or two later. In most cases it does not come from the wax itself, but from bacteria getting into the open follicles: from the station, from hands, from sweat, from friction and from tight clothing. The plan closes off each of these routes.",
+    "why": "<b>Why a plan and not just a product:</b> no single product prevents it. What works is checking every stage, from the pot to the underwear the client puts on in the evening."
+  },
+  "suits": [
+    "A client who gets spots after every wax",
+    "Warm, moist areas: bikini, underarms, thighs",
+    "Athletes and clients who sweat a lot",
+    "Darker skin, where every spot leaves a mark"
+  ],
+  "contra": {
+    "items": [
+      "Broken, irritated or sunburnt skin, or a rash on the area: do not treat the area",
+      "Warts, [[molluscum]], a cold sore or a raised mole: skip the spot, and if they are spread out, do not treat",
+      "[[isotretinoin (e.g. Roaccutane)]] now or in the last six months, or prescription [[retinoids]] on the area: no wax (see 15.25 and 15.24)",
+      "An acid peel or microdermabrasion on the area in the last week, or waxing on the same area in the last 24 hours: postpone (see 15.24)",
+      "Chemotherapy, radiotherapy or treatment that suppresses the immune system: no waxing",
+      "Active spots with pus or painful lumps on the area: no hair removal today, and refer her to her GP",
+      "Itchy, uniform spots on the back or chest that keep coming back: this may be a fungal folliculitis. Refer her to her GP"
+    ],
+    "why": "<b>Why:</b> wax grips the skin too, not only the hair. On thin, broken or irritated skin it takes off a whole layer of skin, and over warts or an infection it spreads them across the whole area.",
+    "adapt": [
+      "Pregnancy, the pill or hormone treatment: the skin is more sensitive. Start with a small test spot and work in the stricter column",
+      "Diabetes, blood thinners, antibiotics or steroids recently: skin that is injured or bleeds easily. Small pieces and the stricter column (see 15.27)"
+    ]
+  },
+  "adjust": {
+    "intro": "First decide which group the client belongs to, by the [[Fitzpatrick scale]], the consultation form and what you see on the area. When in doubt, work in the stricter column. The first treatment always starts with care, in every column.",
+    "who": {
+      "s": "Darker skin ([[Fitzpatrick scale]] IV–VI), thin or sensitive skin, a tendency to marks or ingrown hairs, [[rosacea]] or [[capillaries]], pregnancy, and a client having her first wax.",
+      "m": "Fair to medium skin (Fitzpatrick II–III), with no particular sensitivity, who has been waxed before with no unusual reaction.",
+      "r": "Thick skin, a regular waxing client whose records you have, with no reaction at all in the past."
+    },
+    "rows": [
+      [
+        "Removal method",
+        "Sugar or hard wax",
+        "Hard wax or sugar",
+        "Depends on the area"
+      ],
+      [
+        "Gloves",
+        "A new pair for every area",
+        "A new pair for every client",
+        "A new pair for every client"
+      ],
+      [
+        "Restrictions afterwards",
+        "Two days with no heat, exercise or tight clothing",
+        "24 hours with no heat, exercise or tight clothing",
+        "24 hours with no heat, exercise or tight clothing"
+      ],
+      [
+        "Exfoliation at home",
+        "Gentle, starting after a few days",
+        "After a few days, regularly",
+        "After a few days, regularly"
+      ],
+      [
+        "Monitoring",
+        "A message the next day",
+        "A question at the next appointment",
+        "A question at the next appointment"
+      ]
+    ],
+    "why": "<b>Why:</b> every pull irritates the skin. On darker skin irritation leaves a mark ([[PIH]]), on thin skin it lifts the skin, and on sensitive skin it stays red for days. So start gently, and step up only after you have seen how the skin reacted."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her to come after a shower, in loose clothing, and not straight from a workout."
+      ],
+      [
+        "Before you start",
+        "Ask exactly when the spots appear, where, and what she does the day after."
+      ]
+    ],
+    "why": "<b>Why ask about the day after:</b> often it turns out there was a workout, a swimming pool or leggings that same evening. That is the finding that changes everything."
+  },
+  "equipment": [
+    "All the hair removal equipment for the area",
+    "Disposable gloves, several pairs",
+    "Skin antiseptic",
+    "A fragrance-free soothing product",
+    "A home care sheet"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "hair-removal",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and the {{form:hair-removal}}, and signs the {{form:treatment-consent}}. Ask when the spots appear, how long they last, and whether there has ever been a lot of pus or lumps.",
+      "why": "<b>Why every time:</b> medicines, creams and the condition of the skin change from visit to visit. A new retinoid or acne tablets turn a normal wax into skin lifting.",
+      "check": "The form is complete and signed, and there is nothing from the \"when not to treat\" list.",
+      "stop": "The client is starting an acne medicine, is using a prescription product on the area, or is not sure what she is taking: no wax today."
+    },
+    {
+      "title": "Checking your station",
+      "text": "Before the client: a new spatula for every dip, new couch roll, new gloves, and a covered pot (15.30).",
+      "why": "<b>Why start with yourself:</b> if several clients have the same complaint, the source may be the station. Medical reports link infections after waxing to products that were not clean.",
+      "check": "The station meets every rule in 15.30."
+    },
+    {
+      "title": "Checking the area",
+      "text": "Look: existing spots, ingrown hairs, marks. Tell a small spot apart from a painful lump.",
+      "why": "<b>Why tell them apart:</b> small spots are a cosmetic matter. A painful, warm lump with pus is an infection that needs a doctor.",
+      "check": "The area is fit for hair removal today.",
+      "stop": "Active spots with pus or a lump: no hair removal, and refer her."
+    },
+    {
+      "title": "Cleansing and antisepsis",
+      "text": "Wash your hands and put on disposable gloves. Clean the area with [[skin antiseptic]] and wait for it to dry completely. In the stricter column, change gloves every time you move between areas.",
+      "why": "<b>Why wait for it to dry:</b> the hygiene specification this book follows (1.16) calls for skin antisepsis before hair removal. On damp or oily skin the wax slides and does not grip the hair.",
+      "check": "The skin is clean and dry, with no cream, deodorant or sweat on it.",
+      "stop": "You see an open wound, a rash, warts or spots with pus: skip the spot, and if it is spread over the whole area, do not treat today."
+    },
+    {
+      "title": "Gentle removal",
+      "text": "As suits the area, with the method from the table. Fewer passes, more tweezers.",
+      "why": "<b>Why fewer passes:</b> every pass irritates the follicles further, and an irritated follicle gets infected easily.",
+      "check": "The hair has been removed, and the skin is not shiny."
+    },
+    {
+      "title": "Soothing and checking together",
+      "text": "Remove residue with wax remover, put a cool compress on if the area is hot, and apply a fragrance-free soothing product.",
+      "why": "<b>Why fragrance-free:</b> the follicles are open after removal. Fragrance and alcohol get into them and sting, and sticky wax residue attracts dirt.",
+      "check": "The skin is free of residue, the redness is starting to settle, and the client has seen the result.",
+      "stop": "A spot that is shiny, moist or especially sore: this is [[skin lifting]]. Do not touch it again, cool it and cover it, and write it down."
+    },
+    {
+      "title": "A plan for home",
+      "text": "Give it in writing: 24 hours with no exercise, swimming pool or tight clothing, clean hands, her own towel, and gentle exfoliation only after a few days. A summary of three things she changes from last time.",
+      "why": "<b>Why three things:</b> a long list does not get followed. Three clear changes that she chose with you do.",
+      "check": "The client has a written plan with three changes."
+    }
+  ],
+  "after": {
+    "items": [
+      "A clean towel of her own, and cotton underwear",
+      "No shaving between appointments",
+      "24 hours with no sun, sauna, swimming pool, hot bath or exercise that makes you sweat",
+      "Do not scratch or touch the area. If you must, only with clean hands",
+      "24 hours with no fragrance, alcohol-based deodorant or exfoliation on the area",
+      "Redness and small bumps in the first few hours are a normal reaction and settle on their own"
+    ],
+    "why": "<b>Why:</b> the follicles are open after removal. Heat, sweat and friction let bacteria into them, and that is usually what causes [[folliculitis]], not the wax itself."
+  },
+  "doctor": "Refer her to her GP, or NHS 111 if it is urgent, if any of these appear: spreading redness, pus, heat or large painful spots (possible infection). A blister after a burn that is bigger than a small spot. An itchy rash that spreads after the treatment (possible allergy to the wax). A lump or mole on the area that has changed. Spots that come back after every hair removal despite the plan, or that leave scars.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "At every appointment, ask what has happened since the last one, and update the plan."
+      ],
+      [
+        "Records you must keep",
+        "At every treatment: the area, the type of wax, the temperature as the manufacturer says, how the skin reacted and what you recommended for home. When the spots appeared, how many, and what changed in the plan."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> at the next treatment you will know what the skin tolerated and what irritated it. If there is a complaint, the records are what protect you."
+  },
+  "tip": "Send a client like this a message the day after the first appointment on the plan. When she tells you what she did that evening, you will find the cause faster than with any question at the appointment itself.",
+  "glossary": [
+    [
+      "folliculitis",
+      "Inflammation at the opening of the hair follicle. It looks like small spots, red or white-headed, around the hairs. It usually appears a day or two after hair removal."
+    ],
+    [
+      "molluscum",
+      "Small skin-coloured bumps with a tiny dip in the middle, caused by a virus. They spread by touch, and wax or thread spreads them across the whole area."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "An oral medicine for severe acne. It dries and thins the skin all over the body, even where no change can be seen."
+    ],
+    [
+      "retinoids",
+      "Vitamin A ingredients that speed up skin renewal: retinol in cosmetics, and stronger prescription products. Skin using them is thinner, and wax can lift it."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ],
+    [
+      "capillaries",
+      "Very fine blood vessels that show through the skin as red or purple lines, on the face or legs."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, inflammation or injury to the skin. Common on darker skin and can last for months."
+    ],
+    [
+      "skin antiseptic",
+      "A product that removes bacteria from the surface of the skin before the treatment. Apply it and wait for it to dry completely before you start."
+    ],
+    [
+      "skin lifting",
+      "When the wax takes off a layer of the skin itself, not only hair. The skin is left pink, shiny and sensitive, and sometimes moist. On darker skin it can leave a mark."
+    ]
+  ],
+  "purpose": "To reduce the spots that appear after waxing or sugaring, through changes at the station and at home.",
+  "sources": [
+    "Medical papers on infections after waxing and threading: warts, molluscum and folliculitis (abstracts 26203322, 33911422)",
+    "A report of folliculitis after waxing that developed into raised scars in teenage girls (abstract 9013070)",
+    "California Board of Barbering and Cosmetology waxing safety guidance: contraindications, no double dipping, gloves",
+    "Ministry of Health uniform specification for item 1.4a (Israel, 2026): skin antisepsis before hair removal, single-use wax, sugar and strips, disinfecting waxing equipment, gloves",
+    "DermNet on shaving bumps, and the NHS on ingrown hairs"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "20 minutes plus the hair removal"
+    ],
+    [
+      "Depth",
+      "Skin surface"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "At every appointment"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Looking for one product to solve everything instead of checking habits",
+      "Check the station, the day after and the clothing."
+    ],
+    [
+      "Removing hair over spots with pus",
+      "Postpone and refer her."
+    ],
+    [
+      "Giving a long list of instructions",
+      "Three clear changes, in writing."
+    ],
+    [
+      "Assuming the problem lies only with the client",
+      "Check the pot, the spatulas and the gloves first."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Tell me what you did the evening after your last wax. A workout? A swimming pool? Leggings?\""
+    ],
+    [
+      "During",
+      "\"I change gloves between areas, so bacteria do not travel from one place to another.\""
+    ],
+    [
+      "After",
+      "\"Three things until tomorrow: no workout, cotton underwear, and a towel that is only yours.\""
+    ]
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "id": "13-07-men-anti-fatigue",
+  "chapter": 13,
+  "chapterTitle": "Special client groups",
+  "number": "13.7",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Anti-fatigue facial for men",
+  "subtitle": "For a man whose skin and eyes look tired: cleansing, gentle exfoliation, cold treatment for the eyes, a refreshing drainage massage and moisture. A more alert look for the day.",
+  "tags": [
+    "Depth: skin surface only",
+    "45 minutes",
+    "All skin types",
+    "As needed"
+  ],
+  "what": {
+    "text": "A treatment that focuses on two things: dull skin, which responds to exfoliation and moisture, and puffiness under the eyes, which responds to cold and a light touch towards the [[lymph nodes]]. After the exfoliation there is a short drainage massage (12.1) that refreshes the whole face.",
+    "why": "<b>Why it works, and how far:</b> puffiness under the eyes is linked to fluid and blood vessels, and cold helps when it is occasional. Dark circles can come from pigment, from blood vessels or from hollowing of the area, and a cosmetic treatment improves only some of them. The result is fresh and temporary, and you explain this in advance."
+  },
+  "suits": [
+    "A man with dull, tired skin",
+    "Puffiness under the eyes in the morning",
+    "Before an event, an interview or a photo shoot",
+    "All skin types, including sensitive"
+  ],
+  "contra": {
+    "items": [
+      "An active herpes sore, an infection, an open wound or an unexplained rash: postpone",
+      "Eye inflammation, a red or weeping eye: do not work around the eyes, and refer him to a doctor",
+      "Recent eyelid surgery or an injection around the eyes: do not touch the area until the time the doctor gave",
+      "New swelling on one side, or swelling that does not go down during the day: refer him to be checked"
+    ],
+    "why": "<b>Why:</b> morning puffiness that passes is cosmetic. Swelling that stays, is on one side or comes with a red eye can be an allergy, an infection or another problem that needs a doctor.",
+    "adapt": [
+      "Contact lenses: take them out before working around the eyes",
+      "Sensitive skin or rosacea: cold wrapped in a towel, not directly on the skin",
+      "Shaved this morning: no exfoliation on the shaved area",
+      "Darker skin: in the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "The work around the eyes is the same for everyone: gentle. What changes is mainly the exfoliation and the strength of the massage. Decide on the group by the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), sensitive skin or [[rosacea]], shaved that morning.",
+      "m": "Fair to medium skin, normal to oily.",
+      "r": "Thick, oily skin that has already had treatments with no unusual reaction."
+    },
+    "rows": [
+      [
+        "Exfoliation",
+        "A gentle enzyme exfoliant",
+        "Enzyme exfoliant or gommage",
+        "Gommage or enzyme exfoliant"
+      ],
+      [
+        "Cold for the eyes",
+        "A wrapped cold tool, or cool pads",
+        "A cold tool or cool pads",
+        "A cold tool or cool pads"
+      ],
+      [
+        "Drainage massage",
+        "A very light touch",
+        "A light touch",
+        "A light touch"
+      ],
+      [
+        "Mask",
+        "Calming and hydrating",
+        "Hydrating",
+        "Hydrating or balancing"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "3–4 weeks",
+        "3 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> direct cold on sensitive skin makes it red, and on darker skin repeated irritation can leave a mark ([[PIH]]). Around the eyes the skin is the thinnest on the face, and there you work gently in every column."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before you start",
+        "Ask about sleep, contact lenses, allergies and the puffiness: since when, whether it is on both sides, whether it goes down during the day."
+      ],
+      [
+        "The tools",
+        "A metal or stone eye tool, or pads, chilled in the fridge. Not in the freezer."
+      ]
+    ],
+    "why": "<b>Why not the freezer:</b> too cold on thin skin can cause a [[cold burn]]. Pleasantly cold is enough."
+  },
+  "equipment": [
+    "A gentle cleanser and eye make-up remover",
+    "An [[enzyme exfoliant]] or gommage",
+    "A cold eye tool (metal or stone) or cool pads",
+    "A light eye gel or cream",
+    "A hydrating mask",
+    "A light massage oil or cream",
+    "Moisturiser and sunscreen"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment"
+  ],
+  "steps": [
+    {
+      "title": "Talk and forms",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. At a first treatment, complete the {{form:skin-assessment}}. Ask about the puffiness and about his eyes.",
+      "why": "<b>Why ask about the eyes:</b> a red eye or puffiness that stays is a reason to refer, not to treat.",
+      "check": "The puffiness is morning puffiness, on both sides, with no red eye.",
+      "stop": "A red or weeping eye, or swelling on one side."
+    },
+    {
+      "title": "Cleansing and exfoliation",
+      "text": "A double cleanse, then exfoliation as in the table. Not on an area shaved today and not close to the eyes.",
+      "why": "<b>Why exfoliate:</b> dull skin is mainly a layer of dead cells. Removing them gently brings back the glow.",
+      "check": "The skin is smooth."
+    },
+    {
+      "title": "A short drainage massage",
+      "text": "A few minutes as in 12.1: the neck first, then the jaw, cheeks and forehead, all towards the ear and down to the neck.",
+      "illustration": "face-passes.svg",
+      "why": "<b>Why drainage:</b> a light touch towards the nodes helps the fluid leave, and the face looks less puffy.",
+      "check": "The skin does not go red."
+    },
+    {
+      "title": "Mask and cold pads",
+      "text": "A hydrating mask on the face, leaving out the area around the eyes. Cool pads on the eyes. At the end, remove the mask with a damp towel.",
+      "why": "<b>Why together:</b> while the mask works, the cold reduces puffiness, and the client rests.",
+      "check": "The pads feel pleasant, not icy."
+    },
+    {
+      "title": "Eye treatment",
+      "text": "A little eye gel, and the cold tool glides along the bone below the eye, from the inner corner out to the temple. Not on the eyelid and not on the lashes.",
+      "why": "<b>Why on the bone:</b> the bone gives support, and the skin over it is not stretched. On the eyelid there is no support and the eye is sensitive.",
+      "check": "The puffiness goes down a little.",
+      "stop": "Tears, stinging or discomfort: take the tool away."
+    },
+    {
+      "title": "Moisture and protection",
+      "text": "Moisturiser and sunscreen. Tell him what helps at home: sleep, water, and cold pads in the morning.",
+      "why": "<b>Why tell him:</b> the result is temporary, and home care keeps it.",
+      "check": "The skin looks fresh and the eyes are less puffy."
+    }
+  ],
+  "after": {
+    "items": [
+      "In the morning: a few minutes of cold pads, or a spoon from the fridge, on the eyes",
+      "Sleeping with the head slightly raised helps with morning puffiness",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why the head raised:</b> lying flat, fluid collects around the eyes. An extra pillow takes away some of the morning puffiness."
+  },
+  "doctor": "Refer him to a doctor if there is puffiness around the eyes that does not go down during the day, swelling on one side, a red, itchy or weeping eye, a change in vision, or a lump on the eyelid.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "As needed: before events, or every 3–4 weeks."
+      ],
+      [
+        "Records you must keep",
+        "What you saw around the eyes, whether he wears contact lenses, and how the skin reacted to the exfoliation."
+      ]
+    ],
+    "why": "<b>Why record it:</b> puffiness that gets worse from visit to visit is a reason to refer, and only records show it."
+  },
+  "tip": "Do not promise to make dark circles disappear. Ask whether they are always there or only when he is tired. What comes from tiredness improves. What is always there is usually structure or pigment, and concealer helps more there than a treatment.",
+  "glossary": [
+    [
+      "lymph nodes",
+      "Small stations along the lymphatic system, in front of the ear, under the jaw and in the neck. The fluid from the face flows to them."
+    ],
+    [
+      "cold burn",
+      "Damage to the skin from prolonged contact with something very cold. The skin goes white and hurts. So cold tools come from the fridge, not the freezer."
+    ],
+    [
+      "enzyme exfoliant",
+      "A gentle exfoliant that uses enzymes from fruit such as papaya and pineapple. It breaks down dead cells in the top layer with no acid and no rubbing."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and tends to get marks after irritation."
+    ],
+    [
+      "rosacea",
+      "A chronic skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."
+    ]
+  ],
+  "purpose": "To refresh tired skin and eyes with exfoliation, cold and a drainage massage, for a fresh, temporary result.",
+  "sources": [
+    "A research review of the eye area: puffiness, dark circles, cold and a gentle drainage touch",
+    "Manual lymphatic drainage: definition and medical use after surgery (PMC12254744)",
+    "A review of male skin: thicker skin, more oil, shaving and moisture (abstract, 22913441), and hygiene guidance for shaving with acne (Vidal)",
+    "The structure of facials for special client groups in the protocols of professional skincare brands (background research, no wording copied)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Not relevant (a treatment for men)"
+    ],
+    [
+      "Frequency",
+      "As needed"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "A tool from the freezer",
+      "From the fridge only."
+    ],
+    [
+      "Working on the eyelid",
+      "Only on the bone below the eye."
+    ],
+    [
+      "Promising that the dark circles will disappear",
+      "Explain what improves and what does not."
+    ],
+    [
+      "Treating swelling on one side",
+      "Refer him to be checked."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"The treatment should take down a little puffiness and freshen your look for today. Dark circles that are always there, a treatment does not remove.\""
+    ],
+    [
+      "During",
+      "\"This is cold. If it is too much, tell me.\""
+    ],
+    [
+      "After",
+      "\"In the morning: a few minutes of something cold on your eyes, and an extra pillow at night.\""
+    ]
+  ]
+}

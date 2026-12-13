@@ -1,0 +1,262 @@
+{
+  "id": "24-07-homecare-after-peel",
+  "chapter": 24,
+  "chapterTitle": "Home care plans",
+  "number": "24.7",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Home care after a peel",
+  "subtitle": "The days after a salon peel: no picking, more moisture and lipids, no heat or sun, and back to active ingredients only once the skin has healed.",
+  "tags": [
+    "Depth: home routine",
+    "A 15-minute explanation",
+    "Every client after a peel",
+    "Two weeks after every peel"
+  ],
+  "what": {
+    "text": "An aftercare sheet and a conversation at the end of every peel, which the client takes home. The routine is simple: a gentle cleanser, a cream with [[barrier lipids]], sunscreen, and nothing else until the skin has healed. Most important: do not pick at the skin that is peeling. The check-up visit in the salon is in 6.41.",
+    "why": "<b>Why it works:</b> a peel speeds up the renewal of the top layer. In the days after it the new skin is thin and sensitive, and loses water quickly. Lipids and moisture make it easier. Picking, heat, sun and active ingredients too early are the main causes of lasting redness and marks."
+  },
+  "suits": [
+    "Every client after an acid or enzyme peel in the salon",
+    "A client who finds it hard not to touch the peeling",
+    "Darker skin, where a mark after a peel lasts a long time",
+    "A client who goes back to retinol and acids too quickly"
+  ],
+  "contra": {
+    "items": [
+      "An open area, a blister, a scab, swelling or pain that is getting worse: no home treatment, and she phones you the same day",
+      "Signs of infection: local heat, pus, pain that is getting worse: refer her to her GP, or NHS 111 if it is urgent",
+      "A cold sore that appears after the peel: refer her to her GP"
+    ],
+    "why": "<b>Why:</b> gentle peeling and mild redness are expected. A blister, a scab or an infection are not part of normal healing, and need to be seen.",
+    "adapt": [
+      "Pregnancy and breastfeeding: no acid peels at all. After an enzyme peel done after a conversation: the same routine, with no retinol and no acids, and a tinted sunscreen",
+      "Darker skin: the stricter column, with tinted protection and no heat at all",
+      "Dry skin: a rich cream several times a day",
+      "Oily skin: a light cream, but do not leave it out"
+    ]
+  },
+  "adjust": {
+    "intro": "How long to wait and how careful to be depends on the skin and the peel. Set the column using the [[Fitzpatrick scale]] and {{form:skin-assessment}}. When in doubt, the stricter column. The specific instructions for the peel are in {{form:peel}}.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), sensitive skin, a first peel, noticeable peeling.",
+      "m": "Fair to medium skin, a gentle peel, light peeling.",
+      "r": "Thick, oily skin that has had peels several times with no reaction."
+    },
+    "rows": [
+      [
+        "Back to retinol",
+        "After full healing, and not before a week",
+        "After full healing, and at least 4 evenings",
+        "After full healing, and at least 4 evenings"
+      ],
+      [
+        "Back to acids and home peels",
+        "After full healing, and not before two weeks",
+        "After full healing",
+        "After full healing"
+      ],
+      [
+        "Heat: sauna, hot shower, hard exercise",
+        "At least 48 hours",
+        "24–48 hours",
+        "24–48 hours"
+      ],
+      [
+        "Make-up",
+        "Mineral only, or none, for a few days",
+        "Mineral, for a few days",
+        "Mineral, for a day or two"
+      ],
+      [
+        "Sun and tanning",
+        "Avoid for at least two weeks, and a tinted sunscreen",
+        "Avoid for at least two weeks",
+        "Avoid for at least two weeks"
+      ],
+      [
+        "Facial waxing",
+        "Not before two weeks",
+        "Not before two weeks",
+        "Not before two weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> in these days darker skin responds to any irritation with [[PIH]], which lasts for months. So there you wait longer, and put more effort into protection."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the peel",
+        "Give the client the aftercare sheet in {{form:peel}}, so that she can plan: no event, holiday in the sun or waxing in the two weeks after."
+      ],
+      [
+        "At the end of the peel",
+        "Go through the sheet together, and hand it to her."
+      ]
+    ],
+    "why": "<b>Why:</b> a client who knows in advance that there is peeling after the treatment does not book it three days before a wedding."
+  },
+  "equipment": [
+    "A printed aftercare sheet",
+    "A gentle cleanser sample",
+    "A sample of a cream with [[barrier lipids]]",
+    "A sunscreen sample, SPF 30 or higher",
+    "Lip balm"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Forms and signature",
+      "text": "The client fills in {{form:general}}, signs {{form:treatment-consent}} and {{form:peel}}. Note in {{form:skin-assessment}} which peel was done and how the skin looked at the end.",
+      "why": "<b>Why:</b> if she phones tomorrow with a question, you know exactly what was done and what state the skin was in.",
+      "check": "The forms are signed, and the state of the skin at the end is recorded."
+    },
+    {
+      "title": "What to expect",
+      "text": "Explain: mild redness and gentle peeling in the coming days are expected. What is not expected: a blister, a scab, swelling, pain that is getting worse.",
+      "why": "<b>Why also say what is not:</b> that way she knows when to phone, and does not panic at what is normal.",
+      "check": "The client knows what is normal and what is not."
+    },
+    {
+      "title": "A three-step routine",
+      "text": "Write it down: a gentle cleanser in lukewarm water, a cream with lipids several times a day, and sunscreen in the morning. That is all, until it has healed.",
+      "why": "<b>Why only three:</b> every extra product may sting on the new skin.",
+      "check": "The routine is written down."
+    },
+    {
+      "title": "No picking",
+      "text": "Explain that the peeling skin falls off by itself. When it feels tight, apply cream. No picking, no scratching, no rubbing with a towel.",
+      "why": "<b>Why:</b> under skin pulled off too early there is skin that is not ready, which reddens and is prone to marks.",
+      "check": "She repeats this in her own words."
+    },
+    {
+      "title": "When to go back to everything",
+      "text": "Go through the table: heat, make-up, sun, waxing, and when to go back to retinol and acids.",
+      "why": "<b>Why dates:</b> \"a few days\" turns into \"two days\". A date on the sheet does not.",
+      "check": "There are dates on the sheet."
+    },
+    {
+      "title": "Follow-up",
+      "text": "Book a check-up visit (6.41) or a phone call after a few days.",
+      "why": "<b>Why:</b> a reaction caught early is easy to deal with.",
+      "check": "There is an appointment or a date for the call."
+    }
+  ],
+  "after": {
+    "items": [
+      "No picking and no scratching. When it feels tight, apply cream",
+      "A gentle cleanser in lukewarm water",
+      "A cream with lipids several times a day",
+      "Sunscreen every morning, and avoid sun and tanning",
+      "No heat and no hard exercise in the first days",
+      "Retinol, acids and waxing only according to the dates on the sheet",
+      "A blister, a scab, swelling or pain that is getting worse: phone the salon the same day"
+    ],
+    "why": "<b>Why:</b> the result of the peel is decided in the two weeks after it. Most marks after a peel come from picking and from sun, not from the peel itself."
+  },
+  "doctor": "Refer her to her GP, or NHS 111 if it is urgent, for: signs of infection (local heat, pus, pain that is getting worse), a cold sore, blisters or scabs that do not heal, redness or swelling that does not go, and a new dark mark.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "The sheet is handed over at the end of every peel, even to a regular client."
+      ],
+      [
+        "Records you must keep",
+        "The type of peel, the time, the state of the skin at the end, the sheet handed over, and the follow-up date."
+      ]
+    ],
+    "why": "<b>Why:</b> if a mark appears, the records show that she received clear written instructions."
+  },
+  "tip": "A regular client says \"I already know\". Go through the sheet anyway, in half a minute. By the fifth time it is easy to forget the sun or the retinol.",
+  "glossary": [
+    [
+      "barrier lipids",
+      "The lipids that hold the cells of the top layer of skin together: ceramides, cholesterol and fatty acids. Products that contain them help the barrier recover."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."
+    ],
+    [
+      "peeling",
+      "The old skin that flakes off in the days after a peel. It falls off by itself. The new skin underneath is not ready yet, so you do not peel it off by hand."
+    ]
+  ],
+  "purpose": "To protect the result of the peel and prevent marks, with a simple home routine and written instructions.",
+  "sources": [
+    "Recurring patterns in the protocols of professional skincare companies: no picking, no heat for 24–48 hours, mineral make-up, back to retinol after at least 4 evenings, avoiding sun for two weeks (background research, no wording copied)",
+    "Research review on peels: waiting times for waxing and tanning after acids",
+    "American Academy of Dermatology: dark marks after irritation"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "A 15-minute explanation"
+    ],
+    [
+      "Depth",
+      "Home routine"
+    ],
+    [
+      "Skin types",
+      "Every client after a peel"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after an enzyme peel, no retinol or acids"
+    ],
+    [
+      "Frequency",
+      "After every peel"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Sending her off without a written sheet",
+      "The sheet is handed over, with dates."
+    ],
+    [
+      "Saying \"retinol in a few days\"",
+      "A clear date, and only after healing."
+    ],
+    [
+      "Not saying what is not expected",
+      "Explain when to phone."
+    ],
+    [
+      "Skipping the sheet for a regular client",
+      "Every time, in half a minute."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"In a day or two gentle peeling will start. That is good. It falls off by itself, and you do not help it along.\""
+    ],
+    [
+      "During",
+      "\"Only three products until it is over: cleanser, cream, sun protection.\""
+    ],
+    [
+      "After",
+      "\"If you get a blister, a scab or pain that is getting worse, you phone me the same day.\""
+    ]
+  ]
+}

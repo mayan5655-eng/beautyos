@@ -1,0 +1,254 @@
+{
+  "id": "25-18-closing-next-visit",
+  "chapter": 25,
+  "chapterTitle": "Business, hygiene and safety",
+  "number": "25.18",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "End of the treatment: booking the next visit",
+  "subtitle": "How to end a treatment so that the client leaves with an appointment, a reason and a home routine. No pressure, no discount to close the booking, and only when the next step really suits her skin.",
+  "tags": [
+    "Business procedure",
+    "5 minutes at the end of every treatment",
+    "Every client",
+    "At every treatment"
+  ],
+  "purpose": "Before she gets up from the couch, every client knows what we did today, what her next step is, in how many weeks, and why.",
+  "glance": [
+    [
+      "Time",
+      "5 minutes"
+    ],
+    [
+      "Depth",
+      "Conversation, no skin treatment"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "The same conversation, and the next step as in 13.13"
+    ],
+    [
+      "Frequency",
+      "At the end of every treatment"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "what": {
+    "text": "Every protocol in the book has a [[frequency]] card: how many weeks until she comes back, and what the next step is. This procedure turns the card into a conversation. Tell her what you saw, what the next step is and in how many weeks, give her the home care sheet and offer a date. Then stop and let her decide.",
+    "why": "<b>Why it matters:</b> a result in the skin is built over a course, not in one treatment (see 1.20). A client who leaves without an appointment comes back too late, and the skin goes back to where it started. A client who knows why she is coming back, comes back."
+  },
+  "suits": [
+    "Every client at the end of every treatment",
+    "A new client after her first treatment",
+    "A client in the middle of a course",
+    "A client finishing a course and moving to maintenance"
+  ],
+  "contra": {
+    "items": [
+      "There was a stronger reaction than expected today: do not offer the next treatment now. Book a follow-up call for the next day as in 1.22, and book the appointment after it",
+      "You referred her to a doctor today: book treatment of the area only after she has been seen",
+      "You postponed today's treatment, for example because of sunburn or a cold sore: book a new appointment as the protocol says, and do not book the planned treatment for tomorrow",
+      "A minor without signed parental consent: do not book a treatment until there is consent (25.11)"
+    ],
+    "why": "<b>Why:</b> the next appointment is a professional decision, not only a business one. If the skin is not ready yet, an appointment too soon harms her and your reputation.",
+    "adapt": [
+      "A pregnant client: the next step only from what is allowed in pregnancy (13.13)",
+      "A client on a medicine that changes the skin: the interval as in that medicine's protocol, for example 4.4 or 4.5",
+      "A client who said from the start that she is coming once: tell her the next step anyway, without offering a date"
+    ]
+  },
+  "adjust": {
+    "intro": "Here the columns are set by the client's stage with you, not by skin tone. With a new client or after a reaction, work in the stricter column.",
+    "who": {
+      "s": "A new client, or a client who had a reaction.",
+      "m": "A client in the middle of a course.",
+      "r": "A long-standing client on maintenance."
+    },
+    "rows": [
+      [
+        "What you say about today",
+        "What you saw and how the skin reacted, in one sentence",
+        "What has changed since last time",
+        "What has held and what is worth strengthening"
+      ],
+      [
+        "The next step",
+        "A treatment at the same level, not stronger",
+        "The next treatment in the course, as the frequency card says",
+        "Maintenance, or a seasonal course"
+      ],
+      [
+        "When to offer a date",
+        "After the follow-up call, if there was a reaction",
+        "Before she gets up from the couch",
+        "Before she gets up from the couch"
+      ],
+      [
+        "How many dates to offer",
+        "Two",
+        "Two",
+        "Two, or a regular appointment"
+      ],
+      [
+        "Message after the treatment",
+        "The next day: how the skin feels",
+        "Only if she asked",
+        "Only if she asked"
+      ]
+    ],
+    "why": "<b>Why:</b> a new client does not yet know how her skin reacts, so you step up only after you have seen it. In a course the interval is already known, and the offer is simple."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the treatment",
+        "Open the protocol and check on the frequency card what the next step is and in how many weeks."
+      ],
+      [
+        "In the diary",
+        "Know in advance two free dates within the range on the card, so you can offer a real date."
+      ]
+    ],
+    "why": "<b>Why:</b> \"we will be in touch\" does not book an appointment. A real date, in the right range, does."
+  },
+  "equipment": [
+    "The treatment's protocol, with the frequency card",
+    "The diary open, with two free dates",
+    "A home care sheet with your logo, from the client handouts",
+    "The client file"
+  ],
+  "forms": [
+    "general",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "What you saw",
+      "text": "While she is still lying down, in one sentence: what you saw in the skin today and how it reacted. Something she can see or feel for herself.",
+      "why": "<b>Why:</b> when she is lying down and relaxed, she listens. Once she is at the till, she is thinking about the journey home.",
+      "check": "She knows what we did today and why."
+    },
+    {
+      "title": "The next step",
+      "text": "Say what the next step is and what it adds, in plain words. Take it from the frequency card in the protocol.",
+      "why": "<b>Why:</b> a client who understands what the next treatment adds does not feel she is being sold to.",
+      "check": "The next step fits her column, and is no stronger than her skin is ready for."
+    },
+    {
+      "title": "In how many weeks",
+      "text": "Say the interval and the reason for it: how long the skin needs to renew, or to see whether the treatment worked.",
+      "why": "<b>Why:</b> a number without a reason sounds like selling. A number with a reason sounds like a plan.",
+      "check": "The interval is what the protocol says."
+    },
+    {
+      "title": "The home routine",
+      "text": "Give her the treatment's home care sheet: morning, evening, and what not to do until next time. If there is a product that would help her, suggest it here, without pressure.",
+      "why": "<b>Why:</b> what she does at home between treatments decides a large part of the result.",
+      "check": "She leaves with a sheet, not only with what she remembered."
+    },
+    {
+      "title": "Offer a date, then stop",
+      "text": "Offer two free dates in the right range, and ask which suits her. After the question, stay quiet and let her answer.",
+      "why": "<b>Why:</b> two options are easy to choose between. Silence after the question lets her think without pressure.",
+      "check": "You asked once, and did not repeat the offer."
+    },
+    {
+      "title": "When she says \"I will check my diary\"",
+      "text": "Accept it gladly. Ask whether you may send her two dates on WhatsApp tomorrow, and write in the file what the next step is and in how many weeks. Her consent is kept in the file in the wording of the {{form:treatment-consent}}: \"I agree to receive service and appointment messages (including by WhatsApp or SMS) about my treatments. I know that I can ask at any time to stop receiving such messages by simply contacting the salon.\" In the message itself: your name, the two dates, and one line saying she can reply \"STOP\" and will receive no more messages. No offers and no discounts.",
+      "why": "<b>Why:</b> the client keeps her choice, and you do not forget her.",
+      "check": "The file says when to contact her, and she agreed to it.",
+      "stop": "She says she is not interested: thank her, and do not send messages."
+    },
+    {
+      "title": "Records",
+      "text": "In the client file: what was done today, how the skin reacted, what the next step is, the interval, and whether an appointment was booked (1.21).",
+      "why": "<b>Why:</b> next time you, or another therapist, know exactly where to carry on from.",
+      "check": "There is a line in the file for every treatment."
+    }
+  ],
+  "after": {
+    "items": [
+      "A new client or after a reaction: a short message the next day, asking how the skin feels",
+      "A client who did not book and gave permission: one message with two dates, and if she does not reply, do not chase her"
+    ],
+    "why": "<b>Why:</b> one message shows you care. Repeated messages push her away. One personal appointment message to an existing client, with her consent, is a service message. An offer or a discount in the message turns it into marketing, and marketing messages may be sent only to clients who agreed to receive them, as the law on electronic marketing requires."
+  },
+  "doctor": "This procedure does not need a doctor. If during the treatment you saw a sign that needs checking (1.15), the next step is the check, and treatment of the area is booked only after it.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "At the end of every treatment. The interval itself comes from the frequency card of the protocol you did today."
+      ],
+      [
+        "Records",
+        "At every treatment: the next step, the interval, and whether an appointment was booked."
+      ]
+    ],
+    "why": "<b>Why:</b> a list of clients who did not book, with their next step, is the way to contact each one at the right time, not with a general message."
+  },
+  "tip": "Write the \"next step\" sentence in each client's file before she gets up. When it is written in front of you, it is easy to say.",
+  "glossary": [
+    [
+      "frequency",
+      "How often she comes back for treatment. Every protocol in the book has a frequency card with the interval and the next step."
+    ],
+    [
+      "treatment course",
+      "Several treatments at fixed intervals with one goal, and with a follow-up plan at home."
+    ],
+    [
+      "maintenance",
+      "A regular treatment after the course has finished, to keep what was achieved."
+    ]
+  ],
+  "mistakes": [
+    [
+      "Offering the next appointment at the till",
+      "Offer it while she is still lying down and relaxed."
+    ],
+    [
+      "\"We will be in touch\"",
+      "Two real dates within the range in the protocol."
+    ],
+    [
+      "A discount so she books now",
+      "A professional reason for the interval. A discount does not make a treatment suitable."
+    ],
+    [
+      "Offering a stronger treatment because she wants it",
+      "The next step according to her column and what the skin showed today."
+    ],
+    [
+      "Sending messages without permission",
+      "A message only after she agreed, and only one if she does not reply."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"At the end of the treatment I will tell you what I saw, and what I would do next time.\""
+    ],
+    [
+      "During",
+      "\"The skin on your cheeks is already less red than last time. Can you feel the difference?\""
+    ],
+    [
+      "After",
+      "\"Your skin responded well today. Next time I would add a gentle peel, and in three weeks is the right time. I have Tuesday at ten in the morning or Thursday at five in the afternoon. Which suits you?\""
+    ]
+  ],
+  "sources": [
+    "The frequency cards in the book's protocols, and chapter 1.20 (planning a course of treatments)",
+    "Communications Law (Telecommunications and Broadcasting) (Israel), section 30A: marketing messages only with consent. A personal appointment message with consent is a service message, according to working answers to the legal questions (December 2026), not a signed legal opinion",
+    "Protocols 1.21, 1.22 and 25.11 in this book"
+  ],
+  "reviewed": null
+}

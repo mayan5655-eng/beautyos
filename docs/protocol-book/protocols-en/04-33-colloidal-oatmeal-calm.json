@@ -1,0 +1,182 @@
+{
+  "id": "04-33-colloidal-oatmeal-calm",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.33",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Colloidal oatmeal calming facial",
+  "subtitle": "For sensitive skin that itches and reddens: no steam, no scrubbing, with an oatmeal mask and cool compresses.",
+  "tags": ["Depth: skin surface only", "45 minutes", "Sensitive, itchy skin", "As needed"],
+  "purpose": "To reduce itching and redness in sensitive skin, in a short treatment with few products and with no mechanical irritation or heat.",
+  "what": {
+    "text": "Oats ground into a very fine powder that disperses in water are called [[colloidal oatmeal]]. On the skin it forms a soft layer that holds moisture and soothes itching. The treatment is built around this mask: gentle cleansing, cooling, the mask, and a finish that gives lipids back to the skin.",
+    "why": "<b>Why it works:</b> in sensitive skin the nerve endings react strongly to things that should not hurt, such as hot water or fragrance. When you take away the irritants and cover the skin with a calming, moist layer, the sensation settles. The improvement is in comfort, not the cure of a disease."
+  },
+  "suits": [
+    "Sensitive skin that stings, itches or reddens with many products",
+    "Dry, itchy skin in winter or after wind",
+    "A client whose facial skin is prone to eczema, while it is calm (see also 4.31)",
+    "All skin tones, including darker skin ([[Fitzpatrick scale]] IV–VI)"
+  ],
+  "contra": {
+    "items": [
+      "A known allergy to oats: do not use the mask, and switch to a calming gel mask",
+      "Eczema in a flare-up: cracked, weeping, very itchy or crusted skin. Do not treat, and refer to a doctor",
+      "A rash around the mouth, nose or eyes that gets worse with creams: refer to a doctor (see 2.12)",
+      "Infection, an open wound or an active herpes sore: postpone"
+    ],
+    "why": "<b>Why:</b> skin in a flare-up is unwell skin. It needs a diagnosis and medical treatment, and any cosmetic touch adds irritation and brings bacteria into the cracks.",
+    "adapt": [
+      "A client applying a cream from her doctor on her face: treat only the areas where it was not applied, and ask exactly what she is applying",
+      "Rosacea: the same treatment, with no heat at all and longer cooling",
+      "Pregnancy and breastfeeding and darker skin: work in the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group using the [[Fitzpatrick scale]] and how reactive the skin is today, as you recorded in the {{form:skin-assessment}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "Skin that is already itchy or red on arrival, darker skin (Fitzpatrick IV–VI), rosacea, pregnancy and breastfeeding.",
+      "m": "Sensitive skin that is calm on the day of the treatment.",
+      "r": "Dry skin with mild itching, no redness, that has already had this treatment with no reaction."
+    },
+    "rows": [
+      ["Cleansing", "One cleanse, cool water", "One cleanse, lukewarm water", "A gentle double cleanse if she is wearing make-up"],
+      ["Warmth", "None. Cool compresses only", "None", "A short lukewarm towel only"],
+      ["Exfoliation", "None", "None", "None"],
+      ["Mask", "Oatmeal, a thin layer", "Oatmeal", "Oatmeal"],
+      ["Touch", "Resting hands only", "Light lymphatic strokes", "A short, light massage"],
+      ["Finishing products", "Barrier cream and mineral sunscreen", "Barrier cream and mineral sunscreen", "Moisturiser and sunscreen"],
+      ["Interval", "As needed, no more than once a week", "Every 2–4 weeks", "Every 3–4 weeks"]
+    ],
+    "why": "<b>Why:</b> in sensitive skin every irritation adds up. A little friction and a little heat both count. On darker skin, repeated irritation leaves a dark mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      ["When booking", "Ask the client not to try any new product in the week before, and to arrive without make-up."],
+      ["Before you start", "Consultation form. Ask about allergies, creams from her doctor, and when her last flare-up was."]
+    ],
+    "why": "<b>Why no new product:</b> if the skin reacts during the treatment, you need to know it is not because of something she started yesterday."
+  },
+  "equipment": [
+    "Gentle fragrance-free cleanser",
+    "Soft towels and a bowl of cool water",
+    "Professional fragrance-free colloidal oatmeal mask",
+    "Soft mask brush and soft pads",
+    "Rich fragrance-free barrier cream",
+    "Mineral sunscreen SPF 30 or higher",
+    "Disposable gloves"
+  ],
+  "forms": ["general", "treatment-consent", "skin-assessment", "pregnancy"],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. At a first treatment, complete the {{form:skin-assessment}}. Ask what itches, when, and what makes it worse.",
+      "why": "<b>Why:</b> itching that gets worse with creams, or a rash that spreads, is not sensitive skin but a condition that needs a doctor. The questions separate the two.",
+      "check": "No cracks, weeping, crusting or rash around the mouth.",
+      "stop": "The skin is in a flare-up or there is suspected infection: do not treat, and refer."
+    },
+    {
+      "title": "Gentle cleanse",
+      "text": "Gentle cleanser with the fingers, water following the table. Remove by pressing with a damp towel, without gliding and without rough sponges.",
+      "why": "<b>Why with the fingers:</b> a sponge, a brush and a rough towel are friction, and friction is what sensitive skin tolerates least.",
+      "check": "The skin is clean, with no new redness.",
+      "stop": "The cleanser stings: rinse with cool water and carry on without it."
+    },
+    {
+      "title": "Looking and recording",
+      "text": "Look at the clean skin together under the lamp: redness, dryness, fine scaling, scratch marks. Mark them on the form.",
+      "why": "<b>Why:</b> at the next treatment you will know whether the skin is improving or only feels better on the day.",
+      "check": "The mapping is recorded.",
+      "stop": "You see a wet crack or an open wound: do not treat the area."
+    },
+    {
+      "title": "Cool compresses",
+      "text": "Towels soaked in cool water, not cold, on the face for a few minutes. Change them when they warm up.",
+      "why": "<b>Why:</b> the coolness reduces the itching and the redness before the mask.",
+      "check": "The redness starts to go down.",
+      "stop": "The client is shivering or the skin turns white: remove them."
+    },
+    {
+      "title": "Oatmeal mask",
+      "text": "Prepare the mask according to the manufacturer's instructions and apply an even layer with a soft brush, avoiding the eyes and lips. Leave on for about 10 minutes or as the manufacturer says.",
+      "why": "<b>Why a brush:</b> applying by hand means gliding. A soft brush lays the mask down without pulling the skin.",
+      "check": "The layer is even, and the client feels cool and comfortable.",
+      "stop": "Strong itching, stinging or a rash under the mask: remove at once with cool water."
+    },
+    {
+      "title": "Touch while the mask is on",
+      "text": "While the mask is working: a gentle hand or scalp massage (see 3.24 and 12.9). Do not touch the face.",
+      "why": "<b>Why:</b> the client relaxes, and the skin gets no friction.",
+      "check": "The client is relaxed."
+    },
+    {
+      "title": "Soft removal",
+      "text": "Remove with cool, damp pads, pressing. Do not rub at residue. Whatever is left in the creases comes off with another pad.",
+      "why": "<b>Why pressing:</b> the skin is calm now. Rubbing at the end will bring the redness back.",
+      "check": "No residue, and the skin is calm.",
+      "stop": "The skin reddens during removal: lay on a cool compress."
+    },
+    {
+      "title": "Finish: barrier and protection",
+      "text": "Barrier cream applied by resting your palms, followed by mineral sunscreen.",
+      "why": "<b>Why a mineral filter:</b> mineral filters irritate sensitive skin less, and sun is one of the things that make it worse.",
+      "check": "The skin is moisturised and quiet."
+    },
+    {
+      "title": "Home advice",
+      "text": "Explain to the client how to test a new product: a drop on the inner forearm, twice a day, for 7–10 days. Only if there has been no reaction does she start using it on her face.",
+      "why": "<b>Why so many days:</b> a reaction in sensitive skin sometimes appears only after several applications. A one-day test is not enough.",
+      "check": "The client knows how to test a new product."
+    }
+  ],
+  "after": {
+    "items": [
+      "Only lukewarm or cool water on the face",
+      "No new product in the coming week",
+      "Barrier cream morning and evening, even when the skin feels fine",
+      "Fragrance-free products. \"Unscented\" on the pack can still contain an ingredient that masks smell",
+      "Mineral sunscreen every morning"
+    ],
+    "why": "<b>Why:</b> sensitive skin calms down slowly and gets irritated quickly. The week after the treatment decides whether the good feeling lasts."
+  },
+  "doctor": "Refer to a doctor if: the itching wakes the client at night or spreads to the body. There are cracks, weeping or crusting. A rash around the mouth or eyes that gets worse with creams. The skin has not calmed down after several weeks of a gentle routine. Swelling of the eyelids or lips after a product.",
+  "series": {
+    "cards": [
+      ["Frequency", "As needed, in periods when the skin is reactive. In a calm period you can move on to a barrier repair treatment (4.29)."],
+      ["Records you must keep", "The mapping, the products applied, and the skin's reaction. Write down every product the client has reacted to."]
+    ],
+    "why": "<b>Why record reactions:</b> a list of what caused irritation is the most useful tool for sensitive skin, for you and for her."
+  },
+  "tip": "With a sensitive client, the most important question is what she is applying now. Sometimes taking away one fragranced product is enough for the itching to go. Always check her list before you add anything.",
+  "glossary": [
+    ["colloidal oatmeal", "Oats ground into a very fine powder that disperses in water. It soothes itching and holds moisture."],
+    ["Fitzpatrick scale", "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest."],
+    ["PIH (post-inflammatory hyperpigmentation)", "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."]
+  ],
+  "sources": [
+    "DermNet: sensitive skin and eczema",
+    "American Academy of Dermatology (AAD): testing a new product on the arm, fragrance-free products",
+    "Public service page of a professional skincare company: oatmeal mask timing (background research, no wording copied)"
+  ],
+  "reviewed": null,
+  "glance": [
+    ["Time", "45 minutes"],
+    ["Depth", "Skin surface only"],
+    ["Skin types", "Sensitive and itchy"],
+    ["Pregnancy and breastfeeding", "Allowed, in the stricter column"],
+    ["Frequency", "As needed"],
+    ["Level", "Beginner"]
+  ],
+  "mistakes": [
+    ["Steam \"to open up the skin\"", "No steam on sensitive skin. Cool compresses only."],
+    ["A mask with an added \"calming\" essential oil", "Only fragrance-free products. Essential oils are a common irritant."],
+    ["Treating skin in an eczema flare-up", "Postpone and refer. Treat only between flare-ups."],
+    ["Rubbing off the mask residue", "Remove by pressing with a damp pad."]
+  ],
+  "say": [
+    ["Before", "\"Today there is no exfoliation and no steam. Just gentle cleansing, cooling and a calming mask.\""],
+    ["During", "\"The mask should feel cool and pleasant. If anything itches or stings, tell me and I will take it off.\""],
+    ["After", "\"Test any new product on your arm first, twice a day, for 7–10 days. Only if everything stays calm, move on to your face.\""]
+  ]
+}

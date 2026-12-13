@@ -1,0 +1,280 @@
+{
+  "id": "04-23-rosacea-comfort",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.23",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Rosacea: comfort facial",
+  "subtitle": "Persistent redness in the centre of the face. A short, cool treatment: no steam, no friction, no fragrance and no acids. The aim is calm skin, not different skin.",
+  "tags": [
+    "Depth: skin surface only",
+    "40 minutes",
+    "Rosacea and sensitive skin",
+    "Every 4 weeks"
+  ],
+  "purpose": "To calm redness and burning, strengthen the skin barrier, and help the client recognise what makes her skin flare.",
+  "glance": [
+    [
+      "Time",
+      "40 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Rosacea, sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Every 4 weeks"
+    ],
+    [
+      "Level",
+      "Intermediate"
+    ]
+  ],
+  "what": {
+    "text": "[[rosacea]] is a chronic skin condition: redness in the centre of the face, flushing, sometimes [[visible capillaries]] and sometimes spots. The nerves and blood vessels in the skin react too strongly to heat, sun, alcohol, spicy food, exertion and products. There is no cosmetic cure, but the right treatment calms it, and the right routine reduces flare-ups. This is the basic protocol for rosacea. Visible capillaries (4.24), spots (4.25) and flare-ups (4.26) each have their own protocol.",
+    "why": "<b>Why short and cool:</b> every irritation, including heat, friction and a long time on the couch, sets off the reaction. A short, cool treatment with few products gives the skin what it needs without setting it alight."
+  },
+  "suits": [
+    "Persistent redness on the cheeks, nose, chin and forehead",
+    "Flushing that comes and goes",
+    "Skin that burns or stings with ordinary products",
+    "Darker skin too, where redness is hard to see: ask the client whether her skin feels hot and red"
+  ],
+  "contra": {
+    "items": [
+      "Red, dry, burning or itchy eyes: refer to a doctor",
+      "Thickening of the skin of the nose: refer to a dermatologist",
+      "A flare-up with many spots: work to 4.25 and refer",
+      "Steroid cream used on the face: refer to a doctor, because steroids make rosacea worse and can bring it on",
+      "An active herpes sore, infection or an open wound: postpone"
+    ],
+    "why": "<b>Why the eyes:</b> rosacea affects the eyes in a large share of clients, and that needs medical treatment.",
+    "adapt": [
+      "Active flare-up: move to 4.26, a cool mask and the fewest possible steps",
+      "A client on medical treatment for rosacea (gel or tablets): she carries on as usual, and in the salon you do only what is written here. After laser: only once the skin has fully healed",
+      "Pregnancy and breastfeeding: allowed, in the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "With rosacea every column is gentle. The differences are in the length, the touch and the number of products. Decide using the [[Fitzpatrick scale]] and how reactive the skin is today. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Strong redness, burning, thin skin, pregnancy and breastfeeding, a first treatment.",
+      "m": "Mild to moderate redness, with no burning.",
+      "r": "Quiet, stable rosacea that has already had this treatment with no reaction."
+    },
+    "rows": [
+      [
+        "Length",
+        "30 minutes",
+        "40 minutes",
+        "45 minutes"
+      ],
+      [
+        "Cleansing",
+        "One cleanse with cleansing milk, cool water",
+        "One gentle cleanse",
+        "One gentle cleanse"
+      ],
+      [
+        "Heat, steam, exfoliation, extractions",
+        "None",
+        "None",
+        "None"
+      ],
+      [
+        "Touch",
+        "Resting hands",
+        "Very light lymphatic drainage",
+        "Very light lymphatic drainage"
+      ],
+      [
+        "Mask",
+        "Cool alginate",
+        "Calming gel or alginate",
+        "Calming gel or alginate"
+      ],
+      [
+        "New products",
+        "Not in this treatment",
+        "One, after a test",
+        "One, after a test"
+      ],
+      [
+        "Interval",
+        "4–6 weeks",
+        "4 weeks",
+        "4 weeks"
+      ]
+    ],
+    "why": "<b>Why no heat and no exfoliation in any column:</b> with rosacea these are the most common triggers. Even skin that looks calm will flare from them."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her to arrive without make-up if possible, and to bring the products she uses. If there is a new product, a test on the inner forearm 7–10 days before."
+      ],
+      [
+        "Before you start",
+        "Consultation form. Ask about her eyes, steroid creams, rosacea medicines, and what makes her flush."
+      ]
+    ],
+    "why": "<b>Why a long test:</b> with rosacea a reaction to a product sometimes appears only after several days of use."
+  },
+  "equipment": [
+    "Fragrance-free cleansing milk or gentle gel cleanser",
+    "Cool water, cool compresses",
+    "Thermal spring water",
+    "Calming serum (niacinamide, azelaic acid, or barrier-strengthening ingredients)",
+    "Calming gel mask or alginate",
+    "Fragrance-free moisturiser, mineral sunscreen SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and mapping triggers",
+      "text": "{{form:general}}, {{form:treatment-consent}} and {{form:skin-assessment}}. Ask what makes her flush: sun, heat, wind, alcohol, spicy food, a hot drink, exertion, stress, products. Check her eyes and nose.",
+      "why": "<b>Why the triggers:</b> they are different for everyone. Once she knows hers, she can avoid them.",
+      "check": "No eye signs, no thickening on the nose, no steroids.",
+      "stop": "Red, burning eyes, thickening on the nose, or steroids: refer to a doctor."
+    },
+    {
+      "title": "One cleanse",
+      "text": "Cleansing milk or a gentle gel with your fingertips, removed with a soft pad and cool water. No sponge, brush or hot towel.",
+      "why": "<b>Why no sponge:</b> any friction makes skin with rosacea flush.",
+      "check": "The skin is clean and no redder than at the start.",
+      "stop": "Burning: thermal water, and stop cleansing."
+    },
+    {
+      "title": "Cooling",
+      "text": "Cool compresses, not cold ones, for a few rounds. Then a mist of thermal water.",
+      "why": "<b>Why cool and not cold:</b> strong cold can also set off flushing in some clients. Cool calms without a shock.",
+      "check": "The feeling of heat goes down.",
+      "stop": "The client says she is too cold: stop."
+    },
+    {
+      "title": "Calming serum",
+      "text": "Calming serum pressed in with the palms, without gliding.",
+      "why": "<b>Why pressing:</b> the product goes in without friction.",
+      "check": "No stinging.",
+      "stop": "Stinging or burning: remove with thermal water."
+    },
+    {
+      "title": "Touch",
+      "text": "Following the table: resting hands, or very light, slow drainage movements, from the centre outwards towards the ears and the neck. No pressure and no rubbing.",
+      "why": "<b>Why so light:</b> ordinary massage warms and reddens. Very light touch moves fluid and calms without warming.",
+      "check": "The skin does not redden from the touch.",
+      "stop": "Redness rising: stop and leave your hands still."
+    },
+    {
+      "title": "Cool mask",
+      "text": "A gel or alginate mask for the manufacturer's time.",
+      "why": "<b>Why alginate:</b> it cools, holds moisture and comes off in one piece without rubbing.",
+      "check": "The mask comes off whole.",
+      "stop": "Stinging or itching: remove it."
+    },
+    {
+      "title": "Finish",
+      "text": "Fragrance-free moisturiser and mineral sunscreen.",
+      "why": "<b>Why mineral:</b> zinc oxide and titanium dioxide are usually better tolerated on skin with rosacea, and sun is a major trigger.",
+      "check": "The skin is calm, and the client knows her triggers."
+    }
+  ],
+  "after": {
+    "items": [
+      "Lukewarm or cool water on the face, not hot",
+      "No products with alcohol, fragrance, menthol, camphor, glycolic or lactic acid",
+      "No sauna, hot bath or hard exercise on the day of the treatment",
+      "Mineral sunscreen every morning, a hat in the sun",
+      "A new product: a test on the inner forearm for 7–10 days first"
+    ],
+    "why": "<b>Why a list of ingredients:</b> these are the ingredients that irritate skin with rosacea the most. Once she can read a label, she saves herself flare-ups."
+  },
+  "doctor": "Refer to a doctor when there are eye signs (redness, dryness, burning, a gritty feeling), thickening of the skin of the nose, many spots, steroids used on the face, or redness that does not settle with a gentle routine. Laser or medicine for visible capillaries and redness is done by a doctor.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 4 weeks. You can replace a treatment with a short session for trigger coaching and a product check."
+      ],
+      [
+        "Records you must keep",
+        "Her triggers, the products she tolerates and the ones she does not, what you applied and how the skin reacted. A photo in the same lighting, only with written consent."
+      ]
+    ],
+    "why": "<b>Why a product list:</b> with rosacea the list of what is tolerated is an asset. It saves trial and error at every treatment."
+  },
+  "tip": "Ask her to keep a flushing diary for two weeks: when, where, after what. Most clients find one or two triggers they had not thought of, such as a hot coffee in the morning or a hot shower.",
+  "glossary": [
+    [
+      "rosacea",
+      "A chronic skin condition with redness in the centre of the face, flushing, visible capillaries and sometimes spots. It reacts strongly to heat, sun and products."
+    ],
+    [
+      "visible capillaries",
+      "Small, dilated blood vessels that show on the surface of the skin, mainly on the cheeks and nose."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun."
+    ]
+  ],
+  "mistakes": [
+    [
+      "Steam or a hot towel as in an ordinary facial",
+      "No heat at all."
+    ],
+    [
+      "An ordinary facial massage",
+      "Very light touch or resting hands."
+    ],
+    [
+      "A new product without a test",
+      "A test on the inner forearm for 7–10 days first."
+    ],
+    [
+      "Ignoring red eyes",
+      "Ask, and refer."
+    ],
+    [
+      "\"Unscented\" instead of \"fragrance-free\"",
+      "An unscented product can contain an ingredient that masks smell. Look for \"fragrance-free\"."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Today there is no heat, no rubbing and no acids. We will calm your skin and work out together what makes it flush.\""
+    ],
+    [
+      "During",
+      "\"The touch will be very light. If you feel heat rising in your face, tell me.\""
+    ],
+    [
+      "After",
+      "\"Lukewarm water, mineral sunscreen, and a flushing diary for two weeks. Next time we will go through it together.\""
+    ]
+  ],
+  "sources": [
+    "American Academy of Dermatology (AAD): rosacea skincare, ingredients to avoid and product testing",
+    "Recent review on rosacea: classification by features and eye involvement",
+    "French Ministry of Health and European dermatology societies: triggers and recommendations",
+    "Rosacea protocol from an Israeli skincare company (Israel; background research, no wording copied)"
+  ],
+  "reviewed": null
+}

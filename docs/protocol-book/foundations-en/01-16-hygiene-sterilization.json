@@ -1,0 +1,112 @@
+{
+  "id": "01-16-hygiene-sterilization",
+  "chapter": 1,
+  "chapterTitle": "Professional foundations",
+  "number": "1.16",
+  "lang": "en-GB",
+  "title": "Hygiene, disinfection and sterilisation",
+  "subtitle": "Every tool is treated according to what it touches: intact skin, broken skin, or skin it has penetrated. The deeper the contact, the stronger the treatment of the tool. This is the rule that health-authority hygiene specifications for beauty salons are built on.",
+  "intro": "The hygiene rules in this chapter follow a health-authority specification for beauty salons. In the UK, the hygiene, registration and licensing requirements for your premises are set locally and differ from area to area, so check with your local authority what applies to you. Three words come up again and again: [[cleaning]], removing dirt and residue with water, detergent and scrubbing; [[disinfection]], destroying most bacteria and viruses; and [[sterilisation]], destroying all micro-organisms, including spores (a resistant form of bacteria that survives disinfection). The order is always the same: cleaning first, and only then disinfection or sterilisation. The practical details are in chapter 25.",
+  "sections": [
+    {
+      "title": "The level of treatment for a tool by type of contact",
+      "items": [
+        "A tool that does not touch the client, or touches her only by chance, such as a magnifying lamp or a light: low-level disinfection.",
+        "A tool that touches intact skin or hair, such as a spatula or hair scissors: intermediate-level disinfection.",
+        "A tool that touches broken skin without penetrating it, such as tweezers, cuticle nippers and nail scissors: [[high-level disinfection]].",
+        "A tool that has penetrated the skin, deliberately or by accident: sterilisation, or disposal as clinical waste.",
+        "Equipment that cannot be immersed: a sealed disposable cover, then a wipe with detergent and disinfectant.",
+        "Choose the disinfectant and the contact time by the level and by its label. See protocol 25.2."
+      ],
+      "why": "<b>Why by contact:</b> intact skin is a good barrier, so intermediate disinfection is enough. Broken skin opens a way in for infection, so it needs high-level disinfection. A tool that has penetrated the skin has touched blood, and there only sterilisation makes sure no infection passes from one client to the next."
+    },
+    {
+      "title": "Single use",
+      "items": [
+        "Single use means for one client, in one continuous treatment, and then in the bin.",
+        "Every porous item is single use: wooden sticks, files, buffers (polishing files for nails), sponges, wipes and wax strips.",
+        "Wax that has been used for hair removal does not go back in the pot. Threading thread is single use.",
+        "Needles and lancets (small needles for opening milia) are sterile and single use. Check the sharpness of a needle by eye, with a magnifying glass, never on the skin.",
+        "A needle or lancet that has touched anything non-sterile, has fallen or has bent: throw it straight into the sharps container. Do not straighten it and do not use it."
+      ],
+      "why": "<b>Why:</b> porous material soaks up dirt and fluids, and it cannot be cleaned completely. Whatever stays in it passes to the next client."
+    },
+    {
+      "title": "Sterilisation",
+      "items": [
+        "Tools are packed in a sealed pouch with the date and a [[sterilisation indicator]]. If the indicator has not changed colour, the pouch is not sterile.",
+        "A pouch more than a month past its sterilisation date counts as non-sterile.",
+        "Open the sterile pouch in front of the client and show her the date.",
+        "The steriliser is calibrated following the manufacturer, and every cycle is recorded in a log. See protocol 25.3.",
+        "A UV cabinet is for storage only. It does not disinfect and does not sterilise. An ultrasonic bath only cleans, too."
+      ],
+      "why": "<b>Why a log and an indicator:</b> you cannot see whether a tool is sterile. Only the record and the indicator prove the cycle worked, and they also protect you at an inspection."
+    },
+    {
+      "title": "Treatments that penetrate the skin",
+      "items": [
+        "The specification defines [[skin penetration]] broadly: pricking, scratching, shaving, scraping, cutting or tearing, including mucous membranes (the moist skin inside the mouth, nose and eye).",
+        "Such a treatment is done only on the salon premises, not in the client's home. See protocol 25.14.",
+        "A light-coloured disposable gown, hand disinfection, disposable gloves, skin disinfection, and sterile single-use tools.",
+        "Leave skin disinfectant on until it dries, at least 30 seconds.",
+        "Every sharp that has penetrated the skin goes straight into a rigid container with a lid, marked \"clinical waste\". See protocol 25.5."
+      ],
+      "why": "<b>Why so many rules:</b> skin penetration means contact with blood. Hepatitis B and C viruses are passed on in amounts of blood too small to see."
+    },
+    {
+      "title": "The therapist, surfaces and products",
+      "items": [
+        "Wash your hands before and after every client, after a break and after using the toilet. Liquid soap and paper towels, no bar soap. See protocol 25.1.",
+        "No jewellery on the hands. Do not work when you have an infectious illness.",
+        "Disposable gloves for every contact with broken skin, blood or fluids. One pair per client.",
+        "Wipe surfaces at the start of the day and after every client, at the concentration and contact time given in the specification. A blood spill: absorb it, then disinfect at a higher concentration. See protocol 25.4.",
+        "Products only in the original packaging with a label. Take out a portion with a pump or a disposable spatula, or a spatula that was disinfected beforehand and has not touched skin or a glove. Never put product back in the container.",
+        "Do not make up products yourself. See protocol 25.9."
+      ],
+      "why": "<b>Why:</b> most infections in salons pass through hands, surfaces and shared products. Simple rules followed every time stop them."
+    },
+    {
+      "title": "Records and inspection",
+      "items": [
+        "Keep sterilisation, calibration and self-check records for five years, or longer if your local authority or insurer requires it.",
+        "Every member of staff has hygiene training when she starts work and a refresher every year, and a training log is kept.",
+        "There is a written self-check plan, and checks are done against it.",
+        "A change in the business, for example adding hair removal: check in advance whether your local authority registration or licence needs updating. See protocol 25.13."
+      ],
+      "why": "<b>Why:</b> an inspector from the local authority may check the records. Without a record, as far as the inspector is concerned, it was not done."
+    }
+  ],
+  "glossary": [
+    [
+      "cleaning",
+      "Removing dirt, grease and residue with water, detergent and scrubbing. Always before disinfection or sterilisation."
+    ],
+    [
+      "disinfection",
+      "Destroying most bacteria and viruses, but not all spores. Suitable for tools that do not penetrate the skin."
+    ],
+    [
+      "high-level disinfection",
+      "Strong disinfection with heat or a chemical, for tools that touch broken skin without penetrating it."
+    ],
+    [
+      "sterilisation",
+      "Destroying all micro-organisms, including spores. Required for every tool that has penetrated the skin."
+    ],
+    [
+      "sterilisation indicator",
+      "A mark on the sterilisation pouch that changes colour when the cycle has worked."
+    ],
+    [
+      "skin penetration",
+      "Under the specification: any entry into tissue by pricking, scratching, shaving, scraping, cutting or tearing, including mucous membranes."
+    ]
+  ],
+  "sources": [
+    "The Israeli Ministry of Health uniform specification for business licensing item 1.4A (non-medical treatments on the human body), including appendices 1–3: disinfection levels by type of contact, sterilisation, single use, skin penetration, surfaces, waste, records (from the research file on Israel)",
+    "Israeli Business Licensing Regulations (proper sanitary conditions for non-medical treatments on the human body), 1992 (from the research file on Israel)",
+    "The research file on facials, section 0: the permitted scope of work in Israel and the hygiene rules"
+  ],
+  "status": "draft-unverified",
+  "reviewed": null
+}

@@ -1,0 +1,335 @@
+{
+  "id": "18-15-wet-work-manicure",
+  "chapter": 18,
+  "chapterTitle": "Manicure",
+  "number": "18.15",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Manicure for clients who do wet work",
+  "subtitle": "Nurses, hairdressers, cooks and cleaners: a short nail, no deep work on the fold, gloves and a protection routine. And regular checks for signs of chronic inflammation of the fold.",
+  "tags": [
+    "Depth: nail plate and dead skin only",
+    "35 minutes",
+    "All skin types",
+    "Every 3–4 weeks"
+  ],
+  "what": {
+    "text": "Hands that are in water and cleaning products for much of the day lose the seal around the nail. In this manicure you do not remove the [[cuticle]] completely, you keep the nail short, and you teach a protection routine. Check the folds at every visit.",
+    "why": "<b>Why it works:</b> water and soap soften the fold and dry it out in turn, and it comes away from the plate. When the seal is open, water, bacteria and yeasts get in, and that is the route to chronic [[paronychia]]. A cuticle that stays in place, and gloves, keep the seal intact."
+  },
+  "suits": [
+    "Nurses and carers, hairdressers, cooks, cleaners, kitchen workers and nursery staff",
+    "Mothers of babies whose hands are in water all day",
+    "Dry hands with slightly red folds but no pain"
+  ],
+  "contra": {
+    "items": [
+      "Inflammation of the nail fold (red, hot, swollen, painful, perhaps pus): do not treat the finger, and refer her to her GP the same day (see 18.21)",
+      "Swollen folds on several fingers for weeks, and the cuticle has disappeared: do not work on the skin, and refer her (see 18.22)",
+      "A cut, open wound or bleeding crack on the fingers: do not work on the area until it has closed",
+      "A thick, yellow or grey, crumbling nail: no coating, separate tools, and refer her (see 18.19)",
+      "Green or yellow colour under the plate: no coating, and refer her (see 18.20)",
+      "Active eczema or psoriasis on the hands, with cracked or weeping skin: postpone until the skin has calmed (see 18.23)"
+    ],
+    "why": "<b>Why:</b> on wet hands the seal is already weak. Working on a swollen or cracked fold opens it further and makes the inflammation worse.",
+    "adapt": [
+      "Her workplace does not allow polish or long nails (for example in hospitals and kitchens): respect the rule. A manicure with no polish and a shine only",
+      "Gel or artificial nails: water gets in under a coating that lifts. Better not, and certainly not when the folds are red",
+      "Pregnancy and breastfeeding: fine. Good ventilation, and polish and remover without a strong smell if she has nausea"
+    ]
+  },
+  "adjust": {
+    "intro": "A manicure looks simple, but the nail fold is easily injured. Before anything else, decide which group the client belongs to by the [[Fitzpatrick scale]], the form and what you see when you check her hands. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Slightly red or swollen folds, eczema on the hands, cracked skin, darker skin (Fitzpatrick IV–VI), pregnancy and breastfeeding.",
+      "m": "Dry hands with intact folds.",
+      "r": "Thick, dry skin with no redness, a client who already works in gloves."
+    },
+    "rows": [
+      [
+        "Soak",
+        "None",
+        "None",
+        "Short"
+      ],
+      [
+        "Work on the cuticle",
+        "None, oil only",
+        "A soft push with an orange stick, no lifting",
+        "A soft push and gentle lifting of dead skin only"
+      ],
+      [
+        "Nippers",
+        "None",
+        "None",
+        "Only detached skin"
+      ],
+      [
+        "Length",
+        "Very short",
+        "Short",
+        "Short"
+      ],
+      [
+        "Polish",
+        "None",
+        "As her workplace rules allow",
+        "As her workplace rules allow"
+      ],
+      [
+        "Massage",
+        "Soft stroking, no pressure on the joints",
+        "Medium",
+        "Medium to deep"
+      ],
+      [
+        "Gap between treatments",
+        "4 weeks",
+        "3–4 weeks",
+        "3–4 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> on wet hands the fold is the last line of defence. Any work on it opens the seal. On darker skin irritation of the fold can leave a dark mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask about her job, how many hours her hands are in water, and what rules her workplace has on polish and length."
+      ],
+      [
+        "Before you start",
+        "Check every fold: red, swollen, painful, or the cuticle missing. Mark it on the form."
+      ]
+    ],
+    "why": "<b>Why:</b> her job decides your advice, and the first check is the point of comparison for later visits."
+  },
+  "equipment": [
+    "New clippers and a new fine file",
+    "New orange sticks",
+    "Cuticle oil and a rich hand cream",
+    "A new shine [[buffer]]",
+    "A sample pair of cotton gloves to wear under rubber gloves",
+    "Gloves and gauze",
+    "Polish remover and pads",
+    "Cuticle softener",
+    "Base coat, polish and top coat, if her workplace allows them"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask her to rest her hands on the towel, backs of the hands up, and check every finger in good light: the nail folds, the colour of the plate, thickness, lifting, wounds and warts. Note which folds are red, swollen or without a cuticle.",
+      "why": "<b>Why:</b> the nail form asks about gel allergy, fungus, diabetes and wet work. Every answer changes the treatment, and a close check picks up what the client has not noticed.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "You see a red, swollen fold, a thick crumbling nail, a wart or a wound: stop and move to the right protocol in this chapter."
+    },
+    {
+      "title": "Preparing the station and hygiene",
+      "text": "Disinfect the work surface and lay out a clean towel and disposable paper. Wash your hands, and the client washes her hands at the basin. Metal tools come out of a closed container after [[high-level disinfection]]. Open a sterile pouch in front of the client and show her the date. A new file, buffer and orange stick.",
+      "why": "<b>Why:</b> under the hygiene specification this book follows (1.16), files, buffers and orange sticks are single-use, and [[cuticle nippers]] and scissors go through high-level disinfection between clients. That way fungi, warts and blood-borne viruses do not pass from client to client. The full detail is in 1.16.",
+      "check": "The surface is clean, the tools are ready within reach, and the single-use items are new.",
+      "stop": "A sterile pouch that is open, torn or undated, or whose [[sterilisation indicator]] has not changed colour: do not use it."
+    },
+    {
+      "title": "Removing old polish",
+      "text": "Lay a pad soaked in remover on the nail, press for a few seconds and slide from the base to the tip in one movement. In the corners and along the sides, go over with an orange stick wrapped in cotton wool.",
+      "why": "<b>Why press and not rub:</b> pressing gives the remover time to dissolve the polish. Rubbing smears the colour onto the skin and dries out the fold.",
+      "check": "The plate is completely clean, at the sides and the tip too. Now you can see the real nail.",
+      "stop": "Under the polish there is green or yellow colour, or a lifted nail: stop and move to protocol 18.18, 18.19 or 18.20."
+    },
+    {
+      "title": "Shortening and shaping",
+      "text": "If the nail needs a lot taken off, cut first with nail clippers in a straight line. Hold the client's finger between your thumb and index finger, and hold the file at a slight angle under the [[free edge]]. File from the side towards the centre, in one direction, not back and forth. Short, a rounded shape or square with soft corners, with no corners that catch on a glove.",
+      "why": "<b>Why in one direction:</b> filing back and forth separates the layers of the nail at the tip, and after a few days the tip peels.",
+      "check": "The shape is the same on all ten nails, and the edge is smooth when you run a finger over it.",
+      "stop": "The client feels heat or pain at the fingertip: stop filing that nail."
+    },
+    {
+      "title": "Pushing back the skin",
+      "text": "Dry the finger and apply a little cuticle softener at the base. Hold an orange stick like a pencil, almost flat on the plate, and push the skin back in small movements from the centre out to the sides. Do not press on the [[nail fold]] itself.",
+      "why": "<b>Why almost flat:</b> an upright tip digs into the plate and leaves a groove, or goes under the fold and opens the seal that protects the [[nail matrix]].",
+      "check": "The fold moves back easily, and you can see a thin, clear strip of dead skin on the plate.",
+      "stop": "The client feels stinging or pain, or the skin goes red: stop pushing."
+    },
+    {
+      "title": "What you do not do",
+      "text": "Do not lift the cuticle all the way, and do not touch the sides of the fold. If there is dead skin on the plate, remove only what comes away without effort.",
+      "why": "<b>Why:</b> for a client whose hands are wet all day, the cuticle is what is left of the seal. It protects more than it spoils the look.",
+      "check": "The cuticle has stayed close to the base, and the fold is intact."
+    },
+    {
+      "title": "Shine or polish",
+      "text": "If polish is not allowed at work: one shine pass. If it is allowed: polish in thin coats, with a clean line next to the skin.",
+      "why": "<b>Why a clean line:</b> polish that touches the fold lifts, and water gets in underneath.",
+      "check": "The plate is shiny or evenly covered, and the fold is clean."
+    },
+    {
+      "title": "Oil and hand massage",
+      "text": "A drop of oil on each nail fold, massaged in with small circles of your thumb. Then hand cream and a 5-minute massage: strokes from the fingers to the wrist, circles in the palm, and a gentle pull along the length of each finger. A rich cream at the end, and show her how to apply it to the folds and between the fingers too.",
+      "why": "<b>Why:</b> the oil gives flexibility back to the fold and the cuticle, and flexible skin does not crack or tear. The massage warms the hands and relaxes him.",
+      "check": "The folds are soft and shiny, and the client is relaxed.",
+      "stop": "Pain in a joint, swelling or broken skin: skip the area and massage with light stroking only."
+    },
+    {
+      "title": "Protection routine",
+      "text": "Show her three things: cotton gloves under rubber gloves for long spells of wet work, drying the folds thoroughly after every wash, and a rich cream after washing. Give her this in writing too.",
+      "why": "<b>Why cotton underneath:</b> in a rubber glove alone the hand sweats, and the fold is wet again. Cotton absorbs the sweat.",
+      "check": "She repeats the three things in her own words."
+    },
+    {
+      "title": "After the client: tools and station",
+      "text": "Metal tools go into a container marked \"used\". Clean them with water, soap and a brush, rinse, dry with disposable paper, and pass them on for [[high-level disinfection]] following the specification. A tool that has had blood on it goes for [[sterilisation]] or in the bin. File, buffer and orange stick in the bin. Disinfect the surface and the bowl.",
+      "why": "<b>Why clean first:</b> disinfectant does not get through skin residue and dirt. A tool that has not been cleaned is not really disinfected, even if it sat in the container.",
+      "check": "The tools are in a closed, clean container, the sterilisation log is up to date if tools were sterilised, and the station is ready for the next client."
+    }
+  ],
+  "after": {
+    "items": [
+      "Gloves for all wet work, with cotton ones underneath for long spells",
+      "Dry the folds well after every wash",
+      "A rich cream after washing, and oil before bed",
+      "Do not push back or cut the skin at home",
+      "A fold that becomes swollen, red or painful: see her GP the same day, and let you know"
+    ],
+    "why": "<b>Why:</b> each of these keeps the fold dry and intact, and that is what prevents chronic inflammation."
+  },
+  "doctor": "Refer her to her GP if you see: a red, hot, painful fold, or one with pus (the same day, or NHS 111 if she cannot be seen that day). Swollen folds on several fingers for weeks, with the cuticle gone. A nail that turns green or yellow, or lifts. Eczema on the hands that does not settle.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 3–4 weeks, with a check of every fold at each visit."
+      ],
+      [
+        "Records you must keep",
+        "Her job, hours in water, the state of each fold (red, swollen, no cuticle), and whether she uses gloves."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> chronic inflammation of the fold develops slowly. Only comparing visits shows that it is starting."
+  },
+  "tip": "These clients are often embarrassed by their hands and sometimes ask you to take off all the skin so it looks clean. Explain that this skin is their protection, and that the hands will look better once the fold heals.",
+  "glossary": [
+    [
+      "cuticle",
+      "A thin, clear layer of dead skin that sticks to the nail plate near the base. This is what you lift and remove gently."
+    ],
+    [
+      "paronychia",
+      "Infection of the nail fold. Acute: red, swollen and painful within hours. Chronic: swelling that lasts for weeks and the cuticle disappears, mostly on hands that do wet work."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury more easily leaves a dark mark."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after an injury to the skin or irritation. Common on darker skin and can last for months."
+    ],
+    [
+      "high-level disinfection",
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as nippers and scissors. Clean the tool before you disinfect it."
+    ],
+    [
+      "free edge",
+      "The part of the nail that sticks out beyond the fingertip. This is the part you shorten and shape."
+    ],
+    [
+      "nail fold",
+      "The live skin that covers the base of the nail and its sides. It is the seal that protects the nail matrix, and you do not cut it."
+    ],
+    [
+      "nail matrix",
+      "The area under the fold where the nail is formed. Damage to it leaves a flaw that grows out with the nail for months."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria, viruses and spores, in an autoclave or a dry heat oven. Required for every tool that has penetrated the skin or had blood on it."
+    ],
+    [
+      "cuticle nippers",
+      "Small, sharp nippers for trimming dead skin that is already detached. Not for cutting live skin."
+    ],
+    [
+      "buffer",
+      "A soft, very smooth file for smoothing and shining the plate. Single-use only."
+    ],
+    [
+      "sterilisation indicator",
+      "A strip on the sterilisation pouch that changes colour once the pouch has been through sterilisation. If the colour has not changed, the tools in the pouch have not been sterilised."
+    ]
+  ],
+  "purpose": "Well-groomed hands for clients who do wet work, without opening the seal that protects the nail.",
+  "sources": [
+    "DermNet: paronychia, acute and chronic",
+    "DermNet: a nail lifting from its bed, causes and cosmetic care",
+    "Ministry of Health uniform specification for item 1.4a (Israel; non-medical body treatments, manicure and pedicure): hygiene, disinfection and sterilisation",
+    "Business Licensing Regulations (proper sanitary conditions for non-medical businesses treating the human body) (Israel, 1992)",
+    "Health and Safety Authority (Ireland): safety at the nail station, dust, gloves and blood-borne viruses",
+    "General professional knowledge of manicure technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "35 minutes"
+    ],
+    [
+      "Depth",
+      "Nail plate and dead skin only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Fine, with good ventilation"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Removing all the cuticle because it looks clean",
+      "On wet hands it is the seal. Leave it."
+    ],
+    [
+      "Polish that touches the fold",
+      "A clean line next to the skin, so water does not get in underneath."
+    ],
+    [
+      "Recommending gel to a kitchen worker",
+      "Better not. Gel lifts and water gets in underneath."
+    ],
+    [
+      "Forgetting to ask about workplace rules",
+      "Ask when booking, before choosing a polish."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Your hands are in water all day, so today I am not taking off the skin around the nail. It is what protects you.\""
+    ],
+    [
+      "During",
+      "\"This fold is a little red. Does it hurt when I touch it?\""
+    ],
+    [
+      "After",
+      "\"Cotton gloves under the rubber gloves, dry well after every wash, and cream. And if a fold swells up, message me.\""
+    ]
+  ]
+}

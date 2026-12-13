@@ -1,0 +1,282 @@
+{
+  "id": "04-12-flare-day-express",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.12",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Flare-day express",
+  "subtitle": "The client comes in on a day with active spots, sometimes before an event. Cleansing, cooling, spot calming and no squeezing at all. Plus a short lesson: hands off the face.",
+  "tags": [
+    "Depth: skin surface only",
+    "30 minutes",
+    "All skin types",
+    "As needed"
+  ],
+  "purpose": "To reduce redness and swelling in active spots without injuring the skin, and to teach the client what to do at home on a day like this.",
+  "glance": [
+    [
+      "Time",
+      "30 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All, including sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "As needed"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "what": {
+    "text": "On a flare day the spots are red, swollen and painful. Any squeezing will make them worse and leave a mark, even if the client asks for it. In this short treatment: a gentle cleanse, [[cooling]], a calming mask, a spot ingredient on each spot, and light moisture. No extractions, no steam and no exfoliation.",
+    "why": "<b>Why it helps:</b> cold narrows the blood vessels and reduces swelling and redness, and a spot ingredient dries the spot out. The spots do not disappear, but they look smaller and quieter, and no mark is left from squeezing."
+  },
+  "suits": [
+    "A day of active, red, swollen spots",
+    "Before an event, a photo shoot or an important meeting",
+    "A client who tends to squeeze her own spots and arrives with open spots",
+    "Any skin type, including sensitive"
+  ],
+  "contra": {
+    "items": [
+      "Deep, painful lumps or active scarring: do not treat the face, and refer to a dermatologist",
+      "Suspected infection (pus with local heat, spreading swelling): refer to a doctor",
+      "An active herpes sore: postpone, because it can look like a spot",
+      "A rash around the mouth that gets worse with creams: refer to a doctor"
+    ],
+    "why": "<b>Why herpes:</b> a herpes sore on the lip looks like a spot at first. Touching it spreads the virus to other areas.",
+    "adapt": [
+      "Isotretinoin tablets for acne now or in the last six months: cooling and calming only, no spot product, or a comfort treatment following 4.5",
+      "Prescription acne cream or gel: the stricter column only, no sulphur and no salicylic spot product, because the skin is already dry and thin from the medicine",
+      "Darker skin (Fitzpatrick IV–VI): the stricter column",
+      "Pregnancy and breastfeeding: allowed in the stricter column, with no salicylic acid spot product and no azelaic acid. Spot product: niacinamide only"
+    ]
+  },
+  "adjust": {
+    "intro": "The treatment is gentle for everyone. The difference is in the cooling and the spot product. Decide using the [[Fitzpatrick scale]] and how sensitive the skin is. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), sensitive skin, pregnancy and breastfeeding, spots opened by squeezing at home.",
+      "m": "Fitzpatrick I–III, closed spots.",
+      "r": "Oily, thick skin, a few spots."
+    },
+    "rows": [
+      [
+        "Cooling",
+        "Cool compresses",
+        "Cold compresses",
+        "Cold compresses or cooling tools"
+      ],
+      [
+        "Spot product",
+        "Azelaic acid or niacinamide. In pregnancy and breastfeeding: niacinamide only",
+        "Sulphur or azelaic acid",
+        "Sulphur, or a cosmetic salicylic spot product"
+      ],
+      [
+        "Squeezing, steam, exfoliation",
+        "None",
+        "None",
+        "None"
+      ],
+      [
+        "Mask",
+        "Calming gel",
+        "Calming gel or alginate",
+        "Calming gel or alginate"
+      ],
+      [
+        "Cover at the end",
+        "Hydrocolloid patch on an open spot",
+        "Patch as needed",
+        "Patch as needed"
+      ]
+    ],
+    "why": "<b>Why no squeezing in any column:</b> an active spot squeezed on a flare day looks worse the next day, and on darker skin it leaves a mark ([[PIH]]) for months."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask when the event is. It is best to come a day or two before it, not on the same morning."
+      ],
+      [
+        "Before you start",
+        "The consultation form. Ask what she has already put on the spots and whether she has squeezed them."
+      ]
+    ],
+    "why": "<b>Why ask what she has put on:</b> many clients apply toothpaste, alcohol or several products at once, and the skin arrives burnt."
+  },
+  "equipment": [
+    "Gentle fragrance-free cleanser",
+    "Compresses or small towels, cold water, cooling tools: glass or metal globes or rollers chilled in the fridge (optional)",
+    "Gentle skin antiseptic",
+    "Calming gel mask, or a powder mask mixed with water that sets into soft rubber (alginate)",
+    "Sulphur, azelaic acid or niacinamide for spot use, cotton buds",
+    "Hydrocolloid spot patches, light moisturising gel, sunscreen"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Short consultation and check",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. At the first treatment, also the {{form:skin-assessment}}. Check for a herpes sore, a deep lump or infection.",
+      "why": "<b>Why even in a short treatment:</b> on a day like this it is easiest to miss a herpes sore or an infection, because everything looks like just another spot.",
+      "check": "Ordinary spots, no lumps and no infection.",
+      "stop": "A deep lump, infection or herpes: do not treat, and refer."
+    },
+    {
+      "title": "Gentle cleansing",
+      "text": "Fragrance-free cleanser, applied with light pressing movements, removed with a damp pad.",
+      "why": "<b>Why pressing movements:</b> an active spot opens with friction.",
+      "check": "The skin is clean and the spots are intact.",
+      "stop": "A spot opens: apply antiseptic and leave it."
+    },
+    {
+      "title": "Antiseptic",
+      "text": "A gentle skin antiseptic, pressed on, especially over spots she has already squeezed.",
+      "why": "<b>Why:</b> an open spot is a way in for more bacteria.",
+      "check": "No burning."
+    },
+    {
+      "title": "Cooling",
+      "text": "Compresses or cooling tools as in the table, several short rounds over the whole face and the spots. Do not leave the cold on one place for long.",
+      "why": "<b>Why short rounds:</b> prolonged cold on one place can damage the skin. Several short rounds reduce swelling safely.",
+      "check": "The spots are less swollen and less red.",
+      "stop": "The skin turns white or hurts from the cold: stop."
+    },
+    {
+      "title": "Calming mask",
+      "text": "A calming gel mask or alginate for the manufacturer's time.",
+      "why": "<b>Why:</b> it continues the cooling and calms the skin around the spots.",
+      "check": "The mask is even and away from the eyes.",
+      "stop": "Stinging: remove it."
+    },
+    {
+      "title": "Spot treatment",
+      "text": "With a cotton bud, a small dot of the product from the table on each spot only. Not on the skin around it.",
+      "why": "<b>Why only on the spot:</b> these products are drying. On healthy skin they leave a dry, flaking patch.",
+      "check": "Every spot has had a small dot.",
+      "stop": "Burning: wipe the dot off."
+    },
+    {
+      "title": "Finish, protection and patch",
+      "text": "Light moisturising gel, sunscreen, and a clear spot patch (hydrocolloid patch) on an open spot. Explain: on a day like this you do not squeeze, you cool, you apply a spot product, and the patch keeps your hand away.",
+      "why": "<b>Why a patch:</b> it absorbs fluid, protects against bacteria and, most importantly, stops squeezing.",
+      "check": "She knows what to do until the event, and what not to do."
+    }
+  ],
+  "after": {
+    "items": [
+      "Do not squeeze, not even a spot with a head",
+      "A cold compress for a few minutes, several times a day",
+      "A small dot of the spot product in the evening, only on the spot",
+      "A patch at night on an open spot",
+      "Gentle make-up, and only after a few hours, with a clean sponge"
+    ],
+    "why": "<b>Why a clean sponge:</b> a used sponge carries bacteria to open spots."
+  },
+  "doctor": "Refer to a dermatologist when there are deep lumps ([[cysts]]), scarring, or flare-ups that come back every month despite a correct routine. Suspected infection (spreading swelling, local heat, pus, pain that is getting worse): refer to a doctor.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "As needed. If she comes for an express treatment every month, she needs a plan following 4.2 or 4.3, and perhaps a doctor."
+      ],
+      [
+        "Records you must keep",
+        "The number of spots, what she applied and squeezed beforehand, what you applied, and what you recommended."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> flare-ups that keep coming back are a sign that she needs regular treatment and not just a rescue."
+  },
+  "tip": "On a flare day the client is stressed, and she usually asks you to \"just get it out\". Do not argue, explain: if I squeeze it today, tomorrow there will be a red sore and then a mark. If we cool it, it usually settles without leaving a squeeze mark. Most clients understand.",
+  "glossary": [
+    [
+      "cooling",
+      "Cold compresses or cooling tools that narrow the blood vessels and reduce swelling and redness. Used in short rounds."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after a spot that was squeezed. Common on darker skin."
+    ],
+    [
+      "cysts",
+      "Painful, deep lumps in severe acne. They are for a dermatologist to treat."
+    ],
+    [
+      "cooling tools",
+      "Glass or metal globes or rollers chilled in the fridge and moved over the skin in short rounds."
+    ],
+    [
+      "hydrocolloid patch",
+      "A thin, clear patch for an open spot. It covers the spot, so the hand cannot reach it."
+    ],
+    [
+      "alginate",
+      "A powder mask mixed with water. It sets on the face into a layer of soft rubber and comes off in one piece."
+    ]
+  ],
+  "mistakes": [
+    [
+      "Squeezing because there is an event",
+      "Cooling and a spot product. Squeezing will look worse the next day."
+    ],
+    [
+      "Steam to bring the spot to a head",
+      "No heat on a flare day."
+    ],
+    [
+      "A drying product over the whole face",
+      "Only on the spot itself."
+    ],
+    [
+      "Missing a herpes sore on the lip",
+      "Check, and if there is one, do not treat."
+    ],
+    [
+      "Treating on the morning of the event",
+      "A day or two before."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Today I am not squeezing anything. We will cool and calm, so the spots settle without squeezing that could leave a mark.\""
+    ],
+    [
+      "During",
+      "\"This is cold, but only for a few seconds in each place.\""
+    ],
+    [
+      "After",
+      "\"A patch at night, something cold in the morning, and hands away. And if this happens every month, let us build a regular plan.\""
+    ]
+  ],
+  "sources": [
+    "American Academy of Dermatology (AAD): do not squeeze spots",
+    "DermNet: acne and topical treatments",
+    "Literature on skin cooling: risks of prolonged cold on one place"
+  ],
+  "reviewed": null
+}

@@ -1,0 +1,270 @@
+{
+  "id": "14-15-post-surgery-lymphatic",
+  "chapter": 14,
+  "chapterTitle": "Before events, through the seasons and after procedures",
+  "number": "14.15",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Lymphatic drainage after facial surgery",
+  "subtitle": "Very gentle lymphatic drainage of the face and neck after facial surgery, only when the surgeon has told the client it is now allowed, and only if you are trained in lymphatic drainage.",
+  "tags": [
+    "Depth: light touch on the skin",
+    "45 minutes",
+    "After surgery, all skin types",
+    "A course, as the client was told"
+  ],
+  "what": {
+    "text": "Gentle [[lymphatic drainage]] of the face and neck in the period after surgery, once the surgeon has told the client it is allowed. You do not describe the surgery to her, and you do not make decisions in the surgeon's place. Work well away from [[incision lines]], with very light pressure, and in the direction that leads to the lymph nodes. The basic technique is in 12.1.",
+    "why": "<b>Why it works:</b> after surgery, fluid builds up in the tissue and the face is swollen. A slow, very light touch helps the fluid flow towards the lymph nodes. In a few small studies this reduced swelling after cosmetic surgery. Firm pressure does not help more, and on healing tissue it can do harm."
+  },
+  "suits": [
+    "A client after surgery on the face or neck, whose surgeon has told her gentle drainage is allowed",
+    "Swelling that remains after the incisions have closed",
+    "A therapist trained in lymphatic drainage",
+    "Darker skin, like any skin, with light pressure"
+  ],
+  "contra": {
+    "items": [
+      "The surgeon has not told the client it is allowed, or she is not sure: do not treat until she finds out",
+      "An open incision, stitches, discharge, bleeding or a scab: do not touch the area",
+      "Heat, spreading redness, pain that is getting worse or discharge: a possible infection. Do not treat, and send her back to the surgeon",
+      "Swelling that suddenly gets worse, or is on one side only: send her back to the surgeon",
+      "A swollen, painful leg, shortness of breath, heart or kidney failure, or active cancer: do not treat, and refer her to a doctor",
+      "You are not trained in lymphatic drainage: do not treat, and refer her to a therapist who is"
+    ],
+    "why": "<b>Why:</b> after surgery, healing is in the surgeon's hands. Any sign that healing is not going as it should belongs with the surgeon. Drainage over an infection or a clot can make them worse.",
+    "adapt": [
+      "Pregnancy and breastfeeding: only after a conversation. Light touch on the face and neck only, comfortably semi-reclined",
+      "An area with reduced feeling after the surgery: even lighter pressure, and ask after every area",
+      "Darker skin: the same light pressure. Redness is less obvious, so ask about heat and pain"
+    ]
+  },
+  "adjust": {
+    "intro": "When to start and which areas are open is set by the instructions the client was given by her surgeon. The table sets how you work. Use the {{form:skin-assessment}} and the [[Fitzpatrick scale]]. When in doubt, the stricter column.",
+    "who": {
+      "s": "The first weeks the surgeon said are allowed, noticeable swelling, reduced feeling, thin skin, pregnancy and breastfeeding.",
+      "m": "Mild swelling, the incisions closed some time ago.",
+      "r": "The end of the period, little swelling, the client knows the treatment."
+    },
+    "rows": [
+      [
+        "When to start",
+        "As the surgeon told the client, and not before",
+        "As the surgeon told the client",
+        "As the surgeon told the client"
+      ],
+      [
+        "Pressure",
+        "A feather touch",
+        "Very light",
+        "Light"
+      ],
+      [
+        "Distance from incision lines",
+        "Well away, and never across them",
+        "Never across them",
+        "Never across them"
+      ],
+      [
+        "Oil or cream",
+        "None, or very little on intact skin",
+        "A little, on intact skin",
+        "A little, on intact skin"
+      ],
+      [
+        "Heat",
+        "None",
+        "None",
+        "None"
+      ],
+      [
+        "Duration",
+        "Short, and check the reaction",
+        "As your training says",
+        "As your training says"
+      ],
+      [
+        "Frequency",
+        "As the client was told",
+        "As the client was told",
+        "As the client was told"
+      ]
+    ],
+    "why": "<b>Why:</b> healing tissue is sensitive to pressure, and sometimes the feeling in it is reduced, so the client does not notice that you pressed hard. That is why the stricter column has the lightest touch, and you do not go near the incisions."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her to bring the instruction sheet from her surgeon, and to ask the surgeon directly whether gentle drainage is allowed and from what date."
+      ],
+      [
+        "Before you start",
+        "Mark the incision lines and the areas that must not be touched on the [[zone chart]]."
+      ]
+    ],
+    "why": "<b>Why:</b> the surgeon manages the surgery and the healing. The surgeon's instructions, as the client passes them on, are the basis for every visit."
+  },
+  "equipment": [
+    "A [[zone chart]] in the record",
+    "Disposable gloves",
+    "Clean tissues and soft towels",
+    "A little gentle fragrance-free cream or oil, for intact skin only",
+    "A pillow for semi-reclined positioning"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, forms and chart",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. Complete the {{form:skin-assessment}} together: when the surgery was, which areas, and what the surgeon told her about drainage. Mark it on the chart.",
+      "why": "<b>Why:</b> you do not decide when it is allowed. You check that the surgeon has already said so, and work within that.",
+      "check": "There is a date, the areas are marked, and the surgeon has said it is allowed.",
+      "stop": "She has not been told, or she is not sure: do not treat."
+    },
+    {
+      "title": "Looking at the skin",
+      "text": "Without touching, look: incisions closed, colour, whether the swelling is even or not, heat. Ask about pain.",
+      "why": "<b>Why:</b> infection and bleeding under the skin show up as uneven swelling, heat and pain that is getting worse.",
+      "check": "The incisions are closed, there is no heat, and the swelling is similar on both sides.",
+      "stop": "Heat, discharge, spreading redness or swelling on one side: do not treat, and send her back to the surgeon."
+    },
+    {
+      "title": "Opening the neck",
+      "text": "Start with the neck: slow, very light strokes above the collarbone, then down along the neck, well away from any incisions.",
+      "why": "<b>Why the neck first:</b> fluid from the face drains through the neck. When the way is open, it flows.",
+      "check": "The client is relaxed.",
+      "stop": "Pain or discomfort: go lighter, or move to another area."
+    },
+    {
+      "title": "Draining the face",
+      "text": "Area by area, from the centre outwards to the front of the ear, and from there to the neck. Pressure as the table says. Do not cross incision lines, and do not touch the marked areas.",
+      "why": "<b>Why not cross them:</b> on an incision that is still healing, stretching and pressure can harm the scar.",
+      "check": "The swelling is softer, and the skin is not red.",
+      "stop": "Pain, redness or swelling that gets worse during the treatment: stop."
+    },
+    {
+      "title": "Finishing",
+      "text": "Last strokes down the neck. The client gets up slowly, rolling onto her side first.",
+      "why": "<b>Why slowly:</b> after lying down and a calming touch, getting up quickly can cause dizziness.",
+      "check": "The client is steady and feels well."
+    },
+    {
+      "title": "Records",
+      "text": "Write down: the date of the surgery, what she was told, the areas, the pressure, and how the swelling responded.",
+      "why": "<b>Why:</b> at the next visit, and when she talks to her surgeon, the records show what was done.",
+      "check": "The records are complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "Keep following the surgeon's instructions exactly",
+      "Do not massage at home on your own, unless the surgeon has said it is allowed",
+      "No heat on the face: sauna, steam and long hot showers, as she was told",
+      "Heat, spreading redness, discharge, pain that is getting worse or swelling on one side: phone the surgeon"
+    ],
+    "why": "<b>Why:</b> drainage helps the fluid flow, but the healing itself is managed by the clinic. Anything unusual goes back to the clinic."
+  },
+  "doctor": "Send her back to the surgeon for: heat, spreading redness, discharge, pain that is getting worse, swelling that is getting worse or is on one side, or an incision that has opened. Refer her for medical help at once for a swollen, painful leg: the same day, through her GP or NHS 111. Shortness of breath or chest pain: call 999.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "A course, as often and for as long as the surgeon told the client."
+      ],
+      [
+        "Records you must keep",
+        "The date of the surgery, the instructions as she passed them on, a zone chart, the pressure, and how the swelling responded at every visit."
+      ]
+    ],
+    "why": "<b>Why:</b> when the swelling goes down from visit to visit, the records show it. When it does not, that is a reason to ask the surgeon."
+  },
+  "tip": "If the surgeon works with regular therapists, ask the client whether she can get a drainage instruction sheet from the surgeon. When a surgeon knows your work, there is a chance they will refer clients to you.",
+  "glossary": [
+    [
+      "lymphatic drainage",
+      "A very slow, light massage, with rhythmic movements towards the lymph nodes in the neck and in front of the ear. It reduces swelling for a while."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "zone chart",
+      "A simple drawing of the face in the client's record, marking which areas were treated by a doctor and when, and so must not be touched."
+    ],
+    [
+      "incision lines",
+      "The places where the surgeon cut and stitched. Even after they have closed, during the healing period do not press on them, stretch them or cross them in a massage."
+    ]
+  ],
+  "purpose": "To reduce swelling after facial surgery with gentle drainage, only when the surgeon has told the client it is allowed, and without touching the incisions.",
+  "sources": [
+    "A research review on lymphatic drainage: reduced swelling after cosmetic surgery in small studies, contraindications",
+    "A research review on body treatments: drainage after surgery only when the surgeon allows it and only with training",
+    "A research review on care after procedures: warning signs and sending the client back to the clinic"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Light touch on the skin"
+    ],
+    [
+      "Skin types",
+      "After surgery, all skin types"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, light touch on the face"
+    ],
+    [
+      "Frequency",
+      "A course, as the client was told"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Starting because \"it has been a month\"",
+      "Only when the surgeon has told the client it is allowed."
+    ],
+    [
+      "Firm pressure \"so it goes down quickly\"",
+      "A very light touch. Pressure does not speed it up."
+    ],
+    [
+      "Crossing an incision line",
+      "Go around it, and mark it on the chart."
+    ],
+    [
+      "Starting on the face without opening the neck",
+      "The neck first, then the face."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"What did your surgeon tell you about drainage? From what date is it allowed, and where should I not touch?\""
+    ],
+    [
+      "During",
+      "\"This is a very light touch, you will hardly feel it. If anything hurts, tell me straight away.\""
+    ],
+    [
+      "After",
+      "\"If you get heat, spreading redness or swelling on one side, phone your surgeon. Do not wait for the next visit.\""
+    ]
+  ]
+}

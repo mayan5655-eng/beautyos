@@ -1,0 +1,266 @@
+{
+  "id": "24-04-homecare-pigmentation",
+  "chapter": 24,
+  "chapterTitle": "Home care plans",
+  "number": "24.4",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Home care plan for pigmentation",
+  "subtitle": "A home routine for dark marks: one cosmetic brightener, sun protection every morning, and patience. No prescription products and no heat.",
+  "tags": [
+    "Depth: home routine",
+    "A 30-minute visit",
+    "All skin types",
+    "Follow-up every 6–8 weeks"
+  ],
+  "what": {
+    "text": "A routine that aims to lighten existing marks and prevent new ones. In the morning: cleanse, antioxidant, moisturiser, and a broad-spectrum sunscreen, tinted if there is melasma. In the evening: cleanse, [[cosmetic brighteners]] (one), and moisturiser. There are no prescription products here, such as hydroquinone. Those belong to the doctor.",
+    "why": "<b>Why it works:</b> marks form when the pigment cells produce too much pigment, because of sun, visible light, hormones or irritation. Cosmetic brighteners slow production, but slowly. Without protection, the sun makes pigment faster than the brightener removes it. So protection is the first part, and the brightener the second."
+  },
+  "suits": [
+    "Sun spots, once they have been checked (2.3)",
+    "[[melasma]], as part of long-term maintenance",
+    "Marks after spots or irritation (PIH)",
+    "Darker skin, in the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "A new mark, or one that is changing, bleeding or has an irregular edge: do not start a plan, and refer her to her GP",
+      "A client using a prescription lightening product: do not add a brightener of your own. Only sun protection and moisturiser",
+      "Active irritation, eczema or broken skin: calm it first, and only then a brightener"
+    ],
+    "why": "<b>Why:</b> before you lighten, you need to know the mark is cosmetic. And a brightener on irritated skin adds irritation, which sets off more marks.",
+    "adapt": [
+      "Pregnancy and breastfeeding: only after a conversation. No retinol and no acids. Niacinamide or vitamin C at a cosmetic strength, and tinted sun protection every morning, because melasma is common in pregnancy",
+      "Darker skin: a gentle brightener, introduced slowly, because irritation darkens",
+      "Melasma: no heat, no home light devices, and no scrub"
+    ]
+  },
+  "adjust": {
+    "intro": "How fast you introduce a product depends on the skin and the type of mark. Set the column using the [[Fitzpatrick scale]] and {{form:skin-assessment}}. When in doubt, the stricter column. Everyone starts at the low end.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), melasma, marks after irritation, sensitive skin, pregnancy and breastfeeding.",
+      "m": "Fair to medium skin with sun spots.",
+      "r": "Thick, non-sensitive skin that has already used brighteners without irritation."
+    },
+    "rows": [
+      [
+        "Sunscreen",
+        "Broad-spectrum, SPF 30 or higher, tinted",
+        "Broad-spectrum, SPF 30 or higher",
+        "Broad-spectrum, SPF 30 or higher"
+      ],
+      [
+        "First brightener",
+        "Niacinamide or vitamin C. Azelaic acid only when she is not pregnant or breastfeeding",
+        "According to the type of mark",
+        "According to the type of mark"
+      ],
+      [
+        "[[patch test]]",
+        "A few days on the arm, then a spot on the jawline",
+        "A few days on the arm",
+        "Behind the ear, at least 48 hours (or the manufacturer's time, if longer)"
+      ],
+      [
+        "Frequency at first",
+        "A few evenings a week",
+        "Every other evening",
+        "Every other evening"
+      ],
+      [
+        "Increasing",
+        "Only after several quiet weeks",
+        "After two quiet weeks",
+        "After two quiet weeks"
+      ],
+      [
+        "When to expect a change",
+        "About two months or more",
+        "About two months",
+        "About two months"
+      ]
+    ],
+    "why": "<b>Why:</b> on darker skin and with melasma, a brightener that irritates does the opposite: new [[PIH]]. So there you start with the gentle ingredient and a low frequency, and put the effort into tinted protection, which also blocks visible light."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the plan",
+        "Check that the marks have been examined and mapped (2.3). A suspicious mark goes to the doctor first."
+      ],
+      [
+        "At the visit",
+        "Ask her to bring her sunscreen and all her products."
+      ]
+    ],
+    "why": "<b>Why:</b> a lightening plan on a mark that has not been checked can delay a diagnosis. And an unsuitable sunscreen cancels out the whole routine."
+  },
+  "equipment": [
+    "A magnifying lamp and a pigment map",
+    "A camera and fixed lighting",
+    "A home routine card to print",
+    "Samples for a patch test",
+    "Sunscreen samples, tinted and untinted"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "photo-consent",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, forms and assessment",
+      "text": "The client fills in {{form:general}} and signs {{form:treatment-consent}}. Fill in {{form:skin-assessment}} together: the type of marks, when they appeared, pregnancy, the contraceptive pill, and what she puts on her skin.",
+      "why": "<b>Why the pill and pregnancy:</b> melasma is linked to hormones. That changes the expectations and the choice.",
+      "check": "The marks have been checked, and none is suspicious.",
+      "stop": "A mark that is changing or has not been checked: refer her to her GP before the plan."
+    },
+    {
+      "title": "Protection first",
+      "text": "Choose a sunscreen according to the table. Apply it together, and show how much and when to reapply. The full sun protection routine is in 24.8.",
+      "why": "<b>Why first:</b> without protection, there is no point in a brightener. The sun wins.",
+      "check": "The client applies it properly and knows how to reapply."
+    },
+    {
+      "title": "One brightener",
+      "text": "Choose one cosmetic brightener according to the table, at a cosmetic strength as the manufacturer says. No prescription products.",
+      "why": "<b>Why one:</b> two brighteners together irritate more, and on darker skin irritation darkens.",
+      "check": "There is one brightener."
+    },
+    {
+      "title": "Patch test",
+      "text": "The client tests the brightener as in the table, before the face.",
+      "why": "<b>Why:</b> this is how you tell an allergy to the ingredient from the ordinary tingling at the start.",
+      "check": "The client knows where and what to look for.",
+      "stop": "Redness, swelling or itching: choose another brightener."
+    },
+    {
+      "title": "Routine card",
+      "text": "Morning: cleanse, antioxidant, moisturiser, sun protection. Evening: cleanse, brightener at the set frequency, moisturiser. Add: no scrub, no squeezing spots, no heat on the face.",
+      "why": "<b>Why no heat:</b> heat sets off melasma, even without sun.",
+      "check": "The routine is written down."
+    },
+    {
+      "title": "Expectations, photos and follow-up",
+      "text": "Explain: about two months before a change shows, and with melasma the maintenance never ends. Take photos in the same lighting, only with a signed {{form:photo-consent}}. Book a follow-up (24.1).",
+      "why": "<b>Why say it now:</b> a client who knows it is long does not stop in the first month.",
+      "check": "There is a photo and an appointment."
+    }
+  ],
+  "after": {
+    "items": [
+      "Sunscreen every morning, all year round, even at home by a window",
+      "Reapply outdoors, plus a hat and shade",
+      "Brightener only on the evenings on the card",
+      "No scrub, no squeezing spots and no heat on the face",
+      "A mark that changes: show it to her GP"
+    ],
+    "why": "<b>Why:</b> marks come back quickly if she stops the protection. This routine is for the long term, not for a month."
+  },
+  "doctor": "Refer her to her GP for: a new mark or mole, or one that is changing, bleeding or has an irregular edge. A rough, scaly patch. Melasma that does not improve after several months of routine and protection, if the client wants medical treatment.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Follow-up after 6–8 weeks, then as in 24.1. In the salon, brightening treatments as in chapter 4 and chapter 6."
+      ],
+      [
+        "Records you must keep",
+        "A pigment map, photos in the same lighting only with written consent, the sunscreen, the brightener and the frequency."
+      ]
+    ],
+    "why": "<b>Why:</b> with marks the change is slow. Without photos the client is sure nothing has happened."
+  },
+  "tip": "UK note: Hydroquinone is banned in UK cosmetics. If a client is using a lightening cream bought online or abroad, ask her to check the ingredients with her GP or a pharmacist.\n\nIf she has time for only one step in the morning, it is the sunscreen. Tell her so in so many words. A client who gives up the brightener but not the protection will still see an improvement.",
+  "glossary": [
+    [
+      "cosmetic brighteners",
+      "Ingredients that reduce pigment production in the skin at cosmetic strengths, such as niacinamide, vitamin C, azelaic acid and tranexamic acid. They work slowly and only with sun protection."
+    ],
+    [
+      "melasma",
+      "Symmetrical brown patches on the cheeks, forehead and upper lip. Set off by sun, visible light, heat and hormones, and they come back easily."
+    ],
+    [
+      "patch test",
+      "Applying a new product to a small area, such as the inner arm or behind the ear, for a few days before the face, to see whether the skin reacts."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."
+    ]
+  ],
+  "purpose": "To lighten existing marks and prevent new ones, with a home routine built on one cosmetic brightener and daily protection.",
+  "sources": [
+    "Research review on pigmentation and melasma: cosmetic brighteners, sunscreen with iron oxides, avoiding heat and irritation, and treatments that are medical only",
+    "American Academy of Dermatology: melasma and dark spots",
+    "Brazilian Society of Dermatology and other sources: melasma is not cured, and improvement shows after about two months",
+    "DermNet: melasma and post-inflammatory marks"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "A 30-minute visit"
+    ],
+    [
+      "Depth",
+      "Home routine"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, no retinol and no acids"
+    ],
+    [
+      "Frequency",
+      "Follow-up every 6–8 weeks"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "A brightener without checking the sunscreen",
+      "Protection first. Without it the brightener does not work."
+    ],
+    [
+      "Two brighteners together",
+      "One, at a low frequency."
+    ],
+    [
+      "Promising that the melasma will disappear",
+      "Explain that this is long-term maintenance."
+    ],
+    [
+      "Starting a plan on a mark that has not been checked",
+      "A changing mark goes to the doctor first."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"The most important part of this routine is the sunscreen. The brightener helps, but without protection it is not enough.\""
+    ],
+    [
+      "During",
+      "\"We will test the brightener on your arm for a few days. A little tingling at first is fine, itching and swelling are not.\""
+    ],
+    [
+      "After",
+      "\"You will see a change after about two months. Let us take a photo today and compare.\""
+    ]
+  ]
+}

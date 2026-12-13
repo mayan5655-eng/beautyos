@@ -1,0 +1,320 @@
+{
+  "id": "09-19-rf-series-documentation",
+  "chapter": 9,
+  "chapterTitle": "Devices: currents (galvanic, high frequency, microcurrent, RF)",
+  "number": "9.19",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "RF course with record keeping",
+  "subtitle": "How to plan and record an RF course: a goal, consistent photos, the client's report of the warmth in each area, one change at a time, and maintenance.",
+  "tags": [
+    "Depth: heating beneath the surface",
+    "60 minutes at the first appointment",
+    "Mild laxity, darker skin in the stricter column",
+    "Course and maintenance"
+  ],
+  "what": {
+    "text": "With [[RF]] the change in [[collagen]] builds up slowly, over a course. This protocol is the first appointment: a goal, photos, a schedule, and the first treatment following 9.16. The main point here is the record: what the client felt in each area, in her own words, and what you changed from one treatment to the next.",
+    "why": "<b>Why record the warmth:</b> with RF no number tells you that you have reached the right warmth. The only way to work safely across a course is to write down what the client felt each time, and to change only one thing at each treatment."
+  },
+  "suits": [
+    "A client starting an RF course for the face, the jaw and neck, or the eyes",
+    "A client who has had RF elsewhere and wants to continue with you",
+    "Any RF client coming back after a break"
+  ],
+  "contra": {
+    "items": [
+      "A pacemaker, defibrillator or any implanted electronic device (insulin pump, nerve stimulator): the current can disrupt how it works. She has manual treatment only",
+      "Metal in the body in the treatment area (screws, plates or metal implants in the face and jaw, fixed orthodontic braces): metal concentrates the current and can heat up and burn",
+      "Epilepsy or a history of seizures: electrical stimulation can trigger a seizure",
+      "Pregnancy and breastfeeding: no treatment with current. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Heart disease or high blood pressure that is not under control: no current through the body",
+      "Active cancer, or recent chemotherapy or radiotherapy: no device treatment",
+      "Reduced sensation in the area (for example diabetes with nerve damage): she will not feel if something is burning",
+      "An open wound, infection, rash or active herpes in the area: the current irritates and spreads it",
+      "Under 18, or [[isotretinoin]] (acne tablets) in the last six months: no heating. After isotretinoin the skin is fragile and heals slowly, and under 18 the manufacturers do not approve it",
+      "Fillers or thread lifts in the area, or she does not know what was injected and when: do not heat the area",
+      "Active autoimmune disease, vascular disease or uncontrolled diabetes: healing and sensation are impaired",
+      "Irritated skin, active [[rosacea]], prominent broken capillaries, sunburn or a fresh tan: heat makes it worse",
+      "Allergy to glycerin or another ingredient in the gel: ask the manufacturer for the ingredient list"
+    ],
+    "why": "<b>Why:</b> electrical current passes through the body, not only through the skin. It disrupts implanted devices, concentrates in metal, and can trigger a seizure in someone prone to them. In pregnancy there is no device treatment at all, even though there is no proof of harm, because there is no proof of safety either. RF also involves heat, and all of its safety rests on what the client feels. A client who cannot feel properly in the area, or who has foreign material under the skin, cannot report dangerous heat in time.",
+    "adapt": [
+      "Darker skin ([[Fitzpatrick scale]] IV–VI): treat in the stricter column. Built-up heat triggers dark marks ([[PIH]])",
+      "A few metal fillings: work per the manufacturer, and if the client feels heat in her teeth, move away. Metal implants and bridges count as metal in the area",
+      "First time on the device: stricter column, and a test on a small area",
+      "A client who has had RF elsewhere: start again in the stricter column, even if she is \"used to it strong\""
+    ]
+  },
+  "adjust": {
+    "intro": "The course is built around the skin. Decide on the group by the [[Fitzpatrick scale]], the thickness of the skin and the {{form:skin-assessment}}. Every course starts in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI) or skin prone to marks, thin skin, an older client with very thin skin, first time on the device.",
+      "m": "Fair to medium skin (Fitzpatrick I–III) with mild laxity that has already had RF with no reaction.",
+      "r": "Thick skin, fair to medium, that has had several treatments with no reaction at all."
+    },
+    "rows": [
+      [
+        "Intensity at the first treatment",
+        "The manufacturer's lowest",
+        "Low, per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "The warmth at which you stop",
+        "Gentle warmth, no more",
+        "Pleasant, even warmth",
+        "Pleasant, even warmth, no more"
+      ],
+      [
+        "Test on a small area",
+        "At every first treatment and at every change",
+        "At the first treatment",
+        "At the first treatment"
+      ],
+      [
+        "Cooling afterwards",
+        "Cool compress, always",
+        "As needed",
+        "As needed"
+      ],
+      [
+        "Season",
+        "Autumn and winter preferred",
+        "All year with SPF",
+        "All year with SPF"
+      ],
+      [
+        "Changes between treatments",
+        "One thing, only after two treatments with no reaction",
+        "One thing at a time",
+        "One thing at a time"
+      ],
+      [
+        "Photos",
+        "Start, middle and end",
+        "Start, middle and end",
+        "Start, middle and end"
+      ]
+    ],
+    "why": "<b>Why:</b> in darker skin heat stimulates the pigment cells, and a dark mark ([[PIH]]) can last for months. In thin skin the heat reaches the surface faster. So in the stricter column you stop at gentle warmth and always cool. In every column you never go beyond \"warm and pleasant\". The exact settings always follow the manufacturer and your training. Changing one thing at a time lets you know what caused a reaction, if there was one."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before you buy or operate a device",
+        "Check whether it is registered as a medical device ([[medical device registration]]). If it is, use it only for its intended purpose and under the conditions of its registration, including who may operate it. Only RF that works on top of the skin and does not penetrate it."
+      ],
+      [
+        "When booking",
+        "Ask about a pacemaker, metal in the body and in the teeth, epilepsy, pregnancy, injections and threads, and diabetes."
+      ],
+      [
+        "The photo corner",
+        "The same wall, the same lighting, the same distance and the same camera for the whole course."
+      ]
+    ],
+    "why": "<b>Why check the registration:</b> many RF devices are registered as medical equipment. Operating one outside the terms of its registration exposes you to liability, even if the treatment went well."
+  },
+  "equipment": [
+    "Cosmetic RF device and electrodes approved for the areas in the plan",
+    "The manufacturer's coupling gel",
+    "Camera or phone on a tripod, fixed lighting",
+    "Course tracking sheet in the client record, with a column for how she describes the warmth",
+    "Cool compress, moisturiser, SPF 50"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "devices",
+    "photo-consent"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and consent",
+      "text": "The client fills in the {{form:general}} and the {{form:devices}}. You complete the {{form:skin-assessment}} and go through the \"when not to treat\" list together, question by question: pacemaker, metal in the body, epilepsy, pregnancy and breastfeeding. The client signs the {{form:treatment-consent}}.",
+      "why": "<b>Why every time:</b> a pacemaker, a pregnancy or surgery with screws can appear between one treatment and the next. A regular client will not always mention it herself.",
+      "check": "The form is complete and signed, the client has signed the {{form:photo-consent}}, and nothing on the \"when not to treat\" list applies.",
+      "stop": "She has a pacemaker or an implanted device, she is pregnant or breastfeeding, or she is not sure about metal in the body."
+    },
+    {
+      "title": "Goal and expectations",
+      "text": "Ask what bothers her most and explain what cosmetic RF gives: a moderate, gradual improvement, not the result of surgery. Write down the goal in her own words.",
+      "why": "<b>Why in her own words:</b> midway through the course you come back to that sentence and ask whether anything has changed.",
+      "check": "The goal is realistic and agreed.",
+      "stop": "She expects the result of surgery: do not start a course."
+    },
+    {
+      "title": "Starting photo",
+      "text": "Remove make-up and cleanse, dry, and photograph in the photo corner: front, both sides at an angle and both profiles.",
+      "why": "<b>Why fixed conditions:</b> different light and a different angle show a change that did not happen.",
+      "check": "Five sharp photos in the same conditions."
+    },
+    {
+      "title": "Plan and dates",
+      "text": "Book the appointments together, usually once a week and in the number the manufacturer recommends, and mark when you will photograph again.",
+      "why": "<b>Why everything in advance:</b> in a course the gap between treatments matters, and a postponed appointment slows progress.",
+      "check": "All the appointments are in the diary, and the client has them in writing."
+    },
+    {
+      "title": "No metal",
+      "text": "The client takes off earrings, necklaces, piercings and hair clips, and you take off rings and your watch. Hair tied back with a headband.",
+      "why": "<b>Why:</b> metal attracts the current. An earring or ring near the area can heat up or give an electrical sting.",
+      "check": "No jewellery on the client or on you, and the hair is covered.",
+      "stop": "A piercing that does not come out: do not work in its area."
+    },
+    {
+      "title": "The first treatment",
+      "text": "Carry out a treatment following 9.16 (and 9.17 or 9.18 for those areas), in the stricter column, with a test on a small area. For the neck and the eyes, also go through the \"when not to treat\" list of the protocol for that area.",
+      "why": "<b>Why the stricter column:</b> at the first treatment you learn how the skin responds and how the client describes heat.",
+      "check": "The client describes a pleasant warmth, and the skin is evenly pink.",
+      "stop": "\"Too hot\", a white patch or strong redness: lift off, cool and record it."
+    },
+    {
+      "title": "Recording the warmth, area by area",
+      "text": "Straight after each area, write on the tracking sheet: the area, the intensity you chose, and the client's words (\"pleasant\", \"warm\", \"too hot on the right\").",
+      "why": "<b>Why straight away:</b> by the end of the treatment you no longer remember where it was hotter. That detail is what prevents a burn at the next treatment.",
+      "check": "There is a line for every area."
+    },
+    {
+      "title": "Midway check and finish",
+      "text": "At the midway treatment and the last treatment, photograph again in the same conditions, compare with the client and go back to the goal. At the end, build a maintenance plan together, according to the photos.",
+      "why": "<b>Why according to the photos:</b> the change lasts a different length of time for each client. A fixed interval for everyone is a guess.",
+      "check": "There is a photo comparison and a written maintenance plan."
+    },
+    {
+      "title": "Cleaning the device and record keeping",
+      "text": "Switch the device off. Clean and disinfect the electrodes and the cable according to the manufacturer's instructions. Record on the client record: the goal, the photos, the dates, and for each treatment: intensity, areas, how she described the warmth, what you changed and the skin's reaction.",
+      "why": "<b>Why record it:</b> at the next treatment you will know where to continue from, and if there is a complaint, the record protects you.",
+      "check": "The equipment is clean and ready for the next client, and the record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "Slight pinkness for up to about an hour is expected",
+      "24 hours: no sauna, very hot shower or strenuous exercise",
+      "Two days: no retinol, acids or home exfoliation",
+      "SPF 50 every morning",
+      "A mark, a blister or a painful spot: take a photo and call straight away"
+    ],
+    "why": "<b>Why no heat:</b> the skin has already been heated in the treatment. Sauna and exercise add heat on top of heat, and on darker skin that raises the risk of a mark."
+  },
+  "doctor": "A blister, a burn, a white or dark spot that remains, pain or swelling that is getting worse, or redness that has not passed within 48 hours. A small dip in the skin or a change in the shape of the area in the following days. Cool it, photograph it, record it and refer to a doctor.",
+  "series": {
+    "cards": [
+      [
+        "The course",
+        "Usually once a week, with the number of treatments per the manufacturer. Photos at the start, middle and end."
+      ],
+      [
+        "Records you must keep",
+        "At every treatment: intensity, areas, the client's description of the warmth in her own words, what you changed, and the skin's reaction. Photos only with written consent."
+      ]
+    ],
+    "why": "<b>Why her description in her own words:</b> if there is a complaint, the record shows that you worked by her feedback and within what the manufacturer specifies."
+  },
+  "tip": "UK prerequisites: under England's proposed licensing scheme this treatment is expected to need oversight by a named regulated prescriber, as well as a practitioner licence and licensed premises; the scheme has no start date yet. Before you offer it, see Working in England (1.23) at the front of the book. If a client says \"too hot\" in the same area twice, mark that area in red on her record. At the next treatment, start there at a lower intensity, even if you are stepping up on the rest of the face.",
+  "glossary": [
+    [
+      "RF",
+      "Radiofrequency: electrical energy that heats the second layer of the skin. The heat encourages collagen to contract and rebuild."
+    ],
+    [
+      "collagen",
+      "A protein that gives the skin firmness and elasticity. With age and sun, the body makes less of it."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "A prescription medicine for severe acne (e.g. Roaccutane). It thins the skin and slows healing for up to six months after stopping."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. It reacts strongly to heat, friction and irritation."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns. It helps predict the risk of marks."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ],
+    [
+      "medical device registration",
+      "Official registration of a device as a medical device. A registered device is operated only for the purpose and under the conditions stated in its registration."
+    ]
+  ],
+  "purpose": "To plan and record an RF course with care: a goal, photos, a warmth report for each area, gradual change and maintenance.",
+  "sources": [
+    "Instructions for use from manufacturers of cosmetic RF devices: coupling gel, constant movement, heat by the client's report",
+    "A review of non-invasive RF for skin rejuvenation (PMC4631236) and the American Academy of Dermatology page on skin laxity",
+    "A technical training booklet from a professional skincare brand on salon devices: electrical contraindications and order of work",
+    "Ministry of Health uniform specification for beauty treatment businesses (Israel, 2021) and the Medical Equipment Law (Israel, 2012)",
+    "German regulations on the cosmetic use of energy devices (NiSV)",
+    "Trivedi et al. 2017, Dermatologic treatments in pregnancy and lactation (PMC5418954), and a review of aesthetic treatments in pregnancy (PMC9364454)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "60 minutes at the first appointment"
+    ],
+    [
+      "Depth",
+      "Heating beneath the surface"
+    ],
+    [
+      "Skin types",
+      "Mild laxity, darker skin in the stricter column"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "Once a week, then maintenance"
+    ],
+    [
+      "Level",
+      "Advanced, with RF training"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Writing only \"went well\"",
+      "For each area: intensity and what the client said."
+    ],
+    [
+      "Changing intensity and time in the same treatment",
+      "One thing at a time."
+    ],
+    [
+      "Carrying on from another therapist's intensity",
+      "Start again in the stricter column."
+    ],
+    [
+      "Photographing in different conditions",
+      "A fixed corner, lighting and distance."
+    ],
+    [
+      "Waiting for the client to say on her own that it is hot",
+      "Ask every few moments."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"We will take photos now, midway and at the end. After each area I will write down what you felt, so next time I know exactly where to continue from.\""
+    ],
+    [
+      "During",
+      "\"How is the warmth here: pleasant, warm, or too hot?\""
+    ],
+    [
+      "After",
+      "\"The change with RF, if there is one, is gradual. We will keep to the appointments and check the photos together to see what has changed.\""
+    ]
+  ]
+}

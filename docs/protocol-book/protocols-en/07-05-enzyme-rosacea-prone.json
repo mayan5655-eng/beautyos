@@ -1,0 +1,302 @@
+{
+  "id": "07-05-enzyme-rosacea-prone",
+  "chapter": 7,
+  "chapterTitle": "Enzyme, mechanical and herbal exfoliation",
+  "number": "7.5",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Enzyme for rosacea-prone skin",
+  "subtitle": "The gentlest exfoliation for red-prone skin: no steam and no warmth, with a cool towel and a short time. Only when the skin is settled, never during a flare-up.",
+  "tags": [
+    "Depth: very superficial",
+    "35 minutes",
+    "All skin tones",
+    "Every 2 weeks"
+  ],
+  "purpose": "To give rosacea-prone skin a gentle refresh without triggering redness.",
+  "glance": [
+    [
+      "Time",
+      "35 minutes"
+    ],
+    [
+      "Depth",
+      "Very superficial"
+    ],
+    [
+      "Skin types",
+      "Red-prone and sensitive, settled"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation"
+    ],
+    [
+      "Frequency",
+      "Every 2 weeks"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "what": {
+    "text": "In [[rosacea]] the blood vessels in the face react easily to heat, rubbing and irritation. An [[enzyme]] with no warmth and a short time removes dead cells from the [[stratum corneum]] without heating the skin and without friction. You finish by cooling.",
+    "why": "<b>Why this way:</b> heat is the best-known trigger for a flare-up. So you give up the steam, which helps the enzyme, and accept a weaker action. On this skin, less is exactly what is needed."
+  },
+  "suits": [
+    "Skin with redness on the cheeks and nose, when it is settled",
+    "Skin with visible [[capillaries]]",
+    "Skin that reddens with every other exfoliation",
+    "A client who wants exfoliation but does not tolerate heat"
+  ],
+  "contra": {
+    "items": [
+      "Allergy to papaya, pineapple, fig, kiwi or latex: do not use the enzyme. They share a [[cross-allergy]]",
+      "An active flare-up: strong redness, burning, spots or swelling right now. Postpone until it settles",
+      "Rosacea with eye symptoms (burning, dryness, redness in the eye) or a thickening nose: refer to a doctor",
+      "Isotretinoin tablets for acne now or in the last six months: the skin is thin and injured easily",
+      "An active herpes sore (cold sore on the lip), an open wound, sunburn, a rash or an infection in the area",
+      "A mole or spot that has changed, bleeds or does not heal: do not touch it, and refer to a doctor",
+      "Waxing in the area in the last 72 hours, or a peel, laser or microdermabrasion in the last two weeks"
+    ],
+    "why": "<b>Why:</b> on skin in a flare-up any touch increases the inflammation. Eye symptoms or thickening of the nose are already a matter for a doctor.",
+    "adapt": [
+      "Pregnancy and breastfeeding: only after a conversation. Rosacea can get worse in pregnancy, so use the shortest time and plenty of cooling",
+      "Receiving treatment from a doctor for rosacea (a cream or tablets): ask exactly what it is, and work in the stricter column",
+      "Darker skin: redness is less visible, so ask about sensation and do not rely only on what you see"
+    ]
+  },
+  "adjust": {
+    "intro": "Every client here starts in the stricter column. Move to the standard column only after 2–3 treatments with no reaction. Use the [[Fitzpatrick scale]] as well.",
+    "who": {
+      "s": "Every client at the first treatment, many capillaries, a flare-up in the last month, pregnancy and breastfeeding.",
+      "m": "Settled skin that has had 2–3 treatments with no reaction.",
+      "r": "There is no less strict column for rosacea-prone skin. Stay in the standard column."
+    },
+    "rows": [
+      [
+        "Patch test",
+        "Always, 48 hours before",
+        "With every new product",
+        "As in the standard column"
+      ],
+      [
+        "Warmth",
+        "No warmth at all",
+        "No warmth at all",
+        "As in the standard column"
+      ],
+      [
+        "Time",
+        "The manufacturer's shortest time",
+        "Up to the middle of the range",
+        "As in the standard column"
+      ],
+      [
+        "When to stop",
+        "Time is up, or stinging above 2",
+        "Time is up, or stinging above 3",
+        "As in the standard column"
+      ],
+      [
+        "Cooling at the end",
+        "A cool towel and a cooling mask",
+        "A cool towel",
+        "As in the standard column"
+      ],
+      [
+        "Interval",
+        "3 weeks",
+        "2 weeks",
+        "As in the standard column"
+      ],
+      [
+        "Season",
+        "Not during a heatwave, and not before a sunny holiday",
+        "All year, with SPF 50",
+        "As in the standard column"
+      ],
+      [
+        "After",
+        "No heat, exercise or alcohol for 48 hours",
+        "No heat, exercise or alcohol for 48 hours",
+        "As in the standard column"
+      ]
+    ],
+    "why": "<b>Why there is no less strict column:</b> with rosacea the skin does not \"toughen up\" over time like normal skin. Even after a good course, a flare-up can come back from a single exposure to heat."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask what triggers her redness: heat, spicy food, alcohol, sun, products. Note it down."
+      ],
+      [
+        "48 hours before",
+        "A [[patch test]] near the jawline."
+      ]
+    ],
+    "why": "<b>Why:</b> each client's triggers are different, and they decide what to avoid during the treatment and afterwards."
+  },
+  "equipment": [
+    "Gentle professional enzyme, following the manufacturer's instructions",
+    "Gentle cleanser with no soap and no fragrance",
+    "Eye pads, soft brush, timer",
+    "Cool towels, a cooling or calming mask",
+    "Calming cream and mineral SPF 50"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and skin analysis",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Ask whether she is being treated by a doctor for rosacea, and whether she has had flare-ups recently. In pregnancy or breastfeeding, fill in the {{form:pregnancy}} together as well.",
+      "why": "<b>Why every time:</b> medicines, pregnancy and recent treatments change from visit to visit. Most problems happen because nobody asked.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the list applies, or the client is not sure whether she is pregnant: no treatment today."
+    },
+    {
+      "title": "Gentle cleanse",
+      "text": "A single gentle cleanse only, with lukewarm water, no brush and no rough towel. Pat dry, without rubbing.",
+      "why": "<b>Why gently:</b> an enzyme works on clean skin, but rubbing beforehand already irritates the skin and increases the reaction.",
+      "check": "No traces of make-up or cream are left, and the skin is not red.",
+      "stop": "The skin is already reddening from the cleanse: move to the stricter column."
+    },
+    {
+      "title": "Protecting the eyes",
+      "text": "Damp pads over the eyes. On sensitive skin, a little petroleum jelly at the corners of the mouth and on the sides of the nose.",
+      "illustration": "face-protect.svg",
+      "why": "<b>Why:</b> enzyme in the eye stings and irritates. At the corners of the mouth and nose the skin is thin, and that is where the first stinging is felt.",
+      "check": "The pads cover the eyes, and the client is comfortable."
+    },
+    {
+      "title": "Application",
+      "text": "Apply a thin layer with a soft brush: forehead and chin, then nose and cheeks. Start the timer.",
+      "illustration": "face-order.svg",
+      "why": "<b>Why in a fixed order:</b> you start on the areas that tolerate more and finish on the sensitive ones, so the time on the cheeks and around the mouth is the shortest.",
+      "check": "An even layer, away from the eyes and lips. The timer is running.",
+      "stop": "Immediate burning or itching: remove at once with lukewarm water."
+    },
+    {
+      "title": "Warmth and monitoring",
+      "text": "No steam and no hot towel. Look and ask every minute. The manufacturer's shortest time at the first treatment.",
+      "why": "<b>Rule:</b> with an enzyme you stop by the clock, not by redness. There should be very little pink. Strong pink or rising stinging is a sign that the skin is more sensitive today than expected.",
+      "check": "The client feels at most a slight tingling, and the skin hardly changes colour.",
+      "stop": "Stinging above 2 (above 3 in the standard column) on the 0–10 sensation scale (1.2), heat in the skin, patchy redness, itching or swelling: remove at once and cool."
+    },
+    {
+      "title": "Thorough removal",
+      "text": "Remove with lukewarm water using damp sponges or pads, several times, until no product is left. Finish with a calming toner.",
+      "why": "<b>Why thoroughly:</b> enzyme left on the skin keeps working even after the client has gone.",
+      "check": "The skin is clean, soft and calm.",
+      "stop": "Redness remains: a cool compress for a few minutes before you continue."
+    },
+    {
+      "title": "Cooling, calming and protection",
+      "text": "A cool (not ice-cold) towel for a few minutes, a calming mask, calming cream and mineral SPF 50.",
+      "why": "<b>Why cool and not cold:</b> gentle cooling constricts the blood vessels and calms. Cold that is too strong can irritate sensitive skin by itself.",
+      "check": "The redness is the same as or less than before the treatment.",
+      "stop": "The redness is rising and not going down: keep cooling and record it."
+    }
+  ],
+  "mistakes": [
+    [
+      "Steam \"to open the skin\"",
+      "With rosacea, never steam."
+    ],
+    [
+      "Treating on a flare-up day",
+      "Postpone. Treat only settled skin."
+    ],
+    [
+      "Promising that the redness will disappear",
+      "This is a treatment that refreshes without making things worse, not a treatment for rosacea."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Today there will be no heat and no steam at all. If anything starts to burn or feel hot, tell me straight away.\""
+    ],
+    [
+      "During",
+      "\"How does it feel? We are looking for almost nothing.\""
+    ],
+    [
+      "After",
+      "\"Two days with no sauna, strenuous exercise or very hot drinks. Sunscreen every morning.\""
+    ]
+  ],
+  "after": {
+    "items": [
+      "48 hours: no heat, sauna, very hot shower on the face, strenuous exercise or alcohol",
+      "Only products the skin already knows",
+      "Mineral SPF 50 every morning",
+      "If there is redness in the evening: a cool compress"
+    ],
+    "why": "<b>What to expect:</b> soft, calm skin. Slight redness that passes within an hour or two. If it is still there the next day, shorten the time next time."
+  },
+  "doctor": "Rosacea with eye symptoms, a thickening nose, many spots, or redness that keeps getting worse over weeks: refer to a dermatologist. Also redness, swelling or burning that does not settle within 24–48 hours after the treatment.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Once a week to once every two weeks, a course of 3–6 treatments, then maintenance once a month."
+      ],
+      [
+        "Step up slowly",
+        "Change one thing only, and only after 2–3 calm treatments: a little more time. Heat never comes in."
+      ],
+      [
+        "Records you must keep",
+        "The product and batch number, the actual time, the warmth you chose, and how the skin reacted."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> an enzyme is gentle, so it is easy to forget what you did. At the next treatment you will know exactly where to continue from."
+  },
+  "tip": "Ask the client to take a photo of her face on her phone on the evening after the treatment. It teaches you both how this skin reacts, more than any questionnaire.",
+  "glossary": [
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. The skin reacts strongly to heat, rubbing and suction."
+    ],
+    [
+      "enzyme",
+      "A protein from a fruit or plant that breaks down the bonds between the dead cells in the top layer. It works gently, and gentle warmth increases its action."
+    ],
+    [
+      "stratum corneum",
+      "The very top layer of the skin, made of flat, dead cells. The exfoliations in this chapter work on it only."
+    ],
+    [
+      "capillaries",
+      "Small, dilated blood vessels that show through the skin as thin red lines. Suction, heat and rubbing make them worse."
+    ],
+    [
+      "cross-allergy",
+      "When someone allergic to one substance also reacts to a similar one. For example, a latex allergy can come together with an allergy to pineapple, papaya, kiwi or fig."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "patch test",
+      "Applying a little of the product to a small, hidden area (behind the ear or near the jawline) and checking after 48 hours (or the manufacturer's time, if longer) that there is no redness, itching or swelling."
+    ]
+  ],
+  "sources": [
+    "Scientific review from 2025 on the enzymes papain, bromelain and ficin: heat, acidity and cross-allergies (Applied Sciences)",
+    "Professional exfoliation manual from an international skincare company: enzyme contact times and contraindications for exfoliation (background research, wording not copied)",
+    "Summary of the general rules for superficial peels from the dermatology literature: patch test, care before and after, intervals",
+    "American Academy of Dermatology information on rosacea and triggers",
+    "Professional literature on steam on sensitive skin and rosacea"
+  ],
+  "reviewed": null
+}

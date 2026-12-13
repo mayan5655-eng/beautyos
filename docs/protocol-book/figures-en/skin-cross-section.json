@@ -1,0 +1,21 @@
+{
+  "id": "skin-cross-section",
+  "image": "skin-cross-section.jpg",
+  "w": 1800,
+  "h": 1600,
+  "title": "Cross-section of the skin",
+  "note": "Schematic illustration, not to scale. Structures follow OpenStax Anatomy & Physiology 2e (sections 5.1 and 5.2). Needs professional checking before printing.",
+  "labels": [
+    { "x": 455, "y": 300, "name": "Hair" },
+    { "x": 1000, "y": 470, "name": "Epidermis: the top layer" },
+    { "x": 640, "y": 610, "name": "Sebaceous (oil) gland" },
+    { "x": 1095, "y": 585, "name": "Sweat pore" },
+    { "x": 400, "y": 620, "name": "Blood vessel" },
+    { "x": 1360, "y": 700, "name": "Dermis: collagen and elastin" },
+    { "x": 1245, "y": 820, "name": "Nerve" },
+    { "x": 545, "y": 890, "name": "Hair follicle" },
+    { "x": 990, "y": 950, "name": "Sweat gland" },
+    { "x": 1160, "y": 1050, "name": "Pressure receptor" },
+    { "x": 700, "y": 1120, "name": "Subcutaneous fat layer" }
+  ]
+}

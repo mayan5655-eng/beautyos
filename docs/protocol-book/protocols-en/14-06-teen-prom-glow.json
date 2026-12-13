@@ -1,0 +1,266 @@
+{
+  "id": "14-06-teen-prom-glow",
+  "chapter": 14,
+  "chapterTitle": "Before events, through the seasons and after procedures",
+  "number": "14.6",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Prom glow for teenage girls",
+  "subtitle": "A teenage girl before a prom or another event: gentle cleansing, hydration and calming, with a parent's consent. No peel, no devices and no extraction of inflamed spots.",
+  "tags": [
+    "Depth: skin surface only",
+    "45 minutes",
+    "Young skin, all skin tones",
+    "Before an event"
+  ],
+  "what": {
+    "text": "A simple treatment for young skin: cleansing, gentle extraction of superficial blackheads only, a calming mask and moisture. Half of the treatment is explanation: how to look after the skin until the event, and why not to squeeze spots.",
+    "why": "<b>Why it works:</b> skin in adolescence produces more oil and tends to block. Gentle cleansing and moisture calm it. A strong treatment may irritate it, and leave exactly the marks the girl is trying to hide at the event."
+  },
+  "suits": [
+    "A girl under 18, with signed [[parental consent]]",
+    "Oily or combination skin with blackheads",
+    "Mild acne, blackheads and a few spots",
+    "A girl who wants to learn a simple routine for home"
+  ],
+  "contra": {
+    "items": [
+      "No signed consent from a parent or guardian: do not treat",
+      "Acne with [[cysts]], many inflamed spots or scars: do not treat the spots, and refer her to a dermatologist through her GP now",
+      "An infection, an open wound, an active herpes sore or an unexplained rash: do not treat the area, and refer her to her GP",
+      "Isotretinoin (e.g. Roaccutane) now or in the last six months: no extractions and no exfoliation, only gentle cleansing and moisture"
+    ],
+    "why": "<b>Why:</b> moderate and severe acne at this age leaves scars if it is not treated early. Referring her to a doctor is the best help you can give her.",
+    "adapt": [
+      "A single inflamed spot: do not squeeze. A cold compress, and explain why",
+      "Darker skin: the stricter column, because squeezing leaves a mark that lasts for months",
+      "Sensitive skin: no steam, a calming mask"
+    ]
+  },
+  "adjust": {
+    "intro": "Young skin reacts quickly. Decide on the group by the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), sensitive skin, a tendency to marks after spots, a first treatment.",
+      "m": "Fair to medium skin with blackheads, with no sensitivity.",
+      "r": "Oily, thick skin that has already had cleansing with you with no reaction."
+    },
+    "rows": [
+      [
+        "Steam or heat",
+        "None. A short lukewarm towel",
+        "A short warm towel",
+        "Steam from a distance, briefly"
+      ],
+      [
+        "Extractions",
+        "Only a blackhead that comes out at a touch",
+        "Superficial blackheads, up to 2 attempts",
+        "Superficial blackheads, up to 2 attempts"
+      ],
+      [
+        "Extraction time",
+        "Up to 5 minutes",
+        "Up to 5 minutes",
+        "Up to 10 minutes"
+      ],
+      [
+        "Exfoliation",
+        "None",
+        "None",
+        "None"
+      ],
+      [
+        "Mask",
+        "Calming",
+        "Calming, or clay on the T-zone only",
+        "Clay on the T-zone, calming on the cheeks"
+      ],
+      [
+        "How many days before the event",
+        "7 days",
+        "5–7 days",
+        "5–7 days"
+      ]
+    ],
+    "why": "<b>Why:</b> squeezing young, darker skin leaves [[PIH]] that lasts long after the event. At this age it is better to do less and explain more."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Send the parent the {{form:minor-consent}} in advance, and ask for it to come signed. A parent may be in the room."
+      ],
+      [
+        "On the day",
+        "The girl comes without heavy make-up, and does not squeeze spots in the days before."
+      ]
+    ],
+    "why": "<b>Why:</b> without a parent's consent you do not treat a minor. A parent who understands what is being done is also the one who will help with the routine at home."
+  },
+  "equipment": [
+    "A gentle cleanser for oily skin",
+    "Pads and sponges",
+    "Disposable gloves and gauze",
+    "A gentle skin antiseptic",
+    "A calming mask and a clay mask",
+    "A light moisturiser that does not block pores",
+    "A light sunscreen SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "minor-consent",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Talk, forms and assessment",
+      "text": "Check that there is a signed {{form:minor-consent}}. The girl fills in the {{form:general}} with the parent, and the parent signs the {{form:treatment-consent}}. Complete the {{form:skin-assessment}} together. Ask whether she is being treated by a dermatologist.",
+      "why": "<b>Why:</b> a girl on medicine for acne needs a different treatment. And consent is a condition for any treatment of a minor.",
+      "check": "There is signed consent, and nothing on the \"when not to treat\" list applies.",
+      "stop": "No signed consent: do not treat at all. Cysts or scars: do not touch the spots, and refer her to a dermatologist through her GP."
+    },
+    {
+      "title": "Cleansing",
+      "text": "Cleanse with soft circular movements and remove with a damp pad.",
+      "why": "<b>Why soft:</b> young, oily skin reacts to rubbing with more oil and with redness.",
+      "check": "The skin is clean."
+    },
+    {
+      "title": "Softening",
+      "text": "A lukewarm towel or steam as in the table.",
+      "why": "<b>Why:</b> gentle heat softens the blockage. Strong heat reddens, and is not needed at this age.",
+      "check": "The skin has softened.",
+      "stop": "Patchy redness in some places: stop."
+    },
+    {
+      "title": "Superficial extractions",
+      "text": "With gloves and gauze, only blackheads that come out with gentle pressure. Do not touch inflamed spots. Apply antiseptic at the end.",
+      "why": "<b>Why not inflamed spots:</b> squeezing an inflamed spot pushes the inflammation deeper, and at the event there is a bigger mark.",
+      "check": "The blockage comes out whole.",
+      "stop": "Two attempts with no result, blood or pain: leave the pore."
+    },
+    {
+      "title": "Mask",
+      "text": "As in the table: clay only on the oily T-zone, and a calming mask on the cheeks.",
+      "why": "<b>Why split it:</b> the cheeks are usually less oily. Clay on them dries and irritates.",
+      "check": "The mask is in the right place.",
+      "stop": "Stinging or itching: remove it."
+    },
+    {
+      "title": "Moisture, protection and a short lesson",
+      "text": "A light moisturiser and sunscreen. Explain a three-step routine to the girl and the parent: gentle cleansing morning and evening, moisture, and protection in the morning.",
+      "why": "<b>Why three:</b> a short routine gets done. Eight products stay in the drawer.",
+      "check": "The girl repeats the routine in her own words."
+    }
+  ],
+  "after": {
+    "items": [
+      "Do not squeeze spots before the event. A squeezed spot looks worse under make-up",
+      "Do not try a new product before the event",
+      "Gentle cleansing morning and evening, and after sport",
+      "A light moisturiser and sunscreen every morning",
+      "Take make-up off before bed, after the event too"
+    ],
+    "why": "<b>Why:</b> at this age most of the damage to the skin is done at home, squeezing in front of the mirror. Explaining it now saves a scar later."
+  },
+  "doctor": "Refer her to a dermatologist through her GP for: acne with painful lumps ([[cysts]]), many inflamed spots over a large area, scars, or acne that does not improve with a good routine. Refer her to her GP for a rash, an infection or a wound that does not go away.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "A treatment before the event, and if needed, a visit every 4–6 weeks with a home routine (24.2)."
+      ],
+      [
+        "Records you must keep",
+        "The signed consent, what was done, and if you referred her to a doctor: what you explained and to whom."
+      ]
+    ],
+    "why": "<b>Why:</b> with a minor, consent and records are part of the treatment, not an extra."
+  },
+  "tip": "UK note: for a client under 16, you need a parent's written consent and a parent present throughout. Do not rely on Gillick competence, which is about medical treatment, not beauty treatment. England's planned licensing scheme proposes 18 or over for any peel, acid or device step. This treatment uses none of them, so do not add an enzyme, an acid, LED or any other device for a teenager. Talk to the girl, not only to the parent. When she understands why not to squeeze, she is the one who will look after her skin on the night before the event.",
+  "glossary": [
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and rarely burns."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."
+    ],
+    [
+      "parental consent",
+      "A form in which a parent or guardian approves treatment of a minor in writing, after what will be done has been explained to them."
+    ],
+    [
+      "cysts",
+      "Deep, painful lumps under the skin in severe acne. Do not squeeze them. They are for a dermatologist to treat."
+    ]
+  ],
+  "purpose": "To reach the event with clean, calm skin, and to teach the girl a simple routine that looks after it.",
+  "sources": [
+    "A research review of skin in adolescence: how common acne is, a simple routine, early referral for moderate and severe acne",
+    "American Academy of Dermatology: do not squeeze spots, gentle cleansing and sun protection",
+    "DermNet: acne grading and when to refer"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Young skin, all skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Before an event"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Treating without signed parental consent",
+      "The form is signed before you start."
+    ],
+    [
+      "Extracting inflamed spots",
+      "Superficial blackheads only."
+    ],
+    [
+      "Giving the girl a list of eight products",
+      "Three steps: cleansing, moisture, protection."
+    ],
+    [
+      "Waiting with severe acne",
+      "Refer her to a dermatologist through her GP at the first visit."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Today we will cleanse and calm. I do not squeeze the red spots, because after squeezing they look worse.\""
+    ],
+    [
+      "During",
+      "\"You will feel a little pressure on the blackheads. Tell me if it hurts.\""
+    ],
+    [
+      "After",
+      "\"Until the event: cleansing, moisture and protection, and hands away from your face. On the night before too.\""
+    ]
+  ]
+}

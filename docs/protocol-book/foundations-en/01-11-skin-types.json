@@ -1,0 +1,87 @@
+{
+  "id": "01-11-skin-types",
+  "chapter": 1,
+  "chapterTitle": "Professional foundations",
+  "number": "1.11",
+  "lang": "en-GB",
+  "title": "Skin types and skin conditions",
+  "subtitle": "There is what the skin is, and there is what is happening to it now. The first hardly changes, the second changes every few weeks. When you confuse the two, you choose the wrong product.",
+  "intro": "The [[skin type]] is the basic characteristic: how much oil the skin produces. Normal, dry, oily or combination. It depends mainly on genetics and hormones, and changes slowly, for example with age. The [[skin condition]] is what is happening now: dehydrated, sensitive, with acne, with pigmentation. It depends on the season, products, medication and treatments. One client can have oily skin that is also dehydrated at the same time.",
+  "sections": [
+    {
+      "title": "The four skin types",
+      "items": [
+        "Normal: balanced. Not shiny and not tight, small pores.",
+        "Dry: produces little oil. Looks dull, feels rough and tight, sometimes flakes. Pores are barely visible.",
+        "Oily: produces a lot of oil. Shiny, large pores, prone to blackheads. Hormones are what drive oil production.",
+        "Combination: oily on the forehead, nose and chin, and normal or dry on the cheeks.",
+        "Check when the skin is clean and has been free of products for a while. See 1.13."
+      ],
+      "why": "<b>Why it matters:</b> skin type sets the base: which cleanser, which mask and which cream. On combination skin you work by area, with two masks in one treatment. See protocol 4.57."
+    },
+    {
+      "title": "Dry or dehydrated: the most confusing difference",
+      "items": [
+        "Skin that is [[dry]] lacks oil. This is a skin type. It needs products rich in lipids that strengthen the barrier.",
+        "Skin that is [[dehydrated]] lacks water. This is a temporary condition, and oily skin can be dehydrated too. It needs ingredients that draw in water, such as hyaluronic acid and glycerin, together with barrier protection.",
+        "Signs of dehydrated skin: a tight feeling after cleansing, fine lines that disappear when the skin is moisturised, and oily shine at the same time.",
+        "A client with oily, dehydrated skin usually tries to dry the skin out even more. This makes it worse. See protocol 4.56."
+      ],
+      "why": "<b>Why:</b> if you give dehydrated skin a product that strips oil, it reacts with more irritation, and sometimes with more oil. When you tell them apart correctly, you choose the right ingredient."
+    },
+    {
+      "title": "Common skin conditions",
+      "items": [
+        "Signs of [[sensitive skin]]: it stings, burns or itches from products or changes in temperature, with no visible disease. Linked to a weak barrier and sensitive nerves. See protocol 4.30.",
+        "Acne: a disease of the follicle and the sebaceous gland, from blackheads to deep spots. See protocols 4.1 to 4.3.",
+        "Rosacea: long-term redness in the centre of the face, sometimes with capillaries and spots. Flares with heat, sun and alcohol. See protocol 4.23.",
+        "Pigmentation: after inflammation, from the sun, or [[melasma]], which is linked to hormones. See 1.12 and protocol 4.38.",
+        "Sun-damaged skin: lines, rough texture, pigmentation and capillaries. See protocol 4.46."
+      ],
+      "why": "<b>Why keep them apart:</b> the skin condition is the aim of today's treatment. The skin type is the base you build it on."
+    },
+    {
+      "title": "When it is no longer beauty therapy",
+      "items": [
+        "Eczema in a flare-up, active psoriasis, a fungal infection or any other infection: do not treat the area, and refer to a doctor.",
+        "A rash of small bumps around the mouth, nose or eyes that gets worse with creams: stop and refer. See protocol 2.12.",
+        "Acne with deep lumps, scars or a rapid worsening: refer to a dermatologist. See 1.15.",
+        "Rosacea with eye symptoms or thickening of the nose: refer to a dermatologist, and with eye symptoms to an eye doctor as well."
+      ],
+      "why": "<b>Why:</b> these are diseases that need diagnosis and medical treatment. You can support the skin gently between flare-ups, not replace the doctor."
+    }
+  ],
+  "glossary": [
+    [
+      "skin type",
+      "The basic characteristic of the skin by the amount of oil: normal, dry, oily or combination. It changes slowly."
+    ],
+    [
+      "skin condition",
+      "What is happening in the skin now: dehydrated, sensitive, acne, pigmentation. It changes over time and sets the aim of the treatment."
+    ],
+    [
+      "dry skin",
+      "Skin that lacks oil. This is a skin type, and you treat it with lipids that strengthen the barrier."
+    ],
+    [
+      "dehydrated skin",
+      "Skin that lacks water. This is a temporary condition, which can appear in oily skin too."
+    ],
+    [
+      "sensitive skin",
+      "Skin that stings, burns or itches from things that should not bother it, with no visible disease."
+    ],
+    [
+      "melasma",
+      "Symmetrical brown patches on the cheeks, forehead and upper lip, linked to hormones and sun. It tends to come back."
+    ]
+  ],
+  "sources": [
+    "The research file on facials: dry versus dehydrated skin, oily and combination skin, sensitive skin, acne, rosacea, melasma and sun damage (DermNet, American Academy of Dermatology)",
+    "The research file on Israel, glossary of terms: skin type versus skin condition",
+    "Dehydrated skin is a cosmetic concept, not a medical diagnosis. It has no official medical source"
+  ],
+  "status": "draft-unverified",
+  "reviewed": null
+}

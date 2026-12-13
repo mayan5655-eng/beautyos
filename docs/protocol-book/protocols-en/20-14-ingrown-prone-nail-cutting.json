@@ -1,0 +1,284 @@
+{
+  "id": "20-14-ingrown-prone-nail-cutting",
+  "chapter": 20,
+  "chapterTitle": "Pedicure (cosmetic only, with podiatrist referrals)",
+  "number": "20.14",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Nails prone to growing in: cutting them correctly",
+  "subtitle": "A client whose nail tends to grow into the skin, while the skin is calm for now: cutting straight across, visible corners, no digging at the sides, and advice for home. An inflamed nail is not treated; refer her to her GP or an HCPC-registered podiatrist.",
+  "tags": [
+    "Depth: nail plate only",
+    "40 minutes",
+    "All skin types",
+    "Every 4–6 weeks"
+  ],
+  "what": {
+    "text": "In some clients the corner of the big toenail tends to grow into the skin at the side (an [[ingrown toenail]]). When the skin is calm, with no redness or pain, the cosmetic treatment is cutting correctly: straight across, at a length that leaves the corner above the skin, and filing only the point. And the main work is teaching the client to cut this way at home.",
+    "why": "<b>Why it works:</b> a nail cut rounded or too short leaves a corner hidden in the skin. As the nail grows, the corner pushes into the skin. Cutting straight across leaves the corner visible, and it grows over the skin and not into it. Treating a nail that has already grown in, even without cutting, is work for a [[podiatrist]], not for a beauty therapist."
+  },
+  "suits": [
+    "A client with a history of ingrown toenails, while the skin is calm for now",
+    "A client who cuts her toenails rounded or very short",
+    "A toe with a side that looks pressed, with no redness or pain",
+    "All skin tones, and a client who is pregnant or breastfeeding"
+  ],
+  "contra": {
+    "items": [
+      "A red, swollen, hot, painful side of the nail, or one with pus: this is inflammation. Do not touch the toe, and refer her to her GP or an HCPC-registered podiatrist",
+      "A corner already hidden in the skin, even with no redness: do not lift it, do not dig, do not push cotton wool under it. Refer her to her GP or an HCPC-registered podiatrist",
+      "Pink, raised tissue at the side of the nail: do not touch, and refer her",
+      "A very thick, misshapen nail, or one that curls in at the sides: refer her to her GP or an HCPC-registered podiatrist",
+      "Diabetes with a tendency to ingrown toenails: do not cut that toe. Refer her to her GP or an HCPC-registered podiatrist (see 20.8)"
+    ],
+    "why": "<b>Why:</b> every attempt to lift or cut a hidden corner opens a wound in the skin next to the nail, and in a damp shoe such a wound infects easily. Treating an ingrown toenail, even conservatively, is podiatry work. In the UK \"podiatrist\" and \"chiropodist\" are protected titles, so never offer it or present yourself as one.",
+    "adapt": [
+      "Blood-thinning medicines: only filing the tip, no clippers near the sides",
+      "Darker skin (Fitzpatrick IV–VI): work with no rubbing at the side of the toe, so it does not leave a mark",
+      "Pregnancy and breastfeeding: fine. In late pregnancy swelling of the foot presses on the sides, so recommend a wide shoe"
+    ]
+  },
+  "adjust": {
+    "intro": "Here the adjustment is how close you go to the side of the nail and with which tool. Decide the group by the forms, the toe check and the [[Fitzpatrick scale]]. When in doubt, work in the stricter column, and at any sign of inflammation do not work at all.",
+    "who": {
+      "s": "An ingrown toenail that was inflamed in the last six months, blood-thinning medicines, darker skin (Fitzpatrick IV–VI), a hard, slightly thick nail.",
+      "m": "A known tendency, no recent inflammation, a nail of normal thickness.",
+      "r": "A slight tendency, the client already cuts straight across, and comes for maintenance."
+    },
+    "rows": [
+      [
+        "Tool",
+        "A file only, to shorten",
+        "Straight-edged toenail clippers and a file",
+        "Straight-edged toenail clippers and a file"
+      ],
+      [
+        "Length",
+        "The tip level with the end of the toe",
+        "The tip level with the end of the toe",
+        "The tip level with the end of the toe"
+      ],
+      [
+        "Corners",
+        "Do not touch, only a sharp point with the file",
+        "Gently smoothing the point only",
+        "Gently smoothing the point only"
+      ],
+      [
+        "Side of the nail",
+        "Do not touch",
+        "Do not touch",
+        "Do not touch"
+      ],
+      [
+        "Work on the cuticle",
+        "A soft push, away from the sides",
+        "A soft push",
+        "A soft push"
+      ],
+      [
+        "Gap between treatments",
+        "4 weeks",
+        "4–6 weeks",
+        "6 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> in every column you do not treat the side of the nail, because that is exactly where the problem starts. In the stricter column the clippers stay away too, because clippers next to a pressed side cut skin easily."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask whether there is pain, redness or pus at the side of the nail now. If there is, refer her to her GP or an HCPC-registered podiatrist and do not book her in."
+      ],
+      [
+        "Before you start",
+        "The consultation form and the nail section. Ask when the last inflammation was and how she cuts her nails at home."
+      ]
+    ],
+    "why": "<b>Why at booking:</b> an inflamed nail is not treated in the salon. A client who comes in with pain loses time, and reaches the podiatrist later."
+  },
+  "equipment": [
+    "Toenail clippers with a straight blade, sterilised",
+    "A new gentle nail file",
+    "New orange sticks, cuticle oil",
+    "A good lamp and a magnifying glass",
+    "Paper and a pen to draw the cut for the client",
+    "Gloves, sterile gauze and skin antiseptic"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Conversation and forms",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask: when did the toe last hurt? Have you seen a podiatrist? How do you cut your nails at home, and with what? What shoes do you wear most of the day?",
+      "why": "<b>Why ask about home:</b> most of the tendency to ingrown toenails comes from cutting rounded or too short at home, and from narrow shoes. Unless that changes, your cut lasts only until the next time she cuts them herself.",
+      "check": "It is clear to you how she cuts and when the last inflammation was.",
+      "stop": "There is pain, redness or pus now: do not go on, and refer her."
+    },
+    {
+      "title": "Checking the toe closely",
+      "text": "In good light and with a magnifying glass. Look at both sides of the toe: is the skin at the side calm and a normal colour? Can you see the corner of the nail above the skin, or does it disappear into it? Press gently with a finger on the skin at the side, away from the corner, and ask whether it hurts.",
+      "why": "<b>Why look for the corner:</b> when the corner can be seen above the skin, you can cut straight across safely. When it is already hidden, any attempt to reach it is already treatment of an ingrown toenail.",
+      "check": "The corner is visible, and the skin at the side is calm and not painful.",
+      "stop": "The corner is hidden, the skin is red, swollen or painful, or there is pink, raised tissue: do not cut that toe, and refer her to her GP or an HCPC-registered podiatrist."
+    },
+    {
+      "title": "Cutting straight across",
+      "text": "Hold the toe between the thumb and index finger of your non-working hand, with your thumb drawing the skin at the end of the toe slightly down. Put the clippers in from one side, under the [[free edge]] only, and make a small, straight cut. Carry on in small cuts along the edge to the other side. The tip stays level with the end of the toe.",
+      "why": "<b>Why draw the skin down:</b> that way you see exactly where the nail ends and the skin begins, and the clippers do not catch skin.",
+      "check": "The edge is straight from side to side, and the corners can be seen above the skin.",
+      "stop": "The clippers touch skin or the client feels a pinch: stop, and leave that section for the file."
+    },
+    {
+      "title": "Smoothing the point",
+      "text": "A gentle file, held at a slight angle under the tip. One or two passes only over the sharp point at the corner, from the outside in, so the corner stays almost square. Do not put the file into the side.",
+      "why": "<b>Why not round it:</b> a rounded corner brings the problem back. It is enough to take off the point that catches on the sock.",
+      "check": "Run a finger over it: the corner is not sharp, and the edge is still straight.",
+      "stop": "The client feels pain at the side: stop."
+    },
+    {
+      "title": "Cuticle and oil",
+      "text": "A soft push of the cuticle with an orange stick, only at the base, away from the sides. Oil on the base and the sides, and a little massage with your thumb.",
+      "why": "<b>Why oil at the sides:</b> soft, supple skin at the side of the nail tears less when the nail presses on it.",
+      "check": "The skin around the nail is soft and intact."
+    },
+    {
+      "title": "Teaching her to cut at home",
+      "text": "Draw for the client on paper: a straight nail with visible corners, next to a rounded nail with hidden corners. Show her the straight clippers. Explain: cut after a shower, in small cuts, not shorter than the end of the toe, and do not dig into the corners. Recommend shoes that are wide at the front.",
+      "why": "<b>Why a drawing:</b> the client will cut her nails at home many more times before she comes back to you. A simple drawing stays with her.",
+      "check": "The client explains to you in her own words how to cut."
+    },
+    {
+      "title": "After the client: tools and station",
+      "text": "Metal tools go into a closed container marked \"used\". Then clean them with water, soap and a brush, rinse, dry with disposable paper, and pass them on for [[high-level disinfection]] or [[sterilisation]] according to the kind of contact. File, buffers, orange stick and toe separators go in the bin, or are given to the client.",
+      "why": "<b>Why clean first:</b> disinfectant does not get through skin residue. A tool that has not been cleaned is not really disinfected, even if it sat in the container. A tool that has had blood on it goes for sterilisation in every case.",
+      "check": "The used tools are in the closed container, and the station is ready for the next client."
+    }
+  ],
+  "after": {
+    "items": [
+      "Cut straight across, in small cuts, not shorter than the end of the toe",
+      "Do not round the corners or dig into them, and do not push cotton wool under them",
+      "Shoes that are wide at the front, and socks that do not press",
+      "Pain, redness, swelling or pus at the side of the toe: see her GP or a podiatrist, do not wait"
+    ],
+    "why": "<b>Why:</b> digging at the corner and cotton wool under it open a wound in the skin and encourage infection. Pressure from a narrow shoe pushes the skin onto the nail."
+  },
+  "doctor": "Refer her to her GP or an HCPC-registered [[podiatrist]] if you see: a red, swollen, hot, painful side of the nail, or one with pus (the same day: her GP, or NHS 111 if it is urgent; redness that is spreading, a fever or feeling very unwell: A&E or 999). A corner already hidden in the skin. Pink, raised tissue at the side of the nail. A thick, misshapen or curled nail. A tendency to ingrown toenails in a client with diabetes.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 4–6 weeks following the table, so the next cut is yours and not digging at home."
+      ],
+      [
+        "Records you must keep",
+        "The state of both sides of the toe at every visit, whether the corner is visible, what was cut, and what you told the client. Every referral."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> if the side starts to look more pressed from visit to visit, you will see it in time and refer her before there is inflammation."
+  },
+  "tip": "Most clients with a tendency to ingrown toenails are sure the corner needs to be \"got out\". Explain simply: you are not getting it out, you are letting the corner grow over the skin. And if it is already inside, that is for the podiatrist. A client who understands this stops digging at home.",
+  "glossary": [
+    [
+      "ingrown toenail",
+      "The corner of the nail growing into the skin at the side. When the side is red, swollen, painful or has pus, it is inflamed, and the treatment is for a podiatrist or a doctor."
+    ],
+    [
+      "podiatrist",
+      "A health professional registered with the Health and Care Professions Council (HCPC) who treats problems of the foot: corns, ingrown toenails, fungal infection, wounds and the diabetic foot. In the UK \"podiatrist\" and \"chiropodist\" are protected titles. A beauty therapist never presents herself as either."
+    ],
+    [
+      "free edge",
+      "The part of the nail that sticks out beyond the toe. This is the part you cut and file."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin hard rubbing or a scratch more easily leaves a dark mark."
+    ],
+    [
+      "high-level disinfection",
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as toenail clippers and pushers. Clean the tool with soap, water and a brush before you disinfect it."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria, viruses and spores, in an autoclave or a dry heat oven. Required for every tool that has penetrated the skin or had blood on it. The tools are packed in a pouch with a date and a colour indicator."
+    ]
+  ],
+  "purpose": "To cut correctly a nail that tends to grow into the skin, while the skin is calm, and to teach the client to cut this way at home. An inflamed or hidden nail is referred to her GP or an HCPC-registered podiatrist.",
+  "sources": [
+    "Regulation of Health Professions Law, 2008 (Israel): podiatry is a regulated profession, and the fifth schedule (ingrown nail, diabetic foot, corns)",
+    "Review of the legislation in Israel: no \"medical pedicure\" and no presenting oneself as a podiatrist (Israel)",
+    "California Board of Barbering and Cosmetology: safe pedicure advice, hard skin is smoothed and not removed, no razor tools for hard skin (for comparison, not UK law)",
+    "Ministry of Health uniform specification for item 1.4a (Israel; manicure and pedicure): foot baths, disposable liners, disinfection and sterilisation",
+    "General professional knowledge of pedicure technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "40 minutes"
+    ],
+    [
+      "Depth",
+      "Nail plate only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Fine"
+    ],
+    [
+      "Frequency",
+      "Every 4–6 weeks"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Lifting a hidden corner with a stick or cotton wool",
+      "Do not lift or dig. A hidden corner is for the podiatrist."
+    ],
+    [
+      "Rounding the corners \"so they do not press\"",
+      "Cut straight across and smooth only the point. Rounding brings the problem back."
+    ],
+    [
+      "Cutting shorter than the end of the toe",
+      "The tip level with the end of the toe, so the corner sits above the skin."
+    ],
+    [
+      "Treating when there is slight redness \"because it is not that bad\"",
+      "Any redness, pain or swelling at the side: refer her."
+    ],
+    [
+      "Not explaining to the client how to cut",
+      "A small drawing and straight clippers. Most of the prevention happens at home."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I will check both sides of the toe. If the corner is already inside the skin, that is a job for a podiatrist and I will refer you.\""
+    ],
+    [
+      "During",
+      "\"I cut straight across and leave the corner visible, so it grows over the skin and not into it.\""
+    ],
+    [
+      "After",
+      "\"At home: straight across, in small cuts, not too short, and no digging in the corners. If the side starts to hurt, go straight to a podiatrist.\""
+    ]
+  ]
+}

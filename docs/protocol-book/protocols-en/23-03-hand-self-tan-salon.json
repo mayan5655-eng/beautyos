@@ -1,0 +1,277 @@
+{
+  "id": "23-03-hand-self-tan-salon",
+  "chapter": 23,
+  "chapterTitle": "Self-tan and spray tan",
+  "number": "23.3",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Hand-applied self-tan in the salon",
+  "subtitle": "For a client who does not want or cannot have a spray: applying a tanning product with a mitt, area by area. The same protection for the eyes and lips, and an ingredient check beforehand.",
+  "tags": [
+    "Depth: the top layer only",
+    "30–45 minutes",
+    "All skin tones",
+    "As needed"
+  ],
+  "what": {
+    "text": "You apply a product containing [[DHA]], as a cream, gel or mousse, with an application mitt, in wide circular movements, area by area. There is no [[spray mist]] in the air, so this is the option for a client who has difficulty breathing or does not like spraying. The result depends on an even amount and a soft blend between areas.",
+    "why": "<b>Why check the ingredients:</b> self-tanning products often contain fragrance, propylene glycol, preservatives and plant extracts, which cause [[contact allergy]]. When you apply by hand, the amount on the skin is greater than with a spray, so you read the list beforehand. <b>Most important for the client:</b> the colour [[DHA]] gives is a cosmetic colour, not a real tan. It gives almost no sun protection, so she carries on with sunscreen as usual, even when she looks tanned."
+  },
+  "suits": [
+    "Asthma or difficulty breathing, which rule out spraying",
+    "A client who does not like spraying or the tent",
+    "A tan for one area only: legs, arms, face",
+    "All skin tones"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no tanning in the salon, neither spray nor hand-applied. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "A past reaction to self-tan (rash, itching, swelling): no tan without a patch test, and with a clear reaction no tan at all",
+      "A known allergy to fragrance, preservatives or any ingredient in the product: read the ingredient list beforehand, and if the ingredient is there, do not use this product",
+      "An open wound, a rash, active eczema or psoriasis, sunburn or a skin infection: the product stings and takes unevenly",
+      "Waxing or shaving on the area today: the skin is open, the product stings and the colour takes in dots",
+      "An acid peel, machine skin resurfacing (microdermabrasion) or another exfoliating treatment on the area in the last week: the skin is thin and the colour will take unevenly"
+    ],
+    "why": "<b>Why:</b> even without a spray, DHA and the other ingredients stay in contact with the skin for hours. On damaged skin they sting and take in patches, and with an allergy the reaction appears over the whole area. In pregnancy there is no tanning in the salon.",
+    "adapt": [
+      "Sensitive skin or eczema between flare-ups: a fragrance-free product, a patch test, and a thin layer",
+      "Very dry skin: barrier cream over a wider area, and a light moisturiser the day before",
+      "Asthma: even with hand application the room is ventilated, and you do not use a product with a strong smell"
+    ]
+  },
+  "adjust": {
+    "intro": "For hand application the column is set as for spraying (23.2): how sensitive the skin is, her history with products and her natural tone on the [[Fitzpatrick scale]]. When in doubt, the stricter column.",
+    "who": {
+      "s": "Sensitive or allergic skin, eczema between flare-ups, very dry skin, very fair skin (Fitzpatrick I–II) where every streak shows, a first time.",
+      "m": "Normal skin that has already had self-tan with no reaction.",
+      "r": "A regular client, even skin that is not dry, several tans with no reaction at all."
+    },
+    "rows": [
+      [
+        "Patch test",
+        "Always, with every new product",
+        "For a first tan and a new product",
+        "For a new product"
+      ],
+      [
+        "Type of product",
+        "Fragrance-free, with a short ingredient list",
+        "Her choice, after reading the ingredients",
+        "Her choice"
+      ],
+      [
+        "Amount",
+        "A very thin layer",
+        "A thin, even layer",
+        "As the manufacturer says"
+      ],
+      [
+        "Joints and dry areas",
+        "Barrier cream and only what is left on the mitt",
+        "Barrier cream and what is left on the mitt",
+        "What is left on the mitt"
+      ],
+      [
+        "Development time before showering",
+        "The shortest in the manufacturer's range",
+        "As the manufacturer says",
+        "As the manufacturer says"
+      ]
+    ],
+    "why": "<b>Why a thin layer:</b> with hand application it is easy to put on too much. A thick layer does not give a deeper tan, only patches and more exposure to the ingredients."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before you order a product",
+        "Ask the supplier for a full ingredient list, and keep it on file."
+      ],
+      [
+        "Before you start",
+        "The preparation (23.1) was done the day before, and the patch test passed with no reaction."
+      ]
+    ],
+    "why": "<b>Why a list on file:</b> when a client asks \"is there perfume in this?\", or when there is a reaction, you need the answer straight away, not in a week."
+  },
+  "equipment": [
+    "A self-tanning product with a full ingredient list",
+    "A clean application mitt for each client, and a small, soft, dense make-up brush (kabuki) for the face",
+    "Barrier cream, petroleum jelly for the lips, eye pads",
+    "Disposable gloves for the therapist",
+    "A disposable hair cap and underwear, dry wipes",
+    "A fan for drying"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "self-tan"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and consent",
+      "text": "The client fills in {{form:general}} and {{form:self-tan}}. Go through the \"when not to treat\" list together. Check that the preparation (23.1) was done, and ask about allergy to fragrance and preservatives. The client signs {{form:treatment-consent}}, including the sentence that a sunless tan does not protect from the sun.",
+      "why": "<b>Why every time:</b> pregnancy, a new reaction to a product or a breathing problem can appear between one tan and the next.",
+      "check": "The form is complete and signed, and nothing from the \"when not to treat\" list applies.",
+      "stop": "She is pregnant or breastfeeding, she has had a clear reaction to self-tan, or another item on the list applies."
+    },
+    {
+      "title": "Reading the ingredient list",
+      "text": "Go through the product's ingredient list together. Look for any ingredient she knows she is allergic to, fragrance and preservatives. If there is a problem ingredient, change the product or do not tan.",
+      "why": "<b>Why together:</b> a client with an allergy knows the names from her doctor, and will spot them faster than you.",
+      "check": "There is no ingredient on the list that she is allergic to.",
+      "stop": "There is an ingredient she is allergic to and no alternative product: no tan today."
+    },
+    {
+      "title": "Preparation and barrier cream",
+      "text": "The client gathers her hair, takes off her jewellery and puts on disposable underwear. Apply [[barrier cream]] to the palms, between the fingers, the nails, the feet, the elbows, the knees and the ankles. Petroleum jelly on the lips.",
+      "why": "<b>Why:</b> dry areas absorb more product and come out too dark. The barrier cream evens out the absorption.",
+      "check": "The barrier cream is on, and the hair is covered.",
+      "stop": "The skin stings from the barrier cream: remove it and switch to a plain cream."
+    },
+    {
+      "title": "Applying with the mitt, area by area",
+      "text": "Put a little product on the mitt and apply in wide circular movements, from the bottom up: legs, buttocks, stomach, back, arms. Add product only when the mitt is drying out. On the knees, elbows and ankles, go over only with what is left on the mitt.",
+      "why": "<b>Why from the bottom up:</b> if you start at the top, when she later bends down for the legs the skin on her stomach folds over wet product and lines are left. From the bottom up, what has already been applied does not fold.",
+      "check": "The coverage is even, with no lines between areas.",
+      "stop": "Stinging, itching or redness: stop, rinse the area and do not carry on."
+    },
+    {
+      "title": "Hands and face",
+      "text": "On the backs of the hands: only what is left on the mitt, and wipe the creases between the fingers. On the face: a little product with the brush, the client closes her eyes, and you do not go over the eyelids, brows or lips. In the stricter column, skip the face or apply a very thin layer.",
+      "illustration": "face-protect.svg",
+      "why": "<b>Why no eyelids or lips:</b> DHA is meant for the skin only, not for the eye area, brows or lips.",
+      "check": "A soft blend at the jawline and hairline, and no product at all on the eyelids and lips.",
+      "stop": "Product gets into the eye: rinse with clean running water."
+    },
+    {
+      "title": "Drying, dressing and instructions",
+      "text": "Dry with the fan, and wipe the palms and nails with a dry wipe. The client puts on loose, dark clothes and receives the aftercare instructions in writing.",
+      "why": "<b>Why a dry wipe:</b> a damp wipe takes the product off in a stripe and leaves a mark.",
+      "check": "The skin feels dry, and the client knows when to shower and that the tan does not protect from the sun."
+    },
+    {
+      "title": "Records",
+      "text": "Throw away the mitt or wash it as the manufacturer says. Note: the product and shade, the amount, the barrier areas and the skin's reaction.",
+      "why": "<b>Why note the product:</b> if a rash appears in two days, you will know exactly what was on the skin.",
+      "check": "The record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "No water, sweat or touching until the end of the manufacturer's development time",
+      "First shower in lukewarm water, with no soap or sponge",
+      "Moisturiser every day",
+      "Sunscreen as usual. This tan does not protect from the sun",
+      "A rash or itching: take a photo and let the therapist know"
+    ],
+    "why": "<b>Why report itching:</b> an allergy to the product sometimes appears only after a day or two, and then it has to be recorded so that the same product is not used again."
+  },
+  "doctor": "Refer her to her GP, or NHS 111 if it is urgent, for an itchy rash, swelling or blisters that spread or do not settle (suspected [[contact allergy]]), or a red, painful eye that does not settle after rinsing. Swelling of the face or difficulty breathing is an emergency: call 999.",
+  "series": {
+    "cards": [
+      [
+        "Top-up",
+        "When the colour starts to fade, gentle exfoliation and the preparation (23.1), then a new tan."
+      ],
+      [
+        "New product",
+        "Every new product: read the ingredients and do a patch test."
+      ]
+    ],
+    "why": "<b>Records you must keep:</b> the product name, the shade, the amount and the skin's reaction."
+  },
+  "tip": "Keep one fragrance-free product with a short ingredient list in the salon. It will be the answer for the allergic client, the client with asthma and the sensitive client, instead of sending them home.",
+  "glossary": [
+    [
+      "DHA",
+      "A simple sugar that reacts with proteins in the top layer of the skin and creates a brown shade. The colour fades as the cells renew. It does not protect from the sun."
+    ],
+    [
+      "spray mist",
+      "Tiny droplets that float in the air. They can be breathed in, so you protect the nose and mouth and ventilate the room."
+    ],
+    [
+      "contact allergy",
+      "An itchy rash that appears where a substance touched the skin, sometimes only a day or two later. In tanning products it is caused mainly by fragrance and preservatives."
+    ],
+    [
+      "barrier cream",
+      "A thin layer of cream that stops the tanning product being absorbed too much on dry areas: palms, nails, feet, elbows and knees."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ]
+  ],
+  "purpose": "To give an even sunless tan without spraying, applied with a mitt, with the eyes and lips protected and the ingredients checked beforehand.",
+  "sources": [
+    "Study on allergens in self-tanning products (PMC10852387): fragrance, propylene glycol, preservatives and plant extracts",
+    "US Food and Drug Administration page on sunless tanning products: DHA for external use only, not on the area around the eyes, the lips or mucous membranes, and protection from inhaling the spray",
+    "Systematic review on DHA (PMC13675557): negligible and short-lived sun protection, and safety questions about inhalation and sun exposure",
+    "Collected background research on self-tan and spray tan: exfoliation and hair removal the day before, barrier cream, nose filters, ventilation and a mask for the therapist (professional practice)",
+    "Trivedi et al. 2017, skin treatments in pregnancy and breastfeeding (PMC5418954)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "30–45 minutes"
+    ],
+    [
+      "Depth",
+      "The top layer only"
+    ],
+    [
+      "Skin types",
+      "All skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "As needed"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Adding product on the knees \"so it is even\"",
+      "Only what is left on the mitt on the joints."
+    ],
+    [
+      "Applying to the brows",
+      "Skip the brows, eyelids and lips."
+    ],
+    [
+      "Wiping the palms with a damp wipe",
+      "A dry wipe, gently."
+    ],
+    [
+      "Not knowing what is in the product",
+      "A full ingredient list on file."
+    ],
+    [
+      "A thick layer for a darker shade",
+      "A thin layer, and if she needs a darker shade, a darker product."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Let us read the ingredients together. If there is anything you know you are sensitive to, we will change it.\""
+    ],
+    [
+      "During",
+      "\"Close your eyes, I am going over your face with a brush, away from your eyelids.\""
+    ],
+    [
+      "After",
+      "\"If you have any itching or redness tomorrow, take a photo and send it to me. And sunscreen as usual, the colour does not protect you.\""
+    ]
+  ]
+}

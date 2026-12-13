@@ -1,0 +1,300 @@
+{
+  "id": "09-08-high-frequency-indirect-massage",
+  "chapter": 9,
+  "chapterTitle": "Devices: currents (galvanic, high frequency, microcurrent, RF)",
+  "number": "9.8",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Indirect high frequency for a calming massage",
+  "subtitle": "The client holds the electrode in both hands, and you massage her face. The current passes through your fingers and gives a gentle warmth and a pleasant tingling feeling.",
+  "tags": [
+    "Depth: skin surface only",
+    "10–15 minutes as a stage",
+    "All skin types, including sensitive",
+    "With a facial"
+  ],
+  "what": {
+    "text": "This is the [[indirect method]] of [[high frequency]]: the client holds an [[electrode]] (glass or metal, depending on the device), and you massage her face as usual. When you touch her skin, the current passes through the client's body to your fingers, and a gentle warmth and a light tingle form under your hands.",
+    "why": "<b>In practice:</b> the massage is more relaxing and blood flow increases, and many clients describe a pleasant feeling of warmth. There is no spark on the skin, so this is the gentlest way to work with high frequency, even on sensitive skin."
+  },
+  "suits": [
+    "A client who has come mainly to relax",
+    "Dry, tired or mature skin, as a massage stage in a facial",
+    "Sensitive skin, at low intensity and with no friction"
+  ],
+  "contra": {
+    "items": [
+      "A pacemaker, defibrillator or any implanted electronic device (insulin pump, nerve stimulator): the current can disrupt how it works. She has manual treatment only",
+      "Metal in the body in the treatment area (screws, plates or metal implants in the face and jaw, a fixed brace on the teeth): metal concentrates the current and can heat up and burn",
+      "Epilepsy or a history of seizures: electrical stimulation can trigger a seizure",
+      "Pregnancy and breastfeeding: no treatment with current. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Heart disease or uncontrolled high blood pressure: do not pass current through the body",
+      "Active cancer, or recent chemotherapy or radiotherapy: no device treatment",
+      "Reduced sensation in the area (for example diabetes with nerve damage): she will not feel if something is burning",
+      "An open wound, infection, rash or active herpes in the area: the current irritates and spreads it",
+      "[[rosacea]] in a flare-up, or skin that is red and hot before you have started: the heat increases redness",
+      "A therapist with a pacemaker, who is pregnant, or who has epilepsy: she is also part of the electrical circuit and does not do this treatment"
+    ],
+    "why": "<b>Why:</b> electric current passes through the body, not only through the skin. It disrupts implanted devices, concentrates in metal, and can trigger a seizure in someone prone to them. In pregnancy you do no device treatment at all: there is no proof of harm, but there is no proof of safety either. High frequency also involves a spark and heat, so you do not work near products containing alcohol, which can catch fire. In the indirect method the current also passes through you, so the same list applies to you too.",
+    "adapt": [
+      "Sensitive skin or settled rosacea: very low intensity, light strokes with no friction, a short time",
+      "Asthma made worse by strong smells: ventilate well, and stop if there is coughing or shortness of breath"
+    ]
+  },
+  "adjust": {
+    "intro": "Here the warmth comes through your hands, so the intensity and time are set by the skin and by how the client feels. Decide the group by the [[Fitzpatrick scale]], sensitivity and what came up in the {{form:skin-assessment}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "Sensitive skin, settled rosacea, thin skin, darker skin (Fitzpatrick IV–VI), a first time.",
+      "m": "Normal, dry or combination skin with no sensitivity.",
+      "r": "Thick skin, a client who has already had this treatment and enjoyed it."
+    },
+    "rows": [
+      [
+        "Intensity",
+        "The manufacturer's lowest",
+        "Low, following the manufacturer",
+        "Following the manufacturer, up to a pleasant warmth"
+      ],
+      [
+        "Type of touch",
+        "Light strokes with no friction",
+        "Normal massage",
+        "Normal massage"
+      ],
+      [
+        "Time",
+        "The manufacturer's low end",
+        "Within the manufacturer's range",
+        "Within the manufacturer's range"
+      ],
+      [
+        "Massage product",
+        "A rich water-based cream",
+        "A water-based massage cream",
+        "A water-based massage cream"
+      ],
+      [
+        "Interval between treatments",
+        "With a facial",
+        "With a facial",
+        "With a facial"
+      ]
+    ],
+    "why": "<b>Why:</b> on sensitive skin and skin prone to redness, heat and friction together dilate the blood vessels. Light strokes at low intensity give the relaxation without the redness. On darker skin, built-up heat raises the risk of a mark ([[PIH]]). The exact settings always follow the manufacturer and your training."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before",
+        "Ask the client about a pacemaker, metal, epilepsy and pregnancy, and ask yourself the same questions."
+      ],
+      [
+        "Both of you",
+        "No jewellery and no watch. The client does not touch the metal of the couch."
+      ]
+    ],
+    "why": "<b>Why you too:</b> in the indirect method the current passes through your body. A therapist with a pacemaker or who is pregnant does not do this stage."
+  },
+  "equipment": [
+    "High-frequency device with an indirect electrode (an electrode for holding)",
+    "Water-based massage cream, with no alcohol",
+    "A towel for the client's hands",
+    "Calming mask, moisturiser, SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "devices"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and consent",
+      "text": "The client fills in the {{form:general}} and the {{form:devices}}. You fill in the {{form:skin-assessment}} and go through the \"when not to treat\" list together, question by question: pacemaker, metal in the body, epilepsy, pregnancy and breastfeeding. The client signs the {{form:treatment-consent}}. And you ask yourself the same questions too.",
+      "why": "<b>Why every time:</b> a pacemaker, a pregnancy or an operation with screws can appear between one treatment and the next. A regular client will not always mention it herself.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "She or you has a pacemaker, an implanted device, a pregnancy or epilepsy, she is breastfeeding, or she is not sure whether she has metal in her body."
+    },
+    {
+      "title": "No metal",
+      "text": "The client takes off earrings, necklaces, piercings and hair clips, and you take off rings and your watch. Hair tied back with a headband. She does not touch any metal part of the couch or chair.",
+      "why": "<b>Why:</b> metal draws the current towards it. An earring or ring near the area can heat up or give a small electric sting.",
+      "check": "Neither of you is wearing jewellery, and the hair is covered.",
+      "stop": "A piercing that will not come out: do not work in its area."
+    },
+    {
+      "title": "Cleansing and drying",
+      "text": "Remove make-up and cleanse with a water-based cleanser, with no oil. Remove all residue and pat dry gently.",
+      "why": "<b>Why no oil:</b> oil and silicone block the current. The work is uneven, and where the current does pass, it concentrates.",
+      "check": "The skin is completely clean, with no film of oil and no make-up residue.",
+      "stop": "After cleansing you find a wound, a rash or a mole that has changed: do not treat the area, and refer to a doctor."
+    },
+    {
+      "title": "Checking the device",
+      "text": "Check that the cable and handle are intact, the electrodes are clean and disinfected, and the intensity is at zero before you switch on. Check that the glass electrode is intact, with no crack, and that it sits fully in the handle. Choose the settings following the manufacturer's instructions and your training, and at the first treatment start from the lowest.",
+      "why": "<b>Why intensity at zero:</b> switching on at high intensity when the electrode is already on the skin gives a small electric shock, and the client will be startled and lose trust in the treatment.",
+      "check": "The device works properly and the intensity is at zero.",
+      "stop": "A damaged cable, a cracked electrode or a device that heats up: do not use it."
+    },
+    {
+      "title": "Massage product",
+      "text": "Apply a layer of water-based massage cream to the face and neck.",
+      "why": "<b>Why water-based:</b> it lets your fingers glide and contains no alcohol, which must not be used near high frequency.",
+      "check": "There is enough cream to glide without pulling the skin.",
+      "stop": "The skin reacts to the cream: remove it and change it."
+    },
+    {
+      "title": "The client holds the electrode",
+      "text": "The client holds the electrode in both hands, with her hands resting on the towel on her stomach. Explain that she does not let go of it until you tell her.",
+      "why": "<b>Why both hands:</b> a full grip gives steady contact. A loose grip creates small sparks in the palm.",
+      "check": "The grip is steady and her hands are not touching metal.",
+      "stop": "The client feels a strong tingle in her hand: turn down to zero and check her grip."
+    },
+    {
+      "title": "Switching on and the massage",
+      "text": "Place one hand on the client's face, and only then slowly raise the intensity. Massage from the centre outwards and from the bottom up. At least one hand stays on the skin the whole time, even when you change movement. The intensity follows the table and what the client feels.",
+      "why": "<b>Why a hand always on the skin:</b> when you lift both hands and come back, a sharp spark forms between your finger and the skin, which startles and stings.",
+      "check": "The client feels a pleasant warmth, and the skin is pink at most.",
+      "stop": "A sting, increasing redness or discomfort: turn down to zero."
+    },
+    {
+      "title": "Ending the current",
+      "text": "Turn the intensity down to zero while your hand is still on her face. Only then lift your hands and take the electrode from the client.",
+      "why": "<b>Why in this order:</b> lifting your hand while the current is running, or her letting go of the electrode, creates a spark.",
+      "check": "The current is at zero before contact is broken.",
+      "stop": "The client let go of the electrode halfway through: keep a hand on her face and turn down to zero at once."
+    },
+    {
+      "title": "Finish: moisture and protection",
+      "text": "A calming mask, moisturiser and SPF 30 or higher.",
+      "why": "<b>Why protection:</b> after any device work the skin is a little more sensitive, and any sun mark in the next few days will stand out.",
+      "check": "The skin is calm, and the client knows what to do at home."
+    },
+    {
+      "title": "Cleaning the device and records",
+      "text": "Switch off the device. Clean and disinfect the glass electrodes (wipe them with alcohol and wait for them to dry, never while they are on the client) and the handle following the manufacturer's instructions. Write on the client's record card: which electrode, the areas, the time, the settings you chose and how the skin reacted.",
+      "why": "<b>Why keep records:</b> at the next treatment you will know where to carry on from, and if there is ever a complaint, your records protect you.",
+      "check": "The equipment is clean and ready for the next client, and the record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "Slight pinkness passes within an hour",
+      "Drink water",
+      "No sauna or very hot shower today",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why no heat:</b> the massage and the current increase blood flow in the face. More heat on the same day makes the redness last longer, especially on sensitive skin."
+  },
+  "doctor": "Redness, swelling or burning that has not passed within 48 hours, a rash, or a mark that remains. If the client feels palpitations, dizziness or weakness during the treatment: stop at once, turn the current down and get medical help (call 999 in an emergency, otherwise NHS 111).",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "As a massage stage within a facial, as needed."
+      ],
+      [
+        "Records you must keep",
+        "The intensity you chose, the time, and how the client felt during and after the massage."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> with this method, the feeling is the whole story. A note of what felt pleasant helps you repeat it next time."
+  },
+  "tip": "Before you start, practise the hand transitions without current: how to move from cheek to cheek without lifting both hands. When the movement is continuous, the client simply falls asleep.",
+  "glossary": [
+    [
+      "indirect method",
+      "Working with high frequency where the client holds the electrode, and the current reaches the face through the therapist's hands during a massage."
+    ],
+    [
+      "high frequency",
+      "A fast alternating current that passes through a gas-filled glass electrode. It warms slightly, dries oil on the surface of the skin and creates ozone."
+    ],
+    [
+      "electrode",
+      "The part of the device that carries the current to the skin: a ball, roller, pen, glass mushroom or treatment head."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. It reacts strongly to heat, friction and irritation."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns. It helps predict the risk of marks."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ]
+  ],
+  "purpose": "To deepen the relaxation of a facial massage with the gentle warmth of high frequency in the indirect method.",
+  "sources": [
+    "Operating manuals from high-frequency device manufacturers: glass electrodes, direct and indirect methods, sparking (background research, no wording copied)",
+    "A technical training booklet from a professional skincare brand on salon devices: electrical contraindications and order of work",
+    "Ministry of Labour beauty therapy curriculum and practical exam guidelines (Israel): electrical devices",
+    "Trivedi et al. 2017, Dermatologic treatments in pregnancy and lactation (PMC5418954), and a review of aesthetic treatments in pregnancy (PMC9364454)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "10–15 minutes as a stage"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All, including sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "With a facial"
+    ],
+    [
+      "Level",
+      "Advanced, with high-frequency training"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Lifting both hands halfway through",
+      "One hand always on the skin."
+    ],
+    [
+      "Breaking contact before turning down to zero",
+      "Zero first, then hands off."
+    ],
+    [
+      "Forgetting to check yourself",
+      "A therapist with a pacemaker or who is pregnant does not do this stage."
+    ],
+    [
+      "A toner or cream containing alcohol before high frequency",
+      "Only a water-based massage cream. Alcohol near a spark can catch fire."
+    ],
+    [
+      "A client touching the metal frame of the couch",
+      "Before you start, check that her hands are on a towel and not on metal."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Hold this in both hands and do not let go until I tell you. You will feel a pleasant warmth under my hands.\""
+    ],
+    [
+      "During",
+      "\"If the warmth is too strong, tell me and I will turn it down.\""
+    ],
+    [
+      "After",
+      "\"You can let go now. No sauna today, and drink plenty of water.\""
+    ]
+  ]
+}

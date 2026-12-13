@@ -1,0 +1,309 @@
+{
+  "id": "07-07-enzyme-rice-powder-brush",
+  "chapter": 7,
+  "chapterTitle": "Enzyme, mechanical and herbal exfoliation",
+  "number": "7.7",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Enzyme and rice powder with a brush",
+  "subtitle": "A powder of enzyme and ground rice, activated with water and applied with a fan brush. It exfoliates twice over: the enzyme breaks down, and the rice polishes gently. For texture and fine lines.",
+  "tags": [
+    "Depth: superficial",
+    "45 minutes",
+    "All skin tones",
+    "Every 2–3 weeks"
+  ],
+  "purpose": "To soften rough texture and refresh mature skin with a gentle double exfoliation.",
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Superficial"
+    ],
+    [
+      "Skin types",
+      "Normal, rough, mature"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation"
+    ],
+    [
+      "Frequency",
+      "Every 2–3 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "what": {
+    "text": "The powder contains an [[enzyme]] and finely ground rice. When you add water, the enzyme wakes up and breaks down the dead cells in the [[stratum corneum]], and the rice grains polish gently as you move the brush.",
+    "why": "<b>Why it works:</b> two gentle actions together give smoother skin than either one alone. But there is friction here too, so this is not the exfoliation for very sensitive skin. For that skin, choose 7.1 or 7.8."
+  },
+  "suits": [
+    "Skin that feels rough to the touch",
+    "Fine lines and mature skin",
+    "Dull skin that does not respond to an enzyme alone",
+    "Preparation before a mask or serum"
+  ],
+  "contra": {
+    "items": [
+      "Allergy to papaya, pineapple, fig, kiwi or latex: do not use the enzyme. They share a [[cross-allergy]]",
+      "Very sensitive skin, [[rosacea]] or many [[capillaries]]: the friction irritates. Choose an enzyme only (7.1, 7.5)",
+      "Inflamed acne: the brush spreads bacteria",
+      "Isotretinoin tablets for acne now or in the last six months: the skin is thin and injured easily",
+      "An active herpes sore (cold sore on the lip), an open wound, sunburn, a rash or an infection in the area",
+      "A mole or spot that has changed, bleeds or does not heal: do not touch it, and refer to a doctor",
+      "Waxing in the area in the last 72 hours, or a peel, laser or microdermabrasion in the last two weeks"
+    ],
+    "why": "<b>Why:</b> there is friction here, not only an enzyme. On inflamed or sensitive skin, friction increases redness and spreads inflammation.",
+    "adapt": [
+      "Pregnancy and breastfeeding: only after a conversation. Very light movements, no warmth, and the manufacturer's shortest time",
+      "Mature, thin skin: a little powder, plenty of water, and light movements",
+      "Fitzpatrick IV–VI: the stricter column, because friction can leave a mark"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide using the [[Fitzpatrick scale]] and the thickness and sensitivity of the skin. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Thin skin, Fitzpatrick IV–VI with marks, very mature skin, pregnancy and breastfeeding.",
+      "m": "Normal or combination skin.",
+      "r": "Thick, rough skin that has already had this treatment with no reaction."
+    },
+    "rows": [
+      [
+        "Patch test",
+        "Always, 48 hours before (or the manufacturer's time, if longer)",
+        "At the first treatment and with every new product",
+        "At the first treatment and with every new product"
+      ],
+      [
+        "Stopping retinol and acids beforehand",
+        "5–7 days",
+        "3 days",
+        "48 hours"
+      ],
+      [
+        "Texture of the mixture",
+        "Plenty of water, a soft mixture",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Brush pressure",
+        "A touch only, no pressure",
+        "Very light",
+        "Light"
+      ],
+      [
+        "First treatment",
+        "The manufacturer's shortest time",
+        "The manufacturer's shortest time",
+        "The manufacturer's shortest time"
+      ],
+      [
+        "Later in the course",
+        "Stay at the shortest time",
+        "The middle of the manufacturer's range",
+        "Up to the top of the manufacturer's range"
+      ],
+      [
+        "When to stop",
+        "Time is up, or stinging above 3",
+        "Time is up, or stinging above 4",
+        "Time is up, or stinging above 4"
+      ],
+      [
+        "Interval between treatments",
+        "3 weeks",
+        "2–3 weeks",
+        "2 weeks"
+      ],
+      [
+        "After the treatment",
+        "No heat and no acids for 48 hours",
+        "No heat for 24 hours",
+        "No heat for 24 hours"
+      ]
+    ],
+    "why": "<b>Why:</b> the friction is the part that can irritate. On darker skin irritation leaves a mark ([[PIH]]), and thin skin reddens quickly. So the stricter column uses a soft mixture and a touch only."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "No home exfoliation and no facial waxing for 72 hours before."
+      ],
+      [
+        "At the first treatment",
+        "A [[patch test]] with the activated powder, 48 hours before."
+      ]
+    ],
+    "why": "<b>Why:</b> skin that has already been exfoliated reacts more strongly to friction."
+  },
+  "equipment": [
+    "Professional enzyme and rice powder, following the manufacturer's instructions",
+    "A clean small bowl, water, soft fan brush",
+    "Gentle cleanser, eye pads, timer",
+    "Mask, hydrating serum, SPF 50"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and skin analysis",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Ask directly about allergy to fruit and to latex gloves. In pregnancy or breastfeeding, fill in the {{form:pregnancy}} together as well.",
+      "why": "<b>Why every time:</b> medicines, pregnancy and recent treatments change from visit to visit. Most problems happen because nobody asked.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the list applies, or the client is not sure whether she is pregnant: no treatment today."
+    },
+    {
+      "title": "Gentle cleanse",
+      "text": "Remove make-up and cleanse with a gentle cleanser and lukewarm water. Pat dry, without rubbing.",
+      "why": "<b>Why gently:</b> an enzyme works on clean skin, but rubbing beforehand already irritates the skin and increases the reaction.",
+      "check": "No traces of make-up or cream are left, and the skin is not red.",
+      "stop": "The skin is already reddening from the cleanse: move to the stricter column."
+    },
+    {
+      "title": "Protecting the eyes",
+      "text": "Damp pads over the eyes. On sensitive skin, a little petroleum jelly at the corners of the mouth and on the sides of the nose.",
+      "illustration": "face-protect.svg",
+      "why": "<b>Why:</b> enzyme in the eye stings and irritates. At the corners of the mouth and nose the skin is thin, and that is where the first stinging is felt.",
+      "check": "The pads cover the eyes, and the client is comfortable."
+    },
+    {
+      "title": "Application",
+      "text": "In the bowl, mix a little powder with water to a soft paste, only now and not in advance. Apply with the fan brush in small, light circles: forehead, nose and chin, then the cheeks and neck. Wet the brush when the mixture dries. Start the timer at the first stroke.",
+      "illustration": "face-order.svg",
+      "why": "<b>Why in a fixed order:</b> you start on the areas that tolerate more and finish on the sensitive ones, so the time on the cheeks and around the mouth is the shortest.",
+      "check": "An even layer, away from the eyes and lips. The timer is running.",
+      "stop": "Immediate burning or itching: remove at once with lukewarm water."
+    },
+    {
+      "title": "Warmth and monitoring",
+      "text": "After applying, leave the mixture on the skin for the manufacturer's time, with gentle warmth according to the column. Check every minute or two.",
+      "why": "<b>Rule:</b> with an enzyme you stop by the clock, not by redness. There should be very little pink. Strong pink or rising stinging is a sign that the skin is more sensitive today than expected.",
+      "check": "The client feels at most a slight tingling, and the skin hardly changes colour.",
+      "stop": "Stinging above 4 (above 3 in the stricter column) on the 0–10 sensation scale (1.2), patchy redness, itching or swelling: remove at once."
+    },
+    {
+      "title": "Thorough removal",
+      "text": "Remove with lukewarm water using damp sponges or pads, several times, until no product is left. Finish with a calming toner.",
+      "why": "<b>Why thoroughly:</b> enzyme left on the skin keeps working even after the client has gone.",
+      "check": "The skin is clean, soft and calm.",
+      "stop": "Redness remains: a cool compress for a few minutes before you continue."
+    },
+    {
+      "title": "Calming mask and protection",
+      "text": "A calming mask or a hydrating mask to suit the skin type, then moisturiser and SPF 50.",
+      "why": "<b>Why protection:</b> after any exfoliation, even a gentle one, the protective layer is thinner for a day or two.",
+      "check": "The skin is calm and protected."
+    }
+  ],
+  "mistakes": [
+    [
+      "Pressing hard with the brush",
+      "A light touch. The rice does the work, not your hand."
+    ],
+    [
+      "Preparing the mixture in advance",
+      "Activate it only just before applying, because the enzyme starts working at once."
+    ],
+    [
+      "Using it on very sensitive skin",
+      "There, choose an enzyme only or a gommage."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This is a powder that turns into a paste with water. You will feel a soft brush and a little tingling.\""
+    ],
+    [
+      "During",
+      "\"If the brush feels scratchy, tell me and I will go lighter.\""
+    ],
+    [
+      "After",
+      "\"Your skin usually feels smooth straight away. Three days with no home exfoliation, and sunscreen.\""
+    ]
+  ],
+  "after": {
+    "items": [
+      "24 hours: no sauna, very hot water or strenuous exercise",
+      "2–3 days: no acids, retinol or home exfoliation",
+      "A simple moisturiser and SPF 50 every morning",
+      "Make-up is fine from the next day, and on the same day only if she must"
+    ],
+    "why": "<b>What to expect:</b> smooth, fresh skin by the same evening, with no visible peeling and no recovery days. If there is peeling or redness the next day, the enzyme worked too strongly, and next time you shorten the time."
+  },
+  "doctor": "Refer to a doctor if swelling, a rash or itching appears and spreads (suspected allergy), if redness or burning does not settle within 24–48 hours, or if there are sores or blisters. If she has difficulty breathing or swelling of the lips and eyelids: call 999 at once.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 2–3 weeks according to the column, a course of 4–6 treatments, then maintenance once a month."
+      ],
+      [
+        "Step up slowly",
+        "One thing at a time: a little more time, or a slightly thicker mixture. Not both."
+      ],
+      [
+        "Records you must keep",
+        "The product and batch number, the actual time, the warmth you chose, and how the skin reacted."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> an enzyme is gentle, so it is easy to forget what you did. At the next treatment you will know exactly where to continue from."
+  },
+  "tip": "Rinse the fan brush straight after the treatment. Powder that dries between the bristles makes the brush coarse, and next time it will scratch.",
+  "glossary": [
+    [
+      "enzyme",
+      "A protein from a fruit or plant that breaks down the bonds between the dead cells in the top layer. It works gently, and gentle warmth increases its action."
+    ],
+    [
+      "stratum corneum",
+      "The very top layer of the skin, made of flat, dead cells. The exfoliations in this chapter work on it only."
+    ],
+    [
+      "cross-allergy",
+      "When someone allergic to one substance also reacts to a similar one. For example, a latex allergy can come together with an allergy to pineapple, papaya, kiwi or fig."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. The skin reacts strongly to heat, rubbing and suction."
+    ],
+    [
+      "capillaries",
+      "Small, dilated blood vessels that show through the skin as thin red lines. Suction, heat and rubbing make them worse."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ],
+    [
+      "patch test",
+      "Applying a little of the product to a small, hidden area (behind the ear or near the jawline) and checking after 48 hours (or the manufacturer's time, if longer) that there is no redness, itching or swelling."
+    ]
+  ],
+  "sources": [
+    "Scientific review from 2025 on the enzymes papain, bromelain and ficin: heat, acidity and cross-allergies (Applied Sciences)",
+    "Professional exfoliation manual from an international skincare company: enzyme contact times and contraindications for exfoliation (background research, wording not copied)",
+    "Summary of the general rules for superficial peels from the dermatology literature: patch test, care before and after, intervals",
+    "Collection of professional skincare companies' protocols for enzyme powder with a fan brush (background research, wording not copied)"
+  ],
+  "reviewed": null
+}

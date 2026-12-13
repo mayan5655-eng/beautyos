@@ -1,0 +1,76 @@
+{
+  "id": "01-09-fat-pads-aging",
+  "chapter": 1,
+  "chapterTitle": "Professional foundations",
+  "group": "Inside the face",
+  "number": "1.9",
+  "lang": "en-GB",
+  "title": "The fat pads and how they change with age",
+  "subtitle": "A young face is full because there are fat pads under the skin in the right places. Over the years some of them shrink and some move down. This explains why the face \"drops\", and why a cream does not put it back in place.",
+  "intro": "The fat in the face does not sit as one even layer. It is divided into [[fat pads]], a kind of separate cushions: under the eye, in the cheek, by the nose, by the mouth and along the jaw. Some lie close to the skin and some are deep, against the bone. In a young face the pads are full and support one another. With age the fat under the skin shrinks and shifts, the skin itself becomes thinner and less elastic, and the bone underneath changes too (see 1.10).",
+  "sections": [
+    {
+      "title": "What you see over the years",
+      "items": [
+        "A hollow under the eye, and a \"tired eye\" look even after a good night's sleep.",
+        "The cheek looks flatter, and the fold between the nose and the mouth deepens.",
+        "The jawline loses its definition, and the skin at the sides of the chin drops and forms a soft bulge above the jawline.",
+        "The temples hollow slightly.",
+        "All of this happens together with [[skin laxity]]: less collagen and elastin, so the skin holds less well."
+      ],
+      "why": "<b>Why it matters to you:</b> when you recognise that the problem is volume and not a line, you stop looking for a cream to solve it. That saves the client money and disappointment."
+    },
+    {
+      "title": "What a beauty treatment does give",
+      "items": [
+        "Lifting and sculpting massage: relaxes muscles, brings blood to the area, and gives a fresh, awake look for a few hours to a day. See protocol 12.2.",
+        "Lymphatic drainage reduces puffiness, and sometimes that is what makes the face look \"heavy\". See 1.6.",
+        "Moisture restores fullness to the skin itself, and dryness lines look less visible. See protocol 4.47.",
+        "Heat treatments such as RF, within your training, can slightly improve the firmness of the skin. The change is gradual and modest. See protocol 9.16. Microcurrent refreshes the face and may gently improve the look of laxity, as a series. See protocol 9.9.",
+        "Sun protection slows collagen loss. See 1.19."
+      ],
+      "why": "<b>Why it is worded this way:</b> these results are real but limited. A client who knows in advance what to expect is happy with them."
+    },
+    {
+      "title": "What a beauty treatment cannot do",
+      "items": [
+        "Restore volume to a fat pad that has emptied.",
+        "Lift a pad that has dropped back to where it was.",
+        "\"Burn\" fat in the face with massage or a beauty device.",
+        "Lift lax skin with a cream. Moisture gives a fuller look for a short time only."
+      ],
+      "why": "<b>Why be honest:</b> a promise like \"lifts like surgery\" is misleading. It also exposes you to a complaint. If the client wants volume, you can tell her that this is a doctor's field, without recommending a particular treatment."
+    },
+    {
+      "title": "Care with facial massage",
+      "items": [
+        "Hard massage tools and strong pressure over a long time add no result, and can damage the tissues.",
+        "Work with medium pressure, from the bottom up and from the centre outwards.",
+        "A client who massages her own face at home: recommend gentle touch and a smooth tool, not force."
+      ],
+      "why": "<b>Why:</b> a torn neck muscle was reported in a woman who massaged herself twice a day for a year with a hard wooden tool. More force does not give more lift."
+    }
+  ],
+  "glossary": [
+    [
+      "fat pads",
+      "The division of the fat in the face into separate compartments, some close to the skin and some deep. With age some shrink and some move down."
+    ],
+    [
+      "skin laxity",
+      "Skin that has lost firmness and elasticity because of less collagen and elastin. A cream does not correct it."
+    ],
+    [
+      "volume",
+      "The fullness of the face, which depends on fat and bone. A beauty treatment does not add volume."
+    ]
+  ],
+  "sources": [
+    "OpenStax Anatomy & Physiology 2e textbook, section 5.3: with age, less collagen and elastin, and loss and redistribution of the fat under the skin contribute to sagging",
+    "The research file on facials: tightening with devices gives a modest, gradual result, and no cream lifts lax skin (American Academy of Dermatology)",
+    "The research file on facials: a small study on self-massage, and a case report of a torn neck muscle from massage with a hard wooden tool",
+    "The detailed division into separate fat pads and their positions: accepted anatomical knowledge, with no source opened. Needs professional checking"
+  ],
+  "status": "draft-unverified",
+  "reviewed": null
+}

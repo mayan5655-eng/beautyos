@@ -1,0 +1,308 @@
+{
+  "id": "03-09-extractions",
+  "chapter": 3,
+  "chapterTitle": "Classic facials (building blocks)",
+  "number": "3.9",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Extracting comedones (extractions)",
+  "subtitle": "Removing blackheads and whiteheads by hand: with gloves, only what is ripe, with gentle pressure and for a limited time.",
+  "tags": [
+    "Depth: skin surface only",
+    "5–15 minutes",
+    "Oily and combination skin",
+    "Within a treatment"
+  ],
+  "what": {
+    "text": "After softening (3.6, 3.7 or 3.8), wrap your fingers in [[gauze-wrapped fingertips]] and press gently on both sides of the pore, not on it. Only open [[comedones]] (blackheads) and closed ones (whiteheads) that come out easily. Whatever has not come out after two attempts stays for next time. Inflamed spots, pus and lumps are never squeezed.",
+    "why": "<b>Why it works:</b> the blockage sits inside the opening of the pore. Gentle pressure from the sides pushes it out. Strong or direct pressure on the pore tears the wall from the inside, and the result is inflammation, a new spot and a scar or a mark. That is why extraction is selective and limited in time."
+  },
+  "suits": [
+    "Oily or combination skin with blackheads and whiteheads",
+    "A congested nose, chin and forehead",
+    "Darker skin (types IV–VI on the [[Fitzpatrick scale]]) with care: a few, only what is ripe, with minimal pressure"
+  ],
+  "contra": {
+    "items": [
+      "An active herpes sore (cold sore on the lip): postpone until it has fully healed",
+      "Infected skin, an open wound or a rash you cannot identify: do not treat, and refer to a doctor",
+      "A mole or spot that has changed in shape, colour or size: do not touch it, and refer to a doctor",
+      "Red spots, spots with pus, lumps or [[cysts]]: never squeeze them",
+      "[[isotretinoin]] tablets (acne tablets) now or in the last six months: no extractions",
+      "Very sensitive skin, [[rosacea]] in a flare, or skin irritated by a recent treatment: no extractions",
+      "Sunburn: no extractions"
+    ],
+    "why": "<b>Why not on an inflamed spot:</b> squeezing pushes the inflammation deeper and spreads it sideways. It is the shortest route to a permanent scar.",
+    "adapt": [
+      "Blood-thinning medication: only a few extractions, because the skin bleeds and marks easily",
+      "Diabetes: only a few extractions, and careful antiseptic, because healing is slower",
+      "Darker skin: following the stricter column, because pressure leaves a mark ([[PIH]]) that lasts for months",
+      "Pregnancy and breastfeeding: allowed, following the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "Extractions are the most irritating step of the classic facial. Decide the group using the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), thin or sensitive skin, a tendency to marks after spots, pregnancy and breastfeeding, blood thinners.",
+      "m": "Fair to medium skin (Fitzpatrick I–III), oily or combination.",
+      "r": "Thick, oily skin with many blackheads that has already had extractions with no reaction."
+    },
+    "rows": [
+      [
+        "What to extract",
+        "Only ripe blackheads",
+        "Blackheads and whiteheads that come out easily",
+        "Blackheads and whiteheads"
+      ],
+      [
+        "Attempts per pore",
+        "One",
+        "Up to 2",
+        "Up to 2"
+      ],
+      [
+        "Pressure",
+        "Minimal",
+        "Gentle",
+        "Gentle to medium"
+      ],
+      [
+        "Total time",
+        "Up to 5 minutes",
+        "Up to 10 minutes",
+        "Up to 15 minutes"
+      ],
+      [
+        "Tool (comedone extractor loop)",
+        "None",
+        "Only if you have been trained, and gently",
+        "Only if you have been trained, and gently"
+      ],
+      [
+        "First treatment",
+        "A few, and check the reaction at the next visit",
+        "A few more",
+        "As needed, within the time limits"
+      ]
+    ],
+    "why": "<b>Why limit the time:</b> the longer extractions go on, the more redness builds up, even in pores you have not touched. Skincare companies and professional sources limit the total time to reduce redness."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the client arrives",
+        "Gloves, gauze, antiseptic, and tools that have had [[high-level disinfection]] and stay closed until use."
+      ],
+      [
+        "With the client",
+        "The skin is clean and softened (3.6, 3.7 or 3.8). The magnifying lamp is in position. Ask about blood thinners."
+      ]
+    ],
+    "why": "<b>Why high-level disinfection:</b> a tool that touches open skin can pass on infection. The hygiene specification this book follows (1.16) requires this level for tools like these."
+  },
+  "equipment": [
+    "Disposable gloves, several pairs",
+    "Clean gauze, plenty of it",
+    "Magnifying lamp",
+    "Skin antiseptic, gentle and without strong alcohol",
+    "A disinfected comedone extractor loop (only if you have been trained)",
+    "A sharps container (if you open milia with a lancet, 3.10)",
+    "Timer"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, forms and analysis",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. At the first treatment you complete the {{form:skin-assessment}} together. Ask in particular about: isotretinoin, blood thinners, diabetes, a tendency to marks after spots.",
+      "why": "<b>Why:</b> most problems happen because nobody asked. Medication, pregnancy and sensitivities change, so you ask at every visit, not only the first time.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Isotretinoin now or in the last six months, widespread inflamed acne or rosacea in a flare: no extractions."
+    },
+    {
+      "title": "Mapping what to extract",
+      "text": "Through the lamp, mark what is ripe: a clear blackhead, or a whitehead close to the surface. Mark red spots and lumps as \"do not touch\".",
+      "why": "<b>Why map first:</b> without a plan you start squeezing everything you see, which takes longer and causes more redness.",
+      "check": "You know what you are extracting and what you are leaving.",
+      "stop": "Most of what you see is inflamed: do not extract, and calm the skin."
+    },
+    {
+      "title": "Position and gauze-wrapped fingertips",
+      "text": "Gloves, and over them gauze wrapped around the tips of the index fingers. Stand on the opposite side to the area you are working on. Ask the client to breathe through her mouth.",
+      "why": "<b>Why gauze:</b> it stops slipping and keeps your nails off the skin. <b>Why the opposite side:</b> the angle is better and the pressure is spread evenly.",
+      "check": "The gauze is clean and snug around the finger.",
+      "stop": "The gauze is dirty or damp: change it."
+    },
+    {
+      "title": "Stretching and pressing from the sides",
+      "text": "Stretch the skin around the pore slightly. Place your fingers on both sides, not on the pore, and press gently downwards and then inwards. Turn your fingers to a different angle if needed.",
+      "why": "<b>Why from the sides:</b> the pressure needs to push the blockage up and out from below. Pressing directly on top closes the opening and pushes it inwards.",
+      "check": "The blockage comes out whole with gentle pressure.",
+      "stop": "Two attempts with no result (one in the stricter column): leave the pore alone."
+    },
+    {
+      "title": "Antiseptic as you go",
+      "text": "Wipe each area you have finished with gauze and antiseptic, and change the gauze between areas. If you use an extractor loop, wipe it with antiseptic between pores.",
+      "why": "<b>Why between areas:</b> gauze that moves from the chin to the nose carries bacteria from one area to another.",
+      "check": "Each area is cleaned with antiseptic once you have finished it.",
+      "stop": "A bleeding point: press with clean gauze until it stops, and record it."
+    },
+    {
+      "title": "Keeping to time",
+      "text": "Watch the timer. When the time in the column is up, stop, even if blockages remain.",
+      "why": "<b>Why stop:</b> what is left will come out at the next treatment, more easily. Many extractions at once end in days of redness and spots.",
+      "check": "You stopped on time.",
+      "stop": "The redness is spreading or the client is in pain: stop at once, even before the time is up."
+    },
+    {
+      "title": "Moving on to antiseptic and calming",
+      "text": "Change your gloves and move on to antiseptic and calming (3.11). After many extractions: a short massage or none, and not on the treated area.",
+      "why": "<b>Why no massage there:</b> the pores are open, and massage pushes oil and bacteria into them.",
+      "check": "You have moved on to calming with clean gloves."
+    },
+    {
+      "title": "Disinfecting tools",
+      "text": "An extractor loop and tools that touched the skin: cleaning and [[high-level disinfection]] following the specification. A tool that penetrated the skin or touched blood: sterilisation, and a single-use tool (a lancet) goes straight into the sharps container. Gauze and gloves go in the bin.",
+      "why": "<b>Why:</b> the hygiene specification sets the level of disinfection by what the tool did, to stop infection passing between clients.",
+      "check": "The tools are being disinfected, and the area is clean for the next client."
+    }
+  ],
+  "after": {
+    "items": [
+      "No make-up until the evening, and if she must, only light mineral make-up",
+      "Do not touch or squeeze at home",
+      "There may be a spot or two in the first few days ([[temporary flare-up]])",
+      "No sauna, swimming pool or home exfoliation for 48 hours",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why no squeezing at home:</b> squeezing at home without gloves and without softening is the most common cause of scars and marks after spots."
+  },
+  "doctor": "Refer to a doctor if you see: a mole or spot that has changed in colour, shape or size, or is bleeding. Painful lumps under the skin ([[cysts]]) or acne that is leaving scars. A rash, swelling or sore that has not settled within 48 hours of the treatment. Suspected infection: local heat, pus and pain that is getting worse. Widespread inflamed acne, or acne that is leaving scars or dark marks: refer to a dermatologist. Acne that has appeared suddenly in an adult woman, with irregular periods or excess hair: refer to a doctor.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "As part of a cleansing facial, every 3–6 weeks depending on the column."
+      ],
+      [
+        "Records you must keep",
+        "Areas, extraction time, the softening beforehand, and the skin's reaction. A before and after photo in the same lighting, only with written consent."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> if a mark appears two weeks later, you will know what was done in that area."
+  },
+  "tip": "The client will judge you by how her skin looks tomorrow, not by how much you extracted today. Clean, calm skin with a few blackheads left is far better than skin cleared of every blockage and covered in red marks.",
+  "glossary": [
+    [
+      "gauze-wrapped fingertips",
+      "Clean gauze wrapped around the fingertips over the glove. It stops slipping and keeps nails from pressing on the skin."
+    ],
+    [
+      "comedones",
+      "Blocked pores. A blackhead is an open blockage that has darkened as it oxidises in the air. A whitehead is a closed blockage under the skin."
+    ],
+    [
+      "cysts",
+      "Deep, painful lumps under the skin in severe acne. Do not squeeze them. They are for a dermatologist to treat."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "A strong prescription medicine for acne. The skin becomes thin, dry and easily injured, even months after stopping."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ],
+    [
+      "high-level disinfection",
+      "Strong disinfection required for tools that touch broken skin without penetrating it (such as tweezers and a comedone extractor loop). Product and time by the manufacturer's instructions."
+    ],
+    [
+      "temporary flare-up",
+      "A spot or two that comes up in the days after a cleanse or a new active ingredient. The blockage was already there, and the treatment only brought it out sooner."
+    ]
+  ],
+  "purpose": "To clear blockages from the pores without tearing the pore wall, without leaving a mark and without spreading bacteria.",
+  "sources": [
+    "DermNet: acne, comedones, milia and skin conditions that need referral",
+    "American Academy of Dermatology: caring for skin with acne, and why not to squeeze spots",
+    "A health-authority hygiene specification for beauty salons: disinfecting tools, single-use items and sharps waste",
+    "A national training curriculum for beauty therapists: the order of treatment and the practical exam",
+    "Published treatment guides from international professional skincare companies (structure and order of steps only, no wording copied)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "5–15 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Oily, combination; darker with care"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Within a cleansing facial"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Squeezing a red spot or one with pus",
+      "Do not touch it. Calm the skin, and refer if there are many."
+    ],
+    [
+      "Pressing directly on the pore",
+      "Press on both sides, downwards and inwards."
+    ],
+    [
+      "Persisting with a blackhead that will not come out",
+      "Two attempts, then leave it."
+    ],
+    [
+      "Carrying on until the skin is \"completely clear\"",
+      "Stop when the time in the column is up."
+    ],
+    [
+      "The same gauze for the whole face",
+      "Change the gauze between areas."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Now I am clearing the blockages. You will feel a little pressure. Breathe through your mouth, and if it hurts, tell me and I will stop.\""
+    ],
+    [
+      "During",
+      "\"I am leaving this one for next time. If I persist, it will leave a mark.\""
+    ],
+    [
+      "After",
+      "\"At home, no squeezing, even if you see something. Save it for me for the next treatment.\""
+    ]
+  ]
+}

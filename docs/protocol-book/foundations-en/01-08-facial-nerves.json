@@ -1,0 +1,78 @@
+{
+  "id": "01-08-facial-nerves",
+  "chapter": 1,
+  "chapterTitle": "Professional foundations",
+  "group": "Inside the face",
+  "number": "1.8",
+  "lang": "en-GB",
+  "title": "The nerves of the face in plain language",
+  "subtitle": "The face has two main nerves: one that feels and one that moves. When you understand what each one does, you understand why certain points are especially sensitive, and what to do when a client mentions numbness or one side that has dropped.",
+  "intro": "The [[trigeminal nerve]] is responsible for sensation in the skin of the face: touch, heat, pain. It also works the chewing muscles. The [[facial nerve]] is responsible for movement: it works all the muscles of expression (see 1.5), and also helps with taste and saliva. One nerve feels, the other moves. Both leave the skull separately on each side of the face.",
+  "sections": [
+    {
+      "title": "The trigeminal nerve: where sensation comes out",
+      "items": [
+        "The sensory branches leave the bone through small holes. Three of them are close to the skin:",
+        "Above the eye, in the middle of the brow bone: sensation for the forehead.",
+        "Below the eye, on the upper cheekbone: sensation for the nose, the upper lip and the cheek.",
+        "On the lower jaw, below the front teeth at the side: sensation for the chin.",
+        "Pressing on these points feels stronger than on the rest of the face. Press there slowly and gently, and ask using the scale (see 1.2)."
+      ],
+      "why": "<b>Why you need to know:</b> when a client jumps as you press a certain point, it is usually not a tight muscle. It is a nerve close to the surface of the skin, and you do not go deeper there."
+    },
+    {
+      "title": "The facial nerve: what moves the expression",
+      "items": [
+        "The facial nerve comes out behind the ear and branches forwards to all the muscles of expression, from the forehead to the neck.",
+        "Microcurrent devices work on these muscles through the skin, with a very weak current. Use them only following the manufacturer and your training. See protocol 9.9.",
+        "Ordinary massage does not harm this nerve. It is protected beneath the tissues."
+      ],
+      "why": "<b>Why:</b> understanding what drives the muscle helps you explain to the client what microcurrent does and does not do. It works on the muscles, it does not \"fill\" lines."
+    },
+    {
+      "title": "When to stop and refer",
+      "items": [
+        "One side of the face has suddenly dropped, a crooked smile, an eye that will not close: stop and call 999 straight away. This can be a stroke.",
+        "New numbness or a different feeling on one side of the face, which was not there before: refer to a doctor before the treatment.",
+        "A client with severe nerve pain in the face: light touch can set off an attack of pain. Ask her what triggers the pain and avoid the area.",
+        "Painful blisters in a band on one side of the face or forehead: do not treat, and refer to a doctor the same day, or tell her to call NHS 111."
+      ],
+      "why": "<b>Why so fast:</b> in a stroke, time decides how much damage remains. Do not wait for the end of the treatment, and do not wait for it to \"pass\"."
+    },
+    {
+      "title": "Reduced sensation and devices",
+      "items": [
+        "An area with reduced sensation, for example after facial surgery or with diabetes, does not feel heat and pressure as it should.",
+        "There you do not use a device that heats, and you do not rely on the sensation scale. See 1.14.",
+        "Write areas with altered sensation on the client's record card, so that you know at the next treatment too."
+      ],
+      "why": "<b>Why:</b> pain is the skin's alarm system. Without sensation, a burn can happen without the client feeling it, and without you knowing."
+    }
+  ],
+  "glossary": [
+    [
+      "trigeminal nerve",
+      "The sensory nerve of the face. It carries touch, heat and pain, and works the chewing muscles. Also called the fifth cranial nerve."
+    ],
+    [
+      "facial nerve",
+      "The movement nerve of the face. It works the muscles of expression, and plays a part in taste and saliva. Also called the seventh cranial nerve."
+    ],
+    [
+      "numbness",
+      "A feeling of the skin going to sleep, tingling or loss of feeling. When it is new and on one side, refer for a check."
+    ],
+    [
+      "stroke",
+      "A sudden interruption of the blood supply to the brain. An early sign: one side of the face drops. Call for help straight away."
+    ]
+  ],
+  "sources": [
+    "OpenStax Anatomy & Physiology 2e textbook, section 13.4: the trigeminal nerve (facial sensation and chewing) and the facial nerve (muscles of expression, taste, saliva)",
+    "OpenStax Anatomy & Physiology 2e textbook, section 7.2: the openings above the eye, below the eye and in the jaw through which the sensory nerves pass to the forehead, cheek and chin",
+    "The research file on facials: reduced sensation (diabetes) as a contraindication to devices",
+    "Signs of a stroke in the face, facial nerve pain, blisters in a band (shingles) and the path of the facial nerve behind the ear: general medical knowledge, with no source opened. Needs professional checking"
+  ],
+  "status": "draft-unverified",
+  "reviewed": null
+}

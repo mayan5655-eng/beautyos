@@ -1,0 +1,21 @@
+<svg viewBox="0 0 340 170"><defs><marker id="ar2" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1F3A30"/></marker><linearGradient id="skn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6E2D9"/><stop offset="1" stop-color="#EBCFC3"/></linearGradient></defs>
+<path d="M10 120 C60 116 110 118 170 118 C230 118 280 116 330 120 V164 H10Z" fill="url(#skn)" stroke="#2B4A3E" stroke-width="1.3"/>
+<path d="M10 136 C80 133 260 133 330 136" fill="none" stroke="#2B4A3E" stroke-width=".7" opacity=".4"/>
+<!-- stretching fingers (right side) -->
+<g fill="#F3DCD2" stroke="#2B4A3E" stroke-width="1.2">
+<rect x="34" y="78" width="20" height="44" rx="10"/><rect x="60" y="74" width="20" height="48" rx="10"/>
+</g>
+<path d="M58 58 L22 58" fill="none" stroke="#1F3A30" stroke-width="1.6" marker-end="url(#ar2)"/>
+<!-- handpiece -->
+<g transform="translate(85,0) rotate(-22 120 90)">
+<rect x="104" y="18" width="32" height="84" rx="13" fill="#DCE4D5" stroke="#2B4A3E" stroke-width="1.3"/>
+<rect x="110" y="100" width="20" height="16" rx="5" fill="#fff" stroke="#2B4A3E" stroke-width="1.2"/>
+<path d="M112 112 h16" stroke="#9fb3a8" stroke-width="3" stroke-dasharray="1.5 1.5"/>
+<path d="M120 18 V2" stroke="#2B4A3E" stroke-width="2"/>
+</g>
+<path d="M240 112 L300 112" fill="none" stroke="#1F3A30" stroke-width="1.8" marker-end="url(#ar2)"/>
+<g font-family="Heebo" fill="#1F3A30" font-size="11.5" font-weight="600">
+<text x="70" y="22" text-anchor="middle">One hand stretches</text><text x="70" y="36" text-anchor="middle" font-weight="400" font-size="10.5">the skin the other way</text>
+<text x="170" y="155" text-anchor="middle">Diamond head flat and fully on the skin</text>
+<text x="270" y="102" text-anchor="middle" font-weight="400" font-size="10.5">One continuous pass</text>
+</g></svg>

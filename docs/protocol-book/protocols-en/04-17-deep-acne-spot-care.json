@@ -1,0 +1,270 @@
+{
+  "id": "04-17-deep-acne-spot-care",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.17",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Spot care for deep acne",
+  "subtitle": "A client with deep, painful spots. No squeezing, no heat and no piercing. Spot products and cooling on the spots, and severe acne with lumps is referred to a dermatologist.",
+  "tags": [
+    "Depth: skin surface only",
+    "40 minutes",
+    "Oily and combination skin",
+    "Alongside medical treatment"
+  ],
+  "purpose": "To ease pain and swelling in deep spots without causing scars, and to make sure severe acne reaches a dermatologist.",
+  "glance": [
+    [
+      "Time",
+      "40 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Oily and combination, not sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation"
+    ],
+    [
+      "Frequency",
+      "Every 2–3 weeks"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "what": {
+    "text": "In deep acne there are large, painful spots that sit under the skin, and sometimes [[nodules]] and [[cysts]]. These do not open to the surface, and squeezing them tears the tissue from the inside and leaves a scar. Acne like this is first of all a matter for a dermatologist. Your role is limited: a gentle cleanse, cooling, a spot product on the skin surface over the spot, and calming the rest of the face.",
+    "why": "<b>Why spot treatment only:</b> products such as sulphur and azelaic acid work on the surface, reduce bacteria and calm. They do not reach the depth of the lesion, but they do not injure. Anything that penetrates or presses is already outside cosmetic treatment."
+  },
+  "suits": [
+    "A few large, red spots that hurt when touched",
+    "A client already being treated by a dermatologist who wants gentle support",
+    "A client who comes in with a deep spot before an event",
+    "A client who tends to squeeze deep spots and needs an alternative"
+  ],
+  "contra": {
+    "items": [
+      "Many lumps, scars forming or acne that is spreading: do not treat the face, and refer to a dermatologist",
+      "Acne with a fever, joint pain or weakness: refer to a doctor urgently, or tell her to call NHS 111",
+      "Suspected infection (spreading swelling, local heat, pus and pain that is getting worse): refer to a doctor",
+      "An active herpes sore: postpone",
+      "Allergy to sulphur or to the spot product: do not use it"
+    ],
+    "why": "<b>Why:</b> acne with lumps leaves permanent scars. Only medical treatment stops it, and every week of delay can add a scar.",
+    "adapt": [
+      "Pregnancy and breastfeeding: only after a conversation, and cooling and calming only. No spot product: no salicylic acid, no azelaic acid and no sulphur",
+      "Isotretinoin tablets for acne now or in the last six months, or a prescription cream or gel: only the cooling and calming are allowed, with no additional spot product",
+      "Darker skin (Fitzpatrick IV–VI): the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group using the [[Fitzpatrick scale]] and how many deep spots there are. If there are more than a few, it is already a referral. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), old marks from spots, pregnancy and breastfeeding, first treatment.",
+      "m": "Fitzpatrick I–III, a few deep spots.",
+      "r": "Oily, thick skin that has already had this treatment with no reaction."
+    },
+    "rows": [
+      [
+        "Warmth",
+        "None",
+        "None",
+        "None"
+      ],
+      [
+        "Squeezing or piercing",
+        "Not allowed",
+        "Not allowed",
+        "Not allowed"
+      ],
+      [
+        "Spot product",
+        "Azelaic acid. In pregnancy and breastfeeding: no spot product",
+        "Sulphur or azelaic acid",
+        "Sulphur, azelaic acid, or a cosmetic salicylic spot product"
+      ],
+      [
+        "Time on the spot",
+        "The manufacturer's shortest",
+        "As the manufacturer directs",
+        "As the manufacturer directs"
+      ],
+      [
+        "Extracting blockages in other areas",
+        "None",
+        "Ripe blockages only, away from the spots",
+        "Ripe blockages only, away from the spots"
+      ],
+      [
+        "Interval",
+        "3 weeks",
+        "2–3 weeks",
+        "2 weeks"
+      ]
+    ],
+    "why": "<b>Why no squeezing or piercing in any column:</b> a deep spot that is squeezed or pierced tears inwards. The result is a sunken scar, and on darker skin also a mark ([[PIH]]) for months."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask whether she is seeing a dermatologist and what she has been prescribed. Ask her not to squeeze or heat the spots."
+      ],
+      [
+        "Before you start",
+        "The consultation form. Count the deep spots and ask how long they have been there and whether they have left scars."
+      ]
+    ],
+    "why": "<b>Why count:</b> one deep spot is a spot treatment. Many spots like this are a referral."
+  },
+  "equipment": [
+    "Gentle fragrance-free cleanser",
+    "Cold compresses, cooling tools (optional)",
+    "Gentle skin antiseptic",
+    "Sulphur, azelaic acid or cosmetic salicylic gel for spot use, single-use cotton buds",
+    "Calming gel mask",
+    "Light moisturising gel, mineral sunscreen, hydrocolloid spot patches",
+    "Referral letter sheet"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Check and decision",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}, and you complete the {{form:skin-assessment}}. Mark each deep spot on the face diagram. Check with gentle touch for hard lumps.",
+      "why": "<b>Why the decision is made here:</b> the first question is not how to treat, but whether this is a cosmetic treatment at all. Many lumps or scars mean a doctor.",
+      "check": "A few deep spots, with no infection and no fever.",
+      "stop": "Many lumps, scars, fever or infection: do not treat the face, and refer to a doctor."
+    },
+    {
+      "title": "Gentle cleansing",
+      "text": "Fragrance-free cleanser, with pressing movements. Do not touch the spots directly.",
+      "why": "<b>Why:</b> friction on a deep spot increases pain and inflammation.",
+      "check": "The skin is clean and the spots have not opened."
+    },
+    {
+      "title": "Antiseptic and cooling",
+      "text": "A gentle skin antiseptic, then a cold compress on each spot in short rounds.",
+      "why": "<b>Why cold:</b> it reduces swelling and pain in the deep spot. Heat does the opposite and increases the inflammation.",
+      "check": "The swelling and pain are going down.",
+      "stop": "The skin turns white or hurts from the cold: stop."
+    },
+    {
+      "title": "Spot product",
+      "text": "With a new cotton bud for each spot, a small dot of the product from the table on the skin surface over the spot. Leave it on for the manufacturer's time, or do not remove it at all if it is a product meant to stay on the skin.",
+      "why": "<b>Why a new cotton bud for each spot:</b> this way you do not carry bacteria from spot to spot or contaminate the jar.",
+      "check": "The product is only on the spots.",
+      "stop": "Burning or itching: wipe the product off."
+    },
+    {
+      "title": "Calming the rest of the face",
+      "text": "A calming gel mask over the whole face. In the standard and less strict columns, before the mask you can extract ripe blockages in areas away from the spots, with clean gauze, then apply antiseptic.",
+      "why": "<b>Why away from the spots:</b> pressure near a deep spot pushes the inflammation sideways.",
+      "check": "The mask touches the spots without pressure.",
+      "stop": "Stinging: remove it."
+    },
+    {
+      "title": "Finish, patch and letter",
+      "text": "Light moisturising gel, mineral sunscreen, and a clear spot patch (hydrocolloid patch) on a spot she tends to touch. If she is not seeing a dermatologist: a short referral letter with what you saw.",
+      "why": "<b>Why the letter:</b> deep acne gets worse without medical treatment. The letter is the most useful thing she will take away from the treatment.",
+      "check": "She knows she must not squeeze, and knows where to go."
+    }
+  ],
+  "after": {
+    "items": [
+      "Do not squeeze or pierce, not even with a pin or needle",
+      "A cold compress for a few minutes, several times a day",
+      "A spot product in the evening, only on the spot",
+      "A patch at night so she does not touch it",
+      "Book an appointment with a dermatologist"
+    ],
+    "why": "<b>Why no piercing at home:</b> piercing a deep spot at home pushes bacteria deep in and leaves a scar."
+  },
+  "doctor": "Acne with deep lumps ([[cysts]], [[nodules]]), scars forming, or acne that is not improving: refer to a dermatologist with a letter. Acne with a fever, joint pain or weakness: refer urgently (her GP, or NHS 111). Suspected infection (spreading swelling, local heat, pus, pain that is getting worse): refer to a doctor the same day, or NHS 111.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "As needed, every 2–3 weeks, and always alongside the referral. When the acne is under control, move to 4.2 or 4.20."
+      ],
+      [
+        "Records you must keep",
+        "The number of deep spots and where they are, whether a doctor was recommended and a letter given, what was applied and how the skin reacted."
+      ]
+    ],
+    "why": "<b>Why record the referral:</b> if scars remain, there is a record that you recommended a doctor in time."
+  },
+  "tip": "Most clients with a deep spot have already tried to squeeze it at home. Do not tell her off. Show her in the mirror that the spot has not opened because it is under the skin, and that every squeeze pushes it deeper. Once she understands where it sits, she stops.",
+  "glossary": [
+    [
+      "nodules",
+      "Hard, painful lumps deep under the skin in severe acne. They do not open to the surface."
+    ],
+    [
+      "cysts",
+      "Softer, filled, deep lumps in severe acne. They leave scars. They are for a dermatologist to treat."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after inflammation or squeezing."
+    ]
+  ],
+  "mistakes": [
+    [
+      "Piercing a deep spot to release it",
+      "Do not pierce. Cooling, a spot product and a referral."
+    ],
+    [
+      "Heating to bring it to a head",
+      "Heat increases the deep inflammation."
+    ],
+    [
+      "Treating acne with many lumps as if it were cosmetic",
+      "Refer to a dermatologist."
+    ],
+    [
+      "The same cotton bud for several spots",
+      "A new cotton bud for each spot."
+    ],
+    [
+      "Skipping the letter because she said she would go",
+      "Give a letter in every case."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This spot sits deep, it will not open to the surface. I will not squeeze it, because that is what leaves scars.\""
+    ],
+    [
+      "During",
+      "\"The cold will bring down the pain and swelling. Then I will put on a small dot of a calming product.\""
+    ],
+    [
+      "After",
+      "\"Spots like these need a dermatologist. I have written you a letter. Until then, cold, a patch at night, and hands away.\""
+    ]
+  ],
+  "sources": [
+    "DermNet: acne, nodules, cysts and when to refer",
+    "American Academy of Dermatology (AAD): do not squeeze or pierce lesions",
+    "Acne protocol from a skincare company (Israel): spot treatment with cotton wool (background research, no wording copied)"
+  ],
+  "reviewed": null
+}

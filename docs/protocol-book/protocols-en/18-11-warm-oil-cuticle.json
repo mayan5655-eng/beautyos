@@ -1,0 +1,296 @@
+{
+  "id": "18-11-warm-oil-cuticle",
+  "chapter": 18,
+  "chapterTitle": "Manicure",
+  "number": "18.11",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Warm oil treatment for the cuticle skin",
+  "subtitle": "Dry, cracked, ragged skin around the nail: soak in warm oil and nourish instead of cutting. With daily oil at home the skin gradually becomes more flexible.",
+  "tags": [
+    "Depth: skin surface only",
+    "20 minutes",
+    "All skin types",
+    "Every 1–2 weeks at first"
+  ],
+  "what": {
+    "text": "Instead of cutting dry, ragged skin, soak the fingertips in warm oil in a single portion, massage it into the [[nail fold]] and the [[cuticle]], and gently push back only what has softened.",
+    "why": "<b>Why it works:</b> dry skin is hard and tears, and every tear invites more cutting. Oil gives it back its flexibility, and flexible skin does not crack. Cutting, on the other hand, leaves a hard edge that tears again."
+  },
+  "suits": [
+    "Dry, ragged skin around the nail, with small tears",
+    "A client who is used to cutting her skin and wants to stop",
+    "Winter, air conditioning, or working with water and chemicals",
+    "An add-on to a manicure (18.1), or a treatment on its own between manicures"
+  ],
+  "contra": {
+    "items": [
+      "Inflammation of the nail fold (red, hot, swollen, painful, perhaps pus): do not treat the finger, and refer her to her GP the same day (see 18.21)",
+      "A cut, open wound or bleeding crack on the fingers: do not work on the area until it has closed",
+      "A wart on the finger or next to the nail: work around it and refer her (see 18.24)",
+      "Small, painful blisters on the fingertip: do not touch, and refer her to her GP",
+      "A known allergy to an oil or to nuts: check the ingredients list first",
+      "A thick, yellow or grey, crumbling nail: no coating, separate tools, and refer her (see 18.19)"
+    ],
+    "why": "<b>Why:</b> the cuticle and the nail fold are the seal that stops water and bacteria reaching the root of the nail. When the seal is injured or infected, manicure tools carry bacteria, fungi and warts from finger to finger and from client to client.",
+    "adapt": [
+      "Diabetes or weak sensation in the fingers: oil at room temperature only, no warming",
+      "Pregnancy and breastfeeding: fine, an unscented oil with no essential oils",
+      "Eczema on the hands: only on calm skin, a plain oil with no fragrance (see 18.23)"
+    ]
+  },
+  "adjust": {
+    "intro": "A manicure looks simple, but the nail fold is easily injured. Before anything else, decide which group the client belongs to by the [[Fitzpatrick scale]], the form and what you see when you check her hands. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Diabetes or weak sensation, eczema, very cracked skin, darker skin (Fitzpatrick IV–VI), pregnancy and breastfeeding.",
+      "m": "Dry, ragged skin with no wounds.",
+      "r": "Thick, dry skin, a regular client with no reaction to oil."
+    },
+    "rows": [
+      [
+        "Oil temperature",
+        "At room temperature",
+        "Warm, after a test on the wrist",
+        "Warm, after a test on the wrist"
+      ],
+      [
+        "Soaking time",
+        "Short",
+        "A few minutes",
+        "A few minutes"
+      ],
+      [
+        "Work on the cuticle",
+        "None, massage only",
+        "A soft push with an orange stick",
+        "A push with an orange stick and gentle lifting"
+      ],
+      [
+        "Nippers",
+        "None",
+        "Only a piece of skin that is fully detached",
+        "Only detached skin"
+      ],
+      [
+        "Type of oil",
+        "Plain, unscented",
+        "Her choice",
+        "Her choice"
+      ],
+      [
+        "Gap at first",
+        "Every week",
+        "Every 1–2 weeks",
+        "Every two weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> with diabetes or weak sensation the client does not always feel heat, so the oil is not warmed. With eczema a small injury sets off a flare. On darker skin a scratch next to the nail can leave a dark mark ([[PIH]]). Very cracked skin softens gradually, so the visits are closer together at first. In pregnancy and breastfeeding choose a plain, unscented oil."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask about nut allergy, because some care oils are made from nuts."
+      ],
+      [
+        "Before you start",
+        "Warm the oil following the heater's instructions, and pour a single portion into a small bowl."
+      ]
+    ],
+    "why": "<b>Why a single portion:</b> oil that fingers have been dipped in does not go back into the bottle. Under the hygiene specification this book follows (1.16), a product that has been poured out does not go back into its original container."
+  },
+  "equipment": [
+    "A small single-use or disinfected bowl for each client",
+    "Cuticle oil or a plain plant oil",
+    "An oil warmer following the manufacturer, or a bowl inside warm water",
+    "New orange sticks",
+    "Pads and a clean towel",
+    "Nippers after high-level disinfection"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask her to rest her hands on the towel, backs of the hands up, and check every finger in good light: the nail folds, the colour of the plate, thickness, lifting, wounds and warts.",
+      "why": "<b>Why:</b> the nail form asks about gel allergy, fungus, diabetes and wet work. Every answer changes the treatment, and a close check picks up what the client has not noticed.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "You see a red, swollen fold, a thick crumbling nail, a wart or a wound: stop and move to the right protocol in this chapter."
+    },
+    {
+      "title": "Preparing the station and hygiene",
+      "text": "Disinfect the work surface and lay out a clean towel and disposable paper. Wash your hands, and the client washes her hands at the basin. Metal tools come out of a closed container after [[high-level disinfection]]. Open a sterile pouch in front of the client and show her the date. A new file, buffer and orange stick.",
+      "why": "<b>Why:</b> under the hygiene specification this book follows (1.16), files, buffers and orange sticks are single-use, and nippers and scissors go through high-level disinfection between clients. That way fungi, warts and blood-borne viruses do not pass from client to client. The full detail is in 1.16.",
+      "check": "The surface is clean, the tools are ready within reach, and the single-use items are new.",
+      "stop": "A sterile pouch that is open, torn or undated, or whose indicator has not changed colour: do not use it."
+    },
+    {
+      "title": "Heat test",
+      "text": "A drop of oil on the inside of your own wrist. If it feels pleasant to you, a drop on the client's wrist, and ask her.",
+      "why": "<b>Why:</b> oil heats up faster than water and can be hotter than it looks, and on cracked skin it feels hotter still.",
+      "check": "You both feel a pleasant warmth.",
+      "stop": "Too hot: wait for it to cool."
+    },
+    {
+      "title": "Soaking in oil",
+      "text": "The client dips the fingertips of one hand into the bowl for a few minutes. Meanwhile, massage the other hand.",
+      "why": "<b>Why soak:</b> the oil gets into the small cracks and softens the hard edge.",
+      "check": "The skin around the nail is soft and shiny."
+    },
+    {
+      "title": "Massaging into the fold",
+      "text": "With your thumb, small circles on each nail fold, and along the sides. Another drop if the skin absorbs it quickly.",
+      "why": "<b>Why massage:</b> massage warms the skin and works the oil into it instead of leaving it on top.",
+      "check": "Every fold is flexible and soft to the touch."
+    },
+    {
+      "title": "A soft push",
+      "text": "A flat orange stick: gently push back only what moves easily. Skin that does not move is left for next time.",
+      "why": "<b>Why not insist:</b> the aim is to soften gradually. Skin that is pushed by force tears.",
+      "check": "The fold is tidier, with no new tear at all."
+    },
+    {
+      "title": "Torn, hanging skin",
+      "text": "A piece of skin that is already fully detached: one small cut with the [[cuticle nippers]], blades parallel to the skin. Everything else stays.",
+      "why": "<b>Why only detached skin:</b> torn skin that catches on clothes will tear deeper, but cutting skin that is still attached opens a wound.",
+      "check": "No hanging pieces, and the edge is smooth."
+    },
+    {
+      "title": "Wiping and finishing",
+      "text": "Wipe the excess oil off the plate with a pad. If polish follows, clean the plate with remover.",
+      "why": "<b>Why:</b> oil on the plate stops polish from sticking.",
+      "check": "The skin is soft, the plate is clean."
+    },
+    {
+      "title": "After the client: tools and station",
+      "text": "Metal tools go into a container marked \"used\". Clean them with water, soap and a brush, rinse, dry with disposable paper, and pass them on for [[high-level disinfection]] following the hygiene specification (1.16). A tool that has had blood on it goes for [[sterilisation]] or in the bin. File, buffer and orange stick in the bin. Disinfect the surface and the bowl.",
+      "why": "<b>Why clean first:</b> disinfectant does not get through skin residue and dirt. A tool that has not been cleaned is not really disinfected, even if it sat in the container.",
+      "check": "The tools are in a closed, clean container, the sterilisation log is up to date if tools were sterilised, and the station is ready for the next client."
+    }
+  ],
+  "after": {
+    "items": [
+      "Cuticle oil twice a day, in the morning and before bed",
+      "Do not bite or pull off skin. Trim a hanging piece with clean clippers",
+      "Gloves for washing up and cleaning",
+      "A return visit in 1–2 weeks"
+    ],
+    "why": "<b>Why:</b> the change comes from the daily oil at home. The treatment at the station starts it, but does not replace it."
+  },
+  "doctor": "Refer her to her GP if you see: a red, hot, swollen and painful nail fold (the same day, or NHS 111 if she cannot be seen that day). Painful blisters on the fingertip. A thick, yellow or crumbling nail, or a nail that lifts for no clear reason. A new dark band in the nail, or a mark on the skin of the hand that has changed. A wound or redness that does not pass within 48 hours of the treatment.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "At first every 1–2 weeks, until the skin is flexible. After that as part of every manicure."
+      ],
+      [
+        "Records you must keep",
+        "The state of the folds at every visit (tears, dryness, thickness), the oil you used, and whether the client oils at home."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> that way you see the change from visit to visit, and the client sees the difference and keeps going."
+  },
+  "tip": "Give the client a small bottle of oil for her bag, not only for home. Most of the dryness happens during working hours, and the oil in her bag is the one she will actually use.",
+  "glossary": [
+    [
+      "nail fold",
+      "The live skin that covers the base of the nail and its sides. It is the seal that protects the nail matrix, and you do not cut it."
+    ],
+    [
+      "cuticle",
+      "A thin, clear layer of dead skin that sticks to the nail plate near the base. This is what you lift and remove gently."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury more easily leaves a dark mark."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after an injury to the skin or irritation. Common on darker skin and can last for months."
+    ],
+    [
+      "high-level disinfection",
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as nippers and scissors. Clean the tool before you disinfect it."
+    ],
+    [
+      "cuticle nippers",
+      "Small, sharp nippers for trimming dead skin that is already detached. Not for cutting live skin."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria, viruses and spores, in an autoclave or a dry heat oven. Required for every tool that has penetrated the skin or had blood on it."
+    ]
+  ],
+  "purpose": "To soften dry, ragged skin around the nail with oil, instead of cutting it.",
+  "sources": [
+    "Ministry of Health uniform specification for item 1.4a (Israel; non-medical body treatments, manicure and pedicure): hygiene, disinfection and sterilisation",
+    "Business Licensing Regulations (proper sanitary conditions for non-medical businesses treating the human body) (Israel, 1992)",
+    "DermNet: paronychia, acute and chronic",
+    "Gel polish and manicure equipment manufacturers' guidance (background research, no wording copied): do not cut live skin, work according to the manufacturer",
+    "General professional knowledge of manicure technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "20 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Fine, unscented oil"
+    ],
+    [
+      "Frequency",
+      "Every 1–2 weeks at first"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Cutting off the whole hard edge",
+      "Soften with oil. Cut only a piece that is fully detached."
+    ],
+    [
+      "Pouring oil back into the bottle",
+      "A single portion in a small bowl, and what is left is thrown away."
+    ],
+    [
+      "Warm oil without a test",
+      "Your wrist, then the client's."
+    ],
+    [
+      "Polish over an oily plate",
+      "Clean the plate with remover before polish."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Today we will not cut the skin. We will soften it with oil, and that is what will help it stop tearing.\""
+    ],
+    [
+      "During",
+      "\"The oil is warm. If it feels hot, take your fingers out.\""
+    ],
+    [
+      "After",
+      "\"Oil twice a day, once of them at work. We will check together at the next visit how the skin is responding.\""
+    ]
+  ]
+}

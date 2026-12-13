@@ -1,0 +1,183 @@
+{
+  "id": "02-07-pigment-prone-priming",
+  "chapter": 2,
+  "chapterTitle": "Consultation and skin analysis",
+  "number": "2.7",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Preparing skin prone to marks before a peel or brightening",
+  "subtitle": "Darker skin, or skin that leaves a mark after every spot: weeks of preparation at home, calming and protection, before you start a peel or a brightening plan.",
+  "tags": [
+    "Home preparation plan",
+    "30 minutes + 4 weeks",
+    "Darker skin and skin prone to marks",
+    "Before every course"
+  ],
+  "what": {
+    "text": "An extended preparation plan for skin prone to marks: darker skin (Fitzpatrick IV–VI), or skin of any tone that has been left with a mark after a spot, a burn or a treatment. For several weeks the client protects her skin from sun and light, calms any irritation, and uses gentle brightening products. You start a peel only when the skin is calm. This follows on from 2.6, with the emphasis on preventing [[PIH]].",
+    "why": "<b>Why it works:</b> in darker skin the cells that make colour ([[melanocytes]]) are active and respond to any irritation by overproducing colour. Preparation calms them in advance. When the skin arrives at the peel calm and protected, the acid irritates it less, and the risk of a new mark drops."
+  },
+  "suits": [
+    "Darker skin (Fitzpatrick IV–VI) before any peel or brightening plan",
+    "Skin of any tone that has been left with marks after spots or treatments",
+    "A client with marks left after acne who wants to brighten them",
+    "A client who was left with a mark by a previous treatment elsewhere"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no preparation for a peel or brightening. Postpone until after breastfeeding, and in the meantime only sun protection and a gentle classic facial (3.1)",
+      "A suspicious mark, or one that grows or changes: refer to a doctor before any preparation",
+      "Isotretinoin now or in the last six months: do not plan a peel",
+      "Active irritation, sunburn or eczema on the face: calm it first; preparation starts when the skin is calm"
+    ],
+    "why": "<b>Why:</b> in pregnancy the skin is more prone to marks than ever, and acids are postponed. A suspicious mark is not brightened; it is referred. And irritated skin that starts preparation only gets more irritation.",
+    "adapt": [
+      "Suspected melasma: a diagnosis by a dermatologist first (2.3). Preparation only gentle, with no heat and no strong acids",
+      "Sensitive skin or rosacea: no acid at home, only calming, moisture and sun protection",
+      "Prescription retinoids: do not stop them without asking the prescribing doctor. If she carries on with them, do not peel"
+    ]
+  },
+  "adjust": {
+    "intro": "In this protocol most clients are in the stricter column, because this is exactly the group it is for. The other columns are for fairer skin that has been left with a mark only once. Use the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), marks from several causes, a mark after a previous treatment, suspected melasma, sensitive skin.",
+      "m": "Medium skin (Fitzpatrick III) with marks left after spots.",
+      "r": "Fair skin (Fitzpatrick I–II) that has been left with a mark once, after a single spot."
+    },
+    "rows": [
+      ["Length of preparation", "At least 4 weeks", "2–4 weeks", "Two weeks"],
+      ["Sun protection", "Tinted SPF 50, every morning and reapplied, a hat and shade", "SPF 50 every morning and reapplied", "SPF 50 every morning"],
+      ["Brightening products at home", "Gentle only, one at a time", "Gentle, up to two", "Gentle"],
+      ["Acid at home", "Only if the skin is completely calm, low concentration, a few evenings", "Low concentration, a few evenings a week", "Low concentration"],
+      ["Stopping retinoids before a peel", "Two weeks", "5–7 days", "5–7 days"],
+      ["Heat during treatments", "No steam and no hot towels", "No steam", "A little, and briefly"],
+      ["The first peel", "Mandelic or lactic, one layer, the shortest time", "One layer, the shortest time", "One layer, the shortest time"]
+    ],
+    "why": "<b>Why:</b> any irritation, heat or sun stimulates the cells that make colour. On darker skin the mark that forms is darker and lasts longer. So the preparation is long, the acids are gentle, and heat is not allowed."
+  },
+  "prep": {
+    "cards": [
+      ["When booking", "Ask her to bring all her products and her sunscreen, and to tell you which treatments have left her with a mark."],
+      ["Before you start", "The {{form:general}} and the {{form:peel}} filled in, and fill in the {{form:skin-assessment}} together."]
+    ],
+    "why": "<b>Why ask what left a mark:</b> this is the most important information. If waxing, a spot or a previous peel left a mark, this skin will react to your treatment too."
+  },
+  "equipment": [
+    "Magnifying lamp, face chart and a camera in a fixed position",
+    "Tinted SPF 50 sunscreen, as an example and for demonstration",
+    "A list of gentle brightening ingredients (niacinamide, azelaic acid, vitamin C, arbutin, tranexamic acid)",
+    "The product planned for the peel, for a patch test",
+    "A printed preparation plan sheet, week by week"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "photo-consent"
+  ],
+  "steps": [
+    {
+      "title": "Conversation: what has left a mark",
+      "text": "Ask which spots, treatments, waxing or burns have left a mark, and how long it took to fade. Check the {{form:general}} for pregnancy, the pill and medicines that make the skin sensitive to the sun.",
+      "why": "<b>Why:</b> the skin's history is the best predictor. Skin that was left with a mark after waxing will be left with one after a peel it was not prepared for.",
+      "check": "There is a list of what has left a mark and in which area.",
+      "stop": "Pregnancy or breastfeeding: no preparation. Give sun protection only and offer a classic facial."
+    },
+    {
+      "title": "Mapping and photos",
+      "text": "Cleanse gently, map the marks by area and photograph them, only after a signed {{form:photo-consent}}, in the same lighting that will be used for the whole course. Fill in the {{form:skin-assessment}}.",
+      "why": "<b>Why now:</b> you will compare at the end of the preparation. Sometimes the marks fade during the preparation itself, just from protection and the irritation stopping.",
+      "check": "Every mark is marked and photographed.",
+      "stop": "A suspicious mark, or suspected melasma without a diagnosis: go to 2.3."
+    },
+    {
+      "title": "Choosing a routine",
+      "text": "Build a short routine: a gentle cleanser, a moisturiser that strengthens the [[skin barrier]], tinted SPF 50 in the morning. Add gentle brightening products according to the table, one at a time. A gentle acid at a low concentration only according to the table, and in the stricter column only when the skin is completely calm.",
+      "why": "<b>Why short:</b> every extra product is another chance of irritation. On this skin irritation costs a mark. A few good products, every day.",
+      "check": "A routine of 3–4 products, written on the sheet.",
+      "stop": "She already applies several active ingredients: simplify first, and only then add."
+    },
+    {
+      "title": "Sun protection lesson",
+      "text": "Show how much sunscreen to apply and how, and explain: every morning, all year, and reapplied on a day outdoors. A tinted sunscreen also protects against visible light. A hat and shade during the strongest hours.",
+      "why": "<b>Why tinted:</b> visible light too, not only UV radiation, darkens marks on darker skin. The pigment in a tinted sunscreen blocks some of it.",
+      "check": "The client applies enough in front of you.",
+      "stop": "She is not willing to apply sunscreen every day: do not start a peel. Explain why."
+    },
+    {
+      "title": "Patch test",
+      "text": "Apply a little of the product planned for the peel behind the ear, and also some of the new home brightening product on the arm. Read according to 2.4.",
+      "why": "<b>Why the home product too:</b> a product that irritates for four weeks will do exactly what you were trying to prevent.",
+      "check": "The tests are recorded, with a reading date.",
+      "stop": "A reaction to either test: change the product and do not start."
+    },
+    {
+      "title": "Mid-point visit",
+      "text": "Halfway through the preparation the client comes back for a short visit. Check whether the skin is calm, whether the routine is causing irritation, and whether she really is applying sunscreen. Adjust the routine.",
+      "why": "<b>Why a mid-point visit:</b> slight irritation from the home product shows up here, not on the day of the peel. It also reminds the client that the preparation is part of the treatment.",
+      "check": "The skin is calm, with no redness or flaking from the routine.",
+      "stop": "The skin is irritated by the routine: stop the active ingredient, calm the skin, and extend the preparation."
+    },
+    {
+      "title": "Go-ahead for the peel",
+      "text": "At the end of the preparation check: the skin is calm, there is no tan, retinoids were stopped according to the table, the patch test was clear. Only then book a gentle first peel, at the low end.",
+      "why": "<b>Why a checklist:</b> it takes only one unmet condition for the peel to leave a mark. Do not skip any of them.",
+      "check": "Every condition is met and recorded.",
+      "stop": "There is a tan or irritation: extend the preparation."
+    }
+  ],
+  "after": {
+    "items": [
+      "Tinted SPF 50 every morning and reapplied outdoors",
+      "Do not scratch, peel or squeeze spots",
+      "No facial waxing and no strong home exfoliation during the preparation period",
+      "No sauna, hot baths or home heat devices",
+      "Let you know about any redness, stinging or flaking from the routine"
+    ],
+    "why": "<b>Why:</b> the aim of this period is zero irritation. Every squeezed spot or sting from a product leaves a new mark."
+  },
+  "doctor": "Refer to a dermatologist: a new mark that grows or changes, suspected melasma for diagnosis and a plan, marks that darken despite sun protection and a gentle routine, active acne with deep lumps that keeps producing marks, and an allergic reaction to a product. A client who wants prescription brightening treatment: only with a doctor.",
+  "series": {
+    "cards": [
+      ["Length and frequency", "One preparation period before the course, a mid-point visit halfway, and repeat the preparation after every summer or long break."],
+      ["Records you must keep", "What has left a mark in the past, chart and photos (with consent), the routine given, the patch test results and the mid-point visit."]
+    ],
+    "why": "<b>Why repeat the preparation:</b> after the summer the skin is more irritated and more tanned. A peel without repeat preparation increases the risk of a mark."
+  },
+  "tip": "With a client with darker skin, do not rely on your eyes alone to spot redness. Ask \"Does your skin feel warm? Is it tingling?\" Irritation on darker skin sometimes looks like darkening or a greyish tone, not red.",
+  "glossary": [
+    ["PIH (post-inflammatory hyperpigmentation)", "A dark mark left after irritation, a spot, a burn or a treatment that was too strong. On darker skin it is darker and lasts for months."],
+    ["melanocytes", "The cells that make skin colour. When they are stimulated by heat, sun or inflammation, they make more, and that is how marks form."],
+    ["skin barrier", "The outer layer that stops water loss and keeps out irritants. When the barrier is damaged the skin becomes irritated, and irritated skin is more prone to marks."],
+    ["retinoids", "A family of vitamin A ingredients: retinol in cosmetics, and prescription medicines. They are stopped before a peel."],
+    ["Fitzpatrick scale", "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Types IV–VI are more prone to marks after irritation."]
+  ],
+  "purpose": "To calm and protect skin prone to marks for several weeks, so that the peel or the brightening does not leave a new mark.",
+  "sources": [
+    "Review of sources on peels: 2–4 weeks of preparation, stopping retinoids earlier on darker skin",
+    "DermNet and the American Academy of Dermatology: PIH, melasma, protection from visible light",
+    "Medical review of hyperpigmentation (2025): cosmetic brightening ingredients",
+    "Skincare company recommendations for choosing acids for phototypes IV–VI (background research)"
+  ],
+  "reviewed": null,
+  "glance": [
+    ["Time", "30 minutes + 4 weeks at home"],
+    ["Depth", "A gentle home routine"],
+    ["Skin types", "Darker skin and skin prone to marks"],
+    ["Pregnancy and breastfeeding", "No. Postpone, and offer a classic facial"],
+    ["Frequency", "Before every course and after every summer"],
+    ["Level", "Advanced"]
+  ],
+  "mistakes": [
+    ["Skipping the preparation because the client is in a hurry", "Explain that the preparation is part of the treatment. Without it the risk of a mark goes up."],
+    ["Giving five new products at once", "One active ingredient at a time, so you know what irritates."],
+    ["Looking only for redness on darker skin", "Ask about warmth and tingling, and look for darkening."],
+    ["Starting a peel after a sunny holiday", "Extend the preparation until the tan has faded."]
+  ],
+  "say": [
+    ["Before", "\"Your skin reacts to any irritation with a mark. So before we peel, we will prepare it for a few weeks. That lowers the risk of a new mark after the peel.\""],
+    ["During", "\"The most important thing during this time is tinted sunscreen every morning. Even on days you are at home, because light through the window has an effect too.\""],
+    ["After", "\"If anything in the routine tingles or causes redness, stop it and message me. We want your skin completely calm before the peel.\""]
+  ]
+}

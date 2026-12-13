@@ -1,0 +1,329 @@
+{
+  "id": "18-08-mature-hands-manicure",
+  "chapter": 18,
+  "chapterTitle": "Manicure",
+  "number": "18.8",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Manicure for mature hands",
+  "subtitle": "A client aged sixty and over: thin skin that injures easily and heals slowly, gentle tools, plenty of moisture, and a check of marks on the skin of the hand that need referring.",
+  "tags": [
+    "Depth: nail plate and dead skin only",
+    "45 minutes",
+    "All skin types, in the stricter column",
+    "Every 3–4 weeks"
+  ],
+  "what": {
+    "text": "A full manicure at a slow pace: a long softening with oil and lukewarm water, a soft push with an orange stick, no nippers on live skin, and a gentle massage with a rich cream. While you work, look at the skin on the back of the hand and at the nails, and refer any mark that has changed.",
+    "why": "<b>Why it works:</b> over the years the skin becomes thin and dry, and a small injury heals slowly. Gentle work and moisture keep the seal around the nail intact, and a regular check picks up a change early."
+  },
+  "suits": [
+    "A client aged sixty and over",
+    "Thin skin that bruises easily, with age spots on the back of the hand",
+    "Dry nails with lengthwise ridges",
+    "A client who takes blood-thinning medicines"
+  ],
+  "contra": {
+    "items": [
+      "Inflammation of the nail fold (red, hot, swollen, painful, perhaps pus): do not treat the finger, and refer her to her GP the same day (see 18.21)",
+      "A cut, open wound or bleeding crack on the fingers: do not work on the area until it has closed",
+      "A thick, yellow or grey, crumbling nail: no coating, separate tools, and refer her (see 18.19)",
+      "A wart on the finger or next to the nail: work around it and refer her (see 18.24)",
+      "A new dark band in the nail, or a mark on the skin of the hand that has changed in shape, colour or size: do not treat over it, and refer her to her GP",
+      "A fresh bruise or a wound on the back of the hand: do not massage over it"
+    ],
+    "why": "<b>Why:</b> the cuticle and the nail fold are the seal that stops water and bacteria reaching the root of the nail. When the seal is injured or infected, manicure tools carry bacteria, fungi and warts from finger to finger and from client to client. In thin skin and in older age infection spreads faster and a wound closes slowly.",
+    "adapt": [
+      "Diabetes, weak sensation in the fingers or poor circulation: no nippers and no hot water, work in the stricter column",
+      "Blood-thinning medicines: the skin bleeds easily. No cutting, only a soft push with an orange stick",
+      "Arthritis or painful fingers: a soft hold, no pulling or bending of the fingers, a support cushion under the hand",
+      "A very thick or misshapen nail: do not thin it with an e-file or by force, refer her to be checked"
+    ]
+  },
+  "adjust": {
+    "intro": "A manicure looks simple, but the nail fold is easily injured. Before anything else, decide which group the client belongs to by the [[Fitzpatrick scale]], the form and what you see when you check her hands. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Very thin skin that bruises easily, blood-thinning medicines, diabetes, arthritis, darker skin (Fitzpatrick IV–VI).",
+      "m": "Dry but intact skin, no blood-thinning medicines.",
+      "r": "Relatively thick skin, a regular client who has had manicures with no bruising or bleeding."
+    },
+    "rows": [
+      [
+        "Soak",
+        "Short, in lukewarm water only",
+        "A few minutes in lukewarm water",
+        "A few minutes in lukewarm water"
+      ],
+      [
+        "Work on the cuticle",
+        "Oil and a soft push with an orange stick",
+        "A push with an orange stick, gentle lifting of dead skin",
+        "A push with a rounded cuticle pusher and gentle lifting"
+      ],
+      [
+        "Nippers",
+        "None",
+        "Only detached dead skin",
+        "Only detached dead skin"
+      ],
+      [
+        "Filing",
+        "A fine file, a little, in one direction",
+        "A fine file in one direction",
+        "A medium file to shorten, a fine one to finish"
+      ],
+      [
+        "Buffer",
+        "None, or one light pass",
+        "One or two passes",
+        "Up to two passes, only on prominent ridges"
+      ],
+      [
+        "Massage",
+        "Soft stroking, no pressure on the joints",
+        "Stroking and soft circles",
+        "Medium circles"
+      ],
+      [
+        "Gap between treatments",
+        "3–4 weeks",
+        "2–3 weeks",
+        "1–2 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> thin skin and blood-thinning medicines bleed from any scratch. With diabetes a wound heals slowly and infects easily, and sometimes the client does not feel it. With eczema and psoriasis a small injury sets off a new flare in that spot. On darker skin a scratch next to the nail can leave a dark mark ([[PIH]]). In pregnancy good ventilation matters because of the fumes from polish and remover."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask about blood-thinning medicines, diabetes and pain in the joints. Offer a convenient time, not a rushed one."
+      ],
+      [
+        "Before you start",
+        "A steady chair with a back, a cushion under the hand. The client washes her hands, and you make sure the water is not too hot."
+      ]
+    ],
+    "why": "<b>Why:</b> blood-thinning medicines turn any scratch into bleeding, and a hand resting on a cushion does not tire or ache."
+  },
+  "equipment": [
+    "A support cushion for the hand",
+    "A bowl with a disposable liner, lukewarm water",
+    "A new fine file, orange sticks and buffer",
+    "A cuticle pusher with a rounded end, after high-level disinfection",
+    "Nail clippers and nippers after high-level disinfection (nippers only in the standard and less strict columns)",
+    "Cuticle oil and a rich hand cream",
+    "Ridge-filling base coat, light or sheer polish and top coat",
+    "A magnifier and good lighting",
+    "Gloves and sterile gauze"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Conversation, forms and checking the hands",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask her to rest her hands on the towel, backs of the hands up, and check every finger in good light: the nail folds, the colour of the plate, thickness, lifting, wounds and warts. On the back of the hand, look at marks: a new mark, or one that has grown, changed colour or bleeds, is recorded and referred.",
+      "why": "<b>Why:</b> the nail form asks about gel allergy, fungus, diabetes and wet work. Every answer changes the treatment, and a close check picks up what the client has not noticed.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "You see a red, swollen fold, a thick crumbling nail, a wart or a wound: stop and move to the right protocol in this chapter."
+    },
+    {
+      "title": "Preparing the station and hygiene",
+      "text": "Disinfect the work surface and lay out a clean towel and disposable paper. Wash your hands, and the client washes her hands at the basin. Metal tools come out of a closed container after [[high-level disinfection]]. Open a sterile pouch in front of the client and show her the date. A new file, buffer and orange stick.",
+      "why": "<b>Why:</b> under the hygiene specification this book follows (1.16), files, buffers and orange sticks are single-use, and nippers and scissors go through high-level disinfection between clients. That way fungi, warts and blood-borne viruses do not pass from client to client. The full detail is in 1.16.",
+      "check": "The surface is clean, the tools are ready within reach, and the single-use items are new.",
+      "stop": "A sterile pouch that is open, torn or undated, or whose indicator has not changed colour: do not use it."
+    },
+    {
+      "title": "Removing old polish",
+      "text": "Lay a pad soaked in remover on the nail, press for a few seconds and slide from the base to the tip in one movement. In the corners and along the sides, go over with an orange stick wrapped in cotton wool.",
+      "why": "<b>Why press and not rub:</b> pressing gives the remover time to dissolve the polish. Rubbing smears the colour onto the skin and dries out the fold.",
+      "check": "The plate is completely clean, at the sides and the tip too. Now you can see the real nail.",
+      "stop": "Under the polish there is green or yellow colour, or a lifted nail: stop and move to protocol 18.18, 18.19 or 18.20."
+    },
+    {
+      "title": "Shortening and shaping",
+      "text": "If the nail needs a lot taken off, cut first with nail clippers in a straight line. Hold the client's finger between your thumb and index finger, and hold the file at a slight angle under the [[free edge]]. File from the side towards the centre, in one direction, not back and forth. A fine file only, and press less. A dry nail cracks easily.",
+      "why": "<b>Why in one direction:</b> filing back and forth separates the layers of the nail at the tip, and after a few days the tip peels.",
+      "check": "The shape is the same on all ten nails, and the edge is smooth when you run a finger over it.",
+      "stop": "The client feels heat or pain at the fingertip: stop filing that nail."
+    },
+    {
+      "title": "Softening with oil and lukewarm water",
+      "text": "A drop of oil on each fold, then a short soak in lukewarm water. Test the water on your own wrist before the client dips her fingers.",
+      "why": "<b>Why oil then water:</b> the oil softens very dry skin, and the water completes it. Hot water dries mature skin even more, and with diabetes the client does not always feel heat.",
+      "check": "The skin around the nail is soft and flexible.",
+      "stop": "The water feels hot on your wrist: cool it first."
+    },
+    {
+      "title": "Pushing back the skin",
+      "text": "Dry the finger. In the stricter column: only the oil from the previous step, no cuticle softener. In the other columns: a little cuticle softener at the base. Hold an orange stick like a pencil, almost flat on the plate, and push the skin back in small movements from the centre out to the sides. Do not press on the [[nail fold]] itself.",
+      "why": "<b>Why almost flat:</b> an upright tip digs into the plate and leaves a groove, or goes under the fold and opens the seal that protects the [[nail matrix]].",
+      "check": "The fold moves back easily, and you can see a thin, clear strip of dead skin on the plate.",
+      "stop": "The client feels stinging or pain, or the skin goes red: stop pushing."
+    },
+    {
+      "title": "Dead skin on the plate",
+      "text": "Only if there is dead skin stuck on: gentle lifting with the tip of an orange stick or a rounded pusher, without pressure. Whatever does not come off easily stays.",
+      "why": "<b>Why not insist:</b> on thin skin a little pressure cuts, and a cut in older age heals slowly and infects easily.",
+      "check": "The plate is clean near the base, and the fold is whole.",
+      "stop": "A spot of blood: stop, put on a glove, press with sterile gauze, the tool goes for [[sterilisation]], and record it."
+    },
+    {
+      "title": "Smoothing ridges",
+      "text": "Lengthwise ridges in the nail are common in older age. If they bother the client: one light pass with the buffer, or a ridge-filling base coat instead of sanding.",
+      "why": "<b>Why a ridge-filling base coat is better:</b> it smooths the look without taking anything off the plate, which is already thin and dry.",
+      "check": "The plate looks even from the side."
+    },
+    {
+      "title": "Oil and hand massage",
+      "text": "A drop of oil on each nail fold, massaged in with small circles of your thumb. Then hand cream and a 5–10 minute massage: strokes from the fingers to the wrist, circles in the palm, and a gentle pull along the length of each finger. A soft hold, no pulling of the fingers and no bending of painful joints.",
+      "why": "<b>Why:</b> the oil gives flexibility back to the fold and the cuticle, and flexible skin does not crack or tear. The massage warms the hands and relaxes her.",
+      "check": "The folds are soft and shiny, and the client is relaxed.",
+      "stop": "Pain in a joint, swelling or broken skin: skip the area and massage with light stroking only."
+    },
+    {
+      "title": "Polish",
+      "text": "Clean the oil off the plate with a pad and remover. A light or sheer polish, which hides the nail less: a thin base coat, two thin coats of colour and a top coat. For each coat: a small drop near the base, one stroke down the centre and one on each side. Leave a thin, clean line next to the skin, and seal the tip with a light stroke along the edge.",
+      "why": "<b>Why thin coats and a line next to the skin:</b> a thick coat does not dry right through and peels. Polish that touches the skin lifts and pulls the whole coat with it.",
+      "check": "The coat is smooth, with no bubbles, and there is a clean, even line between the polish and the skin.",
+      "stop": "Polish gets onto the skin: clean it straight away with an orange stick dipped in remover, before the coat dries."
+    },
+    {
+      "title": "After the client: tools and station",
+      "text": "Metal tools go into a container marked \"used\". Clean them with water, soap and a brush, rinse, dry with disposable paper, and pass them on for [[high-level disinfection]] following the hygiene specification (1.16). A tool that has had blood on it goes for [[sterilisation]] or in the bin. File, buffer and orange stick in the bin. Disinfect the surface and the bowl.",
+      "why": "<b>Why clean first:</b> disinfectant does not get through skin residue and dirt. A tool that has not been cleaned is not really disinfected, even if it sat in the container.",
+      "check": "The tools are in a closed, clean container, the sterilisation log is up to date if tools were sterilised, and the station is ready for the next client."
+    }
+  ],
+  "after": {
+    "items": [
+      "A rich hand cream after every hand wash and in the evening",
+      "Cuticle oil before bed",
+      "Gloves for housework and gardening",
+      "Do not pull off dead skin, and do not cut the fold yourself",
+      "A bruise, bleeding or redness in the fold: contact you"
+    ],
+    "why": "<b>Why:</b> mature skin loses moisture quickly, and dry skin cracks. Gloves protect from friction, chemicals and water."
+  },
+  "doctor": "Refer her to her GP if you see: a new mark on the back of the hand, or a mark that has grown, changed colour or shape, or bleeds. A new dark band in the nail. A red, hot and swollen fold (NHS 111 if it is urgent and she cannot see her GP). A very thick, misshapen or crumbling nail. A wound that has not closed within a few days, especially with diabetes.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 3–4 weeks. A regular gap helps you see a change in marks and nails."
+      ],
+      [
+        "Records you must keep",
+        "Blood-thinning medicines, the state of the skin and the folds, marks on the back of the hand (position and size), any bruise or bleeding. Photos only with written consent."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> with marks, comparing visits is what shows a change, and a change is the reason to refer."
+  },
+  "tip": "In older age the treatment is also a quiet time and touch. Do not rush the massage, and let the client talk. Often that is exactly when she mentions a new medicine or a pain.",
+  "glossary": [
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin a small injury more easily leaves a dark mark."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after an injury to the skin or irritation. Common on darker skin and can last for months."
+    ],
+    [
+      "high-level disinfection",
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as nippers and scissors. Clean the tool before you disinfect it."
+    ],
+    [
+      "free edge",
+      "The part of the nail that sticks out beyond the fingertip. This is the part you shorten and shape."
+    ],
+    [
+      "nail fold",
+      "The live skin that covers the base of the nail and its sides. It is the seal that protects the nail matrix, and you do not cut it."
+    ],
+    [
+      "nail matrix",
+      "The area under the fold where the nail is formed. Damage to it leaves a flaw that grows out with the nail for months."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria, viruses and spores, in an autoclave or a dry heat oven. Required for every tool that has penetrated the skin or had blood on it."
+    ]
+  ],
+  "purpose": "A gentle manicure and moisture for thin skin, and a regular check of the skin and nails.",
+  "sources": [
+    "Ministry of Health uniform specification for item 1.4a (Israel; non-medical body treatments, manicure and pedicure): hygiene, disinfection and sterilisation",
+    "Business Licensing Regulations (proper sanitary conditions for non-medical businesses treating the human body) (Israel, 1992)",
+    "DermNet: paronychia, acute and chronic",
+    "DermNet and NHS: fungal nail infection, signs and risk groups",
+    "General professional knowledge of manicure technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Nail plate and dead skin only"
+    ],
+    [
+      "Skin types",
+      "All, in the stricter column"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Not relevant"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Working with nippers as on a younger client",
+      "On thin skin no nippers on live skin, and whatever does not come off easily stays."
+    ],
+    [
+      "Hot water to soften quickly",
+      "Lukewarm water only, tested on your own wrist."
+    ],
+    [
+      "Sanding ridges until they disappear",
+      "A ridge-filling base coat instead of sanding."
+    ],
+    [
+      "Pulling the fingers in the massage",
+      "Soft stroking, no bending of painful joints."
+    ],
+    [
+      "Not looking at the back of the hand",
+      "At every visit, go over the marks and record them."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Tell me if you take anything to thin the blood, and if any finger hurts. We will work slowly and gently.\""
+    ],
+    [
+      "During",
+      "\"I noticed this mark on the back of your hand. Does it look new to you? It is worth having your GP look at it.\""
+    ],
+    [
+      "After",
+      "\"A rich cream after every wash, and gloves for the garden and the washing-up. If there is a bruise or redness around a nail, call me.\""
+    ]
+  ]
+}

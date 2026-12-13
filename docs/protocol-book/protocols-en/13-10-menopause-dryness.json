@@ -1,0 +1,281 @@
+{
+  "id": "13-10-menopause-dryness",
+  "chapter": 13,
+  "chapterTitle": "Special client groups",
+  "number": "13.10",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Dryness and itching in the menopause",
+  "subtitle": "For skin that has become dry and itchy and suddenly reacts to products that used to be fine. Restore the lipids, use peptides and hydrating ingredients, and leave out all fragrance.",
+  "tags": [
+    "Depth: skin surface only",
+    "60 minutes",
+    "Dry and sensitive skin",
+    "Every 4 weeks"
+  ],
+  "what": {
+    "text": "In the menopause oestrogen levels fall, and the skin becomes thinner, drier and itchier. Many women suddenly find that their usual cream irritates them. The treatment rebuilds the [[skin barrier]] with lipids, adds moisture and [[peptides]], and uses only fragrance-free products.",
+    "why": "<b>Why it works:</b> in the menopause the skin loses lipids and [[collagen]] faster, and at the same time [[rosacea]] becomes more common. Barrier lipids help the skin hold water, and without fragrance there is less itching. Peptides are common in products for mature skin, but the evidence for them is still limited, so you do not promise a result from them."
+  },
+  "suits": [
+    "A woman in or after the menopause, with skin that has recently become dry",
+    "Skin that itches, feels tight or reacts to products",
+    "Mild redness on the cheeks that started in this period",
+    "All skin tones"
+  ],
+  "contra": {
+    "items": [
+      "A rash, swelling or sores from scratching: do not treat the area, and refer her to a doctor",
+      "Severe itching all over the body, with no visible dryness: refer her to be checked",
+      "An active herpes sore, an infection or an open wound: postpone",
+      "A spot that has changed: do not touch it, and refer her to a doctor"
+    ],
+    "why": "<b>Why:</b> most itching in the menopause comes from dryness. But itching all over the body with no dryness, or a rash, can come from an illness or a medicine, and that needs a medical check.",
+    "adapt": [
+      "Rosacea or redness: in the stricter column, and see 13.11 if she has hot flushes",
+      "Hormone treatment: ask and record it. If it started recently, or there are pigmentation marks: in the stricter column, and sunscreen every morning",
+      "Anticoagulants or diabetes: no extractions, a light massage",
+      "Darker skin or pigmentation marks: in the stricter column",
+      "Retinol, a prescription retinoid or acids at home: no exfoliation in the treatment, in the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "Skin in the menopause reacts to irritation faster than before, so care is needed in every column. Decide on the group by the [[Fitzpatrick scale]], redness and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Redness or rosacea, skin that itches and reacts to every product, darker skin that tends to marks, anticoagulants.",
+      "m": "Dry skin with no redness and no reactions to products.",
+      "r": "Dry but stable skin that has already had these treatments with no unusual reaction."
+    },
+    "rows": [
+      [
+        "Patch test for a new product",
+        "Always, 48 hours before",
+        "For a new product",
+        "For a new product"
+      ],
+      [
+        "Cleansing",
+        "A cream cleanser, once",
+        "An oil cleanser and a cream cleanser",
+        "An oil cleanser and a cream cleanser"
+      ],
+      [
+        "Exfoliation",
+        "None, or a short enzyme",
+        "Enzyme",
+        "Enzyme"
+      ],
+      [
+        "Heat",
+        "None",
+        "A lukewarm towel",
+        "A short warm towel"
+      ],
+      [
+        "Mask",
+        "Calming, cool, fragrance-free",
+        "Rich cream",
+        "Rich cream"
+      ],
+      [
+        "Interval",
+        "4–6 weeks",
+        "4 weeks",
+        "4 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> skin that itches and reacts is skin with a damaged barrier. Any extra product, even a gentle enzyme, can irritate it. First you strengthen the barrier, and only then add exfoliation."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her to bring the products she uses, and especially whatever has started to irritate her."
+      ],
+      [
+        "48 hours before, or longer if the manufacturer says so",
+        "A [[patch test]] for every new product you will use, in the stricter column."
+      ]
+    ],
+    "why": "<b>Why her products:</b> sometimes the problem is one product with fragrance or acid. Stopping it helps more than any treatment."
+  },
+  "equipment": [
+    "A fragrance-free oil cleanser and cream cleanser",
+    "An enzyme exfoliant",
+    "A hydrating serum (hyaluronic acid, glycerin) and peptides",
+    "A rich cream mask or a calming mask",
+    "A fragrance-free massage cream",
+    "A moisturiser with barrier lipids (ceramides, cholesterol, fatty acids) and a mineral sunscreen"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Talk and forms",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. At a first treatment, complete the {{form:skin-assessment}}. Ask since when the dryness has been there, what irritates her, and whether she is having hormone treatment.",
+      "why": "<b>Why since when:</b> a sudden change in the skin that fits this period supports the view that it is hormonal, and helps you explain it to her.",
+      "check": "No rash and no itching all over the body.",
+      "stop": "A rash, sores from scratching or itching all over the body: refer her."
+    },
+    {
+      "title": "Checking the products",
+      "text": "Go through the products she has brought. A product with fragrance, alcohol or an acid that irritates: recommend stopping it.",
+      "why": "<b>Why stop before adding:</b> if she carries on with the irritating product, no treatment will last.",
+      "check": "You know what to take out."
+    },
+    {
+      "title": "Gentle cleansing",
+      "text": "Cleanse as in the table, with lukewarm water, using pressing movements.",
+      "why": "<b>Why no rubbing:</b> dry, itchy skin cracks with any friction.",
+      "check": "The skin is clean and not tight."
+    },
+    {
+      "title": "Exfoliation as in the table",
+      "text": "Enzyme as the manufacturer directs, for the short time. In the stricter column, leave it out at the first treatments.",
+      "why": "<b>Why leave it out:</b> when the barrier is damaged, you build first. Exfoliating skin like this increases the itching.",
+      "check": "The skin is calm.",
+      "stop": "Stinging or redness: remove it at once."
+    },
+    {
+      "title": "Moisture and peptides",
+      "text": "A hydrating serum, then a peptide serum, with pressing movements. Then a soft massage with a fragrance-free cream.",
+      "illustration": "face-passes.svg",
+      "why": "<b>Why pressing movements:</b> they work the serum in without stretching or rubbing sensitive skin.",
+      "check": "The skin absorbs it and is soft.",
+      "stop": "Itching or burning: remove with lukewarm water and move on to a calming mask."
+    },
+    {
+      "title": "Mask",
+      "text": "A mask as in the table. In the stricter column cool and calming, in the other columns a rich cream.",
+      "why": "<b>Why rich:</b> a layer of lipids left on the skin helps it hold water.",
+      "check": "The skin is calm, with no itching."
+    },
+    {
+      "title": "Barrier lipids and protection",
+      "text": "A moisturiser with barrier lipids, and a mineral sunscreen. Explain a routine: gentle cleansing, a rich cream on damp skin, sun protection, and no fragrance.",
+      "why": "<b>Why mineral:</b> mineral sunscreens (zinc, titanium) irritate sensitive skin less.",
+      "check": "The skin is calm and she knows what to change at home."
+    }
+  ],
+  "after": {
+    "items": [
+      "Wash the face with lukewarm water, not hot",
+      "A rich cream on damp skin, morning and evening",
+      "Fragrance-free products only",
+      "One new product at a time, with a patch test",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why one product at a time:</b> when the skin reacts, you need to know what caused it. Three new products together make that impossible."
+  },
+  "doctor": "Refer her to a doctor if there is itching all over the body, itching that wakes her at night, a rash or sores, redness with spots or irritated eyes (suspected rosacea that needs treatment), or dryness that does not improve after a few weeks of a good routine.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 4 weeks at first, then every 4–6 weeks for maintenance."
+      ],
+      [
+        "Records you must keep",
+        "Products stopped, new products and patch tests, and how the skin reacted."
+      ]
+    ],
+    "why": "<b>Why record products:</b> with reactive skin, the list of what irritated and what suited is the most important information you have."
+  },
+  "tip": "Many women at this age feel their skin is \"betraying\" them. Give it a name: it is a common change at this time of life, and it can be eased. A simple explanation reassures her, and a reassured client sticks with the routine.",
+  "glossary": [
+    [
+      "skin barrier",
+      "The top layer of the skin and the lipids in it. It keeps moisture in and irritants out."
+    ],
+    [
+      "peptides",
+      "Short chains of amino acids found in products for mature skin. They are considered gentle, but the evidence for their results is still limited."
+    ],
+    [
+      "collagen",
+      "A protein that gives the skin firmness. In the menopause the body loses it faster."
+    ],
+    [
+      "patch test",
+      "Applying a little of the product to a small spot, 48 hours before (or the manufacturer's time, if longer), to check that there is no reaction."
+    ],
+    [
+      "rosacea",
+      "A chronic skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and tends to get marks after irritation."
+    ]
+  ],
+  "purpose": "To calm the dryness and itching of the menopause and strengthen the skin barrier, with no fragrance and no irritation.",
+  "sources": [
+    "A review of the menopause and the skin: lower oestrogen, thin, dry skin, slow healing (PMC7859014)",
+    "The American Academy of Dermatology and DermNet on dry skin: lukewarm cleansing, moisturiser on damp skin, barrier lipids",
+    "A research review of sensitive skin: irritants, minimal fragrance-free products and barrier lipids",
+    "The American Academy of Dermatology and the French Ministry of Health on rosacea: heat triggers, and a peak around the menopause"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "60 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Dry and sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed in the stricter column. Enzyme only with care and after a talk"
+    ],
+    [
+      "Frequency",
+      "Every 4 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Adding products before stopping the irritating one",
+      "First take out, then add."
+    ],
+    [
+      "A scented massage oil",
+      "Fragrance-free only."
+    ],
+    [
+      "Exfoliating skin that itches",
+      "Build the barrier first."
+    ],
+    [
+      "Promising \"firming\" from peptides",
+      "Present them as part of a routine for mature skin, with no promise."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"What is happening to your skin is very common at this time of life. We will rebuild it, slowly.\""
+    ],
+    [
+      "During",
+      "\"Everything today is fragrance-free. If anything itches, tell me straight away.\""
+    ],
+    [
+      "After",
+      "\"Lukewarm water, a rich cream on damp skin, and one new product at a time.\""
+    ]
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "id": "13-11-hot-flush-cooling",
+  "chapter": 13,
+  "chapterTitle": "Special client groups",
+  "number": "13.11",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Cooling facial for hot flushes",
+  "subtitle": "A short, cool treatment for a woman with hot flushes and flushing in the menopause. No steam, no hot towels and no warming masks. A cool room and a cool mask.",
+  "tags": [
+    "Depth: skin surface only",
+    "30–45 minutes",
+    "All skin types",
+    "As needed"
+  ],
+  "what": {
+    "text": "Hot flushes come all at once: the face, neck and chest go red and hot, and sometimes sweat. Heat in the room and in the treatment can set them off. This treatment is built the opposite way to an ordinary facial: everything is cool, short and calming, and the client can stop at any moment.",
+    "why": "<b>Why it works:</b> heat, hot drinks and exertion are known triggers for flushing, also in [[rosacea]], which becomes more common around the menopause. When you remove every source of heat, the client enjoys the treatment instead of sweating through it, and the skin stays calm."
+  },
+  "suits": [
+    "A woman in the menopause with hot flushes",
+    "Flushing of the face and neck",
+    "A client who has given up facials because she gets \"too hot\"",
+    "Sensitive or reddened skin"
+  ],
+  "contra": {
+    "items": [
+      "An active herpes sore, an infection, an open wound or an unexplained rash: postpone",
+      "Sensitivity to cold: fingers that go white or blue in the cold, or a rash from cold: no cold at all. A mask and pads at room temperature, and a fan instead of cold",
+      "Flushing with spots, visible capillaries or irritated eyes that has not been diagnosed: treat gently and recommend she has it checked by a doctor"
+    ],
+    "why": "<b>Why:</b> in someone who reacts to cold, cold tools can cause whitening, pain and a rash. Flushing with spots and irritated eyes can be rosacea that needs medical treatment.",
+    "adapt": [
+      "Rosacea: in the stricter column, with no friction at all",
+      "Dryness and itching: combine with 13.10",
+      "Hormone treatment: ask and record it. If it started recently, or there are pigmentation marks: in the stricter column, and sunscreen every morning",
+      "Darker skin: flushing is less visible. Ask how she feels and do not rely only on the colour"
+    ]
+  },
+  "adjust": {
+    "intro": "There is no heat in any column. What changes is how much cold, how much massage and how long. Decide on the group by how strong the flushes are, the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Frequent hot flushes, rosacea, very sensitive skin, sensitivity to cold.",
+      "m": "Occasional hot flushes, normal skin.",
+      "r": "Mild hot flushes, stable skin that has already had this treatment."
+    },
+    "rows": [
+      [
+        "Room temperature",
+        "Cool, with a fan to hand",
+        "Cool",
+        "Pleasant and cool"
+      ],
+      [
+        "Cover",
+        "A thin sheet only",
+        "A thin sheet",
+        "A thin towel"
+      ],
+      [
+        "Cold on the face",
+        "Cool pads, not cold tools",
+        "A cold tool from the fridge",
+        "A cold tool from the fridge"
+      ],
+      [
+        "Exfoliation",
+        "None",
+        "A short enzyme, no heat",
+        "Enzyme, no heat"
+      ],
+      [
+        "Massage",
+        "Light, short strokes",
+        "A light drainage massage (12.1)",
+        "A light drainage massage (12.1)"
+      ],
+      [
+        "Duration",
+        "30 minutes",
+        "30–45 minutes",
+        "45 minutes"
+      ]
+    ],
+    "why": "<b>Why:</b> any source of heat, even a thick towel or a long massage, can set off a flush. An enzyme works more strongly in heat, so here you use it at room temperature only."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before she arrives",
+        "Cool the room, and have cold water to drink, and pads and a mask in the fridge."
+      ],
+      [
+        "Before you start",
+        "Agree a signal: if a flush starts, she says so or raises her hand, and you stop, take off the cover and cool her down."
+      ]
+    ],
+    "why": "<b>Why an agreed signal:</b> a [[hot flush]] comes quickly. With a signal she is not embarrassed to say so, and you respond at once."
+  },
+  "equipment": [
+    "A gentle cleanser",
+    "An enzyme exfoliant",
+    "Pads and a calming mask from the fridge",
+    "A cold tool from the fridge (not the freezer)",
+    "A small fan",
+    "Cold water to drink",
+    "A light moisturiser and a mineral sunscreen"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Talk and forms",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. At a first treatment, complete the {{form:skin-assessment}}. Ask how often she has flushes, what sets them off, and whether she is sensitive to cold.",
+      "why": "<b>Why ask what sets them off:</b> a hot drink, a hot room or stress. Whatever sets hers off will not be in the room.",
+      "check": "No sensitivity to cold, no rash.",
+      "stop": "Fingers that go white in the cold: no cold at all."
+    },
+    {
+      "title": "Cool cleansing",
+      "text": "Gentle cleansing with cool water, using pressing movements.",
+      "why": "<b>Why cool:</b> from the very first step, you add no heat.",
+      "check": "The skin is clean and calm."
+    },
+    {
+      "title": "Exfoliation without heat",
+      "text": "An [[enzyme exfoliant]] as the manufacturer directs, at room temperature, with no hot towel and no steam. In the stricter column, skip it.",
+      "why": "<b>Why no heat:</b> heat activates the enzyme, but it also sets off the flush. Here you give up a little strength for comfort.",
+      "check": "The skin is smooth.",
+      "stop": "Stinging or flushing: remove it at once with cool water."
+    },
+    {
+      "title": "Cool mask",
+      "text": "A calming mask from the fridge, and cool pads on the eyes.",
+      "why": "<b>Why from the fridge:</b> cold narrows small blood vessels and reduces redness, and it feels pleasant during a flush.",
+      "check": "The client is calm."
+    },
+    {
+      "title": "If a flush starts",
+      "text": "Stop, take off the cover, switch on the fan, give her cold water to drink, and wait for it to pass. Carry on only when she is ready.",
+      "why": "<b>Why stop:</b> a flush usually passes within a few minutes. Carrying on in the middle of it is unpleasant for her and heats the skin even more.",
+      "check": "The flush has passed, and she is ready to carry on.",
+      "stop": "A racing pulse, pressure in the chest, dizziness or shortness of breath: stop the treatment and get medical help at once (call 999)."
+    },
+    {
+      "title": "Light massage and a cold tool",
+      "text": "Remove the mask with a cool, damp towel. Then a light, short drainage massage as in the table, followed by a cold tool on the cheeks, forehead and neck, keeping it moving and not in one place.",
+      "why": "<b>Why keep it moving:</b> a cold tool left in one place can cause a [[cold burn]].",
+      "check": "The skin is cool and calm.",
+      "stop": "Whitening or pain from the cold: take the tool away."
+    },
+    {
+      "title": "Moisture and protection",
+      "text": "A light moisturiser and a mineral sunscreen. Explain what helps at home.",
+      "why": "<b>Why light:</b> a cream that is too rich feels hot and heavy during a flush.",
+      "check": "The skin is calm, and the client is at ease."
+    }
+  ],
+  "after": {
+    "items": [
+      "Avoid the triggers she has identified: hot drinks, hot rooms, spicy food, alcohol",
+      "At home: a cool water mist or pads from the fridge during a flush",
+      "A light, fragrance-free moisturiser",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why the triggers:</b> the same things that set off a flush also increase redness and rosacea over time."
+  },
+  "doctor": "Refer her to a doctor if there is flushing with spots, capillaries that are multiplying or irritated eyes (suspected rosacea), hot flushes that badly disrupt her day or her sleep, or flushing with a racing pulse, dizziness or shortness of breath.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "As needed, every 3–6 weeks."
+      ],
+      [
+        "Records you must keep",
+        "What sets off her flushes, whether she had a flush during the treatment and what you did, and how the skin reacted to the cold."
+      ]
+    ],
+    "why": "<b>Why record it:</b> next time the room and the treatment are already set up for her, and she feels remembered."
+  },
+  "tip": "A small fan by the couch and a glass of cold water are not a small detail. A client who knows she has a way out of a hot flush relaxes, and sometimes the flush does not come at all.",
+  "glossary": [
+    [
+      "rosacea",
+      "A chronic skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ],
+    [
+      "hot flush",
+      "A sudden feeling of heat in the face, neck and chest, with flushing and sometimes sweating. Common in the menopause, and it usually passes within minutes."
+    ],
+    [
+      "cold burn",
+      "Damage to the skin from prolonged contact with something very cold. So cold tools come from the fridge, and always keep moving."
+    ],
+    [
+      "enzyme exfoliant",
+      "A gentle exfoliant that uses enzymes from fruit such as papaya and pineapple. It breaks down dead cells in the top layer with no acid and no rubbing."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and tends to get marks after irritation."
+    ]
+  ],
+  "purpose": "To give a woman with hot flushes a pleasant, cool facial, with no source of heat at all.",
+  "sources": [
+    "A review of the menopause and the skin: lower oestrogen, thin, dry skin, slow healing (PMC7859014)",
+    "The American Academy of Dermatology and the French Ministry of Health on rosacea: heat triggers, and a peak around the menopause",
+    "The American Academy of Dermatology on cold for the face: puffiness, cold burns, and always keep moving",
+    "Background research for the peels chapter: enzymes are more active in heat"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "30–45 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All, including sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed in the stricter column. Enzyme only with care and after a talk"
+    ],
+    [
+      "Frequency",
+      "As needed"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Steam or a hot towel \"just for a moment\"",
+      "There is no heat in any column."
+    ],
+    [
+      "Carrying on in the middle of a flush",
+      "Stop, cool her down, and wait."
+    ],
+    [
+      "A tool from the freezer",
+      "From the fridge only, and keep it moving."
+    ],
+    [
+      "A thick blanket",
+      "A thin sheet."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Everything today is cool. If a flush starts, raise your hand and I will stop.\""
+    ],
+    [
+      "During",
+      "\"Would you like me to switch the fan on? It is completely fine to stop.\""
+    ],
+    [
+      "After",
+      "\"At home, pads from the fridge help during a flush. And notice what sets yours off.\""
+    ]
+  ]
+}

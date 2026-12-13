@@ -1,0 +1,274 @@
+{
+  "id": "03-10-milia-scope",
+  "chapter": 3,
+  "chapterTitle": "Classic facials (building blocks)",
+  "number": "3.10",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Recognising milia and treating within your scope",
+  "subtitle": "Small hard white bumps under the skin: how to recognise them, when to open them with a sterile lancet as you were trained, and when not to touch them and refer instead.",
+  "tags": [
+    "Depth: skin surface only",
+    "5–10 minutes",
+    "All skin types, darker with care",
+    "As needed"
+  ],
+  "what": {
+    "text": "Milia are tiny pockets of keratin (the skin's protein) trapped under the top layer. They are white, hard, round and painless, and they do not come out when squeezed because they have no opening. In professional beauty training, milia are opened only with a sterile single-use [[lancet]] from a sealed pack: a very shallow nick in the skin surface, and gentle release of the bump.",
+    "why": "<b>Why it works:</b> the bump is closed in under a thin layer of skin. A tiny opening in that layer lets it out with light pressure. Without an opening, pressing only injures the skin around it and leaves a mark."
+  },
+  "suits": [
+    "A few milia on the cheeks, forehead or below the eye socket bone (not on the eyelid)",
+    "A client who is bothered by the bumps, once you are certain they are milia",
+    "Darker skin (types IV–VI on the [[Fitzpatrick scale]]): only a few, and following the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "An active herpes sore (cold sore on the lip): postpone until it has fully healed",
+      "Infected skin, an open wound or a rash you cannot identify: do not treat, and refer to a doctor",
+      "A mole or spot that has changed in shape, colour or size: do not touch it, and refer to a doctor",
+      "Milia on the eyelid itself, on the lash line or on the lip: do not touch them. Refer to a doctor",
+      "A bump you are not sure is a milium (yellowish, soft, skin-coloured, with a dip in the centre, or growing): do not touch it, and refer",
+      "Many milia that appeared all at once, or after a burn, blisters or a prescription cream: refer to a doctor",
+      "You have not been trained to work with a lancet: do not open them. Refer, or offer a routine treatment that prevents build-up",
+      "Pregnancy and breastfeeding: do not open with a lancet. Postpone until after breastfeeding, and in the meantime only a gentle classic facial (3.1)",
+      "A tendency to raised scars (keloids): do not open them, and refer to a doctor"
+    ],
+    "why": "<b>Why:</b> near the eye and on the lip the skin is very thin, and the risk of injury is high. Bumps that look like milia can be other conditions that need a doctor's diagnosis. And a sudden appearance of many milia can come from a skin condition that needs checking.",
+    "adapt": [
+      "Blood thinners or diabetes: only a few, and careful antiseptic"
+    ]
+  },
+  "adjust": {
+    "intro": "Every opening in the skin is a small wound. Decide the group using the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column, and when in doubt about what it is, do not touch it.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), thin skin, a tendency to marks or scars, blood thinners.",
+      "m": "Fair to medium skin (Fitzpatrick I–III).",
+      "r": "Thick skin that has already had milia treated by you with no mark."
+    },
+    "rows": [
+      [
+        "How many per visit",
+        "1–3",
+        "Up to a few",
+        "Up to a few"
+      ],
+      [
+        "Where",
+        "Cheeks and forehead only",
+        "Cheeks, forehead, below the eye socket bone",
+        "Cheeks, forehead, below the eye socket bone"
+      ],
+      [
+        "Attempts",
+        "One, and if it does not come out, leave it",
+        "Up to 2",
+        "Up to 2"
+      ],
+      [
+        "First treatment",
+        "One bump, and check how it healed at the next visit",
+        "A few",
+        "A few"
+      ],
+      [
+        "Interval",
+        "4–6 weeks",
+        "4 weeks",
+        "4 weeks"
+      ]
+    ],
+    "why": "<b>Why one bump on darker skin:</b> every nick can leave a mark ([[PIH]]). Check first how this skin heals, and only then carry on."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Prerequisites",
+        "Training in working with a lancet, sterile single-use lancets in sealed packs, a sharps container, consent to treatment and records."
+      ],
+      [
+        "Before the client arrives",
+        "Check the expiry date and that every pack is intact. Open the pack in front of the client and show her the date."
+      ]
+    ],
+    "why": "<b>Why in front of the client:</b> the hygiene specification this book follows (1.16) requires a sterile pack to be opened in front of the client, showing her the expiry date."
+  },
+  "equipment": [
+    "Sterile single-use lancets in sealed packs",
+    "A rigid sharps container",
+    "Disposable gloves, sterile gauze",
+    "Skin antiseptic",
+    "A magnifying lamp with good lighting",
+    "A calming pad or a cool compress"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, forms and analysis",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. At the first treatment you complete the {{form:skin-assessment}} together. Ask: how long have you had the bumps? Did they appear all at once? After a burn or a prescription cream? Blood thinners? A tendency to scarring?",
+      "why": "<b>Why:</b> most problems happen because nobody asked. Medication, pregnancy and sensitivities change, so you ask at every visit, not only the first time.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Pregnancy or breastfeeding, the bumps are on the eyelid or the lip, many appeared suddenly, or you are not sure what they are: do not touch them, and refer."
+    },
+    {
+      "title": "Recognising them through the lamp",
+      "text": "A milium: white or pearly white, hard, round, small, with no opening and no redness around it. Compare it with a whitehead (closed [[comedones]]): a whitehead is softer, and sometimes has a tiny opening.",
+      "why": "<b>Why tell them apart:</b> a whitehead comes out with ordinary extraction (3.9). A milium does not come out by squeezing, and every attempt to squeeze it injures the skin.",
+      "check": "You are certain it is a milium, and that it is in an allowed area.",
+      "stop": "There is any doubt: do not touch it, write it down and refer."
+    },
+    {
+      "title": "Antiseptic and preparation",
+      "text": "Gloves. Clean the area with skin antiseptic and wait for it to dry. Open the lancet pack in front of the client.",
+      "why": "<b>Why wait for it to dry:</b> the specification states that antiseptic only works once it has dried on the skin.",
+      "check": "The area is dry and clean, and the lancet is sterile and has not touched anything.",
+      "stop": "The lancet touched something before the skin: throw it away and open a new one."
+    },
+    {
+      "title": "A shallow opening",
+      "text": "Stretch the skin with two fingers. Hold the lancet almost parallel to the skin and make a tiny opening only in the layer over the bump. Not deep.",
+      "why": "<b>Why almost parallel:</b> the bump sits just under the surface. Going straight in and deep injures layers you do not need to touch.",
+      "check": "A tiny opening has formed, with almost no blood.",
+      "stop": "There is bleeding, or the client feels sharp pain: stop and press with gauze."
+    },
+    {
+      "title": "Releasing the bump",
+      "text": "With sterile gauze, press gently on both sides. The bump comes out like a hard white grain. If it has not come out after the number of attempts in the table, leave it.",
+      "why": "<b>Why leave it:</b> repeated pressure on the same spot injures the skin and leaves a mark. A bump left with an opening sometimes comes out on its own over the next few days.",
+      "check": "The bump has come out, and the skin around it is intact.",
+      "stop": "It will not come out: leave it and record it."
+    },
+    {
+      "title": "Lancet into the container, and antiseptic",
+      "text": "The lancet goes straight into the sharps container after each use. For the next bump: a new lancet. Clean the spot with antiseptic and apply a cool compress.",
+      "why": "<b>Why a new one for each bump:</b> the specification states that a tool that has penetrated the skin is either single-use or sterilised. A lancet that has touched the skin is no longer sterile.",
+      "check": "Every lancet is in the container, and no lancet is lying on the tray."
+    },
+    {
+      "title": "Records",
+      "text": "Write down how many, where, and how the skin reacted. Recommend a routine that reduces build-up: a light eye cream that is not too rich, and gentle exfoliation at home suited to the skin.",
+      "why": "<b>Why a home recommendation:</b> milia come back when the top layer does not renew well. A very rich cream around the eye can contribute to this.",
+      "check": "The records are complete, and the client knows what to do at home."
+    }
+  ],
+  "after": {
+    "items": [
+      "A small red dot where the bump was is normal and fades within days",
+      "Do not touch or scratch the spot, and no make-up on it until the evening",
+      "Apply a gentle antiseptic in the evening, if your therapist recommended it",
+      "Sunscreen every morning, so that no mark is left"
+    ],
+    "why": "<b>Why protection:</b> any small injury to the skin can darken in the sun, especially on darker skin."
+  },
+  "doctor": "Refer to a doctor if: there are milia on the eyelid, on the lash line or on the lip. Many milia appeared all at once, or after a burn, blisters or a prescription cream. A bump is growing, changing colour, is soft or has a dip in the centre. After opening: redness, swelling or pus that has not settled within 48 hours.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "As needed, within a cleansing facial, no more than once a month in the same area."
+      ],
+      [
+        "Records you must keep",
+        "Number and location, the lancet batch if there is one, the reaction and how it had healed by the next visit."
+      ]
+    ],
+    "why": "<b>Why check at the next visit:</b> that is how you know whether this skin heals without a mark, and whether you can carry on."
+  },
+  "tip": "UK note: removing milia by electrolysis or diathermy is a different procedure from the lancet: in England it needs registration with your local council; in Scotland or Wales, check the local licensing rules there. When something looks \"almost\" like a milium, do not touch it. Telling the client \"this does not look like an ordinary milium to me, it would be best for a dermatologist to look at it\" is professional, not a weakness.",
+  "glossary": [
+    [
+      "milia",
+      "Small hard white bumps under the skin, mostly around the eyes. They are not a blockage of sebum but a tiny pocket of the skin's protein (keratin), so they do not come out by squeezing."
+    ],
+    [
+      "lancet",
+      "A small sterile needle for single use, in a sealed pack. Used to make a shallow opening over milia. After use it goes into a sharps container."
+    ],
+    [
+      "comedones",
+      "Blocked pores. A blackhead is an open blockage that has darkened as it oxidises in the air. A whitehead is a closed blockage under the skin."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ]
+  ],
+  "purpose": "To tell [[milia]] apart from things that look similar, to treat only what is safe and within your scope, and to refer the rest.",
+  "sources": [
+    "A national training curriculum for beauty therapists: the order of treatment and the practical exam",
+    "A health-authority hygiene specification for beauty salons: disinfecting tools, single-use items and sharps waste",
+    "DermNet: acne, comedones, milia and skin conditions that need referral",
+    "Published treatment guides from international professional skincare companies (structure and order of steps only, no wording copied)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "5–10 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All, darker with care"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No"
+    ],
+    [
+      "Frequency",
+      "As needed"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Squeezing a milium with no opening",
+      "Without an opening it will not come out. Only a sterile lancet, or do not touch it."
+    ],
+    [
+      "Touching milia on the eyelid",
+      "On the eyelid and the lash line, refer."
+    ],
+    [
+      "Using the same lancet for several bumps",
+      "A new lancet for each bump, and straight into the container."
+    ],
+    [
+      "Cutting deep",
+      "A tiny opening in the surface only, almost parallel to the skin."
+    ],
+    [
+      "Treating when you are not sure what it is",
+      "When in doubt, do not touch, and refer."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"These are milia, tiny grains of protein trapped under the skin. I open them with a sterile single-use needle. Look, I am opening the pack in front of you.\""
+    ],
+    [
+      "During",
+      "\"You will feel a tiny prick, and then pressure.\""
+    ],
+    [
+      "After",
+      "\"A small red dot will stay for a few days. Do not touch it, and put sunscreen on in the morning.\""
+    ]
+  ]
+}

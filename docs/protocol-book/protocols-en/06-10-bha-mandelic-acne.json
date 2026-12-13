@@ -1,0 +1,341 @@
+{
+  "id": "06-10-bha-mandelic-acne",
+  "chapter": 6,
+  "chapterTitle": "Chemical peels",
+  "number": "6.10",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "BHA and mandelic peel for inflamed acne",
+  "subtitle": "A combination of salicylic acid and mandelic acid for acne with spots: one clears the pore from the inside, the other exfoliates slowly and works against bacteria.",
+  "tags": [
+    "Depth: very superficial",
+    "45–60 minutes",
+    "All skin tones",
+    "Course: 4–6 treatments"
+  ],
+  "what": {
+    "text": "[[salicylic acid]] (a [[BHA]]) gets into the oil in the pore and calms inflammation. [[mandelic acid]] penetrates slowly and evenly, exfoliates the skin surface and works against acne bacteria. Together they cover both the blocked pore and the inflamed spot.",
+    "why": "<b>Why the combination:</b> in a study that compared the two, the salicylic and mandelic combination was better tolerated than a glycolic peel, with similar results on acne. Use only a ready-made combined product from a manufacturer, within the limits permitted in cosmetics. Do not mix two products yourself."
+  },
+  "suits": [
+    "Mild to moderate acne with red spots and whiteheads",
+    "Oily skin with blocked pores",
+    "Acne on darker skin, where it is important not to leave marks",
+    "Fresh brown marks left after spots"
+  ],
+  "contra": {
+    "items": [
+      "Active eczema, psoriasis or dermatitis in the area",
+      "Pregnancy and breastfeeding: no peel. Offer a gentle classic facial until breastfeeding has finished",
+      "Allergy to aspirin or to salicylates: this is the same chemical family as salicylic acid",
+      "Severe acne: painful lumps, cysts, or scars forming. This is beyond beauty therapy, refer to a dermatologist",
+      "Isotretinoin tablets for acne in the last six months. They thin the skin a great deal",
+      "An active herpes sore (cold sore on the lip): do not treat until it has fully healed. If the client gets recurring herpes, recommend she asks a doctor about prevention before a peel around the mouth, because the peel can trigger it",
+      "Open wounds, sunburn, inflammation or infection in the area (fungal infection, impetigo, warts)",
+      "Waxing in the area in the last week, injections in the last week, or laser, a peel or microdermabrasion in the last two weeks",
+      "Vitamin A creams (retinol or a prescription cream) in the last week, and on darker skin in the last two weeks. They already exfoliate the skin by themselves",
+      "Under 18 without a parent's consent. In England, 18 or over is proposed under the planned licensing scheme, so check the current position"
+    ],
+    "why": "<b>Why:</b> severe acne needs medical treatment, and a peel only delays it. Skin on acne medicines is already exfoliated and irritated.",
+    "adapt": [
+      "Antibiotics for acne as tablets, or prescription creams: ask what she is taking, because some increase sensitivity to the sun and to irritation. Work in the stricter column and be strict about SPF 50"
+    ]
+  },
+  "adjust": {
+    "intro": "With acne, the main risk is a mark left after the spot. Decide the group by the [[Fitzpatrick scale]], the number of inflamed spots and the tendency to marks. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Fitzpatrick IV–VI, many active red spots, or old marks from spots.",
+      "m": "Fitzpatrick I–III, mild to moderate acne, no marks.",
+      "r": "Very oily, thick skin, mainly blackheads and little inflammation, that has already had a peel with no reaction."
+    },
+    "rows": [
+      [
+        "Home preparation beforehand",
+        "3–4 weeks",
+        "2 weeks",
+        "1–2 weeks"
+      ],
+      [
+        "Patch test",
+        "Always, 48 hours before",
+        "At the first treatment",
+        "At the first treatment"
+      ],
+      [
+        "Stopping retinol beforehand",
+        "14 days",
+        "7 days",
+        "7 days"
+      ],
+      [
+        "First treatment",
+        "One layer, the manufacturer's shortest time",
+        "One layer, the manufacturer's shortest time",
+        "One layer, the manufacturer's shortest time"
+      ],
+      [
+        "Layers later on",
+        "One",
+        "Up to 2, per the manufacturer",
+        "Up to the manufacturer's maximum number"
+      ],
+      [
+        "On open spots",
+        "Skip them with petroleum jelly",
+        "Skip them with petroleum jelly",
+        "Skip them with petroleum jelly"
+      ],
+      [
+        "Endpoint",
+        "By the clock",
+        "Time is up or even pink",
+        "Time is up or even pink"
+      ],
+      [
+        "Interval",
+        "3 weeks",
+        "2 weeks",
+        "2 weeks"
+      ],
+      [
+        "Extractions",
+        "Not on the same day",
+        "Not on the same day",
+        "Not on the same day"
+      ]
+    ],
+    "why": "<b>Why no extractions on the same day:</b> extraction on skin that has had acid increases the risk of a dark mark ([[PIH]]). If extractions are needed, do them at a separate treatment, at least a week later."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the course",
+        "A gentle cleanser, a non-comedogenic moisturiser, SPF 50. No grainy scrubs and no squeezing spots ([[preparation (priming)]])."
+      ],
+      [
+        "48 hours before, or longer if the manufacturer says so",
+        "A [[patch test]] at the first treatment, near the jawline."
+      ]
+    ],
+    "why": "<b>Why no grains:</b> a grainy scrub spreads bacteria and irritates spots. The acid does the work without friction."
+  },
+  "equipment": [
+    "Ready-to-use professional combined salicylic and mandelic product, within the limits permitted in cosmetics (according to the manufacturer's instructions). UK cosmetics may contain no more than 2% salicylic acid (most products): use only a product whose UK safety report covers professional use, or choose a non-BHA acid such as mandelic acid alone",
+    "Cleanser, a degreasing product, petroleum jelly, eye pads",
+    "Brush, cotton buds, timer, hand fan",
+    "Gentle cleanser for rinsing, cold compresses",
+    "Non-comedogenic calming cream, SPF 50"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "photo-consent",
+    "minor-consent"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, health questionnaire and photos",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Ask about aspirin, pregnancy and acne medicines. Roughly count the active spots and record the number, to compare later. Take a \"before\" photo in the same lighting at every treatment (with the {{form:photo-consent}}).",
+      "check": "The form is complete and signed, nothing on the \"when not to treat\" list applies, and the \"before\" photo has been taken. The count of active spots is recorded.",
+      "stop": "Sensitive to aspirin, pregnant or breastfeeding, or severe acne with painful lumps: do not treat, and refer to a dermatologist when needed."
+    },
+    {
+      "title": "Cleansing and degreasing",
+      "text": "Cleanse twice without rubbing the spots, degrease and pat dry.",
+      "check": "The skin is clean and dry, and the spots were not rubbed."
+    },
+    {
+      "title": "Sun protection",
+      "text": "Petroleum jelly on the sides of the nose, the corners of the mouth and the lip line, and a small dot of petroleum jelly on every open or scratched spot. Damp pads over the eyes.",
+      "illustration": "face-protect.svg",
+      "why": "<b>Why on an open spot:</b> acid on an open wound stings and leaves a mark.",
+      "check": "Petroleum jelly on the sides of the nose, the corners of the mouth, the lip line and every open spot."
+    },
+    {
+      "title": "Application",
+      "text": "A thin layer: forehead, nose and chin, then the cheeks. Timer from the first stroke.",
+      "illustration": "face-order.svg",
+      "check": "A thin layer, in order, and the timer is running."
+    },
+    {
+      "title": "Follow-up",
+      "text": "Stinging that gets stronger and then settles is normal. Thin white crystals from the salicylic part may appear.",
+      "illustration": "endpoint-scale.html",
+      "why": "<b>Rule:</b> stop at the manufacturer's time or at an even pink. Stinging of 7 or above or white skin under the crystals: rinse at once. If the client reports ringing in the ears, nausea, dizziness or fast breathing ([[salicylism]]): stop, rinse at once and get medical help.",
+      "check": "The stinging, the colour under the crystals, and how the client feels.",
+      "stop": "Stinging of 7 or above, white skin under the crystals, ringing in the ears, nausea, dizziness or fast breathing: stop and rinse at once. With symptoms in the body, get medical help."
+    },
+    {
+      "title": "Removal",
+      "text": "Rinse with cool water and a gentle cleanser, or neutralise if the manufacturer says so, until there is no stinging and no crystals.",
+      "check": "No stinging and no crystals."
+    },
+    {
+      "title": "Calming and protection",
+      "text": "Cold compress, a non-comedogenic calming cream and SPF 50. No extractions today.",
+      "check": "Non-comedogenic calming cream and SPF 50, and no extractions today."
+    }
+  ],
+  "after": {
+    "items": [
+      "Two days: only a gentle cleanser and a light cream, no sauna or strenuous exercise",
+      "Do not press or squeeze spots, even if a few new ones \"come out\"",
+      "No acids, retinol or home exfoliation for 5–7 days",
+      "SPF 50 every morning, so the spots do not leave marks"
+    ],
+    "why": "<b>What to expect:</b> dryness and slight peeling for 2–4 days. In the first week after the first treatment a few new spots may appear: these are plugs coming to the surface. The change is gradual and differs from client to client. Compare photos in the middle of the course and at the end."
+  },
+  "doctor": "Ringing in the ears, nausea or dizziness (at once), acne that gets much worse or turns into painful lumps, blisters, or a rash. Record it, photograph it and refer to a dermatologist.",
+  "series": {
+    "cards": [
+      [
+        "4–6 treatments",
+        "One every two weeks, then monthly maintenance"
+      ],
+      [
+        "Counting",
+        "Count the spots at every treatment and compare. If there is no improvement after 3 treatments, refer to a doctor"
+      ]
+    ],
+    "why": "<b>Records you must keep:</b> product, layers, time, the number of active spots, and new marks."
+  },
+  "tip": "UK prerequisites: England plans to bring this peel into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Before you offer it, see Working in England (1.23) at the front of the book. With acne, the most important measure is not how many spots have gone but how many marks did not form. A calm course with no extractions and no strong pink will leave cleaner skin than an \"aggressive\" one.",
+  "glossary": [
+    [
+      "salicylic acid",
+      "The BHA. It dissolves in oil and gets into the pores. In beauty therapy only in a professional product within the permitted limits. Not to be used in pregnancy, while breastfeeding or with an aspirin allergy."
+    ],
+    [
+      "BHA (salicylic acid)",
+      "An acid that dissolves in oil, so it gets into the pores and clears them from the inside. It also calms inflammation. Not to be used in pregnancy or while breastfeeding."
+    ],
+    [
+      "mandelic acid",
+      "An AHA with a large molecule, originally from bitter almonds. It penetrates slowly and evenly, irritates less and works against acne bacteria."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after inflammation or irritation of the skin, for example after a spot or a peel that was too strong. Most common on darker skin."
+    ],
+    [
+      "preparation (priming)",
+      "A home routine for a few weeks before the treatment that gets the skin ready for acid and lowers the risk of pigmentation marks."
+    ],
+    [
+      "patch test",
+      "Applying a little product to a small spot, usually near the jawline or behind the ear, and checking after 48 hours (or the manufacturer's time, if longer) that there is no redness, itching or swelling."
+    ],
+    [
+      "salicylism",
+      "A reaction of the body to salicylic acid absorbed from too large an area: ringing in the ears, nausea, dizziness, fast breathing. Stop, rinse and get medical help."
+    ],
+    [
+      "SPF 50",
+      "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "A strong acne medicine taken as tablets. It thins the skin, so no peels for six months after it."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Castillo & Keri 2018, Chemical peels in the treatment of acne (PMC6053170)",
+      "url": "https://europepmc.org/article/PMC/PMC6053170"
+    },
+    {
+      "title": "Arif 2015, Salicylic acid as a peeling agent (PMC4554394)",
+      "url": "https://europepmc.org/article/PMC/PMC4554394"
+    },
+    {
+      "title": "Indian Pigmentary Expert Group, melasma consensus (PMC5724304)",
+      "url": "https://europepmc.org/article/PMC/PMC5724304"
+    },
+    {
+      "title": "IADVL, Standard guidelines of care for chemical peels",
+      "url": "https://ijdvl.com/standard-guidelines-of-care-for-chemical-peels/"
+    },
+    {
+      "title": "Stiftung Warentest, Peelings: too much acid irritates the skin",
+      "url": "https://www.test.de/Peelings-Zu-viel-Saeure-kann-die-Haut-reizen-5917226-0/"
+    },
+    {
+      "title": "Dermalogica, Pro Power Peel training manual (contraindications, patch test, layers on neck and chest)",
+      "url": "https://education.dermalogica.co.uk/Content/docs/uk_pProPowerPeelTrainingManualp-07-01-2019.pdf"
+    },
+    {
+      "title": "SR Cosmetics (Israel), professional protocols 2025 (acne series, pinpoint layer)",
+      "url": "https://img.skininc.com/files/base/allured/all/document/2025/06/SR_Professional_Protocols_2025.6841cd1977e34.pdf"
+    }
+  ],
+  "purpose": "To calm mild to moderate acne with spots, and clear the pores without leaving marks.",
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45–60 minutes"
+    ],
+    [
+      "Depth",
+      "Very superficial"
+    ],
+    [
+      "Skin types",
+      "All skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No peel"
+    ],
+    [
+      "Frequency",
+      "Every two weeks, 4–6 treatments"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Applying acid to an open spot",
+      "A small dot of petroleum jelly on every open or scratched spot."
+    ],
+    [
+      "Rubbing the spots while cleansing",
+      "Cleanse gently and pat dry."
+    ],
+    [
+      "Doing extractions on the same day",
+      "No extractions today, so as not to leave a mark."
+    ],
+    [
+      "Continuing a course that is not helping",
+      "Count the spots at every treatment. After 3 treatments with no improvement, refer to a doctor."
+    ],
+    [
+      "Treating severe acne with lumps",
+      "This is beyond beauty therapy. Refer to a dermatologist."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"I am counting the spots today so we can compare. After the first treatment a few new ones may come out, and that is part of the process.\""
+    ],
+    [
+      "During",
+      "\"The stinging gets stronger and then settles, and that is normal. If you feel sick or have ringing in your ears, tell me straight away.\""
+    ],
+    [
+      "After",
+      "\"Do not squeeze any spots, including the new ones. Two days of gentle cleanser and a light cream, and SPF 50 every morning.\""
+    ]
+  ]
+}

@@ -1,0 +1,315 @@
+{
+  "id": "21-03-enzyme-aha-body-exfoliation",
+  "chapter": 21,
+  "chapterTitle": "Body: exfoliation, wraps, back treatments and body acne",
+  "number": "21.3",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Enzyme or AHA body exfoliation",
+  "subtitle": "A gentle chemical exfoliation for the body, with enzymes or fruit acids at a cosmetic strength, for dull skin and small bumps. Afterwards, no sun and no retinoids for a few days.",
+  "tags": [
+    "Depth: the top layer of the skin",
+    "45 minutes",
+    "All, darker skin in the stricter column",
+    "Every 3–4 weeks, as a course"
+  ],
+  "what": {
+    "text": "Instead of scrubbing, you let the product do the work. An [[enzyme exfoliant]] gently breaks down the dead cells. An [[AHA]], such as [[lactic acid]], loosens the bond between them. The aim is skin that looks more even and smoother, without friction.",
+    "why": "<b>Why it works:</b> on dull skin and small bumps, the top layer is too thick and stays stuck together. A chemical exfoliation loosens it evenly, even in places a grain cannot reach, and without the scrubbing that irritates darker skin."
+  },
+  "suits": [
+    "Dull, uneven body skin",
+    "Small bumps on the arms and thighs ([[keratosis pilaris]], see also 21.15)",
+    "Darker skin prone to marks from friction, which a grain scrub does not suit",
+    "Preparation for a spray tan, a few days before"
+  ],
+  "contra": {
+    "items": [
+      "Cuts, wounds, sunburn, an infection or a rash on the area",
+      "[[eczema]] or [[psoriasis]] in a flare",
+      "[[isotretinoin (e.g. Roaccutane)]] tablets (tablets for acne) now or in the last six months",
+      "A retinoid or retinol on the body in the last week: postpone",
+      "Shaving or waxing on the area in the last 48 hours",
+      "Strong sun or a sunny holiday in the coming week: postpone",
+      "A previous reaction to an acid or an enzyme",
+      "Pregnancy and breastfeeding: no acid (AHA). Enzyme only, and only after a conversation"
+    ],
+    "why": "<b>Why:</b> an acid and a retinoid each remove a different layer of the same protection. Together, or on shaved skin, they go too deep. Sun after a peel increases burning and marks.",
+    "adapt": [
+      "Pregnancy and breastfeeding: only after a conversation. Enzyme only, no acid, on a small area, and no heat",
+      "Darker skin: [[mandelic acid]] or lactic acid at the low end, or an enzyme, with a patch test first",
+      "Sensitive skin: enzyme only at the first treatment"
+    ]
+  },
+  "adjust": {
+    "intro": "The product and the time are decided by the [[Fitzpatrick scale]], the thickness of the skin and the {{form:peel}}. The strength is always that of a ready-made professional body product, as the manufacturer says. When in doubt, the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI) prone to marks from friction, thin, very dry or sensitive skin, a history of [[eczema]], a pregnant client, and a client having this treatment for the first time.",
+      "m": "Fair to medium skin (Fitzpatrick II–III), with no particular sensitivity.",
+      "r": "Thick, rough skin, for example on the knees, elbows and heels, that has already had the treatment with no unusual reaction."
+    },
+    "rows": [
+      [
+        "Preparation time",
+        "Two weeks: sunscreen on exposed areas and no tanning",
+        "One week",
+        "One week"
+      ],
+      [
+        "Patch test",
+        "48 hours before (or the manufacturer's time, if longer), on the inner arm",
+        "At the first treatment",
+        "When you change product"
+      ],
+      [
+        "Stopping retinol on the body",
+        "A week before and a week after",
+        "A week before and a week after",
+        "A week before and a week after"
+      ],
+      [
+        "First treatment",
+        "Enzyme, or the manufacturer's shortest time",
+        "The manufacturer's low end",
+        "The manufacturer's low end"
+      ],
+      [
+        "When to step up",
+        "Only after 2 calm treatments",
+        "After a calm treatment",
+        "After a calm treatment, within the manufacturer's range"
+      ],
+      [
+        "Endpoint",
+        "Slight tingling, with no redness",
+        "Light, even pink",
+        "Even pink"
+      ],
+      [
+        "Interval between treatments",
+        "4 weeks",
+        "3–4 weeks",
+        "3 weeks"
+      ],
+      [
+        "Season",
+        "Autumn and winter",
+        "Autumn and winter are better",
+        "All year, with protection"
+      ]
+    ],
+    "why": "<b>Why:</b> on darker skin any irritation can leave a mark ([[PIH]]). So you start with an enzyme or a slow acid, wait longer and avoid the sun. What looks light pink on fair skin is hardly visible on darker skin, so there you go by the time and by how it feels."
+  },
+  "prep": {
+    "cards": [
+      [
+        "A week before",
+        "She stops retinol and home exfoliants on the body. Sunscreen on exposed areas."
+      ],
+      [
+        "On the day of the treatment",
+        "No shaving for two days before, and no rich body cream in the morning."
+      ]
+    ],
+    "why": "<b>Why:</b> retinol and home exfoliants thin the top layer, and shaving opens tiny cracks. Each of them makes the acid go deeper."
+  },
+  "equipment": [
+    "A professional enzyme or AHA body exfoliant",
+    "A wide brush, disposable gloves, a bowl",
+    "Neutraliser or water, as the manufacturer instructs",
+    "Damp towels, cold towels",
+    "A soothing body cream and sunscreen",
+    "A timer"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "body",
+    "peel",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}}, the {{form:body}} and the {{form:peel}}, and signs the {{form:treatment-consent}}. Ask about retinol, home exfoliants, planned sun and shaving.",
+      "why": "<b>Why every time:</b> medicines, blood pressure, pregnancy and the state of the skin change from one visit to the next. The answers here decide whether you treat and in which column.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the \"when not to treat\" list applies, or the client is not sure and does not want to answer: do not treat today."
+    },
+    {
+      "title": "Looking at the skin",
+      "text": "The client is in disposable briefs, covered with a towel. Uncover one area at a time and look: sunburn, scratches, shaved areas, eczema and moles.",
+      "why": "<b>Why before you touch:</b> on broken, burnt or flaring skin, every product stings and every bit of friction makes it worse. You only see it if you look first.",
+      "check": "The skin is intact, with no cuts, sunburn or rash.",
+      "stop": "A wound, an unexplained rash, a mole that has changed or an infection: skip the area, and if needed refer her to her GP."
+    },
+    {
+      "title": "Cleansing",
+      "text": "Cleanse the area with a gentle product and dry it well.",
+      "why": "<b>Why dry it:</b> on wet skin the acid spreads unevenly and penetrates faster.",
+      "check": "The skin is clean and dry.",
+      "stop": "The skin is already going red from the cleansing: move to an enzyme, or postpone."
+    },
+    {
+      "title": "Application",
+      "text": "A thin, even layer with a brush, area by area. Start the timer at the first stroke. Not on the inner thighs, the groin or the chest.",
+      "why": "<b>Why a timer:</b> on the body you are covering a large area, and it is easy to lose track of time. The time is measured from the first stroke, not the last.",
+      "check": "The layer is even, and the delicate areas are covered with a towel.",
+      "stop": "Strong stinging or red patches: remove it at once."
+    },
+    {
+      "title": "Waiting and watching",
+      "text": "Ask every minute how it feels. Look at the colour of the skin. On darker skin, rely on the timer and on how it feels.",
+      "why": "<b>Why ask:</b> what the client feels comes before what you can see, especially on darker skin.",
+      "check": "Slight, even tingling, within the manufacturer's time.",
+      "stop": "Stinging that the client rates as strong, or white on the skin: remove and cool."
+    },
+    {
+      "title": "Removal or neutralising",
+      "text": "As the manufacturer instructs: water, neutraliser or damp towels. Start with the first area you applied.",
+      "why": "<b>Why the first area first:</b> the product on the first area has been on the skin the longest.",
+      "check": "No product is left, and the tingling settles.",
+      "stop": "The tingling does not go down: cold towels and water again."
+    },
+    {
+      "title": "Calming and protection",
+      "text": "A soothing body cream, and sunscreen on every area that will be exposed to the sun.",
+      "why": "<b>Why protection:</b> in the days after a peel the top layer is thin, and the sun leaves marks faster.",
+      "check": "The skin is calm, and the client knows what to do in the coming week."
+    }
+  ],
+  "after": {
+    "items": [
+      "No direct sun and no tanning for a week, sunscreen on exposed areas",
+      "No retinol and no home exfoliants for a week",
+      "No shaving or waxing for 48 hours",
+      "No sauna, hot tub or pool for 48 hours",
+      "Light flaking is possible. Do not pick it off"
+    ],
+    "why": "<b>Why:</b> in these days the skin reacts more strongly to sun and irritation. Either can turn a gentle peel into a mark or lasting redness."
+  },
+  "doctor": "Refer her to her GP if you see: blisters, an open wound or a burn after the treatment. Redness, swelling or itching that do not pass within 48 hours. A dark mark that is developing. A mole or spot that has changed. If it is urgent, NHS 111.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "A course of 4–6 treatments, every 3–4 weeks, then maintenance once every two months."
+      ],
+      [
+        "Records you must keep",
+        "Product, batch, the exact time on each area, the endpoint and the reaction. A photo in the same lighting, only with written consent."
+      ]
+    ],
+    "why": "<b>Why record it:</b> without the exact time you cannot safely step up at the next treatment."
+  },
+  "tip": "UK prerequisites: England plans to bring the acid (AHA) version of this treatment into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Before you offer it, see Working in England (1.23) at the front of the book. On the body the area is large, and that is where you lose control of the time. Divide the body into areas, and apply to the next area only after you have removed the product from the one before.",
+  "glossary": [
+    [
+      "enzyme exfoliant",
+      "An exfoliant in which enzymes from fruit, such as papaya or pineapple, break down the dead cells. No acid and no scrubbing."
+    ],
+    [
+      "AHA (alpha hydroxy acids)",
+      "Fruit acids, such as lactic and glycolic. They loosen the bond between dead skin cells in the top layer."
+    ],
+    [
+      "lactic acid",
+      "A gentle AHA. It loosens the bond between dead skin cells and adds moisture to the skin."
+    ],
+    [
+      "mandelic acid",
+      "An AHA with a large molecule that penetrates slowly. It irritates less, so it suits darker skin and skin with acne."
+    ],
+    [
+      "keratosis pilaris",
+      "Small, rough bumps at the openings of the hair follicles, mainly on the backs of the arms and on the thighs. It is how the skin is built, not an infection and not dirt."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and rarely burns."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, friction, a spot or a treatment that was too strong. Common on darker skin, and it can stay for months."
+    ],
+    [
+      "eczema",
+      "A chronic inflammation of the skin with dryness, redness and itching. In a flare the skin is damaged, and you do not treat it."
+    ],
+    [
+      "psoriasis",
+      "A chronic skin disease with red, raised patches covered in silvery scales. In a flare, do not treat the area."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "Prescription tablets for severe acne. The skin becomes thin, dry and easily injured, so during treatment and for six months after it, no peels, no extractions and no waxing."
+    ]
+  ],
+  "purpose": "To brighten and smooth dull or rough body skin with a gentle chemical exfoliation, without scrubbing.",
+  "sources": [
+    "Cosmetic limits for acids in professional and ready-made products (EU regulations and FDA, background research for the peels chapter)",
+    "Background research for the peels chapter: notes by body area (back, underarms, knees and elbows, scalp)",
+    "Background research for the body chapter: body scrubs and wraps, contraindications, and no slimming or detox promises",
+    "DermNet: isotretinoin, no peels or waxing during treatment",
+    "This book's pregnancy and breastfeeding policy: what is allowed, what only after a conversation and what is postponed"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "The top layer of the skin"
+    ],
+    [
+      "Skin types",
+      "All, darker skin in the stricter column"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, enzyme only"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks, as a course"
+    ],
+    [
+      "Level",
+      "Experienced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Applying to the whole body and then starting to remove",
+      "Area by area, with the timer running from the first stroke."
+    ],
+    [
+      "Skipping the question about retinol on the body",
+      "Ask about every active body cream, not only about the face."
+    ],
+    [
+      "A peel before a sunny holiday",
+      "Postpone it until after the holiday."
+    ],
+    [
+      "Looking for redness on darker skin",
+      "Rely on the timer and on how it feels."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This exfoliant works by itself, with no scrubbing. You will feel a slight tingle. If it gets stronger, tell me straight away.\""
+    ],
+    [
+      "During",
+      "\"From one to ten, how much is it tingling now?\""
+    ],
+    [
+      "After",
+      "\"A week with no sun, no retinol and no exfoliating at home. If it flakes a little, do not pick it off.\""
+    ]
+  ]
+}

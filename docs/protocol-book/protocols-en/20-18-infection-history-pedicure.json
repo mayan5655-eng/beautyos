@@ -1,0 +1,298 @@
+{
+  "id": "20-18-infection-history-pedicure",
+  "chapter": 20,
+  "chapterTitle": "Pedicure (cosmetic only, with podiatrist referrals)",
+  "number": "20.18",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Pedicure after a history of infection",
+  "subtitle": "A client who had an infection after a pedicure, or who had foot treatment in unclear conditions, for example abroad or in a fish spa: screening by questions and by eye, everything single-use or sterilised, and referral of any suspicious lesion.",
+  "tags": [
+    "Depth: dead skin and nail plate only",
+    "50 minutes",
+    "All skin types",
+    "Every 4–6 weeks"
+  ],
+  "what": {
+    "text": "An ordinary cosmetic pedicure, with two additions: thorough screening beforehand (questions about the previous infection, and a check of the foot and lower leg), and an especially high standard of hygiene during the treatment. Any lesion you cannot identify is not treated; refer her to her GP.",
+    "why": "<b>Why it works like this:</b> infections after pedicures have been documented. In one outbreak in California more than a hundred clients developed boils on the lower legs from bacteria that grew in the pipes of whirlpool foot spas, and shaving the legs before the treatment increased the risk. Fungi, warts and blood-borne viruses also pass on tools. A client who has been ill once comes in worried, and sometimes with a lesion that has not fully healed."
+  },
+  "suits": [
+    "A client who had an infection, wounds, boils or fungus after a pedicure in the past",
+    "A client who had a pedicure in a fish spa, a whirlpool foot spa or in unclear conditions",
+    "A client with a weak immune system who asks for a high standard of hygiene",
+    "All skin tones, and a client who is pregnant or breastfeeding"
+  ],
+  "contra": {
+    "items": [
+      "A boil, wound, red lump, spots of pus or a fresh scar on the lower leg or foot: do not treat, and refer her to her GP",
+      "Wounds that have not healed for weeks, even small ones: do not treat, and refer her to her GP",
+      "Peeling and itching between the toes ([[athlete's foot]]) or a thick, yellow nail ([[onychomycosis]]): do not treat the area, and refer her",
+      "A [[viral wart]] on the foot: do not touch it, use separate tools, and refer her (see 18.24)",
+      "Legs shaved today or yesterday: postpone the treatment"
+    ],
+    "why": "<b>Why:</b> a lesion you cannot identify may be an active infection. Water, the file and friction spread it to the rest of the leg and to the next client. Tiny shaving cuts are the opening through which bacteria from the water get in.",
+    "adapt": [
+      "Diabetes: follow 20.8",
+      "A weak immune system (chemotherapy, medicines that suppress the immune system): dry pedicure only, no soak",
+      "Pregnancy and breastfeeding: fine, in the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "Here the adjustment is the level of care in hygiene and in contact with the skin. Decide the group by what the client tells you, the check, and the time since the infection. The [[Fitzpatrick scale]] matters mainly for scars: on darker skin an old boil leaves a dark mark. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "An infection in the last six months, a weak immune system, diabetes, fresh scars on the lower leg, a client who does not know what she had.",
+      "m": "An infection that healed completely more than six months ago, intact skin.",
+      "r": "Treatment in unclear conditions with no infection, intact, healthy skin."
+    },
+    "rows": [
+      [
+        "Water",
+        "No soak. A dry pedicure (20.2)",
+        "A short soak in a lined foot bath",
+        "A short soak in a lined foot bath"
+      ],
+      [
+        "Tools",
+        "Sterilised metal tools in a sealed pouch, everything else single-use",
+        "Sterilised metal tools, everything else single-use",
+        "Sterilised metal tools, single-use items as usual"
+      ],
+      [
+        "Exfoliating the lower leg",
+        "None",
+        "Gentle, only on intact skin",
+        "Gentle"
+      ],
+      [
+        "Smoothing hard skin",
+        "Gentle filing only",
+        "Foot file",
+        "Foot file, or an e-file with a disposable sanding cap"
+      ],
+      [
+        "Lower leg massage",
+        "None",
+        "Light stroking",
+        "Normal"
+      ],
+      [
+        "Towels",
+        "Disposable",
+        "Disposable or freshly laundered",
+        "Freshly laundered for this client"
+      ]
+    ],
+    "why": "<b>Why:</b> water is how bacteria of the kind that caused the outbreak reached the skin, so in the stricter column you do without it. Exfoliating grains and massage on a lower leg with fresh scars irritate the skin and spread whatever is still there."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her not to shave or remove hair from her legs before the treatment. Ask briefly what happened and when."
+      ],
+      [
+        "Before you start",
+        "The consultation form and the nail section. Ask: what happened, when, where, whether she had medical treatment and whether it healed completely."
+      ]
+    ],
+    "why": "<b>Why ask when:</b> an infection that healed long ago changes little. An infection from a few weeks ago may still be active under the skin."
+  },
+  "equipment": [
+    "An ordinary foot bath, not a [[whirlpool foot spa]], with a [[single-use foot bath liner]]",
+    "Sterilised metal tools in a sealed pouch with a date and an indicator",
+    "Single-use files, abrasive pads, orange sticks, toe separators and towels",
+    "A good lamp and a magnifying glass",
+    "Disposable gloves, and a spare pair to change into",
+    "Skin antiseptic, sterile gauze",
+    "A record card with a diagram of the foot and lower leg"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Conversation and forms",
+      "text": "The client fills in the {{form:general}} and the {{form:nails}}, and signs the {{form:treatment-consent}}. Ask quietly and without judgement: what happened? When? Where did you have the treatment? Did you see a doctor? Has it all healed? Have you shaved your legs in the last few days?",
+      "why": "<b>Why without judgement:</b> a client who feels blamed will not tell you the wound has not healed yet. You need all the information to decide.",
+      "check": "It is clear to you what happened, when, and whether it has healed.",
+      "stop": "An infection still being treated, or a wound that has not healed: do not treat, and refer her."
+    },
+    {
+      "title": "Checking the foot and lower leg",
+      "text": "The client is seated, with her lower legs bare up to the knee. In good light and with a magnifying glass, check the lower legs front and back: lumps, red spots, boils, fresh scars, shaving cuts. Then the foot as in a classic pedicure, and between all the toes. Mark every finding on the diagram.",
+      "why": "<b>Why the lower leg too:</b> in the documented outbreak, the boils appeared on the lower legs, in the area that had been in the water. A small lesion there is easy to miss when you look only at the foot.",
+      "check": "The skin is intact, and any old scars are flat with no redness.",
+      "stop": "A red lump, boil, wound or a lesion you cannot identify: do not treat, and refer her to her GP."
+    },
+    {
+      "title": "A fully hygienic station",
+      "text": "Disinfect the surface and the foot bath before the client, following 20.19, and line the foot bath with a new liner. Wash your hands, new gloves. Open the pouch of sterilised tools in front of the client and show her the date and the indicator. All porous items are new out of their packaging.",
+      "why": "<b>Why show her:</b> a client who has been ill once wants to see that the tools are clean. It is also the procedure the hygiene specification this book follows (1.16) requires at every treatment.",
+      "check": "The pouch is sealed and undamaged, the indicator has changed colour, and the client has seen it.",
+      "stop": "A pouch that is open, undated, or whose indicator has not changed: do not use it."
+    },
+    {
+      "title": "Pedicure according to the column",
+      "text": "In the stricter column: a dry pedicure following 20.2. In the standard and less strict columns: a short soak in the lined foot bath, then a classic pedicure following 20.1. Cutting straight across, a soft push, smoothing hard skin with a file. Do not touch scars or skin that is not intact.",
+      "why": "<b>Why intact skin only:</b> a fresh scar and skin that was injured are sensitive, and rubbing or an abrasive on them can open them.",
+      "check": "The foot has been treated, and the skin is still intact.",
+      "stop": "A spot of blood: stop, press with sterile gauze, apply antiseptic, and the tool goes for sterilisation. Record it."
+    },
+    {
+      "title": "Finishing and her own towel",
+      "text": "Exfoliation and massage following the table. Dry well between the toes with a towel as in the table: disposable in the stricter column, or a laundered towel that no other client has used since it was washed. Cream and polish.",
+      "why": "<b>Why a clean towel:</b> a towel soaks up water and skin. In the stricter column you take no risks.",
+      "check": "The skin is dry and clean, and the client is calm."
+    },
+    {
+      "title": "After the client: foot bath, tools and log",
+      "text": "The liner goes from the foot bath into the bin, and you wipe and disinfect the foot bath following 20.19. Metal tools go into a closed container marked \"used\". Then clean them with water, soap and a brush, rinse, dry with disposable paper, and pass them on for [[high-level disinfection]] or [[sterilisation]] according to the kind of contact. File, buffers, orange stick and toe separators go in the bin, or are given to the client. This time send all the tools for sterilisation, including those that usually only need high-level disinfection.",
+      "why": "<b>Why clean first:</b> disinfectant does not get through skin residue. A tool that has not been cleaned is not really disinfected, even if it sat in the container. A tool that has had blood on it goes for sterilisation in every case.",
+      "check": "The foot bath is dry and entered in the [[cleaning log]], the used tools are in the closed container, and the station is ready for the next client."
+    }
+  ],
+  "after": {
+    "items": [
+      "Do not shave the legs for a day or two after the treatment",
+      "Dry well between the toes",
+      "Redness, a lump, a spot of pus or a wound on the foot or lower leg in the following weeks: see her GP, or NHS 111 if it is urgent, and let you know. Redness that is spreading, a fever or feeling very unwell: A&E or 999",
+      "Do not use other people's tools, towels or flip-flops"
+    ],
+    "why": "<b>Why:</b> in the documented outbreak, the boils appeared even weeks after the treatment. If something appears, you need to know, so you can check your procedures and your log."
+  },
+  "doctor": "Refer her to her GP if you see: a boil, a red, painful lump, spots of pus or a wound on the lower leg or foot (NHS 111 if it is urgent; redness that is spreading, a fever or feeling very unwell: A&E or 999). A wound that has not healed for weeks. A scar that goes red or swells. Peeling and itching between the toes, a thick, yellow nail or a wart: to her GP or an HCPC-registered [[podiatrist]].",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 4–6 weeks. At every visit ask again and check the lower legs too."
+      ],
+      [
+        "Records you must keep",
+        "What the client told you, a diagram with the findings, the column, the sterilisation pouch number or date, and every referral."
+      ]
+    ],
+    "why": "<b>Why record the pouch:</b> if an infection appears, the records show which tools were used and that they were sterilised. That protects the client and you."
+  },
+  "tip": "Do not promise the client \"there are no infections here\". Tell her what you do: a foot bath with no pipes, a new liner, sterilised tools she watches being opened. The client needs to see a process, not hear a promise.",
+  "glossary": [
+    [
+      "athlete's foot",
+      "A fungal infection of the skin, mainly between the toes: white peeling, cracks, itching and sometimes a smell. It is contagious. Refer her to a pharmacist or her GP, and do not treat the area."
+    ],
+    [
+      "onychomycosis",
+      "A fungal infection of the nail: thick, yellow, white or grey, crumbling or lifting, usually on the big toe. It is contagious. A beauty therapist does not diagnose it, treat it or coat it."
+    ],
+    [
+      "viral wart",
+      "A harmless growth on the skin caused by a virus, and contagious. On the foot it looks like rough skin, sometimes with small black dots, and it breaks the lines of the skin. Do not touch it, refer her."
+    ],
+    [
+      "podiatrist",
+      "A health professional registered with the Health and Care Professions Council (HCPC) who treats problems of the foot: corns, ingrown toenails, fungal infection, wounds and the diabetic foot. In the UK \"podiatrist\" and \"chiropodist\" are protected titles. A beauty therapist never presents herself as either."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest, type VI the darkest. On darker skin hard rubbing or a scratch more easily leaves a dark mark."
+    ],
+    [
+      "whirlpool foot spa",
+      "A foot bath with jets and pipes that swirl the water. The hygiene specification this book follows (1.16) does not allow it, because dirt and bacteria build up in the pipes and do not come out with cleaning."
+    ],
+    [
+      "single-use foot bath liner",
+      "A plastic liner that lines the foot bath and is thrown away after every client. The water does not touch the bath itself."
+    ],
+    [
+      "high-level disinfection",
+      "Strong disinfection by heat or a chemical product, for tools that touch skin that may not be intact without penetrating it, such as toenail clippers and pushers. Clean the tool with soap, water and a brush before you disinfect it."
+    ],
+    [
+      "sterilisation",
+      "A process that kills all bacteria, viruses and spores, in an autoclave or a dry heat oven. Required for every tool that has penetrated the skin or had blood on it. The tools are packed in a pouch with a date and a colour indicator."
+    ],
+    [
+      "cleaning log",
+      "A sheet or file where you record, after every client, when the foot bath was cleaned and disinfected, with what and by whom. In an inspection it shows the procedure is really carried out."
+    ]
+  ],
+  "purpose": "To give a safe pedicure to a client with a history of infection or of treatment in unclear conditions: screening by questions and a check, full hygiene, and referral of any suspicious lesion.",
+  "sources": [
+    "Vugia et al., 2005: bacteria in 29 of 30 whirlpool foot spas, an outbreak at a salon with more than a hundred clients (from the study by Winthrop et al., 2002), leg shaving as a risk factor (PMC3320319)",
+    "Ministry of Health uniform specification for item 1.4a (Israel; manicure and pedicure): foot baths, disposable liners, disinfection and sterilisation",
+    "Business Licensing Regulations (proper sanitary conditions for non-medical businesses treating the human body) (Israel, 1992)",
+    "Reviews of the spread of warts and infections after beauty treatments (PMID 26203322, PMID 33911422)",
+    "Health and Safety Authority (Ireland): contagious infections in nail services, gloves and dust",
+    "NHS and DermNet: nail fungus, risk groups, and people with diabetes seeing a doctor",
+    "California Board of Barbering and Cosmetology: safe pedicure advice, hard skin is smoothed and not removed, no razor tools for hard skin (for comparison, not UK law)",
+    "General professional knowledge of pedicure technique (not verified in an open source, for review by a professional reviewer)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "50 minutes"
+    ],
+    [
+      "Depth",
+      "Dead skin and nail plate only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Fine, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Every 4–6 weeks"
+    ],
+    [
+      "Level",
+      "Experienced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Checking only the foot",
+      "Check the lower legs too, front and back."
+    ],
+    [
+      "Treating \"around\" a boil",
+      "Any lesion you cannot identify: do not treat, and refer her to her GP."
+    ],
+    [
+      "Ignoring shaving done yesterday",
+      "Legs shaved today or yesterday: postpone."
+    ],
+    [
+      "Opening the tool pouch before the client comes in",
+      "Open it in front of her, and show her the date and the indicator."
+    ],
+    [
+      "Promising there will be no infection",
+      "Explain the process, with no promises."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Tell me what happened that time, and when. It helps me decide how to work today.\""
+    ],
+    [
+      "During",
+      "\"Look, I am opening the tools in front of you, and the foot bath has a new liner and no pipes.\""
+    ],
+    [
+      "After",
+      "\"No shaving for a day or two, and if a lump or a wound appears on your leg in the next few weeks, see your GP and let me know.\""
+    ]
+  ]
+}

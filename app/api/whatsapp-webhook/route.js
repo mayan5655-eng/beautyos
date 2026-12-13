@@ -23,6 +23,8 @@ import { buildBotMessages, loadRecentTurns, recordInbound } from "../../../lib/w
 import { sendWhatsApp } from "../../../lib/whatsapp";
 import { dayHoursFrom } from "@/lib/businessHours";
 import { buildSystemPrompt } from "@/lib/botPrompt";
+import { botSlotsBlock } from "@/lib/botSlotsServer";
+import { botAutoEnabled, botAutoOn, parseVerdict, decideBotAutoSend } from "@/lib/botAuto";
 import { ACTIVE_OR_NULL } from "@/lib/serviceActive";
 import { hit } from "@/lib/rateLimit";
 import { isAuthorizedWebhook, webhookUnauthorized } from "../../../lib/webhookAuth";
@@ -144,7 +146,13 @@ async function generateReply({ message, clientName, tenantId, history = [] }) {
     settingsRes.data && settingsRes.data.length > 0 ? settingsRes.data[0] : {};
   const services = servicesRes.data || [];
 
-  const systemPrompt = buildSystemPrompt({ settings, services, tenantId, appUrl: APP_URL });
+  // Real free times for the treatment she asked about (lib/botSlots.ts). "" unless BOT_BOOKING_ENABLED and this business is
+  // listed in BOT_BOOKING_TENANTS: the prompt is then exactly as before. Her message first, then her earlier ones, newest first.
+  const texts = [message, ...history.filter((t) => t.role === "user").map((t) => t.text).reverse()];
+  const slotsBlock = await botSlotsBlock({ db: supabase, env: process.env, tenantId, settings, services, texts, appUrl: APP_URL });
+  // Stage 2 (lib/botAuto.ts): when the bot may send by itself for this business, it marks its own answer simple or "for her".
+  const autoVerdict = botAutoEnabled(process.env, tenantId) && botAutoOn(settings);
+  const systemPrompt = buildSystemPrompt({ settings, services, tenantId, appUrl: APP_URL, slotsBlock, autoVerdict });
 
   // tenantId here is VERIFIED: the caller resolved it server-side from the
   // GreenAPI instance id on the inbound webhook, not from anything the sender
@@ -164,14 +172,19 @@ async function generateReply({ message, clientName, tenantId, history = [] }) {
   // the client's message stays for her to answer by hand. Cut off mid-reply ("max_tokens") is treated the same way.
   if (aiResponse.stop_reason === "refusal" || aiResponse.stop_reason === "max_tokens") {
     console.warn(`[whatsapp-webhook] no bot reply for tenant ${tenantId}: stop_reason=${aiResponse.stop_reason}`);
-    return "";
+    return { reply: "", auto: false };
   }
 
-  return aiResponse.content
+  const text = aiResponse.content
     .map((b) => (b.type === "text" ? b.text : ""))
     .filter(Boolean)
     .join("\n")
     .trim();
+  if (!autoVerdict) return { reply: text, auto: false };
+  // The verdict line never reaches the client or her queue. Whether this one goes out by itself is decided in code.
+  const { reply, simple } = parseVerdict(text);
+  const decision = decideBotAutoSend({ env: process.env, tenantId, settings, clientText: message, reply, simple, appUrl: APP_URL });
+  return { reply, auto: decision.auto };
 }
 
 // Records "הסר" for one business: her client cards and leads with this phone stop getting marketing. With ack, a short "removed"
@@ -356,7 +369,7 @@ export async function POST(request) {
     await recordInbound(supabase, { tenantId, phone: senderPhone, body: text, source: "greenapi" });
 
     // Generate the reply directly
-    const reply = await generateReply({ message: text, clientName: senderName, tenantId, history });
+    const { reply, auto } = await generateReply({ message: text, clientName: senderName, tenantId, history });
 
     if (!reply) {
       return Response.json({ ok: true, noReply: true });
@@ -368,6 +381,8 @@ export async function POST(request) {
       name: senderName || "לקוחה",
       type: "ai_agent_reply",
       tenantId,
+      // A simple answer she allowed to go out by itself (lib/botAuto.ts); otherwise a draft in her queue, as before.
+      botAuto: auto === true,
     });
 
     return Response.json({ ok: true });

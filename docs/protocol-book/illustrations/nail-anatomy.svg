@@ -1,0 +1,12 @@
+<svg viewBox="0 0 340 250" font-family="Heebo,sans-serif" font-size="12" fill="#1F3A30"><defs><marker id="na" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1F3A30"/></marker></defs>
+<path d="M120 245 L120 95 C120 40 145 14 170 14 C195 14 220 40 220 95 L220 245" fill="#F6E3DA" stroke="#2B4A3E" stroke-width="1.6"/>
+<path d="M134 150 L134 70 C134 40 150 26 170 26 C190 26 206 40 206 70 L206 150 C206 158 198 162 170 162 C142 162 134 158 134 150Z" fill="#FBEDE9" stroke="#2B4A3E" stroke-width="1.4"/>
+<path d="M134 70 C134 40 150 26 170 26 C190 26 206 40 206 70 C200 60 186 56 170 56 C154 56 140 60 134 70Z" fill="#fff" stroke="#2B4A3E" stroke-width="1"/>
+<path d="M150 148 C156 136 184 136 190 148" fill="#fff" stroke="#9FB09A" stroke-width="1"/>
+<path d="M134 156 C142 166 198 166 206 156" fill="none" stroke="#E9A9A1" stroke-width="3"/>
+<path d="M126 176 C140 168 200 168 214 176" fill="none" stroke="#2B4A3E" stroke-width="1.4"/>
+<g stroke="#1F3A30" stroke-width="1" fill="none" marker-end="url(#na)">
+<path d="M262 40 L200 40"/><path d="M262 100 L208 100"/><path d="M262 150 L186 146"/><path d="M262 178 L208 162"/><path d="M262 214 L210 178"/><path d="M78 110 L130 110"/></g>
+<g text-anchor="start" direction="rtl"><text x="335" y="44">הקצה החופשי</text><text x="335" y="104">לוחית הציפורן</text><text x="335" y="150">הסהר</text><text x="335" y="182">הקוטיקולה</text><text x="335" y="218">קפל העור</text></g>
+<text x="74" y="114" text-anchor="start" direction="rtl">דופן הצד</text>
+</svg>

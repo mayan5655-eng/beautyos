@@ -1,0 +1,313 @@
+{
+  "id": "10-01-blue-led-acne-series",
+  "chapter": 10,
+  "chapterTitle": "Devices: light (LED), oxygen and cold",
+  "number": "10.1",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Blue LED for acne: a course",
+  "subtitle": "Blue light in a close-set course, several treatments a week, for skin with mild to moderate red spots. Check sensitivity to light before anything else.",
+  "tags": [
+    "Depth: light, no heat",
+    "20–30 minutes",
+    "Mild to moderate inflamed acne",
+    "Several times a week, about 4 weeks"
+  ],
+  "what": {
+    "text": "Blue [[LED]] light is absorbed by substances that acne bacteria produce, and this damages the bacteria. You place a panel over the face for the time the manufacturer sets, in a close-set course. There is no heat, no peeling and no downtime.",
+    "why": "<b>What is known:</b> blue light has moderate evidence for improving inflamed spots, mainly as an addition to good home care. Manufacturers describe a course of several treatments a week over about four weeks. Blackheads and deep lumps do not respond to light."
+  },
+  "suits": [
+    "Mild to moderate [[inflamed acne]]: red spots and whiteheads",
+    "A client who cannot have, or does not want, acids at the moment",
+    "Teenagers with a parent's consent, and adults. In England, 18 or over is proposed under the planned licensing scheme, so check the current position before treating anyone under 18",
+    "Darker skin, in the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "Taking a medicine or supplement that increases [[light sensitivity]] (tetracycline-type antibiotics, isotretinoin (e.g. Roaccutane), St John's wort and others): no light treatment",
+      "Known light sensitivity, an illness that gets worse in light, or a [[light patch test]] that left redness, itching or a mark",
+      "Epilepsy or seizures, in the client or in you: flickering light can trigger a seizure",
+      "Pregnancy and breastfeeding: no LED treatment. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Active cancer or current cancer treatment: no light treatment",
+      "A recent steroid (cortisone) injection in the area",
+      "Children: do not treat unless the manufacturer explicitly allows it. Under 18 only with a parent's consent. In England, 18 or over is proposed under the planned licensing scheme, so check the current position",
+      "An open wound, infection or active herpes in the area",
+      "[[cysts]], deep lumps, or acne that leaves scars: refer to a dermatologist before any course"
+    ],
+    "why": "<b>Why:</b> LED light does not heat or damage the skin, but the skin absorbs it. Some medicines and herbs make the skin sensitive to light, and the reaction can be redness or marks. Flickering light can trigger a seizure in someone prone to seizures, and that applies to you too. In pregnancy and breastfeeding the safety has not been tested, so you postpone.",
+    "adapt": [
+      "Fear of enclosed spaces or panic attacks: an open panel over the face, not a mask that encloses it",
+      "[[melasma]] or darker skin prone to marks: stricter column, and check at every treatment that the marks are not darkening",
+      "Retinol or a retinoid at home: not applied before the light, only afterwards or in the evening",
+      "Acne treated by a doctor with a medicine applied to the skin: continue only if the medicine does not increase light sensitivity, and ask at every treatment"
+    ]
+  },
+  "adjust": {
+    "intro": "With blue light the main risk is marks on darker skin, because visible light can deepen pigment. Decide on the group by the [[Fitzpatrick scale]], any tendency to marks after spots, and what came up in the {{form:skin-assessment}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "Darker skin ([[Fitzpatrick scale]] IV–VI), [[melasma]] or a tendency to marks, sensitive skin, first time.",
+      "m": "Fair to medium skin (Fitzpatrick I–III), with no tendency to marks.",
+      "r": "A client who has already had a course with no reaction at all."
+    },
+    "rows": [
+      [
+        "[[light patch test]]",
+        "Before the course and with every new medicine",
+        "Before the course",
+        "Before the course"
+      ],
+      [
+        "Programme time",
+        "The manufacturer's shortest",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Frequency in the course",
+        "At the bottom of the manufacturer's range",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Checking for marks",
+        "At every treatment, with a photo",
+        "Once a week",
+        "Once a week"
+      ],
+      [
+        "Extractions on the same day",
+        "None",
+        "Only ripe whiteheads",
+        "Only ripe whiteheads"
+      ],
+      [
+        "Protection afterwards",
+        "Mineral SPF 50, every day",
+        "SPF 30 or higher",
+        "SPF 30 or higher"
+      ]
+    ],
+    "why": "<b>Why:</b> on darker skin, visible light and the spots themselves raise the risk of a mark ([[PIH]]). So you start with the shortest time and take a photo at every treatment. Extractions on darker skin add irritation, so in the stricter column you leave them out. The exact settings always follow the manufacturer and your training."
+  },
+  "prep": {
+    "cards": [
+      [
+        "At the consultation",
+        "Ask about every medicine, including antibiotics for acne. Do a [[light patch test]] and photograph the starting point."
+      ],
+      [
+        "For every treatment",
+        "Come without make-up if possible. No retinol or acids on the face before the treatment on the same day."
+      ]
+    ],
+    "why": "<b>Why ask about antibiotics:</b> many clients with acne take tetracycline-type antibiotics, and these increase light sensitivity. It is the most common reason not to give a light treatment."
+  },
+  "equipment": [
+    "LED panel with blue light",
+    "Protective eyewear for the client and for you",
+    "Gentle cleanser, products suitable for use with LED",
+    "Camera or phone, in the same lighting",
+    "Non-comedogenic moisturiser, SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "devices",
+    "photo-consent"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and consent",
+      "text": "The client fills in the {{form:general}} and the {{form:devices}}. You complete the {{form:skin-assessment}} and go through the \"when not to treat\" list together: medicines that increase light sensitivity, epilepsy, pregnancy and breastfeeding. The client signs the {{form:treatment-consent}}. Take a \"before\" photo in the same lighting and from the same angle, after the {{form:photo-consent}}.",
+      "why": "<b>Why every time:</b> a new antibiotic or herbal supplement can make the skin sensitive to light, and the client does not always know that it matters.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "She is taking a medicine that increases light sensitivity, or she is pregnant or breastfeeding."
+    },
+    {
+      "title": "Light patch test",
+      "text": "At an earlier visit, do a [[light patch test]]: shine the light on a small area of the forearm for a few minutes, per the manufacturer, and the client checks it over the test period the manufacturer sets. Today, ask what she saw. Repeat the test with every new medicine.",
+      "why": "<b>Why in advance:</b> a reaction to light sometimes appears only after a while. A reaction on the forearm is a warning; a reaction on the whole face is a problem.",
+      "check": "No redness, itching or mark appeared within the test period the manufacturer sets.",
+      "stop": "Redness, itching or a mark appeared on the forearm: no light treatment. Offer a treatment without light."
+    },
+    {
+      "title": "Completely clean skin",
+      "text": "Remove all make-up, including mineral make-up and sunscreen, then cleanse and dry. Apply nothing except a product the manufacturer defines as suitable for use with LED.",
+      "why": "<b>Why:</b> make-up pigments, and especially minerals and sunscreen, reflect and scatter the light, so the skin receives less of it. Warming products or products that react to light do not go under the panel.",
+      "check": "The skin is clean and dry, with no layer of cream.",
+      "stop": "You find a wound, a rash or a mole that has changed: do not shine light on the area, and refer to a doctor."
+    },
+    {
+      "title": "Ripe whiteheads, if any",
+      "text": "In the standard and less strict columns: a few ripe whiteheads only, following 3.9, then disinfect. In the stricter column, skip this step.",
+      "why": "<b>Why only a few:</b> the light works on the bacteria even without extractions. Every extraction is an irritation, and over a course of several treatments a week it builds up.",
+      "check": "Only what comes out with gentle pressure.",
+      "stop": "A deep lump or pain: do not touch it."
+    },
+    {
+      "title": "Protective eyewear and panel",
+      "text": "Protective eyewear for the client and for you. Place the panel as close to the skin as possible, at the distance the manufacturer sets, and choose the manufacturer's blue light programme. Stay in the room for the whole programme.",
+      "why": "<b>Why eyewear for both of you:</b> the light is strong enough to dazzle, even through closed eyelids, and it reflects all around the room. A client is never left alone with a device that is running.",
+      "check": "The eyewear fits closely, the panel is stable, and the client is comfortable.",
+      "stop": "Heat, burning, a headache, dizziness or feeling unwell: switch the panel off."
+    },
+    {
+      "title": "A few minutes of light",
+      "text": "Run the blue light programme to the end. Check from time to time that the client is comfortable and that the eyewear is in place.",
+      "why": "<b>Why to the end:</b> the programme is built around the amount of light the skin needs to receive. Stopping halfway reduces the effect, and running longer adds nothing.",
+      "check": "The skin does not heat up or turn red.",
+      "stop": "Burning, redness or a headache: switch off."
+    },
+    {
+      "title": "Finishing: moisture and protection",
+      "text": "Non-comedogenic moisturiser and SPF 30 or higher, and in the stricter column mineral SPF 50.",
+      "why": "<b>Why protection:</b> healing spots leave marks, and sun deepens them. Daily protection saves months of marks.",
+      "check": "The skin is calm, and the client knows what to do at home."
+    },
+    {
+      "title": "Photos and progress",
+      "text": "Take photos in the same lighting and from the same angle, following the table, and count together with the client how many new spots have appeared since last time.",
+      "why": "<b>Why count:</b> acne has good days and bad days. A count and a photo over the course show the real trend.",
+      "check": "A photo and a number are recorded on the client record."
+    },
+    {
+      "title": "Cleaning the device and record keeping",
+      "text": "Switch the device off. Clean and disinfect the panel surface and the protective eyewear according to the manufacturer's instructions. Record on the client record: the colour, the programme, the time, and the skin's reaction.",
+      "why": "<b>Why record it:</b> at the next treatment you will know where to continue from, and if there is a complaint, the record protects you.",
+      "check": "The equipment is clean and ready for the next client, and the record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "No downtime",
+      "Retinol or acne acids only in the evening, as recommended",
+      "Do not squeeze spots",
+      "Sunscreen every morning",
+      "If she starts a new medicine, she tells you before the next treatment"
+    ],
+    "why": "<b>Why home care:</b> the light helps, but without proper cleansing, acne care and sunscreen, the spots come back quickly."
+  },
+  "doctor": "[[cysts]] and painful lumps, acne that leaves scars, acne with a fever or joint pain, or sudden acne in an adult woman with irregular periods or excess hair: refer to a dermatologist. Also redness that does not pass, a rash, blisters or dark marks in places exposed to the light. A severe headache, a change in vision or a feeling of a seizure during the light: switch off and get medical help. Record it and refer to a doctor.",
+  "series": {
+    "cards": [
+      [
+        "Course",
+        "Several treatments a week for about four weeks, per the manufacturer. Then decide based on the photos and the spot count."
+      ],
+      [
+        "Records you must keep",
+        "At every treatment: programme, time, new medicines, the skin's reaction, a photo and the number of new spots."
+      ]
+    ],
+    "why": "<b>Why record medicines every time:</b> partway through a course a client may be given antibiotics by a doctor, and that stops the light treatment."
+  },
+  "tip": "UK prerequisites: England plans to bring this procedure into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Before you offer it, see Working in England (1.23) at the front of the book. Acne with scars or lumps, or acne that does not improve after a good course, is not a question of more light. Referring to a dermatologist in time is part of your professionalism, and the client will come back to you for the supporting treatments.",
+  "glossary": [
+    [
+      "LED",
+      "Lamps that give out light of a single colour, with almost no heat. Each colour is taken up by the skin differently: blue for skin with spots, red for renewal and calming."
+    ],
+    [
+      "inflamed acne",
+      "Red, swollen or pus-filled spots, as opposed to blackheads and whiteheads alone."
+    ],
+    [
+      "light sensitivity",
+      "A condition in which the skin reacts to light with redness, burning or marks. It can come from an illness, from medicines (tetracycline-type antibiotics, isotretinoin) or from herbal remedies such as St John's wort."
+    ],
+    [
+      "light patch test",
+      "Shine the light on a small area of the forearm for a few minutes and check. Redness, itching or a mark within the test period the manufacturer sets: do not treat."
+    ],
+    [
+      "cysts",
+      "Deep, painful lumps under the skin in severe acne. Do not squeeze them. They are for a dermatologist to treat."
+    ],
+    [
+      "melasma",
+      "Brown patches, usually symmetrical, on the cheeks, forehead and upper lip. Linked to hormones, sun and light, and made worse by heat and irritation."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns. It helps predict the risk of marks."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ]
+  ],
+  "purpose": "To reduce mild to moderate inflamed spots with a close-set course of blue light, together with proper home care.",
+  "sources": [
+    "A review of LED light therapy for the skin (PMC11049838) and the American Academy of Dermatology page on red light",
+    "Instructions for use from manufacturers of professional LED panels: light patch test, eye protection, course frequency",
+    "The American Academy of Dermatology on melasma (visible light can make it worse) and a review of LED on darker skin (PMC10309024)",
+    "DermNet and the American Academy of Dermatology: acne grades and when to refer to a dermatologist",
+    "A technical training booklet from a professional skincare brand on salon devices: electrical contraindications and order of work",
+    "Trivedi et al. 2017, Dermatologic treatments in pregnancy and lactation (PMC5418954), and a review of aesthetic treatments in pregnancy (PMC9364454)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "20–30 minutes"
+    ],
+    [
+      "Depth",
+      "Light, no heat and no damage to the skin"
+    ],
+    [
+      "Skin types",
+      "Mild to moderate acne, darker skin in the stricter column"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "Several times a week, about 4 weeks"
+    ],
+    [
+      "Level",
+      "Intermediate, certified in LED"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Giving light to a client who takes tetracycline-type antibiotics",
+      "Ask about acne medicines at every treatment."
+    ],
+    [
+      "Treating deep lumps with light",
+      "Lumps and scars go to a dermatologist."
+    ],
+    [
+      "Shining light on skin with make-up or sunscreen on it",
+      "Completely clean skin before the panel."
+    ],
+    [
+      "Leaving the room during the programme",
+      "Stay with the client until the end."
+    ],
+    [
+      "Eyewear for the client only",
+      "Protective eyewear for you too."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This is blue light, with no heat. Put the glasses on and close your eyes. If anything is uncomfortable, tell me.\""
+    ],
+    [
+      "During",
+      "\"A few more minutes. I am right here.\""
+    ],
+    [
+      "After",
+      "\"If a doctor gives you a new medicine, antibiotics included, tell me before the next treatment.\""
+    ]
+  ]
+}

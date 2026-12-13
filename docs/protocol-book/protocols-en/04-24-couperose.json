@@ -1,0 +1,275 @@
+{
+  "id": "04-24-couperose",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.24",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Couperose: calming facial for skin with visible capillaries",
+  "subtitle": "Red or purple capillaries visible on the cheeks and nose. No suction, no heat and no pressure. Cold compresses and ingredients that support the blood vessels, and an honest explanation: the capillaries themselves are removed only by a doctor.",
+  "tags": [
+    "Depth: skin surface only",
+    "45 minutes",
+    "Skin with visible capillaries, sensitive",
+    "Every 4 weeks"
+  ],
+  "purpose": "To calm skin with visible capillaries, help prevent new ones, and give the client the right expectations.",
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "With visible capillaries, sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Every 4 weeks"
+    ],
+    [
+      "Level",
+      "Intermediate"
+    ]
+  ],
+  "what": {
+    "text": "[[couperose]] is a condition in which small [[capillaries]] in the skin of the face have dilated and stayed that way. They look like fine red or purple lines, mainly on the cheeks, the sides of the nose and the chin. It can be part of rosacea (4.23), or a separate condition caused by genetics, sun, heat, cold or thin skin. A dilated capillary does not return to its size with a cosmetic treatment. But you can calm the skin, support the blood vessels with ingredients such as vitamin K and [[flavonoids]], and help prevent more capillaries from dilating.",
+    "why": "<b>Why no suction and no heat:</b> dilated blood vessels stretch further under suction, heat and friction, and can break. Anything that gently constricts them, such as cold and supporting ingredients, helps the skin look calmer."
+  },
+  "suits": [
+    "Visible capillaries on the cheeks, the sides of the nose or the chin",
+    "Thin, fair skin that reddens quickly in cold or heat",
+    "A client with rosacea whose main concern is the capillaries",
+    "Pregnancy, when new capillaries sometimes appear (in the stricter column)"
+  ],
+  "contra": {
+    "items": [
+      "Rosacea in a flare-up or with many spots: 4.26 or 4.25",
+      "A capillary that bleeds, a sore that has not healed, or a new red spot that is growing: refer to a doctor",
+      "Red, burning eyes: refer to a doctor",
+      "An active herpes sore, infection or an open wound: postpone"
+    ],
+    "why": "<b>Why a spot that is growing:</b> not every red spot is a capillary. A new spot that is growing or bleeding needs to be examined.",
+    "adapt": [
+      "Blood thinners or a tendency to bruise: very light touch, no tools",
+      "A client who has had laser for capillaries with a doctor: only once the skin has fully healed, and she carries on with what the doctor told her about sun",
+      "Pregnancy and breastfeeding: allowed, in the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "Every column here has no heat, no suction and no pressure. The difference is in the amount of touch and in the exfoliation. Decide using the [[Fitzpatrick scale]] and how thin and reactive the skin is. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Very thin skin, many capillaries, rosacea, pregnancy and breastfeeding, a first treatment.",
+      "m": "A few capillaries, normal skin.",
+      "r": "A few capillaries in relatively thick skin that has already had this treatment with no reaction."
+    },
+    "rows": [
+      [
+        "Heat, steam, suction, brush",
+        "None",
+        "None",
+        "None"
+      ],
+      [
+        "Exfoliation",
+        "None",
+        "Gentle enzyme with no heat, the shorter time",
+        "Gentle enzyme with no heat"
+      ],
+      [
+        "Extractions",
+        "None",
+        "None in the capillary area",
+        "Only outside the capillary area, with minimal pressure"
+      ],
+      [
+        "Cooling",
+        "Cool compresses",
+        "Cold compresses",
+        "Cold compresses"
+      ],
+      [
+        "Touch",
+        "Resting hands",
+        "Light lymphatic drainage",
+        "Light lymphatic drainage"
+      ],
+      [
+        "Interval",
+        "4–6 weeks",
+        "4 weeks",
+        "4 weeks"
+      ]
+    ],
+    "why": "<b>Why no extractions in the capillary area:</b> pressing on skin with capillaries also presses on the blood vessels and can break them, leaving a bruise or a new capillary."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her to arrive without make-up, and not to have a very hot shower beforehand."
+      ],
+      [
+        "Before you start",
+        "Consultation form. Ask about blood thinners, bruising easily, pregnancy, and laser for capillaries."
+      ]
+    ],
+    "why": "<b>Why blood thinners:</b> skin with capillaries on blood thinners bruises even from touch that seems gentle."
+  },
+  "equipment": [
+    "Gentle fragrance-free cleansing milk",
+    "Cold compresses, a bowl of cold water",
+    "Gentle enzyme exfoliant",
+    "Serum or concentrate with ingredients for the blood vessels (vitamin K, flavonoids), following the manufacturer",
+    "Cool gel mask or alginate",
+    "Fragrance-free moisturiser, mineral sunscreen SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and mapping the capillaries",
+      "text": "{{form:general}}, {{form:treatment-consent}} and {{form:skin-assessment}}. Mark on the face map where the capillaries are, and ask how long she has had them and what makes them worse.",
+      "why": "<b>Why map them:</b> you know where not to touch, and at later treatments you can see whether new ones have appeared.",
+      "check": "The capillaries are stable, with no spot that is growing and no bleeding.",
+      "stop": "A new spot that is growing or bleeding: refer to a doctor."
+    },
+    {
+      "title": "Gentle cleanse",
+      "text": "Cleansing milk with your fingertips, removed with a soft pad and cool water.",
+      "why": "<b>Why cool water:</b> hot water dilates the capillaries straight away.",
+      "check": "No new redness."
+    },
+    {
+      "title": "Enzyme exfoliation (not in the stricter column)",
+      "text": "A gentle enzyme for the shorter time, with no hot towel and no covering.",
+      "why": "<b>Why no heat:</b> enzymes work better with warmth, but here the heat does more harm than good.",
+      "check": "No redness.",
+      "stop": "Burning or redness: remove with cool water."
+    },
+    {
+      "title": "Cold compresses",
+      "text": "Compresses following the table (cool in the stricter column), on the cheeks and nose, for a few short rounds.",
+      "why": "<b>Why cold:</b> cold briefly constricts the blood vessels, and the skin looks calmer. It also prepares the skin for the supporting ingredients.",
+      "check": "The capillaries are less noticeable.",
+      "stop": "Pain, or the skin turns white from the cold: stop."
+    },
+    {
+      "title": "Ingredients for the blood vessels",
+      "text": "Serum or concentrate with ingredients for the blood vessels, pressed in without gliding, mainly on the capillary areas.",
+      "why": "<b>Why these ingredients:</b> vitamin K and flavonoids are used in cosmetics to support the walls of the blood vessels and calm redness. They do not make capillaries disappear.",
+      "check": "No stinging.",
+      "stop": "Burning: remove it."
+    },
+    {
+      "title": "Touch and mask",
+      "text": "Touch following the table, then a cool gel mask or alginate.",
+      "why": "<b>Why drainage and not massage:</b> light drainage moves fluid without warming. Ordinary massage warms and dilates.",
+      "check": "The skin does not redden from the touch.",
+      "stop": "Redness rising: stop the touch."
+    },
+    {
+      "title": "Finish and explanation",
+      "text": "Moisturiser and mineral sunscreen. Explain simply: the treatment calms and protects, but a capillary that is already visible will not disappear with cosmetics. Removal is done with laser by a doctor.",
+      "why": "<b>Why say it:</b> a client who expects the capillaries to disappear will be disappointed and leave. A client who understands comes to look after her skin.",
+      "check": "She knows what the treatment does and what it does not."
+    }
+  ],
+  "after": {
+    "items": [
+      "Lukewarm or cool water on the face",
+      "No sauna, hot bath or direct sun",
+      "A scarf or a rich cream in cold and wind",
+      "Mineral sunscreen every morning",
+      "No home suction devices and no facial brushes"
+    ],
+    "why": "<b>Why cold too:</b> a sharp change between cold and heat dilates capillaries. Protection from wind and cold matters as much as protection from heat."
+  },
+  "doctor": "Refer to a doctor when there is a new red spot that is growing or bleeding, capillaries multiplying fast, eye signs, or thickening of the skin of the nose. Capillaries are removed with laser or light by a doctor. A client who wants them gone gets a referral.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 4 weeks, for maintenance. No number of treatments makes capillaries disappear."
+      ],
+      [
+        "Records you must keep",
+        "The capillary map, what you applied, the reaction. A photo in the same lighting, only with written consent."
+      ]
+    ],
+    "why": "<b>Why a map:</b> you can see whether capillaries have been added, and you know when to refer."
+  },
+  "tip": "Ask her how she washes her face. Many clients with capillaries wash in hot water in the shower without thinking. Switching to lukewarm water is the cheapest and most effective change you can suggest.",
+  "glossary": [
+    [
+      "couperose",
+      "Small capillaries that have dilated and show on the surface of the skin, mainly on the cheeks and nose."
+    ],
+    [
+      "capillaries",
+      "The smallest blood vessels. When they are dilated, they show as fine red or purple lines."
+    ],
+    [
+      "flavonoids",
+      "Plant ingredients used in cosmetics to support the blood vessels and calm redness."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun."
+    ]
+  ],
+  "mistakes": [
+    [
+      "Suction or a vacuum device",
+      "No suction on skin with capillaries."
+    ],
+    [
+      "Extractions on the cheeks",
+      "Do not touch the capillary area."
+    ],
+    [
+      "Promising the capillaries will disappear",
+      "Explain that removal is done by a doctor."
+    ],
+    [
+      "A hot towel at the end",
+      "Cool or cold compresses, following the table."
+    ],
+    [
+      "Firm massage",
+      "Light drainage or resting hands."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This treatment calms the skin. Capillaries you already have are removed with laser by a doctor.\""
+    ],
+    [
+      "During",
+      "\"This is cool, and that is what calms the capillaries.\""
+    ],
+    [
+      "After",
+      "\"Lukewarm water only, a scarf in the wind, and sunscreen every day. And if you want to get rid of them, I will give you a referral.\""
+    ]
+  ],
+  "sources": [
+    "American Academy of Dermatology (AAD): skincare for rosacea and visible capillaries",
+    "French Ministry of Health: rosacea and medical treatments for visible capillaries",
+    "Training guides from professional skincare companies: concentrates for the blood vessels and cooling (background research, no wording copied)"
+  ],
+  "reviewed": null
+}

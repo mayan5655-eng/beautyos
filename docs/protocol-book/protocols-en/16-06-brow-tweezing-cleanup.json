@@ -1,0 +1,271 @@
+{
+  "id": "16-06-brow-tweezing-cleanup",
+  "chapter": 16,
+  "chapterTitle": "Threading and brows",
+  "number": "16.6",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Brow tidy with tweezers",
+  "subtitle": "A short appointment between shaping treatments: remove with tweezers only the hairs that have grown outside the line, with tweezers that have had high-level disinfection since the last client.",
+  "tags": [
+    "Depth: skin surface and follicle",
+    "10 minutes",
+    "Everyone",
+    "Between shaping treatments"
+  ],
+  "what": {
+    "text": "Between one wax or thread treatment and the next, single hairs grow outside the line. In a tweezer tidy you remove only those, one at a time, without changing the shape. It is also the treatment that suits when wax is not allowed, for example with retinoids or [[isotretinoin (e.g. Roaccutane)]].",
+    "why": "<b>Why it works:</b> [[slanted tweezers]] grip a single hair close to the root and touch the skin almost only at that point. There is no heat, no product and no rubbing, so this is the gentlest method for the skin."
+  },
+  "suits": [
+    "A regular client between shaping treatments",
+    "A client using retinoids or isotretinoin, or after a peel, when wax or thread is not allowed",
+    "Sensitive skin, [[rosacea]], darker skin ([[Fitzpatrick scale]] IV–VI)",
+    "Pregnancy and breastfeeding"
+  ],
+  "contra": {
+    "items": [
+      "A wound, rash, inflamed spot or infection in the brow area: not until it has healed",
+      "Scaling, broken hairs or bald patches in the brow: do not touch, and refer her to a doctor",
+      "A mole in the brow: do not pluck hairs growing from it",
+      "[[permanent make-up]] that has not yet healed: not on the area"
+    ],
+    "why": "<b>Why:</b> plucking opens the follicle. On infected skin it carries bacteria in, and scaling with broken hairs can be a fungal infection that needs a diagnosis.",
+    "adapt": [
+      "Isotretinoin, now or in the six months after the last tablet: tweezers are allowed, for single hairs only, with gentle stretching, and only when the skin is intact. No thread and no wax",
+      "A client who wants a new shape: not at a tidy. Book a consultation (16.1) and shaping (16.2)",
+      "Darker skin, rosacea, pregnancy and breastfeeding: the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "Even with tweezers you decide the group by the [[Fitzpatrick scale]] and the {{form:brows-lashes}}. The difference is in how many hairs come out and how you cool the skin afterwards.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), thin skin, retinoids or isotretinoin, rosacea, pregnancy and breastfeeding.",
+      "m": "Fair to medium skin (Fitzpatrick II–III), no sensitivity.",
+      "r": "Thick skin and thick hair."
+    },
+    "rows": [
+      [
+        "How many hairs",
+        "Only the ones clearly out of place",
+        "Everything outside the line",
+        "Everything outside the line"
+      ],
+      [
+        "Stretching the skin",
+        "Always, gently",
+        "Always",
+        "Always"
+      ],
+      [
+        "A hair broken off inside the skin",
+        "Leave it",
+        "Leave it",
+        "Leave it"
+      ],
+      [
+        "Cooling afterwards",
+        "A cool compress and antiseptic",
+        "Antiseptic",
+        "Antiseptic"
+      ],
+      [
+        "Time",
+        "Up to 10 minutes",
+        "Up to 10 minutes",
+        "Up to 10 minutes"
+      ],
+      [
+        "Sun afterwards",
+        "No direct sun for 24 hours",
+        "As needed",
+        "As needed"
+      ]
+    ],
+    "why": "<b>Why:</b> digging after a broken hair wounds the skin. On darker skin a small wound like that stays as a mark ([[PIH]]). A broken hair will come out next time."
+  },
+  "prep": {
+    "cards": [
+      [
+        "The tweezers",
+        "Cleaned and given [[high-level disinfection]] since the last client, and kept in a closed container."
+      ],
+      [
+        "The client",
+        "Comes with the agreed line in her records, so you can work to it."
+      ]
+    ],
+    "why": "<b>Why high-level disinfection:</b> the hygiene specification this book follows (1.16) calls for it for tools such as tweezers, which touch skin that may have been broken. Tweezers that have touched blood are sterilised before they are used again."
+  },
+  "equipment": [
+    "[[slanted tweezers]] after high-level disinfection, in a closed container",
+    "Disposable brow brush",
+    "[[skin antiseptic]] and pads",
+    "Gauze, a cool compress",
+    "A mirror for the client",
+    "A \"used tools\" container for the tweezers after the treatment"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "brows-lashes",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Conversation and form",
+      "text": "The client fills in the {{form:general}} and the {{form:brows-lashes}}, and at the first treatment the {{form:treatment-consent}} too. Open her line from her records.",
+      "why": "<b>Why open the records:</b> the tidy keeps to the agreed line. Without the records it is easy to take off one more hair and then another, and change the shape without noticing.",
+      "check": "You know the line and what is allowed today.",
+      "stop": "There is scaling, broken hairs or bald patches: do not treat, and refer her to a doctor."
+    },
+    {
+      "title": "Cleansing and antisepsis",
+      "text": "Clean oil and make-up off the area and apply [[skin antiseptic]]. Wait for it to dry.",
+      "why": "<b>Why clean off oil:</b> tweezers slide on an oily hair and snap it instead of pulling it out.",
+      "check": "The skin is clean and dry."
+    },
+    {
+      "title": "Brushing and spotting",
+      "text": "Brush upwards, and pick out only the hairs outside the line.",
+      "why": "<b>Why brush:</b> a hair that looks out of place lying flat can be part of the brow.",
+      "check": "You know which hairs are coming out.",
+      "stop": "You are not sure whether a hair belongs to the brow: leave it."
+    },
+    {
+      "title": "Plucking",
+      "text": "Stretch the skin. Grip close to the root and pull quickly in the direction of growth.",
+      "why": "<b>Why in the direction of growth:</b> the hair comes out whole. Against the direction it snaps and stays in the skin, and sometimes grows back under the skin (an ingrown hair).",
+      "check": "The hairs come out whole.",
+      "stop": "A drop of blood: press with gauze, and the tweezers go for sterilisation."
+    },
+    {
+      "title": "Mirror, antiseptic and finishing",
+      "text": "A mirror for the client. Gentle antiseptic, and a compress following the table. The tweezers go into the used tools container.",
+      "why": "<b>Why a separate container:</b> that way there is no chance that used tweezers go back into use by mistake before disinfection.",
+      "check": "The skin is calm, and the tweezers are in the used tools container."
+    }
+  ],
+  "after": {
+    "items": [
+      "No touching and no make-up on the brows until the evening",
+      "Small red dots pass within hours",
+      "No plucking at home of anything inside the line"
+    ],
+    "why": "<b>Why no make-up:</b> the follicles are open, and make-up can cause small spots."
+  },
+  "doctor": "Refer her to her GP if there are: scaling, broken hairs or bald patches in the brow. Spots with pus or redness that spreads and does not pass within 48 hours. A mole in the brow that has changed.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Between shaping treatments, when hairs appear outside the line."
+      ],
+      [
+        "Records you must keep",
+        "That the line was kept, roughly how many hairs, and whether there was blood (and the tweezers were sterilised)."
+      ]
+    ],
+    "why": "<b>Why record blood:</b> that way there is a record that the tool was sterilised before the next client."
+  },
+  "tip": "Offer the short tidy at the end of the shaping treatment, with a date. The client keeps her line, and you see her before she plucks at home.",
+  "glossary": [
+    [
+      "slanted tweezers",
+      "Tweezers with a tip cut at an angle. They grip a single hair close to the root."
+    ],
+    [
+      "high-level disinfection",
+      "The disinfection that the hygiene specification requires for tools that touch skin that may not be intact, such as tweezers. By heat or by a product, following the manufacturer. A tool that has touched blood goes for sterilisation."
+    ],
+    [
+      "skin antiseptic",
+      "An antiseptic applied to the skin before hair removal and left to dry. That gives it time to work, as the hygiene specification requires."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "A strong prescription medicine for acne. The skin becomes thin and fragile. During treatment and for six months after the last tablet, no wax and no thread."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest and burns quickly, type VI the darkest. The darker the skin, the more easily irritation leaves a mark."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a cut, a burn or a strong pull. Common on darker skin and can last for months."
+    ],
+    [
+      "permanent make-up",
+      "Pigment implanted into the skin with needles to draw a brow or a line. After every session the skin must heal completely before any treatment in the area."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ]
+  ],
+  "purpose": "To keep the brow line between shaping treatments, with the gentlest method for the skin.",
+  "sources": [
+    "Ministry of Health uniform specification for businesses offering non-medical body treatments (Israel, item 1.4a): single-use thread, disinfecting tools, skin antisepsis before hair removal",
+    "Professional literature on brow shaping and tweezer hygiene",
+    "DermNet NZ: isotretinoin (\"shave rather than wax\" during treatment)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "10 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface and follicle"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Yes"
+    ],
+    [
+      "Frequency",
+      "Between shaping treatments"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Digging after a broken hair",
+      "Leave it for next time."
+    ],
+    [
+      "Tweezers from your pocket or a drawer",
+      "Only from a closed container, after high-level disinfection."
+    ],
+    [
+      "Taking off more and more until the line moves",
+      "Work to the line in her records."
+    ],
+    [
+      "Pulling against the direction of growth",
+      "Always in the direction of growth, close to the root."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Today we are only tidying what has grown outside the line. The shape stays the same.\""
+    ],
+    [
+      "During",
+      "\"A few more hairs under the arch. Would you like to see in the mirror?\""
+    ],
+    [
+      "After",
+      "\"Let us book a short tidy in a few weeks, so you will not need to pluck at home.\""
+    ]
+  ]
+}

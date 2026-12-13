@@ -1,0 +1,298 @@
+{
+  "id": "04-19-acne-peel-series",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.19",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Graded peel series for acne",
+  "subtitle": "Moderate acne: three to five gentle peel treatments, every two weeks, with each treatment built on the reaction to the one before. Start low, step up slowly, and keep in touch between treatments.",
+  "tags": [
+    "Depth: very superficial",
+    "45–60 minutes",
+    "Oily and combination skin",
+    "Course: 3–5 treatments"
+  ],
+  "purpose": "To reduce spots and blockages in moderate acne with a planned course, without causing marks and without damaging the skin barrier.",
+  "glance": [
+    [
+      "Time",
+      "45–60 minutes"
+    ],
+    [
+      "Depth",
+      "Very superficial"
+    ],
+    [
+      "Skin types",
+      "Oily and combination, not sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No. Postpone"
+    ],
+    [
+      "Frequency",
+      "Every two weeks"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "what": {
+    "text": "This course uses a gentle peel that suits acne: [[mandelic acid]] on its own, or a manufacturer's ready-made product that combines mandelic with salicylic acid at a cosmetic strength. At each treatment you add a little only if the previous one went quietly: one more minute, a second layer, or a spot layer on the spots. Between treatments you stay in touch with the client. The peel itself is described in chapter 6 (mandelic on its own in 6.7, combined with salicylic in 6.10); here is the plan for the course.",
+    "why": "<b>Why a graded course:</b> one strong treatment on acne irritates and leaves marks. Several gentle treatments, each adding only a little, reduce blockages and inflammation gradually, and the skin has time to recover in between."
+  },
+  "suits": [
+    "Moderate acne: blockages and red spots, no lumps",
+    "Oily or combination skin",
+    "Darker skin, with care and in the stricter column",
+    "Fresh marks left by spots"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no peel. Postpone and offer a gentle classic facial (3.1)",
+      "Deep lumps, cysts or scars forming: refer to a dermatologist",
+      "Isotretinoin tablets for acne now or in the last six months, or a prescription acne cream or gel: no",
+      "Allergy to aspirin or salicylates: mandelic only, no salicylic",
+      "An active herpes sore, infection, open wound or sunburn: postpone"
+    ],
+    "why": "<b>Why:</b> severe acne needs a doctor, and skin on acne medicines is already peeling and irritated. A peel on top of that injures it.",
+    "adapt": [
+      "Recurring herpes: suggest she asks a doctor about prevention before a peel around the mouth",
+      "Waxing or other facial hair removal in the last week: postpone the peel, because skin after waxing absorbs acid strongly and is damaged",
+      "Darker skin (Fitzpatrick IV–VI): the stricter column, longer preparation, no spot layer in the first treatments",
+      "Under 18: with a parent's consent, the stricter column. In England, 18 or over is proposed under the planned licensing scheme, so check the current position before treating anyone under 18"
+    ]
+  },
+  "adjust": {
+    "intro": "With acne the main risk is a mark that stays. Decide the group using the [[Fitzpatrick scale]], the number of spots and the tendency to marks. The first treatment is always low, in every column.",
+    "who": {
+      "s": "Fitzpatrick IV–VI, many red spots, old marks from spots, under 18.",
+      "m": "Fitzpatrick I–III, moderate acne with no marks.",
+      "r": "Very oily, thick skin, mainly blockages and little inflammation, that has already had a peel with no reaction."
+    },
+    "rows": [
+      [
+        "Home preparation beforehand",
+        "3–4 weeks",
+        "2 weeks",
+        "1–2 weeks"
+      ],
+      [
+        "Patch test",
+        "Always, 48 hours before",
+        "Before the first treatment",
+        "Before the first treatment"
+      ],
+      [
+        "Stopping retinol beforehand",
+        "14 days",
+        "5–7 days",
+        "5 days"
+      ],
+      [
+        "First treatment",
+        "Mandelic at the lowest strength, one layer, the shortest time",
+        "One layer, the manufacturer's shortest time",
+        "One layer, the manufacturer's shortest time"
+      ],
+      [
+        "Stepping up at later treatments",
+        "Time only, a little each time",
+        "Time, or a second layer",
+        "A second layer, and a spot layer on spots"
+      ],
+      [
+        "Ending a layer",
+        "By the clock",
+        "Time is up or even pink",
+        "Time is up or even pink"
+      ],
+      [
+        "Extractions",
+        "Not on the same day",
+        "Not on the same day",
+        "Not on the same day"
+      ],
+      [
+        "Interval",
+        "3 weeks",
+        "2 weeks",
+        "2 weeks"
+      ]
+    ],
+    "why": "<b>Why you stop by the clock in the stricter column:</b> on darker skin redness is hard to see, and by the time you see it, it is already too much. A clock does not get confused. Irritation on darker skin ends in a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "A patch test as in the table. Home preparation: a gentle cleanse, a gentle low-strength acid product as instructed, and sunscreen every day."
+      ],
+      [
+        "Before you start",
+        "The client fills in the {{form:peel}} and signs the {{form:photo-consent}}. A before photo, in the same lighting. Ask about pregnancy, aspirin, acne medicines, and waxing in the last week."
+      ]
+    ],
+    "why": "<b>Why prepare:</b> skin that is already used to a low-strength acid reacts to a peel more evenly, and is less prone to marks."
+  },
+  "equipment": [
+    "Gentle cleanser and degreasing product as the manufacturer directs",
+    "Mandelic acid, or a manufacturer's ready-made mandelic and salicylic product, at a cosmetic strength (UK cosmetics may contain no more than 2% salicylic acid (most products), and a strong BHA peel (e.g. 14–30%) is not a compliant cosmetic in the UK. Use only products whose UK safety assessment covers professional use)",
+    "Neutraliser as the manufacturer directs (if needed), cold water, gauze",
+    "Petroleum jelly for the corners of the eyes, the nostrils and the lips, eye pads",
+    "Hand fan, timer, a separate dish for the acid",
+    "Calming mask, gentle moisturiser, mineral sunscreen SPF 50"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "photo-consent"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, forms and photo",
+      "text": "The client fills in the {{form:general}}, signs the {{form:treatment-consent}}, and fills in the {{form:peel}}, and you complete the {{form:skin-assessment}}. At the first treatment, the {{form:photo-consent}} and a photo. From the second treatment: ask how the skin reacted to the last one.",
+      "why": "<b>Why ask about the last one:</b> redness that lasted more than two days, or heavy peeling: do not step up. Repeat the same level.",
+      "check": "The patch test is quiet, the preparation was done, and the previous treatment went quietly.",
+      "stop": "Lumps, pregnancy, isotretinoin, or a strong reaction to the previous treatment: do not step up, or do not treat."
+    },
+    {
+      "title": "Cleansing and degreasing",
+      "text": "A gentle cleanse, then a degreasing product as the manufacturer directs. Dry thoroughly.",
+      "why": "<b>Why remove oil:</b> on oily skin the acid is absorbed unevenly. Oily spots get less, and drier ones more.",
+      "check": "The skin is dry and not shiny."
+    },
+    {
+      "title": "Protection",
+      "text": "Petroleum jelly on the corners of the eyes, the nostrils, the folds beside the nose and the lips, and on open spots. Damp pads over the eyes. A fan in the client's hand.",
+      "why": "<b>Why on open spots:</b> acid on an open spot stings and leaves a mark.",
+      "check": "All the sensitive areas are covered.",
+      "illustration": "face-protect.svg"
+    },
+    {
+      "title": "Peel layer",
+      "text": "Pour into a separate dish. Apply in a fixed order: forehead, cheeks, nose, chin, and around the mouth last. Time it from the first stroke. Time and strength as in the table and as the manufacturer directs, always low at the first treatment.",
+      "why": "<b>Why a fixed order:</b> you start on the thicker skin and finish on the sensitive skin, so each area gets the time that suits it.",
+      "check": "Light, even pink.",
+      "stop": "Strong burning, uneven redness, or white or grey that is in the skin and does not come off when touched: remove at once with cold water. A white powder sitting on the skin from a product with salicylic acid is crystals (see step 6).",
+      "illustration": "face-order.svg"
+    },
+    {
+      "title": "Spot layer (only from the second treatment, and only as the table allows)",
+      "text": "If the table allows it and the previous treatment went quietly: an extra touch on closed spots only, with a cotton bud, for the shortest time.",
+      "why": "<b>Why only on closed spots:</b> that is where the inflammation is, and where the acid helps. On an open spot it stings.",
+      "check": "The dots are only on the spots.",
+      "stop": "Strong burning: remove."
+    },
+    {
+      "title": "Neutralising and removal",
+      "text": "Neutralise or remove as the manufacturer directs, with cold water, until there is no tingling left. If a white dust of salicylic crystals remains, remove it with water.",
+      "why": "<b>Why tell dust from frosting:</b> white dust that flakes off when touched is acid crystals, not damage. But white that does not come off the skin is a sign to stop and refer.",
+      "check": "No tingling, the skin is light pink.",
+      "stop": "White that stays in the skin, or a blister: cool, record it and refer to a doctor."
+    },
+    {
+      "title": "Calming and finish",
+      "text": "A calming mask, gentle moisturiser and SPF 50 sunscreen.",
+      "why": "<b>Why SPF 50:</b> after a peel the sun darkens marks and creates new ones.",
+      "check": "The redness goes down before she leaves."
+    },
+    {
+      "title": "Keeping in touch between treatments",
+      "text": "Ask for a message the next day and at the end of the week: redness, peeling, burning, new spots. Write it on the record card.",
+      "why": "<b>Why keep in touch:</b> the reaction at home is what decides the next treatment.",
+      "check": "She knows what to send and when."
+    }
+  ],
+  "after": {
+    "items": [
+      "No retinol, acids or home exfoliation for 5–7 days, or until the peeling has finished",
+      "No sauna, heat or sweaty exercise for 48 hours",
+      "Do not peel or squeeze",
+      "SPF 50 sunscreen every morning, and no tanning during the course",
+      "Send a message the next day and at the end of the week"
+    ],
+    "why": "<b>Why until the peeling has finished:</b> under the peeling there is new skin. Active ingredients on it sting and leave a mark."
+  },
+  "doctor": "Refer to a dermatologist when there are lumps or [[cysts]], scarring, or acne that does not improve after the course. Redness, burning or heavy peeling that has not passed within 48 hours, blisters, or white that stays in the skin: refer. Ringing in the ears, nausea or dizziness after salicylic acid: remove it and refer for medical care.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "3–5 treatments every two weeks, and every 3 weeks in the stricter column. Then maintenance every 2–3 months or following 4.20."
+      ],
+      [
+        "Records you must keep",
+        "Product and strength, time for each layer, number of layers, the reaction during the treatment and at home, and a photo in the same lighting."
+      ]
+    ],
+    "why": "<b>Why all the numbers:</b> stepping up between treatments can be built only on what is written down. Without records, you step up from memory and get it wrong."
+  },
+  "tip": "UK prerequisites: England plans to bring this peel course into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Before you offer it, see Working in England (1.23) at the front of the book. Do not step up two parameters in the same treatment. If you added a minute, do not add a layer as well. When something reacts, you will know exactly what caused it.",
+  "glossary": [
+    [
+      "mandelic acid",
+      "An acid with a large molecule that penetrates slowly and evenly. Less redness, it also works against bacteria, and it suits acne and darker skin."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation or a spot. Common and long-lasting on darker skin."
+    ],
+    [
+      "cysts",
+      "Painful, deep lumps in severe acne. They are for a dermatologist to treat."
+    ]
+  ],
+  "mistakes": [
+    [
+      "Stepping up because the client did not feel anything",
+      "Step up only according to the reaction at home, not the feeling in the salon."
+    ],
+    [
+      "Extractions on the same day",
+      "A separate treatment, at least a week later."
+    ],
+    [
+      "Stepping up time and layers together",
+      "One parameter at a time."
+    ],
+    [
+      "Waiting for redness on darker skin",
+      "Go by the clock."
+    ],
+    [
+      "Skipping the message the next day",
+      "Without information from home there is nothing to build the next treatment on."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This is a course of several gentle treatments. Each time we will add a little, only if your skin reacted well to the last one.\""
+    ],
+    [
+      "During",
+      "\"Tingling is fine, use the fan. If it burns strongly, tell me straight away.\""
+    ],
+    [
+      "After",
+      "\"Send me a message tomorrow and at the end of the week. A week with no retinol and no acids, and sunscreen every morning.\""
+    ]
+  ],
+  "sources": [
+    "Professional review of chemical peels in acne: choice of agent, darker skin and preparation",
+    "Reviews of mandelic acid and of combining mandelic and salicylic acid in acne",
+    "Acne protocols from professional peel companies: a course of 3–5 treatments every two weeks and a spot layer (background research, no wording copied)",
+    "European regulatory data on acid limits in cosmetics"
+  ],
+  "reviewed": null
+}

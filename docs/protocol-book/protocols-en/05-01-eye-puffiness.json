@@ -1,0 +1,262 @@
+{
+  "id": "05-01-eye-puffiness",
+  "chapter": 5,
+  "chapterTitle": "Eye and lip area",
+  "number": "5.1",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Reducing eye puffiness",
+  "subtitle": "Morning puffiness under the eyes: cooling with cold tools and gentle drainage movements that move fluid towards the lymph nodes. It can be a short treatment on its own or part of a facial.",
+  "tags": [
+    "Depth: gentle touch on the skin",
+    "20–30 minutes",
+    "All skin types",
+    "As needed, or once a week in a course"
+  ],
+  "what": {
+    "text": "Puffiness under the eyes is mainly linked to fluid and blood vessels, and the skin there is especially thin. In the treatment you cool the area with cold tools or cold pads, and move the fluid with very light, slow, rhythmic movements towards the lymph nodes by the ear and in the neck (the professional term is [[lymphatic drainage]]).",
+    "why": "<b>Why it works:</b> cold narrows small blood vessels and reduces puffiness for a while. The drainage movements help the fluid move. The result shows straight away, but it is temporary: morning puffiness comes back depending on sleep, salt, crying and allergies."
+  },
+  "suits": [
+    "Morning puffiness that goes down during the day",
+    "Before an event or a photo shoot, as a short treatment",
+    "Sensitive skin, with cold tools and a very gentle touch",
+    "A client who is pregnant (in the stricter column, in a comfortable position)"
+  ],
+  "contra": {
+    "items": [
+      "A red, itchy eye, discharge, a stye or an inflamed eyelid: do not treat, and refer to a doctor",
+      "Puffiness that is sudden, in one eye, painful, or does not go down during the day: do not treat, and refer to a doctor",
+      "Recent surgery on the eyes or eyelids: do not treat the area",
+      "Sensitivity to cold (cold allergy, Raynaud's phenomenon): no cold tools",
+      "A history of blood clots, heart or kidney failure, cancer under active treatment, or an acute infection with fever: no lymphatic drainage, gentle cooling only"
+    ],
+    "why": "<b>Why:</b> puffiness that does not behave like ordinary morning puffiness can be a sign of a medical problem: infection, allergy, or a problem with the kidneys or the thyroid. In that case your treatment only hides the sign.",
+    "adapt": [
+      "Filler under the eyes: do not press or massage the area until the clinic's aftercare period is over (2.13). Gentle cooling only",
+      "Contact lenses: take them out before the treatment",
+      "Rosacea: a very light touch and moderate cold, not icy"
+    ]
+  },
+  "adjust": {
+    "intro": "The skin around the eye is thin in every column. The column decides how cold, for how long and how much pressure. Use the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Very thin skin, [[rosacea]] or visible capillaries, darker skin (Fitzpatrick IV–VI) that tends to darken from irritation, pregnancy and breastfeeding, older, lax skin.",
+      "m": "Normal skin with no particular sensitivity.",
+      "r": "Thicker skin that has already had this treatment with no reaction."
+    },
+    "rows": [
+      [
+        "Cold",
+        "Cool pads from the fridge, not frozen",
+        "Cold tools, kept moving all the time",
+        "Cold tools, kept moving all the time"
+      ],
+      [
+        "Cold time on each area",
+        "Very short",
+        "Short",
+        "Short"
+      ],
+      [
+        "Pressure in the movements",
+        "A touch only, almost no pressure",
+        "Very light",
+        "Light"
+      ],
+      [
+        "Repetitions of each movement",
+        "Few",
+        "Moderate",
+        "Moderate"
+      ],
+      [
+        "Product",
+        "Fragrance-free eye gel",
+        "Eye gel or eye serum",
+        "Eye gel or eye serum"
+      ]
+    ],
+    "why": "<b>Why:</b> thin skin stretches easily and capillaries are damaged by pressure. On darker skin, friction and strong cold can leave darkening. And lymphatic drainage works precisely with a light touch: strong pressure squeezes the lymph vessels and does not move fluid."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask the client to arrive without eye make-up, or to bring a case for her glasses if she takes out her lenses."
+      ],
+      [
+        "Before you start",
+        "An updated {{form:general}}: questions about the eyes, allergies, injections under the eyes and blood clots."
+      ]
+    ],
+    "why": "<b>Why ask about injections:</b> filler under the eye is an area you do not press on. The client does not always mention it unless you ask."
+  },
+  "equipment": [
+    "Cold tools: stainless steel or stone spoons or rollers, clean and disinfected",
+    "Eye pads chilled in the fridge",
+    "Gentle eye make-up remover",
+    "Fragrance-free eye gel or eye serum",
+    "Moisturising eye cream and sunscreen",
+    "A small towel and a hair band"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Questions and checking the eyes",
+      "text": "Ask when the puffiness appears and whether it goes down during the day. Look at the eyes: redness, discharge, a stye, puffiness that is not symmetrical.",
+      "why": "<b>Why:</b> morning puffiness that goes down is a cosmetic matter. Puffiness that does not go down, in one eye or with pain, is a medical matter.",
+      "check": "Puffiness in both eyes, in the morning, that goes down during the day.",
+      "stop": "A red eye, discharge, pain, or puffiness in one eye: do not treat, and refer."
+    },
+    {
+      "title": "Preparation",
+      "text": "Contact lenses out, hair in a band, the client lying with her head slightly raised. Remove eye make-up with a damp pad, pressing and gliding outwards, without rubbing.",
+      "why": "<b>Why the head raised:</b> lying flat lets fluid collect under the eyes, which is exactly what you are trying to reduce.",
+      "check": "The skin is clean, with no mascara left.",
+      "stop": "The remover stings the eye: rinse with plenty of lukewarm water."
+    },
+    {
+      "title": "Opening the way in the neck",
+      "text": "Start in the neck and under the ears: very light, slow strokes downwards towards the collarbone. A few repetitions on each side.",
+      "why": "<b>Why start in the neck:</b> the fluid from the eyes needs somewhere to flow. First you open the way near the nodes, then you move the fluid towards it.",
+      "check": "The touch is as light as a stroke, without moving the muscles."
+    },
+    {
+      "title": "Cooling",
+      "text": "Place cool pads over the closed eyes, or roll cold tools under the eyes, from the inside outwards towards the temple. The tools are always moving, never in one place.",
+      "why": "<b>Why keep them moving:</b> a cold tool that stays in one place cools the thin skin too much and can irritate it.",
+      "check": "The cold feels pleasant to the client, and the skin does not turn white.",
+      "stop": "The skin turns white, hurts or reddens in patches: take the cold away and warm the area with your palm."
+    },
+    {
+      "title": "Drainage movements under the eye",
+      "text": "Apply eye gel. With the tip of the ring finger, place a very light touch under the eye, next to the nose, and glide slowly outwards towards the temple, and from there down towards the ear. Do not touch the eyelid and do not press on the eyeball.",
+      "why": "<b>Why the ring finger:</b> it is the finger with the weakest pressure. Strong pressure on thin skin stretches it and does not move fluid.",
+      "check": "The finger glides without pulling the skin.",
+      "stop": "The client feels pressure on the eye or discomfort: lighten the touch or stop."
+    },
+    {
+      "title": "Movements above the eye",
+      "text": "On the brow bone, not on the eyelid: glide gently from the nose outwards to the temple. Finish again with light downward strokes in the neck.",
+      "why": "<b>Why on the bone:</b> the eyelid itself is very thin and lies over the eye. Work only on the bone around it.",
+      "check": "All the movements go outwards and downwards, towards the nodes."
+    },
+    {
+      "title": "Finish",
+      "text": "Apply a moisturising eye cream with light pats, and sunscreen on the face. Explain to the client what she can do at home in the morning.",
+      "why": "<b>Why pats:</b> patting spreads the cream without stretching. Rubbing it into skin like this adds fine lines over time.",
+      "check": "The client sees less puffiness, and the skin is calm."
+    }
+  ],
+  "after": {
+    "items": [
+      "The result is temporary. Morning puffiness comes back depending on sleep, salt, alcohol and crying",
+      "At home: pads or spoons from the fridge (not the freezer), for a few minutes in the morning",
+      "Sleep with the head slightly raised",
+      "Do not rub the eyes",
+      "If the puffiness does not go down during the day, is in one eye, or comes with pain: see a doctor"
+    ],
+    "why": "<b>Why:</b> the treatment moves fluid, but it does not change what makes it collect. Habits at home have a bigger effect."
+  },
+  "doctor": "Refer to a doctor: puffiness that does not go down during the day, puffiness in one eye, sudden puffiness with itching or a rash (suspected allergy), a red eye with discharge or pain, a stye, and puffiness that also appears in the legs or hands. Problems with vision: refer to an eye doctor.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "As needed, before an event, or once a week in a short course. It can be a 10-minute add-on during the mask in a facial."
+      ],
+      [
+        "Records you must keep",
+        "What you saw in the eyes, which tools and products, how the skin reacted, and the questions about injections under the eyes."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> if the puffiness changes from treatment to treatment, or now appears in one eye, the records will show the change."
+  },
+  "tip": "Ask the client whether the puffiness is bigger on the side she sleeps on. If so, it is almost always overnight fluid, and a higher pillow will help her more than any treatment.",
+  "glossary": [
+    [
+      "lymphatic drainage",
+      "Very light, slow, rhythmic movements that move fluid towards the lymph nodes. Different from muscle massage: it works precisely with light pressure."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. On darker skin, friction can leave darkening."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose and visible capillaries. The skin reacts strongly to heat, cold and friction."
+    ]
+  ],
+  "purpose": "To reduce morning puffiness under the eyes with cold and gentle drainage movements.",
+  "sources": [
+    "Professional literature on the eye area: thin skin, puffiness linked to fluid and blood vessels, cold compresses",
+    "Medical review of manual lymphatic drainage (2025): a light, slow, rhythmic touch towards the nodes",
+    "Public professional protocols for the eye area within a facial (background research, no wording copied)",
+    "Instructions from manufacturers of cold-therapy tools: contraindications and constant movement"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "20–30 minutes"
+    ],
+    [
+      "Depth",
+      "Gentle touch on the skin"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "As needed"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Pressing hard to \"push out\" the fluid",
+      "Lymphatic drainage works with a very light touch."
+    ],
+    [
+      "Leaving a frozen tool in one place",
+      "Moderate cold, and the tool always moving."
+    ],
+    [
+      "Starting under the eye",
+      "First open the way in the neck and under the ears."
+    ],
+    [
+      "Treating puffiness that does not go down",
+      "Unusual puffiness goes to a doctor."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Does the puffiness appear in the morning and go down during the day? In both eyes?\""
+    ],
+    [
+      "During",
+      "\"The touch is very light, and that is on purpose. Fluid moves precisely when you do not press.\""
+    ],
+    [
+      "After",
+      "\"The result is temporary. In the morning, put spoons from the fridge on for a few minutes, and try sleeping with a higher pillow.\""
+    ]
+  ]
+}

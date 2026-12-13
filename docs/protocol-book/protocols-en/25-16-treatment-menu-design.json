@@ -1,0 +1,254 @@
+{
+  "id": "25-16-treatment-menu-design",
+  "chapter": 25,
+  "chapterTitle": "Business, hygiene and safety",
+  "number": "25.16",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Building a treatment menu",
+  "subtitle": "How to build a menu that is easy to choose from: core treatments by length, targeted treatments, add-ons and courses. Every treatment on the menu first passes a check of training, insurance and registration.",
+  "tags": [
+    "Business procedure",
+    "2–3 hours to build",
+    "Salon owners",
+    "Once a year and every season"
+  ],
+  "what": {
+    "text": "Most professional skincare companies build their menu in [[time blocks]]: a short treatment, a standard treatment and a long treatment. Above them are levels of intensity: a core treatment, a targeted treatment and an advanced treatment. On top of that there are short [[add-ons]], courses with follow-up at home, and a seasonal menu.",
+    "why": "<b>Why it matters:</b> a crowded menu confuses the client, and she chooses the cheapest or whatever she saw on Instagram. An orderly menu leads her to a consultation and to a treatment that suits her skin."
+  },
+  "suits": [
+    "A new salon building its first menu",
+    "An existing salon whose menu has swollen over the years",
+    "A therapist adding a device or new training"
+  ],
+  "contra": {
+    "items": [
+      "A treatment you have no training in: not on the menu",
+      "A treatment not covered by your insurance (25.12) or on a device without the required registration (25.8): not on the menu",
+      "A treatment outside the cosmetic scope, such as injections or a deep peel: never on the menu"
+    ],
+    "why": "<b>Why:</b> anything on the menu, a client can book. If it is not safe or not covered, it does not belong there.",
+    "adapt": [
+      "Active treatments such as peels: in summer offer a gentler version, and time the strong courses for October to March, when the sun is weaker, because skin after a peel is prone to marks. These months come from the original edition, where the sun is strong most of the year",
+      "A treatment for a particular group (pregnancy and breastfeeding, teenagers, oncology care): on a separate line, with a referral to a consultation. The pregnancy and breastfeeding line shows only a classic facial, with no acids, no devices and no retinoids",
+      "Prices: do not copy competitors. Work out time, materials and overheads"
+    ]
+  },
+  "adjust": {
+    "intro": "Here the columns are not set by skin tone. They are set by the stage of the business and your experience. When in doubt, start from the stricter column and expand.",
+    "who": {
+      "s": "A new business, or a therapist in her first years.",
+      "m": "An established business with regular clients and records.",
+      "r": "A long-established business with several therapists, devices and advanced training."
+    },
+    "rows": [
+      [
+        "Core treatments",
+        "2–3, by length",
+        "3, by length",
+        "3, by length"
+      ],
+      [
+        "Targeted treatments",
+        "A few, only what you do best",
+        "By the skin conditions you see most",
+        "By skin condition, with levels of intensity"
+      ],
+      [
+        "Add-ons",
+        "2–3 short ones",
+        "4–6",
+        "According to the devices and the team"
+      ],
+      [
+        "Courses",
+        "One course, after a consultation",
+        "Courses by goal",
+        "Courses with a home plan and follow-up"
+      ],
+      [
+        "Active treatments",
+        "Only at the low end, and after a patch test",
+        "As in the protocols",
+        "As in the protocols and your training"
+      ],
+      [
+        "Seasonal menu",
+        "No",
+        "A small change between summer and winter",
+        "A winter menu and a summer menu"
+      ]
+    ],
+    "why": "<b>Why:</b> a small menu is easy to teach, easy to explain, and easy to keep the quality high. Expand when you have experience, records and regular clients."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before you build",
+        "A list of everything you do today, how many times a month, and how long each treatment really takes."
+      ],
+      [
+        "Preliminary check",
+        "For each treatment: training, insurance, device registration, and a protocol in the book."
+      ]
+    ],
+    "why": "<b>Why:</b> a treatment nobody has booked for six months only confuses. A treatment that takes longer than the menu says causes delays all day."
+  },
+  "equipment": [
+    "The current list of treatments, with real times and number of bookings",
+    "Training certificates, insurance policy, device files",
+    "The protocols from the book for each treatment",
+    "A calculator: time, materials and overheads for each treatment",
+    "The list of words you must not use (25.15)"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Sorting",
+      "text": "Sort all the treatments into three groups: core, targeted, add-ons. For each treatment write down which forms it needs: the {{form:general}} always, the {{form:treatment-consent}} for an active treatment.",
+      "why": "<b>Why:</b> this structure guides the client from the general to the targeted.",
+      "check": "Every treatment belongs to one group."
+    },
+    {
+      "title": "Filtering",
+      "text": "Take out any treatment without training, without insurance, on a device without the required registration, or not booked for six months.",
+      "why": "<b>Why:</b> what stays on the menu must be safe, covered and in demand.",
+      "check": "Every treatment has passed the four checks.",
+      "stop": "A treatment did not pass: take it out, or put right what is missing before it comes back."
+    },
+    {
+      "title": "Times",
+      "text": "Set a time block for each core treatment: short, standard and long. The time includes welcoming the client, the forms and setting up the room.",
+      "why": "<b>Why:</b> when the time on the menu is real, the diary does not run late and the client is not rushed.",
+      "check": "The time on the menu matches what you measured."
+    },
+    {
+      "title": "Add-ons",
+      "text": "Choose short add-ons that fit into the waiting time of a calming or nourishing mask: a hand, neck or scalp massage. While an acid, an enzyme or a tint is on the skin, do not do an add-on, because you need to watch the skin the whole time.",
+      "why": "<b>Why:</b> an add-on during waiting time does not lengthen the appointment and gives the client something extra.",
+      "check": "Every add-on fits the waiting time of a core treatment."
+    },
+    {
+      "title": "Courses and seasons",
+      "text": "For each targeted treatment, decide whether it is a course, roughly how many sessions, and what the maintenance is. Mark what is offered in winter only.",
+      "why": "<b>Why:</b> a course with a home plan allows gradual progress and follow-up of the skin. An active treatment at the height of summer raises the risk of marks.",
+      "check": "Every course has a goal and a plan."
+    },
+    {
+      "title": "Wording and pricing",
+      "text": "Write one line for each treatment: what it includes, who it is for, how long it takes. No promises (25.15). Price by time, materials and overheads.",
+      "why": "<b>Why:</b> a factual description builds trust, and the price must cover the real cost.",
+      "check": "There is no medical word or promise on the menu."
+    }
+  ],
+  "after": {
+    "items": [
+      "A new client starts with a consultation or a core treatment, not with the advanced treatment",
+      "At the end of every treatment she hears what her next step is"
+    ],
+    "why": "<b>Why:</b> the menu shows what is available, and the consultation decides what suits her. That way the client does not book a strong treatment before her skin is ready."
+  },
+  "doctor": "Building the menu does not need a doctor. Make sure the menu has no treatment meant for a medical condition, and that it has a line saying that conditions such as severe acne, a suspicious lesion or a skin disease are referred to a doctor.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "A full review once a year, and a small update at the change of seasons."
+      ],
+      [
+        "Records",
+        "A dated version of every menu, with the checks each treatment passed. Update your insurer when something changes."
+      ]
+    ],
+    "why": "<b>Why:</b> a dated menu shows what was offered to the client on the day she was treated, and that matters if there is a complaint."
+  },
+  "tip": "Start with the treatment clients come back for most, and put it first. That is the treatment you do best, and it will bring in the next client.",
+  "glossary": [
+    [
+      "time blocks",
+      "Dividing the menu by length: short, standard and long. It makes it easier for the client to choose and for the diary to run smoothly."
+    ],
+    [
+      "add-ons",
+      "Short treatments that fit inside a core treatment, during the waiting time of a calming or nourishing mask."
+    ],
+    [
+      "treatment course",
+      "Several treatments at fixed intervals with one goal, and with a follow-up plan at home."
+    ]
+  ],
+  "purpose": "A clear menu that guides every client to the right treatment, and that includes only treatments you are trained, insured and allowed to give.",
+  "sources": [
+    "A review of menu structures from professional skincare companies: time blocks, levels of intensity, add-ons, courses and a seasonal menu (background research, no wording copied)",
+    "Regulatory research (Israel): timing peels and active treatments for October to March",
+    "Protocols 25.8, 25.12 and 25.15 in this book"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "2–3 hours"
+    ],
+    [
+      "Depth",
+      "Procedure, no skin treatment"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "The same procedure for everyone"
+    ],
+    [
+      "Frequency",
+      "Once a year and at the change of seasons"
+    ],
+    [
+      "Level",
+      "Business owners"
+    ]
+  ],
+  "mistakes": [
+    [
+      "30 treatments on the menu",
+      "A few core treatments, a few targeted ones and add-ons."
+    ],
+    [
+      "A treatment on the menu before you have insurance",
+      "Insurance, training and registration first, then the menu."
+    ],
+    [
+      "A strong peel on the August menu",
+      "A seasonal menu, with strong courses in winter."
+    ],
+    [
+      "Copying a competitor's price",
+      "Work out time, materials and overheads."
+    ],
+    [
+      "\"Medical acne treatment\"",
+      "\"A treatment for acne-prone skin\", and severe acne goes to a doctor."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"The menu has three core treatments by length. We will start with a short conversation, and I will recommend what suits your skin.\""
+    ],
+    [
+      "During",
+      "\"While the mask is working, we can add a short hand massage, if you would like.\""
+    ],
+    [
+      "After",
+      "\"For your skin I would recommend a course in the winter. In the meantime, here is what to do at home.\""
+    ]
+  ]
+}

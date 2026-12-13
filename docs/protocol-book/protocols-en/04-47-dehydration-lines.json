@@ -1,0 +1,167 @@
+{
+  "id": "04-47-dehydration-lines",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.47",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Dehydration lines: replenishing moisture",
+  "subtitle": "For fine lines caused by a lack of water in the skin: layers of moisture-attracting ingredients, and an occlusive mask that keeps the water in.",
+  "tags": ["Depth: skin surface only", "50 minutes", "Dehydrated skin with fine lines", "Every 2–4 weeks"],
+  "purpose": "To fill the skin with water and seal it in, so the fine dehydration lines soften, and to explain to the client what keeps the result going at home.",
+  "what": {
+    "text": "Some fine lines are not true wrinkles but a sign that [[dehydrated skin]] is short of water. You see them when the skin feels tight, looks like crêpe paper and creases when you press it gently. The treatment lays several layers of [[humectants]] (moisture-attracting ingredients), such as hyaluronic acid and glycerin, on the skin and seals them in with an [[occlusive mask]].",
+    "why": "<b>Why it works:</b> humectants hold water in the top layer, so the skin fills out and softens. The occlusive mask stops the water evaporating. This plumping is immediate and temporary: it lasts if the client keeps going at home. Deep, permanent wrinkles do not disappear with it, and this needs to be said at the start."
+  },
+  "suits": [
+    "Fine lines on the cheeks and under the eyes that show mainly when the skin is dry",
+    "Skin that feels tight after washing, even if it is oily",
+    "Skin after a flight, air conditioning or winter",
+    "All skin types, including darker skin ([[Fitzpatrick scale]] IV–VI)"
+  ],
+  "contra": {
+    "items": [
+      "Skin infection, an open wound or an active herpes sore: postpone",
+      "A rash around the mouth that gets worse with heavy creams: do not apply an occlusive mask, and refer to a doctor (see 2.12)",
+      "Severe dryness with cracks, itching and a rash: this is no longer dehydrated skin but a condition that needs a doctor"
+    ],
+    "why": "<b>Why the caution with an occlusive mask:</b> a mask that seals the skin can make a rash around the mouth worse, because that rash is aggravated by heavy layers in particular.",
+    "adapt": [
+      "Oily skin with spots: a light occlusive mask for a short time, and not over the spots",
+      "Sensitive skin: fragrance-free products, no steam",
+      "Pregnancy and breastfeeding, and darker skin: follow the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group using the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Sensitive skin, darker skin (Fitzpatrick IV–VI), skin prone to spots, pregnancy and breastfeeding.",
+      "m": "Normal or dry skin with dehydration lines.",
+      "r": "Dry, thick skin that has already had this treatment."
+    },
+    "rows": [
+      ["Cleansing", "One gentle cleanse", "Gentle double cleanse", "Double cleanse"],
+      ["Warmth", "No steam, a lukewarm towel", "A warm towel", "Steam from a distance, briefly"],
+      ["Exfoliation", "None", "Gentle enzyme, for a short time", "Gentle enzyme"],
+      ["Moisture layers", "2 layers", "2–3 layers", "3 layers"],
+      ["Occlusive mask", "Light, for a short time", "Per the manufacturer", "Per the manufacturer"],
+      ["Interval", "3–4 weeks", "2–4 weeks", "2–3 weeks"]
+    ],
+    "why": "<b>Why:</b> even a moisture treatment can irritate sensitive skin through heat or an enzyme. On skin prone to spots a heavy occlusive mask blocks pores. And on darker skin any irritation can leave a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      ["When booking", "Ask her to come without make-up, and to tell you how much she drinks and what conditions she works in (air conditioning, outdoors)."],
+      ["Before you start", "Consultation form. Ask about medicines that dry the skin."]
+    ],
+    "why": "<b>Why medicines:</b> some medicines, such as diuretics and isotretinoin, dry the skin. Then the treatment helps, but the cause remains."
+  },
+  "equipment": [
+    "Cleansing oil and a gentle cream cleanser",
+    "Gentle enzyme exfoliant",
+    "Hydrating toner as a spray or on a pad",
+    "Hyaluronic acid serum and a serum with glycerin",
+    "Occlusive mask: a rich cream mask, hydrogel or alginate",
+    "Moisturiser with barrier ingredients and SPF 30 or higher sunscreen"
+  ],
+  "forms": ["general", "treatment-consent", "skin-assessment", "pregnancy"],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. You complete the {{form:skin-assessment}}. Check gently: press lightly on the cheek. Fine lines that appear when you press are dehydration lines.",
+      "why": "<b>Why the check:</b> a dehydration line softens with moisture. A permanent wrinkle does not. If you promise to fill out a permanent wrinkle, the client will be disappointed.",
+      "check": "It is clear which lines are dehydration lines.",
+      "stop": "Cracks, a rash or strong itching: do not treat, and refer."
+    },
+    {
+      "title": "Gentle cleansing",
+      "text": "Cleanse according to the table, with a cleanser that does not leave the skin feeling tight. Remove with pressing movements.",
+      "why": "<b>Why no tightness:</b> a cleanser that leaves the skin tight strips the lipids that hold water in.",
+      "check": "The skin is clean and not tight."
+    },
+    {
+      "title": "Gentle enzyme according to the table",
+      "text": "A gentle enzyme for the short time in the manufacturer's instructions. In the stricter column, skip it.",
+      "why": "<b>Why exfoliate at all:</b> a layer of dead, dry cells stops moisture getting in. Gentle exfoliation lets the next layers absorb.",
+      "check": "The skin is smooth and not red.",
+      "stop": "Stinging: remove at once."
+    },
+    {
+      "title": "Moisture layers",
+      "text": "Hydrating toner, then hyaluronic acid serum. Wait for it to absorb, and add another layer according to the table. Apply to damp skin, not dry skin.",
+      "why": "<b>Why on damp skin:</b> hyaluronic acid attracts water. On damp skin it holds the water that is on the skin. On completely dry skin and in dry air it works less well.",
+      "check": "The skin feels plump and soft.",
+      "stop": "Stinging: wipe it off and switch to a different serum."
+    },
+    {
+      "title": "Light lymphatic massage",
+      "text": "5–10 minutes of light strokes, from the centre outwards and down to the neck, with a little cream.",
+      "why": "<b>Why light:</b> the aim is to help fluid flow and to calm, not to heat the skin.",
+      "check": "The client is relaxed."
+    },
+    {
+      "title": "Occlusive mask",
+      "text": "An occlusive mask according to the table, over the layers, avoiding the eye area. Leave it on according to the manufacturer's instructions. While the mask is on, massage the hands.",
+      "why": "<b>Why occlusive:</b> the mask stops the water you have put in from evaporating, and gives the skin time to absorb it.",
+      "check": "The mask is even.",
+      "stop": "Itching or heat: remove it."
+    },
+    {
+      "title": "Finishing and protection",
+      "text": "Remove the mask. If it is a hydrogel mask, massage the serum left on the skin until it is absorbed. Then a moisturiser with barrier ingredients, and sunscreen.",
+      "why": "<b>Why a barrier cream at the end:</b> at home it does what the mask did in the treatment: it keeps the water in.",
+      "check": "The skin is moist and the lines have softened."
+    }
+  ],
+  "after": {
+    "items": [
+      "A hydrating serum on damp skin straight after washing, with cream on top",
+      "A lukewarm shower, not a hot one, and a short wash",
+      "A humidifier in the room in winter or with air conditioning, if possible",
+      "Sunscreen every morning",
+      "If the skin still feels tight an hour after the cream, add another layer"
+    ],
+    "why": "<b>Why:</b> the plumping from the treatment is temporary. What keeps it is moisture every day, on damp skin, with a cream that seals it in."
+  },
+  "doctor": "Refer to a doctor if: the dryness comes with cracks, strong itching, a rash or thick scaling. Sudden dryness all over the body. A rash around the mouth that gets worse with creams. Dryness that started with a new medicine: suggest she talks to the doctor who prescribed it.",
+  "series": {
+    "cards": [
+      ["Frequency", "Every 2–4 weeks, and in winter or before an event as needed."],
+      ["Records you must keep", "Which lines softened, the number of moisture layers, the mask, and a photo in the same lighting, only with written consent."]
+    ],
+    "why": "<b>Why keep records:</b> this way you can show the client what changed with moisture, and what remains and needs a different treatment."
+  },
+  "tip": "Tell the client honestly that the immediate result is moisture, and that it is temporary. Then give her the routine. A client who understands that this is an everyday matter keeps it up, and feels that the treatment worked.",
+  "glossary": [
+    ["dehydrated skin", "Skin that lacks water, not oil. It feels tight, shows fine lines, and can also be oily."],
+    ["humectants", "Ingredients such as hyaluronic acid and glycerin that attract water and hold it in the top layer of the skin."],
+    ["occlusive mask", "A mask that forms a layer on the skin and stops water evaporating, such as a rich cream mask, hydrogel or alginate."],
+    ["Fitzpatrick scale", "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest and burns quickly, type VI is the darkest."],
+    ["PIH (post-inflammatory hyperpigmentation)", "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."]
+  ],
+  "sources": [
+    "American Academy of Dermatology (AAD): dry skin, moisturising damp skin, humidifiers, and the temporary plumping from creams",
+    "DermNet: dry skin and medicine-related causes",
+    "DermNet: perioral dermatitis and heavy layers"
+  ],
+  "reviewed": null,
+  "glance": [
+    ["Time", "50 minutes"],
+    ["Depth", "Skin surface only"],
+    ["Skin types", "All"],
+    ["Pregnancy and breastfeeding", "Allowed, in the stricter column"],
+    ["Frequency", "Every 2–4 weeks"],
+    ["Level", "Beginner"]
+  ],
+  "mistakes": [
+    ["Promising the wrinkles will disappear", "Explain that dehydration lines soften and permanent wrinkles do not."],
+    ["Hyaluronic serum on completely dry skin", "Apply it to damp skin."],
+    ["A cleanser that leaves the skin tight", "A gentle cleanser that leaves the skin comfortable."],
+    ["A heavy occlusive mask over spots", "On skin prone to spots, a light mask for a short time."]
+  ],
+  "say": [
+    ["Before", "\"These lines are mostly dryness. Today we will fill the skin with water and seal it in.\""],
+    ["During", "\"The mask seals in all the layers I have applied. This is the part where the skin absorbs.\""],
+    ["After", "\"The plumping you can see now is temporary. What keeps it is what you do at home: serum on damp skin, and cream straight away.\""]
+  ]
+}

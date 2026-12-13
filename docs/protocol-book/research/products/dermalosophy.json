@@ -1,0 +1,220 @@
+{
+  "company": "Dermalosophy (Dermalosophy Ltd.)",
+  "companyHe": "דרמלוסופי",
+  "website": "https://dermalosophy.com/",
+  "identifiedConfidence": "high",
+  "identificationNote": "The name given, 'רדמלוסופי', is a letter swap of 'דרמלוסופי' (Dermalosophy). Dermalosophy is an Israeli skincare brand sold only through certified cosmeticians. Its official site is dermalosophy.com, with English product pages and an Israeli (+972 / .co.il) contact. There is also a Hebrew site at dermalosophy.co.il, but it is a JavaScript app and no product data was taken from it. Astanza Laser, the US distributor, describes the line as formulated and clinically tested in Israel and sold only to verified aesthetic professionals. The catalog is a home-care line that cosmeticians prescribe and sell to clients. It lists no back-bar professional peels, degreasers or neutralizers. Every product below is therefore marked 'retail' (home use), even though it is sold only through cosmeticians. Ingredients come from each product page's 'Ingredients' section. Where a page showed only images or a bot-check screen, they come from the maker's own product description, and the note says so. Concentrations appear only where the maker states them.",
+  "checked": "2026-12-06",
+  "products": [
+    {
+      "name": "GALA + HYALURONIC CREAM",
+      "category": "peel-glycolic",
+      "use": "retail",
+      "actives": "Glycolic acid, hyaluronic acid, glycine",
+      "concentration": "Glycolic acid 10%",
+      "ph": null,
+      "url": "https://dermalosophy.com/product/gala-hyaluronic-cream/",
+      "note": "A leave-on home exfoliating cream, not an in-clinic peel. The maker says to start on alternating days and increase as the cosmetician instructs, on the face, neck and cleavage."
+    },
+    {
+      "name": "LACTO CREAM + HYALURONIC ACID",
+      "category": "peel-lactic",
+      "use": "retail",
+      "actives": "Lactic acid, hyaluronic acid (<500 Da), tocopheryl acetate",
+      "concentration": "Lactic acid 10%",
+      "ph": null,
+      "url": "https://dermalosophy.com/product/lacto-cream-hyaluronic-acid/",
+      "note": "A leave-on home exfoliating cream for delicate and young skin, not an in-clinic peel. It is used as the accompanying cosmetician instructs, with SPF 50."
+    },
+    {
+      "name": "MICROPEEL RECOVERY CREAM",
+      "category": "peel-combination",
+      "use": "retail",
+      "actives": "Glycolic acid, mandelic acid, thiolactic acid, sodium hyaluronate, sodium lactate, sodium PCA, cola acuminata, ascorbyl palmitate, arnica montana",
+      "concentration": null,
+      "ph": null,
+      "url": "https://dermalosophy.com/product/micropeel-recovery-cream/",
+      "note": "A multi-acid leave-on home renewal cream, not an in-clinic peel. The maker says to start on alternating days and use up to twice a day."
+    },
+    {
+      "name": "DUAL POLISHING MASK",
+      "category": "mechanical-scrub",
+      "use": "retail",
+      "actives": "Apricot (Prunus armeniaca) seed powder, tribehenin, sodium hyaluronate, bisabolol, panthenol",
+      "concentration": null,
+      "ph": null,
+      "url": "https://dermalosophy.com/product/dual-polishing-mask/",
+      "note": "A polishing and peeling mask. Apply to slightly damp skin, polish in circles, leave for 2 minutes and rinse. The mask changes color as it releases its actives."
+    },
+    {
+      "name": "DEEP CLEANSER FOR ALL SKIN TYPES – SLS FREE",
+      "category": "cleanser-gentle",
+      "use": "retail",
+      "actives": "Not stated in text (the ingredients section shows images only)",
+      "concentration": null,
+      "ph": null,
+      "url": "https://dermalosophy.com/product/deep-cleanser-for-all-skin-types-sls-free/",
+      "note": "An SLS-free cleansing foam, used morning and evening. The maker says it does not harm the skin's natural moisture."
+    },
+    {
+      "name": "DEEP CLEANSER FOR PROBLEMATIC SKIN – SLS FREE",
+      "category": "cleanser-gentle",
+      "use": "retail",
+      "actives": "Not stated in text (the ingredients section shows images only)",
+      "concentration": null,
+      "ph": null,
+      "url": "https://dermalosophy.com/product/deep-cleanser-for-problematic-skin-sls-free/",
+      "note": "An SLS-free cleansing foam for oily and problematic skin, used morning and evening."
+    },
+    {
+      "name": "Brightening Foam Cleanser",
+      "category": "cleanser-gentle",
+      "use": "retail",
+      "actives": "Not stated by the maker",
+      "concentration": null,
+      "ph": null,
+      "url": "https://dermalosophy.com/product/brightening-foam-cleanser/",
+      "note": "A cleansing foam for skin with uneven pigmentation. Its description is the same as B-WHITE CLEANSER FOAM – SLS FREE (https://dermalosophy.com/product/b-white-cleanser-foam-sls-free/), so it appears to be the renamed version."
+    },
+    {
+      "name": "TONER FOR TREATING OILY SKIN",
+      "category": "toner",
+      "use": "retail",
+      "actives": "Salicylic acid, Salix nigra extract, Sesamum indicum extract, Cimicifuga extract",
+      "concentration": null,
+      "ph": null,
+      "url": "https://dermalosophy.com/product/toner-for-treating-oily-skin/",
+      "note": "The maker calls it an acidic liquid that removes excess oil and dries pimples. Use up to 3 times a day."
+    },
+    {
+      "name": "SERUM HYDRATE + NEW GENERATION HYALURONIC",
+      "category": "serum-hyaluronic",
+      "use": "retail",
+      "actives": "Hyaluronic acid (low molecular weight, <500 Da per the maker), betaine, sodium PCA, Camellia sinensis leaf extract, bisabolol, Plantago lanceolata leaf extract",
+      "concentration": null,
+      "ph": null,
+      "url": "https://dermalosophy.com/product/serum-hydrate-new-generation-hyaluronic/",
+      "note": "Use up to twice a day on the face, neck and neckline."
+    },
+    {
+      "name": "SERUM PROTECT VIT. C + ANTIOXYDANTS",
+      "category": "serum-vitamin-c",
+      "use": "retail",
+      "actives": "'3 types of stable vitamin C' plus several radical neutralizers (forms not named)",
+      "concentration": null,
+      "ph": null,
+      "url": "https://dermalosophy.com/product/serum-protect-vit-c-antioxydants/",
+      "note": "The actives come from the maker's product description, because the page's ingredient list could not be read (bot-check screen). The maker says it also prevents and treats glycation."
+    },
+    {
+      "name": "ULTIMATE WRINKLE REPAIR SERUM",
+      "category": "serum-peptide",
+      "use": "retail",
+      "actives": "Acetyl octapeptide-3, palmitoyl oligopeptide, palmitoyl tetrapeptide-7, palmitoyl tripeptide-5, dipeptide diaminobutyroyl benzylamide diacetate, SNAP-25, aminobutyric acid, phenyl butyl nitrone, ferulic acid, magnesium ascorbyl phosphate, phospholipids",
+      "concentration": null,
+      "ph": null,
+      "url": "https://dermalosophy.com/product/ultimate-wrinkle-repair-serum/",
+      "note": "The maker claims an effect on about 70% of wrinkle length and depth within 28 days and adds that results vary. This is the maker's claim, not independently verified."
+    },
+    {
+      "name": "PIGMENTO NEW SKIN",
+      "category": "serum-brightening",
+      "use": "retail",
+      "actives": "Not stated in text (the ingredients section shows images only). The maker describes it as a strong melanin suppressor.",
+      "concentration": null,
+      "ph": null,
+      "url": "https://dermalosophy.com/product/pigmento-new-skin/",
+      "note": "Used according to the cosmetician's protocol. The maker says it can also be used before instrument treatments in the clinic and that it suits sensitive skin."
+    },
+    {
+      "name": "Brightening Concentrated Gel",
+      "category": "serum-brightening",
+      "use": "retail",
+      "actives": "Not stated by the maker",
+      "concentration": null,
+      "ph": null,
+      "url": "https://dermalosophy.com/product/brightening-concentrated-gel/",
+      "note": "A concentrated pigmentation gel. The maker says it both treats pigmentation and gently peels the top skin layer. Its text is the same as B-WHITE CONCENTRATED GEL (https://dermalosophy.com/product/b-white-concentrated-gel/), so it appears to be the renamed version."
+    },
+    {
+      "name": "Bright Intensive Liquigel",
+      "category": "serum-brightening",
+      "use": "retail",
+      "actives": "Not named. The maker says it combines innovative ingredients with natural components and strong antioxidants.",
+      "concentration": null,
+      "ph": null,
+      "url": "https://dermalosophy.com/product/bright-intensive-liquigel/",
+      "note": "For solar, hormonal and post-acne spots. It is part of a three-step liquigel system (Intensive / Booster / Activator) that is mixed with Bright Activator Liquigel. Its text is the same as WHITE INTENSIVE LIQUIGEL, which appears to be the earlier name."
+    },
+    {
+      "name": "Bright Booster Liquigel",
+      "category": "serum-brightening",
+      "use": "retail",
+      "actives": "'glycic acid' (as written by the maker; the actual acid is not named)",
+      "concentration": null,
+      "ph": null,
+      "url": "https://dermalosophy.com/product/bright-booster-liquigel/",
+      "note": "A brightening and renewing liquigel. The maker's protocol mixes it 50/50 on the palm with Bright Activator Liquigel. The 50% is a mixing ratio, not an active concentration. Its text is the same as WHITE BOOSTER LIQUIGEL."
+    },
+    {
+      "name": "EYE ZONE TOTAL REPAIR",
+      "category": "cream-eye",
+      "use": "retail",
+      "actives": "Palmitoyl tetrapeptide-3, acetyl octapeptide-3, palmitoyl pentapeptide-3, palmitoyl oligopeptide, dipeptide-2, chrysin, hesperidin, hesperidin methyl chalcone, hydroxysuccinimide, sodium hyaluronate, pea extract, glycolipids, thioctic acid, tetrahexyldecyl ascorbate",
+      "concentration": null,
+      "ph": null,
+      "url": "https://dermalosophy.com/product/eye-zone-total-repair/",
+      "note": "Targets wrinkles, puffiness and dark circles. Apply morning and evening, with a second layer after 2 minutes."
+    },
+    {
+      "name": "ULTRA MOISTURIZER FOR OILY SKIN",
+      "category": "cream-moisturizer-light",
+      "use": "retail",
+      "actives": "Not stated by the maker (page ingredient list not readable)",
+      "concentration": null,
+      "ph": null,
+      "url": "https://dermalosophy.com/product/ultra-moisturizer-for-oily-skin/",
+      "note": "A moisturizer for oily and eczema-prone skin. The maker says it balances oil levels to prevent new pimples. The maker does not use the word 'non-comedogenic' for it."
+    },
+    {
+      "name": "ACTIVE HYDRATOR / MOISTURIZER FOR NORMAL TO DRY SKIN",
+      "category": "cream-moisturizer-rich",
+      "use": "retail",
+      "actives": "Sweet almond oil, glycolipids, squalene, palmitoyl oligopeptide, Camellia sinensis extract",
+      "concentration": null,
+      "ph": null,
+      "url": "https://dermalosophy.com/product/active-hydrator-moisturizer-for-normal-to-dry-skin/",
+      "note": "The maker says it is proven to improve skin moisture by 25% (maker's claim) and describes 'smart hydrators'."
+    },
+    {
+      "name": "ACTIVE HYDRATOR / MOISTURIZER FOR VERY DRY SKIN",
+      "category": "cream-moisturizer-rich",
+      "use": "retail",
+      "actives": "Not verified on page; the maker's description mentions 'SMART-HYDRATORS'",
+      "concentration": null,
+      "ph": null,
+      "url": "https://dermalosophy.com/product/active-hydrator-moisturizer-for-very-dry-skin/",
+      "note": "The very-dry-skin version of Active Hydrator. Same 25% moisture claim (maker's claim)."
+    },
+    {
+      "name": "SUPER HYDRATING MASK",
+      "category": "mask-hydrating",
+      "use": "retail",
+      "actives": "Squalane, hyaluronic acid, hydrolyzed collagen, phospholipids, allantoin, Camellia sinensis leaf extract",
+      "concentration": null,
+      "ph": null,
+      "url": "https://dermalosophy.com/product/super-hydrating-mask/",
+      "note": "An intensive moisture mask that the maker says suits sensitive, delicate and dry skin."
+    },
+    {
+      "name": "BIO ULTRA – CALM CREAM",
+      "category": "post-procedure",
+      "use": "retail",
+      "actives": "Licorice extract (dipotassium glycyrrhizate, zinc glycyrrhetinate), mulberry (Morus alba) extract",
+      "concentration": null,
+      "ph": null,
+      "url": "https://dermalosophy.com/product/bio-ultra-calm-cream/",
+      "note": "The maker labels it for redness and irritation caused by clinic procedures, sunburn, waxing and shaving, so it can also serve as wax-after-care. Some usage text on the page reads like the Sebo Cream page (it mentions seborrhea), which may be a copy error on the maker's site. Confirm with the maker."
+    }
+  ]
+}

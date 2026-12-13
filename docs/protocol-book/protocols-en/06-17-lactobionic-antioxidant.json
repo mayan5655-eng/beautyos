@@ -1,0 +1,306 @@
+{
+  "id": "06-17-lactobionic-antioxidant",
+  "chapter": 6,
+  "chapterTitle": "Chemical peels",
+  "number": "6.17",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Antioxidant lactobionic peel",
+  "subtitle": "Bionic acid for mature, sensitive skin: very gentle exfoliation, moisture binding, and an antioxidant finish that protects the new skin.",
+  "tags": [
+    "Depth: very superficial",
+    "45–50 minutes",
+    "All skin tones",
+    "Course: 4–6 treatments"
+  ],
+  "what": {
+    "text": "[[bionic acid]] (lactobionic acid) belongs to the [[PHA]] family: a very large molecule that exfoliates very gently. It also binds a lot of water and works as one of the [[antioxidants]], which means it helps the skin cope with oxidative damage from sun and pollution. It does not replace SPF.",
+    "why": "<b>Why for mature, sensitive skin:</b> mature skin is usually also thinner and drier, and does not tolerate strong acids. Bionic acid gives gentle renewal and at the same time restores moisture. The antioxidant finish continues to protect the new skin that has been exposed."
+  },
+  "suits": [
+    "Mature, thin, dry skin",
+    "Sensitive mature skin that reacts to fruit acids",
+    "Skin with mild signs of sun damage that does not tolerate a strong treatment",
+    "After the menopause, when the skin loses moisture"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no peel. Offer a gentle classic facial until breastfeeding has finished",
+      "Isotretinoin tablets for acne in the last six months. They thin the skin a great deal",
+      "An active herpes sore (cold sore on the lip): do not treat until it has fully healed. If the client gets recurring cold sores, suggest she asks a doctor about prevention before a peel around the mouth, because the peel can trigger an outbreak",
+      "Open wounds, sunburn, inflammation or infection in the area (fungal infection, impetigo, warts)",
+      "Active eczema, psoriasis or dermatitis in the area",
+      "Waxing in the area in the last week, injections in the last week, or laser, a peel or microdermabrasion in the last two weeks",
+      "Vitamin A creams (retinol or a prescription cream) in the last week, and on darker skin in the last two weeks. They already exfoliate the skin by themselves",
+      "Known allergy to an ingredient in the product or in the finishing serum"
+    ],
+    "why": "<b>Why:</b> mature skin heals more slowly. Even a gentle treatment needs intact skin."
+  },
+  "adjust": {
+    "intro": "In mature skin, the thickness of the skin and the speed of healing matter as much as the skin tone. Decide the group by the [[Fitzpatrick scale]], the thickness of the skin and what came up in the consultation. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Very thin, translucent skin with visible capillaries, or Fitzpatrick IV–VI with marks.",
+      "m": "Dry mature skin, with no particular sensitivity.",
+      "r": "Thicker mature skin that has already had an acid peel with no reaction."
+    },
+    "rows": [
+      [
+        "Home preparation beforehand",
+        "2 weeks of a rich cream",
+        "1 week",
+        "1 week"
+      ],
+      [
+        "Patch test",
+        "Always, for the acid and the serum, 48 hours before",
+        "At the first treatment",
+        "At the first treatment"
+      ],
+      [
+        "Stopping retinol beforehand",
+        "14 days",
+        "7 days",
+        "7 days"
+      ],
+      [
+        "First treatment",
+        "The manufacturer's shortest time",
+        "The manufacturer's shortest time",
+        "The manufacturer's shortest time"
+      ],
+      [
+        "Layers",
+        "One",
+        "One",
+        "1–2, per the manufacturer"
+      ],
+      [
+        "Endpoint",
+        "By the clock",
+        "By the clock, or slight pink",
+        "By the clock, or slight pink"
+      ],
+      [
+        "Finishing serum",
+        "A gentle antioxidant only, no acidic vitamin C",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Interval",
+        "3 weeks",
+        "2 weeks",
+        "2 weeks"
+      ]
+    ],
+    "why": "<b>Why no acidic vitamin C on thin skin:</b> some vitamin C serums are acidic themselves. On freshly peeled skin they can sting and irritate. On sensitive skin choose a gentler antioxidant."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the treatment",
+        "A cream rich in lipids in the evening and SPF 50 in the morning. No home acids in the last week."
+      ],
+      [
+        "48 hours before, or longer if the manufacturer says so",
+        "A [[patch test]] for the acid and for the finishing serum, each on a separate spot."
+      ]
+    ],
+    "why": "<b>Why two spots:</b> if there is a reaction, you will know which of the two caused it."
+  },
+  "equipment": [
+    "Professional peel product with bionic acid (according to the manufacturer's instructions)",
+    "An antioxidant serum suitable for skin after a peel (according to the manufacturer)",
+    "Gentle cleanser, a gentle degreasing product, eye pads",
+    "Soft brush, timer, hydrating mask",
+    "Rich cream, SPF 50"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "photo-consent"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and photos",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. With mature skin also ask about regular medicines, because some of them increase sensitivity to the sun. Take a \"before\" photo in the same lighting at every treatment (with the {{form:photo-consent}}).",
+      "check": "The form is complete and signed, nothing on the \"when not to treat\" list applies, and the \"before\" photo has been taken. You know which regular medicines she takes.",
+      "stop": "Something on the \"when not to treat\" list applies: no peel today."
+    },
+    {
+      "title": "Gentle cleansing",
+      "text": "Cleanse with a gentle cleanser, degrease gently and pat dry.",
+      "check": "The skin is clean and dry, patted dry."
+    },
+    {
+      "title": "Protection",
+      "text": "Petroleum jelly at the corners of the mouth, on the sides of the nose and in the folds around the mouth. Damp pads over the eyes.",
+      "illustration": "face-protect.svg",
+      "why": "<b>Why the folds too:</b> in mature skin the folds are deeper, and the acid pools in them.",
+      "check": "Petroleum jelly at the corners of the mouth, on the sides of the nose and in the folds around the mouth, and pads over the eyes."
+    },
+    {
+      "title": "Application",
+      "text": "A thin layer: forehead, nose and chin, then the cheeks. Do not force the product into deep wrinkles. Timer.",
+      "illustration": "face-order.svg",
+      "check": "A thin layer, without forcing it into deep wrinkles."
+    },
+    {
+      "title": "Monitoring",
+      "text": "Expect very slight tingling. Watch the skin the whole time. Ask: \"How much does it sting, from 0 to 10?\"",
+      "illustration": "endpoint-scale.html",
+      "why": "<b>Rule:</b> pink that gets stronger or stinging above 5: remove. Mature skin heals slowly, and it is better to stop early.",
+      "check": "Very slight tingling at most, and you watch the skin the whole time.",
+      "stop": "Pink that gets stronger or stinging above 5: remove. On mature skin it is better to stop early."
+    },
+    {
+      "title": "Removal",
+      "text": "Remove according to the manufacturer with cool water, and pat dry.",
+      "check": "The product has been removed and the skin patted dry."
+    },
+    {
+      "title": "Antioxidant finish",
+      "text": "A thin layer of antioxidant serum, a hydrating mask for a few minutes, a rich cream and SPF 50.",
+      "why": "<b>Why right now:</b> the new skin that has been exposed is more vulnerable to sun and pollution. An antioxidant that reaches it straight away protects it in the first hours.",
+      "check": "Antioxidant serum, hydrating mask, rich cream and SPF 50."
+    }
+  ],
+  "after": {
+    "items": [
+      "A rich cream morning and evening",
+      "48 hours: no sauna or hot water",
+      "No acids or retinol for 5 days",
+      "SPF 50 every morning, and every two hours outdoors"
+    ],
+    "why": "<b>What to expect:</b> softer, plumper, more hydrated skin, with no visible peeling. The improvement in glow and texture builds up over the course."
+  },
+  "doctor": "Burning or redness that has not passed within 24 hours, an itchy rash, swelling, or a sore that does not close. Record it, photograph it and refer to a dermatologist.",
+  "series": {
+    "cards": [
+      [
+        "4–6 treatments",
+        "One every two weeks, then monthly maintenance"
+      ],
+      [
+        "At home",
+        "Antioxidant serum in the morning under SPF, and a rich cream in the evening"
+      ]
+    ],
+    "why": "<b>Records you must keep:</b> product, time, which serum, and the reaction."
+  },
+  "tip": "UK prerequisites: England plans to bring this peel into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Before you offer it, see Working in England (1.23) at the front of the book. On mature skin, do not measure success by peeling. Ask \"How did your skin feel in the morning?\" and \"How long did the moisture last?\" Those are the results this client is looking for.",
+  "glossary": [
+    [
+      "bionic acid (lactobionic)",
+      "An acid from the PHA group, with an especially large molecule. It exfoliates very gently, binds moisture and acts as an antioxidant."
+    ],
+    [
+      "PHA (polyhydroxy acids)",
+      "Acids with a very large molecule, such as gluconolactone. They penetrate slowly, hardly irritate, and also bind moisture and protect against oxidation."
+    ],
+    [
+      "antioxidants",
+      "Ingredients such as vitamins C and E that protect the skin from damage caused by sun and air pollution."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "patch test",
+      "Applying a little of the product to a small spot, usually near the jawline or behind the ear, and checking after 48 hours (or the manufacturer's time, if longer) that there is no redness, itching or swelling."
+    ],
+    [
+      "SPF 50",
+      "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "A strong acne medicine taken as tablets. It thins the skin, so no peels for six months after it."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Kornhauser 2010, Hydroxy acids: PHA and bionic acids (PMC3047947)",
+      "url": "https://europepmc.org/article/PMC/PMC3047947"
+    },
+    {
+      "title": "Khunger, Prevention of complications in chemical peeling (PMC3047741)",
+      "url": "https://europepmc.org/article/PMC/PMC3047741"
+    },
+    {
+      "title": "Dermalogica, Pro Power Peel training manual (contraindications, patch test, layers on neck and chest)",
+      "url": "https://education.dermalogica.co.uk/Content/docs/uk_pProPowerPeelTrainingManualp-07-01-2019.pdf"
+    },
+    {
+      "title": "Dermalogica, How to take care of your skin after a peel",
+      "url": "https://pro.dermalogica.com/wp-content/uploads/2021/02/how-to-take-care-of-your-skin-after-a-peel.pdf"
+    }
+  ],
+  "purpose": "To renew mature, sensitive skin with very gentle exfoliation, and protect the new skin with an antioxidant.",
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45–50 minutes"
+    ],
+    [
+      "Depth",
+      "Very superficial"
+    ],
+    [
+      "Skin types",
+      "All skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No peel"
+    ],
+    [
+      "Frequency",
+      "Every two weeks, 4–6 treatments"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Forgetting the folds around the mouth",
+      "In mature skin the acid pools in the folds. Protect them with petroleum jelly."
+    ],
+    [
+      "Forcing the product into deep wrinkles",
+      "Apply a thin layer, with no pressure."
+    ],
+    [
+      "Waiting for strong pink",
+      "Mature skin heals slowly. Stop early."
+    ],
+    [
+      "Skipping the antioxidant at the end",
+      "It protects the new skin in the first hours."
+    ],
+    [
+      "Not asking about regular medicines",
+      "Some of them increase sensitivity to the sun. Ask at every treatment."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This is a very gentle peel, and at the end an antioxidant that protects your skin.\""
+    ],
+    [
+      "During",
+      "\"There should be very slight tingling. If it is more than that, tell me.\""
+    ],
+    [
+      "After",
+      "\"A rich cream morning and evening, and SPF 50 every morning. The improvement builds up over the course.\""
+    ]
+  ]
+}

@@ -1,0 +1,325 @@
+{
+  "id": "06-29-post-acne-brown-marks",
+  "chapter": 6,
+  "chapterTitle": "Chemical peels",
+  "number": "6.29",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Peel for brown marks after acne",
+  "subtitle": "The brown marks left after spots: a slow course with lactic acid, mandelic acid or a phytic blend, with strict sun protection.",
+  "tags": [
+    "Depth: very superficial",
+    "45 minutes",
+    "All skin tones",
+    "Course: 5–6 treatments"
+  ],
+  "what": {
+    "text": "A brown mark left after a spot ([[PIH]]) is pigment the skin produced in response to inflammation. It is not a scar, and it fades with time, but slowly. A gentle peel with [[lactic acid]], [[mandelic acid]] or a blend with [[phytic acid]] exfoliates the layer where some of the pigment sits and slows down the production of new pigment.",
+    "why": "<b>The paradox:</b> the mark was caused by inflammation, and a strong peel is inflammation. So here you work gently and patiently: a peel that turns the skin very red will add a mark instead of removing one. <b>Tell them apart:</b> a red or purple mark ([[PIE]]) is blood vessels, not pigment, and is not treated with this protocol."
+  },
+  "suits": [
+    "Flat brown marks where there used to be spots",
+    "Darker skin that is left with a mark after every spot",
+    "Acne that has calmed down, with the marks left behind",
+    "A client who is ready for a 3-month course and SPF every day"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no peel. Offer a gentle classic facial until breastfeeding has finished",
+      "Severe active acne: calm the acne first (protocol 6.10, or a doctor for severe acne), and only then treat the marks",
+      "Red or purple marks, not brown ones: this is PIE. Move to an azelaic peel (6.14) or PHA",
+      "Dips or scars in the skin: a cosmetic peel does not fix them. Explain this honestly",
+      "Isotretinoin tablets for acne in the last six months. They thin the skin a great deal",
+      "An active herpes sore (cold sore on the lip): do not treat until it has fully healed. If the client gets recurring cold sores, suggest she asks a doctor about prevention before a peel around the mouth, because the peel can trigger an outbreak",
+      "Open wounds, sunburn, inflammation or infection in the area (fungal infection, impetigo, warts)",
+      "Waxing in the area in the last week, injections in the last week, or laser, a peel or microdermabrasion in the last two weeks",
+      "Vitamin A creams (retinol or a prescription cream) in the last week, and on darker skin in the last two weeks. They already exfoliate the skin by themselves",
+      "Skin that is tanned right now, or a sunny holiday in the next two weeks"
+    ],
+    "why": "<b>Why:</b> as long as there are new spots, new marks form. And it is worth identifying the type of mark correctly, because each type is treated differently."
+  },
+  "adjust": {
+    "intro": "With marks after acne, the skin in front of you has already shown that it produces pigment easily. Decide the group by the [[Fitzpatrick scale]] and how long the marks take to fade. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Fitzpatrick IV–VI, or marks that last more than two months.",
+      "m": "Fitzpatrick II–III, marks that fade within a few weeks.",
+      "r": "Fitzpatrick I–II, single marks, thick and oily skin."
+    },
+    "rows": [
+      [
+        "Acid",
+        "Mandelic or a phytic blend",
+        "Lactic or mandelic",
+        "Lactic, mandelic or phytic"
+      ],
+      [
+        "Home preparation beforehand",
+        "4 weeks",
+        "2–3 weeks",
+        "2 weeks"
+      ],
+      [
+        "Patch test",
+        "Always, 48 hours before",
+        "At the first treatment",
+        "At the first treatment"
+      ],
+      [
+        "Stopping retinol beforehand",
+        "14 days",
+        "7 days",
+        "7 days"
+      ],
+      [
+        "First treatment",
+        "The manufacturer's shortest time, one layer",
+        "The manufacturer's shortest time, one layer",
+        "The manufacturer's shortest time, one layer"
+      ],
+      [
+        "Endpoint",
+        "By the clock, before any pink",
+        "The first pink or the end of the time",
+        "Soft pink or the end of the time"
+      ],
+      [
+        "Interval",
+        "3 weeks",
+        "2 weeks",
+        "2 weeks"
+      ],
+      [
+        "Season",
+        "Autumn and winter only",
+        "Autumn and winter",
+        "Autumn and winter, with strict sun protection"
+      ]
+    ],
+    "why": "<b>Why mandelic or phytic on darker skin:</b> both are gentle and slow, and they brighten without stirring up the inflammation that created the mark in the first place."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the course",
+        "SPF 50 every morning and topped up at midday. In the evening a gentle cosmetic brightener or a home acid, as [[preparation (priming)]]. No squeezing spots."
+      ],
+      [
+        "Starting photo",
+        "In consistent light, close up and from further away, without make-up. Mark the most visible marks."
+      ]
+    ],
+    "why": "<b>Why no squeezing:</b> every spot that is squeezed is a new mark two weeks later. Without stopping the squeezing, the course is chasing the marks."
+  },
+  "equipment": [
+    "A ready-to-use professional product: lactic, mandelic or a phytic blend, up to 30% (according to the manufacturer's instructions)",
+    "Gentle cleanser, a degreasing product, petroleum jelly, eye pads",
+    "Brush, timer, cold compresses",
+    "A gentle brightening serum, a non-comedogenic calming cream, SPF 50"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "photo-consent"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and photos",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Together, tell apart brown marks (treated here), red or purple marks (a different protocol) and dips (outside the scope of a peel). Take a \"before\" photo in the same lighting at every treatment (with the {{form:photo-consent}}).",
+      "check": "The form is complete and signed, nothing on the \"when not to treat\" list applies, and the \"before\" photo has been taken. It is clear the marks are brown, not red or purple, and not dips.",
+      "stop": "Red or purple marks: move to protocol 6.14. Severe active acne: calm it first, and for severe acne refer to a doctor."
+    },
+    {
+      "title": "Cleansing and degreasing",
+      "text": "Cleanse twice gently, degrease and pat dry.",
+      "check": "The skin is clean and dry, patted dry."
+    },
+    {
+      "title": "Protection",
+      "text": "Petroleum jelly on the sides of the nose, the corners of the mouth and the lip line, and on every active spot. Damp pads over the eyes.",
+      "illustration": "face-protect.svg",
+      "check": "Petroleum jelly on the sensitive areas and on every active spot, and pads over the eyes."
+    },
+    {
+      "title": "Application to the whole face",
+      "text": "One thin, even layer: forehead, nose and chin, then the cheeks. Do not add extra on the marks in the first treatments. Timer.",
+      "illustration": "face-order.svg",
+      "why": "<b>Why not on the mark:</b> at the start of the course you do not yet know how the skin reacts. A spot layer can be added later, following protocol 6.24.",
+      "check": "One thin, even layer on the whole face, with no extra on the marks."
+    },
+    {
+      "title": "Monitoring",
+      "text": "Stop according to the column. On darker skin, by the clock.",
+      "illustration": "endpoint-scale.html",
+      "why": "<b>Rule:</b> in a peel for marks, pink is a warning sign, not a sign of success.",
+      "check": "The time against the column. On darker skin, by the clock.",
+      "stop": "Pink: this is a warning sign. Stop according to the column."
+    },
+    {
+      "title": "Removal and protection",
+      "text": "Remove according to the manufacturer ([[neutralising]] or rinsing), then a gentle brightening serum, calming cream and SPF 50. No extractions.",
+      "check": "A gentle brightening serum, calming cream and SPF 50, and no extractions."
+    }
+  ],
+  "after": {
+    "items": [
+      "SPF 50 every morning, and every two hours outdoors",
+      "Do not squeeze spots, including new ones",
+      "48 hours: no sauna, strenuous exercise or hot water",
+      "No acids or retinol for 5–7 days, then back to the home routine"
+    ],
+    "why": "<b>What to expect:</b> no peeling, or gentle peeling. The change, when it comes, is gradual and builds up over the course. Compare with photos."
+  },
+  "doctor": "A new mark that appeared after the treatment and does not fade within two weeks, acne that comes back severely, blisters, or burning that does not pass within 24 hours. Record it, photograph it and refer to a dermatologist.",
+  "series": {
+    "cards": [
+      [
+        "5–6 treatments",
+        "One every 2–3 weeks, in autumn and winter"
+      ],
+      [
+        "Spot layer",
+        "After 2 calm treatments you can add a spot layer on the most visible marks (6.24)"
+      ]
+    ],
+    "why": "<b>Records you must keep:</b> acid, time, reaction, and photos in the same lighting at treatment 1, treatment 3 and the last treatment."
+  },
+  "tip": "UK prerequisites: England plans to bring this peel into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Before you offer it, see Working in England (1.23) at the front of the book. Explain to the client that a mark after a spot fades on its own too, only slowly. The course can shorten that time, and SPF helps stop it darkening again. The right expectation keeps her on the course.",
+  "glossary": [
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after inflammation or irritation of the skin, for example after a spot or a peel that was too strong. Most common on darker skin."
+    ],
+    [
+      "lactic acid",
+      "A milk acid from the AHA group. Gentle, it binds moisture to the skin and slows down pigment production."
+    ],
+    [
+      "mandelic acid",
+      "An AHA with a large molecule, originally from bitter almonds. It penetrates slowly and evenly, irritates less and works against acne bacteria."
+    ],
+    [
+      "phytic acid",
+      "An acid with a large molecule, from seeds and grains. It is an antioxidant and brightens, and it appears in gentle blends that neutralise themselves."
+    ],
+    [
+      "PIE (post-inflammatory erythema)",
+      "A red or purple mark left after a spot. These are small blood vessels, not pigment, so they are treated differently from a brown mark."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "preparation (priming)",
+      "A home routine for a few weeks before the treatment that gets the skin ready for acid and lowers the risk of pigmentation marks."
+    ],
+    [
+      "neutralising",
+      "Stopping the acid working with an alkaline solution or with water, according to the manufacturer's instructions."
+    ],
+    [
+      "SPF 50",
+      "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "A strong acne medicine taken as tablets. It thins the skin, so no peels for six months after it."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "EU SCCNFP opinion on alpha-hydroxy acids (salon products up to 30%, pH 3.0)",
+      "url": "https://ec.europa.eu/health/archive/ph_risk/committees/sccp/documents/out121_en.pdf"
+    },
+    {
+      "title": "Castillo & Keri 2018, Chemical peels in the treatment of acne (PMC6053170)",
+      "url": "https://europepmc.org/article/PMC/PMC6053170"
+    },
+    {
+      "title": "Indian Pigmentary Expert Group, melasma consensus (PMC5724304)",
+      "url": "https://europepmc.org/article/PMC/PMC5724304"
+    },
+    {
+      "title": "2026 scoping review: chemical peels in skin of color (PMC13266789)",
+      "url": "https://europepmc.org/article/PMC/PMC13266789"
+    },
+    {
+      "title": "Khunger, Prevention of complications in chemical peeling (PMC3047741)",
+      "url": "https://europepmc.org/article/PMC/PMC3047741"
+    },
+    {
+      "title": "Dermalogica, Pro Power Peel training manual (contraindications, patch test, layers on neck and chest)",
+      "url": "https://education.dermalogica.co.uk/Content/docs/uk_pProPowerPeelTrainingManualp-07-01-2019.pdf"
+    },
+    {
+      "title": "Dermalogica, How to take care of your skin after a peel",
+      "url": "https://pro.dermalogica.com/wp-content/uploads/2021/02/how-to-take-care-of-your-skin-after-a-peel.pdf"
+    }
+  ],
+  "purpose": "To gradually lighten the brown marks left after acne, with a slow course and strict sun protection.",
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Very superficial"
+    ],
+    [
+      "Skin types",
+      "All skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No peel"
+    ],
+    [
+      "Frequency",
+      "Every 2–3 weeks, 5–6 treatments"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Treating a red mark like a brown one",
+      "Red or purple is PIE: protocol 6.14 or PHA."
+    ],
+    [
+      "Promising that the dips will disappear",
+      "A cosmetic peel does not fix dips and scars. Say so honestly."
+    ],
+    [
+      "A spot layer right at the start",
+      "Only after 2 calm treatments, following protocol 6.24."
+    ],
+    [
+      "Treating the marks while the acne is still active and severe",
+      "Calm the acne first, and only then the marks."
+    ],
+    [
+      "Seeing pink as success",
+      "In a peel for marks, pink is a warning sign."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"The brown marks fade slowly. A peel does not fix dips in the skin, and I want you to know that from the start.\""
+    ],
+    [
+      "During",
+      "\"If the stinging gets stronger, tell me. We do not want redness today.\""
+    ],
+    [
+      "After",
+      "\"SPF 50 every morning, and every two hours outdoors. Do not squeeze spots, even new ones.\""
+    ]
+  ]
+}

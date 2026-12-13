@@ -1,0 +1,266 @@
+{
+  "id": "03-22-finish-spf",
+  "chapter": 3,
+  "chapterTitle": "Classic facials (building blocks)",
+  "number": "3.22",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Finish and sun protection",
+  "subtitle": "The finishing layers of every treatment: toner, serum, eyes, moisturiser, sunscreen always last, and lips. This is also the demonstration of the home routine.",
+  "tags": [
+    "Depth: skin surface only",
+    "5 minutes",
+    "All skin types",
+    "At the end of every treatment"
+  ],
+  "what": {
+    "text": "At the end of every treatment you apply layers in a fixed order, from thinnest to thickest: toner or facial mist, serum, eye cream, moisturiser, and finally a broad-spectrum sunscreen of [[SPF]] 30 or higher. Last of all: a moisturising lip balm, with sun protection if she is going out into the sun. Each layer is chosen for the skin type.",
+    "why": "<b>Why it works:</b> a thin product cannot pass through a thick one, so the order matters. Sunscreen goes last because it needs to stay on the surface of the skin as a complete layer. After a treatment the skin is more sensitive to the sun, and for skincare companies this is the one step that appears in every treatment without exception."
+  },
+  "suits": [
+    "Every client, at the end of every treatment",
+    "Sensitive skin and [[rosacea]]: a [[mineral filter]]",
+    "[[melasma]], pigmentation marks and pregnancy: a tinted sunscreen (it also protects against visible light)",
+    "Oily skin: a light moisturiser and an oil-free sunscreen",
+    "Darker skin (types IV–VI on the [[Fitzpatrick scale]]): protection is especially important after every treatment"
+  ],
+  "contra": {
+    "items": [
+      "A known allergy to an ingredient in the sunscreen or moisturiser: choose a different product",
+      "A rash around the mouth, nose or eyes that gets worse with creams: do not apply rich creams in that area, and refer to a doctor"
+    ],
+    "why": "<b>Why:</b> products that stay on the skin all day are the most likely to cause a reaction if there is a sensitivity.",
+    "adapt": [
+      "Skin after extractions: a light moisturiser that does not block pores, and no make-up until the evening",
+      "Contact lenses: eye cream only on the eye socket bone, not close to the lashes"
+    ]
+  },
+  "adjust": {
+    "intro": "Every client gets sun protection. What changes is the type of product. Decide using the [[Fitzpatrick scale]] and the {{form:skin-assessment}}.",
+    "who": {
+      "s": "Sensitive skin, rosacea, melasma, a tendency to pigmentation marks, darker skin, pregnancy and breastfeeding.",
+      "m": "Most clients.",
+      "r": "Thick, oily skin that is not sensitive."
+    },
+    "rows": [
+      [
+        "Toner",
+        "A calming, alcohol-free facial mist",
+        "By skin type",
+        "By skin type"
+      ],
+      [
+        "Sunscreen",
+        "Mineral, and tinted if there is pigmentation",
+        "SPF 30 or higher, broad spectrum",
+        "SPF 30 or higher, oil-free"
+      ],
+      [
+        "Moisturiser",
+        "Fragrance-free, with a texture to suit the skin type",
+        "By skin type",
+        "Light"
+      ],
+      [
+        "What to stress when explaining home care",
+        "Protection every day, in winter too and indoors near a window",
+        "Protection every morning",
+        "Protection every morning"
+      ],
+      [
+        "Eye cream",
+        "Very little and fragrance-free, on the eye socket bone only",
+        "A small amount on the eye socket bone, not right up to the lashes",
+        "A small amount on the eye socket bone, not right up to the lashes"
+      ]
+    ],
+    "why": "<b>Why tinted for pigmentation:</b> melasma also reacts to visible light, not only to UV. A tinted sunscreen (iron oxides) protects against that too."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Beforehand",
+        "The finishing products open and set out in order, from thinnest to thickest."
+      ],
+      [
+        "Demonstration",
+        "Decide beforehand which products you will recommend for home, so you can use them now."
+      ]
+    ],
+    "why": "<b>Why the same products:</b> the client feels on her skin what you are recommending. That is the most convincing recommendation."
+  },
+  "equipment": [
+    "Toner or facial mist",
+    "Serum chosen from the skin analysis",
+    "Eye cream",
+    "Moisturiser for the skin type",
+    "Broad-spectrum sunscreen SPF 30 or higher (mineral for sensitive skin, tinted for pigmentation)",
+    "Moisturising lip balm, with sun protection"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Toner or facial mist",
+      "text": "On a pad or sprayed on, then patted in. Do not rub.",
+      "why": "<b>Why:</b> it prepares the skin to take in the serum and removes any traces of the mask.",
+      "check": "The skin is slightly moist and clean.",
+      "stop": "Stinging: lukewarm water, and carry on without toner."
+    },
+    {
+      "title": "Serum",
+      "text": "A few drops, patted in from the centre outwards. On skin after extractions: a calming or hydrating serum only.",
+      "illustration": "face-passes.svg",
+      "why": "<b>Why patting:</b> it spreads the serum without pulling skin that has already been treated.",
+      "check": "The serum has absorbed.",
+      "stop": "Burning: remove it and switch to a calming one."
+    },
+    {
+      "title": "Eyes",
+      "text": "A very small amount, patted on with the ring finger, around the eye socket bone. Not on the moving eyelid and not right up to the lashes.",
+      "why": "<b>Why the ring finger:</b> it is the weakest, so it presses least on the thin skin. Cream applied close to the lashes runs into the eye.",
+      "check": "The cream is on the eye socket bone, not in the eye.",
+      "stop": "The eye waters or stings: wipe it and rinse."
+    },
+    {
+      "title": "Moisturiser",
+      "text": "A moisturiser for the skin type, with upward strokes on the face, and on the neck with downward strokes towards the collarbone (3.23).",
+      "why": "<b>Why include the neck:</b> it has been treated like the face, and it gets forgotten at home.",
+      "check": "The skin is moist and comfortable, not greasy.",
+      "stop": "Stinging: switch to a fragrance-free cream."
+    },
+    {
+      "title": "Sunscreen: always last",
+      "text": "An even, generous layer on the face, the neck, the ears and behind them, and along the hairline. Show the client how much you use.",
+      "why": "<b>Why generous:</b> most people apply less than they need, so the real protection is lower than the label says. When she sees the amount, she will apply that much at home.",
+      "check": "All the exposed areas are covered."
+    },
+    {
+      "title": "Lips and summing up",
+      "text": "A moisturising lip balm, with sun protection if she is going out into the sun. Explain in one sentence: \"In the morning, like this: moisturiser, then sun protection. And outdoors, reapply.\"",
+      "why": "<b>Why the lips:</b> the American Academy of Dermatology recommends sun protection for the lips outdoors, reapplied about every two hours, and the lips are almost always forgotten.",
+      "check": "The client knows the order."
+    }
+  ],
+  "after": {
+    "items": [
+      "Sunscreen every morning, in winter too and on cloudy days",
+      "Outdoors: reapply, and wear a hat",
+      "After a treatment with extractions: no make-up until the evening",
+      "Lip balm with sun protection outdoors"
+    ],
+    "why": "<b>Why in winter too:</b> the radiation that ages the skin and darkens pigmentation is there all year round, even when it is not hot."
+  },
+  "doctor": "Refer to a doctor if: a mole or spot has changed in colour, shape or size, or is bleeding. A rash around the mouth, nose or eyes gets worse with creams. Dry, cracked lips have not improved after 2–3 weeks of good care.",
+  "series": {
+    "cards": [
+      [
+        "When",
+        "At the end of every facial in this book."
+      ],
+      [
+        "Records you must keep",
+        "Which products, and what was recommended for home."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> at the next appointment you will ask whether she is using sun protection, and adjust if the product does not suit her."
+  },
+  "tip": "Ask the client why she does not wear sunscreen. The answers repeat themselves: \"sticky\", \"leaves a white cast\", \"I forget\". Each one has a solution (a light texture, a tint, keeping it next to the toothbrush). A solution to her own reason works better than a lecture about UV.",
+  "glossary": [
+    [
+      "SPF",
+      "The protection factor against UVB rays (the ones that cause burning). In professional treatment, 30 or higher is recommended, with broad-spectrum protection against UVA as well."
+    ],
+    [
+      "mineral filter",
+      "A sunscreen that protects with mineral powders (zinc oxide or titanium dioxide). It is usually gentler on sensitive skin and rosacea."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ],
+    [
+      "melasma",
+      "Symmetrical brown patches on the forehead, cheeks and upper lip. Linked to sun, heat and hormones (for example pregnancy), and it comes back easily."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ]
+  ],
+  "purpose": "To leave the skin moisturised and protected, and to show the client in practice the right order for her products.",
+  "sources": [
+    "American Academy of Dermatology and consensus publications: melasma, heat and sun protection",
+    "American Academy of Dermatology: skincare guidance for skin with rosacea and for sensitive skin",
+    "American Academy of Dermatology: dry skin and dry lips",
+    "A comparison of more than 15 openly published professional protocols: the classic treatment order and usual timings",
+    "Public treatment guides from international professional skincare companies (structure and order of steps only, no wording copied)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "5 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, with tinted sun protection"
+    ],
+    [
+      "Frequency",
+      "At the end of every treatment"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Sunscreen before moisturiser",
+      "Sun protection always goes last."
+    ],
+    [
+      "Forgetting the neck and ears",
+      "Face, neck, ears and hairline."
+    ],
+    [
+      "A small amount",
+      "A generous layer, and show the client."
+    ],
+    [
+      "Eye cream right up to the lashes",
+      "On the eye socket bone only."
+    ],
+    [
+      "Skipping sun protection in winter",
+      "Every treatment, every season."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Now I am applying exactly what you will do in the morning, in the right order.\""
+    ],
+    [
+      "During",
+      "\"This is what enough sunscreen looks like. Most people use half.\""
+    ],
+    [
+      "After",
+      "\"In winter too, every morning. And outdoors, reapply.\""
+    ]
+  ]
+}

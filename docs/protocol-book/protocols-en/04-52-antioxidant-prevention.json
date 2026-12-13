@@ -1,0 +1,169 @@
+{
+  "id": "04-52-antioxidant-prevention",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.52",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Antioxidants for prevention",
+  "subtitle": "For young skin that wants to prevent rather than correct: cleansing, layers of antioxidants, massage and a mask, and a short, practical lesson on sun protection.",
+  "tags": ["Depth: skin surface only", "50 minutes", "Young skin, all types", "Every 4–6 weeks"],
+  "purpose": "To keep young skin healthy and fresh, and to build the client a simple routine of antioxidants and protection that will help protect the skin in the years ahead.",
+  "what": {
+    "text": "Most signs of ageing skin, such as pigmentation spots, fine lines and rough texture, come from sun and pollution over years. At a young age there is nothing to correct yet, but there is something to prevent. In the treatment you lay layers of [[antioxidants]] on the skin, such as vitamin C, vitamin E and [[niacinamide]], and finish with practical guidance on sunscreen: how much, when and how.",
+    "why": "<b>Why it works:</b> sun and pollution create molecules in the skin that damage collagen and cells ([[free radicals]]). Antioxidants neutralise some of them, and sunscreen blocks part of the radiation before it gets in. Sunscreen every day is the best-established prevention, and antioxidants add to it."
+  },
+  "suits": [
+    "Young skin, in the twenties and early thirties, with no particular problem",
+    "A client who wants to \"start looking after her skin\" and does not know where to begin",
+    "A client with a lot of exposure to sun or to city pollution",
+    "All skin types, including darker skin ([[Fitzpatrick scale]] IV–VI)"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: allowed, in the stricter column only. No acids, no retinoids and no steam. An enzyme only after a conversation and a patch test (13.14). Hyaluronic acid is a moisturising ingredient, not an exfoliating acid (13.14). Niacinamide is allowed. Vitamin C only as a gentle derivative, after a conversation (1.18)",
+      "Skin infection, an open wound or an active herpes sore: postpone",
+      "Fresh sunburn: postpone until the skin has settled",
+      "A mole or spot that has changed: do not touch it, and refer to a doctor"
+    ],
+    "why": "<b>Why:</b> a prevention treatment suits healthy skin. Broken skin or a suspicious spot needs treatment or a check first.",
+    "adapt": [
+      "Sensitive skin: a gentle vitamin C derivative, no steam",
+      "Oily skin with spots: antioxidants in a light texture, and gentle extractions as needed",
+      "Pregnancy and breastfeeding, and darker skin: follow the stricter column",
+      "Prescription acne tablets (isotretinoin) now or in the last six months: no extractions and no exfoliation. The skin is thin and is easily injured"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group using the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Sensitive skin, darker skin (Fitzpatrick IV–VI), pregnancy and breastfeeding.",
+      "m": "Normal young skin.",
+      "r": "Oily, thick skin that has already had this treatment."
+    },
+    "rows": [
+      ["Warmth", "No steam, a lukewarm towel", "A warm towel", "Steam from a distance, briefly"],
+      ["Exfoliation", "Gentle enzyme, for a short time", "Gentle enzyme", "Enzyme or gommage"],
+      ["Extractions", "A few, only ripe blackheads", "Only what comes out with gentle pressure", "Up to 10 minutes"],
+      ["Antioxidants", "A gentle vitamin C derivative and niacinamide", "Vitamins C and E and niacinamide", "Vitamins C and E and niacinamide"],
+      ["Massage", "Light", "Medium", "Medium"],
+      ["Interval", "6 weeks", "4–6 weeks", "4 weeks"]
+    ],
+    "why": "<b>Why:</b> even in young skin, unnecessary irritation on darker skin leaves a mark ([[PIH]]), and on sensitive skin an acidic vitamin C can sting."
+  },
+  "prep": {
+    "cards": [
+      ["When booking", "Ask her to bring her sunscreen, if she has one, and to come without make-up."],
+      ["Before you start", "Consultation form. Ask how long she spends outdoors each day, and what she uses on her skin now."]
+    ],
+    "why": "<b>Why ask about time outdoors:</b> a client who works outdoors needs a different protection plan from a client who sits in an office."
+  },
+  "equipment": [
+    "Cleansing oil and a gentle cleanser",
+    "Gentle enzyme exfoliant",
+    "Vitamin C serum (or a gentle derivative), vitamin E serum and niacinamide serum",
+    "Massage cream",
+    "Mask to suit the skin type",
+    "Moisturiser and SPF 30 or higher sunscreen in several textures",
+    "Gloves, gauze and skin antiseptic"
+  ],
+  "forms": ["general", "treatment-consent", "skin-assessment", "pregnancy"],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. You complete the {{form:skin-assessment}}.",
+      "why": "<b>Why a full assessment even for young skin:</b> it gives a starting point. In a few years you will be able to compare.",
+      "check": "The form is signed and nothing on the \"when not to treat\" list applies.",
+      "stop": "A spot that has changed or an unexplained wound: do not touch it, and refer."
+    },
+    {
+      "title": "Double cleanse and skin mapping",
+      "text": "Cleansing oil followed by a gentle cleanser. Under the lamp, mark blockages, first pigmentation spots and dryness.",
+      "why": "<b>Why:</b> even young skin usually has one area that needs attention, such as blockages on the nose or a first pigmentation spot on the cheek.",
+      "check": "The map is recorded."
+    },
+    {
+      "title": "Exfoliation and extractions according to the table",
+      "text": "Enzyme per the manufacturer's instructions, warmth according to the table, and extractions only of what comes out easily. Disinfect afterwards.",
+      "why": "<b>Why only a little:</b> in a prevention treatment you are not after a dramatic result. Young skin renews by itself, and it is enough to help it.",
+      "check": "The skin is smooth and not red.",
+      "stop": "Burning or blood: stop, disinfect and cool."
+    },
+    {
+      "title": "Antioxidant layers",
+      "text": "Vitamin C serum, wait for it to absorb, then vitamin E and niacinamide according to the table. Press each layer in with the palms of your hands.",
+      "why": "<b>Why several ingredients:</b> each antioxidant works in a slightly different way, and together they cover more.",
+      "check": "The layers have absorbed without stinging.",
+      "stop": "Stinging from vitamin C: wipe it off and switch to a gentle derivative."
+    },
+    {
+      "title": "Massage",
+      "text": "10 minutes, from the centre outwards and from bottom to top, with lymphatic strokes at the end. Pressure according to the table.",
+      "why": "<b>Why:</b> massage boosts blood flow and releases the face, and the client leaves with fresh-looking skin.",
+      "check": "The client is relaxed."
+    },
+    {
+      "title": "Mask",
+      "text": "A mask to suit the skin type, avoiding the eye area. While the mask is on, massage the hands.",
+      "why": "<b>Why:</b> the mask completes what the skin needs today: moisture, calming or absorbing oil.",
+      "check": "The mask is even.",
+      "stop": "Itching or burning: remove it."
+    },
+    {
+      "title": "Sunscreen lesson",
+      "text": "Let the client try two or three sunscreen textures and choose the one she likes. Show her how much to apply to the face and neck, and explain when to reapply.",
+      "why": "<b>Why choose a texture:</b> the best sunscreen is the one she will apply every day. A sunscreen that feels heavy to her will stay in the drawer.",
+      "check": "The client has chosen a sunscreen and knows how much to apply."
+    }
+  ],
+  "after": {
+    "items": [
+      "Morning: cleanse, antioxidant, moisturiser and sunscreen",
+      "Evening: cleanse and moisturise",
+      "Reapply sunscreen when outdoors for a long time",
+      "No sunbeds"
+    ],
+    "why": "<b>Why so simple:</b> a four-step morning routine is a routine that lasts. Prevention only works when you do it every day."
+  },
+  "doctor": "Refer to a doctor if: there is a new or changing mole or spot. Acne with lumps or scars. Repeated sunburn despite protection: it is worth checking for sun sensitivity. The client has many moles: recommend regular skin checks.",
+  "series": {
+    "cards": [
+      ["Frequency", "Every 4–6 weeks, or at the start of each season."],
+      ["Records you must keep", "The skin map, the products, and the sunscreen the client chose."]
+    ],
+    "why": "<b>Why record the sunscreen:</b> at the next visit you will ask whether she is using it. If not, you will understand why and change it."
+  },
+  "tip": "A young client will not keep up a ten-product routine. Give her four, and explain what each one does. What she understands, she does.",
+  "glossary": [
+    ["antioxidants", "Ingredients such as vitamin C, vitamin E and niacinamide that help protect the skin from sun and pollution damage."],
+    ["free radicals", "Unstable molecules created in the skin by sun and pollution that damage cells and collagen."],
+    ["niacinamide", "A form of vitamin B3. A cosmetic ingredient that calms, balances oil and supports the skin barrier."],
+    ["Fitzpatrick scale", "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest and burns quickly, type VI is the darkest."],
+    ["PIH (post-inflammatory hyperpigmentation)", "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."]
+  ],
+  "sources": [
+    "American Academy of Dermatology (AAD): sun protection and sun damage",
+    "DermNet: sun damage and skin ageing",
+    "Published descriptions of antioxidant and SPF treatments from professional skincare companies (background research, no wording copied)"
+  ],
+  "reviewed": null,
+  "glance": [
+    ["Time", "50 minutes"],
+    ["Depth", "Skin surface only"],
+    ["Skin types", "Young skin, all types"],
+    ["Pregnancy and breastfeeding", "Allowed, in the stricter column. Vitamin C only as a gentle derivative, after a conversation"],
+    ["Frequency", "Every 4–6 weeks"],
+    ["Level", "Beginner"]
+  ],
+  "mistakes": [
+    ["Selling a young client a long routine", "Four products she will actually use."],
+    ["Choosing a sunscreen for her without letting her try", "She tries several textures and chooses."],
+    ["A strong treatment because \"the skin is young and can take it\"", "In a prevention treatment you work gently."],
+    ["Forgetting the neck", "Sunscreen and antioxidant on the neck too."]
+  ],
+  "say": [
+    ["Before", "\"Your skin is in good condition. Today we will look after it, and build you a short routine that will help keep it that way.\""],
+    ["During", "\"Now some layers of vitamins. If anything stings, tell me.\""],
+    ["After", "\"The best sunscreen is the one you like putting on. Every morning, in winter too.\""]
+  ]
+}

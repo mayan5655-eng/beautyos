@@ -1,0 +1,307 @@
+{
+  "id": "22-04-ultrasonic-cavitation",
+  "chapter": 22,
+  "chapterTitle": "Body devices and contouring",
+  "number": "22.4",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Ultrasonic cavitation for body contouring",
+  "subtitle": "A cosmetic treatment with a sound-wave device over a layer of gel, for the look of the skin in the area. Only as the manufacturer and your certification allow, with broad medical screening, and with no promise of fat loss or inch loss.",
+  "tags": [
+    "Depth: sound waves through the skin",
+    "40–50 minutes",
+    "Abdomen, thighs, buttocks",
+    "Course"
+  ],
+  "what": {
+    "text": "A [[cavitation]] device sends [[ultrasound]] through a head that moves over a layer of gel. Manufacturers describe an effect on the fatty tissue beneath the skin. In this book it is a cosmetic treatment for the look of the skin in the area only, with the same structure as every body device treatment: screening, records, constant movement and what the client feels.",
+    "why": "<b>An important limit:</b> in several countries any treatment that aims to reduce fat is considered a medical procedure. So you do not promise fat loss, inch loss or slimming. What you can say: the look of the skin and how it feels to the touch may improve slightly, over a course, together with movement and diet. <b>Checking the limits:</b> the information here is for background only. The limits of the profession and the regulations where you work may change, or the authorities may interpret them differently. Before you carry it out, check the law, guidance from the authorities, your professional insurance policy and your recognised training to see whether you may carry out this treatment and under what conditions."
+  },
+  "suits": [
+    "A healthy client at a stable weight who wants to improve the look of the skin slightly in a particular area",
+    "A client who understands that this is not a substitute for losing weight",
+    "Only after she has gone through the whole \"when not to treat\" list with no sign at all"
+  ],
+  "contra": {
+    "items": [
+      "A pacemaker, defibrillator or any electronic device implanted in or worn on the body (insulin pump, nerve stimulator): the device's energy can disrupt how it works",
+      "Metal in the body in the treatment area (screws, plates, a joint replacement): the metal heats up and concentrates the energy",
+      "An implant or fillers in the treatment area: the sound waves can affect them",
+      "Pregnancy and breastfeeding: no body device treatments. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Active cancer, or recent chemotherapy or radiotherapy: no device treatment",
+      "Epilepsy or a history of seizures: there is no certainty that it is safe, and when in doubt you do not treat",
+      "Heart disease, heart failure, an irregular heartbeat or blood pressure that is not under control",
+      "Liver or kidney disease, high blood fats (cholesterol or triglycerides), diabetes that is not under control, or a serious general illness",
+      "[[DVT (deep vein thrombosis)]] now or in the past, or a suspected clot (one swollen, hot, painful calf): do not treat, and send her for an urgent GP appointment or to NHS 111 the same day",
+      "An open wound, infection, rash, active eczema or psoriasis, sunburn or herpes in the area",
+      "Surgery in the area that has not fully healed. Drainage after cosmetic surgery: protocol 21.11",
+      "A hernia, a fresh scar or a coil (IUD): not on the abdomen",
+      "Under 18",
+      "Blood-thinning medicine or a clotting disorder: a risk of bruising"
+    ],
+    "why": "<b>Why the list is broad:</b> the sound waves pass deep into the tissue, not just into the skin. An implant, metal, a scar or a damaged organ that lies there can react. When in doubt, do not treat.",
+    "adapt": [
+      "Large swings in weight recently or an extreme diet: explain that the treatment does not suit a period like this, and suggest she comes back when her weight is stable",
+      "A client who arrives with \"before and after\" photos from the internet: reset her expectations before you decide to treat"
+    ]
+  },
+  "adjust": {
+    "intro": "With cavitation, screening matters more than skin tone. The stricter group is any client with something to check, even if she has passed the exclusion list. When in doubt, the stricter column, or do not treat.",
+    "who": {
+      "s": "First time on the device, thin skin, blood pressure controlled with medicine, sensitivity to heat or noise, an older client.",
+      "m": "A healthy client who has already had the treatment with no reaction.",
+      "r": "A healthy client after several treatments with no reaction at all. Here too, never above what the manufacturer specifies."
+    },
+    "rows": [
+      [
+        "Intensity at the first treatment",
+        "The manufacturer's lowest",
+        "Low, per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Size of area per treatment",
+        "One small area",
+        "One area",
+        "Per the manufacturer"
+      ],
+      [
+        "Time on each area",
+        "The shortest in the manufacturer's range",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Test on a small area",
+        "At every first treatment and at every change",
+        "At the first treatment",
+        "At the first treatment"
+      ],
+      [
+        "What stops the treatment",
+        "Any heat, ringing in the ears or discomfort",
+        "Heat, ringing or pain",
+        "Heat, ringing or pain"
+      ],
+      [
+        "Interval between treatments",
+        "Per the manufacturer, never shorter than the interval it specifies",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ]
+    ],
+    "why": "<b>Why:</b> there is no sign here that you can see, such as redness. What you have is what the client feels: heat, buzzing or ringing in the ears are a sign that the energy is being felt too much. The settings always follow the manufacturer and your training."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before you buy or operate a device",
+        "Check whether it is registered as a medical device ([[medical device registration]]). If it is, use it only for its intended purpose and under the conditions of its registration."
+      ],
+      [
+        "When booking",
+        "Ask about implants, metal, liver and kidneys, pregnancy and a coil (IUD)."
+      ]
+    ],
+    "why": "<b>Why check the registration here especially:</b> devices described as reducing fat are sometimes registered as medical equipment. Outside the terms of the registration, the liability is yours."
+  },
+  "equipment": [
+    "Cavitation device and body head, the manufacturer's coupling gel",
+    "Towels, a gentle cleanser",
+    "Camera and fixed lighting for records",
+    "Drinking water for the client"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "body",
+    "devices"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and consent",
+      "text": "The client fills in the {{form:general}}, the {{form:body}} and the {{form:devices}}. You go through the \"when not to treat\" list together, question by question. With cavitation, also ask about the liver, kidneys, a coil (IUD), a hernia and abdominal surgery. The client signs the {{form:treatment-consent}}.",
+      "why": "<b>Why every time:</b> a clot, surgery, a pregnancy or a new medicine can appear between one treatment and the next. A regular client will not always mention it herself.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the list applies, she is pregnant or breastfeeding, or she is not sure and does not want to answer."
+    },
+    {
+      "title": "Setting expectations",
+      "text": "Say it simply, and in writing on the consent form: this is a cosmetic treatment for the look of the skin. It does not promise a loss of fat, inches or weight. You do not take measurements to promise a result.",
+      "why": "<b>Why now:</b> a client who expects to slim will be disappointed even by an excellent treatment. What is said before the treatment is what she will measure it by afterwards.",
+      "check": "The client knows what the treatment can and cannot give, and has said it in her own words.",
+      "stop": "She expects to lose weight or inches: do not sell her a course, and explain again."
+    },
+    {
+      "title": "Before records",
+      "text": "Photograph the area in the same lighting, at the same distance and in the same position, only with written consent. Write down what you see and what the client feels to the touch.",
+      "why": "<b>Why photos and not a tape measure:</b> a measurement changes from day to day with water, food and her cycle. A photo shows the look of the skin, and that is what the treatment is about.",
+      "check": "There are before photos and notes.",
+      "stop": "She demands a commitment to a number: do not start a course."
+    },
+    {
+      "title": "No metal",
+      "text": "The client takes off jewellery, piercings in the area and her watch, and you take off your rings. She wears disposable briefs or the bodysuit the manufacturer specifies.",
+      "why": "<b>Why:</b> metal near the area concentrates the current or the heat and can burn. The bodysuit keeps things hygienic and helps the head hold the skin properly.",
+      "check": "No jewellery in the treatment area, and the client is covered with dignity.",
+      "stop": "A piercing that does not come out: do not work in its area."
+    },
+    {
+      "title": "Checking the device",
+      "text": "Check that the cable, handle and head are intact, clean and disinfected, and that the intensity is at zero before you switch on. Choose the settings according to the manufacturer's instructions and your training, and at a first treatment start from the lowest.",
+      "why": "<b>Why intensity at zero:</b> switching on at high intensity when the head is already on the skin gives a jolt or sudden heat, and the client will be startled.",
+      "check": "The device is working properly and the intensity is at zero.",
+      "stop": "A torn cable, a cracked head, or a device that heats up or makes an unusual noise: do not use it."
+    },
+    {
+      "title": "Gel and a test on a small area",
+      "text": "Apply a generous layer of [[coupling gel]] to a small area. At the lowest intensity, work for a short moment and ask what she feels and hears.",
+      "why": "<b>Why ask about hearing:</b> some clients hear buzzing or ringing during the treatment. That is a sign to lower the intensity or stop.",
+      "check": "The client feels little or nothing, with no heat and no ringing.",
+      "stop": "Heat, pain, ringing in the ears or dizziness: do not continue today."
+    },
+    {
+      "title": "Working in constant motion",
+      "text": "The head is in full contact with the gel and moves the whole time, in the movements the manufacturer specifies. Never stop in one spot. Do not work over prominent bones, over the heart, near the head or over an area with an implant. Add gel when it dries out.",
+      "why": "<b>Why in motion:</b> a head that stays in one spot concentrates energy at one point. Over bone, the energy bounces back and heats.",
+      "check": "Continuous movement, enough gel, and the client is relaxed.",
+      "stop": "Heat, pain, ringing, nausea or dizziness: stop at once."
+    },
+    {
+      "title": "Finishing",
+      "text": "Remove the gel, light hand strokes towards the [[lymph nodes]], and a simple moisturiser. The client gets up slowly and drinks water.",
+      "why": "<b>Why strokes at the end:</b> the strokes and the cream calm the skin and finish the treatment pleasantly. No claim is made for them beyond that.",
+      "check": "The skin is calm, and the client feels well when standing.",
+      "stop": "Dizziness or nausea: sit her down, give her water, and wait until it passes."
+    },
+    {
+      "title": "Cleaning the device and record keeping",
+      "text": "Switch the device off. Clean and disinfect the heads and cables according to the manufacturer's instructions, and put single-use items in the bin. Record on the client record: the area, the intensity you chose, the total time, what the client felt and heard, and the skin's reaction.",
+      "why": "<b>Why record it:</b> at the next treatment you will know where to continue from, and if there is a complaint, the record protects you.",
+      "check": "The equipment is clean and ready for the next client, and the record is complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "Drink water as usual and keep moving",
+      "There may be slight pinkness in the area that passes quickly",
+      "Pain in the area, swelling or dizziness that does not pass: call"
+    ],
+    "why": "<b>Why the advice is simple:</b> the treatment is cosmetic. There is no \"detox\" in it, and no special diet is needed. What helps is what always helps: water, movement and normal food."
+  },
+  "doctor": "Pain in the area that is getting worse, swelling, local heat, a blister, ringing in the ears or dizziness that does not pass, nausea or abdominal pain after a treatment: record it and refer her to her GP, or to NHS 111 if it is urgent.",
+  "series": {
+    "cards": [
+      [
+        "Course",
+        "The number of treatments and the interval between them per the manufacturer, never less than it specifies. At the end of the course, photograph again in the same conditions."
+      ],
+      [
+        "When to stop a course",
+        "When there is no change in the look of the skin after half a course, say so honestly and do not keep selling."
+      ]
+    ],
+    "why": "<b>Records required at every treatment:</b> the intensity, the time, the area, and what the client felt and heard."
+  },
+  "tip": "UK note: cavitation is not named in the UK licensing plans today. Check with your local council before you offer it, and never claim fat loss in advertising (CAP Code). Most complaints about cavitation are not about a burn but about a promise. Write on the consent form, in plain words, what the treatment does not do, and ask her to read that sentence aloud before she signs.",
+  "glossary": [
+    [
+      "cavitation",
+      "Sound waves at a frequency the ear cannot hear (ultrasound) that create tiny bubbles in the fluid inside the tissue. In this book it is a cosmetic treatment for the look of the skin only."
+    ],
+    [
+      "ultrasound",
+      "Sound waves at a frequency too high for the ear to hear. Contouring devices use them through a head that moves over a layer of gel."
+    ],
+    [
+      "coupling gel",
+      "A gel supplied by the manufacturer so that the energy reaches the skin evenly, without hot spots."
+    ],
+    [
+      "lymph nodes",
+      "Small filtering stations for lymph fluid. In the legs they are grouped behind the knee and in the groin, and for the arm in the armpit."
+    ],
+    [
+      "DVT (deep vein thrombosis)",
+      "A blood clot in a deep vein, usually in the leg. Signs: a swollen, painful, warm calf, usually in one leg. Pressure and movement can shift the clot, so do not treat, and send her for an urgent GP appointment or to NHS 111 the same day. Breathlessness or chest pain: call 999."
+    ],
+    [
+      "medical device registration",
+      "Official registration of a device as a medical device. A registered device is operated only for the purpose and under the conditions stated in its registration."
+    ]
+  ],
+  "purpose": "To give a cosmetic treatment with a sound-wave device for the look of the skin in an area, after broad medical screening, with no promises about fat or inches.",
+  "sources": [
+    "The background research collection on body device treatments: cavitation only as the manufacturer and certification allow, with medical exclusions",
+    "Manufacturers' instructions for ultrasonic salon devices: electrical contraindications and constant movement",
+    "The manufacturer's instructions for your device: high blood fats on the list of contraindications",
+    "California Board of Barbering and Cosmetology bulletin on devices in skin care: RF, EMS and fat reduction as procedures that may be medical",
+    "Korea Ministry of Food and Drug Safety bulletin on focused ultrasound as a medical device",
+    "Ministry of Labour beauty therapy curriculum and practical exam guidelines (Israel): electrical devices, RF, vacuum and ultrasound",
+    "State Comptroller Report 69B (Israel, 2019) on the regulation of aesthetic treatments in Israel",
+    "Trivedi et al. 2017, Dermatologic treatments in pregnancy and lactation (PMC5418954)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "40–50 minutes"
+    ],
+    [
+      "Depth",
+      "Sound waves through the skin, no penetration"
+    ],
+    [
+      "Skin types",
+      "All skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "Per the manufacturer, as a course"
+    ],
+    [
+      "Level",
+      "Advanced, certified for the device"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Measuring and promising a loss of inches",
+      "Take photos, and describe the look only."
+    ],
+    [
+      "Stopping the head on a \"hard\" spot",
+      "Constant movement, always."
+    ],
+    [
+      "Ignoring ringing in the ears",
+      "Ringing is a reason to lower the intensity or stop."
+    ],
+    [
+      "Skipping the questions about liver, kidneys and a coil (IUD)",
+      "Ask at every treatment, out loud."
+    ],
+    [
+      "Selling a \"detox package\" after the treatment",
+      "Water, movement and normal food. No claims."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This is a treatment for the look of your skin. It does not take off kilos and it does not promise centimetres, and I would rather you knew that now.\""
+    ],
+    [
+      "During",
+      "\"Can you hear buzzing or feel heat? Tell me straight away, even if it is slight.\""
+    ],
+    [
+      "After",
+      "\"Water as usual, a walk, and no heavy meal today. If you have pain or dizziness, call me.\""
+    ]
+  ]
+}

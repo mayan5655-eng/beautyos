@@ -1,0 +1,185 @@
+{
+  "id": "04-58-oily-matte-control",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.58",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Oily skin: controlling shine",
+  "subtitle": "For skin that is oily all over the face, with no sensitivity: deep cleansing, clay, niacinamide, and an oil-free sunscreen the client will actually use.",
+  "tags": ["Depth: skin surface only", "60 minutes", "Oily skin, not sensitive", "Every 3–4 weeks"],
+  "purpose": "To reduce shine and blockages in oily skin, and build a routine that controls oil without drying.",
+  "what": {
+    "text": "[[oily skin]] makes a lot of [[sebum]], the skin's natural oil, mainly because of hormones and genetics. It is shiny within a few hours of washing, its pores are visible, and it tends towards blackheads. The treatment cleanses deeply, clears blockages, applies [[niacinamide]] and a clay mask, and finishes with an oil-free sunscreen. For oily skin that also feels tight see 4.56.",
+    "why": "<b>Why it works:</b> you cannot close the oil glands from the outside. What you can do is clear the blockages, absorb the excess with clay, and use ingredients that help balance oil, such as niacinamide. Cleansing too hard irritates the skin and does not reduce oil over time, so here too you work without drying."
+  },
+  "suits": [
+    "Skin that is oily all over the face and shiny a few hours after washing",
+    "Visible pores and blackheads",
+    "Thick skin that does not react to products with irritation",
+    "All skin tones. On darker skin follow the stricter column ([[Fitzpatrick scale]] IV–VI)"
+  ],
+  "contra": {
+    "items": [
+      "Sensitive, irritated or tight skin: no. Switch to 4.56",
+      "Acne with deep, painful lumps or scars: refer to a dermatologist",
+      "Infection, an open wound or an active herpes sore: postpone",
+      "Recurring yellowish, greasy scales on the eyebrows and the sides of the nose: refer to a doctor"
+    ],
+    "why": "<b>Why not for sensitive skin:</b> the treatment includes heat, extractions and clay. Skin that is oily but sensitive will react with irritation and spots.",
+    "adapt": [
+      "Scattered inflamed spots: no extractions and no massage over them (see 4.2)",
+      "A client on medical treatment for acne: do not add exfoliation, and adjust following 4.4",
+      "Prescription acne tablets (isotretinoin) now or in the last six months: no extractions and no exfoliation, only gentle cleansing and moisture. The skin is thin and is easily injured",
+      "Pregnancy and breastfeeding: follow the stricter column. Enzyme only after talking it through with the client, and if in doubt skip it",
+      "Darker skin: follow the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group using the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), inflamed spots, pregnancy and breastfeeding.",
+      "m": "Fair to medium oily skin (Fitzpatrick II–III).",
+      "r": "Oily, thick skin with many blackheads that has already had this treatment."
+    },
+    "rows": [
+      ["Warmth", "A warm towel", "Steam from a distance", "Steam as needed"],
+      ["Exfoliation", "Gentle enzyme", "Enzyme", "Enzyme or gommage"],
+      ["Extractions", "Up to 5 minutes, only ripe blackheads", "Up to 10 minutes", "Up to 15 minutes"],
+      ["Clay", "Gentle clay, for a short time", "Clay per the manufacturer", "Clay per the manufacturer"],
+      ["Massage", "Light lymphatic strokes", "Light massage", "Medium massage"],
+      ["Interval", "4 weeks", "3–4 weeks", "3 weeks"]
+    ],
+    "why": "<b>Why:</b> on darker skin every extraction and every bit of pressure can leave a mark ([[PIH]]) that looks worse than the blackhead. In pregnancy the skin is more prone to pigmentation marks."
+  },
+  "prep": {
+    "cards": [
+      ["When booking", "Ask her to come without heavy make-up, and not to exfoliate at home for two days before."],
+      ["Before you start", "Consultation form. Ask about medical treatment for acne and about her products."]
+    ],
+    "why": "<b>Why ask about products:</b> a heavy cream or a facial oil is sometimes part of the reason for the blockages."
+  },
+  "equipment": [
+    "Cleansing oil and a gel cleanser",
+    "Enzyme exfoliant and gommage",
+    "Steamer or warm towels",
+    "Magnifying lamp",
+    "Gloves, gauze and skin antiseptic",
+    "Niacinamide serum",
+    "Clay mask (kaolin or bentonite)",
+    "Light moisturiser and an oil-free SPF 30 or higher sunscreen"
+  ],
+  "forms": ["general", "treatment-consent", "skin-assessment", "pregnancy"],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. You complete the {{form:skin-assessment}}. Check that the skin is not sensitive and not tight.",
+      "why": "<b>Why check for sensitivity:</b> if the skin is tight or irritated, this treatment is too strong, and you switch to 4.56.",
+      "check": "Oily skin with no sensitivity, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Painful lumps, sensitivity or infection: do not treat, or switch to a different treatment."
+    },
+    {
+      "title": "Double cleanse",
+      "text": "Cleansing oil on dry skin, emulsified with water and rinsed off, then a gel. Remove with pressing movements.",
+      "why": "<b>Why oil for oily skin:</b> oil dissolves the oil in the pores and the sunscreen. Oil removes oil better than water does.",
+      "check": "The skin is clean, with no make-up left."
+    },
+    {
+      "title": "Skin mapping",
+      "text": "Under the lamp: blackheads, whiteheads, spots, pores. Mark them on the form.",
+      "why": "<b>Why:</b> the map decides where you extract and where you skip, for example an inflamed spot.",
+      "check": "The map is recorded.",
+      "stop": "A mole that has changed or an unexplained wound: do not touch it, and refer."
+    },
+    {
+      "title": "Exfoliation and softening",
+      "text": "Enzyme or gommage according to the table and the manufacturer, then warmth according to the table.",
+      "why": "<b>Why:</b> exfoliation and warmth soften the blockages, so extractions will be easier and gentler.",
+      "check": "The skin is soft and warm.",
+      "stop": "Redness or burning: remove and cool."
+    },
+    {
+      "title": "Extractions",
+      "text": "Gauze around your fingertips, gentle pressure from both sides of the pore. Only what comes out easily, up to 2 attempts per pore, and for the time in the table (see 3.9). Disinfect afterwards.",
+      "why": "<b>Why not insist:</b> strong pressure tears the pore from the inside and leaves inflammation, a new spot, and on darker skin a mark.",
+      "check": "The blockages come out whole.",
+      "stop": "Blood, pain, or two attempts with no result: leave it."
+    },
+    {
+      "title": "Niacinamide",
+      "text": "Niacinamide serum over the whole face, pressed in.",
+      "why": "<b>Why niacinamide:</b> a cosmetic ingredient that helps balance oil and calms the skin after extractions.",
+      "check": "The serum has absorbed without stinging."
+    },
+    {
+      "title": "Massage",
+      "text": "Massage according to the table with a gel or a light cream, no oil. Skip areas with fresh extractions.",
+      "why": "<b>Why before the mask:</b> the clay removes what is left of the massage gel, and the skin stays matte to the end.",
+      "check": "The client is relaxed, and the skin is warm and soft."
+    },
+    {
+      "title": "Clay mask",
+      "text": "Clay applied with a brush over the whole face, avoiding the eye area and the lips. Remove with lukewarm water before it dries completely and cracks.",
+      "why": "<b>Why not wait for it to crack:</b> completely dry clay draws water from the skin, and the skin responds with more oil and irritation.",
+      "check": "The skin is matte and clean.",
+      "stop": "Stinging or strong tightness: remove it."
+    },
+    {
+      "title": "Finishing and protection",
+      "text": "A light moisturiser and an oil-free sunscreen.",
+      "why": "<b>Why an oil-free sunscreen:</b> a client with oily skin gives up on a sunscreen that feels heavy. A light, matte texture is what she will apply.",
+      "check": "The skin is matte, moist and protected."
+    }
+  ],
+  "after": {
+    "items": [
+      "No make-up until the evening",
+      "Cleanse twice a day and after sweating, no more",
+      "No toner with alcohol and no harsh scrubbing",
+      "A light moisturiser and an oil-free sunscreen every morning",
+      "Do not squeeze spots, and keep oily hair off the forehead"
+    ],
+    "why": "<b>Why no more than twice:</b> over-cleansing irritates the skin and does not reduce the amount of oil."
+  },
+  "doctor": "Refer to a doctor if: there are painful lumps, scars or acne that is not improving. Sudden acne in adulthood with irregular periods or excess hair. Yellowish, greasy scales on the eyebrows and the sides of the nose. A rash or swelling that has not gone 48 hours after the treatment.",
+  "series": {
+    "cards": [
+      ["Frequency", "Every 3–4 weeks. In summer the skin is oilier and every 3 weeks is possible."],
+      ["Records you must keep", "The skin map, extraction time, the products and the skin's reaction."]
+    ],
+    "why": "<b>Why record extraction time:</b> if the skin reacts with spots after the treatment, the first thing you shorten is the extractions."
+  },
+  "tip": "Choose a matte sunscreen she likes together with the client, during the treatment. A client with oily skin who has found a sunscreen that does not make her shine will apply it every day. That is worth more than any mask.",
+  "glossary": [
+    ["oily skin", "Skin that makes a lot of oil, mainly because of hormones and genetics. It is shiny, with visible pores and a tendency to blockages."],
+    ["sebum", "The natural oil made by the oil glands in the skin. It protects the skin, but an excess blocks pores."],
+    ["niacinamide", "A form of vitamin B3. A cosmetic ingredient that balances oil, calms and supports the skin barrier."],
+    ["Fitzpatrick scale", "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest and burns quickly, type VI is the darkest."],
+    ["PIH (post-inflammatory hyperpigmentation)", "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."]
+  ],
+  "sources": [
+    "DermNet and Vidal: oily skin, acne, oil controlled by hormones",
+    "American Academy of Dermatology (AAD): gentle cleansing twice a day and after sweating, no astringents",
+    "Ministry of Health uniform specification for beauty businesses (Israel): hygiene in extractions"
+  ],
+  "reviewed": null,
+  "glance": [
+    ["Time", "60 minutes"],
+    ["Depth", "Skin surface only"],
+    ["Skin types", "Oily, not sensitive"],
+    ["Pregnancy and breastfeeding", "Allowed, in the stricter column"],
+    ["Frequency", "Every 3–4 weeks"],
+    ["Level", "Beginner"]
+  ],
+  "mistakes": [
+    ["Letting the clay dry and crack", "Remove it while it is still slightly damp."],
+    ["Recommending cleansing three times a day", "Twice, and after sweating."],
+    ["Skipping sunscreen because \"it is greasy\"", "Find a matte sunscreen together."],
+    ["Long extractions on darker skin", "Up to 5 minutes, only what is ripe."]
+  ],
+  "say": [
+    ["Before", "\"We cannot shut off the oil from the outside, but we can cleanse well and balance it. Today we will do both.\""],
+    ["During", "\"During extractions you will feel a little pressure. If it hurts, tell me and I will leave it.\""],
+    ["After", "\"Do not cleanse more than twice a day. Skin that is over-cleansed just gets irritated.\""]
+  ]
+}

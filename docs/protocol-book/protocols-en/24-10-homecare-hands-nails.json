@@ -1,0 +1,263 @@
+{
+  "id": "24-10-homecare-hands-nails",
+  "chapter": 24,
+  "chapterTitle": "Home care plans",
+  "number": "24.10",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Hand and nail care at home",
+  "subtitle": "A routine for the hands and nails between manicures: cuticle oil, hand cream, gloves for wet work, and shortening the nails the right way. No cutting live skin and no peeling off gel.",
+  "tags": [
+    "Depth: home routine",
+    "A 15-minute explanation",
+    "All hands",
+    "Follow-up at every manicure"
+  ],
+  "what": {
+    "text": "Short guidance at the end of a manicure, or in a separate visit. Teach her to: oil the [[nail fold]] every evening and not cut it, apply hand cream after every wash, wear gloves for washing up and cleaning, and shorten the nails with a gentle file. And for gel clients: do not peel the gel off at home.",
+    "why": "<b>Why it works:</b> the nail fold is the seal that keeps water and bacteria out of the area where the nail grows. When it is cut or dried out, bacteria get in and an infection forms. Water, soap and cleaning products dry out the skin and the nail. Peeling off gel tears layers off the nail itself."
+  },
+  "suits": [
+    "Every client between manicures",
+    "Dry, peeling or brittle nails",
+    "Wet work: nurses, hairdressers, cooks (see also 18.15)",
+    "Regular gel clients",
+    "Pregnancy and breastfeeding: allowed"
+  ],
+  "contra": {
+    "items": [
+      "Infection of the nail fold: redness, swelling, heat, pus or throbbing pain: refer her to her GP the same day",
+      "A thick, yellow, grey or crumbling nail: suspected fungus. Refer her to her GP, and do not cover it with gel",
+      "A nail that is coming away from the nail bed (the skin underneath it), or is greenish: refer her to her GP",
+      "Painful blisters on the fingertip: refer her to her GP",
+      "An itchy rash and swelling around the nails, on the fingertips or on the eyelids in a gel client: suspected allergy. Stop gel and refer her to her GP"
+    ],
+    "why": "<b>Why:</b> an acute infection of the nail fold can spread to the hand. Fungus and gel allergy are not diagnosed in the salon, and a gel allergy stays for life.",
+    "adapt": [
+      "Wet work: short nails, cotton gloves under rubber gloves, and cream after every shift",
+      "A nail that has lifted: keep it short, do not clean underneath it, and no product on the area until it has grown out",
+      "Pregnancy and breastfeeding: allowed, the same routine"
+    ]
+  },
+  "adjust": {
+    "intro": "Everyone gets the same principles. The difference is how strict to be, according to the state of the hands in the {{form:nails}}. The [[Fitzpatrick scale]] matters here for sun protection on the backs of the hands.",
+    "who": {
+      "s": "Wet work, peeling or brittle nails, a history of nail fold infection, regular gel clients.",
+      "m": "Ordinary hands, regular manicures.",
+      "r": "Strong nails, no gel, no wet work."
+    },
+    "rows": [
+      [
+        "Cuticle oil",
+        "Every evening, and after every wash when possible",
+        "Every evening",
+        "A few evenings a week"
+      ],
+      [
+        "Hand cream",
+        "After every wash",
+        "Several times a day",
+        "Morning and evening"
+      ],
+      [
+        "Gloves",
+        "For all wet work, cotton under rubber",
+        "For washing up and cleaning products",
+        "For cleaning products"
+      ],
+      [
+        "Length",
+        "Short",
+        "Short to medium",
+        "As she likes"
+      ],
+      [
+        "Polish or gel",
+        "Breaks between colours",
+        "As needed",
+        "As needed"
+      ],
+      [
+        "Sun protection for the backs of the hands",
+        "Sunscreen, including before the gel lamp",
+        "Sunscreen outdoors",
+        "Sunscreen outdoors"
+      ]
+    ],
+    "why": "<b>Why:</b> wet work and earlier infections weaken the nail fold, and it opens easily to bacteria. That is why the oil, the cream and the gloves are every day there, not now and then."
+  },
+  "prep": {
+    "cards": [
+      [
+        "During the manicure",
+        "Look at the nail fold, the nail plate and the skin of the hands, and record them in the {{form:nails}}."
+      ],
+      [
+        "Ask",
+        "What work she does, how many times a day she washes her hands, and whether she has gloves at home."
+      ]
+    ],
+    "why": "<b>Why:</b> the advice for a nurse who washes her hands dozens of times a day is different from the advice for a client who works in an office."
+  },
+  "equipment": [
+    "Cuticle oil",
+    "Hand cream",
+    "A gentle file to show her",
+    "A printable home routine card"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "nails",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Forms and a look",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. Record the state of the nails and skin together in the {{form:nails}}.",
+      "why": "<b>Why:</b> an unhealthy nail is not treated at home, and it is not covered up.",
+      "check": "There are no signs of infection, fungus or allergy.",
+      "stop": "There is such a sign: refer her to her GP, and do not give a routine for that area."
+    },
+    {
+      "title": "Oil, not scissors",
+      "text": "Show her how to put a drop of oil on the nail fold and massage it in. Explain: this skin is not cut and not pulled. If needed, push it back gently after a shower, with a finger wrapped in a towel.",
+      "why": "<b>Why not cut it:</b> the nail fold seals the area where the nail grows. A cut opens a way in for bacteria.",
+      "check": "She knows how to apply the oil and not to cut."
+    },
+    {
+      "title": "Cream and gloves",
+      "text": "Hand cream after washing. Gloves for washing up and cleaning, and, following the table, for all wet work too.",
+      "why": "<b>Why gloves:</b> water and cleaning products dry out the skin and the nail, and damage the nail fold.",
+      "check": "There are gloves at home, and she knows when to wear them."
+    },
+    {
+      "title": "Shortening",
+      "text": "Shorten with a gentle file, not with another nail and not with the teeth. Do not clean under the nail with a sharp tool.",
+      "why": "<b>Why not clean underneath:</b> hard cleaning under the nail can lift it away from the nail bed, and the part that has lifted does not stick back down.",
+      "check": "She knows how and with what."
+    },
+    {
+      "title": "Gel",
+      "text": "For gel clients: do not peel it off and do not try to lift a corner. Gel is removed only in the salon, and oil goes on after removal.",
+      "why": "<b>Why:</b> peeling off gel tears layers off the nail with it, and the nail is left thin and brittle.",
+      "check": "She knows not to peel it."
+    },
+    {
+      "title": "Follow-up",
+      "text": "Check the nail fold and the nail plate at every manicure, and change the routine as needed.",
+      "why": "<b>Why:</b> a nail grows slowly. A change shows only over several visits.",
+      "check": "There is a record on the card."
+    }
+  ],
+  "after": {
+    "items": [
+      "Cuticle oil every evening",
+      "Hand cream after washing",
+      "Gloves for washing up and cleaning",
+      "Do not cut or pull the nail fold",
+      "Do not peel off gel and do not lift corners",
+      "Redness, swelling or throbbing pain next to a nail: see her GP the same day"
+    ],
+    "why": "<b>Why:</b> a manicure lasts two or three weeks. What happens to the hands at home decides how the nails look at the next manicure."
+  },
+  "doctor": "Refer her to her GP the same day (NHS 111 if she cannot get an appointment): a nail fold that is red, swollen and painful, with heat or pus. Refer her to her GP for: a thick, yellow or crumbling nail, a nail that is lifting or greenish, painful blisters on the fingertip, and a rash or swelling around the nails, on the fingertips or on the eyelids in a gel client.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Guidance once, and a short check at every manicure."
+      ],
+      [
+        "Records to keep",
+        "The state of the nails and skin, her work, and the advice given."
+      ]
+    ],
+    "why": "<b>Why:</b> when a nail changes, the record shows whether it is new or was already there."
+  },
+  "tip": "Give every client a small bottle of cuticle oil for her bag. A client who has it next to the computer or in the car uses it. A big bottle in the bathroom cabinet gets forgotten.",
+  "glossary": [
+    [
+      "nail fold",
+      "The thin skin at the base of the nail. It seals the area where the nail grows against water and bacteria. It is not cut."
+    ],
+    [
+      "paronychia",
+      "Redness, swelling and pain around the nail, sometimes with pus. Acute paronychia comes on quickly. Chronic paronychia lasts for weeks, mostly with wet work."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI the darkest and rarely burns."
+    ],
+    [
+      "gel polish",
+      "Polish that hardens under a lamp. When it does not harden all the way through, it can cause an allergy that stays for life."
+    ]
+  ],
+  "purpose": "To keep the hands and nails healthy between manicures, and to prevent infections and damage to the nail.",
+  "sources": [
+    "DermNet: paronychia, onycholysis and fungal nail infection",
+    "Research review on gel and acrylic: allergy, damage from removal and peeling, sun protection for the hands",
+    "Professional nail education sources: do not cut live skin (background research, no wording copied)",
+    "Health and safety at work authorities: gloves for wet work"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "A 15-minute explanation"
+    ],
+    [
+      "Depth",
+      "Home routine"
+    ],
+    [
+      "Skin types",
+      "All hands"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed"
+    ],
+    [
+      "Frequency",
+      "A check at every manicure"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Advising her to \"cut the extra skin at home\"",
+      "Oil and gentle pushing back. No cutting."
+    ],
+    [
+      "Covering a suspicious nail with gel",
+      "Refer her to her GP first."
+    ],
+    [
+      "Not asking about her work",
+      "Wet work changes the whole routine."
+    ],
+    [
+      "Saying \"take the gel off at home\"",
+      "Removal only in the salon."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"We do not cut this skin. It is the nail's guard. Oil every evening and a gentle push back after the shower.\""
+    ],
+    [
+      "During",
+      "\"Gloves for the washing up are not a luxury. They are what will keep your manicure looking good.\""
+    ],
+    [
+      "After",
+      "\"If the gel starts to lift, do not peel it. Come to me, and I will take it off.\""
+    ]
+  ]
+}

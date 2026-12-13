@@ -1,0 +1,299 @@
+{
+  "id": "04-03-inflamed-acne-grade3",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.3",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Inflamed acne (grade 3): cooling without extractions",
+  "subtitle": "Red spots over a large area of the face. No steam, no squeezing and no massage on the face. Cool, calm, and give the client a referral letter for a dermatologist.",
+  "tags": [
+    "Depth: skin surface only",
+    "40–45 minutes",
+    "All skin types",
+    "Alongside medical treatment"
+  ],
+  "purpose": "To reduce inflammation and discomfort without making things worse, and to get the client to a dermatologist who can treat the acne itself.",
+  "glance": [
+    [
+      "Time",
+      "40–45 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All, including sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Every 2–4 weeks"
+    ],
+    [
+      "Level",
+      "Intermediate"
+    ]
+  ],
+  "what": {
+    "text": "In grade 3 there are many [[papules]] and [[pustules]] over a wide area. This is active inflammation, and most clients at this grade need medical treatment. Your role: gentle cleansing, cooling, an anti-inflammatory mask, a simple home routine and a referral. No extractions, no steam and no friction.",
+    "why": "<b>Why no extractions:</b> in an inflamed spot the inflammation sits deep. Squeezing pushes it inwards and sideways, and leaves a scar or a mark. Cold and calming ingredients reduce redness and swelling without injuring the skin."
+  },
+  "suits": [
+    "Red spots and spots with pus over most of the cheeks, forehead or chin",
+    "A client already being treated by a dermatologist who wants a comfort treatment",
+    "A client who has not yet seen a doctor: the treatment is also a chance to refer",
+    "Darker skin, sensitive skin, pregnancy and breastfeeding (in the stricter column)"
+  ],
+  "contra": {
+    "items": [
+      "Deep, painful lumps or active scarring: do not treat the face. Refer to a dermatologist the same day",
+      "Acne with a fever or joint pain: refer to a doctor urgently, or tell her to call NHS 111",
+      "An active herpes sore or suspected infection (pus with local heat and pain that is getting worse): do not treat, and refer to a doctor",
+      "Fresh sunburn: postpone"
+    ],
+    "why": "<b>Why:</b> deep acne leaves permanent scars. Every week without medical treatment risks another scar, and a beauty treatment does not replace it.",
+    "adapt": [
+      "Isotretinoin tablets for acne now or in the last six months: not this protocol. Follow 4.5, with no sulphur and no exfoliation",
+      "A prescription acne cream: she carries on as usual as her doctor directs. In the salon, only what is written here, with no exfoliation",
+      "Darker skin: stricter column",
+      "Pregnancy and breastfeeding: stricter column, no azelaic acid. To finish, niacinamide only"
+    ]
+  },
+  "adjust": {
+    "intro": "This treatment is gentle too, but the differences are in the cooling, the mask and the duration. Decide the group using the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), skin with marks from earlier spots, sensitive skin, pregnancy and breastfeeding.",
+      "m": "Fitzpatrick I–III, with no particular sensitivity.",
+      "r": "Thick, very oily skin that has already had this treatment with no reaction."
+    },
+    "rows": [
+      [
+        "Cleansing",
+        "One gentle cleanse, with pressing movements",
+        "A gentle double cleanse",
+        "Double cleanse"
+      ],
+      [
+        "Heat and steam",
+        "None",
+        "None",
+        "None"
+      ],
+      [
+        "Exfoliation",
+        "None",
+        "None, or a gentle enzyme only on an area with no spots",
+        "A gentle enzyme only on an area with no spots"
+      ],
+      [
+        "Cooling",
+        "Cool compresses, not cold",
+        "Cold compresses",
+        "Cold compresses"
+      ],
+      [
+        "Mask",
+        "Calming, fragrance-free",
+        "A calming gel, or sulphur on the spots only",
+        "A calming gel, or sulphur on the spots only"
+      ],
+      [
+        "Massage",
+        "Shoulders and scalp only",
+        "Shoulders and scalp only",
+        "Shoulders and scalp only"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "2–4 weeks",
+        "2–3 weeks"
+      ]
+    ],
+    "why": "<b>Why there is no steam in any column:</b> heat dilates blood vessels and increases inflammation. On darker skin, any inflammation that flares leaves a mark ([[PIH]]) that lasts a long time."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her to come without make-up if possible, and to bring the names of her acne medicines and creams."
+      ],
+      [
+        "Before you start",
+        "Consultation form. Ask whether she is already seeing a dermatologist, how long she has had the acne, and whether there are scars or lumps."
+      ]
+    ],
+    "why": "<b>Why ask about a doctor:</b> if she is already being treated, you complement that treatment. If not, the referral is the most important part of the treatment."
+  },
+  "equipment": [
+    "A gentle fragrance-free cleanser, soft cotton pads",
+    "Cool compresses or small towels, a bowl of cold water",
+    "A gentle skin antiseptic",
+    "A calming gel mask, or a powder mask you mix with water that sets into soft rubber (alginate). A sulphur mask for spot use",
+    "Niacinamide serum or a cosmetic azelaic acid",
+    "A light moisturiser and a mineral sunscreen SPF 30 or higher",
+    "A referral letter sheet"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, forms and mapping",
+      "text": "{{form:general}}, {{form:treatment-consent}} and {{form:skin-assessment}}. Mark the spots on the face map and check gently by touch for lumps under the skin.",
+      "why": "<b>Why check by touch:</b> a deep lump is not always visible. If there is a lump, this is already severe acne and the plan is a referral.",
+      "check": "No deep lumps, no fever or general illness.",
+      "stop": "Lumps, active scarring or a fever: do not treat the face, refer to a dermatologist."
+    },
+    {
+      "title": "Gentle cleansing",
+      "text": "A fragrance-free cleanser, with the fingertips and pressing movements. Remove with a soft, damp pad, without rubbing.",
+      "why": "<b>Why pressing:</b> every circular movement over an open spot irritates it and opens it.",
+      "check": "The skin is clean, the spots are intact.",
+      "stop": "A spot has opened: apply antiseptic and leave it."
+    },
+    {
+      "title": "Antiseptic",
+      "text": "Wipe with a gentle skin antiseptic, pressing rather than gliding.",
+      "why": "<b>Why:</b> it reduces bacteria on the skin surface before you apply a mask.",
+      "check": "No stinging.",
+      "stop": "Stinging: remove with cool water and switch to a gentler product."
+    },
+    {
+      "title": "Cooling",
+      "text": "Cool compresses over the whole face, several times, following the table. Change them as they warm up.",
+      "why": "<b>Why:</b> cold narrows blood vessels and reduces redness, swelling and pain. In this treatment cooling takes the place of steam.",
+      "check": "The redness and the warmth of the skin go down.",
+      "stop": "The client says she is too cold, or the skin turns white: switch to cool rather than cold."
+    },
+    {
+      "title": "Anti-inflammatory mask",
+      "text": "A calming gel mask or alginate over the whole face. In the standard and less strict columns you can first apply a sulphur mask to the spots only, for the short time the manufacturer sets.",
+      "why": "<b>Why sulphur on the spots only:</b> it dries spots and reduces bacteria, but on healthy skin it dries and irritates. So only on the lesions.",
+      "check": "The mask is even and does not touch the eyes.",
+      "stop": "Strong tingling or itching: remove at once."
+    },
+    {
+      "title": "Shoulder and scalp massage",
+      "text": "While the mask is on: massage the shoulders, the back of the neck and the scalp. Do not massage the face.",
+      "why": "<b>Why:</b> the client gets to relax, and the face is spared friction that spreads bacteria.",
+      "check": "The client is relaxed.",
+      "stop": "Discomfort: stop."
+    },
+    {
+      "title": "Finish",
+      "text": "Remove the mask gently, then niacinamide or azelaic serum, a light moisturiser and a mineral sunscreen. In pregnancy and breastfeeding: niacinamide only, no azelaic acid.",
+      "why": "<b>Why niacinamide or azelaic acid:</b> both calm inflammation and suit skin with acne. In pregnancy and breastfeeding choose niacinamide, because this book does not use acids in pregnancy.",
+      "check": "The skin is calm and protected."
+    },
+    {
+      "title": "Referral letter and home routine",
+      "text": "Write a short letter to the dermatologist: what you saw, where, how long it has been there according to the client, and what you did in the treatment. Give her a three-product routine: gentle cleansing, a light moisturiser, sunscreen.",
+      "why": "<b>Why a letter:</b> a client who leaves with a sheet in her hand is more likely to see a doctor than one who heard a spoken recommendation. And a short routine will not clash with the treatment the doctor gives.",
+      "check": "The letter is in her hands, and she knows the next treatment depends on seeing a doctor."
+    }
+  ],
+  "after": {
+    "items": [
+      "Do not squeeze and do not touch, even a spot with a head",
+      "A cool compress at home on a painful spot, for a few minutes",
+      "No home exfoliation, no scrubbing and no toner with alcohol",
+      "No sauna and no heat on the day of the treatment",
+      "Book an appointment with a dermatologist"
+    ],
+    "why": "<b>Why:</b> in active inflammation every irritation adds to it. The only thing that shortens the way is medical treatment."
+  },
+  "doctor": "At grade 3, recommend that every client sees a dermatologist, with the referral letter. Refer urgently (her GP, or NHS 111) when there are deep lumps ([[cysts]]), scars forming, acne with a fever or joint pain, or rapid worsening. Acne that appears suddenly in adulthood with irregular periods or excess hair needs a medical check.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 2–4 weeks, alongside the medical treatment. When the inflammation goes down, move to 4.2 and then to 4.1."
+      ],
+      [
+        "Records you must keep",
+        "The number of spots, whether a referral letter was given, what the client said, and what the doctor prescribed if she tells you. A photo only with written consent."
+      ]
+    ],
+    "why": "<b>Why record the referral:</b> if the acne leaves scars, the records show that you recommended medical treatment in time."
+  },
+  "tip": "Do not promise that the treatment will clear the acne. Say simply: I will make sure your skin is calm and comfortable, and the doctor will take care of the acne. A client who gets an honest explanation keeps coming back to you even while she is under medical treatment.",
+  "glossary": [
+    [
+      "papules",
+      "Red, raised spots with no head. The inflammation in them is deep."
+    ],
+    [
+      "pustules",
+      "Spots with a white or yellow head of pus. Do not squeeze them."
+    ],
+    [
+      "cysts",
+      "Deep, painful lumps in severe acne. They leave scars. They are for a dermatologist to treat."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after inflammation or a spot. Common and long-lasting on darker skin."
+    ],
+    [
+      "alginate",
+      "A powder mask you mix with water. It sets on the face into a layer of soft rubber, and comes off in one piece."
+    ]
+  ],
+  "mistakes": [
+    [
+      "Doing extractions because she asked",
+      "Explain why not, and offer cooling and a mask."
+    ],
+    [
+      "Steam to open the skin",
+      "No steam in inflamed acne. Cool compresses instead."
+    ],
+    [
+      "Promising a result without a doctor",
+      "Say clearly that grade 3 needs a dermatologist."
+    ],
+    [
+      "Sulphur over the whole face",
+      "Only on the spots themselves."
+    ],
+    [
+      "Sending her home with five products",
+      "Three: cleanser, moisturiser, sunscreen."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Today I will not press on any spot. We will cool and calm, because pressing on inflammation like this leaves marks.\""
+    ],
+    [
+      "During",
+      "\"The cold will bring down the redness and the pain. Tell me if you are too cold.\""
+    ],
+    [
+      "After",
+      "\"I have written you a letter for a dermatologist. This acne needs medical treatment, and I will keep looking after your skin alongside it.\""
+    ]
+  ],
+  "sources": [
+    "DermNet: acne, grades of severity and when to refer",
+    "American Academy of Dermatology (AAD): do not squeeze inflamed lesions",
+    "A heat-free acne protocol from a professional skincare company (background research, no wording copied)",
+    "Training guides from professional skincare companies: avoiding steam and massage in inflamed acne"
+  ],
+  "reviewed": null
+}

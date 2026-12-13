@@ -1,0 +1,307 @@
+{
+  "id": "07-01-papain-gentle-enzyme",
+  "chapter": 7,
+  "chapterTitle": "Enzyme, mechanical and herbal exfoliation",
+  "number": "7.1",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Gentle papain enzyme exfoliation",
+  "subtitle": "Exfoliation without acid: an enzyme from papaya fruit breaks down the dead cells in the top layer, with gentle warmth and a timed application. Suits sensitive and dull skin.",
+  "tags": [
+    "Depth: very superficial",
+    "40 minutes",
+    "All skin tones",
+    "Every 1–2 weeks"
+  ],
+  "purpose": "To bring smoothness and glow back to dull skin without acid and without rubbing, even when the skin is sensitive.",
+  "glance": [
+    [
+      "Time",
+      "40 minutes"
+    ],
+    [
+      "Depth",
+      "Very superficial"
+    ],
+    [
+      "Skin types",
+      "Sensitive, dull, all skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation"
+    ],
+    [
+      "Frequency",
+      "Every 1–2 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "what": {
+    "text": "The [[enzyme]] [[papain]] comes from papaya fruit. It breaks down the proteins that hold the dead cells together in the [[stratum corneum]], and they come away when you rinse. Body heat increases its action, so you warm the skin a little.",
+    "why": "<b>Why it works:</b> the enzyme does not change the acidity of the skin and does not penetrate deeply. It \"nibbles\" only at what is already dead, so this is the least irritating exfoliation there is. There is little research on it, so present it to the client as a refresh, not a correction."
+  },
+  "suits": [
+    "Sensitive skin that does not tolerate acids or rubbing",
+    "Dull, tired skin",
+    "A first exfoliation for a new client",
+    "Darker skin (Fitzpatrick IV–VI) that needs gentle exfoliation",
+    "Maintenance between courses of peels"
+  ],
+  "contra": {
+    "items": [
+      "Allergy to papaya, pineapple, fig, kiwi or latex: do not use the enzyme. They share a [[cross-allergy]]",
+      "Isotretinoin tablets for acne now or in the last six months: the skin is thin and injured easily",
+      "An active herpes sore (cold sore on the lip), an open wound, sunburn, a rash or an infection in the area",
+      "A mole or spot that has changed, bleeds or does not heal: do not touch it, and refer to a doctor",
+      "Waxing in the area in the last 72 hours, or a peel, laser or microdermabrasion in the last two weeks",
+      "Active eczema or dermatitis in the area: calm it first, exfoliate later"
+    ],
+    "why": "<b>Why:</b> even a gentle enzyme is an exfoliation. On injured, inflamed or allergic skin it irritates instead of refreshing.",
+    "adapt": [
+      "Pregnancy and breastfeeding: only after a conversation, and in the stricter column: patch test, no hot steam, the manufacturer's shortest time. If she hesitates or there is any doubt, do a classic facial (3.1)",
+      "Inflamed acne: do not warm or massage the area, and no extractions on red spots",
+      "Settled [[rosacea]]: follow 7.5, with no steam and a short time"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide which group the client belongs to using the [[Fitzpatrick scale]], how sensitive the skin is and what came up in the consultation. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Skin that reddens or stings easily, thin skin, settled rosacea, Fitzpatrick IV–VI with a tendency to marks, pregnancy and breastfeeding.",
+      "m": "Normal to sensitive skin, with no constant redness.",
+      "r": "Thick, dull skin that has already had an enzyme with no reaction."
+    },
+    "rows": [
+      [
+        "Patch test",
+        "Always, 48 hours before (or the manufacturer's time, if longer)",
+        "At the first treatment and with every new product",
+        "At the first treatment and with every new product"
+      ],
+      [
+        "Stopping retinol and acids beforehand",
+        "5–7 days",
+        "3 days",
+        "48 hours"
+      ],
+      [
+        "Warmth",
+        "A lukewarm towel, or no warmth",
+        "A warm towel or steam from a distance",
+        "Steam per the manufacturer"
+      ],
+      [
+        "First treatment",
+        "The manufacturer's shortest time",
+        "The manufacturer's shortest time",
+        "The manufacturer's shortest time"
+      ],
+      [
+        "Later in the course",
+        "Stay at the shortest time",
+        "The middle of the manufacturer's range",
+        "Up to the top of the manufacturer's range"
+      ],
+      [
+        "When to stop",
+        "Time is up, or stinging above 3",
+        "Time is up, or stinging above 4",
+        "Time is up, or stinging above 4"
+      ],
+      [
+        "Interval between treatments",
+        "2 weeks",
+        "1–2 weeks",
+        "1 week"
+      ],
+      [
+        "After the treatment",
+        "No heat and no acids for 48 hours",
+        "No heat for 24 hours",
+        "No heat for 24 hours"
+      ]
+    ],
+    "why": "<b>Why:</b> an enzyme works only on the top layer, but heat, time and sensitive skin all increase its action. On darker skin any irritation can leave a mark ([[PIH]]), and on sensitive skin it increases redness. So the stricter column uses less heat and less time."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask about allergy to papaya, pineapple, kiwi, fig and latex. A client who is allergic to any of them does not have an enzyme."
+      ],
+      [
+        "48 hours before",
+        "A [[patch test]] behind the ear or near the jawline, with exactly the same product."
+      ]
+    ],
+    "why": "<b>Why a patch test for an enzyme too:</b> an enzyme is a fruit protein, and a protein can trigger an allergy. The test spares the client a reaction over the whole face."
+  },
+  "equipment": [
+    "Professional papain enzyme (a powder to activate or a ready-made gel), following the manufacturer's instructions",
+    "Gentle cleanser, sponges or pads, calming toner",
+    "Eye pads, petroleum jelly, soft brush, timer",
+    "Warm towels or a steamer",
+    "Calming mask, moisturiser, SPF 50"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and skin analysis",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Ask directly about allergy to fruit and to latex gloves. In pregnancy or breastfeeding, fill in the {{form:pregnancy}} together as well.",
+      "why": "<b>Why every time:</b> medicines, pregnancy and recent treatments change from visit to visit. Most problems happen because nobody asked.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the list applies, or the client is not sure whether she is pregnant: no treatment today."
+    },
+    {
+      "title": "Gentle cleanse",
+      "text": "Remove make-up and cleanse with a gentle cleanser and lukewarm water. Pat dry, without rubbing.",
+      "why": "<b>Why gently:</b> an enzyme works on clean skin, but rubbing beforehand already irritates the skin and increases the reaction.",
+      "check": "No traces of make-up or cream are left, and the skin is not red.",
+      "stop": "The skin is already reddening from the cleanse: move to the stricter column."
+    },
+    {
+      "title": "Protecting the eyes",
+      "text": "Damp pads over the eyes. On sensitive skin, a little petroleum jelly at the corners of the mouth and on the sides of the nose.",
+      "illustration": "face-protect.svg",
+      "why": "<b>Why:</b> enzyme in the eye stings and irritates. At the corners of the mouth and nose the skin is thin, and that is where the first stinging is felt.",
+      "check": "The pads cover the eyes, and the client is comfortable."
+    },
+    {
+      "title": "Application",
+      "text": "If the product is a powder, mix it with water or the manufacturer's activator only now. Apply a thin, even layer with a brush: forehead, nose and chin, then the cheeks and neck. Start the timer at the first stroke.",
+      "illustration": "face-order.svg",
+      "why": "<b>Why in a fixed order:</b> you start on the areas that tolerate more and finish on the sensitive ones, so the time on the cheeks and around the mouth is the shortest.",
+      "check": "An even layer, away from the eyes and lips. The timer is running.",
+      "stop": "Immediate burning or itching: remove at once with lukewarm water."
+    },
+    {
+      "title": "Warmth and monitoring",
+      "text": "A warm (not hot) towel or steam from a distance, according to the column. Every minute or two, look and ask how it feels. The time follows the manufacturer's instructions.",
+      "why": "<b>Rule:</b> with an enzyme you stop by the clock, not by redness. There should be very little pink. Strong pink or rising stinging is a sign that the skin is more sensitive today than expected.",
+      "check": "The client feels at most a slight tingling, and the skin hardly changes colour.",
+      "stop": "Stinging above 4 (above 3 in the stricter column) on the 0–10 sensation scale (1.2), patchy redness, itching or swelling: remove at once."
+    },
+    {
+      "title": "Thorough removal",
+      "text": "Remove with lukewarm water using damp sponges or pads, several times, until no product is left. Finish with a calming toner.",
+      "why": "<b>Why thoroughly:</b> enzyme left on the skin keeps working even after the client has gone.",
+      "check": "The skin is clean, soft and calm.",
+      "stop": "Redness remains: a cool compress for a few minutes before you continue."
+    },
+    {
+      "title": "Calming mask and protection",
+      "text": "A calming mask or a hydrating mask to suit the skin type, then moisturiser and SPF 50.",
+      "why": "<b>Why protection:</b> after any exfoliation, even a gentle one, the protective layer is thinner for a day or two.",
+      "check": "The skin is calm and protected."
+    }
+  ],
+  "mistakes": [
+    [
+      "Warming hard so that it \"works more\"",
+      "Gentle warmth only. Strong heat irritates sensitive skin and dilates capillaries."
+    ],
+    [
+      "Waiting for redness as a sign of results",
+      "With an enzyme you stop by the clock."
+    ],
+    [
+      "Skipping the question about latex",
+      "Latex allergy is linked to papaya allergy. Always ask."
+    ],
+    [
+      "Leaving residue",
+      "Rinse several times, until the skin is completely clean."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This is an exfoliation without acid, using an enzyme from papaya. You may feel a little tingling and a pleasant warmth. If anything burns, tell me straight away.\""
+    ],
+    [
+      "During",
+      "\"A few more minutes. How does it feel, from 0 to 10?\""
+    ],
+    [
+      "After",
+      "\"Your skin usually feels soft by this evening. No sauna tomorrow, and put sunscreen on every morning.\""
+    ]
+  ],
+  "after": {
+    "items": [
+      "24 hours: no sauna, very hot water or strenuous exercise",
+      "2–3 days: no acids, retinol or home exfoliation",
+      "A simple moisturiser and SPF 50 every morning",
+      "Make-up is fine from the next day, and on the same day only if she must"
+    ],
+    "why": "<b>What to expect:</b> smooth, fresh skin by the same evening, with no visible peeling and no recovery days. If there is peeling or redness the next day, the enzyme worked too strongly, and next time you shorten the time."
+  },
+  "doctor": "Refer to a doctor if swelling, a rash or itching appears and spreads (suspected allergy), if redness or burning does not settle within 24–48 hours, or if there are sores or blisters. If she has difficulty breathing or swelling of the lips and eyelids: call 999 at once.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Once a week to once every two weeks, a course of 3–6 treatments, then maintenance once a month."
+      ],
+      [
+        "Step up slowly",
+        "Each time, change one thing only: a little more time, or slightly more warmth."
+      ],
+      [
+        "Records you must keep",
+        "The product and batch number, the actual time, the warmth you chose, and how the skin reacted."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> an enzyme is gentle, so it is easy to forget what you did. At the next treatment you will know exactly where to continue from."
+  },
+  "tip": "If the client complains that she \"didn't feel anything\", that is a good sign. The enzyme is not supposed to burn. The proof of the result is touch: let her feel her cheek before and after.",
+  "glossary": [
+    [
+      "papain",
+      "An enzyme from papaya fruit. It breaks down proteins in the top layer of the skin and works best at body temperature."
+    ],
+    [
+      "enzyme",
+      "A protein from a fruit or plant that breaks down the bonds between the dead cells in the top layer. It works gently, and gentle warmth increases its action."
+    ],
+    [
+      "stratum corneum",
+      "The very top layer of the skin, made of flat, dead cells. The exfoliations in this chapter work on it only."
+    ],
+    [
+      "cross-allergy",
+      "When someone allergic to one substance also reacts to a similar one. For example, a latex allergy can come together with an allergy to pineapple, papaya, kiwi or fig."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. The skin reacts strongly to heat, rubbing and suction."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ],
+    [
+      "patch test",
+      "Applying a little of the product to a small, hidden area (behind the ear or near the jawline) and checking after 48 hours (or the manufacturer's time, if longer) that there is no redness, itching or swelling."
+    ]
+  ],
+  "sources": [
+    "Scientific review from 2025 on the enzymes papain, bromelain and ficin: heat, acidity and cross-allergies (Applied Sciences)",
+    "Professional exfoliation manual from an international skincare company: enzyme contact times and contraindications for exfoliation (background research, wording not copied)",
+    "Summary of the general rules for superficial peels from the dermatology literature: patch test, care before and after, intervals"
+  ],
+  "reviewed": null
+}

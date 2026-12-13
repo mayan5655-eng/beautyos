@@ -1,0 +1,178 @@
+{
+  "id": "02-03-pigment-mapping-referral",
+  "chapter": 2,
+  "chapterTitle": "Consultation and skin analysis",
+  "number": "2.3",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Mapping and referral visit for a client with pigmentation",
+  "subtitle": "A client with new marks: identify what type of mark it is, photograph it, and decide whether to start a brightening plan or refer to a doctor first. No active treatment at this visit.",
+  "tags": [
+    "No active treatment",
+    "40 minutes",
+    "All skin types",
+    "Before any brightening plan"
+  ],
+  "what": {
+    "text": "An analysis visit only. Look at each mark and ask: when it appeared, whether it has changed, what came before it. Tell apart three main types: a mark left after a spot or irritation ([[PIH]]), well-defined sun spots, and symmetrical patches on the cheeks, forehead or above the lip ([[melasma]]). Any mark that does not look like one of these, or that has changed, goes to a doctor.",
+    "why": "<b>Why it works:</b> each type of mark responds differently. Melasma gets worse with heat and irritation, PIH fades by itself if the irritation stops, and a suspicious mark is not treated at all. Without an analysis, a brightening plan can make the marks worse or delay the discovery of a medical problem."
+  },
+  "suits": [
+    "A client with new marks on the face, before any brightening plan",
+    "A client whose marks darkened in pregnancy, after the pill or after the summer",
+    "Darker skin with marks left after spots",
+    "A pregnant client: the visit is allowed, and the brightening plan is postponed until after breastfeeding"
+  ],
+  "contra": {
+    "items": [
+      "There is no situation in which you skip the mapping. What is checked here is whether you start treatment",
+      "A mark that grows, changes colour or shape, bleeds or does not heal: do not treat it, and refer to a dermatologist",
+      "A rough, scaly patch that does not go away: refer to a doctor before any treatment"
+    ],
+    "why": "<b>Why:</b> brightening treatment on a suspicious lesion can change how it looks and delay the diagnosis of a disease. A beauty therapist does not diagnose lesions. She recognises warning signs and refers.",
+    "adapt": [
+      "Suspected melasma: explain that it is a chronic condition, recommend a diagnosis by a dermatologist, and in the meantime only sun protection and gentle skincare",
+      "Pregnancy and breastfeeding: only sun protection and a gentle classic facial. Active brightening after breastfeeding",
+      "Darker skin: every brightening plan in the stricter column, after preparation (2.7)"
+    ]
+  },
+  "adjust": {
+    "intro": "You do not treat at this visit, but you decide what the brightening plan will look like. Use the [[Fitzpatrick scale]] and the third part of the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), suspected melasma, marks that darkened after a treatment, pregnancy and breastfeeding, sensitive skin.",
+      "m": "Fair to medium skin (Fitzpatrick II–III) with well-defined sun spots or marks left after spots.",
+      "r": "Thick, fair skin with old, stable sun spots and no history of marks after irritation."
+    },
+    "rows": [
+      ["Preparation before brightening treatment", "At least 4 weeks, sun protection and a gentle routine (2.7)", "2–4 weeks", "Two weeks"],
+      ["Patch test", "For every product, read after 48 hours", "For every product, read after 48 hours (or the manufacturer's time, if longer)", "For every new product, at least 48 hours (or the manufacturer's time, if longer)"],
+      ["Heat during treatments", "Not allowed: no steam, hot towels or hot stones", "No steam", "A little, for a short time"],
+      ["Follow-up photos", "Every treatment", "Every 2–3 treatments", "At the start and at the end"],
+      ["When to expect a change", "After about two months, and with melasma lifelong maintenance", "After about two months", "After about two months"]
+    ],
+    "why": "<b>Why:</b> on darker skin and in melasma any irritation, heat or rubbing stimulates the cells that make colour, and the mark darkens. So the preparation is longer and heat is not allowed. A brightening change, if there is one, is usually visible only after about two months."
+  },
+  "prep": {
+    "cards": [
+      ["When booking", "Ask her to come without make-up, or with very little, and to bring old photos that show when the marks appeared."],
+      ["Before you start", "The {{form:general}} filled in, with attention to the pill, pregnancy, medicines that make the skin sensitive to the sun, and previous treatments."]
+    ],
+    "why": "<b>Why old photos:</b> they answer the most important question: whether the mark is new and whether it is changing."
+  },
+  "equipment": [
+    "Magnifying lamp with strong white light",
+    "A face chart for marking the marks",
+    "Camera, background and lighting in fixed positions",
+    "Gentle cleanser and pads",
+    "Broad-spectrum sunscreen, preferably tinted",
+    "Assessment form and photo consent"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "photo-consent",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Conversation: the story of each mark",
+      "text": "Ask about each mark: when it appeared, whether it has grown or changed colour, what happened before it (a spot, a burn, pregnancy, the pill, the summer), and whether she applies anything to it.",
+      "why": "<b>Why:</b> the story tells the types apart. A mark that appeared where a spot was is probably PIH. A mark that appeared in pregnancy on both cheeks fits melasma. A mark that has grown recently goes to a doctor.",
+      "check": "Every mark has an answer: when, what came before, and whether it has changed.",
+      "stop": "A new mark that grows or changes colour: do not go on with the plan, and refer to a dermatologist."
+    },
+    {
+      "title": "Gentle cleanse",
+      "text": "Remove make-up with a gentle cleanser, without rubbing and without hot water.",
+      "why": "<b>Why no heat:</b> hot water and friction also irritate the skin. On skin with marks you start protecting it from the very first moment.",
+      "check": "The skin is clean, with no layer of cream or make-up.",
+      "stop": "The cleanser stings: rinse with cool water."
+    },
+    {
+      "title": "Mapping the marks",
+      "text": "Under the lamp, mark each mark on the chart: position, approximate size, shade, edges (sharp or blurred), and whether it is symmetrical. Fill in the {{form:skin-assessment}}.",
+      "why": "<b>Why symmetrical:</b> melasma usually appears on both sides in the same shape. Sun spots are well defined and separate. PIH sits exactly where a spot used to be.",
+      "check": "Every mark is marked, with a short description.",
+      "stop": "A mark with [[ABCDE]] signs: mark it, do not touch it, and refer."
+    },
+    {
+      "title": "Photos",
+      "text": "Only with a signed {{form:photo-consent}}. Full face from the front and from both sides, and a close-up of every main mark, in the same lighting and from the same distance. How to take the photos: 2.14.",
+      "why": "<b>Why close-ups:</b> change in marks is slow, and hard to see by eye from one treatment to the next. Only photos show whether there is improvement, and whether a mark has grown.",
+      "check": "There is a sharp photo of every main mark, in even lighting."
+    },
+    {
+      "title": "Decision: treat, prepare or refer",
+      "text": "PIH and well-defined sun spots: start a preparation routine and a gentle brightening plan. Suspected melasma: recommend a diagnosis by a dermatologist, and in the meantime only sun protection and gentle skincare. Any suspicious mark: refer. Write it on the form.",
+      "why": "<b>Why melasma goes to a doctor:</b> melasma is a medical diagnosis, chronic and recurring. Cosmetic treatment can only support a doctor's plan, and a peel or heat without a diagnosis can make it worse.",
+      "check": "Every mark has a written decision, and the client knows why.",
+      "stop": "You are not sure what type of mark it is: refer. An unnecessary referral does no harm."
+    },
+    {
+      "title": "Sun protection: the important lesson",
+      "text": "Show the client how to apply broad-spectrum sunscreen: enough of it, every morning, all year, and reapplied on a day outdoors. Recommend a tinted sunscreen, which also protects against visible light. A hat and shade.",
+      "why": "<b>Why this matters most:</b> sun and visible light darken every type of mark. Without daily protection, every brightening treatment is wasted, and the marks come back.",
+      "check": "The client applies it in front of you, and knows how much and when to reapply."
+    },
+    {
+      "title": "Plan and managing expectations",
+      "text": "Explain: a change shows only after about two months. Melasma does not disappear; it needs lifelong maintenance. PIH fades slowly once the skin is no longer irritated. Book the start of the preparation (2.7) or a visit after the doctor.",
+      "why": "<b>Why talk about time:</b> a client who expects a result in one treatment stops halfway, and blames the treatment when the mark comes back in the summer.",
+      "check": "The client knows the next step and what to expect."
+    }
+  ],
+  "after": {
+    "items": [
+      "Broad-spectrum sunscreen every morning, and reapplied when she is outdoors",
+      "Do not scratch, peel or squeeze spots",
+      "No sauna, hot baths or home heat devices on the face",
+      "Do not start strong brightening products from the internet on her own",
+      "If she was referred to a doctor: come back with what she was told, and only then start"
+    ],
+    "why": "<b>Why:</b> heat, sun and irritation are the fuel of the marks. Strong products without supervision cause irritation, and irritation leaves a new mark."
+  },
+  "doctor": "Refer to a dermatologist any new mark that grows, changes colour, shape or edges, bleeds or does not heal. A rough, scaly patch that does not go away. Symmetrical patches that fit melasma, for diagnosis and a plan. A pale patch that is spreading (suspected vitiligo). A client using a prescription brightening product: do no active treatment on the area, only sun protection and gentle skincare, and suggest she tells the prescribing doctor that she wants to start a plan in the salon.",
+  "series": {
+    "cards": [
+      ["Frequency", "One visit before any brightening plan, and repeat the mapping about every 3 months, and always after the summer."],
+      ["Records you must keep", "The chart of the marks, the photos (with written consent), the decision for each mark, and if she was referred to a doctor: when, and what came back."]
+    ],
+    "why": "<b>Why keep records:</b> in six months only the chart and the photos will tell you whether a mark has grown. This protects the client, and you too."
+  },
+  "tip": "Ask \"When did you first notice this mark?\" and not \"Do you have marks?\". Clients do not always remember, but they usually remember an event: a pregnancy, a holiday, a treatment. The event tells you a lot about the type of mark.",
+  "glossary": [
+    ["PIH (post-inflammatory hyperpigmentation)", "A dark mark left after irritation, a spot, a burn or a treatment that was too strong. Common on darker skin. It fades slowly once the irritation stops."],
+    ["melasma", "Symmetrical brown patches on the cheeks, forehead, nose or above the lip. Linked to sun, light, heat and hormones (pregnancy, the pill). Chronic and recurring. A doctor's diagnosis."],
+    ["Fitzpatrick scale", "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. The higher the number, the higher the risk of marks after irritation."],
+    ["patch test", "Applying a small amount of a product to a small, hidden area and reading it after a set time, before you apply it to the whole face."],
+    ["ABCDE", "Warning signs in a mole: asymmetry, an unclear border, several colours, a large diameter, or a recent change."]
+  ],
+  "purpose": "To identify what type of marks the client has, record them, and decide whether to prepare, treat or refer to a doctor.",
+  "sources": [
+    "DermNet and MSD: melasma and PIH, signs, causes and course",
+    "American Academy of Dermatology: protection from sun and visible light in pigmentation",
+    "Medical reviews of hyperpigmentation (2025): types of marks and treatments that are a doctor's responsibility",
+    "Brazilian Society of Dermatology: melasma, expectations and maintenance"
+  ],
+  "reviewed": null,
+  "glance": [
+    ["Time", "40 minutes"],
+    ["Depth", "No active treatment"],
+    ["Skin types", "All"],
+    ["Pregnancy and breastfeeding", "Allowed. Brightening is postponed"],
+    ["Frequency", "Before every plan, and every 3 months"],
+    ["Level", "Advanced"]
+  ],
+  "mistakes": [
+    ["Starting a brightening peel at the first visit", "Mapping, preparation and sun protection first. Melasma without a diagnosis can get worse."],
+    ["Calling every mark a \"sun spot\"", "Ask when it appeared, what came before it, and whether it is symmetrical."],
+    ["Promising the mark will disappear", "Explain: change after two months, and with melasma lifelong maintenance."],
+    ["Treating around a suspicious mark \"because it is only cosmetic\"", "Do not touch it, and refer. An unnecessary referral does no harm."]
+  ],
+  "say": [
+    ["Before", "\"Today we are only looking and taking photos. I want to understand what type of marks you have, because each type is treated differently.\""],
+    ["During", "\"When did you first notice this mark? Has it changed since?\""],
+    ["After", "\"The most important thing now is sunscreen every morning, all year. I would like a dermatologist to see this mark before we start.\""]
+  ]
+}

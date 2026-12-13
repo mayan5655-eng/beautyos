@@ -1,0 +1,284 @@
+{
+  "id": "13-17-pregnancy-nursing-exfoliation",
+  "chapter": 13,
+  "chapterTitle": "Special client groups",
+  "number": "13.17",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Gentle exfoliation in pregnancy and breastfeeding",
+  "subtitle": "What to exfoliate in pregnancy and breastfeeding and what waits: a gentle gommage is allowed, an enzyme only after a conversation, and acids (lactic and PHA too) wait until after breastfeeding. And how to return to them safely.",
+  "tags": [
+    "Depth: skin surface only",
+    "45 minutes",
+    "All skin types",
+    "Depends on the stage"
+  ],
+  "what": {
+    "text": "The decision on exfoliation in pregnancy and breastfeeding has three levels. A gentle [[gommage]] is part of a classic facial and is allowed. An [[enzyme exfoliant]] is allowed only after a conversation and a patch test. An acid peel of any kind, including [[lactic acid]] and [[PHA]], is not done until after breastfeeding. After breastfeeding, return to acid from the lowest point.",
+    "why": "<b>Why it is done this way:</b> medical sources consider a gentle lactic peel low-risk in pregnancy, but recommend postponing treatments that can wait. There is no specific information on PHA. The book follows the strict rule: no acids in pregnancy or breastfeeding. That way there is no need to decide case by case, and the client gets a clear answer."
+  },
+  "suits": [
+    "A pregnant or breastfeeding woman who asks for a \"peel\"",
+    "A regular client who had acid peels before the pregnancy and asks when she can go back to them",
+    "After breastfeeding: a gradual return to a gentle acid",
+    "All skin tones"
+  ],
+  "contra": {
+    "items": [
+      "An acid peel in pregnancy or breastfeeding, even lactic or PHA: not done. Postpone until after breastfeeding, and offer a gentle classic facial (3.1, 13.13), and an enzyme only after a conversation (13.14)",
+      "Allergy to papaya, pineapple, kiwi, fig or latex: no enzyme",
+      "An active cold sore (herpes), an open wound, an infection, sunburn or a rash: postpone",
+      "[[isotretinoin (e.g. Roaccutane)]] (acne tablets) in the last six months, or a prescription retinoid in the last week: no acid, even after breastfeeding",
+      "A high-risk pregnancy, or any symptom on the warning list: pain or swelling in the calf, a severe headache with blurred vision, bleeding, contractions, or sudden swelling of the face and hands: do not treat. With symptoms, she contacts her midwife or maternity unit straight away, or call 999 if it is severe"
+    ],
+    "why": "<b>Why:</b> in pregnancy and breastfeeding the book is strict, because there is not enough information and because it is possible to wait. After breastfeeding, the usual peel rules apply.",
+    "adapt": [
+      "Darker skin or prone to marks (including melasma from the pregnancy): in the stricter column, and no heat with the enzyme",
+      "After breastfeeding, with melasma that has stayed: start with a gentle lactic acid and with preparation, and if there is no improvement, refer her to her GP",
+      "Sensitive skin: a very gentle gommage, or an enzyme for the shortest time"
+    ]
+  },
+  "adjust": {
+    "intro": "The table separates the stages. In pregnancy and breastfeeding every column is within the strict rule. After breastfeeding, decide on the column by the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), melasma or marks from the pregnancy, sensitive skin.",
+      "m": "Fair to medium skin, with no marks and no sensitivity.",
+      "r": "Thick, oily skin that had acid peels before the pregnancy with no unusual reaction."
+    },
+    "rows": [
+      [
+        "In pregnancy",
+        "A very gentle gommage. An enzyme only after a conversation, with no heat",
+        "A gentle gommage. An enzyme after a conversation, with no heat",
+        "A gommage. An enzyme after a conversation, with no heat"
+      ],
+      [
+        "While breastfeeding",
+        "As in pregnancy",
+        "As in pregnancy",
+        "As in pregnancy"
+      ],
+      [
+        "After breastfeeding: the first product",
+        "Lactic or PHA at the manufacturer's lowest strength",
+        "Lactic or PHA at the manufacturer's lowest strength",
+        "Lactic or PHA at the manufacturer's lowest strength"
+      ],
+      [
+        "After breastfeeding: preparation at home",
+        "4 weeks of protection and a gentle routine",
+        "2 weeks",
+        "1–2 weeks"
+      ],
+      [
+        "Patch test",
+        "Always, 48 hours before",
+        "For every new product",
+        "For every new product"
+      ],
+      [
+        "Interval",
+        "3–4 weeks",
+        "3 weeks",
+        "2–3 weeks"
+      ]
+    ],
+    "why": "<b>Why start again after breastfeeding:</b> the skin has been through a hormonal change, and it does not always react as it did before the pregnancy. Even a client who had strong peels before starts low. For details: 6.1 (lactic) and 6.16 (PHA)."
+  },
+  "prep": {
+    "cards": [
+      [
+        "The conversation",
+        "Ask: is she pregnant? Is she breastfeeding? If so, explain the three levels and agree together what suits her today. If not, ask when she stopped breastfeeding."
+      ],
+      [
+        "48 hours before, or longer if the manufacturer says so",
+        "A [[patch test]] for every product that has not yet been tested on her: an enzyme in pregnancy and breastfeeding, an acid after breastfeeding."
+      ]
+    ],
+    "why": "<b>Why ask every time:</b> early pregnancy and breastfeeding are not always visible, and are not always mentioned unless you ask."
+  },
+  "equipment": [
+    "Gentle cleanser",
+    "Gentle gommage",
+    "Professional enzyme exfoliant",
+    "After breastfeeding only: a professional lactic or PHA peel, petroleum jelly and eye pads",
+    "Timer",
+    "Lukewarm towels and a bowl of cool water",
+    "Calming mask, moisturiser and tinted sunscreen"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy",
+    "peel"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}}, the {{form:pregnancy}} and the {{form:peel}}, and signs the {{form:treatment-consent}}. Complete the {{form:skin-assessment}}. Agree together which stage she is at: pregnancy, breastfeeding, or after breastfeeding.",
+      "why": "<b>Why the stage comes first:</b> it decides whether there is any acid today at all.",
+      "check": "It is clear which stage she is at and what suits her.",
+      "stop": "She is not sure whether she is pregnant: no acid and no enzyme, a classic facial only."
+    },
+    {
+      "title": "Choosing the product",
+      "text": "In pregnancy and breastfeeding: a gentle gommage, or an enzyme if she chose it after the conversation and the test is clear. After breastfeeding: lactic or PHA at the manufacturer's lowest strength.",
+      "why": "<b>Why record the choice:</b> in pregnancy and breastfeeding an enzyme is allowed only after a conversation, and the records show that it took place.",
+      "check": "The product suits the stage, and the test is clear."
+    },
+    {
+      "title": "Cleansing and preparation",
+      "text": "Cleanse gently. After breastfeeding, with an acid: degrease as the manufacturer says, petroleum jelly on the sides of the nose and the corners of the mouth, and pads over the eyes.",
+      "illustration": "face-protect.svg",
+      "why": "<b>Why protect with an acid:</b> in these areas the skin is thin and the acid collects.",
+      "check": "The skin is clean and dry."
+    },
+    {
+      "title": "Application and watching",
+      "text": "A thin, even layer. Set the timer as the manufacturer says, for the shortest time at the first treatment. Stay with the client the whole time. With an enzyme in pregnancy and breastfeeding: no heat.",
+      "why": "<b>Why no heat with the enzyme:</b> heat increases its action, but also the tendency to marks after pregnancy.",
+      "check": "A slight, even tingle, or nothing at all.",
+      "stop": "Strong burning, redness on the marks, or a spot where the skin turns white (a sign the acid has gone too deep): rinse at once."
+    },
+    {
+      "title": "Removal",
+      "text": "Rinse with cool water until no product is left and there is no tingle, or neutralise if the manufacturer says so.",
+      "why": "<b>Why all the way:</b> any product left behind keeps working even after the timer.",
+      "check": "No tingling."
+    },
+    {
+      "title": "If something feels wrong",
+      "text": "If the client reports pain or swelling in the calf, a severe headache with blurred vision, bleeding, contractions, or sudden swelling of the face and hands: stop the treatment and send her for medical help at once. She contacts her midwife or maternity unit straight away, or call 999 if it is severe.",
+      "why": "<b>Why:</b> these are signs linked to the pregnancy, not to the skin, and some of them are urgent. This is not the time to finish the mask.",
+      "check": "None of the symptoms is present, and she feels well."
+    },
+    {
+      "title": "Calming and protection",
+      "text": "A calming mask, moisturiser and a tinted sunscreen.",
+      "why": "<b>Why tinted:</b> after pregnancy the skin is prone to marks, and a tinted sunscreen also blocks some visible light.",
+      "check": "The skin is calm."
+    }
+  ],
+  "after": {
+    "items": [
+      "Tinted sunscreen every morning",
+      "No home exfoliation and no gommage for 48 hours, and after an acid, not until the skin is completely calm",
+      "Do not peel or scratch",
+      "In pregnancy and breastfeeding: no acids and no retinol at home"
+    ],
+    "why": "<b>Why:</b> after any exfoliation the top layer is thinner for a few days, and sun or more exfoliation increases the risk of a mark."
+  },
+  "doctor": "Refer her to her GP if there is: redness, burning or itching that has not gone within 48 hours, blisters or a wound, a rash after the enzyme, or marks left from the pregnancy that do not improve after a few months of protection and gentle exfoliation. In pregnancy: also any symptom on the warning list in protocol 13.13. She contacts her midwife or maternity unit straight away, or call 999 if it is severe.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "In pregnancy and breastfeeding: a gommage or an enzyme every 3–4 weeks. After breastfeeding: a series following the peels chapter, from the lowest point."
+      ],
+      [
+        "Records you must keep",
+        "The stage (pregnancy, breastfeeding, after), the conversation and the decision, the product, the strength, the time and how the skin reacted."
+      ]
+    ],
+    "why": "<b>Why record the stage:</b> the same client moves between stages. The records show that each treatment suited the stage she was at."
+  },
+  "tip": "UK prerequisites: England plans to bring the acid peel after breastfeeding (lactic acid or PHA) into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Before you offer the acid step, see Working in England (1.23) at the front of the book.\n\nA client who had strong peels before the pregnancy will want to \"get back to where she was\". Explain that after pregnancy and breastfeeding the skin has started again, and that the quickest route to marks is to jump straight back to a strong peel.",
+  "glossary": [
+    [
+      "gommage",
+      "An exfoliating cream that dries on the skin and is rolled off with the fingers. It removes dead cells without acid. Allowed in pregnancy, gently."
+    ],
+    [
+      "enzyme exfoliant",
+      "A gentle exfoliation using enzymes from fruits such as papaya and pineapple. It breaks down dead cells in the top layer with no acid and no rubbing."
+    ],
+    [
+      "lactic acid",
+      "A gentle fruit acid that originally comes from milk. It exfoliates and adds moisture. In this book: not in pregnancy or breastfeeding."
+    ],
+    [
+      "PHA (polyhydroxy acids)",
+      "Acids with a large molecule (gluconolactone, lactobionic acid) that exfoliate very gently. There is no specific information on them in pregnancy, so they wait until after breastfeeding."
+    ],
+    [
+      "patch test",
+      "Applying a little of the product to a small spot, 48 hours before the treatment (or the manufacturer's time, if longer), to check that there is no reaction."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "A prescription medicine for severe acne. It thins the skin and slows healing, even six months after stopping."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and tends to get marks after irritation."
+    ]
+  ],
+  "purpose": "To give a clear answer on exfoliation in pregnancy and breastfeeding, and to bring the client back to a gentle acid safely after breastfeeding.",
+  "sources": [
+    "The background research for the peels chapter: enzymes, lactic acid and PHA, and the rule of postponing in pregnancy",
+    "DermNet on skin changes in pregnancy, and a review of aesthetic treatments in pregnancy (PMC9364454): pigment, melasma, blood vessels and healing",
+    "Trivedi et al. 2017, safety of cosmetic procedures in pregnancy and breastfeeding (PMC5418954)",
+    "The book's pregnancy rule (owner's decision): a classic facial is allowed. No acids, no devices and no needles. Enzyme only after a conversation"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No acids. Enzyme only after a conversation"
+    ],
+    [
+      "Frequency",
+      "Depends on the stage"
+    ],
+    [
+      "Level",
+      "Experienced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "\"A gentle lactic is fine in pregnancy\"",
+      "In this book: no acids until after breastfeeding."
+    ],
+    [
+      "Not asking whether she is breastfeeding",
+      "Ask every time."
+    ],
+    [
+      "Going back after breastfeeding to the strength she used before the pregnancy",
+      "Start from the lowest point."
+    ],
+    [
+      "Activating an enzyme with heat after pregnancy",
+      "No heat, because of the tendency to marks."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"In pregnancy and breastfeeding I do not do acid peels. There is a gentle gommage, and an enzyme if you would like one. After breastfeeding we will go back to acid gradually.\""
+    ],
+    [
+      "During",
+      "\"This is the enzyme, it is not an acid. If anything burns, tell me.\""
+    ],
+    [
+      "After",
+      "\"Tinted sunscreen every morning, and two days with no exfoliation at home.\""
+    ]
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "id": "02-09-extended-allergy-screen",
+  "chapter": 2,
+  "chapterTitle": "Consultation and skin analysis",
+  "number": "2.9",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Extended allergy questionnaire",
+  "subtitle": "A few questions every client answers: black henna, hair dye, gel nails, lash adhesive, latex, fragrance and wax. What each \"yes\" changes in the treatment.",
+  "tags": [
+    "Questionnaire",
+    "10–15 minutes",
+    "All clients",
+    "Once, and updated whenever something changes"
+  ],
+  "what": {
+    "text": "An extension of the allergy question on the consultation form. Ask about the substances most often behind reactions in beauty salons: [[PPD]] in hair dye and black henna, [[acrylates]] in gel, acrylic and lash adhesive, latex in gloves, fragrance, and resin in wax ([[colophony]]). Every \"yes\" is written in the record and changes the choice of products.",
+    "why": "<b>Why it works:</b> a contact allergy lasts for life. Someone who has reacted to a substance once will react again, sometimes more strongly. Clients do not always connect an itchy eyelid with nail polish or adhesive, so you need to ask in their words and about each substance separately."
+  },
+  "suits": [
+    "Every new client, for every type of treatment: face, eyes and hands",
+    "Before brow or lash tinting, lash lift, lash extensions or nails",
+    "A client who says her skin is \"sensitive to everything\"",
+    "A client with eczema on the eyelids, around the nails or on the lips"
+  ],
+  "contra": {
+    "items": [
+      "There is no situation in which you do not ask. The questionnaire shows what not to do",
+      "A severe reaction in the past (facial swelling, blisters, difficulty breathing): do not test and do not use the substance. Protocol 2.10",
+      "A reaction to black henna or hair dye: do not tint brows or lashes with an oxidative tint"
+    ],
+    "why": "<b>Why:</b> sensitivity to a substance does not go away. A small amount is enough for a reaction, and repeated testing can increase it.",
+    "adapt": [
+      "Latex allergy: nitrile gloves, and check the ingredients of enzyme peels, because some enzymes are linked to latex",
+      "Aspirin allergy: no salicylic acid",
+      "Fragrance allergy: fragrance-free products, not just \"unscented\"",
+      "Acrylate allergy: no gel, acrylic or lash adhesive. Suggest she tells her dentist too"
+    ]
+  },
+  "adjust": {
+    "intro": "The questions are the same for everyone. The column decides how quickly you start a new product after the questionnaire. Use the [[Fitzpatrick scale]] and the sensitivity part of the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "A known allergy to any substance, eczema or atopic skin, very sensitive skin, a mild reaction to a product in the past, darker skin (Fitzpatrick IV–VI).",
+      "m": "No known allergies, normal skin.",
+      "r": "No allergies, and has already had products from the same family with no reaction, with records."
+    },
+    "rows": [
+      ["Patch test for tint and lash lift", "Always, read after 48 hours or according to the manufacturer", "Always, within the manufacturer's time window", "Always, within the manufacturer's time window"],
+      ["Repeat test", "At every tinting treatment and every change of product", "After a long break or a change of product", "After a long break or a change of product"],
+      ["Products in a facial", "Few ingredients, no fragrance", "According to skin type, checking the ingredients", "According to skin type"],
+      ["Gloves", "Nitrile", "Nitrile or vinyl", "Nitrile or vinyl"],
+      ["A new product at the first treatment", "On a small area first", "The low end", "The low end"]
+    ],
+    "why": "<b>Why:</b> atopic or allergic skin develops new sensitivities more easily. A patch test for oxidative tint is required for everyone, because tint allergy is one of the most severe reactions around the eyes."
+  },
+  "prep": {
+    "cards": [
+      ["When booking", "Send the {{form:general}} in advance, and ask her to think of every time she reacted to something: dye, henna, nail polish, jewellery, gloves."],
+      ["Before you start", "Open the ingredient lists of the products you plan to use, so you can compare straight away."]
+    ],
+    "why": "<b>Why in advance:</b> a reaction to a henna tattoo ten years ago does not come to mind in five minutes at reception."
+  },
+  "equipment": [
+    "Consultation form and client record",
+    "Ingredient lists of every product in the salon",
+    "Nitrile gloves",
+    "A sticker or clear marking for the record of a client with allergies"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Hair dye and black henna",
+      "text": "Ask: \"Have you ever dyed your hair, brows or lashes and had itching, redness or swelling? Have you ever had a black henna tattoo?\" If yes: what happened and where.",
+      "why": "<b>Why black henna:</b> PPD is sometimes added to black henna in high amounts, and it causes strong lifelong sensitivity. Someone who has reacted to it will react to brow and lash tints.",
+      "check": "There is a clear answer to both questions.",
+      "stop": "She has reacted to black henna or to dye: do not tint with an oxidative tint."
+    },
+    {
+      "title": "Nails and adhesive",
+      "text": "Ask: \"Have you had gel, acrylic or lash extensions? Was there itching or a rash on your fingers, around the nail, on your eyelids or on your face?\"",
+      "why": "<b>Why the eyelids:</b> acrylate allergy sometimes shows up on the eyelids and the face rather than the hands, because they are touched with the fingers. Clients do not connect the nail polish with the eye.",
+      "check": "There is an answer, even if it is \"I have never had it done\".",
+      "stop": "There is a known reaction to acrylates: no gel, acrylic or lash adhesive."
+    },
+    {
+      "title": "Latex, fragrance and wax",
+      "text": "Ask about rubber gloves, balloons, plasters, perfumes, scented creams, and a reaction after waxing that did not pass within a day.",
+      "why": "<b>Why:</b> latex changes your gloves. Fragrance is one of the most common causes of reactions to cosmetics. A reaction to wax can be to the resin in it.",
+      "check": "Every \"yes\" has details.",
+      "stop": "A reaction to latex with swelling or difficulty breathing: this is a severe reaction. 2.10."
+    },
+    {
+      "title": "Medicines and foods linked to products",
+      "text": "Ask about allergy to aspirin, milk, papaya or pineapple, and metals.",
+      "why": "<b>Why:</b> aspirin is linked to salicylic acid, and papaya and pineapple to the enzymes in enzyme peels. Metals are linked to tools and devices. Milk: some masks and products contain milk proteins, so check them on the ingredient list.",
+      "check": "Every question has an answer."
+    },
+    {
+      "title": "What the reaction looked like",
+      "text": "For every \"yes\" ask: what did you see, after how long, how long did it last, and did you see a doctor. Local itching and redness that passed, as opposed to facial swelling, blisters or difficulty breathing.",
+      "why": "<b>Why:</b> the answer decides whether a similar substance can be tested in the salon, or whether you do not test at all and refer to a dermatologist.",
+      "check": "Every reaction has a description.",
+      "stop": "A severe reaction: do not test and do not touch the substance. 2.10."
+    },
+    {
+      "title": "Recording and marking",
+      "text": "Write all the allergies in the record, in a prominent place. Compare them with the ingredient lists of the products you planned, and replace what needs replacing.",
+      "why": "<b>Why prominently:</b> in a year, or when another therapist covers for you, the warning needs to jump out before anyone opens a bottle.",
+      "check": "The record is marked, and the products for the treatment have been checked."
+    },
+    {
+      "title": "Patch test as needed",
+      "text": "Before tint, lash lift or a new active product, do a patch test following 2.4, even when there is no known allergy. Explain to the client that a negative test is not a complete guarantee.",
+      "why": "<b>Why even without an allergy:</b> sensitivity can develop at any stage, even to a substance she has had before.",
+      "check": "The test is booked and recorded."
+    }
+  ],
+  "after": {
+    "items": [
+      "Tell you about any new reaction to any substance, even outside the salon",
+      "If she has an acrylate allergy: tell her dentist",
+      "Do not have a black henna tattoo",
+      "Itching, redness or swelling after a treatment: take a photo and let you know straight away"
+    ],
+    "why": "<b>Why:</b> new sensitivities develop throughout life. The questionnaire is only as good as its last update."
+  },
+  "doctor": "Refer to a dermatologist for allergy investigation a client with a reaction that keeps coming back to an unknown substance, eczema on the eyelids or around the nails, or a severe reaction in the past. The investigation is done with allergy tests using patches on the back (in the profession these are called [[allergy patch tests]]). Swelling of the lips, tongue or eyes, or difficulty breathing during a treatment: call 999 at once.",
+  "series": {
+    "cards": [
+      ["Frequency", "Once for every new client, and at every visit ask whether there has been a new reaction."],
+      ["Records you must keep", "Every allergy and what the reaction looked like, a prominent marking in the record, the products that were replaced, and patch tests with date and result."]
+    ],
+    "why": "<b>Why:</b> if there is a reaction, the record shows that you asked, and that you chose products based on what you were told."
+  },
+  "tip": "Do not ask \"Do you have any allergies?\". Most clients will answer \"no\" and think only of medicines and food. Ask about each substance separately, in their words: \"Have you ever had gel nails and your fingers itched?\"",
+  "glossary": [
+    ["PPD (para-phenylenediamine)", "A dye found in hair, brow and lash tints, and in black henna. It can cause a strong allergy, and anyone who develops it stays sensitive for life."],
+    ["allergy patch tests", "A test with a dermatologist: patches with different substances are stuck on the back and read after a few days, to find out which substance causes the allergy."],
+    ["acrylates", "The substances gel, acrylic and lash adhesive are made from. Allergy to them shows up on the fingers, around the nail, and sometimes on the eyelids and the face."],
+    ["colophony", "A resin found in some types of wax. It can cause an allergic reaction after waxing."],
+    ["patch test", "Applying a little of the product to a hidden area and reading it after a set time, before use."],
+    ["Fitzpatrick scale", "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. I is the fairest, VI the darkest."]
+  ],
+  "purpose": "To find allergies to the substances common in beauty salons before they touch the client.",
+  "sources": [
+    "DermNet and the NHS: allergy to PPD and black henna, cross-reaction",
+    "Medical literature on acrylate allergy from nails and lash adhesive",
+    "Safety guidance for nail salons: nitrile gloves instead of latex",
+    "Peel contraindications: allergy to salicylates, latex, papaya and pineapple (background research)"
+  ],
+  "reviewed": null,
+  "glance": [
+    ["Time", "10–15 minutes"],
+    ["Depth", "Questionnaire only"],
+    ["Skin types", "All clients"],
+    ["Pregnancy and breastfeeding", "Allowed"],
+    ["Frequency", "Once, and updated at every visit"],
+    ["Level", "Beginner"]
+  ],
+  "mistakes": [
+    ["Asking only \"Any allergies?\"", "Ask about each substance separately, in plain words."],
+    ["Writing an allergy on a small line at the bottom of the record", "A prominent marking that jumps out before every treatment."],
+    ["Testing again a client who reacted severely", "Do not test in the salon. Refer (2.10)."],
+    ["Latex gloves for every client", "Nitrile or vinyl as the default."]
+  ],
+  "say": [
+    ["Before", "\"I have a few questions about substances you might not think of as allergies: hair dye, henna, gel, gloves.\""],
+    ["During", "\"Have you ever had a black henna tattoo on holiday? It matters to me, because it changes whether I can tint your brows.\""],
+    ["After", "\"I have written this clearly in your record. If you ever react to something, even somewhere else, let me know.\""]
+  ]
+}

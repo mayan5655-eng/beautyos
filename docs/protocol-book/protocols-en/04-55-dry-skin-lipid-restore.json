@@ -1,0 +1,276 @@
+{
+  "id": "04-55-dry-skin-lipid-restore",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.55",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Dry skin: restoring lipids",
+  "subtitle": "For dry, rough, flaky skin: an oil cleanse, a rich cream mask and an occlusive finish, to give the skin back the lipids it lacks.",
+  "tags": [
+    "Depth: skin surface only",
+    "55 minutes",
+    "Dry, flaky skin",
+    "Every 3–4 weeks"
+  ],
+  "purpose": "To give dry skin back lipids and softness, reduce flaking and tightness, and give the client a routine that helps keep it that way.",
+  "what": {
+    "text": "[[dry skin]] lacks lipids (the skin's oils), not only water. Its top layer does not hold together well, so it is rough, flaky, dull, and sometimes itches and cracks. This can be the skin type she was born with, or the result of age, weather or medicines. The treatment is built on lipids: an oil cleanse, a gentle enzyme to remove flakes, a rich cream mask, and finally an [[occlusive cream]] that seals the skin.",
+    "why": "<b>Why it works:</b> the lipids between the cells of the top layer are what hold water in the skin and stop it flaking. When you put similar lipids back from the outside ([[ceramides]], fatty acids and cholesterol) and seal them in, the skin calms down and becomes smooth. Dry skin is different from \"dehydrated\" skin: there water is missing, and here it is mainly oil (see 4.54)."
+  },
+  "suits": [
+    "Skin that has always been dry, rough and flaky",
+    "Mature skin and skin in the menopause that has become drier",
+    "Skin that is dry in winter, after wind and central heating",
+    "All skin tones. On darker skin dryness sometimes shows as a greyish, ashy tone ([[Fitzpatrick scale]] IV–VI)"
+  ],
+  "contra": {
+    "items": [
+      "Deep cracks, wounds, weeping or crusting: do not treat, and refer to a doctor",
+      "Eczema or psoriasis flaring in the area: postpone and refer (see 4.31 for between flares)",
+      "Skin infection or an active herpes sore: postpone",
+      "A rash around the mouth that gets worse with rich creams: do not apply an occlusive cream, and refer (see 2.12)"
+    ],
+    "why": "<b>Why:</b> healthy dry skin welcomes lipids. Skin with an active condition needs a diagnosis, and an occlusive layer on a rash around the mouth makes it worse.",
+    "adapt": [
+      "Dryness from a medicine (such as isotretinoin or diuretics): no exfoliation at all, only lipids and moisture, and tell her the cause is the medicine",
+      "Dry, sensitive skin: fragrance-free products, no steam",
+      "Pregnancy and breastfeeding, and darker skin: follow the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group using the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Dry, sensitive skin, dryness from a medicine, darker skin (Fitzpatrick IV–VI), pregnancy and breastfeeding.",
+      "m": "Normal dry skin with flaking.",
+      "r": "Dry, thick skin with a lot of flaking that has already had this treatment."
+    },
+    "rows": [
+      [
+        "Cleansing",
+        "Oil only, removed with a damp towel",
+        "Oil, then a cream cleanser",
+        "Oil, then a cream cleanser"
+      ],
+      [
+        "Warmth",
+        "A lukewarm towel",
+        "A warm towel",
+        "A warm towel or steam from a distance"
+      ],
+      [
+        "Exfoliation",
+        "None",
+        "Gentle enzyme, for a short time",
+        "Gentle enzyme, full time per the manufacturer"
+      ],
+      [
+        "Massage",
+        "With oil, 10 minutes",
+        "With oil, 15 minutes",
+        "With oil, 15 minutes"
+      ],
+      [
+        "Mask",
+        "Rich cream",
+        "Rich cream",
+        "Rich cream, covered with a warm towel"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "3–4 weeks",
+        "3 weeks"
+      ]
+    ],
+    "why": "<b>Why:</b> dry skin cracks and breaks quickly, and strong heat dries it further. On darker skin, irritating dry skin leaves a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her to come without make-up, and to tell you how she showers and what she washes her face with."
+      ],
+      [
+        "Before you start",
+        "Consultation form. Ask about medicines, the menopause and eczema."
+      ]
+    ],
+    "why": "<b>Why ask how she showers:</b> a long, hot shower and soap on the face are the common causes of dryness that gets worse."
+  },
+  "equipment": [
+    "Cleansing oil or balm",
+    "Gentle cream cleanser",
+    "Soft, warm towels",
+    "Gentle enzyme exfoliant",
+    "Plant-based massage oil",
+    "Rich cream mask",
+    "Rich cream with ceramides, fatty acids and cholesterol, and an occlusive cream",
+    "SPF 30 or higher sunscreen"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. You complete the {{form:skin-assessment}}. Ask what makes the dryness worse and what she uses on her skin.",
+      "why": "<b>Why:</b> dryness from a medicine, from eczema or from soap looks similar, but each needs a different adjustment.",
+      "check": "You know where the dryness comes from, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Deep cracks, weeping or active eczema: do not treat, and refer."
+    },
+    {
+      "title": "Oil cleanse",
+      "text": "Warm the cleansing oil in your palms and massage it onto dry skin for a minute or two. Add a little water until the oil emulsifies and turns milky, and remove with a warm, damp towel using pressing movements. Then a cream cleanser according to the table.",
+      "why": "<b>Why oil:</b> oil cleanses without taking away the little oil the skin has. Soap and foaming gel do the opposite.",
+      "check": "The skin is clean and not tight.",
+      "stop": "Tightness or burning after the second cleanser: leave it out at future treatments."
+    },
+    {
+      "title": "Skin mapping",
+      "text": "Under the lamp: where the flakes are, where there are small cracks, where there is redness. Mark them on the form.",
+      "why": "<b>Why:</b> the map decides where you exfoliate gently and where you do not touch at all.",
+      "check": "The map is recorded."
+    },
+    {
+      "title": "Enzyme according to the table",
+      "text": "Warmth according to the table, and a gentle enzyme per the manufacturer's instructions. Do not apply it to areas with cracks. In the stricter column, skip it.",
+      "why": "<b>Why enzyme and not gommage:</b> the flakes come off without friction. Gommage on dry skin rubs and irritates.",
+      "check": "The flakes have come off and the skin is smooth.",
+      "stop": "Stinging or redness: remove at once."
+    },
+    {
+      "title": "Massage with oil",
+      "text": "Massage for the length in the table, with a plant oil, from the centre outwards and from bottom to top, with lymphatic strokes at the end. Do not remove the oil.",
+      "why": "<b>Why leave the oil on:</b> the dry skin absorbs it during the massage and the mask. It is part of the treatment.",
+      "check": "The skin is soft and glowing, and the client is relaxed."
+    },
+    {
+      "title": "Cream mask",
+      "text": "A generous layer of a rich cream mask, avoiding the eye area. In the less strict column, cover it with a warm towel. Leave it on according to the manufacturer's instructions. While the mask is on, massage the hands.",
+      "why": "<b>Why a warm towel on top:</b> gentle warmth over the mask helps the lipids absorb. On sensitive skin, leave it out.",
+      "check": "The mask is even.",
+      "stop": "Itching or strong heat: remove the towel or the mask."
+    },
+    {
+      "title": "Occlusive finish",
+      "text": "Remove the mask gently and massage in what is left. A rich cream with ceramides, and on top a thin layer of occlusive cream on the driest areas. Sunscreen at the end.",
+      "why": "<b>Why occlusive:</b> an occlusive cream forms a layer that stops water evaporating, like a lid. It seals in everything you have given the skin.",
+      "check": "The skin is soft, not tight, and protected."
+    }
+  ],
+  "after": {
+    "items": [
+      "Cleanse with oil or a cream cleanser, no soap",
+      "A short, lukewarm shower, and apply cream within minutes of getting out",
+      "A rich cream morning and evening, and in the evening an occlusive layer on the dry areas",
+      "A humidifier in the room in winter",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why within minutes:</b> after a shower the skin is still damp. Cream applied then seals the water in."
+  },
+  "doctor": "Refer to a doctor if: there are deep cracks, wounds, weeping or crusting. Strong itching that wakes her at night. Thick white scales or well-defined red patches. Sudden dryness all over the body, or with tiredness and a change in weight. Dryness that does not improve after several weeks of a good routine.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 3–4 weeks, and closer together in winter."
+      ],
+      [
+        "Records you must keep",
+        "The skin map, the products, whether there was exfoliation and for how long, and what the client changed at home."
+      ]
+    ],
+    "why": "<b>Why record what she changed at home:</b> with dry skin, the change at home makes most of the difference. This way you will know what worked."
+  },
+  "tip": "Ask the client what she washes her face with in the morning. If the answer is soap or a foaming gel, your most important advice today is to change it. No mask will hold up against soap twice a day.",
+  "glossary": [
+    [
+      "dry skin",
+      "Skin that lacks lipids. It is rough, flaky and dull, and sometimes itches and cracks."
+    ],
+    [
+      "occlusive",
+      "A cream that forms a sealing layer, such as butters or petroleum jelly, and stops water evaporating from the skin."
+    ],
+    [
+      "ceramides",
+      "Natural lipids found between the cells of the top layer of the skin that help it hold water."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest and burns quickly, type VI is the darkest."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."
+    ]
+  ],
+  "sources": [
+    "DermNet: dry skin, causes including medicines",
+    "American Academy of Dermatology (AAD): dry skin, lukewarm showers, cream on damp skin, creams and ointments for very dry skin",
+    "Published protocols from professional skincare companies: oil cleansing and a cream mask for dry skin (background research, no wording copied)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "55 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Dry, all skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Gommage to remove flakes",
+      "A gentle enzyme, no friction."
+    ],
+    [
+      "A clay mask \"for cleansing\"",
+      "On dry skin, a cream mask only."
+    ],
+    [
+      "Recommending a foaming gel because \"it cleans well\"",
+      "Oil or a cream cleanser."
+    ],
+    [
+      "Exfoliating skin dried out by a medicine",
+      "No exfoliation, only lipids and moisture."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Your skin is short of oil. Today we will cleanse with oil and give back what it is missing.\""
+    ],
+    [
+      "During",
+      "\"The mask is very rich, your skin is soaking it up. If the towel feels too hot, tell me.\""
+    ],
+    [
+      "After",
+      "\"No soap on your face, a lukewarm shower, and cream within a few minutes of getting out.\""
+    ]
+  ]
+}

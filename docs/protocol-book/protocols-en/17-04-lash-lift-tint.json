@@ -1,0 +1,289 @@
+{
+  "id": "17-04-lash-lift-tint",
+  "chapter": 17,
+  "chapterTitle": "Lashes",
+  "number": "17.4",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Lash lift and tint",
+  "subtitle": "A lift followed by tint in the same appointment: after a lift the lash takes up tint quickly, so the tint time is shortened, following the manufacturer.",
+  "tags": [
+    "Depth: the structure and colour of the lash",
+    "60–75 minutes",
+    "Everyone, after two patch tests",
+    "About every 4–6 weeks"
+  ],
+  "what": {
+    "text": "This combines a lift (17.3) and a tint (17.1) in one appointment. The tint goes on after the lift, while the lashes are still on the shield. After a lift the lash is more open and takes up tint quickly, so it gets a shorter time, following the manufacturer's instructions for processed lashes.",
+    "why": "<b>Why it works:</b> tint after a lift brings out the curl right to the fair tip of the lash, and the result looks like mascara. But a lifted lash takes the tint more quickly, and at the usual time it goes too dark and is weakened."
+  },
+  "suits": [
+    "A client having a lift whose lashes are fair at the tips",
+    "A client who has already had a lift and a tint separately with no reaction",
+    "Aged 16 or over, after two negative patch tests"
+  ],
+  "contra": {
+    "items": [
+      "A past reaction to hair dye, lash or brow tint, or a [[black henna]] tattoo: do not tint, not even after a test",
+      "No [[patch test]] done 48 hours before, or any sign of a reaction to it: do not tint",
+      "Under 16: no. The tint products themselves say so, and the UK cosmetics rules for lash tints set the same age limit",
+      "No [[patch test]] for the lift products, or a positive one: no lift",
+      "Lashes that showed signs of [[over-processing]] in today's lift: no tint",
+      "Eye infection, a stye, or an eye that is red, swollen or watering, or active [[eyelid inflammation (blepharitis)]]: do not treat until the eye is healthy",
+      "Eye surgery or eye treatment that has not yet healed: no",
+      "Fresh [[permanent make-up]] on the lash line: not until it has fully healed",
+      "Pregnancy and breastfeeding: no lash lift and no tint. Postpone until breastfeeding has finished, and offer a gentle classic facial (3.1) in the meantime"
+    ],
+    "why": "<b>Why:</b> lash tints and lifting products are among the riskiest products in the salon. The US Food and Drug Administration records serious eye injuries from lash and brow tints, and hair perming solutions near the eye have caused serious damage to sight. An eye that is already irritated will react more strongly. Here there are two chemical products near the eye in one appointment, and two chances of allergy.",
+    "adapt": [
+      "The very first treatment: better a lift alone, and tint next time",
+      "Fine or fair lashes: the shortest time the manufacturer gives for processed lashes",
+      "One of the tests is positive: do only the one that passed"
+    ]
+  },
+  "adjust": {
+    "intro": "Two products, two tests. Decide the group from the lashes, from how sensitive the eye is on the {{form:brows-lashes}}, and from the [[Fitzpatrick scale]] for the skin. When in doubt, leave out the tint today.",
+    "who": {
+      "s": "Fine or fair lashes, a sensitive eye, first combined treatment.",
+      "m": "Medium lashes, has had both with no reaction.",
+      "r": "Thick lashes that are dark at the base, a regular client for the combination."
+    },
+    "rows": [
+      [
+        "Patch tests",
+        "Tint and lift, each on its own spot, 48 hours before",
+        "Both, 48 hours before",
+        "Tint: always 48 hours before. Lift: the first time, after a break and with a new product"
+      ],
+      [
+        "Tint time",
+        "The shortest for processed lashes",
+        "Shortened, per the manufacturer",
+        "Shortened, per the manufacturer"
+      ],
+      [
+        "Amount of tint",
+        "Tiny",
+        "A little",
+        "A little"
+      ],
+      [
+        "When to leave out the tint",
+        "Any sign of over-processing or irritation in the eye",
+        "Frizzy lashes",
+        "Frizzy lashes"
+      ],
+      [
+        "Shade",
+        "Lighter than you think",
+        "One shade lighter",
+        "To match the lashes"
+      ]
+    ],
+    "why": "<b>Why:</b> in a lifted lash the tint goes in quickly. In a fine lash the difference is especially large. And every extra minute of product near the eye is another minute of risk."
+  },
+  "prep": {
+    "cards": [
+      [
+        "48 hours before",
+        "Two tests: one for the tint (16.15) and one for the lift products (16.16), on two different spots."
+      ],
+      [
+        "At the appointment",
+        "As for a lift: no eye make-up, no retinol around the eyes, and glasses instead of contact lenses."
+      ]
+    ],
+    "why": "<b>Why two spots:</b> if there is a reaction, you know which product caused it, and you may still be able to do the other."
+  },
+  "equipment": [
+    "Lift equipment following 17.3",
+    "Tint equipment following 17.1. Check the tint label: PPD no more than 2% after mixing (toluene-2,5-diamine 2%, or 3.6% as sulfate), hydrogen peroxide no more than 2%, professional use only, not under 16, with a 48-hour allergy alert test",
+    "A separate disposable brush and dish for each product",
+    "Timer",
+    "A [[sterile eyewash solution]], opened and ready for immediate use"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "brows-lashes"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, forms and two tests",
+      "text": "The client fills in the {{form:general}}, the {{form:brows-lashes}} and the {{form:treatment-consent}}. Check both test sites, and ask about [[black henna]], hair dye, her eyes and pregnancy.",
+      "why": "<b>Why check both:</b> one negative and one positive does happen. Do only the one that passed.",
+      "check": "Both tests are negative.",
+      "stop": "One is positive: only the other, or nothing."
+    },
+    {
+      "title": "Preparing the eye",
+      "text": "The client removes her [[contact lenses]]. Clean make-up and oil from the lashes with a gentle eye cleanser. Explain the rules: eyes closed the whole time, no talking and no moving.",
+      "why": "<b>Why no talking:</b> when she talks the eyelids move and open slightly. That is enough for a product to slip into the eye.",
+      "check": "The lenses are out, the lashes are clean, and she understands the rules.",
+      "stop": "The eye is already red, watering or irritated: no treatment today."
+    },
+    {
+      "title": "Lift",
+      "text": "All the lift steps following 17.3, up to and including removing the fixer. The lashes stay on the shield.",
+      "why": "<b>Why the lashes stay on the shield:</b> they are arranged and separate, and the tint goes onto the shield, not close to the eye.",
+      "check": "The curl is good and the lashes are not frizzy.",
+      "stop": "Frizzy or brittle lashes: leave out the tint."
+    },
+    {
+      "title": "Tint with a shortened time",
+      "text": "Mix a tiny amount, apply with an almost dry brush to the lashes on the shield, and set a timer for the shortened time.",
+      "why": "<b>Why almost dry:</b> excess tint runs to the base and into the eye. A little is enough for a lash that takes it up quickly.",
+      "check": "Tint on the lashes only.",
+      "stop": "Tears, burning, or the eye opens: remove and rinse following 17.16."
+    },
+    {
+      "title": "Removal and finish",
+      "text": "Remove the tint with a damp pad over the shield until it is clean. A nourishing product if there is one. Release the lashes gently, remove the shields and clean. Only then does she open her eyes.",
+      "why": "<b>Why clean completely before she opens her eyes:</b> tint left at the base gets into the eye the moment she opens it.",
+      "check": "No tint on the skin or in the corners."
+    },
+    {
+      "title": "Records",
+      "text": "Record the shield size, lift times, shade and tint time, and the result.",
+      "why": "<b>Why both times:</b> if the lashes came out too dark, you know to shorten the tint and not the lift.",
+      "check": "The records are complete."
+    }
+  ],
+  "after": {
+    "items": [
+      "24 hours with no water on the lashes, no steam, no sauna, no swimming pool and no mascara",
+      "No rubbing",
+      "Burning, redness or blurred vision: rinse with lukewarm water and call the salon straight away",
+      "Swelling or itching of the eyelids over the next few days: call the salon and see a doctor"
+    ],
+    "why": "<b>Why keep them dry here too:</b> both the curl and the colour settle in the first hours."
+  },
+  "doctor": "Refer to an eye doctor or A&E if: a product has got into the eye and, after rinsing, there is redness, pain, sensitivity to light, blurred vision or a feeling of something in the eye. Swelling of the eyelids, itching or blisters around the eye in the hours or days afterwards (to a doctor the same day, or NHS 111). Shortness of breath or swelling of the lips and throat: call 999 immediately.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "About every 4–6 weeks, as the lashes are replaced."
+      ],
+      [
+        "Records you must keep",
+        "Both test results, shield, lift times, shade and tint time, any reaction."
+      ]
+    ],
+    "why": "<b>Why separate records:</b> each product is adjusted separately next time."
+  },
+  "tip": "UK note: lash lift lotions are perming products (commonly thioglycolate-based); use only products labelled for lashes and for professional use, and follow their UK labels for timing and the patch test. Hydrogen peroxide in a product for the lashes, in the tint developer or the lift products, may be no more than 2%. If the lashes come out of the lift fine or slightly brittle, leave out the tint today and suggest mascara. She will come back for tint next time. Lashes that have broken do not recover until they are replaced.",
+  "glossary": [
+    [
+      "lash lift",
+      "A chemical perm for the natural lash, over a silicone shield. The same principle as brow lamination."
+    ],
+    [
+      "over-processing",
+      "Leaving the product on too long. The hair becomes frizzy, dry or broken, and sometimes this only shows days or weeks later."
+    ],
+    [
+      "patch test",
+      "Applying a little of the mixed product to a small spot behind the ear or in the crook of the elbow and waiting as the manufacturer directs, usually 48 hours, before the first treatment and after a long break."
+    ],
+    [
+      "oxidative tint",
+      "Tint that is mixed with developer just before application. The mixture penetrates the hair and changes its colour for a few weeks."
+    ],
+    [
+      "PPD (para-phenylenediamine)",
+      "An ingredient in dark oxidative tints that causes allergy. Anyone who develops an allergy to it stays allergic for life. Many people allergic to it also react to related dyes such as PTD (toluene-2,5-diamine). In lash tint it must not exceed 2% once mixed."
+    ],
+    [
+      "black henna",
+      "A temporary henna tattoo with PPD added to make it darker. It causes strong allergic reactions. Anyone who has reacted to it does not have lash or brow tints."
+    ],
+    [
+      "sterile eyewash solution",
+      "Sterile saline for rinsing the eyes. A sealed, in-date bottle is always on the trolley for every lash or brow treatment."
+    ],
+    [
+      "contact lenses",
+      "Lenses worn on the surface of the eye. Take them out before any chemical treatment or adhesive work near the eye, because product or vapour trapped underneath irritates the eye."
+    ],
+    [
+      "eyelid inflammation (blepharitis)",
+      "Redness, itching and flaking on the rim of the eyelid, near the lash roots. A condition that an eye doctor diagnoses and treats."
+    ],
+    [
+      "permanent make-up",
+      "Pigment implanted into the skin with needles to draw a brow or a line. After every session the skin must heal completely before any treatment in the area."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest and burns quickly, type VI the darkest. The darker the skin, the more easily irritation leaves a mark."
+    ]
+  ],
+  "purpose": "To lift and tint the lashes in one appointment, with a shortened tint time, without weakening the lash and without risk to the eye.",
+  "sources": [
+    "Lash and brow tint manufacturers' information sheets: warnings, minimum age, patch test window, shorter time after a lift (background research, no wording copied)",
+    "Manufacturers' guides to lash lifting and lamination: the logic of processing times by hair type, shield size, aftercare (no numbers and no wording copied)",
+    "California cosmetology board guidance on lash lifting and lamination: patch test, contact lenses, eyewash, products for eye use only",
+    "Lash product manufacturers' safety data sheets: first aid for eye contact",
+    "US Food and Drug Administration, safety page on eye-area cosmetics: lash and brow tints and eye injuries, extensions and adhesives"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "60–75 minutes"
+    ],
+    [
+      "Depth",
+      "The structure and colour of the lash"
+    ],
+    [
+      "Skin types",
+      "All, after two patch tests"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No"
+    ],
+    [
+      "Frequency",
+      "About every 4–6 weeks"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "The usual tint time after a lift",
+      "A shortened time, per the manufacturer."
+    ],
+    [
+      "Releasing the lashes before the tint",
+      "The tint goes on while they are still on the shield."
+    ],
+    [
+      "Tinting lashes that frizzed in the lift",
+      "Leave out the tint today."
+    ],
+    [
+      "One test for both products",
+      "Two tests on two spots."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"We will do the lift and then the tint. After a lift the lashes take colour quickly, so the tint gets less time.\""
+    ],
+    [
+      "During",
+      "\"Now the tint, a few more minutes. Just keep your eyes closed.\""
+    ],
+    [
+      "After",
+      "\"Tomorrow, no water and no mascara. If there is any burning, rinse and call me.\""
+    ]
+  ]
+}

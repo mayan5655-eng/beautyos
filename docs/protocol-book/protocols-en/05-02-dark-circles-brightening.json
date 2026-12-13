@@ -1,0 +1,254 @@
+{
+  "id": "05-02-dark-circles-brightening",
+  "chapter": 5,
+  "chapterTitle": "Eye and lip area",
+  "number": "5.2",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Brightening dark circles",
+  "subtitle": "Brown circles under the eyes: gentle brightening with products made for the eye area, and sun protection. Also an explanation for the client about circles that have a different cause, and why treatment will not change them.",
+  "tags": [
+    "Depth: skin surface only",
+    "30 minutes",
+    "All skin types, with adjustments",
+    "A course, and upkeep at home"
+  ],
+  "what": {
+    "text": "Dark circles have several causes: brown colour in the skin ([[pigmentation]]), blood vessels showing through thin skin (a bluish or purplish tone), or a hollow under the eye that casts a shadow. Brightening helps only the brown circles. In the treatment you cleanse gently, apply gentle brightening products made for the eye area, cool the area, and teach sun protection.",
+    "why": "<b>Why it works:</b> cosmetic brightening ingredients slow down the production of colour in the skin, and sun increases it. In bluish circles or a shadow, the problem is not colour, so brightening will not change it. When you tell the types apart, the client gets a real result or a real explanation, not a disappointment."
+  },
+  "suits": [
+    "Brown-toned circles, especially on medium and darker skin",
+    "Circles that have darkened after rubbing, an allergy or sun",
+    "A client who wants to understand why her circles do not go away",
+    "Darker skin, in the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "A red eye, discharge, a stye or an inflamed eyelid: do not treat, and refer to a doctor",
+      "A new mark that is growing or changing in the eye area: do not treat, and refer to a dermatologist",
+      "Eczema or itching on the eyelids: do not treat, and refer to a doctor",
+      "Recent surgery or laser in the eye area: do not treat until fully healed (2.13)"
+    ],
+    "why": "<b>Why:</b> the skin of the eyelids is among the thinnest on the body and reacts strongly. Eczema or itching on the eyelids is sometimes a sign of an allergy to a product, and another product only makes it worse.",
+    "adapt": [
+      "Pregnancy and breastfeeding: only after a conversation. No acids and no retinol. Cooling, moisture, protection and an explanation of covering with make-up. Active brightening after breastfeeding has finished",
+      "Bluish circles or shadow: do not brighten. Cooling and moisture, and an explanation",
+      "Contact lenses: take them out before the treatment"
+    ]
+  },
+  "adjust": {
+    "intro": "Around the eye you work gently in every column. The column decides how many ingredients, for how long and how fast. Use the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column. In pregnancy and breastfeeding you do not work from the table: only cooling, moisture, protection and an explanation, with no brightening ingredients.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), thin or sensitive skin, eyelids that react to products.",
+      "m": "Fair to medium skin (Fitzpatrick II–III) with no sensitivity.",
+      "r": "Thicker skin that has already had brightening eye products with no reaction."
+    },
+    "rows": [
+      [
+        "Patch test of the product",
+        "Behind the ear, read after 48 hours",
+        "Behind the ear, 48 hours (or the manufacturer's time, if longer)",
+        "Behind the ear, at least 48 hours (or the manufacturer's time, if longer)"
+      ],
+      [
+        "Brightening ingredients",
+        "One, gentle, made for the eyes",
+        "One or two, made for the eyes",
+        "One or two, made for the eyes"
+      ],
+      [
+        "Friction and massage",
+        "None. Patting only",
+        "Patting and light movements",
+        "Patting and light movements"
+      ],
+      [
+        "Interval between treatments",
+        "3–4 weeks",
+        "2–3 weeks",
+        "Two weeks"
+      ],
+      [
+        "When to expect a change",
+        "After about two months",
+        "After about two months",
+        "After about two months"
+      ]
+    ],
+    "why": "<b>Why:</b> on darker skin any irritation or rubbing adds colour, which means it darkens the circle instead of brightening it. So one ingredient, no friction, and a slow pace."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask the client to arrive without eye make-up, and to bring her eye cream and concealer."
+      ],
+      [
+        "Before you start",
+        "An updated {{form:general}}: allergies, eyes, pregnancy and breastfeeding, injections under the eyes."
+      ]
+    ],
+    "why": "<b>Why the concealer:</b> rubbing in concealer every day, or a strong make-up remover, is sometimes part of the cause of a brown circle."
+  },
+  "equipment": [
+    "Gentle eye make-up remover and pads",
+    "Magnifying lamp and white light",
+    "A gentle brightening product made for the eye area (for example with niacinamide or vitamin C)",
+    "Chilled eye pads",
+    "Moisturising eye cream",
+    "Sunscreen, preferably mineral"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Identifying the type of circle",
+      "text": "In white light, look at the tone: brown, bluish-purple, or shadow. Gently stretch the skin with a finger: if the colour hardly changes, it is colour in the skin. If it lightens, it is blood vessels. Ask the client to lift her chin towards the light: if the circle disappears, it is the shadow of a hollow.",
+      "why": "<b>Why this is the most important step:</b> only a brown circle responds to brightening. A bluish circle or a shadow needs an explanation, not a course.",
+      "check": "The type of circle is recorded on the form.",
+      "stop": "The circle is bluish or a shadow: do not sell a brightening course. Move to the explanation and cooling."
+    },
+    {
+      "title": "Gentle cleansing",
+      "text": "Remove make-up with a damp pad, pressing and gliding outwards, without rubbing. Cleanse the face.",
+      "why": "<b>Why no rubbing:</b> daily rubbing is one of the causes of brown circles, especially on darker skin. In the treatment you do not add more.",
+      "check": "The area is clean and dry.",
+      "stop": "The remover stings the eye: rinse with lukewarm water."
+    },
+    {
+      "title": "Cooling",
+      "text": "Cool pads over the closed eyes for a few minutes.",
+      "why": "<b>Why:</b> cold calms the skin and narrows small blood vessels, so even a bluish tone looks less visible for a while. The skin is ready for the product without heat.",
+      "check": "The skin is calm and cool.",
+      "stop": "Discomfort from the cold: remove the pads."
+    },
+    {
+      "title": "Brightening product",
+      "text": "Pat in a small amount of the brightening product, only on the skin under the eye and on the outer side, on the bone. Not on the moving eyelid and not close to the lashes. Leave on following the manufacturer's instructions.",
+      "why": "<b>Why away from the lashes:</b> product that travels into the eye stings and irritates. A small amount stays in place.",
+      "check": "There is no product on the eyelid, and the client feels no stinging.",
+      "stop": "Stinging, watering or redness: remove with a cool damp pad."
+    },
+    {
+      "title": "Moisture",
+      "text": "Pat in a moisturising eye cream. If this is part of a facial, carry on with the rest of the face without touching the area again.",
+      "why": "<b>Why moisture:</b> dehydrated skin looks darker and more tired, and fine lines create shadow.",
+      "check": "The skin is moisturised and calm."
+    },
+    {
+      "title": "Sun protection and explanation",
+      "text": "Show the client how to apply sunscreen under the eyes too, with pats. Explain: brightening takes time, a change shows after about two months, and without daily protection the circle comes back. For a bluish circle or a shadow: explain that this is the structure of the skin, and show how to cover it with make-up.",
+      "why": "<b>Why explain the type:</b> a client with a shadow who pays for a brightening course will be disappointed in you, not in her skin. An honest explanation keeps her as a client.",
+      "check": "The client knows which type of circle she has and what is reasonable to expect."
+    }
+  ],
+  "after": {
+    "items": [
+      "Sunscreen every morning, under the eyes too, and sunglasses outdoors",
+      "Do not rub the eyes, and remove make-up by pressing, not rubbing",
+      "The brightening product at home as instructed, in a small amount, away from the lashes",
+      "If the eyelids itch or redden: stop the product and let the salon know"
+    ],
+    "why": "<b>Why:</b> sun and rubbing darken the circle more than the product brightens it. They are the other side of the treatment."
+  },
+  "doctor": "Refer to a dermatologist: a new, well-defined mark in the eye area that is growing or changing colour. Eczema, itching or flaking on the eyelids. Circles that appeared suddenly with puffiness or unusual general tiredness. Refer to an eye doctor: a red eye, pain or a change in vision.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "A course of several treatments at the interval in the column, and a product for home. Upkeep: sun protection every day."
+      ],
+      [
+        "Records you must keep",
+        "The type of circle, a photo in fixed lighting (with consent), the product, the patch test and how the skin reacted."
+      ]
+    ],
+    "why": "<b>Why a photo:</b> change in circles is small and slow. Only a photo in the same lighting shows whether there is progress."
+  },
+  "tip": "The stretch test and the chin lift take ten seconds. Do them in front of the client, with a mirror. When she sees for herself that the circle disappears as she lifts her chin, she understands it is a shadow, and no further explanation is needed.",
+  "glossary": [
+    [
+      "pigmentation",
+      "Brown colour in the skin caused by overproduction of pigment. It responds to brightening ingredients and gets worse with sun and rubbing."
+    ],
+    [
+      "patch test",
+      "Applying a little of the product to a hidden area, and reading it after a set time, before applying it near the eyes."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. On darker skin, brown circles are more common."
+    ]
+  ],
+  "purpose": "To tell the types of circle apart, gently brighten the brown circles, and explain the rest.",
+  "sources": [
+    "Professional literature on the eye area: dark circles have several causes (colour, blood vessels, a hollow)",
+    "Medical review on hyperpigmentation (2025): cosmetic brightening ingredients",
+    "American Academy of Dermatology: sun protection for dark marks",
+    "Public professional protocols for the eye area (background research, no wording copied)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "30 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All, with adjustments"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, no active ingredients"
+    ],
+    [
+      "Frequency",
+      "A course, and upkeep at home"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Selling a brightening course for every circle",
+      "First identify the type. Brightening only for a brown circle."
+    ],
+    [
+      "Applying product right up to the lashes",
+      "Only under the eye and on the bone, in a small amount."
+    ],
+    [
+      "Massaging to \"improve circulation\"",
+      "On thin, darker skin: patting only."
+    ],
+    [
+      "Forgetting sunscreen under the eyes",
+      "Show how to apply it there, with pats."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Circles have several causes. Let us check which type you have, because that decides whether brightening will help.\""
+    ],
+    [
+      "During",
+      "\"If anything stings or makes your eyes water, tell me and I will remove it straight away.\""
+    ],
+    [
+      "After",
+      "\"A change will show after about two months, and only if you put sunscreen on every day, under the eyes too, and do not rub.\""
+    ]
+  ]
+}

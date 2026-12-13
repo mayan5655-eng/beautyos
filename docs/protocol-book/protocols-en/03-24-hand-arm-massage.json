@@ -1,0 +1,257 @@
+{
+  "id": "03-24-hand-arm-massage",
+  "chapter": 3,
+  "chapterTitle": "Classic facials (building blocks)",
+  "number": "3.24",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Hand and arm massage during the mask",
+  "subtitle": "Fill the time while the mask works with a massage of the hands and forearms: it makes the experience richer without adding time to the treatment.",
+  "tags": [
+    "Depth: skin surface only",
+    "5–15 minutes",
+    "All skin types",
+    "During the mask"
+  ],
+  "what": {
+    "text": "While the mask is working, you massage the hands, fingers and forearms with cream or oil. [[effleurage]] from the hand towards the elbow, small circles with the thumbs in the palm, and a gentle stretch of each finger. At the end you wrap the hands in a warm towel.",
+    "why": "<b>Why it works:</b> skincare companies recommend using the waiting time for a mask or peel to massage the hands, scalp or shoulders. The client gets more calming touch, and you do not leave her alone while the mask works."
+  },
+  "suits": [
+    "Any client during a mask",
+    "Dry hands, especially in winter",
+    "A stressed client who finds it hard to lie still",
+    "Pregnancy, with a light massage"
+  ],
+  "contra": {
+    "items": [
+      "A wound, rash, infection or fungal infection on the skin of the hands: do not massage",
+      "Sudden swelling in the arm, a bluish colour or pain with no clear cause: do not massage, and refer for an urgent check (her GP, or NHS 111)",
+      "A history of a blood clot in the arm or an inflamed vein: do not massage the arm",
+      "A fever or acute illness: do not massage"
+    ],
+    "why": "<b>Why:</b> massage moves fluid and blood. When there is a clot or a problem with a blood vessel, it can do harm. And sudden swelling in the arm can be a sign of a problem with a blood vessel that needs checking straight away.",
+    "adapt": [
+      "A fracture, operation or injury in the arm or hand: not on the area until it has healed",
+      "Joint pain (arthritis): very light pressure, no stretching of the fingers",
+      "Varicose veins or prominent capillaries on the forearm: only light effleurage over them, with no pressure",
+      "Lymph nodes removed from the armpit (for example after breast cancer treatment) or long-term swelling in the arm ([[lymphoedema]]): do not massage the arm on that side, only the hand with very light effleurage, and ask what she was told at her follow-up"
+    ]
+  },
+  "adjust": {
+    "intro": "The massage is gentle, but the pressure varies. Decide from the conversation and from the {{form:skin-assessment}}. The [[Fitzpatrick scale]] hardly matters here, because there is no irritation to the skin.",
+    "who": {
+      "s": "Pregnancy, an older client, joint pain, thin skin or fragile blood vessels, blood thinners.",
+      "m": "Most clients.",
+      "r": "A client who likes pressure and has no contraindication."
+    },
+    "rows": [
+      [
+        "Pressure",
+        "Very light",
+        "Medium",
+        "Medium to deep in the hand"
+      ],
+      [
+        "Finger stretch",
+        "None",
+        "Gentle",
+        "Gentle"
+      ],
+      [
+        "Area",
+        "Hands",
+        "Hands and forearms",
+        "Hands, forearms and up to the elbow"
+      ],
+      [
+        "Time",
+        "A few minutes",
+        "According to the mask time",
+        "According to the mask time"
+      ],
+      [
+        "Warm towel at the end",
+        "If she chooses, after a heat check",
+        "Yes, after a heat check",
+        "Yes, after a heat check"
+      ]
+    ],
+    "why": "<b>Why light with blood thinners:</b> the skin of a client who takes blood thinners bruises from pressure that would leave nothing on someone else."
+  },
+  "prep": {
+    "cards": [
+      [
+        "In advance",
+        "Hand cream or oil within reach, and a warm towel ready."
+      ],
+      [
+        "Before",
+        "With her agreement, take off rings and bracelets and put them in a small bowl the client can see."
+      ]
+    ],
+    "why": "<b>Why a bowl she can see:</b> jewellery left on the trolley gets forgotten, and the client needs to know where it is."
+  },
+  "equipment": [
+    "Hand massage cream or oil",
+    "A warm towel for wrapping",
+    "A small bowl for jewellery",
+    "The mask timer"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, forms and assessment",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. At the first treatment you complete the {{form:skin-assessment}} together. Ask: has she had a blood clot or an inflamed vein? Blood thinners? Joint pain? An injury to the hands? An operation or lymph nodes removed from the armpit?",
+      "why": "<b>Why:</b> most problems happen because nobody asked. Medication, pregnancy and sensitivities change, so you ask at every visit and not only the first time.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Sudden swelling in the arm, a history of a clot in the arm or a wound on the hand: do not massage that arm."
+    },
+    {
+      "title": "Preparation",
+      "text": "The mask is on and the timer is running. Put the jewellery in the bowl. Rest the client's hand on a towel.",
+      "why": "<b>Why a timer:</b> it is easy to get carried away with the massage and forget the mask. The mask is the treatment, and the massage is the extra.",
+      "check": "The timer is running, and the hand is supported.",
+      "stop": "You see a wound or a rash on the hand: not on the area."
+    },
+    {
+      "title": "Effleurage on the forearm",
+      "text": "Cream in your own palms. Long strokes from the wrist towards the elbow, and back with no pressure. Several times.",
+      "why": "<b>Why towards the elbow:</b> this is the direction in which blood and lymph return, so the pressure goes that way and the return is light.",
+      "check": "The movement is continuous and pleasant.",
+      "stop": "Pain in the forearm or swelling you had not seen before: stop."
+    },
+    {
+      "title": "The hand",
+      "text": "Turn the palm upwards. Small circles with your thumbs from the base of the palm to the fingers, then on the back of the hand between the bones.",
+      "why": "<b>Why small circles:</b> the hand has many small muscles that tighten from working on a phone or computer.",
+      "check": "The client relaxes her hand.",
+      "stop": "Pain in a joint: reduce the pressure."
+    },
+    {
+      "title": "Fingers",
+      "text": "Each finger separately: glide from the base to the tip, and a gentle stretch. Do not twist and do not crack the joints.",
+      "why": "<b>Why not to crack:</b> twisting or pulling hard on a painful joint can do harm, and it has no benefit.",
+      "check": "Every finger has been touched.",
+      "stop": "A swollen or painful joint: skip it."
+    },
+    {
+      "title": "Wrapping and the second hand",
+      "text": "Wrap the hand in a warm towel (after a heat check) and move to the other hand. At the end, wipe off excess cream and wash your hands (or sanitise them) before you go back to the face.",
+      "why": "<b>Why wrap:</b> the warmth helps the cream absorb, and the hand stays warm while you work on the other one. <b>Why wash your hands:</b> oil and bacteria from the skin of the hands should not pass to the face.",
+      "check": "Both hands have been massaged, and the mask is on time.",
+      "stop": "The timer has gone off: wash your hands, remove the mask, and finish the hand afterwards."
+    }
+  ],
+  "after": {
+    "items": [
+      "Hand cream at home after every wash, especially in winter",
+      "Put jewellery back on only after the cream has absorbed",
+      "Sunscreen on the backs of the hands when outdoors"
+    ],
+    "why": "<b>Why protect the hands:</b> the back of the hand is exposed to the sun all day, and that is where the first age spots appear."
+  },
+  "doctor": "Refer to a doctor urgently (or NHS 111) for: sudden swelling in the arm, a bluish colour or unexplained pain. Refer to a doctor for: a wound, rash or fungal infection on the hands that does not clear up. A mole or spot on the hands or arms that has changed.",
+  "series": {
+    "cards": [
+      [
+        "When",
+        "During every mask, if the client enjoys it."
+      ],
+      [
+        "Records you must keep",
+        "Whether there is a contraindication in the arm, and what pressure she likes."
+      ]
+    ],
+    "why": "<b>Why record the pressure:</b> next time you will know what she finds pleasant without asking again."
+  },
+  "tip": "Put the hand cream on a warmer or in a cup of warm water before you start. Cold cream on the hands of a client lying down is an unpleasant surprise, and warm cream is what she will tell her friends about.",
+  "glossary": [
+    [
+      "effleurage",
+      "A long, soft, continuous massage stroke with an open hand. It opens and closes every massage and spreads the product."
+    ],
+    [
+      "lymph nodes",
+      "Small stations that filter lymph fluid. In the face and neck they sit by the ear, under the jaw, along the neck and above the collarbone."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "lymphoedema",
+      "Long-term swelling in the arm or hand, because lymph fluid does not drain properly. It happens mainly after lymph nodes have been removed from the armpit, for example after breast cancer treatment."
+    ]
+  ],
+  "purpose": "To use the mask time for a moment of pampering, so the client is not lying alone in complete silence.",
+  "sources": [
+    "Public treatment guides from international professional skincare companies (structure and order of steps only, no wording copied)",
+    "A comparison of more than 15 open professional protocols: the classic order of treatment and usual timings",
+    "Contraindication lists from device manufacturers and skincare companies (swelling, blood clots, varicose veins)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "5–15 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, light pressure"
+    ],
+    [
+      "Frequency",
+      "During the mask"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Forgetting the mask during the massage",
+      "Keep a timer running. The mask comes before the massage."
+    ],
+    [
+      "Not asking about blood clots",
+      "Ask before every arm massage."
+    ],
+    [
+      "Cracking the fingers",
+      "Only a glide and a gentle stretch."
+    ],
+    [
+      "Cold cream",
+      "Warm it beforehand."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"While the mask is working, I will give you a hand massage. Could you take off your rings? I will put them here next to you.\""
+    ],
+    [
+      "During",
+      "\"Is the pressure all right, or would you like it gentler?\""
+    ],
+    [
+      "After",
+      "\"Your rings are here. It is best to wait a minute for the cream to absorb.\""
+    ]
+  ]
+}

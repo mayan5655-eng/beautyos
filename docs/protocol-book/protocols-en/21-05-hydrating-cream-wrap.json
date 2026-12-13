@@ -1,0 +1,276 @@
+{
+  "id": "21-05-hydrating-cream-wrap",
+  "chapter": 21,
+  "chapterTitle": "Body: exfoliation, wraps, back treatments and body acne",
+  "number": "21.5",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Hydrating cream wrap",
+  "subtitle": "A wrap with a rich cream for dry skin. Wrapping holds the moisture in the skin, and the warmth is gentle, not hot.",
+  "tags": [
+    "Depth: the skin surface only",
+    "60 minutes",
+    "Dry skin, including sensitive",
+    "Every 3–4 weeks"
+  ],
+  "what": {
+    "text": "Apply a thick layer of body cream or butter and wrap in a loose [[occlusion]] wrap. While she is wrapped, water does not evaporate from the skin, and the cream is absorbed. After removal the skin is soft and pleasant to touch.",
+    "why": "<b>Why it works:</b> dry skin loses water too fast through a damaged [[skin barrier]]. Covering it stops the evaporation, and gives the oils and water-attracting ingredients in the cream time to get into the top layer. Body heat is enough for this; strong heat is not needed."
+  },
+  "suits": [
+    "Dry, tight skin, or skin that itches from dryness",
+    "Mature skin, and skin that dries out in winter",
+    "After a sunny holiday, once the skin is no longer burnt",
+    "Sensitive skin that cannot take exfoliation",
+    "Pregnancy and breastfeeding: only after a conversation, with no heat, in the [[side-lying position]]"
+  ],
+  "contra": {
+    "items": [
+      "Wounds, an infection, sunburn or a rash on the area",
+      "[[eczema]] or [[psoriasis]] in a flare"
+    ],
+    "why": "<b>Why:</b> even gentle warmth inside a closed wrap warms the whole body. With a heart condition, unstable blood pressure or varicose veins, that is a strain. On broken or flaring skin, cream under a closed wrap irritates rather than soothes.",
+    "adapt": [
+      "Pregnancy and breastfeeding: only after a conversation, in the stricter column. No heat, an open wrap, and no long periods lying on her back",
+      "Nut allergy: check that the cream contains no nut oil",
+      "Sensitive skin: a fragrance-free cream, tested on the inner arm first",
+      "Heart disease, heart failure or a pacemaker: no heat and no closed wrap",
+      "High blood pressure that is not controlled, or low blood pressure with dizziness: no heat",
+      "Prominent varicose veins or a history of a blood clot ([[DVT (deep vein thrombosis)]]): no heat on the legs",
+      "Claustrophobia: no closed wrap ([[occlusion]])"
+    ]
+  },
+  "adjust": {
+    "intro": "Here too, adjusting is about heat and how closed the wrap is. Decide on the group by the {{form:body}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "Anyone who answered yes to heart, blood pressure, varicose veins or claustrophobia, pregnancy, very sensitive skin.",
+      "m": "A healthy client with dry skin.",
+      "r": "Dry, thick skin, a client who knows wraps and feels well in them."
+    },
+    "rows": [
+      [
+        "Heat",
+        "None, only a thin blanket",
+        "Warm, not hot",
+        "Warm, not hot"
+      ],
+      [
+        "Closing the wrap",
+        "A towel only",
+        "A loose wrap",
+        "A full wrap, head and arms out"
+      ],
+      [
+        "Time",
+        "The manufacturer's low end",
+        "As the manufacturer says",
+        "As the manufacturer says"
+      ],
+      [
+        "Cream",
+        "Fragrance-free",
+        "Your choice",
+        "A rich butter"
+      ],
+      [
+        "Exfoliation before",
+        "None, or gentle sugar",
+        "Gentle sugar",
+        "Sugar or salt (21.1)"
+      ],
+      [
+        "Interval between treatments",
+        "4 weeks",
+        "3–4 weeks",
+        "3 weeks"
+      ]
+    ],
+    "why": "<b>Why warm and not hot:</b> strong heat widens the blood vessels and dries the skin, the opposite of what dry skin needs. Body heat inside a wrap is enough for the cream to be absorbed."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her to drink water and eat something light beforehand."
+      ],
+      [
+        "Before you start",
+        "Test the warmth of the blanket or the cream on your own wrist. Have drinking water ready."
+      ]
+    ],
+    "why": "<b>Why:</b> even in a gentle wrap the body warms up. A body that has had water and food is less likely to react with dizziness."
+  },
+  "equipment": [
+    "A rich body cream or butter, with a fragrance-free version",
+    "A disposable wrap sheet, towels, a blanket",
+    "A gentle exfoliant as needed",
+    "Warm damp towels",
+    "A glass of water"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "body",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and the {{form:body}}, and signs the {{form:treatment-consent}}. Go through heart, blood pressure, varicose veins, claustrophobia and nut allergy.",
+      "why": "<b>Why every time:</b> medicines, blood pressure, pregnancy and the state of the skin change from one visit to the next. The answers here decide whether you treat and in which column.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the \"when not to treat\" list applies, or the client is not sure and does not want to answer: do not treat today."
+    },
+    {
+      "title": "Looking at the skin",
+      "text": "The client is in disposable briefs, covered with a towel. Uncover one area at a time and look: dryness, cracks, eczema, varicose veins and moles.",
+      "why": "<b>Why before you touch:</b> on broken, burnt or flaring skin, every product stings and every bit of friction makes it worse. You only see it if you look first.",
+      "check": "The skin is intact, with no cuts, sunburn or rash.",
+      "stop": "A wound, an unexplained rash, a mole that has changed or an infection: skip the area, and if needed refer her to her GP."
+    },
+    {
+      "title": "Gentle exfoliation",
+      "text": "As the table says. On sensitive skin, leave it out.",
+      "why": "<b>Why:</b> a layer of dry dead cells gets in the way of the cream.",
+      "check": "The skin is clean and intact.",
+      "stop": "The skin goes red or stings: skip it."
+    },
+    {
+      "title": "Applying the cream",
+      "text": "A thick layer, with long, calm strokes, from the feet upwards.",
+      "why": "<b>Why thick:</b> under a wrap, the thick layer is the reserve the skin draws from.",
+      "check": "All the areas are covered.",
+      "stop": "Itching or redness: remove it from the area."
+    },
+    {
+      "title": "Wrapping and rest",
+      "text": "Wrap according to the column, with head and arms out. While she waits you can massage her feet or scalp.",
+      "why": "<b>Why arms out:</b> the client can move and signal if she is too hot or uncomfortable.",
+      "check": "The client is at ease, and feels warm, not hot.",
+      "stop": "Overheating, a pounding heart, dizziness or pressure: open the wrap at once."
+    },
+    {
+      "title": "Opening and absorbing",
+      "text": "Open the wrap and massage the rest of the cream into the skin. Remove whatever is left with a warm damp towel.",
+      "why": "<b>Why not rinse it off:</b> the cream left on the skin goes on holding moisture in over the next few hours.",
+      "check": "The skin is soft and not too sticky."
+    },
+    {
+      "title": "Getting up and finishing",
+      "text": "The client sits up slowly, drinks water and gets up.",
+      "why": "<b>Why slowly:</b> after lying in the warmth, blood pressure drops.",
+      "check": "The client is steady and feels well."
+    }
+  ],
+  "after": {
+    "items": [
+      "No shower until the evening, so that the cream keeps working",
+      "At home: body cream on damp skin, straight after a shower",
+      "A short, lukewarm shower",
+      "Drink water"
+    ],
+    "why": "<b>Why:</b> hot water and soap remove the oils the skin needs. Cream on damp skin seals the water in."
+  },
+  "doctor": "Refer her to her GP if you see: dryness with cracks that bleed, itching that does not settle, or a rash that keeps coming back. Eczema that flares. During the treatment, chest pressure, shortness of breath or fainting means calling 999 at once.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 3–4 weeks, more often in winter. The main thing is the cream at home every day."
+      ],
+      [
+        "Records you must keep",
+        "Cream, heat, how closed the wrap was, time, and how the skin felt afterwards."
+      ]
+    ],
+    "why": "<b>Why record it:</b> with dry skin, choosing the right cream for home is worth more than the wrap itself."
+  },
+  "tip": "Let the client touch her arm after the wrap and compare it with the arm that was not treated. The difference she can feel explains the home cream better than any explanation.",
+  "glossary": [
+    [
+      "occlusion",
+      "Covering the skin with plastic film, foil or a blanket, so that heat and moisture stay in. The product penetrates better, but the body also heats up."
+    ],
+    [
+      "skin barrier",
+      "The top layer of the skin, which holds water in and keeps irritants out."
+    ],
+    [
+      "DVT (deep vein thrombosis)",
+      "A blood clot in a deep vein, usually in the leg. Signs: a swollen, painful, warm calf, usually in one leg. Massage can move it, so do not treat, and send her for an urgent GP appointment or to NHS 111 the same day. Breathlessness or chest pain: call 999."
+    ],
+    [
+      "eczema",
+      "A chronic inflammation of the skin with dryness, redness and itching. In a flare the skin is damaged, and you do not treat it."
+    ],
+    [
+      "psoriasis",
+      "A chronic skin disease with red, raised patches covered in silvery scales. In a flare, do not treat the area."
+    ],
+    [
+      "side-lying position",
+      "A position with a pillow between the knees, a pillow under the bump and a pillow under the head. This keeps pressure off the abdomen and the large blood vessels."
+    ]
+  ],
+  "purpose": "To give dry skin back its moisture and softness, with a wrap that is warm, not hot.",
+  "sources": [
+    "Background research for the body chapter: body scrubs and wraps, contraindications, and no slimming or detox promises",
+    "Caution with heat wraps: heart, blood pressure, varicose veins, pregnancy and claustrophobia (accepted professional practice, not verified in a primary source)",
+    "Body protocols of professional skincare brands: the structure of a scrub and massage, and keeping away from shaved areas (background research, no wording copied)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "60 minutes"
+    ],
+    [
+      "Depth",
+      "The skin surface only"
+    ],
+    [
+      "Skin types",
+      "Dry skin, including sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, in the stricter column, no heat"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "A very hot blanket",
+      "Warm, not hot. Strong heat dries the skin."
+    ],
+    [
+      "Rinsing the cream off straight away",
+      "Massage it in and remove only the excess."
+    ],
+    [
+      "Not asking about nuts",
+      "Check the ingredients list beforehand."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This is a moisturising wrap. You will feel warm and cosy, not hot. Your arms stay out.\""
+    ],
+    [
+      "During",
+      "\"Are you comfortable? If it is too warm, I will open it.\""
+    ],
+    [
+      "After",
+      "\"No shower until this evening. After that, cream on damp skin, every day.\""
+    ]
+  ]
+}

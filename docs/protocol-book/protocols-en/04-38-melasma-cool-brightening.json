@@ -1,0 +1,306 @@
+{
+  "id": "04-38-melasma-cool-brightening",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.38",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Melasma: cool brightening without heat",
+  "subtitle": "For melasma that has already been diagnosed: zero heat at every stage, cold masks, cosmetic brighteners only, and protection that also blocks visible light.",
+  "tags": [
+    "Depth: skin surface only",
+    "50 minutes",
+    "Melasma, all skin tones",
+    "Course, every 3–4 weeks"
+  ],
+  "purpose": "To brighten melasma patches gradually without triggering them, and to teach the client the daily protection that holds the result.",
+  "what": {
+    "text": "In [[melasma]], symmetrical brown patches appear on the forehead, cheeks, nose, above the upper lip and along the jawline. Melasma appears mainly in women, is triggered by sun, visible light, hormones (pregnancy, the contraceptive pill) and heat, and tends to come back. There is no cure for it, but it can be controlled. The treatment here is cool from start to finish: cleansing with cool water, cold tools, a cosmetic brightening serum, a cold mask, and a tinted sunscreen to finish.",
+    "why": "<b>Why it works:</b> the pigment cells in melasma overreact to every trigger: sun, light, heat and friction. When you remove all the triggers and add ingredients that slow pigment production ([[cosmetic brighteners]]), the patches lighten slowly. A visible result takes about two months, and without daily protection it disappears."
+  },
+  "suits": [
+    "Diagnosed melasma, or symmetrical patches that clearly fit the picture of melasma",
+    "Patches that got worse after pregnancy, the contraceptive pill or the summer",
+    "A client who has already had warm treatments or strong exfoliation and whose patches got worse",
+    "All skin tones. Melasma is more common in skin that tans easily ([[Fitzpatrick scale]] III–VI)"
+  ],
+  "contra": {
+    "items": [
+      "A patch that is not symmetrical, raised, rough, changing or bleeding: this is not the picture of melasma. Do not treat it, and refer to a doctor",
+      "Sunburn or a fresh tan: postpone until the skin has settled",
+      "Skin infection, an open wound or an active herpes sore: postpone",
+      "A client currently using a brightening cream from a doctor: add no brighteners, only a cool hydrating treatment, and tell her to let her doctor know"
+    ],
+    "why": "<b>Why:</b> a suspicious patch needs a doctor's eye before any treatment. And a brightening treatment on top of medical treatment increases irritation, and irritation makes melasma worse.",
+    "adapt": [
+      "Pregnancy and breastfeeding: no brighteners and no cold tools. You can cleanse with cool water, use cool compresses and a cold alginate mask without brightening serum, and advise on a tinted sunscreen following 13.16",
+      "Raynaud's phenomenon (fingers that turn white in the cold), cold urticaria (a rash from cold), a known sensitivity to cold or reduced sensation in the face: no cold tools, only cool water and a mask",
+      "Darker or sensitive skin: follow the stricter column",
+      "A client who has had laser or a medical treatment for pigmentation in the last month: wait for full healing and follow the instructions she was given (see 2.13)"
+    ]
+  },
+  "adjust": {
+    "intro": "With melasma everyone starts gently, because any irritation makes it worse. Decide the group using the [[Fitzpatrick scale]], the {{form:skin-assessment}} and how the skin reacted to treatments in the past. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), melasma that got worse after a treatment, sensitive skin, pregnancy and breastfeeding.",
+      "m": "Medium skin (Fitzpatrick III) with stable melasma.",
+      "r": "Fair skin (Fitzpatrick I–II) that has already had this treatment with you with no worsening."
+    },
+    "rows": [
+      [
+        "Heat",
+        "None at all",
+        "None at all",
+        "None at all"
+      ],
+      [
+        "Cooling",
+        "Cold tools and compresses. In pregnancy and breastfeeding: cool compresses only",
+        "Cold tools",
+        "Cold tools"
+      ],
+      [
+        "Exfoliation",
+        "None",
+        "None",
+        "A gentle, short enzyme, only if the skin has tolerated it"
+      ],
+      [
+        "Brightening serum",
+        "One layer, one brightener. In pregnancy and breastfeeding: no brightening serum",
+        "One layer",
+        "Up to 2 layers following the manufacturer's instructions"
+      ],
+      [
+        "Mask",
+        "Cold alginate",
+        "Cold alginate or gel",
+        "Cold alginate"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "3–4 weeks",
+        "3 weeks"
+      ],
+      [
+        "Season",
+        "A course only in the winter months",
+        "Winter preferred",
+        "Spring too, with full protection"
+      ]
+    ],
+    "why": "<b>Why:</b> in melasma heat itself triggers pigment, so there is no heat in any column. On darker skin any irritation also adds a post-inflammatory mark ([[PIH]]) on top of the melasma."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Two weeks before",
+        "Ask the client to start a tinted sunscreen every morning, and to stop scrubs and acids at home."
+      ],
+      [
+        "On the day",
+        "She arrives without make-up. Take photos before the treatment in the same lighting and from the same angle, only with written consent."
+      ]
+    ],
+    "why": "<b>Why start protection beforehand:</b> without daily protection every brightening treatment is wasted. If the client cannot keep it up for these two weeks, this is the time to talk about it."
+  },
+  "equipment": [
+    "Gentle fragrance-free cleanser",
+    "Towels and a bowl of cool water",
+    "Cold tools: cooling globes or cooling stones, disinfected",
+    "Cosmetic brightening serum: for example [[niacinamide]], cosmetic azelaic acid, cosmetic tranexamic acid or arbutin",
+    "Alginate mask mixed with cold water",
+    "Fragrance-free moisturiser",
+    "Tinted mineral sunscreen, SPF 30 or higher",
+    "Camera or phone for records, consistent lighting"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "photo-consent",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, forms and photos",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}} and the {{form:photo-consent}}. Complete the {{form:skin-assessment}}: when the melasma started, what makes it worse, which treatments she has had. Take photos from the front and from both sides.",
+      "why": "<b>Why photos:</b> melasma lightens slowly, and the client does not see the change in the mirror. Only comparing photos shows whether the treatment is working.",
+      "check": "The photos were taken in consistent lighting, and the patches are symmetrical and fit melasma.",
+      "stop": "A patch that is not symmetrical, raised or changing: do not treat it, and refer."
+    },
+    {
+      "title": "Cleansing with cool water",
+      "text": "Gentle cleanser, with your fingers, in cool water. Remove with pressing movements using a cool, damp towel.",
+      "why": "<b>Why cool:</b> hot water is heat too. With melasma you start keeping the skin cool from the very first second.",
+      "check": "The skin is clean and not red.",
+      "stop": "Redness from the cleanser: rinse and switch to water only."
+    },
+    {
+      "title": "Mapping the patches",
+      "text": "Under the lamp, mark on the form where the patches are, their shade and their edges. Check whether there is also redness or visible capillaries.",
+      "why": "<b>Why:</b> the map and the comparison with the photos are the only way to know whether a patch has lightened or only looks that way in today's light.",
+      "check": "The map is complete.",
+      "stop": "A new or changing patch that was not on the previous map: do not treat, and refer."
+    },
+    {
+      "title": "Cooling with cold tools",
+      "text": "Glide cold tools over the face in slow movements from the centre outwards, without leaving them in one place (see 10.11). Put them back in the fridge when they warm up. In pregnancy and breastfeeding: cool compresses only, no cold tools.",
+      "why": "<b>Why not leave them in place:</b> cold that stays on one spot can damage the skin and leave a change in colour, which is exactly what you do not want with melasma.",
+      "check": "The skin is cool, not red and not white.",
+      "stop": "The skin turns white, hurts, or the client is shivering: stop. A rash or bumps after the cold: stop and record it."
+    },
+    {
+      "title": "Brightening serum",
+      "text": "A cosmetic brightening serum following the manufacturer's instructions, in layers following the table. Press it in with your palms over the whole face, not only on the patches.",
+      "why": "<b>Why the whole face:</b> melasma is wider than what you can see. Applying only on the patch leaves a dark ring around it.",
+      "check": "The serum absorbs with no tingling.",
+      "stop": "Tingling, heat or redness: wipe off with cool water and skip the next layer."
+    },
+    {
+      "title": "Cold alginate mask",
+      "text": "Mix the alginate with cold water and apply it over the serum, avoiding the eyes and lips. Remove in one piece following the manufacturer's instructions (see 3.12).",
+      "why": "<b>Why alginate over serum:</b> the mask seals the serum underneath and cools, so the ingredients work without heat.",
+      "check": "The mask comes off in one piece and the skin is cool.",
+      "stop": "Itching or stinging: remove at once."
+    },
+    {
+      "title": "Light lymphatic touch",
+      "text": "After the mask, very light strokes from the centre to the ears and the neck, with moisturiser. No warming massage and no friction.",
+      "why": "<b>Why no ordinary massage:</b> massage warms the skin and brings blood to it. With melasma that is irritation too.",
+      "check": "The skin stays cool."
+    },
+    {
+      "title": "Tinted sunscreen and advice",
+      "text": "Apply a tinted mineral sunscreen in a generous layer. Show the client how much she needs and explain: every morning, even at home near a window, and reapply when going out.",
+      "why": "<b>Why tinted:</b> the tint comes from iron oxides, which also block [[visible light]], which triggers melasma and which an ordinary sunscreen does not stop.",
+      "check": "The client knows how much to apply and when to reapply."
+    }
+  ],
+  "after": {
+    "items": [
+      "Tinted sunscreen every morning, in winter and at home too, and reapply when outdoors",
+      "A wide-brimmed hat and shade",
+      "No sauna, hot tub or hot showers on the face. When cooking, keep away from the steam as far as possible",
+      "No scrubs and no fragranced products",
+      "A brightening serum at home as you recommended, without adding any further brighteners"
+    ],
+    "why": "<b>Why:</b> melasma reacts to sun, light and heat every day. What she does at home decides whether the patch lightens or comes back."
+  },
+  "doctor": "Refer to a doctor if: there is a patch that is not symmetrical, raised, rough, changes shape or colour, or bleeds. The melasma is getting worse despite protection and a gentle routine over several months. Patches appeared suddenly together with a change in medication or hormones. The client wants medical treatment for the patches: such treatments are for a dermatologist, not the salon.",
+  "series": {
+    "cards": [
+      [
+        "Course",
+        "4–6 treatments every 3–4 weeks, preferably in the winter months. After that, move to monthly maintenance (4.39)."
+      ],
+      [
+        "Expectations",
+        "A visible change after about two months. Melasma does not go away for good, and keeping the result is lifelong."
+      ],
+      [
+        "Records you must keep",
+        "Photos in the same lighting, from the same angle and at the same distance at every third treatment, only with written consent. Products and layers."
+      ]
+    ],
+    "why": "<b>Why talk about expectations:</b> a client who expects a cure will be disappointed and move on to a warm or strong treatment that will make the melasma worse."
+  },
+  "tip": "UK note: brighten only with cosmetic ingredients. Hydroquinone is banned in UK cosmetics, and tretinoin (vitamin A acid) is prescription-only, so neither has a place in the salon. With melasma, your success is measured by what the client does at home. Spend five minutes at every treatment checking how she applies her sunscreen. In most cases she applies too little.",
+  "glossary": [
+    [
+      "melasma",
+      "Symmetrical brown patches on the face triggered by sun, light, hormones and heat. Long-term and tends to come back."
+    ],
+    [
+      "cosmetic brighteners",
+      "Ingredients that slow pigment production in the skin, such as niacinamide, azelaic acid, tranexamic acid, arbutin, kojic acid and vitamin C, at cosmetic strengths."
+    ],
+    [
+      "niacinamide",
+      "A form of vitamin B3. A cosmetic ingredient that calms the skin and helps even out skin tone."
+    ],
+    [
+      "visible light",
+      "The light the eye can see. It too, and not only the sun's invisible radiation, makes melasma worse. Tinted sunscreens block some of it."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ]
+  ],
+  "sources": [
+    "DermNet: melasma and post-inflammatory marks",
+    "American Academy of Dermatology (AAD): skin care for melasma, visible light and tinted sunscreen",
+    "Review of the treatment of pigmentation (PMC11840225): cosmetic brighteners versus medical treatment",
+    "Brazilian Society of Dermatology and MSD: melasma is chronic, results after about two months",
+    "Swiss regulations (V-NISSG): energy-device treatment of melasma is reserved for doctors"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "50 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Steam or a hot towel \"just for a moment\"",
+      "No heat at any stage. Even the water is cool."
+    ],
+    [
+      "Strong exfoliation to \"remove the patch\"",
+      "Strong exfoliation irritates, and irritation makes melasma worse."
+    ],
+    [
+      "Applying brightener only on the patch",
+      "Over the whole face, so that no ring forms."
+    ],
+    [
+      "Blue LED or a light device",
+      "Do not use light on melasma. Visible light makes it worse."
+    ],
+    [
+      "Promising the patches will disappear",
+      "Explain that this is control, not a cure, and that it takes months."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Melasma reacts to heat, sun and light. So today everything is cool, and we will not do anything that warms the skin.\""
+    ],
+    [
+      "During",
+      "\"The tools are cold, it should feel refreshing. If it hurts, tell me and I will move them.\""
+    ],
+    [
+      "After",
+      "\"The tinted sunscreen is the most important part of the treatment. Every morning, even when you are at home, and in winter too.\""
+    ]
+  ]
+}

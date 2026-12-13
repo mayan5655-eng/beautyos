@@ -1,0 +1,341 @@
+{
+  "id": "15-04-chin-jawline",
+  "chapter": 15,
+  "chapterTitle": "Waxing and sugaring",
+  "number": "15.4",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Chin and jawline",
+  "subtitle": "Removing thick hair on the chin and jawline. Includes a short check on whether the hair appeared suddenly, and a way of working that prevents ingrown hairs.",
+  "tags": [
+    "Depth: skin surface",
+    "15 minutes",
+    "All skin types",
+    "When the hair grows back"
+  ],
+  "what": {
+    "text": "Hair on the chin is usually thick, dark and grows in several directions. [[hard wax]] grips thick hairs well and leaves fewer snapped hairs. Because the hair is thick, the area is prone to hairs that grow back into the skin ([[ingrown hair]]), so technique and aftercare matter especially here.",
+    "why": "<b>Why it works:</b> a hair pulled out whole from the root grows back with a soft tip. A hair that was snapped or shaved comes out with a sharp tip, which easily turns back into the skin."
+  },
+  "suits": [
+    "Thick, scattered hair on the chin and jawline",
+    "A client who plucks with tweezers and gets ingrown hairs",
+    "Darker skin, in the stricter column",
+    "A client who has moved from plucking to waxing"
+  ],
+  "contra": {
+    "items": [
+      "Broken, irritated or sunburnt skin, or a rash on the area: do not treat the area",
+      "Warts, [[molluscum]], a cold sore, spots with pus or a raised mole: skip the spot, and if they are spread out, do not treat",
+      "[[isotretinoin (e.g. Roaccutane)]] now or in the last six months, or prescription [[retinoids]] on the area: no wax (see 15.25 and 15.24)",
+      "Waxing on the same area in the last 24 hours, or an acid peel or microdermabrasion in the last few days: postpone until the skin is completely calm (see 15.24)",
+      "Chemotherapy, radiotherapy or treatment that suppresses the immune system: no waxing",
+      "Retinol or an [[AHA (alpha hydroxy acids)]] on the face in the last few days: postpone, or switch to threading or shaving. See 15.24",
+      "Inflamed spots or inflamed ingrown hairs on the chin: skip the spot, and do not treat a widespread area"
+    ],
+    "why": "<b>Why:</b> wax grips the skin too, not only the hair. On thin, broken or irritated skin it takes off a whole layer of skin, and over warts or an infection it spreads them across the whole area.",
+    "adapt": [
+      "Hair that appeared suddenly, with acne, hair loss or irregular periods: treat, but write it down and recommend she sees her GP",
+      "Pregnancy and breastfeeding: only after a conversation, with a small test spot and in the stricter column (see 15.26). The pill or hormone treatment: the skin is more sensitive, start with a small test spot",
+      "Diabetes, blood thinners, antibiotics or steroids recently: skin that is injured or bleeds easily. Small pieces and the stricter column (see 15.27)"
+    ]
+  },
+  "adjust": {
+    "intro": "First decide which group the client belongs to, by the [[Fitzpatrick scale]], the consultation form and what you see on the area. When in doubt, work in the stricter column. The first treatment always starts with care, in every column.",
+    "who": {
+      "s": "Darker skin ([[Fitzpatrick scale]] IV–VI), thin or sensitive skin, a tendency to marks or ingrown hairs, [[rosacea]] or [[capillaries]], pregnancy, and a client having her first wax.",
+      "m": "Fair to medium skin (Fitzpatrick II–III), with no particular sensitivity, who has been waxed before with no unusual reaction.",
+      "r": "Thick skin, a regular waxing client whose records you have, with no reaction at all in the past."
+    },
+    "rows": [
+      [
+        "Test beforehand",
+        "A small spot at the first treatment, and carry on only if the skin is calm",
+        "A small spot at the first treatment",
+        "Only if something has changed on the consultation form"
+      ],
+      [
+        "Wax temperature",
+        "At the low end of the manufacturer's range. Test on the wrist before every area",
+        "As the manufacturer says. Test on the wrist before you start",
+        "As the manufacturer says. Test on the wrist before you start"
+      ],
+      [
+        "Type of wax",
+        "Hard only",
+        "Hard",
+        "Hard"
+      ],
+      [
+        "Piece size",
+        "Small, one for each direction of growth",
+        "Small",
+        "Medium"
+      ],
+      [
+        "Going over the same spot again",
+        "No. Take out what is left with tweezers",
+        "No. Take out what is left with tweezers",
+        "No. Take out what is left with tweezers"
+      ],
+      [
+        "Existing ingrown hairs",
+        "Do not touch them. A warm compress and gentle exfoliation at home",
+        "Do not touch inflamed hairs",
+        "Free only a loop that is already above the skin (15.35)"
+      ],
+      [
+        "Restrictions afterwards",
+        "Two days with no sun, heat, exercise or friction",
+        "24 hours with no sun, heat or friction",
+        "24 hours with no sun, heat or friction"
+      ]
+    ],
+    "why": "<b>Why:</b> every pull irritates the skin. On darker skin irritation leaves a mark ([[PIH]]), on thin skin it lifts the skin, and on sensitive skin it stays red for days. So start gently, and step up only after you have seen how the skin reacted."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her to stop plucking with tweezers and not to shave for at least a few weeks before, so all the hairs are at a length the wax can grip."
+      ],
+      [
+        "Before you start",
+        "Ask when the hair started and whether it has changed. Map the directions of growth on the chin and under the jaw."
+      ]
+    ],
+    "why": "<b>Why ask when it started:</b> [[hirsutism]] that appeared suddenly can come from hormones. Wax does not solve that, and a client who gets an early recommendation will thank you."
+  },
+  "equipment": [
+    "Hard wax heated as the manufacturer says",
+    "Disposable spatulas sized for the area, a new spatula for every dip",
+    "Skin antiseptic, pre-wax oil and a wax residue remover",
+    "Disposable gloves and disposable couch roll",
+    "Disinfected tweezers and small scissors",
+    "A cold compress and a fragrance-free soothing product",
+    "Magnifying lamp"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "hair-removal",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and the {{form:hair-removal}}, and signs the {{form:treatment-consent}}. Ask when the hair appeared, whether it is increasing, and whether there is acne or irregular periods.",
+      "why": "<b>Why every time:</b> medicines, creams and the condition of the skin change from visit to visit. A new retinoid or acne tablets turn a normal wax into skin lifting.",
+      "check": "The form is complete and signed, and there is nothing from the \"when not to treat\" list.",
+      "stop": "The client is starting an acne medicine, is using a prescription product on the area, or is not sure what she is taking: no wax today."
+    },
+    {
+      "title": "Cleansing and antisepsis",
+      "text": "Wash your hands and put on disposable gloves. Clean the chin and jawline with [[skin antiseptic]] and wait for it to dry completely.",
+      "why": "<b>Why wait for it to dry:</b> the hygiene specification this book follows (1.16) calls for skin antisepsis before hair removal. On damp or oily skin the wax slides and does not grip the hair.",
+      "check": "The skin is clean and dry, with no cream, make-up or sweat on it.",
+      "stop": "You see an open wound, a rash, warts or spots with pus: skip the spot, and if it is spread over the whole area, do not treat today."
+    },
+    {
+      "title": "Mapping the directions of growth",
+      "text": "Look closely: on the chin the hair grows downwards, and under the jaw it points to the sides and sometimes towards the neck. Divide the area into pieces by direction.",
+      "why": "<b>Why map it:</b> one piece that covers two directions of growth will snap half the hairs. A snapped hair is a future ingrown hair.",
+      "check": "Each piece covers one direction of growth."
+    },
+    {
+      "title": "Testing the wax temperature",
+      "text": "Dip a new spatula. Test first on the inside of your own wrist, then on a small spot on the client. The temperature as the manufacturer says.",
+      "why": "<b>Why twice:</b> most waxing burns happen when the wax is too hot. Your wrist picks this up before the client is hurt, and the spot on her shows how her skin reacts.",
+      "check": "The wax is warm and pleasant, spreads easily and does not drip from the spatula.",
+      "stop": "The wax is too hot on your wrist or the client flinches: wait for it to cool and test again."
+    },
+    {
+      "title": "Removing in small pieces",
+      "text": "Apply a very thin layer of [[pre-wax oil]]. Apply [[hard wax]] in the direction the manufacturer gives, usually with the [[direction of growth]], and leave a thick edge you can grip. Wait for it to harden while it is still flexible. Hold the skin taut with one hand ([[skin support]]) and pull with the other hand, fast, low and parallel to the skin, against the direction of growth. Press on the spot with your palm straight away. On the jawline, ask the client to lift her chin and turn her head slightly.",
+      "why": "<b>Why low and parallel:</b> pulling upwards lifts the skin with the wax and snaps the hair instead of pulling it out. Pressing straight afterwards calms the feeling of pain.",
+      "check": "The hairs came out with the root, and no snapped ends are left.",
+      "stop": "Blood at a point or a sharp pain: press with gauze and skip the spot."
+    },
+    {
+      "title": "Checking in the light",
+      "text": "Check under the lamp: take out hairs that are left with disinfected tweezers, one at a time, in the direction of growth. Leave a hair that is inflamed or trapped under the skin.",
+      "why": "<b>Why not dig:</b> digging for a trapped hair opens a wound. On darker skin that wound leaves a mark ([[PIH]]) for months.",
+      "check": "No hairs stand out, and there are no open wounds."
+    },
+    {
+      "title": "Soothing and checking together",
+      "text": "Remove residue with wax remover, put a cool compress on if the chin is hot, and apply a fragrance-free soothing product.",
+      "why": "<b>Why fragrance-free:</b> the follicles are open after removal. Fragrance and alcohol get into them and sting, and sticky wax residue attracts dirt.",
+      "check": "The skin is free of residue, the redness is starting to settle, and the client has seen the result.",
+      "stop": "A spot that is shiny, moist or especially sore: this is [[skin lifting]]. Do not touch it again, cool it and cover it, and write it down."
+    },
+    {
+      "title": "Home care guidance",
+      "text": "Explain: no plucking or shaving between appointments, and gentle exfoliation a few days afterwards. Give her a home care sheet.",
+      "why": "<b>Why no plucking between appointments:</b> plucking with tweezers at home snaps hairs and causes ingrown hairs, and upsets the growth cycle.",
+      "check": "The client knows what is and is not allowed until the next appointment."
+    }
+  ],
+  "after": {
+    "items": [
+      "Do not pluck or shave the chin between appointments",
+      "24 hours with no sun, sauna, swimming pool, hot bath or exercise that makes you sweat",
+      "Do not scratch or touch the area. If you must, only with clean hands",
+      "24 hours with no fragrance, alcohol toner or exfoliation on the area",
+      "Redness and small bumps in the first few hours are a normal reaction and settle on their own",
+      "Gentle facial exfoliation a few days afterwards, against ingrown hairs"
+    ],
+    "why": "<b>Why:</b> the follicles are open after removal. Heat, sweat and friction let bacteria into them, and that is usually what causes [[folliculitis]], not the wax itself."
+  },
+  "doctor": "Refer her to her GP, or NHS 111 if it is urgent, if any of these appear: spreading redness, pus, heat or large painful spots (possible infection). A blister after a burn that is bigger than a small spot. An itchy rash that spreads after the treatment (possible allergy to the wax). A lump or mole on the area that has changed. Thick hair that is increasing quickly, together with acne, hair loss on the scalp or irregular periods. Deep, painful lumps on the chin.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "When the hair has grown back to a length the wax can grip. With thick hair, sometimes a little sooner than for the upper lip."
+      ],
+      [
+        "Records you must keep",
+        "At every treatment: the area, the type of wax, the temperature as the manufacturer says, how the skin reacted and what you recommended for home. If there are ingrown hairs, where, and a photo in the same light, with consent."
+      ]
+    ],
+    "why": "<b>Why keep records:</b> at the next treatment you will know what the skin tolerated and what irritated it. If there is a complaint, the records are what protect you."
+  },
+  "tip": "Clients with chin hair are embarrassed by it, so they pluck every evening in front of the mirror. When they understand that plucking is what creates the ingrown hairs, they are willing to wait for the appointment. Give them a clear home care sheet, and ask them to put the magnifying mirror away until the appointment.",
+  "glossary": [
+    [
+      "hard wax",
+      "Wax that hardens on the skin and wraps around the hair. It grips the hair more than the skin, and is removed without a strip. Suits small, sensitive areas and short or thick hair."
+    ],
+    [
+      "ingrown hair",
+      "A hair whose tip curls and grows back into the skin instead of coming out. It causes a red bump, sometimes with pus, and on darker skin a mark as well."
+    ],
+    [
+      "molluscum",
+      "Small skin-coloured bumps with a tiny dip in the middle, caused by a virus. They spread by touch, and wax or thread spreads them across the whole area."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "An oral medicine for severe acne. It dries and thins the skin all over the body, even where no change can be seen."
+    ],
+    [
+      "retinoids",
+      "Vitamin A ingredients that speed up skin renewal: retinol in cosmetics, and stronger prescription products. Skin using them is thinner, and wax can lift it."
+    ],
+    [
+      "AHA (alpha hydroxy acids)",
+      "Acids that loosen the glue between dead skin cells, such as glycolic, lactic and mandelic acid. After a peel with them the skin is thinner and more sensitive to wax."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ],
+    [
+      "capillaries",
+      "Very fine blood vessels that show through the skin as red or purple lines, on the face or legs."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, inflammation or injury to the skin. Common on darker skin and can last for months."
+    ],
+    [
+      "hirsutism",
+      "Thick, dark hair on a woman in places where it usually grows on men, such as the chin, chest or abdomen. Sometimes linked to hormones."
+    ],
+    [
+      "skin antiseptic",
+      "A product that removes bacteria from the surface of the skin before the treatment. Apply it and wait for it to dry completely before you start."
+    ],
+    [
+      "pre-wax oil",
+      "A very thin layer of oil applied before hard wax. It separates the wax from the skin and lowers the chance of skin lifting."
+    ],
+    [
+      "direction of growth",
+      "The direction the hairs lean as they come out of the skin. Check it before applying, because it decides which way you apply and which way you pull."
+    ],
+    [
+      "skin support",
+      "Holding the skin taut with both hands, on either side of the wax, just before the pull. Skin that is not supported is pulled along with the wax, which causes pain, bruising and skin lifting."
+    ],
+    [
+      "skin lifting",
+      "When the wax takes off a layer of the skin itself, not only hair. The skin is left pink, shiny and sensitive, and sometimes moist. On darker skin it can leave a mark."
+    ],
+    [
+      "folliculitis",
+      "Inflammation at the opening of the hair follicle. It looks like small spots, red or white-headed, around the hairs. It usually appears a day or two after hair removal."
+    ]
+  ],
+  "purpose": "To remove thick hair from the chin and jawline without ingrown hairs, and to recognise a pattern that needs checking by a doctor.",
+  "sources": [
+    "Professional manufacturers' waxing guides (background research only, no wording copied): hard versus soft wax, testing the temperature on the wrist, supporting the skin",
+    "DermNet on shaving bumps, and the NHS on ingrown hairs",
+    "California Board of Barbering and Cosmetology waxing safety guidance: contraindications, no double dipping, gloves",
+    "Ministry of Health uniform specification for item 1.4a (Israel, 2026): skin antisepsis before hair removal, single-use wax, sugar and strips, disinfecting waxing equipment, gloves"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "15 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "When the hair grows back"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Pulling the whole chin in one piece",
+      "Small pieces, each for one direction of growth."
+    ],
+    [
+      "Digging for a trapped hair",
+      "Leave it. A warm compress and gentle exfoliation at home."
+    ],
+    [
+      "Ignoring hair that appeared in the last few months",
+      "Ask about acne and periods, and recommend a check."
+    ],
+    [
+      "Approving plucking at home between appointments",
+      "Explain that plucking is what causes the ingrown hairs."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"When did the hair on your chin start to bother you? And have there been any changes in your periods or your acne?\""
+    ],
+    [
+      "During",
+      "\"Lift your chin a little. I am working in small pieces, following the direction of the hair.\""
+    ],
+    [
+      "After",
+      "\"Until the next appointment, no tweezers in front of the mirror. Gentle exfoliation in a few days, and that will help stop the hairs growing back in.\""
+    ]
+  ]
+}

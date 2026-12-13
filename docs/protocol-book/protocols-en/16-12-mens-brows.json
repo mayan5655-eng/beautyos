@@ -1,0 +1,277 @@
+{
+  "id": "16-12-mens-brows",
+  "chapter": 16,
+  "chapterTitle": "Threading and brows",
+  "number": "16.12",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Men's brows",
+  "subtitle": "Brow grooming for a man: a natural line, minimal removal, no defined arch. Remove only what is between the brows and single stray hairs.",
+  "tags": [
+    "Depth: skin surface and follicle",
+    "15 minutes",
+    "Everyone",
+    "When the hair grows back"
+  ],
+  "what": {
+    "text": "A man's brow is usually straighter, thicker and lower. When grooming a man's brows you do not create an arch and you do not thin them out. Remove what is between the brows and single hairs that stick out under the brow, and trim very long hairs with scissors. The aim: the brow looks tidy, not shaped.",
+    "why": "<b>Why it works:</b> a brow shaped with an arch on a man's face looks over-styled. Most men do not want it to show that they have been to a beauty therapist. Minimal removal keeps the natural look."
+  },
+  "suits": [
+    "A man whose brows meet in the middle",
+    "A man with long, unruly hairs in the brow",
+    "A man coming for the first time who is hesitant",
+    "All skin types, including darker skin ([[Fitzpatrick scale]] IV–VI)"
+  ],
+  "contra": {
+    "items": [
+      "A wound, rash, inflamed spot or infection in the area: no",
+      "Scaling, broken hairs or bald patches in the brow: do not touch, and refer him to a doctor",
+      "[[flat warts]] or [[molluscum]] in the area: do not work on them",
+      "A mole in the brow: do not remove hairs growing from it"
+    ],
+    "why": "<b>Why:</b> hair removal opens the follicle. On infected skin it carries bacteria in and spreads viruses. In men, scaling in the brow is often linked to scaling in the beard and scalp, and that is one for the doctor.",
+    "adapt": [
+      "Very thick hair: thread (16.4) or tweezers (16.6). Wax only after checking that he is not using [[retinoids]]",
+      "A man who shaves his face in the morning: do not work on skin in the area that was shaved today",
+      "Darker skin or a tendency to ingrown hairs: the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group by the [[Fitzpatrick scale]] and the {{form:brows-lashes}}. In men with curly hair and darker skin, ingrown hairs after removal are more common.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), curly and thick hair, a tendency to ingrown hairs, retinoids.",
+      "m": "Fair to medium skin, straight hair.",
+      "r": "Thick skin, a regular client with no reaction."
+    },
+    "rows": [
+      [
+        "Method",
+        "Tweezers or thread",
+        "Thread, tweezers or hard wax",
+        "As he prefers"
+      ],
+      [
+        "How much to remove",
+        "Only between the brows and hairs that stick out",
+        "Between the brows and gently under the brow",
+        "Between the brows and under the brow"
+      ],
+      [
+        "Arch",
+        "Do not create one",
+        "Do not create one",
+        "Do not create one"
+      ],
+      [
+        "Trimming with scissors",
+        "Only very long hairs",
+        "Long hairs",
+        "Long hairs"
+      ],
+      [
+        "Cooling afterwards",
+        "A cool compress",
+        "A short compress",
+        "As needed"
+      ],
+      [
+        "Sun afterwards",
+        "No direct sun for 24 hours",
+        "As needed",
+        "As needed"
+      ]
+    ],
+    "why": "<b>Why:</b> a curly hair that snaps during removal tends to curl back into the skin and cause an inflamed bump. On darker skin the bump leaves a mark ([[PIH]]). On hair like this, tweezers and thread snap fewer hairs than wax."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "No shaving the brow area on the day, and no plucking at home in the weeks before."
+      ],
+      [
+        "In the chair",
+        "Ask what he wants in his own words, such as \"less unruly\" or \"so they do not meet\", and show him in the mirror beforehand."
+      ]
+    ],
+    "why": "<b>Why in his own words:</b> many men do not know the terms. When he explains what bothers him, it is clear how much to remove."
+  },
+  "equipment": [
+    "Disposable brow brush",
+    "Small brow scissors after disinfection",
+    "[[slanted tweezers]] after [[high-level disinfection]]",
+    "New thread if you are threading",
+    "[[hard wax]] with a new spatula for every dip, if you are waxing",
+    "[[skin antiseptic]] and pads",
+    "A cool compress",
+    "Mirror"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "brows-lashes"
+  ],
+  "steps": [
+    {
+      "title": "Conversation and forms",
+      "text": "The client fills in the {{form:general}}, the {{form:brows-lashes}} and the {{form:treatment-consent}}. Ask about retinoids, acne medicines, and whether he tends to get ingrown hairs in his beard.",
+      "why": "<b>Why ask about the beard:</b> someone who gets ingrown hairs in the beard tends to get them in the brows too after waxing.",
+      "check": "You know what is allowed and what he wants.",
+      "stop": "Something on the \"when not to treat\" list applies: do not start."
+    },
+    {
+      "title": "Brushing and trimming",
+      "text": "Brush upwards. Hairs that stick out well above the line are trimmed with scissors, not plucked.",
+      "why": "<b>Why scissors and not plucking:</b> a long hair is part of the brow. Pluck it and a gap is left. Trimming keeps the fullness.",
+      "check": "The brow is tidy in length."
+    },
+    {
+      "title": "Between the brows",
+      "text": "Apply antiseptic and remove the hairs between the brows, with the method you chose. Leave a natural gap, not a wide one.",
+      "why": "<b>Why not wide:</b> too wide a gap between the brows looks shaped, and on a man it draws attention.",
+      "check": "The gap is clear and natural.",
+      "stop": "Spots of blood or strong redness: stop and cool the area."
+    },
+    {
+      "title": "Single hairs under the brow",
+      "text": "Only hairs clearly away from the brow. Do not shape a sharp lower line.",
+      "why": "<b>Why no sharp line:</b> a sharp lower line creates an arch, and the brow looks feminine.",
+      "check": "The brow is natural and tidy."
+    },
+    {
+      "title": "Mirror and finishing",
+      "text": "Show the client the result in the mirror. A cool compress following the table.",
+      "why": "<b>Why a mirror:</b> a man coming for the first time needs to see that it looks natural, or he will not come back.",
+      "check": "He is happy."
+    }
+  ],
+  "after": {
+    "items": [
+      "24 hours with no sauna, swimming pool or direct sun on the area",
+      "Do not scratch",
+      "No shaving products or alcohol-based aftershave on the brows for one day",
+      "A small red bump in the next few days: a warm compress, do not squeeze"
+    ],
+    "why": "<b>Why not squeeze:</b> a bump after removal is usually an ingrown hair. Squeezing wounds the skin and leaves a mark or a scar."
+  },
+  "doctor": "Refer him to his GP if there are: painful bumps or bumps with pus that do not go away, with redness that spreads. Scaling and broken hairs in the brow. Bald patches or sudden hair loss.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "When the hair grows back. Many men come less often than women, and that is fine."
+      ],
+      [
+        "Records you must keep",
+        "What was removed, the width of the gap between the brows, the method, the reaction."
+      ]
+    ],
+    "why": "<b>Why write down the width of the gap:</b> at the next visit you keep the same look, even if he comes back months later."
+  },
+  "tip": "Take off less than you think. A man will come back for another tidy, but a brow that has been given an arch can mean he never comes back at all.",
+  "glossary": [
+    [
+      "hard wax",
+      "Wax that hardens on the hair and is pulled off without a strip. It grips the hair more than the skin, so it suits small areas such as the brows."
+    ],
+    [
+      "slanted tweezers",
+      "Tweezers with a tip cut at an angle. They grip a single hair close to the root."
+    ],
+    [
+      "high-level disinfection",
+      "The disinfection that the hygiene specification requires for tools that touch skin that may not be intact, such as tweezers. By heat or by a product, following the manufacturer. A tool that has touched blood goes for sterilisation."
+    ],
+    [
+      "skin antiseptic",
+      "An antiseptic applied to the skin before hair removal and left to dry. That gives it time to work, as the hygiene specification requires."
+    ],
+    [
+      "retinoids",
+      "Vitamin A ingredients: retinol in cosmetics, and prescription creams. They thin the top layer of the skin, so wax or a chemical product can irritate it or lift it."
+    ],
+    [
+      "flat warts",
+      "Small, flat, skin-coloured bumps caused by a virus. They pass on through touch, thread and wax, and spread along the line."
+    ],
+    [
+      "molluscum",
+      "Small, smooth, shiny bumps with a dip in the middle, caused by a virus. They pass on through touch and thread, so you do not work on them."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun. Type I is the fairest and burns quickly, type VI the darkest. The darker the skin, the more easily irritation leaves a mark."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a cut, a burn or a strong pull. Common on darker skin and can last for months."
+    ]
+  ],
+  "purpose": "To tidy a man's brow so it looks groomed, not shaped.",
+  "sources": [
+    "DermNet NZ: ingrown hairs, more common with curly hair and darker skin",
+    "Ministry of Health uniform specification for businesses offering non-medical body treatments (Israel, item 1.4a): single-use thread, disinfecting tools, skin antisepsis before hair removal",
+    "Clinical studies on the spread of warts, molluscum and fungal infection after threading and waxing on the face",
+    "Accepted professional knowledge not verified in an open source (flagged for professional review): a natural line and no arch in men's brows"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "15 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface and follicle"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Not applicable"
+    ],
+    [
+      "Frequency",
+      "When the hair grows back"
+    ],
+    [
+      "Level",
+      "Intermediate"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Creating an arch",
+      "The line stays straight. Remove only stray hairs."
+    ],
+    [
+      "Plucking long hairs",
+      "Trim them with scissors."
+    ],
+    [
+      "A wide gap between the brows",
+      "A natural gap, as it would look if there were no hairs in the middle."
+    ],
+    [
+      "Wax on curly hair that tends to grow in",
+      "Tweezers or thread."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"We will just tidy the middle and the hairs that stray. The aim is for it to look natural, as if we had not touched it.\""
+    ],
+    [
+      "During",
+      "\"I am trimming the long hairs, not plucking them, so the brow stays full.\""
+    ],
+    [
+      "After",
+      "\"If a small bump comes up, do not squeeze it. Use a warm compress, and if it does not go within a few days, give me a call.\""
+    ]
+  ]
+}

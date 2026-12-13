@@ -1,0 +1,282 @@
+{
+  "id": "12-01-lymphatic-drainage",
+  "chapter": 12,
+  "chapterTitle": "Facial massage techniques",
+  "number": "12.1",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Facial lymphatic drainage massage",
+  "subtitle": "A very light, slow, rhythmic touch that moves the skin towards the lymph nodes. For puffy faces and skin that looks tired, and also for sensitive skin that cannot take an ordinary massage.",
+  "tags": [
+    "Depth: touch on the skin only",
+    "20–30 minutes",
+    "All skin types",
+    "As needed"
+  ],
+  "what": {
+    "text": "A massage that moves fluid under the skin towards the nodes (in the profession: [[lymphatic drainage]]) is different from a muscle massage. The hands barely press: they move the skin slowly and at a steady rhythm, towards the [[lymph nodes]] in front of the ear and in the neck. You work on the neck first and then on the face.",
+    "why": "<b>Why it works:</b> the lymph vessels sit just under the skin. Firm pressure closes them, so it is a light, slow touch that moves the fluid. In medicine, manual drainage is used to reduce swelling after facial surgery. In the salon the aim is modest: a less puffy face and a feeling of freshness."
+  },
+  "suits": [
+    "A puffy face in the morning, after a short night or after a flight",
+    "Tired, dull skin",
+    "Sensitive skin or calm rosacea, which cannot take a firm massage",
+    "As part of a facial, after a mask or instead of an ordinary massage",
+    "Pregnancy and breastfeeding, in the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "Skin infection, an open wound, an unexplained rash or an active cold sore (herpes): do not massage the area",
+      "A temperature, an acute illness or new swelling with no clear cause: postpone and refer her to be checked",
+      "An injection by a doctor in the area (Botox or filler) in the last few weeks: do not massage the area until the time the doctor gave the client",
+      "Surgery or an injury to the face in the last few months: do not massage the area. Massage after surgery belongs to the medical team",
+      "A mole or spot that has changed: do not work over it, and refer her to a doctor",
+      "A blood clot (thrombosis) now or in the past, or swelling on one side of the neck or face: do not do drainage, and refer her to be checked",
+      "Lasting swelling in the arm, neck or face after lymph nodes were removed or after cancer treatment (lymphoedema): this is medical treatment, not cosmetic",
+      "Active cancer treatment: no drainage. Move to the comfort treatment in 13.21",
+      "In pregnancy: new or sudden swelling in the face, hands or feet, especially with a headache or blurred vision: do not massage, and send her the same day to her midwife or maternity unit"
+    ],
+    "why": "<b>Why:</b> massage adds pressure, warmth and blood flow. With an infection it spreads bacteria, after an injection it can move the product, and with unexplained swelling it hides a problem that needs checking. With a blood clot or lymphoedema, moving fluid is a medical decision.",
+    "adapt": [
+      "Inflamed acne or rosacea in a flare: skip the area, or a very light touch only, with no friction",
+      "Anticoagulants (blood thinners): light pressure only, because the skin bruises easily",
+      "Diabetes or reduced sensation: light pressure, and ask her how it feels throughout the massage, because she may not feel pressure that is too firm",
+      "Pregnancy and breastfeeding: allowed, in the stricter column. Semi-reclined or lying on her side, and go around any area that is not comfortable for her"
+    ]
+  },
+  "adjust": {
+    "intro": "The massage itself is similar for everyone. What changes is how much you press, how much friction there is and for how long. Decide on the group by the [[Fitzpatrick scale]], the {{form:skin-assessment}} and what the client tells you. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Thin or sensitive skin or [[rosacea]], darker skin (Fitzpatrick IV–VI) prone to marks, anticoagulants, diabetes, mature thin skin, pregnancy and breastfeeding.",
+      "m": "Normal to combination skin, Fitzpatrick II–III, with no particular sensitivity.",
+      "r": "Thick, firm skin that has already had this massage with no unusual reaction."
+    },
+    "rows": [
+      [
+        "Pressure",
+        "Only touch and move the skin",
+        "Move the skin, without pressing on the muscle",
+        "Move the skin, without pressing on the muscle"
+      ],
+      [
+        "Pace",
+        "Very slow, with a short pause between movements",
+        "Slow and steady",
+        "Slow and steady"
+      ],
+      [
+        "Oil or cream",
+        "Very little, or none",
+        "A little",
+        "A little"
+      ],
+      [
+        "Duration",
+        "15–20 minutes",
+        "20–30 minutes",
+        "20–30 minutes"
+      ],
+      [
+        "Around the eyes",
+        "Only a stroke with the ring finger, away from the lashes",
+        "A stroke with the ring finger on the orbital bone",
+        "A stroke with the ring finger on the orbital bone"
+      ],
+      [
+        "Interval",
+        "Once every one to two weeks",
+        "Once a week, or within a treatment",
+        "Once a week, or within a treatment"
+      ]
+    ],
+    "why": "<b>Why:</b> in drainage, firm pressure adds no result. It only closes the lymph vessels and irritates the skin. Even in the less strict column the pressure stays light. What changes is the time and the pace."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask about swelling: since when, whether it is on both sides, whether it hurts. New swelling on one side is a reason to get it checked, not to massage it."
+      ],
+      [
+        "Before you start",
+        "Remove make-up. A client with contact lenses takes them out if you are working around the eyes."
+      ]
+    ],
+    "why": "<b>Why ask about the swelling:</b> morning puffiness that has gone by midday is fine for massage. New, painful or one-sided swelling can be an infection, an allergic reaction or a problem with a gland."
+  },
+  "equipment": [
+    "Gentle cleanser and pads",
+    "A little oil or a light massage cream, fragrance-free for sensitive skin",
+    "A towel over the shoulders and a hair band",
+    "A cool compress to finish"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. At a first treatment, complete the {{form:skin-assessment}}. Ask about blood clots, surgery, injections and swelling.",
+      "why": "<b>Why:</b> drainage has its own contraindications. A question about a blood clot or lymphoedema saves a massage that should not have happened.",
+      "check": "Nothing on the \"when not to treat\" list applies.",
+      "stop": "New swelling on one side, pain, or a history of a blood clot."
+    },
+    {
+      "title": "Cleansing and position",
+      "text": "Cleanse gently. The client lies on her back with her head slightly raised, and in pregnancy semi-reclined or on her side.",
+      "why": "<b>Why the head raised:</b> the fluid flows downwards more easily, and the position is more comfortable for someone who is puffy or pregnant.",
+      "check": "The client is comfortable and her neck is relaxed."
+    },
+    {
+      "title": "Opening at the neck",
+      "text": "Start at the neck and above the collarbone: light strokes from top to bottom on the side of the neck, at a slow pace. Only after that move up to the face. You know the full pathways from the foundations chapter (1.6).",
+      "why": "<b>Why the neck first:</b> the fluid from the face drains down through the neck. Open the way first, and only then send fluid into it.",
+      "check": "The movement moves the skin and does not slide over it.",
+      "stop": "The client feels dizzy or has pain in the neck: stop."
+    },
+    {
+      "title": "Jaw and chin",
+      "text": "From the chin along the jawline to below the ear, and from there down the neck. A soft palm, a slow movement, a short pause at the end of each movement.",
+      "why": "<b>Why a pause:</b> the slow pace is part of the technique. A fast movement turns drainage into an ordinary massage.",
+      "check": "The pace is even and the pressure does not change."
+    },
+    {
+      "title": "Cheeks and nose",
+      "text": "From the side of the nose outwards, along the cheekbone to in front of the ear, and from there down to the neck.",
+      "illustration": "face-passes.svg",
+      "why": "<b>Why from the centre outwards:</b> fluid in the face usually flows outwards and downwards, to the nodes in front of the ear and under the jaw.",
+      "check": "The skin moves with the fingers, with no redness.",
+      "stop": "The skin goes red: the pressure is too firm. Lighten it."
+    },
+    {
+      "title": "Around the eyes",
+      "text": "With the ring finger only, on the bone that surrounds the eye: from the inner corner under the eye outwards to the temple. Do not touch the eyelid and do not pull the skin.",
+      "why": "<b>Why the ring finger:</b> it is the weakest finger on the hand, and the skin here is the thinnest on the face.",
+      "check": "The eyelids do not move, and the client does not blink.",
+      "stop": "Discomfort in the eye or tears: leave the area."
+    },
+    {
+      "title": "Forehead",
+      "text": "From the middle of the forehead out to the sides, to the temples, and from there in front of the ear and down to the neck.",
+      "why": "<b>Why finish each area at the neck:</b> every movement on the face ends on the way out, so that the fluid is not left in the middle.",
+      "check": "The forehead is relaxed and the skin is not pulled."
+    },
+    {
+      "title": "Closing",
+      "text": "Repeat the neck strokes from the start, and place a cool compress on the face. Finish with moisturiser, and in the daytime with sunscreen too.",
+      "why": "<b>Why cool:</b> cold narrows small blood vessels and keeps the face less puffy for longer.",
+      "check": "The face looks less puffy and the client is relaxed."
+    }
+  ],
+  "after": {
+    "items": [
+      "Drink water and rest a little if she feels tired or heavy",
+      "If there is oil left on the skin, leave it to absorb and do not rub it",
+      "Sunscreen in the morning as usual",
+      "On the morning after a short night, a cold compress for a few minutes helps with puffiness"
+    ],
+    "why": "<b>Why:</b> the result of drainage is temporary. Water, sleep and cold at home make it last longer."
+  },
+  "doctor": "Refer her to a doctor if there is new swelling on one side of the face or neck, swelling that is painful or warm, or a lump you can feel in the neck. Also refer swelling around the eyes that does not go down during the day. In pregnancy: new or sudden swelling in the face or hands (to her midwife or maternity unit straight away). Emergency, call 999 at once: sudden swelling of the lips, tongue or throat, or swelling with shortness of breath.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Once a week during a period of puffiness, or as part of any facial. There is no need for a fixed series."
+      ],
+      [
+        "Records you must keep",
+        "Where the swelling was, how long the drainage lasted, and how the client felt. A before and after photo in the same lighting, only with written consent."
+      ]
+    ],
+    "why": "<b>Why record it:</b> swelling that keeps coming back in the same place, or gets worse, is a reason to send her to be checked. Without records you do not see it."
+  },
+  "tip": "The common mistake is to press. If you can feel the bone or the muscle under your fingers, you are pressing too hard. The aim is to move the skin, not to press on the face.",
+  "glossary": [
+    [
+      "lymphatic drainage",
+      "A very light, slow massage that moves the skin towards the lymph nodes, to help fluid leave the tissue."
+    ],
+    [
+      "lymph nodes",
+      "Small stations along the lymphatic system, in front of the ear, under the jaw and in the neck. The fluid from the face flows to them."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types by tone and by how the skin reacts to the sun. I is the fairest and burns quickly, VI is the darkest and tends to get marks after irritation."
+    ],
+    [
+      "rosacea",
+      "A chronic skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and friction."
+    ]
+  ],
+  "purpose": "To reduce puffiness and refresh the face with a light, slow touch, without irritating the skin.",
+  "sources": [
+    "Manual lymphatic drainage: definition and medical use after surgery (PMC12254744)",
+    "A research review of facial massage techniques: lymphatic drainage, lifting massage, and the difference between them (background research, no wording copied)",
+    "Massage structure in the protocols of professional skincare brands: duration, order and fitting it into waiting time (background research, no wording copied)",
+    "The foundations chapter of this book: the muscles of facial expression (1.5), drainage pathways (1.6), blood vessels and danger zones (1.7)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "20–30 minutes"
+    ],
+    [
+      "Depth",
+      "Touch on the skin only"
+    ],
+    [
+      "Skin types",
+      "All, including sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "As needed"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Pressing hard to \"get the fluid out\"",
+      "Very light pressure. Firm pressure closes the lymph vessels."
+    ],
+    [
+      "Starting on the face",
+      "Open the neck first, and only then move up to the face."
+    ],
+    [
+      "Working fast",
+      "A slow, steady pace, with a short pause at the end of each movement."
+    ],
+    [
+      "Massaging unexplained swelling",
+      "New swelling on one side: refer her to be checked, do not massage."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This is a very gentle massage, almost just a touch. If you would like firmer pressure, that is a different massage, and we will do it another time.\""
+    ],
+    [
+      "During",
+      "\"If anything is uncomfortable, especially near your eyes, tell me.\""
+    ],
+    [
+      "After",
+      "\"You will see the difference mainly today and tomorrow. Water, sleep and a cold compress in the morning help keep it.\""
+    ]
+  ]
+}

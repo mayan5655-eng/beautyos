@@ -1,0 +1,309 @@
+{
+  "id": "08-19-capsule-co2-gel",
+  "chapter": 8,
+  "chapterTitle": "Devices: hydrodermabrasion, microdermabrasion, ultrasonic and dermaplaning",
+  "number": "8.19",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Capsule and gel oxygenation (CO2)",
+  "subtitle": "Gentle exfoliation with a single-use capsule over a gel that bubbles: face, neck and hands, area by area. The skin comes out pink and radiant.",
+  "tags": [
+    "Depth: superficial",
+    "45–60 minutes",
+    "All skin tones",
+    "Every 1–2 weeks in a course"
+  ],
+  "purpose": "To give dull skin glow and freshness, with gentle exfoliation that also stimulates blood flow.",
+  "glance": [
+    [
+      "Time",
+      "45–60 minutes"
+    ],
+    [
+      "Depth",
+      "Superficial"
+    ],
+    [
+      "Skin types",
+      "Dull, sensitive too"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No, postpone"
+    ],
+    [
+      "Frequency",
+      "Every 1–2 weeks"
+    ],
+    [
+      "Level",
+      "Advanced, with training"
+    ]
+  ],
+  "what": {
+    "text": "You apply a special gel to the skin and move a handpiece with a single-use [[capsule]] over it. The material in the capsule reacts with the gel and creates bubbles of carbon dioxide (CO2), and at the same time it gently exfoliates the skin surface. The manufacturer calls this \"oxygenation from within\".",
+    "why": "<b>To be honest:</b> the skin turns pink and radiant because blood flow increases and the top layer is lightly exfoliated. There is little research on \"oxygenation\" of the skin, so talk to the client about glow and freshness, not about oxygen, and do not promise a result."
+  },
+  "suits": [
+    "Dull, tired skin",
+    "Sensitive skin (without rosacea) that wants gentle exfoliation",
+    "Dull neck and backs of the hands",
+    "Before an event (one to two days before)"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no device treatments. Postpone until after breastfeeding, and in the meantime offer a gentle classic facial (3.1)",
+      "Active acne, [[rosacea]], eczema, psoriasis or a rash in the area",
+      "Isotretinoin (e.g. Roaccutane) tablets for acne now or in the last six months: the skin is thin and injures easily",
+      "An active herpes sore (cold sore on the lip), an open wound, sunburn, a rash or an infection in the area",
+      "A mole or spot that has changed, bleeds or does not heal: do not touch it, and refer to a doctor",
+      "A fresh tan, or [[visible capillaries]] or prominent veins in the area",
+      "A tendency to [[keloids]], or very dry, fragile skin",
+      "Injections (botulinum toxin or fillers) in the area in the last two weeks, or laser or a deep peel with a doctor less than a month ago"
+    ],
+    "why": "<b>Why:</b> the capsule exfoliates and the gel stimulates blood flow. On inflamed, tanned or fragile skin this makes things worse. In pregnancy and breastfeeding the skin reacts more strongly and is prone to pigmentation, and under this book's rules there are no device treatments then.",
+    "adapt": [
+      "Blood-thinning medication or a clotting disorder: gentle pressure only, and record it",
+      "Recurrent herpes: advise her to talk to a doctor about prevention before a treatment around the mouth",
+      "Fillers, threads or fat grafting in the area: go around the area, and not within two weeks",
+      "Sensitive skin: low intensity, a light touch, and a short time on each area"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide which group the client belongs to by the [[Fitzpatrick scale]], the thickness of her skin, its sensitivity and what came up in the consultation. When in doubt, work in the stricter column. In every column, the exact device settings always follow the manufacturer's instructions and your training.",
+    "who": {
+      "s": "Thin or sensitive skin, Fitzpatrick IV–VI with marks, hands with prominent veins.",
+      "m": "Normal or combination skin.",
+      "r": "Thick skin that has had the treatment with no reaction."
+    },
+    "rows": [
+      [
+        "No retinol or acids beforehand",
+        "7 days",
+        "5 days",
+        "3 days"
+      ],
+      [
+        "Patch test for the gel",
+        "At the first treatment, 48 hours before",
+        "At the first treatment",
+        "At the first treatment"
+      ],
+      [
+        "Intensity",
+        "The manufacturer's lowest",
+        "The manufacturer's default for the area",
+        "Per the manufacturer"
+      ],
+      [
+        "Capsule pressure",
+        "A light touch",
+        "Light",
+        "Light to medium on the forehead and chin"
+      ],
+      [
+        "When to stop",
+        "First pink, or heat",
+        "Light pink",
+        "Light pink"
+      ],
+      [
+        "Interval in a course",
+        "2 weeks",
+        "1–2 weeks",
+        "1 week"
+      ],
+      [
+        "After",
+        "No heat for 48 hours. No retinol, acids or home exfoliation for 5 days",
+        "No retinol, acids or home exfoliation for 3–5 days",
+        "No retinol, acids or home exfoliation for 3 days"
+      ]
+    ],
+    "why": "<b>Why:</b> the capsule both exfoliates and warms the skin slightly. On thin or darker skin, friction and heat can leave redness or a mark ([[PIH]]). The manufacturer sets an intensity and a time for each area, and you work to them."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "No fresh tan and no waxing in the area in the week before. At the first treatment, a [[patch test]] for the gel (in the stricter column 48 hours before)."
+      ],
+      [
+        "Before every treatment",
+        "A new capsule in its packaging, gel within its expiry date, and the handpiece has been cleaned and has gone through [[disinfection]] following the manufacturer."
+      ]
+    ],
+    "why": "<b>Why:</b> tanned skin reacts more strongly and is prone to marks. A handpiece that has not been disinfected passes on bacteria."
+  },
+  "equipment": [
+    "Capsule and gel device with a clean handpiece",
+    "New single-use capsules, the manufacturer's gel for the face (and for the body if needed)",
+    "Cleanser, eye pads, sponges",
+    "Serum or moisturiser, SPF 50",
+    "Camera"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "devices"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and skin analysis",
+      "text": "The client fills in the {{form:general}} and the {{form:devices}}. You complete the {{form:skin-assessment}}, you go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}.",
+      "why": "<b>Why every time:</b> medication, pregnancy and recent treatments change from visit to visit. Most problems happen because nobody asked.",
+      "check": "The forms are complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the list applies, or the client is not sure whether she is pregnant: do not treat today."
+    },
+    {
+      "title": "Protection and cleansing",
+      "text": "Contact lenses out, jewellery and earrings off, hair tied back. Damp pads over the eyes. Remove make-up and cleanse twice.",
+      "illustration": "face-protect.svg",
+      "why": "<b>Why:</b> the eyes are the easiest area to injure in a device treatment. Jewellery gets in the way of movement, and with electrical devices it also conducts.",
+      "check": "The eyes are covered, and the skin is clean with no make-up."
+    },
+    {
+      "title": "Cleansing and drying",
+      "text": "Remove all make-up, cleanse and dry.",
+      "check": "The skin is clean and dry."
+    },
+    {
+      "title": "Gel and a new capsule",
+      "text": "Apply an even layer of the manufacturer's gel to the first area. Fit a new [[capsule]] to the handpiece.",
+      "why": "<b>Why new:</b> the capsule is single-use. The exfoliating material in it is used up after one client, and it has touched her skin.",
+      "check": "The gel covers the area, and the capsule is firmly fitted."
+    },
+    {
+      "title": "Test on a small area",
+      "text": "Apply a little gel near the jawline or by the ear, and go over it with the capsule on the manufacturer's gentlest setting. Wait a moment and look.",
+      "why": "<b>Why:</b> this shows you how this skin reacts today, before you go over the whole face. \"Start low\" is a rule with every device.",
+      "check": "Light pink at most.",
+      "stop": "Red streaks, pinpoint bleeding, burning or pain: stop, and do not carry on with the same device today."
+    },
+    {
+      "title": "Working area by area",
+      "text": "The order of the areas: face, then neck, then the backs of the hands. In each area, intensity and time follow the manufacturer's default for that area. Circular or straight movements with light pressure, over the whole area. You can pause briefly on a particular spot, no longer. Keep away from the eyes and mouth. Do not treat the thyroid gland (the centre of the front of the neck), the breasts, under the eyebrow or the eyelids.",
+      "illustration": "face-passes.svg",
+      "why": "<b>Why area by area:</b> the gel reacts with the capsule and starts to bubble. If you spread it over the whole face in advance, it dries before you reach the end.",
+      "check": "The gel is bubbling, and the client feels a light tingling and warmth.",
+      "stop": "Strong heat, burning or redness in patches: move to the next area or lower the intensity."
+    },
+    {
+      "title": "Check sensation out loud",
+      "text": "Every minute or two, ask how it feels, on the 0–10 sensation scale (1.2).",
+      "why": "<b>Why out loud:</b> the bubbling gel hides redness. What the client feels is the quickest measure.",
+      "check": "Up to 4 on the scale.",
+      "stop": "5 or more: stop in that area."
+    },
+    {
+      "title": "Removal",
+      "text": "Remove the remaining gel with lukewarm water and sponges, and take an \"after\" photo if needed.",
+      "check": "No gel is left."
+    },
+    {
+      "title": "Finish and protection",
+      "text": "Hydrating serum, followed by a calming moisturiser and SPF 50. The client does not leave the salon without protection.",
+      "why": "<b>Why in winter too:</b> after exfoliation the protective layer is thinner, and sun in the first few days raises the risk of pigmentation.",
+      "check": "The skin is calm, pink at most, and protected. The client knows what to do at home."
+    },
+    {
+      "title": "Cleaning the device and records",
+      "text": "Throw away the capsule. Clean the handpiece and put it through [[disinfection]] following the manufacturer. Record in the client file: the device and tip, the settings you chose, the areas, the number of passes and how the skin reacted.",
+      "why": "<b>Why:</b> anything that touched one client's skin does not pass to the next without cleaning, disinfection or sterilisation according to the type of instrument. The records are the starting point for the next treatment.",
+      "check": "Single-use items are in the bin, reusable parts have been cleaned, and the file is up to date."
+    }
+  ],
+  "mistakes": [
+    [
+      "Treating over the thyroid gland",
+      "The centre of the front of the neck is not treated."
+    ],
+    [
+      "Using the same capsule for another client",
+      "One capsule for one client."
+    ],
+    [
+      "Promising oxygen",
+      "Describe the feeling of fresh skin, with no promises."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"You will feel small, tickly bubbles, and warmth. That is the gel reacting.\""
+    ],
+    [
+      "During",
+      "\"From 0 to 10, how is the heat?\""
+    ],
+    [
+      "After",
+      "\"Your skin is pink and radiant. Sunscreen, and no retinol or acids for three to five days.\""
+    ]
+  ],
+  "after": {
+    "items": [
+      "24 hours: no heavy make-up, sauna, swimming pool or hard exercise",
+      "3–5 days: no retinol, acids or home exfoliation",
+      "SPF 50 every day, and every two hours outdoors",
+      "A simple moisturiser twice a day"
+    ],
+    "why": "<b>What to expect:</b> light pinkness that fades within a few hours, and sometimes a feeling of tightness for up to three days. Peeling should not appear. If there is peeling, the treatment was too strong, and next time you lower the intensity."
+  },
+  "doctor": "Bruising, blisters, open sores, redness or swelling that does not go down after 48–72 hours, a new dark mark in the weeks after, or signs of infection (local heat, pus, pain that is getting worse): record it, photograph it and refer to a doctor.",
+  "series": {
+    "cards": [
+      [
+        "Course",
+        "A treatment every 1–2 weeks, following the column, a course of 4–6, then maintenance. Manufacturers do not publish an interval, and this is the accepted standard in salons."
+      ],
+      [
+        "Step up slowly",
+        "Change one thing: more time on an area, or more intensity, following the manufacturer's instructions and your training."
+      ]
+    ],
+    "why": "<b>Records you must keep at every treatment:</b> the device, the tip or solutions, the settings you chose following the manufacturer, the number of passes and how the skin reacted."
+  },
+  "tip": "Work with a timer for each area, following the manufacturer's default. Without a timer, the face gets everything and the neck and hands get whatever is left.",
+  "glossary": [
+    [
+      "capsule",
+      "A single-use head containing an exfoliating material, which reacts with the special gel and creates bubbles of carbon dioxide (CO2) on the skin."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. The skin reacts strongly to heat, rubbing and suction."
+    ],
+    [
+      "visible capillaries",
+      "Small, dilated blood vessels that show through the skin as fine red lines. Suction, heat and rubbing make them worse."
+    ],
+    [
+      "keloids",
+      "Scars that keep growing and are raised above the skin. A client who is prone to them must be careful of any injury to the skin."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin, and it can last for months."
+    ],
+    [
+      "disinfection",
+      "Killing most of the bacteria on an instrument with a suitable product or with heat. Suitable for instruments that touch intact skin."
+    ],
+    [
+      "patch test",
+      "Applying a little of the product to a small, hidden area (behind the ear or near the jawline) and checking after 48 hours (or the manufacturer's time, if longer) that there is no redness, itching or swelling."
+    ]
+  ],
+  "sources": [
+    "User guide from a manufacturer (Israel) for a capsule and gel device with an ultrasound head: order of stages, areas not to treat and contraindications",
+    "Ministry of Health uniform specification for cosmetic treatment businesses (Israel, 2021): disinfection, sterilisation, single-use items and products",
+    "General device safety template from manufacturers' public instructions for use (background research, no wording copied)"
+  ],
+  "reviewed": null
+}

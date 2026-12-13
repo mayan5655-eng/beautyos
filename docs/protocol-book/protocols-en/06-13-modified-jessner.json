@@ -1,0 +1,355 @@
+{
+  "id": "06-13-modified-jessner",
+  "chapter": 6,
+  "chapterTitle": "Chemical peels",
+  "number": "6.13",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Layered multi-acid peel, without resorcinol",
+  "subtitle": "A ready-made blend of several acids applied in layers, for texture and acne. No resorcinol, and you stop at even redness, never at whitening.",
+  "tags": [
+    "Depth: very superficial",
+    "45–60 minutes",
+    "All skin tones, with caution",
+    "Course: 3–5 treatments"
+  ],
+  "what": {
+    "text": "A [[layered multi-acid peel]] is a ready-made blend of acids, without [[resorcinol]]. In its place there is usually [[citric acid]] or several fruit acids, together with lactic acid and salicylic acid. Each layer deepens the exfoliation a little.",
+    "why": "<b>Why no resorcinol:</b> it causes allergies and raises concerns about toxicity. <b>Why only as a ready-made product:</b> the blend contains salicylic acid, and its concentration in the final product decides whether it is a cosmetic. A peel that reaches whitening is a medical treatment and does not belong in the salon."
+  },
+  "suits": [
+    "Uneven texture and visible pores",
+    "Acne with blackheads and oily skin",
+    "First signs of sun damage in the texture",
+    "A client who has already had a single-acid peel with no reaction, and is ready for the next stage"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no peel. Offer a gentle classic facial until breastfeeding has finished",
+      "Allergy to aspirin or salicylates: this is the same chemical family as salicylic acid",
+      "Her first peel ever: start with a single acid (protocol 6.1 or 6.7)",
+      "Isotretinoin tablets for acne in the last six months. They thin the skin a great deal",
+      "An active herpes sore (cold sore on the lip): do not treat until it has fully healed. If the client gets recurring cold sores, suggest she asks a doctor about prevention before a peel around the mouth, because the peel can trigger an outbreak",
+      "Open wounds, sunburn, inflammation or infection in the area (fungal infection, impetigo, warts)",
+      "Active eczema, psoriasis or dermatitis in the area",
+      "Waxing in the area in the last week, injections in the last week, or laser, a peel or microdermabrasion in the last two weeks",
+      "Vitamin A creams (retinol or a prescription cream) in the last week, and on darker skin in the last two weeks. They already exfoliate the skin by themselves",
+      "Skin that is tanned right now, or a sunny holiday in the next two weeks",
+      "A tendency to raised scars ([[keloids]])"
+    ],
+    "why": "<b>Why:</b> several acids together work more strongly than each one alone. On skin that has never met an acid, or on irritated skin, the second layer can already be too much."
+  },
+  "adjust": {
+    "intro": "In a layered peel, the number of layers is the main control. Decide the group by the [[Fitzpatrick scale]] and the client's peel history. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Fitzpatrick IV–VI, thin or sensitive skin, a tendency to marks.",
+      "m": "Fitzpatrick I–III, normal or oily skin, has had an acid peel with no reaction.",
+      "r": "Thick, oily skin, Fitzpatrick I–III, has already had a multi-acid peel."
+    },
+    "rows": [
+      [
+        "Home preparation beforehand",
+        "4 weeks",
+        "2–3 weeks",
+        "2 weeks"
+      ],
+      [
+        "Patch test",
+        "Always, 48 hours before, behind the ear",
+        "At the first treatment",
+        "With every new product"
+      ],
+      [
+        "Stopping retinol beforehand",
+        "14 days",
+        "7 days",
+        "7 days"
+      ],
+      [
+        "First treatment",
+        "One layer",
+        "One layer",
+        "One layer"
+      ],
+      [
+        "Layers later on",
+        "One",
+        "Up to 2",
+        "Up to the manufacturer's maximum number"
+      ],
+      [
+        "Wait between layers",
+        "Per the manufacturer, and check before every layer",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Neck",
+        "No",
+        "One layer",
+        "One layer"
+      ],
+      [
+        "Endpoint",
+        "The manufacturer's time or the first pink, whichever comes first",
+        "Even pink",
+        "Even pink"
+      ],
+      [
+        "Interval",
+        "3–4 weeks",
+        "2–3 weeks",
+        "2 weeks"
+      ],
+      [
+        "Season",
+        "Autumn and winter only",
+        "Autumn and winter",
+        "Autumn and winter preferred"
+      ]
+    ],
+    "why": "<b>Why check before every layer:</b> each layer adds depth. If there is even pink after the first layer, do not add a second, even if it was \"planned\". On the neck the skin is thin and scars easily, so never more than one layer."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the treatment",
+        "SPF 50 every morning and a gentle home acid ([[preparation (priming)]]). No waxing, grains or devices on the face in the last two weeks."
+      ],
+      [
+        "48 hours before",
+        "A [[patch test]] behind the ear, at the first treatment."
+      ]
+    ],
+    "why": "<b>Why behind the ear:</b> a blend of several acids can trigger an allergy. The skin there is thin and hidden, and a reaction shows up easily."
+  },
+  "equipment": [
+    "Ready-to-use multi-acid product without resorcinol, within the limits allowed in cosmetics (according to the manufacturer's instructions)",
+    "Cleanser, a degreasing product, petroleum jelly, eye pads",
+    "Gauze or a brush, timer, hand fan",
+    "Neutralising solution if the manufacturer says so, gentle cleanser, cold compresses",
+    "Calming cream, SPF 50, a record form with a column for each layer"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "photo-consent"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and photos",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Ask about aspirin, pregnancy, and every previous peel: which one, when, and how the skin reacted. Take a \"before\" photo in the same lighting at every treatment (with the {{form:photo-consent}}).",
+      "check": "The form is complete and signed, nothing on the \"when not to treat\" list applies, and the \"before\" photo has been taken. You know which peel she had before and how the skin reacted.",
+      "stop": "Sensitive to aspirin, pregnant or breastfeeding, or this is her first peel ever: do not do this peel."
+    },
+    {
+      "title": "Cleansing and degreasing",
+      "text": "Cleanse twice, degrease thoroughly and dry completely.",
+      "check": "The skin is clean, oil-free and completely dry."
+    },
+    {
+      "title": "Protection",
+      "text": "Petroleum jelly on the sides of the nose, the corners of the mouth, the inner corners of the eyes and the lip line. Damp pads over the eyes.",
+      "illustration": "face-protect.svg",
+      "check": "Petroleum jelly on the sides of the nose, the corners of the mouth, the corners of the eyes and the lip line, and pads over the eyes."
+    },
+    {
+      "title": "First layer",
+      "text": "A thin, even layer: forehead, nose and chin, cheeks. Timer.",
+      "illustration": "face-order.svg",
+      "check": "A thin, even layer, in order, and the timer is running."
+    },
+    {
+      "title": "Checking before every extra layer",
+      "text": "Wait for the manufacturer's time and look: if the skin is evenly pink, stop here. If there is no change and the stinging is low, and only if the column allows it, apply another layer.",
+      "illustration": "endpoint-scale.html",
+      "why": "<b>Rule:</b> the target is a gentle, even redness ([[redness (erythema)]]). Any white spot ([[whitening (frost)]]) means you have already passed the limit: stop and rinse at once. If the client reports ringing in the ears, nausea, dizziness or fast breathing ([[salicylism]]): stop, rinse at once and get medical help.",
+      "check": "Before every layer: is the skin already evenly pink, and what does the column allow.",
+      "stop": "A white spot, stinging at 7 or above, ringing in the ears, nausea, dizziness or fast breathing: stop and rinse at once, and with symptoms in the body get medical help. Even pink: do not add a layer."
+    },
+    {
+      "title": "Removal",
+      "text": "Remove according to the manufacturer: neutralise, or rinse with cool water and a gentle cleanser, until there is no stinging.",
+      "check": "No stinging after rinsing."
+    },
+    {
+      "title": "Calming and protection",
+      "text": "A cold compress, calming cream and SPF 50. Record how many layers went on and what you saw after each one.",
+      "check": "The skin is calm, SPF 50 is on, and you have recorded how many layers and what you saw after each one."
+    }
+  ],
+  "after": {
+    "items": [
+      "48 hours: no sauna, strenuous exercise, hot water or swimming pool",
+      "Slight peeling is expected: moisturiser, no picking",
+      "No acids, retinol, waxing or home exfoliation until the peeling has finished, and for at least 7 days",
+      "2–3 weeks: avoid the sun, SPF 50 every two hours outdoors"
+    ],
+    "why": "<b>What to expect:</b> tightness on the first day, and fine peeling for 2–4 days. The skin usually feels smoother in the days after."
+  },
+  "doctor": "Ringing in the ears, nausea or dizziness (at once), blisters, crusting, a white area that stays, redness that has not passed within 48 hours, or a dark mark that keeps getting stronger. Record it, photograph it and refer to a dermatologist.",
+  "series": {
+    "cards": [
+      [
+        "3–5 treatments",
+        "One every 2–3 weeks, then maintenance every 2–3 months"
+      ],
+      [
+        "Step up slowly",
+        "One extra layer at a time, only after a calm treatment"
+      ]
+    ],
+    "why": "<b>Records you must keep:</b> product name, number of layers, time between layers, what you saw after each layer, and peeling in the days after."
+  },
+  "tip": "UK prerequisites: England plans to bring this peel into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Before you offer it, see Working in England (1.23) at the front of the book. UK note: UK cosmetics may contain no more than 2% salicylic acid (most products). A modified Jessner blend has about 14% salicylic acid, so it is not a compliant UK cosmetic: in the UK, swap it for a layered peel without BHA, and check that the product's UK safety report covers professional use. Layering can also take a peel deeper. In England, a peel that reaches the dermis is on the proposed prescriber-only list (consultation closes 13 January 2027). In a layered peel, the most professional decision is not to apply the second layer. If the first has already given even pink, the second only adds risk.",
+  "glossary": [
+    [
+      "layered multi-acid peel",
+      "A ready-made blend of several acids applied in layers, without resorcinol. In beauty therapy only as a ready-made product, up to redness and never up to whitening."
+    ],
+    [
+      "resorcinol",
+      "An ingredient that used to be in some peel blends. It causes allergies and raises concerns about toxicity, so it is not used in the salon."
+    ],
+    [
+      "citric acid",
+      "An AHA from citrus fruit. In blends it balances the acidity and acts as an antioxidant."
+    ],
+    [
+      "keloids",
+      "Scars that keep growing and stand up above the skin. Anyone prone to them needs to be careful about any injury to the skin."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "preparation (priming)",
+      "A home routine for a few weeks before the treatment that gets the skin ready for acid and lowers the risk of pigmentation marks."
+    ],
+    [
+      "patch test",
+      "Applying a little of the product to a small spot, usually near the jawline or behind the ear, and checking after 48 hours (or the manufacturer's time, if longer) that there is no redness, itching or swelling."
+    ],
+    [
+      "redness (erythema)",
+      "The pink or red that appears on the skin during a peel. A gentle, even pink is a normal sign to stop."
+    ],
+    [
+      "whitening (frost)",
+      "Whitening of the skin during a peel, a sign that the acid has gone too deep. In beauty therapy it is never the target: if you see white, stop and rinse."
+    ],
+    [
+      "salicylism",
+      "A body reaction to salicylic acid absorbed from too large an area: ringing in the ears, nausea, dizziness, fast breathing. Stop, rinse and get medical help."
+    ],
+    [
+      "SPF 50",
+      "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "A strong acne medicine taken as tablets. It thins the skin, so no peels for six months after it."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Pascua 2025, Dermatología Cosmética, Médica y Quirúrgica: peeling review (modified Jessner)",
+      "url": "https://www.medigraphic.com/pdfs/derma/cd-2025/cd251b.pdf"
+    },
+    {
+      "title": "Castillo & Keri 2018, Chemical peels in the treatment of acne (PMC6053170)",
+      "url": "https://europepmc.org/article/PMC/PMC6053170"
+    },
+    {
+      "title": "Truchuelo et al. 2017, Chemical peeling: a useful tool (Actas Dermo-Sifiliográficas)",
+      "url": "https://www.actasdermo.org/es-chemical-peeling-a-useful-tool-articulo-S1578219017300513"
+    },
+    {
+      "title": "Surgical & Cosmetic Dermatology 2013, chemical peels review (PT)",
+      "url": "https://docs.bvsalud.org/biblioref/2016/10/2286/2013_58.pdf"
+    },
+    {
+      "title": "IADVL, Standard guidelines of care for chemical peels",
+      "url": "https://ijdvl.com/standard-guidelines-of-care-for-chemical-peels/"
+    },
+    {
+      "title": "mesoestetic, mesopeel professional catalogue (layers, sessions, maintenance)",
+      "url": "https://cdn.shopify.com/s/files/1/1047/2716/files/KFPPEL0010_catalogo_mesopeel_PROF_EN_AF-compressed.pdf"
+    },
+    {
+      "title": "Stiftung Warentest, Peelings: too much acid irritates the skin",
+      "url": "https://www.test.de/Peelings-Zu-viel-Saeure-kann-die-Haut-reizen-5917226-0/"
+    },
+    {
+      "title": "Dermalogica, Pro Power Peel training manual (contraindications, patch test, layers on neck and chest)",
+      "url": "https://education.dermalogica.co.uk/Content/docs/uk_pProPowerPeelTrainingManualp-07-01-2019.pdf"
+    }
+  ],
+  "purpose": "To improve texture, pores and acne with a blend of several acids applied in layers, stopping at even redness.",
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "45–60 minutes"
+    ],
+    [
+      "Depth",
+      "Very superficial"
+    ],
+    [
+      "Skin types",
+      "All skin tones, with caution"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No peel"
+    ],
+    [
+      "Frequency",
+      "Every 2–3 weeks, 3–5 treatments"
+    ],
+    [
+      "Level",
+      "Experienced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Carrying on until whitening",
+      "The target is a gentle, even pink. A white spot means you have passed the limit."
+    ],
+    [
+      "Adding a layer without checking",
+      "Check the skin before every extra layer, and only if the column allows it."
+    ],
+    [
+      "Doing it as a first peel",
+      "Start with a single acid (protocol 6.1 or 6.7)."
+    ],
+    [
+      "Adding more than one layer per treatment in the course",
+      "Add one layer at a time, only after a calm treatment."
+    ],
+    [
+      "Not recording the layers",
+      "Record how many layers went on and what you saw after each one."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"This is a peel with several acids in layers. After each layer I check your skin and decide whether to carry on.\""
+    ],
+    [
+      "During",
+      "\"I am waiting and checking before the next layer. If you feel sick or hear ringing in your ears, tell me straight away.\""
+    ],
+    [
+      "After",
+      "\"Tomorrow your skin will feel tight, and then there will be fine peeling for a few days. Do not pick, use moisturiser, and SPF 50 every two hours outdoors.\""
+    ]
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "id": "21-10-body-lymphatic-drainage",
+  "chapter": 21,
+  "chapterTitle": "Body: exfoliation, wraps, back treatments and body acne",
+  "number": "21.10",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Body lymphatic drainage massage",
+  "subtitle": "A slow, very light [[lymphatic drainage]] massage for the body, for a puffy feeling and heavy legs. Before every treatment, go through the exclusion list: heart, kidneys and blood clots.",
+  "tags": [
+    "Depth: skin surface, very light pressure",
+    "60 minutes",
+    "All skin types",
+    "A course, once a week"
+  ],
+  "what": {
+    "text": "Very light, slow strokes that gently stretch the skin in the direction of the [[lymph nodes]]. Start by opening the nodes in the neck, the armpit and the groin, then work from the limbs towards the nodes. This is a cosmetic massage for comfort and a feeling of lightness.",
+    "why": "<b>Why it works:</b> lymph flows in fine vessels just under the skin. Light, rhythmic pressure helps it flow, and firm pressure closes these vessels. That is why the pressure is very light. Swelling from a medical condition, such as [[lymphoedema]], needs medical treatment and is not part of this protocol."
+  },
+  "suits": [
+    "Heavy legs at the end of the day or after a flight",
+    "Mild puffiness before a period",
+    "A client who wants a calm, gentle massage",
+    "Sensitive skin: the pressure is very light"
+  ],
+  "contra": {
+    "items": [
+      "A suspected blood clot ([[DVT (deep vein thrombosis)]]): a swollen, hot, painful calf. Do not touch, and send her for an urgent GP appointment or to NHS 111 the same day",
+      "A temperature, an acute illness or a skin infection on the area",
+      "Heart failure or kidney failure",
+      "Active cancer, or chemotherapy or radiotherapy now",
+      "An inflamed vein (a vein that is red, hot and painful along its length)",
+      "High blood pressure that is not controlled",
+      "[[lymphoedema]], or an arm or leg after lymph nodes were removed in cancer surgery: refer her to her GP or the lymphoedema service that treats her",
+      "Sudden swelling, swelling in one leg, or swelling that keeps a dent when pressed: refer her to her GP",
+      "[[lipoedema]]: refer her to her GP for a diagnosis",
+      "Drainage after plastic surgery: only as in 21.11"
+    ],
+    "why": "<b>Why:</b> drainage moves fluid towards the heart and kidneys. With a weak heart or kidneys that is a strain. With a blood clot it can move the clot. Sudden swelling, or swelling on one side, is a sign of something medical.",
+    "adapt": [
+      "Pregnancy and breastfeeding: only after a conversation. In pregnancy the [[side-lying position]], no abdomen and no deep work on the calves. Sudden swelling in pregnancy: send her to her midwife or maternity unit straight away",
+      "Low blood pressure: get up very slowly at the end",
+      "Varicose veins: a very light stroke over them, with no pressure"
+    ]
+  },
+  "adjust": {
+    "intro": "The pressure is light in every column. The difference is in the time, the areas and the position. Decide by the {{form:body}}. When in doubt, the stricter column.",
+    "who": {
+      "s": "Pregnancy, varicose veins, low blood pressure, an older client, a first treatment.",
+      "m": "A healthy client with a feeling of heaviness.",
+      "r": "A client who has already had a course with no reaction."
+    },
+    "rows": [
+      [
+        "Pressure",
+        "Very light, only stretching the skin",
+        "Very light",
+        "Very light"
+      ],
+      [
+        "Duration",
+        "30–45 minutes",
+        "45–60 minutes",
+        "60 minutes"
+      ],
+      [
+        "Areas",
+        "Legs and arms, no abdomen",
+        "Legs, arms and abdomen",
+        "The whole body"
+      ],
+      [
+        "Position",
+        "On her side, or on her back with the legs slightly raised. In pregnancy, on her side only",
+        "On her back, legs slightly raised",
+        "Back and front"
+      ],
+      [
+        "Getting up",
+        "In stages, with a long sit",
+        "Slowly",
+        "Slowly"
+      ],
+      [
+        "Interval",
+        "Once a week",
+        "Once a week",
+        "Once or twice a week"
+      ]
+    ],
+    "why": "<b>Why the pressure does not change:</b> in drainage, firm pressure does not help more, and even stops the flow. What changes between the columns is how much load you put on the body."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask about heart, kidneys, blood clots, cancer, surgery and pregnancy. Drink water beforehand."
+      ],
+      [
+        "The room",
+        "Warm, a pillow to raise the legs, a small amount of oil or cream."
+      ]
+    ],
+    "why": "<b>Why a little oil:</b> in drainage your hands need to hold the skin and stretch it, not glide over it."
+  },
+  "equipment": [
+    "A little oil or cream, or none at all",
+    "A disposable sheet and disposable briefs, towels",
+    "Pillows to raise the legs and for lying on her side",
+    "A glass of water"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "body",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and forms",
+      "text": "The client fills in the {{form:general}} and the {{form:body}}, and signs the {{form:treatment-consent}}. Go through every line of the \"when not to treat\" list together. Ask directly about heart, kidneys, blood clots and cancer.",
+      "why": "<b>Why every time:</b> medicines, blood pressure, pregnancy and the state of the skin change from one visit to the next. The answers here decide whether you treat and in which column.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the \"when not to treat\" list applies, or the client is not sure and does not want to answer: do not treat today."
+    },
+    {
+      "title": "Checking the legs",
+      "text": "Compare the two legs: size, colour, warmth. Press gently on the ankle and look whether a dent stays.",
+      "why": "<b>Why:</b> swelling on one side, heat or a dent that stays are medical signs. They do not show on the form, only to your eye and your hand.",
+      "check": "The legs look alike, with no heat and no dent that stays.",
+      "stop": "One leg swollen, hot or painful: do not treat, and send her for an urgent GP appointment or to NHS 111 the same day. A dent that stays: do not treat, and refer her to her GP."
+    },
+    {
+      "title": "Opening the neck",
+      "text": "Very light strokes above the collarbone and along the neck, downwards, a few times.",
+      "why": "<b>Why start at the neck:</b> that is where the lymph from the whole body returns to the bloodstream. You open the end before the beginning.",
+      "check": "The client is relaxed.",
+      "stop": "Dizziness: stop and wait."
+    },
+    {
+      "title": "Abdomen and groin",
+      "text": "Light strokes at the groin, then slow belly breaths with your hand resting on her. In the stricter column, skip the abdomen.",
+      "why": "<b>Why:</b> the nodes in the groin receive the lymph from the legs. Deep breathing moves lymph in the abdomen.",
+      "check": "The breathing is slow and deep.",
+      "stop": "Pain in the abdomen: skip it."
+    },
+    {
+      "title": "Legs",
+      "text": "First from the thigh upwards, and only then from the knee and the ankle. Each movement is slow, stretches the skin towards the groin and releases.",
+      "why": "<b>Why from the top:</b> you clear the part nearest the nodes first, and then the fluid from the far part has somewhere to go.",
+      "check": "The skin is not red, because the pressure is light.",
+      "stop": "The skin goes red: the pressure is too firm. Lighten it."
+    },
+    {
+      "title": "Arms",
+      "text": "Open at the armpit. Then the upper arm first, and only then from the elbow and the hand. Each movement stretches the skin towards the armpit and releases.",
+      "why": "<b>Why:</b> the nodes in the armpit receive the lymph from the arm and the upper chest.",
+      "check": "The client is at ease."
+    },
+    {
+      "title": "Getting up",
+      "text": "The client sits up slowly, stays sitting for a minute and drinks water.",
+      "why": "<b>Why:</b> after lying with the legs raised, blood pressure drops, and getting up quickly can make her fall.",
+      "check": "The client is steady and feels well."
+    }
+  ],
+  "after": {
+    "items": [
+      "Drink water",
+      "She may need to pass urine more than usual that day",
+      "A gentle walk is better than sitting for a long time",
+      "At home: put her legs up at the end of the day"
+    ],
+    "why": "<b>Why:</b> the calf muscle, when walking, is the pump of the leg. Raising the legs helps fluid return."
+  },
+  "doctor": "Urgent: one swollen, hot, painful leg needs an urgent GP appointment or NHS 111 the same day. Shortness of breath or chest pain: call 999. Refer her to her GP for: swelling that is getting worse, that keeps a dent, or that does not go down after rest. Swelling of an arm or leg after cancer surgery: to her GP or the lymphoedema service that treats her.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "A course of 4–6 treatments, once a week, then as needed."
+      ],
+      [
+        "Records you must keep",
+        "Her answers to the list, the state of the legs beforehand (one side or both, heat, dent), areas and reaction."
+      ]
+    ],
+    "why": "<b>Why record the legs:</b> if the swelling changes from visit to visit, the records show it, and you know when to refer."
+  },
+  "tip": "Check both legs at every treatment, even with a regular client. It takes a minute, and it is the moment you catch a clot or swelling that does not belong in the salon.",
+  "glossary": [
+    [
+      "lymphatic drainage",
+      "A very light, slow massage that helps the fluid between the cells (lymph) flow towards the lymph nodes."
+    ],
+    [
+      "lymph nodes",
+      "Small filtering stations for lymph fluid. On the body they are grouped in the armpit, the groin, behind the knee and in the neck."
+    ],
+    [
+      "lymphoedema",
+      "Long-term swelling of an arm or leg when the lymphatic system is damaged, for example after lymph nodes are removed in surgery. It needs medical treatment from a specialist lymphoedema service."
+    ],
+    [
+      "lipoedema",
+      "A condition in which fat builds up symmetrically in the legs and sometimes the arms, with tenderness to touch and a tendency to bruise. It is not cellulite, and it needs a diagnosis from a doctor."
+    ],
+    [
+      "DVT (deep vein thrombosis)",
+      "A blood clot in a deep vein, usually in the leg. Signs: a swollen, painful, warm calf, usually in one leg. Massage can move it, so do not treat, and send her for an urgent GP appointment or to NHS 111 the same day. Breathlessness or chest pain: call 999."
+    ],
+    [
+      "side-lying position",
+      "A position with a pillow between the knees, a pillow under the bump and a pillow under the head. This keeps pressure off the abdomen and the large blood vessels."
+    ]
+  ],
+  "purpose": "To ease a puffy feeling and heavy legs with a gentle drainage massage, only when there is no medical cause for the swelling.",
+  "sources": [
+    "List of contraindications to massage: blood clot, temperature, heart and kidney failure, active cancer (accepted massage literature, not verified in a primary source)",
+    "Research abstract: treating lymphoedema is medical treatment (PMC13486885)",
+    "Research abstract: manual lymphatic drainage reduced swelling after cosmetic surgery in small studies (PMC13641654)",
+    "A case report on massage in pregnancy: a 5 times higher risk of a blood clot, lying on the side, no deep work on the calves (PMC13537309)"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "60 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface, very light pressure"
+    ],
+    [
+      "Skin types",
+      "All, including sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Only after a conversation, on her side"
+    ],
+    [
+      "Frequency",
+      "A course, once a week"
+    ],
+    [
+      "Level",
+      "Experienced, with training in drainage"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Pressing hard to push fluid out",
+      "Very light pressure, only stretching the skin."
+    ],
+    [
+      "Skipping the comparison of the legs",
+      "Check at every treatment, even with a regular client."
+    ],
+    [
+      "Treating a swollen arm after cancer surgery",
+      "Refer her to her GP or her lymphoedema service."
+    ],
+    [
+      "Starting at the foot",
+      "Open the neck and the groin first."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"The pressure will be really light, almost a stroke. That is how it works. I will check both your legs first.\""
+    ],
+    [
+      "During",
+      "\"If you fall asleep, that is perfect.\""
+    ],
+    [
+      "After",
+      "\"Sit for a moment, have a drink, and then a gentle walk. This evening, put your legs up.\""
+    ]
+  ]
+}

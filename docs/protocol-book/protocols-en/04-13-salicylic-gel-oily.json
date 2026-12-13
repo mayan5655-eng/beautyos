@@ -1,0 +1,278 @@
+{
+  "id": "04-13-salicylic-gel-oily",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.13",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Salicylic gel for oily skin (not a peel)",
+  "subtitle": "A facial for oily skin with mild acne, in which cosmetic salicylic acid goes on as a thin layer of gel that stays on the skin. This is not a chemical peel: no neutralising, no peeling and no aim of redness.",
+  "tags": [
+    "Depth: skin surface only",
+    "50 minutes",
+    "Oily and combination skin",
+    "Every 3–4 weeks"
+  ],
+  "purpose": "To clear the pores from the inside and calm mild spots, gently enough for a routine treatment.",
+  "glance": [
+    [
+      "Time",
+      "50 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Oily and combination, not sensitive"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No. Postpone"
+    ],
+    [
+      "Frequency",
+      "Every 3–4 weeks"
+    ],
+    [
+      "Level",
+      "Intermediate"
+    ]
+  ],
+  "what": {
+    "text": "The key point about [[salicylic acid]] ([[BHA]]) is that it dissolves in oil, so it gets inside the pore and loosens the blockage from within. It also calms inflammation. Here you use it at a low cosmetic strength (in the UK, cosmetic face products may contain no more than 2%), in a gel that stays on the skin, as part of a facial. This is different from a salicylic peel (6.9, 6.42): no layers, no contact time and no aim of peeling.",
+    "why": "<b>Why a gel that stays on:</b> at a low strength the acid works slowly and gently, over hours. The skin gets the benefit of BHA without the redness and peeling of a peel, and it can be built into a routine treatment."
+  },
+  "suits": [
+    "Oily skin with blocked pores and mild spots",
+    "Combination skin with an oily T-zone",
+    "A client who wants the result of BHA without days of peeling",
+    "Men with oily skin and a blocked beard area (shave at least 24 hours before)"
+  ],
+  "contra": {
+    "items": [
+      "Pregnancy and breastfeeding: no salicylic acid. Postpone and offer a gentle classic facial (3.1)",
+      "Allergy to aspirin or salicylates: the same chemical family",
+      "Isotretinoin tablets for acne now or in the last six months, or a prescription acne cream or gel: no",
+      "Deep lumps or scarring: refer to a dermatologist",
+      "An active herpes sore, open wound, sunburn or infection: postpone"
+    ],
+    "why": "<b>Why pregnancy:</b> salicylic acid is absorbed through the skin. In pregnancy and breastfeeding the book does not use it at any strength or on any area, not even as a spot treatment. An aspirin allergy can also show up on the skin.",
+    "adapt": [
+      "Facial waxing: not in the same week",
+      "Darker skin (Fitzpatrick IV–VI): the stricter column",
+      "Under 18: with a parent's consent, the stricter column"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group using the [[Fitzpatrick scale]], how oily the skin is and how prone it is to marks. The first treatment is always in the stricter column. When in doubt, stay there.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), combination skin with dry cheeks, first treatment, under 18.",
+      "m": "Fitzpatrick I–III, oily skin.",
+      "r": "Very oily, thick skin that has already had this treatment with no reaction."
+    },
+    "rows": [
+      [
+        "Patch test",
+        "Always, 48 hours before (or the manufacturer's time, if longer)",
+        "At the first treatment",
+        "At the first treatment"
+      ],
+      [
+        "Stopping retinol at home",
+        "5–7 days before",
+        "3–5 days",
+        "3 days"
+      ],
+      [
+        "Where to apply",
+        "T-zone only",
+        "T-zone and chin",
+        "All the oily areas"
+      ],
+      [
+        "Extractions",
+        "Only ripe blackheads",
+        "Ripe blockages, up to 10 minutes",
+        "Up to 15 minutes"
+      ],
+      [
+        "Mask",
+        "Calming",
+        "Clay on the T-zone",
+        "Clay on the oily areas"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "3–4 weeks",
+        "3 weeks"
+      ]
+    ],
+    "why": "<b>Why not the whole face in the stricter column:</b> cheeks that are not oily do not need BHA, and on darker skin needless irritation leaves a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "A patch test with the gel on the jawline. Stop retinol and home exfoliation as in the table."
+      ],
+      [
+        "Before you start",
+        "The consultation form. Ask about pregnancy, aspirin allergy and acne medicines."
+      ]
+    ],
+    "why": "<b>Why stop retinol:</b> retinol and BHA on the same day irritate oily skin and cause redness and peeling."
+  },
+  "equipment": [
+    "Gentle gel cleanser",
+    "Low-strength cosmetic salicylic acid gel, as the manufacturer directs (in the UK no more than 2% in a face product, and only a product whose UK safety assessment covers professional use)",
+    "Softening gel, lukewarm towel",
+    "Gloves, gauze, skin antiseptic",
+    "Clay mask and calming mask",
+    "Niacinamide serum, light moisturising gel, sunscreen SPF 30 or higher"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, forms and patch test",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}, and you complete the {{form:skin-assessment}}. Check the result of the patch test.",
+      "why": "<b>Why a test:</b> even at a low strength some people react. It is better to find out on a small square on the jawline.",
+      "check": "The patch test is quiet, no pregnancy, no aspirin allergy.",
+      "stop": "Redness or itching at the test: do not use the gel, switch to 4.1 with an enzyme."
+    },
+    {
+      "title": "Cleansing",
+      "text": "Double cleanse. Pat dry gently.",
+      "why": "<b>Why dry:</b> gel on wet skin spreads unevenly and gets into areas you did not intend.",
+      "check": "The skin is clean and dry."
+    },
+    {
+      "title": "Softening and extractions",
+      "text": "Softening gel and a lukewarm towel over the blockages, gentle extractions as in the table, then antiseptic.",
+      "why": "<b>Why before the salicylic gel:</b> salicylic gel on skin that has just been squeezed stings. Extractions first, the acid after the skin has calmed.",
+      "check": "The blockages came out with no blood.",
+      "stop": "Blood or pain: leave the pore."
+    },
+    {
+      "title": "Mask",
+      "text": "Clay or a calming mask as in the table. Remove with lukewarm water and pat dry.",
+      "why": "<b>Why before the gel:</b> clay absorbs oil from the surface, and the gel that follows gets into the pores better.",
+      "check": "The skin does not feel tight.",
+      "stop": "Stinging: remove it."
+    },
+    {
+      "title": "Layer of salicylic gel",
+      "text": "A thin layer of cosmetic salicylic gel on the areas from the table, away from the eyes, the sides of the nose and the corners of the mouth. Do not remove it. Wait for it to absorb.",
+      "why": "<b>Why a thin layer:</b> the gel stays on the skin for hours. A thick layer does not work better, it only dries more.",
+      "check": "Slight tingling at most, which passes within a minute.",
+      "stop": "Burning that gets stronger, or redness: remove with cool water and record it."
+    },
+    {
+      "title": "Finish",
+      "text": "Niacinamide serum, light moisturising gel and sunscreen.",
+      "why": "<b>Why moisture:</b> BHA is drying. Without moisture, the skin reacts with more oil.",
+      "check": "The skin is calm and not shiny."
+    },
+    {
+      "title": "Home guidance",
+      "text": "That evening: a gentle cleanse and moisture, no active ingredients. After that: a salicylic home product 2–3 times a week, not on the same evening as retinol.",
+      "why": "<b>Why not on the same evening:</b> two exfoliating ingredients together irritate the skin, and each one works better on its own.",
+      "check": "She knows which product goes on which evening."
+    }
+  ],
+  "after": {
+    "items": [
+      "That evening, no retinol, acids or home exfoliation",
+      "Slight dryness for a day or two is an expected reaction",
+      "No sauna or heat for 24 hours",
+      "Do not squeeze",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why no active ingredients that evening:</b> the gel keeps working for hours after she leaves the salon."
+  },
+  "doctor": "Refer to a doctor when there are deep lumps ([[cysts]]), scarring, or acne that does not improve after a few months. Ringing in the ears, nausea or dizziness after exposure to salicylic acid over a large area: remove it at once and refer for medical care.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 3–4 weeks, 4–6 treatments, then maintenance following 4.20."
+      ],
+      [
+        "Records you must keep",
+        "The patch test result, where the gel was applied, and the reaction during the treatment and the next day."
+      ]
+    ],
+    "why": "<b>Why record the areas:</b> when you move to the next column you widen the area gradually, and you need to know where you started from."
+  },
+  "tip": "Do not sell this as a peel. If the client expects peeling and does not get it, she thinks it did not work. Say: this is a cleanse from the inside, with no peeling. At the next treatment we will check together how the skin reacted.",
+  "glossary": [
+    [
+      "salicylic acid",
+      "An acid that dissolves in oil and gets into the pores. It calms inflammation and loosens blockages."
+    ],
+    [
+      "BHA",
+      "Short for beta hydroxy acid. In cosmetics this is mainly salicylic acid."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation or a spot."
+    ],
+    [
+      "cysts",
+      "Painful, deep lumps in severe acne. They are for a dermatologist to treat."
+    ]
+  ],
+  "mistakes": [
+    [
+      "Salicylic gel after extractions on open skin",
+      "Extractions, antiseptic and the mask first, and the gel only at the end."
+    ],
+    [
+      "A thick layer so it works harder",
+      "A thin layer."
+    ],
+    [
+      "Forgetting to ask about aspirin",
+      "Ask every new client."
+    ],
+    [
+      "Using it in pregnancy because it is only a gel",
+      "Not in pregnancy or breastfeeding."
+    ],
+    [
+      "Calling it a peel",
+      "It is a facial with a gel that stays on, not a peel."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"At the end of the treatment I will put on a gel with salicylic acid that stays on the skin. It clears the pores from the inside, with no peeling.\""
+    ],
+    [
+      "During",
+      "\"A slight tingle for a minute is normal. If it burns, tell me.\""
+    ],
+    [
+      "After",
+      "\"No retinol and no acids this evening. If your skin feels dry tomorrow, a little more moisturiser.\""
+    ]
+  ],
+  "sources": [
+    "Professional reviews of salicylic acid: mechanism, contraindications and salicylate toxicity",
+    "European regulatory data on salicylic acid concentration in cosmetics",
+    "Training manuals from professional skincare companies: using BHA in acne treatment (background research, no wording copied)"
+  ],
+  "reviewed": null
+}

@@ -1,0 +1,316 @@
+{
+  "id": "06-14-azelaic-redness",
+  "chapter": 6,
+  "chapterTitle": "Chemical peels",
+  "number": "6.14",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Azelaic peel to calm redness",
+  "subtitle": "A gentle peel based on azelaic acid, for skin that reddens easily, for acne and for red marks after spots. It calms while it exfoliates.",
+  "tags": [
+    "Depth: very superficial",
+    "40–50 minutes",
+    "All skin tones",
+    "Course: about 6 treatments"
+  ],
+  "what": {
+    "text": "This peel is based on [[azelaic acid]], which exfoliates gently, calms redness, works against acne bacteria and slows pigment production. In a professional peel it usually comes in a blend with other acids, according to the manufacturer.",
+    "why": "<b>In practice:</b> this is one of the few acids that suit skin that reddens easily, because it calms and does not only exfoliate. <b>Note:</b> some products stay on the skin for hours and are washed off at home. Read the instructions before every treatment."
+  },
+  "suits": [
+    "Skin that reddens easily, with mild redness on the cheeks",
+    "Acne with red spots",
+    "Red marks left after spots ([[PIE]])",
+    "Uneven tone in sensitive skin"
+  ],
+  "contra": {
+    "items": [
+      "Settled or flaring [[rosacea]]: do not do an azelaic peel here; switch to the PHA peel (protocol 6.32), which is the gentler one",
+      "If the blend contains salicylic acid: allergy to aspirin or taking aspirin regularly",
+      "Active eczema, psoriasis or dermatitis in the area",
+      "Pregnancy and breastfeeding: no peel. Offer a gentle classic facial until breastfeeding has finished",
+      "Isotretinoin tablets for acne in the last six months. They thin the skin a great deal",
+      "An active herpes sore (cold sore on the lip): do not treat until it has fully healed. If the client gets recurring cold sores, suggest she asks a doctor about prevention before a peel around the mouth, because the peel can trigger an outbreak",
+      "Open wounds, sunburn, inflammation or infection in the area (fungal infection, impetigo, warts)",
+      "Waxing in the area in the last week, injections in the last week, or laser, a peel or microdermabrasion in the last two weeks",
+      "Vitamin A creams (retinol or a prescription cream) in the last week, and on darker skin in the last two weeks. They already exfoliate the skin by themselves",
+      "Skin that is tanned right now, or a sunny holiday in the next two weeks"
+    ],
+    "why": "<b>Why:</b> skin in a flare-up reacts to everything, even a gentle acid. And other ingredients in the blend bring their own rules with them."
+  },
+  "adjust": {
+    "intro": "Here you decide the group by how red and reactive the skin is, not only by the [[Fitzpatrick scale]]. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Visible [[couperose]], skin that burns with creams, or Fitzpatrick IV–VI with marks.",
+      "m": "Acne with redness, slightly sensitive skin.",
+      "r": "Acne in thick, oily skin, with no sensitivity."
+    },
+    "rows": [
+      [
+        "Home preparation beforehand",
+        "2–3 weeks, calming products only",
+        "2 weeks",
+        "1 week"
+      ],
+      [
+        "Patch test",
+        "Always, 48 hours before",
+        "At the first treatment",
+        "At the first treatment"
+      ],
+      [
+        "Stopping retinol beforehand",
+        "14 days",
+        "7 days",
+        "7 days"
+      ],
+      [
+        "First treatment",
+        "One layer, the manufacturer's shortest time",
+        "One layer, the manufacturer's shortest time",
+        "One layer, the manufacturer's shortest time"
+      ],
+      [
+        "Product that stays on the skin",
+        "Only for the manufacturer's shortest time",
+        "Per the manufacturer",
+        "Per the manufacturer"
+      ],
+      [
+        "Heat and steam",
+        "Never",
+        "Never",
+        "Never"
+      ],
+      [
+        "Endpoint",
+        "By the clock, before any new pink",
+        "Time is up or slight pink",
+        "Time is up or even pink"
+      ],
+      [
+        "Interval",
+        "3 weeks",
+        "2 weeks",
+        "2 weeks"
+      ]
+    ],
+    "why": "<b>Why no heat or steam:</b> heat widens blood vessels and makes redness worse. On this skin even a hot towel or hot water for rinsing undoes the calming."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Before the treatment",
+        "A gentle cleanser, calming cream and a mineral SPF 50. No acids, scrubbing or hot water on the face."
+      ],
+      [
+        "On the day of the treatment",
+        "Look at the skin before anything else: if it is redder than usual, hot or burning, postpone."
+      ]
+    ],
+    "why": "<b>Why check afresh every time:</b> reactive skin changes from week to week. What suited it last time does not necessarily suit it today."
+  },
+  "equipment": [
+    "Professional peel product based on azelaic acid (according to the manufacturer's instructions)",
+    "Gentle cleanser, a gentle degreasing product, petroleum jelly, eye pads",
+    "Brush, timer, hand fan",
+    "Cold compresses (not frozen), a cold calming mask",
+    "Calming cream, mineral SPF 50"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "peel",
+    "photo-consent"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, consultation form and photos",
+      "text": "The client fills in the {{form:general}} and the {{form:peel}}. You complete the {{form:skin-assessment}}, go through the \"when not to treat\" list together, and the client signs the {{form:treatment-consent}}. Ask what makes the redness worse (heat, spicy food, wine, sun), about pregnancy and breastfeeding, and if the blend contains salicylic acid, about aspirin too. Take a \"before\" photo in the same lighting at every treatment (with the {{form:photo-consent}}).",
+      "check": "The form is complete and signed, nothing on the \"when not to treat\" list applies, and the \"before\" photo has been taken. You know what makes her redness worse.",
+      "stop": "There is rosacea, settled or in a flare-up: no azelaic peel today; switch to the PHA peel (protocol 6.32)."
+    },
+    {
+      "title": "Cleansing with lukewarm water",
+      "text": "Cleanse with a gentle cleanser and lukewarm water, not hot. Degrease gently and pat dry.",
+      "why": "<b>Why lukewarm:</b> any rise in skin temperature increases redness, even before you have touched the acid.",
+      "check": "Cleansed with lukewarm water, no rubbing, and the skin has been patted dry."
+    },
+    {
+      "title": "Protection",
+      "text": "Petroleum jelly on the sides of the nose, the corners of the mouth and the lip line, and on visible capillaries on the sides of the nose. Damp pads over the eyes.",
+      "illustration": "face-protect.svg",
+      "check": "Petroleum jelly on the sides of the nose, the corners of the mouth, the lip line and on visible capillaries, and pads over the eyes."
+    },
+    {
+      "title": "Application",
+      "text": "A thin layer: forehead, nose and chin, then the cheeks, which are the most sensitive area here. Timer from the first stroke. Hand fan from the first minute.",
+      "illustration": "face-order.svg",
+      "check": "A thin layer, in order, cheeks last. The fan is on from the first minute."
+    },
+    {
+      "title": "Monitoring",
+      "text": "On this skin slight pink is already there from the start. Watch whether it gets stronger or spreads, and ask about heat and burning.",
+      "illustration": "endpoint-scale.html",
+      "why": "<b>Rule:</b> redness that clearly gets stronger, heat, or burning above 5: remove at once.",
+      "check": "Whether the pink that was there from the start gets stronger or spreads, and heat or burning.",
+      "stop": "Redness that clearly gets stronger, heat, or burning above 5: remove at once. If the blend contains salicylic acid and ringing in the ears, nausea or dizziness appear: rinse at once and get medical help."
+    },
+    {
+      "title": "Removal, or leaving on per the manufacturer",
+      "text": "If the product is rinsed off: remove according to the manufacturer with cool water. If it stays on the skin: explain to the client in writing when to wash it off and with what.",
+      "why": "<b>Why in writing:</b> a client who does not remember when to wash it off may leave the product on all night.",
+      "check": "The product has been removed, or the client has it in writing when to wash it off and with what."
+    },
+    {
+      "title": "Cooling and protection",
+      "text": "A cold calming mask or a cold compress, calming cream and a mineral SPF 50.",
+      "check": "The skin has cooled, and calming cream and a mineral SPF 50 are on."
+    }
+  ],
+  "after": {
+    "items": [
+      "72 hours: no sauna, strenuous exercise, hot water, spicy food or alcohol",
+      "No acids or retinol for 5–7 days",
+      "A mineral SPF 50 every morning",
+      "If the product stays on the skin: wash it off at exactly the time written down"
+    ],
+    "why": "<b>What to expect:</b> pink that returns to its usual level within a few hours. No visible peeling, or very gentle peeling. The overall redness settles gradually over the course."
+  },
+  "doctor": "A flare-up of redness, spots or burning that has not settled within 24–48 hours, swelling, a rash, or redness spreading towards the eyes. Record it, photograph it and refer to a dermatologist.",
+  "series": {
+    "cards": [
+      [
+        "About 6 treatments",
+        "One every two weeks"
+      ],
+      [
+        "Home routine",
+        "A gentle cleanser, calming cream and a mineral SPF. No strong home exfoliation"
+      ]
+    ],
+    "why": "<b>Records you must keep:</b> product name, whether it was rinsed off or left on and for how long, the state of the redness at the start and end of the treatment, and a photo."
+  },
+  "tip": "UK prerequisites: England plans to bring this peel into a licensing scheme for non-surgical cosmetic procedures (Health and Care Act 2022), with a practitioner licence and licensed premises; the scheme has no start date yet. Before you offer it, see Working in England (1.23) at the front of the book. On red skin, take a photo at the start of every treatment and not only at the end. That way you see whether the baseline redness is going down over the course, which is the real measure of success.",
+  "glossary": [
+    [
+      "azelaic acid",
+      "An acid that comes from grains. It calms redness, works against acne bacteria and slows pigment production. Very gentle."
+    ],
+    [
+      "PIE (post-inflammatory erythema)",
+      "A red or purple mark left after a spot. These are small blood vessels, not pigment, so they are treated differently from a brown mark."
+    ],
+    [
+      "rosacea",
+      "A chronic skin condition with redness on the cheeks and nose, sometimes with visible capillaries and spots. Very sensitive to heat, acids and rubbing. A doctor's diagnosis."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and reaction to the sun: type I always burns and never tans, type VI is very dark and almost never burns. It helps predict the risk of marks after treatment."
+    ],
+    [
+      "couperose",
+      "Widened capillaries that look like thin red lines, mainly on the cheeks and the sides of the nose. Heat, suction and rubbing make them worse."
+    ],
+    [
+      "SPF 50",
+      "A high sun protection factor. After a peel it is essential, because the new skin is especially sensitive."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "A strong acne medicine taken as tablets. It thins the skin, so no peels for six months after it."
+    ],
+    [
+      "patch test",
+      "Applying a little of the product to a small spot, usually near the jawline or behind the ear, and checking after 48 hours (or the manufacturer's time, if longer) that there is no redness, itching or swelling."
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Azelaic blend vs pyruvic peel RCT in adult acne (PMC7387545)",
+      "url": "https://europepmc.org/article/PMC/PMC7387545"
+    },
+    {
+      "title": "Castillo & Keri 2018, Chemical peels in the treatment of acne (PMC6053170)",
+      "url": "https://europepmc.org/article/PMC/PMC6053170"
+    },
+    {
+      "title": "PTA heute 2021, How chemical peels work (rosacea and couperose caution)",
+      "url": "https://www.ptaheute.de/aktuelles/2021/11/04/wie-chemische-peelings-funktionieren"
+    },
+    {
+      "title": "Khunger, Prevention of complications in chemical peeling (PMC3047741)",
+      "url": "https://europepmc.org/article/PMC/PMC3047741"
+    },
+    {
+      "title": "Dermalogica, Pro Power Peel training manual (contraindications, patch test, layers on neck and chest)",
+      "url": "https://education.dermalogica.co.uk/Content/docs/uk_pProPowerPeelTrainingManualp-07-01-2019.pdf"
+    }
+  ],
+  "purpose": "To calm skin that reddens easily and acne with red spots, with gentle exfoliation that also soothes.",
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "40–50 minutes"
+    ],
+    [
+      "Depth",
+      "Very superficial"
+    ],
+    [
+      "Skin types",
+      "All skin tones"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "No peel"
+    ],
+    [
+      "Frequency",
+      "Every two weeks, about 6 treatments"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Cleansing with hot water",
+      "Lukewarm water only. Heat increases redness even before the acid."
+    ],
+    [
+      "Treating rosacea with an azelaic peel",
+      "Ask about recurring redness. If there is rosacea, switch to the PHA peel (protocol 6.32)."
+    ],
+    [
+      "Confusing the constant pink with a reaction",
+      "Watch whether the pink gets stronger or spreads, not whether it is there."
+    ],
+    [
+      "Explaining aloud when to wash it off",
+      "Write down for the client when to wash it off and with what."
+    ],
+    [
+      "Using steam or heat",
+      "In this treatment, never heat or steam."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Tell me what makes your redness worse: heat, spicy food, wine or sun?\""
+    ],
+    [
+      "During",
+      "\"If you feel heat or burning, tell me straight away. The fan is here to help.\""
+    ],
+    [
+      "After",
+      "\"Three days with no sauna, hot water, spicy food or alcohol. And a mineral SPF 50 every morning.\""
+    ]
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "id": "03-07-warm-towel-softening",
+  "chapter": 3,
+  "chapterTitle": "Classic facials (building blocks)",
+  "number": "3.7",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "A warm towel instead of steam",
+  "subtitle": "Gentle softening of the skin when steam is not allowed or not suitable: rosacea, visible capillaries, sensitive skin, pregnancy, and a client who is uncomfortable with steam.",
+  "tags": [
+    "Depth: skin surface only",
+    "3–5 minutes",
+    "Sensitive skin and rosacea",
+    "Within a treatment"
+  ],
+  "what": {
+    "text": "A small clean towel, dipped in warm (not hot) water and wrung out well, laid on the face until it starts to cool. You can repeat once or twice, following the table. You set and check the warmth by hand, and you can take it off in a moment.",
+    "why": "<b>Why it works:</b> warmth and moisture soften the top layer and the blockages, like steam, but at a lower heat and for a short time. Professional sources recommend a warm, not hot, compress as an alternative to steam for skin that must not have steam."
+  },
+  "suits": [
+    "[[rosacea]] and [[visible capillaries]] (lukewarm towel only)",
+    "Sensitive, reactive skin",
+    "Darker skin (types IV–VI on the [[Fitzpatrick scale]]) that tends to mark",
+    "Pregnancy and breastfeeding",
+    "A client with asthma or who is uncomfortable with steam",
+    "A salon without a steamer"
+  ],
+  "contra": {
+    "items": [
+      "An active herpes sore (cold sore on the lip): postpone until it has fully healed",
+      "Infected skin, an open wound or a rash you cannot identify: do not treat, and refer to a doctor",
+      "A mole or spot that has changed in shape, colour or size: do not touch it, and refer to a doctor",
+      "Active [[melasma]]: no heat at all. Soften with a gentle [[enzyme exfoliant]] instead. In pregnancy and breastfeeding: enzyme only with care and after talking it through with the client",
+      "Sunburn, or skin that is already red and hot: no heat"
+    ],
+    "why": "<b>Why no heat with melasma:</b> heat is one of the triggers that darkens melasma. Even a hot towel can be enough to do it.",
+    "adapt": [
+      "Rosacea: a lukewarm towel only, once and briefly",
+      "Inflamed acne: a lukewarm towel, with no pressure on the area"
+    ]
+  },
+  "adjust": {
+    "intro": "The heat here is low, but it is still heat. Decide the group using the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Rosacea, visible capillaries, very sensitive skin, darker skin that tends to mark, pregnancy and breastfeeding.",
+      "m": "Mildly sensitive skin, or a client who prefers a towel to steam.",
+      "r": "Oily skin that has not reacted to heat before."
+    },
+    "rows": [
+      [
+        "Towel temperature",
+        "Lukewarm",
+        "Warm",
+        "Warm"
+      ],
+      [
+        "How many times",
+        "Once",
+        "Once or twice",
+        "Up to three times"
+      ],
+      [
+        "Duration",
+        "Until it starts to cool",
+        "Until it starts to cool",
+        "Until it starts to cool"
+      ],
+      [
+        "Pressure",
+        "Laid on only",
+        "Light pressure with the palms",
+        "Light pressure with the palms"
+      ],
+      [
+        "Afterwards",
+        "Few extractions or none",
+        "Extractions following 3.9",
+        "Extractions following 3.9"
+      ]
+    ],
+    "why": "<b>Why lukewarm in the stricter column:</b> on skin with visible capillaries even a little heat dilates blood vessels. Lukewarm softens a little, and does not cause flushing."
+  },
+  "prep": {
+    "cards": [
+      [
+        "Towels",
+        "A clean towel for each client, washed hot after every use. Prepare two or three in advance."
+      ],
+      [
+        "Water",
+        "A clean bowl of warm water, or a towel warmer used by the manufacturer's instructions."
+      ]
+    ],
+    "why": "<b>Why a towel for each client:</b> a damp, warm towel is a good place for bacteria. A towel passed between clients passes them on."
+  },
+  "equipment": [
+    "2–3 small clean towels per client",
+    "A clean bowl and warm water, or a towel warmer",
+    "Gloves",
+    "Lukewarm to cool water for cooling if needed"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, forms and analysis",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. At the first treatment you complete the {{form:skin-assessment}} together. Ask: does heat make you flush? Do you have patches that get darker in summer?",
+      "why": "<b>Why:</b> most problems happen because nobody asked. Medication, pregnancy and sensitivities change, so you ask at every visit, not only the first time.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Active melasma, or skin that is already red and hot: no heat."
+    },
+    {
+      "title": "Preparing the towel",
+      "text": "Dip the towel in the water and wring it out well until it stops dripping. Test the warmth on the inside of your own wrist.",
+      "why": "<b>Why the wrist:</b> the skin there is thin and sensitive, like the skin of the face. What feels pleasant on the palm can burn on the face.",
+      "check": "The towel feels warm and pleasant on the wrist, not hot.",
+      "stop": "It feels hot on your wrist: wait, or add cool water."
+    },
+    {
+      "title": "Laying it on the face",
+      "text": "Fold the towel lengthways and lay it from the chin upwards, leaving the nostrils and mouth uncovered. You can press lightly with your palms, following the column.",
+      "why": "<b>Why leave the nostrils uncovered:</b> a towel over the nose and mouth feels smothering, and a tense client does not relax.",
+      "check": "The client breathes comfortably and says the warmth is pleasant.",
+      "stop": "The client says she is too hot: take it off at once."
+    },
+    {
+      "title": "Removing it and deciding",
+      "text": "When the towel starts to cool, take it off. Look at the skin: has it softened? Has it flushed? Decide whether to repeat, following the table.",
+      "why": "<b>Why when it cools:</b> a cold towel no longer softens, it only chills skin that has warmed up, and on sensitive skin that serves no purpose.",
+      "check": "The skin is softer, with no new redness.",
+      "stop": "New redness or red patches: do not repeat, and move on to calming."
+    },
+    {
+      "title": "Moving on to extractions",
+      "text": "Pat lightly and go straight on to extractions (3.9) following the column, or to the next step if there are no extractions.",
+      "why": "<b>Why straight away:</b> the softening only lasts a few minutes.",
+      "check": "The used towels are in the laundry basket, not back in the bowl."
+    }
+  ],
+  "after": {
+    "items": [
+      "Aftercare follows the full treatment",
+      "No hot water on the face at home that day",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why:</b> skin that has had heat in the treatment is more sensitive to more heat that same day."
+  },
+  "doctor": "Refer to a doctor if: redness or a burn has not settled within 48 hours. A client with [[rosacea]] has red, stinging eyes. A mole or spot has changed. Suspected infection: local heat, pus and pain that is getting worse.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "At every cleansing facial for a client who is not suited to steam."
+      ],
+      [
+        "Records you must keep",
+        "Temperature (lukewarm or warm), how many times, and how the skin reacted."
+      ]
+    ],
+    "why": "<b>Why:</b> if the skin reacted, next time you lower the heat or leave it out."
+  },
+  "tip": "Always keep one lukewarm towel ready, even in treatments with steam. The moment the skin reddens, you can switch from steam to the towel without stopping the treatment.",
+  "glossary": [
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ],
+    [
+      "visible capillaries",
+      "Small red blood vessels that show through the skin, mostly on the cheeks and nose. Heat, steam and rubbing dilate them."
+    ],
+    [
+      "melasma",
+      "Symmetrical brown patches on the forehead, cheeks and upper lip. Linked to sun, heat and hormones (for example pregnancy), and comes back easily."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "enzyme exfoliant",
+      "A gentle exfoliant in which enzymes (usually from fruit) break down the bonds between dead cells. No acid and no rubbing."
+    ]
+  ],
+  "purpose": "To soften the skin and the blockages with a little warmth and full control, without irritating skin that reacts to heat.",
+  "sources": [
+    "Published treatment guides from international professional skincare companies (structure and order of steps only, no wording copied)",
+    "American Academy of Dermatology: skincare guidance for skin with rosacea and sensitive skin",
+    "American Academy of Dermatology and consensus publications: melasma, heat and sun protection",
+    "Health authority hygiene requirements for beauty salons: disinfecting tools, single-use items and sharps waste"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "3–5 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Sensitive, rosacea, darker"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed"
+    ],
+    [
+      "Frequency",
+      "Within a cleansing facial"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "mistakes": [
+    [
+      "A hot towel \"so that it works\"",
+      "Warm at most, and lukewarm on sensitive skin."
+    ],
+    [
+      "Testing the warmth on your palm",
+      "Test on the inside of your wrist."
+    ],
+    [
+      "Covering the nose and mouth",
+      "Leave the nostrils and mouth uncovered."
+    ],
+    [
+      "The same towel for two clients",
+      "A clean towel for each client, then a hot wash."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Instead of steam I will put a warm towel on. It is gentler for your skin.\""
+    ],
+    [
+      "During",
+      "\"If you feel too hot, tell me and I will take it off straight away.\""
+    ],
+    [
+      "After",
+      "\"At home today, lukewarm water on your face, not hot.\""
+    ]
+  ]
+}

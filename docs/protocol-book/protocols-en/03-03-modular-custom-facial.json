@@ -1,0 +1,308 @@
+{
+  "id": "03-03-modular-custom-facial",
+  "chapter": 3,
+  "chapterTitle": "Classic facials (building blocks)",
+  "number": "3.3",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Modular custom facial",
+  "subtitle": "For skin with several concerns at once: map the skin by zone, and choose modules from this chapter according to what you see.",
+  "tags": [
+    "Depth: skin surface only",
+    "60 minutes",
+    "All skin types",
+    "Once a month"
+  ],
+  "what": {
+    "text": "The framework is fixed: you open with cleansing and [[skin mapping]], and finish with the protective layers. In between you choose up to four modules of about ten minutes each: exfoliation, softening and extractions, massage, a mask, an [[ampoule]] or an extension to the neck. For example: skin that is oily in the T-zone and dry on the cheeks gets softening and extractions on the nose and chin, and a zoned mask (3.13).",
+    "why": "<b>Why it works:</b> one skin can have several concerns. A single fixed treatment for all of them treats only some. Mapping by zone shows where each concern is, and the fixed order of the modules makes sure an irritating step is not done in the wrong place."
+  },
+  "suits": [
+    "Combination skin: oily in the centre and dry at the sides",
+    "Skin with several goals: blockages and dryness, or tiredness and sensitivity",
+    "A regular client whose skin changes between seasons",
+    "Sensitive skin, darker skin (types IV–VI on the [[Fitzpatrick scale]]) and pregnancy, when you choose only modules from the stricter column"
+  ],
+  "contra": {
+    "items": [
+      "An active herpes sore (cold sore on the lip): postpone until it has fully healed",
+      "Infected skin, an open wound or a rash you cannot identify: do not treat, and refer to a doctor",
+      "A mole or spot that has changed in shape, colour or size: do not touch it, and refer to a doctor",
+      "Fresh sunburn: postpone until the skin has settled"
+    ],
+    "why": "<b>Why:</b> every module touches the skin. On broken or infected skin it moves bacteria around and makes things worse.",
+    "adapt": [
+      "Every module keeps its own list of contraindications. For example, softening gel (3.8) is not used in pregnancy, and steam (3.6) is not used on rosacea",
+      "[[isotretinoin]] tablets (acne tablets): no exfoliation and no extractions. Only gentle cleansing, a calming mask and light massage",
+      "Inflamed acne: no extractions and no massage on the inflamed area",
+      "Pregnancy and breastfeeding: no acids, no retinoids and no devices. Exfoliation is gentle gommage only, the ampoule is hydrating or calming only, and no softening gel (3.8)"
+    ]
+  },
+  "adjust": {
+    "intro": "Before you choose modules, decide the group using the [[Fitzpatrick scale]] and the {{form:skin-assessment}}. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), sensitive skin or [[rosacea]], skin that tends to mark after irritation, pregnancy and breastfeeding.",
+      "m": "Fair to medium skin (Fitzpatrick I–III) with no particular sensitivity.",
+      "r": "Thick, oily skin that has already had these modules with you with no unusual reaction."
+    },
+    "rows": [
+      [
+        "Number of irritating modules (exfoliation, extractions)",
+        "One at most",
+        "Up to two",
+        "Up to two"
+      ],
+      [
+        "Exfoliation",
+        "Gentle gommage only, no acid",
+        "Gommage or enzyme",
+        "Gommage or enzyme"
+      ],
+      [
+        "Softening before extractions",
+        "A lukewarm towel (3.7)",
+        "Short steam (3.6) or a towel",
+        "Steam or softening gel (3.8)"
+      ],
+      [
+        "Extractions",
+        "Few, only ripe blackheads",
+        "Only what comes out with gentle pressure",
+        "Thorough, up to 2 attempts per pore"
+      ],
+      [
+        "Massage",
+        "Very soft, drainage only",
+        "Medium",
+        "Medium to deep"
+      ],
+      [
+        "Mask",
+        "Calming or alginate",
+        "By zone",
+        "By zone"
+      ],
+      [
+        "First treatment",
+        "Gentle modules only",
+        "Gentle modules, and step up at the next treatment",
+        "One irritating module is possible"
+      ]
+    ],
+    "why": "<b>Why limit irritating modules:</b> each one on its own is fine, but together they add up. On darker skin, built-up irritation leaves a mark ([[PIH]]), and on sensitive skin it ends in two days of redness."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask the client to come wearing her usual make-up, and to tell you what bothers her. That way you see both the skin and what she puts on it."
+      ],
+      [
+        "Before you start",
+        "Lay out the equipment for every possible module, so you can choose without leaving the client."
+      ]
+    ],
+    "why": "<b>Why with make-up:</b> skincare companies map twice: before cleansing, with questions about her habits, and after cleansing, on bare skin. The first time tells you about her routine."
+  },
+  "equipment": [
+    "Everything you need for a double cleanse (3.4) and the finishing layers (3.22)",
+    "Magnifying lamp and an analysis form with a face chart",
+    "Equipment for the modules you chose: gentle exfoliant, softening and extractions, masks, ampoules",
+    "Gloves, gauze and skin antiseptic",
+    "Timer"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation, forms and analysis",
+      "text": "The client fills in the {{form:general}} and signs the {{form:treatment-consent}}. At the first treatment you complete the {{form:skin-assessment}} together, and in pregnancy or breastfeeding the {{form:pregnancy}} as well. Ask: what bothers you most? What do you put on in the morning and in the evening?",
+      "why": "<b>Why:</b> most problems happen because nobody asked. Medication, pregnancy and sensitivities change, so you ask at every visit, not only the first time.",
+      "check": "The form is complete and signed, and nothing on the \"when not to treat\" list applies.",
+      "stop": "Something on the \"when not to treat\" list applies: do not start, and offer an alternative or another date."
+    },
+    {
+      "title": "First mapping, before cleansing",
+      "text": "Look at the skin with make-up on, zone by zone: forehead, nose, cheeks, chin, jawline and neck. Write down what the client tells you.",
+      "why": "<b>Why twice:</b> here you see how she looks on an ordinary day and what she covers up. After cleansing you see the skin itself.",
+      "check": "The form has a note for every zone.",
+      "stop": "You see a wound, a rash or a mole that has changed: do not treat the area, and refer."
+    },
+    {
+      "title": "Double cleanse and second mapping",
+      "text": "Double cleanse (3.4). After the second cleanse, on clean, dry skin, look through the lamp and map again: where the blockages are, where the dryness is, where the redness and capillaries are.",
+      "illustration": "face-order.svg",
+      "why": "<b>Why by zone:</b> combination skin has a different concern in each zone. One mask or one treatment for the whole face harms the zone that does not need it.",
+      "check": "The face chart on the form is marked by zone.",
+      "stop": "The skin is already reacting to the cleanse: move to the stricter column."
+    },
+    {
+      "title": "Choosing the modules",
+      "text": "Choose up to four modules from the mapping and the table, and write them down. The order is always the same: exfoliation, softening, extractions, antiseptic, ampoule, massage, mask. Tell the client in one sentence what is going to happen.",
+      "why": "<b>Why a fixed order:</b> each step prepares for the next. Extractions after softening, antiseptic straight after extractions, and massage before the mask, so the mask is the last layer and stays on the skin without being disturbed.",
+      "check": "The choice is written down, and it has no more irritating modules than the column allows.",
+      "stop": "You are torn between two irritating modules: choose the gentler one, and do the other next time."
+    },
+    {
+      "title": "Deep-cleansing modules (if chosen)",
+      "text": "Gentle exfoliation, followed by softening (3.6, 3.7 or 3.8), extractions (3.9) and antiseptic and calming (3.11). Only in the zones you marked on the map.",
+      "why": "<b>Why only the marked zones:</b> there is no reason to soften and extract on dry cheeks when the blockages are on the nose and chin.",
+      "check": "The blockages in the marked zones have been treated, and the other zones were not touched.",
+      "stop": "The redness is spreading: stop extractions and go straight to calming."
+    },
+    {
+      "title": "Nourishing and calming modules",
+      "text": "An ampoule chosen from the analysis (3.19), massage, and a mask. On combination skin: a zoned mask (3.13). After many extractions, shorten the massage or leave it out.",
+      "illustration": "face-passes.svg",
+      "why": "<b>Why shorten the massage after extractions:</b> the pores are open, and strong massage pushes bacteria into them and increases redness.",
+      "check": "Every zone got what the mapping called for.",
+      "stop": "Itching or stinging from the mask: remove it at once."
+    },
+    {
+      "title": "Finishing layers and protection",
+      "text": "Toner, serum, eye cream, moisturiser and sunscreen, as in 3.22.",
+      "why": "<b>Why always:</b> this is the step that protects the work you have done, and it also shows her the routine for home.",
+      "check": "The skin is moisturised and protected."
+    },
+    {
+      "title": "Records and plan",
+      "text": "Write down which modules you did, how the skin reacted and what you plan for next time. The client leaves as in 3.21.",
+      "why": "<b>Why record the choice:</b> a modular treatment changes from visit to visit. Without records you will not know what worked.",
+      "check": "The client's file says what was done and what comes next."
+    }
+  ],
+  "after": {
+    "items": [
+      "If there were extractions: no make-up until the evening, and no sauna, swimming pool or home exfoliation for 48 hours",
+      "There may be a spot or two in the first few days ([[temporary flare-up]])",
+      "Do not squeeze or touch the spots",
+      "Sunscreen every morning"
+    ],
+    "why": "<b>Why:</b> the aftercare is set by the strongest module you did. After extractions the pores stay open for a few hours."
+  },
+  "doctor": "Refer to a doctor if you see: a mole or spot that has changed in colour, shape or size, or is bleeding. Painful lumps under the skin ([[cysts]]) or acne that is leaving scars. A rash, swelling or sore that has not settled within 48 hours of the treatment. Suspected infection: local heat, pus and pain that is getting worse.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Once a month, like the classic facial. Map again at every visit, because the skin changes."
+      ],
+      [
+        "Progression",
+        "Add an irritating module only after the previous one went through with no reaction. Do not add two new ones at the same visit."
+      ],
+      [
+        "Records you must keep",
+        "The mapping, modules, products and reaction. A before and after photo in the same lighting, only with written consent."
+      ]
+    ],
+    "why": "<b>Why one at a time:</b> if you add two new things and the skin reacts, you cannot tell which one caused it."
+  },
+  "tip": "UK note: this facial uses no acid. If you ever add an acid exfoliation as a module, it counts as a superficial peel, so follow the UK notes in chapter 6, including the age rule: 18 or over, proposed under England's planned licensing scheme. Build yourself three or four fixed combinations you know by heart (for example: \"combination\", \"tired\", \"sensitive\"). That way choosing is quick, and you change only one module according to the mapping.",
+  "glossary": [
+    [
+      "skin mapping",
+      "Checking the skin zone by zone (forehead, nose, cheeks, chin, jawline, neck) and writing down what you see in each zone. From this you choose what to do in the treatment."
+    ],
+    [
+      "ampoule",
+      "A small vial of active concentrate in a single dose, for use on the skin surface only. Open it in front of the client and throw it away at the end."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun. Type I is the fairest and burns quickly, type VI is the darkest and rarely burns."
+    ],
+    [
+      "rosacea",
+      "A long-term skin condition with redness on the cheeks and nose, visible capillaries and sometimes spots. The skin reacts strongly to heat and irritation."
+    ],
+    [
+      "isotretinoin (e.g. Roaccutane)",
+      "A strong prescription medicine for acne. The skin becomes thin, dry and easily injured, even months after stopping."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation, a spot or a treatment that was too strong. Common on darker skin and can last for months."
+    ],
+    [
+      "temporary flare-up",
+      "A spot or two that comes up in the days after a cleanse or a new active ingredient. The blockage was already there, and the treatment only brought it out sooner."
+    ],
+    [
+      "cysts",
+      "Deep, painful lumps under the skin in severe acne. Do not squeeze them. They are for a dermatologist to treat."
+    ]
+  ],
+  "purpose": "To build each client a treatment that suits her skin today, from this chapter's building blocks, in a fixed and safe order.",
+  "sources": [
+    "Published treatment guides from international professional skincare companies (structure and order of steps only, no wording copied)",
+    "A comparison of more than 15 open professional protocols: the order of the classic facial and usual timings"
+  ],
+  "reviewed": null,
+  "glance": [
+    [
+      "Time",
+      "60 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "All"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column and with permitted modules only"
+    ],
+    [
+      "Frequency",
+      "Once a month"
+    ],
+    [
+      "Level",
+      "Advanced"
+    ]
+  ],
+  "mistakes": [
+    [
+      "Choosing modules before you look at the skin",
+      "Map twice first, and only then choose."
+    ],
+    [
+      "A strong exfoliation, many extractions and softening gel at the same visit",
+      "No more irritating modules than the column allows."
+    ],
+    [
+      "Changing the order of the steps",
+      "Exfoliation, softening, extractions, antiseptic, ampoule, massage, mask. Always."
+    ],
+    [
+      "One mask for the whole face on combination skin",
+      "A zoned mask (3.13)."
+    ],
+    [
+      "Not writing down what you chose",
+      "Write it down at every visit, so you can build the next one."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"First I will look at your skin zone by zone. Then I will tell you what I am choosing today and why.\""
+    ],
+    [
+      "During",
+      "\"On your nose and chin I am cleansing deeply, and on your cheeks I am putting on a hydrating mask. Each zone gets what it needs.\""
+    ],
+    [
+      "After",
+      "\"I have written down what we did. Next time we will check again and decide whether to add something.\""
+    ]
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "id": "04-09-sport-sweat-acne",
+  "chapter": 4,
+  "chapterTitle": "Facials by skin condition",
+  "number": "4.9",
+  "status": "draft-unverified",
+  "lang": "en-GB",
+  "title": "Acne from sport and sweat",
+  "subtitle": "A client who trains a lot and sweats, with spots on the face and sometimes on the chest and back. A balanced cleansing treatment, light moisture, and plenty of advice on what to do straight after a workout.",
+  "tags": [
+    "Depth: skin surface only",
+    "50 minutes",
+    "Oily and combination skin",
+    "Every 4 weeks"
+  ],
+  "purpose": "To clear blockages caused by sweat and friction, and to build a short routine the client will follow after every workout.",
+  "glance": [
+    [
+      "Time",
+      "50 minutes"
+    ],
+    [
+      "Depth",
+      "Skin surface only"
+    ],
+    [
+      "Skin types",
+      "Oily and combination, also sensitive in the stricter column"
+    ],
+    [
+      "Pregnancy and breastfeeding",
+      "Allowed, in the stricter column"
+    ],
+    [
+      "Frequency",
+      "Every 4 weeks"
+    ],
+    [
+      "Level",
+      "Beginner"
+    ]
+  ],
+  "what": {
+    "text": "Sweat by itself does not block pores. What blocks them is sweat that stays on the skin together with make-up, heavy sunscreen, equipment that rubs and tight clothing. The skin is hot, damp and blocked, and small spots form on the forehead, along the hairline, on the jaw, and sometimes on the chest and back. In the treatment: cleansing, gentle exfoliation, extracting blockages and a light moisturiser. The key is the [[post-workout routine]].",
+    "why": "<b>Why the routine matters more than the treatment:</b> she trains several times a week, and comes to you once a month. What she does in the ten minutes after a workout decides whether the spots come back."
+  },
+  "suits": [
+    "Women who train, run, dance or swim",
+    "Small spots on the forehead, the hairline, the temples and the jaw",
+    "Blockages on the chest and upper back (at home, following the advice)",
+    "Oily or combination skin, and also sensitive skin that reacts to sweat"
+  ],
+  "contra": {
+    "items": [
+      "Deep lumps or scars: refer to a dermatologist",
+      "An itchy rash of small, uniform bumps on the back or chest: suspected fungal infection of the hair follicles. Do not treat, and refer to a doctor",
+      "An active herpes sore, infection or an open wound: postpone",
+      "Sunburn from training outdoors: postpone until the skin has settled",
+      "Isotretinoin tablets for acne now or in the last six months: comfort treatment only, following 4.5"
+    ],
+    "why": "<b>Why the fungal infection:</b> a rash like this looks like acne but does not respond to acne treatments, and sometimes they make it worse. It needs a diagnosis.",
+    "adapt": [
+      "A prescription acne cream or gel: no exfoliation and no extractions, follow 4.4 only",
+      "Swimmers: the skin is dry from chlorine. Less cleansing, more moisture",
+      "Darker skin (Fitzpatrick IV–VI): stricter column",
+      "Pregnancy and breastfeeding: allowed in the stricter column, with no salicylic acid and no devices"
+    ]
+  },
+  "adjust": {
+    "intro": "Decide the group using the [[Fitzpatrick scale]], the amount of blockages and how dry or irritated the skin is from sport. When in doubt, work in the stricter column.",
+    "who": {
+      "s": "Darker skin (Fitzpatrick IV–VI), skin that is dry from chlorine or wind, sensitive skin, pregnancy and breastfeeding.",
+      "m": "Fitzpatrick I–III, combination skin, small blockages.",
+      "r": "Oily, thick skin with many blockages, no irritation."
+    },
+    "rows": [
+      [
+        "Heat",
+        "A lukewarm towel",
+        "A lukewarm towel or short steam",
+        "Steam as needed"
+      ],
+      [
+        "Exfoliation",
+        "Enzyme",
+        "Enzyme or a cosmetic salicylic gel (no more than 2%)",
+        "A cosmetic salicylic gel (no more than 2%)"
+      ],
+      [
+        "Extractions",
+        "Ripe blockages only, up to 5 minutes",
+        "Up to 10 minutes",
+        "Up to 15 minutes"
+      ],
+      [
+        "Mask",
+        "Calming and hydrating",
+        "Clay on the T-zone, hydrating on the cheeks",
+        "Clay on the oily areas"
+      ],
+      [
+        "Moisture to finish",
+        "A richer cream",
+        "A light hydrating gel",
+        "A light hydrating gel"
+      ],
+      [
+        "Interval",
+        "4 weeks",
+        "4 weeks",
+        "3–4 weeks"
+      ]
+    ],
+    "why": "<b>Why moisturise oily skin too:</b> frequent washing after workouts dries the skin. Dried-out skin is irritated and produces more oil and blockages. On darker skin irritation leaves a mark ([[PIH]])."
+  },
+  "prep": {
+    "cards": [
+      [
+        "When booking",
+        "Ask her not to come straight from a workout, and not to train on the evening after the treatment."
+      ],
+      [
+        "Before you start",
+        "Consultation form. Ask what sport, how many times a week, what she puts on before and what she does after."
+      ]
+    ],
+    "why": "<b>Why not train afterwards:</b> the pores opened by extractions close within a few hours. Sweat and heat during that time bring back blockages and bacteria."
+  },
+  "equipment": [
+    "A gentle gel cleanser",
+    "Enzyme exfoliant or a cosmetic salicylic gel",
+    "Gloves, gauze, skin antiseptic",
+    "A clay mask and a hydrating mask",
+    "Niacinamide serum",
+    "A light hydrating gel, a water-resistant non-comedogenic sunscreen"
+  ],
+  "forms": [
+    "general",
+    "treatment-consent",
+    "skin-assessment",
+    "pregnancy"
+  ],
+  "steps": [
+    {
+      "title": "Consultation and training map",
+      "text": "{{form:general}}, {{form:treatment-consent}} and {{form:skin-assessment}}. Mark where the spots are: hairline, headband, helmet strap, swimming goggles. Ask about the chest and back.",
+      "why": "<b>Why the map:</b> the location reveals the cause. Spots along the hairline are often from hair products running down with the sweat.",
+      "check": "The spots are small and superficial, with no lumps.",
+      "stop": "Lumps, scars or a uniform itchy rash on the back: refer to a doctor."
+    },
+    {
+      "title": "Double cleanse",
+      "text": "An oil cleanser to remove sunscreen and make-up, followed by a gentle gel cleanser. Work along the hairline and behind the ears too.",
+      "why": "<b>Why the hairline:</b> that is where sweat, hair products and sunscreen stay, and where most of the spots are.",
+      "check": "The skin is clean at the edges too.",
+      "stop": "Stinging: lukewarm water and a gentler cleanser."
+    },
+    {
+      "title": "Exfoliation",
+      "text": "Following the table. No cosmetic salicylic gel in pregnancy.",
+      "why": "<b>Why:</b> it removes the layer of dead cells that mixes with sweat and oil and closes the pore.",
+      "check": "The skin is smooth and not red.",
+      "stop": "Stinging: remove at once."
+    },
+    {
+      "title": "Softening and extractions",
+      "text": "Heat following the table, extractions with gauze, only blockages that come out easily, up to 2 attempts. Leave the red spots alone.",
+      "why": "<b>Why not the red ones:</b> an inflamed spot that is squeezed leaves a mark or a scar.",
+      "check": "The blockages come out with no blood.",
+      "stop": "Blood or pain: leave it."
+    },
+    {
+      "title": "Antiseptic and mask",
+      "text": "A gentle skin antiseptic, and a mask following the table. Remove clay when it starts to dry.",
+      "why": "<b>Why two masks in the standard column:</b> the T-zone is oily, but the cheeks of a woman who trains are often dry from wind, sun and washing.",
+      "check": "The clay is only on the oily areas.",
+      "stop": "Tingling: remove."
+    },
+    {
+      "title": "Moisture and protection",
+      "text": "Niacinamide serum, a light hydrating gel, and a water-resistant non-comedogenic sunscreen.",
+      "why": "<b>Why water-resistant:</b> an ordinary cream runs into the eyes and the hairline with sweat, and she stops applying it. A light water-resistant cream stays on.",
+      "check": "The skin is not shiny or sticky."
+    },
+    {
+      "title": "Post-workout routine",
+      "text": "Write it down for her: before a workout, a clean face with no make-up and a light moisturiser. After a workout, soon after: wash with a gentle cleanser and lukewarm water, no scrubbing, pat dry with a clean towel, hydrating gel. Take off sweaty clothes straight away. Body: shower with a gentle cleanser for the chest and back.",
+      "why": "<b>Why quickly:</b> the longer sweat and oil stay on the skin, the more blockages.",
+      "check": "The routine is written down, short, and fits in a gym bag."
+    }
+  ],
+  "after": {
+    "items": [
+      "No training and no swimming on the day of the treatment",
+      "Do not squeeze",
+      "Wash the face gently after every workout, with no scrubbing",
+      "A clean towel for the face, not the same towel used for the body and the equipment",
+      "A clean headband and equipment, water-resistant sunscreen"
+    ],
+    "why": "<b>Why:</b> every layer that touches the face during a workout, a towel or a headband, adds bacteria and oil."
+  },
+  "doctor": "Refer to a dermatologist when there are deep lumps ([[cysts]]), scars, or widespread acne on the back and chest. An itchy rash of small, uniform bumps on the back or chest: suspected fungal infection, refer. Suspected infection: refer.",
+  "series": {
+    "cards": [
+      [
+        "Frequency",
+        "Every 4 weeks. Before a competition or an event, no extractions less than a week before."
+      ],
+      [
+        "Records you must keep",
+        "The type of sport, the spot map, what changed in the routine and how the skin reacted."
+      ]
+    ],
+    "why": "<b>Why record the sport:</b> a change of season, such as moving to outdoor training in summer, explains a sudden flare."
+  },
+  "tip": "UK note: UK cosmetics may contain no more than 2% salicylic acid (most products). Any BHA product you use in the salon or recommend for home must stay within that, and its UK safety report should cover professional use. A strong BHA peel (e.g. 14–30%) is not a compliant cosmetic in the UK, so it has no place in this facial. If in doubt, use a non-BHA product. Suggest a small kit for her gym bag: a gentle cleanser, a small face towel and a hydrating gel. A routine that does not fit in the bag does not happen.",
+  "glossary": [
+    [
+      "post-workout routine",
+      "A few short steps straight after sport: a gentle wash, patting dry, a light moisturiser, changing clothes."
+    ],
+    [
+      "Fitzpatrick scale",
+      "A scale of 6 skin types based on skin tone and how the skin reacts to the sun."
+    ],
+    [
+      "PIH (post-inflammatory hyperpigmentation)",
+      "A dark mark left after irritation or a spot."
+    ],
+    [
+      "cysts",
+      "Deep, painful lumps in severe acne. They are for a dermatologist to treat."
+    ]
+  ],
+  "mistakes": [
+    [
+      "Recommending wipes with alcohol after a workout",
+      "A gentle cleanser and water. If it has to be a wipe, then alcohol-free and fragrance-free."
+    ],
+    [
+      "Drying out the oily skin of a woman who trains",
+      "A light hydrating gel after every wash."
+    ],
+    [
+      "Ignoring the hairline",
+      "Cleanse there and ask about hair products."
+    ],
+    [
+      "Confusing a fungal rash on the back with acne",
+      "An itchy, uniform rash: refer to a doctor."
+    ],
+    [
+      "Extractions the day before a competition",
+      "At least a week before."
+    ]
+  ],
+  "say": [
+    [
+      "Before",
+      "\"Sweat does not harm your skin. What harms it is what stays on it after the workout. We will build you a five-minute routine.\""
+    ],
+    [
+      "During",
+      "\"I am cleansing along your hairline too, that is where women who train get the most spots.\""
+    ],
+    [
+      "After",
+      "\"No workout today. And from now on, a gentle wash and a light moisturiser after every workout, even when you are in a hurry.\""
+    ]
+  ],
+  "sources": [
+    "American Academy of Dermatology (AAD): cleansing after sweating, and moisturising",
+    "DermNet: acne and aggravating factors",
+    "Training guides from professional skincare companies (background research, no wording copied)"
+  ],
+  "reviewed": null
+}
