@@ -3,7 +3,7 @@
 // app/BotResultsCard.jsx
 //
 // Home: what the WhatsApp bot did for her this month (app/api/bot/stats, lib/botStats.ts). Only real counts: the replies it prepared,
-// the clients they were for, and how many still wait for her approval. Rendered by the home screen only where her bot is connected and
+// the clients they were for, the bookings made through its links (shown only when there is one), and how many still wait for her approval. Rendered by the home screen only where her bot is connected and
 // on; the route answers show:false otherwise, and with no reply yet this month, so the card never appears empty.
 import { useEffect, useState } from 'react';
 import { tr, uiDir } from '@/lib/i18n/tr';
@@ -27,6 +27,7 @@ export default function BotResultsCard({ style, onOpenQueue }) {
       <div style={{ display: 'flex', gap: 10 }}>
         <div style={tile}><p style={num}>{s.replies}</p><p style={lab}>{tr('תשובות שהבוט הכין')}</p></div>
         <div style={tile}><p style={num}>{s.clients}</p><p style={lab}>{tr('לקוחות שקיבלו מענה')}</p></div>
+        {s.bookings > 0 && <div style={tile} data-testid="bot-bookings"><p style={num}>{s.bookings}</p><p style={lab}>{tr('תורים שנקבעו דרך הבוט')}</p></div>}
       </div>
       {s.waiting > 0 && (
         <button type="button" onClick={onOpenQueue} style={{ marginTop: 10, background: 'none', border: 'none', padding: 0, color: 'var(--ink-2)', textDecoration: 'underline', fontSize: 13, fontFamily: 'inherit', cursor: 'pointer' }}>

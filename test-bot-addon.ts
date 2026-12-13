@@ -13,7 +13,9 @@ import { partnerInstanceIds } from './lib/greenApi/connect.ts';
 import { botNotice, renewsTomorrow, releaseSoon, type BotNoticeKey } from './lib/botNotices.ts';
 import { botNoticeSender } from './lib/botNoticesRun.ts';
 import { storeCards, upgradesFlagsOn } from './lib/upgradesStore.ts';
-import { botMonthStats, monthStartIso } from './lib/botStats.ts';
+import { botMonthStats, botBookings, monthStartIso } from './lib/botStats.ts';
+import { slotLink } from './lib/botSlots.ts';
+import { SOURCE_CHANNELS, sourceLabel, readSourceParams } from './lib/bookingSource.ts';
 
 const raw = (p: string) => readFileSync(p, 'utf8');
 const T = '22222222-3333-4444-5555-666666666666';
@@ -314,9 +316,19 @@ assert.equal(monthStartIso(new Date('2026-12-13T10:00:00Z')), '2026-11-30T21:00:
   const st = raw('app/api/bot/stats/route.ts');
   assert.match(st, /callerTenantId\(session\)/);
   assert.match(st, /if \(!on\) return NextResponse\.json\(HIDE\)/, 'bot not on: no card');
-  assert.match(st, /s\.replies > 0 \? \{ success: true, show: true/, 'no reply yet: no card');
+  assert.match(st, /s\.replies > 0 \|\| bookings > 0 \? \{ success: true, show: true/, 'nothing yet: no card');
+  assert.match(st, /\.eq\('source', 'bot'\)/, 'only bookings the bot link proves');
+  assert.match(st, /appts\.error \? 0/, 'no source column: no bookings tile');
   assert.match(app, /\(settings\.bot_active===true\|\|settings\.bot_active==="true"\)&&<BotResultsCard /);
-  assert.ok(!/תורים|booking/i.test(raw('app/BotResultsCard.jsx').replace(/\/\/.*$/gm, '')), 'no claim of bookings the bot made');
+  assert.match(raw('app/BotResultsCard.jsx'), /s\.bookings > 0 && <div/, 'bookings tile only when there is one');
 }
+
+// Bookings made through the bot's links are labelled as the bot's.
+assert.ok((SOURCE_CHANNELS as readonly string[]).includes('bot'));
+assert.equal(sourceLabel('bot'), 'בוט הווטסאפ');
+assert.equal(new URL(slotLink('https://kalmea.app', 't1', 'פילינג', { date: '2026-12-15', start: 870 })).searchParams.get('src'), 'bot');
+assert.equal(readSourceParams(new URL(slotLink('https://kalmea.app', 't1', 'פילינג', { date: '2026-12-15', start: 870 })).search).src, 'bot');
+assert.equal(botBookings([{ confirmation_status: 'confirmed' }, { confirmation_status: 'cancelled' }, { confirmation_status: null }]), 2);
+assert.equal(botBookings([]), 0);
 
 console.log('ok - bot add-on');

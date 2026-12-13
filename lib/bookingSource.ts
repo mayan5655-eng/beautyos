@@ -11,7 +11,7 @@
 // Nothing here is trusted for anything but a label: a forged src only mislabels one booking, and ref is checked on the server to be
 // a client of the same business (app/api/book-appointment).
 
-export const SOURCE_CHANNELS = ['instagram', 'facebook', 'whatsapp', 'tiktok', 'google', 'post', 'story', 'bio', 'qr', 'referral', 'link'] as const;
+export const SOURCE_CHANNELS = ['instagram', 'facebook', 'whatsapp', 'tiktok', 'google', 'post', 'story', 'bio', 'qr', 'referral', 'link', 'bot'] as const;
 export type SourceChannel = (typeof SOURCE_CHANNELS)[number];
 
 export const SOURCE_LABEL_HE: Record<string, string> = {
@@ -26,6 +26,7 @@ export const SOURCE_LABEL_HE: Record<string, string> = {
   qr: 'קוד QR',
   referral: 'חברה מביאה חברה',
   link: 'הקישור שלך',
+  bot: 'בוט הווטסאפ',
 };
 
 /** A source as it may be stored: lower-case letters, digits, '-' and '_', at most 30. '' when unusable. */

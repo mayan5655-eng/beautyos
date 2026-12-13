@@ -74,7 +74,7 @@ export function buildSystemPrompt({
   // business gets exactly the Hebrew prompt it had (test-bot-arabic.ts pins that).
   const arabic = langOfSettings(settings) === "ar";
   const therapistName = displayName(settings.therapist_name);
-  const bookUrl = `${appUrl}/book?t=${tenantId}`;
+  const bookUrl = `${appUrl}/book?t=${tenantId}&src=bot`; // src=bot labels the booking as the bot's (lib/bookingSource.ts)
 
   const servicesText =
     services.length > 0

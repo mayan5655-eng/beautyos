@@ -114,7 +114,8 @@ export function slotLabelHe(s: BotSlot): string {
 
 /** /book opened on this treatment, day and time (app/BookingPage.jsx reads service, date, time). */
 export function slotLink(appUrl: string, tenantId: string, serviceName: string, s: BotSlot): string {
-  const q = new URLSearchParams({ t: tenantId, service: serviceName, date: s.date, time: hhmm(s.start) });
+  // src=bot: the booking it leads to is labelled as the bot's (lib/bookingSource.ts), so her home card can count it honestly.
+  const q = new URLSearchParams({ t: tenantId, service: serviceName, date: s.date, time: hhmm(s.start), src: 'bot' });
   return `${appUrl.replace(/\/$/, '')}/book?${q.toString()}`;
 }
 

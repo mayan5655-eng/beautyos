@@ -25,3 +25,10 @@ export function monthStartIso(now: Date = new Date()): string {
   const ym = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Jerusalem', year: 'numeric', month: '2-digit' }).format(now).slice(0, 7);
   return new Date(`${ym}-01T00:00:00+03:00`).toISOString();
 }
+
+export type BotBookingRow = { confirmation_status?: string | null };
+
+/** Bookings made through the bot's links this month; a cancelled one does not count. */
+export function botBookings(rows: readonly BotBookingRow[]): number {
+  return rows.filter((r) => r && r.confirmation_status !== 'cancelled').length;
+}
