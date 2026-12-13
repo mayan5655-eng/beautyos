@@ -10,6 +10,11 @@ import { offerMessage, takenMessage } from './lib/waitlistText.js';
 import { cancelNoticeText } from './lib/cancelNotice.js';
 import { rebookMessageText } from './lib/rebookMessage.js';
 import { say } from './lib/clientMessages.ts';
+import { birthdayMessage } from './lib/birthdayOffer.js';
+import { rebookText } from './lib/reminders/rebookPlan.js';
+import { buildGreeting } from './lib/greetings/greetings.js';
+import { personaliseWinback } from './lib/winback.ts';
+import { promo, sinceFor } from './lib/promoText.ts';
 
 const HEB = /[֐-׿]/;
 
@@ -62,5 +67,30 @@ assert.ok(rebookMessageText(rb).includes('קבעתי לך את התור הבא')
 assert.ok(!HEB.test(rebookMessageText({ ...rb, lang: 'ar' })));
 assert.ok(!HEB.test(say('reminderIsTomorrow', 'ar', { biz: 'Studio' })));
 assert.equal(say('reminderIsTomorrow', 'he', { biz: 'סטודיו' }), 'תזכורת לתור שלך בסטודיו מחר.');
+
+// Marketing messages (owner 2026-12-13: "תתחיל בהודעות השיווק בערבית")
+const autos = { birthday_offer: '' };
+assert.equal(birthdayMessage('דנה', 'סטודיו', undefined), birthdayMessage('דנה', 'סטודיו', undefined, 'he'), 'Hebrew birthday unchanged');
+const arBday = birthdayMessage('سلمى', 'Studio', undefined, 'ar');
+assert.ok(!HEB.test(arBday) && arBday.includes('خصم 15%'), arBday);
+assert.ok(!birthdayMessage('سلمى', 'Studio', autos, 'ar').includes('بمناسبة'), 'no offer line when she cleared it');
+assert.ok(!HEB.test(birthdayMessage('سلمى', 'העסק שלי', undefined, 'ar')), 'legacy placeholder name dropped');
+const rbt = { name: 'سلمى', businessName: 'Studio', service: 'تنظيف بشرة', daysSince: 95, url: 'https://kalmea.app/book' };
+assert.equal(rebookText({ ...rbt }), rebookText({ ...rbt, lang: 'he' }));
+assert.ok(!HEB.test(rebookText({ ...rbt, lang: 'ar' }).replace(MARKETING_FOOTER, '')));
+assert.ok(rebookText({ ...rbt, lang: 'ar' }).includes('3 أشهر'));
+for (const occasion of ['birthday', 'anniversary', 'holiday']) {
+  const g = { occasion, cfg: {}, name: 'سلمى', businessName: 'Studio', holidayKey: 'hanukkah' };
+  assert.equal(buildGreeting(g as any), buildGreeting({ ...g, lang: 'he' } as any));
+  const at = buildGreeting({ ...g, lang: 'ar' } as any);
+  assert.ok(!HEB.test(at.replace(MARKETING_FOOTER, '')), `${occasion}: ${at}`);
+}
+assert.equal(personaliseWinback('שלום! 💗\nטקסט', 'דנה כהן'), 'שלום דנה! 💗\nטקסט');
+assert.ok(personaliseWinback(promo.missYou('ar', ''), 'سلمى خوري').startsWith('مرحبا سلمى 💗'));
+for (const t of [promo.missYou('ar', 'سلمى'), promo.comeback('ar', 'Studio'), promo.comebackBook('ar'), promo.slotOffer('ar', 'Studio', 'تنظيف', '20/12', '10:00'),
+  promo.slotOfferTake('ar'), promo.hello('ar', 'سلمى'), ...promo.winback('ar', 'Studio'), ...promo.packageDone('ar', 'ليزر', 'Studio'),
+  ...promo.packageExpiring('ar', 2, 'ليزر', 'Studio', '20/12', 'https://x'), ...promo.review('ar', 'Studio', 'https://x', true), ...promo.birthdayAuto('ar', 'Studio', 'هدية')])
+  assert.ok(!t || !HEB.test(t), String(t));
+assert.equal(sinceFor(95, 'ar'), '3 أشهر'); assert.equal(sinceFor(400, 'en'), 'over a year');
 
 console.log('ok - Arabic pilot messages');

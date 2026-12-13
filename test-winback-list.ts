@@ -80,7 +80,7 @@ ok('the screen: wa.me links only, first-name helper, no local full-name greeting
   assert.match(m, /from '@\/lib\/winback'/);
   assert.match(m, /personaliseWinback\(message\.trim\(\), c\.name\)/);
   assert.doesNotMatch(m, /function personalise\(/);
-  assert.match(m, /https:\/\/wa\.me\/\$\{digits\}\?text=\$\{encodeURIComponent\(withMarketingFooter\(text\)\)\}/);
+  assert.match(m, /https:\/\/wa\.me\/\$\{digits\}\?text=\$\{encodeURIComponent\(withMarketingFooter\(text, getActiveLang\(\)\)\)\}/);
   // the only requests are the list read and the "she tapped" mark: nothing that sends
   const urls = [...m.matchAll(/fetch\(\s*[`'"]([^`'"]+)/g)].map((x) => x[1].split('?')[0]);
   assert.deepEqual(urls.sort(), ['/api/clients/lapsed', '/api/clients/lapsed/mark']);

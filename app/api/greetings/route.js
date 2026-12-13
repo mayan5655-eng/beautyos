@@ -11,7 +11,7 @@
 
 import { createClient } from "@supabase/supabase-js";
 import { createClient as createServerClient } from "../../../lib/supabase/server";
-import { normalizeGreetings, GREETING_TYPES, HOLIDAY_CHOICES, DEFAULT_TEXTS, sendWindow } from "../../../lib/greetings/greetings.js";
+import { normalizeGreetings, GREETING_TYPES, HOLIDAY_CHOICES, DEFAULT_TEXTS_BY_LANG, sendWindow } from "../../../lib/greetings/greetings.js";
 import { planForTenant } from "../../../lib/greetings/run.js";
 import { holidaysBetween, isYomTov } from "../../../lib/greetings/calendar.ts";
 
@@ -34,7 +34,8 @@ const publicPlan = (p) => ({
   held: p.held.reduce((acc, h) => ((acc[h.reason] = (acc[h.reason] || 0) + 1), acc), {}),
 });
 
-const meta = () => ({ holidays: HOLIDAY_CHOICES, defaultTexts: DEFAULT_TEXTS, window: sendWindow(new Date(), { isYomTov }).reason });
+// The default texts she sees as placeholders are in her business language, like the greetings that go out (lib/greetings).
+const meta = (lang = "he") => ({ holidays: HOLIDAY_CHOICES, defaultTexts: DEFAULT_TEXTS_BY_LANG[lang] || DEFAULT_TEXTS_BY_LANG.he, window: sendWindow(new Date(), { isYomTov }).reason });
 
 export async function GET() {
   try {
@@ -45,7 +46,7 @@ export async function GET() {
     const { data: recent } = await admin.from("whatsapp_messages")
       .select("id, recipient_name, message_type, status, created_at, green_api_id, delivery_status, error_detail")
       .eq("tenant_id", tenantId).in("message_type", types).order("created_at", { ascending: false }).limit(20);
-    return Response.json({ success: true, config: plan.cfg, plan: publicPlan(plan), recent: recent || [], ...meta() });
+    return Response.json({ success: true, config: plan.cfg, plan: publicPlan(plan), recent: recent || [], ...meta(plan.lang) });
   } catch (err) {
     return failed("read", err);
   }
@@ -59,7 +60,7 @@ export async function POST(request) {
     const config = normalizeGreetings(body.config);
     if (body.action === "preview") {
       const plan = await planForTenant({ db: admin, tenantId, config, holidaysFor: holidaysBetween, isYomTov });
-      return Response.json({ success: true, config, plan: publicPlan(plan), ...meta() });
+      return Response.json({ success: true, config, plan: publicPlan(plan), ...meta(plan.lang) });
     }
     if (body.action !== "save") return Response.json({ success: false, error: "פעולה לא מוכרת" }, { status: 400 });
 
@@ -70,7 +71,7 @@ export async function POST(request) {
     const { data, error } = await admin.from("settings").update({ automations }).eq("tenant_id", tenantId).select("id").maybeSingle();
     if (error || !data) return failed("save", error || { message: "no row updated" });
     const plan = await planForTenant({ db: admin, tenantId, config, holidaysFor: holidaysBetween, isYomTov });
-    return Response.json({ success: true, config, plan: publicPlan(plan), ...meta() });
+    return Response.json({ success: true, config, plan: publicPlan(plan), ...meta(plan.lang) });
   } catch (err) {
     return failed("write", err);
   }

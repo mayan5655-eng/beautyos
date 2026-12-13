@@ -788,7 +788,7 @@ function waConfirmLink(phone, name, service, date, time, links, extra = {}) {
 
 function waBirthday(phone, name, businessName, automations) {
   // Her own birthday offer (lib/birthdayOffer.js); the business-name clause drops when empty or the legacy placeholder.
-  return waMsg(phone, withMarketingFooter(birthdayMessage(name, businessName, automations)));
+  return waMsg(phone, withMarketingFooter(birthdayMessage(name, businessName, automations, getActiveLang())));
 }
 
 function waReview(phone, name) {
@@ -849,6 +849,7 @@ import { LANGS, LANG_LABELS, langOfSettings, speechLangOf, pick } from "@/lib/i1
 import { say as cmSay, greetFor as cmGreetFor, dateFor as cmDateFor, moveLineFor as cmMoveLineFor } from "@/lib/clientMessages";
 import { applyOwnerLang, cachedOwnerLang, devLangOverride } from "@/lib/i18n/ownerLang";
 import { tr, trv, uiDir, getActiveLang } from "@/lib/i18n/tr";
+import { promo } from "@/lib/promoText";
 import { academyEnabled } from "@/lib/academy";
 // The team calendar (lib/team.ts, NEXT_PUBLIC_TEAM_CALENDAR): off, or fewer than two active staff = team.on is false and the
 // calendar is exactly the one-practitioner calendar it was.
@@ -8849,11 +8850,11 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         // the letter D and left dashes and spaces in the number, and every
         // wa.me link built from a phone stored as "050-123 4567" was dead.
         const waDigits=(raw)=>{let d=String(raw||"").replace(/\D/g,"");if(d.startsWith("972"))return d;if(d.startsWith("0"))return "972"+d.slice(1);if(d.length===9)return "972"+d;return d;};
-        const waHref=(c)=>`https://wa.me/${waDigits(c.phone)}?text=${encodeURIComponent(withAdLabel(`שלום${c.name?` ${c.name}`:""}!
+        const waHref=(c)=>`https://wa.me/${waDigits(c.phone)}?text=${encodeURIComponent(withAdLabel(`${getActiveLang()!=="he"?promo.hello(getActiveLang(),c.name||""):`שלום${c.name?` ${c.name}`:""}!`}
 ${composeSend.messageTemplate}
 ${c.claimUrl}
 
-${MARKETING_FOOTER}`))}`;
+${MARKETING_FOOTER}`,getActiveLang()))}`;
         const doneCount=composeSend.candidates.filter(c=>composeDone[c.phone]).length;
         return (
  <Sheet open onClose={()=>setComposeSend(null)} width={440} zIndex={4000} title={trv(composeSend.title)}>
@@ -10769,10 +10770,10 @@ ${MARKETING_FOOTER}`))}`;
               if(bd<now)bd.setFullYear(now.getFullYear()+1);
               const days=Math.floor((bd-now)/(1000*60*60*24));
               return {clientId:c.id,name:c.name,phone:c.phone,days,
-                message:birthdayMessage(c.name,bizSafe,settings.automations).concat("\n\n",MARKETING_FOOTER)};
+                message:birthdayMessage(c.name,bizSafe,settings.automations,getActiveLang()).concat("\n\n",MARKETING_FOOTER)};
             });
             const coldTargets=coldClients.filter(canMarket).map(c=>({clientId:c.id,name:c.name,phone:c.phone,days:getDaysSince(c.id),
-              message:`שלום ${c.name}! \nמתגעגעים אליך${bizSafe?` ב${bizSafe}`:""}!\nמזמן לא ראינו אותך, נשמח לפנק אותך בטיפול \nרוצה לקבוע תור? פשוט תכתבי לנו `.concat("\n\n",MARKETING_FOOTER)}));
+              message:(getActiveLang()!=="he"?promo.missYou(getActiveLang(),c.name):`שלום ${c.name}! \nמתגעגעים אליך${bizSafe?` ב${bizSafe}`:""}!\nמזמן לא ראינו אותך, נשמח לפנק אותך בטיפול \nרוצה לקבוע תור? פשוט תכתבי לנו `).concat("\n\n",MARKETING_FOOTER)}));
             const weekAgo=formatDate(new Date(now.getTime()-7*86400000));
             const reviewClientIds=[...new Set(appointments.filter(a=>a.date&&a.date>=weekAgo&&a.date<=today).map(a=>String(a.client_id)))];
             // Her Google review link when she set one: the ask used to give the client nowhere to write it. (The home
@@ -10886,7 +10887,7 @@ ${MARKETING_FOOTER}`))}`;
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)"}}>{countHe(audienceClients.length,"לקוחה אחת","לקוחות","אין לקוחות")} {tr("עם טלפון והסכמה לדיוור בקבוצה זו")}</p>
  <button onClick={()=>{
                     if(!waBroadcastMsg.trim()){toast(tr("עוד לא כתבת הודעה"),"error");return;}
-                    waSendGroup(audienceClients.map(c=>({clientId:c.id,name:c.name,phone:c.phone,message:withMarketingFooter(`שלום ${c.name}! ${waBroadcastMsg}`)})));
+                    waSendGroup(audienceClients.map(c=>({clientId:c.id,name:c.name,phone:c.phone,message:withMarketingFooter(getActiveLang()!=="he"?`${promo.hello(getActiveLang(),c.name||"")} ${waBroadcastMsg}`:`שלום ${c.name}! ${waBroadcastMsg}`)})));
                   }} className="wa-btn" style={{padding:"9px 18px",fontSize:"var(--t-xs)"}}>{tr("שלחי לקבוצה")}</button>
  </div>
  </div>

@@ -19,7 +19,8 @@ export function firstNameOf(name: unknown): string {
 export function personaliseWinback(message: string, name: unknown): string {
   const first = firstNameOf(name)
   if (!first) return message
-  return message.replace(/^שלום!/, `שלום ${first}!`)
+  // Arabic / English defaults (lib/promoText.ts missYou) open with "مرحبا 💗" / "Hi 💗".
+  return message.replace(/^שלום!/, `שלום ${first}!`).replace(/^مرحبا 💗/, `مرحبا ${first} 💗`).replace(/^Hi 💗/, `Hi ${first} 💗`)
 }
 
 export type LapsedRow = { id: string; phone?: string | null; hasPhone?: boolean }

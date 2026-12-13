@@ -26,7 +26,7 @@ ok('spam law: applied where messages leave (server sender and the app\'s wa.me l
   assert.ok(/export async function sendWhatsApp\(phone, message, options = \{\}\) \{[\s\S]{0,900}message = withAdLabel\(message, promoLang\);\s*\/\/ First check, before even the phone format/.test(wa), 'first thing in sendWhatsApp, before it is logged or queued (the Arabic lookup only for promotional text)');
   const app = raw('app/beautyos.jsx');
   assert.ok(app.includes('encodeURIComponent(withAdLabel(msg, getActiveLang()))'), 'waMsg (single and group sends), in the business language');
-  assert.ok(app.includes('encodeURIComponent(withAdLabel(`שלום'), 'the gap-fill compose links');
+  assert.ok(app.includes('encodeURIComponent(withAdLabel(`${getActiveLang()!=="he"?promo.hello(') && app.includes('${MARKETING_FOOTER}`,getActiveLang()))'), 'the gap-fill compose links, in the business language');
 });
 
 ok('yom tov: the calendar knows the days', () => {
