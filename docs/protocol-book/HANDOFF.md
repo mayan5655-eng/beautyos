@@ -43,8 +43,11 @@ Read this first in a new Claude Code session (local or cloud). Branch: `feat/pro
 1. DONE (13 Dec 2026): English web edition. Still open for it: UK reviewer pass over moments-en.json (translated from Hebrew,
    not reviewed by a UK professional); English printable documents centre; English step videos; flipbook once EN page pictures exist.
    Known weak search queries in EN: "roaccutane wax" ranks 15.25 around 12th, "blood thinners" is weak.
-   Service workers: the Hebrew sw.js (scope /) deletes every other cache on activate, including the English `pbe-` one, so a Hebrew
-   deploy makes English readers re-download for offline use (it does so by itself when they are online). A one-line change in
-   gen_web.mjs sw.js (delete only caches starting with `pb-`) would fix it, but it changes the Hebrew output, so it needs the owner's OK.
+   Service workers (fixed 13 Dec 2026, owner approved): Hebrew (scope /, caches `pb-<ver>`) and English (scope /en/, caches
+   `pbe-<ver>`) now only ever delete caches with their own prefix on activate, so neither edition wipes the other's offline copy.
+   Before the fix a first Hebrew visit deleted the English cache. Storage keys are separate too (`pb-fav` / `pb-en-fav`, etc.).
+   The only Hebrew output that changed is sw.js (that one filter); sites/protocol-book-web/sw.js was patched the same way.
+   Tested on one origin (Hebrew at /, English at /en/): both downloaded, both open offline, a simulated Hebrew deploy leaves the
+   English cache intact and Hebrew re-saves itself, removing one download leaves the other (30 checks; the old sw.js fails 4 of them).
 2. UK sales page once Gumroad exists. Instagram story assets: re-render with a real CTA once payment is live.
 3. Recheck UK licensing after 13 Jan 2027 (update 1.23 and its "Last checked" line).
