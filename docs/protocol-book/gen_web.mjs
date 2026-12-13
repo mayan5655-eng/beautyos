@@ -31,7 +31,7 @@ const fnv = s => { let h = 0x811c9dc5; for (const c of s) { h ^= c.codePointAt(0
 const HASH = fnv(CODE);
 // selling on (Hebrew only): personal codes from Grow + a price. Off: no sales page, no /api, the shared-code gate as before
 const PRICE = existsSync(path.join(DIR, 'price.json')) ? JSON.parse(readFileSync(path.join(DIR, 'price.json'), 'utf8')) : {};
-const PB_PRICE = Number(process.env.PB_PRICE || PRICE.price || 0), PB_PRICE_WAS = Number(process.env.PB_PRICE_WAS || PRICE.was || 0);
+const PB_PRICE = Number(process.env.PB_PRICE || PRICE.price || 0), PB_PRICE_WAS = Number(process.env.PB_PRICE_WAS || 0); // a crossed-out 'regular price' only once it was really charged (lawyer Q17), so not from price.json
 const PC = !EN && process.env.PB_PERSONAL_CODES === '1' && PB_PRICE > 0;
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const clean = s => String(s ?? '').replace(/<[^>]+>/g, '').replace(/\[\[(.+?)\]\]/g, '$1').trim();
