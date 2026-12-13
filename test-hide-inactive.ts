@@ -84,13 +84,13 @@ await ok('help page in the app: computed from her settings and the server switch
   assert.ok(app.includes('helpSectionsFor(businessFieldsOf(settings), helpGatesFor(settings, deployFlags))'));
   assert.ok(app.includes('const deployFlags = useDeployFlags();'));
   const hook = rd('app/useDeployFlags.js');
-  assert.match(hook, /const OFF = \{ grow: false, billing: false, autoSend: false, botAuto: false \}/);
+  assert.match(hook, /const OFF = \{ grow: false, billing: false, autoSend: false, botAuto: false, botConnect: false \}/);
   assert.match(hook, /fetch\('\/api\/feature-visibility'/);
   const route = rd('app/api/feature-visibility/route.ts');
   assert.match(route, /isUtilityAutoSendEnabled/);
   assert.match(route, /deployFlagsFor\(String\(tenantId\)\)/);
-  assert.deepEqual(deployFlagsFor(T, {}), { grow: false, billing: false, botAuto: false });
-  assert.deepEqual(deployFlagsFor(T, { GROW_UI_ENABLED: '1', BILLING_UI_ENABLED: 'true' }), { grow: true, billing: true, botAuto: false });
+  assert.deepEqual(deployFlagsFor(T, {}), { grow: false, billing: false, botAuto: false, botConnect: false });
+  assert.deepEqual(deployFlagsFor(T, { GROW_UI_ENABLED: '1', BILLING_UI_ENABLED: 'true' }), { grow: true, billing: true, botAuto: false, botConnect: false });
   assert.equal(deployFlagsFor(T, { GROW_UI_ENABLED: '1', GROW_ALLOWED_TENANTS: 'someone-else' }).grow, false, 'Grow on for other businesses only: off for her');
 });
 

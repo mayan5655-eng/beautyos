@@ -6,6 +6,7 @@
 //   grow      the Grow screens are on for her business (GROW_UI_ENABLED, GROW_ALLOWED_TENANTS)
 //   billing   the subscription screens are on (BILLING_UI_ENABLED)
 //   botAuto   the bot's "send simple answers by itself" switch may be shown (lib/botAuto.ts botAutoEnabled)
+//   botConnect  the screen that connects her own WhatsApp number may be shown (lib/greenApi/connect.ts)
 //   autoSend  the central number sends WhatsApp messages by itself (platform_settings, lib/platformSettings.js; fails closed)
 // Booleans only: no tenant data, no secrets. Any failure answers all false, which hides rather than promises.
 import { NextResponse } from 'next/server';
@@ -18,7 +19,7 @@ import { isUtilityAutoSendEnabled } from '@/lib/platformSettings';
 export const dynamic = 'force-dynamic';
 
 const admin = () => createClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.SUPABASE_SERVICE_ROLE_KEY!, { auth: { persistSession: false, autoRefreshToken: false } });
-const OFF = { success: true, grow: false, billing: false, autoSend: false, botAuto: false };
+const OFF = { success: true, grow: false, billing: false, autoSend: false, botAuto: false, botConnect: false };
 
 export async function GET() {
   try {

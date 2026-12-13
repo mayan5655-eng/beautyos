@@ -100,6 +100,7 @@ import { supportWhatsAppUrl, SUPPORT_WHATSAPP_MESSAGE, SUPPORT_TEAM_HE } from "@
 import HelpChat from "./HelpChat";
 const LeadImportModal = dynamic(() => import("./LeadImportModal"), { ssr: false });
 const LapsedClientsModal = dynamic(() => import("./LapsedClientsModal"), { ssr: false });
+const WhatsAppConnect = dynamic(() => import("./WhatsAppConnect"), { ssr: false });
 // Loaded after the home screen is up: it pulls the template catalogue for today's post suggestion.
 const MarketingToday = dynamic(() => import("./MarketingToday"), { ssr: false });
 import { canMarket, marketingStatus, withMarketingFooter, withAdLabel, consentFields, optOutFields, MARKETING_FOOTER } from "@/lib/marketingConsent";
@@ -13703,11 +13704,13 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
  </>)}
  {inG("advanced")&&(<>
+ {/* Her own WhatsApp number for the bot (app/WhatsAppConnect.jsx): only for a business the pilot allows (deployFlags.botConnect).
+     Connecting writes settings.green_api_instance, which opens the bot section below. */}
+ {deployFlags.botConnect&&<WhatsAppConnect pc={pc} onChange={(id)=>setSettings(prev=>({...prev,green_api_instance:id}))}/>}
  {/* The inbound bot answers messages that arrive on a GreenAPI instance
-     mapped to this tenant (settings.green_api_instance). Nothing in the
-     product writes that column any more - per-tenant instances were
-     retired - so only a tenant mapped by hand can ever receive an inbound
-     message. Showing bot toggles to everyone else configured a bot that
+     mapped to this tenant (settings.green_api_instance), written by SQL or,
+     for a pilot business, by the connect screen above (app/WhatsAppConnect.jsx).
+     Only a mapped tenant can ever receive an inbound message. Showing bot toggles to everyone else configured a bot that
      could never be triggered. The section renders only for a mapped tenant. */}
  {!!(settings.green_api_instance&&String(settings.green_api_instance).trim())&&(
  <div style={{borderTop:"1px solid var(--line)",paddingTop:12,marginTop:4}}>

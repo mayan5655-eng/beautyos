@@ -25,6 +25,7 @@ const OWNER_FILES = [
       'app/GrowCard.jsx',
       'app/BillingCard.jsx',
       'app/LapsedClientsModal.jsx',
+      'app/WhatsAppConnect.jsx',
       'app/UpgradesStore.jsx',
       'app/ProductsPanel.jsx',
       'app/SourceReport.jsx',
