@@ -91,7 +91,7 @@ export default function BotAddon({ pc, onChange }) {
   );
 
   return (
-    <div style={{ borderTop: '1px solid var(--line)', paddingTop: 12, marginTop: 4, marginBottom: 12, direction: uiDir() }}>
+    <div id="bot-addon" style={{ borderTop: '1px solid var(--line)', paddingTop: 12, marginTop: 4, marginBottom: 12, direction: uiDir() }}>
       <p style={{ fontSize: 'var(--t-sm)', color: 'var(--ink-2)', marginBottom: 6, fontWeight: 600 }}>{tr('בוט ווטסאפ חכם')}</p>
 
       {st.view === 'offer' && (

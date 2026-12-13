@@ -1786,7 +1786,8 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   const openAddonsRef = useRef(null);
   // `target` (the upgrades store): "billing-card" to save a card, "business-referral" for the invite link; default the add-ons.
   openAddonsRef.current = (target = "billing-addons") => {
-    setSettingsGroup("business");
+    // The bot add-on lives in the advanced group (app/BotAddon.jsx); every other target is in the business group.
+    setSettingsGroup(target === "bot-addon" ? "advanced" : "business");
     openSettings();
     setTimeout(() => { try { document.getElementById(target)?.scrollIntoView({ block: "start", behavior: "smooth" }); } catch { /* not rendered yet */ } }, 700);
   };
@@ -8691,7 +8692,8 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
       {/* "שדרוגים" (app/UpgradesStore.jsx): renders nothing unless one of its switches is on. */}
       <UpgradesStore toast={toast} isDemo={isDemoTenantId(settings?.tenant_id)}
         onOpenCard={()=>{setSelectedClient(null);openAddonsRef.current?.("billing-card");}}
-        onOpenReferral={()=>{setSelectedClient(null);openAddonsRef.current?.("business-referral");}}/>
+        onOpenReferral={()=>{setSelectedClient(null);openAddonsRef.current?.("business-referral");}}
+        onOpenBot={()=>{setSelectedClient(null);openAddonsRef.current?.("bot-addon");}}/>
 
       {/* -- Onboarding walkthrough -- six steps, once per tenant, resumable -- */}
       {tourStep !== null && tourStep !== undefined && (

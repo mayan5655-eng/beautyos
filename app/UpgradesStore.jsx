@@ -281,7 +281,7 @@ const text = { fontSize: 'var(--t-sm)', color: 'var(--ink-2)', lineHeight: 1.7 }
 const title = { fontSize: 'var(--t-md)', fontWeight: 700, color: 'var(--ink)' };
 
 /** The store's body, separate from the sheet so a test can render each state. */
-export function StoreBody({ d, view, busy, err, consentOk, isDemo, onView, onBuy, onAnnual, onConsent, onOpenCard, onOpenReferral, onClose }) {
+export function StoreBody({ d, view, busy, err, consentOk, isDemo, onView, onBuy, onAnnual, onConsent, onOpenCard, onOpenReferral, onOpenBot, onClose }) {
   const cards = storeCards(d);
   const demo = isDemo || d?.demo;
   const card = d?.card || null;
@@ -412,6 +412,16 @@ export function StoreBody({ d, view, busy, err, consentOk, isDemo, onView, onBuy
             </div>
           );
         }
+        if (c.kind === 'bot') {
+          return (
+            <div key="bot" data-testid="upgrade-card-bot" style={cardBox}>
+              <p style={title}>{tr("בוט ווטסאפ חכם")}</p>
+              <p style={{ ...text, marginTop: 2 }}>{tr("עונה ללקוחות שלך בווטסאפ בכל שעה ומציע להן תורים פנויים מהיומן.")} {tr("{0} לחודש", [priceHe(c.price)])}. {tr(priceNoteHe())}.</p>
+              {c.view === 'active' && <p style={{ ...text, color: 'var(--ink)', fontWeight: 700, marginTop: 8 }}>{tr("הבוט פעיל אצלך")}</p>}
+              <button type="button" data-testid="upgrade-bot" style={{ ...(c.view === 'active' ? ghostBtn : primaryBtn), width: '100%', marginTop: 10 }} onClick={onOpenBot}>{c.view === 'active' ? tr("לניהול הבוט") : c.view === 'lapsed' ? tr("להפעלה מחדש") : tr("לפרטים ולהפעלה")}</button>
+            </div>
+          );
+        }
         return (
           <div key="referral" data-testid="upgrade-card-referral" style={{ ...cardBox, background: 'var(--k-petal)' }}>
             <p style={title}>{tr("חברה מביאה חברה")}</p>
@@ -424,7 +434,7 @@ export function StoreBody({ d, view, busy, err, consentOk, isDemo, onView, onBuy
   );
 }
 
-export default function UpgradesStore({ toast, isDemo, onOpenCard, onOpenReferral }) {
+export default function UpgradesStore({ toast, isDemo, onOpenCard, onOpenReferral, onOpenBot }) {
   const d = useUpgrades();
   const [open, setOpen] = useState(false);
   const [view, setView] = useState(null);
@@ -536,6 +546,7 @@ export default function UpgradesStore({ toast, isDemo, onOpenCard, onOpenReferra
           onView={goTo} onBuy={buy} onAnnual={switchAnnual} onConsent={setConsentOk}
           onOpenCard={() => { setOpen(false); goTo(null); onOpenCard?.(); }}
           onOpenReferral={() => { setOpen(false); goTo(null); onOpenReferral?.(); }}
+          onOpenBot={() => { setOpen(false); goTo(null); onOpenBot?.(); }}
           onClose={close} />
       </div>
     </Sheet>,

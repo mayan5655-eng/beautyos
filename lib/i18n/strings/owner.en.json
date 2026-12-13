@@ -3345,5 +3345,10 @@
   "החיוב הקודם עוד בטיפול. אין צורך ללחוץ שוב.": "The previous charge is still being processed. No need to tap again.",
   "הבוט עוד לא זמין לרכישה. כתבי לנו ונסדר את זה.": "The bot can't be bought yet. Write to us and we'll sort it out.",
   "אם המנוי לא יחודש, החיבור לווטסאפ יוסר ב-{0}.": "If the subscription isn't renewed, the WhatsApp connection is removed on {0}.",
-  "אם הבוט לא יופעל מחדש, החיבור לווטסאפ יוסר ב-{0}. אחר כך אפשר יהיה לחבר שוב.": "If the bot isn't turned back on, the WhatsApp connection is removed on {0}. You can connect again afterwards."
+  "אם הבוט לא יופעל מחדש, החיבור לווטסאפ יוסר ב-{0}. אחר כך אפשר יהיה לחבר שוב.": "If the bot isn't turned back on, the WhatsApp connection is removed on {0}. You can connect again afterwards.",
+  "הבוט פעיל אצלך": "Your bot is active",
+  "להפעלה מחדש": "Turn it back on",
+  "לניהול הבוט": "Manage the bot",
+  "לפרטים ולהפעלה": "Details and activation",
+  "עונה ללקוחות שלך בווטסאפ בכל שעה ומציע להן תורים פנויים מהיומן.": "Answers your clients on WhatsApp at any hour and offers them free slots from your calendar."
 }

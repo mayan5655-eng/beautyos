@@ -12,6 +12,7 @@ import { addDays, releaseDateOf, releaseDue, releaseUnpaidBotInstances, RELEASE_
 import { partnerInstanceIds } from './lib/greenApi/connect.ts';
 import { botNotice, renewsTomorrow, releaseSoon, type BotNoticeKey } from './lib/botNotices.ts';
 import { botNoticeSender } from './lib/botNoticesRun.ts';
+import { storeCards, upgradesFlagsOn } from './lib/upgradesStore.ts';
 
 const raw = (p: string) => readFileSync(p, 'utf8');
 const T = '22222222-3333-4444-5555-666666666666';
@@ -285,5 +286,20 @@ const cd = raw('app/api/billing/charge-due/route.ts');
 assert.match(cd, /onLapse: \(row\) => \{ void tell\('lapsed', row\); \}/);
 assert.match(cd, /onReleased: \(row\) => \{ void tell\('released', row\); \}/);
 assert.match(cd, /sendScheduledBotNotices\(db, process\.env, tell\)/);
+
+// ── the card in the upgrades store ──
+{
+  const d: any = { success: true, billing: true, configured: true, card: null, subStatus: null, nextChargeAt: null, packs: [], annual: null, referrals: false, bot: { offer: true, view: 'offer', price: 149 } };
+  assert.equal(upgradesFlagsOn({ NEXT_PUBLIC_BOT_ADDON: '1' }), true);
+  assert.deepEqual(storeCards(d, { NEXT_PUBLIC_BOT_ADDON: '1' }), [{ kind: 'bot', view: 'offer', price: 149 }]);
+  assert.deepEqual(storeCards(d, {}), [], 'flag off: no card');
+  assert.deepEqual(storeCards({ ...d, bot: null }, { NEXT_PUBLIC_BOT_ADDON: '1' }), [], 'not offered to her: no card');
+  const up = raw('app/api/billing/upgrades/route.ts');
+  assert.ok(up.indexOf('callerIsOwner(admin(), tenantId, user.id)') < up.indexOf('out.bot = {'), 'owner only');
+  assert.match(raw('app/UpgradesStore.jsx'), /data-testid="upgrade-card-bot"/);
+  assert.match(app, /onOpenBot=\{\(\)=>\{setSelectedClient\(null\);openAddonsRef\.current\?\.\("bot-addon"\);\}\}/);
+  assert.match(app, /setSettingsGroup\(target === "bot-addon" \? "advanced" : "business"\)/);
+  assert.match(raw('app/BotAddon.jsx'), /id="bot-addon"/);
+}
 
 console.log('ok - bot add-on');

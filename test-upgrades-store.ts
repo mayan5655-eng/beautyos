@@ -186,7 +186,7 @@ await ok('the routes: rate-limited, tenant from the session, a requestId replay,
   assert.match(addon, /finally \{\s*running\.delete\(lock\)/, 'the lock is always released');
   assert.match(addon, /'in-progress':/);
   const up = read('app/api/billing/upgrades/route.ts');
-  assert.match(up, /if \(!packsOn && !annualOn && !refOn\) return NextResponse\.json\(\{ success: false, hidden: true \}\)/, 'all off: reads nothing');
+  assert.match(up, /if \(!packsOn && !annualOn && !refOn && !botOn\) return NextResponse\.json\(\{ success: false, hidden: true \}\)/, 'all off: reads nothing');
   assert.match(up, /checkTenantLimit\(tenantId, 'billing-upgrades'\)/);
   assert.match(up, /callerTenantId\(session\)/, 'the tenant comes from her session');
   assert.doesNotMatch(up, /token_ref|select\('\*'\)/, 'the card token is never read');
