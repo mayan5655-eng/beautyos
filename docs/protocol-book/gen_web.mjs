@@ -4,7 +4,7 @@
 // anyone can read the page source, the same as anyone can forward the PDF).
 // Not published anywhere by this script. Publishing is the owner's decision.
 // Usage: WEB_CODE=<code> node gen_web.mjs   (run render.mjs, gen_finder.py, gen_ask.mjs, gen_handouts.mjs first)
-import { readFileSync, writeFileSync, readdirSync, mkdirSync, copyFileSync, rmSync, existsSync, statSync } from 'node:fs';
+import { readFileSync, writeFileSync, readdirSync, mkdirSync, copyFileSync, cpSync, rmSync, existsSync, statSync } from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { cardHtml, CARD_CSS, CARD_CSS_EN } from './card_lib.mjs';
@@ -29,13 +29,17 @@ rmSync(WEB, { recursive: true, force: true }); mkdirSync(WEB, { recursive: true 
 const CODE = (process.env.WEB_CODE || 'kalmea').trim().toLowerCase();
 const fnv = s => { let h = 0x811c9dc5; for (const c of s) { h ^= c.codePointAt(0); h = Math.imul(h, 0x01000193) >>> 0; } return h.toString(36); };
 const HASH = fnv(CODE);
+// selling on (Hebrew only): personal codes from Grow + a price. Off: no sales page, no /api, the shared-code gate as before
+const PRICE = existsSync(path.join(DIR, 'price.json')) ? JSON.parse(readFileSync(path.join(DIR, 'price.json'), 'utf8')) : {};
+const PB_PRICE = Number(process.env.PB_PRICE || PRICE.price || 0), PB_PRICE_WAS = Number(process.env.PB_PRICE_WAS || PRICE.was || 0);
+const PC = !EN && process.env.PB_PERSONAL_CODES === '1' && PB_PRICE > 0;
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const clean = s => String(s ?? '').replace(/<[^>]+>/g, '').replace(/\[\[(.+?)\]\]/g, '$1').trim();
 
 // shared head bits: gate, home-screen icon, no indexing, offline cache
 // storage keys: the English edition lives at /en/ on the same origin as the Hebrew one, so every key and cache name differs
 const K = { unlock: T('pb-unlock', 'pb-unlock-en'), recent: T('pb-recent', 'pb-en-recent'), fav: T('pb-fav', 'pb-en-fav'), offline: T('pb-offline', 'pb-en-offline'), cache: T('pb-', 'pbe-') };
-const GATE = `<script>(function(){var ok=false;try{ok=localStorage.getItem('${K.unlock}')===${JSON.stringify(HASH)}}catch(e){}
+const GATE = PC ? '<script>window.PB_PERSONAL=true</script><script src="unlock.js"></script>' : `<script>(function(){var ok=false;try{ok=localStorage.getItem('${K.unlock}')===${JSON.stringify(HASH)}}catch(e){}
 if(!ok&&!/(^|\\/)(index\\.html)?$/.test(location.pathname))location.replace('index.html');
 if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost'))navigator.serviceWorker.register('sw.js');})()</script>`;
 // the book's address, for the link preview picture (WhatsApp and others need a full address)
@@ -249,7 +253,9 @@ const BOOK = (w) => `<img class="book" style="--bw:${w}px" src="img/book-3d.webp
 let ask = readFileSync(path.join(SRC, 'ask.html'), 'utf8');
 ask = ask.replace(/bonus-moments\.pdf#page=(\d+)/g, (_, p) => `m-${M.moments[Number(p) - 2].id}.html`);
 if (/bonus-moments\.pdf/.test(ask)) throw new Error('moment link left');
-const LOCK = `<div id="lock" hidden>${BOOK(210)}<h1>${BOOK_NAME}</h1><p class="sub">${T('כתבי את קוד הכניסה שקיבלת עם הספר. צריך לעשות את זה פעם אחת בכל טלפון.', 'Enter the access code you received with the book. You only need to do this once on each phone.')}</p>
+const LOCK = PC ? `<div id="lock" hidden>${BOOK(210)}<h1>${BOOK_NAME}</h1><p class="sub">כתבי את הקוד האישי שקיבלת אחרי התשלום. צריך לעשות את זה פעם אחת בכל טלפון.</p>
+<form class="box" id="lf"><input id="lc" placeholder="הקוד האישי" autocomplete="off" aria-label="הקוד האישי"><button>כניסה</button></form><p id="le" class="none" hidden></p><p class="sub" style="text-align:center"><a href="sales.html" style="color:#1F3A30;font-weight:700">עוד אין לך את הספר? לרכישה</a></p></div>
+<script>(function(){if(!(window.PBU&&PBU.unlocked))return;var go=function(){setTimeout(function(){document.getElementById('res').scrollIntoView({behavior:'smooth',block:'start'})},60)};document.getElementById('f').addEventListener('submit',go);document.getElementById('ex').addEventListener('click',go)})()</script>` : `<div id="lock" hidden>${BOOK(210)}<h1>${BOOK_NAME}</h1><p class="sub">${T('כתבי את קוד הכניסה שקיבלת עם הספר. צריך לעשות את זה פעם אחת בכל טלפון.', 'Enter the access code you received with the book. You only need to do this once on each phone.')}</p>
 <form class="box" id="lf"><input id="lc" placeholder="${T('קוד הכניסה', 'Access code')}" autocomplete="off" aria-label="${T('קוד הכניסה', 'Access code')}"><button>${T('כניסה', 'Enter')}</button></form><p id="le" class="none" hidden>${T('הקוד לא נכון. בדקי את הקוד במייל שקיבלת עם הספר.', 'That code is not right. Check the email you received with the book.')}</p></div>
 <script>(function(){var H=${JSON.stringify(HASH)};var f=function(s){var h=0x811c9dc5;for(var c of s){h^=c.codePointAt(0);h=Math.imul(h,0x01000193)>>>0}return h.toString(36)};
 var ok=false;try{ok=localStorage.getItem('${K.unlock}')===H}catch(e){}var app=document.getElementById('app'),lock=document.getElementById('lock');
@@ -292,14 +298,15 @@ if (FLIP) {
   if (existsSync(path.join(OUT, 'flip-links.json'))) copyFileSync(path.join(OUT, 'flip-links.json'), path.join(WEB, 'flip-links.json'));
 }
 // sales page: only when buying is really on (personal codes + price); otherwise nothing about buying exists on the site
-const PRICE = existsSync(path.join(DIR, 'price.json')) ? JSON.parse(readFileSync(path.join(DIR, 'price.json'), 'utf8')) : {};
-const PB_PRICE = Number(process.env.PB_PRICE || PRICE.price || 0), PB_PRICE_WAS = Number(process.env.PB_PRICE_WAS || PRICE.was || 0);
-if (!EN && process.env.PB_PERSONAL_CODES === '1' && PB_PRICE > 0) {
+if (PC) {
+  // the Grow functions (/api/buy, /api/thanks, /api/notify, /api/check) and the personal-code gate
+  cpSync(path.join(DIR, 'web-api/api'), path.join(WEB, 'api'), { recursive: true });
+  copyFileSync(path.join(DIR, 'web-api/unlock.js'), path.join(WEB, 'unlock.js'));
   [861, 915, 916].forEach((pg, i) => { const f = path.join(OUT, 'flip', `p-${String(pg).padStart(4, '0')}.webp`); if (existsSync(f)) copyFileSync(f, path.join(WEB, 'img', `sample-${i + 1}.webp`)); });
   writeFileSync(path.join(WEB, 'sales.html'), salesPage({ price: PB_PRICE, was: PB_PRICE_WAS, pages: BOOK_PAGES.kalmea || 0, chapterList: CHAPS.map(c => c.title), protocols: readdirSync(path.join(DIR, 'protocols')).filter(f => f.endsWith('.json')).length,
     foundations: readdirSync(path.join(DIR, 'foundations')).filter(f => f.endsWith('.json')).length, chapters: CHAPS.length, videos: nv, docs: 1037 }));
 }
-const ALL = ['index.html', 'fx.js', ...(FLIP ? ['page-flip.browser.js'] : []), 'img/book-cover.jpg', 'img/book-3d.webp', 'manifest.webmanifest', ...readdirSync(WEB).filter(x => /\.(html|ttf|png)$/.test(x)), ...[...PICS].map(x => `img/${x}`)];
+const ALL = ['index.html', 'fx.js', ...(PC ? ['unlock.js'] : []), ...(FLIP ? ['page-flip.browser.js'] : []), 'img/book-cover.jpg', 'img/book-3d.webp', 'manifest.webmanifest', ...readdirSync(WEB).filter(x => /\.(html|ttf|png)$/.test(x)), ...[...PICS].map(x => `img/${x}`)];
 const VER = fnv(ALL.join() + fnv(ask) + n);
 const MB = Math.round((ALL.filter(x => x !== 'index.html' && existsSync(path.join(WEB, x))).reduce((a, x) => a + statSync(path.join(WEB, x)).size, 0) + Buffer.byteLength(ask)) / 1e6 / 5) * 5;
 const PDF_URL = EN ? '' : (process.env.PDF_URL ?? (existsSync(path.join(DIR, 'pdf-url.txt')) ? readFileSync(path.join(DIR, 'pdf-url.txt'), 'utf8') : '')).trim();
@@ -345,10 +352,10 @@ writeFileSync(path.join(WEB, 'manifest.webmanifest'), JSON.stringify({ name: BOO
 writeFileSync(path.join(WEB, 'robots.txt'), 'User-agent: *\nDisallow: /\n'); // paid content: keep every page out of search engines
 writeFileSync(path.join(WEB, 'robots.txt'), 'User-agent: *\nDisallow: /\n');
 writeFileSync(path.join(WEB, 'sw.js'), `// network first, cache as fallback: pages already opened work without reception
-const C='${K.cache}${VER}';self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(['index.html','finder.html','moments.html','Heebo.ttf','fx.js','icon.png','img/book-cover.jpg','img/book-3d.webp'])))});
+const C='${K.cache}${VER}';self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(['index.html','finder.html','moments.html','Heebo.ttf','fx.js',${PC ? "'unlock.js'," : ''}'icon.png','img/book-cover.jpg','img/book-3d.webp'])))});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C&&x.indexOf('${K.cache}')===0).map(x=>caches.delete(x))))));
 // weak reception: after 3.5 seconds a saved copy is used if there is one (the network answer still refreshes the cache)
-self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||/\\.mp4(\\?|$)/.test(e.request.url)||new URL(e.request.url).origin!==location.origin)return;
+self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||/\\.mp4(\\?|$)/.test(e.request.url)${PC ? "||/\\/api\\//.test(e.request.url)" : ''}||new URL(e.request.url).origin!==location.origin)return;
 const net=fetch(e.request).then(r=>{if(r.ok){const cp=r.clone();caches.open(C).then(c=>c.put(e.request,cp))}return r});
 e.respondWith(new Promise(res=>{let done=false;const fb=()=>caches.match(e.request,{ignoreSearch:true}).then(m=>{if(m&&!done){done=true;res(m)}return m});
 const t=setTimeout(fb,3500);net.then(r=>{clearTimeout(t);if(!done){done=true;res(r)}}).catch(()=>{clearTimeout(t);fb().then(m=>{if(!done){done=true;res(m||Response.error())}})})}))});`);

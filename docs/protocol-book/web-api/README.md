@@ -170,7 +170,17 @@ Calls are allowed from the browser, but we call from the server so the refund st
 Not verified: the live call itself, and the exact key format (taken from the docs' example `85DB562A-C11D4B06-A2335A6B-8C079166`).
 Revoked when refunded, chargebacked, disputed and not won, or listed in `PB_REVOKED`.
 
-## Wiring (to do in gen_web.mjs and vercel.json, not done here)
+## Wiring (done 13 Dec 2026)
+
+Build the selling site with `PB_PERSONAL_CODES=1 PB_PRICE=179 WEB_CODE=<code> node gen_web.mjs && node gen_docs.mjs`.
+That copies `api/` and `unlock.js`, swaps the gate for the personal-code gate (no legacy shared code), adds a
+"לרכישה" link to sales.html on the lock screen, and makes `sw.js` skip `/api/`. `vercel.json` has `no-store` on `/api/`.
+Publish keeps `/en/`: `find sites/protocol-book-web -mindepth 1 -maxdepth 1 ! -name vercel.json ! -name en -exec rm -rf {} +`,
+then the copy, then `git checkout -- sites/protocol-book-web/docs` (gen_docs PDFs differ only by timestamp).
+The Grow variables are set for Preview only: book.kalmea.app (production) must not get this build until they are
+set for Production too, or nobody can unlock.
+
+Original plan, kept for reference:
 
 See the report of this change for the exact snippet. In short:
 1. Behind `PB_PERSONAL_CODES === '1'` at build time: copy `web-api/api/` to `out/web/api/` and `web-api/unlock.js` to
