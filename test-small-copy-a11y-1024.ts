@@ -26,7 +26,7 @@ assert.equal(fmtDateHe('לא תאריך'), 'לא תאריך');
 
 // Skin scan photo slots are keyboard buttons.
 const scan = read('./app/skin-scan/page.jsx');
-assert.ok(scan.includes('role="button" tabIndex={0} aria-label={`צילום ${a.label}'), 'photo slots reachable by keyboard and screen reader');
+assert.ok(scan.includes('role="button" tabIndex={0} aria-label={a.req ? `צילום ${a.label} (חובה)`'), 'photo slots reachable by keyboard and screen reader');
 
 // Client-facing pages carry their own title, not Kalmea's slogan.
 for (const f of ['./app/form/layout.tsx', './app/review/layout.tsx', './app/community/layout.tsx', './app/skin-scan/layout.tsx', './app/confirm/layout.tsx']) {

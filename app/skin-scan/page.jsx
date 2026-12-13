@@ -8,6 +8,9 @@ import { accentStyle } from "@/lib/theme";
 import { viewOfReport, ingredientsOf, refusalOf, isTenantId, INVALID_LINK_HE } from "@/lib/skinScanView";
 import { Watermark, PoweredBy } from "../PublicChrome";
 import { recommendProducts, orderText } from "@/lib/products";
+import { useTr } from "@/lib/i18n/useTr";
+import { LangProvider, useDocumentLang } from "@/lib/i18n/react";
+import { dirOf, localeOf } from "@/lib/i18n/core";
 
 // ============================================================
 // AI SKIN SCANNER PAGE  /skin-scan  (v7, clinical results view, 2026-11-04)
@@ -51,6 +54,18 @@ const SCAN_STEPS = [
 ];
 const STEP_MS = 3200;
 
+// The page speaks the BUSINESS's language (settings.branding.language, read by fetchPublicBranding): Hebrew, Arabic or English.
+// The Hebrew stays the source and the key (lib/i18n/tr.ts); a Hebrew business sees exactly the words it always saw.
+// The words below come from lib/skinScanView.ts (zones, levels) and lib/products.ts (routine step types) in Hebrew; written out
+// here so the extractor (scripts/i18n-extract.mjs) asks for each translation. Anything else passes through unchanged.
+const viewWord = (tr, he) => ({
+  "מצח": tr("מצח"), "אזור העיניים": tr("אזור העיניים"), "אף": tr("אף"), "לחיים": tr("לחיים"), "סנטר": tr("סנטר"),
+  "קל": tr("קל"), "בינוני": tr("בינוני"), "בולט": tr("בולט"),
+  "ניקוי": tr("ניקוי"), "טונר": tr("טונר"), "סרום": tr("סרום"), "קרם לחות": tr("קרם לחות"), "הגנה מהשמש": tr("הגנה מהשמש"),
+  "קרם עיניים": tr("קרם עיניים"), "פילינג": tr("פילינג"), "מסכה": tr("מסכה"), "שמן פנים": tr("שמן פנים"), "רטינול": tr("רטינול"),
+  "ויטמין C": tr("ויטמין C"),
+}[he] || he);
+
 // Viewfinder geometry, in a 300x400 (3:4) box. The face oval is what the guide asks her to fill, and every zone
 // position on this page is a percentage of THAT oval, so the marks are an estimate of where the zone is, said so
 // on screen, never a face detection.
@@ -68,13 +83,14 @@ const OVAL_D = `M${OV.cx - OV.rx} ${OV.cy}a${OV.rx} ${OV.ry} 0 1 0 ${OV.rx * 2} 
 
 // The camera frame: guide (before / after the front photo), scan (the wait), map (the results).
 function Viewfinder({ src, mode, activeZones = [], marks = [], label, onPick }) {
+  const tr = useTr();
   const onPhoto = !!src;
   const line = onPhoto ? "rgba(255,255,255,0.92)" : "var(--pc-deep, #C48E87)";
   const bracket = onPhoto ? "rgba(255,255,255,0.95)" : INK;
   const eyeY = ovY(43);
   const body = (
     <>
-      {src ? <img src={src} alt={mode === "map" ? "תמונת החזית שלך עם האזורים מהדוח" : "תמונת החזית שלך"} className="ss-vf-img" /> : null}
+      {src ? <img src={src} alt={mode === "map" ? tr("תמונת החזית שלך עם האזורים מהדוח") : tr("תמונת החזית שלך")} className="ss-vf-img" /> : null}
       <svg viewBox="0 0 300 400" className="ss-vf-svg" aria-hidden="true">
         {onPhoto && <path d={`M0 0H300V400H0Z ${OVAL_D}`} fillRule="evenodd" fill={mode === "map" ? "rgba(20,24,22,0.22)" : "rgba(20,24,22,0.34)"} />}
         <ellipse cx={OV.cx} cy={OV.cy} rx={OV.rx} ry={OV.ry} fill="none" stroke={line} strokeWidth={mode === "guide" && !onPhoto ? 2 : 1.5} strokeDasharray={mode === "guide" ? "7 7" : "none"} opacity={mode === "map" ? 0.7 : 1} />
@@ -155,6 +171,11 @@ export default function SkinScanPage() {
   // Her products tagged for the home routine (app/api/products/public): name, brand, price and step types only. Empty unless she
   // turned products on, tagged some, and this is her signed link.
   const [shelf, setShelf] = useState([]);
+  // Her business's language, from the branding above (Hebrew until it loads, and when unset). The child components read it
+  // from the <LangProvider> this page renders; <html lang dir> follows it too.
+  const lang = brand?.language || "he";
+  const tr = useTr(lang);
+  useDocumentLang(lang);
 
   const fileRef = useRef(null);
   const leftRef = useRef(null);
@@ -294,7 +315,7 @@ export default function SkinScanPage() {
   // Her colour (safe-resolved in resolveBranding); null until branding loads,
   // which accentStyle renders as the default family.
   const accent = brand?.primary || null;
-  const ctaText = (brand?.ctaLabel || "קביעת תור לטיפול");
+  const ctaText = tr(brand?.ctaLabel || "קביעת תור לטיפול");
   const wa = normalizeWa(brand?.whatsappNumber);
 
   // Booking-intent capture: when she proceeds to Book WITH a phone already on
@@ -334,9 +355,9 @@ export default function SkinScanPage() {
   const book = bookHref();
   const pickBlocked = () => setGateError("לפני הצילום: אשרי שאת בת 18 ומעלה ואת ההסכמה לניתוח התמונה.");
   const angles = [
-    { key: "front", label: "חזית", req: true, thumb: preview, onPick: () => fileRef.current?.click() },
-    { key: "left", label: "פרופיל שמאל", req: false, thumb: leftPreview, onPick: () => leftRef.current?.click() },
-    { key: "right", label: "פרופיל ימין", req: false, thumb: rightPreview, onPick: () => rightRef.current?.click() },
+    { key: "front", label: tr("חזית"), req: true, thumb: preview, onPick: () => fileRef.current?.click() },
+    { key: "left", label: tr("פרופיל שמאל"), req: false, thumb: leftPreview, onPick: () => leftRef.current?.click() },
+    { key: "right", label: tr("פרופיל ימין"), req: false, thumb: rightPreview, onPick: () => rightRef.current?.click() },
   ];
   const taken = angles.filter((a) => a.thumb).length;
 
@@ -361,7 +382,8 @@ export default function SkinScanPage() {
   );
 
   return (
-    <div dir="rtl" className="ss-root" style={accentStyle(accent)}>
+    <LangProvider lang={lang}>
+    <div dir={dirOf(lang)} lang={lang} className="ss-root" style={accentStyle(accent)}>
       <style>{`
         .ss-root { font-family: var(--font-assistant),'Assistant',sans-serif; background: var(--brand-cream, #FBF8F1); min-height: 100dvh; display: flex; flex-direction: column; align-items: center; padding: 0 0 48px; color: ${INK}; position: relative; z-index: 0; overflow-x: hidden; }
         .ss-root *, .ss-root *::before, .ss-root *::after { box-sizing: border-box; }
@@ -421,11 +443,11 @@ export default function SkinScanPage() {
         .ss-slot[data-req="true"]:not([data-filled="true"]) { border-color: var(--pc-deep, #C48E87); }
         .ss-slot img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
         .ss-slot-cap { position: absolute; bottom: 0; left: 0; right: 0; background: rgba(20,24,22,0.62); color: #FFFFFF; font-size: var(--t-xs); font-weight: 600; padding: 4px 0; }
-        .ss-slot-ok { position: absolute; top: 6px; left: 6px; width: 22px; height: 22px; border-radius: 50%; background: var(--ink, #1F3A30); color: #FFFFFF; display: flex; align-items: center; justify-content: center; }
+        .ss-slot-ok { position: absolute; top: 6px; inset-inline-end: 6px; width: 22px; height: 22px; border-radius: 50%; background: var(--ink, #1F3A30); color: #FFFFFF; display: flex; align-items: center; justify-content: center; }
         .ss-bar { height: 4px; border-radius: 4px; background: var(--surface-2, #F4EFE4); overflow: hidden; margin-top: 10px; }
         .ss-bar > span { display: block; height: 100%; background: var(--pc-deep, #C48E87); transition: width 0.4s; }
 
-        .ss-list { display: flex; flex-direction: column; gap: 2px; margin-top: 14px; text-align: right; }
+        .ss-list { display: flex; flex-direction: column; gap: 2px; margin-top: 14px; text-align: start; }
         .ss-list li { display: flex; align-items: center; gap: 10px; min-height: 34px; font-size: var(--t-md); color: ${INK2}; transition: color 0.3s; }
         .ss-list li[data-state="now"] { color: ${INK}; font-weight: 700; }
         .ss-list li[data-state="next"] { color: var(--ink-3, #546860); }
@@ -454,7 +476,7 @@ export default function SkinScanPage() {
         .ss-ztag { display: inline-flex; align-items: center; gap: 4px; font-size: var(--t-xs); font-weight: 600; color: ${INK2}; background: var(--surface-2, #F4EFE4); border-radius: 999px; padding: 3px 9px; }
         .ss-focus { font-size: var(--t-xs); font-weight: 700; color: ${ACCENT_TEXT}; border: 1px solid var(--pc, #E9A9A1); border-radius: 999px; padding: 2px 9px; }
         .ss-sev { display: inline-flex; align-items: center; gap: 6px; font-size: var(--t-xs); font-weight: 600; color: ${INK2}; }
-        .ss-sev i { display: inline-block; width: 14px; height: 6px; border-radius: 3px; background: var(--line-2, #DAD2BF); margin-left: 2px; }
+        .ss-sev i { display: inline-block; width: 14px; height: 6px; border-radius: 3px; background: var(--line-2, #DAD2BF); margin-inline-end: 2px; }
         .ss-sev i[data-on="true"] { background: var(--ink-2, #44594F); }
 
         .ss-treat { border-top: 4px solid var(--pc, #E9A9A1); background: linear-gradient(180deg, var(--pc-tint, #FDF6F6) 0%, var(--surface, #FFFFFF) 70%); text-align: center; padding: 22px 18px; }
@@ -467,7 +489,7 @@ export default function SkinScanPage() {
         .ss-routine { display: grid; gap: 16px; }
         .ss-rcol-h { display: flex; align-items: center; gap: 6px; font-size: var(--t-md); font-weight: 700; color: ${INK}; margin-bottom: 10px; }
         .ss-tl li { position: relative; display: flex; gap: 12px; padding-bottom: 14px; }
-        .ss-tl li:not(:last-child)::before { content: ""; position: absolute; right: 11px; top: 24px; bottom: 0; width: 1.5px; background: var(--line, #E8E1D1); }
+        .ss-tl li:not(:last-child)::before { content: ""; position: absolute; inset-inline-start: 11px; top: 24px; bottom: 0; width: 1.5px; background: var(--line, #E8E1D1); }
         .ss-tl-n { width: 24px; height: 24px; border-radius: 50%; flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; font-size: var(--t-xs); font-weight: 700; border: 1.5px solid var(--pc-deep, #C48E87); color: ${INK}; background: var(--surface, #FFFFFF); position: relative; }
         .ss-tl-t { font-size: var(--t-md); color: ${INK}; line-height: 1.5; padding-top: 2px; }
         .ss-ings { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 6px; justify-content: flex-start; }
@@ -480,7 +502,7 @@ export default function SkinScanPage() {
           .ss-routine { grid-template-columns: 1fr 1fr; gap: 20px; }
           .ss-tabs { display: none; }
         }
-        .ss-input { width: 100%; min-height: 48px; border: 1.5px solid var(--line-2, #DAD2BF); border-radius: var(--r-sm, 12px); padding: 0 14px; font-size: var(--t-lg); font-family: inherit; direction: rtl; background: var(--surface, #FFFFFF); color: ${INK}; margin-bottom: 10px; }
+        .ss-input { width: 100%; min-height: 48px; border: 1.5px solid var(--line-2, #DAD2BF); border-radius: var(--r-sm, 12px); padding: 0 14px; font-size: var(--t-lg); font-family: inherit; direction: inherit; background: var(--surface, #FFFFFF); color: ${INK}; margin-bottom: 10px; }
         .ss-input:focus { outline: 2px solid var(--pc-deep, #C48E87); outline-offset: 1px; }
         .ss-pro-row { padding: 9px 0; border-top: 1px solid var(--line, #E8E1D1); }
         .ss-pro-row:first-of-type { border-top: none; }
@@ -503,23 +525,23 @@ export default function SkinScanPage() {
       <div className="ss-wrap" style={{ paddingTop: 36, paddingBottom: 10, textAlign: "center" }}>
         {brand?.logoUrl ? (
           <div style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", background: "var(--surface, #FFFFFF)", borderRadius: "var(--r-card)", padding: "10px 16px", boxShadow: "var(--shadow-md)", margin: "0 auto 12px", border: "1px solid var(--line, #E8E1D1)", maxWidth: "80%" }}>
-            <img src={brand.logoUrl} alt={brand.businessName || "קליניקה"} style={{ maxHeight: 84, maxWidth: 220, width: "auto", height: "auto", objectFit: "contain", display: "block" }} />
+            <img src={brand.logoUrl} alt={brand.businessName || tr("קליניקה")} style={{ maxHeight: 84, maxWidth: 220, width: "auto", height: "auto", objectFit: "contain", display: "block" }} />
           </div>
         ) : brand?.businessName ? (
           <p className="pub-biz-name" style={{ color: INK, marginBottom: 8 }}>{brand.businessName}</p>
         ) : null}
-        <p className="ss-eyebrow">ניתוח עור אישי</p>
+        <p className="ss-eyebrow">{tr("ניתוח עור אישי")}</p>
         {!linkError && (
           <h1 className="serif" style={{ fontSize: "var(--t-3xl)", fontWeight: 700, color: INK, lineHeight: 1.25, margin: "0 0 8px" }}>
-            {report ? "דוח העור שלך מוכן" : (brand?.welcomeHeadline || <>הכירי את העור שלך<br />וקבלי המלצה מקצועית</>)}
+            {report ? tr("דוח העור שלך מוכן") : (brand?.welcomeHeadline || <>{tr("הכירי את העור שלך")}<br />{tr("וקבלי המלצה מקצועית")}</>)}
           </h1>
         )}
-        {!report && !linkError && !loading && <p style={{ fontSize: "var(--t-md)", color: INK2, lineHeight: 1.6 }}>{brand?.welcomeMessage || "העלי תמונה אחת, וקבלי ניתוח אישי והמלצת טיפול תוך כדקה."}</p>}
+        {!report && !linkError && !loading && <p style={{ fontSize: "var(--t-md)", color: INK2, lineHeight: 1.6 }}>{brand?.welcomeMessage || tr("העלי תמונה אחת, וקבלי ניתוח אישי והמלצת טיפול תוך כדקה.")}</p>}
         {!report && !loading && !linkError && !refusal && (
           <div style={{ display: "flex", justifyContent: "center", gap: 6, flexWrap: "wrap", marginTop: 12 }}>
-            <span className="ss-chip"><Icon name="sparkle" size={12} /> ניתוח אישי</span>
-            <span className="ss-chip"><Icon name="spa" size={12} /> המלצה מקצועית</span>
-            <span className="ss-chip"><Icon name="clock" size={12} /> כדקה</span>
+            <span className="ss-chip"><Icon name="sparkle" size={12} /> {tr("ניתוח אישי")}</span>
+            <span className="ss-chip"><Icon name="spa" size={12} /> {tr("המלצה מקצועית")}</span>
+            <span className="ss-chip"><Icon name="clock" size={12} /> {tr("כדקה")}</span>
           </div>
         )}
       </div>
@@ -527,12 +549,12 @@ export default function SkinScanPage() {
       <div className="ss-wrap">
         {/* Progress: consent, photo, analysis */}
         {!report && !linkError && !refusal && (
-          <ol className="ss-steps" aria-label="שלבי הסריקה">
+          <ol className="ss-steps" aria-label={tr("שלבי הסריקה")}>
             {["אישור", "צילום", "ניתוח"].map((s, i) => {
               const state = i < stage ? "done" : i === stage ? "now" : "next";
               return (
                 <li key={s} className="ss-step" data-state={state} aria-current={state === "now" ? "step" : undefined}>
-                  <i>{state === "done" ? <Icon name="check" size={11} strokeWidth={2.6} /> : i + 1}</i>{s}
+                  <i>{state === "done" ? <Icon name="check" size={11} strokeWidth={2.6} /> : i + 1}</i>{tr(s)}
                 </li>
               );
             })}
@@ -543,9 +565,10 @@ export default function SkinScanPage() {
         {linkError && (
           <div className="ss-card ss-in" style={{ textAlign: "center", padding: "28px 20px" }} role="alert">
             <div style={{ width: 52, height: 52, borderRadius: "50%", background: "var(--surface-2, #F4EFE4)", display: "flex", alignItems: "center", justifyContent: "center", margin: "0 auto 12px", color: INK }}><Icon name="lock" size={24} /></div>
-            <h1 className="serif ss-h2" style={{ marginBottom: 6 }}>הקישור לסורק לא תקין</h1>
-            <p className="ss-muted" style={{ fontSize: "var(--t-md)" }}>{INVALID_LINK_HE}</p>
-            {wa && <a href={`https://wa.me/${wa}`} target="_blank" rel="noreferrer" className="ss-wa" style={{ marginTop: 16 }}><Icon name="whatsapp" size={16} /> לבקש קישור בוואטסאפ</a>}
+            <h1 className="serif ss-h2" style={{ marginBottom: 6 }}>{tr("הקישור לסורק לא תקין")}</h1>
+            {/* tr(`${...}`): the guard's own constant (lib/skinScanGuard.ts, a public lookup), in her language */}
+            <p className="ss-muted" style={{ fontSize: "var(--t-md)" }}>{tr(`${INVALID_LINK_HE}`)}</p>
+            {wa && <a href={`https://wa.me/${wa}`} target="_blank" rel="noreferrer" className="ss-wa" style={{ marginTop: 16 }}><Icon name="whatsapp" size={16} /> {tr("לבקש קישור בוואטסאפ")}</a>}
           </div>
         )}
 
@@ -553,12 +576,12 @@ export default function SkinScanPage() {
         {!linkError && refusal && !report && (
           <div className="ss-card ss-in" style={{ textAlign: "center", padding: "28px 20px" }} role="alert">
             <div style={{ width: 52, height: 52, borderRadius: "50%", background: "var(--surface-2, #F4EFE4)", display: "flex", alignItems: "center", justifyContent: "center", margin: "0 auto 12px", color: INK }}><Icon name={refusal === "quota" ? "hourglass" : "info"} size={24} /></div>
-            <h2 className="serif ss-h2" style={{ marginBottom: 6 }}>{refusal === "quota" ? "הסורק מלא לחודש הזה" : "הסורק לא זמין כרגע"}</h2>
-            <p className="ss-muted" style={{ fontSize: "var(--t-md)" }}>{errorMsg}</p>
+            <h2 className="serif ss-h2" style={{ marginBottom: 6 }}>{refusal === "quota" ? tr("הסורק מלא לחודש הזה") : tr("הסורק לא זמין כרגע")}</h2>
+            <p className="ss-muted" style={{ fontSize: "var(--t-md)" }}>{tr(errorMsg)}</p>
             <div style={{ display: "flex", flexDirection: "column", gap: 10, marginTop: 18 }}>
-              {wa && <a href={`https://wa.me/${wa}`} target="_blank" rel="noreferrer" className="ss-wa"><Icon name="whatsapp" size={16} /> לכתוב לקוסמטיקאית בוואטסאפ</a>}
+              {wa && <a href={`https://wa.me/${wa}`} target="_blank" rel="noreferrer" className="ss-wa"><Icon name="whatsapp" size={16} /> {tr("לכתוב לקוסמטיקאית בוואטסאפ")}</a>}
               {refusal !== "paused" && book && <a href={book} className="ss-quiet"><Icon name="calendar" size={16} /> {ctaText}</a>}
-              {refusal === "unavailable" && <button type="button" className="ss-btn ss-quiet" onClick={() => { setRefusal(null); setErrorMsg(""); }}><Icon name="refresh" size={16} /> לנסות שוב</button>}
+              {refusal === "unavailable" && <button type="button" className="ss-btn ss-quiet" onClick={() => { setRefusal(null); setErrorMsg(""); }}><Icon name="refresh" size={16} /> {tr("לנסות שוב")}</button>}
             </div>
           </div>
         )}
@@ -567,47 +590,47 @@ export default function SkinScanPage() {
         {!linkError && !refusal && !report && !loading && (
           <div className="ss-card ss-in">
             {/* AGE GATE + CONSENT, before any photo. The pickers refuse to open until both are ticked, and say why. */}
-            <h2 className="serif ss-h2" style={{ fontSize: "var(--t-lg)", marginBottom: 4 }}>לפני שמתחילות</h2>
+            <h2 className="serif ss-h2" style={{ fontSize: "var(--t-lg)", marginBottom: 4 }}>{tr("לפני שמתחילות")}</h2>
             <label className="ss-check">
-              <input type="checkbox" checked={isAdult} onChange={(e) => { setIsAdult(e.target.checked); setGateError(""); }} aria-label="אני בת 18 ומעלה" />
-              <span><b style={{ color: INK }}>אני בת 18 ומעלה.</b> הסריקה מיועדת לבגירות בלבד.</span>
+              <input type="checkbox" checked={isAdult} onChange={(e) => { setIsAdult(e.target.checked); setGateError(""); }} aria-label={tr("אני בת 18 ומעלה")} />
+              <span><b style={{ color: INK }}>{tr("אני בת 18 ומעלה.")}</b> {tr("הסריקה מיועדת לבגירות בלבד.")}</span>
             </label>
             <label className="ss-check">
-              <input type="checkbox" checked={photoConsent} onChange={(e) => { setPhotoConsent(e.target.checked); setGateError(""); }} aria-label="הסכמה לניתוח התמונה" />
+              <input type="checkbox" checked={photoConsent} onChange={(e) => { setPhotoConsent(e.target.checked); setGateError(""); }} aria-label={tr("הסכמה לניתוח התמונה")} />
               <span>
-                אני מסכימה שתמונת הפנים שלי תישלח לניתוח אוטומטי לצורך הערכה קוסמטית בלבד, ושהתוצאה תוצג לי ולעסק.{" "}
-                <a href="/privacy" target="_blank" rel="noreferrer" style={{ color: ACCENT_TEXT, fontWeight: 700, textDecoration: "underline" }}>מדיניות הפרטיות</a>
+                {tr("אני מסכימה שתמונת הפנים שלי תישלח לניתוח אוטומטי לצורך הערכה קוסמטית בלבד, ושהתוצאה תוצג לי ולעסק.")}{" "}
+                <a href="/privacy" target="_blank" rel="noreferrer" style={{ color: ACCENT_TEXT, fontWeight: 700, textDecoration: "underline" }}>{tr("מדיניות הפרטיות")}</a>
               </span>
             </label>
-            <p className="ss-privacy"><Icon name="lock" size={15} /> <span>התמונה משמשת רק לניתוח הזה ולא נשמרת במערכת של העסק.</span></p>
-            {gateError && <p role="alert" style={{ fontSize: "var(--t-sm)", color: "var(--danger, #C0394F)", fontWeight: 600, marginTop: 8 }}>{gateError}</p>}
+            <p className="ss-privacy"><Icon name="lock" size={15} /> <span>{tr("התמונה משמשת רק לניתוח הזה ולא נשמרת במערכת של העסק.")}</span></p>
+            {gateError && <p role="alert" style={{ fontSize: "var(--t-sm)", color: "var(--danger, #C0394F)", fontWeight: 600, marginTop: 8 }}>{tr(gateError)}</p>}
 
             <div style={{ height: 1, background: "var(--line, #E8E1D1)", margin: "18px 0" }} />
 
             {/* FRAMING GUIDE: the front photo, which is the one the analysis reads */}
             <div style={{ opacity: gateOk ? 1 : 0.6, transition: "opacity 0.3s" }}>
-              <Viewfinder src={preview} mode="guide" label={preview ? "החלפת תמונת החזית" : "צילום תמונת חזית"} onPick={gateOk ? angles[0].onPick : pickBlocked} />
+              <Viewfinder src={preview} mode="guide" label={preview ? tr("החלפת תמונת החזית") : tr("צילום תמונת חזית")} onPick={gateOk ? angles[0].onPick : pickBlocked} />
             </div>
             <p className="ss-muted" style={{ textAlign: "center", marginTop: 10 }}>
-              {preview ? "נראה טוב. אפשר להוסיף פרופילים, או להמשיך לניתוח." : "פנים בתוך האליפסה, העיניים בגובה הסימונים שבצדדים."}
+              {preview ? tr("נראה טוב. אפשר להוסיף פרופילים, או להמשיך לניתוח.") : tr("פנים בתוך האליפסה, העיניים בגובה הסימונים שבצדדים.")}
             </p>
 
             {!preview && (
-              <div className="ss-tips" aria-label="לתוצאה הכי מדויקת">
-                <div className="ss-tip"><Icon name="sun" size={18} />אור טבעי ורך מולך</div>
-                <div className="ss-tip"><Icon name="smile" size={18} />מבט ישר למצלמה</div>
-                <div className="ss-tip"><Icon name="drop" size={18} />בלי איפור, שיער אסוף</div>
+              <div className="ss-tips" aria-label={tr("לתוצאה הכי מדויקת")}>
+                <div className="ss-tip"><Icon name="sun" size={18} />{tr("אור טבעי ורך מולך")}</div>
+                <div className="ss-tip"><Icon name="smile" size={18} />{tr("מבט ישר למצלמה")}</div>
+                <div className="ss-tip"><Icon name="drop" size={18} />{tr("בלי איפור, שיער אסוף")}</div>
               </div>
             )}
 
             {/* 3-ANGLE CAPTURE: front (required, analyzed) then optional left/right profiles */}
             <div className="ss-angles-h">
-              <p style={{ fontSize: "var(--t-sm)", fontWeight: 700, color: INK }}>זוויות צילום</p>
-              <p style={{ fontSize: "var(--t-xs)", color: INK2, fontWeight: 600 }}>{taken} מתוך 3</p>
+              <p style={{ fontSize: "var(--t-sm)", fontWeight: 700, color: INK }}>{tr("זוויות צילום")}</p>
+              <p style={{ fontSize: "var(--t-xs)", color: INK2, fontWeight: 600 }}>{tr("{0} מתוך 3", [taken])}</p>
             </div>
             <div className="ss-slots" style={{ opacity: gateOk ? 1 : 0.6 }}>
               {angles.map((a) => (
-                <div key={a.key} className="ss-slot" data-filled={a.thumb ? "true" : "false"} data-req={a.req ? "true" : "false"} role="button" tabIndex={0} aria-label={`צילום ${a.label}${a.req ? " (חובה)" : " (רשות)"}`}
+                <div key={a.key} className="ss-slot" data-filled={a.thumb ? "true" : "false"} data-req={a.req ? "true" : "false"} role="button" tabIndex={0} aria-label={a.req ? tr("צילום {0} (חובה)", [a.label]) : tr("צילום {0} (רשות)", [a.label])}
                   onClick={gateOk ? a.onPick : pickBlocked}
                   onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); e.currentTarget.click(); } }}
                   aria-disabled={!gateOk} style={{ cursor: gateOk ? "pointer" : "not-allowed" }}>
@@ -615,13 +638,13 @@ export default function SkinScanPage() {
                     <>
                       <img src={a.thumb} alt={a.label} />
                       <span className="ss-slot-ok"><Icon name="check" size={13} strokeWidth={2.6} /></span>
-                      <span className="ss-slot-cap">{a.label} · החלפה</span>
+                      <span className="ss-slot-cap">{tr("{0} · החלפה", [a.label])}</span>
                     </>
                   ) : (
                     <>
                       <Icon name="camera" size={20} />
                       <p style={{ fontSize: "var(--t-sm)", fontWeight: 700, color: INK, lineHeight: 1.3, marginTop: 4 }}>{a.label}</p>
-                      <p style={{ fontSize: "var(--t-xs)", color: a.req ? ACCENT_TEXT : INK2, fontWeight: a.req ? 700 : 500 }}>{a.req ? "חובה" : "רשות"}</p>
+                      <p style={{ fontSize: "var(--t-xs)", color: a.req ? ACCENT_TEXT : INK2, fontWeight: a.req ? 700 : 500 }}>{a.req ? tr("חובה") : tr("רשות")}</p>
                     </>
                   )}
                 </div>
@@ -629,7 +652,7 @@ export default function SkinScanPage() {
             </div>
             <div className="ss-bar" aria-hidden="true"><span style={{ width: `${(taken / 3) * 100}%` }} /></div>
             <p className="ss-muted" style={{ textAlign: "center", marginTop: 10 }}>
-              <b style={{ color: INK }}>תמונת חזית</b> היא כל מה שצריך לניתוח. אפשר להוסיף גם פרופיל שמאל וימין אם תרצי (רשות).
+              <b style={{ color: INK }}>{tr("תמונת חזית")}</b> {tr("היא כל מה שצריך לניתוח. אפשר להוסיף גם פרופיל שמאל וימין אם תרצי (רשות).")}
             </p>
 
             <input ref={fileRef} type="file" accept="image/*" capture="user" onChange={handleFront} style={{ display: "none" }} />
@@ -638,13 +661,13 @@ export default function SkinScanPage() {
 
             {errorMsg && (
               <div className="ss-err" role="alert">
-                <p style={{ fontSize: "var(--t-md)", fontWeight: 600 }}>{errorMsg}</p>
-                <p style={{ fontSize: "var(--t-sm)", marginTop: 3 }}>אפשר לנסות שוב עם תמונה ברורה יותר.</p>
+                <p style={{ fontSize: "var(--t-md)", fontWeight: 600 }}>{tr(errorMsg)}</p>
+                <p style={{ fontSize: "var(--t-sm)", marginTop: 3 }}>{tr("אפשר לנסות שוב עם תמונה ברורה יותר.")}</p>
               </div>
             )}
 
             {preview && gateOk && (
-              <button onClick={analyze} className="ss-btn ss-primary" style={{ marginTop: 16 }}><Icon name="sparkle" size={17} /> קבלי את הניתוח שלך</button>
+              <button onClick={analyze} className="ss-btn ss-primary" style={{ marginTop: 16 }}><Icon name="sparkle" size={17} /> {tr("קבלי את הניתוח שלך")}</button>
             )}
           </div>
         )}
@@ -652,16 +675,16 @@ export default function SkinScanPage() {
         {/* ===== ANALYSIS WAIT: a scan over HER OWN front photo ===== */}
         {!linkError && loading && (
           <div className="ss-card ss-in" aria-busy="true">
-            <p className="ss-eyebrow" style={{ textAlign: "center" }}>סריקה בתהליך</p>
+            <p className="ss-eyebrow" style={{ textAlign: "center" }}>{tr("סריקה בתהליך")}</p>
             <Viewfinder src={preview} mode="scan" activeZones={SCAN_STEPS[loadStep].zones} />
             <ol className="ss-list" aria-hidden="true">
               {SCAN_STEPS.map((s, i) => {
                 const state = i < loadStep ? "done" : i === loadStep ? "now" : "next";
-                return <li key={s.t} data-state={state}><span className="ss-dot">{state === "done" ? <Icon name="check" size={12} strokeWidth={2.6} /> : null}</span>{s.t}</li>;
+                return <li key={s.t} data-state={state}><span className="ss-dot">{state === "done" ? <Icon name="check" size={12} strokeWidth={2.6} /> : null}</span>{tr(s.t)}</li>;
               })}
             </ol>
-            <p className="ss-sr" aria-live="polite">{SCAN_STEPS[loadStep].t}</p>
-            <p className="ss-muted" style={{ textAlign: "center", marginTop: 12 }}>רגע אחד, מכינות עבורך ניתוח אישי. זה לוקח בדרך כלל פחות מדקה.</p>
+            <p className="ss-sr" aria-live="polite">{tr(SCAN_STEPS[loadStep].t)}</p>
+            <p className="ss-muted" style={{ textAlign: "center", marginTop: 12 }}>{tr("רגע אחד, מכינות עבורך ניתוח אישי. זה לוקח בדרך כלל פחות מדקה.")}</p>
           </div>
         )}
 
@@ -672,54 +695,55 @@ export default function SkinScanPage() {
             {/* MEDICAL DISCLAIMER: clear and visible at the very top of the results */}
             <div className="ss-card" style={{ background: "var(--surface-2, #F4EFE4)", border: "none", boxShadow: "none", display: "flex", gap: 10, alignItems: "flex-start", padding: "12px 14px" }}>
               <span style={{ flexShrink: 0, marginTop: 2, color: INK }}><Icon name="info" size={16} /></span>
-              <p className="ss-muted" style={{ fontWeight: 500 }}>הסריקה נועדה להתרשמות ראשונית בלבד ואינה מחליפה ייעוץ או אבחון מקצועי. אין להסתמך על ההמלצות כאבחנה סופית.</p>
+              <p className="ss-muted" style={{ fontWeight: 500 }}>{tr("הסריקה נועדה להתרשמות ראשונית בלבד ואינה מחליפה ייעוץ או אבחון מקצועי. אין להסתמך על ההמלצות כאבחנה סופית.")}</p>
             </div>
 
             {/* 1) SUMMARY: score ring, skin type, the score-band note, our fixed closing line */}
             <div className="ss-card">
-              <p className="ss-eyebrow">סיכום{brand?.businessName ? ` · ${brand.businessName}` : ""}</p>
+              <p className="ss-eyebrow">{tr("סיכום")}{brand?.businessName ? ` · ${brand.businessName}` : ""}</p>
               <div className="ss-sum" style={view.score === null ? { gridTemplateColumns: "1fr" } : undefined}>
                 {view.score !== null && (
-                  <div className="ss-ring" role="img" aria-label={`מדד העור שלך: ${view.score} מתוך 100`}>
+                  <div className="ss-ring" role="img" aria-label={tr("מדד העור שלך: {0} מתוך 100", [view.score])}>
                     <svg viewBox="0 0 104 104" aria-hidden="true">
                       <circle cx="52" cy="52" r="45" fill="none" stroke="var(--pc-tint-2, #FBF0EE)" strokeWidth="8" />
                       <circle cx="52" cy="52" r="45" fill="none" stroke="var(--pc-deep, #C48E87)" strokeWidth="8" strokeLinecap="round" strokeDasharray={`${(view.score / 100) * 282.7} 282.7`} />
                     </svg>
-                    <div className="ss-ring-v"><span className="serif" style={{ fontSize: "var(--t-3xl)", fontWeight: 700, color: INK }}>{view.score}</span><span style={{ fontSize: "var(--t-xs)", color: INK2, marginTop: 3 }}>מתוך 100</span></div>
+                    <div className="ss-ring-v"><span className="serif" style={{ fontSize: "var(--t-3xl)", fontWeight: 700, color: INK }}>{view.score}</span><span style={{ fontSize: "var(--t-xs)", color: INK2, marginTop: 3 }}>{tr("מתוך 100")}</span></div>
                   </div>
                 )}
                 <div>
-                  <p style={{ fontSize: "var(--t-xs)", color: INK2, fontWeight: 700 }}>{view.score !== null ? "מדד בריאות העור שלך" : "סוג העור שלך"}</p>
+                  <p style={{ fontSize: "var(--t-xs)", color: INK2, fontWeight: 700 }}>{view.score !== null ? tr("מדד בריאות העור שלך") : tr("סוג העור שלך")}</p>
                   {view.skinType && <p className="serif" style={{ fontSize: "var(--t-xl)", fontWeight: 600, color: INK, lineHeight: 1.35, marginTop: 2 }}>{view.skinType}</p>}
-                  {view.score !== null && <p className="ss-muted" style={{ marginTop: 6 }}>{positiveNote(view.score)}</p>}
+                  {view.score !== null && <p className="ss-muted" style={{ marginTop: 6 }}>{tr(positiveNote(view.score))}</p>}
                 </div>
               </div>
               <div className="ss-meta">
-                {view.concerns.length > 0 && <span className="ss-chip">{view.concerns.length === 1 ? "ממצא אחד" : `${view.concerns.length} ממצאים`}</span>}
-                {view.zoneMarks.length > 0 && <span className="ss-chip">{view.zoneMarks.length === 1 ? "אזור אחד בפנים" : `${view.zoneMarks.length} אזורים בפנים`}</span>}
-                {hasRoutine && <span className="ss-chip">שגרה לבוקר ולערב</span>}
+                {view.concerns.length > 0 && <span className="ss-chip">{view.concerns.length === 1 ? tr("ממצא אחד") : tr("{0} ממצאים", [view.concerns.length])}</span>}
+                {view.zoneMarks.length > 0 && <span className="ss-chip">{view.zoneMarks.length === 1 ? tr("אזור אחד בפנים") : tr("{0} אזורים בפנים", [view.zoneMarks.length])}</span>}
+                {hasRoutine && <span className="ss-chip">{tr("שגרה לבוקר ולערב")}</span>}
               </div>
-              {view.summary && <p className="ss-closing">{view.summary}</p>}
+              {/* The route's fixed closing line (lib/skinScanRouteText.ts), in her language */}
+              {view.summary && <p className="ss-closing">{tr(view.summary)}</p>}
             </div>
 
             {/* 2) ZONE MAP: only the zones the concerns name, on her own photo */}
             {preview && view.zoneMarks.length > 0 && (
               <div className="ss-card">
-                <p className="ss-eyebrow">מפת אזורים</p>
-                <h2 className="serif ss-h2" style={{ marginBottom: 12 }}>איפה זה בפנים</h2>
+                <p className="ss-eyebrow">{tr("מפת אזורים")}</p>
+                <h2 className="serif ss-h2" style={{ marginBottom: 12 }}>{tr("איפה זה בפנים")}</h2>
                 <Viewfinder src={preview} mode="map" marks={view.zoneMarks} />
                 <div className="ss-legend">
-                  {view.zoneMarks.map((m) => <span key={m.key}><b>{m.n}</b>{m.he}</span>)}
+                  {view.zoneMarks.map((m) => <span key={m.key}><b>{m.n}</b>{viewWord(tr, m.he)}</span>)}
                 </div>
-                <p className="ss-muted" style={{ textAlign: "center", marginTop: 8, fontSize: "var(--t-xs)" }}>המיקום משוער, לפי אזורי הפנים שצוינו בדוח.</p>
+                <p className="ss-muted" style={{ textAlign: "center", marginTop: 8, fontSize: "var(--t-xs)" }}>{tr("המיקום משוער, לפי אזורי הפנים שצוינו בדוח.")}</p>
               </div>
             )}
 
             {/* 3) CONCERNS: numbered like the map, zone tags, severity only when the report gave one */}
             {view.concerns.length > 0 && (
               <div className="ss-card">
-                <p className="ss-eyebrow">ממצאים</p>
-                <h2 className="serif ss-h2" style={{ marginBottom: 6 }}>מה שכדאי לשים לב אליו</h2>
+                <p className="ss-eyebrow">{tr("ממצאים")}</p>
+                <h2 className="serif ss-h2" style={{ marginBottom: 6 }}>{tr("מה שכדאי לשים לב אליו")}</h2>
                 <ol>
                   {view.concerns.map((c, i) => (
                     <li key={i} className="ss-concern">
@@ -727,16 +751,16 @@ export default function SkinScanPage() {
                       <div style={{ flex: 1, minWidth: 0 }}>
                         <p className="ss-ctext">{c.text}</p>
                         <div className="ss-ctags">
-                          {i === 0 && <span className="ss-focus">במוקד</span>}
-                          {c.zones.map((z) => <span key={z} className="ss-ztag"><Icon name="pin" size={11} />{view.zoneMarks.find((m) => m.key === z)?.he}</span>)}
+                          {i === 0 && <span className="ss-focus">{tr("במוקד")}</span>}
+                          {c.zones.map((z) => <span key={z} className="ss-ztag"><Icon name="pin" size={11} />{viewWord(tr, view.zoneMarks.find((m) => m.key === z)?.he)}</span>)}
                           {c.level && (
-                            <span className="ss-sev" role="img" aria-label={`רמה: ${c.level.label}`}>
+                            <span className="ss-sev" role="img" aria-label={tr("רמה: {0}", [viewWord(tr, c.level.label)])}>
                               <span aria-hidden="true">{[1, 2, 3].map((b) => <i key={b} data-on={b <= c.level.value ? "true" : "false"} />)}</span>
-                              <span aria-hidden="true">{c.level.label}</span>
+                              <span aria-hidden="true">{viewWord(tr, c.level.label)}</span>
                             </span>
                           )}
                         </div>
-                        <p className="ss-muted" style={{ marginTop: 6 }}>{i === 0 ? "מכאן הכי כדאי להתחיל. הטיפול שנמליץ עליו מטפל בדיוק בזה." : "ניתן לשיפור עם ליווי וטיפול מותאם"}</p>
+                        <p className="ss-muted" style={{ marginTop: 6 }}>{i === 0 ? tr("מכאן הכי כדאי להתחיל. הטיפול שנמליץ עליו מטפל בדיוק בזה.") : tr("ניתן לשיפור עם ליווי וטיפול מותאם")}</p>
                       </div>
                     </li>
                   ))}
@@ -746,19 +770,19 @@ export default function SkinScanPage() {
 
             {/* 4) RECOMMENDED TREATMENT: one primary recommendation + Book (money moment) */}
             <div className="ss-card ss-treat">
-              <p className="ss-eyebrow">הטיפול המקצועי שהכי מתאים לך</p>
-              <p className="serif" style={{ fontSize: "var(--t-2xl)", fontWeight: 700, color: INK, lineHeight: 1.3 }}>{view.treatment || view.matchedService || "התאמת טיפול אישית בקליניקה"}</p>
-              {view.matchedService && <p className="ss-svc"><Icon name="spa" size={14} /> אצלנו בקליניקה: {view.matchedService}</p>}
+              <p className="ss-eyebrow">{tr("הטיפול המקצועי שהכי מתאים לך")}</p>
+              <p className="serif" style={{ fontSize: "var(--t-2xl)", fontWeight: 700, color: INK, lineHeight: 1.3 }}>{view.treatment || view.matchedService || tr("התאמת טיפול אישית בקליניקה")}</p>
+              {view.matchedService && <p className="ss-svc"><Icon name="spa" size={14} /> {tr("אצלנו בקליניקה: {0}", [view.matchedService])}</p>}
               {hasPlan && <p className="ss-muted" style={{ marginTop: 8 }}>{[plan.treatment_type, plan.sessions].filter(Boolean).join(" · ")}</p>}
-              <p className="ss-muted" style={{ margin: "10px 0 16px" }}>נבחר במיוחד עבורך, כדי לטפל במה שזוהה בעור ולחדד את התוצאה.</p>
+              <p className="ss-muted" style={{ margin: "10px 0 16px" }}>{tr("נבחר במיוחד עבורך, כדי לטפל במה שזוהה בעור ולחדד את התוצאה.")}</p>
               {book && <a href={book} onClick={captureBookingLead} className="ss-primary"><Icon name="calendar" size={17} /> {ctaText}</a>}
-              <p style={{ fontSize: "var(--t-xs)", color: INK2, marginTop: 10 }}>נשמור לך את הפרטים והטיפול, בלי למלא מחדש</p>
+              <p style={{ fontSize: "var(--t-xs)", color: INK2, marginTop: 10 }}>{tr("נשמור לך את הפרטים והטיפול, בלי למלא מחדש")}</p>
             </div>
 
             {/* Legacy reports only: clinic_plan.expected_results */}
             {plan.expected_results && (
               <div className="ss-card">
-                <p className="ss-eyebrow">מה אפשר לצפות</p>
+                <p className="ss-eyebrow">{tr("מה אפשר לצפות")}</p>
                 <p style={{ fontSize: "var(--t-md)", color: INK, lineHeight: 1.7 }}>{plan.expected_results}</p>
               </div>
             )}
@@ -767,20 +791,20 @@ export default function SkinScanPage() {
             {hasRoutine && (
               <div style={{ marginBottom: 14 }}>
                 <button onClick={() => setShowRoutine(!showRoutine)} className="ss-btn ss-toggle" aria-expanded={showRoutine}>
-                  <span style={{ display: "inline-flex", alignItems: "center", gap: 8 }}><Icon name="drop" size={17} /> שגרת הטיפוח האישית שלך לבית</span>
+                  <span style={{ display: "inline-flex", alignItems: "center", gap: 8 }}><Icon name="drop" size={17} /> {tr("שגרת הטיפוח האישית שלך לבית")}</span>
                   <span style={{ color: INK2, fontSize: "var(--t-sm)" }} aria-hidden="true">{showRoutine ? "▲" : "▼"}</span>
                 </button>
                 {showRoutine && (
                   <div className="ss-card ss-in" style={{ marginTop: 10 }}>
                     {view.morning.length > 0 && view.evening.length > 0 && (
-                      <div className="ss-tabs" role="tablist" aria-label="שגרה">
-                        <button type="button" role="tab" className="ss-btn" aria-selected={tab === "am"} onClick={() => setRoutineTab("am")}><Icon name="sun" size={15} /> בוקר</button>
-                        <button type="button" role="tab" className="ss-btn" aria-selected={tab === "pm"} onClick={() => setRoutineTab("pm")}><Icon name="moon" size={15} /> ערב</button>
+                      <div className="ss-tabs" role="tablist" aria-label={tr("שגרה")}>
+                        <button type="button" role="tab" className="ss-btn" aria-selected={tab === "am"} onClick={() => setRoutineTab("am")}><Icon name="sun" size={15} /> {tr("בוקר")}</button>
+                        <button type="button" role="tab" className="ss-btn" aria-selected={tab === "pm"} onClick={() => setRoutineTab("pm")}><Icon name="moon" size={15} /> {tr("ערב")}</button>
                       </div>
                     )}
                     <div className="ss-routine" data-tab={tab} data-tabs={view.morning.length > 0 && view.evening.length > 0 ? "true" : "false"}>
-                      {view.morning.length > 0 && routineCol("am", "בוקר", "sun", view.morning)}
-                      {view.evening.length > 0 && routineCol("pm", "ערב", "moon", view.evening)}
+                      {view.morning.length > 0 && routineCol("am", tr("בוקר"), "sun", view.morning)}
+                      {view.evening.length > 0 && routineCol("pm", tr("ערב"), "moon", view.evening)}
                     </div>
                   </div>
                 )}
@@ -791,31 +815,31 @@ export default function SkinScanPage() {
                 buy at the business, with her WhatsApp. */}
             {recs.length > 0 && (
               <div className="ss-card" data-testid="scan-products">
-                <p className="ss-eyebrow">לשגרה בבית</p>
-                <p className="serif" style={{ fontSize: "var(--t-xl)", color: INK, fontWeight: 600, marginBottom: 10 }}>המוצרים שהיא ממליצה לך</p>
+                <p className="ss-eyebrow">{tr("לשגרה בבית")}</p>
+                <p className="serif" style={{ fontSize: "var(--t-xl)", color: INK, fontWeight: 600, marginBottom: 10 }}>{tr("המוצרים שהיא ממליצה לך")}</p>
                 <ul style={{ listStyle: "none", margin: 0, padding: 0 }}>
                   {recs.map((r) => (
                     <li key={`${r.name}|${r.brand || ""}`} style={{ display: "flex", alignItems: "center", gap: 10, padding: "10px 0", borderTop: "1px solid var(--line, #E8E2D6)" }}>
                       <div style={{ flex: 1, minWidth: 0 }}>
                         <p style={{ fontSize: "var(--t-md)", fontWeight: 700, color: INK, margin: 0 }}>{r.name}</p>
-                        <p style={{ fontSize: "var(--t-sm)", color: INK2, margin: 0 }}>{[r.brand, `שלב: ${r.step}`].filter(Boolean).join(" · ")}</p>
+                        <p style={{ fontSize: "var(--t-sm)", color: INK2, margin: 0 }}>{[r.brand, tr("שלב: {0}", [viewWord(tr, r.step)])].filter(Boolean).join(" · ")}</p>
                       </div>
-                      <p className="serif" style={{ fontSize: "var(--t-md)", fontWeight: 700, color: INK, margin: 0, whiteSpace: "nowrap" }}>₪{Number(r.price).toLocaleString("he-IL")}</p>
+                      <p className="serif" style={{ fontSize: "var(--t-md)", fontWeight: 700, color: INK, margin: 0, whiteSpace: "nowrap" }}>₪{Number(r.price).toLocaleString(localeOf(lang))}</p>
                     </li>
                   ))}
                 </ul>
-                <p className="ss-muted" style={{ marginTop: 8 }}>אפשר להזמין או לקנות אצלה בעסק.</p>
-                {wa && <a href={`https://wa.me/${wa}?text=${encodeURIComponent(orderText(recs, brand?.businessName || ""))}`} target="_blank" rel="noreferrer" className="ss-wa" style={{ marginTop: 10 }}><Icon name="whatsapp" size={16} /> להזמנה בוואטסאפ</a>}
+                <p className="ss-muted" style={{ marginTop: 8 }}>{tr("אפשר להזמין או לקנות אצלה בעסק.")}</p>
+                {wa && <a href={`https://wa.me/${wa}?text=${encodeURIComponent(orderText(recs, brand?.businessName || ""))}`} target="_blank" rel="noreferrer" className="ss-wa" style={{ marginTop: 10 }}><Icon name="whatsapp" size={16} /> {tr("להזמנה בוואטסאפ")}</a>}
               </div>
             )}
 
             {/* 6) NEXT STEP: Book (primary, always reachable) + WhatsApp (secondary) */}
             <div className="ss-card" style={{ textAlign: "center" }}>
-              <p className="ss-eyebrow">הצעד הבא</p>
-              <p className="serif" style={{ fontSize: "var(--t-xl)", color: INK, fontWeight: 600, marginBottom: 4 }}>מוכנה להתחיל?</p>
-              <p className="ss-muted" style={{ marginBottom: 14 }}>נשריין לך תור לטיפול המומלץ. הפרטים שלך כבר נשמרים.</p>
+              <p className="ss-eyebrow">{tr("הצעד הבא")}</p>
+              <p className="serif" style={{ fontSize: "var(--t-xl)", color: INK, fontWeight: 600, marginBottom: 4 }}>{tr("מוכנה להתחיל?")}</p>
+              <p className="ss-muted" style={{ marginBottom: 14 }}>{tr("נשריין לך תור לטיפול המומלץ. הפרטים שלך כבר נשמרים.")}</p>
               {book && <a href={book} onClick={captureBookingLead} className="ss-primary">{ctaText}</a>}
-              {wa && <a href={`https://wa.me/${wa}`} target="_blank" rel="noreferrer" className="ss-wa" style={{ marginTop: 10 }}><Icon name="whatsapp" size={16} /> ייעוץ נוסף בוואטסאפ</a>}
+              {wa && <a href={`https://wa.me/${wa}`} target="_blank" rel="noreferrer" className="ss-wa" style={{ marginTop: 10 }}><Icon name="whatsapp" size={16} /> {tr("ייעוץ נוסף בוואטסאפ")}</a>}
             </div>
 
             {/* SECONDARY: the full report on WhatsApp (also captures the lead). Queued is said as queued, never as sent. */}
@@ -823,68 +847,69 @@ export default function SkinScanPage() {
               {sent ? (
                 <div style={{ textAlign: "center", padding: "6px 0" }} role="status">
                   <div style={{ width: 48, height: 48, borderRadius: "50%", background: "var(--success, #2E7D57)", color: "#FFFFFF", display: "flex", alignItems: "center", justifyContent: "center", margin: "0 auto 10px" }}><Icon name={sentQueued ? "clock" : "check"} size={22} strokeWidth={2.4} /></div>
-                  <p className="serif" style={{ fontSize: "var(--t-xl)", fontWeight: 600, color: INK }}>{sentQueued ? "הבקשה התקבלה" : "הדוח בדרך לוואטסאפ שלך"}</p>
-                  <p className="ss-muted" style={{ marginTop: 4 }}>{sentQueued ? "הדוח ממתין לשליחה מהעסק, ויגיע אלייך לוואטסאפ בהקדם." : "אם הוא לא מגיע תוך כמה דקות, אפשר לכתוב לנו."} שמרנו לך גם את הפרטים לקביעת התור.</p>
+                  <p className="serif" style={{ fontSize: "var(--t-xl)", fontWeight: 600, color: INK }}>{sentQueued ? tr("הבקשה התקבלה") : tr("הדוח בדרך לוואטסאפ שלך")}</p>
+                  <p className="ss-muted" style={{ marginTop: 4 }}>{sentQueued ? tr("הדוח ממתין לשליחה מהעסק, ויגיע אלייך לוואטסאפ בהקדם.") : tr("אם הוא לא מגיע תוך כמה דקות, אפשר לכתוב לנו.")}{" "}{tr("שמרנו לך גם את הפרטים לקביעת התור.")}</p>
                 </div>
               ) : (
                 <>
-                  <p className="ss-eyebrow">הדוח המלא לנייד</p>
-                  <p className="serif" style={{ fontSize: "var(--t-xl)", fontWeight: 600, color: INK, marginBottom: 3 }}>מעדיפה בוואטסאפ? נדבר.</p>
-                  <p className="ss-muted" style={{ marginBottom: 12 }}>נשלח לך את הניתוח המלא לנייד, ונשמח לענות על כל שאלה.</p>
-                  <input className="ss-input" value={clientName} onChange={(e) => setClientName(e.target.value)} placeholder="שם (לא חובה)" aria-label="שם (לא חובה)" autoComplete="name" />
-                  <input className="ss-input" value={clientPhone} onChange={(e) => setClientPhone(e.target.value)} type="tel" inputMode="tel" placeholder="טלפון נייד" aria-label="טלפון נייד" autoComplete="tel" />
-                  {sendError && <p role="alert" style={{ color: "var(--danger, #C0394F)", fontSize: "var(--t-sm)", fontWeight: 600, marginBottom: 10, textAlign: "center" }}>{sendError}</p>}
-                  <button onClick={sendReport} disabled={sending} className="ss-btn ss-wa">{sending ? <Spinner inline label="שולחת" /> : <><Icon name="whatsapp" size={16} /> שליחה לוואטסאפ שלי</>}</button>
+                  <p className="ss-eyebrow">{tr("הדוח המלא לנייד")}</p>
+                  <p className="serif" style={{ fontSize: "var(--t-xl)", fontWeight: 600, color: INK, marginBottom: 3 }}>{tr("מעדיפה בוואטסאפ? נדבר.")}</p>
+                  <p className="ss-muted" style={{ marginBottom: 12 }}>{tr("נשלח לך את הניתוח המלא לנייד, ונשמח לענות על כל שאלה.")}</p>
+                  <input className="ss-input" value={clientName} onChange={(e) => setClientName(e.target.value)} placeholder={tr("שם (לא חובה)")} aria-label={tr("שם (לא חובה)")} autoComplete="name" />
+                  <input className="ss-input" value={clientPhone} onChange={(e) => setClientPhone(e.target.value)} type="tel" inputMode="tel" placeholder={tr("טלפון נייד")} aria-label={tr("טלפון נייד")} autoComplete="tel" />
+                  {sendError && <p role="alert" style={{ color: "var(--danger, #C0394F)", fontSize: "var(--t-sm)", fontWeight: 600, marginBottom: 10, textAlign: "center" }}>{tr(sendError)}</p>}
+                  <button onClick={sendReport} disabled={sending} className="ss-btn ss-wa">{sending ? <Spinner inline label={tr("שולחת")} /> : <><Icon name="whatsapp" size={16} /> {tr("שליחה לוואטסאפ שלי")}</>}</button>
                 </>
               )}
             </div>
 
             {/* TRUST: reassuring, honest */}
             <div className="ss-card" style={{ background: "var(--brand-cream, #FBF8F1)", boxShadow: "none" }}>
-              <p style={{ fontSize: "var(--t-sm)", fontWeight: 700, color: INK, marginBottom: 6 }}>איך זה עובד</p>
+              <p style={{ fontSize: "var(--t-sm)", fontWeight: 700, color: INK, marginBottom: 6 }}>{tr("איך זה עובד")}</p>
               {["הניתוח מבוסס על התמונה והמידע שהעלית.", "התוצאות מיועדות כהכוונה קוסמטית מקצועית, לא כאבחון רפואי.", "פגישת ייעוץ בקליניקה תאפשר התאמה אישית מלאה עבורך."].map((t, i) => (
                 <div key={i} style={{ display: "flex", gap: 8, marginBottom: i < 2 ? 5 : 0 }}>
                   <span style={{ color: INK2, flexShrink: 0, marginTop: 2 }}><Icon name="check" size={13} /></span>
-                  <p className="ss-muted">{t}</p>
+                  <p className="ss-muted">{tr(t)}</p>
                 </div>
               ))}
             </div>
 
             {/* THERAPIST SECTION: de-emphasized, behind its toggle. A clinical digest of THIS report, plus the
                 therapist_notes block that older reports carried. */}
-            <button onClick={() => setShowPro(!showPro)} className="ss-btn ss-quiet" aria-expanded={showPro} style={{ color: INK2, marginBottom: 12, background: "transparent" }}>{showPro ? "הסתרת החלק המקצועי" : "חלק מקצועי למטפלת"}</button>
+            <button onClick={() => setShowPro(!showPro)} className="ss-btn ss-quiet" aria-expanded={showPro} style={{ color: INK2, marginBottom: 12, background: "transparent" }}>{tr(showPro ? "הסתרת החלק המקצועי" : "חלק מקצועי למטפלת")}</button>
             {showPro && (
               <div className="ss-card ss-in" style={{ background: "var(--surface, #FFFFFF)" }}>
-                <p className="ss-eyebrow">למטפלת</p>
-                <h2 className="serif ss-h2" style={{ fontSize: "var(--t-lg)", marginBottom: 8 }}>תקציר קליני</h2>
+                <p className="ss-eyebrow">{tr("למטפלת")}</p>
+                <h2 className="serif ss-h2" style={{ fontSize: "var(--t-lg)", marginBottom: 8 }}>{tr("תקציר קליני")}</h2>
                 <div>
-                  {view.skinType && <div className="ss-pro-row"><p className="ss-pro-k">סוג עור</p><p className="ss-pro-v">{view.skinType}{view.score !== null ? ` · מדד ${view.score}/100` : ""}</p></div>}
+                  {view.skinType && <div className="ss-pro-row"><p className="ss-pro-k">{tr("סוג עור")}</p><p className="ss-pro-v">{view.skinType}{view.score !== null ? " · " + tr("מדד {0}/100", [view.score]) : ""}</p></div>}
                   {view.concerns.length > 0 && (
-                    <div className="ss-pro-row"><p className="ss-pro-k">ממצאים</p>
-                      {view.concerns.map((c, i) => <p key={i} className="ss-pro-v">{i + 1}. {c.text}{c.level ? ` (${c.level.label})` : ""}</p>)}
+                    <div className="ss-pro-row"><p className="ss-pro-k">{tr("ממצאים")}</p>
+                      {view.concerns.map((c, i) => <p key={i} className="ss-pro-v">{i + 1}. {c.text}{c.level ? ` (${viewWord(tr, c.level.label)})` : ""}</p>)}
                     </div>
                   )}
-                  {(view.treatment || view.matchedService) && <div className="ss-pro-row"><p className="ss-pro-k">טיפול מוצע</p><p className="ss-pro-v">{view.treatment}{view.treatment && view.matchedService ? " · " : ""}{view.matchedService ? `שירות תואם: ${view.matchedService}` : ""}</p></div>}
-                  {actives.length > 0 && <div className="ss-pro-row"><p className="ss-pro-k">מרכיבים פעילים בשגרה</p><div className="ss-ings" style={{ marginTop: 4 }}>{actives.map((g) => <bdi key={g} dir="ltr" className="ss-ing">{g}</bdi>)}</div></div>}
+                  {(view.treatment || view.matchedService) && <div className="ss-pro-row"><p className="ss-pro-k">{tr("טיפול מוצע")}</p><p className="ss-pro-v">{view.treatment}{view.treatment && view.matchedService ? " · " : ""}{view.matchedService ? tr("שירות תואם: {0}", [view.matchedService]) : ""}</p></div>}
+                  {actives.length > 0 && <div className="ss-pro-row"><p className="ss-pro-k">{tr("מרכיבים פעילים בשגרה")}</p><div className="ss-ings" style={{ marginTop: 4 }}>{actives.map((g) => <bdi key={g} dir="ltr" className="ss-ing">{g}</bdi>)}</div></div>}
                 </div>
                 {report.therapist_notes && (
                   <div style={{ marginTop: 12, paddingTop: 12, borderTop: "1px solid var(--line, #E8E1D1)" }}>
-                    <p style={{ fontSize: "var(--t-md)", fontWeight: 800, color: ACCENT_TEXT, marginBottom: 10 }}>הערות קליניות למטפלת</p>
-                    {pro.skin_assessment && (<div style={{ marginBottom: 12 }}><p className="ss-pro-k">הערכת עור</p><p className="ss-pro-v">{pro.skin_assessment}</p></div>)}
-                    {pro.active_ingredients?.length > 0 && (<div style={{ marginBottom: 12 }}><p className="ss-pro-k">מרכיבים פעילים מומלצים</p>{pro.active_ingredients.map((a, i) => (<p key={i} className="ss-pro-v">• {a}</p>))}</div>)}
-                    {pro.protocol && (<div style={{ marginBottom: 12 }}><p className="ss-pro-k">פרוטוקול טיפול</p><p className="ss-pro-v">{pro.protocol}</p></div>)}
-                    {pro.cautions && (<div style={{ background: "rgba(192,57,79,0.07)", borderRadius: "var(--r-sm)", padding: "10px 12px", border: "1px solid rgba(192,57,79,0.18)" }}><p style={{ fontSize: "var(--t-sm)", fontWeight: 700, color: "var(--danger, #C0394F)", marginBottom: 3 }}>אזהרות / תשומת לב</p><p style={{ fontSize: "var(--t-sm)", color: "var(--danger, #C0394F)", lineHeight: 1.5 }}>{pro.cautions}</p></div>)}
+                    <p style={{ fontSize: "var(--t-md)", fontWeight: 800, color: ACCENT_TEXT, marginBottom: 10 }}>{tr("הערות קליניות למטפלת")}</p>
+                    {pro.skin_assessment && (<div style={{ marginBottom: 12 }}><p className="ss-pro-k">{tr("הערכת עור")}</p><p className="ss-pro-v">{pro.skin_assessment}</p></div>)}
+                    {pro.active_ingredients?.length > 0 && (<div style={{ marginBottom: 12 }}><p className="ss-pro-k">{tr("מרכיבים פעילים מומלצים")}</p>{pro.active_ingredients.map((a, i) => (<p key={i} className="ss-pro-v">• {a}</p>))}</div>)}
+                    {pro.protocol && (<div style={{ marginBottom: 12 }}><p className="ss-pro-k">{tr("פרוטוקול טיפול")}</p><p className="ss-pro-v">{pro.protocol}</p></div>)}
+                    {pro.cautions && (<div style={{ background: "rgba(192,57,79,0.07)", borderRadius: "var(--r-sm)", padding: "10px 12px", border: "1px solid rgba(192,57,79,0.18)" }}><p style={{ fontSize: "var(--t-sm)", fontWeight: 700, color: "var(--danger, #C0394F)", marginBottom: 3 }}>{tr("אזהרות / תשומת לב")}</p><p style={{ fontSize: "var(--t-sm)", color: "var(--danger, #C0394F)", lineHeight: 1.5 }}>{pro.cautions}</p></div>)}
                   </div>
                 )}
               </div>
             )}
 
-            <button onClick={reset} className="ss-btn ss-quiet" style={{ background: "transparent", border: "none", color: INK2 }}><Icon name="refresh" size={16} /> סריקה חדשה</button>
+            <button onClick={reset} className="ss-btn ss-quiet" style={{ background: "transparent", border: "none", color: INK2 }}><Icon name="refresh" size={16} /> {tr("סריקה חדשה")}</button>
           </div>
         )}
       </div>
 
       <div style={{ marginTop: "auto", paddingTop: 10 }}><PoweredBy /></div>
     </div>
+    </LangProvider>
   );
 }
