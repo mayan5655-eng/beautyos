@@ -15,6 +15,7 @@ import { hoursSummaryHe, type HoursSettings } from "./businessHours.ts";
 import { displayName } from './personName.js';
 import { verdictRuleHe } from './botAuto.ts';
 import { langOfSettings } from './i18n/core.ts';
+import { needsFilling } from './faqLibrary.ts';
 
 export interface BotService {
   name?: string | null;
@@ -40,7 +41,9 @@ export function faqBlockHe(settings: BotSettings | null | undefined): string {
   const raw = settings && Array.isArray(settings.faq) ? settings.faq : [];
   const pairs = raw
     .map((f) => ({ q: String(f?.q ?? "").trim(), a: String(f?.a ?? "").trim() }))
-    .filter((f) => f.q && f.a);
+    .filter((f) => f.q && f.a)
+    // A ready answer from the library (lib/faqLibrary.ts) she has not completed yet ("[כתובת מלאה]") never reaches a client.
+    .filter((f) => !needsFilling(f.a));
   if (pairs.length === 0) return "";
   const lines = pairs.map((f) => `ש: ${f.q}\nת: ${f.a}`).join("\n\n");
   return `שאלות ותשובות שהמטפלת הגדירה מראש (אלה המקור הראשון והמדויק ביותר — אם שאלת הלקוחה תואמת אחת מהן, עני לפי התשובה שהוגדרה):

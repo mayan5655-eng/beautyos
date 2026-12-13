@@ -101,6 +101,8 @@ import HelpChat from "./HelpChat";
 const LeadImportModal = dynamic(() => import("./LeadImportModal"), { ssr: false });
 const LapsedClientsModal = dynamic(() => import("./LapsedClientsModal"), { ssr: false });
 const WhatsAppConnect = dynamic(() => import("./WhatsAppConnect"), { ssr: false });
+const FaqLibrary = dynamic(() => import("./FaqLibrary"), { ssr: false });
+import { needsFilling } from "@/lib/faqLibrary";
 // Loaded after the home screen is up: it pulls the template catalogue for today's post suggestion.
 const MarketingToday = dynamic(() => import("./MarketingToday"), { ssr: false });
 import { canMarket, marketingStatus, withMarketingFooter, withAdLabel, consentFields, optOutFields, MARKETING_FOOTER } from "@/lib/marketingConsent";
@@ -903,6 +905,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   const [whatsappPending, setWhatsappPending] = useState([]);
   const [ownerNotifs, setOwnerNotifs] = useState([]);
   const [showWaQueue, setShowWaQueue] = useState(false);
+  const [showFaqLibrary, setShowFaqLibrary] = useState(false); // the 53 ready Q&As for the bot (app/FaqLibrary.jsx)
   const [waQueueDone, setWaQueueDone] = useState({}); // {[row.id]: true} - optimistic, mirrors composeDone
   const liveRcpts = useMemo(() => liveReceipts(receipts, receiptVoids), [receipts, receiptVoids]);
   const voidedReceiptIdSet = useMemo(() => new Set((receiptVoids || []).map((v) => String(v.receipt_id))), [receiptVoids]);
@@ -13706,7 +13709,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  {inG("advanced")&&(<>
  {/* Her own WhatsApp number for the bot (app/WhatsAppConnect.jsx): only for a business the pilot allows (deployFlags.botConnect).
      Connecting writes settings.green_api_instance, which opens the bot section below. */}
- {deployFlags.botConnect&&<WhatsAppConnect pc={pc} onChange={(id)=>setSettings(prev=>({...prev,green_api_instance:id}))}/>}
+ {deployFlags.botConnect&&<WhatsAppConnect pc={pc} phone={settings.business_phone||""} onChange={(id)=>setSettings(prev=>({...prev,green_api_instance:id}))}/>}
  {/* The inbound bot answers messages that arrive on a GreenAPI instance
      mapped to this tenant (settings.green_api_instance), written by SQL or,
      for a pilot business, by the connect screen above (app/WhatsAppConnect.jsx).
@@ -14076,8 +14079,11 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <input value={f.q||""} onChange={e=>setEditSettings({...editSettings,faq:(editSettings.faq||[]).map((x,i)=>i===idx?{...x,q:e.target.value}:x)})} placeholder={tr("למשל: יש חניה?")} style={{width:"100%",border:"1px solid var(--line-2)",borderRadius:"var(--r-xs)",padding:"7px 10px",fontSize:"var(--t-xs)",fontFamily:"inherit",outline:"none",direction:uiDir(),background:"var(--surface)",fontWeight:600,color:"var(--ink)",marginBottom:6}}/>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",marginBottom:3}}>{tr("תשובה")}</p>
  <textarea value={f.a||""} onChange={e=>setEditSettings({...editSettings,faq:(editSettings.faq||[]).map((x,i)=>i===idx?{...x,a:e.target.value}:x)})} placeholder={tr("התשובה שהבוט ייתן ללקוחה")} rows={2} style={{width:"100%",border:"1px solid var(--line-2)",borderRadius:"var(--r-xs)",padding:"7px 10px",fontSize:"var(--t-xs)",fontFamily:"inherit",outline:"none",direction:uiDir(),background:"var(--surface)",resize:"vertical",lineHeight:1.5}}/>
+ {needsFilling(f.a)&&<p style={{fontSize:"var(--t-xs)",color:"var(--danger)",marginTop:4,lineHeight:1.5}}>{tr("צריך להשלים את מה שבסוגריים המרובעים. עד אז הבוט לא ישתמש בתשובה הזאת.")}</p>}
  </div>
                   ))}
+ <button onClick={()=>setShowFaqLibrary(true)} style={{background:pc,border:"none",borderRadius:"var(--r-sm)",padding:"9px 0",width:"100%",fontSize:"var(--t-xs)",fontWeight:600,color:"#fff",cursor:"pointer",fontFamily:"inherit",marginTop:6}}>{tr("הוספה משאלות ותשובות מוכנות")}</button>
+ {showFaqLibrary&&<FaqLibrary open pc={pc} faq={editSettings.faq||[]} onClose={()=>setShowFaqLibrary(false)} onAdd={(pairs)=>setEditSettings(prev=>({...prev,faq:[...(prev.faq||[]),...pairs]}))}/>}
  <button onClick={()=>setEditSettings({...editSettings,faq:[...(editSettings.faq||[]),{q:"",a:""}]})} style={{background:pcTint,border:`1px dashed ${pc}`,borderRadius:"var(--r-sm)",padding:"8px 0",width:"100%",fontSize:"var(--t-xs)",color:pc,cursor:"pointer",fontFamily:"inherit",marginTop:6}}>{tr("+ הוספת שאלה")}</button>
  </div>
               )}

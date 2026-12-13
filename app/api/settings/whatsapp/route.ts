@@ -1,17 +1,21 @@
 // app/api/settings/whatsapp/route.ts
 //
 // Connect or disconnect the business's OWN WhatsApp number (a GreenAPI instance), so the WhatsApp bot answers the clients
-// who write to it. The logic and the reasons are in lib/greenApi/connect.ts; the screen is app/WhatsAppConnect.jsx.
+// who write to it, and link her phone to it from inside Kalmea. Logic and reasons: lib/greenApi/connect.ts; screen:
+// app/WhatsAppConnect.jsx.
 //
-// Session-authenticated; the business comes from HER session (get_user_tenant_id), never from the body. The token goes in
-// once, is stored encrypted (lib/greenApi/credentials.ts writeToken) and never comes back out.
+// Session-authenticated; the business comes from HER session (get_user_tenant_id), never from the body. An instance token is
+// stored encrypted (lib/greenApi/credentials.ts writeToken) and never comes back out.
 //
-// GET    -> { success, enabled, connected, idInstance?, state? }   (state: GreenAPI's stateInstance, e.g. "authorized")
-// POST   { idInstance, apiToken, apiUrl? } -> checks the pair with GreenAPI, points its webhook at us, saves
-// DELETE -> stops the webhook on her instance (best effort) and removes the instance and token here
+// GET    -> { success, enabled, partner, connected, idInstance?, state? }   (state: GreenAPI's stateInstance, e.g. "authorized")
+// POST   { action: 'connect', idInstance, apiToken, apiUrl? }  her own GreenAPI instance: checked, pointed at our webhook, saved
+//        { action: 'create' }                                  partner mode: Kalmea opens the instance for her
+//        { action: 'code', phone }                             a pairing code to type in WhatsApp (her phone)
+//        { action: 'qr' }                                      the QR, as a base64 PNG (a computer)
+// DELETE -> stops the webhook (or, for a partner instance, logs out and deletes it) and removes the instance and token here
 //
 // Off unless botConnectEnabled (BOT_CONNECT_ENABLED, BOT_CONNECT_TENANTS, GREENAPI_WEBHOOK_SECRET): every method answers
-// { enabled: false } / 403 then.
+// { enabled: false } / 403 then. 'create' also needs GREENAPI_PARTNER_TOKEN.
 
 import { NextResponse } from 'next/server';
 import { createClient } from '@supabase/supabase-js';
@@ -22,7 +26,7 @@ import { APP_URL } from '@/lib/appUrl';
 import { readCredentials, writeToken, clearToken } from '@/lib/greenApi/credentials';
 import {
   botConnectEnabled, cleanInstanceId, cleanApiToken, cleanApiUrl, instanceState, pointWebhook, webhookSettings, CONNECT_MSG,
-  DEFAULT_GREEN_API_URL,
+  DEFAULT_GREEN_API_URL, pairingPhone, pairingCode, qrCode, partnerEnabled, partnerCreateInstance, partnerDeleteInstance, LINK_MSG,
 } from '@/lib/greenApi/connect';
 
 export const dynamic = 'force-dynamic';
@@ -43,17 +47,28 @@ async function resolveTenant() {
 }
 
 const fail = (error: string, status = 400) => NextResponse.json({ success: false, error }, { status });
+const secret = () => String(process.env.GREENAPI_WEBHOOK_SECRET || '');
+
+/** Save a checked instance for her: token first (encrypted), then the id the webhook finds her by. */
+async function saveInstance(tenantId: string, id: string, token: string, apiUrl: string): Promise<boolean> {
+  const w = await writeToken(tenantId, token);
+  if (!w.ok) return false;
+  const { error } = await admin().from('settings').update({ green_api_instance: id, green_api_url: apiUrl }).eq('tenant_id', tenantId);
+  if (error) { await clearToken(tenantId); return false; }
+  return true;
+}
 
 export async function GET() {
   const t = await resolveTenant();
   if (!t.tenantId) return fail(t.error!, t.status);
   if (!botConnectEnabled(process.env, t.tenantId)) return NextResponse.json({ success: true, enabled: false, connected: false });
+  const partner = partnerEnabled(process.env);
 
   const cred = await readCredentials(t.tenantId);
-  if (!cred) return NextResponse.json({ success: true, enabled: true, connected: false });
+  if (!cred) return NextResponse.json({ success: true, enabled: true, partner, connected: false });
   const st = await instanceState(cred.apiUrl || DEFAULT_GREEN_API_URL, cred.idInstance, cred.apiToken);
   return NextResponse.json({
-    success: true, enabled: true, connected: true, idInstance: cred.idInstance,
+    success: true, enabled: true, partner, connected: true, idInstance: cred.idInstance,
     state: st.ok ? st.state : st.reason,
   });
 }
@@ -64,11 +79,48 @@ export async function POST(request: Request) {
   if (!botConnectEnabled(process.env, t.tenantId)) return fail(CONNECT_MSG.off, 403);
   const guard = await requireActiveTenant(t.session);
   if (!guard.ok) return guard.response;
-  // A connect makes two calls to GreenAPI; a script must not turn this into a token-guessing loop.
+
+  const body = await request.json().catch(() => ({})) as Record<string, unknown>;
+  const action = String(body.action || 'connect');
+
+  // Linking her phone: a code every few seconds at most, the QR every 20 seconds is what GreenAPI itself refreshes.
+  if (action === 'code' || action === 'qr') {
+    const rl = hit(`wa-link:${t.tenantId}`, { limit: 40, windowMs: 10 * 60_000 });
+    if (!rl.ok) return fail('יותר מדי ניסיונות. אפשר לנסות שוב בעוד כמה דקות', 429);
+    const cred = await readCredentials(t.tenantId);
+    if (!cred) return fail(LINK_MSG.notConnected, 409);
+    const apiUrl = cred.apiUrl || DEFAULT_GREEN_API_URL;
+    if (action === 'code') {
+      const phone = pairingPhone(body.phone);
+      if (!phone) return fail(LINK_MSG.badPhone);
+      const r = await pairingCode(apiUrl, cred.idInstance, cred.apiToken, phone);
+      if (r.ok) return NextResponse.json({ success: true, code: r.code });
+      return r.reason === 'already' ? NextResponse.json({ success: true, already: true }) : fail(LINK_MSG.codeFailed, 502);
+    }
+    const q = await qrCode(apiUrl, cred.idInstance, cred.apiToken);
+    if (q.ok) return NextResponse.json({ success: true, png: q.png });
+    return q.reason === 'already' ? NextResponse.json({ success: true, already: true }) : fail(LINK_MSG.qrFailed, 502);
+  }
+
+  // Connecting makes calls to GreenAPI (and, in partner mode, opens a billed instance): a script must not loop on it.
   const rl = hit(`wa-connect:${t.tenantId}`, { limit: 6, windowMs: 10 * 60_000 });
   if (!rl.ok) return fail('יותר מדי ניסיונות. אפשר לנסות שוב בעוד כמה דקות', 429);
 
-  const body = await request.json().catch(() => ({})) as Record<string, unknown>;
+  if (action === 'create') {
+    if (!partnerEnabled(process.env)) return fail(CONNECT_MSG.off, 403);
+    // Never a second billed instance for one business.
+    if (await readCredentials(t.tenantId)) return NextResponse.json({ success: true, connected: true, existing: true });
+    const made = await partnerCreateInstance(process.env, `kalmea-${t.tenantId.slice(0, 8)}`, webhookSettings(APP_URL, secret()));
+    if (!made.ok) return fail(LINK_MSG.createFailed, 502);
+    if (!(await saveInstance(t.tenantId, made.idInstance, made.apiToken, made.apiUrl))) {
+      await partnerDeleteInstance(process.env, made.apiUrl, made.idInstance, made.apiToken); // do not leave a billed orphan
+      return fail(CONNECT_MSG.saveFailed, 500);
+    }
+    console.log(`[settings/whatsapp] tenant ${t.tenantId} partner instance ${made.idInstance} created`);
+    return NextResponse.json({ success: true, connected: true, idInstance: made.idInstance, state: 'notAuthorized' });
+  }
+
+  if (action !== 'connect') return fail(CONNECT_MSG.badInput);
   const id = cleanInstanceId(body.idInstance);
   const token = cleanApiToken(body.apiToken);
   if (!id || !token) return fail(CONNECT_MSG.badInput);
@@ -76,27 +128,18 @@ export async function POST(request: Request) {
   if (!apiUrl) return fail(CONNECT_MSG.badUrl);
   if (id === String(process.env.GREENAPI_ID_INSTANCE || '').trim()) return fail(CONNECT_MSG.central);
 
-  const db = admin();
   // One number, one business: the webhook finds the business by this id, so a second owner would read the first's clients.
-  const { data: taken, error: takenErr } = await db.from('settings').select('tenant_id').eq('green_api_instance', id).neq('tenant_id', t.tenantId).limit(1);
+  const { data: taken, error: takenErr } = await admin().from('settings').select('tenant_id').eq('green_api_instance', id).neq('tenant_id', t.tenantId).limit(1);
   if (takenErr) return fail(CONNECT_MSG.saveFailed, 500);
   if ((taken || []).length) return fail(CONNECT_MSG.taken, 409);
 
   const st = await instanceState(apiUrl, id, token);
   if (!st.ok) return fail(st.reason === 'bad_credentials' ? CONNECT_MSG.badCredentials : CONNECT_MSG.unreachable, 400);
 
-  const pointed = await pointWebhook(apiUrl, id, token, webhookSettings(APP_URL, String(process.env.GREENAPI_WEBHOOK_SECRET || '')));
+  const pointed = await pointWebhook(apiUrl, id, token, webhookSettings(APP_URL, secret()));
   if (!pointed) return fail(CONNECT_MSG.webhookFailed, 502);
 
-  // Token first: an instance id without a token still routes inbound messages to her, which is harmless; the reverse order
-  // could leave a half-connected row on a failed write.
-  const w = await writeToken(t.tenantId, token);
-  if (!w.ok) return fail(CONNECT_MSG.saveFailed, 500);
-  const { error: upErr } = await db.from('settings').update({ green_api_instance: id, green_api_url: apiUrl }).eq('tenant_id', t.tenantId);
-  if (upErr) {
-    await clearToken(t.tenantId);
-    return fail(CONNECT_MSG.saveFailed, 500);
-  }
+  if (!(await saveInstance(t.tenantId, id, token, apiUrl))) return fail(CONNECT_MSG.saveFailed, 500);
   console.log(`[settings/whatsapp] tenant ${t.tenantId} connected instance ${id} (${st.state})`);
   return NextResponse.json({ success: true, connected: true, idInstance: id, state: st.state });
 }
@@ -107,9 +150,13 @@ export async function DELETE() {
   if (!botConnectEnabled(process.env, t.tenantId)) return fail(CONNECT_MSG.off, 403);
 
   const cred = await readCredentials(t.tenantId);
-  // Best effort: stop GreenAPI sending us her messages. Removing the mapping below is what matters; an unmapped instance's
-  // deliveries are ignored by the webhook ("unknown tenant").
-  if (cred) await pointWebhook(cred.apiUrl || DEFAULT_GREEN_API_URL, cred.idInstance, cred.apiToken, { webhookUrl: '', webhookUrlToken: '' });
+  if (cred) {
+    const apiUrl = cred.apiUrl || DEFAULT_GREEN_API_URL;
+    // A partner instance is Kalmea's and billed daily: log out and delete it. GreenAPI refuses to delete one that is not ours
+    // (her own account's instance), and then we only stop its webhook. Removing the mapping below is what matters either way.
+    const deleted = partnerEnabled(process.env) && await partnerDeleteInstance(process.env, apiUrl, cred.idInstance, cred.apiToken);
+    if (!deleted) await pointWebhook(apiUrl, cred.idInstance, cred.apiToken, { webhookUrl: '', webhookUrlToken: '' });
+  }
 
   const c = await clearToken(t.tenantId);
   const { error } = await admin().from('settings').update({ green_api_instance: null, green_api_url: null }).eq('tenant_id', t.tenantId);

@@ -115,3 +115,106 @@ export const CONNECT_MSG = {
   webhookFailed: 'הפרטים נכונים, אבל לא הצלחנו להגדיר את קבלת ההודעות ב-Green API. כדאי לנסות שוב',
   saveFailed: 'שמירת החיבור נכשלה. כדאי לנסות שוב',
 } as const;
+
+// ── Linking her phone, from inside Kalmea (owner 2026-12-13: "יש דרך שהקוסמטיקאית תתחבר בקלות לגרין?") ─────────────────────
+// She runs Kalmea on the same phone as her WhatsApp, so a QR on that screen cannot be scanned. GreenAPI's own recommendation is
+// the pairing code: we ask for a code for her number, she types it in WhatsApp > Linked devices > Link with phone number instead.
+// The QR stays for when she is on a computer. Docs: /docs/api/account/GetAuthorizationCode/ and /docs/api/account/QR/.
+
+/** Her WhatsApp number, international digits without + (GreenAPI's phoneNumber). Israeli 05x numbers become 9725x. */
+export function pairingPhone(raw: unknown): string | null {
+  let d = String(raw ?? '').replace(/\D/g, '');
+  if (d.startsWith('00')) d = d.slice(2);
+  if (d.startsWith('0')) d = `972${d.slice(1)}`;
+  return /^\d{10,15}$/.test(d) ? d : null;
+}
+
+export type CodeResult = { ok: true; code: string } | { ok: false; reason: 'already' | 'failed' };
+
+/** A code to type in WhatsApp (valid about 2.5 minutes). status false = already linked, or try again. */
+export async function pairingCode(apiUrl: string, id: string, token: string, phone: string, f: Fetch = fetch): Promise<CodeResult> {
+  try {
+    const r = await f(`${apiUrl}/waInstance${id}/getAuthorizationCode/${token}`, {
+      method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ phoneNumber: Number(phone) }),
+      signal: AbortSignal.timeout(35_000), // the code can take up to 30 seconds to come back
+    });
+    const j = await r.json().catch(() => null) as { status?: unknown; code?: unknown } | null;
+    if (r.ok && j?.status === true && typeof j.code === 'string' && j.code) return { ok: true, code: j.code };
+    const st = await instanceState(apiUrl, id, token, f);
+    return { ok: false, reason: st.ok && st.authorized ? 'already' : 'failed' };
+  } catch {
+    return { ok: false, reason: 'failed' };
+  }
+}
+
+export type QrResult = { ok: true; png: string } | { ok: false; reason: 'already' | 'failed' };
+
+/** The QR as a base64 PNG (it changes every 20 seconds). */
+export async function qrCode(apiUrl: string, id: string, token: string, f: Fetch = fetch): Promise<QrResult> {
+  try {
+    const r = await f(`${apiUrl}/waInstance${id}/qr/${token}`, { method: 'GET', signal: AbortSignal.timeout(15_000) });
+    const j = await r.json().catch(() => null) as { type?: unknown; message?: unknown } | null;
+    if (j?.type === 'qrCode' && typeof j.message === 'string' && /^[A-Za-z0-9+/=\s]+$/.test(j.message)) return { ok: true, png: j.message.replace(/\s/g, '') };
+    if (j?.type === 'alreadyLogged') return { ok: false, reason: 'already' };
+    return { ok: false, reason: 'failed' };
+  } catch {
+    return { ok: false, reason: 'failed' };
+  }
+}
+
+// ── Partner mode: Kalmea opens the instance for her ──────────────────────────────────────────────────────────────────────
+// With a GreenAPI partner token (GREENAPI_PARTNER_TOKEN, given by GreenAPI support to an approved partner) she needs no GreenAPI
+// account at all: one button creates her instance, already pointed at our webhook, and she only links her phone. Billed to Kalmea
+// per instance per day (partner plan, $0.40/day at 2026-12), so it exists only for businesses on the connect list, an instance is
+// never created twice for one business, and disconnecting deletes it (the charge stops). Off while the token is unset.
+// Docs: /docs/partners/createInstance/, /docs/partners/deleteInstanceAccount/.
+
+export const partnerEnabled = (env: Env): boolean => !!String(env.GREENAPI_PARTNER_TOKEN || '').trim();
+const partnerBase = (env: Env) => (cleanApiUrl(env.GREENAPI_PARTNER_API_URL) || DEFAULT_GREEN_API_URL);
+
+export type CreateResult = { ok: true; idInstance: string; apiToken: string; apiUrl: string } | { ok: false };
+
+export async function partnerCreateInstance(env: Env, name: string, settings: Record<string, string>, f: Fetch = fetch): Promise<CreateResult> {
+  const token = String(env.GREENAPI_PARTNER_TOKEN || '').trim();
+  if (!token) return { ok: false };
+  try {
+    const r = await f(`${partnerBase(env)}/partner/createInstance/${token}`, {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ name, ...settings }), signal: AbortSignal.timeout(20_000),
+    });
+    const j = await r.json().catch(() => null) as { idInstance?: unknown; apiTokenInstance?: unknown; apiUrl?: unknown } | null;
+    const id = cleanInstanceId(j?.idInstance);
+    const apiToken = cleanApiToken(j?.apiTokenInstance);
+    // Errors come back as HTTP 200 {code, description}: no id, no token, refused here.
+    if (!r.ok || !id || !apiToken) return { ok: false };
+    return { ok: true, idInstance: id, apiToken, apiUrl: cleanApiUrl(j?.apiUrl) || DEFAULT_GREEN_API_URL };
+  } catch {
+    return { ok: false };
+  }
+}
+
+/** Log her phone out of the instance, then delete it (deleting alone leaves the linked device). True when GreenAPI confirms. */
+export async function partnerDeleteInstance(env: Env, apiUrl: string, id: string, instanceToken: string, f: Fetch = fetch): Promise<boolean> {
+  const token = String(env.GREENAPI_PARTNER_TOKEN || '').trim();
+  if (!token) return false;
+  try { await f(`${apiUrl}/waInstance${id}/logout/${instanceToken}`, { method: 'GET', signal: AbortSignal.timeout(10_000) }); } catch { /* deleting still matters */ }
+  try {
+    const r = await f(`${partnerBase(env)}/partner/deleteInstanceAccount/${token}`, {
+      method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ idInstance: Number(id) }),
+      signal: AbortSignal.timeout(15_000),
+    });
+    const j = await r.json().catch(() => null) as { deleteInstanceAccount?: unknown } | null;
+    return j?.deleteInstanceAccount === true;
+  } catch {
+    return false;
+  }
+}
+
+export const LINK_MSG = {
+  badPhone: 'צריך מספר ווטסאפ מלא של העסק, למשל 0501234567',
+  already: 'הווטסאפ כבר מקושר',
+  codeFailed: 'לא הצלחנו לקבל קוד כרגע. כדאי לנסות שוב בעוד דקה',
+  qrFailed: 'לא הצלחנו להציג קוד QR כרגע. כדאי לנסות שוב',
+  notConnected: 'צריך קודם לחבר את המספר',
+  createFailed: 'לא הצלחנו לפתוח את החיבור כרגע. כדאי לנסות שוב בעוד כמה דקות',
+} as const;
