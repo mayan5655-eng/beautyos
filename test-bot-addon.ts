@@ -10,6 +10,8 @@ import { botConnectEnabled } from './lib/greenApi/connect.ts';
 import { botAccessFor } from './lib/botAccess.ts';
 import { addDays, releaseDateOf, releaseDue, releaseUnpaidBotInstances, RELEASE_AFTER_DAYS } from './lib/botRelease.ts';
 import { partnerInstanceIds } from './lib/greenApi/connect.ts';
+import { botNotice, renewsTomorrow, releaseSoon, type BotNoticeKey } from './lib/botNotices.ts';
+import { botNoticeSender } from './lib/botNoticesRun.ts';
 
 const raw = (p: string) => readFileSync(p, 'utf8');
 const T = '22222222-3333-4444-5555-666666666666';
@@ -243,5 +245,45 @@ const due = raw('app/api/billing/charge-due/route.ts');
 assert.ok(due.indexOf('renewBotAddons(') < due.indexOf('releaseUnpaidBotInstances('), 'renew first, then release');
 assert.match(raw('app/api/settings/whatsapp/route.ts'), /ours\.has\(String\(cred\.idInstance\)\) && await partnerDeleteInstance/);
 assert.match(raw('app/BotAddon.jsx'), /st\.releaseOn &&/);
+
+// ── telling HER (never a client) about her bot add-on, in her language ──
+{
+  const keys: BotNoticeKey[] = ['renew_tomorrow', 'lapsed', 'release_soon', 'released'];
+  const r0 = row('lapsed', '2026-12-08');
+  for (const lang of ['he', 'ar', 'en'] as const) {
+    for (const k of keys) {
+      const n = botNotice(k, r0, lang);
+      assert.ok(n.title && n.body, `${lang}.${k}`);
+      assert.ok(!/[!…]|\.\.\.|\p{Extended_Pictographic}/u.test(n.title + n.body), `${lang}.${k}: style`);
+      if (lang !== 'he') assert.ok(!/[֐-׿]/.test(n.title + n.body), `${lang}.${k}: no Hebrew`);
+      if (lang === 'ar') assert.ok(/[؀-ۿ]/.test(n.title), `${lang}.${k}: Arabic`);
+    }
+  }
+  assert.match(botNotice('renew_tomorrow', r0, 'ar').body, /149 ₪/);
+  assert.match(botNotice('release_soon', r0, 'he').body, /15\.12\.2026/, 'the release date is the end + 7 days');
+  assert.equal(botNotice('lapsed', r0, 'xx' as never).title, botNotice('lapsed', r0, 'he').title, 'unknown language: Hebrew');
+  assert.equal(renewsTomorrow(row('active', '2026-12-14'), today), true);
+  assert.equal(renewsTomorrow(row('canceled', '2026-12-14'), today), false, 'a canceled month does not renew');
+  assert.equal(releaseSoon(row('lapsed', '2026-12-08'), today), true, 'released on the 15th, warned on the 13th');
+  assert.equal(releaseSoon(row('lapsed', '2026-12-09'), today), false);
+
+  // the sender: her language from settings, and never twice in a day
+  const sent: any[] = [];
+  let seen: any[] = [];
+  const q = (data: any) => { const o: any = { select: () => o, eq: () => o, gte: () => o, limit: async () => ({ data, error: null }), maybeSingle: async () => ({ data, error: null }) }; return o; };
+  const db = { from: (t: string) => (t === 'settings' ? q({ branding: { language: 'ar' }, automations: {} }) : q(seen)) };
+  const tell = botNoticeSender(db, async (p) => { sent.push(p); }, NOW);
+  assert.equal(await tell('lapsed', r0), true);
+  assert.equal(sent[0].kind, 'bot_billing');
+  assert.equal(sent[0].title, botNotice('lapsed', r0, 'ar').title);
+  assert.equal(sent[0].tenantId, T);
+  seen = [{ id: 'n1' }];
+  assert.equal(await tell('lapsed', r0), false, 'already told today');
+  assert.equal(sent.length, 1);
+}
+const cd = raw('app/api/billing/charge-due/route.ts');
+assert.match(cd, /onLapse: \(row\) => \{ void tell\('lapsed', row\); \}/);
+assert.match(cd, /onReleased: \(row\) => \{ void tell\('released', row\); \}/);
+assert.match(cd, /sendScheduledBotNotices\(db, process\.env, tell\)/);
 
 console.log('ok - bot add-on');

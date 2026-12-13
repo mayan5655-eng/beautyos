@@ -649,7 +649,7 @@ export async function cancelBotAddon(d: Deps, tenantId: string): Promise<{ ok: b
 export type BotRenewSummary = { due: number; renewed: number; lapsed: number; waiting: number };
 
 /** The daily run: every active bot add-on whose month ended is charged for the next one; a declined charge stops the bot. */
-export async function renewBotAddons(d: Deps, opts: { budgetMs?: number } = {}): Promise<BotRenewSummary> {
+export async function renewBotAddons(d: Deps, opts: { budgetMs?: number; onLapse?: (row: BotAddonRow) => Promise<void> | void } = {}): Promise<BotRenewSummary> {
   const out: BotRenewSummary = { due: 0, renewed: 0, lapsed: 0, waiting: 0 };
   if (!d.repo.listDueRecurring || !d.repo.upsertRecurring) return out;
   const started = Date.now();
@@ -670,6 +670,8 @@ export async function renewBotAddons(d: Deps, opts: { budgetMs?: number } = {}):
       if (r.reason === 'pending' || r.reason === 'in-progress' || r.reason === 'unavailable' || r.reason === 'not-configured') { out.waiting++; continue; }
       await d.repo.upsertRecurring({ ...cur, status: 'lapsed' });
       out.lapsed++;
+      // Tell her (lib/botNotices.ts 'lapsed'); a failure to tell never undoes or repeats the lapse.
+      if (opts.onLapse) await Promise.resolve(opts.onLapse({ ...cur, status: 'lapsed' })).catch(() => {});
       console.warn('[billing] bot add-on lapsed for tenant', cur.tenant_id, r.reason);
     } catch (e) {
       out.waiting++;

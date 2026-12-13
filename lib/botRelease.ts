@@ -43,7 +43,7 @@ export type ReleaseDeps = {
 
 export type ReleaseSummary = { checked: number; released: number; notOurs: number; failed: number; skipped?: string };
 
-export async function releaseUnpaidBotInstances(deps: ReleaseDeps, env: Env, opts: { now?: Date; fetch?: Fetch } = {}): Promise<ReleaseSummary> {
+export async function releaseUnpaidBotInstances(deps: ReleaseDeps, env: Env, opts: { now?: Date; fetch?: Fetch; onReleased?: (row: BotAddonRow) => Promise<void> | void } = {}): Promise<ReleaseSummary> {
   const out: ReleaseSummary = { checked: 0, released: 0, notOurs: 0, failed: 0 };
   if (!partnerEnabled(env)) return { ...out, skipped: 'partner-off' };
   const today = israelDate(opts.now || new Date());
@@ -61,6 +61,7 @@ export async function releaseUnpaidBotInstances(deps: ReleaseDeps, env: Env, opt
     if (await deps.forget(row.tenant_id).catch(() => false)) {
       out.released++;
       console.log('[bot-release] released instance', cred.idInstance, 'of tenant', row.tenant_id);
+      if (opts.onReleased) await Promise.resolve(opts.onReleased(row)).catch(() => {});
     } else {
       out.failed++;
       console.error('[bot-release] instance deleted but settings not cleared for tenant', row.tenant_id);
