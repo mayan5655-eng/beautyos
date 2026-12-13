@@ -1750,7 +1750,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
         {addr && step === 1 && (
           <p style={{ fontSize:"var(--t-sm)", color: muted, fontWeight: 500, marginBottom: 8, letterSpacing: "0.3px" }}>{addr}</p>
         )}
-        <PoweredBy />
+        <PoweredBy lang={lang} />
         <PublicFooterLinks />
       </div>
     </div>

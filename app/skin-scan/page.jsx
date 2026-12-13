@@ -908,7 +908,7 @@ export default function SkinScanPage() {
         )}
       </div>
 
-      <div style={{ marginTop: "auto", paddingTop: 10 }}><PoweredBy /></div>
+      <div style={{ marginTop: "auto", paddingTop: 10 }}><PoweredBy lang={lang} /></div>
     </div>
     </LangProvider>
   );
