@@ -114,7 +114,7 @@ export const SURFACES = {
     // Hebrew literals here are shown through tr(value): constant lists, defaults, refusal texts.
     lookups: [
       'app/PublicLandingPage.tsx', 'app/BookingPage.jsx', 'app/confirm/RescheduleFlow.jsx', 'app/pay/[token]/PayClient.jsx',
-      'lib/branding.js', 'lib/planCopy.ts', 'lib/publicLanding.ts', 'lib/bookingPolicy.ts', 'app/WaitlistJoin.jsx',
+      'lib/branding.js', 'lib/planCopy.ts', 'lib/publicLanding.ts', 'lib/bookingPolicy.ts', 'app/WaitlistJoin.jsx', 'lib/bookingErrors.ts', 'lib/phone.ts', 'lib/holidayClosure.ts',
     ],
   },
   owner: {
@@ -122,7 +122,7 @@ export const SURFACES = {
     // ...and the lib modules whose label maps a screen shows as {trv(MAP[k])}.
     lookups: [...OWNER_FILES, 'lib/featureFlags.ts', 'lib/giftVoucherDesign.ts', 'lib/giftVouchers.ts', 'lib/goals.ts',
       'lib/grow/refundFollowups.ts', 'lib/helpSections.ts', 'lib/leads/buildRows.ts', 'lib/leads/statuses.ts', 'lib/products.ts',
-      'lib/viewMode.ts', 'lib/publicLanding.ts'],
+      'lib/viewMode.ts', 'lib/publicLanding.ts', 'lib/greetings/greetings.js'],
     // In the owner's app a lookup is a label from a constant list (shown through trv/tr(x)): short. Longer literals
     // there are WhatsApp texts to clients, which stay Hebrew for now.
     lookupMaxLen: 40,

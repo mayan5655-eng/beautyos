@@ -12,7 +12,8 @@
 
 export type HolidayKey =
   | 'rosh_hashana' | 'yom_kippur' | 'sukkot' | 'hanukkah' | 'tu_bishvat' | 'purim' | 'pesach' | 'yom_haatzmaut' | 'shavuot' | 'family_day'
-  | 'womens_day' | 'spring' | 'summer' | 'autumn' | 'winter';
+  | 'womens_day' | 'spring' | 'summer' | 'autumn' | 'winter'
+  | 'eid_al_fitr' | 'eid_al_adha' | 'christmas' | 'new_year';
 
 export type Holiday = {
   key: HolidayKey;
@@ -20,6 +21,9 @@ export type Holiday = {
   /** Hebrew calendar: month names as Intl (en) prints them; Purim accepts Adar and Adar II. */
   hebrew?: { day: number; months: string[] };
   gregorian?: { month: number; day: number };
+  /** Islamic (Umm al-Qura) calendar, months as numbers: Eid al-Fitr is 1 Shawwal (10), Eid al-Adha is 10 Dhu al-Hijjah (12).
+   *  The real day follows the moon sighting and can move by a day; every use here is days ahead, so a day either way is harmless. */
+  hijri?: { day: number; month: number };
   /** How many days before the date the window opens. */
   lead: number;
   /** A season stays open this many days after its first day; a holiday closes the day after. */
@@ -42,6 +46,12 @@ export const HOLIDAYS: Holiday[] = [
   { key: 'summer', name: 'קיץ', gregorian: { month: 6, day: 15 }, lead: 14, span: 60 },
   { key: 'autumn', name: 'סתיו', gregorian: { month: 10, day: 15 }, lead: 10, span: 45 },
   { key: 'winter', name: 'חורף', gregorian: { month: 12, day: 1 }, lead: 14, span: 60 },
+  // The Arab sector's holidays (pilot, Dec 2026): personal greetings use them; no design template names them yet, so the studio
+  // shows no card for them.
+  { key: 'eid_al_fitr', name: 'עיד אל-פיטר', hijri: { day: 1, month: 10 }, lead: 14, span: 3 },
+  { key: 'eid_al_adha', name: 'עיד אל-אדחא', hijri: { day: 10, month: 12 }, lead: 14, span: 4 },
+  { key: 'christmas', name: 'חג המולד', gregorian: { month: 12, day: 25 }, lead: 14, span: 1 },
+  { key: 'new_year', name: 'השנה האזרחית החדשה', gregorian: { month: 1, day: 1 }, lead: 10, span: 1 },
 ];
 
 export const holidayByKey = (key: string): Holiday | null => HOLIDAYS.find((h) => h.key === key) || null;
@@ -68,6 +78,28 @@ export function hebrewDate(d: Date): { day: number; month: string; year: number 
   return Number.isFinite(day) && month ? { day, month, year } : null;
 }
 
+let hijriFormatter: Intl.DateTimeFormat | null | undefined;
+function hijriFmt(): Intl.DateTimeFormat | null {
+  if (hijriFormatter !== undefined) return hijriFormatter;
+  for (const ca of ['islamic-umalqura', 'islamic-civil']) {
+    try {
+      const f = new Intl.DateTimeFormat(`en-u-ca-${ca}`, { day: 'numeric', month: 'numeric', year: 'numeric', timeZone: TZ });
+      if (f.resolvedOptions().calendar === ca) { hijriFormatter = f; return f; }
+    } catch { /* try the next */ }
+  }
+  hijriFormatter = null;
+  return null;
+}
+
+/** The Islamic (Umm al-Qura) date of an instant, in Israel; null where the runtime has no Islamic calendar. */
+export function hijriDate(d: Date): { day: number; month: number } | null {
+  const f = hijriFmt();
+  if (!f) return null;
+  const parts = f.formatToParts(d);
+  const day = Number(parts.find((p) => p.type === 'day')?.value), month = Number(parts.find((p) => p.type === 'month')?.value);
+  return Number.isFinite(day) && Number.isFinite(month) && day > 0 && month > 0 ? { day, month } : null;
+}
+
 /** Midnight in Israel of the calendar day that holds `d`, as a UTC instant (so day arithmetic is clean). */
 export function israelDay(d: Date): Date {
   const s = new Intl.DateTimeFormat('en-CA', { timeZone: TZ, year: 'numeric', month: '2-digit', day: '2-digit' }).format(d);
@@ -84,6 +116,15 @@ export function nextOccurrence(h: Holiday, from: Date = new Date()): Date | null
     for (const year of [y, y + 1]) {
       const d = new Date(Date.UTC(year, h.gregorian.month - 1, h.gregorian.day));
       if (d.getTime() >= start.getTime()) return d;
+    }
+    return null;
+  }
+  if (h.hijri) {
+    if (!hijriFmt()) return null;
+    for (let i = 0; i < 400; i++) {
+      const d = new Date(start.getTime() + i * DAY);
+      const hd = hijriDate(new Date(d.getTime() + 12 * 3_600_000));
+      if (hd && hd.day === h.hijri.day && hd.month === h.hijri.month) return d;
     }
     return null;
   }

@@ -11,7 +11,7 @@
 
 import { createClient } from "@supabase/supabase-js";
 import { createClient as createServerClient } from "../../../lib/supabase/server";
-import { normalizeGreetings, GREETING_TYPES, HOLIDAY_CHOICES, DEFAULT_TEXTS_BY_LANG, sendWindow } from "../../../lib/greetings/greetings.js";
+import { normalizeGreetings, GREETING_TYPES, holidayChoicesFor, DEFAULT_TEXTS_BY_LANG, sendWindow } from "../../../lib/greetings/greetings.js";
 import { planForTenant } from "../../../lib/greetings/run.js";
 import { holidaysBetween, isYomTov } from "../../../lib/greetings/calendar.ts";
 
@@ -35,7 +35,7 @@ const publicPlan = (p) => ({
 });
 
 // The default texts she sees as placeholders are in her business language, like the greetings that go out (lib/greetings).
-const meta = (lang = "he") => ({ holidays: HOLIDAY_CHOICES, defaultTexts: DEFAULT_TEXTS_BY_LANG[lang] || DEFAULT_TEXTS_BY_LANG.he, window: sendWindow(new Date(), { isYomTov }).reason });
+const meta = (lang = "he") => ({ holidays: holidayChoicesFor(lang), defaultTexts: DEFAULT_TEXTS_BY_LANG[lang] || DEFAULT_TEXTS_BY_LANG.he, window: sendWindow(new Date(), { isYomTov }).reason });
 
 export async function GET() {
   try {

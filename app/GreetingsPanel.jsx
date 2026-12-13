@@ -164,7 +164,7 @@ export default function GreetingsPanel({ pc, toast }) {
                           <button key={h.key} type="button" aria-pressed={on}
                             onClick={() => setOcc('holiday', { holidays: on ? cfg.holidays.filter((x) => x !== h.key) : [...cfg.holidays, h.key] })}
                             style={{ minHeight: 44, padding: '0 14px', borderRadius: 22, border: `1px solid ${on ? (pc || 'var(--brand-deep)') : 'var(--line-2)'}`, background: on ? 'var(--surface-2)' : 'var(--surface)', color: 'var(--ink)', fontSize: 'var(--t-sm)', fontFamily: 'inherit', fontWeight: on ? 700 : 400 }}>
-                            {on ? '✓ ' : ''}{h.name}
+                            {on ? '✓ ' : ''}{trv(h.name)}
                           </button>
                         );
                       })}
@@ -214,7 +214,7 @@ export default function GreetingsPanel({ pc, toast }) {
                     <button type="button" onClick={() => setOpen(isOpen ? null : k)} aria-expanded={isOpen}
                       style={{ flex: 1, minWidth: 0, minHeight: 44, textAlign: 'start', background: 'none', border: 'none', fontFamily: 'inherit', color: 'var(--ink)', opacity: skipped ? 0.5 : 1 }}>
                       <span style={{ fontSize: 'var(--t-sm)', fontWeight: 600 }}>{it.name || tr("ללא שם")}</span>
-                      <span style={{ ...small, display: 'block' }}>{trv(OCC_LABEL[it.occasion])}{it.holidayKey ? ` · ${loaded.holidays.find((h) => h.key === it.holidayKey)?.name || ''}` : ''} · {it.sendOn === plan.today ? tr("היום") : hebrewDateShort(it.sendOn)}</span>
+                      <span style={{ ...small, display: 'block' }}>{trv(OCC_LABEL[it.occasion])}{it.holidayKey ? ` · ${trv(loaded.holidays.find((h) => h.key === it.holidayKey)?.name || '')}` : ''} · {it.sendOn === plan.today ? tr("היום") : hebrewDateShort(it.sendOn)}</span>
                     </button>
                   </div>
                   {isOpen && <p style={{ ...small, whiteSpace: 'pre-wrap', background: 'var(--surface-2)', borderRadius: 8, padding: 10, margin: '2px 0 8px' }} data-testid="greeting-message">{trv(it.message)}</p>}

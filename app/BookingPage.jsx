@@ -37,6 +37,7 @@ import { isTooSoonForSelfBooking, bookingTermsRequired } from "@/lib/bookingPoli
 import { policyAppliesToService } from "@/lib/cancellationPolicy";
 import { phoneErrorHe } from "@/lib/phone";
 import { CLIENT_STUCK_HE } from "@/lib/errorCopy";
+import { bookingErrorText } from "@/lib/bookingErrors";
 import { rememberSource, recalledSource } from "@/lib/bookingSource";
 import { googleCalendarUrl } from "@/lib/calendarInvite";
 import { accentStyle } from "@/lib/theme";
@@ -404,7 +405,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
       const r = await fetch("/api/grow/booking-pay", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ t: tenantId, appointmentId: bookedId }) });
       const j = await r.json().catch(() => null);
       if (r.ok && j?.success && j.url) { window.location.href = j.url; return; }
-      setPayErr(j?.error || tr("התשלום באשראי לא זמין כרגע. אפשר לשלם בעסק."));
+      setPayErr((j?.error && tr(j.error)) || tr("התשלום באשראי לא זמין כרגע. אפשר לשלם בעסק."));
     } catch { setPayErr(tr("התשלום באשראי לא זמין כרגע. אפשר לשלם בעסק.")); }
     setPayBusy(false);
   };
@@ -424,7 +425,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
       const r = await fetch("/api/grow/deposit/pay", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ t: tenantId, appointmentId: bookedId, kind: policyStep.kind === "saved_card" ? "card" : "deposit" }) });
       const j = await r.json().catch(() => null);
       if (r.ok && j?.success && j.url) { window.location.href = j.url; return; }
-      setPayErr(j?.error || tr("לא הצלחנו לפתוח את דף התשלום, נסי שוב"));
+      setPayErr((j?.error && tr(j.error)) || tr("לא הצלחנו לפתוח את דף התשלום, נסי שוב"));
     } catch { setPayErr(tr("אין חיבור כרגע. נסי שוב בעוד רגע.")); }
     setPayBusy(false);
   };
@@ -739,7 +740,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
     // check on both sides, so "abc" saved an appointment, sent no confirmation,
     // and told neither of them anything was wrong. Same rule server-side.
     const phoneErr = phoneErrorHe(phone);
-    if (phoneErr) { setErrorMsg(phoneErr); return; }
+    if (phoneErr) { setErrorMsg(tr(phoneErr)); return; }
     if (!agreed) { setErrorMsg(tr("כדי לקבוע תור צריך לאשר את שמירת הפרטים")); return; }
     if (termsRequired && !termsOk) { setErrorMsg(tr("כדי לקבוע תור צריך לאשר את תנאי ההזמנה")); return; }
     if (needsPolicy && !policyOk) { setErrorMsg(tr("כדי לקבוע תור צריך לאשר את מדיניות הביטולים")); return; }
@@ -783,7 +784,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
       if (!result.success && result.code === "staff_unavailable") {
         setStaffPick(ANY_STAFF);
         setSelectedStart(null);
-        setSlotTakenMsg(result.error || tr("המטפלת שבחרת לא זמינה לטיפול הזה, אפשר לבחור שוב?"));
+        setSlotTakenMsg(bookingErrorText(tr, result, tr("המטפלת שבחרת לא זמינה לטיפול הזה, אפשר לבחור שוב?")));
         setStep(2);
         setSubmitting(false);
         refetchAvailability();
@@ -791,13 +792,13 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
       }
       if (!result.success && result.code === "slot_taken") {
         setSelectedStart(null);
-        setSlotTakenMsg(result.error || tr("השעה הזו כבר נתפסה, אפשר לבחור שעה אחרת?"));
+        setSlotTakenMsg(bookingErrorText(tr, result, tr("השעה הזו כבר נתפסה, אפשר לבחור שעה אחרת?")));
         setStep(2);
         setSubmitting(false);
         refetchAvailability();
         return;
       }
-      if (!result.success) { setErrorMsg(result.error || CLIENT_STUCK_HE); setSubmitting(false); return; }
+      if (!result.success) { setErrorMsg(bookingErrorText(tr, result, tr(CLIENT_STUCK_HE))); setSubmitting(false); return; }
       setDepositInfo(result.deposit || null);
       // Two flags, the same for every booker (lib/intakeCopy.ts intakePublicAnswer). No form link comes from this public response.
       setIntakeInfo(result.intake && typeof result.intake === "object" ? {
@@ -811,7 +812,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
       setBookedWith(result.staff && typeof result.staff.name === "string" ? result.staff.name : "");
       setStep(4);
     } catch (err) {
-      setErrorMsg(CLIENT_STUCK_HE);
+      setErrorMsg(tr(CLIENT_STUCK_HE));
     } finally {
       setSubmitting(false);
     }
