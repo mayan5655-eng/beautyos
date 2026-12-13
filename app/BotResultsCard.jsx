@@ -1,0 +1,38 @@
+'use client';
+
+// app/BotResultsCard.jsx
+//
+// Home: what the WhatsApp bot did for her this month (app/api/bot/stats, lib/botStats.ts). Only real counts: the replies it prepared,
+// the clients they were for, and how many still wait for her approval. Rendered by the home screen only where her bot is connected and
+// on; the route answers show:false otherwise, and with no reply yet this month, so the card never appears empty.
+import { useEffect, useState } from 'react';
+import { tr, uiDir } from '@/lib/i18n/tr';
+
+export default function BotResultsCard({ style, onOpenQueue }) {
+  const [s, setS] = useState(null);
+  useEffect(() => {
+    let alive = true;
+    fetch('/api/bot/stats', { cache: 'no-store' }).then((r) => r.json()).catch(() => null)
+      .then((j) => { if (alive && j && j.success && j.show) setS(j); });
+    return () => { alive = false; };
+  }, []);
+  if (!s) return null;
+
+  const tile = { flex: 1, minWidth: 0, background: 'var(--surface-2)', borderRadius: 'var(--r-sm)', padding: '10px 12px' };
+  const num = { fontFamily: "var(--font-frank),'Frank Ruhl Libre',serif", fontWeight: 900, fontSize: 28, lineHeight: 1.1, color: 'var(--ink)' };
+  const lab = { fontSize: 12.5, color: 'var(--brand-muted)', marginTop: 2 };
+  return (
+    <div className="glass-card card-boxed" data-testid="bot-results" style={{ padding: '16px 17px', marginBottom: 12, maxWidth: 1180, marginInline: 'auto', width: '100%', direction: uiDir(), ...style }}>
+      <p style={{ fontSize: 12.5, color: 'var(--brand-muted)', marginBottom: 8 }}>{tr('בוט הווטסאפ החודש')}</p>
+      <div style={{ display: 'flex', gap: 10 }}>
+        <div style={tile}><p style={num}>{s.replies}</p><p style={lab}>{tr('תשובות שהבוט הכין')}</p></div>
+        <div style={tile}><p style={num}>{s.clients}</p><p style={lab}>{tr('לקוחות שקיבלו מענה')}</p></div>
+      </div>
+      {s.waiting > 0 && (
+        <button type="button" onClick={onOpenQueue} style={{ marginTop: 10, background: 'none', border: 'none', padding: 0, color: 'var(--ink-2)', textDecoration: 'underline', fontSize: 13, fontFamily: 'inherit', cursor: 'pointer' }}>
+          {s.waiting === 1 ? tr('תשובה אחת מחכה לאישור שלך') : tr('{0} תשובות מחכות לאישור שלך', [s.waiting])}
+        </button>
+      )}
+    </div>
+  );
+}

@@ -13,6 +13,7 @@ import { partnerInstanceIds } from './lib/greenApi/connect.ts';
 import { botNotice, renewsTomorrow, releaseSoon, type BotNoticeKey } from './lib/botNotices.ts';
 import { botNoticeSender } from './lib/botNoticesRun.ts';
 import { storeCards, upgradesFlagsOn } from './lib/upgradesStore.ts';
+import { botMonthStats, monthStartIso } from './lib/botStats.ts';
 
 const raw = (p: string) => readFileSync(p, 'utf8');
 const T = '22222222-3333-4444-5555-666666666666';
@@ -300,6 +301,22 @@ assert.match(cd, /sendScheduledBotNotices\(db, process\.env, tell\)/);
   assert.match(app, /onOpenBot=\{\(\)=>\{setSelectedClient\(null\);openAddonsRef\.current\?\.\("bot-addon"\);\}\}/);
   assert.match(app, /setSettingsGroup\(target === "bot-addon" \? "advanced" : "business"\)/);
   assert.match(raw('app/BotAddon.jsx'), /id="bot-addon"/);
+}
+
+// ── the home card: what the bot did this month, real counts only ──
+assert.deepEqual(botMonthStats([
+  { recipient_phone: '050-111-2222', status: 'sent' }, { recipient_phone: '0501112222', status: 'pending_manual' },
+  { recipient_phone: '0523334444', status: 'sent' }, { recipient_phone: '0529999999', status: 'dismissed' }, { recipient_phone: null, status: 'failed' },
+]), { replies: 3, clients: 2, waiting: 1 });
+assert.deepEqual(botMonthStats([]), { replies: 0, clients: 0, waiting: 0 });
+assert.equal(monthStartIso(new Date('2026-12-13T10:00:00Z')), '2026-11-30T21:00:00.000Z');
+{
+  const st = raw('app/api/bot/stats/route.ts');
+  assert.match(st, /callerTenantId\(session\)/);
+  assert.match(st, /if \(!on\) return NextResponse\.json\(HIDE\)/, 'bot not on: no card');
+  assert.match(st, /s\.replies > 0 \? \{ success: true, show: true/, 'no reply yet: no card');
+  assert.match(app, /\(settings\.bot_active===true\|\|settings\.bot_active==="true"\)&&<BotResultsCard /);
+  assert.ok(!/תורים|booking/i.test(raw('app/BotResultsCard.jsx').replace(/\/\/.*$/gm, '')), 'no claim of bookings the bot made');
 }
 
 console.log('ok - bot add-on');

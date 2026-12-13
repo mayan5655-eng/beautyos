@@ -3350,5 +3350,10 @@
   "להפעלה מחדש": "Turn it back on",
   "לניהול הבוט": "Manage the bot",
   "לפרטים ולהפעלה": "Details and activation",
-  "עונה ללקוחות שלך בווטסאפ בכל שעה ומציע להן תורים פנויים מהיומן.": "Answers your clients on WhatsApp at any hour and offers them free slots from your calendar."
+  "עונה ללקוחות שלך בווטסאפ בכל שעה ומציע להן תורים פנויים מהיומן.": "Answers your clients on WhatsApp at any hour and offers them free slots from your calendar.",
+  "{0} תשובות מחכות לאישור שלך": "{0} replies waiting for your approval",
+  "בוט הווטסאפ החודש": "WhatsApp bot this month",
+  "לקוחות שקיבלו מענה": "Clients who got an answer",
+  "תשובה אחת מחכה לאישור שלך": "One reply waiting for your approval",
+  "תשובות שהבוט הכין": "Replies the bot prepared"
 }

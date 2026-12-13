@@ -26,7 +26,7 @@ const OWNER_FILES = [
       'app/BillingCard.jsx',
       'app/LapsedClientsModal.jsx',
       'app/WhatsAppConnect.jsx',
-      'app/FaqLibrary.jsx', 'app/BotAddon.jsx',
+      'app/FaqLibrary.jsx', 'app/BotAddon.jsx', 'app/BotResultsCard.jsx',
       'app/UpgradesStore.jsx',
       'app/ProductsPanel.jsx',
       'app/SourceReport.jsx',

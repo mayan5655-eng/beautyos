@@ -102,6 +102,7 @@ const LeadImportModal = dynamic(() => import("./LeadImportModal"), { ssr: false 
 const LapsedClientsModal = dynamic(() => import("./LapsedClientsModal"), { ssr: false });
 const WhatsAppConnect = dynamic(() => import("./WhatsAppConnect"), { ssr: false });
 const BotAddon = dynamic(() => import("./BotAddon"), { ssr: false });
+const BotResultsCard = dynamic(() => import("./BotResultsCard"), { ssr: false });
 const FaqLibrary = dynamic(() => import("./FaqLibrary"), { ssr: false });
 import { needsFilling } from "@/lib/faqLibrary";
 // Loaded after the home screen is up: it pulls the template catalogue for today's post suggestion.
@@ -9556,6 +9557,9 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </p>
               )}
  </div>}
+ {/* What the WhatsApp bot did this month (app/BotResultsCard.jsx): only with her number connected and the bot on; the card itself
+     stays hidden with no reply yet this month. Real counts only, no guessed bookings. */}
+ {fbView!=="active"&&!!(settings.green_api_instance&&String(settings.green_api_instance).trim())&&(settings.bot_active===true||settings.bot_active==="true")&&<BotResultsCard style={{order:3}} onOpenQueue={()=>setShowWaQueue(true)}/>}
  <FeeQuestions variant="home" pc={pc} pcTint={pcTint} toast={toast} onCharged={feeCharged}/>
  <IntakeQueueSync onQueued={refreshWaQueue}/>
  {fbView!=="active"&&<button type="button" onClick={()=>{if(guardWrite())return;setPhotoPost({clientName:""});}} data-testid="photo-to-post-open" className="glass-card card-boxed" style={{order:3,display:"flex",alignItems:"center",gap:12,width:"100%",maxWidth:1180,marginInline:"auto",marginBottom:12,padding:"14px 17px",textAlign:"right",cursor:"pointer",fontFamily:"inherit",border:"1px solid var(--line)"}}>
