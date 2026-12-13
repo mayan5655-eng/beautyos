@@ -84,7 +84,7 @@ await ok('help page in the app: computed from her settings and the server switch
   assert.ok(app.includes('helpSectionsFor(businessFieldsOf(settings), helpGatesFor(settings, deployFlags))'));
   assert.ok(app.includes('const deployFlags = useDeployFlags();'));
   const hook = rd('app/useDeployFlags.js');
-  assert.match(hook, /const OFF = \{ grow: false, billing: false, autoSend: false, botAuto: false, botConnect: false \}/);
+  assert.match(hook, /const OFF = \{ grow: false, billing: false, autoSend: false, botAuto: false, botConnect: false, botOffer: false \}/);
   assert.match(hook, /fetch\('\/api\/feature-visibility'/);
   const route = rd('app/api/feature-visibility/route.ts');
   assert.match(route, /isUtilityAutoSendEnabled/);

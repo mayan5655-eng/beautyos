@@ -7,7 +7,7 @@
 // hidden, never promised (2026-11-09 owner rule).
 import { useEffect, useState } from 'react';
 
-const OFF = { grow: false, billing: false, autoSend: false, botAuto: false, botConnect: false };
+const OFF = { grow: false, billing: false, autoSend: false, botAuto: false, botConnect: false, botOffer: false };
 const store = { loaded: false, ...OFF };
 const subs = new Set();
 let inflight = null;
@@ -24,6 +24,7 @@ async function load() {
       store.autoSend = ok && j.autoSend === true;
       store.botAuto = ok && j.botAuto === true;
       store.botConnect = ok && j.botConnect === true;
+      store.botOffer = ok && j.botOffer === true;
     } catch { Object.assign(store, OFF); }
     store.loaded = true;
     inflight = null;
@@ -32,6 +33,9 @@ async function load() {
   return inflight;
 }
 
+/** Ask again (after she bought the bot add-on, so the connect screen opens without a page reload). */
+function reload() { store.loaded = false; return load(); }
+
 export function useDeployFlags() {
   const [, force] = useState({});
   useEffect(() => {
@@ -39,5 +43,5 @@ export function useDeployFlags() {
     if (!store.loaded) load();
     return () => { subs.delete(force); };
   }, []);
-  return { loaded: store.loaded, grow: store.grow, billing: store.billing, autoSend: store.autoSend, botAuto: store.botAuto, botConnect: store.botConnect };
+  return { loaded: store.loaded, grow: store.grow, billing: store.billing, autoSend: store.autoSend, botAuto: store.botAuto, botConnect: store.botConnect, botOffer: store.botOffer, reload };
 }

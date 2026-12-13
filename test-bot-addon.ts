@@ -1,0 +1,193 @@
+// The WhatsApp bot as a paid monthly add-on, 149 ₪ (owner 2026-12-13: "כן תבנה את מסך הרכישה ב-149"): lib/pricing.ts BOT_ADDON,
+// lib/botAddon.ts, lib/billing/service.ts buyBotAddon / cancelBotAddon / renewBotAddons, lib/botAccess.ts, app/api/billing/bot,
+// app/BotAddon.jsx, the webhook stop and the daily renewal.
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { BOT_ADDON, botAddonEnabled } from './lib/pricing.ts';
+import { israelDate, nextMonthDate, botAddonPaid, botAddonExpired, botAddonView, dateHe, type BotAddonRow } from './lib/botAddon.ts';
+import { buyBotAddon, cancelBotAddon, renewBotAddons, type Deps, type PaymentRecord } from './lib/billing/service.ts';
+import { botConnectEnabled } from './lib/greenApi/connect.ts';
+import { botAccessFor } from './lib/botAccess.ts';
+
+const raw = (p: string) => readFileSync(p, 'utf8');
+const T = '22222222-3333-4444-5555-666666666666';
+const NOW = new Date('2026-12-13T10:00:00Z');
+
+// ── the price and the switch ──
+assert.equal(BOT_ADDON.price, 149);
+assert.equal(botAddonEnabled({}), false);
+assert.equal(botAddonEnabled({ NEXT_PUBLIC_BOT_ADDON: 'true' }), false);
+assert.equal(botAddonEnabled({ NEXT_PUBLIC_BOT_ADDON: '1' }), true);
+
+// ── dates: whole Israel days, the same day next month ──
+assert.equal(israelDate(new Date('2026-12-31T22:30:00Z')), '2027-01-01');
+assert.equal(nextMonthDate('2026-12-13'), '2027-01-13');
+assert.equal(nextMonthDate('2027-01-31'), '2027-02-28');
+assert.equal(nextMonthDate('2028-01-31'), '2028-02-29');
+assert.equal(dateHe('2027-01-13'), '13.01.2027');
+
+// ── paid / expired / what the screen shows ──
+const row = (status: BotAddonRow['status'], end: string): BotAddonRow => ({ tenant_id: T, addon: 'bot', status, price: 149, current_period_end: end });
+const today = '2026-12-13';
+assert.equal(botAddonPaid(row('active', '2026-12-14'), today), true);
+assert.equal(botAddonPaid(row('active', '2026-12-13'), today), false, 'the end day itself is not paid');
+assert.equal(botAddonPaid(row('canceled', '2027-01-01'), today), true, 'a canceled month still works to its end');
+assert.equal(botAddonPaid(row('lapsed', '2027-01-01'), today), false);
+assert.equal(botAddonExpired(null, today), false, 'no row (pilot, mapped by hand) is never stopped');
+assert.equal(botAddonExpired(row('canceled', '2026-12-10'), today), true);
+assert.equal(botAddonView(null, today), 'offer');
+assert.equal(botAddonView(row('active', '2027-01-13'), today), 'active');
+assert.equal(botAddonView(row('canceled', '2027-01-13'), today), 'canceled');
+assert.equal(botAddonView(row('lapsed', '2026-12-01'), today), 'lapsed');
+assert.equal(botAddonView(row('canceled', '2026-12-01'), today), 'offer');
+
+// ── who may connect ──
+const base = { BOT_CONNECT_ENABLED: '1', GREENAPI_WEBHOOK_SECRET: 's', BOT_CONNECT_TENANTS: 'pilot-1' };
+assert.equal(botConnectEnabled(base, 'pilot-1'), true);
+assert.equal(botConnectEnabled(base, T), false);
+assert.equal(botConnectEnabled(base, T, true), true, 'a paid add-on opens the connect screen');
+assert.equal(botConnectEnabled({ ...base, GREENAPI_WEBHOOK_SECRET: '' }, T, true), false, 'never without the webhook secret');
+
+const fakeDb = (r: BotAddonRow | null, missing = false) => ({
+  from: () => ({ select: () => ({ eq: () => ({ eq: () => ({ maybeSingle: async () => (missing ? { data: null, error: { code: '42P01', message: 'relation does not exist' } } : { data: r, error: null }) }) }) }) }),
+});
+const offerEnv = { ...base, NEXT_PUBLIC_BOT_ADDON: '1', BILLING_UI_ENABLED: '1' };
+assert.deepEqual(await botAccessFor(fakeDb(null), offerEnv, T, NOW), { connect: false, offer: true, row: null, today });
+assert.equal((await botAccessFor(fakeDb(row('active', '2027-01-13')), offerEnv, T, NOW)).connect, true);
+assert.equal((await botAccessFor(fakeDb(row('lapsed', '2027-01-13')), offerEnv, T, NOW)).connect, false);
+assert.deepEqual(await botAccessFor(fakeDb(null, true), offerEnv, T, NOW), { connect: false, offer: false, row: null, today }, 'no table: no offer');
+assert.equal((await botAccessFor(fakeDb(null), { ...offerEnv, NEXT_PUBLIC_BOT_ADDON: '' }, T, NOW)).offer, false);
+assert.equal((await botAccessFor(fakeDb(null), { ...offerEnv, BILLING_UI_ENABLED: '' }, T, NOW)).offer, false);
+assert.deepEqual(await botAccessFor(fakeDb(null), offerEnv, 'pilot-1', NOW), { connect: true, offer: false, row: null, today }, 'a pilot is never sold to');
+
+// ── buying, cancelling, renewing (a fake ledger and card) ──
+function shop(opts: { card?: boolean; charge?: any; rows?: BotAddonRow[]; table?: boolean; replayRow?: PaymentRecord } = {}) {
+  const payments: PaymentRecord[] = [];
+  const charges: any[] = [];
+  const recurring = new Map<string, BotAddonRow>((opts.rows || []).map((r) => [r.tenant_id, r]));
+  let id = 0;
+  const repo: any = {
+    getSub: async (t: string) => ({ id: `sub-${t}`, tenant_id: t, price: 349, status: 'active', token_ref: opts.card === false ? null : 'tok_1', card_last4: '4242' }),
+    getTenant: async (t: string) => ({ id: t, name: 'בדיקה', phone: '0500000000' }),
+    insertPayment: async (r: any) => { const p = { ...r, id: `p${++id}`, created_at: NOW.toISOString() }; payments.push(p); return p; },
+    updatePayment: async (pid: string, patch: any) => { Object.assign(payments.find((p) => p.id === pid)!, patch); },
+    findAddonByRequest: async (_t: string, rid: string) => ({ supported: true, row: opts.replayRow && opts.replayRow.request_id === rid ? opts.replayRow : payments.find((p) => p.request_id === rid) || null }),
+    getRecurring: async (t: string) => ({ supported: opts.table !== false, row: recurring.get(t) || null }),
+    upsertRecurring: async (r: BotAddonRow) => { recurring.set(r.tenant_id, { ...r }); },
+    listDueRecurring: async (_a: string, day: string) => [...recurring.values()].filter((r) => r.status === 'active' && r.current_period_end <= day),
+  };
+  const d: Deps = {
+    repo,
+    payments: { createCardSession: async () => ({ url: '' }), charge: async (i: any) => { charges.push(i); return opts.charge ?? { ok: true, providerPaymentId: 'pp1', invoiceUrl: 'https://example.test/doc', invoiceNumber: '7' }; } } as any,
+    invoicing: { issueInvoice: async () => ({ ok: true, number: '1', url: 'https://example.test/doc' }) } as any,
+    now: () => NOW,
+    newIdentifier: () => 100000 + id,
+  };
+  return { d, payments, charges, recurring };
+}
+
+{ // a confirmed first charge: 149 now, paid until the same day next month
+  const s = shop();
+  const r = await buyBotAddon(s.d, T, { requestId: 'req-bot-0001' });
+  assert.ok(r.ok && r.charged);
+  assert.equal(s.charges.length, 1);
+  assert.equal(s.charges[0].amount, 149);
+  assert.equal(s.payments[0].kind, 'addon');
+  assert.equal(s.payments[0].note, 'bot');
+  assert.equal(s.payments[0].period_start, '2026-12-13');
+  assert.equal(s.payments[0].period_end, '2027-01-13');
+  assert.deepEqual({ ...s.recurring.get(T)!, started_at: undefined }, { tenant_id: T, addon: 'bot', status: 'active', price: 149, current_period_end: '2027-01-13', started_at: undefined, canceled_at: null });
+  // the same confirm again (a double tap, a lost answer): no second charge
+  const again = await buyBotAddon(s.d, T, { requestId: 'req-bot-0001' });
+  assert.ok(again.ok && !again.charged);
+  assert.equal(s.charges.length, 1);
+  // a new confirm while it is paid: no charge either
+  const third = await buyBotAddon(s.d, T, { requestId: 'req-bot-0002' });
+  assert.ok(third.ok && !third.charged);
+  assert.equal(s.charges.length, 1);
+  // cancel: stays paid to the end, no renewal; resume: back to active, still no charge
+  const c = await cancelBotAddon(s.d, T);
+  assert.equal(c.row!.status, 'canceled');
+  assert.equal(botAddonPaid(s.recurring.get(T)!, today), true);
+  const res = await buyBotAddon(s.d, T, { requestId: 'req-bot-0003' });
+  assert.ok(res.ok && !res.charged);
+  assert.equal(s.recurring.get(T)!.status, 'active');
+  assert.equal(s.charges.length, 1);
+}
+{ // declined, no card, no table, no request id: nothing turns on
+  const s = shop({ charge: { ok: false, code: 'declined', error: 'refused' } });
+  const r = await buyBotAddon(s.d, T, { requestId: 'req-bot-0004' });
+  assert.ok(!r.ok && r.reason === 'declined');
+  assert.equal(s.recurring.size, 0);
+  const nc = shop({ card: false });
+  const r2 = await buyBotAddon(nc.d, T, { requestId: 'req-bot-0005' });
+  assert.ok(!r2.ok && r2.reason === 'no-card');
+  assert.equal(nc.charges.length, 0);
+  const nt = shop({ table: false });
+  const r3 = await buyBotAddon(nt.d, T, { requestId: 'req-bot-0006' });
+  assert.ok(!r3.ok && r3.reason === 'unavailable');
+  assert.equal(nt.charges.length, 0);
+  const r4 = await buyBotAddon(shop().d, T, {});
+  assert.ok(!r4.ok && r4.reason === 'unavailable', 'no request id, no charge');
+}
+{ // lapsed: turning it on again is a new charge and a new month
+  const s = shop({ rows: [row('lapsed', '2026-12-01')] });
+  const r = await buyBotAddon(s.d, T, { requestId: 'req-bot-0007' });
+  assert.ok(r.ok && r.charged);
+  assert.equal(s.recurring.get(T)!.current_period_end, '2027-01-13');
+}
+{ // the daily renewal: due rows are charged once for the next month, from the old end (not from today)
+  const other = '99999999-3333-4444-5555-666666666666';
+  const s = shop({ rows: [row('active', '2026-12-13'), { ...row('active', '2027-01-02'), tenant_id: other }, { ...row('canceled', '2026-12-10'), tenant_id: 'c' }] });
+  const r = await renewBotAddons(s.d);
+  assert.deepEqual(r, { due: 1, renewed: 1, lapsed: 0, waiting: 0 });
+  assert.equal(s.charges.length, 1);
+  assert.equal(s.payments[0].request_id, `bot-renew-${T}-2026-12-13`);
+  assert.equal(s.recurring.get(T)!.current_period_end, '2027-01-13');
+  // the run again the same day: nothing is due any more
+  assert.deepEqual(await renewBotAddons(s.d), { due: 0, renewed: 0, lapsed: 0, waiting: 0 });
+  assert.equal(s.charges.length, 1);
+}
+{ // a run that died after the charge: the same period's request id finds the charge, no second one, the row moves
+  const s0 = shop({ rows: [row('active', '2026-12-13')] });
+  const paid = { id: 'pX', tenant_id: T, kind: 'addon', status: 'succeeded', amount: 149, request_id: `bot-renew-${T}-2026-12-13`, period_end: '2027-01-13' } as unknown as PaymentRecord;
+  const s = shop({ rows: [row('active', '2026-12-13')], replayRow: paid });
+  const r = await renewBotAddons(s.d);
+  assert.equal(r.renewed, 1);
+  assert.equal(s.charges.length, 0);
+  assert.equal(s.recurring.get(T)!.current_period_end, '2027-01-13');
+  void s0;
+}
+{ // a declined renewal stops the bot; an unknown outcome waits
+  const s = shop({ rows: [row('active', '2026-12-13')], charge: { ok: false, code: 'declined', error: 'no' } });
+  assert.deepEqual(await renewBotAddons(s.d), { due: 1, renewed: 0, lapsed: 1, waiting: 0 });
+  assert.equal(s.recurring.get(T)!.status, 'lapsed');
+  assert.equal(botAddonExpired(s.recurring.get(T)!, today), true);
+  const w = shop({ rows: [row('active', '2026-12-13')], charge: { ok: false, code: 'unreachable', error: 'timeout' } });
+  (w.d.payments as any).lookup = async () => ({ ok: true, found: true, status: 'pending' });
+  assert.deepEqual(await renewBotAddons(w.d), { due: 1, renewed: 0, lapsed: 0, waiting: 1 });
+  assert.equal(w.recurring.get(T)!.status, 'active');
+}
+
+// ── wiring ──
+const route = raw('app/api/billing/bot/route.ts');
+assert.match(route, /callerIsOwner/);
+assert.match(route, /isDemoTenantId/);
+assert.match(route, /if \(!access\.offer\) return \{ res: NextResponse\.json\(HIDDEN\) \}/);
+assert.match(route, /checkTenantLimit\(c\.tenantId, 'billing-addon'\)/);
+assert.ok(!/token_ref|tokenRef/.test(route), 'no card token in the route');
+const app = raw('app/beautyos.jsx');
+assert.match(app, /\{deployFlags\.botOffer&&<BotAddon /);
+const ui = raw('app/BotAddon.jsx');
+assert.match(ui, /newRequestId\(\)/);
+assert.match(ui, /<bdi dir="ltr">/);
+assert.match(raw('app/api/whatsapp-webhook/route.js'), /botAddonExpired\(paid\.row, israelDate\(\)\)/);
+const hook = raw('app/api/whatsapp-webhook/route.js');
+assert.ok(hook.indexOf('isOptOutReply(text)) {\n      // The same cap') < hook.indexOf('botAddonExpired('), '"הסר" works before the paid check');
+assert.match(raw('app/api/billing/charge-due/route.ts'), /renewBotAddons\(/);
+assert.match(raw('app/api/settings/whatsapp/route.ts'), /botAccessFor\(/);
+const sql = raw('supabase/migrations/add_bot_addon_2026-12-13.sql');
+assert.match(sql, /create table if not exists public\.billing_recurring_addons/);
+assert.match(sql, /enable row level security/);
+
+console.log('ok - bot add-on');

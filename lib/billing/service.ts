@@ -40,6 +40,8 @@ import { referralsEnabled, REFERRAL_HOLD_DAYS, REFERRAL_MAX_PER_YEAR, type Refer
 import { isDemoTenantId } from '../demoTenants.ts';
 import { LAUNCH_PRICE_CUTOFF_ISO } from '../ownerControl.ts';
 import { periodMonth } from '../addonQuota.ts';
+import { BOT_ADDON } from '../pricing.ts';
+import { israelDate, nextMonthDate, botAddonPaid, type BotAddonRow } from '../botAddon.ts';
 import { moneyAlert } from '../moneyAlert.js';
 import { isFounder, FOUNDER_PRICE } from '../founder.ts';
 
@@ -135,6 +137,12 @@ export type BillingRepo = {
   findAddonByRequest?(tenantId: string, requestId: string): Promise<{ supported: boolean; row: PaymentRecord | null }>;
   /** A succeeded ANNUAL subscription charge whose year covers this date (period_start <= date < period_end). Optional. */
   coveredByAnnual?(subId: string, periodStart: string): Promise<boolean>;
+  /** The bot add-on row (add_bot_addon_2026-12-13.sql). `supported` false before that migration. Optional: absent = no bot add-on. */
+  getRecurring?(tenantId: string, addon: 'bot'): Promise<{ supported: boolean; row: BotAddonRow | null }>;
+  /** Insert or replace her one row for this add-on. */
+  upsertRecurring?(row: BotAddonRow): Promise<void>;
+  /** Rows still renewing (status 'active') whose paid period ends on or before `today`. */
+  listDueRecurring?(addon: 'bot', today: string): Promise<BotAddonRow[]>;
 };
 
 /** The referral tables (lib/billing/referralRepo.ts). Every method degrades to "nothing" before the migration runs. */
@@ -496,12 +504,26 @@ const requestIndexClash = (e: unknown) => /billing_payments_tenant_request|reque
  */
 export async function buyAddon(d: Deps, tenantId: string, pack: AddonPack, opts: { requestId?: string | null } = {}): Promise<BuyAddonResult> {
   if (!d.repo.insertAddon) return { ok: false, reason: 'unavailable', error: 'add-on packs are not set up' };
+  const month = periodMonth(clock(d));
+  return chargeOnce(d, tenantId, {
+    key: pack.key, price: pack.price, description: `תוספת לקלמיה: +${pack.units} ${pack.unitHe}`, periodStart: month, periodEnd: null,
+    credit: (row) => d.repo.insertAddon!({ tenant_id: tenantId, pack: pack.key, units: pack.units, usd_allowance: pack.usdPerPack, price: pack.price, period_month: month, payment_id: row.id }),
+  }, opts.requestId || null);
+}
+
+type OneOff = { key: string; price: number; description: string; periodStart: string; periodEnd: string | null; credit: (row: PaymentRecord) => Promise<void> };
+
+/**
+ * One charge of an add-on (a pack, or a month of the bot) to the card saved for her subscription, with the ledger discipline below. `credit`
+ * runs once, only for a charge the provider confirmed in THIS call; a replay of a saved request answers with that charge's outcome.
+ */
+async function chargeOnce(d: Deps, tenantId: string, item: OneOff, requestId: string | null): Promise<BuyAddonResult> {
   const now = clock(d);
   // IDEMPOTENT BY REQUEST ID (2026-11-10): one purchase intent is one charge. The same id again (a double tap, a retry after a lost
   // answer, the sheet reopened) gets the outcome of the charge already saved with it, and nothing is charged again. A read error throws.
   // FAIL CLOSED: no request id, or no billing_payments.request_id column yet (add_addon_request_id_2026-11-10.sql not run), means a
   // pack cannot be bought at all. Nothing is charged, so a lost answer can never become a second charge.
-  const rid = opts.requestId || null;
+  const rid = requestId;
   if (!rid || !d.repo.findAddonByRequest) return { ok: false, reason: 'unavailable', error: 'a request id is required' };
   const f = await d.repo.findAddonByRequest(tenantId, rid);
   if (!f.supported) return { ok: false, reason: 'unavailable', error: 'billing_payments.request_id is missing (add_addon_request_id_2026-11-10.sql)' };
@@ -511,13 +533,12 @@ export async function buyAddon(d: Deps, tenantId: string, pack: AddonPack, opts:
   // A second request for the same pack while the first is still open (a double tap that reached another server instance, a second tab)
   // never draws a second charge: it is answered "in progress". A read failure throws (fail closed), so nothing is charged on a guess.
   if (d.repo.findOpenAddon) {
-    const open = await d.repo.findOpenAddon(tenantId, pack.key, new Date(now.getTime() - ADDON_OPEN_WINDOW_MS).toISOString());
+    const open = await d.repo.findOpenAddon(tenantId, item.key, new Date(now.getTime() - ADDON_OPEN_WINDOW_MS).toISOString());
     if (open) return { ok: false, reason: 'in-progress', error: 'a charge for this pack is still open' };
   }
   const tenant = await d.repo.getTenant(tenantId);
-  const month = periodMonth(now);
-  const description = `תוספת לקלמיה: +${pack.units} ${pack.unitHe}`;
-  const base = { tenant_id: tenantId, subscription_id: sub.id, kind: 'addon' as const, amount: pack.price, currency: CURRENCY, period_start: month, period_end: null, attempt: 1, provider: 'card', note: pack.key };
+  const description = item.description;
+  const base = { tenant_id: tenantId, subscription_id: sub.id, kind: 'addon' as const, amount: item.price, currency: CURRENCY, period_start: item.periodStart, period_end: item.periodEnd, attempt: 1, provider: 'card', note: item.key };
 
   let pay: PaymentRecord | null = null;
   let uid = 0;
@@ -541,14 +562,14 @@ export async function buyAddon(d: Deps, tenantId: string, pack: AddonPack, opts:
   const credit = async (providerPaymentId: string, invoiceNumber?: string, invoiceUrl?: string): Promise<BuyAddonResult> => {
     const hasDoc = !!invoiceUrl && /^https:\/\//i.test(invoiceUrl);
     await d.repo.updatePayment(row.id, { status: 'succeeded', provider_payment_id: providerPaymentId, error: null, ...(hasDoc ? { invoice_status: 'issued', invoice_number: invoiceNumber || null, invoice_url: invoiceUrl } : { invoice_status: 'pending' }) });
-    await d.repo.insertAddon!({ tenant_id: tenantId, pack: pack.key, units: pack.units, usd_allowance: pack.usdPerPack, price: pack.price, period_month: month, payment_id: row.id });
+    await item.credit(row);
     const done = { ...row, status: 'succeeded' as const, provider_payment_id: providerPaymentId };
     if (!hasDoc) await issueInvoice(d, done, tenant);
     return { ok: true, payment: done };
   };
 
   const res = await d.payments.charge({
-    tokenRef: sub.token_ref, amount: pack.price, currency: CURRENCY, description, idempotencyKey: `addon:${row.id}`,
+    tokenRef: sub.token_ref, amount: item.price, currency: CURRENCY, description, idempotencyKey: `addon:${row.id}`,
     uniqueIdentifier: uid, groupIdentifier: groupIdentifierOf(sub.id), fullName: tenant?.name || undefined, phone: tenant?.phone || undefined,
   }).catch((e) => ({ ok: false as const, code: 'unreachable' as const, error: String(e?.message || e) }));
 
@@ -567,6 +588,96 @@ export async function buyAddon(d: Deps, tenantId: string, pack: AddonPack, opts:
 
   await d.repo.updatePayment(row.id, { status: 'failed', error: String(res.error).slice(0, 200) });
   return { ok: false, reason: res.code === 'not-configured' ? 'not-configured' : 'declined', error: String(res.error).slice(0, 200) };
+}
+
+// ── the WhatsApp bot, a monthly add-on (lib/pricing.ts BOT_ADDON, lib/botAddon.ts) ──────────────────────────────────────────────
+// Turning it on charges the first month now (one charge, chargeOnce, by the purchase's request id) and opens a row in
+// billing_recurring_addons paid until the same day next month. The daily run renews it (renewBotAddons) with a request id made from the
+// period it pays for, so a run that dies mid-way and runs again asks about the same charge instead of making a second one. Cancelling
+// stops the renewals; the bot keeps working until the paid month ends.
+
+export type BotAddonResult =
+  | { ok: true; row: BotAddonRow; charged: boolean }
+  | { ok: false; reason: 'no-card' | 'declined' | 'pending' | 'not-configured' | 'unavailable' | 'in-progress'; error: string };
+
+export async function buyBotAddon(d: Deps, tenantId: string, opts: { requestId?: string | null } = {}): Promise<BotAddonResult> {
+  if (!d.repo.getRecurring || !d.repo.upsertRecurring) return { ok: false, reason: 'unavailable', error: 'the bot add-on is not set up' };
+  const got = await d.repo.getRecurring(tenantId, 'bot');
+  if (!got.supported) return { ok: false, reason: 'unavailable', error: 'billing_recurring_addons is missing (add_bot_addon_2026-12-13.sql)' };
+  const today = israelDate(clock(d));
+  const cur = got.row;
+  // Already paid for today: no second charge. A canceled month she turns back on simply renews again at its end.
+  if (cur && botAddonPaid(cur, today)) {
+    if (cur.status === 'canceled') {
+      const row: BotAddonRow = { ...cur, status: 'active', canceled_at: null };
+      await d.repo.upsertRecurring(row);
+      return { ok: true, row, charged: false };
+    }
+    return { ok: true, row: cur, charged: false };
+  }
+  const end = nextMonthDate(today);
+  const row: BotAddonRow = { tenant_id: tenantId, addon: 'bot', status: 'active', price: BOT_ADDON.price, current_period_end: end, started_at: cur?.started_at || clock(d).toISOString(), canceled_at: null };
+  const r = await chargeOnce(d, tenantId, {
+    key: BOT_ADDON.key, price: BOT_ADDON.price, description: `${BOT_ADDON.titleHe} לקלמיה, חודש`, periodStart: today, periodEnd: end,
+    credit: () => d.repo.upsertRecurring!(row),
+  }, opts.requestId || null);
+  if (!r.ok) return r;
+  // A replay of a purchase that already went through: make sure the row reflects the month that charge paid for.
+  if (r.replay) {
+    const paidEnd = r.payment.period_end || end;
+    const again = await d.repo.getRecurring(tenantId, 'bot');
+    if (!again.row || !botAddonPaid(again.row, today)) {
+      const fixed: BotAddonRow = { ...row, current_period_end: paidEnd };
+      await d.repo.upsertRecurring(fixed);
+      return { ok: true, row: fixed, charged: false };
+    }
+    return { ok: true, row: again.row, charged: false };
+  }
+  return { ok: true, row, charged: true };
+}
+
+/** She stops the bot add-on: nothing more is charged, the bot works until the month she paid for ends. */
+export async function cancelBotAddon(d: Deps, tenantId: string): Promise<{ ok: boolean; row: BotAddonRow | null }> {
+  if (!d.repo.getRecurring || !d.repo.upsertRecurring) return { ok: false, row: null };
+  const got = await d.repo.getRecurring(tenantId, 'bot');
+  if (!got.row || got.row.status !== 'active') return { ok: !!got.row, row: got.row };
+  const row: BotAddonRow = { ...got.row, status: 'canceled', canceled_at: clock(d).toISOString() };
+  await d.repo.upsertRecurring(row);
+  return { ok: true, row };
+}
+
+export type BotRenewSummary = { due: number; renewed: number; lapsed: number; waiting: number };
+
+/** The daily run: every active bot add-on whose month ended is charged for the next one; a declined charge stops the bot. */
+export async function renewBotAddons(d: Deps, opts: { budgetMs?: number } = {}): Promise<BotRenewSummary> {
+  const out: BotRenewSummary = { due: 0, renewed: 0, lapsed: 0, waiting: 0 };
+  if (!d.repo.listDueRecurring || !d.repo.upsertRecurring) return out;
+  const started = Date.now();
+  const today = israelDate(clock(d));
+  const due = await d.repo.listDueRecurring('bot', today);
+  out.due = due.length;
+  for (const cur of due) {
+    if (opts.budgetMs && Date.now() - started > opts.budgetMs) break;
+    const from = String(cur.current_period_end).slice(0, 10);
+    const end = nextMonthDate(from);
+    const next: BotAddonRow = { ...cur, current_period_end: end };
+    try {
+      const r = await chargeOnce(d, cur.tenant_id, {
+        key: BOT_ADDON.key, price: Number(cur.price) || BOT_ADDON.price, description: `${BOT_ADDON.titleHe} לקלמיה, חודש`, periodStart: from, periodEnd: end,
+        credit: async () => { /* the row is moved below, for a fresh charge and a replayed one alike */ },
+      }, `bot-renew-${cur.tenant_id}-${from}`);
+      if (r.ok) { await d.repo.upsertRecurring(next); out.renewed++; continue; }
+      if (r.reason === 'pending' || r.reason === 'in-progress' || r.reason === 'unavailable' || r.reason === 'not-configured') { out.waiting++; continue; }
+      await d.repo.upsertRecurring({ ...cur, status: 'lapsed' });
+      out.lapsed++;
+      console.warn('[billing] bot add-on lapsed for tenant', cur.tenant_id, r.reason);
+    } catch (e) {
+      out.waiting++;
+      console.error('[billing] bot add-on renewal threw for tenant', cur.tenant_id, (e as Error)?.message);
+      await moneyAlert('billing:bot-renew', 'bot add-on renewal threw', { tenantId: cur.tenant_id }, { key: cur.tenant_id, severity: 'warning' }).catch(() => {});
+    }
+  }
+  return out;
 }
 
 // ── saving a card ────────────────────────────────────────────────────────────

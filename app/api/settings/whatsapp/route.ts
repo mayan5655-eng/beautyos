@@ -14,8 +14,9 @@
 //        { action: 'qr' }                                      the QR, as a base64 PNG (a computer)
 // DELETE -> stops the webhook (or, for a partner instance, logs out and deletes it) and removes the instance and token here
 //
-// Off unless botConnectEnabled (BOT_CONNECT_ENABLED, BOT_CONNECT_TENANTS, GREENAPI_WEBHOOK_SECRET): every method answers
-// { enabled: false } / 403 then. 'create' also needs GREENAPI_PARTNER_TOKEN.
+// Off unless the business may connect (lib/botAccess.ts: BOT_CONNECT_ENABLED and GREENAPI_WEBHOOK_SECRET, and either the pilot list
+// BOT_CONNECT_TENANTS or a paid bot add-on): every method answers { enabled: false } / 403 then. 'create' also needs GREENAPI_PARTNER_TOKEN.
+// DELETE stays open to a business whose add-on ran out: she must always be able to disconnect her number.
 
 import { NextResponse } from 'next/server';
 import { createClient } from '@supabase/supabase-js';
@@ -23,9 +24,10 @@ import { createClient as createSessionClient } from '@/lib/supabase/server';
 import { requireActiveTenant } from '@/lib/planGuard';
 import { hit } from '@/lib/rateLimit';
 import { APP_URL } from '@/lib/appUrl';
+import { botAccessFor } from '@/lib/botAccess';
 import { readCredentials, writeToken, clearToken } from '@/lib/greenApi/credentials';
 import {
-  botConnectEnabled, cleanInstanceId, cleanApiToken, cleanApiUrl, instanceState, pointWebhook, webhookSettings, CONNECT_MSG,
+  botConnectBase, cleanInstanceId, cleanApiToken, cleanApiUrl, instanceState, pointWebhook, webhookSettings, CONNECT_MSG,
   DEFAULT_GREEN_API_URL, pairingPhone, pairingCode, qrCode, partnerEnabled, partnerCreateInstance, partnerDeleteInstance, LINK_MSG,
 } from '@/lib/greenApi/connect';
 
@@ -46,6 +48,8 @@ async function resolveTenant() {
   return { session, tenantId: String(tenantId), error: null, status: 200 };
 }
 
+const mayConnect = async (tenantId: string) => (await botAccessFor(admin(), process.env, tenantId)).connect;
+
 const fail = (error: string, status = 400) => NextResponse.json({ success: false, error }, { status });
 const secret = () => String(process.env.GREENAPI_WEBHOOK_SECRET || '');
 
@@ -61,7 +65,7 @@ async function saveInstance(tenantId: string, id: string, token: string, apiUrl:
 export async function GET() {
   const t = await resolveTenant();
   if (!t.tenantId) return fail(t.error!, t.status);
-  if (!botConnectEnabled(process.env, t.tenantId)) return NextResponse.json({ success: true, enabled: false, connected: false });
+  if (!(await mayConnect(t.tenantId))) return NextResponse.json({ success: true, enabled: false, connected: false });
   const partner = partnerEnabled(process.env);
 
   const cred = await readCredentials(t.tenantId);
@@ -76,7 +80,7 @@ export async function GET() {
 export async function POST(request: Request) {
   const t = await resolveTenant();
   if (!t.tenantId) return fail(t.error!, t.status);
-  if (!botConnectEnabled(process.env, t.tenantId)) return fail(CONNECT_MSG.off, 403);
+  if (!(await mayConnect(t.tenantId))) return fail(CONNECT_MSG.off, 403);
   const guard = await requireActiveTenant(t.session);
   if (!guard.ok) return guard.response;
 
@@ -147,7 +151,7 @@ export async function POST(request: Request) {
 export async function DELETE() {
   const t = await resolveTenant();
   if (!t.tenantId) return fail(t.error!, t.status);
-  if (!botConnectEnabled(process.env, t.tenantId)) return fail(CONNECT_MSG.off, 403);
+  if (!botConnectBase(process.env)) return fail(CONNECT_MSG.off, 403);
 
   const cred = await readCredentials(t.tenantId);
   if (cred) {

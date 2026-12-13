@@ -22,12 +22,25 @@ type Fetch = typeof fetch;
 
 export const DEFAULT_GREEN_API_URL = 'https://api.green-api.com';
 
-/** Is the connect screen on for this business? */
-export function botConnectEnabled(env: Env, tenantId: string | null | undefined): boolean {
-  if (String(env.BOT_CONNECT_ENABLED || '').trim() !== '1' || !tenantId) return false;
-  if (!String(env.GREENAPI_WEBHOOK_SECRET || '').trim()) return false;
+/** The connect switches are on for the deployment (BOT_CONNECT_ENABLED and the webhook secret), whoever the business is. */
+export function botConnectBase(env: Env): boolean {
+  return String(env.BOT_CONNECT_ENABLED || '').trim() === '1' && !!String(env.GREENAPI_WEBHOOK_SECRET || '').trim();
+}
+
+/** A pilot business (BOT_CONNECT_TENANTS): connects free, no add-on needed. */
+export function botPilotTenant(env: Env, tenantId: string | null | undefined): boolean {
+  if (!tenantId) return false;
   const list = String(env.BOT_CONNECT_TENANTS || '').split(',').map((s) => s.trim().toLowerCase()).filter(Boolean);
   return list.includes(String(tenantId).trim().toLowerCase());
+}
+
+/**
+ * Is the connect screen on for this business? A pilot business, or (`paid`) one whose bot add-on is paid for today
+ * (lib/botAddon.ts botAddonPaid, read by the caller: this stays a pure function).
+ */
+export function botConnectEnabled(env: Env, tenantId: string | null | undefined, paid = false): boolean {
+  if (!tenantId || !botConnectBase(env)) return false;
+  return botPilotTenant(env, tenantId) || paid === true;
 }
 
 /** The instance id GreenAPI shows ("idInstance"): digits only. */

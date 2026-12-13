@@ -101,6 +101,7 @@ import HelpChat from "./HelpChat";
 const LeadImportModal = dynamic(() => import("./LeadImportModal"), { ssr: false });
 const LapsedClientsModal = dynamic(() => import("./LapsedClientsModal"), { ssr: false });
 const WhatsAppConnect = dynamic(() => import("./WhatsAppConnect"), { ssr: false });
+const BotAddon = dynamic(() => import("./BotAddon"), { ssr: false });
 const FaqLibrary = dynamic(() => import("./FaqLibrary"), { ssr: false });
 import { needsFilling } from "@/lib/faqLibrary";
 // Loaded after the home screen is up: it pulls the template catalogue for today's post suggestion.
@@ -13709,6 +13710,9 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  {inG("advanced")&&(<>
  {/* Her own WhatsApp number for the bot (app/WhatsAppConnect.jsx): only for a business the pilot allows (deployFlags.botConnect).
      Connecting writes settings.green_api_instance, which opens the bot section below. */}
+ {/* The bot as a paid monthly add-on (app/BotAddon.jsx, 149 ₪): only where it can really be bought (deployFlags.botOffer). Buying it
+     re-reads the flags, which opens the connect screen right below. */}
+ {deployFlags.botOffer&&<BotAddon pc={pc} onChange={()=>deployFlags.reload&&deployFlags.reload()}/>}
  {deployFlags.botConnect&&<WhatsAppConnect pc={pc} phone={settings.business_phone||""} onChange={(id)=>setSettings(prev=>({...prev,green_api_instance:id}))}/>}
  {/* The inbound bot answers messages that arrive on a GreenAPI instance
      mapped to this tenant (settings.green_api_instance), written by SQL or,

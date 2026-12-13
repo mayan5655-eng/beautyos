@@ -60,7 +60,7 @@ assert.equal(await pointWebhook('https://api.green-api.com', '1', 't', ws, boom)
 
 // The route: order of checks, and the token never goes back out
 const route = raw('app/api/settings/whatsapp/route.ts');
-assert.ok(route.indexOf('botConnectEnabled(process.env, t.tenantId)') < route.indexOf('instanceState(apiUrl'), 'flag before any GreenAPI call');
+assert.ok(route.indexOf('mayConnect(t.tenantId)') < route.indexOf('instanceState(apiUrl'), 'flag before any GreenAPI call');
 assert.ok(route.indexOf(".neq('tenant_id', t.tenantId)") < route.indexOf('instanceState(apiUrl'), 'one number, one business, checked first');
 assert.ok(route.indexOf('instanceState(apiUrl') < route.indexOf('pointWebhook(apiUrl') && route.indexOf('pointWebhook(apiUrl') < route.indexOf('saveInstance(t.tenantId, id,'), 'verify, point, then save');
 assert.match(route, /GREENAPI_ID_INSTANCE/, 'the central number cannot be claimed');

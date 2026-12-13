@@ -7,7 +7,7 @@ import { NextResponse } from 'next/server';
 import { isAuthorizedCron, cronUnauthorized } from '../../../../lib/cronAuth';
 import { markCronRun } from '../../../../lib/cronHeartbeat.js';
 import { billingUiEnabled } from '@/lib/billing/adapter';
-import { runDue } from '@/lib/billing/service';
+import { runDue, renewBotAddons } from '@/lib/billing/service';
 import { supabaseBillingRepo } from '@/lib/billing/repo';
 import { supabaseReferralRepo } from '@/lib/billing/referralRepo';
 import { admin, billing } from '../_shared';
@@ -27,8 +27,13 @@ export async function POST(request: Request) {
     const db = admin();
     const r = await runDue({ repo: supabaseBillingRepo(db), referrals: supabaseReferralRepo(db), payments: b.payments, invoicing: b.invoicing }, { budgetMs: 240_000 });
     console.log(`[billing] daily run: ${JSON.stringify(r)}`);
+    // The bot add-on's monthly renewals (lib/billing/service.ts renewBotAddons), after the plans, within what is left of the time.
+    // Before add_bot_addon_2026-12-13.sql there is nothing to renew. A failure here never fails the plans' run above.
+    const bot = await renewBotAddons({ repo: supabaseBillingRepo(db), payments: b.payments, invoicing: b.invoicing }, { budgetMs: 40_000 })
+      .catch((e) => { console.error('[billing] bot renewals threw:', (e as Error)?.message); return null; });
+    if (bot && bot.due) console.log(`[billing] bot add-on renewals: ${JSON.stringify(bot)}`);
     if (r.notStarted) await moneyAlert('billing:run', 'daily billing ran out of time; the rest are charged on the next run', { notStarted: r.notStarted }, { severity: 'warning', key: 'budget' });
-    return NextResponse.json({ success: true, ...r });
+    return NextResponse.json({ success: true, ...r, ...(bot ? { bot } : {}) });
   } catch (e) {
     // add_kalmea_billing.sql has not been run yet: nothing to charge, not an error.
     if (/does not exist|schema cache/i.test((e as Error)?.message || '')) return NextResponse.json({ success: true, skipped: 'tables-missing' });

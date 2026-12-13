@@ -31,6 +31,8 @@ import { isAuthorizedWebhook, webhookUnauthorized } from "../../../lib/webhookAu
 import { optOutFields, isOptOutReply, optOutAckText } from "../../../lib/marketingConsent";
 import { phoneVariants } from "../../../lib/clientData";
 import { mapGreenApiDeliveryStatus } from "../../../lib/greenApi/deliveryStatus.ts";
+import { readBotAddonRow } from "@/lib/botAccess";
+import { botAddonExpired, israelDate } from "@/lib/botAddon";
 
 const supabase = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_URL,
@@ -317,6 +319,14 @@ export async function POST(request) {
     if (centralId && String(idInstance) === centralId && process.env.CENTRAL_BOT_ENABLED !== "1") {
       return Response.json({ ok: true, botOff: "central" });
     }
+
+    // The bot is a paid monthly add-on (lib/pricing.ts BOT_ADDON). A business that bought it and whose month ran out (a declined renewal,
+    // or a cancel past its end) gets no more bot answers; her number stays connected and "הסר" above still works. No add-on row at all
+    // (the pilot list, a number mapped by hand) is never stopped here, and a read error never stops a paying business's bot.
+    try {
+      const paid = await readBotAddonRow(supabase, tenantId);
+      if (botAddonExpired(paid.row, israelDate())) return Response.json({ ok: true, botOff: "unpaid" });
+    } catch (e) { console.error("[whatsapp-webhook] bot add-on check failed:", e?.message); }
 
     // Respect the tenant's bot on/off switch and active hours
     const active = await shouldBotReply(tenantId);
