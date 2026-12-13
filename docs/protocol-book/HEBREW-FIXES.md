@@ -540,3 +540,7 @@ Checked and left: 6.6 and 6.19 (step 0 points to 6.30 for the contraindication l
 - 6 "UK note:" paragraphs with the same council sentence (8.1, 8.2, 8.4, 8.5, 8.6, 8.8): "..., and many local councils already require a special treatment licence, so check with your local council. Working in Scotland or Wales: check the local licensing rules there." → "...; see Working in England (1.23) at the front of the book."
 - Left: 25.11 (minors) and 25.13 (business licence checklist), whose UK notes are about the licence itself and do not repeat the council sentence.
 - The JSON keeps plain text, so token counts are unchanged. In the English build render.mjs turns "Working in England (1.23)" into a link to 01-23-working-in-england.html, and ends the prerequisites paragraph after "at the front of the book.". TRANSLATION-GUIDE.md now gives the new wording for the licence and medical tags.
+
+## Owner approval 13 Dec 2026
+- Level label unified: "בינונית" → "בינוניות" in 13 protocols, to match the plural labels used everywhere else (מתחילות, מתקדמות, מנוסות).
+- 14.6 keeps the pregnancy form (a teenager can be pregnant).
