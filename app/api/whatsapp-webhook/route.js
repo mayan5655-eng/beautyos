@@ -23,6 +23,7 @@ import { buildBotMessages, loadRecentTurns, recordInbound } from "../../../lib/w
 import { sendWhatsApp } from "../../../lib/whatsapp";
 import { dayHoursFrom } from "@/lib/businessHours";
 import { buildSystemPrompt } from "@/lib/botPrompt";
+import { botSlotsBlock } from "@/lib/botSlotsServer";
 import { ACTIVE_OR_NULL } from "@/lib/serviceActive";
 import { hit } from "@/lib/rateLimit";
 import { isAuthorizedWebhook, webhookUnauthorized } from "../../../lib/webhookAuth";
@@ -144,7 +145,11 @@ async function generateReply({ message, clientName, tenantId, history = [] }) {
     settingsRes.data && settingsRes.data.length > 0 ? settingsRes.data[0] : {};
   const services = servicesRes.data || [];
 
-  const systemPrompt = buildSystemPrompt({ settings, services, tenantId, appUrl: APP_URL });
+  // Real free times for the treatment she asked about (lib/botSlots.ts). "" unless BOT_BOOKING_ENABLED and this business is
+  // listed in BOT_BOOKING_TENANTS: the prompt is then exactly as before. Her message first, then her earlier ones, newest first.
+  const texts = [message, ...history.filter((t) => t.role === "user").map((t) => t.text).reverse()];
+  const slotsBlock = await botSlotsBlock({ db: supabase, env: process.env, tenantId, settings, services, texts, appUrl: APP_URL });
+  const systemPrompt = buildSystemPrompt({ settings, services, tenantId, appUrl: APP_URL, slotsBlock });
 
   // tenantId here is VERIFIED: the caller resolved it server-side from the
   // GreenAPI instance id on the inbound webhook, not from anything the sender

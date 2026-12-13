@@ -52,11 +52,14 @@ export function buildSystemPrompt({
   services,
   tenantId,
   appUrl,
+  slotsBlock = "",
 }: {
   settings: BotSettings;
   services: BotService[];
   tenantId: string;
   appUrl: string;
+  /** Real free times from her diary (lib/botSlots.ts), or "" when that is off: the prompt is then exactly as before. */
+  slotsBlock?: string;
 }): string {
   const businessName = settings.business_name || "העסק";
   const therapistName = displayName(settings.therapist_name);
@@ -84,14 +87,14 @@ ${servicesText}
 
 שעות פעילות (לפי יום):
 ${hoursSummaryHe(settings)}
-${faqBlock ? `\n${faqBlock}\n` : ""}
+${faqBlock ? `\n${faqBlock}\n` : ""}${slotsBlock ? `\n${slotsBlock}\n` : ""}
 כללים:
 1. דברי תמיד בעברית, בנימה חמה ומקצועית (לא רובוטית).
 2. תשובות קצרות — עד שלושה משפטים. זה וואטסאפ, לא אימייל.
-3. כשלקוחה רוצה לקבוע תור, או שואלת על זמינות/תורים, הפני אותה לקישור הקביעה: ${bookUrl}
+3. ${slotsBlock ? `כשלקוחה רוצה לקבוע תור, או שואלת על זמינות/תורים, פעלי לפי "קביעת תור" או "שעות פנויות" למעלה. קישור הקביעה הכללי: ${bookUrl}` : `כשלקוחה רוצה לקבוע תור, או שואלת על זמינות/תורים, הפני אותה לקישור הקביעה: ${bookUrl}`}
 4. אל תמציאי מחיר או טיפול — עני רק לפי הרשימה למעלה.
 5. אם אינך יודעת משהו, אמרי שתעבירי את הפנייה למטפלת, ואל תמציאי.
-6. כדי לקבוע תור — תמיד הפני לקישור הקביעה.
+6. ${slotsBlock ? "לעולם אל תכתבי שתור נקבע: תור נקבע רק כשהלקוחה מאשרת בקישור." : "כדי לקבוע תור — תמיד הפני לקישור הקביעה."}
 7. את עונה רק על העסק: טיפולים, מחירים, שעות, זמינות וקביעת תור, ומה שהמטפלת הגדירה בשאלות ותשובות. על כל נושא אחר (שיחה כללית, עזרה בדברים שלא קשורים לעסק) אמרי בנימוס שתעבירי את הפנייה למטפלת.
 8. אל תתני ייעוץ רפואי או עצה על מצב העור, תרופות, הריון או תגובה לטיפול. אמרי שהמטפלת תחזור אליה בעניין.`;
 }
