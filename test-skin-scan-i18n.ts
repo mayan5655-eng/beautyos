@@ -95,3 +95,25 @@ assert.ok(route.includes('if (report.valid === false || reportLang === "ar" || !
 assert.ok(route.includes('model: MODELS.ideas,') && route.includes('max_tokens: 8000,') && route.includes('output_config: { effort: "low" },'));
 
 console.log('ok - skin scan in the business language');
+
+// An Arabic or English report gets its face map and its products, like a Hebrew one.
+{
+  const { zonesOf } = await import('./lib/skinScanView.ts');
+  const { routineTypesOf } = await import('./lib/products.ts');
+  const z = (t: string) => zonesOf(t).join(',');
+  assert.equal(z('احمرار خفيف على الخدين والأنف'), 'nose,cheeks');
+  assert.equal(z('مسام واضحة في الجبين'), 'forehead');
+  assert.equal(z('هالات تحت العينين'), 'eyes');
+  assert.equal(z('حبوب في منطقة الذقن'), 'chin');
+  assert.equal(z('بشرة خديكِ جافة'), 'cheeks');
+  assert.equal(z('عيادة نور'), '', 'عين is not inside another word');
+  assert.equal(z('Redness on the cheeks and nose'), 'nose,cheeks');
+  assert.equal(z('Fine lines in the eye area'), 'eyes');
+  assert.equal(z('anyone'), '');
+  assert.equal(z('אדמומיות בלחיים ובאף'), 'nose,cheeks', 'Hebrew unchanged');
+  assert.deepEqual(routineTypesOf('غسول لطيف للوجه'), ['cleanser']);
+  assert.deepEqual(routineTypesOf('سيروم نياسيناميد 5%'), ['serum']);
+  assert.deepEqual(routineTypesOf('واقي الشمس SPF 30'), ['spf']);
+  assert.deepEqual(routineTypesOf('فيتامين سي صباحًا'), ['vitamin_c']);
+}
+console.log('ok - Arabic and English zones and products');
