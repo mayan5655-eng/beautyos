@@ -13,6 +13,7 @@
 
 import { hoursSummaryHe, type HoursSettings } from "./businessHours.ts";
 import { displayName } from './personName.js';
+import { verdictRuleHe } from './botAuto.ts';
 
 export interface BotService {
   name?: string | null;
@@ -53,6 +54,7 @@ export function buildSystemPrompt({
   tenantId,
   appUrl,
   slotsBlock = "",
+  autoVerdict = false,
 }: {
   settings: BotSettings;
   services: BotService[];
@@ -60,6 +62,8 @@ export function buildSystemPrompt({
   appUrl: string;
   /** Real free times from her diary (lib/botSlots.ts), or "" when that is off: the prompt is then exactly as before. */
   slotsBlock?: string;
+  /** The bot may send by itself (lib/botAuto.ts): it must end with its own verdict line. false = the prompt as before. */
+  autoVerdict?: boolean;
 }): string {
   const businessName = settings.business_name || "העסק";
   const therapistName = displayName(settings.therapist_name);
@@ -96,5 +100,5 @@ ${faqBlock ? `\n${faqBlock}\n` : ""}${slotsBlock ? `\n${slotsBlock}\n` : ""}
 5. אם אינך יודעת משהו, אמרי שתעבירי את הפנייה למטפלת, ואל תמציאי.
 6. ${slotsBlock ? "לעולם אל תכתבי שתור נקבע: תור נקבע רק כשהלקוחה מאשרת בקישור." : "כדי לקבוע תור — תמיד הפני לקישור הקביעה."}
 7. את עונה רק על העסק: טיפולים, מחירים, שעות, זמינות וקביעת תור, ומה שהמטפלת הגדירה בשאלות ותשובות. על כל נושא אחר (שיחה כללית, עזרה בדברים שלא קשורים לעסק) אמרי בנימוס שתעבירי את הפנייה למטפלת.
-8. אל תתני ייעוץ רפואי או עצה על מצב העור, תרופות, הריון או תגובה לטיפול. אמרי שהמטפלת תחזור אליה בעניין.`;
+8. אל תתני ייעוץ רפואי או עצה על מצב העור, תרופות, הריון או תגובה לטיפול. אמרי שהמטפלת תחזור אליה בעניין.${autoVerdict ? `\n${verdictRuleHe()}` : ""}`;
 }

@@ -7,7 +7,7 @@
 // hidden, never promised (2026-11-09 owner rule).
 import { useEffect, useState } from 'react';
 
-const OFF = { grow: false, billing: false, autoSend: false };
+const OFF = { grow: false, billing: false, autoSend: false, botAuto: false };
 const store = { loaded: false, ...OFF };
 const subs = new Set();
 let inflight = null;
@@ -22,6 +22,7 @@ async function load() {
       store.grow = ok && j.grow === true;
       store.billing = ok && j.billing === true;
       store.autoSend = ok && j.autoSend === true;
+      store.botAuto = ok && j.botAuto === true;
     } catch { Object.assign(store, OFF); }
     store.loaded = true;
     inflight = null;
@@ -37,5 +38,5 @@ export function useDeployFlags() {
     if (!store.loaded) load();
     return () => { subs.delete(force); };
   }, []);
-  return { loaded: store.loaded, grow: store.grow, billing: store.billing, autoSend: store.autoSend };
+  return { loaded: store.loaded, grow: store.grow, billing: store.billing, autoSend: store.autoSend, botAuto: store.botAuto };
 }
