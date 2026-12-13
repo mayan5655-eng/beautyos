@@ -98,7 +98,7 @@ export default function WhatsAppConnect({ pc, onChange }) {
           <input id="wa-id" inputMode="numeric" autoComplete="off" value={idInstance} onChange={(e) => setIdInstance(e.target.value)} style={field} />
           <label style={label} htmlFor="wa-token">{tr('טוקן (apiTokenInstance)')}</label>
           <input id="wa-token" type="password" autoComplete="off" value={apiToken} onChange={(e) => setApiToken(e.target.value)} style={field} />
-          <label style={label} htmlFor="wa-url">{tr('כתובת API (apiUrl), אפשר להשאיר ריק')}</label>
+          <label style={label} htmlFor="wa-url">{tr('כתובת השרת (apiUrl), אפשר להשאיר ריק')}</label>
           <input id="wa-url" autoComplete="off" placeholder="https://api.green-api.com" value={apiUrl} onChange={(e) => setApiUrl(e.target.value)} style={field} />
           <button type="button" disabled={busy} onClick={connect} style={{ ...btn, background: pc, color: '#fff' }}>{busy ? tr('בודקים את הפרטים') : tr('חיבור')}</button>
         </div>

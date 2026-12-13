@@ -3255,7 +3255,7 @@
  "חיבור מספר הווטסאפ של העסק": "Connect the business WhatsApp number",
  "טוקן (apiTokenInstance)": "Token (apiTokenInstance)",
  "כדי שהבוט יענה ללקוחות שכותבות לך, מחברים את מספר הווטסאפ של העסק דרך Green API. פותחים שם מופע, סורקים את הקוד מהווטסאפ של העסק, ומעתיקים לכאן את מספר המופע ואת הטוקן.": "For the bot to answer clients who message you, connect the business WhatsApp number through Green API. Open an instance there, scan the code from the business WhatsApp, and copy the instance number and token here.",
- "כתובת API (apiUrl), אפשר להשאיר ריק": "API address (apiUrl), can be left empty",
+ "כתובת השרת (apiUrl), אפשר להשאיר ריק": "Server address (apiUrl), can be left empty",
  "לא הצלחנו לבדוק את מצב המופע כרגע": "We could not check the instance status right now",
  "לנתק את המספר? הבוט יפסיק לענות ללקוחות שכותבות אליו.": "Disconnect the number? The bot will stop answering clients who message it.",
  "מחובר. מספר מופע {0}": "Connected. Instance number {0}",
