@@ -6,8 +6,11 @@ import os, sys
 from PIL import Image, ImageDraw, ImageFilter
 
 D = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(D, 'out')
+# PB_OUT: folder with cover-1.png (the UK English edition uses out/en); PB_LTR=1 mirrors the whole book (spine on the left, page block on the right)
+OUT = os.environ.get('PB_OUT') or os.path.join(D, 'out')
+LTR = os.environ.get('PB_LTR') == '1'
 cv = Image.open(os.path.join(OUT, 'cover-1.png')).convert('RGB')
+if LTR: cv = cv.transpose(Image.FLIP_LEFT_RIGHT)  # flipped again at the end, so the cover text reads correctly
 H = 1400; W = round(H * cv.width / cv.height)
 cv = cv.resize((W, H), Image.LANCZOS)
 
@@ -56,5 +59,6 @@ ImageDraw.Draw(img).line([(x0 - T, y0 + int(d * .55)), (x0 - T, y0 + H - int(d *
 fw = front.transform((CW, CH), Image.PERSPECTIVE, coeffs([(0, 0), (W, 0), (W, H), (0, H)], quad), Image.BICUBIC)
 img = Image.alpha_composite(img, fw)
 img = img.crop(img.getbbox())
+if LTR: img = img.transpose(Image.FLIP_LEFT_RIGHT)
 img.save(os.path.join(OUT, 'book-3d.png'))
 print('out/book-3d.png', img.size)

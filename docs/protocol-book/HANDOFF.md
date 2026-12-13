@@ -1,4 +1,4 @@
-# Handoff: where the protocol book stands (13 Dec 2026)
+# Handoff: where the protocol book stands (13 Dec 2026, updated after the English web edition)
 
 Read this first in a new Claude Code session (local or cloud). Branch: `feat/protocol-book`
 (mirrored to `claude/protocol-book-integration-oq1wsu`, which is the only branch the book site builds).
@@ -9,7 +9,23 @@ Read this first in a new Claude Code session (local or cloud). Branch: `feat/pro
 - UK English edition (England-first): protocols-en, foundations-en (incl. 1.23 Working in England, EN only),
   forms-en. Build: `LANG_ED=en node render.mjs` -> out/en. Validate: `python3 -I validate_en.py protocols-en/*.json foundations-en/*.json`.
   6 protocols left out of the UK edition via uk_scope.json (not-for-therapists). Plasma form hidden in EN (`hideInEn`).
-
+- UK English web edition (13 Dec 2026), published under sites/protocol-book-web/en (book.kalmea.app/en/), same access code as
+  the Hebrew preview. It is the SAME site as the Hebrew one, left to right: `LANG_ED=en node gen_web.mjs` (gen_web.mjs has
+  `T(hebrew, english)` for every string; without LANG_ED the Hebrew build is byte-identical, checked on 599 files).
+  It has: at-a-glance card (card_lib.mjs `en`), reading bar with step tracker, checks, stop points, common mistakes, what to
+  say, favourites and recent pages, search (gen_ask.mjs, English tokenizer), find a protocol (gen_finder.py), forms,
+  client sheets (gen_handouts.mjs), 18 "when it happens in the room" pages (moments-en.json), 3D cover and icons
+  (build_cover.mjs, mockup.py with PB_LTR), offline download, add to home screen, manifest and service worker.
+  Build order (all with LANG_ED=en): render.mjs, gen_ask.mjs, gen_finder.py, gen_handouts.mjs, build_cover.mjs, then
+  `WEB_CODE=<code> node gen_web.mjs` -> out/web-en; publish = replace sites/protocol-book-web/en with it.
+  Tested in a real browser at phone and desktop width (88 checks: card, route jump, tracker, favourites, recent, search,
+  offline download and offline opening, remove download, no sideways scroll, no console errors).
+- Hidden in the English edition on purpose (they would show Hebrew or promise something that is not live): printable
+  documents centre (docs/index.html, Hebrew only), flipbook and "read in the book" links (no page pictures for EN),
+  step videos (Hebrew), PDF download link, sales page.
+- Local (Windows) builds: gen_*.mjs use `decodeURIComponent(new URL(import.meta.url).pathname)...` for DIR; python3 must
+  be a real Python with Pillow and numpy; PYTHONUTF8=1 for gen_finder.py; build_cover.mjs needs the `playwright` package
+  (set NODE_PATH, and PB_CHROME=<chrome.exe> to use the installed Chrome).
 ## Cost rules (Vercel)
 - App project ignores docs/ and sites/ (root vercel.json ignoreCommand). Book project builds only when
   sites/protocol-book-web changes, and only on the claude/ branch. Batch site changes into one push.
@@ -24,6 +40,11 @@ Read this first in a new Claude Code session (local or cloud). Branch: `feat/pro
    UK reviewer (costs money, needs approval); Gumroad account for UK sales.
 
 ## Next improvements (recommended order)
-1. English web edition (gen_web for out/en) with its own index page linking 1.23.
+1. DONE (13 Dec 2026): English web edition. Still open for it: UK reviewer pass over moments-en.json (translated from Hebrew,
+   not reviewed by a UK professional); English printable documents centre; English step videos; flipbook once EN page pictures exist.
+   Known weak search queries in EN: "roaccutane wax" ranks 15.25 around 12th, "blood thinners" is weak.
+   Service workers: the Hebrew sw.js (scope /) deletes every other cache on activate, including the English `pbe-` one, so a Hebrew
+   deploy makes English readers re-download for offline use (it does so by itself when they are online). A one-line change in
+   gen_web.mjs sw.js (delete only caches starting with `pb-`) would fix it, but it changes the Hebrew output, so it needs the owner's OK.
 2. UK sales page once Gumroad exists. Instagram story assets: re-render with a real CTA once payment is live.
 3. Recheck UK licensing after 13 Jan 2027 (update 1.23 and its "Last checked" line).

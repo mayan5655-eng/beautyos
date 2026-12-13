@@ -14,14 +14,15 @@
 //     fill       -> true on a fixed-size page: the card stretches to the page and FIT_JS shrinks it to fit
 //   CARD_CSS     every rule is scoped to .gc / .gc-*, so it can sit next to the book and web styles
 //   FIT_JS       defines window.fitCard(card, box): sizes a fill card to its box, nothing is ever cut
-import { readFileSync } from 'node:fs';
+import { readFileSync, existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { illFor } from './illmap.mjs';
 import { photoFor } from './photos.mjs';
 
 const DIR = path.dirname(fileURLToPath(import.meta.url));
-const clean = (s) => String(s ?? '').replace(/<[^>]+>/g, '').replace(/\[\[(.+?)\]\]/g, '$1').replace(/\{\{form:[a-z-]+\}\}/g, 'הטופס').trim();
+let FORM_WORD = 'הטופס'; // set per card by cardHtml (the English edition says "the form")
+const clean = (s) => String(s ?? '').replace(/<[^>]+>/g, '').replace(/\[\[(.+?)\]\]/g, '$1').replace(/\{\{form:[a-z-]+\}\}/g, FORM_WORD).trim();
 // number ranges such as 30–45 or IV–VI stay left to right, and on one line, inside the Hebrew line
 const esc = (s) => clean(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/(\d+%?|\b[IVX]+)\s*–\s*(\d+%?|[IVX]+\b)/g, '<span dir="ltr" style="unicode-bidi:isolate;white-space:nowrap">$1–$2</span>');
 // the first clause only (before ":" or "("), for the short yes / no lines and the intensities
@@ -38,31 +39,39 @@ const icon = (k) => `<svg viewBox="0 0 24 24" fill="none" stroke="#2B4A3E" strok
 // the picture file a card uses ('' when it shows a drawing instead)
 export const cardPhoto = (p) => photoFor(p) || '';
 
-export function cardHtml(p, { img = (f) => `images/${f}`, logo = '', foot = 'הפרוטוקול המלא בעמודים הבאים', fill = false } = {}) {
+// en: the UK English edition (labels, arrow direction). twin: the Hebrew protocol with the same id, because the picture and
+// illustration rules (photos.mjs, illmap.mjs) match Hebrew titles; the English glance keys map onto the Hebrew icon keys.
+const L_EN = { time: 'Time', depth: 'Depth', freq: 'Frequency', preg: 'Pregnancy and breastfeeding', chapter: 'Chapter', route: 'Treatment route', who: 'Who for', no: 'Not today', cols: 'Same treatment, three intensities', s: 'Stricter', m: 'Standard', r: 'Less strict', foot: 'The full protocol is below' };
+export function cardHtml(p, { img = (f) => `images/${f}`, logo = '', foot = 'הפרוטוקול המלא בעמודים הבאים', fill = false, en = false, twin = null } = {}) {
+  FORM_WORD = en ? 'the form' : 'הטופס';
   const G = Object.fromEntries(p.glance || []);
-  const ph = photoFor(p);
-  const ill = ph ? '' : illFor(p).find(Boolean);
-  const pic = ph ? `<img src="${img(ph)}" alt="">` : ill ? readFileSync(path.join(DIR, 'illustrations', ill), 'utf8') : '';
-  const facts = ['זמן', 'עומק', 'תדירות', 'הריון והנקה'].filter((k) => G[k]).map((k) => `<div>${icon(k)}<p><small>${k}</small>${esc(G[k])}</p></div>`).join('');
+  const src = twin || p;
+  const ph = photoFor(src);
+  const ill = ph ? '' : illFor(src).find(Boolean);
+  const pic = ph ? `<img src="${img(ph)}" alt="">` : ill ? readFileSync(path.join(DIR, en && existsSync(path.join(DIR, 'illustrations-en', ill)) ? 'illustrations-en' : 'illustrations', ill), 'utf8') : '';
+  const FK = en ? [['time', 'זמן'], ['depth', 'עומק'], ['freq', 'תדירות'], ['preg', 'הריון והנקה']] : [['זמן', 'זמן'], ['עומק', 'עומק'], ['תדירות', 'תדירות'], ['הריון והנקה', 'הריון והנקה']];
+  const facts = FK.map(([k, ik]) => [en ? L_EN[k] : k, ik]).filter(([k]) => G[k]).map(([k, ik]) => `<div>${icon(ik)}<p><small>${k}</small>${esc(G[k])}</p></div>`).join('');
   const route = p.steps.map((s, i) => `<li><i>${i + 1}</i><span>${esc(s.title)}</span></li>`).join('');
   const yes = (p.suits || []).slice(0, 3).map(short).filter(Boolean).map((x) => `<li>${x}</li>`).join('');
   const no = (p.contra?.items || []).slice(0, 3).map(short).filter(Boolean).map((x) => `<li>${x}</li>`).join('');
   const W = p.adjust?.who;
-  const cols = W ? `<div class="gc-cols"><p class="gc-h">אותו טיפול, שלוש עוצמות</p><div><p><b>מחמיר</b>${short(W.s)}</p><p><b>רגיל</b>${short(W.m)}</p><p><b>פחות מחמיר</b>${short(W.r)}</p></div></div>` : '';
+  const T = en ? { cols: L_EN.cols, s: L_EN.s, m: L_EN.m, r: L_EN.r, arrow: '→', ch: `${L_EN.chapter} ${p.chapter}`, route: L_EN.route, who: L_EN.who, no: L_EN.no }
+    : { cols: 'אותו טיפול, שלוש עוצמות', s: 'מחמיר', m: 'רגיל', r: 'פחות מחמיר', arrow: '←', ch: `פרק ${p.chapter}`, route: 'מסלול הטיפול', who: 'למי', no: 'לא היום' };
+  const cols = W ? `<div class="gc-cols"><p class="gc-h">${T.cols}</p><div><p><b>${T.s}</b>${short(W.s)}</p><p><b>${T.m}</b>${short(W.m)}</p><p><b>${T.r}</b>${short(W.r)}</p></div></div>` : '';
   const m = p.mistakes?.[0];
-  const swap = m ? `<div class="gc-swap"><p class="gc-bad">${esc(m[0])}</p><span aria-hidden="true">←</span><p class="gc-good">${esc(m[1])}</p></div>` : '';
+  const swap = m ? `<div class="gc-swap"><p class="gc-bad">${esc(m[0])}</p><span aria-hidden="true">${T.arrow}</span><p class="gc-good">${esc(m[1])}</p></div>` : '';
   return `<section class="gc${fill ? ' gc-fill' : ''}" data-steps="${p.steps.length}"><div class="gc-top">${logo ? `<img class="gc-logo" src="${logo}" alt="kalmea">` : ''}<span class="gc-num"><bdi>${p.number}</bdi></span></div>
-<p class="gc-title">${esc(p.title)}</p><p class="gc-ch">פרק ${p.chapter} · ${esc(p.chapterTitle)}</p>
+<p class="gc-title">${esc(p.title)}</p><p class="gc-ch">${T.ch} · ${esc(p.chapterTitle)}</p>
 ${facts ? `<div class="gc-facts">${facts}</div>` : ''}
-<div class="gc-body"><div class="gc-route"><p class="gc-h">מסלול הטיפול</p><ol>${route}</ol></div>
+<div class="gc-body"><div class="gc-route"><p class="gc-h">${T.route}</p><ol>${route}</ol></div>
 <div class="gc-side">${pic ? `<div class="gc-pic">${pic}</div>` : ''}
-<div class="gc-who">${yes ? `<p class="gc-h">למי</p><ul class="gc-y">${yes}</ul>` : ''}${no ? `<p class="gc-h">לא היום</p><ul class="gc-n">${no}</ul>` : ''}</div></div></div>
+<div class="gc-who">${yes ? `<p class="gc-h">${T.who}</p><ul class="gc-y">${yes}</ul>` : ''}${no ? `<p class="gc-h">${T.no}</p><ul class="gc-n">${no}</ul>` : ''}</div></div></div>
 ${cols}${swap}<p class="gc-foot">${foot}</p></section>`;
 }
 
 // Sizes are written in "u" (1u = 1px on the phone; on a print page FIT_JS sets --u so the card fills the page).
 const U = (css) => css.replace(/(-?\d*\.?\d+)u\b/g, 'calc(var(--u) * $1)');
-export const CARD_CSS = U(`
+const CSS_SRC = `
 .gc,.gc *{box-sizing:border-box;margin:0;padding:0}
 .gc{--u:1px;container-type:inline-size;font-family:Heebo,sans-serif;color:#1F3A30;background:#FBF8F1;border:1px solid #E7DFD0;border-radius:22u;padding:16u 18u 12u;
   box-shadow:0 10u 30u rgba(31,58,48,.16);text-align:right;line-height:1.35;display:flex;flex-direction:column;gap:0}
@@ -98,7 +107,11 @@ export const CARD_CSS = U(`
 .gc-fill.gc-grow .gc-route{display:flex;flex-direction:column}.gc-fill.gc-grow .gc-route ol{flex:1 1 auto;display:flex;flex-direction:column;justify-content:space-evenly}
 .gc-fill.gc-tight .gc-route li{font-size:11u;padding:1u 0}.gc-fill.gc-tight .gc-route i{width:19u;height:19u;font-size:9.5u}
 .gc-fill.gc-tight .gc-who li{font-size:10.5u}.gc-fill.gc-tight .gc-pic{height:110u}
-`);
+`;
+export const CARD_CSS = U(CSS_SRC);
+// the same card left to right (UK English edition): text, dotted route line and the check / cross marks start on the left
+export const CARD_CSS_EN = U(CSS_SRC.replace('text-align:right', 'text-align:left').replace('right:10u;top:8u;bottom:8u;border-right:2px dotted', 'left:10u;top:8u;bottom:8u;border-left:2px dotted')
+  .replace('content:"✓";position:absolute;right:0', 'content:"✓";position:absolute;left:0').replace('content:"✕";position:absolute;right:0', 'content:"✕";position:absolute;left:0'));
 
 // Runs in the page (book paginator, cards.pdf). For every fill card: the largest --u (up to the width of the design)
 // at which the whole card fits its box; below the smallest comfortable size the step list gets tighter, then shows the

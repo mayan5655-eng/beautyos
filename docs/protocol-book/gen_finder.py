@@ -5,10 +5,15 @@
 # Reads chapters.json (tags: family, conditions, area, pregnancy, darkSkin, sensitiveOk). Pure static page, no server.
 #   python3 docs/protocol-book/gen_finder.py
 import json, os, re
+# LANG_ED=en builds the UK English finder (out/en/finder.html) from the pages that exist in out/en (run render.mjs with
+# LANG_ED=en first). Without it nothing changes: the Hebrew build is byte-identical to before the English edition.
+EN = os.environ.get('LANG_ED') == 'en'
 D = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(D, 'out'); os.makedirs(OUT, exist_ok=True)
+OUT = os.path.join(D, 'out', 'en') if EN else os.path.join(D, 'out'); os.makedirs(OUT, exist_ok=True)
 d = json.load(open(os.path.join(D, 'chapters.json')))
 written = {f[:-5] for f in os.listdir(os.path.join(D, 'protocols')) if f.endswith('.json')}
+if EN:  # a protocol exists in the UK edition when its page was rendered (uk_scope.json leaves some out)
+    written = {f[:-5] for f in os.listdir(OUT) if re.match(r'\d\d-\d\d-.*\.html$', f)}
 by_prefix = {w[:5]: w for w in written}  # "06-07" -> "06-07-mandelic"
 
 protos = []
@@ -21,6 +26,24 @@ for c in d:
         q['page'] = (by_prefix[p['id']] + '.html') if p['id'] in by_prefix else None
         protos.append(q)
 chapters = [{'n': c['chapter'], 't': c['title']} for c in d if c['chapter'] != 1]
+if EN:
+    # English titles, one-line description and level come from protocols-en; nothing is shown that is not in the UK edition
+    LEVELS = ('Beginner', 'Intermediate', 'Advanced', 'Experienced', 'Very advanced')
+    kept = []
+    for q in protos:
+        if not q['page']:
+            continue
+        j = json.load(open(os.path.join(D, 'protocols-en', q['page'][:-5] + '.json'), encoding='utf-8'))
+        q['title'] = re.sub(r'<[^>]+>', '', j['title']).replace('[[', '').replace(']]', '').strip()
+        q['for'] = re.sub(r'<[^>]+>', '', j.get('subtitle') or '').strip()
+        lv = next((v for k, v in (j.get('glance') or []) if k == 'Level'), '')
+        lv = lv.split(',')[0].strip()
+        q['level'] = lv if lv in LEVELS else None
+        kept.append(q)
+    protos = kept
+    titles_en = json.load(open(os.path.join(D, 'chapter-titles-en.json'), encoding='utf-8'))
+    have = {q['chapter'] for q in protos}
+    chapters = [{'n': c['chapter'], 't': titles_en[str(c['chapter'])]} for c in d if c['chapter'] != 1 and c['chapter'] in have]
 
 COND = [('acne', 'אקנה ופצעונים'), ('comedones', 'ראשים שחורים'), ('post-acne-marks', 'כתמים אחרי אקנה'), ('acne-scars', 'צלקות אקנה'),
         ('pigmentation', 'כתמים ופיגמנטציה'), ('melasma', 'מלזמה'), ('rosacea', 'רוזציאה'), ('redness', 'אדמומיות'), ('sensitive', 'עור רגיש'),
@@ -32,6 +55,21 @@ COND = [('acne', 'אקנה ופצעונים'), ('comedones', 'ראשים שחו�
 FAM = [('all', 'הכול'), ('facial', 'טיפולי פנים'), ('peel', 'פילינג'), ('exfoliation', 'קילוף מכני ואנזימטי'), ('device', 'מכשירים'),
        ('needles', 'מיקרונידלינג'), ('plasma', 'פלזמה'), ('massage', 'עיסוי'), ('wax', 'שעווה'), ('threading-brows', 'גבות וחוט'), ('lashes', 'ריסים'),
        ('nails', 'מניקור'), ('gel', "ג'ל ובנייה"), ('pedicure', 'פדיקור'), ('body', 'גוף'), ('body-device', 'מכשירי גוף'), ('tan', 'שיזוף'), ('homecare', 'טיפוח ביתי')]
+
+if EN:
+    COND = [('acne', 'Acne and spots'), ('comedones', 'Blackheads'), ('post-acne-marks', 'Marks after acne'), ('acne-scars', 'Acne scars'),
+            ('pigmentation', 'Pigmentation and dark spots'), ('melasma', 'Melasma'), ('rosacea', 'Rosacea'), ('redness', 'Redness'), ('sensitive', 'Sensitive skin'),
+            ('aging', 'Ageing'), ('wrinkles', 'Wrinkles'), ('laxity', 'Loss of firmness'), ('dehydration', 'Dehydrated skin'), ('dry', 'Dry skin'), ('oily', 'Oily skin'),
+            ('dull', 'Dull skin'), ('texture', 'Uneven texture'), ('pores', 'Enlarged pores'), ('eye-area', 'Eye area'), ('lips', 'Lips'), ('neck', 'Neck and décolletage'),
+            ('pre-event', 'Before an event'), ('relaxation', 'Pampering and relaxation'), ('unwanted-hair', 'Hair removal'), ('ingrown-hair', 'Ingrown hairs'), ('brows', 'Brows'),
+            ('lashes', 'Lashes'), ('nail-health', 'Nail health'), ('nail-design', 'Nail design'), ('feet', 'Feet'), ('cellulite', 'Cellulite'),
+            ('body-acne', 'Body acne'), ('stretch-marks', 'Stretch marks'), ('tan', 'Tanning'), ('skin-tags', 'Skin tags and lesions'), ('scalp', 'Scalp'), ('puffiness', 'Puffiness and swelling')]
+    FAM = [('all', 'All'), ('facial', 'Facials'), ('peel', 'Peels'), ('exfoliation', 'Mechanical and enzyme exfoliation'), ('device', 'Devices'),
+           ('needles', 'Microneedling'), ('plasma', 'Plasma'), ('massage', 'Massage'), ('wax', 'Waxing'), ('threading-brows', 'Brows and threading'), ('lashes', 'Lashes'),
+           ('nails', 'Manicure'), ('gel', 'Gel and extensions'), ('pedicure', 'Pedicure'), ('body', 'Body'), ('body-device', 'Body devices'), ('tan', 'Tanning'), ('homecare', 'Home care')]
+    # only choices that lead to at least one protocol in the UK edition (the plasma protocols are not offered there)
+    COND = [x for x in COND if any(x[0] in (p.get('conditions') or []) for p in protos)]
+    FAM = [x for x in FAM if x[0] == 'all' or any(p.get('family') == x[0] for p in protos)]
 
 css = re.sub(r"@font-face\{[^}]*\}", "", open(os.path.join(D, 'book.css')).read())
 extra = """
@@ -104,10 +142,45 @@ document.getElementById('q').oninput=e=>{st.q=e.target.value;results()};
 const tab=v=>{st.view=v;t1.setAttribute('aria-pressed',v===1);t2.setAttribute('aria-pressed',v===2);v1.hidden=v!==1;v2.hidden=v!==2;results()};
 t1.onclick=()=>tab(1);t2.onclick=()=>tab(2);draw();
 """
+if EN:
+    def rep(s, pairs):
+        for a, b in pairs:
+            assert a in s, a
+            s = s.replace(a, b)
+        return s
+    extra = extra.replace('border-right:4px solid #C0574B', 'border-left:4px solid #C0574B')
+    body = rep(body, [
+        ('<div class="kick">התנ״ך של הקוסמטיקאית</div><h1>מצאי פרוטוקול</h1>', '<div class="kick">The Beauty Therapist’s Protocol Book</div><h1>Find a protocol</h1>'),
+        ('בוחרים מה מטריד את הלקוחה ואת גוון העור שלה, ומקבלים רק את הפרוטוקולים שמתאימים לה.', 'Choose what is bothering the client and her skin tone, and see only the protocols that suit her.'),
+        ('>לפי הלקוחה<', '>By client<'), ('>לפי סוג טיפול<', '>By treatment type<'),
+        ('placeholder="חיפוש חופשי, לדוגמה: מנדלי, שעווה, LED"', 'placeholder="Free search, for example: mandelic, waxing, LED"'),
+        ('1. מה מטריד את הלקוחה?', '1. What is bothering the client?'), ('אפשר לבחור כמה', 'You can choose more than one'),
+        ('2. גוון העור (פיצפטריק)', '2. Skin tone (Fitzpatrick)'), ('לא בטוחה? בחרי את הכהה מבין השניים', 'Not sure? Choose the darker of the two'),
+        ('3. מצבים מיוחדים', '3. Special situations'), ('4. איזה סוג טיפול?', '4. What type of treatment?'),
+    ])
+    js = rep(js, [
+        ("[['preg','בהריון או מניקה'],['sens','עור רגיש או מגיב'],['roa','רואקוטן בחצי השנה האחרונה'],['blood','מדללי דם']]",
+         "[['preg','Pregnant or breastfeeding'],['sens','Sensitive or reactive skin'],['roa','Isotretinoin in the last six months'],['blood','Blood thinners']]"),
+        ("(p.title+' '+(p.for||'')).includes(q)", "(p.title+' '+(p.for||'')).toLowerCase().includes(q.toLowerCase())"),
+        ("'בהריון ובהנקה: מוצגים רק טיפולים שאינם אסורים. מה שמסומן \"בזהירות\": רק חומרים עדינים, בשלב הנמוך ובעמודה המחמירה.'",
+         "'Pregnancy and breastfeeding: only treatments that are not ruled out are shown. Where a protocol says “With care”, use gentle ingredients only, at the lowest level and in the stricter column.'"),
+        ("'רואקוטן בחצי השנה האחרונה: הוסתרו פילינג, קילוף, מחטים, פלזמה ושעווה.'", "'Isotretinoin in the last six months: peels, exfoliation, needling and waxing are hidden.'"),
+        ("'מדללי דם: הוסתרו מחטים ופלזמה. בכל טיפול אחר, עבודה עדינה.'", "'Blood thinners: needling is hidden. For every other treatment, work gently.'"),
+        ("'עובדים לפי העמודה המחמירה בטבלת ההתאמה של כל פרוטוקול.'", "'Work in the stricter column of the adjustment table in each protocol.'"),
+        ("(r.length+' פרוטוקולים מתאימים')", "(r.length+(r.length===1?' protocol matches':' protocols match'))"),
+        ("'בחרי לפחות דבר אחד כדי לראות פרוטוקולים'", "'Choose at least one thing to see protocols'"),
+        ("'<span class=\"s\">עור כהה: זהירות, עמודה מחמירה</span>'", "'<span class=\"s\">Darker skin: take care, stricter column</span>'"),
+        ("'<span class=\"s\">בהריון: בזהירות</span>'", "'<span class=\"s\">Pregnancy: with care</span>'"),
+        ("'<span class=\"s\">תנאים מוקדמים</span>'", "'<span class=\"s\">Prerequisites</span>'"),
+        ("if(!p.page)b.push('<span>בכתיבה</span>');", ""),
+    ])
 js = (js.replace('__P__', json.dumps(protos, ensure_ascii=False)).replace('__COND__', json.dumps(COND, ensure_ascii=False))
         .replace('__FAM__', json.dumps(FAM, ensure_ascii=False)).replace('__CH__', json.dumps(chapters, ensure_ascii=False)))
 html = (f"<!doctype html><html lang='he' dir='rtl'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>"
         f"<title>מצאי פרוטוקול</title><style>{css}{extra}</style></head><body>{body}<script>{js}</script></body></html>")
+if EN:
+    html = html.replace("lang='he' dir='rtl'", "lang='en-GB' dir='ltr'").replace('<title>מצאי פרוטוקול</title>', '<title>Find a protocol</title>')
+    assert "lang='en-GB'" in html and '<title>Find a protocol</title>' in html
 open(os.path.join(OUT, 'finder.html'), 'w').write(html)
 tagged = sum(1 for p in protos if p.get('family'))
 print(f"finder: {len(protos)} protocols, {tagged} tagged, {sum(1 for p in protos if p['page'])} written")
