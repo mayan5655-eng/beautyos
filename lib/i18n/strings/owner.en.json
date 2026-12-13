@@ -3320,7 +3320,7 @@
   "בוט ווטסאפ חכם": "Smart WhatsApp bot",
   "ביטול המנוי לבוט": "Cancel the bot subscription",
   "הבוט הופעל. עכשיו מחברים למטה את מספר הווטסאפ של העסק": "The bot is on. Now connect the business WhatsApp number below",
-  "הבוט פעיל. החיוב הבא ב-{0}, {1}": "The bot is active. Next charge on {0}, {1}",
+  "הבוט פעיל. החיוב הבא, {0}, יהיה ב-{1}": "The bot is active. The next charge, {0}, is on {1}",
   "הביטול לא הצליח, נסי שוב": "Cancelling didn't work, please try again",
   "החיוב החודשי לבוט לא עבר, והבוט הפסיק לענות ללקוחות.": "The bot's monthly charge didn't go through, and the bot stopped answering clients.",
   "המנוי לבוט בוטל. הבוט ימשיך לענות עד {0}, ולא תחויבי יותר.": "The bot subscription is canceled. The bot keeps answering until {0}, and you won't be charged again.",

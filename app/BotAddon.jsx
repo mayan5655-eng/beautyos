@@ -113,7 +113,7 @@ export default function BotAddon({ pc, onChange }) {
 
       {st.view === 'active' && (
         <div>
-          <p style={{ ...text, color: 'var(--success)' }}>{tr('הבוט פעיל. החיוב הבא ב-{0}, {1}', [end, priceHe(price)])}</p>
+          <p style={{ ...text, color: 'var(--success)' }}>{tr('הבוט פעיל. החיוב הבא, {0}, יהיה ב-{1}', [priceHe(price), end])}</p>
           <button type="button" disabled={busy} onClick={cancel} style={linkBtn}>{tr('ביטול המנוי לבוט')}</button>
         </div>
       )}
