@@ -13,14 +13,16 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { METHOD_LABEL_HE, methodProblem } from '@/lib/grow/methods';
-import { tr } from "@/lib/i18n/tr";
+import { tr, getActiveLang } from "@/lib/i18n/tr";
+import { chargeLinkMessage } from "@/lib/clientTexts";
 
 // The client's number as a wa.me link (Israeli 05x becomes 9725x), with the payment link already typed in. She presses send herself.
 const waHref = (phone, name, amount, url) => {
   const d = String(phone || '').replace(/\D/g, '');
   if (d.length < 9) return null;
   const intl = d.startsWith('0') ? '972' + d.slice(1) : d;
-  const msg = `שלום${name ? ' ' + name : ''}, הנה קישור מאובטח לתשלום ${money(amount)}: ${url}`;
+  // To her client, in the business's language (her app runs in it; lib/clientTexts.ts). Hebrew is the text it always was.
+  const msg = chargeLinkMessage({ lang: getActiveLang(), clientName: name, amount, url });
   return `https://wa.me/${intl}?text=${encodeURIComponent(msg)}`;
 };
 

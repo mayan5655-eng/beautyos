@@ -17,15 +17,9 @@ import { createClient as createServerClient } from "../../../lib/supabase/server
 import { requireActiveTenant } from "../../../lib/planGuard";
 import { sendWhatsApp } from "../../../lib/whatsapp";
 import { toWhatsAppNumber } from "../../../lib/phone";
-import { greet, lines, hebrewDate } from "../../../lib/messages.js";
-import { docNameHe, PAYMENT_NOTICE_HE } from "../../../lib/legalReceipts/policy.js";
+import { docNameHe } from "../../../lib/legalReceipts/policy.js";
 import { langOfSettings } from "../../../lib/i18n/core.ts";
-import { greetFor, dateFor } from "../../../lib/clientMessages.ts";
-
-// The payment confirmation for a business that chose Arabic (settings.branding.language). The method is stored in Hebrew; the
-// usual ones are named in Arabic, anything else is shown as she typed it. The tax document itself stays as the provider issued it.
-const METHOD_AR = { "מזומן": "نقدًا", "אשראי": "بطاقة ائتمان", "כרטיס אשראי": "بطاقة ائتمان", "ביט": "Bit", "פייבוקס": "PayBox", "העברה": "تحويل بنكي", "העברה בנקאית": "تحويل بنكي", "חבילה": "باقة", "צ'ק": "شيك" };
-const DOC_AR = { receipt: "إيصال", tax_invoice_receipt: "فاتورة ضريبية وإيصال" };
+import { paymentConfirmMessage } from "../../../lib/clientTexts.ts";
 
 const supabase = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_URL,
@@ -128,42 +122,12 @@ export async function POST(request) {
         .maybeSingle();
       if (rec && rec.legal_status === "issued" && rec.legal_doc_url) legal = rec;
     }
-    const title = legal
-      ? `${docNameHe(legal.legal_doc_type)}${legal.legal_doc_number ? " מספר " + legal.legal_doc_number : ""} מ${businessName}`
-      : `${PAYMENT_NOTICE_HE} מ${businessName}`;
-
-    const method = payment_method || "מזומן";
-    const msg = lang === "ar" ? lines(
-      greetFor(client_name, "ar"),
-      legal
-        ? `${DOC_AR[legal.legal_doc_type] || DOC_AR.receipt}${legal.legal_doc_number ? " رقم " + legal.legal_doc_number : ""} من ${(settingsRows && settingsRows[0]?.business_name) || "المصلحة"}`
-        : `تأكيد دفع من ${(settingsRows && settingsRows[0]?.business_name) || "المصلحة"}`,
-      "",
-      `المبلغ: ₪${amount}`,
-      `الدفع: ${METHOD_AR[method] || method}${payments_text ? ` (${String(payments_text).slice(0, 120)})` : ""}`,
-      Number(tip) > 0 ? `إكرامية: ₪${Number(tip)}` : null,
-      date ? dateFor(date, "ar") : null,
-      "",
-      legal ? "المستند:" : null,
-      legal ? legal.legal_doc_url : null,
-      legal ? "" : "(تأكيد دفع، وليس مستندًا ضريبيًا)",
-      "",
-      "شكرًا، ونراك قريبًا."
-    ) : lines(
-      greet(client_name),
-      title,
-      "",
-      `סכום: ₪${amount}`,
-      `תשלום: ${payment_method || "מזומן"}${payments_text ? ` (${String(payments_text).slice(0, 120)})` : ""}`,
-      Number(tip) > 0 ? `טיפ: ₪${Number(tip)}` : null,
-      date ? hebrewDate(date) : null,
-      "",
-      legal ? "המסמך:" : null,
-      legal ? legal.legal_doc_url : null,
-      legal ? "" : "(אישור תשלום, לא מסמך מס)",
-      "",
-      "תודה, ונתראה בקרוב."
-    );
+    // In the business's language (lib/clientTexts.ts). Hebrew is the message it always was; the tax document itself stays as the
+    // provider issued it.
+    const msg = paymentConfirmMessage({
+      lang, clientName: client_name, businessName: settingsRows && settingsRows[0]?.business_name, legal,
+      amount, method: payment_method, paymentsText: payments_text, tip, date,
+    });
 
     const result = await sendWhatsApp(client_phone, msg, {
       name: client_name,

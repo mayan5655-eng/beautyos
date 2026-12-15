@@ -8,6 +8,10 @@ import { sensitiveMessage } from './lib/botAuto.ts';
 import {
   isOptOutReply, optOutAckText, withAdLabel, withMarketingFooter, MARKETING_FOOTER, MARKETING_FOOTER_AR, MARKETING_FOOTER_EN, AD_LABEL,
 } from './lib/marketingConsent.js';
+import { paymentConfirmMessage, receiptShareTextFor, depositHoldMessage, chargeLinkMessage, paymentDescriptionFor, methodFor } from './lib/clientTexts.ts';
+import { requestMessage, requestMessageHe } from './lib/grow/paymentRequest.ts';
+import { greet, lines, hebrewDate } from './lib/messages.js';
+import { docNameHe, PAYMENT_NOTICE_HE } from './lib/legalReceipts/policy.js';
 
 const HEB = /[֐-׿]/;
 const EASTERN_DIGITS = /[٠-٩]/;
@@ -59,6 +63,78 @@ noHebrew(optOutAckText('إزالة', 'en'), 'Arabic ack');
     assert.equal(sensitiveMessage(t), true, t);
   for (const t of ['How much is a facial?', 'Do you have time next Tuesday?', 'What is the address?', 'I love the paint colour'])
     assert.equal(sensitiveMessage(t), false, t);
+}
+
+// ── Payment confirmation (app/api/send-receipt) ──
+{
+  // The Hebrew exactly as the route built it before (copied from origin/main ad1c6044).
+  const oldHe = (client_name: string, businessName0: string | null, legal: any, amount: number, payment_method: string, payments_text: string, tip: number, date: string | null) => {
+    const businessName = businessName0 || 'העסק';
+    const title = legal
+      ? `${docNameHe(legal.legal_doc_type)}${legal.legal_doc_number ? ' מספר ' + legal.legal_doc_number : ''} מ${businessName}`
+      : `${PAYMENT_NOTICE_HE} מ${businessName}`;
+    return lines(greet(client_name), title, '', `סכום: ₪${amount}`, `תשלום: ${payment_method || 'מזומן'}${payments_text ? ` (${String(payments_text).slice(0, 120)})` : ''}`,
+      Number(tip) > 0 ? `טיפ: ₪${Number(tip)}` : null, date ? hebrewDate(date) : null, '', legal ? 'המסמך:' : null, legal ? legal.legal_doc_url : null,
+      legal ? '' : '(אישור תשלום, לא מסמך מס)', '', 'תודה, ונתראה בקרוב.');
+  };
+  const legal = { legal_doc_type: 'tax_invoice_receipt', legal_doc_number: 1042, legal_doc_url: 'https://doc.test/1042.pdf' };
+  for (const [name, biz, lg, amount, method, pt, tip, date] of [
+    ['דנה', 'סטודיו נועה', null, 250, 'ביט', '', 0, '2026-12-14'],
+    ['', null, legal, 300, '', '3 תשלומים', 20, null],
+    ['רונית כהן', 'סטודיו', { ...legal, legal_doc_number: null, legal_doc_type: 'receipt' }, 99.5, 'אשראי', '', 10, '2026-01-02'],
+  ] as const) {
+    const args = { clientName: name, businessName: biz, legal: lg as any, amount, method, paymentsText: pt, tip, date };
+    assert.equal(paymentConfirmMessage({ lang: 'he', ...args }), oldHe(name, biz, lg, amount, method, pt, tip, date), 'Hebrew byte-identical');
+    for (const lang of ['ar', 'en'] as const) {
+      const m = paymentConfirmMessage({ lang, ...args, clientName: 'Dana', businessName: 'Studio' });
+      noHebrew(m.replace(pt, ''), `${lang} payment confirmation`);
+      assert.ok(!EASTERN_DIGITS.test(m) && m.includes(`₪${amount}`), m);
+    }
+  }
+  const en = paymentConfirmMessage({ lang: 'en', clientName: 'Dana', businessName: 'Studio', legal, amount: 300, method: 'ביט', tip: 20, date: '2026-12-14' });
+  assert.ok(en.includes('Tax invoice and receipt no. 1042 from Studio') && en.includes('Payment: Bit') && en.includes('Tip: ₪20') && en.includes('The document:'));
+  assert.ok(paymentConfirmMessage({ lang: 'en', clientName: '', businessName: '', legal: null, amount: 50, method: 'מזומן' }).includes('Payment confirmation from the business'));
+  const ar = paymentConfirmMessage({ lang: 'ar', clientName: 'سلمى', businessName: 'Studio', legal: null, amount: 50, method: 'מזומן', date: '2026-12-14' });
+  assert.ok(ar.includes('تأكيد دفع من Studio') && ar.includes('الدفع: نقدًا') && ar.includes('14'));
+  assert.equal(methodFor('משהו אחר', 'en'), 'משהו אחר', 'a method she typed herself is shown as typed');
+
+  for (const lang of ['ar', 'en'] as const) {
+    const t = receiptShareTextFor({ lang, clientName: 'Dana', businessName: 'Studio', docType: 'receipt', issuedUrl: null, amount: 120, method: 'מזומן', dateKey: '2026-12-14' });
+    noHebrew(t, `${lang} receipt share`);
+    assert.ok(t.includes('₪120') && !EASTERN_DIGITS.test(t));
+    assert.ok(receiptShareTextFor({ lang, clientName: '', businessName: '', docType: 'receipt', issuedUrl: 'https://doc.test/x', amount: 1, method: 'ביט', dateKey: '2026-12-14' }).includes('https://doc.test/x'));
+  }
+}
+
+// ── Payment links ──
+{
+  const r = { clientName: 'דנה כהן', businessName: 'סטודיו רונית', amount: 100, kind: 'deposit' as const, url: 'https://pay.test/p' };
+  assert.equal(requestMessage({ ...r }), requestMessageHe(r));
+  assert.equal(requestMessage({ ...r, lang: 'he' }), requestMessageHe(r));
+  assert.equal(requestMessageHe(r), 'היי דנה 🌸\nכאן סטודיו רונית. הנה קישור מאובטח למקדמה של ₪100 לשמירת התור:\nhttps://pay.test/p\nהתשלום דרך Grow, ופרטי הכרטיס לא עוברים אליי.');
+  for (const lang of ['ar', 'en'] as const) for (const kind of ['deposit', 'full'] as const) {
+    const m = requestMessage({ ...r, clientName: 'Dana Cohen', businessName: 'Studio', kind, lang });
+    noHebrew(m, `${lang} payment request`);
+    assert.ok(m.includes('₪100') && m.includes('https://pay.test/p') && m.includes('Dana') && !m.includes('Cohen'));
+  }
+  assert.equal(depositHoldMessage({ lang: 'he', clientName: 'דנה', minutes: 30, amount: 80, url: 'https://p.test/d' }),
+    'שלום דנה, התור שלך שמור למשך 30 דקות. כדי לאשר אותו משלמים מקדמה של ₪80 בדף תשלום מאובטח: https://p.test/d');
+  assert.equal(depositHoldMessage({ lang: 'he', clientName: '', minutes: 30, amount: 80, url: 'u' }), 'שלום, התור שלך שמור למשך 30 דקות. כדי לאשר אותו משלמים מקדמה של ₪80 בדף תשלום מאובטח: u');
+  assert.equal(chargeLinkMessage({ lang: 'he', clientName: 'דנה', amount: 1250, url: 'https://p.test/c' }), `שלום דנה, הנה קישור מאובטח לתשלום ₪${(1250).toLocaleString('he-IL')}: https://p.test/c`);
+  for (const lang of ['ar', 'en'] as const) {
+    const d = depositHoldMessage({ lang, clientName: 'Dana', minutes: 30, amount: 80, url: 'https://p.test/d' });
+    const c = chargeLinkMessage({ lang, clientName: 'Dana', amount: 1250, url: 'https://p.test/c' });
+    for (const m of [d, c]) { noHebrew(m, lang); assert.ok(!EASTERN_DIGITS.test(m), m); }
+    assert.ok(c.includes('₪1,250'), c);
+  }
+  // The pay page shows the stored (Hebrew, marker) description in her client's language; Hebrew untouched.
+  assert.equal(paymentDescriptionFor('מקדמה לטיפול פנים', 'he'), 'מקדמה לטיפול פנים');
+  assert.equal(paymentDescriptionFor('מקדמה לטיפול פנים', null), 'מקדמה לטיפול פנים');
+  assert.equal(paymentDescriptionFor('מקדמה לטיפול', 'en'), 'Deposit');
+  assert.equal(paymentDescriptionFor('מקדמה לFacial', 'en'), 'Deposit: Facial');
+  assert.equal(paymentDescriptionFor('מקדמה בקשת תשלום', 'ar'), 'عربون · طلب دفع');
+  assert.equal(paymentDescriptionFor('בקשת תשלום · Brows', 'en'), 'Payment request · Brows');
+  assert.equal(paymentDescriptionFor('Facial', 'en'), 'Facial');
 }
 
 console.log('client-lang-rest: ok');

@@ -5,13 +5,15 @@
 // After she saved a booking with "request deposit" on: the Grow payment link, ready to send. A wa.me link opens WhatsApp with the message typed in (she
 // presses send herself; nothing is sent from here), and a copy button. The booking is held as pending for the number of minutes shown.
 import Sheet from './Sheet';
-import { tr } from "@/lib/i18n/tr";
+import { tr, getActiveLang } from "@/lib/i18n/tr";
+import { depositHoldMessage } from "@/lib/clientTexts";
 
 const waDigits = (phone) => { const d = String(phone || '').replace(/\D/g, ''); return d.startsWith('0') ? '972' + d.slice(1) : d; };
 
 export default function DepositLinkSheet({ info, onClose, toast, pc, pcTint }) {
   if (!info) return null;
-  const msg = `שלום${info.clientName ? ' ' + info.clientName : ''}, התור שלך שמור למשך ${info.minutes} דקות. כדי לאשר אותו משלמים מקדמה של ₪${info.amount} בדף תשלום מאובטח: ${info.url}`;
+  // To her client, in the business's language (her app runs in it; lib/clientTexts.ts). Hebrew is the text it always was.
+  const msg = depositHoldMessage({ lang: getActiveLang(), clientName: info.clientName, minutes: info.minutes, amount: info.amount, url: info.url });
   const wa = `https://wa.me/${waDigits(info.phone)}?text=${encodeURIComponent(msg)}`;
   const copy = async () => { try { await navigator.clipboard.writeText(info.url); toast?.('הקישור הועתק'); } catch { toast?.('ההעתקה נחסמה, סמני והעתיקי ידנית', 'error'); } };
   const btn = { display: 'block', textAlign: 'center', textDecoration: 'none', minHeight: 48, lineHeight: '48px', borderRadius: 'var(--r-md)', fontWeight: 700, fontFamily: 'inherit', border: 'none', cursor: 'pointer', width: '100%', marginTop: 8, padding: 0, fontSize: 'var(--t-md)' };

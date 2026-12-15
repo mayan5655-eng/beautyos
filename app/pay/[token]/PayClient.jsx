@@ -15,6 +15,7 @@ import { contrastOn, readableAccentText, DEFAULT_ACCENT } from '@/lib/theme';
 import { useTr } from "@/lib/i18n/useTr";
 import { normalizeLang, dirOf } from '@/lib/i18n/core';
 import { useDocumentLang } from '@/lib/i18n/react';
+import { paymentDescriptionFor } from '@/lib/clientTexts';
 
 const money = (n) => `₪${Math.round(Number(n) * 100) / 100}`;
 
@@ -201,7 +202,7 @@ export default function PayClient({ token }) {
             {phase !== 'paid' && phase !== 'late' && (
               <>
                 <h1 style={{ fontSize: 34, margin: '4px 0', fontFamily: 'var(--font-frank, "Frank Ruhl Libre", serif)', fontWeight: 600 }} data-testid="pay-amount">{money(info.amount)}</h1>
-                {info.description && <p style={{ fontSize: 16, color: '#656A56', marginBottom: ctx && ctx.when ? 10 : 18 }}>{info.description}</p>}
+                {info.description && <p style={{ fontSize: 16, color: '#656A56', marginBottom: ctx && ctx.when ? 10 : 18 }}>{paymentDescriptionFor(info.description, lang)}</p>}
                 {ctx && (ctx.kind === 'deposit' || ctx.kind === 'booking') && (ctx.service || ctx.when) && (
                   <div data-testid="pay-booking" style={{ background: '#FBF8F1', border: '1px solid #E8DFD0', borderRadius: 14, padding: '12px 14px', marginBottom: 18, textAlign: 'right', fontSize: 15, lineHeight: 1.7 }}>
                     {ctx.service && <div><span style={{ color: '#656A56' }}>{tr("טיפול:")} </span><b>{ctx.service}</b></div>}
@@ -265,7 +266,7 @@ export default function PayClient({ token }) {
               <div data-testid="pay-paid">
                 <p style={{ fontSize: 40, margin: 0 }}>🌸</p>
                 <h2 style={{ fontSize: 24, margin: '6px 0', fontFamily: 'var(--font-frank, "Frank Ruhl Libre", serif)' }}>{tr("התשלום התקבל, תודה!")}</h2>
-                <p style={{ fontSize: 15, color: '#656A56' }}>{money(info.amount)}{info.description ? ` · ${info.description}` : ''}</p>
+                <p style={{ fontSize: 15, color: '#656A56' }}>{money(info.amount)}{info.description ? ` · ${paymentDescriptionFor(info.description, lang)}` : ''}</p>
                 {ctx?.kind === 'deposit' && <p style={{ fontSize: 15, marginTop: 6 }}>{tr("התור שלך מאושר. נתראה")}{ctx.when ? tr(" ב{0}", [ctx.when]) : ''}!</p>}
               </div>
             )}

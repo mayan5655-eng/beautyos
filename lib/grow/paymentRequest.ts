@@ -13,6 +13,8 @@
 //
 // Pure helpers; the route is app/api/grow/payment-request.
 
+import type { Lang } from '../i18n/core.ts';
+
 export type RequestKind = 'full' | 'deposit';
 
 export const REQUEST_FULL_PREFIX = 'בקשת תשלום';
@@ -56,6 +58,32 @@ export function requestMessageHe(i: { clientName?: string | null; businessName?:
     `${biz ? `כאן ${biz}. ` : ''}הנה קישור מאובטח ל${what}:`,
     i.url,
     'התשלום דרך Grow, ופרטי הכרטיס לא עוברים אליי.',
+  ].join('\n');
+}
+
+/**
+ * The same message in the business's language (settings.branding.language). Hebrew is requestMessageHe, byte for byte; Arabic
+ * addresses her client in the feminine like the Hebrew, English is neutral.
+ */
+export function requestMessage(i: { clientName?: string | null; businessName?: string | null; amount: number; kind: RequestKind; url: string; lang?: Lang | null }): string {
+  const lang = i.lang || 'he';
+  if (lang === 'he') return requestMessageHe(i);
+  const first = clean(i.clientName, 40).split(' ')[0];
+  const biz = clean(i.businessName, 60);
+  const sum = `₪${Math.round(i.amount * 100) / 100}`;
+  if (lang === 'ar') {
+    return [
+      `مرحبا${first ? ` ${first}` : ''} 🌸`,
+      `${biz ? `معك ${biz}. ` : ''}هذا رابط آمن ${i.kind === 'deposit' ? `لدفع عربون بقيمة ${sum} لتثبيت موعدك` : `لدفع ${sum}`}:`,
+      i.url,
+      'الدفع يتم عبر Grow، وتفاصيل بطاقتك لا تصلني.',
+    ].join('\n');
+  }
+  return [
+    `Hi${first ? ` ${first}` : ''} 🌸`,
+    `${biz ? `This is ${biz}. ` : ''}Here is a secure link ${i.kind === 'deposit' ? `to pay a ${sum} deposit to hold your appointment` : `to pay ${sum}`}:`,
+    i.url,
+    'The payment goes through Grow, and your card details never reach me.',
   ].join('\n');
 }
 

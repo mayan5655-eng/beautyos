@@ -856,6 +856,7 @@ import { parseImportGrid, detectHeaderRow, buildServiceRows, buildImportRows, bu
 import { vcardImportText, isVcardFile, VCARD_ACCEPT } from "@/lib/vcard";
 import { LANGS, LANG_LABELS, langOfSettings, speechLangOf, pick } from "@/lib/i18n/core";
 import { say as cmSay, greetFor as cmGreetFor, dateFor as cmDateFor, moveLineFor as cmMoveLineFor } from "@/lib/clientMessages";
+import { receiptShareTextFor } from "@/lib/clientTexts";
 import { applyOwnerLang, cachedOwnerLang, devLangOverride } from "@/lib/i18n/ownerLang";
 import { tr, trv, uiDir, getActiveLang } from "@/lib/i18n/tr";
 import { promo } from "@/lib/promoText";
@@ -6850,6 +6851,9 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   // WhatsApp with the message pre-filled, so the receipt can be shared even when
   // GreenAPI isn't connected. Mirrors the server message in /api/send-receipt.
   const receiptShareText = (receipt) => {
+    // A business that chose Arabic or English: the client reads it in that language (lib/clientTexts.ts). Hebrew below, unchanged.
+    const shareLang = getActiveLang();
+    if (shareLang !== "he") return receiptShareTextFor({ lang: shareLang, clientName: receipt.client_name, businessName: settings.business_name, docType: receipt.legal_doc_type, issuedUrl: receipt.legal_status === "issued" && receipt.legal_doc_url ? receipt.legal_doc_url : null, amount: receipt.amount, method: receiptMethodLabel(receipt, "מזומן"), dateKey: localDayKey(receipt.created_at) });
     const businessName = settings.business_name || "העסק";
     return `שלום ${receipt.client_name || "לקוחה"}!\n` +
       `${docLabelHe(receipt)} מ${businessName}\n\n` +
