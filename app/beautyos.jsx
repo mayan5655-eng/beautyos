@@ -14,7 +14,7 @@ import { PRIVATE_BUCKET, PUBLIC_BUCKET, clientImagePath, toStoragePath } from ".
 import { dayHoursFrom, normalizeBusinessHours, legacyHoursFromMap, nextOpenDay, newApptStart } from "@/lib/businessHours";
 import { planState } from "@/lib/planState";
 import { WRITE_BLOCKED_TOAST_HE, DISABLED_REASON_HE, READ_ONLY_BADGE_HE } from "@/lib/planCopy";
-import { LEAD_STATUS_KEYS, LEAD_STATUS_LABELS, LEGACY_LEAD_STATUS_LABELS } from "@/lib/leads/statuses";
+import { LEAD_STATUS_KEYS, LEAD_STATUS_LABELS, normalizeLeadStatus, normalizeLeadRow } from "@/lib/leads/statuses";
 import { renderLeadTemplate, resolveLeadTemplate, hasLeadPlaceholders, pickPreviewLead, DEFAULT_LEAD_TEMPLATES } from "@/lib/leads/templates";
 import { matchesQuery } from "@/lib/search/matchQuery";
 import { contactAgoHe, contactSummaryHe } from "@/lib/leads/contact";
@@ -486,42 +486,22 @@ const LEAD_SOURCES = [...DEFAULT_LEAD_SOURCES];
 // and buttons match the rest of the app.
 // beautyOS palette. Keys and Hebrew labels come from the shared module; only
 // the colors are local to this screen.
-// A categorical palette, NOT semantic tokens. Ten statuses must stay visually
-// distinct from each other at a glance, so these are literal values on purpose:
-// routing them through --success / --danger / --ink-2 would collapse several
-// statuses onto the same colour and destroy the distinction.
+// A categorical palette, NOT semantic tokens. The five statuses (owner decision 8, 2026-12-15) must stay visually
+// distinct from each other at a glance, so these are literal values on purpose.
 const LEAD_STATUS_COLORS = {
  "new":             {color:"#6E8CA0",bg:"#EFF4F7"},
- "no_answer":       {color:"#8C8073",bg:"#F4F1EC"},
- "awaiting_reply":  {color:"#8E7AA3",bg:"#F3EFF7"},
  "in_progress":     {color:"#A67C52",bg:"#F7F1E6"},
- "quote_sent":      {color:"#C9A24B",bg:"#FAF4E4"},
- "scheduled":       {color:"#5C9460",bg:"#EEF6EF"},
- "no_show":         {color:"#C0872E",bg:"#FBF3E2"},
  "follow_up_later": {color:"#7FA8A0",bg:"#EFF6F4"},
- "closed":          {color:"#5580C4",bg:"#EBF3FF"},
+ "closed":          {color:"#5C9460",bg:"#EEF6EF"},
  "irrelevant":      {color:"#C62828",bg:"#FEEBEE"},
 };
 const LEAD_STATUSES = Object.fromEntries(
  LEAD_STATUS_KEYS.map(k => [k, {label: LEAD_STATUS_LABELS[k], ...LEAD_STATUS_COLORS[k]}])
 );
-// Legacy status values that may still exist on rows created before the status
-// model above (no DB migration is run). Shown read-only so old leads never
-// render blank; they are NOT offered as canonical chips/buttons.
-// Categorical, same reasoning as LEAD_STATUS_COLORS above.
-const LEGACY_LEAD_STATUS_COLORS = {
- "contacted": {color:"#A67C52",bg:"#F7F1E6"},
- "converted": {color:"#5C9460",bg:"#EEF6EF"},
- "lost":      {color:"#C62828",bg:"#FEEBEE"},
-};
-const LEGACY_LEAD_STATUSES = Object.fromEntries(
- Object.keys(LEGACY_LEAD_STATUS_LABELS).map(k =>
-   [k, {label: LEGACY_LEAD_STATUS_LABELS[k], ...LEGACY_LEAD_STATUS_COLORS[k]}])
-);
-// Resolve a status value to its display meta: canonical first, then legacy,
-// then a neutral fallback so any unexpected value is still visible.
+// Resolve a status value to its display meta. An old stored value (no DB migration is run) shows as its new status
+// (lib/leads/statuses.ts normalizeLeadStatus); any unexpected value is still visible under a neutral colour.
 const leadStatusMeta = (status) =>
- LEAD_STATUSES[status] || LEGACY_LEAD_STATUSES[status] ||
+ LEAD_STATUSES[normalizeLeadStatus(status)] ||
  {label: status || tr("ללא סטטוס"), color:"var(--ink-2)", bg:"var(--surface-2)"};
 const SOURCE_ICONS = {"פייסבוק":"◦","אינסטגרם":"◦","גוגל":"◦","טיקטוק":"◦","המלצה":"◦","הליכה ברחוב":"◦","סורק העור":"•","אחר":"◦"};
 
@@ -2662,7 +2642,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
       const okRead = (r) => !r.error && r.data && r.complete !== false;
       if (okRead(oa)) setAppointments(prev => mergeById(prev, oa.data));
       if (okRead(orc)) setReceipts(prev => mergeById(prev, orc.data));
-      if (okRead(ld)) setLeads(prev => mergeById(prev, ld.data));
+      if (okRead(ld)) setLeads(prev => mergeById(prev, ld.data.map(normalizeLeadRow)));
       for (const [name, r] of [["appointments", oa], ["receipts", orc], ["leads", ld]]) {
         if (!okRead(r)) {
           console.error(`[BeautyOS] loadHistory: ${name} not fully read`, r.error || `${r.fetched}/${r.total}`);
@@ -4900,13 +4880,13 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         const {data,error}=await supabase.from("leads").update(newLead).eq("id",editingLead.id).select();
         if(error){handleDbError(error, "update lead"); return;}
         if(!data||!data[0]){toast(SAVE_FAILED_HE,"error");return;}
-        setLeads(prev=>prev.map(l=>l.id===editingLead.id?data[0]:l));setSelectedLead(data[0]);
+        setLeads(prev=>prev.map(l=>l.id===editingLead.id?normalizeLeadRow(data[0]):l));setSelectedLead(normalizeLeadRow(data[0]));
         toast(tr("הפנייה עודכנה"));
       }else{
         const {data,error}=await supabase.from("leads").insert([{...newLead,source:newLead.source||null}]).select();
         if(error){handleDbError(error, "create lead"); return;}
         if(!data||!data[0]){toast(SAVE_FAILED_HE,"error");return;}
-        setLeads(prev=>[...prev,data[0]]);
+        setLeads(prev=>[...prev,normalizeLeadRow(data[0])]);
         toast(tr("הפנייה נוספה"));
       }
       setShowLeadModal(false);setEditingLead(null);setNewLead(emptyLead);
@@ -4953,7 +4933,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
       // Zero rows back is not success. It means RLS refused the write, which
       // used to leave the old code showing nothing at all.
       if(!data||!data[0]){ applyStatus(prevStatus); toast(tr("לא הצלחנו לעדכן את הסטטוס, והוא חזר למה שהיה. נסי שוב בעוד רגע."),"error"); return; }
-      const row = data[0];
+      const row = normalizeLeadRow(data[0]);
       setLeads(prev => prev.map(l => l.id === lead.id ? row : l));
       setSelectedLead(prev => prev && prev.id === lead.id ? row : prev);
       toast(tr("הסטטוס עודכן: {0}", [label]));
@@ -5079,7 +5059,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         const {data:ld, error:le}=await supabase.from("leads").update({status:"closed",converted_at:new Date().toISOString(),client_id:cd[0].id}).eq("id",lead.id).select();
         if(le){handleDbError(le, "convert lead -> update lead"); return;}
         setClients(prev=>[...prev,cd[0]]);
-        if(ld&&ld[0])setLeads(prev=>prev.map(l=>l.id===lead.id?ld[0]:l));
+        if(ld&&ld[0])setLeads(prev=>prev.map(l=>l.id===lead.id?normalizeLeadRow(ld[0]):l));
         setSelectedLead(null);
         // Next step: offer to book her first appointment, pre-filled with the
         // service the lead already told us (service_interest) — no re-entry, and
@@ -5115,7 +5095,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
       const {data,error}=await supabase.from("leads").update({reminder_date:date}).eq("id",lead.id).select();
       if(error){ applyDate(prevDate); handleDbError(error, "set reminder"); return; }
       if(!data||!data[0]){ applyDate(prevDate); toast(couldNotHe("לשמור את התזכורת"),"error"); return; }
-      const row = data[0];
+      const row = normalizeLeadRow(data[0]);
       setLeads(prev => prev.map(l => l.id === lead.id ? row : l));
       setSelectedLead(prev => prev && prev.id === lead.id ? row : prev);
       // Clearing the field is a real action and gets its own confirmation.

@@ -3443,5 +3443,6 @@
  "מכינה הודעת התחדשות ללקוחות שמזמן לא הגיעו, בתור השליחה הידנית שלך.": "Prepares a catch-up message for clients who haven't come in a while, in your manual sending queue.",
  "מתי יוצאות בקשת הביקורת והחזרת הלקוחות שמזמן לא הגיעו. כשההודעות לא יוצאות אוטומטית, הן מחכות ב\"הודעות מוכנות לשליחה\".": "When review requests and win-back messages to clients who haven't come in a while go out. When messages aren't sent automatically, they wait in \"Messages ready to send\".",
  "לקוחה שמזמן לא הגיעה": "A client who hasn't come in a while",
- "מזמן לא": "in a while"
+ "מזמן לא": "in a while",
+ "לא רלוונטית": "Not relevant"
 }

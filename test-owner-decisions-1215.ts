@@ -7,6 +7,7 @@ import { HOME_ORDER } from './lib/homeOrder.ts';
 import { pickBanner, bannerBlocked, withWant, BANNER_PRIORITY } from './lib/accountBanner.ts';
 import { cancelSummary } from './lib/cancelSummary.ts';
 import { SERVICE_BUFFER_LABEL_HE, SERVICE_BUFFER_PENDING_HE } from './lib/serviceBuffer.ts';
+import { LEAD_STATUS_KEYS, LEAD_STATUS_LABELS, normalizeLeadStatus, storedStatusesFor, normalizeLeadRow } from './lib/leads/statuses.ts';
 
 const app = readFileSync('app/beautyos.jsx', 'utf8');
 let n = 0;
@@ -153,6 +154,50 @@ ok('7. the owner screens call them "מזמן לא הגיעו" everywhere, and th
   assert.match(app, /if\(days>winbackDays\)insights\.push\(\{icon:"",text:`מזמן לא הגיעה, \$\{days\} ימים\. שווה הודעת התחדשות`/);
   assert.match(app, /label="החזרת לקוחות שמזמן לא הגיעו"/);
   assert.match(readFileSync('app/dashboard/monthly/MonthlyScreen.tsx', 'utf8'), /<h2 style=\{h2\}>לקוחות שמזמן לא הגיעו<\/h2>/);
+});
+
+// ── 8. Leads: 10 statuses down to 5, mapped on read, nothing stored rewritten ──
+ok('8. five statuses, feminine labels', () => {
+  assert.deepEqual(LEAD_STATUS_KEYS, ['new', 'in_progress', 'follow_up_later', 'closed', 'irrelevant']);
+  assert.deepEqual(LEAD_STATUS_KEYS.map((k) => LEAD_STATUS_LABELS[k]), ['חדשה', 'בטיפול', 'למעקב בהמשך', 'הפכה ללקוחה', 'לא רלוונטית']);
+});
+ok('8. every old stored value maps to one of the five; unknown values stay visible', () => {
+  const expect: Record<string, string> = {
+    new: 'new', no_answer: 'new', awaiting_reply: 'in_progress', in_progress: 'in_progress', quote_sent: 'in_progress',
+    scheduled: 'closed', no_show: 'follow_up_later', follow_up_later: 'follow_up_later', closed: 'closed', irrelevant: 'irrelevant',
+    contacted: 'in_progress', converted: 'closed', lost: 'irrelevant',
+  };
+  for (const [raw, now] of Object.entries(expect)) {
+    assert.equal(normalizeLeadStatus(raw), now, raw);
+    assert.ok((LEAD_STATUS_KEYS as string[]).includes(normalizeLeadStatus(raw)), raw);
+  }
+  assert.equal(normalizeLeadStatus(''), 'new');
+  assert.equal(normalizeLeadStatus(null), 'new');
+  assert.equal(normalizeLeadStatus(' no_show '), 'follow_up_later');
+  assert.equal(normalizeLeadStatus('something_else'), 'something_else', 'never hidden');
+});
+ok('8. a server query asks for every stored value of the status', () => {
+  assert.deepEqual(storedStatusesFor('new'), ['new', 'no_answer']);
+  assert.deepEqual(storedStatusesFor('in_progress'), ['in_progress', 'awaiting_reply', 'quote_sent', 'contacted']);
+  assert.deepEqual(storedStatusesFor('closed'), ['closed', 'scheduled', 'converted']);
+  assert.deepEqual(storedStatusesFor('follow_up_later'), ['follow_up_later', 'no_show']);
+  assert.deepEqual(storedStatusesFor('irrelevant'), ['irrelevant', 'lost']);
+  assert.deepEqual(storedStatusesFor('quote_sent'), storedStatusesFor('in_progress'), 'an old value from an open page reaches its group');
+});
+ok('8. a row is mapped for the screen without touching anything else; the screen and the bulk send use it', () => {
+  const row = { id: 'x', status: 'quote_sent', name: 'דנה' };
+  const shown = normalizeLeadRow(row);
+  assert.deepEqual(shown, { id: 'x', status: 'in_progress', name: 'דנה' });
+  assert.equal(row.status, 'quote_sent', 'the original row is not changed');
+  const same = { id: 'y', status: 'new' };
+  assert.equal(normalizeLeadRow(same), same);
+  assert.equal(normalizeLeadRow(null), null);
+  assert.match(app, /setLeads\(prev => mergeById\(prev, ld\.data\.map\(normalizeLeadRow\)\)\);/);
+  assert.match(app, /LEAD_STATUSES\[normalizeLeadStatus\(status\)\]/);
+  const bulk = readFileSync('app/api/leads/send-bulk/route.js', 'utf8');
+  assert.match(bulk, /\.in\("status", storedStatusesFor\(normalizeLeadStatus\(status\)\)\);/);
+  assert.match(bulk, /const ALLOWED_STATUSES = \[\.\.\.LEAD_STATUS_KEYS, \.\.\.Object\.keys\(OLD_LEAD_STATUS_MAP\)\];/);
+  assert.doesNotMatch(readFileSync('lib/demoSeed.ts', 'utf8'), /'no_answer'|'awaiting_reply'|'quote_sent'|'scheduled'/, 'the demo writes only the five');
 });
 
 console.log(`test-owner-decisions-1215: ${n} passed`);

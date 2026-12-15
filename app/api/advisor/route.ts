@@ -21,6 +21,7 @@ import { hoursSummaryHe } from '@/lib/businessHours'
 import { summarizeTenantSkinTrends } from '@/lib/skinHistory'
 import { loadBusinessProfile } from '@/lib/ai/loadBusinessProfile'
 import { isServiceActive } from '@/lib/serviceActive'
+import { normalizeLeadStatus } from '@/lib/leads/statuses'
 import type { BusinessProfile } from '@/lib/ai/marketingAI'
 
 const anthropic = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY })
@@ -140,8 +141,9 @@ async function buildBusinessSnapshot(
     .map(([name, v]) => `${name}: ${v.count} תורים, ₪${v.revenue.toLocaleString()} הכנסות`)
 
   // Leads
-  const openLeads = leads.filter((l: any) => l.status !== 'closed' && l.status !== 'lost').length
-  const closedLeads = leads.filter((l: any) => l.status === 'closed').length
+  // Old stored statuses read as their new one (lib/leads/statuses.ts, owner decision 8): 'lost' is 'irrelevant', 'scheduled' is 'closed'.
+  const openLeads = leads.filter((l: any) => !['closed', 'irrelevant'].includes(normalizeLeadStatus(l.status))).length
+  const closedLeads = leads.filter((l: any) => normalizeLeadStatus(l.status) === 'closed').length
   const conversionRate = leads.length > 0 ? Math.round((closedLeads / leads.length) * 100) : 0
 
   // Appointments this week (next 7 days)

@@ -43,7 +43,8 @@ function fakePhone(i: number): string {
 const SKIN_TYPES = ['רגיל', 'יבש', 'שמן', 'מעורב', 'רגיש'];
 
 const LEAD_SOURCES = ['פייסבוק', 'אינסטגרם', 'גוגל', 'טיקטוק', 'המלצה', 'הליכה ברחוב'];
-const LEAD_STATUSES = ['new', 'no_answer', 'awaiting_reply', 'in_progress', 'quote_sent', 'scheduled', 'closed', 'irrelevant'];
+// Only the five statuses the app writes since owner decision 8 (lib/leads/statuses.ts); same spread as before.
+const LEAD_STATUSES = ['new', 'new', 'in_progress', 'in_progress', 'in_progress', 'closed', 'closed', 'irrelevant'];
 
 const REVIEW_BODIES = [
   'טיפול מדהים, יצאתי עם עור זוהר ותחושה מפנקת. ממליצה בחום!',
