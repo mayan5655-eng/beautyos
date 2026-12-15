@@ -53,7 +53,7 @@ export default function RescheduleFlow({ id, token, via, peek, businessName, wha
         setBusy(false);
         if (ok && d.success) { setDone(d); if (onMoved) onMoved(d); return; }
         if (d.code === 'slot_taken' || d.code === 'slot_unavailable') { setGone((g) => new Set(g).add(`${day}:${start}`)); setStart(null); }
-        setError(d.error || tr("לא הצלחנו להזיז את התור, אפשר לנסות שוב?"));
+        setError(d.error ? tr(d.error) : tr("לא הצלחנו להזיז את התור, אפשר לנסות שוב?"));
       })
       .catch(() => { setBusy(false); setError(tr("לא הצלחנו להתחבר לשרת, אפשר לנסות שוב?")); });
   };

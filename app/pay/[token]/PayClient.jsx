@@ -118,7 +118,7 @@ export default function PayClient({ token }) {
       const j = await r.json().catch(() => null);
       if (!r.ok || !j?.success) {
         if (j?.state === 'paid') { setPhase('paid'); return; }
-        setMsg(j?.error || tr("לא הצלחנו לפתוח את התשלום. נסי שוב בעוד רגע.")); setPhase('ready'); return;
+        setMsg(j?.error ? tr(j.error) : tr("לא הצלחנו לפתוח את התשלום. נסי שוב בעוד רגע.")); setPhase('ready'); return;
       }
       const ua = window.navigator.userAgent;
       const cls = uaClass(ua);

@@ -119,6 +119,8 @@ export const SURFACES = {
       'lib/branding.js', 'lib/planCopy.ts', 'lib/publicLanding.ts', 'lib/bookingPolicy.ts', 'app/WaitlistJoin.jsx', 'lib/bookingErrors.ts', 'lib/phone.ts', 'lib/holidayClosure.ts',
       // The skin scanner: its page's constant texts, the guard's refusals and the scan route's client-facing lines.
       'app/skin-scan/page.jsx', 'lib/skinScanGuard.ts', 'lib/skinScanRouteText.ts',
+      // Refusals a few public routes send her client (waitlist, voucher purchase, reviews, deposit and wallet payment, confirm).
+      'lib/publicErrors.ts',
     ],
   },
   owner: {

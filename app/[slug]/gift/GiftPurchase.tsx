@@ -36,7 +36,7 @@ export default function GiftPurchase({ tenantId, slug, brand, options, validityM
     try {
       const r = await fetch('/api/vouchers/buy', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ t: tenantId, option: pick, ...f }) });
       const j = await r.json().catch(() => null);
-      if (!r.ok || !j?.success || !j.url) { setErr(j?.error || tr("לא הצלחנו לפתוח את דף התשלום. אפשר לנסות שוב בעוד רגע.")); setBusy(false); return; }
+      if (!r.ok || !j?.success || !j.url) { setErr(j?.error ? tr(j.error) : tr("לא הצלחנו לפתוח את דף התשלום. אפשר לנסות שוב בעוד רגע.")); setBusy(false); return; }
       window.location.href = j.url;
     } catch {
       setErr(tr("לא הצלחנו לפתוח את דף התשלום. בדקי את החיבור ונסי שוב.")); setBusy(false);
