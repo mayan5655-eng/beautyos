@@ -194,6 +194,7 @@ import { withSource } from "@/lib/bookingSource";
 import { googleKitEnabled } from "@/lib/googleKit";
 import { isTabVisible, visibleTabIds, settingsToggleTabs, SWITCHABLE_LABELS, skinScanVisible, SKIN_SCAN_LABEL, voiceBookingVisible } from "@/lib/featureFlags";
 import { VIEW_MODE_KEY, VIEW_MODES, VIEW_MODE_LABELS, viewModeOf, isTillOnly, viewAllowsTab, viewAllowsSettingsGroup, bottomNavIds, moreNavIds } from "@/lib/viewMode";
+import { HOME_ORDER } from "@/lib/homeOrder";
 import { reviewTimingOf, looksLikeGoogleLink, GOOGLE_LINK_HELP, GOOGLE_LINK_INVALID_HE } from "@/lib/reviewRequests";
 import { monthlyPageOn } from "@/lib/monthlyFull";
 import { giftVouchersVisible, giftVouchersSelling, voucherRedeemNote, voucherOverUsed, VOUCHER_OVER_USED_HE, receiptMethodLabel, paidByVoucher, splitVoucherCodes } from "@/lib/giftVouchers";
@@ -8364,7 +8365,9 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         .fm-pulse{animation:fmPulse 1.6s ease-in-out infinite}
         @media (prefers-reduced-motion:reduce){.fm-in,.fm-grow,.fm-pulse{animation:none!important}}
         /* width:100%: the cards centre themselves with margin-inline:auto, which in a flex column stops them stretching. */
-        .today-stack>*{order:8;width:100%;box-sizing:border-box}
+        .today-stack>*{order:20;width:100%;box-sizing:border-box}
+        .home-money:empty{display:none}
+        .home-money>*+*{border-top:1px solid var(--line);margin-top:12px;padding-top:12px}
         /* Reusable premium primitives for the redesign */
         .glass-card{background:var(--surface);border:1px solid var(--line);border-radius:19px;box-shadow:0 1px 2px rgba(31,58,48,.05), 0 8px 20px rgba(31,58,48,.06);position:relative;overflow:hidden}
         /* .card-boxed, translucent variant: the petal-pink page under היום's
@@ -9517,10 +9520,10 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <MonthlyReportCard report={monthlyReportData} needsStatus={!settings?.business_tax_status} onChooseStatus={()=>openSettings("general")} accent={herAccent} businessName={settings?.business_name} toast={toast} onOpenIncome={()=>setActiveTab("tax")} fullHref={monthlyPageOn(settings)?"/dashboard/monthly":null}/>
  </div>)}
           {!tillOnly&&activeTab==="dashboard"&&(<div className="today-stack" style={{display:"flex",flexDirection:"column"}}>
-            {/* 2026-10-20 design pass: what she needs at 9am first. Cards keep their place in the source (and in every
-                test that reads it); the ORDER below is visual only: greeting, today's revenue, the next client, today's
-                appointments with "needs attention", then the question, setup, marketing and the rest. Children without
-                an order (fees, goals, marketing) take .today-stack>* below = 8. */}
+            {/* One fixed order (owner decision 2, 2026-12-15), written once in lib/homeOrder.ts: greeting, the first steps, the one
+                question, the next client, her day with "needs attention", the one money card, then setup, suggestions, shortcuts,
+                marketing and the rest. Cards keep their place in the source; the ORDER is visual only (CSS order). Children
+                without an order (fee questions) take .today-stack>* = HOME_ORDER.rest. */}
             {/* TARGET MOCKUP (design/target-today.html, handed over by the
                 user) is the literal spec for everything from here through
                 the appointment rows below - values copied from its CSS, not
@@ -9532,12 +9535,12 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                 var(--ink-3)/var(--ink-2) - those shared tokens stay neutral,
                 since tenant-facing pages read them too (Stage 2's rule);
                 this is a Kalmea-chrome-only green reserved for this screen. */}
- <div style={{order:1,display:"flex",alignItems:"center",justifyContent:"space-between",marginBottom:16,paddingInline:17}}>
+ <div style={{order:HOME_ORDER.greeting,display:"flex",alignItems:"center",justifyContent:"space-between",marginBottom:16,paddingInline:17}}>
  <b style={{fontFamily:"var(--font-frank),'Frank Ruhl Libre',serif",fontWeight:700,fontSize:21,color:"var(--ink)"}}>{now.getHours()<12?tr("בוקר טוב"):now.getHours()<17?tr("צהריים טובים"):now.getHours()<21?tr("ערב טוב"):tr("לילה טוב")}</b>
  <BrandImage width={30} height={30} aria-hidden alt="" src={FLOWER_256} style={{width:30,height:30,objectFit:"contain",display:"block"}}/>
  </div>
  {/* 3 צעדים לתור הראשון: first thing under the greeting for a new business, until it is done (lib/firstBooking.js). */}
- <FirstBookingCard view={fbView} steps={fbSteps} name={displayName(settings.therapist_name)} style={{order:1}}
+ <FirstBookingCard view={fbView} steps={fbSteps} name={displayName(settings.therapist_name)} style={{order:HOME_ORDER.start}}
               onAddServices={()=>openSettings("services","newService")}
               onImportClients={()=>openImportFor("clients")}
               onNewClient={()=>{setEditingClient(null);setNewClient(emptyClient);setShowClientModal(true);}}
@@ -9545,12 +9548,12 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
               onCopyLink={()=>copyPublicLink("book")}
               onClose={()=>setFbCelebrate(false)}/>
  {myDayOn&&<MyDayCard model={myDayModel} loading={deferred.leads==="loading"||deferred.history==="loading"} brandNew={historyReady&&deferred.leads==="ok"&&clients.length===0&&appointments.length===0&&leads.length===0} noHistory={historyReady&&appointments.length===0}
-              pc={pc} pcTint={pcTint} style={{order:1}}
+              pc={pc} pcTint={pcTint} style={{order:HOME_ORDER.day}}
               onRemind={handleSendConfirmation} onPay={handleOpenCashier} onNewAppt={openNewAppt} onOpen={handleApptClick}/>}
  {/* Two opt-in automations, offered once with the exact client message (lib/automationSuggest.js). "להפעיל" stores her own switch as true;
      "לא עכשיו" hides the question for good. Nothing turns on and nothing is sent without her tap. */}
  {/* Clarity pass (2026-12-02): suggestions wait until the 3 first steps are done, like the revenue card below. */}
- {fbView!=="active"&&<AutomationSuggestCard settings={settings} services={services} style={{order:1}}
+ {fbView!=="active"&&<AutomationSuggestCard settings={settings} services={services} style={{order:HOME_ORDER.suggest}}
               onEnable={async (key)=>{ const ok = await saveAutomationsKey(key, true); if (ok) toast(key==="waitlist_offers"?tr("הופעל: תורים שהתפנו יוצעו לרשימת ההמתנה"):tr("הופעל: תזכורת לטיפול הבא")); }}
               onDismiss={(key)=>{ const a=(settings.automations&&typeof settings.automations==="object")?settings.automations:{}; const cur=(a[SUGGEST_DISMISS_KEY]&&typeof a[SUGGEST_DISMISS_KEY]==="object")?a[SUGGEST_DISMISS_KEY]:{}; saveAutomationsKey(SUGGEST_DISMISS_KEY,{...cur,[key]:true}); }}/>}
             {/* REVENUE HERO - visual pass (2026-10), היום first. The number
@@ -9561,9 +9564,12 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                 className="serif"'s stack - Cormorant Garamond (first in that
                 stack) covers Latin digits itself, so a Hebrew-fallback alone
                 would not reliably reach Frank Ruhl for a number. */}
- {/* Not while the 3-step card is on, and not before today's first payment (UX pass 2026-11-08): a big ₪0 says nothing.
-     Order (UX pass): greeting, My Day, the freed-slot question, the next client, then this revenue line, then the rest. */}
- {fbView!=="active"&&todayTotals.count>0&&<div className="glass-card card-boxed" style={{order:3,padding:"16px 17px",marginBottom:12,maxWidth:1180,marginInline:"auto"}}>
+ {/* THE ONE MONEY CARD (owner decision 2, 2026-12-15): today's income, the monthly report, the month's goals and what Kalmea did
+     this month used to be 4 cards; now they are sections of one card, each showing exactly when it did before. The card hides
+     itself (.home-money:empty) when none of them has anything to say. */}
+ <section className="glass-card card-boxed home-money" data-testid="home-money" aria-label={tr("הכסף שלך")} style={{order:HOME_ORDER.money,padding:"16px 17px",marginBottom:12,maxWidth:1180,marginInline:"auto"}}>
+ {/* Not while the 3-step card is on, and not before today's first payment (UX pass 2026-11-08): a big ₪0 says nothing. */}
+ {fbView!=="active"&&todayTotals.count>0&&<div data-testid="home-money-today">
  <p style={{fontSize:12.5,color:"var(--brand-muted)"}}>{tr("הכנסות היום")}</p>
  <p style={{fontFamily:"var(--font-frank),'Frank Ruhl Libre',serif",fontWeight:900,fontSize:38,letterSpacing:"-0.02em",color:"var(--ink)",lineHeight:1.05,marginTop:1}}>₪{todayTotals.total.toLocaleString()}</p>
               {todayTotals.byMethod.length>0&&(
@@ -9573,36 +9579,36 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </p>
               )}
  </div>}
+ {fbView!=="active"&&<MonthlyReportCard embedded report={monthlyReportData} needsStatus={!settings?.business_tax_status} onChooseStatus={()=>openSettings("general")} accent={herAccent} businessName={settings?.business_name} toast={toast} onOpenIncome={()=>setActiveTab("tax")} fullHref={monthlyPageOn(settings)?"/dashboard/monthly":null}/>}
+ <GoalsCard embedded goals={resolveGoals(settings?.automations)} revenue={monthTotals.total} bookings={thisMonthAppts.filter(a=>a.confirmation_status!=="cancelled").length} hasActivity={monthTotals.total>0||thisMonthAppts.length>0} now={now} accent={pc} onSetGoals={()=>{setSettingsGroup("business");openSettings();}}/>
+ <MonthValueCard embedded appointments={appointments} receipts={liveRcpts} clients={clients} ready={historyReady}/>
+ </section>
  {/* What the WhatsApp bot did this month (app/BotResultsCard.jsx): only with her number connected and the bot on; the card itself
      stays hidden with no reply yet this month. Real counts only, no guessed bookings. */}
- {fbView!=="active"&&!!(settings.green_api_instance&&String(settings.green_api_instance).trim())&&(settings.bot_active===true||settings.bot_active==="true")&&<BotResultsCard style={{order:3}} onOpenQueue={()=>setShowWaQueue(true)}/>}
+ {fbView!=="active"&&!!(settings.green_api_instance&&String(settings.green_api_instance).trim())&&(settings.bot_active===true||settings.bot_active==="true")&&<BotResultsCard style={{order:HOME_ORDER.shortcuts}} onOpenQueue={()=>setShowWaQueue(true)}/>}
  <FeeQuestions variant="home" pc={pc} pcTint={pcTint} toast={toast} onCharged={feeCharged}/>
  <IntakeQueueSync onQueued={refreshWaQueue}/>
  {/* One tap to leads and to her booking page (app/HomeShortcuts.jsx), under the same switches as the navigation. While the 3-step
      card is on, that card already has the booking link. */}
- <HomeShortcuts style={{order:3}}
+ <HomeShortcuts style={{order:HOME_ORDER.shortcuts}}
    showLeads={viewAllowsTab(settings,"leads")&&isTabVisible(settings,"leads")} newLeads={newLeadsCount} onOpenLeads={()=>setActiveTab("leads")}
    showBooking={!!settings?.tenant_id&&fbView!=="active"}
    pageUrl={mySlug?`/${encodeURIComponent(mySlug)}`:`/book?t=${encodeURIComponent(settings?.tenant_id||"")}`}
    onCopyBooking={()=>copyPublicLink("book")}/>
- {fbView!=="active"&&<button type="button" onClick={()=>{if(guardWrite())return;setPhotoPost({clientName:""});}} data-testid="photo-to-post-open" className="glass-card card-boxed" style={{order:3,display:"flex",alignItems:"center",gap:12,width:"100%",maxWidth:1180,marginInline:"auto",marginBottom:12,padding:"14px 17px",textAlign:"right",cursor:"pointer",fontFamily:"inherit",border:"1px solid var(--line)"}}>
+ {fbView!=="active"&&<button type="button" onClick={()=>{if(guardWrite())return;setPhotoPost({clientName:""});}} data-testid="photo-to-post-open" className="glass-card card-boxed" style={{order:HOME_ORDER.shortcuts,display:"flex",alignItems:"center",gap:12,width:"100%",maxWidth:1180,marginInline:"auto",marginBottom:12,padding:"14px 17px",textAlign:"right",cursor:"pointer",fontFamily:"inherit",border:"1px solid var(--line)"}}>
  <span aria-hidden style={{width:40,height:40,borderRadius:"50%",background:"var(--ink)",color:"var(--surface)",display:"flex",alignItems:"center",justifyContent:"center",flex:"none"}}><Icon name="camera" size={18}/></span>
  <span style={{flex:1}}>
  <span style={{display:"block",fontSize:"var(--t-md)",fontWeight:700,color:"var(--ink)"}}>{tr("צילום אחרי טיפול")}</span>
  <span style={{display:"block",fontSize:12.5,color:"var(--brand-muted)",marginTop:2}}>{tr("תמונה אחת ← פוסט וסטורי. כמה תמונות וסרטונים ← רילס")}</span>
  </span>
  </button>}
- <UpgradesEntry variant="home" style={{order:3}}/>
- <GoalsCard goals={resolveGoals(settings?.automations)} revenue={monthTotals.total} bookings={thisMonthAppts.filter(a=>a.confirmation_status!=="cancelled").length} hasActivity={monthTotals.total>0||thisMonthAppts.length>0} now={now} accent={pc} onSetGoals={()=>{setSettingsGroup("business");openSettings();}}/>
- {/* order 5: right after today's appointments and "needs attention" (.today-stack). */}
- {fbView!=="active"&&<MonthlyReportCard report={monthlyReportData} needsStatus={!settings?.business_tax_status} onChooseStatus={()=>openSettings("general")} accent={herAccent} businessName={settings?.business_name} toast={toast} onOpenIncome={()=>setActiveTab("tax")} fullHref={monthlyPageOn(settings)?"/dashboard/monthly":null} style={{order:5}}/>}
- <MonthValueCard appointments={appointments} receipts={liveRcpts} clients={clients} ready={historyReady} style={{order:5}}/>
+ <UpgradesEntry variant="home" style={{order:HOME_ORDER.rest}}/>
  {fbView!=="active"&&<MarketingToday settings={settings} appointments={appointments} clients={clients} services={activeServices} today={today} historyReady={historyReady}
             coldCount={coldClients.length} winbackDays={winbackDays}
             pageUrl={settings?.tenant_id?withSource(`${(typeof window!=="undefined"&&window.location.origin)||APP_URL}${mySlug?`/${encodeURIComponent(mySlug)}`:`/book?t=${settings.tenant_id}`}`,"post"):""}
             pc={pc} pcTint={pcTint} toast={toast}
             onOpenWinback={()=>setShowLapsed(true)}
-            onOpenContent={()=>{setActiveTab("campaigns");setAiPostsView("studio");}}/>}
+            onOpenContent={()=>{setActiveTab("campaigns");setAiPostsView("studio");}} style={{order:HOME_ORDER.marketing}}/>}
             {/* THE ONE QUESTION - at most one, above everything. Today's only
                 kind: a cancellation opened a slot; offer it over WhatsApp?
                 The footer is the yes-rate, measured from day one. */}
@@ -9618,7 +9624,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                 ? `חזרת מהפסקה · לשלוח הודעת "חזרנו לפעילות" בוואטסאפ ללקוחות שלא הספיקו לחזור?`
                 : `התפנה תור, יום ${dayName} ${hhmm}${p.service?`, ${p.service}`:""}. להציע אותו בוואטסאפ ללקוחות מתאימות?`;
               return (
- <div className="glass-card card-boxed card-boxed-rose" style={{order:2,position:"relative",overflow:"hidden",padding:"16px 17px",marginBottom:12,maxWidth:1180,marginInline:"auto",border:"1px solid rgba(233,169,161,.65)"}}>
+ <div className="glass-card card-boxed card-boxed-rose" style={{order:HOME_ORDER.question,position:"relative",overflow:"hidden",padding:"16px 17px",marginBottom:12,maxWidth:1180,marginInline:"auto",border:"1px solid rgba(233,169,161,.65)"}}>
                   {/* Ad-aligned pass: the new question line-icon is this
                       card's real header mark now, in place of the old faint
                       13%-opacity corner flower - large enough to actually
@@ -9646,7 +9652,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                 this screen (today's appointments, needs-attention) already
                 carries an empty day fine on its own. */}
             {!fbShowing&&historyReady&&deferred.leads==="ok"&&clients.length===0&&appointments.length===0&&leads.length===0&&services.length===0&&(
-              <div style={{order:3}}><EmptyState icon="home" moment accent={pc} accentTint={pcTint}
+              <div style={{order:HOME_ORDER.start}}><EmptyState icon="home" moment accent={pc} accentTint={pcTint}
                 title={<><span className="brand-rose-word">{tr("ברוכה הבאה")}</span>{displayName(settings.therapist_name)?", "+displayName(settings.therapist_name):""}</>}
                 body={tr("המסך הזה יתמלא מעצמו ברגע שיהיה מה להראות. הדבר הראשון שכדאי לעשות הוא להוסיף את הטיפולים והמחירים. בלעדיהם אי אפשר לקבוע תור ועמוד ההזמנות שלך ריק.")}
                 actions={[
@@ -9656,7 +9662,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                 ]}/></div>
             )}
             {!fbShowing&&historyReady&&deferred.leads==="ok"&&clients.length===0&&appointments.length===0&&leads.length===0&&services.length>0&&(
-              <div style={{order:3}}><EmptyState icon="home" moment accent={pc} accentTint={pcTint}
+              <div style={{order:HOME_ORDER.start}}><EmptyState icon="home" moment accent={pc} accentTint={pcTint}
                 title={<><span className="brand-rose-word">{tr("ברוכה הבאה")}</span>{displayName(settings.therapist_name)?", "+displayName(settings.therapist_name):""}</>}
                 body={tr("ההגדרות מוכנות. הדבר הראשון שכדאי לעשות עכשיו הוא להביא את הלקוחה הראשונה שלך: הוסיפי אותה ידנית, או שלחי לה את קישור ההזמנות שלך.")}
                 actions={[
@@ -9706,7 +9712,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                     Once every item is done it disappears from here and lives compactly
                     inside Settings (+ the always-on header ☑ button / modal). */}
                 {setupOnToday && (
- <div className="glass-card card-boxed card-boxed-accent" style={{order:7,maxWidth:1180,margin:"0 auto 12px",padding:"16px 17px",borderInlineStart:`3px solid ${pc}`}}>
+ <div className="glass-card card-boxed card-boxed-accent" style={{order:HOME_ORDER.setup,maxWidth:1180,margin:"0 auto 12px",padding:"16px 17px",borderInlineStart:`3px solid ${pc}`}}>
  <div style={{display:"flex",alignItems:"center",justifyContent:"space-between",marginBottom:14,flexWrap:"wrap",gap:6}}>
  <h3 className="serif" style={{fontSize:"var(--t-lg)",fontWeight:600,color:"var(--ink)",letterSpacing:"-0.01em"}}>{tr("הגדרת המערכת")}</h3>
  <span style={{fontSize:"var(--t-xs)",color:pcDeep,fontWeight:700}}>{setupDone}/{setupTotal}</span>
@@ -9721,7 +9727,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                   if(!brief) return null;
                   const {appt,client,minutesUntil,lastVisit,allergies,note,isNew}=brief;
                   return(
- <div className="glass-card card-boxed card-boxed-accent" style={{order:2,maxWidth:1180,margin:"0 auto 12px",padding:"16px 20px",borderInlineStart:"4px solid var(--pc)"}}>
+ <div className="glass-card card-boxed card-boxed-accent" style={{order:HOME_ORDER.nextClient,maxWidth:1180,margin:"0 auto 12px",padding:"16px 20px",borderInlineStart:"4px solid var(--pc)"}}>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",fontWeight:600,margin:"0 0 2px"}}>{untilHe(minutesUntil)}</p>
  <p className="serif" style={{fontSize:"var(--t-xl)",fontWeight:600,color:"var(--ink)",margin:"0 0 8px"}}>{appt.name}{appt.service?" · "+appt.service:""}</p>
  <div style={{display:"flex",flexDirection:"column",gap:4}}>
@@ -9744,7 +9750,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                   if(myDayOn||!(now.getHours()>=17||allEnded)) return null;
                   const {items,allClear}=buildClosingList({appointments:clientAppts,receipts:liveRcpts,now,endMinute});
                   return(
- <div className="glass-card card-boxed" style={{order:9,maxWidth:1180,margin:"0 auto 12px",padding:"16px 20px"}}>
+ <div className="glass-card card-boxed" style={{order:HOME_ORDER.day,maxWidth:1180,margin:"0 auto 12px",padding:"16px 20px"}}>
  <p className="serif" style={{fontSize:"var(--t-xl)",fontWeight:600,color:"var(--ink)",margin:"0 0 8px"}}>{tr("לפני שהולכים הביתה")}</p>
                       {allClear?(
  <p style={{fontSize:"var(--t-md)",color:"var(--ink-2)",margin:0}}>{ALL_CLEAR_HE}</p>
@@ -9763,7 +9769,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                 })()}
 
                 {/* ── TIER 1b: FOCAL — Today (primary) + Needs attention ── */}
- <div style={{order:4,maxWidth:1180,margin:"0 auto",display:"flex",gap:12,flexWrap:"wrap",alignItems:"flex-start"}}>
+ <div style={{order:HOME_ORDER.day,maxWidth:1180,margin:"0 auto",display:"flex",gap:12,flexWrap:"wrap",alignItems:"flex-start"}}>
 
  {/* TODAY — the focal point: widest, most prominent */}
  {!myDayOn&&<div className="fm-in glass-card card-boxed" style={{padding:"16px 17px",flex:"2 1 380px",minWidth:0}}>

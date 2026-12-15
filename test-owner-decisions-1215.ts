@@ -3,6 +3,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { screenFromSearch } from './lib/screenLink.ts';
+import { HOME_ORDER } from './lib/homeOrder.ts';
 
 const app = readFileSync('app/beautyos.jsx', 'utf8');
 let n = 0;
@@ -29,6 +30,24 @@ ok('1. old addresses to removed groups still open the right place', () => {
   assert.equal(screenFromSearch('?tab=settings&section=connections').section, 'payments');
   assert.equal(screenFromSearch('?tab=settings&section=advanced').section, 'account');
   assert.equal(screenFromSearch('?tab=settings&section=account').section, 'account');
+});
+
+// ── 2. Home: one fixed order, one money card ──
+ok('2. the home order is written once and runs question, next client, day, money, then the rest', () => {
+  const o = HOME_ORDER;
+  assert.ok(o.greeting < o.start && o.start < o.question && o.question < o.nextClient && o.nextClient < o.day && o.day < o.money);
+  assert.ok(o.money < o.setup && o.setup < o.suggest && o.suggest < o.shortcuts && o.shortcuts < o.marketing && o.marketing < o.rest);
+  const home = app.slice(app.indexOf('{!tillOnly&&activeTab==="dashboard"&&(<div className="today-stack"'), app.indexOf('{activeTab==="insights"&&!historyReady'));
+  assert.doesNotMatch(home, /order:\d/, 'no card on the full home screen picks a number of its own');
+});
+ok('2. the four money cards are sections of one card', () => {
+  const i = app.indexOf('data-testid="home-money"');
+  const card = app.slice(i, app.indexOf('</section>', i));
+  for (const part of ['data-testid="home-money-today"', '<MonthlyReportCard embedded ', '<GoalsCard embedded ', '<MonthValueCard embedded ']) assert.ok(card.includes(part), part);
+  assert.equal(app.split('<GoalsCard ').length - 1, 1);
+  assert.equal(app.split('<MonthValueCard ').length - 1, 1);
+  assert.match(app, /\.home-money:empty\{display:none\}/);
+  for (const f of ['app/GoalsCard.jsx', 'app/MonthValueCard.jsx', 'app/MonthlyReportCard.jsx']) assert.match(readFileSync(f, 'utf8'), /embedded = false/);
 });
 
 console.log(`test-owner-decisions-1215: ${n} passed`);

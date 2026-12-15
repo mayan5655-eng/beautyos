@@ -38,7 +38,7 @@ ok('setup checklist: five core steps decide Today; the three extras sit under "�
 });
 
 ok('Today: revenue only after the first payment of the day, after the question and the next client', () => {
-  assert.match(app, /\{fbView!=="active"&&todayTotals\.count>0&&<div className="glass-card card-boxed" style=\{\{order:3,/);
+  assert.match(app, /\{fbView!=="active"&&todayTotals\.count>0&&<div data-testid="home-money-today">/);
 });
 
 ok('till: titled "תשלום חדש", her most-used method, one-tap service chips, extras behind one line', () => {

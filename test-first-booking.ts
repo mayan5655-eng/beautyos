@@ -73,7 +73,7 @@ ok('not two checklists: the 8-step card is on Today only when the 3-step card is
   assert.equal(showSetupOnToday('hidden', 8, 8), false, 'a finished checklist leaves Today, as before');
   const a = rd('app/beautyos.jsx');
   assert.match(a, /const setupOnToday = fbView !== "pending" && showSetupOnToday\(fbView, setupDone, setupTotal\);/);
-  assert.match(a, /\{setupOnToday && \(\n <div className="glass-card card-boxed card-boxed-accent" style=\{\{order:7/);
+  assert.match(a, /\{setupOnToday && \(\n <div className="glass-card card-boxed card-boxed-accent" style=\{\{order:HOME_ORDER\.setup/);
   assert.doesNotMatch(a, /\{setupDone < setupTotal && \(/, 'the dashboard checklist no longer decides on its own');
   // neither card is decided before the whole history and this phone's record are in (no flash of the wrong one)
   assert.match(a, /\(!settings\?\.tenant_id \|\| firstLocal === null \|\| !historyReady\) \? "pending"/);

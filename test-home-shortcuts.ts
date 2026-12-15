@@ -16,7 +16,7 @@ ok('on the full home screen, once, beside the other cards (not in the till-only 
   assert.equal(app.split('<HomeShortcuts ').length - 1, 1);
   const home = app.indexOf('{!tillOnly&&activeTab==="dashboard"&&(<div className="today-stack"');
   assert.ok(home > 0 && start > home && start < app.indexOf('data-testid="photo-to-post-open"'));
-  assert.match(use, /style=\{\{order:3\}\}/);
+  assert.match(use, /style=\{\{order:HOME_ORDER\.shortcuts\}\}/);
 });
 
 ok('leads: one tap to the leads tab, only when the navigation would offer it', () => {

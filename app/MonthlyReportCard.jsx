@@ -56,7 +56,8 @@ async function renderReportImage(report, { accent, businessName }) {
   return await new Promise((resolve) => canvas.toBlob((b) => resolve(b), 'image/png'));
 }
 
-export default function MonthlyReportCard({ report, accent, businessName, toast, onOpenIncome, needsStatus = false, onChooseStatus, variant = 'home', style, fullHref = null }) {
+// embedded: a section inside the home screen's one money card (owner decision 2, 2026-12-15), without a card of its own.
+export default function MonthlyReportCard({ report, accent, businessName, toast, onOpenIncome, needsStatus = false, onChooseStatus, variant = 'home', style, fullHref = null, embedded = false }) {
   const [blob, setBlob] = useState(null);
   const sentences = report?.sentences || [];
   const key = sentences.join('|') + '|' + (accent || '') + '|' + (businessName || '');
@@ -78,12 +79,14 @@ export default function MonthlyReportCard({ report, accent, businessName, toast,
   if (!report) return null;
   const accentText = readableAccentText(accent || DEFAULT_ACCENT);
   const shell = { padding: '14px 17px', marginBottom: variant === 'home' ? 12 : 0, maxWidth: 1180, marginInline: 'auto', width: '100%', boxSizing: 'border-box', position: 'relative', overflow: 'hidden', ...style };
+  const shellClass = embedded ? undefined : 'glass-card card-boxed';
+  const shellStyle = embedded ? { position: 'relative', ...style } : shell;
 
   // No registration chosen yet: the income screen asks instead of guessing, and so does this.
   if (needsStatus) {
     return (
-      <section className="glass-card card-boxed" data-testid="monthly-report" data-state="needs-status" aria-label={tr("הדוח החודשי")} style={shell}>
-        <span data-testid="monthly-report-stripe" aria-hidden style={{ position: 'absolute', insetBlock: 0, insetInlineStart: 0, width: 5, background: accent || DEFAULT_ACCENT }} />
+      <section className={shellClass} data-testid="monthly-report" data-state="needs-status" aria-label={tr("הדוח החודשי")} style={shellStyle}>
+        {!embedded && <span data-testid="monthly-report-stripe" aria-hidden style={{ position: 'absolute', insetBlock: 0, insetInlineStart: 0, width: 5, background: accent || DEFAULT_ACCENT }} />}
         <p style={{ fontFamily: SERIF, fontWeight: 700, fontSize: 17, color: 'var(--ink)', margin: '0 0 6px' }}>{tr("הדוח החודשי שלי ·")} {report.monthName}</p>
         <p style={{ fontSize: 'var(--t-sm)', color: 'var(--ink-2)', lineHeight: 1.6, margin: 0 }}>
           {tr("כדי לחשב את הדוח צריך לדעת איזה סוג עוסקת את: פטור, מורשה או חברה. עוד לא בחרת, ואנחנו לא מנחשים.")}
@@ -100,8 +103,8 @@ export default function MonthlyReportCard({ report, accent, businessName, toast,
 
   if (!report.hasData) {
     return (
-      <section className="glass-card card-boxed" data-testid="monthly-report" data-state="empty" aria-label={tr("הדוח החודשי")} style={shell}>
-        <span data-testid="monthly-report-stripe" aria-hidden style={{ position: 'absolute', insetBlock: 0, insetInlineStart: 0, width: 5, background: accent || DEFAULT_ACCENT }} />
+      <section className={shellClass} data-testid="monthly-report" data-state="empty" aria-label={tr("הדוח החודשי")} style={shellStyle}>
+        {!embedded && <span data-testid="monthly-report-stripe" aria-hidden style={{ position: 'absolute', insetBlock: 0, insetInlineStart: 0, width: 5, background: accent || DEFAULT_ACCENT }} />}
         <p style={{ fontFamily: SERIF, fontWeight: 700, fontSize: 17, color: 'var(--ink)', margin: '0 0 6px' }}>{tr("הדוח החודשי שלי ·")} {report.monthName}</p>
         <p data-testid="monthly-report-empty" style={{ fontSize: 'var(--t-sm)', color: 'var(--ink-2)', lineHeight: 1.6, margin: 0 }}>
           {tr("עוד אין נתונים לחודש הזה. ברגע שתרשמי את התשלום הראשון, כאן יחכה לך סיכום קצר של החודש.")}
@@ -121,8 +124,8 @@ export default function MonthlyReportCard({ report, accent, businessName, toast,
   };
 
   return (
-    <section className="glass-card card-boxed" data-testid="monthly-report" data-state="data" aria-label={tr("הדוח החודשי")} style={shell}>
-        <span data-testid="monthly-report-stripe" aria-hidden style={{ position: 'absolute', insetBlock: 0, insetInlineStart: 0, width: 5, background: accent || DEFAULT_ACCENT }} />
+    <section className={shellClass} data-testid="monthly-report" data-state="data" aria-label={tr("הדוח החודשי")} style={shellStyle}>
+        {!embedded && <span data-testid="monthly-report-stripe" aria-hidden style={{ position: 'absolute', insetBlock: 0, insetInlineStart: 0, width: 5, background: accent || DEFAULT_ACCENT }} />}
       <p style={{ fontFamily: SERIF, fontWeight: 700, fontSize: 17, color: 'var(--ink)', margin: '0 0 2px' }}>{tr("הדוח החודשי שלי ·")} {report.monthName}</p>
       <p data-testid="monthly-report-income" style={{ fontFamily: SERIF, fontWeight: 900, fontSize: 38, letterSpacing: '-0.02em', color: accentText, lineHeight: 1.05, margin: '4px 0 0' }}>{nis(report.income)}</p>
       <p style={{ fontSize: 12.5, color: 'var(--brand-muted)', margin: '2px 0 8px' }}>{report.netOfVat ? tr("הכנסות החודש, לפני מע\"מ") : tr("הכנסות החודש")}</p>

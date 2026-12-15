@@ -60,14 +60,13 @@ ok('agenda card: calm surface with a status stripe, one main action, the rest be
   assert.match(app, /const \[apptMenuId, setApptMenuId\] = useState\(null\);/);
 });
 
-ok('היום order: today and "needs attention" right after the revenue line; the rest after', () => {
+ok('היום order: one fixed order from lib/homeOrder.ts (owner decision 2, 2026-12-15)', () => {
   assert.match(app, /activeTab==="dashboard"&&\(<div className="today-stack" style=\{\{display:"flex",flexDirection:"column"\}\}>/);
-  assert.match(app, /\.today-stack>\*\{order:8;width:100%;box-sizing:border-box\}/);
-  const order = (re: RegExp) => Number((app.match(re) || [])[1]);
-  assert.equal(order(/className="glass-card card-boxed" style=\{\{order:(\d+),padding:"16px 17px",marginBottom:12/), 3, 'revenue after the question and the next client (UX pass 2026-11-08)');
-  assert.equal(order(/<div style=\{\{order:(\d+),maxWidth:1180,margin:"0 auto",display:"flex",gap:12/), 4);
-  assert.equal(order(/card-boxed-rose" style=\{\{order:(\d+),/), 2, 'the freed-slot question right under My Day (UX pass 2026-11-08)');
-  assert.match(app, /<MonthValueCard [^>]*style=\{\{order:5\}\}/);
+  assert.match(app, /\.today-stack>\*\{order:20;width:100%;box-sizing:border-box\}/);
+  const slot = (re: RegExp) => (app.match(re) || [])[1];
+  assert.equal(slot(/<div style=\{\{order:HOME_ORDER\.(\w+),maxWidth:1180,margin:"0 auto",display:"flex",gap:12/), 'day');
+  assert.equal(slot(/card-boxed-rose" style=\{\{order:HOME_ORDER\.(\w+),/), 'question');
+  assert.match(app, /data-testid="home-money" [^>]*style=\{\{order:HOME_ORDER\.money,/);
 });
 
 ok('Content tab: one heading, not three', () => {
