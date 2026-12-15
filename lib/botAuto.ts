@@ -52,13 +52,17 @@ const SENSITIVE_AR = [
   'الغاء', 'الغي', 'بلغي', 'تاجيل', 'اجل الموعد', 'تغيير الموعد', 'اغير الموعد', 'غير الموعد', 'نقل الموعد',
 ];
 
+// And in English, for businesses that chose English. Whole words (or a word's start), case-insensitive: "pain" must not match "paint".
+const SENSITIVE_EN = /\b(?:pregnan\w*|breastfeed\w*|nursing|medication\w*|medicine\w*|roaccutane|accutane|isotretinoin|antibiotic\w*|steroid\w*|allerg\w*|sensitiv\w*|pain(?:s|ful)?|hurts?|burn\w*|stings?|stinging|rash\w*|itch\w*|swell\w*|swollen|redness|infect\w*|bleed\w*|reaction\w*|cancer|chemo\w*|diabet\w*|doctor|complain\w*|disappointed|unhappy|refund\w*|compensat\w*|lawyer|cancel\w*|reschedul\w*|postpone\w*|change\s+(?:my|the)\s+appointment|move\s+(?:my|the)\s+appointment)\b/i;
+
 const normAr = (t: string) => t.replace(/[\u064B-\u065F\u0670\u0640]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي');
 
 export function sensitiveMessage(text: string | null | undefined): boolean {
   const t = String(text || '').replace(/[֑-ׇ]/g, '');
   if (SENSITIVE.some((w) => t.includes(w))) return true;
   const a = normAr(t);
-  return SENSITIVE_AR.some((w) => a.includes(w));
+  if (SENSITIVE_AR.some((w) => a.includes(w))) return true;
+  return SENSITIVE_EN.test(t);
 }
 
 /**

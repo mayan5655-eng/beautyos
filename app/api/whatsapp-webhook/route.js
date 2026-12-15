@@ -30,6 +30,7 @@ import { hit } from "@/lib/rateLimit";
 import { isAuthorizedWebhook, webhookUnauthorized } from "../../../lib/webhookAuth";
 import { optOutFields, isOptOutReply, optOutAckText } from "../../../lib/marketingConsent";
 import { phoneVariants } from "../../../lib/clientData";
+import { langOfSettings } from "@/lib/i18n/core";
 import { mapGreenApiDeliveryStatus } from "../../../lib/greenApi/deliveryStatus.ts";
 import { readBotAddonRow } from "@/lib/botAccess";
 import { botAddonExpired, israelDate } from "@/lib/botAddon";
@@ -207,7 +208,10 @@ async function recordOptOut(tenantId, senderChatId, senderName, ack, text = "") 
     const { error: leadErr } = await supabase.from("leads").update(optOutFields()).eq("tenant_id", tenantId).in("phone", variants);
     if (leadErr && !/marketing_opted_out_at|schema cache|does not exist/i.test(leadErr.message || "")) console.error("[whatsapp-webhook] lead opt-out not recorded:", leadErr.message);
     if (ack && ((cards || []).length === 0 || fresh.length > 0)) {
-      await sendWhatsApp(senderToPhone(senderChatId), optOutAckText(text), { name: senderName || "לקוחה", type: "marketing_optout_ack", tenantId });
+      // The business's language (settings.branding.language): an English business answers "stop" in English. Best effort: Hebrew if unread.
+      let lang = "he";
+      try { const { data: st } = await supabase.from("settings").select("branding").eq("tenant_id", tenantId).maybeSingle(); lang = langOfSettings(st); } catch { /* Hebrew */ }
+      await sendWhatsApp(senderToPhone(senderChatId), optOutAckText(text, lang), { name: senderName || "לקוחה", type: "marketing_optout_ack", tenantId });
     }
   } catch (e) { console.error("[whatsapp-webhook] opt-out failed:", e?.message); }
 }
