@@ -269,7 +269,7 @@ export default function PrivacyDoc({ lang = "he" }: { lang?: Lang }) {
         >
           <He l={lang}>
             <strong>בעלת עסק</strong> יכולה לבקש מחיקה מלאה של החשבון וכל הנתונים —
-            שלחי בקשה מהאימייל שאיתו נרשמת אל <Email /> עם הנושא &quot;מחיקת
+            שלחי בקשה מהאימייל שאיתו נרשמת אל <Email />{" "}עם הנושא &quot;מחיקת
             חשבון&quot;. המחיקה תבוצע ותאושר בחזרה תוך 30 יום.
           </He>
           <He l={lang}>
@@ -280,7 +280,7 @@ export default function PrivacyDoc({ lang = "he" }: { lang?: Lang }) {
           </He>
           <En l={lang}>
             A business owner can request full deletion of the account and all its
-            data — email <Email /> from your registration address with the subject
+            data — email <Email />{" "}from your registration address with the subject
             &quot;Account deletion&quot;. Deletion is completed and confirmed within
             30 days. A client of a business (including anyone who submitted a
             Facebook lead form) can contact the business directly, or us at{" "}
@@ -289,7 +289,7 @@ export default function PrivacyDoc({ lang = "he" }: { lang?: Lang }) {
             the record.
           </En>
           <Ar l={lang}>
-            <strong>صاحبة المصلحة</strong> يمكنها طلب حذف كامل للحساب ولجميع البيانات: أرسلي طلبًا من البريد الإلكتروني الذي سجّلتِ به إلى <Email /> بعنوان &quot;حذف الحساب&quot;. يُنفَّذ الحذف ويُؤكَّد لكِ خلال 30 يومًا.
+            <strong>صاحبة المصلحة</strong> يمكنها طلب حذف كامل للحساب ولجميع البيانات: أرسلي طلبًا من البريد الإلكتروني الذي سجّلتِ به إلى <Email />{" "}بعنوان &quot;حذف الحساب&quot;. يُنفَّذ الحذف ويُؤكَّد لكِ خلال 30 يومًا.
           </Ar>
           <Ar l={lang}>
             <strong>زبونة لدى مصلحة</strong> (بما في ذلك من تركت تفاصيلها في نموذج استفسارات في فيسبوك) يمكنها التوجّه مباشرة إلى المصلحة التي عولجت فيها، أو إلينا عبر <Email />، وسنحذف تفاصيلها من النظام خلال 30 يومًا. يُرجى ذكر اسم المصلحة ورقم الهاتف الذي سُجّلتم به، لكي نتمكّن من العثور على السجلّ.
@@ -305,7 +305,7 @@ export default function PrivacyDoc({ lang = "he" }: { lang?: Lang }) {
           </He>
           <En l={lang}>
             You have the right to access, correct, or request deletion of your data,
-            under the Privacy Protection Law, 5741-1981. Contact: <Email /> or on WhatsApp <SupportWhatsApp l={lang} />. If you did
+            under the Privacy Protection Law, 5741-1981. Contact: <Email /> or <SupportWhatsApp l={lang} />. If you did
             not get an answer, or you believe your data was not handled lawfully, you
             may file a complaint with the Privacy Protection Authority at Israel&apos;s
             Ministry of Justice.
