@@ -214,4 +214,29 @@ ok('9. no personal-message block and no cold block; the other three lists stay, 
   assert.match(app, /onOpenWinback=\{\(\)=>setShowLapsed\(true\)\}/, 'the win-back list stays');
 });
 
+// ── 10. Payment form: client, treatments, credits, method, extras ──
+const cashierSheet = () => {
+  const a = app.indexOf('title="תשלום חדש"');
+  return app.slice(a, app.indexOf('</Sheet>', a));
+};
+ok('10. the payment form reads top to bottom: client, treatments, credits, method, extras', () => {
+  const s = cashierSheet();
+  const at = (re: RegExp, what: string) => { const m = re.exec(s); assert.ok(m, what); return m!.index; };
+  const order = [
+    at(/placeholder="חיפוש לקוחה\.\.\."/, 'client'),
+    at(/data-testid="cashier-service-chips"/, 'treatments'),
+    at(/data-testid="loyalty-till"/, 'loyalty'),
+    at(/\{cashierPackage&&\(/, 'package'),
+    at(/<MembershipTill /, 'membership'),
+    at(/<VoucherRedeemTill /, 'voucher'),
+    at(/>אמצעי תשלום<\/p>/, 'method'),
+    at(/\{splitOn&&\(/, 'split'),
+    at(/data-testid="cashier-extras"/, 'extras'),
+    at(/<GrowChargePanel /, 'the Grow link, after the discount is set'),
+    at(/onClick=\{handleSaveReceipt\}/, 'save'),
+  ];
+  assert.deepEqual([...order].sort((x, y) => x - y), order);
+  assert.match(s, /aria-expanded=\{cashierExtrasOpen\}/, 'extras stay collapsed behind one line');
+});
+
 console.log(`test-owner-decisions-1215: ${n} passed`);

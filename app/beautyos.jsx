@@ -12461,7 +12461,53 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  ):(
  <p data-testid="loyalty-till-progress" style={{fontSize:"var(--t-xs)",color:"var(--ink-2)",margin:"0 0 10px"}}>{tr("כרטיסיית נאמנות:")} {cashierLoyalty.filled} {tr("מתוך")} {cashierLoyalty.every}. {afterSaveLine(cashierLoyalty)}</p>
  ))}
- {/* Discount, tip and note: the exception, so behind one line that says what is set (UX pass 2026-11-08). */}
+ {/* Order (owner decision 10, 2026-12-15): client, treatments, credits (loyalty, package, membership, voucher), method, extras. */}
+            {cashierPackage&&(
+ <div style={{background:drawFromPackage?"var(--pc-tint)":"var(--surface-2)",border:`1px solid ${drawFromPackage?pc:"var(--line-2)"}`,borderRadius:"var(--r-sm)",padding:"11px 12px",marginBottom:10}}>
+ <div style={{display:"flex",alignItems:"center",justifyContent:"space-between",gap:8}}>
+ <div style={{minWidth:0}}>
+ <p style={{fontSize:"var(--t-sm)",fontWeight:700,color:"var(--ink)"}}>{tr("יש חבילה:")} {cashierPackage.service}</p>
+ <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)"}}>{tr("נותרו")} {Number(cashierPackage.total_sessions)-Number(cashierPackage.used_sessions)} {tr("מתוך")} {cashierPackage.total_sessions}</p>
+ </div>
+ <button onClick={()=>setDrawFromPackage(v=>!v)} style={{background:drawFromPackage?pcGrad:"var(--surface)",color:drawFromPackage?"var(--pc-contrast)":pcDeep,border:drawFromPackage?"none":"1px solid var(--line-2)",borderRadius:"var(--r-lg)",padding:"7px 14px",fontSize:"var(--t-sm)",fontWeight:700,cursor:"pointer",fontFamily:"inherit",whiteSpace:"nowrap"}}>{drawFromPackage?tr("✓ מנוכה"):tr("לחייב מהחבילה")}</button>
+ </div>
+                {drawFromPackage&&<p style={{fontSize:"var(--t-xs)",color:pcDeep,marginTop:6,lineHeight:1.5}}>{tr("טיפול אחד ינוכה מהחבילה עם רישום התשלום.")}</p>}
+ </div>
+            )}
+ {/* A client membership: "יש לה מנוי: נשארו 1 מתוך 2", one tap to cover a treatment with a credit (app/MembershipTill.jsx). */}
+ {!isDemoTenantId(settings?.tenant_id)&&cashierClient?.id&&(<MembershipTill clientId={String(cashierClient.id)} items={cashierItems} blocked={drawFromPackage&&!!cashierPackage} onChange={setMembershipAdj} pc={pc} pcGrad={pcGrad} pcDeep={pcDeep}/>)}
+ {giftVouchersVisible(settings)&&(<VoucherRedeemTill due={voucherDue} applied={voucherAdj} onApplied={setVoucherAdj} onCleared={()=>setVoucherAdj(null)} toast={toast} pc={pc} pcTint={pcTint} isDemo={isDemoTenantId(settings?.tenant_id)}/>)}
+ <div style={{display:"flex",alignItems:"center",justifyContent:"space-between",marginBottom:5}}>
+ <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",fontWeight:600}}>{tr("אמצעי תשלום")}</p>
+ {cashierTotal>0&&<button onClick={()=>setSplitOn(v=>!v)} style={{background:splitOn?pc:"var(--surface)",color:splitOn?"var(--surface)":pcDeep,border:`1px solid ${splitOn?pc:"var(--line-2)"}`,borderRadius:"var(--r-lg)",padding:"6px 12px",fontSize:"var(--t-sm)",fontWeight:700,cursor:"pointer",fontFamily:"inherit",minHeight:32}}>{splitOn?tr("✓ פיצול תשלום"):tr("פיצול תשלום")}</button>}
+ </div>
+ {!splitOn&&(
+ <div style={{display:"flex",gap:4,marginBottom:10,flexWrap:"wrap"}}>
+              {SELECTABLE_PAYMENT_METHODS.map(pm=>(
+ <button key={pm.key} onClick={()=>setPaymentMethod(pm.key)} style={{flex:"1 0 28%",minHeight:44,padding:"9px 4px",border:"1px solid",borderColor:paymentMethod===pm.key?pm.color:"var(--line)",borderRadius:"var(--r-sm)",background:paymentMethod===pm.key?pm.color:pcTint,color:paymentMethod===pm.key?"var(--surface)":"var(--ink-2)",fontSize:"var(--t-sm)",fontWeight:600,cursor:"pointer",fontFamily:"inherit"}}>{tr(pm.key)}</button>
+              ))}
+ </div>
+ )}
+ {/* Split: two lines. She types the first amount; the second is what is
+     left, so the two can only ever add up to the total. */}
+ {splitOn&&(
+ <div style={{background:"var(--surface-2)",border:"1px solid var(--line-2)",borderRadius:"var(--r-sm)",padding:"10px 12px",marginBottom:10,display:"flex",flexDirection:"column",gap:8}}>
+                {splitResolved.map((ln,i)=>(
+ <div key={i} style={{display:"flex",alignItems:"center",gap:8}}>
+ <select value={ln.method} onChange={e=>setSplitLines(prev=>{const n=[...prev];n[i]={...(n[i]||{}),method:e.target.value};return n;})} aria-label={tr("אמצעי תשלום {0}", [i+1])} style={{flex:1,minHeight:44,border:"1px solid var(--line)",borderRadius:"var(--r-sm)",padding:"0 10px",fontSize:"var(--t-md)",fontFamily:"inherit",outline:"none",background:"var(--surface)"}}>
+                      {SELECTABLE_PAYMENT_METHODS.map(pm=><option key={pm.key} value={pm.key}>{pm.key}</option>)}
+ </select>
+ {i===0
+   ? <input type="number" inputMode="decimal" min={0} max={cashierTotal} value={splitLines[0]?.amount||""} onChange={e=>setSplitLines(prev=>{const n=[...prev];n[0]={...(n[0]||{}),amount:e.target.value};return n;})} placeholder="0" aria-label={tr("סכום החלק הראשון")} style={{width:96,minHeight:44,border:"1px solid var(--line)",borderRadius:"var(--r-sm)",padding:"0 10px",fontSize:"var(--t-md)",fontFamily:"inherit",outline:"none",textAlign:"center",background:"var(--surface)"}}/>
+   : <span style={{width:96,minHeight:44,display:"inline-flex",alignItems:"center",justifyContent:"center",fontSize:"var(--t-md)",fontWeight:700,color:pcDeep,background:pcTint,borderRadius:"var(--r-sm)"}}>₪{ln.amount}</span>}
+ </div>
+                ))}
+ {splitResolved[0].method===splitResolved[1].method&&<p style={{fontSize:"var(--t-sm)",color:"var(--danger)",fontWeight:600}}>{tr("אותו אמצעי תשלום פעמיים, בחרי שניים שונים.")}</p>}
+ {(!(Number(splitLines[0]?.amount)>0)||Number(splitLines[0]?.amount)>=cashierTotal)&&<p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)"}}>{tr("כתבי כמה שולם ב")}{splitResolved[0].method}{tr("; השאר יירשם ב")}{splitResolved[1].method}.</p>}
+ </div>
+ )}
+ {/* Discount, tip and note: the exception, so behind one line that says what is set (UX pass 2026-11-08). After the method and
+     before a payment request or a Grow link goes out, so the amount sent already has the discount (owner decision 10). */}
  <button type="button" data-testid="cashier-extras" aria-expanded={cashierExtrasOpen} onClick={()=>setCashierExtrasOpen(v=>!v)} style={{display:"flex",alignItems:"center",justifyContent:"space-between",width:"100%",minHeight:44,background:"none",border:"none",borderTop:"1px solid var(--line)",padding:"4px 2px",marginBottom:8,cursor:"pointer",fontFamily:"inherit"}}>
  <span style={{fontSize:"var(--t-sm)",fontWeight:700,color:pcDeep}}>{tr("הנחה, טיפ והערה")}</span>
  <span style={{fontSize:"var(--t-sm)",color:"var(--ink-3)"}}>{cashierExtrasOpen?tr("סגירה"):[Number(cashierDiscount)>0?(cashierDiscountMode==="pct"?`הנחה ${cashierDiscount}%`:`הנחה ₪${cashierDiscount}`):"",Number(cashierTip)>0?`טיפ ₪${cashierTip}`:"",cashierNote.trim()?"הערה":""].filter(Boolean).join(" · ")||tr("לא חובה")}</span>
@@ -12485,50 +12531,6 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
  <textarea value={cashierNote} onChange={e=>setCashierNote(e.target.value)} placeholder={tr("הערה לתשלום")} aria-label={tr("הערה לתשלום")} rows={2} style={{width:"100%",border:"1px solid var(--line)",borderRadius:"var(--r-sm)",padding:"9px 12px",fontSize:"var(--t-xs)",fontFamily:"inherit",outline:"none",direction:uiDir(),background:pcTint,resize:"none",marginBottom:10}}/>
  </>)}
-            {cashierPackage&&(
- <div style={{background:drawFromPackage?"var(--pc-tint)":"var(--surface-2)",border:`1px solid ${drawFromPackage?pc:"var(--line-2)"}`,borderRadius:"var(--r-sm)",padding:"11px 12px",marginBottom:10}}>
- <div style={{display:"flex",alignItems:"center",justifyContent:"space-between",gap:8}}>
- <div style={{minWidth:0}}>
- <p style={{fontSize:"var(--t-sm)",fontWeight:700,color:"var(--ink)"}}>{tr("יש חבילה:")} {cashierPackage.service}</p>
- <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)"}}>{tr("נותרו")} {Number(cashierPackage.total_sessions)-Number(cashierPackage.used_sessions)} {tr("מתוך")} {cashierPackage.total_sessions}</p>
- </div>
- <button onClick={()=>setDrawFromPackage(v=>!v)} style={{background:drawFromPackage?pcGrad:"var(--surface)",color:drawFromPackage?"var(--pc-contrast)":pcDeep,border:drawFromPackage?"none":"1px solid var(--line-2)",borderRadius:"var(--r-lg)",padding:"7px 14px",fontSize:"var(--t-sm)",fontWeight:700,cursor:"pointer",fontFamily:"inherit",whiteSpace:"nowrap"}}>{drawFromPackage?tr("✓ מנוכה"):tr("לחייב מהחבילה")}</button>
- </div>
-                {drawFromPackage&&<p style={{fontSize:"var(--t-xs)",color:pcDeep,marginTop:6,lineHeight:1.5}}>{tr("טיפול אחד ינוכה מהחבילה עם רישום התשלום.")}</p>}
- </div>
-            )}
- {/* A client membership: "יש לה מנוי: נשארו 1 מתוך 2", one tap to cover a treatment with a credit (app/MembershipTill.jsx). */}
- {!isDemoTenantId(settings?.tenant_id)&&cashierClient?.id&&(<MembershipTill clientId={String(cashierClient.id)} items={cashierItems} blocked={drawFromPackage&&!!cashierPackage} onChange={setMembershipAdj} pc={pc} pcGrad={pcGrad} pcDeep={pcDeep}/>)}
- <div style={{display:"flex",alignItems:"center",justifyContent:"space-between",marginBottom:5}}>
- <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",fontWeight:600}}>{tr("אמצעי תשלום")}</p>
- {cashierTotal>0&&<button onClick={()=>setSplitOn(v=>!v)} style={{background:splitOn?pc:"var(--surface)",color:splitOn?"var(--surface)":pcDeep,border:`1px solid ${splitOn?pc:"var(--line-2)"}`,borderRadius:"var(--r-lg)",padding:"6px 12px",fontSize:"var(--t-sm)",fontWeight:700,cursor:"pointer",fontFamily:"inherit",minHeight:32}}>{splitOn?tr("✓ פיצול תשלום"):tr("פיצול תשלום")}</button>}
- </div>
- {!splitOn&&(
- <div style={{display:"flex",gap:4,marginBottom:10,flexWrap:"wrap"}}>
-              {SELECTABLE_PAYMENT_METHODS.map(pm=>(
- <button key={pm.key} onClick={()=>setPaymentMethod(pm.key)} style={{flex:"1 0 28%",minHeight:44,padding:"9px 4px",border:"1px solid",borderColor:paymentMethod===pm.key?pm.color:"var(--line)",borderRadius:"var(--r-sm)",background:paymentMethod===pm.key?pm.color:pcTint,color:paymentMethod===pm.key?"var(--surface)":"var(--ink-2)",fontSize:"var(--t-sm)",fontWeight:600,cursor:"pointer",fontFamily:"inherit"}}>{tr(pm.key)}</button>
-              ))}
- </div>
- )}
- {giftVouchersVisible(settings)&&(<VoucherRedeemTill due={voucherDue} applied={voucherAdj} onApplied={setVoucherAdj} onCleared={()=>setVoucherAdj(null)} toast={toast} pc={pc} pcTint={pcTint} isDemo={isDemoTenantId(settings?.tenant_id)}/>)}
- {/* Split: two lines. She types the first amount; the second is what is
-     left, so the two can only ever add up to the total. */}
- {splitOn&&(
- <div style={{background:"var(--surface-2)",border:"1px solid var(--line-2)",borderRadius:"var(--r-sm)",padding:"10px 12px",marginBottom:10,display:"flex",flexDirection:"column",gap:8}}>
-                {splitResolved.map((ln,i)=>(
- <div key={i} style={{display:"flex",alignItems:"center",gap:8}}>
- <select value={ln.method} onChange={e=>setSplitLines(prev=>{const n=[...prev];n[i]={...(n[i]||{}),method:e.target.value};return n;})} aria-label={tr("אמצעי תשלום {0}", [i+1])} style={{flex:1,minHeight:44,border:"1px solid var(--line)",borderRadius:"var(--r-sm)",padding:"0 10px",fontSize:"var(--t-md)",fontFamily:"inherit",outline:"none",background:"var(--surface)"}}>
-                      {SELECTABLE_PAYMENT_METHODS.map(pm=><option key={pm.key} value={pm.key}>{pm.key}</option>)}
- </select>
- {i===0
-   ? <input type="number" inputMode="decimal" min={0} max={cashierTotal} value={splitLines[0]?.amount||""} onChange={e=>setSplitLines(prev=>{const n=[...prev];n[0]={...(n[0]||{}),amount:e.target.value};return n;})} placeholder="0" aria-label={tr("סכום החלק הראשון")} style={{width:96,minHeight:44,border:"1px solid var(--line)",borderRadius:"var(--r-sm)",padding:"0 10px",fontSize:"var(--t-md)",fontFamily:"inherit",outline:"none",textAlign:"center",background:"var(--surface)"}}/>
-   : <span style={{width:96,minHeight:44,display:"inline-flex",alignItems:"center",justifyContent:"center",fontSize:"var(--t-md)",fontWeight:700,color:pcDeep,background:pcTint,borderRadius:"var(--r-sm)"}}>₪{ln.amount}</span>}
- </div>
-                ))}
- {splitResolved[0].method===splitResolved[1].method&&<p style={{fontSize:"var(--t-sm)",color:"var(--danger)",fontWeight:600}}>{tr("אותו אמצעי תשלום פעמיים, בחרי שניים שונים.")}</p>}
- {(!(Number(splitLines[0]?.amount)>0)||Number(splitLines[0]?.amount)>=cashierTotal)&&<p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)"}}>{tr("כתבי כמה שולם ב")}{splitResolved[0].method}{tr("; השאר יירשם ב")}{splitResolved[1].method}.</p>}
- </div>
- )}
             {["ביט","פייבוקס","העברה"].includes(paymentMethod)&&cashierClient?.phone&&(
  <div style={{background:"var(--pc-tint)",borderRadius:"var(--r-sm)",padding:"10px 12px",marginBottom:10}}>
  <p style={{fontSize:"var(--t-sm)",color:"var(--pc-deep)",fontWeight:600,marginBottom:6}}>{tr("שלחי בקשת תשלום ב-")}{paymentMethod}</p>
