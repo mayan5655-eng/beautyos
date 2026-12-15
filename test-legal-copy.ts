@@ -12,7 +12,7 @@ assert.ok(/ייצוא תשלומים \(CSV\)/.test(app) && /aria-label="ייצו
 assert.ok(/kalmea_payments_\$\{today\}\.csv/.test(app) && !/beautyos_\$\{today\}\.csv/.test(app), 'and the file carries the current brand');
 
 const signup = readFileSync(new URL('./app/signup/SignupForm.tsx', import.meta.url), 'utf8');
-assert.ok(/href="\/terms"/.test(signup) && /href="\/privacy"/.test(signup), 'sign-up links the terms and the privacy policy');
+assert.ok(/href=\{sitePath\("\/terms", lang\)\}/.test(signup) && /href=\{sitePath\("\/privacy", lang\)\}/.test(signup), 'sign-up links the terms and the privacy policy, in its own language');
 assert.ok(/בהרשמה את מאשרת את/.test(signup), 'in her words (feminine)');
 assert.ok(/rel="noreferrer"/.test(signup) && /target="_blank"/.test(signup), 'in a new tab: she must not lose the form');
 for (const page of ['app/terms/TermsDoc.tsx', 'app/privacy/PrivacyDoc.tsx']) assert.ok(readFileSync(new URL(`./${page}`, import.meta.url), 'utf8').length > 500, `${page} exists`);
