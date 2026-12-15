@@ -2,9 +2,9 @@
 //
 // "512 פרוטוקולים": the protocol book inside the app (2026-12-15, owner decision "אפשרות א").
 //   * A paying business (plan status 'active') opens every protocol.
-//   * Anyone else (the free month, or a closed account) opens SAMPLE_IDS: 12 protocols picked to show the range of the book
-//     (consultation, facial, acne, peels, devices, LED, waxing, brows, lashes, nails, body). Every other protocol shows its
-//     title with a lock, and the screen offers continuing with Kalmea.
+//   * Anyone else (the free month, or a closed account) opens SAMPLE_IDS: 5 protocols (owner decision 2026-12-15, was 12),
+//     the everyday core of a solo beautician's work: consultation, a classic facial, acne, a first peel, brows. Every other
+//     protocol shows its title with a lock, and the screen offers continuing with Kalmea.
 //   * FAILS CLOSED for the book only: a tenants row that cannot be read means "sample". This is a perk, not her work, so a
 //     read error costs her nothing she needs today (unlike lib/planState, which fails open on purpose).
 //
@@ -21,14 +21,7 @@ export const SAMPLE_IDS: readonly string[] = [
   '03-01-classic-deep-cleansing',
   '04-01-comedonal-acne-grade1',
   '06-01-lactic-first-peel',
-  '07-01-papain-gentle-enzyme',
-  '08-01-hydro-basic-three-step',
-  '10-03-led-calming',
-  '15-03-upper-lip',
   '16-02-brow-shaping-combined',
-  '17-03-lash-lift',
-  '18-01-classic-wet-manicure',
-  '21-01-salt-body-scrub',
 ];
 const SAMPLE = new Set(SAMPLE_IDS);
 

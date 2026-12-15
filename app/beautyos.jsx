@@ -128,7 +128,7 @@ const ImportChooser = dynamic(() => import("./ImportChooser"), { ssr: false });
 const ImportFromSystem = dynamic(() => import("./ImportFromSystem"), { ssr: false });
 // Kalmea Academy: renders nothing unless NEXT_PUBLIC_ACADEMY is on and she can open a course (app/AcademyNavEntry.jsx).
 const AcademyNavEntry = dynamic(() => import("./AcademyNavEntry"), { ssr: false });
-// "512 פרוטוקולים", the protocol book (lib/protocolBook.ts): all of it for a paying business, 12 sample protocols in the free month.
+// "512 פרוטוקולים", the protocol book (lib/protocolBook.ts): all of it for a paying business, 5 sample protocols in the free month.
 const ProtocolBook512 = dynamic(() => import("./ProtocolBook512"), { ssr: false });
 const BookCountdownCard = dynamic(() => import("./BookCountdownCard"), { ssr: false });
 const BOOK_ICON = (<svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" style={{fill:"none",stroke:"currentColor",strokeWidth:1.6,strokeLinecap:"round",strokeLinejoin:"round"}}><path d="M4 5.5c2.6-1.2 5.3-1.2 8 .6 2.7-1.8 5.4-1.8 8-.6v13c-2.6-1.2-5.3-1.2-8 .6-2.7-1.8-5.4-1.8-8-.6z"/><path d="M12 6.1v13"/></svg>);

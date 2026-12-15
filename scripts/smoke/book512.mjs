@@ -1,6 +1,6 @@
 // "512 פרוטוקולים" on one NEW smoke tenant at phone size (390x844): first as a free-month account 3 days before the end, then
 // the same account marked paying. Real signup and onboarding, the real database and the real /api/protocol-book route.
-//   trial:  the countdown card shows, the book opens with 12 samples, a locked title shows the continue line, a sample opens,
+//   trial:  the countdown card shows, the book opens with the intro and 5 samples, a locked title shows the continue line, a sample opens,
 //           the API answers 403 for a locked protocol and 200 for a sample.
 //   paying: no countdown card, no locks, a locked-in-trial protocol opens, the API answers 200.
 //   English and Arabic screens once each (dev only: kalmea_lang_override).
@@ -67,8 +67,9 @@ try {
   await page.click('[data-testid="book-countdown-open"]'); await page.waitForTimeout(800);
   check(await page.locator('[data-testid="protocol-book"]').count() === 1, 'the card opens the book');
   await shot('2-trial-book-top');
-  check(await page.locator('[data-testid="book-locked-item"]').count() === 500, `500 locked titles (${await page.locator('[data-testid="book-locked-item"]').count()})`);
-  check(await page.locator('[data-testid="book-open-item"]').count() === 24, 'the 12 samples, in the sample list and in their chapters');
+  check(await page.locator('[data-testid="book-intro"]').count() === 1, 'the short intro at the top');
+  check(await page.locator('[data-testid="book-locked-item"]').count() === 507, `507 locked titles (${await page.locator('[data-testid="book-locked-item"]').count()})`);
+  check(await page.locator('[data-testid="book-open-item"]').count() === 10, 'the 5 samples, in the sample list and in their chapters');
   check((await page.locator('[data-testid="book-continue"]').first().innerText()).includes('512 פרוטוקולים נפתחים כשממשיכים עם Kalmea'), 'the continue line');
   const locked = page.locator('[data-testid="book-locked-item"]').nth(40);
   await locked.scrollIntoViewIfNeeded(); await locked.click(); await page.waitForTimeout(400);

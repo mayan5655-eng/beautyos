@@ -1,5 +1,5 @@
 // "512 פרוטוקולים" in the app (lib/protocolBook.ts, app/api/protocol-book/[id], app/ProtocolBook512.jsx, app/BookCountdownCard.jsx):
-//   * a paying business opens everything; the free month, a closed account and an unreadable row open only the 12 samples
+//   * a paying business opens everything; the free month, a closed account and an unreadable row open only the 5 samples
 //   * the samples exist, are varied (a different chapter each) and every one has its content on disk
 //   * the API route checks the plan on the server before reading a file, and refuses ids that are not in the index
 //   * no client code imports the protocol content (only the titles)
@@ -30,15 +30,15 @@ ok('the index has all 512 protocols, unique ids, every one with a Hebrew title a
   }
 });
 
-ok('12 samples, each in the index, each from a different chapter, each with English', () => {
-  assert.equal(SAMPLE_IDS.length, 12);
+ok('5 samples, each in the index, each from a different chapter, each with English', () => {
+  assert.equal(SAMPLE_IDS.length, 5);
   const chapters = SAMPLE_IDS.map((id) => {
     const p = INDEX.protocols.find((x) => x.id === id);
     assert.ok(p, `sample ${id} is in the index`);
     assert.ok(p!.en, `sample ${id} has an English title`);
     return p!.ch;
   });
-  assert.equal(new Set(chapters).size, 12, 'one sample per chapter');
+  assert.equal(new Set(chapters).size, 5, 'one sample per chapter');
 });
 
 ok('access: paying = full; trial, expired, paused and an unreadable row = sample', () => {
@@ -52,7 +52,7 @@ ok('access: paying = full; trial, expired, paused and an unreadable row = sample
   assert.equal(protocolOpen(locked, 'sample'), false);
   assert.equal(protocolOpen(locked, 'full'), true);
   assert.equal(protocolOpen(SAMPLE_IDS[0], 'sample'), true);
-  assert.equal(INDEX.protocols.filter((p) => protocolOpen(p.id, 'sample')).length, 12);
+  assert.equal(INDEX.protocols.filter((p) => protocolOpen(p.id, 'sample')).length, 5);
 });
 
 ok('ids: only "NN-NN-words" pass (no path tricks)', () => {

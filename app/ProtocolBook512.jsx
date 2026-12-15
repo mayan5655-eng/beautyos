@@ -2,8 +2,10 @@
 // app/ProtocolBook512.jsx
 //
 // "512 פרוטוקולים", the protocol book inside the app (lib/protocolBook.ts). A full-screen layer over the dashboard:
-//   * the list: every chapter and every protocol title, with a search. During the free month 12 sample protocols open and the
-//     rest show a lock, with one line and a button to continue with Kalmea. A paying business opens all of them.
+//   * the list: a short intro first (what the book is, how to use it, what is open to her; owner request 2026-12-15, for a
+//     beautician who does not know the system yet), then every chapter and every protocol title, with a search. During the
+//     free month 5 sample protocols open and the rest show a lock, with one line and a button to continue with Kalmea. A
+//     paying business opens all of them.
 //   * one protocol: fetched from /api/protocol-book/<id>, which checks the plan on the server, so `full` here only decides
 //     what the list looks like. A refused fetch shows the same lock line.
 // Content is in Hebrew and English (the book has no Arabic edition yet): English for an English app, Hebrew otherwise, and a
@@ -253,12 +255,23 @@ export default function ProtocolBook512({ full, onClose, onContact, pc, pcDeep, 
             : <p style={{ color: "var(--ink-3)", fontSize: "var(--t-sm)" }} aria-live="polite">{tr("פותחת את הפרוטוקול…")}</p>
         ) : (
           <>
+            <section data-testid="book-intro" style={{ background: "var(--surface)", border: "1px solid var(--line)", borderRadius: "var(--r-lg)", padding: "14px 16px", marginBottom: 16 }}>
+              <h3 className="serif" style={{ fontSize: "var(--t-lg)", fontWeight: 600, color: "var(--ink)", margin: "0 0 6px" }}>{tr("מה יש בספר?")}</h3>
+              <p style={{ fontSize: "var(--t-sm)", color: "var(--ink-2)", lineHeight: 1.7, margin: "0 0 6px" }}>
+                {tr("{0} פרוטוקולי טיפול מקצועיים, מהאבחון ועד התוצאה: למי הטיפול מתאים, מתי לא לטפל, שלב אחרי שלב, ומה אומרים ללקוחה.", [BOOK_COUNT])}
+              </p>
+              <p style={{ fontSize: "var(--t-sm)", color: "var(--ink-2)", lineHeight: 1.7, margin: "0 0 6px" }}>
+                <b style={{ color: "var(--ink)" }}>{tr("איך משתמשים:")}</b> {tr("כותבים שם של טיפול בחיפוש או גוללים לפי הפרקים, ולוחצים על פרוטוקול כדי לפתוח אותו.")}
+              </p>
+              <p style={{ fontSize: "var(--t-sm)", color: pcDeep, fontWeight: 600, lineHeight: 1.7, margin: 0 }}>
+                {full
+                  ? tr("כל {0} הפרוטוקולים פתוחים לך.", [BOOK_COUNT])
+                  : tr("בחודש הניסיון פתוחים לך {0} פרוטוקולים לדוגמה. כשממשיכים עם Kalmea נפתחים כל {1}.", [SAMPLE_IDS.length, BOOK_COUNT])}
+              </p>
+            </section>
             {lang === "ar" && <p style={{ fontSize: "var(--t-xs)", color: "var(--ink-3)", margin: "0 0 10px", lineHeight: 1.6 }}>{tr("הספר זמין כרגע בעברית ובאנגלית.")}</p>}
             {!full && (
               <section style={{ marginBottom: 18 }}>
-                <p style={{ fontSize: "var(--t-sm)", color: "var(--ink-2)", lineHeight: 1.65, margin: "0 0 10px" }}>
-                  {tr("בחודש הראשון פתוחים לך {0} פרוטוקולים לטעימה, מכל תחום בספר.", [SAMPLE_IDS.length])}
-                </p>
                 <ContinueBox {...boxProps} />
                 <h3 className="serif" style={{ fontSize: "var(--t-lg)", fontWeight: 600, color: "var(--ink)", margin: "18px 0 8px" }}>{tr("פתוחים לך עכשיו")}</h3>
                 <ul style={{ listStyle: "none", margin: 0, padding: 0, display: "flex", flexDirection: "column", gap: 6 }}>{samples.map((p) => row(p, true))}</ul>

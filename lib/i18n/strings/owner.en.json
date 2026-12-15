@@ -3452,5 +3452,11 @@
  "כאן גם סליקת אשראי דרך Grow וקבלות": "Card payments through Grow and receipts are here too",
  "כאן גם קבלות": "Receipts are here too",
  "דף התשלום של Grow מחכה ללקוחה. כשהיא משלמת, התשלום נרשם לבד, ולכן \"רשמי תשלום\" כבוי עד אז, כדי שלא יירשם פעמיים.": "The Grow payment page is waiting for the client. When she pays, the payment records itself, so \"Record payment ✓\" is off until then, so it is never recorded twice.",
- ", ומשם גם תבניות הרילס.": ", and the reel templates from there too."
+ ", ומשם גם תבניות הרילס.": ", and the reel templates from there too.",
+  "מה יש בספר?": "What's in the book?",
+  "{0} פרוטוקולי טיפול מקצועיים, מהאבחון ועד התוצאה: למי הטיפול מתאים, מתי לא לטפל, שלב אחרי שלב, ומה אומרים ללקוחה.": "{0} professional treatment protocols, from assessment to result: who the treatment suits, when not to treat, step by step, and what to tell the client.",
+  "איך משתמשים:": "How to use it:",
+  "כותבים שם של טיפול בחיפוש או גוללים לפי הפרקים, ולוחצים על פרוטוקול כדי לפתוח אותו.": "Type a treatment name in the search or scroll through the chapters, then tap a protocol to open it.",
+  "כל {0} הפרוטוקולים פתוחים לך.": "All {0} protocols are open to you.",
+  "בחודש הניסיון פתוחים לך {0} פרוטוקולים לדוגמה. כשממשיכים עם Kalmea נפתחים כל {1}.": "In your trial month, {0} sample protocols are open to you. When you continue with Kalmea, all {1} open."
 }
