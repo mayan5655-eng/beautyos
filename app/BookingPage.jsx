@@ -26,6 +26,7 @@ async function anonRpc(name, args) {
 }
 import { dayHoursFrom, isOpenOn, normalizeBusinessHours } from "@/lib/businessHours";
 import { closedForHoliday } from "@/lib/holidayClosure";
+import { trackBookingDone } from "@/lib/pixels/events";
 import { fetchPublicSettings, resolveBranding, defaultHowIWork, defaultHeroHeadline, defaultAboutText, defaultHeroBenefits, defaultValueProps } from "@/lib/branding";
 import { defaultImageUrl, serviceImage, defaultHeroKey, defaultAboutKey } from "@/lib/defaultImages";
 import { cleanPublicResults, groupResults, groupKeyForService, resultsForService } from "@/lib/results";
@@ -810,6 +811,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
       setBookedId(result.appointmentId || null);
       setManageUrl(typeof result.manageUrl === "string" && result.manageUrl.startsWith("http") ? result.manageUrl : "");
       setBookedWith(result.staff && typeof result.staff.name === "string" ? result.staff.name : "");
+      trackBookingDone();
       setStep(4);
     } catch (err) {
       setErrorMsg(tr(CLIENT_STUCK_HE));

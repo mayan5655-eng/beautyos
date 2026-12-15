@@ -3458,5 +3458,15 @@
   "איך משתמשים:": "How to use it:",
   "כותבים שם של טיפול בחיפוש או גוללים לפי הפרקים, ולוחצים על פרוטוקול כדי לפתוח אותו.": "Type a treatment name in the search or scroll through the chapters, then tap a protocol to open it.",
   "כל {0} הפרוטוקולים פתוחים לך.": "All {0} protocols are open to you.",
-  "בחודש הניסיון פתוחים לך {0} פרוטוקולים לדוגמה. כשממשיכים עם Kalmea נפתחים כל {1}.": "In your trial month, {0} sample protocols are open to you. When you continue with Kalmea, all {1} open."
+  "בחודש הניסיון פתוחים לך {0} פרוטוקולים לדוגמה. כשממשיכים עם Kalmea נפתחים כל {1}.": "In your trial month, {0} sample protocols are open to you. When you continue with Kalmea, all {1} open.",
+ "פיקסלים ומעקב פרסום": "Ad pixels and tracking",
+ "אם את מפרסמת, אפשר לחבר כאן את המזהים שלך כדי לראות כמה קביעות תור הגיעו מהמודעות. הם נטענים רק בעמוד העסק ובעמוד קביעת התור שלך, ורק אחרי שהלקוחה אישרה. השאירי ריק כדי לא לעקוב.": "If you advertise, connect your IDs here to see how many bookings came from your ads. They load only on your business page and booking page, and only after the client agrees. Leave empty to not track.",
+ "את המזהה של מטא אפשר למצוא ב-Events Manager": "You can find your Meta ID in Events Manager",
+ "מזהה פיקסל של מטא (פייסבוק ואינסטגרם)": "Meta pixel ID (Facebook and Instagram)",
+ "מזהה פיקסל של טיקטוק": "TikTok pixel ID",
+ "מזהה תג של גוגל": "Google tag ID",
+ "G-XXXXXXXXXX או AW-XXXXXXXXXX": "G-XXXXXXXXXX or AW-XXXXXXXXXX",
+ "מזהה פיקסל של מטא הוא מספר של 15 או 16 ספרות": "A Meta pixel ID is a 15 or 16 digit number",
+ "מזהה פיקסל של טיקטוק כולל רק אותיות גדולות באנגלית וספרות": "A TikTok pixel ID has only capital English letters and digits",
+ "מזהה תג של גוגל נראה כך: G-XXXXXXXXXX או AW-XXXXXXXXXX": "A Google tag ID looks like G-XXXXXXXXXX or AW-XXXXXXXXXX"
 }

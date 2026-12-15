@@ -3,6 +3,20 @@ import { withSentryConfig } from "@sentry/nextjs";
 import { securityHeaders } from "./lib/securityHeaders";
 import { academyEnabled } from "./lib/academy";
 import { metaPixelId, META_PIXEL_PATHS } from "./lib/metaPixel";
+import { readdirSync } from "node:fs";
+import { join } from "node:path";
+
+// A business's own public page is /<slug> (app/[slug]); every other one-segment address is one of the app's own folders
+// (dashboard, admin, pay, signup...). Read from app/ itself so a new folder is excluded automatically. Used only to let a
+// business's own ad pixels load on her pages (app/TenantPixels.tsx) and nowhere else.
+const APP_ROUTES = (() => {
+  try {
+    return readdirSync(join(process.cwd(), "app"), { withFileTypes: true })
+      .filter((d) => d.isDirectory() && /^[a-z0-9-]+$/i.test(d.name))
+      .map((d) => d.name);
+  } catch { return ["dashboard", "admin", "api", "pay", "signup", "login"]; }
+})();
+const TENANT_SLUG_SOURCE = `/:slug((?!(?:${APP_ROUTES.join("|")})$)[^/.]+)`;
 
 // Tenant photos live in Supabase storage and are served by the optimizer, so the
 // storage host has to be on the allowlist. Derived from the same env var the
@@ -65,6 +79,10 @@ const nextConfig: NextConfig = {
         source: "/:path*",
         headers: securityHeaders({ dev: process.env.NODE_ENV !== "production" }),
       },
+      // A business's own ad pixels: her public page and booking page only (lib/securityHeaders.ts, tenantPixels). Before /pay so
+      // nothing here can loosen the payment page, and Kalmea's own pages are excluded by APP_ROUTES (and "/" has no slug).
+      { source: TENANT_SLUG_SOURCE, headers: securityHeaders({ dev: process.env.NODE_ENV !== "production", tenantPixels: true }) },
+      { source: "/book", headers: securityHeaders({ dev: process.env.NODE_ENV !== "production", tenantPixels: true }) },
       // Later rules override earlier ones for the same header: only the Grow payment page may load Grow's wallet (see buildCsp).
       {
         source: "/pay/:token*",

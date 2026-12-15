@@ -64,8 +64,10 @@ ok('only the landing and the signup page mount it; never the layout, the app or 
       if (!/\.(t|j)sx?$/.test(e.name)) continue;
       const s = fs.readFileSync(p, 'utf8');
       if (/from ['"](\.\.?\/)+MetaPixel['"]|from ['"]@\/app\/MetaPixel['"]/.test(s)) users.push(p.split(path.sep).join('/'));
-      if (p !== path.join('app', 'MetaPixel.tsx')) assert.ok(!s.includes('connect.facebook.net'), `${p} loads nothing from Meta itself`);
-      if (/fbq\(/.test(s) && !p.endsWith('MetaPixel.tsx')) assert.fail(`${p} calls fbq directly`);
+      // app/PixelScripts.tsx is a business's OWN pixel (her id, her page, after her visitor's consent), never Kalmea's: test-tenant-pixels.ts.
+      const tenantPixel = p === path.join('app', 'PixelScripts.tsx');
+      if (p !== path.join('app', 'MetaPixel.tsx') && !tenantPixel) assert.ok(!s.includes('connect.facebook.net'), `${p} loads nothing from Meta itself`);
+      if (/fbq\(/.test(s) && !p.endsWith('MetaPixel.tsx') && !tenantPixel) assert.fail(`${p} calls fbq directly`);
     }
   };
   walk('app');

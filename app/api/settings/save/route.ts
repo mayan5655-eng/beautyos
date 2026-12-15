@@ -36,6 +36,7 @@ import { sanitizeVoucherAutomations } from '@/lib/giftVouchers';
 import { storageHostOf } from '@/lib/giftVoucherDesign';
 import { sanitizeProductAutomations } from '@/lib/products';
 import { googleReviewUrlOf, GOOGLE_LINK_INVALID_HE } from '@/lib/reviewRequests';
+import { PIXEL_FIELDS, checkPixelId } from '@/lib/pixels/ids';
 
 function admin() {
   return createClient(
@@ -63,7 +64,7 @@ async function resolveTenant() {
 const MAX_BODY_BYTES = 200_000;
 
 // Columns that arrive with a hand-run migration and must never cost her the whole save while it has not run.
-const OPTIONAL_COLUMNS = ['business_tax_status_set_at'];
+const OPTIONAL_COLUMNS = ['business_tax_status_set_at', ...PIXEL_FIELDS];
 const withoutOptional = (row: Record<string, unknown>) => {
   const out = { ...row };
   for (const k of OPTIONAL_COLUMNS) delete out[k];
@@ -93,6 +94,13 @@ export async function POST(request: Request) {
     // back. Logged so a NEW dropped key - one the UI started editing without
     // being added to the list - is visible, not silently ignored.
     console.log(`[settings/save] tenant ${tenantId}: dropped ${dropped.join(', ')}`);
+  }
+  // Tracking IDs end up inside a script on her public page: strict shape or nothing. Empty clears.
+  for (const f of PIXEL_FIELDS) {
+    if (!(f in payload)) continue;
+    const c = checkPixelId(f, (payload as Record<string, unknown>)[f]);
+    if (c.error) return NextResponse.json({ success: false, error: c.error }, { status: 400 });
+    (payload as Record<string, unknown>)[f] = c.value;
   }
   if (Object.keys(payload).length === 0) {
     return NextResponse.json({ success: false, error: 'אין מה לשמור' }, { status: 400 });
@@ -139,6 +147,10 @@ export async function POST(request: Request) {
       .select()
       .maybeSingle();
     // add_business_tax_status_set_at.sql not run yet: save everything else, as before.
+    if (error && isMissingColumnError(error) && PIXEL_FIELDS.some((k) => (toWrite as Record<string, unknown>)[k])) {
+      // Never let a pixel look saved when it was dropped.
+      return NextResponse.json({ success: false, error: 'שמירת הפיקסלים צריכה עדכון במסד הנתונים שעוד לא רץ. שאר ההגדרות לא נשמרו, נסי שוב אחרי העדכון.' }, { status: 409 });
+    }
     if (error && isMissingColumnError(error) && OPTIONAL_COLUMNS.some((k) => k in toWrite)) {
       ({ data, error } = await db.from('settings').update(withoutOptional(toWrite)).eq('tenant_id', tenantId).select().maybeSingle());
     }

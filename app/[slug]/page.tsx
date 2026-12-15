@@ -34,6 +34,7 @@ import { APP_URL } from '@/lib/appUrl';
 import { fetchPublicServices } from '@/lib/publicServices';
 import { fetchPublicPage } from '@/lib/publicPage';
 import BookingPage from '../BookingPage';
+import TenantPixels from '../TenantPixels';
 import PublicLandingPage from '../PublicLandingPage';
 import BookingClosed from '../BookingClosed';
 import { publicBookingClosed } from '@/lib/publicBookingGate';
@@ -252,6 +253,7 @@ export default async function SlugPage({ params, searchParams }: Props) {
       <LangProvider lang={lang}>
       <DocumentLang lang={lang} />
       {ld}
+      <TenantPixels tenantId={tenant.id} lang={lang} />
       <PublicLandingPage
         tenantId={tenant.id}
         settings={initialSettings}
@@ -267,6 +269,7 @@ export default async function SlugPage({ params, searchParams }: Props) {
     <LangProvider lang={lang}>
     <DocumentLang lang={lang} />
     {ld}
+    <TenantPixels tenantId={tenant.id} lang={lang} />
     <BookingPage
       tenantId={tenant.id}
       initialSettings={initialSettings && initialServices ? initialSettings : null}
