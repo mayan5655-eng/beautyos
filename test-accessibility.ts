@@ -19,7 +19,7 @@ for (const k of ['name', 'phone', 'email']) assert.ok(new RegExp(`${k}: '[^\\[']
 assert.ok(/name: 'מעיין בבאי'/.test(contact) && /email: 'kalmea\.app@gmail\.com'/.test(contact), 'the coordinator is Maayan Babai, kalmea.app@gmail.com');
 
 // every public page links it
-for (const f of ['app/LandingPage.jsx', 'app/BookingPage.jsx', 'app/signup/SignupForm.tsx', 'app/terms/page.tsx', 'app/privacy/page.tsx']) {
+for (const f of ['app/LandingPage.jsx', 'app/BookingPage.jsx', 'app/signup/SignupForm.tsx', 'app/terms/TermsDoc.tsx', 'app/privacy/PrivacyDoc.tsx']) {
   assert.ok(src(f).includes('PublicFooterLinks'), `${f} carries the footer links`);
 }
 assert.ok(src('app/PublicFooterLinks.tsx').includes('href="/accessibility"'), 'the footer links /accessibility');

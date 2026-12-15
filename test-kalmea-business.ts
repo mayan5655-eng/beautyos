@@ -22,7 +22,7 @@ assert.ok(Math.abs(li.vatAmount - 499 * VAT_RATE / (1 + VAT_RATE)) < 0.01);
 // The footer line.
 assert.ok(footerBusinessLine().includes('עוסק פטור') && footerBusinessLine().includes('308577139') && footerBusinessLine().includes('רמת גן'));
 assert.ok(footerBusinessLine('licensed').includes('עוסק מורשה'));
-for (const f of ['app/LandingPage.jsx', 'app/terms/page.tsx', 'app/privacy/page.tsx']) assert.ok(/<KalmeaLegalFooter/.test(read(`./${f}`)), `${f} carries Kalmea's seller line`);
+for (const f of ['app/LandingPage.jsx', 'app/terms/TermsDoc.tsx', 'app/privacy/PrivacyDoc.tsx']) assert.ok(/<KalmeaLegalFooter/.test(read(`./${f}`)), `${f} carries Kalmea's seller line`);
 assert.ok(!/Kalmea|KalmeaLegalFooter/.test(read('./app/PublicFooterLinks.tsx').replace(/^\/\/.*$/gm, '')), "a cosmetician's own pages do not carry Kalmea's registration");
 assert.ok(!/KalmeaLegalFooter/.test(read('./app/BookingPage.jsx')) && !/KalmeaLegalFooter/.test(read('./app/PublicLandingPage.tsx')));
 
@@ -38,10 +38,10 @@ const { KALMEA_SUPPORT_WHATSAPP, supportWhatsAppUrl } = await import('./lib/supp
 assert.equal(KALMEA_SUPPORT_WHATSAPP, '972507321978');
 assert.equal(supportWhatsAppUrl('x'), 'https://wa.me/972507321978?text=x');
 assert.ok(supportWhatsAppUrl()!.startsWith('https://wa.me/972507321978?text='), 'the default renewal message goes to the support line');
-for (const f of ['app/LandingPage.jsx', 'app/TrialBanner.jsx', 'app/ReadOnlyNotice.jsx', 'app/TrialNudge.jsx', 'app/terms/page.tsx', 'app/privacy/page.tsx', 'app/accessibility/page.tsx', 'app/BillingNotices.jsx', 'app/BillingCard.jsx']) {
+for (const f of ['app/LandingPage.jsx', 'app/TrialBanner.jsx', 'app/ReadOnlyNotice.jsx', 'app/TrialNudge.jsx', 'app/terms/TermsDoc.tsx', 'app/privacy/PrivacyDoc.tsx', 'app/accessibility/page.tsx', 'app/BillingNotices.jsx', 'app/BillingCard.jsx']) {
   const src = read(`./${f}`);
   assert.ok(!/tel:/.test(src.replace(/^\s*(\/\/|\/\*).*$/gm, '')), `${f}: no tel: link for Kalmea`);
   assert.ok(!/972542845655|054-?2845655|972507321978|050-?7321978/.test(src.replace(/^\s*(\/\/|\/\*).*$/gm, '')), `${f}: the number is not repeated, it comes from lib/support.ts`);
 }
-for (const f of ['app/LandingPage.jsx', 'app/TrialBanner.jsx', 'app/ReadOnlyNotice.jsx', 'app/terms/page.tsx', 'app/privacy/page.tsx', 'app/accessibility/page.tsx']) assert.ok(/supportWhatsAppUrl/.test(read(`./${f}`)), `${f} links to the shared support line`);
+for (const f of ['app/LandingPage.jsx', 'app/TrialBanner.jsx', 'app/ReadOnlyNotice.jsx', 'app/terms/TermsDoc.tsx', 'app/privacy/PrivacyDoc.tsx', 'app/accessibility/page.tsx']) assert.ok(/supportWhatsAppUrl/.test(read(`./${f}`)), `${f} links to the shared support line`);
 console.log('test-kalmea-business: support line ok');

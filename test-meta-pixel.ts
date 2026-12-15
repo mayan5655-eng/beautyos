@@ -95,7 +95,7 @@ ok('consent: nothing until "yes"; "no" and a reset are remembered', () => {
   const c = code('app/MetaPixel.tsx');
   assert.ok(/if \(consent !== 'yes'\) return;\s*trackPageView\(id\);/.test(c), 'PageView (and the script) only after "yes"');
   assert.ok(c.includes('אישור') && c.includes('לא תודה') && c.includes('href="/privacy"'), 'the bar: accept, decline, details');
-  assert.ok(fs.readFileSync('app/privacy/page.tsx', 'utf8').includes('<AdConsentReset />'), 'privacy offers a way to withdraw');
+  assert.ok(fs.readFileSync('app/privacy/PrivacyDoc.tsx', 'utf8').includes('<AdConsentReset />'), 'privacy offers a way to withdraw');
 });
 
 ok('PageView and CompleteRegistration: no parameters, no advanced matching, autoConfig off', () => {
@@ -128,8 +128,8 @@ ok('CompleteRegistration fires only after the server accepted a new account', ()
 });
 
 ok('privacy: the paragraph exists and shows only while the pixel is on', () => {
-  const p = fs.readFileSync('app/privacy/page.tsx', 'utf8');
-  assert.ok(/\{metaPixelId\(\) && \(\s*<Section heHeading="מדידת מודעות באתר של קלמיה"/.test(p));
+  const p = fs.readFileSync('app/privacy/PrivacyDoc.tsx', 'utf8');
+  assert.ok(/\{metaPixelId\(\) && \(\s*<Section l=\{lang\} heHeading="מדידת מודעות באתר של קלמיה"/.test(p));
   assert.ok(p.includes('לא דפי ההזמנה של העסקים') && p.includes('Meta Pixel') && p.includes('לא נשלחים למטא'));
   const block = p.slice(p.indexOf('מדידת מודעות'), p.indexOf('</Section>', p.indexOf('מדידת מודעות')));
   assert.ok(!block.includes('—'), 'no em dash');

@@ -32,6 +32,12 @@ export const normalizeLang = (v: unknown): Lang => {
 
 export const dirOf = (lang: Lang): 'rtl' | 'ltr' => (lang === 'en' ? 'ltr' : 'rtl');
 
+/** Kalmea's own public pages: Hebrew at the base path, Arabic and English one segment deeper (/ -> /ar, /terms -> /terms/en). */
+export function sitePath(base: string, lang: Lang): string {
+  if (lang === 'he') return base;
+  return base === '/' ? `/${lang}` : `${base}/${lang}`;
+}
+
 /** The root layout's skip link is server HTML in Hebrew; pages in another language set the document to theirs. */
 export const SKIP_LINK_TEXT: Record<Lang, string> = { he: 'דלגי לתוכן הראשי', ar: 'انتقلي للمحتوى الرئيسي', en: 'Skip to main content' };
 

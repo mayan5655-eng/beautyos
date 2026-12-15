@@ -9,7 +9,7 @@ import { PAYMENT_TERMS_HREF } from './lib/paymentTerms.ts';
 const read = (p: string) => readFileSync(new URL(`./${p}`, import.meta.url), 'utf8');
 
 // The terms page covers Grow's required sections.
-const terms = read('app/terms/page.tsx');
+const terms = read('app/terms/TermsDoc.tsx');
 for (const [what, re] of [
   ['delivery of the service', /אספקת השירות/],
   ['an 18+ purchase limit', /מלאו לו 18/],

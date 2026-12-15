@@ -26,14 +26,14 @@ ok('the share card helper sets og + twitter in Hebrew and keeps the shared image
 
 ok('demo, terms and privacy have Hebrew descriptions', () => {
   assert.match(rd('app/demo/page.tsx'), /hebrewPageMeta\(/);
-  assert.doesNotMatch(rd('app/terms/page.tsx'), /Beauty Business OS/);
-  assert.doesNotMatch(rd('app/privacy/page.tsx'), /Beauty Business OS/);
+  assert.doesNotMatch(rd('app/terms/TermsDoc.tsx'), /Beauty Business OS/);
+  assert.doesNotMatch(rd('app/privacy/PrivacyDoc.tsx'), /Beauty Business OS/);
   assert.match(rd('app/terms/page.tsx'), /title: "תנאי שימוש · Kalmea"/); // titles stay as they were
   assert.match(rd('app/privacy/page.tsx'), /title: "מדיניות פרטיות · Kalmea"/);
 });
 
 ok('terms state the launch price and the free month, in Hebrew with the English line after it', () => {
-  const t = rd('app/terms/page.tsx');
+  const t = rd('app/terms/TermsDoc.tsx');
   const i = t.indexOf('מחיר ההשקה הוא {priceHe(PLAN_PRICES.launch)} לחודש. החודש הראשון חינם, בלי כרטיס אשראי.');
   assert.ok(i > 0);
   const en = t.indexOf('The launch price is NIS {PLAN_PRICES.launch} per month', i);

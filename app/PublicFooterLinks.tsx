@@ -8,7 +8,7 @@
 
 import type { CSSProperties } from 'react';
 import { trFor } from "@/lib/i18n/publicTr";
-import { dirOf, normalizeLang, type Lang } from "@/lib/i18n/core";
+import { dirOf, normalizeLang, sitePath, type Lang } from "@/lib/i18n/core";
 
 const rowStyle: CSSProperties = {
   display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '4px 18px',
@@ -25,8 +25,8 @@ export default function PublicFooterLinks({ style, lang: langIn }: { style?: CSS
   return (
     <nav aria-label={tr("קישורים משפטיים ונגישות")} style={{ ...rowStyle, direction: dirOf(lang), ...style }}>
       <a href="/accessibility" style={linkStyle}>{tr("הצהרת נגישות")}</a>
-      <a href="/terms" style={linkStyle}>{tr("תנאי שימוש")}</a>
-      <a href="/privacy" style={linkStyle}>{tr("מדיניות פרטיות")}</a>
+      <a href={sitePath("/terms", lang)} style={linkStyle}>{tr("תנאי שימוש")}</a>
+      <a href={sitePath("/privacy", lang)} style={linkStyle}>{tr("מדיניות פרטיות")}</a>
     </nav>
   );
 }

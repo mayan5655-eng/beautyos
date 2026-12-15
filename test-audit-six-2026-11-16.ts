@@ -14,7 +14,7 @@ const raw = (f: string) => (fs.readFileSync(f, { encoding: 'utf8', raw: true } a
 await ok('/data-deletion answers (it was a 404): it sends people to the deletion instructions', () => {
   const p = raw('app/data-deletion/page.tsx');
   assert.ok(p.includes("redirect('/privacy#data-deletion')"));
-  assert.ok(raw('app/privacy/page.tsx').includes('id="data-deletion"'), 'the anchor it points at exists');
+  assert.ok(raw('app/privacy/PrivacyDoc.tsx').includes('id="data-deletion"'), 'the anchor it points at exists');
 });
 
 await ok('demo: reset every hour, and what a visitor added (results, files) goes with it', async () => {

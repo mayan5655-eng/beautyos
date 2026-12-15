@@ -7,7 +7,7 @@
 // the sign-up and log-in pages call it with the language of their route, so the server HTML and the browser agree.
 //
 // Keys: node scripts/i18n-extract.mjs site (test-i18n.ts checks that every key has Arabic and English).
-import type { Lang } from './core.ts';
+import { sitePath, type Lang } from './core.ts';
 import { trWith, type Args, type Table } from './tr.ts';
 import SITE_AR from './strings/site.ar.json' with { type: 'json' };
 import SITE_EN from './strings/site.en.json' with { type: 'json' };
@@ -25,10 +25,8 @@ export const siteTrFor = (lang: Lang | null | undefined): SiteTr => {
  * The same page in another language: /signup -> /signup/ar, / -> /ar. Hebrew is the bare path (the address every ad,
  * QR code and bio link already uses), Arabic and English add one segment, like /calculator/ar.
  */
-export function sitePath(base: string, lang: Lang): string {
-  if (lang === 'he') return base;
-  return base === '/' ? `/${lang}` : `${base}/${lang}`;
-}
+// Lives in core.ts (no string tables) so booking pages can link to /terms/ar without loading these; re-exported here.
+export { sitePath };
 
 /** hreflang alternates and the canonical for a page that exists at sitePath(base, he|ar|en). */
 export function siteAlternates(base: string, lang: Lang) {

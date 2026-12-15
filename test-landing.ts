@@ -38,7 +38,7 @@ ok('Kalmea price is shown: launch price 349 only (owner 2026-11-16: no struck re
 });
 
 ok('the terms page matches the landing: launch price 349 only, no end date', () => {
-  const terms = readFileSync('app/terms/page.tsx', 'utf8');
+  const terms = readFileSync('app/terms/TermsDoc.tsx', 'utf8');
   assert.match(terms, /\{priceHe\(PLAN_PRICES\.launch\)\} לחודש/);
   assert.doesNotMatch(terms, /PLAN_PRICES\.regular/);
   assert.doesNotMatch(terms, /20\.10\.2026/);
@@ -126,7 +126,7 @@ ok('the in-action clips exist and nothing loads before play', () => {
 
 ok('the landing page leaves out the business line, terms and privacy keep it', () => {
   assert.match(page, /<KalmeaLegalFooter showBusinessLine=\{false\}/);
-  for (const f of ['app/terms/page.tsx', 'app/privacy/page.tsx']) assert.doesNotMatch(rd(f), /showBusinessLine/);
+  for (const f of ['app/terms/TermsDoc.tsx', 'app/privacy/PrivacyDoc.tsx']) assert.doesNotMatch(rd(f), /showBusinessLine/);
 });
 
 ok('the free month without a credit card is said at every call to action', () => {

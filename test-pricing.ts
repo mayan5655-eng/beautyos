@@ -26,7 +26,7 @@ assert.equal(upgradeButtonsEnabled({ NEXT_PUBLIC_UPGRADE_BUTTONS: 'true' }), fal
 assert.equal(upgradeButtonsEnabled({ NEXT_PUBLIC_UPGRADE_BUTTONS: '1' }), true);
 
 // no hard-coded copy of a price comes back in the places that show or charge one
-const files = ['app/BillingCard.jsx', 'app/BusinessReferralCard.jsx', 'app/api/billing/period/route.ts', 'lib/billing/consent.ts', 'lib/billing/service.ts', 'lib/planCopy.ts', 'lib/trialNudges.ts', 'app/LandingPage.jsx', 'app/terms/page.tsx', 'app/BillingNotices.jsx', 'app/TrialBanner.jsx', 'app/api/billing/status/route.ts'];
+const files = ['app/BillingCard.jsx', 'app/BusinessReferralCard.jsx', 'app/api/billing/period/route.ts', 'lib/billing/consent.ts', 'lib/billing/service.ts', 'lib/planCopy.ts', 'lib/trialNudges.ts', 'app/LandingPage.jsx', 'app/terms/TermsDoc.tsx', 'app/BillingNotices.jsx', 'app/TrialBanner.jsx', 'app/api/billing/status/route.ts'];
 for (const f of files) {
   const code = fs.readFileSync(f, 'utf8').split('\n').filter((l) => !/^\s*(\/\/|\*|\/\*)/.test(l)).join('\n');
   for (const p of [...Object.values(PLAN_PRICES), ...Object.values(ANNUAL_PLAN_PRICES)]) assert.ok(!new RegExp(`(^|[^\\d.])${p}([^\\d]|$)`).test(code), `${f} hard-codes ${p}: read it from lib/pricing.ts`);

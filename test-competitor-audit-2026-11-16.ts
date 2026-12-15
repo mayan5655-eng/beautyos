@@ -47,7 +47,7 @@ ok('visible copy: no [object Object] placeholder, no English browser errors in o
   assert.ok(!read('app/onboarding/page.tsx').includes('setError(err.message || '));
   assert.ok(!read('app/design/ContentPlan.jsx').includes('catch (e) { setError(e.message); }'));
   assert.ok(read('app/BookingPage.jsx').includes('{hasServices ? "כרגע אין תורים פנויים להזמנה אונליין" : "ההזמנות המקוונות ייפתחו כאן בקרוב"}'), 'the runner shows tr("X") as "X"');
-  const terms = read('app/terms/page.tsx');
+  const terms = read('app/terms/TermsDoc.tsx');
   assert.ok(!/אתה אחראי|שאתה מזין|ב-קלמיה/.test(terms), 'the terms speak to her, like the signup page that links them');
 });
 
