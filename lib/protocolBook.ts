@@ -47,8 +47,8 @@ export function validProtocolId(id: unknown): id is string {
 }
 
 /** The edition to read: English for an English app, Hebrew otherwise (there is no Arabic edition yet). */
-export function editionFor(lang: string | null | undefined): 'he' | 'en' {
-  return lang === 'en' ? 'en' : 'he';
+export function editionFor(lang: string | null | undefined): 'he' | 'en' | 'ar' {
+  return lang === 'en' ? 'en' : lang === 'ar' ? 'ar' : 'he';
 }
 
 // ── The reminder before the free month ends ─────────────────────────────────────────────────────────────────────────────────

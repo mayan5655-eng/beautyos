@@ -30,8 +30,10 @@ log('base', BASE, 'tenant', tenantId);
 const { browser, page, problems } = await launch({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, deviceScaleFactor: 2 });
 const visible = (sel) => page.locator(sel).filter({ visible: true }).first();
 const shot = (name) => page.screenshot({ path: `${SHOTS}/${name}.png` });
+// The trial-ending popup ("החודש החינמי שלך מסתיים בעוד 3 ימים") can cover the screen on the 3-days-left account: close it.
+const closePopups = async () => { for (let i = 0; i < 3; i++) { const b = visible('[role=dialog] button:has-text("אחר כך"), [role=dialog] button:has-text("סגירה"), [role=dialog] button[aria-label="סגירה"]'); if (await b.count()) { await b.click().catch(() => {}); await page.waitForTimeout(300); } else break; } };
 const skipTour = async () => { for (let i = 0; i < 6; i++) { const sk = visible('button:has-text("דלגי")'); if (await sk.count()) { await sk.click().catch(() => {}); await page.waitForTimeout(300); } else break; } };
-const home = async () => { await page.goto(`${BASE}/dashboard`, { waitUntil: 'domcontentloaded' }); await page.waitForTimeout(5000); await skipTour(); await page.waitForTimeout(1500); };
+const home = async () => { await page.goto(`${BASE}/dashboard`, { waitUntil: 'domcontentloaded' }); await page.waitForTimeout(5000); await skipTour(); await closePopups(); await page.waitForTimeout(1500); };
 const api = (id) => page.evaluate(async (x) => (await fetch(`/api/protocol-book/${x}?ed=he`)).status, id);
 const openFromMore = async () => {
   // dispatchEvent: in dev the Next issue badge sits over the "עוד" tab; a real tap is not what this checks
@@ -86,6 +88,9 @@ try {
   await page.click('[data-testid="book-ed-en"]'); await page.waitForTimeout(2500);
   check((await page.locator('[data-testid="book-protocol"]').getAttribute('lang')) === 'en', 'the English edition of the sample');
   await shot('5-trial-sample-english');
+  await page.click('[data-testid="book-ed-ar"]'); await page.waitForTimeout(2500);
+  check((await page.locator('[data-testid="book-protocol"]').getAttribute('lang')) === 'ar', 'the Arabic edition of the sample');
+  await shot('5b-trial-sample-arabic');
   const w = await page.evaluate(() => document.documentElement.scrollWidth);
   check(w <= 390, `no sideways scroll (${w})`);
   await closeBook();
