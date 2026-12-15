@@ -10,7 +10,9 @@
 import { NextResponse } from 'next/server';
 import { createClient } from '@supabase/supabase-js';
 import { createClient as createSessionClient } from '@/lib/supabase/server';
-import { buildDigest } from '@/lib/weeklyDigest';
+import { buildDigest, withDigestLang } from '@/lib/weeklyDigest';
+import { ownerTrFor } from '@/lib/i18n/ownerServerTr';
+import { langOfSettings } from '@/lib/i18n/core';
 import { loadDigestInput } from '@/lib/weeklyDigestLoad';
 import { isYomTov } from '@/lib/greetings/calendar';
 import { requireActiveTenant } from '@/lib/planGuard';
@@ -41,7 +43,8 @@ export async function GET() {
     if (sErr) throw new Error(`settings read failed: ${sErr.message}`);
 
     const input = await loadDigestInput(admin, String(tenantId), settings, new Date(), isYomTov);
-    const digest = buildDigest(input);
+    // In her language (settings.branding.language, already in SETTINGS_COLS).
+    const digest = withDigestLang(ownerTrFor(langOfSettings(settings)), () => buildDigest(input));
     return NextResponse.json({ success: true, digest }, { headers: { 'Cache-Control': 'no-store' } });
   } catch (e) {
     console.error('[weekly-digest] failed:', e instanceof Error ? e.message : String(e));

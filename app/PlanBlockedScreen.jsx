@@ -33,20 +33,21 @@ import BrandImage from "@/app/BrandImage";
 import { ICON_FLOWER } from "@/lib/brand";
 import { supportWhatsAppUrl, KALMEA_SUPPORT_WHATSAPP_DISPLAY } from "@/lib/support";
 import { tr, trv, uiDir } from "@/lib/i18n/tr";
+// In her language: lib/planCopyOwner.ts is lib/planCopy's wording as tr() templates.
 import {
-  blockedNoticeHe,
-  blockedClientsNoteHe,
-  planPayCtaHe,
-  PLAN_PAY_HINT_HE,
-  PRICE_LINE_HE,
-  CTA_WHATSAPP_HE,
-  CTA_RENEW_HINT_HE,
-} from "@/lib/planCopy";
+  blockedNoticeText,
+  blockedClientsNoteText,
+  planPayCtaText,
+  planPayHintText,
+  priceLineText,
+  ctaWhatsappText,
+  ctaRenewHintText,
+} from "@/lib/planCopyOwner";
 
 const BillingCard = dynamic(() => import("./BillingCard"), { ssr: false });
 
 export default function PlanBlockedScreen({ plan, businessName = "", isDemo = false, toast, onSignOut, cta = null, recheck = null }) {
-  const { title, body } = blockedNoticeHe(plan?.status, plan?.trialEndsAt);
+  const { title, body } = blockedNoticeText(plan?.status, plan?.trialEndsAt);
   // The automatic re-check on return / every 30 seconds is the effect below; the button runs `recheck` on demand.
   const [checking, setChecking] = useState(false);
   // Her own data, while the system is closed (2026-11-16 audit): /api/business/export, one CSV per table.
@@ -71,7 +72,11 @@ export default function PlanBlockedScreen({ plan, businessName = "", isDemo = fa
     setChecking(true);
     try {
       const reopened = await recheck();
-      if (!reopened) toast?.("עדיין לא רואים את התשלום. אם שילמת עכשיו, זה יכול לקחת דקה. המסך יתעדכן לבד.");
+      // The plan is activated BY HAND after the payment arrives (lib/planPay.ts; with no pay link, after a WhatsApp chat),
+      // so no "it takes a minute": she is told who opens it and roughly when. The screen does reopen by itself (the effect below).
+      if (!reopened) toast?.(planPayUrl()
+        ? tr("עדיין לא רואים את התשלום. אחרי שהתשלום מגיע אני פותחת את החשבון ידנית, בדרך כלל באותו יום. המסך ייפתח לבד ברגע שזה קורה.")
+        : tr("עדיין לא רואים את התשלום. אחרי ששלחת אישור תשלום בוואטסאפ, אני פותחת את החשבון ידנית, בדרך כלל תוך כמה שעות. המסך ייפתח לבד ברגע שזה קורה."));
     } finally { setChecking(false); }
   };
   const wa = supportWhatsAppUrl();
@@ -81,7 +86,7 @@ export default function PlanBlockedScreen({ plan, businessName = "", isDemo = fa
   const payUrl = showPrice ? planPayUrl() : null;
   const price = Number(plan?.planPrice) > 0 ? Number(plan.planPrice) : PLAN_PRICES.launch;
   // Her public page stays open a few more days after the trial (lib/planState publicGraceDays): say until when.
-  const clientsNote = blockedClientsNoteHe(plan ? publicGraceEndsAt(plan) : null);
+  const clientsNote = blockedClientsNoteText(plan ? publicGraceEndsAt(plan) : null);
 
   // She paid (BillingCard, or we activated her by hand after a WhatsApp chat): open the system by itself, no refresh needed.
   // Checked when she comes back to the tab (the card page opens in another one) and every 30 seconds while it is open.
@@ -150,7 +155,7 @@ export default function PlanBlockedScreen({ plan, businessName = "", isDemo = fa
           <h1 className="serif" style={{ margin: "0 0 10px", fontSize: "var(--t-2xl)", fontWeight: 600, color: "var(--brand-accent)" }}>{trv(title)}</h1>
           <p style={{ margin: "0 0 10px", fontSize: "var(--t-md)", lineHeight: 1.7, color: "var(--ink-2)" }}>{trv(body)}</p>
           {showPrice && (
-            <p data-testid="plan-blocked-price" style={{ margin: "0 0 10px", fontSize: "var(--t-md)", fontWeight: 700, color: "var(--ink)" }}>{PRICE_LINE_HE}</p>
+            <p data-testid="plan-blocked-price" style={{ margin: "0 0 10px", fontSize: "var(--t-md)", fontWeight: 700, color: "var(--ink)" }}>{priceLineText()}</p>
           )}
           <p style={{ margin: "0 0 20px", fontSize: "var(--t-sm)", lineHeight: 1.65, color: "var(--ink-3)" }}>{clientsNote}</p>
 
@@ -165,10 +170,10 @@ export default function PlanBlockedScreen({ plan, businessName = "", isDemo = fa
                 data-testid="plan-blocked-pay"
                 style={{ display: "flex", alignItems: "center", justifyContent: "center", minHeight: 48, background: "var(--brand-accent)", color: "var(--brand-contrast, #FFFFFF)", fontSize: "var(--t-md)", fontWeight: 600, borderRadius: "var(--r-sm)", textDecoration: "none" }}
               >
-                {planPayCtaHe(price)}
+                {planPayCtaText(price)}
               </a>
             ) : null}
-            {payUrl ? <p style={{ margin: 0, fontSize: "var(--t-sm)", lineHeight: 1.6, color: "var(--ink-3)" }}>{PLAN_PAY_HINT_HE}</p> : null}
+            {payUrl ? <p style={{ margin: 0, fontSize: "var(--t-sm)", lineHeight: 1.6, color: "var(--ink-3)" }}>{planPayHintText()}</p> : null}
             {wa ? (
               <a
                 href={wa}
@@ -191,11 +196,11 @@ export default function PlanBlockedScreen({ plan, businessName = "", isDemo = fa
                   textDecoration: "none",
                 }}
               >
-                {CTA_WHATSAPP_HE}
+                {ctaWhatsappText()}
               </a>
             ) : null}
             <p style={{ margin: 0, fontSize: "var(--t-sm)", color: "var(--ink-3)" }}>
-              {CTA_RENEW_HINT_HE}{wa ? "" : ` ${KALMEA_SUPPORT_WHATSAPP_DISPLAY}`}
+              {ctaRenewHintText()}{wa ? "" : ` ${KALMEA_SUPPORT_WHATSAPP_DISPLAY}`}
             </p>
           </div>
         </section>

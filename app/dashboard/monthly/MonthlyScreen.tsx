@@ -11,18 +11,21 @@
 
 import { useEffect, useState, type CSSProperties } from 'react';
 import type { MonthFull, Change } from '@/lib/monthlyFull';
-import { tr, trv, uiDir } from "@/lib/i18n/tr";
+import { tr, trv, uiDir, getActiveLang } from "@/lib/i18n/tr";
+import { localeOf } from "@/lib/i18n/core";
+import { useOwnerLang } from "@/app/useOwnerLang";
 
 type Payload = { report: MonthFull; months: { key: string; label: string; current: boolean }[]; noticeOn: boolean; needsStatus: boolean };
 type State = { status: 'loading' } | { status: 'error'; message: string } | ({ status: 'ok' } & Payload);
 
-const money = (n: number) => `₪${Math.round(n).toLocaleString('he-IL')}`;
+// Western digits in every language (localeOf keeps Arabic on latn digits).
+const money = (n: number) => `₪${Math.round(n).toLocaleString(localeOf(getActiveLang()))}`;
 
 function changeNote(c: Change, inPrev: string, isMoney: boolean): { text: string; tone: 'good' | 'flat' | 'down' } {
   const prev = isMoney ? money(c.prev) : String(c.prev);
-  if (c.pct === null) return { text: `${inPrev}: ${prev}`, tone: 'flat' };
-  if (c.dir === 'same') return { text: tr("כמו {0} ({1})", [inPrev, prev]), tone: 'flat' };
-  return { text: tr("{0} של {1}% ({2}: {3})", [c.dir === 'up' ? 'עלייה' : 'ירידה', c.pct, inPrev, prev]), tone: c.dir === 'up' ? 'good' : 'down' };
+  if (c.pct === null) return { text: `${trv(inPrev)}: ${prev}`, tone: 'flat' };
+  if (c.dir === 'same') return { text: tr("כמו {0} ({1})", [trv(inPrev), prev]), tone: 'flat' };
+  return { text: tr("{0} של {1}% ({2}: {3})", [c.dir === 'up' ? tr('עלייה') : tr('ירידה'), c.pct, trv(inPrev), prev]), tone: c.dir === 'up' ? 'good' : 'down' };
 }
 
 function readMonthParam(): string {
@@ -30,6 +33,8 @@ function readMonthParam(): string {
 }
 
 export default function MonthlyScreen() {
+  // Her language, also when this page is opened straight from the monthly push (app/useOwnerLang.ts).
+  useOwnerLang();
   const [state, setState] = useState<State>({ status: 'loading' });
   const [month, setMonth] = useState<string | null>(null);
 
@@ -74,7 +79,7 @@ export default function MonthlyScreen() {
           const tiles = [
             { key: 'income', label: r.netOfVat ? tr("הכנסות (לפני מע\"מ)") : tr("הכנסות"), value: money(r.income.cur), note: inc },
             { key: 'visits', label: tr("ביקורים"), value: String(r.visits.cur), note: vis },
-            { key: 'avg', label: tr("ממוצע לביקור"), value: r.avgPerVisit === null ? 'אין עדיין' : money(r.avgPerVisit), note: { text: tr("לטיפול ששולם"), tone: 'flat' as const } },
+            { key: 'avg', label: tr("ממוצע לביקור"), value: r.avgPerVisit === null ? tr('אין עדיין') : money(r.avgPerVisit), note: { text: tr("לטיפול ששולם"), tone: 'flat' as const } },
             { key: 'clients', label: tr("לקוחות חדשות"), value: String(r.newClients), note: { text: r.returningClients === 1 ? tr("ועוד לקוחה אחת שחזרה") : tr("ועוד {0} שחזרו", [r.returningClients]), tone: 'flat' as const } },
           ];
           const maxTop = Math.max(1, ...r.top.map((t) => t.income));
@@ -143,13 +148,13 @@ export default function MonthlyScreen() {
                     <section aria-label={tr("מוצרים ושוברים")} data-testid="monthly-extras" style={{ ...card, marginTop: 14, display: 'flex', flexDirection: 'column', gap: 6 }}>
                       {r.products && (
                         <p style={{ fontSize: 'var(--t-sm)', margin: 0, lineHeight: 1.6 }}>
-                          <strong>{tr("מוצרים:")}</strong> {r.products.units > 0 ? `${r.products.units === 1 ? 'נמכר מוצר אחד' : `נמכרו ${r.products.units} מוצרים`}, ${money(r.products.income)}` : tr("לא נמכרו מוצרים החודש")}
+                          <strong>{tr("מוצרים:")}</strong> {r.products.units > 0 ? (r.products.units === 1 ? tr('נמכר מוצר אחד, {0}', [money(r.products.income)]) : tr('נמכרו {0} מוצרים, {1}', [r.products.units, money(r.products.income)])) : tr("לא נמכרו מוצרים החודש")}
                         </p>
                       )}
                       {r.vouchers && (
                         <p style={{ fontSize: 'var(--t-sm)', margin: 0, lineHeight: 1.6 }}>
-                          <strong>{tr("שוברי מתנה:")}</strong> {r.vouchers.soldCount > 0 ? `${r.vouchers.soldCount === 1 ? 'שובר אחד נמכר' : `${r.vouchers.soldCount} נמכרו`} (${money(r.vouchers.soldAmount)})` : tr("לא נמכרו שוברים")}
-                          {r.vouchers.redeemedCount !== null && `, ${r.vouchers.redeemedCount === 0 ? 'אף שובר לא מומש' : r.vouchers.redeemedCount === 1 ? `מימוש אחד (${money(r.vouchers.redeemedAmount || 0)})` : `${r.vouchers.redeemedCount} מימושים (${money(r.vouchers.redeemedAmount || 0)})`}`}
+                          <strong>{tr("שוברי מתנה:")}</strong> {r.vouchers.soldCount > 0 ? (r.vouchers.soldCount === 1 ? tr('שובר אחד נמכר ({0})', [money(r.vouchers.soldAmount)]) : tr('{0} נמכרו ({1})', [r.vouchers.soldCount, money(r.vouchers.soldAmount)])) : tr("לא נמכרו שוברים")}
+                          {r.vouchers.redeemedCount !== null && `, ${r.vouchers.redeemedCount === 0 ? tr('אף שובר לא מומש') : r.vouchers.redeemedCount === 1 ? tr('מימוש אחד ({0})', [money(r.vouchers.redeemedAmount || 0)]) : tr('{0} מימושים ({1})', [r.vouchers.redeemedCount, money(r.vouchers.redeemedAmount || 0)])}`}
                         </p>
                       )}
                     </section>

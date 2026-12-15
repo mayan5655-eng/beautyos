@@ -103,7 +103,62 @@ const OWNER_FILES = [
       'app/TeamReport.jsx',
       'lib/myDay.js',
       'lib/closingList.js',
+      // 2026-12-15 (owner i18n fix): screens that had no tr() at all, and the standalone routes.
+      'app/onboarding/page.tsx',
+      'app/MembershipsPanel.jsx', 'app/MembershipClientCard.jsx', 'app/MembershipTill.jsx',
+      'app/PhoneGate.tsx', 'app/PhoneVerifyForm.tsx',
+      'app/dashboard/academy/AcademyViews.tsx', 'app/dashboard/academy/FinishButton.tsx', 'app/dashboard/academy/PrintButton.tsx',
     ];
+
+// lib modules that build her words with tr() (in her language on her screens, Hebrew on the server unless a route passes one):
+// their tr("...") keys are collected, but they are NOT lookups (their other Hebrew literals are data, WhatsApp texts or comparisons).
+const OWNER_TR_FILES = [
+  'lib/planCopyOwner.ts', 'lib/trialNudges.ts', 'lib/waStatusLabel.js', 'lib/upgradesStore.ts', 'lib/academy.ts', 'lib/membershipText.ts',
+  'lib/weeklyDigest.ts', 'lib/monthlyFull.ts',
+];
+
+// Every Hebrew literal here is a text she sees, whatever its length (constants shown through trv()).
+const OWNER_LONG_LOOKUPS = ['lib/upgradesStore.ts'];
+
+// API routes whose refusals reach her toasts. The app's toast shows trv(message) (app/beautyos.jsx), and the screens in this list
+// show setError(trv(j.error)), so a message is translated when it is a key word for word. Only the values of error / message
+// properties and the argument of a bad()-style helper are collected: the rest of a route's Hebrew (WhatsApp texts to clients,
+// AI prompts) is not her UI. Messages built with a name or a number inside stay Hebrew (listed in fix-owner-i18n.md).
+const OWNER_API_DIRS = ['app/api/vouchers', 'app/api/billing', 'app/api/advisor', 'app/api/memberships', 'app/api/clients', 'app/api/settings',
+  'app/api/team', 'app/api/reviews', 'app/api/leads', 'app/api/products', 'app/api/forms', 'app/api/import-file', 'app/api/slots',
+  'app/api/grow', 'app/api/business', 'app/api/phone', 'app/api/help-chat', 'app/api/monthly-report', 'app/api/weekly-digest',
+  'app/api/greetings', 'app/api/rebook', 'app/api/messages', 'app/api/waitlist', 'app/api/automations', 'app/api/referrals'];
+const OWNER_ERROR_LIBS = ['lib/memberships.ts', 'lib/planCopy.ts'];
+function filesUnder(dir) {
+  if (!fs.existsSync(dir)) return [];
+  const out = [];
+  for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+    const p = `${dir}/${e.name}`;
+    if (e.isDirectory()) out.push(...filesUnder(p));
+    else if (/\.(ts|tsx|js|jsx)$/.test(e.name)) out.push(p);
+  }
+  return out;
+}
+
+// Texts a module enumerates itself (every variant it can show): the help page with each gate on and off, the AI refusals.
+async function enumerated() {
+  const out = new Set();
+  try {
+    const help = await import('../lib/helpSections.ts');
+    for (const t of help.allHelpTexts()) out.add(t);
+    const caps = await import('../lib/ai/capMessages.ts');
+    for (const t of caps.allCapTexts()) out.add(t);
+  } catch (e) {
+    // Older node without type stripping: say so loudly, the check must not pass silently on less.
+    console.error('[i18n-extract] could not load the enumerated owner texts:', e.message);
+    process.exitCode = 1;
+  }
+  return [...out];
+}
+const OWNER_ENUMERATED = await enumerated();
+
+// Constant lists in app/beautyos.jsx whose long texts are shown through trv() (the onboarding tour's step texts).
+const OWNER_CONST_ARRAYS = { 'app/beautyos.jsx': ['TOUR_STEPS'] };
 
 export const SURFACES = {
   public: {
@@ -126,23 +181,54 @@ export const SURFACES = {
     ],
   },
   owner: {
-    files: OWNER_FILES,
+    files: [...OWNER_FILES, ...OWNER_TR_FILES],
     // ...and the lib modules whose label maps a screen shows as {trv(MAP[k])}.
     lookups: [...OWNER_FILES, 'lib/featureFlags.ts', 'lib/giftVoucherDesign.ts', 'lib/giftVouchers.ts', 'lib/goals.ts',
       'lib/grow/refundFollowups.ts', 'lib/helpSections.ts', 'lib/leads/buildRows.ts', 'lib/leads/statuses.ts', 'lib/products.ts',
-      'lib/viewMode.ts', 'lib/publicLanding.ts', 'lib/greetings/greetings.js'],
+      'lib/viewMode.ts', 'lib/publicLanding.ts', 'lib/greetings/greetings.js',
+      'lib/waStatusLabel.js', 'lib/memberships.ts', 'lib/monthlyFull.ts'],
     // In the owner's app a lookup is a label from a constant list (shown through trv/tr(x)): short. Longer literals
     // there are WhatsApp texts to clients, which stay Hebrew for now.
     lookupMaxLen: 40,
   },
 };
 
-function keysOf(file, { lookup, maxLen = Infinity }) {
+// A CSS selector is code, never a key (the tour's 'button[aria-label="היום"]' once landed in the tables as five junk keys).
+const isSelector = (v) => /^[a-z]+\[|^\[data-/.test(v);
+
+function keysOf(file, { lookup, maxLen = Infinity, errorsOnly = false, constArrays = [] }) {
   if (!fs.existsSync(file)) return [];
   // raw: the real source, not the Hebrew view the test runner gives tests (scripts/test-source-view.mjs).
   const src = fs.readFileSync(file, { encoding: 'utf8', raw: true }).replace(/\r\n/g, '\n');
   const ast = parse(src, { sourceType: 'module', plugins: ['jsx', 'typescript'] });
   const out = new Set();
+  const add = (v) => { if (HEB.test(v) && !isSelector(v)) out.add(v); };
+  if (errorsOnly) {
+    traverse(ast, {
+      StringLiteral(path) {
+        const v = path.node.value;
+        if (!HEB.test(v)) return;
+        const p = path.parentPath.node;
+        const key = p.type === 'ObjectProperty' && path.key === 'value' ? (p.key.name || p.key.value) : '';
+        const callee = p.type === 'CallExpression' && p.callee.type === 'Identifier' ? p.callee.name : '';
+        if (['error', 'message', 'msg'].includes(key) || /^(bad|fail|err|badRequest|refuse|deny|reject|tooMany|notAllowed)$/.test(callee)) add(v);
+      },
+    });
+    return [...out];
+  }
+  if (constArrays.length) {
+    traverse(ast, {
+      VariableDeclarator(path) {
+        if (path.node.id.type !== 'Identifier' || !constArrays.includes(path.node.id.name)) return;
+        path.traverse({
+          StringLiteral(p) {
+            const k = p.parentPath.node.type === 'ObjectProperty' && p.key === 'value' ? (p.parentPath.node.key.name || '') : '';
+            if (k !== 'selector') add(p.node.value);
+          },
+        });
+      },
+    });
+  }
   traverse(ast, {
     CallExpression(path) {
       const c = path.node.callee;
@@ -150,16 +236,16 @@ function keysOf(file, { lookup, maxLen = Infinity }) {
       // tr("..."), and trFor(lang)("...")
       if (!['tr', 'T', 'trFor'].includes(name)) return;
       const a = path.node.arguments[0];
-      if (a && a.type === 'StringLiteral' && HEB.test(a.value)) out.add(a.value);
+      if (a && a.type === 'StringLiteral' && HEB.test(a.value)) add(a.value);
     },
     StringLiteral(path) {
       if (!lookup || !HEB.test(path.node.value) || path.node.value.length > maxLen) return;
-      out.add(path.node.value);
+      add(path.node.value);
     },
     TemplateLiteral(path) {
       if (!lookup) return;
       const n = path.node;
-      if (n.expressions.length === 0 && HEB.test(n.quasis[0].value.cooked || '') && n.quasis[0].value.cooked.length <= maxLen) out.add(n.quasis[0].value.cooked);
+      if (n.expressions.length === 0 && HEB.test(n.quasis[0].value.cooked || '') && n.quasis[0].value.cooked.length <= maxLen) add(n.quasis[0].value.cooked);
     },
   });
   return [...out];
@@ -170,6 +256,12 @@ export function collect(surface) {
   const all = new Set();
   for (const f of cfg.files) for (const k of keysOf(f, { lookup: false })) all.add(k);
   for (const f of cfg.lookups) for (const k of keysOf(f, { lookup: true, maxLen: cfg.lookupMaxLen })) all.add(k);
+  if (surface === 'owner') {
+    for (const f of OWNER_LONG_LOOKUPS) for (const k of keysOf(f, { lookup: true })) all.add(k);
+    for (const f of [...OWNER_API_DIRS.flatMap(filesUnder), ...OWNER_ERROR_LIBS]) for (const k of keysOf(f, { lookup: false, errorsOnly: true })) all.add(k);
+    for (const [f, names] of Object.entries(OWNER_CONST_ARRAYS)) for (const k of keysOf(f, { lookup: false, constArrays: names })) all.add(k);
+    for (const k of OWNER_ENUMERATED) all.add(k);
+  }
   return [...all].sort();
 }
 

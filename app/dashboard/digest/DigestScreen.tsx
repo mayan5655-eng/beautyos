@@ -12,20 +12,24 @@ import { useEffect, useState } from 'react';
 import type { Digest, Change } from '@/lib/weeklyDigest';
 import { shortDay } from '@/lib/weeklyDigest';
 import { tr, trv, uiDir } from "@/lib/i18n/tr";
+import { useOwnerLang } from "@/app/useOwnerLang";
 
 type State = { status: 'loading' } | { status: 'error'; message: string } | { status: 'ok'; digest: Digest | null };
 
-const money = (n: number) => `₪${Math.round(n).toLocaleString('he-IL')}`;
+// Western digits in every language (en-US grouping, the same as he-IL gave).
+const money = (n: number) => `₪${Math.round(n).toLocaleString('en-US')}`;
 
 function changeNote(c: Change, isMoney = false, lowerIsBetter = false): { text: string; tone: 'good' | 'bad' | 'flat' } {
   const prev = isMoney ? money(c.prev) : String(c.prev);
   if (c.dir === 'same') return { text: tr("כמו בשבוע שלפניו ({0})", [prev]), tone: 'flat' };
   const good = lowerIsBetter ? c.dir === 'down' : c.dir === 'up';
-  const word = c.dir === 'up' ? 'עלייה' : 'ירידה';
+  const word = c.dir === 'up' ? tr('עלייה') : tr('ירידה');
   return { text: c.pct !== null ? tr("{0} של {1}% (לפני כן {2})", [word, c.pct, prev]) : tr("בשבוע שלפניו {0}", [prev]), tone: good ? 'good' : c.pct === null ? 'flat' : 'bad' };
 }
 
 export default function DigestScreen() {
+  // Her language, also when this page is opened straight from the Sunday push (app/useOwnerLang.ts).
+  useOwnerLang();
   const [state, setState] = useState<State>({ status: 'loading' });
 
   useEffect(() => {
@@ -72,7 +76,7 @@ export default function DigestScreen() {
         return (
           <>
             <p style={{ fontSize: 'var(--t-sm)', color: 'var(--ink-2)', marginTop: 4 }}>
-              {tr("השבוע שעבר, ראשון")} {shortDay(d.weeks.last.from)} {tr("עד שבת")} {shortDay(d.weeks.last.to)}{tr(", לעומת השבוע שלפניו")}
+              {tr("השבוע שעבר, ראשון {0} עד שבת {1}, לעומת השבוע שלפניו", [shortDay(d.weeks.last.from), shortDay(d.weeks.last.to)])}
             </p>
 
             <section aria-label={tr("המספרים של השבוע")} style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10, marginTop: 14 }}>

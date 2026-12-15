@@ -16,7 +16,9 @@ import { fanOut } from "../../../lib/cronFanout.js";
 import { readAllRows } from "../../../lib/pagedRead.js";
 import { isYomTov } from "../../../lib/greetings/calendar.ts";
 import { isDemoTenantId } from "../../../lib/demoTenants.ts";
-import { monthlyCronDue, monthlyNoticeOn, monthlyNotice, defaultReportMonth, monthKey, monthBounds } from "../../../lib/monthlyFull.ts";
+import { monthlyCronDue, monthlyNoticeOn, monthlyNotice, defaultReportMonth, monthKey, monthBounds, withMonthLang } from "../../../lib/monthlyFull.ts";
+import { ownerTrFor } from "../../../lib/i18n/ownerServerTr.ts";
+import { langOfSettings } from "../../../lib/i18n/core.ts";
 import { loadMonthFull } from "../../../lib/monthlyFullLoad.ts";
 
 export const maxDuration = 120;
@@ -39,7 +41,7 @@ export async function POST(request) {
     const due = monthlyCronDue(now, isYomTov);
     if (!due.run) return Response.json({ success: true, sent: 0, skipped: due.reason });
 
-    const s = await readAllRows(supabase, "settings", { columns: "tenant_id, business_phone, automations, business_tax_status", order: "tenant_id" });
+    const s = await readAllRows(supabase, "settings", { columns: "tenant_id, business_phone, automations, business_tax_status, branding", order: "tenant_id" });
     if (s.error) throw new Error(`settings read failed: ${s.error.message}`);
     if (!s.complete) throw new Error(`settings could not be read completely (${s.fetched}/${s.total})`);
     const wanted = (s.data || []).filter((r) => monthlyNoticeOn(r) && !isDemoTenantId(String(r.tenant_id)));
@@ -48,8 +50,10 @@ export async function POST(request) {
     const month = defaultReportMonth(now);
     const { outcomes, summary } = await fanOut(wanted, async (r) => {
       if (await alreadySent(r.tenant_id, now)) return "duplicate";
-      const report = await loadMonthFull(supabase, r.tenant_id, r, month, now);
-      const n = monthlyNotice(report);
+      // In her language (settings.branding.language): the report's sentences and the push built from them.
+      const t = ownerTrFor(langOfSettings(r));
+      const report = await loadMonthFull(supabase, r.tenant_id, r, month, now, t);
+      const n = withMonthLang(t, () => monthlyNotice(report));
       if (!n) return "empty";
       await notifyOwner({ tenantId: r.tenant_id, kind: "monthly_report", title: n.title, body: n.body, settingsRow: r, url: `/dashboard/monthly?m=${monthKey(month)}`, whatsapp: false });
       return "sent";

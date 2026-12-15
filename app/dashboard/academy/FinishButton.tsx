@@ -4,6 +4,7 @@
 // "סיימתי": marks the lesson done (POST /api/academy/progress). Says "done" only after the server answered success; a failure
 // says so and the button stays. Tapping again on a lesson already done writes nothing new (the server keeps the first time).
 import { useState } from 'react';
+import { tr } from "@/lib/i18n/tr";
 
 type Props = { lessonId: string; initiallyDone: boolean; courseDoneAlready?: boolean; nextHref: string | null; certificateHref: string };
 
@@ -24,7 +25,7 @@ export default function FinishButton({ lessonId, initiallyDone, courseDoneAlread
       setDone(true);
       setCourseDone(!!j.certificate);
     } catch {
-      setError('לא הצלחנו לשמור כרגע. אפשר לנסות שוב בעוד רגע.');
+      setError(tr("לא הצלחנו לשמור כרגע. אפשר לנסות שוב בעוד רגע."));
     } finally {
       setBusy(false);
     }
@@ -37,12 +38,12 @@ export default function FinishButton({ lessonId, initiallyDone, courseDoneAlread
     <div style={{ margin: '18px 0 0' }} aria-live="polite">
       {!done ? (
         <button type="button" onClick={finish} disabled={busy} style={{ ...btn, opacity: busy ? 0.6 : 1 }} data-testid="academy-finish">
-          {busy ? 'שומרת...' : 'סיימתי'}
+          {busy ? tr("שומרת...") : tr("סיימתי")}
         </button>
       ) : (
         <div style={{ display: 'flex', alignItems: 'center', gap: 12, flexWrap: 'wrap' }}>
-          <span style={{ fontSize: 'var(--t-lg)', fontWeight: 700, color: 'var(--k-green)' }}>✓ השיעור הזה מאחורייך, כל הכבוד!</span>
-          {courseDone ? <a href={certificateHref} style={link}>לתעודת הסיום</a> : nextHref ? <a href={nextHref} style={link}>לשיעור הבא</a> : null}
+          <span style={{ fontSize: 'var(--t-lg)', fontWeight: 700, color: 'var(--k-green)' }}>{tr("✓ השיעור הזה מאחורייך, כל הכבוד!")}</span>
+          {courseDone ? <a href={certificateHref} style={link}>{tr("לתעודת הסיום")}</a> : nextHref ? <a href={nextHref} style={link}>{tr("לשיעור הבא")}</a> : null}
         </div>
       )}
       {error && <p role="alert" style={{ color: 'var(--danger)', fontSize: 'var(--t-md)', margin: '8px 0 0' }}>{error}</p>}

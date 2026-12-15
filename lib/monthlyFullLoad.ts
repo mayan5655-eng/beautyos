@@ -14,7 +14,8 @@ import { giftVouchersVisible } from './giftVouchers.ts';
 import { productsVisible } from './products.ts';
 import { previousMonth } from './monthlyReport.ts';
 import { winbackDaysOf } from './clientActivity.ts';
-import { buildMonthFull, monthBounds, type MonthRef, type MonthFull } from './monthlyFull.ts';
+import { buildMonthFull, monthBounds, withMonthLang, type MonthRef, type MonthFull } from './monthlyFull.ts';
+import type { Args } from './i18n/tr.ts';
 
 type Db = { from: (table: string) => any }; // eslint-disable-line @typescript-eslint/no-explicit-any
 
@@ -43,7 +44,8 @@ export async function readDroppingMissing(db: Db, table: string, opts: { columns
   }
 }
 
-export async function loadMonthFull(db: Db, tenantId: string, settings: MonthlySettings, month: MonthRef, now: Date): Promise<MonthFull> {
+// t: her language for the report's sentences (lib/i18n/ownerServerTr.ts ownerTrFor); omitted, Hebrew.
+export async function loadMonthFull(db: Db, tenantId: string, settings: MonthlySettings, month: MonthRef, now: Date, t?: (he: string, args?: Args) => string): Promise<MonthFull> {
   const prev = previousMonth(month.year, month.month);
   // A day early and a day late: a bare date bound is UTC midnight, two or three hours off the Israeli day. Cut by Israeli day later.
   const since = dayBefore(monthBounds(prev).from);
@@ -81,7 +83,7 @@ export async function loadMonthFull(db: Db, tenantId: string, settings: MonthlyS
     ledger = l.error ? null : (l.data || []);
   }
 
-  return buildMonthFull({
+  return withMonthLang(t, () => buildMonthFull({
     month, now,
     receipts: liveReceipts(rc.data || [], voids),
     appointments: ap.data || [],
@@ -91,5 +93,5 @@ export async function loadMonthFull(db: Db, tenantId: string, settings: MonthlyS
     showProducts, showVouchers, voucherLedger: ledger,
     // The win-back button on the page opens a list cut at her win-back period: the same threshold here.
     lapsedMinDays: winbackDaysOf(settings?.automations),
-  });
+  }));
 }

@@ -76,10 +76,10 @@ export default function BillingCard({ pc, pcTint, toast, isDemo }) {
     try {
       const r = await fetch('/api/billing/card', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ consent: consentOk === true }) });
       const j = await r.json().catch(() => null);
-      if (!r.ok || !j?.success) { const m = j?.error || 'לא הצלחנו לפתוח את דף הכרטיס'; setCardErr(m); toast?.(m, 'error'); return; }
+      if (!r.ok || !j?.success) { const m = j?.error || tr("לא הצלחנו לפתוח את דף הכרטיס"); setCardErr(m); toast?.(m, 'error'); return; }
       window.location.assign(j.url);
     } catch {
-      setCardErr(tr("אין חיבור. דף הכרטיס לא נפתח, נסי שוב")); toast?.('אין חיבור. דף הכרטיס לא נפתח, נסי שוב', 'error');
+      setCardErr(tr("אין חיבור. דף הכרטיס לא נפתח, נסי שוב")); toast?.(tr("אין חיבור. דף הכרטיס לא נפתח, נסי שוב"), 'error');
     } finally { setBusy(false); }
   };
 
@@ -98,12 +98,12 @@ export default function BillingCard({ pc, pcTint, toast, isDemo }) {
       } catch { r = null; }
       if (r && r.ok && j?.success) {
         settleIntent(key);
-        toast?.('החבילה נוספה, אפשר להמשיך ליצור');
+        toast?.(tr("החבילה נוספה, אפשר להמשיך ליצור"));
         setConfirmPack(null);
         await load();
         return;
       }
-      if (r && isFinalRefusal(r.status, j)) { settleIntent(key); toast?.(j?.error || 'החיוב לא הצליח, נסי שוב', 'error'); return; }
+      if (r && isFinalRefusal(r.status, j)) { settleIntent(key); toast?.(j?.error || tr("החיוב לא הצליח, נסי שוב"), 'error'); return; }
       toast?.(LOST_ANSWER_HE, 'info');
       const a = await requestStatus(rid);
       const v = requestVerdict(a);
@@ -120,12 +120,12 @@ export default function BillingCard({ pc, pcTint, toast, isDemo }) {
     try {
       const r = await fetch('/api/billing/period', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ period, consent: periodOk === true }) });
       const j = await r.json().catch(() => null);
-      if (!r.ok || !j?.success) { toast?.(j?.error || 'לא הצלחנו לשמור, נסי שוב', 'error'); return; }
-      toast?.(j.pendingPeriod ? 'נשמר. המעבר ייכנס לתוקף בחידוש הבא' : 'נשמר, המסלול נשאר כמו שהיה');
+      if (!r.ok || !j?.success) { toast?.(j?.error || tr("לא הצלחנו לשמור, נסי שוב"), 'error'); return; }
+      toast?.(j.pendingPeriod ? tr("נשמר. המעבר ייכנס לתוקף בחידוש הבא") : tr("נשמר, המסלול נשאר כמו שהיה"));
       setPeriodAsk(null); setPeriodOk(false);
       await load();
     } catch {
-      toast?.('אין חיבור. לא נשמר, נסי שוב', 'error');
+      toast?.(tr("אין חיבור. לא נשמר, נסי שוב"), 'error');
     } finally { setBusy(false); }
   };
 
@@ -135,12 +135,12 @@ export default function BillingCard({ pc, pcTint, toast, isDemo }) {
     try {
       const r = await fetch('/api/billing/cancel', { method: 'POST' });
       const j = await r.json().catch(() => null);
-      if (!r.ok || !j?.success) { toast?.(j?.error || 'הביטול נכשל, נסי שוב', 'error'); return; }
-      toast?.('המנוי בוטל');
+      if (!r.ok || !j?.success) { toast?.(j?.error || tr("הביטול נכשל, נסי שוב"), 'error'); return; }
+      toast?.(tr("המנוי בוטל"));
       setConfirmCancel(false);
       await load();
     } catch {
-      toast?.('אין חיבור. המנוי לא בוטל, נסי שוב', 'error');
+      toast?.(tr("אין חיבור. המנוי לא בוטל, נסי שוב"), 'error');
     } finally { setBusy(false); }
   };
 
@@ -163,14 +163,14 @@ export default function BillingCard({ pc, pcTint, toast, isDemo }) {
     // A founder (lib/founder.ts): free plan for life; the card here is only for add-on packs she chooses.
     const founder = s.founder === true;
     let line;
-    if (founder) line = FOUNDER_BILLING_HE;
-    else if (sub?.status === 'canceled') line = `המנוי בוטל. את ממשיכה לעבוד עד ${day(sub.ends_at)}, ואז המערכת נסגרת עד לחידוש. כל הנתונים נשמרים.`;
-    else if (sub?.status === 'past_due') line = `החיוב האחרון נכשל. כדי להמשיך לעבוד בלי הפסקה, עדכני כרטיס${sub.graceEndsAt ? ` עד ${day(sub.graceEndsAt)}` : ''}. ננסה שוב אוטומטית בימים הקרובים.`;
-    else if (status === 'paused') line = 'החשבון מושהה בהסדר איתנו, והמערכת סגורה בינתיים. כדי לחדש אותו, כתבי לנו בוואטסאפ ונחזיר אותו לפעילות.';
-    else if (status === 'expired') line = s.configured ? 'המערכת סגורה עד לחידוש המנוי. הוספת כרטיס וחיוב יפתחו אותה מיד, עם כל הנתונים כמו שהיו.' : 'המערכת סגורה עד לחידוש המנוי. כל הנתונים נשמרים.';
-    else if (status === 'trial' || sub?.status === 'trialing') line = `תקופת ההתנסות עד ${day(s.plan.trialEndsAt || sub?.next_charge_at)}. ${hasCard ? `החיוב הראשון, ${money(nextPeriod === 'annual' && an ? an.yearly : s.plan.price)}, יהיה בתום ההתנסות.` : s.configured ? 'כדי שלא תהיה הפסקה, אפשר להוסיף כרטיס כבר עכשיו. לא יחויב כלום עד סוף ההתנסות.' : ''}`.trim();
-    else if (sub?.next_charge_at) line = `החיוב הבא: ${day(sub.next_charge_at)}.`;
-    else line = 'המנוי פעיל.';
+    if (founder) line = trv(FOUNDER_BILLING_HE);
+    else if (sub?.status === 'canceled') line = tr("המנוי בוטל. את ממשיכה לעבוד עד {0}, ואז המערכת נסגרת עד לחידוש. כל הנתונים נשמרים.", [day(sub.ends_at)]);
+    else if (sub?.status === 'past_due') line = sub.graceEndsAt ? tr("החיוב האחרון נכשל. כדי להמשיך לעבוד בלי הפסקה, עדכני כרטיס עד {0}. ננסה שוב אוטומטית בימים הקרובים.", [day(sub.graceEndsAt)]) : tr("החיוב האחרון נכשל. כדי להמשיך לעבוד בלי הפסקה, עדכני כרטיס. ננסה שוב אוטומטית בימים הקרובים.");
+    else if (status === 'paused') line = tr("החשבון מושהה בהסדר איתנו, והמערכת סגורה בינתיים. כדי לחדש אותו, כתבי לנו בוואטסאפ ונחזיר אותו לפעילות.");
+    else if (status === 'expired') line = s.configured ? tr("המערכת סגורה עד לחידוש המנוי. הוספת כרטיס וחיוב יפתחו אותה מיד, עם כל הנתונים כמו שהיו.") : tr("המערכת סגורה עד לחידוש המנוי. כל הנתונים נשמרים.");
+    else if (status === 'trial' || sub?.status === 'trialing') line = `${tr("תקופת ההתנסות עד {0}.", [day(s.plan.trialEndsAt || sub?.next_charge_at)])} ${hasCard ? tr("החיוב הראשון, {0}, יהיה בתום ההתנסות.", [money(nextPeriod === 'annual' && an ? an.yearly : s.plan.price)]) : s.configured ? tr("כדי שלא תהיה הפסקה, אפשר להוסיף כרטיס כבר עכשיו. לא יחויב כלום עד סוף ההתנסות.") : ''}`.trim();
+    else if (sub?.next_charge_at) line = tr("החיוב הבא: {0}.", [day(sub.next_charge_at)]);
+    else line = tr("המנוי פעיל.");
 
     body = (
       <>

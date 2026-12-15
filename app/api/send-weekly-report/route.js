@@ -24,7 +24,9 @@ import { resolveGoals, goalProgress } from "../../../lib/goals";
 import { buildWeeklyReport } from "../../../lib/weeklyReport";
 import { sourceLabelHe } from "../../../lib/leadSources";
 import { isPersonal } from "../../../lib/calendarKind";
-import { buildDigest, digestCronSlot, DIGEST_TITLE } from "../../../lib/weeklyDigest";
+import { buildDigest, digestCronSlot, DIGEST_TITLE, withDigestLang } from "../../../lib/weeklyDigest";
+import { ownerTrFor } from "../../../lib/i18n/ownerServerTr.ts";
+import { langOfSettings } from "../../../lib/i18n/core.ts";
 import { loadDigestInput } from "../../../lib/weeklyDigestLoad";
 import { isYomTov } from "../../../lib/greetings/calendar.ts";
 
@@ -116,7 +118,8 @@ async function alreadySent(tenantId, now) {
 async function digestFor(row, now) {
   if (await alreadySent(row.tenant_id, now)) return "duplicate";
   const input = await loadDigestInput(supabase, row.tenant_id, row, now, isYomTov);
-  const d = buildDigest(input);
+  // In her language (settings.branding.language, read with the row): the push body; the title is translated by notifyOwner.
+  const d = withDigestLang(ownerTrFor(langOfSettings(row)), () => buildDigest(input));
   if (!d) return "empty";
   // whatsapp: false, the digest never goes out as a WhatsApp, whatever owner_alert_whatsapp says.
   await notifyOwner({ tenantId: row.tenant_id, kind: "weekly_report", title: DIGEST_TITLE, body: d.body, settingsRow: row, url: "/dashboard/digest", whatsapp: false });
