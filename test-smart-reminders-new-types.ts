@@ -5,6 +5,7 @@
 import assert from 'node:assert/strict';
 import { runSmartReminders } from './lib/reminders/smartReminders.js';
 
+let seq = 0;
 function makeDb(tables: Record<string, any[]>) {
   return {
     from(table: string) {
@@ -15,7 +16,14 @@ function makeDb(tables: Record<string, any[]>) {
         eq(col: string, val: unknown) { rows = rows.filter((r) => r[col] === val); return chain; },
         in(col: string, vals: unknown[]) { rows = rows.filter((r) => vals.includes(r[col])); return chain; },
         range(from: number, to: number) { return Promise.resolve({ data: rows.slice(from, to + 1), error: null, count: rows.length }); },
-        insert(row: any) { (tables[table] = tables[table] || []).push(row); return Promise.resolve({ error: null }); },
+        insert(row: any) {
+          const stored = { id: `${table}-${++seq}`, ...row };
+          (tables[table] = tables[table] || []).push(stored);
+          const done = Promise.resolve({ error: null });
+          return { then: (res: any, rej: any) => done.then(res, rej), select: () => ({ maybeSingle: () => Promise.resolve({ data: { id: stored.id }, error: null }) }) };
+        },
+        limit(n: number) { return Promise.resolve({ data: rows.slice(0, n), error: null }); },
+        delete() { let gone = (_r: any) => true; const d: any = { eq(col: string, val: unknown) { const prev = gone; gone = (r: any) => prev(r) && r[col] === val; return d; }, then(res: any) { const arr = tables[table] || []; for (let i = arr.length - 1; i >= 0; i--) if (gone(arr[i])) arr.splice(i, 1); return Promise.resolve({ error: null }).then(res); } }; return d; },
         then(res: any) { return Promise.resolve({ data: rows, error: null }).then(res); },
       };
       return chain;

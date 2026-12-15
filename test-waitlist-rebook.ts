@@ -49,11 +49,17 @@ function makeDb(tables: Record<string, any[]>) {
         in(c: string, vs: any[]) { rows = rows.filter((r) => vs.includes(r[c])); return f; },
         gte(c: string, v: any) { rows = rows.filter((r) => r[c] >= v); return f; },
         order() { return f; },
+        limit(n: number) { return Promise.resolve({ data: rows.slice(0, n), error: null }); },
         like(c: string, p: string) { const re = new RegExp('^' + p.replace(/%/g, '.*') + '$'); rows = rows.filter((r) => re.test(String(r[c] ?? ''))); return f; },
         range(from: number, to: number) { return Promise.resolve({ data: rows.slice(from, to + 1), error: null, count: rows.length }); },
         update(p: any) { mode = 'update'; patch = p; return f; },
         insert(r: any) {
-          if (name === 'auto_reminders_log') { tables[name].push(r); return Promise.resolve({ error: null }); }
+          if (name === 'auto_reminders_log') {
+            // Awaitable, or .select('id').maybeSingle() for the smart reminders' claim-before-send.
+            const stored = { id: `${name}-${tables[name].length + 1}`, ...r }; tables[name].push(stored);
+            const done = Promise.resolve({ error: null });
+            return { then: (res: any, rej: any) => done.then(res, rej), select: () => ({ maybeSingle: () => Promise.resolve({ data: { id: stored.id }, error: null }) }) };
+          }
           mode = 'insert'; patch = r; return f;
         },
         maybeSingle() { return Promise.resolve({ data: rows[0] || null, error: null }); },

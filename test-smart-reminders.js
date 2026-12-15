@@ -52,6 +52,7 @@ const group = (n) => console.log(`\n── ${n} ${'─'.repeat(Math.max(0, 56 - 
 
 function makeDb(tables) {
   const counts = { total: 0, byTable: {} };
+  let seq = 0;
   const api = {
     counts,
     from(table) {
@@ -67,7 +68,16 @@ function makeDb(tables) {
           const slice = rows.slice(from, to + 1);
           return Promise.resolve({ data: slice, error: null, count: rows.length });
         },
-        insert(row) { tables[table] = tables[table] || []; tables[table].push(row); return Promise.resolve({ error: null }); },
+        // insert: awaitable as before, or .select('id').maybeSingle() for the claim-before-send (each row gets an id).
+        insert(row) {
+          tables[table] = tables[table] || [];
+          const stored = { id: `${table}-${++seq}`, ...row };
+          tables[table].push(stored);
+          const done = Promise.resolve({ error: null });
+          return { then: (res, rej) => done.then(res, rej), select: () => ({ maybeSingle: () => Promise.resolve({ data: { id: stored.id }, error: null }) }) };
+        },
+        limit(n) { return Promise.resolve({ data: rows.slice(0, n), error: null }); },
+        delete() { let gone = (r) => true; const d = { eq(col, val) { const prev = gone; gone = (r) => prev(r) && r[col] === val; return d; }, then(res) { const arr = tables[table] || []; for (let i = arr.length - 1; i >= 0; i--) if (gone(arr[i])) arr.splice(i, 1); return Promise.resolve({ error: null }).then(res); } }; return d; },
         then(res) { return Promise.resolve({ data: rows, error: null }).then(res); },
       };
       return chain;

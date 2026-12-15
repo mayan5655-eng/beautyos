@@ -190,6 +190,7 @@ export async function POST(request) {
       name: appt.name,
       type: "reminder",
       tenantId,
+      appointmentId: appt.id,
     });
 
     // queued (manual mode, or the central number fell back) is not a
