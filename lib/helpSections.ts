@@ -325,6 +325,11 @@ const WAITLIST_TWO = "שתי עזרות שמפעילים בהגדרות, תחת 
 export const HELP_OFF_REPLACE: ReadonlyArray<[HelpGate, string, string]> = [
   ["skinScan", "ארבעה כפתורים בראש הכרטיס: **וואטסאפ**, **✎ עריכה**, **+ קביעת תור**, ו־**סריקת עור AI**.", "שלושה כפתורים בראש הכרטיס: **וואטסאפ**, **✎ עריכה**, ו־**+ קביעת תור**."],
   ["grow", "סליקת אשראי דרך Grow, קבלות", "קבלות"],
+  // The settings tab line since owner decision 1 (tab "תשלומים וקבלות").
+  ["grow", "כאן גם סליקת אשראי דרך Grow וקבלות", "כאן גם קבלות"],
+  // The "חשבון" tab line (owner decision 1): the referral first, then the plan wording.
+  ["bizReferral", "המנוי שלך, חברה מביאה חברה, ", "המנוי שלך, "],
+  ["annual", "**חשבון**: המנוי שלך, ", "**חשבון**: המנוי, "],
   ["voucherOnline", " אם Grow מחובר, אפשר לקנות שובר גם אונליין מהדף שלך, והקונה שולחת אותו בעצמה בוואטסאפ.", ""],
   ["waitlist", WAITLIST_TWO, WAITLIST_ONE],
   ["rebook", WAITLIST_TWO, WAITLIST_ONE],

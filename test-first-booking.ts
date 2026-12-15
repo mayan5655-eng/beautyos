@@ -96,7 +96,8 @@ ok('the card is wired to the real screens', () => {
   // the day-1 and day-10 "send your link" nudges do not repeat the card
   // "|| tillOnly": the till-only view (lib/viewMode.ts) quiets the same two booking-link nudges.
   assert.match(a, /quietKeys=\{fbShowing(\|\|tillOnly)?\?\["day1","day10"\]:null\}/);
-  assert.match(rd('app/TrialNudge.jsx'), /if \(Array\.isArray\(quietKeys\) && quietKeys\.includes\(nudge\.key\)\) return null;/);
+  // Since owner decision 3 the quiet keys feed `wants` (one account banner at a time), and nothing shows without it.
+  assert.match(rd('app/TrialNudge.jsx'), /const wants = [^\n]*!\(Array\.isArray\(quietKeys\) && quietKeys\.includes\(nudge\.key\)\)/);
 });
 
 ok('the video link points at a real tutorial', () => {

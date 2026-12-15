@@ -3444,5 +3444,11 @@
  "מתי יוצאות בקשת הביקורת והחזרת הלקוחות שמזמן לא הגיעו. כשההודעות לא יוצאות אוטומטית, הן מחכות ב\"הודעות מוכנות לשליחה\".": "When review requests and win-back messages to clients who haven't come in a while go out. When messages aren't sent automatically, they wait in \"Messages ready to send\".",
  "לקוחה שמזמן לא הגיעה": "A client who hasn't come in a while",
  "מזמן לא": "in a while",
- "לא רלוונטית": "Not relevant"
+ "לא רלוונטית": "Not relevant",
+ "**חשבון**: המנוי שלך, ": "**Account**: your plan, ",
+ "**חשבון**: המנוי, ": "**Account**: the plan, ",
+ "המנוי שלך, ": "your plan, ",
+ "המנוי שלך, חברה מביאה חברה, ": "your plan, refer a friend, ",
+ "כאן גם סליקת אשראי דרך Grow וקבלות": "Card payments through Grow and receipts are here too",
+ "כאן גם קבלות": "Receipts are here too"
 }
