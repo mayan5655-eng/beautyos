@@ -200,4 +200,18 @@ ok('8. a row is mapped for the screen without touching anything else; the screen
   assert.doesNotMatch(readFileSync('lib/demoSeed.ts', 'utf8'), /'no_answer'|'awaiting_reply'|'quote_sent'|'scheduled'/, 'the demo writes only the five');
 });
 
+// ── 9. Message center: no block that only repeats an existing button; plain lists ──
+ok('9. no personal-message block and no cold block; the other three lists stay, plain', () => {
+  const start = app.indexOf('{activeTab==="whatsapp"&&(()=>{');
+  const wa = app.slice(start, app.indexOf('{waView==="log"&&(<>', start));
+  assert.ok(start > 0);
+  assert.doesNotMatch(wa, /<h3[^>]*>הודעה אישית ללקוחה<\/h3>/);
+  assert.doesNotMatch(wa, /key:"cold"/);
+  assert.doesNotMatch(app, /waFreeClient|waFreeSearch|waFreeMsg/);
+  for (const k of ['reminders', 'birthdays', 'review']) assert.match(wa, new RegExp(`\\{key:"${k}",title:`));
+  assert.doesNotMatch(wa, /g\.icon|g\.color|lighten\(g\./, 'no glyph or colour per group');
+  assert.match(wa, /\{k:"cold",l:"להתחדשות"\}/, 'the group message can still go to clients who stopped coming');
+  assert.match(app, /onOpenWinback=\{\(\)=>setShowLapsed\(true\)\}/, 'the win-back list stays');
+});
+
 console.log(`test-owner-decisions-1215: ${n} passed`);

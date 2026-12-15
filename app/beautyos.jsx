@@ -1503,9 +1503,6 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   const [waSentToday, setWaSentToday] = useState({});
   const [waBroadcastMsg, setWaBroadcastMsg] = useState("");
   const [waBroadcastAudience, setWaBroadcastAudience] = useState("all");
-  const [waFreeClient, setWaFreeClient] = useState(null);
-  const [waFreeSearch, setWaFreeSearch] = useState("");
-  const [waFreeMsg, setWaFreeMsg] = useState("");
 
   // === UX SYSTEMS: Toasts, Confirm, Busy ===
   const [toasts, setToasts] = useState([]);
@@ -10814,8 +10811,8 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
               return {clientId:c.id,name:c.name,phone:c.phone,days,
                 message:birthdayMessage(c.name,bizSafe,settings.automations,getActiveLang()).concat("\n\n",MARKETING_FOOTER)};
             });
-            const coldTargets=coldClients.filter(canMarket).map(c=>({clientId:c.id,name:c.name,phone:c.phone,days:getDaysSince(c.id),
-              message:(getActiveLang()!=="he"?promo.missYou(getActiveLang(),c.name):`שלום ${c.name}! \nמתגעגעים אליך${bizSafe?` ב${bizSafe}`:""}!\nמזמן לא ראינו אותך, נשמח לפנק אותך בטיפול \nרוצה לקבוע תור? פשוט תכתבי לנו `).concat("\n\n",MARKETING_FOOTER)}));
+            // Owner decision 9 (2026-12-15): no "cold" block here. It only repeated the client list's "מזמן לא הגיעו" list
+            // (setShowLapsed) and the "להתחדשות" audience of the group message below, which both stay.
             const weekAgo=formatDate(new Date(now.getTime()-7*86400000));
             const reviewClientIds=[...new Set(appointments.filter(a=>a.date&&a.date>=weekAgo&&a.date<=today).map(a=>String(a.client_id)))];
             // Her Google review link when she set one: the ask used to give the client nowhere to write it. (The home
@@ -10838,12 +10835,10 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
             });
 
             const groups=[
-              // Categorical: the four groups must stay distinguishable from one
-              // another, so these are literal values rather than tokens.
-              {key:"reminders",icon:"◴",title:tr("תזכורות לתורי מחר"),color:"#E0913A",targets:reminderTargets,empty:tomorrowAppts.length?tr("כל התזכורות למחר כבר יצאו"):tr("אין תורים מחר")},
-              {key:"birthdays",icon:"🎀",title:tr("ברכות יום הולדת"),color:pc,targets:birthdayTargets,empty:tr("אין ימי הולדת ב-30 הימים הקרובים")},
-              {key:"cold",icon:"•",title:tr("לקוחות להתחדשות ({0}+ יום)", [winbackDays]),color:"#5580C4",targets:coldTargets,empty:tr("כל הלקוחות פעילות! ")},
-              {key:"review",icon:"⭐",title:tr("בקשת ביקורת (השבוע האחרון)"),color:"#9C27B0",targets:reviewTargets,empty:tr("אין ביקורים בשבוע האחרון")},
+              // Plain lists (owner decision 9): no glyph and no colour per group; the title says what it is.
+              {key:"reminders",title:tr("תזכורות לתורי מחר"),targets:reminderTargets,empty:tomorrowAppts.length?tr("כל התזכורות למחר כבר יצאו"):tr("אין תורים מחר")},
+              {key:"birthdays",title:tr("ברכות יום הולדת"),targets:birthdayTargets,empty:tr("אין ימי הולדת ב-30 הימים הקרובים")},
+              {key:"review",title:tr("בקשת ביקורת (השבוע האחרון)"),targets:reviewTargets,empty:tr("אין ביקורים בשבוע האחרון")},
             ];
 
             return(<>
@@ -10879,12 +10874,11 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                   const withPhone=g.targets.filter(t=>t.phone);
                   return(
  <div key={g.key} className="glass-card card-flush">
- <div style={{background:lighten(g.color,0.86),padding:"13px 15px",display:"flex",alignItems:"center",justifyContent:"space-between",gap:8,borderBottom:"1px solid var(--line)"}}>
+ <div style={{background:"var(--surface-2)",padding:"13px 15px",display:"flex",alignItems:"center",justifyContent:"space-between",gap:8,borderBottom:"1px solid var(--line)"}}>
  <div style={{display:"flex",alignItems:"center",gap:10,minWidth:0}}>
- <span style={{width:34,height:34,borderRadius:"var(--r-sm)",flexShrink:0,display:"flex",alignItems:"center",justifyContent:"center",fontSize:"var(--t-lg)",color:g.color,background:"rgba(255,255,255,0.7)"}}>{g.icon}</span>
  <div style={{minWidth:0}}>
  <p style={{fontSize:"var(--t-sm)",fontWeight:700,color:"var(--ink)",overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap"}}>{trv(g.title)}</p>
- <p style={{fontSize:"var(--t-sm)",color:g.color,fontWeight:700}}>{countHe(withPhone.length,"נמענת אחת","נמענות","אין נמענות")}</p>
+ <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",fontWeight:600}}>{countHe(withPhone.length,"נמענת אחת","נמענות","אין נמענות")}</p>
  </div>
  </div>
                         {withPhone.length>0&&(g.key==="reminders"?(
@@ -10934,35 +10928,8 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
  </div>
 
- <div className="glass-card" style={{padding:18}}>
- <h3 className="serif" style={{fontSize:"var(--t-xl)",fontWeight:600,color:"var(--ink)",letterSpacing:"-0.01em",marginBottom:12}}>{tr("הודעה אישית ללקוחה")}</h3>
- <div style={{position:"relative",marginBottom:10}}>
- <input value={waFreeSearch} onChange={e=>{setWaFreeSearch(e.target.value);if(!e.target.value)setWaFreeClient(null);}}
-                    placeholder={tr("חיפוש לקוחה לפי שם או טלפון...")}
-                    style={{width:"100%",border:`1px solid ${waFreeClient?"var(--success)":"var(--line-2)"}`,borderRadius:"var(--r-md)",padding:"11px 13px",fontSize:"var(--t-sm)",fontFamily:"inherit",outline:"none",direction:uiDir(),background:waFreeClient?"rgba(70,179,123,0.07)":"var(--surface-2)"}}/>
-                  {waFreeClient&&<span style={{position:"absolute",left:12,top:"50%",transform:"translateY(-50%)",fontSize:"var(--t-md)",color:"var(--success)"}}>✓</span>}
-                  {waFreeSearch.length>1&&!waFreeClient&&(
- <div style={{position:"absolute",top:"100%",right:0,left:0,background:"var(--surface)",border:"1px solid var(--line)",borderRadius:"var(--r-md)",boxShadow:"var(--shadow-lg)",zIndex:99,overflow:"hidden",marginTop:4,maxHeight:180,overflowY:"auto"}}>
-                      {clients.filter(c=>c.name?.includes(waFreeSearch)||c.phone?.includes(waFreeSearch)).slice(0,6).map(c=>(
- <div key={c.id} onClick={()=>{setWaFreeClient(c);setWaFreeSearch(c.name);}} className="client-row" style={{padding:"10px 13px",borderBottom:"1px solid var(--line)",cursor:"pointer"}}>
- <p style={{fontSize:"var(--t-sm)",fontWeight:600,color:"var(--ink)"}}>{c.name}</p>
- <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)"}}>{c.phone||tr("אין טלפון")}</p>
- </div>
-                      ))}
- </div>
-                  )}
- </div>
- <textarea value={waFreeMsg} onChange={e=>setWaFreeMsg(e.target.value)} rows={3}
-                  placeholder={tr("כתבי כאן את ההודעה...")}
-                  style={{width:"100%",border:"1px solid var(--line-2)",borderRadius:"var(--r-md)",padding:"11px 13px",fontSize:"var(--t-sm)",fontFamily:"inherit",outline:"none",direction:uiDir(),background:"var(--surface-2)",resize:"none",marginBottom:10}}/>
- <button onClick={()=>{
-                  if(!waFreeClient){toast(tr("למי לשלוח? אפשר לבחור לקוחה"),"error");return;}
-                  if(!waFreeClient.phone){toast(tr("אין טלפון ללקוחה זו"),"error");return;}
-                  if(!waFreeMsg.trim()){toast(tr("עוד לא כתבת הודעה"),"error");return;}
-                  waSendOne(waFreeClient.id,waFreeClient.phone,waFreeMsg);
-                  setWaFreeMsg("");
-                }} className="wa-btn" style={{padding:"11px 16px",fontSize:"var(--t-sm)",width:"100%",justifyContent:"center"}}>{tr("שלחי הודעה")}</button>
- </div>
+{/* Owner decision 9 (2026-12-15): no "הודעה אישית ללקוחה" block. A message to one client goes from her card (the
+    WhatsApp button) or her row in the client list; it only repeated those buttons. */}
  </>)}
 
  {/* Log of everything already sent, newest first. Read-only. */}
