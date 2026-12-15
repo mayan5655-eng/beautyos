@@ -24,6 +24,7 @@ import { ensureVoucherForPayment } from '@/lib/giftVoucherIssue';
 import { VOUCHER_SERVICE_PREFIX } from '@/lib/giftVouchers';
 import { consumeReservation } from '@/lib/memberships';
 import { membershipDeps } from '../memberships/_deps';
+import { readTillAdjustments, consumeTillAdjustments } from '@/lib/grow/tillAdjustments';
 
 export function cancelDeps(): Deps | null {
   const grow = resolveGrow(process.env, APP_URL);
@@ -117,5 +118,25 @@ export function afterPaidHook(): (p: GrowPayment, raw?: Record<string, unknown>)
         console.error('[grow] confirmation after the deposit failed:', (e as Error)?.message);
       }
     });
+  };
+}
+
+/**
+ * For the same callback routes (notify, webhook, mock-pay): the client credit and booking deposit a till link carried
+ * (grow_payments.till_adjustments, lib/grow/tillAdjustments.ts) are marked used for the receipt the callback just wrote, before the
+ * till's browser can see that receipt. Nothing stored (an older till, or the column not there yet): nothing to do, the browser marks them.
+ */
+export function tillAdjustHook(): (p: GrowPayment, receiptId: string) => Promise<void> {
+  return async (p, receiptId) => {
+    const repo = supabaseGrowRepo(admin());
+    const raw = await repo.tillAdjustmentsOf!(p.id);
+    const adj = readTillAdjustments(raw, p);
+    if (!adj) return;
+    const deps = cancelDeps();
+    if (!deps) {
+      await moneyAlert('grow:till-adjust', 'a paid Grow link carried client credit / a deposit but Grow is not configured to mark them used', { paymentId: p.id, tenantId: p.tenant_id }, { key: String(p.id) });
+      return;
+    }
+    await consumeTillAdjustments(deps, p, receiptId, adj, (message, details) => moneyAlert('grow:till-adjust', message, details, { key: String(p.id) }));
   };
 }

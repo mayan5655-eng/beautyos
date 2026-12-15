@@ -6,6 +6,10 @@
 // (grow_payments.loyalty_redemption), so the server consumes the reward when Grow says the link was paid, however late and whether or
 // not her browser is still open (lib/grow/service.ts). Before 2026-11-08 only the browser's onPaid recorded it, so a link paid after
 // the till stopped polling left the card "ready" and the same reward could be given again (Vercel security review, PR #20).
+// credit / deposit (2026-12-15 audit): the client credit (a number) and the booking deposit ({ used }) she took off this link. Validated
+// here (hers, unused, enough of it), stored WITH the payment (grow_payments.till_adjustments) and marked used by the server when Grow
+// says the link was paid (lib/grow/tillAdjustments.ts). The answer's serverConsumes says whether they were stored: true -> the till must
+// NOT mark them itself; false (the column is not there yet) -> the till marks them on onPaid, as before. Older tills send neither.
 //
 // She asks, from the cashier, for a card payment page for a client. This does NOT charge anyone: it asks Grow
 // for a payment page on HER Grow account and returns the link; the client pays there. Refused, with a plain
@@ -25,6 +29,8 @@ import { admin, caller, tableMissing, DEMO_NOTE } from '../_shared';
 import { reserveCredit, attachReservation, releaseReservation } from '@/lib/memberships';
 import { membershipDeps, readyFor } from '../../memberships/_deps';
 import { moneyAlert } from '@/lib/moneyAlert.js';
+import { parseTillRequest, validateTillAdjustments } from '@/lib/grow/tillAdjustments';
+import { cancelDeps } from '../_cancel';
 
 export async function POST(request: Request) {
   const c = await caller();
@@ -68,6 +74,19 @@ export async function POST(request: Request) {
   // A client membership credit took a treatment off this amount (app/MembershipTill.jsx): the credit is HELD now, server side, before the
   // link exists (her membership, this client, a covered treatment, a credit left), and used when Grow's verified callback says the link
   // was paid, however late (lib/memberships.ts reserveCredit / consumeReservation). Refused rather than dropped: the discount needs it.
+  // Credit and deposit taken off this link: checked before the link (and before any membership hold) exists.
+  const tillReq = parseTillRequest(b);
+  if (tillReq === 'bad') return NextResponse.json({ success: false, error: 'ניכוי הקרדיט או המקדמה לא תקין. הסירי אותו ונסי שוב.' }, { status: 400 });
+  let tillAdjustments: Record<string, unknown> | null = null;
+  if (tillReq.credit !== null || tillReq.depositUsed !== null) {
+    let v: Awaited<ReturnType<typeof validateTillAdjustments>>;
+    try { v = await validateTillAdjustments(cancelDeps(), { tenantId: c.tenantId, clientId, appointmentId, ...tillReq }); } catch (e) {
+      console.error('[grow] checking credit/deposit for a link failed:', (e as Error)?.message);
+      return NextResponse.json({ success: false, error: 'שגיאה, נסי שוב' }, { status: 500 });
+    }
+    if (!v.ok) return NextResponse.json({ success: false, error: v.error }, { status: v.status });
+    tillAdjustments = v.adjustments as Record<string, unknown> | null;
+  }
   let held: { deps: NonNullable<ReturnType<typeof membershipDeps>>; reservationId: string } | null = null;
   if (b.membership != null) {
     const md = membershipDeps();
@@ -93,6 +112,7 @@ export async function POST(request: Request) {
       method: isPayMethod(b.method) ? b.method : undefined,
       wallet: !!grow.wallet,
       loyalty,
+      tillAdjustments,
       origin: 'till',
     },
     { repo: supabaseGrowRepo(db), creds, fetchImpl: grow.fetchImpl, appUrl: APP_URL, newToken: () => randomBytes(24).toString('hex') },
@@ -107,5 +127,12 @@ export async function POST(request: Request) {
     // The hold ran out in the seconds it took Grow to answer (it should not): when this link is paid, the credit is taken again or she is told.
     await moneyAlert('memberships:hold', 'a membership credit hold could not be tied to its Grow link', { paymentId: result.paymentId, tenantId: c.tenantId }, { severity: 'warning', key: String(result.paymentId) });
   }
-  return NextResponse.json({ success: true, paymentId: result.paymentId, url: result.url });
+  // Read back: the repo drops till_adjustments until its column exists, and then the till must keep marking them itself.
+  let stored = false;
+  if (tillAdjustments) {
+    try { stored = !!(await supabaseGrowRepo(db).tillAdjustmentsOf!(result.paymentId)); } catch { stored = false; }
+  }
+  const t = tillAdjustments as { credit?: unknown; deposit?: unknown } | null;
+  const serverConsumes = { credit: stored && !!t?.credit, deposit: stored && !!t?.deposit };
+  return NextResponse.json({ success: true, paymentId: result.paymentId, url: result.url, serverConsumes });
 }

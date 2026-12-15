@@ -25,7 +25,7 @@ import { supabaseOnboardingRepo } from '@/lib/grow/onboardingRepo';
 import { applyOnboarding, classifyWebhook, clientIp, ipAllowed, ipCheckEnforced, parseWebhookBody, readOnboarding, readOnboardingApiKey } from '@/lib/grow/webhook';
 import { encryptToken } from '@/lib/facebook/encryption';
 import { admin } from '../_shared';
-import { afterPaidHook, cancelDeps } from '../_cancel';
+import { afterPaidHook, tillAdjustHook, cancelDeps } from '../_cancel';
 import { onCardTokenNotification } from '@/lib/grow/cancelFees';
 import { readCardTokenNotification } from '@/lib/grow/tokenFlow';
 import { readNotification } from '@/lib/grow/payload';
@@ -83,6 +83,7 @@ export async function POST(request: Request) {
       appUrl: APP_URL,
       newToken: () => randomBytes(24).toString('hex'),
       afterPaid: afterPaidHook(),
+      onReceipt: tillAdjustHook(),
     });
 
     if (kind === 'payment') {

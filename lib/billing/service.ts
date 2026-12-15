@@ -44,6 +44,7 @@ import { BOT_ADDON } from '../pricing.ts';
 import { israelDate, nextMonthDate, botAddonPaid, type BotAddonRow } from '../botAddon.ts';
 import { moneyAlert } from '../moneyAlert.js';
 import { isFounder, FOUNDER_PRICE } from '../founder.ts';
+import { planState } from '../planState.ts';
 
 /** From lib/pricing.ts, the one place prices live. */
 export const REGULAR_PRICE: number = PLAN_PRICES.regular;
@@ -646,11 +647,16 @@ export async function cancelBotAddon(d: Deps, tenantId: string): Promise<{ ok: b
   return { ok: true, row };
 }
 
-export type BotRenewSummary = { due: number; renewed: number; lapsed: number; waiting: number };
+export type BotRenewSummary = { due: number; renewed: number; lapsed: number; waiting: number; closed: number };
 
-/** The daily run: every active bot add-on whose month ended is charged for the next one; a declined charge stops the bot. */
+/**
+ * The daily run: every active bot add-on whose month ended is charged for the next one; a declined charge stops the bot.
+ * A business whose plan is closed (expired, an elapsed trial, or paused) is NOT charged (2026-12-15 audit: 149 a month for a bot behind
+ * a closed system): its add-on lapses without a charge, so the bot stops like an unpaid one and the usual release follows. She buys it
+ * again from the app (a fresh month from that day) once she is back. A tenant row that cannot be read fails open (charged as before).
+ */
 export async function renewBotAddons(d: Deps, opts: { budgetMs?: number; onLapse?: (row: BotAddonRow) => Promise<void> | void } = {}): Promise<BotRenewSummary> {
-  const out: BotRenewSummary = { due: 0, renewed: 0, lapsed: 0, waiting: 0 };
+  const out: BotRenewSummary = { due: 0, renewed: 0, lapsed: 0, waiting: 0, closed: 0 };
   if (!d.repo.listDueRecurring || !d.repo.upsertRecurring) return out;
   const started = Date.now();
   const today = israelDate(clock(d));
@@ -662,6 +668,13 @@ export async function renewBotAddons(d: Deps, opts: { budgetMs?: number; onLapse
     const end = nextMonthDate(from);
     const next: BotAddonRow = { ...cur, current_period_end: end };
     try {
+      const tenant = await d.repo.getTenant(cur.tenant_id);
+      if (tenant && planState(tenant, clock(d)).isBlocked) {
+        await d.repo.upsertRecurring({ ...cur, status: 'lapsed' });
+        out.closed++;
+        console.warn('[billing] bot add-on not renewed: the business is closed', cur.tenant_id, tenant.plan_status);
+        continue;
+      }
       const r = await chargeOnce(d, cur.tenant_id, {
         key: BOT_ADDON.key, price: Number(cur.price) || BOT_ADDON.price, description: `${BOT_ADDON.titleHe} לקלמיה, חודש`, periodStart: from, periodEnd: end,
         credit: async () => { /* the row is moved below, for a fresh charge and a replayed one alike */ },

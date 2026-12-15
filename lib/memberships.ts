@@ -795,6 +795,19 @@ export async function onPaymentRefunded(d: MembershipDeps, i: { tenantId: string
   return 'refunded';
 }
 
+// ── a voided receipt ─────────────────────────────────────────────────────────
+
+/**
+ * She voided a receipt in the till that used a membership credit (2026-12-15 audit): the credit goes back (the redemption is released, so
+ * creditsOf counts it free again). Only for a receipt that IS voided (the caller checks receipt_voids). Idempotent: 'already' the second time.
+ */
+export async function releaseForVoidedReceipt(d: MembershipDeps, i: { tenantId: string; receiptId: string }): Promise<'none' | 'released' | 'already'> {
+  const r = await d.repo.findRedemptionByReceipt(i.tenantId, i.receiptId);
+  if (!r) return 'none';
+  if (r.status === 'released') return 'already';
+  return (await d.repo.updateRedemption(i.tenantId, r.id, ['used', 'reserved'], { status: 'released', reserved_until: null })) ? 'released' : 'already';
+}
+
 // ── her actions and the client's ─────────────────────────────────────────────
 
 export type ActionResult = { ok: true; membership: Membership; charge?: ChargeOutcome } | { ok: false; code: 'gone' | 'state' | 'min-term'; error: string; until?: string };

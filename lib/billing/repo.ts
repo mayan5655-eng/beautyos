@@ -142,7 +142,11 @@ export function supabaseBillingRepo(db: SupabaseClient): BillingRepo {
       return (data || []).map((r) => recOf(r as Record<string, unknown>));
     },
     async setPlanStatus(tenantId, status) {
-      const { error } = await db.from('tenants').update({ plan_status: status }).eq('id', tenantId);
+      // A plan the billing run activates is governed by its subscription from then on: a paid-through date left by a manual activation
+      // (tenants.paid_until, lib/manualPlans.ts) is cleared so the manual sweep never closes a business the subscription keeps open.
+      // Before that column exists the update is retried without it.
+      let { error } = status === 'active' ? await db.from('tenants').update({ plan_status: status, paid_until: null }).eq('id', tenantId) : await db.from('tenants').update({ plan_status: status }).eq('id', tenantId);
+      if (error && status === 'active' && (error.code === '42703' || error.code === 'PGRST204' || /paid_until/i.test(error.message || ''))) ({ error } = await db.from('tenants').update({ plan_status: status }).eq('id', tenantId));
       if (error) fail(error, 'setPlanStatus');
     },
   };

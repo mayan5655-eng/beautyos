@@ -12,6 +12,7 @@ import { readCardTokenNotification } from './lib/grow/tokenFlow.ts';
 import type { GrowOps } from './lib/grow/ops.ts';
 import {
   activePolicy, recordConsentAndStart, saveToken, onDepositCardToken, detect, decide, retryRefund, depositForCashier, applyDeposit, feeQuestion, releaseExpiredHolds, onDepositPaid, requestDepositForAppointment,
+  freshDepositLink, pickDeposit, DUPLICATE_VOID_HE,
 } from './lib/grow/cancelFees.ts';
 import type { CancelRepo, ConsentRow, CardConsentRow, FeeItem, TokenRow, ApptRow, PaymentRow, Deps, FeeStatus } from './lib/grow/cancelFees.ts';
 import type { LedgerRow } from './lib/grow/tokenCharge.ts';
@@ -46,6 +47,8 @@ function world(startIso = '2026-11-10T06:00:00Z') {
   let seq = 0;
   const calls = { chargeToken: 0, refund: 0 };
 
+  const rowOf = (p: GrowPayment & Record<string, unknown>): PaymentRow => ({ id: p.id, tenant_id: p.tenant_id, status: p.status, amount: Number(p.amount), transaction_id: (p.transaction_id as string) || null, receipt_id: p.receipt_id, appointment_id: p.appointment_id, notify_token: p.notify_token, created_at: (p.created_at as string) || null, paid_at: (p.paid_at as string) || null } as PaymentRow);
+  const alerts: { code: string; message: string }[] = [];
   const growRepo: GrowRepo = {
     async insertPayment(row) { const p = { id: `p${++seq}`, process_id: null, receipt_id: null, ...row } as GrowPayment & Record<string, unknown>; payments.set(p.id, p); return p; },
     async updatePayment(id, patch) { Object.assign(payments.get(id)!, patch); },
@@ -86,8 +89,10 @@ function world(startIso = '2026-11-10T06:00:00Z') {
     async getFee(_t, id) { return fees.find((f) => f.id === id) || null; },
     async transitionFee(_t, id, from, patch) { const f = fees.find((x) => x.id === id); if (!f || !from.includes(f.status)) return null; Object.assign(f, patch); return f; },
     async listFees(_t, f) { return fees.filter((x) => (!f.status || f.status.includes(x.status)) && (!f.appointmentId || x.appointment_id === f.appointmentId) && (!f.clientId || x.client_id === f.clientId)); },
-    async getDepositPayment(_t, apptId) { const p = [...payments.values()].filter((x) => x.appointment_id === apptId && x.kind === 'deposit').pop(); return p ? ({ id: p.id, tenant_id: p.tenant_id, status: p.status, amount: Number(p.amount), transaction_id: (p.transaction_id as string) || null, receipt_id: p.receipt_id, appointment_id: p.appointment_id } as PaymentRow) : null; },
-    async getPayment(_t, id) { const p = payments.get(id); return p ? ({ id: p.id, tenant_id: p.tenant_id, status: p.status, amount: Number(p.amount), transaction_id: (p.transaction_id as string) || null, receipt_id: p.receipt_id, appointment_id: p.appointment_id } as PaymentRow) : null; },
+    // The same rule as the real repo (pickDeposit): the earliest PAID deposit of the booking, else the newest row.
+    async getDepositPayment(_t, apptId) { return pickDeposit([...payments.values()].filter((x) => x.appointment_id === apptId && x.kind === 'deposit').reverse().map(rowOf)); },
+    async getPayment(_t, id) { const p = payments.get(id); return p ? rowOf(p) : null; },
+    async claimDepositApplied(_t, consentId, receiptId) { const c = consents.find((x) => x.id === consentId)!; if (c.deposit_applied_receipt_id) return false; c.deposit_applied_receipt_id = receiptId; return true; },
     async markRefunded(id, ref) { Object.assign(payments.get(id)!, { status: 'refunded', refund_ref: ref }); },
     async voidReceipt(_t, receiptId, reason) { voids.push({ receipt_id: receiptId, reason }); },
     async addCredit(row) { credits.push({ id: ++seq, used_at: null, ...row } as never); },
@@ -113,14 +118,14 @@ function world(startIso = '2026-11-10T06:00:00Z') {
     async refund(i) { calls.refund++; return (opsOverride.refund || baseOps.refund)(i); },
   };
   const deps = (): Deps => ({
-    repo, grow: growRepo, ops, now: () => now,
+    repo, grow: growRepo, ops, now: () => now, alert: async (code: string, message: string) => { alerts.push({ code, message }); },
     seal: { encrypt: (s: string) => 'sealed:' + s.split('').reverse().join(''), decrypt: (s: string) => s.slice(7).split('').reverse().join('') },
     newChargeId: () => 100000000 + Math.floor(Math.random() * 4000000000),
     chargeDeps: { repo: growRepo, creds: grow.creds!, fetchImpl: grow.fetchImpl, appUrl: ORIGIN, newToken: () => Math.random().toString(36).slice(2).padEnd(24, 'x') + Date.now().toString(36) },
   });
 
   return {
-    repo, deps, appts, consents, tokens, cardConsents, ledger, fees, credits, payments, receipts, voids, calls, growRepo, grow,
+    repo, deps, appts, consents, tokens, cardConsents, ledger, fees, credits, payments, receipts, voids, calls, growRepo, grow, alerts,
     setPolicy: (p: Partial<CancelPolicy>) => { policy = sanitizePolicy({ ...DEFAULT_POLICY, ...p, text: '' }); return policy; },
     clearPolicy: () => { policy = null; },
     setAccount: (a: typeof account) => { account = a; },
@@ -546,6 +551,125 @@ await ok('deposit hold: paid AFTER the release -> the booking is restored if the
   assert.equal((await payLater(v, pay2)).status, 'paid');
   assert.equal(v.appts.get('b1')!.confirmation_status, 'cancelled', 'the slot is not hers any more');
   assert.equal(v.calls.refund, 1); assert.equal(v.fees[0].kind, 'deposit_return'); assert.equal(v.fees[0].status, 'refunded'); assert.equal(v.voids.length, 1, 'her deposit went back and the receipt left the books');
+});
+
+// ── a deposit paid twice (2026-12-15 audit, money finding 1) ───────────────────
+const payWith = async (w: ReturnType<typeof world>, p: GrowPayment & Record<string, unknown>) => {
+  const outcomes: unknown[] = [];
+  const afterPaid = async (pay: GrowPayment) => { if (/^מקדמה/.test(pay.description || '')) outcomes.push(await onDepositPaid(w.deps(), { tenantId: pay.tenant_id, appointmentId: pay.appointment_id, paymentId: pay.id })); };
+  const res = await applyNotificationByProcess(mockNotification(p as never, 'success'), { ...w.deps().chargeDeps, now: w.now, afterPaid }, (note) => approveTransaction(note, w.grow.creds!, w.grow.fetchImpl));
+  assert.equal(res.status, 'paid');
+  return outcomes[0] as Awaited<ReturnType<typeof onDepositPaid>>;
+};
+const twoPages = async (w: ReturnType<typeof world>, policy: CancelPolicy) => {
+  await book(w, 'a1', policy);
+  w.at('2026-11-10T06:05:00Z');
+  const again = await freshDepositLink(w.deps(), { tenantId: TENANT, appointmentId: 'a1', returnUrl: `${ORIGIN}/book` });
+  assert.ok(again.ok, 'card mode: a second press opens a second page');
+  const [p1, p2] = [...w.payments.values()].filter((x) => x.appointment_id === 'a1');
+  assert.ok(p1 && p2 && p1.id !== p2.id);
+  return { p1, p2 };
+};
+
+await ok('deposit paid twice: the second payment confirms nothing, sends nothing, and is refunded automatically; the first is the one the till deducts', async () => {
+  const w = world('2026-11-10T06:00:00Z');
+  const policy = w.setPolicy({ mode: 'deposit', timelyCancel: 'refund' });
+  const { p1, p2 } = await twoPages(w, policy);
+  w.at('2026-11-10T06:06:00Z');
+  assert.deepEqual(await payWith(w, p1), { outcome: 'confirmed', appointmentId: 'a1' });
+  w.at('2026-11-10T06:07:00Z');
+  const second = await payWith(w, p2);
+  assert.deepEqual(second, { outcome: 'duplicate', appointmentId: 'a1', refunded: true }, 'not "confirmed": the caller sends no second confirmation');
+  assert.equal(w.calls.refund, 1);
+  assert.equal(w.payments.get(p2.id)!.status, 'refunded'); assert.equal(w.payments.get(p1.id)!.status, 'paid');
+  const item = w.fees.find((f) => f.kind === 'deposit_duplicate')!;
+  assert.equal(item.status, 'refunded'); assert.equal(item.grow_payment_id, p2.id); assert.equal(item.amount, 100);
+  const p2Receipt = w.payments.get(p2.id)!.receipt_id;
+  assert.deepEqual(w.voids, [{ receipt_id: p2Receipt, reason: DUPLICATE_VOID_HE }], 'the extra receipt leaves her takings');
+  assert.ok(w.alerts.some((a) => a.code === 'grow:duplicate-deposit'), 'the operator is told');
+  assert.deepEqual(await depositForCashier(w.deps(), TENANT, 'a1'), { amount: 100, paymentId: p1.id }, 'the till deducts the deposit the booking kept');
+  // A timely cancel later still returns the real deposit: the duplicate's item never blocks the booking's own deposit_return.
+  w.cancel('a1');
+  const r = await detect(w.deps(), { tenantId: TENANT, appointmentId: 'a1', event: 'cancel', actor: 'owner' });
+  assert.equal(r.status, 'refunded'); assert.equal(w.calls.refund, 2); assert.equal(w.payments.get(p1.id)!.status, 'refunded');
+});
+
+await ok('deposit paid twice, the later page first: the EARLIEST paid one is kept, whichever page it was', async () => {
+  const w = world('2026-11-10T06:00:00Z');
+  const policy = w.setPolicy({ mode: 'deposit' });
+  const { p1, p2 } = await twoPages(w, policy);
+  w.at('2026-11-10T06:06:00Z'); assert.equal((await payWith(w, p2)).outcome, 'confirmed');
+  w.at('2026-11-10T06:08:00Z'); assert.deepEqual(await payWith(w, p1), { outcome: 'duplicate', appointmentId: 'a1', refunded: true });
+  assert.equal(w.payments.get(p1.id)!.status, 'refunded'); assert.equal(w.payments.get(p2.id)!.status, 'paid');
+  assert.equal((await depositForCashier(w.deps(), TENANT, 'a1'))!.paymentId, p2.id);
+});
+
+await ok('deposit paid twice: a refused refund stays in her list and the retry refunds the EXTRA payment, never the kept one', async () => {
+  const w = world('2026-11-10T06:00:00Z');
+  const policy = w.setPolicy({ mode: 'deposit' });
+  const { p1, p2 } = await twoPages(w, policy);
+  w.at('2026-11-10T06:06:00Z'); await payWith(w, p1);
+  w.overrideOps({ refund: async () => ({ ok: false, code: 'declined', error: 'refused' }) });
+  w.at('2026-11-10T06:07:00Z'); assert.deepEqual(await payWith(w, p2), { outcome: 'duplicate', appointmentId: 'a1', refunded: false });
+  const item = w.fees.find((f) => f.kind === 'deposit_duplicate')!;
+  assert.equal(item.status, 'refund_failed'); assert.equal(feeQuestion(item), '', 'shown as a refund to retry, never as a fee to charge');
+  assert.ok(w.alerts.some((a) => /did not complete/.test(a.message)));
+  w.overrideOps({});
+  assert.equal((await retryRefund(w.deps(), TENANT, item.id)).ok, true);
+  assert.equal(w.payments.get(p2.id)!.status, 'refunded'); assert.equal(w.payments.get(p1.id)!.status, 'paid', 'the kept deposit is untouched');
+});
+
+await ok('deposit paid twice before the SQL runs (the kind is refused): the extra payment is flagged on the payment and alerted, nothing silent', async () => {
+  const w = world('2026-11-10T06:00:00Z');
+  const policy = w.setPolicy({ mode: 'deposit' });
+  const { p1, p2 } = await twoPages(w, policy);
+  w.at('2026-11-10T06:06:00Z'); await payWith(w, p1);
+  const d = w.deps();
+  const real = d.repo.insertFeeIfAbsent.bind(d.repo);
+  d.repo = { ...d.repo, insertFeeIfAbsent: async (row) => { if (row.kind === 'deposit_duplicate') throw new Error('insertFee: violates check constraint "cancellation_fee_items_kind_check"'); return real(row); } };
+  w.at('2026-11-10T06:07:00Z');
+  Object.assign(w.payments.get(p2.id)!, {});
+  const res = await applyNotificationByProcess(mockNotification(p2 as never, 'success'), { ...d.chargeDeps, now: w.now, afterPaid: async (pay) => { assert.deepEqual(await onDepositPaid(d, { tenantId: pay.tenant_id, appointmentId: pay.appointment_id, paymentId: pay.id }), { outcome: 'duplicate', appointmentId: 'a1', refunded: false }); } });
+  assert.equal(res.status, 'paid');
+  assert.equal(w.calls.refund, 0);
+  assert.match(String(w.payments.get(p2.id)!.error), new RegExp(`^duplicate_deposit:${p1.id}`));
+  assert.ok(w.alerts.some((a) => /could NOT be refunded/.test(a.message)));
+});
+
+await ok('a deposit paid but not yet processed: pressing "pay" again opens no second page', async () => {
+  const w = world('2026-11-10T06:00:00Z');
+  const policy = w.setPolicy({ mode: 'deposit' });
+  await book(w, 'a1', policy);
+  const p = [...w.payments.values()][0];
+  Object.assign(p, { status: 'paid', transaction_id: 'tx1', paid_at: '2026-11-10T06:01:00Z' });   // the callback's confirm step has not run yet
+  const r = await freshDepositLink(w.deps(), { tenantId: TENANT, appointmentId: 'a1', returnUrl: `${ORIGIN}/book` });
+  assert.equal(r.ok, false); assert.equal(!r.ok && r.code, 'paid');
+  assert.equal(w.payments.size, 1);
+});
+
+await ok('the release run confirmed a paid deposit first: its callback afterwards is the SAME deposit (confirmed once, not a duplicate)', async () => {
+  const w = world('2026-11-10T06:00:00Z');
+  const policy = w.setPolicy({ mode: 'deposit' });
+  await book(w, 'a1', policy);
+  const p = [...w.payments.values()][0];
+  Object.assign(p, { status: 'paid', transaction_id: 'tx1', paid_at: '2026-11-10T06:29:00Z' });
+  w.at('2026-11-10T06:31:00Z');
+  assert.deepEqual(await releaseExpiredHolds(w.deps()), { released: 0, confirmed: 1, errors: 0 });
+  assert.deepEqual(await onDepositPaid(w.deps(), { tenantId: TENANT, appointmentId: 'a1', paymentId: p.id }), { outcome: 'confirmed', appointmentId: 'a1' });
+  assert.equal(w.calls.refund, 0); assert.equal(w.fees.length, 0);
+});
+
+await ok('applyDeposit is compare-and-set: two at once (two devices, a retry, the server and the till) add the leftover credit once', async () => {
+  const w = world('2026-11-10T06:00:00Z');
+  const policy = w.setPolicy({ mode: 'deposit', deposit: { type: 'fixed', value: 100 } });
+  await payDeposit(w, 'a1', policy);
+  await Promise.all([
+    applyDeposit(w.deps(), { tenantId: TENANT, appointmentId: 'a1', receiptId: 'r-A', used: 60 }),
+    applyDeposit(w.deps(), { tenantId: TENANT, appointmentId: 'a1', receiptId: 'r-B', used: 60 }),
+  ]);
+  assert.equal(await w.repo.creditBalance(TENANT, 'c-dana'), 40, 'one leftover, not two');
+  assert.equal(w.consents[0].deposit_applied_receipt_id, 'r-A');
+  assert.ok(read('lib/grow/cancelFees.ts').includes(".is('deposit_applied_receipt_id', null)"), 'the real repo claims with a conditional update');
 });
 
 await ok('deposit hold: other modes and a zero deposit are never held; a release run for one business leaves the others alone', async () => {

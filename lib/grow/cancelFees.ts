@@ -26,6 +26,7 @@ import { CARD_CONSENT_TEXT_HE, CARD_CONSENT_VERSION } from './tokenFlow.ts';
 import type { CardTokenNotification } from './tokenFlow.ts';
 import { growText } from './payload.ts';
 import { walletLink } from './wallet.ts';
+import { moneyAlert } from '../moneyAlert.js';
 
 export type Account = { user_id: string; enabled: boolean };
 
@@ -64,7 +65,14 @@ export type CardConsentRow = {
   token_id: string | null;
 };
 
-export type FeeKind = 'late_cancel' | 'no_show' | 'deposit_return';
+/**
+ * deposit_duplicate (2026-12-15 audit): a SECOND paid deposit for a booking whose deposit was already paid (two payment pages, both
+ * completed). It is refunded automatically, like a deposit_return, but has its own kind so the real deposit's own return (a timely
+ * cancel later) is never blocked by it (cancellation_fee_items is unique on appointment_id + kind). Needs the pending SQL
+ * supabase/migrations/pending/money-server-2026-12-15.sql to widen the kind check; until it runs the insert is refused and the extra
+ * payment is flagged for her and the operator instead.
+ */
+export type FeeKind = 'late_cancel' | 'no_show' | 'deposit_return' | 'deposit_duplicate';
 export type FeeStatus = 'pending' | 'charging' | 'charged' | 'waived' | 'retained' | 'refunded' | 'credited' | 'refund_failed' | 'voided';
 export type FeeItem = {
   id: string;
@@ -88,6 +96,8 @@ export type PaymentRow = {
   id: string; tenant_id: string; status: string; amount: number; transaction_id: string | null; receipt_id: string | null; appointment_id: string | null;
   /** Read so an open wallet deposit link is handed back instead of a second one (freshDepositLink). */
   notify_token?: string | null; created_at?: string | null;
+  /** When the callback marked it paid: the EARLIEST paid deposit of a booking is the one kept (getDepositPayment). */
+  paid_at?: string | null;
 };
 
 export type CancelRepo = LedgerRepo & {
@@ -117,13 +127,22 @@ export type CancelRepo = LedgerRepo & {
   insertToken(row: Omit<TokenRow, 'id'>): Promise<TokenRow>;
   getToken(id: string): Promise<TokenRow | null>;
   /** Insert unless this appointment already has an item of this kind: returns null when it exists (detection is idempotent). */
-  insertFeeIfAbsent(row: Omit<FeeItem, 'id' | 'created_at' | 'grow_payment_id' | 'receipt_id' | 'error'>): Promise<FeeItem | null>;
+  insertFeeIfAbsent(row: Omit<FeeItem, 'id' | 'created_at' | 'grow_payment_id' | 'receipt_id' | 'error'> & { grow_payment_id?: string | null }): Promise<FeeItem | null>;
   getFee(tenantId: string, feeId: string): Promise<FeeItem | null>;
   /** Move an item from one status to another only if it is still in `from`; null when it is not (two taps, or a second device). */
   transitionFee(tenantId: string, feeId: string, from: FeeStatus[], patch: Partial<FeeItem> & { status: FeeStatus }): Promise<FeeItem | null>;
   listFees(tenantId: string, filter: { status?: FeeStatus[]; appointmentId?: string; clientId?: string }): Promise<FeeItem[]>;
-  /** The deposit payment of an appointment (kind 'deposit'), whatever its status. */
+  /**
+   * The deposit payment of an appointment (kind 'deposit'). When one or more are PAID, the earliest paid one (paid_at, then id): the deposit
+   * the booking keeps, so a second paid page never hides the first from the cashier or from a refund. Otherwise the newest, whatever its
+   * status (an open page, a cancelled one).
+   */
   getDepositPayment(tenantId: string, appointmentId: string): Promise<PaymentRow | null>;
+  /**
+   * Compare-and-set: deposit_applied_receipt_id becomes `receiptId` only while it is still empty. True when THIS call set it. Optional so
+   * older in-memory repos keep working (applyDeposit then falls back to a plain update).
+   */
+  claimDepositApplied?(tenantId: string, consentId: string, receiptId: string): Promise<boolean>;
   getPayment(tenantId: string, paymentId: string): Promise<PaymentRow | null>;
   markRefunded(paymentId: string, refundRef: string): Promise<void>;
   voidReceipt(tenantId: string, receiptId: string, reason: string): Promise<void>;
@@ -154,9 +173,14 @@ export type Deps = {
   /** Refunds of deposits paid on the wallet page: the wallet's own credentials (the token credentials belong to another page). */
   depositRefundOps?: GrowOps;
   now?: () => Date;
+  /** The operator alert (lib/moneyAlert.js by default). Injected by tests. Never throws. */
+  alert?: (code: string, message: string, details: Record<string, unknown>, opts?: { severity?: 'error' | 'warning'; key?: string }) => Promise<unknown>;
 };
 
 const clock = (d: Deps) => (d.now || (() => new Date()))();
+const raise = async (d: Deps, code: string, message: string, details: Record<string, unknown>, opts?: { severity?: 'error' | 'warning'; key?: string }) => {
+  try { await (d.alert || moneyAlert)(code, message, details, opts); } catch { /* an alert never fails the money path */ }
+};
 const round2 = (n: number) => Math.round(n * 100) / 100;
 const startOf = (a: ApptRow): number | null => (a.start_minute != null ? Number(a.start_minute) : a.hour != null ? Number(a.hour) * 60 : null);
 const priceOf = (a: ApptRow) => { const p = Number(a.price); return Number.isFinite(p) && p > 0 ? p : 0; };
@@ -278,15 +302,19 @@ export async function freshDepositLink(
   const amount = consent.snapshot.deposit_amount;
   if (!(amount > 0)) return { ok: false, code: 'none', error: 'לא נמצאה מקדמה לתור הזה' };
   const wallet = d.depositWallet === true;
+  // A deposit already paid whose callback is still being processed (the consent still says awaiting): never a second page for it
+  // (2026-12-15 audit: two completed pages = the deposit taken twice). getDepositPayment returns a paid one first.
+  const open = await d.repo.getDepositPayment(i.tenantId, i.appointmentId);
+  if (open && open.status === 'paid') return { ok: false, code: 'paid', error: 'המקדמה כבר שולמה. התור שלך מאושר.' };
   if (wallet) {
     // The wallet link lives 24 hours (the hold ends it sooner), so an open one for this deposit is handed back: two open links for one
-    // deposit could both be paid. A paid one was answered above through the consent; the release cron closes it when the hold ends.
-    const open = await d.repo.getDepositPayment(i.tenantId, i.appointmentId);
+    // deposit could both be paid. The release cron closes it when the hold ends.
     if (open && open.status === 'created' && open.notify_token && round2(Number(open.amount)) === round2(amount)) {
       return { ok: true, url: walletLink(d.chargeDeps.appUrl, String(open.notify_token)) };
     }
-    if (open && open.status === 'paid') return { ok: false, code: 'paid', error: 'המקדמה כבר שולמה. התור שלך מאושר.' };
   }
+  // Card mode: Grow's page URL is not stored, so an open card page cannot be handed back; a fresh one is opened (it lasts ~10 minutes).
+  // If the client completes both, onDepositPaid refunds the second one automatically (or flags it for her).
   // The card-save tick was given (and stored) with the first page; a fresh page keeps the same choice. The wallet keeps no card.
   const saveCard = !wallet && (consent.snapshot.via || 'booking_page') !== 'owner';
   const charge = await createCharge(
@@ -461,7 +489,7 @@ export async function detect(d: Deps, i: { tenantId: string; appointmentId: stri
 }
 
 async function returnDeposit(d: Deps, tenantId: string, consent: ConsentRow, dep: PaymentRow, base: Omit<FeeItem, 'id' | 'created_at' | 'grow_payment_id' | 'receipt_id' | 'error' | 'kind' | 'amount' | 'status'>, amount: number, moneyBack = false): Promise<DetectResult> {
-  const item = await d.repo.insertFeeIfAbsent({ ...base, kind: 'deposit_return', amount, status: 'refund_failed' });
+  const item = await d.repo.insertFeeIfAbsent({ ...base, kind: 'deposit_return', amount, status: 'refund_failed', grow_payment_id: dep.id });
   if (!item) return { status: 'exists' };
 
   if (consent.snapshot.timely_cancel === 'credit' && base.client_id && !moneyBack) {
@@ -472,7 +500,7 @@ async function returnDeposit(d: Deps, tenantId: string, consent: ConsentRow, dep
   return doRefund(d, tenantId, item, dep);
 }
 
-async function doRefund(d: Deps, tenantId: string, item: FeeItem, dep: PaymentRow): Promise<DetectResult> {
+async function doRefund(d: Deps, tenantId: string, item: FeeItem, dep: PaymentRow, voidReason = 'מקדמה הוחזרה ללקוחה (ביטול בזמן)'): Promise<DetectResult> {
   const account = await d.repo.getAccount(tenantId);
   if (!account || !dep.transaction_id) {
     await d.repo.transitionFee(tenantId, item.id, ['refund_failed'], { status: 'refund_failed', error: 'no Grow transaction to refund' });
@@ -497,7 +525,7 @@ async function doRefund(d: Deps, tenantId: string, item: FeeItem, dep: PaymentRo
   }
   await d.repo.markRefunded(dep.id, r.refundId);
   // The deposit receipt no longer stands: the money went back, so it leaves her takings through the normal void.
-  if (dep.receipt_id) await d.repo.voidReceipt(tenantId, dep.receipt_id, 'מקדמה הוחזרה ללקוחה (ביטול בזמן)').catch((e) => console.warn('[grow] void of the refunded deposit receipt failed:', (e as Error)?.message));
+  if (dep.receipt_id) await d.repo.voidReceipt(tenantId, dep.receipt_id, voidReason).catch((e) => console.warn('[grow] void of the refunded deposit receipt failed:', (e as Error)?.message));
   const done = await d.repo.transitionFee(tenantId, item.id, ['charging'], { status: 'refunded', grow_payment_id: dep.id });
   return { status: 'refunded', item: done || item };
 }
@@ -505,10 +533,12 @@ async function doRefund(d: Deps, tenantId: string, item: FeeItem, dep: PaymentRo
 /** Retry a refund that failed (the cosmetician taps "try again"). */
 export async function retryRefund(d: Deps, tenantId: string, feeId: string): Promise<{ ok: boolean; error?: string }> {
   const item = await d.repo.getFee(tenantId, feeId);
-  if (!item || item.kind !== 'deposit_return' || item.status !== 'refund_failed') return { ok: false, error: 'nothing to retry' };
-  const dep = await d.repo.getDepositPayment(tenantId, item.appointment_id);
+  if (!item || (item.kind !== 'deposit_return' && item.kind !== 'deposit_duplicate') || item.status !== 'refund_failed') return { ok: false, error: 'nothing to retry' };
+  // The item names its own payment (since 2026-12-15): a duplicate deposit is refunded, never the deposit the booking keeps.
+  const dep = item.grow_payment_id ? await d.repo.getPayment(tenantId, item.grow_payment_id) : item.kind === 'deposit_return' ? await d.repo.getDepositPayment(tenantId, item.appointment_id) : null;
+  if (dep && dep.status !== 'paid') return { ok: false, error: 'not paid' };
   if (!dep) return { ok: false, error: 'no deposit' };
-  const r = await doRefund(d, tenantId, item, dep);
+  const r = await doRefund(d, tenantId, item, dep, item.kind === 'deposit_duplicate' ? DUPLICATE_VOID_HE : undefined);
   return r.status === 'refunded' ? { ok: true } : { ok: false, error: 'refund failed' };
 }
 
@@ -643,17 +673,32 @@ async function releaseOneHold(d: Deps, c: ConsentRow, out: { released: number; c
 export type DepositPaidResult =
   | { outcome: 'confirmed' | 'restored'; appointmentId: string }
   | { outcome: 'refunded' | 'refund_failed'; appointmentId: string }
+  /** A second paid deposit for a booking that already had one: refunded automatically when possible, otherwise flagged. No message. */
+  | { outcome: 'duplicate'; appointmentId: string; refunded: boolean }
   | { outcome: 'none' };
+
+/** The void reason of the receipt of a duplicate deposit that went back (it leaves her takings). */
+export const DUPLICATE_VOID_HE = 'מקדמה כפולה הוחזרה ללקוחה';
 
 /**
  * A deposit payment came back paid (the Grow callback). A paid deposit CONFIRMS the booking. If the hold had already run out and the slot is still
  * free, the booking is restored. If the slot was taken in the meantime the client's deposit is returned automatically, so she is never left
  * paying for a slot that is not hers.
+ *
+ * 2026-12-15 audit: a booking can have two paid deposits (two payment pages, both completed). The deposit the booking KEEPS is the earliest
+ * paid one (getDepositPayment); any other paid one is a duplicate: it confirms nothing, sends no second confirmation, and is refunded
+ * automatically (its own fee item, kind deposit_duplicate) or, when that cannot be done, flagged on the payment and alerted.
  */
 export async function onDepositPaid(d: Deps, i: { tenantId: string; appointmentId: string | null; paymentId: string }): Promise<DepositPaidResult> {
   if (!i.appointmentId) return { outcome: 'none' };
   const consent = await d.repo.getConsent(i.tenantId, i.appointmentId);
   if (!consent || consent.mode !== 'deposit') return { outcome: 'none' };
+
+  const kept = await d.repo.getDepositPayment(i.tenantId, i.appointmentId);
+  if (kept && kept.status === 'paid' && String(kept.id) !== String(i.paymentId)) {
+    const dup = await d.repo.getPayment(i.tenantId, i.paymentId);
+    if (dup && dup.status === 'paid') return refundExtraDeposit(d, i.tenantId, consent, dup, kept.id);
+  }
 
   if (consent.status === 'hold_expired') {
     const r = await d.repo.restoreAppointment(i.tenantId, i.appointmentId);
@@ -661,32 +706,62 @@ export async function onDepositPaid(d: Deps, i: { tenantId: string; appointmentI
       await d.repo.updateConsent(consent.id, { status: 'deposit_paid', hold_expires_at: null });
       return { outcome: 'restored', appointmentId: i.appointmentId };
     }
-    if (r === 'slot-taken') {
-      const dep = await d.repo.getPayment(i.tenantId, i.paymentId);
-      const appt = await d.repo.getAppointment(i.tenantId, i.appointmentId);
-      if (!dep) return { outcome: 'none' };
-      const item = await d.repo.insertFeeIfAbsent({ tenant_id: i.tenantId, appointment_id: i.appointmentId, client_id: consent.client_id, client_name: consent.client_name, service: appt?.service ?? null, kind: 'deposit_return', amount: round2(Number(dep.amount)), status: 'refund_failed' });
-      if (!item) return { outcome: 'none' };
-      const res = await doRefund(d, i.tenantId, item, dep);
-      return { outcome: res.status === 'refunded' ? 'refunded' : 'refund_failed', appointmentId: i.appointmentId };
-    }
+    if (r === 'slot-taken') return returnUnwantedDeposit(d, i, consent);
     return { outcome: 'none' };
   }
 
   const confirmed = await d.repo.confirmAppointment(i.tenantId, i.appointmentId);
   await d.repo.updateConsent(consent.id, { status: 'deposit_paid', hold_expires_at: null });
-  if (!confirmed) {
-    // Paid for a booking that is no longer there (2026-11-18 audit): she cancelled it during the hold, or the hold was being released
-    // at that moment, while the client's payment page was still open. No "you're booked" message, and the money goes back.
-    const dep = await d.repo.getPayment(i.tenantId, i.paymentId);
-    const appt = await d.repo.getAppointment(i.tenantId, i.appointmentId);
-    if (!dep) return { outcome: 'none' };
-    const item = await d.repo.insertFeeIfAbsent({ tenant_id: i.tenantId, appointment_id: i.appointmentId, client_id: consent.client_id, client_name: consent.client_name, service: appt?.service ?? null, kind: 'deposit_return', amount: round2(Number(dep.amount)), status: 'refund_failed' });
-    if (!item) return { outcome: 'none' };
-    const res = await doRefund(d, i.tenantId, item, dep);
-    return { outcome: res.status === 'refunded' ? 'refunded' : 'refund_failed', appointmentId: i.appointmentId };
-  }
+  // Paid for a booking that is no longer there (2026-11-18 audit): she cancelled it during the hold, or the hold was being released
+  // at that moment, while the client's payment page was still open. No "you're booked" message, and the money goes back.
+  if (!confirmed) return returnUnwantedDeposit(d, i, consent);
   return { outcome: 'confirmed', appointmentId: i.appointmentId };
+}
+
+/** The slot is not hers (taken, or the booking is gone): this deposit goes back. A deposit_return already used up is handled as an extra one. */
+async function returnUnwantedDeposit(d: Deps, i: { tenantId: string; appointmentId: string | null; paymentId: string }, consent: ConsentRow): Promise<DepositPaidResult> {
+  const appointmentId = String(i.appointmentId);
+  const dep = await d.repo.getPayment(i.tenantId, i.paymentId);
+  const appt = await d.repo.getAppointment(i.tenantId, appointmentId);
+  if (!dep) return { outcome: 'none' };
+  const item = await d.repo.insertFeeIfAbsent({ tenant_id: i.tenantId, appointment_id: appointmentId, client_id: consent.client_id, client_name: consent.client_name, service: appt?.service ?? null, kind: 'deposit_return', amount: round2(Number(dep.amount)), status: 'refund_failed', grow_payment_id: dep.id });
+  // This booking's deposit_return is already used (an earlier payment of it went back): this one must not be kept silently either.
+  if (!item) return refundExtraDeposit(d, i.tenantId, consent, dep, null);
+  const res = await doRefund(d, i.tenantId, item, dep);
+  return { outcome: res.status === 'refunded' ? 'refunded' : 'refund_failed', appointmentId };
+}
+
+/**
+ * An extra paid deposit (a second page completed, or a late payment whose return slot is used). Refunded through the same claimed path as
+ * any deposit return, under its own kind; when no item can be written (the pending SQL has not run, or a third payment) or the refund does
+ * not go through, the payment is flagged and the operator alerted, so it is never kept silently.
+ */
+async function refundExtraDeposit(d: Deps, tenantId: string, consent: ConsentRow, dup: PaymentRow, keptId: string | null): Promise<DepositPaidResult> {
+  const appointmentId = consent.appointment_id;
+  const details = { tenantId, appointmentId, paymentId: dup.id, keptPaymentId: keptId };
+  console.warn('[grow] extra paid deposit for appointment', appointmentId, 'payment', dup.id, 'kept', keptId);
+  let item: FeeItem | null = null;
+  let why = 'exists';
+  try {
+    const appt = await d.repo.getAppointment(tenantId, appointmentId);
+    item = await d.repo.insertFeeIfAbsent({ tenant_id: tenantId, appointment_id: appointmentId, client_id: consent.client_id, client_name: consent.client_name, service: appt?.service ?? null, kind: 'deposit_duplicate', amount: round2(Number(dup.amount)), status: 'refund_failed', grow_payment_id: dup.id });
+  } catch (e) {
+    why = (e as Error)?.message || 'insert failed';
+  }
+  if (item) {
+    const res = await doRefund(d, tenantId, item, dup, DUPLICATE_VOID_HE);
+    if (res.status === 'refunded') {
+      await raise(d, 'grow:duplicate-deposit', 'a booking deposit was paid twice; the extra payment was refunded automatically', details, { severity: 'warning', key: String(dup.id) });
+      return { outcome: 'duplicate', appointmentId, refunded: true };
+    }
+    // Refused or unanswered: the item stays in her list ("ההחזר לא עבר", retry) or as "check Grow" for an unknown outcome.
+    await raise(d, 'grow:duplicate-deposit', 'a booking deposit was paid twice and the automatic refund of the extra payment did not complete: check Grow', details, { key: String(dup.id) });
+    return { outcome: 'duplicate', appointmentId, refunded: false };
+  }
+  // Nothing to track it with: mark the payment itself (her Grow card shows it) and alert, never silence.
+  try { await d.grow.updatePayment(dup.id, { error: `duplicate_deposit:${keptId || ''}`.slice(0, 120) }); } catch { /* the alert below stays */ }
+  await raise(d, 'grow:duplicate-deposit', `a booking deposit was paid twice and the extra payment could NOT be refunded automatically (${why.slice(0, 80)}): refund it from Grow`, details, { key: String(dup.id) });
+  return { outcome: 'duplicate', appointmentId, refunded: false };
 }
 
 // ── cashier: deposit and credit ──────────────────────────────────────────────
@@ -704,13 +779,19 @@ export async function depositForCashier(d: Deps, tenantId: string, appointmentId
 export async function applyDeposit(d: Deps, i: { tenantId: string; appointmentId: string; receiptId: string; used: number }): Promise<void> {
   const consent = await d.repo.getConsent(i.tenantId, i.appointmentId);
   if (!consent || consent.deposit_applied_receipt_id) return;
-  await d.repo.updateConsent(consent.id, { deposit_applied_receipt_id: i.receiptId });
+  // Compare-and-set (2026-12-15 audit): two calls at once (two devices, a retried request, the server and the browser for a Grow link)
+  // both passed the read above; only the one that really sets the receipt adds the leftover credit.
+  if (d.repo.claimDepositApplied) {
+    if (!(await d.repo.claimDepositApplied(i.tenantId, consent.id, i.receiptId))) return;
+  } else {
+    await d.repo.updateConsent(consent.id, { deposit_applied_receipt_id: i.receiptId });
+  }
   const dep = await d.repo.getDepositPayment(i.tenantId, i.appointmentId);
   const left = dep ? round2(Number(dep.amount) - i.used) : 0;
   if (left > 0 && consent.client_id) await d.repo.addCredit({ tenant_id: i.tenantId, client_id: consent.client_id, amount: left, appointment_id: i.appointmentId, source: 'deposit_leftover' });
 }
 
-export const feeQuestion = (f: Pick<FeeItem, 'kind' | 'amount' | 'client_name'>) => (f.kind === 'deposit_return' ? '' : feeQuestionHe(f.kind, f.amount, f.client_name || ''));
+export const feeQuestion = (f: Pick<FeeItem, 'kind' | 'amount' | 'client_name'>) => (f.kind === 'deposit_return' || f.kind === 'deposit_duplicate' ? '' : feeQuestionHe(f.kind, f.amount, f.client_name || ''));
 
 // ── the real database ────────────────────────────────────────────────────────
 
@@ -718,6 +799,16 @@ const isNum = (v: unknown) => Number(v);
 const fee = (r: Record<string, unknown>): FeeItem => ({ ...(r as unknown as FeeItem), amount: isNum(r.amount) });
 const consentOf = (r: Record<string, unknown>): ConsentRow => r as unknown as ConsentRow;
 const fail = (e: { message?: string } | null, what: string): never => { throw new Error(`${what}: ${e?.message || 'failed'}`); };
+
+/** Of a booking's deposit rows (newest first): the earliest PAID one (the deposit the booking keeps), else the newest. Exported for tests. */
+export function pickDeposit(rowsNewestFirst: PaymentRow[]): PaymentRow | null {
+  const paid = rowsNewestFirst.filter((r) => r.status === 'paid');
+  if (paid.length) {
+    const at = (r: PaymentRow) => { const t = Date.parse(String(r.paid_at || r.created_at || '')); return Number.isFinite(t) ? t : Infinity; };
+    return [...paid].sort((a, b) => at(a) - at(b) || String(a.id).localeCompare(String(b.id)))[0];
+  }
+  return rowsNewestFirst[0] || null;
+}
 
 export function supabaseCancelRepo(db: SupabaseClient, sanitize: (raw: unknown) => CancelPolicy): CancelRepo {
   return {
@@ -859,9 +950,15 @@ export function supabaseCancelRepo(db: SupabaseClient, sanitize: (raw: unknown) 
       return (data || []).map((r) => fee(r as Record<string, unknown>));
     },
     async getDepositPayment(tenantId, appointmentId) {
-      const { data, error } = await db.from('grow_payments').select('id, tenant_id, status, amount, transaction_id, receipt_id, appointment_id, notify_token, created_at').eq('tenant_id', tenantId).eq('appointment_id', appointmentId).eq('kind', 'deposit').order('created_at', { ascending: false }).limit(1);
+      const { data, error } = await db.from('grow_payments').select('id, tenant_id, status, amount, transaction_id, receipt_id, appointment_id, notify_token, created_at, paid_at').eq('tenant_id', tenantId).eq('appointment_id', appointmentId).eq('kind', 'deposit').order('created_at', { ascending: false }).limit(20);
       if (error) fail(error, 'getDepositPayment');
-      return data && data[0] ? ({ ...data[0], amount: isNum(data[0].amount) } as PaymentRow) : null;
+      const rows = (data || []).map((r) => ({ ...r, amount: isNum(r.amount) } as PaymentRow));
+      return pickDeposit(rows);
+    },
+    async claimDepositApplied(tenantId, consentId, receiptId) {
+      const { data, error } = await db.from('appointment_policy_consents').update({ deposit_applied_receipt_id: receiptId }).eq('id', consentId).eq('tenant_id', tenantId).is('deposit_applied_receipt_id', null).select('id');
+      if (error) fail(error, 'claimDepositApplied');
+      return !!(data && data.length);
     },
     async getPayment(tenantId, paymentId) {
       const { data, error } = await db.from('grow_payments').select('id, tenant_id, status, amount, transaction_id, receipt_id, appointment_id').eq('id', paymentId).eq('tenant_id', tenantId).maybeSingle();
