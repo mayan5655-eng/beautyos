@@ -3,7 +3,7 @@
 // One protocol of "512 פרוטוקולים", for the signed-in business, only when she may read it (lib/protocolBook.ts):
 // a paying business reads all of them, the free month reads the 12 sample protocols. The plan is read here, on the server,
 // from her own tenants row (business from the session, never from the URL): what the screen shows is only presentation.
-//   GET /api/protocol-book/03-01-classic-deep-cleansing?ed=he|en
+//   GET /api/protocol-book/03-01-classic-deep-cleansing?ed=he|en|ar
 //   200 { protocol, forms, edition }   403 { locked: true }   401 not signed in   404 no such protocol
 import { NextResponse } from 'next/server';
 import { readFile } from 'node:fs/promises';
@@ -35,13 +35,13 @@ export async function GET(req: Request, ctx: Ctx) {
   } catch { row = null; }
   if (!protocolOpen(id, bookAccess(row))) return NextResponse.json({ locked: true }, { status: 403, headers: NO_STORE });
 
-  const wantEn = new URL(req.url).searchParams.get('ed') === 'en';
-  let edition: 'he' | 'en' = 'he';
+  const want = new URL(req.url).searchParams.get('ed');
+  let edition: 'he' | 'en' | 'ar' = 'he';
   let raw: string | null = null;
-  if (wantEn) {
-    try { raw = await readFile(path.join(DIR, 'en', `${id}.json`), 'utf8'); edition = 'en'; } catch { raw = null; }
+  if (want === 'en' || want === 'ar') {
+    try { raw = await readFile(path.join(DIR, want, `${id}.json`), 'utf8'); edition = want; } catch { raw = null; }
   }
   if (!raw) raw = await readFile(path.join(DIR, 'he', `${id}.json`), 'utf8');
-  const forms = JSON.parse(await readFile(path.join(DIR, 'forms.json'), 'utf8')) as Record<string, { he?: string; en?: string }>;
+  const forms = JSON.parse(await readFile(path.join(DIR, 'forms.json'), 'utf8')) as Record<string, { he?: string; en?: string; ar?: string }>;
   return NextResponse.json({ protocol: JSON.parse(raw), forms, edition }, { headers: NO_STORE });
 }

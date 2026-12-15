@@ -8,8 +8,8 @@
 //     paying business opens all of them.
 //   * one protocol: fetched from /api/protocol-book/<id>, which checks the plan on the server, so `full` here only decides
 //     what the list looks like. A refused fetch shows the same lock line.
-// Content is in Hebrew and English (the book has no Arabic edition yet): English for an English app, Hebrew otherwise, and a
-// switch between the two. The screen's own words are in he/ar/en through tr().
+// Content is in Hebrew, Arabic and English (three editions on the server): the edition follows the app's language, with a
+// switch between the three. The screen's own words are in he/ar/en through tr().
 import { useEffect, useMemo, useState } from "react";
 import INDEX from "@/lib/protocolBook/index.json";
 import { SAMPLE_IDS, BOOK_COUNT, bookHtml, editionFor } from "@/lib/protocolBook";
@@ -66,6 +66,32 @@ const Pairs = ({ rows, h }) => (Array.isArray(rows) && rows.length ? (
   </div>
 ) : null);
 
+// Headings inside a protocol, for the Arabic edition (feminine address to the beautician, as the book text).
+const EDITION_AR = {
+  "מחמיר": "متشدّد",
+  "רגיל": "عادي",
+  "פחות מחמיר": "أقل تشدّداً",
+  "פרוטוקול": "بروتوكول",
+  "מה זה ולמה זה עובד": "ما هو ولماذا يعمل",
+  "למי זה מתאים": "لمن يناسب",
+  "מתי לא לטפל (התוויות נגד)": "متى لا نعالج (موانع الاستعمال)",
+  "מטפלים, אבל בהתאמה": "نعالج، لكن مع ملاءمة",
+  "התאמה: מחמיר או פחות מחמיר": "الملاءمة: متشدّد أو أقل تشدّداً",
+  "הכנה לפני הטיפול": "التحضير قبل العلاج",
+  "ציוד": "المعدّات",
+  "שלבי הטיפול": "مراحل العلاج",
+  "בדיקה:": "فحص:",
+  "עוצרים אם:": "نتوقف إذا:",
+  "הנחיות ללקוחה אחרי הטיפול": "تعليمات للزبونة بعد العلاج",
+  "מתי לפנות לרופא": "متى نحيل إلى الطبيب",
+  "סדרה והתקדמות": "السلسلة والتقدّم",
+  "טעויות נפוצות": "أخطاء شائعة",
+  "מה אומרים ללקוחה": "ماذا نقول للزبونة",
+  "טיפ מקצועי": "نصيحة مهنية",
+  "מילון המונחים": "قاموس المصطلحات",
+  "עוצמות וזמנים מדויקים תמיד לפי היצרן וההסמכה שלך.": "الشدّة والأوقات الدقيقة دائماً حسب تعليمات الشركة المصنّعة وتأهيلك."
+};
+
 // Headings inside a protocol, for the English edition (lib/protocolBook.ts editionFor).
 const EDITION_EN = {
   "מחמיר": "Stricter",
@@ -97,8 +123,8 @@ function ProtocolView({ data, ed }) {
   const h = (s) => bookHtml(s, (id) => (forms[id] && (forms[id][ed] || forms[id].he)) || id);
   const p = data.protocol;
   // The labels inside a protocol follow the BOOK's language, not the app's: an English page gets English headings, a Hebrew page
-  // Hebrew ones (an Arabic app reads the Hebrew edition, so its headings match the text under them).
-  const L = (he) => (ed === "en" && EDITION_EN[he]) || he;
+  // Hebrew ones, an Arabic page Arabic ones.
+  const L = (he) => (ed === "en" && EDITION_EN[he]) || (ed === "ar" && EDITION_AR[he]) || he;
   const cols = [["s", L("מחמיר")], ["m", L("רגיל")], ["r", L("פחות מחמיר")]];
   return (
     <article dir={ed === "en" ? "ltr" : "rtl"} lang={ed} data-testid="book-protocol" style={{ textAlign: "start" }}>
@@ -173,15 +199,15 @@ export default function ProtocolBook512({ full, onClose, onContact, pc, pcDeep, 
   const [state, setState] = useState({ status: "idle" }); // idle | loading | ok | locked | error
   const [lockedTap, setLockedTap] = useState(null);
 
-  const title = (p) => (ed === "en" && p.en) || p.he;
-  const chTitle = (c) => (ed === "en" && c.en) || c.he;
+  const title = (p) => (ed !== "he" && p[ed]) || p.he;
+  const chTitle = (c) => (ed !== "he" && c[ed]) || c.he;
   const isOpen = (id) => full || SAMPLE.has(id);
 
   const groups = useMemo(() => {
     const needle = q.trim().toLowerCase();
     return INDEX.chapters.map((c) => ({
       c,
-      items: INDEX.protocols.filter((p) => p.ch === c.n && (!needle || `${p.n} ${p.he} ${p.en || ""}`.toLowerCase().includes(needle))),
+      items: INDEX.protocols.filter((p) => p.ch === c.n && (!needle || `${p.n} ${p.he} ${p.en || ""} ${p.ar || ""}`.toLowerCase().includes(needle))),
     })).filter((g) => g.items.length > 0);
   }, [q]);
   const samples = useMemo(() => SAMPLE_IDS.map((id) => INDEX.protocols.find((p) => p.id === id)).filter(Boolean), []);
@@ -240,7 +266,7 @@ export default function ProtocolBook512({ full, onClose, onContact, pc, pcDeep, 
           <p style={{ fontSize: "var(--t-xs)", color: "var(--ink-3)", margin: 0 }}>{tr("מהאבחון ועד התוצאה")}</p>
         </div>
         <div role="group" aria-label={tr("שפת הספר")} style={{ display: "flex", border: "1px solid var(--line)", borderRadius: "var(--r-full)", overflow: "hidden" }}>
-          {[["he", "עברית"], ["en", "English"]].map(([k, label]) => (
+          {[["he", "עברית"], ["ar", "العربية"], ["en", "English"]].map(([k, label]) => (
             <button key={k} type="button" onClick={() => setEd(k)} aria-pressed={ed === k} data-testid={`book-ed-${k}`}
               style={{ minHeight: 36, padding: "0 10px", border: "none", background: ed === k ? pcTint : "transparent", color: ed === k ? pcDeep : "var(--ink-2)", fontWeight: ed === k ? 700 : 500, fontSize: "var(--t-xs)", cursor: "pointer", fontFamily: "inherit" }}>{label}</button>
           ))}
@@ -269,7 +295,6 @@ export default function ProtocolBook512({ full, onClose, onContact, pc, pcDeep, 
                   : tr("בחודש הניסיון פתוחים לך {0} פרוטוקולים לדוגמה. כשממשיכים עם Kalmea נפתחים כל {1}.", [SAMPLE_IDS.length, BOOK_COUNT])}
               </p>
             </section>
-            {lang === "ar" && <p style={{ fontSize: "var(--t-xs)", color: "var(--ink-3)", margin: "0 0 10px", lineHeight: 1.6 }}>{tr("הספר זמין כרגע בעברית ובאנגלית.")}</p>}
             {!full && (
               <section style={{ marginBottom: 18 }}>
                 <ContinueBox {...boxProps} />

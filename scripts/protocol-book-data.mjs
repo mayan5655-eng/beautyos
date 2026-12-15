@@ -33,7 +33,11 @@ const KEEP = ['id', 'chapter', 'number', 'title', 'subtitle', 'tags', 'glance', 
   'prereq', 'adjust', 'prep', 'equipment', 'forms', 'steps', 'after', 'doctor', 'series', 'mistakes', 'say', 'tip', 'glossary'];
 const trim = (j) => Object.fromEntries(KEEP.filter((k) => j[k] !== undefined).map((k) => [k, j[k]]));
 
-rmSync(OUT, { recursive: true, force: true });
+// The Arabic edition (data/protocol-book/ar/, chapters-ar.json and the "ar" form names) is translated in the app repo, not in
+// docs/protocol-book, so it is kept here: only he/, en/ and forms.json are rebuilt.
+const oldForms = existsSync(path.join(OUT, 'forms.json')) ? read(path.join(OUT, 'forms.json')) : {};
+rmSync(path.join(OUT, 'he'), { recursive: true, force: true });
+rmSync(path.join(OUT, 'en'), { recursive: true, force: true });
 mkdirSync(path.join(OUT, 'he'), { recursive: true });
 mkdirSync(path.join(OUT, 'en'), { recursive: true });
 
@@ -45,16 +49,19 @@ for (const f of files) {
   const en = existsSync(enFile) && !excludedEn.has(he.id) && !excludedEn.has(String(he.number)) ? read(enFile) : null;
   writeFileSync(path.join(OUT, 'he', `${he.id}.json`), JSON.stringify(trim(he)));
   if (en) writeFileSync(path.join(OUT, 'en', `${he.id}.json`), JSON.stringify(trim(en)));
-  protocols.push({ id: he.id, ch: he.chapter, n: he.number, he: he.title, en: en ? en.title : null });
+  const arFile = path.join(OUT, 'ar', `${he.id}.json`);
+  const ar = existsSync(arFile) ? read(arFile) : null;
+  protocols.push({ id: he.id, ch: he.chapter, n: he.number, he: he.title, en: en ? en.title : null, ar: ar ? ar.title : null });
 }
 
 // Chapter titles: chapters.json (Hebrew) and chapter-titles-en.json (English), when present.
 const chaptersHe = read(path.join(SRC, 'chapters.json'));
 const enTitles = existsSync(path.join(SRC, 'chapter-titles-en.json')) ? read(path.join(SRC, 'chapter-titles-en.json')) : {};
 const enTitle = (n) => (Array.isArray(enTitles) ? (enTitles.find((c) => c.chapter === n) || {}).title : enTitles[n] || enTitles[String(n)]) || null;
+const arChapters = existsSync(path.join(OUT, 'chapters-ar.json')) ? read(path.join(OUT, 'chapters-ar.json')) : {};
 const chapters = chaptersHe
   .filter((c) => protocols.some((p) => p.ch === c.chapter))
-  .map((c) => ({ n: c.chapter, he: c.title, en: typeof enTitle(c.chapter) === 'string' ? enTitle(c.chapter) : null }));
+  .map((c) => ({ n: c.chapter, he: c.title, en: typeof enTitle(c.chapter) === 'string' ? enTitle(c.chapter) : null, ar: arChapters[String(c.chapter)] || null }));
 
 mkdirSync(path.join(ROOT, 'lib', 'protocolBook'), { recursive: true });
 writeFileSync(path.join(ROOT, 'lib', 'protocolBook', 'index.json'), JSON.stringify({ chapters, protocols }));
@@ -67,6 +74,7 @@ for (const dir of ['forms', 'forms-en']) {
     forms[j.id] = { ...(forms[j.id] || {}), [dir === 'forms' ? 'he' : 'en']: j.title };
   }
 }
+for (const [id, f] of Object.entries(oldForms)) if (forms[id] && f && f.ar) forms[id].ar = f.ar;
 writeFileSync(path.join(OUT, 'forms.json'), JSON.stringify(forms));
 
 console.log(`protocol book: ${protocols.length} protocols (${protocols.filter((p) => p.en).length} with English), ${chapters.length} chapters, ${Object.keys(forms).length} forms`);

@@ -63,7 +63,7 @@ ok('ids: only "NN-NN-words" pass (no path tricks)', () => {
 ok('edition: English for an English app, Hebrew for Hebrew and Arabic', () => {
   assert.equal(editionFor('en'), 'en');
   assert.equal(editionFor('he'), 'he');
-  assert.equal(editionFor('ar'), 'he');
+  assert.equal(editionFor('ar'), 'ar');
 });
 
 ok('book text: <b>, [[term]], {{form:id}} only; anything else escaped', () => {
@@ -122,6 +122,33 @@ ok('every new word has Arabic and English', () => {
     }
   }
   assert.ok(ar['512 פרוטוקולים'] && en['512 פרוטוקולים']);
+});
+
+ok('the Arabic edition is whole: every protocol, chapter and form, and no Hebrew inside', () => {
+  const idx = JSON.parse(fs.readFileSync('lib/protocolBook/index.json', 'utf8'));
+  const HE = /[\u0590-\u05FF]/;
+  assert.equal(idx.protocols.length, BOOK_COUNT);
+  for (const c of idx.chapters) assert.ok(c.ar && !HE.test(c.ar), `chapter ${c.n}`);
+  for (const p of idx.protocols) {
+    assert.ok(p.ar && !HE.test(p.ar), `title ${p.id}`);
+    const he = JSON.parse(fs.readFileSync(`data/protocol-book/he/${p.id}.json`, 'utf8'));
+    const raw = fs.readFileSync(`data/protocol-book/ar/${p.id}.json`, 'utf8');
+    assert.ok(!HE.test(raw), `Hebrew left in ar/${p.id}`);
+    const ar = JSON.parse(raw);
+    assert.equal(ar.id, he.id); assert.equal(ar.number, he.number); assert.equal(ar.chapter, he.chapter);
+    assert.deepEqual(ar.forms || null, he.forms || null, `forms ${p.id}`);
+  }
+  const forms = JSON.parse(fs.readFileSync('data/protocol-book/forms.json', 'utf8'));
+  for (const [id, f] of Object.entries(forms)) assert.ok((f as { ar?: string }).ar, `form ${id}`);
+});
+
+ok('the API serves the Arabic edition and the screen offers it', () => {
+  const route = fs.readFileSync('app/api/protocol-book/[id]/route.ts', 'utf8');
+  assert.match(route, /want === 'en' \|\| want === 'ar'/);
+  const scr = fs.readFileSync('app/ProtocolBook512.jsx', 'utf8');
+  assert.match(scr, /\["ar", "العربية"\]/);
+  assert.doesNotMatch(scr, /הספר זמין כרגע בעברית ובאנגלית/);
+  assert.match(fs.readFileSync('next.config.ts', 'utf8'), /data\/protocol-book\/\*\*\/\*/);
 });
 
 console.log(`\n${n} protocol-book trial checks passed`);
