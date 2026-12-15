@@ -42,7 +42,7 @@ export async function POST(request: Request) {
     return NextResponse.json({ success: false, error: 'שגיאה, נסי שוב' }, { status: 500 });
   }
   if (!acc.data || acc.data.enabled !== true) {
-    return NextResponse.json({ success: false, code: 'account-not-connected', error: 'כדי לחייב בכרטיס אשראי צריך לחבר ולהפעיל את Grow בהגדרות > חיבורים.' }, { status: 409 });
+    return NextResponse.json({ success: false, code: 'account-not-connected', error: 'כדי לחייב בכרטיס אשראי צריך לחבר ולהפעיל את Grow בהגדרות > תשלומים וקבלות.' }, { status: 409 });
   }
 
   const b = (await request.json().catch(() => ({}))) as Record<string, unknown>;

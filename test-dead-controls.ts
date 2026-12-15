@@ -63,7 +63,7 @@ assert.equal((await freshDepositLink(depDeps({ ...base, status: 'hold_expired', 
 assert.ok(/fetch\("\/api\/grow\/deposit\/pay"/.test(booking) && /data-testid="deposit-pay"/.test(booking), 'the deposit button asks for a fresh page');
 
 // ── the FAQ editor (bot answers) shows only where the bot runs; results publish uses the full consent record ──
-assert.ok(!/הבוט עוד לא פעיל בחשבון שלך/.test(dash) && /inG\("advanced"\)&&!!\(settings\.green_api_instance/.test(dash), 'no bot promise for a business without the bot');
+assert.ok(!/הבוט עוד לא פעיל בחשבון שלך/.test(dash) && /inGT\("messages","account"\)&&!!\(settings\.green_api_instance/.test(dash), 'no bot promise for a business without the bot');
 const results = read('./app/ResultsManager.jsx');
 assert.ok(!/!r\.published && !r\.consent_confirmed/.test(results) && /!r\.published && !consentComplete\(fromRow\(r\)\)/.test(results), 'publish checks the whole consent record');
 

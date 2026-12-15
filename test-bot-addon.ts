@@ -301,7 +301,7 @@ assert.match(cd, /sendScheduledBotNotices\(db, process\.env, tell\)/);
   assert.ok(up.indexOf('callerIsOwner(admin(), tenantId, user.id)') < up.indexOf('out.bot = {'), 'owner only');
   assert.match(raw('app/UpgradesStore.jsx'), /data-testid="upgrade-card-bot"/);
   assert.match(app, /onOpenBot=\{\(\)=>\{setSelectedClient\(null\);openAddonsRef\.current\?\.\("bot-addon"\);\}\}/);
-  assert.match(app, /setSettingsGroup\(target === "bot-addon" \? "advanced" : "business"\)/);
+  assert.match(app, /setSettingsGroup\(target === "bot-addon" && viewAllowsSettingsGroup\(settings, "messages"\) \? "messages" : "account"\)/);
   assert.match(raw('app/BotAddon.jsx'), /id="bot-addon"/);
 }
 

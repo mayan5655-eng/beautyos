@@ -1220,7 +1220,7 @@
  "התפנה": "Freed up",
  "התפקיד שלך (מוצג ליד השם)": "Your role (shown next to your name)",
  "התראה": "Notification",
- "התראה אליך בערב (באפליקציה, ובדפדפן אם הפעלת התראות דפדפן (בקבוצה \"חיבורים\")): כמה לקוחות מחר, מי הראשונה ומי עוד לא אישרה. לא נשלח בימי שישי ושבת, ולא ביום בלי תורים.": "An evening notification for you (in the app, and in the browser if you turned on browser notifications (in the \"Connections\" group)): how many clients tomorrow, who's first, and who hasn't confirmed yet. Not sent on Fridays and Saturdays, or on days with no appointments.",
+ "התראה אליך בערב (באפליקציה, ובדפדפן אם הפעלת התראות דפדפן (בקבוצה \"הודעות והתראות\")): כמה לקוחות מחר, מי הראשונה ומי עוד לא אישרה. לא נשלח בימי שישי ושבת, ולא ביום בלי תורים.": "An evening notification for you (in the app, and in the browser if you turned on browser notifications (in the \"Messages and alerts\" group)): how many clients tomorrow, who's first, and who hasn't confirmed yet. Not sent on Fridays and Saturdays, or on days with no appointments.",
  "התראה גם בוואטסאפ (בנוסף להתראה באפליקציה)": "Also notify me on WhatsApp (in addition to the in-app notification)",
  "התראה כשנשארות": "Alert when down to",
  "התראות אליך": "Notifications for you",
@@ -3427,5 +3427,8 @@
   "עברית": "Hebrew",
   "נעול": "Locked",
  "קיצורי דרך": "Shortcuts",
- "צפייה בעמוד שלי": "View my page"
+ "צפייה בעמוד שלי": "View my page",
+ "הודעות והתראות": "Messages and alerts",
+ "חשבון": "Account",
+ "תשלומים וקבלות": "Payments and receipts"
 }

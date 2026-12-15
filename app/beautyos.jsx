@@ -1185,7 +1185,10 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   // screens use (openSettings("branding")), mapped to a group by SETTINGS_TAB_GROUP.
   const [settingsGroup,     setSettingsGroup]      = useState("business");
   const inG = (...gs) => gs.includes(settingsGroup);
-  const SETTINGS_TAB_GROUP = { general: "business", payment: "business", branding: "page", hours: "booking", services: "booking", automations: "messages", import: "clients", faq: "advanced" };
+  const SETTINGS_TAB_GROUP = { general: "business", payment: "business", branding: "page", hours: "booking", services: "booking", automations: "messages", import: "clients", faq: "messages" };
+  // A block whose group is hidden in till-only (page, messages) shows in its fallback group there instead, so the regroup
+  // (owner decision 1, 2026-12-15) hides nothing in that view either.
+  const inGT = (g, fallback) => inG(g) || (!viewAllowsSettingsGroup(settings, g) && inG(fallback));
   const [leadFilter,        setLeadFilter]         = useState("all");
   const [leadSearch,        setLeadSearch]         = useState("");
   // --- Bulk WhatsApp send (per status group) ---
@@ -1794,8 +1797,9 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   const openAddonsRef = useRef(null);
   // `target` (the upgrades store): "billing-card" to save a card, "business-referral" for the invite link; default the add-ons.
   openAddonsRef.current = (target = "billing-addons") => {
-    // The bot add-on lives in the advanced group (app/BotAddon.jsx); every other target is in the business group.
-    setSettingsGroup(target === "bot-addon" ? "advanced" : "business");
+    // The bot add-on lives in the messages group (app/BotAddon.jsx); every other target (billing, add-ons, the invite link)
+    // is in the account group. In till-only the messages group is hidden and the bot falls back to account.
+    setSettingsGroup(target === "bot-addon" && viewAllowsSettingsGroup(settings, "messages") ? "messages" : "account");
     openSettings();
     setTimeout(() => { try { document.getElementById(target)?.scrollIntoView({ block: "start", behavior: "smooth" }); } catch { /* not rendered yet */ } }, 700);
   };
@@ -7673,7 +7677,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   }, [activeTab]);
   // ...and in Settings > connections, which lists every Page.
   useEffect(() => {
-    if (showSettings && settingsGroup === "connections") loadFbConnection();
+    if (showSettings && settingsGroup === "clients") loadFbConnection();
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [showSettings, settingsGroup]);
 
@@ -9242,7 +9246,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <header className="app-header" style={{background:"var(--pc-chrome)",borderBottom:"1px solid var(--line)",padding:"0 22px",display:"flex",alignItems:"center",justifyContent:"space-between",height:88,flexShrink:0,gap:8,flexWrap:"nowrap",overflow:"visible"}}>
  <div className="hdr-brand" style={{display:"flex",alignItems:"center",gap:11,flexShrink:0}}>
  {/* UX pass 2026-11-08: the phone header keeps the logo, the gear and one badge. The menu button is hidden there (kept,
-     not deleted); the same drawer, with search, opens from "עוד" › "חיפוש". Logout moved to Settings › מתקדם. */}
+     not deleted); the same drawer, with search, opens from "עוד" › "חיפוש". Logout moved to Settings › חשבון. */}
  <button className="icon-btn" onClick={()=>setShowMobileSidebar(true)} style={{display:"none"}} aria-label={tr("תפריט ניווט")}><Icon name="menu" size={20}/></button>
                 {/* Compact Kalmea lockup: florals + wordmark, no tagline.
                     Brand tier, so it never takes the tenant accent. Intrinsic
@@ -9459,7 +9463,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
               property of the account, not of a screen, so it stays put and does
               not replay its entrance animation on every tab change. Renders
               nothing at all for an active tenant. */}
- <BillingNotices plan={planInfo} toast={toast} hideGentle={activeTab!=="dashboard"} pc={pc} pcDeep={pcDeep} pcTint={pcTint} pcGrad={pcGrad} pcShadow={pcShadow} isDemo={isDemoTenantId(settings?.tenant_id)} onOpenBilling={()=>{setSettingsGroup("business");openSettings();}}/>
+ <BillingNotices plan={planInfo} toast={toast} hideGentle={activeTab!=="dashboard"} pc={pc} pcDeep={pcDeep} pcTint={pcTint} pcGrad={pcGrad} pcShadow={pcShadow} isDemo={isDemoTenantId(settings?.tenant_id)} onOpenBilling={()=>{setSettingsGroup("account");openSettings();}}/>
  {((deferred.history==="loading"&&histSlow)||deferred.history==="error"||deferred.leads==="error")&&(
  <div role="status" data-testid="history-strip" style={{maxWidth:1180,margin:"0 auto 12px",display:"flex",alignItems:"center",gap:10,flexWrap:"wrap",background:"var(--surface-2)",border:"1px solid var(--line)",borderRadius:"var(--r-md)",padding:"8px 14px",fontSize:"var(--t-sm)",color:"var(--ink-2)"}}>
  {(deferred.history==="error"||deferred.leads==="error")
@@ -13150,17 +13154,17 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </button>
  <UpgradesEntry variant="settings"/>
  <div style={{display:"flex",gap:2,borderBottom:"1px solid var(--line)",flexWrap:"wrap"}}>
-                {[{k:"business",l:tr("העסק שלי")},{k:"page",l:tr("הדף שלי")},{k:"booking",l:tr("יומן ושירותים")},{k:"payments",l:tr("תשלומים")},{k:"messages",l:tr("הודעות")},{k:"clients",l:tr("לקוחות ופניות")},{k:"connections",l:tr("חיבורים")},{k:"advanced",l:tr("מתקדם")}].map(t=>(viewAllowsSettingsGroup(settings,t.k)&&
+                {[{k:"business",l:tr("העסק שלי")},{k:"page",l:tr("הדף שלי")},{k:"booking",l:tr("יומן ושירותים")},{k:"payments",l:tr("תשלומים וקבלות")},{k:"messages",l:tr("הודעות והתראות")},{k:"clients",l:tr("לקוחות ופניות")},{k:"account",l:tr("חשבון")}].map(t=>(viewAllowsSettingsGroup(settings,t.k)&&
  <button key={t.k} onClick={()=>setSettingsGroup(t.k)} style={{background:"none",border:"none",padding:"10px 12px",fontSize:"var(--t-sm)",fontWeight:settingsGroup===t.k?700:500,color:settingsGroup===t.k?pcDeep:"var(--ink-3)",borderBottom:settingsGroup===t.k?`2.5px solid ${pc}`:"2.5px solid transparent",cursor:"pointer",fontFamily:"inherit",whiteSpace:"nowrap",transition:"color 0.2s"}}>{trv(t.l)}</button>
                 ))}
  </div>
  </div>
  <div style={{padding:"16px 24px",overflowY:"auto",flex:1}}>
-              {inG("business","clients","connections","advanced")&&(
+              {inG("business","page","booking","messages","clients","account")&&(
  <div style={{display:"flex",flexDirection:"column",gap:9}}>
- {inG("business")&&(<BillingCard pc={pc} pcTint={pcTint} toast={toast} isDemo={isDemoTenantId(settings?.tenant_id)}/>)}
- {inG("business")&&(<BusinessReferralCard pc={pc} pcTint={pcTint} toast={toast} isDemo={isDemoTenantId(settings?.tenant_id)}/>)}
- {inG("connections")&&(<>
+ {inG("account")&&(<BillingCard pc={pc} pcTint={pcTint} toast={toast} isDemo={isDemoTenantId(settings?.tenant_id)}/>)}
+ {inG("account")&&(<BusinessReferralCard pc={pc} pcTint={pcTint} toast={toast} isDemo={isDemoTenantId(settings?.tenant_id)}/>)}
+ {inG("clients")&&(<>
  <div style={{border:"1px solid var(--line-2)",borderRadius:"var(--r-md)",padding:"14px",background:"var(--surface-2)",display:"flex",flexDirection:"column",gap:8}}>
  <p style={{fontSize:"var(--t-md)",fontWeight:700,color:"var(--ink)",margin:0}}>{tr("פייסבוק ואינסטגרם")}</p>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",lineHeight:1.6,margin:0}}>{tr("פניות ממודעות הפניות שלך מגיעות לבד לרשימת הפניות. כאן רואים אילו דפים מחוברים, ואפשר להפסיק קבלת לידים מדף מסוים בלי למחוק כלום.")}</p>
@@ -13219,10 +13223,10 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",marginTop:4,lineHeight:1.5}}>{tr("כל המערכת שלך, עמוד קביעת התורים וכל העמודים שהלקוחות שלך פותחות יוצגו בשפה הזו. הצהרת הבריאות נפתחת בה, והלקוחה יכולה להחליף שפה בטופס עצמו. ההודעות האוטומטיות בוואטסאפ נשלחות בעברית.")}</p>
  </div>
  )}
- {inG("advanced")&&(
+ {inG("account")&&(
  <button type="button" data-testid="settings-logout" onClick={handleLogout} disabled={isBusy("logout")} style={{display:"flex",alignItems:"center",justifyContent:"space-between",width:"100%",minHeight:44,background:"var(--surface)",border:"1px solid var(--line-2)",borderRadius:"var(--r-sm)",padding:"0 12px",fontSize:"var(--t-sm)",fontWeight:700,color:"var(--ink)",cursor:"pointer",fontFamily:"inherit"}}><span>{tr("התנתקות")}{authEmail?` (${authEmail})`:""}</span><span aria-hidden>⏻︎</span></button>
  )}
- {inG("advanced")&&(<>
+ {inGT("page","business")&&(<>
  <div><p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",fontWeight:600,marginBottom:5}}>{tr("צבע מותג")}</p><div style={{display:"flex",gap:8,flexWrap:"wrap"}}>{SETTINGS_SWATCHES.map(col=><button key={col} type="button" aria-label={swatchLabel(col)} title={swatchLabel(col)} aria-pressed={editSettings.primary_color===col} onClick={()=>setEditSettings({...editSettings,primary_color:col})} style={{width:34,height:34,borderRadius:"50%",background:col,border:editSettings.primary_color===col?"3px solid var(--ink)":"2px solid var(--line-2)",cursor:"pointer",boxShadow:editSettings.primary_color===col?"var(--shadow-sm)":"none",transition:"transform 0.12s"}}/>)}</div></div>
  </>)}
  {inG("clients")&&(
@@ -13249,8 +13253,8 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  {!!editSettings.business_tax_status&&taxStatusUnconfirmed(editSettings)&&<p data-testid="tax-status-unconfirmed" style={{fontSize:"var(--t-sm)",color:"var(--ink)",fontWeight:700,marginTop:6,lineHeight:1.5}}>{tr("הסוג הזה נרשם אצלנו כברירת מחדל ועוד לא אישרת אותו. לחצי על הסוג הנכון ושמרי, כדי שהקבלות ממורנינג ייצאו נכון.")}</p>}
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",marginTop:4,lineHeight:1.5}}>{tr("הבחירה קובעת איזה מסמך חוקי מופק ללקוחות (אם חיברת תוכנת חשבוניות), ואיך מחושב אומדן המע\"מ במסך \"סיכום הכנסות\". סיכום ההכנסות הוא לנוחותך, לא דוח להגשה.")}</p></div>
  </>)}
- {inG("connections")&&(<CalendarFeedCard pc={pc} toast={toast} isDemo={isDemoTenantId(settings?.tenant_id)}/>)}
- {inG("connections")&&(<>
+ {inG("booking")&&(<CalendarFeedCard pc={pc} toast={toast} isDemo={isDemoTenantId(settings?.tenant_id)}/>)}
+ {inGT("messages","account")&&(<>
  <div style={{borderTop:"1px solid var(--line)",paddingTop:12,marginTop:4}}>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",marginBottom:4,fontWeight:700}}>{tr("התראות דפדפן")}</p>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",marginBottom:8,lineHeight:1.5}}>{tr("תור חדש וביטול תור מגיעים לכאן במקום בוואטסאפ. הפעילי כדי לקבל אותם גם כשהאפליקציה סגורה.")}</p>
@@ -13329,7 +13333,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  {!tillOnly&&<button data-tour="booking-link" onClick={()=>copyPublicLink("book")} style={{width:"100%",padding:"11px 0",background:"var(--surface)",color:pcDeep,border:"1px solid var(--line-2)",borderRadius:"var(--r-sm)",fontSize:"var(--t-sm)",fontWeight:600,cursor:"pointer",fontFamily:"inherit"}}><Icon name="calendar" size={14}/> {tr("העתקת קישור לקביעת תור")}</button>}
  </div>
  </>)}
- {inG("advanced")&&(<>
+ {inG("account")&&(<>
  <div style={{borderTop:"1px solid var(--line)",paddingTop:12,marginTop:4}}>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",marginBottom:8,fontWeight:700}}>{tr("שינוי סיסמה")}</p>
  <div style={{display:"flex",flexDirection:"column",gap:7}}>
@@ -13341,7 +13345,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
 
  </>)}
- {inG("advanced")&&(<>
+ {inG("account")&&(<>
                 {/* Build identity.
                     Answers "am I actually running the latest version?" without
                     her needing to send a support message to find out - which is
@@ -13631,7 +13635,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                 );
               })()}
 
-              {inG("messages","clients","connections","advanced")&&(()=>{
+              {inG("business","messages","clients","account")&&(()=>{
                 // Default-ON reminder flags: undefined (column never set) counts
                 // as ON, matching today's cron behavior. Only an explicit false
                 // turns them off.
@@ -13714,7 +13718,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
 
  </>)}
- {inG("advanced")&&(<>
+ {inG("business")&&(<>
  {/* "More screens" and the skin-scan switch. They used to sit INSIDE the block below, which renders only for a tenant a WhatsApp
      instance is mapped to by hand - so no new tenant could ever reach them. They are plain settings; they live in Advanced. */}
  <div style={{marginTop:22}}>
@@ -13741,7 +13745,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                     })()}
  </div>
  </>)}
- {inG("advanced")&&(<>
+ {inGT("messages","account")&&(<>
  {/* Her own WhatsApp number for the bot (app/WhatsAppConnect.jsx): only for a business the pilot allows (deployFlags.botConnect).
      Connecting writes settings.green_api_instance, which opens the bot section below. */}
  {/* The bot as a paid monthly add-on (app/BotAddon.jsx, 149 ₪): only where it can really be bought (deployFlags.botOffer). Buying it
@@ -13795,7 +13799,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>)}
 
  </>)}
- {inG("connections")&&(<>
+ {inG("clients")&&(<>
  {/* The GreenAPI connect form that stood here is gone, by decision: a
      cosmetician's personal WhatsApp number was RESTRICTED for being
      connected to the API. No tenant should carry that risk, so the product
@@ -14074,7 +14078,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
               {inG("business")&&(<GoalsEditor automations={editSettings.automations} pc={pc} pcTint={pcTint} onChange={(next)=>setEditSettings(prev=>({...prev,automations:next}))}/>)}
               {inG("business")&&giftVouchersVisible(settings)&&(<GiftVoucherSettings automations={editSettings.automations} services={services} pc={pc} pcTint={pcTint} toast={toast} tenantId={settings?.tenant_id||null} brandPrimary={editSettings.primary_color||settings?.primary_color} businessName={editSettings.business_name||settings?.business_name||""} logoUrl={editSettings.branding?.logo_url||settings?.branding?.logo_url||null} onChange={(next)=>setEditSettings(prev=>({...prev,automations:next}))}/>)}
               {inG("business")&&(<ProductSettings api={productsApi} automations={editSettings.automations} pc={pc} onChange={(next)=>setEditSettings(prev=>({...prev,automations:next}))}/>)}
-              {inG("connections")&&(<GrowCard pc={pc} pcTint={pcTint} toast={toast} isDemo={isDemoTenantId(settings?.tenant_id)} onOpenPolicy={()=>setSettingsGroup("payments")}/>)}
+              {inG("payments")&&(<GrowCard pc={pc} pcTint={pcTint} toast={toast} isDemo={isDemoTenantId(settings?.tenant_id)} onOpenPolicy={()=>setSettingsGroup("payments")}/>)}
               {inG("payments")&&(()=>{
    // Settings > תשלומים: every deposit in one place (app/PaymentsSettings.jsx). Writes the same branding.booking_rules fields the
    // booking rules wrote before, and shows the Grow deposit policy when she is connected.
@@ -14091,7 +14095,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <LeadSourcesEditor sources={resolveLeadSources(editSettings.automations)} pc={pc} pcTint={pcTint} onChange={(list)=>setEditSettings(prev=>{const a=(prev.automations&&typeof prev.automations==="object")?prev.automations:{};return {...prev,automations:{...a,lead_sources:list}};})}/>
  </div>
               )}
-              {inG("advanced")&&(
+              {inG("account")&&(
  <div className="glass-card" style={{padding:"14px 16px",marginBottom:14}} data-testid="account-deletion">
  <p style={{fontSize:"var(--t-md)",fontWeight:700,color:"var(--ink)",marginBottom:4}}>{tr("הנתונים שלך הם שלך")}</p>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",lineHeight:1.65,marginBottom:10}}>{tr("אם החלטת לעצור, אפשר לבקש שנמחק את החשבון וכל מה שבו. אנחנו מטפלים בזה ידנית, ובדרך כלל תוך כמה ימים, ונחזור אלייך לאשר.")}</p>
@@ -14100,7 +14104,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  )}
               {/* The answers here feed only the WhatsApp bot, which is connected by hand per business; without it this editor promised a bot she cannot
                   connect. Shown only where the bot runs. */}
-              {inG("advanced")&&!!(settings.green_api_instance&&String(settings.green_api_instance).trim())&&(
+              {inGT("messages","account")&&!!(settings.green_api_instance&&String(settings.green_api_instance).trim())&&(
  <div>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",lineHeight:1.6,marginBottom:10}}>{tr("שאלות ותשובות שתמלאי כאן ישמשו את הבוט בוואטסאפ. כשלקוחה תשאל שאלה דומה, הבוט יענה לפי התשובה שכתבת, במקום תשובה כללית.")}</p>
                   {(editSettings.faq||[]).length===0&&(
@@ -14238,7 +14242,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div style={{marginTop:10,padding:"12px 14px",borderRadius:"var(--r-sm)",border:"1px solid var(--line-2)",background:on?"var(--surface-2)":"var(--surface)",display:"flex",alignItems:"center",gap:10}}>
  <div style={{flex:1}}>
  <p style={{fontSize:"var(--t-md)",fontWeight:600,color:"var(--ink)",margin:0}}>{tr("סיכום ערב")}</p>
- <p style={{fontSize:"var(--t-xs)",color:"var(--ink-3)",lineHeight:1.5,margin:0}}>{tr("התראה אליך בערב (באפליקציה, ובדפדפן אם הפעלת התראות דפדפן (בקבוצה \"חיבורים\")): כמה לקוחות מחר, מי הראשונה ומי עוד לא אישרה. לא נשלח בימי שישי ושבת, ולא ביום בלי תורים.")}</p>
+ <p style={{fontSize:"var(--t-xs)",color:"var(--ink-3)",lineHeight:1.5,margin:0}}>{tr("התראה אליך בערב (באפליקציה, ובדפדפן אם הפעלת התראות דפדפן (בקבוצה \"הודעות והתראות\")): כמה לקוחות מחר, מי הראשונה ומי עוד לא אישרה. לא נשלח בימי שישי ושבת, ולא ביום בלי תורים.")}</p>
  </div>
  <Toggle on={on} onChange={()=>setEditSettings(prev=>withEveningSummary(prev,!on))} pc={pc} label={tr("סיכום ערב")} />
  </div>
@@ -14247,7 +14251,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
                 );
               })()}
-              {inG("business","connections")&&(
+              {inG("business","payments")&&(
  <div style={{display:"flex",flexDirection:"column",gap:9}}>
  {inG("business")&&(<>
  <div><p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",marginBottom:3}}>{tr("טלפון העסק (וואטסאפ ויצירת קשר, וגם ביט)")}</p><input type="tel" inputMode="tel" dir="ltr" value={editSettings.business_phone||""} onChange={e=>setEditSettings({...editSettings,business_phone:e.target.value})} placeholder="050-0000000" style={{width:"100%",border:"1px solid var(--line-2)",borderRadius:"var(--r-sm)",padding:"9px 12px",fontSize:"var(--t-sm)",fontFamily:"inherit",outline:"none",direction:uiDir(),background:"var(--surface-2)"}}/></div>
@@ -14255,7 +14259,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div style={{marginTop:6}}><p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",marginBottom:3}}>{tr("המספר שלך לקבלת התראות (לא מוצג ללקוחות)")}</p><input type="tel" inputMode="tel" dir="ltr" value={(editSettings.automations&&typeof editSettings.automations==="object"&&editSettings.automations.owner_phone)||""} onChange={e=>setEditSettings(prev=>{const a=(prev.automations&&typeof prev.automations==="object")?prev.automations:{};return {...prev,automations:{...a,owner_phone:e.target.value}};})} placeholder="050-0000000" style={{width:"100%",border:"1px solid var(--line-2)",borderRadius:"var(--r-sm)",padding:"9px 12px",fontSize:"var(--t-sm)",fontFamily:"inherit",outline:"none",direction:uiDir(),background:"var(--surface-2)"}}/>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",lineHeight:1.5,marginTop:4}}>{tr("התראות אליך בוואטסאפ (תור חדש, ביטול) יגיעו למספר הזה. אם תשאירי ריק, הן יגיעו למספר העסק.")}</p></div>
  </>)}
- {inG("connections")&&(<>
+ {inG("payments")&&(<>
  <div style={{marginTop:6,padding:"14px",border:"1px solid var(--line-2)",borderRadius:"var(--r-md)",background:"var(--surface-2)",display:"flex",flexDirection:"column",gap:8}}>
  <p style={{fontSize:"var(--t-md)",fontWeight:700,color:"var(--ink)",margin:0}}>{tr("קבלות וחשבוניות חוקיות (מורנינג)")}</p>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",lineHeight:1.6,margin:0}}>{tr("קבלה וחשבונית מס חייבות לצאת מתוכנה רשומה ברשות המסים, ולכן אנחנו לא מפיקות אותן בעצמנו. חברי את חשבון מורנינג שלך והמסמכים יונפקו שם, בחשבון שלך ובמספר העסק שלך. עד שתחברי, התשלומים נרשמים כאישורי תשלום, שהם לא קבלה.")}</p>
