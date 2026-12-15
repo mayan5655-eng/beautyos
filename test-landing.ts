@@ -67,7 +67,8 @@ ok('who is behind Kalmea has no invented numbers, names or quotes', () => {
 });
 
 ok('FAQ has the five documented answers and the WhatsApp button uses the support number helper', () => {
-  assert.equal((page.match(/q: "/g) || []).length, 6);
+  // 6 in the Hebrew FAQ, plus FAQ_INTL ("will the app be in my language?"), shown on /ar and /en only.
+  assert.equal((page.match(/q: "/g) || []).length, 7);
   assert.match(page, /supportWhatsAppUrl/);
   assert.match(page, /בכל עת/);
   assert.match(page, /תוך 30 יום/);
@@ -129,7 +130,9 @@ ok('the landing page leaves out the business line, terms and privacy keep it', (
 });
 
 ok('the free month without a credit card is said at every call to action', () => {
-  const links = page.split('href="/signup"').length - 1;
+  // The sign-up link is signupHref ("/signup", or /signup/ar and /signup/en on those pages), set once from sitePath.
+  assert.match(page, /const signupHref = sitePath\("\/signup", lang\)/);
+  const links = page.split('href={signupHref}').length - 1;
   assert.equal(links, 4); // header, hero, price card, final
   assert.ok((page.match(/בלי כרטיס אשראי/g) || []).length >= 4);
   assert.match(page, /בלי כרטיס אשראי ובלי התחייבות/);

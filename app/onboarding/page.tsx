@@ -51,9 +51,6 @@ type OnboardingData = {
 // step here and a `step === n` block below is the whole change.
 const STEP_NAMES = ["ברוכה הבאה", "פרטי קשר ועיצוב", "שעות עבודה", "התחום והשירותים", "ייבוא נתונים"];
 
-// Thrown by finish() when the save route refuses; shown through tr() in the catch.
-const SAVE_STUCK_HE = "משהו נתקע אצלנו בשמירה. הנתונים שמילאת נשארו כאן, נסי שוב בעוד רגע.";
-
 // Reloading mid-flow used to restart her from step 1, losing everything she'd
 // already typed - nothing touched the database until finish(). Keyed by
 // tenant, not just "the" draft, so two different onboarding attempts on the
@@ -112,9 +109,10 @@ export default function OnboardingPage() {
   // the save round-trip and a redirect. Tapping the button must feel instant.
   const [showChooser, setShowChooser] = useState(false);
 
-  // Her language (settings.branding.language, lib/i18n). No settings row exists yet while she is here, so she picks
-  // it at the top of the card; it opens in the one this browser last used (or what signup recorded) and is saved
-  // with the rest in finish(), into branding.language, the same key the Settings picker writes.
+  // Her language (settings.branding.language, lib/i18n). No settings row exists yet while she is here. It opens in the
+  // language she signed up in (/signup/ar, /signup/en keep it in her account as kl_lang), else the one this browser last
+  // used; the one picker at the top of the card can change it, and finish() saves it with the rest into branding.language,
+  // the same key the Settings picker writes. These steps, the pickers inside them and the app after them speak it.
   const [lang, setLang] = useState<Lang>("he");
   const chooseLang = (l: Lang) => { applyOwnerLang(l).then(setLang); };
   useEffect(() => {
@@ -149,6 +147,9 @@ export default function OnboardingPage() {
           router.replace("/login");
           return;
         }
+        // Before anything is drawn: the owner tables load, tr() switches, <html> turns to her direction.
+        const signupLang = normalizeLang(user.user_metadata?.kl_lang);
+        if (signupLang !== "he" && !devLangOverride()) setLang(await applyOwnerLang(signupLang));
 
         // Resolve the tenant with the SAME function the RLS policies use,
         // like beautyos.jsx does. Reading tenant_members directly from the
@@ -171,9 +172,9 @@ export default function OnboardingPage() {
           return;
         }
         setTenantId(rpcTenant);
-        // A language signup recorded (user_metadata.language), when this browser has none of its own yet.
+        // An older sign-up's language (user_metadata.language), when kl_lang is not set and this browser has none of its own yet.
         const metaLang = user.user_metadata?.language;
-        if (typeof metaLang === "string" && cachedOwnerLang() === "he" && normalizeLang(metaLang) !== "he") chooseLang(normalizeLang(metaLang));
+        if (signupLang === "he" && typeof metaLang === "string" && cachedOwnerLang() === "he" && normalizeLang(metaLang) !== "he") chooseLang(normalizeLang(metaLang));
 
         // Which ad brought her? The landing page left a first-party cookie (app/AttributionCapture.jsx); hand it
         // to the server once, now that she has an account, and clear it. Fire-and-forget: a failure here must
@@ -333,7 +334,8 @@ export default function OnboardingPage() {
         // Only what she chose. Left unset otherwise: Settings and the income summary ask for it explicitly.
         ...(data.business_tax_status ? { business_tax_status: data.business_tax_status, business_tax_status_set_at: new Date().toISOString() } : {}),
         primary_color: data.primary_color,
-        // The language she picked above (lib/i18n/core.ts langOfSettings reads it): her app and her clients' pages.
+        // Her language (signup's kl_lang or the picker above; lib/i18n/core.ts langOfSettings reads it): the app, her booking
+        // page and every page her clients open.
         branding: { language: lang },
         // Written as-is, even empty: if she skipped the field picker,
         // businessFieldsOf() (lib/businessFields.ts) is what every reader
@@ -364,7 +366,7 @@ export default function OnboardingPage() {
       const saveData = await saveRes.json().catch(() => ({}));
       if (!saveRes.ok || !saveData.success) {
         console.error("[Onboarding] settings save failed", saveRes.status, saveData.error);
-        throw new Error(SAVE_STUCK_HE);
+        throw Object.assign(new Error(tr("משהו נתקע אצלנו בשמירה. הנתונים שמילאת נשארו כאן, נסי שוב בעוד רגע.")), { ours: true });
       }
 
       // Her picked treatments, now that the settings row exists. A failure here
@@ -404,11 +406,12 @@ export default function OnboardingPage() {
       const dest = importKind ? `/dashboard?import=1&kind=${importKind}` : "/dashboard";
       router.replace(svcFailed ? `${dest}${dest.includes("?") ? "&" : "?"}svc=failed` : dest);
     } catch (e: unknown) {
-      const err = e as { message?: string };
+      const err = e as { message?: string; ours?: boolean };
       console.error("[Onboarding save error]", err);
       // Only our own Hebrew messages reach her; a browser's "Failed to fetch" / "Load failed" is English (competitor audit 2026-11-16).
-      // (In her language: our own message is matched by identity, not by "is it Hebrew", since it may be Arabic or English now.)
-      setError(err.message === SAVE_STUCK_HE ? tr("משהו נתקע אצלנו בשמירה. הנתונים שמילאת נשארו כאן, נסי שוב בעוד רגע.") : err.message && /[\u0590-\u05FF]/.test(err.message) ? trv(err.message) : tr("לא הצלחנו לשמור. בדקי שיש חיבור לאינטרנט ונסי שוב."));
+      // (In her language: our own message is already translated and marked `ours`, since it may be Arabic or English now;
+      // a Hebrew server message goes through trv.)
+      setError(err.ours && err.message ? err.message : err.message && /[\u0590-\u05FF]/.test(err.message) ? trv(err.message) : tr("לא הצלחנו לשמור. בדקי שיש חיבור לאינטרנט ונסי שוב."));
       setSaving(false);
     }
   };
@@ -459,7 +462,8 @@ export default function OnboardingPage() {
             mark: the cropped banner took ~210px of a phone screen and pushed the form below the fold (found in the
             new-tenant walkthrough, 2026-10-12). */}
         <div style={{ display: "flex", justifyContent: "center", marginBottom: 18 }}>
-          {step === 1 ? (
+          {/* The wide banner has the Hebrew slogan drawn into it: an Arabic or English business gets the compact mark on every step. */}
+          {step === 1 && lang === "he" ? (
             <Image
               src={BANNER_WIDE}
               alt={tr("קלמיה — עסק שפורח. חיים עם יותר שקט.")}

@@ -10,7 +10,7 @@
 import Icon from "./Icon";
 import { firstBookingProgress } from "@/lib/firstBooking";
 import { tutorialHref } from "@/lib/helpSections";
-import { tr, trv } from "@/lib/i18n/tr";
+import { tr, trv, getActiveLang } from "@/lib/i18n/tr";
 
 const btnPrimary = {
   display: "inline-flex", alignItems: "center", gap: 6, minHeight: 44, padding: "9px 16px",
@@ -50,13 +50,13 @@ export default function FirstBookingCard({
     services: {
       title: tr("הוסיפי את הטיפולים שלך"),
       hint: tr("שם, מחיר ומשך. בלי טיפול אחד לפחות אי אפשר לקבוע תור."),
-      doneHint: (s) => (s.count === 1 ? "טיפול אחד ברשימה" : `${s.count} טיפולים ברשימה`),
+      doneHint: (s) => (s.count === 1 ? tr("טיפול אחד ברשימה") : tr("{0} טיפולים ברשימה", [s.count])),
       actions: (main) => <button type="button" onClick={onAddServices} style={main} data-testid="fb-services">{tr("הוספת טיפולים")}</button>,
     },
     clients: {
       title: tr("הכניסי את הלקוחות שלך"),
       hint: tr("הדביקי רשימה מאקסל, בחרי קובץ אנשי קשר מהטלפון, או הוסיפי לקוחה אחת ביד."),
-      doneHint: (s) => (s.count === 1 ? "לקוחה אחת ברשימה" : `${s.count} לקוחות ברשימה`),
+      doneHint: (s) => (s.count === 1 ? tr("לקוחה אחת ברשימה") : tr("{0} לקוחות ברשימה", [s.count])),
       actions: (main) => (
         <>
           <button type="button" onClick={onImportClients} style={main} data-testid="fb-import"><Icon name="upload" size={14} /> {tr("ייבוא לקוחות")}</button>
@@ -68,7 +68,7 @@ export default function FirstBookingCard({
     link: {
       title: tr("שלחי את הקישור שלך ללקוחה אחת"),
       hint: tr("דרך הקישור היא בוחרת טיפול ושעה וקובעת לבד. מספיקה לקוחה אחת כדי להתחיל."),
-      doneHint: () => "הקישור אצלך. כל לקוחה שתקבל אותו יכולה לקבוע תור לבד.",
+      doneHint: () => tr("הקישור אצלך. כל לקוחה שתקבל אותו יכולה לקבוע תור לבד."),
       actions: (main) => (
         <>
           <button type="button" onClick={onShareWhatsApp} style={main} data-testid="fb-whatsapp"><Icon name="whatsapp" size={14} /> {tr("שליחה בוואטסאפ")}</button>
@@ -84,7 +84,7 @@ export default function FirstBookingCard({
       <p style={{ fontSize: 12.5, color: "var(--brand-muted)", margin: 0 }}>{tr("ברוכה הבאה")}{name ? `, ${name}` : ""}</p>
       <div style={{ display: "flex", alignItems: "baseline", justifyContent: "space-between", gap: 8, flexWrap: "wrap" }}>
         <h2 id="fb-title" style={{ fontFamily: "var(--font-frank),'Frank Ruhl Libre',serif", fontSize: "var(--t-xl)", fontWeight: 600, color: "var(--ink)", margin: "2px 0 0" }}>{tr("3 צעדים לתור הראשון")}</h2>
-        <span data-testid="fb-progress" style={{ fontSize: "var(--t-sm)", fontWeight: 700, color: "var(--ink)" }}>{trv(progress.line)}</span>
+        <span data-testid="fb-progress" style={{ fontSize: "var(--t-sm)", fontWeight: 700, color: "var(--ink)" }}>{getActiveLang() === "he" ? progress.line : tr("{0} מתוך {1}", [progress.done, progress.total])}</span>
       </div>
       <div aria-hidden style={{ height: 6, borderRadius: 999, background: "var(--k-sage)", overflow: "hidden", margin: "10px 0 12px" }}>
         <div style={{ height: "100%", width: `${pct}%`, background: "var(--k-green)", borderRadius: 999, transition: "width 0.5s ease" }} />

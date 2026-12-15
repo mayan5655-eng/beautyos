@@ -21,7 +21,7 @@ import { mergeStoredBags } from './lib/settingsColumns.ts';
 import { readRawSource } from './scripts/test-source-view.mjs';
 import { collect, SURFACES } from './scripts/i18n-extract.mjs';
 
-const SURFACE_FILES = (s: 'public' | 'owner'): string[] => (SURFACES as any)[s].files;
+const SURFACE_FILES = (s: 'public' | 'owner' | 'site'): string[] => (SURFACES as any)[s].files;
 
 const raw = (f: string): string => String(readRawSource(f)).replace(/\r\n/g, '\n');
 const json = (f: string) => JSON.parse(fs.readFileSync(f, 'utf8'));
@@ -149,7 +149,7 @@ ok('the health declaration has a language picker of its own, opening in the busi
 });
 
 // ── 5. Translations complete ──
-for (const surface of ['public', 'owner'] as const) {
+for (const surface of ['public', 'owner', 'site'] as const) {
   ok(`${surface}: every key has Arabic and English with the same placeholders`, () => {
     const keys = collect(surface);
     const ar = json(`lib/i18n/strings/${surface}.ar.json`);
@@ -203,7 +203,7 @@ ok('speech languages', () => {
 
 ok('every file that calls tr() / trv() has them in scope', () => {
   // A .jsx file is not type-checked: a tr() with no import is a crash on the first render, not a build error.
-  const files = [...new Set([...SURFACE_FILES('public'), ...SURFACE_FILES('owner'), 'app/form/page.jsx'])];
+  const files = [...new Set([...SURFACE_FILES('public'), ...SURFACE_FILES('owner'), ...SURFACE_FILES('site'), 'app/form/page.jsx'])];
   for (const f of files) {
     const s = raw(f);
     // '@/lib/i18n/tr' from app/, './i18n/tr.ts' from lib/

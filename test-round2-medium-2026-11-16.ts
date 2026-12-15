@@ -12,9 +12,9 @@ ok('/book: today\'s hours are an LTR island (it read "19:00–09:00")', () => {
 });
 
 ok('/login: a heading, named inputs, an announced error, readable error red', () => {
-  const l = raw('app/login/page.tsx');
+  const l = raw('app/login/LoginForm.tsx');
   assert.ok(/<h1 style=\{\{ margin: 0, color: MUTED/.test(l));
-  assert.ok(l.includes('aria-label="אימייל"') && l.includes('aria-label="סיסמה"'));
+  assert.ok(l.includes('aria-label={tr("אימייל")}') && l.includes('aria-label={tr("סיסמה")}'));
   assert.ok(l.includes("{error && <div role=\"alert\" style={noticeStyle('error')}>{error}</div>}"));
   assert.ok(l.includes("'#9D4A42'") && !l.includes("'#B25B52'"));
 });

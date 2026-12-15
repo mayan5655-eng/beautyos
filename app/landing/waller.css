@@ -255,3 +255,11 @@
   .wl .last{padding:56px 0 48px}.wl .last h2{margin-bottom:24px}
   .wl .eb{margin-bottom:14px}
 }
+
+/* Language links in the bar (/, /ar, /en): each language in its own script, kept on a phone where the other links hide. */
+.wl .nav .lng{display:flex;align-items:center;gap:10px;font-size:13px;opacity:.9;white-space:nowrap}
+.wl .nav .lng a{color:#fff;text-decoration:underline;text-underline-offset:3px;padding:6px 0}
+@media(max-width:820px){.wl .nav .r{gap:10px}.wl .nav .lng{gap:8px;font-size:12px}}
+/* Arabic (/ar): the Hebrew display and handwriting fonts have no Arabic letters, so headings use a real Arabic face. */
+.wl:lang(ar){font-family:var(--font-assistant),"Assistant","Noto Sans Arabic","Segoe UI",Tahoma,system-ui,sans-serif}
+.wl:lang(ar) h1,.wl:lang(ar) h2,.wl:lang(ar) h3,.wl:lang(ar) em,.wl:lang(ar) .pr,.wl:lang(ar) blockquote{font-family:"Noto Sans Arabic","Segoe UI",Tahoma,system-ui,sans-serif;letter-spacing:0}

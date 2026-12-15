@@ -6,6 +6,7 @@
 import { createClient } from "@/lib/supabase/server";
 import { verifiedUserFromSession } from "@/lib/supabase/sessionGate";
 import LandingPage from "./LandingPage";
+import { siteAlternates } from "@/lib/i18n/siteTr";
 
 // Only meaningfully seen by a crawler or a social-share unfurl, both of
 // which hit this route with no session - so this describes the landing
@@ -14,6 +15,8 @@ import LandingPage from "./LandingPage";
 export const metadata = {
   title: "קלמיה: ניהול העסק לקוסמטיקאיות ולמניקוריסטיות",
   description: "יומן תורים, לקוחות, תשלומים ותוכן שיווקי במקום אחד, לקוסמטיקאיות ולמניקוריסטיות עצמאיות. חודש ראשון חינם.",
+  // The same page in Arabic (/ar) and English (/en), app/LandingPage.jsx with lang.
+  alternates: siteAlternates("/", "he"),
   openGraph: {
     title: "קלמיה: ניהול העסק לקוסמטיקאיות ולמניקוריסטיות",
     description: "יומן, לקוחות, תשלומים ותוכן שיווקי במקום אחד. חודש ראשון חינם.",

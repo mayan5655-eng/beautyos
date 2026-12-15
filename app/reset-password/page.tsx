@@ -25,6 +25,9 @@ import {
   LOGO_FULL, LOGO_FULL_W, LOGO_FULL_H, FLOWER_MARK,
 } from '@/lib/brand'
 import BrandImage from "@/app/BrandImage";
+import { siteTrFor, sitePath } from '@/lib/i18n/siteTr'
+import { dirOf, normalizeLang, type Lang } from '@/lib/i18n/core'
+import { useDocumentLang } from '@/lib/i18n/react'
 
 const inputStyle: React.CSSProperties = {
   width: '100%', padding: '13px 15px', marginBottom: 12, border: `1px solid ${ACCENT_LINE_2}`,
@@ -53,6 +56,9 @@ function btnStyle(loading: boolean): React.CSSProperties {
   }
 }
 
+// ?lang= of this page's own address, outside React (the link-check effect runs once, before the lang state settles).
+const search0 = (): string | null => { try { return new URLSearchParams(window.location.search).get('lang') } catch { return null } }
+
 export default function ResetPasswordPage() {
   const [password, setPassword] = useState('')
   const [confirm, setConfirm] = useState('')
@@ -62,6 +68,13 @@ export default function ResetPasswordPage() {
   const [checking, setChecking] = useState(true)
   const [ready, setReady] = useState(false) // recovery session established
   const router = useRouter()
+  // The language she asked for the link in (/login/ar sends ?lang=ar in the email link). Read after mount, so the server
+  // HTML (Hebrew, a spinner) and the first browser render agree; the form appears only after the link is checked anyway.
+  const [lang, setLang] = useState<Lang>('he')
+  useEffect(() => { try { setLang(normalizeLang(new URLSearchParams(window.location.search).get('lang'))) } catch { /* Hebrew */ } }, [])
+  useDocumentLang(lang === 'he' ? null : lang)
+  const tr = siteTrFor(lang)
+  const loginHref = sitePath('/login', lang)
 
   // On mount, turn the recovery credential in the URL into a live session.
   // Supabase may deliver it as a PKCE `?code=` query param OR an implicit
@@ -71,8 +84,7 @@ export default function ResetPasswordPage() {
   // invalid/expired token shows a clear error rather than bouncing away.
   useEffect(() => {
     let active = true
-    const BAD_LINK =
-      'הקישור לאיפוס אינו תקין או שפג תוקפו. יש לבקש איפוס סיסמה חדש.'
+    const BAD_LINK = siteTrFor(normalizeLang(search0()))("הקישור לאיפוס אינו תקין או שפג תוקפו. יש לבקש איפוס סיסמה חדש.")
 
     // Capture the URL credentials synchronously, before anything strips them.
     const search = new URLSearchParams(window.location.search)
@@ -128,7 +140,7 @@ export default function ResetPasswordPage() {
 
         // No credential anywhere → genuine direct visit, send to login.
         if (!hasRecoveryToken) {
-          router.replace('/login')
+          router.replace(sitePath('/login', normalizeLang(search0())))
           return
         }
 
@@ -182,11 +194,11 @@ export default function ResetPasswordPage() {
     setError('')
 
     if (password.length < MIN_PASSWORD_LENGTH) {
-      setError(`הסיסמה חייבת להכיל לפחות ${MIN_PASSWORD_LENGTH} תווים`)
+      setError(tr("הסיסמה חייבת להכיל לפחות {0} תווים", [MIN_PASSWORD_LENGTH]))
       return
     }
     if (password !== confirm) {
-      setError('הסיסמאות אינן תואמות')
+      setError(tr("הסיסמאות אינן תואמות"))
       return
     }
 
@@ -197,22 +209,23 @@ export default function ResetPasswordPage() {
       const sameAsOld = /should be different|New password/i.test(error.message)
       setError(
         sameAsOld
-          ? 'יש לבחור סיסמה חדשה, שונה מהקודמת.'
-          : 'לא ניתן לעדכן את הסיסמה. נסי שוב.'
+          ? tr("יש לבחור סיסמה חדשה, שונה מהקודמת.")
+          : tr("לא ניתן לעדכן את הסיסמה. נסי שוב.")
       )
       setLoading(false)
       return
     }
 
-    setNotice('הסיסמה עודכנה בהצלחה! מעבירה אותך לכניסה…')
+    setNotice(tr("הסיסמה עודכנה בהצלחה! מעבירה אותך לכניסה…"))
     // Clear the recovery session so the user logs in fresh with the new password.
     await supabase.auth.signOut()
-    setTimeout(() => router.push('/login'), 2000)
+    setTimeout(() => router.push(loginHref), 2000)
   }
 
   return (
     <div
-      dir="rtl"
+      dir={dirOf(lang)}
+      lang={lang}
       style={{
         position: 'relative', zIndex: 0, overflow: 'hidden', minHeight: '100dvh',
         display: 'flex', alignItems: 'center', justifyContent: 'center', padding: 20,
@@ -231,7 +244,7 @@ export default function ResetPasswordPage() {
         <div style={{ display: 'flex', justifyContent: 'center', marginBottom: 22 }}>
           <Image
             src={LOGO_FULL}
-            alt="קלמיה — המערכת שמצמיחה את הקליניקה שלך"
+            alt={lang === 'he' ? "קלמיה — המערכת שמצמיחה את הקליניקה שלך" : "Kalmea"}
             width={LOGO_FULL_W}
             height={LOGO_FULL_H}
             priority
@@ -248,7 +261,7 @@ export default function ResetPasswordPage() {
       >
         <div style={{ textAlign: 'center', marginBottom: 24 }}>
           <p style={{ margin: 0, color: MUTED, fontSize:"var(--t-xs)", letterSpacing: '2.5px', fontWeight: 600 }}>
-            בחירת סיסמה חדשה
+            {tr("בחירת סיסמה חדשה")}
           </p>
           <div aria-hidden style={{ display: 'flex', alignItems: 'center', gap: 8, marginTop: 14 }}>
             <span style={{ flex: 1, height: 1, background: `linear-gradient(90deg, transparent, ${ACCENT_LINE_2})` }} />
@@ -259,7 +272,7 @@ export default function ResetPasswordPage() {
 
         {checking ? (
           <p style={{ textAlign: 'center', color: '#8A7A70', fontSize:"var(--t-lg)", letterSpacing: '0.5px' }}>
-            <Spinner inline label="טוענת" />
+            <Spinner inline label={tr("טוענת")} />
           </p>
         ) : notice ? (
           <div style={noticeStyle('ok')}>{notice}</div>
@@ -268,7 +281,7 @@ export default function ResetPasswordPage() {
             <input
               className="auth-input"
               type="password"
-              placeholder="סיסמה חדשה"
+              placeholder={tr("סיסמה חדשה")}
               value={password}
               onChange={(e) => setPassword(e.target.value)}
               required
@@ -277,7 +290,7 @@ export default function ResetPasswordPage() {
             <input
               className="auth-input"
               type="password"
-              placeholder="אימות סיסמה חדשה"
+              placeholder={tr("אימות סיסמה חדשה")}
               value={confirm}
               onChange={(e) => setConfirm(e.target.value)}
               required
@@ -287,14 +300,14 @@ export default function ResetPasswordPage() {
             {error && <div style={noticeStyle('error')}>{error}</div>}
 
             <button type="submit" disabled={loading} className="auth-btn" style={btnStyle(loading)}>
-              {loading ? <Spinner inline label="מעדכנת" /> : 'עדכון סיסמה'}
+              {loading ? <Spinner inline label={tr("מעדכנת")} /> : tr("עדכון סיסמה")}
             </button>
           </form>
         ) : (
           <>
-            <div style={noticeStyle('error')}>{error || 'לא נמצא קישור איפוס תקין.'}</div>
-            <button type="button" onClick={() => router.push('/login')} className="auth-btn" style={btnStyle(false)}>
-              חזרה לכניסה
+            <div style={noticeStyle('error')}>{error || tr("לא נמצא קישור איפוס תקין.")}</div>
+            <button type="button" onClick={() => router.push(loginHref)} className="auth-btn" style={btnStyle(false)}>
+              {tr("חזרה לכניסה")}
             </button>
           </>
         )}

@@ -5,7 +5,7 @@
 // The Arabic and English tables are separate chunks, loaded only when that language is chosen: a Hebrew business (all
 // of them until now) downloads nothing more than before. The choice is also kept in localStorage, so the next visit
 // starts in her language before her settings arrive instead of flashing Hebrew first.
-import { DEFAULT_LANG, dirOf, normalizeLang, type Lang } from './core.ts';
+import { DEFAULT_LANG, normalizeLang, setDocumentLang, type Lang } from './core.ts';
 import { setActiveLang, getActiveLang, type Table } from './tr.ts';
 
 const KEY = 'kalmea_owner_lang';
@@ -37,8 +37,7 @@ export async function applyOwnerLang(lang: Lang): Promise<Lang> {
     return getActiveLang();
   }
   try {
-    document.documentElement.setAttribute('lang', lang);
-    document.documentElement.setAttribute('dir', dirOf(lang));
+    setDocumentLang(lang);
   } catch { /* no document */ }
   try { window.localStorage.setItem(KEY, lang); } catch { /* private mode */ }
   return lang;

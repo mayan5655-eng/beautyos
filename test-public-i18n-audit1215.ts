@@ -147,7 +147,10 @@ await ok('client page message and the public-page WhatsApp plan by language', ()
 
 // ── 6/7. <html lang dir>, alignment, arrows ─────────────────────────────────
 await ok('DocumentLang on /en, /calculator/en, /calculator/ar, /c/<token>, /claim/<token>', () => {
-  assert.match(raw('app/en/page.tsx'), /<DocumentLang lang="en" \/>/);
+  // /en is the shared homepage since 2026-12-15 (app/LandingPage.jsx with lang="en"); its DocLang moves <html lang dir>.
+  assert.match(raw('app/en/page.tsx'), /<LandingPage [^>]*lang="en"/);
+  assert.match(raw('app/LandingPage.jsx'), /<DocLang lang=\{lang\} \/>/);
+  assert.match(raw('app/landing/DocLang.jsx'), /useDocumentLang\(/);
   assert.match(raw('app/calculator/en/page.tsx'), /<DocumentLang lang="en" \/>/);
   assert.match(raw('app/calculator/ar/page.tsx'), /<DocumentLang lang="ar" \/>/);
   assert.match(raw('app/c/[token]/ClientPageView.tsx'), /<DocumentLang lang=\{lang\} \/>/);
@@ -272,7 +275,8 @@ await ok('no route that can reach Grow or billing is pinned to sin1', () => {
 await ok('signup: the welcome WhatsApp opt-in is shown and saved only when OWNER_WELCOME_WA=live', () => {
   const layout = raw('app/signup/layout.tsx');
   assert.match(layout, /WelcomeOptInProvider live=\{welcomeMode\(\) === 'live'\}/);
-  const page = raw('app/signup/page.tsx');
+  // The form is app/signup/SignupForm.tsx since 2026-12-15 (/signup, /signup/ar, /signup/en all sit under this layout).
+  const page = raw('app/signup/SignupForm.tsx');
   assert.match(page, /\{welcomeLive && <label htmlFor="signup-wa-optin"/);
   assert.match(page, /waOptIn && welcomeLive \?/);
 });

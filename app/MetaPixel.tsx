@@ -13,6 +13,8 @@ import Script from 'next/script';
 import Link from 'next/link';
 import { metaPixelId, trackPageView, META_PIXEL_SCRIPT_SRC, readAdConsent, saveAdConsent, type AdConsent } from '@/lib/metaPixel';
 import { NO_TRACK_KEY } from './PublicAnalytics';
+import { siteTrFor } from '@/lib/i18n/siteTr';
+import { dirOf, type Lang } from '@/lib/i18n/core';
 
 // The owner's own browser, marked once with ?no-track=1 (app/PublicAnalytics.tsx), is not counted here either.
 // The query is handled here too, so ?no-track=1 works on whichever page she opens first (the landing or /signup).
@@ -25,7 +27,9 @@ const ownBrowser = () => {
   } catch { return false; }
 };
 
-export default function MetaPixel() {
+// lang: the page's language (/ar, /en and their sign-up pages); the consent bar speaks it. Hebrew by default.
+export default function MetaPixel({ lang = 'he' }: { lang?: Lang } = {}) {
+  const tr = siteTrFor(lang);
   const id = metaPixelId();
   const [load, setLoad] = useState(false);
   // undefined = not read yet (server render / first paint), so the bar never flashes for someone who already chose.
@@ -55,8 +59,8 @@ export default function MetaPixel() {
   return (
     <div
       role="region"
-      aria-label="הסכמה למדידת מודעות"
-      dir="rtl"
+      aria-label={tr("הסכמה למדידת מודעות")}
+      dir={dirOf(lang)}
       style={{
         position: 'fixed', insetInline: 12, bottom: 'calc(12px + env(safe-area-inset-bottom))', zIndex: 60,
         maxWidth: 520, marginInline: 'auto', background: 'var(--k-cream)', color: 'var(--k-green)',
@@ -66,17 +70,17 @@ export default function MetaPixel() {
       }}
     >
       <p style={{ margin: 0, flex: '1 1 220px' }}>
-        נשמח למדוד אילו מודעות מביאות אלינו נרשמות (Meta Pixel, עוגייה אחת). לא נשלחים שם, טלפון או אימייל.{' '}
-        <Link href="/privacy" style={{ color: 'var(--k-green)', textDecoration: 'underline' }}>פרטים</Link>
+        {tr("נשמח למדוד אילו מודעות מביאות אלינו נרשמות (Meta Pixel, עוגייה אחת). לא נשלחים שם, טלפון או אימייל.")}{' '}
+        <Link href="/privacy" style={{ color: 'var(--k-green)', textDecoration: 'underline' }}>{tr("פרטים")}</Link>
       </p>
       <div style={{ display: 'flex', gap: 8 }}>
         <button type="button" onClick={() => choose('no')}
           style={{ minHeight: 40, padding: '0 14px', borderRadius: 999, border: '1px solid var(--k-green)', background: 'transparent', color: 'var(--k-green)', font: 'inherit', fontWeight: 600, cursor: 'pointer' }}>
-          לא תודה
+          {tr("לא תודה")}
         </button>
         <button type="button" onClick={() => choose('yes')}
           style={{ minHeight: 40, padding: '0 18px', borderRadius: 999, border: 'none', background: 'var(--k-green)', color: 'var(--k-cream)', font: 'inherit', fontWeight: 600, cursor: 'pointer' }}>
-          אישור
+          {tr("אישור")}
         </button>
       </div>
     </div>

@@ -54,6 +54,10 @@ import { BUSINESS_FIELDS, type FieldKey } from '@/lib/businessFields';
 import type { PickedService } from '@/lib/seedServices';
 import { tr, trv } from "@/lib/i18n/tr";
 
+// A template treatment's name in the owner's language (her Arabic or English business gets its menu in that language; the
+// translations are in lib/i18n/strings/owner.*.json). The name she picks is the name saved on her menu, so it is the key here too.
+const nameOf = (i: ServiceTemplateItem): string => String(trv(i.name));
+
 export default function ServiceTemplatePicker({
   value,
   onChange,
@@ -97,13 +101,13 @@ export default function ServiceTemplatePicker({
     setOpenGroups((g) => ({ ...g, [key]: !g[key] }));
 
   const toggleItem = (item: ServiceTemplateItem, field: FieldKey) => {
-    if (existing.has(item.name)) return;
-    if (byName.has(item.name)) {
-      onChange(value.filter((p) => p.name !== item.name));
+    if (existing.has(nameOf(item))) return;
+    if (byName.has(nameOf(item))) {
+      onChange(value.filter((p) => p.name !== nameOf(item)));
     } else {
       onChange([
         ...value,
-        { name: item.name, price: suggestedPrice(item), duration: item.duration, description: item.description, field },
+        { name: nameOf(item), price: suggestedPrice(item), duration: item.duration, description: item.description ? String(trv(item.description)) : item.description, field },
       ]);
     }
   };
@@ -127,12 +131,12 @@ export default function ServiceTemplatePicker({
         <div key={field} style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
           {showFieldHeadings && (
             <p style={{ fontSize: 'var(--t-sm)', fontWeight: 700, color: accent, margin: 0 }}>
-              {BUSINESS_FIELDS.find((f) => f.key === field)?.label ?? field}
+              {trv(BUSINESS_FIELDS.find((f) => f.key === field)?.label ?? field)}
             </p>
           )}
           {groups.map((group) => {
         const open = !!openGroups[group.key];
-        const chosenHere = group.items.filter((i) => byName.has(i.name)).length;
+        const chosenHere = group.items.filter((i) => byName.has(nameOf(i))).length;
         return (
           <div
             key={group.key}
@@ -157,7 +161,7 @@ export default function ServiceTemplatePicker({
                 border: 'none',
                 cursor: 'pointer',
                 fontFamily: 'inherit',
-                textAlign: 'right',
+                textAlign: 'start',
               }}
             >
               <span style={{ flex: 1, fontSize:"var(--t-md)", fontWeight: 700, color: 'var(--ink)' }}>
@@ -185,12 +189,12 @@ export default function ServiceTemplatePicker({
             {open && (
               <div style={{ padding: '4px 10px 10px' }}>
                 {group.items.map((item) => {
-                  const already = existing.has(item.name);
-                  const picked = byName.get(item.name);
+                  const already = existing.has(nameOf(item));
+                  const picked = byName.get(nameOf(item));
                   const isPicked = !!picked;
                   return (
                     <div
-                      key={item.name}
+                      key={nameOf(item)}
                       style={{
                         borderTop: '1px solid var(--line-2)',
                         padding: '4px 0',
@@ -213,7 +217,7 @@ export default function ServiceTemplatePicker({
                           border: 'none',
                           cursor: already ? 'default' : 'pointer',
                           fontFamily: 'inherit',
-                          textAlign: 'right',
+                          textAlign: 'start',
                           opacity: already ? 0.55 : 1,
                         }}
                       >
@@ -247,7 +251,7 @@ export default function ServiceTemplatePicker({
                               lineHeight: 1.4,
                             }}
                           >
-                            {item.name}
+                            {nameOf(item)}
                           </span>
                           <span
                             style={{ display: 'block', fontSize:"var(--t-sm)", color: 'var(--ink-3)', marginTop: 2 }}
@@ -263,7 +267,7 @@ export default function ServiceTemplatePicker({
                             <span
                               style={{ display: 'block', fontSize:"var(--t-sm)", color: 'var(--warning)', marginTop: 2, fontWeight: 600 }}
                             >
-                              ⚠️ {item.licenceNote}
+                              ⚠️ {trv(item.licenceNote)}
                             </span>
                           )}
                         </span>
@@ -286,7 +290,7 @@ export default function ServiceTemplatePicker({
                               min={0}
                               inputMode="numeric"
                               value={String(picked.price)}
-                              onChange={(e) => patch(item.name, 'price', e.target.value)}
+                              onChange={(e) => patch(nameOf(item), 'price', e.target.value)}
                               style={numInput}
                             />
                           </label>
@@ -298,7 +302,7 @@ export default function ServiceTemplatePicker({
                               step={5}
                               inputMode="numeric"
                               value={String(picked.duration)}
-                              onChange={(e) => patch(item.name, 'duration', e.target.value)}
+                              onChange={(e) => patch(nameOf(item), 'duration', e.target.value)}
                               style={numInput}
                             />
                           </label>
