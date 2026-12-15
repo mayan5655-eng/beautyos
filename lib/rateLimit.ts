@@ -211,6 +211,15 @@ export const RATE_POLICIES = {
       `נקראו הרבה קבצים כרגע. אפשר לנסות שוב ${m}.`,
   },
 
+  // The public "money waiting in your calendar" calculator (app/api/calculator-lead): no session, one lead per person. A beautician
+  // fixing a typo in her number sends two or three; a script filling the leads table is what this refuses.
+  'calculator-lead': {
+    perIp: { limit: 8, windowMs: 10 * MINUTE },
+    perTenant: { limit: 8, windowMs: 10 * MINUTE },
+    ipMessage: (m: string) => `נשלחו כבר כמה פעמים מהמכשיר הזה. אפשר לנסות שוב ${m}.`,
+    tenantMessage: (m: string) => `נשלחו כבר כמה פעמים. אפשר לנסות שוב ${m}.`,
+  },
+
   // Asking for help. She is already stuck, so the cap is only here to stop a
   // stuck-and-hammering loop, never to be the thing that blocks her.
   support: {

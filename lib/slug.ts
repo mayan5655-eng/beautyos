@@ -32,7 +32,7 @@ export const RESERVED_SLUGS = new Set([
   'skin-scan', 'terms', 'tutorials',
   'admin', 'app', 'assets', 'blog', 'help', 'icons', 'images', 'new',
   'pricing', 'public', 'settings', 'splash', 'static', 'support',
-  'www', '_next', 'en',
+  'www', '_next', 'en', 'calculator',
 ]);
 
 /** '' when the value is usable. Otherwise the reason, in Hebrew. */

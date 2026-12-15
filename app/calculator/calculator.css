@@ -1,0 +1,114 @@
+/* app/calculator/calculator.css - the money calculator (app/calculator). Mobile first, Kalmea's Instagram look: cream page, deep
+   green ink, the pink tag with a green highlight (line 1 green on pink, line 2 cream on green). Flat cards, no flowers, no glow.
+   Colours are the --k-* values from app/globals.css, read through the variables so a palette change follows. */
+
+.calc {
+  --g: var(--k-green, #1F3A30);
+  --p: var(--k-pink, #E9A9A1);
+  --cr: var(--k-cream, #FBF8F1);
+  --pt: var(--k-petal, #FBEDE9);
+  --mu: #44594F;
+  --line: rgba(31, 58, 48, .14);
+  min-height: 100dvh;
+  background: var(--cr);
+  color: var(--g);
+  font-family: var(--font-assistant), "Assistant", "Noto Sans Arabic", "Segoe UI", Tahoma, system-ui, sans-serif;
+  padding: 14px 16px 40px;
+  max-width: 520px;
+  margin: 0 auto;
+  line-height: 1.45;
+}
+.calc * { box-sizing: border-box; }
+.calc h1, .calc h2, .calc h3, .calc .amt, .calc dd { font-family: var(--font-frank), "Frank Ruhl Libre", Georgia, serif; }
+.calc:lang(ar) h1, .calc:lang(ar) h2, .calc:lang(ar) h3 { font-family: "Noto Sans Arabic", "Segoe UI", Tahoma, system-ui, sans-serif; font-weight: 800; }
+
+.calc .top { display: flex; align-items: center; justify-content: space-between; padding: 4px 2px 10px; }
+.calc .wm { height: 26px; width: auto; }
+.calc .lng { font-size: 15px; font-weight: 700; color: var(--g); border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; text-decoration: none; background: #fff; }
+
+/* the pink tag */
+.calc .tag { display: inline-flex; flex-direction: column; align-items: flex-start; gap: 6px; background: var(--p); border-radius: 18px; padding: 12px 16px 14px; margin: 6px 0 14px; transform: rotate(-1.2deg); }
+.calc .tag span { font-weight: 800; font-size: 17px; color: var(--g); }
+.calc .tag b { font-weight: 800; font-size: 16px; color: var(--cr); background: var(--g); border-radius: 8px; padding: 3px 10px; }
+
+.calc .hero h1 { font-size: 32px; line-height: 1.15; font-weight: 800; margin: 4px 0 10px; }
+.calc .hero .sub { font-size: 18px; color: var(--mu); margin: 0 0 18px; }
+
+.calc .card { background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: 18px 16px; margin: 0 0 16px; }
+
+.calc .fld { margin: 0 0 18px; }
+.calc .fld:last-child { margin-bottom: 0; }
+.calc .fld label, .calc .fld .lbl { display: block; font-weight: 700; font-size: 17px; margin: 0 0 4px; }
+.calc .hint { display: block; font-size: 14px; color: var(--mu); margin: -2px 0 6px; }
+.calc .stp { display: flex; align-items: stretch; gap: 8px; }
+.calc .stp button { flex: 0 0 52px; height: 52px; border-radius: 14px; border: 1px solid var(--line); background: var(--pt); color: var(--g); font-size: 26px; font-weight: 700; cursor: pointer; }
+.calc .stp button:active { transform: scale(.96); }
+.calc .num { flex: 1; position: relative; display: flex; align-items: center; }
+.calc .num input { width: 100%; height: 52px; border-radius: 14px; border: 1px solid var(--line); background: var(--cr); text-align: center; font-size: 24px; font-weight: 800; color: var(--g); font-family: var(--font-frank), "Frank Ruhl Libre", Georgia, serif; }
+.calc .num i { position: absolute; inset-inline-start: 14px; font-style: normal; font-weight: 700; color: var(--mu); pointer-events: none; }
+.calc input:focus-visible, .calc button:focus-visible, .calc a:focus-visible { outline: 3px solid var(--p); outline-offset: 2px; }
+
+.calc .fld-wrap { margin: 0 0 18px; }
+.calc .fld-wrap .fld { margin-bottom: 8px; }
+.calc .chips { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.calc .chips > span { font-size: 14px; color: var(--mu); }
+.calc .chips button { border: 1px solid var(--line); background: #fff; color: var(--g); border-radius: 999px; padding: 7px 14px; font-size: 15px; font-weight: 700; cursor: pointer; font-family: inherit; }
+.calc .chips.big button { padding: 10px 16px; font-size: 16px; }
+.calc .chips button.on { background: var(--g); color: var(--cr); border-color: var(--g); }
+.calc .warn { font-size: 14px; color: #8a3b2f; margin: 8px 0 0; }
+
+/* the result */
+.calc .res { background: var(--pt); border-radius: 22px; padding: 20px 16px; text-align: center; margin: 0 0 16px; }
+.calc .amt { font-size: 52px; line-height: 1; font-weight: 900; margin: 4px 0 6px; }
+.calc .lbl2 { font-size: 20px; font-weight: 800; margin: 0 0 8px; }
+.calc .exp { font-size: 15px; color: var(--mu); margin: 0 0 6px; }
+.calc .mon { font-size: 17px; font-weight: 700; margin: 0 0 14px; }
+.calc .kl { font-size: 16px; margin: 0; padding-top: 12px; border-top: 1px dashed rgba(31, 58, 48, .25); }
+
+/* the lead form */
+.calc .gate h2, .calc .full h2 { font-size: 24px; margin: 0 0 6px; }
+.calc .gt { font-size: 16px; color: var(--mu); margin: 0 0 14px; }
+.calc .gate > label:not(.cns) { display: block; font-weight: 700; font-size: 16px; margin: 10px 0 4px; }
+.calc .gate input:not([type=checkbox]) { width: 100%; height: 50px; border-radius: 14px; border: 1px solid var(--line); background: var(--cr); padding: 0 14px; font-size: 18px; color: var(--g); font-family: inherit; }
+.calc .gate input[aria-invalid=true] { border-color: #b2513f; }
+.calc .gate #ph { text-align: right; }
+.calc .hp { position: absolute !important; width: 1px !important; height: 1px !important; opacity: 0; pointer-events: none; inset-inline-start: -9999px; }
+.calc .cns { display: flex; gap: 10px; align-items: flex-start; font-size: 14px; color: var(--mu); margin: 14px 0 4px; }
+.calc .cns input { width: 20px; height: 20px; margin: 1px 0 0; accent-color: var(--g); flex: 0 0 auto; }
+.calc .err { color: #9c3b2c; font-size: 14px; font-weight: 700; margin: 6px 0 0; }
+.calc .go { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 56px; margin: 16px 0 0; border: 0; border-radius: 999px; background: var(--g); color: var(--cr); font-size: 19px; font-weight: 800; text-decoration: none; cursor: pointer; font-family: inherit; }
+.calc .go:disabled { opacity: .6; }
+.calc .pv { font-size: 13px; color: var(--mu); margin: 10px 0 0; text-align: center; }
+.calc .pv a { color: var(--g); text-decoration: underline; }
+
+/* the full result */
+.calc .full dl { margin: 10px 0 16px; }
+.calc .full dl > div { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.calc .full dt { font-size: 16px; }
+.calc .full dd { margin: 0; font-size: 22px; font-weight: 800; white-space: nowrap; }
+.calc .full dd small { font-family: var(--font-assistant), system-ui, sans-serif; font-size: 13px; font-weight: 600; color: var(--mu); }
+.calc .full .hl { background: var(--pt); border-radius: 12px; padding: 10px 12px; border: 0; margin-top: 8px; }
+.calc .mt { font-weight: 700; margin: 0 0 6px; }
+.calc .bubble { background: #e7f3df; border-radius: 16px 16px 4px 16px; padding: 12px 14px; font-size: 16px; margin: 0 0 16px; }
+.calc .full h3 { font-size: 19px; margin: 0 0 6px; }
+.calc .full ol { margin: 0 0 6px; padding-inline-start: 22px; }
+.calc .full li { margin: 0 0 6px; font-size: 16px; }
+.calc .save { display: block; text-align: center; margin: 12px 0 0; padding: 12px; border-radius: 999px; border: 1px solid var(--g); color: var(--g); font-weight: 700; text-decoration: none; }
+
+/* the offer */
+.calc .cta { text-align: center; padding: 10px 0 0; }
+.calc .cta .tag { align-items: center; }
+.calc .cta .tag span { font-size: 24px; }
+.calc .note { font-size: 14px; color: var(--mu); margin: 10px 0 0; }
+.calc .url { font-weight: 800; font-size: 16px; margin: 10px 0 0; letter-spacing: .02em; }
+.calc .ft { text-align: center; font-size: 13px; color: var(--mu); margin: 26px 0 0; }
+
+@media (min-width: 700px) {
+  .calc { padding-top: 28px; }
+  .calc .hero h1 { font-size: 40px; }
+}
+@media (prefers-reduced-motion: reduce) { .calc * { transition: none !important; } }
+.calc .chips.big { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.calc .chips.big button { padding: 10px 4px; font-size: 15px; }
+.calc .hero h1 { font-size: 30px; }
+.calc .full ol { list-style: decimal; } .calc .full li::marker { font-weight: 800; color: var(--g); }
