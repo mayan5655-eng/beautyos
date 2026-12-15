@@ -6,10 +6,11 @@
 // We resolve the tenant from instanceData.idInstance (settings.green_api_instance);
 // until she connects her own, we fall back to the default tenant.
 //
-// AUTHENTICATED. Every delivery must carry GREENAPI_WEBHOOK_SECRET, as the
-// webhook URL token GreenAPI sends in the Authorization header or as ?token=
-// on the URL (lib/webhookAuth.js). Checked before the body is read, so a
-// forged delivery costs nothing and reveals nothing. Before this gate the
+// AUTHENTICATED. Every delivery must carry the token of the instance its body
+// names: HMAC(GREENAPI_WEBHOOK_SECRET, idInstance), or for the central
+// instance only the raw secret (lib/webhookAuth.js). Checked right after the
+// JSON is parsed and before anything else, so a forged delivery costs one
+// parse and reveals nothing. Before this gate the
 // route trusted the instance id, the sender and the text from the JSON body,
 // which made the platform's WhatsApp number an open relay: post a payload
 // naming a tenant's instance id, and a Claude-written reply went from our
@@ -28,6 +29,7 @@ import { botAutoEnabled, botAutoOn, parseVerdict, decideBotAutoSend } from "@/li
 import { ACTIVE_OR_NULL } from "@/lib/serviceActive";
 import { hit } from "@/lib/rateLimit";
 import { isAuthorizedWebhook, webhookUnauthorized } from "../../../lib/webhookAuth";
+import { chatKind } from "../../../lib/greenApi/chatKind.js";
 import { optOutFields, isOptOutReply, optOutAckText } from "../../../lib/marketingConsent";
 import { phoneVariants } from "../../../lib/clientData";
 import { langOfSettings } from "@/lib/i18n/core";
@@ -216,17 +218,54 @@ async function recordOptOut(tenantId, senderChatId, senderName, ack, text = "") 
   } catch (e) { console.error("[whatsapp-webhook] opt-out failed:", e?.message); }
 }
 
+// She answered a client herself, from her own phone (outgoingMessageReceived, only from a connected business instance whose
+// settings ask for it: lib/greenApi/connect.ts webhookSettings). The bot's drafts still waiting in her queue for that chat are out
+// of date: off the list, marked so the bot knows she is in this conversation (ownerIsTalking). Only the chat id is used; what she
+// wrote is never read or stored.
+const OWNER_ANSWERED = "superseded: she answered herself";
+const OWNER_TALKING_MS = 2 * 3600 * 1000;
+async function ownerAnswered(tenantId, chatId) {
+  const variants = phoneVariants(senderToPhone(chatId));
+  if (!variants.length) return 0;
+  const { data, error } = await supabase.from("whatsapp_messages").update({ status: "dismissed", error_detail: OWNER_ANSWERED })
+    .eq("tenant_id", tenantId).eq("status", "pending_manual").eq("message_type", "ai_agent_reply").in("recipient_phone", variants).select("id");
+  if (error) { console.error("[whatsapp-webhook] owner-answered cleanup failed:", error.message); return 0; }
+  return (data || []).length;
+}
+
+// Is she in this conversation herself? A bot draft to this client was taken off because she answered, within the last two hours.
+async function ownerIsTalking(tenantId, phone) {
+  try {
+    const variants = phoneVariants(phone);
+    if (!variants.length) return false;
+    const since = new Date(Date.now() - OWNER_TALKING_MS).toISOString();
+    const { data, error } = await supabase.from("whatsapp_messages").select("id").eq("tenant_id", tenantId).eq("message_type", "ai_agent_reply")
+      .eq("error_detail", OWNER_ANSWERED).in("recipient_phone", variants).gte("created_at", since).limit(1);
+    return !error && (data || []).length > 0;
+  } catch { return false; }
+}
+
+// The business whose OWN connected instance this is (settings.green_api_instance), exactly one, or null. Never the central number.
+async function tenantOfInstance(idInstance) {
+  if (!idInstance) return null;
+  try {
+    const { data, error } = await supabase.from("settings").select("tenant_id").eq("green_api_instance", String(idInstance)).limit(2);
+    if (!error && data && data.length === 1 && data[0].tenant_id) return data[0].tenant_id;
+  } catch { /* nobody */ }
+  return null;
+}
+
 export async function POST(request) {
-  // The gate, before anything is parsed. A 401 rather than a silent 200:
-  // GreenAPI retries a non-200 for a while and then stops, and the retries are
-  // the signal she needs while configuring the token - a silent 200 would make
-  // a wrong token look like a working webhook with a mute bot.
-  if (!isAuthorizedWebhook(request)) {
-    console.warn("[whatsapp-webhook] refused: missing or wrong webhook secret");
+  // The body first (the token is checked against the instance it names), then the gate, before anything else is done.
+  // A 401 rather than a silent 200: GreenAPI retries a non-200 for a while and then stops, and the retries are the signal
+  // she needs while configuring the token - a silent 200 would make a wrong token look like a working webhook with a mute bot.
+  let body = null;
+  try { body = await request.json(); } catch { body = null; }
+  if (!body || typeof body !== "object" || !isAuthorizedWebhook(request, { body })) {
+    console.warn("[whatsapp-webhook] refused: missing or wrong webhook token for the instance named");
     return webhookUnauthorized();
   }
   try {
-    const body = await request.json();
 
     // The delivery/read-receipt callback - see recordDeliveryStatus's own
     // header on why this used to be silently discarded by the check below.
@@ -235,12 +274,29 @@ export async function POST(request) {
       return Response.json({ ok: true });
     }
 
+    // Groups, broadcast lists, status updates and channels are never answered, opted out or sent to the AI (audit 2026-12-15:
+    // with her own number connected, every message in her family group became a Claude call and a private draft to that member).
+    // Checked before anything else reads the message.
+    const kind = chatKind(body.senderData, { outgoing: body.typeWebhook === "outgoingMessageReceived" });
+    if ((body.typeWebhook === "incomingMessageReceived" || body.typeWebhook === "outgoingMessageReceived") && kind !== "private") {
+      return Response.json({ ok: true, ignored: kind });
+    }
+
+    if (body.typeWebhook === "outgoingMessageReceived") {
+      // Only for a business's own connected number; the central number has no person typing on it.
+      const owner = await tenantOfInstance(body.instanceData?.idInstance);
+      if (!owner) return Response.json({ ok: true, ignored: "not a connected business" });
+      const cleared = await ownerAnswered(owner, body.senderData?.chatId);
+      return Response.json({ ok: true, ownerAnswered: true, cleared });
+    }
+
     if (body.typeWebhook !== "incomingMessageReceived") {
       return Response.json({ ok: true, ignored: body.typeWebhook });
     }
 
     const text = extractText(body.messageData);
-    const senderChatId = body.senderData?.sender || body.senderData?.chatId;
+    // A private chat (checked above): the chat IS the person. Never a group participant's own id.
+    const senderChatId = body.senderData?.chatId || body.senderData?.sender;
     const senderName = body.senderData?.senderName || body.senderData?.chatName || "";
     const idInstance = body.instanceData?.idInstance;
 
@@ -336,6 +392,12 @@ export async function POST(request) {
     const active = await shouldBotReply(tenantId);
     if (!active) {
       return Response.json({ ok: true, botOff: true });
+    }
+
+    // She is answering this client herself right now (she replied from her phone, which took the bot's last draft off): the bot
+    // does not draft into her conversation.
+    if (await ownerIsTalking(tenantId, senderToPhone(senderChatId))) {
+      return Response.json({ ok: true, botOff: "owner_talking" });
     }
 
     // Burst guard, per SENDER and per TENANT.

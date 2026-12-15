@@ -11,6 +11,7 @@ import { cancelDeps } from '@/app/api/grow/_cancel';
 import { hebrewDate } from '@/lib/messages.js';
 import { fmtApptTime } from '@/lib/apptTime';
 import { runWaitlistOffer } from '@/lib/waitlistRuntime';
+import { supersedeQueuedForAppointment } from '@/lib/queueSupersede';
 import { publicContactFor, type PublicContact } from '@/lib/publicContact';
 import { langOfSettings, DEFAULT_LANG, type Lang } from '@/lib/i18n/core';
 import { dateLabel } from '@/lib/i18n/dates';
@@ -108,7 +109,7 @@ export async function POST(request: NextRequest) {
 
     const { data: appt, error: fetchError } = await supabase
       .from('appointments')
-      .select('id, client_id, confirmation_status, tenant_id, name, service, date, start_minute, hour, duration')
+      .select('id, client_id, client_phone, confirmation_status, tenant_id, name, service, date, start_minute, hour, duration')
       .eq('id', appointmentId)
       .single();
 
@@ -253,6 +254,9 @@ export async function POST(request: NextRequest) {
       }));
     }
     if (newStatus === 'cancelled') {
+      // Her queue must not offer a reminder or confirmation for the visit the client just cancelled (lib/queueSupersede.js).
+      after(() => supersedeQueuedForAppointment(supabase, { tenantId: appt.tenant_id, appointmentId, reason: 'client cancelled', before: appt })
+        .then(() => undefined).catch(() => undefined));
       after(() =>
         notifyOwnerOfCancellation({ supabase, tenantId: appt.tenant_id, appt }).catch((e) => {
           console.error('confirm: owner notify failed', e instanceof Error ? e.message : String(e));

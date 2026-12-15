@@ -161,7 +161,7 @@ export async function runAutoMessages(o: { db: Db; deps: AutoRunDeps; now?: Date
   };
   const queue = async (appt: Appt, text: string, type: string) => {
     try {
-      await o.deps.queue(String(appt.client_phone || ''), text, { name: appt.name, type, tenantId: appt.tenant_id, forceManual: true });
+      await o.deps.queue(String(appt.client_phone || ''), text, { name: appt.name, type, tenantId: appt.tenant_id, forceManual: true, appointmentId: appt.id });
       return true;
     } catch (e) {
       console.error(`[wa-auto] ${appt.tenant_id} queue fallback failed for ${appt.id}:`, (e as Error)?.message || String(e));

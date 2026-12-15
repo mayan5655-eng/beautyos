@@ -17,6 +17,7 @@ import { tenantPublicClosed } from '@/lib/tenantActive';
 import { notifyOwner } from '@/lib/ownerNotify';
 import { askGapFillAfterClientCancel } from '@/lib/ownerQuestions';
 import { runWaitlistOffer } from '@/lib/waitlistRuntime';
+import { supersedeQueuedForAppointment } from '@/lib/queueSupersede';
 import { publicContactFor } from '@/lib/publicContact';
 import { staffIdOfAppointment, resolveScope, staffHoursSettings, mineOnly } from '@/lib/teamGuard';
 import {
@@ -232,6 +233,9 @@ export async function POST(request: NextRequest) {
     // The same paths a client cancel takes (app/api/confirm): the owner is told, her "offer it?" card, and the waiting list
     // offer when she turned it on (off by default). The freed slot is the OLD date and time.
     const freed = { ...appt };
+    // The reminder / confirmation waiting in her queue still names the OLD day and time: off the list (lib/queueSupersede.js).
+    after(() => supersedeQueuedForAppointment(db, { tenantId, appointmentId: String(id), reason: 'client moved', before: freed })
+      .then(() => undefined).catch(() => undefined));
     after(() => notifyOwner({
       tenantId, kind: 'reschedule', title: 'תור הוזז', appointmentId: id, settingsRow: st,
       body: ownerMoveMessage({ name: appt.name, service: appt.service, fromWhen, toWhen }),

@@ -6,8 +6,11 @@
 //
 // Until now only SQL could map an instance to a business (lib/settingsColumns.ts). Connecting does three things, in order:
 //   1. asks GreenAPI whether the id and token are real (getStateInstance): a wrong pair is refused before anything is saved;
-//   2. points the instance's incoming-message webhook at us, with GREENAPI_WEBHOOK_SECRET as its token (setSettings), so she
-//      never has to copy a URL or a secret by hand (lib/webhookAuth.js refuses every delivery without it);
+//   2. points the instance's incoming-message webhook at us, with ITS OWN token (setSettings), so she never has to copy a URL or
+//      a secret by hand (lib/webhookAuth.js refuses every delivery without it). The token is HMAC-SHA256(GREENAPI_WEBHOOK_SECRET,
+//      idInstance) (instanceWebhookToken): she can read it back from her own instance (getSettings), and it is good for her
+//      instance id only. Until 2026-12-15 it was the platform-wide secret itself, so any connected business could read it and
+//      forge deliveries for every other business and the central number (audit 2026-12-15, bugs-tenancy #1 / bugs-booking #3);
 //   3. the route stores the token encrypted (lib/greenApi/credentials.ts) and the instance id in plaintext (the webhook finds
 //      the business by it).
 //
@@ -16,6 +19,8 @@
 //
 // The api URL she pastes is the one place a tenant chooses where our server sends a request, so it is held to GreenAPI's own
 // hosts (no request to an address she types). The token never travels back to the browser.
+
+import { createHmac } from 'node:crypto';
 
 type Env = Record<string, string | undefined>;
 type Fetch = typeof fetch;
@@ -87,16 +92,37 @@ export async function instanceState(apiUrl: string, id: string, token: string, f
   }
 }
 
-/** The settings we put on her instance: incoming messages to our webhook, with the shared secret as its token. */
-export function webhookSettings(appUrl: string, secret: string) {
+/**
+ * The webhook token of ONE instance: HMAC-SHA256(secret, idInstance), hex. lib/webhookAuth.js checks it against the instance id
+ * in the delivery's own body, so a token read from one instance authenticates nothing for any other. '' without a secret or id.
+ */
+export function instanceWebhookToken(secret: string, idInstance: string | number): string {
+  const s = String(secret || '').trim();
+  const id = String(idInstance ?? '').trim();
+  if (!s || !/^\d{1,20}$/.test(id)) return '';
+  return createHmac('sha256', s).update(id).digest('hex');
+}
+
+/**
+ * The settings we put on her instance: incoming messages to our webhook, with the instance's own token (instanceWebhookToken).
+ * outgoingMessageWebhook 'yes': when she answers a client herself from her phone, the webhook hears it and the bot's waiting
+ * draft for that chat leaves her queue, and the bot stops drafting in a conversation she is having herself
+ * (app/api/whatsapp-webhook). Only the chat id is used; the text she sent is never read or stored. Messages sent through
+ * the API (outgoingAPIMessageWebhook) stay off.
+ */
+export function webhookSettings(appUrl: string, secret: string, idInstance: string | number) {
   return {
     webhookUrl: `${appUrl.replace(/\/+$/, '')}/api/whatsapp-webhook`,
-    webhookUrlToken: secret,
+    webhookUrlToken: instanceWebhookToken(secret, idInstance),
     incomingWebhook: 'yes',
-    // What she sends from her own phone is hers; we neither need nor want a copy.
-    outgoingMessageWebhook: 'no',
+    outgoingMessageWebhook: 'yes',
     outgoingAPIMessageWebhook: 'no',
   };
+}
+
+/** Settings for a partner instance at creation, before its id is known: nothing is delivered until pointWebhook gives it its token. */
+export function creationSettings() {
+  return { webhookUrl: '', webhookUrlToken: '', incomingWebhook: 'no', outgoingMessageWebhook: 'no', outgoingAPIMessageWebhook: 'no' };
 }
 
 /** Point the instance at us. True only when GreenAPI says it saved. */
