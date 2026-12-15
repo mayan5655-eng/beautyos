@@ -41,6 +41,8 @@ const OWNER_FILES = [
       'app/CancelPolicyCard.jsx',
       'app/ClientPrivacyPanel.jsx',
       'app/MarketingToday.jsx',
+
+      'app/HomeShortcuts.jsx',
       'app/LoyaltySettings.jsx',
       'app/VisitFeedbackPanel.jsx',
       'app/MonthlyReportCard.jsx',
