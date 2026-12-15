@@ -143,4 +143,16 @@ ok('6. the buffer between treatments is never called "הפסקה"; the lunch bre
   assert.match(app, /"הפסקה שלי"|>הפסקה שלי</, 'her lunch break keeps its name');
 });
 
+// ── 7. One name for clients who stopped coming: "מזמן לא הגיעו" ──
+ok('7. the owner screens call them "מזמן לא הגיעו" everywhere, and the pill follows her own winback days', () => {
+  const owner = [app, readFileSync('app/dashboard/monthly/MonthlyScreen.tsx', 'utf8'), readFileSync('app/LapsedClientsModal.jsx', 'utf8')].join('\n');
+  for (const old of ['רדומה ·', 'לקוחות רדומות', 'הלקוחות הרדומות', 'לא ביקרה {0}', 'לא ביקרה ${', 'לקוחות שלא חזרו', 'החזרת לקוחה שלא ביקרה', 'שלא ביקרו למעלה']) {
+    assert.ok(!owner.includes(old), old);
+  }
+  assert.match(app, /\{days>winbackDays&&<span className="pill"[^>]*>מזמן לא הגיעה ·/);
+  assert.match(app, /if\(days>winbackDays\)insights\.push\(\{icon:"",text:`מזמן לא הגיעה, \$\{days\} ימים\. שווה הודעת התחדשות`/);
+  assert.match(app, /label="החזרת לקוחות שמזמן לא הגיעו"/);
+  assert.match(readFileSync('app/dashboard/monthly/MonthlyScreen.tsx', 'utf8'), /<h2 style=\{h2\}>לקוחות שמזמן לא הגיעו<\/h2>/);
+});
+
 console.log(`test-owner-decisions-1215: ${n} passed`);

@@ -2467,7 +2467,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
     const has = (...ws)=>ws.some(w=>t.includes(w));
     // Dormant / win-back advice -> the unified approval queue, where the per-client
     // rebooking + skin-follow-up suggestions already exist (no new items invented).
-    if(has("רדומ","לא ביקר","לא הגיע","החזרת לקוחות","להחזיר לקוחות","נטש"))
+    if(has("רדומ","מזמן לא","לא ביקר","לא הגיע","החזרת לקוחות","להחזיר לקוחות","נטש"))
       return { label:tr("פתחי משימות ממתינות"), run:()=>setActiveTab("dashboard") };
     if(has("קמפיין","מבצע","שיווק","פוסט","סושיאל","אינסטגרם","פייסבוק"))
       return { label:tr("צרי קמפיין"), run:()=>{ setMarketingView("campaigns"); setActiveTab("campaigns"); } };
@@ -9902,7 +9902,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                       // which they stop coming back at all, and the rest
                       // collapse into one line that opens the triage list.
                       const coldSorted = [...coldClients].sort((a,b)=>getDaysSince(b.id)-getDaysSince(a.id));
-                      coldSorted.slice(0,3).forEach(c=>q.push({key:`rebook:${c.id}`,icon:"•",accent:"var(--warning)",source:"לקוחות",what:tr("הצעת תור חוזר"),who:c.name,why:tr("לא ביקרה {0} יום", [getDaysSince(c.id)]),primaryLabel:"קבעי תור",run:()=>{const svc=activeServices[0];setEditingAppointmentId(null);setNewAppt({clientId:c.id,name:c.name,service:svc?.name||"",duration:svc?.duration||60,date:formatDate(nextOpenDay(settings)),hour:settings.working_hours_start,price:svc?.price||0});setApptNote("");setShowModal(true);}}));
+                      coldSorted.slice(0,3).forEach(c=>q.push({key:`rebook:${c.id}`,icon:"•",accent:"var(--warning)",source:"לקוחות",what:tr("הצעת תור חוזר"),who:c.name,why:tr("מזמן לא הגיעה, {0} ימים", [getDaysSince(c.id)]),primaryLabel:"קבעי תור",run:()=>{const svc=activeServices[0];setEditingAppointmentId(null);setNewAppt({clientId:c.id,name:c.name,service:svc?.name||"",duration:svc?.duration||60,date:formatDate(nextOpenDay(settings)),hour:settings.working_hours_start,price:svc?.price||0});setApptNote("");setShowModal(true);}}));
                       if(coldSorted.length>3)q.push({key:"cold-rest",icon:"•",accent:"var(--warning)",source:"לקוחות",what:tr("עוד לקוחות שמזמן לא הגיעו"),who:`${coldSorted.length-3} לקוחות נוספות`,why:tr("אפשר לעבור עליהן ולשלוח הודעה למי ששווה"),primaryLabel:"פתחי את הרשימה",run:()=>setShowLapsed(true)});
                       if(newLeadsCount>0&&!allOnMyDay(leads.filter(l=>l.status==="no_answer"||l.status==="new")))q.push({key:"newleads",icon:"✉",accent:"var(--pc)",source:"פניות",what:tr("מענה לפניות חדשות"),who:`${newLeadsCount} פניות חדשות`,why:tr("ממתינות למענה ראשוני"),primaryLabel:"פתחי פניות",run:()=>setActiveTab("leads")});
                       bdToday.forEach(c=>q.push({key:`bday:${c.id}`,icon:"🎀",accent:"var(--danger)",source:"לקוחות",what:tr("ברכת יום הולדת"),who:c.name,why:tr("יום הולדת היום"),primaryLabel:"פתחי הודעות",run:()=>setActiveTab("whatsapp")}));
@@ -10519,7 +10519,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div style={{display:"flex",alignItems:"center",gap:6,marginBottom:3,flexWrap:"wrap"}}>
  <p style={{fontWeight:700,fontSize:"var(--t-md)",color:"var(--ink)",letterSpacing:"-0.01em"}}>{client.name}</p>
                         {client.status&&<span className="pill" style={{fontSize:"var(--t-sm)",background:statusColor,color:"var(--surface)",padding:"3px 8px"}}>{trv(STATUS_LABELS[client.status])}</span>}
-                        {days>90&&<span className="pill" style={{fontSize:"var(--t-sm)",background:"rgba(242,184,75,0.16)",color:"var(--warning)",padding:"3px 8px"}}>{tr("רדומה ·")} {days}{tr("י")}</span>}
+                        {days>winbackDays&&<span className="pill" style={{fontSize:"var(--t-sm)",background:"rgba(242,184,75,0.16)",color:"var(--warning)",padding:"3px 8px"}}>{tr("מזמן לא הגיעה ·")} {days}{tr("י")}</span>}
                         {total>0&&<span className="pill" style={{fontSize:"var(--t-sm)",background:"var(--pc-tint)",color:pcDeep,padding:"3px 8px"}}>₪{total.toLocaleString()}</span>}
  </div>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap"}}>{client.phone&&`${fmtPhone(client.phone)} · `}{countHe(appts.filter(a=>a.confirmation_status!=="cancelled").length,"תור אחד","תורים")}{last&&` · ${last.service}`}</p>
@@ -11575,7 +11575,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <p style={{fontSize:"var(--t-lg)",fontWeight:700,color:"var(--ink)",marginBottom:6}}>{tr("איך אפשר לעזור לעסק שלך היום?")}</p>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",lineHeight:1.6,marginBottom:16}}>{tr("היועצת רואה את הנתונים האמיתיים שלך (לקוחות, הכנסות, שירותים ופניות) ונותנת פתרונות ותוכניות עבודה. נסי אחת מהשאלות:")}</p>
  <div style={{display:"flex",flexWrap:"wrap",gap:8,justifyContent:"center"}}>
-                    {["איך אחזיר לקוחות רדומות?","איך אעלה את ההכנסות החודש?","מה כדאי לתמחר מחדש?","רעיון לקמפיין לחודש חלש"].map(q=>(
+                    {["איך אחזיר לקוחות שמזמן לא הגיעו?","איך אעלה את ההכנסות החודש?","מה כדאי לתמחר מחדש?","רעיון לקמפיין לחודש חלש"].map(q=>(
  <button key={q} className="empty-cta" onClick={()=>setAdvisorInput(q)} style={{background:"var(--pc-tint)",color:pcDeep,border:"1px solid var(--line-2)",borderRadius:"var(--r-lg)",padding:"9px 15px",fontSize:"var(--t-xs)",fontWeight:600,cursor:"pointer",fontFamily:"inherit"}}>{q}</button>
                     ))}
  </div>
@@ -13742,7 +13742,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",marginBottom:10,fontWeight:600}}>{tr("תזכורות ללקוחות")}</p>
  <AutoToggleRow pc={pc} label={tr("תזכורת לתור (יום לפני)")} on={onDefaultTrue("reminders_enabled")} onChange={()=>setFlag("reminders_enabled",!onDefaultTrue("reminders_enabled"))} desc={waCentralConnected===true?tr("נשלחת אוטומטית בוואטסאפ, יום לפני התור."):tr("מוכנה לשליחה בלחיצה אחת, כל יום אחר הצהריים, לקראת התורים של מחר.")} />
  <AutoToggleRow pc={pc} label={tr("בקשת ביקורת אחרי טיפול")} on={onDefaultTrue("review_requests_enabled")} onChange={()=>setFlag("review_requests_enabled",!onDefaultTrue("review_requests_enabled"))} desc={tr("מכינה שאלה קצרה (איך היה?) בתור השליחה הידנית שלך, לפי התזמון שבחרת למטה. מי שנהנתה מוזמנת לגוגל, ומי שלא, כותבת לך בפרטיות. את שולחת בלחיצה אחת מהוואטסאפ שלך.")} />
- <AutoToggleRow pc={pc} label={tr("החזרת לקוחות רדומות")} on={onDefaultTrue("winback_enabled")} onChange={()=>setFlag("winback_enabled",!onDefaultTrue("winback_enabled"))} desc={tr("מכינה הודעת התחדשות ללקוחות שלא ביקרו למעלה מ-90 יום, בתור השליחה הידנית שלך.")} />
+ <AutoToggleRow pc={pc} label={tr("החזרת לקוחות שמזמן לא הגיעו")} on={onDefaultTrue("winback_enabled")} onChange={()=>setFlag("winback_enabled",!onDefaultTrue("winback_enabled"))} desc={tr("מכינה הודעת התחדשות ללקוחות שמזמן לא הגיעו, בתור השליחה הידנית שלך.")} />
  <RebookSetting autos={autos} setAutos={setAutos} pc={pc} Row={AutoToggleRow} />
  <AutoToggleRow pc={pc} label={tr("סיום חבילת טיפולים")} on={onDefaultTrue("package_reminders_enabled")} onChange={()=>setFlag("package_reminders_enabled",!onDefaultTrue("package_reminders_enabled"))} desc={tr("מכינה תזכורת ללקוחה שסיימה חבילת טיפולים, וגם שבועיים לפני שתוקף חבילה עם טיפולים שנותרו נגמר, בתור השליחה הידנית שלך.")} />
  </div>
@@ -13899,7 +13899,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  {inG("messages")&&(<>
  <div style={{borderTop:"1px solid var(--line)",paddingTop:12,marginTop:4}}>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",marginBottom:4,fontWeight:600}}>{tr("תזמון הודעות ללקוחות")}</p>
- <p style={{fontSize:"var(--t-xs)",color:"var(--ink-3)",lineHeight:1.5,marginBottom:8}}>{tr("מתי יוצאות בקשת הביקורת והחזרת הלקוחות הרדומות. כשההודעות לא יוצאות אוטומטית, הן מחכות ב\"הודעות מוכנות לשליחה\".")}</p>
+ <p style={{fontSize:"var(--t-xs)",color:"var(--ink-3)",lineHeight:1.5,marginBottom:8}}>{tr("מתי יוצאות בקשת הביקורת והחזרת הלקוחות שמזמן לא הגיעו. כשההודעות לא יוצאות אוטומטית, הן מחכות ב\"הודעות מוכנות לשליחה\".")}</p>
  {(()=>{
    const t=(autos.timing&&typeof autos.timing==="object")?autos.timing:{};
    const {delayDays:rv,everyMonths:rvEvery}=reviewTimingOf(autos);
@@ -13913,8 +13913,8 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <label style={{display:"flex",alignItems:"center",justifyContent:"space-between",gap:8,fontSize:"var(--t-sm)",color:"var(--ink-2)"}}><span>{tr("לשאול כל לקוחה לכל היותר")}</span>
  <select aria-label={tr("לשאול כל לקוחה לכל היותר")} value={rvEvery} onChange={e=>setT({review_every_months:Number(e.target.value)})} style={sel}>{[[1,"פעם בחודש"],[2,"פעם בחודשיים"],[3,"פעם ב-3 חודשים"],[4,"פעם ב-4 חודשים"],[6,"פעם בחצי שנה"],[12,"פעם בשנה"]].map(([v,l])=><option key={v} value={v}>{l}</option>)}</select></label>
  {rv===0&&<span style={{fontSize:"var(--t-xs)",color:"var(--ink-3)",lineHeight:1.5}}>{tr("הבקשה מוכנה בערב, לפחות שעתיים אחרי שהטיפול נגמר. טיפול שנגמר מאוחר מקבל אותה למחרת. לא בשבת ולא בחג, ואף פעם לא למי שביקשה להסיר אותה מהודעות.")}</span>}
- <label style={{display:"flex",alignItems:"center",justifyContent:"space-between",gap:8,fontSize:"var(--t-sm)",color:"var(--ink-2)"}}><span>{tr("החזרת לקוחה שלא ביקרה")}</span>
- <select aria-label={tr("החזרת לקוחה שלא ביקרה")} value={wb} onChange={e=>setT({winback_days:Number(e.target.value)})} style={sel}>{[[60,"אחרי 60 יום"],[90,"אחרי 90 יום"],[120,"אחרי 120 יום"],[180,"אחרי חצי שנה"]].map(([v,l])=><option key={v} value={v}>{l}</option>)}</select></label>
+ <label style={{display:"flex",alignItems:"center",justifyContent:"space-between",gap:8,fontSize:"var(--t-sm)",color:"var(--ink-2)"}}><span>{tr("לקוחה שמזמן לא הגיעה")}</span>
+ <select aria-label={tr("לקוחה שמזמן לא הגיעה")} value={wb} onChange={e=>setT({winback_days:Number(e.target.value)})} style={sel}>{[[60,"אחרי 60 יום"],[90,"אחרי 90 יום"],[120,"אחרי 120 יום"],[180,"אחרי חצי שנה"]].map(([v,l])=><option key={v} value={v}>{l}</option>)}</select></label>
  <label style={{display:"flex",flexDirection:"column",gap:4,fontSize:"var(--t-sm)",color:"var(--ink-2)"}}><span>{tr("מתנת יום הולדת בהודעה")}</span>
  <input aria-label={tr("מתנת יום הולדת בהודעה")} maxLength={80} value={birthdayOfferOf(autos)} onChange={e=>setAutos({...autos,birthday_offer:e.target.value})} placeholder={tr("למשל: 15% הנחה על הטיפול הבא שלך")} style={{...sel,width:"100%",boxSizing:"border-box"}}/>
  <span style={{fontSize:"var(--t-xs)",color:"var(--ink-3)",lineHeight:1.5}}>{tr("מה שתכתבי כאן יופיע בברכת יום ההולדת. השאירי ריק אם אין הנחה.")}</span></label>
@@ -14412,7 +14412,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
 
                 {(()=>{
                   const insights=[];
-                  if(days>90)insights.push({icon:"",text:tr("לא ביקרה {0} ימים, שווה הודעת התחדשות", [days]),color:"#5580C4"});
+                  if(days>winbackDays)insights.push({icon:"",text:tr("מזמן לא הגיעה, {0} ימים. שווה הודעת התחדשות", [days]),color:"#5580C4"});
                   if(c.allergies)insights.push({icon:"",text:tr("אלרגיות: {0}", [c.allergies]),color:"var(--warning)"});
                   if(c.medical)insights.push({icon:"",text:tr("רפואי: {0}", [c.medical]),color:"#5580C4"});
                   if(total>2000)insights.push({icon:"",text:tr("לקוחה מובילה, ₪{0} סה״כ", [total.toLocaleString()]),color:pc});

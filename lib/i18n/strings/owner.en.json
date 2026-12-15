@@ -3434,5 +3434,14 @@
  "הכסף שלך": "Your money",
  "זמן בין טיפולים": "Time between treatments",
  "זמן בין טיפולים (דקות)": "Time between treatments (minutes)",
- "יופעל אחרי עדכון קטן במערכת. עד אז חל הזמן הכללי בין טיפולים מ״כללי קביעת תור״.": "Will be turned on after a small system update. Until then, the general time between treatments from \"Booking rules\" applies."
+ "יופעל אחרי עדכון קטן במערכת. עד אז חל הזמן הכללי בין טיפולים מ״כללי קביעת תור״.": "Will be turned on after a small system update. Until then, the general time between treatments from \"Booking rules\" applies.",
+ "איך אחזיר לקוחות שמזמן לא הגיעו?": "How do I win back clients who haven't come in a while?",
+ "מזמן לא הגיעה, {0} ימים": "Hasn't come in a while, {0} days",
+ "מזמן לא הגיעה ·": "Hasn't come in a while ·",
+ "מזמן לא הגיעה, {0} ימים. שווה הודעת התחדשות": "Hasn't come in a while, {0} days. Worth a catch-up message",
+ "החזרת לקוחות שמזמן לא הגיעו": "Win back clients who haven't come in a while",
+ "מכינה הודעת התחדשות ללקוחות שמזמן לא הגיעו, בתור השליחה הידנית שלך.": "Prepares a catch-up message for clients who haven't come in a while, in your manual sending queue.",
+ "מתי יוצאות בקשת הביקורת והחזרת הלקוחות שמזמן לא הגיעו. כשההודעות לא יוצאות אוטומטית, הן מחכות ב\"הודעות מוכנות לשליחה\".": "When review requests and win-back messages to clients who haven't come in a while go out. When messages aren't sent automatically, they wait in \"Messages ready to send\".",
+ "לקוחה שמזמן לא הגיעה": "A client who hasn't come in a while",
+ "מזמן לא": "in a while"
 }
