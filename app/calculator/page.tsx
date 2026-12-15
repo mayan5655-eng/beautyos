@@ -13,7 +13,7 @@ const c = COPY.he;
 export const metadata = {
   title: c.title,
   description: c.description,
-  alternates: { canonical: "/calculator", languages: { he: "/calculator", ar: "/calculator/ar" } },
+  alternates: { canonical: "/calculator", languages: { he: "/calculator", ar: "/calculator/ar", en: "/calculator/en" } },
   openGraph: { title: c.h1, description: c.sub, locale: "he_IL", images: [{ url: "/og-1200x630.jpg", width: 1200, height: 630, alt: "Kalmea" }] },
 };
 

@@ -41,14 +41,14 @@ assert.equal(sourceFrom('?utm_source=<script>'), 'script', 'cleaned to a short l
 assert.equal(sourceFrom(''), null);
 
 // ── copy: both languages complete, placeholders filled, the offer as in all her copy ──────────────────────
-assert.deepEqual([...CALC_LANGS], ['he', 'ar']);
+assert.deepEqual([...CALC_LANGS], ['he', 'ar', 'en'], 'all three of the app\'s languages');
 const keys = Object.keys(COPY.he).sort();
 assert.deepEqual(Object.keys(COPY.ar).sort(), keys, 'Arabic has every Hebrew key');
 for (const l of CALC_LANGS) {
   const c = COPY[l];
   for (const k of keys) if (k !== 'arabicNote') assert.ok(String((c as Record<string, unknown>)[k]).trim(), `${l}.${k} is not empty`);
   assert.match(c.ctaTitle, /0 ₪/, `${l}: first month 0 ₪`);
-  assert.match(c.ctaSub, l === 'he' ? /2 דקות/ : /دقيقتين/, `${l}: signup in 2 minutes`);
+  assert.match(c.ctaSub, l === 'he' ? /2 דקות/ : l === 'ar' ? /دقيقتين/ : /2 minutes/, `${l}: signup in 2 minutes`);
   const s = summaryText(l, { clients: 100, lapsed: 20, price: 250, rhythm: 6 }, caption);
   assert.ok(s.includes('5,000') && s.includes('3,610') && s.includes('kalmea.app/signup') && !/\{\w+\}/.test(s), `${l}: summary filled`);
   assert.ok(!/\{\w+\}/.test(fill(c.resultExplain, { lapsed: 20, price: '250' })), `${l}: explain filled`);
@@ -78,4 +78,8 @@ assert.ok(!ui.includes('MetaPixel'), 'no Meta pixel here (pixel only on the land
 const sql = fs.readFileSync('supabase/migrations/pending/add_calculator_leads_2026-12-15.sql', 'utf8');
 assert.ok(sql.includes('enable row level security') && sql.includes('revoke all on public.calculator_leads from anon, authenticated'), 'deny-all table');
 
+assert.ok(fs.existsSync('app/calculator/en/page.tsx') && fs.existsSync('app/calculator/ar/page.tsx'), 'a page per language');
+assert.ok(ownerAlertText({ name: 'Dana', phoneE164: '972501234567', lang: 'en', input: { clients: 100, lapsed: 20, price: 250, rhythm: 6 }, result: caption, source: 'reel', consent: true }).includes('(אנגלית)'));
+assert.ok(sql.includes("lang in ('he', 'ar', 'en')"), 'the table accepts English leads');
+assert.ok(ui.includes('dirOf(lang)'), 'English is left to right');
 console.log('test-money-calculator: ok');

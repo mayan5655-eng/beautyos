@@ -71,7 +71,7 @@
 .calc .gate > label:not(.cns) { display: block; font-weight: 700; font-size: 16px; margin: 10px 0 4px; }
 .calc .gate input:not([type=checkbox]) { width: 100%; height: 50px; border-radius: 14px; border: 1px solid var(--line); background: var(--cr); padding: 0 14px; font-size: 18px; color: var(--g); font-family: inherit; }
 .calc .gate input[aria-invalid=true] { border-color: #b2513f; }
-.calc .gate #ph { text-align: right; }
+.calc[dir=rtl] .gate #ph { text-align: right; }
 .calc .hp { position: absolute !important; width: 1px !important; height: 1px !important; opacity: 0; pointer-events: none; inset-inline-start: -9999px; }
 .calc .cns { display: flex; gap: 10px; align-items: flex-start; font-size: 14px; color: var(--mu); margin: 14px 0 4px; }
 .calc .cns input { width: 20px; height: 20px; margin: 1px 0 0; accent-color: var(--g); flex: 0 0 auto; }
@@ -112,3 +112,8 @@
 .calc .chips.big button { padding: 10px 4px; font-size: 15px; }
 .calc .hero h1 { font-size: 30px; }
 .calc .full ol { list-style: decimal; } .calc .full li::marker { font-weight: 800; color: var(--g); }
+
+.calc .lngs { display: flex; gap: 6px; }
+.calc .lng { padding: 6px 12px; font-size: 14px; }
+.calc[dir=ltr] .bubble { border-radius: 16px 16px 16px 4px; }
+.calc[dir=ltr] .stp { flex-direction: row-reverse; }

@@ -11,9 +11,13 @@
 //   quarter  = monthly / 4                           if only 1 in 4 comes back: the honest, small number
 // Every amount is rounded to the nearest 10 ₪: these are estimates, and a figure like 3,617 ₪ pretends to a precision it has not.
 
-export type CalcLang = 'he' | 'ar';
-export const CALC_LANGS: readonly CalcLang[] = ['he', 'ar'];
-export const isCalcLang = (v: unknown): v is CalcLang => v === 'he' || v === 'ar';
+// The app's own three languages (lib/i18n/core.ts): every marketing piece ships in Hebrew, Arabic and English (owner, 2026-12-15).
+import { LANGS, isLang, type Lang } from './i18n/core.ts';
+export type CalcLang = Lang;
+export const CALC_LANGS: readonly CalcLang[] = LANGS;
+export const isCalcLang = (v: unknown): v is CalcLang => isLang(v);
+/** Where each language's page lives. */
+export const CALC_PATH: Record<CalcLang, string> = { he: '/calculator', ar: '/calculator/ar', en: '/calculator/en' };
 
 export const LIMITS = {
   clients: { min: 1, max: 5000 },
@@ -90,7 +94,7 @@ export type CalcCopy = {
   fullTitle: string; rowMonth: string; rowYear: string; rowQuarter: string; perMonth: string;
   msgTitle: string; msg: string; stepsTitle: string; steps: [string, string, string];
   ctaTitle: string; ctaSub: string; ctaButton: string; arabicNote: string; save: string; summary: string;
-  otherLang: string; otherLangHref: string; footer: string;
+  footer: string;
 };
 
 export const COPY: Record<CalcLang, CalcCopy> = {
@@ -144,8 +148,6 @@ export const COPY: Record<CalcLang, CalcCopy> = {
     arabicNote: '',
     save: 'לשמור את הסיכום בוואטסאפ שלי',
     summary: 'הסיכום שלי ממחשבון קלמיה:\n{waiting} ₪ מחכים לי ביומן ({lapsed} לקוחות שלא חזרו × {price} ₪)\nבערך {monthly} ₪ בחודש, {yearly} ₪ בשנה\nגם אם רק 1 מכל 4 תחזור: {quarter} ₪ בחודש\nחודש ראשון בחינם: https://kalmea.app/signup',
-    otherLang: 'العربية',
-    otherLangHref: '/calculator/ar',
     footer: 'קלמיה · מערכת לקוסמטיקאיות ומניקוריסטיות שעובדות לבד',
   },
   ar: {
@@ -198,9 +200,59 @@ export const COPY: Record<CalcLang, CalcCopy> = {
     arabicNote: 'Kalmea تعمل بالعربية: صفحة الحجز والرسائل لزبوناتكِ بالعربية. التسجيل نفسه بالعبرية حالياً.',
     save: 'احفظي الملخص في الواتساب الخاص بي',
     summary: 'ملخصي من حاسبة Kalmea:\n{waiting} ₪ تنتظرني في جدولي ({lapsed} زبونة لم تعد × {price} ₪)\nحوالي {monthly} ₪ في الشهر، {yearly} ₪ في السنة\nحتى لو عادت 1 من كل 4: {quarter} ₪ في الشهر\nالشهر الأول مجاناً: https://kalmea.app/signup',
-    otherLang: 'עברית',
-    otherLangHref: '/calculator',
     footer: 'Kalmea · نظام لخبيرات التجميل والمانيكير اللواتي يعملن وحدهن',
+  },
+  en: {
+    title: 'How much money is waiting in your calendar? A calculator for clients who never came back | Kalmea',
+    description: 'A 30-second calculator for estheticians and nail techs: what the clients who have not been back in 3 months are worth to you.',
+    tag1: 'The money-in-your-calendar calculator',
+    tag2: '30 seconds. No sign-up.',
+    h1: 'How much money is waiting with clients who never came back?',
+    sub: 'Your most profitable client is the one who has already been to you. Let\u2019s see what that is worth.',
+    clients: 'How many clients did you see in the last year?',
+    clientsHint: 'A rough number is fine',
+    lapsed: 'How many have not been back for 3 months or more?',
+    lapsedHint: 'Not sure? Pick an estimate:',
+    price: 'Average treatment price',
+    rhythm: 'How often does a regular client come back?',
+    weeks: 'weeks',
+    lapsedTooMany: 'More clients who didn\u2019t come back than clients in total? Worth checking the numbers.',
+    resultLabel: 'waiting in your calendar',
+    resultExplain: '{lapsed} clients × {price} ₪, one visit from each.',
+    resultMonthly: 'And every month they stay away: about {monthly} ₪ that doesn\u2019t come in.',
+    kalmeaLine: 'Kalmea shows you who hasn\u2019t come back and prepares a personal WhatsApp message for her. You just tap send.',
+    gateTitle: 'Want the full result?',
+    gateText: 'What it adds up to in a year, what comes back even if only 1 in 4 returns, and a ready message to send them.',
+    name: 'Name',
+    phone: 'WhatsApp number',
+    consent: 'You may send me tips and updates from Kalmea on WhatsApp now and then',
+    submit: 'Show me the full result',
+    sending: 'One moment…',
+    privacy: 'We keep only your name, number and the figures you entered. No spam.',
+    privacyLink: 'Privacy policy',
+    errName: 'What\u2019s your name?',
+    errPhone: 'Please enter an Israeli mobile number, e.g. 0501234567',
+    errGeneric: 'Something went wrong. Please try again in a moment.',
+    fullTitle: 'Your full result',
+    rowMonth: 'Every month they stay away',
+    rowYear: 'In a year',
+    rowQuarter: 'Even if only 1 in 4 comes back',
+    perMonth: 'a month',
+    msgTitle: 'This is the message Kalmea prepares for you:',
+    msg: 'Hi Dana, we miss you 🌸 It\u2019s been a few months since your last treatment. I\u2019ve opened a few slots this week, shall I save one for you?',
+    stepsTitle: 'How to bring them back',
+    steps: [
+      'Kalmea flags who hasn\u2019t been back in 90 days, on its own',
+      'A personal message is ready, you just tap send',
+      'She books herself from your link',
+    ],
+    ctaTitle: 'First month 0 ₪',
+    ctaSub: 'No credit card · Sign up in 2 minutes',
+    ctaButton: 'Open a free account',
+    arabicNote: 'Kalmea works in English: your booking page and client messages can be in English. Sign-up itself is in Hebrew for now.',
+    save: 'Save the summary to my WhatsApp',
+    summary: 'My summary from the Kalmea calculator:\n{waiting} ₪ waiting in my calendar ({lapsed} clients who didn\u2019t come back × {price} ₪)\nAbout {monthly} ₪ a month, {yearly} ₪ a year\nEven if only 1 in 4 comes back: {quarter} ₪ a month\nFirst month free: https://kalmea.app/signup',
+    footer: 'Kalmea · for estheticians and nail techs who work alone',
   },
 };
 
@@ -213,7 +265,7 @@ export function summaryText(lang: CalcLang, i: CalcInput, r: CalcResult): string
 export function ownerAlertText(o: { name: string; phoneE164: string; lang: CalcLang; input: CalcInput; result: CalcResult; source: string | null; consent: boolean }): string {
   const local = '0' + o.phoneE164.slice(3);
   return [
-    `🧮 ליד חדש מהמחשבון${o.lang === 'ar' ? ' (ערבית)' : ''}`,
+    `🧮 ליד חדש מהמחשבון${o.lang === 'ar' ? ' (ערבית)' : o.lang === 'en' ? ' (אנגלית)' : ''}`,
     `${o.name} · ${local}`,
     `${o.input.lapsed} מתוך ${o.input.clients} לא חזרו · טיפול ${fmt(o.input.price)} ₪ · כל ${o.input.rhythm} שבועות`,
     `ראתה: ${fmt(o.result.waiting)} ₪ מחכים, ${fmt(o.result.monthly)} ₪ בחודש`,

@@ -12,8 +12,9 @@ import Link from "next/link";
 import {
   COPY, DEFAULTS, LAPSED_PCTS, RHYTHM_CHIPS, LIMITS, NAME_MAX,
   calculate, fill, fmt, lapsedFromPct, parseInput, sourceFrom, summaryText,
-  type CalcLang,
+  CALC_LANGS, CALC_PATH, type CalcLang,
 } from "@/lib/moneyCalc";
+import { LANG_LABELS, dirOf } from "@/lib/i18n/core";
 
 const digits = (v: string) => v.replace(/\D/g, "").slice(0, 5);
 
@@ -92,10 +93,14 @@ export default function MoneyCalculator({ lang }: { lang: CalcLang }) {
   const saveHref = input && result && phoneE164 ? `https://wa.me/${phoneE164}?text=${encodeURIComponent(summaryText(lang, input, result))}` : null;
 
   return (
-    <div className="calc" dir="rtl" lang={lang}>
+    <div className="calc" dir={dirOf(lang)} lang={lang}>
       <nav className="top">
         <Image src="/kalmea-wordmark.png" alt="Kalmea" width={600} height={176} priority className="wm" />
-        <Link href={c.otherLangHref} hrefLang={lang === "he" ? "ar" : "he"} className="lng">{c.otherLang}</Link>
+        <span className="lngs">
+          {CALC_LANGS.filter((l) => l !== lang).map((l) => (
+            <Link key={l} href={CALC_PATH[l]} hrefLang={l} lang={l} className="lng">{LANG_LABELS[l]}</Link>
+          ))}
+        </span>
       </nav>
 
       <header className="hero">

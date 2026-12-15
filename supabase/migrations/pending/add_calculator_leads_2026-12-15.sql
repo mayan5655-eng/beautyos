@@ -5,7 +5,7 @@
 -- at the bottom.
 --
 -- WHAT IT IS. Leads from the public "money waiting in your calendar" calculator
--- (kalmea.app/calculator, /calculator/ar). A beautician types her own numbers,
+-- (kalmea.app/calculator, /calculator/ar, /calculator/en). A beautician types her own numbers,
 -- sees the amount, and leaves her name and WhatsApp number to see the full
 -- result. One row per submission, written only by /api/calculator-lead with
 -- the service role. Never anything about her clients: only her own counts.
@@ -24,7 +24,7 @@ create table if not exists public.calculator_leads (
   name               text not null check (char_length(name) between 1 and 80),
   -- 9725XXXXXXXX (lib/phone.ts normalizeIsraeliMobile)
   phone_e164         text not null check (phone_e164 ~ '^9725[0-9]{8}$'),
-  lang               text not null default 'he' check (lang in ('he', 'ar')),
+  lang               text not null default 'he' check (lang in ('he', 'ar', 'en')),
   clients            integer not null check (clients between 1 and 100000),
   lapsed             integer not null check (lapsed between 0 and 100000),
   avg_price          integer not null check (avg_price between 1 and 100000),
