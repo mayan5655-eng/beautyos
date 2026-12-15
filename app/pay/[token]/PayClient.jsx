@@ -204,7 +204,7 @@ export default function PayClient({ token }) {
                 <h1 style={{ fontSize: 34, margin: '4px 0', fontFamily: 'var(--font-frank, "Frank Ruhl Libre", serif)', fontWeight: 600 }} data-testid="pay-amount">{money(info.amount)}</h1>
                 {info.description && <p style={{ fontSize: 16, color: '#656A56', marginBottom: ctx && ctx.when ? 10 : 18 }}>{paymentDescriptionFor(info.description, lang)}</p>}
                 {ctx && (ctx.kind === 'deposit' || ctx.kind === 'booking') && (ctx.service || ctx.when) && (
-                  <div data-testid="pay-booking" style={{ background: '#FBF8F1', border: '1px solid #E8DFD0', borderRadius: 14, padding: '12px 14px', marginBottom: 18, textAlign: 'right', fontSize: 15, lineHeight: 1.7 }}>
+                  <div data-testid="pay-booking" style={{ background: '#FBF8F1', border: '1px solid #E8DFD0', borderRadius: 14, padding: '12px 14px', marginBottom: 18, textAlign: 'start', fontSize: 15, lineHeight: 1.7 }}>
                     {ctx.service && <div><span style={{ color: '#656A56' }}>{tr("טיפול:")} </span><b>{ctx.service}</b></div>}
                     {ctx.when && <div><span style={{ color: '#656A56' }}>{tr("מתי:")} </span><b>{ctx.when}</b></div>}
                     {ctx.kind === 'deposit' && phase !== 'paid' && <div style={{ color: '#656A56', fontSize: 14, marginTop: 4 }}>{tr("התור שמור עבורך ל-30 דקות, ויאושר מיד עם תשלום המקדמה.")}</div>}
@@ -214,7 +214,7 @@ export default function PayClient({ token }) {
             )}
             {(phase === 'ready' || phase === 'opening') && (
               <>
-                <label data-testid="pay-terms" style={{ display: 'flex', alignItems: 'flex-start', gap: 10, textAlign: 'right', padding: '12px', borderRadius: 14, border: `1px solid ${termsOk ? accent : '#E8DFD0'}`, background: '#FDFBF9', marginBottom: 14, cursor: 'pointer', fontSize: 15, lineHeight: 1.6 }}>
+                <label data-testid="pay-terms" style={{ display: 'flex', alignItems: 'flex-start', gap: 10, textAlign: 'start', padding: '12px', borderRadius: 14, border: `1px solid ${termsOk ? accent : '#E8DFD0'}`, background: '#FDFBF9', marginBottom: 14, cursor: 'pointer', fontSize: 15, lineHeight: 1.6 }}>
                   <input type="checkbox" checked={termsOk} onChange={(e) => { setTermsOk(e.target.checked); if (e.target.checked) setMsg(''); }} aria-label={tr("אישור תנאי התשלום")} style={{ width: 20, height: 20, marginTop: 2, flexShrink: 0, accentColor: accent }} />
                   <span>{PAY_TERMS_BEFORE_HE}<a href={PAYMENT_TERMS_HREF} target="_blank" rel="noreferrer" style={{ color: accentText, fontWeight: 700, textDecoration: 'underline' }}>{PAY_TERMS_LINK_HE}</a>{PAY_TERMS_AFTER_HE}</span>
                 </label>
@@ -234,7 +234,7 @@ export default function PayClient({ token }) {
             {phase === 'open' && <p style={{ fontSize: 15, color: '#656A56' }}>{tr("השלימי את התשלום בחלון שנפתח.")}</p>}
             {phase === 'redirect' && <p data-testid="pay-redirect" style={{ fontSize: 'var(--t-lg)', color: '#656A56' }}>{tr("עוברות לדף התשלום המאובטח של Grow…")}</p>}
             {phase === 'browser' && (
-              <div data-testid="pay-browser" style={{ textAlign: 'right', background: '#FBF8F1', border: '1px solid #E8DFD0', borderRadius: 'var(--r-md)', padding: '16px 14px', marginTop: 4 }}>
+              <div data-testid="pay-browser" style={{ textAlign: 'start', background: '#FBF8F1', border: '1px solid #E8DFD0', borderRadius: 'var(--r-md)', padding: '16px 14px', marginTop: 4 }}>
                 <h2 style={{ fontSize: 'var(--t-xl)', margin: '0 0 6px', fontFamily: 'var(--font-frank, "Frank Ruhl Libre", serif)', textAlign: 'center' }}>{tr("עוד צעד קטן והתשלום מוכן")}</h2>
                 <p style={{ fontSize: 'var(--t-lg)', lineHeight: 1.7, margin: '0 0 12px', textAlign: 'center' }}>{tr("חלון התשלום לא נפתח בתוך האפליקציה. בדפדפן של הטלפון הוא נפתח מיד. לא חויבת.")}</p>
                 {os === 'android' ? (

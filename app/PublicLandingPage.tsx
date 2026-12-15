@@ -127,21 +127,23 @@ function BeforeAfter({ before, after }: { before: string; after: string }) {
 // does not scroll while it is open. A swipe is ignored on a before/after item, where dragging moves the slider.
 function Lightbox({ items, index, title, onClose, onStep }: { items: LightboxItem[]; index: number; title: string; onClose: () => void; onStep: (d: number) => void }) {
   const tr = useTr();
+  // RTL (he/ar): left goes forward. LTR (en): right goes forward. Glyphs, keys and swipes all follow.
+  const fwd = useLang() === "en" ? -1 : 1;
   const closeRef = useRef<HTMLButtonElement | null>(null);
   const startX = useRef<number | null>(null);
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") onClose();
-      // RTL: the left arrow goes forward, the right arrow goes back.
-      if (e.key === "ArrowLeft") onStep(1);
-      if (e.key === "ArrowRight") onStep(-1);
+      // RTL: the left arrow goes forward, the right arrow goes back (LTR: the other way round).
+      if (e.key === "ArrowLeft") onStep(fwd);
+      if (e.key === "ArrowRight") onStep(-fwd);
     };
     window.addEventListener("keydown", onKey);
     const prev = document.body.style.overflow;
     document.body.style.overflow = "hidden";
     closeRef.current?.focus();
     return () => { window.removeEventListener("keydown", onKey); document.body.style.overflow = prev; };
-  }, [onClose, onStep]);
+  }, [onClose, onStep, fwd]);
   const it = items[index];
   if (!it) return null;
   const arrow: CSSProperties = { width: 44, height: 44, borderRadius: "50%", border: "none", background: "rgba(255,255,255,.16)", color: "#fff", fontSize: 26, cursor: "pointer", fontFamily: "inherit" };
@@ -155,8 +157,8 @@ function Lightbox({ items, index, title, onClose, onStep }: { items: LightboxIte
           if (startX.current == null) return;
           const dx = e.clientX - startX.current;
           startX.current = null;
-          // RTL: a swipe to the right moves forward.
-          if (Math.abs(dx) > 40) onStep(dx > 0 ? 1 : -1);
+          // RTL: a swipe to the right moves forward (LTR: to the left).
+          if (Math.abs(dx) > 40) onStep(dx > 0 ? fwd : -fwd);
         }}
         style={{ position: "relative", width: "min(100%, 520px)", aspectRatio: it.before ? "3 / 4" : "1 / 1", maxHeight: "72vh", borderRadius: 14, overflow: "hidden", background: "#000", touchAction: it.before ? "pan-y" : "none" }}>
         {it.before
@@ -170,9 +172,9 @@ function Lightbox({ items, index, title, onClose, onStep }: { items: LightboxIte
       {it.caption && <p onClick={(e) => e.stopPropagation()} style={{ margin: "12px 0 0", maxWidth: 520, color: "#fff", fontSize: 15, lineHeight: 1.6, textAlign: "center" }}>{it.caption}</p>}
       {items.length > 1 && (
         <div onClick={(e) => e.stopPropagation()} style={{ display: "flex", alignItems: "center", gap: 18, marginTop: 12, color: "#fff" }}>
-          <button onClick={() => onStep(-1)} aria-label={tr("הקודמת")} style={arrow}>›</button>
+          <button onClick={() => onStep(-1)} aria-label={tr("הקודמת")} style={arrow}>{fwd === 1 ? "›" : "‹"}</button>
           <span style={{ fontSize: 14 }}>{index + 1} / {items.length}</span>
-          <button onClick={() => onStep(1)} aria-label={tr("הבאה")} style={arrow}>‹</button>
+          <button onClick={() => onStep(1)} aria-label={tr("הבאה")} style={arrow}>{fwd === 1 ? "‹" : "›"}</button>
         </div>
       )}
     </div>
@@ -259,7 +261,7 @@ export default function PublicLandingPage({
   const callPhone = settings?.business_phone || brand.whatsappNumber || "";
   const phoneShown = displayPhone(callPhone);
   const tel = telHref(callPhone);
-  const waBase = waHref(waPhone, planMessage(bizName, []));
+  const waBase = waHref(waPhone, planMessage(bizName, [], null, tr));
   const address = brand.address || "";
   const google = googleInfo(rawBranding);
   const igHandle = instagramHandle(brand.instagram);
@@ -330,7 +332,7 @@ export default function PublicLandingPage({
   const totalMin = pickedServices.reduce((a, s) => a + minutesOf(s), 0);
   const allPriced = pickedServices.length > 0 && pickedServices.every((s) => priceOf(s) > 0);
   const totalPrice = pickedServices.reduce((a, s) => a + priceOf(s), 0);
-  const planWa = waHref(waPhone, planMessage(bizName, picked, polish));
+  const planWa = waHref(waPhone, planMessage(bizName, picked, polish, tr));
 
   // Stats: only values that exist. Rating prefers Google; with no Google rating,
   // the clients' own published reviews (three or more, so one 5 is not a statistic).
@@ -478,7 +480,7 @@ export default function PublicLandingPage({
               {isNails && (
                 <div style={{ marginTop: 6 }}>
                   <p style={{ margin: "0 0 8px", fontSize: "var(--t-xs, 13px)", fontWeight: 700, color: ink2 }}>
-                    {tr("צבע לק שאהבת (לא חובה)")}{polish ? ": " + polish : ""}
+                    {tr("צבע לק שאהבת (לא חובה)")}{polish ? ": " + tr(polish) : ""}
                   </p>
                   <div role="radiogroup" aria-label={tr("צבע לק")} style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
                     {POLISH.map((c) => {

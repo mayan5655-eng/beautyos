@@ -89,7 +89,7 @@ export default function RescheduleFlow({ id, token, via, peek, businessName, wha
   }
 
   return (
-    <div data-testid="reschedule-flow" style={{ textAlign: 'right' }}>
+    <div data-testid="reschedule-flow" style={{ textAlign: 'start' }}>
       <h1 className="pub-h1" style={{ textAlign: 'center' }}>{tr("להזיז את התור")}</h1>
       {peek?.appointment && (peek.appointment.service || peek.appointment.date) && (
         <p className="pub-p" style={{ textAlign: 'center', marginBottom: 16 }}>

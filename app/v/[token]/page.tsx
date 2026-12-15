@@ -8,6 +8,9 @@
 // ?b=1 is the buyer coming back from Grow's payment page: the page waits for Grow's confirmation, then shows her a WhatsApp button
 // to send the gift herself (wa.me, no number: she picks the friend). Nothing is ever sent by us.
 import type { Metadata } from 'next';
+import { cache } from 'react';
+import { linkMetadata } from '@/lib/publicMeta';
+import { normalizeLang } from '@/lib/i18n/core';
 import { createClient } from '@supabase/supabase-js';
 import { notFound } from 'next/navigation';
 import { loadPublicVoucher } from '@/lib/giftVoucherView';
@@ -17,18 +20,25 @@ import VoucherView from './VoucherView';
 
 export const dynamic = 'force-dynamic';
 
-export const metadata: Metadata = {
-  title: 'שובר מתנה',
-  description: 'יש לך מתנה',
-  robots: { index: false, follow: false, nocache: true, noarchive: true, noimageindex: true },
-  referrer: 'no-referrer',
-  openGraph: { title: 'שובר מתנה', description: 'יש לך מתנה', type: 'website' },
-};
-
 const admin = () =>
   createClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.SUPABASE_SERVICE_ROLE_KEY!, { auth: { persistSession: false, autoRefreshToken: false } });
 
+// One read per request: the metadata (the link preview's language) and the page share it.
+const loadOnce = cache((token: string) => loadPublicVoucher(admin(), token));
+
 type Props = { params: Promise<{ token: string }>; searchParams?: Promise<Record<string, string | string[] | undefined>> };
+
+const ROBOTS: Metadata['robots'] = { index: false, follow: false, nocache: true, noarchive: true, noimageindex: true };
+
+/** The tab title and WhatsApp preview in her business's language (Hebrew when the voucher cannot be read). */
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  let lang = normalizeLang(null);
+  try {
+    const st = await loadOnce(decodeURIComponent((await params).token));
+    if (st.state !== 'unknown' && st.brand?.language) lang = normalizeLang(st.brand.language);
+  } catch { /* the page shows its own error; the preview stays Hebrew */ }
+  return { ...linkMetadata('voucher', lang), robots: ROBOTS, referrer: 'no-referrer' };
+}
 
 export default async function VoucherPage({ params, searchParams }: Props) {
   const { token } = await params;
@@ -36,7 +46,7 @@ export default async function VoucherPage({ params, searchParams }: Props) {
   const one = (k: string) => { const v = sp[k]; return Array.isArray(v) ? v[0] : v; };
   let state;
   try {
-    state = await loadPublicVoucher(admin(), decodeURIComponent(token));
+    state = await loadOnce(decodeURIComponent(token));
   } catch (e) {
     console.error('[vouchers] page load failed:', (e as Error)?.message);
     return (

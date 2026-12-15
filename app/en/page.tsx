@@ -17,6 +17,7 @@ import PublicAnalytics from "../PublicAnalytics";
 import Icon from "../Icon";
 import { PLAN_PRICES } from "@/lib/pricing";
 import "../landing/waller.css";
+import { DocumentLang } from "@/lib/i18n/react";
 
 export const metadata = {
   title: "Kalmea: the team a solo esthetician never had",
@@ -82,6 +83,8 @@ const FAQ = [
 export default function EnglishLanding() {
   return (
     <div dir="ltr" lang="en" className="wl">
+      {/* <html lang dir> follows the page (app/layout.tsx renders it Hebrew/RTL). */}
+      <DocumentLang lang="en" />
       <PublicAnalytics />
       <Motion />
 

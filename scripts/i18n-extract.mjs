@@ -114,6 +114,8 @@ export const SURFACES = {
       'app/BookingClosed.tsx', 'app/PublicFooterLinks.tsx', 'app/[slug]/page.tsx', 'app/book/page.jsx',
       'app/api/confirm/route.ts', 'app/api/confirm/reschedule/route.ts',
       'app/skin-scan/page.jsx',
+      // Audit 2026-12-15: public surfaces that were not checked.
+      'app/GiftVoucherLink.tsx', 'app/pay/membership/[token]/MembershipLinkClient.jsx', 'app/claim/[token]/page.tsx', 'app/v/[token]/page.tsx',
     ],
     // Hebrew literals here are shown through tr(value): constant lists, defaults, refusal texts.
     lookups: [
@@ -123,6 +125,10 @@ export const SURFACES = {
       'app/skin-scan/page.jsx', 'lib/skinScanGuard.ts', 'lib/skinScanRouteText.ts',
       // Refusals a few public routes send her client (waitlist, voucher purchase, reviews, deposit and wallet payment, confirm).
       'lib/publicErrors.ts',
+      // Audit 2026-12-15: waiting-list time windows, the membership page and its route's client texts, the voucher card's words,
+      // the link-preview titles, the gift shop's offline message.
+      'lib/waitlistMatch.js', 'app/pay/membership/[token]/MembershipLinkClient.jsx', 'app/api/memberships/link/route.ts', 'app/VoucherArt.tsx', 'lib/voucherWords.ts',
+      'lib/publicMeta.ts', 'app/[slug]/gift/GiftPurchase.tsx', 'lib/planMessage.ts',
     ],
   },
   owner: {
