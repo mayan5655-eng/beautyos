@@ -142,7 +142,9 @@ export default function BotAddon({ pc, onChange }) {
   );
 
   // Resuming a canceled month charges nothing (the month is paid); the server answers charged:false.
+  // She confirms first, with the amount in front of her (audit 2026-12-15): the server may still charge when the paid month is over.
   async function buyResume() {
+    if (!window.confirm(tr('להמשיך את המנוי לבוט? החיוב הבא, {0}, יהיה ב-{1}, ואחר כך פעם בחודש עד שתבטלי.', [priceHe(price), end]))) return;
     setBusy(true); setMsg({ text: '', bad: false });
     try {
       const { ok, j } = await call('POST', { requestId: newRequestId() });

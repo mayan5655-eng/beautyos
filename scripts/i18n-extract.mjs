@@ -118,7 +118,7 @@ const OWNER_TR_FILES = [
 ];
 
 // Every Hebrew literal here is a text she sees, whatever its length (constants shown through trv()).
-const OWNER_LONG_LOOKUPS = ['lib/upgradesStore.ts'];
+const OWNER_LONG_LOOKUPS = ['lib/upgradesStore.ts', 'lib/grow/voidRestore.ts'];
 
 // API routes whose refusals reach her toasts. The app's toast shows trv(message) (app/beautyos.jsx), and the screens in this list
 // show setError(trv(j.error)), so a message is translated when it is a key word for word. Only the values of error / message
@@ -128,7 +128,7 @@ const OWNER_API_DIRS = ['app/api/vouchers', 'app/api/billing', 'app/api/advisor'
   'app/api/team', 'app/api/reviews', 'app/api/leads', 'app/api/products', 'app/api/forms', 'app/api/import-file', 'app/api/slots',
   'app/api/grow', 'app/api/business', 'app/api/phone', 'app/api/help-chat', 'app/api/monthly-report', 'app/api/weekly-digest',
   'app/api/greetings', 'app/api/rebook', 'app/api/messages', 'app/api/waitlist', 'app/api/automations', 'app/api/referrals'];
-const OWNER_ERROR_LIBS = ['lib/memberships.ts', 'lib/planCopy.ts'];
+const OWNER_ERROR_LIBS = ['lib/memberships.ts', 'lib/planCopy.ts', 'lib/grow/tillAdjustments.ts'];
 function filesUnder(dir) {
   if (!fs.existsSync(dir)) return [];
   const out = [];

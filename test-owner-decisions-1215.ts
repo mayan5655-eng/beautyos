@@ -243,7 +243,7 @@ ok('10. the payment form reads top to bottom: client, treatments, credits, metho
 // ── 11. "רשמי תשלום" is off while a Grow link waits, and says why ──
 ok('11. the Grow panel reports a waiting link; the till turns the save off and shows the reason', () => {
   const panel = readFileSync('app/GrowChargePanel.jsx', 'utf8');
-  assert.match(panel, /onPaid, onWaiting \}\)/);
+  assert.match(panel, /onPaid, onWaiting, onLinkOpen \}\)/);
   assert.match(panel, /const waiting = state === 'waiting' && !!link;/, 'only while waiting: after ~4 minutes with no answer (stale) she can record again');
   assert.match(panel, /useEffect\(\(\) => \{ onWaiting\?\.\(waiting\); \}, \[waiting\]\);/);
   assert.match(panel, /useEffect\(\(\) => \(\) => onWaiting\?\.\(false\), \[\]\);/, 'closing the panel never leaves the till locked');

@@ -88,7 +88,7 @@ export function GiftVoucherMarketingBody({ settings, pc, pcTint, toast, onSellAt
   const lang = getActiveLang();
   const name = settings?.business_name || (lang === 'he' ? '' : VOUCHER_COPY_LANG[lang]?.me || '');
   const link = slug ? `${origin || ''}/${encodeURIComponent(slug)}/gift` : '';
-  const look = voucherLook(cfg.design, settings?.primary_color);
+  const look = voucherLook(cfg.design, settings?.primary_color, lang);
   const copy = async (text, what = 'הועתק') => { try { await navigator.clipboard.writeText(text); toast?.(what); } catch { toast?.('ההעתקה נחסמה, סמני והעתיקי ידנית', 'error'); } };
   const btn = { padding: '10px 14px', minHeight: 44, borderRadius: 'var(--r-sm)', border: '1px solid var(--line-2)', background: 'var(--surface)', color: 'var(--ink)', fontWeight: 700, fontSize: 'var(--t-sm)', cursor: 'pointer', fontFamily: 'inherit', textDecoration: 'none', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: 6 };
 
@@ -101,7 +101,7 @@ export function GiftVoucherMarketingBody({ settings, pc, pcTint, toast, onSellAt
             {tr("לפני חג או יום הולדת, שובר מתנה הוא המכירה הכי קלה.")} {online === false ? tr("שתפי את הקישור, והקונה תכתוב לך כדי לקנות.") : tr("שתפי את הקישור, והקונה משלמת ושולחת את השובר בעצמה.")}
           </p>
         </div>
-        <div style={{ flexShrink: 0 }}><VoucherArt look={look} width={92} content={{ title: `₪${cfg.amounts[1] || cfg.amounts[0] || 300}` }} /></div>
+        <div style={{ flexShrink: 0 }}><VoucherArt lang={lang} look={look} width={92} content={{ title: `₪${cfg.amounts[1] || cfg.amounts[0] || 300}` }} /></div>
       </div>
 
       {link ? (

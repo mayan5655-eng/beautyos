@@ -112,7 +112,8 @@ ok('loyalty: voiding the reward sale gives the reward back (till mark or Grow ta
   const v = app.indexOf('const handleVoidReceipt = async (receipt) => {');
   const body = app.slice(v, v + 9000);
   assert.match(body, /const rewardBack = loyaltyCfg\.enabled && rewardGivenOn\(receipt, loyaltyDb\.redemptions\) \? "\. המתנה חזרה לכרטיסיית הנאמנות של הלקוחה" : "";/);
-  assert.match(body, /\+ \(voucherBack > 0 \? `\. ₪\$\{voucherBack\} חזרו לשובר המתנה` : ""\) \+ rewardBack\);/);
+  // 2026-12-15: the same words, built with tr() templates so they follow her language.
+  assert.match(body, /\(voucherBack > 0 \? "\. " \+ `₪\$\{voucherBack\} חזרו לשובר המתנה` : ""\) \+ \(rewardBack \? "\. " \+ "המתנה חזרה לכרטיסיית הנאמנות של הלקוחה" : ""\)\);/);
 });
 
 // ── 6. the loyalty example follows "every N" ───────────────────────────────

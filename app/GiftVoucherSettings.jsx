@@ -18,7 +18,7 @@ import { supabase } from './supabase';
 import VoucherArt from './VoucherArt';
 import { useVouchersReady } from './useVouchersReady';
 import { useDeployFlags } from './useDeployFlags';
-import { tr, trv } from "@/lib/i18n/tr";
+import { tr, trv, getActiveLang } from "@/lib/i18n/tr";
 
 // Selling online needs Grow. While the Grow screens are off for her business, the online switch and every word about paying online
 // are hidden (2026-11-09 owner rule). Her stored choice is untouched and comes back with Grow.
@@ -46,7 +46,7 @@ export default function GiftVoucherSettings({ automations, services, pc, pcTint,
   const set = (patch) => onChange({ ...autos, gift_vouchers: voucherStored({ ...cfg, ...patch }, tenantId, HOST) });
   const setDesign = (patch) => set({ design: { ...cfg.design, ...patch } });
   const priced = (services || []).filter((s) => s && s.active !== false && Number(s.price) >= MIN_AMOUNT && Number(s.price) <= MAX_AMOUNT);
-  const look = voucherLook(cfg.design, brandPrimary);
+  const look = voucherLook(cfg.design, brandPrimary, getActiveLang());
   const sample = { title: `₪${cfg.amounts[1] || cfg.amounts[0] || 300}`, recipientName: 'דנה', message: tr("מגיע לך פינוק 💕"), fromName: 'מיכל', code: 'K7M4-X9Q2', businessName, logoUrl };
 
   const chip = (on) => ({ padding: '8px 12px', minHeight: 40, borderRadius: 'var(--r-full)', border: `1px solid ${on ? pc : 'var(--line-2)'}`, background: on ? pcTint : 'transparent', color: 'var(--ink)', fontWeight: on ? 700 : 500, fontSize: 'var(--t-sm)', cursor: 'pointer', fontFamily: 'inherit' });
@@ -105,11 +105,11 @@ export default function GiftVoucherSettings({ automations, services, pc, pcTint,
           <div data-testid="gv-templates" role="radiogroup" aria-label={tr("תבנית")} style={{ display: 'flex', gap: 10, overflowX: 'auto', paddingBottom: 6 }}>
             {TEMPLATES.map((t) => {
               const on = cfg.design.template === t;
-              const preview = voucherLook({ ...templatePreset(t), color: cfg.design.color }, brandPrimary);
+              const preview = voucherLook({ ...templatePreset(t), color: cfg.design.color }, brandPrimary, getActiveLang());
               return (
                 <button key={t} type="button" role="radio" aria-checked={on} onClick={() => { setHeadline(''); setDesign({ ...templatePreset(t), color: cfg.design.color, accent: null }); }}
                   style={{ flex: '0 0 auto', background: 'none', border: `2px solid ${on ? pc : 'transparent'}`, borderRadius: 16, padding: 3, cursor: 'pointer', fontFamily: 'inherit' }}>
-                  <VoucherArt look={preview} width={96} content={{ title: '₪300' }} />
+                  <VoucherArt lang={getActiveLang()} look={preview} width={96} content={{ title: '₪300' }} />
                   <span style={{ display: 'block', fontSize: 'var(--t-xs)', fontWeight: on ? 700 : 500, color: 'var(--ink)', marginTop: 4 }}>{trv(TEMPLATE_LABELS[t])}</span>
                 </button>
               );
@@ -117,7 +117,7 @@ export default function GiftVoucherSettings({ automations, services, pc, pcTint,
           </div>
 
           <div data-testid="gv-preview" style={{ display: 'flex', justifyContent: 'center', margin: '10px 0 4px' }}>
-            <VoucherArt look={look} width={260} content={sample} />
+            <VoucherArt lang={getActiveLang()} look={look} width={260} content={sample} />
           </div>
 
           <p style={label}>{tr("צבעים")}</p>

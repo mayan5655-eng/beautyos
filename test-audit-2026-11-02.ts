@@ -119,7 +119,7 @@ await ok('a card payment through Grow at the till does the same bookkeeping as "
   const app = src('app/beautyos.jsx');
   assert.match(app, /const applyCashierAdjustments = async \(receiptId, snap\)/);
   const panel = app.slice(app.indexOf('<GrowChargePanel'), app.indexOf('<GrowChargePanel') + 900);
-  assert.match(panel, /onPaid=\{async\(receiptId\)=>\{await applyCashierAdjustments\(String\(receiptId\),\{depositUsed:growDepositUsed,creditUsed:growCreditUsed/);
+  assert.match(panel, /onPaid=\{async\(receiptId,sc\)=>\{await applyCashierAdjustments\(String\(receiptId\),\{serverConsumes:sc\|\|null,depositUsed:growDepositUsed,creditUsed:growCreditUsed/);
   assert.match(panel, /pkg:drawFromPackage&&cashierPackage\?cashierPackage:null/);
   const save = app.slice(app.indexOf('const handleSaveReceipt'), app.indexOf('const handleSaveReceipt') + 9000);
   assert.match(save, /await applyCashierAdjustments\(String\(data\[0\]\.id\)/);
@@ -226,7 +226,8 @@ await ok('a paused account is pointed to WhatsApp and shown no card form that ca
 await ok('money buttons on her colour use the contrast text colour; one price line from day 23 on', () => {
   assert.ok(!src('app/BillingNotices.jsx').includes("color: 'var(--surface)'"));
   const n = src('lib/trialNudges.ts');
-  assert.match(n, /\$\{PRICE_LINE_HE\} כתבי לנו/);
+  // 2026-12-15: built with tr() and lib/planCopyOwner.ts priceLineText() (same Hebrew), so the price line is the {1} before "כתבי לנו".
+  assert.match(n, /\{1\} כתבי לנו[^\n]*priceLineText\(\)\]/);
   assert.ok(!n.includes('המחיר הרגיל הוא'));
 });
 
