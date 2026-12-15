@@ -13236,7 +13236,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  {!!editSettings.business_tax_status&&taxStatusUnconfirmed(editSettings)&&<p data-testid="tax-status-unconfirmed" style={{fontSize:"var(--t-sm)",color:"var(--ink)",fontWeight:700,marginTop:6,lineHeight:1.5}}>{tr("הסוג הזה נרשם אצלנו כברירת מחדל ועוד לא אישרת אותו. לחצי על הסוג הנכון ושמרי, כדי שהקבלות ממורנינג ייצאו נכון.")}</p>}
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",marginTop:4,lineHeight:1.5}}>{tr("הבחירה קובעת איזה מסמך חוקי מופק ללקוחות (אם חיברת תוכנת חשבוניות), ואיך מחושב אומדן המע\"מ במסך \"סיכום הכנסות\". סיכום ההכנסות הוא לנוחותך, לא דוח להגשה.")}</p></div>
  </>)}
- {inG("connections")&&(<TrackingPixelsCard settings={editSettings} onChange={(k,v)=>setEditSettings({...editSettings,[k]:v})}/>)}
+ {inG("page")&&(<TrackingPixelsCard settings={editSettings} onChange={(k,v)=>setEditSettings({...editSettings,[k]:v})}/>)}
  {inG("booking")&&(<CalendarFeedCard pc={pc} toast={toast} isDemo={isDemoTenantId(settings?.tenant_id)}/>)}
  {inGT("messages","account")&&(<>
  <div style={{borderTop:"1px solid var(--line)",paddingTop:12,marginTop:4}}>

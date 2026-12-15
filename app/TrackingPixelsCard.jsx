@@ -2,7 +2,7 @@
 
 // app/TrackingPixelsCard.jsx
 //
-// Settings > connections: her own ad pixels (Meta, TikTok, Google). They load only on HER public page and booking page (app/TenantPixels.tsx),
+// Settings > הדף שלי (page): her own ad pixels (Meta, TikTok, Google). They load only on HER public page and booking page (app/TenantPixels.tsx),
 // never inside the dashboard. Saved with the rest of her settings; the server checks the same shapes (lib/pixels/ids.ts) and refuses anything else.
 
 import { checkPixelId } from '@/lib/pixels/ids';
