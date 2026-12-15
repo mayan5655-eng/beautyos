@@ -1028,6 +1028,8 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   // The till (UX pass 2026-11-08): the same one-tap service chips, and discount, tip and note behind one line.
   const [cashierAllServices, setCashierAllServices] = useState(false);
   const [cashierExtrasOpen,  setCashierExtrasOpen]  = useState(false);
+  // A Grow payment link is waiting for the client: "רשמי תשלום" is off meanwhile (owner decision 11, app/GrowChargePanel.jsx).
+  const [growWaiting, setGrowWaiting] = useState(false);
   // New client form: name and phone first, the rest behind "פרטים נוספים" (UX pass 2026-11-08). Editing opens it.
   const [clientMoreOpen,     setClientMoreOpen]     = useState(false);
   const [rebookDone,        setRebookDone]         = useState(null);
@@ -5932,7 +5934,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
       const svc=activeServices.find(s=>s.name===appt.service);
       setCashierItems([{id:Date.now(),name:appt.service,price:svc?.price||appt.price||0,qty:1,color:svc?.color||DEFAULT_SERVICE_COLOR}]);
     }else{setCashierClient(null);setCashierSearch("");setCashierItems([]);}
-    setPaymentMethod(favoritePaymentMethod);setCashierAllServices(false);setCashierExtrasOpen(false);setCashierDiscount(0);setCashierDiscountMode("ils");setCashierTip(0);setSplitOn(false);setSplitLines([{method:"ביט",amount:0},{method:"מזומן",amount:0}]);setCashierNote("");setDrawFromPackage(false);setMembershipAdj(null);setGrowAdj({deposit:0,creditAvail:0,creditOn:false});setLoyaltyApplied(null);setShowCashier(true);
+    setPaymentMethod(favoritePaymentMethod);setCashierAllServices(false);setCashierExtrasOpen(false);setGrowWaiting(false);setCashierDiscount(0);setCashierDiscountMode("ils");setCashierTip(0);setSplitOn(false);setSplitLines([{method:"ביט",amount:0},{method:"מזומן",amount:0}]);setCashierNote("");setDrawFromPackage(false);setMembershipAdj(null);setGrowAdj({deposit:0,creditAvail:0,creditOn:false});setLoyaltyApplied(null);setShowCashier(true);
     // A loyalty ledger read that failed shows no card at the till (see loyaltyFor): opening the till tries it again.
     if (loyaltyCfg.enabled && loyaltyDb.ready === "error") loadLoyaltyRows();
   };
@@ -6096,6 +6098,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
 
   const handleSaveReceipt = async () => {
     if (guardWrite()) return;
+    if (growWaiting) return; // a Grow link is waiting: its payment records itself (owner decision 11)
     if(!cashierItems.length){toast(tr("הוסיפי לפחות פריט אחד כדי להמשיך"),"error");return;}
     // The voucher balance taken must equal what this receipt credits (Vercel review on PR #25): a till whose total dropped below the
     // amount already taken off the voucher is not saved until she gives the redemption back and applies it again.
@@ -12539,7 +12542,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
             )}
  {!isDemoTenantId(settings?.tenant_id)&&(cashierAppt?.id||cashierClient?.id)&&(<GrowCashierCredit appointmentId={cashierAppt?.id||null} clientId={cashierClient?.id||null} pcTint={pcTint} onChange={setGrowAdj}/>)}
- {!isDemoTenantId(settings?.tenant_id)&&cashierTotal>0&&(<GrowChargePanel amount={cashierTotal} description={cashierItems.map(i=>i.name).join(", ")} client={cashierClient} appointmentId={cashierAppt?.id||null} loyalty={loyaltyRewardLive?{reward:loyaltyCfg.reward,stampsUsed:loyaltyApplied.marker?.loyalty_every??loyaltyCfg.every}:null} membership={membershipAdj?{membershipId:membershipAdj.membershipId,service:membershipAdj.service}:null} pc={pc} pcTint={pcTint} toast={toast} onPaid={async(receiptId)=>{await applyCashierAdjustments(String(receiptId),{depositUsed:growDepositUsed,creditUsed:growCreditUsed,appt:cashierAppt,client:cashierClient,pkg:drawFromPackage&&cashierPackage?cashierPackage:null,membership:membershipAdj,loyalty:loyaltyRewardLive,loyaltyMarked:false,loyaltyEvery:loyaltyRewardLive?loyaltyApplied.marker?.loyalty_every:null});try{const {data}=await supabase.from("receipts").select("*").eq("id",receiptId);if(data&&data[0])setReceipts(prev=>prev.some(x=>String(x.id)===String(data[0].id))?prev:[...prev,data[0]]);}catch{}}}/>)}
+ {!isDemoTenantId(settings?.tenant_id)&&cashierTotal>0&&(<GrowChargePanel onWaiting={setGrowWaiting} amount={cashierTotal} description={cashierItems.map(i=>i.name).join(", ")} client={cashierClient} appointmentId={cashierAppt?.id||null} loyalty={loyaltyRewardLive?{reward:loyaltyCfg.reward,stampsUsed:loyaltyApplied.marker?.loyalty_every??loyaltyCfg.every}:null} membership={membershipAdj?{membershipId:membershipAdj.membershipId,service:membershipAdj.service}:null} pc={pc} pcTint={pcTint} toast={toast} onPaid={async(receiptId)=>{await applyCashierAdjustments(String(receiptId),{depositUsed:growDepositUsed,creditUsed:growCreditUsed,appt:cashierAppt,client:cashierClient,pkg:drawFromPackage&&cashierPackage?cashierPackage:null,membership:membershipAdj,loyalty:loyaltyRewardLive,loyaltyMarked:false,loyaltyEvery:loyaltyRewardLive?loyaltyApplied.marker?.loyalty_every:null});try{const {data}=await supabase.from("receipts").select("*").eq("id",receiptId);if(data&&data[0])setReceipts(prev=>prev.some(x=>String(x.id)===String(data[0].id))?prev:[...prev,data[0]]);}catch{}}}/>)}
  <div style={{padding:"12px 14px",background:pcTint,borderRadius:"var(--r-md)",marginBottom:14}}>
  <div style={{display:"flex",justifyContent:"space-between",alignItems:"center"}}>
  <span style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",fontWeight:600}}>{tr("סה״כ לתשלום")}</span>
@@ -12547,9 +12550,10 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
  {Number(cashierTip)>0&&<div style={{display:"flex",justifyContent:"space-between",alignItems:"center",marginTop:4}}><span style={{fontSize:"var(--t-sm)",color:"var(--ink-3)"}}>{tr("+ טיפ")}</span><span style={{fontSize:"var(--t-md)",fontWeight:700,color:"var(--ink-2)"}}>₪{Number(cashierTip).toLocaleString()}</span></div>}
  </div>
+ {growWaiting&&<p id="cashier-grow-waiting" data-testid="cashier-grow-waiting" role="status" style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",lineHeight:1.5,margin:"0 0 8px"}}>{tr("דף התשלום של Grow מחכה ללקוחה. כשהיא משלמת, התשלום נרשם לבד, ולכן \"רשמי תשלום\" כבוי עד אז, כדי שלא יירשם פעמיים.")}</p>}
  <div style={{display:"flex",gap:6}}>
  <button onClick={()=>setShowCashier(false)} className="primary-btn" style={{flex:1,padding:"12px 0",border:"1px solid var(--line)",background:"var(--surface)",fontSize:"var(--t-sm)",color:"var(--ink-2)"}}>{tr("ביטול")}</button>
- <button onClick={handleSaveReceipt} disabled={isBusy("saveReceipt")} className="primary-btn" style={{flex:2,padding:"12px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-md)"}}>{isBusy("saveReceipt")?<Spinner inline label={tr("שומרת")}/>:tr("רשמי תשלום")}</button>
+ <button data-testid="cashier-save" onClick={handleSaveReceipt} disabled={isBusy("saveReceipt")||growWaiting} aria-describedby={growWaiting?"cashier-grow-waiting":undefined} className="primary-btn" style={{flex:2,padding:"12px 0",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-md)",opacity:growWaiting?0.5:1,cursor:growWaiting?"not-allowed":"pointer"}}>{isBusy("saveReceipt")?<Spinner inline label={tr("שומרת")}/>:tr("רשמי תשלום")}</button>
  </div>
  </Sheet>
       )}

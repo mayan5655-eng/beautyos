@@ -32,7 +32,9 @@ const money = (n) => `₪${Math.round(Number(n) || 0).toLocaleString('he-IL')}`;
 // server consumes the reward when the link is paid (lib/grow/service.ts); onPaid is no longer what keeps the reward from being reused.
 // membership: { membershipId, service } when a client membership credit took a treatment off this amount (app/MembershipTill.jsx). It
 // travels WITH the charge: the server holds the credit while the link is payable and uses it when Grow says paid, however late.
-export default function GrowChargePanel({ amount, description, client, appointmentId, loyalty = null, membership = null, pc, pcTint, toast, onPaid }) {
+// onWaiting(true|false): while a link waits for the client (owner decision 11, 2026-12-15) the till's "רשמי תשלום" is off, so the
+// same treatment is never recorded twice. Back to false when the payment arrives, after ~4 minutes with no answer, or on close.
+export default function GrowChargePanel({ amount, description, client, appointmentId, loyalty = null, membership = null, pc, pcTint, toast, onPaid, onWaiting }) {
   const [ready, setReady] = useState(false);
   const [mock, setMock] = useState(false);
   const [qr, setQr] = useState('');
@@ -51,6 +53,10 @@ export default function GrowChargePanel({ amount, description, client, appointme
     }).catch(() => {});
     return () => { alive = false; if (timer.current) clearInterval(timer.current); };
   }, []);
+
+  const waiting = state === 'waiting' && !!link;
+  useEffect(() => { onWaiting?.(waiting); }, [waiting]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => () => onWaiting?.(false), []); // eslint-disable-line react-hooks/exhaustive-deps
 
   if (!ready) return null;
 

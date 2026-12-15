@@ -239,4 +239,20 @@ ok('10. the payment form reads top to bottom: client, treatments, credits, metho
   assert.match(s, /aria-expanded=\{cashierExtrasOpen\}/, 'extras stay collapsed behind one line');
 });
 
+// ── 11. "רשמי תשלום" is off while a Grow link waits, and says why ──
+ok('11. the Grow panel reports a waiting link; the till turns the save off and shows the reason', () => {
+  const panel = readFileSync('app/GrowChargePanel.jsx', 'utf8');
+  assert.match(panel, /onPaid, onWaiting \}\)/);
+  assert.match(panel, /const waiting = state === 'waiting' && !!link;/, 'only while waiting: after ~4 minutes with no answer (stale) she can record again');
+  assert.match(panel, /useEffect\(\(\) => \{ onWaiting\?\.\(waiting\); \}, \[waiting\]\);/);
+  assert.match(panel, /useEffect\(\(\) => \(\) => onWaiting\?\.\(false\), \[\]\);/, 'closing the panel never leaves the till locked');
+  assert.ok(panel.indexOf('onWaiting?.(waiting)') < panel.indexOf('if (!ready) return null;'), 'hooks before the early return');
+  const s = cashierSheet();
+  assert.match(s, /<GrowChargePanel onWaiting=\{setGrowWaiting\} /);
+  assert.match(s, /data-testid="cashier-save" onClick=\{handleSaveReceipt\} disabled=\{isBusy\("saveReceipt"\)\|\|growWaiting\}/);
+  assert.match(s, /\{growWaiting&&<p id="cashier-grow-waiting" data-testid="cashier-grow-waiting" role="status"[^>]*>דף התשלום של Grow מחכה ללקוחה\./);
+  assert.match(app, /const handleSaveReceipt = async \(\) => \{\s+if \(guardWrite\(\)\) return;\s+if \(growWaiting\) return;/);
+  assert.match(app, /setCashierExtrasOpen\(false\);setGrowWaiting\(false\);/, 'a fresh till starts unlocked');
+});
+
 console.log(`test-owner-decisions-1215: ${n} passed`);
