@@ -22,6 +22,8 @@ import { checkIpLimit, checkTenantLimit } from '@/lib/rateLimit';
 import { isDemoTenantId } from '@/lib/demoTenants';
 import { sendWhatsApp } from '@/lib/whatsapp.js';
 import { hebrewDate } from '@/lib/messages.js';
+import { langOfSettings } from '@/lib/i18n/core';
+import { dateFor } from '@/lib/clientMessages';
 import { APP_URL } from '@/lib/appUrl';
 
 type Row = Record<string, any>; // eslint-disable-line @typescript-eslint/no-explicit-any
@@ -119,7 +121,8 @@ export async function POST(request: Request) {
     if (formGates.size === 0) return NextResponse.json({ success: true, queued: 0 });
     const today = wallClockNow().date;
     const appts = (await gatedAppointments(db, c.tenantId, formGates, today, addDays(today, 3))).slice(0, 40);
-    const { data: st } = await db.from('settings').select('business_name').eq('tenant_id', c.tenantId).maybeSingle();
+    const { data: st } = await db.from('settings').select('business_name, branding').eq('tenant_id', c.tenantId).maybeSingle();
+    const lang = langOfSettings(st);
     let queued = 0;
     for (const a of appts) {
       const gate = formGates.get(String(a.service).trim());
@@ -131,7 +134,7 @@ export async function POST(request: Request) {
         const { data: cl } = await db.from('clients').select('phone').eq('tenant_id', c.tenantId).eq('id', a.client_id).maybeSingle();
         phone = cl?.phone || '';
       }
-      const r = await queueIntakeMessage({ db, send: sendWhatsApp, tenantId: c.tenantId, phone, name: a.name, businessName: st?.business_name || '', service: a.service, when: `ב${hebrewDate(a.date)}`, formId: f.formId, baseUrl: APP_URL });
+      const r = await queueIntakeMessage({ db, send: sendWhatsApp, tenantId: c.tenantId, phone, name: a.name, businessName: st?.business_name || '', service: a.service, when: lang === 'he' ? `ב${hebrewDate(a.date)}` : dateFor(a.date, lang), formId: f.formId, baseUrl: APP_URL, lang });
       if (r === 'queued') queued++;
     }
     return NextResponse.json({ success: true, queued });

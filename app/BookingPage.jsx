@@ -883,7 +883,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
   // The sticky bar exists whenever there is something to tap: WhatsApp if she has a
   // number, otherwise the online flow (which needs a bookable service and day).
   const barShown = !!wa || canBook;
-  const waHref = wa ? "https://wa.me/" + wa + "?text=" + encodeURIComponent("היי, אשמח לקבוע תור") : "";
+  const waHref = wa ? "https://wa.me/" + wa + "?text=" + encodeURIComponent(tr("היי, אשמח לקבוע תור")) : "";
   // Public-page copy: hers when set, otherwise a default that claims nothing
   // - and, since business_fields shipped, a default that names the right
   // body part. brand.fields is real (lib/branding.js's resolveBranding sets

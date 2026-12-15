@@ -5,9 +5,9 @@
 // (lib/bookingSource.ts). A friend who books through it is recorded as referred by her (app/api/book-appointment). The reward,
 // if any, is the cosmetician's own decision: this only tells her who to thank.
 import { useMemo } from 'react';
-import { withSource, sourceLabel, referralMessageHe, referralCounts } from '@/lib/bookingSource';
+import { withSource, sourceLabel, referralMessage, referralCounts } from '@/lib/bookingSource';
 import { toWhatsAppNumber } from '@/lib/phone';
-import { tr } from "@/lib/i18n/tr";
+import { tr, getActiveLang } from "@/lib/i18n/tr";
 
 export default function ClientReferral({ client, clients, publicUrl, businessName, pc, pcTint, toast }) {
   const counts = useMemo(() => referralCounts(clients || []), [clients]);
@@ -16,7 +16,7 @@ export default function ClientReferral({ client, clients, publicUrl, businessNam
   const referrer = client.referred_by ? (clients || []).find((x) => String(x.id) === String(client.referred_by)) : null;
   const came = referrer ? `הגיעה בהמלצת ${referrer.name}` : client.source ? `הגיעה דרך ${sourceLabel(client.source)}` : '';
   const link = publicUrl ? withSource(publicUrl, 'referral', String(client.id)) : '';
-  const message = link ? referralMessageHe({ clientName: client.name, businessName, link }) : '';
+  const message = link ? referralMessage({ clientName: client.name, businessName, link, lang: getActiveLang() }) : '';
   const wa = client.phone && message ? (() => { const n = toWhatsAppNumber(client.phone); return n ? `https://wa.me/${n}?text=${encodeURIComponent(message)}` : null; })() : null;
 
   const copy = async () => {

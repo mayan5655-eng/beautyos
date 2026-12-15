@@ -68,6 +68,8 @@ import { intakePublicAnswer } from "../../../lib/intakeCopy";
 import { ensureIntakeForm, queueIntakeMessage } from "../../../lib/intakeQueue.js";
 import { sendWhatsApp } from "../../../lib/whatsapp.js";
 import { hebrewDate } from "../../../lib/messages.js";
+import { langOfSettings } from "../../../lib/i18n/core.ts";
+import { dateFor as cmDateFor } from "../../../lib/clientMessages.ts";
 // The team calendar (NEXT_PUBLIC_TEAM_CALENDAR): who the booking is with, per staff member. Off, or fewer than two active staff, or
 // the migration not run = none of it runs and this route is exactly the single-practitioner route it was.
 import { teamCalendarEnabled } from "../../../lib/teamFlag";
@@ -713,9 +715,10 @@ export async function POST(request) {
         const f = await ensureIntakeForm({ db: supabase, tenantId: activeTenantId, clientId, clientName: name, formType: intake.formType });
         if (f.state === "pending" && !heldForDeposit) {
           const formId = f.formId;
+          const intakeLang = langOfSettings(settingsRow);
           after(() => queueIntakeMessage({
             db: supabase, send: sendWhatsApp, tenantId: activeTenantId, phone: phoneCheck.e164, name, businessName: settingsRow?.business_name || "",
-            service, when: `ב${hebrewDate(date)}`, formId, baseUrl: APP_URL,
+            service, when: intakeLang === "he" ? `ב${hebrewDate(date)}` : cmDateFor(date, intakeLang), formId, baseUrl: APP_URL, lang: intakeLang,
           }).then(() => undefined));
         }
       } catch (intakeErr) {

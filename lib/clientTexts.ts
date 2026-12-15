@@ -1,7 +1,7 @@
 // lib/clientTexts.ts
 //
 // Short texts that go TO A CLIENT and were Hebrew whatever the business chose: the payment confirmation, the wa.me payment
-// and deposit links, the skin report, the booking page's WhatsApp opener. In the business's language
+// and deposit links, the skin report. In the business's language
 // (settings.branding.language), the same rule as lib/clientMessages.ts: for 'he' every builder returns EXACTLY the text it
 // replaced (test-client-lang-rest.ts pins each one), Arabic addresses the client in the feminine like the Hebrew and keeps
 // Western digits, English is neutral.
@@ -158,3 +158,47 @@ export function paymentDescriptionFor(description: unknown, lang: Lang | null | 
   if ((m = flat.match(/^שובר מתנה(.*)$/))) return w('قسيمة هدية', 'Gift voucher') + tail(m[1]);
   return d;
 }
+
+// ── The skin report (app/api/skin-scan/send) ──────────────────────────────
+
+export type SkinReport = {
+  score?: unknown; skin_type?: unknown; summary?: unknown; concerns?: unknown[]; routine_morning?: unknown[]; routine_evening?: unknown[];
+  clinical_treatment?: unknown; matched_service?: unknown;
+};
+
+/** The client's report on WhatsApp. The labels follow the business's language; the report's own words are the model's. */
+export function skinReportMessage(report: SkinReport, businessName: string, lang: Lang = 'he'): string {
+  const L = pick({
+    he: 'דוח העור שלך|מ-|ציון העור:|סוג עור:|מה שזיהינו:|שגרת בוקר:|שגרת ערב:|הטיפול המומלץ:|אצלנו:|הערכה קוסמטית כללית בלבד, אינה תחליף לייעוץ מקצועי.',
+    ar: 'تقرير بشرتك|من |تقييم البشرة:|نوع البشرة:|ما لاحظناه:|روتين الصباح:|روتين المساء:|العلاج الموصى به:|عندنا:|تقييم تجميلي عام فقط، ولا يغني عن استشارة مختصة.',
+    en: 'Your skin report|from |Skin score:|Skin type:|What we noticed:|Morning routine:|Evening routine:|Recommended treatment:|with us:|A general cosmetic assessment only, not a substitute for professional advice.',
+  }, lang).split('|');
+  const [title, from, score, type, noticed, morning, evening, treatment, withUs, disclaimer] = L;
+  const lines: string[] = [];
+  lines.push(`✨ *${title}* ✨`);
+  if (businessName) lines.push(`${from}${businessName}`);
+  lines.push('');
+  lines.push(`💯 *${score}* ${report.score}/100`);
+  lines.push(`🧴 *${type}* ${report.skin_type}`);
+  if (report.summary) { lines.push(''); lines.push(`💗 ${report.summary}`); }
+
+  if (report.concerns?.length) {
+    lines.push(''); lines.push(`🔍 *${noticed}*`);
+    report.concerns.forEach((c) => lines.push(`• ${c}`));
+  }
+  if (report.routine_morning?.length) {
+    lines.push(''); lines.push(`☀️ *${morning}*`);
+    report.routine_morning.forEach((t, i) => lines.push(`${i + 1}. ${t}`));
+  }
+  if (report.routine_evening?.length) {
+    lines.push(''); lines.push(`🌙 *${evening}*`);
+    report.routine_evening.forEach((t, i) => lines.push(`${i + 1}. ${t}`));
+  }
+  if (report.clinical_treatment) {
+    lines.push(''); lines.push(`💉 *${treatment}* ${report.clinical_treatment}`);
+    if (report.matched_service) lines.push(`   (${withUs} ${report.matched_service})`);
+  }
+  lines.push(''); lines.push(`⚠️ ${disclaimer}`);
+  return lines.join('\n');
+}
+

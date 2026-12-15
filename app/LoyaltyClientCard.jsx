@@ -9,7 +9,7 @@
 import { useState } from 'react';
 import { messageMoment, loyaltyMessage } from '@/lib/loyalty';
 import { waLink } from '@/lib/phone';
-import { tr, uiDir } from "@/lib/i18n/tr";
+import { tr, uiDir, getActiveLang } from "@/lib/i18n/tr";
 
 const dateHe = (ms) => { try { return new Date(ms).toLocaleDateString('he-IL'); } catch { return ''; } };
 
@@ -18,7 +18,7 @@ export default function LoyaltyClientCard({ state, client, businessName, pc, pcT
   const [reason, setReason] = useState('');
   if (!state || !state.enabled) return null;
   const moment = messageMoment(state);
-  const wa = moment && client?.phone ? waLink(client.phone, loyaltyMessage(state, { clientName: client.name, businessName })) : null;
+  const wa = moment && client?.phone ? waLink(client.phone, loyaltyMessage(state, { clientName: client.name, businessName, lang: getActiveLang() })) : null;
   const line = state.ready ? `מגיעה לה מתנה: ${state.reward}` : state.remaining === 1 ? 'עוד ביקור אחד למתנה' : `עוד ${state.remaining} ביקורים למתנה`;
   const adjust = async (delta) => {
     if (!reason.trim()) return;

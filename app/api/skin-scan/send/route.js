@@ -13,41 +13,15 @@ import { upsertScanLead } from "../../../../lib/leads";
 import { checkIpLimit, checkTenantLimit } from "../../../../lib/rateLimit";
 import { verifyScanReport } from "../../../../lib/scanToken";
 import { checkSendPayload, INVALID_LINK_HE } from "../../../../lib/skinScanGuard";
+import { skinReportMessage } from "../../../../lib/clientTexts.ts";
+import { langOfSettings } from "../../../../lib/i18n/core.ts";
 
 const supabase = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_URL,
   process.env.SUPABASE_SERVICE_ROLE_KEY
 );
 
-// Build the client's nicely formatted report message
-function buildClientMessage(report, businessName) {
-  const lines = [];
-  lines.push(`✨ *דוח העור שלך* ✨`);
-  if (businessName) lines.push(`מ-${businessName}`);
-  lines.push("");
-  lines.push(`💯 *ציון העור:* ${report.score}/100`);
-  lines.push(`🧴 *סוג עור:* ${report.skin_type}`);
-  if (report.summary) { lines.push(""); lines.push(`💗 ${report.summary}`); }
-
-  if (report.concerns?.length) {
-    lines.push(""); lines.push(`🔍 *מה שזיהינו:*`);
-    report.concerns.forEach((c) => lines.push(`• ${c}`));
-  }
-  if (report.routine_morning?.length) {
-    lines.push(""); lines.push(`☀️ *שגרת בוקר:*`);
-    report.routine_morning.forEach((t, i) => lines.push(`${i + 1}. ${t}`));
-  }
-  if (report.routine_evening?.length) {
-    lines.push(""); lines.push(`🌙 *שגרת ערב:*`);
-    report.routine_evening.forEach((t, i) => lines.push(`${i + 1}. ${t}`));
-  }
-  if (report.clinical_treatment) {
-    lines.push(""); lines.push(`💉 *הטיפול המומלץ:* ${report.clinical_treatment}`);
-    if (report.matched_service) lines.push(`   (אצלנו: ${report.matched_service})`);
-  }
-  lines.push(""); lines.push(`⚠️ הערכה קוסמטית כללית בלבד, אינה תחליף לייעוץ מקצועי.`);
-  return lines.join("\n");
-}
+// The client's report message is lib/clientTexts.ts skinReportMessage, in the business's language.
 
 // Build the owner's lead-notification message
 function buildOwnerMessage(report, clientName, clientPhone, queued = false, sent = true) {
@@ -110,7 +84,7 @@ export async function POST(request) {
     // automations.owner_alert_whatsapp).
     const { data: settingsRows } = await supabase
       .from("settings")
-      .select("business_name, business_phone, automations")
+      .select("business_name, business_phone, automations, branding")
       .eq("tenant_id", tenantId)
       .limit(1);
     const settingsRow = settingsRows && settingsRows.length > 0 ? settingsRows[0] : null;
@@ -123,7 +97,7 @@ export async function POST(request) {
     //    asked for this and is waiting for it - so it sends automatically
     //    once the admin toggle is on, and falls back to the owner's manual
     //    queue (not lost) if the central number can't deliver it right now.
-    const clientMsg = buildClientMessage(report, businessName);
+    const clientMsg = skinReportMessage(report, businessName, langOfSettings(settingsRow));
     const clientResult = await sendWhatsApp(clientPhone, clientMsg, {
       name: clientName || "לקוחה",
       type: "skin_report",

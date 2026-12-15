@@ -7816,7 +7816,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
     }
     const base = (typeof window !== "undefined" && window.location.origin) || APP_URL;
     const url = withSource(mySlug ? `${base}/${encodeURIComponent(mySlug)}` : `${base}/book?t=${t}`, "whatsapp");
-    const w = window.open(`https://wa.me/?text=${encodeURIComponent(firstLinkMessage(url, settings?.business_name))}`, "_blank", "noopener,noreferrer");
+    const w = window.open(`https://wa.me/?text=${encodeURIComponent(firstLinkMessage(url, settings?.business_name, getActiveLang()))}`, "_blank", "noopener,noreferrer");
     // noopener makes window.open return null even when it worked, so a null is not proof of a block: the tick is kept either way,
     // because the button only ever opens her own WhatsApp and she decides whether to send.
     void w;
@@ -12625,7 +12625,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                 if(!ls) return null;
                 const cl=clients.find(c=>String(c.id)===String(showReceipt.client_id));
                 const moment=messageMoment(ls);
-                const wa=moment&&cl?.phone?waMsgLink(cl.phone,loyaltyMessage(ls,{clientName:cl.name,businessName:settings.business_name})):null;
+                const wa=moment&&cl?.phone?waMsgLink(cl.phone,loyaltyMessage(ls,{clientName:cl.name,businessName:settings.business_name,lang:getActiveLang()})):null;
                 return(
  <div data-testid="loyalty-after-save" style={{margin:"0 24px 14px",padding:"12px 14px",borderRadius:"var(--r-md)",background:ls.ready?"var(--k-petal)":pcTint,border:`1px solid ${ls.ready?"var(--k-pink)":"var(--line-2)"}`}}>
  <div style={{display:"flex",gap:3,marginBottom:8}} aria-hidden>{Array.from({length:ls.every},(_,i)=><span key={i} style={{flex:1,height:8,borderRadius:4,background:i<ls.filled?pc:"var(--surface)",border:`1px solid ${pc}`}}/>)}</div>

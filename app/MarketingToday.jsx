@@ -17,7 +17,7 @@ import { suggestPosts } from "@/lib/design/suggestions";
 import { holidayTemplates } from "@/lib/design/holidayTemplates";
 import { businessFieldsOf } from "@/lib/businessFields";
 import { reviewTargets, reviewMessage, todaysPost } from "@/lib/marketingToday";
-import { tr, trv } from "@/lib/i18n/tr";
+import { tr, trv, getActiveLang } from "@/lib/i18n/tr";
 
 const row = { display: "flex", alignItems: "center", gap: 10, padding: "11px 0", borderTop: "1px solid var(--line)" };
 const label = { flex: 1, minWidth: 0, fontSize: 14, color: "var(--ink)", lineHeight: 1.5 };
@@ -130,7 +130,7 @@ export default function MarketingToday({ settings, appointments, clients, servic
                 </p>
               )}
               {!linksBusy && links !== null && (showAll ? targets : targets.slice(0, REVIEWS_FIRST)).map((t) => {
-                const href = waLink(t.phone, reviewMessage({ name: t.name, businessName, link: links[t.appointmentId] || null, googleUrl }));
+                const href = waLink(t.phone, reviewMessage({ name: t.name, businessName, link: links[t.appointmentId] || null, googleUrl, lang: getActiveLang() }));
                 return (
                   <div key={t.clientId} style={{ display: "flex", alignItems: "center", gap: 8, padding: "6px 0" }}>
                     <span style={{ flex: 1, minWidth: 0, fontSize: 14, color: "var(--ink)", overflowWrap: "anywhere" }}>{t.name || tr("לקוחה")}</span>
