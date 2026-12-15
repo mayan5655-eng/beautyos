@@ -89,4 +89,21 @@ ok('3. every account banner reports to the one slot and steps aside when blocked
   assert.match(src('app/BillingNotices.jsx'), /onWant\?\.\('billing', wantsCard\); onWant\?\.\('trialLine', wantsLine\);/);
 });
 
+// ── 4. Appointment edit sheet: one main action + "עוד פעולות" ──
+ok('4. the edit sheet shows one main action; the rest sit under "עוד פעולות"; nothing under Save', () => {
+  const i = app.indexOf('data-testid="appt-edit-actions"');
+  const top = app.slice(i, app.indexOf('data-testid="appt-more-actions"', i));
+  const more = app.slice(app.indexOf('data-testid="appt-more-actions"', i), app.indexOf('{editingAppointmentId&&<HoldBadge', i));
+  assert.match(top, /data-testid="appt-more" aria-expanded=\{moreOpen\} onClick=\{\(\)=>setApptMoreFor\(moreOpen\?null:cur\.id\)\}/);
+  for (const s of ['sendReminderToClient(cur)', 'setSelectedClient(cl)', 'handleDelete(cur)', 'handleStartTreatment(cur)', 'markNoShow(cur)']) {
+    assert.ok(!top.includes(s), `${s} not up front`);
+    assert.ok(more.includes(s), `${s} under more`);
+  }
+  assert.ok(top.includes('handleFinishTreatment(cur)') && top.includes('handleOpenCashier(cur)'), 'the main action');
+  assert.ok(more.includes('handleOpenCashier(cur)'), 'payment stays reachable while the timer runs');
+  const sheetEnd = app.indexOf('</Sheet>', app.indexOf('<button onClick={handleSave}'));
+  const underSave = app.slice(app.indexOf('<button onClick={handleSave}'), sheetEnd);
+  assert.doesNotMatch(underSave, /handleStartTreatment|markNoShow/);
+});
+
 console.log(`test-owner-decisions-1215: ${n} passed`);

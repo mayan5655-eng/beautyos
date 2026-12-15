@@ -17,9 +17,9 @@ ok('calendar card: payment is the main action; the timer is in "עוד" unless i
   assert.match(card, /\{canTime&&!running&&<button onClick=\{stop\(\(\)=>handleStartTreatment\(appt\)\)\} style=\{ghost\}>התחלתי<\/button>\}/);
 });
 
-ok('edit sheet: a running timer is the main button; "▶ התחלתי" is quiet at the bottom', () => {
+ok('edit sheet: a running timer is the main button; "התחלתי" is under "עוד פעולות" (owner decision 4, 2026-12-15)', () => {
   assert.match(app, /curLive&&cur\.actual_start_at&&!cur\.actual_end_at&&<button type="button" onClick=\{\(\)=>handleFinishTreatment\(cur\)\}/);
-  assert.match(app, /cur\.actual_end_at\|\|cur\.actual_start_at\) return null;/);
+  assert.match(app, /const canStart=curLive&&!\(cur\.date>today\)&&!\(cur\.actual_end_at\|\|cur\.actual_start_at\);/);
 });
 
 ok('floating microphone: hidden unless automations.feature_flags.voice_booking is true; no developer text', () => {

@@ -1064,6 +1064,8 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   const [formAnswersFor,    setFormAnswersFor]     = useState(null); // "צפייה בתשובות": the signed form whose answers are open (app/FormAnswersSheet)
   // Client card: the less frequent actions sit behind "עוד פעולות" (2026-12-03 UX pass), open for one client at a time.
   const [clientMoreFor,     setClientMoreFor]      = useState(null);
+  // The appointment edit sheet's "עוד פעולות" (owner decision 4, 2026-12-15): open for this appointment id, like clientMoreFor.
+  const [apptMoreFor,       setApptMoreFor]        = useState(null);
   const [clientPageFor,     setClientPageFor]      = useState(null); // "שליחת הדף שלה": the client whose personal results page is being prepared
   const [showPackageModal,  setShowPackageModal]   = useState(false);
   const [showWaitlistModal, setShowWaitlistModal]  = useState(false);
@@ -11880,16 +11882,32 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
    const curLive=cur.confirmation_status!=="cancelled"&&cur.confirmation_status!==NO_SHOW;
    const paidRcpt=receiptForAppt(cur);
    const b={display:"inline-flex",alignItems:"center",justifyContent:"center",minHeight:44,padding:"0 12px",borderRadius:"var(--r-full)",border:"1px solid var(--line-2)",background:"var(--surface)",color:"var(--ink)",fontSize:"var(--t-sm)",fontWeight:700,cursor:"pointer",fontFamily:"inherit",whiteSpace:"nowrap"};
+   const running=curLive&&!!cur.actual_start_at&&!cur.actual_end_at;
+   const moreOpen=apptMoreFor===cur.id;
+   // "התחלתי": edit mode, past or today, not started and not ended (it sat under Save until decision 4).
+   const canStart=curLive&&!(cur.date>today)&&!(cur.actual_end_at||cur.actual_start_at);
    return (
  <div data-testid="appt-edit-actions" style={{display:"flex",gap:6,flexWrap:"wrap",marginBottom:4}}>
-   {/* A running timer takes the main slot ("סיימתי"); otherwise payment does. "התחלתי" sits quietly at the bottom. */}
-   {curLive&&cur.actual_start_at&&!cur.actual_end_at&&<button type="button" onClick={()=>handleFinishTreatment(cur)} style={{...b,background:"var(--pc-tint, var(--surface-2))",borderColor:"var(--pc, var(--line-2))"}}>{tr("סיימתי")}</button>}
-   {paidRcpt
+   {/* ONE main action (owner decision 4, 2026-12-15): a running timer's "סיימתי", else payment ("✓ שולם" once paid). Every other
+       action - including "התחלתי" and "לא הגיעה", which used to sit under Save - is one tap away under "עוד פעולות", like the
+       client card (data-testid client-more). Same handlers as the agenda card. */}
+   {curLive&&cur.actual_start_at&&!cur.actual_end_at&&<button type="button" onClick={()=>handleFinishTreatment(cur)} style={{...b,flex:1,background:"var(--pc-tint, var(--surface-2))",borderColor:"var(--pc, var(--line-2))"}}>{tr("סיימתי")}</button>}
+   {!running&&(paidRcpt
+     ?<button type="button" onClick={()=>{closeApptModal();setShowReceipt(paidRcpt);}} style={{...b,flex:1,color:"var(--success)",borderColor:"var(--success)"}}>{tr("✓ שולם")}</button>
+     :curLive&&<button type="button" onClick={()=>{closeApptModal();handleOpenCashier(cur);}} style={{...b,flex:1,background:"var(--pc-tint, var(--surface-2))",borderColor:"var(--pc, var(--line-2))"}}>{tr("₪ לתשלום")}</button>)}
+   <button type="button" data-testid="appt-more" aria-expanded={moreOpen} onClick={()=>setApptMoreFor(moreOpen?null:cur.id)} style={{...b,flex:1,color:"var(--ink-2)"}}>{moreOpen?tr("פחות פעולות"):tr("עוד פעולות")} <span aria-hidden style={{display:"inline-block",marginInlineStart:4,transform:moreOpen?"rotate(180deg)":"none"}}>▾</span></button>
+   {moreOpen&&(
+ <div data-testid="appt-more-actions" style={{display:"flex",gap:6,flexWrap:"wrap",width:"100%"}}>
+   {running&&(paidRcpt
      ?<button type="button" onClick={()=>{closeApptModal();setShowReceipt(paidRcpt);}} style={{...b,color:"var(--success)",borderColor:"var(--success)"}}>{tr("✓ שולם")}</button>
-     :curLive&&<button type="button" onClick={()=>{closeApptModal();handleOpenCashier(cur);}} style={(cur.actual_start_at&&!cur.actual_end_at)?b:{...b,background:"var(--pc-tint, var(--surface-2))",borderColor:"var(--pc, var(--line-2))"}}>{tr("₪ לתשלום")}</button>}
+     :<button type="button" onClick={()=>{closeApptModal();handleOpenCashier(cur);}} style={b}>{tr("₪ לתשלום")}</button>)}
    {curLive&&(cl?.phone||cur.client_phone)&&<button type="button" onClick={()=>{closeApptModal();sendReminderToClient(cur);}} disabled={isBusy("sendReminder")} style={b}>{tr("תזכורת")}</button>}
    {cl&&<button type="button" onClick={()=>{closeApptModal();setSelectedClient(cl);setClientTab("info");}} style={b}>{tr("כרטיס לקוחה")}</button>}
+   {canStart&&<button type="button" onClick={()=>handleStartTreatment(cur)} style={b}>{tr("התחלתי")}</button>}
+   {canMarkNoShow(cur,today)&&<button type="button" onClick={()=>{closeApptModal();markNoShow(cur);}} style={{...b,color:"var(--danger)"}}>{tr("הלקוחה לא הגיעה")}</button>}
    {cur.confirmation_status!=="cancelled"&&<button type="button" onClick={()=>{closeApptModal();handleDelete(cur);}} style={{...b,color:"var(--danger)"}}>{tr("ביטול התור")}</button>}
+ </div>
+   )}
  </div>
    );
  })()}
@@ -12062,21 +12080,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <button onClick={closeApptModal} className="primary-btn" style={{flex:1,padding:"11px 0",border:"1px solid var(--line-2)",background:"var(--surface)",fontSize:"var(--t-sm)",color:"var(--ink-2)"}}>{tr("סגירה")}</button>
  <button onClick={handleSave} disabled={isBusy("saveAppt")||!apptDayHours||apptSelectedTaken} className="primary-btn" style={{flex:2,padding:"11px 0",background:apptSelectedTaken?"var(--danger)":pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)",boxShadow:"var(--shadow-accent)",opacity:(apptDayHours&&!apptSelectedTaken)?1:0.6,cursor:(apptDayHours&&!apptSelectedTaken)?undefined:"not-allowed"}}>{isBusy("saveAppt")?<Spinner inline label={tr("שומרת")}/>:!apptDayHours?tr("סגור ביום זה"):apptSelectedTaken?tr("השעה תפוסה"):editingAppointmentId?tr("עדכון"):(apptRepeat.on&&apptRepeat.count>1)?tr("קביעת {0} תורים ✓", [apptRepeat.count]):tr("שמירה")}</button>
  </div>
-              {/* Edit mode, past or today: the same real start/finish the
-                  agenda card offers, for the appointment she has open here. */}
-              {editingAppointmentId&&(()=>{
-                const cur=appointments.find(a=>a.id===editingAppointmentId);
-                if(!cur||isPersonal(cur)||cur.confirmation_status==="cancelled"||cur.confirmation_status===NO_SHOW||cur.date>today||cur.actual_end_at||cur.actual_start_at) return null;
-                return (
- <button onClick={()=>handleStartTreatment(cur)} style={{width:"100%",marginTop:8,background:"none",border:"1px solid var(--line-2)",borderRadius:"var(--r-sm)",color:"var(--ink-2)",fontSize:"var(--t-sm)",fontWeight:700,cursor:"pointer",fontFamily:"inherit",minHeight:40}}>{tr("התחלתי")}</button>
-                );
-              })()}
-              {/* Edit mode, past or today: mark the client as not having come.
-                  The same action the agenda card offers, for the appointment
-                  she has open in front of her. */}
-              {editingAppointmentId&&(()=>{const cur=appointments.find(a=>a.id===editingAppointmentId);return cur&&canMarkNoShow(cur,today)?(
- <button onClick={()=>{closeApptModal();markNoShow(cur);}} style={{width:"100%",marginTop:8,background:"none",border:"1px solid var(--line-2)",borderRadius:"var(--r-sm)",color:"var(--danger)",fontSize:"var(--t-sm)",fontWeight:700,cursor:"pointer",fontFamily:"inherit",minHeight:40}}>{tr("הלקוחה לא הגיעה")}</button>
-              ):null;})()}
+              {/* Nothing under Save (owner decision 4): "התחלתי" and "הלקוחה לא הגיעה" moved into "עוד פעולות" at the top. */}
  </Sheet>
       )}
 

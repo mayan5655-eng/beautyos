@@ -126,7 +126,7 @@ await ok('2, 3: My Day has a new-appointment pill and rows that open the appoint
 });
 
 await ok('4, 5: the edit sheet has the agenda actions; paid visits say so; the till lists only live visits', () => {
-  const sheet = app.slice(app.indexOf('data-testid="appt-edit-actions"'), app.indexOf('data-testid="appt-edit-actions"') + 1800);
+  const sheet = app.slice(app.indexOf('data-testid="appt-edit-actions"'), app.indexOf('data-testid="appt-edit-actions"') + 5000);
   for (const s of ['handleOpenCashier(cur)', 'sendReminderToClient(cur)', 'setSelectedClient(cl)', 'handleDelete(cur)', '₪ לתשלום', 'תזכורת', 'כרטיס לקוחה', 'ביטול התור']) assert.ok(sheet.includes(s), s);
   assert.match(sheet, /closeApptModal\(\);handleOpenCashier\(cur\);/, 'the sheet closes first');
   assert.match(app, /data-testid="client-drawer-pay"/);
