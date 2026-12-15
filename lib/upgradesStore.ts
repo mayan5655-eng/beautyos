@@ -12,7 +12,7 @@
 //
 // The data comes from /api/billing/upgrades (the server's real counts from ai_usage and billing_addons). The browser never decides what
 // is included or bought; it only shows it.
-import { ADDON_PACKS, addonButtonHe, addonPacksEnabled, annualPlanEnabled, priceHe, ANNUAL_MONTHS_PAID, type AddonPackKey } from './pricing.ts';
+import { ADDON_PACKS, addonButtonHe, addonPacksEnabled, annualPlanEnabled, botAddonEnabled, priceHe, ANNUAL_MONTHS_PAID, type AddonPackKey } from './pricing.ts';
 import { referralsEnabled } from './referral.ts';
 import { KALMEA_TAX_STATUS, type KalmeaTaxStatus } from './kalmeaBusiness.ts';
 import { OPEN_ADDONS_EVENT } from './addonOffer.ts';
@@ -26,8 +26,8 @@ export const NUDGE_AT = 0.8;
 /** Any of the store's switches is on in this build. All off: no entry, no fetch, the app looks exactly as before. */
 export function upgradesFlagsOn(env?: Record<string, string | undefined>): boolean {
   return env
-    ? addonPacksEnabled(env) || annualPlanEnabled(env) || referralsEnabled(env)
-    : addonPacksEnabled() || annualPlanEnabled() || referralsEnabled();
+    ? addonPacksEnabled(env) || annualPlanEnabled(env) || referralsEnabled(env) || botAddonEnabled(env)
+    : addonPacksEnabled() || annualPlanEnabled() || referralsEnabled() || botAddonEnabled();
 }
 
 export type PackUsage = { key: AddonPackKey; used: number | null; cap: number | null; purchased: number; units: number; price: number };
@@ -45,6 +45,8 @@ export type UpgradesData = {
   packs: PackUsage[];
   annual: { ready: boolean; monthly: number; yearly: number; billingPeriod: 'monthly' | 'annual'; pendingPeriod: string | null } | null;
   referrals: boolean;
+  /** The WhatsApp bot add-on (lib/botAccess.ts), only when it can really be bought by her: what its screen shows. */
+  bot?: { offer: true; view: 'offer' | 'active' | 'canceled' | 'lapsed'; price: number } | null;
 };
 
 export type UsageLevel = 'unknown' | 'quiet' | 'near' | 'full';
@@ -85,7 +87,7 @@ export function pageChipHe(k: AddonPackKey, level: UsageLevel): string {
   const n = NOUN[k];
   if (level === 'full') return `נגמרו ${n.def} של החודש. ${addonButtonHe(ADDON_PACKS[k])}`;
   if (level === 'near') return `כמעט נגמרו ${n.def} של החודש. ${addonButtonHe(ADDON_PACKS[k])}`;
-  return `רוצה עוד ${n.plain}? לחצי כאן ✨`;
+  return `רוצה עוד ${n.plain}? לחצי כאן`;
 }
 
 /** The price line Kalmea's own prices carry. Kalmea is an exempt dealer today: the price is final, nothing is added on top. */
@@ -99,7 +101,7 @@ export function confirmChargeHe(price: number, last4: string): string {
 }
 
 export function successHe(k: AddonPackKey, cap: number | null | undefined): string {
-  return cap != null ? `החבילה נוספה 🌸 עכשיו יש לך ${cap} ${NOUN[k].plain} החודש` : 'החבילה נוספה 🌸 אפשר להמשיך ליצור';
+  return cap != null ? `החבילה נוספה. עכשיו יש לך ${cap} ${NOUN[k].plain} החודש` : 'החבילה נוספה. אפשר להמשיך ליצור';
 }
 
 /** What switching to yearly saves her: the months she does not pay. */
@@ -111,7 +113,8 @@ export function annualSavingHe(monthly: number): string {
 export type StoreCard =
   | { kind: 'pack'; key: AddonPackKey; usage: PackUsage }
   | { kind: 'annual'; monthly: number; yearly: number; pending: boolean }
-  | { kind: 'referral' };
+  | { kind: 'referral' }
+  | { kind: 'bot'; view: 'offer' | 'active' | 'canceled' | 'lapsed'; price: number };
 
 /**
  * The cards on the store, in order: packs (most-used first, so the one running out leads), then yearly, then the referral.
@@ -132,6 +135,9 @@ export function storeCards(d: UpgradesData | null | undefined, env?: Record<stri
   if (annualOn && d.billing && d.configured && d.annual && d.annual.ready && d.annual.billingPeriod !== 'annual') {
     out.push({ kind: 'annual', monthly: d.annual.monthly, yearly: d.annual.yearly, pending: d.annual.pendingPeriod === 'annual' });
   }
+  // The bot add-on (149 ₪ a month): its card opens its own screen in Settings (app/BotAddon.jsx), where it is bought and managed.
+  const botOn = env ? botAddonEnabled(env) : botAddonEnabled();
+  if (botOn && d.bot && d.bot.offer) out.push({ kind: 'bot', view: d.bot.view, price: d.bot.price });
   const refOn = env ? referralsEnabled(env) : referralsEnabled();
   if (refOn && d.referrals) out.push({ kind: 'referral' });
   return out;
@@ -200,7 +206,7 @@ export const LOST_ANSWER_HE = 'לא קיבלנו תשובה. בודקות אם �
 /** Her words for an answer. Only 'failed' says she was not charged. */
 export function requestStateHe(a: RequestAnswer | null | undefined): string {
   const st = a?.state;
-  if (st === 'succeeded') return 'החבילה נוספה 🌸';
+  if (st === 'succeeded') return 'החבילה נוספה';
   if (st === 'failed') return 'חברת האשראי לא אישרה את החיוב, ולא חויבת. אפשר לנסות שוב.';
   if (st === 'pending') return 'החיוב עוד בבדיקה מול חברת האשראי. אם הוא עבר, החבילה תתווסף לבד. אין צורך ללחוץ שוב.';
   if (st === 'none') return 'בודקות… עוד לא רואות את החיוב. אפשר ללחוץ שוב בבטחה: אותה בקשה לא תחויב פעמיים.';

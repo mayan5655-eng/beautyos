@@ -1,7 +1,7 @@
 'use client';
 // app/GiftVoucherMarketingCard.jsx
 //
-// Content tab (תוכן / שיווק): "🎁 שוברי מתנה". Gift cards are a revenue driver at Fresha and Vagaro because they are PROMOTED,
+// Content tab (תוכן / שיווק): "שוברי מתנה". Gift cards are a revenue driver at Fresha and Vagaro because they are PROMOTED,
 // before holidays and birthdays. This card gives her what she needs to do that in one minute:
 //   * her voucher shop link (/<slug>/gift), to copy, or to send from her own WhatsApp (wa.me with no number: she picks who);
 //   * a ready Instagram story image in her voucher design (/api/vouchers/image?shop=..&f=story, 1080x1920);
@@ -16,7 +16,7 @@ import { waShareLink } from '@/lib/giftVouchers';
 import VoucherArt from './VoucherArt';
 import { useVouchersReady } from './useVouchersReady';
 import { useDeployFlags } from './useDeployFlags';
-import { tr, trv } from "@/lib/i18n/tr";
+import { tr, trv, getActiveLang } from "@/lib/i18n/tr";
 
 const HOST = storageHostOf(process.env.NEXT_PUBLIC_SUPABASE_URL);
 
@@ -33,6 +33,35 @@ export const VOUCHER_COPY = [
  *  promise paying online (2026-11-08 QA: the card said Grow is not connected while the birthday text said "משלמות אונליין"). */
 export const copyText = (c, online) => (online === false && c.offline ? c.offline : c.text);
 export const fillCopy = (t, name, link) => t.replace(/\{name\}/g, name || 'אצלי').replace(/\{link\}/g, link || '');
+
+// The same ready texts for a business that chose Arabic or English (settings.branding.language; her app runs in it): she posts
+// them to HER clients, so they follow the business's language. Arabic speaks to the reader in the feminine like the Hebrew.
+// Hebrew is VOUCHER_COPY above, untouched.
+export const VOUCHER_COPY_LANG = {
+  ar: {
+    birthday: { text: 'تبحثين عن هدية عيد ميلاد؟ 🎂 قسيمة دلال من {name} هدية يفرح بها الجميع دائمًا. اختاري مبلغًا أو علاجًا، ادفعي أونلاين، وتصل القسيمة عبر واتساب خلال دقيقة:\n{link}',
+      offline: 'تبحثين عن هدية عيد ميلاد؟ 🎂 قسيمة دلال من {name} هدية يفرح بها الجميع دائمًا. اختاري مبلغًا أو علاجًا، واكتبي لي لننسّق:\n{link}' },
+    holiday: { text: 'العيد يقترب ✨ بدل هدية أخرى تبقى على الرف، امنحيها لحظة دلال. قسائم هدايا من {name}، تُرسل عبر واتساب:\n{link}' },
+    mothers: { text: 'للأم التي تفعل كل شيء 💐 قسيمة دلال من {name}، تمامًا ما تستحقه. اشتريها أونلاين وأرسليها لها عبر واتساب:\n{link}',
+      offline: 'للأم التي تفعل كل شيء 💐 قسيمة دلال من {name}، تمامًا ما تستحقه. كل التفاصيل هنا:\n{link}' },
+    friend: { text: 'عندك صديقة تستحق الدلال؟ 🌸 قسيمة هدية من {name}، مع تهنئة شخصية منك:\n{link}' },
+    me: 'عندنا',
+  },
+  en: {
+    birthday: { text: 'Looking for a birthday gift? 🎂 A treat voucher from {name} is a gift everyone is happy to get. Choose an amount or a treatment, pay online, and the voucher arrives on WhatsApp within a minute:\n{link}',
+      offline: 'Looking for a birthday gift? 🎂 A treat voucher from {name} is a gift everyone is happy to get. Choose an amount or a treatment, and message me to arrange it:\n{link}' },
+    holiday: { text: 'The holidays are coming ✨ Instead of another gift that sits on a shelf, give her a moment of pampering. Gift vouchers from {name}, sent on WhatsApp:\n{link}' },
+    mothers: { text: 'For the mum who does it all 💐 A treat voucher from {name}, just what she deserves. Buy it online and send it to her on WhatsApp:\n{link}',
+      offline: 'For the mum who does it all 💐 A treat voucher from {name}, just what she deserves. All the details are here:\n{link}' },
+    friend: { text: 'Do you have a friend who deserves a treat? 🌸 A gift voucher from {name}, with a personal note from you:\n{link}' },
+    me: 'us',
+  },
+};
+/** One VOUCHER_COPY entry in `lang`: Hebrew as it is, Arabic/English texts in place of the Hebrew ones (the label stays for her screen). */
+export const copyFor = (c, lang) => {
+  const t = lang === 'he' ? null : VOUCHER_COPY_LANG[lang]?.[c.key];
+  return t ? { ...c, text: t.text, offline: t.offline } : c;
+};
 
 export default function GiftVoucherMarketingCard(props) {
   const { ready, slug } = useVouchersReady(true);
@@ -55,7 +84,9 @@ export default function GiftVoucherMarketingCard(props) {
 export function GiftVoucherMarketingBody({ settings, pc, pcTint, toast, onSellAtTill, slug, online, origin, growOn = false }) {
   const tenantId = settings?.tenant_id || null;
   const cfg = useMemo(() => voucherConfig(settings, tenantId, HOST), [settings, tenantId]);
-  const name = settings?.business_name || '';
+  // The texts go to her clients, so they follow the business's language (her app runs in it). Hebrew: as before.
+  const lang = getActiveLang();
+  const name = settings?.business_name || (lang === 'he' ? '' : VOUCHER_COPY_LANG[lang]?.me || '');
   const link = slug ? `${origin || ''}/${encodeURIComponent(slug)}/gift` : '';
   const look = voucherLook(cfg.design, settings?.primary_color);
   const copy = async (text, what = 'הועתק') => { try { await navigator.clipboard.writeText(text); toast?.(what); } catch { toast?.('ההעתקה נחסמה, סמני והעתיקי ידנית', 'error'); } };
@@ -65,7 +96,7 @@ export function GiftVoucherMarketingBody({ settings, pc, pcTint, toast, onSellAt
     <div className="glass-card" data-testid="gift-voucher-marketing" style={{ padding: 18, marginBottom: 16 }}>
       <div style={{ display: 'flex', gap: 14, alignItems: 'center' }}>
         <div style={{ flex: 1, minWidth: 0 }}>
-          <h3 className="serif" style={{ fontSize: 'var(--t-xl)', fontWeight: 600, color: 'var(--ink)', margin: 0 }}>{tr("🎁 שוברי מתנה")}</h3>
+          <h3 className="serif" style={{ fontSize: 'var(--t-xl)', fontWeight: 600, color: 'var(--ink)', margin: 0 }}>{tr("שוברי מתנה")}</h3>
           <p style={{ fontSize: 'var(--t-sm)', color: 'var(--ink-2)', lineHeight: 1.6, margin: '4px 0 0' }}>
             {tr("לפני חג או יום הולדת, שובר מתנה הוא המכירה הכי קלה.")} {online === false ? tr("שתפי את הקישור, והקונה תכתוב לך כדי לקנות.") : tr("שתפי את הקישור, והקונה משלמת ושולחת את השובר בעצמה.")}
           </p>
@@ -79,7 +110,7 @@ export function GiftVoucherMarketingBody({ settings, pc, pcTint, toast, onSellAt
           <p dir="ltr" data-testid="gv-shop-link" style={{ margin: '2px 0 8px', fontSize: 'var(--t-sm)', fontWeight: 700, color: 'var(--ink)', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', textAlign: 'right' }}>{link.replace(/^https?:\/\//, '')}</p>
           <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
             <button type="button" style={btn} onClick={() => copy(link, 'הקישור הועתק')}>{tr("העתקה")}</button>
-            <a style={{ ...btn, background: '#0B7A3E', color: '#fff', border: 'none' }} target="_blank" rel="noreferrer" href={waShareLink(fillCopy(copyText(VOUCHER_COPY[3], online), name, link))}>{tr("שליחה בוואטסאפ")}</a>
+            <a style={{ ...btn, background: '#0B7A3E', color: '#fff', border: 'none' }} target="_blank" rel="noreferrer" href={waShareLink(fillCopy(copyText(copyFor(VOUCHER_COPY[3], lang), online), name, link))}>{tr("שליחה בוואטסאפ")}</a>
             <a style={btn} data-testid="gv-story" href={`/api/vouchers/image?shop=${encodeURIComponent(tenantId)}&f=story`} download="gift-voucher-story.png" target="_blank" rel="noreferrer">{tr("תמונה לסטורי")}</a>
           </div>
           {online === false && growOn && <p style={{ margin: '8px 0 0', fontSize: 'var(--t-xs)', color: 'var(--ink-2)', lineHeight: 1.6 }}>{tr("Grow עוד לא מחובר, אז בדף כתוב שקונים שובר אצלך בעסק. אחרי החיבור הקונה תוכל לשלם אונליין, בלי לשנות כלום.")}</p>}
@@ -89,7 +120,8 @@ export function GiftVoucherMarketingBody({ settings, pc, pcTint, toast, onSellAt
 
       <p style={{ margin: '14px 0 6px', fontSize: 'var(--t-sm)', fontWeight: 700, color: 'var(--ink)' }}>{tr("טקסטים מוכנים")}</p>
       <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
-        {VOUCHER_COPY.map((c) => {
+        {VOUCHER_COPY.map((c0) => {
+          const c = copyFor(c0, lang);
           const text = fillCopy(copyText(c, online), name, link);
           return (
             <div key={c.key} style={{ background: pcTint, borderRadius: 'var(--r-sm)', padding: '10px 12px' }}>

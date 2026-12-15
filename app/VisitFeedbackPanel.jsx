@@ -100,12 +100,12 @@ export default function VisitFeedbackPanel({ variant = 'full' }) {
           </p>
           <p style={{ fontSize: 'var(--t-xs)', color: 'var(--ink-3)', margin: '2px 0 8px', lineHeight: 1.6 }}>{tr("רק את רואה אותן. הן לא מתפרסמות בשום מקום.")}</p>
           {shown.length === 0 ? (
-            <p style={{ fontSize: 'var(--t-sm)', color: 'var(--ink-2)', margin: 0 }}>{tr("אין הערות פרטיות 🌸")}</p>
+            <p style={{ fontSize: 'var(--t-sm)', color: 'var(--ink-2)', margin: 0 }}>{tr("אין הערות פרטיות")}</p>
           ) : (
             <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: 8 }}>
               {shown.map((n) => {
                 const first = String(n.clientName || '').trim().split(/\s+/)[0] || '';
-                const wa = waMsgLink(n.phone, `היי${first ? ` ${first}` : ''}, תודה שסיפרת לי. אשמח לשמוע עוד ולתקן 🌸`);
+                const wa = waMsgLink(n.phone, `היי${first ? ` ${first}` : ''}, תודה שסיפרת לי. אשמח לשמוע עוד ולתקן`);
                 return (
                   <li key={n.id} data-testid="visit-feedback-note" style={{ background: n.read ? 'var(--surface-2)' : 'var(--brand-tint)', borderRadius: 'var(--r-md)', padding: '10px 12px' }}>
                     <p style={{ fontSize: 'var(--t-xs)', color: 'var(--ink-2)', margin: 0, fontWeight: 600 }}>

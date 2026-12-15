@@ -68,9 +68,9 @@ const okResponse = (action: string, alreadyDone = false, brand: Brand = {}, when
     language: brand.language || DEFAULT_LANG,
     ...contact,
     message: alreadyDone
-      ? action === 'confirm' ? (when ? tr('התור כבר אושר בעבר. נתראה {0} 🌸', [when]) : tr('התור כבר אושר בעבר')) : tr('התור כבר בוטל בעבר')
+      ? action === 'confirm' ? (when ? tr('התור כבר אושר בעבר. נתראה {0}', [when]) : tr('התור כבר אושר בעבר')) : tr('התור כבר בוטל בעבר')
       : action === 'confirm'
-        ? (when ? tr('נתראה {0} 🌸', [when]) : tr('נתראה בתור 🌸'))
+        ? (when ? tr('נתראה {0}', [when]) : tr('נתראה בתור'))
         : (when ? tr('התור {0} בוטל, והשעה התפנתה.', [when]) : tr('התור בוטל, והשעה התפנתה.')),
   });
 };
@@ -81,6 +81,8 @@ const reject = () =>
   NextResponse.json({ error: 'הקישור אינו תקין או שפג תוקפו' }, { status: 404 });
 
 export async function POST(request: NextRequest) {
+  // The business's language once its settings are read (lib/i18n); Hebrew until then, and for every answer before the signature check.
+  let trOut = trFor(DEFAULT_LANG);
   try {
     const body = await request.json().catch(() => ({} as Record<string, unknown>));
     const appointmentId = String(body.id ?? '').trim();
@@ -133,6 +135,7 @@ export async function POST(request: NextRequest) {
       };
     } catch { /* unbranded, not broken */ }
     const tr = trFor(brand.language);
+    trOut = tr;
 
     // Her cancellation window: inside it the client's own link no longer cancels. She can still cancel in the
     // app, and the client is told to contact her. Only the CLIENT path is restricted; confirming is never blocked.
@@ -232,7 +235,7 @@ export async function POST(request: NextRequest) {
 
     if (error) {
       console.error('confirm: update failed', error.message);
-      return NextResponse.json({ error: 'לא הצלחנו לעדכן את התור' }, { status: 500 });
+      return NextResponse.json({ error: tr('לא הצלחנו לעדכן את התור'), language: brand.language || DEFAULT_LANG }, { status: 500 });
     }
     if (!changed || changed.length === 0) {
       return NextResponse.json({ success: false, businessName: brand.businessName || '', ...contact, error: tr('התור עודכן בינתיים על ידי העסק. לפרטים אפשר לפנות לעסק ישירות.') }, { status: 409 });
@@ -267,7 +270,7 @@ export async function POST(request: NextRequest) {
     return okResponse(action, false, brand, when, contact);
   } catch (error) {
     console.error('confirm: unexpected error', error);
-    return NextResponse.json({ error: 'שגיאה בשרת' }, { status: 500 });
+    return NextResponse.json({ error: trOut('שגיאה בשרת') }, { status: 500 });
   }
 }
 

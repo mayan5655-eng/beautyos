@@ -6,7 +6,10 @@
 // היום has no parameter, so a plain /dashboard stays what it was. Other parameters on the address are left alone.
 
 const TABS = ['dashboard', 'insights', 'calendar', 'clients', 'leads', 'cashier', 'tax', 'whatsapp', 'campaigns', 'community', 'packages', 'protocols', 'advisor', 'help'] as const;
-const SECTIONS = ['business', 'page', 'booking', 'payments', 'messages', 'clients', 'connections', 'advanced'] as const;
+const SECTIONS = ['business', 'page', 'booking', 'payments', 'messages', 'clients', 'account'] as const;
+// Settings had 8 groups until the regroup of 2026-12-15 (owner decision 1). An old address or shortcut to a group that no
+// longer exists opens the group its main content moved to: Grow and Morning went to payments, logout/password/deletion to account.
+const LEGACY_SECTIONS: Record<string, string> = { connections: 'payments', advanced: 'account' };
 // The default of each screen has no view: whatsapp opens on send, campaigns on the posts and the studio.
 const VIEWS: Record<string, readonly string[]> = { whatsapp: ['log'], campaigns: ['campaigns', 'reels'] };
 
@@ -17,7 +20,8 @@ export function screenFromSearch(search: string): Screen {
   const p = new URLSearchParams(search);
   const tab = p.get('tab') ?? '';
   if (tab === 'settings') {
-    const section = p.get('section') ?? '';
+    const asked = p.get('section') ?? '';
+    const section = LEGACY_SECTIONS[asked] ?? asked;
     return { tab: null, section: (SECTIONS as readonly string[]).includes(section) ? section : SECTIONS[0], view: null };
   }
   if (!(TABS as readonly string[]).includes(tab)) return { tab: 'dashboard', section: null, view: null };

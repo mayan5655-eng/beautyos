@@ -6,7 +6,7 @@
 // hand a voucher over. On for every business by default (lib/giftVouchers.ts giftVouchersVisible: only an explicit false hides it).
 // Before the migration runs it renders nothing at all (owner decision, 2026-11-08).
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { tr, trv } from "@/lib/i18n/tr";
+import { tr, trv, getActiveLang } from "@/lib/i18n/tr";
 import {
   giftVouchersVisible, giftVouchersSelling, voucherConfig, voucherStatus, STATUS_HE, formatCode, voucherTitle, dateHe, voucherShareText, waShareLink,
   MIN_AMOUNT, MAX_AMOUNT,
@@ -139,12 +139,13 @@ export default function GiftVouchersPanel({ settings, services, pc, pcTint, toas
   };
 
   const linkOf = (v) => (typeof window !== 'undefined' ? `${window.location.origin}/v/${v.token}` : `/v/${v.token}`);
-  const share = (v) => waShareLink(voucherShareText({ businessName: settings?.business_name || '', recipientName: v.recipient_name || '', url: linkOf(v) }));
+  // To the buyer's friend, in the business's language (her app runs in it). Hebrew: as before.
+  const share = (v) => waShareLink(voucherShareText({ businessName: settings?.business_name || '', recipientName: v.recipient_name || '', url: linkOf(v) }, getActiveLang()));
 
   return (
     <div data-testid="gift-vouchers" style={box}>
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8 }}>
-        <p style={{ fontSize: 'var(--t-md)', fontWeight: 700, color: 'var(--ink)', margin: 0 }}>{tr("🎁 שוברי מתנה")}</p>
+        <p style={{ fontSize: 'var(--t-md)', fontWeight: 700, color: 'var(--ink)', margin: 0 }}>{tr("שוברי מתנה")}</p>
         {data?.ready && sellingOn && !selling && <button type="button" data-testid="voucher-sell-open" style={btn} onClick={() => { setSelling(true); setSold(null); }}>{tr("מכירת שובר")}</button>}
       </div>
 

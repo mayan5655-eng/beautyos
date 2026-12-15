@@ -54,9 +54,10 @@ ok('the video adds nothing to first load: no poster or source until near, preloa
   assert.match(video, /aspectRatio: "9 \/ 16"/);
 });
 
-ok('the in-action clips sit after the five areas and say they are a sample business', () => {
-  const a = page.indexOf('5. FIVE AREAS');
-  const b = page.indexOf('5c. IN ACTION');
+// Since 2026-12-02 the landing is the workshop design (owner approved): the real recordings sit right after the fix.
+ok('the in-action clips sit after the fix and say they are a sample business', () => {
+  const a = page.indexOf('02 THE FIX');
+  const b = page.indexOf('03 IN THE SYSTEM');
   assert.ok(a > 0 && b > a);
   assert.match(page, /על עסק לדוגמה/);
 });

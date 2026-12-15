@@ -27,7 +27,7 @@ ok('the claim page never says "yours" for a booking that failed', () => {
 ok('the reminder leaves out links her window would refuse', () => {
   const r = raw('lib/reminders/dailyReminders.js');
   assert.ok(r.includes('const lateForLinks = windowHours > 0 && isInsideCancelWindow('));
-  assert.ok(r.includes('lateForLinks ? null : moveLine(moveLink, brandJson)'));
+  assert.ok(r.includes('lateForLinks ? null : moveLineFor(moveLink, brandJson, lang)'));
 });
 
 ok('after a move: a manage link for the new date', () => {

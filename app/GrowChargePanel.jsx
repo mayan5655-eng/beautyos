@@ -13,14 +13,16 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { METHOD_LABEL_HE, methodProblem } from '@/lib/grow/methods';
-import { tr } from "@/lib/i18n/tr";
+import { tr, getActiveLang } from "@/lib/i18n/tr";
+import { chargeLinkMessage } from "@/lib/clientTexts";
 
 // The client's number as a wa.me link (Israeli 05x becomes 9725x), with the payment link already typed in. She presses send herself.
 const waHref = (phone, name, amount, url) => {
   const d = String(phone || '').replace(/\D/g, '');
   if (d.length < 9) return null;
   const intl = d.startsWith('0') ? '972' + d.slice(1) : d;
-  const msg = `שלום${name ? ' ' + name : ''}, הנה קישור מאובטח לתשלום ${money(amount)}: ${url}`;
+  // To her client, in the business's language (her app runs in it; lib/clientTexts.ts). Hebrew is the text it always was.
+  const msg = chargeLinkMessage({ lang: getActiveLang(), clientName: name, amount, url });
   return `https://wa.me/${intl}?text=${encodeURIComponent(msg)}`;
 };
 
@@ -30,7 +32,9 @@ const money = (n) => `₪${Math.round(Number(n) || 0).toLocaleString('he-IL')}`;
 // server consumes the reward when the link is paid (lib/grow/service.ts); onPaid is no longer what keeps the reward from being reused.
 // membership: { membershipId, service } when a client membership credit took a treatment off this amount (app/MembershipTill.jsx). It
 // travels WITH the charge: the server holds the credit while the link is payable and uses it when Grow says paid, however late.
-export default function GrowChargePanel({ amount, description, client, appointmentId, loyalty = null, membership = null, pc, pcTint, toast, onPaid }) {
+// onWaiting(true|false): while a link waits for the client (owner decision 11, 2026-12-15) the till's "רשמי תשלום" is off, so the
+// same treatment is never recorded twice. Back to false when the payment arrives, after ~4 minutes with no answer, or on close.
+export default function GrowChargePanel({ amount, description, client, appointmentId, loyalty = null, membership = null, pc, pcTint, toast, onPaid, onWaiting }) {
   const [ready, setReady] = useState(false);
   const [mock, setMock] = useState(false);
   const [qr, setQr] = useState('');
@@ -49,6 +53,10 @@ export default function GrowChargePanel({ amount, description, client, appointme
     }).catch(() => {});
     return () => { alive = false; if (timer.current) clearInterval(timer.current); };
   }, []);
+
+  const waiting = state === 'waiting' && !!link;
+  useEffect(() => { onWaiting?.(waiting); }, [waiting]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => () => onWaiting?.(false), []); // eslint-disable-line react-hooks/exhaustive-deps
 
   if (!ready) return null;
 

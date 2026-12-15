@@ -13,7 +13,7 @@ import { createClient } from "@supabase/supabase-js";
 import { createClient as createServerClient } from "../../../../lib/supabase/server";
 import { requireActiveTenant } from "../../../../lib/planGuard";
 import { sendWhatsApp } from "../../../../lib/whatsapp";
-import { LEAD_STATUS_KEYS } from "../../../../lib/leads/statuses";
+import { LEAD_STATUS_KEYS, OLD_LEAD_STATUS_MAP, normalizeLeadStatus, storedStatusesFor } from "../../../../lib/leads/statuses";
 import { renderLeadTemplate } from "../../../../lib/leads/templates";
 import { withMarketingFooter } from "../../../../lib/marketingConsent";
 import { phoneVariants } from "../../../../lib/clientData";
@@ -28,7 +28,10 @@ const admin = createClient(
 
 // The canonical manual statuses a bulk send may target. Imported so the API can
 // never drift from what the UIs offer - the failure mode this refactor removes.
-const ALLOWED_STATUSES = LEAD_STATUS_KEYS;
+// Since the five statuses (owner decision 8, 2026-12-15) an old value is still accepted from a page opened before the
+// change: it is mapped to its new status, and the send reaches every stored value of that status (storedStatusesFor),
+// because old rows keep their old value until she changes them.
+const ALLOWED_STATUSES = [...LEAD_STATUS_KEYS, ...Object.keys(OLD_LEAD_STATUS_MAP)];
 
 export async function POST(request) {
   try {
@@ -54,7 +57,7 @@ export async function POST(request) {
 
     // 3. Validate the request body.
     const body = await request.json().catch(() => ({}));
-    const status = body.status;
+    const status = typeof body.status === "string" ? body.status : "";
     const message = typeof body.message === "string" ? body.message.trim() : "";
     // Optional: restrict this send to specific leads (the per-lead one-click
     // send). Applied AFTER the tenant and status filters below, so it can only
@@ -83,7 +86,7 @@ export async function POST(request) {
       // below can be computed per row without a second query.
       .select("id, name, phone, status, source")
       .eq("tenant_id", tenantId)
-      .eq("status", status);
+      .in("status", storedStatusesFor(normalizeLeadStatus(status)));
 
     if (leadIds) query = query.in("id", leadIds);
 

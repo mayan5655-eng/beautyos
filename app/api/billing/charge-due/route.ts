@@ -7,11 +7,15 @@ import { NextResponse } from 'next/server';
 import { isAuthorizedCron, cronUnauthorized } from '../../../../lib/cronAuth';
 import { markCronRun } from '../../../../lib/cronHeartbeat.js';
 import { billingUiEnabled } from '@/lib/billing/adapter';
-import { runDue } from '@/lib/billing/service';
+import { runDue, renewBotAddons } from '@/lib/billing/service';
 import { supabaseBillingRepo } from '@/lib/billing/repo';
 import { supabaseReferralRepo } from '@/lib/billing/referralRepo';
 import { admin, billing } from '../_shared';
 import { moneyAlert } from '@/lib/moneyAlert.js';
+import { releaseUnpaidBotInstances } from '@/lib/botRelease';
+import { botNoticeSender, sendScheduledBotNotices } from '@/lib/botNoticesRun';
+import { notifyOwner } from '@/lib/ownerNotify.js';
+import { readCredentials, clearToken } from '@/lib/greenApi/credentials';
 
 export const maxDuration = 300;
 
@@ -27,8 +31,35 @@ export async function POST(request: Request) {
     const db = admin();
     const r = await runDue({ repo: supabaseBillingRepo(db), referrals: supabaseReferralRepo(db), payments: b.payments, invoicing: b.invoicing }, { budgetMs: 240_000 });
     console.log(`[billing] daily run: ${JSON.stringify(r)}`);
+    // The bot add-on's monthly renewals (lib/billing/service.ts renewBotAddons), after the plans, within what is left of the time.
+    // Before add_bot_addon_2026-12-13.sql there is nothing to renew. A failure here never fails the plans' run above.
+    // The owner is told about her bot add-on (lib/botNotices.ts): in-app and push, WhatsApp only if she opted in. Never a client.
+    const tell = botNoticeSender(db, notifyOwner);
+    const bot = await renewBotAddons({ repo: supabaseBillingRepo(db), payments: b.payments, invoicing: b.invoicing }, { budgetMs: 40_000, onLapse: (row) => { void tell('lapsed', row); } })
+      .catch((e) => { console.error('[billing] bot renewals threw:', (e as Error)?.message); return null; });
+    if (bot && bot.due) console.log(`[billing] bot add-on renewals: ${JSON.stringify(bot)}`);
+    // A week after the bot stopped being paid, the WhatsApp connection Kalmea opened for her (partner mode) is released, so it stops
+    // costing Kalmea every day (lib/botRelease.ts). Her own GreenAPI account's number is never touched. Never fails the run above.
+    const released = await releaseUnpaidBotInstances({
+      listStopped: async (cutoff) => {
+        const { data, error } = await db.from('billing_recurring_addons').select('tenant_id, addon, status, price, current_period_end')
+          .eq('addon', 'bot').in('status', ['lapsed', 'canceled']).lte('current_period_end', cutoff).limit(200);
+        if (error) { if (/does not exist|schema cache/i.test(error.message || '')) return []; throw new Error(error.message); }
+        return (data || []).map((r) => ({ ...r, price: Number(r.price), current_period_end: String(r.current_period_end).slice(0, 10) }));
+      },
+      readCredentials,
+      forget: async (tenantId) => {
+        const c = await clearToken(tenantId);
+        const { error } = await db.from('settings').update({ green_api_instance: null, green_api_url: null }).eq('tenant_id', tenantId);
+        return c.ok && !error;
+      },
+    }, process.env, { onReleased: (row) => { void tell('released', row); } }).catch((e) => { console.error('[billing] bot release threw:', (e as Error)?.message); return null; });
+    if (released && (released.released || released.failed)) console.log(`[billing] bot connections released: ${JSON.stringify(released)}`);
+    const notices = await sendScheduledBotNotices(db, process.env, tell).catch((e) => { console.error('[billing] bot notices threw:', (e as Error)?.message); return null; });
+    if (notices && (notices.renew || notices.releaseSoon)) console.log(`[billing] bot notices: ${JSON.stringify(notices)}`);
+    if (released && released.failed) await moneyAlert('billing:bot-release', 'an unpaid bot connection could not be released; check GreenAPI', released, { severity: 'warning', key: 'bot-release' }).catch(() => {});
     if (r.notStarted) await moneyAlert('billing:run', 'daily billing ran out of time; the rest are charged on the next run', { notStarted: r.notStarted }, { severity: 'warning', key: 'budget' });
-    return NextResponse.json({ success: true, ...r });
+    return NextResponse.json({ success: true, ...r, ...(bot ? { bot } : {}), ...(released ? { released } : {}) });
   } catch (e) {
     // add_kalmea_billing.sql has not been run yet: nothing to charge, not an error.
     if (/does not exist|schema cache/i.test((e as Error)?.message || '')) return NextResponse.json({ success: true, skipped: 'tables-missing' });

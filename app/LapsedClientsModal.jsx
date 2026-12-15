@@ -35,7 +35,8 @@ import Sheet from "./Sheet";
 import { toWhatsAppNumber } from '@/lib/phone';
 import { withMarketingFooter, MARKETING_FOOTER } from '@/lib/marketingConsent';
 import { personaliseWinback, splitByPhone } from '@/lib/winback';
-import { tr, trv } from "@/lib/i18n/tr";
+import { tr, trv, getActiveLang } from "@/lib/i18n/tr";
+import { promo } from "@/lib/promoText";
 
 const PRESETS = [
   { days: 90, label: '3 חודשים' },
@@ -45,12 +46,14 @@ const PRESETS = [
 
 const DEFAULT_MESSAGE =
   'שלום! 💗\nמזמן לא ראינו אותך, נשמח לפנק אותך בטיפול ✨\nרוצה לקבוע תור? פשוט כתבי לנו 😊\n\n' + MARKETING_FOOTER;
+// In the business's language; Hebrew stays the text above.
+const defaultMessage = () => { const l = getActiveLang(); return l === 'ar' || l === 'en' ? promo.missYou(l, '') + '\n\n' + MARKETING_FOOTER : DEFAULT_MESSAGE; };
 
 function waLink(phone, text) {
   const digits = toWhatsAppNumber(phone);
   if (!digits) return null;
   // Every promotional message carries the removal line, even if she edited it out of the box (Israeli law, section 30A).
-  return `https://wa.me/${digits}?text=${encodeURIComponent(withMarketingFooter(text))}`;
+  return `https://wa.me/${digits}?text=${encodeURIComponent(withMarketingFooter(text, getActiveLang()))}`;
 }
 
 export default function LapsedClientsModal({ open, onClose, pc, pcGrad, pcShadow, initialDays = 90 }) {
@@ -64,7 +67,7 @@ export default function LapsedClientsModal({ open, onClose, pc, pcGrad, pcShadow
   // Bumped to force a refetch on "try again" without touching `days`.
   const [reloadToken, setReloadToken] = useState(0);
   const [selected, setSelected] = useState(() => new Set());
-  const [message, setMessage] = useState(DEFAULT_MESSAGE);
+  const [message, setMessage] = useState(defaultMessage);
   // 'list' -> 'compose'
   const [stage, setStage] = useState('list');
   // Clients she has tapped in the compose stage, and marks that failed.
@@ -218,7 +221,7 @@ export default function LapsedClientsModal({ open, onClose, pc, pcGrad, pcShadow
             )}
             {data.noConsent > 0 && (
               <p style={{ fontSize: 'var(--t-xs)', color: 'var(--ink-3)', lineHeight: 1.6, margin: '0 0 10px' }}>
-                {data.noConsent} {tr("לקוחות נוספים לא ברשימה: הם לא הסכימו לקבל עדכונים ומבצעים, או ביקשו הסרה.")}
+                {data.noConsent} {tr("לקוחות נוספות לא ברשימה: הן לא הסכימו לקבל עדכונים ומבצעים, או ביקשו הסרה.")}
                 {' '}{tr("כדי שיופיעו כאן, אפשר לבקש מהן הסכמה בביקור הבא ולסמן אותה בכרטיס הלקוחה.")}
               </p>
             )}

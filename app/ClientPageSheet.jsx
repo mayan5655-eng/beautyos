@@ -89,7 +89,7 @@ export default function ClientPageSheet({ client, onClose, toast, pc, pcDeep, pc
 
         {needsMigration && (
           <p data-testid="clientpage-needs-migration" style={{ ...note, color: 'var(--ink)', background: 'var(--surface-2)', borderRadius: 'var(--r-sm)', padding: 12 }}>
-            {tr("הדף האישי עוד לא הופעל בחשבון (חסרה הרצת SQL: kalmea-sql-client-pages). אחרי שהיא תרוץ, הכפתור הזה יעבוד.")}
+            {tr("הדף האישי עוד לא זמין בחשבון שלך. ברגע שיופעל, הכפתור הזה יעבוד.")}
           </p>
         )}
 

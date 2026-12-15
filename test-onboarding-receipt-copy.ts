@@ -6,5 +6,5 @@ const src = fs.readFileSync(new URL('./app/onboarding/page.tsx', import.meta.url
 assert.ok(!src.includes('להפיק לך קבלות חוקיות'), 'no "we will issue legal receipts" promise');
 assert.ok(!src.includes('איזו קבלה חוקית תצא'), 'no "which legal receipt goes out" promise');
 assert.ok(src.includes('המערכת מפיקה &quot;אישור תשלום&quot; בלבד'), 'the honest note stays');
-assert.ok(src.includes('הגדרות ← חיבורים'), 'points at the group where Morning is connected');
+assert.ok(src.includes('הגדרות ← תשלומים וקבלות'), 'points at the group where Morning is connected');
 console.log('test-onboarding-receipt-copy: ok');

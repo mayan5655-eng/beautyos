@@ -192,7 +192,7 @@ export default function SignupPage() {
         {!sentTo && (<>
         {/* Welcome */}
         <div style={{ textAlign: 'center', marginBottom: 26 }}>
-          <h1 style={welcomeTitleStyle}>נעים להכיר 🌸</h1>
+          <h1 style={welcomeTitleStyle}>נעים להכיר</h1>
           <p style={welcomeSubtitleStyle}>
             פתחי את חשבון היופי שלך: כל מה שצריך לניהול העסק, במקום אחד. החודש הראשון חינם, בלי כרטיס אשראי.
           </p>
@@ -224,7 +224,7 @@ export default function SignupPage() {
           </>
         ) : sentTo ? (
           <div role="status" style={{ textAlign: 'center' }}>
-            <h1 style={{ ...welcomeTitleStyle, marginTop: 0 }}>בדקי את המייל 🌸</h1>
+            <h1 style={{ ...welcomeTitleStyle, marginTop: 0 }}>בדקי את המייל</h1>
             <p style={welcomeSubtitleStyle}>שלחנו קישור אישור אל</p>
             <p dir="ltr" style={{ ...welcomeSubtitleStyle, color: DEEP, fontWeight: 700, margin: '4px 0 14px' }}>{sentTo}</p>
             <p style={welcomeSubtitleStyle}>

@@ -61,7 +61,7 @@ export default function PhoneGate() {
       <div style={card}>
         {done ? (
           <div role="status" style={{ textAlign: 'center' }}>
-            <h2 id="phone-gate-title" style={title}>הנייד אומת 🌸</h2>
+            <h2 id="phone-gate-title" style={title}>הנייד אומת</h2>
             <p style={text}>תודה! המספר מחובר עכשיו לחשבון שלך.</p>
             <button type="button" onClick={() => setGate('none')} style={primary}>המשך</button>
           </div>

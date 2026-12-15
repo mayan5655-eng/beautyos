@@ -18,6 +18,8 @@ import { clinicName } from "../../../../lib/clinicName";
 import { APP_URL } from "../../../../lib/appUrl";
 import { checkTenantLimit } from "../../../../lib/rateLimit";
 import { canMarket, MARKETING_FOOTER } from "../../../../lib/marketingConsent.js";
+import { langOfSettings } from "../../../../lib/i18n/core";
+import { promo } from "../../../../lib/promoText";
 
 const admin = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_URL,
@@ -100,8 +102,12 @@ export async function POST(request) {
     }
 
     const bookingUrl = withSource(`${APP_URL}/book?t=${tenantId}`, 'whatsapp');
-    const messageFor = (name) =>
-      `שלום${name ? ` ${name}` : ""}! ✦\n` +
+    // The business's language (Arabic pilot); Hebrew is the message as it always was.
+    const lang = langOfSettings(settingsRows);
+    const other = lang === "ar" || lang === "en";
+    const messageFor = (name) => other
+      ? `${promo.hello(lang, name || "")}\n${promo.comeback(lang, clinic)}\n${promo.comebackBook(lang)}\n${bookingUrl}\n\n${MARKETING_FOOTER}`
+      : `שלום${name ? ` ${name}` : ""}! ✦\n` +
       `כאן ${clinic} — חזרנו לפעילות והתגעגענו 💫\n` +
       `אפשר לקבוע תור כאן:\n${bookingUrl}\n\n${MARKETING_FOOTER}`;
 
@@ -111,7 +117,7 @@ export async function POST(request) {
       return Response.json({
         success: true,
         mode: "prepare",
-        messageTemplate:
+        messageTemplate: other ? `${promo.comeback(lang, clinic)}\n${promo.comebackBook(lang)}` :
           `כאן ${clinic} — חזרנו לפעילות והתגעגענו 💫
 ` +
           `אפשר לקבוע תור כאן:`,
@@ -140,7 +146,7 @@ export async function POST(request) {
     let sent = 0, failedCount = 0;
     for (const cand of candidates) {
       const res = await sendWhatsApp(cand.phone, messageFor(cand.name), {
-        name: cand.name, type: "comeback", tenantId,
+        name: cand.name, type: "comeback", tenantId, lang,
       });
       if (res.ok) sent++; else failedCount++;
     }

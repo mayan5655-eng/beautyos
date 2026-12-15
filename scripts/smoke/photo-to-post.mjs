@@ -172,6 +172,7 @@ async function run(label, profile) {
       await page.waitForTimeout(500);
       await page.locator('button[aria-label="לקוחות"]').filter({ visible: true }).first().click(); await page.waitForTimeout(1500);
       await page.locator('text=דנה בדיקה').first().click(); await page.waitForTimeout(1200);
+      await page.locator('[data-testid=client-more][aria-expanded=false]').filter({ visible: true }).first().click().catch(() => {}); await page.waitForTimeout(300); // "עוד פעולות" (2026-12-03)
       const cb = page.locator('[data-testid="photo-to-post-client"]');
       await cb.waitFor({ timeout: 15000 });
       await page.screenshot({ path: `${SHOTS}/smoke-photo-${label}-5-client-card.png` });

@@ -703,3 +703,33 @@ console.log(`\n${n} groups passed`);
   if (!/const heDate = /.test(src) || /\$\{info\.date\}/.test(src)) throw new Error('review page shows a raw ISO date');
   console.log('ok - review page shows the visit date as day.month');
 }
+
+await ok('the WhatsApp bot line: bookings through its links in the month, and the money on their receipts', async () => {
+  const { buildMonthFull: build, monthlyNotice: notice } = await import('./lib/monthlyFull.ts');
+  const appts = [
+    { id: 'b1', client_id: 'x1', date: '2026-10-05', confirmation_status: 'confirmed', source: 'bot' },
+    { id: 'b2', client_id: 'x2', date: '2026-10-12', confirmation_status: 'confirmed', source: 'bot' },
+    { id: 'b3', client_id: 'x3', date: '2026-10-13', confirmation_status: 'cancelled', source: 'bot' }, // cancelled: not counted
+    { id: 'b4', client_id: 'x4', date: '2026-10-14', confirmation_status: 'no_show', source: 'bot' },   // no-show: not counted
+    { id: 'b5', client_id: 'x5', date: '2026-09-30', confirmation_status: 'confirmed', source: 'bot' }, // another month
+    { id: 'i1', client_id: 'x6', date: '2026-10-15', confirmation_status: 'confirmed', source: 'instagram' },
+  ];
+  const receipts = [
+    { id: 'r1', amount: 300, created_at: '2026-10-05T10:00:00Z', service: 'פנים', appointment_id: 'b1' },
+    { id: 'r2', amount: 200, created_at: '2026-10-15T10:00:00Z', service: 'פנים', appointment_id: 'i1' },
+    { id: 'r3', amount: 100, created_at: '2026-10-12T10:00:00Z', service: 'גבות' },                     // no appointment id: not guessed onto the bot
+  ];
+  const r = build({ month: OCT, now: NOW, receipts, appointments: appts, clients: [], status: 'exempt', vatRate: 0.18 });
+  assert.deepEqual(r.bot, { bookings: 2, income: 300 });
+  assert.match(notice(r)!.body, /בוט הווטסאפ הביא 2 תורים\./);
+  const none = build({ month: OCT, now: NOW, receipts, appointments: appts.filter((a) => a.source !== 'bot'), clients: [], status: 'exempt', vatRate: 0.18 });
+  assert.equal(none.bot, null, 'no bot booking: no line, never a zero');
+  assert.ok(!/בוט/.test(notice(none)!.body));
+  const net = build({ month: OCT, now: NOW, receipts, appointments: appts, clients: [], status: 'authorized', vatRate: 0.18 });
+  assert.equal(net.bot!.income, Math.round(300 / 1.18), 'net of VAT for a dealer who charges it, like every number on the page');
+  const screen = (await import('node:fs')).readFileSync('app/dashboard/monthly/MonthlyScreen.tsx', 'utf8');
+  assert.match(screen, /\{r\.bot && \(/);
+  const load = (await import('node:fs')).readFileSync('lib/monthlyFullLoad.ts', 'utf8');
+  assert.match(load, /\['kind', 'source'\]/, 'no source column yet: the report still loads');
+  assert.match(load, /\['appointment_id'\]/);
+});

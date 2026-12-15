@@ -151,13 +151,13 @@ await ok('every reminder copy and the booking confirmation carry the move link',
     const s = read(f);
     assert.match(s, /rescheduleUrl: moveLink/, f);
     // The daily reminder leaves both links out inside her cancellation window (2026-11-18 audit): there they would only refuse.
-    if (f.includes('dailyReminders')) assert.match(s, /lateForLinks \? null : moveLine\(moveLink, brandJson\),\n\s*lateForLinks \? .*: `אם צריך לבטל, אפשר כאן: \$\{cancelLink\}`/, f);
+    if (f.includes('dailyReminders')) assert.match(s, /lateForLinks \? null : moveLineFor\(moveLink, brandJson, lang\),\n\s*lateForLinks \? say\('writeDirect', lang, \{ biz: bizName \}\) : say\('cancelHere', lang, \{ url: cancelLink \}\)/, f);
     else assert.match(s, /moveLine\(moveLink, brandJson\),\n\s*`אם צריך לבטל, אפשר כאן: \$\{cancelLink\}`/, f);
   }
   const app = read('app/beautyos.jsx');
   assert.equal((app.match(/msgMoveLine\(links\.rescheduleUrl, /g) || []).length, 2, 'both in-app reminder copies');
   assert.match(app, /rescheduleUrl: data\.rescheduleUrl \|\| null/);
-  assert.match(read('lib/bookingNotify.js'), /cancelCopy\.showLink \? moveLine\(rescheduleUrl, brandJson\) : null/);
+  assert.match(read('lib/bookingNotify.js'), /cancelCopy\.showLink \? moveLineFor\(rescheduleUrl, brandJson, lang\) : null/);
   const text = reminderQueueText({ id: 'a', name: 'רונית', service: 'מניקור', date: '2026-11-20', start_minute: 600, duration: 60 } as never, { business_name: 'דנה', branding: {} } as never,
     { confirmUrl: 'https://k/c', cancelUrl: 'https://k/x', rescheduleUrl: 'https://k/m' });
   assert.ok(text.indexOf('https://k/m') > text.indexOf('https://k/c') && text.indexOf('https://k/m') < text.indexOf('https://k/x'), 'between confirm and cancel');

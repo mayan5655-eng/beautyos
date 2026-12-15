@@ -47,6 +47,7 @@ import { sendBookingNotifications } from "../../../lib/bookingNotify";
 import { normalizeIsraeliMobile, PHONE_ERROR_HE } from "../../../lib/phone";
 import { readAllRows } from "../../../lib/pagedRead";
 import { closedForHoliday, HOLIDAY_CLOSED_HE } from "../../../lib/holidayClosure";
+import { LEAD_HOURS_HE, LEAD_MINUTES_HE, MAX_AHEAD_HE, OUTSIDE_HOURS_HE, fillHe } from "../../../lib/bookingErrors";
 import { checkIpLimit, checkTenantLimit, checkPhoneLimit, maskPhone } from "../../../lib/rateLimit";
 import { raiseOpsAlert } from "../../../lib/opsAlert";
 import { consentFields } from "../../../lib/marketingConsent.js";
@@ -67,6 +68,8 @@ import { intakePublicAnswer } from "../../../lib/intakeCopy";
 import { ensureIntakeForm, queueIntakeMessage } from "../../../lib/intakeQueue.js";
 import { sendWhatsApp } from "../../../lib/whatsapp.js";
 import { hebrewDate } from "../../../lib/messages.js";
+import { langOfSettings } from "../../../lib/i18n/core.ts";
+import { dateFor as cmDateFor } from "../../../lib/clientMessages.ts";
 // The team calendar (NEXT_PUBLIC_TEAM_CALENDAR): who the booking is with, per staff member. Off, or fewer than two active staff, or
 // the migration not run = none of it runs and this route is exactly the single-practitioner route it was.
 import { teamCalendarEnabled } from "../../../lib/teamFlag";
@@ -339,22 +342,20 @@ export async function POST(request) {
       );
     }
     if (isTooSoonForSelfBooking(date, newStart, new Date(), rules.minLeadMinutes)) {
-      const lead = rules.minLeadMinutes >= 60
-        ? `${Math.round(rules.minLeadMinutes / 60)} שעות`
-        : `${rules.minLeadMinutes} דקות`;
+      // i18n: the same message as a key and its number, so the booking page can show it in the client's language (lib/bookingErrors.ts).
+      const i18n = rules.minLeadMinutes <= 0 ? null : rules.minLeadMinutes >= 60
+        ? { key: LEAD_HOURS_HE, args: [Math.round(rules.minLeadMinutes / 60)] }
+        : { key: LEAD_MINUTES_HE, args: [rules.minLeadMinutes] };
       return Response.json(
-        {
-          success: false,
-          error: rules.minLeadMinutes > 0
-            ? `ניתן לקבוע תור לפחות ${lead} מראש. אפשר לבחור מועד קצת יותר מאוחר?`
-            : "המועד הזה כבר עבר. אפשר לבחור מועד קצת יותר מאוחר?",
-        },
+        i18n
+          ? { success: false, error: fillHe(i18n.key, i18n.args), i18n }
+          : { success: false, error: "המועד הזה כבר עבר. אפשר לבחור מועד קצת יותר מאוחר?" },
         { status: 409 }
       );
     }
     if (isTooFarAhead(date, rules.maxDaysAhead)) {
       return Response.json(
-        { success: false, error: `ניתן לקבוע תור עד ${rules.maxDaysAhead} ימים מראש. אפשר לבחור מועד קרוב יותר?` },
+        { success: false, error: fillHe(MAX_AHEAD_HE, [rules.maxDaysAhead]), i18n: { key: MAX_AHEAD_HE, args: [rules.maxDaysAhead] } },
         { status: 409 }
       );
     }
@@ -410,7 +411,8 @@ export async function POST(request) {
         return Response.json(
           {
             success: false,
-            error: `השעה הזו מחוץ לשעות הפעילות (${fmtTime(dh.open*60)}–${fmtTime(dh.close*60)}). אפשר לבחור מועד אחר.`,
+            error: fillHe(OUTSIDE_HOURS_HE, [fmtTime(dh.open*60), fmtTime(dh.close*60)]),
+            i18n: { key: OUTSIDE_HOURS_HE, args: [fmtTime(dh.open*60), fmtTime(dh.close*60)] },
           },
           { status: 409 }
         );
@@ -713,9 +715,10 @@ export async function POST(request) {
         const f = await ensureIntakeForm({ db: supabase, tenantId: activeTenantId, clientId, clientName: name, formType: intake.formType });
         if (f.state === "pending" && !heldForDeposit) {
           const formId = f.formId;
+          const intakeLang = langOfSettings(settingsRow);
           after(() => queueIntakeMessage({
             db: supabase, send: sendWhatsApp, tenantId: activeTenantId, phone: phoneCheck.e164, name, businessName: settingsRow?.business_name || "",
-            service, when: `ב${hebrewDate(date)}`, formId, baseUrl: APP_URL,
+            service, when: intakeLang === "he" ? `ב${hebrewDate(date)}` : cmDateFor(date, intakeLang), formId, baseUrl: APP_URL, lang: intakeLang,
           }).then(() => undefined));
         }
       } catch (intakeErr) {

@@ -36,7 +36,8 @@ for (const [file, n] of [
   assert.ok(hits >= n, `${file} must call canMarket (found ${hits}, need ${n})`);
 }
 const ui = src('app/beautyos.jsx');
-assert.ok(ui.includes('upcomingBirthdays.filter(canMarket)') && ui.includes('coldClients.filter(canMarket)') && /if\(!c\.phone\|\|!canMarket\(c\)\)return false/.test(ui), 'birthday / cold / broadcast lists need consent');
+// The message center's own "cold" list went in owner decision 9 (2026-12-15); the win-back list is the lapsed route above.
+assert.ok(ui.includes('upcomingBirthdays.filter(canMarket)') && !ui.includes('coldTargets') && /if\(!c\.phone\|\|!canMarket\(c\)\)return false/.test(ui), 'birthday / broadcast lists need consent');
 // not marketing: reminders stay as they were
 assert.ok(!/reminderTargets=[^;]*canMarket/.test(ui.replace(/\n/g, ' ')), 'reminders are not behind marketing consent');
 assert.ok(!/canMarket/.test(src('app/api/send-reminders/route.js')) && !/canMarket/.test(src('app/api/send-receipt/route.js')), 'reminders and receipts are untouched');

@@ -66,6 +66,7 @@ try {
   await page.fill('input[placeholder^="חיפוש"]', dana.name).catch(() => {}); await page.waitForTimeout(500);
   const row = page.getByText(dana.name, { exact: false }).filter({ visible: true }).first();
   await (S.P.inApp ? row.dispatchEvent('click') : row.click()); await page.waitForTimeout(900);
+  await page.locator('[data-testid=client-more][aria-expanded=false]').filter({ visible: true }).first().click().catch(() => {}); await page.waitForTimeout(300); // "עוד פעולות" (2026-12-03)
   const open = page.locator('[data-testid=client-page-open]').filter({ visible: true }).first();
   ok(await open.count() > 0, 'client card has "שליחת הדף שלה"');
   await shot(page, '1-card');

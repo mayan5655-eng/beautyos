@@ -19,10 +19,10 @@ export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
   title: 'שובר מתנה',
-  description: 'יש לך מתנה 🎁',
+  description: 'יש לך מתנה',
   robots: { index: false, follow: false, nocache: true, noarchive: true, noimageindex: true },
   referrer: 'no-referrer',
-  openGraph: { title: 'שובר מתנה 🎁', description: 'יש לך מתנה', type: 'website' },
+  openGraph: { title: 'שובר מתנה', description: 'יש לך מתנה', type: 'website' },
 };
 
 const admin = () =>

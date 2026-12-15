@@ -68,7 +68,8 @@ function ConfirmContent() {
           learnLang(data);
         } else {
           setStatus('error');
-          setMessage(data.error || tr("משהו השתבש"));
+          setMessage(data.error ? tr(data.error) : tr("משהו השתבש"));
+          learnLang(data);
           if (data.businessName) setBrandInfo((b) => ({ ...b, businessName: data.businessName }));
         }
         setContact({ bookUrl: typeof data.bookUrl === 'string' && data.bookUrl.startsWith('/') ? data.bookUrl : '', whatsapp: /^\d{8,15}$/.test(String(data.whatsapp || '')) ? String(data.whatsapp) : '' });
@@ -131,7 +132,7 @@ function ConfirmContent() {
         setStatus('error');
         setRefused(code === 409);
         setTooLate(code === 409 && d.tooLate === true);
-        setMessage(d?.error || tr("משהו השתבש"));
+        setMessage(d?.error ? tr(d.error) : tr("משהו השתבש"));
       })
       .catch(() => { if (!gone && action === 'reschedule') { setStatus('error'); setMessage(tr("לא הצלחנו להתחבר לשרת")); } });
     return () => { gone = true; };

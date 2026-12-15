@@ -25,6 +25,8 @@ const OWNER_FILES = [
       'app/GrowCard.jsx',
       'app/BillingCard.jsx',
       'app/LapsedClientsModal.jsx',
+      'app/WhatsAppConnect.jsx',
+      'app/FaqLibrary.jsx', 'app/BotAddon.jsx', 'app/BotResultsCard.jsx',
       'app/UpgradesStore.jsx',
       'app/ProductsPanel.jsx',
       'app/SourceReport.jsx',
@@ -39,6 +41,8 @@ const OWNER_FILES = [
       'app/CancelPolicyCard.jsx',
       'app/ClientPrivacyPanel.jsx',
       'app/MarketingToday.jsx',
+
+      'app/HomeShortcuts.jsx',
       'app/LoyaltySettings.jsx',
       'app/VisitFeedbackPanel.jsx',
       'app/MonthlyReportCard.jsx',
@@ -90,6 +94,7 @@ const OWNER_FILES = [
       'app/GrowCostNote.jsx',
       'app/ApptDepositToggle.jsx',
       'app/TrialNudge.jsx',
+      'app/ProtocolBook512.jsx', 'app/BookCountdownCard.jsx', 'app/bookContinue.js',
       'app/Sheet.tsx',
       // lib modules that only build words for her screens (wrapped with --mode=lib)
       'app/GoogleKitCard.jsx',
@@ -108,11 +113,16 @@ export const SURFACES = {
       'app/[slug]/gift/GiftPurchase.tsx', 'app/[slug]/gift/page.tsx', 'app/c/[token]/ClientPageView.tsx', 'app/PublicChrome.tsx',
       'app/BookingClosed.tsx', 'app/PublicFooterLinks.tsx', 'app/[slug]/page.tsx', 'app/book/page.jsx',
       'app/api/confirm/route.ts', 'app/api/confirm/reschedule/route.ts',
+      'app/skin-scan/page.jsx',
     ],
     // Hebrew literals here are shown through tr(value): constant lists, defaults, refusal texts.
     lookups: [
       'app/PublicLandingPage.tsx', 'app/BookingPage.jsx', 'app/confirm/RescheduleFlow.jsx', 'app/pay/[token]/PayClient.jsx',
-      'lib/branding.js', 'lib/planCopy.ts', 'lib/publicLanding.ts', 'lib/bookingPolicy.ts', 'app/WaitlistJoin.jsx',
+      'lib/branding.js', 'lib/planCopy.ts', 'lib/publicLanding.ts', 'lib/bookingPolicy.ts', 'app/WaitlistJoin.jsx', 'lib/bookingErrors.ts', 'lib/phone.ts', 'lib/holidayClosure.ts',
+      // The skin scanner: its page's constant texts, the guard's refusals and the scan route's client-facing lines.
+      'app/skin-scan/page.jsx', 'lib/skinScanGuard.ts', 'lib/skinScanRouteText.ts',
+      // Refusals a few public routes send her client (waitlist, voucher purchase, reviews, deposit and wallet payment, confirm).
+      'lib/publicErrors.ts',
     ],
   },
   owner: {
@@ -120,7 +130,7 @@ export const SURFACES = {
     // ...and the lib modules whose label maps a screen shows as {trv(MAP[k])}.
     lookups: [...OWNER_FILES, 'lib/featureFlags.ts', 'lib/giftVoucherDesign.ts', 'lib/giftVouchers.ts', 'lib/goals.ts',
       'lib/grow/refundFollowups.ts', 'lib/helpSections.ts', 'lib/leads/buildRows.ts', 'lib/leads/statuses.ts', 'lib/products.ts',
-      'lib/viewMode.ts', 'lib/publicLanding.ts'],
+      'lib/viewMode.ts', 'lib/publicLanding.ts', 'lib/greetings/greetings.js'],
     // In the owner's app a lookup is a label from a constant list (shown through trv/tr(x)): short. Longer literals
     // there are WhatsApp texts to clients, which stay Hebrew for now.
     lookupMaxLen: 40,

@@ -25,9 +25,9 @@
 //
 // ── What is NOT here, and why ──────────────────────────────────────────────
 //   id, created_at, tenant_id      identity - the server stamps tenant_id
-//   green_api_instance, _url, _id  per-tenant instances are dead by decision
-//                                  (lib/whatsapp.js); legacy rows keep theirs,
-//                                  nothing new writes them, only SQL can
+//   green_api_instance, _url, _id  her own WhatsApp number for the bot: written only
+//                                  by /api/settings/whatsapp after GreenAPI confirms
+//                                  the pair (lib/greenApi/connect.ts), or by SQL
 //   green_api_token,
 //   green_api_token_encrypted      written only by /api/settings/whatsapp
 //   lead_api_key_hash              written only by /api/settings/lead-key

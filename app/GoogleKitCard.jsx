@@ -185,7 +185,7 @@ export default function GoogleKitCard({ settings, bookingUrl, serviceNames = [],
                       {saving === item.key && <span style={{ fontSize: 'var(--t-xs)', color: 'var(--ink-3)', fontWeight: 500 }}>{tr("שומרת…")}</span>}
                     </label>
                   )}
-                  {item.weekly && st.stale && <p style={{ fontSize: 'var(--t-xs)', color: 'var(--ink-2)', margin: 0 }}>{tr("עבר שבוע מהפוסט האחרון שסימנת. הגיע הזמן לפוסט חדש 🌸")}</p>}
+                  {item.weekly && st.stale && <p style={{ fontSize: 'var(--t-xs)', color: 'var(--ink-2)', margin: 0 }}>{tr("עבר שבוע מהפוסט האחרון שסימנת. הגיע הזמן לפוסט חדש")}</p>}
                 </div>
               )}
             </li>

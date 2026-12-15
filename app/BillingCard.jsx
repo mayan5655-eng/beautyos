@@ -98,7 +98,7 @@ export default function BillingCard({ pc, pcTint, toast, isDemo }) {
       } catch { r = null; }
       if (r && r.ok && j?.success) {
         settleIntent(key);
-        toast?.('החבילה נוספה, אפשר להמשיך ליצור 🌸');
+        toast?.('החבילה נוספה, אפשר להמשיך ליצור');
         setConfirmPack(null);
         await load();
         return;
@@ -121,7 +121,7 @@ export default function BillingCard({ pc, pcTint, toast, isDemo }) {
       const r = await fetch('/api/billing/period', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ period, consent: periodOk === true }) });
       const j = await r.json().catch(() => null);
       if (!r.ok || !j?.success) { toast?.(j?.error || 'לא הצלחנו לשמור, נסי שוב', 'error'); return; }
-      toast?.(j.pendingPeriod ? 'נשמר. המעבר ייכנס לתוקף בחידוש הבא 🌸' : 'נשמר, המסלול נשאר כמו שהיה');
+      toast?.(j.pendingPeriod ? 'נשמר. המעבר ייכנס לתוקף בחידוש הבא' : 'נשמר, המסלול נשאר כמו שהיה');
       setPeriodAsk(null); setPeriodOk(false);
       await load();
     } catch {

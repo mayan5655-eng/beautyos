@@ -94,9 +94,13 @@ await ok('unticking a field drops the treatments she picked from it', () => {
   assert.match(o, /setPickedServices\(\(prev\) => prev\.filter\(\(p\) => !p\.field \|\| \(fields as string\[\]\)\.includes\(p\.field\)\)\);/);
 });
 
-await ok('a half-typed colour stays a draft; only a full #RRGGBB reaches the button and her branding', () => {
+// Since the 2026-12-02 clarity pass onboarding has no typed colour code at all (swatches plus the phone's own picker), so a
+// half-typed value cannot exist there; the guard this test pinned had nothing left to guard.
+await ok('onboarding colour: swatches and the native picker only, no free-text colour code', () => {
   const o = rd('app/onboarding/page.tsx');
-  assert.match(o, /if \(\/\^#\[0-9a-f\]\{6\}\$\/i\.test\(v\)\) \{ setColorDraft\(null\); setData\(\{ \.\.\.data, primary_color: v \}\); \}/);
+  assert.doesNotMatch(o, /colorDraft/);
+  assert.match(o, /<input type="color" value=\{data\.primary_color\} onChange=\{e => setData\(\{ \.\.\.data, primary_color: e\.target\.value \}\)\}/);
+  assert.match(o, /PRESET_COLORS\.map\(c =>/);
 });
 
 await ok('login blames the password only for a real credentials refusal', () => {

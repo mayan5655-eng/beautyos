@@ -62,6 +62,8 @@ const whenIn = (lang: Lang, date: string, start: number | null) => {
 };
 
 export async function POST(request: NextRequest) {
+  // The business's language once its settings are read (lib/i18n); Hebrew until then (nothing is known about the link before that).
+  let trOut = trFor('he');
   try {
     const ipLimited = checkIpLimit(request, 'reschedule');
     if (ipLimited) return ipLimited;
@@ -105,6 +107,7 @@ export async function POST(request: NextRequest) {
     };
     const lang = brand.language;
     const tr = trFor(lang);
+    trOut = tr;
     const contact = await publicContactFor(db, tenantId, st as never);
     const rules = resolveBookingRules(settings.branding);
     const oldStart = apptStart(appt);
@@ -240,7 +243,7 @@ export async function POST(request: NextRequest) {
 
     return NextResponse.json({
       success: true, moved: true, ...brand, ...contact,
-      message: tr('נתראה {0} 🌸', [whenIn(lang, date, newStart)]),
+      message: tr('נתראה {0}', [whenIn(lang, date, newStart)]),
       appointment: { service: summary.service, date: dateLabel(date, lang), time: fmtTime(newStart) },
       invite: { date, startMinute: newStart, duration, title: `${summary.service || tr('תור')} · ${brand.businessName || tr('תור')}` },
       movesLeft: Math.max(0, maxMoves - used - 1),
@@ -250,7 +253,7 @@ export async function POST(request: NextRequest) {
     });
   } catch (err) {
     console.error('reschedule: unexpected error', err);
-    return NextResponse.json({ error: 'שגיאה בשרת' }, { status: 500 });
+    return NextResponse.json({ error: trOut('שגיאה בשרת') }, { status: 500 });
   }
 }
 

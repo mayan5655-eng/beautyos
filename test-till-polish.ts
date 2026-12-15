@@ -124,7 +124,7 @@ await ok('till screen: a tab bar only with more than one tab, panels stay mounte
   assert.ok(/<GrowPaymentRequests /.test(pay) && /todayAppts\.length>0/.test(pay) && /אישורי תשלום/.test(pay));
   // "תשלום חדש" stays above the tabs, reachable from every tab.
   const cashier = app.slice(app.indexOf('{activeTab==="cashier"&&('), app.indexOf('data-testid="till-tabs"'));
-  assert.match(cashier, /✦ תשלום חדש/);
+  assert.match(cashier, /\+ תשלום חדש/);
 });
 
 // ── 9. sell a voucher from "תשלום חדש" ──────────────────────────────────────
@@ -147,7 +147,7 @@ await ok('"תשלום חדש" offers "מכירת שובר מתנה" only while s
 // ── 10. one place for deposits ─────────────────────────────────────────────
 await ok('Settings > תשלומים is the one place for deposits; booking rules and the Grow card link there; same stored fields', () => {
   const app = read('app/beautyos.jsx');
-  assert.match(app, /\{k:"booking",l:"יומן ושירותים"\},\{k:"payments",l:"תשלומים"\}/);
+  assert.match(app, /\{k:"booking",l:"יומן ושירותים"\},\{k:"payments",l:"תשלומים וקבלות"\}/);
   assert.equal(screenFromSearch('?tab=settings&section=payments').section, 'payments', 'the section has its own link');
   assert.match(app, /\{inG\("payments"\)&&\(\(\)=>\{/);
   assert.match(app, /<PaymentsSettings rules=\{r\} setRule=\{setRule\}/);

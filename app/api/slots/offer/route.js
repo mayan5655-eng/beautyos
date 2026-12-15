@@ -16,6 +16,8 @@ import { requireActiveTenant } from "../../../../lib/planGuard";
 import { sendWhatsApp } from "../../../../lib/whatsapp";
 import { clinicName } from "../../../../lib/clinicName";
 import { canMarket, MARKETING_FOOTER } from "../../../../lib/marketingConsent.js";
+import { langOfSettings } from "../../../../lib/i18n/core";
+import { promo } from "../../../../lib/promoText";
 import { toMinutes, fmtTime, startMinute as apptStart, overlaps } from "../../../../lib/apptTime";
 import { readAllRows } from "../../../../lib/pagedRead.js";
 import { phoneKey } from "../../../../lib/waitlistMatch.js";
@@ -128,13 +130,16 @@ export async function POST(request) {
 
     // 3. Server-side toggle check (defense in depth — nothing sends when off).
     const { data: settingsRow } = await admin
-      .from("settings").select("gap_fill_enabled, business_name, automations, green_api_instance, green_api_token_encrypted").eq("tenant_id", tenantId).maybeSingle();
+      .from("settings").select("gap_fill_enabled, business_name, branding, automations, green_api_instance, green_api_token_encrypted").eq("tenant_id", tenantId).maybeSingle();
 
     // Master switch: "השהיית כל האוטומציות" (settings.automations.paused).
     // Gap-fill fires automatically 6.5s after a delete with no further input,
     // so it belongs under the master pause exactly like the reminder crons.
     // Fails open: only a literal true pauses.
     const autos = settingsRow?.automations;
+    // The business's language for the offer text (Arabic pilot); Hebrew stays exactly as it was.
+    const lang = langOfSettings(settingsRow);
+    const other = lang === "ar" || lang === "en";
     if (autos && typeof autos === "object" && autos.paused === true) {
       console.log(`[slots/offer] skipped: automations paused for tenant ${tenantId}`);
       return Response.json({ success: true, skipped: true, reason: "automations_paused", sent: 0 });
@@ -285,8 +290,9 @@ export async function POST(request) {
           name: c.name || "(ללא שם)",
           phone: c.phone ? c.phone.slice(0, 3) + "****" + c.phone.slice(-3) : "",
         })),
-        message:
-          `שלום${sampleName ? ` ${sampleName}` : ""}! ✦
+        message: other
+          ? `${promo.hello(lang, sampleName || "")}\n${promo.slotOffer(lang, clinic, service, nicePreview, hhPreview)}\n${promo.slotOfferTake(lang)}\n<link>\n\n${MARKETING_FOOTER}`
+          : `שלום${sampleName ? ` ${sampleName}` : ""}! ✦
 ` +
           `כאן ${clinic} — התפנה תור${service ? ` ל${service}` : ""} ב-${nicePreview} בשעה ${hhPreview}.
 ` +
@@ -343,7 +349,7 @@ export async function POST(request) {
         slot: { date: slotDate, time: hh, service: service || null },
         // The body without the link; each candidate's claim link is appended
         // per client at send time so edits keep every link personal.
-        messageTemplate:
+        messageTemplate: other ? `${promo.slotOffer(lang, clinic, service, niceDate, hh)}\n${promo.slotOfferTake(lang)}` :
           `כאן ${clinic} — התפנה תור${service ? ` ל${service}` : ""} ב-${niceDate} בשעה ${hh}.
 ` +
           `רוצה אותו? לחצי כאן לתפוס — הראשונה שתלחץ, התור שלה:`,
@@ -376,13 +382,15 @@ export async function POST(request) {
       if (insErr || !offer?.token) { failed++; continue; }
 
       const claimUrl = `${origin}/claim/${offer.token}`;
-      const message =
+      const message = other
+        ? `${promo.hello(lang, cand.name || "")}\n${promo.slotOffer(lang, clinic, service, niceDate, hh)}\n${promo.slotOfferTake(lang)}\n${claimUrl}\n\n${MARKETING_FOOTER}`
+        :
         `שלום${cand.name ? ` ${cand.name}` : ""}! ✦\n` +
         `כאן ${clinic} — התפנה תור${service ? ` ל${service}` : ""} ב-${niceDate} בשעה ${hh}.\n` +
         `רוצה אותו? לחצי כאן לתפוס — הראשונה שתלחץ, התור שלה:\n${claimUrl}\n\n${MARKETING_FOOTER}`;
 
       const res = await sendWhatsApp(cand.phone, message, {
-        name: cand.name, type: "slot_offer", tenantId,
+        name: cand.name, type: "slot_offer", tenantId, lang,
       });
       // "slot_offer" is outreach, never a utility type, so this is always
       // `queued` today - counted as a success here (the offer is real, the

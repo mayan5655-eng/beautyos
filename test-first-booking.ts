@@ -73,7 +73,7 @@ ok('not two checklists: the 8-step card is on Today only when the 3-step card is
   assert.equal(showSetupOnToday('hidden', 8, 8), false, 'a finished checklist leaves Today, as before');
   const a = rd('app/beautyos.jsx');
   assert.match(a, /const setupOnToday = fbView !== "pending" && showSetupOnToday\(fbView, setupDone, setupTotal\);/);
-  assert.match(a, /\{setupOnToday && \(\n <div className="glass-card card-boxed card-boxed-accent" style=\{\{order:7/);
+  assert.match(a, /\{setupOnToday && \(\n <div className="glass-card card-boxed card-boxed-accent" style=\{\{order:HOME_ORDER\.setup/);
   assert.doesNotMatch(a, /\{setupDone < setupTotal && \(/, 'the dashboard checklist no longer decides on its own');
   // neither card is decided before the whole history and this phone's record are in (no flash of the wrong one)
   assert.match(a, /\(!settings\?\.tenant_id \|\| firstLocal === null \|\| !historyReady\) \? "pending"/);
@@ -96,7 +96,8 @@ ok('the card is wired to the real screens', () => {
   // the day-1 and day-10 "send your link" nudges do not repeat the card
   // "|| tillOnly": the till-only view (lib/viewMode.ts) quiets the same two booking-link nudges.
   assert.match(a, /quietKeys=\{fbShowing(\|\|tillOnly)?\?\["day1","day10"\]:null\}/);
-  assert.match(rd('app/TrialNudge.jsx'), /if \(Array\.isArray\(quietKeys\) && quietKeys\.includes\(nudge\.key\)\) return null;/);
+  // Since owner decision 3 the quiet keys feed `wants` (one account banner at a time), and nothing shows without it.
+  assert.match(rd('app/TrialNudge.jsx'), /const wants = [^\n]*!\(Array\.isArray\(quietKeys\) && quietKeys\.includes\(nudge\.key\)\)/);
 });
 
 ok('the video link points at a real tutorial', () => {
@@ -104,7 +105,7 @@ ok('the video link points at a real tutorial', () => {
   assert.match(c, /href=\{tutorialHref\("clients"\)\}/);
   assert.equal(tutorialHref('clients'), '/tutorials#t-clients');
   assert.equal(TUTORIAL_TITLES.clients, 'הוספת לקוחות');
-  assert.ok(c.includes('▶ סרטון: הוספת לקוחות'));
+  assert.ok(c.includes('סרטון: הוספת לקוחות'));
 });
 
 ok('copy: the three step titles, feminine, no em or en dashes', () => {

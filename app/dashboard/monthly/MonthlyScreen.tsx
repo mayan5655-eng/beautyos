@@ -130,6 +130,15 @@ export default function MonthlyScreen() {
                     )}
                   </section>
 
+                  {r.bot && (
+                    <section aria-label={tr("בוט הווטסאפ")} data-testid="monthly-bot" style={{ ...card, marginTop: 14 }}>
+                      <h2 style={h2}>{tr("בוט הווטסאפ")}</h2>
+                      <p style={{ fontSize: 'var(--t-sm)', color: 'var(--ink)', margin: '8px 0 0' }}>
+                        {r.bot.bookings === 1 ? tr("תור אחד נקבע דרך הבוט") : tr("{0} תורים נקבעו דרך הבוט", [r.bot.bookings])}
+                        {r.bot.income > 0 ? `, ${tr("ושולמו עליהם {0}", [money(r.bot.income)])}` : ''}
+                      </p>
+                    </section>
+                  )}
                   {(r.products || r.vouchers) && (
                     <section aria-label={tr("מוצרים ושוברים")} data-testid="monthly-extras" style={{ ...card, marginTop: 14, display: 'flex', flexDirection: 'column', gap: 6 }}>
                       {r.products && (
@@ -152,11 +161,11 @@ export default function MonthlyScreen() {
                 </>
               )}
 
-              <section aria-label={tr("לקוחות שלא חזרו")} data-testid="monthly-lapsed" style={{ ...card, marginTop: 14 }}>
-                <h2 style={h2}>{tr("לקוחות שלא חזרו")}</h2>
+              <section aria-label={tr("לקוחות שמזמן לא הגיעו")} data-testid="monthly-lapsed" style={{ ...card, marginTop: 14 }}>
+                <h2 style={h2}>{tr("לקוחות שמזמן לא הגיעו")}</h2>
                 <p style={{ fontSize: 'var(--t-xs)', color: 'var(--ink-3)', margin: '2px 0 0', lineHeight: 1.6 }}>{tr("נכון להיום: הביקור האחרון לפני יותר מ-")}{r.lapsed.minDays ?? 90} {tr("ימים ועד שנה, ואין להן תור עתידי.")}</p>
                 {r.lapsed.count === 0 ? (
-                  <p style={{ fontSize: 'var(--t-sm)', color: 'var(--ink-2)', margin: '8px 0 0' }}>{tr("אין כרגע לקוחות כאלה 🌸")}</p>
+                  <p style={{ fontSize: 'var(--t-sm)', color: 'var(--ink-2)', margin: '8px 0 0' }}>{tr("אין כרגע לקוחות כאלה")}</p>
                 ) : (
                   <>
                     <ul style={{ listStyle: 'none', padding: 0, margin: '10px 0 0', display: 'flex', flexDirection: 'column', gap: 6 }}>

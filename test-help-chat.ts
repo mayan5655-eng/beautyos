@@ -297,7 +297,7 @@ for (const id of Object.keys(TUTORIAL_TITLES)) assert.deepEqual(validVideoIds([i
     assert.ok(chat.includes(q), `suggested question ${q}`);
   }
   assert.ok(chat.includes('tutorialHref(') && chat.includes('target="_blank"'), 'video chips open the tutorial in a new tab');
-  assert.ok(chat.includes('▶ סרטון:'));
+  assert.ok(chat.includes('סרטון:'));
   assert.ok(chat.includes('onAskHuman('), 'a button hands her question to the human form');
   assert.ok(!/[–—]/.test(chat.replace(/\/\/.*$/gm, '')), 'no long dashes in the chat copy');
 }

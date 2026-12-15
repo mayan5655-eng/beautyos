@@ -39,11 +39,31 @@ const ZONE_RE: Record<ZoneKey, RegExp> = {
   eyes: new RegExp(`${P}(?:עיניים|העיניים|עין|עיני)${END}`),
 };
 
-/** The zones a line of report text names, in the fixed order above. */
+// An Arabic or English report (app/api/skin-scan/route.js tells the model to name places only as الجبين، الأنف، الخدين، الذقن،
+// منطقة العينين / forehead, nose, cheeks, chin, eye area). Arabic: the letters glued in front (و ف ب ل, then ال or لل) and a short
+// possessive ending (خديكِ); a word is whole when no Arabic letter or mark touches it.
+const AP = '(?:^|[^\\u0600-\\u06FF])[وفبل]{0,2}(?:ال|لل)?';
+const AEND = '(?:يكِ|يك|يها|يه|ي|كِ|ك|ها|ه)?(?=$|[^\\u0600-\\u06FF])';
+const ZONE_RE_AR: Record<ZoneKey, RegExp> = {
+  forehead: new RegExp(`${AP}(?:جبين|جبهة)${AEND}`),
+  nose: new RegExp(`${AP}(?:أنف|انف)${AEND}`),
+  cheeks: new RegExp(`${AP}(?:خدين|خدود|خدّين|خد|وجنتين|وجنتي|وجنة)${AEND}`),
+  chin: new RegExp(`${AP}ذقن${AEND}`),
+  eyes: new RegExp(`${AP}(?:عينين|عيون|عين)${AEND}`),
+};
+const ZONE_RE_EN: Record<ZoneKey, RegExp> = {
+  forehead: /\bforehead\b/i,
+  nose: /\bnose\b/i,
+  cheeks: /\bcheeks?\b/i,
+  chin: /\bchin\b/i,
+  eyes: /\b(?:eyes?|under-eye|eye area)\b/i,
+};
+
+/** The zones a line of report text names (Hebrew, Arabic or English), in the fixed order above. */
 export function zonesOf(text: unknown): ZoneKey[] {
   const s = typeof text === 'string' ? text : '';
   if (!s) return [];
-  return ZONES.map((z) => z.key).filter((k) => ZONE_RE[k].test(s));
+  return ZONES.map((z) => z.key).filter((k) => ZONE_RE[k].test(s) || ZONE_RE_AR[k].test(s) || ZONE_RE_EN[k].test(s));
 }
 
 export const LEVELS = ['קל', 'בינוני', 'בולט'] as const;

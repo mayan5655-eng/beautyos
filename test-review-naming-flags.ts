@@ -26,7 +26,7 @@ ok(side.includes('{id:"leads",    label:"פניות"}'), 'sidebar: פניות');
 ok(!/"לידים"/.test(bottom + side), 'leads is never "לידים" in a nav list');
 ok(app.includes('[["clients","לקוחות"],["leads","פניות"],["whatsapp","הודעות"]]'), 'the people chips already said פניות');
 ok(app.includes(`selector:'button[aria-label="קופה"]'`), 'the tour still finds the till button by its new label');
-ok(app.includes('{ type: "lead",    label: "פניות",   icon: "✦" }'), 'search results group: פניות');
+ok(app.includes('{ type: "lead",    label: "פניות",   icon: "•" }'), 'search results group: פניות');
 ok(!/primaryLabel:"פתחי לידים"/.test(app) && !/label:"פתחי לידים"/.test(app), 'no "פתחי לידים" button left');
 ok(!/source:"לידים"/.test(app), 'the attention list names the screen פניות');
 eq(SWITCHABLE_LABELS.leads, 'פניות', 'Settings toggle: פניות');

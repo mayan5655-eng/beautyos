@@ -2,12 +2,12 @@
 
 // app/UpgradesStore.jsx
 //
-// "שדרוגים ✨": what she can buy from Kalmea in one tap, and the small upgrade chip on each screen that has a metered feature.
+// "שדרוגים": what she can buy from Kalmea in one tap, and the small upgrade chip on each screen that has a metered feature.
 // Not treatment add-ons for her clients: this is Kalmea's own store, so it wears Kalmea's chrome (the --k-* palette), not her accent.
 //
 //   UpgradesStore (default)  the sheet, mounted once in app/beautyos.jsx. Opened by openUpgrades() (lib/upgradesStore.ts), optionally
 //                            straight at one pack's confirm sheet.
-//   UpgradeChip              "רוצה עוד רילסים? לחצי כאן ✨" under each metered screen (posts, reels, advisor, skin scan). Quiet below 80%
+//   UpgradeChip              "רוצה עוד רילסים? לחצי כאן" under each metered screen (posts, reels, advisor, skin scan). Quiet below 80%
 //                            of the month's amount, the stronger nudge from 80% and at the cap. Opens that screen's pack.
 //   UsageMeter               "השתמשת ב-7 מתוך 10 החודש" with a small bar.
 //   UpgradesEntry            the entry points: Settings (always, when the store has a card) and home (only when something runs out).
@@ -256,7 +256,7 @@ export function UpgradesEntry({ variant = 'settings', style }) {
           <button type="button" data-testid="upgrades-home-buy" data-pack={p.key} onClick={() => openUpgrades(p.key)} style={{ background: 'var(--k-green)', color: 'var(--k-cream)', border: 'none', borderRadius: 'var(--r-sm)', padding: '9px 14px', minHeight: 44, fontWeight: 700, fontSize: 'var(--t-sm)', cursor: 'pointer', fontFamily: 'inherit', textAlign: 'right' }}>
             <bdi>{level === 'full' ? addonButtonHe(ADDON_PACKS[p.key]) : pageChipHe(p.key, level)}</bdi>
           </button>
-          <button type="button" onClick={() => openUpgrades()} style={{ background: 'transparent', color: 'var(--ink-2)', border: '1px solid var(--line-2)', borderRadius: 'var(--r-sm)', padding: '9px 14px', minHeight: 44, fontWeight: 600, fontSize: 'var(--t-sm)', cursor: 'pointer', fontFamily: 'inherit' }}>{tr("כל השדרוגים ✨")}</button>
+          <button type="button" onClick={() => openUpgrades()} style={{ background: 'transparent', color: 'var(--ink-2)', border: '1px solid var(--line-2)', borderRadius: 'var(--r-sm)', padding: '9px 14px', minHeight: 44, fontWeight: 600, fontSize: 'var(--t-sm)', cursor: 'pointer', fontFamily: 'inherit' }}>{tr("כל השדרוגים")}</button>
         </div>
       </div>
     );
@@ -265,7 +265,7 @@ export function UpgradesEntry({ variant = 'settings', style }) {
     <button type="button" data-testid="upgrades-entry" onClick={() => openUpgrades()} style={{ display: 'flex', alignItems: 'center', gap: 10, width: '100%', background: 'var(--k-petal)', border: '1px solid var(--line)', borderRadius: 'var(--r-sm)', padding: '10px 12px', marginBottom: 14, cursor: 'pointer', fontFamily: 'inherit', textAlign: 'right', ...style }}>
       <span aria-hidden style={{ fontSize: 'var(--t-lg)', flexShrink: 0 }}>✨</span>
       <span style={{ flex: 1, minWidth: 0 }}>
-        <span style={{ display: 'block', fontSize: 'var(--t-sm)', fontWeight: 700, color: 'var(--ink)' }}>{tr("שדרוגים ✨")}</span>
+        <span style={{ display: 'block', fontSize: 'var(--t-sm)', fontWeight: 700, color: 'var(--ink)' }}>{tr("שדרוגים")}</span>
         <span style={{ display: 'block', fontSize: 'var(--t-sm)', color: 'var(--ink-2)' }}>{tr("עוד יצירות AI, תשלום שנתי ועוד, בלחיצה אחת")}</span>
       </span>
       <span aria-hidden style={{ color: 'var(--ink-2)', flexShrink: 0 }}>‹</span>
@@ -281,7 +281,7 @@ const text = { fontSize: 'var(--t-sm)', color: 'var(--ink-2)', lineHeight: 1.7 }
 const title = { fontSize: 'var(--t-md)', fontWeight: 700, color: 'var(--ink)' };
 
 /** The store's body, separate from the sheet so a test can render each state. */
-export function StoreBody({ d, view, busy, err, consentOk, isDemo, onView, onBuy, onAnnual, onConsent, onOpenCard, onOpenReferral, onClose }) {
+export function StoreBody({ d, view, busy, err, consentOk, isDemo, onView, onBuy, onAnnual, onConsent, onOpenCard, onOpenReferral, onOpenBot, onClose }) {
   const cards = storeCards(d);
   const demo = isDemo || d?.demo;
   const card = d?.card || null;
@@ -412,9 +412,19 @@ export function StoreBody({ d, view, busy, err, consentOk, isDemo, onView, onBuy
             </div>
           );
         }
+        if (c.kind === 'bot') {
+          return (
+            <div key="bot" data-testid="upgrade-card-bot" style={cardBox}>
+              <p style={title}>{tr("בוט ווטסאפ חכם")}</p>
+              <p style={{ ...text, marginTop: 2 }}>{tr("עונה ללקוחות שלך בווטסאפ בכל שעה ומציע להן תורים פנויים מהיומן.")} {tr("{0} לחודש", [priceHe(c.price)])}. {tr(priceNoteHe())}.</p>
+              {c.view === 'active' && <p style={{ ...text, color: 'var(--ink)', fontWeight: 700, marginTop: 8 }}>{tr("הבוט פעיל אצלך")}</p>}
+              <button type="button" data-testid="upgrade-bot" style={{ ...(c.view === 'active' ? ghostBtn : primaryBtn), width: '100%', marginTop: 10 }} onClick={onOpenBot}>{c.view === 'active' ? tr("לניהול הבוט") : c.view === 'lapsed' ? tr("להפעלה מחדש") : tr("לפרטים ולהפעלה")}</button>
+            </div>
+          );
+        }
         return (
           <div key="referral" data-testid="upgrade-card-referral" style={{ ...cardBox, background: 'var(--k-petal)' }}>
-            <p style={title}>{tr("חברה מביאה חברה 🌸")}</p>
+            <p style={title}>{tr("חברה מביאה חברה")}</p>
             <p style={{ ...text, marginTop: 2 }}>{tr("מזמינה קוסמטיקאית חברה, ואחרי התשלום הראשון שלה שתיכן מקבלות חודש במתנה.")}</p>
             <button type="button" data-testid="upgrade-referral" style={{ ...ghostBtn, width: '100%', marginTop: 10 }} onClick={onOpenReferral}>{tr("להזמנת חברה")}</button>
           </div>
@@ -424,7 +434,7 @@ export function StoreBody({ d, view, busy, err, consentOk, isDemo, onView, onBuy
   );
 }
 
-export default function UpgradesStore({ toast, isDemo, onOpenCard, onOpenReferral }) {
+export default function UpgradesStore({ toast, isDemo, onOpenCard, onOpenReferral, onOpenBot }) {
   const d = useUpgrades();
   const [open, setOpen] = useState(false);
   const [view, setView] = useState(null);
@@ -468,7 +478,7 @@ export default function UpgradesStore({ toast, isDemo, onOpenCard, onOpenReferra
     await loadUpgrades(true);
     try { window.dispatchEvent(new CustomEvent(UPGRADES_CHANGED_EVENT, { detail: { pack: key } })); } catch { /* old browser */ }
     setView({ kind: 'success', key });
-    toast?.('החבילה נוספה, אפשר להמשיך ליצור 🌸');
+    toast?.('החבילה נוספה, אפשר להמשיך ליצור');
   };
 
   // The answer was lost or is not a clear one: ask the server what happened to THIS request id. A few tries, a few seconds apart,
@@ -530,12 +540,13 @@ export default function UpgradesStore({ toast, isDemo, onOpenCard, onOpenReferra
   if (!open || typeof document === 'undefined') return null;
   return createPortal(
     <Sheet open={open} onClose={close} busy={busy} width={460} zIndex={STORE_Z} ariaLabel={tr("שדרוגים")}
-      title={view ? undefined : tr("שדרוגים ✨")} subtitle={view ? undefined : tr("חבילה שמוסיפים נכנסת לתוקף מיד, בלי התחייבות.")}>
+      title={view ? undefined : tr("שדרוגים")} subtitle={view ? undefined : tr("חבילה שמוסיפים נכנסת לתוקף מיד, בלי התחייבות.")}>
       <div data-testid="upgrades-store" style={{ paddingTop: view ? 4 : 0 }}>
         <StoreBody d={d} view={view} busy={busy} err={err} consentOk={consentOk} isDemo={isDemo}
           onView={goTo} onBuy={buy} onAnnual={switchAnnual} onConsent={setConsentOk}
           onOpenCard={() => { setOpen(false); goTo(null); onOpenCard?.(); }}
           onOpenReferral={() => { setOpen(false); goTo(null); onOpenReferral?.(); }}
+          onOpenBot={() => { setOpen(false); goTo(null); onOpenBot?.(); }}
           onClose={close} />
       </div>
     </Sheet>,

@@ -88,18 +88,19 @@ export const iso = (name: unknown) => `\u2068${String(name ?? '')}\u2069`;
 // ── The home routine (lib/skinScanView.ts) ────────────────────────────────
 // The scan writes free text per routine step ("סרום niacinamide 5%"). She tags each of her products with the step types it fits;
 // a step that names a type brings her products of that type. The match is a plain word list, never a guess at a brand.
+// Hebrew, English and Arabic words: a business that works in Arabic gets its scan report in Arabic (app/api/skin-scan).
 export const ROUTINE_TYPES = [
-  { key: 'cleanser', he: 'ניקוי', re: /ניקוי|מנקה|תרחיץ|סבון|קצף|cleanser|cleansing|micellar|מיסלר/i },
-  { key: 'toner', he: 'טונר', re: /טונר|מי פנים|toner|tonic|essence/i },
-  { key: 'serum', he: 'סרום', re: /סרום|serum|אמפול/i },
-  { key: 'moisturizer', he: 'קרם לחות', re: /לחות|קרם פנים|קרם הזנה|moistur|hydrat|ceramide/i },
-  { key: 'spf', he: 'הגנה מהשמש', re: /spf|הגנה מ?השמש|קרם הגנה|מסנן|sunscreen/i },
-  { key: 'eye', he: 'קרם עיניים', re: /קרם עיניים|לעיניים|סביב העיניים|eye/i },
-  { key: 'exfoliant', he: 'פילינג', re: /פילינג|קילוף|exfol|peel|\bAHA\b|\bBHA\b|glycolic|lactic|salicylic/i },
-  { key: 'mask', he: 'מסכה', re: /מסכה|מסיכה|mask/i },
-  { key: 'oil', he: 'שמן פנים', re: /שמן|\boil\b|squalane/i },
-  { key: 'retinol', he: 'רטינול', re: /רטינול|retin|bakuchiol/i },
-  { key: 'vitamin_c', he: 'ויטמין C', re: /ויטמין\s*c|vitamin\s*c|ascorb/i },
+  { key: 'cleanser', he: 'ניקוי', re: /ניקוי|מנקה|תרחיץ|סבון|קצף|cleanser|cleansing|micellar|מיסלר|غسول|منظف|تنظيف|صابون|رغوة|ميسيلار/i },
+  { key: 'toner', he: 'טונר', re: /טונר|מי פנים|toner|tonic|essence|تونر|ماء الورد|مياه الورد/i },
+  { key: 'serum', he: 'סרום', re: /סרום|serum|אמפול|سيروم|سيرم|أمبول/i },
+  { key: 'moisturizer', he: 'קרם לחות', re: /לחות|קרם פנים|קרם הזנה|moistur|hydrat|ceramide|مرطب|ترطيب|كريم الوجه|كريم مغذي|سيراميد/i },
+  { key: 'spf', he: 'הגנה מהשמש', re: /spf|הגנה מ?השמש|קרם הגנה|מסנן|sunscreen|واقي الشمس|واقي شمس|حماية من الشمس|كريم الحماية/i },
+  { key: 'eye', he: 'קרם עיניים', re: /קרם עיניים|לעיניים|סביב העיניים|eye|كريم العين|كريم العينين|حول العينين|للعينين/i },
+  { key: 'exfoliant', he: 'פילינג', re: /פילינג|קילוף|exfol|peel|\bAHA\b|\bBHA\b|glycolic|lactic|salicylic|تقشير|مقشر/i },
+  { key: 'mask', he: 'מסכה', re: /מסכה|מסיכה|mask|ماسك|قناع/i },
+  { key: 'oil', he: 'שמן פנים', re: /שמן|\boil\b|squalane|زيت|سكوالان/i },
+  { key: 'retinol', he: 'רטינול', re: /רטינול|retin|bakuchiol|ريتينول|رتينول|باكوتشيول/i },
+  { key: 'vitamin_c', he: 'ויטמין C', re: /ויטמין\s*c|vitamin\s*c|ascorb|فيتامين\s*(?:c|سي)/i },
 ] as const;
 export type RoutineType = (typeof ROUTINE_TYPES)[number]['key'];
 const ROUTINE_KEYS = new Set<string>(ROUTINE_TYPES.map((t) => t.key));

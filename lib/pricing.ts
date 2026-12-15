@@ -111,3 +111,16 @@ export function addonPackForCallSite(callSite: string): AddonPack | null {
 export function addonButtonHe(p: AddonPack): string {
   return `עוד ${p.units} ${p.unitHe} ב-${priceHe(p.price)}`
 }
+
+// ── The WhatsApp bot, a monthly add-on (owner 2026-12-13: "כן תבנה את מסך הרכישה ב-149") ───────────────────────────────────────────
+// Not a pack: a subscription of its own on top of the plan, charged to the same saved card when she turns it on and again every month
+// until she cancels (lib/billing/service.ts buyBotAddon / renewBotAddons, table billing_recurring_addons). Our cost per business is
+// about 45 ₪ a month (GreenAPI partner instance $0.40/day, Claude about $0.001 a message).
+// OFF until the owner switches it on: NEXT_PUBLIC_BOT_ADDON=1 in Vercel (read by the server and the app; a redeploy is needed). Buying
+// also needs billing on (BILLING_UI_ENABLED), the connect screen's own switches (BOT_CONNECT_ENABLED, GREENAPI_WEBHOOK_SECRET) and
+// add_bot_addon_2026-12-13.sql.
+export const BOT_ADDON = { key: 'bot', price: 149, titleHe: 'בוט ווטסאפ חכם' } as const
+
+export function botAddonEnabled(env: Record<string, string | undefined> = { NEXT_PUBLIC_BOT_ADDON: process.env.NEXT_PUBLIC_BOT_ADDON }): boolean {
+  return String(env.NEXT_PUBLIC_BOT_ADDON || '').trim() === '1'
+}

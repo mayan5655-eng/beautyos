@@ -52,7 +52,7 @@ export default function BookingSourceReport({ appointments, receipts, clients, p
       {rows.length > 0 && tagged === 0 && <p style={{ fontSize: 'var(--t-xs)', color: 'var(--ink-3)', marginTop: 8 }}>{tr("עוד אין תורים מסומנים. מהיום, תורים מקישורים מסומנים יופיעו כאן לפי מקור.")}</p>}
       {top.length > 0 && (
         <div style={{ marginTop: 12 }}>
-          <p style={{ fontSize: 'var(--t-sm)', fontWeight: 700, color: 'var(--ink)', marginBottom: 6 }}>{tr("הביאו חברות 💛")}</p>
+          <p style={{ fontSize: 'var(--t-sm)', fontWeight: 700, color: 'var(--ink)', marginBottom: 6 }}>{tr("הביאו חברות")}</p>
           {top.map((t) => <p key={t.id} style={{ fontSize: 'var(--t-sm)', color: 'var(--ink-2)' }}>{t.name}: {t.n === 1 ? tr("חברה אחת") : tr("{0} חברות", [t.n])}</p>)}
         </div>
       )}

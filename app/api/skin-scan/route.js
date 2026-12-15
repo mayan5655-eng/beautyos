@@ -18,6 +18,7 @@ import { createClient as createSessionClient } from "@/lib/supabase/server";
 import { getQuotaStatus } from "@/lib/skinScanQuota";
 import { ACTIVE_OR_NULL } from "@/lib/serviceActive";
 import { MODELS } from "@/lib/ai/models";
+import { langOfSettings } from "@/lib/i18n/core";
 
 // Sonnet 5.5 thinks before it answers, so a call takes tens of seconds.
 export const maxDuration = 60;
@@ -41,6 +42,30 @@ const anthropic = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY });
 // the cosmetician for a fresh link; she copies it from Settings. That is the cost of closing the hole.
 
 const SCAN_CLOSING = "זו הערכה ראשונית, האבחון המלא בפגישה";
+
+// The business's language (settings.branding.language, lib/i18n/core.ts). A Hebrew business (the default, and any read that
+// fails) gets the prompt below exactly as it always was; an Arabic or English one gets ONE extra instruction appended, so her
+// client reads the report in the language the page speaks. Keys, enum values and her service names stay as they are: the page
+// reads concern_levels as קל / בינוני / בולט and books by matched_service. The client-facing lines this route returns stay
+// Hebrew here and are translated on the page (lib/skinScanRouteText.ts).
+const SCAN_LANGUAGE_NOTE = {
+  ar: `
+
+REPORT LANGUAGE (this overrides the instruction to write in Hebrew, including rule 7): the client reads Arabic. Write every text value of the JSON (skin_type, concerns, clinical_treatment, routine_morning, routine_evening) in simple, warm Modern Standard Arabic as used in Arab beauty clinics in Israel, addressing the client in the feminine. Use Arabic letters, and Latin letters only for ingredient names (for example niacinamide, SPF 30). For places on the face use only: الجبين، الأنف، الخدين، الذقن، منطقة العينين. Keep exactly as they are: every JSON key, the numbers, concern_levels (each one of the Hebrew words קל, בינוני or בולט), and matched_service (the service name exactly as it appears in the business list, or empty).`,
+  en: `
+
+REPORT LANGUAGE (this overrides the instruction to write in Hebrew, including rule 7): the client reads English. Write every text value of the JSON (skin_type, concerns, clinical_treatment, routine_morning, routine_evening) in plain, warm English. For places on the face use only: forehead, nose, cheeks, chin, eye area. Keep exactly as they are: every JSON key, the numbers, concern_levels (each one of the Hebrew words קל, בינוני or בולט), and matched_service (the service name exactly as it appears in the business list, or empty).`,
+};
+
+/** The business's language for the report: 'he' unless her settings say 'ar' or 'en'. A failed read is Hebrew. */
+async function reportLangOf(tenantId) {
+  try {
+    const { data } = await supabase.from("settings").select("branding").eq("tenant_id", tenantId).limit(1);
+    return langOfSettings(data?.[0]);
+  } catch {
+    return "he";
+  }
+}
 
 export async function POST(request) {
   try {
@@ -137,13 +162,18 @@ export async function POST(request) {
     // every tenant's menu — so one business's services never leak into another's
     // prompt (and the prompt stays small/fast). Only the fields we use are read.
     let services = [];
+    let reportLang = "he";
     if (tenantId) {
-      const servicesRes = await supabase
-        .from("service_prices")
-        .select("name, price")
-        .eq("tenant_id", tenantId)
-        .or(ACTIVE_OR_NULL);
+      const [servicesRes, lang] = await Promise.all([
+        supabase
+          .from("service_prices")
+          .select("name, price")
+          .eq("tenant_id", tenantId)
+          .or(ACTIVE_OR_NULL),
+        reportLangOf(tenantId),
+      ]);
       services = servicesRes.data || [];
+      reportLang = lang;
     }
     const servicesText =
       services.length > 0
@@ -197,7 +227,8 @@ score = ציון עור כללי 0-100 (גבוה = מצב טוב). היי הוג
       model: MODELS.ideas,
       max_tokens: 8000,
       output_config: { effort: "low" },
-      system: systemPrompt,
+      // Hebrew: the prompt above, unchanged. Arabic / English: the same prompt plus one language instruction.
+      system: reportLang === "ar" || reportLang === "en" ? systemPrompt + SCAN_LANGUAGE_NOTE[reportLang] : systemPrompt,
       messages: [
         {
           role: "user",
@@ -267,7 +298,8 @@ score = ציון עור כללי 0-100 (גבוה = מצב טוב). היי הוג
         { status: 422 }
       );
     }
-    if (report.valid === false || !hasForeignScript(report)) break;
+    // An Arabic report is MEANT to carry Arabic letters: the stray-letter check is for Hebrew and English reports only.
+    if (report.valid === false || reportLang === "ar" || !hasForeignScript(report)) break;
     console.warn("[skin-scan] Arabic-script letters in the report, attempt " + (attempt + 1));
     report = null;
     }

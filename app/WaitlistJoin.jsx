@@ -38,7 +38,7 @@ export default function WaitlistJoin({ tenantId, service, preferredDate, pc, pcT
         body: JSON.stringify({ tenantId, name: name.trim(), phone: phone.trim(), service, preferredDate: preferredDate || null, days, window: windowKey }),
       });
       const r = await res.json().catch(() => ({}));
-      if (!r.success) { setErr(r.error || tr("משהו נתקע אצלנו, אפשר לנסות שוב בעוד רגע")); return; }
+      if (!r.success) { setErr(r.error ? tr(r.error) : tr("משהו נתקע אצלנו, אפשר לנסות שוב בעוד רגע")); return; }
       setDone(r.already ? "already" : r.windowSaved === false ? "added-nowindow" : "added");
     } catch {
       setErr(tr("משהו נתקע אצלנו, אפשר לנסות שוב בעוד רגע"));

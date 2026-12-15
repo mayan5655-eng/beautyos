@@ -21,7 +21,7 @@ const t = (name: string, fn: () => void) => { fn(); n++; };
 
 const ALL_TABS = ['dashboard', 'insights', 'calendar', 'clients', 'leads', 'cashier', 'tax', 'whatsapp', 'campaigns', 'community', 'packages', 'protocols', 'advisor', 'help'];
 const MORE = ['insights', 'tax', 'packages', 'protocols', 'advisor', 'community', 'help'];
-const GROUPS = ['business', 'page', 'booking', 'payments', 'messages', 'clients', 'connections', 'advanced'];
+const GROUPS = ['business', 'page', 'booking', 'payments', 'messages', 'clients', 'account'];
 const till = { automations: { view_mode: 'till_only', loyalty: { enabled: true } } };
 
 // ── 1. Default unchanged ─────────────────────────────────────────────────────
@@ -47,7 +47,7 @@ t('till-only hides the diary, leads, messages, content, insights and advisor', (
   for (const id of ['dashboard', 'cashier', 'clients', 'tax', 'packages', 'help']) assert.equal(viewAllowsTab(till, id), true, `${id} kept`);
   assert.equal(viewAllowsSettingsGroup(till, 'page'), false);
   assert.equal(viewAllowsSettingsGroup(till, 'messages'), false);
-  for (const g of ['business', 'booking', 'payments', 'clients', 'connections', 'advanced']) assert.equal(viewAllowsSettingsGroup(till, g), true, g);
+  for (const g of ['business', 'booking', 'payments', 'clients', 'account']) assert.equal(viewAllowsSettingsGroup(till, g), true, g);
 });
 
 t('till-only bottom bar and more sheet', () => {
@@ -115,7 +115,9 @@ t('beautyos.jsx uses the view preference in every nav list and on the home scree
   assert.match(src, /\.map\(t=>\(viewAllowsSettingsGroup\(settings,t\.k\)&&/, 'settings group tabs');
   assert.match(src, /activeTab==="dashboard"&&tillOnly&&\(<div data-testid="till-only-home"/, 'till-only home');
   assert.match(src, /!tillOnly&&activeTab==="dashboard"&&\(<div className="today-stack"/, 'full home only when not till-only');
-  assert.match(src, /handleOpenCashier\(null\)\} style=\{\{background:pcGrad[^}]*\}\}>✦ תשלום חדש/, 'sale without an appointment from home');
+  // "+" since the 2026-12-03 design pass (it was "✦").
+  // The runner reads the source with tr("…") unwrapped, so both spellings are accepted.
+  assert.match(src, /handleOpenCashier\(null\)\} style=\{\{background:pcGrad[^}]*\}\}>(?:\{tr\("\+ תשלום חדש"\)\}|\+ תשלום חדש)/, 'sale without an appointment from home');
   assert.match(src, /\{!tillOnly&&\(\s*<aside className="sidebar-aside desktop-only"/, 'desktop diary panel hidden');
   assert.match(src, /\{!tillOnly&&<button data-tour="booking-link"/, 'booking link not promoted');
   assert.match(src, /data-testid="view-mode-setting"/);

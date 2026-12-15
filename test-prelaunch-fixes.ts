@@ -47,9 +47,9 @@ ok('payments export button is Hebrew', () => {
   assert.doesNotMatch(a, /ייצוא Excel/);
 });
 
-ok('the posts-and-templates subtitle no longer ends with the "בלי AI" wording and keeps the rest', () => {
+ok('the posts-and-templates subtitle is gone (owner decision 13), and the "בלי AI" wording with it', () => {
   const a = rd('app/beautyos.jsx');
-  assert.match(a, />תבניות מוכנות בצבעים שלך, העיצובים שלך ופוסטים לשבוע<\/p>/);
+  assert.doesNotMatch(a, />תבניות מוכנות בצבעים שלך, העיצובים שלך ופוסטים לשבוע<\/p>/);
   assert.doesNotMatch(a, /ופוסטים לשבוע — בלי AI/);
 });
 

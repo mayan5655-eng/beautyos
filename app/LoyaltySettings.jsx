@@ -35,7 +35,7 @@ export default function LoyaltySettings({ settings, onChange, serviceNames = [],
     <div data-testid="loyalty-settings" style={box}>
       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 10 }}>
         <div style={{ minWidth: 0 }}>
-          <p style={{ fontSize: 'var(--t-md)', fontWeight: 700, color: 'var(--ink)', margin: 0 }}>{tr("🎁 כרטיסיית נאמנות")}</p>
+          <p style={{ fontSize: 'var(--t-md)', fontWeight: 700, color: 'var(--ink)', margin: 0 }}>{tr("כרטיסיית נאמנות")}</p>
           <p style={hint}>{tr("כל כמה ביקורים מגיעה ללקוחה מתנה. הביקורים נספרים לבד מאישורי התשלום.")}</p>
         </div>
         <button type="button" role="switch" aria-checked={cfg.enabled} aria-label={tr("כרטיסיית נאמנות")} data-testid="loyalty-toggle" onClick={() => set({ enabled: !cfg.enabled })}

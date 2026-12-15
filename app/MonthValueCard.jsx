@@ -8,15 +8,16 @@ import { useMemo } from 'react';
 import { monthValue, monthOf, monthValueLines } from '@/lib/monthValue';
 import { tr, trv } from "@/lib/i18n/tr";
 
-export default function MonthValueCard({ appointments, receipts, clients, ready, style }) {
+// embedded: a section inside the home screen's one money card (owner decision 2, 2026-12-15), without a card of its own.
+export default function MonthValueCard({ appointments, receipts, clients, ready, style, embedded = false }) {
   const lines = useMemo(() => {
     if (!ready) return [];
     return monthValueLines(monthValue({ appointments, receipts, clients, month: monthOf(new Date()) }));
   }, [appointments, receipts, clients, ready]);
   if (lines.length === 0) return null;
   return (
-    <section className="glass-card card-boxed" aria-label={tr("מה קלמיה עשתה בשבילך החודש")} data-testid="month-value"
-      style={{ padding: '14px 17px', marginBottom: 12, maxWidth: 1180, marginInline: 'auto', width: '100%', boxSizing: 'border-box', ...style }}>
+    <section className={embedded ? undefined : 'glass-card card-boxed'} aria-label={tr("מה קלמיה עשתה בשבילך החודש")} data-testid="month-value"
+      style={embedded ? style : { padding: '14px 17px', marginBottom: 12, maxWidth: 1180, marginInline: 'auto', width: '100%', boxSizing: 'border-box', ...style }}>
       <p style={{ fontFamily: "var(--font-frank),'Frank Ruhl Libre',serif", fontWeight: 700, fontSize: 17, color: 'var(--ink)', margin: '0 0 8px' }}>
         {tr("מה קלמיה עשתה בשבילך החודש")}
       </p>

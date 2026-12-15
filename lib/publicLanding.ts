@@ -191,7 +191,7 @@ export function wazeHref(address: string): string {
 /** The message the chips build. With nothing picked it is a plain "I'd like to book". */
 export function planMessage(businessName: string, treatments: string[], polishColor?: string | null): string {
   const lines: string[] = [];
-  lines.push(businessName ? `היי ${businessName}! 🌸` : 'היי! 🌸');
+  lines.push(businessName ? `היי ${businessName}!` : 'היי!');
   if (!treatments.length) {
     lines.push('אשמח לקבוע תור.');
   } else if (treatments.length === 1) {

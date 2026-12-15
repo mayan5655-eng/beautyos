@@ -303,4 +303,29 @@ const makeDb = (extraClients: any[] = [], automations: any = { greetings: { birt
   assert.equal((kept.automations as any).greetings.birthday.enabled, true, 'the stored greetings survive the save');
 }
 
+// The Arab sector's holidays: real dates, their own wish in each language, Eids ticked by default for an Arabic business.
+{
+  const { nextOccurrence, holidayByKey } = await import('./lib/design/holidays.ts');
+  const G = await import('./lib/greetings/greetings.js');
+  const at = (k: string, from: string) => nextOccurrence(holidayByKey(k)!, new Date(from))?.toISOString().slice(0, 10);
+  assert.equal(at('eid_al_fitr', '2026-01-01'), '2026-03-20');
+  assert.equal(at('eid_al_adha', '2026-01-01'), '2026-05-27');
+  assert.equal(at('eid_al_fitr', '2026-12-13'), '2027-03-09');
+  assert.equal(at('christmas', '2026-12-13'), '2026-12-25');
+  assert.equal(at('new_year', '2026-12-13'), '2027-01-01');
+  assert.ok(holidaysBetween(new Date('2027-03-01T08:00:00Z'), 10).some((h) => h.key === 'eid_al_fitr'));
+  assert.ok(!isYomTov('2027-03-09'), 'an Eid is not a yom tov: greetings to clients still go out');
+  assert.deepEqual(G.normalizeGreetings({}, 'ar').holiday.holidays, ['eid_al_fitr', 'eid_al_adha']);
+  assert.deepEqual(G.normalizeGreetings({}, 'he').holiday.holidays, G.DEFAULT_HOLIDAYS);
+  assert.deepEqual(G.normalizeGreetings({ holiday: { holidays: ['christmas', 'bogus'] } }, 'ar').holiday.holidays, ['christmas']);
+  assert.equal(G.holidayChoicesFor('ar')[0].key, 'eid_al_fitr');
+  assert.equal(G.holidayChoicesFor('he')[0].key, 'rosh_hashana');
+  const cfg = G.normalizeGreetings({ holiday: { enabled: true } }, 'ar');
+  const ar = G.buildGreeting({ occasion: 'holiday', cfg, name: 'سلمى', businessName: 'عيادة نور', holidayKey: 'eid_al_adha', lang: 'ar' });
+  assert.match(ar, /عيد أضحى مبارك من عيادة نور/);
+  assert.match(G.buildGreeting({ occasion: 'holiday', cfg, name: 'Mia', businessName: 'Nour', holidayKey: 'christmas', lang: 'en' }), /Merry Christmas from Nour/);
+  assert.match(G.buildGreeting({ occasion: 'holiday', cfg, name: 'מאיה', businessName: 'נור', holidayKey: 'eid_al_fitr', lang: 'he' }), /עיד מובארכ מנור/);
+  assert.match(G.buildGreeting({ occasion: 'holiday', cfg, name: 'سلمى', businessName: 'نور', holidayKey: 'pesach', lang: 'ar' }), /كل عام وأنتِ بخير/, 'a Jewish holiday keeps the general Arabic wish');
+}
+
 console.log('client greetings: ok');

@@ -23,12 +23,17 @@ import { buildBotMessages, loadRecentTurns, recordInbound } from "../../../lib/w
 import { sendWhatsApp } from "../../../lib/whatsapp";
 import { dayHoursFrom } from "@/lib/businessHours";
 import { buildSystemPrompt } from "@/lib/botPrompt";
+import { botSlotsBlock } from "@/lib/botSlotsServer";
+import { botAutoEnabled, botAutoOn, parseVerdict, decideBotAutoSend } from "@/lib/botAuto";
 import { ACTIVE_OR_NULL } from "@/lib/serviceActive";
 import { hit } from "@/lib/rateLimit";
 import { isAuthorizedWebhook, webhookUnauthorized } from "../../../lib/webhookAuth";
-import { optOutFields, isOptOutReply } from "../../../lib/marketingConsent";
+import { optOutFields, isOptOutReply, optOutAckText } from "../../../lib/marketingConsent";
 import { phoneVariants } from "../../../lib/clientData";
+import { langOfSettings } from "@/lib/i18n/core";
 import { mapGreenApiDeliveryStatus } from "../../../lib/greenApi/deliveryStatus.ts";
+import { readBotAddonRow } from "@/lib/botAccess";
+import { botAddonExpired, israelDate } from "@/lib/botAddon";
 
 const supabase = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_URL,
@@ -144,7 +149,13 @@ async function generateReply({ message, clientName, tenantId, history = [] }) {
     settingsRes.data && settingsRes.data.length > 0 ? settingsRes.data[0] : {};
   const services = servicesRes.data || [];
 
-  const systemPrompt = buildSystemPrompt({ settings, services, tenantId, appUrl: APP_URL });
+  // Real free times for the treatment she asked about (lib/botSlots.ts). "" unless BOT_BOOKING_ENABLED and this business is
+  // listed in BOT_BOOKING_TENANTS: the prompt is then exactly as before. Her message first, then her earlier ones, newest first.
+  const texts = [message, ...history.filter((t) => t.role === "user").map((t) => t.text).reverse()];
+  const slotsBlock = await botSlotsBlock({ db: supabase, env: process.env, tenantId, settings, services, texts, appUrl: APP_URL });
+  // Stage 2 (lib/botAuto.ts): when the bot may send by itself for this business, it marks its own answer simple or "for her".
+  const autoVerdict = botAutoEnabled(process.env, tenantId) && botAutoOn(settings);
+  const systemPrompt = buildSystemPrompt({ settings, services, tenantId, appUrl: APP_URL, slotsBlock, autoVerdict });
 
   // tenantId here is VERIFIED: the caller resolved it server-side from the
   // GreenAPI instance id on the inbound webhook, not from anything the sender
@@ -164,19 +175,24 @@ async function generateReply({ message, clientName, tenantId, history = [] }) {
   // the client's message stays for her to answer by hand. Cut off mid-reply ("max_tokens") is treated the same way.
   if (aiResponse.stop_reason === "refusal" || aiResponse.stop_reason === "max_tokens") {
     console.warn(`[whatsapp-webhook] no bot reply for tenant ${tenantId}: stop_reason=${aiResponse.stop_reason}`);
-    return "";
+    return { reply: "", auto: false };
   }
 
-  return aiResponse.content
+  const text = aiResponse.content
     .map((b) => (b.type === "text" ? b.text : ""))
     .filter(Boolean)
     .join("\n")
     .trim();
+  if (!autoVerdict) return { reply: text, auto: false };
+  // The verdict line never reaches the client or her queue. Whether this one goes out by itself is decided in code.
+  const { reply, simple } = parseVerdict(text);
+  const decision = decideBotAutoSend({ env: process.env, tenantId, settings, clientText: message, reply, simple, appUrl: APP_URL });
+  return { reply, auto: decision.auto };
 }
 
 // Records "הסר" for one business: her client cards and leads with this phone stop getting marketing. With ack, a short "removed"
 // message goes back once (not again if she was already removed).
-async function recordOptOut(tenantId, senderChatId, senderName, ack) {
+async function recordOptOut(tenantId, senderChatId, senderName, ack, text = "") {
   try {
     const variants = phoneVariants(senderToPhone(senderChatId));
     if (!variants.length) return;
@@ -192,7 +208,10 @@ async function recordOptOut(tenantId, senderChatId, senderName, ack) {
     const { error: leadErr } = await supabase.from("leads").update(optOutFields()).eq("tenant_id", tenantId).in("phone", variants);
     if (leadErr && !/marketing_opted_out_at|schema cache|does not exist/i.test(leadErr.message || "")) console.error("[whatsapp-webhook] lead opt-out not recorded:", leadErr.message);
     if (ack && ((cards || []).length === 0 || fresh.length > 0)) {
-      await sendWhatsApp(senderToPhone(senderChatId), "הוסרת מרשימת ההודעות. מעכשיו לא יישלחו אלייך הודעות שיווק. תזכורות לתורים ימשיכו להגיע.", { name: senderName || "לקוחה", type: "marketing_optout_ack", tenantId });
+      // The business's language (settings.branding.language): an English business answers "stop" in English. Best effort: Hebrew if unread.
+      let lang = "he";
+      try { const { data: st } = await supabase.from("settings").select("branding").eq("tenant_id", tenantId).maybeSingle(); lang = langOfSettings(st); } catch { /* Hebrew */ }
+      await sendWhatsApp(senderToPhone(senderChatId), optOutAckText(text, lang), { name: senderName || "לקוחה", type: "marketing_optout_ack", tenantId });
     }
   } catch (e) { console.error("[whatsapp-webhook] opt-out failed:", e?.message); }
 }
@@ -277,7 +296,7 @@ export async function POST(request) {
     }
     if (!tenantId && centralTenants.length > 1 && isOptOutReply(text)) {
       for (const t of centralTenants) await recordOptOut(t, senderChatId, senderName, false);
-      await sendWhatsApp(senderToPhone(senderChatId), "הוסרת מרשימת ההודעות. מעכשיו לא יישלחו אלייך הודעות שיווק. תזכורות לתורים ימשיכו להגיע.", { name: senderName || "לקוחה", type: "marketing_optout_ack", tenantId: centralTenants[0] });
+      await sendWhatsApp(senderToPhone(senderChatId), optOutAckText(text), { name: senderName || "לקוחה", type: "marketing_optout_ack", tenantId: centralTenants[0] });
       return Response.json({ ok: true, optOut: true, tenants: centralTenants.length });
     }
 
@@ -294,7 +313,7 @@ export async function POST(request) {
       // The same cap as the bot below: a loop of "הסר" must not become a loop of lookups and acknowledgements.
       const optBurst = hit(`wa-optout:${tenantId}:${senderToPhone(senderChatId) || senderChatId}`, { limit: 5, windowMs: 10 * 60_000 });
       if (!optBurst.ok) return Response.json({ ok: true, optOut: "rate-limited" });
-      await recordOptOut(tenantId, senderChatId, senderName, true);
+      await recordOptOut(tenantId, senderChatId, senderName, true, text);
       return Response.json({ ok: true, optOut: true });
     }
 
@@ -304,6 +323,14 @@ export async function POST(request) {
     if (centralId && String(idInstance) === centralId && process.env.CENTRAL_BOT_ENABLED !== "1") {
       return Response.json({ ok: true, botOff: "central" });
     }
+
+    // The bot is a paid monthly add-on (lib/pricing.ts BOT_ADDON). A business that bought it and whose month ran out (a declined renewal,
+    // or a cancel past its end) gets no more bot answers; her number stays connected and "הסר" above still works. No add-on row at all
+    // (the pilot list, a number mapped by hand) is never stopped here, and a read error never stops a paying business's bot.
+    try {
+      const paid = await readBotAddonRow(supabase, tenantId);
+      if (botAddonExpired(paid.row, israelDate())) return Response.json({ ok: true, botOff: "unpaid" });
+    } catch (e) { console.error("[whatsapp-webhook] bot add-on check failed:", e?.message); }
 
     // Respect the tenant's bot on/off switch and active hours
     const active = await shouldBotReply(tenantId);
@@ -356,7 +383,7 @@ export async function POST(request) {
     await recordInbound(supabase, { tenantId, phone: senderPhone, body: text, source: "greenapi" });
 
     // Generate the reply directly
-    const reply = await generateReply({ message: text, clientName: senderName, tenantId, history });
+    const { reply, auto } = await generateReply({ message: text, clientName: senderName, tenantId, history });
 
     if (!reply) {
       return Response.json({ ok: true, noReply: true });
@@ -368,6 +395,8 @@ export async function POST(request) {
       name: senderName || "לקוחה",
       type: "ai_agent_reply",
       tenantId,
+      // A simple answer she allowed to go out by itself (lib/botAuto.ts); otherwise a draft in her queue, as before.
+      botAuto: auto === true,
     });
 
     return Response.json({ ok: true });

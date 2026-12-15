@@ -135,6 +135,6 @@ ok(/STATUS: NOT RUN/.test(sql), 'migration: marked as not run');
 
 // ── Copy ───────────────────────────────────────────────────────────────────
 for (const t of [SERVICE_BUFFER_PENDING_HE, SERVICE_BUFFER_LABEL_HE]) ok(!/[–—]/.test(t), 'no en or em dashes: ' + t);
-eq(SERVICE_BUFFER_LABEL_HE, 'זמן הפסקה אחרי הטיפול (דקות)', 'the label she asked for');
+eq(SERVICE_BUFFER_LABEL_HE, 'זמן בין טיפולים (דקות)', 'the label she asked for (renamed from "הפסקה", owner decision 6)');
 
 console.log(`service buffer: passed ${passed} failed 0`);

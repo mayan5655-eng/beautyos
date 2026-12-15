@@ -12,14 +12,14 @@ ok('calendar card: payment is the main action; the timer is in "עוד" unless i
   const i = app.indexOf('const running=canTime&&!!appt.actual_start_at;');
   assert.ok(i > 0);
   const card = app.slice(i, i + 4000);
-  assert.match(card, /\{running&&!paidRcpt\?\(\s*<button onClick=\{stop\(\(\)=>handleFinishTreatment\(appt\)\)\} style=\{main\}>⏹ סיימתי<\/button>/);
+  assert.match(card, /\{running&&!paidRcpt\?\(\s*<button onClick=\{stop\(\(\)=>handleFinishTreatment\(appt\)\)\} style=\{main\}>סיימתי<\/button>/);
   assert.match(card, /<button onClick=\{stop\(\(\)=>handleOpenCashier\(appt\)\)\} style=\{main\}>₪ לתשלום<\/button>/);
-  assert.match(card, /\{canTime&&!running&&<button onClick=\{stop\(\(\)=>handleStartTreatment\(appt\)\)\} style=\{ghost\}>▶ התחלתי<\/button>\}/);
+  assert.match(card, /\{canTime&&!running&&<button onClick=\{stop\(\(\)=>handleStartTreatment\(appt\)\)\} style=\{ghost\}>התחלתי<\/button>\}/);
 });
 
-ok('edit sheet: a running timer is the main button; "▶ התחלתי" is quiet at the bottom', () => {
+ok('edit sheet: a running timer is the main button; "התחלתי" is under "עוד פעולות" (owner decision 4, 2026-12-15)', () => {
   assert.match(app, /curLive&&cur\.actual_start_at&&!cur\.actual_end_at&&<button type="button" onClick=\{\(\)=>handleFinishTreatment\(cur\)\}/);
-  assert.match(app, /cur\.actual_end_at\|\|cur\.actual_start_at\) return null;/);
+  assert.match(app, /const canStart=curLive&&!\(cur\.date>today\)&&!\(cur\.actual_end_at\|\|cur\.actual_start_at\);/);
 });
 
 ok('floating microphone: hidden unless automations.feature_flags.voice_booking is true; no developer text', () => {
@@ -38,7 +38,7 @@ ok('setup checklist: five core steps decide Today; the three extras sit under "�
 });
 
 ok('Today: revenue only after the first payment of the day, after the question and the next client', () => {
-  assert.match(app, /\{fbView!=="active"&&todayTotals\.count>0&&<div className="glass-card card-boxed" style=\{\{order:3,/);
+  assert.match(app, /\{fbView!=="active"&&todayTotals\.count>0&&<div data-testid="home-money-today">/);
 });
 
 ok('till: titled "תשלום חדש", her most-used method, one-tap service chips, extras behind one line', () => {

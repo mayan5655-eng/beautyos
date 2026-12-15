@@ -13,9 +13,11 @@ import { readSubscriberRows } from '@/lib/subscribersData'
 import { sortSubscribers } from '@/lib/subscribers'
 import type { SubscriberRow } from '@/lib/subscribers'
 import type { FeedbackRow } from '@/lib/feedbackBanner'
+import { botDraftSummary, PILOT_DAYS } from '@/lib/pilotTest'
+import type { BotDrafts, BotDraftRow } from '@/lib/pilotTest'
 
 export type SubscribersPage =
-  | { ok: true; rows: SubscriberRow[]; notesAvailable: boolean; metricsAvailable: boolean; feedback: Record<string, FeedbackRow>; feedbackAvailable: boolean; now: string }
+  | { ok: true; rows: SubscriberRow[]; notesAvailable: boolean; metricsAvailable: boolean; feedback: Record<string, FeedbackRow>; feedbackAvailable: boolean; now: string; botDrafts: BotDrafts | null }
   | { ok: false }
 
 export async function loadSubscribers(): Promise<SubscribersPage> {
@@ -38,5 +40,11 @@ export async function loadSubscribers(): Promise<SubscribersPage> {
   const fb = await db.from('product_feedback').select('tenant_id, rating, answers, free_text, created_at')
   if (fb.error) console.error('[subscribers] product_feedback read failed:', fb.error.message)
   const feedback = Object.fromEntries(((fb.data || []) as FeedbackRow[]).map((row) => [row.tenant_id, row]))
-  return { ok: true, rows: sortSubscribers(r.rows, now), notesAvailable: r.notesAvailable, metricsAvailable: r.metricsAvailable, feedback, feedbackAvailable: !fb.error, now: now.toISOString() }
+  // The two-week test (lib/pilotTest.ts): the bot's replies, reduced to which business and what happened to them. Her own business
+  // is included on purpose, since the pilot runs on her clinic number. No message body, phone or client name is selected.
+  const since = new Date(now.getTime() - PILOT_DAYS * 86_400_000).toISOString()
+  const bot = await db.from('whatsapp_messages').select('tenant_id, status').eq('type', 'ai_agent_reply').gte('created_at', since).limit(5000)
+  if (bot.error) console.error('[subscribers] bot draft counts unavailable:', bot.error.message)
+  const botDrafts = bot.error ? null : botDraftSummary((bot.data || []) as BotDraftRow[])
+  return { ok: true, rows: sortSubscribers(r.rows, now), notesAvailable: r.notesAvailable, metricsAvailable: r.metricsAvailable, feedback, feedbackAvailable: !fb.error, now: now.toISOString(), botDrafts }
 }

@@ -40,7 +40,7 @@ export default function VoucherRedeemTill({ due, applied, onApplied, onCleared, 
     const over = voucherOverUsed(applied, due);
     return (
       <div data-testid="voucher-till-applied" style={{ background: pcTint, borderRadius: 'var(--r-sm)', padding: '10px 12px', marginBottom: 10 }}>
-        <p style={{ margin: 0, fontSize: 'var(--t-sm)', fontWeight: 700, color: 'var(--ink)' }}>{tr("🎁 שובר")} <span dir="ltr">{formatCode(applied.code)}</span>: {money(applied.amount)} {tr("ירדו מהתשלום")}</p>
+        <p style={{ margin: 0, fontSize: 'var(--t-sm)', fontWeight: 700, color: 'var(--ink)' }}>{tr("שובר")} <span dir="ltr">{formatCode(applied.code)}</span>: {money(applied.amount)} {tr("ירדו מהתשלום")}</p>
         <p style={{ margin: '2px 0 0', fontSize: 'var(--t-xs)', color: 'var(--ink-2)' }}>{tr("נשארו בשובר")} {money(applied.balanceAfter)}.</p>
         {over && <p role="alert" data-testid="voucher-till-over" style={{ margin: '4px 0 0', fontSize: 'var(--t-xs)', color: 'var(--danger)' }}>{VOUCHER_OVER_USED_HE}</p>}
         <button type="button" disabled={busy || isDemo} data-testid="voucher-till-undo" style={{ ...btn, minHeight: 36, padding: '6px 12px', marginTop: 6 }} onClick={async () => {
@@ -58,7 +58,7 @@ export default function VoucherRedeemTill({ due, applied, onApplied, onCleared, 
   }
 
   if (!open) {
-    return <button type="button" data-testid="voucher-till-open" onClick={() => setOpen(true)} style={{ ...btn, width: '100%', marginBottom: 10, borderStyle: 'dashed', color: 'var(--ink-2)' }}>{tr("🎁 תשלום בשובר מתנה")}</button>;
+    return <button type="button" data-testid="voucher-till-open" onClick={() => setOpen(true)} style={{ ...btn, width: '100%', marginBottom: 10, borderStyle: 'dashed', color: 'var(--ink-2)' }}>{tr("תשלום בשובר מתנה")}</button>;
   }
 
   const lookup = async () => {
@@ -91,7 +91,7 @@ export default function VoucherRedeemTill({ due, applied, onApplied, onCleared, 
 
   return (
     <div data-testid="voucher-till" style={{ background: 'var(--surface-2)', borderRadius: 'var(--r-sm)', padding: '10px 12px', marginBottom: 10, border: '1px solid var(--line)' }}>
-      <p style={{ margin: '0 0 6px', fontSize: 'var(--t-sm)', fontWeight: 700, color: 'var(--ink)' }}>{tr("🎁 תשלום בשובר מתנה")}</p>
+      <p style={{ margin: '0 0 6px', fontSize: 'var(--t-sm)', fontWeight: 700, color: 'var(--ink)' }}>{tr("תשלום בשובר מתנה")}</p>
       <div style={{ display: 'flex', gap: 6 }}>
         <input value={code} onChange={(e) => { setCode(e.target.value); setFound(null); setErr(''); }} onKeyDown={(e) => { if (e.key === 'Enter') lookup(); }}
           placeholder={tr("קוד השובר, למשל K7M4-X9Q2")} aria-label={tr("קוד השובר")} autoCapitalize="characters" autoComplete="off" spellCheck={false} style={{ ...inp, direction: 'ltr', textAlign: 'right', letterSpacing: '0.06em' }} />

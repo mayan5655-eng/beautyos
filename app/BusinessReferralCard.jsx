@@ -35,7 +35,7 @@ export default function BusinessReferralCard({ pc, pcTint, toast, isDemo }) {
   const box = { background: 'var(--surface)', border: '1px solid var(--line)', borderRadius: 'var(--r-md)', padding: '14px 16px', marginBottom: 12 };
   const text = { fontSize: 'var(--t-sm)', color: 'var(--ink-2)', lineHeight: 1.7 };
   const ghost = { background: 'var(--surface)', border: '1px solid var(--line-2)', borderRadius: 'var(--r-sm)', padding: '10px 14px', color: 'var(--ink)', fontWeight: 700, cursor: 'pointer', fontFamily: 'inherit', minHeight: 44, textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: 6 };
-  const title = <p style={{ fontSize: 'var(--t-md)', fontWeight: 700, color: 'var(--ink)', marginBottom: 6 }}>{tr("חברה מביאה חברה 🌸")}</p>;
+  const title = <p style={{ fontSize: 'var(--t-md)', fontWeight: 700, color: 'var(--ink)', marginBottom: 6 }}>{tr("חברה מביאה חברה")}</p>;
 
   if (s.failed) return <div id="business-referral" data-testid="referral-card" style={{ ...box, scrollMarginTop: 80 }}>{trv(title)}<p style={text}>{tr("לא הצלחנו לטעון את קישור ההזמנה. נסי שוב מאוחר יותר.")}</p></div>;
   if (s.ready === false) return <div id="business-referral" data-testid="referral-card" style={{ ...box, scrollMarginTop: 80 }}>{trv(title)}<p style={text}>{tr("ההזמנות לעסקים חברים עוד לא פעילות בחשבון. נעדכן כשהן זמינות.")}</p></div>;

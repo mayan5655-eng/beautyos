@@ -1,4 +1,4 @@
-// Verifies, by code (not by eye), that the 87 template seed images
+// Verifies, by code (not by eye), that the 90 template seed images
 // (scripts/generate-template-seed-images.ts) never crossed fields.
 //
 // First attempt at this test checked for the literal CLINIC_LIGHT /
@@ -32,7 +32,7 @@ const COSMETICS_WORDS = /\b(facials?|skincare|clinic(al)?|serums?|peels?|pigment
 
 const feed = TEMPLATES.filter((t) => t.format !== 'story');
 const withPhoto = feed.filter((t) => t.slots.some((s) => !s.consent));
-assert.equal(withPhoto.length, 87, 'same 87 the generation script and test-design-templates.ts already pin');
+assert.equal(withPhoto.length, 90, 'same 90 the generation script and test-design-templates.ts already pin');
 
 const stem = (k: string) => k.replace(/-(feed|story)$/, '');
 const rows = withPhoto.map((t) => ({
@@ -56,7 +56,7 @@ for (const r of rows) {
     assert.fail(`${r.stem}: unrecognised field combination "${r.field}"`);
   }
 }
-assert.equal(cosmeticsChecked, 45, 'cosmetics rows checked');
+assert.equal(cosmeticsChecked, 48, 'cosmetics rows checked');
 assert.equal(nailsChecked, 40, 'nails rows checked');
 assert.equal(dualChecked, 2, 'dual-field rows checked');
 
@@ -72,7 +72,7 @@ assert.equal(dualChecked, 2, 'dual-field rows checked');
 const styleText = fs.readFileSync('scripts/imageStyle.ts', 'utf8');
 const clinicInStyle = /\bclinic\b/i.test(styleText);
 console.log(clinicInStyle
-  ? '⚠ scripts/imageStyle.ts\'s shared STYLE prefix contains "clinic" - the literal opening words of all 87 prompts, all 40 nails ones included. Each nails aiHint still correctly says "a clean manicure table" right after it, so this is a wording choice, not a proven crossover - but it is real and worth a second look.'
+  ? '⚠ scripts/imageStyle.ts\'s shared STYLE prefix contains "clinic" - the literal opening words of all 90 prompts, all 40 nails ones included. Each nails aiHint still correctly says "a clean manicure table" right after it, so this is a wording choice, not a proven crossover - but it is real and worth a second look.'
   : 'shared STYLE prefix: no cosmetics-leaning wording found');
 
 // ── No two stems produced the byte-identical file ───────────────────────────
@@ -88,6 +88,6 @@ for (const r of rows) {
 for (const [hash, stems] of hashes) {
   assert.equal(stems.length, 1, `hash ${hash.slice(0, 12)} is shared by more than one stem: ${stems.join(', ')} - two templates produced the identical file`);
 }
-assert.equal(hashes.size, rows.length, 'every one of the 87 files is byte-distinct from every other');
+assert.equal(hashes.size, rows.length, 'every one of the 90 files is byte-distinct from every other');
 
 console.log(`seed image field separation: ok - ${cosmeticsChecked} cosmetics, ${nailsChecked} nails, ${dualChecked} dual, no vocabulary crossover, all ${hashes.size} files distinct`);

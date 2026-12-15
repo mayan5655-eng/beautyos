@@ -206,7 +206,47 @@ export const birthday: CreamDef = {
   deco: { asset: 'ribbon' },
 };
 
+// The Arab sector's holidays (pilot, Dec 2026). Dates: lib/design/holidays.ts. Hebrew copy like every template; she edits it.
+export const eidAlFitr: CreamDef = {
+  slug: 'eid-al-fitr', name: 'עיד אל-פיטר', category: 'seasonal', group: 'seasonal', holiday: 'eid_al_fitr',
+  description: 'ברכת עיד עם ניצוץ מצויר, והזמנה לטיפול לפני החג.',
+  versions: { feed: 1, story: 1 },
+  layout: { family: 'top' },
+  photoSlot: { ...AI_FIRST, aiHint: `a brass lantern with a warm glow, a small ceramic bowl of dates and a patterned linen cloth ${STILL}, festive evening light` },
+  kicker: { default: 'עיד מובארכ' },
+  headline: { default: 'עור זוהר לחג', maxLength: 40 },
+  subline: { default: 'טיפולי פנים לפני העיד, במקומות אחרונים' },
+  cta: { default: 'לתור לפני העיד' },
+  deco: { asset: 'sparkle' },
+};
+
+export const eidAlAdha: CreamDef = {
+  slug: 'eid-al-adha', name: 'עיד אל-אדחא', category: 'seasonal', group: 'seasonal', holiday: 'eid_al_adha',
+  description: 'ברכת עיד אל-אדחא, עם עלה מצויר וטיפול הזנה לפני החג.',
+  versions: { feed: 1, story: 1 },
+  layout: { family: 'frame' },
+  photoSlot: { ...AI_FIRST, aiHint: `a brass tray with dates and round semolina cookies dusted with sugar ${STILL}, warm golden light` },
+  kicker: { default: 'עיד מובארכ' },
+  headline: { default: 'מתחדשת לקראת החג', maxLength: 40 },
+  subline: { default: 'טיפול הזנה וזוהר לפני העיד' },
+  cta: { default: 'לתור לפני החג' },
+  deco: { asset: 'leaf' },
+};
+
+export const christmas: CreamDef = {
+  slug: 'christmas', name: 'חג המולד', category: 'seasonal', group: 'seasonal', holiday: 'christmas',
+  description: 'ברכת חג המולד עם סרט מצויר, וטיפולי חג.',
+  versions: { feed: 1, story: 1 },
+  layout: { family: 'magazine', band: 'primary' },
+  photoSlot: { ...AI_FIRST, aiHint: `pine branches, a few gold ornaments and a small gift wrapped in cream paper ${STILL}, warm winter light` },
+  kicker: { default: 'חג מולד שמח' },
+  headline: { default: 'זוהר של חג, בדיוק בזמן', maxLength: 40 },
+  subline: { default: 'טיפולי חג במקומות אחרונים' },
+  cta: { default: 'לתור לפני החג' },
+  deco: { asset: 'ribbon' },
+};
+
 export const HOLIDAYS: CreamDef[] = [
   roshHashana, yomKippur, sukkot, hanukkah, tuBishvat, purim, pesach, independence, shavuot, womensDay,
-  summer, autumn, winter, spring, birthday,
+  summer, autumn, winter, spring, birthday, eidAlFitr, eidAlAdha, christmas,
 ];

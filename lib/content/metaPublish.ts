@@ -34,7 +34,7 @@ export class PublishError extends Error {
 
 /** What she reads when a post could not go out, with the one thing to do. */
 export const PUBLISH_ERROR_HE: Record<PublishErrorClass, string> = {
-  token_expired: 'החיבור לפייסבוק פג תוקף. צריך לחבר מחדש בהגדרות > חיבורים, ואז לאשר את הפוסט שוב.',
+  token_expired: 'החיבור לפייסבוק פג תוקף. צריך לחבר מחדש בהגדרות > לקוחות ופניות, ואז לאשר את הפוסט שוב.',
   permission_missing: 'לקלמיה אין הרשאה לפרסם בעמוד הזה. צריך לחבר מחדש ולאשר את הרשאת הפרסום.',
   media_rejected: 'Meta לא קיבלה את התמונה. אפשר לפתוח את התמונה, לשמור אותה מחדש ולאשר שוב.',
   rate_limited: 'Meta ביקשה להמתין. ננסה שוב בעוד כמה דקות.',

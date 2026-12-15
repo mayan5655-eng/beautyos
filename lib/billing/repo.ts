@@ -5,12 +5,14 @@
 // deliberately NOT in the trial gate: a blocked tenant must still be able to reach billing to pay.
 import type { SupabaseClient } from '@supabase/supabase-js';
 import type { BillingRepo, Subscription, PaymentRecord, TenantRow } from './service.ts';
+import type { BotAddonRow } from '../botAddon.ts';
 import { billingPayerPhone } from './payerPhone.ts';
 import { readAllRows } from '../pagedRead.js';
 
 const num = (v: unknown) => Number(v);
 const subOf = (r: Record<string, unknown>): Subscription => ({ ...(r as unknown as Subscription), price: num(r.price), failed_attempts: Number(r.failed_attempts) || 0 });
 const payOf = (r: Record<string, unknown>): PaymentRecord => ({ ...(r as unknown as PaymentRecord), amount: num(r.amount) });
+const recOf = (r: Record<string, unknown>): BotAddonRow => ({ ...(r as unknown as BotAddonRow), price: num(r.price), current_period_end: String(r.current_period_end).slice(0, 10) });
 const fail = (e: { message?: string } | null, what: string) => { throw new Error(`${what}: ${e?.message || 'failed'}`); };
 
 export function supabaseBillingRepo(db: SupabaseClient): BillingRepo {
@@ -116,6 +118,28 @@ export function supabaseBillingRepo(db: SupabaseClient): BillingRepo {
         fail(error, 'coveredByAnnual');
       }
       return !!(data && data.length);
+    },
+    async getRecurring(tenantId, addon) {
+      const { data, error } = await db.from('billing_recurring_addons').select('tenant_id, addon, status, price, current_period_end, started_at, canceled_at').eq('tenant_id', tenantId).eq('addon', addon).maybeSingle();
+      if (error) {
+        // Before add_bot_addon_2026-12-13.sql the table does not exist: the add-on is simply not available. Anything else throws.
+        if (error.code === '42P01' || /billing_recurring_addons.*(does not exist|schema cache)|(does not exist|schema cache).*billing_recurring_addons/i.test(error.message || '')) return { supported: false, row: null };
+        fail(error, 'getRecurring');
+      }
+      return { supported: true, row: data ? recOf(data as Record<string, unknown>) : null };
+    },
+    async upsertRecurring(row) {
+      const { error } = await db.from('billing_recurring_addons').upsert({ ...row, updated_at: new Date().toISOString() }, { onConflict: 'tenant_id,addon' });
+      if (error) fail(error, 'upsertRecurring');
+    },
+    async listDueRecurring(addon, today) {
+      const { data, error } = await db.from('billing_recurring_addons').select('tenant_id, addon, status, price, current_period_end, started_at, canceled_at')
+        .eq('addon', addon).eq('status', 'active').lte('current_period_end', today).order('current_period_end', { ascending: true }).limit(500);
+      if (error) {
+        if (error.code === '42P01' || /does not exist|schema cache/i.test(error.message || '')) return [];
+        fail(error, 'listDueRecurring');
+      }
+      return (data || []).map((r) => recOf(r as Record<string, unknown>));
     },
     async setPlanStatus(tenantId, status) {
       const { error } = await db.from('tenants').update({ plan_status: status }).eq('id', tenantId);

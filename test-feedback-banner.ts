@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {
   FEEDBACK_FIRST_DAY, FEEDBACK_MAX_SNOOZES, FEEDBACK_MAX_TEXT, FEEDBACK_QUESTIONS, FEEDBACK_SNOOZE_DAYS, NOT_YET,
-  cleanFeedback, feedbackDue, feedbackEligible, feedbackStorageKey, feedbackSummary, isMissingTable, readFeedbackState, snoozeFeedback,
+  QUOTE_CONSENT, cleanFeedback, feedbackDue, feedbackEligible, feedbackStorageKey, feedbackSummary, isMissingTable, readFeedbackState, snoozeFeedback,
 } from './lib/feedbackBanner.ts';
 
 const rd = (p: string) => fs.readFileSync(p, 'utf8').split('\r\n').join('\n');
@@ -120,5 +120,24 @@ assert.match(subs, /kalmea-sql-product-feedback/);
 assert.match(subs, /answer\.free_text/);
 
 assert.match(rd('app/dashboard/owner/feedback/page.tsx'), /\.filter\(Boolean\)\.join\(' · '\) \|\| 'אין תשובות'/, '"not yet" alone is still an answer');
+
+// Permission to quote her on kalmea.app (2026-12-02): only with four or five stars and her own words, only when she ticked it, never by default.
+{
+  const yes = cleanFeedback({ rating: 5, freeText: 'חוסכת לי שעה ביום', quoteConsent: true });
+  assert.ok(yes.ok && yes.answers[QUOTE_CONSENT] === true, 'ticked, five stars, her words: kept');
+  for (const body of [
+    { rating: 5, freeText: 'חוסכת לי שעה ביום' },
+    { rating: 5, freeText: 'חוסכת לי שעה ביום', quoteConsent: 'true' },
+    { rating: 3, freeText: 'בסדר', quoteConsent: true },
+    { rating: 5, freeText: '   ', quoteConsent: true },
+  ]) {
+    const r = cleanFeedback(body);
+    assert.ok(r.ok && !(QUOTE_CONSENT in r.answers), JSON.stringify(body));
+  }
+  const banner = rd('app/FeedbackBanner.jsx');
+  assert.match(banner, /const \[quoteConsent, setQuoteConsent\] = useState\(false\);/, 'never ticked for her');
+  assert.match(banner, /quoteConsentOffered\(rating, freeText\) && \(/, 'offered only after good stars and her words');
+  assert.match(rd('app/dashboard/owner/feedback/page.tsx'), /r\.answers\?\.\[QUOTE_CONSENT\] === true/, 'the owner screen marks it');
+}
 
 console.log('feedback-banner: ok');

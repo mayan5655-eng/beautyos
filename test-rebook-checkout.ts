@@ -21,7 +21,7 @@ ok(recStart > 0 && recEnd > recStart, 'found the payment-done screen');
 const receipt = app.slice(recStart, recEnd);
 
 ok(receipt.includes('data-testid="rebook-receipt"'), 'the payment-done screen has the "book her again" entry');
-ok(receipt.includes('↻ קבעי לה שוב לפי הקצב שלה'), 'worded like the other two entries, plus "her rhythm"');
+ok(receipt.includes('קבעי לה שוב לפי הקצב שלה'), 'worded like the other two entries, plus "her rhythm"');
 ok(/setRebookNext\(\{client:rbClient,appt:rbAnchor,receiptId:showReceipt\.id,service:rbService\}\)/.test(receipt), 'opens the existing sheet with the client, this visit, the receipt and the service');
 ok(/showReceipt\.appointment_id \? appointments\.find/.test(receipt), 'anchored on the appointment this payment was for');
 ok(/const rbAnchor = rbLinked \|\| \(showReceipt\.client_id \? \{client_id:showReceipt\.client_id,date:rbDay,service:rbService\} : null\)/.test(receipt), 'a walk-in sale anchors on the day she just paid, not her previous calendar visit');

@@ -37,6 +37,7 @@ import { isTooSoonForSelfBooking, bookingTermsRequired } from "@/lib/bookingPoli
 import { policyAppliesToService } from "@/lib/cancellationPolicy";
 import { phoneErrorHe } from "@/lib/phone";
 import { CLIENT_STUCK_HE } from "@/lib/errorCopy";
+import { bookingErrorText } from "@/lib/bookingErrors";
 import { rememberSource, recalledSource } from "@/lib/bookingSource";
 import { googleCalendarUrl } from "@/lib/calendarInvite";
 import { accentStyle } from "@/lib/theme";
@@ -311,6 +312,9 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
   const [appointments, setAppointments] = useState([]);
   const [loading, setLoading] = useState(!initialSettings);
   const goServicesOnLoad = useRef(false);
+  // ?date=YYYY-MM-DD&time=HH:MM with ?service=: a time the WhatsApp bot offered (lib/botSlots.ts). Selected for her only if it is
+  // still free by the page's own rules; otherwise she lands on that treatment and picks again. Read once, used once.
+  const prefillSlot = useRef(null);
   // Declared up here with the other hooks (an effect after the early returns breaks React #310).
   // Arrived from her page's "קביעת תור אונליין" (?go=services): jump to the treatments once they are on screen.
   useEffect(() => {
@@ -401,7 +405,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
       const r = await fetch("/api/grow/booking-pay", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ t: tenantId, appointmentId: bookedId }) });
       const j = await r.json().catch(() => null);
       if (r.ok && j?.success && j.url) { window.location.href = j.url; return; }
-      setPayErr(j?.error || tr("התשלום באשראי לא זמין כרגע. אפשר לשלם בעסק."));
+      setPayErr((j?.error && tr(j.error)) || tr("התשלום באשראי לא זמין כרגע. אפשר לשלם בעסק."));
     } catch { setPayErr(tr("התשלום באשראי לא זמין כרגע. אפשר לשלם בעסק.")); }
     setPayBusy(false);
   };
@@ -421,7 +425,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
       const r = await fetch("/api/grow/deposit/pay", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ t: tenantId, appointmentId: bookedId, kind: policyStep.kind === "saved_card" ? "card" : "deposit" }) });
       const j = await r.json().catch(() => null);
       if (r.ok && j?.success && j.url) { window.location.href = j.url; return; }
-      setPayErr(j?.error || tr("לא הצלחנו לפתוח את דף התשלום, נסי שוב"));
+      setPayErr((j?.error && tr(j.error)) || tr("לא הצלחנו לפתוח את דף התשלום, נסי שוב"));
     } catch { setPayErr(tr("אין חיבור כרגע. נסי שוב בעוד רגע.")); }
     setPayBusy(false);
   };
@@ -467,6 +471,11 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
       const ph = params.get("phone");
       if (nm) setName(nm);
       if (ph) setPhone(ph);
+      const pd = params.get("date"), pt = params.get("time");
+      if (svc && pd && /^\d{4}-\d{2}-\d{2}$/.test(pd)) {
+        const tm = /^(\d{2}):(\d{2})$/.exec(pt || "");
+        prefillSlot.current = { date: pd, start: tm ? Number(tm[1]) * 60 + Number(tm[2]) : null };
+      }
     } catch {}
     if (!t) {
       // No tenant in the URL - we cannot safely show any business's data.
@@ -707,6 +716,23 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
   const visibleSlots = allSlots.filter((m) => !tooSoon(m));
   const everySlotTaken = visibleSlots.length > 0 && visibleSlots.every(slotTaken);
 
+  // The bot's time (prefillSlot above): first the day, once the diary is in; then, on the next render, the time on that day.
+  const prefillDayStr = prefillSlot.current && !selectedDate && step === 2 && selectedService && !availabilityPending
+    ? prefillSlot.current.date : null;
+  const prefillDay = prefillDayStr ? availableDays.find((d) => formatDate(d) === prefillDayStr) || null : null;
+  useEffect(() => {
+    if (!prefillDayStr) return;
+    if (prefillDay) setSelectedDate(prefillDay);
+    else prefillSlot.current = null; // that day is no longer offered: she picks a day herself
+  }, [prefillDayStr, prefillDay]);
+  const prefillStart = prefillSlot.current && selectedDateStr && prefillSlot.current.date === selectedDateStr ? prefillSlot.current.start : null;
+  const prefillOk = prefillStart !== null && visibleSlots.includes(prefillStart) && !slotTaken(prefillStart);
+  useEffect(() => {
+    if (prefillStart === null) return;
+    if (prefillOk) setSelectedStart(prefillStart);
+    prefillSlot.current = null;
+  }, [prefillStart, prefillOk]);
+
   const handleConfirm = async () => {
     setErrorMsg("");
     if (!name.trim()) { setErrorMsg(tr("איך קוראים לך? חסר שם")); return; }
@@ -714,7 +740,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
     // check on both sides, so "abc" saved an appointment, sent no confirmation,
     // and told neither of them anything was wrong. Same rule server-side.
     const phoneErr = phoneErrorHe(phone);
-    if (phoneErr) { setErrorMsg(phoneErr); return; }
+    if (phoneErr) { setErrorMsg(tr(phoneErr)); return; }
     if (!agreed) { setErrorMsg(tr("כדי לקבוע תור צריך לאשר את שמירת הפרטים")); return; }
     if (termsRequired && !termsOk) { setErrorMsg(tr("כדי לקבוע תור צריך לאשר את תנאי ההזמנה")); return; }
     if (needsPolicy && !policyOk) { setErrorMsg(tr("כדי לקבוע תור צריך לאשר את מדיניות הביטולים")); return; }
@@ -758,7 +784,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
       if (!result.success && result.code === "staff_unavailable") {
         setStaffPick(ANY_STAFF);
         setSelectedStart(null);
-        setSlotTakenMsg(result.error || tr("המטפלת שבחרת לא זמינה לטיפול הזה, אפשר לבחור שוב?"));
+        setSlotTakenMsg(bookingErrorText(tr, result, tr("המטפלת שבחרת לא זמינה לטיפול הזה, אפשר לבחור שוב?")));
         setStep(2);
         setSubmitting(false);
         refetchAvailability();
@@ -766,13 +792,13 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
       }
       if (!result.success && result.code === "slot_taken") {
         setSelectedStart(null);
-        setSlotTakenMsg(result.error || tr("השעה הזו כבר נתפסה, אפשר לבחור שעה אחרת?"));
+        setSlotTakenMsg(bookingErrorText(tr, result, tr("השעה הזו כבר נתפסה, אפשר לבחור שעה אחרת?")));
         setStep(2);
         setSubmitting(false);
         refetchAvailability();
         return;
       }
-      if (!result.success) { setErrorMsg(result.error || CLIENT_STUCK_HE); setSubmitting(false); return; }
+      if (!result.success) { setErrorMsg(bookingErrorText(tr, result, tr(CLIENT_STUCK_HE))); setSubmitting(false); return; }
       setDepositInfo(result.deposit || null);
       // Two flags, the same for every booker (lib/intakeCopy.ts intakePublicAnswer). No form link comes from this public response.
       setIntakeInfo(result.intake && typeof result.intake === "object" ? {
@@ -786,7 +812,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
       setBookedWith(result.staff && typeof result.staff.name === "string" ? result.staff.name : "");
       setStep(4);
     } catch (err) {
-      setErrorMsg(CLIENT_STUCK_HE);
+      setErrorMsg(tr(CLIENT_STUCK_HE));
     } finally {
       setSubmitting(false);
     }
@@ -796,7 +822,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
   if (loading) {
     return (
       <div style={{ display: "flex", alignItems: "center", justifyContent: "center", height: "100dvh", fontFamily: "'Assistant',sans-serif", background: "var(--brand-cream, #FBF8F1)", fontSize:"var(--t-lg)", letterSpacing: "1px", color: pcText }}>
-        {tr("✦ טוען")}
+        {tr("טוען")}
       </div>
     );
   }
@@ -857,7 +883,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
   // The sticky bar exists whenever there is something to tap: WhatsApp if she has a
   // number, otherwise the online flow (which needs a bookable service and day).
   const barShown = !!wa || canBook;
-  const waHref = wa ? "https://wa.me/" + wa + "?text=" + encodeURIComponent("היי, אשמח לקבוע תור") : "";
+  const waHref = wa ? "https://wa.me/" + wa + "?text=" + encodeURIComponent(tr("היי, אשמח לקבוע תור")) : "";
   // Public-page copy: hers when set, otherwise a default that claims nothing
   // - and, since business_fields shipped, a default that names the right
   // body part. brand.fields is real (lib/branding.js's resolveBranding sets
@@ -1551,7 +1577,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
 
                 {cardPay && Number(selectedService?.price) > 0 && !needsPolicy && (
                   <p data-testid="booking-card-pay" style={{ fontSize: "var(--t-md)", color: ink, lineHeight: 1.6, padding: "10px 12px", borderRadius: "var(--r-md)", border: `1px solid ${hair}`, background: "var(--brand-surface, #FDFBF9)", marginBottom: 12 }}>
-                    {tr("💳 אפשר לשלם אצלנו בכרטיס אשראי. אחרי קביעת התור יופיע כאן כפתור לתשלום בדף מאובטח.")}
+                    {tr("אפשר לשלם אצלנו בכרטיס אשראי. אחרי קביעת התור יופיע כאן כפתור לתשלום בדף מאובטח.")}
                   </p>
                 )}
 
@@ -1612,7 +1638,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
             {/* STEP 4 — SUCCESS */}
             {step === 4 && (
               <div className="bk-card" style={{ textAlign: "center", paddingTop: 24 }}>
-                <div style={{ fontSize:"var(--t-hero)", marginBottom: 14, color: pcText }}>✦</div>
+                <div style={{ fontSize:"var(--t-hero)", marginBottom: 14, color: pcText }}>•</div>
                 <h2 className="serif" style={{ fontSize:"var(--t-3xl)", fontWeight: 600, color: deep, marginBottom: 10, letterSpacing: "0.3px" }}>{policyStep && policyStep.kind === "deposit" && policyStep.url ? tr("התור שמור עבורך") : tr("התור נקבע!")}</h2>
                 <p style={{ fontSize:"var(--t-md)", color: "var(--ink, #1F3A30)", lineHeight: 1.7, marginBottom: 22 }}>
                   {tr("נתראה ב{0} {1} בשעה {2}", [tr(DAYS_HE[selectedDate.getDay()]), `${selectedDate.getDate()}/${selectedDate.getMonth() + 1}`, fmtTime(selectedStart)])}
@@ -1656,7 +1682,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
                 {cardPay && bookedId && !policyStep && Number(selectedService?.price) > 0 && (
                   <div data-testid="booking-pay-now" style={{ background: cream, borderRadius: "var(--r-card)", padding: "16px 18px", border: `1px solid ${pc}`, textAlign: "start", marginBottom: 18, lineHeight: 1.7 }}>
                     <p style={{ fontSize: "var(--t-md)", color: "var(--ink, #1F3A30)", marginBottom: 10 }}>{tr("אפשר לשלם על הטיפול כבר עכשיו בכרטיס אשראי, בדף תשלום מאובטח. פרטי הכרטיס נמסרים רק לחברת הסליקה. אחרי התשלום יופיע כאן אישור.")}</p>
-                    <button type="button" className="bk-btn" disabled={payBusy} onClick={payNow} style={{ display: "block", width: "100%", textAlign: "center", padding: "13px 0", minHeight: 48, background: pc, color: "var(--pc-contrast, #1F3A30)", border: "none", borderRadius: "var(--r-md)", fontWeight: 700, fontFamily: "inherit", fontSize: "var(--t-md)", cursor: "pointer" }}>{payBusy ? tr("פותחת את דף התשלום…") : tr("💳 לתשלום ₪{0} בכרטיס אשראי", [Number(selectedService.price)])}</button>
+                    <button type="button" className="bk-btn" disabled={payBusy} onClick={payNow} style={{ display: "block", width: "100%", textAlign: "center", padding: "13px 0", minHeight: 48, background: pc, color: "var(--pc-contrast, #1F3A30)", border: "none", borderRadius: "var(--r-md)", fontWeight: 700, fontFamily: "inherit", fontSize: "var(--t-md)", cursor: "pointer" }}>{payBusy ? tr("פותחת את דף התשלום…") : tr("לתשלום ₪{0} בכרטיס אשראי", [Number(selectedService.price)])}</button>
                     {payErr && <p role="alert" style={{ fontSize: "var(--t-sm)", color: ink, marginTop: 8 }}>{payErr}</p>}
                   </div>
                 )}
@@ -1704,7 +1730,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
                 {/* Where to come: her address, and Waze straight to it (2026-11-03 UX review). Only when she has an address. */}
                 {addr && (
                   <div data-testid="booking-address" style={{ marginBottom: 18 }}>
-                    <p style={{ fontSize: "var(--t-md)", color: ink, lineHeight: 1.6, marginBottom: 8 }}>📍 {addr}</p>
+                    <p style={{ fontSize: "var(--t-md)", color: ink, lineHeight: 1.6, marginBottom: 8 }}>{addr}</p>
                     <a href={`https://waze.com/ul?q=${encodeURIComponent(addr)}&navigate=yes`} target="_blank" rel="noreferrer" data-testid="booking-waze"
                       style={{ display: "inline-flex", alignItems: "center", gap: 6, background: "transparent", color: ink, border: "1px solid rgba(31,58,48,0.22)", textDecoration: "none", padding: "10px 16px", minHeight: 44, borderRadius: "var(--r-full)", fontSize: "var(--t-sm)", fontWeight: 600, fontFamily: "inherit" }}>{tr("ניווט ב-Waze")}</a>
                   </div>
@@ -1724,7 +1750,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
         {addr && step === 1 && (
           <p style={{ fontSize:"var(--t-sm)", color: muted, fontWeight: 500, marginBottom: 8, letterSpacing: "0.3px" }}>{addr}</p>
         )}
-        <PoweredBy />
+        <PoweredBy lang={lang} />
         <PublicFooterLinks />
       </div>
     </div>

@@ -7,6 +7,7 @@
 //   packs                         this month's use of each metered AI feature, from the server's real counts (lib/addonUsage.ts)
 //   annual                        only with NEXT_PUBLIC_ANNUAL_PLAN=1, the same shape as /api/billing/status
 //   referrals                     NEXT_PUBLIC_REFERRALS is on and its tables exist
+//   bot                           the WhatsApp bot add-on (NEXT_PUBLIC_BOT_ADDON), owner only, where lib/botAccess.ts offers it
 //
 // GET ?request=<id>&pack=<key> -> what happened to ONE purchase, by the request id the store sent with it (owner only, her tenant only):
 //   { request: { state } }  'succeeded' | 'failed' (the provider said no: not charged) | 'pending' | 'none' (no charge saved with this id)
@@ -22,7 +23,9 @@ import { callerTenantId } from '@/lib/tenantScope';
 import { billingUiEnabled } from '@/lib/billing/adapter';
 import { isDemoTenantId } from '@/lib/demoTenants';
 import { checkIpLimit, checkTenantLimit } from '@/lib/rateLimit';
-import { addonPacksEnabled, annualPlanEnabled, annualPriceOf } from '@/lib/pricing';
+import { addonPacksEnabled, annualPlanEnabled, annualPriceOf, botAddonEnabled, BOT_ADDON } from '@/lib/pricing';
+import { botAccessFor } from '@/lib/botAccess';
+import { botAddonView } from '@/lib/botAddon';
 import { referralsEnabled } from '@/lib/referral';
 import { priceOf } from '@/lib/billing/service';
 import { isFounder } from '@/lib/founder';
@@ -38,7 +41,8 @@ export async function GET(request: Request) {
   const packsOn = addonPacksEnabled();
   const annualOn = annualPlanEnabled();
   const refOn = referralsEnabled();
-  if (!packsOn && !annualOn && !refOn) return NextResponse.json({ success: false, hidden: true });
+  const botOn = botAddonEnabled();
+  if (!packsOn && !annualOn && !refOn && !botOn) return NextResponse.json({ success: false, hidden: true });
   const ipLimited = checkIpLimit(request, 'billing-upgrades');
   if (ipLimited) return ipLimited;
 
@@ -70,11 +74,17 @@ export async function GET(request: Request) {
     packs: [] as unknown[],
     annual: null as Record<string, unknown> | null,
     referrals: false,
+    bot: null as { offer: true; view: string; price: number } | null,
   };
   // The referral card only when its tables exist (add_referrals_annual_2026-11-08.sql): nothing inactive is shown (owner rule 2026-11-09).
   if (refOn) {
     const rc = await admin().from('referral_codes').select('tenant_id', { head: true, count: 'exact' }).eq('tenant_id', tenantId);
     out.referrals = !rc.error;
+  }
+  // The bot add-on card: only for the owner, and only where lib/botAccess.ts really offers it (billing on, its switches, its table).
+  if (botOn && ui && !isDemoTenantId(tenantId) && (await callerIsOwner(admin(), tenantId, user.id).catch(() => false))) {
+    const a = await botAccessFor(admin(), process.env, tenantId);
+    if (a.offer) out.bot = { offer: true, view: botAddonView(a.row, a.today), price: BOT_ADDON.price };
   }
   // Billing off: nothing can be bought, so no pack and no yearly switch. The referral card does not need billing.
   if (!ui) return NextResponse.json(out);

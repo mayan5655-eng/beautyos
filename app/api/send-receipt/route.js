@@ -17,8 +17,9 @@ import { createClient as createServerClient } from "../../../lib/supabase/server
 import { requireActiveTenant } from "../../../lib/planGuard";
 import { sendWhatsApp } from "../../../lib/whatsapp";
 import { toWhatsAppNumber } from "../../../lib/phone";
-import { greet, lines, hebrewDate } from "../../../lib/messages.js";
-import { docNameHe, PAYMENT_NOTICE_HE } from "../../../lib/legalReceipts/policy.js";
+import { docNameHe } from "../../../lib/legalReceipts/policy.js";
+import { langOfSettings } from "../../../lib/i18n/core.ts";
+import { paymentConfirmMessage } from "../../../lib/clientTexts.ts";
 
 const supabase = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_URL,
@@ -99,9 +100,10 @@ export async function POST(request) {
     // Business name from THIS tenant's settings (never trust the client).
     const { data: settingsRows } = await supabase
       .from("settings")
-      .select("business_name")
+      .select("business_name, branding")
       .eq("tenant_id", tenantId)
       .limit(1);
+    const lang = langOfSettings(settingsRows && settingsRows[0]);
     const businessName =
       (settingsRows && settingsRows[0]?.business_name) || "העסק";
 
@@ -120,25 +122,12 @@ export async function POST(request) {
         .maybeSingle();
       if (rec && rec.legal_status === "issued" && rec.legal_doc_url) legal = rec;
     }
-    const title = legal
-      ? `${docNameHe(legal.legal_doc_type)}${legal.legal_doc_number ? " מספר " + legal.legal_doc_number : ""} מ${businessName}`
-      : `${PAYMENT_NOTICE_HE} מ${businessName}`;
-
-    const msg = lines(
-      greet(client_name),
-      title,
-      "",
-      `סכום: ₪${amount}`,
-      `תשלום: ${payment_method || "מזומן"}${payments_text ? ` (${String(payments_text).slice(0, 120)})` : ""}`,
-      Number(tip) > 0 ? `טיפ: ₪${Number(tip)}` : null,
-      date ? hebrewDate(date) : null,
-      "",
-      legal ? "המסמך:" : null,
-      legal ? legal.legal_doc_url : null,
-      legal ? "" : "(אישור תשלום, לא מסמך מס)",
-      "",
-      "תודה, ונתראה בקרוב."
-    );
+    // In the business's language (lib/clientTexts.ts). Hebrew is the message it always was; the tax document itself stays as the
+    // provider issued it.
+    const msg = paymentConfirmMessage({
+      lang, clientName: client_name, businessName: settingsRows && settingsRows[0]?.business_name, legal,
+      amount, method: payment_method, paymentsText: payments_text, tip, date,
+    });
 
     const result = await sendWhatsApp(client_phone, msg, {
       name: client_name,

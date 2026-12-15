@@ -324,7 +324,7 @@ export default function ImportFromSystem({ pc = 'var(--pc)', pcTint = 'var(--pc-
               {result && result.added && (
                 <div style={{ ...box, marginBottom: 12 }}>
                   <p style={{ fontSize: 'var(--t-md)', color: 'var(--ink)', fontWeight: 700, marginBottom: 4 }}>
-                    {result.wroteAnything ? tr("הנתונים שלך כאן 🌸") : tr("לא נוסף שום דבר חדש")}
+                    {result.wroteAnything ? tr("הנתונים שלך כאן") : tr("לא נוסף שום דבר חדש")}
                   </p>
                   <p style={small}>
                     {tr("נוספו")} {result.added.clients} {tr("לקוחות,")} {result.added.services} {tr("טיפולים ו-")}{result.added.appts} {tr("תורים.")}

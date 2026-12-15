@@ -84,7 +84,7 @@ async function openClientCard(name) {
   if (S.P.inApp) await row.dispatchEvent('click'); else await row.click();
   await page.waitForTimeout(900);
 }
-const clickCard = async () => { const b = page.locator('[data-testid=rebook-client]').filter({ visible: true }).first(); await (S.P.inApp ? b.dispatchEvent('click') : b.click()); };
+const clickCard = async () => { await page.locator('[data-testid=client-more][aria-expanded=false]').filter({ visible: true }).first().click().catch(() => {}); await page.waitForTimeout(300); const b = page.locator('[data-testid=rebook-client]').filter({ visible: true }).first(); await (S.P.inApp ? b.dispatchEvent('click') : b.click()); };
 const closeSheets = async () => { for (let i = 0; i < 3; i++) { await page.keyboard.press('Escape'); await page.waitForTimeout(250); } };
 
 // independent checks of a booked slot against the DB, not against the proposal code
@@ -105,6 +105,7 @@ async function checkSlot(c, label) {
 
 // ── 1. regular client from the client card ──
 console.log('card…'); await openClientCard(R.name); console.log('card open');
+await page.locator('[data-testid=client-more][aria-expanded=false]').filter({ visible: true }).first().click().catch(() => {}); await page.waitForTimeout(300); // "עוד פעולות" (2026-12-03)
 const btn = page.locator('[data-testid=rebook-client]').filter({ visible: true }).first();
 ok(await btn.count() > 0, 'client card has "קבעי לה שוב"');
 await page.screenshot({ path: `report-shots/rebook-${profile}-1-card.png` }).catch(() => {});
