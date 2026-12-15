@@ -16,7 +16,8 @@ function formatILS(n) {
   return "₪" + Math.round(n).toLocaleString("he-IL");
 }
 
-export default function CostTable({ rows, totalLow, totalHigh, closingLine }) {
+// to / totalLabel: the words around the numbers, in the homepage's language (Hebrew by default; /ar and /en pass theirs).
+export default function CostTable({ rows, totalLow, totalHigh, closingLine, to = "עד", totalLabel = "סך הכל, לפני קלמיה" }) {
   const ref = useRef(null);
   const [animate, setAnimate] = useState(false); // false until in view; also the reduced-motion "skip straight to final" flag
   const [reducedMotion, setReducedMotion] = useState(false);
@@ -98,7 +99,7 @@ export default function CostTable({ rows, totalLow, totalHigh, closingLine }) {
           >
             <span style={{ fontSize: "var(--t-md)", color: "var(--ink)" }}>{row.label}</span>
             <span style={{ fontSize: "var(--t-md)", fontWeight: 600, color: "var(--ink-2)", direction: "ltr", unicodeBidi: "plaintext" }}>
-              {formatILS(row.low)} עד {formatILS(row.high)}
+              {formatILS(row.low)} {to} {formatILS(row.high)}
             </span>
           </Reveal>
         ))}
@@ -106,13 +107,13 @@ export default function CostTable({ rows, totalLow, totalHigh, closingLine }) {
 
       <Reveal delay={rows.length * 80 + 60} style={{ textAlign: "center", marginTop: 22 }}>
         <p style={{ fontSize: "var(--t-sm)", color: "var(--ink-2)", fontWeight: 600, letterSpacing: "0.02em", marginBottom: 6 }}>
-          סך הכל, לפני קלמיה
+          {totalLabel}
         </p>
         <p
           className="serif"
           style={{ fontSize: "var(--t-hero)", fontWeight: 700, color: "var(--brand-accent)", direction: "ltr", unicodeBidi: "plaintext", marginBottom: 14 }}
         >
-          {formatILS(countLow)} עד {formatILS(countHigh)}
+          {formatILS(countLow)} {to} {formatILS(countHigh)}
         </p>
         <p style={{ fontSize: "var(--t-lg)", fontWeight: 600, color: "var(--ink)" }}>{closingLine}</p>
       </Reveal>

@@ -13,11 +13,11 @@ ok('the root page only ever renders the landing page, and the session only chang
   assert.match(p, /return <LandingPage signedIn=\{!!user\} \/>;/);
   assert.ok(!/supabase\.auth\.getUser\(\)/.test(p)); // the cheap local check stays the only gate (test-session-gate.ts)
   const l = rd('app/LandingPage.jsx');
-  assert.match(l, /href=\{signedIn \? "\/dashboard" : "\/login"\}/);
+  assert.match(l, /href=\{signedIn \? "\/dashboard" : (?:"\/login"|loginHref)\}/);
 });
 
 ok('every way into the app lands on /dashboard, not on the landing page', () => {
-  assert.match(rd('app/login/page.tsx'), /router\.push\('\/dashboard'\)/);
+  assert.match(rd('app/login/LoginForm.tsx'), /router\.push\('\/dashboard'\)/);
   const onb = rd('app/onboarding/page.tsx');
   assert.doesNotMatch(onb, /router\.replace\("\/"\)/);
   assert.match(onb, /`\/dashboard\?import=1&kind=/);

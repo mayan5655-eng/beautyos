@@ -19,6 +19,9 @@ import type { FieldKey } from "@/lib/businessFields";
 import BrandBackdrop from "../BrandBackdrop";
 import PhoneGate from "../PhoneGate";
 import { LOGO_COMPACT, BANNER_WIDE, BANNER_WIDE_W, BANNER_WIDE_H } from "@/lib/brand";
+import { tr, trv } from "@/lib/i18n/tr";
+import { applyOwnerLang } from "@/lib/i18n/ownerLang";
+import { dirOf, normalizeLang, type Lang } from "@/lib/i18n/core";
 
 // The missing-column retry that used to live here moved with the insert into
 // app/api/settings/save; lib/pgError.ts is its one definition now.
@@ -95,6 +98,9 @@ function clearDraft(tenantId: string) {
 export default function OnboardingPage() {
   const router = useRouter();
   const [step, setStep] = useState(1);
+  // Her language (owner, 2026-12-15): the one she signed up in (/signup/ar, /signup/en keep it in her account as kl_lang).
+  // These steps, the pickers inside them and the app after them speak it, and finish() saves it as the business's language.
+  const [lang, setLang] = useState<Lang>("he");
   // Written step flow, taken from the three step headings below.
   const [loading, setLoading] = useState(true);
   const [saving, setSaving] = useState(false);
@@ -133,6 +139,9 @@ export default function OnboardingPage() {
           router.replace("/login");
           return;
         }
+        // Before anything is drawn: the owner tables load, tr() switches, <html> turns to her direction.
+        const signupLang = normalizeLang(user.user_metadata?.kl_lang);
+        if (signupLang !== "he") setLang(await applyOwnerLang(signupLang));
 
         // Resolve the tenant with the SAME function the RLS policies use,
         // like beautyos.jsx does. Reading tenant_members directly from the
@@ -145,12 +154,12 @@ export default function OnboardingPage() {
         );
         if (memberErr) {
           console.error("[onboarding] get_user_tenant_id failed", memberErr);
-          setError("משהו נתקע אצלנו בטעינת העסק שלך. נסי לרענן את הדף בעוד רגע.");
+          setError(tr("משהו נתקע אצלנו בטעינת העסק שלך. נסי לרענן את הדף בעוד רגע."));
           setLoading(false);
           return;
         }
         if (!rpcTenant) {
-          setError("העסק שלך עוד מתכונן. רענני את הדף בעוד כמה שניות, ואם זה נשאר, צאי והיכנסי שוב.");
+          setError(tr("העסק שלך עוד מתכונן. רענני את הדף בעוד כמה שניות, ואם זה נשאר, צאי והיכנסי שוב."));
           setLoading(false);
           return;
         }
@@ -217,7 +226,7 @@ export default function OnboardingPage() {
       } catch (e: unknown) {
         const err = e as { message?: string };
         console.error("[onboarding] init failed", err);
-        setError("משהו נתקע אצלנו בטעינה. נסי לרענן את הדף.");
+        setError(tr("משהו נתקע אצלנו בטעינה. נסי לרענן את הדף."));
         setLoading(false);
       }
     };
@@ -239,7 +248,7 @@ export default function OnboardingPage() {
     // Her business name is what clients see on her page, her messages and her receipts. An empty one went
     // through (2026-10-23 pass), and the page and the booking link were left without a name.
     if (step === 1 && !data.business_name.trim()) {
-      setError("מה השם של העסק? הוא יופיע ללקוחות בדף ובהודעות. אפשר לשנות אותו אחר כך.");
+      setError(tr("מה השם של העסק? הוא יופיע ללקוחות בדף ובהודעות. אפשר לשנות אותו אחר כך."));
       return;
     }
     // The field decides the menu, the forms and the content she sees. Skipping it silently made a nail technician
@@ -247,21 +256,21 @@ export default function OnboardingPage() {
     // Her business type decides whether Morning can issue a legal receipt at all (no type = no receipt, silently). Required for
     // every new business since 2026-10-23 (owner's decision): no skip past this step without it.
     if (step === 2 && !data.business_tax_status && !taxLater) {
-      setError("בחרי סוג עסק (פטור, מורשה או חברה). זה קובע איך יחושב סיכום ההכנסות שלך.");
+      setError(tr("בחרי סוג עסק (פטור, מורשה או חברה). זה קובע איך יחושב סיכום ההכנסות שלך."));
       return;
     }
     if (step === 4 && data.business_fields.length === 0) {
-      setError("בחרי לפחות תחום אחד כדי שנתאים לך את התפריט והתכנים.");
+      setError(tr("בחרי לפחות תחום אחד כדי שנתאים לך את התפריט והתכנים."));
       return;
     }
     // A closing hour that is not after the opening hour used to be replaced by 9 to 19 without a word.
     // An emptied field (the input stores Number("") = 0) skipped the check below and was then silently filled with 8 (2026-10-21).
     if (step === 3 && (!(Number(data.working_hours_start) > 0) || !(Number(data.working_hours_end) > 0))) {
-      setError("צריך למלא שעת התחלה ושעת סיום.");
+      setError(tr("צריך למלא שעת התחלה ושעת סיום."));
       return;
     }
     if (step === 3 && Number(data.working_hours_end) && Number(data.working_hours_start) && Number(data.working_hours_end) <= Number(data.working_hours_start)) {
-      setError("שעת הסיום צריכה להיות אחרי שעת ההתחלה.");
+      setError(tr("שעת הסיום צריכה להיות אחרי שעת ההתחלה."));
       return;
     }
     setError("");
@@ -277,13 +286,13 @@ export default function OnboardingPage() {
     // Same for a draft from before the business name was required.
     if (!data.business_name.trim()) {
       setStep(1);
-      setError("מה השם של העסק? הוא יופיע ללקוחות בדף ובהודעות. אפשר לשנות אותו אחר כך.");
+      setError(tr("מה השם של העסק? הוא יופיע ללקוחות בדף ובהודעות. אפשר לשנות אותו אחר כך."));
       return;
     }
     // A draft saved before the step became required can land her past step 2 without a type: send her back to it.
     if (!data.business_tax_status && !taxLater) {
       setStep(2);
-      setError("עוד שלב קטן: בחרי סוג עסק (פטור, מורשה או חברה). זה קובע איך יחושב סיכום ההכנסות שלך.");
+      setError(tr("עוד שלב קטן: בחרי סוג עסק (פטור, מורשה או חברה). זה קובע איך יחושב סיכום ההכנסות שלך."));
       return;
     }
     setSaving(true);
@@ -320,6 +329,8 @@ export default function OnboardingPage() {
         // the same "don't fake a value, let the reader default it" shape
         // business_name uses above.
         business_fields: data.business_fields,
+        // Her language, when it is not Hebrew: the app, her booking page and every page her clients open (lib/i18n/core.ts).
+        ...(lang !== "he" ? { branding: { language: lang } } : {}),
         // working_hours_start/end are NOT set here. They come from
         // buildSeedSettings above, derived from the same per-day map as
         // business_hours and working_days, so the four scheduling columns
@@ -343,7 +354,7 @@ export default function OnboardingPage() {
       const saveData = await saveRes.json().catch(() => ({}));
       if (!saveRes.ok || !saveData.success) {
         console.error("[Onboarding] settings save failed", saveRes.status, saveData.error);
-        throw new Error("משהו נתקע אצלנו בשמירה. הנתונים שמילאת נשארו כאן, נסי שוב בעוד רגע.");
+        throw Object.assign(new Error(tr("משהו נתקע אצלנו בשמירה. הנתונים שמילאת נשארו כאן, נסי שוב בעוד רגע.")), { ours: true });
       }
 
       // Her picked treatments, now that the settings row exists. A failure here
@@ -383,10 +394,10 @@ export default function OnboardingPage() {
       const dest = importKind ? `/dashboard?import=1&kind=${importKind}` : "/dashboard";
       router.replace(svcFailed ? `${dest}${dest.includes("?") ? "&" : "?"}svc=failed` : dest);
     } catch (e: unknown) {
-      const err = e as { message?: string };
+      const err = e as { message?: string; ours?: boolean };
       console.error("[Onboarding save error]", err);
       // Only our own Hebrew messages reach her; a browser's "Failed to fetch" / "Load failed" is English (competitor audit 2026-11-16).
-      setError(err.message && /[\u0590-\u05FF]/.test(err.message) ? err.message : "לא הצלחנו לשמור. בדקי שיש חיבור לאינטרנט ונסי שוב.");
+      setError(err.message && (err.ours || /[\u0590-\u05FF]/.test(err.message)) ? err.message : tr("לא הצלחנו לשמור. בדקי שיש חיבור לאינטרנט ונסי שוב."));
       setSaving(false);
     }
   };
@@ -394,17 +405,17 @@ export default function OnboardingPage() {
   if (loading) {
     return (
       <div style={containerStyle}>
-        <p style={{ fontSize:"var(--t-md)", color: "var(--ink-3)", fontFamily: "'Heebo','Assistant',sans-serif" }}><Spinner inline label="רגע, טוענת" /></p>
+        <p style={{ fontSize:"var(--t-md)", color: "var(--ink-3)", fontFamily: "'Heebo','Assistant',sans-serif" }}><Spinner inline label={tr("רגע, טוענת")} /></p>
       </div>
     );
   }
 
   if (!tenantId) {
     return (
-      <div dir="rtl" style={containerStyle}>
+      <div dir={dirOf(lang)} style={containerStyle}>
         <div data-testid="onboarding-load-failed" style={{ maxWidth: 420, margin: "0 auto", textAlign: "center", padding: "0 16px" }}>
-          <p role="alert" style={{ fontSize: "var(--t-md)", color: "var(--ink)", lineHeight: 1.6, marginBottom: 16 }}>{error || "משהו נתקע אצלנו בטעינה. נסי לרענן את הדף."}</p>
-          <button type="button" onClick={() => window.location.reload()} style={{ minHeight: 48, padding: "0 28px", borderRadius: 999, border: "none", background: "var(--k-green, #1F3A30)", color: "var(--k-cream, #FBF8F1)", fontWeight: 700, fontSize: "var(--t-md)", fontFamily: "inherit", cursor: "pointer" }}>נסי שוב</button>
+          <p role="alert" style={{ fontSize: "var(--t-md)", color: "var(--ink)", lineHeight: 1.6, marginBottom: 16 }}>{error || tr("משהו נתקע אצלנו בטעינה. נסי לרענן את הדף.")}</p>
+          <button type="button" onClick={() => window.location.reload()} style={{ minHeight: 48, padding: "0 28px", borderRadius: 999, border: "none", background: "var(--k-green, #1F3A30)", color: "var(--k-cream, #FBF8F1)", fontWeight: 700, fontSize: "var(--t-md)", fontFamily: "inherit", cursor: "pointer" }}>{tr("נסי שוב")}</button>
         </div>
       </div>
     );
@@ -416,7 +427,7 @@ export default function OnboardingPage() {
   const pcTint = lighten(pc, 0.90);
 
   return (
-    <div dir="rtl" style={containerStyle}>
+    <div dir={dirOf(lang)} lang={lang} style={containerStyle}>
       {/* Ad-aligned pass: onboarding is a "moment" screen, same as /login and
           /signup - BrandBackdrop's bold corner flowers replace the old
           single quiet ChromeFlowerBg it shared with the dashboard chrome. */}
@@ -437,10 +448,11 @@ export default function OnboardingPage() {
             mark: the cropped banner took ~210px of a phone screen and pushed the form below the fold (found in the
             new-tenant walkthrough, 2026-10-12). */}
         <div style={{ display: "flex", justifyContent: "center", marginBottom: 18 }}>
-          {step === 1 ? (
+          {/* The wide banner has the Hebrew slogan drawn into it: an Arabic or English business gets the compact mark on every step. */}
+          {step === 1 && lang === "he" ? (
             <Image
               src={BANNER_WIDE}
-              alt="קלמיה — עסק שפורח. חיים עם יותר שקט."
+              alt={tr("קלמיה — עסק שפורח. חיים עם יותר שקט.")}
               width={BANNER_WIDE_W}
               height={BANNER_WIDE_H}
               priority
@@ -449,7 +461,7 @@ export default function OnboardingPage() {
           ) : (
             <Image
               src={LOGO_COMPACT}
-              alt="קלמיה"
+              alt={tr("קלמיה")}
               width={150}
               height={44}
               style={{ width: 140, height: "auto" }}
@@ -462,10 +474,10 @@ export default function OnboardingPage() {
         {/* Progress — written, not graphic. Step names with arrows between
             them, the current one in her accent. RTL reads right to left, so
             "←" points forward. */}
-        <nav aria-label="התקדמות" style={{ marginBottom: 24 }}>
+        <nav aria-label={tr("התקדמות")} style={{ marginBottom: 24 }}>
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", marginBottom: 8, fontSize: "var(--t-sm)" }}>
-            <span aria-current="step" style={{ color: pc, fontWeight: 700 }}>{STEP_NAMES[step - 1]}</span>
-            <span style={{ color: "var(--ink-3)" }}>שלב {step} מתוך {STEP_NAMES.length}</span>
+            <span aria-current="step" style={{ color: pc, fontWeight: 700 }}>{trv(STEP_NAMES[step - 1])}</span>
+            <span style={{ color: "var(--ink-3)" }}>{tr("שלב {0} מתוך {1}", [step, STEP_NAMES.length])}</span>
           </div>
           <div aria-hidden style={{ display: "flex", gap: 5 }}>
             {STEP_NAMES.map((name, i) => (
@@ -478,23 +490,23 @@ export default function OnboardingPage() {
         <div key={step} className="step-body">
           {step === 1 && (
             <>
-              <h1 style={titleStyle}><Icon name="smile" size={22}/> ברוכה הבאה!</h1>
-              <p style={subtitleStyle}>שמחים שאת איתנו. נתחיל מהבסיס, ואת כל זה אפשר לשנות אחר כך.</p>
-              <Field label="שם העסק (יופיע ללקוחות שלך)">
+              <h1 style={titleStyle}><Icon name="smile" size={22}/> {tr("ברוכה הבאה!")}</h1>
+              <p style={subtitleStyle}>{tr("שמחים שאת איתנו. נתחיל מהבסיס, ואת כל זה אפשר לשנות אחר כך.")}</p>
+              <Field label={tr("שם העסק (יופיע ללקוחות שלך)")}>
                 <input
                   className="ob-input"
                   value={data.business_name}
                   onChange={e => setData({ ...data, business_name: e.target.value })}
-                  placeholder="למשל: סטודיו רונית"
+                  placeholder={tr("למשל: סטודיו רונית")}
                   style={inputStyle}
                 />
               </Field>
-              <Field label="השם שלך">
+              <Field label={tr("השם שלך")}>
                 <input
                   className="ob-input"
                   value={data.therapist_name}
                   onChange={e => setData({ ...data, therapist_name: e.target.value })}
-                  placeholder="השם שלך"
+                  placeholder={tr("השם שלך")}
                   style={inputStyle}
                 />
               </Field>
@@ -503,9 +515,9 @@ export default function OnboardingPage() {
 
           {step === 2 && (
             <>
-              <h1 style={titleStyle}><Icon name="phone" size={22}/> פרטי קשר ועיצוב</h1>
-              <p style={subtitleStyle}>הטלפון שלך יופיע ללקוחות בדף הקביעה ובהודעות, ויצורף לבקשות תשלום בביט. אפשר להשאיר ריק.</p>
-              <Field label="טלפון העסק (וואטסאפ, ביט)">
+              <h1 style={titleStyle}><Icon name="phone" size={22}/> {tr("פרטי קשר ועיצוב")}</h1>
+              <p style={subtitleStyle}>{tr("הטלפון שלך יופיע ללקוחות בדף הקביעה ובהודעות, ויצורף לבקשות תשלום בביט. אפשר להשאיר ריק.")}</p>
+              <Field label={tr("טלפון העסק (וואטסאפ, ביט)")}>
                 <input
                   className="ob-input"
                   type="tel"
@@ -519,25 +531,25 @@ export default function OnboardingPage() {
               </Field>
               {/* Her registration decides which legal document can be issued and how the income summary is
                   worked out. No button is pre-selected: it is her answer or it is blank (and the app says so). */}
-              <Field label="סוג העסק (עוסק פטור, מורשה או חברה) *">
+              <Field label={tr("סוג העסק (עוסק פטור, מורשה או חברה) *")}>
                 <div style={{ display: "flex", gap: 8 }}>
-                  {[{ k: "exempt", l: "עוסק פטור" }, { k: "licensed", l: "עוסק מורשה" }, { k: "company", l: "חברה בע\"מ" }].map((o) => {
+                  {[{ k: "exempt", l: tr("עוסק פטור") }, { k: "licensed", l: tr("עוסק מורשה") }, { k: "company", l: tr("חברה בע\"מ") }].map((o) => {
                     const on = (data.business_tax_status || "") === o.k;
                     return (
                       <button key={o.k} type="button" aria-pressed={on} onClick={() => { setData({ ...data, business_tax_status: o.k }); setTaxLater(false); setError(""); }}
                         style={{ flex: 1, padding: "11px 6px", borderRadius: "var(--r-sm)", fontSize: "var(--t-sm)", fontWeight: 600, cursor: "pointer", fontFamily: "inherit", border: on ? `1.5px solid ${pc}` : "1px solid var(--line)", background: on ? "var(--pc-tint)" : "var(--surface)", color: "var(--ink)" }}>
-                        {o.l}
+                        {trv(o.l)}
                       </button>
                     );
                   })}
                 </div>
                 <button type="button" data-testid="tax-later" aria-pressed={taxLater} onClick={() => { setData({ ...data, business_tax_status: "" }); setTaxLater(true); setError(""); }}
                   style={{ width: "100%", marginTop: 8, padding: "10px 6px", minHeight: 44, borderRadius: "var(--r-sm)", fontSize: "var(--t-sm)", fontWeight: 600, cursor: "pointer", fontFamily: "inherit", border: taxLater ? `1.5px solid ${pc}` : "1px dashed var(--line)", background: taxLater ? "var(--brand-cream, #FBF8F1)" : "transparent", color: "var(--ink)" }}>
-                  עוד לא פתחתי תיק / לא בטוחה
+                  {tr("עוד לא פתחתי תיק / לא בטוחה")}
                 </button>
-                {taxLater && <p data-testid="tax-later-note" style={{ fontSize: "var(--t-xs)", color: "var(--ink-2)", lineHeight: 1.5, marginTop: 6 }}>אין בעיה, אפשר להמשיך. כשתפתחי תיק, בוחרים את סוג העסק בהגדרות, ועד אז הקופה רושמת אישורי תשלום בלבד.</p>}
+                {taxLater && <p data-testid="tax-later-note" style={{ fontSize: "var(--t-xs)", color: "var(--ink-2)", lineHeight: 1.5, marginTop: 6 }}>{tr("אין בעיה, אפשר להמשיך. כשתפתחי תיק, בוחרים את סוג העסק בהגדרות, ועד אז הקופה רושמת אישורי תשלום בלבד.")}</p>}
                 <p style={{ fontSize: "var(--t-xs)", color: "var(--ink-3)", lineHeight: 1.5, marginTop: 6 }}>
-                  זה קובע איך יחושב סיכום ההכנסות, ואיזה מסמך יופק אם תחברי בהמשך תוכנת קבלות. בחרי את מה שרשום אצלך במע״מ. לא בטוחה? אפשר לשנות בכל רגע בהגדרות.
+                  {tr("זה קובע איך יחושב סיכום ההכנסות, ואיזה מסמך יופק אם תחברי בהמשך תוכנת קבלות. בחרי את מה שרשום אצלך במע״מ. לא בטוחה? אפשר לשנות בכל רגע בהגדרות.")}
                 </p>
               </Field>
               {/* The one thing every new tenant must be told before her first
@@ -546,9 +558,9 @@ export default function OnboardingPage() {
                   in Settings → תשלום and on every receipt/WhatsApp message - this
                   is just the first time she hears it, early enough to matter. */}
               <div style={{ background: "var(--brand-cream, #FBF8F1)", border: "1px solid var(--line)", borderRadius:"var(--r-sm)", padding: "11px 14px", fontSize:"var(--t-sm)", color: "var(--ink-2)", lineHeight: 1.6, marginBottom: 14 }}>
-                שימי לב: המערכת מפיקה &quot;אישור תשלום&quot; בלבד, לא קבלה או חשבונית מס. קבלה חוקית צריכה לצאת מתוכנה רשומה; אפשר לחבר אחת (למשל מורנינג) מאוחר יותר תחת <strong style={{ color: pc }}>הגדרות ← תשלומים וקבלות</strong>.
+                {tr("שימי לב: המערכת מפיקה \"אישור תשלום\" בלבד, לא קבלה או חשבונית מס. קבלה חוקית צריכה לצאת מתוכנה רשומה; אפשר לחבר אחת (למשל מורנינג) מאוחר יותר תחת")} <strong style={{ color: pc }}>{tr("הגדרות ← תשלומים וקבלות")}</strong>.
               </div>
-              <Field label="הצבע של העסק שלך (בדף ההזמנות ובעיצובים)">
+              <Field label={tr("הצבע של העסק שלך (בדף ההזמנות ובעיצובים)")}>
                 <div style={{ display: "flex", gap: 7, flexWrap: "wrap" }}>
                   {PRESET_COLORS.map(c => (
                     <button
@@ -568,7 +580,7 @@ export default function OnboardingPage() {
                   ))}
                   {/* Any other colour: the phone's own picker, behind one more circle. No colour-code field (2026-12-02 clarity pass:
                       a "#E9A9A1" box is jargon on day one; the exact code is still editable later in Settings). */}
-                  <label className="swatch" title="צבע אחר" aria-label="צבע אחר"
+                  <label className="swatch" title={tr("צבע אחר")} aria-label={tr("צבע אחר")}
                     style={{ position: "relative", width: 40, height: 40, borderRadius: "50%", cursor: "pointer", overflow: "hidden",
                       border: PRESET_COLORS.some(c => c.toLowerCase() === data.primary_color.toLowerCase()) ? "2px solid var(--line)" : "3px solid var(--ink)",
                       background: "conic-gradient(#e57373, #ffb74d, #fff176, #81c784, #64b5f6, #ba68c8, #e57373)" }}>
@@ -582,9 +594,9 @@ export default function OnboardingPage() {
 
           {step === 4 && (
             <>
-              <h1 style={titleStyle}>התחום שלך והשירותים</h1>
+              <h1 style={titleStyle}>{tr("התחום שלך והשירותים")}</h1>
               <p style={subtitleStyle}>
-                באיזה תחום את עובדת? אפשר לסמן יותר מאחד. מכאן והלאה נראה לך רק טיפולים רלוונטיים.
+                {tr("באיזה תחום את עובדת? אפשר לסמן יותר מאחד. מכאן והלאה נראה לך רק טיפולים רלוונטיים.")}
               </p>
               <div style={{ marginBottom: 18 }}>
                 <FieldPicker
@@ -604,13 +616,12 @@ export default function OnboardingPage() {
 
               {data.business_fields.length === 0 ? (
                 <div style={{ background: "var(--brand-cream, #FBF8F1)", borderRadius:"var(--r-sm)", padding: "11px 14px", fontSize:"var(--t-sm)", color: "var(--ink-2)", lineHeight: 1.6 }}>
-                  בחרי את התחום שלך כדי שנציע לך טיפולים מתאימים.
+                  {tr("בחרי את התחום שלך כדי שנציע לך טיפולים מתאימים.")}
                 </div>
               ) : (
                 <>
                   <p style={{ fontSize:"var(--t-sm)", color: "var(--ink-3)", marginBottom: 12, lineHeight: 1.6 }}>
-                    סימני את הטיפולים שאת מבצעת, ורק אותם נוסיף. המחירים הם הצעה לפי המקובל בשוק
-                    ואפשר לשנות כל אחד מהם כאן, או אחר כך בהגדרות.
+                    {tr("סימני את הטיפולים שאת מבצעת, ורק אותם נוסיף. המחירים הם הצעה לפי המקובל בשוק ואפשר לשנות כל אחד מהם כאן, או אחר כך בהגדרות.")}
                   </p>
                   <ServiceTemplatePicker
                     value={pickedServices}
@@ -625,8 +636,8 @@ export default function OnboardingPage() {
               <div style={{ background: pcTint, border: "1px solid var(--line)", borderRadius:"var(--r-md)", padding: "12px 15px", marginTop: 12 }}>
                 <p style={{ fontSize:"var(--t-sm)", color: "var(--ink-2)", lineHeight: 1.7, margin: 0 }}>
                   {pickedServices.length === 0
-                    ? "לא נוסיף שום טיפול שלא סימנת. אפשר להוסיף הכל ידנית מאוחר יותר תחת הגדרות ← שירותים."
-                    : `${pickedServices.length} טיפולים יתווספו למחירון שלך. משם הם שלך לגמרי. אפשר לשנות שם, מחיר או משך בכל רגע.`}
+                    ? tr("לא נוסיף שום טיפול שלא סימנת. אפשר להוסיף הכל ידנית מאוחר יותר תחת הגדרות ← שירותים.")
+                    : tr("{0} טיפולים יתווספו למחירון שלך. משם הם שלך לגמרי. אפשר לשנות שם, מחיר או משך בכל רגע.", [pickedServices.length])}
                 </p>
               </div>
               )}
@@ -635,16 +646,15 @@ export default function OnboardingPage() {
 
           {step === 5 && (
             <>
-              <h1 style={titleStyle}><Icon name="download" size={22}/> את רוצה להביא לקוחות ממקום אחר?</h1>
+              <h1 style={titleStyle}><Icon name="download" size={22}/> {tr("את רוצה להביא לקוחות ממקום אחר?")}</h1>
               {!showChooser ? (
                 <>
                   <p style={subtitleStyle}>
-                    אם את עוברת ממערכת אחרת, אפשר להעביר את רשימת הלקוחות והמחירון לכאן בכמה דקות, בלי להקליד הכל מחדש.
-                    מייצאים מהתוכנה הקודמת לאקסל, מעתיקים ומדביקים. אנחנו נשאל מה כל עמודה מייצגת.
+                    {tr("אם את עוברת ממערכת אחרת, אפשר להעביר את רשימת הלקוחות והמחירון לכאן בכמה דקות, בלי להקליד הכל מחדש. מייצאים מהתוכנה הקודמת לאקסל, מעתיקים ומדביקים. אנחנו נשאל מה כל עמודה מייצגת.")}
                   </p>
                   <div style={{ background: pcTint, border: "1px solid var(--line)", borderRadius:"var(--r-md)", padding: "13px 15px", marginTop: 4 }}>
                     <p style={{ fontSize:"var(--t-sm)", color: "var(--ink-2)", lineHeight: 1.7, margin: 0 }}>
-                      אפשר גם לדלג עכשיו ולעשות את זה מתי שנוח. הייבוא תמיד מחכה לך תחת <strong style={{ color: pc }}>הגדרות ← לקוחות ופניות</strong>, וגם בכרטיס "3 צעדים לתור הראשון" במסך הבית.
+                      {tr("אפשר גם לדלג עכשיו ולעשות את זה מתי שנוח. הייבוא תמיד מחכה לך תחת")} <strong style={{ color: pc }}>{tr("הגדרות ← לקוחות ופניות")}</strong>{tr(", וגם בכרטיס \"3 צעדים לתור הראשון\" במסך הבית.")}
                     </p>
                   </div>
                 </>
@@ -652,7 +662,7 @@ export default function OnboardingPage() {
                 <>
                   <p style={subtitleStyle}>
                     {saving
-                      ?<Spinner inline label="רגע, שומרים את ההגדרות ופותחים את הייבוא"/>: "מה להעביר קודם? נשמור את ההגדרות ונמשיך ישר לשם."}
+                      ?<Spinner inline label={tr("רגע, שומרים את ההגדרות ופותחים את הייבוא")}/>: tr("מה להעביר קודם? נשמור את ההגדרות ונמשיך ישר לשם.")}
                   </p>
                   <ImportChooser onPick={k => finish(k)} accent={pc} accentTint={pcTint} />
                 </>
@@ -662,10 +672,10 @@ export default function OnboardingPage() {
 
           {step === 3 && (
             <>
-              <h1 style={titleStyle}><Icon name="clock" size={22}/> שעות עבודה</h1>
-              <p style={subtitleStyle}>מתי את בדרך כלל מתחילה ומסיימת (בשעון של 24 שעות, למשל 9 עד 18). נתחיל עם השעות האלה בימים ראשון עד חמישי, שישי עד 14:00 ושבת סגור. בהגדרות ← שעות אפשר לשנות כל יום, כולל שישי, שבת ושעות ערב.</p>
+              <h1 style={titleStyle}><Icon name="clock" size={22}/> {tr("שעות עבודה")}</h1>
+              <p style={subtitleStyle}>{tr("מתי את בדרך כלל מתחילה ומסיימת (בשעון של 24 שעות, למשל 9 עד 18). נתחיל עם השעות האלה בימים ראשון עד חמישי, שישי עד 14:00 ושבת סגור. בהגדרות ← שעות אפשר לשנות כל יום, כולל שישי, שבת ושעות ערב.")}</p>
               <div style={{ display: "flex", gap: 12, alignItems: "center", marginBottom: 14 }}>
-                <Field label="התחלה" inline>
+                <Field label={tr("התחלה")} inline>
                   <input
                     className="ob-input"
                     type="number"
@@ -676,8 +686,8 @@ export default function OnboardingPage() {
                     style={{ ...inputStyle, textAlign: "center" }}
                   />
                 </Field>
-                <span style={{ fontSize:"var(--t-xl)", color: "var(--ink-3)", marginTop: 22, fontWeight: 600 }}>עד</span>
-                <Field label="סיום" inline>
+                <span style={{ fontSize:"var(--t-xl)", color: "var(--ink-3)", marginTop: 22, fontWeight: 600 }}>{tr("עד")}</span>
+                <Field label={tr("סיום")} inline>
                   <input
                     className="ob-input"
                     type="number"
@@ -690,7 +700,7 @@ export default function OnboardingPage() {
                 </Field>
               </div>
               <div style={{ background: "var(--brand-cream, #FBF8F1)", borderRadius:"var(--r-sm)", padding: "11px 14px", fontSize:"var(--t-sm)", color: "var(--ink-2)", lineHeight: 1.6 }}>
-                {`כמעט סיימנו, עוד ${STEP_NAMES.length - step === 1 ? "שלב אחד" : `${STEP_NAMES.length - step} שלבים קצרים`} ואנחנו בפנים.`}
+                {tr("כמעט סיימנו, עוד {0} ואנחנו בפנים.", [STEP_NAMES.length - step === 1 ? tr("שלב אחד") : tr("{0} שלבים קצרים", [STEP_NAMES.length - step])])}
               </div>
             </>
           )}
@@ -698,7 +708,7 @@ export default function OnboardingPage() {
 
         {/* Error */}
         {error && (
-          <div style={{ background: "rgba(224,91,111,0.10)", border: "1px solid var(--danger)", color: "var(--danger)", padding: "10px 14px", borderRadius:"var(--r-sm)", fontSize:"var(--t-sm)", marginTop: 14, textAlign: "right" }}>
+          <div style={{ background: "rgba(224,91,111,0.10)", border: "1px solid var(--danger)", color: "var(--danger)", padding: "10px 14px", borderRadius:"var(--r-sm)", fontSize:"var(--t-sm)", marginTop: 14, textAlign: "start" }}>
             ⚠️ {error}
           </div>
         )}
@@ -707,19 +717,19 @@ export default function OnboardingPage() {
         <div style={{ display: "flex", gap: 8, marginTop: 26, alignItems: "center", flexWrap: "wrap" }}>
           {step > 1 && !saving && (
             <button onClick={prev} className="ob-btn-secondary" style={btnSecondaryStyle}>
-              → הקודם
+              {tr("→ הקודם")}
             </button>
           )}
 
           {step < STEP_NAMES.length ? (
             <>
               {!(step === 1 && !data.business_name.trim()) && !(step === 4 && data.business_fields.length === 0) && !(step === 2 && !data.business_tax_status && !taxLater) && (
-                <button onClick={next} className="ob-btn-secondary" style={{ ...btnSecondaryStyle, marginRight: "auto", color: "var(--ink-3)" }}>
-                  דלגי
+                <button onClick={next} className="ob-btn-secondary" style={{ ...btnSecondaryStyle, marginInlineStart: "auto", color: "var(--ink-3)" }}>
+                  {tr("דלגי")}
                 </button>
               )}
               <button onClick={next} className="ob-btn-primary" style={{ ...btnPrimaryStyle, background: pc, color: contrastOn(pc) }}>
-                הבא ←
+                {tr("הבא ←")}
               </button>
             </>
           ) : (
@@ -730,13 +740,13 @@ export default function OnboardingPage() {
             <>
               {!showChooser && (
                 <button onClick={()=>setShowChooser(true)} className="ob-btn-secondary"
-                  style={{ ...btnSecondaryStyle, marginRight: "auto", color: "var(--ink-3)" }}>
-                  יש לי נתונים לייבוא
+                  style={{ ...btnSecondaryStyle, marginInlineStart: "auto", color: "var(--ink-3)" }}>
+                  {tr("יש לי נתונים לייבוא")}
                 </button>
               )}
               <button onClick={()=>finish(null)} disabled={saving} className="ob-btn-primary"
                 style={{ ...btnPrimaryStyle, background: pc, color: contrastOn(pc) }}>
-                {saving ?<Spinner inline label="שומרת"/>: "סיום ופתיחת היומן ←"}
+                {saving ?<Spinner inline label={tr("שומרת")}/>: tr("סיום ופתיחת היומן ←")}
               </button>
             </>
           )}
@@ -748,7 +758,7 @@ export default function OnboardingPage() {
       <p style={{ marginTop: 14, fontSize:"var(--t-sm)", color: "var(--ink-3)", fontFamily: "'Heebo','Assistant',sans-serif" }}>
         {/* The gear is an inline SVG in the app now, so naming an emoji here
             points her at a glyph that no longer appears anywhere. */}
-        תמיד אפשר לעדכן את כל ההגדרות מאוחר יותר במסך ההגדרות
+        {tr("תמיד אפשר לעדכן את כל ההגדרות מאוחר יותר במסך ההגדרות")}
       </p>
     </div>
   );
@@ -758,7 +768,7 @@ export default function OnboardingPage() {
 function Field({ label, children, inline = false }: { label: string; children: React.ReactNode; inline?: boolean }) {
   return (
     <div style={{ marginBottom: inline ? 0 : 14, flex: inline ? 1 : undefined }}>
-      <label style={{ display: "block", fontSize:"var(--t-xs)", color: "var(--ink-2)", fontWeight: 600, marginBottom: 6 }}>{label}</label>
+      <label style={{ display: "block", fontSize:"var(--t-xs)", color: "var(--ink-2)", fontWeight: 600, marginBottom: 6 }}>{trv(label)}</label>
       {children}
     </div>
   );
@@ -814,7 +824,6 @@ const inputStyle: React.CSSProperties = {
   fontSize:"var(--t-md)",
   fontFamily: "inherit",
   outline: "none",
-  direction: "rtl",
   background: "var(--brand-cream, #FBF8F1)",
   color: "var(--ink)",
   transition: "border-color 0.15s, background 0.15s",

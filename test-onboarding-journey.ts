@@ -11,7 +11,7 @@ const ob = rd('app/onboarding/page.tsx');
 const app = rd('app/beautyos.jsx');
 
 ok('onboarding progress is "step N of M" with a bar, not a wrapping chain of arrows', () => {
-  assert.match(ob, /שלב \{step\} מתוך \{STEP_NAMES\.length\}/);
+  assert.match(ob, /שלב \$\{step\} מתוך \$\{STEP_NAMES\.length\}/); // tr("שלב {0} מתוך {1}", [step, STEP_NAMES.length]) in the source
   assert.doesNotMatch(ob, /<span aria-hidden style=\{\{ color: "var\(--ink-3\)", fontSize:"var\(--t-xs\)" \}\}>←<\/span>/);
 });
 

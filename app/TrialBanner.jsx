@@ -22,11 +22,12 @@
 import { supportWhatsAppUrl } from "@/lib/support";
 import { ICON_FLOWER } from "@/lib/brand";
 import BrandImage from "@/app/BrandImage";
-import { tr, trv, uiDir } from "@/lib/i18n/tr";
+import { tr, trv, uiDir, getActiveLang } from "@/lib/i18n/tr";
 // All Hebrew comes from lib/planCopy so this banner and the blocked screen can
 // never drift apart.
 import {
   trialGentleHe,
+  trialEndDateHe,
   trialUrgentTitleHe,
   trialUrgentBodyHe,
   blockedNoticeHe,
@@ -71,7 +72,10 @@ export default function TrialBanner({ plan, pc, pcDeep, pcTint, pcGrad, pcShadow
           style={{ width: 7, height: 7, borderRadius: "50%", background: pcGrad, flexShrink: 0 }}
         />
         <p style={{ fontSize:"var(--t-sm)", fontWeight: 600, color: "var(--ink-2)" }}>
-          {trialGentleHe(days, plan.trialEndsAt)}
+          {/* Hebrew keeps its dual form ("יומיים"); Arabic and English get the count as a number. */}
+          {getActiveLang() === "he" ? trialGentleHe(days, plan.trialEndsAt)
+            : trialEndDateHe(plan.trialEndsAt) ? tr("תקופת ההתנסות שלך פעילה: נשארו {0} ימים, עד {1}", [days, trialEndDateHe(plan.trialEndsAt)])
+            : tr("תקופת ההתנסות שלך פעילה: נשארו {0} ימים", [days])}
         </p>
         {/* Only with the upgrade buttons on (BillingNotices passes a small text button); null otherwise. */}
         {trv(cta)}

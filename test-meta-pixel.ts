@@ -39,7 +39,7 @@ ok('env set: only the pixel paths allow Meta; every other page still never names
   assert.ok(!buildCsp({ env: ON, grow: true }).includes('facebook'), 'nor the /pay policy');
   const hdr = securityHeaders({ env: ON, pixel: true }).find((h) => h.key === 'Content-Security-Policy')!.value;
   assert.equal(hdr, csp);
-  assert.deepEqual([...META_PIXEL_PATHS], ['/', '/signup']);
+  assert.deepEqual([...META_PIXEL_PATHS], ['/', '/signup', '/ar', '/en', '/signup/ar', '/signup/en']);
   const cfg = code('next.config.ts');
   assert.ok(/metaPixelId\(\)\s*\?\s*META_PIXEL_PATHS\.map\(\(source\) => \(\{ source, headers: securityHeaders\(\{[^}]*pixel: true \}\) \}\)\)\s*:\s*\[\]/.test(cfg), 'next.config adds the pixel policy for those paths only, and only when the id is set');
 });
@@ -71,7 +71,7 @@ ok('only the landing and the signup page mount it; never the layout, the app or 
     }
   };
   walk('app');
-  assert.deepEqual(users.sort(), ['app/LandingPage.jsx', 'app/signup/page.tsx'], 'the landing (kalmea.app root) and /signup');
+  assert.deepEqual(users.sort(), ['app/LandingPage.jsx', 'app/signup/SignupForm.tsx'], 'the landing (kalmea.app root) and /signup');
   assert.ok(!fs.readFileSync('app/layout.tsx', 'utf8').includes('MetaPixel'), 'not in the root layout (that would cover every booking page)');
   for (const f of ['app/[slug]/page.tsx', 'app/PublicLandingPage.tsx', 'app/BookingPage.jsx', 'app/pay/[token]/page.tsx', 'app/pay/[token]/PayClient.jsx', 'app/beautyos.jsx']) {
     if (fs.existsSync(f)) assert.ok(!/MetaPixel|metaPixel|fbq/.test(fs.readFileSync(f, 'utf8')), `${f} is never tracked`);
@@ -117,7 +117,7 @@ ok('PageView and CompleteRegistration: no parameters, no advanced matching, auto
 });
 
 ok('CompleteRegistration fires only after the server accepted a new account', () => {
-  const s = code('app/signup/page.tsx');
+  const s = code('app/signup/SignupForm.tsx');
   const at = s.indexOf('trackCompleteRegistration()');
   assert.ok(at > 0);
   const before = s.slice(0, at);

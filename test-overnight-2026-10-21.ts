@@ -104,7 +104,7 @@ await ok('onboarding colour: swatches and the native picker only, no free-text c
 });
 
 await ok('login blames the password only for a real credentials refusal', () => {
-  const l = rd('app/login/page.tsx');
+  const l = rd('app/login/LoginForm.tsx');
   assert.match(l, /invalid login credentials/i);
   assert.match(l, /אין חיבור לאינטרנט כרגע/);
   assert.match(l, /היו יותר מדי ניסיונות/);

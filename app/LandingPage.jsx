@@ -1,6 +1,9 @@
 // app/LandingPage.jsx
 //
-// The real / for every visitor - what an ad click actually hits.
+// The real / for every visitor - what an ad click actually hits. Also /ar and /en (owner, 2026-12-15): the same page,
+// the same design and order, in Arabic (right to left) and English (left to right), each with its own sign-up. The words
+// go through siteTr (lib/i18n/siteTr.ts): the Hebrew below is the key, the Arabic and English are in
+// lib/i18n/strings/site.{ar,en}.json, and Hebrew renders exactly as it did.
 // Since 2026-12-02 (owner: "כן, להעביר") it is the design from Idan Waller's workshop, in Hebrew and Kalmea's colours
 // (app/landing/waller.css, scoped under .wl). Server component: static HTML on first paint except the small client
 // islands (Motion, DemoVideo).
@@ -13,11 +16,14 @@
 //     is off); reminders and messages are "ready to send", never "sent for her".
 //   - The launch price only, no struck price; "זה המחיר הסופי"; Kalmea takes no cut of her sales.
 //   - No direct question to the reader about who she is in the headline (Meta's personal-attributes ad policy).
+// Arabic and English only (standing rule: nothing that is not live yet): no "coming soon" tile, and no demo links (the demo
+// businesses are in Hebrew). The recordings and the founder's video are in Hebrew, and the page says so.
 
 import Image from "next/image";
 import Link from "next/link";
 import DemoVideo from "./landing/DemoVideo";
 import Motion from "./landing/Motion";
+import DocLang from "./landing/DocLang";
 import Testimonials from "./landing/Testimonials";
 import CostTable from "./landing/CostTable";
 import Icon from "./Icon";
@@ -26,10 +32,12 @@ import KalmeaLegalFooter from "./KalmeaLegalFooter";
 import PublicAnalytics from "./PublicAnalytics";
 import MetaPixel from "./MetaPixel";
 import { supportWhatsAppUrl } from "@/lib/support";
-import { PLAN_PRICES, priceHe, annualPlanEnabled } from "@/lib/pricing";
+import { PLAN_PRICES, priceHe, annualPlanEnabled, annualPriceOf, ANNUAL_MONTHS_PAID } from "@/lib/pricing";
 import { annualOfferHe, daysHe } from "@/lib/planCopy";
 import { publicGraceDays } from "@/lib/planState";
 import { landingClaims } from "@/lib/landingClaims";
+import { LANGS, LANG_LABELS, dirOf } from "@/lib/i18n/core";
+import { siteTrFor, sitePath } from "@/lib/i18n/siteTr";
 import "./landing/waller.css";
 
 const PAINS = [
@@ -67,6 +75,7 @@ const TOTAL_HIGH = COST_ROWS.reduce((s, r) => s + r.high, 0);
 // What solo estheticians say about the pain, in their own words (2026-12-02). NOT testimonials about Kalmea: Kalmea has
 // none yet, and invented ones are a Meta ad-policy and consumer-law problem. Real public sources from the workshop's
 // customer-language research, translated, each with where it was said. Real testimonials go in lib/testimonials.ts.
+// The English table holds the original English words, as said.
 const EP = "https://www.buzzsprout.com/2384812/episodes/";
 const VOICES = [
   { text: "העסק שלי פשוט אף פעם לא נכבה.", who: "קוסמטיקאית, The Esthetician Podcast, פרק 116", url: EP + "19054710-116-how-a-virtual-receptionist-helped-me-stop-working-24-7-as-an-esthetician" },
@@ -111,6 +120,25 @@ export const FAQ = [
     a: "כן. יש תחום ציפורניים ודמו משלו, שאפשר לראות לפני שנרשמים.",
   },
 ];
+
+// Arabic and English only: questions a beautician reading this page in another language asks first. Facts of the app today:
+// the whole system (and her clients' booking page) runs in the language she picks, which she can change in Settings.
+const FAQ_INTL = [
+  {
+    q: "המערכת עצמה תהיה בשפה שלי?",
+    a: "כן. אחרי ההרשמה כל המערכת בשפה שבחרת, וגם דף ההזמנות שהלקוחות שלך רואות. אפשר להחליף שפה בכל רגע בהגדרות.",
+  },
+];
+
+// The first answer, sentence by sentence, for the Arabic and English pages (the Hebrew one above stays one string).
+function firstAnswer(tr) {
+  const grace = publicGraceDays();
+  return [
+    tr("לא. נרשמים עם אימייל וסיסמה, והחודש הראשון חינם. בסוף החודש המערכת נסגרת עד שמצטרפים למנוי, ושום דבר לא נמחק."),
+    grace > 0 ? tr("דף ההזמנות שלך ממשיך לקבל תורים עוד {0} ימים, כדי שאף לקוחה לא תיתקע.", [grace]) : "",
+    tr("לפני כן תראי הודעה בתוך האפליקציה, ואפשר לכתוב לנו בוואטסאפ."),
+  ].filter(Boolean).join(" ");
+}
 
 // The price card's list: only what every business has today.
 const COMPARE_EXTRAS = [
@@ -159,24 +187,32 @@ export const DEMOS = [
 const WORDMARK_W = 600;
 const WORDMARK_H = 176;
 
-export default function LandingPage({ signedIn = false }) {
+export default function LandingPage({ signedIn = false, lang = "he" }) {
   const claims = landingClaims();
-  const wa = supportWhatsAppUrl("היי, יש לי שאלה על Kalmea");
+  const tr = siteTrFor(lang);
+  const he = lang === "he";
+  const signupHref = sitePath("/signup", lang);
+  const loginHref = sitePath("/login", lang);
+  const wa = supportWhatsAppUrl(tr("היי, יש לי שאלה על Kalmea"));
   return (
-    <div dir="rtl" lang="he" className="wl">
+    <div dir={dirOf(lang)} lang={lang} className="wl">
       <PublicAnalytics />
       {/* Kalmea's own Meta Pixel: renders nothing while NEXT_PUBLIC_META_PIXEL_ID is empty (lib/metaPixel.ts). */}
-      <MetaPixel />
+      <MetaPixel lang={lang} />
       <Motion />
+      <DocLang lang={lang} />
 
       {/* ── HEADER ─────────────────────────────────────────────────────── */}
-      <nav className="nav" aria-label="ניווט">
+      <nav className="nav" aria-label={tr("ניווט")}>
         <span className="b"><Image src="/kalmea-wordmark.png" alt="Kalmea" width={WORDMARK_W} height={WORDMARK_H} priority /></span>
-        <span className="l"><a href="#why">למה</a><a href="#see">במערכת</a><a href="#how">איך מתחילים</a><a href="#pricing">מחיר</a><a href="#faq">שאלות</a></span>
+        <span className="l"><a href="#why">{tr("למה")}</a><a href="#see">{tr("במערכת")}</a><a href="#how">{tr("איך מתחילים")}</a><a href="#pricing">{tr("מחיר")}</a><a href="#faq">{tr("שאלות")}</a></span>
         <span className="r">
-          <Link href="/en" className="login" hrefLang="en" lang="en">English</Link>
-          <Link href={signedIn ? "/dashboard" : "/login"} className="login">{signedIn ? "כניסה למערכת" : "להתחבר"}</Link>
-          <Link href="/signup" className="pill a">התחילי בחינם</Link>
+          {/* The same page in the other two languages, each named in its own script. Visible on a phone too. */}
+          <span className="lng" data-testid="landing-langs">
+            {LANGS.filter((l) => l !== lang).map((l) => <Link key={l} href={sitePath("/", l)} hrefLang={l} lang={l} dir={dirOf(l)}>{LANG_LABELS[l]}</Link>)}
+          </span>
+          <Link href={signedIn ? "/dashboard" : loginHref} className="login">{signedIn ? tr("כניסה למערכת") : tr("להתחבר")}</Link>
+          <Link href={signupHref} className="pill a">{tr("התחילי בחינם")}</Link>
         </span>
       </nav>
 
@@ -186,39 +222,42 @@ export default function LandingPage({ signedIn = false }) {
           <Image src="/landing/photo-maayan-treatment.jpg" alt="" fill priority fetchPriority="high" sizes="100vw" style={{ objectFit: "cover", objectPosition: "center 28%" }} />
         </div>
         <div className="in">
-          <span className="kick rise">נבנתה על ידי קוסמטיקאית, בשביל קוסמטיקאיות ומניקוריסטיות שעובדות לבד</span>
-          <h1 className="rise">הצוות שלא היה לך <em>עד היום.</em></h1>
+          <span className="kick rise">{tr("נבנתה על ידי קוסמטיקאית, בשביל קוסמטיקאיות ומניקוריסטיות שעובדות לבד")}</span>
+          <h1 className="rise">{tr("הצוות שלא היה לך")} <em>{tr("עד היום.")}</em></h1>
           <p className="sub rise d2">
-            {claims.deposits ? "יומן, קופה ושיווק במערכת אחת. הלקוחות קובעות, משלמות מקדמה ומזיזות תור לבד." : "יומן, קופה ושיווק במערכת אחת. הלקוחות קובעות ומזיזות תור לבד."}
-            {" "}תזכורות מוכנות לשליחה, ואת זו ששולחת.
+            {claims.deposits ? tr("יומן, קופה ושיווק במערכת אחת. הלקוחות קובעות, משלמות מקדמה ומזיזות תור לבד.") : tr("יומן, קופה ושיווק במערכת אחת. הלקוחות קובעות ומזיזות תור לבד.")}
+            {" "}{tr("תזכורות מוכנות לשליחה, ואת זו ששולחת.")}
           </p>
           <div className="acts rise d3">
-            <Link href="/signup" className="pill a">התחילי חודש בחינם</Link>
-            <a href="#see" className="pill g">איך זה נראה</a>
+            <Link href={signupHref} className="pill a">{tr("התחילי חודש בחינם")}</Link>
+            <a href="#see" className="pill g">{tr("איך זה נראה")}</a>
           </div>
           <div className="trust">
-            {[["gift", "חודש ראשון חינם"], ["card", "בלי כרטיס אשראי"], ["money", `${priceHe(PLAN_PRICES.launch)} לחודש, מחיר סופי`], ["percent", "בלי אחוזים מהמכירות"]].map(([i, t]) => (
+            {[["gift", tr("חודש ראשון חינם")], ["card", tr("בלי כרטיס אשראי")], ["money", tr("{0} לחודש, מחיר סופי", [priceHe(PLAN_PRICES.launch)])], ["percent", tr("בלי אחוזים מהמכירות")]].map(([i, t]) => (
               <span key={t}><Icon name={i} size={18} />{t}</span>
             ))}
           </div>
-          {/* Plain <a>: /demo/<field> signs into the demo account, and <Link> would prefetch it (a GET) while scrolling. */}
-          <p className="demos" data-testid="hero-demos">
-            רוצה לראות קודם?{" "}
-            {DEMOS.map((d, i) => <span key={d.field}>{i > 0 && " · "}<a href={d.href}>דמו {d.title}</a></span>)}
-          </p>
+          {/* Plain <a>: /demo/<field> signs into the demo account, and <Link> would prefetch it (a GET) while scrolling.
+              Hebrew only: the demo businesses are in Hebrew. */}
+          {he && (
+            <p className="demos" data-testid="hero-demos">
+              רוצה לראות קודם?{" "}
+              {DEMOS.map((d, i) => <span key={d.field}>{i > 0 && " · "}<a href={d.href}>דמו {d.title}</a></span>)}
+            </p>
+          )}
         </div>
       </header>
 
       {/* ── 01 THE PROBLEM ─────────────────────────────────────────────── */}
       <section className="lines dk" id="why">
         <div className="in">
-          <span className="eb">01 / הבעיה</span>
-          <h2 className="hd">נשמע מוכר? <span>כל שבוע זה עולה לך כסף.</span></h2>
+          <span className="eb">{tr("01 / הבעיה")}</span>
+          <h2 className="hd">{tr("נשמע מוכר?")} <span>{tr("כל שבוע זה עולה לך כסף.")}</span></h2>
           {PAINS.map((x, i) => (
-            <div className="pn" key={x.h}><span className="pico" aria-hidden="true"><Icon name={x.icon} size={40} strokeWidth={1.5} /><b>0{i + 1}</b></span><div><h3>{x.h}</h3><p>{x.p}</p></div></div>
+            <div className="pn" key={x.h}><span className="pico" aria-hidden="true"><Icon name={x.icon} size={40} strokeWidth={1.5} /><b>0{i + 1}</b></span><div><h3>{tr(x.h)}</h3><p>{tr(x.p)}</p></div></div>
           ))}
         </div>
-        <div className="turn"><h2 className="rv">יש דרך אחרת.</h2></div>
+        <div className="turn"><h2 className="rv">{tr("יש דרך אחרת.")}</h2></div>
         <span className="thread" aria-hidden="true"><i /><b /></span>
       </section>
 
@@ -227,39 +266,40 @@ export default function LandingPage({ signedIn = false }) {
         <div className="aur" aria-hidden="true"><i /><i /><i /><i /></div>
         <div className="fade" />
         <div className="in">
-          <span className="eb" style={{ color: "#fff" }}>02 / הפתרון</span>
+          <span className="eb" style={{ color: "#fff" }}>{tr("02 / הפתרון")}</span>
           <div className="fixg">
             <div>
-              <h2>הלקוחות קובעות לבד. גם ב-22:43.</h2>
-              <p>קישור הזמנות אישי שעובד מסביב לשעון.</p>
+              <h2>{tr("הלקוחות קובעות לבד. גם ב-22:43.")}</h2>
+              <p>{tr("קישור הזמנות אישי שעובד מסביב לשעון.")}</p>
               <ul className="chips">
-                <li><Icon name="calendar" size={22} />בוחרת טיפול ושעה</li>
-                <li><Icon name="moon" size={22} />בבוקר התור כבר ביומן</li>
-                <li><Icon name="heart" size={22} />לא חזרה אחרי 90 יום? הודעה אישית מוכנה</li>
+                <li><Icon name="calendar" size={22} />{tr("בוחרת טיפול ושעה")}</li>
+                <li><Icon name="moon" size={22} />{tr("בבוקר התור כבר ביומן")}</li>
+                <li><Icon name="heart" size={22} />{tr("לא חזרה אחרי 90 יום? הודעה אישית מוכנה")}</li>
               </ul>
             </div>
             {/* A real screenshot of the demo tenant's booking page (marketing/landing-shots.mjs). */}
-            <div className="phone"><Image src="/landing/app-booking.jpg" alt="צילום מסך של דף ההזמנות של Kalmea בטלפון" width={560} height={1212} sizes="(max-width: 820px) 60vw, 260px" /></div>
+            <div className="phone"><Image src="/landing/app-booking.jpg" alt={tr("צילום מסך של דף ההזמנות של Kalmea בטלפון")} width={560} height={1212} sizes="(max-width: 820px) 60vw, 260px" /></div>
           </div>
-          {claims.deposits && <p className="note" data-testid="deposit-note" style={{ color: "rgba(255,255,255,.8)" }}>מקדמה ומדיניות ביטול פועלות אחרי חיבור לסליקה של Grow.</p>}
+          {claims.deposits && <p className="note" data-testid="deposit-note" style={{ color: "rgba(255,255,255,.8)" }}>{tr("מקדמה ומדיניות ביטול פועלות אחרי חיבור לסליקה של Grow.")}</p>}
         </div>
       </section>
 
       {/* ── 03 IN THE SYSTEM: real recordings ──────────────────────────── */}
       <section className="uc" id="see">
         <div className="in">
-          <span className="eb">03 / במערכת</span>
-          <h2>ככה זה נראה באמת</h2>
-          <p className="see">הקלטות קצרות מתוך Kalmea, על עסק לדוגמה.</p>
+          <span className="eb">{tr("03 / במערכת")}</span>
+          <h2>{tr("ככה זה נראה באמת")}</h2>
+          <p className="see">{tr("הקלטות קצרות מתוך Kalmea, על עסק לדוגמה.")}</p>
           <div className="stage" data-testid="landing-videos">
             {CLIPS.map((c) => (
               <div className="clip" key={c.id}>
-                <DemoVideo mp4={`/media/landing-${c.id}.mp4`} poster={`/media/landing-${c.id}.jpg`} label={c.title} width={200} />
-                <h3>{c.title}</h3><p>{c.text}</p>
+                <DemoVideo mp4={`/media/landing-${c.id}.mp4`} poster={`/media/landing-${c.id}.jpg`} label={tr(c.title)} playLabel={he ? "" : tr("לנגן: {0}", [tr(c.title)])} width={200} />
+                <h3>{tr(c.title)}</h3><p>{tr(c.text)}</p>
               </div>
             ))}
           </div>
-          <p className="note">השמות בהקלטות בדויים, ושום הודעה לא נשלחה באמת.</p>
+          <p className="note">{tr("השמות בהקלטות בדויים, ושום הודעה לא נשלחה באמת.")}</p>
+          {!he && <p className="note" data-testid="recordings-hebrew">{tr("ההקלטות מתוך הגרסה בעברית. אצלך המערכת תופיע בשפה שבחרת.")}</p>}
         </div>
       </section>
 
@@ -267,118 +307,120 @@ export default function LandingPage({ signedIn = false }) {
       <section className="flow dk" id="how">
         <div className="glow" aria-hidden="true" />
         <div className="in">
-          <span className="eb">04 / איך מתחילים</span>
-          <h2>שלושה צעדים. <em>וזו כל ההתקנה.</em></h2>
+          <span className="eb">{tr("04 / איך מתחילים")}</span>
+          <h2>{tr("שלושה צעדים.")} <em>{tr("וזו כל ההתקנה.")}</em></h2>
           <div className="track">
             <div className="rail" aria-hidden="true"><i /></div>
             {STEPS.map((s, i) => (
-              <div className="sp" key={s.b}><span className="n" aria-hidden="true">0{i + 1}</span><b><Icon name={s.icon} size={28} style={{ verticalAlign: "-5px", marginInlineEnd: 10 }} />{s.b}</b><p>{s.p}</p></div>
+              <div className="sp" key={s.b}><span className="n" aria-hidden="true">0{i + 1}</span><b><Icon name={s.icon} size={28} style={{ verticalAlign: "-5px", marginInlineEnd: 10 }} />{tr(s.b)}</b><p>{tr(s.p)}</p></div>
             ))}
           </div>
         </div>
       </section>
 
       {/* ── VOICES: real words of solo estheticians, with sources (not testimonials) ─────────── */}
-      <section className="proof" aria-label="מה קוסמטיקאיות עצמאיות מספרות">
-        <div className="in"><span className="eb">בקול שלהן</span><h2>מה קוסמטיקאיות עצמאיות מספרות</h2></div>
+      <section className="proof" aria-label={tr("מה קוסמטיקאיות עצמאיות מספרות")}>
+        <div className="in"><span className="eb">{tr("בקול שלהן")}</span><h2>{tr("מה קוסמטיקאיות עצמאיות מספרות")}</h2></div>
         <div className="mq-wrap">
           <div className="mq">
             {[0, 1].map((round) => VOICES.map((v) => (
               <figure className="q" key={`${round}-${v.text}`} aria-hidden={round === 1 ? "true" : undefined}>
-                <blockquote>{v.text}</blockquote>
-                <figcaption><a href={v.url} target="_blank" rel="noopener noreferrer" tabIndex={round === 1 ? -1 : undefined}>{v.who}</a></figcaption>
+                <blockquote>{tr(v.text)}</blockquote>
+                <figcaption><a href={v.url} target="_blank" rel="noopener noreferrer" tabIndex={round === 1 ? -1 : undefined}>{tr(v.who)}</a></figcaption>
               </figure>
             )))}
           </div>
         </div>
-        <p className="lab">ציטוטים אמיתיים ממקורות פומביים, מתורגמים מאנגלית. הן לא לקוחות של Kalmea.</p>
+        <p className="lab">{tr("ציטוטים אמיתיים ממקורות פומביים, מתורגמים מאנגלית. הן לא לקוחות של Kalmea.")}</p>
       </section>
 
       {/* ── WHO IS BEHIND KALMEA ───────────────────────────────────────── */}
       <section className="founder">
         <div className="in fg">
           <div>
-            <span className="eb">נולדה מתוך הקליניקה</span>
-            <h2>נבנתה על ידי קוסמטיקאית, שעובדת איתה כל יום.</h2>
-            <p>Kalmea נבנתה על ידי קוסמטיקאית מוסמכת, שעובדת בעצמה בעסק שלה, כל יום. היא מכירה מקרוב את ההודעות בין טיפול לטיפול, את היומן שצריך למלא ואת השיווק שנדחה לסוף היום. מזה נולדה המערכת.</p>
+            <span className="eb">{tr("נולדה מתוך הקליניקה")}</span>
+            <h2>{tr("נבנתה על ידי קוסמטיקאית, שעובדת איתה כל יום.")}</h2>
+            <p>{tr("Kalmea נבנתה על ידי קוסמטיקאית מוסמכת, שעובדת בעצמה בעסק שלה, כל יום. היא מכירה מקרוב את ההודעות בין טיפול לטיפול, את היומן שצריך למלא ואת השיווק שנדחה לסוף היום. מזה נולדה המערכת.")}</p>
             {/* END FOUNDER COPY */}
-            <p data-testid="article-link"><a href={ARTICLE_URL} target="_blank" rel="noopener noreferrer" style={{ color: "var(--acc-ink)", fontWeight: 700, textDecoration: "underline", textUnderlineOffset: 3 }}>הכתבה על Kalmea ב-40 Under 40 International</a></p>
+            <p data-testid="article-link"><a href={ARTICLE_URL} target="_blank" rel="noopener noreferrer" style={{ color: "var(--acc-ink)", fontWeight: 700, textDecoration: "underline", textUnderlineOffset: 3 }}>{tr("הכתבה על Kalmea ב-40 Under 40 International")}</a></p>
           </div>
           <div data-testid="hero-video">
-            <DemoVideo mp4="/media/landing-founder.mp4" poster="/media/landing-founder.jpg" label="מעיין, המייסדת, מסבירה למי Kalmea מתאימה" width={240} sound />
+            <DemoVideo mp4="/media/landing-founder.mp4" poster="/media/landing-founder.jpg" label={he ? "מעיין, המייסדת, מסבירה למי Kalmea מתאימה" : tr("מעיין, המייסדת, מסבירה למי Kalmea מתאימה (בעברית)")} playLabel={he ? "" : tr("לנגן: {0}", [tr("מעיין, המייסדת, מסבירה למי Kalmea מתאימה (בעברית)")])} width={240} sound />
           </div>
         </div>
       </section>
 
-      {/* ── TESTIMONIALS: renders nothing at all while lib/testimonials.ts is empty. */}
-      <Testimonials />
+      {/* ── TESTIMONIALS: renders nothing at all while lib/testimonials.ts is empty. Hebrew words, so the Hebrew page only. */}
+      {he && <Testimonials />}
 
       {/* ── 05 PRICE + HONEST COMPARISON ───────────────────────────────────
           No competitor is named. The range is what booking-only systems publish for their plans (checked 2026-11-16:
           roughly 99-170 ILS a month before VAT); every item on the Kalmea side is live for every business. */}
       <section className="pricing" id="pricing" data-testid="landing-compare">
         <div className="in">
-          <span className="eb">05 / מחיר</span>
-          <h2>כל הצוות, במחיר אחד.</h2>
+          <span className="eb">{tr("05 / מחיר")}</span>
+          <h2>{tr("כל הצוות, במחיר אחד.")}</h2>
           <div className="costs">
-            <p className="see">כמה עולה לנהל עסק בלי Kalmea</p>
-            <CostTable rows={COST_ROWS} totalLow={TOTAL_LOW} totalHigh={TOTAL_HIGH} closingLine="Kalmea מרכזת את הכלים האלה במקום אחד." />
-            <p className="note">הסכומים הם הערכה לפי מחירי שוק.</p>
+            <p className="see">{tr("כמה עולה לנהל עסק בלי Kalmea")}</p>
+            <CostTable rows={he ? COST_ROWS : COST_ROWS.map((r) => ({ ...r, label: tr(r.label) }))} totalLow={TOTAL_LOW} totalHigh={TOTAL_HIGH} closingLine={tr("Kalmea מרכזת את הכלים האלה במקום אחד.")} to={tr("עד")} totalLabel={tr("סך הכל, לפני קלמיה")} />
+            <p className="note">{tr("הסכומים הם הערכה לפי מחירי שוק.")}</p>
           </div>
           <div className="plans">
             <div className="pl">
-              <div className="nm">מערכת תורים רגילה</div>
-              <div className="pr">100-170 <small>₪ לחודש + מע״מ</small></div>
-              <div className="sb">יומן ותזכורות. השאר בתשלום נפרד.</div>
-              <ul><li>יומן תורים</li><li>תזכורות</li></ul>
-              <p className="note" style={{ marginTop: "auto" }}>הטווח לפי מחירונים פומביים של מערכות תורים בישראל, נובמבר 2026.</p>
+              <div className="nm">{tr("מערכת תורים רגילה")}</div>
+              <div className="pr">100-170 <small>{tr("₪ לחודש + מע״מ")}</small></div>
+              <div className="sb">{tr("יומן ותזכורות. השאר בתשלום נפרד.")}</div>
+              <ul><li>{tr("יומן תורים")}</li><li>{tr("תזכורות")}</li></ul>
+              <p className="note" style={{ marginTop: "auto" }}>{tr("הטווח לפי מחירונים פומביים של מערכות תורים בישראל, נובמבר 2026.")}</p>
             </div>
             <div className="pl hot">
               {/* Owner's decision 2026-11-16: the launch price only, no struck "regular" price beside it and no end date. */}
-              <div className="nm">Kalmea<p className="bd2">מחיר השקה</p></div>
-              <div className="pr">{priceHe(PLAN_PRICES.launch)} <span className="per">לחודש</span></div>
+              <div className="nm">Kalmea<p className="bd2">{tr("מחיר השקה")}</p></div>
+              <div className="pr">{priceHe(PLAN_PRICES.launch)} <span className="per">{tr("לחודש")}</span></div>
               {/* True in both of Kalmea's tax modes (lib/kalmeaBusiness.ts): exempt adds no VAT, licensed would include it in the price. */}
-              <p className="sb" data-testid="price-final">זה המחיר הסופי. אין תוספת מע״מ ואין עלויות נסתרות.</p>
+              <p className="sb" data-testid="price-final">{tr("זה המחיר הסופי. אין תוספת מע״מ ואין עלויות נסתרות.")}</p>
               {/* True: Kalmea charges only the subscription. Card clearing fees, once she connects Grow, go to Grow (lib/growPricing.ts). */}
-              <p className="sb" data-testid="price-no-cut">Kalmea לא לוקחת אחוזים מהמכירות שלך</p>
+              <p className="sb" data-testid="price-no-cut">{tr("Kalmea לא לוקחת אחוזים מהמכירות שלך")}</p>
               {/* The yearly plan, only with NEXT_PUBLIC_ANNUAL_PLAN=1 (its price is pending the owner's confirmation, lib/pricing.ts). */}
-              {annualPlanEnabled() && <p className="sb" data-testid="price-annual">{annualOfferHe(PLAN_PRICES.launch)}</p>}
+              {annualPlanEnabled() && <p className="sb" data-testid="price-annual">{he ? annualOfferHe(PLAN_PRICES.launch) : tr("תשלום שנתי: {0} לשנה, {1} חודשים מתנה", [priceHe(annualPriceOf(PLAN_PRICES.launch)), 12 - ANNUAL_MONTHS_PAID])}</p>}
               <ul>
-                <li className="tile"><Icon name="calendar" size={22} />יומן שקובעים בו לבד</li>
-                <li className="tile"><Icon name="clock" size={22} />תזכורות מוכנות</li>
-                {compareExtras(claims).map((t) => { const [icon, short] = tileOf(t); return <li key={t} className="tile" title={t}><Icon name={icon} size={22} />{short}</li>; })}
-                <li className="tile soon"><Icon name="whatsapp" size={22} />מענה להודעות וואטסאפ בזמן טיפול<span className="tag">בקרוב</span></li>
+                <li className="tile"><Icon name="calendar" size={22} />{tr("יומן שקובעים בו לבד")}</li>
+                <li className="tile"><Icon name="clock" size={22} />{tr("תזכורות מוכנות")}</li>
+                {compareExtras(claims).map((t) => { const [icon, short] = tileOf(t); return <li key={t} className="tile" title={tr(t)}><Icon name={icon} size={22} />{tr(short)}</li>; })}
+                {he && <li className="tile soon"><Icon name="whatsapp" size={22} />מענה להודעות וואטסאפ בזמן טיפול<span className="tag">בקרוב</span></li>}
               </ul>
-              <Link href="/signup" className="pill a">התחילי חודש בחינם</Link>
-              <p className="sb" style={{ textAlign: "center", marginTop: 8 }}>בלי כרטיס אשראי</p>
-              <p className="payback" data-testid="price-payback">שניים או שלושה תורים בחודש שלא התפספסו בזכות תזכורת או קישור הזמנה, והמחיר כבר חוזר.</p>
+              <Link href={signupHref} className="pill a">{tr("התחילי חודש בחינם")}</Link>
+              <p className="sb" style={{ textAlign: "center", marginTop: 8 }}>{tr("בלי כרטיס אשראי")}</p>
+              <p className="payback" data-testid="price-payback">{tr("שניים או שלושה תורים בחודש שלא התפספסו בזכות תזכורת או קישור הזמנה, והמחיר כבר חוזר.")}</p>
             </div>
           </div>
-          <p className="note">החודש הראשון עלינו, בלי כרטיס אשראי. בסוף החודש המערכת נסגרת עד שמצטרפים, ושום דבר לא נמחק.</p>
+          <p className="note">{tr("החודש הראשון עלינו, בלי כרטיס אשראי. בסוף החודש המערכת נסגרת עד שמצטרפים, ושום דבר לא נמחק.")}</p>
         </div>
       </section>
 
       {/* ── 06 FAQ ─────────────────────────────────────────────────────── */}
       <section className="faq" id="faq">
         <div className="in">
-          <span className="eb">06 / שאלות</span>
-          <h2>שאלות ותשובות</h2>
-          {FAQ.map((f) => <details key={f.q}><summary>{f.q}</summary><p>{f.a}</p></details>)}
-          {wa && <p className="wa"><a href={wa} target="_blank" rel="noopener noreferrer" className="pill d">יש שאלה? כתבי לנו בוואטסאפ</a></p>}
+          <span className="eb">{tr("06 / שאלות")}</span>
+          <h2>{tr("שאלות ותשובות")}</h2>
+          {he
+            ? FAQ.map((f) => <details key={f.q}><summary>{f.q}</summary><p>{f.a}</p></details>)
+            : [...FAQ_INTL, ...FAQ].map((f) => <details key={f.q}><summary>{tr(f.q)}</summary><p>{f === FAQ[0] ? firstAnswer(tr) : tr(f.a)}</p></details>)}
+          {wa && <p className="wa"><a href={wa} target="_blank" rel="noopener noreferrer" className="pill d">{tr("יש שאלה? כתבי לנו בוואטסאפ")}</a></p>}
         </div>
       </section>
 
       {/* ── FINAL CTA ──────────────────────────────────────────────────── */}
       <section className="last">
-        <h2>מוכנה <em>כשאת מוכנה.</em></h2>
-        <Link href="/signup" className="pill d">התחילי חודש בחינם</Link>
-        <p className="fine">בלי כרטיס אשראי ובלי התחייבות</p>
+        <h2>{tr("מוכנה")} <em>{tr("כשאת מוכנה.")}</em></h2>
+        <Link href={signupHref} className="pill d">{tr("התחילי חודש בחינם")}</Link>
+        <p className="fine">{tr("בלי כרטיס אשראי ובלי התחייבות")}</p>
       </section>
 
       <footer className="foot">
-        <PublicFooterLinks style={{ padding: "0 0 8px" }} />
+        <PublicFooterLinks style={{ padding: "0 0 8px" }} lang={lang} />
         <p>© {new Date().getFullYear()} Kalmea</p>
-        <KalmeaLegalFooter showBusinessLine={false} style={{ marginTop: 6 }} />
+        <KalmeaLegalFooter showBusinessLine={false} style={{ marginTop: 6 }} lang={lang} />
       </footer>
     </div>
   );

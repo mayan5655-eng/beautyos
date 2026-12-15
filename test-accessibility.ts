@@ -19,7 +19,7 @@ for (const k of ['name', 'phone', 'email']) assert.ok(new RegExp(`${k}: '[^\\[']
 assert.ok(/name: 'מעיין בבאי'/.test(contact) && /email: 'kalmea\.app@gmail\.com'/.test(contact), 'the coordinator is Maayan Babai, kalmea.app@gmail.com');
 
 // every public page links it
-for (const f of ['app/LandingPage.jsx', 'app/BookingPage.jsx', 'app/signup/page.tsx', 'app/terms/page.tsx', 'app/privacy/page.tsx']) {
+for (const f of ['app/LandingPage.jsx', 'app/BookingPage.jsx', 'app/signup/SignupForm.tsx', 'app/terms/page.tsx', 'app/privacy/page.tsx']) {
   assert.ok(src(f).includes('PublicFooterLinks'), `${f} carries the footer links`);
 }
 assert.ok(src('app/PublicFooterLinks.tsx').includes('href="/accessibility"'), 'the footer links /accessibility');
@@ -30,7 +30,7 @@ assert.ok(src('lib/slug.ts').includes("'accessibility'"), 'reserved, so a busine
 const css = src('app/globals.css');
 assert.ok(/:focus-visible\s*\{[^}]*outline: 3px solid #1F3A30 !important/.test(css), 'a visible keyboard focus ring on every page');
 assert.ok(css.includes('.skip-link') && src('app/layout.tsx').includes('href="#main-content"') && src('app/layout.tsx').includes('id="main-content"'), 'skip link to the main landmark');
-const signup = src('app/signup/page.tsx');
+const signup = src('app/signup/SignupForm.tsx');
 assert.ok(signup.includes('<h1 style={welcomeTitleStyle}>') && signup.includes('htmlFor={htmlFor}') && signup.includes('autoComplete="new-password"') && signup.includes('role="alert"'), 'sign-up: h1, real labels, autocomplete, announced errors');
 assert.ok(/background: loading \? '#5B6B63' : DEEP/.test(signup), 'sign-up button is solid (white on the pale end of the old gradient was under 4.5:1)');
 const booking = src('app/BookingPage.jsx');

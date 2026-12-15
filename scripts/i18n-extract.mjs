@@ -19,6 +19,7 @@ const HEB = /[֐-׿]/;
 // The owner's app: the main screen and every component it shows (wrapped by scripts/i18n-wrap.mjs --mode=global).
 const OWNER_FILES = [
       'app/beautyos.jsx',
+      'app/onboarding/page.tsx',
       'app/LeadImportModal.jsx',
       'app/ImportFromSystem.jsx',
       'app/GiftVouchersPanel.jsx',
@@ -125,6 +126,12 @@ export const SURFACES = {
       'lib/publicErrors.ts',
     ],
   },
+  // Kalmea's own public site in Arabic and English (lib/i18n/siteTr.ts): the homepage, sign-up, log-in, password reset.
+  site: {
+    files: ['app/LandingPage.jsx', 'app/signup/SignupForm.tsx', 'app/login/LoginForm.tsx', 'app/reset-password/page.tsx', 'app/KalmeaLegalFooter.tsx', 'app/MetaPixel.tsx'],
+    // The homepage's constant lists (pains, steps, FAQ, price tiles) are shown through tr(x.h) and friends.
+    lookups: ['app/LandingPage.jsx'],
+  },
   owner: {
     files: OWNER_FILES,
     // ...and the lib modules whose label maps a screen shows as {trv(MAP[k])}.
@@ -175,7 +182,7 @@ export function collect(surface) {
 
 if (import.meta.url === `file://${process.argv[1].replace(/\\/g, '/')}` || process.argv[1]?.endsWith('i18n-extract.mjs')) {
   const surface = process.argv[2];
-  if (!SURFACES[surface]) { console.error('usage: node scripts/i18n-extract.mjs public|owner [--missing]'); process.exit(2); }
+  if (!SURFACES[surface]) { console.error('usage: node scripts/i18n-extract.mjs public|owner|site [--missing]'); process.exit(2); }
   const keys = collect(surface);
   if (process.argv.includes('--missing')) {
     const tables = ['ar', 'en'].map((l) => {

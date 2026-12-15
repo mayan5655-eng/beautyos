@@ -10,7 +10,7 @@
 // and anything portalled to <body> follow.
 
 import { createContext, useContext, useEffect, useMemo, type ReactNode } from 'react';
-import { DEFAULT_LANG, LANGS, LANG_LABELS, dirOf, makeT, type Dict, type Lang, type T } from './core.ts';
+import { DEFAULT_LANG, LANGS, LANG_LABELS, dirOf, makeT, setDocumentLang, type Dict, type Lang, type T } from './core.ts';
 
 const LangContext = createContext<Lang>(DEFAULT_LANG);
 
@@ -31,9 +31,7 @@ export function useT(dict: Dict, langOverride?: Lang): T {
 export function useDocumentLang(lang: Lang | null | undefined) {
   useEffect(() => {
     if (!lang || typeof document === 'undefined') return;
-    const el = document.documentElement;
-    el.setAttribute('lang', lang);
-    el.setAttribute('dir', dirOf(lang));
+    setDocumentLang(lang);
   }, [lang]);
 }
 

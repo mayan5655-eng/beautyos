@@ -42,7 +42,7 @@ ok('first touch wins, for 30 days, and never breaks the page', () => {
   assert.ok(/some\(\(c\) => c\.startsWith\(`\$\{ATTR_COOKIE\}=`\)\)\) return/.test(cap), 'an existing cookie is never overwritten');
   assert.ok(/try \{[\s\S]*document\.cookie =[\s\S]*\} catch/.test(cap), 'storage is inside try/catch');
   assert.ok(fs.readFileSync('app/layout.tsx', 'utf8').includes('<AttributionCapture />'), 'captured on every page: kalmea.app root, /landing and /signup');
-  assert.ok(code('app/signup/page.tsx').includes('kl_attr: attr'), 'sent with the signup request');
+  assert.ok(code('app/signup/SignupForm.tsx').includes('kl_attr: attr'), 'sent with the signup request');
 });
 ok('the round trip keeps the referrer', () => {
   const attr = { utm_source: 'facebook_groups', utm_medium: 'post', ref: 'm.facebook.com' };

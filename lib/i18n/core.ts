@@ -32,6 +32,19 @@ export const normalizeLang = (v: unknown): Lang => {
 
 export const dirOf = (lang: Lang): 'rtl' | 'ltr' => (lang === 'en' ? 'ltr' : 'rtl');
 
+/** The root layout's skip link is server HTML in Hebrew; pages in another language set the document to theirs. */
+export const SKIP_LINK_TEXT: Record<Lang, string> = { he: 'דלגי לתוכן הראשי', ar: 'انتقلي للمحتوى الرئيسي', en: 'Skip to main content' };
+
+/** Sets <html lang dir> and the skip link's words to one language (browser only). */
+export function setDocumentLang(lang: Lang): void {
+  if (typeof document === 'undefined') return;
+  const el = document.documentElement;
+  el.setAttribute('lang', lang);
+  el.setAttribute('dir', dirOf(lang));
+  const skip = document.querySelector('a.skip-link');
+  if (skip) skip.textContent = SKIP_LINK_TEXT[lang];
+}
+
 /** The business's language from a settings row (or a public settings row): settings.branding.language. */
 export const langOfSettings = (settings: unknown): Lang => {
   const b = settings && typeof settings === 'object' ? (settings as { branding?: unknown }).branding : null;

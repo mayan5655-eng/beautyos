@@ -11,7 +11,7 @@ assert.ok(!/ייצוא לקוחות/.test(app), 'nothing calls the payments expo
 assert.ok(/ייצוא תשלומים \(CSV\)/.test(app) && /aria-label="ייצוא תשלומים לקובץ CSV"/.test(app), 'it says what it exports');
 assert.ok(/kalmea_payments_\$\{today\}\.csv/.test(app) && !/beautyos_\$\{today\}\.csv/.test(app), 'and the file carries the current brand');
 
-const signup = readFileSync(new URL('./app/signup/page.tsx', import.meta.url), 'utf8');
+const signup = readFileSync(new URL('./app/signup/SignupForm.tsx', import.meta.url), 'utf8');
 assert.ok(/href="\/terms"/.test(signup) && /href="\/privacy"/.test(signup), 'sign-up links the terms and the privacy policy');
 assert.ok(/בהרשמה את מאשרת את/.test(signup), 'in her words (feminine)');
 assert.ok(/rel="noreferrer"/.test(signup) && /target="_blank"/.test(signup), 'in a new tab: she must not lose the form');

@@ -17,7 +17,7 @@ export const META_PIXEL_SCRIPT_SRC = `${META_PIXEL_SCRIPT_ORIGIN}/en_US/fbevents
 export const META_PIXEL_BEACON_ORIGIN = 'https://www.facebook.com';
 
 /** The only paths whose response may allow the pixel in its CSP (next.config.ts). */
-export const META_PIXEL_PATHS = ['/', '/signup'] as const;
+export const META_PIXEL_PATHS = ['/', '/signup', '/ar', '/en', '/signup/ar', '/signup/en'] as const;
 
 /** The pixel id, or null when it is not set (or not a plain numeric id, so a typo cannot inject anything). */
 export function metaPixelId(env?: Record<string, string | undefined>): string | null {

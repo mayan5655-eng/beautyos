@@ -53,7 +53,7 @@ export default function FieldPicker({
               // ServiceTemplatePicker's rows.
               minHeight: 52,
               padding: '12px 14px',
-              textAlign: 'right',
+              textAlign: 'start',
               border: picked ? `2px solid ${accent}` : '1.5px solid var(--line)',
               borderRadius: 'var(--r-md)',
               background: picked ? accentTint : 'var(--surface)',

@@ -88,7 +88,7 @@ assert.ok(src('app/onboarding/page.tsx').includes('color: contrastOn(pc)'));
 assert.ok(!src('app/onboarding/page.tsx').includes('צבע ראשי של המערכת'));
 
 // ── Words ───────────────────────────────────────────────────────────────────
-assert.ok(src('app/login/page.tsx').includes('label="מתחברת"'));
+assert.ok(src('app/login/LoginForm.tsx').includes('label="מתחברת"'));
 const booking = src('app/BookingPage.jsx');
 assert.ok(!booking.includes('>התור נקבע. אישור אמור להגיע'), 'no "booked" before she booked');
 assert.ok(booking.includes('label="קובעת את התור"'));
