@@ -14,7 +14,8 @@ import { resolveBranding } from '@/lib/branding';
 import { voucherLook, storageHostOf } from '@/lib/giftVoucherDesign';
 import { voucherConfig } from '@/lib/giftVouchers';
 import { allowedImageUrl } from '@/lib/og/tenantOg';
-import { renderVoucherImage, loadImageData } from '@/lib/og/voucherImage';
+import { renderVoucherImage, loadImageData, imageLangOf, IMAGE_TEXT } from '@/lib/og/voucherImage';
+import { langOfSettings, normalizeLang } from '@/lib/i18n/core';
 import { admin } from '../../grow/_shared';
 
 const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
@@ -34,23 +35,26 @@ export async function GET(request: Request) {
       if (!s.visible || !s.settings) return nope(404);
       const cfg = voucherConfig(s.settings as never, shop, host);
       const brand = resolveBranding(s.settings);
-      const look = voucherLook(cfg.design, brand.primary);
+      // The business's language (settings.branding.language); Arabic draws the English words (no Arabic font, lib/og/voucherImage.tsx).
+      const il = imageLangOf(langOfSettings(s.settings));
+      const look = voucherLook(cfg.design, brand.primary, il);
       const [logo, bg] = await Promise.all([allowedImageUrl(brand.logoUrl) ? loadImageData(brand.logoUrl) : null, look.image ? loadImageData(look.image) : null]);
       const address = s.slug ? `${APP_URL.replace(/^https?:\/\//, '').replace(/\/+$/, '')}/${s.slug}/gift` : '';
       const amounts = s.options.filter((o) => o.kind === 'amount').map((o) => o.label).slice(0, 4);
-      return await renderVoucherImage(origin, look, { businessName: brand.businessName, logo, background: bg, title: 'שובר מתנה', amounts, address, tagline: 'המתנה המושלמת למי שאת אוהבת' }, 'story',
+      return await renderVoucherImage(origin, look, { businessName: brand.businessName, logo, background: bg, title: IMAGE_TEXT[il].headline, amounts, address, tagline: IMAGE_TEXT[il].tagline, lang: il }, 'story',
         { 'Cache-Control': 'public, max-age=0, s-maxage=300, stale-while-revalidate=3600', 'Content-Disposition': 'inline; filename="gift-voucher-story.png"' });
     }
     const st = await loadPublicVoucher(admin(), u.searchParams.get('k') || '');
     if (st.state !== 'ready') return nope(404);
     const v = st.voucher;
-    const look = voucherLook(st.design, st.brand.primary);
+    const il = imageLangOf(st.brand.language ? normalizeLang(st.brand.language) : 'he');
+    const look = voucherLook(st.design, st.brand.primary, il);
     const [logo, bg] = await Promise.all([allowedImageUrl(st.brand.logoUrl) ? loadImageData(st.brand.logoUrl) : null, look.image ? loadImageData(look.image) : null]);
     const money = (n: number) => `₪${(Math.round(n * 100) / 100).toLocaleString('en-US')}`;
     return await renderVoucherImage(origin, look, {
       businessName: st.brand.name, logo, background: bg, recipientName: v.recipientName,
       title: v.kind === 'service' && v.serviceName ? v.serviceName : money(v.initial),
-      sub: v.kind === 'service' ? `בשווי ${money(v.initial)}` : undefined,
+      sub: v.kind === 'service' ? IMAGE_TEXT[il].worth.replace('{0}', money(v.initial)) : undefined, lang: il,
       message: v.message, fromName: v.fromName, code: v.status === 'active' ? v.code : undefined,
     }, 'voucher', { 'Cache-Control': 'private, no-store', 'Content-Disposition': 'inline; filename="gift-voucher.png"' });
   } catch (e) {

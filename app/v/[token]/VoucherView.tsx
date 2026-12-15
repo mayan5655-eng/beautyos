@@ -77,7 +77,7 @@ export default function VoucherView({ token, initial, buyer, growResult }: { tok
   const share = waShareLink(voucherShareText({ businessName: brand?.name || '', recipientName: v.recipientName, url }, L));
   const active = v.status === 'active';
   const partial = active && v.balance < v.initial - 0.005;
-  const look = voucherLook(st.design, brand?.primary || '#B5838D');
+  const look = voucherLook(st.design, brand?.primary || '#B5838D', L);
 
   return (
     <PublicPage primary={brand?.primary || null} lang={lang}>
@@ -97,7 +97,7 @@ export default function VoucherView({ token, initial, buyer, growResult }: { tok
 
       {/* The gift itself, in HER design (Settings > שוברי מתנה > עיצוב; lib/giftVoucherDesign.ts). */}
       <div style={{ display: 'flex', justifyContent: 'center' }}>
-        <VoucherArt testId="voucher-card" look={look} width={340} content={{
+        <VoucherArt testId="voucher-card" lang={L} look={look} width={340} content={{
           recipientName: v.recipientName, title: v.kind === 'service' && v.serviceName ? v.serviceName : money(v.initial),
           sub: v.kind === 'service' ? tr("בשווי {0}", [money(v.initial)]) : undefined, message: v.message, fromName: v.fromName,
           code: v.code, struck: !active, badge: active ? undefined : statusFor(v.status, L), businessName: brand?.name, logoUrl: brand?.logoUrl || null,
@@ -109,7 +109,8 @@ export default function VoucherView({ token, initial, buyer, growResult }: { tok
         {v.expiresAt && <p style={{ margin: 0, fontSize: 'var(--t-sm)', color: 'var(--ink-2)' }}>{v.status === 'expired' ? tr("פג תוקף ב-") : tr("בתוקף עד ")}{voucherDateFor(v.expiresAt, L)}</p>}
         {v.note && <p style={{ margin: '12px 0 0', fontSize: 'var(--t-md)', lineHeight: 1.6, color: 'var(--ink-2)' }}>{v.note}</p>}
         {active && brand?.slug && <a className="pub-pill" href={`/${encodeURIComponent(brand.slug)}`} style={{ marginTop: 16 }}>{tr("לקביעת תור")}</a>}
-        {active && <a className="pub-pill pub-pill-quiet" data-testid="voucher-image" href={`/api/vouchers/image?k=${encodeURIComponent(token)}`} download="gift-voucher.png" style={{ marginTop: 8 }}>{tr("שמירת השובר כתמונה")}</a>}
+        {/* Not for an Arabic business: the image renderer has no Arabic font or shaping (lib/og/voucherImage.tsx imageLangOf). */}
+        {active && L !== 'ar' && <a className="pub-pill pub-pill-quiet" data-testid="voucher-image" href={`/api/vouchers/image?k=${encodeURIComponent(token)}`} download="gift-voucher.png" style={{ marginTop: 8 }}>{tr("שמירת השובר כתמונה")}</a>}
         {active && <p style={{ margin: '10px 0 0', fontSize: 'var(--t-xs)', color: 'var(--ink-3)', lineHeight: 1.6 }}>{tr("מציגים את הקוד בעסק ביום הטיפול. אפשר לממש בכמה ביקורים, עד שהיתרה נגמרת.")}</p>}
       </div>
     </PublicPage>

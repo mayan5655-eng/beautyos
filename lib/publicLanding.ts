@@ -13,6 +13,7 @@
 import { dayHoursFrom, type HoursSettings, type DayHours } from './businessHours.ts';
 import { toWhatsAppNumber } from './phone.ts';
 
+
 export const TZ = 'Asia/Jerusalem';
 export const DAYS_HE = ['ראשון', 'שני', 'שלישי', 'רביעי', 'חמישי', 'שישי', 'שבת'];
 
@@ -188,19 +189,5 @@ export function wazeHref(address: string): string {
 
 // ── WhatsApp message ─────────────────────────────────────────────────────────
 
-/** The message the chips build. With nothing picked it is a plain "I'd like to book". */
-export function planMessage(businessName: string, treatments: string[], polishColor?: string | null): string {
-  const lines: string[] = [];
-  lines.push(businessName ? `היי ${businessName}!` : 'היי!');
-  if (!treatments.length) {
-    lines.push('אשמח לקבוע תור.');
-  } else if (treatments.length === 1) {
-    lines.push(`אשמח לקבוע תור ל${treatments[0]}.`);
-  } else {
-    lines.push('אשמח לקבוע תור ל:');
-    for (const t of treatments) lines.push(`• ${t}`);
-  }
-  if (polishColor) lines.push(`צבע לק שאהבתי: ${polishColor}`);
-  lines.push('מתי יש לך מקום?');
-  return lines.join('\n');
-}
+// planMessage lives in lib/planMessage.ts (a public-only extractor lookup, so its keys are not asked of the owner's tables).
+export { planMessage } from './planMessage.ts';

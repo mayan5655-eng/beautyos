@@ -28,7 +28,7 @@ export default function GiftPurchase({ tenantId, slug, brand, options, validityM
   const can = online && !!chosen && f.buyerName.trim() && f.recipientName.trim() && f.buyerPhone.replace(/\D/g, '').length >= 9 && !busy;
 
   const field: React.CSSProperties = { width: '100%', boxSizing: 'border-box', border: '1px solid var(--line-2, #DAD2BF)', borderRadius: 12, padding: '12px 14px', fontSize: 16, fontFamily: 'inherit', background: '#fff', color: 'var(--ink)', minHeight: 48, outline: 'none' };
-  const label: React.CSSProperties = { display: 'block', textAlign: 'right', fontSize: 'var(--t-sm)', fontWeight: 700, color: 'var(--ink)', margin: '14px 0 6px' };
+  const label: React.CSSProperties = { display: 'block', textAlign: 'start', fontSize: 'var(--t-sm)', fontWeight: 700, color: 'var(--ink)', margin: '14px 0 6px' };
 
   const pay = async () => {
     if (!can) return;
@@ -48,12 +48,12 @@ export default function GiftPurchase({ tenantId, slug, brand, options, validityM
       <BusinessHeader logoUrl={brand.logoUrl} name={brand.name} lang={lang} />
       {/* A live preview in her design: what the friend will open (the code appears after payment). */}
       <div style={{ display: 'flex', justifyContent: 'center', marginBottom: 14 }}>
-        <VoucherArt testId="gift-shop-preview" width={300} look={voucherLook(design, brand.primary)} content={{
+        <VoucherArt testId="gift-shop-preview" width={300} lang={lang} look={voucherLook(design, brand.primary, lang)} content={{
           recipientName: f.recipientName.trim(), title: chosen ? (chosen.kind === 'service' ? chosen.label : money(chosen.amount)) : tr("שובר מתנה"),
           sub: chosen?.kind === 'service' ? tr("בשווי {0}", [money(chosen.amount)]) : undefined, message: f.message.trim(), fromName: f.buyerName.trim().split(' ')[0], businessName: brand.name, logoUrl: brand.logoUrl || null,
         }} />
       </div>
-      <div className="pub-card" data-testid="gift-shop" style={{ textAlign: 'right' }}>
+      <div className="pub-card" data-testid="gift-shop" style={{ textAlign: 'start' }}>
         <h1 className="pub-h1" style={{ textAlign: 'center' }}>{tr("שובר מתנה")}</h1>
         <p className="pub-p" style={{ textAlign: 'center', fontSize: 'var(--t-md)' }}>{tr("מתנה מפנקת למישהי שאת אוהבת. היא תקבל דף אישי עם קוד, ותממש אותו אצלנו.")}</p>
 
@@ -79,7 +79,7 @@ export default function GiftPurchase({ tenantId, slug, brand, options, validityM
             <label style={label} htmlFor="gv-buyer">{tr("השם שלך")}</label>
             <input id="gv-buyer" value={f.buyerName} onChange={(e) => setF({ ...f, buyerName: e.target.value })} maxLength={60} autoComplete="name" style={field} />
             <label style={label} htmlFor="gv-phone">{tr("הנייד שלך")}</label>
-            <input id="gv-phone" value={f.buyerPhone} onChange={(e) => setF({ ...f, buyerPhone: e.target.value })} inputMode="tel" autoComplete="tel" placeholder="0501234567" style={{ ...field, direction: 'ltr', textAlign: 'right' }} />
+            <input id="gv-phone" value={f.buyerPhone} onChange={(e) => setF({ ...f, buyerPhone: e.target.value })} inputMode="tel" autoComplete="tel" placeholder="0501234567" style={{ ...field, direction: 'ltr', textAlign: lang === 'en' ? 'left' : 'right' }} />
             <p style={{ fontSize: 'var(--t-xs)', color: 'var(--ink-3)', lineHeight: 1.6, margin: '6px 0 0' }}>{tr("הנייד נדרש לדף התשלום ולא מוצג למקבלת. השובר בתוקף")} {validityMonths} {tr("חודשים.")}</p>
             {err && <p role="alert" style={{ color: 'var(--danger, #C2557A)', fontSize: 'var(--t-sm)', fontWeight: 700, margin: '12px 0 0' }}>{err}</p>}
             <button type="button" className="pub-pill" data-testid="gift-pay" disabled={!can} onClick={pay} style={{ marginTop: 18 }}>
@@ -91,7 +91,7 @@ export default function GiftPurchase({ tenantId, slug, brand, options, validityM
           <div data-testid="gift-offline" style={{ marginTop: 16, textAlign: 'center' }}>
             <p className="pub-p" style={{ fontSize: 'var(--t-md)' }}>{tr("כרגע אפשר לקנות שובר מתנה ישירות בעסק. כתבי לי ונסגור את זה יחד.")}</p>
             {/* What she picked goes into the message (round-2 audit 2026-11-16): the business should not have to ask again. */}
-            {contact && <a className="pub-pill" data-testid="gift-offline-wa" href={`${contact}?text=${encodeURIComponent(chosen ? `היי, אשמח לקנות שובר מתנה: ${chosen.kind === 'service' ? `${chosen.label} (${money(chosen.amount)})` : money(chosen.amount)}` : 'היי, אשמח לקנות שובר מתנה')}`} target="_blank" rel="noreferrer" style={{ marginTop: 14 }}>{tr("כתבי לי בוואטסאפ")}</a>}
+            {contact && <a className="pub-pill" data-testid="gift-offline-wa" href={`${contact}?text=${encodeURIComponent(chosen ? tr("היי, אשמח לקנות שובר מתנה: {0}", [chosen.kind === 'service' ? `${chosen.label} (${money(chosen.amount)})` : money(chosen.amount)]) : tr("היי, אשמח לקנות שובר מתנה"))}`} target="_blank" rel="noreferrer" style={{ marginTop: 14 }}>{tr("כתבי לי בוואטסאפ")}</a>}
           </div>
         )}
         {note && <p style={{ margin: '16px 0 0', fontSize: 'var(--t-md)', lineHeight: 1.6, color: 'var(--ink-2)', textAlign: 'center' }}>{note}</p>}

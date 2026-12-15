@@ -284,6 +284,42 @@ export function consentTextHe(p: PlanSnapshot, businessName: string): string {
   return `אני מאשרת הצטרפות למנוי "${p.name}" אצל ${biz}: ${treatmentsHe(p.credits)} בחודש${services}, בחיוב של ₪${round2(p.price)} בכל חודש בכרטיס האשראי שאשמור עכשיו, דרך חברת הסליקה Grow. החיוב הראשון יתבצע מיד עם שמירת הכרטיס, והבאים בכל חודש באותו תאריך, עד שהמנוי יבוטל. ${rollover} ${term} אחרי ביטול המנוי ממשיך עד סוף החודש ששולם. אני מאשרת לשמור את פרטי האשראי שלי עבור החיובים האלה.`;
 }
 
+export type ConsentLang = 'he' | 'ar' | 'en';
+const treatmentsAr = (n: number) => (n === 1 ? 'علاج واحد' : n === 2 ? 'علاجان' : n <= 10 ? `${n} علاجات` : `${n} علاجًا`);
+const monthsAr = (n: number) => (n === 1 ? 'شهر واحد' : n === 2 ? 'شهرين' : n <= 10 ? `${n} أشهر` : `${n} شهرًا`);
+const treatmentsEn = (n: number) => (n === 1 ? '1 treatment' : `${n} treatments`);
+const monthsEn = (n: number) => (n === 1 ? '1 month' : `${n} months`);
+
+/** The same consent in Arabic (the client speaks, feminine) and English. Same facts, same order as consentTextHe. */
+function consentTextOther(p: PlanSnapshot, businessName: string, lang: 'ar' | 'en'): string {
+  const name = String(businessName || '').replace(/\s+/g, ' ').trim().slice(0, 60);
+  const services = p.services.length ? ` (${p.services.join(', ')})` : '';
+  const min = commitMonths(p.min_months);
+  const price = round2(p.price);
+  if (lang === 'ar') {
+    const biz = name || 'المصلحة';
+    const rollover = p.rollover ? 'العلاج الذي لم أستخدمه ينتقل إلى الشهر التالي فقط.' : 'العلاج الذي لم أستخدمه في الشهر نفسه لا ينتقل إلى الشهر التالي.';
+    const term = min > 0
+      ? `الالتزام لمدة ${monthsAr(min)} على الأقل، وبعدها يمكنني الإلغاء في أي وقت من هذا الرابط. ويمكنني قبل ذلك أيضًا التوجه إلى المصلحة وطلب إنهاء الاشتراك، وفقًا لقانون حماية المستهلك.`
+      : 'يمكنني الإلغاء في أي وقت من هذا الرابط.';
+    return `أوافق على الانضمام إلى الاشتراك "${p.name}" لدى ${biz}: ${treatmentsAr(p.credits)} في الشهر${services}، بخصم ₪${price} كل شهر من بطاقة الائتمان التي سأحفظها الآن، عبر شركة المقاصة Grow. يتم الخصم الأول فور حفظ البطاقة، والخصومات التالية كل شهر في التاريخ نفسه، حتى يتم إلغاء الاشتراك. ${rollover} ${term} بعد الإلغاء يستمر الاشتراك حتى نهاية الشهر المدفوع. أوافق على حفظ بيانات بطاقتي الائتمانية لهذه الخصومات.`;
+  }
+  const biz = name || 'the business';
+  const rollover = p.rollover ? 'A treatment I did not use carries over to the next month only.' : 'A treatment I did not use in a month does not carry over to the next month.';
+  const term = min > 0
+    ? `The commitment is for at least ${monthsEn(min)}, after which I can cancel at any time from this link. Even before that, I can contact the business and ask to end the membership, under the Consumer Protection Law.`
+    : 'I can cancel at any time from this link.';
+  return `I agree to join the membership "${p.name}" at ${biz}: ${treatmentsEn(p.credits)} a month${services}, charged ₪${price} every month to the credit card I am saving now, through the payment company Grow. The first charge is made as soon as the card is saved, and the next ones every month on the same date, until the membership is cancelled. ${rollover} ${term} After cancelling, the membership continues until the end of the paid month. I agree that my credit card details are saved for these charges.`;
+}
+
+/** The consent words in the business's language (settings.branding.language). Hebrew is consentTextHe, unchanged. */
+export function consentTextFor(p: PlanSnapshot, businessName: string, lang?: ConsentLang | null): string {
+  return lang === 'ar' || lang === 'en' ? consentTextOther(p, businessName, lang) : consentTextHe(p, businessName);
+}
+
+/** The version frozen with the consent: says which language's words she approved ("membership-v2" is Hebrew, as before). */
+export const consentVersionFor = (lang?: ConsentLang | null): string => (lang === 'ar' || lang === 'en' ? `${MEMBERSHIP_CONSENT_VERSION}-${lang}` : MEMBERSHIP_CONSENT_VERSION);
+
 // ── availability ─────────────────────────────────────────────────────────────
 
 /**
@@ -323,18 +359,18 @@ export type StartResult = { ok: true; url: string } | { ok: false; code: 'gone' 
  * (computed from its frozen snapshot), then frozen on the row ONCE (a second press never rewrites them), and Grow's save-only card page
  * opens. Nothing is charged here.
  */
-export async function startCardPage(d: MembershipDeps, i: { linkId: string; agree: boolean; consentText: string; returnUrl: string }): Promise<StartResult> {
+export async function startCardPage(d: MembershipDeps, i: { linkId: string; agree: boolean; consentText: string; returnUrl: string; lang?: ConsentLang | null }): Promise<StartResult> {
   const m = await d.repo.findMembershipByLink(i.linkId);
   if (!m || (m.status !== 'awaiting_consent' && m.status !== 'awaiting_card')) return { ok: false, code: 'gone', error: 'הקישור הזה כבר לא פעיל' };
   if (i.agree !== true) return { ok: false, code: 'consent', error: 'כדי להמשיך צריך לאשר את תנאי המנוי' };
-  const shown = m.consent_text || consentTextHe(m.plan, await d.repo.businessName(m.tenant_id));
+  const shown = m.consent_text || consentTextFor(m.plan, await d.repo.businessName(m.tenant_id), i.lang);
   if (String(i.consentText || '').trim() !== shown) return { ok: false, code: 'changed', error: 'התנאים בדף התעדכנו. רענני את הדף וקראי אותם שוב.' };
   const account = await d.repo.getAccount(m.tenant_id);
   if (!account || !account.enabled) return { ok: false, code: 'not-connected', error: 'ההצטרפות לא זמינה כרגע. אפשר לפנות לבעלת העסק.' };
   if (!(await d.repo.tenantActive(m.tenant_id))) return { ok: false, code: 'closed', error: BUSINESS_CLOSED_HE };
   let cur = m;
   if (!m.consented_at) {
-    const frozen = await d.repo.updateMembership(m.tenant_id, m.id, { consent_text: shown, consent_version: MEMBERSHIP_CONSENT_VERSION, consented_at: clock(d).toISOString(), status: 'awaiting_card' }, ['awaiting_consent']);
+    const frozen = await d.repo.updateMembership(m.tenant_id, m.id, { consent_text: shown, consent_version: consentVersionFor(i.lang), consented_at: clock(d).toISOString(), status: 'awaiting_card' }, ['awaiting_consent']);
     cur = frozen || (await d.repo.getMembership(m.tenant_id, m.id)) || m;
   }
   const r = await d.ops.createTokenSession({

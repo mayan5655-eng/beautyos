@@ -21,6 +21,7 @@ import { checkTenantLimit } from '@/lib/rateLimit';
 import { APP_URL } from '@/lib/appUrl';
 import { waMsgLink } from '@/lib/whatsappLink';
 import { clientPageMessage } from '@/lib/clientPageMessage.js';
+import { langOfSettings } from '@/lib/i18n/core';
 import {
   newTokenId, pageExpiry, buildPageToken, clientPageUrl, cleanAftercare, pageStatus, rowConsented,
   CLIENT_PAGE_RENEW_MS, type ResultRow,
@@ -131,8 +132,9 @@ export async function POST(request: Request) {
     if (row && status === 'active') {
       const token = buildPageToken(row.token_id, new Date(row.expires_at).getTime());
       url = clientPageUrl(APP_URL, token);
-      const { data: st } = await admin.from('settings').select('business_name').eq('tenant_id', tenantId).maybeSingle();
-      text = clientPageMessage({ name: client.name, businessName: st?.business_name || '', url, hasPhotos: photos.shown > 0 });
+      const { data: st } = await admin.from('settings').select('business_name, branding').eq('tenant_id', tenantId).maybeSingle();
+      // The client's message in her business's language (settings.branding.language), like every other client message.
+      text = clientPageMessage({ name: client.name, businessName: st?.business_name || '', url, hasPhotos: photos.shown > 0, lang: langOfSettings(st) });
       waLink = waMsgLink(client.phone, text);
     }
     return Response.json({

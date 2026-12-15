@@ -6,11 +6,15 @@ import { useState } from "react";
 import { phoneErrorHe } from "@/lib/phone";
 import { WINDOWS } from "@/lib/waitlistMatch.js";
 import { useTr } from "@/lib/i18n/useTr";
+import { useLang } from "@/lib/i18n/react";
+import { dirOf } from "@/lib/i18n/core";
 
 const DAYS = [["א׳", 0], ["ב׳", 1], ["ג׳", 2], ["ד׳", 3], ["ה׳", 4], ["ו׳", 5], ["ש׳", 6]];
 
 export default function WaitlistJoin({ tenantId, service, preferredDate, pc, pcText, ink, muted, prominent = false }) {
   const tr = useTr();
+  // Direction from her business's language: an English page is left to right (textAlign "start" follows it).
+  const dir = dirOf(useLang());
   const [open, setOpen] = useState(prominent);
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
@@ -22,13 +26,13 @@ export default function WaitlistJoin({ tenantId, service, preferredDate, pc, pcT
 
   if (!tenantId || !service) return null;
 
-  const field = { width: "100%", boxSizing: "border-box", border: "1px solid rgba(31,58,48,0.22)", borderRadius: "var(--r-sm)", padding: "12px 14px", fontSize: "var(--t-md)", fontFamily: "inherit", background: "var(--brand-surface, #FDFBF9)", color: ink, direction: "rtl", marginBottom: 10, minHeight: 48 };
+  const field = { width: "100%", boxSizing: "border-box", border: "1px solid rgba(31,58,48,0.22)", borderRadius: "var(--r-sm)", padding: "12px 14px", fontSize: "var(--t-md)", fontFamily: "inherit", background: "var(--brand-surface, #FDFBF9)", color: ink, direction: dir, marginBottom: 10, minHeight: 48 };
 
   const submit = async () => {
     setErr("");
     if (!name.trim()) { setErr(tr("איך קוראים לך? חסר שם")); return; }
     const pe = phoneErrorHe(phone);
-    if (pe) { setErr(pe); return; }
+    if (pe) { setErr(tr(pe)); return; }
     if (busy) return;
     setBusy(true);
     try {
@@ -49,7 +53,7 @@ export default function WaitlistJoin({ tenantId, service, preferredDate, pc, pcT
 
   if (done) {
     return (
-      <div data-testid="waitlist-done" role="status" style={{ marginTop: 18, padding: "14px 16px", borderRadius: "var(--r-md)", border: `1px solid ${pc}`, color: ink, fontSize: "var(--t-md)", lineHeight: 1.7, textAlign: "right" }}>
+      <div data-testid="waitlist-done" role="status" style={{ marginTop: 18, padding: "14px 16px", borderRadius: "var(--r-md)", border: `1px solid ${pc}`, color: ink, fontSize: "var(--t-md)", lineHeight: 1.7, textAlign: "start" }}>
         {done === "already" ? tr("את כבר ברשימת ההמתנה לטיפול הזה.") : tr("נרשמת לרשימת ההמתנה.")} {done === "added-nowindow" ? tr("את הימים והשעות לא הצלחנו לשמור, אז נציע לך כל תור שמתפנה ל{0}. ", [service]) : ""}{tr("כשיתפנה תור ל")}{service}{done === "added" && (days.length || windowKey !== "any") ? tr(" שמתאים לך") : ""}{tr(", תקבלי מאיתנו הודעה עם קישור לתפוס אותו.")}
       </div>
     );
@@ -65,23 +69,23 @@ export default function WaitlistJoin({ tenantId, service, preferredDate, pc, pcT
   }
 
   return (
-    <div data-testid="waitlist-form" style={{ marginTop: 18, paddingTop: 16, borderTop: "1px solid rgba(31,58,48,0.12)", textAlign: "right" }}>
+    <div data-testid="waitlist-form" style={{ marginTop: 18, paddingTop: 16, borderTop: "1px solid rgba(31,58,48,0.12)", textAlign: "start" }}>
       <p style={{ fontSize: "var(--t-md)", fontWeight: 700, color: ink, marginBottom: 4 }}>{tr("רשימת המתנה ל")}{service}</p>
       <p style={{ fontSize: "var(--t-sm)", color: muted, lineHeight: 1.6, marginBottom: 12 }}>{tr("כשיתפנה תור, תקבלי מאיתנו הודעה בוואטסאפ עם קישור לתפוס אותו. הראשונה שלוחצת מקבלת.")}</p>
       <input aria-label={tr("שם")} placeholder={tr("שם")} value={name} onChange={(e) => setName(e.target.value)} style={field} autoComplete="name" />
-      <input aria-label={tr("טלפון נייד")} placeholder={tr("טלפון נייד")} value={phone} onChange={(e) => setPhone(e.target.value)} style={{ ...field, direction: "ltr", textAlign: "right" }} inputMode="tel" autoComplete="tel" />
+      <input aria-label={tr("טלפון נייד")} placeholder={tr("טלפון נייד")} value={phone} onChange={(e) => setPhone(e.target.value)} style={{ ...field, direction: "ltr", textAlign: dir === "rtl" ? "right" : "left" }} inputMode="tel" autoComplete="tel" />
       <p id="wl-days-label" style={{ fontSize: "var(--t-sm)", fontWeight: 700, color: ink, margin: "2px 0 6px" }}>{tr("באילו ימים מתאים לך? (אפשר לדלג)")}</p>
       <div role="group" aria-labelledby="wl-days-label" style={{ display: "flex", flexWrap: "wrap", gap: 6, marginBottom: 12 }}>
         {DAYS.map(([label, n]) => {
           const on = days.includes(n);
-          return <button key={n} type="button" data-testid={`wl-day-${n}`} aria-pressed={on} onClick={() => setDays(on ? days.filter((d) => d !== n) : [...days, n])} style={chip(on, pc, ink)}>{on ? "✓ " : ""}{label}</button>;
+          return <button key={n} type="button" data-testid={`wl-day-${n}`} aria-pressed={on} onClick={() => setDays(on ? days.filter((d) => d !== n) : [...days, n])} style={chip(on, pc, ink)}>{on ? "✓ " : ""}{tr(label)}</button>;
         })}
       </div>
       <p id="wl-window-label" style={{ fontSize: "var(--t-sm)", fontWeight: 700, color: ink, margin: "2px 0 6px" }}>{tr("ובאילו שעות?")}</p>
       <div role="group" aria-labelledby="wl-window-label" style={{ display: "flex", flexWrap: "wrap", gap: 6, marginBottom: 14 }}>
         {WINDOWS.map((w) => {
           const on = windowKey === w.key;
-          return <button key={w.key} type="button" data-testid={`wl-window-${w.key}`} aria-pressed={on} onClick={() => setWindowKey(w.key)} style={chip(on, pc, ink)}>{on ? "✓ " : ""}{w.label}</button>;
+          return <button key={w.key} type="button" data-testid={`wl-window-${w.key}`} aria-pressed={on} onClick={() => setWindowKey(w.key)} style={chip(on, pc, ink)}>{on ? "✓ " : ""}{tr(w.label)}</button>;
         })}
       </div>
       {err && <p role="alert" style={{ fontSize: "var(--t-sm)", color: "var(--danger, #A23B2A)", marginBottom: 10 }}>{err}</p>}

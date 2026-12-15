@@ -23,6 +23,7 @@ import {
 import BrandImage from "@/app/BrandImage";
 import PhoneVerifyForm, { type PhoneVerified } from '../PhoneVerifyForm'
 import { referralsEnabled, normalizeReferralCode } from '@/lib/referral'
+import { useWelcomeOptInLive } from './WelcomeOptIn'
 
 export default function SignupPage() {
   const [email, setEmail] = useState('')
@@ -40,6 +41,8 @@ export default function SignupPage() {
   // Her explicit yes to Kalmea's own WhatsApp (the welcome with the tutorial videos, lib/ownerWelcome.ts). Unticked by default:
   // a marketing message needs a real opt-in (Meta's policy and the Israeli spam law), and without it nothing is sent.
   const [waOptIn, setWaOptIn] = useState(false)
+  // Shown (and saved) only while the welcome WhatsApp is live (app/signup/WelcomeOptIn.tsx).
+  const welcomeLive = useWelcomeOptInLive()
   // The page is drawn on the server before its script runs; a tap on "הרשמה" in that gap is a plain form submit that reloads the page
   // and empties the fields without a word (slow phone on mobile data, 2026-10-24 phone review). Disabled until the script is live.
   const [ready, setReady] = useState(false)
@@ -99,7 +102,7 @@ export default function SignupPage() {
           // The verified mobile and the server's signed proof of it. Claimed for her on her first signed-in request
           // (app/api/phone/status); the database refuses it if another account already holds the number.
           ...(phoneOk?.ticket ? { phone_e164: phoneOk.phone, phone_ticket: phoneOk.ticket } : {}),
-          ...(waOptIn ? { wa_welcome_optin: true, wa_welcome_optin_at: new Date().toISOString() } : {}),
+          ...(waOptIn && welcomeLive ? { wa_welcome_optin: true, wa_welcome_optin_at: new Date().toISOString() } : {}),
         },
       },
     })
@@ -287,7 +290,7 @@ export default function SignupPage() {
             </button>
           </Field>
 
-          <label htmlFor="signup-wa-optin" style={optInStyle}>
+          {welcomeLive && <label htmlFor="signup-wa-optin" style={optInStyle}>
             <input
               id="signup-wa-optin"
               type="checkbox"
@@ -296,7 +299,7 @@ export default function SignupPage() {
               style={{ width: 20, height: 20, margin: '2px 0 0', accentColor: DEEP, flexShrink: 0 }}
             />
             <span>אשמח לקבל מקלמיה בוואטסאפ הודעת ברוכה הבאה, סרטוני הדרכה ועדכונים. אפשר להפסיק בכל רגע.</span>
-          </label>
+          </label>}
 
           {error && <div role="alert" style={errorStyle}>{error}</div>}
 

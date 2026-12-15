@@ -218,6 +218,8 @@ function ResultThumb({ result, onOpen, label }) {
 // scroll while it is open.
 function ResultLightbox({ items, index, title, onClose, onStep }) {
   const tr = useTr();
+  // Prev/next glyphs point the way the row reads: in RTL "previous" sits on the right (›), in LTR on the left (‹).
+  const ltr = useLang() === "en";
   const closeRef = useRef(null);
   const r = items[index];
   useEffect(() => {
@@ -261,9 +263,9 @@ function ResultLightbox({ items, index, title, onClose, onStep }) {
         )}
         {items.length > 1 && (
           <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 6, marginTop: 8 }}>
-            <button onClick={() => onStep(-1)} aria-label={tr("הקודמת")} style={arrow}>›</button>
+            <button onClick={() => onStep(-1)} aria-label={tr("הקודמת")} style={arrow}>{ltr ? "‹" : "›"}</button>
             <span style={{ fontSize: "var(--t-sm)", color: "var(--brand-muted, #7D8D87)" }}>{index + 1} / {items.length}</span>
-            <button onClick={() => onStep(1)} aria-label={tr("הבאה")} style={arrow}>‹</button>
+            <button onClick={() => onStep(1)} aria-label={tr("הבאה")} style={arrow}>{ltr ? "›" : "‹"}</button>
           </div>
         )}
       </div>
