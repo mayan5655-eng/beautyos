@@ -25,14 +25,15 @@ import BrandImage from "@/app/BrandImage";
 import { tr, trv, uiDir } from "@/lib/i18n/tr";
 // All Hebrew comes from lib/planCopy so this banner and the blocked screen can
 // never drift apart.
+// In her language: lib/planCopyOwner.ts is the same wording as tr() templates (dates and prices inside).
 import {
-  trialGentleHe,
-  trialUrgentTitleHe,
-  trialUrgentBodyHe,
-  blockedNoticeHe,
-  planPayCtaHe,
-  CTA_WHATSAPP_HE,
-} from "@/lib/planCopy";
+  trialGentleText,
+  trialUrgentTitleText,
+  trialUrgentBodyText,
+  blockedNoticeText,
+  planPayCtaText,
+  ctaWhatsappText,
+} from "@/lib/planCopyOwner";
 import { publicGraceDays } from "@/lib/planState";
 import { planPayUrl } from "@/lib/planPay";
 import { PLAN_PRICES } from "@/lib/pricing";
@@ -71,7 +72,7 @@ export default function TrialBanner({ plan, pc, pcDeep, pcTint, pcGrad, pcShadow
           style={{ width: 7, height: 7, borderRadius: "50%", background: pcGrad, flexShrink: 0 }}
         />
         <p style={{ fontSize:"var(--t-sm)", fontWeight: 600, color: "var(--ink-2)" }}>
-          {trialGentleHe(days, plan.trialEndsAt)}
+          {trialGentleText(days, plan.trialEndsAt)}
         </p>
         {/* Only with the upgrade buttons on (BillingNotices passes a small text button); null otherwise. */}
         {trv(cta)}
@@ -87,12 +88,12 @@ export default function TrialBanner({ plan, pc, pcDeep, pcTint, pcGrad, pcShadow
   if (blocked) {
     // blockedNoticeHe softens the wording for 'paused': that is an arrangement,
     // not a debt. It also states plainly that viewing still works.
-    const notice = blockedNoticeHe(plan.status, plan.trialEndsAt);
+    const notice = blockedNoticeText(plan.status, plan.trialEndsAt);
     title = notice.title;
     body = notice.body;
   } else {
-    title = trialUrgentTitleHe(days);
-    body = trialUrgentBodyHe(plan.trialEndsAt, publicGraceDays());
+    title = trialUrgentTitleText(days);
+    body = trialUrgentBodyText(plan.trialEndsAt, publicGraceDays());
   }
 
   return (
@@ -117,7 +118,7 @@ export default function TrialBanner({ plan, pc, pcDeep, pcTint, pcGrad, pcShadow
       {/* Accent on the inline-start edge. The shell is dir={uiDir()}, so that is the right. */}
       <div
         aria-hidden
-        style={{ position: "absolute", top: 0, bottom: 0, right: 0, width: 4, background: pcGrad }}
+        style={{ position: "absolute", top: 0, bottom: 0, insetInlineStart: 0, width: 4, background: pcGrad }}
       />
 
       <div style={{ flex: 1, minWidth: 210, display: "flex", gap: 12, alignItems: "flex-start" }}>
@@ -149,7 +150,7 @@ export default function TrialBanner({ plan, pc, pcDeep, pcTint, pcGrad, pcShadow
           data-testid="trial-banner-pay"
           style={{ background: "transparent", border: `1px solid ${pc}`, color: pcDeep, fontSize: "var(--t-sm)", fontWeight: 600, padding: "10px 18px", minHeight: 44, display: "inline-flex", alignItems: "center", borderRadius: "var(--r-sm)", textDecoration: "none", whiteSpace: "nowrap", flexShrink: 0 }}
         >
-          {planPayCtaHe(Number(plan.planPrice) > 0 ? Number(plan.planPrice) : PLAN_PRICES.launch)}
+          {planPayCtaText(Number(plan.planPrice) > 0 ? Number(plan.planPrice) : PLAN_PRICES.launch)}
         </a>
       )}
 
@@ -177,7 +178,7 @@ export default function TrialBanner({ plan, pc, pcDeep, pcTint, pcGrad, pcShadow
           flexShrink: 0,
         }}
       >
-        {CTA_WHATSAPP_HE}
+        {ctaWhatsappText()}
       </a>
       )}
     </div>

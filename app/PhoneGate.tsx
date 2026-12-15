@@ -12,12 +12,16 @@
 import { useEffect, useState } from 'react'
 import PhoneVerifyForm from './PhoneVerifyForm'
 import { DEEP, MUTED, SURFACE, ACCENT, ACCENT_LINE } from '@/lib/brand'
+import { tr, uiDir } from "@/lib/i18n/tr";
+import { useOwnerLang } from "./useOwnerLang";
 
 type Gate = 'none' | 'prompt' | 'required'
 const LATER_KEY = 'kl_phone_later'
 const OK_KEY = 'kl_phone_ok'
 
 export default function PhoneGate() {
+  // Her language (app/useOwnerLang.ts): this dialog also shows on /onboarding, before the app has set it.
+  useOwnerLang()
   const [gate, setGate] = useState<Gate>('none')
   const [done, setDone] = useState(false)
 
@@ -57,28 +61,28 @@ export default function PhoneGate() {
   }
 
   return (
-    <div role="dialog" aria-modal="true" aria-labelledby="phone-gate-title" dir="rtl" style={backdrop}>
+    <div role="dialog" aria-modal="true" aria-labelledby="phone-gate-title" dir={uiDir()} style={backdrop}>
       <div style={card}>
         {done ? (
           <div role="status" style={{ textAlign: 'center' }}>
-            <h2 id="phone-gate-title" style={title}>הנייד אומת</h2>
-            <p style={text}>תודה! המספר מחובר עכשיו לחשבון שלך.</p>
-            <button type="button" onClick={() => setGate('none')} style={primary}>המשך</button>
+            <h2 id="phone-gate-title" style={title}>{tr("הנייד אומת")}</h2>
+            <p style={text}>{tr("תודה! המספר מחובר עכשיו לחשבון שלך.")}</p>
+            <button type="button" onClick={() => setGate('none')} style={primary}>{tr("המשך")}</button>
           </div>
         ) : (
           <>
-            <h2 id="phone-gate-title" style={title}>אימות טלפון נייד</h2>
+            <h2 id="phone-gate-title" style={title}>{tr("אימות טלפון נייד")}</h2>
             <p style={{ ...text, marginBottom: 16 }}>
               {gate === 'required'
-                ? 'כדי להיכנס לחשבון צריך לאמת את הנייד שלך. נשלח קוד בהודעת SMS, זה לוקח רגע.'
-                : 'עוד צעד קטן: נאמת את הנייד שלך בקוד בהודעת SMS. כך כל חשבון מחובר למספר אחד, שלך.'}
+                ? tr("כדי להיכנס לחשבון צריך לאמת את הנייד שלך. נשלח קוד בהודעת SMS, זה לוקח רגע.")
+                : tr("עוד צעד קטן: נאמת את הנייד שלך בקוד בהודעת SMS. כך כל חשבון מחובר למספר אחד, שלך.")}
             </p>
-            <PhoneVerifyForm purpose="verify" submitLabel="שלחי לי קוד" onVerified={() => { try { sessionStorage.setItem(OK_KEY, '1') } catch { /* fine */ } setDone(true) }} />
+            <PhoneVerifyForm purpose="verify" submitLabel={tr("שלחי לי קוד")} onVerified={() => { try { sessionStorage.setItem(OK_KEY, '1') } catch { /* fine */ } setDone(true) }} />
             <div style={{ textAlign: 'center', marginTop: 10 }}>
               {gate === 'prompt' ? (
-                <button type="button" onClick={later} style={quiet}>אחר כך</button>
+                <button type="button" onClick={later} style={quiet}>{tr("אחר כך")}</button>
               ) : (
-                <button type="button" onClick={signOut} style={quiet}>יציאה מהחשבון</button>
+                <button type="button" onClick={signOut} style={quiet}>{tr("יציאה מהחשבון")}</button>
               )}
             </div>
           </>

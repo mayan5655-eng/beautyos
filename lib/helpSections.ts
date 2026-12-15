@@ -75,10 +75,12 @@ export const tutorialOn = (id: string, on?: Partial<Record<TutorialFlag, boolean
 //     bot            the WhatsApp bot connected to her business (settings.green_api_instance)
 //   her business, ON UNLESS EXPLICITLY FALSE (the platform and tab switches, all of them default on):
 //     waitlist, rebook, vouchers, products, reviews, monthly, skinScan, leads, advisor, packages, reelTemplates
-export type HelpGate = TutorialFlag | "bizReferral" | "annual" | "autoSend" | "voucherOnline" | "bot"
+//     fbConnect      Facebook connect, lead sync and the campaigns view (NEXT_PUBLIC_FB_CONNECT_ENABLED = "1", lib/featureFlags.ts
+//                    fbConnectEnabled). Off until Meta approves the app: the lines that promise it are dropped or reworded.
+export type HelpGate = TutorialFlag | "bizReferral" | "annual" | "autoSend" | "voucherOnline" | "bot" | "fbConnect"
   | "waitlist" | "rebook" | "vouchers" | "products" | "reviews" | "monthly" | "skinScan" | "leads" | "advisor" | "packages" | "reelTemplates";
 export type HelpOn = Partial<Record<HelpGate, boolean>>;
-const STRICT_GATES: readonly HelpGate[] = ["grow", "referral", "bizReferral", "annual", "autoSend", "voucherOnline", "bot"];
+const STRICT_GATES: readonly HelpGate[] = ["grow", "referral", "bizReferral", "annual", "autoSend", "voucherOnline", "bot", "fbConnect"];
 /** Is this gate on? `on` omitted: everything is on (the legacy, ungated text). */
 export const gateOn = (on: HelpOn | undefined, g: HelpGate): boolean =>
   !on || (STRICT_GATES.includes(g) ? on[g] === true : on[g] !== false);
@@ -318,6 +320,8 @@ export const HELP_LINE_GATES: ReadonlyArray<[string, HelpGate]> = [
   ["- **סליקת אשראי (Grow)**", "grow"],
   ["- **בוט וואטסאפ ושאלות ותשובות**", "bot"],
   ["- **תבניות רילס**", "reelTemplates"],
+  ["### קמפיינים", "fbConnect"],
+  ["מתחברים לפייסבוק", "fbConnect"],
 ];
 // While a gate is off, these words are rewritten so the line stops promising it (applied after the drops above).
 const WAITLIST_ONE = "עזרה שמפעילים בהגדרות, תחת **הודעות**. היא כבויה עד שתפעילי.";
@@ -339,6 +343,11 @@ export const HELP_OFF_REPLACE: ReadonlyArray<[HelpGate, string, string]> = [
   ["autoSend", "כשתור מתבטל, מי שהתור מתאים לה מקבלת הצעה עם קישור, והראשונה שלוחצת מקבלת.", "כשתור מתבטל, מוכנה לך ב**הודעות מוכנות לשליחה** הצעה עם קישור למי שהתור מתאים לה. את שולחת בלחיצה, והראשונה שלוחצת על הקישור מקבלת."],
   ["autoSend", "לקוחה בלי תור עתידי מקבלת תזכורת חמה כשמגיע הזמן, רק אם הסכימה לקבל הודעות.", "ללקוחה בלי תור עתידי מוכנה תזכורת חמה כשמגיע הזמן, רק אם הסכימה לקבל הודעות. את שולחת אותה בלחיצה, מ**הודעות מוכנות לשליחה**."],
   ["monthly", "### הדוח החודשי והסיכום השבועי", "### הסיכום השבועי"],
+  // Facebook connect (fbConnect): no promise of Facebook leads or campaigns until the app is approved. The landing-page leads stay.
+  ["fbConnect", "מהאתר, מפייסבוק או שהזנת ידנית", "מהאתר או שהזנת ידנית"],
+  ["fbConnect", "- פניות מפייסבוק ומדף נחיתה נכנסות לכאן אוטומטית", "- פניות מדף נחיתה נכנסות לכאן אוטומטית"],
+  ["fbConnect", "בלשונית **תוכן** יש שני חלקים: **פוסטים ותבניות**, ו**קמפיינים**.", "בלשונית **תוכן** יש **פוסטים ותבניות**."],
+  ["fbConnect", ", פייסבוק ואינסטגרם, ומפתח", ", ומפתח"],
   // Settings line and section title: the word goes with its feature (the settings line before the title, which it contains).
   ["vouchers", "יעדים, שוברי מתנה ומוצרים", "יעדים ומוצרים"],
   ["vouchers", "שוברי מתנה ומוצרים", "מוצרים"],
@@ -369,3 +378,30 @@ const helpSectionsForFields = (fields: unknown): HelpSection[] => {
       .split("תוכנית טיפול בקליניקה").join("תוכנית טיפול")
       .split("בקליניקה").join("בעסק"))}));
 };
+
+/**
+ * Every text the help page can show, in every variant (each gate on and off, nails-only or not), so the owner's translation
+ * tables can hold all of them: scripts/i18n-extract.mjs collects these as owner keys, and the help page shows each line through
+ * trv(). A rewritten line is a different Hebrew string, so it is a key of its own.
+ */
+export function allHelpTexts(): string[] {
+  const out = new Set<string>([HELP_TITLE, HELP_INTRO, ...Object.values(TUTORIAL_TITLES)]);
+  const gates = [...new Set<HelpGate>([...HELP_LINE_GATES.map(([, g]) => g), ...HELP_OFF_REPLACE.map(([g]) => g), ...STRICT_GATES,
+    "waitlist", "rebook", "vouchers", "products", "reviews", "monthly", "skinScan", "leads", "advisor", "packages", "reelTemplates"])];
+  for (const fields of [undefined, ["nails"]]) {
+    for (const sec of helpSectionsForFields(fields)) {
+      out.add(sec.title);
+      for (const line of sec.body) {
+        // Only the gates whose rewrites touch this line matter: every on/off combination of those.
+        const rel = gates.filter((g) => HELP_OFF_REPLACE.some(([rg, a]) => rg === g && (line.includes(a) || sec.title.includes(a))));
+        for (let m = 0; m < 1 << rel.length; m++) {
+          const on: HelpOn = Object.fromEntries(gates.map((g) => [g, true]));
+          rel.forEach((g, i) => { if (m & (1 << i)) on[g] = false; });
+          out.add(rewrite(line, on));
+          out.add(rewrite(sec.title, on));
+        }
+      }
+    }
+  }
+  return [...out].filter((t) => /[\u0590-\u05FF]/.test(t));
+}

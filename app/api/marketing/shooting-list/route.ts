@@ -16,6 +16,7 @@
 
 import { NextRequest, NextResponse } from 'next/server'
 import { MODELS, EFFORT } from '@/lib/ai/models'
+import { ownerLangOf, aiLanguageLine } from '@/lib/i18n/ownerServerTr'
 import { createClient } from '@/lib/supabase/server'
 import { requireActiveTenant } from '@/lib/planGuard'
 import Anthropic from '@anthropic-ai/sdk'
@@ -47,6 +48,8 @@ export async function POST(_request: NextRequest) {
     if (!guard.ok) return guard.response
 
     const profile = await loadBusinessProfile(supabase, tenantId)
+    // The ideas in her business's language (aiLanguageLine is '' for Hebrew: the prompt is unchanged).
+    const langLine = aiLanguageLine(await ownerLangOf(supabase, tenantId))
 
     // What she already posted - titles only, newest first. Best-effort: an
     // empty history simply means no "avoid repeating" clause in the prompt.
@@ -146,7 +149,7 @@ ${GROUNDING_RULES}
       model: MODELS.ideas,
       max_tokens: 8000,
       output_config: { effort: EFFORT.ideas },
-      messages: [{ role: 'user', content: prompt }],
+      messages: [{ role: 'user', content: prompt + langLine }],
     }, { tenantId, callSite: 'marketing/shooting-list' })
 
     const textBlock = message.content.find((b) => b.type === 'text')

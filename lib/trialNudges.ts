@@ -10,7 +10,8 @@
 // the day she signed up as she lives it, not as UTC sees it.
 
 // The same price line as the urgent banner the next day: the day-23 note said 499 and the banner said 349 (2026-11-02 audit).
-import { PRICE_LINE_HE } from './planCopy.ts'
+import { priceLineText } from './planCopyOwner.ts'
+import { tr } from "./i18n/tr.ts";
 
 export type NudgeKey = 'day1' | 'day10' | 'day23'
 
@@ -52,7 +53,10 @@ export function pickTrialNudge(input: NudgeInput): { key: NudgeKey; day: number 
   return null
 }
 
-const plural = (n: number, one: string, many: string): string => (n === 1 ? one : `${n} ${many}`)
+// Counted phrases, in her language (lib/i18n/tr.ts): each whole phrase is a key, with the number as {0}.
+const apptsInBook = (n: number) => (n === 1 ? tr('תור אחד ביומן') : tr('{0} תורים ביומן', [n]))
+const apptsText = (n: number) => (n === 1 ? tr('תור אחד') : tr('{0} תורים', [n]))
+const clientsText = (n: number) => (n === 1 ? tr('לקוחה אחת') : tr('{0} לקוחות', [n]))
 
 export interface NudgeCopy {
   title: string
@@ -70,41 +74,41 @@ export function nudgeCopy(key: NudgeKey, counts: { appointments: number; clients
     // booking" is stale advice on every screen: congratulate, and ask for the next one instead.
     if (appts > 0) {
       return {
-        title: 'התור הראשון כבר ביומן 🌸',
-        body: 'איזו התחלה! עכשיו שלחי את הקישור לקביעת תור לעוד לקוחה או שתיים, וככה היומן מתמלא בלי להרים טלפון.',
+        title: tr("התור הראשון כבר ביומן 🌸"),
+        body: tr("איזו התחלה! עכשיו שלחי את הקישור לקביעת תור לעוד לקוחה או שתיים, וככה היומן מתמלא בלי להרים טלפון."),
         action: 'copy_link',
-        actionLabel: 'העתקת הקישור לקביעת תור',
+        actionLabel: tr("העתקת הקישור לקביעת תור"),
       }
     }
     return {
-      title: 'היום הראשון שלך בקלמיה',
-      body: 'הצעד הכי שווה עכשיו: לשלוח ללקוחה אחת את הקישור לקביעת תור, אפשר להדביק אותו בוואטסאפ. כך תקבלי את התור הראשון בלי להרים טלפון.',
+      title: tr("היום הראשון שלך בקלמיה"),
+      body: tr("הצעד הכי שווה עכשיו: לשלוח ללקוחה אחת את הקישור לקביעת תור, אפשר להדביק אותו בוואטסאפ. כך תקבלי את התור הראשון בלי להרים טלפון."),
       action: 'copy_link',
-      actionLabel: 'העתקת הקישור לקביעת תור',
+      actionLabel: tr("העתקת הקישור לקביעת תור"),
     }
   }
   if (key === 'day10') {
     // An empty calendar has nothing to charge: send her to the first booking, not to the cashier.
     if (appts === 0) {
       return {
-        title: 'עברו 10 ימים. היומן עוד ריק',
-        body: 'עוד אין תורים ביומן. שלחי את הקישור לקביעת תור ללקוחה אחת, והתור הראשון ייכנס לבד.',
+        title: tr("עברו 10 ימים. היומן עוד ריק"),
+        body: tr("עוד אין תורים ביומן. שלחי את הקישור לקביעת תור ללקוחה אחת, והתור הראשון ייכנס לבד."),
         action: 'copy_link',
-        actionLabel: 'העתקת הקישור לקביעת תור',
+        actionLabel: tr("העתקת הקישור לקביעת תור"),
       }
     }
     return {
-      title: 'עברו 10 ימים. ככה נראה החודש שלך עד עכשיו',
-      body: `${plural(appts, 'תור אחד ביומן', 'תורים ביומן')}, ${clients === 0 ? 'עוד אין לקוחות' : plural(clients, 'לקוחה אחת', 'לקוחות')}. כדאי לרשום עכשיו את התשלום הראשון, כדי לראות את ההכנסות שלך מסודרות.`,
+      title: tr("עברו 10 ימים. ככה נראה החודש שלך עד עכשיו"),
+      body: tr("{0}, {1}. כדאי לרשום עכשיו את התשלום הראשון, כדי לראות את ההכנסות שלך מסודרות.", [apptsInBook(appts), clients === 0 ? tr('עוד אין לקוחות') : clientsText(clients)]),
       action: 'open_cashier',
-      actionLabel: 'פתיחת הקופה',
+      actionLabel: tr("פתיחת הקופה"),
     }
   }
   return {
-    title: 'תקופת ההתנסות מסתיימת בקרוב',
-    body: `${appts === 0 && clients === 0 ? 'עוד לא קבענו תורים יחד, ואפשר להתחיל מהקישור לקביעת תור שלך.' : `עד עכשיו יש לך ${plural(appts, 'תור אחד', 'תורים')}, ${clients === 0 ? 'ועוד אין לקוחות' : plural(clients, 'לקוחה אחת', 'לקוחות')}.`} ${PRICE_LINE_HE} כתבי לנו ונסגור את זה בקלות. כל מה שיצרת נשאר שלך.`,
+    title: tr("תקופת ההתנסות מסתיימת בקרוב"),
+    body: tr("{0} {1} כתבי לנו ונסגור את זה בקלות. כל מה שיצרת נשאר שלך.", [appts === 0 && clients === 0 ? tr('עוד לא קבענו תורים יחד, ואפשר להתחיל מהקישור לקביעת תור שלך.') : clients === 0 ? tr('עד עכשיו יש לך {0}, ועוד אין לקוחות.', [apptsText(appts)]) : tr('עד עכשיו יש לך {0}, {1}.', [apptsText(appts), clientsText(clients)]), priceLineText()]),
     action: 'contact',
-    actionLabel: 'לדבר איתנו',
+    actionLabel: tr("לדבר איתנו"),
   }
 }
 

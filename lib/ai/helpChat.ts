@@ -32,6 +32,8 @@ import { helpSectionsFor, TUTORIAL_TITLES, tutorialIdsFor, type HelpSection, typ
 import { helpGatesFor, failClosedTenantGates } from '../helpVisibility.ts';
 import { deployFlagsFor } from '../deployFlags.ts';
 import { businessFieldsOf } from '../businessFields.ts';
+import { aiLanguageLine } from '../i18n/ownerServerTr.ts';
+import { langOfSettings } from '../i18n/core.ts';
 import { isMissingColumnError, missingColumnName } from '../pgError.ts';
 import { checkIpLimit, checkTenantLimit } from '../rateLimit.ts';
 
@@ -169,7 +171,7 @@ const json = (body: unknown, status = 200) =>
 // business_fields missing -> the cosmetics text (businessFieldsOf's fallback). The switches themselves live in `automations` (and
 // feature_flags, where it exists): if `automations` cannot be read, or the error does not say which column, `flagsRead` is false and
 // the caller treats every per-business feature as OFF (fail closed: never describe a feature she may have turned off).
-export const HELP_SETTINGS_COLUMNS = ['business_fields', 'automations', 'feature_flags', 'green_api_instance'] as const;
+export const HELP_SETTINGS_COLUMNS = ['business_fields', 'automations', 'feature_flags', 'green_api_instance', 'branding'] as const;
 const FLAG_COLUMNS = ['automations', 'green_api_instance'];
 
 export async function loadHelpSettings(session: SessionClient, tenantId: string): Promise<{ row: Record<string, unknown> | null; flagsRead: boolean }> {
@@ -233,7 +235,7 @@ export async function handleHelpChat(request: Request, deps: HelpChatDeps): Prom
     const { row, flagsRead } = await loadHelpSettings(session, tenantId);
     const fields = businessFieldsOf(row);
     const flags = helpChatGates(row, tenantId, process.env, flagsRead);
-    const system: any[] = [{ type: 'text', text: buildHelpPrompt(fields, flags), cache_control: { type: 'ephemeral' } }];
+    const system: any[] = [{ type: 'text', text: buildHelpPrompt(fields, flags) + aiLanguageLine(langOfSettings(row)), cache_control: { type: 'ephemeral' } }];
     if (tab) system.push({ type: 'text', text: `היא שואלת מתוך המסך: ${tab}` });
 
     const msg = await deps.track(deps.anthropic, {

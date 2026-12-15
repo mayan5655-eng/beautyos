@@ -7,7 +7,7 @@
 // WhatsApp sending) arrive as `deploy`: in the browser from /api/feature-visibility (app/useDeployFlags.js), on the server from
 // lib/deployFlags.ts. A missing `deploy` value means OFF, so before the answer arrives nothing gated is shown.
 import type { HelpOn } from './helpSections.ts';
-import { isTabVisible, skinScanVisible, reelTemplatesVisible } from './featureFlags.ts';
+import { isTabVisible, skinScanVisible, reelTemplatesVisible, fbConnectEnabled } from './featureFlags.ts';
 import { referralsEnabled } from './referral.ts';
 import { annualPlanEnabled } from './pricing.ts';
 import { waitlistOffersVisible } from './waitlistFlag.js';
@@ -21,7 +21,7 @@ export type DeployFlags = { grow?: boolean; billing?: boolean; autoSend?: boolea
 type Env = Record<string, string | undefined>;
 type SettingsRow = Record<string, unknown> | null | undefined;
 
-const nextPublic = (): Env => ({ NEXT_PUBLIC_REFERRALS: process.env.NEXT_PUBLIC_REFERRALS, NEXT_PUBLIC_ANNUAL_PLAN: process.env.NEXT_PUBLIC_ANNUAL_PLAN });
+const nextPublic = (): Env => ({ NEXT_PUBLIC_REFERRALS: process.env.NEXT_PUBLIC_REFERRALS, NEXT_PUBLIC_ANNUAL_PLAN: process.env.NEXT_PUBLIC_ANNUAL_PLAN, NEXT_PUBLIC_FB_CONNECT_ENABLED: process.env.NEXT_PUBLIC_FB_CONNECT_ENABLED });
 
 export function helpGatesFor(settings: SettingsRow, deploy: DeployFlags = {}, env: Env = nextPublic()): HelpOn {
   const s = (settings || {}) as never;
@@ -48,6 +48,7 @@ export function helpGatesFor(settings: SettingsRow, deploy: DeployFlags = {}, en
     advisor: isTabVisible(s, 'advisor'),
     packages: isTabVisible(s, 'packages'),
     reelTemplates: reelTemplatesVisible(s),
+    fbConnect: fbConnectEnabled(env.NEXT_PUBLIC_FB_CONNECT_ENABLED),
   };
 }
 

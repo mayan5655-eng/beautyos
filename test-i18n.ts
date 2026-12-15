@@ -213,4 +213,127 @@ ok('every file that calls tr() / trv() has them in scope', () => {
   }
 });
 
+// ── 7. Owner i18n audit 2026-12-15 ──
+{
+  const PO = await import('./lib/planCopyOwner.ts');
+  const PC = await import('./lib/planCopy.ts');
+  const { creditsText, planLineText } = await import('./lib/membershipText.ts');
+  const { eraseWordFor, isEraseWord } = await import('./lib/eraseConfirm.ts');
+  const { tourCandidates } = await import('./app/OnboardingTour.jsx').catch(() => ({ tourCandidates: null as any }));
+  const { helpSectionsFor, allHelpTexts } = await import('./lib/helpSections.ts');
+  const { allCapTexts } = await import('./lib/ai/capMessages.ts');
+  const { fbConnectEnabled } = await import('./lib/featureFlags.ts');
+  const { aiLanguageLine } = await import('./lib/i18n/ownerServerTr.ts');
+  const { withDigestLang, revenueLine, compare } = await import('./lib/weeklyDigest.ts');
+  const { ownerTrFor } = await import('./lib/i18n/ownerServerTr.ts');
+  const ownerAr = json('lib/i18n/strings/owner.ar.json');
+  const ownerEn = json('lib/i18n/strings/owner.en.json');
+
+  ok('planCopyOwner says, in Hebrew, exactly what planCopy says', () => {
+    setActiveLang('he', null);
+    for (const [fn, he] of PO.FIXED_LINES) assert.equal(fn(), he);
+    const end = new Date('2026-12-31T10:00:00Z');
+    for (const d of [0, 1, 2, 7]) {
+      assert.equal(PO.daysText(d), PC.daysHe(d));
+      assert.equal(PO.trialGentleText(d, end), PC.trialGentleHe(d, end));
+      assert.equal(PO.trialUrgentTitleText(d), PC.trialUrgentTitleHe(d));
+    }
+    assert.equal(PO.trialUrgentBodyText(end, 3), PC.trialUrgentBodyHe(end, 3));
+    assert.equal(PO.trialUrgentBodyText(null, 0), PC.trialUrgentBodyHe(null, 0));
+    for (const st of ['trial_ended', 'canceled', 'past_due', 'blocked'] as any[]) assert.deepEqual(PO.blockedNoticeText(st, end), PC.blockedNoticeHe(st, end));
+    assert.equal(PO.blockedClientsNoteText(end, new Date('2026-12-20')), PC.blockedClientsNoteHe(end, new Date('2026-12-20')));
+    for (const p of [349, 299]) {
+      assert.equal(PO.planPayCtaText(p), PC.planPayCtaHe(p));
+      assert.equal(PO.upgradeCtaText(p), PC.upgradeCtaHe(p));
+      assert.equal(PO.payToContinueText(p), PC.payToContinueHe(p));
+      assert.equal(PO.annualOfferText(p), PC.annualOfferHe(p));
+    }
+    assert.equal(PO.priceLineText(), PC.PRICE_LINE_HE);
+  });
+
+  ok('planCopyOwner speaks English when the app is in English', () => {
+    setActiveLang('en', ownerEn);
+    try { assert.doesNotMatch(PO.readOnlyBadgeText() + PO.planPayCtaText(349) + PO.trialGentleText(3, null), /[֐-׿]/); }
+    finally { setActiveLang('he', null); }
+  });
+
+  ok('membership credit lines: Hebrew unchanged, English has no Hebrew', () => {
+    setActiveLang('he', null);
+    const he = creditsText({ none: false, available: true, left: 3, of: 5, carried: 1, label: 'טיפולים' } as any);
+    assert.match(he, /3/);
+    assert.match(planLineText({ price: 250, credits: 5 } as any), /250/);
+    setActiveLang('en', ownerEn);
+    try { assert.doesNotMatch(creditsText({ none: false, available: true, left: 3, of: 5, carried: 0 } as any), /[֐-׿]/); }
+    finally { setActiveLang('he', null); }
+  });
+
+  ok('the erase confirmation word is asked in her language and accepted in any', () => {
+    assert.equal(eraseWordFor('he'), 'מחיקה');
+    assert.equal(eraseWordFor('en'), 'delete');
+    assert.equal(eraseWordFor('ar'), 'حذف');
+    for (const w of ['מחיקה', 'حذف', 'delete', ' DELETE ']) assert.ok(isEraseWord(w), w);
+    for (const w of ['', 'מחק', 'del', null]) assert.ok(!isEraseWord(w as any), String(w));
+    assert.match(raw('app/api/clients/erase/route.ts'), /isEraseWord\(/);
+    assert.match(raw('app/ClientPrivacyPanel.jsx'), /eraseWordFor\(/);
+  });
+
+  ok('the tour finds its targets by data-tour first, in any language', () => {
+    const s = raw('app/OnboardingTour.jsx');
+    assert.match(s, /\[data-tour=/);
+    if (tourCandidates) assert.equal(tourCandidates({ id: 'nav-x', selector: 'button[aria-label="היום"]' })[0], '[data-tour="nav-x"]');
+  });
+
+  ok('Facebook help text only with NEXT_PUBLIC_FB_CONNECT_ENABLED=1', () => {
+    assert.equal(fbConnectEnabled(undefined), false);
+    assert.equal(fbConnectEnabled('0'), false);
+    assert.equal(fbConnectEnabled('1'), true);
+    const text = (on: boolean) => JSON.stringify(helpSectionsFor(null, { fbConnect: on } as any));
+    const off = text(false);
+    assert.doesNotMatch(off, /פייסבוק/);
+    assert.match(off, /דף נחיתה/);
+    assert.match(text(true), /פייסבוק/);
+  });
+
+  ok('every owner text is in both tables, with the same placeholders', () => {
+    const keys: string[] = json('lib/i18n/strings/owner.keys.json');
+    for (const t of [...allHelpTexts(), ...allCapTexts()]) assert.ok(keys.includes(t), `help/cap text not collected: ${t.slice(0, 60)}`);
+    for (const k of keys) {
+      assert.ok(typeof ownerAr[k] === 'string' && ownerAr[k], `ar missing: ${k.slice(0, 60)}`);
+      assert.ok(typeof ownerEn[k] === 'string' && ownerEn[k], `en missing: ${k.slice(0, 60)}`);
+      assert.equal(placeholders(ownerAr[k]), placeholders(k), `ar placeholders: ${k.slice(0, 60)}`);
+      assert.equal(placeholders(ownerEn[k]), placeholders(k), `en placeholders: ${k.slice(0, 60)}`);
+    }
+    for (const k of keys) assert.doesNotMatch(k, /^[a-z]+\[/, `a CSS selector is not a key: ${k}`);
+  });
+
+  ok('English owner text points forward with →, never ← (except "← Back" / "← Previous")', () => {
+    for (const v of Object.values(ownerEn) as string[]) if (v.includes("←")) assert.match(v, /^← (Back|Previous)/, v);
+  });
+
+  ok('the onboarding has a he/ar/en picker that saves branding.language', () => {
+    const s = raw('app/onboarding/page.tsx');
+    assert.match(s, /data-testid="onboarding-language"/);
+    assert.match(s, /branding: \{ language: lang \}/);
+    assert.match(s, /dir=\{uiDir\(\)\}/);
+    assert.doesNotMatch(s, /dir="rtl"/);
+  });
+
+  ok('AI answers in her language: Hebrew prompts unchanged, others get a closing language line', () => {
+    assert.equal(aiLanguageLine('he'), '');
+    assert.match(aiLanguageLine('en'), /English/);
+    assert.match(aiLanguageLine('ar'), /Arabic/);
+    for (const f of ['app/api/advisor/route.ts', 'app/api/marketing/reel/route.ts', 'app/api/marketing/shooting-list/route.ts', 'lib/ai/helpChat.ts'])
+      assert.match(raw(f), /aiLanguageLine\(/, f);
+  });
+
+  ok('the weekly digest is built in her language and Hebrew outside the scope', () => {
+    const c = compare(1200, 1000);
+    const he = revenueLine(c);
+    assert.match(he, /הכנסות/);
+    const en = withDigestLang(ownerTrFor('en'), () => revenueLine(c));
+    assert.doesNotMatch(en, /[֐-׿]/);
+    assert.equal(revenueLine(c), he);
+  });
+}
+
 console.log(`i18n: ${n} checks ok`);

@@ -8,7 +8,8 @@
 import { useEffect, useRef, useState } from "react";
 import Spinner from "./Spinner";
 import { deliverFile, deliveryToast } from "@/lib/deliverFile";
-import { tr } from "@/lib/i18n/tr";
+import { tr, getActiveLang } from "@/lib/i18n/tr";
+import { eraseWordFor, isEraseWord } from "@/lib/eraseConfirm";
 
 const small = { fontSize: "var(--t-sm)", color: "var(--ink-2)", lineHeight: 1.6 };
 const btn = { padding: "10px 14px", minHeight: 44, borderRadius: "var(--r-sm)", border: "1px solid var(--line-2)", background: "var(--surface)", color: "var(--ink)", fontSize: "var(--t-sm)", fontWeight: 600, cursor: "pointer" };
@@ -20,11 +21,13 @@ export default function ClientPrivacyPanel({ client, toast, onErased, historyRea
   const inputRef = useRef(null);
   useEffect(() => { if (erasing) inputRef.current?.focus(); }, [erasing]);
 
-  // A card that came from an import or a booking can have no name: then the word to type is "מחיקה".
+  // A card that came from an import or a booking can have no name: then the word to type is "מחיקה", asked in HER language
+  // ("delete" / "حذف"), and accepted in any of the three, here and on the server (lib/eraseConfirm.ts).
   const hasName = String(client.name || "").trim() !== "";
-  const confirmWord = hasName ? String(client.name) : "מחיקה";
+  const eraseWord = eraseWordFor(getActiveLang());
+  const confirmWord = hasName ? String(client.name) : eraseWord;
   const norm = (t) => String(t || "").replace(/\s+/g, " ").trim();
-  const nameOk = norm(typed) === norm(confirmWord) && norm(typed) !== "";
+  const nameOk = hasName ? norm(typed) === norm(confirmWord) && norm(typed) !== "" : isEraseWord(typed);
 
   const download = async (format) => {
     if (busy) return;
@@ -35,7 +38,7 @@ export default function ClientPrivacyPanel({ client, toast, onErased, historyRea
       const blob = await res.blob();
       // After the fetch her tap is used up, so the share sheet is skipped; the home-screen app and in-app browsers get an honest "blocked".
       const outcome = await deliverFile(blob, `${(client.name || "client").replace(/[^\p{L}\p{N}_-]+/gu, "_")}-data.${format}`);
-      const t = deliveryToast(outcome, { downloaded: "הקובץ הורד" });
+      const t = deliveryToast(outcome, { downloaded: tr("הקובץ הורד") });
       if (t) toast(t.text, t.kind);
     } catch { toast(tr("לא הצלחנו להכין את הקובץ. אפשר לנסות שוב בעוד רגע."), "error"); }
     finally { setBusy(""); }
@@ -82,7 +85,7 @@ export default function ClientPrivacyPanel({ client, toast, onErased, historyRea
               {upcomingCount === 1 ? tr("יש לה תור עתידי אחד. הוא יישאר ביומן בלי שם, ולא תישלח אליה תזכורת.") : tr("יש לה {0} תורים עתידיים. הם יישארו ביומן בלי שם, ולא תישלח אליה תזכורת.", [upcomingCount])}
             </p>
           )}
-          <p style={{ ...small, marginBottom: 6 }}>{hasName ? tr("להמשך, הקלידי את השם שלה בדיוק:") : tr("להמשך, הקלידי את המילה \"מחיקה\":")}</p>
+          <p style={{ ...small, marginBottom: 6 }}>{hasName ? tr("להמשך, הקלידי את השם שלה בדיוק:") : tr("להמשך, הקלידי את המילה \"{0}\":", [eraseWord])}</p>
           <input
             ref={inputRef}
             value={typed}

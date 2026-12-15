@@ -218,6 +218,16 @@ export function voiceBookingVisible(settings: SettingsLike): boolean {
   return tenantFlags(settings).voice_booking === true;
 }
 
+/**
+ * Facebook connect, lead sync and the campaigns view: off until Meta approves the Facebook app (owner decision 2026-12-15).
+ * NEXT_PUBLIC_FB_CONNECT_ENABLED = "1" turns it on for every business. Hidden, not deleted: the help text that promises it is
+ * gated by this (lib/helpSections.ts gate "fbConnect"), and so are the connect button and the campaigns tab.
+ * The default reads process.env.NEXT_PUBLIC_FB_CONNECT_ENABLED literally, so Next inlines it in the browser.
+ */
+export function fbConnectEnabled(v: string | undefined = process.env.NEXT_PUBLIC_FB_CONNECT_ENABLED): boolean {
+  return String(v ?? '').trim() === '1';
+}
+
 export function legacyCampaignTextsVisible(settings: SettingsLike): boolean {
   return tenantFlags(settings).legacy_campaign_texts === true;
 }

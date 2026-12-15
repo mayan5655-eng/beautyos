@@ -114,10 +114,10 @@ await ok('closed screen and banner show the pay button only when the link is set
   const s = read('app/PlanBlockedScreen.jsx');
   assert.match(s, /const payUrl = showPrice \? planPayUrl\(\) : null;/);
   assert.match(s, /\{payUrl \? \(\s*<a\s+href=\{payUrl\}/);
-  assert.match(s, /blockedClientsNoteHe\(plan \? publicGraceEndsAt\(plan\) : null\)/);
+  assert.match(s, /blockedClients(NoteHe|NoteText)\(plan \? publicGraceEndsAt\(plan\) : null\)/);
   const b = read('app/TrialBanner.jsx');
   assert.match(b, /\{!blocked && planPayUrl\(\) && \(/);
-  assert.match(b, /trialUrgentBodyHe\(plan\.trialEndsAt, publicGraceDays\(\)\)/);
+  assert.match(b, /trialUrgentBody(He|Text)\(plan\.trialEndsAt, publicGraceDays\(\)\)/);
 });
 
 await ok('owner trials screen: who is in the grace period, soonest first', () => {

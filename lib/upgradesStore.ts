@@ -16,6 +16,7 @@ import { ADDON_PACKS, addonButtonHe, addonPacksEnabled, annualPlanEnabled, botAd
 import { referralsEnabled } from './referral.ts';
 import { KALMEA_TAX_STATUS, type KalmeaTaxStatus } from './kalmeaBusiness.ts';
 import { OPEN_ADDONS_EVENT } from './addonOffer.ts';
+import { tr } from "./i18n/tr.ts";
 
 export const UPGRADES_EVENT = 'kalmea:open-upgrades';
 /** Sent after a purchase or a plan change, so every meter and generator re-reads its allowance at once. */
@@ -65,8 +66,8 @@ export function usagePct(used: number | null | undefined, cap: number | null | u
 
 /** "השתמשת ב-7 מתוך 10 החודש". */
 export function usageLineHe(used: number | null | undefined, cap: number | null | undefined): string {
-  if (used == null || cap == null) return 'בודקת כמה השתמשת החודש…';
-  return `השתמשת ב-${used} מתוך ${cap} החודש`;
+  if (used == null || cap == null) return tr("בודקת כמה השתמשת החודש…");
+  return tr("השתמשת ב-{0} מתוך {1} החודש", [used, cap]);
 }
 
 const NOUN: Record<AddonPackKey, { plain: string; def: string; title: string; what: string }> = {
@@ -77,7 +78,7 @@ const NOUN: Record<AddonPackKey, { plain: string; def: string; title: string; wh
 };
 
 export const packTitleHe = (k: AddonPackKey) => NOUN[k].title;
-export const packWhatHe = (k: AddonPackKey) => `עוד ${ADDON_PACKS[k].units} ${NOUN[k].what}, לחודש הזה`;
+export const packWhatHe = (k: AddonPackKey) => tr("עוד {0} {1}, לחודש הזה", [ADDON_PACKS[k].units, tr(NOUN[k].what)]);
 
 /**
  * The small button on each screen. Quiet below 80% ("רוצה עוד רילסים? לחצי כאן ✨"), the stronger nudge from 80% and at the cap.
@@ -85,29 +86,29 @@ export const packWhatHe = (k: AddonPackKey) => `עוד ${ADDON_PACKS[k].units} $
  */
 export function pageChipHe(k: AddonPackKey, level: UsageLevel): string {
   const n = NOUN[k];
-  if (level === 'full') return `נגמרו ${n.def} של החודש. ${addonButtonHe(ADDON_PACKS[k])}`;
-  if (level === 'near') return `כמעט נגמרו ${n.def} של החודש. ${addonButtonHe(ADDON_PACKS[k])}`;
-  return `רוצה עוד ${n.plain}? לחצי כאן`;
+  if (level === 'full') return tr("נגמרו {0} של החודש. {1}", [tr(n.def), addonButtonHe(ADDON_PACKS[k])]);
+  if (level === 'near') return tr("כמעט נגמרו {0} של החודש. {1}", [tr(n.def), addonButtonHe(ADDON_PACKS[k])]);
+  return tr("רוצה עוד {0}? לחצי כאן", [tr(n.plain)]);
 }
 
 /** The price line Kalmea's own prices carry. Kalmea is an exempt dealer today: the price is final, nothing is added on top. */
 export function priceNoteHe(status: KalmeaTaxStatus = KALMEA_TAX_STATUS): string {
-  return status === 'licensed' ? 'כולל מע״מ' : 'מחיר סופי, בלי תוספות';
+  return status === 'licensed' ? tr("כולל מע״מ") : tr("מחיר סופי, בלי תוספות");
 }
 
 /** The confirm sheet: "39 ₪ יחויבו בכרטיס שמסתיים ב-4242". The digits of the card are isolated in the JSX. */
 export function confirmChargeHe(price: number, last4: string): string {
-  return `${priceHe(price)} יחויבו בכרטיס שמסתיים ב-${last4}`;
+  return tr("{0} יחויבו בכרטיס שמסתיים ב-{1}", [priceHe(price), last4]);
 }
 
 export function successHe(k: AddonPackKey, cap: number | null | undefined): string {
-  return cap != null ? `החבילה נוספה. עכשיו יש לך ${cap} ${NOUN[k].plain} החודש` : 'החבילה נוספה. אפשר להמשיך ליצור';
+  return cap != null ? tr("החבילה נוספה. עכשיו יש לך {0} {1} החודש", [cap, tr(NOUN[k].plain)]) : tr("החבילה נוספה. אפשר להמשיך ליצור");
 }
 
 /** What switching to yearly saves her: the months she does not pay. */
 export function annualSavingHe(monthly: number): string {
   const free = 12 - ANNUAL_MONTHS_PAID;
-  return `חוסכת ${priceHe(Math.round(Number(monthly) * free * 100) / 100)} בשנה`;
+  return tr("חוסכת {0} בשנה", [priceHe(Math.round(Number(monthly) * free * 100) / 100)]);
 }
 
 export type StoreCard =
@@ -206,9 +207,9 @@ export const LOST_ANSWER_HE = 'לא קיבלנו תשובה. בודקות אם �
 /** Her words for an answer. Only 'failed' says she was not charged. */
 export function requestStateHe(a: RequestAnswer | null | undefined): string {
   const st = a?.state;
-  if (st === 'succeeded') return 'החבילה נוספה';
-  if (st === 'failed') return 'חברת האשראי לא אישרה את החיוב, ולא חויבת. אפשר לנסות שוב.';
-  if (st === 'pending') return 'החיוב עוד בבדיקה מול חברת האשראי. אם הוא עבר, החבילה תתווסף לבד. אין צורך ללחוץ שוב.';
-  if (st === 'none') return 'בודקות… עוד לא רואות את החיוב. אפשר ללחוץ שוב בבטחה: אותה בקשה לא תחויב פעמיים.';
-  return 'לא הצלחנו לבדוק אם החיוב עבר. כדאי להציץ ברשימת החיובים במנוי שלך לפני שמנסים שוב.';
+  if (st === 'succeeded') return tr("החבילה נוספה");
+  if (st === 'failed') return tr("חברת האשראי לא אישרה את החיוב, ולא חויבת. אפשר לנסות שוב.");
+  if (st === 'pending') return tr("החיוב עוד בבדיקה מול חברת האשראי. אם הוא עבר, החבילה תתווסף לבד. אין צורך ללחוץ שוב.");
+  if (st === 'none') return tr("בודקות… עוד לא רואות את החיוב. אפשר ללחוץ שוב בבטחה: אותה בקשה לא תחויב פעמיים.");
+  return tr("לא הצלחנו לבדוק אם החיוב עבר. כדאי להציץ ברשימת החיובים במנוי שלך לפני שמנסים שוב.");
 }

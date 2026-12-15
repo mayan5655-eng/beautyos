@@ -20,6 +20,7 @@ import { readAllRows } from '@/lib/pagedRead'
 import { hoursSummaryHe } from '@/lib/businessHours'
 import { summarizeTenantSkinTrends } from '@/lib/skinHistory'
 import { loadBusinessProfile } from '@/lib/ai/loadBusinessProfile'
+import { ownerLangOf, aiLanguageLine } from '@/lib/i18n/ownerServerTr'
 import { isServiceActive } from '@/lib/serviceActive'
 import { normalizeLeadStatus } from '@/lib/leads/statuses'
 import type { BusinessProfile } from '@/lib/ai/marketingAI'
@@ -226,6 +227,9 @@ export async function POST(request: NextRequest) {
     // recent conversation history (last 16 turns). Snapshot and profile run in
     // parallel so the added identity context costs no extra latency.
     const cached = snapshotCache.get(tenantId)
+    // Her app's language (settings.branding.language): the prompt below says "עברית בלבד" for a Hebrew business, and
+    // aiLanguageLine() at its end turns that into Arabic or English for hers (i18n audit 2026-12-15).
+    const answerLang = await ownerLangOf(supabase, tenantId)
     const [snapshot, profile] = await Promise.all([
       cached && Date.now() - cached.at < SNAPSHOT_TTL_MS
         ? Promise.resolve(cached.text)
@@ -277,7 +281,7 @@ ${identity ? `\nזהות ומיתוג העסק (מה שהיא בנתה במער�
       output_config: { effort: EFFORT.advisor },
       // One cached block: within a conversation the snapshot, the identity and the rules are identical for every
       // question, so after the first one the prompt is read from the cache at a tenth of the input price.
-      system: [{ type: 'text', text: systemPrompt, cache_control: { type: 'ephemeral' } }] as any,
+      system: [{ type: 'text', text: systemPrompt + aiLanguageLine(answerLang), cache_control: { type: 'ephemeral' } }] as any,
       messages: [...priorTurns, { role: 'user', content: message }] as any,
     }, { tenantId, callSite: 'advisor' })
 

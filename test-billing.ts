@@ -348,7 +348,7 @@ await ok('the UI: the card sits in settings, the banner invites a card from 5 da
   const notices = read('app/BillingNotices.jsx');
   assert.ok(/s\.inviteDays \?\? 5/.test(notices) && /הוספת כרטיס אשראי/.test(notices) && /תשלום וחזרה לעבודה/.test(notices));
   const banner = read('app/TrialBanner.jsx');
-  assert.ok(/supportWhatsAppUrl\(\)/.test(banner) && /CTA_WHATSAPP_HE/.test(banner), 'the WhatsApp renewal CTA is still there');
+  assert.ok(/supportWhatsAppUrl\(\)/.test(banner) && /CTA_WHATSAPP_HE|ctaWhatsappText\(\)/.test(banner), 'the WhatsApp renewal CTA is still there');
 });
 
 await ok('the payment pop-up: the billing card over the dashboard, by itself once a day near the end or after a failed charge, never for a founder', () => {

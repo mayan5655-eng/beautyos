@@ -12,13 +12,14 @@ import { useEffect, useRef, useState } from 'react'
 import Spinner from './Spinner'
 import { phoneErrorHe } from '@/lib/phone'
 import { ACCENT, CREAM, DEEP, MUTED, ACCENT_LINE_2 } from '@/lib/brand'
+import { tr, trv } from "@/lib/i18n/tr";
 
 export type PhoneVerified = { phone: string; ticket?: string }
 
 export default function PhoneVerifyForm({
   purpose,
   onVerified,
-  submitLabel = 'שלחי לי קוד',
+  submitLabel = tr('שלחי לי קוד'),
 }: {
   purpose: 'signup' | 'verify'
   onVerified: (v: PhoneVerified) => void
@@ -60,16 +61,16 @@ export default function PhoneVerifyForm({
       if (res.ok && data.alreadyVerified) { onVerified({ phone }); return }
       if (!res.ok || !data.ok) {
         setTaken(data.code === 'taken')
-        setError(String(data.error || 'משהו נתקע אצלנו. נסי שוב בעוד רגע.'))
+        setError(String(trv(data.error) || tr("משהו נתקע אצלנו. נסי שוב בעוד רגע.")))
         return
       }
       setMock(!!data.mock)
       setStage('code')
       setCode('')
       setResendIn(Number(data.resendInSec) || 60)
-      setNote(stage === 'code' ? 'שלחנו קוד חדש.' : '')
+      setNote(stage === 'code' ? tr("שלחנו קוד חדש.") : '')
     } catch {
-      setError('אין חיבור כרגע. בדקי את האינטרנט ונסי שוב.')
+      setError(tr("אין חיבור כרגע. בדקי את האינטרנט ונסי שוב."))
     } finally {
       setLoading(false)
     }
@@ -79,18 +80,18 @@ export default function PhoneVerifyForm({
     e.preventDefault()
     setError(''); setTaken(false); setNote('')
     const digits = code.replace(/\D/g, '')
-    if (digits.length !== 6) { setError('הקוד הוא 6 ספרות, כפי שהגיע בהודעה.'); return }
+    if (digits.length !== 6) { setError(tr("הקוד הוא 6 ספרות, כפי שהגיע בהודעה.")); return }
     setLoading(true)
     try {
       const { res, data } = await post('/api/phone/verify', { phone, code: digits })
       if (!res.ok || !data.ok) {
         setTaken(data.code === 'taken')
-        setError(String(data.error || 'משהו נתקע אצלנו. נסי שוב בעוד רגע.'))
+        setError(String(trv(data.error) || tr("משהו נתקע אצלנו. נסי שוב בעוד רגע.")))
         return
       }
       onVerified({ phone: String(data.phone || phone), ...(data.ticket ? { ticket: String(data.ticket) } : {}) })
     } catch {
-      setError('אין חיבור כרגע. בדקי את האינטרנט ונסי שוב.')
+      setError(tr("אין חיבור כרגע. בדקי את האינטרנט ונסי שוב."))
     } finally {
       setLoading(false)
     }
@@ -101,8 +102,8 @@ export default function PhoneVerifyForm({
       {error}
       {taken && (
         <div style={{ marginTop: 8, display: 'flex', gap: 14, justifyContent: 'center', flexWrap: 'wrap' }}>
-          <a href="/login" className="signup-link" style={linkStyle}>להתחברות</a>
-          <a href="/login?forgot=1" className="signup-link" style={linkStyle}>איפוס סיסמה</a>
+          <a href="/login" className="signup-link" style={linkStyle}>{tr("להתחברות")}</a>
+          <a href="/login?forgot=1" className="signup-link" style={linkStyle}>{tr("איפוס סיסמה")}</a>
         </div>
       )}
     </div>
@@ -113,8 +114,8 @@ export default function PhoneVerifyForm({
       <form onSubmit={send}>
         <div style={{ marginBottom: 14 }}>
           <div style={{ display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', marginBottom: 6, gap: 8 }}>
-            <label htmlFor="pv-phone" style={labelStyle}>טלפון נייד</label>
-            <span style={hintStyle}>הקוד יגיע בהודעת SMS</span>
+            <label htmlFor="pv-phone" style={labelStyle}>{tr("טלפון נייד")}</label>
+            <span style={hintStyle}>{tr("הקוד יגיע בהודעת SMS")}</span>
           </div>
           <input
             id="pv-phone"
@@ -132,7 +133,7 @@ export default function PhoneVerifyForm({
         </div>
         {errorBox}
         <button type="submit" disabled={loading} className="signup-btn" style={buttonStyle(loading)}>
-          {loading ? <Spinner inline label="שולחת קוד" /> : submitLabel}
+          {loading ? <Spinner inline label={tr("שולחת קוד")} /> : submitLabel}
         </button>
       </form>
     )
@@ -141,13 +142,13 @@ export default function PhoneVerifyForm({
   return (
     <form onSubmit={verify}>
       <p style={{ ...hintStyle, fontSize: 'var(--t-md)', textAlign: 'center', margin: '0 0 12px', lineHeight: 1.7 }}>
-        שלחנו קוד בן 6 ספרות אל <span dir="ltr" style={{ color: DEEP, fontWeight: 700 }}>{phone}</span>
+        {tr("שלחנו קוד בן 6 ספרות אל")} <span dir="ltr" style={{ color: DEEP, fontWeight: 700 }}>{phone}</span>
       </p>
       {mock && (
-        <p style={{ ...hintStyle, textAlign: 'center', margin: '0 0 12px' }}>מצב בדיקה: לא נשלח SMS אמיתי.</p>
+        <p style={{ ...hintStyle, textAlign: 'center', margin: '0 0 12px' }}>{tr("מצב בדיקה: לא נשלח SMS אמיתי.")}</p>
       )}
       <div style={{ marginBottom: 14 }}>
-        <label htmlFor="pv-code" style={labelStyle}>הקוד מההודעה</label>
+        <label htmlFor="pv-code" style={labelStyle}>{tr("הקוד מההודעה")}</label>
         <input
           id="pv-code"
           ref={codeRef}
@@ -165,17 +166,17 @@ export default function PhoneVerifyForm({
           style={{ ...inputStyle, marginTop: 6, textAlign: 'center', letterSpacing: '0.4em', fontVariantNumeric: 'tabular-nums' }}
         />
       </div>
-      {note && !error && <p role="status" style={{ ...hintStyle, textAlign: 'center', margin: '0 0 10px' }}>{note}</p>}
+      {note && !error && <p role="status" style={{ ...hintStyle, textAlign: 'center', margin: '0 0 10px' }}>{trv(note)}</p>}
       {errorBox}
       <button type="submit" disabled={loading} className="signup-btn" style={buttonStyle(loading)}>
-        {loading ? <Spinner inline label="בודקת" /> : 'אימות'}
+        {loading ? <Spinner inline label={tr("בודקת")} /> : tr("אימות")}
       </button>
       <div style={{ display: 'flex', justifyContent: 'space-between', gap: 10, marginTop: 14, flexWrap: 'wrap' }}>
         <button type="button" onClick={() => send()} disabled={resendIn > 0 || loading} className="signup-link" style={textButtonStyle(resendIn > 0 || loading)}>
-          {resendIn > 0 ? `קוד חדש בעוד ${resendIn} שניות` : 'שלחי לי קוד חדש'}
+          {resendIn > 0 ? tr("קוד חדש בעוד {0} שניות", [resendIn]) : tr("שלחי לי קוד חדש")}
         </button>
         <button type="button" onClick={() => { setStage('phone'); setError(''); setTaken(false); setNote('') }} className="signup-link" style={textButtonStyle(false)}>
-          שינוי מספר
+          {tr("שינוי מספר")}
         </button>
       </div>
     </form>

@@ -19,7 +19,8 @@
 import { useEffect, useState } from 'react';
 import dynamic from 'next/dynamic';
 import TrialBanner from './TrialBanner';
-import { trialEndDateHe, upgradeCtaHe, payToContinueHe, UPGRADE_HINT_HE } from '@/lib/planCopy';
+import { trialEndDateHe } from '@/lib/planCopy';
+import { upgradeCtaText, payToContinueText, upgradeHintText } from '@/lib/planCopyOwner';
 import { defaultPlanPrice, upgradeButtonsEnabled } from '@/lib/pricing';
 import { LAUNCH_PRICE_CUTOFF_ISO } from '@/lib/ownerControl';
 import { tr, trv } from "@/lib/i18n/tr";
@@ -109,13 +110,13 @@ export default function BillingNotices({ plan, onOpenBilling, isDemo, toast, onW
         data-testid="upgrade-cta"
         style={{ background: 'none', border: 'none', padding: '0 4px', minHeight: 44, color: banner.pcDeep, fontWeight: 700, fontSize: 'var(--t-sm)', textDecoration: 'underline', cursor: 'pointer', fontFamily: 'inherit', whiteSpace: 'nowrap', marginInlineStart: 'auto' }}
       >
-        {upgradeCtaHe(price)}
+        {upgradeCtaText(price)}
       </button>
     );
     return <>{!blockLine && <TrialBanner plan={plan} cta={quiet} {...banner} />}{modal}</>;
   }
 
-  const label = payToContinue ? (upgradeOn ? payToContinueHe(price) : 'תשלום וחזרה לעבודה') : (upgrade ? upgradeCtaHe(price) : 'הוספת כרטיס אשראי');
+  const label = payToContinue ? (upgradeOn ? payToContinueText(price) : 'תשלום וחזרה לעבודה') : (upgrade ? upgradeCtaText(price) : 'הוספת כרטיס אשראי');
   const button = (invite || payToContinue || upgrade) ? (
     <button
       type="button"
@@ -130,7 +131,7 @@ export default function BillingNotices({ plan, onOpenBilling, isDemo, toast, onW
   const cta = button && upgrade ? (
     <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 4, flexShrink: 0 }}>
       {button}
-      <span style={{ fontSize: 'var(--t-xs, 12px)', color: 'var(--ink-2)' }}>{UPGRADE_HINT_HE}</span>
+      <span style={{ fontSize: 'var(--t-xs, 12px)', color: 'var(--ink-2)' }}>{upgradeHintText()}</span>
     </div>
   ) : button;
 
