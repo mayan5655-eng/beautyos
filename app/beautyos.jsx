@@ -9597,7 +9597,8 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
    showBooking={!!settings?.tenant_id&&fbView!=="active"}
    pageUrl={mySlug?`/${encodeURIComponent(mySlug)}`:`/book?t=${encodeURIComponent(settings?.tenant_id||"")}`}
    onCopyBooking={()=>copyPublicLink("book")}/>
- {fbView!=="active"&&<button type="button" onClick={()=>{if(guardWrite())return;setPhotoPost({clientName:""});}} data-testid="photo-to-post-open" className="glass-card card-boxed" style={{order:HOME_ORDER.shortcuts,display:"flex",alignItems:"center",gap:12,width:"100%",maxWidth:1180,marginInline:"auto",marginBottom:12,padding:"14px 17px",textAlign:"right",cursor:"pointer",fontFamily:"inherit",border:"1px solid var(--line)"}}>
+ {/* "צילום אחרי טיפול" moved into the content tab (owner decision 13); here only when that tab is not offered. */}
+ {fbView!=="active"&&!viewAllowsTab(settings,"campaigns")&&<button type="button" onClick={()=>{if(guardWrite())return;setPhotoPost({clientName:""});}} data-testid="photo-to-post-home" className="glass-card card-boxed" style={{order:HOME_ORDER.shortcuts,display:"flex",alignItems:"center",gap:12,width:"100%",maxWidth:1180,marginInline:"auto",marginBottom:12,padding:"14px 17px",textAlign:"right",cursor:"pointer",fontFamily:"inherit",border:"1px solid var(--line)"}}>
  <span aria-hidden style={{width:40,height:40,borderRadius:"50%",background:"var(--ink)",color:"var(--surface)",display:"flex",alignItems:"center",justifyContent:"center",flex:"none"}}><Icon name="camera" size={18}/></span>
  <span style={{flex:1}}>
  <span style={{display:"block",fontSize:"var(--t-md)",fontWeight:700,color:"var(--ink)"}}>{tr("צילום אחרי טיפול")}</span>
@@ -10995,7 +10996,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
           {/* CAMPAIGNS */}
           {activeTab==="campaigns"&&(<>
  <div style={{maxWidth:1180,marginLeft:"auto",marginRight:"auto"}}>
- <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",fontWeight:600,letterSpacing:"0.02em",marginBottom:3}}>{tr("פוסטים, רילסים וקמפיינים")}</p>
+ {/* No kicker above the title and no subtitle in the posts view (owner decision 13): the tab starts at "מה מפרסמים השבוע". */}
  <div style={{display:"flex",alignItems:"center",gap:8,marginBottom:16}}>
  <BrandImage width={48} height={48} aria-hidden alt="" src={ICON_FRAME} style={{width:48,height:48,objectFit:"contain",flexShrink:0}}/>
  <h2 className="serif" style={{fontSize:"var(--t-2xl)",fontWeight:600,color:"var(--ink)",letterSpacing:"-0.01em",margin:0}}>{tr("תוכן")}</h2>
@@ -11142,8 +11143,6 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </>)}
 
  {marketingView==="posts"&&(<>
- {/* The tab already says "תוכן" and the switch says "פוסטים ותבניות": one line of explanation is enough here. */}
- <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",marginBottom:14}}>{tr("תבניות מוכנות בצבעים שלך, העיצובים שלך ופוסטים לשבוע")}</p>
 
  {aiPostsView==="reels"&&(
  <div style={{display:"flex",justifyContent:"center",marginBottom:18}}>
@@ -11160,7 +11159,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                   whatever this div sets. */}
               {aiPostsView==="studio"&&(
  <div style={accentStyle(herAccent)}>
- <DesignStudio settings={settings} readOnly={readOnly} toast={toast} appointments={appointments} services={services} onOpenScript={()=>setAiPostsView("reels")} bookingUrl={settings?.tenant_id?withSource(`${(typeof window!=="undefined"&&window.location.origin)||APP_URL}${mySlug?`/${encodeURIComponent(mySlug)}`:`/book?t=${settings.tenant_id}`}`,"post"):""}/>
+ <DesignStudio settings={settings} readOnly={readOnly} toast={toast} appointments={appointments} services={services} onOpenScript={()=>setAiPostsView("reels")} onPhotoPost={()=>{if(guardWrite())return;setPhotoPost({clientName:""});}} bookingUrl={settings?.tenant_id?withSource(`${(typeof window!=="undefined"&&window.location.origin)||APP_URL}${mySlug?`/${encodeURIComponent(mySlug)}`:`/book?t=${settings.tenant_id}`}`,"post"):""}/>
  </div>
               )}
 

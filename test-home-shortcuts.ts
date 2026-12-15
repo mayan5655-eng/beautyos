@@ -15,7 +15,8 @@ const use = app.slice(start, app.indexOf('/>', app.indexOf('onCopyBooking={', st
 ok('on the full home screen, once, beside the other cards (not in the till-only home, not behind "more")', () => {
   assert.equal(app.split('<HomeShortcuts ').length - 1, 1);
   const home = app.indexOf('{!tillOnly&&activeTab==="dashboard"&&(<div className="today-stack"');
-  assert.ok(home > 0 && start > home && start < app.indexOf('data-testid="photo-to-post-open"'));
+  // The home photo card follows it, only when the content tab is not offered ("צילום אחרי טיפול" moved there, owner decision 13).
+  assert.ok(home > 0 && start > home && start < app.indexOf('data-testid="photo-to-post-home"'));
   assert.match(use, /style=\{\{order:HOME_ORDER\.shortcuts\}\}/);
 });
 

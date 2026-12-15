@@ -39,8 +39,10 @@ async function fetchAllowance() {
   return res.ok && data?.success ? { used: data.used, cap: data.cap } : null;
 }
 
-/** @param preset { brief, format } to start from (the week view hands over a filming idea as a reel brief); remount with a key to apply a new one. */
-export default function Generate({ settings, readOnly, toast, onCreated, onOpen, preset = null }) {
+/** @param preset { brief, format } to start from (the week view hands over a filming idea as a reel brief); remount with a key to apply a new one.
+ *  @param onScript opens the shooting script (the AI writes a short reel script, scene by scene): folded in here from its own card
+ *  (owner decision 13), shown with the reel format. */
+export default function Generate({ settings, readOnly, toast, onCreated, onOpen, preset = null, onScript = null }) {
   const [brief, setBrief] = useState(preset?.brief || '');
   const [format, setFormat] = useState(preset?.format || 'feed45');
   const [allowance, setAllowance] = useState(null); // { used, cap } | null while loading
@@ -185,6 +187,13 @@ export default function Generate({ settings, readOnly, toast, onCreated, onOpen,
             </div>
           )}
         </>
+      )}
+      {/* The shooting script, folded in from its own card (owner decision 13). Outside the posts allowance: it has its own. */}
+      {onScript && (
+        <div data-testid="generate-script" style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap', marginTop: 10 }}>
+          <p style={{ fontSize: 'var(--t-xs)', color: 'var(--ink-2)', lineHeight: 1.5, margin: 0, flex: 1, minWidth: 180 }}><Icon name="film" size={12} /> רילס שמצלמים בעצמך? ה-AI כותב תסריט קצר, סצנה אחרי סצנה.</p>
+          <button type="button" onClick={() => onScript()} disabled={readOnly} style={{ ...btn, minHeight: 40, padding: '7px 14px', color: 'var(--pc-deep)', fontWeight: 600 }}>לכתוב תסריט</button>
+        </div>
       )}
       {error && <p style={{ fontSize: 'var(--t-sm)', color: 'var(--danger)', marginTop: 8 }}>{error}</p>}
 

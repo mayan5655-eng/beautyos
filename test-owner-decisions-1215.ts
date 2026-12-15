@@ -7,6 +7,7 @@ import { HOME_ORDER } from './lib/homeOrder.ts';
 import { pickBanner, bannerBlocked, withWant, BANNER_PRIORITY } from './lib/accountBanner.ts';
 import { cancelSummary } from './lib/cancelSummary.ts';
 import { SERVICE_BUFFER_LABEL_HE, SERVICE_BUFFER_PENDING_HE } from './lib/serviceBuffer.ts';
+import { importApp, renderApp, between, buttonsOf, textOf } from './testkit/render.mjs';
 import { LEAD_STATUS_KEYS, LEAD_STATUS_LABELS, normalizeLeadStatus, storedStatusesFor, normalizeLeadRow } from './lib/leads/statuses.ts';
 
 const app = readFileSync('app/beautyos.jsx', 'utf8');
@@ -253,6 +254,36 @@ ok('11. the Grow panel reports a waiting link; the till turns the save off and s
   assert.match(s, /\{growWaiting&&<p id="cashier-grow-waiting" data-testid="cashier-grow-waiting" role="status"[^>]*>דף התשלום של Grow מחכה ללקוחה\./);
   assert.match(app, /const handleSaveReceipt = async \(\) => \{\s+if \(guardWrite\(\)\) return;\s+if \(growWaiting\) return;/);
   assert.match(app, /setCashierExtrasOpen\(false\);setGrowWaiting\(false\);/, 'a fresh till starts unlocked');
+});
+
+// ── 13. Content tab: one clear start, two ways to a reel ──
+const studio = (await importApp('app/design/DesignStudio.jsx')).default;
+const sProps = { settings: { business_name: 'סטודיו בדיקה', primary_color: '#C2557A', branding: {}, business_fields: ['cosmetics'] }, readOnly: false, toast: () => {}, appointments: [], services: [] };
+ok('13. the tab has no kicker or subtitle; "צילום אחרי טיפול" opens from the content tab, not the home screen', () => {
+  assert.doesNotMatch(app, />פוסטים, רילסים וקמפיינים</);
+  assert.doesNotMatch(app, />תבניות מוכנות בצבעים שלך, העיצובים שלך ופוסטים לשבוע</);
+  assert.match(app, /onOpenScript=\{\(\)=>setAiPostsView\("reels"\)\} onPhotoPost=\{\(\)=>\{if\(guardWrite\(\)\)return;setPhotoPost\(\{clientName:""\}\);\}\}/);
+  assert.match(app, /\{fbView!=="active"&&!viewAllowsTab\(settings,"campaigns"\)&&<button[\s\S]{0,120}data-testid="photo-to-post-home"/, 'on home only when there is no content tab');
+  assert.match(app, /data-testid="photo-to-post-client"/, 'and still from a client card');
+});
+ok('13. השבוע starts with "מה מפרסמים השבוע"; the reel ways are the photo card and the AI card (which holds the script)', () => {
+  const html = renderApp(studio, { ...sProps, onOpenScript: () => {}, onPhotoPost: () => {} });
+  const week = html.indexOf('מה מפרסמים השבוע');
+  const photo = html.indexOf('data-testid="photo-to-post-open"');
+  assert.ok(week > 0 && photo > week, 'the week posts come first, the photo card after them');
+  assert.ok(!html.includes('data-testid="studio-own-reel"'), 'no separate own-photos reel card (it opens from the photo sheet)');
+  assert.ok(!html.includes('data-testid="studio-reel-templates"'), 'no separate reel templates card (also on the photo sheet)');
+  const blk = between(html, 'data-ai-block');
+  assert.ok(blk);
+  assert.ok(blk!.html.includes('data-testid="generate-script"'), 'the shooting script lives in the AI card');
+  assert.ok(buttonsOf(blk!.html).some((b) => b.includes('לכתוב תסריט')));
+  assert.ok(!textOf(blk!.html).includes('תסריט לצילום'), 'no separate script card title');
+  assert.ok(!html.slice(0, html.indexOf('data-ai-block')).includes('לכתוב תסריט'));
+});
+ok('13. the studio on its own (no photo sheet wired) keeps the own-photos reel card', () => {
+  const html = renderApp(studio, sProps);
+  assert.ok(html.includes('data-testid="studio-own-reel"'));
+  assert.ok(!html.includes('data-testid="generate-script"'), 'no dead script button when nothing opens it');
 });
 
 console.log(`test-owner-decisions-1215: ${n} passed`);
