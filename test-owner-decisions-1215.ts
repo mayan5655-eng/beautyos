@@ -6,6 +6,7 @@ import { screenFromSearch } from './lib/screenLink.ts';
 import { HOME_ORDER } from './lib/homeOrder.ts';
 import { pickBanner, bannerBlocked, withWant, BANNER_PRIORITY } from './lib/accountBanner.ts';
 import { cancelSummary } from './lib/cancelSummary.ts';
+import { SERVICE_BUFFER_LABEL_HE, SERVICE_BUFFER_PENDING_HE } from './lib/serviceBuffer.ts';
 
 const app = readFileSync('app/beautyos.jsx', 'utf8');
 let n = 0;
@@ -130,6 +131,16 @@ ok('5. handleDelete: the undo toast right away, then exactly one toast for every
   assert.equal((fn.match(/setTimeout\(/g) || []).length, 1, 'one timer after the undo window');
   const gf = app.slice(app.indexOf('  const triggerGapFill = async (appt) => {'), app.indexOf('// ── SOFT CANCEL'));
   assert.doesNotMatch(gf, /\btoast\(/);
+});
+
+// ── 6. The buffer is "זמן בין טיפולים"; "הפסקה" keeps only its other meanings ──
+ok('6. the buffer between treatments is never called "הפסקה"; the lunch break and the business pause still are', () => {
+  assert.equal(SERVICE_BUFFER_LABEL_HE, 'זמן בין טיפולים (דקות)');
+  assert.doesNotMatch(SERVICE_BUFFER_PENDING_HE, /הפסקה/);
+  assert.match(app, /data-testid="service-buffer"[^]*?<span style=\{\{flex:1,minWidth:0\}\}>זמן בין טיפולים \(דקות\)<\/span>/);
+  assert.match(app, /<span>זמן בין טיפולים<\/span>\s*<select aria-label="זמן בין טיפולים" data-testid="business-buffer"/);
+  assert.doesNotMatch(app, /זמן הפסקה אחרי|זמן ההפסקה הכללי/);
+  assert.match(app, /"הפסקה שלי"|>הפסקה שלי</, 'her lunch break keeps its name');
 });
 
 console.log(`test-owner-decisions-1215: ${n} passed`);

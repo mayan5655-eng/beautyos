@@ -3431,5 +3431,8 @@
  "הודעות והתראות": "Messages and alerts",
  "חשבון": "Account",
  "תשלומים וקבלות": "Payments and receipts",
- "הכסף שלך": "Your money"
+ "הכסף שלך": "Your money",
+ "זמן בין טיפולים": "Time between treatments",
+ "זמן בין טיפולים (דקות)": "Time between treatments (minutes)",
+ "יופעל אחרי עדכון קטן במערכת. עד אז חל הזמן הכללי בין טיפולים מ״כללי קביעת תור״.": "Will be turned on after a small system update. Until then, the general time between treatments from \"Booking rules\" applies."
 }
