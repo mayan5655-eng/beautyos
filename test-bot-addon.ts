@@ -148,12 +148,12 @@ function shop(opts: { card?: boolean; charge?: any; rows?: BotAddonRow[]; table?
   const other = '99999999-3333-4444-5555-666666666666';
   const s = shop({ rows: [row('active', '2026-12-13'), { ...row('active', '2027-01-02'), tenant_id: other }, { ...row('canceled', '2026-12-10'), tenant_id: 'c' }] });
   const r = await renewBotAddons(s.d);
-  assert.deepEqual(r, { due: 1, renewed: 1, lapsed: 0, waiting: 0 });
+  assert.deepEqual(r, { due: 1, renewed: 1, lapsed: 0, waiting: 0, closed: 0 });
   assert.equal(s.charges.length, 1);
   assert.equal(s.payments[0].request_id, `bot-renew-${T}-2026-12-13`);
   assert.equal(s.recurring.get(T)!.current_period_end, '2027-01-13');
   // the run again the same day: nothing is due any more
-  assert.deepEqual(await renewBotAddons(s.d), { due: 0, renewed: 0, lapsed: 0, waiting: 0 });
+  assert.deepEqual(await renewBotAddons(s.d), { due: 0, renewed: 0, lapsed: 0, waiting: 0, closed: 0 });
   assert.equal(s.charges.length, 1);
 }
 { // a run that died after the charge: the same period's request id finds the charge, no second one, the row moves
@@ -168,13 +168,30 @@ function shop(opts: { card?: boolean; charge?: any; rows?: BotAddonRow[]; table?
 }
 { // a declined renewal stops the bot; an unknown outcome waits
   const s = shop({ rows: [row('active', '2026-12-13')], charge: { ok: false, code: 'declined', error: 'no' } });
-  assert.deepEqual(await renewBotAddons(s.d), { due: 1, renewed: 0, lapsed: 1, waiting: 0 });
+  assert.deepEqual(await renewBotAddons(s.d), { due: 1, renewed: 0, lapsed: 1, waiting: 0, closed: 0 });
   assert.equal(s.recurring.get(T)!.status, 'lapsed');
   assert.equal(botAddonExpired(s.recurring.get(T)!, today), true);
   const w = shop({ rows: [row('active', '2026-12-13')], charge: { ok: false, code: 'unreachable', error: 'timeout' } });
   (w.d.payments as any).lookup = async () => ({ ok: true, found: true, status: 'pending' });
-  assert.deepEqual(await renewBotAddons(w.d), { due: 1, renewed: 0, lapsed: 0, waiting: 1 });
+  assert.deepEqual(await renewBotAddons(w.d), { due: 1, renewed: 0, lapsed: 0, waiting: 1, closed: 0 });
   assert.equal(w.recurring.get(T)!.status, 'active');
+}
+
+{ // 2026-12-15 audit: a closed business (expired, an elapsed trial, paused) is never charged for the bot; its add-on lapses, no charge
+  for (const t of [{ plan_status: 'expired' }, { plan_status: 'paused' }, { plan_status: 'trial', trial_ends_at: '2026-12-01T00:00:00Z' }]) {
+    const s = shop({ rows: [row('active', '2026-12-13')] });
+    (s.d.repo as any).getTenant = async (id: string) => ({ id, name: 'בדיקה', phone: '0500000000', plan_price: 349, ...t });
+    assert.deepEqual(await renewBotAddons(s.d), { due: 1, renewed: 0, lapsed: 0, waiting: 0, closed: 1 }, JSON.stringify(t));
+    assert.equal(s.charges.length, 0, 'nothing charged');
+    assert.equal(s.recurring.get(T)!.status, 'lapsed');
+  }
+  // an active one (and a live trial) is renewed as before
+  for (const t of [{ plan_status: 'active' }, { plan_status: 'trial', trial_ends_at: '2027-02-01T00:00:00Z' }]) {
+    const s = shop({ rows: [row('active', '2026-12-13')] });
+    (s.d.repo as any).getTenant = async (id: string) => ({ id, name: 'בדיקה', phone: '0500000000', ...t });
+    assert.equal((await renewBotAddons(s.d)).renewed, 1);
+    assert.equal(s.charges.length, 1);
+  }
 }
 
 // ── wiring ──

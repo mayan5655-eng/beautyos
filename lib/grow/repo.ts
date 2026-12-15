@@ -8,7 +8,7 @@ import { isMissingLoyaltyTable } from '../loyalty.js';
 import { missingColumnName } from '../pgError.ts';
 
 /** grow_payments columns that come from hand-run migrations and may be dropped from an insert until they exist. */
-const OPTIONAL_INSERT_COLUMNS: readonly string[] = ['loyalty_redemption', 'origin'];
+const OPTIONAL_INSERT_COLUMNS: readonly string[] = ['loyalty_redemption', 'origin', 'till_adjustments'];
 
 const SELECT = 'id, tenant_id, status, amount, process_id, receipt_id, client_id, client_name, appointment_id, description, notify_token, updated_at, payer_phone, created_at, transaction_id, invoice_url';
 // Codes only: a NOT NULL violation (23502, "null value in column ...") also says "column" and must not take the reduced-insert path.
@@ -24,6 +24,8 @@ export function supabaseGrowRepo(db: SupabaseClient): GrowRepo {
       //                       receipt gets no 🎁 mark and the till's onPaid remains its only record.
       //   origin              add_grow_payment_origin_2026-11-09.sql: which page opened the payment. Without it the panel infers it
       //                       from kind and description (lib/grow/paymentOrigin.ts), so nothing is lost but the exact label.
+      //   till_adjustments    pending/money-server-2026-12-15.sql: client credit and deposit taken off a till link. Without it the
+      //                       server cannot consume them when the link is paid, so the till's browser marks them, as before.
       let rest: Record<string, unknown> = row;
       for (let i = 0; i < OPTIONAL_INSERT_COLUMNS.length && error && isMissingColumn(error); i++) {
         const named = missingColumnName(error);
@@ -90,6 +92,12 @@ export function supabaseGrowRepo(db: SupabaseClient): GrowRepo {
       if (error && isMissingColumn(error)) return null; // the migration has not run: no payment can carry a reward yet
       if (error) throw new Error(error.message);
       return (data as { loyalty_redemption?: unknown } | null)?.loyalty_redemption ?? null;
+    },
+    async tillAdjustmentsOf(paymentId) {
+      const { data, error } = await db.from('grow_payments').select('till_adjustments').eq('id', paymentId).maybeSingle();
+      if (error && isMissingColumn(error)) return null; // the migration has not run: no payment can carry them yet
+      if (error) throw new Error(error.message);
+      return (data as { till_adjustments?: unknown } | null)?.till_adjustments ?? null;
     },
     async insertLoyaltyRedemption(row) {
       // source: the column does not exist; a Grow redemption is told apart by its receipt (written by the server, legal_provider grow).

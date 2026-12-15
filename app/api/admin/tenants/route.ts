@@ -20,6 +20,7 @@
 import { NextResponse } from 'next/server'
 import { requirePlatformAdmin, createAdminClient } from '@/lib/adminGuard'
 import { FOUNDER_PRICE } from '@/lib/founder'
+import { nextPaidUntil } from '@/lib/planState'
 
 /** Actions the panel may perform. Anything else is rejected. */
 // founder: free for life (lib/founder.ts): active, and an agreed price of 0.
@@ -29,6 +30,15 @@ type Action = (typeof ACTIONS)[number]
 /** Bounds on a trial extension, so a typo cannot grant a decade. */
 const MIN_EXTEND_DAYS = 1
 const MAX_EXTEND_DAYS = 365
+/** Months one manual activation pays for (default 1). */
+const MAX_ACTIVATE_MONTHS = 12
+
+/**
+ * tenants.paid_until (pending SQL money-server-2026-12-15.sql). Read and written on its own, with a fallback: until the column exists the
+ * panel works exactly as before (activate writes no date) and says so in the answer (paidUntilSaved: false).
+ */
+const missingPaidUntil = (e: { code?: string; message?: string } | null) =>
+  !!e && (e.code === '42703' || e.code === 'PGRST204' || /paid_until/i.test(e.message || ''))
 
 const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i
 
@@ -77,15 +87,30 @@ export async function POST(request: Request) {
 
   // 4. Build the patch.
   let patch: Record<string, string | number | null> = {}
+  // The paid-through date this action writes (undefined: the action does not touch it).
+  let paidUntil: string | null | undefined
 
   if (action === 'activate') {
     // Trial dates are deliberately LEFT INTACT. They are a record of what
     // happened, and tenant_effective_status only applies the elapsed-trial rule
     // while plan_status = 'trial', so a stale trial_ends_at is inert here.
+    //
+    // 2026-12-15 audit: a manual activation is paid THROUGH a date: `months` (default 1, at most 12) after the later of now and the date
+    // already there, so activating again before the month ends extends it without losing days. The daily run closes the plan
+    // PAID_UNTIL_GRACE_DAYS after that date (lib/manualPlans.ts). A business activated before this change has no date and never closes.
+    const months = body?.months === undefined || body?.months === null ? 1 : Number(body.months)
+    if (!Number.isInteger(months) || months < 1 || months > MAX_ACTIVATE_MONTHS) {
+      return NextResponse.json({ error: `מספר החודשים חייב להיות בין 1 ל-${MAX_ACTIVATE_MONTHS}` }, { status: 400 })
+    }
+    const cur = await db.from('tenants').select('paid_until').eq('id', tenantId).maybeSingle()
+    const currentUntil = cur.error ? null : ((cur.data as { paid_until?: string | null } | null)?.paid_until ?? null)
+    // An expired or paused business starts a fresh month from today; an active one extends what it has.
+    paidUntil = nextPaidUntil(current.plan_status === 'active' ? currentUntil : null, new Date(), months).toISOString()
     patch = { plan_status: 'active' }
   } else if (action === 'founder') {
-    // Free for life: never closes (active), and price 0 so no billing path can charge her (lib/founder.ts).
+    // Free for life: never closes (active), and price 0 so no billing path can charge her (lib/founder.ts). No paid-through date.
     patch = { plan_status: 'active', plan_price: FOUNDER_PRICE }
+    paidUntil = null
   } else if (action === 'pause') {
     patch = { plan_status: 'paused' }
   } else {
@@ -118,6 +143,15 @@ export async function POST(request: Request) {
 
   // 5. Write, and read the row back so the panel shows what actually landed
   //    rather than what it hoped for.
+  let paidUntilSaved = false
+  if (paidUntil !== undefined) {
+    const w = await db.from('tenants').update({ ...patch, paid_until: paidUntil }).eq('id', tenantId).select('id').maybeSingle()
+    if (!w.error) paidUntilSaved = true
+    else if (!missingPaidUntil(w.error)) {
+      console.error('[admin/tenants] write failed:', w.error.message)
+      return NextResponse.json({ error: 'העדכון נכשל' }, { status: 500 })
+    }
+  }
   const { data: updated, error: writeErr } = await db
     .from('tenants')
     .update(patch)
@@ -137,5 +171,9 @@ export async function POST(request: Request) {
     `[admin/tenants] ${admin.userId} performed "${action}" on tenant ${tenantId} -> ${updated.plan_status}`
   )
 
-  return NextResponse.json({ tenant: updated })
+  // The panel shows "paid until" from this; null when the column is not there yet (or the action does not set it).
+  let savedUntil: string | null = null
+  const pu = await db.from('tenants').select('paid_until').eq('id', tenantId).maybeSingle()
+  if (!pu.error) savedUntil = ((pu.data as { paid_until?: string | null } | null)?.paid_until ?? null)
+  return NextResponse.json({ tenant: { ...updated, paid_until: savedUntil }, ...(paidUntil !== undefined ? { paidUntilSaved } : {}) })
 }

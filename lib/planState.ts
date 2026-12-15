@@ -43,6 +43,40 @@ export interface TenantPlanRow {
   trial_ends_at?: string | null
   plan_price?: number | string | null
   signup_source?: string | null
+  /**
+   * Paid through (pending SQL money-server-2026-12-15.sql). Set by the admin's manual "activate" (payment by WhatsApp): a month from
+   * then, extended by activating again. NULL = no end (every business active before this column, founders, billing-managed ones).
+   */
+  paid_until?: string | null
+}
+
+/**
+ * Days an 'active' plan keeps working after its paid_until date before it closes (2026-12-15 audit, money finding 5). The daily
+ * sweep (lib/manualPlans.ts expireLapsedManualPlans) writes 'expired' once this has passed; planState() reads it the same way.
+ */
+export const PAID_UNTIL_GRACE_DAYS = 7
+
+/** True when an 'active' row's paid_until plus the grace days has passed. A missing or unreadable date never lapses (fail open). */
+export function paidUntilLapsed(row: TenantPlanRow | null | undefined, now: Date = new Date()): boolean {
+  if (!row || row.plan_status !== 'active') return false
+  // A founder (active, agreed price exactly 0: lib/founder.ts) is free for life and never lapses, whatever the column says.
+  const price = row.plan_price
+  if (price !== null && price !== undefined && String(price).trim() !== '' && Number(price) === 0) return false
+  const until = toDate(row.paid_until)
+  return until !== null && until.getTime() + PAID_UNTIL_GRACE_DAYS * MS_PER_DAY < now.getTime()
+}
+
+/** The next paid-through date for a manual activation: `months` after the later of now and the current date (never shortens one). */
+export function nextPaidUntil(current: string | null | undefined, now: Date = new Date(), months = 1): Date {
+  const cur = toDate(current)
+  const base = cur && cur.getTime() > now.getTime() ? cur : now
+  const d = new Date(base.getTime())
+  const day = d.getUTCDate()
+  d.setUTCDate(1)
+  d.setUTCMonth(d.getUTCMonth() + months)
+  const last = new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + 1, 0)).getUTCDate()
+  d.setUTCDate(Math.min(day, last))
+  return d
 }
 
 export interface PlanState {
@@ -62,6 +96,8 @@ export interface PlanState {
   planPrice: number | null
   signupSource: string | null
   tone: PlanTone
+  /** Paid through (manual activation), or null when there is no end. */
+  paidUntil: Date | null
 }
 
 /** Unrecognised or missing values fail OPEN, i.e. become 'active'. */
@@ -102,7 +138,8 @@ export function planState(
   // with NO end date cannot be judged elapsed, so it stays a trial (fail open).
   const elapsed =
     rawStatus === 'trial' && trialEndsAt !== null && trialEndsAt.getTime() < now.getTime()
-  const status: PlanStatus = elapsed ? 'expired' : rawStatus
+  // An active plan whose paid_until (plus the grace) has passed reads as expired here, as the daily sweep will write it.
+  const status: PlanStatus = elapsed || paidUntilLapsed(row, now) ? 'expired' : rawStatus
 
   const daysRemaining =
     rawStatus === 'trial' && trialEndsAt !== null
@@ -131,6 +168,7 @@ export function planState(
     planPrice: toNumber(row?.plan_price),
     signupSource: row?.signup_source ?? null,
     tone,
+    paidUntil: toDate(row?.paid_until),
   }
 }
 

@@ -121,6 +121,17 @@ export default async function AdminPage() {
     rows = (data || []) as AdminTenantRow[]
   }
 
+  // "שולם עד" for a manually activated plan (tenants.paid_until, pending SQL money-server-2026-12-15.sql). Its own read, so a missing
+  // column leaves every row without a date (shown as "—") instead of taking the panel down.
+  {
+    const pu = await db.from('tenants').select('id, paid_until')
+    if (!pu.error) {
+      const byId = new Map<string, string | null>()
+      for (const r of (pu.data || []) as { id: string; paid_until: string | null }[]) byId.set(r.id, r.paid_until)
+      rows = rows.map((r) => ({ ...r, paid_until: byId.get(r.id) ?? null }))
+    }
+  }
+
   // Which tenant is the admin's own, so the UI can flag it before she pauses
   // herself by accident. Read on the SESSION client, not the service-role one.
   let ownTenantId: string | null = null

@@ -16,13 +16,22 @@ import { releaseUnpaidBotInstances } from '@/lib/botRelease';
 import { botNoticeSender, sendScheduledBotNotices } from '@/lib/botNoticesRun';
 import { notifyOwner } from '@/lib/ownerNotify.js';
 import { readCredentials, clearToken } from '@/lib/greenApi/credentials';
+import { expireLapsedManualPlans } from '@/lib/manualPlans';
 
 export const maxDuration = 300;
 
 export async function POST(request: Request) {
   if (!isAuthorizedCron(request)) return cronUnauthorized();
   await markCronRun('billing-charge-due');
-  if (!billingUiEnabled()) return NextResponse.json({ success: true, skipped: 'billing-off' });
+  // Plans the admin activated by hand (paid by WhatsApp) close once their paid_until + grace has passed (lib/manualPlans.ts). Runs
+  // whether or not subscription billing is on; does nothing before the paid_until column exists. Never fails the run.
+  const manual = await expireLapsedManualPlans(admin()).catch(async (e) => {
+    console.error('[billing] manual plan sweep threw:', (e as Error)?.message);
+    await moneyAlert('billing:manual-plans', 'closing lapsed manually-activated plans failed', null, { severity: 'warning', key: 'manual-plans' }).catch(() => {});
+    return null;
+  });
+  if (manual && manual.expired) console.log(`[billing] manual plans closed: ${JSON.stringify(manual)}`);
+  if (!billingUiEnabled()) return NextResponse.json({ success: true, skipped: 'billing-off', ...(manual ? { manual } : {}) });
   const b = billing();
   if (!b.configured || !b.payments || !b.invoicing) return NextResponse.json({ success: true, skipped: 'not-configured' });
   try {

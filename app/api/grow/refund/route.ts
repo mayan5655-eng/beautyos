@@ -23,6 +23,12 @@ export const maxDuration = 30;
 /** Written on the payment while its refund is with Grow. A stale one (the function died mid-way) is settled in Grow's dashboard. */
 export const REFUND_CLAIM = 'refund_in_progress';
 
+/** The error value a declined refund restores: what was there before the claim (never the claim itself). */
+function refundPriorError(v: unknown): string | null {
+  const s = v == null ? '' : String(v);
+  return !s || s === REFUND_CLAIM ? null : s;
+}
+
 export async function POST(request: Request) {
   const c = await caller();
   if ('error' in c) return c.error;
@@ -55,6 +61,9 @@ export async function POST(request: Request) {
   // A gift voucher bought with this payment and already partly used: a full refund would pay back what was spent.
   if (voucherPartlyUsed(await voucherOfPayment(db, c.tenantId, String(p.id)))) return NextResponse.json({ success: false, error: VOUCHER_USED_HE }, { status: 409 });
 
+  // What the error column said before the claim writes over it (a "second_tx:..." double-payment mark, a "duplicate_deposit:..." flag):
+  // put back if Grow says no, never wiped (2026-12-15 audit; lib/grow/voidRefund.ts release() already did this).
+  const priorError = refundPriorError((p as { error?: unknown }).error);
   // Claim it first: only the request that moves the row from "paid, not being refunded" to "being refunded" may call Grow.
   const claimedAt = new Date().toISOString();
   const claim = await db.from('grow_payments').update({ error: REFUND_CLAIM, updated_at: claimedAt })
@@ -69,7 +78,7 @@ export async function POST(request: Request) {
   if (!r.ok) {
     console.error('[grow] refund refused for payment', p.id, r.error, r.errId ?? '');
     // Grow said no: release the claim so she can try again.
-    await db.from('grow_payments').update({ error: null, updated_at: new Date().toISOString() }).eq('id', p.id).eq('tenant_id', c.tenantId).eq('error', REFUND_CLAIM);
+    await db.from('grow_payments').update({ error: priorError, updated_at: new Date().toISOString() }).eq('id', p.id).eq('tenant_id', c.tenantId).eq('error', REFUND_CLAIM);
     return NextResponse.json({ success: false, error: 'Grow לא אישרה את ההחזר. אפשר לנסות שוב, או לבצע אותו בלוח הבקרה של Grow.' }, { status: 502 });
   }
 

@@ -69,6 +69,11 @@ export type GrowRepo = {
    * or the till's own onPaid write got there first): that IS success. 'missing': the table is not there yet.
    */
   insertLoyaltyRedemption?(row: LoyaltyRedemptionRow): Promise<'inserted' | 'already' | 'missing'>;
+  /**
+   * The client credit and booking deposit the till took off this link (grow_payments.till_adjustments, pending SQL
+   * money-server-2026-12-15.sql), or null: none, or the column is not there yet. Read on its own, like loyaltyIntentOf.
+   */
+  tillAdjustmentsOf?(paymentId: string): Promise<unknown>;
 };
 
 export type LoyaltyRedemptionRow = { tenant_id: string; client_id: string; receipt_id: string; reward: string; every: number; stamps_used: number };
@@ -101,12 +106,24 @@ export type ChargeInput = {
   loyalty?: LoyaltyIntent | null;
   /** Which page opened this payment (lib/grow/paymentOrigin.ts). Stored in grow_payments.origin; dropped by the repo until that column exists. */
   origin?: PaymentOrigin;
+  /**
+   * Client credit and the booking deposit taken off this link at the till, validated by the charge route (lib/grow/tillAdjustments.ts).
+   * Stored in grow_payments.till_adjustments and consumed by the server when the link is paid (Deps.onReceipt). Dropped by the repo
+   * until that column exists: then the till's browser stays the only one that marks them used, exactly as before.
+   */
+  tillAdjustments?: Record<string, unknown> | null;
 };
 
 type Deps = {
   repo: GrowRepo; creds: Creds; fetchImpl?: typeof fetch; appUrl: string; newToken: () => string; now?: () => Date;
   /** Runs once, right after a payment flips to paid (a booking deposit confirms its booking here). A failure is logged and never undoes the payment. */
   afterPaid?: (p: GrowPayment, raw?: Record<string, unknown>) => Promise<void>;
+  /**
+   * Runs right after a paid payment's receipt is written and BEFORE receipt_id goes on the payment (the till's onPaid fires only once it
+   * sees receipt_id): the client credit and deposit the link carried are marked used for that receipt here, once (keyed by the receipt),
+   * so the browser's later write for the same receipt finds them used. Never fails the receipt; a failure is alerted.
+   */
+  onReceipt?: (p: GrowPayment, receiptId: string) => Promise<void>;
 };
 
 export type ChargeResult =
@@ -137,6 +154,7 @@ export async function createCharge(i: ChargeInput, d: Deps): Promise<ChargeResul
     // The reward is consumed by the server when this payment is paid (createReceiptFor), not by her browser. Only for the payment's own
     // client: an intent naming anyone else is never stored.
     ...(i.loyalty && i.clientId && i.loyalty.client_id === i.clientId ? { loyalty_redemption: i.loyalty } : {}),
+    ...(i.tillAdjustments ? { till_adjustments: i.tillAdjustments } : {}),
   });
 
   const base = d.appUrl.replace(/\/+$/, '');
@@ -241,6 +259,12 @@ async function createReceiptFor(p: GrowPayment, n: Notification, d: Deps): Promi
     // The ledger row BEFORE receipt_id goes on the payment: the till's onPaid fires only once it sees receipt_id, so its own write of the
     // same redemption then always meets the unique index (receipt_id) and is the same reward, once.
     if (loyalty) await recordRedemption(p, r.id, loyalty, d);
+    if (d.onReceipt) {
+      try { await d.onReceipt(p, r.id); } catch (e) {
+        console.error('[grow] till adjustments after the receipt failed for payment', p.id, (e as Error)?.message);
+        await moneyAlert('grow:till-adjust', 'a paid Grow link carried client credit / a deposit that could not be marked used: check the client card before giving it again', { paymentId: p.id, tenantId: p.tenant_id }, { key: String(p.id) });
+      }
+    }
     await d.repo.updatePayment(p.id, { receipt_id: r.id });
     // Grow's invoice callback can land BEFORE this one; it then stored the link on the payment only (there was no receipt yet), and Grow
     // does not send it again. Read it back now so the receipt shows Grow's document (2026-11-02 audit).
