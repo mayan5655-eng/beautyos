@@ -128,6 +128,10 @@ const ImportChooser = dynamic(() => import("./ImportChooser"), { ssr: false });
 const ImportFromSystem = dynamic(() => import("./ImportFromSystem"), { ssr: false });
 // Kalmea Academy: renders nothing unless NEXT_PUBLIC_ACADEMY is on and she can open a course (app/AcademyNavEntry.jsx).
 const AcademyNavEntry = dynamic(() => import("./AcademyNavEntry"), { ssr: false });
+// "512 פרוטוקולים", the protocol book (lib/protocolBook.ts): all of it for a paying business, 12 sample protocols in the free month.
+const ProtocolBook512 = dynamic(() => import("./ProtocolBook512"), { ssr: false });
+const BookCountdownCard = dynamic(() => import("./BookCountdownCard"), { ssr: false });
+const BOOK_ICON = (<svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" style={{fill:"none",stroke:"currentColor",strokeWidth:1.6,strokeLinecap:"round",strokeLinejoin:"round"}}><path d="M4 5.5c2.6-1.2 5.3-1.2 8 .6 2.7-1.8 5.4-1.8 8-.6v13c-2.6-1.2-5.3-1.2-8 .6-2.7-1.8-5.4-1.8-8-.6z"/><path d="M12 6.1v13"/></svg>);
 const ACADEMY_ON = academyEnabled();
 const WaitlistOfferSetting = dynamic(() => import("./WaitlistOfferSetting"), { ssr: false });
 const WaAutoMessagesSetting = dynamic(() => import("./WaAutoMessagesSetting"), { ssr: false });
@@ -1289,6 +1293,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   const [showMobileSidebar, setShowMobileSidebar] = useState(false);
   // Bottom-bar "עוד" sheet: holds the tabs that do not fit in the bar itself.
   const [showMoreSheet,     setShowMoreSheet]     = useState(false);
+  const [showBook,          setShowBook]          = useState(false); // "512 פרוטוקולים" (app/ProtocolBook512.jsx)
   // Viewport width, for the things CSS cannot reach - currently the floral
   // opacity, which is an SVG prop rather than a style.
   //
@@ -8710,8 +8715,8 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
       />
       )}
 
-      {/* -- "תקועה?" -- on every screen, above everything ------------------ */}
-      {!showHelp && (
+      {/* -- "תקועה?" -- on every screen, above everything (not over the protocol book: it covered the numbers) -- */}
+      {!showHelp && !showBook && (
         <button
           type="button"
           onClick={() => { setShowHelp(true); setHelpState("idle"); }}
@@ -9340,6 +9345,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <span style={{flex:1}}>{tr("הגדרות")}</span>
  </button>
  {ACADEMY_ON&&!tillOnly&&<AcademyNavEntry variant="nav" onOpen={()=>{setShowMobileSidebar(false);router.push("/dashboard/academy");}}/>}
+ {!tillOnly&&<button className="nav-item" data-testid="book-nav" onClick={()=>{setShowMobileSidebar(false);setShowBook(true);}}><span className="nav-ico">{BOOK_ICON}</span><span style={{flex:1}}>{tr("512 פרוטוקולים")}</span></button>}
           {/* The two header icons that do not fit on a phone. Inline display
               none + .mobile-only{display:flex!important} is this file's
               established pattern - the inline value has to be the DESKTOP one,
@@ -9457,6 +9463,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
  )}
  <TrialNudge plan={planInfo} tenantId={settings.tenant_id} counts={{appointments:clientAppts.filter(a=>a.confirmation_status!=="cancelled").length,clients:clients.length}} suppress={tourStep!==null&&tourStep!==undefined} quietKeys={fbShowing||tillOnly?["day1","day10"]:null} onCopyLink={()=>copyPublicLink("book")} onOpenCashier={()=>setActiveTab("cashier")} onContact={()=>setShowHelp(true)} pc={pc} pcDeep={pcDeep} pcTint={pcTint} pcGrad={pcGrad}/>
+ <BookCountdownCard plan={planInfo} tenantId={settings.tenant_id} suppress={tillOnly||(tourStep!==null&&tourStep!==undefined)} onOpenBook={()=>setShowBook(true)} onContact={()=>setShowHelp(true)} pc={pc} pcDeep={pcDeep} pcTint={pcTint} pcGrad={pcGrad}/>
  <FeedbackBanner plan={planInfo} tenantId={settings.tenant_id} isDemo={isDemoTenantId(settings?.tenant_id)} counts={{appointments:clientAppts.filter(a=>a.confirmation_status!=="cancelled").length,clients:clients.length}} suppress={(tourStep!==null&&tourStep!==undefined)||activeTab!=="dashboard"||showSettings||showModal||showMoreSheet}/>
           {/* Persistent, not per-screen, same placement logic as TrialBanner
               above it: a demo session (lib/demoTenants.ts) is never her own
@@ -13016,11 +13023,20 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <span style={{fontSize:"var(--t-sm)",fontWeight:600}}>{tr("חיפוש")}</span>
  </button>
               {ACADEMY_ON&&!tillOnly&&<AcademyNavEntry variant="more" onOpen={()=>{setShowMoreSheet(false);router.push("/dashboard/academy");}}/>}
+              {!tillOnly&&<button data-testid="book-more" onClick={()=>{setShowMoreSheet(false);setShowBook(true);}}
+        style={{display:"flex",flexDirection:"column",alignItems:"center",justifyContent:"center",gap:7,
+                padding:"14px 6px",borderRadius:"var(--r-md)",cursor:"pointer",fontFamily:"inherit",
+                border:"1px solid var(--line)",background:"var(--surface-2)",color:"var(--ink-2)"}}>
+                {BOOK_ICON}
+ <span style={{fontSize:"var(--t-sm)",fontWeight:600}}>{tr("512 פרוטוקולים")}</span>
+ </button>}
               {ownerEntry}
  </div>
  </div>
  </div>
       )}
+
+      {showBook&&<ProtocolBook512 full={planInfo.status==="active"} onClose={()=>setShowBook(false)} onContact={()=>{setShowBook(false);setShowHelp(true);}} pc={pc} pcDeep={pcDeep} pcTint={pcTint} pcGrad={pcGrad}/>}
 
       {/* PROTOCOL MODAL */}
       {showProtocolModal&&(

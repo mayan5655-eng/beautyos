@@ -1,0 +1,281 @@
+"use client";
+// app/ProtocolBook512.jsx
+//
+// "512 פרוטוקולים", the protocol book inside the app (lib/protocolBook.ts). A full-screen layer over the dashboard:
+//   * the list: every chapter and every protocol title, with a search. During the free month 12 sample protocols open and the
+//     rest show a lock, with one line and a button to continue with Kalmea. A paying business opens all of them.
+//   * one protocol: fetched from /api/protocol-book/<id>, which checks the plan on the server, so `full` here only decides
+//     what the list looks like. A refused fetch shows the same lock line.
+// Content is in Hebrew and English (the book has no Arabic edition yet): English for an English app, Hebrew otherwise, and a
+// switch between the two. The screen's own words are in he/ar/en through tr().
+import { useEffect, useMemo, useState } from "react";
+import INDEX from "@/lib/protocolBook/index.json";
+import { SAMPLE_IDS, BOOK_COUNT, bookHtml, editionFor } from "@/lib/protocolBook";
+import { continueUrl } from "./bookContinue";
+import { tr, getActiveLang } from "@/lib/i18n/tr";
+
+const SAMPLE = new Set(SAMPLE_IDS);
+
+const lockIcon = (
+  <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" style={{ fill: "none", stroke: "currentColor", strokeWidth: 1.7, strokeLinecap: "round", strokeLinejoin: "round", flexShrink: 0 }}>
+    <rect x="5" y="10.5" width="14" height="9.5" rx="2.2" /><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5" />
+  </svg>
+);
+function ContinueBox({ pcDeep, pcTint, pcGrad, pc, onContact, compact }) {
+  const url = continueUrl();
+  return (
+    <div data-testid="book-continue" style={{ background: pcTint, border: `1px solid ${pc}55`, borderRadius: "var(--r-lg)", padding: compact ? "12px 14px" : "14px 16px", display: "flex", alignItems: "center", gap: 12, flexWrap: "wrap" }}>
+      <p style={{ flex: 1, minWidth: 180, fontSize: "var(--t-sm)", color: pcDeep, fontWeight: 600, lineHeight: 1.6, margin: 0 }}>
+        {tr("{0} פרוטוקולים נפתחים כשממשיכים עם Kalmea", [BOOK_COUNT])}
+      </p>
+      {url ? (
+        <a href={url} target="_blank" rel="noopener noreferrer" className="primary-btn" data-testid="book-continue-btn"
+          style={{ background: pcGrad, color: "var(--pc-contrast)", fontSize: "var(--t-sm)", fontWeight: 600, padding: "10px 16px", minHeight: 44, display: "inline-flex", alignItems: "center", borderRadius: "var(--r-sm)", textDecoration: "none", whiteSpace: "nowrap" }}>
+          {tr("להמשיך עם Kalmea")}
+        </a>
+      ) : (
+        <button type="button" onClick={onContact} className="primary-btn" data-testid="book-continue-btn"
+          style={{ background: pcGrad, color: "var(--pc-contrast)", fontSize: "var(--t-sm)", fontWeight: 600, padding: "10px 16px", minHeight: 44, borderRadius: "var(--r-sm)", border: "none", whiteSpace: "nowrap", cursor: "pointer", fontFamily: "inherit" }}>
+          {tr("להמשיך עם Kalmea")}
+        </button>
+      )}
+    </div>
+  );
+}
+
+const H = ({ children }) => (
+  <h3 className="serif" style={{ fontSize: "var(--t-lg)", fontWeight: 600, color: "var(--ink)", margin: "22px 0 8px" }}>{children}</h3>
+);
+const Why = ({ html }) => (html ? <p className="pb-why" style={{ fontSize: "var(--t-sm)", color: "var(--ink-2)", lineHeight: 1.7, background: "var(--surface-2)", borderRadius: "var(--r-sm)", padding: "8px 12px", margin: "8px 0 0" }} dangerouslySetInnerHTML={{ __html: html }} /> : null);
+const P = ({ html, style }) => <p style={{ fontSize: "var(--t-md)", color: "var(--ink)", lineHeight: 1.75, margin: "0 0 6px", ...style }} dangerouslySetInnerHTML={{ __html: html }} />;
+const List = ({ items, h }) => (Array.isArray(items) && items.length ? (
+  <ul style={{ margin: 0, paddingInlineStart: 20, display: "flex", flexDirection: "column", gap: 5 }}>
+    {items.map((x, i) => <li key={i} style={{ fontSize: "var(--t-md)", color: "var(--ink)", lineHeight: 1.7 }} dangerouslySetInnerHTML={{ __html: h(x) }} />)}
+  </ul>
+) : null);
+const Pairs = ({ rows, h }) => (Array.isArray(rows) && rows.length ? (
+  <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(220px,1fr))", gap: 8 }}>
+    {rows.map((r, i) => (
+      <div key={i} style={{ background: "var(--surface-2)", border: "1px solid var(--line)", borderRadius: "var(--r-sm)", padding: "9px 12px" }}>
+        <p style={{ fontSize: "var(--t-sm)", fontWeight: 700, color: "var(--ink)", margin: "0 0 3px" }} dangerouslySetInnerHTML={{ __html: h(r[0]) }} />
+        <p style={{ fontSize: "var(--t-sm)", color: "var(--ink-2)", lineHeight: 1.65, margin: 0 }} dangerouslySetInnerHTML={{ __html: h(r[1]) }} />
+      </div>
+    ))}
+  </div>
+) : null);
+
+// Headings inside a protocol, for the English edition (lib/protocolBook.ts editionFor).
+const EDITION_EN = {
+  "מחמיר": "Stricter",
+  "רגיל": "Standard",
+  "פחות מחמיר": "Less strict",
+  "פרוטוקול": "Protocol",
+  "מה זה ולמה זה עובד": "What it is and why it works",
+  "למי זה מתאים": "Who it suits",
+  "מתי לא לטפל (התוויות נגד)": "When not to treat (contraindications)",
+  "מטפלים, אבל בהתאמה": "Treat, but adapted",
+  "התאמה: מחמיר או פחות מחמיר": "Adjusting: stricter or less strict",
+  "הכנה לפני הטיפול": "Before the treatment",
+  "ציוד": "Equipment",
+  "שלבי הטיפול": "Treatment steps",
+  "בדיקה:": "Check:",
+  "עוצרים אם:": "Stop if:",
+  "הנחיות ללקוחה אחרי הטיפול": "Aftercare for the client",
+  "מתי לפנות לרופא": "When to refer to a doctor",
+  "סדרה והתקדמות": "Series and progress",
+  "טעויות נפוצות": "Common mistakes",
+  "מה אומרים ללקוחה": "What to say to the client",
+  "טיפ מקצועי": "Professional tip",
+  "מילון המונחים": "Glossary",
+  "עוצמות וזמנים מדויקים תמיד לפי היצרן וההסמכה שלך.": "Exact settings and times always follow the manufacturer and your training."
+};
+
+function ProtocolView({ data, ed }) {
+  const forms = data.forms || {};
+  const h = (s) => bookHtml(s, (id) => (forms[id] && (forms[id][ed] || forms[id].he)) || id);
+  const p = data.protocol;
+  // The labels inside a protocol follow the BOOK's language, not the app's: an English page gets English headings, a Hebrew page
+  // Hebrew ones (an Arabic app reads the Hebrew edition, so its headings match the text under them).
+  const L = (he) => (ed === "en" && EDITION_EN[he]) || he;
+  const cols = [["s", L("מחמיר")], ["m", L("רגיל")], ["r", L("פחות מחמיר")]];
+  return (
+    <article dir={ed === "en" ? "ltr" : "rtl"} lang={ed} data-testid="book-protocol" style={{ textAlign: "start" }}>
+      <p style={{ fontSize: "var(--t-sm)", color: "var(--ink-3)", margin: "0 0 4px" }}>{L("פרוטוקול")} {p.number}</p>
+      <h2 className="serif" style={{ fontSize: "var(--t-2xl)", fontWeight: 600, color: "var(--ink)", lineHeight: 1.3, margin: "0 0 8px" }}>{p.title}</h2>
+      {p.subtitle && <P html={h(p.subtitle)} style={{ color: "var(--ink-2)" }} />}
+      {Array.isArray(p.glance) && p.glance.length > 0 && (
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(130px,1fr))", gap: 6, margin: "12px 0" }}>
+          {p.glance.map((g, i) => (
+            <div key={i} style={{ background: "var(--surface-2)", borderRadius: "var(--r-sm)", padding: "7px 10px" }}>
+              <p style={{ fontSize: "var(--t-xs)", color: "var(--ink-3)", margin: 0 }}>{g[0]}</p>
+              <p style={{ fontSize: "var(--t-sm)", color: "var(--ink)", fontWeight: 600, margin: 0 }} dangerouslySetInnerHTML={{ __html: h(g[1]) }} />
+            </div>
+          ))}
+        </div>
+      )}
+      {p.what && (<><H>{L("מה זה ולמה זה עובד")}</H><P html={h(p.what.text)} /><Why html={p.what.why && h(p.what.why)} /></>)}
+      {p.suits?.length > 0 && (<><H>{L("למי זה מתאים")}</H><List items={p.suits} h={h} /></>)}
+      {p.contra && (<><H>{L("מתי לא לטפל (התוויות נגד)")}</H><List items={p.contra.items} h={h} /><Why html={p.contra.why && h(p.contra.why)} />
+        {p.contra.adapt?.length > 0 && (<><p style={{ fontSize: "var(--t-sm)", fontWeight: 700, color: "var(--ink)", margin: "10px 0 4px" }}>{L("מטפלים, אבל בהתאמה")}</p><List items={p.contra.adapt} h={h} /></>)}</>)}
+      {p.adjust && (
+        <>
+          <H>{L("התאמה: מחמיר או פחות מחמיר")}</H>
+          {p.adjust.intro && <P html={h(p.adjust.intro)} />}
+          {p.adjust.who && cols.map(([k, label]) => p.adjust.who[k] ? <p key={k} style={{ fontSize: "var(--t-sm)", color: "var(--ink)", lineHeight: 1.65, margin: "0 0 4px" }}><b>{label}:</b> <span dangerouslySetInnerHTML={{ __html: h(p.adjust.who[k]) }} /></p> : null)}
+          {Array.isArray(p.adjust.rows) && p.adjust.rows.length > 0 && (
+            <div style={{ overflowX: "auto", margin: "8px 0" }}>
+              <table style={{ width: "100%", borderCollapse: "collapse", fontSize: "var(--t-sm)", minWidth: 420 }}>
+                <thead><tr>{["", ...cols.map((c) => c[1])].map((c, i) => <th key={i} style={{ textAlign: "start", padding: "6px 8px", background: "var(--surface-2)", color: "var(--ink)", borderBottom: "1px solid var(--line)" }}>{c}</th>)}</tr></thead>
+                <tbody>{p.adjust.rows.map((r, i) => <tr key={i}>{r.map((c, j) => <td key={j} style={{ padding: "6px 8px", borderBottom: "1px solid var(--line)", color: j ? "var(--ink-2)" : "var(--ink)", fontWeight: j ? 400 : 600, verticalAlign: "top", lineHeight: 1.55 }} dangerouslySetInnerHTML={{ __html: h(c) }} />)}</tr>)}</tbody>
+              </table>
+            </div>
+          )}
+          <Why html={p.adjust.why && h(p.adjust.why)} />
+        </>
+      )}
+      {p.prep && (<><H>{L("הכנה לפני הטיפול")}</H><Pairs rows={p.prep.cards} h={h} /><Why html={p.prep.why && h(p.prep.why)} /></>)}
+      {p.equipment?.length > 0 && (<><H>{L("ציוד")}</H><List items={p.equipment} h={h} /></>)}
+      {p.steps?.length > 0 && (
+        <>
+          <H>{L("שלבי הטיפול")}</H>
+          <ol style={{ margin: 0, padding: 0, listStyle: "none", display: "flex", flexDirection: "column", gap: 10 }}>
+            {p.steps.map((s, i) => (
+              <li key={i} style={{ border: "1px solid var(--line)", borderRadius: "var(--r-md)", padding: "10px 12px", background: "var(--surface)" }}>
+                <p style={{ fontSize: "var(--t-md)", fontWeight: 700, color: "var(--ink)", margin: "0 0 4px" }}>{i + 1}. <span dangerouslySetInnerHTML={{ __html: h(s.title) }} /></p>
+                <P html={h(s.text)} />
+                {s.check && <p style={{ fontSize: "var(--t-sm)", color: "var(--ink-2)", margin: "4px 0 0", lineHeight: 1.6 }}><b>{L("בדיקה:")}</b> <span dangerouslySetInnerHTML={{ __html: h(s.check) }} /></p>}
+                {s.stop && <p style={{ fontSize: "var(--t-sm)", color: "#9B3B33", margin: "4px 0 0", lineHeight: 1.6 }}><b>{L("עוצרים אם:")}</b> <span dangerouslySetInnerHTML={{ __html: h(s.stop) }} /></p>}
+                <Why html={s.why && h(s.why)} />
+              </li>
+            ))}
+          </ol>
+        </>
+      )}
+      {p.after && (<><H>{L("הנחיות ללקוחה אחרי הטיפול")}</H><List items={p.after.items} h={h} /><Why html={p.after.why && h(p.after.why)} /></>)}
+      {p.doctor && (<><H>{L("מתי לפנות לרופא")}</H><P html={h(p.doctor)} /></>)}
+      {p.series && (<><H>{L("סדרה והתקדמות")}</H><Pairs rows={p.series.cards} h={h} /><Why html={p.series.why && h(p.series.why)} /></>)}
+      {p.mistakes?.length > 0 && (<><H>{L("טעויות נפוצות")}</H><Pairs rows={p.mistakes} h={h} /></>)}
+      {p.say?.length > 0 && (<><H>{L("מה אומרים ללקוחה")}</H><Pairs rows={p.say} h={h} /></>)}
+      {p.tip && (<><H>{L("טיפ מקצועי")}</H><P html={h(p.tip)} /></>)}
+      {p.glossary?.length > 0 && (<><H>{L("מילון המונחים")}</H><Pairs rows={p.glossary} h={h} /></>)}
+      <p style={{ fontSize: "var(--t-xs)", color: "var(--ink-3)", margin: "20px 0 0", lineHeight: 1.6 }}>{L("עוצמות וזמנים מדויקים תמיד לפי היצרן וההסמכה שלך.")}</p>
+    </article>
+  );
+}
+
+export default function ProtocolBook512({ full, onClose, onContact, pc, pcDeep, pcTint, pcGrad }) {
+  const lang = getActiveLang();
+  const [ed, setEd] = useState(editionFor(lang));
+  const [q, setQ] = useState("");
+  const [openId, setOpenId] = useState(null);
+  const [state, setState] = useState({ status: "idle" }); // idle | loading | ok | locked | error
+  const [lockedTap, setLockedTap] = useState(null);
+
+  const title = (p) => (ed === "en" && p.en) || p.he;
+  const chTitle = (c) => (ed === "en" && c.en) || c.he;
+  const isOpen = (id) => full || SAMPLE.has(id);
+
+  const groups = useMemo(() => {
+    const needle = q.trim().toLowerCase();
+    return INDEX.chapters.map((c) => ({
+      c,
+      items: INDEX.protocols.filter((p) => p.ch === c.n && (!needle || `${p.n} ${p.he} ${p.en || ""}`.toLowerCase().includes(needle))),
+    })).filter((g) => g.items.length > 0);
+  }, [q]);
+  const samples = useMemo(() => SAMPLE_IDS.map((id) => INDEX.protocols.find((p) => p.id === id)).filter(Boolean), []);
+
+  useEffect(() => {
+    if (!openId) return;
+    let alive = true;
+    setState({ status: "loading" });
+    fetch(`/api/protocol-book/${encodeURIComponent(openId)}?ed=${ed}`, { cache: "no-store" })
+      .then(async (r) => {
+        if (!alive) return;
+        if (r.status === 403) return setState({ status: "locked" });
+        if (!r.ok) return setState({ status: "error" });
+        const j = await r.json();
+        if (alive) setState({ status: "ok", data: j });
+      })
+      .catch(() => alive && setState({ status: "error" }));
+    return () => { alive = false; };
+  }, [openId, ed]);
+
+  // Back closes the protocol first, then the book; the phone's back gesture does the same.
+  useEffect(() => {
+    const onKey = (e) => { if (e.key === "Escape") { if (openId) setOpenId(null); else onClose?.(); } };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [openId, onClose]);
+
+  const back = () => { if (openId) { setOpenId(null); setState({ status: "idle" }); } else onClose?.(); };
+  const boxProps = { pc, pcDeep, pcTint, pcGrad, onContact };
+
+  const row = (p, inSamples) => {
+    const open = isOpen(p.id);
+    return (
+      <li key={(inSamples ? "s-" : "") + p.id}>
+        <button type="button" data-testid={open ? "book-open-item" : "book-locked-item"} aria-label={open ? undefined : `${p.n} ${title(p)}, ${tr("נעול")}`}
+          onClick={() => (open ? setOpenId(p.id) : setLockedTap(p.id))}
+          style={{ width: "100%", display: "flex", alignItems: "center", gap: 10, minHeight: 46, padding: "8px 12px", background: open ? "var(--surface)" : "transparent", border: `1px solid ${open ? "var(--line)" : "transparent"}`, borderRadius: "var(--r-sm)", cursor: "pointer", fontFamily: "inherit", textAlign: "start", color: open ? "var(--ink)" : "var(--ink-3)" }}>
+          <span style={{ fontSize: "var(--t-xs)", minWidth: 34, color: "var(--ink-3)", fontVariantNumeric: "tabular-nums" }}>{p.n}</span>
+          <span dir={ed === "en" && p.en ? "ltr" : "rtl"} style={{ flex: 1, fontSize: "var(--t-sm)", fontWeight: open ? 600 : 500, lineHeight: 1.45 }}>{title(p)}</span>
+          {open ? (!full && <span style={{ fontSize: "var(--t-xs)", fontWeight: 700, color: pcDeep, background: pcTint, borderRadius: "var(--r-full)", padding: "2px 8px", whiteSpace: "nowrap" }}>{tr("פתוח")}</span>) : lockIcon}
+        </button>
+        {lockedTap === p.id && !inSamples && <div style={{ margin: "6px 0 8px" }}><ContinueBox {...boxProps} compact /></div>}
+      </li>
+    );
+  };
+
+  return (
+    <div role="dialog" aria-modal="true" aria-label={tr("{0} פרוטוקולים", [BOOK_COUNT])} data-testid="protocol-book"
+      style={{ position: "fixed", inset: 0, zIndex: 1500, background: "var(--bg, var(--surface))", overflowY: "auto", WebkitOverflowScrolling: "touch" }}>
+      <style>{`.pb-term{border-bottom:1px dotted currentColor}.pb-form{font-weight:600;color:${pcDeep}}`}</style>
+      <header style={{ position: "sticky", top: 0, zIndex: 2, background: "var(--surface)", borderBottom: "1px solid var(--line)", padding: "calc(8px + env(safe-area-inset-top, 0px)) 12px 8px", display: "flex", alignItems: "center", gap: 8 }}>
+        <button type="button" onClick={back} aria-label={openId ? tr("חזרה לרשימה") : tr("סגירה")} data-testid="book-back"
+          style={{ minWidth: 44, minHeight: 44, background: "none", border: "none", fontSize: 22, color: "var(--ink)", cursor: "pointer" }}>{openId ? "‹" : "✕"}</button>
+        <div style={{ flex: 1, minWidth: 0 }}>
+          <p className="serif" style={{ fontSize: "var(--t-lg)", fontWeight: 600, color: "var(--ink)", margin: 0 }}>{tr("{0} פרוטוקולים", [BOOK_COUNT])}</p>
+          <p style={{ fontSize: "var(--t-xs)", color: "var(--ink-3)", margin: 0 }}>{tr("מהאבחון ועד התוצאה")}</p>
+        </div>
+        <div role="group" aria-label={tr("שפת הספר")} style={{ display: "flex", border: "1px solid var(--line)", borderRadius: "var(--r-full)", overflow: "hidden" }}>
+          {[["he", "עברית"], ["en", "English"]].map(([k, label]) => (
+            <button key={k} type="button" onClick={() => setEd(k)} aria-pressed={ed === k} data-testid={`book-ed-${k}`}
+              style={{ minHeight: 36, padding: "0 10px", border: "none", background: ed === k ? pcTint : "transparent", color: ed === k ? pcDeep : "var(--ink-2)", fontWeight: ed === k ? 700 : 500, fontSize: "var(--t-xs)", cursor: "pointer", fontFamily: "inherit" }}>{label}</button>
+          ))}
+        </div>
+      </header>
+
+      <div style={{ maxWidth: 760, margin: "0 auto", padding: "14px 14px calc(40px + env(safe-area-inset-bottom, 0px))" }}>
+        {openId ? (
+          state.status === "ok" ? <ProtocolView data={state.data} ed={state.data.edition || ed} />
+            : state.status === "locked" ? <ContinueBox {...boxProps} />
+            : state.status === "error" ? <p style={{ color: "var(--ink-2)", fontSize: "var(--t-sm)" }}>{tr("לא הצלחנו לפתוח את הפרוטוקול. אפשר לנסות שוב בעוד רגע.")}</p>
+            : <p style={{ color: "var(--ink-3)", fontSize: "var(--t-sm)" }} aria-live="polite">{tr("פותחת את הפרוטוקול…")}</p>
+        ) : (
+          <>
+            {lang === "ar" && <p style={{ fontSize: "var(--t-xs)", color: "var(--ink-3)", margin: "0 0 10px", lineHeight: 1.6 }}>{tr("הספר זמין כרגע בעברית ובאנגלית.")}</p>}
+            {!full && (
+              <section style={{ marginBottom: 18 }}>
+                <p style={{ fontSize: "var(--t-sm)", color: "var(--ink-2)", lineHeight: 1.65, margin: "0 0 10px" }}>
+                  {tr("בחודש הראשון פתוחים לך {0} פרוטוקולים לטעימה, מכל תחום בספר.", [SAMPLE_IDS.length])}
+                </p>
+                <ContinueBox {...boxProps} />
+                <h3 className="serif" style={{ fontSize: "var(--t-lg)", fontWeight: 600, color: "var(--ink)", margin: "18px 0 8px" }}>{tr("פתוחים לך עכשיו")}</h3>
+                <ul style={{ listStyle: "none", margin: 0, padding: 0, display: "flex", flexDirection: "column", gap: 6 }}>{samples.map((p) => row(p, true))}</ul>
+              </section>
+            )}
+            <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder={tr("חיפוש פרוטוקול")} aria-label={tr("חיפוש פרוטוקול")} data-testid="book-search"
+              style={{ width: "100%", minHeight: 44, border: "1px solid var(--line-2)", borderRadius: "var(--r-sm)", padding: "0 12px", fontSize: 16, fontFamily: "inherit", background: "var(--surface)", color: "var(--ink)", marginBottom: 6 }} />
+            {groups.length === 0 && <p style={{ color: "var(--ink-3)", fontSize: "var(--t-sm)" }}>{tr("לא נמצא פרוטוקול בשם הזה.")}</p>}
+            {groups.map(({ c, items }) => (
+              <section key={c.n}>
+                <h3 className="serif" dir={ed === "en" && c.en ? "ltr" : "rtl"} style={{ fontSize: "var(--t-md)", fontWeight: 600, color: pcDeep, margin: "18px 0 6px" }}>{c.n}. {chTitle(c)}</h3>
+                <ul style={{ listStyle: "none", margin: 0, padding: 0, display: "flex", flexDirection: "column", gap: 4 }}>{items.map((p) => row(p, false))}</ul>
+              </section>
+            ))}
+          </>
+        )}
+      </div>
+    </div>
+  );
+}
