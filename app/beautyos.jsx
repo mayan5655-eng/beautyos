@@ -196,6 +196,7 @@ import { isTabVisible, visibleTabIds, settingsToggleTabs, SWITCHABLE_LABELS, ski
 import { VIEW_MODE_KEY, VIEW_MODES, VIEW_MODE_LABELS, viewModeOf, isTillOnly, viewAllowsTab, viewAllowsSettingsGroup, bottomNavIds, moreNavIds } from "@/lib/viewMode";
 import { HOME_ORDER } from "@/lib/homeOrder";
 import { bannerBlocked, withWant } from "@/lib/accountBanner";
+import { cancelSummary } from "@/lib/cancelSummary";
 import { reviewTimingOf, looksLikeGoogleLink, GOOGLE_LINK_HELP, GOOGLE_LINK_INVALID_HE } from "@/lib/reviewRequests";
 import { monthlyPageOn } from "@/lib/monthlyFull";
 import { giftVouchersVisible, giftVouchersSelling, voucherRedeemNote, voucherOverUsed, VOUCHER_OVER_USED_HE, receiptMethodLabel, paidByVoucher, splitVoucherCodes } from "@/lib/giftVouchers";
@@ -4097,6 +4098,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   // over WhatsApp. All candidate selection + sending happens server-side (see
   // app/api/slots/offer); the server also re-checks the toggle, so this is a
   // safe fire-and-forget. Real messages go out, hence the undo-window guard below.
+  // Returns the line to tell her (lib/cancelSummary.ts gathers it into the one message after a cancel), or null.
   const triggerGapFill = async (appt) => {
     try {
       const res = await fetch("/api/slots/offer", {
@@ -4110,8 +4112,9 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         }),
       });
       const data = await res.json().catch(() => ({}));
-      if (data.success && data.sent > 0) toast(tr("הצעה למילוי התור מוכנה ל-{0} לקוחות, אפשר לשלוח מהתור הממתין בלוח הבקרה", [data.sent]));
+      if (data.success && data.sent > 0) return { text: tr("הצעה למילוי התור מוכנה ל-{0} לקוחות, אפשר לשלוח מהתור הממתין בלוח הבקרה", [data.sent]), kind: "success" };
     } catch { /* non-fatal: the cancellation already succeeded */ }
+    return null;
   };
 
   // ── SOFT CANCEL ───────────────────────────────────────────────────────────
@@ -4262,54 +4265,57 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
           toast(tr("התור שוחזר"));
         };
         toast(tr("התור בוטל"), "success", { label: tr("החזרה"), onClick: restore });
+        // ONE summary after the undo window (owner decision 5, 2026-12-15; lib/cancelSummary.ts). Each step below runs exactly as
+        // before, after the undo window and never for a restored appointment, but returns its line instead of its own toast;
+        // she gets one message with all of them. The gap-fill question (auto mode off) is the home screen's one question, not a toast.
+        const cancelSteps = [];
         // She cancelled, so the client does not know yet (2026-10-23 pass, E1). After the same undo window, the
         // message telling her is prepared server-side: out from the central number when it is on, otherwise in
         // "הודעות מוכנות לשליחה". Only for a real client of hers with a phone; never for a personal block.
         const cancelClient = clients.find(c => String(c.id) === String(appt.client_id));
         if (appt.kind !== "personal" && (cancelClient?.phone || appt.client_phone)) {
-          setTimeout(async () => {
-            if (restored) return;
+          cancelSteps.push(async () => {
+            if (restored) return null;
             try {
               const r = await fetch("/api/cancel-notice", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ appointmentId: appt.id }) });
               const j = await r.json().catch(() => ({}));
-              if (!r.ok || !j.success) { if (r.status !== 403) toast(tr("לא הצלחנו להכין ללקוחה הודעה על הביטול. כדאי לכתוב לה בעצמך."), "error"); return; }
+              if (!r.ok || !j.success) { return r.status !== 403 ? { text: tr("לא הצלחנו להכין ללקוחה הודעה על הביטול. כדאי לכתוב לה בעצמך."), kind: "error" } : null; }
               if (j.queued) {
                 const q = await fetch("/api/messages?status=pending_manual", { cache: "no-store" }).then(x => x.json()).catch(() => null);
                 if (q?.success) setWhatsappPending(q.messages || []);
-                toast(tr("הודעה ל{0} על הביטול מחכה ב\"הודעות מוכנות לשליחה\"", [appt.name || "לקוחה"]), "info");
-              } else {
-                toast(tr("הודעה על הביטול יצאה ל{0} מהמספר המרכזי", [appt.name || "לקוחה"]));
+                return { text: tr("הודעה ל{0} על הביטול מחכה ב\"הודעות מוכנות לשליחה\"", [appt.name || "לקוחה"]), kind: "info" };
               }
-            } catch { toast(tr("לא הצלחנו להכין ללקוחה הודעה על הביטול. כדאי לכתוב לה בעצמך."), "error"); }
-          }, UNDO_SETTLE_MS + 100);
+              return { text: tr("הודעה על הביטול יצאה ל{0} מהמספר המרכזי", [appt.name || "לקוחה"]), kind: "success" };
+            } catch { return { text: tr("לא הצלחנו להכין ללקוחה הודעה על הביטול. כדאי לכתוב לה בעצמך."), kind: "error" }; }
+          });
         }
         // Smart waitlist: with her switch on (Settings > הודעות), the people waiting for this treatment whom the slot fits get one offer.
         // The server re-checks that the appointment is still cancelled, so the undo above always wins.
-        // Only when she turned it on, and the platform flag allows it (lib/waitlistFlag.js). What happened is shown in one line
+        // Only when she turned it on, and the platform flag allows it (lib/waitlistFlag.js). What happened is one line of the summary
         // (waitlistOfferToast): who it was offered to, or that it waits for the morning; nothing when nobody fits.
         if (waitlistOffersOn(settings) && appt.kind !== "personal") {
-          setTimeout(async () => {
-            if (restored) return;
+          cancelSteps.push(async () => {
+            if (restored) return null;
             try {
               const r = await fetch("/api/waitlist/offer", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ appointmentId: appt.id }) });
               const j = await r.json().catch(() => ({}));
               const line = r.ok && j?.success ? waitlistOfferToast(j) : null;
-              if (line) toast(line.text, line.kind);
-            } catch { /* the owner alert still tells her; the slot is free either way */ }
-          }, UNDO_SETTLE_MS);
+              return line ? { text: trv(line.text), kind: line.kind } : null;
+            } catch { return null; /* the owner alert still tells her; the slot is free either way */ }
+          });
         }
         // Fire gap-fill only AFTER the undo window closes, and only if it wasn't
         // undone — so a quick "ביטול" never lets a real WhatsApp offer go out for
         // an appointment the cosmetician restored. Gated by the settings toggle.
         if (settings.gap_fill_enabled === true) {
-          setTimeout(() => { if (!restored) triggerGapFill(appt); }, UNDO_SETTLE_MS);
+          cancelSteps.push(async () => (restored ? null : triggerGapFill(appt)));
         } else {
           // Auto mode is off: ask instead of acting. The question is written
           // after the same undo window, so a restored appointment never asks.
           // Only future slots are worth offering.
-          setTimeout(async () => {
-            if (restored) return;
-            if (settings?.automations?.quiet === true) return; // on a break: don't ask
+          cancelSteps.push(async () => {
+            if (restored) return null;
+            if (settings?.automations?.quiet === true) return null; // on a break: don't ask
             try {
               const startMs = new Date(`${appt.date}T00:00:00`).getTime() + (startMinute(appt) || 0) * 60000;
               if (isNaN(startMs) || startMs - Date.now() < 2 * 60 * 60 * 1000) return;
@@ -4325,10 +4331,19 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
                 }}),
               });
               const qData = await res.json().catch(() => ({}));
-              if (!qData.success) { console.error("[one-question] gap_fill insert FAILED:", qData.error || res.status); return; }
+              if (!qData.success) { console.error("[one-question] gap_fill insert FAILED:", qData.error || res.status); return null; }
               loadPendingQuestion();
             } catch (e) { console.error("[one-question] gap_fill insert THREW:", e?.message || String(e)); }
-          }, UNDO_SETTLE_MS);
+            return null;
+          });
+        }
+        if (cancelSteps.length) {
+          setTimeout(async () => {
+            if (restored) return;
+            const lines = await Promise.all(cancelSteps.map(step => step().catch(() => null)));
+            const summary = cancelSummary(lines);
+            if (summary) toast(summary.text, summary.kind);
+          }, UNDO_SETTLE_MS + 100);
         }
       },
     });

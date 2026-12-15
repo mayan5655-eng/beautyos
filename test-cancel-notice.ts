@@ -27,7 +27,7 @@ assert.equal((WA_TYPE_LABELS as Record<string, string>).cancel_notice, 'ביטו
 
 const dash = fs.readFileSync(new URL('./app/beautyos.jsx', import.meta.url), 'utf8');
 assert.ok(dash.includes('fetch("/api/cancel-notice"'), 'the calendar cancel prepares the message');
-assert.ok(/if \(restored\) return;\s*try \{\s*const r = await fetch\("\/api\/cancel-notice"/.test(dash), 'never for an undone cancel');
+assert.ok(/if \(restored\) return null;\s*try \{\s*const r = await fetch\("\/api\/cancel-notice"/.test(dash), 'never for an undone cancel');
 assert.ok(dash.includes('data-testid={cancelled?"history-cancelled":undefined}'), 'the card marks a cancelled visit');
 assert.ok(dash.includes('c.phone&&!cancelled&&a.date>=today&&<button'), 'no reminder button on a cancelled or past visit');
 assert.ok(dash.includes('countHe(appts.filter(a=>a.confirmation_status!=="cancelled").length,"תור אחד","תורים")'), 'the row counts live appointments');

@@ -5,6 +5,7 @@ import { readFileSync } from 'node:fs';
 import { screenFromSearch } from './lib/screenLink.ts';
 import { HOME_ORDER } from './lib/homeOrder.ts';
 import { pickBanner, bannerBlocked, withWant, BANNER_PRIORITY } from './lib/accountBanner.ts';
+import { cancelSummary } from './lib/cancelSummary.ts';
 
 const app = readFileSync('app/beautyos.jsx', 'utf8');
 let n = 0;
@@ -104,6 +105,31 @@ ok('4. the edit sheet shows one main action; the rest sit under "עוד פעול
   const sheetEnd = app.indexOf('</Sheet>', app.indexOf('<button onClick={handleSave}'));
   const underSave = app.slice(app.indexOf('<button onClick={handleSave}'), sheetEnd);
   assert.doesNotMatch(underSave, /handleStartTreatment|markNoShow/);
+});
+
+// ── 5. After a cancellation: one summary message ──
+ok('5. the steps after a cancel are gathered into one message', () => {
+  assert.equal(cancelSummary([]), null);
+  assert.equal(cancelSummary([null, undefined, { text: '  ' }]), null, 'nothing to say: no message at all');
+  assert.deepEqual(cancelSummary([{ text: 'הודעה על הביטול יצאה לדנה מהמספר המרכזי', kind: 'success' }]), { text: 'הודעה על הביטול יצאה לדנה מהמספר המרכזי.', kind: 'success' });
+  const s = cancelSummary([
+    { text: 'הודעה לדנה על הביטול מחכה ב"הודעות מוכנות לשליחה"', kind: 'info' },
+    null,
+    { text: 'הצענו את התור שהתפנה לשירה. הראשונה שתלחץ מקבלת אותו.', kind: 'success' },
+  ])!;
+  assert.equal(s.kind, 'info');
+  assert.equal(s.text, 'הודעה לדנה על הביטול מחכה ב"הודעות מוכנות לשליחה". הצענו את התור שהתפנה לשירה. הראשונה שתלחץ מקבלת אותו.');
+  assert.equal(cancelSummary([{ text: 'א', kind: 'success' }, { text: 'ב', kind: 'error' }])!.kind, 'error', 'a failure is never hidden by a success');
+});
+ok('5. handleDelete: the undo toast right away, then exactly one toast for every later step', () => {
+  const i = app.indexOf('  const handleDelete = (appt) => {');
+  const fn = app.slice(i, app.indexOf('  const handleSendConfirmation', i));
+  assert.equal((fn.match(/\btoast\(/g) || []).length, 3, 'undo toast, the restored toast, and the one summary');
+  assert.match(fn, /toast\("התור בוטל", "success", \{ label: "החזרה", onClick: restore \}\);/);
+  assert.match(fn, /const lines = await Promise\.all\(cancelSteps\.map\(step => step\(\)\.catch\(\(\) => null\)\)\);\s*const summary = cancelSummary\(lines\);\s*if \(summary\) toast\(summary\.text, summary\.kind\);/);
+  assert.equal((fn.match(/setTimeout\(/g) || []).length, 1, 'one timer after the undo window');
+  const gf = app.slice(app.indexOf('  const triggerGapFill = async (appt) => {'), app.indexOf('// ── SOFT CANCEL'));
+  assert.doesNotMatch(gf, /\btoast\(/);
 });
 
 console.log(`test-owner-decisions-1215: ${n} passed`);
