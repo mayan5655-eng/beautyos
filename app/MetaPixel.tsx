@@ -13,7 +13,7 @@ import Script from 'next/script';
 import Link from 'next/link';
 import { metaPixelId, trackPageView, META_PIXEL_SCRIPT_SRC, readAdConsent, saveAdConsent, type AdConsent } from '@/lib/metaPixel';
 import { NO_TRACK_KEY } from './PublicAnalytics';
-import { siteTrFor } from '@/lib/i18n/siteTr';
+import { siteTrFor, sitePath } from '@/lib/i18n/siteTr';
 import { dirOf, type Lang } from '@/lib/i18n/core';
 
 // The owner's own browser, marked once with ?no-track=1 (app/PublicAnalytics.tsx), is not counted here either.
@@ -71,7 +71,7 @@ export default function MetaPixel({ lang = 'he' }: { lang?: Lang } = {}) {
     >
       <p style={{ margin: 0, flex: '1 1 220px' }}>
         {tr("נשמח למדוד אילו מודעות מביאות אלינו נרשמות (Meta Pixel, עוגייה אחת). לא נשלחים שם, טלפון או אימייל.")}{' '}
-        <Link href="/privacy" style={{ color: 'var(--k-green)', textDecoration: 'underline' }}>{tr("פרטים")}</Link>
+        <Link href={sitePath("/privacy", lang)} style={{ color: 'var(--k-green)', textDecoration: 'underline' }}>{tr("פרטים")}</Link>
       </p>
       <div style={{ display: 'flex', gap: 8 }}>
         <button type="button" onClick={() => choose('no')}

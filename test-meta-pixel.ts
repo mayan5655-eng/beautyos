@@ -94,7 +94,7 @@ ok('consent: nothing until "yes"; "no" and a reset are remembered', () => {
   store.set(AD_CONSENT_KEY, 'garbage'); assert.equal(readAdConsent(), null, 'anything else counts as not asked');
   const c = code('app/MetaPixel.tsx');
   assert.ok(/if \(consent !== 'yes'\) return;\s*trackPageView\(id\);/.test(c), 'PageView (and the script) only after "yes"');
-  assert.ok(c.includes('אישור') && c.includes('לא תודה') && c.includes('href="/privacy"'), 'the bar: accept, decline, details');
+  assert.ok(c.includes('אישור') && c.includes('לא תודה') && c.includes('href={sitePath("/privacy", lang)}'), 'the bar: accept, decline, details');
   assert.ok(fs.readFileSync('app/privacy/PrivacyDoc.tsx', 'utf8').includes('<AdConsentReset />'), 'privacy offers a way to withdraw');
 });
 

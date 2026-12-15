@@ -338,9 +338,9 @@ export default function SignupForm({ lang = 'he' }: { lang?: Lang }) {
               a question for her lawyer (marketing/out/OVERNIGHT-REPORT.md, item 9). */}
           <p style={{ ...footerStyle, marginTop: 14 }}>
             {tr("בהרשמה את מאשרת את")}{' '}
-            <a href="/terms" target="_blank" rel="noreferrer" className="signup-link" style={linkStyle}>{tr("תנאי השימוש")}</a>
+            <a href={sitePath("/terms", lang)} target="_blank" rel="noreferrer" className="signup-link" style={linkStyle}>{tr("תנאי השימוש")}</a>
             {' '}{tr("ואת")}{' '}
-            <a href="/privacy" target="_blank" rel="noreferrer" className="signup-link" style={linkStyle}>{tr("מדיניות הפרטיות")}</a>.
+            <a href={sitePath("/privacy", lang)} target="_blank" rel="noreferrer" className="signup-link" style={linkStyle}>{tr("מדיניות הפרטיות")}</a>.
           </p>
 
           <p style={footerStyle}>
