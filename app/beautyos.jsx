@@ -195,6 +195,7 @@ import { googleKitEnabled } from "@/lib/googleKit";
 import { isTabVisible, visibleTabIds, settingsToggleTabs, SWITCHABLE_LABELS, skinScanVisible, SKIN_SCAN_LABEL, voiceBookingVisible } from "@/lib/featureFlags";
 import { VIEW_MODE_KEY, VIEW_MODES, VIEW_MODE_LABELS, viewModeOf, isTillOnly, viewAllowsTab, viewAllowsSettingsGroup, bottomNavIds, moreNavIds } from "@/lib/viewMode";
 import { HOME_ORDER } from "@/lib/homeOrder";
+import { bannerBlocked, withWant } from "@/lib/accountBanner";
 import { reviewTimingOf, looksLikeGoogleLink, GOOGLE_LINK_HELP, GOOGLE_LINK_INVALID_HE } from "@/lib/reviewRequests";
 import { monthlyPageOn } from "@/lib/monthlyFull";
 import { giftVouchersVisible, giftVouchersSelling, voucherRedeemNote, voucherOverUsed, VOUCHER_OVER_USED_HE, receiptMethodLabel, paidByVoucher, splitVoucherCodes } from "@/lib/giftVouchers";
@@ -1185,6 +1186,10 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   // Settings is shown as seven groups; the old tab keys survive as section names and as the jump targets other
   // screens use (openSettings("branding")), mapped to a group by SETTINGS_TAB_GROUP.
   const [settingsGroup,     setSettingsGroup]      = useState("business");
+  // At most one account banner at a time (lib/accountBanner.ts, owner decision 3): each banner reports whether it has something
+  // to say, and only the most urgent one shows; the rest wait their turn.
+  const [bannerWants, setBannerWants] = useState({});
+  const reportBanner = useCallback((key, on) => setBannerWants(prev => withWant(prev, key, on)), []);
   const inG = (...gs) => gs.includes(settingsGroup);
   const SETTINGS_TAB_GROUP = { general: "business", payment: "business", branding: "page", hours: "booking", services: "booking", automations: "messages", import: "clients", faq: "messages" };
   // A block whose group is hidden in till-only (page, messages) shows in its fallback group there instead, so the regroup
@@ -9466,7 +9471,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
               property of the account, not of a screen, so it stays put and does
               not replay its entrance animation on every tab change. Renders
               nothing at all for an active tenant. */}
- <BillingNotices plan={planInfo} toast={toast} hideGentle={activeTab!=="dashboard"} pc={pc} pcDeep={pcDeep} pcTint={pcTint} pcGrad={pcGrad} pcShadow={pcShadow} isDemo={isDemoTenantId(settings?.tenant_id)} onOpenBilling={()=>{setSettingsGroup("account");openSettings();}}/>
+ <BillingNotices plan={planInfo} toast={toast} hideGentle={activeTab!=="dashboard"} pc={pc} pcDeep={pcDeep} pcTint={pcTint} pcGrad={pcGrad} pcShadow={pcShadow} isDemo={isDemoTenantId(settings?.tenant_id)} onOpenBilling={()=>{setSettingsGroup("account");openSettings();}} onWant={reportBanner} blockCard={bannerBlocked(bannerWants,"billing")} blockLine={bannerBlocked(bannerWants,"trialLine")}/>
  {((deferred.history==="loading"&&histSlow)||deferred.history==="error"||deferred.leads==="error")&&(
  <div role="status" data-testid="history-strip" style={{maxWidth:1180,margin:"0 auto 12px",display:"flex",alignItems:"center",gap:10,flexWrap:"wrap",background:"var(--surface-2)",border:"1px solid var(--line)",borderRadius:"var(--r-md)",padding:"8px 14px",fontSize:"var(--t-sm)",color:"var(--ink-2)"}}>
  {(deferred.history==="error"||deferred.leads==="error")
@@ -9474,9 +9479,9 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
    :<><Spinner inline label={tr("טוענת את ההיסטוריה המלאה")}/><span>{tr("חלק מהמספרים (ביקורים וסכומים של לקוחות) יתעדכנו בעוד רגע.")}</span></>}
  </div>
  )}
- <TrialNudge plan={planInfo} tenantId={settings.tenant_id} counts={{appointments:clientAppts.filter(a=>a.confirmation_status!=="cancelled").length,clients:clients.length}} suppress={tourStep!==null&&tourStep!==undefined} quietKeys={fbShowing||tillOnly?["day1","day10"]:null} onCopyLink={()=>copyPublicLink("book")} onOpenCashier={()=>setActiveTab("cashier")} onContact={()=>setShowHelp(true)} pc={pc} pcDeep={pcDeep} pcTint={pcTint} pcGrad={pcGrad}/>
- <BookCountdownCard plan={planInfo} tenantId={settings.tenant_id} suppress={tillOnly||(tourStep!==null&&tourStep!==undefined)} onOpenBook={()=>setShowBook(true)} onContact={()=>setShowHelp(true)} pc={pc} pcDeep={pcDeep} pcTint={pcTint} pcGrad={pcGrad}/>
- <FeedbackBanner plan={planInfo} tenantId={settings.tenant_id} isDemo={isDemoTenantId(settings?.tenant_id)} counts={{appointments:clientAppts.filter(a=>a.confirmation_status!=="cancelled").length,clients:clients.length}} suppress={(tourStep!==null&&tourStep!==undefined)||activeTab!=="dashboard"||showSettings||showModal||showMoreSheet}/>
+ <TrialNudge plan={planInfo} tenantId={settings.tenant_id} counts={{appointments:clientAppts.filter(a=>a.confirmation_status!=="cancelled").length,clients:clients.length}} suppress={tourStep!==null&&tourStep!==undefined} quietKeys={fbShowing||tillOnly?["day1","day10"]:null} onCopyLink={()=>copyPublicLink("book")} onOpenCashier={()=>setActiveTab("cashier")} onContact={()=>setShowHelp(true)} pc={pc} pcDeep={pcDeep} pcTint={pcTint} pcGrad={pcGrad} onWant={reportBanner} blocked={bannerBlocked(bannerWants,"trialNudge")}/>
+ <BookCountdownCard plan={planInfo} tenantId={settings.tenant_id} suppress={tillOnly||(tourStep!==null&&tourStep!==undefined)} onOpenBook={()=>setShowBook(true)} onContact={()=>setShowHelp(true)} pc={pc} pcDeep={pcDeep} pcTint={pcTint} pcGrad={pcGrad} onWant={reportBanner} blocked={bannerBlocked(bannerWants,"bookCountdown")}/>
+ <FeedbackBanner plan={planInfo} tenantId={settings.tenant_id} isDemo={isDemoTenantId(settings?.tenant_id)} counts={{appointments:clientAppts.filter(a=>a.confirmation_status!=="cancelled").length,clients:clients.length}} suppress={(tourStep!==null&&tourStep!==undefined)||activeTab!=="dashboard"||showSettings||showModal||showMoreSheet} onWant={reportBanner} blocked={bannerBlocked(bannerWants,"feedback","feedbackActive")}/>
           {/* Persistent, not per-screen, same placement logic as TrialBanner
               above it: a demo session (lib/demoTenants.ts) is never her own
               account, and every screen should keep saying so. */}

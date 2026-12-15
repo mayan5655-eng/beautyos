@@ -76,7 +76,10 @@ function Faces({ question, value, onPick }) {
   );
 }
 
-export default function FeedbackBanner({ plan, tenantId, counts, isDemo, suppress }) {
+// onWant / blocked: at most one account banner at a time (lib/accountBanner.ts, owner decision 3). The question waits (is not even
+// asked) while a more urgent banner is on screen; once she has started the form, nothing pulls it away from under her.
+export default function FeedbackBanner({ plan, tenantId, counts, isDemo, suppress: suppressOwn, onWant, blocked = false }) {
+  const suppress = suppressOwn || blocked;
   const eligible = feedbackEligible({ status: plan?.status, trialStartedAt: plan?.trialStartedAt, isDemo, appointments: counts?.appointments || 0, clients: counts?.clients || 0 });
   const storageKey = feedbackStorageKey(tenantId);
   const [phase, setPhase] = useState("hidden"); // hidden | ask | form | thanks
@@ -111,6 +114,10 @@ export default function FeedbackBanner({ plan, tenantId, counts, isDemo, suppres
     const timer = setTimeout(() => setPhase("hidden"), THANKS_MS);
     return () => clearTimeout(timer);
   }, [phase]);
+
+  const wantsAsk = phase === "ask" && !suppressOwn;
+  const active = phase === "form" || phase === "thanks";
+  useEffect(() => { onWant?.("feedback", wantsAsk); onWant?.("feedbackActive", active); }, [wantsAsk, active, onWant]);
 
   if (phase === "hidden" || (phase === "ask" && suppress)) return null;
 

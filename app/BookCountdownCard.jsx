@@ -8,14 +8,17 @@ import { bookCountdownDays, bookCountdownStorageKey } from "@/lib/protocolBook";
 import { continueUrl } from "./bookContinue";
 import { tr } from "@/lib/i18n/tr";
 
-export default function BookCountdownCard({ plan, tenantId, suppress, onOpenBook, onContact, pc, pcDeep, pcTint, pcGrad }) {
+// onWant / blocked: at most one account banner at a time (lib/accountBanner.ts, owner decision 3).
+export default function BookCountdownCard({ plan, tenantId, suppress, onOpenBook, onContact, pc, pcDeep, pcTint, pcGrad, onWant, blocked = false }) {
   const days = plan ? bookCountdownDays({ status: plan.status, trialEndsAt: plan.trialEndsAt }) : null;
   const key = bookCountdownStorageKey(tenantId);
   const [dismissed, setDismissed] = useState(true);
   useEffect(() => {
     try { setDismissed(window.localStorage.getItem(key) === "1"); } catch { setDismissed(false); }
   }, [key]);
-  if (!days || dismissed || suppress) return null;
+  const wants = !!days && !dismissed && !suppress;
+  useEffect(() => { onWant?.("bookCountdown", wants); }, [wants, onWant]);
+  if (!wants || blocked) return null;
 
   const close = () => {
     setDismissed(true);

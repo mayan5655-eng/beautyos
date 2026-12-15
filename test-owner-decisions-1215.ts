@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { screenFromSearch } from './lib/screenLink.ts';
 import { HOME_ORDER } from './lib/homeOrder.ts';
+import { pickBanner, bannerBlocked, withWant, BANNER_PRIORITY } from './lib/accountBanner.ts';
 
 const app = readFileSync('app/beautyos.jsx', 'utf8');
 let n = 0;
@@ -48,6 +49,44 @@ ok('2. the four money cards are sections of one card', () => {
   assert.equal(app.split('<MonthValueCard ').length - 1, 1);
   assert.match(app, /\.home-money:empty\{display:none\}/);
   for (const f of ['app/GoalsCard.jsx', 'app/MonthValueCard.jsx', 'app/MonthlyReportCard.jsx']) assert.match(readFileSync(f, 'utf8'), /embedded = false/);
+});
+
+// ── 3. At most one account banner ──
+ok('3. the most urgent banner wins; the others wait', () => {
+  assert.equal(pickBanner({}), null);
+  assert.equal(pickBanner(null), null);
+  assert.equal(pickBanner({ trialLine: true, feedback: true, bookCountdown: true, trialNudge: true, billing: true }), 'billing');
+  assert.equal(pickBanner({ trialLine: true, feedback: true, bookCountdown: true, trialNudge: true }), 'trialNudge');
+  assert.equal(pickBanner({ trialLine: true, feedback: true, bookCountdown: true }), 'bookCountdown');
+  assert.equal(pickBanner({ trialLine: true, feedback: true }), 'feedback');
+  assert.equal(pickBanner({ trialLine: true }), 'trialLine');
+  assert.equal(pickBanner({ billing: true, feedbackActive: true }), 'feedbackActive', 'a form she is filling is never pulled away');
+  const w = { billing: true, trialNudge: true, feedback: true, trialLine: true };
+  assert.equal(bannerBlocked(w, 'billing'), false);
+  for (const k of ['trialNudge', 'bookCountdown', 'trialLine'] as const) assert.equal(bannerBlocked(w, k), true, k);
+  assert.equal(bannerBlocked(w, 'feedback', 'feedbackActive'), true);
+  assert.equal(bannerBlocked({ feedback: true }, 'feedback', 'feedbackActive'), false);
+  assert.equal(bannerBlocked({}, 'trialLine'), false, 'nothing reported yet: nothing blocked');
+  const a = { billing: true };
+  assert.equal(withWant(a, 'billing', true), a, 'no change, same object');
+  assert.deepEqual(withWant(a, 'feedback', true), { billing: true, feedback: true });
+  assert.deepEqual([...BANNER_PRIORITY], ['feedbackActive', 'billing', 'trialNudge', 'bookCountdown', 'feedback', 'trialLine']);
+});
+ok('3. every account banner reports to the one slot and steps aside when blocked', () => {
+  for (const [tag, props] of [
+    ['BillingNotices', 'onWant={reportBanner} blockCard={bannerBlocked(bannerWants,"billing")} blockLine={bannerBlocked(bannerWants,"trialLine")}/>'],
+    ['TrialNudge', 'onWant={reportBanner} blocked={bannerBlocked(bannerWants,"trialNudge")}/>'],
+    ['BookCountdownCard', 'onWant={reportBanner} blocked={bannerBlocked(bannerWants,"bookCountdown")}/>'],
+    ['FeedbackBanner', 'onWant={reportBanner} blocked={bannerBlocked(bannerWants,"feedback","feedbackActive")}/>'],
+  ]) {
+    const m = app.match(new RegExp(`<${tag} [^\\n]*/>`));
+    assert.ok(m && m[0].endsWith(props), tag);
+  }
+  const src = (f: string) => readFileSync(f, 'utf8');
+  assert.match(src('app/TrialNudge.jsx'), /onWant\?\.\("trialNudge", wants\)[\s\S]*if \(!wants \|\| blocked\) return null;/);
+  assert.match(src('app/BookCountdownCard.jsx'), /onWant\?\.\("bookCountdown", wants\)[\s\S]*if \(!wants \|\| blocked\) return null;/);
+  assert.match(src('app/FeedbackBanner.jsx'), /const suppress = suppressOwn \|\| blocked;/);
+  assert.match(src('app/BillingNotices.jsx'), /onWant\?\.\('billing', wantsCard\); onWant\?\.\('trialLine', wantsLine\);/);
 });
 
 console.log(`test-owner-decisions-1215: ${n} passed`);
