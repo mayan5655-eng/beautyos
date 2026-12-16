@@ -61,7 +61,7 @@ ok('founder consent: add-ons only, no monthly charge, its own version', () => {
 ok('billing routes: a founder may save a card (for add-ons), with her own consent; no plan price and no yearly switch', () => {
   const card = read('app/api/billing/card/route.ts');
   assert.match(card, /const price = founder \? 0 :/);
-  assert.match(card, /consent_text: founder \? founderConsentTextHe\(\)/);
+  assert.match(card, /consent_text: withTerms\(founder \? founderConsentBody\(lang\)/);
   assert.match(card, /consent_version: founder \? FOUNDER_CONSENT_VERSION/);
   const st = read('app/api/billing/status/route.ts');
   assert.match(st, /if \(founder\) out\.plan\.price = 0;/);
@@ -74,9 +74,9 @@ ok('billing routes: a founder may save a card (for add-ons), with her own consen
 
 ok('billing card: the founder line, her consent, no price line, no cancel', () => {
   const b = read('app/BillingCard.jsx');
-  assert.match(b, /if \(founder\) line = FOUNDER_BILLING_HE;/);
+  assert.match(b, /if \(founder\) line = (trv\()?FOUNDER_BILLING_HE\)?;/);
   assert.match(b, /\{!founder && <p/);
-  assert.match(b, /founder \? founderConsentTextHe\(\) :/);
+  assert.match(b, /founder \? founderConsentBody\(consentLang\(getActiveLang\(\)\)\) :/);
   assert.match(b, /\{!isDemo && !founder && s\.owner !== false && sub/);
   assert.ok(!/if \(s\.founder\) \{/.test(b), 'no longer a dead end: the add-on packs below stay');
 });

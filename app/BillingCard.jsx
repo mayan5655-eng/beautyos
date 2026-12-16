@@ -12,14 +12,14 @@
 import { useCallback, useEffect, useState } from 'react';
 import { trialEndDateHe } from '@/lib/planCopy';
 import { subscriptionDoc } from '@/lib/kalmeaBusiness';
-import { billingConsentTextHe, billingAnnualConsentTextHe, billingMonthlyConsentTextHe, BILLING_TERMS_SENTENCE_HE } from '@/lib/billing/consent';
+import { billingConsentBody, billingAnnualConsentBody, billingMonthlyConsentBody, consentLang } from '@/lib/billing/consent';
 import { annualOfferHe } from '@/lib/planCopy';
 import { KALMEA_TERMS_HREF } from '@/lib/paymentTerms';
 import { priceHe } from '@/lib/pricing';
 import { isFinalRefusal, requestVerdict, requestStateHe, LOST_ANSWER_HE } from '@/lib/upgradesStore';
 import { purchaseIntent, settleIntent, requestStatus } from './UpgradesStore';
-import { tr, trv } from "@/lib/i18n/tr";
-import { FOUNDER_BILLING_HE, founderConsentTextHe } from "@/lib/founder";
+import { tr, trv, getActiveLang } from "@/lib/i18n/tr";
+import { FOUNDER_BILLING_HE, founderConsentBody } from "@/lib/founder";
 
 const money = (n) => `₪${Math.round(Number(n) * 100) / 100}`;
 const day = (iso) => (iso ? trialEndDateHe(new Date(iso)) : '');
@@ -74,7 +74,7 @@ export default function BillingCard({ pc, pcTint, toast, isDemo }) {
     setBusy(true);
     setCardErr('');
     try {
-      const r = await fetch('/api/billing/card', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ consent: consentOk === true }) });
+      const r = await fetch('/api/billing/card', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ consent: consentOk === true, lang: getActiveLang() }) });
       const j = await r.json().catch(() => null);
       if (!r.ok || !j?.success) { const m = j?.error || tr("לא הצלחנו לפתוח את דף הכרטיס"); setCardErr(m); toast?.(m, 'error'); return; }
       window.location.assign(j.url);
@@ -118,7 +118,7 @@ export default function BillingCard({ pc, pcTint, toast, isDemo }) {
     if (busy) return;
     setBusy(true);
     try {
-      const r = await fetch('/api/billing/period', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ period, consent: periodOk === true }) });
+      const r = await fetch('/api/billing/period', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ period, consent: periodOk === true, lang: getActiveLang() }) });
       const j = await r.json().catch(() => null);
       if (!r.ok || !j?.success) { toast?.(j?.error || tr("לא הצלחנו לשמור, נסי שוב"), 'error'); return; }
       toast?.(j.pendingPeriod ? tr("נשמר. המעבר ייכנס לתוקף בחידוש הבא") : tr("נשמר, המסלול נשאר כמו שהיה"));
@@ -182,7 +182,7 @@ export default function BillingCard({ pc, pcTint, toast, isDemo }) {
         {!isDemo && s.configured && status !== 'paused' && (
           <label data-testid="billing-consent" style={{ display: 'flex', gap: 10, alignItems: 'flex-start', cursor: 'pointer', marginBottom: 10, fontSize: 'var(--t-sm)', color: 'var(--ink-2)', lineHeight: 1.6 }}>
             <input type="checkbox" checked={consentOk} onChange={(e) => setConsentOk(e.target.checked)} style={{ accentColor: pc, width: 20, height: 20, marginTop: 2, flexShrink: 0 }} />
-            <span>{(founder ? founderConsentTextHe() : nextPeriod === 'annual' ? billingAnnualConsentTextHe(an.yearly, '') : billingConsentTextHe(s.plan.price)).replace(BILLING_TERMS_SENTENCE_HE, '')}{tr("קראתי ואני מסכימה ל")}<a href={KALMEA_TERMS_HREF} target="_blank" rel="noreferrer" style={{ color: 'inherit', fontWeight: 700, textDecoration: 'underline' }}>{tr("תנאי השימוש")}</a> {tr("של קלמיה.")}</span>
+            <span>{founder ? founderConsentBody(consentLang(getActiveLang())) : nextPeriod === 'annual' ? billingAnnualConsentBody(an.yearly, '', consentLang(getActiveLang())) : billingConsentBody(s.plan.price, consentLang(getActiveLang()))}{' '}{tr("קראתי ואני מסכימה ל")}<a href={KALMEA_TERMS_HREF} target="_blank" rel="noreferrer" style={{ color: 'inherit', fontWeight: 700, textDecoration: 'underline' }}>{tr("תנאי השימוש")}</a> {tr("של קלמיה.")}</span>
           </label>
         )}
         {!isDemo && s.configured && status !== 'paused' && sub?.status !== 'canceled' && (
@@ -229,7 +229,7 @@ export default function BillingCard({ pc, pcTint, toast, isDemo }) {
                   <div style={{ marginTop: 10, background: pcTint, borderRadius: 'var(--r-sm)', padding: '10px 12px' }}>
                     <label style={{ display: 'flex', gap: 10, alignItems: 'flex-start', cursor: 'pointer', fontSize: 'var(--t-sm)', color: 'var(--ink-2)', lineHeight: 1.6 }}>
                       <input type="checkbox" data-testid="billing-period-consent" checked={periodOk} onChange={(e) => setPeriodOk(e.target.checked)} style={{ accentColor: pc, width: 20, height: 20, marginTop: 2, flexShrink: 0 }} />
-                      <span>{(periodAsk === 'annual' ? billingAnnualConsentTextHe(an.yearly, day(sub.next_charge_at)) : billingMonthlyConsentTextHe(an.monthly, day(sub.next_charge_at))).replace(BILLING_TERMS_SENTENCE_HE, '')}{tr("קראתי ואני מסכימה ל")}<a href={KALMEA_TERMS_HREF} target="_blank" rel="noreferrer" style={{ color: 'inherit', fontWeight: 700, textDecoration: 'underline' }}>{tr("תנאי השימוש")}</a> {tr("של קלמיה.")}</span>
+                      <span>{periodAsk === 'annual' ? billingAnnualConsentBody(an.yearly, day(sub.next_charge_at), consentLang(getActiveLang())) : billingMonthlyConsentBody(an.monthly, day(sub.next_charge_at), consentLang(getActiveLang()))}{' '}{tr("קראתי ואני מסכימה ל")}<a href={KALMEA_TERMS_HREF} target="_blank" rel="noreferrer" style={{ color: 'inherit', fontWeight: 700, textDecoration: 'underline' }}>{tr("תנאי השימוש")}</a> {tr("של קלמיה.")}</span>
                     </label>
                     <div style={{ display: 'flex', gap: 8, marginTop: 10, flexWrap: 'wrap' }}>
                       <button type="button" data-testid="billing-period-confirm" style={{ ...ghost, background: pc, color: 'var(--pc-contrast)', border: 'none', opacity: periodOk ? 1 : 0.55 }} disabled={busy || !periodOk} onClick={() => choosePeriod(periodAsk)}>{periodAsk === 'annual' ? tr("כן, לעבור לשנתי") : tr("כן, לחזור לחודשי")}</button>

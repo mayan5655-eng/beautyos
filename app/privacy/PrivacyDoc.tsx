@@ -315,6 +315,18 @@ export default function PrivacyDoc({ lang = "he" }: { lang?: Lang }) {
           </Ar>
         </Section>
 
+        <Section l={lang} id="governing-language" heHeading="הנוסח הקובע" arHeading="النسخة المعتمدة" enHeading="Governing Language">
+          <He l={lang}>
+            מדיניות זו מתפרסמת בעברית, בערבית ובאנגלית. אם יש סתירה או אי-התאמה בין הנוסחים, הנוסח העברי הוא הקובע.
+          </He>
+          <En l={lang}>
+            This policy is published in Hebrew, Arabic and English. If the versions conflict or differ, the Hebrew version prevails.
+          </En>
+          <Ar l={lang}>
+            تُنشر هذه السياسة بالعبرية والعربية والإنجليزية. في حال وجود تعارض أو اختلاف بين النسخ، تكون النسخة العبرية هي المعتمدة.
+          </Ar>
+        </Section>
+
         <Section l={lang} heHeading="יצירת קשר" arHeading="التواصل" enHeading="Contact">
           <Any>
             <Email />
