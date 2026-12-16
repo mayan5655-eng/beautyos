@@ -191,8 +191,22 @@ function ProtocolView({ data, ed }) {
   );
 }
 
-export default function ProtocolBook512({ full, onClose, onContact, pc, pcDeep, pcTint, pcGrad }) {
+/** @param {{ full?: boolean, onClose?: () => void, onContact?: () => void, pc?: string, pcDeep?: string, pcTint?: string, pcGrad?: string, standalone?: boolean, extra?: import('react').ReactNode }} props */
+export default function ProtocolBook512({ full: planFull, onClose, onContact, pc, pcDeep, pcTint, pcGrad, standalone = false, extra = null }) {
   const lang = getActiveLang();
+  // `full` from the caller is her plan. Someone who also bought the book on its own (lib/bookSale.ts) opens everything: the server
+  // says so once (/api/protocol-book/access), and only ever widens what the plan already gives.
+  const [bought, setBought] = useState(false);
+  const full = !!planFull || bought;
+  useEffect(() => {
+    if (planFull) return;
+    let alive = true;
+    fetch("/api/protocol-book/access", { cache: "no-store" })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((j) => { if (alive && j?.access === "full") setBought(true); })
+      .catch(() => {});
+    return () => { alive = false; };
+  }, [planFull]);
   const [ed, setEd] = useState(editionFor(lang));
   const [q, setQ] = useState("");
   const [openId, setOpenId] = useState(null);
@@ -255,12 +269,14 @@ export default function ProtocolBook512({ full, onClose, onContact, pc, pcDeep, 
   };
 
   return (
-    <div role="dialog" aria-modal="true" aria-label={tr("{0} פרוטוקולים", [BOOK_COUNT])} data-testid="protocol-book"
-      style={{ position: "fixed", inset: 0, zIndex: 1500, background: "var(--bg, var(--surface))", overflowY: "auto", WebkitOverflowScrolling: "touch" }}>
+    <div role={standalone ? undefined : "dialog"} aria-modal={standalone ? undefined : "true"} aria-label={tr("{0} פרוטוקולים", [BOOK_COUNT])} data-testid="protocol-book"
+      style={standalone ? { minHeight: "100dvh", background: "var(--bg, var(--surface))" } : { position: "fixed", inset: 0, zIndex: 1500, background: "var(--bg, var(--surface))", overflowY: "auto", WebkitOverflowScrolling: "touch" }}>
       <style>{`.pb-term{border-bottom:1px dotted currentColor}.pb-form{font-weight:600;color:${pcDeep}}`}</style>
       <header style={{ position: "sticky", top: 0, zIndex: 2, background: "var(--surface)", borderBottom: "1px solid var(--line)", padding: "calc(8px + env(safe-area-inset-top, 0px)) 12px 8px", display: "flex", alignItems: "center", gap: 8 }}>
-        <button type="button" onClick={back} aria-label={openId ? tr("חזרה לרשימה") : tr("סגירה")} data-testid="book-back"
-          style={{ minWidth: 44, minHeight: 44, background: "none", border: "none", fontSize: 22, color: "var(--ink)", cursor: "pointer" }}>{openId ? "‹" : "✕"}</button>
+        {(openId || !standalone) ? (
+          <button type="button" onClick={back} aria-label={openId ? tr("חזרה לרשימה") : tr("סגירה")} data-testid="book-back"
+            style={{ minWidth: 44, minHeight: 44, background: "none", border: "none", fontSize: 22, color: "var(--ink)", cursor: "pointer" }}>{openId ? "‹" : "✕"}</button>
+        ) : <span style={{ width: 8 }} aria-hidden="true" />}
         <div style={{ flex: 1, minWidth: 0 }}>
           <p className="serif" style={{ fontSize: "var(--t-lg)", fontWeight: 600, color: "var(--ink)", margin: 0 }}>{tr("{0} פרוטוקולים", [BOOK_COUNT])}</p>
           <p style={{ fontSize: "var(--t-xs)", color: "var(--ink-3)", margin: 0 }}>{tr("מהאבחון ועד התוצאה")}</p>
@@ -295,6 +311,7 @@ export default function ProtocolBook512({ full, onClose, onContact, pc, pcDeep, 
                   : tr("בחודש הניסיון פתוחים לך {0} פרוטוקולים לדוגמה. כשממשיכים עם Kalmea נפתחים כל {1}.", [SAMPLE_IDS.length, BOOK_COUNT])}
               </p>
             </section>
+            {extra}
             {!full && (
               <section style={{ marginBottom: 18 }}>
                 <ContinueBox {...boxProps} />

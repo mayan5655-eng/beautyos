@@ -10,6 +10,7 @@
 
 import { planState, publicBookingClosedFor } from './planState.ts';
 import { isDemoTenantId } from './demoTenants.ts';
+import { isBookOnlyTenant } from './bookOnly.ts';
 
 type Reader = { from: (table: string) => any };
 
@@ -44,7 +45,9 @@ export async function tenantPublicClosed(admin: Reader, tenantId: string, now: D
       .eq('id', tenantId)
       .maybeSingle();
     if (error || !data) return false;
-    return publicBookingClosedFor(data, now);
+    if (publicBookingClosedFor(data, now)) return true;
+    // A "book only" business (lib/bookOnly.ts: made for someone who bought the protocol book on its own) has no booking page.
+    return await isBookOnlyTenant(admin as never, tenantId);
   } catch {
     return false;
   }

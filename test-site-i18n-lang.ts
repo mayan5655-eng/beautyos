@@ -19,7 +19,8 @@ for (const d of readdirSync(appDir, { withFileTypes: true })) {
 assert.ok(layout.includes('id="page-lang"') && layout.includes('suppressHydrationWarning'), 'the script runs, and React does not warn about the attribute');
 
 // The pattern exactly as the browser receives it.
-const re = new RegExp(`^\\/(?:(?:${pages.join('|')})\\/)?(ar|en)\\/?$`);
+const re = new RegExp(`^\\/(?:(?:${pages.join('|')})(?:\\/[a-z-]+)?\\/)?(ar|en)\\/?$`);
+assert.ok(layout.includes('(?:\\\\/[a-z-]+)?'), 'the layout allows the same one sub-page');
 const lang = (p: string) => p.match(re)?.[1] ?? null;
 assert.equal(lang('/ar'), 'ar');
 assert.equal(lang('/en/'), 'en');
@@ -28,6 +29,10 @@ assert.equal(lang('/terms/en'), 'en');
 assert.equal(lang('/accessibility/ar'), 'ar');
 assert.equal(lang('/'), null);
 assert.equal(lang('/terms'), null);
+assert.equal(lang('/protocols/ar'), 'ar');
+assert.equal(lang('/protocols/welcome/en'), 'en');
+assert.equal(lang('/protocols/read/ar'), 'ar');
+assert.equal(lang('/protocols/read'), null);
 assert.equal(lang('/book/ar'), null, 'a business page decides its own language');
 assert.equal(lang('/dashboard/en'), null);
 assert.equal(lang('/arabic'), null);

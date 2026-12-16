@@ -17,6 +17,7 @@
 // Nothing is stored or logged here (errors log a message only), and nothing is sent.
 import type { SupabaseClient } from '@supabase/supabase-js'
 import { isDemoTenantId } from './demoTenants.ts'
+import { bookOnlyTenantIds } from './bookOnly.ts'
 import { isPlaceholderSlug } from './autoSlug.ts'
 import { displayPhone } from './publicLanding.ts'
 import { planState } from './planState.ts'
@@ -78,7 +79,9 @@ export async function readSubscriberRows(db: Db, excludeTenantIds: string[], now
     console.error('[subscribers] tenants read failed:', tenantsRes.error?.message)
     return { ok: false }
   }
-  const tenants = (tenantsRes.data as unknown as TenantRow[]).filter((t) => !isDemoTenantId(t.id) && !exclude.has(t.id))
+  // A business made for someone who bought only the protocol book (lib/bookOnly.ts) is not a subscriber, a sign-up or a trial.
+  const bookOnly = await bookOnlyTenantIds(db)
+  const tenants = (tenantsRes.data as unknown as TenantRow[]).filter((t) => !isDemoTenantId(t.id) && !exclude.has(t.id) && !bookOnly.has(t.id))
   const ids = tenants.map((t) => t.id)
   if (ids.length === 0) return { ok: true, rows: [], notesAvailable: true, metricsAvailable: true }
 

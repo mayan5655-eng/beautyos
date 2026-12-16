@@ -1,17 +1,16 @@
 // app/api/protocol-book/[id]/route.ts
 //
 // One protocol of "512 פרוטוקולים", for the signed-in business, only when she may read it (lib/protocolBook.ts):
-// a paying business reads all of them, the free month reads the 12 sample protocols. The plan is read here, on the server,
-// from her own tenants row (business from the session, never from the URL): what the screen shows is only presentation.
+// a paying business reads all of them, the free month reads the 5 sample protocols, and someone who bought the book on its own
+// (lib/bookSale.ts) reads all of them. Decided here, on the server, from the session (../access.ts): what the screen shows is only
+// presentation.
 //   GET /api/protocol-book/03-01-classic-deep-cleansing?ed=he|en|ar
 //   200 { protocol, forms, edition }   403 { locked: true }   401 not signed in   404 no such protocol
 import { NextResponse } from 'next/server';
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
-import { createClient as createSessionClient } from '@/lib/supabase/server';
-import { createAdminClient } from '@/lib/adminGuard';
-import { resolveViewer } from '@/lib/academyData';
-import { bookAccess, protocolOpen, validProtocolId } from '@/lib/protocolBook';
+import { protocolOpen, validProtocolId } from '@/lib/protocolBook';
+import { bookAccessForSession } from '../access';
 import INDEX from '@/lib/protocolBook/index.json';
 
 export const dynamic = 'force-dynamic';
@@ -25,15 +24,9 @@ export async function GET(req: Request, ctx: Ctx) {
   const { id } = await ctx.params;
   if (!validProtocolId(id) || !IDS.has(id)) return NextResponse.json({ error: 'not found' }, { status: 404 });
 
-  const viewer = await resolveViewer((await createSessionClient()) as never);
-  if (!viewer) return NextResponse.json({ error: 'not signed in' }, { status: 401 });
-
-  let row = null;
-  try {
-    const r = await createAdminClient().from('tenants').select('plan_status, trial_started_at, trial_ends_at').eq('id', viewer.tenantId).maybeSingle();
-    row = r.error ? null : r.data;
-  } catch { row = null; }
-  if (!protocolOpen(id, bookAccess(row))) return NextResponse.json({ locked: true }, { status: 403, headers: NO_STORE });
+  const access = await bookAccessForSession();
+  if (access === null) return NextResponse.json({ error: 'not signed in' }, { status: 401 });
+  if (!protocolOpen(id, access)) return NextResponse.json({ locked: true }, { status: 403, headers: NO_STORE });
 
   const want = new URL(req.url).searchParams.get('ed');
   let edition: 'he' | 'en' | 'ar' = 'he';

@@ -2907,7 +2907,14 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
       // read failed" - that case returned above. Before this change the two
       // were the same branch, so a failed read could bounce an established user
       // into onboarding, and finishing it inserts a SECOND settings row.
-      if(st.data && st.data.length === 0) { leavingForOnboardingRef.current = true; router.replace("/onboarding"); return; }
+      if(st.data && st.data.length === 0) {
+        // An account made for someone who bought "512 פרוטוקולים" on its own (lib/bookOnly.ts) has no settings either: it goes to the
+        // book, never to the calendar or onboarding, until she chooses "try Kalmea" there. Asked only on this new-account path.
+        let bookOnlyPath = null;
+        try { const r = await fetch("/api/book-sale/mine", { cache: "no-store" }); const j = r.ok ? await r.json() : null; bookOnlyPath = j?.bookOnly ? (j.path || "/protocols/read") : null; } catch { bookOnlyPath = null; }
+        if (bookOnlyPath) { leavingForOnboardingRef.current = true; window.location.replace(bookOnlyPath); return; }
+        leavingForOnboardingRef.current = true; router.replace("/onboarding"); return;
+      }
       if(st.data && st.data.length > 0) {
         // The settings row for THIS user's tenant, or nothing.
         //

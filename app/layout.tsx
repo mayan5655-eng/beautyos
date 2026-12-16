@@ -272,7 +272,7 @@ export const viewport: Viewport = {
 };
 
 /** Kalmea pages that also exist at <page>/ar and <page>/en (the homepage is /ar and /en itself). */
-const LANG_PAGES = ["signup", "login", "terms", "privacy", "accessibility", "calculator"];
+const LANG_PAGES = ["signup", "login", "terms", "privacy", "accessibility", "calculator", "protocols"];
 
 export default function RootLayout({
   children,
@@ -310,12 +310,12 @@ export default function RootLayout({
             (sitePath: /ar, /en, /signup/ar, /terms/en, ...) get their language and direction here, while the page is still being
             parsed: before the first paint, before any bundle, so screen readers and search engines' renderers read the right
             language from the start (2026-12-16; before this, a hook set it only after hydration). Reading the request in the layout
-            instead would make every page dynamic. LANG_PAGES must list every Kalmea page that has an ar/en version
+            instead would make every page dynamic. One sub-page is allowed (/protocols/welcome/ar). LANG_PAGES must list every Kalmea page that has an ar/en version
             (test-site-i18n-lang.ts checks it against app/). Business pages set their language on their own. */}
         <script
           id="page-lang"
           dangerouslySetInnerHTML={{
-            __html: `(function(){var m=location.pathname.match(/^\\/(?:(?:${LANG_PAGES.join("|")})\\/)?(ar|en)\\/?$/);if(!m)return;var h=document.documentElement;h.lang=m[1];h.dir=m[1]==="en"?"ltr":"rtl"})();`,
+            __html: `(function(){var m=location.pathname.match(/^\\/(?:(?:${LANG_PAGES.join("|")})(?:\\/[a-z-]+)?\\/)?(ar|en)\\/?$/);if(!m)return;var h=document.documentElement;h.lang=m[1];h.dir=m[1]==="en"?"ltr":"rtl"})();`,
           }}
         />
         <AttributionCapture />

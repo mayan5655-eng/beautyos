@@ -14,6 +14,7 @@ const TILES = [
   { href: '/dashboard/owner/trials', title: 'ניסיונות', body: 'מי מסיימת את החודש החינם בקרוב, ומי זכאית למחיר 349.' },
   { href: '/dashboard/owner/activity', title: 'פעילות', body: 'מתי כל עסק יצר משהו לאחרונה בקלמיה.' },
   { href: '/dashboard/owner/feedback', title: 'משובים', body: 'מה העסקים ענו בבאנר המשוב: כוכבים, חמש השאלות וכתיבה חופשית.' },
+  { href: '/dashboard/owner/book', title: 'ספר הפרוטוקולים', body: 'מי קנתה את 512 הפרוטוקולים בנפרד, ופתיחה ידנית של הספר.' },
 ]
 
 export default async function OwnerHubPage() {

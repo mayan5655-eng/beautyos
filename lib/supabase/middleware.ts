@@ -28,6 +28,7 @@ const PUBLIC_PREFIXES = [
   '/accessibility', // /accessibility AND /accessibility/ar, /accessibility/en (app/accessibility)
   '/terms', // /terms AND /terms/ar, /terms/en (app/terms): Kalmea's terms in three languages, read before signing up
   '/privacy', // /privacy AND /privacy/ar, /privacy/en, the same
+  '/protocols', // "512 פרוטוקולים" sold on its own (app/protocols): the sale page and the welcome page after Grow have no session; /protocols/read sends to the login itself
   '/calculator', // the public money calculator AND /calculator/ar (app/calculator): two path segments, a lead magnet for beauticians with no account
   '/demo', // the public demo chooser AND /demo/cosmetics, /demo/nails (lib/demoTenants.ts) - two path segments, so the single-top-level-segment rule below does not already cover it
   '/api',

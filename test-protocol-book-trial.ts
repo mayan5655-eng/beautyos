@@ -76,10 +76,14 @@ ok('book text: <b>, [[term]], {{form:id}} only; anything else escaped', () => {
 
 ok('the API route reads the plan from the session business and checks access before reading any file', () => {
   const src = fs.readFileSync('app/api/protocol-book/[id]/route.ts', 'utf8');
-  assert.match(src, /resolveViewer/);
-  assert.match(src, /\.eq\('id', viewer\.tenantId\)/);
+  // The access decision lives in ../access.ts (plan of the session's business, OR a granted book purchase of the session's user).
+  const acc = fs.readFileSync('app/api/protocol-book/access.ts', 'utf8');
+  assert.match(acc, /get_user_tenant_id/);
+  assert.match(acc, /\.eq\('id', tenantId\)/);
+  assert.match(acc, /if \(bookAccess\(row\) === 'full'\) return 'full';/, 'the plan decides first, exactly as before');
+  assert.match(acc, /hasBookAccess\(userId,/, 'a purchase can only add access');
   assert.match(src, /IDS\.has\(id\)/);
-  const check = src.indexOf('protocolOpen(id, bookAccess(row))');
+  const check = src.indexOf('protocolOpen(id, access)');
   assert.ok(check > 0);
   assert.ok(src.indexOf('readFile(') > check, 'no file is read before the plan check');
   assert.match(src, /status: 403/);

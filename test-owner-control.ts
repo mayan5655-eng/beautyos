@@ -159,7 +159,10 @@ ok('only tenant-level columns are selected, and the only tables and functions to
   assert.deepEqual([...new Set(from)].sort(), ['product_feedback', 'tenants']);
   const rpc = [...code.matchAll(/\.rpc\('([^']+)'\)/g)].map((m) => m[1]).sort();
   assert.deepEqual([...new Set(rpc)], ['get_user_tenant_id', 'platform_tenant_metrics']);
-  const display = /signups\/(page\.tsx|CopyButton\.tsx)$/;
+  // The protocol-book screen (2026-12-16) shows what a BUYER of her own book typed (name, email, phone), so she can help that buyer:
+  // Kalmea's own customer, never a business's client. Exempt from the word rule like the signups screen; it reads book_purchases only
+  // through lib/bookSaleServer.ts, never through .from() here.
+  const display = /(signups\/(page\.tsx|CopyButton\.tsx)|book\/(page\.tsx|BookGrantForm\.tsx))$/;
   const wordCode = readers.filter((f) => !display.test(norm(f))).map((f) => strip(rd(f))).join('\n') + '\n' + strip(rd('lib/ownerControl.ts'));
   for (const word of ['clients', 'appointments', 'receipts', 'leads', 'messages', 'client_name', 'email', 'phone', 'select\\(\'\\*\'\\)', 'select\\("\\*"\\)']) {
     assert.doesNotMatch(wordCode, new RegExp(`\\b${word}\\b`), word);

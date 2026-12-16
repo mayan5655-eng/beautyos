@@ -74,6 +74,14 @@ export const RATE_POLICIES = {
     tenantMessage: (m: string) => `יש כרגע עומס בבקשות תשלום לעסק. אפשר לנסות שוב ${m}, או לשלם בעסק.`,
   },
 
+  // "512 פרוטוקולים" sold on its own (app/api/book-sale/start, /claim): each press opens a Grow page or tries a password link.
+  'book-sale': {
+    perIp: { limit: 8, windowMs: 10 * MINUTE },
+    perTenant: { limit: 1000, windowMs: 10 * MINUTE },
+    ipMessage: (m: string) => `נשלחו יותר מדי בקשות מהמכשיר הזה. אפשר לנסות שוב ${m}.`,
+    tenantMessage: (m: string) => `יש כרגע עומס. אפשר לנסות שוב ${m}.`,
+  },
+
   // Buying a gift voucher on her public page (app/api/vouchers/buy): each press opens a Grow payment page. A buyer retrying is fine.
   'voucher-buy': {
     perIp: { limit: 6, windowMs: 10 * MINUTE },
