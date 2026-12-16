@@ -9766,7 +9766,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                 carries an empty day fine on its own. */}
             {!fbShowing&&historyReady&&deferred.leads==="ok"&&clients.length===0&&appointments.length===0&&leads.length===0&&services.length===0&&(
               <div style={{order:HOME_ORDER.start}}><EmptyState icon="home" moment accent={pc} accentTint={pcTint}
-                title={<><span className="brand-rose-word">{tr("ברוכה הבאה")}</span>{displayName(settings.therapist_name)?", "+displayName(settings.therapist_name):""}</>}
+                title={<><span className="brand-rose-word">{tr("ברוכה הבאה")}</span>{displayName(settings.therapist_name)?(getActiveLang()==="ar"?"، ":", ")+displayName(settings.therapist_name):""}</>}
                 body={tr("המסך הזה יתמלא מעצמו ברגע שיהיה מה להראות. הדבר הראשון שכדאי לעשות הוא להוסיף את הטיפולים והמחירים. בלעדיהם אי אפשר לקבוע תור ועמוד ההזמנות שלך ריק.")}
                 actions={[
                   {label:tr("הטיפולים והמחירים שלי"),onClick:()=>openSettings("services")},
@@ -9776,7 +9776,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
             )}
             {!fbShowing&&historyReady&&deferred.leads==="ok"&&clients.length===0&&appointments.length===0&&leads.length===0&&services.length>0&&(
               <div style={{order:HOME_ORDER.start}}><EmptyState icon="home" moment accent={pc} accentTint={pcTint}
-                title={<><span className="brand-rose-word">{tr("ברוכה הבאה")}</span>{displayName(settings.therapist_name)?", "+displayName(settings.therapist_name):""}</>}
+                title={<><span className="brand-rose-word">{tr("ברוכה הבאה")}</span>{displayName(settings.therapist_name)?(getActiveLang()==="ar"?"، ":", ")+displayName(settings.therapist_name):""}</>}
                 body={tr("ההגדרות מוכנות. הדבר הראשון שכדאי לעשות עכשיו הוא להביא את הלקוחה הראשונה שלך: הוסיפי אותה ידנית, או שלחי לה את קישור ההזמנות שלך.")}
                 actions={[
                   {label:tr("לקוחה חדשה"),onClick:()=>{setEditingClient(null);setNewClient(emptyClient);setShowClientModal(true);}},

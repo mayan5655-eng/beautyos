@@ -24,7 +24,7 @@ export default function PublicFooterLinks({ style, lang: langIn }: { style?: CSS
   const tr = trFor(lang);
   return (
     <nav aria-label={tr("קישורים משפטיים ונגישות")} style={{ ...rowStyle, direction: dirOf(lang), ...style }}>
-      <a href="/accessibility" style={linkStyle}>{tr("הצהרת נגישות")}</a>
+      <a href={sitePath("/accessibility", lang)} style={linkStyle}>{tr("הצהרת נגישות")}</a>
       <a href={sitePath("/terms", lang)} style={linkStyle}>{tr("תנאי שימוש")}</a>
       <a href={sitePath("/privacy", lang)} style={linkStyle}>{tr("מדיניות פרטיות")}</a>
     </nav>

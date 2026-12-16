@@ -34,7 +34,7 @@ assert.ok(urls.length >= 4 && urls.every((u: URL) => u.protocol === 'https:' || 
 assert.equal(new Set(urls.map((u: URL) => u.origin)).size, 1, 'all on one origin');
 const paths = urls.map((u: URL) => u.pathname);
 for (const p of ['/', '/signup', '/privacy', '/terms', '/accessibility']) assert.ok(paths.includes(p), `the sitemap lists ${p}`);
-assert.ok(!paths.some((p: string) => p.length > 1 && !['/signup', '/demo', '/privacy', '/terms', '/accessibility', '/tutorials', '/ar', '/en', '/signup/ar', '/signup/en', '/terms/ar', '/terms/en', '/privacy/ar', '/privacy/en'].includes(p)), "and nothing else: a business's page is not listed (that is hers to opt into)");
+assert.ok(!paths.some((p: string) => p.length > 1 && !['/signup', '/demo', '/privacy', '/terms', '/accessibility', '/tutorials', '/ar', '/en', '/signup/ar', '/signup/en', '/terms/ar', '/terms/en', '/privacy/ar', '/privacy/en', '/accessibility/ar', '/accessibility/en'].includes(p)), "and nothing else: a business's page is not listed (that is hers to opt into)");
 assert.equal(new URL(robots.sitemap).pathname, '/sitemap.xml', 'robots.txt points at the sitemap');
 assert.equal(new URL(robots.sitemap).origin, urls[0].origin, 'on the same origin as the entries');
 

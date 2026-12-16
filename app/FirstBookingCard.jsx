@@ -81,7 +81,7 @@ export default function FirstBookingCard({
   return (
     <section className="glass-card card-boxed card-boxed-accent" data-testid="first-booking-card" aria-labelledby="fb-title"
       style={{ maxWidth: 1180, marginInline: "auto", marginBottom: 12, padding: "16px 17px", borderInlineStart: "3px solid var(--k-green)", ...style }}>
-      <p style={{ fontSize: 12.5, color: "var(--brand-muted)", margin: 0 }}>{tr("ברוכה הבאה")}{name ? `, ${name}` : ""}</p>
+      <p style={{ fontSize: 12.5, color: "var(--brand-muted)", margin: 0 }}>{tr("ברוכה הבאה")}{name ? `${getActiveLang() === "ar" ? "،" : ","} ${name}` : ""}</p>
       <div style={{ display: "flex", alignItems: "baseline", justifyContent: "space-between", gap: 8, flexWrap: "wrap" }}>
         <h2 id="fb-title" style={{ fontFamily: "var(--font-frank),'Frank Ruhl Libre',serif", fontSize: "var(--t-xl)", fontWeight: 600, color: "var(--ink)", margin: "2px 0 0" }}>{tr("3 צעדים לתור הראשון")}</h2>
         <span data-testid="fb-progress" style={{ fontSize: "var(--t-sm)", fontWeight: 700, color: "var(--ink)" }}>{getActiveLang() === "he" ? progress.line : tr("{0} מתוך {1}", [progress.done, progress.total])}</span>

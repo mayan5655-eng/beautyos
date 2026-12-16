@@ -270,6 +270,9 @@ export const viewport: Viewport = {
   viewportFit: "cover",
 };
 
+/** Kalmea pages that also exist at <page>/ar and <page>/en (the homepage is /ar and /en itself). */
+const LANG_PAGES = ["signup", "login", "terms", "privacy", "accessibility", "calculator"];
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -287,6 +290,9 @@ export default function RootLayout({
     <html
       lang="he"
       dir="rtl"
+      // page-lang (below) sets lang/dir on Kalmea's Arabic and English pages before React hydrates; without this React would warn
+      // about the attribute it did not render. Only <html> attributes: the page content itself is rendered in its language already.
+      suppressHydrationWarning
       className={[
         cormorant.variable,
         heebo.variable,
@@ -299,6 +305,18 @@ export default function RootLayout({
       ].join(" ")}
     >
       <body className="min-h-full flex flex-col relative">
+        {/* The root layout is static and shared, so its <html> says Hebrew on every page. Kalmea's own Arabic and English pages
+            (sitePath: /ar, /en, /signup/ar, /terms/en, ...) get their language and direction here, while the page is still being
+            parsed: before the first paint, before any bundle, so screen readers and search engines' renderers read the right
+            language from the start (2026-12-16; before this, a hook set it only after hydration). Reading the request in the layout
+            instead would make every page dynamic. LANG_PAGES must list every Kalmea page that has an ar/en version
+            (test-site-i18n-lang.ts checks it against app/). Business pages set their language on their own. */}
+        <script
+          id="page-lang"
+          dangerouslySetInnerHTML={{
+            __html: `(function(){var m=location.pathname.match(/^\\/(?:(?:${LANG_PAGES.join("|")})\\/)?(ar|en)\\/?$/);if(!m)return;var h=document.documentElement;h.lang=m[1];h.dir=m[1]==="en"?"ltr":"rtl"})();`,
+          }}
+        />
         <AttributionCapture />
         {/* Chromium fires beforeinstallprompt early - routinely before React
             has hydrated - and the event is gone the moment it goes unhandled.

@@ -25,6 +25,7 @@ const PUBLIC_PREFIXES = [
   '/c', // /c/<token>: a client's personal results page, opened from a link her cosmetician sent her (app/c/[token]); the signed, revocable token is the authorisation
   '/claim', // /claim/<token>: the gap-fill offer a client opens from a WhatsApp link. It was missing, so every such link answered 307 -> /login (found 2026-10-06)
   '/data-deletion', // Meta's data deletion status page (app/data-deletion/status), opened from a Facebook link with no session
+  '/accessibility', // /accessibility AND /accessibility/ar, /accessibility/en (app/accessibility)
   '/terms', // /terms AND /terms/ar, /terms/en (app/terms): Kalmea's terms in three languages, read before signing up
   '/privacy', // /privacy AND /privacy/ar, /privacy/en, the same
   '/calculator', // the public money calculator AND /calculator/ar (app/calculator): two path segments, a lead magnet for beauticians with no account

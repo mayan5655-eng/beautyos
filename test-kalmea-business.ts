@@ -43,5 +43,5 @@ for (const f of ['app/LandingPage.jsx', 'app/TrialBanner.jsx', 'app/ReadOnlyNoti
   assert.ok(!/tel:/.test(src.replace(/^\s*(\/\/|\/\*).*$/gm, '')), `${f}: no tel: link for Kalmea`);
   assert.ok(!/972542845655|054-?2845655|972507321978|050-?7321978/.test(src.replace(/^\s*(\/\/|\/\*).*$/gm, '')), `${f}: the number is not repeated, it comes from lib/support.ts`);
 }
-for (const f of ['app/LandingPage.jsx', 'app/TrialBanner.jsx', 'app/ReadOnlyNotice.jsx', 'app/terms/TermsDoc.tsx', 'app/privacy/PrivacyDoc.tsx', 'app/accessibility/page.tsx']) assert.ok(/supportWhatsAppUrl/.test(read(`./${f}`)), `${f} links to the shared support line`);
+for (const f of ['app/LandingPage.jsx', 'app/TrialBanner.jsx', 'app/ReadOnlyNotice.jsx', 'app/terms/TermsDoc.tsx', 'app/privacy/PrivacyDoc.tsx', 'app/accessibility/AccessibilityDoc.tsx']) assert.ok(/supportWhatsAppUrl/.test(read(`./${f}`)), `${f} links to the shared support line`);
 console.log('test-kalmea-business: support line ok');

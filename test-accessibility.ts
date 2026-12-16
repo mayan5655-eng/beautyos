@@ -7,7 +7,7 @@ import fs from 'node:fs';
 const src = (f: string) => fs.readFileSync(f, 'utf8');
 
 // the page
-const page = src('app/accessibility/page.tsx');
+const page = src('app/accessibility/AccessibilityDoc.tsx');
 assert.ok(page.includes('הצהרת נגישות') && page.includes('ת&quot;י 5568') && page.includes('WCAG 2.0'), 'names the standard');
 assert.ok(page.includes('מה עשינו') && page.includes('מגבלות ידועות') && page.includes('פניות בנושא נגישות'), 'what was done, known limits, contact');
 assert.ok(page.includes('<h1'), 'one h1');
@@ -22,7 +22,7 @@ assert.ok(/name: 'מעיין בבאי'/.test(contact) && /email: 'kalmea\.app@gm
 for (const f of ['app/LandingPage.jsx', 'app/BookingPage.jsx', 'app/signup/SignupForm.tsx', 'app/terms/TermsDoc.tsx', 'app/privacy/PrivacyDoc.tsx']) {
   assert.ok(src(f).includes('PublicFooterLinks'), `${f} carries the footer links`);
 }
-assert.ok(src('app/PublicFooterLinks.tsx').includes('href="/accessibility"'), 'the footer links /accessibility');
+assert.ok(src('app/PublicFooterLinks.tsx').includes('href={sitePath("/accessibility", lang)}'), 'the footer links /accessibility');
 assert.ok(src('app/sitemap.ts').includes('/accessibility'), 'listed in the sitemap');
 assert.ok(src('lib/slug.ts').includes("'accessibility'"), 'reserved, so a business cannot claim the slug');
 
