@@ -162,7 +162,9 @@ ok('only tenant-level columns are selected, and the only tables and functions to
   // The protocol-book screen (2026-12-16) shows what a BUYER of her own book typed (name, email, phone), so she can help that buyer:
   // Kalmea's own customer, never a business's client. Exempt from the word rule like the signups screen; it reads book_purchases only
   // through lib/bookSaleServer.ts, never through .from() here.
-  const display = /(signups\/(page\.tsx|CopyButton\.tsx)|book\/(page\.tsx|BookGrantForm\.tsx))$/;
+  // The 1 ₪ subscription test screen (2026-12-16) asks for HER OWN name and mobile, which Grow's card page requires of the payer;
+  // it reads nothing, and its route never touches .from() from this folder.
+  const display = /(signups\/(page\.tsx|CopyButton\.tsx)|book\/(page\.tsx|BookGrantForm\.tsx)|billing-test\/LiveBillingTest\.tsx)$/;
   const wordCode = readers.filter((f) => !display.test(norm(f))).map((f) => strip(rd(f))).join('\n') + '\n' + strip(rd('lib/ownerControl.ts'));
   for (const word of ['clients', 'appointments', 'receipts', 'leads', 'messages', 'client_name', 'email', 'phone', 'select\\(\'\\*\'\\)', 'select\\("\\*"\\)']) {
     assert.doesNotMatch(wordCode, new RegExp(`\\b${word}\\b`), word);
