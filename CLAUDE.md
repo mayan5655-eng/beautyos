@@ -17,4 +17,5 @@
   menu items, tutorials, help text, 'coming soon' or copy promising it. Hide behind the flag; never delete.
 - Merging to main and pushing is allowed only after build and all tests pass and the change was checked on the branch's
   Vercel preview, unless she says otherwise. If a push is blocked, tell her and she runs it.
-- Text for her terminal is in English (Hebrew renders reversed there); product copy stays Hebrew.
+- Replies to her in the chat are always in simple Hebrew, also after a conversation is summarized. English only for
+  commands she runs in her terminal, code and commit messages (Hebrew renders reversed in the terminal). Product copy stays Hebrew.
