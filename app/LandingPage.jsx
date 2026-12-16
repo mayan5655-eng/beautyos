@@ -38,6 +38,7 @@ import { publicGraceDays } from "@/lib/planState";
 import { landingClaims } from "@/lib/landingClaims";
 import { LANGS, LANG_LABELS, dirOf } from "@/lib/i18n/core";
 import { siteTrFor, sitePath } from "@/lib/i18n/siteTr";
+import { CALC_PATH } from "@/lib/moneyCalc";
 import "./landing/waller.css";
 
 const PAINS = [
@@ -281,6 +282,17 @@ export default function LandingPage({ signedIn = false, lang = "he" }) {
             <div className="phone"><Image src="/landing/app-booking.jpg" alt={tr("צילום מסך של דף ההזמנות של Kalmea בטלפון")} width={560} height={1212} sizes="(max-width: 820px) 60vw, 260px" /></div>
           </div>
           {claims.deposits && <p className="note" data-testid="deposit-note" style={{ color: "rgba(255,255,255,.8)" }}>{tr("מקדמה ומדיניות ביטול פועלות אחרי חיבור לסליקה של Grow.")}</p>}
+        </div>
+      </section>
+
+      {/* ── THE MONEY CALCULATOR (owner, 2026-12-16): the public /calculator was linked from nowhere. Same language as the page;
+          ?utm_source=landing so a lead or a sign-up from here is counted as coming from the homepage. Plain <a>, no prefetch. */}
+      <section className="calcband" data-testid="landing-calculator">
+        <div className="in">
+          <span className="eb">{tr("מחשבון חינמי")}</span>
+          <h2>{tr("כמה כסף מחכה לך אצל לקוחות שלא חזרו?")}</h2>
+          <p>{tr("ארבעה מספרים מהעסק שלך, ותראי את הסכום.")}<br />{tr("30 שניות, בלי הרשמה.")}</p>
+          <a href={`${CALC_PATH[lang] || CALC_PATH.he}?utm_source=landing`} className="pill d">{tr("לבדוק כמה מחכה לי")}</a>
         </div>
       </section>
 

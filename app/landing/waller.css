@@ -79,6 +79,11 @@
 
 /* 03 see it work */
 .wl .uc{padding:14vh 0}
+.wl .calcband{padding:9vh 0;background:#FBEDE9;text-align:center}
+.wl .calcband .in{max-width:720px}
+.wl .calcband .eb{justify-content:center}
+.wl .calcband h2{font-size:clamp(28px,3.4vw,46px);font-weight:800;line-height:1.2;margin:0 auto 2vh;max-width:22ch}
+.wl .calcband p{font-size:18px;line-height:1.6;color:var(--mute);margin:0 auto 4vh;max-width:40ch}
 .wl .uc h2,.wl .pricing h2,.wl .faq h2,.wl .founder h2{font-size:clamp(30px,3.6vw,52px);font-weight:800;margin:0 0 3vh;max-width:20ch;line-height:1.15}
 .wl .see{font-size:clamp(18px,1.6vw,22px);color:var(--mute);margin:0 0 5vh;max-width:56ch;line-height:1.55}
 .wl .stage{padding:5vh 2vw;border-radius:40px;background:radial-gradient(70% 60% at 50% 40%,#f6d9d4,var(--paper));display:grid;grid-template-columns:repeat(3,1fr);gap:3vw;align-items:start}
