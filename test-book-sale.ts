@@ -231,4 +231,12 @@ await ok('a book-only business: no booking page, not a sign-up, and the app send
   assert.ok(i > 0 && j > i, 'asked on the new-account path, before onboarding');
 });
 
+await ok('the live 1 ₪ test is admin only, charges TEST_AMOUNT through the same checked flow, and leaves the public page off', () => {
+  const r = raw('app/api/book-sale/test/route.ts');
+  assert.ok(r.indexOf('requirePlatformAdmin()') < r.indexOf('startPurchase('), 'admin check first');
+  assert.match(r, /const TEST_AMOUNT = 1;/);
+  assert.match(r, /amount: TEST_AMOUNT/);
+  assert.doesNotMatch(r, /bookSaleEnabled\(/);
+});
+
 console.log(`${n} ok`);

@@ -85,3 +85,30 @@ export function RowActions({ id, status }: { id: string; status: string }) {
     </div>
   )
 }
+
+// Her live test of the checkout (/api/book-sale/test): the real Grow page on her account for 1 ₪, the public sale page stays off.
+// Best with an email that has no Kalmea account yet, so the whole new-buyer path is tested (choose a password, the book opens).
+export function LiveTestForm() {
+  const [email, setEmail] = useState('')
+  const [name, setName] = useState('')
+  const [phone, setPhone] = useState('')
+  const [busy, setBusy] = useState(false)
+  const [err, setErr] = useState('')
+  async function go(e: React.FormEvent) {
+    e.preventDefault(); setErr(''); setBusy(true)
+    const r = await fetch('/api/book-sale/test', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email, fullName: name, phone, lang: 'he' }) })
+    const j = await r.json().catch(() => ({ ok: false }))
+    setBusy(false)
+    if (j.ok && j.url) { window.location.href = j.url; return }
+    setErr(j.reason === 'email' ? 'האימייל לא נראה תקין.' : j.reason === 'name' ? 'צריך שם ושם משפחה.' : j.reason === 'phone' ? 'צריך מספר נייד ישראלי.' : 'לא הצלחנו לפתוח את עמוד התשלום. נסי שוב.')
+  }
+  return (
+    <form onSubmit={go} data-testid="book-live-test">
+      <input style={input} dir="ltr" type="email" placeholder="אימייל לבדיקה (רצוי חדש)" value={email} onChange={(e) => setEmail(e.target.value)} required aria-label="אימייל לבדיקה" />
+      <input style={input} placeholder="שם ושם משפחה" value={name} onChange={(e) => setName(e.target.value)} required aria-label="שם ושם משפחה" />
+      <input style={input} dir="ltr" type="tel" placeholder="נייד" value={phone} onChange={(e) => setPhone(e.target.value)} required aria-label="נייד" />
+      <button type="submit" style={{ ...btn, opacity: busy ? 0.7 : 1 }} disabled={busy}>לעמוד התשלום ב-Grow (1 ₪)</button>
+      {err && <p role="alert" style={{ color: '#8A3B2E', fontSize: 14, margin: '8px 0 0' }}>{err}</p>}
+    </form>
+  )
+}

@@ -7,7 +7,7 @@ import { requireOwner } from '../loader'
 import { OwnerShell, Unavailable, card, muted, h2 } from '../OwnerShell'
 import { supabaseBookRepo, bookTableMissing } from '@/lib/bookSaleServer'
 import { BOOK_PRICE, BOOK_LIST_PRICE, bookSaleEnabled, type BookPurchase } from '@/lib/bookSale'
-import BookGrantForm, { RowActions } from './BookGrantForm'
+import BookGrantForm, { RowActions, LiveTestForm } from './BookGrantForm'
 
 export const dynamic = 'force-dynamic'
 export const revalidate = 0
@@ -52,6 +52,14 @@ export default async function OwnerBookPage() {
               מכאן לא נשלחת שום הודעה.
             </p>
             <BookGrantForm />
+          </div>
+          <div style={card}>
+            <h2 style={h2}>בדיקה אמיתית ב-1 ₪</h2>
+            <p style={{ ...muted, marginBottom: 8 }}>
+              עמוד התשלום האמיתי של Grow, על החשבון שלך, על סך 1 ₪. את מקלידה את פרטי הכרטיס בעמוד של Grow. עמוד המכירה הציבורי נשאר כבוי.
+              אחרי התשלום נפתח עמוד הבחירה בסיסמה, והרכישה מופיעה כאן למטה עם ההערה live test. את העסקה מבטלים אחר כך ב-Grow.
+            </p>
+            <LiveTestForm />
           </div>
           <div style={card}>
             <h2 style={h2}>כל הרכישות</h2>
