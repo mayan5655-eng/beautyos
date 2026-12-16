@@ -5,8 +5,9 @@
 // Then, as a client, books a treatment on her public page in the same language, and finally moves the trial to 3 days left
 // and to ended, to see both trial notices.
 // Uses only a new kalmea-smoke-*@example.com account. The WhatsApp opt-in box is left unticked, so no message is sent.
-// The booking step runs only against a local server started with the GREENAPI_* keys blank (a booking would otherwise
-// queue a WhatsApp confirmation); set BOOKING_CHECK=1 to force it, or BOOKING_CHECK=0 to skip it. TRIAL_CHECK=0 skips the
+// The booking page is always opened and filled in. The booking is SENT only against a local server started with the GREENAPI_*
+// keys blank (it would otherwise queue a WhatsApp confirmation); set BOOKING_CHECK=1 to force sending, or BOOKING_CHECK=0 to stop
+// before it. TRIAL_CHECK=0 skips the
 // trial step.
 import fs from 'node:fs';
 import { launch, PASSWORD, BASE, newEmail, confirmUser, tenantIdOf, admin } from './lib.mjs';
@@ -139,7 +140,7 @@ try {
   await shot('app-home');
 
   // 5b. a client books on her public page, in her language (a fresh browser, as a stranger would arrive)
-  if (BOOKING) {
+  {
     const tid = await tenantIdOf(userId);
     const ctx2 = await browser.newContext({ viewport: { width: 430, height: 900 }, isMobile: true, locale: lang === 'ar' ? 'ar-IL' : 'en-IL', timezoneId: 'Asia/Jerusalem' });
     const pub = await ctx2.newPage();
@@ -174,6 +175,8 @@ try {
     }
     result.checks.bookFormHebrew = await pubHebrew();
     await pshot('book-form', true);
+    result.checks.bookSent = BOOKING;
+    if (BOOKING) {
     await pub.locator(`button:has-text("${P('קביעת תור')}")`).filter({ visible: true }).last().click();
     await pub.waitForFunction((t) => document.body.innerText.includes(t), P('התור נקבע!'), { timeout: 30000 }).catch(() => {});
     await pub.waitForTimeout(1000);
@@ -181,6 +184,7 @@ try {
     result.checks.bookDoneHebrew = await pubHebrew();
     result.checks.bookDoneText = (await pub.innerText('body')).replace(/\s+/g, ' ').slice(0, 500);
     await pshot('book-done', true);
+    }
     result.checks.bookPageErrors = pubErrors;
     await ctx2.close();
     const { data: ap, error: apErr } = await admin().from('appointments').select('name,client_id,confirmation_sent,date,start_minute,self_booked').eq('tenant_id', tid);

@@ -258,7 +258,7 @@ export default function BillingCard({ pc, pcTint, toast, isDemo }) {
                         {a.purchased > 0 && <span style={{ color: 'var(--ink-2)', fontWeight: 400 }}> {tr("(כולל")} {a.purchased} {tr("שהוספת)")}</span>}
                       </span>
                       {!isDemo && s.configured && confirmPack !== a.key && (
-                        <button type="button" data-testid={`addon-buy-${a.key}`} style={{ ...primary, minHeight: 40, padding: '8px 12px' }} disabled={busy} onClick={() => setConfirmPack(a.key)}>{trv(a.button)}</button>
+                        <button type="button" data-testid={`addon-buy-${a.key}`} style={{ ...primary, minHeight: 40, padding: '8px 12px' }} disabled={busy} onClick={() => setConfirmPack(a.key)}><bdi>{tr("עוד {0} {1} ב-{2}", [a.units, trv(a.label), priceHe(a.price)])}</bdi></button>
                       )}
                     </div>
                     {confirmPack === a.key && (
