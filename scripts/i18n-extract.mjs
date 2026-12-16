@@ -119,7 +119,8 @@ const OWNER_TR_FILES = [
 ];
 
 // Every Hebrew literal here is a text she sees, whatever its length (constants shown through trv()).
-const OWNER_LONG_LOOKUPS = ['lib/upgradesStore.ts', 'lib/grow/voidRestore.ts'];
+// lib/automationSuggest.js: the suggestion card's question and explanation (shown through trv), 2026-12-16.
+const OWNER_LONG_LOOKUPS = ['lib/upgradesStore.ts', 'lib/grow/voidRestore.ts', 'lib/automationSuggest.js'];
 
 // API routes whose refusals reach her toasts. The app's toast shows trv(message) (app/beautyos.jsx), and the screens in this list
 // show setError(trv(j.error)), so a message is translated when it is a key word for word. Only the values of error / message
@@ -199,7 +200,9 @@ export const SURFACES = {
     lookups: [...OWNER_FILES, 'lib/featureFlags.ts', 'lib/giftVoucherDesign.ts', 'lib/giftVouchers.ts', 'lib/goals.ts',
       'lib/grow/refundFollowups.ts', 'lib/helpSections.ts', 'lib/leads/buildRows.ts', 'lib/leads/statuses.ts', 'lib/products.ts',
       'lib/viewMode.ts', 'lib/publicLanding.ts', 'lib/greetings/greetings.js',
-      'lib/waStatusLabel.js', 'lib/memberships.ts', 'lib/monthlyFull.ts'],
+      'lib/waStatusLabel.js', 'lib/memberships.ts', 'lib/monthlyFull.ts',
+      // 2026-12-16 (booking walk in English): the status word on My day and the month-value lines on Today.
+      'lib/apptStatus.js', 'lib/monthValue.ts'],
     // In the owner's app a lookup is a label from a constant list (shown through trv/tr(x)): short. Longer literals
     // there are WhatsApp texts to clients, which stay Hebrew for now.
     lookupMaxLen: 40,

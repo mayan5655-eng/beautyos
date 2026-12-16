@@ -8,6 +8,7 @@ import InAppBrowserBanner from "./in-app-browser-banner";
 import InstallPromptBanner from "./install-prompt-banner";
 import UpdateBanner from "./UpdateBanner";
 import { APP_URL } from "@/lib/appUrl";
+import { SKIP_LINK_TEXT } from "@/lib/i18n/core";
 import { preconnect } from "react-dom";
 
 // ── Self-hosted, not next/font/google ───────────────────────────────────────
@@ -358,7 +359,14 @@ export default function RootLayout({
             and were changed to <div>). flex-1 + flex-col keep it a drop-in
             for the body's own column, so a page that fills the screen still
             does. The install banners stay outside it: they are chrome. */}
-        <a href="#main-content" className="skip-link">דלגי לתוכן הראשי</a>
+        {/* suppressHydrationWarning: on Kalmea's ar/en pages the script below has already put the link's words in that language. */}
+        <a href="#main-content" className="skip-link" id="skip-link" suppressHydrationWarning>{SKIP_LINK_TEXT.he}</a>
+        <script
+          id="skip-link-lang"
+          dangerouslySetInnerHTML={{
+            __html: `(function(){var t=${JSON.stringify({ ar: SKIP_LINK_TEXT.ar, en: SKIP_LINK_TEXT.en })}[document.documentElement.lang];if(t)document.getElementById("skip-link").textContent=t})();`,
+          }}
+        />
         <main id="main-content" tabIndex={-1} className="flex flex-1 flex-col" style={{ outline: "none" }}>{children}</main>
         <InAppBrowserBanner />
         <IOSInstallBanner />

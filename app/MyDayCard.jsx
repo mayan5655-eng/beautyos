@@ -54,7 +54,7 @@ export default function MyDayCard({ model, loading = false, brandNew = false, no
                 <span style={{ flex: 1, minWidth: 0, display: "block" }}>
                   <span style={{ display: "block", fontSize: 15, color: GREEN, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>{r.personal ? "" : ""}{trv(r.title)}</span>
                   <span style={{ display: "block", fontSize: 12.5, color: MUTED, marginTop: 1, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>
-                    {[r.sub, !r.personal && r.state !== "done" ? apptStatusWord(r.appt) : ""].filter(Boolean).join(" · ")}
+                    {[r.sub, !r.personal && r.state !== "done" ? trv(apptStatusWord(r.appt)) : ""].filter(Boolean).join(" · ")}
                   </span>
                 </span>
                 {(r.state === "now" || r.state === "next") && (

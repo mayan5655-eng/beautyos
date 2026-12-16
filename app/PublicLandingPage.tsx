@@ -729,7 +729,7 @@ export default function PublicLandingPage({
 
         <footer style={{ textAlign: "center", padding: "8px 16px 0" }}>
           <PoweredBy />
-          <PublicFooterLinks />
+          <PublicFooterLinks lang={lang} />
         </footer>
       </div>
 

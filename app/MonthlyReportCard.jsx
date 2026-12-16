@@ -13,7 +13,7 @@ import { drawText } from '@/lib/design/canvasText';
 import { resolveFamily } from './design/canvasRender';
 import { deliverFile, deliveryToast } from '@/lib/deliverFile';
 import { contrastOn, readableAccentText, BRAND_INK, DEFAULT_ACCENT } from '@/lib/theme';
-import { tr } from "@/lib/i18n/tr";
+import { tr, trv } from "@/lib/i18n/tr";
 
 const SERIF = "var(--font-frank),'Frank Ruhl Libre',serif";
 const SANS = "var(--font-assistant),'Assistant',sans-serif";
@@ -87,7 +87,7 @@ export default function MonthlyReportCard({ report, accent, businessName, toast,
     return (
       <section className={shellClass} data-testid="monthly-report" data-state="needs-status" aria-label={tr("הדוח החודשי")} style={shellStyle}>
         {!embedded && <span data-testid="monthly-report-stripe" aria-hidden style={{ position: 'absolute', insetBlock: 0, insetInlineStart: 0, width: 5, background: accent || DEFAULT_ACCENT }} />}
-        <p style={{ fontFamily: SERIF, fontWeight: 700, fontSize: 17, color: 'var(--ink)', margin: '0 0 6px' }}>{tr("הדוח החודשי שלי ·")} {report.monthName}</p>
+        <p style={{ fontFamily: SERIF, fontWeight: 700, fontSize: 17, color: 'var(--ink)', margin: '0 0 6px' }}>{tr("הדוח החודשי שלי ·")} {trv(report.monthName)}</p>
         <p style={{ fontSize: 'var(--t-sm)', color: 'var(--ink-2)', lineHeight: 1.6, margin: 0 }}>
           {tr("כדי לחשב את הדוח צריך לדעת איזה סוג עוסקת את: פטור, מורשה או חברה. עוד לא בחרת, ואנחנו לא מנחשים.")}
         </p>
@@ -105,7 +105,7 @@ export default function MonthlyReportCard({ report, accent, businessName, toast,
     return (
       <section className={shellClass} data-testid="monthly-report" data-state="empty" aria-label={tr("הדוח החודשי")} style={shellStyle}>
         {!embedded && <span data-testid="monthly-report-stripe" aria-hidden style={{ position: 'absolute', insetBlock: 0, insetInlineStart: 0, width: 5, background: accent || DEFAULT_ACCENT }} />}
-        <p style={{ fontFamily: SERIF, fontWeight: 700, fontSize: 17, color: 'var(--ink)', margin: '0 0 6px' }}>{tr("הדוח החודשי שלי ·")} {report.monthName}</p>
+        <p style={{ fontFamily: SERIF, fontWeight: 700, fontSize: 17, color: 'var(--ink)', margin: '0 0 6px' }}>{tr("הדוח החודשי שלי ·")} {trv(report.monthName)}</p>
         <p data-testid="monthly-report-empty" style={{ fontSize: 'var(--t-sm)', color: 'var(--ink-2)', lineHeight: 1.6, margin: 0 }}>
           {tr("עוד אין נתונים לחודש הזה. ברגע שתרשמי את התשלום הראשון, כאן יחכה לך סיכום קצר של החודש.")}
         </p>
@@ -126,7 +126,7 @@ export default function MonthlyReportCard({ report, accent, businessName, toast,
   return (
     <section className={shellClass} data-testid="monthly-report" data-state="data" aria-label={tr("הדוח החודשי")} style={shellStyle}>
         {!embedded && <span data-testid="monthly-report-stripe" aria-hidden style={{ position: 'absolute', insetBlock: 0, insetInlineStart: 0, width: 5, background: accent || DEFAULT_ACCENT }} />}
-      <p style={{ fontFamily: SERIF, fontWeight: 700, fontSize: 17, color: 'var(--ink)', margin: '0 0 2px' }}>{tr("הדוח החודשי שלי ·")} {report.monthName}</p>
+      <p style={{ fontFamily: SERIF, fontWeight: 700, fontSize: 17, color: 'var(--ink)', margin: '0 0 2px' }}>{tr("הדוח החודשי שלי ·")} {trv(report.monthName)}</p>
       <p data-testid="monthly-report-income" style={{ fontFamily: SERIF, fontWeight: 900, fontSize: 38, letterSpacing: '-0.02em', color: accentText, lineHeight: 1.05, margin: '4px 0 0' }}>{nis(report.income)}</p>
       <p style={{ fontSize: 12.5, color: 'var(--brand-muted)', margin: '2px 0 8px' }}>{report.netOfVat ? tr("הכנסות החודש, לפני מע\"מ") : tr("הכנסות החודש")}</p>
       <div data-testid="monthly-report-text" style={{ display: 'grid', gap: 8 }}>
