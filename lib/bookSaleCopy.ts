@@ -91,7 +91,7 @@ export const BOOK_COPY: Dict = {
   aboutSign: { he: 'מעיין, מייסדת Kalmea', ar: 'معيان، مؤسسة Kalmea', en: 'Maayan, founder of Kalmea' },
   purchaseTitle: { he: 'הפרוטוקול לטיפול הבא שלך מחכה לך', ar: 'البروتوكول لعلاجك الجاي مستنيكي', en: 'The protocol for your next treatment is waiting' },
   launch: { he: 'מחיר השקה', ar: 'سعر الإطلاق', en: 'Launch price' },
-  buy: { he: 'לקנות את הספר', ar: 'اشتري الكتاب', en: 'Get the book' },
+  buy: { he: 'לרכישה', ar: 'للشراء', en: 'Buy now' },
   previewTitle: { he: 'הצצה: פרוטוקול 3.1 מתוך הספר', ar: 'نظرة: البروتوكول 3.1 من الكتاب', en: 'A look inside: protocol 3.1' },
   previewSay: { he: 'מה אומרים ללקוחה', ar: 'شو بتحكي للزبونة', en: 'What to tell your client' },
   previewMistake: { he: 'טעות נפוצה', ar: 'خطأ شائع', en: 'Common mistake' },
