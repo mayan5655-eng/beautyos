@@ -24,9 +24,9 @@ import { createPortal } from 'react-dom';
 import Sheet from './Sheet';
 import { ADDON_PACKS, addonButtonHe, addonPacksEnabled, priceHe } from '@/lib/pricing';
 import { annualOfferHe, trialEndDateHe } from '@/lib/planCopy';
-import { billingAnnualConsentTextHe, BILLING_TERMS_SENTENCE_HE } from '@/lib/billing/consent';
+import { billingAnnualConsentBody, consentLang } from '@/lib/billing/consent';
 import { KALMEA_TERMS_HREF } from '@/lib/paymentTerms';
-import { tr } from "@/lib/i18n/tr";
+import { tr, getActiveLang } from "@/lib/i18n/tr";
 import {
   UPGRADES_EVENT, UPGRADES_CHANGED_EVENT, upgradesFlagsOn, storeCards, packFor, homeNudgePack, usageLevel, usagePct, usageLineHe,
   pageChipHe, packTitleHe, packWhatHe, priceNoteHe, confirmChargeHe, successHe, annualSavingHe, newRequestId, openUpgrades,
@@ -355,7 +355,7 @@ export function StoreBody({ d, view, busy, err, consentOk, isDemo, onView, onBuy
             <p style={{ ...text, color: 'var(--ink)' }}>{tr("עכשיו לא מחויב כלום. המעבר נכנס לתוקף בחידוש הבא")}{d.nextChargeAt ? tr(", ב-{0}", [day(d.nextChargeAt)]) : ''}.</p>
             <label style={{ display: 'flex', gap: 10, alignItems: 'flex-start', cursor: 'pointer', marginTop: 10, ...text }}>
               <input type="checkbox" data-testid="upgrade-annual-consent" checked={!!consentOk} onChange={(e) => onConsent(e.target.checked)} style={{ accentColor: 'var(--k-green)', width: 20, height: 20, marginTop: 2, flexShrink: 0 }} />
-              <span>{billingAnnualConsentTextHe(a.yearly, day(d.nextChargeAt)).replace(BILLING_TERMS_SENTENCE_HE, '')}{tr("קראתי ואני מסכימה ל")}<a href={KALMEA_TERMS_HREF} target="_blank" rel="noreferrer" style={{ color: 'inherit', fontWeight: 700, textDecoration: 'underline' }}>{tr("תנאי השימוש")}</a> {tr("של קלמיה.")}</span>
+              <span>{billingAnnualConsentBody(a.yearly, day(d.nextChargeAt), consentLang(getActiveLang()))}{' '}{tr("קראתי ואני מסכימה ל")}<a href={KALMEA_TERMS_HREF} target="_blank" rel="noreferrer" style={{ color: 'inherit', fontWeight: 700, textDecoration: 'underline' }}>{tr("תנאי השימוש")}</a> {tr("של קלמיה.")}</span>
             </label>
             {err && <p role="alert" style={{ ...text, color: 'var(--danger)', fontWeight: 700, marginTop: 6 }}>{err}</p>}
             <div style={{ display: 'flex', gap: 8, marginTop: 12, flexWrap: 'wrap' }}>
@@ -526,7 +526,7 @@ export default function UpgradesStore({ toast, isDemo, onOpenCard, onOpenReferra
     if (busy || !consentOk) return;
     setBusy(true); setErr('');
     try {
-      const r = await fetch('/api/billing/period', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ period: 'annual', consent: true }) });
+      const r = await fetch('/api/billing/period', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ period: 'annual', consent: true, lang: getActiveLang() }) });
       const j = await r.json().catch(() => null);
       if (!r.ok || !j?.success) { setErr(j?.error || tr("לא הצלחנו לשמור, נסי שוב")); return; }
       await loadUpgrades(true);

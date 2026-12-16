@@ -11,8 +11,8 @@ import { isDemoTenantId } from '@/lib/demoTenants';
 import { APP_URL } from '@/lib/appUrl';
 import { signCardSession } from '@/lib/billing/session';
 import { priceOf } from '@/lib/billing/service';
-import { isFounder, founderConsentTextHe, FOUNDER_CONSENT_VERSION } from '@/lib/founder';
-import { billingConsentTextHe, billingAnnualConsentTextHe, BILLING_CONSENT_VERSION } from '@/lib/billing/consent';
+import { isFounder, founderConsentBody, FOUNDER_CONSENT_VERSION } from '@/lib/founder';
+import { billingConsentBody, billingAnnualConsentBody, withTerms, consentLang, BILLING_CONSENT_VERSION } from '@/lib/billing/consent';
 import { annualPlanEnabled, annualPriceOf } from '@/lib/pricing';
 import { admin, billing, caller, callerIsOwner, NOT_OWNER_HE, tableMissing } from '../_shared';
 import { billingPayerPhone } from '@/lib/billing/payerPhone';
@@ -24,7 +24,9 @@ export async function POST(request: Request) {
   // Only the business's owner replaces the card / cancels (lib/billing/owner.ts, fails closed); a member of the business never can.
   if (!(await callerIsOwner(admin(), c.tenantId, c.userId))) return NextResponse.json({ success: false, code: 'not-owner', error: NOT_OWNER_HE }, { status: 403 });
 
-  const body = (await request.json().catch(() => ({}))) as { consent?: unknown };
+  const body = (await request.json().catch(() => ({}))) as { consent?: unknown; lang?: unknown };
+  // The language her screen showed the consent in: the stored text is the one she saw (lib/billing/consent.ts).
+  const lang = consentLang(body.lang);
   if (body.consent !== true) {
     return NextResponse.json({ success: false, code: 'consent-required', error: 'כדי לשמור כרטיס צריך לסמן את האישור' }, { status: 400 });
   }
@@ -54,7 +56,7 @@ export async function POST(request: Request) {
   // What she agreed to, stored before the card page opens.
   const { data: { user } } = await c.session.auth.getUser();
   const consent = await db.from('billing_card_consents').insert({
-    tenant_id: c.tenantId, user_id: user?.id || null, consent_text: founder ? founderConsentTextHe() : yearly ? billingAnnualConsentTextHe(annualPriceOf(price), '') : billingConsentTextHe(price), consent_version: founder ? FOUNDER_CONSENT_VERSION : BILLING_CONSENT_VERSION, price: yearly ? annualPriceOf(price) : price,
+    tenant_id: c.tenantId, user_id: user?.id || null, consent_text: withTerms(founder ? founderConsentBody(lang) : yearly ? billingAnnualConsentBody(annualPriceOf(price), '', lang) : billingConsentBody(price, lang), lang), consent_version: founder ? FOUNDER_CONSENT_VERSION : BILLING_CONSENT_VERSION, price: yearly ? annualPriceOf(price) : price,
   });
   if (consent.error && !tableMissing(consent.error)) {
     console.error('[billing] consent not stored:', consent.error.message);

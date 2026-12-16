@@ -27,3 +27,48 @@ export function billingAnnualConsentTextHe(yearly: number, fromDateHe: string): 
 export function billingMonthlyConsentTextHe(monthly: number, fromDateHe: string): string {
   return `${billingConsentTextHe(monthly).replace(' עד שאבטל.', `, החל מסוף התקופה ששולמה${fromDateHe ? ` (${fromDateHe})` : ''}, עד שאבטל.`)}`;
 }
+
+// ── The same consents in Arabic and English (owner approval 2026-12-16) ─────────────────────────────────────────────────────────
+// She ticks the consent in the language her app is in; the text stored in billing_card_consents is the one she saw, in that language
+// (the routes take `lang` from the screen and build the text on the server from the server's price). Hebrew stays exactly as above.
+export type ConsentLang = 'he' | 'ar' | 'en';
+export const consentLang = (v: unknown): ConsentLang => (v === 'ar' || v === 'en' ? v : 'he');
+
+/** The closing sentence as the card shows it: the words before the link, the link text, the words after (all three joined = the stored sentence). */
+export const BILLING_TERMS_PARTS: Record<ConsentLang, [string, string, string]> = {
+  he: ['קראתי ואני מסכימה ל', 'תנאי השימוש', ' של קלמיה.'],
+  ar: ['قرأتُ وأوافق على ', 'شروط الاستخدام', ' الخاصة بـ Kalmea.'],
+  en: ['I have read and agree to the ', 'terms of use', ' of Kalmea.'],
+};
+export const billingTermsSentence = (l: ConsentLang): string => BILLING_TERMS_PARTS[l].join('');
+
+const shekel = (n: number) => `₪${Math.round(Number(n) * 100) / 100}`;
+
+/** The consent body, without the closing sentence (the card draws that with a link). */
+export function billingConsentBody(price: number, l: ConsentLang): string {
+  if (l === 'he') return billingConsentTextHe(price).replace(BILLING_TERMS_SENTENCE_HE, '').trim();
+  const p = shekel(price);
+  return l === 'ar'
+    ? `أوافق على حفظ بيانات بطاقتي الائتمانية لعمليات خصم مستقبلية: خصم ${p} كل شهر عبر شركة المقاصّة Grow مقابل اشتراكي في Kalmea، إلى أن ألغيه. يُرسَل إيصال عن كل خصم. يمكن الإلغاء في أي وقت من الإعدادات.`
+    : `I authorise saving my card details for future charges: a charge of ${p} every month through the payment company Grow for my Kalmea subscription, until I cancel. A receipt is sent for every charge. I can cancel at any time in Settings.`;
+}
+
+export function billingAnnualConsentBody(yearly: number, fromDate: string, l: ConsentLang): string {
+  if (l === 'he') return billingAnnualConsentTextHe(yearly, fromDate).replace(BILLING_TERMS_SENTENCE_HE, '').trim();
+  const p = shekel(yearly);
+  const d = fromDate ? ` (${fromDate})` : '';
+  return l === 'ar'
+    ? `أوافق على الانتقال إلى الدفع السنوي: خصم واحد بقيمة ${p} في السنة من البطاقة المحفوظة، عبر شركة المقاصّة Grow، ابتداءً من التجديد القادم${d} وفي كل سنة بعده، إلى أن ألغيه. حتى ذلك الحين لا يتغيّر شيء. يمكن الإلغاء في أي وقت من الإعدادات، ويستمر الاشتراك حتى نهاية السنة المدفوعة.`
+    : `I agree to switch to yearly payment: one charge of ${p} a year on the saved card, through the payment company Grow, from the next renewal${d} and every year after, until I cancel. Until then nothing changes. I can cancel at any time in Settings, and the subscription continues until the end of the paid year.`;
+}
+
+export function billingMonthlyConsentBody(monthly: number, fromDate: string, l: ConsentLang): string {
+  if (l === 'he') return billingMonthlyConsentTextHe(monthly, fromDate).replace(BILLING_TERMS_SENTENCE_HE, '').trim();
+  const d = fromDate ? ` (${fromDate})` : '';
+  return l === 'ar'
+    ? billingConsentBody(monthly, 'ar').replace('، إلى أن ألغيه.', `، ابتداءً من نهاية الفترة المدفوعة${d}، إلى أن ألغيه.`)
+    : billingConsentBody(monthly, 'en').replace(', until I cancel.', `, from the end of the paid period${d}, until I cancel.`);
+}
+
+/** What is stored: the body and the closing sentence, exactly as the card shows them. */
+export const withTerms = (body: string, l: ConsentLang): string => `${body} ${billingTermsSentence(l)}`;

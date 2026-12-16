@@ -84,26 +84,26 @@ export default function TermsDoc({ lang = "he" }: { lang?: Lang }) {
 
         <Section l={lang} heHeading="הודעות ולידים" arHeading="الرسائل والاستفسارات (Leads)" enHeading="Messaging and Leads">
           <He l={lang}>
-            המערכת שולחת הודעות שירות מסוימות (תזכורות, אישורי תור, אישורי תשלום)
-            ב-WhatsApp בשמך באופן אוטומטי כשהחיבור המרכזי פעיל. הודעות שיווק
-            ומעקב (הצעות תור, חזרה ללקוחות, הודעות לפניות) מוכנות על ידי המערכת
-            ונשלחות בלחיצה שלך מהוואטסאפ האישי שלך — לא אוטומטית. בכל מקרה, את
+            הודעות שירות ב-WhatsApp (תזכורות, אישורי תור, אישורי תשלום) מוכנות
+            מראש על ידי המערכת ונשלחות בלחיצה שלך, או אוטומטית בשמך כשהאפשרות הזו
+            מופעלת. הודעות שיווק ומעקב (הצעות תור, חזרה ללקוחות, הודעות לפניות)
+            מוכנות על ידי המערכת ונשלחות בלחיצה שלך מהוואטסאפ האישי שלך. בכל מקרה, את
             אחראית לתוכן ההודעות ולעמידה בדיני הספאם והפרטיות, כולל כיבוד בקשות
             הסרה. חיבור דף פייסבוק וקליטת לידים כפופים גם לתנאי Meta.
           </He>
           <En l={lang}>
-            The system automatically sends certain service messages (reminders,
-            booking confirmations, payment confirmations) via WhatsApp on your
-            behalf when the central connection is active. Marketing and
-            follow-up messages (open-slot offers, win-back messages, lead
-            replies) are prepared by the system and sent with a tap from your
-            own WhatsApp — not automatically. Either way, you are responsible
+            Service messages on WhatsApp (reminders, booking confirmations,
+            payment confirmations) are prepared in advance by the system and sent
+            with a tap from you, or automatically on your behalf when that option
+            is turned on. Marketing and follow-up messages (open-slot offers,
+            win-back messages, lead replies) are prepared by the system and sent
+            with a tap from your own WhatsApp. Either way, you are responsible
             for their content and for compliance with spam and privacy laws,
             including honoring opt-out requests. Connecting a Facebook page
             and receiving leads is additionally subject to Meta&apos;s terms.
           </En>
           <Ar l={lang}>
-            يرسل النظام بعض رسائل الخدمة (تذكيرات، تأكيدات مواعيد، تأكيدات دفع) عبر WhatsApp باسمك بشكل تلقائي عندما يكون الاتصال المركزي فعّالًا. رسائل التسويق والمتابعة (عروض المواعيد، العودة إلى الزبائن، الردّ على الاستفسارات) يُحضّرها النظام وتُرسَل بضغطة منكِ من الواتساب الشخصي الخاص بك، وليس بشكل تلقائي. وفي كل الأحوال، أنتِ مسؤولة عن محتوى الرسائل وعن الالتزام بقوانين الرسائل المزعجة (السبام) والخصوصية، بما في ذلك احترام طلبات الإزالة. ربط صفحة فيسبوك واستقبال الاستفسارات يخضعان أيضًا لشروط Meta.
+            رسائل الخدمة عبر WhatsApp (تذكيرات، تأكيدات مواعيد، تأكيدات دفع) يُحضّرها النظام مسبقًا وتُرسَل بضغطة منكِ، أو تلقائيًا باسمك عندما يكون هذا الخيار مفعّلًا. رسائل التسويق والمتابعة (عروض المواعيد، العودة إلى الزبائن، الردّ على الاستفسارات) يُحضّرها النظام وتُرسَل بضغطة منكِ من الواتساب الشخصي الخاص بك. وفي كل الأحوال، أنتِ مسؤولة عن محتوى الرسائل وعن الالتزام بقوانين الرسائل المزعجة (السبام) والخصوصية، بما في ذلك احترام طلبات الإزالة. ربط صفحة فيسبوك واستقبال الاستفسارات يخضعان أيضًا لشروط Meta.
           </Ar>
         </Section>
 
@@ -168,15 +168,15 @@ export default function TermsDoc({ lang = "he" }: { lang?: Lang }) {
         {annualPlanEnabled() && (
           <Section l={lang} heHeading="תשלום שנתי" arHeading="الدفع السنوي" enHeading="Annual Plan">
             <He l={lang}>
-              אפשר לבחור תשלום שנתי: חיוב אחד של {priceHe(annualPriceOf(PLAN_PRICES.launch))} לשנה, במקום {ANNUAL_MONTHS_PAID} חודשים.
+              אפשר לבחור תשלום שנתי: חיוב אחד של {priceHe(annualPriceOf(PLAN_PRICES.launch))} לשנה: משלמים על {ANNUAL_MONTHS_PAID} חודשים ומקבלים 12.
               המעבר נכנס לתוקף בחידוש הבא של המנוי, בלי חיוב כפול. ביטול באמצע שנה ששולמה משאיר את המנוי פעיל עד סוף אותה שנה.
             </He>
             <En l={lang}>
-              You may choose to pay yearly: one charge of NIS {annualPriceOf(PLAN_PRICES.launch)} per year, the price of {ANNUAL_MONTHS_PAID} months. The switch takes effect at your next renewal, never as a double charge.
+              You may choose to pay yearly: one charge of NIS {annualPriceOf(PLAN_PRICES.launch)} per year: you pay for {ANNUAL_MONTHS_PAID} months and get 12. The switch takes effect at your next renewal, never as a double charge.
               Cancelling during a paid year keeps the subscription active until the end of that year.
             </En>
             <Ar l={lang}>
-            يمكن اختيار الدفع السنوي: خصم واحد بقيمة {priceHe(annualPriceOf(PLAN_PRICES.launch))} في السنة، بدلًا من {ANNUAL_MONTHS_PAID} أشهر. يسري الانتقال عند التجديد القادم للاشتراك، بدون خصم مزدوج. الإلغاء خلال سنة مدفوعة يُبقي الاشتراك فعّالًا حتى نهاية تلك السنة.
+            يمكن اختيار الدفع السنوي: خصم واحد بقيمة {priceHe(annualPriceOf(PLAN_PRICES.launch))} في السنة: تدفعين ثمن {ANNUAL_MONTHS_PAID} أشهر وتحصلين على 12 شهرًا. يسري الانتقال عند التجديد القادم للاشتراك، بدون خصم مزدوج. الإلغاء خلال سنة مدفوعة يُبقي الاشتراك فعّالًا حتى نهاية تلك السنة.
           </Ar>
         </Section>
         )}
@@ -322,6 +322,18 @@ export default function TermsDoc({ lang = "he" }: { lang?: Lang }) {
           </En>
           <Ar l={lang}>
             عندما تدفع زبونة لمصلحة عبر رابط دفع أو صفحة حجز موعد تابعة لـ Kalmea، يكون البائع هو المصلحة، وتوفّر لها Kalmea التكنولوجيا فقط. تتمّ المقاصّة في صفحة آمنة لشركة Grow، ويصدر الإيصال عن المصلحة. تُقدَّم الخدمة (العلاج) من قِبل المصلحة في موعد الدور المحدّد وفي مكان المصلحة. الإلغاء والاسترداد: وفقًا لسياسة الإلغاء الخاصة بالمصلحة التي تُعرض قبل الدفع، ووفقًا لقانون حماية المستهلك، 5741-1981. الموعد الذي حُجز عبر الإنترنت يمكن إلغاؤه خلال 14 يومًا من الحجز، إذا تمّ الإلغاء قبل يومَي عمل على الأقل من موعد الدور، ورسوم الإلغاء في هذه الحالة لا تتجاوز 5% من السعر أو 100 ₪، أيّهما أقل. الإكرامية (البقشيش) التي تُسجَّل في الدفع تعود للمصلحة وتُدرج في مستند الدفع الخاص بها، والإبلاغ عنها لسلطات الضرائب من مسؤولية المصلحة. الأسئلة حول دفع أو علاج تُوجَّه إلى المصلحة، ويمكن التوجّه إلينا أيضًا.
+          </Ar>
+        </Section>
+
+        <Section l={lang} id="governing-language" heHeading="הנוסח הקובע" arHeading="النسخة المعتمدة" enHeading="Governing Language">
+          <He l={lang}>
+            תנאים אלה מתפרסמים בעברית, בערבית ובאנגלית. אם יש סתירה או אי-התאמה בין הנוסחים, הנוסח העברי הוא הקובע.
+          </He>
+          <En l={lang}>
+            These terms are published in Hebrew, Arabic and English. If the versions conflict or differ, the Hebrew version prevails.
+          </En>
+          <Ar l={lang}>
+            تُنشر هذه الشروط بالعبرية والعربية والإنجليزية. في حال وجود تعارض أو اختلاف بين النسخ، تكون النسخة العبرية هي المعتمدة.
           </Ar>
         </Section>
 
