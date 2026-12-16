@@ -118,6 +118,37 @@ const EDITION_EN = {
   "עוצמות וזמנים מדויקים תמיד לפי היצרן וההסמכה שלך.": "Exact settings and times always follow the manufacturer and your training."
 };
 
+// Her personal PDF copy (app/api/protocol-book/pdf): only for full access (a bought book or a paying business; the server checks
+// again). Each copy is stamped with her name for this request, which takes a few seconds, so the button says it is preparing.
+function PdfDownload({ ed, pcDeep, pcTint, pc }) {
+  const [st, setSt] = useState("idle"); // idle | busy | error
+  const go = async () => {
+    if (st === "busy") return;
+    setSt("busy");
+    try {
+      const r = await fetch(`/api/protocol-book/pdf?lang=${ed}`, { cache: "no-store" });
+      if (!r.ok) throw new Error(String(r.status));
+      const url = URL.createObjectURL(await r.blob());
+      const a = document.createElement("a");
+      a.href = url; a.download = `kalmea-512-protocols-${ed}.pdf`;
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 60000);
+      setSt("idle");
+    } catch { setSt("error"); }
+  };
+  return (
+    <section data-testid="book-pdf" style={{ background: pcTint, border: `1px solid ${pc}55`, borderRadius: "var(--r-lg)", padding: "12px 14px", marginBottom: 16, display: "flex", alignItems: "center", gap: 12, flexWrap: "wrap" }}>
+      <p style={{ flex: 1, minWidth: 180, fontSize: "var(--t-sm)", color: pcDeep, lineHeight: 1.6, margin: 0 }}>
+        {st === "error" ? tr("ההורדה לא הצליחה. אפשר לנסות שוב בעוד רגע.") : tr("עותק אישי עם השם שלך, בשפה שבחרת למעלה. לא להעביר הלאה.")}
+      </p>
+      <button type="button" onClick={go} disabled={st === "busy"} data-testid="book-pdf-btn" aria-busy={st === "busy"}
+        style={{ minHeight: 44, padding: "10px 16px", borderRadius: "var(--r-sm)", border: `1px solid ${pcDeep}`, background: "var(--surface)", color: pcDeep, fontWeight: 700, fontSize: "var(--t-sm)", cursor: st === "busy" ? "wait" : "pointer", fontFamily: "inherit", whiteSpace: "nowrap" }}>
+        {st === "busy" ? tr("מכינה עותק אישי…") : tr("הורדת הספר בקובץ PDF")}
+      </button>
+    </section>
+  );
+}
+
 function ProtocolView({ data, ed }) {
   const forms = data.forms || {};
   const h = (s) => bookHtml(s, (id) => (forms[id] && (forms[id][ed] || forms[id].he)) || id);
@@ -311,6 +342,7 @@ export default function ProtocolBook512({ full: planFull, onClose, onContact, pc
                   : tr("בחודש הניסיון פתוחים לך {0} פרוטוקולים לדוגמה. כשממשיכים עם Kalmea נפתחים כל {1}.", [SAMPLE_IDS.length, BOOK_COUNT])}
               </p>
             </section>
+            {full && <PdfDownload ed={ed} pcDeep={pcDeep} pcTint={pcTint} pc={pc} />}
             {extra}
             {!full && (
               <section style={{ marginBottom: 18 }}>

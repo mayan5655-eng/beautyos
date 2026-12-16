@@ -17,7 +17,7 @@ export const BOOK_COPY: Dict = {
   b1: { he: 'טיפולי פנים, פילינג, מכשירים, שעווה, ריסים, ציפורניים וגוף', ar: 'علاجات وجه، تقشير، أجهزة، شمع، رموش، أظافر وجسم', en: 'Facials, peels, devices, waxing, lashes, nails and body' },
   b2: { he: 'למי הטיפול מתאים, מתי לא לטפל, ומה אומרים ללקוחה', ar: 'لمين العلاج مناسب، إمتى ما بنعالج، وشو بنحكي للزبونة', en: 'Who each treatment suits, when not to treat, and what to tell your client' },
   b3: { he: 'בעברית, בערבית ובאנגלית, עם חיפוש לפי שם הטיפול', ar: 'بالعربي، بالعبري وبالإنجليزي، مع بحث حسب اسم العلاج', en: 'In English, Hebrew and Arabic, with search by treatment name' },
-  b4: { he: 'נפתח בטלפון, בכניסה אישית עם אימייל וסיסמה', ar: 'بينفتح بالتلفون، بدخول شخصي بالإيميل وكلمة السر', en: 'Opens on your phone, with your own email and password' },
+  b4: { he: 'גישה באפליקציה בכניסה אישית, וגם קובץ PDF אישי להורדה', ar: 'دخول بالتطبيق بحساب شخصي، وكمان ملف PDF شخصي للتنزيل', en: 'App access with your own login, plus a personal PDF to download' },
   price: { he: `${BOOK_PRICE} ₪`, ar: `${BOOK_PRICE} ₪`, en: `₪${BOOK_PRICE}` },
   listPrice: { he: `במקום ${BOOK_LIST_PRICE} ₪`, ar: `بدل ${BOOK_LIST_PRICE} ₪`, en: `instead of ₪${BOOK_LIST_PRICE}` },
   priceNote: { he: 'תשלום אחד, בלי מנוי', ar: 'دفعة وحدة، بدون اشتراك', en: 'One payment, no subscription' },

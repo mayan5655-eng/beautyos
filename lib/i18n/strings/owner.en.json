@@ -4397,5 +4397,9 @@
  "שולמו על התורים האלה": "paid for these appointments",
  "תור שלקוחה קבעה לבד דרך הקישור": "appointment a client booked herself through your link",
  "תורים שלקוחות קבעו לבד דרך הקישור": "appointments clients booked themselves through your link",
- "עוד {0} {1} ב-{2}": "{0} more {1} for {2}"
+ "עוד {0} {1} ב-{2}": "{0} more {1} for {2}",
+ "הורדת הספר בקובץ PDF": "Download the book as a PDF",
+ "מכינה עותק אישי…": "Preparing your personal copy…",
+ "עותק אישי עם השם שלך, בשפה שבחרת למעלה. לא להעביר הלאה.": "A personal copy with your name, in the language chosen above. Please don't pass it on.",
+ "ההורדה לא הצליחה. אפשר לנסות שוב בעוד רגע.": "The download didn't work. Try again in a moment."
 }

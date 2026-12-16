@@ -80,7 +80,7 @@ ok('the API route reads the plan from the session business and checks access bef
   const acc = fs.readFileSync('app/api/protocol-book/access.ts', 'utf8');
   assert.match(acc, /get_user_tenant_id/);
   assert.match(acc, /\.eq\('id', tenantId\)/);
-  assert.match(acc, /if \(bookAccess\(row\) === 'full'\) return 'full';/, 'the plan decides first, exactly as before');
+  assert.match(acc, /if \(bookAccess\(row\) === 'full'\) return \{ access: 'full', \.\.\.base \};/, 'the plan decides first, exactly as before');
   assert.match(acc, /hasBookAccess\(userId,/, 'a purchase can only add access');
   assert.match(src, /IDS\.has\(id\)/);
   const check = src.indexOf('protocolOpen(id, access)');

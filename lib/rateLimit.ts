@@ -74,6 +74,14 @@ export const RATE_POLICIES = {
     tenantMessage: (m: string) => `יש כרגע עומס בבקשות תשלום לעסק. אפשר לנסות שוב ${m}, או לשלם בעסק.`,
   },
 
+  // Her personal PDF copy of "512 פרוטוקולים" (app/api/protocol-book/pdf): each request builds a stamped copy of a large file.
+  'book-pdf': {
+    perIp: { limit: 12, windowMs: 60 * MINUTE },
+    perTenant: { limit: 1000, windowMs: 60 * MINUTE },
+    ipMessage: (m: string) => `הורדת יותר מדי פעמים מהמכשיר הזה. אפשר לנסות שוב ${m}.`,
+    tenantMessage: (m: string) => `הורדת יותר מדי פעמים. אפשר לנסות שוב ${m}.`,
+  },
+
   // "512 פרוטוקולים" sold on its own (app/api/book-sale/start, /claim): each press opens a Grow page or tries a password link.
   'book-sale': {
     perIp: { limit: 8, windowMs: 10 * MINUTE },
