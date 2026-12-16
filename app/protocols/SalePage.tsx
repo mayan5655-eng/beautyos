@@ -5,11 +5,31 @@
 // payment page on her own account (/api/book-sale/start, lib/bookSale.ts). Shown only while BOOK_SALE_ENABLED is on (app/protocols/page.tsx).
 // After paying, Grow sends the buyer to /protocols/welcome. When the payment page cannot open, the WhatsApp line is the way to buy.
 import { useEffect, useState } from 'react';
+import Image from 'next/image';
+import type React from 'react';
 import { BOOK_COPY } from '@/lib/bookSaleCopy';
 import { useT, DocumentLang } from '@/lib/i18n/react';
 import { sitePath, type Lang } from '@/lib/i18n/core';
 import { KALMEA_SUPPORT_WHATSAPP } from '@/lib/support';
 import { BookFrame, btn, card, field, label, small, ink } from './bookUi';
+import p31he from '@/data/protocol-book/he/03-01-classic-deep-cleansing.json';
+import p31ar from '@/data/protocol-book/ar/03-01-classic-deep-cleansing.json';
+import p31en from '@/data/protocol-book/en/03-01-classic-deep-cleansing.json';
+import BOOK_INDEX from '@/lib/protocolBook/index.json';
+
+// The real protocol 3.1, one of the five free samples (lib/protocolBook.ts SAMPLE_IDS), so showing it here gives nothing paid away. Its [[glossary]] marks are shown as plain words.
+type Preview = { number: string; title: string; subtitle: string; glance: string[][]; say: string[][]; mistakes: string[][] };
+const PREVIEW: Record<Lang, Preview> = { he: p31he as Preview, ar: p31ar as Preview, en: p31en as Preview };
+const plain = (s: string) => String(s).replace(/\[\[([^\]]+)\]\]/g, '$1').replace(/<[^>]+>/g, '');
+
+// Contents in nine groups of chapters; each count is the number of protocols in those chapters in the book's index (512 in all).
+const GROUP_CHAPTERS: Array<[key: string, chapters: number[]]> = [
+  ['g1', [2]], ['g2', [3, 4, 5, 12, 13, 14]], ['g3', [6, 7]], ['g4', [8, 9, 10, 11]], ['g5', [15, 16]], ['g6', [17]],
+  ['g7', [18, 19, 20]], ['g8', [21, 22, 23]], ['g9', [24, 25]],
+];
+const GROUPS: Array<[key: string, count: number]> = GROUP_CHAPTERS.map(([k, chs]) => [k, BOOK_INDEX.protocols.filter((x) => chs.includes(x.ch)).length]);
+const gold = '#C2A06B';
+const h2: React.CSSProperties = { fontSize: 22, fontWeight: 900, margin: '28px 0 4px', textAlign: 'center', lineHeight: 1.3 };
 
 export default function SalePage({ lang }: { lang: Lang }) {
   const t = useT(BOOK_COPY, lang);
@@ -25,6 +45,7 @@ export default function SalePage({ lang }: { lang: Lang }) {
 
   const wa = `https://wa.me/${KALMEA_SUPPORT_WHATSAPP}?text=${encodeURIComponent(t('waText'))}`;
   const readPath = sitePath('/protocols/read', lang);
+  const preview = PREVIEW[lang] ?? PREVIEW.he;
 
   async function submit(e: React.FormEvent) {
     e.preventDefault();
@@ -49,23 +70,93 @@ export default function SalePage({ lang }: { lang: Lang }) {
   return (
     <BookFrame lang={lang}>
       <DocumentLang lang={lang} />
-      <div style={{ width: 64, height: 3, background: '#C2A06B', borderRadius: 2, margin: '8px auto 18px' }} aria-hidden="true" />
-      <p style={{ textAlign: 'center', fontSize: 15, fontWeight: 600, margin: 0, color: '#4B5A50' }}>{t('kicker')}</p>
-      <h1 className="serif" data-testid="book-sale-title" style={{ textAlign: 'center', fontSize: 40, lineHeight: 1.15, margin: '6px 0 10px', fontWeight: 900 }}>{t('title')}</h1>
-      <p style={{ textAlign: 'center', fontSize: 17, lineHeight: 1.7, margin: '0 0 6px' }}>{t('lead')}</p>
+      <header style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 12, marginBottom: 14 }}>
+        <a href={sitePath('/', lang)} aria-label="Kalmea"><Image src="/kalmea-wordmark.png" alt="Kalmea" width={120} height={35} priority /></a>
+        <a href="#buy" style={{ background: ink, color: 'var(--k-cream, #FBF8F1)', borderRadius: 999, padding: '8px 16px', fontSize: 14, fontWeight: 700, textDecoration: 'none' }}>{t('buy')}</a>
+      </header>
 
-      <ul style={{ ...card, listStyle: 'none', padding: '14px 18px' }}>
-        {(['b1', 'b2', 'b3', 'b4'] as const).map((k) => (
-          <li key={k} style={{ display: 'flex', gap: 10, alignItems: 'baseline', padding: '6px 0', fontSize: 16, lineHeight: 1.6 }}>
-            <span aria-hidden="true" style={{ color: '#C2A06B', fontWeight: 900 }}>✓</span><span>{t(k)}</span>
+      <Image src={`/book/book-cover-${lang}.webp`} alt={`${t('bookName')} · ${t('bookSub')}`} width={1400} height={1750} priority sizes="(max-width: 560px) 100vw, 520px"
+        style={{ width: '100%', height: 'auto', borderRadius: 22, display: 'block' }} />
+      <h1 className="serif" data-testid="book-sale-title" style={{ textAlign: 'center', fontSize: 38, lineHeight: 1.15, margin: '18px 0 4px', fontWeight: 900 }}>{t('bookName')}</h1>
+      <p style={{ textAlign: 'center', fontSize: 18, fontWeight: 600, margin: 0, color: '#4B5A50' }}>{t('bookSub')}</p>
+      <p style={{ textAlign: 'center', fontSize: 17, lineHeight: 1.7, margin: '12px 0 16px' }}>{t('heroLine')}</p>
+      <a href="#buy" style={{ ...btn, display: 'flex', alignItems: 'center', justifyContent: 'center', textDecoration: 'none' }} data-testid="book-sale-cta-top">{t('buy')} · {t('price')}</a>
+      <p style={{ ...small, textAlign: 'center' }}>{t('launch')} · <s>{t('listPrice')}</s> · {t('priceNote')}</p>
+
+      <ul style={{ listStyle: 'none', margin: '22px 0', padding: '14px 10px', background: ink, color: 'var(--k-cream, #FBF8F1)', borderRadius: 18, display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10 }}>
+        {(['bar1', 'bar2', 'bar3', 'bar4'] as const).map((k) => (
+          <li key={k} style={{ textAlign: 'center', fontSize: 14, fontWeight: 700, lineHeight: 1.4, padding: '4px 0' }}>{t(k)}</li>
+        ))}
+      </ul>
+
+      <h2 style={h2}>{t('whoTitle')}</h2>
+      <p style={{ textAlign: 'center', fontSize: 15, lineHeight: 1.7, margin: '6px 0 0', color: '#4B5A50' }}>{t('whoLevels')}</p>
+      {(['Beg', 'Adv'] as const).map((k) => (
+        <section key={k} style={card}>
+          <p className="serif" style={{ margin: '0 0 6px', fontSize: 19, fontWeight: 900, color: k === 'Beg' ? ink : '#8A3B2E' }}>{t(`who${k}Title`)}</p>
+          <p style={{ margin: 0, fontSize: 16, lineHeight: 1.7 }}>{t(`who${k}`)}</p>
+        </section>
+      ))}
+
+      <h2 id="peek" style={h2}>{t('previewTitle')}</h2>
+      <section style={{ ...card, padding: 0, overflow: 'hidden' }} data-testid="book-sale-preview">
+        <div style={{ background: ink, color: 'var(--k-cream, #FBF8F1)', padding: '16px 18px' }}>
+          <p style={{ margin: 0, fontSize: 13, opacity: 0.8 }}>{preview.number}</p>
+          <p className="serif" style={{ margin: '2px 0 6px', fontSize: 21, fontWeight: 900, lineHeight: 1.3 }}>{plain(preview.title)}</p>
+          <p style={{ margin: 0, fontSize: 14, lineHeight: 1.6, opacity: 0.92 }}>{plain(preview.subtitle)}</p>
+        </div>
+        <dl style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 0, margin: 0 }}>
+          {preview.glance.slice(0, 6).map(([k, v]) => (
+            <div key={k} style={{ padding: '10px 14px', borderBottom: '1px solid #F2ECE1' }}>
+              <dt style={{ fontSize: 12, color: '#6B7A70' }}>{plain(k)}</dt>
+              <dd style={{ margin: 0, fontSize: 15, fontWeight: 700 }}>{plain(v)}</dd>
+            </div>
+          ))}
+        </dl>
+        <div style={{ padding: '14px 18px' }}>
+          <p style={{ margin: '0 0 6px', fontSize: 14, fontWeight: 800, color: gold }}>{t('previewSay')}</p>
+          {preview.say.slice(0, 2).map(([when, line]) => (
+            <p key={when} style={{ margin: '0 0 8px', fontSize: 15, lineHeight: 1.6 }}><b>{plain(when)}:</b> {plain(line)}</p>
+          ))}
+          <p style={{ margin: '10px 0 6px', fontSize: 14, fontWeight: 800, color: '#8A3B2E' }}>{t('previewMistake')}</p>
+          <p style={{ margin: 0, fontSize: 15, lineHeight: 1.6 }}>✗ {plain(preview.mistakes[0][0])}</p>
+          <p style={{ margin: '4px 0 0', fontSize: 15, lineHeight: 1.6 }}><b>{t('previewFix')}:</b> {plain(preview.mistakes[0][1])}</p>
+        </div>
+      </section>
+      <p style={{ textAlign: 'center', fontSize: 15, fontWeight: 600, margin: 0 }}>{t('previewMore')}</p>
+
+      <h2 style={h2}>{t('contentsTitle')}</h2>
+      <ul style={{ ...card, listStyle: 'none', padding: '8px 18px' }} data-testid="book-sale-contents">
+        {GROUPS.map(([k, n]) => (
+          <li key={k} style={{ display: 'flex', justifyContent: 'space-between', gap: 12, padding: '9px 0', fontSize: 15, lineHeight: 1.5, borderBottom: k === 'g9' ? 'none' : '1px solid #F2ECE1' }}>
+            <span>{t(k)}</span><b style={{ whiteSpace: 'nowrap' }}><bdi>{n}</bdi></b>
           </li>
         ))}
       </ul>
 
-      <section style={{ ...card, textAlign: 'center', background: 'var(--k-petal, #FBEDE9)', borderColor: '#F0D6CF' }} aria-label={t('price')}>
+      <section style={{ ...card, padding: 0, overflow: 'hidden', marginTop: 28 }} data-testid="book-sale-about">
+        <Image src="/landing/photo-maayan-treatment.jpg" alt={t('aboutSign')} width={1100} height={1348} sizes="(max-width: 560px) 100vw, 520px"
+          style={{ width: '100%', height: 300, objectFit: 'cover', objectPosition: 'center 22%', display: 'block' }} />
+        <div style={{ padding: '16px 18px 18px' }}>
+          <p className="serif" style={{ margin: '0 0 8px', fontSize: 20, fontWeight: 900 }}>{t('aboutTitle')}</p>
+          <p style={{ margin: 0, fontSize: 16, lineHeight: 1.8 }}>{t('aboutText')}</p>
+          <p style={{ margin: '10px 0 0', fontSize: 14, fontWeight: 700, color: gold }}>{t('aboutSign')}</p>
+        </div>
+      </section>
+
+      <h2 style={h2}>{t('purchaseTitle')}</h2>
+      <section id="buy" style={{ ...card, textAlign: 'center', background: 'var(--k-petal, #FBEDE9)', borderColor: '#F0D6CF', scrollMarginTop: 16 }} aria-label={t('price')}>
+        <p style={{ margin: '0 0 4px', fontSize: 14, fontWeight: 800, color: '#8A3B2E' }}>{t('launch')}</p>
         <p data-testid="book-sale-price" style={{ margin: 0, fontSize: 40, fontWeight: 900, lineHeight: 1.1 }}><bdi>{t('price')}</bdi></p>
         <p style={{ margin: '4px 0 0', fontSize: 16 }}><s><bdi>{t('listPrice')}</bdi></s></p>
         <p style={{ margin: '6px 0 0', fontSize: 15, fontWeight: 600 }}>{t('priceNote')}</p>
+        <ul style={{ listStyle: 'none', padding: 0, margin: '12px 0 0', textAlign: 'start' }}>
+          {(['b3', 'b4'] as const).map((k) => (
+            <li key={k} style={{ display: 'flex', gap: 8, alignItems: 'baseline', padding: '3px 0', fontSize: 15, lineHeight: 1.6 }}>
+              <span aria-hidden="true" style={{ color: gold, fontWeight: 900 }}>✓</span><span>{t(k)}</span>
+            </li>
+          ))}
+        </ul>
       </section>
 
       {cancelled && <p role="status" style={{ ...small, fontSize: 15, color: '#8A3B2E', textAlign: 'center' }}>{t('cancelled')}</p>}
@@ -87,6 +178,17 @@ export default function SalePage({ lang }: { lang: Lang }) {
         <p style={{ ...small, textAlign: 'center' }}>{t('payNote')}</p>
         {payFailed && <p style={{ textAlign: 'center', margin: '10px 0 0' }}><a href={wa} target="_blank" rel="noopener" style={{ color: ink, fontWeight: 700 }}>{t('whatsapp')}</a></p>}
       </form>
+
+      <h2 style={h2}>{t('faqTitle')}</h2>
+      <div style={{ ...card, padding: '6px 18px' }}>
+        {(['1', '2', '3', '4'] as const).map((n) => (
+          <details key={n} style={{ padding: '10px 0', borderBottom: n === '4' ? 'none' : '1px solid #F2ECE1' }}>
+            <summary style={{ fontSize: 16, fontWeight: 700, cursor: 'pointer' }}>{t(`q${n}`)}</summary>
+            <p style={{ margin: '6px 0 0', fontSize: 15, lineHeight: 1.6 }}>{t(`a${n}`)}</p>
+          </details>
+        ))}
+      </div>
+      <a href="#buy" style={{ ...btn, display: 'flex', alignItems: 'center', justifyContent: 'center', textDecoration: 'none', marginTop: 8 }}>{t('buy')} · {t('price')}</a>
 
       <p style={{ textAlign: 'center', fontSize: 15, margin: '18px 0 6px' }}>
         {t('join')} <a href={sitePath('/signup', lang)} style={{ color: ink, fontWeight: 700 }}>{t('joinLink')}</a>

@@ -239,4 +239,12 @@ await ok('the live 1 ₪ test is admin only, charges TEST_AMOUNT through the sam
   assert.doesNotMatch(r, /bookSaleEnabled\(/);
 });
 
+await ok('the public sale page previews only a free sample protocol, never paid content', async () => {
+  const { SAMPLE_IDS } = await import('./lib/protocolBook.ts');
+  const page = fs.readFileSync('app/protocols/SalePage.tsx', 'utf8');
+  const used = [...page.matchAll(/data\/protocol-book\/(?:he|ar|en)\/([\w-]+)\.json/g)].map((m) => m[1]);
+  assert.ok(used.length > 0);
+  for (const id of used) assert.ok(SAMPLE_IDS.includes(id), `${id} is not a free sample`);
+});
+
 console.log(`${n} ok`);
