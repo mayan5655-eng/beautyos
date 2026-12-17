@@ -74,7 +74,8 @@ assert.ok(/return NextResponse\.json\(\{ success: true, saved \}\)/.test(route),
 assert.ok(route.includes('isReservedTestNumber'), 'test numbers never ring her phone');
 const ui = fs.readFileSync('app/calculator/MoneyCalculator.tsx', 'utf8');
 assert.ok(ui.includes('/api/calculator-lead') && ui.includes('/signup?utm_source='), 'form posts the lead, CTA goes to signup with attribution');
-assert.ok(!ui.includes('MetaPixel'), 'no Meta pixel here (pixel only on the landing and signup)');
+// Owner 2026-12-17 (conversion campaigns): Kalmea's own pixel runs here too, after consent, with one Lead and no parameters (test-meta-pixel.ts).
+assert.ok(ui.includes('<MetaPixel lang={lang} />') && /if \(res\.ok\) trackLead\(\);/.test(ui), 'Kalmea pixel with consent, Lead only after the server took the lead');
 const sql = fs.readFileSync('supabase/migrations/pending/add_calculator_leads_2026-12-15.sql', 'utf8');
 assert.ok(sql.includes('enable row level security') && sql.includes('revoke all on public.calculator_leads from anon, authenticated'), 'deny-all table');
 

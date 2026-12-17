@@ -3,7 +3,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
-import { metaPixelId, ensureFbq, trackPageView, trackCompleteRegistration, _resetMetaPixelForTests, readAdConsent, saveAdConsent, AD_CONSENT_KEY, META_PIXEL_PATHS, META_PIXEL_SCRIPT_SRC } from './lib/metaPixel.ts';
+import { metaPixelId, ensureFbq, trackPageView, trackCompleteRegistration, trackLead, _resetMetaPixelForTests, readAdConsent, saveAdConsent, AD_CONSENT_KEY, META_PIXEL_PATHS, META_PIXEL_SCRIPT_SRC } from './lib/metaPixel.ts';
 import { buildCsp, securityHeaders } from './lib/securityHeaders.ts';
 
 let n = 0;
@@ -39,7 +39,7 @@ ok('env set: only the pixel paths allow Meta; every other page still never names
   assert.ok(!buildCsp({ env: ON, grow: true }).includes('facebook'), 'nor the /pay policy');
   const hdr = securityHeaders({ env: ON, pixel: true }).find((h) => h.key === 'Content-Security-Policy')!.value;
   assert.equal(hdr, csp);
-  assert.deepEqual([...META_PIXEL_PATHS], ['/', '/signup', '/ar', '/en', '/signup/ar', '/signup/en']);
+  assert.deepEqual([...META_PIXEL_PATHS], ['/', '/signup', '/ar', '/en', '/signup/ar', '/signup/en', '/calculator', '/calculator/ar', '/calculator/en']);
   const cfg = code('next.config.ts');
   assert.ok(/metaPixelId\(\)\s*\?\s*META_PIXEL_PATHS\.map\(\(source\) => \(\{ source, headers: securityHeaders\(\{[^}]*pixel: true \}\) \}\)\)\s*:\s*\[\]/.test(cfg), 'next.config adds the pixel policy for those paths only, and only when the id is set');
 });
@@ -71,7 +71,7 @@ ok('only the landing and the signup page mount it; never the layout, the app or 
     }
   };
   walk('app');
-  assert.deepEqual(users.sort(), ['app/LandingPage.jsx', 'app/signup/SignupForm.tsx'], 'the landing (kalmea.app root) and /signup');
+  assert.deepEqual(users.sort(), ['app/LandingPage.jsx', 'app/calculator/MoneyCalculator.tsx', 'app/signup/SignupForm.tsx'], 'the landing (kalmea.app root), /signup and the money calculator');
   assert.ok(!fs.readFileSync('app/layout.tsx', 'utf8').includes('MetaPixel'), 'not in the root layout (that would cover every booking page)');
   for (const f of ['app/[slug]/page.tsx', 'app/PublicLandingPage.tsx', 'app/BookingPage.jsx', 'app/pay/[token]/page.tsx', 'app/pay/[token]/PayClient.jsx', 'app/beautyos.jsx']) {
     if (fs.existsSync(f)) assert.ok(!/MetaPixel|metaPixel|fbq/.test(fs.readFileSync(f, 'utf8')), `${f} is never tracked`);
@@ -125,6 +125,25 @@ ok('CompleteRegistration fires only after the server accepted a new account', ()
   assert.ok(before.lastIndexOf('identities.length === 0') > before.lastIndexOf('if (error) {'), 'and after the already-registered branch returns');
   assert.ok(/if \(data\.user\) trackCompleteRegistration\(\)/.test(s), 'only with a user back from the server');
   assert.equal(s.split('trackCompleteRegistration(').length - 1, 1, 'one call site');
+});
+
+ok('Lead: only after consent, once, no parameters, and only after the calculator server took the lead', () => {
+  _resetMetaPixelForTests();
+  store.clear();
+  assert.equal(trackLead(ID, {} as any), false, 'no consent: nothing');
+  saveAdConsent('yes');
+  const w: any = {};
+  assert.equal(trackLead(null, w), false, 'id empty: a no-op');
+  assert.equal(trackLead(ID, w), true);
+  assert.equal(trackLead(ID, w), false, 'once per page life');
+  assert.deepEqual([...w.fbq.queue.at(-1)], ['track', 'Lead'], 'no parameters: no name, phone or numbers');
+  _resetMetaPixelForTests();
+  const s = code('app/calculator/MoneyCalculator.tsx');
+  const at = s.indexOf('trackLead()');
+  assert.ok(at > s.indexOf("if (res.status === 429)"), 'after the rejected-input and rate-limit branches return');
+  assert.ok(/if \(res\.ok\) trackLead\(\);/.test(s), 'only when the server answered ok');
+  assert.equal(s.split('trackLead(').length - 1, 1, 'one call site');
+  assert.ok(s.includes('<MetaPixel lang={lang} />'), 'the consent bar and PageView on the calculator, in its language');
 });
 
 ok('privacy: the paragraph exists and shows only while the pixel is on', () => {
