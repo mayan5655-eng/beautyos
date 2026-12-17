@@ -209,13 +209,15 @@ export async function applyBookNotification(purchaseId: string, raw: Record<stri
 }
 
 // ── 3. The welcome page ────────────────────────────────────────────────────────────────────────────────────────────────────────
+// paid: what a Grow purchase cost, on the states where the payment went through. Only the welcome page's Meta Pixel Purchase
+// event reads it (lib/metaPixel.ts trackPurchase). A manual grant (her admin screen) is not a sale and has none.
 export type WelcomeState =
   | { state: 'invalid' }
   | { state: 'waiting' }                                  // Grow has not confirmed yet: the page checks again
   | { state: 'failed' }
-  | { state: 'review' }                                   // paid, account not linked yet: she will hear from Kalmea
-  | { state: 'choose-password'; email: string; lang: BookLang }
-  | { state: 'login'; email: string; lang: BookLang };    // an existing account, or the password was already chosen
+  | { state: 'review'; paid?: number }                    // paid, account not linked yet: she will hear from Kalmea
+  | { state: 'choose-password'; email: string; lang: BookLang; paid?: number }
+  | { state: 'login'; email: string; lang: BookLang; paid?: number };    // an existing account, or the password was already chosen
 
 export async function welcomeState(purchaseId: unknown, token: unknown, repo: BookRepo): Promise<WelcomeState> {
   if (!validPurchaseId(purchaseId) || !validClaimToken(token)) return { state: 'invalid' };
@@ -223,9 +225,10 @@ export async function welcomeState(purchaseId: unknown, token: unknown, repo: Bo
   if (!row || !row.claim_hash || row.claim_hash !== hashClaimToken(token)) return { state: 'invalid' };
   if (row.status === 'pending') return { state: 'waiting' };
   if (row.status === 'failed' || row.status === 'revoked') return { state: 'failed' };
-  if (row.status === 'needs_review' || !row.user_id) return { state: 'review' };
-  if (row.existing_user || row.claimed_at) return { state: 'login', email: row.email, lang: row.lang };
-  return { state: 'choose-password', email: row.email, lang: row.lang };
+  const paid = row.source === 'grow' && row.amount > 0 && (row.status === 'granted' || row.status === 'needs_review') ? { paid: row.amount } : {};
+  if (row.status === 'needs_review' || !row.user_id) return { state: 'review', ...(row.status === 'needs_review' ? paid : {}) };
+  if (row.existing_user || row.claimed_at) return { state: 'login', email: row.email, lang: row.lang, ...paid };
+  return { state: 'choose-password', email: row.email, lang: row.lang, ...paid };
 }
 
 export async function claimBookAccount(purchaseId: unknown, token: unknown, password: unknown, d: { repo: BookRepo; accounts: BookAccounts; now?: () => Date }): Promise<{ ok: true; email: string } | { ok: false; reason: 'invalid' | 'password' | 'used' }> {

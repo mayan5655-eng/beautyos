@@ -153,7 +153,7 @@ await ok('a confirmed payment grants the book to a NEW account, marks its busine
 await ok('the password is chosen once, with the token only', async () => {
   const s = await started();
   await applyBookNotification(s.row.id, notice('proc1', 149), s.d);
-  assert.deepEqual(await welcomeState(s.row.id, s.k, s.repo), { state: 'choose-password', email: 'dana@example.com', lang: 'ar' });
+  assert.deepEqual(await welcomeState(s.row.id, s.k, s.repo), { state: 'choose-password', email: 'dana@example.com', lang: 'ar', paid: 149 }, 'paid: what Grow charged, for the pixel Purchase event');
   assert.deepEqual(await welcomeState(s.row.id, 'f'.repeat(48), s.repo), { state: 'invalid' });
   assert.deepEqual(await claimBookAccount(s.row.id, s.k, 'short', s.d), { ok: false, reason: 'password' });
   assert.deepEqual(await claimBookAccount(s.row.id, 'f'.repeat(48), 'a-good-password', s.d), { ok: false, reason: 'invalid' });
@@ -183,7 +183,7 @@ await ok('a paid row whose account could not be made goes to her review list, an
   assert.equal(await applyBookNotification(s.row.id, notice('proc1', 149), { ...s.d, accounts: broken }), 'needs_review');
   assert.equal(s.rows.get(s.row.id)!.status, 'needs_review');
   assert.deepEqual(s.approved, ['tx1'], 'the money is approved even so: she was charged');
-  assert.equal((await welcomeState(s.row.id, s.k, s.repo)).state, 'review');
+  assert.deepEqual(await welcomeState(s.row.id, s.k, s.repo), { state: 'review', paid: 149 }, 'paid even before the account is linked');
   const g = await manualGrant({ purchaseId: s.row.id, adminId: 'admin', origin: 'https://kalmea.app' }, { repo: s.repo, accounts: s.accounts });
   assert.ok(g.ok && /\/protocols\/welcome\/ar\?p=/.test(g.welcomeUrl));
   assert.equal(s.rows.get(s.row.id)!.status, 'granted');
@@ -197,7 +197,9 @@ await ok('manual grant by email: a new account and a link to choose a password; 
   const row = m.rows.get(g.purchaseId)!;
   assert.equal(row.source, 'manual'); assert.equal(row.amount, 0); assert.equal(row.status, 'granted'); assert.equal(row.tenant_id, 'tenant-of-new-user-1');
   const k = new URL(g.welcomeUrl).searchParams.get('k')!;
-  assert.equal((await welcomeState(g.purchaseId, k, m.repo)).state, 'choose-password');
+  const ws = await welcomeState(g.purchaseId, k, m.repo);
+  assert.equal(ws.state, 'choose-password');
+  assert.equal((ws as { paid?: number }).paid, undefined, 'a manual grant is not a sale: no pixel Purchase');
   const again = await manualGrant({ purchaseId: g.purchaseId, adminId: 'admin', origin: 'https://kalmea.app' }, { repo: m.repo, accounts: a.accounts });
   assert.ok(again.ok && again.existing === false);
   assert.equal((await welcomeState(g.purchaseId, k, m.repo)).state, 'invalid', 'the old link stops working');

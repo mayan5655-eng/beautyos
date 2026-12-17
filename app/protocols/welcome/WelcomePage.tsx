@@ -12,8 +12,12 @@ import { useT, DocumentLang } from '@/lib/i18n/react';
 import { sitePath, type Lang } from '@/lib/i18n/core';
 import { KALMEA_SUPPORT_WHATSAPP } from '@/lib/support';
 import { BookFrame, btn, card, field, label, small, ink } from '../bookUi';
+import MetaPixel from '../../MetaPixel';
+import { trackPurchase, metaPixelId } from '@/lib/metaPixel';
 
-type State = { state: 'loading' | 'waiting' | 'failed' | 'review' | 'invalid' | 'choose-password' | 'login'; email?: string };
+const WELCOME_KEY = 'kl_book_welcome';
+
+type State = { state: 'loading' | 'waiting' | 'failed' | 'review' | 'invalid' | 'choose-password' | 'login'; email?: string; paid?: number };
 
 export default function WelcomePage({ lang }: { lang: Lang }) {
   const t = useT(BOOK_COPY, lang);
@@ -23,6 +27,9 @@ export default function WelcomePage({ lang }: { lang: Lang }) {
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState('');
   const q = useRef<{ p: string; k: string }>({ p: '', k: '' });
+  // The Meta Pixel mounts only after the one-time token left the address bar (Meta reads the page address with every event).
+  const [clean, setClean] = useState(false);
+  const [pixelReady, setPixelReady] = useState(false);
   const readPath = sitePath('/protocols/read', lang);
   const loginHref = `${sitePath('/login', lang)}?next=${encodeURIComponent(readPath)}`;
   const wa = `https://wa.me/${KALMEA_SUPPORT_WHATSAPP}?text=${encodeURIComponent(t('waText'))}`;
@@ -30,6 +37,16 @@ export default function WelcomePage({ lang }: { lang: Lang }) {
   useEffect(() => {
     const u = new URLSearchParams(window.location.search);
     q.current = { p: u.get('p') || '', k: u.get('k') || '' };
+    // With Kalmea's pixel on, the token leaves the address bar before the pixel mounts. This tab keeps it (sessionStorage), so a
+    // refresh still opens the same purchase.
+    if (metaPixelId()) {
+      try {
+        if (q.current.p && q.current.k) sessionStorage.setItem(WELCOME_KEY, JSON.stringify(q.current));
+        else { const v = JSON.parse(sessionStorage.getItem(WELCOME_KEY) || 'null'); if (v && typeof v.p === 'string' && typeof v.k === 'string') q.current = { p: v.p, k: v.k }; }
+        if (window.location.search) window.history.replaceState(window.history.state, '', window.location.pathname);
+      } catch { /* blocked storage or history: the pixel then stays off on this page */ }
+      setClean(!window.location.search);
+    }
     let tries = 0;
     let timer: ReturnType<typeof setTimeout> | null = null;
     let alive = true;
@@ -51,6 +68,11 @@ export default function WelcomePage({ lang }: { lang: Lang }) {
     ask();
     return () => { alive = false; if (timer) clearTimeout(timer); };
   }, []);
+
+  // Purchase: only when the server says THIS link's Grow payment went through, once per purchase (lib/metaPixel.ts).
+  useEffect(() => {
+    if (pixelReady && s.paid && q.current.p) trackPurchase(q.current.p, s.paid, 'ILS');
+  }, [pixelReady, s.paid]);
 
   async function choose(e: React.FormEvent) {
     e.preventDefault();
@@ -115,6 +137,7 @@ export default function WelcomePage({ lang }: { lang: Lang }) {
         )}
         {s.state === 'invalid' && <><p style={{ margin: 0, fontSize: 17, textAlign: 'center' }}>{t('wInvalid')}</p>{waLine}</>}
       </div>
+      {clean && <MetaPixel lang={lang} pageView={false} onReady={() => setPixelReady(true)} />}
     </BookFrame>
   );
 }

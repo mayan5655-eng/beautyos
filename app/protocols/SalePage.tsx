@@ -12,6 +12,8 @@ import { useT, DocumentLang } from '@/lib/i18n/react';
 import { sitePath, type Lang } from '@/lib/i18n/core';
 import { KALMEA_SUPPORT_WHATSAPP } from '@/lib/support';
 import { BookFrame, btn, card, field, label, small, ink } from './bookUi';
+import MetaPixel from '../MetaPixel';
+import { trackInitiateCheckout } from '@/lib/metaPixel';
 import p31he from '@/data/protocol-book/he/03-01-classic-deep-cleansing.json';
 import p31ar from '@/data/protocol-book/ar/03-01-classic-deep-cleansing.json';
 import p31en from '@/data/protocol-book/en/03-01-classic-deep-cleansing.json';
@@ -55,7 +57,12 @@ export default function SalePage({ lang }: { lang: Lang }) {
     try {
       const r = await fetch('/api/book-sale/start', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ fullName: name, email, phone, lang }) });
       const j = await r.json().catch(() => ({}));
-      if (r.ok && j.ok && j.url) { window.location.assign(j.url); return; }
+      if (r.ok && j.ok && j.url) {
+        // A moment for Meta's beacon to leave before the page unloads, only when an event was actually sent.
+        if (trackInitiateCheckout()) setTimeout(() => window.location.assign(j.url), 150);
+        else window.location.assign(j.url);
+        return;
+      }
       if (r.status === 429) setErr(t('errBusy'));
       else if (j.reason === 'email') setErr(t('errEmail'));
       else if (j.reason === 'name') setErr(t('errName'));
@@ -196,6 +203,7 @@ export default function SalePage({ lang }: { lang: Lang }) {
       <p style={{ textAlign: 'center', fontSize: 15, margin: 0 }}>
         {t('bought')} <a href={`${sitePath('/login', lang)}?next=${encodeURIComponent(readPath)}`} style={{ color: ink, fontWeight: 700 }} data-testid="book-sale-login">{t('login')}</a>
       </p>
+      <MetaPixel lang={lang} />
     </BookFrame>
   );
 }

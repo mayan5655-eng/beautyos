@@ -3,7 +3,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
-import { metaPixelId, ensureFbq, trackPageView, trackCompleteRegistration, trackLead, _resetMetaPixelForTests, readAdConsent, saveAdConsent, AD_CONSENT_KEY, META_PIXEL_PATHS, META_PIXEL_SCRIPT_SRC } from './lib/metaPixel.ts';
+import { metaPixelId, ensureFbq, trackPageView, trackCompleteRegistration, trackLead, trackInitiateCheckout, trackPurchase, PURCHASES_SENT_KEY, _resetMetaPixelForTests, readAdConsent, saveAdConsent, AD_CONSENT_KEY, META_PIXEL_PATHS, META_PIXEL_SCRIPT_SRC } from './lib/metaPixel.ts';
 import { buildCsp, securityHeaders } from './lib/securityHeaders.ts';
 
 let n = 0;
@@ -39,7 +39,9 @@ ok('env set: only the pixel paths allow Meta; every other page still never names
   assert.ok(!buildCsp({ env: ON, grow: true }).includes('facebook'), 'nor the /pay policy');
   const hdr = securityHeaders({ env: ON, pixel: true }).find((h) => h.key === 'Content-Security-Policy')!.value;
   assert.equal(hdr, csp);
-  assert.deepEqual([...META_PIXEL_PATHS], ['/', '/signup', '/ar', '/en', '/signup/ar', '/signup/en', '/calculator', '/calculator/ar', '/calculator/en']);
+  assert.deepEqual([...META_PIXEL_PATHS], ['/', '/signup', '/ar', '/en', '/signup/ar', '/signup/en', '/calculator', '/calculator/ar', '/calculator/en',
+    '/protocols', '/protocols/ar', '/protocols/en', '/protocols/welcome', '/protocols/welcome/ar', '/protocols/welcome/en']);
+  assert.ok(!META_PIXEL_PATHS.some((p) => p.startsWith('/protocols/read')), 'never the reader itself');
   const cfg = code('next.config.ts');
   assert.ok(/metaPixelId\(\)\s*\?\s*META_PIXEL_PATHS\.map\(\(source\) => \(\{ source, headers: securityHeaders\(\{[^}]*pixel: true \}\) \}\)\)\s*:\s*\[\]/.test(cfg), 'next.config adds the pixel policy for those paths only, and only when the id is set');
 });
@@ -71,7 +73,7 @@ ok('only the landing and the signup page mount it; never the layout, the app or 
     }
   };
   walk('app');
-  assert.deepEqual(users.sort(), ['app/LandingPage.jsx', 'app/calculator/MoneyCalculator.tsx', 'app/signup/SignupForm.tsx'], 'the landing (kalmea.app root), /signup and the money calculator');
+  assert.deepEqual(users.sort(), ['app/LandingPage.jsx', 'app/calculator/MoneyCalculator.tsx', 'app/protocols/SalePage.tsx', 'app/protocols/welcome/WelcomePage.tsx', 'app/signup/SignupForm.tsx'], 'the landing (kalmea.app root), /signup, the money calculator and the book sale + welcome pages');
   assert.ok(!fs.readFileSync('app/layout.tsx', 'utf8').includes('MetaPixel'), 'not in the root layout (that would cover every booking page)');
   for (const f of ['app/[slug]/page.tsx', 'app/PublicLandingPage.tsx', 'app/BookingPage.jsx', 'app/pay/[token]/page.tsx', 'app/pay/[token]/PayClient.jsx', 'app/beautyos.jsx']) {
     if (fs.existsSync(f)) assert.ok(!/MetaPixel|metaPixel|fbq/.test(fs.readFileSync(f, 'utf8')), `${f} is never tracked`);
@@ -93,7 +95,7 @@ ok('consent: nothing until "yes"; "no" and a reset are remembered', () => {
   saveAdConsent(null); assert.equal(readAdConsent(), null);
   store.set(AD_CONSENT_KEY, 'garbage'); assert.equal(readAdConsent(), null, 'anything else counts as not asked');
   const c = code('app/MetaPixel.tsx');
-  assert.ok(/if \(consent !== 'yes'\) return;\s*trackPageView\(id\);/.test(c), 'PageView (and the script) only after "yes"');
+  assert.ok(/if \(consent !== 'yes'\) return;\s*if \(pageView\) trackPageView\(id\);\s*setLoad\(true\);\s*onReady\?\.\(\);/.test(c), 'PageView (and the script, and onReady) only after "yes"');
   assert.ok(c.includes('אישור') && c.includes('לא תודה') && c.includes('href={sitePath("/privacy", lang)}'), 'the bar: accept, decline, details');
   assert.ok(fs.readFileSync('app/privacy/PrivacyDoc.tsx', 'utf8').includes('<AdConsentReset />'), 'privacy offers a way to withdraw');
   const priv = fs.readFileSync('app/privacy/PrivacyDoc.tsx', 'utf8');
@@ -149,10 +151,49 @@ ok('Lead: only after consent, once, no parameters, and only after the calculator
   assert.ok(s.includes('<MetaPixel lang={lang} />'), 'the consent bar and PageView on the calculator, in its language');
 });
 
+ok('InitiateCheckout and Purchase: consent first; Purchase once per purchase, with only value and currency', () => {
+  _resetMetaPixelForTests();
+  store.clear();
+  assert.equal(trackInitiateCheckout(ID, {} as any), false, 'no consent: nothing');
+  assert.equal(trackPurchase('p1', 149, 'ILS', ID, {} as any), false, 'no consent: nothing');
+  saveAdConsent('yes');
+  const w: any = {};
+  assert.equal(trackInitiateCheckout(ID, w), true);
+  assert.equal(trackInitiateCheckout(ID, w), false, 'once per page life');
+  assert.deepEqual([...w.fbq.queue.at(-1)], ['track', 'InitiateCheckout'], 'no parameters');
+  assert.equal(trackPurchase('', 149, 'ILS', ID, w), false, 'no purchase id: nothing');
+  assert.equal(trackPurchase('p1', 0, 'ILS', ID, w), false, 'no amount: nothing');
+  assert.equal(trackPurchase('p1', 149, 'shekel', ID, w), false, 'a currency code only');
+  assert.equal(trackPurchase('p1', 149, 'ILS', ID, w), true);
+  assert.deepEqual([...w.fbq.queue.at(-1)], ['track', 'Purchase', { value: 149, currency: 'ILS' }], 'value and currency only: no id, email or name');
+  assert.equal(trackPurchase('p1', 149, 'ILS', ID, w), false, 'the same purchase never counts twice (a reopened link)');
+  _resetMetaPixelForTests();
+  assert.equal(trackPurchase('p1', 149, 'ILS', ID, w), false, 'not even after a reload');
+  assert.ok(JSON.parse(store.get(PURCHASES_SENT_KEY)!).includes('p1'));
+  assert.equal(trackPurchase('p2', 149, 'ILS', ID, w), true, 'another purchase counts');
+  _resetMetaPixelForTests();
+});
+
+ok('the book pages: InitiateCheckout right before Grow; Purchase only on a paid state, the token gone before the pixel mounts', () => {
+  const sale = code('app/protocols/SalePage.tsx');
+  assert.ok(sale.includes('<MetaPixel lang={lang} />'));
+  assert.ok(/if \(r\.ok && j\.ok && j\.url\) \{[\s\S]{0,120}trackInitiateCheckout\(\)/.test(sale), 'only once the server made the Grow payment page');
+  assert.equal(sale.split('trackInitiateCheckout(').length - 1, 1, 'one call site');
+  const wel = code('app/protocols/welcome/WelcomePage.tsx');
+  assert.ok(/\{clean && <MetaPixel lang=\{lang\} pageView=\{false\} onReady=/.test(wel), 'mounted only once the address is clean, and no PageView there');
+  assert.ok(/window\.history\.replaceState\(window\.history\.state, '', window\.location\.pathname\)/.test(wel), 'the one-time token leaves the address');
+  assert.ok(/setClean\(!window\.location\.search\)/.test(wel), 'clean only when nothing is left in the address');
+  assert.ok(/if \(pixelReady && s\.paid && q\.current\.p\) trackPurchase\(q\.current\.p, s\.paid, 'ILS'\)/.test(wel), 'the amount comes from the server, only on a paid Grow purchase');
+  assert.equal(wel.split('trackPurchase(').length - 1, 1, 'one call site');
+  const book = code('lib/bookSale.ts');
+  assert.ok(/row\.source === 'grow' && row\.amount > 0/.test(book), 'paid only for a Grow sale, never a manual grant');
+});
+
 ok('privacy: the paragraph exists and shows only while the pixel is on', () => {
   const p = fs.readFileSync('app/privacy/PrivacyDoc.tsx', 'utf8');
   assert.ok(/\{metaPixelId\(\) && \(\s*<Section l=\{lang\} heHeading="מדידת מודעות באתר של קלמיה"/.test(p));
   assert.ok(p.includes('לא דפי ההזמנה של העסקים') && p.includes('Meta Pixel') && p.includes('לא נשלחים למטא'));
+  for (const w of ['ספר הפרוטוקולים', 'protocol book', 'كتاب البروتوكولات']) assert.ok(p.includes(w), `the book pages are named: ${w}`);
   const block = p.slice(p.indexOf('מדידת מודעות'), p.indexOf('</Section>', p.indexOf('מדידת מודעות')));
   assert.ok(!block.includes('—'), 'no em dash');
 });

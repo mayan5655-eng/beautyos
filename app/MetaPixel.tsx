@@ -28,7 +28,9 @@ const ownBrowser = () => {
 };
 
 // lang: the page's language (/ar, /en and their sign-up pages); the consent bar speaks it. Hebrew by default.
-export default function MetaPixel({ lang = 'he' }: { lang?: Lang } = {}) {
+// pageView false: load the pixel without a PageView (the book's welcome page, which reports only its Purchase).
+// onReady: called once the visitor has consented and the pixel may be used (not in the owner's own marked browser).
+export default function MetaPixel({ lang = 'he', pageView = true, onReady }: { lang?: Lang; pageView?: boolean; onReady?: () => void } = {}) {
   const tr = siteTrFor(lang);
   const id = metaPixelId();
   const [load, setLoad] = useState(false);
@@ -46,9 +48,12 @@ export default function MetaPixel({ lang = 'he' }: { lang?: Lang } = {}) {
   useEffect(() => {
     if (!id || ownBrowser()) return;
     if (consent !== 'yes') return;
-    trackPageView(id);
+    if (pageView) trackPageView(id);
     setLoad(true);
-  }, [id, consent]);
+    onReady?.();
+    // onReady is read once per consent change on purpose: a new function each render must not fire it again.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [id, consent, pageView]);
 
   if (!id) return null;
   const choose = (v: 'yes' | 'no') => { saveAdConsent(v); setConsent(v); };
