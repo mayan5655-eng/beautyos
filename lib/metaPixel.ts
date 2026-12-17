@@ -2,14 +2,14 @@
 //
 // Meta Pixel for KALMEA'S OWN marketing: did an ad (Instagram, Facebook) bring a signup?
 //
-// Where it may run, and nowhere else: the Kalmea landing page (kalmea.app root, app/page.tsx -> app/LandingPage.jsx)
-// and the signup page (app/signup). Never inside the app, and never on a business's public pages (her booking page,
+// Where it may run, and nowhere else: the Kalmea landing page (kalmea.app root, app/page.tsx -> app/LandingPage.jsx),
+// the signup page (app/signup) and the public money calculator (app/calculator, owner 2026-12-17: conversion campaigns). Never inside the app, and never on a business's public pages (her booking page,
 // /pay, /confirm, intake, gift vouchers, reviews, /[slug]): those visitors are the cosmeticians' clients, not ours,
 // and they are not tracked. test-meta-pixel.ts holds that line.
 //
 // Off unless NEXT_PUBLIC_META_PIXEL_ID is set to a numeric id: with it empty no script loads, no fbq exists, and the
 // CSP never names Meta. Events: PageView on those two pages, CompleteRegistration once after the server accepted a
-// signup. No personal data: no advanced matching (init takes the id only), automatic event detection is off
+// signup, Lead once after the calculator saved a lead. No personal data: no advanced matching (init takes the id only), automatic event detection is off
 // (autoConfig false, so Meta does not read buttons or forms), and no event carries parameters.
 
 export const META_PIXEL_SCRIPT_ORIGIN = 'https://connect.facebook.net';
@@ -17,7 +17,7 @@ export const META_PIXEL_SCRIPT_SRC = `${META_PIXEL_SCRIPT_ORIGIN}/en_US/fbevents
 export const META_PIXEL_BEACON_ORIGIN = 'https://www.facebook.com';
 
 /** The only paths whose response may allow the pixel in its CSP (next.config.ts). */
-export const META_PIXEL_PATHS = ['/', '/signup', '/ar', '/en', '/signup/ar', '/signup/en'] as const;
+export const META_PIXEL_PATHS = ['/', '/signup', '/ar', '/en', '/signup/ar', '/signup/en', '/calculator', '/calculator/ar', '/calculator/en'] as const;
 
 /** The pixel id, or null when it is not set (or not a plain numeric id, so a typo cannot inject anything). */
 export function metaPixelId(env?: Record<string, string | undefined>): string | null {
@@ -96,5 +96,19 @@ export function trackCompleteRegistration(id: string | null = metaPixelId(), w?:
   } catch { return false; }
 }
 
+/** Lead, once per page life, with no parameters: called by app/calculator only after the server took the lead. */
+let leadSent = false;
+export function trackLead(id: string | null = metaPixelId(), w?: PixelWindow): boolean {
+  if (leadSent) return false;
+  if (readAdConsent() !== 'yes') return false;
+  try {
+    const fbq = ensureFbq(id, w);
+    if (!fbq) return false;
+    fbq('track', 'Lead');
+    leadSent = true;
+    return true;
+  } catch { return false; }
+}
+
 /** Test hook only. */
-export function _resetMetaPixelForTests() { registered = false; }
+export function _resetMetaPixelForTests() { registered = false; leadSent = false; }

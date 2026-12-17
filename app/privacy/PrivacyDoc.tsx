@@ -150,20 +150,20 @@ export default function PrivacyDoc({ lang = "he" }: { lang?: Lang }) {
         {metaPixelId() && (
           <Section l={lang} heHeading="מדידת מודעות באתר של קלמיה" arHeading="قياس الإعلانات في موقع Kalmea" enHeading="Ad Measurement on the Kalmea Site">
             <He l={lang}>
-              אתר השיווק של קלמיה (עמוד הבית ועמוד ההרשמה בלבד, לא דפי ההזמנה של העסקים) משתמש ב-Meta Pixel
-              כדי למדוד אילו מודעות מביאות הרשמות. לא נשלחים למטא שם, טלפון, אימייל או כל פרט אישי אחר,
+              אתר השיווק של קלמיה (עמוד הבית, עמוד ההרשמה ומחשבון הכסף בלבד, לא דפי ההזמנה של העסקים) משתמש ב-Meta Pixel
+              כדי למדוד אילו מודעות מביאות הרשמות ופניות. לא נשלחים למטא שם, טלפון, אימייל או כל פרט אישי אחר,
               ודפי ההזמנה, התשלום והטפסים של העסקים ושל הלקוחות שלהם לא נמדדים בכלל.
               הפיקסל נטען רק אחרי אישור בהודעה שבתחתית העמוד, ואפשר לחזור בך בכל רגע: <AdConsentReset />
             </He>
             <En l={lang}>
-              The Kalmea marketing site (the home page and the signup page only, not the businesses&apos; booking
-              pages) uses Meta Pixel to measure which ads bring signups. No name, phone, email or other personal
+              The Kalmea marketing site (the home page, the signup page and the money calculator only, not the businesses&apos; booking
+              pages) uses Meta Pixel to measure which ads bring signups and enquiries. No name, phone, email or other personal
               details are sent to Meta, and the businesses&apos; booking, payment and form pages, and their clients,
               are never measured. The pixel loads only after you accept the notice at the bottom of the page, and you can
               withdraw that at any time{lang === "en" ? <>: <AdConsentReset lang="en" /></> : " with the link above."}
             </En>
             <Ar l={lang}>
-            موقع التسويق الخاص بـ Kalmea (الصفحة الرئيسية وصفحة التسجيل فقط، وليس صفحات الحجز الخاصة بالمصالح) يستخدم Meta Pixel لقياس أيّ الإعلانات تجلب تسجيلات. لا يُرسَل إلى Meta اسم أو هاتف أو بريد إلكتروني أو أي تفصيل شخصي آخر، وصفحات الحجز والدفع والنماذج الخاصة بالمصالح وبزبائنها لا تُقاس إطلاقًا. يُحمَّل البكسل فقط بعد الموافقة في الإشعار أسفل الصفحة، ويمكنك التراجع في أي لحظة: <AdConsentReset lang="ar" />
+            موقع التسويق الخاص بـ Kalmea (الصفحة الرئيسية وصفحة التسجيل وحاسبة المال فقط، وليس صفحات الحجز الخاصة بالمصالح) يستخدم Meta Pixel لقياس أيّ الإعلانات تجلب تسجيلات واستفسارات. لا يُرسَل إلى Meta اسم أو هاتف أو بريد إلكتروني أو أي تفصيل شخصي آخر، وصفحات الحجز والدفع والنماذج الخاصة بالمصالح وبزبائنها لا تُقاس إطلاقًا. يُحمَّل البكسل فقط بعد الموافقة في الإشعار أسفل الصفحة، ويمكنك التراجع في أي لحظة: <AdConsentReset lang="ar" />
           </Ar>
         </Section>
         )}
