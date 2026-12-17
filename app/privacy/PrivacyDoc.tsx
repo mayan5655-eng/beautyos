@@ -168,6 +168,24 @@ export default function PrivacyDoc({ lang = "he" }: { lang?: Lang }) {
         </Section>
         )}
 
+        {/* Kalmea's own lead ads (Meta Instant Forms) link here; shown with the pixel section, while Kalmea advertises on Meta. */}
+        {metaPixelId() && (
+          <Section l={lang} heHeading="טופס פרטים במודעות של קלמיה" arHeading="نموذج التفاصيل في إعلانات Kalmea" enHeading="The Details Form in Kalmea's Ads">
+            <He l={lang}>
+              מי שמשאירה פרטים בטופס בתוך מודעה של קלמיה בפייסבוק או באינסטגרם מוסרת לנו שם מלא, מספר טלפון ומה מעניין אותה.
+              נשתמש בפרטים רק כדי לחזור אלייך בעניין קלמיה וספר הפרוטוקולים, לא נעביר אותם לאף אחד, ואפשר לבקש בכל רגע שנמחק אותם.
+            </He>
+            <En l={lang}>
+              If you leave your details in the form inside a Kalmea ad on Facebook or Instagram, you give us your full name, phone
+              number and what you are interested in. We use them only to get back to you about Kalmea and the protocol book, we do
+              not pass them to anyone, and you can ask us to delete them at any time.
+            </En>
+            <Ar l={lang}>
+              إذا تركتِ تفاصيلك في النموذج داخل إعلان لـ Kalmea على فيسبوك أو إنستغرام، فأنتِ تعطينا اسمك الكامل ورقم هاتفك وما يهمّك. نستخدم هذه التفاصيل فقط للتواصل معك بخصوص Kalmea وكتاب البروتوكولات، لا ننقلها لأي أحد، ويمكنك أن تطلبي حذفها في أي لحظة.
+            </Ar>
+          </Section>
+        )}
+
         <Section l={lang} heHeading="אבטחת מידע" arHeading="أمن المعلومات" enHeading="Data Security">
           <He l={lang}>
             אנו נוקטים באמצעים סבירים להגנה על המידע, כולל הצפנה ובקרת גישה מבוססת

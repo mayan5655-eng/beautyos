@@ -96,6 +96,9 @@ ok('consent: nothing until "yes"; "no" and a reset are remembered', () => {
   assert.ok(/if \(consent !== 'yes'\) return;\s*trackPageView\(id\);/.test(c), 'PageView (and the script) only after "yes"');
   assert.ok(c.includes('אישור') && c.includes('לא תודה') && c.includes('href={sitePath("/privacy", lang)}'), 'the bar: accept, decline, details');
   assert.ok(fs.readFileSync('app/privacy/PrivacyDoc.tsx', 'utf8').includes('<AdConsentReset />'), 'privacy offers a way to withdraw');
+  const priv = fs.readFileSync('app/privacy/PrivacyDoc.tsx', 'utf8');
+  assert.ok(/\{metaPixelId\(\) && \(\s*<Section l=\{lang\} heHeading="טופס פרטים במודעות של קלמיה"/.test(priv), 'the lead-form section shows only while Kalmea advertises on Meta');
+  for (const w of ['שם מלא, מספר טלפון ומה מעניין אותה', 'full name, phone', 'اسمك الكامل ورقم هاتفك']) assert.ok(priv.includes(w), `lead-form section names what it collects: ${w}`);
 });
 
 ok('PageView and CompleteRegistration: no parameters, no advanced matching, autoConfig off', () => {
