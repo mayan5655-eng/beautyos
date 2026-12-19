@@ -61,8 +61,8 @@ export function ensureFbq(id: string | null, w: PixelWindow | undefined = typeof
   return w.fbq;
 }
 
-// Consent (2026-11-16): the pixel sets Meta's _fbp cookie, so nothing from Meta loads, and no event is queued, until the
-// visitor taps "אישור" on the bar app/MetaPixel.tsx shows. The choice lives in this browser only (localStorage); "no" is
+// Consent (2026-11-16, bar off since 2026-12-19, see adConsentBarEnabled): with the bar on, nothing from Meta loads, and no
+// event is queued, until the visitor taps "אישור" on the bar app/MetaPixel.tsx shows; with it off, until she opts out. The choice lives in this browser only (localStorage); "no" is
 // remembered too, so the bar does not nag. /privacy has a button that clears it (app/privacy/AdConsentReset.tsx).
 export const AD_CONSENT_KEY = 'kl_ad_consent';
 export type AdConsent = 'yes' | 'no' | null;
@@ -72,6 +72,21 @@ export function readAdConsent(): AdConsent {
     const v = localStorage.getItem(AD_CONSENT_KEY);
     return v === 'yes' || v === 'no' ? v : null;
   } catch { return null; }
+}
+
+/**
+ * The old "may we measure?" bar (2026-11-16), now off by the owner's choice (2026-12-19: "לבטל לגמרי"): the pixel runs on
+ * these pages for everyone who has not opted out, and /privacy says so and offers the opt-out (app/privacy/AdConsentReset.tsx).
+ * NEXT_PUBLIC_AD_CONSENT_BAR=true brings the bar back exactly as it was (consent first, nothing before "yes"). Kept, not deleted.
+ * The literal process.env.NEXT_PUBLIC_AD_CONSENT_BAR is what Next inlines into the browser bundle.
+ */
+export function adConsentBarEnabled(env?: Record<string, string | undefined>): boolean {
+  return String((env ? env.NEXT_PUBLIC_AD_CONSENT_BAR : process.env.NEXT_PUBLIC_AD_CONSENT_BAR) ?? '').trim().toLowerCase() === 'true';
+}
+
+/** May this browser be measured? With the bar: only after "yes". Without it: unless she opted out ("no"). */
+export function adMeasurementAllowed(consent: AdConsent = readAdConsent(), barOn: boolean = adConsentBarEnabled()): boolean {
+  return barOn ? consent === 'yes' : consent !== 'no';
 }
 
 export function saveAdConsent(v: AdConsent): void {
@@ -95,7 +110,7 @@ export function trackPageView(id: string | null = metaPixelId(), w?: PixelWindow
 let registered = false;
 export function trackCompleteRegistration(id: string | null = metaPixelId(), w?: PixelWindow): boolean {
   if (registered) return false;
-  if (readAdConsent() !== 'yes') return false;
+  if (!adMeasurementAllowed()) return false;
   try {
     const fbq = ensureFbq(id, w);
     if (!fbq) return false;
@@ -109,7 +124,7 @@ export function trackCompleteRegistration(id: string | null = metaPixelId(), w?:
 let leadSent = false;
 export function trackLead(id: string | null = metaPixelId(), w?: PixelWindow): boolean {
   if (leadSent) return false;
-  if (readAdConsent() !== 'yes') return false;
+  if (!adMeasurementAllowed()) return false;
   try {
     const fbq = ensureFbq(id, w);
     if (!fbq) return false;
@@ -123,7 +138,7 @@ export function trackLead(id: string | null = metaPixelId(), w?: PixelWindow): b
 let checkoutSent = false;
 export function trackInitiateCheckout(id: string | null = metaPixelId(), w?: PixelWindow): boolean {
   if (checkoutSent) return false;
-  if (readAdConsent() !== 'yes') return false;
+  if (!adMeasurementAllowed()) return false;
   try {
     const fbq = ensureFbq(id, w);
     if (!fbq) return false;
@@ -143,7 +158,7 @@ export const PURCHASES_SENT_KEY = 'kl_px_purchases';
  */
 export function trackPurchase(purchaseId: string, value: number, currency: string, id: string | null = metaPixelId(), w?: PixelWindow): boolean {
   if (!purchaseId || !(value > 0) || !/^[A-Z]{3}$/.test(currency)) return false;
-  if (readAdConsent() !== 'yes') return false;
+  if (!adMeasurementAllowed()) return false;
   let sent: string[] = [];
   try { const v = JSON.parse(localStorage.getItem(PURCHASES_SENT_KEY) || '[]'); if (Array.isArray(v)) sent = v.filter((x) => typeof x === 'string'); } catch { /* none */ }
   if (sent.includes(purchaseId)) return false;

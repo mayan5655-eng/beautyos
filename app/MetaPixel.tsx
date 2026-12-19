@@ -5,13 +5,14 @@
 // Kalmea's own Meta Pixel, for the landing page and the signup page ONLY (lib/metaPixel.ts says why and where).
 // Renders nothing at all while NEXT_PUBLIC_META_PIXEL_ID is empty.
 //
-// Consent first (2026-11-16): the pixel sets Meta's _fbp cookie, so it loads only after the visitor taps "אישור" on the
-// small bar below. Until then no fbq, no script, no cookie. "לא תודה" is remembered too, so the bar does not come back.
+// Consent first (2026-11-16): the pixel sets Meta's _fbp cookie, so it loaded only after the visitor tapped "אישור" on the
+// small bar below. Since 2026-12-19 the bar is off (the owner's choice, NEXT_PUBLIC_AD_CONSENT_BAR=true brings it back): the
+// pixel loads for everyone who has not opted out on /privacy, and the privacy policy says so.
 
 import { useEffect, useState } from 'react';
 import Script from 'next/script';
 import Link from 'next/link';
-import { metaPixelId, ensureFbq, trackPageView, META_PIXEL_SCRIPT_SRC, readAdConsent, saveAdConsent, type AdConsent } from '@/lib/metaPixel';
+import { metaPixelId, ensureFbq, trackPageView, META_PIXEL_SCRIPT_SRC, readAdConsent, saveAdConsent, adConsentBarEnabled, adMeasurementAllowed, type AdConsent } from '@/lib/metaPixel';
 import { NO_TRACK_KEY } from './PublicAnalytics';
 import { siteTrFor, sitePath } from '@/lib/i18n/siteTr';
 import { dirOf, type Lang } from '@/lib/i18n/core';
@@ -37,6 +38,8 @@ export default function MetaPixel({ lang = 'he', pageView = true, onReady }: { l
   // undefined = not read yet (server render / first paint), so the bar never flashes for someone who already chose.
   const [consent, setConsent] = useState<AdConsent | undefined>(undefined);
   const [own, setOwn] = useState(false);
+  // The consent bar is off by default (lib/metaPixel.ts adConsentBarEnabled): the pixel runs unless she opted out on /privacy.
+  const barOn = adConsentBarEnabled();
 
   useEffect(() => {
     if (!id) return;
@@ -47,7 +50,7 @@ export default function MetaPixel({ lang = 'he', pageView = true, onReady }: { l
   // One PageView per page she lands on, including a client-side move from the landing to /signup.
   useEffect(() => {
     if (!id || ownBrowser()) return;
-    if (consent !== 'yes') return;
+    if (consent === undefined || !adMeasurementAllowed(consent, barOn)) return;
     // Without a PageView the fbq stub must still exist before fbevents.js loads, or the script throws "fbq is not defined"
     // (the book's welcome page, live check 2026-12-19).
     if (pageView) trackPageView(id); else ensureFbq(id);
@@ -55,11 +58,11 @@ export default function MetaPixel({ lang = 'he', pageView = true, onReady }: { l
     onReady?.();
     // onReady is read once per consent change on purpose: a new function each render must not fire it again.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [id, consent, pageView]);
+  }, [id, consent, pageView, barOn]);
 
   if (!id) return null;
   const choose = (v: 'yes' | 'no') => { saveAdConsent(v); setConsent(v); };
-  const showBar = consent === null && !own;
+  const showBar = barOn && consent === null && !own;
   if (!showBar && !load) return null;
   if (!showBar) return <Script id="kl-meta-pixel" src={META_PIXEL_SCRIPT_SRC} strategy="afterInteractive" />;
 

@@ -5,7 +5,7 @@
 // treated as public by lib/supabase/middleware.ts). Server component: no
 // session/tenant access, so Facebook reviewers and anyone can view it.
 
-import { metaPixelId } from "@/lib/metaPixel";
+import { metaPixelId, adConsentBarEnabled } from "@/lib/metaPixel";
 import type { CSSProperties, ReactNode } from "react";
 import PublicFooterLinks from "../PublicFooterLinks";
 import { dirOf, type Lang } from "@/lib/i18n/core";
@@ -154,18 +154,21 @@ export default function PrivacyDoc({ lang = "he" }: { lang?: Lang }) {
               משתמש ב-Meta Pixel כדי למדוד אילו מודעות מביאות הרשמות, פניות ורכישות. ברכישת הספר נשלחים רק העובדה שהייתה רכישה, הסכום והמטבע.
               לא נשלחים למטא שם, טלפון, אימייל או כל פרט אישי אחר,
               ודפי ההזמנה, התשלום והטפסים של העסקים ושל הלקוחות שלהם לא נמדדים בכלל.
-              הפיקסל נטען רק אחרי אישור בהודעה שבתחתית העמוד, ואפשר לחזור בך בכל רגע: <AdConsentReset />
+              {adConsentBarEnabled()
+                ? <>הפיקסל נטען רק אחרי אישור בהודעה שבתחתית העמוד, ואפשר לחזור בך בכל רגע: <AdConsentReset /></>
+                : <>הפיקסל פועל בעמודים האלה ושומר עוגייה אחת של מטא בדפדפן. אפשר להפסיק את המדידה בכל רגע: <AdConsentReset /></>}
             </He>
             <En l={lang}>
               The Kalmea marketing site (the home page, the signup page, the money calculator and the protocol book&apos;s purchase pages
               only, not the businesses&apos; booking pages) uses Meta Pixel to measure which ads bring signups, enquiries and purchases.
               For a book purchase only the fact of the purchase, its amount and currency are sent. No name, phone, email or other personal
               details are sent to Meta, and the businesses&apos; booking, payment and form pages, and their clients,
-              are never measured. The pixel loads only after you accept the notice at the bottom of the page, and you can
-              withdraw that at any time{lang === "en" ? <>: <AdConsentReset lang="en" /></> : " with the link above."}
+              are never measured. {adConsentBarEnabled()
+                ? <>The pixel loads only after you accept the notice at the bottom of the page, and you can withdraw that at any time</>
+                : <>The pixel runs on these pages and keeps one Meta cookie in your browser. You can stop the measurement at any time</>}{lang === "en" ? <>: <AdConsentReset lang="en" /></> : " with the link above."}
             </En>
             <Ar l={lang}>
-            موقع التسويق الخاص بـ Kalmea (الصفحة الرئيسية وصفحة التسجيل وحاسبة المال وصفحات شراء كتاب البروتوكولات فقط، وليس صفحات الحجز الخاصة بالمصالح) يستخدم Meta Pixel لقياس أيّ الإعلانات تجلب تسجيلات واستفسارات ومشتريات. عند شراء الكتاب يُرسَل فقط أنه تمّ شراء، والمبلغ والعملة. لا يُرسَل إلى Meta اسم أو هاتف أو بريد إلكتروني أو أي تفصيل شخصي آخر، وصفحات الحجز والدفع والنماذج الخاصة بالمصالح وبزبائنها لا تُقاس إطلاقًا. يُحمَّل البكسل فقط بعد الموافقة في الإشعار أسفل الصفحة، ويمكنك التراجع في أي لحظة: <AdConsentReset lang="ar" />
+            موقع التسويق الخاص بـ Kalmea (الصفحة الرئيسية وصفحة التسجيل وحاسبة المال وصفحات شراء كتاب البروتوكولات فقط، وليس صفحات الحجز الخاصة بالمصالح) يستخدم Meta Pixel لقياس أيّ الإعلانات تجلب تسجيلات واستفسارات ومشتريات. عند شراء الكتاب يُرسَل فقط أنه تمّ شراء، والمبلغ والعملة. لا يُرسَل إلى Meta اسم أو هاتف أو بريد إلكتروني أو أي تفصيل شخصي آخر، وصفحات الحجز والدفع والنماذج الخاصة بالمصالح وبزبائنها لا تُقاس إطلاقًا. {adConsentBarEnabled() ? <>يُحمَّل البكسل فقط بعد الموافقة في الإشعار أسفل الصفحة، ويمكنك التراجع في أي لحظة: </> : <>يعمل البكسل في هذه الصفحات ويحفظ ملف تعريف ارتباط واحدًا من Meta في المتصفّح. يمكنك إيقاف القياس في أي لحظة: </>}<AdConsentReset lang="ar" />
           </Ar>
         </Section>
         )}
