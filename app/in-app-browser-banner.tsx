@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import InstallBannerCard from "./InstallBannerCard";
 import { inAppBrowser, isIos, openInBrowserHref } from "@/lib/design/sharePost";
-import { isOwnerSurface, hasBottomNav } from "@/lib/ownerSurface";
+import { showsAppHints, hasBottomNav } from "@/lib/ownerSurface";
 
 const DISMISS_KEY = "kalmea-inapp-dismissed";
 const APP_HE: Record<string, string> = { instagram: "אינסטגרם", facebook: "פייסבוק", whatsapp: "וואטסאפ", tiktok: "טיקטוק", line: "LINE" };
@@ -29,7 +29,7 @@ export default function InAppBrowserBanner() {
   const [ua, setUa] = useState("");
 
   useEffect(() => {
-    if (!isOwnerSurface(pathname, document.cookie)) { setApp(null); return; }
+    if (!showsAppHints(pathname, document.cookie)) { setApp(null); return; }
     const u = window.navigator.userAgent;
     const which = inAppBrowser(u);
     let dismissed = false;

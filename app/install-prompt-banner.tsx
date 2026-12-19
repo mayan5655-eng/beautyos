@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import InstallBannerCard from "./InstallBannerCard";
-import { isOwnerSurface, hasBottomNav } from "@/lib/ownerSurface";
+import { showsAppHints, hasBottomNav } from "@/lib/ownerSurface";
 
 const DISMISS_KEY = "bloomos-install-prompt-dismissed";
 
@@ -70,7 +70,7 @@ export default function InstallPromptBanner() {
   // Only on her own screens: a client on the booking page has no use for "install Kalmea" (lib/ownerSurface.js).
   const pathname = usePathname() || "";
   useEffect(() => {
-    if (!isOwnerSurface(pathname, document.cookie)) { setEnter(false); setRender(false); return; }
+    if (!showsAppHints(pathname, document.cookie)) { setEnter(false); setRender(false); return; }
     if (remembered()) return;
     // Belt and braces: Chromium suppresses the event once installed, but a
     // standalone launch should never show an install banner regardless.
