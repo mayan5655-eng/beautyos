@@ -11,7 +11,7 @@
 import { useEffect, useState } from 'react';
 import Script from 'next/script';
 import Link from 'next/link';
-import { metaPixelId, trackPageView, META_PIXEL_SCRIPT_SRC, readAdConsent, saveAdConsent, type AdConsent } from '@/lib/metaPixel';
+import { metaPixelId, ensureFbq, trackPageView, META_PIXEL_SCRIPT_SRC, readAdConsent, saveAdConsent, type AdConsent } from '@/lib/metaPixel';
 import { NO_TRACK_KEY } from './PublicAnalytics';
 import { siteTrFor, sitePath } from '@/lib/i18n/siteTr';
 import { dirOf, type Lang } from '@/lib/i18n/core';
@@ -48,7 +48,9 @@ export default function MetaPixel({ lang = 'he', pageView = true, onReady }: { l
   useEffect(() => {
     if (!id || ownBrowser()) return;
     if (consent !== 'yes') return;
-    if (pageView) trackPageView(id);
+    // Without a PageView the fbq stub must still exist before fbevents.js loads, or the script throws "fbq is not defined"
+    // (the book's welcome page, live check 2026-12-19).
+    if (pageView) trackPageView(id); else ensureFbq(id);
     setLoad(true);
     onReady?.();
     // onReady is read once per consent change on purpose: a new function each render must not fire it again.
