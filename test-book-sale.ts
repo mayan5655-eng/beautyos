@@ -251,7 +251,7 @@ await ok('the public sale page previews only a free sample protocol, never paid 
 
 await ok('the sale page states the problem, then answers it from the free sample (pregnancy row, when not to treat, doctor)', async () => {
   const page = fs.readFileSync('app/protocols/SalePage.tsx', 'utf8');
-  for (const id of ['book-sale-pain', 'book-sale-steps', 'book-sale-preview-pregnancy', 'book-sale-cost', 'book-sale-sticky']) assert.match(page, new RegExp(`data-testid="${id}"`), id);
+  for (const id of ['book-sale-pain', 'book-sale-steps', 'book-sale-preview-pregnancy', 'book-sale-facemap', 'book-sale-cost', 'book-sale-sticky']) assert.match(page, new RegExp(`data-testid="${id}"`), id);
   assert.ok(page.indexOf('book-sale-pain') < page.indexOf('book-sale-steps'), 'problem before the solution');
   for (const l of ['he', 'ar', 'en']) {
     const p = JSON.parse(fs.readFileSync(`data/protocol-book/${l}/03-01-classic-deep-cleansing.json`, 'utf8'));

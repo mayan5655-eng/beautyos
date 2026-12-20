@@ -13,6 +13,7 @@ import { sitePath, type Lang } from '@/lib/i18n/core';
 import { KALMEA_SUPPORT_WHATSAPP } from '@/lib/support';
 import { BookFrame, btn, card, field, label, small, ink } from './bookUi';
 import MetaPixel from '../MetaPixel';
+import FaceMap, { FACE_GOLD, FACE_ROSE } from './FaceMap';
 import { trackInitiateCheckout } from '@/lib/metaPixel';
 import p31he from '@/data/protocol-book/he/03-01-classic-deep-cleansing.json';
 import p31ar from '@/data/protocol-book/ar/03-01-classic-deep-cleansing.json';
@@ -170,6 +171,17 @@ export default function SalePage({ lang }: { lang: Lang }) {
 
           <p style={pvHead(ink)}>{t('previewSteps')}</p>
           <ol style={{ ...pvList, listStyle: 'decimal', columns: 2, columnGap: 18 }}>{preview.steps.map((x) => <li key={x.title}>{plain(x.title)}</li>)}</ol>
+
+          <div data-testid="book-sale-facemap" style={{ margin: '16px -4px 0', padding: '14px 10px', background: '#F6F1EA', borderRadius: 14 }}>
+            <p style={{ ...pvHead(ink), margin: '0 0 8px', textAlign: 'center' }}>{t('previewMapTitle')}</p>
+            <FaceMap />
+            <p style={{ margin: '10px 4px 0', fontSize: 14, lineHeight: 1.5, display: 'flex', gap: 8, alignItems: 'flex-start' }}>
+              <span aria-hidden="true" style={{ flex: 'none', width: 18, height: 3, marginTop: 9, background: FACE_GOLD, borderRadius: 2 }} />{t('previewMapMove')}
+            </p>
+            <p style={{ margin: '6px 4px 0', fontSize: 14, lineHeight: 1.5, display: 'flex', gap: 8, alignItems: 'flex-start' }}>
+              <span aria-hidden="true" style={{ flex: 'none', width: 18, height: 12, marginTop: 4, border: `1.5px dashed ${FACE_ROSE}`, background: 'rgba(192,112,95,.12)', borderRadius: 8 }} />{t('previewMapMask')}
+            </p>
+          </div>
 
           <p style={pvHead('#7A5A1E')}>{t('previewSay')}</p>
           {preview.say.slice(0, 1).map(([when, line]) => (
