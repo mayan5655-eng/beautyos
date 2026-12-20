@@ -55,10 +55,35 @@ export const BOOK_COPY: Dict = {
   bookName: { he: 'בידיים בטוחות', ar: 'بإيدين أمينة', en: 'In Safe Hands' },
   bookSub: { he: '512 פרוטוקולים לקוסמטיקאית', ar: '512 بروتوكول لخبيرة التجميل', en: '512 protocols for beauticians' },
   heroLine: {
-    he: 'הספר שמלווה אותך מהטיפול הראשון ועד המתקדם ביותר. מה עושים, מתי עוצרים, ומה אומרים ללקוחה.',
-    ar: 'الكتاب اللي برافقك من أول علاج لأكثر علاج متقدّم. شو بنعمل، إمتى بنوقف، وشو بنحكي للزبونة.',
-    en: 'The book that stays with you from your first treatment to your most advanced. What to do, when to stop, and what to tell your client.',
+    he: '512 פרוטוקולים שמלווים אותך לפני, בזמן ואחרי. מהשאלון הראשון ועד ההמלצות לבית.',
+    ar: '512 بروتوكول برافقوكي قبل، خلال وبعد العلاج. من أول استبيان لتوصيات البيت.',
+    en: '512 protocols that stay with you before, during and after. From the first questionnaire to the home-care advice.',
   },
+  // Owner, 2026-12-20: "כל הכלים מא' ועד ת'" - before, during and after the treatment, and why to buy now. Every claim is in
+  // the book: 2.1 health questionnaire, 2.9 allergy questionnaire, 2.4-2.5 patch tests, 2.2 skin mapping, 25.10 informed consent,
+  // the "say"/"mistakes" blocks of every protocol, chapter 24 home care, the "frequency" line and the referral protocols.
+  heroTitle: { he: 'כל מה שצריך לטיפול, מא׳ ועד ת׳.', ar: 'كل اللي بتحتاجيه للعلاج، من الألف للياء.', en: 'Everything a treatment needs, from A to Z.' },
+  stepBeforeT: { he: 'לפני הטיפול', ar: 'قبل العلاج', en: 'Before the treatment' },
+  stepBefore: {
+    he: 'שאלון בריאות, שאלון אלרגיות, מבחני רגישות, מיפוי עור וטופס הסכמה מדעת. יודעת מה לשאול, מה לבדוק ומתי לא לטפל.',
+    ar: 'استبيان صحي، استبيان حساسية، فحوصات حساسية، تخطيط البشرة ونموذج موافقة مستنيرة. بتعرفي شو تسألي، شو تفحصي وإمتى ما تعالجي.',
+    en: 'A health questionnaire, an allergy questionnaire, patch tests, skin mapping and an informed-consent form. You know what to ask, what to check and when not to treat.',
+  },
+  stepDuringT: { he: 'בזמן הטיפול', ar: 'خلال العلاج', en: 'During the treatment' },
+  stepDuring: {
+    he: 'שלב אחרי שלב, עם מה אומרים ללקוחה בכל רגע, הטעויות הנפוצות ומה עושים במקום.',
+    ar: 'خطوة بخطوة، مع شو بتحكي للزبونة بكل لحظة، الأخطاء الشائعة وشو بتعملي بدالها.',
+    en: 'Step by step, with what to tell your client at every moment, the common mistakes and what to do instead.',
+  },
+  stepAfterT: { he: 'אחרי הטיפול', ar: 'بعد العلاج', en: 'After the treatment' },
+  stepAfter: {
+    he: 'המלצות טיפוח לבית, תדירות, ומתי מפנים לרופא.',
+    ar: 'توصيات عناية بالبيت، كل قديش، وإمتى بتحوّلي للدكتور.',
+    en: 'Home-care advice, how often, and when to refer to a doctor.',
+  },
+  costTitle: { he: 'טעות אחת בטיפול עולה יותר מהספר.', ar: 'غلطة وحدة بالعلاج بتكلّف أكتر من الكتاب.', en: 'One mistake in a treatment costs more than the book.' },
+  costText: { he: `${BOOK_PRICE} ₪ זה פחות מטיפול אחד.`, ar: `${BOOK_PRICE} ₪ أقل من علاج واحد.`, en: `₪${BOOK_PRICE} is less than one treatment.` },
+  fast: { he: 'משלמת, בוחרת סיסמה, ומתחילה לקרוא תוך דקה.', ar: 'بتدفعي، بتختاري كلمة سر، وبتبلشي تقري خلال دقيقة.', en: 'Pay, choose a password, and start reading within a minute.' },
   peek: { he: 'הצצה לספר', ar: 'نظرة على الكتاب', en: 'Look inside' },
   bar1: { he: '512 פרוטוקולים', ar: '512 بروتوكول', en: '512 protocols' },
   bar2: { he: 'חיפוש לפי טיפול', ar: 'بحث حسب العلاج', en: 'Search by treatment' },
@@ -147,12 +172,14 @@ export const BOOK_COPY: Dict = {
   wErrUsed: { he: 'הסיסמה כבר נבחרה. אפשר להיכנס, או לאפס אותה בעמוד הכניסה.', ar: 'كلمة السر انختارت قبل. ادخلي، أو غيريها من صفحة الدخول.', en: 'A password was already chosen. Sign in, or reset it on the sign-in page.' },
   wErr: { he: 'משהו נתקע אצלנו, לא אצלך. נסי שוב בעוד רגע.', ar: 'في إشي علق عنا، مش عندك. جربي كمان شوي.', en: 'Something got stuck on our side. Please try again in a moment.' },
   // Reader
+  // Right after the purchase (owner, 2026-12-20): the book for the treatment, Kalmea for everything around it. "Reminders" stays
+  // neutral here: whether they go out by themselves is a platform switch this page cannot read for a book-only account.
   rTry: {
-    he: 'רוצה גם יומן תורים, תזכורות ללקוחות ודוח הכנסות? אפשר לנסות את Kalmea חודש חינם.',
-    ar: 'بدك كمان أجندة مواعيد، تذكيرات للزبونات وتقرير مدخولات؟ فيكي تجربي Kalmea شهر ببلاش.',
-    en: 'Want a booking calendar, client reminders and an income report too? Try Kalmea free for a month.',
+    he: 'הספר עוזר לך בטיפול. Kalmea עוזרת לך בכל מה שמסביב: יומן שהלקוחות קובעות בו לבד ותזכורות ללקוחות. חודש ראשון חינם.',
+    ar: 'الكتاب بيساعدك بالعلاج. Kalmea بتساعدك بكل اللي حواليه: أجندة الزبونات بيحجزوا فيها لحالهن وتذكيرات للزبونات. أول شهر مجاني.',
+    en: 'The book helps you in the treatment. Kalmea helps with everything around it: a calendar clients book in on their own, and client reminders. First month free.',
   },
-  rTryBtn: { he: 'לנסות את Kalmea', ar: 'جربي Kalmea', en: 'Try Kalmea' },
+  rTryBtn: { he: 'להתחיל חודש חינם', ar: 'ابدئي شهر مجاني', en: 'Start a free month' },
   rSignOut: { he: 'יציאה', ar: 'خروج', en: 'Sign out' },
   rToApp: { he: 'חזרה ל-Kalmea', ar: 'رجوع لـ Kalmea', en: 'Back to Kalmea' },
 };
