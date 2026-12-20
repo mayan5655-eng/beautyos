@@ -55,14 +55,15 @@ export const BOOK_COPY: Dict = {
   bookName: { he: 'בידיים בטוחות', ar: 'بإيدين أمينة', en: 'In Safe Hands' },
   bookSub: { he: '512 פרוטוקולים לקוסמטיקאית', ar: '512 بروتوكول لخبيرة التجميل', en: '512 protocols for beauticians' },
   heroLine: {
-    he: '512 פרוטוקולים שמלווים אותך לפני, בזמן ואחרי. מהשאלון הראשון ועד ההמלצות לבית.',
-    ar: '512 بروتوكول برافقوكي قبل، خلال وبعد العلاج. من أول استبيان لتوصيات البيت.',
-    en: '512 protocols that stay with you before, during and after. From the first questionnaire to the home-care advice.',
+    he: '512 פרוטוקולים, מא׳ ועד ת׳: לפני, בזמן ואחרי הטיפול. מהשאלון הראשון ועד ההמלצות לבית.',
+    ar: '512 بروتوكول، من الألف للياء: قبل، خلال وبعد العلاج. من أول استبيان لتوصيات البيت.',
+    en: '512 protocols, from A to Z: before, during and after the treatment. From the first questionnaire to the home-care advice.',
   },
   // Owner, 2026-12-20: "כל הכלים מא' ועד ת'" - before, during and after the treatment, and why to buy now. Every claim is in
   // the book: 2.1 health questionnaire, 2.9 allergy questionnaire, 2.4-2.5 patch tests, 2.2 skin mapping, 25.10 informed consent,
   // the "say"/"mistakes" blocks of every protocol, chapter 24 home care, the "frequency" line and the referral protocols.
-  heroTitle: { he: 'כל מה שצריך לטיפול, מא׳ ועד ת׳.', ar: 'كل اللي بتحتاجيه للعلاج، من الألف للياء.', en: 'Everything a treatment needs, from A to Z.' },
+  // Owner picked option 1 on 2026-12-20: confidence first, and "מא׳ ועד ת׳" moves to the line under it.
+  heroTitle: { he: 'מול כל לקוחה, את יודעת בדיוק מה לעשות.', ar: 'قدام كل زبونة، بتعرفي بالزبط شو تعملي.', en: 'With every client, you know exactly what to do.' },
   stepBeforeT: { he: 'לפני הטיפול', ar: 'قبل العلاج', en: 'Before the treatment' },
   stepBefore: {
     he: 'שאלון בריאות, שאלון אלרגיות, מבחני רגישות, מיפוי עור וטופס הסכמה מדעת. יודעת מה לשאול, מה לבדוק ומתי לא לטפל.',
@@ -117,6 +118,19 @@ export const BOOK_COPY: Dict = {
   purchaseTitle: { he: 'הפרוטוקול לטיפול הבא שלך מחכה לך', ar: 'البروتوكول لعلاجك الجاي مستنيكي', en: 'The protocol for your next treatment is waiting' },
   launch: { he: 'מחיר השקה', ar: 'سعر الإطلاق', en: 'Launch price' },
   buy: { he: 'לרכישה', ar: 'للشراء', en: 'Buy now' },
+  // Owner, 2026-12-20: "צריך להעמיק לה את הבעיה ולתת לה את הספר כפתרון". The four moments are the ones the book answers:
+  // pregnancy lines in every protocol, the "after" list (what is normal), and the "doctor" line.
+  painTitle: { he: 'מכירה את הרגעים האלה?', ar: 'بتعرفي هاي اللحظات؟', en: 'Know these moments?' },
+  pain1: { he: 'לקוחה שואלת "אפשר בהיריון?", ואת לא בטוחה מה לענות.', ar: 'زبونة بتسألك "مسموح بالحمل؟"، وانتي مش متأكدة شو تجاوبي.', en: 'A client asks "Is it OK in pregnancy?" and you are not sure what to say.' },
+  pain2: { he: 'אחרי טיפול הלקוחה שולחת תמונה של אדמומיות, ואת לא יודעת אם זה תקין.', ar: 'بعد العلاج الزبونة بتبعتلك صورة احمرار، وانتي مش عارفة إذا هاد طبيعي.', en: 'After a treatment the client sends a photo of redness, and you do not know if it is normal.' },
+  pain3: { he: 'את מחפשת ביוטיוב ובקבוצות, ומקבלת חמש תשובות שונות.', ar: 'بتدوّري عاليوتيوب وبالجروبات، وبتلاقي خمس أجوبة مختلفة.', en: 'You search YouTube and groups, and get five different answers.' },
+  pain4: { he: 'אחרי הקורס, מול לקוחה אמיתית, פתאום הכול נראה אחרת.', ar: 'بعد الكورس، قدام زبونة حقيقية، فجأة كل إشي بيبيّن غير.', en: 'After the course, facing a real client, suddenly everything looks different.' },
+  painFix: { he: 'בשביל הרגעים האלה נכתב הספר. בכל טיפול כתוב מתי לא לטפל, מה אומרים ללקוחה, מה תקין אחרי, ומתי מפנים לרופא. במקום לנחש, את פותחת ובודקת.', ar: 'عشان هاي اللحظات انكتب الكتاب. بكل علاج مكتوب إمتى ما منعالج، شو بنحكي للزبونة، شو طبيعي بعدين، وإمتى بنحوّل للدكتور. بدل ما تخمّني، بتفتحي وبتشوفي.', en: 'This book was written for these moments. Every treatment says when not to treat, what to tell the client, what is normal afterwards, and when to refer to a doctor. Instead of guessing, you open it and check.' },
+  previewContra: { he: 'מתי לא לטפל', ar: 'إمتى ما منعالج', en: 'When not to treat' },
+  previewSteps: { he: 'שלבי הטיפול', ar: 'مراحل العلاج', en: 'Treatment steps' },
+  previewAfter: { he: 'אחרי הטיפול: מה תקין', ar: 'بعد العلاج: شو طبيعي', en: 'After the treatment: what is normal' },
+  previewDoctor: { he: 'מתי מפנים לרופא', ar: 'إمتى بنحوّل للدكتور', en: 'When to refer to a doctor' },
+  previewRest: { he: 'ועוד בכל פרוטוקול: ציוד, התאמות לעור כהה ורגיש, טפסים, תיעוד ומילון מונחים.', ar: 'وكمان بكل بروتوكول: معدات، تعديلات للبشرة الغامقة والحساسة، نماذج، توثيق وقاموس مصطلحات.', en: 'Also in every protocol: equipment, adjustments for dark and sensitive skin, forms, records and a glossary.' },
   previewTitle: { he: 'הצצה: פרוטוקול 3.1 מתוך הספר', ar: 'نظرة: البروتوكول 3.1 من الكتاب', en: 'A look inside: protocol 3.1' },
   previewSay: { he: 'מה אומרים ללקוחה', ar: 'شو بتحكي للزبونة', en: 'What to tell your client' },
   previewMistake: { he: 'טעות נפוצה', ar: 'خطأ شائع', en: 'Common mistake' },

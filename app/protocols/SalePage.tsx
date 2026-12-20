@@ -20,9 +20,12 @@ import p31en from '@/data/protocol-book/en/03-01-classic-deep-cleansing.json';
 import BOOK_INDEX from '@/lib/protocolBook/index.json';
 
 // The real protocol 3.1, one of the five free samples (lib/protocolBook.ts SAMPLE_IDS), so showing it here gives nothing paid away. Its [[glossary]] marks are shown as plain words.
-type Preview = { number: string; title: string; subtitle: string; glance: string[][]; say: string[][]; mistakes: string[][] };
+type Preview = { number: string; title: string; subtitle: string; tags: string[]; glance: string[][]; say: string[][]; mistakes: string[][];
+  contra: { items: string[] }; steps: Array<{ title: string }>; after: { items: string[] }; doctor: string };
 const PREVIEW: Record<Lang, Preview> = { he: p31he as Preview, ar: p31ar as Preview, en: p31en as Preview };
-const plain = (s: string) => String(s).replace(/\[\[([^\]]+)\]\]/g, '$1').replace(/<[^>]+>/g, '');
+const plain = (s: string) => String(s).replace(/\[\[([^\]]+)\]\]/g, '$1').replace(/\{\{form:[^}]+\}\}/g, '').replace(/<[^>]+>/g, '');
+const pvHead = (color: string): React.CSSProperties => ({ margin: '14px 0 6px', fontSize: 14, fontWeight: 800, color });
+const pvList: React.CSSProperties = { margin: 0, paddingInlineStart: 20, listStyle: 'disc', fontSize: 15, lineHeight: 1.6 };
 
 // Contents in nine groups of chapters; each count is the number of protocols in those chapters in the book's index (512 in all).
 const GROUP_CHAPTERS: Array<[key: string, chapters: number[]]> = [
@@ -65,6 +68,8 @@ export default function SalePage({ lang }: { lang: Lang }) {
   const wa = `https://wa.me/${KALMEA_SUPPORT_WHATSAPP}?text=${encodeURIComponent(t('waText'))}`;
   const readPath = sitePath('/protocols/read', lang);
   const preview = PREVIEW[lang] ?? PREVIEW.he;
+  // The pregnancy row of the glance table answers the first question on the page (pain1).
+  const pregnancy = preview.glance[3];
 
   async function submit(e: React.FormEvent) {
     e.preventDefault();
@@ -108,6 +113,14 @@ export default function SalePage({ lang }: { lang: Lang }) {
       <a ref={topCta} href="#buy" style={{ ...btn, display: 'flex', alignItems: 'center', justifyContent: 'center', textDecoration: 'none' }} data-testid="book-sale-cta-top">{t('buy')} · {t('price')}</a>
       <p style={{ ...small, textAlign: 'center' }}>{t('launch')} · <s>{t('listPrice')}</s> · {t('priceNote')}</p>
 
+      <section data-testid="book-sale-pain" style={{ ...card, marginTop: 22 }}>
+        <p className="serif" style={{ margin: '0 0 8px', fontSize: 20, fontWeight: 900 }}>{t('painTitle')}</p>
+        <ul style={{ margin: 0, paddingInlineStart: 20, listStyle: 'disc', fontSize: 16, lineHeight: 1.7 }}>
+          {(['pain1', 'pain2', 'pain3', 'pain4'] as const).map((k) => <li key={k} style={{ marginBottom: 4 }}>{t(k)}</li>)}
+        </ul>
+        <p style={{ margin: '12px 0 0', fontSize: 16, lineHeight: 1.7, fontWeight: 700 }}>{t('painFix')}</p>
+      </section>
+
       <div data-testid="book-sale-steps" style={{ display: 'grid', gap: 10, margin: '22px 0 0' }}>
         {(['Before', 'During', 'After'] as const).map((k, i) => (
           <section key={k} style={{ ...card, margin: 0, display: 'flex', gap: 14, alignItems: 'flex-start' }}>
@@ -139,26 +152,41 @@ export default function SalePage({ lang }: { lang: Lang }) {
       <section style={{ ...card, padding: 0, overflow: 'hidden' }} data-testid="book-sale-preview">
         <div style={{ background: ink, color: 'var(--k-cream, #FBF8F1)', padding: '16px 18px' }}>
           <p style={{ margin: 0, fontSize: 13, opacity: 0.8 }}>{preview.number}</p>
-          <p className="serif" style={{ margin: '2px 0 6px', fontSize: 21, fontWeight: 900, lineHeight: 1.3 }}>{plain(preview.title)}</p>
-          <p style={{ margin: 0, fontSize: 14, lineHeight: 1.6, opacity: 0.92 }}>{plain(preview.subtitle)}</p>
+          <p className="serif" style={{ margin: '2px 0 8px', fontSize: 21, fontWeight: 900, lineHeight: 1.3 }}>{plain(preview.title)}</p>
+          <p style={{ margin: 0, display: 'flex', flexWrap: 'wrap', gap: 6 }}>
+            {preview.tags.map((tag) => (
+              <span key={tag} style={{ fontSize: 12, padding: '3px 10px', borderRadius: 999, border: '1px solid rgba(251,248,241,.35)' }}>{plain(tag)}</span>
+            ))}
+          </p>
         </div>
-        <dl style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 0, margin: 0 }}>
-          {preview.glance.slice(0, 6).map(([k, v]) => (
-            <div key={k} style={{ padding: '10px 14px', borderBottom: '1px solid #F2ECE1' }}>
-              <dt style={{ fontSize: 12, color: '#6B7A70' }}>{plain(k)}</dt>
-              <dd style={{ margin: 0, fontSize: 15, fontWeight: 700 }}>{plain(v)}</dd>
-            </div>
+        {pregnancy && (
+          <p data-testid="book-sale-preview-pregnancy" style={{ margin: 0, padding: '12px 18px', background: '#EEF3EC', fontSize: 15, lineHeight: 1.5 }}>
+            <b>{plain(pregnancy[0])}:</b> {plain(pregnancy[1])}
+          </p>
+        )}
+        <div style={{ padding: '6px 18px 16px' }}>
+          <p style={pvHead('#8A3B2E')}>{t('previewContra')}</p>
+          <ul style={pvList}>{preview.contra.items.slice(0, 3).map((x) => <li key={x}>{plain(x)}</li>)}</ul>
+
+          <p style={pvHead(ink)}>{t('previewSteps')}</p>
+          <ol style={{ ...pvList, listStyle: 'decimal', columns: 2, columnGap: 18 }}>{preview.steps.map((x) => <li key={x.title}>{plain(x.title)}</li>)}</ol>
+
+          <p style={pvHead('#7A5A1E')}>{t('previewSay')}</p>
+          {preview.say.slice(0, 1).map(([when, line]) => (
+            <p key={when} style={{ margin: 0, fontSize: 15, lineHeight: 1.6 }}><b>{plain(when)}:</b> {plain(line)}</p>
           ))}
-        </dl>
-        <div style={{ padding: '14px 18px' }}>
-          <p style={{ margin: '0 0 6px', fontSize: 14, fontWeight: 800, color: gold }}>{t('previewSay')}</p>
-          {preview.say.slice(0, 2).map(([when, line]) => (
-            <p key={when} style={{ margin: '0 0 8px', fontSize: 15, lineHeight: 1.6 }}><b>{plain(when)}:</b> {plain(line)}</p>
-          ))}
-          <p style={{ margin: '10px 0 6px', fontSize: 14, fontWeight: 800, color: '#8A3B2E' }}>{t('previewMistake')}</p>
+
+          <p style={pvHead(ink)}>{t('previewAfter')}</p>
+          <ul style={pvList}>{preview.after.items.slice(0, 2).map((x) => <li key={x}>{plain(x)}</li>)}</ul>
+
+          <p style={pvHead('#8A3B2E')}>{t('previewDoctor')}</p>
+          <p style={{ margin: 0, fontSize: 15, lineHeight: 1.6 }}>{plain(preview.doctor)}</p>
+
+          <p style={pvHead('#8A3B2E')}>{t('previewMistake')}</p>
           <p style={{ margin: 0, fontSize: 15, lineHeight: 1.6 }}>✗ {plain(preview.mistakes[0][0])}</p>
           <p style={{ margin: '4px 0 0', fontSize: 15, lineHeight: 1.6 }}><b>{t('previewFix')}:</b> {plain(preview.mistakes[0][1])}</p>
         </div>
+        <p style={{ margin: 0, padding: '12px 18px', background: '#F6F1EA', fontSize: 14, lineHeight: 1.6 }}>{t('previewRest')}</p>
       </section>
       <p style={{ textAlign: 'center', fontSize: 15, fontWeight: 600, margin: 0 }}>{t('previewMore')}</p>
 
