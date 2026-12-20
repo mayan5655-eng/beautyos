@@ -1,6 +1,6 @@
 -- add_kalmea_leads_2026-12-21.sql
 --
--- STATUS: NOT YET APPLIED (written 2026-12-21). Run by hand in the Supabase SQL editor. The header is not proof of
+-- STATUS: APPLIED to production on 2026-12-20 (at the owner's request, verified: table exists, RLS on, no policy). The header is not proof of
 -- anything - check with the verify queries at the bottom.
 --
 -- WHAT IT IS. Leads from KALMEA'S OWN Meta ads (the Instant Form on Page 1311273198744196): cosmeticians who asked to

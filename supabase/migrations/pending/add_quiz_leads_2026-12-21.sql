@@ -1,6 +1,6 @@
 -- add_quiz_leads_2026-12-21.sql
 --
--- STATUS: NOT YET APPLIED (written 2026-12-21). Run by hand in the Supabase SQL editor. The header is not proof of
+-- STATUS: APPLIED to production on 2026-12-20 (at the owner's request, verified: table exists, RLS on, no policy). The header is not proof of
 -- anything - check with the verify queries at the bottom.
 --
 -- WHAT IT IS. "רוצה שאחזור אלייך?" from the public clinic check (kalmea.app/bdika, /bdika/ar): a beautician who finished
