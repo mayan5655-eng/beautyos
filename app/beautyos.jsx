@@ -201,7 +201,8 @@ import { waStatusLabel, WA_TYPE_LABELS as WA_TYPE_LABELS_BASE } from "@/lib/waSt
 import { birthdayMessage, birthdayOfferOf } from "@/lib/birthdayOffer";
 import { withSource } from "@/lib/bookingSource";
 import { googleKitEnabled } from "@/lib/googleKit";
-import { isTabVisible, visibleTabIds, settingsToggleTabs, SWITCHABLE_LABELS, skinScanVisible, SKIN_SCAN_LABEL, voiceBookingVisible, fbConnectEnabled } from "@/lib/featureFlags";
+import { isTabVisible, visibleTabIds, settingsToggleTabs, SWITCHABLE_LABELS, skinScanVisible, SKIN_SCAN_LABEL, voiceBookingVisible, fbConnectEnabled, campaignTemplatesVisible } from "@/lib/featureFlags";
+import CampaignTemplateWizard from "./CampaignTemplateWizard";
 // Meta has not approved the app (2026-12-15): the Facebook campaigns view, the connect/reconnect buttons and the webhook-events button
 // are hidden unless NEXT_PUBLIC_FB_CONNECT_ENABLED=1. Hidden, not deleted: the code, the loaders and the data stay.
 const FB_ON = fbConnectEnabled();
@@ -1111,6 +1112,9 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   const [fbErrorCode,    setFbErrorCode]    = useState("");
   const [fbAdvice,       setFbAdvice]       = useState([]);
   const [fbDisconnecting, setFbDisconnecting] = useState(false);
+  // Stage 3: campaigns from a template + a stop button, only when the switch is on (campaignTemplatesVisible).
+  const [tplWizardOpen, setTplWizardOpen] = useState(false);
+  const [fbStopping, setFbStopping] = useState(null);
   // Connected Facebook page for THIS tenant (row from facebook_pages), or null if not connected
   const [fbPage,         setFbPage]         = useState(null);
   // Every Page she connected (Settings > connections): name, whether leads from it are on, Instagram link.
@@ -7859,6 +7863,21 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
     try { localStorage.setItem(`kl_ad_account_${settings.tenant_id}`, id); } catch { /* private mode: this visit only */ }
     loadFbCampaigns(undefined, id);
   };
+  // Stage 3: stop a running campaign from here (pauses it on Meta at once). Only with the template switch on.
+  const tplOn = FB_ON && campaignTemplatesVisible(settings);
+  const stopFbCampaign = async (c) => {
+    if (fbStopping) return;
+    if (!window.confirm(tr("לעצור את \"{0}\"? המודעות יפסיקו לרוץ ולא יחייבו יותר. אפשר להפעיל שוב במנהל המודעות.", [c.name]))) return;
+    setFbStopping(c.id);
+    try {
+      const res = await fetch("/api/ads/templates/stop", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ campaignId: c.id }) });
+      const d = await res.json().catch(() => null);
+      if (!d || !d.ok) { toast(d && d.code === "needs_create_permission" ? tr("כדי לעצור מכאן צריך לאשר לקלמיה הרשאה לניהול מודעות. אפשר לעצור גם במנהל המודעות של פייסבוק.") : tr("לא הצלחנו לעצור. נסי שוב, או עצרי במנהל המודעות של פייסבוק."), "error"); return; }
+      toast(tr("הקמפיין נעצר"));
+      loadFbCampaigns();
+    } catch { toast(tr("לא הצלחנו לעצור. בדקי את החיבור לאינטרנט."), "error"); }
+    finally { setFbStopping(null); }
+  };
   // Settings > "ניתוק החיבור": removes every Facebook connection of her business and the tokens stored with it.
   const disconnectFacebook = async () => {
     if (fbDisconnecting) return;
@@ -11201,6 +11220,11 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <p style={{fontSize:"var(--t-xs)",color:"var(--ink-2)",padding:"10px 0"}}>{tr("לחצי \"טעני קמפיינים\" כדי לראות את ביצועי המודעות שלך בפייסבוק ואינסטגרם: הוצאה, פניות ומחיר לפנייה.")}</p>
  )}
 
+ {tplOn&&fbPage&&(
+ <button data-testid="tpl-new-campaign" onClick={()=>setTplWizardOpen(true)} className="primary-btn" style={{marginBottom:12,padding:"10px 16px",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)"}}>{tr("+ קמפיין חדש מתבנית")}</button>
+ )}
+ {tplOn&&<CampaignTemplateWizard open={tplWizardOpen} onClose={()=>setTplWizardOpen(false)} tenantId={settings.tenant_id} adAccountId={fbAdAccountId} pc={pc} pcDeep={pcDeep} pcTint={pcTint} pcGrad={pcGrad} onChanged={()=>loadFbCampaigns()} />}
+
  {fbAdAccounts.length>1&&(
  <label data-testid="fb-ad-account" style={{display:"flex",alignItems:"center",gap:8,flexWrap:"wrap",marginBottom:12,fontSize:"var(--t-sm)",color:"var(--ink-2)"}}>
  {tr("חשבון מודעות:")}
@@ -11281,6 +11305,9 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <p style={{fontSize:"var(--t-xs)",color:"var(--ink-3)"}}>{tr("לפנייה")}</p>
  <p className="serif" style={{fontSize:"var(--t-md)",fontWeight:600,color:pc}}>{c.cpl?`₪${c.cpl}`:"—"}</p>
  </div>
+ {tplOn&&(c.effectiveStatus||c.status)==="ACTIVE"&&(
+ <button data-testid="fb-stop-campaign" onClick={()=>stopFbCampaign(c)} disabled={fbStopping===c.id} className="primary-btn" style={{padding:"8px 14px",background:"#B3261E",color:"#fff",fontSize:"var(--t-xs)",fontWeight:700}}>{fbStopping===c.id?<Spinner inline label={tr("עוצרת")}/>:tr("עצרי")}</button>
+ )}
  </div>
  ))}
 

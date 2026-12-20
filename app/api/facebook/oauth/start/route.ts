@@ -6,6 +6,7 @@ import { createClient } from '../../../../../lib/supabase/server';
 import { createClient as createServiceClient } from '@supabase/supabase-js';
 import { APP_URL, APP_URL_IS_CONFIGURED } from '../../../../../lib/appUrl';
 import crypto from 'crypto';
+import { campaignTemplatesVisible } from '../../../../../lib/featureFlags';
 
 // Service-role client for the state row. facebook_oauth_states has RLS with no
 // policies (REVOKE ALL), which is correct: only these two OAuth routes may
@@ -49,10 +50,24 @@ const FACEBOOK_SCOPES = [
 // change once the App Dashboard confirms them. Until Meta approves them, only people with a role on the app get them.
 // business_management: read the Pages she reaches through her business portfolio (lib/facebook/client.ts getBusinessPages).
 const DEFAULT_PUBLISH_SCOPES = 'pages_manage_posts,instagram_basic,instagram_content_publish,business_management';
-function scopesFor(publish: boolean): string {
-  if (!publish) return FACEBOOK_SCOPES;
-  const extra = (process.env.FACEBOOK_PUBLISH_SCOPES || DEFAULT_PUBLISH_SCOPES).split(',').map((s) => s.trim()).filter((s) => /^[a-z_]+$/.test(s));
-  return [...new Set([...FACEBOOK_SCOPES.split(','), ...extra])].join(',');
+// Campaign templates (docs/specs/campaign-templates.md) ask for the permission to CREATE ads: ads_management, and
+// pages_manage_ads for the lead form on her Page. Asked ONLY with ?create=1 AND only when the switch is on for her business
+// (campaignTemplatesVisible), so nobody is asked for it before Meta approves it and the owner turns it on.
+const CREATE_SCOPES = ['ads_management', 'pages_manage_ads'];
+function scopesFor(publish: boolean, create = false): string {
+  const extra = publish ? (process.env.FACEBOOK_PUBLISH_SCOPES || DEFAULT_PUBLISH_SCOPES).split(',').map((s) => s.trim()).filter((s) => /^[a-z_]+$/.test(s)) : [];
+  if (!publish && !create) return FACEBOOK_SCOPES;
+  return [...new Set([...FACEBOOK_SCOPES.split(','), ...extra, ...(create ? CREATE_SCOPES : [])])].join(',');
+}
+
+/** ?create=1 counts only for a business whose switch is on. Any doubt = no. */
+async function createAllowed(supabase: Awaited<ReturnType<typeof createClient>>): Promise<boolean> {
+  try {
+    const { data: tenantId } = await supabase.rpc('get_user_tenant_id');
+    if (!tenantId) return false;
+    const { data: settings } = await admin().from('settings').select('*').eq('tenant_id', tenantId).maybeSingle();
+    return campaignTemplatesVisible((settings || {}) as never);
+  } catch { return false; }
 }
 
 export async function GET(request: NextRequest) {
@@ -97,7 +112,8 @@ export async function GET(request: NextRequest) {
     fbAuthUrl.searchParams.set('client_id', appId);
     fbAuthUrl.searchParams.set('redirect_uri', redirectUri);
     fbAuthUrl.searchParams.set('state', state);
-    const scope = scopesFor(request.nextUrl.searchParams.get('publish') === '1');
+    const create = request.nextUrl.searchParams.get('create') === '1' && await createAllowed(supabase);
+    const scope = scopesFor(request.nextUrl.searchParams.get('publish') === '1', create);
     fbAuthUrl.searchParams.set('scope', scope);
     fbAuthUrl.searchParams.set('response_type', 'code');
 

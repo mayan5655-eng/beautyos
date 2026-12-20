@@ -58,6 +58,7 @@ const OWNER_FILES = [
       'app/FeedbackBanner.jsx',
       'app/BusinessReferralCard.jsx',
       'app/RebookSetting.jsx',
+      'app/CampaignTemplateWizard.jsx',
       'app/PaymentsSettings.jsx',
       'app/MyDayCard.jsx',
       'app/CalendarFeedCard.jsx',

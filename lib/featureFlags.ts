@@ -246,3 +246,19 @@ export function legacyCampaignTextsVisible(settings: SettingsLike): boolean {
  *
  * Set the value back to false, or drop the key, to hide it again.
  */
+
+/**
+ * Campaign templates ("קמפיין חדש מתבנית", stage 3 of "המודעות שלי"): creating a paused campaign in HER ad account from a
+ * ready template. Needs ads_management, which Meta grants only to people with a role on the app until App Review approves
+ * it. So it is OFF for everyone, and turned on for one business by automations.feature_flags.campaign_templates = true (or the
+ * settings.feature_flags column) to test on the owner's own account, and for every business by
+ * NEXT_PUBLIC_CAMPAIGN_TEMPLATES = "1" only after Meta approves. Always also needs the Facebook connection itself (fbConnectEnabled).
+ */
+export function campaignTemplatesVisible(
+  settings: SettingsLike,
+  env: string | undefined = process.env.NEXT_PUBLIC_CAMPAIGN_TEMPLATES,
+  fbOn: boolean = fbConnectEnabled(),
+): boolean {
+  if (!fbOn) return false;
+  return String(env ?? '').trim() === '1' || tenantFlags(settings).campaign_templates === true;
+}
