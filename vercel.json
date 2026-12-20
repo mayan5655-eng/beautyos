@@ -102,6 +102,10 @@
     {
       "path": "/api/memberships/run",
       "schedule": "23 6 * * *"
+    },
+    {
+      "path": "/api/kalmea-leads/run",
+      "schedule": "17 * * * *"
     }
   ]
 }

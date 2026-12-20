@@ -15,6 +15,8 @@ import { decryptToken } from '../../../../lib/facebook/encryption';
 import crypto from 'crypto';
 import { scoreLead, UNSCORED_LEAD } from '../../../../lib/ai/scoreLeads';
 import { tenantIsBlocked } from '../../../../lib/tenantActive';
+import { kalmeaLeadsPageId } from '../../../../lib/kalmeaLeads';
+import { handleKalmeaLeads } from '../../../../lib/kalmeaLeadsWebhook';
 
 // Service-role client (bypasses RLS). Only ever constructed after the HMAC
 // signature has been verified.
@@ -164,6 +166,17 @@ export async function POST(request: NextRequest) {
 
     for (const entry of payload.entry) {
       const pageId = entry.id;
+
+      // Kalmea's OWN Page (its ads for cosmeticians): handled apart from every business, before the facebook_pages
+      // lookup, so these leads never enter a clinic's lead list (lib/kalmeaLeads.ts).
+      if (pageId === kalmeaLeadsPageId()) {
+        const kalmeaChanges = entry.changes.filter((c) => c.field === 'leadgen');
+        if (kalmeaChanges.length > 0) {
+          const r = await handleKalmeaLeads(supabase, pageId, kalmeaChanges, logEvent);
+          if (r.transient) transientFailure = true;
+        }
+        continue;
+      }
 
       const { data: pageData, error: pageError } = await supabase
         .from('facebook_pages')
