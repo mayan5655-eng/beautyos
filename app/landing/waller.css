@@ -30,7 +30,6 @@
 .wl h1 em{font-style:normal;color:var(--acc)}
 .wl .hero p.sub{font-size:clamp(18px,1.6vw,22px);line-height:1.55;max-width:44ch;margin:26px 0 32px;color:rgba(255,255,255,.88)}
 .wl .hero p.sig{font-size:16px;line-height:1.5;max-width:44ch;margin:-14px 0 28px;color:rgba(255,255,255,.82);font-style:italic}.wl .hero p.sig b{font-style:normal;font-weight:700;color:#fff}
-.wl .quizband{background:#F6F1EA}
 .wl .acts{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
 .wl .trust{margin-top:34px;display:flex;flex-wrap:wrap;gap:10px 26px;font-size:15px;font-weight:600;color:rgba(255,255,255,.9)}
 .wl .trust span{display:inline-flex;align-items:center;gap:8px}.wl .trust span:before{content:"✓";color:var(--acc)}
@@ -270,3 +269,5 @@
 /* Arabic (/ar): the Hebrew display and handwriting fonts have no Arabic letters, so headings use a real Arabic face. */
 .wl:lang(ar){font-family:var(--font-assistant),"Assistant","Noto Sans Arabic","Segoe UI",Tahoma,system-ui,sans-serif}
 .wl:lang(ar) h1,.wl:lang(ar) h2,.wl:lang(ar) h3,.wl:lang(ar) em,.wl:lang(ar) .pr,.wl:lang(ar) blockquote{font-family:"Noto Sans Arabic","Segoe UI",Tahoma,system-ui,sans-serif;letter-spacing:0}
+/* The clinic check band (2026-12-20): after .calcband, so its own background wins next to the calculator's. */
+.wl .calcband.quizband{background:#F6F1EA;border-top:1px solid rgba(31,58,49,.08)}
