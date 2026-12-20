@@ -35,7 +35,8 @@ import { supportWhatsAppUrl } from "@/lib/support";
 import { PLAN_PRICES, priceHe, annualPlanEnabled, annualPriceOf, ANNUAL_MONTHS_PAID } from "@/lib/pricing";
 import { annualOfferHe, daysHe } from "@/lib/planCopy";
 import { publicGraceDays } from "@/lib/planState";
-import { landingClaims } from "@/lib/landingClaims";
+import { landingClaims, landingAutoReminders } from "@/lib/landingClaims";
+import { QUIZ_PATH } from "@/lib/clinicQuiz";
 import { LANGS, LANG_LABELS, dirOf } from "@/lib/i18n/core";
 import { siteTrFor, sitePath } from "@/lib/i18n/siteTr";
 import { CALC_PATH } from "@/lib/moneyCalc";
@@ -50,7 +51,7 @@ const PAINS = [
 // Real recordings of the demo tenant (marketing/landing-clips.mjs). Nothing in them is sent or saved.
 const CLIPS = [
   { id: "booking", title: "לקוחה קובעת תור", text: "לבד, מהקישור שלך, גם באמצע הלילה." },
-  { id: "messages", title: "הודעות מוכנות", text: "תזכורות והודעות חזרה. את עוברת ושולחת." },
+  { id: "messages", title: "הודעות מוכנות", text: "תזכורות והודעות חזרה. את עוברת ושולחת.", auto: "תזכורות שיוצאות לבד, והודעות חזרה מוכנות לשליחה." },
   { id: "leads", title: "נכנסה מתעניינת", text: "והיא לא הולכת לאיבוד בין ההודעות." },
 ];
 
@@ -188,8 +189,16 @@ export const DEMOS = [
 const WORDMARK_W = 600;
 const WORDMARK_H = 176;
 
-export default function LandingPage({ signedIn = false, lang = "he" }) {
+// The "בקרוב" tile (answering WhatsApp during a treatment) broke the owner's rule: nothing that is not live is shown. Hidden, not
+// deleted: set true when the reply bot is live for every business.
+const SHOW_SOON_TILE = false;
+
+export default async function LandingPage({ signedIn = false, lang = "he" }) {
   const claims = landingClaims();
+  // Reminders say "יוצאות לבד" only while the central number really sends them (lib/landingClaims.ts landingAutoReminders).
+  const autoReminders = await landingAutoReminders();
+  // The clinic check exists in Hebrew and Arabic only (lib/clinicQuiz.ts).
+  const quizHref = QUIZ_PATH[lang] ? `${QUIZ_PATH[lang]}?utm_source=landing` : null;
   const tr = siteTrFor(lang);
   const he = lang === "he";
   const signupHref = sitePath("/signup", lang);
@@ -224,14 +233,19 @@ export default function LandingPage({ signedIn = false, lang = "he" }) {
         </div>
         <div className="in">
           <span className="kick rise">{tr("נבנתה על ידי קוסמטיקאית, בשביל קוסמטיקאיות ומניקוריסטיות שעובדות לבד")}</span>
-          <h1 className="rise">{tr("הצוות שלא היה לך")} <em>{tr("עד היום.")}</em></h1>
+          {/* Owner, 2026-12-20: the positioning from the organic strategy, "קוסמטיקאית, לא מזכירה". Was "הצוות שלא היה לך עד היום." */}
+          <h1 className="rise">{tr("את קוסמטיקאית.")} <em>{tr("לא מזכירה.")}</em></h1>
           <p className="sub rise d2">
-            {claims.deposits ? tr("יומן, קופה ושיווק במערכת אחת. הלקוחות קובעות, משלמות מקדמה ומזיזות תור לבד.") : tr("יומן, קופה ושיווק במערכת אחת. הלקוחות קובעות ומזיזות תור לבד.")}
-            {" "}{tr("תזכורות מוכנות לשליחה, ואת זו ששולחת.")}
+            {claims.deposits ? tr("הלקוחות קובעות תור ומשלמות מקדמה לבד מהקישור שלך, גם ב-22:43.") : tr("הלקוחות קובעות תור לבד מהקישור שלך, גם ב-22:43.")}
+            {" "}{autoReminders ? tr("התזכורות יוצאות לבד בוואטסאפ יום לפני התור, ולכל לקוחה יש תיק משלה.") : tr("התזכורות מוכנות בלחיצה, ולכל לקוחה יש תיק משלה.")}
+            {" "}{tr("ככה העסק עובד בשבילך, ולא את בשביל העסק.")}
           </p>
+          <p className="sig rise d2" data-testid="hero-founder">{tr("״בניתי את Kalmea מתוך הקליניקה שלי, כי חיפשתי מערכת שתחשוב עליי.״")} <b>{tr("מעיין")}</b></p>
           <div className="acts rise d3">
             <Link href={signupHref} className="pill a">{tr("התחילי חודש בחינם")}</Link>
-            <a href="#see" className="pill g">{tr("איך זה נראה")}</a>
+            {quizHref
+              ? <a href={quizHref} className="pill g" data-testid="hero-quiz">{tr("לא בטוחה? בדיקה קצרה לקליניקה שלך")}</a>
+              : <a href="#see" className="pill g">{tr("איך זה נראה")}</a>}
           </div>
           <div className="trust">
             {[["gift", tr("חודש ראשון חינם")], ["card", tr("בלי כרטיס אשראי")], ["money", tr("{0} לחודש, מחיר סופי", [priceHe(PLAN_PRICES.launch)])], ["percent", tr("בלי אחוזים מהמכירות")]].map(([i, t]) => (
@@ -253,7 +267,7 @@ export default function LandingPage({ signedIn = false, lang = "he" }) {
       <section className="lines dk" id="why">
         <div className="in">
           <span className="eb">{tr("01 / הבעיה")}</span>
-          <h2 className="hd">{tr("נשמע מוכר?")} <span>{tr("כל שבוע זה עולה לך כסף.")}</span></h2>
+          <h2 className="hd">{tr("נשמע מוכר?")} <span>{tr("את עובדת בשביל העסק, במקום שהעסק יעבוד בשבילך.")}</span></h2>
           {PAINS.map((x, i) => (
             <div className="pn" key={x.h}><span className="pico" aria-hidden="true"><Icon name={x.icon} size={40} strokeWidth={1.5} /><b>0{i + 1}</b></span><div><h3>{tr(x.h)}</h3><p>{tr(x.p)}</p></div></div>
           ))}
@@ -296,6 +310,18 @@ export default function LandingPage({ signedIn = false, lang = "he" }) {
         </div>
       </section>
 
+      {/* ── THE CLINIC CHECK (owner, 2026-12-20): the quiz at /bdika, Hebrew and Arabic only. Same band as the calculator. */}
+      {quizHref && (
+        <section className="calcband quizband" data-testid="landing-quiz">
+          <div className="in">
+            <span className="eb">{tr("בדיקה חינמית")}</span>
+            <h2>{tr("הקליניקה עובדת בשבילך, או את בשבילה?")}</h2>
+            <p>{tr("7 שאלות קצרות, ותקבלי תמונה ברורה ומה כדאי לשנות.")}<br />{tr("בלי הרשמה.")}</p>
+            <a href={quizHref} className="pill d">{tr("לבדיקה")}</a>
+          </div>
+        </section>
+      )}
+
       {/* ── 03 IN THE SYSTEM: real recordings ──────────────────────────── */}
       <section className="uc" id="see">
         <div className="in">
@@ -306,7 +332,7 @@ export default function LandingPage({ signedIn = false, lang = "he" }) {
             {CLIPS.map((c) => (
               <div className="clip" key={c.id}>
                 <DemoVideo mp4={`/media/landing-${c.id}.mp4`} poster={`/media/landing-${c.id}.jpg`} label={tr(c.title)} playLabel={he ? "" : tr("לנגן: {0}", [tr(c.title)])} width={200} />
-                <h3>{tr(c.title)}</h3><p>{tr(c.text)}</p>
+                <h3>{tr(c.title)}</h3><p>{tr(autoReminders && c.auto ? c.auto : c.text)}</p>
               </div>
             ))}
           </div>
@@ -397,9 +423,9 @@ export default function LandingPage({ signedIn = false, lang = "he" }) {
               {annualPlanEnabled() && <p className="sb" data-testid="price-annual">{he ? annualOfferHe(PLAN_PRICES.launch) : tr("תשלום שנתי: {0} לשנה, {1} חודשים מתנה", [priceHe(annualPriceOf(PLAN_PRICES.launch)), 12 - ANNUAL_MONTHS_PAID])}</p>}
               <ul>
                 <li className="tile"><Icon name="calendar" size={22} />{tr("יומן שקובעים בו לבד")}</li>
-                <li className="tile"><Icon name="clock" size={22} />{tr("תזכורות מוכנות")}</li>
+                <li className="tile"><Icon name="clock" size={22} />{autoReminders ? tr("תזכורות אוטומטיות") : tr("תזכורות מוכנות")}</li>
                 {compareExtras(claims).map((t) => { const [icon, short] = tileOf(t); return <li key={t} className="tile" title={tr(t)}><Icon name={icon} size={22} />{tr(short)}</li>; })}
-                {he && <li className="tile soon"><Icon name="whatsapp" size={22} />מענה להודעות וואטסאפ בזמן טיפול<span className="tag">בקרוב</span></li>}
+                {he && SHOW_SOON_TILE && <li className="tile soon"><Icon name="whatsapp" size={22} />מענה להודעות וואטסאפ בזמן טיפול<span className="tag">בקרוב</span></li>}
               </ul>
               <Link href={signupHref} className="pill a">{tr("התחילי חודש בחינם")}</Link>
               <p className="sb" style={{ textAlign: "center", marginTop: 8 }}>{tr("בלי כרטיס אשראי")}</p>

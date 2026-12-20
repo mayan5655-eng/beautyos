@@ -105,15 +105,23 @@ ok('owner, 2026-10-30: nothing AI-made on the page, nothing claims more than the
   assert.doesNotMatch(page, /\/defaults\//, 'the /defaults/ pictures are AI-generated');
   assert.doesNotMatch(page, /presenter|PRESENTER|דמות AI/);
   for (const m of page.matchAll(/"\/landing\/([\w-]+\.jpg)"/g)) assert.ok(existsSync(`public/landing/${m[1]}`), m[1]);
-  // Automatic WhatsApp is off (platform_settings), so reminders are "ready to send" until it is switched on.
-  assert.doesNotMatch(page, /תזכורות אוטומטיות/);
-  assert.match(page, /תזכורות מוכנות לשליחה/);
+  // Reminders say "automatic" only while the central number really sends (platform_settings, read per request), and "ready"
+  // otherwise: every automatic claim sits behind autoReminders.
+  const autoClaims = [...page.matchAll(/(תזכורות אוטומטיות|התזכורות יוצאות לבד)/g)];
+  assert.equal(autoClaims.length, 2);
+  for (const m of autoClaims) {
+    const before = page.slice(Math.max(0, m.index! - 30), m.index);
+    assert.match(before, /autoReminders \? (tr\()?"$/, `${m[1]} only behind autoReminders`);
+  }
+  assert.match(page, /const autoReminders = await landingAutoReminders\(\)/);
+  assert.match(page, /התזכורות מוכנות בלחיצה/);
   assert.doesNotMatch(page, /[״"]\s*[א-ת ]+\s*[״"]\s*-\s*[א-ת]+/, 'no quoted testimonial');
   // The workshop draft's samples never reach the page.
   const visible = page.replace(/^\s*(\/\/|\{?\/\*).*$/gm, '');
   assert.doesNotMatch(visible, /4\.9|120\+|\$\d|joined this week|Sapir|Lina Haddad/);
-  // Answering messages is announced, not claimed, until the central number sends.
-  assert.match(page, /מענה להודעות וואטסאפ בזמן טיפול[^<]*<span className="tag">בקרוב<\/span>/);
+  // Owner's rule: no "coming soon". The tile is kept, hidden behind SHOW_SOON_TILE (false).
+  assert.match(page, /const SHOW_SOON_TILE = false;/);
+  assert.match(page, /\{he && SHOW_SOON_TILE && <li className="tile soon">/);
 });
 
 ok('the in-action clips exist and nothing loads before play', () => {
@@ -157,12 +165,15 @@ console.log(`${n} passed`);
   const hero = page.slice(page.indexOf('HERO: who it is for'), page.indexOf('01 THE PROBLEM'));
   assert.match(page, /נולדה מתוך הקליניקה/, 'the founder section stays');
   // The hero line names the deposit only while deposits are on for everyone; otherwise the same line without it.
-  assert.match(hero, /claims\.deposits \? "יומן, קופה ושיווק במערכת אחת\. הלקוחות קובעות, משלמות מקדמה ומזיזות תור לבד\." : "יומן, קופה ושיווק במערכת אחת\. הלקוחות קובעות ומזיזות תור לבד\."/);
+  assert.match(hero, /claims\.deposits \? (tr\()?"הלקוחות קובעות תור ומשלמות מקדמה לבד מהקישור שלך, גם ב-22:43\."\)? : (tr\()?"הלקוחות קובעות תור לבד מהקישור שלך, גם ב-22:43\."/);
   assert.equal((page.match(/משלמות מקדמה/g) || []).length, 1);
+  // Owner, 2026-12-20: "את קוסמטיקאית. לא מזכירה." and the clinic check as the second button (Hebrew and Arabic).
+  assert.match(hero, /את קוסמטיקאית\. <em>(\{tr\(")?לא מזכירה\./);
+  assert.match(hero, /data-testid="hero-quiz"/);
   // The Grow requirement is said next to any deposit claim.
   assert.match(page, /\{claims\.deposits && <p className="note" data-testid="deposit-note"[^>]*>[^<]*Grow[^<]*<\/p>\}/);
-  // Not claimed: automatic reminders (off).
-  assert.doesNotMatch(page, /תזכורות אוטומטיות|נשלחות אוטומטית/);
+  // Automatic reminders are claimed only behind autoReminders (checked above); never the "נשלחות אוטומטית" wording.
+  assert.doesNotMatch(page, /נשלחות אוטומטית/);
   // The patch test is never called digital.
   assert.match(page, /הצהרת בריאות דיגיטלית ותזכורת לבדיקת רגישות/);
   assert.doesNotMatch(page, /בדיקת רגישות דיגיטלית/);
