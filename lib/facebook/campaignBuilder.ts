@@ -49,7 +49,7 @@ export function campaignSpecs(input: BuildInput) {
   if (!t) throw new Error('unknown template');
   if (!(choice.dailyBudget > 0) || choice.dailyBudget > MAX_DAILY_BUDGET) throw new Error('budget over the cap');
   const lang = choice.lang;
-  const copy = fillCopy(t, lang, input.businessName, choice.city.name);
+  const copy = fillCopy(t, lang, input.businessName, choice.city.name, choice.price ?? null);
   const name = campaignName(t.title.he);
   const leads = choice.objective === 'leads';
 

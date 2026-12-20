@@ -69,6 +69,6 @@ approval; every action is logged; no health claims are possible in the templates
 - Targeting by language (locales): her winning ad set used locales; templates target by city only.
 - Instagram account on the ad (her best ad had one): the creative is Page-only; Meta shows it on Instagram as the Page.
 - The lead form's privacy link points to Kalmea's /privacy, not her own policy.
-- A price field: the copy says "מחיר היכרות" without a number. Open question for the owner.
+- (Built 2026-12-20) Optional intro price: facial, monthly offer and gel nails take her price (₪20-3000, whole shekels) and the ad reads like her best one ("טיפול פנים עכשיו ב־₪249 בלבד >>"). Empty = "מחיר היכרות" without a number. "Come back" has no price.
 - Marketing API field shapes (thank_you_page, the WhatsApp ad set, the search locale) were not run against Meta from
   here: UNVERIFIED until the paused test above.

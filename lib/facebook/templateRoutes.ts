@@ -101,7 +101,7 @@ export async function createHandler(ctx: AdsContext, body: any, storage: Storage
     });
     const rec = await recordAdAction(ctx.db, {
       tenant_id: ctx.tenantId, user_id: ctx.userId, action: 'create', ad_account_id: accountId, campaign_id: r.campaignId,
-      details: { template: choice.templateId, lang: choice.lang, daily_budget: choice.dailyBudget, radius_km: choice.radiusKm, city: choice.city.name, objective: choice.objective, ad_set: r.adSetId, ad: r.adId },
+      details: { template: choice.templateId, lang: choice.lang, price: choice.price, daily_budget: choice.dailyBudget, radius_km: choice.radiusKm, city: choice.city.name, objective: choice.objective, ad_set: r.adSetId, ad: r.adId },
     });
     return json({ ok: true, status: 'PAUSED', campaignId: r.campaignId, adAccountId: accountId, dailyBudget: choice.dailyBudget, recorded: rec.stored });
   } catch (e) {

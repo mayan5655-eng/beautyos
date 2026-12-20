@@ -18,7 +18,7 @@ import Spinner from './Spinner';
 import { supabase } from './supabase';
 import { PRIVATE_BUCKET } from '@/lib/clientImages';
 import { toInstagramJpeg } from './design/contentMedia';
-import { TEMPLATES, BUDGET_CHOICES, DEFAULT_BUDGET, RADIUS_CHOICES, DEFAULT_RADIUS, fillCopy } from '@/lib/campaignTemplates';
+import { TEMPLATES, BUDGET_CHOICES, DEFAULT_BUDGET, RADIUS_CHOICES, DEFAULT_RADIUS, fillCopy, cleanPrice, MIN_PRICE, MAX_PRICE } from '@/lib/campaignTemplates';
 import { tr, uiDir, getActiveLang } from '@/lib/i18n/tr';
 
 const MAX_VIDEO_BYTES = 200 * 1024 * 1024;
@@ -42,6 +42,7 @@ const codeTexts = () => ({
   bad_media: tr('הקובץ לא מתאים. צריך תמונה (JPG או PNG) או סרטון (MP4 או MOV).'),
   bad_city: tr('בחרי עיר מהרשימה.'),
   bad_budget: tr('בחרי תקציב יומי מהאפשרויות.'),
+  bad_price: tr('המחיר לא תקין. בדקי אותו בצעד הראשון.'),
   bad_whatsapp: tr('לעמוד שלך לא מחובר וואטסאפ, אז המודעה תשתמש בטופס פרטים.'),
   budget_changed: tr('התקציב בפייסבוק שונה מזה שאישרת. לא הפעלנו כלום. בדקי שוב את הסכום.'),
   budget_over_cap: tr('התקציב היומי גבוה מהמותר כאן, אז לא הפעלנו כלום.'),
@@ -68,6 +69,7 @@ export default function CampaignTemplateWizard({ open, onClose, tenantId, adAcco
   const [city, setCity] = useState(null);
   const [radius, setRadius] = useState(DEFAULT_RADIUS);
   const [budget, setBudget] = useState(DEFAULT_BUDGET);
+  const [price, setPrice] = useState('');            // her intro price, optional (only templates with a priced version)
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState('');
   const [created, setCreated] = useState(null);       // { campaignId, adAccountId, dailyBudget }
@@ -96,7 +98,9 @@ export default function CampaignTemplateWizard({ open, onClose, tenantId, adAcco
   }, [q, city, lang]);
 
   const template = TEMPLATES.find((t) => t.id === templateId);
-  const copy = useMemo(() => fillCopy(template, lang, check?.businessName || '', city?.name || q || '…'), [template, lang, check, city, q]);
+  const priceNum = template.priced ? cleanPrice(price) : null;
+  const priceBad = !!template.priced && String(price).trim() !== '' && priceNum === null;
+  const copy = useMemo(() => fillCopy(template, lang, check?.businessName || '', city?.name || q || '…', priceNum), [template, lang, check, city, q, priceNum]);
   const blocked = check && check.blocker;
   const adDir = lang === 'en' ? 'ltr' : 'rtl';
 
@@ -126,7 +130,7 @@ export default function CampaignTemplateWizard({ open, onClose, tenantId, adAcco
     setBusy(true); setErr('');
     const r = await post('/api/ads/templates/create', {
       adAccountId: check.adAccountId, templateId, lang, dailyBudget: budget, radiusKm: radius,
-      city: city && { key: city.key, name: city.name }, objective: 'leads', media: media && { kind: media.kind, path: media.path },
+      city: city && { key: city.key, name: city.name }, objective: 'leads', media: media && { kind: media.kind, path: media.path }, price: priceNum,
     });
     setBusy(false);
     if (!r.ok) { setErr(codeText(r.code)); return; }
@@ -175,7 +179,21 @@ export default function CampaignTemplateWizard({ open, onClose, tenantId, adAcco
             <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', marginBottom: 18 }}>
               {[['he', tr('עברית')], ['ar', tr('ערבית')], ['en', tr('אנגלית')]].map(([k, label]) => <button key={k} type="button" onClick={() => setLang(k)} style={chip(lang === k)}>{label}</button>)}
             </div>
-            <button className="primary-btn" style={primary} onClick={() => setStep(2)}>{tr('המשך')}</button>
+            {template.priced && (
+              <label style={{ display: 'block', fontSize: 'var(--t-sm)', color: 'var(--ink-2)', marginBottom: 18 }}>
+                {tr('מחיר היכרות (לא חובה)')}
+                <span style={{ display: 'flex', alignItems: 'center', gap: 6, marginTop: 6 }}>
+                  <span style={{ fontWeight: 700 }}>₪</span>
+                  <input data-testid="wizard-price" inputMode="numeric" value={price} maxLength={4} placeholder="249"
+                    onChange={(e) => setPrice(e.target.value.replace(/[^0-9]/g, ''))}
+                    style={{ width: 110, boxSizing: 'border-box', border: `1px solid ${priceBad ? '#B3261E' : 'var(--line-2)'}`, borderRadius: 'var(--r-md)', padding: '8px 12px', fontSize: 'var(--t-sm)', fontFamily: 'inherit', direction: 'ltr' }} />
+                </span>
+                <span style={{ display: 'block', fontSize: 'var(--t-xs)', color: priceBad ? '#B3261E' : 'var(--ink-3)', marginTop: 4 }}>
+                  {priceBad ? tr('מחיר בין {0} ל-{1} ₪, במספר שלם.', [MIN_PRICE, MAX_PRICE]) : tr('המחיר יופיע במודעה, כמו "טיפול פנים עכשיו ב־₪249 בלבד". השאירי ריק כדי לכתוב רק "מחיר היכרות".')}
+                </span>
+              </label>
+            )}
+            <button className="primary-btn" style={primary} disabled={priceBad} onClick={() => setStep(2)}>{tr('המשך')}</button>
           </div>
         )}
 
@@ -252,6 +270,7 @@ export default function CampaignTemplateWizard({ open, onClose, tenantId, adAcco
               <li>{tr('קהל: נשים בגילאי {0} עד {1}, ב{2} ועד {3} ק״מ ממנה', [template.ageMin, template.ageMax, city?.name || '', radius])}</li>
               <li>{tr('מי שמתעניינת ממלאת שם, טלפון ומתי נוח לה. הפרטים מגיעים ללידים בקלמיה.')}</li>
               <li style={{ fontWeight: 700, color: 'var(--ink)' }}>{tr('תקציב: {0} ₪ ביום (עד {1} ₪ בחודש)', [budget, budget * 30])}</li>
+              {priceNum && <li>{tr('המחיר במודעה: ₪{0}. לקוחה שתגיע מהמודעה תצפה למחיר הזה.', [priceNum])}</li>}
             </ul>
             <p style={{ fontSize: 'var(--t-sm)', color: 'var(--ink-2)', marginBottom: 12 }}>{tr('הקמפיין ייווצר מושהה. הוא לא יעלה ולא יחייב עד שתאשרי ותפעילי אותו.')}</p>
             {err && <p role="alert" style={{ color: '#B3261E', fontSize: 'var(--t-sm)', marginBottom: 10 }}>{err}</p>}

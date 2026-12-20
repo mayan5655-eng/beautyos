@@ -22,6 +22,9 @@ export type CampaignTemplate = {
   ageMin: number;
   ageMax: number;
   copy: Record<AdLang, Copy>;
+  // The same ad with HER intro price in it ({price} = "₪249"), like her best ad ("טיפול פנים עכשיו ב-₪249 בלבד >>").
+  // Optional: a template without it has no price field (we_miss_you speaks to returning women, not to an offer).
+  priced?: Record<AdLang, Copy>;
   question: FormQuestion;             // one question after name and phone
 };
 
@@ -31,6 +34,9 @@ export const MAX_DAILY_BUDGET = 50;
 // km around the city. Meta's city radius starts at 10 miles (17 km); 17 km is also what her best ad used (Ramat Gan).
 export const RADIUS_CHOICES = [17, 25, 40] as const;
 export const DEFAULT_RADIUS = 17;
+// Her intro price, typed by her (optional). Whole shekels; the bounds only stop a typo (₪2490) from reaching an ad.
+export const MIN_PRICE = 20;
+export const MAX_PRICE = 3000;
 export const CAMPAIGN_NAME_PREFIX = 'Kalmea · ';      // every campaign made here is named so, and recognised by it
 
 const timeQuestion: FormQuestion = {
@@ -69,6 +75,20 @@ export const TEMPLATES: CampaignTemplate[] = [
         headline: 'A facial at an intro price >>',
       },
     },
+    priced: {
+      he: {
+        primary: L('תושבות {city} והסביבה 💆‍♀️', '✨ טיפול פנים מקצועי במחיר היכרות מיוחד ✨', '', 'רוצה לפנק את העור שלך בטיפול שמותאם בדיוק לך?', 'עכשיו ב{business} במחיר היכרות של {price} בלבד!', '', 'מה כולל הטיפול:', '🌿 ניקוי עמוק', '🌿 פילינג עדין', '🌿 לחות והזנה', '🌿 התאמה לסוג העור שלך', '', '⏰ התורים במחיר ההיכרות מוגבלים', '📍 {business}, {city}', '', 'השאירי פרטים למטה >>'),
+        headline: 'טיפול פנים עכשיו ב־{price} בלבד >>',
+      },
+      ar: {
+        primary: L('لساكنات {city} والمنطقة 💆‍♀️', '✨ علاج وجه مهني بسعر تعارف مميز ✨', '', 'بدك تدلّلي بشرتك بعلاج مناسب إلك بالزبط؟', 'هلأ ب{business} بسعر تعارف {price} بس!', '', 'شو بيشمل العلاج:', '🌿 تنظيف عميق', '🌿 تقشير ناعم', '🌿 ترطيب وتغذية', '🌿 حسب نوع بشرتك', '', '⏰ المواعيد بسعر التعارف محدودة', '📍 {business}، {city}', '', 'اتركي تفاصيلك تحت >>'),
+        headline: 'علاج وجه هلأ ب{price} بس >>',
+      },
+      en: {
+        primary: L('Living in {city} or nearby? 💆‍♀️', '✨ A professional facial at a special intro price ✨', '', 'Want a treatment matched to your skin?', 'Now at {business} for an intro price of just {price}!', '', 'What it includes:', '🌿 Deep cleansing', '🌿 Gentle peel', '🌿 Hydration and nourishment', '🌿 Tailored to your skin type', '', '⏰ Intro-price appointments are limited', '📍 {business}, {city}', '', 'Leave your details below >>'),
+        headline: 'A facial now for just {price} >>',
+      },
+    },
     question: timeQuestion,
   },
   {
@@ -87,6 +107,20 @@ export const TEMPLATES: CampaignTemplate[] = [
       en: {
         primary: L('Living in {city} or nearby? ✨', 'This month {business} has an offer for new clients 💖', '', 'You look after everyone… it is time to look after yourself too.', '🌿 A professional treatment, calm and unhurried', '🌿 Matched to you', '🌿 A time that suits you', '', '⏰ For a limited time', '📍 {business}, {city}', '', 'Leave your details below and we will send you everything >>'),
         headline: "This month's offer at {business} >>",
+      },
+    },
+    priced: {
+      he: {
+        primary: L('תושבות {city} והסביבה ✨', 'החודש ב{business}: מבצע ללקוחות חדשות ב־{price} בלבד 💖', '', 'כולן דואגות לכולם… הגיע הזמן לדאוג גם לעצמך.', '🌿 טיפול מקצועי, בשקט ובנחת', '🌿 מותאם בדיוק לך', '🌿 תור שנוח לך', '', '⏰ המבצע לזמן מוגבל', '📍 {business}, {city}', '', 'השאירי פרטים למטה ונשלח לך את כל הפרטים >>'),
+        headline: 'מבצע החודש: {price} בלבד >>',
+      },
+      ar: {
+        primary: L('لساكنات {city} والمنطقة ✨', 'هالشهر ب{business}: عرض للزبونات الجداد ب{price} بس 💖', '', 'كلنا منهتم بالكل… إجا الوقت تهتمي بحالك كمان.', '🌿 علاج مهني، بهدوء وراحة', '🌿 مناسب إلك بالزبط', '🌿 موعد بيناسبك', '', '⏰ العرض لوقت محدود', '📍 {business}، {city}', '', 'اتركي تفاصيلك تحت ومنبعتلك كل التفاصيل >>'),
+        headline: 'عرض الشهر: {price} بس >>',
+      },
+      en: {
+        primary: L('Living in {city} or nearby? ✨', 'This month at {business}: an offer for new clients, just {price} 💖', '', 'You look after everyone… it is time to look after yourself too.', '🌿 A professional treatment, calm and unhurried', '🌿 Matched to you', '🌿 A time that suits you', '', '⏰ For a limited time', '📍 {business}, {city}', '', 'Leave your details below and we will send you everything >>'),
+        headline: "This month's offer: just {price} >>",
       },
     },
     question: timeQuestion,
@@ -129,6 +163,20 @@ export const TEMPLATES: CampaignTemplate[] = [
         headline: 'Gel nails at an intro price >>',
       },
     },
+    priced: {
+      he: {
+        primary: L('תושבות {city} והסביבה 💅', "✨ לק ג'ל מקצועי במחיר היכרות מיוחד ✨", '', 'רוצה ציפורניים מסודרות ויפות בלי לחשוב על זה?', 'עכשיו ב{business} במחיר היכרות של {price} בלבד!', '', '🌿 הכנה יסודית של הציפורן', '🌿 מגוון צבעים גדול', '🌿 עבודה נקייה ומדויקת', '', '⏰ התורים במחיר ההיכרות מוגבלים', '📍 {business}, {city}', '', 'השאירי פרטים למטה >>'),
+        headline: "לק ג'ל עכשיו ב־{price} בלבד >>",
+      },
+      ar: {
+        primary: L('لساكنات {city} والمنطقة 💅', '✨ جل أظافر مهني بسعر تعارف مميز ✨', '', 'بدك أظافر مرتبة وحلوة بدون ما تفكري فيها؟', 'هلأ ب{business} بسعر تعارف {price} بس!', '', '🌿 تحضير دقيق للظفر', '🌿 ألوان كتيرة', '🌿 شغل نظيف ودقيق', '', '⏰ المواعيد بسعر التعارف محدودة', '📍 {business}، {city}', '', 'اتركي تفاصيلك تحت >>'),
+        headline: 'جل أظافر هلأ ب{price} بس >>',
+      },
+      en: {
+        primary: L('Living in {city} or nearby? 💅', '✨ Professional gel nails at a special intro price ✨', '', 'Want neat, pretty nails without thinking about it?', 'Now at {business} for an intro price of just {price}!', '', '🌿 Careful nail prep', '🌿 A wide range of colours', '🌿 Clean, precise work', '', '⏰ Intro-price appointments are limited', '📍 {business}, {city}', '', 'Leave your details below >>'),
+        headline: 'Gel nails now for just {price} >>',
+      },
+    },
     question: timeQuestion,
   },
 ];
@@ -148,11 +196,22 @@ export function templateById(id: unknown): CampaignTemplate | null {
 const clean = (s: unknown, max: number) => String(s ?? '').replace(/[\u0000-\u001f<>{}]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, max);
 
 /** The template's text with her business name and city in it. */
-export function fillCopy(t: CampaignTemplate, lang: AdLang, business: string, city: string): Copy {
+/** A valid intro price (whole ₪ within the bounds), or null. */
+export function cleanPrice(v: unknown): number | null {
+  if (v === null || v === undefined || v === '') return null;
+  const n = Number(v);
+  return Number.isInteger(n) && n >= MIN_PRICE && n <= MAX_PRICE ? n : null;
+}
+
+/** The template's text with her business name, city and (when given, and the template has a priced version) her price.
+ *  The price is written "₪249": the symbol glued to the digits, so no renderer can split them. */
+export function fillCopy(t: CampaignTemplate, lang: AdLang, business: string, city: string, price: number | null = null): Copy {
   const b = clean(business, 60) || (lang === 'ar' ? 'الصالون' : lang === 'en' ? 'our studio' : 'הקליניקה');
   const c = clean(city, 40);
-  const fill = (s: string) => s.replace(/\{business\}/g, b).replace(/\{city\}/g, c);
-  return { primary: fill(t.copy[lang].primary), headline: fill(t.copy[lang].headline).slice(0, 40) };
+  const p = cleanPrice(price);
+  const src = p && t.priced ? t.priced[lang] : t.copy[lang];
+  const fill = (s: string) => s.replace(/\{business\}/g, b).replace(/\{city\}/g, c).replace(/\{price\}/g, p ? `₪${p}` : '');
+  return { primary: fill(src.primary), headline: fill(src.headline).slice(0, 40) };
 }
 
 export type CampaignChoice = {
@@ -163,6 +222,7 @@ export type CampaignChoice = {
   city: { key: string; name: string };
   objective: Objective;
   media: { kind: 'image' | 'video'; path: string };
+  price: number | null;          // her intro price in ₪, only for a template with a priced version
 };
 
 /** What came from the browser, reduced to an allowed choice; or the reason (a code the screen turns into a sentence). */
@@ -187,5 +247,10 @@ export function parseChoice(body: unknown, tenantId: string, whatsappAvailable: 
   const safe = new RegExp(`^${tenantId}/ads/[A-Za-z0-9_-]{1,80}\\.(jpg|jpeg|png|mp4|mov)$`);
   if (!kind || !tenantId || !safe.test(path) || path.includes('..')) return { ok: false, error: 'media' };
   if ((kind === 'video') !== /\.(mp4|mov)$/.test(path)) return { ok: false, error: 'media' };
-  return { ok: true, value: { templateId: t.id, lang, dailyBudget: budget, radiusKm: radius, city: { key: cityKey, name: cityName }, objective, media: { kind, path } } };
+  let price: number | null = null;
+  if (b.price !== undefined && b.price !== null && b.price !== '') {
+    price = cleanPrice(b.price);
+    if (price === null || !t.priced) return { ok: false, error: 'price' };
+  }
+  return { ok: true, value: { templateId: t.id, lang, dailyBudget: budget, radiusKm: radius, city: { key: cityKey, name: cityName }, objective, media: { kind, path }, price } };
 }

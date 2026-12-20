@@ -59,6 +59,20 @@ await ok('her business name cannot inject a placeholder, markup or a line break'
   assert.ok(c.primary.includes('📍 נועה b city /b היי, חיפה'));
 });
 
+await ok('price: priced copy has "₪249" glued, no forbidden words, headline fits; no price = no number', () => {
+  for (const t of T.TEMPLATES) for (const lang of ['he', 'ar', 'en'] as const) {
+    const c = T.fillCopy(t, lang, 'סטודיו נועה', 'רמת גן', 3000);
+    if (!t.priced) { assert.ok(!/₪\d/.test(c.primary + c.headline), t.id); continue; }
+    assert.ok(c.headline.includes('₪3000') && c.primary.includes('₪3000'), `${t.id}/${lang}`);
+    assert.ok(!/₪\s+\d|\d\s+₪/.test(c.primary + c.headline), `${t.id}/${lang}: ₪ split from digits`);
+    assert.ok(c.headline.length <= 40, `${t.id}/${lang}: headline too long`);
+    for (const s of [c.primary, c.headline]) for (const re of T.FORBIDDEN_COPY) assert.ok(!re.test(s), `${t.id}/${lang}: ${s.match(re)?.[0]}`);
+    assert.ok(!/\{price\}/.test(c.primary + c.headline));
+  }
+  assert.ok(T.TEMPLATES.find((t) => t.id === 'we_miss_you')!.priced === undefined);
+  assert.equal(T.cleanPrice('249'), 249); assert.equal(T.cleanPrice(2490 * 10), null); assert.equal(T.cleanPrice(19.5), null); assert.equal(T.cleanPrice(''), null);
+});
+
 // ── the choice ──
 const good = { templateId: 'new_facial', lang: 'he', dailyBudget: 30, radiusKm: 17, city: { key: '1014712', name: 'Ramat Gan' }, objective: 'leads', media: { kind: 'video', path: `${TENANT}/ads/t1.mp4` } };
 await ok('a valid choice passes; defaults are the middle budget and 17 km', () => {
@@ -78,6 +92,12 @@ await ok('only a file in her own ads folder, with a matching kind', () => {
     assert.deepEqual(T.parseChoice({ ...good, media: { kind: 'video', path: p } }, TENANT, false), { ok: false, error: 'media' }, p);
   }
   assert.deepEqual(T.parseChoice({ ...good, media: { kind: 'image', path: `${TENANT}/ads/t1.mp4` } }, TENANT, false), { ok: false, error: 'media' });
+});
+await ok('price: optional, whole ₪ in bounds, only for a priced template', () => {
+  assert.equal((T.parseChoice({ ...good, price: 249 }, TENANT, false) as any).value.price, 249);
+  assert.equal((T.parseChoice(good, TENANT, false) as any).value.price, null);
+  for (const p of [5, 99999, 'abc', 24.9]) assert.deepEqual(T.parseChoice({ ...good, price: p }, TENANT, false), { ok: false, error: 'price' }, String(p));
+  assert.deepEqual(T.parseChoice({ ...good, templateId: 'we_miss_you', price: 249 }, TENANT, false), { ok: false, error: 'price' });
 });
 await ok('WhatsApp only when her Page has it', () => {
   assert.deepEqual(T.parseChoice({ ...good, objective: 'whatsapp' }, TENANT, false), { ok: false, error: 'whatsapp' });
@@ -102,6 +122,11 @@ await ok('every object is PAUSED, budget in agorot, women in her city, the lead 
   const story = JSON.parse(s.creative({ videoId: 'v', thumbUrl: 'th' }, 'F1').object_story_spec);
   assert.deepEqual(story.video_data.call_to_action, { type: 'LEARN_MORE', value: { lead_gen_form_id: 'F1' } });
   assert.ok(s.name.startsWith(T.CAMPAIGN_NAME_PREFIX));
+});
+await ok('the builder puts her price in the ad text', () => {
+  const s = B.campaignSpecs({ ...input, choice: { ...choice, price: 249 } });
+  assert.equal(s.copy.headline, 'טיפול פנים עכשיו ב־₪249 בלבד >>');
+  assert.ok(s.copy.primary.includes('במחיר היכרות של ₪249 בלבד'));
 });
 await ok('the builder refuses a budget above the cap even if one slipped through', () => {
   assert.throws(() => B.campaignSpecs({ ...input, choice: { ...choice, dailyBudget: 51 } }), /cap/);

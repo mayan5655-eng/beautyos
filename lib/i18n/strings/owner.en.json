@@ -4504,5 +4504,10 @@
  "שלב {0} מתוך 4": "Step {0} of 4",
  "תקציב ליום": "Daily budget",
  "תקציב: {0} ₪ ביום (עד {1} ₪ בחודש)": "Budget: ₪{0} a day (up to ₪{1} a month)",
- "כך יופיע שם העיר במודעה (אפשר לתקן):": "This is how the city name will appear in the ad (you can edit it):"
+ "כך יופיע שם העיר במודעה (אפשר לתקן):": "This is how the city name will appear in the ad (you can edit it):",
+ "המחיר במודעה: ₪{0}. לקוחה שתגיע מהמודעה תצפה למחיר הזה.": "Price in the ad: ₪{0}. A client who comes from the ad will expect this price.",
+ "המחיר יופיע במודעה, כמו \"טיפול פנים עכשיו ב־₪249 בלבד\". השאירי ריק כדי לכתוב רק \"מחיר היכרות\".": "The price will appear in the ad, like \"A facial now for just ₪249\". Leave it empty to say only \"intro price\".",
+ "מחיר בין {0} ל-{1} ₪, במספר שלם.": "A whole-shekel price between {0} and {1}.",
+ "מחיר היכרות (לא חובה)": "Intro price (optional)",
+ "המחיר לא תקין. בדקי אותו בצעד הראשון.": "The price is not valid. Check it in the first step."
 }
