@@ -236,6 +236,14 @@ export const RATE_POLICIES = {
     tenantMessage: (m: string) => `נשלחו כבר כמה פעמים. אפשר לנסות שוב ${m}.`,
   },
 
+  // The public clinic check's "call me back" (app/api/quiz-lead): same shape as the calculator's lead.
+  'quiz-lead': {
+    perIp: { limit: 8, windowMs: 10 * MINUTE },
+    perTenant: { limit: 8, windowMs: 10 * MINUTE },
+    ipMessage: (m: string) => `נשלחו כבר כמה פעמים מהמכשיר הזה. אפשר לנסות שוב ${m}.`,
+    tenantMessage: (m: string) => `נשלחו כבר כמה פעמים. אפשר לנסות שוב ${m}.`,
+  },
+
   // Asking for help. She is already stuck, so the cap is only here to stop a
   // stuck-and-hammering loop, never to be the thing that blocks her.
   support: {

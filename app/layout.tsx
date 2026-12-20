@@ -272,7 +272,7 @@ export const viewport: Viewport = {
 };
 
 /** Kalmea pages that also exist at <page>/ar and <page>/en (the homepage is /ar and /en itself). */
-const LANG_PAGES = ["signup", "login", "terms", "privacy", "accessibility", "calculator", "protocols"];
+const LANG_PAGES = ["signup", "login", "terms", "privacy", "accessibility", "calculator", "protocols", "bdika"];
 
 export default function RootLayout({
   children,

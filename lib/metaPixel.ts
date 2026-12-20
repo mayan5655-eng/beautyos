@@ -24,6 +24,8 @@ export const META_PIXEL_BEACON_ORIGIN = 'https://www.facebook.com';
 /** The only paths whose response may allow the pixel in its CSP (next.config.ts). */
 export const META_PIXEL_PATHS = [
   '/', '/signup', '/ar', '/en', '/signup/ar', '/signup/en', '/calculator', '/calculator/ar', '/calculator/en',
+  // The clinic check, where the organic reels send people (owner 2026-12-21).
+  '/bdika', '/bdika/ar',
   // The protocol book's sale page and the page Grow returns the buyer to (owner 2026-12-17: optimize the book ads for purchases).
   '/protocols', '/protocols/ar', '/protocols/en', '/protocols/welcome', '/protocols/welcome/ar', '/protocols/welcome/en',
 ] as const;

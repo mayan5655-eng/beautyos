@@ -40,7 +40,7 @@ ok('env set: only the pixel paths allow Meta; every other page still never names
   const hdr = securityHeaders({ env: ON, pixel: true }).find((h) => h.key === 'Content-Security-Policy')!.value;
   assert.equal(hdr, csp);
   assert.deepEqual([...META_PIXEL_PATHS], ['/', '/signup', '/ar', '/en', '/signup/ar', '/signup/en', '/calculator', '/calculator/ar', '/calculator/en',
-    '/protocols', '/protocols/ar', '/protocols/en', '/protocols/welcome', '/protocols/welcome/ar', '/protocols/welcome/en']);
+    '/bdika', '/bdika/ar', '/protocols', '/protocols/ar', '/protocols/en', '/protocols/welcome', '/protocols/welcome/ar', '/protocols/welcome/en']);
   assert.ok(!META_PIXEL_PATHS.some((p) => p.startsWith('/protocols/read')), 'never the reader itself');
   const cfg = code('next.config.ts');
   assert.ok(/metaPixelId\(\)\s*\?\s*META_PIXEL_PATHS\.map\(\(source\) => \(\{ source, headers: securityHeaders\(\{[^}]*pixel: true \}\) \}\)\)\s*:\s*\[\]/.test(cfg), 'next.config adds the pixel policy for those paths only, and only when the id is set');
@@ -73,7 +73,7 @@ ok('only the landing and the signup page mount it; never the layout, the app or 
     }
   };
   walk('app');
-  assert.deepEqual(users.sort(), ['app/LandingPage.jsx', 'app/calculator/MoneyCalculator.tsx', 'app/protocols/SalePage.tsx', 'app/protocols/welcome/WelcomePage.tsx', 'app/signup/SignupForm.tsx'], 'the landing (kalmea.app root), /signup, the money calculator and the book sale + welcome pages');
+  assert.deepEqual(users.sort(), ['app/LandingPage.jsx', 'app/bdika/ClinicQuiz.tsx', 'app/calculator/MoneyCalculator.tsx', 'app/protocols/SalePage.tsx', 'app/protocols/welcome/WelcomePage.tsx', 'app/signup/SignupForm.tsx'], 'the landing (kalmea.app root), /signup, the money calculator and the book sale + welcome pages');
   assert.ok(!fs.readFileSync('app/layout.tsx', 'utf8').includes('MetaPixel'), 'not in the root layout (that would cover every booking page)');
   for (const f of ['app/[slug]/page.tsx', 'app/PublicLandingPage.tsx', 'app/BookingPage.jsx', 'app/pay/[token]/page.tsx', 'app/pay/[token]/PayClient.jsx', 'app/beautyos.jsx']) {
     if (fs.existsSync(f)) assert.ok(!/MetaPixel|metaPixel|fbq/.test(fs.readFileSync(f, 'utf8')), `${f} is never tracked`);
