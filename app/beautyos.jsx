@@ -201,11 +201,11 @@ import { waStatusLabel, WA_TYPE_LABELS as WA_TYPE_LABELS_BASE } from "@/lib/waSt
 import { birthdayMessage, birthdayOfferOf } from "@/lib/birthdayOffer";
 import { withSource } from "@/lib/bookingSource";
 import { googleKitEnabled } from "@/lib/googleKit";
-import { isTabVisible, visibleTabIds, settingsToggleTabs, SWITCHABLE_LABELS, skinScanVisible, SKIN_SCAN_LABEL, voiceBookingVisible, fbConnectEnabled, campaignTemplatesVisible } from "@/lib/featureFlags";
+import { isTabVisible, visibleTabIds, settingsToggleTabs, SWITCHABLE_LABELS, skinScanVisible, SKIN_SCAN_LABEL, voiceBookingVisible, fbConnectEnabled, fbConnectVisible, campaignTemplatesVisible } from "@/lib/featureFlags";
 import CampaignTemplateWizard from "./CampaignTemplateWizard";
 // Meta has not approved the app (2026-12-15): the Facebook campaigns view, the connect/reconnect buttons and the webhook-events button
 // are hidden unless NEXT_PUBLIC_FB_CONNECT_ENABLED=1. Hidden, not deleted: the code, the loaders and the data stay.
-const FB_ON = fbConnectEnabled();
+const FB_ON_FOR_ALL = fbConnectEnabled(); // the per-business switch is applied inside BeautyOS (fbConnectVisible)
 import { VIEW_MODE_KEY, VIEW_MODES, VIEW_MODE_LABELS, viewModeOf, isTillOnly, viewAllowsTab, viewAllowsSettingsGroup, bottomNavIds, moreNavIds } from "@/lib/viewMode";
 import { HOME_ORDER } from "@/lib/homeOrder";
 import { bannerBlocked, withWant } from "@/lib/accountBanner";
@@ -1176,6 +1176,8 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   const [reelLoading, setReelLoading] = useState(false);
   const [reelError,   setReelError]   = useState(null);
   const [marketingViewRaw, setMarketingView] = useState("posts");
+  // Facebook features: on for everyone (env), or for this business only (feature_flags.facebook_connect).
+  const FB_ON = FB_ON_FOR_ALL || fbConnectVisible(settings);
   const marketingView = FB_ON ? marketingViewRaw : "posts"; // posts | campaigns - posts and templates first: they need no AI and no Facebook connection
   // WhatsApp tab sub-views: the send tools, or the log of what was already sent.
   const [waView,         setWaView]         = useState("send"); // send | log

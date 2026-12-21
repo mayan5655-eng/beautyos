@@ -52,7 +52,8 @@ ok('resuming the bot shows the amount and asks before the POST', () => {
 });
 
 ok('Facebook campaigns, connect and events buttons are behind fbConnectEnabled()', () => {
-  assert.match(app, /const FB_ON = fbConnectEnabled\(\);/);
+  assert.match(app, /const FB_ON_FOR_ALL = fbConnectEnabled\(\);/);
+  assert.match(app, /const FB_ON = FB_ON_FOR_ALL \|\| fbConnectVisible\(settings\);/);
   assert.match(app, /const marketingView = FB_ON \? marketingViewRaw : "posts";/);
   assert.match(app, /\{FB_ON&&\(\s*<div[^\n]*\n <p[^\n]*\{tr\("פייסבוק ואינסטגרם"\)\}/);
   assert.match(app, /\{FB_ON&&<button className="primary-btn" onClick=\{\(\)=>\{window\.location\.href="\/dashboard\/leads\/webhook-events";/);

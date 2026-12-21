@@ -72,3 +72,9 @@ approval; every action is logged; no health claims are possible in the templates
 - (Built 2026-12-20) Optional intro price: facial, monthly offer and gel nails take her price (₪20-3000, whole shekels) and the ad reads like her best one ("טיפול פנים עכשיו ב־₪249 בלבד >>"). Empty = "מחיר היכרות" without a number. "Come back" has no price.
 - Marketing API field shapes (thank_you_page, the WhatsApp ad set, the search locale) were not run against Meta from
   here: UNVERIFIED until the paused test above.
+
+## Testing on ONE business (added 2026-12-21)
+`fbConnectVisible(settings)`: Facebook features are on for everyone with `NEXT_PUBLIC_FB_CONNECT_ENABLED=1`, or for a single
+business with `automations.feature_flags.facebook_connect = true`. `campaignTemplatesVisible` follows the same per-business
+switch. `supabase/migrations/manual_facebook_test_business.sql` turns both on for a test business (refuses the real one),
+with verify and undo.

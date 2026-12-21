@@ -271,6 +271,17 @@ await ok('off by default; needs Facebook on AND (env or her flag)', () => {
   assert.equal(F.campaignTemplatesVisible({} as any, '1', true), true);
   assert.equal(F.campaignTemplatesVisible({ automations: { feature_flags: { campaign_templates: true } } } as any, '', true), true);
 });
+await ok('Facebook for one business: env for everyone, or her facebook_connect flag; templates follow it', () => {
+  const one = { automations: { feature_flags: { facebook_connect: true } } } as any;
+  assert.equal(F.fbConnectVisible({} as any, ''), false);
+  assert.equal(F.fbConnectVisible({} as any, '1'), true);
+  assert.equal(F.fbConnectVisible(one, ''), true);
+  const both = { automations: { feature_flags: { facebook_connect: true, campaign_templates: true } } } as any;
+  assert.equal(F.campaignTemplatesVisible(both, '', F.fbConnectVisible(both, '')), true);
+  assert.equal(F.campaignTemplatesVisible({ automations: { feature_flags: { campaign_templates: true } } } as any, '', F.fbConnectVisible({} as any, '')), false);
+  const app = readFileSync('app/beautyos.jsx', 'utf8');
+  assert.ok(app.includes('const FB_ON = FB_ON_FOR_ALL || fbConnectVisible(settings);'));
+});
 await ok('source: the create permission is asked only with ?create=1 and the switch on; UI hides behind tplOn', () => {
   const start = readFileSync('app/api/facebook/oauth/start/route.ts', 'utf8');
   assert.ok(/get\('create'\) === '1' && await createAllowed\(supabase\)/.test(start));

@@ -228,6 +228,15 @@ export function fbConnectEnabled(v: string | undefined = process.env.NEXT_PUBLIC
   return String(v ?? '').trim() === '1';
 }
 
+/**
+ * Facebook connection for ONE business: on for everyone with NEXT_PUBLIC_FB_CONNECT_ENABLED=1, or for a single business with
+ * settings.automations.feature_flags.facebook_connect = true. The per-business switch is how the owner tests the Facebook
+ * features (My ads, campaign templates) on a test business while nobody else sees them.
+ */
+export function fbConnectVisible(settings: SettingsLike, env: string | undefined = process.env.NEXT_PUBLIC_FB_CONNECT_ENABLED): boolean {
+  return fbConnectEnabled(env) || tenantFlags(settings).facebook_connect === true;
+}
+
 export function legacyCampaignTextsVisible(settings: SettingsLike): boolean {
   return tenantFlags(settings).legacy_campaign_texts === true;
 }
@@ -257,7 +266,7 @@ export function legacyCampaignTextsVisible(settings: SettingsLike): boolean {
 export function campaignTemplatesVisible(
   settings: SettingsLike,
   env: string | undefined = process.env.NEXT_PUBLIC_CAMPAIGN_TEMPLATES,
-  fbOn: boolean = fbConnectEnabled(),
+  fbOn: boolean = fbConnectVisible(settings),
 ): boolean {
   if (!fbOn) return false;
   return String(env ?? '').trim() === '1' || tenantFlags(settings).campaign_templates === true;
