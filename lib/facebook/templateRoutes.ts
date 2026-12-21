@@ -16,7 +16,7 @@ import { PRIVATE_BUCKET } from '@/lib/clientImages';
 import { APP_URL } from '@/lib/appUrl';
 import { CAMPAIGN_NAME_PREFIX, MAX_DAILY_BUDGET, parseChoice, templateById, fillCopy } from '../campaignTemplates.ts';
 import { createPausedCampaign, readCampaign, activateCampaign, stopCampaign } from './campaignBuilder.ts';
-import { herAdAccounts, accountBlocker, pageHasWhatsApp, writeErrorCode, type AdsContext } from './adsContext.ts';
+import { herAdAccounts, accountBlocker, pageHasWhatsApp, writeErrorCode, pageLeadTosAccepted, leadTosUrl, type AdsContext } from './adsContext.ts';
 import { recordAdAction, createdHere } from './adActions.ts';
 
 const json = (body: unknown, status = 200) => NextResponse.json(body, { status });
@@ -50,6 +50,8 @@ export async function checkHandler(ctx: AdsContext, adAccountId: string | null) 
       adAccountId: chosen?.account_id || null,
       blocker: accountBlocker(chosen),
       whatsapp: await pageHasWhatsApp(ctx.pageGraph, ctx.page.id),
+      leadTosAccepted: await pageLeadTosAccepted(ctx.pageGraph, ctx.page.id),
+      leadTosUrl: leadTosUrl(ctx.page.id),
     });
   } catch (e) { return no(writeErrorCode(e)); }
 }
@@ -124,7 +126,7 @@ export async function createHandler(ctx: AdsContext, body: any, storage: Storage
     const meta = metaErrorDetails(e);
     if (accountId) await recordAdAction(ctx.db, { tenant_id: ctx.tenantId, user_id: ctx.userId, action: 'create_failed', ad_account_id: accountId, campaign_id: null, details: { code, template: String(body?.templateId || ''), ...meta } });
     // Meta's own sentence for the person (error_user_msg) is shown as is: it is usually the exact thing to fix.
-    return no(code, 200, { step: meta.step || null, metaMessage: meta.user_msg || null });
+    return no(code, 200, { step: meta.step || null, metaMessage: code === 'lead_tos' ? null : meta.user_msg || null, ...(code === 'lead_tos' ? { leadTosUrl: leadTosUrl(ctx.page.id) } : {}) });
   }
 }
 
