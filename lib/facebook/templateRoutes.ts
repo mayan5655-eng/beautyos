@@ -23,6 +23,21 @@ const json = (body: unknown, status = 200) => NextResponse.json(body, { status }
 const no = (code: string, status = 200, extra: Record<string, unknown> = {}) => json({ ok: false, code, ...extra }, status);
 const isId = (s: unknown) => typeof s === 'string' && /^\d{5,25}$/.test(s);
 
+/** What Meta said, for the record and the screen: step, codes, Meta's messages. Never a token (Meta's errors carry none). */
+export function metaErrorDetails(e: unknown): { step?: string; fb_code?: number; fb_subcode?: number; user_title?: string; user_msg?: string; message?: string } {
+  const err = e as any;
+  const fb = err?.fbError || {};
+  const cut = (v: unknown, n: number) => (v ? String(v).replace(/access_token=[^&\s]+/gi, 'access_token=…').slice(0, n) : undefined);
+  return {
+    step: typeof err?.step === 'string' ? err.step : undefined,
+    fb_code: Number(fb.code) || undefined,
+    fb_subcode: Number(fb.error_subcode) || undefined,
+    user_title: cut(fb.error_user_title, 120),
+    user_msg: cut(fb.error_user_msg, 400),
+    message: cut(fb.message || err?.message, 300),
+  };
+}
+
 /** Can she create here? Her accounts, the chosen one's blocker, whether WhatsApp is possible. */
 export async function checkHandler(ctx: AdsContext, adAccountId: string | null) {
   try {
@@ -106,8 +121,10 @@ export async function createHandler(ctx: AdsContext, body: any, storage: Storage
     return json({ ok: true, status: 'PAUSED', campaignId: r.campaignId, adAccountId: accountId, dailyBudget: choice.dailyBudget, recorded: rec.stored });
   } catch (e) {
     const code = writeErrorCode(e);
-    if (accountId) await recordAdAction(ctx.db, { tenant_id: ctx.tenantId, user_id: ctx.userId, action: 'create_failed', ad_account_id: accountId, campaign_id: null, details: { code, template: String(body?.templateId || '') } });
-    return no(code);
+    const meta = metaErrorDetails(e);
+    if (accountId) await recordAdAction(ctx.db, { tenant_id: ctx.tenantId, user_id: ctx.userId, action: 'create_failed', ad_account_id: accountId, campaign_id: null, details: { code, template: String(body?.templateId || ''), ...meta } });
+    // Meta's own sentence for the person (error_user_msg) is shown as is: it is usually the exact thing to fix.
+    return no(code, 200, { step: meta.step || null, metaMessage: meta.user_msg || null });
   }
 }
 
