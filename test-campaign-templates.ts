@@ -130,6 +130,18 @@ await ok('the builder puts her price in the ad text', () => {
   assert.equal(s.copy.headline, 'טיפול פנים עכשיו ב־₪249 בלבד >>');
   assert.ok(s.copy.primary.includes('במחיר היכרות של ₪249 בלבד'));
 });
+await ok('the lead form gets a unique name (Meta refuses a repeated one on the same Page)', async () => {
+  const a = B.campaignSpecs(input).form!.name;
+  await new Promise((r) => setTimeout(r, 5));
+  const b = B.campaignSpecs(input).form!.name;
+  assert.notEqual(a, b);
+  assert.ok(a.startsWith(T.CAMPAIGN_NAME_PREFIX));
+});
+await ok('connect: a Page owned by another business is skipped, not reported as a save failure', () => {
+  const cb = readFileSync('app/api/facebook/oauth/callback/route.ts', 'utf8');
+  assert.ok(cb.includes("if (takenElsewhere.has(String(page.id))) { skippedOther++; continue; }"));
+  assert.ok(cb.includes("fb_error=page_taken"));
+});
 await ok('the builder refuses a budget above the cap even if one slipped through', () => {
   assert.throws(() => B.campaignSpecs({ ...input, choice: { ...choice, dailyBudget: 51 } }), /cap/);
 });
