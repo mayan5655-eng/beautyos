@@ -213,4 +213,13 @@ await ok('the hourly job: cron auth, heartbeat, in vercel.json', () => {
   assert.ok(fs.existsSync('supabase/migrations/pending/add_kalmea_leads_2026-12-21.sql'));
 });
 
+await ok('a Meta delivery that fails the signature is recorded for the admin panel (hourly, Meta user agent only)', async () => {
+  const r = fs.readFileSync('app/api/facebook/webhook/route.ts', 'utf8');
+  const bad = r.slice(r.indexOf('signature valid: NO'), r.indexOf("status: 401"));
+  assert.match(bad, /facebookexternalua/i);
+  assert.match(bad, /fb-webhook:bad-signature/);
+  assert.match(bad, /3600_000/);
+  assert.doesNotMatch(bad, /rawBody|payload/, 'the rejected body is never stored');
+});
+
 console.log(`kalmea-leads: ${n} ok`);
