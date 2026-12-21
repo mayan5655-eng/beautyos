@@ -133,7 +133,7 @@ export default function CampaignTemplateWizard({ open, onClose, tenantId, adAcco
       city: city && { key: city.key, name: city.name }, objective: 'leads', media: media && { kind: media.kind, path: media.path }, price: priceNum,
     });
     setBusy(false);
-    if (!r.ok) { setErr(codeText(r.code)); return; }
+    if (!r.ok) { setErr(codeText(r.code) + (r.metaMessage ? ` ${tr('פייסבוק כתב:')} "${r.metaMessage}"` : '')); return; }
     setCreated({ campaignId: r.campaignId, adAccountId: r.adAccountId, dailyBudget: r.dailyBudget });
     onChanged && onChanged();
   }

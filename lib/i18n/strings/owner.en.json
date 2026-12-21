@@ -4509,5 +4509,6 @@
  "המחיר יופיע במודעה, כמו \"טיפול פנים עכשיו ב־₪249 בלבד\". השאירי ריק כדי לכתוב רק \"מחיר היכרות\".": "The price will appear in the ad, like \"A facial now for just ₪249\". Leave it empty to say only \"intro price\".",
  "מחיר בין {0} ל-{1} ₪, במספר שלם.": "A whole-shekel price between {0} and {1}.",
  "מחיר היכרות (לא חובה)": "Intro price (optional)",
- "המחיר לא תקין. בדקי אותו בצעד הראשון.": "The price is not valid. Check it in the first step."
+ "המחיר לא תקין. בדקי אותו בצעד הראשון.": "The price is not valid. Check it in the first step.",
+ "פייסבוק כתב:": "Facebook said:"
 }

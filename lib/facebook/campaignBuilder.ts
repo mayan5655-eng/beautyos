@@ -58,6 +58,8 @@ export function campaignSpecs(input: BuildInput) {
     objective: leads ? 'OUTCOME_LEADS' : 'OUTCOME_ENGAGEMENT',
     status: 'PAUSED',
     special_ad_categories: JSON.stringify([]),
+    // Required by Meta when the budget lives on the ad set (not on the campaign); without it the campaign is refused.
+    is_adset_budget_sharing_enabled: 'false',
   };
   const targeting = {
     // As in her best ad set: women who live in or were recently around the city, and Meta may not widen the area or gender.
@@ -75,7 +77,8 @@ export function campaignSpecs(input: BuildInput) {
     billing_event: 'IMPRESSIONS',
     bid_strategy: 'LOWEST_COST_WITHOUT_CAP',
     optimization_goal: leads ? 'LEAD_GENERATION' : 'CONVERSATIONS',
-    ...(leads ? {} : { destination_type: 'WHATSAPP' }), // UNVERIFIED for v21: click-to-WhatsApp ad set
+    // Lead form inside Facebook/Instagram (as in her best ad set: destination_type ON_AD), or click-to-WhatsApp.
+    destination_type: leads ? 'ON_AD' : 'WHATSAPP', // WHATSAPP is UNVERIFIED for v21
     promoted_object: JSON.stringify({ page_id: input.pageId }),
     targeting: JSON.stringify(targeting),
   });
@@ -107,6 +110,18 @@ const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 /** Creates the paused campaign. `pageGraph` posts with HER Page token (lead forms live on the Page). */
 export async function createPausedCampaign(graph: Graph, pageGraph: Graph, input: BuildInput, opts: { waitMs?: number; tries?: number } = {}): Promise<BuildResult> {
+  const made: { campaignId?: string } = {};
+  let step = 'media';
+  try {
+    return await buildSteps(graph, pageGraph, input, opts, made, (x) => { step = x; });
+  } catch (e) {
+    // A half-built campaign is removed (it was paused, so it never spent), and the error says which step Meta refused.
+    if (made.campaignId) await graph.post(made.campaignId, { status: 'DELETED' }).catch(() => null);
+    throw Object.assign(e instanceof Error ? e : new Error(String(e)), { step });
+  }
+}
+
+async function buildSteps(graph: Graph, pageGraph: Graph, input: BuildInput, opts: { waitMs?: number; tries?: number }, made: { campaignId?: string }, at: (step: string) => void): Promise<BuildResult> {
   const act = `act_${input.adAccountId}`;
   const s = campaignSpecs(input);
 
@@ -134,17 +149,23 @@ export async function createPausedCampaign(graph: Graph, pageGraph: Graph, input
   }
 
   let formId: string | null = null;
+  at('lead_form');
   if (s.form) {
     const f = await pageGraph.post(`${input.pageId}/leadgen_forms`, s.form);
     if (!f?.id) throw new Error('lead form returned no id');
     formId = String(f.id);
   }
+  at('campaign');
   const c = await graph.post(`${act}/campaigns`, s.campaign);
   if (!c?.id) throw new Error('campaign returned no id');
+  made.campaignId = String(c.id);
+  at('ad_set');
   const as = await graph.post(`${act}/adsets`, s.adSet(String(c.id)));
   if (!as?.id) throw new Error('ad set returned no id');
+  at('creative');
   const cr = await graph.post(`${act}/adcreatives`, s.creative(media, formId));
   if (!cr?.id) throw new Error('creative returned no id');
+  at('ad');
   const ad = await graph.post(`${act}/ads`, s.ad(String(as.id), String(cr.id)));
   if (!ad?.id) throw new Error('ad returned no id');
   return { campaignId: String(c.id), adSetId: String(as.id), adId: String(ad.id), creativeId: String(cr.id), formId };

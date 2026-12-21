@@ -111,6 +111,8 @@ await ok('every object is PAUSED, budget in agorot, women in her city, the lead 
   const s = B.campaignSpecs(input);
   assert.equal(s.campaign.status, 'PAUSED');
   assert.equal(s.campaign.objective, 'OUTCOME_LEADS');
+  assert.equal(s.campaign.is_adset_budget_sharing_enabled, 'false');
+  assert.equal(s.adSet('1').destination_type, 'ON_AD');
   const as = s.adSet('1');
   assert.equal(as.status, 'PAUSED');
   assert.equal(as.daily_budget, '3000');
@@ -217,8 +219,12 @@ await ok('create: a budget not in the choices never reaches Meta', async () => {
 await ok('create: Meta refusing midway answers honestly and records the failure', async () => {
   const g = fakeGraph({ fail: '/adsets' }); const db = fakeDb();
   const r = await body(await R.createHandler(ctx(g, db) as any, { ...good, adAccountId: '777' }, storage));
-  assert.equal(r.ok, false); assert.equal(r.code, 'meta_refused');
+  assert.equal(r.ok, false); assert.equal(r.code, 'meta_refused'); assert.equal(r.step, 'ad_set');
   assert.equal(db.rows[0].action, 'create_failed');
+  assert.equal(db.rows[0].details.step, 'ad_set'); assert.equal(db.rows[0].details.fb_code, 100);
+  // the half-built (paused) campaign is removed
+  const campId = g.posts.find((p) => p.path === 'act_777/campaigns');
+  assert.ok(campId); assert.ok(g.posts.some((p) => p.status === 'DELETED'));
 });
 
 const camp = (over: any = {}) => ({ id: '42424242', name: `${T.CAMPAIGN_NAME_PREFIX}x`, account_id: '777', ...over });
