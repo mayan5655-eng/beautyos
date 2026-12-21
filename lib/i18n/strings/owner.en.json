@@ -4510,5 +4510,8 @@
  "מחיר בין {0} ל-{1} ₪, במספר שלם.": "A whole-shekel price between {0} and {1}.",
  "מחיר היכרות (לא חובה)": "Intro price (optional)",
  "המחיר לא תקין. בדקי אותו בצעד הראשון.": "The price is not valid. Check it in the first step.",
- "פייסבוק כתב:": "Facebook said:"
+ "פייסבוק כתב:": "Facebook said:",
+ "אחרי האישור חזרי לכאן ולחצי שוב על יצירת הקמפיין.": "After accepting, come back here and press create campaign again.",
+ "לאישור התנאים בפייסבוק": "Accept the terms on Facebook",
+ "לפני מודעת לידים ראשונה, פייסבוק מבקש שהעמוד שלך יאשר פעם אחת את תנאי מודעות הלידים. לוקח דקה.": "Before the first lead ad, Facebook asks your Page to accept its Lead Ads terms once. It takes a minute."
 }

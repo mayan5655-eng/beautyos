@@ -93,6 +93,17 @@ export async function pageHasWhatsApp(pageGraph: Graph, pageId: string): Promise
   } catch { return false; }
 }
 
+/** Has her Page accepted Meta's Lead Ads terms? null = could not tell (then the create step says so if it matters). */
+export async function pageLeadTosAccepted(pageGraph: Graph, pageId: string): Promise<boolean | null> {
+  try {
+    const r = await pageGraph.get(pageId, { fields: 'leadgen_tos_accepted' });
+    return typeof r?.leadgen_tos_accepted === 'boolean' ? r.leadgen_tos_accepted : null;
+  } catch { return null; }
+}
+
+/** Where she accepts them (opens in Facebook, logged in as herself). */
+export const leadTosUrl = (pageId: string) => `https://www.facebook.com/ads/leadgen/tos?page_id=${encodeURIComponent(pageId)}`;
+
 /** A Graph error from a write, as a code for the screen. */
 export function writeErrorCode(e: unknown): string {
   const k = graphErrorKind(e);
@@ -100,5 +111,7 @@ export function writeErrorCode(e: unknown): string {
   if (k === 'no_permission') return 'needs_create_permission';
   if (k === 'rate_limited') return 'rate_limited';
   if ((e as any)?.code === 'video_processing') return 'video_processing';
+  // The Page has not accepted Meta's Lead Ads terms (a one-time click by the Page's admin, in Facebook).
+  if (Number((e as any)?.fbError?.error_subcode) === 1815089) return 'lead_tos';
   return 'meta_refused';
 }

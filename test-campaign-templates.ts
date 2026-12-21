@@ -277,6 +277,19 @@ await ok('stop: any campaign in her accounts, paused at once; never another acco
   assert.equal((await body(await R.stopHandler(ctx(other) as any, { campaignId: '42424242' }))).code, 'not_yours');
   assert.equal((await body(await R.stopHandler(ctx(other) as any, { campaignId: '../me' }))).code, 'bad_campaign');
 });
+await ok('lead ads terms: Meta subcode 1815089 becomes lead_tos with the link to accept them', async () => {
+  const g = fakeGraph();
+  const orig = g.post;
+  g.post = async (path: string, p: any) => {
+    if (path.endsWith('/adsets')) { g.calls.push(`POST ${path}`); throw Object.assign(new Error('x'), { fbError: { code: 100, error_subcode: 1815089, error_user_msg: 'tos' } }); }
+    return orig(path, p);
+  };
+  const r = await body(await R.createHandler(ctx(g) as any, { ...good, adAccountId: '777' }, storage));
+  assert.equal(r.code, 'lead_tos');
+  assert.equal(r.leadTosUrl, 'https://www.facebook.com/ads/leadgen/tos?page_id=555');
+  const c = await body(await R.checkHandler(ctx(fakeGraph()) as any, '777'));
+  assert.equal(c.leadTosUrl, 'https://www.facebook.com/ads/leadgen/tos?page_id=555');
+});
 await ok('cities: Israel only, Meta\'s keys', async () => {
   const r = await body(await R.citiesHandler(ctx(fakeGraph()) as any, 'ramat'));
   assert.deepEqual(r.cities, [{ key: '1014712', name: 'Ramat Gan', region: 'Tel Aviv' }]);
