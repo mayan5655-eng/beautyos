@@ -246,8 +246,8 @@ await ok('routes and the cron: flag-gated, her tenant only, cron secret, fails c
   const plan = strip(rd('app/api/content/plan/route.ts'));
   assert.match(plan, /\.eq\('tenant_id', s\.tenantId\)\.eq\('page_id', pageId\)/);
   const start = rd('app/api/facebook/oauth/start/route.ts');
-  assert.match(start, /scopesFor\(request\.nextUrl\.searchParams\.get\('publish'\) === '1'\)/);
-  assert.match(start, /if \(!publish\) return FACEBOOK_SCOPES;/);
+  assert.match(start, /scopesFor\(request\.nextUrl\.searchParams\.get\('publish'\) === '1', create\)/);
+  assert.match(start, /if \(!publish && !create\) return FACEBOOK_SCOPES;/);
   const sql = rd('supabase/migrations/add_publish_jobs.sql');
   assert.match(sql, /idempotency_key  text not null unique/);
   assert.match(sql, /grant select on public\.publish_jobs to authenticated;/);

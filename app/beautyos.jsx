@@ -201,10 +201,11 @@ import { waStatusLabel, WA_TYPE_LABELS as WA_TYPE_LABELS_BASE } from "@/lib/waSt
 import { birthdayMessage, birthdayOfferOf } from "@/lib/birthdayOffer";
 import { withSource } from "@/lib/bookingSource";
 import { googleKitEnabled } from "@/lib/googleKit";
-import { isTabVisible, visibleTabIds, settingsToggleTabs, SWITCHABLE_LABELS, skinScanVisible, SKIN_SCAN_LABEL, voiceBookingVisible, fbConnectEnabled } from "@/lib/featureFlags";
+import { isTabVisible, visibleTabIds, settingsToggleTabs, SWITCHABLE_LABELS, skinScanVisible, SKIN_SCAN_LABEL, voiceBookingVisible, fbConnectEnabled, fbConnectVisible, campaignTemplatesVisible } from "@/lib/featureFlags";
+import CampaignTemplateWizard from "./CampaignTemplateWizard";
 // Meta has not approved the app (2026-12-15): the Facebook campaigns view, the connect/reconnect buttons and the webhook-events button
 // are hidden unless NEXT_PUBLIC_FB_CONNECT_ENABLED=1. Hidden, not deleted: the code, the loaders and the data stay.
-const FB_ON = fbConnectEnabled();
+const FB_ON_FOR_ALL = fbConnectEnabled(); // the per-business switch is applied inside BeautyOS (fbConnectVisible)
 import { VIEW_MODE_KEY, VIEW_MODES, VIEW_MODE_LABELS, viewModeOf, isTillOnly, viewAllowsTab, viewAllowsSettingsGroup, bottomNavIds, moreNavIds } from "@/lib/viewMode";
 import { HOME_ORDER } from "@/lib/homeOrder";
 import { bannerBlocked, withWant } from "@/lib/accountBanner";
@@ -1102,7 +1103,18 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   const [fbTotals,       setFbTotals]       = useState(null);
   const [fbLoading,      setFbLoading]      = useState(false);
   const [fbError,        setFbError]        = useState(null);
-  const [fbDatePreset,   setFbDatePreset]   = useState("last_30d");
+  const [fbDatePreset,   setFbDatePreset]   = useState("last_7d");
+  // "המודעות שלי": which of her ad accounts is shown (remembered on this device), what is wrong with it if anything,
+  // the error code of the last load (the screen offers "connect again" for the ones that need it), and up to three tips.
+  const [fbAdAccounts,   setFbAdAccounts]   = useState([]);
+  const [fbAdAccountId,  setFbAdAccountId]  = useState("");
+  const [fbAccountProblem, setFbAccountProblem] = useState(null);
+  const [fbErrorCode,    setFbErrorCode]    = useState("");
+  const [fbAdvice,       setFbAdvice]       = useState([]);
+  const [fbDisconnecting, setFbDisconnecting] = useState(false);
+  // Stage 3: campaigns from a template + a stop button, only when the switch is on (campaignTemplatesVisible).
+  const [tplWizardOpen, setTplWizardOpen] = useState(false);
+  const [fbStopping, setFbStopping] = useState(null);
   // Connected Facebook page for THIS tenant (row from facebook_pages), or null if not connected
   const [fbPage,         setFbPage]         = useState(null);
   // Every Page she connected (Settings > connections): name, whether leads from it are on, Instagram link.
@@ -1164,6 +1176,8 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   const [reelLoading, setReelLoading] = useState(false);
   const [reelError,   setReelError]   = useState(null);
   const [marketingViewRaw, setMarketingView] = useState("posts");
+  // Facebook features: on for everyone (env), or for this business only (feature_flags.facebook_connect).
+  const FB_ON = FB_ON_FOR_ALL || fbConnectVisible(settings);
   const marketingView = FB_ON ? marketingViewRaw : "posts"; // posts | campaigns - posts and templates first: they need no AI and no Facebook connection
   // WhatsApp tab sub-views: the send tools, or the log of what was already sent.
   const [waView,         setWaView]         = useState("send"); // send | log
@@ -7803,22 +7817,40 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
 
   // Fetch live Facebook ad campaigns for the current tenant
   const fbLoadSeq = useRef(0);
-  const loadFbCampaigns = async (preset) => {
+  const FB_ERROR_TEXT = {
+    not_connected: tr("פייסבוק עדיין לא מחובר. חברי את הדף שלך כדי לראות את המודעות."),
+    needs_permission: tr("כדי לראות את המודעות צריך להתחבר מחדש לפייסבוק ולאשר גם צפייה במודעות."),
+    token_expired: tr("החיבור לפייסבוק פג (זה קורה בערך כל חודשיים). צריך להתחבר מחדש, וזה לוקח דקה."),
+    no_ad_account: tr("לא מצאנו חשבון מודעות בחשבון הפייסבוק שחיברת. אם את מפרסמת מחשבון אחר, התחברי איתו."),
+    rate_limited: tr("פייסבוק ביקשה לחכות קצת. נסי שוב בעוד כמה דקות."),
+    error: tr("לא הצלחנו לטעון את המודעות מפייסבוק. נסי שוב בעוד רגע."),
+  };
+  const loadFbCampaigns = async (preset, accountId) => {
     // Only the newest request may write: switching the range quickly used to let a slow earlier answer land
     // last and show the wrong period.
     const seq = ++fbLoadSeq.current;
-    setFbLoading(true); setFbError(null);
+    setFbLoading(true); setFbError(null); setFbErrorCode("");
     try {
       const dp = preset || fbDatePreset;
-      const res = await fetch(`/api/marketing/campaigns?datePreset=${dp}`);
+      let acc = accountId !== undefined ? accountId : fbAdAccountId;
+      if (!acc) { try { acc = localStorage.getItem(`kl_ad_account_${settings.tenant_id}`) || ""; } catch { acc = ""; } }
+      const q = new URLSearchParams({ datePreset: dp });
+      if (/^\d{1,20}$/.test(acc || "")) q.set("adAccountId", acc);
+      const res = await fetch(`/api/marketing/campaigns?${q.toString()}`);
       const data = await res.json().catch(() => ({}));
       if (seq !== fbLoadSeq.current) return;
       if (data.ok) {
         setFbCampaigns(data.campaigns || []);
         setFbTotals(data.totals || null);
+        setFbAdAccounts(Array.isArray(data.adAccounts) ? data.adAccounts : []);
+        setFbAdAccountId(data.adAccountId || "");
+        setFbAccountProblem(data.accountProblem || null);
+        setFbAdvice(Array.isArray(data.advice) ? data.advice : []);
       } else {
         setFbCampaigns([]);
-        setFbError(data.error || tr("לא הצלחנו לטעון את הקמפיינים"));
+        setFbAdvice([]);
+        setFbErrorCode(data.code || "error");
+        setFbError(FB_ERROR_TEXT[data.code] || data.error || tr("לא הצלחנו לטעון את הקמפיינים"));
       }
     } catch (err) {
       if (seq !== fbLoadSeq.current) return;
@@ -7828,6 +7860,47 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
       if (seq === fbLoadSeq.current) setFbLoading(false);
     }
   };
+  const chooseFbAdAccount = (id) => {
+    setFbAdAccountId(id);
+    try { localStorage.setItem(`kl_ad_account_${settings.tenant_id}`, id); } catch { /* private mode: this visit only */ }
+    loadFbCampaigns(undefined, id);
+  };
+  // Stage 3: stop a running campaign from here (pauses it on Meta at once). Only with the template switch on.
+  const tplOn = FB_ON && campaignTemplatesVisible(settings);
+  const stopFbCampaign = async (c) => {
+    if (fbStopping) return;
+    if (!window.confirm(tr("לעצור את \"{0}\"? המודעות יפסיקו לרוץ ולא יחייבו יותר. אפשר להפעיל שוב במנהל המודעות.", [c.name]))) return;
+    setFbStopping(c.id);
+    try {
+      const res = await fetch("/api/ads/templates/stop", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ campaignId: c.id }) });
+      const d = await res.json().catch(() => null);
+      if (!d || !d.ok) { toast(d && d.code === "needs_create_permission" ? tr("כדי לעצור מכאן צריך לאשר לקלמיה הרשאה לניהול מודעות. אפשר לעצור גם במנהל המודעות של פייסבוק.") : tr("לא הצלחנו לעצור. נסי שוב, או עצרי במנהל המודעות של פייסבוק."), "error"); return; }
+      toast(tr("הקמפיין נעצר"));
+      loadFbCampaigns();
+    } catch { toast(tr("לא הצלחנו לעצור. בדקי את החיבור לאינטרנט."), "error"); }
+    finally { setFbStopping(null); }
+  };
+  // Settings > "ניתוק החיבור": removes every Facebook connection of her business and the tokens stored with it.
+  const disconnectFacebook = async () => {
+    if (fbDisconnecting) return;
+    if (!window.confirm(tr("לנתק את פייסבוק? הדפים והטוקנים יימחקו מקלמיה, ופניות חדשות ממודעות לא יגיעו לכאן. הפניות שכבר קיבלת נשארות."))) return;
+    setFbDisconnecting(true);
+    try {
+      const res = await fetch("/api/facebook/disconnect", { method: "POST" });
+      const d = await res.json().catch(() => null);
+      if (!res.ok || !d || !d.success) { toast(tr("לא הצלחנו לנתק. נסי שוב בעוד רגע."), "error"); return; }
+      setFbCampaigns(null); setFbTotals(null); setFbAdvice([]); setFbAdAccounts([]); setFbAdAccountId(""); setFbAccountProblem(null);
+      try { localStorage.removeItem(`kl_ad_account_${settings.tenant_id}`); } catch { /* nothing stored */ }
+      await loadFbConnection();
+      toast(tr("פייסבוק נותק, והטוקנים נמחקו מקלמיה"));
+    } catch { toast(tr("לא הצלחנו לנתק. בדקי את החיבור לאינטרנט."), "error"); }
+    finally { setFbDisconnecting(false); }
+  };
+  // Opening "קמפיינים בפייסבוק" with a connected Page loads the numbers once, without a button press.
+  useEffect(() => {
+    if (FB_ON && activeTab === "campaigns" && marketingView === "campaigns" && fbPage && fbCampaigns === null && !fbLoading) loadFbCampaigns();
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [activeTab, marketingView, fbPage]);
 
   // === AI MARKETING: full flow (strategy -> posts with images, + groups) ===
   // The generated script is kept for the tab session: it is a paid AI call, and navigating away or a refresh
@@ -11149,10 +11222,33 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <p style={{fontSize:"var(--t-xs)",color:"var(--ink-2)",padding:"10px 0"}}>{tr("לחצי \"טעני קמפיינים\" כדי לראות את ביצועי המודעות שלך בפייסבוק ואינסטגרם: הוצאה, פניות ומחיר לפנייה.")}</p>
  )}
 
+ {tplOn&&fbPage&&(
+ <button data-testid="tpl-new-campaign" onClick={()=>setTplWizardOpen(true)} className="primary-btn" style={{marginBottom:12,padding:"10px 16px",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)"}}>{tr("+ קמפיין חדש מתבנית")}</button>
+ )}
+ {tplOn&&<CampaignTemplateWizard open={tplWizardOpen} onClose={()=>setTplWizardOpen(false)} tenantId={settings.tenant_id} adAccountId={fbAdAccountId} pc={pc} pcDeep={pcDeep} pcTint={pcTint} pcGrad={pcGrad} onChanged={()=>loadFbCampaigns()} />}
+
+ {fbAdAccounts.length>1&&(
+ <label data-testid="fb-ad-account" style={{display:"flex",alignItems:"center",gap:8,flexWrap:"wrap",marginBottom:12,fontSize:"var(--t-sm)",color:"var(--ink-2)"}}>
+ {tr("חשבון מודעות:")}
+ <select value={fbAdAccountId} onChange={e=>chooseFbAdAccount(e.target.value)} disabled={fbLoading} style={{border:"1px solid var(--line)",borderRadius:"var(--r-lg)",padding:"6px 10px",fontSize:"var(--t-sm)",fontFamily:"inherit",outline:"none",direction:uiDir(),background:"var(--surface)",color:"var(--ink)",maxWidth:260}}>
+ {fbAdAccounts.map(a=><option key={a.account_id} value={a.account_id}>{a.name}</option>)}
+ </select>
+ </label>
+ )}
+
+ {fbAccountProblem&&!fbError&&(
+ <div data-testid="fb-account-problem" role="status" style={{background:"var(--surface-2)",border:"1px solid var(--line-2)",borderInlineStart:"3px solid var(--warning)",borderRadius:"var(--r-sm)",padding:"11px 14px",marginBottom:12}}>
+ <p style={{fontSize:"var(--t-sm)",color:"var(--ink)",fontWeight:700,margin:"0 0 3px"}}>{fbAccountProblem==="unpaid"?tr("יש בעיה בתשלום בחשבון המודעות"):fbAccountProblem==="review"?tr("חשבון המודעות בבדיקה של פייסבוק"):fbAccountProblem==="closed"?tr("חשבון המודעות סגור"):tr("חשבון המודעות חסום")}</p>
+ <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",lineHeight:1.6,margin:"0 0 6px"}}>{fbAccountProblem==="unpaid"?tr("המודעות לא רצות עד שהתשלום מוסדר. מעדכנים אמצעי תשלום בפייסבוק, ואז הן חוזרות לבד."):fbAccountProblem==="review"?tr("בזמן הבדיקה המודעות לא רצות. בדרך כלל זה נגמר תוך יום-יומיים, ולא צריך לעשות כלום."):fbAccountProblem==="closed"?tr("מחשבון סגור אי אפשר לפרסם. אם יש לך חשבון מודעות אחר, בחרי אותו למעלה."):tr("המודעות לא רצות. אם את חושבת שזו טעות, אפשר לבקש מפייסבוק בדיקה חוזרת.")}</p>
+ {fbAccountProblem!=="closed"&&fbAccountProblem!=="review"&&<a href={fbAccountProblem==="unpaid"?"https://business.facebook.com/billing_hub/payment_settings":"https://www.facebook.com/accountquality"} target="_blank" rel="noopener noreferrer" style={{fontSize:"var(--t-sm)",fontWeight:700,color:pcDeep}}>{fbAccountProblem==="unpaid"?tr("לעדכון התשלום בפייסבוק"):tr("לבקשת בדיקה חוזרת בפייסבוק")}</a>}
+ </div>
+ )}
+
  {fbError&&(
  <div style={{background:"var(--surface-2)",border:"1px solid rgba(242,184,75,0.16)",borderRadius:"var(--r-sm)",padding:"11px 14px"}}>
  <p style={{fontSize:"var(--t-xs)",color:pc,fontWeight:600,marginBottom:3}}>{tr("לא הצלחנו לטעון כרגע")}</p>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)"}}>{fbError}</p>
+ {["token_expired","needs_permission","not_connected","no_ad_account"].includes(fbErrorCode)&&<button data-testid="fb-error-reconnect" onClick={()=>{window.location.href="/api/facebook/oauth/start";}} className="primary-btn" style={{marginTop:8,padding:"7px 14px",background:"#1877F2",color:"#fff",fontSize:"var(--t-xs)"}}>{tr("התחברי מחדש לפייסבוק")}</button>}
  </div>
  )}
 
@@ -11164,7 +11260,8 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
  <div style={{background:"var(--surface-2)",borderRadius:"var(--r-md)",padding:"13px 15px",border:"1px solid var(--line)"}}>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",fontWeight:600,marginBottom:4}}>{tr("פניות")}</p>
- <p className="serif" style={{fontSize:"var(--t-xl)",fontWeight:600,color:"var(--ink)"}}>{fbTotals.leads}</p>
+ <p className="serif" style={{fontSize:"var(--t-xl)",fontWeight:600,color:"var(--ink)"}}>{fbTotals.contacts??fbTotals.leads}</p>
+ {fbTotals.chats>0&&<p style={{fontSize:"var(--t-xs)",color:"var(--ink-3)",margin:"2px 0 0"}}>{tr("{0} מהן שיחות בוואטסאפ או במסנג'ר",[fbTotals.chats])}</p>}
  </div>
  <div style={{background:"var(--surface-2)",borderRadius:"var(--r-md)",padding:"13px 15px",border:"1px solid var(--line)"}}>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",fontWeight:600,marginBottom:4}}>{tr("מחיר לפנייה")}</p>
@@ -11177,12 +11274,24 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
  )}
 
+ {fbAdvice.length>0&&(
+ <div data-testid="fb-advice" style={{background:"var(--surface)",border:"1px solid var(--line-2)",borderRadius:"var(--r-md)",padding:"12px 14px",marginBottom:14}}>
+ <p style={{fontSize:"var(--t-sm)",fontWeight:700,color:"var(--ink)",margin:"0 0 6px"}}>{tr("מה שווה לבדוק")}</p>
+ <ul style={{margin:0,paddingInlineStart:18,display:"flex",flexDirection:"column",gap:6}}>
+ {fbAdvice.map(a=>(
+ <li key={a.kind+a.campaignId} style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",lineHeight:1.6}}>{a.kind==="no_contacts"?tr("\"{0}\" הוציא {1} ₪ ולא הביא אף פנייה. כדאי לעצור אותו, או להחליף תמונה או טקסט.",[a.campaignName,a.amount]):a.kind==="audience_tired"?tr("את \"{0}\" אותם אנשים ראו בממוצע {1} פעמים. כדאי להחליף תמונה או סרטון, או להרחיב את הקהל.",[a.campaignName,a.amount]):tr("\"{0}\" מוציא כל יום את כל התקציב שלו ({1} ₪) ומביא פניות. אם המחיר לפנייה מתאים לך, אפשר לשקול להגדיל אותו בהדרגה.",[a.campaignName,a.amount])}</li>
+ ))}
+ </ul>
+ <p style={{fontSize:"var(--t-xs)",color:"var(--ink-3)",margin:"6px 0 0"}}>{tr("ההמלצות מבוססות על המספרים שלך בלבד, ואינן מבטיחות תוצאה. כל שינוי עושים בפייסבוק.")}</p>
+ </div>
+ )}
+
  {fbCampaigns&&fbCampaigns.length>0&&fbCampaigns.map(c=>(
  <div key={c.id} style={{display:"flex",alignItems:"center",gap:10,padding:"12px 14px",background:"var(--surface-2)",border:"1px solid var(--line)",borderRadius:"var(--r-md)",marginBottom:7,flexWrap:"wrap"}}>
  <div style={{flex:1,minWidth:140}}>
  <div style={{display:"flex",alignItems:"center",gap:6,flexWrap:"wrap"}}>
  <p style={{fontSize:"var(--t-sm)",fontWeight:600,color:"var(--ink)"}}>{c.name}</p>
- <span className="pill" style={{fontSize:"var(--t-xs)",padding:"2px 8px",background:c.status==="ACTIVE"?"rgba(70,179,123,0.14)":"var(--line)",color:c.status==="ACTIVE"?"var(--success)":"var(--ink-3)"}}>{c.status==="ACTIVE"?tr("פעיל"):tr("מושהה")}</span>
+ <span className="pill" style={{fontSize:"var(--t-xs)",padding:"2px 8px",background:(c.effectiveStatus||c.status)==="ACTIVE"?"rgba(70,179,123,0.14)":"var(--line)",color:(c.effectiveStatus||c.status)==="ACTIVE"?"var(--success)":"var(--ink-3)"}}>{(c.effectiveStatus||c.status)==="ACTIVE"?tr("פעיל"):tr("לא רץ עכשיו")}</span>
  </div>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",marginTop:2}}>{c.impressions.toLocaleString("en-US")} {tr("חשיפות ·")} {c.clicks} {tr("קליקים")}</p>
  </div>
@@ -11192,17 +11301,20 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
  <div style={{textAlign:"center",minWidth:45}}>
  <p style={{fontSize:"var(--t-xs)",color:"var(--ink-3)"}}>{tr("פניות")}</p>
- <p className="serif" style={{fontSize:"var(--t-md)",fontWeight:600,color:"var(--ink)"}}>{c.leads}</p>
+ <p className="serif" style={{fontSize:"var(--t-md)",fontWeight:600,color:"var(--ink)"}}>{c.contacts??c.leads}</p>
  </div>
  <div style={{textAlign:"center",minWidth:55}}>
  <p style={{fontSize:"var(--t-xs)",color:"var(--ink-3)"}}>{tr("לפנייה")}</p>
  <p className="serif" style={{fontSize:"var(--t-md)",fontWeight:600,color:pc}}>{c.cpl?`₪${c.cpl}`:"—"}</p>
  </div>
+ {tplOn&&(c.effectiveStatus||c.status)==="ACTIVE"&&(
+ <button data-testid="fb-stop-campaign" onClick={()=>stopFbCampaign(c)} disabled={fbStopping===c.id} className="primary-btn" style={{padding:"8px 14px",background:"#B3261E",color:"#fff",fontSize:"var(--t-xs)",fontWeight:700}}>{fbStopping===c.id?<Spinner inline label={tr("עוצרת")}/>:tr("עצרי")}</button>
+ )}
  </div>
  ))}
 
  {fbCampaigns&&fbCampaigns.length===0&&!fbError&&(
- <p style={{fontSize:"var(--t-xs)",color:"var(--ink-2)",padding:"8px 0"}}>{tr("לא נמצאו קמפיינים בטווח הזמן הזה.")}</p>
+ <p style={{fontSize:"var(--t-xs)",color:"var(--ink-2)",padding:"8px 0"}}>{tr("אין כרגע קמפיינים פעילים, ולא הייתה הוצאה בטווח הזמן הזה.")}</p>
  )}
  </div>
 
@@ -13284,6 +13396,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  ))}
  {fbPages&&fbPages.length>0&&<p style={{fontSize:"var(--t-xs)",color:"var(--ink-3)",lineHeight:1.6,margin:0}}>{tr("חיבור מחדש מרענן את ההרשאות (למשל כדי לראות נתוני קמפיינים) ומאפשר להוסיף דף נוסף. הדפים שכבר מחוברים נשארים.")}</p>}
  <button data-testid="fb-reconnect" onClick={()=>{window.location.href="/api/facebook/oauth/start";}} className="primary-btn" style={{padding:"9px 14px",background:"#1877F2",color:"#fff",fontSize:"var(--t-sm)",alignSelf:"flex-start"}}>{fbPages&&fbPages.length>0?tr("התחברי מחדש לפייסבוק"):tr("התחברי לפייסבוק")}</button>
+ {fbPages&&fbPages.length>0&&<button data-testid="fb-disconnect" disabled={fbDisconnecting} onClick={disconnectFacebook} className="primary-btn" style={{padding:"8px 14px",background:"var(--surface)",color:"#B3261E",border:"1px solid var(--line-2)",fontSize:"var(--t-sm)",alignSelf:"flex-start"}}>{fbDisconnecting?<Spinner inline label={tr("מנתקת")}/>:tr("ניתוק החיבור ומחיקת הטוקנים")}</button>}
  </div>
  )}
  {/* Automatic WhatsApp sending is not live yet (the central number is not connected): the box appears only once it is (owner,
