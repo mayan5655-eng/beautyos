@@ -2,6 +2,11 @@
 
 # Standing rules from the owner (apply every session, survive compaction)
 
+- Do it yourself (added 2026-12-21, her words: "כל מה שאתה יכול לעשות בשבילי תעשה, אל תציע לי לעשות לבד"): anything you
+  can do with the tools you have (SQL, Vercel settings, checks, Lena/Meta reads, files, commits, tests), do it, then report
+  what you did. Hand her only what truly needs her: her own logins and approval screens (Facebook, Google, payments), a
+  decision that is hers, or something a tool cannot reach. When you hand her a step, say in one line why only she can.
+
 - Implement your own report recommendations straight away, in priority order. Do not stop to ask which numbers to do;
   make reasonable decisions and list them in the final report.
 - Be proactive about the product: at the end of every piece of work, propose the next most valuable improvements
