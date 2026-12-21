@@ -15,16 +15,21 @@ import { BookFrame, btn, card, field, label, small, ink } from './bookUi';
 import MetaPixel from '../MetaPixel';
 import FaceMap, { FACE_GOLD } from './FaceMap';
 const FACE_PHOTO = true;
+// The face illustration shows the massage of 3.1; the preview is now the 6.1 peel (owner, 2026-12-21: "פרוטוקול יותר מתוחכם"), so it is hidden, not deleted.
+const SHOW_FACE_MAP = false;
 import { trackInitiateCheckout } from '@/lib/metaPixel';
-import p31he from '@/data/protocol-book/he/03-01-classic-deep-cleansing.json';
-import p31ar from '@/data/protocol-book/ar/03-01-classic-deep-cleansing.json';
-import p31en from '@/data/protocol-book/en/03-01-classic-deep-cleansing.json';
+import p61he from '@/data/protocol-book/he/06-01-lactic-first-peel.json';
+import p61ar from '@/data/protocol-book/ar/06-01-lactic-first-peel.json';
+import p61en from '@/data/protocol-book/en/06-01-lactic-first-peel.json';
 import BOOK_INDEX from '@/lib/protocolBook/index.json';
 
-// The real protocol 3.1, one of the five free samples (lib/protocolBook.ts SAMPLE_IDS), so showing it here gives nothing paid away. Its [[glossary]] marks are shown as plain words.
+// The real protocol 6.1 (first lactic peel), one of the five free samples (lib/protocolBook.ts SAMPLE_IDS), so showing it here gives nothing paid away. Its [[glossary]] marks are shown as plain words.
 type Preview = { number: string; title: string; subtitle: string; tags: string[]; glance: string[][]; say: string[][]; mistakes: string[][];
-  contra: { items: string[] }; steps: Array<{ title: string }>; after: { items: string[] }; doctor: string };
-const PREVIEW: Record<Lang, Preview> = { he: p31he as Preview, ar: p31ar as Preview, en: p31en as Preview };
+  contra: { items: string[] }; steps: Array<{ title: string }>; after: { items: string[] }; doctor: string;
+  adjust: { rows: string[][] } };
+// The rows of the adjustment table shown on the sale page (home prep, retinol stop, endpoint, interval, season).
+const ADJUST_ROWS = [0, 2, 5, 7, 8];
+const PREVIEW: Record<Lang, Preview> = { he: p61he as Preview, ar: p61ar as Preview, en: p61en as Preview };
 const plain = (s: string) => String(s).replace(/\[\[([^\]]+)\]\]/g, '$1').replace(/\{\{form:[^}]+\}\}/g, '').replace(/<[^>]+>/g, '');
 const pvHead = (color: string): React.CSSProperties => ({ margin: '14px 0 6px', fontSize: 14, fontWeight: 800, color });
 const pvList: React.CSSProperties = { margin: 0, paddingInlineStart: 20, listStyle: 'disc', fontSize: 15, lineHeight: 1.6 };
@@ -173,6 +178,7 @@ export default function SalePage({ lang }: { lang: Lang }) {
           <p style={pvHead(ink)}>{t('previewSteps')}</p>
           <ol style={{ ...pvList, listStyle: 'decimal', columns: 2, columnGap: 18 }}>{preview.steps.map((x) => <li key={x.title}>{plain(x.title)}</li>)}</ol>
 
+          {SHOW_FACE_MAP && (
           <div data-testid="book-sale-facemap" style={{ margin: '16px -4px 0', padding: '14px 10px', background: '#F6F1EA', borderRadius: 14 }}>
             <p style={{ ...pvHead(ink), margin: '0 0 8px', textAlign: 'center' }}>{t('previewMapTitle')}</p>
             {/* Owner's illustration (2026-12-21), cropped to the face so its own Arabic captions are gone; the legend below is per language.
@@ -185,11 +191,22 @@ export default function SalePage({ lang }: { lang: Lang }) {
             </p>
             {/* Owner, 2026-12-21: no line about the mask zones on the sale page. */}
           </div>
+          )}
 
           <p style={pvHead('#7A5A1E')}>{t('previewSay')}</p>
           {preview.say.slice(0, 1).map(([when, line]) => (
             <p key={when} style={{ margin: 0, fontSize: 15, lineHeight: 1.6 }}><b>{plain(when)}:</b> {plain(line)}</p>
           ))}
+
+          <p style={pvHead(ink)}>{t('previewAdjust')}</p>
+          <div style={{ overflowX: 'auto' }} data-testid="book-sale-preview-adjust">
+            <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 13, lineHeight: 1.45 }}>
+              <thead><tr>{['', t('colS'), t('colM'), t('colR')].map((c, i) => <th key={i} style={{ textAlign: 'start', padding: '6px 5px', background: '#F6F1EA', fontWeight: 800 }}>{c}</th>)}</tr></thead>
+              <tbody>{ADJUST_ROWS.map((r) => preview.adjust.rows[r]).filter(Boolean).map((row) => (
+                <tr key={row[0]}>{row.map((c, j) => <td key={j} style={{ padding: '6px 5px', borderBottom: '1px solid #F2ECE1', verticalAlign: 'top', fontWeight: j ? 400 : 700 }}>{plain(c)}</td>)}</tr>
+              ))}</tbody>
+            </table>
+          </div>
 
           <p style={pvHead(ink)}>{t('previewAfter')}</p>
           <ul style={pvList}>{preview.after.items.slice(0, 2).map((x) => <li key={x}>{plain(x)}</li>)}</ul>

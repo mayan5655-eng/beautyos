@@ -50,7 +50,7 @@ export const BOOK_COPY: Dict = {
   whatsapp: { he: 'לקנייה בוואטסאפ', ar: 'للشراء بالواتساب', en: 'Buy on WhatsApp' },
   waText: { he: 'היי, אני רוצה את ספר הפרוטוקולים', ar: 'مرحبا، بدي كتاب البروتوكولات', en: "Hi, I'd like the protocol book" },
   // Sale page, selling sections (2026-12-16: "the page does not pull enough"). Every claim is something the book really holds:
-  // the preview is protocol 3.1 itself (data/protocol-book/*/03-01-…), the counts come from the chapter files, no testimonials.
+  // the preview is protocol 6.1 itself (data/protocol-book/*/06-01-…, a free sample), the counts come from the chapter files, no testimonials.
   // 2026-12-16 redesign: book name "בידיים בטוחות" chosen by the owner; "about" text is her own words.
   bookName: { he: 'בידיים בטוחות', ar: 'بإيدين أمينة', en: 'In Safe Hands' },
   bookSub: { he: '512 פרוטוקולים לקוסמטיקאית', ar: '512 بروتوكول لخبيرة التجميل', en: '512 protocols for beauticians' },
@@ -134,7 +134,11 @@ export const BOOK_COPY: Dict = {
   previewAfter: { he: 'אחרי הטיפול: מה תקין', ar: 'بعد العلاج: شو طبيعي', en: 'After the treatment: what is normal' },
   previewDoctor: { he: 'מתי מפנים לרופא', ar: 'إمتى بنحوّل للدكتور', en: 'When to refer to a doctor' },
   previewRest: { he: 'ועוד בכל פרוטוקול: ציוד, התאמות לעור כהה ורגיש, טפסים, תיעוד ומילון מונחים.', ar: 'وكمان بكل بروتوكول: معدات، تعديلات للبشرة الغامقة والحساسة، نماذج، توثيق وقاموس مصطلحات.', en: 'Also in every protocol: equipment, adjustments for dark and sensitive skin, forms, records and a glossary.' },
-  previewTitle: { he: 'הצצה: פרוטוקול 3.1 מתוך הספר', ar: 'نظرة: البروتوكول 3.1 من الكتاب', en: 'A look inside: protocol 3.1' },
+  previewTitle: { he: 'הצצה: פרוטוקול 6.1 מתוך הספר', ar: 'نظرة: البروتوكول 6.1 من الكتاب', en: 'A look inside: protocol 6.1' },
+  previewAdjust: { he: 'התאמה לפי סוג העור', ar: 'تعديل حسب نوع البشرة', en: 'Adjusting to the skin' },
+  colS: { he: 'מחמיר', ar: 'متشدد', en: 'Strict' },
+  colM: { he: 'רגיל', ar: 'عادي', en: 'Standard' },
+  colR: { he: 'פחות מחמיר', ar: 'أقل تشدداً', en: 'Less strict' },
   previewSay: { he: 'מה אומרים ללקוחה', ar: 'شو بتحكي للزبونة', en: 'What to tell your client' },
   previewMistake: { he: 'טעות נפוצה', ar: 'خطأ شائع', en: 'Common mistake' },
   previewFix: { he: 'מה עושים במקום', ar: 'شو بنعمل بدالها', en: 'Do this instead' },

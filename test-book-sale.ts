@@ -252,12 +252,12 @@ await ok('the public sale page previews only a free sample protocol, never paid 
 await ok('the sale page states the problem, then answers it from the free sample (pregnancy row, when not to treat, doctor)', async () => {
   const page = fs.readFileSync('app/protocols/SalePage.tsx', 'utf8');
   assert.ok(fs.existsSync('public/book/face-massage-map.webp'));
-  for (const id of ['book-sale-pain', 'book-sale-steps', 'book-sale-preview-pregnancy', 'book-sale-facemap', 'book-sale-cost', 'book-sale-sticky']) assert.match(page, new RegExp(`data-testid="${id}"`), id);
+  for (const id of ['book-sale-pain', 'book-sale-steps', 'book-sale-preview-pregnancy', 'book-sale-preview-adjust', 'book-sale-cost', 'book-sale-sticky']) assert.match(page, new RegExp(`data-testid="${id}"`), id);
   assert.ok(page.indexOf('book-sale-pain') < page.indexOf('book-sale-steps'), 'problem before the solution');
   for (const l of ['he', 'ar', 'en']) {
-    const p = JSON.parse(fs.readFileSync(`data/protocol-book/${l}/03-01-classic-deep-cleansing.json`, 'utf8'));
+    const p = JSON.parse(fs.readFileSync(`data/protocol-book/${l}/06-01-lactic-first-peel.json`, 'utf8'));
     assert.match(p.glance[3][0], /הריון|الحمل|[Pp]regnan/, `${l}: glance[3] is the pregnancy row`);
-    assert.ok(p.contra.items.length >= 3 && p.steps.length && p.after.items.length >= 2 && p.doctor, l);
+    assert.ok(p.contra.items.length >= 3 && p.steps.length && p.after.items.length >= 2 && p.doctor && p.adjust.rows.length >= 9, l);
   }
   assert.equal(BOOK_COPY.heroTitle.he, 'מול כל לקוחה, את יודעת בדיוק מה לעשות.');
 });
