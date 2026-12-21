@@ -83,7 +83,8 @@ export function campaignSpecs(input: BuildInput) {
     targeting: JSON.stringify(targeting),
   });
   const form = leads ? {
-    name,
+    // Meta refuses a second form with the same name on a Page; the campaign name repeats within a day, so the form's is unique.
+    name: `${name} · ${Date.now().toString(36)}`,
     locale: LOCALE[lang],
     questions: JSON.stringify([
       { type: 'FULL_NAME' },

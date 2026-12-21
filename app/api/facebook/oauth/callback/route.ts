@@ -155,7 +155,14 @@ export async function GET(request: NextRequest) {
     let upsertFailed = false;
     let subscribeFailed = false;
 
+    // A Page can belong to ONE business in Kalmea (leads are routed by page_id). Facebook returns every Page she manages;
+    // the ones already connected to another of her businesses are skipped quietly, not counted as a failure.
+    const { data: owned } = await svc.from('facebook_pages').select('page_id, tenant_id').in('page_id', pages.map((p: any) => String(p.id)));
+    const takenElsewhere = new Set((owned || []).filter((r: any) => r.tenant_id !== tenantId).map((r: any) => String(r.page_id)));
+    let skippedOther = 0;
+
     for (const page of pages) {
+      if (takenElsewhere.has(String(page.id))) { skippedOther++; continue; }
       const encryptedPageToken = encryptToken(page.access_token);
 
       const baseRow = {
@@ -181,7 +188,9 @@ export async function GET(request: NextRequest) {
         ({ error: upsertError } = await supabase.from('facebook_pages').upsert(baseRow, { onConflict: 'tenant_id,page_id' }));
       }
 
-      if (upsertError) {
+      if (upsertError && (upsertError as any).code === '23505') {
+        skippedOther++; // connected to another business meanwhile
+      } else if (upsertError) {
         console.error('Failed to save page:', page.id, upsertError);
         upsertFailed = true;
       } else {
@@ -207,6 +216,12 @@ export async function GET(request: NextRequest) {
           subscribeFailed = true;
         }
       }
+    }
+
+    if (savedCount === 0 && skippedOther > 0 && !upsertFailed) {
+      const response = NextResponse.redirect(`${appUrl}/dashboard?fb_error=page_taken`);
+      response.cookies.delete('fb_oauth_state');
+      return response;
     }
 
     // Surface failures instead of falsely reporting success.
