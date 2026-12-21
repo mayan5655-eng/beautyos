@@ -290,6 +290,14 @@ await ok('lead ads terms: Meta subcode 1815089 becomes lead_tos with the link to
   const c = await body(await R.checkHandler(ctx(fakeGraph()) as any, '777'));
   assert.equal(c.leadTosUrl, 'https://www.facebook.com/ads/leadgen/tos?page_id=555');
 });
+await ok('check: lists her Pages and her ad accounts; another account id falls back to hers', async () => {
+  const c2 = { ...ctx(fakeGraph()), pages: [{ id: '555', name: 'Kalmea' }, { id: '556', name: 'Kalmea.ar' }] };
+  const r = await body(await R.checkHandler(c2 as any, '999'));
+  assert.deepEqual(r.pages.map((p: any) => p.id), ['555', '556']);
+  assert.equal(r.adAccountId, '777');
+  const src = readFileSync('lib/facebook/adsContext.ts', 'utf8');
+  assert.ok(src.includes("mine.find((r) => String(r.page_id) === String(wantedPageId || '')) || mine[0]"));
+});
 await ok('cities: Israel only, Meta\'s keys', async () => {
   const r = await body(await R.citiesHandler(ctx(fakeGraph()) as any, 'ramat'));
   assert.deepEqual(r.cities, [{ key: '1014712', name: 'Ramat Gan', region: 'Tel Aviv' }]);

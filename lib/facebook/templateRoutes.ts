@@ -45,6 +45,7 @@ export async function checkHandler(ctx: AdsContext, adAccountId: string | null) 
     return json({
       ok: true,
       page: ctx.page,
+      pages: ctx.pages || [ctx.page],
       businessName: String(ctx.settings.business_name || ''),
       adAccounts: accounts.map((a) => ({ account_id: a.account_id, name: a.name, currency: a.currency })),
       adAccountId: chosen?.account_id || null,

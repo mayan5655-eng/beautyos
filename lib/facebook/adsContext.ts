@@ -26,13 +26,14 @@ export type AdsContext = {
   db: any;          // the service-role client (typed loosely: the schema has no generated types)
   settings: Record<string, any>;
   page: { id: string; name: string };
+  pages: { id: string; name: string }[]; // every active Page of this business (she picks which one the ad comes from)
   graph: Graph;      // her user token
   pageGraph: Graph;  // her Page token
 };
 
 const refuse = (code: string, status = 200) => NextResponse.json({ ok: false, code }, { status });
 
-export async function adsContext(): Promise<{ ctx: AdsContext } | { error: Response }> {
+export async function adsContext(wantedPageId?: string | null): Promise<{ ctx: AdsContext } | { error: Response }> {
   const session = await createSessionClient();
   const { data: { user } } = await session.auth.getUser();
   if (!user) return { error: refuse('not_logged_in', 401) };
@@ -45,9 +46,11 @@ export async function adsContext(): Promise<{ ctx: AdsContext } | { error: Respo
 
   const { data: rows, error } = await db.from('facebook_pages')
     .select('tenant_id, page_id, page_name, page_access_token_encrypted, user_access_token_encrypted, granted_scopes, long_lived_token_expires_at')
-    .eq('tenant_id', tenantId).eq('is_active', true).limit(1);
+    .eq('tenant_id', tenantId).eq('is_active', true).limit(50);
   if (error) return { error: refuse('error', 500) };
-  const row = (rows || []).find((r: any) => r.tenant_id === tenantId) as any;
+  const mine = (rows || []).filter((r: any) => r.tenant_id === tenantId) as any[];
+  // The Page she chose, only if it is one of this business's; otherwise the first one.
+  const row = mine.find((r) => String(r.page_id) === String(wantedPageId || '')) || mine[0];
   if (!row) return { error: refuse('not_connected') };
   if (row.long_lived_token_expires_at && new Date(row.long_lived_token_expires_at).getTime() < Date.now()) return { error: refuse('token_expired') };
   const granted = String(row.granted_scopes || '').split(',');
@@ -59,6 +62,7 @@ export async function adsContext(): Promise<{ ctx: AdsContext } | { error: Respo
     ctx: {
       tenantId, userId: user.id, db, settings: settings || {},
       page: { id: String(row.page_id), name: String(row.page_name || '') },
+      pages: mine.map((r) => ({ id: String(r.page_id), name: String(r.page_name || r.page_id) })),
       graph: makeGraph(userToken), pageGraph: makeGraph(pageToken),
     },
   };

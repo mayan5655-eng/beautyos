@@ -4513,5 +4513,8 @@
  "פייסבוק כתב:": "Facebook said:",
  "אחרי האישור חזרי לכאן ולחצי שוב על יצירת הקמפיין.": "After accepting, come back here and press create campaign again.",
  "לאישור התנאים בפייסבוק": "Accept the terms on Facebook",
- "לפני מודעת לידים ראשונה, פייסבוק מבקש שהעמוד שלך יאשר פעם אחת את תנאי מודעות הלידים. לוקח דקה.": "Before the first lead ad, Facebook asks your Page to accept its Lead Ads terms once. It takes a minute."
+ "לפני מודעת לידים ראשונה, פייסבוק מבקש שהעמוד שלך יאשר פעם אחת את תנאי מודעות הלידים. לוקח דקה.": "Before the first lead ad, Facebook asks your Page to accept its Lead Ads terms once. It takes a minute.",
+ "חשבון המודעות שישלם:": "Ad account that pays:",
+ "עמוד הפייסבוק שהמודעה תצא ממנו:": "Facebook Page the ad comes from:",
+ "עמוד הפייסבוק שהמודעה תצא ממנו: {0}": "Facebook Page the ad comes from: {0}"
 }
