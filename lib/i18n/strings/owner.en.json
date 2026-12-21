@@ -4509,5 +4509,12 @@
  "המחיר יופיע במודעה, כמו \"טיפול פנים עכשיו ב־₪249 בלבד\". השאירי ריק כדי לכתוב רק \"מחיר היכרות\".": "The price will appear in the ad, like \"A facial now for just ₪249\". Leave it empty to say only \"intro price\".",
  "מחיר בין {0} ל-{1} ₪, במספר שלם.": "A whole-shekel price between {0} and {1}.",
  "מחיר היכרות (לא חובה)": "Intro price (optional)",
- "המחיר לא תקין. בדקי אותו בצעד הראשון.": "The price is not valid. Check it in the first step."
+ "המחיר לא תקין. בדקי אותו בצעד הראשון.": "The price is not valid. Check it in the first step.",
+ "פייסבוק כתב:": "Facebook said:",
+ "אחרי האישור חזרי לכאן ולחצי שוב על יצירת הקמפיין.": "After accepting, come back here and press create campaign again.",
+ "לאישור התנאים בפייסבוק": "Accept the terms on Facebook",
+ "לפני מודעת לידים ראשונה, פייסבוק מבקש שהעמוד שלך יאשר פעם אחת את תנאי מודעות הלידים. לוקח דקה.": "Before the first lead ad, Facebook asks your Page to accept its Lead Ads terms once. It takes a minute.",
+ "חשבון המודעות שישלם:": "Ad account that pays:",
+ "עמוד הפייסבוק שהמודעה תצא ממנו:": "Facebook Page the ad comes from:",
+ "עמוד הפייסבוק שהמודעה תצא ממנו: {0}": "Facebook Page the ad comes from: {0}"
 }

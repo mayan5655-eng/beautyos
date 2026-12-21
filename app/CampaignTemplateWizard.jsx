@@ -50,6 +50,7 @@ const codeTexts = () => ({
   not_yours: tr('הקמפיין לא נמצא באף חשבון מודעות שלך.'),
   meta_refused: tr('פייסבוק סירב לבקשה. שום דבר לא הופעל ולא חויב. אפשר לנסות שוב או לבדוק במנהל המודעות.'),
   error: tr('משהו השתבש. נסי שוב.'),
+  lead_tos: tr('לפני מודעת לידים ראשונה, פייסבוק מבקש שהעמוד שלך יאשר פעם אחת את תנאי מודעות הלידים. לוקח דקה.'),
 });
 const codeText = (c) => { const t = codeTexts(); return t[c] || t[String(c || '').startsWith('bad_') ? 'error' : 'meta_refused']; };
 
@@ -72,20 +73,29 @@ export default function CampaignTemplateWizard({ open, onClose, tenantId, adAcco
   const [price, setPrice] = useState('');            // her intro price, optional (only templates with a priced version)
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState('');
+  const [tosUrl, setTosUrl] = useState('');           // set when Meta asks her Page to accept the Lead Ads terms
   const [created, setCreated] = useState(null);       // { campaignId, adAccountId, dailyBudget }
   const [agree, setAgree] = useState(false);
   const [active, setActive] = useState(false);
   const fileRef = useRef(null);
+  // Which of HER ad accounts pays: starts as the one chosen in "המודעות שלי", and she can change it here (the server only
+  // accepts an account that is hers).
+  const [acct, setAcct] = useState(adAccountId || '');
+  const [pageId, setPageId] = useState('');
+  useEffect(() => { if (open) setAcct(adAccountId || ''); }, [open, adAccountId]);
 
   useEffect(() => {
     if (!open) return;
     let alive = true;
     setCheck(null); setCheckErr('');
-    fetch(`/api/ads/templates/check${adAccountId ? `?adAccountId=${encodeURIComponent(adAccountId)}` : ''}`)
+    const qs = new URLSearchParams();
+    if (acct) qs.set('adAccountId', acct);
+    if (pageId) qs.set('pageId', pageId);
+    fetch(`/api/ads/templates/check?${qs.toString()}`)
       .then((r) => r.json()).then((d) => { if (!alive) return; if (d.ok) setCheck(d); else setCheckErr(d.code || 'error'); })
       .catch(() => alive && setCheckErr('error'));
     return () => { alive = false; };
-  }, [open, adAccountId]);
+  }, [open, acct, pageId]);
 
   // City search, a little after she stops typing.
   useEffect(() => {
@@ -129,11 +139,11 @@ export default function CampaignTemplateWizard({ open, onClose, tenantId, adAcco
   async function createPaused() {
     setBusy(true); setErr('');
     const r = await post('/api/ads/templates/create', {
-      adAccountId: check.adAccountId, templateId, lang, dailyBudget: budget, radiusKm: radius,
+      adAccountId: check.adAccountId, pageId: check.page?.id, templateId, lang, dailyBudget: budget, radiusKm: radius,
       city: city && { key: city.key, name: city.name }, objective: 'leads', media: media && { kind: media.kind, path: media.path }, price: priceNum,
     });
     setBusy(false);
-    if (!r.ok) { setErr(codeText(r.code)); return; }
+    if (!r.ok) { setErr(codeText(r.code) + (r.metaMessage ? ` ${tr('פייסבוק כתב:')} "${r.metaMessage}"` : '')); setTosUrl(r.code === 'lead_tos' ? r.leadTosUrl || '' : ''); return; }
     setCreated({ campaignId: r.campaignId, adAccountId: r.adAccountId, dailyBudget: r.dailyBudget });
     onChanged && onChanged();
   }
@@ -163,7 +173,34 @@ export default function CampaignTemplateWizard({ open, onClose, tenantId, adAcco
         {['needs_create_permission', 'token_expired', 'not_connected'].includes(checkErr) && (
           <button className="primary-btn" data-testid="wizard-reconnect" onClick={() => { window.location.href = '/api/facebook/oauth/start?create=1'; }} style={{ marginTop: 8, padding: '9px 16px', background: '#1877F2', color: '#fff', fontSize: 'var(--t-sm)' }}>{tr('התחברי לפייסבוק ואשרי יצירת מודעות')}</button>
         )}
+        {check && !created && (
+          <div data-testid="wizard-account" style={{ background: 'var(--surface-2)', border: '1px solid var(--line)', borderRadius: 'var(--r-md)', padding: '10px 14px', marginBottom: 14, fontSize: 'var(--t-sm)', color: 'var(--ink-2)' }}>
+            {(check.pages || []).length > 1 ? (
+              <label style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap', marginBottom: 6 }}>
+                {tr('עמוד הפייסבוק שהמודעה תצא ממנו:')}
+                <select data-testid="wizard-page" value={check.page?.id || ''} disabled={busy || step > 1} onChange={(e) => setPageId(e.target.value)}
+                  style={{ border: '1px solid var(--line-2)', borderRadius: 'var(--r-md)', padding: '6px 10px', fontSize: 'var(--t-sm)', fontFamily: 'inherit', background: 'var(--surface)', color: 'var(--ink)', maxWidth: 280 }}>
+                  {check.pages.map((p) => <option key={p.id} value={p.id}>{p.name}</option>)}
+                </select>
+              </label>
+            ) : <p style={{ margin: '0 0 6px' }}>{tr('עמוד הפייסבוק שהמודעה תצא ממנו: {0}', [check.page?.name || ''])}</p>}
+            <label style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
+              {tr('חשבון המודעות שישלם:')}
+              <select data-testid="wizard-ad-account" value={check.adAccountId || ''} disabled={busy || step > 1} onChange={(e) => setAcct(e.target.value)}
+                style={{ border: '1px solid var(--line-2)', borderRadius: 'var(--r-md)', padding: '6px 10px', fontSize: 'var(--t-sm)', fontFamily: 'inherit', background: 'var(--surface)', color: 'var(--ink)', maxWidth: 280 }}>
+                {(check.adAccounts || []).map((a) => <option key={a.account_id} value={a.account_id}>{a.name} · {a.account_id}</option>)}
+              </select>
+            </label>
+          </div>
+        )}
         {blocked && <p role="alert" data-testid="wizard-blocker" style={{ color: '#B3261E', fontSize: 'var(--t-sm)' }}>{codeText(check.blocker)}</p>}
+        {check && !blocked && !created && (check.leadTosAccepted === false || tosUrl) && (
+          <div data-testid="wizard-lead-tos" role="status" style={{ background: 'var(--surface-2)', border: '1px solid var(--line-2)', borderInlineStart: '3px solid var(--warning)', borderRadius: 'var(--r-sm)', padding: '11px 14px', marginBottom: 14 }}>
+            <p style={{ fontSize: 'var(--t-sm)', color: 'var(--ink)', margin: '0 0 8px', lineHeight: 1.6 }}>{codeText('lead_tos')}</p>
+            <a href={tosUrl || check.leadTosUrl} target="_blank" rel="noopener noreferrer" className="primary-btn" style={{ display: 'inline-block', padding: '9px 16px', background: '#1877F2', color: '#fff', fontSize: 'var(--t-sm)', textDecoration: 'none' }}>{tr('לאישור התנאים בפייסבוק')}</a>
+            <p style={{ fontSize: 'var(--t-xs)', color: 'var(--ink-3)', margin: '8px 0 0' }}>{tr('אחרי האישור חזרי לכאן ולחצי שוב על יצירת הקמפיין.')}</p>
+          </div>
+        )}
 
         {check && !blocked && !created && step === 1 && (
           <div>

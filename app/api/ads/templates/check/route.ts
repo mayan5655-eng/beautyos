@@ -6,7 +6,7 @@ import { checkHandler } from '@/lib/facebook/templateRoutes';
 export const dynamic = 'force-dynamic';
 
 export async function GET(req: NextRequest) {
-  const r = await adsContext();
+  const r = await adsContext(req.nextUrl.searchParams.get('pageId'));
   if ('error' in r) return r.error;
   return checkHandler(r.ctx, req.nextUrl.searchParams.get('adAccountId'));
 }

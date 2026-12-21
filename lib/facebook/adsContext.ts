@@ -26,13 +26,14 @@ export type AdsContext = {
   db: any;          // the service-role client (typed loosely: the schema has no generated types)
   settings: Record<string, any>;
   page: { id: string; name: string };
+  pages: { id: string; name: string }[]; // every active Page of this business (she picks which one the ad comes from)
   graph: Graph;      // her user token
   pageGraph: Graph;  // her Page token
 };
 
 const refuse = (code: string, status = 200) => NextResponse.json({ ok: false, code }, { status });
 
-export async function adsContext(): Promise<{ ctx: AdsContext } | { error: Response }> {
+export async function adsContext(wantedPageId?: string | null): Promise<{ ctx: AdsContext } | { error: Response }> {
   const session = await createSessionClient();
   const { data: { user } } = await session.auth.getUser();
   if (!user) return { error: refuse('not_logged_in', 401) };
@@ -45,9 +46,11 @@ export async function adsContext(): Promise<{ ctx: AdsContext } | { error: Respo
 
   const { data: rows, error } = await db.from('facebook_pages')
     .select('tenant_id, page_id, page_name, page_access_token_encrypted, user_access_token_encrypted, granted_scopes, long_lived_token_expires_at')
-    .eq('tenant_id', tenantId).eq('is_active', true).limit(1);
+    .eq('tenant_id', tenantId).eq('is_active', true).limit(50);
   if (error) return { error: refuse('error', 500) };
-  const row = (rows || []).find((r: any) => r.tenant_id === tenantId) as any;
+  const mine = (rows || []).filter((r: any) => r.tenant_id === tenantId) as any[];
+  // The Page she chose, only if it is one of this business's; otherwise the first one.
+  const row = mine.find((r) => String(r.page_id) === String(wantedPageId || '')) || mine[0];
   if (!row) return { error: refuse('not_connected') };
   if (row.long_lived_token_expires_at && new Date(row.long_lived_token_expires_at).getTime() < Date.now()) return { error: refuse('token_expired') };
   const granted = String(row.granted_scopes || '').split(',');
@@ -59,6 +62,7 @@ export async function adsContext(): Promise<{ ctx: AdsContext } | { error: Respo
     ctx: {
       tenantId, userId: user.id, db, settings: settings || {},
       page: { id: String(row.page_id), name: String(row.page_name || '') },
+      pages: mine.map((r) => ({ id: String(r.page_id), name: String(r.page_name || r.page_id) })),
       graph: makeGraph(userToken), pageGraph: makeGraph(pageToken),
     },
   };
@@ -93,6 +97,17 @@ export async function pageHasWhatsApp(pageGraph: Graph, pageId: string): Promise
   } catch { return false; }
 }
 
+/** Has her Page accepted Meta's Lead Ads terms? null = could not tell (then the create step says so if it matters). */
+export async function pageLeadTosAccepted(pageGraph: Graph, pageId: string): Promise<boolean | null> {
+  try {
+    const r = await pageGraph.get(pageId, { fields: 'leadgen_tos_accepted' });
+    return typeof r?.leadgen_tos_accepted === 'boolean' ? r.leadgen_tos_accepted : null;
+  } catch { return null; }
+}
+
+/** Where she accepts them (opens in Facebook, logged in as herself). */
+export const leadTosUrl = (pageId: string) => `https://www.facebook.com/ads/leadgen/tos?page_id=${encodeURIComponent(pageId)}`;
+
 /** A Graph error from a write, as a code for the screen. */
 export function writeErrorCode(e: unknown): string {
   const k = graphErrorKind(e);
@@ -100,5 +115,7 @@ export function writeErrorCode(e: unknown): string {
   if (k === 'no_permission') return 'needs_create_permission';
   if (k === 'rate_limited') return 'rate_limited';
   if ((e as any)?.code === 'video_processing') return 'video_processing';
+  // The Page has not accepted Meta's Lead Ads terms (a one-time click by the Page's admin, in Facebook).
+  if (Number((e as any)?.fbError?.error_subcode) === 1815089) return 'lead_tos';
   return 'meta_refused';
 }

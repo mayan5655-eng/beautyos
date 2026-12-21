@@ -111,6 +111,8 @@ await ok('every object is PAUSED, budget in agorot, women in her city, the lead 
   const s = B.campaignSpecs(input);
   assert.equal(s.campaign.status, 'PAUSED');
   assert.equal(s.campaign.objective, 'OUTCOME_LEADS');
+  assert.equal(s.campaign.is_adset_budget_sharing_enabled, 'false');
+  assert.equal(s.adSet('1').destination_type, 'ON_AD');
   const as = s.adSet('1');
   assert.equal(as.status, 'PAUSED');
   assert.equal(as.daily_budget, '3000');
@@ -127,6 +129,18 @@ await ok('the builder puts her price in the ad text', () => {
   const s = B.campaignSpecs({ ...input, choice: { ...choice, price: 249 } });
   assert.equal(s.copy.headline, 'טיפול פנים עכשיו ב־₪249 בלבד >>');
   assert.ok(s.copy.primary.includes('במחיר היכרות של ₪249 בלבד'));
+});
+await ok('the lead form gets a unique name (Meta refuses a repeated one on the same Page)', async () => {
+  const a = B.campaignSpecs(input).form!.name;
+  await new Promise((r) => setTimeout(r, 5));
+  const b = B.campaignSpecs(input).form!.name;
+  assert.notEqual(a, b);
+  assert.ok(a.startsWith(T.CAMPAIGN_NAME_PREFIX));
+});
+await ok('connect: a Page owned by another business is skipped, not reported as a save failure', () => {
+  const cb = readFileSync('app/api/facebook/oauth/callback/route.ts', 'utf8');
+  assert.ok(cb.includes("if (takenElsewhere.has(String(page.id))) { skippedOther++; continue; }"));
+  assert.ok(cb.includes("fb_error=page_taken"));
 });
 await ok('the builder refuses a budget above the cap even if one slipped through', () => {
   assert.throws(() => B.campaignSpecs({ ...input, choice: { ...choice, dailyBudget: 51 } }), /cap/);
@@ -217,8 +231,12 @@ await ok('create: a budget not in the choices never reaches Meta', async () => {
 await ok('create: Meta refusing midway answers honestly and records the failure', async () => {
   const g = fakeGraph({ fail: '/adsets' }); const db = fakeDb();
   const r = await body(await R.createHandler(ctx(g, db) as any, { ...good, adAccountId: '777' }, storage));
-  assert.equal(r.ok, false); assert.equal(r.code, 'meta_refused');
+  assert.equal(r.ok, false); assert.equal(r.code, 'meta_refused'); assert.equal(r.step, 'ad_set');
   assert.equal(db.rows[0].action, 'create_failed');
+  assert.equal(db.rows[0].details.step, 'ad_set'); assert.equal(db.rows[0].details.fb_code, 100);
+  // the half-built (paused) campaign is removed
+  const campId = g.posts.find((p) => p.path === 'act_777/campaigns');
+  assert.ok(campId); assert.ok(g.posts.some((p) => p.status === 'DELETED'));
 });
 
 const camp = (over: any = {}) => ({ id: '42424242', name: `${T.CAMPAIGN_NAME_PREFIX}x`, account_id: '777', ...over });
@@ -258,6 +276,27 @@ await ok('stop: any campaign in her accounts, paused at once; never another acco
   const other = fakeGraph({ campaign: camp({ account_id: '888' }) });
   assert.equal((await body(await R.stopHandler(ctx(other) as any, { campaignId: '42424242' }))).code, 'not_yours');
   assert.equal((await body(await R.stopHandler(ctx(other) as any, { campaignId: '../me' }))).code, 'bad_campaign');
+});
+await ok('lead ads terms: Meta subcode 1815089 becomes lead_tos with the link to accept them', async () => {
+  const g = fakeGraph();
+  const orig = g.post;
+  g.post = async (path: string, p: any) => {
+    if (path.endsWith('/adsets')) { g.calls.push(`POST ${path}`); throw Object.assign(new Error('x'), { fbError: { code: 100, error_subcode: 1815089, error_user_msg: 'tos' } }); }
+    return orig(path, p);
+  };
+  const r = await body(await R.createHandler(ctx(g) as any, { ...good, adAccountId: '777' }, storage));
+  assert.equal(r.code, 'lead_tos');
+  assert.equal(r.leadTosUrl, 'https://www.facebook.com/ads/leadgen/tos?page_id=555');
+  const c = await body(await R.checkHandler(ctx(fakeGraph()) as any, '777'));
+  assert.equal(c.leadTosUrl, 'https://www.facebook.com/ads/leadgen/tos?page_id=555');
+});
+await ok('check: lists her Pages and her ad accounts; another account id falls back to hers', async () => {
+  const c2 = { ...ctx(fakeGraph()), pages: [{ id: '555', name: 'Kalmea' }, { id: '556', name: 'Kalmea.ar' }] };
+  const r = await body(await R.checkHandler(c2 as any, '999'));
+  assert.deepEqual(r.pages.map((p: any) => p.id), ['555', '556']);
+  assert.equal(r.adAccountId, '777');
+  const src = readFileSync('lib/facebook/adsContext.ts', 'utf8');
+  assert.ok(src.includes("mine.find((r) => String(r.page_id) === String(wantedPageId || '')) || mine[0]"));
 });
 await ok('cities: Israel only, Meta\'s keys', async () => {
   const r = await body(await R.citiesHandler(ctx(fakeGraph()) as any, 'ramat'));
