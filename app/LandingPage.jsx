@@ -233,12 +233,14 @@ export default async function LandingPage({ signedIn = false, lang = "he" }) {
         </div>
         <div className="in">
           <span className="kick rise">{tr("נבנתה על ידי קוסמטיקאית, בשביל קוסמטיקאיות ומניקוריסטיות שעובדות לבד")}</span>
-          {/* Owner, 2026-12-20: the positioning from the organic strategy, "קוסמטיקאית, לא מזכירה". Was "הצוות שלא היה לך עד היום." */}
-          <h1 className="rise">{tr("את קוסמטיקאית.")} <em>{tr("לא מזכירה.")}</em></h1>
+          {/* Owner, 2026-12-22: who it is for and the next step within 5 seconds of arriving from an ad. Was "את קוסמטיקאית. לא מזכירה."
+              (2026-12-20), and before that "הצוות שלא היה לך עד היום." */}
+          <h1 className="rise">{tr("עובדת לבד?")} <em>{tr("העסק לא חייב לעבוד רק עלייך.")}</em></h1>
           <p className="sub rise d2">
+            {tr("Kalmea לקוסמטיקאיות ולמניקוריסטיות עצמאיות:")}{" "}
             {claims.deposits ? tr("הלקוחות קובעות תור ומשלמות מקדמה לבד מהקישור שלך, גם ב-22:43.") : tr("הלקוחות קובעות תור לבד מהקישור שלך, גם ב-22:43.")}
             {" "}{autoReminders ? tr("התזכורות יוצאות לבד בוואטסאפ יום לפני התור, ולכל לקוחה יש תיק משלה.") : tr("התזכורות מוכנות בלחיצה, ולכל לקוחה יש תיק משלה.")}
-            {" "}{tr("ככה העסק עובד בשבילך, ולא את בשביל העסק.")}
+            {" "}{tr("וכל לקוחה, תור ותשלום נמצאים במקום אחד.")}
           </p>
           <p className="sig rise d2" data-testid="hero-founder">{tr("״בניתי את Kalmea מתוך הקליניקה שלי, כי חיפשתי מערכת שתחשוב עליי.״")} <b>{tr("מעיין")}</b></p>
           <div className="acts rise d3">
@@ -247,6 +249,7 @@ export default async function LandingPage({ signedIn = false, lang = "he" }) {
               ? <a href={quizHref} className="pill g" data-testid="hero-quiz">{tr("לא בטוחה? בדיקה קצרה לקליניקה שלך")}</a>
               : <a href="#see" className="pill g">{tr("איך זה נראה")}</a>}
           </div>
+          <p className="sig rise d3" data-testid="hero-after">{tr("בלי כרטיס אשראי ובלי התחייבות. אחרי החודש: {0} לחודש, מחיר סופי. לא מצטרפות? המערכת נסגרת בסוף החודש, ושום דבר לא נמחק.", [priceHe(PLAN_PRICES.launch)])}</p>
           <div className="trust">
             {[["gift", tr("חודש ראשון חינם")], ["card", tr("בלי כרטיס אשראי")], ["money", tr("{0} לחודש, מחיר סופי", [priceHe(PLAN_PRICES.launch)])], ["percent", tr("בלי אחוזים מהמכירות")]].map(([i, t]) => (
               <span key={t}><Icon name={i} size={18} />{t}</span>

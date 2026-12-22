@@ -167,8 +167,12 @@ console.log(`${n} passed`);
   // The hero line names the deposit only while deposits are on for everyone; otherwise the same line without it.
   assert.match(hero, /claims\.deposits \? (tr\()?"הלקוחות קובעות תור ומשלמות מקדמה לבד מהקישור שלך, גם ב-22:43\."\)? : (tr\()?"הלקוחות קובעות תור לבד מהקישור שלך, גם ב-22:43\."/);
   assert.equal((page.match(/משלמות מקדמה/g) || []).length, 1);
-  // Owner, 2026-12-20: "את קוסמטיקאית. לא מזכירה." and the clinic check as the second button (Hebrew and Arabic).
-  assert.match(hero, /את קוסמטיקאית\. <em>(\{tr\(")?לא מזכירה\./);
+  // Owner, 2026-12-22: "עובדת לבד? העסק לא חייב לעבוד רק עלייך." (was "את קוסמטיקאית. לא מזכירה."), who it is for, and what
+  // happens after the free month right under the buttons; the clinic check stays the second button (Hebrew and Arabic).
+  assert.match(hero, /עובדת לבד\?("\)\})? <em>(\{tr\(")?העסק לא חייב לעבוד רק עלייך\./);
+  assert.match(hero, /לקוסמטיקאיות ולמניקוריסטיות עצמאיות/);
+  assert.match(hero, /data-testid="hero-after"/);
+  assert.match(hero, /ושום דבר לא נמחק/);
   assert.match(hero, /data-testid="hero-quiz"/);
   // The Grow requirement is said next to any deposit claim.
   assert.match(page, /\{claims\.deposits && <p className="note" data-testid="deposit-note"[^>]*>[^<]*Grow[^<]*<\/p>\}/);
