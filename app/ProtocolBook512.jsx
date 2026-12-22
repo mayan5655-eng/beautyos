@@ -384,6 +384,17 @@ export default function ProtocolBook512({ full: planFull, onClose, onContact, pc
             )}
             <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder={tr("טיפול או שאלה, למשל: פילינג בהריון")} aria-label={tr("חיפוש בספר: שם טיפול או שאלה")} data-testid="book-search"
               style={{ width: "100%", minHeight: 44, border: "1px solid var(--line-2)", borderRadius: "var(--r-sm)", padding: "0 12px", fontSize: 16, fontFamily: "inherit", background: "var(--surface)", color: "var(--ink)", marginBottom: 6 }} />
+            {/* Example questions (owner approval 2026-12-22): a first visit sees at once that she can ask, not only type a name.
+                Each one is checked against the real book in test-protocol-search.ts. */}
+            {!q.trim() && (
+              <div data-testid="book-suggest" style={{ display: "flex", flexWrap: "wrap", gap: 6, margin: "4px 0 8px", alignItems: "center" }}>
+                <span style={{ fontSize: "var(--t-xs)", color: "var(--ink-3)" }}>{tr("למשל:")}</span>
+                {[tr("פילינג בהריון"), tr("שעווה וסוכרת"), tr("רואקוטן"), tr("עור כהה ורטינול"), tr("רוזציאה")].map((x) => (
+                  <button key={x} type="button" onClick={() => setQ(x)} data-testid="book-suggest-item"
+                    style={{ minHeight: 34, padding: "4px 12px", borderRadius: "var(--r-full)", border: `1px solid ${pc}66`, background: pcTint, color: pcDeep, fontSize: "var(--t-xs)", fontWeight: 600, cursor: "pointer", fontFamily: "inherit" }}>{x}</button>
+                ))}
+              </div>
+            )}
             {smart.status === "loading" && smart.hits.length === 0 && <p aria-live="polite" style={{ color: "var(--ink-3)", fontSize: "var(--t-sm)", margin: "6px 0" }}>{tr("מחפשת בתוך הפרוטוקולים…")}</p>}
             {smart.hits.length > 0 && q.trim().length >= 2 && (
               <section data-testid="book-smart" aria-live="polite" style={{ margin: "10px 0 4px" }}>

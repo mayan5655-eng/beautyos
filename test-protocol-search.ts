@@ -89,4 +89,16 @@ ok('the book screen calls the search and labels where the answer is', () => {
   assert.doesNotMatch(ui, /data\/protocol-book\//, 'no content import on the client');
 });
 
+ok('every example question under the search box finds an answer, in Hebrew and in Arabic', () => {
+  const ui = fs.readFileSync('app/ProtocolBook512.jsx', 'utf8');
+  assert.match(ui, /data-testid="book-suggest"/);
+  const arT = JSON.parse(fs.readFileSync('lib/i18n/strings/owner.ar.json', 'utf8'));
+  for (const q of ['פילינג בהריון', 'שעווה וסוכרת', 'רואקוטן', 'עור כהה ורטינול', 'רוזציאה']) {
+    assert.ok(ui.includes(`"${q}"`), q);
+    assert.ok(searchDocs(he, q, 3).length >= 3, q);
+    assert.ok(arT[q] && searchDocs(ar, arT[q], 3).length >= 3, 'ar: ' + arT[q]);
+  }
+  assert.equal(top(he, 'שעווה וסוכרת')[0], '15-27-waxing-diabetes');
+});
+
 console.log(`\n${n} checks passed`);
