@@ -30,7 +30,7 @@ const nextConfig: NextConfig = {
   serverExternalPackages: ['@supabase/ssr', '@supabase/supabase-js'],
 
   // "512 פרוטוקולים": the protocol files are read from disk by this one route (it checks the plan first), so they ship with it.
-  outputFileTracingIncludes: { '/api/protocol-book/[id]': ['./data/protocol-book/**/*'], '/api/protocol-book/pdf': ['./data/protocol-book-pdf/*.pdf', './public/design-fonts/Assistant-600.ttf'] },
+  outputFileTracingIncludes: { '/api/protocol-book/[id]': ['./data/protocol-book/**/*'], '/api/protocol-book/search': ['./data/protocol-book/**/*'], '/api/protocol-book/pdf': ['./data/protocol-book-pdf/*.pdf', './public/design-fonts/Assistant-600.ttf'] },
 
   // The stylesheet is small (a few KB gzipped) and every page needs all of it
   // before first paint, so as a separate file it is nothing but a round trip

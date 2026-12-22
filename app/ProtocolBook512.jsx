@@ -18,6 +18,13 @@ import { tr, getActiveLang } from "@/lib/i18n/tr";
 
 const SAMPLE = new Set(SAMPLE_IDS);
 
+// Where in the protocol the smart search found the answer (lib/protocolSearch.ts Section). Literal tr() calls, for the extractor.
+const SECTION_LABEL = () => ({
+  title: tr("שם הפרוטוקול"), glance: tr("במבט מהיר"), contra: tr("מתי לא לטפל"), suits: tr("למי מתאים"), doctor: tr("מתי לפנות לרופא"),
+  adjust: tr("התאמה לפי סוג עור"), steps: tr("שלבי הטיפול"), after: tr("אחרי הטיפול"), mistakes: tr("טעויות נפוצות"), prep: tr("הכנה וציוד"),
+  say: tr("מה אומרים ללקוחה"), what: tr("מה הטיפול עושה"), more: tr("עוד בפרוטוקול"),
+});
+
 const lockIcon = (
   <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" style={{ fill: "none", stroke: "currentColor", strokeWidth: 1.7, strokeLinecap: "round", strokeLinejoin: "round", flexShrink: 0 }}>
     <rect x="5" y="10.5" width="14" height="9.5" rx="2.2" /><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5" />
@@ -45,8 +52,8 @@ function ContinueBox({ pcDeep, pcTint, pcGrad, pc, onContact, compact }) {
   );
 }
 
-const H = ({ children }) => (
-  <h3 className="serif" style={{ fontSize: "var(--t-lg)", fontWeight: 600, color: "var(--ink)", margin: "22px 0 8px" }}>{children}</h3>
+const H = ({ children, sec }) => (
+  <h3 className="serif" data-sec={sec} style={{ fontSize: "var(--t-lg)", fontWeight: 600, color: "var(--ink)", margin: "22px 0 8px", scrollMarginTop: 72 }}>{children}</h3>
 );
 const Why = ({ html }) => (html ? <p className="pb-why" style={{ fontSize: "var(--t-sm)", color: "var(--ink-2)", lineHeight: 1.7, background: "var(--surface-2)", borderRadius: "var(--r-sm)", padding: "8px 12px", margin: "8px 0 0" }} dangerouslySetInnerHTML={{ __html: html }} /> : null);
 const P = ({ html, style }) => <p style={{ fontSize: "var(--t-md)", color: "var(--ink)", lineHeight: 1.75, margin: "0 0 6px", ...style }} dangerouslySetInnerHTML={{ __html: html }} />;
@@ -172,13 +179,13 @@ function ProtocolView({ data, ed }) {
           ))}
         </div>
       )}
-      {p.what && (<><H>{L("מה זה ולמה זה עובד")}</H><P html={h(p.what.text)} /><Why html={p.what.why && h(p.what.why)} /></>)}
-      {p.suits?.length > 0 && (<><H>{L("למי זה מתאים")}</H><List items={p.suits} h={h} /></>)}
-      {p.contra && (<><H>{L("מתי לא לטפל (התוויות נגד)")}</H><List items={p.contra.items} h={h} /><Why html={p.contra.why && h(p.contra.why)} />
+      {p.what && (<><H sec="what">{L("מה זה ולמה זה עובד")}</H><P html={h(p.what.text)} /><Why html={p.what.why && h(p.what.why)} /></>)}
+      {p.suits?.length > 0 && (<><H sec="suits">{L("למי זה מתאים")}</H><List items={p.suits} h={h} /></>)}
+      {p.contra && (<><H sec="contra">{L("מתי לא לטפל (התוויות נגד)")}</H><List items={p.contra.items} h={h} /><Why html={p.contra.why && h(p.contra.why)} />
         {p.contra.adapt?.length > 0 && (<><p style={{ fontSize: "var(--t-sm)", fontWeight: 700, color: "var(--ink)", margin: "10px 0 4px" }}>{L("מטפלים, אבל בהתאמה")}</p><List items={p.contra.adapt} h={h} /></>)}</>)}
       {p.adjust && (
         <>
-          <H>{L("התאמה: מחמיר או פחות מחמיר")}</H>
+          <H sec="adjust">{L("התאמה: מחמיר או פחות מחמיר")}</H>
           {p.adjust.intro && <P html={h(p.adjust.intro)} />}
           {p.adjust.who && cols.map(([k, label]) => p.adjust.who[k] ? <p key={k} style={{ fontSize: "var(--t-sm)", color: "var(--ink)", lineHeight: 1.65, margin: "0 0 4px" }}><b>{label}:</b> <span dangerouslySetInnerHTML={{ __html: h(p.adjust.who[k]) }} /></p> : null)}
           {Array.isArray(p.adjust.rows) && p.adjust.rows.length > 0 && (
@@ -192,11 +199,11 @@ function ProtocolView({ data, ed }) {
           <Why html={p.adjust.why && h(p.adjust.why)} />
         </>
       )}
-      {p.prep && (<><H>{L("הכנה לפני הטיפול")}</H><Pairs rows={p.prep.cards} h={h} /><Why html={p.prep.why && h(p.prep.why)} /></>)}
+      {p.prep && (<><H sec="prep">{L("הכנה לפני הטיפול")}</H><Pairs rows={p.prep.cards} h={h} /><Why html={p.prep.why && h(p.prep.why)} /></>)}
       {p.equipment?.length > 0 && (<><H>{L("ציוד")}</H><List items={p.equipment} h={h} /></>)}
       {p.steps?.length > 0 && (
         <>
-          <H>{L("שלבי הטיפול")}</H>
+          <H sec="steps">{L("שלבי הטיפול")}</H>
           <ol style={{ margin: 0, padding: 0, listStyle: "none", display: "flex", flexDirection: "column", gap: 10 }}>
             {p.steps.map((s, i) => (
               <li key={i} style={{ border: "1px solid var(--line)", borderRadius: "var(--r-md)", padding: "10px 12px", background: "var(--surface)" }}>
@@ -210,11 +217,11 @@ function ProtocolView({ data, ed }) {
           </ol>
         </>
       )}
-      {p.after && (<><H>{L("הנחיות ללקוחה אחרי הטיפול")}</H><List items={p.after.items} h={h} /><Why html={p.after.why && h(p.after.why)} /></>)}
-      {p.doctor && (<><H>{L("מתי לפנות לרופא")}</H><P html={h(p.doctor)} /></>)}
-      {p.series && (<><H>{L("סדרה והתקדמות")}</H><Pairs rows={p.series.cards} h={h} /><Why html={p.series.why && h(p.series.why)} /></>)}
-      {p.mistakes?.length > 0 && (<><H>{L("טעויות נפוצות")}</H><Pairs rows={p.mistakes} h={h} /></>)}
-      {p.say?.length > 0 && (<><H>{L("מה אומרים ללקוחה")}</H><Pairs rows={p.say} h={h} /></>)}
+      {p.after && (<><H sec="after">{L("הנחיות ללקוחה אחרי הטיפול")}</H><List items={p.after.items} h={h} /><Why html={p.after.why && h(p.after.why)} /></>)}
+      {p.doctor && (<><H sec="doctor">{L("מתי לפנות לרופא")}</H><P html={h(p.doctor)} /></>)}
+      {p.series && (<><H sec="more">{L("סדרה והתקדמות")}</H><Pairs rows={p.series.cards} h={h} /><Why html={p.series.why && h(p.series.why)} /></>)}
+      {p.mistakes?.length > 0 && (<><H sec="mistakes">{L("טעויות נפוצות")}</H><Pairs rows={p.mistakes} h={h} /></>)}
+      {p.say?.length > 0 && (<><H sec="say">{L("מה אומרים ללקוחה")}</H><Pairs rows={p.say} h={h} /></>)}
       {p.tip && (<><H>{L("טיפ מקצועי")}</H><P html={h(p.tip)} /></>)}
       {p.glossary?.length > 0 && (<><H>{L("מילון המונחים")}</H><Pairs rows={p.glossary} h={h} /></>)}
       <p style={{ fontSize: "var(--t-xs)", color: "var(--ink-3)", margin: "20px 0 0", lineHeight: 1.6 }}>{L("עוצמות וזמנים מדויקים תמיד לפי היצרן וההסמכה שלך.")}</p>
@@ -243,6 +250,30 @@ export default function ProtocolBook512({ full: planFull, onClose, onContact, pc
   const [openId, setOpenId] = useState(null);
   const [state, setState] = useState({ status: "idle" }); // idle | loading | ok | locked | error
   const [lockedTap, setLockedTap] = useState(null);
+  // The smart search (app/api/protocol-book/search): the question over the whole content, a moment after she stops typing.
+  const [smart, setSmart] = useState({ q: "", status: "idle", hits: [] }); // idle | loading | ok | error
+  useEffect(() => {
+    const needle = q.trim();
+    if (needle.length < 2) { setSmart({ q: "", status: "idle", hits: [] }); return; }
+    let alive = true;
+    const t = setTimeout(() => {
+      setSmart((s) => ({ ...s, q: needle, status: "loading" }));
+      fetch(`/api/protocol-book/search?ed=${ed}&q=${encodeURIComponent(needle)}`, { cache: "no-store" })
+        .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
+        .then((j) => { if (alive) setSmart({ q: needle, status: "ok", hits: Array.isArray(j?.hits) ? j.hits : [] }); })
+        .catch(() => { if (alive) setSmart({ q: needle, status: "error", hits: [] }); });
+    }, 350);
+    return () => { alive = false; clearTimeout(t); };
+  }, [q, ed]);
+  // Opened from a search answer: the protocol opens at the section that answered (contra, steps...).
+  const [jump, setJump] = useState(null);
+  useEffect(() => {
+    if (!jump || state.status !== "ok") return;
+    const el = document.querySelector(`[data-testid="book-protocol"] [data-sec="${jump}"]`);
+    if (el) el.scrollIntoView({ block: "start" });
+    setJump(null);
+  }, [jump, state.status]);
+  const byId = useMemo(() => new Map(INDEX.protocols.map((p) => [p.id, p])), []);
 
   const title = (p) => (ed !== "he" && p[ed]) || p.he;
   const chTitle = (c) => (ed !== "he" && c[ed]) || c.he;
@@ -334,7 +365,7 @@ export default function ProtocolBook512({ full: planFull, onClose, onContact, pc
                 {tr("{0} פרוטוקולי טיפול מקצועיים, מהאבחון ועד התוצאה: למי הטיפול מתאים, מתי לא לטפל, שלב אחרי שלב, ומה אומרים ללקוחה.", [BOOK_COUNT])}
               </p>
               <p style={{ fontSize: "var(--t-sm)", color: "var(--ink-2)", lineHeight: 1.7, margin: "0 0 6px" }}>
-                <b style={{ color: "var(--ink)" }}>{tr("איך משתמשים:")}</b> {tr("כותבים שם של טיפול בחיפוש או גוללים לפי הפרקים, ולוחצים על פרוטוקול כדי לפתוח אותו.")}
+                <b style={{ color: "var(--ink)" }}>{tr("איך משתמשים:")}</b> {tr("כותבים בחיפוש שם של טיפול או שאלה, כמו ״פילינג בהריון״ או ״שעווה וסוכרת״, והחיפוש עובר על כל התוכן של הפרוטוקולים. אפשר גם לגלול לפי הפרקים.")}
               </p>
               <p style={{ fontSize: "var(--t-sm)", color: pcDeep, fontWeight: 600, lineHeight: 1.7, margin: 0 }}>
                 {full
@@ -351,9 +382,38 @@ export default function ProtocolBook512({ full: planFull, onClose, onContact, pc
                 <ul style={{ listStyle: "none", margin: 0, padding: 0, display: "flex", flexDirection: "column", gap: 6 }}>{samples.map((p) => row(p, true))}</ul>
               </section>
             )}
-            <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder={tr("חיפוש פרוטוקול")} aria-label={tr("חיפוש פרוטוקול")} data-testid="book-search"
+            <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder={tr("טיפול או שאלה, למשל: פילינג בהריון")} aria-label={tr("חיפוש בספר: שם טיפול או שאלה")} data-testid="book-search"
               style={{ width: "100%", minHeight: 44, border: "1px solid var(--line-2)", borderRadius: "var(--r-sm)", padding: "0 12px", fontSize: 16, fontFamily: "inherit", background: "var(--surface)", color: "var(--ink)", marginBottom: 6 }} />
-            {groups.length === 0 && <p style={{ color: "var(--ink-3)", fontSize: "var(--t-sm)" }}>{tr("לא נמצא פרוטוקול בשם הזה.")}</p>}
+            {smart.status === "loading" && smart.hits.length === 0 && <p aria-live="polite" style={{ color: "var(--ink-3)", fontSize: "var(--t-sm)", margin: "6px 0" }}>{tr("מחפשת בתוך הפרוטוקולים…")}</p>}
+            {smart.hits.length > 0 && q.trim().length >= 2 && (
+              <section data-testid="book-smart" aria-live="polite" style={{ margin: "10px 0 4px" }}>
+                <h3 className="serif" style={{ fontSize: "var(--t-md)", fontWeight: 600, color: pcDeep, margin: "0 0 6px" }}>{tr("נמצא בתוך הפרוטוקולים")}</h3>
+                <ul style={{ listStyle: "none", margin: 0, padding: 0, display: "flex", flexDirection: "column", gap: 6 }}>
+                  {smart.hits.map((h) => {
+                    const p = byId.get(h.id);
+                    if (!p) return null;
+                    const open = isOpen(p.id);
+                    return (
+                      <li key={"q-" + h.id}>
+                        <button type="button" data-testid="book-smart-item" onClick={() => { if (!open) return setLockedTap("q-" + p.id); setJump(h.sec === "title" || h.sec === "glance" ? null : h.sec); setOpenId(p.id); }}
+                          style={{ width: "100%", display: "flex", flexDirection: "column", alignItems: "stretch", gap: 3, padding: "9px 12px", background: open ? "var(--surface)" : "transparent", border: "1px solid var(--line)", borderRadius: "var(--r-sm)", cursor: "pointer", fontFamily: "inherit", textAlign: "start", color: open ? "var(--ink)" : "var(--ink-3)" }}>
+                          <span style={{ display: "flex", alignItems: "center", gap: 8 }}>
+                            <span style={{ fontSize: "var(--t-xs)", minWidth: 34, color: "var(--ink-3)", fontVariantNumeric: "tabular-nums" }}>{p.n}</span>
+                            <span dir={ed === "en" && p.en ? "ltr" : "rtl"} style={{ flex: 1, fontSize: "var(--t-sm)", fontWeight: 600, lineHeight: 1.45 }}>{title(p)}</span>
+                            {!open && lockIcon}
+                          </span>
+                          {h.sec !== "title" && <span style={{ fontSize: "var(--t-xs)", fontWeight: 700, color: pcDeep }}>{SECTION_LABEL()[h.sec] || ""}</span>}
+                          {h.snippet && <span dir={ed === "en" ? "ltr" : "rtl"} style={{ fontSize: "var(--t-xs)", color: "var(--ink-2)", lineHeight: 1.6 }}>{h.snippet}</span>}
+                        </button>
+                        {lockedTap === "q-" + p.id && <div style={{ margin: "6px 0 8px" }}><ContinueBox {...boxProps} compact /></div>}
+                      </li>
+                    );
+                  })}
+                </ul>
+              </section>
+            )}
+            {groups.length > 0 && smart.hits.length > 0 && q.trim().length >= 2 && <h3 className="serif" style={{ fontSize: "var(--t-md)", fontWeight: 600, color: pcDeep, margin: "18px 0 0" }}>{tr("בשם הפרוטוקול")}</h3>}
+            {groups.length === 0 && smart.hits.length === 0 && smart.status !== "loading" && <p style={{ color: "var(--ink-3)", fontSize: "var(--t-sm)" }}>{tr("לא מצאנו. אפשר לנסות מילה אחרת, למשל שם הטיפול או מצב העור.")}</p>}
             {groups.map(({ c, items }) => (
               <section key={c.n}>
                 <h3 className="serif" dir={ed === "en" && c.en ? "ltr" : "rtl"} style={{ fontSize: "var(--t-md)", fontWeight: 600, color: pcDeep, margin: "18px 0 6px" }}>{c.n}. {chTitle(c)}</h3>
