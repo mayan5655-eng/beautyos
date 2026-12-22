@@ -16,7 +16,8 @@ export const BOOK_COPY: Dict = {
   },
   b1: { he: 'טיפולי פנים, פילינג, מכשירים, שעווה, ריסים, ציפורניים וגוף', ar: 'علاجات وجه، تقشير، أجهزة، شمع، رموش، أظافر وجسم', en: 'Facials, peels, devices, waxing, lashes, nails and body' },
   b2: { he: 'למי הטיפול מתאים, מתי לא לטפל, ומה אומרים ללקוחה', ar: 'لمين العلاج مناسب، إمتى ما بنعالج، وشو بنحكي للزبونة', en: 'Who each treatment suits, when not to treat, and what to tell your client' },
-  b3: { he: 'בעברית, בערבית ובאנגלית, עם חיפוש לפי שם הטיפול', ar: 'بالعربي، بالعبري وبالإنجليزي، مع بحث حسب اسم العلاج', en: 'In English, Hebrew and Arabic, with search by treatment name' },
+  // 2026-12-22: the search reads the whole content (lib/protocolSearch.ts), so she can type the question itself.
+  b3: { he: 'בעברית, בערבית ובאנגלית. כותבים שאלה, כמו ״פילינג בהריון״, ומגיעים ישר לתשובה', ar: 'بالعربي، بالعبري وبالإنجليزي. بتكتبي سؤال، مثل «تقشير بالحمل»، وبتوصلي عالجواب مباشرة', en: 'In English, Hebrew and Arabic. Type a question, like "peel in pregnancy", and go straight to the answer' },
   b4: { he: 'גישה באפליקציה בכניסה אישית, וגם קובץ PDF אישי להורדה', ar: 'دخول بالتطبيق بحساب شخصي، وكمان ملف PDF شخصي للتنزيل', en: 'App access with your own login, plus a personal PDF to download' },
   price: { he: `${BOOK_PRICE} ₪`, ar: `${BOOK_PRICE} ₪`, en: `₪${BOOK_PRICE}` },
   listPrice: { he: `במקום ${BOOK_LIST_PRICE} ₪`, ar: `بدل ${BOOK_LIST_PRICE} ₪`, en: `instead of ₪${BOOK_LIST_PRICE}` },
@@ -87,7 +88,7 @@ export const BOOK_COPY: Dict = {
   fast: { he: 'משלמת, בוחרת סיסמה, ומתחילה לקרוא תוך דקה.', ar: 'بتدفعي، بتختاري كلمة سر، وبتبلشي تقري خلال دقيقة.', en: 'Pay, choose a password, and start reading within a minute.' },
   peek: { he: 'הצצה לספר', ar: 'نظرة على الكتاب', en: 'Look inside' },
   bar1: { he: '512 פרוטוקולים', ar: '512 بروتوكول', en: '512 protocols' },
-  bar2: { he: 'חיפוש לפי טיפול', ar: 'بحث حسب العلاج', en: 'Search by treatment' },
+  bar2: { he: 'חיפוש לפי שאלה', ar: 'بحث حسب السؤال', en: 'Search by question' },
   bar3: { he: 'אפליקציה ו-PDF אישי', ar: 'تطبيق وملف PDF شخصي', en: 'App and personal PDF' },
   bar4: { he: 'עברית, ערבית ואנגלית', ar: 'عربي، عبري وإنجليزي', en: 'English, Hebrew and Arabic' },
   whoTitle: { he: 'למתחילות ולמתקדמות. ולמה זה עובד לשתיהן', ar: 'للمبتدئات وللمتقدّمات. وليش بينفع للتنتين', en: 'For beginners and experienced pros. Here is why it works for both' },
