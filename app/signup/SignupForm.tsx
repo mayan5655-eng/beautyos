@@ -28,10 +28,14 @@ import { siteTrFor, sitePath } from '@/lib/i18n/siteTr'
 import { LANGS, LANG_LABELS, dirOf, type Lang } from '@/lib/i18n/core'
 import { useDocumentLang } from '@/lib/i18n/react'
 import { useWelcomeOptInLive } from './WelcomeOptIn'
+import { PLAN_PRICES, priceHe } from '@/lib/pricing'
 
 // The sign-up screen in Hebrew (/signup), Arabic (/signup/ar) and English (/signup/en), owner 2026-12-15. The words go
 // through siteTr (lib/i18n/siteTr.ts, the Hebrew is the key). The language she signs up in is kept in her account
 // (kl_lang), and onboarding opens her business in it (settings.branding.language).
+const getsStyle: React.CSSProperties = { listStyle: 'none', margin: '14px auto 0', padding: 0, display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '6px 10px', textAlign: 'start', maxWidth: 360, fontSize: 'var(--t-sm)', lineHeight: 1.4, color: 'var(--ink-2)' }
+const chipStyle: React.CSSProperties = { display: 'flex', gap: 6, alignItems: 'flex-start' }
+
 export default function SignupForm({ lang = 'he' }: { lang?: Lang }) {
   const tr = siteTrFor(lang)
   useDocumentLang(lang === 'he' ? null : lang)
@@ -221,10 +225,19 @@ export default function SignupForm({ lang = 'he' }: { lang?: Lang }) {
         {!sentTo && (<>
         {/* Welcome */}
         <div style={{ textAlign: 'center', marginBottom: 26 }}>
-          <h1 style={welcomeTitleStyle}>{tr("נעים להכיר")}</h1>
+          {/* 2026-12-22, owner: ads brought ~600 visits and no sign-ups. The page now says who it is for, what she gets, and (under
+              the button) what happens after the free month. Every line is one the homepage already makes (app/LandingPage.jsx). */}
+          <h1 style={welcomeTitleStyle}>{tr("מתחילות חודש חינם")}</h1>
           <p style={welcomeSubtitleStyle}>
-            {tr("פתחי את חשבון היופי שלך: כל מה שצריך לניהול העסק, במקום אחד. החודש הראשון חינם, בלי כרטיס אשראי.")}
+            {tr("יומן, קופה ושיווק במערכת אחת. הלקוחות קובעות ומזיזות תור לבד.")} {tr("בלי כרטיס אשראי")}.
           </p>
+          {/* Owner 2026-12-22: "אני עושה הרבה יותר מזה". The homepage's own tiles (app/LandingPage.jsx TILES, every business has
+              them today), plus the calendar, reminders and checkout. Deposits and Morning receipts stay off: they follow a switch. */}
+          <ul data-testid="signup-gets" style={getsStyle}>
+            {[tr('יומן שקובעים בו לבד'), tr('תזכורות בוואטסאפ'), tr('קופה ואישורי תשלום'), tr('פוסטים ורילס בצבעים שלך'), tr('הודעה ללקוחה שלא חזרה'), tr('הצעה לתור שהתפנה'), tr('הצהרת בריאות דיגיטלית'), tr('שוברי מתנה'), tr('סריקת עור (קוסמטיקה)'), tr('יועצת עסקית')].map((x) => (
+              <li key={x} style={chipStyle}><span aria-hidden style={{ color: DEEP, fontWeight: 800 }}>✓</span><span>{x}</span></li>
+            ))}
+          </ul>
           {/* Hairline with the actual flower mark, echoing the logo's own
               flower. Matches the same divider on /login. */}
           {refCode && (
@@ -332,6 +345,10 @@ export default function SignupForm({ lang = 'he' }: { lang?: Lang }) {
           <button type="submit" disabled={loading || !ready} className="signup-btn" style={buttonStyle(loading)}>
             {loading ? <Spinner inline label={tr("יוצרת חשבון")} /> : tr('הרשמה')}
           </button>
+
+          <p data-testid="signup-after" style={{ ...footerStyle, marginTop: 12, color: DEEP }}>
+            {tr("אחרי החודש: {0} לחודש, מחיר סופי, בלי אחוזים מהמכירות. לא ממשיכות? המערכת נסגרת, ושום דבר לא נמחק.", [priceHe(PLAN_PRICES.launch)])}
+          </p>
 
           {/* The two pages exist and say that using the service is agreeing to them, but nothing on sign-up pointed to either (found
               2026-10-07, the legal review). A pointer, not a consent mechanism: whether a ticked box with a stored version is needed is

@@ -33,7 +33,12 @@ ok('settings > advanced carries a visible way to ask for the account to be delet
 });
 
 ok('sign-up says the first month is free and asks for no card', () => {
-  assert.match(rd('app/signup/SignupForm.tsx'), /החודש הראשון חינם, בלי כרטיס אשראי/);
+  const su = rd('app/signup/SignupForm.tsx');
+  assert.match(su, /חודש חינם/);
+  assert.match(su, /בלי כרטיס אשראי/);
+  // 2026-12-22: and what happens after it (price, nothing deleted), under the button.
+  assert.match(su, /data-testid="signup-after"/);
+  assert.match(su, /שום דבר לא נמחק/);
 });
 
 console.log(`${n} passed`);
