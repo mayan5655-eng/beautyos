@@ -249,7 +249,7 @@ export default async function LandingPage({ signedIn = false, lang = "he" }) {
               ? <a href={quizHref} className="pill g" data-testid="hero-quiz">{tr("לא בטוחה? בדיקה קצרה לקליניקה שלך")}</a>
               : <a href="#see" className="pill g">{tr("איך זה נראה")}</a>}
           </div>
-          <p className="sig rise d3" data-testid="hero-after">{tr("בלי כרטיס אשראי ובלי התחייבות. אחרי החודש: {0} לחודש, מחיר סופי. לא מצטרפות? המערכת נסגרת בסוף החודש, ושום דבר לא נמחק.", [priceHe(PLAN_PRICES.launch)])}</p>
+          <p className="after rise d3" data-testid="hero-after">{tr("בלי כרטיס אשראי ובלי התחייבות. אחרי החודש: {0} לחודש, מחיר סופי. לא מצטרפות? המערכת נסגרת בסוף החודש, ושום דבר לא נמחק.", [priceHe(PLAN_PRICES.launch)])}</p>
           <div className="trust">
             {[["gift", tr("חודש ראשון חינם")], ["card", tr("בלי כרטיס אשראי")], ["money", tr("{0} לחודש, מחיר סופי", [priceHe(PLAN_PRICES.launch)])], ["percent", tr("בלי אחוזים מהמכירות")]].map(([i, t]) => (
               <span key={t}><Icon name={i} size={18} />{t}</span>
