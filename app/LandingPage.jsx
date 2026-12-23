@@ -31,6 +31,8 @@ import PublicFooterLinks from "./PublicFooterLinks";
 import KalmeaLegalFooter from "./KalmeaLegalFooter";
 import PublicAnalytics from "./PublicAnalytics";
 import MetaPixel from "./MetaPixel";
+import FunnelTracker from "./landing/FunnelTracker";
+import WaLeadForm from "./landing/WaLeadForm";
 import { supportWhatsAppUrl } from "@/lib/support";
 import { PLAN_PRICES, priceHe, annualPlanEnabled, annualPriceOf, ANNUAL_MONTHS_PAID } from "@/lib/pricing";
 import { annualOfferHe, daysHe } from "@/lib/planCopy";
@@ -214,6 +216,8 @@ export default async function LandingPage({ signedIn = false, lang = "he" }) {
   return (
     <div dir={dirOf(lang)} lang={lang} className="wl">
       <PublicAnalytics />
+      {/* Where visitors stop between the ad and a signup (owner, 2026-12-23; lib/funnel.ts). Renders nothing. */}
+      <FunnelTracker lang={lang} />
       {/* Kalmea's own Meta Pixel: renders nothing while NEXT_PUBLIC_META_PIXEL_ID is empty (lib/metaPixel.ts). */}
       <MetaPixel lang={lang} />
       <Motion />
@@ -256,6 +260,8 @@ export default async function LandingPage({ signedIn = false, lang = "he" }) {
               ? <a href={quizHref} className="pill g" data-testid="hero-quiz">{tr("לא בטוחה? בדיקה קצרה לקליניקה שלך")}</a>
               : <a href="#see" className="pill g">{tr("איך זה נראה")}</a>}
           </div>
+          {/* Owner, 2026-12-23: a smaller first step than email + password, for someone who just saw an ad. */}
+          <WaLeadForm lang={lang} where="home" />
           <div className="trust">
             {[["gift", tr("חודש ראשון חינם")], ["card", tr("בלי כרטיס אשראי")], ["money", tr("{0} לחודש, מחיר סופי", [priceHe(PLAN_PRICES.launch)])], ["percent", tr("בלי אחוזים מהמכירות")]].map(([i, t]) => (
               <span key={t}><Icon name={i} size={18} />{t}</span>

@@ -191,7 +191,7 @@ export const SURFACES = {
   },
   // Kalmea's own public site in Arabic and English (lib/i18n/siteTr.ts): the homepage, sign-up, log-in, password reset.
   site: {
-    files: ['app/LandingPage.jsx', 'app/signup/SignupForm.tsx', 'app/login/LoginForm.tsx', 'app/reset-password/page.tsx', 'app/KalmeaLegalFooter.tsx', 'app/MetaPixel.tsx'],
+    files: ['app/LandingPage.jsx', 'app/signup/SignupForm.tsx', 'app/landing/WaLeadForm.tsx', 'app/login/LoginForm.tsx', 'app/reset-password/page.tsx', 'app/KalmeaLegalFooter.tsx', 'app/MetaPixel.tsx'],
     // The homepage's constant lists (pains, steps, FAQ, price tiles) are shown through tr(x.h) and friends.
     lookups: ['app/LandingPage.jsx'],
   },
