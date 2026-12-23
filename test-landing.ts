@@ -170,9 +170,10 @@ console.log(`${n} passed`);
   // Owner, 2026-12-22: "עובדת לבד? העסק לא חייב לעבוד רק עלייך." (was "את קוסמטיקאית. לא מזכירה."), who it is for, and what
   // happens after the free month right under the buttons; the clinic check stays the second button (Hebrew and Arabic).
   assert.match(hero, /עובדת לבד\?("\)\})? <em>(\{tr\(")?העסק לא חייב לעבוד רק עלייך\./);
-  assert.match(hero, /לקוסמטיקאיות ולמניקוריסטיות עצמאיות/);
-  assert.match(hero, /data-testid="hero-after"/);
-  assert.match(hero, /ושום דבר לא נמחק/);
+  // 2026-12-23 "יש יותר מדי טקסט": the hero line is two short sentences, and no extra paragraph under the buttons.
+  assert.doesNotMatch(hero, /data-testid="hero-after"/);
+  const sub = hero.slice(hero.indexOf('<p className="sub'), hero.indexOf('</p>', hero.indexOf('<p className="sub')));
+  assert.ok((sub.match(/tr\("/g) || []).length <= 4, 'the hero line stays short');
   assert.match(hero, /data-testid="hero-quiz"/);
   // The Grow requirement is said next to any deposit claim.
   assert.match(page, /\{claims\.deposits && <p className="note" data-testid="deposit-note"[^>]*>[^<]*Grow[^<]*<\/p>\}/);

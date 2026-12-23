@@ -192,6 +192,11 @@ const WORDMARK_H = 176;
 // The "בקרוב" tile (answering WhatsApp during a treatment) broke the owner's rule: nothing that is not live is shown. Hidden, not
 // deleted: set true when the reply bot is live for every business.
 const SHOW_SOON_TILE = false;
+// Owner, 2026-12-23: "יש יותר מדי טקסט בדף נחיתה". Hidden, not deleted (her rule): turn one back on by setting it to true.
+const SHOW_PAIN_DETAIL = false;   // the paragraph under each of the three problems; the titles say it
+const SHOW_QUIZ_BAND = false;     // the clinic check band; the same check is the hero's second button
+const SHOW_FOUNDER_PARA = false;  // the long founder paragraph; the heading, the article and her video stay
+const SHOW_PAYBACK = false;       // "שניים או שלושה תורים..." under the price card
 
 export default async function LandingPage({ signedIn = false, lang = "he" }) {
   const claims = landingClaims();
@@ -236,11 +241,11 @@ export default async function LandingPage({ signedIn = false, lang = "he" }) {
           {/* Owner, 2026-12-22: who it is for and the next step within 5 seconds of arriving from an ad. Was "את קוסמטיקאית. לא מזכירה."
               (2026-12-20), and before that "הצוות שלא היה לך עד היום." */}
           <h1 className="rise">{tr("עובדת לבד?")} <em>{tr("העסק לא חייב לעבוד רק עלייך.")}</em></h1>
+          {/* Owner, 2026-12-23: "יש יותר מדי טקסט". Two short lines; who it is for is the kicker above, and the price and the free
+              month are the trust row below. */}
           <p className="sub rise d2">
-            {tr("Kalmea לקוסמטיקאיות ולמניקוריסטיות עצמאיות:")}{" "}
             {claims.deposits ? tr("הלקוחות קובעות תור ומשלמות מקדמה לבד מהקישור שלך, גם ב-22:43.") : tr("הלקוחות קובעות תור לבד מהקישור שלך, גם ב-22:43.")}
-            {" "}{autoReminders ? tr("התזכורות יוצאות לבד בוואטסאפ יום לפני התור, ולכל לקוחה יש תיק משלה.") : tr("התזכורות מוכנות בלחיצה, ולכל לקוחה יש תיק משלה.")}
-            {" "}{tr("וכל לקוחה, תור ותשלום נמצאים במקום אחד.")}
+            {" "}{autoReminders ? tr("התזכורות יוצאות לבד בוואטסאפ.") : tr("התזכורות מוכנות בלחיצה.")}
           </p>
           <p className="sig rise d2" data-testid="hero-founder">{tr("״בניתי את Kalmea מתוך הקליניקה שלי, כי חיפשתי מערכת שתחשוב עליי.״")} <b>{tr("מעיין")}</b></p>
           <div className="acts rise d3">
@@ -249,7 +254,6 @@ export default async function LandingPage({ signedIn = false, lang = "he" }) {
               ? <a href={quizHref} className="pill g" data-testid="hero-quiz">{tr("לא בטוחה? בדיקה קצרה לקליניקה שלך")}</a>
               : <a href="#see" className="pill g">{tr("איך זה נראה")}</a>}
           </div>
-          <p className="after rise d3" data-testid="hero-after">{tr("בלי כרטיס אשראי ובלי התחייבות. אחרי החודש: {0} לחודש, מחיר סופי. לא מצטרפות? המערכת נסגרת בסוף החודש, ושום דבר לא נמחק.", [priceHe(PLAN_PRICES.launch)])}</p>
           <div className="trust">
             {[["gift", tr("חודש ראשון חינם")], ["card", tr("בלי כרטיס אשראי")], ["money", tr("{0} לחודש, מחיר סופי", [priceHe(PLAN_PRICES.launch)])], ["percent", tr("בלי אחוזים מהמכירות")]].map(([i, t]) => (
               <span key={t}><Icon name={i} size={18} />{t}</span>
@@ -272,7 +276,7 @@ export default async function LandingPage({ signedIn = false, lang = "he" }) {
           <span className="eb">{tr("01 / הבעיה")}</span>
           <h2 className="hd">{tr("נשמע מוכר?")} <span>{tr("את עובדת בשביל העסק, במקום שהעסק יעבוד בשבילך.")}</span></h2>
           {PAINS.map((x, i) => (
-            <div className="pn" key={x.h}><span className="pico" aria-hidden="true"><Icon name={x.icon} size={40} strokeWidth={1.5} /><b>0{i + 1}</b></span><div><h3>{tr(x.h)}</h3><p>{tr(x.p)}</p></div></div>
+            <div className="pn" key={x.h}><span className="pico" aria-hidden="true"><Icon name={x.icon} size={40} strokeWidth={1.5} /><b>0{i + 1}</b></span><div><h3>{tr(x.h)}</h3>{SHOW_PAIN_DETAIL && <p>{tr(x.p)}</p>}</div></div>
           ))}
         </div>
         <div className="turn"><h2 className="rv">{tr("יש דרך אחרת.")}</h2></div>
@@ -314,7 +318,7 @@ export default async function LandingPage({ signedIn = false, lang = "he" }) {
       </section>
 
       {/* ── THE CLINIC CHECK (owner, 2026-12-20): the quiz at /bdika, Hebrew and Arabic only. Same band as the calculator. */}
-      {quizHref && (
+      {SHOW_QUIZ_BAND && quizHref && (
         <section className="calcband quizband" data-testid="landing-quiz">
           <div className="in">
             <span className="eb">{tr("בדיקה חינמית")}</span>
@@ -381,7 +385,7 @@ export default async function LandingPage({ signedIn = false, lang = "he" }) {
           <div>
             <span className="eb">{tr("נולדה מתוך הקליניקה")}</span>
             <h2>{tr("נבנתה על ידי קוסמטיקאית, שעובדת איתה כל יום.")}</h2>
-            <p>{tr("Kalmea נבנתה על ידי קוסמטיקאית מוסמכת, שעובדת בעצמה בעסק שלה, כל יום. היא מכירה מקרוב את ההודעות בין טיפול לטיפול, את היומן שצריך למלא ואת השיווק שנדחה לסוף היום. מזה נולדה המערכת.")}</p>
+            {SHOW_FOUNDER_PARA && <p>{tr("Kalmea נבנתה על ידי קוסמטיקאית מוסמכת, שעובדת בעצמה בעסק שלה, כל יום. היא מכירה מקרוב את ההודעות בין טיפול לטיפול, את היומן שצריך למלא ואת השיווק שנדחה לסוף היום. מזה נולדה המערכת.")}</p>}
             {/* END FOUNDER COPY */}
             <p data-testid="article-link"><a href={ARTICLE_URL} target="_blank" rel="noopener noreferrer" style={{ color: "var(--acc-ink)", fontWeight: 700, textDecoration: "underline", textUnderlineOffset: 3 }}>{tr("הכתבה על Kalmea ב-40 Under 40 International")}</a></p>
           </div>
@@ -432,7 +436,7 @@ export default async function LandingPage({ signedIn = false, lang = "he" }) {
               </ul>
               <Link href={signupHref} className="pill a">{tr("התחילי חודש בחינם")}</Link>
               <p className="sb" style={{ textAlign: "center", marginTop: 8 }}>{tr("בלי כרטיס אשראי")}</p>
-              <p className="payback" data-testid="price-payback">{tr("שניים או שלושה תורים בחודש שלא התפספסו בזכות תזכורת או קישור הזמנה, והמחיר כבר חוזר.")}</p>
+              {SHOW_PAYBACK && <p className="payback" data-testid="price-payback">{tr("שניים או שלושה תורים בחודש שלא התפספסו בזכות תזכורת או קישור הזמנה, והמחיר כבר חוזר.")}</p>}
             </div>
           </div>
           <p className="note">{tr("החודש הראשון עלינו, בלי כרטיס אשראי. בסוף החודש המערכת נסגרת עד שמצטרפים, ושום דבר לא נמחק.")}</p>
