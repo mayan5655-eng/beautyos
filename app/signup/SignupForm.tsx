@@ -11,6 +11,8 @@ import BrandBackdrop from '../BrandBackdrop'
 import PublicFooterLinks from '../PublicFooterLinks'
 import MetaPixel from '../MetaPixel'
 import { trackCompleteRegistration } from '@/lib/metaPixel'
+import { trackFunnel } from '@/lib/funnel'
+import WaLeadForm from '../landing/WaLeadForm'
 
 // Pre-auth page: carries the KALMEA BRAND, never a tenant accent. There is no
 // tenant until after signup, so every value reads --brand-*, never --pc-*.
@@ -60,6 +62,8 @@ export default function SignupForm({ lang = 'he' }: { lang?: Lang }) {
   // and empties the fields without a word (slow phone on mobile data, 2026-10-24 phone review). Disabled until the script is live.
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
+  // Where visitors stop between the ad and a signup (owner, 2026-12-23; lib/funnel.ts).
+  useEffect(() => { trackFunnel('signup_view', { lang }) }, [lang])
   const router = useRouter()
   // "חברה מביאה חברה" (lib/referral.ts, NEXT_PUBLIC_REFERRALS): a /signup?ref=CODE link from another business. The code travels in
   // her signup metadata (kl_ref); the DATABASE attributes her when her business is created (the tenants_attribute_referral trigger),
@@ -87,8 +91,10 @@ export default function SignupForm({ lang = 'he' }: { lang?: Lang }) {
   async function handleSignup(e: React.FormEvent) {
     e.preventDefault()
     setError('')
+    trackFunnel('signup_submit', { lang })
 
     if (password.length < 8) {
+      trackFunnel('signup_error', { lang, detail: 'short_password' })
       setError(tr('הסיסמה חייבת להיות לפחות 8 תווים'))
       return
     }
@@ -123,6 +129,7 @@ export default function SignupForm({ lang = 'he' }: { lang?: Lang }) {
     })
 
     if (error) {
+      trackFunnel('signup_error', { lang, detail: error.message.includes('already registered') ? 'already_registered' : /rate limit/i.test(error.message) ? 'rate_limit' : /email/i.test(error.message) ? 'bad_email' : /password/i.test(error.message) ? 'bad_password' : 'server' })
       if (error.message.includes('already registered')) {
         setError(tr('האימייל הזה כבר רשום. אפשר להתחבר, או לאפס סיסמה בעמוד הכניסה.'))
       } else {
@@ -142,6 +149,7 @@ export default function SignupForm({ lang = 'he' }: { lang?: Lang }) {
     // With email confirmation ON, Supabase answers an already-registered address with a fake user (no error, no identities)
     // so that nobody can probe which emails exist. Treat it as what it is.
     if (data.user && data.user.identities && data.user.identities.length === 0) {
+      trackFunnel('signup_error', { lang, detail: 'already_registered' })
       setError(tr('האימייל הזה כבר רשום. אפשר להתחבר, או לאפס סיסמה בעמוד הכניסה.'))
       setLoading(false)
       return
@@ -150,6 +158,7 @@ export default function SignupForm({ lang = 'he' }: { lang?: Lang }) {
     // The server accepted a NEW account (an error and an already-registered address returned above): Kalmea's own ad
     // measurement, once, with no parameters and nothing about her (lib/metaPixel.ts). A no-op while the pixel id is empty.
     if (data.user) trackCompleteRegistration()
+    if (data.user) trackFunnel('signup_ok', { lang })
 
     if (data.session) {
       // Confirmation is off (or already done): straight in, as before.
@@ -368,6 +377,8 @@ export default function SignupForm({ lang = 'he' }: { lang?: Lang }) {
           </p>
         </form>
         )}
+        {/* Owner, 2026-12-23: a smaller step than email + password, for whoever stops at this form. */}
+        {!sentTo && <WaLeadForm lang={lang} where="signup" tone="dark" />}
         <PublicFooterLinks style={{ padding: "14px 0 0" }} lang={lang} />
       </div>
     </div>

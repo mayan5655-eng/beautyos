@@ -606,6 +606,22 @@ export const RATE_POLICIES = {
     tenantMessage: (m: string) => `נשלחו יותר מדי בקשות שיוך ברצף. אפשר לנסות שוב ${m}.`,
   },
 
+  // The homepage's "leave your number and I'll get back to you on WhatsApp" (app/api/site-lead): same shape as the quiz lead.
+  'site-lead': {
+    perIp: { limit: 6, windowMs: 10 * MINUTE },
+    perTenant: { limit: 6, windowMs: 10 * MINUTE },
+    ipMessage: (m: string) => `נשלחו כבר כמה פעמים מהמכשיר הזה. אפשר לנסות שוב ${m}.`,
+    tenantMessage: (m: string) => `נשלחו כבר כמה פעמים. אפשר לנסות שוב ${m}.`,
+  },
+
+  // The public pages' step counter (app/api/funnel): a visit is a handful of steps; this only stops a script flooding the table.
+  'funnel': {
+    perIp: { limit: 60, windowMs: 10 * MINUTE },
+    perTenant: { limit: 60, windowMs: 10 * MINUTE },
+    ipMessage: (m: string) => `too many events, retry ${m}`,
+    tenantMessage: (m: string) => `too many events, retry ${m}`,
+  },
+
 } as const;
 
 export type PolicyName = keyof typeof RATE_POLICIES;
