@@ -197,6 +197,8 @@ const SHOW_PAIN_DETAIL = false;   // the paragraph under each of the three probl
 const SHOW_QUIZ_BAND = false;     // the clinic check band; the same check is the hero's second button
 const SHOW_FOUNDER_PARA = false;  // the long founder paragraph; the heading, the article and her video stay
 const SHOW_PAYBACK = false;       // "שניים או שלושה תורים..." under the price card
+const SHOW_VOICES = false;        // the podcast quotes ("מה קוסמטיקאיות עצמאיות מספרות")
+const SHOW_PLAIN_PLAN = false;    // the "מערכת תורים רגילה" card beside the price; the Kalmea card stands alone
 
 export default async function LandingPage({ signedIn = false, lang = "he" }) {
   const claims = landingClaims();
@@ -364,7 +366,7 @@ export default async function LandingPage({ signedIn = false, lang = "he" }) {
       </section>
 
       {/* ── VOICES: real words of solo estheticians, with sources (not testimonials) ─────────── */}
-      <section className="proof" aria-label={tr("מה קוסמטיקאיות עצמאיות מספרות")}>
+      {SHOW_VOICES && <section className="proof" aria-label={tr("מה קוסמטיקאיות עצמאיות מספרות")}>
         <div className="in"><span className="eb">{tr("בקול שלהן")}</span><h2>{tr("מה קוסמטיקאיות עצמאיות מספרות")}</h2></div>
         <div className="mq-wrap">
           <div className="mq">
@@ -377,7 +379,7 @@ export default async function LandingPage({ signedIn = false, lang = "he" }) {
           </div>
         </div>
         <p className="lab">{tr("ציטוטים אמיתיים ממקורות פומביים, מתורגמים מאנגלית. הן לא לקוחות של Kalmea.")}</p>
-      </section>
+      </section>}
 
       {/* ── WHO IS BEHIND KALMEA ───────────────────────────────────────── */}
       <section className="founder">
@@ -410,14 +412,14 @@ export default async function LandingPage({ signedIn = false, lang = "he" }) {
             <CostTable rows={he ? COST_ROWS : COST_ROWS.map((r) => ({ ...r, label: tr(r.label) }))} totalLow={TOTAL_LOW} totalHigh={TOTAL_HIGH} closingLine={tr("Kalmea מרכזת את הכלים האלה במקום אחד.")} to={tr("עד")} totalLabel={tr("סך הכל, לפני קלמיה")} />
             <p className="note">{tr("הסכומים הם הערכה לפי מחירי שוק.")}</p>
           </div>
-          <div className="plans">
-            <div className="pl">
+          <div className="plans" style={SHOW_PLAIN_PLAN ? undefined : { gridTemplateColumns: "1fr", maxWidth: 560, marginInline: "auto" }}>
+            {SHOW_PLAIN_PLAN && <div className="pl">
               <div className="nm">{tr("מערכת תורים רגילה")}</div>
               <div className="pr">100-170 <small>{tr("₪ לחודש + מע״מ")}</small></div>
               <div className="sb">{tr("יומן ותזכורות. השאר בתשלום נפרד.")}</div>
               <ul><li>{tr("יומן תורים")}</li><li>{tr("תזכורות")}</li></ul>
               <p className="note" style={{ marginTop: "auto" }}>{tr("הטווח לפי מחירונים פומביים של מערכות תורים בישראל, נובמבר 2026.")}</p>
-            </div>
+            </div>}
             <div className="pl hot">
               {/* Owner's decision 2026-11-16: the launch price only, no struck "regular" price beside it and no end date. */}
               <div className="nm">Kalmea<p className="bd2">{tr("מחיר השקה")}</p></div>
