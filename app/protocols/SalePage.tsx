@@ -22,6 +22,7 @@ import p61he from '@/data/protocol-book/he/06-01-lactic-first-peel.json';
 import p61ar from '@/data/protocol-book/ar/06-01-lactic-first-peel.json';
 import p61en from '@/data/protocol-book/en/06-01-lactic-first-peel.json';
 import BOOK_INDEX from '@/lib/protocolBook/index.json';
+import { questionPath } from '@/lib/bookQuestions';
 
 // The real protocol 6.1 (first lactic peel), one of the five free samples (lib/protocolBook.ts SAMPLE_IDS), so showing it here gives nothing paid away. Its [[glossary]] marks are shown as plain words.
 type Preview = { number: string; title: string; subtitle: string; tags: string[]; glance: string[][]; say: string[][]; mistakes: string[][];
@@ -301,6 +302,11 @@ export default function SalePage({ lang }: { lang: Lang }) {
       <p style={{ textAlign: 'center', fontSize: 15, margin: 0 }}>
         {t('bought')} <a href={`${sitePath('/login', lang)}?next=${encodeURIComponent(readPath)}`} style={{ color: ink, fontWeight: 700 }} data-testid="book-sale-login">{t('login')}</a>
       </p>
+      {lang !== 'en' && (
+        <p style={{ textAlign: 'center', fontSize: 15, margin: '10px 0 0' }}>
+          <a href={questionPath(lang)} style={{ color: ink, fontWeight: 700 }} data-testid="book-sale-questions">{t('qLink')}</a>
+        </p>
+      )}
       <MetaPixel lang={lang} />
       {/* Room for the sticky bar, so it never hides the last line. */}
       <div aria-hidden="true" style={{ height: 76 }} />

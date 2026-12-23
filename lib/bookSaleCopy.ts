@@ -88,6 +88,8 @@ export const BOOK_COPY: Dict = {
   fast: { he: 'משלמת, בוחרת סיסמה, ומתחילה לקרוא תוך דקה.', ar: 'بتدفعي، بتختاري كلمة سر، وبتبلشي تقري خلال دقيقة.', en: 'Pay, choose a password, and start reading within a minute.' },
   peek: { he: 'הצצה לספר', ar: 'نظرة على الكتاب', en: 'Look inside' },
   bar1: { he: '512 פרוטוקולים', ar: '512 بروتوكول', en: '512 protocols' },
+  // The public question pages (lib/bookQuestions.ts), he/ar only; the sale page links them only in those languages.
+  qLink: { he: 'שאלות של קוסמטיקאיות, עם תשובה קצרה מהספר', ar: 'أسئلة خبيرات التجميل، مع جواب قصير من الكتاب', en: 'Beauticians\' questions, with a short answer from the book' },
   bar2: { he: 'חיפוש לפי שאלה', ar: 'بحث حسب السؤال', en: 'Search by question' },
   bar3: { he: 'אפליקציה ו-PDF אישי', ar: 'تطبيق وملف PDF شخصي', en: 'App and personal PDF' },
   bar4: { he: 'עברית, ערבית ואנגלית', ar: 'عربي، عبري وإنجليزي', en: 'English, Hebrew and Arabic' },
