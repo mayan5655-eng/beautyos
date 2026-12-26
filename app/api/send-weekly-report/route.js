@@ -19,6 +19,7 @@ import { isAuthorizedCron, cronUnauthorized } from "../../../lib/cronAuth";
 import { markCronRun } from '../../../lib/cronHeartbeat.js';
 import { fanOut } from "../../../lib/cronFanout.js";
 import { readAllRows } from "../../../lib/pagedRead.js";
+import { closedTenantIds } from "../../../lib/tenantActive.ts";
 import { liveReceipts } from "../../../lib/till";
 import { resolveGoals, goalProgress } from "../../../lib/goals";
 import { buildWeeklyReport } from "../../../lib/weeklyReport";
@@ -137,7 +138,9 @@ export async function POST(request) {
     const s = await readAllRows(supabase, "settings", { columns: "tenant_id, business_phone, branding, automations, business_hours, working_days, working_hours_start, working_hours_end", order: "tenant_id" });
     if (s.error) throw new Error(`settings read failed: ${s.error.message}`);
     if (!s.complete) throw new Error(`settings could not be read completely (${s.fetched}/${s.total})`);
+    const closed = await closedTenantIds(supabase, (s.data || []).map((r) => r.tenant_id));
     const wanted = (s.data || []).filter((r) => {
+      if (closed.has(String(r.tenant_id))) return false;
       const a = r.automations && typeof r.automations === "object" ? r.automations : {};
       return a.weekly_report === true && a.paused !== true;
     });

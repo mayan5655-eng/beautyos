@@ -52,3 +52,28 @@ export async function tenantPublicClosed(admin: Reader, tenantId: string, now: D
     return false;
   }
 }
+
+/**
+ * The scheduled runs that message her clients or her (reminders, greetings, win-back, evening and weekly summaries) skip a business
+ * whose plan is closed, like the manual send already does (2026-12-26 audit: they kept going indefinitely after a trial ended).
+ * One read for many businesses. `grace`: the client's day-before reminder keeps the public page's few grace days after a trial ends, so
+ * visits booked before the end are still reminded while she decides. Fails open: an unreadable row is "not blocked".
+ */
+export async function closedTenantIds(admin: Reader, tenantIds: string[], opts: { grace?: boolean; now?: Date } = {}): Promise<Set<string>> {
+  const out = new Set<string>();
+  const ids = [...new Set(tenantIds.filter((t) => t && !isDemoTenantId(t)))];
+  if (!ids.length) return out;
+  const now = opts.now || new Date();
+  try {
+    for (let i = 0; i < ids.length; i += 200) {
+      let r = await admin.from('tenants').select('id, plan_status, trial_started_at, trial_ends_at, paid_until').in('id', ids.slice(i, i + 200));
+      if (r.error) r = await admin.from('tenants').select('id, plan_status, trial_started_at, trial_ends_at').in('id', ids.slice(i, i + 200));
+      if (r.error) return out;
+      for (const row of (r.data || []) as Array<{ id: string }>) {
+        const closed = opts.grace ? publicBookingClosedFor(row as never, now) : planState(row as never, now).isBlocked;
+        if (closed) out.add(String(row.id));
+      }
+    }
+  } catch { /* fail open */ }
+  return out;
+}

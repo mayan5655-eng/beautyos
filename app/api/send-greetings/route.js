@@ -15,6 +15,7 @@ import { isAuthorizedCron, cronUnauthorized } from "../../../lib/cronAuth";
 import { markCronRun } from "../../../lib/cronHeartbeat.js";
 import { isDemoTenantId } from "../../../lib/demoTenants.ts";
 import { readAllRows } from "../../../lib/pagedRead.js";
+import { closedTenantIds } from "../../../lib/tenantActive.ts";
 import { anyGreetingOn, normalizeGreetings, sendWindow } from "../../../lib/greetings/greetings.js";
 import { queueGreetingsForTenant } from "../../../lib/greetings/run.js";
 import { holidaysBetween, isYomTov } from "../../../lib/greetings/calendar.ts";
@@ -36,7 +37,10 @@ export async function POST(request) {
 
     const rows = await readAllRows(supabase, "settings", { columns: "id, tenant_id, automations", order: "tenant_id" });
     if (rows.error || !rows.complete) throw new Error(`settings read failed: ${rows.error?.message || "incomplete"}`);
+    // A business whose plan closed sends no greetings (2026-12-26 audit).
+    const closed = await closedTenantIds(supabase, (rows.data || []).map((r) => r.tenant_id));
     const tenants = (rows.data || []).filter((r) => {
+      if (closed.has(String(r.tenant_id))) return false;
       const a = r.automations && typeof r.automations === "object" ? r.automations : {};
       if (onlyTenant && r.tenant_id !== onlyTenant) return false;
       return !isDemoTenantId(r.tenant_id) && a.paused !== true && anyGreetingOn(normalizeGreetings(a.greetings));
