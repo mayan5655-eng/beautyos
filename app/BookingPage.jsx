@@ -1002,9 +1002,60 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
         .bk-btn:disabled { opacity: .5; cursor: default; }
         .gal-item { transition: transform .28s, box-shadow .28s; }
         .gal-item:hover { transform: scale(1.04); box-shadow: 0 12px 26px -14px rgba(70,50,60,0.45); }
+        /* HER SITE (owner, 2026-12-26: "she should feel she has a website"). A top bar on every screen; on a computer the
+           page opens up to a real site width instead of a phone column in the middle of the screen. */
+        .bk-nav { position: fixed; top: 0; inset-inline: 0; z-index: 70; height: 58px; display: flex; align-items: center; gap: 18px;
+          padding: 0 max(16px, calc((100vw - 1120px) / 2)); background: rgba(251,248,241,.86); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
+          border-bottom: 1px solid rgba(31,58,48,.08); }
+        .bk-nav-name { font-weight: 700; font-size: 18px; color: var(--ink, #1F3A30); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 52vw; text-decoration: none; }
+        .bk-nav-links { display: none; gap: 22px; margin-inline-start: 8px; }
+        .bk-nav-links a { color: var(--ink, #1F3A30); text-decoration: none; font-size: 15px; font-weight: 500; opacity: .8; }
+        .bk-nav-links a:hover { opacity: 1; color: var(--pc-text); }
+        .bk-nav-cta { margin-inline-start: auto; height: 40px; padding: 0 20px; border-radius: 999px; display: inline-flex; align-items: center; gap: 6px;
+          background: var(--pc); color: var(--pc-contrast, #fff); font-weight: 600; font-size: 15px; text-decoration: none; white-space: nowrap; }
+        .bk-nav-space { height: 58px; flex-shrink: 0; }
+        [id^="bk-"] { scroll-margin-top: 72px; }
+        .bk-contact-grid { display: grid; gap: 30px; }
+        .bk-map { width: 100%; height: 220px; border: 0; border-radius: var(--r-card, 18px); margin-top: 14px; display: block; }
+        .bk-foot-name { font-weight: 700; font-size: 18px; color: var(--ink, #1F3A30); margin: 0 0 4px; }
+        @media (min-width: 900px) {
+          .bk-nav { height: 68px; }
+          .bk-nav-space { height: 68px; }
+          .bk-nav-links { display: flex; }
+          .bk-nav-name { font-size: 20px; max-width: 320px; }
+          .bk-hero { max-width: none !important; min-height: min(84vh, 760px) !important; }
+          .bk-hero h1 { font-size: clamp(44px, 4.6vw, 68px) !important; }
+          .bk-hero-in { padding: 40px 32px 70px !important; }
+          .bk-sec { max-width: 1120px !important; padding: 0 32px !important; margin-bottom: 72px !important; }
+          .bk-svc-grid { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; gap: 24px !important; }
+          .bk-about { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr) !important; gap: 56px !important; }
+          .bk-about p { font-size: 18px; }
+          .bk-vals { max-width: 760px; margin: 0 auto; }
+          .bk-contact-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px; align-items: start; }
+          .bk-bar { display: none !important; }
+          .bk-gal { grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)) !important; gap: 14px !important; }
+        }
       `}</style>
 
       <Watermark style={{ top: "auto", bottom: 120, insetInlineEnd: "auto", insetInlineStart: -70, width: 240 }} />
+
+      {step === 1 && (
+        <nav className="bk-nav" aria-label={tr("תפריט")}>
+          <a href="#" className="bk-nav-name serif" onClick={(e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); }}>{bizName}</a>
+          <div className="bk-nav-links">
+            {services.length > 0 && <a href="#bk-services">{tr("טיפולים")}</a>}
+            {resultGroups.length > 0 && <a href="#bk-results">{tr("תוצאות")}</a>}
+            <a href="#bk-about">{tr("אודות")}</a>
+            {reviews.length > 0 && <a href="#bk-reviews">{tr("ביקורות")}</a>}
+            <a href="#bk-contact">{tr("צרי קשר")}</a>
+          </div>
+          {canBook ? (
+            <a href="#bk-services" className="bk-nav-cta" data-testid="nav-book">{brand?.ctaLabel || tr("קביעת תור")}</a>
+          ) : wa ? (
+            <a href={waHref} target="_blank" rel="noreferrer" className="bk-nav-cta" data-testid="nav-book"><Icon name="whatsapp" size={15} /> {tr("קביעת תור")}</a>
+          ) : null}
+        </nav>
+      )}
 
       {/* ============ STEP 1 - THE PUBLIC PAGE ============
           One continuous page, top to bottom: hero, treatments, results, about,
@@ -1013,6 +1064,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
           as finished. */}
       {step === 1 && (
         <div className="bk-stack" style={{ paddingBottom: barShown ? "calc(112px + env(safe-area-inset-bottom, 0px))" : 0 }}>
+          <div className="bk-nav-space" aria-hidden="true" />
           {growReturn && (
             <div role="status" data-testid="grow-return" style={{ width: "100%", maxWidth: 540, boxSizing: "border-box", padding: "14px 18px", background: cream, borderBottom: `1px solid ${hair}`, textAlign: "center", fontSize: "var(--t-md)", color: ink, lineHeight: 1.6 }}>
               {growReturn === "paid" ? tr("✓ הכל הושלם, תודה! 🌸 התור שלך שמור, אין צורך לקבוע אותו שוב.") : tr("התשלום לא הושלם ולא חויב כסף. לשאלות אפשר לפנות לעסק.")}
@@ -1023,11 +1075,11 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
           {/* HERO - the photograph is the page; everything is written ON it.
               Her hero photo, else the shipped default. The veil is light and
               opaque enough that dark type reads on any photo she picks. */}
-          <div style={{ position: "relative", width: "100%", maxWidth: 540, minHeight: "min(80vh, 660px)", overflow: "hidden", display: "flex" }}>
+          <div className="bk-hero" style={{ position: "relative", width: "100%", maxWidth: 540, minHeight: "min(80vh, 660px)", overflow: "hidden", display: "flex" }}>
             <Photo src={brand?.heroImageUrl || defaultImageUrl(defaultHeroKey(brand?.fields))} eager
               style={{ position: "absolute", inset: 0, width: "100%", height: "100%" }} />
             <div aria-hidden="true" style={{ position: "absolute", inset: 0, background: "linear-gradient(180deg, rgba(254,250,247,0.88) 0%, rgba(254,250,247,0.64) 46%, rgba(254,250,247,0.34) 100%)" }} />
-            <div style={{ position: "relative", width: "100%", padding: "26px 22px 34px", display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center" }}>
+            <div className="bk-hero-in" style={{ position: "relative", width: "100%", padding: "26px 22px 34px", display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center" }}>
               {brand?.logoUrl ? (
                 <Logo src={logoSrc(brand.logoUrl, tenantIdProp || tenantId)} alt={bizName} w={300} h={104}
                   style={{ maxHeight: 104, maxWidth: "min(78%, 300px)", width: "auto", height: "auto", objectFit: "contain", display: "block" }} />
@@ -1102,9 +1154,9 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
 
           {/* TREATMENTS - a photo, a name, a line, its own button. */}
           {services.length > 0 && (
-            <div id="bk-services" style={{ ...section, scrollMarginTop: 14 }}>
+            <div id="bk-services" className="bk-sec" style={{ ...section }}>
               <SectionTitle>{tr("הטיפולים שלי")}</SectionTitle>
-              <div style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: 12 }}>
+              <div className="bk-svc-grid" style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: 12 }}>
                 {services.map((sv, i) => {
                   const img = serviceImage(sv, brand?.serviceImages);
                   return (
@@ -1150,7 +1202,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
               record reach this page (get_public_results). Two per row, four per
               group until she asks for more; tapping one opens it full-size. */}
           {resultGroups.length > 0 && (
-            <div id="bk-results" style={{ ...section, marginTop: 34 }}>
+            <div id="bk-results" className="bk-sec" style={{ ...section, marginTop: 34 }}>
               <SectionTitle>{tr("תוצאות")}</SectionTitle>
               <div style={{ display: "flex", flexDirection: "column", gap: 24 }}>
                 {resultGroups.map((g) => {
@@ -1180,9 +1232,9 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
           )}
 
           {/* ABOUT - her portrait on one side, her words on the other. */}
-          <div style={{ ...section, marginTop: 34 }}>
+          <div id="bk-about" className="bk-sec" style={{ ...section, marginTop: 34 }}>
             <SectionTitle>{tr("אודותיי")}</SectionTitle>
-            <div style={{ display: "grid", gridTemplateColumns: "minmax(0, 1.15fr) minmax(0, 1fr)", gap: 16, alignItems: "center" }}>
+            <div className="bk-about" style={{ display: "grid", gridTemplateColumns: "minmax(0, 1.15fr) minmax(0, 1fr)", gap: 16, alignItems: "center" }}>
               <div>
                 {personName && <p className="serif" style={{ ...T_BODY, fontWeight: 700, color: ink, margin: "0 0 8px" }}>{tr("נעים מאוד, אני")} {personName},</p>}
                 <p style={{ fontSize: "var(--t-md)", color: ink, lineHeight: 1.85, margin: 0, whiteSpace: "pre-line" }}>{aboutText}</p>
@@ -1193,8 +1245,8 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
           </div>
 
           {/* WHAT SHE STANDS FOR - four short lines, four icons. */}
-          <div style={{ ...section, marginTop: 34 }}>
-            <div style={{ display: "grid", gridTemplateColumns: "repeat(4, minmax(0, 1fr))", gap: 8 }}>
+          <div className="bk-sec" style={{ ...section, marginTop: 34 }}>
+            <div className="bk-vals" style={{ display: "grid", gridTemplateColumns: "repeat(4, minmax(0, 1fr))", gap: 8 }}>
               {valueProps.map((v, i) => (
                 <div key={i} style={{ textAlign: "center" }}>
                   <div style={{ width: 58, height: 58, borderRadius: "50%", border: "1px solid " + HAIR, background: "var(--brand-surface, #FDFBF9)", margin: "0 auto 8px", display: "flex", alignItems: "center", justifyContent: "center", color: pcText }}>
@@ -1210,7 +1262,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
               default any cosmetician could stand behind until she writes her
               own; an explicitly cleared list renders nothing. */}
           {howIWork.length > 0 && (
-            <div style={{ ...section }}>
+            <div className="bk-sec" style={{ ...section }}>
               <div style={cardBox}>
                 {eyebrow(tr("איך זה עובד אצלי"))}
                 <div>
@@ -1229,7 +1281,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
               Full-bleed of the column, no card, so they read as place rather
               than portfolio. */}
           {clinicPhotos.length > 0 && (
-            <div style={{ ...section }}>
+            <div className="bk-sec" style={{ ...section }}>
               <div style={{ display: "grid", gridTemplateColumns: clinicPhotos.length === 1 ? "1fr" : `repeat(${clinicPhotos.length}, 1fr)`, gap: 8 }}>
                 {clinicPhotos.map((p, i) => (
                   <div key={i} style={{ aspectRatio: clinicPhotos.length === 1 ? "16 / 9" : "3 / 4", borderRadius:"var(--r-md)", overflow: "hidden", border: `1px solid ${hair}` }}>
@@ -1242,10 +1294,10 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
 
           {/* GALLERY */}
           {gallery.length > 0 && (
-            <div style={{ ...section }}>
+            <div id="bk-gallery" className="bk-sec" style={{ ...section }}>
               <div style={cardBox}>
                 {eyebrow(tr("גלריה"))}
-                <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(90px, 1fr))", gap: 8 }}>
+                <div className="bk-gal" style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(90px, 1fr))", gap: 8 }}>
                   {gallery.map((g, i) => (
                     <a key={i} href={g} target="_blank" rel="noreferrer" className="gal-item" aria-label={tr("תמונה {0} מתוך {1} בגלריה", [i + 1, gallery.length])} style={{ display: "block", aspectRatio: "1 / 1", borderRadius:"var(--r-md)", overflow: "hidden", border: `1px solid ${hair}` }}>
                       <Photo src={g} sizes="(max-width: 540px) 25vw, 135px" style={{ width: "100%", height: "100%" }} />
@@ -1258,7 +1310,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
 
           {/* REVIEWS */}
           {reviews.length > 0 && (
-            <div style={{ ...section }}>
+            <div id="bk-reviews" className="bk-sec" style={{ ...section }}>
               <div style={cardBox}>
                 {eyebrow(tr("ביקורות"))}
                 <div style={{ display: "flex", alignItems: "center", gap: 12, marginBottom: 18 }}>
@@ -1285,63 +1337,63 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
             </div>
           )}
 
-          {/* HOURS */}
-          <div style={{ ...section }}>
-            <div>
-              {eyebrow(tr("שעות פעילות"))}
-              {/* Today's line lives in the header, where she actually looks for
-                  it. The full week is reference material and was costing seven
-                  rows of chrome on every visit, above the prices. */}
-              {!showAllHours && (
-                <button onClick={() => setShowAllHours(true)} className="bk-btn"
-                  style={{ ...T_BODY, background: "none", padding: 0, color: ink, textDecoration: "underline", textDecorationColor: hair, textUnderlineOffset: 5 }}>
-                  {tr("כל השעות")}
-                </button>
-              )}
-              {(showAllHours ? [0, 1, 2, 3, 4, 5, 6] : []).map((d) => {
-                const v = weekHours[d];
-                const today = !!now && d === now.getDay();
-                return (
-                  <div key={d} style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "9px 12px", margin: "0 -12px", borderRadius:"var(--r-sm)", background: today ? "var(--pc-tint)" : "transparent", borderBottom: d < 6 ? `1px solid ${hair}` : "none" }}>
-                    <span style={{ fontSize:"var(--t-md)", color: today ? deep : "var(--ink-2, #6B6275)", fontWeight: today ? 700 : 500 }}>{tr(DAYS_HE[d])}{today ? " · " + tr("היום") : ""}</span>
-                    <span style={{ fontSize:"var(--t-md)", color: v ? (today ? deep : "var(--ink, #1F3A30)") : faint, fontWeight: today ? 700 : 500, letterSpacing: v ? "0.5px" : 0 }}>{v ? `${hh(v.open)}–${hh(v.close)}` : tr("סגור")}</span>
+          {/* CONTACT - hours, where, and how to reach her, as one block (three columns on a computer). */}
+          <div id="bk-contact" className="bk-sec" style={{ ...section }}>
+            <div className="bk-contact-grid">
+              <div>
+                {eyebrow(tr("שעות פעילות"))}
+                {/* The full week is reference material; on a phone it opens on request. */}
+                {!showAllHours && (
+                  <button onClick={() => setShowAllHours(true)} className="bk-btn"
+                    style={{ ...T_BODY, background: "none", padding: 0, color: ink, textDecoration: "underline", textDecorationColor: hair, textUnderlineOffset: 5 }}>
+                    {tr("להצגת השעות בכל ימי השבוע")}
+                  </button>
+                )}
+                {(showAllHours ? [0, 1, 2, 3, 4, 5, 6] : []).map((d) => {
+                  const v = weekHours[d];
+                  const today = !!now && d === now.getDay();
+                  return (
+                    <div key={d} style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "9px 12px", margin: "0 -12px", borderRadius:"var(--r-sm)", background: today ? "var(--pc-tint)" : "transparent", borderBottom: d < 6 ? `1px solid ${hair}` : "none" }}>
+                      <span style={{ fontSize:"var(--t-md)", color: today ? deep : "var(--ink-2, #6B6275)", fontWeight: today ? 700 : 500 }}>{tr(DAYS_HE[d])}{today ? " · " + tr("היום") : ""}</span>
+                      <span style={{ fontSize:"var(--t-md)", color: v ? (today ? deep : "var(--ink, #1F3A30)") : faint, fontWeight: today ? 700 : 500, letterSpacing: v ? "0.5px" : 0 }}>{v ? `${hh(v.open)}–${hh(v.close)}` : tr("סגור")}</span>
+                    </div>
+                  );
+                })}
+              </div>
+
+              {/* LOCATION - only with an address: the address, a map, and Waze / Google straight to it. */}
+              {addr && (
+                <div data-testid="site-location">
+                  {eyebrow(tr("מיקום"))}
+                  <p style={{ fontSize:"var(--t-md)", color: "var(--ink, #1F3A30)", marginBottom: 12, lineHeight: 1.7 }}>{addr}</p>
+                  <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
+                    <a href={`https://waze.com/ul?q=${encodeURIComponent(addr)}&navigate=yes`} target="_blank" rel="noreferrer" style={{ display: "inline-flex", alignItems: "center", gap: 7, background: "var(--pc-tint)", color: deep, textDecoration: "none", padding: "10px 18px", borderRadius:"var(--r-full)", fontSize:"var(--t-md)", fontWeight: 600, border: "1px solid var(--pc-soft)" }}>{tr("ניווט ב-Waze")}</a>
+                    {mapsHref && <a href={mapsHref} target="_blank" rel="noreferrer" style={{ display: "inline-flex", alignItems: "center", gap: 7, background: "var(--pc-tint)", color: deep, textDecoration: "none", padding: "10px 18px", borderRadius:"var(--r-full)", fontSize:"var(--t-md)", fontWeight: 600, letterSpacing: "0.4px", border: "1px solid var(--pc-soft)" }}>{tr("ניווט במפות Google")}</a>}
                   </div>
-                );
-              })}
+                  {mounted && <iframe className="bk-map" title={tr("מפה")} loading="lazy" referrerPolicy="no-referrer-when-downgrade" src={`https://maps.google.com/maps?q=${encodeURIComponent(addr)}&z=15&output=embed`} />}
+                </div>
+              )}
+
+              {/* SOCIAL LINKS - "follow" only when there is something to follow; WhatsApp alone is a way to write. */}
+              {(socials.length > 0 || wa) && (
+                <div>
+                  {eyebrow(socials.length > 0 ? tr("עקבי אחריי") : tr("כתבי לנו"))}
+                  <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
+                    {wa && <a href={`https://wa.me/${wa}`} target="_blank" rel="noreferrer" style={socialPill("#0B7A3E")}>{tr("וואטסאפ")}</a>}
+                    {socials.map((s) => (
+                      <a key={s.key} href={s.href} target="_blank" rel="noreferrer" style={socialPill("var(--brand-surface, #FDFBF9)", deep, pc)}>{s.label}</a>
+                    ))}
+                  </div>
+                </div>
+              )}
             </div>
           </div>
-
-          {/* LOCATION */}
-          {addr && (
-            <div style={{ ...section }}>
-              <div>
-                {eyebrow(tr("מיקום"))}
-                <p style={{ fontSize:"var(--t-md)", color: "var(--ink, #1F3A30)", marginBottom: 16, lineHeight: 1.7 }}>{addr}</p>
-                {mapsHref && <a href={mapsHref} target="_blank" rel="noreferrer" style={{ display: "inline-flex", alignItems: "center", gap: 7, background: "var(--pc-tint)", color: deep, textDecoration: "none", padding: "11px 20px", borderRadius:"var(--r-full)", fontSize:"var(--t-md)", fontWeight: 600, letterSpacing: "0.4px", border: "1px solid var(--pc-soft)" }}>{tr("ניווט במפות Google")}</a>}
-              </div>
-            </div>
-          )}
-
-          {/* SOCIAL LINKS */}
-          {(socials.length > 0 || wa) && (
-            <div style={{ ...section }}>
-              <div>
-                {/* "Follow us" only when there is something to follow; WhatsApp alone is a way to write. */}{eyebrow(socials.length > 0 ? tr("עקבי אחריי") : tr("כתבי לנו"))}
-                <div style={{ display: "flex", gap: 10, flexWrap: "wrap", justifyContent: "center" }}>
-                {wa && <a href={`https://wa.me/${wa}`} target="_blank" rel="noreferrer" style={socialPill("#0B7A3E")}>{tr("וואטסאפ")}</a>}
-                  {socials.map((s) => (
-                    <a key={s.key} href={s.href} target="_blank" rel="noreferrer" style={socialPill("var(--brand-surface, #FDFBF9)", deep, pc)}>{s.label}</a>
-                  ))}
-                </div>
-              </div>
-            </div>
-          )}
 
           {/* ANNOUNCEMENTS (her client feed — read-only, hidden when empty).
               Placed right before the booking CTA so her latest offer/update is
               the last thing a client sees before booking. */}
           {recentPosts.length > 0 && (
-            <div style={{ ...section }}>
+            <div className="bk-sec" style={{ ...section }}>
               <div style={cardBox}>
                 {eyebrow(tr("עדכונים"))}
                 <div style={{ display: "flex", flexDirection: "column", gap: 13 }}>
@@ -1391,7 +1443,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
       {/* STICKY BOOKING BAR. WhatsApp when she has a number - the fastest way to
           reach a person; otherwise the online flow. */}
       {step === 1 && barShown && (
-        <div style={{ position: "fixed", insetInline: 0, bottom: 0, zIndex: 60,
+        <div className="bk-bar" style={{ position: "fixed", insetInline: 0, bottom: 0, zIndex: 60,
           padding: "14px 20px calc(14px + env(safe-area-inset-bottom, 0px))",
           background: "linear-gradient(180deg, rgba(254,250,247,0) 0%, var(--brand-cream, #FBF8F1) 38%)" }}>
           {wa ? (
@@ -1751,6 +1803,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
       {/* FOOTER - her address (when she has one), then Kalmea as a small mark. The full 340px banner used to sit here and
           out-shouted her own page; on a business's page the business is the most prominent thing (public-page language). */}
       <div style={{ marginTop: "auto", textAlign: "center", padding: "30px 20px 0", display: "flex", flexDirection: "column", alignItems: "center" }}>
+        {step === 1 && <p className="bk-foot-name serif">{bizName}</p>}
         {addr && step === 1 && (
           <p style={{ fontSize:"var(--t-sm)", color: muted, fontWeight: 500, marginBottom: 8, letterSpacing: "0.3px" }}>{addr}</p>
         )}

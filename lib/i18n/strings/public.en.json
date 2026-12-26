@@ -835,5 +835,11 @@
  "התור שמור עבורך עד שהמקדמה משולמת. אחרי התשלום אפשר יהיה להזיז אותו מכאן.": "Your appointment is held until the deposit is paid. After paying, you will be able to move it from here.",
  "השעה הזו נתפסה ממש עכשיו. אפשר לבחור שעה אחרת?": "This time was just taken. Could you pick another time?",
  "לפני הטיפול יש למלא טופס קצר. אם עוד לא מילאת אותו, {0} תשלח לך קישור אליו.": "Before the treatment there is a short form to fill in. If you have not filled it in yet, {0} will send you a link to it.",
- "אם זה הטיפול הראשון שלך מהסוג הזה, צריך לפני כן בדיקת רגישות קצרה. {0} תתאם איתך מתי לעשות אותה.": "If this is your first treatment of this kind, a short patch test is needed first. {0} will arrange with you when to do it."
+ "אם זה הטיפול הראשון שלך מהסוג הזה, צריך לפני כן בדיקת רגישות קצרה. {0} תתאם איתך מתי לעשות אותה.": "If this is your first treatment of this kind, a short patch test is needed first. {0} will arrange with you when to do it.",
+ "אודות": "About",
+ "טיפולים": "Treatments",
+ "להצגת השעות בכל ימי השבוע": "Show hours for every day of the week",
+ "מפה": "Map",
+ "צרי קשר": "Contact",
+ "תפריט": "Menu"
 }
