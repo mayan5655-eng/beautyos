@@ -1,6 +1,7 @@
+-- applied, verified live 2026-12-26: step 1 is live: anon holds no privilege on public.tenants (information_schema.role_table_grants); the optional step 2 stays a commented-out decision
 -- tenants-anon-read.sql
 --
--- ── STATUS: PENDING - not applied. Run by hand in the Supabase SQL Editor. ──────────────
+-- ── STATUS (historical, superseded by the first line): PENDING - not applied. Run by hand in the Supabase SQL Editor. ──────────────
 --
 -- WHY. Found 2026-10-06 (audit, anon key, counts and column NAMES only - no values read):
 -- public.tenants is readable by an ANONYMOUS caller. `select * from tenants` returned all 38

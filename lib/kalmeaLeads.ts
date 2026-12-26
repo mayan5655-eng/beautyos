@@ -2,7 +2,7 @@
 //
 // Leads for KALMEA ITSELF: a cosmetician who filled the Instant Form on Kalmea's own Facebook/Instagram ads (Page
 // 1311273198744196). Not a business's client and not a row in any business's `leads` table: they are kept in
-// public.kalmea_leads (supabase/migrations/pending/add_kalmea_leads_2026-12-21.sql), and the Facebook webhook hands
+// public.kalmea_leads (supabase/migrations/add_kalmea_leads_2026-12-21.sql), and the Facebook webhook hands
 // them here BEFORE its per-business routing, so they never land in the owner's own clinic lead list (the Page is
 // registered in facebook_pages under her clinic, from when she connected her Pages).
 //
@@ -167,7 +167,7 @@ export function isMissingTable(err: any): boolean {
   return !!err && (err.code === '42P01' || err.code === 'PGRST205' || /relation .* does not exist|Could not find the table/i.test(String(err.message || '')))
 }
 
-export const MISSING_TABLE_LOG = '[kalmea-leads] table kalmea_leads missing - run supabase/migrations/pending/add_kalmea_leads_2026-12-21.sql'
+export const MISSING_TABLE_LOG = '[kalmea-leads] table kalmea_leads missing - run supabase/migrations/add_kalmea_leads_2026-12-21.sql'
 
 /** How many messages (first + reminder) went out since the start of today, Israel time. */
 export async function sentToday(db: Db, now: Date): Promise<number> {

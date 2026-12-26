@@ -4,7 +4,7 @@
 // beautician who is not a Kalmea user yet. She sends her name, her WhatsApp number and her answers; the result type is
 // recomputed HERE (lib/clinicQuiz.ts resultOf), so the row records what the page really showed.
 //
-//   1. A row in public.quiz_leads (service role; RLS deny-all, supabase/migrations/pending/add_quiz_leads_2026-12-21.sql).
+//   1. A row in public.quiz_leads (service role; RLS deny-all, supabase/migrations/add_quiz_leads_2026-12-21.sql).
 //   2. The owner hears about it the same way as a calculator lead (raiseOpsAlert: log, ops_events, WhatsApp to
 //      NEXT_PUBLIC_SUPPORT_WHATSAPP), at most 10 WhatsApp pings an hour and one per phone a day.
 //

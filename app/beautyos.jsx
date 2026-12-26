@@ -4199,7 +4199,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   // never saw one of hers.
   //
   // cancelled_at / cancelled_by are added by
-  // supabase/migrations/pending/appointment-cancel-audit.sql. Until that runs
+  // supabase/migrations/appointment-cancel-audit.sql. Until that runs
   // the columns do not exist, so a write naming them fails - and refusing to
   // cancel because an audit column is missing would be the worse failure. So
   // the write is retried without them, and the cancel still happens.
@@ -4290,7 +4290,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
     });
   };
 
-  // Real start/finish: see supabase/migrations/pending/
+  // Real start/finish: see supabase/migrations/
   // appointment-actual-duration.sql. Two separate writes rather than one
   // "log the duration afterward" field, because a treatment that is open
   // right now (started, not yet finished) is itself worth knowing, and
@@ -8282,7 +8282,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   // answer, written only when GreenAPI's own outgoingMessageStatus webhook
   // confirms it (app/api/whatsapp-webhook/route.js) - null means exactly
   // "handed off, nothing has confirmed it arrived yet", not "delivered".
-  // See supabase/migrations/pending/whatsapp-delivery-status.sql.
+  // See supabase/migrations/whatsapp-delivery-status.sql.
   const waDeliveryLabel = waStatusLabel;
 
 

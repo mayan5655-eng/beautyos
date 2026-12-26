@@ -1,4 +1,5 @@
--- STATUS: NOT YET APPLIED. Hand this to Supabase's SQL editor and run it.
+-- applied, verified live 2026-12-26: platform_settings (with singleton check, 1 row), owner_notifications and push_subscriptions exist with their columns, FKs and indexes; RLS on all three; policies platform_settings_no_client_access, owner_notifications_select_own/update_own, push_subscriptions_owner_only exist as written
+-- STATUS (historical, superseded by the first line): NOT YET APPLIED. Hand this to Supabase's SQL editor and run it.
 -- Safe to run more than once (every statement is guarded).
 --
 -- whatsapp-manual-mode.sql

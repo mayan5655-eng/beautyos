@@ -74,6 +74,6 @@ const page = fs.readFileSync('app/[slug]/page.tsx', 'utf8');
 assert.ok(page.includes("fetchPublicPage(publicClient(), slug)"), 'the page loads through get_public_page');
 assert.ok(/page\.kind === 'found'\) return page\.settings/.test(page) && /page\.kind === 'found'\) return page\.services/.test(page), 'settings and services come from that one call');
 assert.ok(page.includes("get_public_tenant_by_slug") && page.includes('fetchPublicSettings(publicClient(), tenantId)'), 'and the three separate reads remain for before the migration');
-assert.ok(fs.existsSync('supabase/migrations/pending/public-page-one-call.sql'), 'the migration is handed over');
+assert.ok(fs.existsSync('supabase/migrations/public-page-one-call.sql'), 'the migration is handed over');
 
 console.log('public page: ok');

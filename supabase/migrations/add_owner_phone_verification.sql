@@ -26,7 +26,7 @@
 -- side by side as two different numbers.
 
 -- ── 1. platform_settings: the switches ─────────────────────────────────────────
--- Same definition as supabase/migrations/pending/whatsapp-manual-mode.sql, so whichever file runs first creates it.
+-- Same definition as supabase/migrations/whatsapp-manual-mode.sql, so whichever file runs first creates it.
 create table if not exists public.platform_settings (
   id boolean primary key default true,
   whatsapp_auto_utility_enabled boolean not null default false,

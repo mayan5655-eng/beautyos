@@ -1,6 +1,7 @@
+-- applied, verified live 2026-12-26: get_public_services(uuid) body identical to this file (md5 of prosrc, CRLF normalised), security definer; execute anon/authenticated, not PUBLIC; service_prices RLS on, the only SELECT policy is service_prices_select_own (authenticated, tenant_id = get_user_tenant_id()); the ALL policy service_prices_tenant_all is still there (this file reports, never drops, an ALL policy)
 -- service-prices-tenant-isolation.sql
 --
--- ── STATUS: PENDING - not applied. Run by hand in the Supabase SQL Editor. ──────────────
+-- ── STATUS (historical, superseded by the first line): PENDING - not applied. Run by hand in the Supabase SQL Editor. ──────────────
 --
 -- WHY. Found 2026-10-06: public.service_prices could be read across tenants. An ANONYMOUS
 -- caller got every business's menu (21 rows, 4 tenants at the time) and, with it, every

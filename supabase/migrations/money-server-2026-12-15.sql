@@ -1,4 +1,5 @@
--- STATUS: NOT YET APPLIED. Hand this to Supabase's SQL editor and run it.
+-- applied, verified live 2026-12-26: cancellation_fee_items_kind_check includes 'deposit_duplicate'; grow_payments.till_adjustments jsonb and tenants.paid_until timestamptz exist with comments; authenticated/anon hold no UPDATE on tenants.paid_until
+-- STATUS (historical, superseded by the first line): NOT YET APPLIED. Hand this to Supabase's SQL editor and run it.
 -- Safe to run more than once (every statement is guarded). Only ADDS: no table, column or row is dropped or deleted.
 --
 -- money-server-2026-12-15.sql (money audit 2026-12-15, branch fix/audit1215-money-server)

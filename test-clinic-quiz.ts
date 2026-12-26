@@ -53,7 +53,7 @@ ok('the page: result never gated, the form is optional and under it, no "how"', 
   const r = fs.readFileSync('app/api/quiz-lead/route.ts', 'utf8');
   assert.ok(/const answers = parseAnswers\(body\.answers, lang\);/.test(r) && /const result = resultOf\(answers\);/.test(r), 'the server recomputes the result');
   assert.ok(!/sendWhatsApp\(phone|to: phone/.test(r), 'nothing is sent to the lead');
-  assert.ok(fs.existsSync('supabase/migrations/pending/add_quiz_leads_2026-12-21.sql'));
+  assert.ok(fs.existsSync('supabase/migrations/add_quiz_leads_2026-12-21.sql'));
 });
 
 ok('reachable: two pages, sitemap, pixel paths, the address reserved', () => {

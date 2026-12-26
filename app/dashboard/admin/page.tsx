@@ -76,7 +76,7 @@ export default async function AdminPage() {
 
   const db = createAdminClient()
 
-  // The rich path: platform_tenant_metrics() (supabase/migrations/pending/
+  // The rich path: platform_tenant_metrics() (supabase/migrations/
   // platform-admin-view.sql), metadata-only by construction - client and
   // appointment COUNTS come out, never a client row. Degrades to the plain
   // tenants select if the function has not been applied yet (the standing

@@ -6,7 +6,7 @@
 //
 // ── What happens ────────────────────────────────────────────────────────────
 //   1. A row in public.calculator_leads (service role; the table is RLS deny-all, see
-//      supabase/migrations/pending/add_calculator_leads_2026-12-15.sql).
+//      supabase/migrations/add_calculator_leads_2026-12-15.sql).
 //   2. The owner hears about it on three channels via raiseOpsAlert (log, ops_events at /dashboard/admin, WhatsApp to
 //      NEXT_PUBLIC_SUPPORT_WHATSAPP), at most 10 WhatsApp pings an hour and one per phone a day; past that, logged only.
 //

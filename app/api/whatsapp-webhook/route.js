@@ -59,7 +59,7 @@ function extractText(messageData) {
 // Records what GreenAPI's outgoingMessageStatus webhook actually says about
 // a message already logged "sent" - the piece that used to be discarded by
 // the typeWebhook filter below, which is exactly why "sent" never meant
-// "arrived" (see supabase/migrations/pending/whatsapp-delivery-status.sql).
+// "arrived" (see supabase/migrations/whatsapp-delivery-status.sql).
 // Looked up by green_api_id (GreenAPI's idMessage), which is globally unique
 // per their own docs - not tenant-scoped, on purpose: this is GreenAPI
 // telling us about ITS OWN message id, so the id is the only key needed.

@@ -26,7 +26,7 @@
 //     settings row with green_api credentials, it accumulates real clients the
 //     moment anyone books through it, and copying from it requires a
 //     service-role read that bypasses RLS. It would also mean joining a second
-//     tenant_members row to edit it — see supabase/migrations/pending/
+//     tenant_members row to edit it — see supabase/migrations/
 //     tenant-resolution-fix.sql, whose stated trigger to run is exactly that.
 //
 //   * NOT a table, yet. There is currently no way to apply DDL to this project

@@ -1,92 +1,29 @@
-# Migration status — read this before running anything here
+# What is still in pending/ — read this before running anything here
 
-> **This table is now a note, not the source of truth.** Run
-> `npm run migrations:status` — it parses every migration for the objects it
-> creates and checks them against the live schema, so the answer comes from
-> the database rather than from whoever last edited a comment.
->
-> Twice in one week a header here was wrong, both times claiming NOT APPLIED
-> while the object was live in production. Neither was caught by reading.
-> Where the script and a header disagree, the script is right.
+> **This note is not the source of truth.** Run `npm run migrations:status`,
+> or query the live database. A STATUS header in a file has been wrong more
+> than once, always claiming NOT APPLIED while the object was live.
 
-**The folder name lies, and that is why this file exists.** "pending" was true
-when the directory was created. Several of these have since been applied, one is
-deliberately parked, and two are rollback artefacts that must never be run as
-part of a normal pass. Nobody should have to open Supabase to find out which is
-which.
+**Swept 2026-12-26 against the live database** (to_regclass,
+information_schema.columns, pg_proc prosrc md5, pg_policies, pg_indexes,
+grants). Every file whose objects were all live in the shape it defines moved
+up to `supabase/migrations/` with a first line `-- applied, verified live
+2026-12-26: <evidence>`. 21 files moved. What is left here is only what is
+NOT fully live, and each one is left on purpose:
 
-Not renamed on purpose: six places in the code reference `migrations/pending/`
-by path (`app/beautyos.jsx`, `app/onboarding/page.tsx`, `app/api/support/route.ts`,
-`lib/tenantTemplate.ts`, and two in `scripts/backfill-green-api-token.mjs`), and
-the files are in four different states — no single directory name can be honest
-about all of them. The table below can.
-
-| File | Status | Depended on by |
+| File | Live state (2026-12-26) | What it does / safety |
 |---|---|---|
-| `ai-usage.sql` | ✅ **APPLIED** (verified 2026-09-01) — and its own `revoke all … from anon` landed: `ai_usage` is absent from the anon grant list as of 2026-09-02 | `lib/ai/usage.ts`, `lib/ai/callCaps.ts`, `lib/skinScanQuota.ts` |
-| `get-public-tenant-by-slug.sql` | ✅ **APPLIED** (verified 2026-09-01) | `app/[slug]/page.jsx` — every cosmetician's public landing page |
-| `encrypt-green-api-token.sql` | ✅ **APPLIED** | `lib/greenApi/credentials.ts` |
-| `drop-green-api-token-plaintext.sql` | ✅ **APPLIED** — `settings.green_api_token` no longer exists; only `green_api_token_encrypted` | as above |
-| `tenant-resolution-fix.sql` | ✅ **APPLIED** — found already live 2026-09-02: `pg_get_functiondef` shows `order by tm.created_at asc, tm.id asc`. Nobody recorded running it. | every RLS policy, indirectly |
-| `tenant-resolution-rollback.sql` | 🔒 **ROLLBACK ARTEFACT — never run in a normal pass. DO NOT DELETE.** | holds the only capture of the live `get_user_tenant_id()` as of 2026-07-30 |
-| `encrypt-green-api-token-rollback.sql` | 🔒 **ROLLBACK ARTEFACT — never run in a normal pass** | — |
-| `appointment-cancel-audit.sql` | ❓ **UNKNOWN** | `app/beautyos.jsx` `softCancelAppointment` — already retries without the columns, so a cancel works either way |
-| `support-messages.sql` | ✅ **APPLIED** (confirmed 2026-09-30 — the admin support inbox is live) | `app/api/support/route.ts` (write), `app/dashboard/admin/support/page.tsx` (read — the inbox), `app/api/invariants/route.js` (the nightly stale-message alert, via `lib/supportInbox.ts`) |
-| `auto-reminders-log-index.sql` | ❓ **UNKNOWN** | performance only; nothing breaks without it |
-| `platform-admin-view.sql` | 🔧 **APPLIED once (confirmed 2026-09-30), REVISED AGAIN the same day** for the demo-tenants feature — excludes `is_demo` tenants. NEEDS RE-RUNNING, and only after `demo-tenants.sql` (adds the column this version reads) | creates `platform_tenant_metrics`; `app/dashboard/admin/page.tsx` calls it, with a fallback to the plain `tenants` select if the function is missing |
-| `demo-tenants.sql` | 🆕 **NOT YET APPLIED** (2026-09-30) — adds `tenants.is_demo`. Must run BEFORE `scripts/provision-demo-tenants.ts` and before re-running `platform-admin-view.sql` | `scripts/provision-demo-tenants.ts`, `app/api/demo/reset/route.ts`, the revised `platform-admin-view.sql` |
-| `whatsapp-delivery-status.sql` | 🆕 **NOT YET APPLIED** (2026-10-01) — adds `whatsapp_messages.delivery_status`/`delivered_at`/`read_at`/`undelivered_at` | `app/api/whatsapp-webhook/route.js` (writes on `outgoingMessageStatus`), `app/beautyos.jsx` (`waDeliveryLabel`, the message log) |
-| `appointment-actual-duration.sql` | 🆕 **NOT YET APPLIED** (2026-10-01) — adds `appointments.actual_start_at`/`actual_end_at` | `app/beautyos.jsx` (start/finish buttons, `lib/durationDrift.ts`) |
-| `revoke-anon-grants.sql` | ✅ **APPLIED** (verified 2026-09-02) — `anon` now holds exactly two privileges in all of `public`, both SELECT: `service_prices` and `tenants`. That is the file’s own VERIFY (b) result. | hardening; step 3 of the sequence in `get-public-tenant-by-slug.sql` |
+| `receipts-created-at-timestamptz.sql` | **Not applied**: `receipts.created_at` and `clients.created_at` are still `timestamp without time zone` | Changes existing data in place: `alter column ... type timestamptz using created_at at time zone 'UTC'` rewrites both tables. Not additive. Optional; `lib/dbTime.js` already reads both shapes. Ask before running. |
+| `revoke-anon-grants.sql` | **Partially, decayed**: applied 2026-09-02, but `billing_recurring_addons` (created later) has every privilege granted to anon again (RLS on, one authenticated-only SELECT policy, so anon still reads nothing). Sequences `advisor_messages_id_seq`, `expenses_id_seq`, `publish_events_id_seq`, `landing_funnel_id_seq` have USAGE for anon. | Revokes privileges, deletes no rows. **Do NOT re-run as written**: its loop re-grants SELECT on `tenants` to anon, which would undo `tenants-anon-read.sql` (applied, now in `migrations/`). Drop `tenants` from `keep_select` first. |
+| `tenant-resolution-rollback.sql` | **Not applied, by design** (live `get_user_tenant_id()` has the `order by`) | 🔒 Rollback artefact. Holds the only capture of the pre-fix function (2026-07-30). Never run in a normal pass. DO NOT DELETE. |
+| `encrypt-green-api-token-rollback.sql` | **Not applied, by design** (`settings.green_api_token_encrypted` exists) | 🔒 Rollback artefact: drops `green_api_token_encrypted`, i.e. destroys every stored WhatsApp token. Never run in a normal pass. |
 
-Related, and **not** in this folder: `add_appointment_no_overlap.sql` (in
-`migrations/`) is ✅ **APPLIED** (verified 2026-09-01). It is the exclusion
-constraint that makes the public booking race safe — `app/api/book-appointment/route.js`
-catches its `23P01` and returns a 409.
+`add_appointment_no_overlap.sql` (in `migrations/`) is the exclusion
+constraint that makes the public booking race safe —
+`app/api/book-appointment/route.js` catches its `23P01` and returns a 409.
 
 ---
 
-## Resolving the four unknowns
-
-Each is one query in the Supabase SQL editor. Update the row above with the
-answer and the date rather than leaving it for the next person to re-derive.
-
-```sql
--- appointment-cancel-audit.sql  → expect two rows
-select column_name from information_schema.columns
- where table_schema = 'public' and table_name = 'appointments'
-   and column_name in ('cancelled_at', 'cancelled_by');
-
--- platform-admin-view.sql  → expect one row
-select p.proname from pg_proc p
-  join pg_namespace n on n.oid = p.pronamespace
- where n.nspname = 'public' and p.proname = 'platform_tenant_metrics';
-
--- auto-reminders-log-index.sql  → expect the index named in the file
-select indexname from pg_indexes
- where schemaname = 'public' and tablename = 'auto_reminders_log';
-
--- support-messages.sql  → expect one non-null
-select to_regclass('public.support_messages');
-```
-
-**Do not read `support_messages` off the anon grant list.** It is tempting,
-because that query returns only `service_prices` and `tenants` and the table is
-not among them. But `support-messages.sql` contains **no REVOKE of its own** —
-only a comment warning that Supabase's default grants would apply to it. So its
-absence from the anon list has two explanations that look identical: the table
-does not exist, or it exists and predates `revoke-anon-grants.sql` (whose loop
-is driven off `pg_class` and therefore strips every relation in `public`,
-including ones no migration names). `ai-usage.sql` is different — it revokes
-explicitly, so its absence does confirm its revoke. Only `to_regclass` settles
-support_messages.
-
-Either way the security posture is fine: had the table been created *after* the
-revoke, the default grants would have re-granted anon and it would appear in
-that list. It doesn't. What is unresolved is whether the table is there at all,
-which is what `app/api/support/route.ts` cares about.
-
----
 
 ## Why `tenant-resolution-fix.sql` was parked, and why it no longer is
 
@@ -142,10 +79,12 @@ out**, by the original decision recorded in the file. That section is the
 every privilege on each *newly created* table in `public`. So the 29 tables that
 existed are fixed; the 30th will arrive with the hole open.
 
-The migration is idempotent and driven off `pg_class`, so the fix is simply to
-run the whole file again after any `create table` in `public`, then re-run
-VERIFY (b) and expect the same two rows. Anything else in that output is a table
-that came back granted.
+The migration is idempotent and driven off `pg_class`, so the fix is to run it
+again after any `create table` in `public`, then re-run VERIFY (b). **But since
+`tenants-anon-read.sql` went live, anon must hold nothing on `tenants`**: remove
+`'tenants'` from `keep_select` before re-running, or the loop re-grants it and
+reopens the tenant directory to the public. Expect one row (`service_prices`)
+after that. Found decayed 2026-12-26 on `billing_recurring_addons`.
 
 ---
 

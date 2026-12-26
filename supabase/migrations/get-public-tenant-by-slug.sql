@@ -1,4 +1,5 @@
--- STATUS: APPLIED (verified 2026-09-01).
+-- applied, verified live 2026-12-26: get_public_tenant_by_slug(text) body identical to this file (md5 of prosrc, CRLF normalised), security definer, stable, search_path=public, pg_temp; execute held by anon/authenticated, not PUBLIC
+-- STATUS (historical, superseded by the first line): APPLIED (verified 2026-09-01).
 -- The folder name is not a status. See README.md in this directory.
 
 -- get-public-tenant-by-slug.sql

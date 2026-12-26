@@ -210,7 +210,7 @@ await ok('the hourly job: cron auth, heartbeat, in vercel.json', () => {
   assert.ok(/isAuthorizedCron\(request\)/.test(r) && /markCronRun\('kalmea-leads'\)/.test(r));
   const v = JSON.parse(fs.readFileSync('vercel.json', 'utf8'));
   assert.ok(v.crons.some((c: any) => c.path === '/api/kalmea-leads/run' && c.schedule === '17 * * * *'));
-  assert.ok(fs.existsSync('supabase/migrations/pending/add_kalmea_leads_2026-12-21.sql'));
+  assert.ok(fs.existsSync('supabase/migrations/add_kalmea_leads_2026-12-21.sql'));
 });
 
 await ok('a Meta delivery that fails the signature is recorded for the admin panel (hourly, Meta user agent only)', async () => {

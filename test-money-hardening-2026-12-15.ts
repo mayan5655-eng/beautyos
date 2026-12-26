@@ -263,7 +263,7 @@ await ok('admin activate writes a paid-through date (months 1..12), founder clea
   assert.ok(/action === 'founder'[\s\S]{0,400}paidUntil = null/.test(r));
   assert.ok(rd('lib/billing/repo.ts').includes("update({ plan_status: status, paid_until: null })"));
   assert.ok(rd('app/dashboard/admin/AdminClient.tsx').includes('admin-paid-until'));
-  const sql = rd('supabase/migrations/pending/money-server-2026-12-15.sql');
+  const sql = rd('supabase/migrations/money-server-2026-12-15.sql');
   assert.ok(sql.includes('add column if not exists paid_until timestamptz') && sql.includes('add column if not exists till_adjustments jsonb') && sql.includes("'deposit_duplicate'"));
   assert.ok(!/\bdrop table\b|\bdelete from\b/i.test(sql), 'the SQL only adds');
 });

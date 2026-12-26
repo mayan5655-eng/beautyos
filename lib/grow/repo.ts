@@ -24,7 +24,7 @@ export function supabaseGrowRepo(db: SupabaseClient): GrowRepo {
       //                       receipt gets no 🎁 mark and the till's onPaid remains its only record.
       //   origin              add_grow_payment_origin_2026-11-09.sql: which page opened the payment. Without it the panel infers it
       //                       from kind and description (lib/grow/paymentOrigin.ts), so nothing is lost but the exact label.
-      //   till_adjustments    pending/money-server-2026-12-15.sql: client credit and deposit taken off a till link. Without it the
+      //   till_adjustments    migrations/money-server-2026-12-15.sql: client credit and deposit taken off a till link. Without it the
       //                       server cannot consume them when the link is paid, so the till's browser marks them, as before.
       let rest: Record<string, unknown> = row;
       for (let i = 0; i < OPTIONAL_INSERT_COLUMNS.length && error && isMissingColumn(error); i++) {

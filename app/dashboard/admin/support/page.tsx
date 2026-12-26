@@ -9,7 +9,7 @@
 // which repeats the admin check independently.
 //
 // support_messages has no client-bearing column by construction (see
-// supabase/migrations/pending/support-messages.sql's own header) - her own
+// supabase/migrations/support-messages.sql's own header) - her own
 // free-text message is the one field she controls, so it is the one place a
 // client's name could appear at all, and only if she typed it herself.
 
@@ -46,7 +46,7 @@ export default async function AdminSupportPage() {
         <h1 style={{ fontSize:"var(--t-3xl)", fontWeight: 600, marginBottom: 12 }}>פניות תמיכה</h1>
         <p style={{ color: '#8A6A2F', fontSize:"var(--t-md)", lineHeight: 1.6 }}>
           {missingTable
-            ? 'טבלת support_messages עדיין לא נוצרה - יש להריץ את המיגרציה supabase/migrations/pending/support-messages.sql.'
+            ? 'טבלת support_messages עדיין לא נוצרה - יש להריץ את המיגרציה supabase/migrations/support-messages.sql.'
             : `שגיאה בטעינת הפניות: ${error.message}`}
         </p>
       </div>

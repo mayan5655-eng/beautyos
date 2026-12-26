@@ -105,7 +105,7 @@ if (error) {
   line(`\nABORT: could not read settings — ${error.message}`);
   if (/green_api_token_encrypted/.test(error.message)) {
     line('The encrypted column does not exist yet. Run');
-    line('  supabase/migrations/pending/encrypt-green-api-token.sql');
+    line('  supabase/migrations/encrypt-green-api-token.sql');
     line('first (step 1).');
   }
   process.exit(1);
@@ -219,6 +219,6 @@ for (const r of needsBackfill) {
 rule();
 line(`  encrypted and verified: ${written}   failed: ${failed}`);
 line('\nThe plaintext column was NOT touched. That is deliberate: run');
-line('supabase/migrations/pending/drop-green-api-token-plaintext.sql as a');
+line('supabase/migrations/drop-green-api-token-plaintext.sql as a');
 line('separate step, only after --verify passes.');
 process.exit(failed === 0 ? 0 : 1);

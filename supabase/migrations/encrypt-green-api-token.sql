@@ -1,4 +1,5 @@
--- STATUS: APPLIED.
+-- applied, verified live 2026-12-26: settings.green_api_token_encrypted (text) exists with its column comment
+-- STATUS (historical, superseded by the first line): APPLIED.
 -- The folder name is not a status. See README.md in this directory.
 
 -- encrypt-green-api-token.sql

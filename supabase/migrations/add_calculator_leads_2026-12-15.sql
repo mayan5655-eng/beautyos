@@ -1,6 +1,7 @@
+-- applied, verified live 2026-12-26: public.calculator_leads exists with all 14 columns, types, defaults and the 10 check constraints as written; both indexes; RLS on, 0 policies; anon/authenticated hold no privileges
 -- add_calculator_leads_2026-12-15.sql
 --
--- STATUS: NOT YET APPLIED (written 2026-12-15). Run by hand in the Supabase SQL
+-- STATUS (historical, superseded by the first line): NOT YET APPLIED (written 2026-12-15). Run by hand in the Supabase SQL
 -- editor. The header is not proof of anything - check with the verify queries
 -- at the bottom.
 --

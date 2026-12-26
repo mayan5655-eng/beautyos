@@ -1,4 +1,5 @@
--- STATUS: APPLIED (verified 2026-09-01).
+-- applied, verified live 2026-12-26: public.ai_usage exists with all 9 columns and the attribution check; RLS on, 0 policies; no anon/authenticated privileges; idx_ai_usage_tenant_created live; the call_site index is live as idx_ai_usage_call_site (same definition: call_site, created_at desc), so the name below was aligned to it
+-- STATUS (historical, superseded by the first line): APPLIED (verified 2026-09-01).
 -- The folder name is not a status. See README.md in this directory.
 
 -- ai-usage.sql
@@ -83,7 +84,7 @@ create index if not exists idx_ai_usage_tenant_created
   on public.ai_usage (tenant_id, created_at desc);
 
 -- Secondary: "which feature is burning the money", across all tenants.
-create index if not exists idx_ai_usage_call_site_created
+create index if not exists idx_ai_usage_call_site
   on public.ai_usage (call_site, created_at desc);
 
 alter table public.ai_usage enable row level security;

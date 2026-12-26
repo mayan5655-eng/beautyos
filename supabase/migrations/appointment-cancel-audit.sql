@@ -1,4 +1,5 @@
--- STATUS: UNKNOWN - verification query in README.md.
+-- applied, verified live 2026-12-26: appointments.cancelled_at (timestamptz) and cancelled_by (text) exist with their column comments; appointments_cancelled_by_check = (cancelled_by is null or in ('business','client'))
+-- STATUS (historical, superseded by the first line): UNKNOWN - verification query in README.md.
 -- The folder name is not a status. See README.md in this directory.
 
 -- appointment-cancel-audit.sql

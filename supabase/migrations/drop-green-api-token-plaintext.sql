@@ -1,4 +1,5 @@
--- STATUS: APPLIED - settings.green_api_token no longer exists.
+-- applied, verified live 2026-12-26: settings.green_api_token no longer exists; settings.green_api_token_encrypted does
+-- STATUS (historical, superseded by the first line): APPLIED - settings.green_api_token no longer exists.
 -- The folder name is not a status. See README.md in this directory.
 
 -- drop-green-api-token-plaintext.sql

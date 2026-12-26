@@ -1,4 +1,5 @@
--- STATUS: NOT YET APPLIED.
+-- applied, verified live 2026-12-26: whatsapp_messages.appointment_id uuid exists; partial index idx_whatsapp_messages_pending_appt (tenant_id, appointment_id) where status = 'pending_manual' and appointment_id is not null exists
+-- STATUS (historical, superseded by the first line): NOT YET APPLIED.
 -- The folder name is not a status. See README.md in this directory.
 
 -- whatsapp-messages-appointment-id.sql  (audit 2026-12-15, bugs-booking #1)

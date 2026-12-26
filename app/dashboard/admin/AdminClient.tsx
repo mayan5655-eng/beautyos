@@ -29,7 +29,7 @@ export interface AdminTenantRow {
   // Paid through, for a plan activated by hand (2026-12-15). Absent/null: no end date (or the column is not there yet).
   paid_until?: string | null
   // Everything below only exists when platform_tenant_metrics() is live
-  // (supabase/migrations/pending/platform-admin-view.sql). Optional so the
+  // (supabase/migrations/platform-admin-view.sql). Optional so the
   // plain-tenants fallback in page.tsx still satisfies this type without
   // a second interface, and the UI treats an absent field as "unknown", not
   // as zero - a tenant who genuinely has never spent a cent must read the

@@ -1,4 +1,5 @@
--- STATUS: APPLIED. Found already live on 2026-09-02.
+-- applied, verified live 2026-12-26: get_user_tenant_id() body identical to this file (md5 of prosrc, CRLF normalised), with order by tm.created_at asc, tm.id asc; security definer, stable
+-- STATUS (historical, superseded by the first line): APPLIED. Found already live on 2026-09-02.
 -- The folder name is not a status. See README.md in this directory.
 
 -- tenant-resolution-fix.sql

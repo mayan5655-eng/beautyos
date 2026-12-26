@@ -76,7 +76,7 @@ const ui = fs.readFileSync('app/calculator/MoneyCalculator.tsx', 'utf8');
 assert.ok(ui.includes('/api/calculator-lead') && ui.includes('/signup?utm_source='), 'form posts the lead, CTA goes to signup with attribution');
 // Owner 2026-12-17 (conversion campaigns): Kalmea's own pixel runs here too, after consent, with one Lead and no parameters (test-meta-pixel.ts).
 assert.ok(ui.includes('<MetaPixel lang={lang} />') && /if \(res\.ok\) trackLead\(\);/.test(ui), 'Kalmea pixel with consent, Lead only after the server took the lead');
-const sql = fs.readFileSync('supabase/migrations/pending/add_calculator_leads_2026-12-15.sql', 'utf8');
+const sql = fs.readFileSync('supabase/migrations/add_calculator_leads_2026-12-15.sql', 'utf8');
 assert.ok(sql.includes('enable row level security') && sql.includes('revoke all on public.calculator_leads from anon, authenticated'), 'deny-all table');
 
 assert.ok(fs.existsSync('app/calculator/en/page.tsx') && fs.existsSync('app/calculator/ar/page.tsx'), 'a page per language');

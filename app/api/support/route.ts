@@ -10,7 +10,7 @@
 // because the body's opinion of who she is is never read.
 //
 // The insert runs on the service role because support_messages is RLS deny-all
-// with zero policies (see supabase/migrations/pending/support-messages.sql):
+// with zero policies (see supabase/migrations/support-messages.sql):
 // she must be able to add to it through here, and never to read it.
 //
 // ── What is stored ─────────────────────────────────────────────────────────

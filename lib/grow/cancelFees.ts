@@ -69,7 +69,7 @@ export type CardConsentRow = {
  * deposit_duplicate (2026-12-15 audit): a SECOND paid deposit for a booking whose deposit was already paid (two payment pages, both
  * completed). It is refunded automatically, like a deposit_return, but has its own kind so the real deposit's own return (a timely
  * cancel later) is never blocked by it (cancellation_fee_items is unique on appointment_id + kind). Needs the pending SQL
- * supabase/migrations/pending/money-server-2026-12-15.sql to widen the kind check; until it runs the insert is refused and the extra
+ * supabase/migrations/money-server-2026-12-15.sql to widen the kind check; until it runs the insert is refused and the extra
  * payment is flagged for her and the operator instead.
  */
 export type FeeKind = 'late_cancel' | 'no_show' | 'deposit_return' | 'deposit_duplicate';

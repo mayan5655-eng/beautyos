@@ -65,7 +65,7 @@ const publicClient = () =>
 
 /**
  * Everything this page needs, in ONE database call when get_public_page is installed
- * (supabase/migrations/pending/public-page-one-call.sql; lib/publicPage.js has the reasoning and the timings:
+ * (supabase/migrations/public-page-one-call.sql; lib/publicPage.js has the reasoning and the timings:
  * three calls in two serial stages cost 1.5-2.1 s of server time). 'unavailable' means the function is not
  * there yet and the three loaders below use the old reads. Throws on a real failure.
  */

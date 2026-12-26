@@ -1,4 +1,5 @@
--- STATUS: NOT YET APPLIED.
+-- applied, verified live 2026-12-26: whatsapp_messages.delivery_status/delivered_at/read_at/undelivered_at exist; whatsapp_messages_delivery_status_check as written; partial index idx_whatsapp_messages_green_api_id exists
+-- STATUS (historical, superseded by the first line): NOT YET APPLIED.
 -- The folder name is not a status. See README.md in this directory.
 
 -- whatsapp-delivery-status.sql

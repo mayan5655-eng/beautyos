@@ -1,6 +1,7 @@
+-- applied, verified live 2026-12-26: public.kalmea_leads exists with all 22 columns and every check/unique constraint as written; the 4 indexes (reminder_due partial); RLS on, 0 policies; no anon/authenticated privileges
 -- add_kalmea_leads_2026-12-21.sql
 --
--- STATUS: APPLIED to production on 2026-12-20 (at the owner's request, verified: table exists, RLS on, no policy). The header is not proof of
+-- STATUS (historical, superseded by the first line): APPLIED to production on 2026-12-20 (at the owner's request, verified: table exists, RLS on, no policy). The header is not proof of
 -- anything - check with the verify queries at the bottom.
 --
 -- WHAT IT IS. Leads from KALMEA'S OWN Meta ads (the Instant Form on Page 1311273198744196): cosmeticians who asked to

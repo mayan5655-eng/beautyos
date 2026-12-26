@@ -1,4 +1,5 @@
--- STATUS: APPLIED once already (setup_score + ai/whatsapp columns), then
+-- applied, verified live 2026-12-26: platform_tenant_metrics() body identical to this revised file (md5 of prosrc, CRLF normalised), security definer, execute only postgres/service_role; admin_audit_log with all 7 columns, both FKs, both indexes, RLS on, 0 policies
+-- STATUS (historical, superseded by the first line): APPLIED once already (setup_score + ai/whatsapp columns), then
 -- REVISED AGAIN 2026-09-30 for the demo-tenants feature - excludes is_demo
 -- tenants. NEEDS RE-RUNNING, and only after demo-tenants.sql (this version
 -- reads tenants.is_demo, which that migration adds). create-or-replace is

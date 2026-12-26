@@ -1,4 +1,5 @@
--- STATUS: NOT YET APPLIED.
+-- applied, verified live 2026-12-26: appointments.actual_start_at and actual_end_at exist, both timestamptz, nullable
+-- STATUS (historical, superseded by the first line): NOT YET APPLIED.
 -- The folder name is not a status. See README.md in this directory.
 
 -- appointment-actual-duration.sql

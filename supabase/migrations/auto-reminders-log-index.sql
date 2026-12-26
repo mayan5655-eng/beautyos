@@ -1,4 +1,5 @@
--- STATUS: UNKNOWN - verification query in README.md.
+-- applied, verified live 2026-12-26: idx_auto_reminders_lookup on auto_reminders_log (tenant_id, client_id, reminder_type, reference_id) exists
+-- STATUS (historical, superseded by the first line): UNKNOWN - verification query in README.md.
 -- The folder name is not a status. See README.md in this directory.
 
 -- auto-reminders-log-index.sql

@@ -1,4 +1,5 @@
--- STATUS: UNKNOWN - verification query in README.md.
+-- applied, verified live 2026-12-26: public.support_messages exists with all 10 columns and both FKs; RLS on, 0 policies; idx_support_messages_created and idx_support_messages_open exist; anon/authenticated hold no privileges
+-- STATUS (historical, superseded by the first line): UNKNOWN - verification query in README.md.
 -- The folder name is not a status. See README.md in this directory.
 
 -- support-messages.sql

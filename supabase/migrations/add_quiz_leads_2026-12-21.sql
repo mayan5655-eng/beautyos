@@ -1,6 +1,7 @@
+-- applied, verified live 2026-12-26: public.quiz_leads exists with all 11 columns and every check constraint as written; quiz_leads_phone_created index; RLS on, 0 policies; no anon/authenticated privileges
 -- add_quiz_leads_2026-12-21.sql
 --
--- STATUS: APPLIED to production on 2026-12-20 (at the owner's request, verified: table exists, RLS on, no policy). The header is not proof of
+-- STATUS (historical, superseded by the first line): APPLIED to production on 2026-12-20 (at the owner's request, verified: table exists, RLS on, no policy). The header is not proof of
 -- anything - check with the verify queries at the bottom.
 --
 -- WHAT IT IS. "רוצה שאחזור אלייך?" from the public clinic check (kalmea.app/bdika, /bdika/ar): a beautician who finished

@@ -1,6 +1,7 @@
+-- applied, verified live 2026-12-26: get_public_page(text) body identical to this file (md5 of prosrc, CRLF normalised), security definer, stable, search_path=public, pg_temp; execute held by anon/authenticated, not PUBLIC
 -- public-page-one-call.sql
 --
--- ── STATUS: PENDING - not applied. Run by hand in the Supabase SQL Editor. ──────────────
+-- ── STATUS (historical, superseded by the first line): PENDING - not applied. Run by hand in the Supabase SQL Editor. ──────────────
 --
 -- WHY. Her public booking page (/<slug>) is the one place a stranger on a phone waits for us. Found
 -- 2026-10-06, from the function's own timings: every database call from the Vercel function costs about

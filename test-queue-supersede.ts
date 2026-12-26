@@ -167,7 +167,7 @@ await ok('every cancel / move / hold-release path calls it, and new rows carry t
   assert.match(wa, /isMissingColumnError\(res\.error\)/, 'written without it until the SQL runs');
   assert.match(raw('./lib/reminders/dailyReminders.js'), /type: 'reminder', tenantId, cloudParams, appointmentId: appt\.id/);
   assert.match(raw('./lib/bookingNotify.js'), /appointmentId: p\.appointmentId,/);
-  assert.match(raw('./supabase/migrations/pending/whatsapp-messages-appointment-id.sql'), /add column if not exists appointment_id uuid/);
+  assert.match(raw('./supabase/migrations/whatsapp-messages-appointment-id.sql'), /add column if not exists appointment_id uuid/);
 });
 
 await ok('a slot taken by someone else withdraws offers that never left her queue, and tells nobody it went', async () => {

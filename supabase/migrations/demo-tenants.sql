@@ -1,4 +1,5 @@
--- STATUS: NOT YET APPLIED.
+-- applied, verified live 2026-12-26: tenants.is_demo boolean not null default false exists; partial index idx_tenants_is_demo (is_demo) where is_demo exists
+-- STATUS (historical, superseded by the first line): NOT YET APPLIED.
 -- The folder name is not a status. See README.md in this directory.
 
 -- demo-tenants.sql
