@@ -116,7 +116,7 @@ const asObject = (v: unknown): Flags =>
 export function tenantFlags(settings: SettingsLike): Flags {
   const automations = asObject(settings?.automations);
   return {
-    ...asObject(automations.screens),
+    ...screensFlags(automations.screens),
     ...asObject(automations.feature_flags),
     ...asObject(settings?.feature_flags),
   };
@@ -270,4 +270,18 @@ export function campaignTemplatesVisible(
 ): boolean {
   if (!fbOn) return false;
   return String(env ?? '').trim() === '1' || tenantFlags(settings).campaign_templates === true;
+}
+
+/**
+ * automations.screens is written by the tenant herself (the settings save lets her), so it may only HIDE a screen, or turn ON one of the
+ * few switches that are hers to turn on (the switchable tabs, the skin scan, the old texts). Any other true there is ignored: before
+ * 2026-12-26 a hand-made save with screens.facebook_connect / content_plan / voice_booking = true opened features the platform keeps off.
+ */
+const SCREENS_MAY_TURN_ON = new Set<string>(['packages', 'advisor', 'leads', 'protocols', 'community', 'skin_scan', 'legacy_campaign_texts']);
+function screensFlags(v: unknown): Flags {
+  const out: Flags = {};
+  for (const [k, val] of Object.entries(asObject(v))) {
+    if (val === false || SCREENS_MAY_TURN_ON.has(k)) out[k] = val;
+  }
+  return out;
 }

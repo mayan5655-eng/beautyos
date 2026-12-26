@@ -69,4 +69,20 @@ await ok('extending a trial moves the first charge of a trialing subscription', 
   assert.match(src('./app/api/admin/tenants/route.ts'), /billing_subscriptions'\)\.update\(\{ next_charge_at: patch\.trial_ends_at/);
 });
 
+await ok('a tenant-written screens bag cannot switch on a platform feature, only hide or turn on her own switches', async () => {
+  const { tenantFlags } = await import('./lib/featureFlags.ts');
+  const f = tenantFlags({ automations: { screens: { facebook_connect: true, content_plan: true, voice_booking: true, packages: false, skin_scan: true } } });
+  assert.equal(f.facebook_connect, undefined); assert.equal(f.content_plan, undefined); assert.equal(f.voice_booking, undefined);
+  assert.equal(f.packages, false); assert.equal(f.skin_scan, true);
+  assert.equal(tenantFlags({ automations: { feature_flags: { content_plan: true } } }).content_plan, true, 'the platform bag still turns it on');
+});
+
+await ok('owner alerts prefer the SMS-verified phone and never carry a link; push only to the browsers\' push services; phone codes are IP-limited', () => {
+  const n = src('./lib/ownerNotify.js');
+  assert.match(n, /from\("owner_phones"\)/); assert.match(n, /stripLinks\(`\$\{title\}/);
+  assert.match(src('./app/api/push/subscribe/route.js'), /isKnownPushHost\(host\)/);
+  assert.match(src('./app/api/phone/send/route.ts'), /checkIpLimit\(request, 'phone-send'\)/);
+  assert.match(src('./app/api/site-lead/route.ts'), /foreign-manual/);
+});
+
 console.log(`audit 2026-12-26: ${n} ok`);

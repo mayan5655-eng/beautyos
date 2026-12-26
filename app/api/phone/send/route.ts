@@ -12,8 +12,11 @@
 import { NextResponse } from 'next/server';
 import { ipHashOf, phoneStore, sessionInfo } from '@/lib/phoneVerify/route';
 import { sendCode } from '@/lib/phoneVerify/service';
+import { checkIpLimit } from '@/lib/rateLimit';
 
 export async function POST(request: Request) {
+  const limited = checkIpLimit(request, 'phone-send');
+  if (limited) return limited;
   const body = (await request.json().catch(() => ({}))) as { phone?: unknown; purpose?: unknown };
   const purpose = body.purpose === 'verify' ? 'verify' : 'signup';
   const session = purpose === 'verify' ? await sessionInfo() : null;

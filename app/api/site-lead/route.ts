@@ -80,6 +80,12 @@ export async function POST(request: Request) {
     await db.from(TABLE).update({ first_status: 'manual', first_error: 'english-manual' }).eq('id', row.id)
     row = { ...row, first_status: 'manual' }
   }
+  // A number outside Israel is answered by hand, never by the automatic first message or its reminder (2026-12-26 audit: the form is
+  // public, so any number typed in was messaged from Kalmea's leads number).
+  if (row.first_status === 'pending' && !/^9725\d{8}$/.test(phone)) {
+    await db.from(TABLE).update({ first_status: 'manual', first_error: 'foreign-manual' }).eq('id', row.id)
+    row = { ...row, first_status: 'manual' }
+  }
 
   const test = isReservedTestNumber(phone)
   after(async () => {

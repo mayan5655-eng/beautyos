@@ -607,6 +607,15 @@ export const RATE_POLICIES = {
   },
 
   // The homepage's "leave your number and I'll get back to you on WhatsApp" (app/api/site-lead): same shape as the quiz lead.
+  // Sending a phone code (app/api/phone/send): the "number taken" answer came before any limit, so a script could test which numbers
+  // belong to a business owner for free (2026-12-26 audit). A person signing up needs a few tries at most.
+  'phone-send': {
+    perIp: { limit: 8, windowMs: 10 * MINUTE },
+    perTenant: { limit: 8, windowMs: 10 * MINUTE },
+    ipMessage: (m: string) => `נשלחו יותר מדי בקשות קוד מהמכשיר הזה. אפשר לנסות שוב ${m}.`,
+    tenantMessage: (m: string) => `נשלחו יותר מדי בקשות קוד. אפשר לנסות שוב ${m}.`,
+  },
+
   'site-lead': {
     perIp: { limit: 6, windowMs: 10 * MINUTE },
     perTenant: { limit: 6, windowMs: 10 * MINUTE },

@@ -32,7 +32,9 @@ export async function POST(request) {
     // web-push POSTs to this URL, so only a real https push endpoint is kept (2026-10-20 audit: any URL was accepted).
     let host = "";
     try { const u = new URL(String(endpoint)); host = u.protocol === "https:" ? u.hostname : ""; } catch { /* not a URL */ }
-    if (!host || /^(localhost|127\.|10\.|192\.168\.|169\.254\.|\[)/i.test(host)) {
+    // 2026-12-26 audit: a blocklist missed 172.16/12, metadata hosts and DNS names that resolve inside. Only the browsers' own push
+    // services are kept (Chrome/Edge/Android: FCM; Firefox: Mozilla; Safari/iOS: Apple; old Edge: Windows).
+    if (!isKnownPushHost(host)) {
       return Response.json({ success: false, error: "מנוי לא תקין" }, { status: 400 });
     }
 
@@ -65,4 +67,11 @@ export async function DELETE(request) {
   } catch (err) {
     return (console.error("[push/subscribe] failed:", err?.message), Response.json({ success: false, error: "משהו נתקע אצלנו, אפשר לנסות שוב בעוד רגע" }, { status: 500 }));
   }
+}
+
+const PUSH_HOSTS = [/^fcm\.googleapis\.com$/, /^android\.googleapis\.com$/, /^updates\.push\.services\.mozilla\.com$/, /^push\.services\.mozilla\.com$/,
+  /^(?:[a-z0-9-]+\.)*push\.apple\.com$/, /^(?:[a-z0-9-]+\.)*notify\.windows\.com$/];
+function isKnownPushHost(host) {
+  const h = String(host || "").toLowerCase();
+  return !!h && PUSH_HOSTS.some((re) => re.test(h));
 }

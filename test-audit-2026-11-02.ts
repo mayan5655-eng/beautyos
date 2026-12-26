@@ -118,7 +118,7 @@ await ok('reminder copy says they wait for her, unless the central number really
 await ok('a card payment through Grow at the till does the same bookkeeping as "רשמי תשלום": deposit, credit, package', () => {
   const app = src('app/beautyos.jsx');
   assert.match(app, /const applyCashierAdjustments = async \(receiptId, snap\)/);
-  const panel = app.slice(app.indexOf('<GrowChargePanel'), app.indexOf('<GrowChargePanel') + 900);
+  const panel = app.slice(app.indexOf('<GrowChargePanel'), app.indexOf('<GrowChargePanel') + 1100);
   assert.match(panel, /onPaid=\{async\(receiptId,sc\)=>\{await applyCashierAdjustments\(String\(receiptId\),\{serverConsumes:sc\|\|null,depositUsed:growDepositUsed,creditUsed:growCreditUsed/);
   assert.match(panel, /pkg:drawFromPackage&&cashierPackage\?cashierPackage:null/);
   const save = app.slice(app.indexOf('const handleSaveReceipt'), app.indexOf('const handleSaveReceipt') + 9000);
