@@ -13,6 +13,8 @@ import Link from "next/link";
 import BookingPhone from "./BookingPhone";
 import DocLang from "./DocLang";
 import DemoVideo from "./DemoVideo";
+import AvatarPop from "./AvatarPop";
+import { AVATAR_POP } from "@/lib/landingVersion";
 import FunnelTracker from "./FunnelTracker";
 import WaLeadForm from "./WaLeadForm";
 import Testimonials from "./Testimonials";
@@ -115,14 +117,37 @@ export default function LandingV2({ signedIn = false, lang = "he" }) {
       </section>
 
       {/* ── WHO BUILT IT: one line and her video. ─────────────────────────────── */}
-      <section className="founder">
+      {/* ── HER, stepping out of the card (owner, 2026-12-26). Her own HeyGen twin, her voice and words. ── */}
+      {AVATAR_POP && (
+        <section className="meet">
+          <div className="in">
+            <AvatarPop
+              src="/media/landing-avatar.mp4"
+              poster="/media/landing-avatar.jpg"
+              label={tr("מעיין, קוסמטיקאית ומפתחת Kalmea")}
+              soundLabel={tr("להפעיל קול")}
+              cues={[
+                [0.15, 2.7, tr("את יודעת מה הדבר שהכי מעייף")],
+                [2.7, 3.7, tr("בתור קוסמטיקאית?")],
+                [3.7, 5.9, tr("זה לא הטיפולים. זה כל מה שמסביב.")],
+                [6.1, 8.6, tr("אני מעיין, קוסמטיקאית, ומפתחת את Kalmea.")],
+                [8.8, 11.5, tr("אני מזמינה אותך להתנסות בחודש הראשון בחינם,")],
+                [11.7, 13.4, tr("בלי צורך בכרטיס אשראי.")],
+              ]}
+            />
+            <Link href={signupHref} className="pill a big">{tr("התחילי חודש בחינם")}</Link>
+          </div>
+        </section>
+      )}
+
+      {!AVATAR_POP && <section className="founder">
         <div className="in">
           <h2>{tr("נבנתה על ידי קוסמטיקאית, שעובדת איתה כל יום.")}</h2>
           <div className="vid" data-testid="hero-video">
             <DemoVideo mp4="/media/landing-founder.mp4" poster="/media/landing-founder.jpg" label={he ? "מעיין, המייסדת, מסבירה למי Kalmea מתאימה" : tr("מעיין, המייסדת, מסבירה למי Kalmea מתאימה (בעברית)")} width={300} />
           </div>
         </div>
-      </section>
+      </section>}
 
       {/* Real testimonials only; renders nothing while lib/testimonials.ts is empty. */}
       {he && <Testimonials />}

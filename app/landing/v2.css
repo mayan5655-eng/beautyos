@@ -85,6 +85,16 @@
 .lv .fine{font-size:15px;opacity:.75;margin:16px 0 0}
 .lv .demos{margin:22px 0 0;font-size:15px}.lv .demos a{text-decoration:underline;text-underline-offset:3px}
 
+/* meet: her avatar steps out of the pink card; the video is composed on --deep, so the section is --deep too */
+.lv .meet{background:var(--deep);padding:30px 0 70px;text-align:center}
+.lv .meet .in{display:flex;flex-direction:column;align-items:center;gap:26px}
+.lv .avatar{position:relative;margin:0;width:min(440px,100%)}
+.lv .avatar video{display:block;width:100%;height:auto;background:var(--deep);cursor:pointer;
+  -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 6%,#000 96%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 0,#000 6%,#000 96%,transparent 100%)}
+.lv .avatar .cap{position:absolute;inset-inline:6%;bottom:16%;min-height:1.4em;color:#fff;font-weight:700;font-size:clamp(17px,2.2vw,21px);line-height:1.35;
+  text-shadow:0 2px 10px rgba(0,0,0,.65),0 0 2px rgba(0,0,0,.8);pointer-events:none}
+.lv .avatar .snd{position:absolute;bottom:3%;inset-inline-start:50%;transform:translateX(50%);bottom:-6px;border:0;border-radius:999px;padding:8px 14px;background:rgba(255,255,255,.92);
+  color:var(--green);font:inherit;font-size:14px;font-weight:700;cursor:pointer}
 /* founder */
 .lv .founder{padding:80px 0;text-align:center}
 .lv .founder h2{font-size:clamp(26px,3vw,40px);color:var(--green);max-width:22ch;margin:0 auto 30px}
