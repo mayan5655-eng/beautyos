@@ -64,3 +64,6 @@ CONFIRM_LINK_SECRET.local.txt
 
 # marketing videos: large renders stay local, only the source (marketing/video-src) is committed
 marketing/videos/
+
+# e2e failure screenshots (node e2e/run.mjs)
+/e2e/out/
