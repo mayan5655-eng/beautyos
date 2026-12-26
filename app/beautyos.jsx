@@ -2285,8 +2285,9 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   const loadLoyaltyRows = useCallback(async () => {
     try {
       const [rq, aq] = await Promise.all([
-        supabase.from("loyalty_redemptions").select("*").order("created_at", { ascending: true }).limit(5000),
-        supabase.from("loyalty_adjustments").select("*").order("created_at", { ascending: true }).limit(5000),
+        // Paged to the end (the server caps one read at 1,000 rows): a ledger cut short would offer a reward she already gave.
+        readAllRows(supabase, "loyalty_redemptions", { order: ["created_at", "id"] }),
+        readAllRows(supabase, "loyalty_adjustments", { order: ["created_at", "id"] }),
       ]);
       if (isMissingLoyaltyTable(rq.error) || isMissingLoyaltyTable(aq.error)) {
         console.warn("[loyalty] migration missing: add_loyalty_2026-11-05.sql (counting still works from receipts)");
@@ -2294,6 +2295,13 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         return;
       }
       if (rq.error || aq.error) { console.warn("[loyalty] read failed", rq.error || aq.error); setLoyaltyDb({ ready: "error", redemptions: [], adjustments: [] }); return; }
+      // Incomplete (past the ceiling, or rows shifting mid-read) counts as failed: unknown shows nothing, never a wrong number.
+      if (rq.complete === false || aq.complete === false) {
+        console.warn("[loyalty] ledger not fully read", `${rq.fetched}/${rq.total}`, `${aq.fetched}/${aq.total}`);
+        try { Sentry.captureException(new Error("loadLoyaltyRows — incomplete")); } catch {}
+        setLoyaltyDb({ ready: "error", redemptions: [], adjustments: [] });
+        return;
+      }
       setLoyaltyDb({ ready: true, redemptions: rq.data || [], adjustments: aq.data || [] });
     } catch (e) { console.warn("[loyalty] read failed", e); setLoyaltyDb({ ready: "error", redemptions: [], adjustments: [] }); }
   }, []);

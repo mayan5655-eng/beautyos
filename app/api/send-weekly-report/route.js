@@ -17,7 +17,8 @@ import { createClient } from "@supabase/supabase-js";
 import { notifyOwner } from "../../../lib/ownerNotify.js";
 import { isAuthorizedCron, cronUnauthorized } from "../../../lib/cronAuth";
 import { markCronRun } from '../../../lib/cronHeartbeat.js';
-import { fanOut } from "../../../lib/cronFanout.js";
+import { fanOut, describeMissed } from "../../../lib/cronFanout.js";
+import { raiseOpsAlert } from "../../../lib/opsAlert.js";
 import { readAllRows } from "../../../lib/pagedRead.js";
 import { closedTenantIds } from "../../../lib/tenantActive.ts";
 import { liveReceipts } from "../../../lib/till";
@@ -31,7 +32,9 @@ import { langOfSettings } from "../../../lib/i18n/core.ts";
 import { loadDigestInput } from "../../../lib/weeklyDigestLoad";
 import { isYomTov } from "../../../lib/greetings/calendar.ts";
 
-export const maxDuration = 120;
+// 180 s ceiling: stop starting businesses at 90 s, none may run past 30 s, so the run ends by 120 s on its own terms and the
+// alert below still has time (2026-12-26 scale audit: was 120 s with a 60 s budget and no alert).
+export const maxDuration = 180;
 
 const supabase = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL, process.env.SUPABASE_SERVICE_ROLE_KEY);
 
@@ -153,7 +156,16 @@ export async function POST(request) {
       if (!body) return "empty";
       await notifyOwner({ tenantId: r.tenant_id, kind: "weekly_report", title: "השבוע שעבר בקצרה", body, settingsRow: r });
       return "sent";
-    }, { keyOf: (r) => r.tenant_id, concurrency: 4, budgetMs: 60_000, itemTimeoutMs: 30_000, now: () => Date.now() });
+    }, { keyOf: (r) => r.tenant_id, concurrency: 4, budgetMs: 90_000, itemTimeoutMs: 30_000, now: () => Date.now() });
+
+    const missed = describeMissed("סיכום שבועי", summary);
+    if (missed) {
+      console.error(`[weekly-report] INCOMPLETE ${JSON.stringify(summary)}`);
+      // Log + admin panel only: this route never touches WhatsApp (the digest is in-app and push).
+      await raiseOpsAlert({
+        db: supabase, source: "send-weekly-report", severity: "error", message: missed, details: { fanout: summary },
+      });
+    }
 
     return Response.json({ success: summary.complete, sent: outcomes.filter((o) => o.value === "sent").length, fanout: summary }, { status: summary.complete ? 200 : 207 });
   } catch (e) {

@@ -335,7 +335,7 @@ assert.equal(monthStartIso(new Date('2026-12-13T10:00:00Z')), '2026-11-30T21:00:
   assert.match(st, /if \(!on\) return NextResponse\.json\(HIDE\)/, 'bot not on: no card');
   assert.match(st, /s\.replies > 0 \|\| bookings > 0 \? \{ success: true, show: true/, 'nothing yet: no card');
   assert.match(st, /\.eq\('source', 'bot'\)/, 'only bookings the bot link proves');
-  assert.match(st, /appts\.error \? 0/, 'no source column: no bookings tile');
+  assert.match(st, /appts\.error \|\| typeof appts\.count !== 'number' \? 0/, 'no source column: no bookings tile');
   assert.match(app, /\(settings\.bot_active===true\|\|settings\.bot_active==="true"\)&&<BotResultsCard /);
   assert.match(raw('app/BotResultsCard.jsx'), /s\.bookings > 0 && <div/, 'bookings tile only when there is one');
 }

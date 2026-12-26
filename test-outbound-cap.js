@@ -101,7 +101,7 @@ eq(dailyCap({ WHATSAPP_PUBLIC_DAILY_CAP: 'lots' }), DEFAULT_DAILY_CAP, 'junk fal
 
   // The alert row now exists: a second refusal in the window sends no second alert.
   rows.push({ tenant_id: T, status: 'sent', message_type: ALERT_TYPE, created_at: new Date(NOW).toISOString() });
-  const v2 = await enforcePublicCap({ db: makeDb(rows), tenantId: T, type: 'ai_agent_reply', send: s.send, operatorPhone: '0509999999', cap: 3, now: NOW + 1000, log: quiet });
+  const v2 = await enforcePublicCap({ db: makeDb(rows), tenantId: T, type: 'owner_alert', send: s.send, operatorPhone: '0509999999', cap: 3, now: NOW + 1000, log: quiet });
   eq(v2.allowed, false, 'still refused');
   eq(v2.alerted, false, 'not alerted again');
   eq(s.calls.length, 1, 'still one alert');

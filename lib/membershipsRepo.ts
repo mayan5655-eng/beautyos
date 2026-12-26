@@ -7,6 +7,7 @@
 import type { SupabaseClient } from '@supabase/supabase-js';
 import type { LedgerRow } from './grow/tokenCharge.ts';
 import { planState } from './planState.ts';
+import { readAllRows } from './pagedRead.js';
 import type { TenantPlanRow } from './planState.ts';
 import type { Membership, MembershipRepo, Period, Plan, PlanSnapshot, Redemption, StoredToken } from './memberships.ts';
 
@@ -102,12 +103,15 @@ export function supabaseMembershipRepo(db: SupabaseClient): MembershipRepo {
       return data && data[0] ? mem(data[0] as Record<string, unknown>) : null;
     },
     async listDue(today) {
+      // Every due row, paged, oldest due date first (2026-12-26 scale audit: was .limit(1000) with no order, so past 1,000 the
+      // rows left out were arbitrary). Past the read ceiling the oldest go first and the rest wait for tomorrow's run.
       const [a, b] = await Promise.all([
-        db.from('client_memberships').select('*').eq('status', 'active').lte('next_charge_on', today).limit(1000),
-        db.from('client_memberships').select('*').eq('status', 'past_due').lte('next_retry_on', today).limit(1000),
+        readAllRows(db, 'client_memberships', { order: ['next_charge_on', 'id'], filter: (q: any) => q.eq('status', 'active').lte('next_charge_on', today) }),
+        readAllRows(db, 'client_memberships', { order: ['next_retry_on', 'id'], filter: (q: any) => q.eq('status', 'past_due').lte('next_retry_on', today) }),
       ]);
       if (a.error) fail(a.error, 'listDue');
       if (b.error) fail(b.error, 'listDue');
+      if (!a.complete || !b.complete) console.error(`[memberships] due list not read completely (${a.fetched}/${a.total}, ${b.fetched}/${b.total}) - the rest waits for the next run`);
       return [...(a.data || []), ...(b.data || [])].map((r) => mem(r as Record<string, unknown>));
     },
     async listStaleCharging(beforeIso) {

@@ -15,8 +15,9 @@ import { describeMissed } from "../../../lib/cronFanout.js";
 import { sendWhatsApp } from "../../../lib/whatsapp";
 import { raiseOpsAlert } from "../../../lib/opsAlert.js";
 
-// 120 s ceiling: stop starting tenants at 60 s, none may run past 30 s.
-export const maxDuration = 120;
+// 180 s ceiling: stop starting tenants at 90 s (lib/eveningRun.js), none may run past 30 s, so it ends by 120 s and the alert
+// still has time (2026-12-26 scale audit: raised from 120 s / 60 s).
+export const maxDuration = 180;
 
 const supabase = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_URL,

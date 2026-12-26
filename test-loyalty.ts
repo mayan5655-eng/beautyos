@@ -264,7 +264,7 @@ const st = (receipts: any[], o: Record<string, any> = {}) =>
   const loyaltyForSrc = app.slice(app.indexOf('const loyaltyFor = useCallback'), app.indexOf('const cashierLoyalty ='));
   assert.ok(/loyaltyLedgersSettled\(loyaltyDb\.ready\)/.test(loyaltyForSrc), 'loyaltyFor waits for the ledgers to settle');
   const loadSrc = app.slice(app.indexOf('const loadLoyaltyRows = useCallback'), app.indexOf('const loyaltyFor = useCallback'));
-  assert.equal((loadSrc.match(/ready: "error"/g) || []).length, 2, 'a failed read (error or throw) marks the ledgers unknown');
+  assert.equal((loadSrc.match(/ready: "error"/g) || []).length, 3, 'a failed or incomplete read (error, cut short, or throw) marks the ledgers unknown');
   assert.ok(/useEffect\(\(\) => \{\s*if \(rewardIsStale\(loyaltyApplied, cashierClient\?\.id\)\) clearLoyaltyReward\(\);/.test(app), 'a client change clears the applied reward');
   const clearSrc = app.slice(app.indexOf('const clearLoyaltyReward = () =>'), app.indexOf('const applyLoyaltyReward = () =>'));
   assert.ok(clearSrc.includes('setCashierDiscount(0)') && clearSrc.includes('setLoyaltyApplied(null)'), 'clearing reverts the discount and the mark');

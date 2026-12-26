@@ -6,6 +6,8 @@
 import { createClient } from "@/lib/supabase/server";
 import { verifiedUserFromSession } from "@/lib/supabase/sessionGate";
 import LandingPage from "../LandingPage";
+import LandingV2 from "../landing/LandingV2";
+import { LANDING_V2 } from "@/lib/landingVersion";
 import { siteAlternates } from "@/lib/i18n/siteTr";
 
 const TITLE = "Kalmea: إدارة مصلحتك، لخبيرات التجميل والأظافر";
@@ -27,5 +29,5 @@ export const metadata = {
 export default async function ArabicHome() {
   const supabase = await createClient();
   const user = await verifiedUserFromSession(supabase);
-  return <LandingPage signedIn={!!user} lang="ar" />;
+  return LANDING_V2 ? <LandingV2 signedIn={!!user} lang="ar" /> : <LandingPage signedIn={!!user} lang="ar" />;
 }

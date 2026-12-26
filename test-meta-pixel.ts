@@ -73,7 +73,7 @@ ok('only the landing and the signup page mount it; never the layout, the app or 
     }
   };
   walk('app');
-  assert.deepEqual(users.sort(), ['app/LandingPage.jsx', 'app/bdika/ClinicQuiz.tsx', 'app/calculator/MoneyCalculator.tsx', 'app/protocols/SalePage.tsx', 'app/protocols/welcome/WelcomePage.tsx', 'app/signup/SignupForm.tsx'], 'the landing (kalmea.app root), /signup, the money calculator and the book sale + welcome pages');
+  assert.deepEqual(users.sort(), ['app/LandingPage.jsx', 'app/bdika/ClinicQuiz.tsx', 'app/calculator/MoneyCalculator.tsx', 'app/landing/LandingV2.jsx', 'app/protocols/SalePage.tsx', 'app/protocols/welcome/WelcomePage.tsx', 'app/signup/SignupForm.tsx'], 'the landing (kalmea.app root), /signup, the money calculator and the book sale + welcome pages');
   assert.ok(!fs.readFileSync('app/layout.tsx', 'utf8').includes('MetaPixel'), 'not in the root layout (that would cover every booking page)');
   for (const f of ['app/[slug]/page.tsx', 'app/PublicLandingPage.tsx', 'app/BookingPage.jsx', 'app/pay/[token]/page.tsx', 'app/pay/[token]/PayClient.jsx', 'app/beautyos.jsx']) {
     if (fs.existsSync(f)) assert.ok(!/MetaPixel|metaPixel|fbq/.test(fs.readFileSync(f, 'utf8')), `${f} is never tracked`);

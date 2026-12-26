@@ -48,7 +48,7 @@ import { normalizeIsraeliMobile, PHONE_ERROR_HE } from "../../../lib/phone";
 import { readAllRows } from "../../../lib/pagedRead";
 import { closedForHoliday, HOLIDAY_CLOSED_HE } from "../../../lib/holidayClosure";
 import { LEAD_HOURS_HE, LEAD_MINUTES_HE, MAX_AHEAD_HE, OUTSIDE_HOURS_HE, fillHe } from "../../../lib/bookingErrors";
-import { checkIpLimit, checkTenantLimit, checkPhoneLimit, maskPhone } from "../../../lib/rateLimit";
+import { checkIpLimit, checkTenantBudget, recordTenantHit, checkPhoneLimit, maskPhone } from "../../../lib/rateLimit";
 import { raiseOpsAlert } from "../../../lib/opsAlert";
 import { consentFields } from "../../../lib/marketingConsent.js";
 import { suppressionHash } from "../../../lib/clientData";
@@ -102,14 +102,20 @@ export async function POST(request) {
     // far as parsing JSON. This route is unauthenticated and runs on the
     // service-role key, so "how often" is the only lever there is.
     // See lib/rateLimit.ts for the numbers and why they are what they are.
-    const ipLimited = checkIpLimit(request, "book-appointment", logBlock(null));
-    if (ipLimited) return ipLimited;
-    // The same caller over an hour: stops a slow script that stays under the ten-minute cap all day.
-    const ipHourly = checkIpLimit(request, "book-appointment-hourly", logBlock(null));
-    if (ipHourly) return ipHourly;
+    // This first one is the address itself, across every business, and loose: carriers put many unrelated clients behind one address.
+    const ipGlobal = checkIpLimit(request, "book-appointment-ip-global", logBlock(null));
+    if (ipGlobal) return ipGlobal;
 
     const { name: rawName, phone, service, date, hour, startMinute, duration, price, color, tenantId, marketingConsent, acceptedTerms, acceptedPolicy, acceptedCardSave, src: rawSrc, ref: rawRef, staffId: requestedStaff } =
       await request.json();
+
+    // The tight per-address caps are per address AND business (scopeId): two clients behind one carrier address booking at two
+    // different businesses do not share a bucket.
+    const ipLimited = checkIpLimit(request, "book-appointment", logBlock(tenantId || null), tenantId ? String(tenantId) : null);
+    if (ipLimited) return ipLimited;
+    // The same caller over an hour: stops a slow script that stays under the ten-minute cap all day.
+    const ipHourly = checkIpLimit(request, "book-appointment-hourly", logBlock(tenantId || null), tenantId ? String(tenantId) : null);
+    if (ipHourly) return ipHourly;
     // The page trims, but this route is reachable directly: collapse whitespace and cap the length so a megabyte
     // name cannot be stored or pasted into the owner's WhatsApp text.
     const name = String(rawName ?? "").replace(/[\u0000-\u001f\u007f]/g, " ").replace(/\s+/g, " ").trim().slice(0, 80);
@@ -162,8 +168,10 @@ export async function POST(request) {
 
     // The second cap, keyed on the business rather than the caller. This is the
     // one that holds when the requests come from many addresses, and it is what
-    // stops a stranger filling one cosmetician's day.
-    const tenantLimited = checkTenantLimit(activeTenantId, "book-appointment", logBlock(activeTenantId));
+    // stops a stranger filling one cosmetician's day. It counts SUCCESSFUL bookings only: checked here without spending
+    // (checkTenantBudget), spent by recordTenantHit once the appointment is saved, so a client who lost the slot race and
+    // tries another time never uses up the business's allowance during a busy promo.
+    const tenantLimited = checkTenantBudget(activeTenantId, "book-appointment", logBlock(activeTenantId));
     if (tenantLimited) return tenantLimited;
 
     // A business whose trial ended (or that is paused) takes no NEW bookings from strangers: she cannot manage, move or cancel them
@@ -612,6 +620,8 @@ export async function POST(request) {
       console.error("[book-appointment] appointment insert failed:", error.message);
       return Response.json({ success: false, error: "משהו נתקע אצלנו, אפשר לנסות שוב בעוד רגע?" }, { status: 500 });
     }
+    // The booking is saved: only now does it count toward the business's ten-minute cap (checkTenantBudget above).
+    recordTenantHit(activeTenantId, "book-appointment");
 
     // Where this booking came from (lib/bookingSource.ts): the link's ?src= and, for a "bring a friend" link, the referring client.
     // A label only, written AFTER the booking is saved and best-effort: a missing column (add_booking_source.sql not run yet) or any

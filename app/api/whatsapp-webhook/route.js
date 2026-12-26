@@ -336,17 +336,23 @@ export async function POST(request) {
     // central instance the business is the one that actually wrote to this phone recently, from our own outbound log:
     //   exactly one business -> it gets the reply (bot and opt-out), as before;
     //   several businesses   -> an opt-out is honoured for EACH of them (it is her wish, and it only ever removes messages);
-    //                           anything else is not answered, because we cannot tell whose conversation it is.
+    //                           anything else goes to the business that wrote to her LAST, if that was within 48 hours (she is
+    //                           answering it - a confirmation, a reminder); older than that we cannot tell whose conversation
+    //                           it is, and it is not answered.
     let centralTenants = [];
+    let centralLatest = null;
     const centralId = String(process.env.GREENAPI_ID_INSTANCE || "").trim();
     if (!tenantId && idInstance && centralId && String(idInstance) === centralId) {
       try {
         const variants = phoneVariants(senderToPhone(senderChatId));
         if (variants.length) {
           const since = new Date(Date.now() - 60 * 24 * 3600 * 1000).toISOString();
-          const { data: sent } = await supabase.from("whatsapp_messages").select("tenant_id").in("recipient_phone", variants).gte("created_at", since).not("tenant_id", "is", null).limit(200);
+          const { data: sent } = await supabase.from("whatsapp_messages").select("tenant_id, created_at").in("recipient_phone", variants).gte("created_at", since).not("tenant_id", "is", null).order("created_at", { ascending: false }).limit(200);
           centralTenants = [...new Set((sent || []).map((r) => String(r.tenant_id)))];
           if (centralTenants.length === 1) tenantId = centralTenants[0];
+          const newest = (sent || [])[0];
+          const RECENT_MS = 48 * 3600 * 1000;
+          if (newest && Date.now() - new Date(newest.created_at).getTime() <= RECENT_MS) centralLatest = String(newest.tenant_id);
         }
       } catch (e) { console.error("[whatsapp-webhook] central routing failed:", e?.message); }
     }
@@ -355,6 +361,8 @@ export async function POST(request) {
       await sendWhatsApp(senderToPhone(senderChatId), optOutAckText(text), { name: senderName || "לקוחה", type: "marketing_optout_ack", tenantId: centralTenants[0] });
       return Response.json({ ok: true, optOut: true, tenants: centralTenants.length });
     }
+    // Several businesses, not an opt-out: the one that wrote to her most recently, within 48 hours.
+    if (!tenantId && centralTenants.length > 1 && centralLatest) tenantId = centralLatest;
 
     // Unknown instance / no matching tenant: acknowledge the webhook (so it is
     // not retried) but do NOT reply under anyone else's account.

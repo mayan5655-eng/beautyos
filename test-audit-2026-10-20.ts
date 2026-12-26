@@ -33,7 +33,7 @@ assert.equal(findInvoiceNumber({ data: { documentNumber: 'A-9' } }), 'A-9');
 {
   const s = src('./app/api/whatsapp-webhook/route.js');
   assert.match(s, /GREENAPI_ID_INSTANCE/);
-  assert.match(s, /from\("whatsapp_messages"\)\.select\("tenant_id"\)\.in\("recipient_phone", variants\)/);
+  assert.match(s, /from\("whatsapp_messages"\)\.select\("tenant_id, created_at"\)\.in\("recipient_phone", variants\)/);
   assert.match(s, /for \(const t of centralTenants\) await recordOptOut\(t/);
   assert.ok(s.indexOf('centralTenants.length === 1') < s.indexOf('ignored: "unknown tenant"'));
 }

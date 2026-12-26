@@ -53,16 +53,30 @@ const HOUR = 60 * MINUTE;
  */
 export const RATE_POLICIES = {
   'book-appointment': {
-    // 8 in 10 minutes from one device: room to lose the slot race several times
-    // over and still succeed, nowhere near enough to fill a day.
+    // 8 in 10 minutes from one device AT ONE BUSINESS (the key carries the business id, checkIpLimit's scopeId): room to lose the
+    // slot race several times over and still succeed, nowhere near enough to fill a day. Unrelated clients behind one carrier
+    // address (CGNAT) booking at different businesses no longer share this bucket; 'book-appointment-ip-global' is the looser
+    // cap on the address itself.
     perIp: { limit: 8, windowMs: 10 * MINUTE },
-    // A solo cosmetician has roughly 8-10 bookable slots in a day. Twelve public
-    // bookings into one business inside ten minutes is not a busy afternoon.
-    perTenant: { limit: 12, windowMs: 10 * MINUTE },
+    // SUCCESSFUL public bookings into one business in ten minutes (checkTenantBudget before, recordTenantHit after the insert):
+    // a slot-taken retry never spends it, so a promo that sends many clients at once is not refused for their lost races. An
+    // attacker making real bookings is still stopped here. 40 is a very busy promo launch; 12 refused real clients.
+    perTenant: { limit: 40, windowMs: 10 * MINUTE },
     ipMessage: (m: string) =>
       `נשלחו יותר מדי בקשות מהמכשיר הזה. אפשר לנסות שוב ${m}, או להתקשר לעסק ולקבוע טלפונית.`,
     tenantMessage: (m: string) =>
       `יומן ההזמנות של העסק עמוס כרגע בבקשות. אפשר לנסות שוב ${m}, או ליצור קשר עם העסק ישירות.`,
+  },
+
+  // The address itself, across every business (checked before the body is read, so a flood is refused unparsed). Loose on
+  // purpose: Israeli carriers put many unrelated clients behind one address; the tight cap is per address AND business above.
+  'book-appointment-ip-global': {
+    perIp: { limit: 40, windowMs: 10 * MINUTE },
+    perTenant: { limit: 40, windowMs: 10 * MINUTE },
+    ipMessage: (m: string) =>
+      `נשלחו יותר מדי בקשות מהמכשיר הזה. אפשר לנסות שוב ${m}, או להתקשר לעסק ולקבוע טלפונית.`,
+    tenantMessage: (m: string) =>
+      `נשלחו יותר מדי בקשות מהמכשיר הזה. אפשר לנסות שוב ${m}, או להתקשר לעסק ולקבוע טלפונית.`,
   },
 
   // Paying for a visit just booked (app/api/grow/booking-pay): each press opens a Grow page. A client retrying a few times is fine;
@@ -317,16 +331,26 @@ export const RATE_POLICIES = {
   // was added to remove. The cap is here to stop somebody scraping a
   // cosmetician's whole diary in a loop, not to police browsing.
   //
-  // 60 per IP per 10 minutes is roughly a page load every ten seconds, sustained.
-  // 400 per tenant covers every visitor a beta business could plausibly have at
-  // once, several times over.
+  // 60 per IP per BUSINESS per 10 minutes (the key carries the business id) is roughly a page load every ten seconds, sustained.
+  // 2000 per business covers a popular business's promo (a story with a booking link sends hundreds of visitors at once, each
+  // loading the page and changing days a few times); 400 would have turned real clients away exactly then.
   availability: {
     perIp: { limit: 60, windowMs: 10 * MINUTE },
-    perTenant: { limit: 400, windowMs: 10 * MINUTE },
+    perTenant: { limit: 2000, windowMs: 10 * MINUTE },
     ipMessage: (m: string) =>
       `נשלחו יותר מדי בקשות מהמכשיר הזה. אפשר לנסות שוב ${m}.`,
     tenantMessage: (m: string) =>
       `יומן העסק עמוס כרגע בבקשות. אפשר לנסות שוב ${m}.`,
+  },
+
+  // The address itself across every business, before the business is known. Loose: carriers share addresses (CGNAT).
+  'availability-ip-global': {
+    perIp: { limit: 600, windowMs: 10 * MINUTE },
+    perTenant: { limit: 600, windowMs: 10 * MINUTE },
+    ipMessage: (m: string) =>
+      `נשלחו יותר מדי בקשות מהמכשיר הזה. אפשר לנסות שוב ${m}.`,
+    tenantMessage: (m: string) =>
+      `נשלחו יותר מדי בקשות מהמכשיר הזה. אפשר לנסות שוב ${m}.`,
   },
 
   // The review form. GET on page load, POST once - a real client generates two
@@ -776,11 +800,15 @@ function limited(message: string, retryAfterSec: number): Response {
  * Returns a ready-to-return Response when the caller is over the limit, or
  * null when the request may proceed.
  */
-export function checkIpLimit(request: Request, policy: PolicyName, onBlock?: BlockListener): Response | null {
+/**
+ * `scopeId` (optional): a business id. With it the bucket is per address AND business, so unrelated clients behind one carrier
+ * address (CGNAT) booking at different businesses do not share a bucket. Pair it with a looser unscoped policy on the address.
+ */
+export function checkIpLimit(request: Request, policy: PolicyName, onBlock?: BlockListener, scopeId?: string | null): Response | null {
   const p = policyOrNull(policy);
   if (!p) return null;
   const ip = clientIp(request);
-  const verdict = hit(`${policy}:ip:${ip}`, p.perIp);
+  const verdict = hit(scopeId ? `${policy}:ip:${scopeId}:${ip}` : `${policy}:ip:${ip}`, p.perIp);
   if (verdict.ok) return null;
   onBlock?.({ scope: 'ip', policy, key: ip, first: !!verdict.first, retryAfterSec: verdict.retryAfterSec });
   return limited(p.ipMessage(retryPhrase(verdict.retryAfterSec)), verdict.retryAfterSec);
@@ -838,4 +866,41 @@ export function checkTenantLimit(tenantId: string | null | undefined, policy: Po
   if (verdict.ok) return null;
   onBlock?.({ scope: 'tenant', policy, key: tenantId, first: !!verdict.first, retryAfterSec: verdict.retryAfterSec });
   return limited(p.tenantMessage(retryPhrase(verdict.retryAfterSec)), verdict.retryAfterSec);
+}
+
+/** How many hits `key` already has in its live window, without counting one. */
+function peek(key: string, rule: RateRule): { ok: boolean; retryAfterSec: number } {
+  const now = Date.now();
+  const b = buckets.get(key);
+  if (!b || b.resetAt <= now || b.count < rule.limit) return { ok: true, retryAfterSec: 0 };
+  return { ok: false, retryAfterSec: Math.max(1, Math.ceil((b.resetAt - now) / 1000)) };
+}
+
+/**
+ * Per-tenant gate in two halves, for a cap that should count only what SUCCEEDED (public booking): checkTenantBudget refuses
+ * once the business's bucket is full but spends nothing; recordTenantHit spends one after the action really happened. A slot-taken
+ * retry therefore never uses up the business's allowance, while a caller making real bookings still fills it. Two requests racing
+ * past a nearly full bucket can overshoot by the handful in flight; the per-address caps bound that.
+ */
+export function checkTenantBudget(tenantId: string | null | undefined, policy: PolicyName, onBlock?: BlockListener): Response | null {
+  if (!tenantId) return null;
+  const p = policyOrNull(policy);
+  if (!p) return null;
+  const key = `${policy}:tenant:${tenantId}`;
+  const verdict = peek(key, p.perTenant);
+  if (verdict.ok) return null;
+  // One block event per window: the first refusal after the bucket filled (the counter itself is not touched by a refusal).
+  const flagKey = `${key}:blocked`;
+  const flag = buckets.get(flagKey);
+  const first = !flag || flag.resetAt <= Date.now();
+  if (first) buckets.set(flagKey, { count: 1, resetAt: Date.now() + verdict.retryAfterSec * 1000 });
+  onBlock?.({ scope: 'tenant', policy, key: tenantId, first, retryAfterSec: verdict.retryAfterSec });
+  return limited(p.tenantMessage(retryPhrase(verdict.retryAfterSec)), verdict.retryAfterSec);
+}
+
+export function recordTenantHit(tenantId: string | null | undefined, policy: PolicyName): void {
+  if (!tenantId) return;
+  const p = policyOrNull(policy);
+  if (!p) return;
+  hit(`${policy}:tenant:${tenantId}`, p.perTenant);
 }

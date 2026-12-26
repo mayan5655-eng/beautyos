@@ -19,7 +19,10 @@ import { isDemoTenantId } from '@/lib/demoTenants';
 import { israelDay, israelHourToUtc } from '@/lib/content/pack';
 import { isMissingContentTable } from '@/lib/content/db';
 import { contentReminderHe } from '@/lib/content/remind';
+import { fanOut, describeMissed } from '@/lib/cronFanout';
 
+// 60 s ceiling: four businesses at a time, none started after 40 s, none allowed past 15 s (2026-12-26 scale audit: this was
+// a serial loop). A business not reached keeps reminder_sent_at empty, so a manual rerun the same day still reminds her.
 export const maxDuration = 60;
 
 const admin = () =>
@@ -68,11 +71,11 @@ async function run() {
   }
 
   let sent = 0, skipped = 0;
-  for (const [tenantId, items] of byTenant) {
+  const { summary } = await fanOut([...byTenant], async ([tenantId, items]: [string, Row[]]) => {
     try {
-      if (await tenantIsBlocked(db, tenantId)) { skipped++; continue; }
+      if (await tenantIsBlocked(db, tenantId)) { skipped++; return; }
       const prefs = await db.from('content_preferences').select('reminders').eq('tenant_id', tenantId).maybeSingle();
-      if (!prefs.error && prefs.data && prefs.data.reminders === false) { skipped++; continue; }
+      if (!prefs.error && prefs.data && prefs.data.reminders === false) { skipped++; return; }
       const settingsRow = (await db.from('settings').select('business_phone, automations').eq('tenant_id', tenantId).maybeSingle()).data;
       const msg = contentReminderHe(items.map((i) => ({ topic: i.topic, plannedFor: new Date(i.planned_for) })));
       await notifyOwner({ tenantId, kind: 'content_today', title: msg.title, body: msg.body, settingsRow });
@@ -80,7 +83,10 @@ async function run() {
       sent++;
     } catch (e) {
       console.error('[content/remind] one business failed:', e instanceof Error ? e.message : 'unknown');
+      throw e;
     }
-  }
-  return NextResponse.json({ day: today, businesses: byTenant.size, sent, skipped });
+  }, { keyOf: ([tenantId]: [string, Row[]]) => tenantId, concurrency: 4, budgetMs: 40_000, itemTimeoutMs: 15_000 });
+  const missed = describeMissed('תזכורות פרסום תוכן', summary);
+  if (missed) console.error(`[content/remind] INCOMPLETE ${missed.split('\n').join(' | ')}`);
+  return NextResponse.json({ day: today, businesses: byTenant.size, sent, skipped, fanout: summary });
 }

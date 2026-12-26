@@ -57,6 +57,7 @@ import { checkIpLimit, checkTenantLimit } from '@/lib/rateLimit';
 import { resolveLunch, lunchBusy } from '@/lib/lunchBreak';
 import { bufferLookup, businessBufferDefault } from '@/lib/serviceBuffer';
 import { isMissingColumnError, missingColumnName } from '@/lib/pgError';
+import { readAllRows } from '@/lib/pagedRead';
 import { publicBusyRanges } from '@/lib/busyIntervals';
 import { teamCalendarEnabled } from '@/lib/teamFlag';
 import { readTeamSafe } from '@/lib/teamRepo';
@@ -94,8 +95,9 @@ export async function GET(request: Request) {
     // service-role key, so "how often" is the only lever there is. The limits
     // are deliberately loose - see lib/rateLimit.ts for why a tight cap here
     // would recreate the very bug this endpoint fixes.
-    const ipLimited = checkIpLimit(request, 'availability');
-    if (ipLimited) return ipLimited;
+    // The address across every business first (loose: carriers share addresses), then per address AND business below.
+    const ipGlobal = checkIpLimit(request, 'availability-ip-global');
+    if (ipGlobal) return ipGlobal;
 
     const { searchParams } = new URL(request.url);
     const tenantId = searchParams.get('t') || '';
@@ -110,6 +112,11 @@ export async function GET(request: Request) {
       );
     }
 
+    // Per address AND business (scopeId): unrelated clients behind one carrier address looking at different businesses do not
+    // share a bucket.
+    const ipLimited = checkIpLimit(request, 'availability', undefined, tenantId);
+    if (ipLimited) return ipLimited;
+
     const tenantLimited = checkTenantLimit(tenantId, 'availability');
     if (tenantLimited) return tenantLimited;
 
@@ -122,15 +129,23 @@ export async function GET(request: Request) {
       try { const deps = cancelDeps(); if (deps) await releaseExpiredHolds(deps, tenantId, offerFreedHold); } catch { /* the cron releases it, or the booking route does */ }
     }
 
-    const readAppts = (cols: string) => supabase
-      .from('appointments')
-      .select(cols)
-      .eq('tenant_id', tenantId)        // the filter — always, no exceptions
-      .gte('date', isoDate(today))
-      .lte('date', isoDate(horizon))
-      .neq('confirmation_status', 'cancelled')
-      .order('date', { ascending: true })
-      .limit(2000);
+    // Paged to the end (lib/pagedRead): the server caps one read at 1,000 rows, and a busy business's horizon can hold more - a
+    // calendar cut short would offer times that are already booked. Ordered by date then id so pages neither overlap nor skip.
+    // A read that could not be completed is an error, never a shorter calendar.
+    const readAppts = async (cols: string) => {
+      const r = await readAllRows(supabase, 'appointments', {
+        columns: cols,
+        order: ['date', 'id'],
+        filter: (q: any) => q
+          .eq('tenant_id', tenantId)        // the filter — always, no exceptions
+          .gte('date', isoDate(today))
+          .lte('date', isoDate(horizon))
+          .neq('confirmation_status', 'cancelled'),
+      });
+      if (r.error) return { data: null, error: r.error };
+      if (!r.complete) return { data: null, error: { message: `appointments not fully read (${r.fetched}/${r.total})` } };
+      return { data: r.data, error: null };
+    };
     // The team calendar (lib/team.ts): only with the flag on AND two or more active staff. Otherwise this route answers exactly as
     // it always did, and staff_id is not even asked for. A failed staff read is "one practitioner" (readTeamSafe), never an error.
     let team: Staff[] = [];

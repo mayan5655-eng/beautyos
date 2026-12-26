@@ -127,7 +127,7 @@ export const FAQ = [
 
 // Arabic and English only: questions a beautician reading this page in another language asks first. Facts of the app today:
 // the whole system (and her clients' booking page) runs in the language she picks, which she can change in Settings.
-const FAQ_INTL = [
+export const FAQ_INTL = [
   {
     q: "המערכת עצמה תהיה בשפה שלי?",
     a: "כן. אחרי ההרשמה כל המערכת בשפה שבחרת, וגם דף ההזמנות שהלקוחות שלך רואות. אפשר להחליף שפה בכל רגע בהגדרות.",
@@ -135,7 +135,7 @@ const FAQ_INTL = [
 ];
 
 // The first answer, sentence by sentence, for the Arabic and English pages (the Hebrew one above stays one string).
-function firstAnswer(tr) {
+export function firstAnswer(tr) {
   const grace = publicGraceDays();
   return [
     tr("לא. נרשמים עם אימייל וסיסמה, והחודש הראשון חינם. בסוף החודש המערכת נסגרת עד שמצטרפים למנוי, ושום דבר לא נמחק."),

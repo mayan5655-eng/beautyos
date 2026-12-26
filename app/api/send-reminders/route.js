@@ -23,9 +23,9 @@ import { startMinute } from "../../../lib/apptTime";
 import { isPersonal } from "../../../lib/calendarKind";
 import { isMissingColumnError } from "../../../lib/pgError";
 import { isDemoTenantId } from "../../../lib/demoTenants.ts";
-import { runDailyReminders, queuedByTenant } from "../../../lib/reminders/dailyReminders.js";
+import { runDailyReminders, queuedByTenant, FRESH_BOOKING_MS, CATCHUP_DELAY_MS } from "../../../lib/reminders/dailyReminders.js";
 import { notifyOwner } from "../../../lib/ownerNotify.js";
-import { describeMissed } from "../../../lib/cronFanout.js";
+import { describeMissed, fanOut } from "../../../lib/cronFanout.js";
 import { raiseOpsAlert } from "../../../lib/opsAlert.js";
 import { reminderCronSlot, slotMessageHe } from "../../../lib/shabbat.js";
 import { isYomTov } from "../../../lib/greetings/calendar.ts";
@@ -61,12 +61,18 @@ export async function POST(request) {
   // Guard: only Vercel Cron (or a caller holding CRON_SECRET) may trigger this
   // all-tenant WhatsApp blast.
   if (!isAuthorizedCron(request)) return cronUnauthorized();
+  const startedAt = Date.now();
   await markCronRun('send-reminders');
 
   try {
     const tomorrow = getTomorrowDate();
     const onlyParam = new URL(request.url).searchParams.get("only");
     const only = onlyParam ? onlyParam.split(",").map((s) => s.trim()).filter(Boolean) : null;
+    // The catch-up entry (vercel.json "40 10,14,17,18 * * *", 2026-12-26 scale audit) picks up the businesses the run at :00 did
+    // not reach (it stops starting new ones at 200 s). Every :00 entry fires on the hour, so a scheduled call past :30 is the
+    // catch-up. reminder_claims (one row per appointment and day, taken before the send) makes everything already sent a
+    // no-op; requireClaim stops a send that cannot take a claim, and the fresh-booking window is measured from the first run.
+    const catchup = !only && new Date().getUTCMinutes() >= 30;
 
     // Shabbat: Saturday's run is held and goes out at 20:00 (lib/shabbat.js). "Tomorrow" is still Sunday then.
     // Yom tov and the eves too, since 2026-11-02 (lib/shabbat.js reminderCronSlot): early on Friday / an eve, held on a rest day.
@@ -101,6 +107,7 @@ export async function POST(request) {
       baseUrl: APP_URL,
       deps: { startMinute, isPersonal, confirmLinks, isDemoTenantId, isMissingColumnError, autoHandles: autoReady ? (_t, s) => tenantOptedIn(s) : null },
       only,
+      ...(catchup ? { freshBookingMs: FRESH_BOOKING_MS + CATCHUP_DELAY_MS, requireClaim: true } : {}),
     });
 
     if (run.empty) {
@@ -108,26 +115,28 @@ export async function POST(request) {
     }
 
     // Each business with reminders waiting for her: one notice (and push), so she sends them today instead of finding them tomorrow.
-    for (const [tenantId, n] of queuedByTenant(run.results)) {
-      try {
-        await notifyOwner({
-          tenantId, kind: "reminders_ready",
-          title: n === 1 ? "תזכורת אחת למחר מחכה לך" : `${n} תזכורות למחר מחכות לך`,
-          body: "הן מוכנות ב'הודעות מוכנות לשליחה'. לחיצה אחת לכל אחת, מהוואטסאפ שלך.",
-        });
-      } catch (e) { console.warn("[send-reminders] owner notice failed:", e?.message); }
-    }
+    // Ten at a time, inside what is left of the 300 s (2026-12-26 scale audit: this was serial and unbounded after a run that can
+    // itself take 260 s). Whoever is not reached is named in the alert below.
+    const notices = await fanOut([...queuedByTenant(run.results)], async ([tenantId, n]) => {
+      await notifyOwner({
+        tenantId, kind: "reminders_ready",
+        title: n === 1 ? "תזכורת אחת למחר מחכה לך" : `${n} תזכורות למחר מחכות לך`,
+        body: "הן מוכנות ב'הודעות מוכנות לשליחה'. לחיצה אחת לכל אחת, מהוואטסאפ שלך.",
+      });
+    }, { keyOf: ([tenantId]) => tenantId, concurrency: 10, budgetMs: Math.max(5_000, 270_000 - (Date.now() - startedAt)), itemTimeoutMs: 10_000 });
+    if (!notices.summary.complete) console.warn(`[send-reminders] owner notices incomplete ${JSON.stringify(notices.summary)}`);
+    const noticesMissed = describeMissed("הודעות לבעלות העסק על תזכורות שממתינות", notices.summary);
 
     // Anything the run did not finish is said out loud, never left to be
     // noticed by a client who was not reminded.
-    const missed = describeMissed(`תזכורות ל-${tomorrow}`, run.fanout);
-    if (missed) {
+    const runMissed = describeMissed(`תזכורות ל-${tomorrow}`, run.fanout);
+    if (runMissed || noticesMissed) {
       console.error(`[send-reminders] INCOMPLETE ${JSON.stringify(run.fanout)}`);
       await raiseOpsAlert({
         db: supabase, send: sendWhatsApp, to: String(process.env.NEXT_PUBLIC_SUPPORT_WHATSAPP || "").trim(),
         source: "send-reminders", severity: "error",
-        message: `${missed}\n\nלהרצה חוזרת רק לאלה: /api/send-reminders?only=<מזהה מלא>`,
-        details: { date: tomorrow, fanout: run.fanout },
+        message: [runMissed ? `${runMissed}\n\nלהרצה חוזרת רק לאלה: /api/send-reminders?only=<מזהה מלא>` : "", noticesMissed].filter(Boolean).join("\n\n"),
+        details: { date: tomorrow, fanout: run.fanout, notices: notices.summary },
       });
     }
 

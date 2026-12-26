@@ -65,15 +65,18 @@ export async function POST(request) {
     }
 
     // Paged (lib/pagedRead.js): a plain select stops at 1,000 rows, so "last visit" came from a fragment of the history (2026-10-20 audit).
-    const [{ data: clients, error: cErr }, apR, { data: logRows }] = await Promise.all([
+    // The win-back log is paged too, and only for these clients: past 1,000 rows a plain read missed rows and wrote duplicates.
+    const [{ data: clients, error: cErr }, apR, logR] = await Promise.all([
       admin.from("clients").select("id").eq("tenant_id", tenantId).in("id", clientIds),
       readAllRows(admin, "appointments", { columns: "client_id, date, confirmation_status", filter: (q) => q.eq("tenant_id", tenantId).in("client_id", clientIds) }),
-      admin.from("auto_reminders_log").select("client_id, reference_id").eq("tenant_id", tenantId).eq("reminder_type", WINBACK_TYPE),
+      readAllRows(admin, "auto_reminders_log", { columns: "id, client_id, reference_id", filter: (q) => q.eq("tenant_id", tenantId).eq("reminder_type", WINBACK_TYPE).in("client_id", clientIds) }),
     ]);
     const appts = apR.data;
     const aErr = apR.error || (!apR.complete ? { message: "appointments read incomplete" } : null);
-    if (cErr || aErr) {
-      console.error("[clients/lapsed/mark] read failed:", (cErr || aErr).message);
+    const logRows = logR.data;
+    const lErr = logR.error || (!logR.complete ? { message: "win-back log read incomplete" } : null);
+    if (cErr || aErr || lErr) {
+      console.error("[clients/lapsed/mark] read failed:", (cErr || aErr || lErr).message);
       return Response.json({ success: false, error: "לא הצלחנו לטעון את הלקוחות" }, { status: 500 });
     }
 

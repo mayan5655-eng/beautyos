@@ -84,6 +84,9 @@ export async function POST(request) {
       stats.unsent?.length ? `לא נשלחו (נגמר הזמן): ${stats.unsent.length}` : "",
       stats.errored?.length ? `נכשלו/נתקעו: ${stats.errored.length}` : "",
       stats.logFailed ? `נשלחו ולא נרשמו ביומן (יישלחו שוב מחר): ${stats.logFailed}` : "",
+      // Birthdays and review requests match one exact date: deferred by the run's cap, they are not sent tomorrow either.
+      stats.deferredByType?.birthday ? `ימי הולדת שנדחו בגלל המכסה היומית (לא יישלחו): ${stats.deferredByType.birthday}` : "",
+      stats.deferredByType?.review ? `בקשות ביקורת שנדחו בגלל המכסה היומית (לא יישלחו): ${stats.deferredByType.review}` : "",
     ].filter(Boolean);
     if (gaps.length && !dryRun) {
       console.error(`[send-smart-reminders] INCOMPLETE ${JSON.stringify({ incomplete: stats.incomplete, unsent: stats.unsent?.length, errored: stats.errored, logFailed: stats.logFailed })}`);
@@ -91,7 +94,7 @@ export async function POST(request) {
         db: supabase, send: sendWhatsApp, to: String(process.env.NEXT_PUBLIC_SUPPORT_WHATSAPP || "").trim(),
         source: "send-smart-reminders", severity: "error",
         message: ["תזכורות חכמות - ההרצה לא הושלמה", ...gaps].join(String.fromCharCode(10)),
-        details: { incomplete: stats.incomplete, unsent: stats.unsent?.length || 0, errored: stats.errored, logFailed: stats.logFailed },
+        details: { incomplete: stats.incomplete, unsent: stats.unsent?.length || 0, errored: stats.errored, logFailed: stats.logFailed, deferredByType: stats.deferredByType },
       });
     }
 

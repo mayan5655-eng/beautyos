@@ -1,0 +1,155 @@
+// app/landing/LandingV2.jsx
+//
+// Kalmea's homepage since 2026-12-26 (owner): as few words as possible. The page names her pains, says the solution is at
+// Kalmea, and asks her to start. It does NOT explain how each pain is solved (her words: "not the solution yet, the message is
+// that if she joins, the solution is with me"). One picture carries the rest: a full, living booking page on a phone in 3D.
+// The previous page (app/LandingPage.jsx) is kept, hidden behind lib/landingVersion.ts, never deleted.
+//
+// Rules that still hold: no invented numbers, ratings or testimonials; no AI faces; nothing shown that is not live; the launch
+// price only, "final"; Kalmea takes no cut. Words go through siteTr (Hebrew is the key; site.{ar,en}.json).
+
+import Image from "next/image";
+import Link from "next/link";
+import BookingPhone from "./BookingPhone";
+import DocLang from "./DocLang";
+import DemoVideo from "./DemoVideo";
+import FunnelTracker from "./FunnelTracker";
+import WaLeadForm from "./WaLeadForm";
+import Testimonials from "./Testimonials";
+import Icon from "../Icon";
+import PublicFooterLinks from "../PublicFooterLinks";
+import KalmeaLegalFooter from "../KalmeaLegalFooter";
+import PublicAnalytics from "../PublicAnalytics";
+import MetaPixel from "../MetaPixel";
+import { FAQ, FAQ_INTL, firstAnswer, DEMOS } from "../LandingPage";
+import { supportWhatsAppUrl } from "@/lib/support";
+import { PLAN_PRICES, priceHe } from "@/lib/pricing";
+import { LANGS, LANG_LABELS, dirOf } from "@/lib/i18n/core";
+import { siteTrFor, sitePath } from "@/lib/i18n/siteTr";
+import "./v2.css";
+
+// Her day, in her words. Each is a pain every solo cosmetician knows; none promises a feature.
+const PAINS = [
+  { icon: "chat", h: "עונה להודעות בין לקוחה ללקוחה." },
+  { icon: "calendar", h: "לקוחה לא הגיעה. השעה הלכה." },
+  { icon: "clock", h: "שבוע מלא, ושבוע אחריו ריק." },
+  { icon: "package", h: "יומן, קופה ואקסל. כל אחד במקום אחר." },
+  { icon: "megaphone", h: "שיווק? אחרי עשר בלילה." },
+];
+
+export default function LandingV2({ signedIn = false, lang = "he" }) {
+  const tr = siteTrFor(lang);
+  const he = lang === "he";
+  const signupHref = sitePath("/signup", lang);
+  const loginHref = sitePath("/login", lang);
+  const wa = supportWhatsAppUrl(tr("היי, יש לי שאלה על Kalmea"));
+  const price = priceHe(PLAN_PRICES.launch);
+  const phone = {
+    label: tr("דוגמה לדף הזמנות שנבנה ב-Kalmea"),
+    biz: tr("הקליניקה של רונית"), tag: tr("הטיפול המדויק בשבילך."), book: tr("קביעת תור"),
+    who: tr("רונית כהן · קוסמטיקאית"), open: tr("פתוח היום 09:00–19:00"), free: tr("פנוי היום"),
+    s1: tr("טיפול פנים קלאסי"), m1: tr("60 דק׳ · ₪260"), s2: tr("ניקוי פנים עמוק"), m2: tr("75 דק׳ · ₪300"),
+    s3: tr("פילינג כימי"), m3: tr("45 דק׳ · ₪380"), s4: tr("טיפול אנטי-אייג׳ינג"), m4: tr("75 דק׳ · ₪480"),
+    chip1: tr("תור חדש נקבע · 22:43"), chip2: tr("נועה אישרה את התור"),
+  };
+  return (
+    <div dir={dirOf(lang)} lang={lang} className="lv">
+      <PublicAnalytics />
+      <FunnelTracker lang={lang} />
+      <MetaPixel lang={lang} />
+      <DocLang lang={lang} />
+
+      <nav className="nav" aria-label={tr("ניווט")}>
+        <span className="b"><Image src="/kalmea-wordmark.png" alt="Kalmea" width={600} height={176} priority /></span>
+        <span className="r">
+          <span className="lng" data-testid="landing-langs">
+            {LANGS.filter((l) => l !== lang).map((l) => <Link key={l} href={sitePath("/", l)} hrefLang={l} lang={l} dir={dirOf(l)}>{LANG_LABELS[l]}</Link>)}
+          </span>
+          <Link href={signedIn ? "/dashboard" : loginHref} className="login">{signedIn ? tr("כניסה למערכת") : tr("להתחבר")}</Link>
+          <Link href={signupHref} className="pill a">{tr("התחילי בחינם")}</Link>
+        </span>
+      </nav>
+
+      {/* ── HERO: the pain, in one line, and that the answer exists. ─────────────────── */}
+      <header className="hero">
+        <div className="in">
+          <div className="txt">
+            {/* Owner, 2026-12-26: the previous page's opening stays ("I love how the sentence opens"). */}
+            <span className="kick">{tr("נבנתה על ידי קוסמטיקאית, בשביל קוסמטיקאיות ומניקוריסטיות שעובדות לבד")}</span>
+            <h1>{tr("עובדת לבד?")} <em>{tr("העסק לא חייב לעבוד רק עלייך.")}</em></h1>
+            <p className="sub">{tr("פחות הודעות. פחות ביטולים. יותר שקט.")}</p>
+            <div className="acts">
+              <Link href={signupHref} className="pill a big">{tr("התחילי חודש בחינם")}</Link>
+            </div>
+            <p className="trust" data-testid="hero-trust"><span>{tr("בלי כרטיס אשראי")}</span><span>{tr("{0} לחודש, מחיר סופי", [price])}</span></p>
+          </div>
+          <div className="vis">
+            <BookingPhone t={phone} />
+            <p className="ex">{tr("דוגמה לדף הזמנות ב-Kalmea")}</p>
+          </div>
+        </div>
+      </header>
+
+      {/* ── THE PAINS: nothing about how. ─────────────────────────────────────── */}
+      <section className="pains" id="why">
+        <div className="in">
+          <h2>{tr("נשמע מוכר?")}</h2>
+          <ul>
+            {PAINS.map((p) => <li key={p.h}><Icon name={p.icon} size={26} strokeWidth={1.6} /><span>{tr(p.h)}</span></li>)}
+          </ul>
+        </div>
+      </section>
+
+      {/* ── THE TURN: the answer is here; join to have it. ──────────────────────── */}
+      <section className="turn">
+        <div className="in">
+          <h2>{tr("את כל זה פתרנו.")} <em>{tr("במקום אחד.")}</em></h2>
+          <Link href={signupHref} className="pill a big">{tr("התחילי חודש בחינם")}</Link>
+          <p className="fine">{tr("{0} לחודש · מחיר סופי · בלי אחוזים מהמכירות", [price])}</p>
+          {he && (
+            <p className="demos" data-testid="hero-demos">
+              {DEMOS.map((d, i) => <span key={d.field}>{i > 0 && " · "}<a href={d.href}>דמו {d.title}</a></span>)}
+            </p>
+          )}
+        </div>
+      </section>
+
+      {/* ── WHO BUILT IT: one line and her video. ─────────────────────────────── */}
+      <section className="founder">
+        <div className="in">
+          <h2>{tr("נבנתה על ידי קוסמטיקאית, שעובדת איתה כל יום.")}</h2>
+          <div className="vid" data-testid="hero-video">
+            <DemoVideo mp4="/media/landing-founder.mp4" poster="/media/landing-founder.jpg" label={he ? "מעיין, המייסדת, מסבירה למי Kalmea מתאימה" : tr("מעיין, המייסדת, מסבירה למי Kalmea מתאימה (בעברית)")} width={300} />
+          </div>
+        </div>
+      </section>
+
+      {/* Real testimonials only; renders nothing while lib/testimonials.ts is empty. */}
+      {he && <Testimonials />}
+
+      {/* ── FAQ: closed; only who wants it opens it. ──────────────────────────── */}
+      <section className="faq" id="faq">
+        <div className="in">
+          <h2>{tr("שאלות ותשובות")}</h2>
+          {he
+            ? FAQ.map((f) => <details key={f.q}><summary>{f.q}</summary><p>{f.a}</p></details>)
+            : [...FAQ_INTL, ...FAQ].map((f) => <details key={f.q}><summary>{tr(f.q)}</summary><p>{f === FAQ[0] ? firstAnswer(tr) : tr(f.a)}</p></details>)}
+          {wa && <p className="wa"><a href={wa} target="_blank" rel="noopener noreferrer" className="pill d">{tr("יש שאלה? כתבי לנו בוואטסאפ")}</a></p>}
+        </div>
+      </section>
+
+      <section className="last">
+        <h2>{tr("מוכנה")} <em>{tr("כשאת מוכנה.")}</em></h2>
+        <Link href={signupHref} className="pill a big">{tr("התחילי חודש בחינם")}</Link>
+        <p className="fine">{tr("בלי כרטיס אשראי ובלי התחייבות")}</p>
+        <WaLeadForm lang={lang} where="home" tone="dark" />
+      </section>
+
+      <footer className="foot">
+        <PublicFooterLinks style={{ padding: "0 0 8px" }} lang={lang} />
+        <p>© {new Date().getFullYear()} Kalmea</p>
+        <KalmeaLegalFooter showBusinessLine={false} style={{ marginTop: 6 }} lang={lang} />
+      </footer>
+    </div>
+  );
+}

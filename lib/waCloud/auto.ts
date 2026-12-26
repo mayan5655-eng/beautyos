@@ -29,7 +29,7 @@
 import { autoConfig, tenantOptedIn, type AutoConfig } from './autoConfig.ts';
 import { buildAutoTemplate, WA_AUTO_TEMPLATES, type AutoKind } from './autoTemplates.ts';
 import { confirmExpiry } from '../confirmToken.ts';
-import { enforcePublicCap, enforceRecipientCap, dailyCap, recipientCap, RECIPIENT_TYPES } from '../outboundCap.js';
+import { enforcePublicCap, enforceRecipientCap, dailyCap, recipientCap, recipientGlobalCap, RECIPIENT_TYPES } from '../outboundCap.js';
 import { isUtilityAutoSendEnabled } from '../platformSettings.js';
 import { automationsPaused, remindersEnabled } from '../automationPause.js';
 import { isMissingColumnError } from '../pgError.ts';
@@ -356,7 +356,7 @@ export async function autoGate(db: Db, g: {
   });
   if (!pub.allowed) return { reason: 'public_capped', detail: `daily public-send ceiling (${pub.count}/${pub.cap})` };
   if (g.digits) {
-    const rv = await enforceRecipientCap({ db, digits: g.digits, type: g.kind, cap: recipientCap(capEnv), now: nowMs, countTypes: AUTO_RECIPIENT_TYPES });
+    const rv = await enforceRecipientCap({ db, digits: g.digits, type: g.kind, cap: recipientCap(capEnv), globalCap: recipientGlobalCap(capEnv), tenantId: g.tenantId, now: nowMs, countTypes: AUTO_RECIPIENT_TYPES });
     if (!rv.allowed) return { reason: 'recipient_capped', detail: `per-recipient daily ceiling (${rv.count}/${rv.cap})` };
   }
   return null;

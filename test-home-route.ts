@@ -10,7 +10,8 @@ ok('the root page only ever renders the landing page, and the session only chang
   const p = rd('app/page.tsx');
   assert.doesNotMatch(p, /redirect\(/);
   assert.doesNotMatch(p, /BeautyOS/); // logged-out visitors must not download the app
-  assert.match(p, /return <LandingPage signedIn=\{!!user\} \/>;/);
+  assert.match(p, /return LANDING_V2 \? <LandingV2 signedIn=\{!!user\} \/> : <LandingPage signedIn=\{!!user\} \/>;/);
+  assert.match(rd('app/landing/LandingV2.jsx'), /href=\{signedIn \? "\/dashboard" : loginHref\}/);
   assert.ok(!/supabase\.auth\.getUser\(\)/.test(p)); // the cheap local check stays the only gate (test-session-gate.ts)
   const l = rd('app/LandingPage.jsx');
   assert.match(l, /href=\{signedIn \? "\/dashboard" : (?:"\/login"|loginHref)\}/);

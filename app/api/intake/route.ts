@@ -18,6 +18,7 @@ import { ensureIntakeForm, queueIntakeMessage } from '@/lib/intakeQueue.js';
 import { addDays } from '@/lib/reschedule';
 import { wallClockNow } from '@/lib/bookingPolicy';
 import { startMinute } from '@/lib/apptTime';
+import { readAllRows } from '@/lib/pagedRead';
 import { checkIpLimit, checkTenantLimit } from '@/lib/rateLimit';
 import { isDemoTenantId } from '@/lib/demoTenants';
 import { sendWhatsApp } from '@/lib/whatsapp.js';
@@ -75,12 +76,18 @@ export async function GET(request: Request) {
     const signed = new Map<string, Set<string>>();
     const visits = new Map<string, Array<{ date: string; start: number; id: string }>>();
     if (clientIds.length) {
-      const [{ data: forms, error: fErr }, { data: history, error: hErr }] = await Promise.all([
-        db.from('forms').select('client_id, form_type, status').eq('tenant_id', c.tenantId).in('client_id', clientIds).eq('status', 'signed'),
-        db.from('appointments').select('id, client_id, date, start_minute, hour').eq('tenant_id', c.tenantId).in('client_id', clientIds)
-          .lte('date', addDays(today, 30)).neq('confirmation_status', 'cancelled').limit(5000),
+      // Both paged to the end (lib/pagedRead): the server caps one read at 1,000 rows, and a cut-short history would call a
+      // returning client a first visit. An incomplete read is an error, never a shorter list.
+      const [fr, hr] = await Promise.all([
+        readAllRows(db, 'forms', { columns: 'id, client_id, form_type, status',
+          filter: (q: any) => q.eq('tenant_id', c.tenantId).in('client_id', clientIds).eq('status', 'signed') }),
+        readAllRows(db, 'appointments', { columns: 'id, client_id, date, start_minute, hour',
+          filter: (q: any) => q.eq('tenant_id', c.tenantId).in('client_id', clientIds)
+            .lte('date', addDays(today, 30)).neq('confirmation_status', 'cancelled') }),
       ]);
-      if (fErr || hErr) throw new Error((fErr || hErr)!.message);
+      if (fr.error || hr.error) throw new Error((fr.error || hr.error)!.message);
+      if (!fr.complete || !hr.complete) throw new Error('intake: forms or visit history not fully read');
+      const forms = fr.data, history = hr.data;
       for (const f of (forms || []) as Row[]) {
         const k = String(f.client_id);
         if (!signed.has(k)) signed.set(k, new Set());

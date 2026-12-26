@@ -12,6 +12,7 @@ import { fmtApptTime, fmtTime, startMinute as apptStart, endMinute as apptEnd, s
 import { resolveLunch } from '@/lib/lunchBreak';
 import { bufferLookup, businessBufferDefault, serviceBufferMinutes, bufferedRange } from '@/lib/serviceBuffer';
 import { isMissingColumnError, missingColumnName } from '@/lib/pgError';
+import { readAllRows } from '@/lib/pagedRead';
 import { checkIpLimit, checkTenantLimit, checkRescheduleLinkLimit } from '@/lib/rateLimit';
 import { tenantPublicClosed } from '@/lib/tenantActive';
 import { notifyOwner } from '@/lib/ownerNotify';
@@ -154,9 +155,15 @@ export async function POST(request: NextRequest) {
     const buffer = serviceBufferMinutes(svcRow, bufferDefault);
     const bufferOf = bufferLookup(menu || [], bufferDefault);
     const today = wallClockNow().date;
-    const { data: rows, error: calErr } = await db.from('appointments').select('*')
-      .eq('tenant_id', tenantId).gte('date', today).lte('date', addDays(today, rules.maxDaysAhead))
-      .neq('confirmation_status', 'cancelled').neq('id', id).limit(2000);
+    // Paged to the end (lib/pagedRead): the server caps one read at 1,000 rows, so a busy calendar read in one go could miss bookings
+    // and offer a taken time. Incomplete is treated exactly like a failed read.
+    const cal = await readAllRows(db, 'appointments', {
+      order: ['date', 'id'],
+      filter: (q: any) => q.eq('tenant_id', tenantId).gte('date', today).lte('date', addDays(today, rules.maxDaysAhead))
+        .neq('confirmation_status', 'cancelled').neq('id', id),
+    });
+    const rows = cal.complete ? cal.data : null;
+    const calErr = cal.error || (cal.complete ? null : { message: 'appointments not fully read' });
     // "Nothing is booked" and "I could not find out" are different answers: an unreadable calendar offers nothing.
     if (calErr) return NextResponse.json({ error: tr('לא הצלחנו לטעון את היומן, אפשר לנסות שוב בעוד רגע?') }, { status: 503 });
 

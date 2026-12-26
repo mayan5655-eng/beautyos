@@ -792,7 +792,7 @@ export async function requestPeriodSwitch(d: Deps, tenantId: string, period: Bil
 
 // ── the daily run ────────────────────────────────────────────────────────────
 
-export type RunSummary = { checked: number; charged: number; failed: number; blocked: number; invoices: number; skipped: number; notStarted?: number; /** Due charges a free month covered (only present when there were any). */ credited?: number };
+export type RunSummary = { checked: number; charged: number; failed: number; blocked: number; invoices: number; skipped: number; notStarted?: number; /** Pending invoices left for the next run because the time budget ran out. */ invoicesDeferred?: number; /** Due charges a free month covered (only present when there were any). */ credited?: number };
 
 export async function runDue(d: Deps, opts: { budgetMs?: number } = {}): Promise<RunSummary> {
   const now = clock(d);
@@ -840,8 +840,11 @@ export async function runDue(d: Deps, opts: { budgetMs?: number } = {}): Promise
     }
   }
 
-  // Invoices that could not be issued right after a charge.
-  for (const pay of await d.repo.pendingInvoices()) {
+  // Invoices that could not be issued right after a charge. Past the budget none is started (2026-12-26 scale audit): a pending
+  // invoice keeps invoice_status 'pending' and this same loop issues it on the next daily run, so leaving it is safe.
+  const pending = await d.repo.pendingInvoices();
+  for (const [idx, pay] of pending.entries()) {
+    if (opts.budgetMs && Date.now() - started > opts.budgetMs) { sum.invoicesDeferred = pending.length - idx; break; }
     const tenant = await d.repo.getTenant(pay.tenant_id);
     await issueInvoice(d, pay, tenant);
     sum.invoices++;

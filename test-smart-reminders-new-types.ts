@@ -15,6 +15,7 @@ function makeDb(tables: Record<string, any[]>) {
         order() { return chain; },
         eq(col: string, val: unknown) { rows = rows.filter((r) => r[col] === val); return chain; },
         in(col: string, vals: unknown[]) { rows = rows.filter((r) => vals.includes(r[col])); return chain; },
+        gte(col: string, val: unknown) { rows = rows.filter((r) => String(r[col]) >= String(val)); return chain; },
         range(from: number, to: number) { return Promise.resolve({ data: rows.slice(from, to + 1), error: null, count: rows.length }); },
         insert(row: any) {
           const stored = { id: `${table}-${++seq}`, ...row };
