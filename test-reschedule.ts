@@ -136,8 +136,8 @@ ok('route: atomic single-row move, guarded like the booking route, deposit carri
   assert.ok(move.includes("kind: 'reschedule'") && move.includes('notifyOwner('), 'the owner is told');
   assert.ok(move.includes('runWaitlistOffer({ tenantId, appt: freed, db })'), 'the freed slot goes to the waiting list (when on)');
   assert.ok(move.includes('askGapFillAfterClientCancel(db, { tenantId, appt: freed })'));
-  assert.ok(r.includes('if (used >= maxMoves) return refuse(movesUsedHe('), 'the move limit');
-  assert.ok(r.includes("if (consent.state === 'row' && consent.row.status === 'awaiting_deposit') return refuse(MOVE_HELD_HE);"), 'an unpaid hold is not moved');
+  assert.ok(r.includes('if (used >= maxMoves) return refuse(movesUsedIn(tr, '), 'the move limit');
+  assert.ok(r.includes("if (consent.state === 'row' && consent.row.status === 'awaiting_deposit') return refuse(tr(MOVE_HELD_HE));"), 'an unpaid hold is not moved');
   const peek = r.slice(r.indexOf('if (body.peek === true)'), r.indexOf('// ── The move'));
   for (const leak of ['client_id', 'tenant_id', 'appt.name', 'price', 'client_phone']) assert.ok(!peek.includes(leak), `peek does not return ${leak}`);
 });
@@ -270,7 +270,7 @@ ok('route: the consent is read for every move, judged by the larger window, and 
   assert.ok(r.includes(read1), 'tenant-scoped');
   assert.ok(!/if \(appt\.confirmation_status === 'pending'\) \{\s*const \{ data: hold \}/.test(r), 'not only for pending holds');
   assert.ok(r.includes('const windowHours = moveWindowHours(rules.cancelWindowHours, consent);'));
-  assert.ok(r.includes('if (windowHours === null) return refuse(moveConsentUnreadableHe(brand.businessName), { tooLate: true });'));
+  assert.ok(r.includes('if (windowHours === null) return refuse(moveConsentUnreadableIn(tr, brand.businessName), { tooLate: true });'));
   assert.ok(r.includes('cancelWindowHours: windowHours,'));
   assert.ok(!r.includes('cancelWindowHours: rules.cancelWindowHours'), 'branding alone never decides');
   assert.ok(r.indexOf('moveWindowHours(') < r.indexOf('if (body.peek === true)'), 'before times are even shown');

@@ -37,3 +37,12 @@ export function patchTestConfirmHe(businessName?: string | null): string {
   const who = String(businessName || '').trim() || 'העסק';
   return `אם זה הטיפול הראשון שלך מהסוג הזה, צריך לפני כן בדיקת רגישות קצרה. ${who} תתאם איתך מתי לעשות אותה.`;
 }
+
+type TrFn = (he: string, args?: ReadonlyArray<unknown>) => string;
+/** The same two lines in the client's language (2026-12-26 audit: an Arabic or English business showed them in Hebrew). */
+export function intakeFromBusinessIn(tr: TrFn, businessName?: string | null): string {
+  return tr('לפני הטיפול יש למלא טופס קצר. אם עוד לא מילאת אותו, {0} תשלח לך קישור אליו.', [String(businessName || '').trim() || tr('העסק')]);
+}
+export function patchTestConfirmIn(tr: TrFn, businessName?: string | null): string {
+  return tr('אם זה הטיפול הראשון שלך מהסוג הזה, צריך לפני כן בדיקת רגישות קצרה. {0} תתאם איתך מתי לעשות אותה.', [String(businessName || '').trim() || tr('העסק')]);
+}

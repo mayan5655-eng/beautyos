@@ -199,7 +199,21 @@ export function cancelLinesHe(
  * (cancel only, and not for a booking under a Grow cancellation policy, where a late cancel has a fee, not a refusal).
  * An already-cancelled appointment on a cancel link is not a refusal (the page says "already done"), so it is null here.
  */
-export type LinkRefusal = { code: 'changed' | 'past' | 'window'; error: string; tooLate?: true };
+export type LinkRefusal = { code: 'changed' | 'past' | 'window'; error: string; tooLate?: true;
+  /** The Hebrew template behind `error`, with {0} = the hours and {1} = the business (2026-12-26 audit: the filled Hebrew could never be
+   *  found in the ar/en tables, so an Arabic or English client got Hebrew). Read through linkRefusalText(). */
+  tpl: string; hours?: number; who?: string };
+
+/** Her cancellation window in words, in the client's language: tr is the page's translator (lib/i18n/publicTr trFor). */
+export function hoursIn(tr: (he: string, args?: ReadonlyArray<unknown>) => string, h: number): string {
+  return h === 1 ? tr('שעה') : h === 2 ? tr('שעתיים') : tr('{0} שעות', [h]);
+}
+
+/** The refusal in the client's language. For Hebrew it is exactly `error`. */
+export function linkRefusalText(r: LinkRefusal, tr: (he: string, args?: ReadonlyArray<unknown>) => string): string {
+  const who = r.who && r.who !== 'העסק' ? r.who : tr('העסק');
+  return tr(r.tpl, [r.hours != null ? hoursIn(tr, r.hours) : '', who]);
+}
 
 export function clientLinkRefusal(
   input: { action: string; status: string | null | undefined; date: string; startMinute: number | null; cancelWindowHours: number; underPolicy?: boolean; businessName?: string },
@@ -209,20 +223,22 @@ export function clientLinkRefusal(
   const st = input.status ? String(input.status) : '';
   if (input.action === 'cancel' && st === 'cancelled') return null;
   if (st && !['pending', 'confirmed'].includes(st)) {
-    return { code: 'changed', error: `התור הזה כבר עודכן אצל ${who}. לכל שינוי אפשר ליצור קשר ישירות.` };
+    return { code: 'changed', error: `התור הזה כבר עודכן אצל ${who}. לכל שינוי אפשר ליצור קשר ישירות.`, tpl: 'התור הזה כבר עודכן אצל {1}. לכל שינוי אפשר ליצור קשר ישירות.', who };
   }
   if (input.startMinute !== null && Number.isFinite(Number(input.startMinute))) {
     const mins = minutesUntilSlot(input.date, Number(input.startMinute), now);
-    if (mins !== null && mins <= 0) return { code: 'past', error: 'מועד התור כבר עבר, אז אי אפשר לשנות אותו דרך הקישור.' };
+    if (mins !== null && mins <= 0) return { code: 'past', error: 'מועד התור כבר עבר, אז אי אפשר לשנות אותו דרך הקישור.', tpl: 'מועד התור כבר עבר, אז אי אפשר לשנות אותו דרך הקישור.' };
     if (input.action === 'cancel' && !input.underPolicy && input.cancelWindowHours > 0
       && isInsideCancelWindow(input.date, Number(input.startMinute), input.cancelWindowHours, now)) {
-      return { code: 'window', tooLate: true, error: `אפשר לבטל דרך הקישור עד ${hoursHe(input.cancelWindowHours)} לפני התור. כדי לבטל עכשיו, אפשר ליצור קשר ישירות עם ${who}.` };
+      return { code: 'window', tooLate: true, error: `אפשר לבטל דרך הקישור עד ${hoursHe(input.cancelWindowHours)} לפני התור. כדי לבטל עכשיו, אפשר ליצור קשר ישירות עם ${who}.`,
+        tpl: 'אפשר לבטל דרך הקישור עד {0} לפני התור. כדי לבטל עכשיו, אפשר ליצור קשר ישירות עם {1}.', hours: input.cancelWindowHours, who };
     }
     // Moving (app/api/confirm/reschedule) frees the slot just as a cancel does, so her window applies to it with the same wording, plus
     // "contact the business". A Grow fee policy does not lift it: a late cancel there has a fee, a late MOVE has no agreed price at all.
     if (input.action === 'reschedule' && input.cancelWindowHours > 0
       && isInsideCancelWindow(input.date, Number(input.startMinute), input.cancelWindowHours, now)) {
-      return { code: 'window', tooLate: true, error: `אפשר להזיז את התור דרך הקישור עד ${hoursHe(input.cancelWindowHours)} לפני התור, כמו בביטול. כדי להזיז עכשיו, אפשר ליצור קשר ישירות עם ${who}.` };
+      return { code: 'window', tooLate: true, error: `אפשר להזיז את התור דרך הקישור עד ${hoursHe(input.cancelWindowHours)} לפני התור, כמו בביטול. כדי להזיז עכשיו, אפשר ליצור קשר ישירות עם ${who}.`,
+        tpl: 'אפשר להזיז את התור דרך הקישור עד {0} לפני התור, כמו בביטול. כדי להזיז עכשיו, אפשר ליצור קשר ישירות עם {1}.', hours: input.cancelWindowHours, who };
     }
   }
   return null;

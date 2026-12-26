@@ -2,6 +2,7 @@
 // "No time that suits you?" on her booking page: the client joins the waiting
 // list (app/api/waitlist/join) instead of leaving. Collapsed to one quiet line
 // until she taps it, so it never competes with the slots above it.
+import { bookingErrorText } from "@/lib/bookingErrors";
 import { useState } from "react";
 import { phoneErrorHe } from "@/lib/phone";
 import { WINDOWS } from "@/lib/waitlistMatch.js";
@@ -42,7 +43,7 @@ export default function WaitlistJoin({ tenantId, service, preferredDate, pc, pcT
         body: JSON.stringify({ tenantId, name: name.trim(), phone: phone.trim(), service, preferredDate: preferredDate || null, days, window: windowKey }),
       });
       const r = await res.json().catch(() => ({}));
-      if (!r.success) { setErr(r.error ? tr(r.error) : tr("משהו נתקע אצלנו, אפשר לנסות שוב בעוד רגע")); return; }
+      if (!r.success) { setErr(bookingErrorText(tr, r, tr("משהו נתקע אצלנו, אפשר לנסות שוב בעוד רגע"))); return; }
       setDone(r.already ? "already" : r.windowSaved === false ? "added-nowindow" : "added");
     } catch {
       setErr(tr("משהו נתקע אצלנו, אפשר לנסות שוב בעוד רגע"));

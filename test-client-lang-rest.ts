@@ -316,7 +316,7 @@ noHebrew(optOutAckText('إزالة', 'en'), 'Arabic ack');
     assert.equal(trFor('he')(k), k, 'Hebrew: the text as the route sent it');
   }
   const wiredOn: Record<string, RegExp> = {
-    'app/WaitlistJoin.jsx': /setErr\(r\.error \? tr\(r\.error\)/,
+    'app/WaitlistJoin.jsx': /setErr\(bookingErrorText\(tr, r,/,
     'app/[slug]/gift/GiftPurchase.tsx': /setErr\(j\?\.error \? tr\(j\.error\)/,
     'app/review/page.jsx': /setErrorMsg\(d\?\.error \? tr\(d\.error\)/,
     'app/pay/[token]/PayClient.jsx': /setMsg\(j\?\.error \? tr\(j\.error\)/,

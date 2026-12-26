@@ -3,7 +3,7 @@ import { createClient } from '@supabase/supabase-js';
 import { verifyConfirm, confirmLinks } from '@/lib/confirmToken';
 import { APP_URL } from '@/lib/appUrl';
 import { publicAccent } from '@/lib/branding';
-import { resolveBookingRules, clientLinkRefusal, wallClockNow } from '@/lib/bookingPolicy';
+import { resolveBookingRules, clientLinkRefusal, linkRefusalText, wallClockNow } from '@/lib/bookingPolicy';
 import { hebrewDate } from '@/lib/messages.js';
 import { langOfSettings, type Lang } from '@/lib/i18n/core';
 import { dateLabel } from '@/lib/i18n/dates';
@@ -21,8 +21,8 @@ import { supersedeQueuedForAppointment } from '@/lib/queueSupersede';
 import { publicContactFor } from '@/lib/publicContact';
 import { staffIdOfAppointment, resolveScope, staffHoursSettings, mineOnly } from '@/lib/teamGuard';
 import {
-  maxMovesFrom, cleanMoveCount, rescheduleDays, moveSlotProblem, addDays, movesUsedHe, ownerMoveMessage,
-  consentReadFrom, moveWindowHours, moveConsentUnreadableHe,
+  maxMovesFrom, cleanMoveCount, rescheduleDays, moveSlotProblem, addDays, movesUsedIn, ownerMoveMessage,
+  consentReadFrom, moveWindowHours, moveConsentUnreadableIn,
   MOVE_HELD_HE, RESCHEDULE_COPY, type BusyRange,
 } from '@/lib/reschedule';
 
@@ -126,25 +126,25 @@ export async function POST(request: NextRequest) {
     // row, its snapshot and its status are never written by a move, so a fee that applies keeps applying. Unreadable = refuse.
     const consent = consentReadFrom(await db.from('appointment_policy_consents').select('status, snapshot').eq('appointment_id', id).eq('tenant_id', tenantId).maybeSingle());
     const windowHours = moveWindowHours(rules.cancelWindowHours, consent);
-    if (windowHours === null) return refuse(moveConsentUnreadableHe(brand.businessName), { tooLate: true });
+    if (windowHours === null) return refuse(moveConsentUnreadableIn(tr, brand.businessName), { tooLate: true });
     const refusal = clientLinkRefusal({
       action: 'reschedule', status: appt.confirmation_status, date: oldDate, startMinute: oldStart,
       cancelWindowHours: windowHours, businessName: brand.businessName,
     });
-    if (refusal) return refuse(refusal.error, refusal.tooLate ? { tooLate: true } : {});
+    if (refusal) return refuse(linkRefusalText(refusal, tr), refusal.tooLate ? { tooLate: true } : {});
     // A row without a start time, or one whose day is already behind her, is not moved from a link: clientLinkRefusal can only
     // see "past" when it knows the start, and the guarded update below needs the old start to pin the row it changes.
     if (oldStart == null || !/^\d{4}-\d{2}-\d{2}$/.test(oldDate) || oldDate < wallClockNow().date) {
       return refuse(tr('כדי לשנות את התור הזה אפשר ליצור קשר ישירות עם {0}.', [brand.businessName || tr('העסק')]), { tooLate: true });
     }
-    if (consent.state === 'row' && consent.row.status === 'awaiting_deposit') return refuse(MOVE_HELD_HE);
+    if (consent.state === 'row' && consent.row.status === 'awaiting_deposit') return refuse(tr(MOVE_HELD_HE));
     const maxMoves = maxMovesFrom(settings.branding);
     const hasCountColumn = Object.prototype.hasOwnProperty.call(appt, 'reschedule_count');
     // The column (add_reschedule_intake_2026-11-09.sql), and her 'reschedule' notifications for this appointment: before the
     // migration the notifications are the only count, and after it they still hold the moves made before it ran.
     const { count: notified } = await db.from('owner_notifications').select('id', { count: 'exact', head: true }).eq('tenant_id', tenantId).eq('appointment_id', id).eq('kind', 'reschedule');
     const used = Math.max(cleanMoveCount(appt.reschedule_count), cleanMoveCount(notified));
-    if (used >= maxMoves) return refuse(movesUsedHe(maxMoves, brand.businessName), { tooLate: true });
+    if (used >= maxMoves) return refuse(movesUsedIn(tr, maxMoves, brand.businessName), { tooLate: true });
 
     // ── Her calendar, without this appointment ───────────────────────────────────────────────────────────────
     const duration = Number(appt.duration) > 0 ? Number(appt.duration) : 60;
@@ -195,7 +195,7 @@ export async function POST(request: NextRequest) {
     const newStart = typeof body.startMinute === 'number' && Number.isInteger(body.startMinute) ? body.startMinute : Number.NaN;
     const problem = moveSlotProblem({ ...q, date, start: newStart });
     if (problem === 'bad') return NextResponse.json({ success: false, error: tr('השעה שנבחרה לא תקינה, אפשר לבחור שוב?') }, { status: 400 });
-    if (problem === 'taken') return NextResponse.json({ success: false, code: 'slot_taken', error: RESCHEDULE_COPY.taken }, { status: 409 });
+    if (problem === 'taken') return NextResponse.json({ success: false, code: 'slot_taken', error: tr(RESCHEDULE_COPY.taken) }, { status: 409 });
     if (problem) return NextResponse.json({ success: false, code: 'slot_unavailable', error: tr('השעה הזו כבר לא פנויה להזזה, אפשר לבחור שעה אחרת?') }, { status: 409 });
     if (date === oldDate && newStart === oldStart) return NextResponse.json({ success: false, error: tr('זו השעה שכבר קבועה לך. אפשר לבחור שעה אחרת.') }, { status: 400 });
 
@@ -221,7 +221,7 @@ export async function POST(request: NextRequest) {
     }
     if (res.error) {
       const code = (res.error as { code?: string }).code;
-      if (code === '23505' || code === '23P01') return NextResponse.json({ success: false, code: 'slot_taken', error: RESCHEDULE_COPY.taken }, { status: 409 });
+      if (code === '23505' || code === '23P01') return NextResponse.json({ success: false, code: 'slot_taken', error: tr(RESCHEDULE_COPY.taken) }, { status: 409 });
       console.error('reschedule: update failed', (res.error as { message?: string }).message);
       return NextResponse.json({ success: false, error: tr('לא הצלחנו להזיז את התור, אפשר לנסות שוב בעוד רגע?') }, { status: 500 });
     }

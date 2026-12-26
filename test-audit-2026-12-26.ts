@@ -104,4 +104,24 @@ await ok('the daily run skips a visit booked in the last hours (she just got the
   assert.match(s, /confirmation_status, created_at'/);
 });
 
+await ok('cancel / move refusals and the booking-page intake lines come out in the client\'s language, and stay exactly the same in Hebrew', async () => {
+  const { clientLinkRefusal, linkRefusalText } = await import('./lib/bookingPolicy.ts');
+  const { trFor } = await import('./lib/i18n/publicTr.ts');
+  const { movesUsedIn, movesUsedHe, moveConsentUnreadableIn, moveConsentUnreadableHe } = await import('./lib/reschedule.ts');
+  const { intakeFromBusinessIn, intakeFromBusinessHe, patchTestConfirmIn, patchTestConfirmHe } = await import('./lib/intakeCopy.ts');
+  const now = new Date('2026-12-27T08:00:00Z');
+  for (const h of [1, 2, 24]) {
+    const r = clientLinkRefusal({ action: 'cancel', status: 'confirmed', date: '2026-12-27', startMinute: 10 * 60 + 30, cancelWindowHours: h, businessName: 'רונה' }, now)!;
+    assert.equal(linkRefusalText(r, trFor('he')), r.error, `Hebrew unchanged, ${h}h`);
+    assert.ok(!/[\u0590-\u05FF]/.test(linkRefusalText(r, trFor('en')).replace('רונה', '')), `English, ${h}h`);
+    assert.ok(!/[\u0590-\u05FF]/.test(linkRefusalText(r, trFor('ar')).replace('רונה', '')), `Arabic, ${h}h`);
+  }
+  for (const m of [0, 1, 2, 3]) assert.equal(movesUsedIn(trFor('he'), m, 'רונה'), movesUsedHe(m, 'רונה'));
+  assert.equal(moveConsentUnreadableIn(trFor('he'), 'רונה'), moveConsentUnreadableHe('רונה'));
+  assert.equal(intakeFromBusinessIn(trFor('he'), 'רונה'), intakeFromBusinessHe('רונה'));
+  assert.equal(patchTestConfirmIn(trFor('he'), 'רונה'), patchTestConfirmHe('רונה'));
+  assert.ok(!/[\u0590-\u05FF]/.test(movesUsedIn(trFor('ar'), 2, 'X')));
+  assert.ok(!/[\u0590-\u05FF]/.test(intakeFromBusinessIn(trFor('en'), 'X')));
+});
+
 console.log(`audit 2026-12-26: ${n} ok`);

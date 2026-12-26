@@ -50,7 +50,7 @@ import BrandImage from "@/app/BrandImage";
 import Image from "next/image";
 import { CARD_CONSENT_TEXT_HE } from "@/lib/grow/tokenFlow";
 import { PAYMENT_TERMS_HREF, PAY_TERMS_BEFORE_HE, PAY_TERMS_LINK_HE, PAY_TERMS_AFTER_HE } from "@/lib/paymentTerms";
-import { patchTestConfirmHe, intakeFromBusinessHe } from "@/lib/intakeCopy";
+import { patchTestConfirmIn, intakeFromBusinessIn } from "@/lib/intakeCopy";
 import { useTr } from "@/lib/i18n/useTr";
 import { useLang } from "@/lib/i18n/react";
 import { dirOf, localeOf } from "@/lib/i18n/core";
@@ -1663,8 +1663,8 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
                 {/* The form she asked for before this treatment, and a first-timer's patch test (lib/intakeGate.ts). Only for a gated service. */}
                 {intakeInfo && (intakeInfo.formFromBusiness || intakeInfo.patchTest) && (
                   <div data-testid="intake-step" style={{ background: cream, borderRadius: "var(--r-card)", padding: "16px 18px", border: `1px solid ${pc}`, textAlign: "start", marginBottom: 18, lineHeight: 1.7 }}>
-                    {intakeInfo.formFromBusiness && <p data-testid="intake-from-business" style={{ fontSize: "var(--t-md)", color: ink }}>{intakeFromBusinessHe(bizName)}</p>}
-                    {intakeInfo.patchTest && <p data-testid="intake-patch-test" style={{ fontSize: "var(--t-md)", color: ink, marginTop: intakeInfo.formFromBusiness ? 12 : 0 }}>{patchTestConfirmHe(bizName)}</p>}
+                    {intakeInfo.formFromBusiness && <p data-testid="intake-from-business" style={{ fontSize: "var(--t-md)", color: ink }}>{intakeFromBusinessIn(tr, bizName)}</p>}
+                    {intakeInfo.patchTest && <p data-testid="intake-patch-test" style={{ fontSize: "var(--t-md)", color: ink, marginTop: intakeInfo.formFromBusiness ? 12 : 0 }}>{patchTestConfirmIn(tr, bizName)}</p>}
                   </div>
                 )}
                 {/* The manual deposit and how to pay it. It sat in step 1's social links, which are gone by step 4, so the client never saw it. */}
