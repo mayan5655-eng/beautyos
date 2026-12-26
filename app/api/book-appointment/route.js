@@ -687,7 +687,11 @@ export async function POST(request) {
     // What she agreed to is stored, and the next step opens on Grow's hosted page (save a card, or pay the deposit). The booking stands whatever
     // happens here: a step that could not start is reported to the page and stays visible to her.
     let policyStep = null;
-    if (policy && policyDeps) {
+    // A deposit policy whose deposit comes to nothing (a percent of a treatment with no price) has nothing to pay: the booking was saved
+    // confirmed, so no payment step starts. Before 2026-12-26 the step failed on "deposit amount is zero" and the page told her the
+    // confirmed visit would be released, and a retry said it already was.
+    const nothingToPay = !!(policy && policy.mode === "deposit" && !heldForDeposit);
+    if (policy && policyDeps && !nothingToPay) {
       try {
         const r = await recordConsentAndStart(policyDeps, {
           tenantId: activeTenantId, appointmentId: String(appt.id), clientId: clientId ? String(clientId) : null, clientName: name, phone: phoneLocal,
