@@ -96,6 +96,7 @@ const ResultsManager = dynamic(() => import("./ResultsManager"), { ssr: false })
 import { quietStatus } from "@/lib/quiet";
 import { slugError } from "@/lib/slug";
 import { latinSlugFromName } from "@/lib/latinSlug";
+import { isPlaceholderSlug } from "@/lib/autoSlug";
 import * as Sentry from "@/lib/sentryLazy";
 import { supportWhatsAppUrl, SUPPORT_WHATSAPP_MESSAGE, SUPPORT_TEAM_HE } from "@/lib/support";
 import HelpChat from "./HelpChat";
@@ -3754,6 +3755,9 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   // index and an RPC to resolve it, and NOTHING has ever written one. Until
   // this, every cosmetician's page lived behind /book?t=<uuid>.
   const mySlug = planRow?.slug || "";
+  // The signup trigger's address (her email handle + an id: "dana1987-1a2b3c4d") counts as no address of her own: it never
+  // got the "choose a short address" nudge, because a slug existed (2026-12-26: 1 of 7 live businesses still on one).
+  const slugIsPlaceholder = !!mySlug && isPlaceholderSlug(mySlug, [planRow?.owner_id, planRow?.id]);
 
   const saveSlug = async () => {
     if (guardWrite()) return;
@@ -8027,7 +8031,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         if (!settings?.automations?.link_shared_at) persistTourPatch({ link_shared_at: new Date().toISOString() });
       }
       // Her first link is the long one (an id, not her name). Say once, kindly, that a short readable address exists.
-      if (kind === "book" && !mySlug) setTimeout(() => toast(tr("הקישור עוד ארוך. בהגדרות ← הדף שלי אפשר לבחור כתובת קצרה עם שם העסק."), "info"), 900);
+      if (kind === "book" && (!mySlug || slugIsPlaceholder)) setTimeout(() => toast(tr("הקישור עוד ארוך. בהגדרות ← הדף שלי אפשר לבחור כתובת קצרה עם שם העסק."), "info"), 900);
       return true;
     } catch {
       // No clipboard here (the in-app browsers of Instagram and Facebook): hand the link to the phone's share sheet while the tap is still
@@ -13668,7 +13672,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                         {slugDraft===null?(
  <div style={{display:"flex",alignItems:"center",gap:8,flexWrap:"wrap"}}>
  <span style={{fontSize:"var(--t-sm)",color:"var(--ink)",fontWeight:600,direction:"ltr",wordBreak:"break-all"}}>{origin.replace(/^https?:\/\//,"")}/{mySlug||"…"}</span>
- <button onClick={()=>{setSlugNote("");setSlugDraft(mySlug&&!/[א-ת]/.test(mySlug)?mySlug:(latinSlugFromName(settings.business_name||"")||mySlug||""));}} style={{background:"none",border:"none",color:pcDeep,fontSize:"var(--t-sm)",fontWeight:700,cursor:"pointer",fontFamily:"inherit",padding:0}}>{mySlug?tr("שינוי"):tr("בחירת כתובת")}</button>
+ <button onClick={()=>{setSlugNote("");setSlugDraft(mySlug&&!/[א-ת]/.test(mySlug)&&!slugIsPlaceholder?mySlug:(latinSlugFromName(settings.business_name||"")||(slugIsPlaceholder?"":mySlug)||""));}} style={{background:"none",border:"none",color:pcDeep,fontSize:"var(--t-sm)",fontWeight:700,cursor:"pointer",fontFamily:"inherit",padding:0}}>{mySlug&&!slugIsPlaceholder?tr("שינוי"):tr("בחירת כתובת")}</button>
  </div>
                         ):(<>
  <div style={{display:"flex",alignItems:"center",gap:6}}>
@@ -13682,6 +13686,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
  <p style={{fontSize:"var(--t-xs)",color:"var(--ink-3)",lineHeight:1.5}}>{tr("אפשר בעברית או באנגלית. כתובת באנגלית נשארת קצרה ונקייה כשמעתיקים אותה לאינסטגרם ולוואטסאפ. הקישור הישן ימשיך לעבוד תמיד.")}</p>
                         </>)}
+                        {slugDraft===null&&slugIsPlaceholder&&<p data-testid="placeholder-slug-hint" style={{fontSize:"var(--t-xs)",color:"var(--ink-2)",lineHeight:1.5,fontWeight:600}}>{tr("הכתובת הזו נוצרה אוטומטית מהמייל שלך. כדאי לבחור כתובת עם שם העסק, כמו אתר משלך. הישנה תמשיך לעבוד.")}</p>}
                         {slugDraft===null&&mySlug&&/[א-ת]/.test(mySlug)&&<p data-testid="hebrew-slug-hint" style={{fontSize:"var(--t-xs)",color:"var(--ink-3)",lineHeight:1.5}}>{tr("כתובת בעברית הופכת לרצף ארוך של סימנים כשמעתיקים אותה. כדאי לבחור כתובת באנגלית, והישנה תמשיך לעבוד.")}</p>}
  </div>
                     )}
