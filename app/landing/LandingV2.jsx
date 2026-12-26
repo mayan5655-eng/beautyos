@@ -79,7 +79,7 @@ export default function LandingV2({ signedIn = false, lang = "he" }) {
             {/* Owner, 2026-12-26: the previous page's opening stays ("I love how the sentence opens"). */}
             <span className="kick">{tr("נבנתה על ידי קוסמטיקאית, בשביל קוסמטיקאיות ומניקוריסטיות שעובדות לבד")}</span>
             <h1>{tr("עובדת לבד?")} <em>{tr("העסק לא חייב לעבוד רק עלייך.")}</em></h1>
-            <p className="sub">{tr("פחות הודעות. פחות ביטולים. יותר שקט.")}</p>
+            <p className="sub">{tr("Kalmea היא המזכירה, אשת השיווק ומנהלת המכירות שלך.")}</p>
             <div className="acts">
               <Link href={signupHref} className="pill a big">{tr("התחילי חודש בחינם")}</Link>
             </div>
@@ -105,7 +105,7 @@ export default function LandingV2({ signedIn = false, lang = "he" }) {
       {/* ── THE TURN: the answer is here; join to have it. ──────────────────────── */}
       <section className="turn">
         <div className="in">
-          <h2>{tr("את כל זה פתרנו.")} <em>{tr("במקום אחד.")}</em></h2>
+          <h2>{tr("שלוש עובדות.")} <em>{tr("אפליקציה אחת.")}</em></h2>
           <Link href={signupHref} className="pill a big">{tr("התחילי חודש בחינם")}</Link>
           <p className="fine">{tr("{0} לחודש · מחיר סופי · בלי אחוזים מהמכירות", [price])}</p>
           {he && (

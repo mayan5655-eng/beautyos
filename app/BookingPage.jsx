@@ -365,6 +365,8 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
   const [expandedGroups, setExpandedGroups] = useState({});
   const [openResult, setOpenResult] = useState(null);
   const [showAllHours, setShowAllHours] = useState(false);
+  // On a computer the week fits beside the map: show it whole (a phone keeps it one tap away).
+  useEffect(() => { if (typeof window !== "undefined" && window.matchMedia?.("(min-width: 900px)").matches) setShowAllHours(true); }, []);
 
   // === BOOKING FLOW STATE ===
   const [step, setStep] = useState(1); // 1=business card + service, 2=date+time, 3=details, 4=done
@@ -1029,7 +1031,8 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
           .bk-sec { max-width: 1120px !important; padding: 0 32px !important; margin-bottom: 72px !important; }
           .bk-svc-grid { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; gap: 24px !important; }
           .bk-about { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr) !important; gap: 56px !important; }
-          .bk-about p { font-size: 18px; }
+          .bk-about p { font-size: 19px !important; }
+          .bk-about > :last-child { max-width: 400px; justify-self: center; }
           .bk-vals { max-width: 760px; margin: 0 auto; }
           .bk-contact-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px; align-items: start; }
           .bk-bar { display: none !important; }
