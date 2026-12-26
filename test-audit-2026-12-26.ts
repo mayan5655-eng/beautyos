@@ -124,4 +124,26 @@ await ok('cancel / move refusals and the booking-page intake lines come out in t
   assert.ok(!/[\u0590-\u05FF]/.test(intakeFromBusinessIn(trFor('en'), 'X')));
 });
 
+await ok('dashboard: birthday today counts as today, a zero deposit starts no payment, phone and hours are checked, scan save is honest', async () => {
+  const { readFileSync } = await import('node:fs');
+  const app = readFileSync('app/beautyos.jsx', { encoding: 'utf8', raw: true } as never) as unknown as string;
+  const body = app.slice(app.indexOf('const birthdayDays ='), app.indexOf('// ownerEntry: a node'));
+  const birthdayDays = new Function(body + '; return birthdayDays;')();
+  const now = new Date(2026, 11, 26, 15, 30);
+  assert.equal(birthdayDays('1990-12-26', now), 0, 'today is 0, not next year');
+  assert.equal(birthdayDays('1990-12-27', now), 1);
+  assert.equal(birthdayDays('1990-12-25', now), 364);
+  assert.equal(birthdayDays('1990-01-05', now), 10);
+  assert.equal(birthdayDays('', now), null);
+  assert.ok(!/bd<now\)bd\.setFullYear/.test(app.replace(/\{bd\.getDate\(\)\}/g, '').slice(app.indexOf('const birthdayTargets'))), 'no compare against now in the broadcast list');
+  assert.ok(app.includes('saved = !se;') && app.includes('if (saved) toast(tr("הסריקה נשמרה לכרטיס"));'), 'scan toast follows the insert');
+  assert.ok(app.includes('!toWhatsAppNumber(editSettings.business_phone)'), 'settings phone check');
+  assert.ok(app.includes('filterSkin, today, winbackDays]'), 'cold filter follows her winback days');
+  assert.ok(!app.includes('expense_date:new Date().toISOString()'), 'expense date is Israel date');
+  const ob = readFileSync('app/onboarding/page.tsx', 'utf8');
+  assert.ok(ob.includes('Number(data.working_hours_start) > 23') && ob.includes('!toWhatsAppNumber(data.business_phone)'));
+  const book = readFileSync('app/api/book-appointment/route.js', 'utf8');
+  assert.ok(book.includes('if (policy && policyDeps && !nothingToPay)'), 'zero deposit skips the payment step');
+});
+
 console.log(`audit 2026-12-26: ${n} ok`);

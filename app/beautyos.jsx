@@ -2,7 +2,7 @@
 import { useState, useEffect, useLayoutEffect, useCallback, useMemo, useRef } from "react";
 import dynamic from "next/dynamic";
 import { parseDb } from "@/lib/dbTime";
-import { normalizeIsraeliMobile, waLink as waMsgLink } from "@/lib/phone";
+import { normalizeIsraeliMobile, toWhatsAppNumber, waLink as waMsgLink } from "@/lib/phone";
 import { APP_URL } from "@/lib/appUrl";
 import { displayName } from "@/lib/personName";
 import { SETTINGS_SWATCHES, swatchLabel } from "@/lib/brandSwatches";
@@ -906,6 +906,19 @@ function isAuthTransportFailure(authErr) {
   );
 }
 
+
+// Days from today to her next birthday (0 = today), or null. Compared at midnight: comparing against "now" pushed a birthday that is
+// TODAY to next year, so the day itself never showed (2026-12-26 audit). The date is read as written (Y-M-D), not as UTC.
+const birthdayDays = (birthday, now = new Date()) => {
+  const m = /^(\d{4})-(\d{1,2})-(\d{1,2})/.exec(String(birthday || ""));
+  const d = m ? { mo: Number(m[2]) - 1, da: Number(m[3]) } : (() => { const x = new Date(birthday); return isNaN(x) ? null : { mo: x.getMonth(), da: x.getDate() }; })();
+  if (!d) return null;
+  const t0 = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  let bd = new Date(now.getFullYear(), d.mo, d.da);
+  if (bd < t0) bd = new Date(now.getFullYear() + 1, d.mo, d.da);
+  return Math.round((bd - t0) / 86400000);
+};
+
 // ownerEntry: a node the server renders only for platform admins (see OwnerEntry in the owner control section); null for everyone else.
 /** @param {{ ownerEntry?: import("react").ReactNode }} [props] */
 export default function BeautyOS({ ownerEntry = null } = {}) {
@@ -1150,7 +1163,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   const [taxYear,        setTaxYear]       = useState(new Date().getFullYear());
   const [taxPeriodMode,  setTaxPeriodMode] = useState("bimonthly"); // monthly | bimonthly
   const [taxPeriodIdx,   setTaxPeriodIdx]  = useState(Math.floor(new Date().getMonth()/2));
-  const [newExpense,     setNewExpense]    = useState({amount:"",expense_date:new Date().toISOString().slice(0,10),description:"",category:"materials"});
+  const [newExpense,     setNewExpense]    = useState({amount:"",expense_date:new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Jerusalem"}).format(new Date()),description:"",category:"materials"});
   // Beauty Voice
   const [showVoice,      setShowVoice]     = useState(false);
   const [voiceStatus,    setVoiceStatus]   = useState("listening"); // listening|processing|result|error|unsupported
@@ -3153,8 +3166,8 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
 
   const upcomingBirthdays = useMemo(() => clients.filter(c=>{
     if(!c.birthday)return false;
-    try{const b=new Date(c.birthday);const bd=new Date(now.getFullYear(),b.getMonth(),b.getDate());if(bd<now)bd.setFullYear(now.getFullYear()+1);return Math.floor((bd-now)/(1000*60*60*24))<=30&&Math.floor((bd-now)/(1000*60*60*24))>=0;}catch{return false;}
-  }).sort((a,b)=>{const days=(c)=>{const bx=new Date(c.birthday);const bd=new Date(now.getFullYear(),bx.getMonth(),bx.getDate());if(bd<now)bd.setFullYear(now.getFullYear()+1);return Math.floor((bd-now)/(1000*60*60*24));};return days(a)-days(b);})
+    const n=birthdayDays(c.birthday,now);return n!==null&&n<=30;
+  }).sort((a,b)=>{const days=(c)=>birthdayDays(c.birthday,now)??999;return days(a)-days(b);})
   /* now is gated by `today` (changes daily) */ , [clients, today]);
 
   const tomorrowConfirmed  = tomorrowAppts.filter(a=>a.confirmation_status==="confirmed").length;
@@ -3275,7 +3288,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
     const matchStatus=filterStatus==="all"||c.status===filterStatus||(filterStatus==="cold"&&isColdClient(getLastApptDate(c.id),now,winbackDays))||(filterStatus==="active"&&isActiveClient(getLastApptDate(c.id),now));
     const matchSkin=filterSkin==="all"||c.skinType===filterSkin;
     return matchSearch&&matchStatus&&matchSkin;
-  }), [clients, appointments, searchQuery, filterStatus, filterSkin, today]);
+  }), [clients, appointments, searchQuery, filterStatus, filterSkin, today, winbackDays]);
 
   // How many rows each list is currently drawing. Derived, not stored: when the
   // filter signature changes the previous window is simply not hers any more
@@ -4107,7 +4120,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   // with history that has gone dark). While quiet, the one-question card stays
   // silent - automatic quiet deliberately shows NO banner. See lib/quiet.js.
   const businessQuiet = useMemo(() => {
-    const todayStr = new Date().toISOString().slice(0, 10);
+    const todayStr = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Jerusalem" }).format(new Date());
     return quietStatus({
       pastDates: (appointments || []).map((a) => a.date).filter((d) => d && d <= todayStr),
       manualQuiet: settings?.automations?.quiet === true,
@@ -4897,8 +4910,16 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
       );
       const seen = new Set();
       const fresh = [];
-      let dupes = 0;
-      for (const r of rows) {
+      let dupes = 0, badPhone = 0;
+      for (const r0 of rows) {
+        // A mobile is stored the way the booking form stores it (05X...), so her next booking finds this card; a phone that cannot be a
+        // number at all ("לא ידוע", "05") is left off the card and counted, instead of a client every message to fails (2026-12-26 audit).
+        let r = r0;
+        if (r0.phone) {
+          const m = normalizeIsraeliMobile(r0.phone);
+          if (m.ok) r = { ...r0, phone: "0" + m.e164.slice(3) };
+          else if (!toWhatsAppNumber(r0.phone)) { const { phone: _drop, ...rest } = r0; r = rest; badPhone++; }
+        }
         const key = importPhoneKey(r.phone);
         if (key && (existing.has(key) || seen.has(key))) { dupes++; continue; }
         if (key) seen.add(key);
@@ -4921,7 +4942,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
       // Only rows the database actually returned go into local state, so the
       // list on screen always matches what was really written.
       if (inserted.length) setClients(prev => [...prev, ...inserted]);
-      setImportResult({ added: inserted.length, dupes, noName, nameIsService, failed,
+      setImportResult({ added: inserted.length, dupes, noName, nameIsService, badPhone, failed,
                         error: firstError ? firstError.message : null });
       setImportStage("done");
     } finally {
@@ -5517,6 +5538,11 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
 
   const handleSaveSettings = async () => {
     if(isBusy("saveSettings")) return;
+    // Her business phone is on her booking page and in every payment request: "abc" or "05" there is a dead number (2026-12-26 audit).
+    if (String(editSettings?.business_phone||"").trim() && !toWhatsAppNumber(editSettings.business_phone)) {
+      toast(tr("מספר הטלפון של העסק לא נראה תקין. אפשר לתקן או להשאיר ריק."), "error");
+      return;
+    }
     setBusyKey("saveSettings", true);
     try {
       // Resolve the tenant with the SAME function the RLS policies use
@@ -7739,19 +7765,23 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
 
       // Save the full report to skin_scans (per-client history).
       // tenant_id is set automatically by the column default (get_user_tenant_id()).
+      // The report is on screen either way; the toast says whether it is also on her card (it used to say "saved" after a failed insert).
+      let saved = false;
       try {
-        await supabase.from("skin_scans").insert({
+        const { error: se } = await supabase.from("skin_scans").insert({
           client_id: client.id,
           image_url: imageUrl,
           report: data.report,
           score: data.report.score,
           skin_type: data.report.skin_type,
         });
-      } catch (e) { /* non-fatal */ }
+        saved = !se;
+      } catch (e) { saved = false; }
 
       // Refresh history if this client's card is open
       loadClientScans(client.id);
-      toast(tr("הסריקה נשמרה לכרטיס"));
+      if (saved) toast(tr("הסריקה נשמרה לכרטיס"));
+      else toast(tr("התוצאה מוצגת, אבל לא הצלחנו לשמור אותה בכרטיס הלקוחה. אפשר לצלם מסך כדי לא לאבד אותה."), "error");
     } catch (err) {
       toast(tr("שגיאה בסריקה"), "error");
     } finally {
@@ -9881,7 +9911,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                 : todayAppts.length>0
                 ? `${todayAppts.length} ${todayAppts.length===1?"תור היום":"תורים היום"}, שיהיה יום נהדר`
                 : `${hour<12?"בוקר רגוע":hour<17?"צהריים רגועים":hour<21?"ערב רגוע":"לילה רגוע"} ☕ יום טוב לפנות ללקוחות ותיקות`;
-              const bdToday=upcomingBirthdays.filter(c=>{const b=new Date(c.birthday);const bd=new Date(now.getFullYear(),b.getMonth(),b.getDate());if(bd<now)bd.setFullYear(now.getFullYear()+1);return Math.floor((bd-now)/(1000*60*60*24))===0;});
+              const bdToday=upcomingBirthdays.filter(c=>birthdayDays(c.birthday,now)===0);
               // Revenue stats + chart moved to the "תובנות" (insights) tab.
               // openNewAppt is now component-scoped, above (lifted out of
               // this closure - see its own comment for why).
@@ -11004,9 +11034,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
               return {clientId:a.client_id,name:a.name,phone:cl?.phone,appt:a};
             });
             const birthdayTargets=upcomingBirthdays.filter(canMarket).map(c=>{
-              const b=new Date(c.birthday);const bd=new Date(now.getFullYear(),b.getMonth(),b.getDate());
-              if(bd<now)bd.setFullYear(now.getFullYear()+1);
-              const days=Math.floor((bd-now)/(1000*60*60*24));
+              const days=birthdayDays(c.birthday,now)??0;
               return {clientId:c.id,name:c.name,phone:c.phone,days,
                 message:birthdayMessage(c.name,bizSafe,settings.automations,getActiveLang()).concat("\n\n",MARKETING_FOOTER)};
             });
@@ -12460,6 +12488,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
    {importResult.overlapping>0&&<p style={{fontSize:"var(--t-sm)",color:"var(--danger)",fontWeight:600}}>· {importResult.overlapping} {tr("דולגו, השעה כבר תפוסה ביומן. יש לקבוע אותן ידנית")}</p>}
    {importResult.noName>0&&<p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)"}}>· {importResult.noName} {tr("דולגו, ללא שם")}</p>}
    {importResult.nameIsService>0&&<p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)"}}>· {importResult.nameIsService} {tr("דולגו, שם הלקוחה היה שם של טיפול")}</p>}
+   {importResult.badPhone>0&&<p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)"}}>· {importResult.badPhone} {tr("נוספו בלי טלפון, המספר בקובץ לא היה תקין")}</p>}
    {importResult.failed>0&&(
  <div style={{background:"rgba(224,91,111,0.10)",border:"1px solid var(--danger)",borderRadius:"var(--r-sm)",padding:"10px 12px"}}>
  <p style={{fontSize:"var(--t-sm)",color:"var(--danger)",fontWeight:700,marginBottom:3}}>{importResult.failed} {tr("לא נוספו")}</p>

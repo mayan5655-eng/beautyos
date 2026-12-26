@@ -33,7 +33,7 @@ ok('client import: a row whose name is one of her treatments is skipped and coun
 ok('client import: the app passes her treatment names to both the preview and the write', () => {
   assert.match(app, /: \(\(g,c,h\)=>buildImportRows\(g,c,h,knownServiceNames\)\);/);
   assert.match(app, /const \{ rows, noName, nameIsService \} = buildImportRows\(grid, importCols, importHasHeader, knownServiceNames\);/);
-  assert.match(app, /setImportResult\(\{ added: inserted\.length, dupes, noName, nameIsService, failed,/);
+  assert.match(app, /setImportResult\(\{ added: inserted\.length, dupes, noName, nameIsService, badPhone, failed,/);
 });
 
 // ── 2. /<slug>/gift before the vouchers migration ──────────────────────────

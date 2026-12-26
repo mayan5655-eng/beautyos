@@ -18,6 +18,7 @@ import { insertPickedServices, type PickedService } from "@/lib/seedServices";
 import type { FieldKey } from "@/lib/businessFields";
 import BrandBackdrop from "../BrandBackdrop";
 import PhoneGate from "../PhoneGate";
+import { toWhatsAppNumber } from "@/lib/phone";
 import { LOGO_COMPACT, BANNER_WIDE, BANNER_WIDE_W, BANNER_WIDE_H } from "@/lib/brand";
 import { tr, trv, uiDir } from "@/lib/i18n/tr";
 import { LANGS, LANG_LABELS, normalizeLang, type Lang } from "@/lib/i18n/core";
@@ -266,6 +267,11 @@ export default function OnboardingPage() {
     // a facial cosmetician (businessFieldsOf falls back to cosmetics), so this step needs one pick.
     // Her business type decides whether Morning can issue a legal receipt at all (no type = no receipt, silently). Required for
     // every new business since 2026-10-23 (owner's decision): no skip past this step without it.
+    // Optional, and a landline or a number abroad is fine, but "abc" or "05" put a dead number on her booking page and payment requests (2026-12-26 audit).
+    if (step === 2 && data.business_phone.trim() && !toWhatsAppNumber(data.business_phone)) {
+      setError(tr("מספר הטלפון לא נראה תקין. אפשר לתקן או להשאיר ריק."));
+      return;
+    }
     if (step === 2 && !data.business_tax_status && !taxLater) {
       setError(tr("בחרי סוג עסק (פטור, מורשה או חברה). זה קובע איך יחושב סיכום ההכנסות שלך."));
       return;
@@ -278,6 +284,11 @@ export default function OnboardingPage() {
     // An emptied field (the input stores Number("") = 0) skipped the check below and was then silently filled with 8 (2026-10-21).
     if (step === 3 && (!(Number(data.working_hours_start) > 0) || !(Number(data.working_hours_end) > 0))) {
       setError(tr("צריך למלא שעת התחלה ושעת סיום."));
+      return;
+    }
+    // A typed "0900" is 900, which the seed silently cut to 23:00 (2026-12-26 audit): whole hours only, 0-23 to open and 1-24 to close.
+    if (step === 3 && (Number(data.working_hours_start) > 23 || Number(data.working_hours_end) > 24 || !Number.isInteger(Number(data.working_hours_start)) || !Number.isInteger(Number(data.working_hours_end)))) {
+      setError(tr("שעה צריכה להיות מספר שלם בין 0 ל-24, למשל 9 או 19."));
       return;
     }
     if (step === 3 && Number(data.working_hours_end) && Number(data.working_hours_start) && Number(data.working_hours_end) <= Number(data.working_hours_start)) {

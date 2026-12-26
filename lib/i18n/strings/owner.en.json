@@ -4540,5 +4540,10 @@
  "רוזציאה": "Rosacea",
  "שעווה וסוכרת": "Waxing and diabetes",
  "ניכוי החבילה לא תקין. הסירי אותו ונסי שוב.": "Invalid package deduction. Remove it and try again.",
- "בחבילה הזו כבר לא נשאר טיפול. פתחי את הקופה מחדש ונסי שוב.": "This package has no treatment left. Reopen the till and try again."
+ "בחבילה הזו כבר לא נשאר טיפול. פתחי את הקופה מחדש ונסי שוב.": "This package has no treatment left. Reopen the till and try again.",
+ "שעה צריכה להיות מספר שלם בין 0 ל-24, למשל 9 או 19.": "An hour must be a whole number from 0 to 24, for example 9 or 19.",
+ "מספר הטלפון לא נראה תקין. אפשר לתקן או להשאיר ריק.": "This phone number does not look right. You can fix it or leave it empty.",
+ "מספר הטלפון של העסק לא נראה תקין. אפשר לתקן או להשאיר ריק.": "The business phone number does not look right. You can fix it or leave it empty.",
+ "נוספו בלי טלפון, המספר בקובץ לא היה תקין": "added without a phone, the number in the file was not valid",
+ "התוצאה מוצגת, אבל לא הצלחנו לשמור אותה בכרטיס הלקוחה. אפשר לצלם מסך כדי לא לאבד אותה.": "The result is shown, but we could not save it to the client card. You can take a screenshot so you do not lose it."
 }
