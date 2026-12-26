@@ -86,7 +86,7 @@ await ok('one reminder per appointment and day, whichever button sent it: claim 
       return chain(rec);
     },
   };
-  const r = await markReminderHandled(db, { tenantId: 'T', appointmentId: 'A-1', date: '2026-11-03', keepMessageId: 'NEW' });
+  const r = await markReminderHandled(db, { tenantId: 'T', appointmentId: 'A-1', date: '2026-11-03', keepMessageId: 'NEW', now: new Date('2026-11-02T10:00:00Z') });
   assert.deepEqual(r, { claim: 'claimed', closed: 1 });
   assert.deepEqual(calls[0].insert, { appointment_id: 'A-1', kind: 'day_before:2026-11-03' }, 'the same claim key the cron takes');
   const upd = calls[1] as Record<string, unknown[][]>;

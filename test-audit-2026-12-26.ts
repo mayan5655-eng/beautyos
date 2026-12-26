@@ -85,4 +85,23 @@ await ok('owner alerts prefer the SMS-verified phone and never carry a link; pus
   assert.match(src('./app/api/site-lead/route.ts'), /foreign-manual/);
 });
 
+await ok('a reminder sent days ahead does not take the day-before claim; one sent the day before (or on the day) does', async () => {
+  const { withinReminderWindow, markReminderHandled } = await import('./lib/reminders/handled.js');
+  const now = new Date('2026-12-27T08:00:00Z'); // Sunday 10:00 in Israel
+  assert.equal(withinReminderWindow('2026-12-31', now), false);
+  assert.equal(withinReminderWindow('2026-12-28', now), true);
+  assert.equal(withinReminderWindow('2026-12-27', now), true);
+  assert.equal(withinReminderWindow('2026-12-26', now), false);
+  // 23:30 Israel on the 27th is still the 27th there (UTC already says the 27th, 21:30): tomorrow is the 28th.
+  assert.equal(withinReminderWindow('2026-12-28', new Date('2026-12-27T21:30:00Z')), true);
+  const r = await markReminderHandled({ from() { throw new Error('must not touch the database'); } }, { tenantId: 'T', appointmentId: 'A', date: '2026-12-31', now });
+  assert.equal(r.claim, 'early');
+});
+
+await ok('the daily run skips a visit booked in the last hours (she just got the confirmation)', () => {
+  const s = src('./lib/reminders/dailyReminders.js');
+  assert.match(s, /FRESH_BOOKING_MS = 3 \* 60 \* 60 \* 1000/);
+  assert.match(s, /confirmation_status, created_at'/);
+});
+
 console.log(`audit 2026-12-26: ${n} ok`);
