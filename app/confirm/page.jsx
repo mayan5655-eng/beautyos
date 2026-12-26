@@ -145,9 +145,17 @@ function ConfirmContent() {
     if (!id || action !== 'cancel') return;
     let gone = false;
     fetch('/api/confirm', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id, action, token, peek: true }) })
-      .then(r => r.json())
-      .then(d => {
-        if (gone || !d?.success || !d.peek) return;
+      .then(r => r.json().then(d => ({ code: r.status, d })))
+      .then(({ code, d }) => {
+        if (gone) return;
+        // A forged, mangled or expired link: say so on load, like a reschedule link does, instead of a "yes, cancel" button
+        // that can only be refused after the tap (found by the e2e suite, 2026-12-26). 5xx and network trouble stay silent.
+        if (!d?.success && code >= 400 && code < 500 && code !== 409 && code !== 429 && !answered.current) {
+          setStatus('error');
+          setMessage(d?.error ? tr(d.error) : tr("משהו השתבש"));
+          return;
+        }
+        if (!d?.success || !d.peek) return;
         setBrandInfo({ businessName: d.businessName || '', logoUrl: d.logoUrl || '', primaryColor: d.primaryColor || '' });
         learnLang(d);
         setPeekAppt(d.appointment || null);

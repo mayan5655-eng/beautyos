@@ -927,7 +927,10 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
   const avgRating = reviews.length ? reviews.reduce((a, r) => a + (Number(r.rating) || 0), 0) / reviews.length : 0;
   const now = mounted ? new Date() : null;
   const weekHours = normalizeBusinessHours(settings);
-  const todayHours = now ? weekHours[now.getDay()] : null;
+  // "Today" is Israel's day, not the visitor's phone's: a client abroad (or a phone on UTC) saw "סגור היום" on an open Sunday
+  // (found by the e2e suite, 2026-12-26). The server-rendered /[slug] header already used Israel time.
+  const todayDow = now ? ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].indexOf(new Intl.DateTimeFormat("en-US", { timeZone: "Asia/Jerusalem", weekday: "short" }).format(now)) : -1;
+  const todayHours = now && todayDow >= 0 ? weekHours[todayDow] : null;
   const socials = [
     brand?.website && { key: "web", label: tr("אתר"), href: socialHref("https://", brand.website) },
     brand?.instagram && { key: "ig", label: tr("אינסטגרם"), href: socialHref("https://instagram.com/", brand.instagram) },
@@ -1354,7 +1357,7 @@ export default function BookingPage({ tenantId: tenantIdProp, initialSettings = 
                 )}
                 {(showAllHours ? [0, 1, 2, 3, 4, 5, 6] : []).map((d) => {
                   const v = weekHours[d];
-                  const today = !!now && d === now.getDay();
+                  const today = !!now && d === todayDow;
                   return (
                     <div key={d} style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "9px 12px", margin: "0 -12px", borderRadius:"var(--r-sm)", background: today ? "var(--pc-tint)" : "transparent", borderBottom: d < 6 ? `1px solid ${hair}` : "none" }}>
                       <span style={{ fontSize:"var(--t-md)", color: today ? deep : "var(--ink-2, #6B6275)", fontWeight: today ? 700 : 500 }}>{tr(DAYS_HE[d])}{today ? " · " + tr("היום") : ""}</span>
