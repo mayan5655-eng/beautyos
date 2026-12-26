@@ -87,6 +87,18 @@ export async function POST(request: Request) {
     if (!v.ok) return NextResponse.json({ success: false, error: v.error }, { status: v.status });
     tillAdjustments = v.adjustments as Record<string, unknown> | null;
   }
+  // A package session took a treatment off this amount: checked now (her package, this client, a session left) and stored with the link,
+  // so the server draws it when Grow says the link was paid, however late (2026-12-26 audit; the till's browser stopped asking after 4 minutes).
+  if (b.package != null) {
+    const pkId = String((b.package as Record<string, unknown> | null)?.packageId ?? '').trim();
+    if (!clientId || !/^[0-9a-f-]{36}$/i.test(pkId)) return NextResponse.json({ success: false, error: 'ניכוי החבילה לא תקין. הסירי אותו ונסי שוב.' }, { status: 400 });
+    const pk = await db.from('packages').select('id, client_id, active, used_sessions, total_sessions').eq('tenant_id', c.tenantId).eq('id', pkId).maybeSingle();
+    if (pk.error) return NextResponse.json({ success: false, error: 'שגיאה, נסי שוב' }, { status: 500 });
+    if (!pk.data || String(pk.data.client_id) !== clientId || pk.data.active === false || Number(pk.data.used_sessions) >= Number(pk.data.total_sessions)) {
+      return NextResponse.json({ success: false, error: 'בחבילה הזו כבר לא נשאר טיפול. פתחי את הקופה מחדש ונסי שוב.' }, { status: 409 });
+    }
+    tillAdjustments = { ...(tillAdjustments || {}), package: { package_id: pkId, client_id: clientId, appointment_id: appointmentId } };
+  }
   let held: { deps: NonNullable<ReturnType<typeof membershipDeps>>; reservationId: string } | null = null;
   if (b.membership != null) {
     const md = membershipDeps();
@@ -132,7 +144,7 @@ export async function POST(request: Request) {
   if (tillAdjustments) {
     try { stored = !!(await supabaseGrowRepo(db).tillAdjustmentsOf!(result.paymentId)); } catch { stored = false; }
   }
-  const t = tillAdjustments as { credit?: unknown; deposit?: unknown } | null;
-  const serverConsumes = { credit: stored && !!t?.credit, deposit: stored && !!t?.deposit };
+  const t = tillAdjustments as { credit?: unknown; deposit?: unknown; package?: unknown } | null;
+  const serverConsumes = { credit: stored && !!t?.credit, deposit: stored && !!t?.deposit, package: stored && !!t?.package };
   return NextResponse.json({ success: true, paymentId: result.paymentId, url: result.url, serverConsumes });
 }

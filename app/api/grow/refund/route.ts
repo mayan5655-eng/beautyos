@@ -15,6 +15,10 @@ import { APP_URL } from '@/lib/appUrl';
 import { resolveGrow } from '@/lib/grow/adapter';
 import { createLiveOps } from '@/lib/grow/ops';
 import { admin, caller, DEMO_NOTE } from '../_shared';
+import { restoreAfterVoid, supabaseVoidRestoreRepo } from '@/lib/grow/voidRestore';
+import { releaseForVoidedReceipt } from '@/lib/memberships';
+import { moneyAlert } from '@/lib/moneyAlert.js';
+import { membershipDeps } from '../../memberships/_deps';
 import { membershipRefunded } from '../../memberships/_deps';
 import { voucherOfPayment, voucherPartlyUsed, voidVoucherOfPayment, VOUCHER_USED_HE } from '@/lib/grow/voucherRefund';
 
@@ -96,6 +100,7 @@ export async function POST(request: Request) {
     // The money went back, so the payment leaves her takings through the normal void (and a legal credit note where one is due).
     const v = await db.from('receipt_voids').insert({ receipt_id: p.receipt_id, tenant_id: c.tenantId, reason: 'הוחזר ללקוחה דרך Grow' });
     if (v.error && !/duplicate|23505/i.test(`${v.error.code} ${v.error.message}`)) console.error('[grow] void of the refunded payment receipt failed:', p.id, v.error.message);
+    else await giveBackWhatTheSaleUsed(c, String(p.receipt_id));
   }
   // A client membership's month charged through this payment: its unused credits go with the money (lib/memberships.ts onPaymentRefunded).
   await membershipRefunded(c.tenantId, String(p.id));
@@ -103,4 +108,33 @@ export async function POST(request: Request) {
   await voidVoucherOfPayment(db, c.tenantId, String(p.id), now);
   console.log('[grow] refunded payment', p.id, 'tenant', c.tenantId);
   return NextResponse.json({ success: true, refundId: r.refundId, markedRefunded: !upd.error });
+}
+
+/**
+ * 2026-12-26 audit: the refund voids the sale, so it gives back what that sale used, exactly as the till's own void does
+ * (/api/grow/void-restore + /api/vouchers reverse_receipt): the booking deposit, client credit, a membership credit, and gift-voucher
+ * amounts that paid part of it. Before, only the link amount went back and the rest stayed spent. Each step is idempotent; a failure
+ * raises a money alert and never undoes the refund that already happened.
+ */
+async function giveBackWhatTheSaleUsed(c: Extract<Awaited<ReturnType<typeof caller>>, { tenantId: string }>, receiptId: string) {
+  const db = admin();
+  try {
+    const md = membershipDeps();
+    await restoreAfterVoid(supabaseVoidRestoreRepo(db), md ? (tenantId, rid) => releaseForVoidedReceipt(md, { tenantId, receiptId: rid }) : null, { tenantId: c.tenantId, receiptId });
+  } catch (e) {
+    console.error('[grow] refund: restore after void failed for receipt', receiptId, (e as Error)?.message);
+    await moneyAlert('grow:refund-restore', 'a refunded sale could not give back its deposit / credit / membership (retry from the till void is safe)', { tenantId: c.tenantId, receiptId }, { key: receiptId, severity: 'warning' }).catch(() => {});
+  }
+  try {
+    const led = await db.from('gift_voucher_ledger').select('id').eq('tenant_id', c.tenantId).eq('receipt_id', receiptId).eq('kind', 'redeem');
+    if (led.error || !led.data?.length) return;
+    const userId = (await c.session.auth.getUser()).data.user?.id ?? null;
+    for (const l of led.data as Array<{ id: string }>) {
+      const { error } = await db.rpc('gift_voucher_reverse', { p_tenant: c.tenantId, p_ledger: l.id, p_by: userId, p_note: 'התשלום הוחזר דרך Grow' });
+      if (error) throw new Error(error.message);
+    }
+  } catch (e) {
+    console.error('[grow] refund: voucher amount not returned for receipt', receiptId, (e as Error)?.message);
+    await moneyAlert('grow:refund-voucher', 'a refunded sale paid partly by a gift voucher did not return the voucher amount', { tenantId: c.tenantId, receiptId }, { key: receiptId, severity: 'warning' }).catch(() => {});
+  }
 }

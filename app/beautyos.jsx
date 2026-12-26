@@ -6205,7 +6205,11 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         .then(async r=>{const j=await r.json().catch(()=>null); if(!r.ok||!j?.success) throw new Error(j?.error||""); toast(tr("נוכה טיפול מהמנוי · {0}", [trv(j.label||"")]));})
         .catch((e)=>toast(e?.message?tr("התשלום נרשם, אבל הטיפול לא נוכה מהמנוי: {0}. בדקי בכרטיס הלקוחה.", [trv(e.message)]):tr("התשלום נרשם, אבל הטיפול לא נוכה מהמנוי. בדקי בכרטיס הלקוחה."),"error"));
     }
-    if (snap.pkg) {
+    // A Grow link that carried the package draw (snap.serverConsumes.package): the server drew it for this receipt; re-read the package.
+    if (snap.pkg && snap.serverConsumes?.package) {
+      const { data: fresh } = await supabase.from("packages").select("*").eq("id", snap.pkg.id).maybeSingle();
+      if (fresh) setPackages(prev => prev.map(x => x.id === snap.pkg.id ? fresh : x));
+    } else if (snap.pkg) {
       const fresh = await writePackageEntry(snap.pkg, -1, { appointmentId: snap.appt?.id || null, reason: "ניכוי בקופה" });
       if (!fresh) toast(tr("התשלום נרשם, אך הטיפול לא נוכה מהחבילה של {0}. נסי לפתוח את הקופה שוב ולנכות, או פני לתמיכה.", [snap.pkg.client_name]), "error");
     }
@@ -12773,7 +12777,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
             )}
  {!isDemoTenantId(settings?.tenant_id)&&(cashierAppt?.id||cashierClient?.id)&&(<GrowCashierCredit appointmentId={cashierAppt?.id||null} clientId={cashierClient?.id||null} pcTint={pcTint} onChange={setGrowAdj}/>)}
- {!isDemoTenantId(settings?.tenant_id)&&cashierTotal>0&&(<GrowChargePanel onWaiting={setGrowWaiting} onLinkOpen={(open)=>{setGrowLinkOpen(open);if(open)growLinkOk.current=false;}} creditUsed={growCreditUsed} depositUsed={growDepositUsed} amount={cashierTotal} description={cashierItems.map(i=>i.name).join(", ")} client={cashierClient} appointmentId={cashierAppt?.id||null} loyalty={loyaltyRewardLive?{reward:loyaltyCfg.reward,stampsUsed:loyaltyApplied.marker?.loyalty_every??loyaltyCfg.every}:null} membership={membershipAdj?{membershipId:membershipAdj.membershipId,service:membershipAdj.service}:null} pc={pc} pcTint={pcTint} toast={toast} onPaid={async(receiptId,sc)=>{await applyCashierAdjustments(String(receiptId),{serverConsumes:sc||null,depositUsed:growDepositUsed,creditUsed:growCreditUsed,appt:cashierAppt,client:cashierClient,pkg:drawFromPackage&&cashierPackage?cashierPackage:null,membership:membershipAdj,loyalty:loyaltyRewardLive,loyaltyMarked:false,loyaltyEvery:loyaltyRewardLive?loyaltyApplied.marker?.loyalty_every:null});try{const {data}=await supabase.from("receipts").select("*").eq("id",receiptId);if(data&&data[0])setReceipts(prev=>prev.some(x=>String(x.id)===String(data[0].id))?prev:[...prev,data[0]]);}catch{}}}/>)}
+ {!isDemoTenantId(settings?.tenant_id)&&cashierTotal>0&&(<GrowChargePanel onWaiting={setGrowWaiting} onLinkOpen={(open)=>{setGrowLinkOpen(open);if(open)growLinkOk.current=false;}} creditUsed={growCreditUsed} depositUsed={growDepositUsed} amount={cashierTotal} description={cashierItems.map(i=>i.name).join(", ")} client={cashierClient} appointmentId={cashierAppt?.id||null} loyalty={loyaltyRewardLive?{reward:loyaltyCfg.reward,stampsUsed:loyaltyApplied.marker?.loyalty_every??loyaltyCfg.every}:null} membership={membershipAdj?{membershipId:membershipAdj.membershipId,service:membershipAdj.service}:null} packageId={drawFromPackage&&cashierPackage?String(cashierPackage.id):null} pc={pc} pcTint={pcTint} toast={toast} onPaid={async(receiptId,sc)=>{await applyCashierAdjustments(String(receiptId),{serverConsumes:sc||null,depositUsed:growDepositUsed,creditUsed:growCreditUsed,appt:cashierAppt,client:cashierClient,pkg:drawFromPackage&&cashierPackage?cashierPackage:null,membership:membershipAdj,loyalty:loyaltyRewardLive,loyaltyMarked:false,loyaltyEvery:loyaltyRewardLive?loyaltyApplied.marker?.loyalty_every:null});try{const {data}=await supabase.from("receipts").select("*").eq("id",receiptId);if(data&&data[0])setReceipts(prev=>prev.some(x=>String(x.id)===String(data[0].id))?prev:[...prev,data[0]]);}catch{}}}/>)}
  <div style={{padding:"12px 14px",background:pcTint,borderRadius:"var(--r-md)",marginBottom:14}}>
  <div style={{display:"flex",justifyContent:"space-between",alignItems:"center"}}>
  <span style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",fontWeight:600}}>{tr("סה״כ לתשלום")}</span>

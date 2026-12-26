@@ -24,7 +24,7 @@ import { ensureVoucherForPayment } from '@/lib/giftVoucherIssue';
 import { VOUCHER_SERVICE_PREFIX } from '@/lib/giftVouchers';
 import { consumeReservation } from '@/lib/memberships';
 import { membershipDeps } from '../memberships/_deps';
-import { readTillAdjustments, consumeTillAdjustments } from '@/lib/grow/tillAdjustments';
+import { readTillAdjustments, drawPackageForLink, consumeTillAdjustments } from '@/lib/grow/tillAdjustments';
 
 export function cancelDeps(): Deps | null {
   const grow = resolveGrow(process.env, APP_URL);
@@ -132,6 +132,11 @@ export function tillAdjustHook(): (p: GrowPayment, receiptId: string) => Promise
     const raw = await repo.tillAdjustmentsOf!(p.id);
     const adj = readTillAdjustments(raw, p);
     if (!adj) return;
+    if (adj.package) {
+      const r = await drawPackageForLink(admin(), p, receiptId, adj.package);
+      if (r === 'full' || r === 'failed') await moneyAlert('grow:till-package', r === 'full' ? 'a paid Grow link was discounted for a package session, but the package has no session left' : 'a paid Grow link was discounted for a package session that could not be drawn', { paymentId: p.id, tenantId: p.tenant_id, packageId: adj.package.package_id }, { key: String(p.id) });
+      if (!adj.credit && !adj.deposit) return;
+    }
     const deps = cancelDeps();
     if (!deps) {
       await moneyAlert('grow:till-adjust', 'a paid Grow link carried client credit / a deposit but Grow is not configured to mark them used', { paymentId: p.id, tenantId: p.tenant_id }, { key: String(p.id) });

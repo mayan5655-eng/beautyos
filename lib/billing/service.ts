@@ -82,6 +82,8 @@ export type Subscription = {
 export type TenantRow = { id: string; name: string | null; plan_status: string | null; trial_ends_at: string | null; plan_price: number | string | null;
   /** Her signup date, which decides the launch price once LAUNCH_PRICE_CUTOFF_ISO is set. */
   created_at?: string | null;
+  /** A hand-activated plan's paid-through date (admin "activate", lib/manualPlans.ts); cleared once a subscription keeps her open. */
+  paid_until?: string | null;
   /** Her mobile, the payer Grow requires on every token charge (lib/grow/ops.ts chargeToken refuses without one). The same source as
    *  the card page (app/api/billing/card): settings.automations.owner_phone, else settings.business_phone. */
   phone?: string | null };
@@ -236,8 +238,9 @@ export function nextRetryAt(sub: Subscription): Date | null {
 
 async function makeActive(d: Deps, tenantId: string) {
   const t = await d.repo.getTenant(tenantId);
-  // 'paused' is an arrangement, never overridden; 'active' needs nothing.
-  if (t && (t.plan_status === 'expired' || t.plan_status === 'trial')) await d.repo.setPlanStatus(tenantId, 'active');
+  // 'paused' is an arrangement, never overridden. An 'active' plan still carrying a hand-set paid_until has it cleared (setPlanStatus
+  // 'active' does that): from now the subscription keeps her open, and a stale paid_until would otherwise close her while she pays.
+  if (t && (t.plan_status === 'expired' || t.plan_status === 'trial' || (t.plan_status === 'active' && t.paid_until))) await d.repo.setPlanStatus(tenantId, 'active');
 }
 
 async function blockTenant(d: Deps, tenantId: string) {
@@ -723,17 +726,25 @@ export async function saveCard(d: Deps, tenantId: string, card: { tokenRef: stri
     return { subscription: { ...sub, ...cardFields, status: 'active', failed_attempts: 0, past_due_since: null, canceled_at: null, ends_at: null }, charged: null };
   }
 
+  // Blocked as the screen shows it (planState): a stored 'expired', but also a trial whose end has passed while plan_status still says
+  // 'trial', or a hand-activated plan past its paid_until. Checking the stored status alone left a trial that had just ended locked out
+  // with her card saved and nothing charged for a month (2026-12-26 audit).
+  const lapsed = !!tenant && planState(tenant, now).status === 'expired';
   if (!sub) {
     const trialEnd = tenant?.plan_status === 'trial' && tenant.trial_ends_at && ms(tenant.trial_ends_at) > now.getTime() ? iso(new Date(tenant.trial_ends_at)) : null;
-    const blocked = tenant?.plan_status === 'expired';
+    const blocked = lapsed;
+    // A hand-activated plan still inside its paid_until: the first charge falls when what she paid ends, not a month from today.
+    const paidUntil = !blocked && tenant?.plan_status === 'active' && tenant.paid_until && ms(tenant.paid_until) > now.getTime() ? iso(new Date(tenant.paid_until)) : null;
     sub = await d.repo.insertSub({
       tenant_id: tenantId, price: priceOf(tenant),
       status: trialEnd ? 'trialing' : 'active',
-      // trialing: the trial's end; blocked: due now; already active: a month from now (nothing is charged for the month she already has)
-      next_charge_at: trialEnd || (blocked ? iso(now) : iso(addMonths(now, 1))),
+      // trialing: the trial's end; blocked: due now; paid by hand: when that ends; already active: a month from now
+      next_charge_at: trialEnd || (blocked ? iso(now) : paidUntil || iso(addMonths(now, 1))),
       ...cardFields, failed_attempts: 0, past_due_since: null, last_attempt_at: null, canceled_at: null, ends_at: null,
     });
     if (blocked) return { subscription: sub, charged: await attempt(d, sub, tenant, now, now) };
+    // The subscription now keeps her open: clear the hand-set date so the manual sweep and planState() never close her while she pays.
+    if (tenant?.plan_status === 'active' && tenant.paid_until) await d.repo.setPlanStatus(tenantId, 'active');
     return { subscription: await d.repo.getSub(tenantId) as Subscription, charged: null };
   }
 
@@ -748,7 +759,7 @@ export async function saveCard(d: Deps, tenantId: string, card: { tokenRef: stri
   }
 
   // Past due, cancelled and over, or blocked: she is paying to get back in. The new month starts now.
-  const owes = sub.status === 'past_due' || sub.status === 'canceled' || tenant?.plan_status === 'expired';
+  const owes = sub.status === 'past_due' || sub.status === 'canceled' || tenant?.plan_status === 'expired' || lapsed;
   if (owes) {
     const fresh = { ...sub, failed_attempts: sub.status === 'past_due' ? sub.failed_attempts : 0 };
     const out = await attempt(d, fresh, tenant, now, now);

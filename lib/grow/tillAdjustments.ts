@@ -18,6 +18,8 @@ import type { Deps as CancelDeps } from './cancelFees.ts';
 export type TillAdjustments = {
   credit?: { client_id: string; amount: number } | null;
   deposit?: { appointment_id: string; used: number } | null;
+  /** A package session the till drew for this visit (2026-12-26 audit): drawn by the server when the link is paid, however late. */
+  package?: { package_id: string; client_id: string; appointment_id: string | null } | null;
 };
 
 const MAX = 20000;
@@ -88,7 +90,12 @@ export function readTillAdjustments(raw: unknown, p: { client_id: string | null;
     const used = money(dp.used);
     if (used !== null) out.deposit = { appointment_id: String(p.appointment_id), used };
   }
-  return out.credit || out.deposit ? out : null;
+  const pk = r.package as Record<string, unknown> | null | undefined;
+  if (pk && typeof pk === 'object' && p.client_id && String(pk.client_id ?? '') === String(p.client_id) && /^[0-9a-f-]{36}$/i.test(String(pk.package_id ?? ''))) {
+    const appt = pk.appointment_id != null && p.appointment_id && String(pk.appointment_id) === String(p.appointment_id) ? String(p.appointment_id) : null;
+    out.package = { package_id: String(pk.package_id), client_id: String(p.client_id), appointment_id: appt };
+  }
+  return out.credit || out.deposit || out.package ? out : null;
 }
 
 export type ConsumeReport = { credit: 'none' | 'used' | 'short'; deposit: 'none' | 'applied' | 'elsewhere' };
@@ -118,4 +125,25 @@ export async function consumeTillAdjustments(
     if (out.deposit === 'elsewhere') await alert('a paid Grow link took the booking deposit off, but the deposit was already used on another receipt', { paymentId: p.id, tenantId: p.tenant_id, appointmentId: adj.deposit.appointment_id });
   }
   return out;
+}
+
+/** The reason written on a server-side package draw; it names the receipt, so a retried callback finds its own draw and adds no second. */
+export const packageDrawReason = (receiptId: string) => `ניכוי בקופה (תשלום בקישור) · ${receiptId}`;
+
+/**
+ * The link was paid: draw the package session it was discounted for. Idempotent by the receipt (the reason names it) and, with a visit, by
+ * the database's one-draw-per-appointment index. Returns 'drawn' | 'already' | 'full' | 'failed'.
+ */
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+export async function drawPackageForLink(db: any, p: { id: string; tenant_id: string }, receiptId: string, pk: NonNullable<TillAdjustments['package']>): Promise<'drawn' | 'already' | 'full' | 'failed'> {
+  const reason = packageDrawReason(receiptId);
+  const prior = await db.from('package_entries').select('id').eq('tenant_id', p.tenant_id).eq('package_id', pk.package_id).eq('reason', reason).limit(1);
+  if (prior.error) return 'failed';
+  if (prior.data?.length) return 'already';
+  const row = await db.from('packages').select('id, client_id, used_sessions, total_sessions').eq('tenant_id', p.tenant_id).eq('id', pk.package_id).maybeSingle();
+  if (row.error || !row.data || String(row.data.client_id) !== pk.client_id) return 'failed';
+  if (Number(row.data.used_sessions) >= Number(row.data.total_sessions)) return 'full';
+  const ins = await db.from('package_entries').insert({ tenant_id: p.tenant_id, package_id: pk.package_id, appointment_id: pk.appointment_id, delta: -1, reason });
+  if (ins.error) return /23505|duplicate/i.test(`${ins.error.code} ${ins.error.message}`) ? 'already' : 'failed';
+  return 'drawn';
 }

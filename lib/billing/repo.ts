@@ -76,7 +76,10 @@ export function supabaseBillingRepo(db: SupabaseClient): BillingRepo {
       return (data || []).map(payOf);
     },
     async getTenant(tenantId) {
-      const { data, error } = await db.from('tenants').select('id, name, plan_status, trial_ends_at, plan_price, created_at').eq('id', tenantId).maybeSingle();
+      // paid_until (a hand-activated plan, lib/manualPlans.ts) is read so saving a card and charging see the same lock planState() shows;
+      // until that column exists the row is read without it.
+      let { data, error } = await db.from('tenants').select('id, name, plan_status, trial_ends_at, plan_price, created_at, paid_until').eq('id', tenantId).maybeSingle();
+      if (error && (error.code === '42703' || error.code === 'PGRST204' || /paid_until/i.test(error.message || ''))) ({ data, error } = await db.from('tenants').select('id, name, plan_status, trial_ends_at, plan_price, created_at').eq('id', tenantId).maybeSingle());
       if (error) fail(error, 'getTenant');
       if (!data) return null;
       // The payer's phone for the token charge: the same source as the card page (app/api/billing/card). A read failure leaves it

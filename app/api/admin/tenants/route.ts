@@ -167,6 +167,14 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: 'העדכון לא בוצע' }, { status: 500 })
   }
 
+  // 2026-12-26 audit: a card saved during the trial left a 'trialing' subscription whose first charge is the OLD trial end. Extending
+  // the trial moves that charge too, or the daily run would charge her on the old date and the extra days would be lost.
+  if (action === 'extend' && typeof patch.trial_ends_at === 'string') {
+    const mv = await db.from('billing_subscriptions').update({ next_charge_at: patch.trial_ends_at, updated_at: new Date().toISOString() })
+      .eq('tenant_id', tenantId).eq('status', 'trialing')
+    if (mv.error) console.error('[admin/tenants] moving the first charge failed:', mv.error.message)
+  }
+
   console.log(
     `[admin/tenants] ${admin.userId} performed "${action}" on tenant ${tenantId} -> ${updated.plan_status}`
   )

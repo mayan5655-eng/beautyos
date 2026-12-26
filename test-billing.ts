@@ -48,7 +48,7 @@ function world(start: string) {
     async findOpenAttempt(subId, period) { return [...payments].reverse().find((p) => p.subscription_id === subId && p.period_start === period && (p.status === 'pending' || p.status === 'unknown')) || null; },
     async pendingInvoices() { return payments.filter((p) => p.status === 'succeeded' && p.kind === 'subscription' && p.invoice_status === 'pending'); },
     async getTenant(id) { return tenants.get(id) || null; },
-    async setPlanStatus(id, status) { tenants.get(id)!.plan_status = status; },
+    async setPlanStatus(id, status) { const t = tenants.get(id)!; t.plan_status = status; if (status === 'active') t.paid_until = null; },
   };
   const adapters = createMockAdapters('https://preview.kalmea.test', (t) => `signed:${t}`);
   const deps = (over: Partial<Deps> = {}): Deps => ({ repo, payments: adapters.payments, invoicing: adapters.invoicing, now: () => now, ...over });
@@ -405,6 +405,35 @@ await ok('founder: saving a card charges nothing, the subscription is price 0, a
   // Updating the card later: still nothing charged, and the row is clean and active again.
   const again = await saveCard(w.deps(), T, OK());
   assert.equal(again.charged, null); assert.equal(again.subscription.status, 'active'); assert.equal(w.payments.length, 0);
+});
+
+// ── 2026-12-26 audit: a card saved once the trial has ended, and a hand-activated plan ────────────────
+await ok('a trial that ended (plan_status still "trial") is blocked: saving a card charges now and opens her at once', async () => {
+  const w = world('2026-11-12T08:00:00Z');
+  w.addTenant(T, { plan_status: 'trial', trial_ends_at: '2026-11-10T08:00:00Z', plan_price: 349 });
+  const r = await saveCard(w.deps(), T, OK());
+  assert.equal(r.charged, 'charged', 'she is paying to get back in: charged now, not in a month');
+  assert.equal(w.tenants.get(T)!.plan_status, 'active');
+  assert.equal(w.payments.filter((p) => p.status === 'succeeded').length, 1);
+});
+
+await ok('a hand-activated plan that saves a card: first charge when what she paid ends, and paid_until is cleared so she is never closed while paying', async () => {
+  const w = world('2026-11-01T08:00:00Z');
+  w.addTenant(T, { plan_status: 'active', trial_ends_at: null, plan_price: 349, paid_until: '2026-11-20T08:00:00Z' });
+  const r = await saveCard(w.deps(), T, OK());
+  assert.equal(r.charged, null);
+  assert.equal(r.subscription.next_charge_at, '2026-11-20T08:00:00.000Z');
+  assert.equal(w.tenants.get(T)!.paid_until, null);
+  for (let i = 0; i < 40; i++) { w.plus(1); await runDue(w.deps()); }
+  assert.equal(w.tenants.get(T)!.plan_status, 'active');
+});
+
+await ok('a hand-activated plan already past paid_until + grace is blocked: saving a card charges now', async () => {
+  const w = world('2026-12-01T08:00:00Z');
+  w.addTenant(T, { plan_status: 'active', trial_ends_at: null, plan_price: 349, paid_until: '2026-11-01T08:00:00Z' });
+  const r = await saveCard(w.deps(), T, OK());
+  assert.equal(r.charged, 'charged');
+  assert.equal(w.tenants.get(T)!.paid_until, null);
 });
 
 console.log(`billing: ${n} ok`);
