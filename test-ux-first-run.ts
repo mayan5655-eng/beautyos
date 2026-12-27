@@ -8,7 +8,7 @@ let n = 0;
 const ok = (name: string, fn: () => void) => { fn(); n++; console.log('ok -', name); };
 
 ok('the header inquiries badge is a labelled button, not a bare number', () => {
-  const m = app.match(/<button type="button" data-testid="header-leads-badge"[^\n]*/);
+  const m = app.match(/<button type="button" (?:className="hit44" )?data-testid="header-leads-badge"[^\n]*/);
   assert.ok(m, 'badge button exists');
   assert.match(m![0], /aria-label=/);
   assert.match(m![0], /tr\("\{0\} פניות",\[newLeadsCount\]\)/, 'visible text says what the number counts');

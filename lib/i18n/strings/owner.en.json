@@ -4554,5 +4554,10 @@
  "לקוחה ענתה: {0}": "A client replied: {0}",
  "⚠ ייתכן שכבר נשלחה · כדאי לבדוק בוואטסאפ לפני ששולחים שוב": "⚠ It may already have been sent · check in WhatsApp before sending again",
  "עד החידוש לא נשלחות תזכורות ללקוחות שכבר קבעו תור, ודף ההזמנות שלך לא מקבל תורים חדשים. הכול חוזר לפעול ברגע שתחדשי.": "Until you renew, clients who have already booked get no reminders, and your booking page takes no new appointments. Everything starts working again the moment you renew.",
- "דף ההזמנות שלך עדיין פתוח ללקוחות עד {0}, כדי שאף לקוחה לא תיתקע. תורים חדשים נשמרים ביומן ומחכים לך כשתחדשי. עד אז גם הלקוחות שכבר קבעו תור ממשיכות לקבל תזכורות. אחרי התאריך הזה הדף מפסיק לקבל תורים חדשים והתזכורות נעצרות, עד החידוש.": "Your booking page is still open to clients until {0}, so no client gets stuck. New appointments are saved in the calendar and wait for you when you renew. Until then, clients who have already booked keep getting reminders too. After that date the page stops taking new appointments and reminders stop, until you renew."
+ "דף ההזמנות שלך עדיין פתוח ללקוחות עד {0}, כדי שאף לקוחה לא תיתקע. תורים חדשים נשמרים ביומן ומחכים לך כשתחדשי. עד אז גם הלקוחות שכבר קבעו תור ממשיכות לקבל תזכורות. אחרי התאריך הזה הדף מפסיק לקבל תורים חדשים והתזכורות נעצרות, עד החידוש.": "Your booking page is still open to clients until {0}, so no client gets stuck. New appointments are saved in the calendar and wait for you when you renew. Until then, clients who have already booked keep getting reminders too. After that date the page stops taking new appointments and reminders stop, until you renew.",
+ "ההוצאות": "Expenses",
+ "הטפסים": "Forms",
+ "הפניות": "Inquiries",
+ "רשימת ההמתנה": "Waitlist",
+ "חלק מההיסטוריה לא נטען ({0}), כי יש יותר מ-{1} רשומות. מה שמוצג חלקי, וגם סכומים שמחושבים ממנו. כתבי לנו ונטפל בזה.": "Part of your history did not load ({0}), because there are more than {1} records. What you see is partial, and so are totals calculated from it. Write to us and we will sort it out."
 }

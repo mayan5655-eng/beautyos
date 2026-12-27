@@ -73,7 +73,7 @@ export default function LandingV2({ signedIn = false, lang = "he" }) {
         <span className="b"><Image src="/kalmea-wordmark.png" alt="Kalmea" width={600} height={176} priority /></span>
         <span className="r">
           <span className="lng" data-testid="landing-langs">
-            {LANGS.filter((l) => l !== lang).map((l) => <Link key={l} href={sitePath("/", l)} hrefLang={l} lang={l} dir={dirOf(l)}>{LANG_LABELS[l]}</Link>)}
+            {LANGS.filter((l) => l !== lang).map((l) => <Link key={l} className="hit44" href={sitePath("/", l)} hrefLang={l} lang={l} dir={dirOf(l)}>{LANG_LABELS[l]}</Link>)}
           </span>
           <Link href={signedIn ? "/dashboard" : loginHref} className="login">{signedIn ? tr("כניסה למערכת") : tr("להתחבר")}</Link>
           <Link href={signupHref} className="pill a">{tr("התחילי בחינם")}</Link>

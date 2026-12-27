@@ -230,7 +230,7 @@ export default async function LandingPage({ signedIn = false, lang = "he" }) {
         <span className="r">
           {/* The same page in the other two languages, each named in its own script. Visible on a phone too. */}
           <span className="lng" data-testid="landing-langs">
-            {LANGS.filter((l) => l !== lang).map((l) => <Link key={l} href={sitePath("/", l)} hrefLang={l} lang={l} dir={dirOf(l)}>{LANG_LABELS[l]}</Link>)}
+            {LANGS.filter((l) => l !== lang).map((l) => <Link key={l} className="hit44" href={sitePath("/", l)} hrefLang={l} lang={l} dir={dirOf(l)}>{LANG_LABELS[l]}</Link>)}
           </span>
           <Link href={signedIn ? "/dashboard" : loginHref} className="login">{signedIn ? tr("כניסה למערכת") : tr("להתחבר")}</Link>
           <Link href={signupHref} className="pill a">{tr("התחילי בחינם")}</Link>
@@ -435,7 +435,7 @@ export default async function LandingPage({ signedIn = false, lang = "he" }) {
               <p className="sb" data-testid="price-final">{tr("זה המחיר הסופי, בלי תוספת מע״מ.")}</p>
               {/* True: Kalmea charges only the subscription. Card clearing fees, once she connects Grow, go to Grow (lib/growPricing.ts). */}
               <p className="sb" data-testid="price-no-cut">{tr("Kalmea לא לוקחת אחוזים מהמכירות שלך")}</p>
-              {claims.deposits && <p className="sb" data-testid="price-clearing-note" style={{ fontSize: 13, opacity: .8 }}>{tr("אם תחברי סליקת אשראי, העמלה עליה היא של Grow, לא של Kalmea.")}</p>}
+              {claims.deposits && <p className="sb" data-testid="price-clearing-note" style={{ fontSize: "var(--t-xs)", opacity: .8 }}>{tr("אם תחברי סליקת אשראי, העמלה עליה היא של Grow, לא של Kalmea.")}</p>}
               {/* The yearly plan, only with NEXT_PUBLIC_ANNUAL_PLAN=1 (its price is pending the owner's confirmation, lib/pricing.ts). */}
               {annualPlanEnabled() && <p className="sb" data-testid="price-annual">{he ? annualOfferHe(PLAN_PRICES.launch) : tr("תשלום שנתי: {0} לשנה, {1} חודשים מתנה", [priceHe(annualPriceOf(PLAN_PRICES.launch)), 12 - ANNUAL_MONTHS_PAID])}</p>}
               <ul>

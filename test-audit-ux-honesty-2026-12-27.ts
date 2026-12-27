@@ -48,4 +48,53 @@ await ok('MD-18: a price is glued to its ₪ with a no-break space, and isolated
   assert.match(src('./app/LandingPage.jsx'), /<bdi>\{priceHe\(PLAN_PRICES\.launch\)\}<\/bdi>/);
 });
 
+await ok('MD-19: the small controls get a 44px hit area without a new look', () => {
+  const css = src('./app/globals.css');
+  assert.match(css, /\.hit44::before \{[^}]*width: max\(100%, 44px\); height: max\(100%, 44px\)/);
+  const app = src('./app/beautyos.jsx');
+  assert.match(app, /className="hit44" data-testid="header-leads-badge"/);
+  assert.match(app, /setCalView\("day"\)\} style=\{\{[^}]*minHeight:44/);
+  assert.match(app, /setCalView\("week"\)\} style=\{\{[^}]*minHeight:44/);
+  assert.match(app, /setQueueDismissed\([^]*?padding:"7px 12px",minHeight:44/);
+  assert.match(app, /className="hit44" onClick=\{\(\)=>toggleOffering\(o\)\}/);
+  assert.match(app, /className="hit44" onClick=\{\(\)=>toggleReviewHidden\(rv\)\}/);
+  assert.match(app, /<a href="\/signup" style=\{\{flexShrink:0,padding:"8px 16px",minHeight:44,/);
+  for (const f of ['./app/landing/LandingV2.jsx', './app/LandingPage.jsx']) assert.match(src(f), /<Link key=\{l\} className="hit44" href=\{sitePath\("\/", l\)\}/);
+});
+
+await ok('LO-12: the help bubble does not cover the last card; phone numbers are isolated left to right', () => {
+  const app = src('./app/beautyos.jsx');
+  assert.match(app, /className="app-main" style=\{\{[^}]*padding:"28px 30px 80px"/);
+  assert.match(app, /ref=\{weekScrollRef\} style=\{\{[^}]*paddingBottom:64/);
+  assert.match(app, /\{client\.phone&&<><bdi dir="ltr">\{fmtPhone\(client\.phone\)\}<\/bdi>/);
+  assert.match(app, /\{lead\.phone&&<><bdi dir="ltr">\{fmtPhone\(lead\.phone\)\}<\/bdi>/);
+  assert.ok(!/`\$\{fmtPhone\(/.test(app), 'no phone glued into a template string');
+});
+
+await ok('MD-16: a read stopped at the ceiling leaves a notice on screen, from the boot and from both background reads', () => {
+  const app = src('./app/beautyos.jsx');
+  assert.match(app, /const \[truncatedReads, setTruncatedReads\] = useState\(\[\]\)/);
+  assert.match(app, /if \(res\?\.truncated\) noteTruncated\(\[name\]\)/, 'loadDeferred');
+  assert.match(app, /noteTruncated\(\[oa\?\.truncated && "appointments", orc\?\.truncated && "receipts", ld\?\.truncated && "leads"\]\)/, 'loadHistory');
+  assert.match(app, /noteTruncated\(partialReads\.filter\(\(n\) => res\[n\]\.truncated\)\)/, 'the boot');
+  assert.match(app, /truncatedReads\.length>0&&\([\s\S]{0,40}data-testid="truncated-notice"/);
+});
+
+await ok('MD-17: appointments per client come from one Map; the advisor clock lives in its own bubble', async () => {
+  const app = src('./app/beautyos.jsx');
+  assert.match(app, /const apptsByClient = useMemo\(/);
+  assert.match(app, /const getClientAppts = \(cid\) => \(apptsByClient\.get\(String\(cid\)\) \|\| \[\]\)\.slice\(\);/);
+  assert.ok(!/appointments\.filter\(a=>String\(a\.client_id\)===String\(cid\)\)/.test(app));
+  // The same answer as the filter it replaced, order kept, and a fresh array each time (callers sort in place).
+  const appts = [{ id: 1, client_id: 'a' }, { id: 2, client_id: 7 }, { id: 3, client_id: 'a' }, { id: 4, client_id: '7' }, { id: 5, client_id: null }];
+  const m = new Map<string, typeof appts>();
+  for (const a of appts) { const k = String(a.client_id); const l = m.get(k); if (l) l.push(a); else m.set(k, [a]); }
+  const get = (cid: unknown) => (m.get(String(cid)) || []).slice();
+  for (const cid of ['a', 7, '7', 'none', null]) assert.deepEqual(get(cid), appts.filter((a) => String(a.client_id) === String(cid)));
+  assert.notEqual(get('a'), get('a'));
+  assert.match(app, /function AdvisorWaitBubble\(\) \{/);
+  assert.match(app, /<AdvisorWaitBubble\/>/);
+  assert.ok(!/setAdvisorWaitSec\(0\)/.test(app), 'the parent no longer holds the 1s clock');
+});
+
 console.log(`audit ux/honesty 2026-12-27: ${n} passed`);

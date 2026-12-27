@@ -83,7 +83,7 @@ function dayWordFor(dateStr) {
   return diff === 0 ? " היום" : diff === 1 ? " מחר" : "";
 }
 import { resizeImage, IMAGE_PRESETS, MAX_SOURCE_BYTES, TOO_LARGE_SOURCE_HE, COULD_NOT_SHRINK_HE, notUploadable } from "@/lib/imageResize";
-import { readAllRows } from "@/lib/pagedRead";
+import { readAllRows, CEILING as READ_CEILING } from "@/lib/pagedRead";
 import { historyCutoff, mergeById } from "@/lib/historyWindow";
 import { advisorWaitLine } from "@/lib/advisorWait";
 import { defaultHowIWork, defaultHeroHeadline, defaultValueProps } from "@/lib/branding";
@@ -487,6 +487,22 @@ const planAllows = (plan, feature) => {
 };
 // A stored phone the way she writes it ("052-111-1111"), not the e164 digits bookings store ("972521111111").
 const fmtPhone = (p) => displayPhone(p) || p || "";
+// The advisor thinks for several seconds before its first word. The bubble clocks the wait so it can change and show how long it has
+// been (lib/advisorWait.js) instead of sitting on one static line that looks like a hang. It is shown only while she waits, so the
+// clock starts when it mounts and stops when it goes. Its own state (audit 2026-12-27 MD-17): the 1s tick used to re-render the whole
+// dashboard every second of every wait.
+function AdvisorWaitBubble() {
+  const [advisorWaitSec, setAdvisorWaitSec] = useState(0); // seconds since she asked, until the first word
+  useEffect(() => {
+    const t0 = Date.now();
+    const id = setInterval(() => setAdvisorWaitSec(Math.floor((Date.now() - t0) / 1000)), 1000);
+    return () => clearInterval(id);
+  }, []);
+  return <div style={{alignSelf:"flex-end",background:"var(--surface-2)",border:"1px solid var(--line)",borderRadius:"16px 16px 4px 16px",padding:"11px 16px",fontSize:"var(--t-sm)",color:"var(--ink-2)"}} role="status" aria-live="polite">{advisorWaitLine(advisorWaitSec)}</div>;
+}
+// The words for a table whose read stopped at the ceiling (the truncated-history notice, MD-16). Called at render, in her language.
+const truncatedLabel = (name) => ({ appointments: tr("התורים"), clients: tr("הלקוחות"), receipts: tr("אישורי התשלום"), receipt_voids: tr("ביטולי אישורי התשלום"),
+  packages: tr("החבילות"), forms: tr("הטפסים"), expenses: tr("ההוצאות"), waitlist: tr("רשימת ההמתנה"), leads: tr("הפניות") }[name] || name);
 // "רגיל" is what the seeded and imported clients carry; the sixth option used to be a misspelt non-word (2026-10-23 pass).
 const SKIN_TYPES = ["רגיל","יבש","שמן","מעורב","רגיש","נוטה לאקנה"];
 const STATUS_COLORS = {"VIP":"#C9A24B","active":"var(--success)","cold":"var(--ink-3)","hot":"#C68A5E"};
@@ -960,6 +976,11 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   // first screen is on (loadHistory), so a business with years of data sees her day straight away. See lib/historyWindow.js.
   const [deferred, setDeferred] = useState({ forms: "loading", expenses: "loading", waitlist: "loading", history: "loading", leads: "loading" });
   const historyReady = deferred.history === "ok";
+  // Tables whose read stopped at the ceiling (lib/pagedRead.js truncated:true, past 50,000 rows). Audit 2026-12-27 MD-16: the boot only
+  // toasted it and the background reads only logged it, so she could work from a partial history without knowing. Now a quiet notice
+  // stays on screen until she closes it. Keys are table names; the words come from truncatedLabel below.
+  const [truncatedReads, setTruncatedReads] = useState([]);
+  const noteTruncated = (names) => { const add = names.filter(Boolean); if (add.length) setTruncatedReads(prev => [...new Set([...prev, ...add])]); };
   const [histSlow, setHistSlow] = useState(false);
   useEffect(() => {
     if (deferred.history !== "loading") { setHistSlow(false); return; }
@@ -1152,7 +1173,6 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
   const [advisorMessages, setAdvisorMessages] = useState(null); // null = not loaded yet
   const [advisorInput,    setAdvisorInput]    = useState("");
   const [advisorSending,  setAdvisorSending]  = useState(false);
-  const [advisorWaitSec,  setAdvisorWaitSec]  = useState(0); // seconds since she asked, until the first word
   // Subscription plan of the logged-in business: none | basic | pro | premium.
   // Loaded in loadAll; NOT used to gate anything yet.
   const [currentPlan,     setCurrentPlan]     = useState("none");
@@ -2645,16 +2665,6 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
     /* eslint-disable-next-line */
   }, [activeTab]);
 
-  // The advisor thinks for several seconds before its first word. Clock the wait,
-  // so the bubble can change and show how long it has been (lib/advisorWait.js)
-  // instead of sitting on one static line that looks like a hang.
-  useEffect(() => {
-    if (!advisorSending) { setAdvisorWaitSec(0); return undefined; }
-    const t0 = Date.now();
-    const id = setInterval(() => setAdvisorWaitSec(Math.floor((Date.now() - t0) / 1000)), 1000);
-    return () => clearInterval(id);
-  }, [advisorSending]);
-
   // Keep the advisor chat scrolled to the latest message.
   useEffect(() => {
     const el = document.getElementById("advisor-scroll");
@@ -2676,6 +2686,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
       ]);
       const take = (name, res, set) => {
         // A read that stopped short (complete:false) is an error, not a shorter list.
+        if (res?.truncated) noteTruncated([name]);
         if (res?.error || res?.complete === false) {
           console.error(`[BeautyOS] loadDeferred: ${name} failed`, res.error || `${res.fetched}/${res.total}`);
           try { Sentry.captureException(new Error(`loadDeferred ${name} — ${res.error?.message || "incomplete"}`)); } catch {}
@@ -2714,6 +2725,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
       if (okRead(oa)) setAppointments(prev => mergeById(prev, oa.data));
       if (okRead(orc)) setReceipts(prev => mergeById(prev, orc.data));
       if (okRead(ld)) setLeads(prev => mergeById(prev, ld.data.map(normalizeLeadRow)));
+      noteTruncated([oa?.truncated && "appointments", orc?.truncated && "receipts", ld?.truncated && "leads"]);
       for (const [name, r] of [["appointments", oa], ["receipts", orc], ["leads", ld]]) {
         if (!okRead(r)) {
           console.error(`[BeautyOS] loadHistory: ${name} not fully read`, r.error || `${r.fetched}/${r.total}`);
@@ -2902,6 +2914,7 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
         console.error("[BeautyOS] loadAll: incomplete read", partialReads.map((n) => `${n} ${res[n].fetched}/${res[n].total}`).join(", "));
         try { Sentry.captureException(new Error(`loadAll incomplete: ${partialReads.map((n) => `${n} ${res[n].fetched}/${res[n].total}`).join(", ")}`)); } catch {}
         toast(tr("לא נטענה כל ההיסטוריה של {0} - מה שמוצג חלקי. כתבי לנו ונטפל בזה.", [partialReads.map((n) => PARTIAL_HE[n]).join(" ו")]), "error");
+        noteTruncated(partialReads.filter((n) => res[n].truncated));
       }
 
       // The two capped reads are capped ON PURPOSE (a queue she works through, the
@@ -3110,7 +3123,18 @@ export default function BeautyOS({ ownerEntry = null } = {}) {
     return m;
   }, [liveRcpts]);
   const getClientTotal = (cid) => clientTotalById.get(String(cid)) || 0;
-  const getClientAppts = (cid) => appointments.filter(a=>String(a.client_id)===String(cid));
+  // One pass over the appointments, then a lookup per client (audit 2026-12-27 MD-17): the client list called a full filter of every
+  // appointment for each row it drew. Same order as the filter it replaces; a copy is returned because callers sort it in place.
+  const apptsByClient = useMemo(() => {
+    const m = new Map();
+    for (const a of appointments) {
+      const k = String(a.client_id);
+      const list = m.get(k);
+      if (list) list.push(a); else m.set(k, [a]);
+    }
+    return m;
+  }, [appointments]);
+  const getClientAppts = (cid) => (apptsByClient.get(String(cid)) || []).slice();
   const getClientForms = (cid) => forms.filter(f=>String(f.client_id)===String(cid));
   const getClientReceipts = (cid) => receipts.filter(r=>String(r.client_id)===String(cid));
   const getClientPackages = (cid) => packages.filter(p=>String(p.client_id)===String(cid)&&p.active);
@@ -9500,7 +9524,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <BrandImage src={LOGO_COMPACT} alt="Kalmea" width={116} height={34} style={{width:"auto",height:34,display:"block"}}/>
  </div>
           {/* UX pass 2026-11-18: was a bare number nobody could read ("4" what?). Now a real button that says what it is. */}
-          {newLeadsCount>0&&viewAllowsTab(settings,"leads")&&<button type="button" data-testid="header-leads-badge" onClick={()=>setActiveTab("leads")} aria-label={newLeadsCount===1?tr("פנייה חדשה אחת"):tr("{0} פניות חדשות",[newLeadsCount])} style={{background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)",fontWeight:700,padding:"3px 10px",border:"none",borderRadius:"var(--r-lg)",cursor:"pointer",boxShadow:"var(--shadow-accent)",fontFamily:"inherit",whiteSpace:"nowrap"}}>{newLeadsCount===1?tr("פנייה חדשה"):tr("{0} פניות",[newLeadsCount])}</button>}
+          {newLeadsCount>0&&viewAllowsTab(settings,"leads")&&<button type="button" className="hit44" data-testid="header-leads-badge" onClick={()=>setActiveTab("leads")} aria-label={newLeadsCount===1?tr("פנייה חדשה אחת"):tr("{0} פניות חדשות",[newLeadsCount])} style={{background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)",fontWeight:700,padding:"3px 10px",border:"none",borderRadius:"var(--r-lg)",cursor:"pointer",boxShadow:"var(--shadow-accent)",fontFamily:"inherit",whiteSpace:"nowrap"}}>{newLeadsCount===1?tr("פנייה חדשה"):tr("{0} פניות",[newLeadsCount])}</button>}
           {tomorrowCancelled>0&&!tillOnly&&<span className="desktop-only" style={{background:"var(--danger)",color:"var(--surface)",fontSize:"var(--t-sm)",fontWeight:700,padding:"3px 8px",borderRadius:"var(--r-lg)"}}>{tomorrowCancelled}</span>}
  </div>
  <div className="header-search" style={{position:"relative",flex:1,maxWidth:280,minWidth:80}}>
@@ -9681,7 +9705,8 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </aside>
         )}
 
- <div className="app-main" style={{order:1,flex:1,overflow:"auto",padding:"28px 30px",background:activeTab==="dashboard"?"#FBF8F1":undefined}}>
+ {/* 80px at the bottom (audit 2026-12-27 LO-12): the "תקועה?" bubble floats at bottom:14, so the last card scrolls clear of it. */}
+ <div className="app-main" style={{order:1,flex:1,overflow:"auto",padding:"28px 30px 80px",background:activeTab==="dashboard"?"#FBF8F1":undefined}}>
           {/* No flower backdrop inside the app since the 2026-12-03 design pass; it stays on the landing and sign-in pages. */}
           {/* Trial notice. Sits OUTSIDE the keyed tab wrapper on purpose: it is a
               property of the account, not of a screen, so it stays put and does
@@ -9704,7 +9729,13 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
           {isDemoTenantId(settings?.tenant_id) && (
  <div style={{display:"flex",alignItems:"center",justifyContent:"space-between",gap:10,flexWrap:"wrap",padding:"10px 16px",marginBottom:14,borderRadius:"var(--r-md)",background:"var(--pc-tint)",border:`1px solid ${pc}`}}>
  <p style={{fontSize:"var(--t-sm)",fontWeight:600,color:pcDeep,margin:0}}>{tr("זו תצוגת דמו - נתונים לדוגמה, לא עסק אמיתי")}</p>
- <a href="/signup" style={{flexShrink:0,padding:"8px 16px",borderRadius:"var(--r-full)",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)",fontWeight:700,textDecoration:"none"}}>{tr("התחילי בחינם")}</a>
+ <a href="/signup" style={{flexShrink:0,padding:"8px 16px",minHeight:44,display:"inline-flex",alignItems:"center",boxSizing:"border-box",borderRadius:"var(--r-full)",background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-sm)",fontWeight:700,textDecoration:"none"}}>{tr("התחילי בחינם")}</a>
+ </div>
+          )}
+          {truncatedReads.length>0&&(
+ <div role="status" data-testid="truncated-notice" style={{display:"flex",alignItems:"center",justifyContent:"space-between",gap:10,padding:"10px 14px",marginBottom:14,borderRadius:"var(--r-md)",background:"var(--surface)",border:"1px solid var(--line-2)"}}>
+ <p style={{fontSize:"var(--t-sm)",color:"var(--ink-2)",margin:0,lineHeight:1.5}}>{tr("חלק מההיסטוריה לא נטען ({0}), כי יש יותר מ-{1} רשומות. מה שמוצג חלקי, וגם סכומים שמחושבים ממנו. כתבי לנו ונטפל בזה.", [truncatedReads.map(truncatedLabel).join(", "), Number(READ_CEILING).toLocaleString("en-US")])}</p>
+ <button type="button" className="hit44" onClick={()=>setTruncatedReads([])} style={{flexShrink:0,background:"none",border:"none",color:"var(--ink-3)",fontSize:"var(--t-sm)",fontWeight:700,cursor:"pointer",fontFamily:"inherit"}}>{tr("הבנתי")}</button>
  </div>
           )}
  <div key={activeTab} className="fade-in">
@@ -10223,7 +10254,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                                   ):(
  <button onClick={it.run} className="primary-btn" style={{background:pcGrad,color:"var(--pc-contrast)",fontSize:"var(--t-md)",padding:"7px 15px"}}>{trv(it.primaryLabel)}</button>
                                   )}
- <button onClick={()=>setQueueDismissed(prev=>{const n=new Set(prev);n.add(it.key);return n;})} style={{background:"var(--surface)",border:"1px solid var(--line-2)",borderRadius:"var(--r-lg)",fontSize:"var(--t-md)",padding:"7px 12px",color:"var(--ink-2)",cursor:"pointer",fontFamily:"inherit"}}>{tr("הסתרה")}</button>
+ <button onClick={()=>setQueueDismissed(prev=>{const n=new Set(prev);n.add(it.key);return n;})} style={{background:"var(--surface)",border:"1px solid var(--line-2)",borderRadius:"var(--r-lg)",fontSize:"var(--t-md)",padding:"7px 12px",minHeight:44,color:"var(--ink-2)",cursor:"pointer",fontFamily:"inherit"}}>{tr("הסתרה")}</button>
  </div>
  </div>
  </div>
@@ -10378,8 +10409,8 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div style={{display:"flex",gap:10,alignItems:"center",flexWrap:"wrap"}}>
  {/* Mobile-only day/week toggle. Hidden on desktop, so desktop always shows the week grid. */}
  <div className="mobile-only" style={{gap:2,background:"var(--surface)",border:"1px solid var(--line)",borderRadius:"var(--r-md)",padding:3,boxShadow:"var(--shadow-xs)"}}>
- <button onClick={()=>setCalView("day")} style={{background:calView==="day"?pcGrad:"none",color:calView==="day"?"var(--pc-contrast)":"var(--ink-2)",border:"none",borderRadius:"var(--r-sm)",padding:"9px 16px",cursor:"pointer",fontSize:"var(--t-md)",fontWeight:600,fontFamily:"inherit"}}>{tr("יום")}</button>
- <button onClick={()=>setCalView("week")} style={{background:calView==="week"?pcGrad:"none",color:calView==="week"?"var(--pc-contrast)":"var(--ink-2)",border:"none",borderRadius:"var(--r-sm)",padding:"9px 16px",cursor:"pointer",fontSize:"var(--t-md)",fontWeight:600,fontFamily:"inherit"}}>{tr("שבוע")}</button>
+ <button onClick={()=>setCalView("day")} style={{background:calView==="day"?pcGrad:"none",color:calView==="day"?"var(--pc-contrast)":"var(--ink-2)",border:"none",borderRadius:"var(--r-sm)",padding:"9px 16px",minHeight:44,cursor:"pointer",fontSize:"var(--t-md)",fontWeight:600,fontFamily:"inherit"}}>{tr("יום")}</button>
+ <button onClick={()=>setCalView("week")} style={{background:calView==="week"?pcGrad:"none",color:calView==="week"?"var(--pc-contrast)":"var(--ink-2)",border:"none",borderRadius:"var(--r-sm)",padding:"9px 16px",minHeight:44,cursor:"pointer",fontSize:"var(--t-md)",fontWeight:600,fontFamily:"inherit"}}>{tr("שבוע")}</button>
  </div>
  <div className="desktop-only" style={{display:"flex",gap:10,fontSize:"var(--t-sm)",color:"var(--ink-2)",alignItems:"center"}}>
  <span className="pill" style={{gap:5}}><span style={{width:8,height:8,borderRadius:"50%",background:"var(--success)"}}/>{tr("אישרה")}</span>
@@ -10416,7 +10447,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                     column wider.
                     In RTL the first grid column renders on the RIGHT, which is
                     where the hour axis belongs. */}
- <div ref={weekScrollRef} style={{maxHeight:"72vh",overflowY:"auto",overflowX:"hidden",WebkitOverflowScrolling:"touch"}}>
+ <div ref={weekScrollRef} style={{maxHeight:"72vh",overflowY:"auto",overflowX:"hidden",WebkitOverflowScrolling:"touch",paddingBottom:64}}>
 
                   {/* Day headers. Sticky, so they stay readable while the hours
                       scroll under them. */}
@@ -10722,7 +10753,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
                         {days>winbackDays&&<span className="pill" style={{fontSize:"var(--t-sm)",background:"rgba(242,184,75,0.16)",color:"var(--warning)",padding:"3px 8px"}}>{tr("מזמן לא הגיעה ·")} {days}{tr("י")}</span>}
                         {total>0&&<span className="pill" style={{fontSize:"var(--t-sm)",background:"var(--pc-tint)",color:pcDeep,padding:"3px 8px"}}>₪{total.toLocaleString("en-US")}</span>}
  </div>
- <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap"}}>{client.phone&&`${fmtPhone(client.phone)} · `}{countHe(appts.filter(a=>a.confirmation_status!=="cancelled").length,"תור אחד","תורים")}{last&&` · ${last.service}`}</p>
+ <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap"}}>{client.phone&&<><bdi dir="ltr">{fmtPhone(client.phone)}</bdi>{" · "}</>}{countHe(appts.filter(a=>a.confirmation_status!=="cancelled").length,"תור אחד","תורים")}{last&&` · ${last.service}`}</p>
  </div>
                     {client.phone&&<a href={waLink(client.phone)} target="_blank" rel="noreferrer" onClick={e=>e.stopPropagation()} className="wa-btn" style={{padding:"6px 11px",fontSize:"var(--t-sm)"}}>{tr("הודעה")}</a>}
  <span style={{fontSize:"var(--t-md)",color:pc}}>←</span>
@@ -10842,7 +10873,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <span className="pill" style={{fontSize:"var(--t-sm)",background:st.bg,color:st.color,padding:"3px 8px"}}>{trv(st.label)}</span>
                         {hasReminder&&<span className="pill" style={{fontSize:"var(--t-sm)",background:"rgba(242,184,75,0.16)",color:"var(--warning)",padding:"3px 8px"}}>{tr("◴ תזכורת")}</span>}
  </div>
- <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap"}}>{lead.phone&&`${fmtPhone(lead.phone)} · `}{SOURCE_ICONS[lead.source]} {trv(lead.source)}{lead.service_interest&&` · ${lead.service_interest}`}{lead.last_contacted_at&&` · ✓ ${contactAgoHe(lead.last_contacted_at)}`}</p>
+ <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)",overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap"}}>{lead.phone&&<><bdi dir="ltr">{fmtPhone(lead.phone)}</bdi>{" · "}</>}{SOURCE_ICONS[lead.source]} {trv(lead.source)}{lead.service_interest&&` · ${lead.service_interest}`}{lead.last_contacted_at&&` · ✓ ${contactAgoHe(lead.last_contacted_at)}`}</p>
  </div>
                     {lead.phone&&<a href={waLink(lead.phone)} target="_blank" rel="noreferrer" onClick={e=>e.stopPropagation()} className="wa-btn" style={{padding:"5px 9px",fontSize:"var(--t-sm)"}}>✆</a>}
                     {lead.status!=="closed"&&lead.status!=="lost"&&lead.status!=="irrelevant"&&<button onClick={e=>{e.stopPropagation();handleConvertLead(lead);}} style={{background:"var(--success)",color:"var(--surface)",border:"none",borderRadius:"var(--r-lg)",padding:"5px 11px",fontSize:"var(--t-sm)",cursor:"pointer",fontFamily:"inherit",fontWeight:600,flexShrink:0}}>{tr("הפכה ללקוחה")}</button>}
@@ -11116,7 +11147,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <p style={{fontSize:"var(--t-sm)",fontWeight:600,color:"var(--ink)",overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap"}}>
                                   {waSentToday[t.clientId]&&<span style={{color:"var(--success)"}}>✓ </span>}{t.name}
  </p>
- <p style={{fontSize:"var(--t-xs)",color:"var(--ink-3)"}}>{t.phone?fmtPhone(t.phone):tr("אין טלפון")}{t.days!==undefined?tr(" · {0} ימים", [t.days]):""}</p>
+ <p style={{fontSize:"var(--t-xs)",color:"var(--ink-3)"}}>{t.phone?<bdi dir="ltr">{fmtPhone(t.phone)}</bdi>:tr("אין טלפון")}{t.days!==undefined?tr(" · {0} ימים", [t.days]):""}</p>
  </div>
                               {t.phone?(
  <button onClick={()=>t.appt?handleSendConfirmation(t.appt):waSendOne(t.clientId,t.phone,t.message)} className="wa-btn" style={{padding:"4px 10px",fontSize:"var(--t-sm)"}}>{tr("שלחי")}</button>
@@ -11794,7 +11825,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  </div>
               ))}
               {advisorSending&&!(advisorMessages&&advisorMessages.length&&advisorMessages[advisorMessages.length-1].streaming)&&(
- <div style={{alignSelf:"flex-end",background:"var(--surface-2)",border:"1px solid var(--line)",borderRadius:"16px 16px 4px 16px",padding:"11px 16px",fontSize:"var(--t-sm)",color:"var(--ink-2)"}} role="status" aria-live="polite">{advisorWaitLine(advisorWaitSec)}</div>
+ <AdvisorWaitBubble/>
               )}
  </div>
 
@@ -11950,7 +11981,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <p style={{fontSize:"var(--t-sm)",fontWeight:600,color:"var(--ink)"}}>{o.service} · {o.sessions} {tr("טיפולים")}</p>
  <p style={{fontSize:"var(--t-sm)",color:"var(--ink-3)"}}>₪{o.price}{Number(o.sessions)>0?tr(" · ₪{0} לטיפול", [Math.round(Number(o.price)/Number(o.sessions))]):""}</p>
  </div>
- <button onClick={()=>toggleOffering(o)} style={{background:"none",border:"none",color:o.active?"var(--ink-3)":pcDeep,fontSize:"var(--t-sm)",fontWeight:700,cursor:"pointer",fontFamily:"inherit",whiteSpace:"nowrap"}}>{o.active?tr("הסתרה"):tr("החזרה")}</button>
+ <button className="hit44" onClick={()=>toggleOffering(o)} style={{background:"none",border:"none",color:o.active?"var(--ink-3)":pcDeep,fontSize:"var(--t-sm)",fontWeight:700,cursor:"pointer",fontFamily:"inherit",whiteSpace:"nowrap"}}>{o.active?tr("הסתרה"):tr("החזרה")}</button>
  </div>
                 ))}
               </>)}
@@ -13849,7 +13880,7 @@ ${MARKETING_FOOTER}`,getActiveLang()))}`;
  <div key={rv.id} style={{background:"var(--surface-2)",borderRadius:"var(--r-sm)",padding:"10px 12px",marginBottom:7,opacity:rv.status==="hidden"?0.55:1}}>
  <div style={{display:"flex",alignItems:"center",justifyContent:"space-between",gap:8,marginBottom:4}}>
  <span style={{fontSize:"var(--t-sm)",color:pc,letterSpacing:1}}>{[1,2,3,4,5].map(n=><span key={n}>{n<=Number(rv.rating)?"★":"☆"}</span>)}</span>
- <button onClick={()=>toggleReviewHidden(rv)} style={{background:"none",border:"none",color:rv.status==="hidden"?pcDeep:"var(--ink-3)",fontSize:"var(--t-sm)",fontWeight:700,cursor:"pointer",fontFamily:"inherit"}}>{rv.status==="hidden"?tr("החזרה"):tr("הסתרה")}</button>
+ <button className="hit44" onClick={()=>toggleReviewHidden(rv)} style={{background:"none",border:"none",color:rv.status==="hidden"?pcDeep:"var(--ink-3)",fontSize:"var(--t-sm)",fontWeight:700,cursor:"pointer",fontFamily:"inherit"}}>{rv.status==="hidden"?tr("החזרה"):tr("הסתרה")}</button>
  </div>
                         {rv.body&&<p style={{fontSize:"var(--t-sm)",color:"var(--ink)",lineHeight:1.6,marginBottom:3}}>{trv(rv.body)}</p>}
  <p style={{fontSize:"var(--t-xs)",color:"var(--ink-3)"}}>{rv.client_name||tr("לקוחה")} · {parseDb(rv.created_at).toLocaleDateString(localeOf(getActiveLang()))}{rv.status==="hidden"?tr(" · מוסתרת"):""}</p>
